@@ -29,7 +29,11 @@ class Hashtags
 
     public function getAllTagStats(string $tag): ?array
     {
-        $stmt = $this->db->prepare('SELECT `library_texts`.`id`, `library_tags`.`lib_text_id` FROM `library_tags` JOIN `library_texts` ON `library_texts`.`id` = `library_tags`.`lib_text_id` WHERE `tag_name` = ?');
+        $stmt = $this->db->prepare(
+            'SELECT `library_texts`.`id`, `library_tags`.`lib_text_id` FROM `library_tags`'
+            . ' JOIN `library_texts` ON `library_texts`.`id` = `library_tags`.`lib_text_id`'
+            . ' WHERE `tag_name` = ? AND `library_texts`.`premod` = 1'
+        );
         $stmt->execute([$tag]);
         if ($stmt->rowCount()) {
             $res = $stmt->fetchAll(PDO::FETCH_COLUMN, 0);

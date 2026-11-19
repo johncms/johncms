@@ -14,17 +14,23 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
 {
     public function countTopByField(string $field): int
     {
-        return LibraryText::query()->where($field, '>', 0)->count();
+        return LibraryText::query()->where('premod', 1)->where($field, '>', 0)->count();
     }
 
     public function countTopByRating(): int
     {
-        return (int) Capsule::table('cms_library_rating')->count();
+        return (int) Capsule::table('cms_library_rating')
+            ->join('library_texts', 'library_texts.id', '=', 'cms_library_rating.st_id')
+            ->where('library_texts.premod', 1)
+            ->distinct()
+            ->count('cms_library_rating.st_id');
     }
+
 
     public function getTopByField(string $field, int $limit): Collection
     {
         return LibraryText::query()
+            ->where('premod', 1)
             ->where($field, '>', 0)
             ->orderByDesc($field)
             ->limit($limit)
@@ -39,6 +45,8 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
 
         return LibraryText::query()
             ->joinSub($subquery, 'r', 'r.st_id', '=', 'library_texts.id')
+            ->where('library_texts.premod', 1)
+            ->select('library_texts.*')
             ->orderByDesc('r.avg')
             ->orderByDesc('r.cnt')
             ->limit($limit)
@@ -72,6 +80,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
     {
         $field = $inTitle ? 'name' : 'text';
         return LibraryText::query()
+            ->where('premod', 1)
             ->whereRaw('MATCH (`' . $field . '`) AGAINST (? IN BOOLEAN MODE)', [$query])
             ->count();
     }
@@ -81,6 +90,7 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
         $field = $inTitle ? 'name' : 'text';
         return LibraryText::query()
             ->selectRaw('*, MATCH (`' . $field . '`) AGAINST (? IN BOOLEAN MODE) AS `rel`', [$query])
+            ->where('premod', 1)
             ->whereRaw('MATCH (`' . $field . '`) AGAINST (? IN BOOLEAN MODE)', [$query])
             ->orderByDesc('rel')
             ->forPage($page, $perPage)

@@ -11,12 +11,21 @@ interface LibraryTextRepositoryInterface
 {
     public function countTopByField(string $field): int;
 
+    /** The published articles that have votes. */
     public function countTopByRating(): int;
 
-    /** @return Collection<int, \Johncms\Modules\Library\Domain\Models\LibraryText> */
+    /**
+     * The published articles with the most of the counter.
+     *
+     * @return Collection<int, \Johncms\Modules\Library\Domain\Models\LibraryText>
+     */
     public function getTopByField(string $field, int $limit): Collection;
 
-    /** @return Collection<int, \Johncms\Modules\Library\Domain\Models\LibraryText> */
+    /**
+     * The published articles with the best average score.
+     *
+     * @return Collection<int, \Johncms\Modules\Library\Domain\Models\LibraryText>
+     */
     public function getTopByRating(int $limit): Collection;
 
     public function countNew(): int;
