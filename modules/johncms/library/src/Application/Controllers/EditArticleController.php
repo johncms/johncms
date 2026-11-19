@@ -171,7 +171,6 @@ final readonly class EditArticleController
 
         $hashtags = new Hashtags($id);
         $hashtags->delTags();
-        $hashtags->delCache();
         $tags = array_filter(array_map('trim', explode(',', $values['tags'])));
         if ($tags !== []) {
             $hashtags->addTags($tags);

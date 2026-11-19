@@ -29,21 +29,6 @@ class Tree
         $this->db       = di(PDO::class);
     }
 
-    public function getChildsDir(int $parent = 0): self
-    {
-        $parent = (int) ($parent === 0 ? $this->start_id : $parent);
-        $stmt   = $this->db->prepare('SELECT `id` FROM `library_cats` WHERE `parent` = ? AND `dir` = 1');
-        $stmt->execute([$parent]);
-        if ($stmt->rowCount()) {
-            while ($child = $stmt->fetch()) {
-                $this->result[] = $child['id'];
-                $this->getChildsDir($child['id']);
-            }
-        }
-
-        return $this;
-    }
-
     public function processNavPanel(int $id = 0): self
     {
         $id   = (int) ($id === 0 ? $this->start_id : $id);

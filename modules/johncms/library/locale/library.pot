@@ -7,8 +7,8 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:74
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:96
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:114
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:65
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:72
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:67
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:74
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:46
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:60
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:71
@@ -42,55 +42,55 @@ msgstr ""
 msgid "Articles do not exist"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:61
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:76
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:100
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:101
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:63
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:78
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:102
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:103
 #: modules/johncms/library/templates/public/articles.twig:58
 #: modules/johncms/library/templates/public/components/section-card.twig:53
 msgid "Write Article"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:63
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:65
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:44
 msgid "Access denied"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:121
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:123
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:76
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:93
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:84
 msgid "You have not entered the name"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:122
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:126
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:162
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:95
 msgid "You have not entered text"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:140
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:142
 msgid "Invalid file format allowed * .txt"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:147
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:149
 msgid "The file is invalid encoding, preferably UTF-8"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:197
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
 msgid "The article is saved, but its cover could not be uploaded."
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:204
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:205
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:209
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:210
 msgid "Article added"
 msgstr ""
 
@@ -191,7 +191,7 @@ msgstr ""
 msgid "Changes saved successfully."
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:185
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:184
 msgid "The changes are saved, but the cover could not be uploaded."
 msgstr ""
 
@@ -268,7 +268,6 @@ msgid "Tags"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:45
-#: modules/johncms/library/src/Application/Services/Hashtags.php:182
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The list is empty"
 msgstr ""

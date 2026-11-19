@@ -186,7 +186,6 @@ final readonly class CreateArticleController
         if ($tags !== []) {
             $hashtags = new Hashtags($id);
             $hashtags->addTags($tags);
-            $hashtags->delCache();
         }
 
         Capsule::table('users')->where('id', $this->currentUser->id())->update(['lastpost' => time()]);

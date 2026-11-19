@@ -18,29 +18,6 @@ use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
 
 class Utils
 {
-    public static function redir404(): void
-    {
-        $config = config('johncms');
-        redirect($config['homeurl'] . '/?err');
-    }
-
-    public static function position(string $text, string $chr): int
-    {
-        $result = mb_strpos($text, $chr);
-
-        return $result !== false ? $result : 100;
-    }
-
-    public static function cmprang(array $a, array $b): int
-    {
-        return ($a['rang'] <=> $b['rang']);
-    }
-
-    public static function cmpalpha(array $a, array $b): int
-    {
-        return ($a['name'] <=> $b['name']);
-    }
-
     public static function imageUpload(int $id, mixed $image): void
     {
         $smallSize = 32;
