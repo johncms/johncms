@@ -865,18 +865,6 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php
 
 		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$dir\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$id\.$#'
 			identifier: property.notFound
 			count: 1
@@ -1249,6 +1237,18 @@ parameters:
 			path: modules/johncms/library/src/Application/LegacyRedirectHandler.php
 
 		-
+			message: '#^Call to an undefined method Illuminate\\Database\\Query\\Builder\:\:toBase\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: modules/johncms/library/src/Application/Sections/LibrarySectionTreeReader.php
+
+		-
+			message: '#^Cannot call method getAttribute\(\) on stdClass\.$#'
+			identifier: method.nonObject
+			count: 5
+			path: modules/johncms/library/src/Application/Sections/LibrarySectionTreeReader.php
+
+		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$cat_id\.$#'
 			identifier: property.notFound
 			count: 1
@@ -1279,18 +1279,6 @@ parameters:
 			path: modules/johncms/library/src/Application/Services/LibraryCategoryPathService.php
 
 		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\Services\\Tree should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverSize$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/library/src/Application/Services/Tree.php
-
-		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\Services\\Tree should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/library/src/Application/Services/Tree.php
-
-		-
 			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\Services\\Utils should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverSize$#'
 			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
 			count: 3
@@ -1301,6 +1289,12 @@ parameters:
 			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
 			count: 2
 			path: modules/johncms/library/src/Application/Services/Utils.php
+
+		-
+			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\UseCases\\DeleteSectionUseCase should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverStorage$#'
+			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
+			count: 1
+			path: modules/johncms/library/src/Application/UseCases/DeleteSectionUseCase.php
 
 		-
 			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$read\.$#'

@@ -12,18 +12,12 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Services;
 
-use Johncms\Comments\Application\CommentsService;
-use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
 use Johncms\NavChain;
 use PDO;
-use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverSize;
-use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
 
 class Tree
 {
     private array $result = [];
-
-    private array $cleaned = ['images' => 0, 'comments' => 0, 'tags' => 0];
 
     private int $start_id;
 
@@ -33,71 +27,6 @@ class Tree
     {
         $this->start_id = $id;
         $this->db       = di(PDO::class);
-    }
-
-    public function getAllChildsId(int $id = 0): self
-    {
-        $id   = (int) ($id === 0 ? $this->start_id : $id);
-        $stmt = $this->db->prepare('SELECT `dir` FROM `library_cats` WHERE `id` = ? LIMIT 1');
-        $stmt->execute([$id]);
-        $dirtype = (bool) $stmt->fetchColumn();
-        $stmt    = $this->db->prepare('SELECT `id` FROM ' . ($dirtype ? '`library_cats`' : '`library_texts`') . ' WHERE ' . ($dirtype ? '`parent`' : '`cat_id`') . ' = ?');
-        $stmt->execute([$id]);
-        $this->result['dirs'][$id] = $id;
-        if ($stmt->rowCount()) {
-            while ($child = $stmt->fetch()) {
-                $this->result[($dirtype ? 'dirs' : 'texts')][$child['id']] = $child['id'];
-                if ($dirtype) {
-                    $this->getAllChildsId($child['id']);
-                }
-            }
-        }
-
-        return $this;
-    }
-
-    public function cleanTrash(mixed $data): array
-    {
-        if (! is_array($data)) {
-            $this->cleaned['comments'] += di(CommentsService::class)->deleteForSubjects(LibraryCommentSubject::TYPE, [(int) $data]);
-
-            $obj = new Hashtags($data);
-            $this->cleaned['tags'] += $obj->delTags();
-
-            $covers = di(LibraryCoverStorage::class);
-            if ($covers->exists((int) $data, LibraryCoverSize::Small)) {
-                $covers->delete((int) $data);
-                $this->cleaned['images'] += 3;
-            }
-        } else {
-            array_map([$this, 'cleanTrash'], $data);
-        }
-
-        return $this->cleaned;
-    }
-
-    public function cleanDir(): array
-    {
-        $array = $this->result();
-        $dirs  = array_key_exists('dirs', $array) ? $array['dirs'] : 0;
-        $texts = array_key_exists('texts', $array) ? $array['texts'] : 0;
-
-        $trash = $this->cleanTrash($array['texts']);
-
-        $place_holders_dirs  = implode(', ', array_fill(0, count($dirs), '?'));
-        $place_holders_texts = implode(',', array_fill(0, count($texts), '?'));
-
-        $stmt = $this->db->prepare('DELETE FROM `library_cats` WHERE `id` IN(' . $place_holders_dirs . ')');
-        $stmt->execute(array_values($dirs));
-        $dirs = $stmt->rowCount();
-        $stmt = $this->db->prepare('DELETE FROM `library_texts` WHERE `id` IN(' . $place_holders_texts . ')');
-        $stmt->execute(array_values($texts));
-        $texts = $stmt->rowCount();
-        if ($texts) {
-            $this->db->exec('DELETE FROM `cms_library_rating` WHERE `st_id` NOT IN (SELECT `id` FROM `library_texts`)');
-        }
-
-        return array_merge(['dirs' => $dirs, 'texts' => $texts], $trash);
     }
 
     public function getChildsDir(int $parent = 0): self

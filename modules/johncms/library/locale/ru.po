@@ -787,3 +787,39 @@ msgstr "Статьи на модерации"
 
 msgid "articles added today"
 msgstr "статей добавлено сегодня"
+
+msgid "Section \"%s\" has been deleted with all its contents."
+msgstr "Раздел «%s» удалён со всем содержимым."
+
+msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
+msgstr "Раздел «%s» удалён, содержимое перенесено в «%s»."
+
+msgid "Choose where the contents of the section go."
+msgstr "Выберите, куда перенести содержимое раздела."
+
+msgid "Delete the article?"
+msgstr "Удалить статью?"
+
+msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
+msgstr "Вместе с ней удалятся комментарии, теги и оценки. Это нельзя отменить."
+
+msgid "Move the contents to another section"
+msgstr "Перенести содержимое в другой раздел"
+
+msgid "Section"
+msgstr "Раздел"
+
+msgid "Delete together with all the contents"
+msgstr "Удалить вместе со всем содержимым"
+
+msgid "Delete the section “%s”?"
+msgstr "Удалить раздел «%s»?"
+
+msgid "The section is empty. This cannot be undone."
+msgstr "Раздел пуст. Это нельзя отменить."
+
+msgid "The section holds sections or articles. Deleting them cannot be undone."
+msgstr "В разделе есть подразделы или статьи. Их удаление нельзя отменить."
+
+msgid "Delete the cover image?"
+msgstr "Удалить обложку?"

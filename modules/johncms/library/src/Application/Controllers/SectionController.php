@@ -11,6 +11,7 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\Rating;
@@ -33,6 +34,7 @@ final readonly class SectionController
         private PaginationGuard $paginationGuard,
         private LibraryAccess $libraryAccess,
         private LibraryMessages $messages,
+        private LibrarySectionTreeReader $sectionTree,
     ) {
     }
 
@@ -89,6 +91,7 @@ final readonly class SectionController
             ->limit($pagination->getPerPage())
             ->get();
 
+        $tree = $isAdmin ? $this->sectionTree->read() : null;
         $list = [];
         $i    = $offset;
         foreach ($sections as $section) {
@@ -100,6 +103,7 @@ final readonly class SectionController
                 'description' => $section->description,
                 'counter'     => Utils::libCounter($section->id, $section->dir),
                 'position'    => $i,
+                'deletion'    => $tree?->deletion($section->id),
             ];
         }
 
@@ -110,6 +114,7 @@ final readonly class SectionController
             'admin'      => $isAdmin,
             'id'         => $id,
             'sections'   => $list,
+            'deletion'   => $tree?->deletion($id),
             'pagination' => $pagination->hasPages() ? $pagination->render() : null,
             'message'    => $this->messages->pull(),
         ]);
@@ -164,6 +169,7 @@ final readonly class SectionController
             'moder_menu'  => $moderMenu,
             'id'          => $id,
             'articles'    => $list,
+            'deletion'    => $isAdmin ? $this->sectionTree->read()->deletion($id) : null,
             'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
             'message'     => $this->messages->pull(),
         ]);

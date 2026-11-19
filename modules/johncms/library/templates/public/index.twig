@@ -6,13 +6,13 @@
     @param int     new_articles Articles added over the last three days, 0 hides the button.
     @param bool    admin
     @param int     premod_count Articles awaiting moderation.
-    @param string  message      Result of the last action, shown as a toast.
+    @param ?array  message      text, type: result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
     {% if message %}
-        {% include '@theme/components/toast.twig' with {message: message} only %}
+        {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
     {% endif %}
     <div class="mb-2 mt-n2">
         {% if new_articles %}
@@ -45,7 +45,8 @@
                             section_id: 0,
                             section_item_id: section.id,
                             position: section.position,
-                            total: total
+                            total: total,
+                            deletion: section.deletion
                         } only %}
                     </div>
                 {% endif %}

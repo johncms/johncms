@@ -19,14 +19,21 @@ final readonly class LibraryMessages
     ) {
     }
 
-    public function add(string $message): void
+    /** @param string $type success or error, as the toast of the theme takes it. */
+    public function add(string $message, string $type = 'success'): void
     {
-        $this->session->flash(self::KEY, $message);
+        $this->session->flash(self::KEY, ['text' => $message, 'type' => $type]);
     }
 
-    /** The message waiting for this page, empty when there is none; it is shown once. */
-    public function pull(): string
+    /**
+     * The message waiting for this page, null when there is none; it is shown once.
+     *
+     * @return array{text: string, type: string}|null
+     */
+    public function pull(): ?array
     {
-        return (string) ($this->session->getFlash(self::KEY) ?? '');
+        $message = $this->session->getFlash(self::KEY);
+
+        return is_array($message) ? ['text' => (string) ($message['text'] ?? ''), 'type' => (string) ($message['type'] ?? 'success')] : null;
     }
 }

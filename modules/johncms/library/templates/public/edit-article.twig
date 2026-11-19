@@ -11,7 +11,7 @@
     @param string       tags
     @param bool         cover
     @param bool         can_delete_cover
-    @param string       message       Result of the last action, shown as a toast.
+    @param ?array       message       text, type: result of the last action, shown as a toast.
     @param bool         is_admin
     @param array[]      categories    Sections the article may be moved to, admins only.
     @param int          cat_id
@@ -28,7 +28,7 @@
         <div class="mt-2"><a href="{{ article_url }}">{{ __('Back to Article') }}</a></div>
     {% else %}
         {% if message %}
-            {% include '@theme/components/toast.twig' with {message: message} only %}
+            {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
         {% endif %}
         {% if cover %}
             <div class="mb-2"><img src="/upload/library/images/big/{{ id }}.png" alt="cover"/></div>

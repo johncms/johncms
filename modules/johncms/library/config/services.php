@@ -20,7 +20,13 @@ return static function (ContainerConfigurator $container): void {
         'Johncms\\Modules\\Library\\Application\\',
         dirname(__DIR__) . '/src/Application'
     )
-        ->exclude([dirname(__DIR__) . '/src/Application/Services'])
+        ->exclude(
+            [
+                dirname(__DIR__) . '/src/Application/Services',
+                // A value read once per page, built by LibrarySectionTreeReader.
+                dirname(__DIR__) . '/src/Application/Sections/LibrarySectionTree.php',
+            ]
+        )
         ->autowire()
         ->autoconfigure()
         ->public();

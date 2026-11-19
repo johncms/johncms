@@ -5,12 +5,15 @@
     @param int section_item_id The section this row shows.
     @param int position        Its place in the listing, starting at 1.
     @param int total           How many rows there are, so the ends drop the arrow they cannot use.
+    @param array deletion      What the question before deleting asks, see LibrarySectionTree::deletion().
 #}
+<span class="d-inline-flex flex-wrap gap-2 align-items-baseline">
 {% if position != 1 %}
-    <a href="/library/section/{{ section_id }}/move/up/{{ position }}" class="me-2">{{ __('Up') }}</a>
+    <a href="/library/section/{{ section_id }}/move/up/{{ position }}">{{ __('Up') }}</a>
 {% endif %}
 {% if position != total %}
-    <a href="/library/section/{{ section_id }}/move/down/{{ position }}" class="me-2">{{ __('Down') }}</a>
+    <a href="/library/section/{{ section_id }}/move/down/{{ position }}">{{ __('Down') }}</a>
 {% endif %}
-<a href="/library/section/{{ section_item_id }}/edit" class="me-2">{{ __('Edit') }}</a>
-<a href="/library/section/{{ section_item_id }}/delete">{{ __('Delete') }}</a>
+<a href="/library/section/{{ section_item_id }}/edit">{{ __('Edit') }}</a>
+{% include '@library/public/components/section-delete.twig' with {section: deletion, label: __('Delete'), class: 'btn btn-link p-0 align-baseline'} only %}
+</span>

@@ -9,6 +9,7 @@ use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\LegacyRedirectHandler;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\Utils;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
@@ -22,6 +23,7 @@ final readonly class LibraryIndexController
         private NavChain $navChain,
         private LegacyRedirectHandler $legacyRedirectHandler,
         private LibraryMessages $messages,
+        private LibrarySectionTreeReader $sectionTree,
     ) {
     }
 
@@ -38,6 +40,7 @@ final readonly class LibraryIndexController
         $sections = LibraryCategory::query()->where('parent', 0)->orderBy('pos')->get();
         $total    = $sections->count();
 
+        $tree = $isAdmin ? $this->sectionTree->read() : null;
         $list = [];
         $i    = 0;
         foreach ($sections as $section) {
@@ -49,6 +52,7 @@ final readonly class LibraryIndexController
                 'description' => $section->description,
                 'counter'     => Utils::libCounter($section->id, $section->dir),
                 'position'    => $i,
+                'deletion'    => $tree?->deletion($section->id),
             ];
         }
 

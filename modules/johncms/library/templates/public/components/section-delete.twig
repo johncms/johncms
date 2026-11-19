@@ -1,0 +1,43 @@
+{#
+    Deleting a section after the dialog of the page. A section with contents asks where they go:
+    into another section of the same kind, or away together with it.
+
+    @var section array id, name, empty, targets — see LibrarySectionTree::moveTargets().
+    @var label   string Text of the button.
+    @var class   string Classes of the button.
+    @var icon    string Icon before the text; may be empty.
+    @var icon_only bool
+#}
+{% set choices = section.empty ? '' : 'library-delete-' ~ section.id %}
+{% if choices %}
+    <template id="{{ choices }}">
+        <div class="site-library-choices">
+            {% if section.targets %}
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="mode" value="move" id="{{ choices }}-move" checked>
+                    <label class="form-check-label" for="{{ choices }}-move">{{ __('Move the contents to another section') }}</label>
+                </div>
+                <select class="form-select form-select-sm" name="move" aria-label="{{ __('Section') }}">
+                    {% for target in section.targets %}
+                        <option value="{{ target.id }}">{{ target.name }}</option>
+                    {% endfor %}
+                </select>
+            {% endif %}
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="mode" value="all" id="{{ choices }}-all"{% if not section.targets %} checked{% endif %}>
+                <label class="form-check-label" for="{{ choices }}-all">{{ __('Delete together with all the contents') }}</label>
+            </div>
+        </div>
+    </template>
+{% endif %}
+{% include '@library/public/components/confirm-form.twig' with {
+    action: '/library/section/' ~ section.id ~ '/delete',
+    question: __('Delete the section “%s”?')|format(section.name),
+    text: section.empty ? __('The section is empty. This cannot be undone.') : __('The section holds sections or articles. Deleting them cannot be undone.'),
+    confirm: __('Delete'),
+    choices: choices,
+    label: label,
+    class: class,
+    icon: icon|default(''),
+    icon_only: icon_only|default(false),
+} only %}
