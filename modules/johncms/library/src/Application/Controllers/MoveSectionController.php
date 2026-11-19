@@ -5,51 +5,51 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Exceptions\PageNotFoundException;
+use Johncms\Http\Request;
+use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
+/**
+ * Moves a section one place up or down among the sections beside it.
+ */
 final readonly class MoveSectionController
 {
     public function __construct(
         private AccessCheckerInterface $accessChecker,
+        private LibraryCategoryPathService $categoryPathService,
     ) {
     }
 
-    public function __invoke(int $parentId, string $direction, int $positionIndex): Response
+    public function __invoke(Request $request, int $id): Response
     {
         if (! $this->accessChecker->allows(LibraryPermissions::MODERATE)) {
             return new Response('', Response::HTTP_FORBIDDEN);
         }
 
-        if (! in_array($direction, ['up', 'down'], true) || $positionIndex < 1) {
+        $direction = (string) $request->request->get('direction', '');
+        if (! in_array($direction, ['up', 'down'], true)) {
             return new Response('', Response::HTTP_BAD_REQUEST);
         }
 
-        $sections = LibraryCategory::query()
-            ->select(['id', 'pos'])
-            ->where('parent', $parentId)
-            ->orderBy('pos')
-            ->get();
+        $section = LibraryCategory::query()->find($id) ?? throw new PageNotFoundException();
+        $parentId = (int) $section->getAttribute('parent');
 
-        $indexed = [];
-        $i       = 1;
-        foreach ($sections as $section) {
-            $indexed[$i++] = ['id' => $section->id, 'pos' => $section->pos];
+        // The places are numbered anew, so sections that share one still move.
+        $siblings = array_map('intval', LibraryCategory::query()->where('parent', $parentId)->orderBy('pos')->orderBy('id')->pluck('id')->all());
+        $index = (int) array_search($id, $siblings, true);
+        $swap = $direction === 'up' ? $index - 1 : $index + 1;
+
+        if (isset($siblings[$swap])) {
+            [$siblings[$index], $siblings[$swap]] = [$siblings[$swap], $siblings[$index]];
+            foreach ($siblings as $position => $sibling) {
+                LibraryCategory::query()->where('id', $sibling)->update(['pos' => $position + 1]);
+            }
         }
 
-        $swapIndex = $direction === 'up' ? $positionIndex - 1 : $positionIndex + 1;
-
-        if (! isset($indexed[$positionIndex], $indexed[$swapIndex])) {
-            return new Response('', Response::HTTP_BAD_REQUEST);
-        }
-
-        LibraryCategory::query()->where('id', $indexed[$positionIndex]['id'])->update(['pos' => $indexed[$swapIndex]['pos']]);
-        LibraryCategory::query()->where('id', $indexed[$swapIndex]['id'])->update(['pos' => $indexed[$positionIndex]['pos']]);
-
-        $referer = $_SERVER['HTTP_REFERER'] ?? '/library/';
-
-        return new RedirectResponse($referer);
+        return new RedirectResponse($parentId > 0 ? ($this->categoryPathService->getCategoryUrlById($parentId) ?? '/library/') : '/library/');
     }
 }

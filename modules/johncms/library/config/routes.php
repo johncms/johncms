@@ -39,7 +39,7 @@ return static function (RouteCollection $router): void {
         $r->get('/library/premod', PremodController::class)->name('library.premod');
         $r->get('/library/tags', TagsController::class)->name('library.tags');
         $r->get('/library/latest-comments', LatestCommentsController::class)->name('library.latest-comments');
-        $r->get('/library/section/{parentId:number}/move/{direction}/{positionIndex:number}', MoveSectionController::class)->name('library.section.move');
+        $r->post('/library/section/{id:number}/move', MoveSectionController::class)->name('library.section.move');
         $r->get('/library/article/{id:number}/download/{type}', DownloadArticleController::class)->name('library.article.download');
         $r->map(['GET', 'POST'], '/library/article/{id:number}/edit', EditArticleController::class)->name('library.article.edit');
         $r->map(['GET', 'POST'], '/library/section/{id:number}/edit', EditSectionController::class)->name('library.section.edit');
