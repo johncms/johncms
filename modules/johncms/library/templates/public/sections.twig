@@ -5,7 +5,6 @@
     @var summary    string       Description of the section.
     @var stat       array        sections, articles — what the heading says the section holds.
     @var sections   array[]      Cards of this page, see LibrarySectionCards::under().
-    @var toolbar    array        See LibraryToolbar.
     @var can_manage bool         The visitor manages the sections.
     @var deletion   array|null   What the question before deleting the section asks, moderators only.
     @var pagination \Twig\Markup|null
@@ -31,10 +30,6 @@
         {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
     {% endif %}
     <div class="site-library">
-        <div class="site-library__toolbar">
-            {% include '@library/public/components/toolbar.twig' with {toolbar: toolbar} only %}
-        </div>
-
         {% if sections %}
             <div class="site-library__list">
                 {% for section in sections %}

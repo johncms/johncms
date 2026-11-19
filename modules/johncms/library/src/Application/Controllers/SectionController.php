@@ -13,15 +13,13 @@ use Johncms\Modules\Library\Application\Access\LibraryAccess;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionCards;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
-use Johncms\Modules\Library\Application\View\LibraryToolbar;
+use Johncms\Modules\Library\Application\View\LibraryArticleCards;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
-use Johncms\Modules\Library\Application\Services\Rating;
 use Johncms\Modules\Library\Application\Services\Tree;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\NavChain;
-use Johncms\Utils\DateFormatterInterface;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class SectionController
@@ -29,7 +27,6 @@ final readonly class SectionController
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private NavChain $navChain,
-        private DateFormatterInterface $dateFormatter,
         private LibraryCategoryPathService $categoryPathService,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
@@ -37,7 +34,7 @@ final readonly class SectionController
         private LibraryMessages $messages,
         private LibrarySectionTreeReader $sectionTree,
         private LibrarySectionCards $sectionCards,
-        private LibraryToolbar $toolbar,
+        private LibraryArticleCards $articleCards,
     ) {
     }
 
@@ -97,7 +94,6 @@ final readonly class SectionController
                 'articles' => $tree->articlesWithin($id),
             ],
             'sections'   => $this->sectionCards->under($tree, $id, $page),
-            'toolbar'    => $this->toolbar->data(),
             'can_manage' => $isAdmin,
             'id'         => $id,
             'deletion'   => $isAdmin ? $tree->deletion($id) : null,
@@ -108,7 +104,7 @@ final readonly class SectionController
 
     private function renderBookList(LibraryCategory $category, bool $isAdmin): ViewResponse
     {
-        $id    = $category->id;
+        $id = $category->id;
         $total = LibraryText::query()->where('cat_id', $id)->where('premod', 1)->count();
 
         $pagination = $this->paginationFactory->create($total);
@@ -118,46 +114,31 @@ final readonly class SectionController
         }
 
         $meta = new PageMeta($category->name . ' — ' . __('Library'), $pagination->getCurrentPage());
-
-        $moderMenu = $isAdmin || ($this->libraryAccess->mayWrite() && (int) $category->user_add > 0);
-        $offset    = $pagination->getOffset();
+        $openToMembers = (int) $category->user_add > 0;
 
         $articles = LibraryText::query()
-            ->select(['id', 'cat_id', 'slug', 'name', 'time', 'uploader', 'uploader_id', 'count_views', 'comm_count', 'comments', 'announce'])
+            ->select(['id', 'cat_id', 'slug', 'name', 'time', 'uploader', 'uploader_id', 'count_views', 'comm_count', 'announce'])
             ->where('cat_id', $id)
             ->where('premod', 1)
             ->orderByDesc('id')
-            ->offset($offset)
+            ->offset($pagination->getOffset())
             ->limit($pagination->getPerPage())
             ->get();
 
-        $list = [];
-        foreach ($articles as $article) {
-            $rate   = new Rating($article->id);
-            $list[] = [
-                'id'          => $article->id,
-                'url'         => $article->url,
-                'name'        => $article->name,
-                'announce'    => $article->announce,
-                'uploader_id' => $article->uploader_id,
-                'uploader'    => $article->uploader,
-                'date'        => $this->dateFormatter->format($article->time),
-                'rate'        => $rate->getRate(),
-                'votes'       => $rate->getVotesCount(),
-            ];
-        }
-
         return new ViewResponse('@library/public/articles.twig', [
-            'title'       => $meta->title,
-            'page_title'  => $category->name,
-            'total'       => $total,
-            'admin'       => $isAdmin,
-            'moder_menu'  => $moderMenu,
-            'id'          => $id,
-            'articles'    => $list,
-            'deletion'    => $isAdmin ? $this->sectionTree->read()->deletion($id) : null,
-            'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
-            'message'     => $this->messages->pull(),
+            'title'      => $meta->title,
+            'page_title' => $category->name,
+            'summary'    => (string) $category->description,
+            'total'      => $total,
+            'articles'   => $this->articleCards->present($articles),
+            'id'         => $id,
+            'can_write'  => $isAdmin || ($openToMembers && $this->libraryAccess->mayWrite()),
+            // A member is told why they may not write here; a guest is not, since signing in goes without saying.
+            'closed'     => ! $isAdmin && ! $openToMembers && $this->libraryAccess->mayWrite(),
+            'can_manage' => $isAdmin,
+            'deletion'   => $isAdmin ? $this->sectionTree->read()->deletion($id) : null,
+            'pagination' => $pagination->hasPages() ? $pagination->render() : null,
+            'message'    => $this->messages->pull(),
         ]);
     }
 }

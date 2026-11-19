@@ -116,4 +116,23 @@ class LibraryTextRepository implements LibraryTextRepositoryInterface
     {
         return array_map('intval', LibraryText::query()->where('premod', 0)->pluck('id')->all());
     }
+
+    public function ratings(array $ids): array
+    {
+        if ($ids === []) {
+            return [];
+        }
+
+        $ratings = [];
+        $rows = Capsule::table('cms_library_rating')
+            ->selectRaw('`st_id`, AVG(`point`) AS `rate`, COUNT(*) AS `votes`')
+            ->whereIn('st_id', $ids)
+            ->groupBy('st_id')
+            ->get();
+        foreach ($rows as $row) {
+            $ratings[(int) $row->st_id] = ['rate' => floor((float) $row->rate * 2) / 2, 'votes' => (int) $row->votes];
+        }
+
+        return $ratings;
+    }
 }

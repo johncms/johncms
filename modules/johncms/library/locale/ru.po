@@ -877,3 +877,19 @@ msgstr "Раздел пуст"
 
 msgid "Its subsections will appear here."
 msgstr "Здесь появятся его подразделы."
+
+msgid "Its articles will appear here."
+msgstr "Здесь появятся его статьи."
+
+msgid "Only the moderators write articles in this section."
+msgstr "В этом разделе писать статьи могут только модераторы."
+
+msgid "%s vote"
+msgid_plural "%s votes"
+msgstr[0] "%s голос"
+msgstr[1] "%s голоса"
+msgstr[2] "%s голосов"
+msgstr[3] "%s голосов"
+
+msgid "Rating %s of 5"
+msgstr "Рейтинг %s из 5"

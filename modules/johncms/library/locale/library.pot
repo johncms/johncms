@@ -23,10 +23,10 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:32
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:44
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:70
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:52
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:62
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:88
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:120
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:49
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:59
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:85
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:116
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:30
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:68
 #: modules/johncms/library/src/Application/Controllers/TopController.php:31
@@ -48,7 +48,7 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:54
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:181
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:182
-#: modules/johncms/library/templates/public/articles.twig:54
+#: modules/johncms/library/templates/public/articles.twig:58
 #: modules/johncms/library/templates/public/components/section-card.twig:53
 msgid "Write Article"
 msgstr ""
@@ -90,7 +90,7 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:95
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:96
 #: modules/johncms/library/templates/public/index.twig:51
-#: modules/johncms/library/templates/public/sections.twig:57
+#: modules/johncms/library/templates/public/sections.twig:52
 msgid "Create Section"
 msgstr ""
 
@@ -103,13 +103,13 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:41
 #: modules/johncms/library/templates/public/article.twig:98
 #: modules/johncms/library/templates/public/article.twig:99
-#: modules/johncms/library/templates/public/articles.twig:57
+#: modules/johncms/library/templates/public/articles.twig:70
 #: modules/johncms/library/templates/public/components/section-card.twig:46
 #: modules/johncms/library/templates/public/components/section-delete.twig:37
 #: modules/johncms/library/templates/public/edit-article.twig:40
 #: modules/johncms/library/templates/public/premod.twig:40
 #: modules/johncms/library/templates/public/premod.twig:41
-#: modules/johncms/library/templates/public/sections.twig:65
+#: modules/johncms/library/templates/public/sections.twig:60
 msgid "Delete"
 msgstr ""
 
@@ -182,7 +182,7 @@ msgid "Edit Section"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:54
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:54
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:51
 msgid "Section does not exist"
 msgstr ""
 
@@ -239,7 +239,6 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:41
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:54
 #: modules/johncms/library/src/Application/Services/Hashtags.php:182
-#: modules/johncms/library/templates/public/articles.twig:43
 #: modules/johncms/library/templates/public/latest-comments.twig:13
 #: modules/johncms/library/templates/public/search.twig:55
 #: modules/johncms/library/templates/public/top.twig:25
@@ -415,7 +414,6 @@ msgid "Who added:"
 msgstr ""
 
 #: modules/johncms/library/templates/public/article.twig:65
-#: modules/johncms/library/templates/public/articles.twig:34
 #: modules/johncms/library/templates/public/components/article-row.twig:22
 msgid "Rating:"
 msgstr ""
@@ -433,9 +431,9 @@ msgid "Comments:"
 msgstr ""
 
 #: modules/johncms/library/templates/public/article.twig:92
-#: modules/johncms/library/templates/public/articles.twig:56
+#: modules/johncms/library/templates/public/articles.twig:63
 #: modules/johncms/library/templates/public/components/section-card.twig:42
-#: modules/johncms/library/templates/public/sections.twig:60
+#: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr ""
 
@@ -449,7 +447,35 @@ msgstr ""
 msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
 msgstr ""
 
-#: modules/johncms/library/templates/public/articles.twig:26
+#: modules/johncms/library/templates/public/articles.twig:24
+#: modules/johncms/library/templates/public/index.twig:20
+#: modules/johncms/library/templates/public/sections.twig:23
+msgid "%s article"
+msgid_plural "%s articles"
+msgstr[0] ""
+
+#: modules/johncms/library/templates/public/articles.twig:41
+#: modules/johncms/library/templates/public/new.twig:14
+#: modules/johncms/library/templates/public/premod.twig:48
+#: modules/johncms/library/templates/public/search.twig:47
+#: modules/johncms/library/templates/public/tags.twig:40
+msgid "Total"
+msgstr ""
+
+#: modules/johncms/library/templates/public/articles.twig:48
+#: modules/johncms/library/templates/public/sections.twig:43
+msgid "The section is empty"
+msgstr ""
+
+#: modules/johncms/library/templates/public/articles.twig:49
+msgid "Its articles will appear here."
+msgstr ""
+
+#: modules/johncms/library/templates/public/articles.twig:77
+msgid "Only the moderators write articles in this section."
+msgstr ""
+
+#: modules/johncms/library/templates/public/components/article-card.twig:17
 #: modules/johncms/library/templates/public/components/article-row.twig:14
 #: modules/johncms/library/templates/public/premod.twig:23
 #: modules/johncms/library/templates/public/search.twig:34
@@ -457,13 +483,10 @@ msgstr ""
 msgid "Author:"
 msgstr ""
 
-#: modules/johncms/library/templates/public/articles.twig:47
-#: modules/johncms/library/templates/public/new.twig:14
-#: modules/johncms/library/templates/public/premod.twig:48
-#: modules/johncms/library/templates/public/search.twig:47
-#: modules/johncms/library/templates/public/tags.twig:40
-msgid "Total"
-msgstr ""
+#: modules/johncms/library/templates/public/components/article-card.twig:25
+msgid "%s vote"
+msgid_plural "%s votes"
+msgstr[0] ""
 
 #: modules/johncms/library/templates/public/components/article-row.twig:11
 msgid "Section:"
@@ -517,6 +540,10 @@ msgstr ""
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section holds sections or articles. Deleting them cannot be undone."
+msgstr ""
+
+#: modules/johncms/library/templates/public/components/stars.twig:8
+msgid "Rating %s of 5"
 msgstr ""
 
 #: modules/johncms/library/templates/public/components/toolbar.twig:13
@@ -675,12 +702,6 @@ msgid "%s section"
 msgid_plural "%s sections"
 msgstr[0] ""
 
-#: modules/johncms/library/templates/public/index.twig:20
-#: modules/johncms/library/templates/public/sections.twig:24
-msgid "%s article"
-msgid_plural "%s articles"
-msgstr[0] ""
-
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
 msgstr ""
@@ -730,16 +751,12 @@ msgstr ""
 msgid "New Search"
 msgstr ""
 
-#: modules/johncms/library/templates/public/sections.twig:23
+#: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"
 msgid_plural "%s subsections"
 msgstr[0] ""
 
-#: modules/johncms/library/templates/public/sections.twig:48
-msgid "The section is empty"
-msgstr ""
-
-#: modules/johncms/library/templates/public/sections.twig:49
+#: modules/johncms/library/templates/public/sections.twig:44
 msgid "Its subsections will appear here."
 msgstr ""
 

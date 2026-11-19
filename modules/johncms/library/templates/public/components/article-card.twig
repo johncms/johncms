@@ -1,0 +1,29 @@
+{#
+    An article in a listing of the library. The title link stretches over the card; the links in
+    the line under it stay above that layer.
+
+    @var article array See LibraryArticleCards::present().
+#}
+<article class="card site-lib-article">
+    <div class="card-body">
+        <h2 class="site-lib-article__title"><a class="stretched-link" href="{{ article.url }}">{{ article.name }}</a></h2>
+        {% if article.announce %}<p class="site-lib-article__preview">{{ article.announce }}</p>{% endif %}
+        <div class="site-lib-article__meta">
+            {% if article.section %}
+                <a class="site-lib-article__section" href="{{ article.section.url }}">{{ article.section.name }}</a>
+                <span class="site-lib-article__sep" aria-hidden="true">·</span>
+            {% endif %}
+            <span>
+                {{ __('Author:') }}
+                {%- set profile = article.author_id ? profile_url(article.author_id) : null %}
+                {% if profile %}<a class="site-lib-article__author" href="{{ profile }}">{{ article.author }}</a>{% else %}<span class="site-lib-article__author">{{ article.author }}</span>{% endif %}
+            </span>
+            <span class="site-lib-article__sep" aria-hidden="true">·</span>
+            <span>{{ article.date }}</span>
+            <span class="site-lib-article__rating">
+                {% include '@library/public/components/stars.twig' with {rate: article.rate} only %}
+                <span class="site-lib-article__votes">{{ n__('%s vote', '%s votes', article.votes)|format(article.votes|format_number) }}</span>
+            </span>
+        </div>
+    </div>
+</article>

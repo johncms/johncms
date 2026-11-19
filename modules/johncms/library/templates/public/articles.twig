@@ -1,61 +1,80 @@
 {#
     A section that holds articles.
 
-    @param int     id
-    @param int     total
-    @param array[] articles
-    @param bool    admin
-    @param bool    moder_menu Whether the reader may add an article here.
-    @param ?Markup pagination
-    @param ?array  deletion     What the question before deleting the section asks, moderators only.
-    @param ?array  message      text, type: result of the last action, shown as a toast.
+    @var id         int
+    @var summary    string       Description of the section.
+    @var total      int          Published articles of the section.
+    @var articles   array[]      Cards of this page, see LibraryArticleCards::present().
+    @var can_write  bool         The visitor may write an article here.
+    @var closed     bool         A member who may not write here, to be told so.
+    @var can_manage bool         The visitor manages the sections.
+    @var deletion   array|null   What the question before deleting the section asks, moderators only.
+    @var pagination \Twig\Markup|null
+    @var message    array|null   text, type: result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
+
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block page_subtitle %}
+    <p class="site-page-heading__subtitle">
+        {% if summary %}<span>{{ summary }}</span>{% endif %}
+        <span class="site-page-stat">
+            <span class="site-page-stat__dot" aria-hidden="true"></span>
+            {{ n__('%s article', '%s articles', total)|format(total|format_number) }}
+        </span>
+    </p>
+{% endblock %}
 
 {% block content %}
     {% if message %}
         {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
     {% endif %}
-    {% if total %}
-        {% for article in articles %}
-            <div class="new_post-item without_avatar">
-                <a href="{{ article.url }}" class="post-title">{{ article.name }}</a>
-                <div class="post-body">{{ article.announce }}</div>
-                <div class="text-muted small d-flex align-items-center flex-wrap">
-                    <span class="pe-2">
-                        <span>{{ __('Author:') }}</span>&nbsp;
-                        {%- include '@library/public/components/uploader.twig' with {
-                            user_id: article.uploader_id,
-                            name: article.uploader,
-                            date: article.date
-                        } only -%},
-                    </span>
-                    <span class="d-flex align-items-center">
-                        <span class="pe-1">{{ __('Rating:') }}</span>
-                        {%- include '@library/public/components/rating.twig' with {rate: article.rate, votes: article.votes} only %}
-                    </span>
-                </div>
+    <div class="site-library">
+        {% if articles %}
+            <div class="site-library__list">
+                {% for article in articles %}
+                    {% include '@library/public/components/article-card.twig' with {article: article} only %}
+                {% endfor %}
             </div>
-        {% endfor %}
-    {% else %}
-        <div class="row">
-            <div class="col-md-5">
-                <div class="alert alert-info shadow border-0">{{ __('The list is empty') }}</div>
+            <div class="site-library__total">
+                <span class="site-library__total-label">{{ __('Total') }}:</span>
+                <span class="site-library__total-value">{{ total|format_number }}</span>
             </div>
-        </div>
-    {% endif %}
-    <div class="phdr">{{ __('Total') }}: {{ total }}</div>
-    {% if pagination %}
-        <div>{{ pagination }}</div>
-    {% endif %}
+            {% if pagination %}<div class="site-library__pagination">{{ pagination }}</div>{% endif %}
+        {% else %}
+            {% include '@theme/components/empty-state.twig' with {
+                icon: 'book-open',
+                title: __('The section is empty'),
+                description: __('Its articles will appear here.'),
+            } only %}
+        {% endif %}
 
-    {% if moder_menu %}
-        <div class="mt-3 d-flex flex-wrap gap-2">
-            <a href="/library/article/create?id={{ id }}" class="btn btn-primary">{{ __('Write Article') }}</a>
-            {% if admin %}
-                <a href="/library/section/{{ id }}/edit" class="btn btn-primary">{{ __('Edit') }}</a>
-                {% include '@library/public/components/section-delete.twig' with {section: deletion, label: __('Delete'), class: 'btn btn-danger'} only %}
-            {% endif %}
-        </div>
-    {% endif %}
+        {% if can_write or can_manage %}
+            <div class="site-library__manage">
+                <div class="site-library__manage-group">
+                    {% if can_write %}
+                        <a class="btn btn-primary btn-sm" href="/library/article/create?id={{ id }}">
+                            {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %} {{ __('Write Article') }}
+                        </a>
+                    {% endif %}
+                    {% if can_manage %}
+                        <a class="btn btn-outline-secondary btn-sm" href="/library/section/{{ id }}/edit">
+                            {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Edit') }}
+                        </a>
+                    {% endif %}
+                </div>
+                {% if can_manage %}
+                    {% include '@library/public/components/section-delete.twig' with {
+                        section: deletion,
+                        label: __('Delete'),
+                        class: 'btn btn-outline-danger btn-sm',
+                        icon: 'trash-2',
+                    } only %}
+                {% endif %}
+            </div>
+        {% elseif closed %}
+            <p class="site-library__note">{{ __('Only the moderators write articles in this section.') }}</p>
+        {% endif %}
+    </div>
 {% endblock %}

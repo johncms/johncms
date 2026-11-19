@@ -195,6 +195,16 @@
       ),
       'The section is empty' => 'Раздел пуст',
       'Its subsections will appear here.' => 'Здесь появятся его подразделы.',
+      'Its articles will appear here.' => 'Здесь появятся его статьи.',
+      'Only the moderators write articles in this section.' => 'В этом разделе писать статьи могут только модераторы.',
+      '%s vote' => 
+      array (
+        0 => '%s голос',
+        1 => '%s голоса',
+        2 => '%s голосов',
+        3 => '%s голосов',
+      ),
+      'Rating %s of 5' => 'Рейтинг %s из 5',
     ),
   ),
 );

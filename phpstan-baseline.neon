@@ -1131,7 +1131,7 @@ parameters:
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$description\.$#'
 			identifier: property.notFound
-			count: 1
+			count: 2
 			path: modules/johncms/library/src/Application/Controllers/SectionController.php
 
 		-
@@ -1155,6 +1155,12 @@ parameters:
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$user_add\.$#'
 			identifier: property.notFound
+			count: 1
+			path: modules/johncms/library/src/Application/Controllers/SectionController.php
+
+		-
+			message: '#^Parameter \#1 \$articles of method Johncms\\Modules\\Library\\Application\\View\\LibraryArticleCards\:\:present\(\) expects iterable\<Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\>, Illuminate\\Support\\Collection\<int, stdClass\> given\.$#'
+			identifier: argument.type
 			count: 1
 			path: modules/johncms/library/src/Application/Controllers/SectionController.php
 

@@ -50,4 +50,12 @@ interface LibraryTextRepositoryInterface
      * @return list<int>
      */
     public function getUnpublishedIds(): array;
+
+    /**
+     * The average score of each article, rounded down to half a star, and the number of votes.
+     *
+     * @param list<int> $ids
+     * @return array<int, array{rate: float, votes: int}> Only the articles that have votes.
+     */
+    public function ratings(array $ids): array;
 }

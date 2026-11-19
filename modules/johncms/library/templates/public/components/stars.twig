@@ -1,0 +1,15 @@
+{#
+    The average score of an article as five stars, half of one filled for half a point.
+
+    @var rate float From 0 to 5, at half point granularity.
+    @var size int  Of one star, in pixels; 12 by default.
+#}
+{% set size = size|default(12) %}
+<span class="site-lib-stars" role="img" aria-label="{{ __('Rating %s of 5')|format(rate) }}" title="{{ __('Rating %s of 5')|format(rate) }}">
+    {%- for star in 1..5 -%}
+        <span class="site-lib-stars__star{{ rate >= star ? ' site-lib-stars__star--full' : (rate >= star - 0.5 ? ' site-lib-stars__star--half') }}">
+            {%- include '@theme/components/icon.twig' with {name: 'star', size: size} only -%}
+            <span class="site-lib-stars__on">{% include '@theme/components/icon.twig' with {name: 'star', size: size} only %}</span>
+        </span>
+    {%- endfor -%}
+</span>
