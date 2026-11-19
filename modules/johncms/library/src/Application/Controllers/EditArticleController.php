@@ -104,10 +104,21 @@ final readonly class EditArticleController
             ], $rules);
 
             if ($result->isValid()) {
-                $this->save($request, $article, $values, $textEditable, $isModerator);
-                $this->messages->add(__('Changes saved successfully.'));
+                $coverSaved = $this->save($request, $article, $values, $textEditable, $isModerator);
+                $article->refresh();
+                $visible = $isModerator || (bool) $article->premod;
 
-                return new RedirectResponse($this->articlePathService->getArticleUrl($article->refresh()));
+                if (! $coverSaved) {
+                    $this->messages->add(__('The changes are saved, but the cover could not be uploaded.'), 'warning');
+                } else {
+                    $this->messages->add($visible ? __('Changes saved successfully.') : __('Changes saved. The article is shown once a moderator publishes it.'));
+                }
+
+                // An article waiting for moderation is seen by the moderators only: its author goes
+                // back to its section.
+                return new RedirectResponse($visible
+                    ? $this->articlePathService->getArticleUrl($article)
+                    : ($sections->has((int) $article->cat_id) ? $sections->url((int) $article->cat_id) : '/library/'));
             }
             $errors = $result->getErrors();
         }
@@ -144,8 +155,11 @@ final readonly class EditArticleController
         ];
     }
 
-    /** @param array{name: string, announce: string, text: string, tags: string, comments: bool, section_id: int, published: bool, views: int} $values */
-    private function save(Request $request, LibraryText $article, array $values, bool $textEditable, bool $isModerator): void
+    /**
+     * @param array{name: string, announce: string, text: string, tags: string, comments: bool, section_id: int, published: bool, views: int} $values
+     * @return bool Whether the cover sent with the form, if any, was stored.
+     */
+    private function save(Request $request, LibraryText $article, array $values, bool $textEditable, bool $isModerator): bool
     {
         $id = (int) $article->getKey();
         $name = mb_substr($values['name'], 0, 100);
@@ -181,9 +195,11 @@ final readonly class EditArticleController
             try {
                 Utils::imageUpload($id, $image);
             } catch (Throwable) {
-                $this->messages->add(__('The changes are saved, but the cover could not be uploaded.'), 'warning');
+                return false;
             }
         }
+
+        return true;
     }
 
     private function isSectionOfArticles(LibrarySectionTree $sections, int $id): bool

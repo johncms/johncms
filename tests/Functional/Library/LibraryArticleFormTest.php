@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Library;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
+use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
@@ -91,5 +92,42 @@ final class LibraryArticleFormTest extends FunctionalTestCase
         $this->postForm('/library/article/' . $article . '/edit', ['name' => 'Old', 'text' => '<p>Old</p>', 'section_id' => $folder, 'published' => '1'], $moderator);
 
         self::assertSame($section, (int) Capsule::table('library_texts')->where('id', $article)->value('cat_id'));
+    }
+
+    public function testTheAuthorOfAnArticleWaitingForModerationGoesBackToItsSection(): void
+    {
+        $author = FunctionalUserFactory::create();
+        $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf', 'user_add' => 1]);
+        $article = Fixture::insert('library_texts', ['cat_id' => $section, 'name' => 'Draft', 'text' => '<p>Old</p>', 'premod' => 0, 'uploader_id' => $author->id]);
+
+        $sent = $this->postForm('/library/article/' . $article . '/edit', ['name' => 'Draft', 'text' => '<p>New</p>'], $author);
+
+        self::assertSame('/library/shelf/', $sent->headers->get('Location'));
+        self::assertStringContainsString('data-toast="success"', (string) $this->handleRequest('/library/shelf/', cookies: $this->actingAs($author))->getContent());
+    }
+
+    public function testACoverThatFailsToUploadIsReportedAfterSaving(): void
+    {
+        $moderator = FunctionalUserFactory::createSupervisor();
+        $section = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => 'shelf']);
+        $article = Fixture::insert('library_texts', ['cat_id' => $section, 'name' => 'Old', 'slug' => 'old', 'text' => '<p>Old</p>', 'premod' => 1]);
+        $broken = tempnam(sys_get_temp_dir(), 'cover');
+        file_put_contents($broken, 'not a picture');
+
+        try {
+            $sent = $this->handleRequest(
+                '/library/article/' . $article . '/edit',
+                'POST',
+                $this->withCsrfToken(['name' => 'Old', 'text' => '<p>Old</p>', 'section_id' => $section, 'published' => '1']),
+                cookies: $this->actingAs($moderator),
+                files: ['image' => new UploadedFile($broken, 'cover.png', 'image/png', null, true)],
+            );
+        } finally {
+            @unlink($broken);
+        }
+
+        $page = (string) $this->handleRequest((string) $sent->headers->get('Location'), cookies: $this->actingAs($moderator))->getContent();
+        self::assertStringContainsString('data-toast="warning"', $page);
+        self::assertStringNotContainsString('data-toast="success"', $page);
     }
 }

@@ -270,6 +270,7 @@
       'What a section holds is chosen while it is empty.' => 'Тип раздела выбирается, пока он пуст.',
       'Members write articles here' => 'Участники могут писать сюда статьи',
       'For a section of articles; a moderator publishes what they write.' => 'Для раздела со статьями; написанное публикует модератор.',
+      'Changes saved. The article is shown once a moderator publishes it.' => 'Изменения сохранены. Статья появится, когда её опубликует модератор.',
     ),
   ),
 );

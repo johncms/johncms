@@ -1060,3 +1060,6 @@ msgstr "Участники могут писать сюда статьи"
 
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "Для раздела со статьями; написанное публикует модератор."
+
+msgid "Changes saved. The article is shown once a moderator publishes it."
+msgstr "Изменения сохранены. Статья появится, когда её опубликует модератор."
