@@ -81,23 +81,33 @@ final readonly class ArticleController
 
         $pages = $this->textRenderer->splitIntoPages((string) $article->text);
 
-        // One text page per page of this pagination; the discussion pages by its own parameter.
+        // One text page per page of this pagination. The discussion is under the last one and pages by
+        // its own parameter there.
         $parts = $this->paginationFactory->create(total: count($pages), perPage: 1, pageParamName: self::PART);
+        $redirectUrl = $this->paginationGuard->redirectUrl($parts);
+        if ($redirectUrl !== null) {
+            redirect($redirectUrl);
+        }
+        $part = $parts->getCurrentPage();
         $comments = $this->discussion->pagination($subject);
-        foreach ([$parts, $comments] as $pagination) {
-            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+        $isLastPart = $part === count($pages);
+        if ($isLastPart) {
+            $redirectUrl = $this->paginationGuard->redirectUrl($comments);
             if ($redirectUrl !== null) {
                 redirect($redirectUrl);
             }
         }
-        $part = $parts->getCurrentPage();
 
         $pageTitle = (string) $article->name;
-        $meta = new PageMeta($pageTitle . ' — ' . __('Library'), max($part, $comments->getCurrentPage()));
-        $discussion = $this->discussion->data($subject, $comments) + ['titled' => true];
+        $meta = new PageMeta($pageTitle . ' — ' . __('Library'), $isLastPart ? max($part, $comments->getCurrentPage()) : $part);
+        $discussion = $isLastPart ? $this->discussion->data($subject, $comments) + ['titled' => true] : null;
 
         // The live list asks for a page of the discussion: the article is not read again.
         if ($request->isXmlHttpRequest()) {
+            if ($discussion === null) {
+                pageNotFound();
+            }
+
             return new ViewResponse('@library/public/comments-live.twig', ['title' => $meta->title, 'discussion' => $discussion]);
         }
 
@@ -143,6 +153,10 @@ final readonly class ArticleController
             'can_edit'    => $isModerator || $isOwner,
             'can_delete'  => $isModerator,
             'discussion'  => $discussion,
+            'comments'    => [
+                'count' => $comments->getTotal(),
+                'url'   => ($isLastPart ? '' : $subject->embeddedIn) . '#comments',
+            ],
             'message'     => $this->messages->pull(),
         ]);
     }

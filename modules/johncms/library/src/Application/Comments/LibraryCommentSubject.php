@@ -7,6 +7,8 @@ namespace Johncms\Modules\Library\Application\Comments;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Comments\CommentSubjectDTO;
 use Johncms\Comments\CommentSubjectInterface;
+use Johncms\Modules\Library\Application\Controllers\ArticleController;
+use Johncms\Modules\Library\Application\Services\ArticleTextRenderer;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
@@ -14,8 +16,8 @@ use Johncms\Modules\Library\Application\Services\Tree;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 
 /**
- * An article of the library, discussed through the comments of the core under the article itself;
- * the address of the discussion leads there.
+ * An article of the library, discussed through the comments of the core under the last page of its
+ * text, where the reader ends; the address of the discussion and every action in it lead there.
  *
  * An article awaiting moderation is discussed by the moderators only. The one who uploaded it
  * removes the comments under it; the ban of the library closes its discussions too. An article
@@ -33,6 +35,7 @@ final readonly class LibraryCommentSubject implements CommentSubjectInterface
         private LibraryTextRepositoryInterface $articles,
         private LibraryArticlePathService $articlePaths,
         private LibraryCategoryPathService $categoryPaths,
+        private ArticleTextRenderer $textRenderer,
     ) {
     }
 
@@ -67,7 +70,7 @@ final readonly class LibraryCommentSubject implements CommentSubjectInterface
                 ...$this->sections((int) $article->getAttribute('cat_id')),
                 ['name' => $name, 'url' => $url],
             ],
-            embeddedIn: $url,
+            embeddedIn: $this->lastPartUrl($url, (string) $article->getAttribute('text')),
         );
     }
 
@@ -84,6 +87,14 @@ final readonly class LibraryCommentSubject implements CommentSubjectInterface
     public function discussionViewed(CommentSubjectDTO $subject): void
     {
         // Nothing is marked as unread for the uploader of an article.
+    }
+
+    /** The page of the text the discussion is shown under. */
+    public function lastPartUrl(string $articleUrl, string $text): string
+    {
+        $parts = $this->textRenderer->countPages($text);
+
+        return $parts > 1 ? $articleUrl . '?' . ArticleController::PART . '=' . $parts : $articleUrl;
     }
 
     /**

@@ -298,6 +298,10 @@ final readonly class CommentsController
     {
         $url = $object->embeddedIn !== '' ? $object->embeddedIn : $object->discussionUrl;
 
-        return $page > 1 ? $url . '?page=' . $page : $url;
+        if ($page <= 1) {
+            return $url;
+        }
+
+        return $url . (str_contains($url, '?') ? '&' : '?') . 'page=' . $page;
     }
 }

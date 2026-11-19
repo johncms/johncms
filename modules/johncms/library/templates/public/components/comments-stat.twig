@@ -3,8 +3,9 @@
     live list of the discussion, so it follows a comment added or deleted below.
 
     @var count int
+    @var url   string Where the discussion is: below on the last page of the text, there on the others.
 #}
 <span class="site-lib-about__value" data-live-list-region="comments-stat">
-    <a class="site-lib-about__strong site-lib-about__link" href="#comments">{{ count|format_number }}</a>
+    <a class="site-lib-about__strong site-lib-about__link" href="{{ url }}">{{ count|format_number }}</a>
     <span class="site-lib-about__dim">{{ __('go to the discussion') }} ↓</span>
 </span>

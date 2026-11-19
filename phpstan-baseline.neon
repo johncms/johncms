@@ -909,7 +909,7 @@ parameters:
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$cat_id\.$#'
 			identifier: property.notFound
-			count: 4
+			count: 6
 			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
 
 		-
@@ -933,7 +933,7 @@ parameters:
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$premod\.$#'
 			identifier: property.notFound
-			count: 2
+			count: 3
 			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
 
 		-

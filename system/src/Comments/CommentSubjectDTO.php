@@ -23,7 +23,7 @@ final readonly class CommentSubjectDTO
      * @param list<array{name: string, url: string}>  $breadcrumbs   The way to the object, the object included, as plain text; the discussion adds itself.
      * @param string                                  $description   For the meta description of the discussion.
      * @param CommentWordingDTO|null                  $wording       What the discussion calls itself; null for comments.
-     * @param string                                  $embeddedIn    Address of the page of the module that shows the discussion within itself; empty when the discussion has a page of its own.
+     * @param string                                  $embeddedIn    Address of the page of the module that shows the discussion within itself, its query included; empty when the discussion has a page of its own.
      * @param bool                                    $moderator     Whether the current visitor moderates this discussion by a permission of the module, besides the moderators of all comments.
      * @param bool                                    $authorCanDelete Whether the author removes their own comment.
      */

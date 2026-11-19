@@ -8,7 +8,8 @@
     @var user_vote  int|null   The score the member gave, -1 before voting; null when the visitor may not vote.
     @var can_edit   bool
     @var can_delete bool
-    @var discussion array      The variables of the discussion (CommentDiscussionView), shown under the article.
+    @var discussion array|null The variables of the discussion (CommentDiscussionView), under the last page of the text only.
+    @var comments   array      count, url — the number of comments and where the discussion is.
     @var message    array|null text, type: result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
@@ -101,7 +102,7 @@
                     <dd class="site-lib-about__value"><span class="site-lib-about__strong">{{ article.views|format_number }}</span></dd>
 
                     <dt>{% include '@theme/components/icon.twig' with {name: 'message-square', size: 11} only %} {{ __('Comments') }}</dt>
-                    <dd>{% include '@library/public/components/comments-stat.twig' with {count: discussion.total} only %}</dd>
+                    <dd>{% include '@library/public/components/comments-stat.twig' with {count: comments.count, url: comments.url} only %}</dd>
 
                     {% if article.tags %}
                         <dt>{% include '@theme/components/icon.twig' with {name: 'tag', size: 11} only %} {{ __('Tags') }}</dt>
@@ -118,6 +119,8 @@
             </div>
         </section>
 
-        {% include '@theme/components/comments/discussion.twig' with discussion only %}
+        {% if discussion %}
+            {% include '@theme/components/comments/discussion.twig' with discussion only %}
+        {% endif %}
     </div>
 {% endblock %}

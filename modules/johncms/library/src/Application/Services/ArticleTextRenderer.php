@@ -61,6 +61,12 @@ final readonly class ArticleTextRenderer
         return $pages !== [] ? $pages : [''];
     }
 
+    /** How many pages the text takes; a short one is not parsed. */
+    public function countPages(string $html): int
+    {
+        return mb_strlen($html) <= self::PAGE_SIZE ? 1 : count($this->splitIntoPages($html));
+    }
+
     /**
      * Sanitizes and prepares a page fragment for output. The result is markup by contract: it has
      * been through the sanitizer, so a template prints it as it is.

@@ -139,11 +139,24 @@ final class LibraryDiscussionTest extends FunctionalTestCase
         $this->comment(FunctionalUserFactory::create()->id);
 
         $second = (string) $this->handleRequest($this->articleUrl() . '?part=2')->getContent();
+        $last = (string) $this->handleRequest($this->articleUrl() . '?part=3')->getContent();
+        $sent = $this->postForm($this->url(), ['text' => '<p>From the end</p>'], FunctionalUserFactory::create());
 
         self::assertStringContainsString('<p>second ', $second);
         self::assertStringNotContainsString('<p>first ', $second);
-        self::assertStringContainsString('?part=3', $second);
-        self::assertStringContainsString('A comment', $second);
+        // The discussion is under the last page, and a page of the text leads to it.
+        self::assertStringNotContainsString('data-comment-form', $second);
+        self::assertStringContainsString('href="' . $this->articleUrl() . '?part=3#comments"', $second);
+        self::assertStringContainsString('A comment', $last);
+        // An action in the discussion comes back to the page of the text it was taken on.
+        self::assertStringStartsWith($this->articleUrl() . '?part=3', (string) $sent->headers->get('Location'));
+
+        // A later page of the discussion joins the page of the text in the query.
+        for ($i = 0; $i < 30; $i++) {
+            $this->comment(FunctionalUserFactory::create()->id);
+        }
+        $later = $this->postForm($this->url(), ['text' => '<p>Late</p>'], FunctionalUserFactory::create());
+        self::assertMatchesRegularExpression('#^' . preg_quote($this->articleUrl(), '#') . '\?part=3&page=\d+\#comment-\d+$#', (string) $later->headers->get('Location'));
     }
 
     public function testTheOldCommentsMoveIntoTheCore(): void

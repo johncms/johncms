@@ -7,4 +7,4 @@
     @var discussion array  The variables of the discussion (CommentDiscussionView).
 #}
 {% include '@theme/pages/comments-live.twig' with discussion|merge({title: title}) only %}
-{% include '@library/public/components/comments-stat.twig' with {count: discussion.total} only %}
+{% include '@library/public/components/comments-stat.twig' with {count: discussion.total, url: '#comments'} only %}
