@@ -196,3 +196,24 @@ msgstr "Обработано"
 
 msgid "Back to messages"
 msgstr "Назад к обращениям"
+
+msgid "No contacts yet"
+msgstr "Контактов пока нет"
+
+msgid "The ways to reach the site will appear here."
+msgstr "Здесь появятся способы связаться с сайтом."
+
+msgid "How to reach us"
+msgstr "Как с нами связаться"
+
+msgid "Write to us"
+msgstr "Напишите нам"
+
+msgid "We reply to the e-mail you give."
+msgstr "Ответим на e-mail, который вы укажете."
+
+msgid "The name of your account."
+msgstr "Имя вашей учётной записи."
+
+msgid "From 10 to 5000 characters."
+msgstr "От 10 до 5000 символов."

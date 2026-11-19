@@ -1,136 +1,176 @@
 {#
-    @param ContactPageDTO       contacts       Contact information for the current language.
-    @param string               form_action
-    @param array                form_data      Values the visitor has entered.
-    @param array                errors         Validation messages, keyed by field.
-    @param list<FormConsentDTO> consents       Consents the form asks for.
-    @param bool                 show_captcha
-    @param ?\Johncms\Captcha\CaptchaChallenge captcha The verification, or null when none is asked for.
-    @param string               honeypot_field Name of the field a bot is expected to fill.
-    @param string               message        Flash message about the last submission.
+    The contacts of the site and the feedback form: the form in the main column, the ways to reach
+    the site beside it.
+
+    @var contacts       \Johncms\Modules\Contacts\Application\DTO\ContactPageDTO Contact information for the current language.
+    @var form_action    string
+    @var form_data      array  Values the visitor has entered.
+    @var errors         array  Validation messages, keyed by field.
+    @var consents       list<\Johncms\Modules\Consent\Application\DTO\FormConsentDTO> Consents the form asks for.
+    @var show_captcha   bool
+    @var captcha        \Johncms\Captcha\CaptchaChallenge|null The verification, or null when none is asked for.
+    @var honeypot_field string Name of the field a bot is expected to fill.
+    @var message        string|null Result of the last submission, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% macro row(icon, label) %}
+    <dt class="site-contacts__label">
+        <span class="site-contacts__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: icon, size: 16} only %}</span>
+        {{ label }}
+    </dt>
+{% endmacro %}
+
+{% block content_class %}site-content--contained site-content--wide{% endblock %}
+
+{% block page_subtitle %}
+    {% if contacts.text %}
+        <p class="site-page-heading__subtitle"><span>{{ contacts.text|nl2br }}</span></p>
+    {% endif %}
+{% endblock %}
+
 {% block content %}
     {% if message|default('') %}
-        <div class="alert alert-success">{{ message }}</div>
+        {% include '@theme/components/toast.twig' with {message: message} only %}
     {% endif %}
 
-    {% if contacts.text %}
-        <div class="mb-3">{{ contacts.text|nl2br }}</div>
-    {% endif %}
+    {% if not contacts.hasContactInfo and not contacts.formEnabled %}
+        {% include '@theme/components/empty-state.twig' with {
+            icon: 'mail',
+            title: __('No contacts yet'),
+            description: __('The ways to reach the site will appear here.'),
+        } only %}
+    {% else %}
+        <div class="site-contacts{{ contacts.formEnabled and contacts.hasContactInfo ? ' site-contacts--split' }}">
+            {% if contacts.hasContactInfo %}
+                <aside class="card site-contacts__card site-contacts__info" aria-labelledby="contacts-info-title" itemscope itemtype="https://schema.org/Organization">
+                    <div class="card-body">
+                        <h2 class="site-contacts__title" id="contacts-info-title">{{ __('How to reach us') }}</h2>
+                        <dl class="site-contacts__list">
+                            {% import _self as contact %}
 
-    {% if contacts.hasContactInfo %}
-        <div class="card mb-3" itemscope itemtype="https://schema.org/Organization">
-            <div class="card-body">
-                <dl class="row mb-0">
-                    {% if contacts.email %}
-                        <dt class="col-sm-3">{{ __('E-mail') }}</dt>
-                        <dd class="col-sm-9">
-                            <a href="mailto:{{ contacts.email }}" itemprop="email">{{ contacts.email }}</a>
-                        </dd>
-                    {% endif %}
+                            {% if contacts.email %}
+                                <div class="site-contacts__item">
+                                    {{ contact.row('mail', __('E-mail')) }}
+                                    <dd class="site-contacts__value"><a href="mailto:{{ contacts.email }}" itemprop="email">{{ contacts.email }}</a></dd>
+                                </div>
+                            {% endif %}
+                            {% if contacts.phone %}
+                                <div class="site-contacts__item">
+                                    {{ contact.row('phone', __('Phone')) }}
+                                    <dd class="site-contacts__value"><a href="tel:{{ contacts.phoneHref }}" itemprop="telephone">{{ contacts.phone }}</a></dd>
+                                </div>
+                            {% endif %}
+                            {% if contacts.address %}
+                                <div class="site-contacts__item">
+                                    {{ contact.row('map-pin', __('Address')) }}
+                                    <dd class="site-contacts__value" itemprop="address">{{ contacts.address|nl2br }}</dd>
+                                </div>
+                            {% endif %}
+                            {% if contacts.workingHours %}
+                                <div class="site-contacts__item">
+                                    {{ contact.row('clock', __('Working hours')) }}
+                                    <dd class="site-contacts__value">{{ contacts.workingHours|nl2br }}</dd>
+                                </div>
+                            {% endif %}
+                        </dl>
+                        {% if contacts.socials is not empty %}
+                            <div class="site-contacts__socials">
+                                <h3 class="site-contacts__subtitle">{{ __('We are on the web') }}</h3>
+                                <div class="site-contacts__chips">
+                                    {% for social in contacts.socials %}
+                                        <a class="site-chip" href="{{ social.url }}" rel="noopener noreferrer nofollow" target="_blank" itemprop="sameAs">
+                                            {% include '@theme/components/icon.twig' with {name: 'external-link', size: 12} only %} {{ social.title }}
+                                        </a>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        {% endif %}
+                    </div>
+                </aside>
+            {% endif %}
 
-                    {% if contacts.phone %}
-                        <dt class="col-sm-3">{{ __('Phone') }}</dt>
-                        <dd class="col-sm-9">
-                            <a href="tel:{{ contacts.phoneHref }}" itemprop="telephone">{{ contacts.phone }}</a>
-                        </dd>
-                    {% endif %}
+            {% if contacts.formEnabled %}
+                <section class="card site-contacts__card site-contacts__form" aria-labelledby="contacts-form-title">
+                    <div class="card-body">
+                        <h2 class="site-contacts__title" id="contacts-form-title">{{ __('Write to us') }}</h2>
+                        <p class="site-contacts__note">{{ __('We reply to the e-mail you give.') }}</p>
 
-                    {% if contacts.address %}
-                        <dt class="col-sm-3">{{ __('Address') }}</dt>
-                        <dd class="col-sm-9" itemprop="address">{{ contacts.address|nl2br }}</dd>
-                    {% endif %}
+                        {% if errors._form is defined %}
+                            {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: errors._form|join(' ')} only %}
+                        {% endif %}
+                        {% if errors[honeypot_field] is defined %}
+                            {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: __('Wrong data')} only %}
+                        {% endif %}
 
-                    {% if contacts.workingHours %}
-                        <dt class="col-sm-3">{{ __('Working hours') }}</dt>
-                        <dd class="col-sm-9">{{ contacts.workingHours|nl2br }}</dd>
-                    {% endif %}
+                        <form method="post" action="{{ form_action }}">
+                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
 
-                    {% if contacts.socials is not empty %}
-                        <dt class="col-sm-3">{{ __('We are on the web') }}</dt>
-                        <dd class="col-sm-9 mb-0">
-                            {% for social in contacts.socials %}
-                                <a href="{{ social.url }}" class="me-2" rel="noopener noreferrer nofollow" target="_blank" itemprop="sameAs">{{ social.title }}</a>
-                            {% endfor %}
-                        </dd>
-                    {% endif %}
-                </dl>
-            </div>
+                            <div class="site-contacts__row">
+                                <div class="site-contacts__field">
+                                    <label class="form-label" for="contact-name">{{ __('Your name') }}</label>
+                                    {% if app.user.isValid %}
+                                        <input type="text" class="form-control" id="contact-name" value="{{ form_data.name }}" readonly aria-describedby="contact-name-hint">
+                                        <div class="form-text" id="contact-name-hint">{{ __('The name of your account.') }}</div>
+                                    {% else %}
+                                        <input type="text" class="form-control{{ errors.name is defined ? ' is-invalid' }}" name="name" id="contact-name"
+                                               maxlength="50" required autocomplete="name" value="{{ form_data.name }}"
+                                               {%- if errors.name is defined %} aria-describedby="contact-name-errors"{% endif %}>
+                                        {% if errors.name is defined %}<div class="invalid-feedback d-block" id="contact-name-errors">{{ errors.name|join(' ') }}</div>{% endif %}
+                                    {% endif %}
+                                </div>
+                                <div class="site-contacts__field">
+                                    <label class="form-label" for="contact-email">{{ __('E-mail for reply') }}</label>
+                                    <input type="email" class="form-control{{ errors.email is defined ? ' is-invalid' }}" name="email" id="contact-email"
+                                           required autocomplete="email" value="{{ form_data.email }}"
+                                           {%- if errors.email is defined %} aria-describedby="contact-email-errors"{% endif %}>
+                                    {% if errors.email is defined %}<div class="invalid-feedback d-block" id="contact-email-errors">{{ errors.email|join(' ') }}</div>{% endif %}
+                                </div>
+                            </div>
+
+                            <div class="site-contacts__field">
+                                <label class="form-label" for="contact-message">{{ __('Message') }}</label>
+                                <textarea class="form-control{{ errors.message is defined ? ' is-invalid' }}" name="message" id="contact-message" rows="7"
+                                          minlength="10" maxlength="5000" required aria-describedby="contact-message-hint{{ errors.message is defined ? ' contact-message-errors' }}">{{ form_data.message }}</textarea>
+                                <div class="form-text" id="contact-message-hint">{{ __('From 10 to 5000 characters.') }}</div>
+                                {% if errors.message is defined %}<div class="invalid-feedback d-block" id="contact-message-errors">{{ errors.message|join(' ') }}</div>{% endif %}
+                            </div>
+
+                            {# Filled by bots only: hidden from the eye and from screen readers. #}
+                            <div class="site-contacts__trap" aria-hidden="true">
+                                <label for="{{ honeypot_field }}">{{ __('Leave this field empty') }}</label>
+                                <input type="text" name="{{ honeypot_field }}" id="{{ honeypot_field }}" tabindex="-1" autocomplete="off" value="">
+                            </div>
+
+                            {% if show_captcha and captcha %}
+                                <div class="site-contacts__field">
+                                    {% include '@theme/components/captcha.twig' with {captcha: captcha, errors: errors.code|default([])} only %}
+                                </div>
+                            {% endif %}
+
+                            {% if consents is not empty %}
+                                <div class="site-contacts__field">
+                                    {% for consent in consents %}
+                                        {% set field = 'consent_' ~ consent.id %}
+                                        {% include '@theme/components/consent-checkbox.twig' with {
+                                            consent: consent,
+                                            field: field,
+                                            checked: form_data[field]|default('') == '1',
+                                            errors: errors[field]|default([])
+                                        } only %}
+                                    {% endfor %}
+                                </div>
+                            {% endif %}
+
+                            <div class="site-contacts__actions">
+                                <button type="submit" name="submit" value="1" class="btn btn-primary">
+                                    {% include '@theme/components/icon.twig' with {name: 'send', size: 14} only %} {{ __('Send') }}
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </section>
+            {% endif %}
         </div>
-    {% endif %}
-
-    {% if contacts.formEnabled %}
-        <h4>{{ __('Feedback form') }}</h4>
-
-        <form method="post" action="{{ form_action }}">
-            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-
-            <div class="form-group">
-                <label for="name">{{ __('Your name') }}</label>
-                <input type="text"
-                       class="form-control {{ errors.name is defined ? 'is-invalid' }}"
-                       name="name"
-                       id="name"
-                       maxlength="50"
-                       required
-                       value="{{ form_data.name|default('') }}">
-                {% include '@theme/components/field-errors.twig' with {errors: errors.name|default([])} only %}
-            </div>
-
-            <div class="form-group">
-                <label for="email">{{ __('E-mail for reply') }}</label>
-                <input type="email"
-                       class="form-control {{ errors.email is defined ? 'is-invalid' }}"
-                       name="email"
-                       id="email"
-                       required
-                       value="{{ form_data.email|default('') }}">
-                {% include '@theme/components/field-errors.twig' with {errors: errors.email|default([])} only %}
-            </div>
-
-            <div class="form-group">
-                <label for="message">{{ __('Message') }}</label>
-                <textarea class="form-control {{ errors.message is defined ? 'is-invalid' }}"
-                          name="message"
-                          id="message"
-                          rows="6"
-                          required>{{ form_data.message|default('') }}</textarea>
-                {% include '@theme/components/field-errors.twig' with {errors: errors.message|default([])} only %}
-            </div>
-
-            <div style="position: absolute; left: -9999px;" aria-hidden="true">
-                <label for="{{ honeypot_field }}">{{ __('Leave this field empty') }}</label>
-                <input type="text" name="{{ honeypot_field }}" id="{{ honeypot_field }}" tabindex="-1" autocomplete="off" value="">
-            </div>
-
-            {% if show_captcha and captcha %}
-                {% include '@theme/components/captcha.twig' with {captcha: captcha, errors: errors.code|default([])} only %}
-            {% endif %}
-
-            {% for consent in consents %}
-                {% set field = 'consent_' ~ consent.id %}
-                {% include '@theme/components/consent-checkbox.twig' with {
-                    consent: consent,
-                    field: field,
-                    checked: form_data[field]|default('') == '1',
-                    errors: errors[field]|default([])
-                } only %}
-            {% endfor %}
-
-            {% if errors._form is defined %}
-                <div class="alert alert-danger">
-                    {% for error in errors._form %}
-                        {{ error }}{% if not loop.last %}<br>{% endif %}
-                    {% endfor %}
-                </div>
-            {% endif %}
-            {% if errors[honeypot_field] is defined %}
-                <div class="alert alert-danger">{{ __('Wrong data') }}</div>
-            {% endif %}
-
-            <input type="submit" name="submit" class="btn btn-primary" value="{{ __('Send') }}">
-        </form>
     {% endif %}
 {% endblock %}

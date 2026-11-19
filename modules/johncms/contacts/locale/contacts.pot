@@ -58,12 +58,12 @@ msgid "Changes saved successfully"
 msgstr ""
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:150
-#: modules/johncms/contacts/templates/public/index.twig:42
+#: modules/johncms/contacts/templates/public/index.twig:66
 msgid "Address"
 msgstr ""
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:151
-#: modules/johncms/contacts/templates/public/index.twig:47
+#: modules/johncms/contacts/templates/public/index.twig:72
 msgid "Working hours"
 msgstr ""
 
@@ -119,7 +119,7 @@ msgstr ""
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:31
 #: modules/johncms/contacts/templates/admin/message.twig:51
 #: modules/johncms/contacts/templates/admin/results.twig:23
-#: modules/johncms/contacts/templates/public/index.twig:94
+#: modules/johncms/contacts/templates/public/index.twig:132
 msgid "Message"
 msgstr ""
 
@@ -136,7 +136,7 @@ msgstr ""
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:39
 #: modules/johncms/contacts/templates/admin/message.twig:66
-#: modules/johncms/contacts/templates/public/index.twig:28
+#: modules/johncms/contacts/templates/public/index.twig:54
 msgid "E-mail"
 msgstr ""
 
@@ -205,12 +205,11 @@ msgid "Public e-mail"
 msgstr ""
 
 #: modules/johncms/contacts/templates/admin/settings.twig:75
-#: modules/johncms/contacts/templates/public/index.twig:35
+#: modules/johncms/contacts/templates/public/index.twig:60
 msgid "Phone"
 msgstr ""
 
 #: modules/johncms/contacts/templates/admin/settings.twig:85
-#: modules/johncms/contacts/templates/public/index.twig:65
 msgid "Feedback form"
 msgstr ""
 
@@ -235,26 +234,54 @@ msgstr ""
 msgid "One link per line in the format: Title|https://example.com"
 msgstr ""
 
-#: modules/johncms/contacts/templates/public/index.twig:52
+#: modules/johncms/contacts/templates/public/index.twig:40
+msgid "No contacts yet"
+msgstr ""
+
+#: modules/johncms/contacts/templates/public/index.twig:41
+msgid "The ways to reach the site will appear here."
+msgstr ""
+
+#: modules/johncms/contacts/templates/public/index.twig:48
+msgid "How to reach us"
+msgstr ""
+
+#: modules/johncms/contacts/templates/public/index.twig:79
 msgid "We are on the web"
 msgstr ""
 
-#: modules/johncms/contacts/templates/public/index.twig:71
-msgid "Your name"
+#: modules/johncms/contacts/templates/public/index.twig:96
+msgid "Write to us"
 msgstr ""
 
-#: modules/johncms/contacts/templates/public/index.twig:83
-msgid "E-mail for reply"
+#: modules/johncms/contacts/templates/public/index.twig:97
+msgid "We reply to the e-mail you give."
 msgstr ""
 
-#: modules/johncms/contacts/templates/public/index.twig:104
-msgid "Leave this field empty"
-msgstr ""
-
-#: modules/johncms/contacts/templates/public/index.twig:130
+#: modules/johncms/contacts/templates/public/index.twig:103
 msgid "Wrong data"
 msgstr ""
 
-#: modules/johncms/contacts/templates/public/index.twig:133
+#: modules/johncms/contacts/templates/public/index.twig:111
+msgid "Your name"
+msgstr ""
+
+#: modules/johncms/contacts/templates/public/index.twig:114
+msgid "The name of your account."
+msgstr ""
+
+#: modules/johncms/contacts/templates/public/index.twig:123
+msgid "E-mail for reply"
+msgstr ""
+
+#: modules/johncms/contacts/templates/public/index.twig:135
+msgid "From 10 to 5000 characters."
+msgstr ""
+
+#: modules/johncms/contacts/templates/public/index.twig:141
+msgid "Leave this field empty"
+msgstr ""
+
+#: modules/johncms/contacts/templates/public/index.twig:167
 msgid "Send"
 msgstr ""

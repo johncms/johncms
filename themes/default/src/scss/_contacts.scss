@@ -1,0 +1,51 @@
+// The contacts of the site: the feedback form in the main column, the ways to reach the site in a
+// card beside it, above it on a narrow page.
+
+.site-contacts {
+  display: grid;
+  gap: 1.125rem;
+  align-items: start;
+
+  &--split { grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem); grid-template-areas: 'form info'; }
+  &--split &__form { grid-area: form; }
+  &--split &__info { grid-area: info; position: sticky; inset-block-start: 1rem; }
+
+  &__card { --bs-card-border-radius: .75rem; --bs-card-spacer-y: 1.5rem; --bs-card-spacer-x: 1.5rem; }
+  &__title { margin: 0 0 .25rem; font-size: 1.0625rem; font-weight: 700; letter-spacing: -.01em; }
+  &__info &__title { margin-block-end: 1.125rem; }
+  &__note { margin: 0 0 1.25rem; color: var(--fg-muted); font-size: .84375rem; }
+  &__subtitle { margin: 0 0 .625rem; color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .65625rem; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; }
+
+  &__list { display: flex; flex-direction: column; gap: 1.125rem; margin: 0; }
+  &__item { position: relative; min-block-size: 2.25rem; padding-inline-start: 3rem; }
+  &__label { margin: 0 0 .125rem; color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .65625rem; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; }
+  &__icon { position: absolute; inset-block-start: 0; inset-inline-start: 0; display: grid; place-items: center; inline-size: 2.25rem; block-size: 2.25rem; border: 1px solid var(--border); border-radius: .5rem; background: var(--bg-inset); color: var(--accent); }
+  &__value { margin: 0; color: var(--fg); font-size: .9375rem; overflow-wrap: anywhere; }
+  &__value a { color: var(--fg); font-weight: 600; text-decoration: none; }
+  &__value a:hover { color: var(--accent); }
+  &__socials { margin-block-start: 1.375rem; padding-block-start: 1.125rem; border-block-start: 1px solid var(--border); }
+  &__chips { display: flex; flex-wrap: wrap; gap: .375rem; }
+
+  &__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  &__field { margin-block-end: 1rem; }
+  &__row &__field { margin-block-end: 0; }
+  &__row { margin-block-end: 1rem; }
+  &__field .form-group:last-child { margin-block-end: 0; }
+  &__actions { display: flex; justify-content: flex-end; margin-block-start: .25rem; }
+  &__actions .btn { display: inline-flex; align-items: center; gap: .375rem; }
+
+  // The field bots fill: out of sight, still in the form.
+  &__trap { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+@media (max-width: 900px) {
+  .site-contacts--split { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'info' 'form'; }
+  .site-contacts--split .site-contacts__info { position: static; }
+}
+
+@media (max-width: 560px) {
+  .site-contacts {
+    &__card { --bs-card-spacer-y: 1.125rem; --bs-card-spacer-x: 1.125rem; }
+    &__row { grid-template-columns: minmax(0, 1fr); }
+  }
+}

@@ -53,6 +53,10 @@
         <path d="m15 9-6 6" />
         <path d="m9 9 6 6" />
     </symbol>
+    <symbol id="clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M12 6v6l4 2" />
+    </symbol>
     <symbol id="copy" viewBox="0 0 24 24">
         <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
         <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
@@ -160,6 +164,10 @@
         <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
         <rect x="2" y="4" width="20" height="16" rx="2" />
     </symbol>
+    <symbol id="map-pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+        <circle cx="12" cy="10" r="3" />
+    </symbol>
     <symbol id="menu" viewBox="0 0 24 24">
         <path d="M4 5h16" />
         <path d="M4 12h16" />
@@ -184,6 +192,9 @@
     <symbol id="pencil" viewBox="0 0 24 24">
         <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
         <path d="m15 5 4 4" />
+    </symbol>
+    <symbol id="phone" viewBox="0 0 24 24">
+        <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
     </symbol>
     <symbol id="pin" viewBox="0 0 24 24">
         <path d="M12 17v5" />

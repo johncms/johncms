@@ -69,6 +69,13 @@
       'Processed message' => 'Обработано',
       'Processed on' => 'Обработано',
       'Back to messages' => 'Назад к обращениям',
+      'No contacts yet' => 'Контактов пока нет',
+      'The ways to reach the site will appear here.' => 'Здесь появятся способы связаться с сайтом.',
+      'How to reach us' => 'Как с нами связаться',
+      'Write to us' => 'Напишите нам',
+      'We reply to the e-mail you give.' => 'Ответим на e-mail, который вы укажете.',
+      'The name of your account.' => 'Имя вашей учётной записи.',
+      'From 10 to 5000 characters.' => 'От 10 до 5000 символов.',
     ),
   ),
 );
