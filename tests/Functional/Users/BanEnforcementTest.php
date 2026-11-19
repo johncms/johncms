@@ -240,7 +240,8 @@ final class BanEnforcementTest extends FunctionalTestCase
                 '/library/article/create?id=' . Fixture::insert('library_cats', ['name' => 'Shelf', 'dir' => 0, 'user_add' => 1]),
                 'form [name="announce"]',
             ],
-            'library comment' => ['/library/article/' . $this->article() . '/comments', 'form[data-comment-form]'],
+            // The discussion of an article is shown under the article.
+            'library comment' => [$this->article(), 'form[data-comment-form]'],
             'photo comment' => ['/album/photo/' . $this->photoOf($member) . '/comments', 'form[data-comment-form]'],
             'downloads file' => [
                 '/downloads/upload/' . Fixture::insert(
@@ -277,10 +278,13 @@ final class BanEnforcementTest extends FunctionalTestCase
         return Fixture::insert('cms_album_files', ['user_id' => $member->id, 'album_id' => $album, 'img_name' => 'photo.jpg', 'access' => 4]);
     }
 
-    private function article(): int
+    /** Address of a new article open for comments. */
+    private function article(): string
     {
-        $shelf = Fixture::insert('library_cats', ['name' => 'Shelf']);
+        $slug = 'shelf-' . bin2hex(random_bytes(4));
+        $shelf = Fixture::insert('library_cats', ['name' => 'Shelf', 'slug' => $slug]);
+        $article = Fixture::insert('library_texts', ['cat_id' => $shelf, 'name' => 'An article', 'slug' => 'article', 'text' => 'Body', 'comments' => 1, 'premod' => 1]);
 
-        return Fixture::insert('library_texts', ['cat_id' => $shelf, 'name' => 'An article', 'text' => 'Body', 'comments' => 1, 'premod' => 1]);
+        return '/library/' . $slug . '/article-' . $article . '/';
     }
 }

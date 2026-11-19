@@ -66,14 +66,15 @@ final class CommentsPageTest extends FunctionalTestCase
 
     public function testArticleCommentsPage(): void
     {
-        $categoryId = Fixture::insert('library_cats', ['name' => 'A shelf']);
+        $categoryId = Fixture::insert('library_cats', ['name' => 'A shelf', 'slug' => 'shelf']);
         $articleId = Fixture::insert(
             'library_texts',
-            ['cat_id' => $categoryId, 'name' => 'An article', 'text' => 'Body', 'premod' => 1]
+            ['cat_id' => $categoryId, 'name' => 'An article', 'slug' => 'article', 'text' => 'Body', 'premod' => 1]
         );
 
+        // The discussion of an article is shown under the article; its own address leads there.
         $this->assertCommentsPageIsRendered(
-            '/library/article/' . $articleId . '/comments',
+            '/library/shelf/article-' . $articleId . '/',
             $this->actingAs(FunctionalUserFactory::create())
         );
     }

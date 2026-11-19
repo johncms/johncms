@@ -157,6 +157,118 @@
   &__star--half &__on { display: inline-flex; inline-size: 50%; }
 }
 
+// The page of an article: the card of the text, the card about it with the vote, the discussion.
+.site-lib-page { gap: 1.125rem; }
+
+.site-lib-card {
+  --bs-card-border-radius: .75rem;
+  --bs-card-spacer-y: 1.75rem;
+  --bs-card-spacer-x: 2rem;
+
+  &__foot { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1rem; margin-block-start: 1.5rem; padding-block-start: 1.5rem; border-block-start: 1px solid var(--border); }
+  &__actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-inline-start: auto; }
+  &__actions .btn { display: inline-flex; align-items: center; gap: .375rem; }
+  &__actions form { display: flex; margin: 0; }
+  &__divider { margin: 1.5rem 0; border-color: var(--border); opacity: 1; }
+}
+
+.site-lib-text {
+  color: var(--fg-muted);
+  font-size: .9375rem;
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+  &::after { display: block; clear: both; content: ''; }
+  > :last-child { margin-block-end: 0; }
+  &__cover { float: inline-start; margin: 0 1.25rem .75rem 0; }
+  [dir="rtl"] &__cover { margin: 0 0 .75rem 1.25rem; }
+  &__parts { margin-block-start: 1.25rem; }
+}
+
+// The small caption over a block of a card: "Download file", "About the article".
+.site-lib-label {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin: 0 0 .75rem;
+  color: var(--fg-dim);
+  font-family: var(--bs-font-monospace);
+  font-size: .65625rem;
+  font-weight: 400;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.site-lib-formats { display: flex; flex-wrap: wrap; gap: .5rem; }
+.site-lib-format {
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+  padding: .4375rem .875rem;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  background: var(--bg-inset);
+  color: var(--fg-muted);
+  font-family: var(--bs-font-monospace);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color .12s, border-color .12s, background-color .12s;
+  &:hover { border-color: var(--accent); background: color-mix(in oklab, var(--accent) 10%, transparent); color: var(--accent); }
+}
+
+.site-lib-about {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: .75rem 1.125rem;
+  align-items: center;
+  margin: 0;
+  font-size: .84375rem;
+  dt { display: inline-flex; align-items: center; gap: .375rem; color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .6875rem; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; }
+  dd { margin: 0; }
+  &__value { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .5rem; color: var(--fg); }
+  &__strong { color: var(--fg); font-family: var(--bs-font-monospace); font-weight: 600; text-decoration: none; }
+  a.site-lib-about__strong:hover { color: var(--accent); }
+  &__link { color: var(--accent); }
+  &__link:hover { text-decoration: underline; }
+  &__dim { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .75rem; }
+  &__tags { gap: .25rem .75rem; }
+  &__tags a { color: var(--accent); text-decoration: none; }
+  &__tags a:hover { text-decoration: underline; }
+}
+
+// The stars of the vote, each a button of the form. The stars up to the one under the pointer or
+// the focus light up over the score already given.
+.site-lib-vote {
+  &__row { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.125rem; }
+  &__stars { display: inline-flex; }
+  &__star {
+    display: inline-flex;
+    padding: .125rem;
+    border: 0;
+    border-radius: .25rem;
+    background: none;
+    color: var(--border-strong);
+    line-height: 0;
+    transition: color .12s, transform .08s;
+    &:hover { transform: scale(1.08); }
+    &:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .site-icon { fill: currentColor; fill-opacity: 0; }
+  }
+  &__star--on { color: var(--warn); .site-icon { fill-opacity: 1; } }
+  @for $i from 1 through 5 {
+    &__stars:has(> :nth-child(#{$i}):is(:hover, :focus-visible)) > &__star {
+      color: var(--border-strong);
+      .site-icon { fill-opacity: 0; }
+    }
+    &__stars:has(> :nth-child(#{$i}):is(:hover, :focus-visible)) > &__star:nth-child(-n + #{$i}) {
+      color: var(--warn);
+      .site-icon { fill-opacity: 1; }
+    }
+  }
+}
+
 // A quiet text action under a card: up, down, edit, delete, write.
 .site-lib-action {
   display: inline-flex;
@@ -184,4 +296,7 @@
     &__actions { padding-inline-start: 1rem; }
   }
   .site-lib-article__rating { inline-size: 100%; margin-inline-start: 0; }
+  .site-lib-card { --bs-card-spacer-y: 1.25rem; --bs-card-spacer-x: 1.125rem; }
+  .site-lib-about { grid-template-columns: minmax(0, 1fr); gap: .25rem; dd { margin-block-end: .5rem; } }
+  .site-lib-text__cover { float: none; display: block; margin: 0 0 1rem; }
 }

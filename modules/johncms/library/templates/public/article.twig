@@ -1,105 +1,123 @@
 {#
-    One page of an article. Everything about the article itself is shown on the first page only.
+    An article: one page of its text, what is known about it, the vote and the discussion under it.
 
-    @param int     id
-    @param string  url
-    @param Markup  text        Purified article HTML.
-    @param int     page
-    @param int     count_pages
-    @param int     count_views
-    @param bool    comments    Whether commenting is open.
-    @param int     comm_count
-    @param bool    cover
-    @param ?Markup tags
-    @param ?array  uploader    Author of the article, on the first page.
-    @param ?array  rating      Average score, on the first page.
-    @param ?int    user_vote   Set when the reader may vote.
-    @param bool    moder_menu
-    @param bool    can_delete
-    @param ?Markup pagination
-    @param ?array  message     text, type: result of the last action, shown as a toast.
+    @var article    array      id, url, published, date, views, author_id, author, cover, tags, rate, votes.
+    @var section    array|null name, url of the section the article is in.
+    @var text       \Twig\Markup The page of the text, sanitized.
+    @var parts      \Twig\Markup|null Pages of a long text.
+    @var user_vote  int|null   The score the member gave, -1 before voting; null when the visitor may not vote.
+    @var can_edit   bool
+    @var can_delete bool
+    @var discussion array      The variables of the discussion (CommentDiscussionView), shown under the article.
+    @var message    array|null text, type: result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
+
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block page_subtitle %}
+    <p class="site-page-heading__subtitle">
+        {% if section %}<span>{{ __('From the section “%s”')|format(section.name) }}</span>{% endif %}
+        <span class="site-page-stat">
+            <span class="site-page-stat__dot" aria-hidden="true"></span>
+            {{ __('published %s')|format(article.date) }} ·
+            {{ n__('%s reading', '%s readings', article.views)|format(article.views|format_number) }}
+        </span>
+    </p>
+{% endblock %}
 
 {% block content %}
     {% if message %}
         {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
     {% endif %}
-    {% if page == 1 and cover %}
-        <a href="/upload/library/images/orig/{{ id }}.png" class="float-lg-left pe-3">
-            <img src="/upload/library/images/big/{{ id }}.png" alt="screen" class="img-thumbnail">
-        </a>
-    {% endif %}
-    <div class="pb-3 pt-2">
-        {{ text }}
-        <div style="clear: both"></div>
-    </div>
-    {% if pagination %}
-        <div>{{ pagination }}</div>
-    {% endif %}
+    <div class="site-library site-lib-page">
+        {% if not article.published %}
+            <div class="alert alert-warning mb-0">{{ __('The article is waiting for moderation: only the moderators see it.') }}</div>
+        {% endif %}
 
-    <div class="pt-3 border-top">
-        <span class="me-2">{{ __('Download file') }}</span>
-        <a href="/library/article/{{ id }}/download/txt" class="btn btn-outline-secondary btn-sm">txt</a>
-        <a href="/library/article/{{ id }}/download/fb2" class="btn btn-outline-secondary btn-sm">fb2</a>
-    </div>
-    {% if page == 1 %}
-        <div class="border-top border-bottom mt-3 mb-1 pb-2 pt-2 text-muted">
-            {% if tags %}
-                <div>
-                    {{ __('The Tags:') }}
-                    <span>{{ tags }}</span>
+        <article class="card site-lib-card">
+            <div class="card-body">
+                {% if article.cover %}
+                    <a class="site-lib-text__cover" href="/upload/library/images/orig/{{ article.id }}.png">
+                        <img src="/upload/library/images/big/{{ article.id }}.png" alt="" class="img-thumbnail">
+                    </a>
+                {% endif %}
+                <div class="site-lib-text ck-content">{{ text }}</div>
+                {% if parts %}<div class="site-lib-text__parts">{{ parts }}</div>{% endif %}
+
+                <div class="site-lib-card__foot">
+                    <div>
+                        <div class="site-lib-label">{% include '@theme/components/icon.twig' with {name: 'download', size: 12} only %} {{ __('Download file') }}</div>
+                        <div class="site-lib-formats">
+                            {% for format in ['txt', 'fb2'] %}
+                                <a class="site-lib-format" href="/library/article/{{ article.id }}/download/{{ format }}" rel="nofollow">
+                                    {% include '@theme/components/icon.twig' with {name: 'download', size: 12} only %} {{ format }}
+                                </a>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    {% if can_edit or can_delete %}
+                        <div class="site-lib-card__actions">
+                            {% if can_edit %}
+                                <a class="btn btn-outline-secondary btn-sm" href="/library/article/{{ article.id }}/edit">
+                                    {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %} {{ __('Edit') }}
+                                </a>
+                            {% endif %}
+                            {% if can_delete %}
+                                {% include '@library/public/components/confirm-form.twig' with {
+                                    action: '/library/article/' ~ article.id ~ '/delete',
+                                    question: __('Delete the article?'),
+                                    text: __('Its comments, tags and rating are deleted with it. This cannot be undone.'),
+                                    confirm: __('Delete'),
+                                    label: __('Delete'),
+                                    class: 'btn btn-outline-danger btn-sm',
+                                    icon: 'trash-2',
+                                } only %}
+                            {% endif %}
+                        </div>
+                    {% endif %}
                 </div>
-            {% endif %}
-            <div>
-                {{ __('Who added:') }}
-                <span>
-                    {%- include '@library/public/components/uploader.twig' with {
-                        user_id: uploader.user_id,
-                        name: uploader.name,
-                        date: uploader.date
-                    } only -%}
-                </span>
             </div>
-            <div>
-                {{ __('Rating:') }}
-                <span>
-                    {%- include '@library/public/components/rating.twig' with {rate: rating.rate, votes: rating.votes} only -%}
-                </span>
-            </div>
-            <div>
-                {{ __('Number of readings:') }}
-                <span>{{ count_views }}</span>
-            </div>
-            {% if comments %}
-                <div>
-                    <a href="/library/article/{{ id }}/comments">{{ __('Comments:') }}</a> ({{ comm_count }})
-                </div>
-            {% endif %}
-        </div>
-    {% endif %}
-    <div class="border-bottom mb-3">
-        <div class="row">
-            <div class="col-md-3 mb-3 mt-2">
+        </article>
+
+        <section class="card site-lib-card" aria-labelledby="library-about-title">
+            <div class="card-body">
+                <h2 class="site-lib-label" id="library-about-title">{% include '@theme/components/icon.twig' with {name: 'info', size: 12} only %} {{ __('About the article') }}</h2>
+                <dl class="site-lib-about">
+                    <dt>{% include '@theme/components/icon.twig' with {name: 'user', size: 11} only %} {{ __('Who added') }}</dt>
+                    <dd class="site-lib-about__value">
+                        {%- set profile = article.author_id ? profile_url(article.author_id) : null %}
+                        {% if profile %}<a class="site-lib-about__strong" href="{{ profile }}">{{ article.author }}</a>{% else %}<span class="site-lib-about__strong">{{ article.author }}</span>{% endif %}
+                        <span class="site-lib-about__dim">· {{ article.date }}</span>
+                    </dd>
+
+                    <dt>{% include '@theme/components/icon.twig' with {name: 'star', size: 11} only %} {{ __('Rating') }}</dt>
+                    <dd class="site-lib-about__value">
+                        {% include '@library/public/components/stars.twig' with {rate: article.rate, size: 13} only %}
+                        <span class="site-lib-about__dim">{{ article.rate }}/5 · {{ n__('%s vote', '%s votes', article.votes)|format(article.votes|format_number) }}</span>
+                    </dd>
+
+                    <dt>{% include '@theme/components/icon.twig' with {name: 'eye', size: 11} only %} {{ __('Read') }}</dt>
+                    <dd class="site-lib-about__value"><span class="site-lib-about__strong">{{ article.views|format_number }}</span></dd>
+
+                    <dt>{% include '@theme/components/icon.twig' with {name: 'message-square', size: 11} only %} {{ __('Comments') }}</dt>
+                    <dd>{% include '@library/public/components/comments-stat.twig' with {count: discussion.total} only %}</dd>
+
+                    {% if article.tags %}
+                        <dt>{% include '@theme/components/icon.twig' with {name: 'tag', size: 11} only %} {{ __('Tags') }}</dt>
+                        <dd class="site-lib-about__value site-lib-about__tags">
+                            {% for tag in article.tags %}<a href="/library/tags?tag={{ tag|url_encode }}">#{{ tag }}</a>{% endfor %}
+                        </dd>
+                    {% endif %}
+                </dl>
+
                 {% if user_vote is not null %}
-                    {% include '@library/public/components/rating-vote.twig' with {id: id, user_vote: user_vote} only %}
+                    <hr class="site-lib-card__divider">
+                    {% include '@library/public/components/rating-vote.twig' with {id: article.id, user_vote: user_vote} only %}
                 {% endif %}
             </div>
-        </div>
+        </section>
+
+        {% include '@theme/components/comments/discussion.twig' with discussion only %}
     </div>
-    {% if moder_menu %}
-        <div class="mt-2 d-flex gap-2">
-            <a href="/library/article/{{ id }}/edit" class="btn btn-primary">{{ __('Edit') }}</a>
-            {% if can_delete %}
-            {% include '@library/public/components/confirm-form.twig' with {
-                action: '/library/article/' ~ id ~ '/delete',
-                question: __('Delete the article?'),
-                text: __('Its comments, tags and rating are deleted with it. This cannot be undone.'),
-                confirm: __('Delete'),
-                label: __('Delete'),
-                class: 'btn btn-danger',
-            } only %}
-            {% endif %}
-        </div>
-    {% endif %}
 {% endblock %}

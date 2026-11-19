@@ -205,6 +205,32 @@
         3 => '%s голосов',
       ),
       'Rating %s of 5' => 'Рейтинг %s из 5',
+      'From the section “%s”' => 'Из раздела «%s»',
+      'published %s' => 'опубликовано %s',
+      '%s reading' => 
+      array (
+        0 => '%s прочтение',
+        1 => '%s прочтения',
+        2 => '%s прочтений',
+        3 => '%s прочтений',
+      ),
+      'The article is waiting for moderation: only the moderators see it.' => 'Статья ждёт модерации: её видят только модераторы.',
+      'About the article' => 'О статье',
+      'Who added' => 'Добавил',
+      'Rating' => 'Рейтинг',
+      'Read' => 'Прочитано',
+      'go to the discussion' => 'перейти к обсуждению',
+      'Your score: %d of 5' => 'Ваша оценка: %d из 5',
+      'Rate the article' => 'Оцените статью',
+      '%d star' => 
+      array (
+        0 => '%d звезда',
+        1 => '%d звезды',
+        2 => '%d звёзд',
+        3 => '%d звёзд',
+      ),
+      'click a star to change the score' => 'нажмите на звезду, чтобы изменить оценку',
+      'click a star from 1 to 5' => 'нажмите на звезду от 1 до 5',
     ),
   ),
 );

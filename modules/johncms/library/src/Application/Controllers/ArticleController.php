@@ -7,28 +7,36 @@ namespace Johncms\Modules\Library\Application\Controllers;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\CurrentUser;
+use Johncms\Comments\Application\CommentDiscussionView;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
+use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Services\ArticleTextRenderer;
 use Johncms\Modules\Library\Application\Services\Hashtags;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
+use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\Rating;
 use Johncms\Modules\Library\Application\Services\Tree;
+use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
+use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverSize;
+use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
 use Johncms\NavChain;
 use Johncms\Utils\DateFormatterInterface;
 use Symfony\Component\HttpFoundation\Response;
-use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverSize;
-use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
 
 final readonly class ArticleController
 {
+    /** The query parameter of the pages of a long text; page is the one of the discussion below it. */
+    public const string PART = 'part';
+
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private Session $session,
@@ -36,16 +44,19 @@ final readonly class ArticleController
         private DateFormatterInterface $dateFormatter,
         private CurrentUser $currentUser,
         private LibraryArticlePathService $articlePathService,
+        private LibraryCategoryPathService $categoryPathService,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private LibraryCoverStorage $covers,
         private ArticleTextRenderer $textRenderer,
         private LibraryAccess $libraryAccess,
         private LibraryMessages $messages,
+        private LibraryCommentSubject $commentSubject,
+        private CommentDiscussionView $discussion,
     ) {
     }
 
-    public function __invoke(string $libraryPath): ViewResponse
+    public function __invoke(Request $request, string $libraryPath): ViewResponse
     {
         $parsed = $this->articlePathService->parseArticlePath('/library/' . ltrim($libraryPath, '/'));
         if ($parsed === null) {
@@ -54,8 +65,9 @@ final readonly class ArticleController
 
         $id = $parsed['articleId'];
         $article = LibraryText::query()->find($id);
+        $subject = $article !== null ? $this->commentSubject->find($id) : null;
 
-        if ($article === null || (! $article->premod && ! $this->accessChecker->allows(LibraryPermissions::MODERATE))) {
+        if ($article === null || $subject === null) {
             return new ViewResponse(
                 '@theme/pages/result.twig',
                 [
@@ -67,80 +79,71 @@ final readonly class ArticleController
             );
         }
 
+        $pages = $this->textRenderer->splitIntoPages((string) $article->text);
+
+        // One text page per page of this pagination; the discussion pages by its own parameter.
+        $parts = $this->paginationFactory->create(total: count($pages), perPage: 1, pageParamName: self::PART);
+        $comments = $this->discussion->pagination($subject);
+        foreach ([$parts, $comments] as $pagination) {
+            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+            if ($redirectUrl !== null) {
+                redirect($redirectUrl);
+            }
+        }
+        $part = $parts->getCurrentPage();
+
+        $pageTitle = (string) $article->name;
+        $meta = new PageMeta($pageTitle . ' — ' . __('Library'), max($part, $comments->getCurrentPage()));
+        $discussion = $this->discussion->data($subject, $comments) + ['titled' => true];
+
+        // The live list asks for a page of the discussion: the article is not read again.
+        if ($request->isXmlHttpRequest()) {
+            return new ViewResponse('@library/public/comments-live.twig', ['title' => $meta->title, 'discussion' => $discussion]);
+        }
+
         if (! $this->session->has('lib') || $this->session->get('lib') !== $id) {
             $this->session->set('lib', $id);
             $article->increment('count_views');
         }
 
-        $pages      = $this->textRenderer->splitIntoPages((string) $article->text);
-        $countPages = count($pages);
-
-        // One text page per pagination page. Canonicalize the ?page parameter
-        // (strip page=1/junk, redirect out-of-range to the last page).
-        $pagination = $this->paginationFactory->create($countPages, 1);
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
-        }
-        $page = $pagination->getCurrentPage();
-
-        $text = $this->textRenderer->renderPage($pages[$page - 1], $this->accessChecker->allows(CorePermissions::SMILIES_ADMIN_USE));
-
-        $isAdmin   = $this->accessChecker->allows(LibraryPermissions::MODERATE);
-        $moderMenu = $isAdmin || ($this->libraryAccess->mayWrite() && (int) $article->uploader_id === $this->currentUser->id());
+        $isModerator = $this->accessChecker->allows(LibraryPermissions::MODERATE);
+        $isOwner = $this->libraryAccess->mayWrite() && (int) $article->uploader_id === $this->currentUser->id();
+        $sectionId = (int) $article->cat_id;
+        $section = LibraryCategory::query()->find($sectionId);
 
         $this->navChain->add(__('Library'), '/library/');
-        $dirNav = new Tree($article->cat_id);
+        $dirNav = new Tree($sectionId);
         $dirNav->processNavPanel();
         $dirNav->printNavPanel();
-        $this->navChain->add($article->name);
+        $this->navChain->add($pageTitle);
 
-        $pageTitle = $article->name;
-        $meta      = new PageMeta($pageTitle . ' — ' . __('Library'), $page);
-
-        $tags     = null;
-        $uploader = null;
-        $rating   = null;
-        $userVote = null;
-        $cover    = false;
-
-        // Everything about the article itself belongs on its first page only.
-        if ($page === 1) {
-            $tags = (new Hashtags($id))->getTagLinks();
-
-            $rate     = new Rating($id);
-            $userVote = $this->libraryAccess->mayWrite() ? $rate->getUserVote() : null;
-            $rating   = ['rate' => $rate->getRate(), 'votes' => $rate->getVotesCount()];
-
-            $uploader = [
-                'user_id' => $article->uploader_id,
-                'name'    => $article->uploader,
-                'date'    => $this->dateFormatter->format($article->time),
-            ];
-
-            $cover = $this->covers->exists($id, LibraryCoverSize::Big);
-        }
+        $rate = new Rating($id);
 
         return new ViewResponse('@library/public/article.twig', [
             'title'       => $meta->title,
             'page_title'  => $pageTitle,
-            'id'          => $article->id,
-            'url'         => $article->url,
-            'text'        => $text,
-            'page'        => $page,
-            'count_pages' => $countPages,
-            'count_views' => $article->count_views,
-            'comments'    => (bool) $article->comments,
-            'comm_count'  => $article->comm_count,
-            'cover'       => $cover,
-            'tags'        => $tags,
-            'uploader'    => $uploader,
-            'rating'      => $rating,
-            'user_vote'   => $userVote,
-            'moder_menu'  => $moderMenu,
-            'can_delete'  => $isAdmin,
+            'article'     => [
+                'id'        => $id,
+                'url'       => $article->url,
+                'published' => (bool) $article->premod,
+                'date'      => $this->dateFormatter->format((int) $article->time),
+                'views'     => (int) $article->count_views,
+                'author_id' => (int) $article->uploader_id > 0 ? (int) $article->uploader_id : null,
+                'author'    => (string) $article->uploader,
+                'cover'     => $part === 1 && $this->covers->exists($id, LibraryCoverSize::Big),
+                'tags'      => (new Hashtags($id))->getTagNames(),
+                'rate'      => $rate->getRate(),
+                'votes'     => $rate->getVotesCount(),
+            ],
+            'section'     => $section !== null ? ['name' => (string) $section->name, 'url' => $this->categoryPathService->getCategoryUrl($section)] : null,
+            'text'        => $this->textRenderer->renderPage($pages[$part - 1], $this->accessChecker->allows(CorePermissions::SMILIES_ADMIN_USE)),
+            'parts'       => $parts->hasPages() ? $parts->render() : null,
+            // -1 for a member who has not voted yet, null for a visitor who may not vote.
+            'user_vote'   => $this->libraryAccess->mayWrite() ? $rate->getUserVote() : null,
+            'can_edit'    => $isModerator || $isOwner,
+            'can_delete'  => $isModerator,
+            'discussion'  => $discussion,
             'message'     => $this->messages->pull(),
-            'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
         ]);
     }
 }

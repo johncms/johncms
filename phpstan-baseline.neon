@@ -751,19 +751,13 @@ parameters:
 			path: modules/johncms/help/src/Application/HelpLegacyRedirectHandler.php
 
 		-
+			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
+
+		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$cat_id\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$comm_count\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$comments\.$#'
 			identifier: property.notFound
 			count: 1
 			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
@@ -775,15 +769,9 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
 
 		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$id\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$name\.$#'
 			identifier: property.notFound
-			count: 2
+			count: 1
 			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
 
 		-
@@ -813,7 +801,7 @@ parameters:
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$uploader_id\.$#'
 			identifier: property.notFound
-			count: 2
+			count: 3
 			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
 
 		-

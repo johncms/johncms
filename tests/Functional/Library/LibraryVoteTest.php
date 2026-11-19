@@ -64,4 +64,18 @@ final class LibraryVoteTest extends FunctionalTestCase
         self::assertSame(403, $response->getStatusCode());
         self::assertFalse(Capsule::table('cms_library_rating')->exists());
     }
+
+    public function testTheArticleShowsTheStarsOfTheVoteWithTheScoreGiven(): void
+    {
+        $member = FunctionalUserFactory::create();
+        $this->postForm('/library/article/' . $this->article . '/vote', ['vote' => '3'], $member);
+
+        $page = (string) $this->handleRequest('/library/shelf/an-article-' . $this->article . '/', cookies: $this->actingAs($member))->getContent();
+        $guest = (string) $this->handleRequest('/library/shelf/an-article-' . $this->article . '/')->getContent();
+
+        self::assertSame(5, substr_count($page, 'name="vote"'));
+        self::assertSame(3, substr_count($page, 'site-lib-vote__star--on'));
+        self::assertStringContainsString('data-toast="success"', $page);
+        self::assertStringNotContainsString('name="vote"', $guest);
+    }
 }

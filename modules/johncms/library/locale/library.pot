@@ -3,10 +3,10 @@ msgstr ""
 "X-Domain: library\n"
 
 #: modules/johncms/library/src/Application/CommentFeed/LibraryCommentFeedSource.php:48
-#: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:65
-#: modules/johncms/library/src/Application/Controllers/ArticleController.php:62
-#: modules/johncms/library/src/Application/Controllers/ArticleController.php:92
-#: modules/johncms/library/src/Application/Controllers/ArticleController.php:99
+#: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:66
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:74
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:96
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:45
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:58
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:39
@@ -39,7 +39,7 @@ msgstr ""
 msgid "Library"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/ArticleController.php:64
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:76
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:51
 msgid "Articles do not exist"
 msgstr ""
@@ -101,8 +101,8 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:41
-#: modules/johncms/library/templates/public/article.twig:98
-#: modules/johncms/library/templates/public/article.twig:99
+#: modules/johncms/library/templates/public/article.twig:71
+#: modules/johncms/library/templates/public/article.twig:72
 #: modules/johncms/library/templates/public/articles.twig:70
 #: modules/johncms/library/templates/public/components/section-card.twig:46
 #: modules/johncms/library/templates/public/components/section-delete.twig:37
@@ -231,6 +231,7 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:31
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:39
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:52
+#: modules/johncms/library/templates/public/article.twig:107
 #: modules/johncms/library/templates/public/create-article.twig:62
 #: modules/johncms/library/templates/public/edit-article.twig:78
 msgid "Tags"
@@ -401,50 +402,68 @@ msgstr ""
 msgid "<p>It is great that you can publish your own materials.</p>"
 msgstr ""
 
-#: modules/johncms/library/templates/public/article.twig:42
-msgid "Download file"
+#: modules/johncms/library/templates/public/article.twig:20
+msgid "From the section “%s”"
+msgstr ""
+
+#: modules/johncms/library/templates/public/article.twig:23
+msgid "published %s"
+msgstr ""
+
+#: modules/johncms/library/templates/public/article.twig:24
+msgid "%s reading"
+msgid_plural "%s readings"
+msgstr[0] ""
+
+#: modules/johncms/library/templates/public/article.twig:35
+msgid "The article is waiting for moderation: only the moderators see it."
 msgstr ""
 
 #: modules/johncms/library/templates/public/article.twig:50
-msgid "The Tags:"
+msgid "Download file"
 msgstr ""
 
-#: modules/johncms/library/templates/public/article.twig:55
-msgid "Who added:"
-msgstr ""
-
-#: modules/johncms/library/templates/public/article.twig:65
-#: modules/johncms/library/templates/public/components/article-row.twig:22
-msgid "Rating:"
-msgstr ""
-
-#: modules/johncms/library/templates/public/article.twig:71
-#: modules/johncms/library/templates/public/search.twig:42
-#: modules/johncms/library/templates/public/tags.twig:28
-msgid "Number of readings:"
-msgstr ""
-
-#: modules/johncms/library/templates/public/article.twig:76
-#: modules/johncms/library/templates/public/components/article-row.twig:27
-#: modules/johncms/library/templates/public/tags.twig:32
-msgid "Comments:"
-msgstr ""
-
-#: modules/johncms/library/templates/public/article.twig:92
+#: modules/johncms/library/templates/public/article.twig:63
 #: modules/johncms/library/templates/public/articles.twig:63
 #: modules/johncms/library/templates/public/components/section-card.twig:42
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
 msgstr ""
 
-#: modules/johncms/library/templates/public/article.twig:96
+#: modules/johncms/library/templates/public/article.twig:69
 #: modules/johncms/library/templates/public/premod.twig:38
 msgid "Delete the article?"
 msgstr ""
 
-#: modules/johncms/library/templates/public/article.twig:97
+#: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:39
 msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
+msgstr ""
+
+#: modules/johncms/library/templates/public/article.twig:85
+msgid "About the article"
+msgstr ""
+
+#: modules/johncms/library/templates/public/article.twig:87
+msgid "Who added"
+msgstr ""
+
+#: modules/johncms/library/templates/public/article.twig:94
+msgid "Rating"
+msgstr ""
+
+#: modules/johncms/library/templates/public/article.twig:97
+#: modules/johncms/library/templates/public/components/article-card.twig:25
+msgid "%s vote"
+msgid_plural "%s votes"
+msgstr[0] ""
+
+#: modules/johncms/library/templates/public/article.twig:100
+msgid "Read"
+msgstr ""
+
+#: modules/johncms/library/templates/public/article.twig:103
+msgid "Comments"
 msgstr ""
 
 #: modules/johncms/library/templates/public/articles.twig:24
@@ -483,21 +502,42 @@ msgstr ""
 msgid "Author:"
 msgstr ""
 
-#: modules/johncms/library/templates/public/components/article-card.twig:25
-msgid "%s vote"
-msgid_plural "%s votes"
-msgstr[0] ""
-
 #: modules/johncms/library/templates/public/components/article-row.twig:11
 msgid "Section:"
 msgstr ""
 
-#: modules/johncms/library/templates/public/components/rating-vote.twig:9
-msgid "Select a rating:"
+#: modules/johncms/library/templates/public/components/article-row.twig:22
+msgid "Rating:"
 msgstr ""
 
-#: modules/johncms/library/templates/public/components/rating-vote.twig:15
-msgid "Vote"
+#: modules/johncms/library/templates/public/components/article-row.twig:27
+#: modules/johncms/library/templates/public/tags.twig:32
+msgid "Comments:"
+msgstr ""
+
+#: modules/johncms/library/templates/public/components/comments-stat.twig:9
+msgid "go to the discussion"
+msgstr ""
+
+#: modules/johncms/library/templates/public/components/rating-vote.twig:12
+msgid "Your score: %d of 5"
+msgstr ""
+
+#: modules/johncms/library/templates/public/components/rating-vote.twig:12
+msgid "Rate the article"
+msgstr ""
+
+#: modules/johncms/library/templates/public/components/rating-vote.twig:18
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] ""
+
+#: modules/johncms/library/templates/public/components/rating-vote.twig:23
+msgid "click a star to change the score"
+msgstr ""
+
+#: modules/johncms/library/templates/public/components/rating-vote.twig:23
+msgid "click a star from 1 to 5"
 msgstr ""
 
 #: modules/johncms/library/templates/public/components/section-card.twig:15
@@ -741,6 +781,11 @@ msgstr ""
 
 #: modules/johncms/library/templates/public/search.twig:22
 msgid "Search in titles Articles"
+msgstr ""
+
+#: modules/johncms/library/templates/public/search.twig:42
+#: modules/johncms/library/templates/public/tags.twig:28
+msgid "Number of readings:"
 msgstr ""
 
 #: modules/johncms/library/templates/public/search.twig:61

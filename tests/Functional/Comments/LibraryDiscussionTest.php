@@ -21,6 +21,8 @@ final class LibraryDiscussionTest extends FunctionalTestCase
 
     private int $articleId;
 
+    private ?int $shelf = null;
+
     protected function setUp(): void
     {
         parent::setUp();
@@ -29,20 +31,27 @@ final class LibraryDiscussionTest extends FunctionalTestCase
         $this->articleId = $this->article();
     }
 
-    public function testAGuestReadsThePublishedDiscussion(): void
+    public function testAGuestReadsTheDiscussionUnderTheArticle(): void
     {
         $this->comment(FunctionalUserFactory::create()->id);
 
-        self::assertSame(Response::HTTP_OK, $this->handleRequest($this->url())->getStatusCode());
+        $old = $this->handleRequest($this->url());
+        $page = $this->handleRequest($this->articleUrl());
+
+        self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $old->getStatusCode());
+        self::assertSame($this->articleUrl() . '#comments', $old->headers->get('Location'));
+        self::assertSame(Response::HTTP_OK, $page->getStatusCode());
+        self::assertStringContainsString('A comment', (string) $page->getContent());
     }
 
     public function testAnArticleAwaitingModerationIsDiscussedByTheModeratorsOnly(): void
     {
         $hidden = $this->article(published: false);
-        $url = '/library/article/' . $hidden . '/comments';
+        $url = '/library/shelf/article-' . $hidden . '/';
 
         self::assertSame(Response::HTTP_NOT_FOUND, $this->handleRequest($url, cookies: $this->actingAs(FunctionalUserFactory::create()))->getStatusCode());
-        self::assertSame(Response::HTTP_OK, $this->handleRequest($url, cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getStatusCode());
+        self::assertSame(Response::HTTP_NOT_FOUND, $this->handleRequest('/library/article/' . $hidden . '/comments', cookies: $this->actingAs(FunctionalUserFactory::create()))->getStatusCode());
+        self::assertStringContainsString('data-comment-form', (string) $this->handleRequest($url, cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent());
     }
 
     public function testTheUploaderDeletesTheCommentsUnderTheirArticle(): void
@@ -70,7 +79,7 @@ final class LibraryDiscussionTest extends FunctionalTestCase
         $url = '/library/article/' . $closed . '/comments';
         $user = FunctionalUserFactory::create();
 
-        $page = (string) $this->handleRequest($url, cookies: $this->actingAs($user))->getContent();
+        $page = (string) $this->handleRequest('/library/shelf/article-' . $closed . '/', cookies: $this->actingAs($user))->getContent();
         $this->postForm($url, ['text' => '<p>Hello</p>'], $user);
 
         self::assertStringNotContainsString('data-comment-form', $page);
@@ -94,7 +103,7 @@ final class LibraryDiscussionTest extends FunctionalTestCase
         $author = FunctionalUserFactory::create();
 
         $this->postForm($this->url(), ['text' => '<p>An answer</p>', 'reply_to' => $parent], $author);
-        $page = (string) $this->handleRequest($this->url(), cookies: $this->actingAs($author))->getContent();
+        $page = (string) $this->handleRequest($this->articleUrl(), cookies: $this->actingAs($author))->getContent();
 
         self::assertSame($parent, (int) Capsule::table('comments')->where('user_id', $author->id)->value('reply_to_id'));
         self::assertTrue(Capsule::table('notifications')->where('user_id', $answered->id)->where('module', 'comments')->exists());
@@ -107,16 +116,34 @@ final class LibraryDiscussionTest extends FunctionalTestCase
         self::assertStringContainsString('An answer', $notifications);
     }
 
-    public function testThePageLeadsBackToTheArticleAndTheLiveListFollowsTheCount(): void
+    public function testTheLiveListFollowsTheCountInTheCardOfTheArticle(): void
     {
         $this->comment(FunctionalUserFactory::create()->id);
 
-        $page = (string) $this->handleRequest($this->url())->getContent();
-        $live = (string) $this->handleRequest($this->url(), server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'])->getContent();
+        $page = (string) $this->handleRequest($this->articleUrl())->getContent();
+        $live = (string) $this->handleRequest($this->articleUrl(), server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'])->getContent();
 
-        self::assertMatchesRegularExpression('#<a class="site-subject-link" href="/library/[^"]*' . $this->articleId . '[^"]*"#', $page);
-        self::assertStringContainsString('data-live-list-region="comments-count"', $page);
-        self::assertStringContainsString('data-live-list-region="comments-count"', $live);
+        self::assertStringContainsString('data-live-list-region="comments-stat"', $page);
+        self::assertStringContainsString('data-live-list-region="comments-stat"', $live);
+        self::assertStringNotContainsString('<html', $live);
+    }
+
+    public function testTheCommentsPageAndTheTextPartDoNotMeet(): void
+    {
+        // Long enough for three pages of text.
+        $paragraphs = '';
+        foreach (['first', 'second', 'third'] as $part) {
+            $paragraphs .= '<p>' . $part . ' ' . str_repeat('word ', 1300) . '</p>';
+        }
+        Capsule::table('library_texts')->where('id', $this->articleId)->update(['text' => $paragraphs]);
+        $this->comment(FunctionalUserFactory::create()->id);
+
+        $second = (string) $this->handleRequest($this->articleUrl() . '?part=2')->getContent();
+
+        self::assertStringContainsString('<p>second ', $second);
+        self::assertStringNotContainsString('<p>first ', $second);
+        self::assertStringContainsString('?part=3', $second);
+        self::assertStringContainsString('A comment', $second);
     }
 
     public function testTheOldCommentsMoveIntoTheCore(): void
@@ -148,11 +175,17 @@ final class LibraryDiscussionTest extends FunctionalTestCase
         return '/library/article/' . $this->articleId . '/comments';
     }
 
+    private function articleUrl(): string
+    {
+        return '/library/shelf/article-' . $this->articleId . '/';
+    }
+
     private function article(bool $published = true, bool $comments = true): int
     {
         return Fixture::insert('library_texts', [
-            'cat_id'      => Fixture::insert('library_cats', ['name' => 'A shelf']),
+            'cat_id'      => $this->shelf ??= Fixture::insert('library_cats', ['name' => 'A shelf', 'slug' => 'shelf']),
             'name'        => 'An article',
+            'slug'        => 'article',
             'text'        => 'Body',
             'uploader_id' => $this->uploaderId,
             'premod'      => $published ? 1 : 0,

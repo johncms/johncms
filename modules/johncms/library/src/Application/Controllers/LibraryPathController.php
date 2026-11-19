@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Controllers;
 
+use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
@@ -18,14 +19,14 @@ final readonly class LibraryPathController
     ) {
     }
 
-    public function __invoke(string $libraryPath): ViewResponse
+    public function __invoke(Request $request, string $libraryPath): ViewResponse
     {
         if ($this->categoryPathService->findCategoryByPath($libraryPath) !== null) {
             return $this->sectionController->__invoke($libraryPath);
         }
 
         if ($this->articlePathService->parseArticlePath('/library/' . ltrim($libraryPath, '/')) !== null) {
-            return $this->articleController->__invoke($libraryPath);
+            return $this->articleController->__invoke($request, $libraryPath);
         }
 
         pageNotFound();

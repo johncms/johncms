@@ -893,3 +893,53 @@ msgstr[3] "%s голосов"
 
 msgid "Rating %s of 5"
 msgstr "Рейтинг %s из 5"
+
+msgid "From the section “%s”"
+msgstr "Из раздела «%s»"
+
+msgid "published %s"
+msgstr "опубликовано %s"
+
+msgid "%s reading"
+msgid_plural "%s readings"
+msgstr[0] "%s прочтение"
+msgstr[1] "%s прочтения"
+msgstr[2] "%s прочтений"
+msgstr[3] "%s прочтений"
+
+msgid "The article is waiting for moderation: only the moderators see it."
+msgstr "Статья ждёт модерации: её видят только модераторы."
+
+msgid "About the article"
+msgstr "О статье"
+
+msgid "Who added"
+msgstr "Добавил"
+
+msgid "Rating"
+msgstr "Рейтинг"
+
+msgid "Read"
+msgstr "Прочитано"
+
+msgid "go to the discussion"
+msgstr "перейти к обсуждению"
+
+msgid "Your score: %d of 5"
+msgstr "Ваша оценка: %d из 5"
+
+msgid "Rate the article"
+msgstr "Оцените статью"
+
+msgid "%d star"
+msgid_plural "%d stars"
+msgstr[0] "%d звезда"
+msgstr[1] "%d звезды"
+msgstr[2] "%d звёзд"
+msgstr[3] "%d звёзд"
+
+msgid "click a star to change the score"
+msgstr "нажмите на звезду, чтобы изменить оценку"
+
+msgid "click a star from 1 to 5"
+msgstr "нажмите на звезду от 1 до 5"

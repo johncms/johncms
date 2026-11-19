@@ -14,7 +14,8 @@ use Johncms\Modules\Library\Application\Services\Tree;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 
 /**
- * An article of the library, discussed through the comments of the core.
+ * An article of the library, discussed through the comments of the core under the article itself;
+ * the address of the discussion leads there.
  *
  * An article awaiting moderation is discussed by the moderators only. The one who uploaded it
  * removes the comments under it; the ban of the library closes its discussions too. An article
@@ -66,6 +67,7 @@ final readonly class LibraryCommentSubject implements CommentSubjectInterface
                 ...$this->sections((int) $article->getAttribute('cat_id')),
                 ['name' => $name, 'url' => $url],
             ],
+            embeddedIn: $url,
         );
     }
 

@@ -1,17 +1,25 @@
 {#
-    The form a signed in reader rates an article with.
+    The stars a member rates an article with. Each star is a button of the form, so a click votes
+    without a script; the stars up to the one under the pointer light up.
 
-    @param int id        The article.
-    @param int user_vote The score already given, or -1 when there is none yet.
+    @var id        int The article.
+    @var user_vote int The score already given, or -1 when there is none yet.
 #}
-<form action="/library/article/{{ id }}/vote" method="post">
+<form class="site-lib-vote" action="/library/article/{{ id }}/vote" method="post">
     <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-    <label for="vote" class="pe-2">{{ __('Select a rating:') }}</label>
-    <div class="form-inline">
-        <select name="vote" id="vote" class="form-control me-2">
+    <div class="site-lib-label" id="library-vote-title">
+        {% include '@theme/components/icon.twig' with {name: 'star', size: 12} only %}
+        {{ user_vote > 0 ? __('Your score: %d of 5')|format(user_vote) : __('Rate the article') }}
+    </div>
+    <div class="site-lib-vote__row">
+        <div class="site-lib-vote__stars" role="group" aria-labelledby="library-vote-title">
             {% for point in 1..5 %}
-                <option value="{{ point }}"{% if point == user_vote %} selected{% endif %}>{{ point }}</option>
+                <button type="submit" name="vote" value="{{ point }}" class="site-lib-vote__star{{ point <= user_vote ? ' site-lib-vote__star--on' }}"
+                    aria-label="{{ n__('%d star', '%d stars', point)|format(point) }}"{% if point == user_vote %} aria-pressed="true"{% endif %}>
+                    {% include '@theme/components/icon.twig' with {name: 'star', size: 26} only %}
+                </button>
             {% endfor %}
-        </select><input type="submit" class="btn btn-primary" value="{{ __('Vote') }}"/>
+        </div>
+        <span class="site-lib-about__dim">{{ user_vote > 0 ? __('click a star to change the score') : __('click a star from 1 to 5') }}</span>
     </div>
 </form>
