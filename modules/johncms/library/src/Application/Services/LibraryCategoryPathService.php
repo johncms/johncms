@@ -5,14 +5,25 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Services;
 
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
+use Symfony\Contracts\Service\ResetInterface;
 
-final class LibraryCategoryPathService
+/**
+ * The paths of the sections of the library, remembered for the rest of the request. Reset before
+ * every request, since a section may be renamed or moved between two of them.
+ */
+final class LibraryCategoryPathService implements ResetInterface
 {
     /** @var array<int, string> */
     private array $pathCache = [];
 
     /** @var array<string, LibraryCategory> */
     private array $categoryByPathCache = [];
+
+    public function reset(): void
+    {
+        $this->pathCache = [];
+        $this->categoryByPathCache = [];
+    }
 
     public function findCategoryByPath(string $path): ?LibraryCategory
     {

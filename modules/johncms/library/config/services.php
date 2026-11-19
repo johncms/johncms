@@ -26,7 +26,8 @@ return static function (ContainerConfigurator $container): void {
         ->public();
 
     $services->set(ArticleTextRenderer::class)->autowire()->public();
-    $services->set(LibraryCategoryPathService::class)->autowire()->public();
+    // autoconfigure() tags it as resettable, so the paths it remembers do not outlive the request.
+    $services->set(LibraryCategoryPathService::class)->autowire()->autoconfigure()->public();
     $services->set(LibraryArticlePathService::class)->autowire()->public();
     $services->set(LibrarySlugService::class)->autowire()->public();
     // The Services directory is not loaded as a whole, so the provider of the permissions is
