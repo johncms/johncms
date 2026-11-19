@@ -1,5 +1,8 @@
 // The contacts of the site: the feedback form in the main column, the ways to reach the site in a
-// card beside it, above it on a narrow page.
+// card beside it, above it when the page is narrow. The layout follows the width of the page rather
+// than of the window, which the menu shares on a desktop.
+
+.site-contacts-host { container: site-contacts / inline-size; }
 
 .site-contacts {
   display: grid;
@@ -10,6 +13,7 @@
   &--split &__form { grid-area: form; }
   &--split &__info { grid-area: info; position: sticky; inset-block-start: 1rem; }
 
+  &__form { container: site-contacts-form / inline-size; }
   &__card { --bs-card-border-radius: .75rem; --bs-card-spacer-y: 1.5rem; --bs-card-spacer-x: 1.5rem; }
   &__title { margin: 0 0 .25rem; font-size: 1.0625rem; font-weight: 700; letter-spacing: -.01em; }
   &__info &__title { margin-block-end: 1.125rem; }
@@ -38,14 +42,15 @@
   &__trap { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 
-@media (max-width: 900px) {
+@container site-contacts (max-width: 52rem) {
   .site-contacts--split { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'info' 'form'; }
   .site-contacts--split .site-contacts__info { position: static; }
 }
 
+@container site-contacts-form (max-width: 32rem) {
+  .site-contacts__row { grid-template-columns: minmax(0, 1fr); }
+}
+
 @media (max-width: 560px) {
-  .site-contacts {
-    &__card { --bs-card-spacer-y: 1.125rem; --bs-card-spacer-x: 1.125rem; }
-    &__row { grid-template-columns: minmax(0, 1fr); }
-  }
+  .site-contacts__card { --bs-card-spacer-y: 1.125rem; --bs-card-spacer-x: 1.125rem; }
 }
