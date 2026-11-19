@@ -163,6 +163,8 @@
       'The section is empty. This cannot be undone.' => 'Раздел пуст. Это нельзя отменить.',
       'The section holds sections or articles. Deleting them cannot be undone.' => 'В разделе есть подразделы или статьи. Их удаление нельзя отменить.',
       'Delete the cover image?' => 'Удалить обложку?',
+      'The article "%s" is published.' => 'Статья «%s» опубликована.',
+      'Publish all the articles waiting for moderation?' => 'Опубликовать все статьи, ожидающие модерации?',
     ),
   ),
 );

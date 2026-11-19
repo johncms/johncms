@@ -823,3 +823,9 @@ msgstr "В разделе есть подразделы или статьи. И�
 
 msgid "Delete the cover image?"
 msgstr "Удалить обложку?"
+
+msgid "The article \"%s\" is published."
+msgstr "Статья «%s» опубликована."
+
+msgid "Publish all the articles waiting for moderation?"
+msgstr "Опубликовать все статьи, ожидающие модерации?"

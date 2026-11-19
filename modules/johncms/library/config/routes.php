@@ -36,7 +36,11 @@ return static function (RouteCollection $router): void {
         $r->map(['GET', 'POST'], '/library/section/create', CreateSectionController::class)->name('library.section.create');
         // The discussion of an article: the comments of the core, under the address it always had.
         CommentRoutes::register($r, '/library/article/{id:number}/comments', LibraryCommentSubject::TYPE, 'library.article.comments');
-        $r->get('/library/premod', PremodController::class)->name('library.premod');
+        $r->get('/library/premod', [PremodController::class, 'index'])->name('library.premod');
+        $r->post('/library/premod/{id:number}/approve', [PremodController::class, 'approve'])->name('library.premod.approve');
+        $r->post('/library/premod/approve-all', [PremodController::class, 'approveAll'])
+            ->name('library.premod.approve-all')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->get('/library/tags', TagsController::class)->name('library.tags');
         $r->get('/library/latest-comments', LatestCommentsController::class)->name('library.latest-comments');
         $r->post('/library/section/{id:number}/move', MoveSectionController::class)->name('library.section.move');

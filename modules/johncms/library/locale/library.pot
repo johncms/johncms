@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:61
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:39
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:41
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:46
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:38
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:32
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:44
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:70
@@ -87,7 +87,7 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:65
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:95
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:96
-#: modules/johncms/library/templates/public/index.twig:61
+#: modules/johncms/library/templates/public/index.twig:60
 msgid "Create Section"
 msgstr ""
 
@@ -101,12 +101,12 @@ msgstr ""
 #: modules/johncms/library/templates/public/article.twig:94
 #: modules/johncms/library/templates/public/article.twig:95
 #: modules/johncms/library/templates/public/articles.twig:57
-#: modules/johncms/library/templates/public/components/section-admin-panel.twig:18
+#: modules/johncms/library/templates/public/components/section-admin-panel.twig:20
 #: modules/johncms/library/templates/public/components/section-delete.twig:37
 #: modules/johncms/library/templates/public/edit-article.twig:40
-#: modules/johncms/library/templates/public/premod.twig:42
-#: modules/johncms/library/templates/public/premod.twig:43
-#: modules/johncms/library/templates/public/sections.twig:61
+#: modules/johncms/library/templates/public/premod.twig:40
+#: modules/johncms/library/templates/public/premod.twig:41
+#: modules/johncms/library/templates/public/sections.twig:60
 msgid "Delete"
 msgstr ""
 
@@ -115,7 +115,7 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:43
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:67
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:40
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:40
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:112
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Access forbidden"
 msgstr ""
@@ -194,12 +194,21 @@ msgstr ""
 msgid "New Articles"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:38
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:47
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:98
-#: modules/johncms/library/src/Application/Controllers/PremodController.php:99
-#: modules/johncms/library/templates/public/index.twig:64
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:39
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:70
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:71
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:110
+#: modules/johncms/library/templates/public/index.twig:63
 msgid "Moderation Articles"
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:87
+#, php-format
+msgid "The article \"%s\" is published."
+msgstr ""
+
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:100
+msgid "All Articles added in database"
 msgstr ""
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:33
@@ -227,10 +236,10 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:54
 #: modules/johncms/library/src/Application/Services/Hashtags.php:182
 #: modules/johncms/library/templates/public/articles.twig:43
-#: modules/johncms/library/templates/public/index.twig:56
+#: modules/johncms/library/templates/public/index.twig:55
 #: modules/johncms/library/templates/public/latest-comments.twig:13
 #: modules/johncms/library/templates/public/search.twig:55
-#: modules/johncms/library/templates/public/sections.twig:48
+#: modules/johncms/library/templates/public/sections.twig:47
 #: modules/johncms/library/templates/public/top.twig:25
 msgid "The list is empty"
 msgstr ""
@@ -414,24 +423,24 @@ msgstr ""
 
 #: modules/johncms/library/templates/public/article.twig:88
 #: modules/johncms/library/templates/public/articles.twig:56
-#: modules/johncms/library/templates/public/components/section-admin-panel.twig:17
-#: modules/johncms/library/templates/public/sections.twig:60
+#: modules/johncms/library/templates/public/components/section-admin-panel.twig:19
+#: modules/johncms/library/templates/public/sections.twig:59
 msgid "Edit"
 msgstr ""
 
 #: modules/johncms/library/templates/public/article.twig:92
-#: modules/johncms/library/templates/public/premod.twig:40
+#: modules/johncms/library/templates/public/premod.twig:38
 msgid "Delete the article?"
 msgstr ""
 
 #: modules/johncms/library/templates/public/article.twig:93
-#: modules/johncms/library/templates/public/premod.twig:41
+#: modules/johncms/library/templates/public/premod.twig:39
 msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
 msgstr ""
 
 #: modules/johncms/library/templates/public/articles.twig:26
 #: modules/johncms/library/templates/public/components/article-row.twig:14
-#: modules/johncms/library/templates/public/premod.twig:28
+#: modules/johncms/library/templates/public/premod.twig:23
 #: modules/johncms/library/templates/public/search.twig:34
 #: modules/johncms/library/templates/public/tags.twig:20
 msgid "Author:"
@@ -439,9 +448,9 @@ msgstr ""
 
 #: modules/johncms/library/templates/public/articles.twig:47
 #: modules/johncms/library/templates/public/new.twig:14
-#: modules/johncms/library/templates/public/premod.twig:50
+#: modules/johncms/library/templates/public/premod.twig:48
 #: modules/johncms/library/templates/public/search.twig:47
-#: modules/johncms/library/templates/public/sections.twig:53
+#: modules/johncms/library/templates/public/sections.twig:52
 #: modules/johncms/library/templates/public/tags.twig:40
 msgid "Total"
 msgstr ""
@@ -458,7 +467,7 @@ msgstr ""
 msgid "Vote"
 msgstr ""
 
-#: modules/johncms/library/templates/public/components/section-admin-panel.twig:12
+#: modules/johncms/library/templates/public/components/section-admin-panel.twig:15
 msgid "Up"
 msgstr ""
 
@@ -639,33 +648,26 @@ msgid "The ROOT"
 msgstr ""
 
 #: modules/johncms/library/templates/public/new.twig:19
-#: modules/johncms/library/templates/public/premod.twig:58
+#: modules/johncms/library/templates/public/premod.twig:66
 #: modules/johncms/library/templates/public/search.twig:70
 #: modules/johncms/library/templates/public/tags.twig:44
 msgid "To Library"
 msgstr ""
 
-#: modules/johncms/library/templates/public/premod.twig:14
-msgid "All Articles added in database"
-msgstr ""
-
-#: modules/johncms/library/templates/public/premod.twig:17
-msgid "Article"
-msgstr ""
-
-#: modules/johncms/library/templates/public/premod.twig:17
-msgid "Added to the database"
-msgstr ""
-
-#: modules/johncms/library/templates/public/premod.twig:37
+#: modules/johncms/library/templates/public/premod.twig:34
 msgid "Approve"
 msgstr ""
 
-#: modules/johncms/library/templates/public/premod.twig:54
+#: modules/johncms/library/templates/public/premod.twig:55
+msgid "Publish all the articles waiting for moderation?"
+msgstr ""
+
+#: modules/johncms/library/templates/public/premod.twig:57
+#: modules/johncms/library/templates/public/premod.twig:59
 msgid "Approve all"
 msgstr ""
 
-#: modules/johncms/library/templates/public/premod.twig:56
+#: modules/johncms/library/templates/public/premod.twig:64
 msgid "No articles pending moderation."
 msgstr ""
 
@@ -686,7 +688,7 @@ msgstr ""
 msgid "New Search"
 msgstr ""
 
-#: modules/johncms/library/templates/public/sections.twig:59
+#: modules/johncms/library/templates/public/sections.twig:58
 msgid "Create"
 msgstr ""
 

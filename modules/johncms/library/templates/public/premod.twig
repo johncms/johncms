@@ -1,8 +1,7 @@
 {#
     Articles waiting for a moderator.
 
-    @param ?string approved_name Name of the article approved by the previous request.
-    @param bool    approved_all
+    @param ?array  message      text, type: result of the last action, shown as a toast.
     @param int     total
     @param array[] articles
     @param ?Markup pagination
@@ -10,12 +9,8 @@
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
-    {% if approved_all %}
-        <div class="alert alert-success">{{ __('All Articles added in database') }}</div>
-    {% elseif approved_name is not null %}
-        <div class="alert alert-success">
-            {{ __('Article') }} <strong>{{ approved_name }}</strong> {{ __('Added to the database') }}
-        </div>
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
     {% endif %}
 
     {% if total %}
@@ -33,8 +28,11 @@
                             } only %}
                         </div>
                     </div>
-                    <div class="mt-2">
-                        <a href="/library/premod?approve={{ article.id }}" class="pe-2">{{ __('Approve') }}</a>
+                    <div class="mt-2 d-flex gap-3">
+                        <form method="post" action="/library/premod/{{ article.id }}/approve">
+                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                            <button type="submit" class="btn btn-link p-0">{{ __('Approve') }}</button>
+                        </form>
                         {% include '@library/public/components/confirm-form.twig' with {
                             action: '/library/article/' ~ article.id ~ '/delete',
                             question: __('Delete the article?'),
@@ -51,7 +49,17 @@
         {% if pagination %}
             <div>{{ pagination }}</div>
         {% endif %}
-        <div class="mt-2"><a href="/library/premod?approve-all">{{ __('Approve all') }}</a></div>
+        <div class="mt-2">
+            {% include '@library/public/components/confirm-form.twig' with {
+                action: '/library/premod/approve-all',
+                question: __('Publish all the articles waiting for moderation?'),
+                text: '',
+                confirm: __('Approve all'),
+                tone: 'primary',
+                label: __('Approve all'),
+                class: 'btn btn-link p-0',
+            } only %}
+        </div>
     {% else %}
         <div class="alert alert-info">{{ __('No articles pending moderation.') }}</div>
     {% endif %}
