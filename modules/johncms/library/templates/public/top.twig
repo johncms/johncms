@@ -1,30 +1,34 @@
 {#
-    The rating listing, sorted by one of the three counters.
+    The best articles by one of three measures.
 
-    @param array[] filters  Sort buttons: name, url, active.
-    @param int     total
-    @param array[] articles
+    @var sorts    array[]  label, url, active.
+    @var articles array[]  See LibraryArticleCards::present().
+    @var toolbar  array    See LibraryToolbar.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
-{% block content %}
-    <div class="mb-3">
-        <div>{{ __('Sort') }}</div>
-        {% for filter in filters %}
-            <a href="{{ filter.url }}" class="btn btn-outline-secondary mt-1 btn-sm{{ filter.active ? ' active' }}">{{ filter.name }}</a>
-        {% endfor %}
-    </div>
+{% block content_class %}site-content--contained{% endblock %}
 
-    {% if total %}
-        {% for article in articles %}
-            {% include '@library/public/components/article-row.twig' with {article: article} only %}
-        {% endfor %}
-    {% else %}
-        <div class="row">
-            <div class="col-md-5">
-                <div class="alert alert-info shadow border-0">{{ __('The list is empty') }}</div>
+{% block content %}
+    <div class="site-library">
+        <div class="site-library__toolbar">
+            {% include '@library/public/components/toolbar.twig' with {toolbar: toolbar} only %}
+            <div class="site-library__sort">
+                <span class="site-library__sort-label" id="library-sort-label">{{ __('Sort') }}</span>
+                <div class="site-segmented" role="group" aria-labelledby="library-sort-label">
+                    {% for sort in sorts %}
+                        <a class="site-segmented__item" href="{{ sort.url }}"{% if sort.active %} aria-current="true"{% endif %}>{{ sort.label }}</a>
+                    {% endfor %}
+                </div>
             </div>
         </div>
-    {% endif %}
-    <div class="phdr"><a href="/library/">{{ __('Back') }}</a></div>
+        {% include '@library/public/components/article-list.twig' with {
+            heading: __('Top articles'),
+            count: articles|length,
+            articles: articles,
+            stats: true,
+            pagination: null,
+            empty: {icon: 'star', title: __('The list is empty'), text: __('The articles read, rated and discussed will appear here.')},
+        } only %}
+    </div>
 {% endblock %}

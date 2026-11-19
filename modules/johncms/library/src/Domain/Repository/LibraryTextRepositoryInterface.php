@@ -9,11 +9,6 @@ use Johncms\Modules\Library\Domain\Models\LibraryText;
 
 interface LibraryTextRepositoryInterface
 {
-    public function countTopByField(string $field): int;
-
-    /** The published articles that have votes. */
-    public function countTopByRating(): int;
-
     /**
      * The published articles with the most of the counter.
      *

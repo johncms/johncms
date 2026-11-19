@@ -12,21 +12,6 @@ use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 
 class LibraryTextRepository implements LibraryTextRepositoryInterface
 {
-    public function countTopByField(string $field): int
-    {
-        return LibraryText::query()->where('premod', 1)->where($field, '>', 0)->count();
-    }
-
-    public function countTopByRating(): int
-    {
-        return (int) Capsule::table('cms_library_rating')
-            ->join('library_texts', 'library_texts.id', '=', 'cms_library_rating.st_id')
-            ->where('library_texts.premod', 1)
-            ->distinct()
-            ->count('cms_library_rating.st_id');
-    }
-
-
     public function getTopByField(string $field, int $limit): Collection
     {
         return LibraryText::query()

@@ -35,13 +35,9 @@ class Hashtags
             . ' WHERE `tag_name` = ? AND `library_texts`.`premod` = 1'
         );
         $stmt->execute([$tag]);
-        if ($stmt->rowCount()) {
-            $res = $stmt->fetchAll(PDO::FETCH_COLUMN, 0);
-        } else {
-            return null;
-        }
+        $ids = $stmt->fetchAll(PDO::FETCH_COLUMN, 0);
 
-        return $res;
+        return $ids !== [] ? $ids : null;
     }
 
     /**

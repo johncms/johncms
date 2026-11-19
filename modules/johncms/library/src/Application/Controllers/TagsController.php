@@ -7,21 +7,25 @@ namespace Johncms\Modules\Library\Application\Controllers;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
+use Johncms\Modules\Library\Application\Services\Hashtags;
+use Johncms\Modules\Library\Application\View\LibraryArticleCards;
+use Johncms\Modules\Library\Application\View\LibraryToolbar;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\NavChain;
-use Johncms\Http\Request;
-use Johncms\Modules\Library\Application\Services\Hashtags;
-use Johncms\Utils\DateFormatterInterface;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class TagsController
 {
     public function __construct(
         private NavChain $navChain,
-        private DateFormatterInterface $dateFormatter,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private LibrarySectionTreeReader $sectionTree,
+        private LibraryArticleCards $articleCards,
+        private LibraryToolbar $toolbar,
     ) {
     }
 
@@ -45,17 +49,7 @@ final readonly class TagsController
             );
         }
 
-        $articleIds = (new Hashtags(0))->getAllTagStats($tag);
-
-        if (! $articleIds) {
-            return new ViewResponse('@theme/pages/result.twig', [
-                'title'    => __('Tags'),
-                'type'     => 'alert-info',
-                'message'  => __('The list is empty'),
-                'back_url' => '/library/',
-            ]);
-        }
-
+        $articleIds = (new Hashtags(0))->getAllTagStats($tag) ?? [];
         $total = count($articleIds);
 
         $pagination = $this->paginationFactory->create($total);
@@ -64,46 +58,25 @@ final readonly class TagsController
             redirect($redirectUrl);
         }
 
-        $pageTitle     = __('Articles tagged: %s', $tag);
-        $documentTitle = $pageTitle . ' — ' . __('Library');
-        $meta          = new PageMeta($documentTitle, $pagination->getCurrentPage());
+        $pageTitle = __('Articles tagged: %s', $tag);
+        $meta = new PageMeta($pageTitle . ' — ' . __('Library'), $pagination->getCurrentPage());
 
-        $ids = array_slice($articleIds, $pagination->getOffset(), $pagination->getPerPage());
-
+        $ids = array_map('intval', array_slice($articleIds, $pagination->getOffset(), $pagination->getPerPage()));
         $articles = LibraryText::query()
-            ->selectRaw('`id`, `cat_id`, `slug`, `name`, `time`, `uploader`, `uploader_id`, `count_views`, `comm_count`, `comments`, SUBSTRING(`text`, 1, 200) as `text_preview`')
+            ->select(['id', 'cat_id', 'slug', 'name', 'announce', 'time', 'uploader', 'uploader_id', 'count_views', 'comm_count'])
             ->whereIn('id', $ids)
+            ->where('premod', 1)
             ->get()
-            ->keyBy('id');
-
-        $list = [];
-        foreach ($ids as $articleId) {
-            $article = $articles->get($articleId);
-            if ($article === null) {
-                continue;
-            }
-
-            $list[] = [
-                'id'          => $article->id,
-                'url'         => $article->url,
-                'name'        => $article->name,
-                'text'        => strip_tags((string) $article->text_preview),
-                'uploader_id' => $article->uploader_id,
-                'uploader'    => $article->uploader,
-                'date'        => $this->dateFormatter->format($article->time),
-                'count_views' => $article->count_views,
-                'comm_count'  => $article->comm_count,
-                'comments'    => (bool) $article->comments,
-                'tags'        => (new Hashtags($article->id))->getTagLinks(),
-            ];
-        }
+            ->sortBy(static fn (LibraryText $article): int => (int) array_search((int) $article->getKey(), $ids, true));
 
         return new ViewResponse('@library/public/tags.twig', [
             'title'       => $meta->title,
             'page_title'  => $pageTitle,
             'description' => $meta->description,
+            'tag'         => $tag,
             'total'       => $total,
-            'articles'    => $list,
+            'articles'    => $this->articleCards->present($articles, $this->sectionTree->read()),
+            'toolbar'     => $this->toolbar->data(),
             'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
         ]);
     }

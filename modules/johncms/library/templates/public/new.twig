@@ -1,21 +1,26 @@
 {#
-    Articles added recently.
+    Articles published over the last three days.
 
-    @param int     total
-    @param array[] articles
-    @param ?Markup pagination
+    @var total      int
+    @var articles   array[]      See LibraryArticleCards::present().
+    @var toolbar    array        See LibraryToolbar.
+    @var pagination \Twig\Markup|null
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    {% for article in articles %}
-        {% include '@library/public/components/article-row.twig' with {article: article} only %}
-    {% endfor %}
-    <div class="mt-2">{{ __('Total') }}: {{ total }}</div>
-    {% if pagination %}
-        <div>{{ pagination }}</div>
-    {% endif %}
-    <div class="mt-2">
-        <a href="/library/">{{ __('To Library') }}</a>
+    <div class="site-library">
+        <div class="site-library__toolbar">
+            {% include '@library/public/components/toolbar.twig' with {toolbar: toolbar} only %}
+        </div>
+        {% include '@library/public/components/article-list.twig' with {
+            heading: __('Over the last three days'),
+            count: total,
+            articles: articles,
+            pagination: pagination,
+            empty: {icon: 'sparkles', title: __('No new articles'), text: __('The articles published over the last three days will appear here.')},
+        } only %}
     </div>
 {% endblock %}

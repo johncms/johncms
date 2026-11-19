@@ -10,10 +10,12 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
+use Johncms\Modules\Library\Application\View\LibraryArticleCards;
+use Johncms\Modules\Library\Application\View\LibraryToolbar;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\NavChain;
-use Johncms\Utils\DateFormatterInterface;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -23,7 +25,9 @@ final readonly class PremodController
         private AccessCheckerInterface $accessChecker,
         private NavChain $navChain,
         private LibraryMessages $messages,
-        private DateFormatterInterface $dateFormatter,
+        private LibrarySectionTreeReader $sectionTree,
+        private LibraryArticleCards $articleCards,
+        private LibraryToolbar $toolbar,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
     ) {
@@ -47,31 +51,20 @@ final readonly class PremodController
         }
 
         $articles = LibraryText::query()
-            ->select(['id', 'cat_id', 'slug', 'name', 'time', 'uploader', 'uploader_id'])
+            ->select(['id', 'cat_id', 'slug', 'name', 'announce', 'time', 'uploader', 'uploader_id', 'count_views', 'comm_count'])
             ->where('premod', 0)
             ->orderByDesc('time')
             ->offset($pagination->getOffset())
             ->limit($pagination->getPerPage())
             ->get();
 
-        $articleData = [];
-        foreach ($articles as $article) {
-            $articleData[] = [
-                'id'          => $article->id,
-                'url'         => $article->url,
-                'name'        => $article->name,
-                'uploader_id' => $article->uploader_id,
-                'uploader'    => $article->uploader,
-                'date'        => $this->dateFormatter->format($article->time),
-            ];
-        }
-
         return new ViewResponse('@library/public/premod.twig', [
             'title'         => __('Moderation Articles'),
             'page_title'    => __('Moderation Articles'),
             'message'       => $this->messages->pull(),
             'total'         => $total,
-            'articles'      => $articleData,
+            'articles'      => $this->articleCards->present($articles, $this->sectionTree->read()),
+            'toolbar'       => $this->toolbar->data('premod'),
             'pagination'    => $pagination->hasPages() ? $pagination->render() : null,
         ]);
     }

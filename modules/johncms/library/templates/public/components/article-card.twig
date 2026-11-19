@@ -2,7 +2,11 @@
     An article in a listing of the library. The title link stretches over the card; the links in
     the line under it stay above that layer.
 
-    @var article array See LibraryArticleCards::present().
+    @var article array See LibraryArticleCards::present(); name and announce may be markup, the
+                       highlighted words of a search.
+    @var stats   bool  Show the readings and the comments, for the listings ordered by them.
+
+    Block actions: buttons under the card, lifted above its link; embed the card to fill it.
 #}
 <article class="card site-lib-article">
     <div class="card-body">
@@ -20,10 +24,17 @@
             </span>
             <span class="site-lib-article__sep" aria-hidden="true">·</span>
             <span>{{ article.date }}</span>
+            {% if stats|default(false) %}
+                <span class="site-lib-article__sep" aria-hidden="true">·</span>
+                <span title="{{ __('Readings') }}">{% include '@theme/components/icon.twig' with {name: 'eye', size: 12} only %} {{ article.views|format_number }}</span>
+                <span title="{{ __('Comments') }}">{% include '@theme/components/icon.twig' with {name: 'message-square', size: 12} only %} {{ article.comments|format_number }}</span>
+            {% endif %}
             <span class="site-lib-article__rating">
                 {% include '@library/public/components/stars.twig' with {rate: article.rate} only %}
                 <span class="site-lib-article__votes">{{ n__('%s vote', '%s votes', article.votes)|format(article.votes|format_number) }}</span>
             </span>
         </div>
+        {% set actions %}{% block actions %}{% endblock %}{% endset %}
+        {% if actions|trim %}<div class="site-lib-article__actions">{{ actions }}</div>{% endif %}
     </div>
 </article>

@@ -7,6 +7,7 @@ namespace Johncms\Modules\Library\Application\Controllers;
 use Johncms\Comments\Application\CommentsService;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
+use Johncms\Modules\Library\Application\View\LibraryToolbar;
 use Johncms\NavChain;
 
 /**
@@ -19,6 +20,7 @@ final readonly class LatestCommentsController
     public function __construct(
         private NavChain $navChain,
         private CommentsService $comments,
+        private LibraryToolbar $toolbar,
     ) {
     }
 
@@ -31,6 +33,7 @@ final readonly class LatestCommentsController
             'title'      => __('Latest comments'),
             'page_title' => __('Latest comments'),
             'items'      => $this->comments->latest(LibraryCommentSubject::TYPE, self::LIMIT, 0),
+            'toolbar'    => $this->toolbar->data('comments'),
         ]);
     }
 }

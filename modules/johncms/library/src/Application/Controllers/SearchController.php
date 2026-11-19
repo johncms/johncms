@@ -7,23 +7,30 @@ namespace Johncms\Modules\Library\Application\Controllers;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
+use Johncms\Modules\Library\Application\Services\Utils;
+use Johncms\Modules\Library\Application\View\LibraryArticleCards;
+use Johncms\Modules\Library\Application\View\LibraryToolbar;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 use Johncms\NavChain;
-use Johncms\Http\Request;
-use Johncms\Modules\Library\Application\Services\Utils;
-use Johncms\Utils\DateFormatterInterface;
 use Johncms\Utils\PlainTextFormatter;
 use Twig\Markup;
 
 final readonly class SearchController
 {
+    private const int MIN_LENGTH = 4;
+    private const int MAX_LENGTH = 64;
+
     public function __construct(
         private NavChain $navChain,
-        private DateFormatterInterface $dateFormatter,
         private LibraryTextRepositoryInterface $repository,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private LibrarySectionTreeReader $sectionTree,
+        private LibraryArticleCards $articleCards,
+        private LibraryToolbar $toolbar,
     ) {
     }
 
@@ -32,82 +39,31 @@ final readonly class SearchController
         $this->navChain->add(__('Library'), '/library/');
         $this->navChain->add(__('Search'));
 
-        $rawQuery = $request->query->has('search') ? $request->queryParam('search') : false;
-        $query = $rawQuery !== false ? rawurldecode(trim($rawQuery)) : false;
-        if ($query !== false) {
-            $query = trim(preg_replace('/[+\-><()~*"]+/', ' ', $query));
-        }
-
+        // The operators of the boolean mode of MySQL are taken out: the words are searched as they are.
+        $query = trim((string) preg_replace('/[+\-><()~*"]+/', ' ', rawurldecode(trim($request->queryParam('search', '')))));
         $inTitle = $request->query->has('t');
+        $length = mb_strlen($query);
+        $error = $query !== '' && ($length < self::MIN_LENGTH || $length > self::MAX_LENGTH)
+            ? __('The query takes from %d to %d characters.', self::MIN_LENGTH, self::MAX_LENGTH)
+            : '';
+        $searched = $query !== '' && $error === '';
 
-        if ($query === false || $query === '') {
-            $documentTitle = __('Search') . ' — ' . __('Library');
-
-            return new ViewResponse('@library/public/search.twig', [
-                'title'       => $documentTitle,
-                'page_title'  => __('Search'),
-                'description' => $documentTitle,
-                'total'       => 0,
-                'query'       => '',
-                'in_titles'   => $inTitle,
-                'results'     => [],
-                'pagination'  => null,
-            ]);
-        }
-
-        $items = [];
-        $error = mb_strlen($query) < 4 || mb_strlen($query) > 64;
-
-        $total = $error ? 0 : $this->repository->searchCount($query, $inTitle);
-
+        $total = $searched ? $this->repository->searchCount($query, $inTitle) : 0;
         $pagination = $this->paginationFactory->create($total);
         $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
         if ($redirectUrl !== null) {
             redirect($redirectUrl);
         }
 
-        $pageTitle = __('Search results for: %s', $query);
-        $documentTitle = $pageTitle . ' — ' . __('Library');
-        $meta = new PageMeta($documentTitle, $pagination->getCurrentPage());
+        $pageTitle = $searched ? __('Search results for: %s', $query) : __('Search');
+        $meta = new PageMeta($pageTitle . ' — ' . __('Library'), $pagination->getCurrentPage());
 
-        if (! $error && $total) {
-            $words = explode(' ', $query);
+        $results = [];
+        if ($searched && $total > 0) {
             $texts = $this->repository->search($query, $inTitle, $pagination->getCurrentPage(), $pagination->getPerPage());
-
-            foreach ($texts as $text) {
-                $plainText = trim((string) preg_replace('/\s+/u', ' ', strip_tags((string) $text->text)));
-                $pos = 100;
-                foreach ($words as $word) {
-                    if (($found = mb_stripos($plainText, str_replace('*', '', $word))) !== false) {
-                        $pos = $found;
-                        break;
-                    }
-                }
-                $pos = $pos < 100 ? 100 : $pos;
-
-                // The keywords are wrapped in a highlight, so both values become markup and are
-                // escaped here rather than by the template.
-                $name = PlainTextFormatter::escape($text->name);
-                $excerpt = PlainTextFormatter::escape(mb_substr($plainText, $pos - 100, 400));
-
-                foreach ($words as $word) {
-                    if ($inTitle) {
-                        $name = Utils::replaceKeywords($word, $name);
-                    } else {
-                        $excerpt = Utils::replaceKeywords($word, $excerpt);
-                    }
-                }
-
-                $items[] = [
-                    'id'          => $text->id,
-                    'url'         => $text->url,
-                    'name'        => new Markup($name, 'UTF-8'),
-                    'text'        => new Markup($excerpt, 'UTF-8'),
-                    'uploader_id' => $text->uploader_id,
-                    'uploader'    => $text->uploader,
-                    'date'        => $this->dateFormatter->format($text->time),
-                    'count_views' => $text->count_views,
-                ];
+            $results = $this->articleCards->present($texts, $this->sectionTree->read());
+            foreach ($texts as $index => $text) {
+                $results[$index] = $this->highlight($results[$index], (string) $text->getAttribute('text'), $query, $inTitle);
             }
         }
 
@@ -115,11 +71,52 @@ final readonly class SearchController
             'title'       => $meta->title,
             'page_title'  => $pageTitle,
             'description' => $meta->description,
-            'total'       => $total,
             'query'       => $query,
             'in_titles'   => $inTitle,
-            'results'     => $items,
+            'searched'    => $searched,
+            'error'       => $error,
+            'total'       => $total,
+            'results'     => $results,
+            'toolbar'     => $this->toolbar->data('search'),
             'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
         ]);
+    }
+
+    /**
+     * Marks the words found: in the title when the search was in the titles, otherwise in an excerpt
+     * of the text around the first of them, which takes the place of the announcement. Both are
+     * escaped here and become markup.
+     *
+     * @param array<string, mixed> $card
+     * @return array<string, mixed>
+     */
+    private function highlight(array $card, string $html, string $query, bool $inTitle): array
+    {
+        $words = explode(' ', $query);
+        $name = PlainTextFormatter::escape((string) $card['name']);
+
+        if ($inTitle) {
+            foreach ($words as $word) {
+                $name = Utils::replaceKeywords($word, $name);
+            }
+
+            return ['name' => new Markup($name, 'UTF-8')] + $card;
+        }
+
+        $plainText = trim((string) preg_replace('/\s+/u', ' ', strip_tags($html)));
+        $position = 0;
+        foreach ($words as $word) {
+            $found = mb_stripos($plainText, $word);
+            if ($found !== false) {
+                $position = max(0, $found - 100);
+                break;
+            }
+        }
+        $excerpt = PlainTextFormatter::escape(($position > 0 ? '…' : '') . mb_substr($plainText, $position, 300) . '…');
+        foreach ($words as $word) {
+            $excerpt = Utils::replaceKeywords($word, $excerpt);
+        }
+
+        return ['announce' => new Markup($excerpt, 'UTF-8')] + $card;
     }
 }

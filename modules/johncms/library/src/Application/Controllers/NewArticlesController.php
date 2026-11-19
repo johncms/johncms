@@ -8,20 +8,22 @@ use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\View\ViewResponse;
-use Johncms\Modules\Library\Domain\Models\LibraryCategory;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
+use Johncms\Modules\Library\Application\View\LibraryArticleCards;
+use Johncms\Modules\Library\Application\View\LibraryToolbar;
 use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
 use Johncms\NavChain;
-use Johncms\Modules\Library\Application\Services\Rating;
-use Johncms\Utils\DateFormatterInterface;
 
 final readonly class NewArticlesController
 {
     public function __construct(
         private NavChain $navChain,
-        private DateFormatterInterface $dateFormatter,
         private LibraryTextRepositoryInterface $repository,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private LibrarySectionTreeReader $sectionTree,
+        private LibraryArticleCards $articleCards,
+        private LibraryToolbar $toolbar,
     ) {
     }
 
@@ -41,36 +43,15 @@ final readonly class NewArticlesController
         $this->navChain->add(__('Library'), '/library/');
         $this->navChain->add($pageTitle);
 
-        $texts = $total ? $this->repository->getNew($pagination->getCurrentPage(), $pagination->getPerPage()) : collect();
-
-        $items = [];
-        foreach ($texts as $text) {
-            $rate     = new Rating($text->id);
-            $category = LibraryCategory::query()->find($text->cat_id);
-
-            $items[] = [
-                'id'          => $text->id,
-                'url'         => $text->url,
-                'name'        => $text->name,
-                'announce'    => $text->announce,
-                'cat_url'     => $category !== null ? $category->url : '/library/',
-                'cat_name'    => $category?->name ?? '',
-                'uploader_id' => $text->uploader_id,
-                'uploader'    => $text->uploader,
-                'date'        => $this->dateFormatter->format($text->time),
-                'rate'        => $rate->getRate(),
-                'votes'       => $rate->getVotesCount(),
-                'comments'    => (bool) $text->comments,
-                'comm_count'  => $text->comm_count,
-            ];
-        }
+        $texts = $total ? $this->repository->getNew($pagination->getCurrentPage(), $pagination->getPerPage()) : [];
 
         return new ViewResponse('@library/public/new.twig', [
             'title'       => $meta->title,
             'page_title'  => $pageTitle,
             'description' => $meta->description,
             'total'       => $total,
-            'articles'    => $items,
+            'articles'    => $this->articleCards->present($texts, $this->sectionTree->read()),
+            'toolbar'     => $this->toolbar->data('new'),
             'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
         ]);
     }

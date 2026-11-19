@@ -1,0 +1,25 @@
+{#
+    A listing of articles under a heading with their number, or an empty state.
+
+    @var heading    string
+    @var count      int
+    @var articles   array[]      See LibraryArticleCards::present().
+    @var stats      bool         Show the readings and the comments of each article.
+    @var pagination \Twig\Markup|null
+    @var empty      array        icon, title, text of the empty state.
+#}
+<section class="site-library__section" aria-labelledby="library-list-title">
+    <h2 class="site-library__heading" id="library-list-title">
+        {{ heading }} <span class="site-library__count">{{ count|format_number }}</span>
+    </h2>
+    {% if articles %}
+        <div class="site-library__list">
+            {% for article in articles %}
+                {% include '@library/public/components/article-card.twig' with {article: article, stats: stats|default(false)} only %}
+            {% endfor %}
+        </div>
+        {% if pagination %}<div class="site-library__pagination">{{ pagination }}</div>{% endif %}
+    {% else %}
+        {% include '@theme/components/empty-state.twig' with {icon: empty.icon, title: empty.title, description: empty.text} only %}
+    {% endif %}
+</section>

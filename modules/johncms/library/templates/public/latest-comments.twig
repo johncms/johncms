@@ -1,16 +1,24 @@
 {#
     The newest comments on the articles.
 
-    @var items list<\Johncms\Comments\Application\DTO\LatestCommentDTO>
+    @var items   list<\Johncms\Comments\Application\DTO\LatestCommentDTO>
+    @var toolbar array See LibraryToolbar.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content_class %}site-content--contained{% endblock %}
 
 {% block content %}
+    <div class="site-library__toolbar mb-4">
+        {% include '@library/public/components/toolbar.twig' with {toolbar: toolbar} only %}
+    </div>
     <section class="site-discussion">
         {% if items is empty %}
-            <div class="site-discussion__empty">{{ __('The list is empty') }}</div>
+            {% include '@theme/components/empty-state.twig' with {
+                icon: 'message-square',
+                title: __('No comments yet'),
+                description: __('The comments on the articles will appear here.'),
+            } only %}
         {% else %}
             <div class="site-discussion__feed">
                 {% for item in items %}

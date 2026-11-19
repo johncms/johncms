@@ -1,67 +1,76 @@
 {#
     Articles waiting for a moderator.
 
-    @param ?array  message      text, type: result of the last action, shown as a toast.
-    @param int     total
-    @param array[] articles
-    @param ?Markup pagination
+    @var total      int
+    @var articles   array[]      See LibraryArticleCards::present().
+    @var toolbar    array        See LibraryToolbar.
+    @var pagination \Twig\Markup|null
+    @var message    array|null   text, type: result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
+
+{% block content_class %}site-content--contained{% endblock %}
 
 {% block content %}
     {% if message %}
         {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
     {% endif %}
-
-    {% if total %}
-        {% for article in articles %}
-            <div class="card mb-3 shadow border-0">
-                <div class="card-body">
-                    <a href="{{ article.url }}" class="card-title h3">{{ article.name }}</a>
-                    <div class="text-muted small d-flex align-items-center flex-wrap mt-1">
-                        <div class="me-2">
-                            <span>{{ __('Author:') }}</span>
-                            {%- include '@library/public/components/uploader.twig' with {
-                                user_id: article.uploader_id,
-                                name: article.uploader,
-                                date: article.date
-                            } only %}
-                        </div>
-                    </div>
-                    <div class="mt-2 d-flex gap-3">
-                        <form method="post" action="/library/premod/{{ article.id }}/approve">
-                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                            <button type="submit" class="btn btn-link p-0">{{ __('Approve') }}</button>
-                        </form>
-                        {% include '@library/public/components/confirm-form.twig' with {
-                            action: '/library/article/' ~ article.id ~ '/delete',
-                            question: __('Delete the article?'),
-                            text: __('Its comments, tags and rating are deleted with it. This cannot be undone.'),
-                            confirm: __('Delete'),
-                            label: __('Delete'),
-                            class: 'btn btn-link p-0',
-                        } only %}
-                    </div>
-                </div>
-            </div>
-        {% endfor %}
-        <div>{{ __('Total') }}: {{ total }}</div>
-        {% if pagination %}
-            <div>{{ pagination }}</div>
-        {% endif %}
-        <div class="mt-2">
-            {% include '@library/public/components/confirm-form.twig' with {
-                action: '/library/premod/approve-all',
-                question: __('Publish all the articles waiting for moderation?'),
-                text: '',
-                confirm: __('Approve all'),
-                tone: 'primary',
-                label: __('Approve all'),
-                class: 'btn btn-link p-0',
-            } only %}
+    <div class="site-library">
+        <div class="site-library__toolbar">
+            {% include '@library/public/components/toolbar.twig' with {toolbar: toolbar} only %}
+            {% if total > 1 %}
+                {% include '@library/public/components/confirm-form.twig' with {
+                    action: '/library/premod/approve-all',
+                    question: __('Publish all the articles waiting for moderation?'),
+                    text: '',
+                    confirm: __('Approve all'),
+                    tone: 'primary',
+                    label: __('Approve all'),
+                    class: 'btn btn-primary btn-sm',
+                    icon: 'check',
+                } only %}
+            {% endif %}
         </div>
-    {% else %}
-        <div class="alert alert-info">{{ __('No articles pending moderation.') }}</div>
-    {% endif %}
-    <p><a href="/library/">{{ __('To Library') }}</a></p>
+
+        <section class="site-library__section" aria-labelledby="library-list-title">
+            <h2 class="site-library__heading" id="library-list-title">
+                {{ __('Waiting for moderation') }} <span class="site-library__count">{{ total|format_number }}</span>
+            </h2>
+            {% if articles %}
+                <div class="site-library__list">
+                    {% for article in articles %}
+                        {% embed '@library/public/components/article-card.twig' with {article: article} only %}
+                            {% block actions %}
+                                <form method="post" action="/library/premod/{{ article.id }}/approve">
+                                    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                    <button type="submit" class="btn btn-outline-primary btn-xs">
+                                        {% include '@theme/components/icon.twig' with {name: 'check', size: 12} only %} {{ __('Approve') }}
+                                    </button>
+                                </form>
+                                <a class="btn btn-outline-secondary btn-xs" href="/library/article/{{ article.id }}/edit">
+                                    {% include '@theme/components/icon.twig' with {name: 'pencil', size: 12} only %} {{ __('Edit') }}
+                                </a>
+                                {% include '@library/public/components/confirm-form.twig' with {
+                                    action: '/library/article/' ~ article.id ~ '/delete',
+                                    question: __('Delete the article?'),
+                                    text: __('Its comments, tags and rating are deleted with it. This cannot be undone.'),
+                                    confirm: __('Delete'),
+                                    label: __('Delete'),
+                                    class: 'btn btn-outline-danger btn-xs',
+                                    icon: 'trash-2',
+                                } only %}
+                            {% endblock %}
+                        {% endembed %}
+                    {% endfor %}
+                </div>
+                {% if pagination %}<div class="site-library__pagination">{{ pagination }}</div>{% endif %}
+            {% else %}
+                {% include '@theme/components/empty-state.twig' with {
+                    icon: 'shield',
+                    title: __('No articles pending moderation.'),
+                    description: __('The articles the members write appear here before they are published.'),
+                } only %}
+            {% endif %}
+        </section>
+    </div>
 {% endblock %}

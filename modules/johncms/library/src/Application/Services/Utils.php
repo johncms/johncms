@@ -67,7 +67,7 @@ class Utils
     {
         $search = str_replace('*', '', $search);
 
-        return mb_strlen($search) < 3 ? $text : preg_replace('|(' . preg_quote($search, '/') . ')|siu', '<span style="background-color: #FFFF33">$1</span>', $text);
+        return mb_strlen($search) < 3 ? $text : preg_replace('|(' . preg_quote($search, '|') . ')|siu', '<mark>$1</mark>', $text);
     }
 
     public static function unlinkImages(int $id): void
