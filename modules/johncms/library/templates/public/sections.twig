@@ -6,10 +6,14 @@
     @param array[] sections
     @param bool    admin
     @param ?Markup pagination
+    @param string  message      Result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message} only %}
+    {% endif %}
     {% if total %}
         {% for section in sections %}
             <div class="shadow border-radius-12 forum-section post-item mb-2">

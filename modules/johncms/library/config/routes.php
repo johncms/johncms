@@ -22,6 +22,7 @@ use Johncms\Modules\Library\Application\Controllers\NewArticlesController;
 use Johncms\Modules\Library\Application\Controllers\SearchController;
 use Johncms\Modules\Library\Application\Controllers\TopController;
 use Johncms\Modules\Library\Application\Middlewares\LibraryAccessMiddleware;
+use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Router\RouteCollection;
 use Johncms\Comments\CommentRoutes;
 use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
@@ -42,7 +43,9 @@ return static function (RouteCollection $router): void {
         $r->get('/library/article/{id:number}/download/{type}', DownloadArticleController::class)->name('library.article.download');
         $r->map(['GET', 'POST'], '/library/article/{id:number}/edit', EditArticleController::class)->name('library.article.edit');
         $r->map(['GET', 'POST'], '/library/section/{id:number}/edit', EditSectionController::class)->name('library.section.edit');
-        $r->get('/library/article/{id:number}/delete', DeleteArticleController::class)->name('library.article.delete');
+        $r->post('/library/article/{id:number}/delete', DeleteArticleController::class)
+            ->name('library.article.delete')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->get('/library/article/{id:number}/image/delete', DeleteArticleImageController::class)->name('library.article.image.delete');
         $r->map(['GET', 'POST'], '/library/section/{id:number}/delete', DeleteSectionController::class)->name('library.section.delete');
 

@@ -4,28 +4,33 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Controllers;
 
+use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Comments\Application\CommentsService;
-use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
-use Johncms\Http\Request;
+use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
+use Johncms\Modules\Library\Application\Flash\LibraryMessages;
+use Johncms\Modules\Library\Application\Services\Hashtags;
+use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
-use Johncms\Modules\Library\Application\Services\Tree;
 use Johncms\Modules\Library\Application\Services\Utils;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
-use Johncms\NavChain;
+use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class DeleteArticleController
 {
     public function __construct(
         private AccessCheckerInterface $accessChecker,
-        private NavChain $navChain,
         private CommentsService $comments,
+        private LibraryCategoryPathService $categoryPathService,
+        private LibraryMessages $messages,
     ) {
     }
 
-    public function __invoke(Request $request, int $id): ViewResponse
+    /** Carried out only from a confirmed form (RequireConfirmationMiddleware). */
+    public function __invoke(int $id): RedirectResponse|ViewResponse
     {
         if (! $this->accessChecker->allows(LibraryPermissions::MODERATE)) {
             return new ViewResponse(
@@ -39,39 +44,16 @@ final readonly class DeleteArticleController
             );
         }
 
-        $article = LibraryText::query()->find($id);
+        $article = LibraryText::query()->find($id) ?? throw new PageNotFoundException();
 
-        if ($article === null) {
-            return new ViewResponse('@theme/pages/result.twig', [
-                'title'   => __('Delete'),
-                'type'    => 'alert-danger',
-                'message' => __('Articles do not exist'),
-            ]);
-        }
+        Utils::unlinkImages($id);
+        $this->comments->deleteForSubjects(LibraryCommentSubject::TYPE, [$id]);
+        (new Hashtags($id))->delTags();
+        Capsule::table('cms_library_rating')->where('st_id', $id)->delete();
+        $article->delete();
 
-        $this->navChain->add(__('Library'), '/library/');
-        $dirNav = new Tree($article->cat_id);
-        $dirNav->processNavPanel();
-        $dirNav->printNavPanel();
-        $this->navChain->add($article->name, $article->url);
-        $this->navChain->add(__('Delete Article'));
+        $this->messages->add(__('Article "%s" has been deleted.', $article->name));
 
-        $deleted = false;
-
-        if ($request->query->has('yes')) {
-            Utils::unlinkImages($id);
-            $this->comments->deleteForSubjects(LibraryCommentSubject::TYPE, [$id]);
-            $article->delete();
-            $deleted = true;
-        }
-
-        return new ViewResponse('@library/public/delete-article.twig', [
-            'title'       => __('Delete Article'),
-            'page_title'  => __('Delete Article'),
-            'id'          => $id,
-            'article_url' => $article->url,
-            'name'        => $article->name,
-            'deleted'     => $deleted,
-        ]);
+        return new RedirectResponse($this->categoryPathService->getCategoryUrlById((int) $article->cat_id) ?? '/library/');
     }
 }

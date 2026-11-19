@@ -136,6 +136,7 @@ final readonly class ArticleController
             'rating'      => $rating,
             'user_vote'   => $userVote,
             'moder_menu'  => $moderMenu,
+            'can_delete'  => $isAdmin,
             'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
         ]);
     }

@@ -15,6 +15,7 @@
     @param ?array  rating      Average score, on the first page.
     @param ?int    user_vote   Set when the reader may vote.
     @param bool    moder_menu
+    @param bool    can_delete
     @param ?Markup pagination
 #}
 {% extends '@theme/layouts/default.twig' %}
@@ -83,9 +84,18 @@
         </div>
     </div>
     {% if moder_menu %}
-        <div class="mt-2">
+        <div class="mt-2 d-flex gap-2">
             <a href="/library/article/{{ id }}/edit" class="btn btn-primary">{{ __('Edit') }}</a>
-            <a href="/library/article/{{ id }}/delete" class="btn btn-danger">{{ __('Delete') }}</a>
+            {% if can_delete %}
+            {% include '@library/public/components/confirm-form.twig' with {
+                action: '/library/article/' ~ id ~ '/delete',
+                question: __('Delete the article?'),
+                text: __('Its comments, tags and rating are deleted with it. This cannot be undone.'),
+                confirm: __('Delete'),
+                label: __('Delete'),
+                class: 'btn btn-danger',
+            } only %}
+            {% endif %}
         </div>
     {% endif %}
 {% endblock %}

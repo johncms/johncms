@@ -35,7 +35,14 @@
                     </div>
                     <div class="mt-2">
                         <a href="/library/premod?approve={{ article.id }}" class="pe-2">{{ __('Approve') }}</a>
-                        <a href="/library/article/{{ article.id }}/delete">{{ __('Delete') }}</a>
+                        {% include '@library/public/components/confirm-form.twig' with {
+                            action: '/library/article/' ~ article.id ~ '/delete',
+                            question: __('Delete the article?'),
+                            text: __('Its comments, tags and rating are deleted with it. This cannot be undone.'),
+                            confirm: __('Delete'),
+                            label: __('Delete'),
+                            class: 'btn btn-link p-0',
+                        } only %}
                     </div>
                 </div>
             </div>

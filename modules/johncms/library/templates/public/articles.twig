@@ -7,10 +7,14 @@
     @param bool    admin
     @param bool    moder_menu Whether the reader may add an article here.
     @param ?Markup pagination
+    @param string  message      Result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message} only %}
+    {% endif %}
     {% if total %}
         {% for article in articles %}
             <div class="new_post-item without_avatar">

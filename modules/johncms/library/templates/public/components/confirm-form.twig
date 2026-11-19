@@ -1,0 +1,33 @@
+{#
+    An action of the library that asks first in the dialog of the page. The route takes
+    RequireConfirmationMiddleware, so without the script nothing is carried out.
+
+    @var action    string Where the form is posted.
+    @var fields    array  Hidden fields, name => value.
+    @var question  string
+    @var text      string What else goes with it; may be empty.
+    @var confirm   string Text of the button of the dialog that goes ahead.
+    @var tone      string danger (the default) or primary, for an action that destroys nothing.
+    @var choices   string Id of a <template> with the fields the dialog asks for; may be empty.
+    @var label     string Text of the button.
+    @var class     string Classes of the button.
+    @var icon      string Icon before the text; may be empty.
+    @var icon_only bool   Show the icon alone and leave the text to screen readers.
+#}
+{% set icon = icon|default('') %}
+<form method="post" action="{{ action }}" data-confirm="{{ question }}"
+    {%- if text|default('') %} data-confirm-text="{{ text }}"{% endif %}
+    {%- if choices|default('') %} data-confirm-fields="{{ choices }}"{% endif %}
+    {%- if tone|default('danger') == 'primary' %} data-confirm-tone="primary"{% endif %} data-confirm-button="{{ confirm }}">
+    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+    {% for name, value in fields|default({}) %}
+        <input type="hidden" name="{{ name }}" value="{{ value }}">
+    {% endfor %}
+    {% if icon and icon_only|default(false) %}
+        <button type="submit" class="{{ class }}" title="{{ label }}" aria-label="{{ label }}">{% include '@theme/components/icon.twig' with {name: icon, size: 13} only %}</button>
+    {% elseif icon %}
+        <button type="submit" class="{{ class }}">{% include '@theme/components/icon.twig' with {name: icon, size: 14} only %} <span>{{ label }}</span></button>
+    {% else %}
+        <button type="submit" class="{{ class }}">{{ label }}</button>
+    {% endif %}
+</form>

@@ -10,6 +10,7 @@ use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
+use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\Rating;
@@ -31,6 +32,7 @@ final readonly class SectionController
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private LibraryAccess $libraryAccess,
+        private LibraryMessages $messages,
     ) {
     }
 
@@ -109,6 +111,7 @@ final readonly class SectionController
             'id'         => $id,
             'sections'   => $list,
             'pagination' => $pagination->hasPages() ? $pagination->render() : null,
+            'message'    => $this->messages->pull(),
         ]);
     }
 
@@ -162,6 +165,7 @@ final readonly class SectionController
             'id'          => $id,
             'articles'    => $list,
             'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
+            'message'     => $this->messages->pull(),
         ]);
     }
 }

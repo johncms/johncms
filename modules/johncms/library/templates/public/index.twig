@@ -6,10 +6,14 @@
     @param int     new_articles Articles added over the last three days, 0 hides the button.
     @param bool    admin
     @param int     premod_count Articles awaiting moderation.
+    @param string  message      Result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message} only %}
+    {% endif %}
     <div class="mb-2 mt-n2">
         {% if new_articles %}
             <a href="/library/new" class="btn btn-outline-primary btn-sm me-1 mt-1">

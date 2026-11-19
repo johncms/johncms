@@ -7,6 +7,7 @@ namespace Johncms\Modules\Library\Application\Controllers;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\LegacyRedirectHandler;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\Utils;
@@ -20,6 +21,7 @@ final readonly class LibraryIndexController
         private AccessCheckerInterface $accessChecker,
         private NavChain $navChain,
         private LegacyRedirectHandler $legacyRedirectHandler,
+        private LibraryMessages $messages,
     ) {
     }
 
@@ -58,6 +60,7 @@ final readonly class LibraryIndexController
             'admin'        => $isAdmin,
             'premod_count' => $countPremod,
             'new_articles' => $new,
+            'message'      => $this->messages->pull(),
         ]);
     }
 }
