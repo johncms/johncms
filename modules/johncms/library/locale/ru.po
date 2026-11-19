@@ -829,3 +829,9 @@ msgstr "Статья «%s» опубликована."
 
 msgid "Publish all the articles waiting for moderation?"
 msgstr "Опубликовать все статьи, ожидающие модерации?"
+
+msgid "Thank you! Your score: %d of 5"
+msgstr "Спасибо! Ваша оценка: %d из 5"
+
+msgid "Choose a score from one to five stars."
+msgstr "Выберите оценку от одной до пяти звёзд."

@@ -165,6 +165,8 @@
       'Delete the cover image?' => 'Удалить обложку?',
       'The article "%s" is published.' => 'Статья «%s» опубликована.',
       'Publish all the articles waiting for moderation?' => 'Опубликовать все статьи, ожидающие модерации?',
+      'Thank you! Your score: %d of 5' => 'Спасибо! Ваша оценка: %d из 5',
+      'Choose a score from one to five stars.' => 'Выберите оценку от одной до пяти звёзд.',
     ),
   ),
 );

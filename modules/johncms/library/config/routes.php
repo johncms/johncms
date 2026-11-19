@@ -21,6 +21,7 @@ use Johncms\Modules\Library\Application\Controllers\EditSectionController;
 use Johncms\Modules\Library\Application\Controllers\NewArticlesController;
 use Johncms\Modules\Library\Application\Controllers\SearchController;
 use Johncms\Modules\Library\Application\Controllers\TopController;
+use Johncms\Modules\Library\Application\Controllers\VoteArticleController;
 use Johncms\Modules\Library\Application\Middlewares\LibraryAccessMiddleware;
 use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Router\RouteCollection;
@@ -44,6 +45,7 @@ return static function (RouteCollection $router): void {
         $r->get('/library/tags', TagsController::class)->name('library.tags');
         $r->get('/library/latest-comments', LatestCommentsController::class)->name('library.latest-comments');
         $r->post('/library/section/{id:number}/move', MoveSectionController::class)->name('library.section.move');
+        $r->post('/library/article/{id:number}/vote', VoteArticleController::class)->name('library.article.vote');
         $r->get('/library/article/{id:number}/download/{type}', DownloadArticleController::class)->name('library.article.download');
         $r->map(['GET', 'POST'], '/library/article/{id:number}/edit', EditArticleController::class)->name('library.article.edit');
         $r->map(['GET', 'POST'], '/library/section/{id:number}/edit', EditSectionController::class)->name('library.section.edit');
@@ -58,7 +60,7 @@ return static function (RouteCollection $router): void {
             ->addMiddleware(RequireConfirmationMiddleware::class);
 
         $r->get('/library', LibraryIndexController::class)->name('library.index');
-        $r->map(['GET', 'POST'], '/library/{libraryPath}', LibraryPathController::class)
+        $r->get('/library/{libraryPath}', LibraryPathController::class)
             ->name('library.path')
             ->requirements(['libraryPath' => '[a-z0-9\\-/]+']);
     })

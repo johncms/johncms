@@ -17,10 +17,14 @@
     @param bool    moder_menu
     @param bool    can_delete
     @param ?Markup pagination
+    @param ?array  message     text, type: result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
+    {% endif %}
     {% if page == 1 and cover %}
         <a href="/upload/library/images/orig/{{ id }}.png" class="float-lg-left pe-3">
             <img src="/upload/library/images/big/{{ id }}.png" alt="screen" class="img-thumbnail">
@@ -78,7 +82,7 @@
         <div class="row">
             <div class="col-md-3 mb-3 mt-2">
                 {% if user_vote is not null %}
-                    {% include '@library/public/components/rating-vote.twig' with {article_url: url, user_vote: user_vote} only %}
+                    {% include '@library/public/components/rating-vote.twig' with {id: id, user_vote: user_vote} only %}
                 {% endif %}
             </div>
         </div>

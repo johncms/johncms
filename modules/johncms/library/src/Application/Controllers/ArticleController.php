@@ -13,6 +13,7 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
+use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Services\ArticleTextRenderer;
 use Johncms\Modules\Library\Application\Services\Hashtags;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
@@ -40,6 +41,7 @@ final readonly class ArticleController
         private LibraryCoverStorage $covers,
         private ArticleTextRenderer $textRenderer,
         private LibraryAccess $libraryAccess,
+        private LibraryMessages $messages,
     ) {
     }
 
@@ -137,6 +139,7 @@ final readonly class ArticleController
             'user_vote'   => $userVote,
             'moder_menu'  => $moderMenu,
             'can_delete'  => $isAdmin,
+            'message'     => $this->messages->pull(),
             'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
         ]);
     }
