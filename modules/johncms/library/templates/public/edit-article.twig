@@ -10,6 +10,8 @@
     @param bool         text_editable Very long texts are edited elsewhere, not in the browser.
     @param string       tags
     @param bool         cover
+    @param bool         can_delete_cover
+    @param string       message       Result of the last action, shown as a toast.
     @param bool         is_admin
     @param array[]      categories    Sections the article may be moved to, admins only.
     @param int          cat_id
@@ -25,13 +27,25 @@
         <div class="alert alert-success">{{ __('Changes saved successfully.') }}</div>
         <div class="mt-2"><a href="{{ article_url }}">{{ __('Back to Article') }}</a></div>
     {% else %}
+        {% if message %}
+            {% include '@theme/components/toast.twig' with {message: message} only %}
+        {% endif %}
+        {% if cover %}
+            <div class="mb-2"><img src="/upload/library/images/big/{{ id }}.png" alt="cover"/></div>
+            {% if can_delete_cover %}
+                {% include '@library/public/components/confirm-form.twig' with {
+                    action: '/library/article/' ~ id ~ '/image/delete',
+                    question: __('Delete the cover image?'),
+                    text: '',
+                    confirm: __('Delete'),
+                    label: __('Delete Cover Image'),
+                    class: 'btn btn-link p-0 text-danger',
+                } only %}
+            {% endif %}
+        {% endif %}
         <form action="/library/article/{{ id }}/edit" method="post" enctype="multipart/form-data">
             <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
             <div class="mb-3">
-                {% if cover %}
-                    <div><img src="/upload/library/images/big/{{ id }}.png" alt="cover"/></div>
-                    <div class="alarm"><a href="/library/article/{{ id }}/image/delete">{{ __('Delete Cover Image') }}</a></div>
-                {% endif %}
                 <div class="custom-file mt-2">
                     <input type="file" class="custom-file-input" id="image" name="image" aria-describedby="file_label">
                     <label class="custom-file-label" for="image">{{ __('To upload a photo') }}</label>

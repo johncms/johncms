@@ -55,4 +55,21 @@ final class LibraryArticleDeletionTest extends FunctionalTestCase
         self::assertSame(403, $this->postForm('/library/article/' . $article . '/delete', ['confirmed' => '1'], $author)->getStatusCode());
         self::assertTrue(Capsule::table('library_texts')->where('id', $article)->exists());
     }
+
+    public function testTheCoverIsDeletedOnlyByAConfirmedForm(): void
+    {
+        $moderator = FunctionalUserFactory::createSupervisor();
+        $article = Fixture::insert('library_texts', ['cat_id' => Fixture::insert('library_cats', ['name' => 'A shelf']), 'name' => 'An article', 'text' => 'Body', 'premod' => 1]);
+        $url = '/library/article/' . $article . '/image/delete';
+
+        self::assertSame(404, $this->handleRequest($url . '?yes', cookies: $this->actingAs($moderator))->getStatusCode());
+        self::assertSame(409, $this->postForm($url, [], $moderator)->getStatusCode());
+
+        $deleted = $this->postForm($url, ['confirmed' => '1'], $moderator);
+
+        self::assertSame(302, $deleted->getStatusCode());
+        self::assertSame('/library/article/' . $article . '/edit', $deleted->headers->get('Location'));
+        $form = (string) $this->handleRequest('/library/article/' . $article . '/edit', cookies: $this->actingAs($moderator))->getContent();
+        self::assertStringContainsString('data-toast="success"', $form);
+    }
 }

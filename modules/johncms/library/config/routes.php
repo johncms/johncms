@@ -46,7 +46,9 @@ return static function (RouteCollection $router): void {
         $r->post('/library/article/{id:number}/delete', DeleteArticleController::class)
             ->name('library.article.delete')
             ->addMiddleware(RequireConfirmationMiddleware::class);
-        $r->get('/library/article/{id:number}/image/delete', DeleteArticleImageController::class)->name('library.article.image.delete');
+        $r->post('/library/article/{id:number}/image/delete', DeleteArticleImageController::class)
+            ->name('library.article.image.delete')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->map(['GET', 'POST'], '/library/section/{id:number}/delete', DeleteSectionController::class)->name('library.section.delete');
 
         $r->get('/library', LibraryIndexController::class)->name('library.index');

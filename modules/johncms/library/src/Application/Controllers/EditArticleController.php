@@ -9,6 +9,7 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
+use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Services\Hashtags;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\LibrarySlugService;
@@ -33,6 +34,7 @@ final readonly class EditArticleController
         private LibrarySlugService $slugService,
         private LibraryCoverStorage $covers,
         private LibraryAccess $libraryAccess,
+        private LibraryMessages $messages,
     ) {
     }
 
@@ -107,6 +109,8 @@ final readonly class EditArticleController
             'text_editable' => mb_strlen((string) $article->text) < self::EDITABLE_TEXT_LENGTH,
             'tags'          => implode(', ', (new Hashtags($id))->getTagNames()),
             'cover'         => $this->covers->exists($id, LibraryCoverSize::Small),
+            'can_delete_cover' => $isAdmin,
+            'message'       => $this->messages->pull(),
             'is_admin'      => $isAdmin,
             'categories'    => $categories,
             'cat_id'        => (int) $article->cat_id,

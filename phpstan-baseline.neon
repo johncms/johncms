@@ -859,26 +859,8 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php
 
 		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$cat_id\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$name\.$#'
 			identifier: property.notFound
-			count: 2
-			path: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php
-
-		-
-			message: '#^Using nullsafe property access "\?\-\>cat_id" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
-			identifier: nullsafe.neverNull
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php
-
-		-
-			message: '#^Using nullsafe property access "\?\-\>name" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
-			identifier: nullsafe.neverNull
 			count: 1
 			path: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php
 
