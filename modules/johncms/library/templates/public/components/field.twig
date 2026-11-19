@@ -1,0 +1,30 @@
+{#
+    A text field of the forms of the library with its label, hint and messages.
+
+    @var name      string
+    @var id        string
+    @var label     string
+    @var value     string
+    @var errors    list<string>
+    @var hint      string May be empty.
+    @var multiline bool   A textarea instead of a line.
+    @var maxlength int
+    @var required  bool
+#}
+{% set errors = errors|default([]) %}
+{% set described = [hint|default('') ? id ~ '-hint' : '', errors ? id ~ '-errors' : '']|filter(v => v)|join(' ') %}
+<div class="site-lib-form__field">
+    <label class="form-label" for="{{ id }}">{{ label }}</label>
+    {% if multiline|default(false) %}
+        <textarea class="form-control{{ errors ? ' is-invalid' }}" id="{{ id }}" name="{{ name }}" rows="3"
+            {%- if maxlength|default(0) %} maxlength="{{ maxlength }}"{% endif %}
+            {%- if described %} aria-describedby="{{ described }}"{% endif %}>{{ value }}</textarea>
+    {% else %}
+        <input type="text" class="form-control{{ errors ? ' is-invalid' }}" id="{{ id }}" name="{{ name }}" value="{{ value }}"
+            {%- if maxlength|default(0) %} maxlength="{{ maxlength }}"{% endif %}
+            {%- if required|default(false) %} required{% endif %}
+            {%- if described %} aria-describedby="{{ described }}"{% endif %}>
+    {% endif %}
+    {% if hint|default('') %}<div class="form-text" id="{{ id }}-hint">{{ hint }}</div>{% endif %}
+    {% if errors %}<div class="invalid-feedback d-block" id="{{ id }}-errors">{{ errors|join(' ') }}</div>{% endif %}
+</div>

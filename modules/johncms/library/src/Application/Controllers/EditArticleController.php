@@ -6,59 +6,56 @@ namespace Johncms\Modules\Library\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
+use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionTree;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\Services\Hashtags;
+use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\LibrarySlugService;
 use Johncms\Modules\Library\Application\Services\Tree;
 use Johncms\Modules\Library\Application\Services\Utils;
-use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
-use Johncms\NavChain;
-use Symfony\Component\HttpFoundation\Response;
 use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverSize;
 use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
+use Johncms\NavChain;
+use Johncms\Validator\Rules\NotEmpty;
+use Johncms\Validator\ValidatorInterface;
+use Symfony\Component\HttpFoundation\File\UploadedFile;
+use Symfony\Component\HttpFoundation\RedirectResponse;
+use Symfony\Component\HttpFoundation\Response;
+use Throwable;
 
 final readonly class EditArticleController
 {
     /** Longer texts are not offered to the editor: the browser does not cope with them. */
-    private const EDITABLE_TEXT_LENGTH = 500000;
+    private const int EDITABLE_TEXT_LENGTH = 500000;
 
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private LibrarySlugService $slugService,
+        private LibraryArticlePathService $articlePathService,
         private LibraryCoverStorage $covers,
         private LibraryAccess $libraryAccess,
         private LibraryMessages $messages,
+        private LibrarySectionTreeReader $sectionTree,
+        private ValidatorInterface $validator,
     ) {
     }
 
-    public function __invoke(Request $request, int $id): ViewResponse
+    public function __invoke(Request $request, int $id): RedirectResponse|ViewResponse
     {
-        $article = LibraryText::query()->find($id);
+        $article = LibraryText::query()->find($id) ?? throw new PageNotFoundException();
 
-        if ($article === null) {
-            return new ViewResponse(
-                '@theme/pages/result.twig',
-                [
-                    'title'   => __('Edit Article'),
-                    'type'    => 'alert-danger',
-                    'message' => __('Articles do not exist'),
-                ],
-                Response::HTTP_NOT_FOUND
-            );
-        }
-
-        $isAdmin = $this->accessChecker->allows(LibraryPermissions::MODERATE);
-        $isOwner = $this->libraryAccess->mayWrite()
-            && (int) $article->uploader_id === $this->currentUser->id();
-
-        if (! $isAdmin && ! $isOwner) {
+        $isModerator = $this->accessChecker->allows(LibraryPermissions::MODERATE);
+        $isOwner = $this->libraryAccess->mayWrite() && (int) $article->uploader_id === $this->currentUser->id();
+        if (! $isModerator && ! $isOwner) {
             return new ViewResponse(
                 '@theme/pages/result.twig',
                 [
@@ -70,110 +67,142 @@ final readonly class EditArticleController
             );
         }
 
+        $articleUrl = $this->articlePathService->getArticleUrl($article);
         $this->navChain->add(__('Library'), '/library/');
-        $dirNav = new Tree($article->cat_id);
-        $dirNav->processNavPanel();
-        $dirNav->printNavPanel();
-        $this->navChain->add($article->name, $article->url);
+        $tree = new Tree((int) $article->cat_id);
+        $tree->processNavPanel();
+        $tree->printNavPanel();
+        $this->navChain->add((string) $article->name, $articleUrl);
         $this->navChain->add(__('Edit Article'));
 
-        $pageData = [
-            'title'      => __('Edit Article'),
-            'page_title' => __('Edit Article'),
-            'id'         => $id,
+        $sections = $this->sectionTree->read();
+        $textEditable = mb_strlen((string) $article->text) < self::EDITABLE_TEXT_LENGTH;
+        $values = $request->isPost() ? $this->submitted($request, $article, $isModerator) : [
+            'name'       => (string) $article->name,
+            'announce'   => (string) $article->announce,
+            'text'       => $textEditable ? (string) $article->text : '',
+            'tags'       => implode(', ', new Hashtags($id)->getTagNames()),
+            'comments'   => (bool) $article->comments,
+            'section_id' => (int) $article->cat_id,
+            'published'  => (bool) $article->premod,
+            'views'      => (int) $article->count_views,
         ];
+        $errors = [];
 
-        if ($request->getMethod() === 'POST') {
-            $this->save($request, $id, $article, $isAdmin);
-            $article->refresh();
-
-            return new ViewResponse('@library/public/edit-article.twig', $pageData + [
-                'article_url' => $article->url,
-                'saved'       => true,
-            ]);
-        }
-
-        $categories = [];
-        if ($isAdmin) {
-            foreach (LibraryCategory::query()->where('dir', 0)->orderBy('name')->get(['id', 'name']) as $category) {
-                $categories[] = ['id' => (int) $category->id, 'name' => $category->name];
+        if ($request->isPost()) {
+            $rules = ['name' => [new NotEmpty(__('You have not entered the name'))]];
+            if ($textEditable) {
+                $rules['text'] = [new NotEmpty(__('You have not entered text'))];
             }
+            if ($isModerator) {
+                $rules['section_id'] = [new NotEmpty(__('Choose a section of articles'))];
+            }
+            $result = $this->validator->validate([
+                'name'       => $values['name'],
+                'text'       => $values['text'],
+                'section_id' => $this->isSectionOfArticles($sections, $values['section_id']) ? (string) $values['section_id'] : '',
+            ], $rules);
+
+            if ($result->isValid()) {
+                $this->save($request, $article, $values, $textEditable, $isModerator);
+                $this->messages->add(__('Changes saved successfully.'));
+
+                return new RedirectResponse($this->articlePathService->getArticleUrl($article->refresh()));
+            }
+            $errors = $result->getErrors();
         }
 
-        return new ViewResponse('@library/public/edit-article.twig', $pageData + [
-            'article_url'   => $article->url,
-            'saved'         => false,
-            'name'          => $article->name,
-            'announce'      => (string) ($article->announce ?? ''),
-            'text'          => (string) ($article->text ?? ''),
-            'text_editable' => mb_strlen((string) $article->text) < self::EDITABLE_TEXT_LENGTH,
-            'tags'          => implode(', ', (new Hashtags($id))->getTagNames()),
-            'cover'         => $this->covers->exists($id, LibraryCoverSize::Small),
-            'can_delete_cover' => $isAdmin,
+        return new ViewResponse('@library/public/article-form.twig', [
+            'title'         => __('Edit Article'),
+            'page_title'    => __('Edit Article'),
+            'creating'      => false,
+            'action_url'    => '/library/article/' . $id . '/edit',
+            'cancel_url'    => $articleUrl,
+            'section'       => null,
+            'values'        => $values,
+            'errors'        => $errors,
+            'text_editable' => $textEditable,
+            'cover'         => $this->covers->exists($id, LibraryCoverSize::Big) ? ['id' => $id, 'can_delete' => $isModerator] : null,
+            'moderator'     => $isModerator,
+            'sections'      => $isModerator ? $this->sectionsOfArticles($sections) : [],
             'message'       => $this->messages->pull(),
-            'is_admin'      => $isAdmin,
-            'categories'    => $categories,
-            'cat_id'        => (int) $article->cat_id,
-            'premod'        => $article->premod > 0,
-            'comments'      => $article->comments > 0,
-            'count_views'   => (int) $article->count_views,
-            'field_height'  => $this->currentUser->user()->config->fieldHeight,
         ]);
     }
 
-    private function save(Request $request, int $id, LibraryText $article, bool $isAdmin): void
+    /** @return array{name: string, announce: string, text: string, tags: string, comments: bool, section_id: int, published: bool, views: int} */
+    private function submitted(Request $request, LibraryText $article, bool $isModerator): array
     {
-        $post = $request->request->all();
+        return [
+            'name'       => trim($request->body('name')),
+            'announce'   => trim($request->body('announce')),
+            'text'       => trim($request->body('text')),
+            'tags'       => trim($request->body('tags')),
+            'comments'   => $isModerator ? $request->hasBody('comments') : (bool) $article->comments,
+            'section_id' => $isModerator ? $request->bodyInt('section_id') : (int) $article->cat_id,
+            'published'  => $isModerator ? $request->hasBody('published') : (bool) $article->premod,
+            'views'      => $isModerator ? max(0, $request->bodyInt('views')) : (int) $article->count_views,
+        ];
+    }
 
-        if (isset($post['tags'])) {
-            $obj = new Hashtags($id);
-            $obj->delTags();
-            $obj->delCache();
-            $tags = array_filter(array_map('trim', explode(',', (string) ($post['tags'] ?? ''))));
-            if ($tags) {
-                $obj->addTags($tags);
-            }
+    /** @param array{name: string, announce: string, text: string, tags: string, comments: bool, section_id: int, published: bool, views: int} $values */
+    private function save(Request $request, LibraryText $article, array $values, bool $textEditable, bool $isModerator): void
+    {
+        $id = (int) $article->getKey();
+        $name = mb_substr($values['name'], 0, 100);
+        $fields = [
+            'name'     => $name,
+            'announce' => mb_substr($values['announce'], 0, 500),
+        ];
+        if ($textEditable) {
+            $fields['text'] = $values['text'];
         }
-
-        $files = $request->files->all();
-        $screen = $files['image'] ?? null;
-        if ($screen !== null && $screen->getClientOriginalName()) {
-            try {
-                Utils::imageUpload($id, $screen);
-            } catch (\Exception) {
-            }
+        if ($name !== $article->name || $values['section_id'] !== (int) $article->cat_id) {
+            $fields['slug'] = $this->slugService->generateArticleSlug($name, $values['section_id'], $id);
         }
-
-        $newName  = mb_substr(trim((string) ($post['name'] ?? '')), 0, 100);
-        $newCatId = isset($post['move']) ? (int) $post['move'] : (int) $article->cat_id;
-
-        $nameChanged = $newName !== $article->name;
-        $catChanged  = $newCatId !== (int) $article->cat_id;
-
-        $fields = ['name' => $newName];
-
-        if ($nameChanged || $catChanged) {
-            $fields['slug'] = $this->slugService->generateArticleSlug($newName, $newCatId, $id);
+        if ($isModerator) {
+            $fields += [
+                'cat_id'      => $values['section_id'],
+                'premod'      => $values['published'] ? 1 : 0,
+                'comments'    => $values['comments'] ? 1 : 0,
+                'count_views' => $values['views'],
+            ];
         }
-
-        if (($post['text'] ?? '') !== 'do_not_change') {
-            $fields['text'] = trim((string) ($post['text'] ?? ''));
-        }
-
-        if (! empty($post['announce'])) {
-            $fields['announce'] = mb_substr(trim((string) $post['announce']), 0, 500);
-        }
-
-        if ($catChanged) {
-            $fields['cat_id'] = $newCatId;
-        }
-
-        if ($isAdmin) {
-            $fields['count_views'] = max(0, (int) ($post['count_views'] ?? 0));
-            $fields['premod']      = isset($post['premod']) ? 1 : 0;
-            $fields['comments']    = isset($post['comments']) ? 1 : 0;
-        }
-
         $article->update($fields);
+
+        $hashtags = new Hashtags($id);
+        $hashtags->delTags();
+        $hashtags->delCache();
+        $tags = array_filter(array_map('trim', explode(',', $values['tags'])));
+        if ($tags !== []) {
+            $hashtags->addTags($tags);
+        }
+
+        $image = $request->files->get('image');
+        if ($image instanceof UploadedFile) {
+            try {
+                Utils::imageUpload($id, $image);
+            } catch (Throwable) {
+                $this->messages->add(__('The changes are saved, but the cover could not be uploaded.'), 'warning');
+            }
+        }
+    }
+
+    private function isSectionOfArticles(LibrarySectionTree $sections, int $id): bool
+    {
+        return ($sections->get($id)['dir'] ?? true) === false;
+    }
+
+    /** @return list<array{id: int, name: string}> */
+    private function sectionsOfArticles(LibrarySectionTree $sections): array
+    {
+        $choices = [];
+        foreach ($sections->all() as $section) {
+            if (! $section['dir']) {
+                $choices[] = ['id' => $section['id'], 'name' => $sections->pathName($section['id'])];
+            }
+        }
+        usort($choices, static fn (array $a, array $b): int => strnatcasecmp($a['name'], $b['name']));
+
+        return $choices;
     }
 }

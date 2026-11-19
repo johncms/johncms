@@ -1,0 +1,81 @@
+{#
+    Creating a section and changing it. A form sent back keeps its fields and says what was wrong
+    beside them.
+
+    @var action_url string
+    @var cancel_url string
+    @var values     array   name, description, dir, user_add, parent.
+    @var errors     array   Validation messages by field: name, parent.
+    @var kind_fixed bool    The section holds something, so what it holds stays.
+    @var parents    array[] id, name — where the section may be put; empty while it is created.
+#}
+{% extends '@theme/layouts/default.twig' %}
+
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block content %}
+    <form class="site-lib-form" action="{{ action_url }}" method="post">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+
+        <section class="site-lib-form__section">
+            <h2 class="site-lib-form__title">{{ __('Section') }}</h2>
+            {% include '@library/public/components/field.twig' with {
+                name: 'name', id: 'section-name', label: __('Title'), value: values.name, errors: errors.name|default([]),
+                maxlength: 100, required: true,
+            } only %}
+            {% include '@library/public/components/field.twig' with {
+                name: 'description', id: 'section-description', label: __('Section description'), value: values.description,
+                hint: __('Shown under the name in the listing and under the heading of the section.'), multiline: true,
+            } only %}
+            {% if parents %}
+                {% set parent_errors = errors.parent|default([]) %}
+                <div class="site-lib-form__field">
+                    <label class="form-label" for="section-parent">{{ __('Move to Section') }}</label>
+                    <select class="form-select{{ parent_errors ? ' is-invalid' }}" id="section-parent" name="parent">
+                        {% for parent in parents %}
+                            <option value="{{ parent.id }}"{% if parent.id == values.parent %} selected{% endif %}>{{ parent.name }}</option>
+                        {% endfor %}
+                    </select>
+                    {% if parent_errors %}<div class="invalid-feedback d-block">{{ parent_errors|join(' ') }}</div>{% endif %}
+                </div>
+            {% endif %}
+        </section>
+
+        <section class="site-lib-form__section">
+            <h2 class="site-lib-form__title">{{ __('Section type') }}</h2>
+            {% if kind_fixed %}
+                <p class="site-lib-form__note">
+                    {{ values.dir ? __('The section holds sections.') : __('The section holds articles.') }}
+                    {{ __('What a section holds is chosen while it is empty.') }}
+                </p>
+            {% else %}
+                <div class="site-lib-form__field">
+                    <div class="form-check">
+                        <input type="radio" class="form-check-input" name="dir" value="0" id="section-dir-articles"{% if not values.dir %} checked{% endif %}>
+                        <label class="form-check-label" for="section-dir-articles">{{ __('Articles') }}</label>
+                    </div>
+                    <div class="form-check">
+                        <input type="radio" class="form-check-input" name="dir" value="1" id="section-dir-sections"{% if values.dir %} checked{% endif %}>
+                        <label class="form-check-label" for="section-dir-sections">{{ __('Sections') }}</label>
+                    </div>
+                </div>
+            {% endif %}
+            {% if not (kind_fixed and values.dir) %}
+                <div class="site-lib-form__field form-check">
+                    <input type="checkbox" class="form-check-input" name="user_add" value="1" id="section-user-add"{% if values.user_add %} checked{% endif %} aria-describedby="section-user-add-hint">
+                    <label class="form-check-label" for="section-user-add">{{ __('Members write articles here') }}</label>
+                    <div class="form-text" id="section-user-add-hint">{{ __('For a section of articles; a moderator publishes what they write.') }}</div>
+                </div>
+            {% endif %}
+        </section>
+
+        <div class="site-lib-form__actions">
+            <a href="{{ cancel_url }}" class="btn btn-outline-secondary">
+                {% include '@theme/components/icon.twig' with {name: 'chevron-left', size: 14, class: 'site-icon--directional'} only %} {{ __('Cancel') }}
+            </a>
+            <button type="submit" class="btn btn-primary">
+                {% include '@theme/components/icon.twig' with {name: 'check', size: 14} only %} {{ __('Save') }}
+            </button>
+        </div>
+    </form>
+{% endblock %}

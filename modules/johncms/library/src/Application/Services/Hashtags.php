@@ -92,10 +92,10 @@ class Hashtags
 
     public function issetTag(string $tag): bool
     {
-        $stmt = $this->db->prepare('SELECT * FROM `library_tags` WHERE `lib_text_id` = ? AND `tag_name` = ?');
+        $stmt = $this->db->prepare('SELECT COUNT(*) FROM `library_tags` WHERE `lib_text_id` = ? AND `tag_name` = ?');
         $stmt->execute([$this->lib_id, $tag]);
 
-        return $stmt->rowCount() > 0;
+        return (int) $stmt->fetchColumn() > 0;
     }
 
     public function validTag(string $tag): string

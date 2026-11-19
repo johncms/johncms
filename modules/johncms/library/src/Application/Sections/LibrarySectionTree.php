@@ -38,6 +38,16 @@ final readonly class LibrarySectionTree
     }
 
     /**
+     * Every section, in the order of the listing.
+     *
+     * @return list<array{id: int, parent: int, name: string, slug: string, description: string, dir: bool, user_add: bool}>
+     */
+    public function all(): array
+    {
+        return array_values($this->sections);
+    }
+
+    /**
      * One section as it was read.
      *
      * @return array{id: int, parent: int, name: string, slug: string, description: string, dir: bool, user_add: bool}|null

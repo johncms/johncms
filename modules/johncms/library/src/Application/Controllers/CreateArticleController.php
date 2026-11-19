@@ -7,47 +7,56 @@ namespace Johncms\Modules\Library\Application\Controllers;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
+use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
+use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Services\Hashtags;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\LibrarySlugService;
+use Johncms\Modules\Library\Application\Services\Tree;
 use Johncms\Modules\Library\Application\Services\Utils;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\NavChain;
-use Johncms\Security\AntifloodCheckerInterface;
+use Johncms\Validator\Rules\Flood;
+use Johncms\Validator\Rules\NotEmpty;
+use Johncms\Validator\ValidationResult;
+use Johncms\Validator\ValidatorInterface;
+use Symfony\Component\HttpFoundation\File\UploadedFile;
+use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
-use Twig\Markup;
+use Throwable;
 
 final readonly class CreateArticleController
 {
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private NavChain $navChain,
-        private AntifloodCheckerInterface $antifloodChecker,
         private CurrentUser $currentUser,
         private LibrarySlugService $slugService,
         private LibraryArticlePathService $articlePathService,
         private LibraryCategoryPathService $categoryPathService,
         private LibraryAccess $libraryAccess,
+        private LibraryMessages $messages,
+        private ValidatorInterface $validator,
     ) {
     }
 
-    public function __invoke(Request $request): ViewResponse
+    public function __invoke(Request $request): RedirectResponse|ViewResponse
     {
-        $catId = max(0, $request->queryInt('id', 0));
-        $isAdmin = $this->accessChecker->allows(LibraryPermissions::MODERATE);
+        $isModerator = $this->accessChecker->allows(LibraryPermissions::MODERATE);
+        $category = LibraryCategory::query()->find(max(0, $request->queryInt('id')));
 
-        $this->navChain->add(__('Library'), '/library/');
-        $this->navChain->add(__('Write Article'));
-
-        $category = LibraryCategory::query()->find($catId);
-
-        if (! $isAdmin && (! $this->libraryAccess->mayWrite() || $category === null)) {
+        // An article goes into a section of articles: one open to the members, any of them for a
+        // moderator.
+        if ($category === null || $category->dir) {
+            throw new PageNotFoundException();
+        }
+        if (! $isModerator && (! $this->libraryAccess->mayWrite() || (int) $category->user_add === 0)) {
             return new ViewResponse(
                 '@theme/pages/result.twig',
                 [
@@ -57,157 +66,150 @@ final readonly class CreateArticleController
                     'back_url'      => '/library/',
                     'back_url_name' => __('Library'),
                 ],
-                Response::HTTP_NOT_FOUND
+                Response::HTTP_FORBIDDEN
             );
         }
 
-        $formUrl = '/library/article/create?id=' . $catId;
+        $sectionUrl = $this->categoryPathService->getCategoryUrl($category);
+        $this->navChain->add(__('Library'), '/library/');
+        $tree = new Tree((int) $category->id);
+        $tree->processNavPanel();
+        $tree->printNavPanel();
+        $this->navChain->add(__('Write Article'));
 
-        if ($request->getMethod() === 'POST') {
-            return $this->handlePost($request, $catId, $isAdmin, $formUrl);
-        }
-
-        return $this->renderForm($catId, $formUrl, '', '', '', '', [], false, null, null);
-    }
-
-    private function handlePost(Request $request, int $catId, bool $isAdmin, string $formUrl): ViewResponse
-    {
-        $post = $request->request->all();
-        $name = mb_substr(trim((string) ($post['name'] ?? '')), 0, 100);
-        $announce = mb_substr(trim((string) ($post['announce'] ?? '')), 0, 500);
-        $tag = trim((string) ($post['tags'] ?? ''));
-        $allowComments = isset($post['comments']) ? 1 : 0;
-
+        $values = [
+            'name'     => trim($request->body('name')),
+            'announce' => trim($request->body('announce')),
+            'text'     => trim($request->body('text')),
+            'tags'     => trim($request->body('tags')),
+            'comments' => ! $request->isPost() || $request->hasBody('comments'),
+        ];
         $errors = [];
 
-        $flood = $this->antifloodChecker->getRemainingSeconds();
-        if ($flood) {
-            // The message breaks over two lines, so the markup is part of the translated string.
-            $errors[] = new Markup(__('You cannot add the Article so often<br>Please, wait %d sec.', $flood), 'UTF-8');
-            return $this->renderForm($catId, $formUrl, $name, $announce, (string) ($post['text'] ?? ''), $tag, $errors, false, null, null);
-        }
+        if ($request->isPost()) {
+            $textFile = $request->files->get('textfile');
+            $textFile = $textFile instanceof UploadedFile ? $textFile : null;
+            $result = $this->validate($values, $textFile);
+            [$text, $result] = $textFile !== null ? $this->readTextFile($textFile, $result) : [$values['text'], $result];
 
-        if (empty($name)) {
-            $errors[] = __('You have not entered the name');
-        }
-
-        $text = '';
-        $files = $request->files->all();
-        $textFile = $files['textfile'] ?? null;
-
-        if ($textFile !== null && $textFile->getClientOriginalName()) {
-            $ext = pathinfo($textFile->getClientOriginalName(), PATHINFO_EXTENSION);
-            if (mb_strtolower($ext) === 'txt') {
-                $content = (string) file_get_contents($textFile->getPathname());
-                if (mb_check_encoding($content, 'windows-1251')) {
-                    $content = (string) iconv('windows-1251', 'UTF-8', $content);
-                } elseif (mb_check_encoding($content, 'KOI8-R')) {
-                    $content = (string) iconv('KOI8-R', 'UTF-8', $content);
-                } else {
-                    $errors[] = __('The file is invalid encoding, preferably UTF-8');
-                }
-                $text = $this->plainTextToHtml(trim($content));
-            } else {
-                $errors[] = __('Invalid file format allowed * .txt');
+            if ($result->isValid()) {
+                return $this->create($request, $category, $values, $text, $isModerator, $sectionUrl);
             }
-        } else {
-            $text = trim((string) ($post['text'] ?? ''));
-            if (empty($text)) {
-                $errors[] = __('You have not entered text');
-            }
+            $errors = $result->getErrors();
         }
 
-        if (! empty($errors)) {
-            return $this->renderForm($catId, $formUrl, $name, $announce, (string) ($post['text'] ?? ''), $tag, $errors, false, null, null);
-        }
-
-        $slug = $this->slugService->generateArticleSlug($name, $catId);
-
-        $article = LibraryText::query()->create([
-            'cat_id'      => $catId,
-            'name'        => $name,
-            'slug'        => $slug,
-            'announce'    => $announce,
-            'text'        => $text,
-            'uploader'    => $this->currentUser->user()->name,
-            'uploader_id' => $this->currentUser->id(),
-            'premod'      => $isAdmin ? 1 : 0,
-            'comments'    => $allowComments,
-            'time'        => time(),
+        return new ViewResponse('@library/public/article-form.twig', [
+            'title'          => __('Write Article'),
+            'page_title'     => __('Write Article'),
+            'creating'       => true,
+            'action_url'     => '/library/article/create?id=' . $category->id,
+            'cancel_url'     => $sectionUrl,
+            'section'        => ['name' => (string) $category->name, 'url' => $sectionUrl],
+            'values'         => $values + ['section_id' => (int) $category->id, 'published' => $isModerator, 'views' => 0],
+            'errors'         => $errors,
+            'text_editable'  => true,
+            'cover'          => null,
+            'moderator'      => false,
+            'sections'       => [],
+            'message'        => null,
         ]);
-
-        $cid = $article->id;
-
-        $imageFile = $files['image'] ?? null;
-        if ($imageFile !== null && $imageFile->getClientOriginalName()) {
-            try {
-                Utils::imageUpload($cid, $imageFile);
-            } catch (\Exception) {
-                $errors[] = __('Photo uploading error');
-            }
-        }
-
-        if (! empty($tag)) {
-            $tags = array_map('trim', explode(',', $tag));
-            if (count($tags)) {
-                $obj = new Hashtags($cid);
-                $obj->addTags($tags);
-                $obj->delCache();
-            }
-        }
-
-        Capsule::table('users')->where('id', $this->currentUser->id())->update(['lastpost' => time()]);
-
-        $articleUrl = $cid !== null ? $this->articlePathService->getArticleUrlById($cid) : null;
-
-        return $this->renderForm($catId, $formUrl, '', '', '', '', $errors, $isAdmin, $cid, $articleUrl);
     }
 
-    private function renderForm(
-        int $catId,
-        string $formUrl,
-        string $name,
-        string $announce,
-        string $text,
-        string $tag,
-        array $errors,
-        bool $approved,
-        ?int $cid,
-        ?string $articleUrl,
-    ): ViewResponse {
-        $catUrl = $this->categoryPathService->getCategoryUrlById($catId) ?? '/library/';
+    /** @param array{name: string, announce: string, text: string, tags: string, comments: bool} $values */
+    private function validate(array $values, ?UploadedFile $textFile): ValidationResult
+    {
+        $data = ['name' => $values['name'], ValidationResult::FORM_KEY => ''];
+        $rules = [
+            'name'                     => [new NotEmpty(__('You have not entered the name'))],
+            ValidationResult::FORM_KEY => [new Flood(__('You cannot add the Article so often. Please, wait %value% seconds.'))],
+        ];
+        if ($textFile === null) {
+            $data['text'] = $values['text'];
+            $rules['text'] = [new NotEmpty(__('You have not entered text'))];
+        }
 
-        return new ViewResponse('@library/public/create-article.twig', [
-            'title'        => __('Write Article'),
-            'page_title'   => __('Write Article'),
-            'form_url'     => $formUrl,
-            'cat_url'      => $catUrl,
-            'name'         => $name,
-            'announce'     => $announce,
-            'text'         => $text,
-            'tags'         => $tag,
-            'errors'       => $errors,
-            'success'      => $cid !== null && empty($errors),
-            'approved'     => $approved,
-            'article_url'  => $articleUrl,
-            'field_height' => $this->currentUser->user()->config->fieldHeight,
-        ]);
+        return $this->validator->validate($data, $rules);
     }
 
     /**
-     * Converts a plain text file upload into simple paragraph HTML.
+     * The text of an uploaded .txt file as paragraphs, read as UTF-8, Windows-1251 or KOI8-R.
+     *
+     * @return array{0: string, 1: ValidationResult}
      */
-    private function plainTextToHtml(string $text): string
+    private function readTextFile(UploadedFile $file, ValidationResult $result): array
     {
-        $lines = preg_split('/\R/u', $text) ?: [];
+        if (mb_strtolower(pathinfo($file->getClientOriginalName(), PATHINFO_EXTENSION)) !== 'txt') {
+            return ['', $result->withError('textfile', __('Invalid file format allowed * .txt'))];
+        }
+
+        $content = (string) file_get_contents($file->getPathname());
+        if (! mb_check_encoding($content, 'UTF-8')) {
+            $converted = mb_check_encoding($content, 'windows-1251') ? @iconv('windows-1251', 'UTF-8', $content) : false;
+            if ($converted === false) {
+                return ['', $result->withError('textfile', __('The file is invalid encoding, preferably UTF-8'))];
+            }
+            $content = $converted;
+        }
+
         $paragraphs = [];
-        foreach ($lines as $line) {
+        foreach (preg_split('/\R/u', trim($content)) ?: [] as $line) {
             $line = trim($line);
             if ($line !== '') {
                 $paragraphs[] = '<p>' . htmlspecialchars($line, ENT_QUOTES, 'UTF-8') . '</p>';
             }
         }
 
-        return implode('', $paragraphs);
+        return $paragraphs !== []
+            ? [implode('', $paragraphs), $result]
+            : ['', $result->withError('textfile', __('You have not entered text'))];
+    }
+
+    /** @param array{name: string, announce: string, text: string, tags: string, comments: bool} $values */
+    private function create(Request $request, LibraryCategory $category, array $values, string $text, bool $published, string $sectionUrl): RedirectResponse
+    {
+        $name = mb_substr($values['name'], 0, 100);
+        $article = LibraryText::query()->create([
+            'cat_id'      => $category->id,
+            'name'        => $name,
+            'slug'        => $this->slugService->generateArticleSlug($name, (int) $category->id),
+            'announce'    => mb_substr($values['announce'], 0, 500),
+            'text'        => $text,
+            'uploader'    => $this->currentUser->user()->name,
+            'uploader_id' => $this->currentUser->id(),
+            'premod'      => $published ? 1 : 0,
+            'comments'    => $values['comments'] ? 1 : 0,
+            'time'        => time(),
+        ]);
+        $id = (int) $article->getKey();
+
+        $tags = array_filter(array_map('trim', explode(',', $values['tags'])));
+        if ($tags !== []) {
+            $hashtags = new Hashtags($id);
+            $hashtags->addTags($tags);
+            $hashtags->delCache();
+        }
+
+        Capsule::table('users')->where('id', $this->currentUser->id())->update(['lastpost' => time()]);
+
+        $image = $request->files->get('image');
+        if ($image instanceof UploadedFile) {
+            try {
+                Utils::imageUpload($id, $image);
+            } catch (Throwable) {
+                $this->messages->add(__('The article is saved, but its cover could not be uploaded.'), 'warning');
+
+                return new RedirectResponse($published ? $this->articlePathService->getArticleUrl($article) : $sectionUrl);
+            }
+        }
+
+        if (! $published) {
+            $this->messages->add(__('Thank you for what we have written. After checking moderated, your Article will be published in the library.'));
+
+            return new RedirectResponse($sectionUrl);
+        }
+
+        $this->messages->add(__('Article added'));
+
+        return new RedirectResponse($this->articlePathService->getArticleUrl($article));
     }
 }

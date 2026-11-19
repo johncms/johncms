@@ -829,7 +829,25 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
 
 		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$id\.$#'
+			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$dir\.$#'
+			identifier: property.notFound
+			count: 1
+			path: modules/johncms/library/src/Application/Controllers/CreateArticleController.php
+
+		-
+			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$id\.$#'
+			identifier: property.notFound
+			count: 5
+			path: modules/johncms/library/src/Application/Controllers/CreateArticleController.php
+
+		-
+			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$name\.$#'
+			identifier: property.notFound
+			count: 1
+			path: modules/johncms/library/src/Application/Controllers/CreateArticleController.php
+
+		-
+			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$user_add\.$#'
 			identifier: property.notFound
 			count: 1
 			path: modules/johncms/library/src/Application/Controllers/CreateArticleController.php
@@ -883,6 +901,12 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php
 
 		-
+			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$announce\.$#'
+			identifier: property.notFound
+			count: 1
+			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
+
+		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$cat_id\.$#'
 			identifier: property.notFound
 			count: 4
@@ -891,13 +915,13 @@ parameters:
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$comments\.$#'
 			identifier: property.notFound
-			count: 1
+			count: 2
 			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
 
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$count_views\.$#'
 			identifier: property.notFound
-			count: 1
+			count: 2
 			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
 
 		-
@@ -909,25 +933,19 @@ parameters:
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$premod\.$#'
 			identifier: property.notFound
-			count: 1
+			count: 2
 			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
 
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$text\.$#'
 			identifier: property.notFound
-			count: 1
+			count: 2
 			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
 
 		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$uploader_id\.$#'
 			identifier: property.notFound
 			count: 1
-			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryText\:\:\$url\.$#'
-			identifier: property.notFound
-			count: 3
 			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
 
 		-
@@ -943,21 +961,21 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/EditArticleController.php
 
 		-
+			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$description\.$#'
+			identifier: property.notFound
+			count: 1
+			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
+
+		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$dir\.$#'
 			identifier: property.notFound
 			count: 2
 			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
 
 		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$id\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$name\.$#'
 			identifier: property.notFound
-			count: 3
+			count: 2
 			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
 
 		-
@@ -967,20 +985,8 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
 
 		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$url\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$user_add\.$#'
 			identifier: property.notFound
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
-
-		-
-			message: '#^Property Johncms\\Modules\\Library\\Application\\Controllers\\EditSectionController\:\:\$categoryPathService is never read, only written\.$#'
-			identifier: property.onlyWritten
 			count: 1
 			path: modules/johncms/library/src/Application/Controllers/EditSectionController.php
 

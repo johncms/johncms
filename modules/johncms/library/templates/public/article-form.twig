@@ -1,0 +1,140 @@
+{#
+    Writing an article and changing it. A form sent back keeps its fields and says what was wrong
+    beside them; only the files have to be chosen again, as no browser keeps them.
+
+    @var creating      bool
+    @var action_url    string
+    @var cancel_url    string
+    @var section       array|null   name, url — the section a new article goes into.
+    @var values        array        name, announce, text, tags, comments, section_id, published, views.
+    @var errors        array        Validation messages by field: name, text, textfile, section_id; _form for the form as a whole.
+    @var text_editable bool         Very long texts are not offered to the editor.
+    @var cover         array|null   id, can_delete — the cover the article has.
+    @var moderator     bool         The section, the publication, the comments and the readings are set by a moderator.
+    @var sections      array[]      id, name — the sections of articles, for a moderator.
+    @var message       array|null   text, type: result of the last action, shown as a toast.
+#}
+{% extends '@theme/layouts/default.twig' %}
+
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block page_subtitle %}
+    {% if section %}
+        <p class="site-page-heading__subtitle"><span>{{ __('In the section') }} <a href="{{ section.url }}">{{ section.name }}</a></span></p>
+    {% endif %}
+{% endblock %}
+
+{% block content %}
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
+    {% endif %}
+    {% if errors._form|default([]) %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: errors._form|join(' ')} only %}
+    {% endif %}
+
+    <form class="site-lib-form" action="{{ action_url }}" method="post" enctype="multipart/form-data">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+
+        <section class="site-lib-form__section">
+            <h2 class="site-lib-form__title">{{ __('Article') }}</h2>
+            {% include '@library/public/components/field.twig' with {
+                name: 'name', id: 'article-name', label: __('Title'), value: values.name, errors: errors.name|default([]),
+                maxlength: 100, required: true,
+            } only %}
+            {% include '@library/public/components/field.twig' with {
+                name: 'announce', id: 'article-announce', label: __('Announce'), value: values.announce,
+                hint: __('Two lines under the title in the listings; up to 500 characters.'), multiline: true, maxlength: 500,
+            } only %}
+            <div class="site-lib-form__field">
+                {% if text_editable %}
+                    {% include '@theme/components/editor.twig' with {
+                        name: 'text', id: 'article-text', label: __('Text'), value: values.text, errors: errors.text|default([])|join(' '),
+                    } only %}
+                {% else %}
+                    <div class="alert alert-info mb-0">{{ __('The text of the Article can not be edited, a large amount of data !!!') }}</div>
+                {% endif %}
+            </div>
+            {% if creating %}
+                {% set file_errors = errors.textfile|default([]) %}
+                <div class="site-lib-form__field">
+                    <label class="form-label" for="article-textfile">{{ __('Select the text file') }}</label>
+                    <input type="file" class="form-control{{ file_errors ? ' is-invalid' }}" id="article-textfile" name="textfile" accept=".txt,text/plain"
+                        aria-describedby="article-textfile-hint{{ file_errors ? ' article-textfile-errors' }}">
+                    <div class="form-text" id="article-textfile-hint">{{ __('A .txt file takes the place of the text above.') }}</div>
+                    {% if file_errors %}<div class="invalid-feedback d-block" id="article-textfile-errors">{{ file_errors|join(' ') }}</div>{% endif %}
+                </div>
+            {% endif %}
+            {% include '@library/public/components/field.twig' with {
+                name: 'tags', id: 'article-tags', label: __('Tags'), value: values.tags, hint: __('Separated by commas.'),
+            } only %}
+        </section>
+
+        <section class="site-lib-form__section">
+            <h2 class="site-lib-form__title">{{ __('Cover') }}</h2>
+            {% if cover %}
+                <div class="site-lib-form__cover">
+                    <img src="/upload/library/images/big/{{ cover.id }}.png" alt="" class="img-thumbnail">
+                    {% if cover.can_delete %}
+                        <button type="submit" form="library-cover-delete" class="btn btn-outline-danger btn-sm">
+                            {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %} {{ __('Delete Cover Image') }}
+                        </button>
+                    {% endif %}
+                </div>
+            {% endif %}
+            <div class="site-lib-form__field">
+                <label class="form-label" for="article-image">{{ cover ? __('Replace the cover') : __('To upload a photo') }}</label>
+                <input type="file" class="form-control" id="article-image" name="image" accept="image/*">
+            </div>
+        </section>
+
+        <section class="site-lib-form__section">
+            <h2 class="site-lib-form__title">{{ __('Settings') }}</h2>
+            {% if moderator %}
+                {% set section_errors = errors.section_id|default([]) %}
+                <div class="site-lib-form__field">
+                    <label class="form-label" for="article-section">{{ __('Section') }}</label>
+                    <select class="form-select{{ section_errors ? ' is-invalid' }}" id="article-section" name="section_id">
+                        {% for choice in sections %}
+                            <option value="{{ choice.id }}"{% if choice.id == values.section_id %} selected{% endif %}>{{ choice.name }}</option>
+                        {% endfor %}
+                    </select>
+                    {% if section_errors %}<div class="invalid-feedback d-block">{{ section_errors|join(' ') }}</div>{% endif %}
+                </div>
+            {% endif %}
+            {% if creating or moderator %}
+                <div class="site-lib-form__field form-check">
+                    <input type="checkbox" class="form-check-input" name="comments" value="1" id="article-comments"{% if values.comments %} checked{% endif %}>
+                    <label class="form-check-label" for="article-comments">{{ __('Commenting on the Article') }}</label>
+                </div>
+            {% endif %}
+            {% if moderator %}
+                <div class="site-lib-form__field form-check">
+                    <input type="checkbox" class="form-check-input" name="published" value="1" id="article-published"{% if values.published %} checked{% endif %}>
+                    <label class="form-check-label" for="article-published">{{ __('Verified') }}</label>
+                </div>
+                {% include '@library/public/components/field.twig' with {
+                    name: 'views', id: 'article-views', label: __('Number of readings'), value: values.views,
+                } only %}
+            {% endif %}
+            {% if not creating and not moderator %}
+                <p class="site-lib-form__note">{{ __('The section, the publication and the comments of the article are set by the moderators.') }}</p>
+            {% endif %}
+        </section>
+
+        <div class="site-lib-form__actions">
+            <a href="{{ cancel_url }}" class="btn btn-outline-secondary">
+                {% include '@theme/components/icon.twig' with {name: 'chevron-left', size: 14, class: 'site-icon--directional'} only %} {{ __('Cancel') }}
+            </a>
+            <button type="submit" class="btn btn-primary">
+                {% include '@theme/components/icon.twig' with {name: 'check', size: 14} only %} {{ creating ? __('Publish') : __('Save') }}
+            </button>
+        </div>
+    </form>
+
+    {% if cover and cover.can_delete %}
+        <form id="library-cover-delete" method="post" action="/library/article/{{ cover.id }}/image/delete"
+            data-confirm="{{ __('Delete the cover image?') }}" data-confirm-button="{{ __('Delete') }}">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        </form>
+    {% endif %}
+{% endblock %}

@@ -4,18 +4,21 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Controllers;
 
-use Illuminate\Database\Eloquent\Collection;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
-use Johncms\Auth\CurrentUser;
+use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Library\Application\Flash\LibraryMessages;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionTree;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\LibrarySlugService;
-use Johncms\Modules\Library\Application\Services\Tree;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
-use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\NavChain;
+use Johncms\Validator\Rules\NotEmpty;
+use Johncms\Validator\ValidatorInterface;
+use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class EditSectionController
@@ -23,13 +26,15 @@ final readonly class EditSectionController
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private NavChain $navChain,
-        private CurrentUser $currentUser,
         private LibrarySlugService $slugService,
         private LibraryCategoryPathService $categoryPathService,
+        private LibrarySectionTreeReader $sectionTree,
+        private LibraryMessages $messages,
+        private ValidatorInterface $validator,
     ) {
     }
 
-    public function __invoke(Request $request, int $id): ViewResponse
+    public function __invoke(Request $request, int $id): RedirectResponse|ViewResponse
     {
         if (! $this->accessChecker->allows(LibraryPermissions::MODERATE)) {
             return new ViewResponse(
@@ -43,113 +48,102 @@ final readonly class EditSectionController
             );
         }
 
-        $category = LibraryCategory::query()->find($id);
-
-        if ($category === null) {
-            return new ViewResponse(
-                '@theme/pages/result.twig',
-                [
-                    'title'   => __('Edit Section'),
-                    'type'    => 'alert-danger',
-                    'message' => __('Section does not exist'),
-                ],
-                Response::HTTP_NOT_FOUND
-            );
-        }
+        $section = LibraryCategory::query()->find($id) ?? throw new PageNotFoundException();
+        $tree = $this->sectionTree->read();
+        $sectionUrl = $tree->url($id);
 
         $this->navChain->add(__('Library'), '/library/');
-        $dirNav = new Tree($id);
-        $dirNav->processNavPanel();
-        $dirNav->printNavPanel();
+        $this->navChain->add($tree->pathName($id), $sectionUrl);
         $this->navChain->add(__('Edit Section'));
 
-        $pageData = [
+        // The kind of a section is chosen while nothing is in it.
+        $kindFixed = ! $tree->isEmpty($id);
+        $parents = $this->parents($tree, $id);
+        $values = $request->isPost() ? [
+            'name'        => trim($request->body('name')),
+            'description' => trim($request->body('description')),
+            'dir'         => $kindFixed ? (bool) $section->dir : $request->bodyInt('dir') === 1,
+            'user_add'    => $request->hasBody('user_add'),
+            'parent'      => $request->bodyInt('parent'),
+        ] : [
+            'name'        => (string) $section->name,
+            'description' => (string) $section->description,
+            'dir'         => (bool) $section->dir,
+            'user_add'    => (bool) $section->user_add,
+            'parent'      => (int) $section->parent,
+        ];
+        $errors = [];
+
+        if ($request->isPost()) {
+            $result = $this->validator->validate(
+                [
+                    'name'   => $values['name'],
+                    'parent' => in_array($values['parent'], array_column($parents, 'id'), true) ? (string) $values['parent'] : '',
+                ],
+                [
+                    'name'   => [new NotEmpty(__('You have not entered the name'))],
+                    'parent' => [new NotEmpty(__('Choose a section of sections'))],
+                ]
+            );
+            if ($result->isValid()) {
+                $this->save($section, $values);
+                $this->messages->add(__('Changes saved successfully.'));
+
+                return new RedirectResponse($this->categoryPathService->getCategoryUrl($section->refresh()));
+            }
+            $errors = $result->getErrors();
+        }
+
+        return new ViewResponse('@library/public/section-form.twig', [
             'title'      => __('Edit Section'),
             'page_title' => __('Edit Section'),
-            'id'         => $id,
-        ];
-
-        if ($request->getMethod() === 'POST') {
-            $this->save($request, $id, $category);
-
-            return new ViewResponse('@library/public/edit-section.twig', $pageData + [
-                'category_url' => $category->url,
-                'saved'        => true,
-            ]);
-        }
-
-        $isEmpty = ! LibraryCategory::query()->where('parent', $id)->exists()
-            && ! LibraryText::query()->where('cat_id', $id)->exists();
-
-        $parentSections = [];
-        foreach ($this->getParentSections($id) as $section) {
-            $parentSections[] = ['id' => (int) $section->id, 'name' => $section->name];
-        }
-
-        return new ViewResponse('@library/public/edit-section.twig', $pageData + [
-            'category_url'    => $category->url,
-            'saved'           => false,
-            'name'            => $category->name,
-            'description'     => (string) ($category->description ?? ''),
-            'dir'             => (int) $category->dir,
-            'user_add'        => (int) $category->user_add,
-            'parent'          => (int) $category->parent,
-            'is_empty'        => $isEmpty,
-            'parent_sections' => $parentSections,
-            'field_height'    => $this->currentUser->user()->config->fieldHeight,
+            'action_url' => '/library/section/' . $id . '/edit',
+            'cancel_url' => $sectionUrl,
+            'values'     => $values,
+            'errors'     => $errors,
+            'kind_fixed' => $kindFixed,
+            'parents'    => $parents,
         ]);
     }
 
-    private function save(Request $request, int $id, LibraryCategory $category): void
+    /** @param array{name: string, description: string, dir: bool, user_add: bool, parent: int} $values */
+    private function save(LibraryCategory $section, array $values): void
     {
-        $post = $request->request->all();
-
-        $newName     = mb_substr(trim((string) ($post['name'] ?? '')), 0, 100);
-        $newParentId = isset($post['move']) && LibraryCategory::query()->count() > 1
-            ? (int) $post['move']
-            : (int) $category->parent;
-
+        $name = mb_substr($values['name'], 0, 100);
         $fields = [
-            'name'        => $newName,
-            'description' => trim((string) ($post['description'] ?? '')),
+            'name'        => $name,
+            'description' => $values['description'],
+            'dir'         => $values['dir'] ? 1 : 0,
+            'user_add'    => ! $values['dir'] && $values['user_add'] ? 1 : 0,
+            'parent'      => $values['parent'],
         ];
-
-        $nameChanged   = $newName !== $category->name;
-        $parentChanged = $newParentId !== (int) $category->parent;
-
-        if ($nameChanged || $parentChanged) {
-            $fields['slug'] = $this->slugService->generateCategorySlug($newName, $newParentId, $id);
+        if ($name !== $section->name || $values['parent'] !== (int) $section->parent) {
+            $fields['slug'] = $this->slugService->generateCategorySlug($name, $values['parent'], (int) $section->getKey());
+        }
+        if ($values['parent'] !== (int) $section->parent) {
+            $fields['pos'] = (int) LibraryCategory::query()->where('parent', $values['parent'])->max('pos') + 1;
         }
 
-        $isEmpty = ! LibraryCategory::query()->where('parent', $id)->exists()
-            && ! LibraryText::query()->where('cat_id', $id)->exists();
-
-        if ($isEmpty && isset($post['dir'])) {
-            $fields['dir'] = (int) $post['dir'];
-        }
-
-        if ((int) $category->dir === 0 && isset($post['user_add'])) {
-            $fields['user_add'] = (int) $post['user_add'];
-        }
-
-        if ($parentChanged) {
-            $fields['parent'] = $newParentId;
-        }
-
-        $category->update($fields);
+        $section->update($fields);
     }
 
-    /** @return Collection<int, LibraryCategory> */
-    private function getParentSections(int $id): Collection
+    /**
+     * Where the section may be put: the top of the library or a section of sections, neither the
+     * section itself nor one under it.
+     *
+     * @return list<array{id: int, name: string}>
+     */
+    private function parents(LibrarySectionTree $tree, int $id): array
     {
-        $childTree = new Tree($id);
-        $childIds  = $childTree->getChildsDir()->result();
+        $excluded = [$id, ...$tree->descendants($id)];
+        $parents = [];
+        foreach ($tree->all() as $candidate) {
+            if ($candidate['dir'] && ! in_array($candidate['id'], $excluded, true)) {
+                $parents[] = ['id' => $candidate['id'], 'name' => $tree->pathName($candidate['id'])];
+            }
+        }
+        usort($parents, static fn (array $a, array $b): int => strnatcasecmp($a['name'], $b['name']));
 
-        return LibraryCategory::query()
-            ->select(['id', 'name', 'parent'])
-            ->where('dir', 1)
-            ->where('id', '!=', $id)
-            ->when(count($childIds) > 0, fn ($q) => $q->whereNotIn('id', array_values($childIds)))
-            ->get();
+        return [['id' => 0, 'name' => __('The top of the library')], ...$parents];
     }
 }

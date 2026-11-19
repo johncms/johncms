@@ -994,3 +994,69 @@ msgstr "Лучшие статьи"
 
 msgid "The articles read, rated and discussed will appear here."
 msgstr "Здесь появятся читаемые, оценённые и обсуждаемые статьи."
+
+msgid "You cannot add the Article so often. Please, wait %value% seconds."
+msgstr "Нельзя добавлять статьи так часто. Подождите %value% сек."
+
+msgid "The article is saved, but its cover could not be uploaded."
+msgstr "Статья сохранена, но обложку загрузить не удалось."
+
+msgid "Section \"%s\" has been created."
+msgstr "Раздел «%s» создан."
+
+msgid "Choose a section of articles"
+msgstr "Выберите раздел со статьями"
+
+msgid "The changes are saved, but the cover could not be uploaded."
+msgstr "Изменения сохранены, но обложку загрузить не удалось."
+
+msgid "Choose a section of sections"
+msgstr "Выберите раздел с подразделами"
+
+msgid "The top of the library"
+msgstr "Корень библиотеки"
+
+msgid "In the section"
+msgstr "В разделе"
+
+msgid "Two lines under the title in the listings; up to 500 characters."
+msgstr "Две строки под заголовком в списках; до 500 символов."
+
+msgid "A .txt file takes the place of the text above."
+msgstr "Файл .txt заменяет текст выше."
+
+msgid "Separated by commas."
+msgstr "Через запятую."
+
+msgid "Cover"
+msgstr "Обложка"
+
+msgid "Replace the cover"
+msgstr "Заменить обложку"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "The section, the publication and the comments of the article are set by the moderators."
+msgstr "Раздел, публикацию и комментарии статьи настраивают модераторы."
+
+msgid "Publish"
+msgstr "Опубликовать"
+
+msgid "Shown under the name in the listing and under the heading of the section."
+msgstr "Показывается под названием в списке и под заголовком раздела."
+
+msgid "The section holds sections."
+msgstr "В разделе — подразделы."
+
+msgid "The section holds articles."
+msgstr "В разделе — статьи."
+
+msgid "What a section holds is chosen while it is empty."
+msgstr "Тип раздела выбирается, пока он пуст."
+
+msgid "Members write articles here"
+msgstr "Участники могут писать сюда статьи"
+
+msgid "For a section of articles; a moderator publishes what they write."
+msgstr "Для раздела со статьями; написанное публикует модератор."

@@ -284,6 +284,21 @@
   }
 }
 
+// The forms that write an article or a section: cards of fields, the actions in a row under them.
+.site-lib-form {
+  display: flex;
+  flex-direction: column;
+  gap: .625rem;
+  &__section { min-inline-size: 0; padding: 1.25rem; border: 1px solid var(--border); border-radius: .75rem; background: var(--bg-elev); }
+  &__title { margin: 0 0 1rem; font-size: .9375rem; font-weight: 700; letter-spacing: -.01em; }
+  &__field + &__field { margin-block-start: 1rem; }
+  &__note { margin: 0; color: var(--fg-muted); font-size: .8125rem; }
+  &__cover { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .75rem; margin-block-end: 1rem; }
+  &__cover img { max-inline-size: 12rem; }
+  &__cover .btn, &__actions .btn { display: inline-flex; align-items: center; gap: .375rem; }
+  &__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-block-start: .625rem; }
+}
+
 // A quiet text action under a card: up, down, edit, delete, write.
 .site-lib-action {
   display: inline-flex;
