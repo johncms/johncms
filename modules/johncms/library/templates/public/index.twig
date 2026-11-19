@@ -1,68 +1,57 @@
 {#
-    Entry page of the library: the top level sections and the ways into the listings.
+    Entry page of the library: the sections at its top and the ways into the listings.
 
-    @param int     total
-    @param array[] sections
-    @param int     new_articles Articles added over the last three days, 0 hides the button.
-    @param bool    admin
-    @param int     premod_count Articles awaiting moderation.
-    @param ?array  message      text, type: result of the last action, shown as a toast.
+    @var sections   array[]    See LibrarySectionCards::under().
+    @var stat       array      sections, articles — what the heading says the library holds.
+    @var toolbar    array      See LibraryToolbar.
+    @var can_manage bool       The visitor manages the sections.
+    @var message    array|null text, type: result of the last action, shown as a toast.
 #}
 {% extends '@theme/layouts/default.twig' %}
+
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block page_subtitle %}
+    <p class="site-page-heading__subtitle">
+        <span>{{ __('Sections with the articles of the community') }}</span>
+        <span class="site-page-stat">
+            <span class="site-page-stat__dot" aria-hidden="true"></span>
+            {{ n__('%s section', '%s sections', stat.sections)|format(stat.sections|format_number) }} ·
+            {{ n__('%s article', '%s articles', stat.articles)|format(stat.articles|format_number) }}
+        </span>
+    </p>
+{% endblock %}
 
 {% block content %}
     {% if message %}
         {% include '@theme/components/toast.twig' with {message: message.text, type: message.type} only %}
     {% endif %}
-    <div class="mb-2 mt-n2">
-        {% if new_articles %}
-            <a href="/library/new" class="btn btn-outline-primary btn-sm me-1 mt-1">
-                {{ __('New Articles') }} <span class="badge text-bg-secondary rounded-pill ms-1">{{ new_articles }}</span>
-            </a>
-        {% endif %}
-        <a href="/library/search" class="btn btn-outline-primary btn-sm me-1 mt-1">{{ __('Search') }}</a>
-        <a href="/library/top" class="btn btn-outline-primary btn-sm me-1 mt-1">{{ __('Rating articles') }}</a>
-        <a href="/library/latest-comments" class="btn btn-outline-primary btn-sm me-1 mt-1">{{ __('Latest comments') }}</a>
-    </div>
-
-    {% if total %}
-        {% for section in sections %}
-            <div class="forum-section">
-                <div class="section-header d-flex justify-content-between border-0 pb-0">
-                    <div class="d-flex align-items-center">
-                        <a href="{{ section.url }}" class="text-dark-brown">{{ section.name }}</a>
-                        <span class="badge rounded-pill counter-badge border ms-3">{{ section.counter }}</span>
-                    </div>
-                </div>
-                {% if section.description %}
-                    <div class="small mt-1 text-muted">
-                        <div>{{ section.description }}</div>
-                    </div>
-                {% endif %}
-                {% if admin %}
-                    <div class="small pt-1">
-                        {% include '@library/public/components/section-admin-panel.twig' with {
-                            section_item_id: section.id,
-                            position: section.position,
-                            total: total,
-                            deletion: section.deletion
-                        } only %}
-                    </div>
-                {% endif %}
-            </div>
-        {% endfor %}
-    {% else %}
-        <div class="alert alert-info shadow border-0">{{ __('The list is empty') }}</div>
-    {% endif %}
-
-    {% if admin %}
-        <div class="mt-3">
-            <a href="/library/section/create" class="btn btn-primary">{{ __('Create Section') }}</a>
-            {% if premod_count %}
-                <a href="/library/premod" class="btn btn-warning ms-2">
-                    {{ __('Moderation Articles') }} <span class="badge text-bg-dark rounded-pill ms-1">{{ premod_count }}</span>
-                </a>
-            {% endif %}
+    <div class="site-library">
+        <div class="site-library__toolbar">
+            {% include '@library/public/components/toolbar.twig' with {toolbar: toolbar} only %}
         </div>
-    {% endif %}
+
+        {% if sections %}
+            <div class="site-library__list">
+                {% for section in sections %}
+                    {% include '@library/public/components/section-card.twig' with {section: section} only %}
+                {% endfor %}
+            </div>
+        {% else %}
+            {% include '@theme/components/empty-state.twig' with {
+                icon: 'book-open',
+                title: __('The library has no sections yet'),
+                description: '',
+            } only %}
+        {% endif %}
+
+        {% if can_manage %}
+            <div class="site-library__manage">
+                <a class="btn btn-primary btn-sm" href="/library/section/create">
+                    {% include '@theme/components/icon.twig' with {name: 'plus', size: 14} only %} {{ __('Create Section') }}
+                </a>
+                <span class="site-library__hint">{{ __('a new section of the library') }}</span>
+            </div>
+        {% endif %}
+    </div>
 {% endblock %}

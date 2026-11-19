@@ -1,0 +1,58 @@
+{#
+    A section in a listing of the library. The title link stretches over the card; the actions under
+    it stay above that layer.
+
+    @var section array See LibrarySectionCards::under().
+#}
+<article class="card site-lib-section">
+    <div class="card-body site-lib-section__main">
+        <span class="site-lib-section__icon" aria-hidden="true">
+            {% include '@theme/components/icon.twig' with {name: section.holds_sections ? 'folder' : 'book-open', size: 18} only %}
+        </span>
+        <div class="site-lib-section__body">
+            <h2 class="site-lib-section__titleline">
+                <a class="site-lib-section__title stretched-link" href="{{ section.url }}">{{ section.name }}</a>
+                <span class="site-lib-section__count" title="{{ __('Articles') }}">{{ section.articles|format_number }}</span>
+                {% if section.can_write %}
+                    <span class="site-lib-section__pill">
+                        {% include '@theme/components/icon.twig' with {name: 'pencil', size: 10} only %} {{ __('open for writing') }}
+                    </span>
+                {% endif %}
+            </h2>
+            {% if section.description %}<p class="site-lib-section__desc">{{ section.description }}</p>{% endif %}
+        </div>
+        <span class="site-lib-section__chev" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14} only %}</span>
+    </div>
+    {% if section.moderator or section.can_write %}
+        <div class="site-lib-section__actions">
+            {% if section.moderator %}
+                {% for direction in ['up', 'down'] %}
+                    {% if not (direction == 'up' ? section.is_first : section.is_last) %}
+                        <form method="post" action="/library/section/{{ section.id }}/move">
+                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                            <input type="hidden" name="direction" value="{{ direction }}">
+                            <button type="submit" class="site-lib-action">
+                                {% include '@theme/components/icon.twig' with {name: 'chevron-' ~ direction, size: 12} only %}
+                                <span>{{ direction == 'up' ? __('Up') : __('Down') }}</span>
+                            </button>
+                        </form>
+                    {% endif %}
+                {% endfor %}
+                <a class="site-lib-action" href="{{ section.edit_url }}">
+                    {% include '@theme/components/icon.twig' with {name: 'pencil', size: 12} only %} <span>{{ __('Edit') }}</span>
+                </a>
+                {% include '@library/public/components/section-delete.twig' with {
+                    section: section.deletion,
+                    label: __('Delete'),
+                    class: 'site-lib-action site-lib-action--danger',
+                    icon: 'trash-2',
+                } only %}
+            {% endif %}
+            {% if section.can_write %}
+                <a class="site-lib-action site-lib-action--write" href="{{ section.write_url }}">
+                    {% include '@theme/components/icon.twig' with {name: 'plus', size: 12} only %} <span>{{ __('Write Article') }}</span>
+                </a>
+            {% endif %}
+        </div>
+    {% endif %}
+</article>

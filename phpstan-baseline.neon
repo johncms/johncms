@@ -1129,6 +1129,12 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/SearchController.php
 
 		-
+			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$description\.$#'
+			identifier: property.notFound
+			count: 1
+			path: modules/johncms/library/src/Application/Controllers/SectionController.php
+
+		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Library\\Domain\\Models\\LibraryCategory\:\:\$dir\.$#'
 			identifier: property.notFound
 			count: 1
@@ -1245,7 +1251,7 @@ parameters:
 		-
 			message: '#^Cannot call method getAttribute\(\) on stdClass\.$#'
 			identifier: method.nonObject
-			count: 5
+			count: 7
 			path: modules/johncms/library/src/Application/Sections/LibrarySectionTreeReader.php
 
 		-

@@ -15,7 +15,6 @@ namespace Johncms\Modules\Library\Application\Services;
 use Johncms\Image\ImageProcessorInterface;
 use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverSize;
 use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
-use PDO;
 
 class Utils
 {
@@ -40,16 +39,6 @@ class Utils
     public static function cmpalpha(array $a, array $b): int
     {
         return ($a['name'] <=> $b['name']);
-    }
-
-    public static function libCounter(int $id, int $dir): int
-    {
-        $db = di(PDO::class);
-
-        return $db->query(
-            'SELECT COUNT(*) FROM `' . ($dir ? 'library_cats' : 'library_texts') . '` WHERE '
-            . ($dir ? '`parent` = ' . $id : '`cat_id` = ' . $id . ' AND `premod` = 1')
-        )->fetchColumn();
     }
 
     public static function imageUpload(int $id, mixed $image): void

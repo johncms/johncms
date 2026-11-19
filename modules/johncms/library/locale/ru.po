@@ -835,3 +835,45 @@ msgstr "Спасибо! Ваша оценка: %d из 5"
 
 msgid "Choose a score from one to five stars."
 msgstr "Выберите оценку от одной до пяти звёзд."
+
+msgid "open for writing"
+msgstr "можно писать"
+
+msgid "Collections"
+msgstr "Подборки"
+
+msgid "Sections with the articles of the community"
+msgstr "Тематические разделы со статьями сообщества"
+
+msgid "%s section"
+msgid_plural "%s sections"
+msgstr[0] "%s раздел"
+msgstr[1] "%s раздела"
+msgstr[2] "%s разделов"
+msgstr[3] "%s разделов"
+
+msgid "%s article"
+msgid_plural "%s articles"
+msgstr[0] "%s статья"
+msgstr[1] "%s статьи"
+msgstr[2] "%s статей"
+msgstr[3] "%s статей"
+
+msgid "The library has no sections yet"
+msgstr "В библиотеке пока нет разделов"
+
+msgid "a new section of the library"
+msgstr "новый раздел библиотеки"
+
+msgid "%s subsection"
+msgid_plural "%s subsections"
+msgstr[0] "%s подраздел"
+msgstr[1] "%s подраздела"
+msgstr[2] "%s подразделов"
+msgstr[3] "%s подразделов"
+
+msgid "The section is empty"
+msgstr "Раздел пуст"
+
+msgid "Its subsections will appear here."
+msgstr "Здесь появятся его подразделы."

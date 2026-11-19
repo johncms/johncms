@@ -10,25 +10,66 @@ namespace Johncms\Modules\Library\Application\Sections;
  */
 final readonly class LibrarySectionTree
 {
-    /** @var array<int, array{id: int, parent: int, name: string, dir: bool}> */
+    /** @var array<int, array{id: int, parent: int, name: string, slug: string, description: string, dir: bool, user_add: bool}> */
     private array $sections;
 
+    /** @var array<int, list<int>> The sections right under each one, 0 for the top. */
+    private array $childrenOf;
+
     /**
-     * @param list<array{id: int, parent: int, name: string, dir: bool, pos: int}> $rows In the order of the listing.
+     * @param list<array{id: int, parent: int, name: string, slug: string, description: string, dir: bool, user_add: bool}> $rows In the order of the listing.
      * @param array<int, array{all: int, published: int}>                       $articles The articles of each section that holds any.
      */
     public function __construct(array $rows, private array $articles = [])
     {
         $sections = [];
+        $childrenOf = [];
         foreach ($rows as $row) {
-            $sections[$row['id']] = ['id' => $row['id'], 'parent' => $row['parent'], 'name' => $row['name'], 'dir' => $row['dir']];
+            $sections[$row['id']] = $row;
+            $childrenOf[$row['parent']][] = $row['id'];
         }
         $this->sections = $sections;
+        $this->childrenOf = $childrenOf;
     }
 
     public function has(int $id): bool
     {
         return isset($this->sections[$id]);
+    }
+
+    /**
+     * One section as it was read.
+     *
+     * @return array{id: int, parent: int, name: string, slug: string, description: string, dir: bool, user_add: bool}|null
+     */
+    public function get(int $id): ?array
+    {
+        return $this->sections[$id] ?? null;
+    }
+
+    /** Address of the section, from the slugs of it and of those above it. */
+    public function url(int $id): string
+    {
+        $slugs = [];
+        $seen = [];
+        while (isset($this->sections[$id]) && ! isset($seen[$id])) {
+            $seen[$id] = true;
+            array_unshift($slugs, $this->sections[$id]['slug']);
+            $id = $this->sections[$id]['parent'];
+        }
+
+        return '/library/' . implode('/', $slugs) . '/';
+    }
+
+    /** Published articles of the section and of every section under it. */
+    public function articlesWithin(int $id): int
+    {
+        $total = $this->articleCount($id);
+        foreach ($this->descendants($id) as $descendant) {
+            $total += $this->articleCount($descendant);
+        }
+
+        return $total;
     }
 
     /**
@@ -38,14 +79,7 @@ final readonly class LibrarySectionTree
      */
     public function children(int $id): array
     {
-        $children = [];
-        foreach ($this->sections as $section) {
-            if ($section['parent'] === $id) {
-                $children[] = $section['id'];
-            }
-        }
-
-        return $children;
+        return $this->childrenOf[$id] ?? [];
     }
 
     /** Articles of the section itself; those waiting for a moderator only when asked for. */
@@ -70,16 +104,15 @@ final readonly class LibrarySectionTree
         $found = [];
         $queue = [$id];
         while ($queue !== []) {
-            $parent = array_shift($queue);
-            foreach ($this->sections as $section) {
-                if ($section['parent'] === $parent && ! in_array($section['id'], $found, true)) {
-                    $found[] = $section['id'];
-                    $queue[] = $section['id'];
+            foreach ($this->children(array_shift($queue)) as $child) {
+                if (! isset($found[$child])) {
+                    $found[$child] = $child;
+                    $queue[] = $child;
                 }
             }
         }
 
-        return $found;
+        return array_values($found);
     }
 
     /**

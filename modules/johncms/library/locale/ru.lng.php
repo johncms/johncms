@@ -167,6 +167,34 @@
       'Publish all the articles waiting for moderation?' => 'Опубликовать все статьи, ожидающие модерации?',
       'Thank you! Your score: %d of 5' => 'Спасибо! Ваша оценка: %d из 5',
       'Choose a score from one to five stars.' => 'Выберите оценку от одной до пяти звёзд.',
+      'open for writing' => 'можно писать',
+      'Collections' => 'Подборки',
+      'Sections with the articles of the community' => 'Тематические разделы со статьями сообщества',
+      '%s section' => 
+      array (
+        0 => '%s раздел',
+        1 => '%s раздела',
+        2 => '%s разделов',
+        3 => '%s разделов',
+      ),
+      '%s article' => 
+      array (
+        0 => '%s статья',
+        1 => '%s статьи',
+        2 => '%s статей',
+        3 => '%s статей',
+      ),
+      'The library has no sections yet' => 'В библиотеке пока нет разделов',
+      'a new section of the library' => 'новый раздел библиотеки',
+      '%s subsection' => 
+      array (
+        0 => '%s подраздел',
+        1 => '%s подраздела',
+        2 => '%s подразделов',
+        3 => '%s подразделов',
+      ),
+      'The section is empty' => 'Раздел пуст',
+      'Its subsections will appear here.' => 'Здесь появятся его подразделы.',
     ),
   ),
 );

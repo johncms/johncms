@@ -11,12 +11,13 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
+use Johncms\Modules\Library\Application\Sections\LibrarySectionCards;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
+use Johncms\Modules\Library\Application\View\LibraryToolbar;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
 use Johncms\Modules\Library\Application\Services\LibraryPermissions;
 use Johncms\Modules\Library\Application\Services\Rating;
 use Johncms\Modules\Library\Application\Services\Tree;
-use Johncms\Modules\Library\Application\Services\Utils;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
 use Johncms\NavChain;
@@ -35,6 +36,8 @@ final readonly class SectionController
         private LibraryAccess $libraryAccess,
         private LibraryMessages $messages,
         private LibrarySectionTreeReader $sectionTree,
+        private LibrarySectionCards $sectionCards,
+        private LibraryToolbar $toolbar,
     ) {
     }
 
@@ -72,49 +75,32 @@ final readonly class SectionController
 
     private function renderSectionsList(LibraryCategory $category, bool $isAdmin): ViewResponse
     {
-        $id    = $category->id;
-        $total = LibraryCategory::query()->where('parent', $id)->count();
+        $id = $category->id;
+        $tree = $this->sectionTree->read();
+        $children = $tree->children($id);
 
-        $pagination = $this->paginationFactory->create($total);
+        $pagination = $this->paginationFactory->create(count($children));
         $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
         if ($redirectUrl !== null) {
             redirect($redirectUrl);
         }
 
         $meta = new PageMeta($category->name . ' — ' . __('Library'), $pagination->getCurrentPage());
-
-        $offset   = $pagination->getOffset();
-        $sections = LibraryCategory::query()
-            ->where('parent', $id)
-            ->orderBy('pos')
-            ->offset($offset)
-            ->limit($pagination->getPerPage())
-            ->get();
-
-        $tree = $isAdmin ? $this->sectionTree->read() : null;
-        $list = [];
-        $i    = $offset;
-        foreach ($sections as $section) {
-            $i++;
-            $list[] = [
-                'id'          => $section->id,
-                'url'         => $section->url,
-                'name'        => $section->name,
-                'description' => $section->description,
-                'counter'     => Utils::libCounter($section->id, $section->dir),
-                'position'    => $i,
-                'deletion'    => $tree?->deletion($section->id),
-            ];
-        }
+        $page = array_slice($children, $pagination->getOffset(), $pagination->getPerPage());
 
         return new ViewResponse('@library/public/sections.twig', [
             'title'      => $meta->title,
             'page_title' => $category->name,
-            'total'      => $total,
-            'admin'      => $isAdmin,
+            'summary'    => (string) $category->description,
+            'stat'       => [
+                'sections' => count($children),
+                'articles' => $tree->articlesWithin($id),
+            ],
+            'sections'   => $this->sectionCards->under($tree, $id, $page),
+            'toolbar'    => $this->toolbar->data(),
+            'can_manage' => $isAdmin,
             'id'         => $id,
-            'sections'   => $list,
-            'deletion'   => $tree?->deletion($id),
+            'deletion'   => $isAdmin ? $tree->deletion($id) : null,
             'pagination' => $pagination->hasPages() ? $pagination->render() : null,
             'message'    => $this->messages->pull(),
         ]);

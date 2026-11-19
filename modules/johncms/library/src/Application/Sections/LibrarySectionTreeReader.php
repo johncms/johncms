@@ -16,13 +16,20 @@ final readonly class LibrarySectionTreeReader
     public function read(): LibrarySectionTree
     {
         $rows = [];
-        foreach (LibraryCategory::query()->select(['id', 'parent', 'name', 'dir', 'pos'])->orderBy('pos')->orderBy('id')->get() as $section) {
+        $sections = LibraryCategory::query()
+            ->select(['id', 'parent', 'name', 'slug', 'description', 'dir', 'user_add'])
+            ->orderBy('pos')
+            ->orderBy('id')
+            ->get();
+        foreach ($sections as $section) {
             $rows[] = [
-                'id'     => (int) $section->getAttribute('id'),
-                'parent' => (int) $section->getAttribute('parent'),
-                'name'   => (string) $section->getAttribute('name'),
-                'dir'    => (bool) $section->getAttribute('dir'),
-                'pos'    => (int) $section->getAttribute('pos'),
+                'id'          => (int) $section->getAttribute('id'),
+                'parent'      => (int) $section->getAttribute('parent'),
+                'name'        => (string) $section->getAttribute('name'),
+                'slug'        => trim((string) $section->getAttribute('slug')),
+                'description' => (string) $section->getAttribute('description'),
+                'dir'         => (bool) $section->getAttribute('dir'),
+                'user_add'    => (bool) $section->getAttribute('user_add'),
             ];
         }
 
