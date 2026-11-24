@@ -128,7 +128,7 @@ msgstr "Поиск"
 #: modules/community/templates/index.phtml:37
 #: modules/community/templates/search.phtml:53
 msgid "The search is performed by Nickname and are case-insensitive."
-msgstr "Поиск осуществляется по нику и не зависят от регистра."
+msgstr "Поиск по нику без учёта регистра."
 
 #: modules/community/templates/index.phtml:41
 msgid "Users"
@@ -174,3 +174,6 @@ msgstr "Удалить"
 
 msgid "Open the lists of the community"
 msgstr "Открывать списки сообщества"
+
+msgid "No users found"
+msgstr "Пользователи не найдены"

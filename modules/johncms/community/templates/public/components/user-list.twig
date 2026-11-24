@@ -1,28 +1,14 @@
-{#
-    The list itself, with the total and the navigation under it.
-
-    @param iterable list
-    @param int      total
-    @param ?Markup  pagination Null when everything fits on one page.
-    @param string   active_tab
-#}
-{% if total %}
-    {% for item in list %}
-        {% include '@community/public/components/user-row.twig' with {item: item, active_tab: active_tab|default('')} only %}
-    {% endfor %}
+{# @var list array @var total int @var pagination \Twig\Markup|null #}
+{% if list %}
+    <div class="site-user-list">
+        {% for item in list %}
+            {% include '@community/public/components/user-row.twig' with {item: item, active_tab: active_tab|default('')} only %}
+        {% endfor %}
+    </div>
+    <p class="small text-body-secondary mt-3 mb-2">{{ __('Total') }} {{ total|format_number }}</p>
+    {{ pagination|default('') }}
 {% else %}
-    <div class="row">
-        <div class="col-md-6">
-            <div class="alert alert-info">{{ __('List is empty') }}</div>
-        </div>
-    </div>
-{% endif %}
-
-{% if total %}
-    <div class="mt-2">
-        <div>{{ __('Total') }}: {{ total }}</div>
-        {% if pagination|default(null) %}
-            <div class="mt-1">{{ pagination }}</div>
-        {% endif %}
-    </div>
+    {% include '@theme/components/empty-state.twig' with {
+        icon: 'users', title: empty_title|default(__('List is empty')), description: ''
+    } only %}
 {% endif %}

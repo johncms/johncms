@@ -4,13 +4,16 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Community\Application\Services;
 
+use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\Authorization\UserOriginVisibility;
 use Johncms\Users\User;
 
 final readonly class CommunityUserRows
 {
-    public function __construct(private UserOriginVisibility $originVisibility)
-    {
+    public function __construct(
+        private UserOriginVisibility $originVisibility,
+        private StaffTitles $staffTitles,
+    ) {
     }
 
     /**
@@ -19,14 +22,16 @@ final readonly class CommunityUserRows
      */
     public function map(array $users): array
     {
-        $visible = $this->originVisibility->visibleAccounts(array_map(static fn (User $user): int => $user->id, $users));
+        $userIds = array_map(static fn (User $user): int => $user->id, $users);
+        $this->staffTitles->preload($userIds);
+        $visible = $this->originVisibility->visibleAccounts($userIds);
 
         return array_map(
-            static fn (User $user): array => [
+            fn (User $user): array => [
                 'id'          => $user->id,
                 'name'        => $user->name,
                 'is_online'   => $user->is_online,
-                'rights_name' => $user->rights_name,
+                'rights_name' => $this->staffTitles->titleFor($user->id),
                 'status'      => $user->status,
                 'postguest'   => $user->postguest,
                 'komm'        => $user->komm,

@@ -8,12 +8,14 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    <div class="mb-3 mt-n1" role="group">
+    <nav class="site-segmented flex-wrap mb-3" aria-label="{{ __('Top Activity') }}">
         {% for tab in tabs %}
-            <a href="{{ tab.url }}" class="btn btn-outline-secondary mt-1 {{ tab.active ? 'active' }}">{{ tab.name }}</a>
+            <a href="{{ tab.url }}" class="site-segmented__item"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.name }}</a>
         {% endfor %}
-    </div>
+    </nav>
 
     {% include '@community/public/components/user-list.twig' with {list: list, total: total, active_tab: active_tab} only %}
 

@@ -1,47 +1,38 @@
-{#
-    Entry page of the community: the search box and the sections with their counters.
-
-    @param array counters usersCount, newUsersCount, adminCount, birthDays.
-#}
+{# @var counters array @var show_online bool #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    <div class="row">
-        <div class="col-md-6">
-            <form action="/community/search/" method="get" class="mb-3">
-                <label for="search">{{ __('Look for the User') }}</label>
-                <div class="input-group">
-                    <input type="text" name="search" id="search" class="form-control" placeholder="{{ __('Nickname') }}">
-                    <div class="input-group-append">
-                        <button class="btn btn-outline-secondary" type="submit">{{ __('Search') }}</button>
-                    </div>
-                </div>
-                <div class="text-muted mb-2 small">{{ __('The search is performed by Nickname and are case-insensitive.') }}</div>
-            </form>
-            <div class="list-group">
-                <a href="/community/users/" class="list-group-item d-flex justify-content-between align-items-center">
-                    {{ __('Users') }}
-                    <span class="badge counter-badge rounded-pill">
-                        {{- counters.usersCount|format_number -}}
-                        {%- if counters.newUsersCount > 0 -%}
-                            &nbsp;/&nbsp;<span class="text-danger">+{{ counters.newUsersCount|format_number }}</span>
-                        {%- endif -%}
+    {% embed '@theme/components/content-card.twig' with {title: __('User Search'), icon: 'search', search_query: '', errors: []} only %}
+        {% block body %}
+            {% include '@community/public/components/search-form.twig' with {search_query: search_query, errors: errors} only %}
+        {% endblock %}
+    {% endembed %}
+
+    {% set entries = [
+        {url: '/community/users/', title: __('Users'), icon: 'users', count: counters.usersCount, recent: counters.newUsersCount},
+        {url: '/community/administration/', title: __('Administration'), icon: 'shield', count: counters.adminCount},
+        {url: '/community/top/', title: __('Top Activity'), icon: 'chart-column'}
+    ] %}
+    {% if counters.birthDays %}
+        {% set entries = entries|merge([{url: '/community/birthdays/', title: __('Birthdays'), icon: 'calendar', count: counters.birthDays}]) %}
+    {% endif %}
+    {% if show_online %}
+        {% set entries = entries|merge([{url: '/online/', title: d__('system', 'Who is online?'), icon: 'clock'}]) %}
+    {% endif %}
+    <nav class="site-home__sections mt-3" aria-label="{{ __('Users') }}">
+        {% for entry in entries %}
+            <a class="site-home__tile" href="{{ entry.url }}">
+                <span class="site-home__tile-head">
+                    <span class="site-home__tile-icon">{% include '@theme/components/icon.twig' with {name: entry.icon, size: 19} only %}</span>
+                    <span class="d-inline-flex gap-1 flex-wrap">
+                        {% if entry.count is defined %}<span class="badge counter-badge rounded-pill">{{ entry.count|format_number }}</span>{% endif %}
+                        {% if entry.recent|default(0) %}<span class="badge rounded-pill bg-success-subtle text-success-emphasis" dir="ltr">+{{ entry.recent|format_number }}</span>{% endif %}
                     </span>
-                </a>
-                <a href="/community/administration/" class="list-group-item d-flex justify-content-between align-items-center">
-                    {{ __('Administration') }}
-                    <span class="badge counter-badge rounded-pill">{{ counters.adminCount }}</span>
-                </a>
-                {% if counters.birthDays %}
-                    <a href="/community/birthdays/" class="list-group-item d-flex justify-content-between align-items-center">
-                        {{ __('Birthdays') }}
-                        <span class="badge counter-badge rounded-pill">{{ counters.birthDays }}</span>
-                    </a>
-                {% endif %}
-                <a href="/community/top/" class="list-group-item d-flex justify-content-between align-items-center">
-                    {{ __('Top Activity') }}
-                </a>
-            </div>
-        </div>
-    </div>
+                </span>
+                <span class="site-home__tile-title">{{ entry.title }}</span>
+            </a>
+        {% endfor %}
+    </nav>
 {% endblock %}

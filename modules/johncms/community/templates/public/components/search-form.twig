@@ -1,0 +1,12 @@
+{# @var search_query string @var errors array #}
+<form action="/community/search/" method="get" role="search">
+    <label for="community-search" class="visually-hidden">{{ __('Nickname') }}</label>
+    <div class="input-group has-validation">
+        <input type="search" name="search" id="community-search" class="form-control{% if errors %} is-invalid{% endif %}"
+               placeholder="{{ __('Nickname') }}" value="{{ search_query }}" aria-describedby="community-search-help"
+               {% if errors %}aria-invalid="true"{% endif %}>
+        <button class="btn btn-primary" type="submit">{{ __('Search') }}</button>
+        {% include '@theme/components/field-errors.twig' with {errors: errors} only %}
+    </div>
+    <p class="form-text mb-0" id="community-search-help">{{ __('The search is performed by Nickname and are case-insensitive.') }}</p>
+</form>

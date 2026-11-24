@@ -38,4 +38,27 @@ final class CatalogTest extends FunctionalTestCase
             }
         });
     }
+
+    public function testSearchDistinguishesInitialInvalidAndEmptyQueries(): void
+    {
+        $initial = $this->search('');
+        self::assertNull($initial->querySelector('.site-empty-state, .is-invalid'));
+        self::assertSame('noindex,follow', $initial->querySelector('meta[name="robots"]')?->getAttribute('content'));
+
+        $invalid = $this->search('?search=a');
+        self::assertSame('a', $invalid->querySelector('input[aria-invalid="true"]')?->getAttribute('value'));
+        self::assertNull($invalid->querySelector('.site-empty-state'));
+
+        $empty = $this->search('?search=insignificant');
+        self::assertSame('insignificant', $empty->querySelector('#community-search')?->getAttribute('value'));
+        self::assertNotNull($empty->querySelector('.site-empty-state'));
+    }
+
+    private function search(string $query): HTMLDocument
+    {
+        $response = $this->handleRequest('/community/search' . $query);
+        self::assertSame(200, $response->getStatusCode());
+
+        return HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+    }
 }

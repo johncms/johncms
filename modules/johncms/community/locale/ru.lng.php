@@ -26,7 +26,7 @@
       'Back' => 'Назад',
       'Look for the User' => 'Искать пользователя',
       'Search' => 'Поиск',
-      'The search is performed by Nickname and are case-insensitive.' => 'Поиск осуществляется по нику и не зависят от регистра.',
+      'The search is performed by Nickname and are case-insensitive.' => 'Поиск по нику без учёта регистра.',
       'Users' => 'Пользователи',
       'Top Activity' => 'Топ активности',
       'Username' => 'Имя пользователя',
@@ -53,6 +53,7 @@
       ),
       'Delete' => 'Удалить',
       'Open the lists of the community' => 'Открывать списки сообщества',
+      'No users found' => 'Пользователи не найдены',
     ),
   ),
 );

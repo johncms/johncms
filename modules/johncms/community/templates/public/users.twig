@@ -7,6 +7,8 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
     {% include '@community/public/components/user-list.twig' with {list: list, total: total, pagination: pagination} only %}
     {% include '@community/public/components/back-links.twig' only %}

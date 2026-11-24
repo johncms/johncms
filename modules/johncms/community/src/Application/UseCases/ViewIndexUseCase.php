@@ -18,7 +18,7 @@ final readonly class ViewIndexUseCase
 
     public function execute(): CommunityIndexResultDTO
     {
-        $title = __('Community');
+        $title = __('Users');
         $usersCounters = $this->counters->usersCounters();
 
         return new CommunityIndexResultDTO(
