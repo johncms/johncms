@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Profile;
 
+use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Auth\Authorization\RolePermission;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
@@ -88,6 +89,89 @@ final class ActivityAccessTest extends FunctionalTestCase
             self::assertStringContainsString('First visible message', $page);
             self::assertStringContainsString(d__('profile', 'Guestbook entries'), $page);
         }
+    }
+
+    public function testProfileActivityPreviewAppliesSourceVisibilityBeforeTheLimit(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $section = Fixture::insert('forum_sections', ['name' => 'Discussion preview', 'slug' => 'discussion-preview']);
+        $publicTopic = Fixture::insert('forum_topic', [
+            'section_id' => $section, 'name' => 'Public preview topic', 'slug' => 'public-preview-topic', 'user_id' => $owner->id,
+        ]);
+        $hiddenTopic = Fixture::insert('forum_topic', [
+            'section_id' => $section, 'name' => 'Hidden preview topic', 'slug' => 'hidden-preview-topic', 'deleted' => 1,
+        ]);
+        $now = time();
+        for ($i = 0; $i < 5; ++$i) {
+            Fixture::insert('forum_messages', [
+                'topic_id' => $publicTopic, 'user_id' => $owner->id, 'date' => $now - 60 - $i, 'text' => 'Public activity sample ' . $i,
+            ]);
+        }
+        Fixture::insert('forum_messages', [
+            'topic_id' => $hiddenTopic, 'user_id' => $owner->id, 'date' => $now, 'text' => 'Hidden activity sample', 'deleted' => 0,
+        ]);
+        Fixture::insert('guest', [
+            'adm' => 1, 'user_id' => $owner->id, 'time' => $now + 1, 'text' => 'Admin club activity sample',
+        ]);
+
+        $url = '/profile/' . $owner->id;
+        $member = $this->handleRequest($url, cookies: $this->actingAs($owner));
+        self::assertSame(200, $member->getStatusCode());
+        $memberPage = (string) $member->getContent();
+        self::assertSame(5, substr_count($memberPage, 'site-profile-preview__item"'));
+        self::assertStringContainsString('Public activity sample 4', $memberPage);
+        self::assertStringNotContainsString('Hidden activity sample', $memberPage);
+        self::assertStringNotContainsString('Admin club activity sample', $memberPage);
+
+        $moderator = FunctionalUserFactory::createWithPermissions([ForumPermissions::DELETED_VIEW, GuestbookPermissions::ADMIN_CLUB_VIEW]);
+        $staff = $this->handleRequest($url, cookies: $this->actingAs($moderator));
+        self::assertSame(200, $staff->getStatusCode());
+        $staffPage = (string) $staff->getContent();
+        self::assertStringContainsString('site-profile-preview__item--hidden', $staffPage);
+        self::assertStringContainsString('Hidden activity sample', $staffPage);
+        self::assertStringContainsString('Admin club activity sample', $staffPage);
+        self::assertStringNotContainsString('Public activity sample 4', $staffPage);
+
+        RolePermission::query()->whereIn('permission', [ForumPermissions::VIEW, GuestbookPermissions::VIEW])->delete();
+        $closed = $this->handleRequest($url, cookies: $this->actingAs($moderator));
+        self::assertSame(200, $closed->getStatusCode());
+        self::assertStringNotContainsString('activity sample', (string) $closed->getContent());
+    }
+
+    public function testActivityQueriesDoNotGrowWithTheNumberOfTopics(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $cookies = $this->actingAs($owner);
+        $url = '/profile/' . $owner->id . '/activity/topics';
+        $this->insertTopicForActivity($owner->id, 0);
+        $this->handleRequest($url, cookies: $cookies);
+        $connection = Capsule::connection();
+        $connection->enableQueryLog();
+        try {
+            $connection->flushQueryLog();
+            self::assertSame(200, $this->handleRequest($url, cookies: $cookies)->getStatusCode());
+            $initial = count($connection->getQueryLog());
+
+            for ($i = 1; $i <= 6; ++$i) {
+                $this->insertTopicForActivity($owner->id, $i);
+            }
+
+            $connection->flushQueryLog();
+            self::assertSame(200, $this->handleRequest($url, cookies: $cookies)->getStatusCode());
+            self::assertSame($initial, count($connection->getQueryLog()));
+        } finally {
+            $connection->disableQueryLog();
+            $connection->flushQueryLog();
+        }
+    }
+
+    private function insertTopicForActivity(int $authorId, int $index): void
+    {
+        $section = Fixture::insert('forum_sections', ['name' => 'Section ' . $index, 'slug' => 'section-' . $index]);
+        $topic = Fixture::insert('forum_topic', [
+            'section_id' => $section, 'name' => 'Topic ' . $index, 'slug' => 'topic-' . $index, 'user_id' => $authorId,
+        ]);
+        Fixture::insert('forum_messages', ['topic_id' => $topic, 'user_id' => $authorId, 'date' => time(), 'text' => 'First post']);
     }
 
     public static function activitySources(): iterable

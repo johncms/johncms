@@ -4,8 +4,8 @@ msgstr ""
 
 #: modules/johncms/album/src/Application/CommentFeed/AlbumCommentFeedSource.php:49
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:29
-#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:31
-#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:50
+#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:41
+#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:62
 msgid "Photo albums"
 msgstr ""
 
@@ -186,6 +186,7 @@ msgstr ""
 
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:47
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:94
+#: modules/johncms/album/templates/public/components/profile-preview.twig:4
 msgid "View photo"
 msgstr ""
 
@@ -246,7 +247,7 @@ msgstr ""
 msgid "Read the comments of the photos while they are switched off"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:35
+#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:45
 #, php-format
 msgid "%d photo in public albums"
 msgid_plural "%d photos in public albums"

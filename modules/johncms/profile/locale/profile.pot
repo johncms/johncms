@@ -12,10 +12,11 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:71
 #: modules/johncms/profile/src/Application/Notifications/GuestbookNotificationProvider.php:34
+#: modules/johncms/profile/src/Application/UseCases/GetActivityUseCase.php:132
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:47
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:143
 #: modules/johncms/profile/templates/public/account.twig:12
 #: modules/johncms/profile/templates/public/ban.twig:35
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:4
 #: modules/johncms/profile/templates/public/statistics.twig:35
 msgid "Guestbook"
 msgstr ""
@@ -88,8 +89,7 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:62
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:70
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:73
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:130
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:132
+#: modules/johncms/profile/src/Application/UseCases/GetProfileSectionsUseCase.php:38
 #: modules/johncms/profile/templates/public/activity.twig:15
 #: modules/johncms/profile/templates/public/statistics.twig:28
 msgid "Activity"
@@ -124,7 +124,7 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:167
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:68
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:107
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:102
 msgid "My Profile"
 msgstr ""
 
@@ -161,7 +161,7 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:164
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:187
 #: modules/johncms/profile/src/Application/Controllers/ProfileController.php:30
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:107
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:102
 msgid "User Profile"
 msgstr ""
 
@@ -206,7 +206,7 @@ msgid "Edit Profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:29
-#: modules/johncms/profile/templates/public/view.twig:186
+#: modules/johncms/profile/templates/public/view.twig:198
 msgid "IP History"
 msgstr ""
 
@@ -311,6 +311,7 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:187
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
 #: modules/johncms/profile/templates/public/ban.twig:41
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:3
 #: modules/johncms/profile/templates/public/statistics.twig:32
 msgid "Forum"
 msgstr ""
@@ -329,7 +330,7 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/StatisticsController.php:28
 #: modules/johncms/profile/src/Application/Controllers/StatisticsController.php:35
 #: modules/johncms/profile/src/Application/Controllers/StatisticsController.php:38
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:134
+#: modules/johncms/profile/src/Application/UseCases/GetProfileSectionsUseCase.php:46
 #: modules/johncms/profile/templates/public/statistics.twig:8
 msgid "Statistic"
 msgstr ""
@@ -339,7 +340,7 @@ msgid "For registered users only"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:226
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:197
 msgid "Ban"
 msgstr ""
 
@@ -381,6 +382,7 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:45
 #: modules/johncms/profile/templates/public/ban.twig:31
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:5
 #: modules/johncms/profile/templates/public/statistics.twig:37
 msgid "Comments"
 msgstr ""
@@ -431,28 +433,28 @@ msgstr ""
 msgid "Negative"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:186
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:157
 #: modules/johncms/profile/templates/public/statistics.twig:17
 msgid "Pending confirmation"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:193
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:164
 msgid "E-mail address is not confirmed"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:213
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:184
 msgid "Add to Contacts"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:214
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:185
 msgid "Remove from Contacts"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:220
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:191
 msgid "Edit"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:223
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:194
 #: modules/johncms/profile/templates/public/edit.twig:29
 #: modules/johncms/profile/templates/public/edit.twig:35
 #: modules/johncms/profile/templates/public/edit.twig:97
@@ -633,13 +635,14 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/components/list-footer.twig:4
-msgid "Total:"
-msgstr ""
-
+#: modules/johncms/profile/templates/public/components/activity-preview.twig:7
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
 #: modules/johncms/profile/templates/public/components/topic-row.twig:6
 msgid "Hidden"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/list-footer.twig:4
+msgid "Total:"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/components/message-row.twig:13
@@ -1057,7 +1060,11 @@ msgstr ""
 msgid "Information"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:196
+#: modules/johncms/profile/templates/public/view.twig:158
+msgid "Open section"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:208
 msgid "Admin Notes"
 msgstr ""
 

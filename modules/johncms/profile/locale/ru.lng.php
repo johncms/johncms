@@ -333,6 +333,7 @@
       'Delete the photo?' => 'Удалить фото?',
       'Guestbook entries' => 'Записи в гостевой',
       'Hidden' => 'Скрыто',
+      'Open section' => 'Открыть раздел',
     ),
   ),
 );

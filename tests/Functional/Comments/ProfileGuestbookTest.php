@@ -41,6 +41,22 @@ final class ProfileGuestbookTest extends FunctionalTestCase
         self::assertSame(0, $this->unread());
     }
 
+    public function testProfilePreviewShowsTheLatestEntryWithoutMarkingItRead(): void
+    {
+        $author = FunctionalUserFactory::create()->id;
+        $this->entry($author);
+        $this->entry($author);
+        $cookies = $this->actingAs($this->owner);
+
+        $profile = $this->handleRequest('/profile/' . $this->owner->id, cookies: $cookies, catch: false);
+        self::assertSame(200, $profile->getStatusCode());
+        self::assertStringContainsString('An entry', (string) $profile->getContent());
+        self::assertSame(2, $this->unread());
+
+        $this->handleRequest($this->url(), cookies: $cookies);
+        self::assertSame(0, $this->unread());
+    }
+
     public function testDeletedOldEntriesDoNotHideTheNewOnes(): void
     {
         $guest = FunctionalUserFactory::create()->id;

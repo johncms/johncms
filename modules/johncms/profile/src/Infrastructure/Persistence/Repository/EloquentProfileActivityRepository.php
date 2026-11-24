@@ -21,10 +21,11 @@ final class EloquentProfileActivityRepository implements ProfileActivityReposito
     /**
      * @return Collection<int, ForumMessage>
      */
-    public function getForumMessages(int $userId, bool $includeDeleted, int $limit, int $offset): Collection
+    public function getForumMessages(int $userId, bool $includeDeleted, int $limit, int $offset, bool $byDate = false): Collection
     {
         return $this->forumMessagesQuery($userId, $includeDeleted)
             ->with('topic.section.parentSection')
+            ->when($byDate, static fn (Builder $query) => $query->orderByDesc('date'))
             ->orderByDesc('id')
             ->offset($offset)
             ->limit($limit)
@@ -71,10 +72,11 @@ final class EloquentProfileActivityRepository implements ProfileActivityReposito
     /**
      * @return Collection<int, GuestbookEntry>
      */
-    public function getGuestbookEntries(int $userId, bool $includeAdmin, int $limit, int $offset): Collection
+    public function getGuestbookEntries(int $userId, bool $includeAdmin, int $limit, int $offset, bool $byDate = false): Collection
     {
         return $this->guestbookEntriesQuery($userId, $includeAdmin)
             ->with('user')
+            ->when($byDate, static fn (Builder $query) => $query->orderByDesc('time'))
             ->orderByDesc('id')
             ->offset($offset)
             ->limit($limit)

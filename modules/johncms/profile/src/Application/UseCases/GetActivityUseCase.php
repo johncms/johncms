@@ -8,6 +8,7 @@ use Illuminate\Support\Collection;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\Authorization\StaffTitles;
+use Johncms\Comments\Application\CommentExcerpt;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Application\Services\ForumSectionPathService;
 use Johncms\Modules\Forum\Application\Services\ForumTopicPathService;
@@ -36,6 +37,7 @@ final readonly class GetActivityUseCase
         private ForumTopicPathService $topicPathService,
         private ForumSectionPathService $sectionPathService,
         private GuestbookEntryTextFormatter $guestbookTextFormatter,
+        private CommentExcerpt $excerpt,
         private DateFormatterInterface $dateFormatter,
         private AccessCheckerInterface $accessChecker,
     ) {
@@ -98,6 +100,50 @@ final readonly class GetActivityUseCase
         );
     }
 
+    /**
+     * @return list<array{title: string, text: string, url: string, date: string, hidden: bool, timestamp: int}>
+     */
+    public function recent(User $owner, int $limit): array
+    {
+        $items = [];
+        if ($this->canView(ActivityType::Messages)) {
+            $posts = $this->activityRepository->getForumMessages(userId: $owner->id, includeDeleted: $this->includeDeleted(), limit: $limit, offset: 0, byDate: true);
+            if ($posts->isNotEmpty()) {
+                $this->sectionPathService->preloadPaths();
+            }
+
+            foreach ($this->mapMessages($posts) as $post) {
+                $items[] = [
+                    'title'     => $post['topic_name'],
+                    'text'      => mb_strimwidth($post['text'], 0, CommentExcerpt::LENGTH, '…', 'UTF-8'),
+                    'url'       => $post['message_url'],
+                    'date'      => $post['display_date'],
+                    'hidden'    => $post['hidden'],
+                    'timestamp' => $post['timestamp'],
+                ];
+            }
+        }
+
+        if ($this->canView(ActivityType::Comments)) {
+            $entries = $this->activityRepository->getGuestbookEntries(userId: $owner->id, includeAdmin: $this->includeAdminClub(), limit: $limit, offset: 0, byDate: true);
+            foreach ($entries as $entry) {
+                $timestamp = (int) $entry->getRawOriginal('time');
+                $items[] = [
+                    'title'     => __('Guestbook'),
+                    'text'      => $this->excerpt->of((string) $this->guestbookTextFormatter->formatPost($entry)),
+                    'url'       => '/guestbook/entry/' . $entry->id,
+                    'date'      => $this->dateFormatter->format($timestamp),
+                    'hidden'    => false,
+                    'timestamp' => $timestamp,
+                ];
+            }
+        }
+
+        usort($items, static fn (array $left, array $right): int => $right['timestamp'] <=> $left['timestamp']);
+
+        return array_slice($items, 0, $limit);
+    }
+
     private function loadAccessibleProfile(int $userId, ActivityType $type): User
     {
         $profileUser = $this->profileUserRepository->findById($userId);
@@ -153,6 +199,7 @@ final readonly class GetActivityUseCase
                     $this->staffTitles->isStaff((int) $message->user_id)
                 ),
                 'message_url'   => '/forum/post/' . $message->id . '/',
+                'timestamp'     => $message->date,
                 'display_date'  => $this->dateFormatter->format($message->date),
                 'category_name' => $category->name ?? '',
                 'category_url'  => $category === null ? '/forum/' : $this->sectionPathService->getSectionUrl($category),

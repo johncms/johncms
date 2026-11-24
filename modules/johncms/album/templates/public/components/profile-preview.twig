@@ -1,0 +1,8 @@
+{# @var photos array #}
+<div class="d-flex flex-wrap gap-2">
+    {% for photo in photos %}
+        <a href="{{ photo.url }}" aria-label="{{ photo.description ?: __('View photo') }}">
+            <img src="{{ photo.preview }}" alt="" width="60" height="60" class="object-fit-cover rounded" loading="lazy">
+        </a>
+    {% endfor %}
+</div>

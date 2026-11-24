@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
 use Johncms\Modules\Profile\Application\UseCases\GetAccountUseCase;
-use Johncms\Modules\Profile\Application\UseCases\GetProfileViewUseCase;
+use Johncms\Modules\Profile\Application\UseCases\GetProfileSectionsUseCase;
 use Johncms\Modules\Profile\Domain\Repository\IpHistoryRepositoryInterface;
 use Johncms\Modules\Profile\Domain\Repository\KarmaRepositoryInterface;
 use Johncms\Modules\Profile\Domain\Repository\ProfileActivityRepositoryInterface;
@@ -44,7 +44,7 @@ return static function (ContainerConfigurator $container): void {
 
     $services->set(GetAccountUseCase::class)->autowire()->public()
         ->arg('$accountRowProviders', tagged_iterator('johncms.profile.account_row_provider'));
-    $services->set(GetProfileViewUseCase::class)->autowire()->public()
+    $services->set(GetProfileSectionsUseCase::class)->autowire()->public()
         ->arg('$sectionProviders', tagged_iterator('johncms.profile.section_provider'));
 
     $services->set(ProfileUserRepositoryInterface::class, ProfileUserRepository::class)->public();

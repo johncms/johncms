@@ -21,7 +21,7 @@ interface ProfileActivityRepositoryInterface
      *
      * @return Collection<int, ForumMessage>
      */
-    public function getForumMessages(int $userId, bool $includeDeleted, int $limit, int $offset): Collection;
+    public function getForumMessages(int $userId, bool $includeDeleted, int $limit, int $offset, bool $byDate = false): Collection;
 
     /**
      * Count forum topics authored by the user.
@@ -53,5 +53,5 @@ interface ProfileActivityRepositoryInterface
      *
      * @return Collection<int, GuestbookEntry>
      */
-    public function getGuestbookEntries(int $userId, bool $includeAdmin, int $limit, int $offset): Collection;
+    public function getGuestbookEntries(int $userId, bool $includeAdmin, int $limit, int $offset, bool $byDate = false): Collection;
 }

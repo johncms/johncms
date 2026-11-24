@@ -1,0 +1,4 @@
+{# @var author string @var date string @var text string @var count string #}
+<p class="small text-body-secondary mb-2">{{ count }}</p>
+{% if text %}<blockquote class="mb-2">{{ text }}</blockquote>{% endif %}
+<div class="site-profile-entry__heading small text-body-secondary"><strong>{{ author }}</strong><span>{{ date }}</span></div>

@@ -16,6 +16,7 @@ final readonly class AlbumProfileProvider implements ProfileSectionProviderInter
     public function __construct(
         private CurrentUser $currentUser,
         private AlbumPhotoRepositoryInterface $photos,
+        private PhotoPresenter $presenter,
     ) {
     }
 
@@ -26,6 +27,15 @@ final readonly class AlbumProfileProvider implements ProfileSectionProviderInter
         }
 
         $count = $this->photos->countPublicByOwner($ownerId);
+        $thumbnails = [];
+        if ($count > 0) {
+            foreach ($this->photos->getPublicByOwner($ownerId, 4) as $photo) {
+                $thumbnail = $this->presenter->thumbnail($photo);
+                if ($thumbnail !== null) {
+                    $thumbnails[] = $thumbnail;
+                }
+            }
+        }
 
         return new ProfileSection(
             title: d__('album', 'Photo albums'),
@@ -35,6 +45,8 @@ final readonly class AlbumProfileProvider implements ProfileSectionProviderInter
                 dn__('album', '%d photo in public albums', '%d photos in public albums', $count),
                 $count,
             ),
+            previewTemplate: $thumbnails === [] ? null : '@album/public/components/profile-preview.twig',
+            previewData: ['photos' => $thumbnails],
         );
     }
 

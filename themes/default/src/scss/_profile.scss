@@ -127,3 +127,14 @@
   h3 { margin-block: .75rem; font-size: 1rem; font-weight: 700; }
   select.form-control { appearance: auto; }
 }
+
+.site-profile__sections > :has(.site-profile-preview) { grid-column: 1 / -1; }
+
+.site-profile-preview {
+  display: grid;
+  gap: .5rem;
+  overflow-wrap: anywhere;
+
+  &__item { padding-block: .375rem; }
+  &__item--hidden { padding-inline: .625rem; border: 1px dashed var(--danger); border-radius: .375rem; }
+}

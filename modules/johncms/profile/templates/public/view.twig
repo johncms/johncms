@@ -152,16 +152,28 @@
 
         <div class="site-profile__sections">
             {% for section in sections %}
-                <a href="{{ section.url }}" class="card site-profile__section">
-                    <div class="card-body">
-                        {% include '@theme/components/icon.twig' with {name: section.icon, size: 19} only %}
-                        <span>
-                            <strong>{{ section.title }}</strong>
-                            {% if section.counterLabel %}<small>{{ section.counterLabel }}</small>{% endif %}
-                        </span>
-                        {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 15, class: 'site-profile__section-arrow site-icon--directional'} only %}
-                    </div>
-                </a>
+                {% if section.previewTemplate %}
+                    {% embed '@theme/components/content-card.twig' with {
+                        title: section.title, icon: section.icon, url: section.url,
+                        link_label: __('Open section'), section: section
+                    } only %}
+                        {% block body %}
+                            {% if section.counterLabel %}<p class="small text-body-secondary">{{ section.counterLabel }}</p>{% endif %}
+                            {% include section.previewTemplate with section.previewData only %}
+                        {% endblock %}
+                    {% endembed %}
+                {% else %}
+                    <a href="{{ section.url }}" class="card site-profile__section">
+                        <div class="card-body">
+                            {% include '@theme/components/icon.twig' with {name: section.icon, size: 19} only %}
+                            <span>
+                                <strong>{{ section.title }}</strong>
+                                {% if section.counterLabel %}<small>{{ section.counterLabel }}</small>{% endif %}
+                            </span>
+                            {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 15, class: 'site-profile__section-arrow site-icon--directional'} only %}
+                        </div>
+                    </a>
+                {% endif %}
             {% endfor %}
         </div>
 

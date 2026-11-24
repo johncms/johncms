@@ -351,10 +351,23 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
 
     public function countPublicByOwner(int $ownerId): int
     {
+        return $this->publicByOwner($ownerId)->count();
+    }
+
+    public function getPublicByOwner(int $ownerId, int $limit): Collection
+    {
+        $query = $this->publicByOwner($ownerId);
+        $query->orderByDesc('time')->orderByDesc('id')->limit($limit);
+
+        return $query->get();
+    }
+
+    /** @return Builder<AlbumPhoto> */
+    private function publicByOwner(int $ownerId): Builder
+    {
         return AlbumPhoto::query()
             ->where('user_id', '=', $ownerId)
-            ->whereHas('album', static fn (Builder $album): Builder => $album->where('access', '=', AlbumAccess::Public->value))
-            ->count();
+            ->whereHas('album', static fn (Builder $album): Builder => $album->where('access', '=', AlbumAccess::Public->value));
     }
 
     public function countAddedByDay(int $start, int $days): array

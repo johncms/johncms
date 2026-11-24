@@ -187,6 +187,9 @@ interface AlbumPhotoRepositoryInterface
 
     public function countPublicByOwner(int $ownerId): int;
 
+    /** @return Collection<int, AlbumPhoto> */
+    public function getPublicByOwner(int $ownerId, int $limit): Collection;
+
     /**
      * The photos uploaded on each of the days starting at the given second.
      *

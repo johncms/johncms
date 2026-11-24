@@ -93,6 +93,21 @@ final readonly class PhotoPresenter
         );
     }
 
+    /** @return array{url: string, preview: string, description: string}|null */
+    public function thumbnail(AlbumPhoto $photo): ?array
+    {
+        $preview = $this->picture($photo->user_id, $photo->tmb_name);
+        if ($preview === '') {
+            return null;
+        }
+
+        return [
+            'url'         => '/album/photo/' . $photo->id,
+            'preview'     => $preview,
+            'description' => $this->previewText($photo->description),
+        ];
+    }
+
     private function previewText(string $description): string
     {
         // Return the raw (unescaped) preview text — templates escape it on output.
