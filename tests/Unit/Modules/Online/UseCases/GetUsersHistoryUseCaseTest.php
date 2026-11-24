@@ -5,6 +5,12 @@ declare(strict_types=1);
 namespace Tests\Unit\Modules\Online\UseCases;
 
 use Illuminate\Database\Eloquent\Collection;
+use Johncms\Auth\Authentication\AuthenticatorChain;
+use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Auth\Authorization\RoleLevels;
+use Johncms\Auth\Authorization\PermissionResolver;
+use Johncms\Auth\Authorization\UserOriginVisibility;
+use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Online\Application\DTO\OnlineItemDTO;
 use Johncms\Modules\Online\Application\UseCases\GetUsersHistoryUseCase;
 use Johncms\Modules\Online\Domain\Repository\OnlineUserRepositoryInterface;
@@ -13,7 +19,10 @@ use Johncms\Users\UserPlaceFormatterInterface;
 use Johncms\Users\User;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
+use Symfony\Component\HttpFoundation\RequestStack;
 use Tests\Support\FakeProfileLinks;
+use Tests\Support\FakeRoleRepository;
+use Tests\Support\FakeUserRepository;
 use Twig\Markup;
 
 final class GetUsersHistoryUseCaseTest extends TestCase
@@ -65,6 +74,13 @@ final class GetUsersHistoryUseCaseTest extends TestCase
 
     private function makeUseCase(): GetUsersHistoryUseCase
     {
-        return new GetUsersHistoryUseCase($this->repository, $this->dateFormatter, $this->placeFormatter, new FakeProfileLinks());
+        $roles = new FakeRoleRepository();
+        $visibility = new UserOriginVisibility(
+            $this->createStub(AccessCheckerInterface::class),
+            new CurrentUser(new AuthenticatorChain([]), new PermissionResolver($roles), new RequestStack(), new FakeUserRepository()),
+            new RoleLevels($roles),
+        );
+
+        return new GetUsersHistoryUseCase($this->repository, $this->dateFormatter, $this->placeFormatter, new FakeProfileLinks(), $visibility);
     }
 }

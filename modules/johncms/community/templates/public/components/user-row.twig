@@ -1,7 +1,7 @@
 {#
     One user of a community list.
 
-    @param User   item
+    @param array   item
     @param string active_tab Which activity counter to show, empty on the plain lists.
 #}
 {% set profile_link = profile_url(item.id) %}
@@ -63,18 +63,18 @@
             {% endif %}
         </div>
     {% endif %}
-    {% if can('users.origin.view') %}
+    {% if item.origin %}
         <div class="post-footer d-flex justify-content-between">
             <div class="overflow-hidden">
                 <div class="post-meta d-flex">
                     <div class="user-ip me-2">
-                        <a href="{{ item.search_ip_url }}">{{ item.ip }}</a>
-                        {% if item.ip_via_proxy %}
-                            / <a href="{{ item.search_ip_via_proxy_url }}">{{ item.ip_via_proxy }}</a>
+                        <a href="{{ item.origin.search_ip_url }}">{{ item.origin.ip }}</a>
+                        {% if item.origin.ip_via_proxy %}
+                            / <a href="{{ item.origin.search_ip_via_proxy_url }}">{{ item.origin.ip_via_proxy }}</a>
                         {% endif %}
                     </div>
                     <div class="useragent">
-                        <span>{{ item.browser }}</span>
+                        <span>{{ item.origin.browser }}</span>
                     </div>
                 </div>
             </div>

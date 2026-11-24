@@ -10,11 +10,13 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Community\Application\UseCases\ViewAdministrationUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
+use Johncms\Modules\Community\Application\Services\CommunityUserRows;
 
 final readonly class AdministrationController
 {
     public function __construct(
         private NavChain $navChain,
+        private CommunityUserRows $userRows,
         private ViewAdministrationUseCase $viewAdministrationUseCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
@@ -52,7 +54,7 @@ final readonly class AdministrationController
                 'page_title'  => $pageTitle,
                 'description' => $meta->description,
                 'total'       => $total,
-                'list'        => $list,
+                'list'        => $this->userRows->map($list),
             ]
         );
     }

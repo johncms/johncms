@@ -7,12 +7,14 @@ namespace Johncms\Modules\Community\Application\Controllers;
 use Johncms\Modules\Community\Application\UseCases\ViewTopUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
+use Johncms\Modules\Community\Application\Services\CommunityUserRows;
 use Johncms\Http\Request;
 
 final readonly class CommunityTopController
 {
     public function __construct(
         private NavChain $navChain,
+        private CommunityUserRows $userRows,
         private ViewTopUseCase $viewTopUseCase,
     ) {
     }
@@ -37,7 +39,7 @@ final readonly class CommunityTopController
                 'total'      => $result->total,
                 'active_tab' => $result->activeTab,
                 'tabs'       => $result->tabs,
-                'list'       => $result->list,
+                'list'       => $this->userRows->map($result->list),
             ]
         );
     }

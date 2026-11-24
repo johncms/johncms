@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Online\Application\UseCases;
 
+use Johncms\Auth\Authorization\UserOriginVisibility;
 use Johncms\Modules\Online\Application\DTO\OnlineItemDTO;
 use Johncms\Modules\Online\Domain\Repository\OnlineUserRepositoryInterface;
 use Johncms\Users\ProfileLinksInterface;
@@ -17,6 +18,7 @@ final readonly class GetOnlineUsersUseCase
         private OnlineUserRepositoryInterface $repository,
         private UserPlaceFormatterInterface $userPlaceFormatter,
         private ProfileLinksInterface $profileLinks,
+        private UserOriginVisibility $originVisibility,
     ) {
     }
 
@@ -30,7 +32,10 @@ final readonly class GetOnlineUsersUseCase
      */
     public function getPage(int $limit, int $offset): array
     {
-        return $this->repository->getOnline($limit, $offset)->map(
+        $users = $this->repository->getOnline($limit, $offset);
+        $visible = $this->originVisibility->visibleAccounts($users->modelKeys());
+
+        return $users->map(
             fn (User $user): OnlineItemDTO => new OnlineItemDTO(
                 id:                  $user->id,
                 name:                $user->name,
@@ -38,11 +43,11 @@ final readonly class GetOnlineUsersUseCase
                 profileUrl:          $this->profileLinks->urlOf($user->id) ?? '',
                 displayDate:         $user->movings . ' - ' . DurationFormatter::format(time() - $user->sestime),
                 placeName:           $this->userPlaceFormatter->format((string) $user->place),
-                ip:                  $user->ip,
-                searchIpUrl:         $user->search_ip_url,
-                ipViaProxy:          $user->ip_via_proxy,
-                searchIpViaProxyUrl: $user->search_ip_via_proxy_url,
-                browser:             $user->browser,
+                ip:                  isset($visible[$user->id]) ? $user->ip : '',
+                searchIpUrl:         isset($visible[$user->id]) ? $user->search_ip_url : '',
+                ipViaProxy:          isset($visible[$user->id]) ? $user->ip_via_proxy : '',
+                searchIpViaProxyUrl: isset($visible[$user->id]) ? $user->search_ip_via_proxy_url : '',
+                browser:             isset($visible[$user->id]) ? $user->browser : '',
             )
         )->all();
     }

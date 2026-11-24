@@ -7,6 +7,7 @@ namespace Johncms\Modules\Profile\Application\UseCases;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\Authorization\RoleLevels;
+use Johncms\Auth\Authorization\UserOriginVisibility;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
 use Johncms\Users\Bans\BanAccess;
@@ -23,10 +24,6 @@ final readonly class GetProfileViewUseCase
         'is_online',
         'rights_name',
         'profile_url',
-        'search_ip_url',
-        'whois_ip_url',
-        'search_ip_via_proxy_url',
-        'whois_ip_via_proxy_url',
         'is_birthday',
         'birthday_date',
         'display_place',
@@ -45,6 +42,7 @@ final readonly class GetProfileViewUseCase
         private BanAccess $banAccess,
         private CurrentUser $identity,
         private RoleLevels $roleLevels,
+        private UserOriginVisibility $originVisibility,
         private CurrentUser $currentUser,
     ) {
     }
@@ -68,12 +66,21 @@ final readonly class GetProfileViewUseCase
         $targetStandsAbove = $targetLevel > $ownLevel;
         $targetStandsBelow = $targetLevel < $ownLevel;
 
-        $userData = $profileUser->setAppends(self::APPENDS)->toArray();
+        $showIp = $this->originVisibility->allowsAtLevels($targetLevel, $ownLevel);
+        $profileUser->setAppends(self::APPENDS);
+        if ($showIp) {
+            $profileUser->append(['search_ip_url', 'whois_ip_url', 'search_ip_via_proxy_url', 'whois_ip_via_proxy_url']);
+        } else {
+            $profileUser->makeHidden(['ip', 'ip_via_proxy', 'browser']);
+        }
+
+        $userData = $profileUser->toArray();
         $userData['gender'] = $profileUser->gender?->title() ?? '';
 
-        // IP history
-        $userData['ip_history_count'] = $profileUser->ipHistory()->count();
-        $userData['ip_history_url'] = '/profile/' . $profileUser->id . '/ip-history';
+        if ($showIp) {
+            $userData['ip_history_count'] = $profileUser->ipHistory()->count();
+            $userData['ip_history_url'] = '/profile/' . $profileUser->id . '/ip-history';
+        }
 
         // Karma
         if ($config['karma']['on']) {
@@ -93,7 +100,7 @@ final readonly class GetProfileViewUseCase
         return new ProfileViewDTO(
             title: $isOwner ? __('My Profile') : __('User Profile'),
             user: $userData,
-            showIp: ! $targetStandsAbove && $this->accessChecker->allows(CorePermissions::USERS_ORIGIN_VIEW),
+            showIp: $showIp,
             canWrite: ! $this->isIgnored($profileUser->id)
                 && $contactState !== 2
                 && ! isset($this->currentUser->user()->ban['1'])

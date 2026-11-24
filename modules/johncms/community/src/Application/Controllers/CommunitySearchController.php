@@ -10,12 +10,14 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Community\Application\UseCases\ViewSearchUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
+use Johncms\Modules\Community\Application\Services\CommunityUserRows;
 use Johncms\Http\Request;
 
 final readonly class CommunitySearchController
 {
     public function __construct(
         private NavChain $navChain,
+        private CommunityUserRows $userRows,
         private ViewSearchUseCase $viewSearchUseCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
@@ -58,7 +60,7 @@ final readonly class CommunitySearchController
                 'search_query' => $search,
                 'errors'       => $errors,
                 'total'        => $total,
-                'list'         => $list,
+                'list'         => $this->userRows->map($list),
                 'pagination'   => $pagination->hasPages() ? $pagination->render() : null,
             ]
         );

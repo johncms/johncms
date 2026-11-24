@@ -6,6 +6,7 @@ namespace Johncms\Modules\Profile\Application\UseCases;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
+use Johncms\Auth\Authorization\UserOriginVisibility;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Profile\Application\DTO\IpHistoryDTO;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileAccessForbiddenException;
@@ -24,6 +25,7 @@ final readonly class GetIpHistoryUseCase
         private DateFormatterInterface $dateFormatter,
         private AccessCheckerInterface $accessChecker,
         private CurrentUser $currentUser,
+        private UserOriginVisibility $originVisibility,
     ) {
     }
 
@@ -70,7 +72,7 @@ final readonly class GetIpHistoryUseCase
         }
 
         // The addresses an account signed in from are its owner's business and the staff's
-        if ($this->currentUser->id() !== $profileUser->id && ! $this->accessChecker->allows(CorePermissions::USERS_ORIGIN_VIEW)) {
+        if ($this->currentUser->id() !== $profileUser->id && ! $this->originVisibility->allows($profileUser->id)) {
             throw new ProfileAccessForbiddenException();
         }
 
