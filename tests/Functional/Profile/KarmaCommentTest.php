@@ -46,6 +46,18 @@ final class KarmaCommentTest extends FunctionalTestCase
         self::assertSame($text, Karma::query()->firstOrFail()->text);
     }
 
+    public function testRecentVotesBelongToTheProfileOwner(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $visitor = FunctionalUserFactory::create();
+        $response = $this->withConfig(
+            ['johncms' => ['karma' => ['on' => 1]]],
+            fn (): Response => $this->handleRequest('/profile/' . $owner->id . '/karma/new', cookies: $this->actingAs($visitor))
+        );
+
+        self::assertSame(Response::HTTP_FORBIDDEN, $response->getStatusCode());
+    }
+
     public static function lists(): iterable
     {
         yield 'all votes' => ['?type=2'];

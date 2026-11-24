@@ -69,6 +69,10 @@ final readonly class KarmaController
     {
         $this->ensureKarmaEnabled();
 
+        if ($id !== $this->currentUser->id()) {
+            return $this->renderError(__('Access forbidden'), 403);
+        }
+
         $pagination = $this->paginationFactory->create($this->getNewKarmaUseCase->count());
 
         $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
