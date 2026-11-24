@@ -15,10 +15,12 @@
         <div class="list-group-item">
             <a href="/profile/{{ account.userId }}/statistics/" class="link">{{ __('Statistics') }}</a>
         </div>
-        <div class="list-group-item">
-            <a href="/album/user/{{ account.userId }}" class="link">{{ __('Photo Album') }}</a>
-            <span class="counter badge text-bg-light rounded-pill">{{ account.totalPhoto }}</span>
-        </div>
+        {% for row in account.extraRows %}
+            <div class="list-group-item">
+                <a href="{{ row.url }}" class="link">{{ row.title }}</a>
+                <span class="counter badge text-bg-light rounded-pill">{{ row.count|format_number }}</span>
+            </div>
+        {% endfor %}
         <div class="list-group-item">
             <a href="/profile/{{ account.userId }}/guestbook" class="link">{{ __('Guestbook') }}</a>
             <span class="counter badge text-bg-light rounded-pill">{{ account.guestbookCount }}</span>

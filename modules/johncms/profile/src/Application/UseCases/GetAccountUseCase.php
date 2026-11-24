@@ -8,12 +8,13 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\MailMessageRepositoryInterface;
 use Johncms\Modules\Profile\Application\DTO\AccountDTO;
-use Johncms\Modules\Profile\Domain\Repository\AlbumPhotoRepositoryInterface;
+use Johncms\View\Profile\AccountRowProviderInterface;
 
 final readonly class GetAccountUseCase
 {
+    /** @param iterable<AccountRowProviderInterface> $accountRowProviders */
     public function __construct(
-        private AlbumPhotoRepositoryInterface $albumPhotoRepository,
+        private iterable $accountRowProviders,
         private MailMessageRepositoryInterface $mailRepository,
         private ContactRepositoryInterface $contactRepository,
         private CurrentUser $currentUser,
@@ -24,9 +25,17 @@ final readonly class GetAccountUseCase
     {
         $userId = $this->currentUser->id();
 
+        $extraRows = [];
+        foreach ($this->accountRowProviders as $provider) {
+            $row = $provider->accountRow();
+            if ($row !== null) {
+                $extraRows[] = $row;
+            }
+        }
+
         return new AccountDTO(
             userId: $userId,
-            totalPhoto: $this->albumPhotoRepository->countByUser($userId),
+            extraRows: $extraRows,
             guestbookCount: $this->currentUser->user()->comm_count,
             inbox: $this->mailRepository->countInbox($userId),
             newMessages: $this->mailRepository->countNewInbox($userId),

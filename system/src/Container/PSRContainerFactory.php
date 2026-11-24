@@ -23,6 +23,8 @@ use Johncms\View\Dashboard\DashboardMetricProviderInterface;
 use Johncms\EditorUploads\EditorUploadConsumerInterface;
 use Johncms\Comments\CommentSubjectInterface;
 use Johncms\View\Homepage\HomepageBlockProviderInterface;
+use Johncms\View\Profile\AccountRowProviderInterface;
+use Johncms\View\Profile\ProfileSectionProviderInterface;
 use Johncms\View\Menu\MenuItemProviderInterface;
 use Johncms\Security\HtmlPolicyProviderInterface;
 use Psr\Container\ContainerInterface as PsrContainerInterface;
@@ -130,6 +132,8 @@ class PSRContainerFactory
             SitemapUrlProviderInterface::class      => 'johncms.sitemap_provider',
             VisitorPlaceProviderInterface::class    => 'johncms.visitor_place_provider',
             SystemNotificationProviderInterface::class => 'johncms.system_notification_provider',
+            AccountRowProviderInterface::class          => 'johncms.profile.account_row_provider',
+            ProfileSectionProviderInterface::class     => 'johncms.profile.section_provider',
             HomepageBlockProviderInterface::class      => 'johncms.homepage_block_provider',
             DashboardAttentionProviderInterface::class => 'johncms.dashboard_attention_provider',
             DashboardMetricProviderInterface::class    => 'johncms.dashboard_metric_provider',

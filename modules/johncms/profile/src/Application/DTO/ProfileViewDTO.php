@@ -4,9 +4,12 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Profile\Application\DTO;
 
+use Johncms\View\Profile\ProfileSection;
+
 final readonly class ProfileViewDTO
 {
     /**
+     * @param list<ProfileSection> $sections
      * @param array<string, mixed> $user
      * @param string[] $notifications
      * @param array{ban: int} $counters
@@ -23,6 +26,7 @@ final readonly class ProfileViewDTO
         public string $activeBanReason,
         public array $counters,
         public array $buttons,
+        public array $sections,
     ) {
     }
 }

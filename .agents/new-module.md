@@ -282,6 +282,8 @@ service compiles fine and is never asked anything.
 | `VisitorPlaceProviderInterface` | the name of a page of its own where the site says where a visitor is |
 | `SystemNotificationProviderInterface` | something of its own waiting for a signed-in visitor: a line of the notifications page, a number in the badge of the header |
 | `HomepageBlockProviderInterface` | a block of the home page: a template of its own and the data for it |
+| `ProfileSectionProviderInterface` | a link and optional count and preview in another user’s profile |
+| `AccountRowProviderInterface` | a link and count for the signed-in account in its own cabinet |
 | `DashboardAttentionProviderInterface` | a line in "Needs attention" on the dashboard of the panel: a queue of its staff or a problem, with a number and a link to where it is dealt with |
 | `SystemCheckInterface` | a diagnostic check on `/admin/system_check`; see `system-checks.md` for metadata, profiles and tests |
 | `DashboardMetricProviderInterface` | a card among the numbers of the dashboard: today's count, the change since the day before and a line of the last two weeks (count by day with `Johncms\Database\Query\DailyCounts`) |
@@ -290,6 +292,11 @@ service compiles fine and is never asked anything.
 | `Twig\Extension\ExtensionInterface` | a function or filter its templates call |
 | `RuleConstraintFactoryInterface` | a rule the validator can be asked for |
 | `ResetInterface` | a service the kernel clears between requests |
+
+A profile section provider gets the profile owner’s ID. Check the viewer’s access before
+returning the section and fetching its data. Apply visibility to the count and preview using
+the same access rules as the destination. Return null when the viewer cannot use the section.
+An account row provider reads the current account from `CurrentUser` and takes no owner ID.
 
 The two Twig environments a page does not use — mail and the installer — are not autoconfigured:
 an extension meant for one of them is tagged by hand with `johncms.twig_extension.mail` or

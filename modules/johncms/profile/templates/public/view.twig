@@ -1,253 +1,202 @@
 {#
-    The profile of a user.
-
-    @param array  user              Attributes of the user, as the profile use case built them.
-    @param bool   show_ip
-    @param bool   can_write
-    @param bool   blocked
-    @param array  notifications
-    @param bool   active_ban
-    @param string active_ban_reason
-    @param array  counters
-    @param array  buttons
-    @param bool   karma_enabled
+    @var user array
+    @var show_ip bool
+    @var can_write bool
+    @var blocked bool
+    @var notifications array
+    @var success_message ?string
+    @var active_ban bool
+    @var active_ban_reason string
+    @var counters array
+    @var buttons array
+    @var sections list<\Johncms\View\Profile\ProfileSection>
+    @var karma_enabled bool
 #}
 {% extends '@theme/layouts/default.twig' %}
+
+{% block content_class %}site-content--contained{% endblock %}
 
 {% block content %}
     {% if success_message %}
         {% include '@theme/components/toast.twig' with {message: success_message, type: 'success'} only %}
     {% endif %}
-
-    {% set is_self = app.user.isValid and app.user.id == user.id %}
-
-    {% if notifications is not empty %}
+    {% if notifications %}
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: notifications} only %}
     {% endif %}
 
-    <div class="row mb-3">
-        <div class="col-sm-12 col-md-6">
-            <div class="d-flex justify-content-center">
-                <div class="user-avatar profile-avatar">
-                    <div class="avatar-image rounded-circle overflow-hidden shadow">
-                        <img src="{{ avatar(user.id) }}" class="img-fluid" alt="">
-                    </div>
-                    <div class="user-status {{ user.is_online ? 'online' : 'offline' }} shadow"
-                         data-bs-toggle="tooltip" data-bs-placement="top" title="{{ __('Last visit') }}: {{ user.last_visit ?: __('Online') }}"></div>
+    {% set is_self = app.user.id == user.id %}
+    {% set email_visible = user.mail and (user.mailvis or can('users.email.view') or is_self) %}
+    <div class="site-profile">
+        <section class="card site-profile__identity">
+            <div class="card-body">
+                <div class="site-profile__avatar">
+                    <img src="{{ avatar(user.id) }}" alt="" width="96" height="96">
+                    {% if user.is_online %}<span class="site-profile__online-dot" aria-hidden="true"></span>{% endif %}
                 </div>
-            </div>
-            <div class="text-center">
-                <div class="personal-info">
-                    <div class="text-muted small">{{ user.rights_name }}</div>
-                    <div class="fw-bold h2 mb-1">{{ user.imname ?: user.name }}</div>
-                    <div class="text-muted">{{ user.name }}</div>
-                    {% if active_ban %}
-                        <div class="mt-2 mb-1">
-                            <div>
-                                <div class="fw-bold h3 mb-0">
-                                    <a href="/profile/{{ user.id }}/bans" class="text-danger">{{ __('User is banned') }}</a>
-                                </div>
-                                <div class="text-muted">
-                                    {{ __('Reason:') }} {{ active_ban_reason }}
-                                </div>
-                            </div>
-                        </div>
-                    {% elseif counters.ban|default(0) %}
-                        <div class="mt-2 mb-1">
-                            <a href="/profile/{{ user.id }}/bans">{{ __('Violations') }} ({{ counters.ban }})</a>
-                        </div>
-                    {% endif %}
-                    {% if user.last_visit %}
-                        <div class="text-muted">{{ __('Last visit') }}: {{ user.last_visit }}</div>
-                    {% endif %}
-                </div>
-                {% if show_ip %}
-                    <div class="small">
-                        <div>{{ __('User Agent') }}: {{ user.browser }}</div>
-                        <div>
-                            {{ __('Ip') }}: <a href="{{ user.search_ip_url }}">{{ user.ip }}</a>
-                            &nbsp;[<a href="{{ user.whois_ip_url }}" title="{{ __('Whois') }}">&nbsp;?&nbsp;</a>]
-                            {% if user.ip_via_proxy %}
-                                - <a href="{{ user.search_ip_via_proxy_url }}">{{ user.ip_via_proxy }}</a>
-                                &nbsp;[<a href="{{ user.whois_ip_via_proxy_url }}" title="{{ __('Whois') }}">&nbsp;?&nbsp;</a>]
-                            {% endif %}
-                        </div>
-
-                        {% if user.ip_history_count %}
-                            <div>
-                                <a href="{{ user.ip_history_url }}" title="{{ __('IP History') }}">{{ __('IP History') }} ({{ user.ip_history_count }})</a>
-                            </div>
-                        {% endif %}
-                    </div>
+                <h2>{{ user.imname ?: user.name }}</h2>
+                {% if user.imname and user.imname != user.name %}
+                    <div class="text-body-secondary">{{ user.name }}</div>
                 {% endif %}
-
-                <div>
-                    {% if not is_self %}
-                        {% if can_write %}
-                            <a href="/mail/write/{{ user.id }}" class="btn btn-primary btn-sm mt-2">{{ __('Write') }}</a>
-                        {% endif %}
-                        {% if blocked %}
-                            <a href="/mail/unblock/{{ user.id }}" class="btn btn-secondary btn-sm mt-2">{{ __('Unblock') }}</a>
-                        {% else %}
-                            <a href="/mail/block/{{ user.id }}" class="btn btn-secondary btn-sm mt-2">{{ __('Block') }}</a>
-                        {% endif %}
-                        {% if buttons is not empty %}
-                            <button class="btn btn-danger dropdown-toggle btn-sm mt-2" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                                {{ __('Actions') }}
-                            </button>
-                            <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                                {% for button in buttons %}
-                                    <a class="dropdown-item" href="{{ button.url }}">{{ button.name }}</a>
-                                {% endfor %}
-                            </div>
-                        {% endif %}
+                <p class="site-profile__presence">
+                    {% if user.rights_name %}<span class="badge counter-badge rounded-pill">{{ user.rights_name }}</span>{% endif %}
+                    {% if user.is_online %}
+                        <span>{{ __('Online') }}</span>
+                    {% elseif user.last_visit %}
+                        <span>{{ __('Last visit') }} · {{ user.last_visit }}</span>
+                    {% endif %}
+                </p>
+                {% if active_ban %}
+                    <div class="alert alert-danger py-2">
+                        <a class="alert-link" href="/profile/{{ user.id }}/bans">{{ __('User is banned') }}</a>
+                        {% if active_ban_reason %}<div>{{ __('Reason:') }} {{ active_ban_reason }}</div>{% endif %}
+                    </div>
+                {% elseif counters.ban %}
+                    <p class="small"><a href="/profile/{{ user.id }}/bans">{{ __('Violations') }} ({{ counters.ban }})</a></p>
+                {% endif %}
+                <div class="site-profile__actions">
+                    {% if is_self %}
+                        <a href="/profile/{{ user.id }}/edit" class="btn btn-primary btn-sm">
+                            {% include '@theme/components/icon.twig' with {name: 'pencil', size: 15} only %} {{ __('Edit profile') }}
+                        </a>
                     {% else %}
-                        <a href="/profile/{{ user.id }}/edit" class="btn btn-primary btn-sm mt-2">{{ __('Edit profile') }}</a>
+                        {% if can_write %}
+                            <a href="/mail/write/{{ user.id }}" class="btn btn-primary btn-sm">
+                                {% include '@theme/components/icon.twig' with {name: 'message-square', size: 15} only %} {{ __('Write') }}
+                            </a>
+                        {% endif %}
+                        <details class="site-popover" data-site-popover>
+                            <summary class="btn btn-outline-secondary btn-sm">
+                                {{ __('Actions') }} {% include '@theme/components/icon.twig' with {name: 'chevron-down', size: 14} only %}
+                            </summary>
+                            <div class="site-popover__panel">
+                                {% for button in buttons %}
+                                    <a class="site-popover__item" href="{{ button.url }}">{{ button.name }}</a>
+                                {% endfor %}
+                                {% if blocked %}
+                                    <a class="site-popover__item" href="/mail/unblock/{{ user.id }}">{{ __('Unblock') }}</a>
+                                {% else %}
+                                    <a class="site-popover__item" href="/mail/block/{{ user.id }}">{{ __('Block') }}</a>
+                                {% endif %}
+                            </div>
+                        </details>
                     {% endif %}
                 </div>
             </div>
-            {% if karma_enabled %}
-                <div class="border-0 mt-4">
-                    <h2 class="h3 fw-bold text-center mb-4">{{ __('Karma') }}</h2>
-                    <div class="rounded-progress {{ user.karma_percent < 0 ? 'negative-progress' }} mx-auto" data-value='{{ user.karma_percent }}'>
-                        <span class="progress-left"><span class="progress-bar border-success"></span></span>
-                        <span class="progress-right"><span class="progress-bar border-success"></span></span>
-                        <div class="progress-value w-100 h-100 rounded-circle d-flex align-items-center justify-content-center flex-column" style="z-index: 10;">
-                            <div class="h2 fw-bold mb-0">{{ user.karma_points }}</div>
-                            {% if user.karma_new|default(0) %}
-                                <div><a href="{{ user.karma_new_url }}">+ {{ user.karma_new }} {{ n__('vote', 'votes', user.karma_new) }}</a></div>
-                            {% endif %}
-                        </div>
-                    </div>
-                    <div class="row text-center mt-4">
-                        <div class="col-6 border-end">
-                            <a href="{{ user.positive_url }}">
-                                <div class="h4 fw-bold mb-0">{{ user.karma_plus }}</div>
-                                <span class="small text-gray">{{ __('Positive') }}</span>
-                            </a>
-                        </div>
-                        <div class="col-6">
-                            <a href="{{ user.negative_url }}">
-                                <div class="h4 fw-bold mb-0">{{ user.karma_minus }}</div>
-                                <span class="small text-gray">{{ __('Negative') }}</span>
-                            </a>
-                        </div>
-                    </div>
-                    {% if user.vote_url|default('') %}
-                        <div class="text-center mt-4">
-                            <a href="{{ user.vote_url }}" class="btn btn-primary btn-sm">{{ __('Vote') }}</a>
+        </section>
+
+        <div class="site-profile__facts">
+            {% embed '@theme/components/content-card.twig' with {title: __('Information'), icon: 'user', user: user} only %}
+                {% block body %}
+                    {% if user.status %}<p class="site-profile__status">{{ user.status }}</p>{% endif %}
+                    {% if user.photo %}
+                        <a href="{{ user.photo.photo }}" data-source="{{ user.photo.photo }}" class="image-preview site-profile__photo">
+                            <img src="{{ user.photo.photo_preview }}" alt="{{ user.imname ?: user.name }}" class="img-fluid rounded" loading="lazy">
+                        </a>
+                    {% endif %}
+                    <dl class="site-profile__details">
+                        <dt>{{ __('Gender') }}</dt><dd>{{ user.gender ?: __('Not specified') }}</dd>
+                        {% if user.birthday_date %}<dt>{{ __('Birthday') }}</dt><dd>{{ user.birthday_date }}</dd>{% endif %}
+                        {% if user.live %}<dt>{{ __('City, Country') }}</dt><dd>{{ user.live }}</dd>{% endif %}
+                    </dl>
+                    {% if user.formatted_about %}
+                        <div class="site-profile__about">
+                            <h3>{{ __('About myself') }}</h3>
+                            <div>{{ user.formatted_about }}</div>
                         </div>
                     {% endif %}
-                </div>
+                {% endblock %}
+            {% endembed %}
+
+            {% if user.mibile or email_visible or user.skype or user.website %}
+                {% embed '@theme/components/content-card.twig' with {title: __('Contacts'), icon: 'mail', user: user, email_visible: email_visible} only %}
+                    {% block body %}
+                        <dl class="site-profile__details">
+                            {% if user.mibile %}<dt>{{ __('Phone number') }}</dt><dd>{{ user.mibile }}</dd>{% endif %}
+                            {% if email_visible %}
+                                <dt>{{ __('E-mail') }}</dt>
+                                <dd>
+                                    {{ user.mail }}
+                                    {% if not user.mailvis %}<span class="text-body-secondary">[{{ __('hidden') }}]</span>{% endif %}
+                                </dd>
+                            {% endif %}
+                            {% if user.skype %}<dt>{{ __('Skype') }}</dt><dd>{{ user.skype }}</dd>{% endif %}
+                            {% if user.website %}<dt>{{ __('Site') }}</dt><dd>{{ user.website }}</dd>{% endif %}
+                        </dl>
+                    {% endblock %}
+                {% endembed %}
             {% endif %}
         </div>
-        <div class="col-sm-12 col-md-6">
-            <div class="mt-4 mt-md-0">
-                <h2 class="h3 fw-bold text-center mb-2">{{ __('Information') }}</h2>
-                {% if user.photo is not empty %}
-                    <div class="mb-2">
-                        <a href="{{ user.photo.photo }}" title="{{ __('Photo') }} "
-                           data-source="{{ user.photo.photo }}" class="image-preview">
-                            <img src="{{ user.photo.photo_preview }}" class="img-thumbnail" alt=".">
-                        </a>
-                    </div>
-                {% endif %}
-                {% if user.status %}
-                    <div class="d-flex">
-                        <div class="text-muted pe-2">{{ __('Status') }}:</div>
-                        <div>{{ user.status }}</div>
-                    </div>
-                {% endif %}
-                {% if user.birthday_date %}
-                    <div class="d-flex">
-                        <div class="text-muted pe-2">{{ __('Birthday') }}:</div>
-                        <div>{{ user.birthday_date }}</div>
-                    </div>
-                {% endif %}
-                <div class="d-flex">
-                    <div class="text-muted pe-2">{{ __('Gender') }}:</div>
-                    <div>
-                        {{ user.gender ?: __('Not specified') }}
-                    </div>
-                </div>
-                {% if user.live %}
-                    <div class="d-flex">
-                        <div class="text-muted pe-2">{{ __('City, Country') }}:</div>
-                        <div>{{ user.live }}</div>
-                    </div>
-                {% endif %}
-                {% if user.formatted_about %}
-                    {# Sanitized by the model, with the smilies rendered, so it stays markup. #}
-                    <div class="mt-3">
-                        {{ user.formatted_about }}
-                    </div>
-                {% endif %}
-            </div>
 
-            <div class="mt-4">
-                <h2 class="h3 fw-bold text-center mb-2">{{ __('Contacts') }}</h2>
-                {% if user.mibile %}
-                    <div class="d-flex">
-                        <div class="text-muted pe-2">{{ __('Phone number') }}:</div>
-                        <div>{{ user.mibile }}</div>
-                    </div>
-                {% endif %}
-                {% if (user.mail and user.mailvis) or can('users.email.view') or is_self %}
-                    <div class="d-flex">
-                        <div class="text-muted pe-2">{{ __('E-mail') }}:</div>
-                        <div>
-                            {{ user.mail }}
-                            {% if not user.mailvis %}<span class="text-muted"> [{{ __('hidden') }}]</span>{% endif %}
+        {% if karma_enabled %}
+            {% embed '@theme/components/content-card.twig' with {title: __('Karma'), icon: 'star', class: 'site-profile__karma', user: user} only %}
+                {% block body %}
+                    {% set total = user.karma_plus + user.karma_minus %}
+                    {% set positive_share = total > 0 ? (user.karma_plus * 100 / total)|round : 0 %}
+                    <div class="site-profile-karma{% if not total %} site-profile-karma--empty{% endif %}" style="--karma-positive: {{ positive_share }}%">
+                        <div class="site-profile-karma__ring"><span>{{ user.karma_points|format_number }}</span></div>
+                        {% if total %}<div class="site-profile-karma__ratio" aria-hidden="true"></div>{% endif %}
+                        <div class="site-profile-karma__votes">
+                            <a href="{{ user.positive_url }}"><strong>{{ user.karma_plus|format_number }}</strong> {{ __('Positive') }}</a>
+                            <a href="{{ user.negative_url }}"><strong>{{ user.karma_minus|format_number }}</strong> {{ __('Negative') }}</a>
                         </div>
+                        {% if user.karma_new|default(0) %}
+                            <a class="small" href="{{ user.karma_new_url }}">+ {{ user.karma_new }} {{ n__('vote', 'votes', user.karma_new) }}</a>
+                        {% endif %}
+                        {% if user.vote_url|default('') %}
+                            <a class="btn btn-primary btn-sm" href="{{ user.vote_url }}">{{ __('Vote') }}</a>
+                        {% endif %}
                     </div>
-                {% endif %}
-                {% if user.skype %}
-                    <div class="d-flex">
-                        <div class="text-muted pe-2">{{ __('Skype') }}:</div>
-                        <div>{{ user.skype }}</div>
-                    </div>
-                {% endif %}
-                {% if user.website %}
-                    {# Sanitized by the model, so it stays markup. #}
-                    <div class="d-flex">
-                        <div class="text-muted pe-2">{{ __('Site') }}:</div>
-                        <div>{{ user.website }}</div>
-                    </div>
-                {% endif %}
-            </div>
-        </div>
-    </div>
+                {% endblock %}
+            {% endembed %}
+        {% endif %}
 
-    {% if user.admin_notes and can('users.notes.view') %}
-        <div class="mt-4">
-            <div class="alert alert-warning">
-                <div class="fw-bold h4">{{ __('Admin Notes') }}</div>
-                <div>{{ user.admin_notes }}</div>
-            </div>
-        </div>
-    {% endif %}
-
-    <div class="border-top mt-4"></div>
-
-    <div class="row mt-4 mb-3 ">
-        {% for tile in [
-            {url: '/profile/' ~ user.id ~ '/activity', icon: 'forum', name: __('Activity')},
-            {url: '/profile/' ~ user.id ~ '/statistics/', icon: 'pie-chart', name: __('Statistic')},
-            {url: '/album/user/' ~ user.id, icon: 'picasa', name: __('Photo Album')},
-            {url: '/profile/' ~ user.id ~ '/guestbook', icon: 'chat', name: __('Guestbook')}
-        ] %}
-            <div class="col-12 col-sm-3 mb-2">
-                <a href="{{ tile.url }}" class="card text-center">
+        <div class="site-profile__sections">
+            {% for section in sections %}
+                <a href="{{ section.url }}" class="card site-profile__section">
                     <div class="card-body">
-                        <div class="icon_with_badge d-inline-block">
-                            <svg class="icon-40">
-                                <use xlink:href="{{ asset('icons/sprite.svg') }}#{{ tile.icon }}"/>
-                            </svg>
-                        </div>
-                        <div class="mt-2 tile_name">{{ tile.name }}</div>
+                        {% include '@theme/components/icon.twig' with {name: section.icon, size: 19} only %}
+                        <span>
+                            <strong>{{ section.title }}</strong>
+                            {% if section.counterLabel %}<small>{{ section.counterLabel }}</small>{% endif %}
+                        </span>
+                        {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 15, class: 'site-profile__section-arrow site-icon--directional'} only %}
                     </div>
                 </a>
-            </div>
-        {% endfor %}
+            {% endfor %}
+        </div>
+
+        {% if show_ip %}
+            {% embed '@theme/components/content-card.twig' with {title: d__('system', 'Technical data'), icon: 'shield', class: 'site-profile__technical', user: user} only %}
+                {% block body %}
+                    <dl class="site-profile__details">
+                        <dt>IP</dt>
+                        <dd>
+                            <a href="{{ user.search_ip_url }}" dir="ltr">{{ user.ip }}</a>
+                            <a href="{{ user.whois_ip_url }}" class="ms-2 small">{{ d__('system', 'IP Whois') }}</a>
+                        </dd>
+                        {% if user.ip_via_proxy %}
+                            <dt>{{ d__('system', 'Through a proxy') }}</dt>
+                            <dd>
+                                <a href="{{ user.search_ip_via_proxy_url }}" dir="ltr">{{ user.ip_via_proxy }}</a>
+                                <a href="{{ user.whois_ip_via_proxy_url }}" class="ms-2 small">{{ d__('system', 'IP Whois') }}</a>
+                            </dd>
+                        {% endif %}
+                        {% if user.browser %}<dt>{{ d__('system', 'Browser') }}</dt><dd>{{ user.browser }}</dd>{% endif %}
+                        {% if user.ip_history_count %}
+                            <dt>{{ __('IP History') }}</dt>
+                            <dd><a href="{{ user.ip_history_url }}">{{ user.ip_history_count|format_number }}</a></dd>
+                        {% endif %}
+                    </dl>
+                {% endblock %}
+            {% endembed %}
+        {% endif %}
+
+        {% if user.admin_notes and can('users.notes.view') %}
+            {% embed '@theme/components/content-card.twig' with {
+                title: __('Admin Notes'), icon: 'file-text', class: 'site-profile__technical', notes: user.admin_notes
+            } only %}
+                {% block body %}<div class="site-profile__notes">{{ notes }}</div>{% endblock %}
+            {% endembed %}
+        {% endif %}
     </div>
 {% endblock %}

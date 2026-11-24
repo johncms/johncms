@@ -4,11 +4,13 @@ msgstr ""
 
 #: modules/johncms/album/src/Application/CommentFeed/AlbumCommentFeedSource.php:49
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:29
+#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:31
+#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:50
 msgid "Photo albums"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:57
-#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:70
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:60
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:73
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:41
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:69
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:65
@@ -16,7 +18,7 @@ msgstr ""
 msgid "Photo"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:64
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:67
 #: modules/johncms/album/src/Application/Controllers/AlbumIndexController.php:25
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:38
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:98
@@ -43,7 +45,7 @@ msgstr ""
 msgid "Albums"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:66
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:69
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:39
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:38
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:164
@@ -57,7 +59,7 @@ msgstr ""
 msgid "Your albums"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:66
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:69
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:39
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:38
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:164
@@ -243,6 +245,12 @@ msgstr ""
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:42
 msgid "Read the comments of the photos while they are switched off"
 msgstr ""
+
+#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:35
+#, php-format
+msgid "%d photo in public albums"
+msgid_plural "%d photos in public albums"
+msgstr[0] ""
 
 #: modules/johncms/album/src/Application/UseCases/GetPhotoViewUseCase.php:61
 msgid "Photo added to the profile"

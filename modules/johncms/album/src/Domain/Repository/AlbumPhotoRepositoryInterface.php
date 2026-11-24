@@ -185,6 +185,8 @@ interface AlbumPhotoRepositoryInterface
      */
     public function countByUsers(array $userIds, ?int $restrictToVisibleForUser): array;
 
+    public function countPublicByOwner(int $ownerId): int;
+
     /**
      * The photos uploaded on each of the days starting at the given second.
      *

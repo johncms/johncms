@@ -51,6 +51,7 @@ final readonly class ProfileController
                 'active_ban_reason' => $profile->activeBanReason,
                 'counters'          => $profile->counters,
                 'buttons'           => $profile->buttons,
+                'sections'          => $profile->sections,
                 'karma_enabled'     => (bool) config('johncms.karma.on'),
             ]
         );

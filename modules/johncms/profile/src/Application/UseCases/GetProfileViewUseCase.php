@@ -14,9 +14,12 @@ use Johncms\Users\Bans\BanAccess;
 use Johncms\Modules\Profile\Application\DTO\ProfileViewDTO;
 use Johncms\Modules\Profile\Application\Exceptions\KarmaVoteException;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
+use Johncms\Modules\Profile\Domain\Enums\ActivityType;
 use Johncms\Modules\Profile\Domain\Repository\KarmaRepositoryInterface;
 use Johncms\Modules\Profile\Domain\Repository\ProfileUserRepositoryInterface;
 use Johncms\Users\User;
+use Johncms\View\Profile\ProfileSection;
+use Johncms\View\Profile\ProfileSectionProviderInterface;
 
 final readonly class GetProfileViewUseCase
 {
@@ -33,17 +36,20 @@ final readonly class GetProfileViewUseCase
         'last_visit',
     ];
 
+    /** @param iterable<ProfileSectionProviderInterface> $sectionProviders */
     public function __construct(
         private ProfileUserRepositoryInterface $profileUserRepository,
         private ContactRepositoryInterface $contactRepository,
         private KarmaRepositoryInterface $karmaRepository,
         private GetVoteContextUseCase $voteContext,
+        private GetActivityUseCase $activity,
         private AccessCheckerInterface $accessChecker,
         private BanAccess $banAccess,
         private CurrentUser $identity,
         private RoleLevels $roleLevels,
         private UserOriginVisibility $originVisibility,
         private CurrentUser $currentUser,
+        private iterable $sectionProviders,
     ) {
     }
 
@@ -111,7 +117,32 @@ final readonly class GetProfileViewUseCase
             activeBanReason: $activeBanReason,
             counters: ['ban' => $profileUser->bans()->count()],
             buttons: $this->buildButtons($profileUser, $contactState, $targetStandsAbove, $targetStandsBelow),
+            sections: $this->sections($profileUser->id),
         );
+    }
+
+    /** @return list<ProfileSection> */
+    private function sections(int $ownerId): array
+    {
+        $url = '/profile/' . $ownerId;
+        $sections = [];
+        if ($this->activity->canView(ActivityType::Messages)) {
+            $sections[] = new ProfileSection(__('Activity'), 'messages-square', $url . '/activity');
+        } elseif ($this->activity->canView(ActivityType::Comments)) {
+            $sections[] = new ProfileSection(__('Activity'), 'messages-square', $url . '/activity/comments');
+        }
+        $sections[] = new ProfileSection(__('Statistic'), 'chart-column', $url . '/statistics/');
+
+        foreach ($this->sectionProviders as $provider) {
+            $section = $provider->profileSection($ownerId);
+            if ($section !== null) {
+                $sections[] = $section;
+            }
+        }
+
+        $sections[] = new ProfileSection(__('Guestbook'), 'message-square', $url . '/guestbook');
+
+        return $sections;
     }
 
     /**
@@ -122,12 +153,6 @@ final readonly class GetProfileViewUseCase
         $data = [];
         $karmaPoints = $profileUser->karma_plus - $profileUser->karma_minus;
         $data['karma_points'] = $karmaPoints;
-
-        if (! empty($profileUser->karma_plus) || ! empty($profileUser->karma_minus)) {
-            $data['karma_percent'] = round($karmaPoints / (($profileUser->karma_plus + $profileUser->karma_minus) / 100));
-        } else {
-            $data['karma_percent'] = 0;
-        }
 
         $data['positive_url'] = '/profile/' . $profileUser->id . '/karma?type=1';
         $data['negative_url'] = '/profile/' . $profileUser->id . '/karma';

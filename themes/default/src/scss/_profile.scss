@@ -1,0 +1,109 @@
+.site-profile {
+  display: grid;
+  grid-template-columns: minmax(15rem, 2fr) minmax(0, 3fr);
+  grid-template-areas:
+    "identity facts"
+    "karma facts"
+    "sections sections";
+  gap: 1rem;
+  align-items: start;
+
+  &__identity { grid-area: identity; text-align: center; }
+  &__identity h2 { margin: .75rem 0 .25rem; font-size: 1.375rem; font-weight: 750; overflow-wrap: anywhere; }
+  &__identity .card-body { padding: 1.375rem 1rem; }
+  &__avatar { position: relative; display: inline-block; }
+  &__avatar img { display: block; border-radius: 50%; object-fit: cover; }
+  &__online-dot {
+    position: absolute;
+    inset-inline-end: .125rem;
+    inset-block-end: .125rem;
+    inline-size: 1rem;
+    block-size: 1rem;
+    border: 3px solid var(--bg-elev);
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  &__presence, &__actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: .5rem; }
+  &__presence { margin-block: .75rem 1rem; color: var(--fg-muted); font-size: .8125rem; }
+  &__actions .btn { display: inline-flex; align-items: center; gap: .375rem; }
+  &__actions .site-popover__panel { text-align: start; }
+  &__facts { grid-area: facts; display: grid; gap: 1rem; min-inline-size: 0; }
+  &__status {
+    margin-block-end: 1rem;
+    padding: .625rem .875rem;
+    border-inline-start: 2px solid var(--accent);
+    border-radius: .375rem;
+    background: var(--bg-inset);
+    overflow-wrap: anywhere;
+  }
+  &__photo { display: block; margin-block-end: 1rem; }
+  &__photo img { max-block-size: 15rem; object-fit: contain; }
+  &__details {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: .6rem .875rem;
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+  &__details dt { color: var(--fg-muted); font-weight: 500; }
+  &__details dd { margin: 0; }
+  &__about { margin-block-start: 1rem; padding-block-start: 1rem; border-block-start: 1px solid var(--border); overflow-wrap: anywhere; }
+  &__about h3 { margin-block-end: .5rem; font-size: .9375rem; font-weight: 700; }
+  &__karma { grid-area: karma; }
+  &__sections { grid-area: sections; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  &__section { text-decoration: none; color: var(--fg); }
+  &__section:hover, &__section:focus-visible { --bs-card-border-color: var(--border-strong); color: var(--fg); }
+  &__section .card-body { display: flex; align-items: center; gap: .625rem; overflow-wrap: anywhere; }
+  &__section .site-icon { flex-shrink: 0; color: var(--accent); }
+  &__section small { display: block; color: var(--fg-muted); }
+  &__section-arrow { margin-inline-start: auto; }
+  &__technical { grid-column: 1 / -1; }
+  &__notes { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+  @media (max-width: 720px) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "identity" "facts" "karma" "sections";
+  }
+
+  @media (max-width: 420px) {
+    &__sections { grid-template-columns: minmax(0, 1fr); }
+  }
+}
+
+.site-profile-karma {
+  --karma-colors: var(--accent) 0 var(--karma-positive), var(--danger) var(--karma-positive) 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .75rem;
+
+  &--empty { --karma-colors: var(--border) 0 100%; }
+  &__ring {
+    display: grid;
+    place-items: center;
+    inline-size: 5.5rem;
+    block-size: 5.5rem;
+    padding: .3125rem;
+    border-radius: 50%;
+    background: conic-gradient(var(--karma-colors));
+  }
+  &__ring span {
+    display: grid;
+    place-items: center;
+    inline-size: 100%;
+    block-size: 100%;
+    border-radius: 50%;
+    background: var(--bg-elev);
+    font-size: 1.125rem;
+    font-weight: 750;
+  }
+  &__ratio {
+    inline-size: 100%;
+    block-size: .3125rem;
+    border-radius: .25rem;
+    background: linear-gradient(to right, var(--karma-colors));
+  }
+  [dir="rtl"] &__ratio { background: linear-gradient(to left, var(--karma-colors)); }
+  &__votes { display: flex; flex-wrap: wrap; justify-content: center; gap: .375rem 1rem; font-size: .8125rem; }
+}

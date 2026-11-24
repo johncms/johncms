@@ -268,6 +268,8 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/Notifications/SystemNotification.php',
                 // And one block a module puts on the home page.
                 ROOT_PATH . 'system/src/View/Homepage/HomepageBlock.php',
+                ROOT_PATH . 'system/src/View/Profile/AccountRow.php',
+                ROOT_PATH . 'system/src/View/Profile/ProfileSection.php',
                 // And one line or one number a module puts on the dashboard of the panel, with the
                 // level of the line and the days the number is counted over.
                 ROOT_PATH . 'system/src/View/Dashboard/AttentionItem.php',

@@ -599,3 +599,9 @@ msgstr "Фотоальбомы"
 
 msgid "photos added today"
 msgstr "фото добавлено сегодня"
+
+msgid "%d photo in public albums"
+msgid_plural "%d photos in public albums"
+msgstr[0] "%d фото в открытых альбомах"
+msgstr[1] "%d фото в открытых альбомах"
+msgstr[2] "%d фото в открытых альбомах"

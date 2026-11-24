@@ -134,6 +134,13 @@
       'Read the comments of the photos while they are switched off' => 'Читать комментарии к фотографиям, когда они отключены',
       'Photo Albums' => 'Фотоальбомы',
       'photos added today' => 'фото добавлено сегодня',
+      '%d photo in public albums' => 
+      array (
+        0 => '%d фото в открытых альбомах',
+        1 => '%d фото в открытых альбомах',
+        2 => '%d фото в открытых альбомах',
+        3 => '',
+      ),
     ),
   ),
 );
