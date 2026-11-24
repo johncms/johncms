@@ -75,3 +75,9 @@ msgstr "Пользователей онлайн пока нет"
 
 msgid "Members currently browsing the site will appear here."
 msgstr "Здесь появятся пользователи, которые сейчас просматривают сайт."
+
+msgid "Last visit"
+msgstr "Последний визит"
+
+msgid "Page changes"
+msgstr "Переходов"

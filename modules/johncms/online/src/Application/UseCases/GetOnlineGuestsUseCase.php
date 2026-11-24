@@ -30,17 +30,18 @@ final readonly class GetOnlineGuestsUseCase
     {
         return $this->repository->getOnline($limit, $offset)->map(
             fn (GuestSession $guest): OnlineItemDTO => new OnlineItemDTO(
-                id:                  0,
-                name:                __('Guest'),
-                isOnline:            $guest->is_online,
-                profileUrl:          '',
-                displayDate:         $guest->movings . ' - ' . DurationFormatter::format(time() - $guest->sestime),
-                placeName:           $this->userPlaceFormatter->format((string) $guest->place),
-                ip:                  $guest->ip,
-                searchIpUrl:         $guest->search_ip_url,
-                ipViaProxy:          $guest->ip_via_proxy,
-                searchIpViaProxyUrl: $guest->search_ip_via_proxy_url,
-                browser:             $guest->browser,
+                id:              0,
+                name:            __('Guest'),
+                isOnline:        $guest->is_online,
+                profileUrl:      '',
+                role:            '',
+                lastVisit:       '',
+                pageChanges:     $guest->movings,
+                sessionDuration: DurationFormatter::format(time() - $guest->sestime),
+                placeName:       $this->userPlaceFormatter->format((string) $guest->place),
+                ip:              $guest->ip,
+                ipViaProxy:      $guest->ip_via_proxy,
+                browser:         $guest->browser,
             )
         )->all();
     }

@@ -10,6 +10,7 @@ use Illuminate\Database\Eloquent\Collection;
 use Johncms\Auth\Authentication\AuthenticatorChain;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\RoleLevels;
+use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\Authorization\PermissionResolver;
 use Johncms\Auth\Authorization\UserOriginVisibility;
 use Johncms\Auth\CurrentUser;
@@ -73,7 +74,8 @@ final class GetOnlineUsersUseCaseTest extends TestCase
         self::assertSame('Bob', $result[0]->name);
         self::assertSame('/profile/42', $result[0]->profileUrl);
         self::assertSame('/some/place', (string) $result[0]->placeName);
-        self::assertStringStartsWith('5 - ', $result[0]->displayDate);
+        self::assertSame(5, $result[0]->pageChanges);
+        self::assertNotSame('', $result[0]->sessionDuration);
     }
 
     private function makeUseCase(): GetOnlineUsersUseCase
@@ -85,6 +87,6 @@ final class GetOnlineUsersUseCaseTest extends TestCase
             new RoleLevels($roles),
         );
 
-        return new GetOnlineUsersUseCase($this->repository, $this->placeFormatter, new FakeProfileLinks(), $visibility);
+        return new GetOnlineUsersUseCase($this->repository, $this->placeFormatter, new FakeProfileLinks(), $visibility, new StaffTitles($roles));
     }
 }

@@ -58,7 +58,8 @@ final class GetOnlineGuestsUseCaseTest extends TestCase
         self::assertSame('Guest', $result[0]->name);
         self::assertSame('', $result[0]->profileUrl);
         self::assertSame('/some/place', (string) $result[0]->placeName);
-        self::assertStringStartsWith('2 - ', $result[0]->displayDate);
+        self::assertSame(2, $result[0]->pageChanges);
+        self::assertNotSame('', $result[0]->sessionDuration);
     }
 
     private function makeUseCase(): GetOnlineGuestsUseCase

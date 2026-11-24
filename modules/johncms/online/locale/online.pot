@@ -17,6 +17,7 @@ msgstr ""
 #: modules/johncms/online/src/Application/Controllers/IpController.php:31
 #: modules/johncms/online/src/Application/Controllers/IpController.php:42
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
+#: modules/johncms/online/templates/public/components/filters.twig:2
 msgid "Online"
 msgstr ""
 
@@ -60,12 +61,20 @@ msgstr ""
 msgid "Members currently browsing the site will appear here."
 msgstr ""
 
-#: modules/johncms/online/templates/public/ip.twig:34
-#: modules/johncms/online/templates/public/users.twig:21
-msgid "List is empty"
+#: modules/johncms/online/templates/public/components/user-row.twig:3
+msgid "Last visit"
 msgstr ""
 
-#: modules/johncms/online/templates/public/ip.twig:41
-#: modules/johncms/online/templates/public/users.twig:28
+#: modules/johncms/online/templates/public/components/user-row.twig:4
+msgid "Page changes"
+msgstr ""
+
+#: modules/johncms/online/templates/public/ip.twig:14
+#: modules/johncms/online/templates/public/users.twig:14
 msgid "Total"
+msgstr ""
+
+#: modules/johncms/online/templates/public/ip.twig:32
+#: modules/johncms/online/templates/public/users.twig:25
+msgid "List is empty"
 msgstr ""

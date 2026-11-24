@@ -1,45 +1,14 @@
-{#
-    One visitor of the list: avatar, name, where they are and — for the staff — their IP and
-    browser.
-
-    @param OnlineItemDTO item
-#}
-<div class="user-row">
-    <div class="d-flex align-items-start">
-        <div class="user-avatar me-2 me-md-4">
-            <div class="avatar-image rounded-circle overflow-hidden">
-                <img src="{{ avatar(item.id) }}" class="img-fluid" alt=".">
-            </div>
-            <div class="user-status {{ item.isOnline ? 'online' : 'offline' }} shadow"></div>
-        </div>
-        <div class="overflow-auto flex-grow-1">
-            <div class="user-name">
-                {% if item.profileUrl %}
-                    <a href="{{ item.profileUrl }}" class="user-login me-2">{{ item.name }}</a>
-                {% else %}
-                    <a class="user-login me-2">{{ item.name }}</a>
-                {% endif %}
-                <span class="text-muted">{{ item.displayDate }}</span>
-            </div>
-            {% if item.placeName %}
-                <div>
-                    {# A link by contract, see UserPlaceFormatterInterface::format(). #}
-                    {{ item.placeName }}
-                </div>
-            {% endif %}
-        </div>
-    </div>
-    {% if item.ip or item.ipViaProxy or item.browser %}
-        <div class="post-footer d-flex justify-content-between border-top pt-2 mt-2">
-            <div class="post-user-info d-flex overflow-hidden small align-items-center">
-                <div class="user-ip me-2">
-                    <a href="{{ item.searchIpUrl }}">{{ item.ip }}</a>
-                    {% if item.ipViaProxy %}
-                        / <a href="{{ item.searchIpViaProxyUrl }}">{{ item.ipViaProxy }}</a>
-                    {% endif %}
-                </div>
-                <div class="useragent">{{ item.browser }}</div>
-            </div>
-        </div>
-    {% endif %}
-</div>
+{# @var item \Johncms\Modules\Online\Application\DTO\OnlineItemDTO #}
+{% set subtitle = item.lastVisit
+    ? __('Last visit') ~ ' · ' ~ item.lastVisit
+    : __('Page changes') ~ ' ' ~ item.pageChanges|format_number ~ ' · ' ~ item.sessionDuration %}
+{% include '@theme/components/user-row.twig' with {
+    id: item.id,
+    name: item.name,
+    profile_url: item.profileUrl,
+    online: item.isOnline,
+    role: item.role,
+    subtitle: subtitle,
+    detail: item.placeName,
+    origin: {ip: item.ip, ip_via_proxy: item.ipViaProxy, browser: item.browser}
+} only %}

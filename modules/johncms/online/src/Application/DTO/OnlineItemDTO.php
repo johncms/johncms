@@ -13,13 +13,14 @@ final readonly class OnlineItemDTO
         public string $name,
         public bool $isOnline,
         public string $profileUrl,
-        public string $displayDate,
+        public string $role,
+        public string $lastVisit,
+        public ?int $pageChanges,
+        public string $sessionDuration,
         // A link to where the visitor is, markup by contract; null when there is nothing to show.
         public ?Markup $placeName,
         public string $ip,
-        public string $searchIpUrl,
         public string $ipViaProxy,
-        public string $searchIpViaProxyUrl,
         public string $browser,
     ) {
     }

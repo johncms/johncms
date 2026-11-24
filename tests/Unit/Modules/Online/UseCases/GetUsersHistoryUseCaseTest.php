@@ -8,6 +8,7 @@ use Illuminate\Database\Eloquent\Collection;
 use Johncms\Auth\Authentication\AuthenticatorChain;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\RoleLevels;
+use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\Authorization\PermissionResolver;
 use Johncms\Auth\Authorization\UserOriginVisibility;
 use Johncms\Auth\CurrentUser;
@@ -69,7 +70,7 @@ final class GetUsersHistoryUseCaseTest extends TestCase
 
         self::assertInstanceOf(OnlineItemDTO::class, $result[0]);
         self::assertSame('/some/place', (string) $result[0]->placeName);
-        self::assertSame('DD', $result[0]->displayDate);
+        self::assertSame('DD', $result[0]->lastVisit);
     }
 
     private function makeUseCase(): GetUsersHistoryUseCase
@@ -81,6 +82,6 @@ final class GetUsersHistoryUseCaseTest extends TestCase
             new RoleLevels($roles),
         );
 
-        return new GetUsersHistoryUseCase($this->repository, $this->dateFormatter, $this->placeFormatter, new FakeProfileLinks(), $visibility);
+        return new GetUsersHistoryUseCase($this->repository, $this->dateFormatter, $this->placeFormatter, new FakeProfileLinks(), $visibility, new StaffTitles($roles));
     }
 }

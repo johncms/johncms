@@ -18,6 +18,8 @@
       'Full list' => 'Полный список',
       'No members online' => 'Пользователей онлайн пока нет',
       'Members currently browsing the site will appear here.' => 'Здесь появятся пользователи, которые сейчас просматривают сайт.',
+      'Last visit' => 'Последний визит',
+      'Page changes' => 'Переходов',
     ),
   ),
 );
