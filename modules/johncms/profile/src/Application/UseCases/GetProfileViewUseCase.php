@@ -7,11 +7,11 @@ namespace Johncms\Modules\Profile\Application\UseCases;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\Authorization\RoleLevels;
-use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
 use Johncms\Users\Bans\BanAccess;
 use Johncms\Modules\Profile\Application\DTO\ProfileViewDTO;
+use Johncms\Modules\Profile\Application\Exceptions\KarmaVoteException;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
 use Johncms\Modules\Profile\Domain\Repository\KarmaRepositoryInterface;
 use Johncms\Modules\Profile\Domain\Repository\ProfileUserRepositoryInterface;
@@ -37,10 +37,10 @@ final readonly class GetProfileViewUseCase
     ];
 
     public function __construct(
-        private StaffTitles $staffTitles,
         private ProfileUserRepositoryInterface $profileUserRepository,
         private ContactRepositoryInterface $contactRepository,
         private KarmaRepositoryInterface $karmaRepository,
+        private GetVoteContextUseCase $voteContext,
         private AccessCheckerInterface $accessChecker,
         private BanAccess $banAccess,
         private CurrentUser $identity,
@@ -77,7 +77,7 @@ final readonly class GetProfileViewUseCase
 
         // Karma
         if ($config['karma']['on']) {
-            $userData += $this->buildKarmaData($profileUser, $config);
+            $userData += $this->buildKarmaData($profileUser);
         }
 
         $notifications = $this->buildNotifications($profileUser, $config);
@@ -108,10 +108,9 @@ final readonly class GetProfileViewUseCase
     }
 
     /**
-     * @param array<string, mixed> $config
      * @return array<string, mixed>
      */
-    private function buildKarmaData(User $profileUser, array $config): array
+    private function buildKarmaData(User $profileUser): array
     {
         $data = [];
         $karmaPoints = $profileUser->karma_plus - $profileUser->karma_minus;
@@ -127,26 +126,11 @@ final readonly class GetProfileViewUseCase
         $data['negative_url'] = '/profile/' . $profileUser->id . '/karma';
 
         if ($profileUser->id !== $this->currentUser->id()) {
-            $karmaForStaff = ! empty($config['karma']['adm']) || ! $this->staffTitles->isStaff((int) $profileUser->id);
-            $canVote = ! $this->currentUser->user()->karma_off
-                && $karmaForStaff
-                && $profileUser->ip !== $this->currentUser->user()->ip;
-            if ($canVote) {
-                $sum = $this->karmaRepository->sumPointsGivenSince($this->currentUser->id(), $this->currentUser->user()->karma_time);
-                $count = $this->karmaRepository->countVotesGivenTo(
-                    $this->currentUser->id(),
-                    $profileUser->id,
-                    $this->currentUser->user()->karma_time,
-                    time() - 86400
-                );
-                if (
-                    ! isset($this->currentUser->user()->ban['1'])
-                    && $this->currentUser->user()->postforum >= $config['karma']['forum']
-                    && ($config['karma']['karma_points'] - $sum) > 0
-                    && ! $count
-                ) {
-                    $data['vote_url'] = '/profile/' . $profileUser->id . '/karma/vote';
-                }
+            try {
+                $this->voteContext->forUser($profileUser);
+                $data['vote_url'] = '/profile/' . $profileUser->id . '/karma/vote';
+            } catch (KarmaVoteException) {
+                // The vote form displays the eligibility errors when opened directly.
             }
         } else {
             $totalKarma = $this->karmaRepository->countVotesReceivedAfter($this->currentUser->id(), time() - 86400);
