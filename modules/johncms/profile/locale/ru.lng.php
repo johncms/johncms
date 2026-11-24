@@ -332,6 +332,7 @@
       'Delete the avatar?' => 'Удалить аватар?',
       'Delete the photo?' => 'Удалить фото?',
       'Guestbook entries' => 'Записи в гостевой',
+      'Hidden' => 'Скрыто',
     ),
   ),
 );

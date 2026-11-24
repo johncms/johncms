@@ -12,16 +12,18 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
     {% include '@profile/public/components/settings-tabs.twig' with {buttons: buttons} only %}
 
     {% if success_message|default('') %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
+        {% include '@theme/components/toast.twig' with {message: success_message, type: 'success'} only %}
     {% endif %}
-    <form action="{{ form_action }}" method="post">
+    <form class="site-profile-form" action="{{ form_action }}" method="post">
         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
         <h3>{{ __('Time settings') }}</h3>
-        <div class="form-group">
+        <div class="mb-3">
             <label for="timeshift">{{ __('Shift of time') }} (+-12)</label>
             <input type="text"
                    class="form-control"
@@ -38,17 +40,17 @@
         </div>
 
         <h3>{{ __('System Functions') }}</h3>
-        <div class="custom-control custom-checkbox">
-            <input type="checkbox" class="custom-control-input" name="directUrl" value="1" id="directUrl"{% if user_config.directUrl %} checked{% endif %}>
-            <label class="custom-control-label" for="directUrl">{{ __('Direct URL') }}</label>
+        <div class="form-check mb-2">
+            <input type="checkbox" class="form-check-input" name="directUrl" value="1" id="directUrl"{% if user_config.directUrl %} checked{% endif %}>
+            <label class="form-check-label" for="directUrl">{{ __('Direct URL') }}</label>
         </div>
-        <div class="custom-control custom-checkbox mb-3">
-            <input type="checkbox" class="custom-control-input" name="youtube" value="1" id="youtube"{% if user_config.youtube %} checked{% endif %}>
-            <label class="custom-control-label" for="youtube">{{ __('Youtube Player') }}</label>
+        <div class="form-check mb-2 mb-3">
+            <input type="checkbox" class="form-check-input" name="youtube" value="1" id="youtube"{% if user_config.youtube %} checked{% endif %}>
+            <label class="form-check-label" for="youtube">{{ __('Youtube Player') }}</label>
         </div>
 
         <h3>{{ __('Text entering') }}</h3>
-        <div class="form-group">
+        <div class="mb-3">
             <label for="fieldHeight">{{ __('Height of field') }} (1-9)</label>
             <input type="text"
                    class="form-control"
@@ -61,7 +63,7 @@
         </div>
 
         <h3>{{ __('Appearance') }}</h3>
-        <div class="form-group">
+        <div class="mb-3">
             <label for="kmess">{{ __('Size of Lists') }} (5-99)</label>
             <input type="text"
                    class="form-control"
@@ -75,7 +77,7 @@
 
         {% if lng_list is not empty %}
             <h3>{{ __('Select Language') }}</h3>
-            <div class="form-group">
+            <div class="mb-3">
                 <label for="iso">{{ __('Select Language') }}</label>
                 <select class="form-control" id="iso" name="iso">
                     {% for code, language in lng_list %}

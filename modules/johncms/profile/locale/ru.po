@@ -1363,3 +1363,6 @@ msgstr "Удалить фото?"
 
 msgid "Guestbook entries"
 msgstr "Записи в гостевой"
+
+msgid "Hidden"
+msgstr "Скрыто"

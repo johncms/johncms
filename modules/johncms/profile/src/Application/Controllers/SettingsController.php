@@ -82,7 +82,7 @@ final readonly class SettingsController
 
     public function forum(): ViewResponse
     {
-        return $this->renderForumView($this->forumSettingsUseCase->getCurrent($this->currentUser->user()), null);
+        return $this->renderForumView($this->forumSettingsUseCase->getCurrent($this->currentUser->user()), $this->session->getFlash('profile.settings.forum'));
     }
 
     public function saveForum(Request $request): ViewResponse
@@ -91,19 +91,21 @@ final readonly class SettingsController
             upfp: $request->hasBody('upfp'),
         );
 
-        $setForum = $this->forumSettingsUseCase->save($command, $this->currentUser->user());
-
-        return $this->renderForumView($setForum, __('Settings saved successfully'));
+        $this->forumSettingsUseCase->save($command, $this->currentUser->user());
+        $this->session->flash('profile.settings.forum', __('Settings saved successfully'));
+        redirect('/profile/settings/forum');
     }
 
     public function resetForum(): ViewResponse
     {
-        return $this->renderForumView($this->forumSettingsUseCase->reset($this->currentUser->user()), __('Default settings are set'));
+        $this->forumSettingsUseCase->reset($this->currentUser->user());
+        $this->session->flash('profile.settings.forum', __('Default settings are set'));
+        redirect('/profile/settings/forum');
     }
 
     public function mail(): ViewResponse
     {
-        return $this->renderMailView($this->mailSettingsUseCase->getCurrent($this->currentUser->user()), null);
+        return $this->renderMailView($this->mailSettingsUseCase->getCurrent($this->currentUser->user()), $this->session->getFlash('profile.settings.mail'));
     }
 
     public function saveMail(Request $request): ViewResponse
@@ -112,9 +114,9 @@ final readonly class SettingsController
             access: $request->bodyInt('access'),
         );
 
-        $setMail = $this->mailSettingsUseCase->save($command, $this->currentUser->user());
-
-        return $this->renderMailView($setMail, __('Settings saved successfully'));
+        $this->mailSettingsUseCase->save($command, $this->currentUser->user());
+        $this->session->flash('profile.settings.mail', __('Settings saved successfully'));
+        redirect('/profile/settings/mail');
     }
 
     /**

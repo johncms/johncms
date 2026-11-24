@@ -43,6 +43,7 @@ final readonly class StatisticsController
                 'title'        => $title,
                 'page_title'   => $title,
                 'profile_user' => $profileUser,
+                'activity'     => $this->getProfileStatisticsUseCase->visibleActivity($profileUser),
             ]
         );
     }

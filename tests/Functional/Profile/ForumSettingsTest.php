@@ -21,7 +21,8 @@ final class ForumSettingsTest extends FunctionalTestCase
 
         $response = $this->postForm('/profile/settings/forum', ['upfp' => '1'], $member);
 
-        self::assertSame(200, $response->getStatusCode());
+        self::assertSame(302, $response->getStatusCode());
+        self::assertSame('/profile/settings/forum', $response->headers->get('Location'));
         self::assertSame(['upfp' => true], User::query()->findOrFail($member->id)->set_forum);
     }
 

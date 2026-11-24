@@ -35,23 +35,23 @@ final readonly class ChangePasswordUseCase
         $errors = [];
         if ($isSelf) {
             if (! $command->oldPassword || ! $command->newPassword || ! $command->confirmPassword) {
-                $errors[] = __('It is necessary to fill in all fields');
+                $errors['_form'][] = __('It is necessary to fill in all fields');
             }
         } elseif (! $command->newPassword || ! $command->confirmPassword) {
-            $errors[] = __('It is necessary to fill in all fields');
+            $errors['_form'][] = __('It is necessary to fill in all fields');
         }
 
         if (! $errors && $isSelf && ! $this->hasher->verify($command->oldPassword, $profileUser->password)) {
-            $errors[] = __('Old password entered incorrectly');
+            $errors['oldpass'][] = __('Old password entered incorrectly');
         }
 
         if ($command->newPassword !== $command->confirmPassword) {
-            $errors[] = __('The password confirmation you entered is wrong');
+            $errors['newconf'][] = __('The password confirmation you entered is wrong');
         }
 
         // The length registration and the panel ask for.
         if (! $errors && mb_strlen($command->newPassword) < 6) {
-            $errors[] = __('The password must contain at least 6 characters');
+            $errors['newpass'][] = __('The password must contain at least 6 characters');
         }
 
         if ($errors) {

@@ -121,16 +121,8 @@ final readonly class KarmaController
         );
         $this->voteKarmaUseCase->execute($command, $context);
 
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'         => __('Karma'),
-                'type'          => 'alert-success',
-                'message'       => __('You have successfully voted'),
-                'back_url'      => '/profile/' . $context->targetId,
-                'back_url_name' => __('Continue'),
-            ]
-        );
+        $this->session->flash('profile.view.message', __('You have successfully voted'));
+        redirect('/profile/' . $context->targetId);
     }
 
 

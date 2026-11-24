@@ -1,10 +1,7 @@
-{#
-    A guestbook comment in the activity list.
-
-    @param array item display_date, text
-#}
-<div class="user-row border-0 mb-2">
-    <div class="text-muted mb-2 small">{{ item.display_date }}</div>
-    {# Sanitized by the guestbook text formatter, so it stays markup. #}
-    {{ item.text }}
-</div>
+{# @var item array with display_date and rendered guestbook text #}
+<article class="card site-profile-entry">
+    <div class="card-body">
+        <p class="small text-body-secondary mb-2">{{ item.display_date }}</p>
+        {{ item.text }}
+    </div>
+</article>

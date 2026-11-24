@@ -9,20 +9,24 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    <div class="btn-group mb-3" role="group">
+    <nav class="site-segmented flex-wrap mb-3" aria-label="{{ __('Activity') }}">
         {% for filter in filters %}
-            <a href="{{ filter.url }}" class="btn btn-outline-secondary {{ filter.active ? 'active' }}">{{ filter.name }}</a>
+            <a href="{{ filter.url }}" class="site-segmented__item"{% if filter.active %} aria-current="page"{% endif %}>{{ filter.name }}</a>
         {% endfor %}
-    </div>
+    </nav>
 
     {% if activity is empty %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}
+        {% include '@theme/components/empty-state.twig' with {icon: 'messages-square', title: __('The list is empty'), description: ''} only %}
+    {% else %}
+        <div class="site-user-list">
+            {% for row in activity %}
+                {% include '@profile/public/components/' ~ item_type ~ '-row.twig' with {item: row} only %}
+            {% endfor %}
+        </div>
     {% endif %}
-
-    {% for row in activity %}
-        {% include '@profile/public/components/' ~ item_type ~ '-row.twig' with {item: row} only %}
-    {% endfor %}
 
     {% include '@profile/public/components/list-footer.twig' with {pagination: pagination, total: total} only %}
 {% endblock %}

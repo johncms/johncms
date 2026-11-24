@@ -56,6 +56,7 @@ final class ActivityAccessTest extends FunctionalTestCase
         $moderatorPage = $this->handleRequest($url, cookies: $this->actingAs($moderator));
         self::assertSame(200, $moderatorPage->getStatusCode());
         self::assertStringContainsString('Message inside the hidden topic', (string) $moderatorPage->getContent());
+        self::assertStringContainsString('site-profile-entry--hidden', (string) $moderatorPage->getContent());
     }
 
     public function testActivityLinksToTheCanonicalForumPaths(): void

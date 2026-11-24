@@ -10,6 +10,8 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
     {% if success_message %}
         {% include '@theme/components/toast.twig' with {message: success_message, type: 'success'} only %}
@@ -18,12 +20,12 @@
     <h4>{{ __('User:') }} {{ user_name }}</h4>
     {% if total %}
         {% for item in items %}
-            <div class="user-row card shadow border-0 mb-2">
+            <div class="card site-profile-entry mb-2">
                 <div class="card-body">
                     <div class="d-flex align-items-start">
-                        <div class="overflow-auto flex-grow-1">
-                            <div class="user-name d-flex align-items-center">
-                                <span class="user-login me-2">{{ item.ban_type_name }}</span>
+                        <div class="flex-grow-1">
+                            <div class="site-profile-entry__heading mb-2">
+                                <span class="fw-semibold">{{ item.ban_type_name }}</span>
                                 <span class="text-muted">{{ item.ban_started }}</span>
                                 {% if item.remain %}
                                     <span class="badge bg-danger rounded-pill ms-auto">{{ __('Active') }}</span>
@@ -65,20 +67,7 @@
             </div>
         {% endfor %}
     {% else %}
-        <div class="row">
-            <div class="col-md-6">
-                <div class="alert alert-info">{{ __('List is empty') }}</div>
-            </div>
-        </div>
-    {% endif %}
-
-    {% if total %}
-        <div>
-            <div>{{ __('Total') }}: {{ total }}</div>
-            {% if pagination %}
-                <div class="mt-1">{{ pagination }}</div>
-            {% endif %}
-        </div>
+        {% include '@theme/components/empty-state.twig' with {icon: 'shield', title: __('List is empty'), description: ''} only %}
     {% endif %}
 
     {% if clear_history_url|default('') %}
@@ -91,9 +80,5 @@
         </div>
     {% endif %}
 
-    <div class="mt-3">
-        <div>
-            <a href="{{ back_url }}">{{ __('Back') }}</a>
-        </div>
-    </div>
+    {% include '@profile/public/components/list-footer.twig' with {pagination: pagination, total: total, back_url: back_url} only %}
 {% endblock %}

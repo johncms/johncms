@@ -9,13 +9,15 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
+    {% include '@theme/components/toast.twig' with {message: success_message, type: 'success'} only %}
     {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error_message} only %}
 
     <div class="list-group mb-3">
         {% for item in linked %}
-            <div class="list-group-item d-flex justify-content-between align-items-start">
+            <div class="list-group-item d-flex flex-wrap gap-2 justify-content-between align-items-start">
                 <div>
                     <div>
                         {{ item.label }}

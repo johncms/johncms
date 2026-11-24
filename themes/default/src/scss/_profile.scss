@@ -107,3 +107,23 @@
   [dir="rtl"] &__ratio { background: linear-gradient(to left, var(--karma-colors)); }
   &__votes { display: flex; flex-wrap: wrap; justify-content: center; gap: .375rem 1rem; font-size: .8125rem; }
 }
+
+.site-profile-entry {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+
+  &--hidden { --bs-card-border-color: var(--danger); border-style: dashed; }
+  &__heading, &__meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: .375rem .75rem; }
+  &__meta { margin-block-start: .5rem; font-size: .8125rem; }
+}
+
+.site-profile-form {
+  max-inline-size: 48rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background: var(--bg-elev);
+
+  h3 { margin-block: .75rem; font-size: 1rem; font-weight: 700; }
+  select.form-control { appearance: auto; }
+}

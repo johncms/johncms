@@ -37,7 +37,7 @@ final class KarmaCommentTest extends FunctionalTestCase
 
         self::assertSame(Response::HTTP_OK, $response->getStatusCode());
         $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
-        $comment = $page->querySelector('.user-row .pt-1');
+        $comment = $page->querySelector('.site-profile-entry__text');
         self::assertNotNull($comment);
         self::assertCount(1, $comment->querySelectorAll('img[src*="/assets/emoticons/"]'));
         self::assertCount(0, $comment->querySelectorAll('b, script'));

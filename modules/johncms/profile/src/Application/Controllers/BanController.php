@@ -92,7 +92,8 @@ final readonly class BanController
             return $this->renderResult($e->getMessage(), 'alert-danger', '/profile/' . $id);
         }
 
-        return $this->renderResult(__('User banned'), 'alert-success', '/profile/' . $id);
+        $this->session->flash('profile.view.message', __('User banned'));
+        redirect('/profile/' . $id);
     }
 
 

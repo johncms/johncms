@@ -12,6 +12,8 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
     {% set is_self = app.user.isValid and app.user.id == user.id %}
 
@@ -36,7 +38,7 @@
     {% endif %}
 
     <div class="border-0">
-        <form action="{{ form_action }}" method="post">
+        <form class="site-profile-form" action="{{ form_action }}" method="post">
             <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}"/>
             <div class="pb-2">
                 <div>
@@ -44,7 +46,7 @@
                 </div>
 
                 {% if can_edit_admin_fields %}
-                    <div class="form-group">
+                    <div class="mb-3">
                         <label for="name">{{ __('Nickname') }}</label>
                         <input type="text"
                                class="form-control {{ errors.name is defined ? 'is-invalid' }}"
@@ -64,7 +66,7 @@
                         {{ __('Nickname') }}: <b>{{ user.name }}</b>
                     </div>
                 {% endif %}
-                <div class="form-group">
+                <div class="mb-3">
                     <label for="status">{{ __('Status') }}</label>
                     <input type="text"
                            class="form-control {{ errors.status is defined ? 'is-invalid' }}"
@@ -119,7 +121,7 @@
 
                 <h3>{{ __('Personal info') }}</h3>
 
-                <div class="form-group">
+                <div class="mb-3">
                     <label for="imname">{{ __('Your name') }}</label>
                     <input type="text"
                            class="form-control {{ errors.imname is defined ? 'is-invalid' }}"
@@ -131,9 +133,9 @@
                     {% include '@theme/components/field-errors.twig' with {errors: errors.imname|default([])} only %}
                 </div>
 
-                <div class="form-group">
+                <div class="mb-3">
                     <label for="day">{{ __('Date of birth (d.m.y)') }}</label>
-                    <div class="form-row align-items-center">
+                    <div class="row g-2 align-items-center">
                         <div class="col">
                             <input type="text" id="day" value="{{ form_data.dayb }}" size="2" placeholder="{{ __('Day') }}"
                                    maxlength="2" name="dayb" class="form-control {{ errors.dayb is defined ? 'is-invalid' }}">
@@ -154,7 +156,7 @@
                     </div>
                 </div>
 
-                <div class="form-group">
+                <div class="mb-3">
                     <label for="live">{{ __('City, Country') }}</label>
                     <input type="text"
                            class="form-control {{ errors.live is defined ? 'is-invalid' }}"
@@ -165,13 +167,13 @@
                     >
                     {% include '@theme/components/field-errors.twig' with {errors: errors.live|default([])} only %}
                 </div>
-                <div class="form-group">
+                <div class="mb-3">
                     <label for="about">{{ __('About myself') }}</label>
                     <textarea id="about" rows="{{ field_height }}" class="form-control" name="about">{{ form_data.about }}</textarea>
                 </div>
 
                 <h3>{{ __('Contacts') }}</h3>
-                <div class="form-group">
+                <div class="mb-3">
                     <label for="mibile">{{ __('Phone number') }}</label>
                     <input type="text"
                            class="form-control {{ errors.mibile is defined ? 'is-invalid' }}"
@@ -182,7 +184,7 @@
                     >
                     {% include '@theme/components/field-errors.twig' with {errors: errors.mibile|default([])} only %}
                 </div>
-                <div class="form-group">
+                <div class="mb-3">
                     <label for="mail">{{ __('E-mail') }}</label>
                     <input type="email"
                            class="form-control {{ errors.mail is defined ? 'is-invalid' }}"
@@ -199,14 +201,14 @@
                         </div>
                     {% endif %}
                 </div>
-                <div class="custom-control custom-checkbox">
+                <div class="form-check mb-2">
                     <input type="hidden" name="mailvis" value="0">
-                    <input type="checkbox" class="custom-control-input" name="mailvis" value="1" id="mailvis"{% if form_data.mailvis %} checked{% endif %}>
-                    <label class="custom-control-label" for="mailvis">{{ __('Show in Profile') }}</label>
+                    <input type="checkbox" class="form-check-input" name="mailvis" value="1" id="mailvis"{% if form_data.mailvis %} checked{% endif %}>
+                    <label class="form-check-label" for="mailvis">{{ __('Show in Profile') }}</label>
                 </div>
                 <div class="small text-muted">{{ __('Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account.') }}</div>
 
-                <div class="form-group mt-2">
+                <div class="mb-3 mt-2">
                     <label for="skype">{{ __('Skype') }}</label>
                     <input type="text"
                            class="form-control {{ errors.skype is defined ? 'is-invalid' }}"
@@ -218,7 +220,7 @@
                     {% include '@theme/components/field-errors.twig' with {errors: errors.skype|default([])} only %}
                 </div>
 
-                <div class="form-group">
+                <div class="mb-3">
                     <label for="www">{{ __('Site') }}</label>
                     <input type="text"
                            class="form-control {{ errors.www is defined ? 'is-invalid' }}"
@@ -233,15 +235,15 @@
                 {% if can_edit_admin_fields %}
                     <h3>{{ __('Administrative Functions') }}</h3>
 
-                    <div class="form-group">
+                    <div class="mb-3">
                         <label for="admin_notes">{{ __('Admin notes') }}</label>
                         <textarea id="admin_notes" rows="{{ field_height }}" class="form-control" name="admin_notes">{{ form_data.admin_notes }}</textarea>
                     </div>
 
-                    <div class="custom-control custom-checkbox">
+                    <div class="form-check mb-2">
                         <input type="hidden" name="karma_off" value="0">
-                        <input type="checkbox" class="custom-control-input" name="karma_off" value="1" id="karma_off"{% if form_data.karma_off %} checked{% endif %}>
-                        <label class="custom-control-label" for="karma_off">{{ __('Prohibit Karma') }}</label>
+                        <input type="checkbox" class="form-check-input" name="karma_off" value="1" id="karma_off"{% if form_data.karma_off %} checked{% endif %}>
+                        <label class="form-check-label" for="karma_off">{{ __('Prohibit Karma') }}</label>
                     </div>
                     <div class="mt-2 mb-3">
                         <a href="/profile/{{ user.id }}/password" class="btn btn-outline-primary btn-sm">{{ __('Change Password') }}</a>
@@ -252,9 +254,9 @@
 
                     <h3>{{ __('Select gender') }}</h3>
                     {% for gender in genders %}
-                        <div class="custom-control custom-radio">
-                            <input type="radio" id="sex-{{ gender.value }}" name="sex" value="{{ gender.value }}" class="custom-control-input"{% if form_data.sex == gender.value %} checked="checked"{% endif %}>
-                            <label class="custom-control-label" for="sex-{{ gender.value }}">{{ gender.title }}</label>
+                        <div class="form-check mb-2">
+                            <input type="radio" id="sex-{{ gender.value }}" name="sex" value="{{ gender.value }}" class="form-check-input"{% if form_data.sex == gender.value %} checked="checked"{% endif %}>
+                            <label class="form-check-label" for="sex-{{ gender.value }}">{{ gender.title }}</label>
                         </div>
                     {% endfor %}
 

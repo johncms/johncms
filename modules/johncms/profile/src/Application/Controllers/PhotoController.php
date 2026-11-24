@@ -14,6 +14,7 @@ use Johncms\Modules\Profile\Application\UseCases\GetEditContextUseCase;
 use Johncms\Modules\Profile\Application\UseCases\UploadPhotoUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Request;
+use Johncms\Http\Session;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -21,6 +22,7 @@ final readonly class PhotoController
 {
     public function __construct(
         private NavChain $navChain,
+        private Session $session,
         private GetEditContextUseCase $getEditContextUseCase,
         private UploadPhotoUseCase $uploadPhotoUseCase,
         private UploadedFileMapper $uploadedFileMapper,
@@ -52,31 +54,14 @@ final readonly class PhotoController
             }
             $this->uploadPhotoUseCase->execute($context->profileUser->id, $this->uploadedFileMapper->fromUploadedFile($uploaded));
         } catch (ImageUploadException $e) {
-            return new ViewResponse(
-                '@theme/pages/result.twig',
-                [
-                    'title'         => __('Upload Photo'),
-                    'type'          => 'alert-danger',
-                    'message'       => $e->getMessage(),
-                    'back_url'      => '/profile/' . $context->profileUser->id . '/edit/photo',
-                    'back_url_name' => __('Repeat'),
-                ]
-            );
+            return $this->renderForm($context, $e->getMessage());
         }
 
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'         => __('Upload Photo'),
-                'type'          => 'alert-success',
-                'message'       => __('The photo is successfully uploaded'),
-                'back_url'      => '/profile/' . $context->profileUser->id . '/edit',
-                'back_url_name' => __('Continue'),
-            ]
-        );
+        $this->session->flash('success_message', __('The photo is successfully uploaded'));
+        redirect('/profile/' . $context->profileUser->id . '/edit');
     }
 
-    private function renderForm(EditProfileContextDTO $context): ViewResponse
+    private function renderForm(EditProfileContextDTO $context, ?string $error = null): ViewResponse
     {
         $title = __('Upload Photo');
 
@@ -89,8 +74,11 @@ final readonly class PhotoController
                 'max_file_size' => (int) config('johncms.flsz'),
                 'title'         => $title,
                 'page_title'    => $title,
+                'preview_url'   => $context->profileUser->photo['photo_preview'] ?? null,
+                'avatar_id'     => null,
+                'errors'        => $error === null ? [] : [$error],
                 'form_action'   => '/profile/' . $context->profileUser->id . '/edit/photo',
-                'back_url'      => '/profile/' . $context->profileUser->id,
+                'back_url'      => '/profile/' . $context->profileUser->id . '/edit',
             ]
         );
     }

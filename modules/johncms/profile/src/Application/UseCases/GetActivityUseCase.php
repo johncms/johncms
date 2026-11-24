@@ -147,6 +147,7 @@ final readonly class GetActivityUseCase
                 'topic_url'     => $topic === null ? '/forum/' : $this->topicPathService->getTopicUrl($topic),
                 'topic_name'    => $topic->name ?? '',
                 'topic_id'      => $message->topic_id,
+                'hidden'        => (bool) $message->deleted || (bool) $topic?->deleted,
                 'text'          => $this->forumPreview->make(
                     (string) $message->text,
                     $this->staffTitles->isStaff((int) $message->user_id)
@@ -189,6 +190,7 @@ final readonly class GetActivityUseCase
                 'topic_url'     => $this->topicPathService->getTopicUrl($topic),
                 'topic_name'    => $topic->name,
                 'topic_id'      => $topic->id,
+                'hidden'        => (bool) $topic->deleted,
                 'text'          => $this->forumPreview->make(
                     (string) ($firstMessage->text ?? ''),
                     $this->staffTitles->isStaff((int) ($firstMessage->user_id ?? 0))

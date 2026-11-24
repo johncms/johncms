@@ -8,23 +8,25 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
     {% include '@profile/public/components/settings-tabs.twig' with {buttons: buttons} only %}
 
     {% if success_message|default('') %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
+        {% include '@theme/components/toast.twig' with {message: success_message, type: 'success'} only %}
     {% endif %}
-    <form action="{{ form_action }}" method="post">
+    <form class="site-profile-form" action="{{ form_action }}" method="post">
         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
         <h3>{{ __('Who can write you?') }}</h3>
 
-        <div class="custom-control custom-radio">
-            <input type="radio" id="access1" name="access" value="0" class="custom-control-input"{% if not set_mail_user.access %} checked="checked"{% endif %}>
-            <label class="custom-control-label" for="access1">{{ __('All can write') }}</label>
+        <div class="form-check mb-2">
+            <input type="radio" id="access1" name="access" value="0" class="form-check-input"{% if not set_mail_user.access %} checked="checked"{% endif %}>
+            <label class="form-check-label" for="access1">{{ __('All can write') }}</label>
         </div>
-        <div class="custom-control custom-radio">
-            <input type="radio" id="access2" name="access" value="1" class="custom-control-input"{% if set_mail_user.access == 1 %} checked="checked"{% endif %}>
-            <label class="custom-control-label" for="access2">{{ __('Only my contacts') }}</label>
+        <div class="form-check mb-2">
+            <input type="radio" id="access2" name="access" value="1" class="form-check-input"{% if set_mail_user.access == 1 %} checked="checked"{% endif %}>
+            <label class="form-check-label" for="access2">{{ __('Only my contacts') }}</label>
         </div>
 
         <div class="mt-3">

@@ -10,51 +10,55 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
     {% if success_message %}
         {% include '@theme/components/toast.twig' with {message: success_message, type: 'success'} only %}
     {% endif %}
 
-    {% if filters is not empty %}
-        <div class="mb-2">
+    {% if filters %}
+        <nav class="site-segmented flex-wrap mb-3" aria-label="{{ __('Karma') }}">
             {% for filter in filters %}
-                <a href="{{ filter.url }}" class="btn btn-outline-secondary mb-1 {{ filter.active ? 'active' }}">{{ filter.name }}</a>
+                <a href="{{ filter.url }}" class="site-segmented__item"{% if filter.active %} aria-current="page"{% endif %}>{{ filter.name }}</a>
             {% endfor %}
-        </div>
+        </nav>
     {% endif %}
 
     {% if items is empty %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}
-    {% endif %}
-
-    {% for item in items %}
-        <div class="user-row">
-            <div class="post-header d-flex justify-content-between">
-                <div class="d-flex align-items-center">
-                    <div class="badge {{ item.type > 0 ? 'bg-success' : 'bg-danger' }} me-2">
-                        {{ item.type > 0 ? '+' : '-' }}{{ item.points }}
+        {% include '@theme/components/empty-state.twig' with {icon: 'star', title: __('The list is empty'), description: ''} only %}
+    {% else %}
+        <div class="site-user-list">
+            {% for item in items %}
+                <article class="card site-profile-entry">
+                    <div class="card-body">
+                        <header class="site-profile-entry__heading">
+                            <span class="badge {{ item.type > 0 ? 'bg-success-subtle text-success-emphasis' : 'bg-danger-subtle text-danger-emphasis' }}" dir="ltr">
+                                {{ item.type > 0 ? '+' : '-' }}{{ item.points|format_number }}
+                            </span>
+                            {% set url = profile_url(item.user_id) %}
+                            {% if url %}
+                                <a href="{{ url }}" class="fw-semibold">{{ item.name }}</a>
+                            {% else %}
+                                <strong>{{ item.name }}</strong>
+                            {% endif %}
+                            <span class="small text-body-secondary">{{ item.display_date }}</span>
+                        </header>
+                        {% if item.text %}
+                            <div class="site-profile-entry__text mt-2">{{ item.text }}</div>
+                        {% endif %}
+                        {% if item.delete_url|default('') %}
+                            <form class="mt-2" method="post" action="{{ item.delete_url }}"
+                                  data-confirm="{{ __('Do you really want to delete comment?') }}" data-confirm-button="{{ __('Delete') }}">
+                                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                <button type="submit" class="btn btn-outline-danger btn-sm">{{ __('Delete') }}</button>
+                            </form>
+                        {% endif %}
                     </div>
-                    {% if item.user_id > 0 %}
-                        <a href="/profile/{{ item.user_id }}" class="user-login me-2">{{ item.name }}</a>
-                    {% else %}
-                        <b class="user-login me-2">{{ item.name }}</b>
-                    {% endif %}
-                    <span class="post-date">{{ item.display_date }}</span>
-                </div>
-            </div>
-            {% if item.text %}
-                <div class="pt-1">
-                    {{ item.text }}
-                </div>
-            {% endif %}
-            {% if item.delete_url|default('') %}
-                <form method="post" action="{{ item.delete_url }}" data-confirm="{{ __('Do you really want to delete comment?') }}" data-confirm-button="{{ __('Delete') }}">
-                    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                    <button type="submit" class="btn btn-outline-danger btn-sm">{{ __('Delete') }}</button>
-                </form>
-            {% endif %}
+                </article>
+            {% endfor %}
         </div>
-    {% endfor %}
+    {% endif %}
 
     {% if reset_url|default('') %}
         <div class="mt-3 mb-2">

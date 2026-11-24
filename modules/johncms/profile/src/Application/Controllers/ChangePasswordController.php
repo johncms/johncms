@@ -17,11 +17,13 @@ use Johncms\Modules\Profile\Application\UseCases\ChangePasswordUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetChangePasswordContextUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Request;
+use Johncms\Http\Session;
 
 final readonly class ChangePasswordController
 {
     public function __construct(
         private NavChain $navChain,
+        private Session $session,
         private CurrentUser $currentUser,
         private GetChangePasswordContextUseCase $getChangePasswordContextUseCase,
         private ChangePasswordUseCase $changePasswordUseCase,
@@ -39,6 +41,12 @@ final readonly class ChangePasswordController
             return $this->renderError(__('Change Password'), $e->getMessage(), 403);
         }
 
+        return $this->renderForm($context);
+    }
+
+    /** @param array<string, list<string>> $errors */
+    private function renderForm(ChangePasswordContextDTO $context, array $errors = []): ViewResponse
+    {
         $title = $this->buildTitle($context);
         $this->navChain->add($context->profileUserName, '/profile/' . $context->profileUserId);
         $this->navChain->add(__('Change Password'));
@@ -51,6 +59,7 @@ final readonly class ChangePasswordController
                 'form_action'             => '/profile/' . $context->profileUserId . '/password',
                 'show_old_password_field' => $context->isSelf,
                 'back_url'                => '/profile/' . $context->profileUserId,
+                'errors'                  => $errors,
             ]
         );
     }
@@ -65,7 +74,6 @@ final readonly class ChangePasswordController
             return $this->renderError(__('Change Password'), $e->getMessage(), 403);
         }
 
-        $title = $this->buildTitle($context);
         $newPassword = trim($request->body('newpass', ''));
 
         try {
@@ -76,16 +84,7 @@ final readonly class ChangePasswordController
                 confirmPassword: trim($request->body('newconf', '')),
             ));
         } catch (ChangePasswordException $e) {
-            return new ViewResponse(
-                '@theme/pages/result.twig',
-                [
-                    'title'         => $title,
-                    'type'          => 'alert-danger',
-                    'message'       => $e->getErrors(),
-                    'back_url'      => '/profile/' . $context->profileUserId . '/password',
-                    'back_url_name' => __('Repeat'),
-                ]
-            );
+            return $this->renderForm($context, $e->getErrors());
         }
 
         // A changed password closes every other session: whoever knew the old one — including
@@ -95,16 +94,8 @@ final readonly class ChangePasswordController
             SessionRevocationReason::PasswordChange
         );
 
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'         => $title,
-                'type'          => 'alert-success',
-                'message'       => __('Password successfully changed'),
-                'back_url'      => $context->isSelf ? '/login' : '/profile/' . $context->profileUserId,
-                'back_url_name' => __('Continue'),
-            ]
-        );
+        $this->session->flash('profile.view.message', __('Password successfully changed'));
+        redirect('/profile/' . $context->profileUserId);
     }
 
     private function buildTitle(ChangePasswordContextDTO $context): string

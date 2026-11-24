@@ -9,7 +9,7 @@ use Johncms\Exceptions\ValidationException;
 final class ChangePasswordException extends ValidationException
 {
     /**
-     * @param list<string> $errors
+     * @param array<string, list<string>> $errors
      */
     public function __construct(array $errors)
     {

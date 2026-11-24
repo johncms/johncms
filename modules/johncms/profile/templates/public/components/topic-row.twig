@@ -1,27 +1,16 @@
-{#
-    A forum topic in the activity list.
-
-    @param array item
-#}
-<div class="post-item border-bottom pb-2 pt-2">
-    <div class="post-header d-flex justify-content-between">
-        <div class="d-flex align-items-end">
-            <a href="{{ item.topic_url }}" class="user-login me-2">{{ item.topic_name }}</a>
-            <span class="post-date">{{ item.display_date }}</span>
-        </div>
-        <div class="post-actions"></div>
-    </div>
-    <div class="pt-1">
-        <div class="pb-1">
-            {{ item.text }}
-        </div>
-        <div>
-            {% if item.category_name %}
-                <a href="{{ item.category_url }}">{{ item.category_name }}</a> /
-            {% endif %}
-            {% if item.section_name %}
-                <a href="{{ item.section_url }}">{{ item.section_name }}</a>
-            {% endif %}
+{# @var item array #}
+<article class="card site-profile-entry{% if item.hidden %} site-profile-entry--hidden{% endif %}">
+    <div class="card-body">
+        <header class="site-profile-entry__heading">
+            <a class="fw-semibold" href="{{ item.topic_url }}">{{ item.topic_name }}</a>
+            {% if item.hidden %}<span class="badge bg-danger-subtle text-danger-emphasis">{{ __('Hidden') }}</span>{% endif %}
+            {% if item.display_date %}<span class="small text-body-secondary">{{ item.display_date }}</span>{% endif %}
+        </header>
+        {% if item.text %}<div class="mt-2">{{ item.text }}</div>{% endif %}
+        <div class="site-profile-entry__meta">
+            {% if item.category_name %}<a href="{{ item.category_url }}">{{ item.category_name }}</a>{% endif %}
+            {% if item.section_name %}<a href="{{ item.section_url }}">{{ item.section_name }}</a>{% endif %}
+            {% if item.message_url|default('') %}<a href="{{ item.message_url }}">{{ __('To message') }}</a>{% endif %}
         </div>
     </div>
-</div>
+</article>
