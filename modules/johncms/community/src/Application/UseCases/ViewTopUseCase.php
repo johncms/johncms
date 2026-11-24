@@ -35,13 +35,17 @@ final readonly class ViewTopUseCase
             ],
         ];
 
-        $config = config('johncms');
-        if ($config['karma']) {
+        $karmaEnabled = ! empty(config('johncms')['karma']['on']);
+        if ($karmaEnabled) {
             $tabs['karma'] = [
                 'name'   => __('Karma'),
                 'url'    => $url . 'karma/',
                 'active' => false,
             ];
+        }
+
+        if ($mod === 'karma' && ! $karmaEnabled) {
+            $mod = 'forum';
         }
 
         switch ($mod) {
@@ -58,15 +62,9 @@ final readonly class ViewTopUseCase
                 break;
 
             case 'karma':
-                if ($config['karma']) {
-                    $users = $this->communityUserRepository->getTopKarmaUsers(9);
-                    $title = __('Best Karma');
-                    $active = 'karma';
-                    break;
-                }
-                $users = $this->communityUserRepository->getTopForumUsers(9);
-                $title = __('Most active in Forum');
-                $active = 'forum';
+                $users = $this->communityUserRepository->getTopKarmaUsers(9);
+                $title = __('Best Karma');
+                $active = 'karma';
                 break;
 
             default:

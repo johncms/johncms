@@ -211,36 +211,6 @@ parameters:
 			path: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php
 
 		-
-			message: '#^Call to an undefined method Illuminate\\Database\\Eloquent\\Builder\<Johncms\\Users\\User\>\:\:approved\(\)\.$#'
-			identifier: method.notFound
-			count: 8
-			path: modules/johncms/community/src/Infrastructure/Persistence/Repository/CommunityUserRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Community\\Infrastructure\\Persistence\\Repository\\CommunityUserRepository\:\:getTopCommentUsers\(\) should return Illuminate\\Database\\Eloquent\\Collection but returns Illuminate\\Support\\Collection\<int, stdClass\>\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/community/src/Infrastructure/Persistence/Repository/CommunityUserRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Community\\Infrastructure\\Persistence\\Repository\\CommunityUserRepository\:\:getTopForumUsers\(\) should return Illuminate\\Database\\Eloquent\\Collection but returns Illuminate\\Support\\Collection\<int, stdClass\>\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/community/src/Infrastructure/Persistence/Repository/CommunityUserRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Community\\Infrastructure\\Persistence\\Repository\\CommunityUserRepository\:\:getTopGuestbookUsers\(\) should return Illuminate\\Database\\Eloquent\\Collection but returns Illuminate\\Support\\Collection\<int, stdClass\>\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/community/src/Infrastructure/Persistence/Repository/CommunityUserRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Community\\Infrastructure\\Persistence\\Repository\\CommunityUserRepository\:\:getTopKarmaUsers\(\) should return Illuminate\\Database\\Eloquent\\Collection but returns Illuminate\\Support\\Collection\<int, stdClass\>\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/community/src/Infrastructure/Persistence/Repository/CommunityUserRepository.php
-
-		-
 			message: '#^Using nullsafe property access "\?\-\>version" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
 			identifier: nullsafe.neverNull
 			count: 1

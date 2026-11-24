@@ -30,7 +30,7 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
 
     public function countApprovedAdministrationUsers(): int
     {
-        return $this->administration(User::query()->approved())->count();
+        return $this->administration($this->approvedUsers())->count();
     }
 
     /**
@@ -38,7 +38,7 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
      */
     public function getApprovedAdministrationUsers(int $limit, int $offset): Collection
     {
-        $query = $this->administration(User::query()->approved());
+        $query = $this->administration($this->approvedUsers());
         $query->select('users.*');
         // The highest role of the account as a column of its own: the list is ordered by it, and
         // a join would multiply the rows of anybody holding more than one role.
@@ -100,10 +100,17 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
         return $query;
     }
 
+    /**
+     * @return Builder<User>
+     */
+    private function approvedUsers(): Builder
+    {
+        return (new User())->scopeApproved(User::query());
+    }
+
     public function countApprovedUsers(): int
     {
-        return User::query()
-            ->approved()
+        return $this->approvedUsers()
             ->count();
     }
 
@@ -112,8 +119,7 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
      */
     public function getApprovedUsers(int $limit, int $offset): Collection
     {
-        return User::query()
-            ->approved()
+        return $this->approvedUsers()
             ->offset($offset)
             ->limit($limit)
             ->get();
@@ -121,8 +127,7 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
 
     public function countApprovedBirthdayUsers(int $day, int $month): int
     {
-        return User::query()
-            ->approved()
+        return $this->approvedUsers()
             ->where('dayb', '=', $day)
             ->where('monthb', '=', $month)
             ->count();
@@ -133,8 +138,7 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
      */
     public function getApprovedBirthdayUsers(int $limit, int $offset, int $day, int $month): Collection
     {
-        return User::query()
-            ->approved()
+        return $this->approvedUsers()
             ->where('dayb', '=', $day)
             ->where('monthb', '=', $month)
             ->offset($offset)
@@ -144,8 +148,7 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
 
     public function countUsersByLatinNameLike(string $searchLike): int
     {
-        return User::query()
-            ->approved()
+        return $this->approvedUsers()
             ->where('name_lat', 'LIKE', $searchLike)
             ->count();
     }
@@ -155,8 +158,7 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
      */
     public function getUsersByLatinNameLike(int $limit, int $offset, string $searchLike): Collection
     {
-        return User::query()
-            ->approved()
+        return $this->approvedUsers()
             ->where('name_lat', 'LIKE', $searchLike)
             ->orderBy('name')
             ->offset($offset)
@@ -166,38 +168,42 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
 
     public function getTopForumUsers(int $limit): Collection
     {
-        return User::query()
-            ->where('postforum', '>', 0)
+        $query = $this->approvedUsers();
+        $query->where('postforum', '>', 0)
             ->orderByDesc('postforum')
-            ->limit($limit)
-            ->get();
+            ->limit($limit);
+
+        return $query->get();
     }
 
     public function getTopGuestbookUsers(int $limit): Collection
     {
-        return User::query()
-            ->where('postguest', '>', 0)
+        $query = $this->approvedUsers();
+        $query->where('postguest', '>', 0)
             ->orderByDesc('postguest')
-            ->limit($limit)
-            ->get();
+            ->limit($limit);
+
+        return $query->get();
     }
 
     public function getTopCommentUsers(int $limit): Collection
     {
-        return User::query()
-            ->where('komm', '>', 0)
+        $query = $this->approvedUsers();
+        $query->where('komm', '>', 0)
             ->orderByDesc('komm')
-            ->limit($limit)
-            ->get();
+            ->limit($limit);
+
+        return $query->get();
     }
 
     public function getTopKarmaUsers(int $limit): Collection
     {
-        return User::query()
-            ->selectRaw('*, (`karma_plus` - `karma_minus`) as `karma`')
+        $query = $this->approvedUsers();
+        $query->selectRaw('*, (`karma_plus` - `karma_minus`) as `karma`')
             ->whereRaw('(`karma_plus` - `karma_minus`) > 0')
             ->orderByDesc('karma')
-            ->limit($limit)
-            ->get();
+            ->limit($limit);
+
+        return $query->get();
     }
 }

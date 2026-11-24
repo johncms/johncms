@@ -183,8 +183,8 @@ class User extends Model
     /**
      * Выборка только подтвержденных пользователей
      *
-     * @param Builder $query
-     * @return Builder
+     * @param Builder<User> $query
+     * @return Builder<User>
      */
     public function scopeApproved(Builder $query): Builder
     {
