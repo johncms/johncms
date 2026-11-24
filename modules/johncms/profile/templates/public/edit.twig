@@ -16,10 +16,23 @@
     {% set is_self = app.user.isValid and app.user.id == user.id %}
 
     {% if success_message|default('') %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
+        {% include '@theme/components/toast.twig' with {message: success_message, type: 'success'} only %}
     {% endif %}
     {% if errors._form is defined %}
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: errors._form} only %}
+    {% endif %}
+
+    {% if has_avatar %}
+        <form id="remove-profile-avatar" method="post" action="/profile/{{ user.id }}/edit/delete-avatar"
+              data-confirm="{{ __('Delete the avatar?') }}" data-confirm-button="{{ __('Delete') }}">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        </form>
+    {% endif %}
+    {% if user.photo.photo_preview|default('') %}
+        <form id="remove-profile-photo" method="post" action="/profile/{{ user.id }}/edit/delete-photo"
+              data-confirm="{{ __('Delete the photo?') }}" data-confirm-button="{{ __('Delete') }}">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        </form>
     {% endif %}
 
     <div class="border-0">
@@ -79,7 +92,7 @@
                             <a href="/help/avatars/" class="btn btn-primary btn-sm">{{ __('Select in Catalog') }}</a>
                         {% endif %}
                         {% if has_avatar %}
-                            <button type="submit" formaction="/profile/{{ user.id }}/edit/delete-avatar" formmethod="post" formnovalidate class="btn btn-danger btn-sm">{{ __('Delete') }}</button>
+                            <button type="submit" form="remove-profile-avatar" class="btn btn-danger btn-sm">{{ __('Delete') }}</button>
                         {% endif %}
                     </div>
                 </div>
@@ -99,7 +112,7 @@
                     <div class="mt-2">
                         <a href="/profile/{{ user.id }}/edit/photo" class="btn btn-primary btn-sm">{{ __('Upload') }}</a>
                         {% if user.photo.photo_preview|default('') %}
-                            <button type="submit" formaction="/profile/{{ user.id }}/edit/delete-photo" formmethod="post" formnovalidate class="btn btn-danger btn-sm">{{ __('Delete') }}</button>
+                            <button type="submit" form="remove-profile-photo" class="btn btn-danger btn-sm">{{ __('Delete') }}</button>
                         {% endif %}
                     </div>
                 </div>

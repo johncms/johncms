@@ -65,10 +65,20 @@ final readonly class GetBanHistoryUseCase
 
             $buttons = [];
             if ($mayLift && $remain > 0) {
-                $buttons[] = ['url' => $base . '/' . $ban->id . '/cancel', 'name' => __('Cancel Ban')];
+                $buttons[] = [
+                    'url'     => $base . '/' . $ban->id . '/cancel',
+                    'name'    => __('Cancel Ban'),
+                    'message' => __('Ban time is going to the end. Infrigement will be saved in the bans history'),
+                    'tone'    => 'primary',
+                ];
             }
             if ($mayDestroy) {
-                $buttons[] = ['url' => $base . '/' . $ban->id . '/delete', 'name' => __('Delete Ban')];
+                $buttons[] = [
+                    'url'     => $base . '/' . $ban->id . '/delete',
+                    'name'    => __('Delete Ban'),
+                    'message' => __('Removing ban along with a record in the bans history'),
+                    'tone'    => 'danger',
+                ];
             }
 
             $items[] = [

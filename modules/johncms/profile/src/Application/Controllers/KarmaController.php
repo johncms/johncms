@@ -24,12 +24,14 @@ use Johncms\Modules\Profile\Application\UseCases\GetVoteContextUseCase;
 use Johncms\Modules\Profile\Application\UseCases\VoteKarmaUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Request;
+use Johncms\Http\Session;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class KarmaController
 {
     public function __construct(
         private NavChain $navChain,
+        private Session $session,
         private CurrentUser $currentUser,
         private AccessCheckerInterface $accessChecker,
         private GetKarmaListUseCase $getKarmaListUseCase,
@@ -131,27 +133,6 @@ final readonly class KarmaController
         );
     }
 
-    public function deleteForm(Request $request, int $id, int $voteId): ViewResponse
-    {
-        $this->ensureKarmaEnabled();
-        if ($error = $this->destroyGuard()) {
-            return $error;
-        }
-
-        try {
-            $this->deleteKarmaVoteUseCase->getVote($id, $voteId);
-        } catch (ProfileNotFoundException) {
-            return $this->renderError(__('Wrong data'));
-        }
-
-        $type = $this->resolveType($request);
-
-        return $this->renderConfirm(
-            __('Do you really want to delete comment?'),
-            '/profile/' . $id . '/karma/delete/' . $voteId . '?type=' . $type,
-            '/profile/' . $id . '/karma?type=' . $type
-        );
-    }
 
     public function delete(Request $request, int $id, int $voteId): ViewResponse
     {
@@ -167,23 +148,11 @@ final readonly class KarmaController
         }
 
         $this->deleteKarmaVoteUseCase->delete($vote);
+        $this->session->flash('profile.karma.message', __('The entry was deleted'));
 
         redirect('/profile/' . $id . '/karma?type=' . $this->resolveType($request));
     }
 
-    public function cleanForm(int $id): ViewResponse
-    {
-        $this->ensureKarmaEnabled();
-        if ($error = $this->destroyGuard()) {
-            return $error;
-        }
-
-        return $this->renderConfirm(
-            __('Do you really want to delete all reviews about user?'),
-            '/profile/' . $id . '/karma/clean',
-            '/profile/' . $id . '/karma'
-        );
-    }
 
     public function clean(int $id): ViewResponse
     {
@@ -193,6 +162,7 @@ final readonly class KarmaController
         }
 
         $this->cleanKarmaUseCase->execute($id);
+        $this->session->flash('profile.view.message', __('Data saved'));
 
         redirect('/profile/' . $id);
     }
@@ -213,6 +183,7 @@ final readonly class KarmaController
                 'pagination' => $pagination->hasPages() ? $pagination->render() : null,
                 'reset_url'  => $dto->resetUrl,
                 'back_url'   => $dto->backUrl,
+                'success_message' => $this->session->getFlash('profile.karma.message'),
             ]
         );
     }
@@ -238,24 +209,6 @@ final readonly class KarmaController
         );
     }
 
-    private function renderConfirm(string $message, string $formAction, string $backUrl): ViewResponse
-    {
-        $title = __('Karma');
-
-        $this->navChain->add(__('User Profile'), $backUrl);
-        $this->navChain->add(__('Karma'));
-
-        return new ViewResponse(
-            '@profile/public/confirm-delete.twig',
-            [
-                'title'       => $title,
-                'page_title'  => $title,
-                'message'     => $message,
-                'form_action' => $formAction,
-                'back_url'    => $backUrl,
-            ]
-        );
-    }
 
     private function renderVoteErrors(array $errors, int $profileId): ViewResponse
     {

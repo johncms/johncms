@@ -329,6 +329,9 @@
       ),
       'Edit entry' => 'Редактировать запись',
       'Enter the text of the entry' => 'Введите текст записи',
+      'Delete the avatar?' => 'Удалить аватар?',
+      'Delete the photo?' => 'Удалить фото?',
+      'Guestbook entries' => 'Записи в гостевой',
     ),
   ),
 );

@@ -255,7 +255,7 @@ final class BanManagementTest extends FunctionalTestCase
     /**
      * @param array<string, mixed> $parameters
      */
-    private function post(User $by, string $path, array $parameters = []): int
+    private function post(User $by, string $path, array $parameters = ['confirmed' => '1']): int
     {
         return $this->handleRequest($path, 'POST', $this->withCsrfToken($parameters), cookies: $this->actingAs($by))
             ->getStatusCode();

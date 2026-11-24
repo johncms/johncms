@@ -18,6 +18,7 @@ use Johncms\Modules\Profile\Application\Controllers\SessionsController;
 use Johncms\Modules\Profile\Application\Controllers\SettingsController;
 use Johncms\Modules\Profile\Application\Controllers\StatisticsController;
 use Johncms\Modules\Profile\Application\Middlewares\AuthorizedUserMiddleware;
+use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Router\RouteCollection;
 use Johncms\Comments\CommentRoutes;
 use Johncms\Modules\Profile\Application\Comments\ProfileGuestbookCommentSubject;
@@ -49,8 +50,10 @@ return static function (RouteCollection $router): void {
         $r->post('/profile/{id:number}/reset-settings', ResetSettingsController::class)->name('profile.reset-settings');
         $r->get('/profile/{id:number}/edit', [EditProfileController::class, 'form'])->name('profile.edit');
         $r->post('/profile/{id:number}/edit', [EditProfileController::class, 'save'])->name('profile.edit.save');
-        $r->post('/profile/{id:number}/edit/delete-avatar', [EditProfileController::class, 'deleteAvatar'])->name('profile.edit.delete-avatar');
-        $r->post('/profile/{id:number}/edit/delete-photo', [EditProfileController::class, 'deletePhoto'])->name('profile.edit.delete-photo');
+        $r->post('/profile/{id:number}/edit/delete-avatar', [EditProfileController::class, 'deleteAvatar'])->name('profile.edit.delete-avatar')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
+        $r->post('/profile/{id:number}/edit/delete-photo', [EditProfileController::class, 'deletePhoto'])->name('profile.edit.delete-photo')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->get('/profile/{id:number}/edit/avatar', [AvatarController::class, 'form'])->name('profile.edit.avatar');
         $r->post('/profile/{id:number}/edit/avatar', [AvatarController::class, 'upload'])->name('profile.edit.avatar.upload');
         $r->get('/profile/{id:number}/edit/photo', [PhotoController::class, 'form'])->name('profile.edit.photo');
@@ -62,19 +65,19 @@ return static function (RouteCollection $router): void {
         $r->get('/profile/{id:number}/karma/new', [KarmaController::class, 'newResponses'])->name('profile.karma.new');
         $r->get('/profile/{id:number}/karma/vote', [KarmaController::class, 'voteForm'])->name('profile.karma.vote');
         $r->post('/profile/{id:number}/karma/vote', [KarmaController::class, 'vote'])->name('profile.karma.vote.submit');
-        $r->get('/profile/{id:number}/karma/clean', [KarmaController::class, 'cleanForm'])->name('profile.karma.clean');
-        $r->post('/profile/{id:number}/karma/clean', [KarmaController::class, 'clean'])->name('profile.karma.clean.confirm');
-        $r->get('/profile/{id:number}/karma/delete/{voteId:number}', [KarmaController::class, 'deleteForm'])->name('profile.karma.delete');
-        $r->post('/profile/{id:number}/karma/delete/{voteId:number}', [KarmaController::class, 'delete'])->name('profile.karma.delete.confirm');
+        $r->post('/profile/{id:number}/karma/clean', [KarmaController::class, 'clean'])->name('profile.karma.clean.confirm')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
+        $r->post('/profile/{id:number}/karma/delete/{voteId:number}', [KarmaController::class, 'delete'])->name('profile.karma.delete.confirm')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->get('/profile/{id:number}/bans', [BanController::class, 'history'])->name('profile.bans');
         $r->get('/profile/{id:number}/bans/new', [BanController::class, 'createForm'])->name('profile.bans.new');
         $r->post('/profile/{id:number}/bans/new', [BanController::class, 'create'])->name('profile.bans.new.submit');
-        $r->get('/profile/{id:number}/bans/clear', [BanController::class, 'clearForm'])->name('profile.bans.clear');
-        $r->post('/profile/{id:number}/bans/clear', [BanController::class, 'clear'])->name('profile.bans.clear.confirm');
-        $r->get('/profile/{id:number}/bans/{banId:number}/cancel', [BanController::class, 'cancelForm'])->name('profile.bans.cancel');
-        $r->post('/profile/{id:number}/bans/{banId:number}/cancel', [BanController::class, 'cancel'])->name('profile.bans.cancel.confirm');
-        $r->get('/profile/{id:number}/bans/{banId:number}/delete', [BanController::class, 'deleteForm'])->name('profile.bans.delete');
-        $r->post('/profile/{id:number}/bans/{banId:number}/delete', [BanController::class, 'delete'])->name('profile.bans.delete.confirm');
+        $r->post('/profile/{id:number}/bans/clear', [BanController::class, 'clear'])->name('profile.bans.clear.confirm')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
+        $r->post('/profile/{id:number}/bans/{banId:number}/cancel', [BanController::class, 'cancel'])->name('profile.bans.cancel.confirm')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
+        $r->post('/profile/{id:number}/bans/{banId:number}/delete', [BanController::class, 'delete'])->name('profile.bans.delete.confirm')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->get('/profile/{id:number}', ProfileController::class)->name('profile.view');
     });
     $profileGroup->addMiddleware(AuthorizedUserMiddleware::class);

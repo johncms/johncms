@@ -15,6 +15,10 @@
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
+    {% if success_message %}
+        {% include '@theme/components/toast.twig' with {message: success_message, type: 'success'} only %}
+    {% endif %}
+
     {% set is_self = app.user.isValid and app.user.id == user.id %}
 
     {% if notifications is not empty %}

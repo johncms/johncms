@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Profile\Application\Controllers;
 
+use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
 use Johncms\Modules\Profile\Application\UseCases\GetProfileViewUseCase;
@@ -13,6 +14,7 @@ final readonly class ProfileController
 {
     public function __construct(
         private NavChain $navChain,
+        private Session $session,
         private GetProfileViewUseCase $getProfileViewUseCase,
     ) {
     }
@@ -44,6 +46,7 @@ final readonly class ProfileController
                 'can_write'         => $profile->canWrite,
                 'blocked'           => $profile->blocked,
                 'notifications'     => $profile->notifications,
+                'success_message'   => $this->session->getFlash('profile.view.message'),
                 'active_ban'        => $profile->activeBan,
                 'active_ban_reason' => $profile->activeBanReason,
                 'counters'          => $profile->counters,

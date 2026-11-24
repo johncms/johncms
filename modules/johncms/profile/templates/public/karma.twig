@@ -11,6 +11,10 @@
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
+    {% if success_message %}
+        {% include '@theme/components/toast.twig' with {message: success_message, type: 'success'} only %}
+    {% endif %}
+
     {% if filters is not empty %}
         <div class="mb-2">
             {% for filter in filters %}
@@ -44,14 +48,20 @@
                 </div>
             {% endif %}
             {% if item.delete_url|default('') %}
-                <a href="{{ item.delete_url }}" class="small">{{ __('Delete') }}</a>
+                <form method="post" action="{{ item.delete_url }}" data-confirm="{{ __('Do you really want to delete comment?') }}" data-confirm-button="{{ __('Delete') }}">
+                    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                    <button type="submit" class="btn btn-outline-danger btn-sm">{{ __('Delete') }}</button>
+                </form>
             {% endif %}
         </div>
     {% endfor %}
 
     {% if reset_url|default('') %}
         <div class="mt-3 mb-2">
-            <a href="{{ reset_url }}" class="btn btn-danger btn-sm">{{ __('Reset Karma') }}</a>
+            <form method="post" action="{{ reset_url }}" data-confirm="{{ __('Do you really want to delete all reviews about user?') }}" data-confirm-button="{{ __('Reset Karma') }}">
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                <button type="submit" class="btn btn-danger btn-sm">{{ __('Reset Karma') }}</button>
+            </form>
         </div>
     {% endif %}
 

@@ -11,6 +11,10 @@
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
+    {% if success_message %}
+        {% include '@theme/components/toast.twig' with {message: success_message, type: 'success'} only %}
+    {% endif %}
+
     <h4>{{ __('User:') }} {{ user_name }}</h4>
     {% if total %}
         {% for item in items %}
@@ -50,7 +54,11 @@
                     </div>
                     <div>
                         {% for button in item.buttons|default([]) %}
-                            <a href="{{ button.url }}" class="btn btn-primary btn-sm">{{ button.name }}</a>
+                            <form class="d-inline-block" method="post" action="{{ button.url }}" data-confirm="{{ button.message }}"
+                                  data-confirm-tone="{{ button.tone }}" data-confirm-button="{{ button.name }}">
+                                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                <button type="submit" class="btn btn-outline-{{ button.tone }} btn-sm">{{ button.name }}</button>
+                            </form>
                         {% endfor %}
                     </div>
                 </div>
@@ -75,7 +83,11 @@
 
     {% if clear_history_url|default('') %}
         <div class="mt-2">
-            <a href="{{ clear_history_url }}" class="btn btn-danger btn-sm">{{ __('Clear history') }}</a>
+            <form method="post" action="{{ clear_history_url }}"
+                  data-confirm="{{ __('Are you sure want to clean entire history of user violations?') }}" data-confirm-button="{{ __('Clear') }}">
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                <button type="submit" class="btn btn-danger btn-sm">{{ __('Clear history') }}</button>
+            </form>
         </div>
     {% endif %}
 

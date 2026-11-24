@@ -16,6 +16,7 @@ use Johncms\Modules\Profile\Application\UseCases\GetBanFormContextUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetBanHistoryUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Request;
+use Johncms\Http\Session;
 use Johncms\Users\Bans\BanAccess;
 use Johncms\Users\Bans\BanException;
 use Johncms\Users\Bans\BanManager;
@@ -27,6 +28,7 @@ final readonly class BanController
 {
     public function __construct(
         private NavChain $navChain,
+        private Session $session,
         private CurrentUser $currentUser,
         private BanAccess $banAccess,
         private GetBanHistoryUseCase $getBanHistoryUseCase,
@@ -93,28 +95,6 @@ final readonly class BanController
         return $this->renderResult(__('User banned'), 'alert-success', '/profile/' . $id);
     }
 
-    public function cancelForm(int $id, int $banId): ViewResponse
-    {
-        if ($error = $this->liftGuard($id)) {
-            return $error;
-        }
-
-        try {
-            $this->bans->findActive($id, $banId);
-        } catch (BanNotFoundException) {
-            return $this->renderError(__('Wrong data'));
-        } catch (BanException $e) {
-            return $this->renderError($e->getMessage());
-        }
-
-        return $this->renderConfirm(
-            __('Ban termination'),
-            __('Ban time is going to the end. Infrigement will be saved in the bans history'),
-            __('Terminate Ban'),
-            '/profile/' . $id . '/bans/' . $banId . '/cancel',
-            '/profile/' . $id . '/bans'
-        );
-    }
 
     public function cancel(int $id, int $banId): ViewResponse
     {
@@ -132,29 +112,10 @@ final readonly class BanController
 
         $this->bans->lift($ban);
 
-        return $this->renderResult(__('Ban terminated'), 'alert-success', '/profile/' . $id . '/bans', __('Ban termination'));
+        $this->session->flash('profile.bans.message', __('Ban terminated'));
+        redirect('/profile/' . $id . '/bans');
     }
 
-    public function deleteForm(int $id, int $banId): ViewResponse
-    {
-        if ($error = $this->destroyGuard($id)) {
-            return $error;
-        }
-
-        try {
-            $this->bans->find($id, $banId);
-        } catch (BanNotFoundException) {
-            return $this->renderError(__('Wrong data'));
-        }
-
-        return $this->renderConfirm(
-            __('Delete ban'),
-            __('Removing ban along with a record in the bans history'),
-            __('Delete'),
-            '/profile/' . $id . '/bans/' . $banId . '/delete',
-            '/profile/' . $id . '/bans'
-        );
-    }
 
     public function delete(int $id, int $banId): ViewResponse
     {
@@ -170,23 +131,10 @@ final readonly class BanController
 
         $this->bans->delete($ban);
 
-        return $this->renderResult(__('Ban deleted'), 'alert-success', '/profile/' . $id . '/bans', __('Delete ban'));
+        $this->session->flash('profile.bans.message', __('Ban deleted'));
+        redirect('/profile/' . $id . '/bans');
     }
 
-    public function clearForm(int $id): ViewResponse
-    {
-        if ($error = $this->destroyGuard($id)) {
-            return $error;
-        }
-
-        return $this->renderConfirm(
-            __('Violations history'),
-            __('Are you sure want to clean entire history of user violations?'),
-            __('Clear'),
-            '/profile/' . $id . '/bans/clear',
-            '/profile/' . $id . '/bans'
-        );
-    }
 
     public function clear(int $id): ViewResponse
     {
@@ -196,7 +144,8 @@ final readonly class BanController
 
         $this->bans->clearHistory($id);
 
-        return $this->renderResult(__('Violations history cleared'), 'alert-success', '/profile/' . $id . '/bans', __('Violations history'));
+        $this->session->flash('profile.bans.message', __('Violations history cleared'));
+        redirect('/profile/' . $id . '/bans');
     }
 
     private function renderHistory(int $profileId, BanHistoryDTO $dto, Pagination $pagination): ViewResponse
@@ -217,6 +166,7 @@ final readonly class BanController
                 'pagination'        => $pagination->hasPages() ? $pagination->render() : null,
                 'clear_history_url' => $dto->clearHistoryUrl,
                 'back_url'          => $dto->backUrl,
+                'success_message'   => $this->session->getFlash('profile.bans.message'),
             ]
         );
     }
@@ -241,22 +191,6 @@ final readonly class BanController
         );
     }
 
-    private function renderConfirm(string $title, string $message, string $submitName, string $formAction, string $backUrl): ViewResponse
-    {
-        $this->navChain->add($title);
-
-        return new ViewResponse(
-            '@profile/public/ban-cancel.twig',
-            [
-                'title'       => $title,
-                'page_title'  => $title,
-                'message'     => $message,
-                'submit_name' => $submitName,
-                'form_action' => $formAction,
-                'back_url'    => $backUrl,
-            ]
-        );
-    }
 
     private function renderResult(string $message, string $type, string $backUrl, ?string $title = null): ViewResponse
     {

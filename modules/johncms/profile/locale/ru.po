@@ -1354,3 +1354,12 @@ msgstr "Редактировать запись"
 
 msgid "Enter the text of the entry"
 msgstr "Введите текст записи"
+
+msgid "Delete the avatar?"
+msgstr "Удалить аватар?"
+
+msgid "Delete the photo?"
+msgstr "Удалить фото?"
+
+msgid "Guestbook entries"
+msgstr "Записи в гостевой"
