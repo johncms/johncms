@@ -107,7 +107,7 @@ final readonly class ActivityController
                 'active' => $active === ActivityType::Topics,
             ],
             'comments' => [
-                'name'   => __('Comments'),
+                'name'   => __('Guestbook entries'),
                 'url'    => $base . '/comments',
                 'active' => $active === ActivityType::Comments,
             ],

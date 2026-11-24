@@ -1177,24 +1177,6 @@ parameters:
 			path: modules/johncms/profile/src/Application/UseCases/GetActivityUseCase.php
 
 		-
-			message: '#^Method Johncms\\Modules\\Profile\\Infrastructure\\Persistence\\Repository\\EloquentProfileActivityRepository\:\:findFirstTopicMessage\(\) never returns Johncms\\Modules\\Forum\\Domain\\Models\\ForumMessage so it can be removed from the return type\.$#'
-			identifier: return.unusedType
-			count: 1
-			path: modules/johncms/profile/src/Infrastructure/Persistence/Repository/EloquentProfileActivityRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Profile\\Infrastructure\\Persistence\\Repository\\EloquentProfileActivityRepository\:\:findFirstTopicMessage\(\) should return Johncms\\Modules\\Forum\\Domain\\Models\\ForumMessage\|null but returns stdClass\|null\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/profile/src/Infrastructure/Persistence/Repository/EloquentProfileActivityRepository.php
-
-		-
-			message: '#^Parameter \#1 \$query of method Johncms\\Modules\\Profile\\Infrastructure\\Persistence\\Repository\\EloquentProfileActivityRepository\:\:applyNotDeleted\(\) expects Illuminate\\Database\\Eloquent\\Builder, Illuminate\\Database\\Query\\Builder given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/profile/src/Infrastructure/Persistence/Repository/EloquentProfileActivityRepository.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Redirect\\Domain\\Models\\Ads\:\:\$link\.$#'
 			identifier: property.notFound
 			count: 1

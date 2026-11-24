@@ -36,9 +36,12 @@ interface ProfileActivityRepositoryInterface
     public function getForumTopics(int $userId, bool $includeDeleted, int $limit, int $offset): Collection;
 
     /**
-     * First (oldest) message of a topic.
+     * First visible message of each requested topic, keyed by topic ID.
+     *
+     * @param list<int> $topicIds
+     * @return Collection<int, ForumMessage>
      */
-    public function findFirstTopicMessage(int $topicId, bool $includeDeleted): ?ForumMessage;
+    public function getFirstTopicMessages(array $topicIds, bool $includeDeleted): Collection;
 
     /**
      * Count guestbook entries authored by the user.

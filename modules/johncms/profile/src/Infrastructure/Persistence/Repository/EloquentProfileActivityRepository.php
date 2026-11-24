@@ -49,15 +49,18 @@ final class EloquentProfileActivityRepository implements ProfileActivityReposito
             ->get();
     }
 
-    public function findFirstTopicMessage(int $topicId, bool $includeDeleted): ?ForumMessage
+    public function getFirstTopicMessages(array $topicIds, bool $includeDeleted): Collection
     {
-        $query = ForumMessage::query()
-            ->where('topic_id', '=', $topicId)
-            ->orderBy('id');
+        $firstIds = ForumMessage::query();
+        $firstIds->whereIn('topic_id', $topicIds)
+            ->selectRaw('MIN(id)')
+            ->groupBy('topic_id');
+        $this->applyNotDeleted($firstIds, $includeDeleted);
 
-        $this->applyNotDeleted($query, $includeDeleted);
+        $messages = ForumMessage::query();
+        $messages->whereIn('id', $firstIds->toBase());
 
-        return $query->first();
+        return $messages->get()->keyBy('topic_id');
     }
 
     public function countGuestbookEntries(int $userId, bool $includeAdmin): int

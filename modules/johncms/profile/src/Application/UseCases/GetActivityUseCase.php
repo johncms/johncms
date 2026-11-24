@@ -9,6 +9,7 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
+use Johncms\Modules\Forum\Application\Services\ForumSectionPathService;
 use Johncms\Modules\Forum\Application\Services\ForumTopicPathService;
 use Johncms\Modules\Forum\Domain\Models\ForumMessage;
 use Johncms\Modules\Forum\Domain\Models\ForumTopic;
@@ -33,6 +34,7 @@ final readonly class GetActivityUseCase
         private ProfileActivityRepositoryInterface $activityRepository,
         private ForumActivityPreviewService $forumPreview,
         private ForumTopicPathService $topicPathService,
+        private ForumSectionPathService $sectionPathService,
         private GuestbookEntryTextFormatter $guestbookTextFormatter,
         private DateFormatterInterface $dateFormatter,
         private AccessCheckerInterface $accessChecker,
@@ -77,6 +79,10 @@ final readonly class GetActivityUseCase
             ActivityType::Topics   => $this->activityRepository->getForumTopics($profileUser->id, $includeDeleted, $limit, $offset),
             ActivityType::Messages => $this->activityRepository->getForumMessages($profileUser->id, $includeDeleted, $limit, $offset),
         };
+
+        if ($type !== ActivityType::Comments && $records->isNotEmpty()) {
+            $this->sectionPathService->preloadPaths();
+        }
 
         $items = match ($type) {
             ActivityType::Comments => $this->mapComments($records),
@@ -138,7 +144,7 @@ final readonly class GetActivityUseCase
             $category = $section?->parentSection;
 
             $rows[] = [
-                'topic_url'     => $this->topicPathService->getTopicUrlById((int) $message->topic_id) ?? '/forum/',
+                'topic_url'     => $topic === null ? '/forum/' : $this->topicPathService->getTopicUrl($topic),
                 'topic_name'    => $topic->name ?? '',
                 'topic_id'      => $message->topic_id,
                 'text'          => $this->forumPreview->make(
@@ -148,9 +154,9 @@ final readonly class GetActivityUseCase
                 'message_url'   => '/forum/post/' . $message->id . '/',
                 'display_date'  => $this->dateFormatter->format($message->date),
                 'category_name' => $category->name ?? '',
-                'category_url'  => '/forum/?id=' . ($category->id ?? ''),
+                'category_url'  => $category === null ? '/forum/' : $this->sectionPathService->getSectionUrl($category),
                 'section_name'  => $section->name ?? '',
-                'section_url'   => '/forum/?type=topics&id=' . ($section->id ?? ''),
+                'section_url'   => $section === null ? '/forum/' : $this->sectionPathService->getSectionUrl($section),
             ];
         }
 
@@ -163,6 +169,12 @@ final readonly class GetActivityUseCase
      */
     private function mapTopics(Collection $records, bool $includeDeleted): array
     {
+        $firstMessages = $this->activityRepository->getFirstTopicMessages(
+            $records->map(static fn (ForumTopic $topic): int => $topic->id)->values()->all(),
+            $includeDeleted,
+        );
+        $this->staffTitles->preload($firstMessages->map(static fn (ForumMessage $message): int => $message->user_id)->values()->all());
+
         $rows = [];
         foreach ($records as $topic) {
             if (! $topic instanceof ForumTopic) {
@@ -170,21 +182,22 @@ final readonly class GetActivityUseCase
             }
             $section = $topic->section;
             $category = $section?->parentSection;
-            $firstMessage = $this->activityRepository->findFirstTopicMessage((int) $topic->id, $includeDeleted);
+            $firstMessage = $firstMessages->get($topic->id);
+            $lastPostDate = $topic->last_post_date ?? $firstMessage?->date;
 
             $rows[] = [
-                'topic_url'     => $this->topicPathService->getTopicUrlById((int) $topic->id) ?? '/forum/',
+                'topic_url'     => $this->topicPathService->getTopicUrl($topic),
                 'topic_name'    => $topic->name,
                 'topic_id'      => $topic->id,
                 'text'          => $this->forumPreview->make(
                     (string) ($firstMessage->text ?? ''),
                     $this->staffTitles->isStaff((int) ($firstMessage->user_id ?? 0))
                 ),
-                'display_date'  => $this->dateFormatter->format($topic->last_post_date),
+                'display_date'  => $lastPostDate === null ? '' : $this->dateFormatter->format($lastPostDate),
                 'category_name' => $category->name ?? '',
-                'category_url'  => '/forum/?id=' . ($category->id ?? ''),
+                'category_url'  => $category === null ? '/forum/' : $this->sectionPathService->getSectionUrl($category),
                 'section_name'  => $section->name ?? '',
-                'section_url'   => '/forum/?type=topics&id=' . ($section->id ?? ''),
+                'section_url'   => $section === null ? '/forum/' : $this->sectionPathService->getSectionUrl($section),
             ];
         }
 

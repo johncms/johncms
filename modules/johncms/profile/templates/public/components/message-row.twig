@@ -19,8 +19,12 @@
             </div>
         </div>
         <div>
-            <a href="{{ item.category_url }}">{{ item.category_name }}</a> /
-            <a href="{{ item.section_url }}">{{ item.section_name }}</a>
+            {% if item.category_name %}
+                <a href="{{ item.category_url }}">{{ item.category_name }}</a> /
+            {% endif %}
+            {% if item.section_name %}
+                <a href="{{ item.section_url }}">{{ item.section_name }}</a>
+            {% endif %}
         </div>
     </div>
 </div>

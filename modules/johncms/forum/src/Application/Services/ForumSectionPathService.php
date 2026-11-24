@@ -21,6 +21,9 @@ final class ForumSectionPathService implements ResetInterface
     /** @var array<string, ForumSection> */
     private array $sectionByPathCache = [];
 
+    /** @var array<int, ForumSection>|null */
+    private ?array $sectionsById = null;
+
     public function __construct(
         private ForumSectionRepositoryInterface $sectionRepository,
     ) {
@@ -57,6 +60,11 @@ final class ForumSectionPathService implements ResetInterface
         return $section;
     }
 
+    public function preloadPaths(): void
+    {
+        $this->sectionsById ??= $this->sectionRepository->getAllOrdered()->keyBy('id')->all();
+    }
+
     public function getSectionPath(ForumSection $section): string
     {
         if (isset($this->pathCache[$section->id])) {
@@ -67,7 +75,9 @@ final class ForumSectionPathService implements ResetInterface
         $parentId = (int) ($section->parent ?? 0);
 
         while ($parentId > 0) {
-            $parent = $this->sectionRepository->findById($parentId);
+            $parent = $this->sectionsById === null
+                ? $this->sectionRepository->findById($parentId)
+                : ($this->sectionsById[$parentId] ?? null);
             if ($parent === null) {
                 break;
             }
@@ -92,6 +102,7 @@ final class ForumSectionPathService implements ResetInterface
     {
         $this->pathCache = [];
         $this->sectionByPathCache = [];
+        $this->sectionsById = null;
     }
 
     public function getSectionUrlById(int $sectionId): ?string
