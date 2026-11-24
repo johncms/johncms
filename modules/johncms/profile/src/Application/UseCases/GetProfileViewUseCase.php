@@ -160,7 +160,11 @@ final readonly class GetProfileViewUseCase
         if (! $profileUser->preg && empty($profileUser->regadm) && $this->accessChecker->allows(CorePermissions::USERS_UNCONFIRMED_VIEW)) {
             $notifications[] = __('Pending confirmation');
         }
-        if (! empty($config['user_email_confirmation']) && ! $profileUser->email_confirmed) {
+        if (
+            ! empty($config['user_email_confirmation'])
+            && ! $profileUser->email_confirmed
+            && $this->accessChecker->allows(CorePermissions::USERS_UNCONFIRMED_VIEW)
+        ) {
             $notifications[] = __('E-mail address is not confirmed');
         }
 
