@@ -86,6 +86,12 @@ final class EloquentProfileActivityRepository implements ProfileActivityReposito
         $query = ForumMessage::query()->where('user_id', '=', $userId);
         $this->applyNotDeleted($query, $includeDeleted);
 
+        if (! $includeDeleted) {
+            $query->whereHas('topic', function (Builder $topic): void {
+                $this->applyNotDeleted($topic, false);
+            });
+        }
+
         return $query;
     }
 

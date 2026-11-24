@@ -9,6 +9,7 @@ use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Functional\FunctionalTestCase;
+use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
 
 final class ActivityAccessTest extends FunctionalTestCase
@@ -26,6 +27,35 @@ final class ActivityAccessTest extends FunctionalTestCase
         RolePermission::query()->where('permission', '=', $permission)->delete();
 
         self::assertSame(403, $this->handleRequest($url, cookies: $cookies)->getStatusCode());
+    }
+
+    public function testMessagesInHiddenTopicsRequirePermissionToViewDeletedContent(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $section = Fixture::insert('forum_sections', ['name' => 'Discussion', 'slug' => 'discussion']);
+        $topic = Fixture::insert('forum_topic', [
+            'section_id' => $section,
+            'name'       => 'Hidden topic',
+            'slug'       => 'hidden-topic',
+            'deleted'    => 1,
+        ]);
+        Fixture::insert('forum_messages', [
+            'topic_id' => $topic,
+            'user_id'  => $owner->id,
+            'date'     => time(),
+            'text'     => 'Message inside the hidden topic',
+            'deleted'  => 0,
+        ]);
+        $url = '/profile/' . $owner->id . '/activity';
+
+        $memberPage = $this->handleRequest($url, cookies: $this->actingAs($owner));
+        self::assertSame(200, $memberPage->getStatusCode());
+        self::assertStringNotContainsString('Message inside the hidden topic', (string) $memberPage->getContent());
+
+        $moderator = FunctionalUserFactory::createWithPermissions([ForumPermissions::DELETED_VIEW]);
+        $moderatorPage = $this->handleRequest($url, cookies: $this->actingAs($moderator));
+        self::assertSame(200, $moderatorPage->getStatusCode());
+        self::assertStringContainsString('Message inside the hidden topic', (string) $moderatorPage->getContent());
     }
 
     public static function activitySources(): iterable
