@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Online;
 
+use Johncms\Utils\DateFormatterInterface;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
@@ -46,6 +47,19 @@ final class VisitorPlacesTest extends FunctionalTestCase
         FunctionalUserFactory::create(['lastdate' => time() - 3600, 'place' => $this->topicUrl()]);
 
         self::assertStringContainsString(self::TOPIC, (string) $this->handleRequest('/online/history')->getContent());
+    }
+
+    public function testHistoryShowsTheLastVisitRatherThanTheStartOfTheSession(): void
+    {
+        $lastVisit = time() - 3600;
+        $sessionStart = $lastVisit - 7200;
+        FunctionalUserFactory::create(['lastdate' => $lastVisit, 'sestime' => $sessionStart]);
+
+        $page = (string) $this->handleRequest('/online/history')->getContent();
+        $dates = $this->container()->get(DateFormatterInterface::class);
+
+        self::assertStringContainsString($dates->format($lastVisit), $page);
+        self::assertStringNotContainsString($dates->format($sessionStart), $page);
     }
 
     public function testTheStaffSeeTheTopicAGuestIsIn(): void

@@ -37,7 +37,7 @@ final readonly class GetUsersHistoryUseCase
                 name:                $user->name,
                 isOnline:            $user->is_online,
                 profileUrl:          $this->profileLinks->urlOf($user->id) ?? '',
-                displayDate:         $this->dateFormatter->format($user->sestime),
+                displayDate:         $this->dateFormatter->format($user->lastdate),
                 placeName:           $this->userPlaceFormatter->format((string) $user->place),
                 ip:                  $user->ip,
                 searchIpUrl:         $user->search_ip_url,

@@ -49,12 +49,12 @@ final class GetUsersHistoryUseCaseTest extends TestCase
 
     public function testGetPageUsesDisplayDateForHistory(): void
     {
-        $user = new User(['id' => 7, 'name' => 'Bob', 'place' => '/some/place', 'sestime' => 100, 'browser' => 'UA']);
+        $user = new User(['id' => 7, 'name' => 'Bob', 'place' => '/some/place', 'sestime' => 100, 'lastdate' => 200, 'browser' => 'UA']);
 
         $this->repository->method('getHistory')->willReturn(new Collection([$user]));
         $this->placeFormatter->method('format')
             ->willReturnCallback(static fn (?string $place): Markup => new Markup((string) $place, 'UTF-8'));
-        $this->dateFormatter->expects(self::once())->method('format')->with(100)->willReturn('DD');
+        $this->dateFormatter->expects(self::once())->method('format')->with(200)->willReturn('DD');
 
         $result = $this->makeUseCase()->getPage(10, 0);
 
