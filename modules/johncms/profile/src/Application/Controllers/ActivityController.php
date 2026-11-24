@@ -8,6 +8,7 @@ use Johncms\Http\View\ViewResponse;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Modules\Profile\Application\Exceptions\ProfileAccessForbiddenException;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
 use Johncms\Modules\Profile\Application\UseCases\GetActivityUseCase;
 use Johncms\Modules\Profile\Domain\Enums\ActivityType;
@@ -54,14 +55,15 @@ final readonly class ActivityController
                 $pagination->getPerPage(),
                 $pagination->getOffset()
             );
-        } catch (ProfileNotFoundException $e) {
+        } catch (ProfileNotFoundException | ProfileAccessForbiddenException $e) {
             return new ViewResponse(
                 '@theme/pages/result.twig',
                 [
                     'title'   => __('Activity'),
                     'type'    => 'alert-danger',
                     'message' => $e->getMessage(),
-                ]
+                ],
+                $e instanceof ProfileAccessForbiddenException ? 403 : 200,
             );
         }
 
@@ -93,13 +95,13 @@ final readonly class ActivityController
     {
         $base = '/profile/' . $profileId . '/activity';
 
-        return [
+        $filters = [
             'messages' => [
                 'name'   => __('Messages'),
                 'url'    => $base,
                 'active' => $active === ActivityType::Messages,
             ],
-            'topic' => [
+            'topics' => [
                 'name'   => __('Themes'),
                 'url'    => $base . '/topics',
                 'active' => $active === ActivityType::Topics,
@@ -110,5 +112,11 @@ final readonly class ActivityController
                 'active' => $active === ActivityType::Comments,
             ],
         ];
+
+        return array_filter(
+            $filters,
+            fn (string $key): bool => $this->getActivityUseCase->canView(ActivityType::from($key)),
+            ARRAY_FILTER_USE_KEY,
+        );
     }
 }

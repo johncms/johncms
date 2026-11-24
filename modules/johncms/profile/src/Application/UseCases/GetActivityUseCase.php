@@ -16,6 +16,7 @@ use Johncms\Modules\Guestbook\Application\Services\GuestbookEntryTextFormatter;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
 use Johncms\Modules\Profile\Application\DTO\ActivityDTO;
+use Johncms\Modules\Profile\Application\Exceptions\ProfileAccessForbiddenException;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
 use Johncms\Modules\Profile\Application\Services\ForumActivityPreviewService;
 use Johncms\Modules\Profile\Domain\Enums\ActivityType;
@@ -38,9 +39,17 @@ final readonly class GetActivityUseCase
     ) {
     }
 
+    public function canView(ActivityType $type): bool
+    {
+        return $this->accessChecker->allows(match ($type) {
+            ActivityType::Comments => GuestbookPermissions::VIEW,
+            ActivityType::Messages, ActivityType::Topics => ForumPermissions::VIEW,
+        });
+    }
+
     public function count(int $userId, ActivityType $type): int
     {
-        $profileUser = $this->loadProfile($userId);
+        $profileUser = $this->loadAccessibleProfile($userId, $type);
 
         return match ($type) {
             ActivityType::Comments => $this->activityRepository->countGuestbookEntries(
@@ -54,7 +63,7 @@ final readonly class GetActivityUseCase
 
     public function getPage(int $userId, ActivityType $type, int $limit, int $offset): ActivityDTO
     {
-        $profileUser = $this->loadProfile($userId);
+        $profileUser = $this->loadAccessibleProfile($userId, $type);
 
         $includeDeleted = $this->includeDeleted();
 
@@ -83,13 +92,17 @@ final readonly class GetActivityUseCase
         );
     }
 
-    private function loadProfile(int $userId): User
+    private function loadAccessibleProfile(int $userId, ActivityType $type): User
     {
         $profileUser = $this->profileUserRepository->findById($userId);
 
         // An account awaiting confirmation exists only for whoever is allowed to see one
         if ($profileUser === null || (! $profileUser->preg && ! $this->accessChecker->allows(CorePermissions::USERS_UNCONFIRMED_VIEW))) {
             throw new ProfileNotFoundException();
+        }
+
+        if (! $this->canView($type)) {
+            throw new ProfileAccessForbiddenException();
         }
 
         return $profileUser;
