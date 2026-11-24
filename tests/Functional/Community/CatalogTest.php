@@ -1,0 +1,41 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Tests\Functional\Community;
+
+use Dom\HTMLDocument;
+use Tests\Functional\FunctionalTestCase;
+use Tests\Support\FunctionalUserFactory;
+
+final class CatalogTest extends FunctionalTestCase
+{
+    public function testDirectoryShowsTheSameEligibleAccountsAsItsSubsections(): void
+    {
+        $birthday = ['dayb' => (int) date('j'), 'monthb' => (int) date('n')];
+        FunctionalUserFactory::createWithPermissions([], $birthday + ['name' => 'FirstBirthdayMember']);
+        FunctionalUserFactory::createWithPermissions([], $birthday + ['name' => 'SecondBirthdayMember']);
+        FunctionalUserFactory::createWithPermissions([], $birthday + ['name' => 'UnverifiedBirthdayMember', 'email_confirmed' => 0]);
+
+        $this->withConfig(['johncms' => ['user_email_confirmation' => 1]], function (): void {
+            $response = $this->handleRequest('/community');
+            self::assertSame(200, $response->getStatusCode());
+            $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+            foreach (['administration', 'birthdays'] as $section) {
+                $badge = $page->querySelector('a[href="/community/' . $section . '/"] .counter-badge');
+                self::assertNotNull($badge);
+                self::assertSame('2', trim($badge->textContent));
+            }
+
+            foreach (['users', 'birthdays'] as $section) {
+                $page = (string) $this->handleRequest('/community/' . $section)->getContent();
+                $first = strpos($page, 'FirstBirthdayMember');
+                $second = strpos($page, 'SecondBirthdayMember');
+                self::assertNotFalse($first);
+                self::assertNotFalse($second);
+                self::assertLessThan($second, $first);
+                self::assertStringNotContainsString('UnverifiedBirthdayMember', $page);
+            }
+        });
+    }
+}

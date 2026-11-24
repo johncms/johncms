@@ -26,8 +26,8 @@ final readonly class ViewIndexUseCase
             $title,
             $usersCounters['total'],
             $usersCounters['new'],
-            $this->communityUserRepository->countAdministrationUsers(),
-            $this->communityUserRepository->countBirthdayUsers((int) date('j'), (int) date('n')),
+            $this->communityUserRepository->countApprovedAdministrationUsers(),
+            $this->communityUserRepository->countApprovedBirthdayUsers((int) date('j'), (int) date('n')),
         );
     }
 }

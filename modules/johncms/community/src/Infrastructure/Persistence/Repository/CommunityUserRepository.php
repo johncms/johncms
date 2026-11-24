@@ -13,21 +13,6 @@ use Johncms\Users\User;
 
 final class CommunityUserRepository implements CommunityUserRepositoryInterface
 {
-    public function countAdministrationUsers(): int
-    {
-        return $this->administration(User::query())->count();
-    }
-
-    public function countBirthdayUsers(int $day, int $month): int
-    {
-        return User::query()
-            ->where('dayb', '=', $day)
-            ->where('monthb', '=', $month)
-            ->where('preg', '=', 1)
-            ->toBase()
-            ->count();
-    }
-
     public function countApprovedAdministrationUsers(): int
     {
         return $this->administration($this->approvedUsers())->count();
@@ -120,6 +105,7 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
     public function getApprovedUsers(int $limit, int $offset): Collection
     {
         return $this->approvedUsers()
+            ->orderBy('id')
             ->offset($offset)
             ->limit($limit)
             ->get();
@@ -141,6 +127,7 @@ final class CommunityUserRepository implements CommunityUserRepositoryInterface
         return $this->approvedUsers()
             ->where('dayb', '=', $day)
             ->where('monthb', '=', $month)
+            ->orderBy('id')
             ->offset($offset)
             ->limit($limit)
             ->get();

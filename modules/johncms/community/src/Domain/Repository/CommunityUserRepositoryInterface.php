@@ -9,10 +9,6 @@ use Johncms\Users\User;
 
 interface CommunityUserRepositoryInterface
 {
-    public function countAdministrationUsers(): int;
-
-    public function countBirthdayUsers(int $day, int $month): int;
-
     public function countApprovedAdministrationUsers(): int;
 
     /**
