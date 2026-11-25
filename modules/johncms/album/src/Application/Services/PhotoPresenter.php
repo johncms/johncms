@@ -27,7 +27,7 @@ final readonly class PhotoPresenter
     ) {
     }
 
-    public function present(AlbumPhoto $photo, bool $canVote): PhotoViewDTO
+    public function present(AlbumPhoto $photo): PhotoViewDTO
     {
         return new PhotoViewDTO(
             id: $photo->id,
@@ -39,13 +39,8 @@ final readonly class PhotoPresenter
             userAlbumsUrl: '/album/user/' . $photo->user_id,
             userAlbumUrl: '/album/' . $photo->album_id,
             commentsUrl: '/album/photo/' . $photo->id . '/comments',
-            likeUrl: '/album/photo/' . $photo->id . '/vote/plus',
-            dislikeUrl: '/album/photo/' . $photo->id . '/vote/minus',
-            votePlus: $photo->vote_plus,
-            voteMinus: $photo->vote_minus,
             commCount: $photo->comm_count,
             views: $photo->views,
-            canVote: $canVote,
         );
     }
 

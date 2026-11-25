@@ -40,7 +40,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:30
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:65
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:34
-#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:51
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:48
 #: modules/johncms/album/templates/public/index.twig:20
 msgid "Albums"
 msgstr ""
@@ -106,8 +106,8 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:53
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:91
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:48
-#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:29
-#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:36
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:28
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:35
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:50
 msgid "Wrong data"
 msgstr ""
@@ -232,6 +232,10 @@ msgstr ""
 msgid "Girls"
 msgstr ""
 
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:37
+msgid "You cannot vote for this photo."
+msgstr ""
+
 #: modules/johncms/album/src/Application/Dashboard/AlbumMetricsProvider.php:25
 msgid "photos added today"
 msgstr ""
@@ -259,7 +263,7 @@ msgid "%d photo in public albums"
 msgid_plural "%d photos in public albums"
 msgstr[0] ""
 
-#: modules/johncms/album/src/Application/UseCases/GetPhotoViewUseCase.php:57
+#: modules/johncms/album/src/Application/UseCases/GetPhotoViewUseCase.php:53
 msgid "Photo added to the profile"
 msgstr ""
 

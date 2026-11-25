@@ -16,13 +16,8 @@ final readonly class PhotoViewDTO
         public string $userAlbumsUrl,
         public string $userAlbumUrl,
         public string $commentsUrl,
-        public string $likeUrl,
-        public string $dislikeUrl,
-        public int $votePlus,
-        public int $voteMinus,
         public int $commCount,
         public int $views,
-        public bool $canVote,
     ) {
     }
 }

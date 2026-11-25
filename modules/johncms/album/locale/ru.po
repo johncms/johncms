@@ -614,3 +614,6 @@ msgstr "Слишком много попыток. Попробуйте позж�
 
 msgid "Leave blank to keep the current password."
 msgstr "Оставьте поле пустым, чтобы сохранить текущий пароль."
+
+msgid "You cannot vote for this photo."
+msgstr "Вы не можете голосовать за это фото."

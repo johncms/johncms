@@ -144,6 +144,7 @@
       'Close access' => 'Закрыть доступ',
       'Too many attempts. Try again later.' => 'Слишком много попыток. Попробуйте позже.',
       'Leave blank to keep the current password.' => 'Оставьте поле пустым, чтобы сохранить текущий пароль.',
+      'You cannot vote for this photo.' => 'Вы не можете голосовать за это фото.',
     ),
   ),
 );

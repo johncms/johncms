@@ -10,19 +10,13 @@ use Johncms\Modules\Album\Application\DTO\PhotoViewDTO;
 use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Modules\Album\Application\Services\PhotoPresenter;
 use Johncms\Modules\Album\Domain\Enums\TopFilter;
-use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
-use Johncms\Modules\Album\Domain\Repository\AlbumVoteRepositoryInterface;
 
 final readonly class GetTopUseCase
 {
-    private const VOTE_MIN_POSTS = 5;
-    private const VOTE_MIN_AGE = 259200; // 3 days since registration
-
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private AlbumPhotoRepositoryInterface $albumPhotoRepository,
-        private AlbumVoteRepositoryInterface $albumVoteRepository,
         private PhotoPresenter $photoPresenter,
         private CurrentUser $currentUser,
     ) {
@@ -46,38 +40,14 @@ final readonly class GetTopUseCase
             $offset
         );
 
-        $photoIds = $photos->map(static fn (AlbumPhoto $photo): int => $photo->id)->all();
-
-        $userEligibleToVote = $this->isUserEligibleToVote();
-        $votedPhotoIds = $userEligibleToVote
-            ? array_flip($this->albumVoteRepository->filterVotedPhotoIds($this->currentUser->id(), $photoIds))
-            : [];
-
-        $result = [];
-        foreach ($photos as $photo) {
-            $canVote = $userEligibleToVote
-                && $photo->user_id !== $this->currentUser->id()
-                && ! isset($votedPhotoIds[$photo->id]);
-            $result[] = $this->photoPresenter->present($photo, $canVote);
-        }
-
-        return $result;
+        return $photos->map($this->photoPresenter->present(...))->values()->all();
     }
 
-    /**
-     * Moderators see every photo; regular users only see public photos and their own.
-     */
+    /** Visibility for ranked feeds. The newest feed uses the public-album filter for every viewer. */
     private function restrictForUser(): ?int
     {
         return $this->accessChecker->allows(AlbumPermissions::MODERATE)
             ? null
             : $this->currentUser->id();
-    }
-
-    private function isUserEligibleToVote(): bool
-    {
-        return ! isset($this->currentUser->user()->ban['1'])
-            && $this->currentUser->user()->postforum > self::VOTE_MIN_POSTS
-            && $this->currentUser->user()->datereg < (time() - self::VOTE_MIN_AGE);
     }
 }

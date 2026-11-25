@@ -18,7 +18,7 @@ final readonly class GetVotePhotoContextUseCase
     public function execute(int $photoId): AlbumPhoto
     {
         $photo = $this->photoRepository->findById($photoId);
-        if ($photo === null) {
+        if ($photo === null || $photo->album === null) {
             throw new AlbumPhotoNotFoundException();
         }
 

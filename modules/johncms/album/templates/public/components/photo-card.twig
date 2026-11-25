@@ -25,7 +25,6 @@
         </div>
         <div class="card-footer d-flex justify-content-between">
             <div>
-                {% include '@album/public/components/vote-buttons.twig' with {photo: photo} only %}
                 <a href="{{ photo.commentsUrl }}" class="text-decoration-none">
                     <svg class="icon download-button-icon" style="margin-top: -2px;">
                         <use xlink:href="{{ asset('icons/sprite.svg') }}#forum"></use>

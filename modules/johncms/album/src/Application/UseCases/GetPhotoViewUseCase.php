@@ -13,20 +13,16 @@ use Johncms\Modules\Album\Application\Services\PhotoPresenter;
 use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
-use Johncms\Modules\Album\Domain\Repository\AlbumVoteRepositoryInterface;
 use Johncms\Modules\Album\Infrastructure\Storage\AlbumPhotoStorage;
 use Johncms\Users\UserImages;
 
 final readonly class GetPhotoViewUseCase
 {
-    private const VOTE_MIN_POSTS = 5;
-    private const VOTE_MIN_AGE = 259200; // 3 days since registration
-
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private AlbumPhotoRepositoryInterface $photoRepository,
-        private AlbumVoteRepositoryInterface $voteRepository,
         private EnsureAlbumAccessUseCase $ensureAccess,
+        private EnsureVoteAccessUseCase $voteAccess,
         private PhotoPresenter $photoPresenter,
         private CurrentUser $currentUser,
         private AlbumPhotoStorage $photos,
@@ -60,7 +56,7 @@ final readonly class GetPhotoViewUseCase
             $isOwner = $displayed->user_id === $this->currentUser->id();
             $detail = $this->photoPresenter->presentDetail(
                 $displayed,
-                $this->canVote($displayed),
+                $this->voteAccess->canVote($displayed),
                 $this->commentsEnabled(),
                 $this->accessChecker->allows(AlbumPermissions::MODERATE) || $isOwner,
                 $isOwner,
@@ -97,22 +93,6 @@ final readonly class GetPhotoViewUseCase
         }
 
         return $photo->album;
-    }
-
-    private function canVote(AlbumPhoto $photo): bool
-    {
-        if (! $this->isViewerEligibleToVote() || $photo->user_id === $this->currentUser->id()) {
-            return false;
-        }
-
-        return $this->voteRepository->filterVotedPhotoIds($this->currentUser->id(), [$photo->id]) === [];
-    }
-
-    private function isViewerEligibleToVote(): bool
-    {
-        return ! isset($this->currentUser->user()->ban['1'])
-            && $this->currentUser->user()->postforum > self::VOTE_MIN_POSTS
-            && $this->currentUser->user()->datereg < (time() - self::VOTE_MIN_AGE);
     }
 
     /**

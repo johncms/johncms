@@ -11,21 +11,15 @@ use Johncms\Modules\Album\Application\Exceptions\AlbumNotFoundException;
 use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Modules\Album\Application\Services\PhotoPresenter;
 use Johncms\Modules\Album\Domain\Models\Album;
-use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
-use Johncms\Modules\Album\Domain\Repository\AlbumVoteRepositoryInterface;
 
 final readonly class GetAlbumViewUseCase
 {
-    private const VOTE_MIN_POSTS = 5;
-    private const VOTE_MIN_AGE = 259200; // 3 days since registration
-
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private AlbumRepositoryInterface $albumRepository,
         private AlbumPhotoRepositoryInterface $photoRepository,
-        private AlbumVoteRepositoryInterface $voteRepository,
         private EnsureAlbumAccessUseCase $ensureAccess,
         private PhotoPresenter $photoPresenter,
         private CurrentUser $currentUser,
@@ -46,20 +40,7 @@ final readonly class GetAlbumViewUseCase
         $this->ensureAccess->execute($album);
 
         $items = $this->photoRepository->getPhotosByAlbum($albumId, $limit, $offset);
-        $photoIds = $items->map(static fn (AlbumPhoto $photo): int => $photo->id)->all();
-
-        $eligible = $this->isViewerEligibleToVote();
-        $votedPhotoIds = $eligible
-            ? array_flip($this->voteRepository->filterVotedPhotoIds($this->currentUser->id(), $photoIds))
-            : [];
-
-        $photos = [];
-        foreach ($items as $photo) {
-            $canVote = $eligible
-                && $photo->user_id !== $this->currentUser->id()
-                && ! isset($votedPhotoIds[$photo->id]);
-            $photos[] = $this->photoPresenter->present($photo, $canVote);
-        }
+        $photos = $items->map($this->photoPresenter->present(...))->values()->all();
 
         $hasAddPhoto = ($album->user_id === $this->currentUser->id() && ! isset($this->currentUser->user()->ban['1']))
             || $this->accessChecker->allows(AlbumPermissions::MODERATE);
@@ -93,12 +74,5 @@ final readonly class GetAlbumViewUseCase
         }
 
         return $album;
-    }
-
-    private function isViewerEligibleToVote(): bool
-    {
-        return ! isset($this->currentUser->user()->ban['1'])
-            && $this->currentUser->user()->postforum > self::VOTE_MIN_POSTS
-            && $this->currentUser->user()->datereg < (time() - self::VOTE_MIN_AGE);
     }
 }
