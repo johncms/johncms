@@ -20,6 +20,7 @@ use Johncms\Users\User;
  * @property string $description
  * @property string $img_name
  * @property string $tmb_name
+ * @property string|null $disk
  * @property int $time
  * @property bool $comments
  * @property int $comm_count

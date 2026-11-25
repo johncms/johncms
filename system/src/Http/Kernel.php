@@ -111,22 +111,12 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
         }
 
         if ($this->isWebRuntime()) {
-            // A write, so it belongs to the request cycle rather than to a service constructor:
-            // resolving a service must not be what records a visit.
-            $this->requestRateLog->record($this->clientIp($request) ?? '');
-
             // Under FPM the boot already started the session for this request, so this is a no-op —
             // it is here to keep the per-request start in one place for the worker runtime, where
             // the boot runs once and every cycle after the first arrives with the session closed by
             // save() below. Native storage cannot be restarted once headers are sent, so a worker
             // will also need a different storage in SessionFactory.
             $this->session->start();
-
-            // Another write, and it runs before the controller: the address moved down into the
-            // history is the one the visitor arrived with, and UserStat overwrites the visit
-            // fields it reads once the response is out. Asking who the visitor is here is also
-            // what runs the authenticator chain for this request.
-            $this->ipHistoryRecorder->record();
         }
 
         // The language of this visitor, applied on top of the translator built at boot. Resolving
@@ -201,6 +191,10 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
 
     public function terminate(HttpFoundationRequest $request, Response $response): void
     {
+        if ($request->attributes->getBoolean(Route::MEDIA_REQUEST_ATTRIBUTE)) {
+            return;
+        }
+
         // An administrator browsing as somebody else leaves the user's own visit fields alone:
         // otherwise the user would show up in "who is online" while they are not, and their last
         // visit would lie to everybody looking at their profile.
@@ -216,6 +210,13 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
     private function handleRaw(Request $request): Response
     {
         $match = $this->routeMatcher->matchRequest($request);
+        $request->attributes->set(Route::MEDIA_REQUEST_ATTRIBUTE, $match->mediaRequest);
+
+        // Failed page routes are still visits. The image requests made by a page are not.
+        if ($this->isWebRuntime() && ! $match->mediaRequest) {
+            $this->requestRateLog->record($this->clientIp($request) ?? '');
+            $this->ipHistoryRecorder->record();
+        }
 
         if ($match->status === RouteMatchResult::METHOD_NOT_ALLOWED) {
             throw new MethodNotAllowedException($match->allowedMethods);

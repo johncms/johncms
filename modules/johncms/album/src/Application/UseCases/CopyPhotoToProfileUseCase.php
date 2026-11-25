@@ -7,10 +7,10 @@ namespace Johncms\Modules\Album\Application\UseCases;
 use Johncms\Auth\CurrentUser;
 use Johncms\Image\ImageProcessorInterface;
 use Johncms\Modules\Album\Application\Exceptions\AlbumEditForbiddenException;
-use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoFileMissingException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
 use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
+use Johncms\Storage\StorageInterface;
 use Johncms\Users\UserImages;
 
 final readonly class CopyPhotoToProfileUseCase
@@ -36,16 +36,14 @@ final readonly class CopyPhotoToProfileUseCase
             throw new AlbumEditForbiddenException();
         }
 
-        if (! $this->storage->exists($photo->user_id, $photo->img_name)) {
-            throw new AlbumPhotoFileMissingException();
-        }
-
-        $this->storage->withLocalCopy($photo->user_id, $photo->img_name, function (string $source) use ($userId): void {
-            $this->userImages->storePhoto(
-                userId: $userId,
-                generate: fn (string $target) => $this->images->saveConverted($source, $target, 85),
-                generatePreview: fn (string $target) => $this->images->saveScaledDown($source, $target, 400, 300, 85),
-            );
+        $this->storage->withPhotoSource($photo, function (StorageInterface $disk, string $diskName, string $path) use ($userId): void {
+            $disk->withLocalCopy($path, function (string $source) use ($userId): void {
+                $this->userImages->storePhoto(
+                    userId: $userId,
+                    generate: fn (string $target) => $this->images->saveConverted($source, $target, 85),
+                    generatePreview: fn (string $target) => $this->images->saveScaledDown($source, $target, 400, 300, 85),
+                );
+            });
         });
     }
 }

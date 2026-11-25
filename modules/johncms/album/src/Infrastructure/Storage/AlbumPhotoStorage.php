@@ -4,7 +4,12 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Infrastructure\Storage;
 
+use Johncms\Image\ImageProcessingException;
+use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoFileMissingException;
 use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
+use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
+use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
+use Johncms\Storage\StorageRegistryInterface;
 use Johncms\Storage\StorageException;
 use Johncms\Storage\StorageInterface;
 
@@ -19,6 +24,8 @@ final readonly class AlbumPhotoStorage implements AlbumPhotoStorageInterface
 {
     public function __construct(
         private StorageInterface $storage,
+        private StorageRegistryInterface $disks,
+        private AlbumPhotoRepositoryInterface $photos,
     ) {
     }
 
@@ -33,6 +40,49 @@ final readonly class AlbumPhotoStorage implements AlbumPhotoStorageInterface
         // The name comes out of the database, and it ends up in a path: an old row with a
         // directory separator in it must not be able to reach outside the album.
         return 'users/album/' . $userId . '/' . basename($name);
+    }
+
+    public function withPhotoSource(AlbumPhoto $photo, callable $read): mixed
+    {
+        try {
+            return $this->read($photo, $read);
+        } catch (AlbumPhotoFileMissingException $missing) {
+            $current = $this->photos->findById($photo->id);
+            if (
+                $current === null
+                || $current->album_id !== $photo->album_id
+                || ($current->disk === $photo->disk && $current->img_name === $photo->img_name)
+            ) {
+                throw $missing;
+            }
+
+            return $this->read($current, $read);
+        }
+    }
+
+    /**
+     * @template T
+     * @param callable(StorageInterface, string, string): T $read
+     * @return T
+     */
+    private function read(AlbumPhoto $photo, callable $read): mixed
+    {
+        $diskName = $photo->disk ?? $this->disks->defaultName();
+        $disk = $this->disks->disk($diskName);
+        $path = $this->path($photo->user_id, $photo->img_name);
+        if ($photo->img_name === '' || ! $disk->exists($path)) {
+            throw new AlbumPhotoFileMissingException();
+        }
+
+        try {
+            return $read($disk, $diskName, $path);
+        } catch (StorageException | ImageProcessingException $exception) {
+            if ($disk->exists($path)) {
+                throw $exception;
+            }
+
+            throw new AlbumPhotoFileMissingException();
+        }
     }
 
     public function exists(int $userId, string $name): bool

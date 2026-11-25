@@ -46,9 +46,10 @@ return static function (RouteCollection $router): void {
         $r->get('/downloads/load/{id:number}', LoadFileController::class)->name('downloads.load_file');
         // Previews are generated once and cached on disk; they are addressed by file id so
         // that no part of a path ever comes from the request.
-        $r->get('/downloads/preview/{id:number}', [FilePreviewController::class, 'file'])->name('downloads.file_preview');
+        $r->get('/downloads/preview/{id:number}', [FilePreviewController::class, 'file'])->name('downloads.file_preview')->mediaRequest();
         $r->get('/downloads/preview/{id:number}/{name}', [FilePreviewController::class, 'screen'])
             ->name('downloads.screen_preview')
+            ->mediaRequest()
             ->requirements(['name' => '[A-Za-z0-9_.\-]+']);
         // The discussion of a file: the comments of the core, under the address it always had.
         CommentRoutes::register($r, '/downloads/comments/{id:number}', DownloadsCommentSubject::TYPE, 'downloads.file_comments');

@@ -14,6 +14,7 @@ final class Route
     public const CSRF_EXEMPT_ATTRIBUTE = '_csrf_exempt';
     public const PERMISSION_ATTRIBUTE = '_permission';
     public const PERMISSION_HIDDEN_ATTRIBUTE = '_permission_hidden';
+    public const MEDIA_REQUEST_ATTRIBUTE = '_media_request';
 
     private ?string $name = null;
     private int $priority = 0;
@@ -65,6 +66,13 @@ final class Route
     public function withoutCsrf(): self
     {
         $this->defaults[Route::CSRF_EXEMPT_ATTRIBUTE] = true;
+        return $this;
+    }
+
+    /** This request fetches an image and is independent of the visitor's page history. */
+    public function mediaRequest(): self
+    {
+        $this->defaults[self::MEDIA_REQUEST_ATTRIBUTE] = true;
         return $this;
     }
 

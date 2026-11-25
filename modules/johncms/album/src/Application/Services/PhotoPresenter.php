@@ -7,6 +7,7 @@ namespace Johncms\Modules\Album\Application\Services;
 use Johncms\Modules\Album\Application\DTO\PhotoDetailDTO;
 use Twig\Markup;
 use Johncms\Modules\Album\Application\DTO\PhotoViewDTO;
+use Johncms\Modules\Album\Domain\Enums\AlbumImageVariant;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Smilies\SmiliesRendererInterface;
 use Johncms\Utils\DateFormatterInterface;
@@ -22,7 +23,6 @@ final readonly class PhotoPresenter
     public function __construct(
         private DateFormatterInterface $dateFormatter,
         private SmiliesRendererInterface $smiliesRenderer,
-        private AlbumPhotoStorageInterface $photos,
         private AlbumDiscussionAccess $discussion,
     ) {
     }
@@ -36,7 +36,7 @@ final readonly class PhotoPresenter
             userName: $photo->user->name ?? '',
             albumName: $photo->album->name ?? '',
             previewText: $this->previewText($photo->description),
-            previewPicture: $this->picture($photo->user_id, $photo->tmb_name),
+            previewPicture: AlbumImages::url($photo->id, AlbumImageVariant::Tile),
             detailUrl: '/album/photo/' . $photo->id,
             userAlbumsUrl: '/album/user/' . $photo->user_id,
             userAlbumUrl: '/album/' . $photo->album_id,
@@ -59,8 +59,8 @@ final readonly class PhotoPresenter
             albumId: $photo->album_id,
             userName: $photo->user->name ?? '',
             albumName: $photo->album->name ?? '',
-            picture: $this->picture($photo->user_id, $photo->img_name),
-            previewPicture: $this->picture($photo->user_id, $photo->tmb_name),
+            picture: AlbumImages::url($photo->id, AlbumImageVariant::Original),
+            previewPicture: AlbumImages::url($photo->id, AlbumImageVariant::Fit),
             // Escaped by the plain text formatter and given the smiley images, so it is markup.
             formattedDescription: new Markup(
                 $this->smiliesRenderer->render(PlainTextFormatter::toHtml((string) $photo->description)),
@@ -93,8 +93,8 @@ final readonly class PhotoPresenter
     /** @return array{url: string, preview: string, description: string}|null */
     public function thumbnail(AlbumPhoto $photo): ?array
     {
-        $preview = $this->picture($photo->user_id, $photo->tmb_name);
-        if ($preview === '') {
+        $preview = AlbumImages::url($photo->id, AlbumImageVariant::Tile);
+        if ($photo->img_name === '') {
             return null;
         }
 
@@ -114,10 +114,5 @@ final readonly class PhotoPresenter
         }
 
         return $text;
-    }
-
-    private function picture(int $userId, string $thumbName): string
-    {
-        return $this->photos->url($userId, $thumbName);
     }
 }

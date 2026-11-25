@@ -6,10 +6,10 @@ use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Modules\Album\Application\Controllers\AlbumIndexController;
 use Johncms\Modules\Album\Application\Controllers\DeleteAlbumController;
 use Johncms\Modules\Album\Application\Controllers\DeletePhotoController;
-use Johncms\Modules\Album\Application\Controllers\DownloadPhotoController;
 use Johncms\Modules\Album\Application\Controllers\EditAlbumController;
 use Johncms\Modules\Album\Application\Controllers\EditPhotoController;
 use Johncms\Modules\Album\Application\Controllers\MovePhotoController;
+use Johncms\Modules\Album\Application\Controllers\PhotoImageController;
 use Johncms\Modules\Album\Application\Controllers\PhotoProfileController;
 use Johncms\Modules\Album\Application\Controllers\ShowAlbumController;
 use Johncms\Modules\Album\Application\Controllers\ShowPhotoController;
@@ -81,8 +81,11 @@ return static function (RouteCollection $router): void {
             ->name('album.photo.vote')
             ->requirements(['type' => 'plus|minus']);
 
-        // Photo file download (counts a unique download and redirects to the file).
-        $r->get('/album/photo/{img:number}/download', DownloadPhotoController::class)->name('album.photo.download');
+        $r->get('/album/photo/{img:number}/image/{variant}', PhotoImageController::class)
+            ->name('album.photo.image')
+            ->mediaRequest();
+        $r->get('/album/photo/{img:number}/download', [PhotoImageController::class, 'download'])
+            ->name('album.photo.download');
 
         $r->post('/album/photo/{img:number}/profile', PhotoProfileController::class)
             ->name('album.photo.profile')

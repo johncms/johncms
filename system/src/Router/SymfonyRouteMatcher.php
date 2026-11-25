@@ -54,6 +54,7 @@ final class SymfonyRouteMatcher
                 : null;
             $permissionHidden = ($attributes[Route::PERMISSION_HIDDEN_ATTRIBUTE] ?? false) === true;
             $adminArea = ($attributes[Route::ADMIN_AREA_ATTRIBUTE] ?? false) === true;
+            $mediaRequest = ($attributes[Route::MEDIA_REQUEST_ATTRIBUTE] ?? false) === true;
             unset(
                 $attributes['_handler'],
                 $attributes['_middlewares'],
@@ -64,6 +65,7 @@ final class SymfonyRouteMatcher
                 $attributes[Route::PERMISSION_ATTRIBUTE],
                 $attributes[Route::PERMISSION_HIDDEN_ATTRIBUTE],
                 $attributes[Route::ADMIN_AREA_ATTRIBUTE],
+                $attributes[Route::MEDIA_REQUEST_ATTRIBUTE],
             );
 
             return new RouteMatchResult(
@@ -76,6 +78,7 @@ final class SymfonyRouteMatcher
                 permission: $permission,
                 permissionHidden: $permissionHidden,
                 adminArea: $adminArea,
+                mediaRequest: $mediaRequest,
             );
         } catch (MethodNotAllowedException $exception) {
             return new RouteMatchResult(

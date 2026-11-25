@@ -90,6 +90,7 @@ interface StorageInterface
 
     /**
      * @throws StorageException
+     * @phpstan-impure
      */
     public function exists(string $path): bool;
 

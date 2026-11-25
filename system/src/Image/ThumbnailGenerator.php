@@ -12,6 +12,8 @@ declare(strict_types=1);
 
 namespace Johncms\Image;
 
+use Johncms\Storage\StorageInterface;
+
 /**
  * Previews of stored pictures, built once and kept on disk.
  *
@@ -82,6 +84,36 @@ final readonly class ThumbnailGenerator
     }
 
     /**
+     * Cache a frame of a stored image by disk, path and revision. The source is copied locally
+     * only if this representation has not already been generated.
+     */
+    public function fromDisk(
+        StorageInterface $disk,
+        string $diskName,
+        string $source,
+        int $modified,
+        int $width,
+        int $height,
+        bool $crop,
+    ): string {
+        $variant = ($crop ? 'crop-' : 'fit-') . $width . 'x' . $height;
+        $path = $this->path(serialize([$diskName, $source, $modified]), $variant, 'jpg');
+        if (is_file($path)) {
+            return $path;
+        }
+
+        return $this->writePreview($path, 'jpg', function (string $target) use ($disk, $source, $width, $height, $crop): void {
+            $disk->withLocalCopy($source, function (string $local) use ($target, $width, $height, $crop): void {
+                if ($crop) {
+                    $this->processor->saveCropped(source: $local, target: $target, width: $width, height: $height, quality: self::QUALITY);
+                } else {
+                    $this->processor->saveScaledDown($local, $target, $width, $height, self::QUALITY);
+                }
+            });
+        });
+    }
+
+    /**
      * @param callable(string): void $generate Writes the preview to the path it is given.
      * @throws ImageProcessingException
      */
@@ -100,6 +132,12 @@ final readonly class ThumbnailGenerator
             return $path;
         }
 
+        return $this->writePreview($path, $extension, $generate);
+    }
+
+    /** @param callable(string): void $generate */
+    private function writePreview(string $path, string $extension, callable $generate): string
+    {
         $directory = dirname($path);
         if (! is_dir($directory) && ! mkdir($directory, 0777, true) && ! is_dir($directory)) {
             throw new ImageProcessingException(sprintf('Could not create the preview directory "%s".', $directory));
@@ -109,11 +147,15 @@ final readonly class ThumbnailGenerator
         // both generate it, and a half-written file must never be the one that is served.
         // The extension has to survive, it is what the format of the output is taken from.
         $temporary = $path . '.' . uniqid('', true) . '.' . $extension;
-        $generate($temporary);
-
-        if (! rename($temporary, $path)) {
-            @unlink($temporary);
-            throw new ImageProcessingException(sprintf('Could not store the preview at "%s".', $path));
+        try {
+            $generate($temporary);
+            if (! rename($temporary, $path)) {
+                throw new ImageProcessingException(sprintf('Could not store the preview at "%s".', $path));
+            }
+        } finally {
+            if (is_file($temporary)) {
+                @unlink($temporary);
+            }
         }
 
         return $path;

@@ -31,6 +31,7 @@ final class RouteMatchResult
         public readonly bool $permissionHidden = false,
         /** Whether the route is a page of the admin panel, declared with Route::adminArea(). */
         public readonly bool $adminArea = false,
+        public readonly bool $mediaRequest = false,
     ) {
     }
 }
