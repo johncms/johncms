@@ -94,9 +94,17 @@ final readonly class ShowPhotoController
                 'page_title'    => $title,
                 'action_url'    => $url,
                 'back_url'      => '/album/user/' . $e->ownerId,
-                'error_message' => $e->incorrectPassword ? __('Incorrect Password') : '',
+                'error_message' => match (true) {
+                    $e->retryAfter > 0    => __('Too many attempts. Try again later.'),
+                    $e->incorrectPassword => __('Incorrect Password'),
+                    default              => '',
+                },
             ],
-            $e->incorrectPassword ? Response::HTTP_UNPROCESSABLE_ENTITY : Response::HTTP_OK
+            match (true) {
+                $e->retryAfter > 0    => Response::HTTP_TOO_MANY_REQUESTS,
+                $e->incorrectPassword => Response::HTTP_UNPROCESSABLE_ENTITY,
+                default              => Response::HTTP_OK,
+            }
         );
     }
 

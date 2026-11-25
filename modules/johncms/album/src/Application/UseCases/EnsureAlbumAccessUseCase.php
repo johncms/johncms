@@ -6,6 +6,9 @@ namespace Johncms\Modules\Album\Application\UseCases;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
+use Johncms\Auth\Password\PasswordHasherInterface;
+use Johncms\Auth\Throttling\LoginThrottleInterface;
+use Johncms\Http\Environment;
 use Johncms\Http\Session;
 use Johncms\Modules\Album\Application\Exceptions\AlbumAccessDeniedException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPasswordRequiredException;
@@ -22,6 +25,9 @@ final readonly class EnsureAlbumAccessUseCase
         private CurrentUser $currentUser,
         private Session $session,
         private AccessCheckerInterface $accessChecker,
+        private PasswordHasherInterface $hasher,
+        private LoginThrottleInterface $throttle,
+        private Environment $environment,
     ) {
     }
 
@@ -56,12 +62,25 @@ final readonly class EnsureAlbumAccessUseCase
             // Only a locked password-protected album needs a password check.
         }
 
-        if ($album->password === null || $album->password === '' || ! hash_equals($album->password, trim($submittedPassword))) {
+        $memberKey = 'album.unlock.member:' . $this->currentUser->id() . ':' . $album->id;
+        $ipKey = 'album.unlock.ip:' . $this->environment->getClientInfo()->ip;
+        $retryAfter = max($this->throttle->retryAfter($memberKey), $this->throttle->retryAfter($ipKey));
+        if ($retryAfter > 0) {
+            throw new AlbumPasswordRequiredException($album->id, $album->user_id, false, $retryAfter);
+        }
+
+        $storedHash = $album->password;
+        if ($storedHash === null || ! $this->hasher->verify(trim($submittedPassword), $storedHash)) {
+            $this->throttle->registerFailure($memberKey);
+            $this->throttle->registerFailure($ipKey);
+
             throw new AlbumPasswordRequiredException($album->id, $album->user_id, true);
         }
 
+        // A successful unlock does not erase guesses made from this address on other albums.
+        $this->throttle->clear($memberKey);
         $unlocks = $this->unlocks();
-        $unlocks[$album->id] = $this->fingerprint($album->password);
+        $unlocks[$album->id] = $this->fingerprint($storedHash);
         $this->session->set(self::SESSION_KEY, $unlocks);
     }
 
@@ -83,9 +102,9 @@ final readonly class EnsureAlbumAccessUseCase
             && hash_equals($this->fingerprint($album->password), $unlocked);
     }
 
-    private function fingerprint(string $storedPassword): string
+    private function fingerprint(string $storedHash): string
     {
-        return hash('sha256', $this->currentUser->id() . ':' . $storedPassword);
+        return hash('sha256', $this->currentUser->id() . ':' . $storedHash);
     }
 
     /** @return array<int, mixed> */

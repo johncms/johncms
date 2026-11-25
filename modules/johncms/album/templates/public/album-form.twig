@@ -4,7 +4,8 @@
     @param string action_url
     @param string back_url
     @param string error_message
-    @param array  form_data     name, description, password, access
+    @param array  form_data     name, description, access
+    @var keeps_password bool
 #}
 {% extends '@theme/layouts/default.twig' %}
 
@@ -16,7 +17,7 @@
         {% endif %}
         <div class="form-group">
             <label for="name">{{ __('Title') }}</label>
-            <input type="text" class="form-control" id="name" name="name" value="{{ form_data.name|default('') }}" minlength="3" maxlength="200" required>
+            <input type="text" class="form-control" id="name" name="name" value="{{ form_data.name|default('') }}" minlength="2" maxlength="150" required>
         </div>
         <div class="form-group">
             <label for="description">{{ __('Description') }}</label>
@@ -24,7 +25,10 @@
         </div>
         <div class="form-group">
             <label for="password">{{ __('Password') }}</label>
-            <input type="text" class="form-control" id="password" name="password" value="{{ form_data.password|default('') }}">
+            <input type="password" class="form-control" id="password" name="password" autocomplete="new-password">
+            {% if keeps_password %}
+                <div class="form-text">{{ __('Leave blank to keep the current password.') }}</div>
+            {% endif %}
         </div>
 
         <h3>{{ __('Access') }}</h3>

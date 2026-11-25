@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Album\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
+use Johncms\Http\Request;
+use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Album\Application\DTO\EditAlbumContextDTO;
 use Johncms\Modules\Album\Application\DTO\SaveAlbumCommand;
 use Johncms\Modules\Album\Application\Exceptions\AlbumEditForbiddenException;
@@ -13,9 +15,8 @@ use Johncms\Modules\Album\Application\Exceptions\AlbumOwnerNotFoundException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumValidationException;
 use Johncms\Modules\Album\Application\UseCases\GetEditAlbumContextUseCase;
 use Johncms\Modules\Album\Application\UseCases\SaveAlbumUseCase;
+use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\NavChain;
-use Johncms\Http\Request;
-use Johncms\Http\View\ViewResponse;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class EditAlbumController
@@ -94,7 +95,7 @@ final readonly class EditAlbumController
         try {
             return $this->getContextUseCase->forCreate($id);
         } catch (AlbumOwnerNotFoundException $e) {
-            return $this->renderError($e->getMessage());
+            return $this->renderError($e->getMessage(), Response::HTTP_NOT_FOUND);
         } catch (AlbumEditForbiddenException $e) {
             return $this->renderError($e->getMessage(), 403);
         }
@@ -105,7 +106,7 @@ final readonly class EditAlbumController
         try {
             return $this->getContextUseCase->forEdit($al);
         } catch (AlbumNotFoundException $e) {
-            return $this->renderError($e->getMessage());
+            return $this->renderError($e->getMessage(), Response::HTTP_NOT_FOUND);
         } catch (AlbumEditForbiddenException $e) {
             return $this->renderError($e->getMessage(), 403);
         }
@@ -122,20 +123,19 @@ final readonly class EditAlbumController
     }
 
     /**
-     * @return array{name: string, description: string, password: string, access: int}
+     * @return array{name: string, description: string, access: int}
      */
     private function emptyFormData(): array
     {
         return [
             'name'        => '',
             'description' => '',
-            'password'    => '',
-            'access'      => 4,
+            'access'      => AlbumAccess::Public->value,
         ];
     }
 
     /**
-     * @return array{name: string, description: string, password: string, access: int}
+     * @return array{name: string, description: string, access: int}
      */
     private function formDataFromAlbum(EditAlbumContextDTO $context): array
     {
@@ -144,13 +144,12 @@ final readonly class EditAlbumController
         return [
             'name'        => $album->name,
             'description' => $album->description,
-            'password'    => (string) $album->password,
-            'access'      => (int) $album->access,
+            'access'      => AlbumAccess::fromStored($album->access)->value,
         ];
     }
 
     /**
-     * @param array{name: string, description: string, password: string, access: int} $formData
+     * @param array{name: string, description: string, access: int} $formData
      * @param list<string> $errors
      */
     private function renderForm(EditAlbumContextDTO $context, array $formData, array $errors): ViewResponse
@@ -171,14 +170,16 @@ final readonly class EditAlbumController
         return new ViewResponse(
             '@album/public/album-form.twig',
             [
-                'title'         => $title,
-                'page_title'    => $title,
-                'error_message' => $errors,
-                'action_url'    => $actionUrl,
-                'back_url'      => '/album/user/' . $context->ownerId,
-                'form_data'     => $formData,
-                'field_height'  => $this->currentUser->user()->config->fieldHeight,
-            ]
+                'title'          => $title,
+                'page_title'     => $title,
+                'error_message'  => $errors,
+                'action_url'     => $actionUrl,
+                'back_url'       => '/album/user/' . $context->ownerId,
+                'form_data'      => $formData,
+                'field_height'   => $this->currentUser->user()->config->fieldHeight,
+                'keeps_password' => $context->album?->access === AlbumAccess::Password->value && ! empty($context->album->password),
+            ],
+            $errors === [] ? Response::HTTP_OK : Response::HTTP_UNPROCESSABLE_ENTITY
         );
     }
 
@@ -187,7 +188,7 @@ final readonly class EditAlbumController
         return $context->isEdit() ? __('Edit Album') : __('Create Album');
     }
 
-    private function renderError(string $message, int $status = 200): ViewResponse
+    private function renderError(string $message, int $status): ViewResponse
     {
         return new ViewResponse(
             '@theme/pages/result.twig',

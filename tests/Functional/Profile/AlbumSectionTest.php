@@ -51,7 +51,9 @@ final class AlbumSectionTest extends FunctionalTestCase
         $owner = FunctionalUserFactory::create();
         $visitor = FunctionalUserFactory::create();
         $album = Fixture::insert('cms_album_cat', [
-            'user_id' => $owner->id, 'access' => AlbumAccess::Password->value, 'password' => 'preview-test-password',
+            'user_id' => $owner->id,
+            'access' => AlbumAccess::Password->value,
+            'password' => password_hash('preview-test-password', PASSWORD_DEFAULT),
         ]);
         $cookies = $this->actingAs($visitor);
         $albumUrl = '/album/' . $album;

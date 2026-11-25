@@ -14,6 +14,7 @@ namespace Johncms\Modules\Album\Install;
 
 use Gettext\TranslatorFunctions;
 use Illuminate\Database\Capsule\Manager as Capsule;
+use Johncms\Auth\Password\PasswordHasherInterface;
 use Johncms\Image\ImageProcessorInterface;
 use Johncms\Modules\Album\Infrastructure\Storage\AlbumPhotoStorage;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
@@ -106,7 +107,7 @@ class Installer extends \Johncms\Modules\Installer
                 'name'        => d__('album', 'Password-protected album'),
                 'description' => d__('album', 'An album protected by a password (password: demo)'),
                 'access'      => AlbumAccess::Password,
-                'password'    => 'demo',
+                'password'    => di(PasswordHasherInterface::class)->hash('demo'),
                 'photos'      => [
                     ['id' => 8, 'file' => 'terbe_rezso-squirrel-10357949_640.jpg', 'description' => d__('album', 'A password-protected photo'), 'vote_plus' => 1, 'vote_minus' => 0, 'views' => 7],
                 ],

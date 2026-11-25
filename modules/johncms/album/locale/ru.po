@@ -608,3 +608,9 @@ msgstr[2] "%d фото в открытых альбомах"
 
 msgid "Close access"
 msgstr "Закрыть доступ"
+
+msgid "Too many attempts. Try again later."
+msgstr "Слишком много попыток. Попробуйте позже."
+
+msgid "Leave blank to keep the current password."
+msgstr "Оставьте поле пустым, чтобы сохранить текущий пароль."

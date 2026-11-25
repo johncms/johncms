@@ -25,13 +25,13 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:37
 #: modules/johncms/album/src/Application/Controllers/DownloadPhotoController.php:44
 #: modules/johncms/album/src/Application/Controllers/DownloadPhotoController.php:48
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:163
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:195
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:162
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:196
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:65
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:61
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:65
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:99
-#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:118
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:126
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:61
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:89
 #: modules/johncms/album/src/Application/Controllers/SortAlbumController.php:67
@@ -48,7 +48,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:69
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:39
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:38
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:164
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:163
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:66
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:62
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:67
@@ -62,7 +62,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:69
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:39
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:38
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:164
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:163
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:66
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:62
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:67
@@ -108,7 +108,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:48
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:29
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:36
-#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:45
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:50
 msgid "Wrong data"
 msgstr ""
 
@@ -120,19 +120,19 @@ msgstr ""
 msgid "File does not exist"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:86
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:87
 msgid "Album successfully changed"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:86
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:87
 msgid "Album successfully created"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:187
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 msgid "Edit Album"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:187
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 #: modules/johncms/album/templates/public/list.twig:17
 msgid "Create Album"
 msgstr ""
@@ -180,13 +180,18 @@ msgstr ""
 msgid "Album List"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:107
-#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:97
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:108
+#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:98
+msgid "Too many attempts. Try again later."
+msgstr ""
+
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:109
+#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:99
 msgid "Incorrect Password"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:60
-#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:108
+#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:116
 #: modules/johncms/album/templates/public/components/profile-preview.twig:4
 msgid "View photo"
 msgstr ""
@@ -258,27 +263,27 @@ msgstr[0] ""
 msgid "Photo added to the profile"
 msgstr ""
 
-#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:35
-#: modules/johncms/album/templates/public/album-form.twig:18
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:38
+#: modules/johncms/album/templates/public/album-form.twig:19
 msgid "Title"
 msgstr ""
 
-#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:35
-#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:41
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:38
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:45
 msgid "Invalid length"
 msgstr ""
 
-#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:39
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:43
 msgid "You have not entered password"
 msgstr ""
 
-#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:41
-#: modules/johncms/album/templates/public/album-form.twig:26
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:45
+#: modules/johncms/album/templates/public/album-form.twig:27
 #: modules/johncms/album/templates/public/enter-password.twig:15
 msgid "Password"
 msgstr ""
 
-#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:50
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:55
 msgid "The album already exists"
 msgstr ""
 
@@ -323,91 +328,91 @@ msgstr ""
 msgid "Unread Comments"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:59
+#: modules/johncms/album/src/Install/Installer.php:60
 msgid "Nature"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:60
+#: modules/johncms/album/src/Install/Installer.php:61
 msgid "Landscapes and nature views"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:64
+#: modules/johncms/album/src/Install/Installer.php:65
 msgid "A mountain lake surrounded by peaks"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:65
+#: modules/johncms/album/src/Install/Installer.php:66
 msgid "A tiny bird chick in the grass"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:71
+#: modules/johncms/album/src/Install/Installer.php:72
 msgid "Animals"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:72
+#: modules/johncms/album/src/Install/Installer.php:73
 msgid "Photos of animals and insects"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:76
+#: modules/johncms/album/src/Install/Installer.php:77
 msgid "A bright rooster in close-up"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:77
+#: modules/johncms/album/src/Install/Installer.php:78
 msgid "A red squirrel on a tree branch"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:83
+#: modules/johncms/album/src/Install/Installer.php:84
 msgid "My photos"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:84
+#: modules/johncms/album/src/Install/Installer.php:85
 msgid "A personal collection of favorite shots"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:88
+#: modules/johncms/album/src/Install/Installer.php:89
 msgid "A butterfly on a flower"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:89
+#: modules/johncms/album/src/Install/Installer.php:90
 msgid "A grasshopper on a plant"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:95
+#: modules/johncms/album/src/Install/Installer.php:96
 msgid "Private album"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:96
+#: modules/johncms/album/src/Install/Installer.php:97
 msgid "A private album visible to its owner only"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:100
+#: modules/johncms/album/src/Install/Installer.php:101
 msgid "A shot from a private album"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:106
+#: modules/johncms/album/src/Install/Installer.php:107
 msgid "Password-protected album"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:107
+#: modules/johncms/album/src/Install/Installer.php:108
 msgid "An album protected by a password (password: demo)"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:111
+#: modules/johncms/album/src/Install/Installer.php:112
 msgid "A password-protected photo"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:221
+#: modules/johncms/album/src/Install/Installer.php:222
 msgid "A beautiful lake, such an atmospheric shot!"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:222
+#: modules/johncms/album/src/Install/Installer.php:223
 msgid "I would love to visit this place."
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:223
+#: modules/johncms/album/src/Install/Installer.php:224
 msgid "Great shot of the squirrel!"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:224
+#: modules/johncms/album/src/Install/Installer.php:225
 msgid "A lovely butterfly."
 msgstr ""
 
@@ -420,19 +425,19 @@ msgid "Allowed format image JPG, JPEG, PNG, GIF<br>File size should not exceed %
 msgstr ""
 
 #: modules/johncms/album/templates/public/add-photo.twig:29
-#: modules/johncms/album/templates/public/album-form.twig:22
+#: modules/johncms/album/templates/public/album-form.twig:23
 #: modules/johncms/album/templates/public/edit-photo.twig:20
 msgid "Description"
 msgstr ""
 
 #: modules/johncms/album/templates/public/add-photo.twig:33
-#: modules/johncms/album/templates/public/album-form.twig:47
+#: modules/johncms/album/templates/public/album-form.twig:51
 #: modules/johncms/album/templates/public/edit-photo.twig:24
 msgid "Save"
 msgstr ""
 
 #: modules/johncms/album/templates/public/add-photo.twig:34
-#: modules/johncms/album/templates/public/album-form.twig:48
+#: modules/johncms/album/templates/public/album-form.twig:52
 #: modules/johncms/album/templates/public/confirm-delete.twig:19
 #: modules/johncms/album/templates/public/edit-photo.twig:25
 #: modules/johncms/album/templates/public/enter-password.twig:26
@@ -441,18 +446,22 @@ msgid "Cancel"
 msgstr ""
 
 #: modules/johncms/album/templates/public/album-form.twig:30
+msgid "Leave blank to keep the current password."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:34
 msgid "Access"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:35
+#: modules/johncms/album/templates/public/album-form.twig:39
 msgid "Everyone"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:39
+#: modules/johncms/album/templates/public/album-form.twig:43
 msgid "With Password"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:43
+#: modules/johncms/album/templates/public/album-form.twig:47
 msgid "Only for me"
 msgstr ""
 

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Application\UseCases;
 
+use Johncms\Auth\Password\PasswordHasherInterface;
 use Johncms\Modules\Album\Application\DTO\EditAlbumContextDTO;
 use Johncms\Modules\Album\Application\DTO\SaveAlbumCommand;
 use Johncms\Modules\Album\Application\Exceptions\AlbumValidationException;
@@ -18,6 +19,7 @@ final readonly class SaveAlbumUseCase
         private AlbumRepositoryInterface $albumRepository,
         private AlbumPhotoRepositoryInterface $photoRepository,
         private RecentPublicPhotos $recentPhotos,
+        private PasswordHasherInterface $hasher,
     ) {
     }
 
@@ -27,6 +29,7 @@ final readonly class SaveAlbumUseCase
         $description = mb_substr(trim($command->description), 0, 500);
         $password = trim($command->password);
         $access = $command->access;
+        $savedHash = $context->album?->access === AlbumAccess::Password->value ? $context->album->password : null;
 
         $errors = [];
 
@@ -35,10 +38,12 @@ final readonly class SaveAlbumUseCase
             $errors[] = __('Title') . ': ' . __('Invalid length');
         }
 
-        if ($access === AlbumAccess::Password->value && $password === '') {
-            $errors[] = __('You have not entered password');
-        } elseif (($access === AlbumAccess::Password->value && mb_strlen($password) < 3) || mb_strlen($password) > 15) {
-            $errors[] = __('Password') . ': ' . __('Invalid length');
+        if ($access === AlbumAccess::Password->value) {
+            if ($password === '' && ($savedHash === null || $savedHash === '')) {
+                $errors[] = __('You have not entered password');
+            } elseif ($password !== '' && (mb_strlen($password) < 3 || mb_strlen($password) > 15 || str_contains($password, "\0"))) {
+                $errors[] = __('Password') . ': ' . __('Invalid length');
+            }
         }
 
         if (AlbumAccess::tryFrom($access) === null) {
@@ -54,12 +59,16 @@ final readonly class SaveAlbumUseCase
             throw new AlbumValidationException($errors);
         }
 
+        $hash = $access === AlbumAccess::Password->value
+            ? ($password === '' ? $savedHash : $this->hasher->hash($password))
+            : null;
+
         if ($context->isEdit()) {
             $album = $context->album;
             $publicAccessChanged = ($album->access === AlbumAccess::Public->value) !== ($access === AlbumAccess::Public->value);
             // Cascade the album access level to all of its photos.
             $this->photoRepository->setAccessForAlbum($album->id, $access);
-            $this->albumRepository->update($album, $name, $description, $password, $access);
+            $this->albumRepository->update($album, $name, $description, $hash, $access);
             if ($publicAccessChanged) {
                 $this->recentPhotos->invalidate();
             }
@@ -67,6 +76,6 @@ final readonly class SaveAlbumUseCase
             return;
         }
 
-        $this->albumRepository->create($context->ownerId, $name, $description, $password, $access);
+        $this->albumRepository->create($context->ownerId, $name, $description, $hash, $access);
     }
 }
