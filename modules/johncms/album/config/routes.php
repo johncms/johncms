@@ -20,6 +20,7 @@ use Johncms\Modules\Album\Application\Controllers\UserAlbumsController;
 use Johncms\Modules\Album\Application\Controllers\UsersListController;
 use Johncms\Modules\Album\Application\Controllers\VotePhotoController;
 use Johncms\Modules\Album\Application\Middlewares\AuthorizedUserMiddleware;
+use Johncms\Modules\Album\Application\Middlewares\AlbumCommentReadMiddleware;
 use Johncms\Router\RouteCollection;
 use Johncms\Comments\CommentRoutes;
 use Johncms\Modules\Album\Application\Comments\AlbumCommentSubject;
@@ -88,7 +89,11 @@ return static function (RouteCollection $router): void {
             ->addMiddleware(RequireConfirmationMiddleware::class);
 
         // The discussion of a photo: the comments of the core, under the address it always had.
-        CommentRoutes::register($r, '/album/photo/{id:number}/comments', AlbumCommentSubject::TYPE, 'album.photo.comments');
+        $r->group('', static function (RouteCollection $comments): void {
+            CommentRoutes::register($comments, '/album/photo/{id:number}/comments', AlbumCommentSubject::TYPE, 'album.photo.comments');
+        })
+            ->addMiddleware(AlbumCommentReadMiddleware::class)
+            ->addMiddleware(AuthorizedUserMiddleware::class);
 
         // Single photo viewer (POST handles the password form for protected albums).
         $r->map(['GET', 'POST'], '/album/photo/{img:number}', ShowPhotoController::class)->name('album.photo');

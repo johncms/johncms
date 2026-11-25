@@ -106,7 +106,8 @@ final class SystemNotificationsTest extends FunctionalTestCase
     public function testTheUnreadCommentsOnThePhotosOfAMemberAreCounted(): void
     {
         $member = FunctionalUserFactory::create();
-        Fixture::insert('cms_album_files', ['user_id' => $member->id, 'unread_comments' => 1]);
+        $album = Fixture::insert('cms_album_cat', ['user_id' => $member->id, 'access' => 4]);
+        Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $member->id, 'unread_comments' => 1]);
 
         $page = $this->notificationsOf($member);
 

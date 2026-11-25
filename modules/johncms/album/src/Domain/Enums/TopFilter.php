@@ -59,6 +59,11 @@ enum TopFilter
         return $this === self::MyComments;
     }
 
+    public function dependsOnComments(): bool
+    {
+        return in_array($this, [self::RecentComments, self::Comments, self::MyComments], true);
+    }
+
     public static function fromSlug(?string $slug): self
     {
         return match ($slug) {

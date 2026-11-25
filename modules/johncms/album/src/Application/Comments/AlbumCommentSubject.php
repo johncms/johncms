@@ -10,8 +10,10 @@ use Johncms\Comments\CommentSubjectDTO;
 use Johncms\Comments\CommentSubjectInterface;
 use Johncms\Modules\Album\Application\Exceptions\AlbumAccessDeniedException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPasswordRequiredException;
+use Johncms\Modules\Album\Application\Services\AlbumDiscussionAccess;
 use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Modules\Album\Application\UseCases\EnsureAlbumAccessUseCase;
+use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 
 /**
@@ -30,6 +32,7 @@ final readonly class AlbumCommentSubject implements CommentSubjectInterface
         private EnsureAlbumAccessUseCase $ensureAccess,
         private CurrentUser $currentUser,
         private AccessCheckerInterface $access,
+        private AlbumDiscussionAccess $discussion,
     ) {
     }
 
@@ -40,6 +43,10 @@ final readonly class AlbumCommentSubject implements CommentSubjectInterface
 
     public function find(int $id): ?CommentSubjectDTO
     {
+        if (! $this->discussion->allowsReading()) {
+            return null;
+        }
+
         $photo = $this->photos->findById($id);
         if ($photo === null || $photo->album === null) {
             return null;
@@ -51,6 +58,11 @@ final readonly class AlbumCommentSubject implements CommentSubjectInterface
             return null;
         }
 
+        return $this->forAccessiblePhoto($photo);
+    }
+
+    public function forAccessiblePhoto(AlbumPhoto $photo): CommentSubjectDTO
+    {
         $ownerId = $photo->user_id;
         $url = '/album/photo/' . $photo->id;
 
@@ -63,6 +75,7 @@ final readonly class AlbumCommentSubject implements CommentSubjectInterface
             ownerId: $ownerId,
             open: $photo->comments,
             ownerCanDelete: true,
+            embeddedIn: $url,
             breadcrumbs: [
                 ['name' => d__('album', 'Albums'), 'url' => '/album'],
                 [

@@ -7,6 +7,7 @@ namespace Tests\Functional\Comments;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Database\ConnectionInterface;
 use Johncms\Database\Schema\SchemaInterface;
+use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Users\User;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
@@ -36,7 +37,9 @@ final class AlbumDiscussionTest extends FunctionalTestCase
         self::assertSame(1, (int) Capsule::table('cms_album_files')->where('id', $this->photoId)->value('unread_comments'));
         self::assertSame(1, (int) Capsule::table('cms_album_files')->where('id', $this->photoId)->value('comm_count'));
 
-        $this->handleRequest($this->url(), cookies: $this->actingAs($this->owner));
+        $redirect = $this->handleRequest($this->url(), cookies: $this->actingAs($this->owner));
+        self::assertSame('/album/photo/' . $this->photoId . '#comments', $redirect->headers->get('Location'));
+        $this->handleRequest('/album/photo/' . $this->photoId, cookies: $this->actingAs($this->owner));
 
         self::assertSame(0, (int) Capsule::table('cms_album_files')->where('id', $this->photoId)->value('unread_comments'));
     }
@@ -57,6 +60,69 @@ final class AlbumDiscussionTest extends FunctionalTestCase
         $response = $this->handleRequest('/album/photo/' . $private . '/comments', cookies: $this->actingAs(FunctionalUserFactory::create()));
 
         self::assertSame(Response::HTTP_NOT_FOUND, $response->getStatusCode());
+    }
+
+    public function testDisabledDiscussionsAreHiddenAcrossTheModule(): void
+    {
+        $owner = $this->actingAs($this->owner);
+        $reader = FunctionalUserFactory::createWithPermissions([AlbumPermissions::COMMENTS_ALWAYS_VIEW]);
+        $photoUrl = '/album/photo/' . $this->photoId;
+        $this->comment($reader->id);
+
+        $this->withConfig(['johncms' => ['mod_down_comm' => false]], function () use ($owner, $reader, $photoUrl): void {
+            $index = (string) $this->handleRequest('/album', cookies: $owner)->getContent();
+            self::assertStringNotContainsString('/album/top/recent-comments', $index);
+            $page = (string) $this->handleRequest($photoUrl, cookies: $owner)->getContent();
+            self::assertStringNotContainsString('id="comments"', $page);
+            self::assertSame(404, $this->handleRequest($this->url(), cookies: $owner)->getStatusCode());
+            self::assertSame(404, $this->handleRequest('/album/top/recent-comments', cookies: $owner)->getStatusCode());
+
+            $page = (string) $this->handleRequest($photoUrl, cookies: $this->actingAs($reader))->getContent();
+            self::assertStringContainsString('id="comments"', $page);
+            self::assertStringContainsString('A comment', $page);
+        });
+    }
+
+    public function testCommentPermalinkReturnsFromPasswordPromptToTheCommentPage(): void
+    {
+        $photo = $this->photo(2, 'album-password');
+        $viewer = FunctionalUserFactory::create();
+        $cookies = $this->actingAs($viewer);
+        $perPage = $viewer->config->kmess;
+        for ($i = 0; $i < $perPage; $i++) {
+            $this->comment($viewer->id, $photo);
+        }
+        $comment = $this->comment($viewer->id, $photo);
+
+        $url = '/album/photo/' . $photo;
+        $permalink = $url . '/comments/comment/' . $comment;
+        $unlockUrl = $url . '?comment=' . $comment;
+        $response = $this->handleRequest($permalink, cookies: $cookies);
+        self::assertSame($unlockUrl, $response->headers->get('Location'));
+        self::assertStringContainsString('action="' . $unlockUrl . '"', (string) $this->handleRequest($unlockUrl, cookies: $cookies)->getContent());
+
+        $wrong = $this->handleRequest(
+            uri: $unlockUrl,
+            method: 'POST',
+            parameters: $this->withCsrfToken(['password' => 'wrong']),
+            cookies: $cookies,
+        );
+        self::assertSame(422, $wrong->getStatusCode());
+        $right = $this->handleRequest(
+            uri: $unlockUrl,
+            method: 'POST',
+            parameters: $this->withCsrfToken(['password' => 'album-password']),
+            cookies: $cookies,
+        );
+        self::assertSame(303, $right->getStatusCode());
+        self::assertSame($unlockUrl, $right->headers->get('Location'));
+        self::assertSame($permalink, $this->handleRequest($unlockUrl, cookies: $cookies)->headers->get('Location'));
+        self::assertSame($url . '?page=2#comment-' . $comment, $this->handleRequest($permalink, cookies: $cookies)->headers->get('Location'));
+        $page = $this->handleRequest($url . '?page=2', cookies: $cookies);
+        self::assertStringContainsString('id="comment-' . $comment . '"', (string) $page->getContent());
+
+        $otherComment = $this->comment($viewer->id);
+        self::assertSame(404, $this->handleRequest($url . '/comments/comment/' . $otherComment, cookies: $cookies)->getStatusCode());
     }
 
     public function testTheOwnerOnTheirIgnoreListKeepsTheIgnoredOut(): void
@@ -117,9 +183,14 @@ final class AlbumDiscussionTest extends FunctionalTestCase
         return '/album/photo/' . $this->photoId . '/comments';
     }
 
-    private function photo(int $access): int
+    private function photo(int $access, ?string $password = null): int
     {
-        $albumId = Fixture::insert('cms_album_cat', ['user_id' => $this->owner->id, 'name' => 'An album', 'access' => $access]);
+        $albumId = Fixture::insert('cms_album_cat', [
+            'user_id'  => $this->owner->id,
+            'name'     => 'An album',
+            'access'   => $access,
+            'password' => $password !== null ? password_hash($password, PASSWORD_DEFAULT) : null,
+        ]);
 
         return Fixture::insert('cms_album_files', [
             'user_id'  => $this->owner->id,
@@ -130,11 +201,11 @@ final class AlbumDiscussionTest extends FunctionalTestCase
         ]);
     }
 
-    private function comment(int $userId): int
+    private function comment(int $userId, ?int $photo = null): int
     {
         return Fixture::insert('comments', [
             'subject_type' => 'album',
-            'subject_id'   => $this->photoId,
+            'subject_id'   => $photo ?? $this->photoId,
             'user_id'      => $userId,
             'text'         => '<p>A comment</p>',
             'author_name'  => 'Author',

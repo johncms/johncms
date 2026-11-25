@@ -6,6 +6,7 @@
     @var photo_position int
     @var previous_url string|null
     @var next_url string|null
+    @var discussion array|null
     @param string   success_message
     @param string   album_url
     @param string   album_list_url
@@ -61,7 +62,7 @@
                 <svg class="icon download-button-icon me-1">
                     <use xlink:href="{{ asset('icons/sprite.svg') }}#forum"/>
                 </svg>
-                <a href="{{ photo.commentsUrl }}">{{ __('Comments') }}</a> ({{ photo.commCount }})
+                <a href="#comments">{{ __('Comments') }}</a> ({{ photo.commCount }})
             </div>
         {% endif %}
 
@@ -101,6 +102,10 @@
         <span>{{ __('%d of %d')|format(photo_position, total) }}</span>
         {% if next_url %}<a href="{{ next_url }}" rel="next">{{ __('Next') }}</a>{% endif %}
     </nav>
+
+    {% if discussion is not null %}
+        {% include '@theme/components/comments/discussion.twig' with discussion only %}
+    {% endif %}
 
     <div class="mt-2">
         <a href="{{ album_url }}">{{ __('Back') }}</a><br>

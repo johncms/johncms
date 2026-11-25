@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Application\Controllers;
 
+use Johncms\Modules\Album\Application\Services\AlbumDiscussionAccess;
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Album\Application\UseCases\GetAlbumIndexUseCase;
@@ -15,6 +16,7 @@ final readonly class AlbumIndexController
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private GetAlbumIndexUseCase $getAlbumIndexUseCase,
+        private AlbumDiscussionAccess $discussion,
     ) {
     }
 
@@ -32,6 +34,7 @@ final readonly class AlbumIndexController
                 'page_title'    => $title,
                 'data'          => $data,
                 'my_albums_url' => '/album/user/' . $this->currentUser->id(),
+                'show_discussion' => $this->discussion->allowsReading(),
             ]
         );
     }

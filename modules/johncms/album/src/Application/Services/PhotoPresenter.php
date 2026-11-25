@@ -23,11 +23,14 @@ final readonly class PhotoPresenter
         private DateFormatterInterface $dateFormatter,
         private SmiliesRendererInterface $smiliesRenderer,
         private AlbumPhotoStorageInterface $photos,
+        private AlbumDiscussionAccess $discussion,
     ) {
     }
 
     public function present(AlbumPhoto $photo): PhotoViewDTO
     {
+        $showDiscussion = $this->discussion->allowsReading();
+
         return new PhotoViewDTO(
             id: $photo->id,
             userName: $photo->user->name ?? '',
@@ -37,8 +40,8 @@ final readonly class PhotoPresenter
             detailUrl: '/album/photo/' . $photo->id,
             userAlbumsUrl: '/album/user/' . $photo->user_id,
             userAlbumUrl: '/album/' . $photo->album_id,
-            commentsUrl: '/album/photo/' . $photo->id . '/comments',
-            commCount: $photo->comm_count,
+            commentsUrl: $showDiscussion ? '/album/photo/' . $photo->id . '/comments' : '',
+            commCount: $showDiscussion ? $photo->comm_count : 0,
             views: $photo->views,
         );
     }

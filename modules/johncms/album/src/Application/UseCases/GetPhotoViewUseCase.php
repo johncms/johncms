@@ -4,12 +4,11 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Application\UseCases;
 
-use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Album\Application\DTO\PhotoPageResultDTO;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
+use Johncms\Modules\Album\Application\Services\AlbumDiscussionAccess;
 use Johncms\Modules\Album\Application\Services\AlbumManagement;
-use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Modules\Album\Application\Services\PhotoPresenter;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
@@ -17,7 +16,7 @@ use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 final readonly class GetPhotoViewUseCase
 {
     public function __construct(
-        private AccessCheckerInterface $accessChecker,
+        private AlbumDiscussionAccess $discussion,
         private AlbumPhotoRepositoryInterface $photoRepository,
         private EnsureAlbumAccessUseCase $ensureAccess,
         private EnsureVoteAccessUseCase $voteAccess,
@@ -27,23 +26,21 @@ final readonly class GetPhotoViewUseCase
     ) {
     }
 
-    public function execute(int $photoId): PhotoPageResultDTO
+    public function execute(AlbumPhoto $photo): PhotoPageResultDTO
     {
-        $photo = $this->loadPhoto($photoId);
         $album = $photo->album;
-        $this->ensureAccess->execute($album);
 
         $detail = $this->photoPresenter->presentDetail(
             $photo,
             $this->voteAccess->canVote($photo),
-            $this->commentsEnabled(),
+            $this->discussion->allowsReading(),
             $this->management->allows($album->user_id),
             $album->user_id === $this->currentUser->id(),
         );
 
-        $neighbors = $this->photoRepository->neighbors($album->id, $photoId);
+        $neighbors = $this->photoRepository->neighbors($album->id, $photo->id);
         $total = $this->photoRepository->countByAlbum($album->id);
-        $position = $this->photoRepository->countPhotosAfter($album->id, $photoId) + 1;
+        $position = $this->photoRepository->countPhotosAfter($album->id, $photo->id) + 1;
 
         // The displayed counter carries the value before this visitor's first view.
         $this->photoRepository->recordView($this->currentUser->id(), $photo->id, time());
@@ -64,6 +61,14 @@ final readonly class GetPhotoViewUseCase
         $this->ensureAccess->unlock($this->loadPhoto($photoId)->album, $password);
     }
 
+    public function findAccessiblePhoto(int $photoId): AlbumPhoto
+    {
+        $photo = $this->loadPhoto($photoId);
+        $this->ensureAccess->execute($photo->album);
+
+        return $photo;
+    }
+
     private function loadPhoto(int $photoId): AlbumPhoto
     {
         $photo = $this->photoRepository->findById($photoId);
@@ -72,18 +77,5 @@ final readonly class GetPhotoViewUseCase
         }
 
         return $photo;
-    }
-
-    /**
-     * The comments of the photos are switched by the setting of the downloads, which is where
-     * this module took them from. The setting stays where it is; who may read them past it is
-     * the permission.
-     */
-    private function commentsEnabled(): bool
-    {
-        $config = config('johncms');
-
-        return ! empty($config['mod_down_comm'])
-            || $this->accessChecker->allows(AlbumPermissions::COMMENTS_ALWAYS_VIEW);
     }
 }

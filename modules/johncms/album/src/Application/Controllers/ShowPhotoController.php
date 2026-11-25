@@ -5,10 +5,15 @@ declare(strict_types=1);
 namespace Johncms\Modules\Album\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
+use Johncms\Comments\Application\CommentDiscussionView;
+use Johncms\Exceptions\PageNotFoundException;
+use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Modules\Album\Application\Comments\AlbumCommentSubject;
 use Johncms\Modules\Album\Application\Exceptions\AlbumAccessDeniedException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPasswordRequiredException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
 use Johncms\Modules\Album\Application\Services\AlbumMessages;
+use Johncms\Modules\Album\Application\Services\AlbumDiscussionAccess;
 use Johncms\Modules\Album\Application\UseCases\GetPhotoViewUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Request;
@@ -23,6 +28,10 @@ final readonly class ShowPhotoController
         private CurrentUser $currentUser,
         private GetPhotoViewUseCase $useCase,
         private AlbumMessages $messages,
+        private AlbumDiscussionAccess $discussionAccess,
+        private AlbumCommentSubject $commentSubject,
+        private CommentDiscussionView $discussion,
+        private PaginationGuard $paginationGuard,
     ) {
     }
 
@@ -30,8 +39,14 @@ final readonly class ShowPhotoController
     {
         $url = '/album/photo/' . $img;
         $commentId = $request->queryInt('comment');
+        $page = $request->queryInt('page', 1);
         if ($commentId > 0) {
+            if (! $this->discussionAccess->allowsReading()) {
+                throw new PageNotFoundException();
+            }
             $url .= '?comment=' . $commentId;
+        } elseif ($page > 1) {
+            $url .= '?page=' . $page;
         }
 
         try {
@@ -41,7 +56,7 @@ final readonly class ShowPhotoController
                 return new RedirectResponse($url, Response::HTTP_SEE_OTHER);
             }
 
-            $result = $this->useCase->execute($img);
+            $albumPhoto = $this->useCase->findAccessiblePhoto($img);
         } catch (AlbumPhotoNotFoundException) {
             return $this->renderResult(__('Wrong data'), Response::HTTP_NOT_FOUND);
         } catch (AlbumAccessDeniedException $e) {
@@ -55,7 +70,30 @@ final readonly class ShowPhotoController
             return $this->renderPasswordForm($url, $e);
         }
 
+        if ($commentId > 0) {
+            return new RedirectResponse('/album/photo/' . $img . '/comments/comment/' . $commentId);
+        }
+
         $title = __('View photo');
+        $discussion = null;
+        if ($this->discussionAccess->allowsReading()) {
+            $subject = $this->commentSubject->forAccessiblePhoto($albumPhoto);
+            $pagination = $this->discussion->pagination($subject);
+            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+            if ($redirectUrl !== null) {
+                return new RedirectResponse($redirectUrl);
+            }
+            $discussion = $this->discussion->data($subject, $pagination) + ['titled' => true];
+        }
+        if ($request->isXmlHttpRequest()) {
+            if ($discussion === null) {
+                throw new PageNotFoundException();
+            }
+
+            return new ViewResponse('@theme/pages/comments-live.twig', ['title' => $title] + $discussion);
+        }
+
+        $result = $this->useCase->execute($albumPhoto);
         $this->navChain->add(__('Albums'), '/album');
         $userAlbumsLabel = $result->ownerId === $this->currentUser->id() ? __('Your albums') : __('User albums');
         $this->navChain->add($userAlbumsLabel, '/album/user/' . $result->ownerId);
@@ -75,6 +113,7 @@ final readonly class ShowPhotoController
                 'photo_position'  => $result->position,
                 'previous_url'    => $result->previousId !== null ? '/album/photo/' . $result->previousId : null,
                 'next_url'        => $result->nextId !== null ? '/album/photo/' . $result->nextId : null,
+                'discussion'      => $discussion,
             ]
         );
     }

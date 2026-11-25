@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Application\CommentFeed;
 
+use Johncms\Modules\Album\Application\Services\AlbumDiscussionAccess;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Comments\Application\CommentsService;
 use Johncms\Comments\Application\DTO\LatestCommentDTO;
@@ -21,6 +22,7 @@ final readonly class AlbumCommentFeedSource implements CommentFeedSourceInterfac
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private CommentsService $comments,
+        private AlbumDiscussionAccess $discussion,
     ) {
     }
 
@@ -40,7 +42,7 @@ final readonly class AlbumCommentFeedSource implements CommentFeedSourceInterfac
 
     private function moderates(): bool
     {
-        return $this->accessChecker->allows(AlbumPermissions::MODERATE);
+        return $this->discussion->allowsReading() && $this->accessChecker->allows(AlbumPermissions::MODERATE);
     }
 
     private function toFeed(LatestCommentDTO $latest): FeedComment

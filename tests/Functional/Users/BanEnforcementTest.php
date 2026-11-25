@@ -242,7 +242,7 @@ final class BanEnforcementTest extends FunctionalTestCase
             ],
             // The discussion of an article is shown under the article.
             'library comment' => [$this->article(), 'form[data-comment-form]'],
-            'photo comment' => ['/album/photo/' . $this->photoOf($member) . '/comments', 'form[data-comment-form]'],
+            'photo comment' => ['/album/photo/' . $this->photoOf($member), 'form[data-comment-form]'],
             'downloads file' => [
                 '/downloads/upload/' . Fixture::insert(
                     'download__category',

@@ -125,8 +125,8 @@ final class ActionsTest extends FunctionalTestCase
         $cookies = $this->actingAs(FunctionalUserFactory::create());
 
         $url = '/album/photo/' . $second;
-        foreach ([$url . '?page=1', $url . '?page=300'] as $request) {
-            $response = $this->handleRequest($request, cookies: $cookies);
+        for ($attempt = 0; $attempt < 2; $attempt++) {
+            $response = $this->handleRequest($url, cookies: $cookies);
             self::assertSame(200, $response->getStatusCode());
             $html = (string) $response->getContent();
             self::assertStringContainsString('Middle fixture', $html);
@@ -134,6 +134,9 @@ final class ActionsTest extends FunctionalTestCase
             self::assertStringContainsString('href="/album/photo/' . $third . '" rel="prev"', $html);
             self::assertStringContainsString('href="/album/photo/' . $first . '" rel="next"', $html);
         }
+        $outOfRange = $this->handleRequest($url . '?page=300', cookies: $cookies);
+        self::assertSame(302, $outOfRange->getStatusCode());
+        self::assertSame($url . '#comments', $outOfRange->headers->get('Location'));
         self::assertSame(1, Capsule::table('cms_album_views')->where('file_id', $second)->count());
         self::assertSame(0, Capsule::table('cms_album_views')->whereIn('file_id', [$first, $third])->count());
     }

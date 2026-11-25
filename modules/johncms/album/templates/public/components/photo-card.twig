@@ -24,14 +24,14 @@
             {% endif %}
         </div>
         <div class="card-footer d-flex justify-content-between">
-            <div>
+            {% if photo.commentsUrl %}
                 <a href="{{ photo.commentsUrl }}" class="text-decoration-none">
                     <svg class="icon download-button-icon" style="margin-top: -2px;">
                         <use xlink:href="{{ asset('icons/sprite.svg') }}#forum"></use>
                     </svg>
                     <span>{{ photo.commCount }}</span>
                 </a>
-            </div>
+            {% endif %}
             <div>
                 <div class="text-muted">
                     <svg class="icon download-button-icon mt-n1">

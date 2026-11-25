@@ -206,7 +206,10 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
 
     public function countWithUnreadComments(int $userId): int
     {
-        return AlbumPhoto::query()->where('user_id', $userId)->where('unread_comments', 1)->count();
+        $query = AlbumPhoto::query();
+        $query->has('album')->where('user_id', $userId)->where('unread_comments', 1);
+
+        return $query->count();
     }
 
     public function setAccessForAlbum(int $albumId, int $access): void

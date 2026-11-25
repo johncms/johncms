@@ -58,10 +58,12 @@ final class CommentsPageTest extends FunctionalTestCase
             ['user_id' => $user->id, 'album_id' => $albumId, 'img_name' => 'photo.jpg', 'access' => 3]
         );
 
-        $this->assertCommentsPageIsRendered(
-            '/album/photo/' . $photoId . '/comments',
-            $this->actingAs($user)
-        );
+        $url = '/album/photo/' . $photoId;
+        $cookies = $this->actingAs($user);
+        $response = $this->handleRequest($url . '/comments', cookies: $cookies);
+        self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
+        self::assertSame($url . '#comments', $response->headers->get('Location'));
+        $this->assertCommentsPageIsRendered($url, $cookies);
     }
 
     public function testArticleCommentsPage(): void

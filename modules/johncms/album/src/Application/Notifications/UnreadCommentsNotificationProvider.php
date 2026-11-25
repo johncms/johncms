@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Application\Notifications;
 
+use Johncms\Modules\Album\Application\Services\AlbumDiscussionAccess;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Notifications\SystemNotification;
@@ -17,11 +18,16 @@ final readonly class UnreadCommentsNotificationProvider implements SystemNotific
     public function __construct(
         private CurrentUser $currentUser,
         private AlbumPhotoRepositoryInterface $photos,
+        private AlbumDiscussionAccess $discussion,
     ) {
     }
 
     public function notifications(): iterable
     {
+        if (! $this->discussion->allowsReading()) {
+            return;
+        }
+
         $count = $this->photos->countWithUnreadComments($this->currentUser->id());
 
         if ($count > 0) {
