@@ -8,6 +8,7 @@ use Johncms\Http\UploadedFileDTO;
 use Johncms\Image\ImageProcessingException;
 use Johncms\Image\ImageProcessorInterface;
 use Johncms\Modules\Album\Application\Exceptions\ImageUploadException;
+use Johncms\Modules\Album\Application\Services\RecentPublicPhotos;
 use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Infrastructure\Storage\AlbumPhotoStorage;
@@ -25,6 +26,7 @@ final readonly class UploadPhotoUseCase
         private ImageProcessorInterface $imageProcessor,
         private AlbumPhotoRepositoryInterface $photoRepository,
         private AlbumPhotoStorage $photos,
+        private RecentPublicPhotos $recentPhotos,
     ) {
     }
 
@@ -75,5 +77,6 @@ final readonly class UploadPhotoUseCase
             time: $time,
             access: (int) $album->access,
         );
+        $this->recentPhotos->invalidate();
     }
 }

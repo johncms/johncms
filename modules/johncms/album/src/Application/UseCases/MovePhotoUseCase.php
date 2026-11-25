@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Album\Application\UseCases;
 
 use Johncms\Modules\Album\Application\Exceptions\AlbumNotFoundException;
+use Johncms\Modules\Album\Application\Services\RecentPublicPhotos;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
@@ -14,6 +15,7 @@ final readonly class MovePhotoUseCase
     public function __construct(
         private AlbumRepositoryInterface $albumRepository,
         private AlbumPhotoRepositoryInterface $photoRepository,
+        private RecentPublicPhotos $recentPhotos,
     ) {
     }
 
@@ -29,6 +31,7 @@ final readonly class MovePhotoUseCase
         }
 
         $this->photoRepository->moveToAlbum($photo->id, $target->id, (int) $target->access);
+        $this->recentPhotos->invalidate();
 
         return $target->id;
     }

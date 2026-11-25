@@ -7,6 +7,7 @@ namespace Johncms\Modules\Album\Application\UseCases;
 use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\Comments\Application\CommentsService;
 use Johncms\Modules\Album\Application\Comments\AlbumCommentSubject;
+use Johncms\Modules\Album\Application\Services\RecentPublicPhotos;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumVoteRepositoryInterface;
@@ -20,6 +21,7 @@ final readonly class DeleteAlbumUseCase
         private AlbumVoteRepositoryInterface $voteRepository,
         private CommentsService $comments,
         private AlbumPhotoStorage $photos,
+        private RecentPublicPhotos $recentPhotos,
     ) {
     }
 
@@ -39,5 +41,6 @@ final readonly class DeleteAlbumUseCase
         $this->comments->deleteForSubjects(AlbumCommentSubject::TYPE, $photoIds);
         $this->photoRepository->deleteByAlbum($album->id);
         $this->albumRepository->delete($album);
+        $this->recentPhotos->invalidate();
     }
 }

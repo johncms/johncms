@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Album;
 
 use Dom\HTMLDocument;
+use Johncms\Modules\Album\Application\Services\RecentPublicPhotos;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
@@ -89,17 +90,63 @@ final class CatalogTest extends FunctionalTestCase
         self::assertFalse(Album::query()->where('user_id', $owner->id)->exists());
     }
 
+    public function testNewPhotoFeedHasNoTimeOrRoleExceptions(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $public = $this->album($owner->id, AlbumAccess::Public->value);
+        $private = $this->album($owner->id, AlbumAccess::Private->value);
+        $protected = $this->album($owner->id, AlbumAccess::Password->value);
+        $old = time() - 7 * 86400;
+        $first = $this->photo($owner->id, $public, AlbumAccess::Private->value, $old);
+        $second = $this->photo($owner->id, $public, AlbumAccess::Private->value, $old);
+        $this->photo($owner->id, $private, AlbumAccess::Public->value, time());
+        $this->photo($owner->id, $protected, AlbumAccess::Public->value, time());
+
+        foreach ([$owner, FunctionalUserFactory::create(), FunctionalUserFactory::createSupervisor()] as $viewer) {
+            $response = $this->handleRequest('/album/top', cookies: $this->actingAs($viewer));
+            self::assertSame(200, $response->getStatusCode());
+            $html = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+            $links = $html->querySelectorAll('a:has(.album-photo)');
+            self::assertSame(
+                ['/album/photo/' . $second, '/album/photo/' . $first],
+                array_map(static fn ($link): string => $link->getAttribute('href'), iterator_to_array($links))
+            );
+        }
+
+        self::assertSame(0, $this->container()->get(RecentPublicPhotos::class)->count());
+    }
+
+    public function testChangingAlbumVisibilityInvalidatesTheRecentPhotoCount(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $album = $this->album($owner->id, AlbumAccess::Public->value);
+        $this->photo($owner->id, $album, AlbumAccess::Private->value, time());
+        $recent = $this->container()->get(RecentPublicPhotos::class);
+        self::assertSame(1, $recent->cachedCount());
+
+        $this->handleRequest(
+            uri: '/album/' . $album . '/edit',
+            method: 'POST',
+            parameters: $this->withCsrfToken(['name' => 'Private album', 'access' => '1']),
+            cookies: $this->actingAs($owner),
+        );
+
+        self::assertSame(0, $recent->count());
+        self::assertSame(0, $recent->cachedCount());
+    }
+
     private function album(int $owner, ?int $access): int
     {
         return Fixture::insert('cms_album_cat', ['user_id' => $owner, 'access' => $access]);
     }
 
-    private function photo(int $owner, int $album, int $legacyAccess): int
+    private function photo(int $owner, int $album, int $legacyAccess, int $time = 0): int
     {
         return Fixture::insert('cms_album_files', [
             'user_id'  => $owner,
             'album_id' => $album,
             'access'   => $legacyAccess,
+            'time'     => $time,
             'views'    => 1,
         ]);
     }

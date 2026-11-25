@@ -8,18 +8,16 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Album\Application\DTO\AlbumIndexDTO;
 use Johncms\Modules\Album\Application\Services\AlbumPermissions;
-use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
+use Johncms\Modules\Album\Application\Services\RecentPublicPhotos;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
 use Johncms\Users\Gender;
 
 final readonly class GetAlbumIndexUseCase
 {
-    private const NEW_PHOTO_PERIOD = 259200; // 3 days
-
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private AlbumRepositoryInterface $albumRepository,
-        private AlbumPhotoRepositoryInterface $albumPhotoRepository,
+        private RecentPublicPhotos $recentPhotos,
         private CurrentUser $currentUser,
     ) {
     }
@@ -38,7 +36,7 @@ final readonly class GetAlbumIndexUseCase
             men: $men,
             women: $women,
             albums: $this->albumRepository->countOwners(null, $restrictForUser),
-            newPhotos: $this->albumPhotoRepository->countNewPublicSince(time() - self::NEW_PHOTO_PERIOD),
+            newPhotos: $this->recentPhotos->count(),
         );
     }
 }

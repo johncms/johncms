@@ -88,12 +88,16 @@ final class SectionCountersTest extends FunctionalTestCase
         $user = FunctionalUserFactory::create();
         $album = Fixture::insert('cms_album_cat', ['user_id' => $user->id, 'access' => 4]);
         Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $user->id, 'access' => 4, 'time' => time()]);
+        Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $user->id, 'access' => 4, 'time' => time() - 4 * 86400]);
+        $protected = Fixture::insert('cms_album_cat', ['user_id' => $user->id, 'access' => 2]);
+        Fixture::insert('cms_album_files', ['album_id' => $protected, 'user_id' => $user->id, 'access' => 4, 'time' => time()]);
 
         $menu = $this->menu($this->page('/', $user));
 
         self::assertSame('+1', $menu['/downloads/']);
         self::assertSame('+1', $menu['/library/']);
         self::assertSame('+1', $menu['/album/']);
+        self::assertSame('+1', $this->menu($this->page('/', FunctionalUserFactory::createSupervisor()))['/album/']);
     }
 
     public function testTheMembersWhoJoinedToday(): void

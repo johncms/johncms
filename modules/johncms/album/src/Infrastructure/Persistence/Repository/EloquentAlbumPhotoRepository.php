@@ -17,28 +17,11 @@ use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 
 final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterface
 {
-    private const NEW_PHOTO_PERIOD = 259200; // 3 days
     private const RECENT_COMMENTS_PERIOD = 86400; // 24 hours
 
     public function countNewPublicSince(int $time): int
     {
-        return AlbumPhoto::query()
-            ->where('time', '>', $time)
-            ->whereHas('album', static fn (Builder $album): Builder => $album->where('access', AlbumAccess::Public->value))
-            ->count();
-    }
-
-    public function countNewSharedSince(int $time): int
-    {
-        return AlbumPhoto::query()
-            ->where('time', '>', $time)
-            ->whereHas(
-                'album',
-                static function (Builder $album): void {
-                    $album->whereIn('access', [AlbumAccess::Password->value, AlbumAccess::Public->value]);
-                }
-            )
-            ->count();
+        return $this->publicPhotos()->where('time', '>', $time)->count();
     }
 
     public function findById(int $photoId): ?AlbumPhoto
@@ -252,11 +235,16 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         ?int $restrictToPublicForUser,
         int $currentUserId
     ): Builder {
-        $query = AlbumPhoto::query();
+        $query = $filter === TopFilter::New ? $this->publicPhotos() : AlbumPhoto::query();
         $query->with(['album', 'user'])
             ->select('cms_album_files.*');
 
         $this->applyTopFilter($query, $filter, $currentUserId);
+        $query->orderByDesc('cms_album_files.id');
+
+        if ($filter === TopFilter::New) {
+            return $query;
+        }
 
         if (! $filter->isOwnerScoped() && $restrictToPublicForUser !== null) {
             $query->whereHas(
@@ -275,9 +263,7 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
     private function applyTopFilter(Builder $query, TopFilter $filter, int $currentUserId): void
     {
         match ($filter) {
-            TopFilter::New => $query
-                ->where('cms_album_files.time', '>', time() - self::NEW_PHOTO_PERIOD)
-                ->orderByDesc('cms_album_files.time'),
+            TopFilter::New => $query->orderByDesc('cms_album_files.time'),
             TopFilter::Views => $query
                 ->where('cms_album_files.views', '>', 0)
                 ->orderByDesc('cms_album_files.views')
@@ -377,9 +363,14 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
     /** @return Builder<AlbumPhoto> */
     private function publicByOwner(int $ownerId): Builder
     {
+        return $this->publicPhotos()->where('user_id', $ownerId);
+    }
+
+    /** @return Builder<AlbumPhoto> */
+    private function publicPhotos(): Builder
+    {
         return AlbumPhoto::query()
-            ->where('user_id', '=', $ownerId)
-            ->whereHas('album', static fn (Builder $album): Builder => $album->where('access', '=', AlbumAccess::Public->value));
+            ->whereHas('album', static fn (Builder $album): Builder => $album->where('access', AlbumAccess::Public->value));
     }
 
     public function countAddedByDay(int $start, int $days): array
