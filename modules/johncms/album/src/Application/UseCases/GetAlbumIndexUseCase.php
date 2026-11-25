@@ -31,13 +31,13 @@ final readonly class GetAlbumIndexUseCase
             ? null
             : $this->currentUser->id();
 
-        $men = $this->albumRepository->countOwnersByGender(Gender::Male, $restrictForUser);
-        $women = $this->albumRepository->countOwnersByGender(Gender::Female, $restrictForUser);
+        $men = $this->albumRepository->countOwners(Gender::Male, $restrictForUser);
+        $women = $this->albumRepository->countOwners(Gender::Female, $restrictForUser);
 
         return new AlbumIndexDTO(
             men: $men,
             women: $women,
-            albums: $men + $women,
+            albums: $this->albumRepository->countOwners(null, $restrictForUser),
             newPhotos: $this->albumPhotoRepository->countNewPublicSince(time() - self::NEW_PHOTO_PERIOD),
         );
     }

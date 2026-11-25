@@ -45,23 +45,6 @@ final class EloquentAlbumRepository implements AlbumRepositoryInterface
         return $query->get();
     }
 
-    public function countOwnersByGender(Gender $gender, ?int $restrictToVisibleForUser): int
-    {
-        $query = Album::query()
-            ->join('users', 'users.id', '=', 'cms_album_cat.user_id')
-            ->where('users.sex', $gender->value);
-
-        if ($restrictToVisibleForUser !== null) {
-            $query->where(static function (Builder $builder) use ($restrictToVisibleForUser): void {
-                $builder
-                    ->whereIn('cms_album_cat.access', [AlbumAccess::Password->value, AlbumAccess::Public->value])
-                    ->orWhere('cms_album_cat.user_id', $restrictToVisibleForUser);
-            });
-        }
-
-        return $query->distinct()->count('cms_album_cat.user_id');
-    }
-
     public function countOwners(?Gender $gender, ?int $restrictToVisibleForUser): int
     {
         return $this->ownersQuery($gender, $restrictToVisibleForUser)->count();
@@ -74,6 +57,7 @@ final class EloquentAlbumRepository implements AlbumRepositoryInterface
     {
         $users = $this->ownersQuery($gender, $restrictToVisibleForUser)
             ->orderBy('name')
+            ->orderBy('id')
             ->offset($offset)
             ->limit($limit)
             ->get(['id', 'name', 'lastdate']);
@@ -92,18 +76,17 @@ final class EloquentAlbumRepository implements AlbumRepositoryInterface
      */
     private function ownersQuery(?Gender $gender, ?int $restrictToVisibleForUser): Builder
     {
-        return User::query()
-            ->when(
-                $gender !== null,
-                static fn (Builder $query): Builder => $query->where('sex', $gender?->value),
-                static fn (Builder $query): Builder => $query->where('sex', '<>', '')
-            )
-            ->whereExists(function (QueryBuilder $query) use ($restrictToVisibleForUser): void {
-                $query->selectRaw('1')
-                    ->from('cms_album_cat')
-                    ->whereColumn('cms_album_cat.user_id', 'users.id');
-                $this->applyVisibility($query, $restrictToVisibleForUser);
-            });
+        $users = User::query();
+        if ($gender !== null) {
+            $users->where('sex', $gender->value);
+        }
+
+        return $users->whereExists(function (QueryBuilder $query) use ($restrictToVisibleForUser): void {
+            $query->selectRaw('1')
+                ->from('cms_album_cat')
+                ->whereColumn('cms_album_cat.user_id', 'users.id');
+            $this->applyVisibility($query, $restrictToVisibleForUser);
+        });
     }
 
     /**

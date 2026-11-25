@@ -121,18 +121,6 @@ parameters:
 			path: modules/johncms/album/src/Infrastructure/Persistence/Repository/EloquentAlbumPhotoRepository.php
 
 		-
-			message: '#^Method Johncms\\Modules\\Album\\Infrastructure\\Persistence\\Repository\\EloquentAlbumPhotoRepository\:\:topQuery\(\) should return Illuminate\\Database\\Eloquent\\Builder\<Johncms\\Modules\\Album\\Domain\\Models\\AlbumPhoto\> but returns Illuminate\\Database\\Query\\Builder\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/album/src/Infrastructure/Persistence/Repository/EloquentAlbumPhotoRepository.php
-
-		-
-			message: '#^Parameter \#1 \$query of method Johncms\\Modules\\Album\\Infrastructure\\Persistence\\Repository\\EloquentAlbumPhotoRepository\:\:applyTopFilter\(\) expects Illuminate\\Database\\Eloquent\\Builder, Illuminate\\Database\\Query\\Builder given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/album/src/Infrastructure/Persistence/Repository/EloquentAlbumPhotoRepository.php
-
-		-
 			message: '#^Call to an undefined method Illuminate\\Database\\Query\\Builder\:\:getQuery\(\)\.$#'
 			identifier: method.notFound
 			count: 2

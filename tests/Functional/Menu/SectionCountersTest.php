@@ -85,9 +85,11 @@ final class SectionCountersTest extends FunctionalTestCase
     {
         Fixture::insert('download__files', ['name' => 'New', 'type' => 2, 'time' => time()]);
         Fixture::insert('library_texts', ['name' => 'New', 'premod' => 1, 'time' => time()]);
-        Fixture::insert('cms_album_files', ['user_id' => 1, 'access' => 4, 'time' => time()]);
+        $user = FunctionalUserFactory::create();
+        $album = Fixture::insert('cms_album_cat', ['user_id' => $user->id, 'access' => 4]);
+        Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $user->id, 'access' => 4, 'time' => time()]);
 
-        $menu = $this->menu($this->page('/', FunctionalUserFactory::create()));
+        $menu = $this->menu($this->page('/', $user));
 
         self::assertSame('+1', $menu['/downloads/']);
         self::assertSame('+1', $menu['/library/']);

@@ -4,12 +4,12 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Infrastructure\Persistence\Repository;
 
-use Johncms\Modules\Album\Application\Comments\AlbumCommentSubject;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Query\JoinClause;
 use Johncms\Database\Query\DailyCounts;
+use Johncms\Modules\Album\Application\Comments\AlbumCommentSubject;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\Modules\Album\Domain\Enums\TopFilter;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
@@ -24,7 +24,7 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
     {
         return AlbumPhoto::query()
             ->where('time', '>', $time)
-            ->where('access', AlbumAccess::Public->value)
+            ->whereHas('album', static fn (Builder $album): Builder => $album->where('access', AlbumAccess::Public->value))
             ->count();
     }
 
@@ -32,7 +32,12 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
     {
         return AlbumPhoto::query()
             ->where('time', '>', $time)
-            ->where('access', '>', AlbumAccess::Private->value)
+            ->whereHas(
+                'album',
+                static function (Builder $album): void {
+                    $album->whereIn('access', [AlbumAccess::Password->value, AlbumAccess::Public->value]);
+                }
+            )
             ->count();
     }
 
@@ -247,18 +252,21 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         ?int $restrictToPublicForUser,
         int $currentUserId
     ): Builder {
-        $query = AlbumPhoto::query()
-            ->with(['album', 'user'])
+        $query = AlbumPhoto::query();
+        $query->with(['album', 'user'])
             ->select('cms_album_files.*');
 
         $this->applyTopFilter($query, $filter, $currentUserId);
 
         if (! $filter->isOwnerScoped() && $restrictToPublicForUser !== null) {
-            $query->where(static function (Builder $builder) use ($restrictToPublicForUser): void {
-                $builder
-                    ->where('cms_album_files.access', AlbumAccess::Public->value)
-                    ->orWhere('cms_album_files.user_id', $restrictToPublicForUser);
-            });
+            $query->whereHas(
+                'album',
+                static fn (Builder $album): Builder => $album
+                    ->where('access', AlbumAccess::Public->value)
+                    ->orWhere('user_id', $restrictToPublicForUser)
+            );
+        } else {
+            $query->has('album');
         }
 
         return $query;
@@ -333,17 +341,21 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
             return [];
         }
 
-        $query = AlbumPhoto::query()
-            ->select('user_id')
+        $query = AlbumPhoto::query();
+        $query->select('user_id')
             ->selectRaw('COUNT(*) AS aggregate')
             ->whereIn('user_id', $userIds);
 
         if ($restrictToVisibleForUser !== null) {
-            $query->where(static function (Builder $builder) use ($restrictToVisibleForUser): void {
-                $builder
-                    ->whereIn('access', [AlbumAccess::Password->value, AlbumAccess::Public->value])
-                    ->orWhere('user_id', $restrictToVisibleForUser);
-            });
+            $query->whereHas(
+                'album',
+                static function (Builder $album) use ($restrictToVisibleForUser): void {
+                    $album->whereIn('access', [AlbumAccess::Password->value, AlbumAccess::Public->value])
+                        ->orWhere('user_id', $restrictToVisibleForUser);
+                }
+            );
+        } else {
+            $query->has('album');
         }
 
         return $query->groupBy('user_id')->pluck('aggregate', 'user_id')->all();
@@ -378,10 +390,13 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
     public function getIdsClosedTo(int $viewerId): array
     {
         return array_map('intval', AlbumPhoto::query()
-            ->join('cms_album_cat', 'cms_album_cat.id', '=', 'cms_album_files.album_id')
-            ->whereIn('cms_album_cat.access', [AlbumAccess::Private->value, AlbumAccess::Password->value])
-            ->where('cms_album_cat.user_id', '!=', $viewerId)
-            ->pluck('cms_album_files.id')
+            ->whereDoesntHave(
+                'album',
+                static fn (Builder $album): Builder => $album
+                    ->where('access', AlbumAccess::Public->value)
+                    ->orWhere('user_id', $viewerId)
+            )
+            ->pluck('id')
             ->all());
     }
 }

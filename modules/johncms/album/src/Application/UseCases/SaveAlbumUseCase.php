@@ -7,6 +7,7 @@ namespace Johncms\Modules\Album\Application\UseCases;
 use Johncms\Modules\Album\Application\DTO\EditAlbumContextDTO;
 use Johncms\Modules\Album\Application\DTO\SaveAlbumCommand;
 use Johncms\Modules\Album\Application\Exceptions\AlbumValidationException;
+use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
 
@@ -32,13 +33,13 @@ final readonly class SaveAlbumUseCase
             $errors[] = __('Title') . ': ' . __('Invalid length');
         }
 
-        if ($access === 2 && $password === '') {
+        if ($access === AlbumAccess::Password->value && $password === '') {
             $errors[] = __('You have not entered password');
-        } elseif (($access === 2 && mb_strlen($password) < 3) || mb_strlen($password) > 15) {
+        } elseif (($access === AlbumAccess::Password->value && mb_strlen($password) < 3) || mb_strlen($password) > 15) {
             $errors[] = __('Password') . ': ' . __('Invalid length');
         }
 
-        if ($access < 1 || $access > 4) {
+        if (AlbumAccess::tryFrom($access) === null) {
             $errors[] = __('Wrong data');
         }
 

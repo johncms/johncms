@@ -42,29 +42,20 @@ interface AlbumRepositoryInterface
     public function getUserAlbums(int $userId, ?int $restrictToVisibleForUser): Collection;
 
     /**
-     * Count distinct owners of a given gender that have at least one album.
-     *
-     * When $restrictToVisibleForUser is provided, only albums that are visible
-     * to that user (non-private) or owned by them are taken into account.
-     * Pass null to count without visibility restriction (e.g. for moderators).
-     */
-    public function countOwnersByGender(Gender $gender, ?int $restrictToVisibleForUser): int;
-
-    /**
      * Count album owners, optionally filtered by gender.
      *
      * Mirrors the filters of {@see getOwners()}. Pass $gender = null to include
-     * every owner who named a gender and $restrictToVisibleForUser = null to
+     * owners regardless of gender and $restrictToVisibleForUser = null to
      * bypass the visibility restriction.
      */
     public function countOwners(?Gender $gender, ?int $restrictToVisibleForUser): int;
 
     /**
-     * Get a page of album owners, optionally filtered by gender, ordered by user name.
+     * Get a page of album owners, optionally filtered by gender, ordered by user name and ID.
      *
      * Each returned user model has a dynamic `count_albums` attribute holding the
-     * number of their visible albums. Pass $gender = null to include every owner who
-     * named a gender and $restrictToVisibleForUser = null to bypass the visibility
+     * number of their visible albums. Pass $gender = null to include owners
+     * regardless of gender and $restrictToVisibleForUser = null to bypass the visibility
      * restriction.
      *
      * @return Collection<int, User>
