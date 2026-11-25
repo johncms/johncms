@@ -21,6 +21,8 @@ interface AlbumRepositoryInterface
 
     public function countByOwner(int $ownerId): int;
 
+    public function countPublic(): int;
+
     /**
      * Find an album by id, or null when it does not exist.
      */

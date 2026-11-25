@@ -1,0 +1,14 @@
+{#
+    @var src string|null
+    @var large string|null
+    @var alt string
+    @var eager bool
+    @var locked bool
+#}
+<span class="site-album-picture">
+    {% include '@theme/components/icon.twig' with {name: locked|default(false) ? 'lock-keyhole' : 'image-off', size: 30} only %}
+    {% if src %}
+        <img src="{{ src }}"{% if large %} srcset="{{ src }} 320w, {{ large }} 640w" sizes="(max-width: 700px) 50vw, 16rem"{% endif %}
+             alt="{{ alt }}" width="320" height="240" loading="{{ eager ? 'eager' : 'lazy' }}" decoding="async" data-album-image>
+    {% endif %}
+</span>

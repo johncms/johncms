@@ -1,32 +1,43 @@
-{#
-    Photos of one album.
-
-    @param list<PhotoViewDTO> photos
-    @param int      total
-    @param ?Markup  pagination
-    @param bool     has_add_photo
-    @param string   upload_url
-    @var lock_url string
-    @var message string|null
-#}
+{# @var photos list<\Johncms\Modules\Album\Application\DTO\PhotoViewDTO> #}
 {% extends '@theme/layouts/default.twig' %}
 
-{% block content %}
-    {% if message %}
-        {% include '@theme/components/toast.twig' with {message: message} only %}
-    {% endif %}
+{% block content_class %}site-content--contained site-content--wide{% endblock %}
+{% block page_actions %}
     {% if has_add_photo %}
-        <div class="mb-3">
-            <a href="{{ upload_url }}" class="btn btn-primary">{{ __('Add image') }}</a>
-        </div>
+        <a href="{{ upload_url }}" class="btn btn-primary">
+            {% include '@theme/components/icon.twig' with {name: 'upload'} only %} {{ __('Add image') }}
+        </a>
+        <details class="site-popover" data-site-popover>
+            <summary class="site-icon-button" aria-label="{{ __('Actions') }}">
+                {% include '@theme/components/icon.twig' with {name: 'ellipsis'} only %}
+            </summary>
+            {% include '@album/public/components/album-actions.twig' with {album: actions} only %}
+        </details>
     {% endif %}
-
     {% if lock_url %}
-        <form action="{{ lock_url }}" method="post" class="mb-3">
+        <form action="{{ lock_url }}" method="post">
             <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-            <button type="submit" class="btn btn-secondary">{{ __('Close access') }}</button>
+            <button type="submit" class="btn btn-secondary">
+                {% include '@theme/components/icon.twig' with {name: 'lock-keyhole'} only %} {{ __('Close access') }}
+            </button>
         </form>
     {% endif %}
-
-    {% include '@album/public/components/photo-grid.twig' with {photos: photos, total: total, pagination: pagination} only %}
+{% endblock %}
+{% block page_subtitle %}
+    <div class="site-page-heading__subtitle">
+        <img class="site-album-avatar" src="{{ avatar(owner_id) }}" alt="" width="28" height="28">
+        <a href="/album/user/{{ owner_id }}">{{ owner_name }}</a>
+        <span>{{ n__('%d photo', '%d photos', total)|format(total) }}</span>
+        {% include '@album/public/components/access-label.twig' with {mode: access_mode} only %}
+    </div>
+{% endblock %}
+{% block content %}
+    {% if message %}{% include '@theme/components/toast.twig' with {message: message} only %}{% endif %}
+    {% if description %}<p class="site-album-description">{{ description }}</p>{% endif %}
+    {% if photos %}
+        {% include '@album/public/components/tiles.twig' with {photos: photos, filter: null} only %}
+        {% if pagination %}<div class="site-album-pagination">{{ pagination }}</div>{% endif %}
+    {% else %}
+        <p class="site-album-empty">{{ __('There are no photos in this album yet.') }}</p>
+    {% endif %}
 {% endblock %}

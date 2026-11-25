@@ -30,6 +30,11 @@ final class EloquentAlbumRepository implements AlbumRepositoryInterface
         return Album::query()->where('user_id', $ownerId)->count();
     }
 
+    public function countPublic(): int
+    {
+        return Album::query()->where('access', AlbumAccess::Public->value)->count();
+    }
+
     public function findById(int $albumId): ?Album
     {
         return Album::query()->find($albumId);

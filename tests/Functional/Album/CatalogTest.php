@@ -35,7 +35,7 @@ final class CatalogTest extends FunctionalTestCase
             $response = $this->handleRequest('/album/users' . $filter, cookies: $cookies);
             self::assertSame(200, $response->getStatusCode());
             $html = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
-            $links = $html->querySelectorAll('.user-row .user-name a');
+            $links = $html->querySelectorAll('a.site-user-row__name');
             $expectedLinks = array_map(static fn (int $id): string => '/album/user/' . $id, $expected);
             self::assertSame($expectedLinks, array_map(static fn ($link): string => $link->getAttribute('href'), iterator_to_array($links)));
         }
@@ -103,14 +103,17 @@ final class CatalogTest extends FunctionalTestCase
         $this->photo($owner->id, $protected, AlbumAccess::Public->value, time());
 
         foreach ([$owner, FunctionalUserFactory::create(), FunctionalUserFactory::createSupervisor()] as $viewer) {
-            $response = $this->handleRequest('/album/top', cookies: $this->actingAs($viewer));
-            self::assertSame(200, $response->getStatusCode());
-            $html = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
-            $links = $html->querySelectorAll('a:has(.album-photo)');
-            self::assertSame(
-                ['/album/photo/' . $second, '/album/photo/' . $first],
-                array_map(static fn ($link): string => $link->getAttribute('href'), iterator_to_array($links))
-            );
+            $cookies = $this->actingAs($viewer);
+            foreach (['/album', '/album/top'] as $url) {
+                $response = $this->handleRequest($url, cookies: $cookies);
+                self::assertSame(200, $response->getStatusCode());
+                $html = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+                $links = $html->querySelectorAll('a.site-album-tile');
+                self::assertSame(
+                    ['/album/photo/' . $second, '/album/photo/' . $first],
+                    array_map(static fn ($link): string => $link->getAttribute('href'), iterator_to_array($links))
+                );
+            }
         }
 
         self::assertSame(0, $this->container()->get(RecentPublicPhotos::class)->count());

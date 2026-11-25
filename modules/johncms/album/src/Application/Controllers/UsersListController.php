@@ -42,21 +42,9 @@ final readonly class UsersListController
         }
 
         $total = $pagination->getTotal();
-        $userModels = $total > 0
+        $users = $total > 0
             ? $this->useCase->getPage($gender, $pagination->getPerPage(), $pagination->getOffset())
             : [];
-
-        $users = [];
-        foreach ($userModels as $userModel) {
-            $users[] = [
-                'id'             => $userModel->id,
-                'nick'           => $userModel->name,
-                'user_is_online' => $userModel->is_online,
-                'album_url'      => '/album/user/' . $userModel->id,
-                'count_albums'   => $userModel->count_albums ?? 0,
-                'count'          => $userModel->count ?? 0,
-            ];
-        }
 
         $meta = new PageMeta($title, $pagination->getCurrentPage());
         return new ViewResponse(

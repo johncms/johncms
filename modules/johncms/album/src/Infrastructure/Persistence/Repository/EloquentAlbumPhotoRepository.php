@@ -129,6 +129,21 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         ];
     }
 
+    public function latestIdsByAlbums(array $albumIds): array
+    {
+        if ($albumIds === []) {
+            return [];
+        }
+
+        return AlbumPhoto::query()
+            ->whereIn('album_id', $albumIds)
+            ->groupBy('album_id')
+            ->selectRaw('album_id, MAX(id) AS photo_id')
+            ->pluck('photo_id', 'album_id')
+            ->map(static fn (mixed $id): int => (int) $id)
+            ->all();
+    }
+
     public function recordView(int $userId, int $photoId, int $time): void
     {
         $this->recordInteraction('cms_album_views', 'views', $userId, $photoId, $time);
@@ -319,6 +334,7 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
             ->joinSub($latestComments, 'comm2', static function (JoinClause $join): void {
                 $join->on('cms_album_files.id', '=', 'comm2.subject_id');
             })
+            ->addSelect('comm2.mtime AS latest_comment_at')
             ->orderByDesc('comm2.mtime');
     }
 

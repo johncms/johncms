@@ -1,34 +1,24 @@
-{#
-    Users who have albums.
-
-    @param array    filters Tabs of the section, one of them active.
-    @param iterable users
-    @param int      total
-    @param ?Markup  pagination
-#}
+{# @var users array #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
 {% block content %}
-    <div class="btn-group mb-3" role="group">
+    <nav class="site-segmented mb-3" aria-label="{{ __('Album owners') }}">
         {% for filter in filters %}
-            <a href="{{ filter.url }}" class="btn btn-outline-secondary {{ filter.active ? 'active' }}">{{ filter.name }}</a>
+            <a href="{{ filter.url }}" class="site-segmented__item"{% if filter.active %} aria-current="page"{% endif %}>{{ filter.name }}</a>
         {% endfor %}
-    </div>
-
-    {% if users is empty %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}
-    {% endif %}
-
-    {% for item in users %}
-        {% include '@album/public/components/user-row.twig' with {item: item} only %}
-    {% endfor %}
-
-    <div class="mt-3">
-        {% if pagination %}
+    </nav>
+    {% if users %}
+        <div class="site-album-owners site-album-owners--list">
+            {% for item in users %}
+                {% include '@album/public/components/owner.twig' with {item: item} only %}
+            {% endfor %}
+        </div>
+        <div class="site-album-pagination">
             {{ pagination }}
-        {% endif %}
-        {% if total > 0 %}
-            <div>{{ __('Total:') }} {{ total }}</div>
-        {% endif %}
-    </div>
+            <p class="site-album-muted">{{ __('Total:') }} {{ total|format_number }}</p>
+        </div>
+    {% else %}
+        <p class="site-album-empty">{{ __('The list is empty') }}</p>
+    {% endif %}
 {% endblock %}

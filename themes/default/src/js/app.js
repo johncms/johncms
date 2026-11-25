@@ -37,6 +37,7 @@ if (document.querySelector('[data-site-palette]')) {
 
 import './prism';
 import './lightbox';
+import './album-gallery';
 import './file-input';
 import './main';
 

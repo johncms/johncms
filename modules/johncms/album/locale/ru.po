@@ -641,3 +641,72 @@ msgstr "Будет создана отдельная копия, видимая 
 
 msgid "The photo could not be copied to the profile."
 msgstr "Не удалось скопировать фото в профиль."
+
+msgid "Album owners"
+msgstr "Владельцы альбомов"
+
+msgid "All owners"
+msgstr "Все владельцы"
+
+msgid "Latest photos"
+msgstr "Последние фото"
+
+msgid "All photos"
+msgstr "Все фото"
+
+msgid "Photo collections"
+msgstr "Подборки фотографий"
+
+msgid "+%d over 3 days"
+msgstr "+%d за 3 дня"
+
+msgid "Photo from %s"
+msgstr "Фото из альбома «%s»"
+
+msgid "My Albums"
+msgstr "Мои альбомы"
+
+msgid "There are no public photos yet."
+msgstr "Открытых фотографий пока нет."
+
+msgid "There are no photos in this album yet."
+msgstr "В этом альбоме пока нет фотографий."
+
+msgid "No albums yet."
+msgstr "Альбомов пока нет."
+
+msgid "Private"
+msgstr "Закрытый"
+
+msgid "Earlier"
+msgstr "Раньше"
+
+msgid "Later"
+msgstr "Позже"
+
+msgid "Download original"
+msgstr "Скачать оригинал"
+
+msgid "%d–%d of %d"
+msgstr "%d–%d из %d"
+
+msgid "Profile"
+msgstr "Профиль"
+
+msgid "%d public album"
+msgid_plural "%d public albums"
+msgstr[0] "%d открытый альбом"
+msgstr[1] "%d открытых альбома"
+msgstr[2] "%d открытых альбомов"
+
+msgid "%d album"
+msgid_plural "%d albums"
+msgstr[0] "%d альбом"
+msgstr[1] "%d альбома"
+msgstr[2] "%d альбомов"
+
+msgid "%d photo"
+msgid_plural "%d photos"
+msgstr[0] "%d фото"
+msgstr[1] "%d фото"
+msgstr[2] "%d фото"

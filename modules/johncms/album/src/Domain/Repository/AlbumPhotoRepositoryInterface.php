@@ -68,6 +68,12 @@ interface AlbumPhotoRepositoryInterface
      */
     public function getPhotosByAlbum(int $albumId, int $limit, int $offset): Collection;
 
+    /**
+     * @param list<int> $albumIds
+     * @return array<int, int> Album ID to its latest photo ID.
+     */
+    public function latestIdsByAlbums(array $albumIds): array;
+
     /** @return array{previous: ?int, next: ?int} */
     public function neighbors(int $albumId, int $photoId): array;
 

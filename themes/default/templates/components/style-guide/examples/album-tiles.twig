@@ -1,0 +1,18 @@
+<div class="site-album-grid" style="max-inline-size: 30rem">
+    <a class="site-album-tile" href="#cards">
+        <span class="site-album-picture">
+            {% include '@theme/components/icon.twig' with {name: 'image-off', size: 30} only %}
+        </span>
+        <span class="site-album-tile__body">
+            <span class="site-album-tile__caption">{{ d__('system', 'Photo unavailable') }}</span>
+        </span>
+    </a>
+    <a class="site-album-tile" href="#cards">
+        <span class="site-album-picture">
+            {% include '@theme/components/icon.twig' with {name: 'lock-keyhole', size: 30} only %}
+        </span>
+        <span class="site-album-tile__body">
+            <span class="site-album-tile__caption">{{ d__('system', 'Password protected album') }}</span>
+        </span>
+    </a>
+</div>

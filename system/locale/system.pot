@@ -1605,6 +1605,14 @@ msgstr ""
 msgid "Markup"
 msgstr ""
 
+#: themes/default/templates/components/style-guide/examples/album-tiles.twig:7
+msgid "Photo unavailable"
+msgstr ""
+
+#: themes/default/templates/components/style-guide/examples/album-tiles.twig:15
+msgid "Password protected album"
+msgstr ""
+
 #: themes/default/templates/components/style-guide/examples/badges.twig:8
 #: themes/default/templates/components/style-guide/examples/forms.twig:15
 #: themes/default/templates/components/style-guide/examples/tables.twig:15
@@ -2014,16 +2022,16 @@ msgid "Badges"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:18
-#: themes/default/templates/pages/style-guide.twig:61
+#: themes/default/templates/pages/style-guide.twig:62
 msgid "Tables"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:19
-#: themes/default/templates/pages/style-guide.twig:65
+#: themes/default/templates/pages/style-guide.twig:66
 msgid "Pagination"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:20
-#: themes/default/templates/pages/style-guide.twig:69
+#: themes/default/templates/pages/style-guide.twig:70
 msgid "Dropdown menus"
 msgstr ""

@@ -1,0 +1,12 @@
+{# @var filters list<array> Links to the photo feeds and owner catalog. #}
+<nav class="site-album-filters" aria-label="{{ __('Photo collections') }}">
+    {% for item in filters %}
+        <a href="{{ item.url }}" class="site-chip"{% if item.current %} aria-current="page"{% endif %}>
+            {% include '@theme/components/icon.twig' with {name: item.icon, size: 14} only %}
+            {{ item.label }}
+            {% if item.count is not null %}
+                <span class="site-chip__count">{{ __('+%d over 3 days')|format(item.count) }}</span>
+            {% endif %}
+        </a>
+    {% endfor %}
+</nav>

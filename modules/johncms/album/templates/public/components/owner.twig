@@ -1,0 +1,13 @@
+{# @var item array Album owner's data for the shared public user row. #}
+{% set counts %}
+    {{ n__('%d album', '%d albums', item.albums)|format(item.albums) }},
+    {{ n__('%d photo', '%d photos', item.photos)|format(item.photos) }}
+{% endset %}
+{% include '@theme/components/user-row.twig' with {
+    id: item.id,
+    name: item.name,
+    online: item.online,
+    profile_url: item.url,
+    subtitle: counts|trim,
+    role: item.role,
+} only %}

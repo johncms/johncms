@@ -1,114 +1,74 @@
 {#
-    One photo with its details.
-
     @var photo \Johncms\Modules\Album\Application\DTO\PhotoDetailDTO
-    @param int      total
-    @var photo_position int
-    @var previous_url string|null
-    @var next_url string|null
     @var discussion array|null
-    @param string   success_message
-    @param string   album_url
-    @param string   album_list_url
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained site-content--wide{% endblock %}
 {% block content %}
-    {% if success_message|default('') %}
-        {% include '@theme/components/toast.twig' with {message: success_message} only %}
-    {% endif %}
-
-    {% if photo is not null %}
-        <div class="row">
-            <div class="col-md-5">
-                <a href="{{ photo.picture }}" title="{{ __('Photo') }} "
-                   data-source="{{ photo.downloadUrl }}" class="image-preview">
-                    <img src="{{ photo.previewPicture }}" alt="." class="img-fluid">
+    {% if success_message %}{% include '@theme/components/toast.twig' with {message: success_message} only %}{% endif %}
+    <div class="site-album-photo-wrap">
+        <div class="site-album-photo">
+            <div class="site-album-scene" data-album-navigation>
+                {% include '@theme/components/icon.twig' with {name: 'image-off', size: 32, class: 'site-album-scene__missing'} only %}
+                <a href="{{ photo.picture }}" data-source="{{ photo.downloadUrl }}" class="image-preview" title="{{ photo.title }}">
+                    <img src="{{ photo.previewPicture }}" alt="{{ photo.title }}" decoding="async" data-album-image
+                         {% if photo.width and photo.height %}width="{{ photo.width }}" height="{{ photo.height }}"{% endif %}>
                 </a>
+                {% if previous_url %}
+                    <a class="site-album-scene__control site-album-scene__control--prev" href="{{ previous_url }}" rel="prev"
+                       aria-label="{{ __('Previous') }}" data-album-preload="{{ previous_image }}">
+                        {% include '@theme/components/icon.twig' with {name: 'chevron-left', size: 22, class: 'site-icon--directional'} only %}
+                    </a>
+                {% endif %}
+                {% if next_url %}
+                    <a class="site-album-scene__control site-album-scene__control--next" href="{{ next_url }}" rel="next"
+                       aria-label="{{ __('Next') }}" data-album-preload="{{ next_image }}">
+                        {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 22, class: 'site-icon--directional'} only %}
+                    </a>
+                {% endif %}
+                <span class="site-album-scene__count">{{ __('%d of %d')|format(photo_position, total) }}</span>
             </div>
-        </div>
-        {% if photo.formattedDescription %}
-            {# Escaped and turned into markup by the presenter of the module. #}
-            <div class="description mt-3 border-top pt-3">
-                {{ photo.formattedDescription }}
-            </div>
-        {% endif %}
-        <div class="text-muted mt-3 mb-3 border-top border-bottom pt-2 pb-2">
-            <div>{{ __('Views') }}: {{ photo.views }}</div>
-            <div>{{ __('Downloads') }}: {{ photo.downloads }}</div>
-            <div>{{ __('Date') }}: {{ photo.displayDate }}</div>
-            <div>
-                {{ __('User') }}: <a href="{{ photo.userAlbumsUrl }}">{{ photo.userName }}</a>
-            </div>
-            <div>
-                {{ __('Album') }}: <a href="{{ photo.userAlbumUrl }}">{{ photo.albumName }}</a>
-            </div>
-            <div>
-                <span>{{ __('Rating') }}:</span>
-                <span class="pe-2 fw-bold">{{ photo.rating }}</span>
-                {% include '@album/public/components/vote-buttons.twig' with {photo: photo} only %}
-            </div>
-        </div>
-
-        <div class="border-bottom pb-3">
-            <svg class="icon download-button-icon me-1 mt-n1">
-                <use xlink:href="{{ asset('icons/sprite.svg') }}#download"/>
-            </svg>
-            <a href="{{ photo.downloadUrl }}">{{ __('Download') }}</a>
-        </div>
-
-        {% if photo.canComment %}
-            <div class="mt-3 pb-3 border-bottom">
-                <svg class="icon download-button-icon me-1">
-                    <use xlink:href="{{ asset('icons/sprite.svg') }}#forum"/>
-                </svg>
-                <a href="#comments">{{ __('Comments') }}</a> ({{ photo.commCount }})
-            </div>
-        {% endif %}
-
-        {% if photo.canManage or photo.isOwner %}
-            <div class="btn-group mt-3">
-                <div class="dropdown">
-                    <button class="btn btn-danger dropdown-toggle btn-sm" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                        {{ __('Actions') }}
-                    </button>
-                    <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                        {% if photo.isOwner %}
-                            <form action="{{ photo.addToProfileUrl }}" method="post"
-                                  data-confirm="{{ __('This will create a separate copy visible according to your profile settings.') }}"
-                                  data-confirm-button="{{ __('Add to Profile') }}">
-                                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                                <button type="submit" class="dropdown-item">{{ __('Add to Profile') }}</button>
-                            </form>
-                        {% endif %}
-                        {% if photo.canManage %}
-                        <a class="dropdown-item" href="{{ photo.editUrl }}">{{ __('Edit') }}</a>
-                        <a class="dropdown-item" href="{{ photo.moveUrl }}">{{ __('Move') }}</a>
-                        <form action="{{ photo.deleteUrl }}" method="post"
-                              data-confirm="{{ __('Are you sure you want to delete this image?') }}"
-                              data-confirm-button="{{ __('Delete') }}">
-                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                            <button type="submit" class="dropdown-item text-danger">{{ __('Delete') }}</button>
-                        </form>
-                        {% endif %}
+            {% if photo.formattedDescription|trim %}
+                <div class="site-album-photo__description">{{ photo.formattedDescription }}</div>
+            {% endif %}
+            <aside class="site-album-photo__aside">
+                <header class="site-album-photo__author">
+                    <img src="{{ avatar(photo.userId) }}" alt="" class="site-album-avatar" width="40" height="40">
+                    <div>
+                        <a class="site-album-author" href="{{ photo.userAlbumsUrl }}">{{ photo.userName }}</a>
+                        <a class="site-album-muted d-block" href="{{ photo.userAlbumUrl }}">{{ photo.albumName }}</a>
                     </div>
+                    {% if photo.canManage or photo.isOwner %}
+                        <details class="site-popover ms-auto" data-site-popover>
+                            <summary class="site-icon-button" aria-label="{{ __('Actions') }}">
+                                {% include '@theme/components/icon.twig' with {name: 'ellipsis'} only %}
+                            </summary>
+                            {% include '@album/public/components/photo-actions.twig' with {photo: photo} only %}
+                        </details>
+                    {% endif %}
+                </header>
+                <a class="btn btn-primary site-album-photo__download" href="{{ photo.downloadUrl }}">
+                    {% include '@theme/components/icon.twig' with {name: 'download'} only %} {{ __('Download original') }}
+                </a>
+                <dl class="site-album-photo__stats">
+                    <div><dt>{{ __('Date') }}</dt><dd>{{ photo.displayDate }}</dd></div>
+                    <div><dt>{{ __('Views') }}</dt><dd>{{ photo.views|format_number }}</dd></div>
+                    <div><dt>{{ __('Downloads') }}</dt><dd>{{ photo.downloads|format_number }}</dd></div>
+                </dl>
+                <div class="site-album-photo__rating">
+                    <div class="site-album-tile__meta"><strong>{{ __('Rating') }}</strong><span>{{ photo.rating|format_number }}</span></div>
+                    {% if photo.votePlus or photo.voteMinus %}
+                        <meter min="0" max="{{ photo.votePlus + photo.voteMinus }}" value="{{ photo.votePlus }}" aria-label="{{ __('Rating') }}"></meter>
+                    {% endif %}
+                    {% include '@album/public/components/vote-buttons.twig' with {photo: photo} only %}
                 </div>
-            </div>
-        {% endif %}
-    {% endif %}
-
-    <nav class="d-flex align-items-center gap-3 mt-4" aria-label="{{ __('Photos') }}">
-        {% if previous_url %}<a href="{{ previous_url }}" rel="prev">{{ __('Previous') }}</a>{% endif %}
-        <span>{{ __('%d of %d')|format(photo_position, total) }}</span>
-        {% if next_url %}<a href="{{ next_url }}" rel="next">{{ __('Next') }}</a>{% endif %}
-    </nav>
-
-    {% if discussion is not null %}
-        {% include '@theme/components/comments/discussion.twig' with discussion only %}
-    {% endif %}
-
-    <div class="mt-2">
-        <a href="{{ album_url }}">{{ __('Back') }}</a><br>
-        <a href="{{ album_list_url }}">{{ __('Album List') }}</a>
+            </aside>
+            {% if discussion %}
+                <div class="site-album-photo__discussion">
+                    {% include '@theme/components/comments/discussion.twig' with discussion only %}
+                </div>
+            {% endif %}
+        </div>
     </div>
 {% endblock %}

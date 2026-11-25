@@ -1,0 +1,6 @@
+{# @var photos list<\Johncms\Modules\Album\Application\DTO\PhotoViewDTO> #}
+<div class="site-album-grid">
+    {% for photo in photos %}
+        {% include '@album/public/components/photo-tile.twig' with {photo: photo, filter: filter, eager: loop.index <= 2} only %}
+    {% endfor %}
+</div>

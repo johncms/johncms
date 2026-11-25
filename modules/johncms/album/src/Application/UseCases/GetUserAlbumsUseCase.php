@@ -8,9 +8,12 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Album\Application\DTO\UserAlbumsResultDTO;
 use Johncms\Modules\Album\Application\Exceptions\AlbumOwnerNotFoundException;
+use Johncms\Modules\Album\Application\Exceptions\AlbumAccessDeniedException;
+use Johncms\Modules\Album\Application\Exceptions\AlbumPasswordRequiredException;
 use Johncms\Modules\Album\Application\Services\AlbumManagement;
 use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
+use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Users\User;
 
 final readonly class GetUserAlbumsUseCase
@@ -20,6 +23,8 @@ final readonly class GetUserAlbumsUseCase
         private AlbumRepositoryInterface $albumRepository,
         private CurrentUser $currentUser,
         private AlbumManagement $management,
+        private EnsureAlbumAccessUseCase $access,
+        private AlbumPhotoRepositoryInterface $photos,
     ) {
     }
 
@@ -39,11 +44,24 @@ final readonly class GetUserAlbumsUseCase
         $canManage = $this->management->allows($owner->id);
         $canCreate = $canManage && $albums->count() < AlbumManagement::MAX_ALBUMS;
 
+        $visibleCoverIds = [];
+        $lockedCovers = [];
+        foreach ($albums as $album) {
+            try {
+                $this->access->execute($album);
+                $visibleCoverIds[] = $album->id;
+            } catch (AlbumAccessDeniedException | AlbumPasswordRequiredException) {
+                $lockedCovers[$album->id] = true;
+            }
+        }
+
         return new UserAlbumsResultDTO(
             owner: $owner,
             albums: $albums,
             canCreate: $canCreate,
             canManage: $canManage,
+            coverIds: $this->photos->latestIdsByAlbums($visibleCoverIds),
+            lockedCovers: $lockedCovers,
         );
     }
 }

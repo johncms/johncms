@@ -59,6 +59,20 @@ enum TopFilter
         return $this === self::MyComments;
     }
 
+    public function icon(): string
+    {
+        return match ($this) {
+            self::New            => 'clock',
+            self::RecentComments => 'messages-square',
+            self::Views          => 'eye',
+            self::Downloads      => 'download',
+            self::Comments       => 'message-circle',
+            self::Votes          => 'thumbs-up',
+            self::Worst          => 'thumbs-down',
+            self::MyComments     => 'message-circle',
+        };
+    }
+
     public function dependsOnComments(): bool
     {
         return in_array($this, [self::RecentComments, self::Comments, self::MyComments], true);

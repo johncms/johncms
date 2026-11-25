@@ -1,0 +1,28 @@
+{#
+    @var photo \Johncms\Modules\Album\Application\DTO\PhotoViewDTO
+    @var filter string|null Null inside an album, otherwise the feed's slug.
+    @var eager bool
+#}
+{% set alt = photo.previewText ?: __('Photo from %s')|format(photo.albumName) %}
+<a class="site-album-tile" href="{{ photo.detailUrl }}" title="{{ filter ? photo.albumName : alt }}">
+    {% include '@album/public/components/tile-image.twig' with {src: photo.previewPicture, large: photo.previewLarge, alt: alt, eager: eager} only %}
+    {% if photo.previewText or filter is not null or photo.commCount > 0 %}
+        <span class="site-album-tile__body">
+            {% if photo.previewText %}<span class="site-album-tile__caption">{{ photo.previewText }}</span>{% endif %}
+            {% if filter is not null %}
+                {% set metric = photo.metrics[filter] %}
+                <span class="site-album-tile__meta">
+                    <span class="text-truncate">{{ photo.userName }}</span>
+                    <span class="site-album-inline">
+                        {% include '@theme/components/icon.twig' with {name: metric.icon, size: 13} only %}
+                        {{ metric.value }}
+                    </span>
+                </span>
+            {% elseif photo.commCount > 0 %}
+                <span class="site-album-inline site-album-tile__meta">
+                    {% include '@theme/components/icon.twig' with {name: 'message-circle', size: 13} only %} {{ photo.commCount|format_number }}
+                </span>
+            {% endif %}
+        </span>
+    {% endif %}
+</a>

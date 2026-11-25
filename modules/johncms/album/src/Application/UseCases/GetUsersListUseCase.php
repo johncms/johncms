@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Album\Application\UseCases;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
@@ -19,6 +20,7 @@ final readonly class GetUsersListUseCase
         private AlbumRepositoryInterface $albumRepository,
         private AlbumPhotoRepositoryInterface $albumPhotoRepository,
         private CurrentUser $currentUser,
+        private StaffTitles $staffTitles,
     ) {
     }
 
@@ -28,7 +30,7 @@ final readonly class GetUsersListUseCase
     }
 
     /**
-     * @return array<int, User>
+     * @return list<array{id: int, name: string, online: bool, role: string, albums: int, photos: int, url: string}>
      */
     public function getPage(?Gender $gender, int $limit, int $offset): array
     {
@@ -38,11 +40,17 @@ final readonly class GetUsersListUseCase
 
         $userIds = $users->map(static fn (User $user): int => $user->id)->all();
         $photoCounts = $this->albumPhotoRepository->countByUsers($userIds, $restrictForUser);
-        foreach ($users as $user) {
-            $user->count = $photoCounts[$user->id] ?? 0;
-        }
+        $this->staffTitles->preload($userIds);
 
-        return $users->all();
+        return $users->map(fn (User $user): array => [
+            'id'     => $user->id,
+            'name'   => $user->name,
+            'online' => $user->is_online,
+            'role'   => $this->staffTitles->titleFor($user->id),
+            'albums' => $user->count_albums ?? 0,
+            'photos' => $photoCounts[$user->id] ?? 0,
+            'url'    => '/album/user/' . $user->id,
+        ])->values()->all();
     }
 
     /**

@@ -12,12 +12,16 @@ final readonly class UserAlbumsResultDTO
 {
     /**
      * @param Collection<int, Album> $albums
+     * @param array<int, int> $coverIds
+     * @param array<int, true> $lockedCovers
      */
     public function __construct(
         public User $owner,
         public Collection $albums,
         public bool $canCreate,
         public bool $canManage,
+        public array $coverIds,
+        public array $lockedCovers,
     ) {
     }
 }

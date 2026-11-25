@@ -4,7 +4,9 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Application\Controllers;
 
-use Johncms\Modules\Album\Application\Services\AlbumDiscussionAccess;
+use Johncms\Modules\Album\Application\Services\AlbumFeedNavigation;
+use Johncms\Modules\Album\Application\Services\AlbumManagement;
+use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Album\Application\UseCases\GetAlbumIndexUseCase;
@@ -16,7 +18,9 @@ final readonly class AlbumIndexController
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private GetAlbumIndexUseCase $getAlbumIndexUseCase,
-        private AlbumDiscussionAccess $discussion,
+        private AlbumFeedNavigation $feeds,
+        private AlbumManagement $management,
+        private AlbumRepositoryInterface $albums,
     ) {
     }
 
@@ -24,7 +28,12 @@ final readonly class AlbumIndexController
     {
         $data = $this->getAlbumIndexUseCase->execute();
 
-        $title = __('Albums');
+        $userId = $this->currentUser->id();
+        $canCreate = $data->photos === []
+            && $this->management->allows($userId)
+            && $this->albums->countByOwner($userId) < AlbumManagement::MAX_ALBUMS;
+
+        $title = __('Photo albums');
         $this->navChain->add($title, '/album');
 
         return new ViewResponse(
@@ -33,8 +42,9 @@ final readonly class AlbumIndexController
                 'title'         => $title,
                 'page_title'    => $title,
                 'data'          => $data,
-                'my_albums_url' => '/album/user/' . $this->currentUser->id(),
-                'show_discussion' => $this->discussion->allowsReading(),
+                'my_albums_url' => '/album/user/' . $userId,
+                'filters'       => $this->feeds->items(recentPhotos: $data->newPhotos),
+                'create_url'    => $canCreate ? '/album/user/' . $userId . '/create' : '',
             ]
         );
     }

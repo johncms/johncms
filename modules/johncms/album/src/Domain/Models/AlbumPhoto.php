@@ -21,6 +21,9 @@ use Johncms\Users\User;
  * @property string $img_name
  * @property string $tmb_name
  * @property string|null $disk
+ * @property int|null $width
+ * @property int|null $height
+ * @property string|null $latest_comment_at
  * @property int $time
  * @property bool $comments
  * @property int $comm_count

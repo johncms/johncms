@@ -30,6 +30,7 @@ final readonly class PhotoPresenter
     public function present(AlbumPhoto $photo): PhotoViewDTO
     {
         $showDiscussion = $this->discussion->allowsReading();
+        $latestComment = $photo->latest_comment_at !== null ? strtotime($photo->latest_comment_at . ' UTC') : false;
 
         return new PhotoViewDTO(
             id: $photo->id,
@@ -37,12 +38,23 @@ final readonly class PhotoPresenter
             albumName: $photo->album->name ?? '',
             previewText: $this->previewText($photo->description),
             previewPicture: AlbumImages::url($photo->id, AlbumImageVariant::Tile),
+            previewLarge: AlbumImages::url($photo->id, AlbumImageVariant::TileLarge),
             detailUrl: '/album/photo/' . $photo->id,
             userAlbumsUrl: '/album/user/' . $photo->user_id,
             userAlbumUrl: '/album/' . $photo->album_id,
             commentsUrl: $showDiscussion ? '/album/photo/' . $photo->id . '/comments' : '',
             commCount: $showDiscussion ? $photo->comm_count : 0,
             views: $photo->views,
+            metrics: [
+                'new'             => ['icon' => 'clock', 'value' => $this->dateFormatter->day($photo->time)],
+                'recent-comments' => ['icon' => 'clock', 'value' => $latestComment !== false ? $this->dateFormatter->day($latestComment) : ''],
+                'comments'        => ['icon' => 'message-circle', 'value' => $showDiscussion ? $photo->comm_count : 0],
+                'my-comments'     => ['icon' => 'message-circle', 'value' => $showDiscussion ? $photo->comm_count : 0],
+                'views'           => ['icon' => 'eye', 'value' => $photo->views],
+                'downloads'       => ['icon' => 'download', 'value' => $photo->downloads],
+                'votes'           => ['icon' => 'thumbs-up', 'value' => $photo->rating],
+                'worst'           => ['icon' => 'thumbs-down', 'value' => $photo->rating],
+            ],
         );
     }
 
@@ -53,6 +65,12 @@ final readonly class PhotoPresenter
         bool $canManage,
         bool $isOwner,
     ): PhotoDetailDTO {
+        $description = trim($photo->description);
+        $firstLine = trim(strtok($description, "\r\n") ?: '');
+        $title = $firstLine === ''
+            ? sprintf(__('Photo from %s'), $photo->album->name)
+            : (mb_strlen($firstLine) > 80 ? mb_substr($firstLine, 0, 79) . '…' : $firstLine);
+
         return new PhotoDetailDTO(
             id: $photo->id,
             userId: $photo->user_id,
@@ -62,8 +80,11 @@ final readonly class PhotoPresenter
             picture: AlbumImages::url($photo->id, AlbumImageVariant::Original),
             previewPicture: AlbumImages::url($photo->id, AlbumImageVariant::Fit),
             // Escaped by the plain text formatter and given the smiley images, so it is markup.
+            title: $title,
+            width: $photo->width,
+            height: $photo->height,
             formattedDescription: new Markup(
-                $this->smiliesRenderer->render(PlainTextFormatter::toHtml((string) $photo->description)),
+                $description === $title ? '' : $this->smiliesRenderer->render(PlainTextFormatter::toHtml($description)),
                 'UTF-8'
             ),
             displayDate: $this->dateFormatter->format($photo->time),

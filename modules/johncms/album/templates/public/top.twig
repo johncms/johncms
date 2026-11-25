@@ -1,12 +1,17 @@
-{#
-    A rating of photos — newest, most voted, most viewed and so on.
-
-    @param list<PhotoViewDTO> photos
-    @param int      total
-    @param ?Markup  pagination
-#}
+{# @var photos list<\Johncms\Modules\Album\Application\DTO\PhotoViewDTO> #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained site-content--wide{% endblock %}
+
 {% block content %}
-    {% include '@album/public/components/photo-grid.twig' with {photos: photos, total: total, pagination: pagination} only %}
+    {% include '@album/public/components/filters.twig' with {filters: filters} only %}
+    {% if photos %}
+        {% include '@album/public/components/tiles.twig' with {photos: photos, filter: filter} only %}
+        <div class="site-album-pagination">
+            {{ pager }}
+            <p class="site-album-muted">{{ __('%d–%d of %d')|format(first, last, total) }}</p>
+        </div>
+    {% else %}
+        <p class="site-album-empty">{{ __('The list is empty') }}</p>
+    {% endif %}
 {% endblock %}

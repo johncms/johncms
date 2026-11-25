@@ -64,8 +64,8 @@ final readonly class ShowAlbumController
             return $this->renderPasswordForm($al, $e);
         }
 
-        $title = __('Albums');
-        $this->navChain->add($title, '/album');
+        $title = $result->albumName;
+        $this->navChain->add(__('Albums'), '/album');
         $userAlbumsLabel = $result->ownerId === $this->currentUser->id() ? __('Your albums') : __('User albums');
         $this->navChain->add($userAlbumsLabel, '/album/user/' . $result->ownerId);
         $this->navChain->add($result->albumName);
@@ -80,6 +80,17 @@ final readonly class ShowAlbumController
                 'has_add_photo' => $result->hasAddPhoto,
                 'upload_url'    => '/album/' . $result->albumId . '/upload',
                 'lock_url'      => $result->isUnlocked ? $url . '/lock' : '',
+                'owner_id'      => $result->ownerId,
+                'owner_name'    => $result->ownerName,
+                'description'   => $result->description,
+                'access_mode'   => $result->accessMode,
+                'actions'       => [
+                    'edit_url'     => $url . '/edit',
+                    'delete_url'   => $url . '/delete',
+                    'up_url'       => '',
+                    'down_url'     => '',
+                    'count_photos' => $pagination->getTotal(),
+                ],
                 'pagination'    => $pagination->hasPages() ? $pagination->render() : null,
                 'message'       => $this->messages->pull(),
             ]

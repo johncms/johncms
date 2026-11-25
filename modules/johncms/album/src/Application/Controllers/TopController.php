@@ -8,6 +8,7 @@ use Johncms\Http\PageMeta;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Modules\Album\Application\Services\AlbumFeedNavigation;
 use Johncms\Modules\Album\Application\UseCases\GetTopUseCase;
 use Johncms\Modules\Album\Domain\Enums\TopFilter;
 use Johncms\NavChain;
@@ -19,6 +20,7 @@ final readonly class TopController
         private GetTopUseCase $useCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private AlbumFeedNavigation $feeds,
     ) {
     }
 
@@ -50,7 +52,11 @@ final readonly class TopController
                 'page_title' => $title,
                 'photos'     => $photos,
                 'total'      => $total,
-                'pagination' => $pagination->hasPages() ? $pagination->render() : null,
+                'pager'      => $pagination->hasPages() ? $pagination->render() : null,
+                'filters'    => $this->feeds->items($topFilter),
+                'filter'     => $topFilter->slug() ?? 'new',
+                'first'      => $pagination->getOffset() + 1,
+                'last'       => min($pagination->getOffset() + $pagination->getPerPage(), $total),
             ]
         );
     }

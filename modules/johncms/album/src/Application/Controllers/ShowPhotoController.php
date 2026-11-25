@@ -14,6 +14,8 @@ use Johncms\Modules\Album\Application\Exceptions\AlbumPasswordRequiredException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
 use Johncms\Modules\Album\Application\Services\AlbumMessages;
 use Johncms\Modules\Album\Application\Services\AlbumDiscussionAccess;
+use Johncms\Modules\Album\Application\Services\AlbumImages;
+use Johncms\Modules\Album\Domain\Enums\AlbumImageVariant;
 use Johncms\Modules\Album\Application\UseCases\GetPhotoViewUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Request;
@@ -94,6 +96,7 @@ final readonly class ShowPhotoController
         }
 
         $result = $this->useCase->execute($albumPhoto);
+        $title = $result->photo->title;
         $this->navChain->add(__('Albums'), '/album');
         $userAlbumsLabel = $result->ownerId === $this->currentUser->id() ? __('Your albums') : __('User albums');
         $this->navChain->add($userAlbumsLabel, '/album/user/' . $result->ownerId);
@@ -114,6 +117,8 @@ final readonly class ShowPhotoController
                 'previous_url'    => $result->previousId !== null ? '/album/photo/' . $result->previousId : null,
                 'next_url'        => $result->nextId !== null ? '/album/photo/' . $result->nextId : null,
                 'discussion'      => $discussion,
+                'previous_image'  => $result->previousId !== null ? AlbumImages::url($result->previousId, AlbumImageVariant::Fit) : '',
+                'next_image'      => $result->nextId !== null ? AlbumImages::url($result->nextId, AlbumImageVariant::Fit) : '',
             ]
         );
     }

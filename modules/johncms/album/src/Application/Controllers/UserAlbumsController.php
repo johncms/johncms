@@ -8,7 +8,11 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Album\Application\Exceptions\AlbumOwnerNotFoundException;
 use Johncms\Modules\Album\Application\Services\AlbumMessages;
+use Johncms\Modules\Album\Application\Services\AlbumImages;
+use Johncms\Modules\Album\Application\Services\AlbumManagement;
 use Johncms\Modules\Album\Application\UseCases\GetUserAlbumsUseCase;
+use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
+use Johncms\Modules\Album\Domain\Enums\AlbumImageVariant;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -42,8 +46,10 @@ final readonly class UserAlbumsController
 
         $albums = [];
         $totalPhotos = 0;
-        foreach ($result->albums as $album) {
+        $last = $result->albums->count() - 1;
+        foreach ($result->albums->values() as $index => $album) {
             $totalPhotos += $album->photos_count;
+            $coverId = $result->coverIds[$album->id] ?? null;
 
             $row = [
                 'name'         => $album->name,
@@ -51,11 +57,15 @@ final readonly class UserAlbumsController
                 'count_photos' => $album->photos_count,
                 'album_url'    => '/album/' . $album->id,
                 'has_edit'     => $result->canManage,
+                'mode'         => AlbumAccess::fromStored($album->access)->value,
+                'cover'        => $coverId !== null ? AlbumImages::url($coverId, AlbumImageVariant::Tile) : null,
+                'coverLarge'   => $coverId !== null ? AlbumImages::url($coverId, AlbumImageVariant::TileLarge) : null,
+                'coverLocked'  => isset($result->lockedCovers[$album->id]),
             ];
 
             if ($result->canManage) {
-                $row['up_url'] = '/album/' . $album->id . '/move-up';
-                $row['down_url'] = '/album/' . $album->id . '/move-down';
+                $row['up_url'] = $index > 0 ? '/album/' . $album->id . '/move-up' : '';
+                $row['down_url'] = $index < $last ? '/album/' . $album->id . '/move-down' : '';
                 $row['edit_url'] = '/album/' . $album->id . '/edit';
                 $row['delete_url'] = '/album/' . $album->id . '/delete';
             }
@@ -72,6 +82,8 @@ final readonly class UserAlbumsController
         return new ViewResponse(
             '@album/public/list.twig',
             [
+                'title'        => $title,
+                'page_title'   => $title,
                 'owner'        => [
                     'id'             => $owner->id,
                     'nick'           => $owner->name,
@@ -83,6 +95,8 @@ final readonly class UserAlbumsController
                 'albums'       => $albums,
                 'total_photos' => $totalPhotos,
                 'create_url'   => $result->canCreate ? '/album/user/' . $owner->id . '/create' : '',
+                'at_limit'     => $result->canManage && ! $result->canCreate,
+                'album_limit'  => AlbumManagement::MAX_ALBUMS,
                 'message'      => $this->messages->pull(),
             ]
         );

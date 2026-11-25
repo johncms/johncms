@@ -1,0 +1,24 @@
+{# @var album array URLs and count of photos for the selected album. #}
+<ul class="site-popover__panel">
+    <li><a href="{{ album.edit_url }}" class="site-popover__item">
+        {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %} {{ __('Edit') }}
+    </a></li>
+    {% for direction, label in {up: __('Earlier'), down: __('Later')} %}
+        {% if album[direction ~ '_url'] %}
+            <li><form action="{{ album[direction ~ '_url'] }}" method="post">
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                <button type="submit" class="site-popover__item">
+                    {% include '@theme/components/icon.twig' with {name: 'arrow-' ~ direction, size: 14} only %} {{ label }}
+                </button>
+            </form></li>
+        {% endif %}
+    {% endfor %}
+    <li><form action="{{ album.delete_url }}" method="post"
+              data-confirm="{{ __('Delete this album and its %d photos, including votes and comments?')|format(album.count_photos) }}"
+              data-confirm-button="{{ __('Delete') }}">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <button type="submit" class="site-popover__item site-popover__item--danger">
+            {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %} {{ __('Delete') }}
+        </button>
+    </form></li>
+</ul>

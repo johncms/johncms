@@ -8,6 +8,7 @@ use Johncms\Modules\Album\Application\DTO\AlbumViewResultDTO;
 use Johncms\Modules\Album\Application\Exceptions\AlbumNotFoundException;
 use Johncms\Modules\Album\Application\Services\AlbumManagement;
 use Johncms\Modules\Album\Application\Services\PhotoPresenter;
+use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
@@ -43,6 +44,9 @@ final readonly class GetAlbumViewUseCase
             albumId: $album->id,
             ownerId: $album->user_id,
             albumName: $album->name,
+            ownerName: $album->user->name ?? '',
+            description: $album->description,
+            accessMode: AlbumAccess::fromStored($album->access)->value,
             photos: $photos,
             hasAddPhoto: $this->management->allows($album->user_id),
             isUnlocked: $this->ensureAccess->isUnlocked($album),
