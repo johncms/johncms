@@ -13,6 +13,8 @@ use Johncms\Modules\Album\Application\UseCases\GetPhotoViewUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Symfony\Component\HttpFoundation\RedirectResponse;
+use Symfony\Component\HttpFoundation\Response;
 
 final readonly class ShowPhotoController
 {
@@ -24,24 +26,35 @@ final readonly class ShowPhotoController
     ) {
     }
 
-    public function __invoke(Request $request, int $img): ViewResponse
+    public function __invoke(Request $request, int $img): ViewResponse|RedirectResponse
     {
-        $submittedPassword = $request->body('password');
+        $url = '/album/photo/' . $img;
+        $commentId = $request->queryInt('comment');
+        if ($commentId > 0) {
+            $url .= '?comment=' . $commentId;
+        }
         $page = $request->query->has('page') ? max(1, $request->queryInt('page')) : null;
         $addToProfile = $request->query->has('profile');
 
         try {
-            $result = $this->useCase->execute($img, $page, $submittedPassword, $addToProfile);
+            if ($request->isMethod('POST')) {
+                $this->useCase->unlock($img, $request->body('password'));
+
+                return new RedirectResponse($url, Response::HTTP_SEE_OTHER);
+            }
+
+            $result = $this->useCase->execute($img, $page, $addToProfile);
         } catch (AlbumPhotoNotFoundException) {
-            return $this->renderResult(__('Wrong data'));
+            return $this->renderResult(__('Wrong data'), Response::HTTP_NOT_FOUND);
         } catch (AlbumAccessDeniedException $e) {
             return $this->renderResult(
                 __('Access denied'),
+                Response::HTTP_FORBIDDEN,
                 '/album/user/' . $e->ownerId,
                 __('Album List'),
             );
         } catch (AlbumPasswordRequiredException $e) {
-            return $this->renderPasswordForm($e);
+            return $this->renderPasswordForm($url, $e);
         }
 
         $title = __('View photo');
@@ -71,7 +84,7 @@ final readonly class ShowPhotoController
         );
     }
 
-    private function renderPasswordForm(AlbumPasswordRequiredException $e): ViewResponse
+    private function renderPasswordForm(string $url, AlbumPasswordRequiredException $e): ViewResponse
     {
         $title = __('Albums');
         return new ViewResponse(
@@ -79,14 +92,15 @@ final readonly class ShowPhotoController
             [
                 'title'         => $title,
                 'page_title'    => $title,
-                'action_url'    => '/album/' . $e->albumId,
+                'action_url'    => $url,
                 'back_url'      => '/album/user/' . $e->ownerId,
                 'error_message' => $e->incorrectPassword ? __('Incorrect Password') : '',
-            ]
+            ],
+            $e->incorrectPassword ? Response::HTTP_UNPROCESSABLE_ENTITY : Response::HTTP_OK
         );
     }
 
-    private function renderResult(string $message, string $backUrl = '', string $backUrlName = ''): ViewResponse
+    private function renderResult(string $message, int $status, string $backUrl = '', string $backUrlName = ''): ViewResponse
     {
         return new ViewResponse(
             '@theme/pages/result.twig',
@@ -96,7 +110,8 @@ final readonly class ShowPhotoController
                 'message'       => $message,
                 'back_url'      => $backUrl,
                 'back_url_name' => $backUrlName,
-            ]
+            ],
+            $status
         );
     }
 }

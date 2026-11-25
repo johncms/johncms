@@ -32,16 +32,18 @@ final readonly class GetAlbumViewUseCase
     ) {
     }
 
-    public function count(int $albumId, ?string $submittedPassword): int
+    public function count(int $albumId): int
     {
-        $album = $this->loadAccessibleAlbum($albumId, $submittedPassword);
+        $album = $this->loadAlbum($albumId);
+        $this->ensureAccess->execute($album);
 
         return $this->photoRepository->countByAlbum($album->id);
     }
 
-    public function getPage(int $albumId, int $limit, int $offset, ?string $submittedPassword): AlbumViewResultDTO
+    public function getPage(int $albumId, int $limit, int $offset): AlbumViewResultDTO
     {
-        $album = $this->loadAccessibleAlbum($albumId, $submittedPassword);
+        $album = $this->loadAlbum($albumId);
+        $this->ensureAccess->execute($album);
 
         $items = $this->photoRepository->getPhotosByAlbum($albumId, $limit, $offset);
         $photoIds = $items->map(static fn (AlbumPhoto $photo): int => $photo->id)->all();
@@ -68,17 +70,27 @@ final readonly class GetAlbumViewUseCase
             albumName: $album->name,
             photos: $photos,
             hasAddPhoto: $hasAddPhoto,
+            isUnlocked: $this->ensureAccess->isUnlocked($album),
         );
     }
 
-    private function loadAccessibleAlbum(int $albumId, ?string $submittedPassword): Album
+    public function unlock(int $albumId, string $password): void
+    {
+        $this->ensureAccess->unlock($this->loadAlbum($albumId), $password);
+    }
+
+    public function lock(int $albumId): void
+    {
+        $this->loadAlbum($albumId);
+        $this->ensureAccess->lock($albumId);
+    }
+
+    private function loadAlbum(int $albumId): Album
     {
         $album = $this->albumRepository->findById($albumId);
         if ($album === null) {
             throw new AlbumNotFoundException();
         }
-
-        $this->ensureAccess->execute($album, $submittedPassword);
 
         return $album;
     }

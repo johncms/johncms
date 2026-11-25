@@ -88,6 +88,7 @@ return static function (RouteCollection $router): void {
         $r->map(['GET', 'POST'], '/album/photo/{img:number}', ShowPhotoController::class)->name('album.photo');
 
         // Album viewer (POST handles the password form for protected albums).
+        $r->post('/album/{al:number}/lock', [ShowAlbumController::class, 'lock'])->name('album.album.lock');
         $r->map(['GET', 'POST'], '/album/{al:number}', ShowAlbumController::class)->name('album.show');
     });
     $albumGroup->addMiddleware(AuthorizedUserMiddleware::class);

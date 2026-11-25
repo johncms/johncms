@@ -10,6 +10,7 @@ use Johncms\Modules\Album\Application\DTO\PhotoPageResultDTO;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
 use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Modules\Album\Application\Services\PhotoPresenter;
+use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumVoteRepositoryInterface;
@@ -33,15 +34,10 @@ final readonly class GetPhotoViewUseCase
     ) {
     }
 
-    public function execute(int $photoId, ?int $page, ?string $submittedPassword, bool $addToProfile): PhotoPageResultDTO
+    public function execute(int $photoId, ?int $page, bool $addToProfile): PhotoPageResultDTO
     {
-        $photo = $this->photoRepository->findById($photoId);
-        if ($photo === null || $photo->album === null) {
-            throw new AlbumPhotoNotFoundException();
-        }
-
-        $album = $photo->album;
-        $this->ensureAccess->execute($album, $submittedPassword);
+        $album = $this->getAlbum($photoId);
+        $this->ensureAccess->execute($album);
 
         $total = $this->photoRepository->countByAlbum($album->id);
 
@@ -86,6 +82,21 @@ final readonly class GetPhotoViewUseCase
             offset: max(0, $offset),
             successMessage: $successMessage,
         );
+    }
+
+    public function unlock(int $photoId, string $password): void
+    {
+        $this->ensureAccess->unlock($this->getAlbum($photoId), $password);
+    }
+
+    private function getAlbum(int $photoId): Album
+    {
+        $photo = $this->photoRepository->findById($photoId);
+        if ($photo === null || $photo->album === null) {
+            throw new AlbumPhotoNotFoundException();
+        }
+
+        return $photo->album;
     }
 
     private function canVote(AlbumPhoto $photo): bool

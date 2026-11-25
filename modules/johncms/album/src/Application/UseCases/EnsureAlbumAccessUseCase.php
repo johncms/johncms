@@ -13,14 +13,11 @@ use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\Modules\Album\Domain\Models\Album;
 
-/**
- * Shared access guard for an album (reused by show, comments and download).
- *
- * Mirrors the legacy show.php flow: private albums are owner/admin only,
- * password-protected albums keep the unlocked password in the `ap` session key.
- */
+/** Shared access rule for album pages, comments and files. */
 final readonly class EnsureAlbumAccessUseCase
 {
+    private const string SESSION_KEY = 'ap';
+
     public function __construct(
         private CurrentUser $currentUser,
         private Session $session,
@@ -32,14 +29,9 @@ final readonly class EnsureAlbumAccessUseCase
      * @throws AlbumAccessDeniedException     when a private album is closed for the viewer
      * @throws AlbumPasswordRequiredException when a password-protected album is still locked
      */
-    public function execute(Album $album, ?string $submittedPassword = null): void
+    public function execute(Album $album): void
     {
         $access = AlbumAccess::fromStored($album->access);
-
-        // Leaving a non password-protected album clears any unlocked-password session.
-        if ($access !== AlbumAccess::Password) {
-            $this->session->remove('ap');
-        }
 
         if ($album->user_id === $this->currentUser->id() || $this->accessChecker->allows(AlbumPermissions::MODERATE)) {
             return;
@@ -49,19 +41,58 @@ final readonly class EnsureAlbumAccessUseCase
             throw new AlbumAccessDeniedException($album->user_id);
         }
 
-        if ($access === AlbumAccess::Password) {
-            $incorrectPassword = false;
-            if ($submittedPassword !== null) {
-                if ($album->password === trim($submittedPassword)) {
-                    $this->session->set('ap', $album->password);
-                } else {
-                    $incorrectPassword = true;
-                }
-            }
-
-            if (! $this->session->has('ap') || $this->session->get('ap') !== $album->password) {
-                throw new AlbumPasswordRequiredException($album->id, $album->user_id, $incorrectPassword);
-            }
+        if ($access === AlbumAccess::Password && ! $this->isUnlocked($album)) {
+            throw new AlbumPasswordRequiredException($album->id, $album->user_id, false);
         }
+    }
+
+    public function unlock(Album $album, string $submittedPassword): void
+    {
+        try {
+            $this->execute($album);
+
+            return;
+        } catch (AlbumPasswordRequiredException) {
+            // Only a locked password-protected album needs a password check.
+        }
+
+        if ($album->password === null || $album->password === '' || ! hash_equals($album->password, trim($submittedPassword))) {
+            throw new AlbumPasswordRequiredException($album->id, $album->user_id, true);
+        }
+
+        $unlocks = $this->unlocks();
+        $unlocks[$album->id] = $this->fingerprint($album->password);
+        $this->session->set(self::SESSION_KEY, $unlocks);
+    }
+
+    public function lock(int $albumId): void
+    {
+        $unlocks = $this->unlocks();
+        unset($unlocks[$albumId]);
+        $this->session->set(self::SESSION_KEY, $unlocks);
+    }
+
+    public function isUnlocked(Album $album): bool
+    {
+        $unlocked = $this->unlocks()[$album->id] ?? null;
+
+        return AlbumAccess::fromStored($album->access) === AlbumAccess::Password
+            && $album->password !== null
+            && $album->password !== ''
+            && is_string($unlocked)
+            && hash_equals($this->fingerprint($album->password), $unlocked);
+    }
+
+    private function fingerprint(string $storedPassword): string
+    {
+        return hash('sha256', $this->currentUser->id() . ':' . $storedPassword);
+    }
+
+    /** @return array<int, mixed> */
+    private function unlocks(): array
+    {
+        $unlocks = $this->session->get(self::SESSION_KEY);
+
+        return is_array($unlocks) ? $unlocks : [];
     }
 }

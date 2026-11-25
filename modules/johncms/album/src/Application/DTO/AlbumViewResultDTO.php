@@ -15,6 +15,7 @@ final readonly class AlbumViewResultDTO
         public string $albumName,
         public array $photos,
         public bool $hasAddPhoto,
+        public bool $isUnlocked,
     ) {
     }
 }

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Album;
 
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
+use Johncms\Modules\Album\Domain\Models\Album;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
@@ -30,7 +31,7 @@ final class AccessTest extends FunctionalTestCase
         $list = $this->handleRequest('/album/user/' . $owner->id, cookies: $visitor);
         self::assertStringNotContainsString('href="/album/' . $album . '"', (string) $list->getContent());
         $denied = $this->handleRequest('/album/photo/' . $photo, cookies: $visitor);
-        self::assertLessThan(500, $denied->getStatusCode());
+        self::assertSame(403, $denied->getStatusCode());
         self::assertStringNotContainsString('Album photo fixture', (string) $denied->getContent());
 
         foreach ([$owner, FunctionalUserFactory::createSupervisor()] as $viewer) {
@@ -43,32 +44,71 @@ final class AccessTest extends FunctionalTestCase
     public function testAnAlbumPasswordUnlocksThePhotoInTheSameSession(): void
     {
         $owner = FunctionalUserFactory::create();
-        [$album, $photo] = $this->createAlbum($owner->id, AlbumAccess::Password, 'album-test-password');
+        [, $photo] = $this->createAlbum($owner->id, AlbumAccess::Password, 'album-test-password');
         $cookies = $this->actingAs(FunctionalUserFactory::create());
-        $albumUrl = '/album/' . $album;
         $photoUrl = '/album/photo/' . $photo;
 
         $locked = $this->handleRequest($photoUrl, cookies: $cookies);
+        self::assertStringContainsString('action="' . $photoUrl . '"', (string) $locked->getContent());
         self::assertStringContainsString('name="password"', (string) $locked->getContent());
         self::assertStringNotContainsString('Album photo fixture', (string) $locked->getContent());
 
         $wrong = $this->handleRequest(
-            uri: $albumUrl,
+            uri: $photoUrl,
             method: 'POST',
             parameters: $this->withCsrfToken(['password' => 'other-password']),
             cookies: $cookies,
         );
+        self::assertSame(422, $wrong->getStatusCode());
         self::assertStringContainsString('name="password"', (string) $wrong->getContent());
 
-        $this->handleRequest(
-            uri: $albumUrl,
+        $redirect = $this->handleRequest(
+            uri: $photoUrl,
             method: 'POST',
             parameters: $this->withCsrfToken(['password' => 'album-test-password']),
             cookies: $cookies,
         );
+        self::assertSame(303, $redirect->getStatusCode());
+        self::assertSame($photoUrl, $redirect->headers->get('Location'));
         $unlocked = $this->handleRequest($photoUrl, cookies: $cookies);
         self::assertSame(200, $unlocked->getStatusCode());
         self::assertStringContainsString('Album photo fixture', (string) $unlocked->getContent());
+    }
+
+    public function testEachPasswordUnlockPersistsUntilLockedOrChanged(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        [$first] = $this->createAlbum($owner->id, AlbumAccess::Password, 'shared-password');
+        [$second] = $this->createAlbum($owner->id, AlbumAccess::Password, 'shared-password');
+        [$public] = $this->createAlbum($owner->id, AlbumAccess::Public);
+        $cookies = $this->actingAs(FunctionalUserFactory::create());
+        $firstUrl = '/album/' . $first;
+        $secondUrl = '/album/' . $second;
+
+        $unlock = fn (string $url) => $this->handleRequest(
+            uri: $url,
+            method: 'POST',
+            parameters: $this->withCsrfToken(['password' => 'shared-password']),
+            cookies: $cookies,
+        );
+        self::assertSame(303, $unlock($firstUrl)->getStatusCode());
+        self::assertStringContainsString('name="password"', (string) $this->handleRequest($secondUrl, cookies: $cookies)->getContent());
+        self::assertSame(303, $unlock($secondUrl)->getStatusCode());
+
+        $this->handleRequest('/album/user/' . $owner->id, cookies: $cookies);
+        $this->handleRequest('/album/' . $public, cookies: $cookies);
+        foreach ([$firstUrl, $secondUrl] as $url) {
+            self::assertStringContainsString('action="' . $url . '/lock"', (string) $this->handleRequest($url, cookies: $cookies)->getContent());
+        }
+
+        Album::query()->whereKey($second)->update(['password' => 'changed-password']);
+        self::assertStringContainsString('name="password"', (string) $this->handleRequest($secondUrl, cookies: $cookies)->getContent());
+        self::assertStringContainsString('action="' . $firstUrl . '/lock"', (string) $this->handleRequest($firstUrl, cookies: $cookies)->getContent());
+
+        $closed = $this->handleRequest(uri: $firstUrl . '/lock', method: 'POST', parameters: $this->withCsrfToken(), cookies: $cookies);
+        self::assertSame(303, $closed->getStatusCode());
+        self::assertSame($firstUrl, $closed->headers->get('Location'));
+        self::assertStringContainsString('name="password"', (string) $this->handleRequest($firstUrl, cookies: $cookies)->getContent());
     }
 
     public static function guestRoutes(): iterable

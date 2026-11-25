@@ -6,7 +6,6 @@ namespace Johncms\Modules\Album\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\View\ViewResponse;
-use Johncms\Http\Session;
 use Johncms\Modules\Album\Application\Exceptions\AlbumOwnerNotFoundException;
 use Johncms\Modules\Album\Application\UseCases\GetUserAlbumsUseCase;
 use Johncms\NavChain;
@@ -14,7 +13,6 @@ use Johncms\NavChain;
 final readonly class UserAlbumsController
 {
     public function __construct(
-        private Session $session,
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private GetUserAlbumsUseCase $useCase,
@@ -23,9 +21,6 @@ final readonly class UserAlbumsController
 
     public function __invoke(int $id): ViewResponse
     {
-        // Leaving the album list clears any unlocked password-protected album session.
-        $this->session->remove('ap');
-
         try {
             $result = $this->useCase->execute($id);
         } catch (AlbumOwnerNotFoundException $e) {

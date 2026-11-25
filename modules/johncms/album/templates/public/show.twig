@@ -6,6 +6,7 @@
     @param ?Markup  pagination
     @param bool     has_add_photo
     @param string   upload_url
+    @var lock_url string
 #}
 {% extends '@theme/layouts/default.twig' %}
 
@@ -14,6 +15,13 @@
         <div class="mb-3">
             <a href="{{ upload_url }}" class="btn btn-primary">{{ __('Add image') }}</a>
         </div>
+    {% endif %}
+
+    {% if lock_url %}
+        <form action="{{ lock_url }}" method="post" class="mb-3">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+            <button type="submit" class="btn btn-secondary">{{ __('Close access') }}</button>
+        </form>
     {% endif %}
 
     {% include '@album/public/components/photo-grid.twig' with {photos: photos, total: total, pagination: pagination} only %}

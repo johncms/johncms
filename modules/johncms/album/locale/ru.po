@@ -605,3 +605,6 @@ msgid_plural "%d photos in public albums"
 msgstr[0] "%d фото в открытых альбомах"
 msgstr[1] "%d фото в открытых альбомах"
 msgstr[2] "%d фото в открытых альбомах"
+
+msgid "Close access"
+msgstr "Закрыть доступ"

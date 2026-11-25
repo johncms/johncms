@@ -14,6 +14,8 @@ use Johncms\Modules\Album\Application\UseCases\GetAlbumViewUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Symfony\Component\HttpFoundation\RedirectResponse;
+use Symfony\Component\HttpFoundation\Response;
 
 final readonly class ShowAlbumController
 {
@@ -26,31 +28,33 @@ final readonly class ShowAlbumController
     ) {
     }
 
-    public function __invoke(Request $request, int $al): ViewResponse
+    public function __invoke(Request $request, int $al): ViewResponse|RedirectResponse
     {
-        $submittedPassword = $request->body('password');
-
+        $url = '/album/' . $al;
         try {
-            $pagination = $this->paginationFactory->create($this->useCase->count($al, $submittedPassword));
+            if ($request->isMethod('POST')) {
+                $this->useCase->unlock($al, $request->body('password'));
 
-            if ($request->getMethod() !== 'POST') {
-                $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-                if ($redirectUrl !== null) {
-                    redirect($redirectUrl);
-                }
+                return new RedirectResponse($url, Response::HTTP_SEE_OTHER);
+            }
+
+            $pagination = $this->paginationFactory->create($this->useCase->count($al));
+            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+            if ($redirectUrl !== null) {
+                redirect($redirectUrl);
             }
 
             $result = $this->useCase->getPage(
                 $al,
                 $pagination->getPerPage(),
-                $pagination->getOffset(),
-                $submittedPassword
+                $pagination->getOffset()
             );
         } catch (AlbumNotFoundException) {
-            return $this->renderResult(__('Wrong data'));
+            return $this->renderResult(__('Wrong data'), Response::HTTP_NOT_FOUND);
         } catch (AlbumAccessDeniedException $e) {
             return $this->renderResult(
                 __('Access denied'),
+                Response::HTTP_FORBIDDEN,
                 '/album/user/' . $e->ownerId,
                 __('Album List'),
             );
@@ -73,9 +77,21 @@ final readonly class ShowAlbumController
                 'total'         => $pagination->getTotal(),
                 'has_add_photo' => $result->hasAddPhoto,
                 'upload_url'    => '/album/' . $result->albumId . '/upload',
+                'lock_url'      => $result->isUnlocked ? $url . '/lock' : '',
                 'pagination'    => $pagination->hasPages() ? $pagination->render() : null,
             ]
         );
+    }
+
+    public function lock(int $al): ViewResponse|RedirectResponse
+    {
+        try {
+            $this->useCase->lock($al);
+        } catch (AlbumNotFoundException) {
+            return $this->renderResult(__('Wrong data'), Response::HTTP_NOT_FOUND);
+        }
+
+        return new RedirectResponse('/album/' . $al, Response::HTTP_SEE_OTHER);
     }
 
     private function renderPasswordForm(int $albumId, AlbumPasswordRequiredException $e): ViewResponse
@@ -89,11 +105,12 @@ final readonly class ShowAlbumController
                 'action_url'    => '/album/' . $albumId,
                 'back_url'      => '/album/user/' . $e->ownerId,
                 'error_message' => $e->incorrectPassword ? __('Incorrect Password') : '',
-            ]
+            ],
+            $e->incorrectPassword ? Response::HTTP_UNPROCESSABLE_ENTITY : Response::HTTP_OK
         );
     }
 
-    private function renderResult(string $message, string $backUrl = '', string $backUrlName = ''): ViewResponse
+    private function renderResult(string $message, int $status, string $backUrl = '', string $backUrlName = ''): ViewResponse
     {
         return new ViewResponse(
             '@theme/pages/result.twig',
@@ -103,7 +120,8 @@ final readonly class ShowAlbumController
                 'message'       => $message,
                 'back_url'      => $backUrl,
                 'back_url_name' => $backUrlName,
-            ]
+            ],
+            $status
         );
     }
 }
