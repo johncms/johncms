@@ -91,13 +91,13 @@ final readonly class EditPhotoController
         try {
             return $this->getContextUseCase->execute($img);
         } catch (AlbumPhotoNotFoundException $e) {
-            return $this->renderError($e->getMessage());
+            return $this->renderError($e->getMessage(), Response::HTTP_NOT_FOUND);
         } catch (AlbumEditForbiddenException $e) {
-            return $this->renderError($e->getMessage(), 403);
+            return $this->renderError($e->getMessage(), Response::HTTP_FORBIDDEN);
         }
     }
 
-    private function renderError(string $message, int $status = 200): ViewResponse
+    private function renderError(string $message, int $status): ViewResponse
     {
         return new ViewResponse(
             '@theme/pages/result.twig',

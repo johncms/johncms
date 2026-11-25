@@ -8,6 +8,7 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Album\Application\DTO\PhotoPageResultDTO;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
+use Johncms\Modules\Album\Application\Services\AlbumManagement;
 use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Modules\Album\Application\Services\PhotoPresenter;
 use Johncms\Modules\Album\Domain\Models\Album;
@@ -23,6 +24,7 @@ final readonly class GetPhotoViewUseCase
         private AlbumPhotoRepositoryInterface $photoRepository,
         private EnsureAlbumAccessUseCase $ensureAccess,
         private EnsureVoteAccessUseCase $voteAccess,
+        private AlbumManagement $management,
         private PhotoPresenter $photoPresenter,
         private CurrentUser $currentUser,
         private AlbumPhotoStorage $photos,
@@ -58,7 +60,7 @@ final readonly class GetPhotoViewUseCase
                 $displayed,
                 $this->voteAccess->canVote($displayed),
                 $this->commentsEnabled(),
-                $this->accessChecker->allows(AlbumPermissions::MODERATE) || $isOwner,
+                $this->management->allows($album->user_id),
                 $isOwner,
             );
 

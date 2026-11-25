@@ -93,7 +93,8 @@ final readonly class UploadPhotoController
                 'error_message' => $errors,
                 'max_file_size' => (int) config('johncms.flsz'),
                 'field_height'  => $this->currentUser->user()->config->fieldHeight,
-            ]
+            ],
+            $errors === [] ? Response::HTTP_OK : Response::HTTP_UNPROCESSABLE_ENTITY
         );
     }
 
@@ -105,13 +106,13 @@ final readonly class UploadPhotoController
         try {
             return $this->getContextUseCase->execute($al);
         } catch (AlbumNotFoundException $e) {
-            return $this->renderError($e->getMessage());
+            return $this->renderError($e->getMessage(), Response::HTTP_NOT_FOUND);
         } catch (AlbumEditForbiddenException $e) {
-            return $this->renderError($e->getMessage(), 403);
+            return $this->renderError($e->getMessage(), Response::HTTP_FORBIDDEN);
         }
     }
 
-    private function renderError(string $message, int $status = 200): ViewResponse
+    private function renderError(string $message, int $status): ViewResponse
     {
         return new ViewResponse(
             '@theme/pages/result.twig',

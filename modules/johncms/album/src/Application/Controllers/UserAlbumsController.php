@@ -9,6 +9,7 @@ use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Album\Application\Exceptions\AlbumOwnerNotFoundException;
 use Johncms\Modules\Album\Application\UseCases\GetUserAlbumsUseCase;
 use Johncms\NavChain;
+use Symfony\Component\HttpFoundation\Response;
 
 final readonly class UserAlbumsController
 {
@@ -30,7 +31,8 @@ final readonly class UserAlbumsController
                     'title'   => __('Albums'),
                     'type'    => 'alert-danger',
                     'message' => $e->getMessage(),
-                ]
+                ],
+                Response::HTTP_NOT_FOUND
             );
         }
 

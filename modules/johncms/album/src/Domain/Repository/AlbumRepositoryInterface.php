@@ -16,6 +16,11 @@ interface AlbumRepositoryInterface
      */
     public function findUserById(int $userId): ?User;
 
+    /** Lock the owner row during the check and creation of a new album. */
+    public function lockOwner(int $ownerId): bool;
+
+    public function countByOwner(int $ownerId): int;
+
     /**
      * Find an album by id, or null when it does not exist.
      */

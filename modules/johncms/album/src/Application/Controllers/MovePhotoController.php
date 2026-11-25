@@ -89,7 +89,7 @@ final readonly class MovePhotoController
         try {
             $albumId = $this->movePhotoUseCase->execute($photo, $targetAlbumId);
         } catch (AlbumNotFoundException $e) {
-            return $this->renderError($e->getMessage());
+            return $this->renderError($e->getMessage(), Response::HTTP_UNPROCESSABLE_ENTITY);
         }
 
         return new ViewResponse(
@@ -112,13 +112,13 @@ final readonly class MovePhotoController
         try {
             return $this->getContextUseCase->execute($img);
         } catch (AlbumPhotoNotFoundException $e) {
-            return $this->renderError($e->getMessage());
+            return $this->renderError($e->getMessage(), Response::HTTP_NOT_FOUND);
         } catch (AlbumEditForbiddenException $e) {
-            return $this->renderError($e->getMessage(), 403);
+            return $this->renderError($e->getMessage(), Response::HTTP_FORBIDDEN);
         }
     }
 
-    private function renderError(string $message, int $status = 200): ViewResponse
+    private function renderError(string $message, int $status): ViewResponse
     {
         return new ViewResponse(
             '@theme/pages/result.twig',

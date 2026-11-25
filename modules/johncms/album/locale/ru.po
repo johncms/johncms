@@ -617,3 +617,6 @@ msgstr "Оставьте поле пустым, чтобы сохранить т
 
 msgid "You cannot vote for this photo."
 msgstr "Вы не можете голосовать за это фото."
+
+msgid "You can have up to %d albums."
+msgstr "Можно создать не больше %d альбомов."

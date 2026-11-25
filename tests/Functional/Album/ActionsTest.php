@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Album;
 
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
+use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Models\AlbumVote;
 use Tests\Functional\FunctionalTestCase;
@@ -13,6 +14,55 @@ use Tests\Support\FunctionalUserFactory;
 
 final class ActionsTest extends FunctionalTestCase
 {
+    public function testMembershipBanAlsoAppliesToDirectManagementRequests(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $album = Fixture::insert('cms_album_cat', ['user_id' => $owner->id, 'access' => 4]);
+        $photo = Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $owner->id]);
+        Fixture::insert('cms_ban_users', ['user_id' => $owner->id, 'ban_type' => 1, 'ban_time' => time() + 3600]);
+        $cookies = $this->actingAs($owner);
+
+        foreach ([
+            '/album/' . $album . '/move-up',
+            '/album/' . $album . '/delete',
+            '/album/photo/' . $photo . '/edit',
+            '/album/photo/' . $photo . '/move',
+            '/album/photo/' . $photo . '/delete',
+        ] as $url) {
+            $response = $this->handleRequest(
+                uri: $url,
+                method: 'POST',
+                parameters: $this->withCsrfToken(['confirmed' => '1']),
+                cookies: $cookies,
+            );
+            self::assertSame(403, $response->getStatusCode(), $url);
+        }
+
+        self::assertTrue(Album::query()->whereKey($album)->exists());
+        self::assertTrue(AlbumPhoto::query()->whereKey($photo)->exists());
+    }
+
+    public function testTheTwentyFirstAlbumCannotBeCreatedByPostingDirectly(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        for ($i = 0; $i < 19; $i++) {
+            Fixture::insert('cms_album_cat', ['user_id' => $owner->id, 'access' => 4]);
+        }
+        $cookies = $this->actingAs($owner);
+        $url = '/album/user/' . $owner->id . '/create';
+
+        $make = fn (string $name) => $this->handleRequest(
+            uri: $url,
+            method: 'POST',
+            parameters: $this->withCsrfToken(['name' => $name, 'access' => '4']),
+            cookies: $cookies,
+        );
+
+        self::assertSame(200, $make('Twentieth')->getStatusCode());
+        self::assertSame(422, $make('Twenty-first')->getStatusCode());
+        self::assertSame(20, Album::query()->where('user_id', $owner->id)->count());
+    }
+
     public function testVotingRequiresPhotoAccessAndCanOnlyBeDoneOnce(): void
     {
         $owner = FunctionalUserFactory::create(['postforum' => 6, 'datereg' => time() - 4 * 86400]);

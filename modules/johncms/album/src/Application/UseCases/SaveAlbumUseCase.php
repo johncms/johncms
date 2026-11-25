@@ -5,9 +5,12 @@ declare(strict_types=1);
 namespace Johncms\Modules\Album\Application\UseCases;
 
 use Johncms\Auth\Password\PasswordHasherInterface;
+use Johncms\Database\TransactionManagerInterface;
 use Johncms\Modules\Album\Application\DTO\EditAlbumContextDTO;
 use Johncms\Modules\Album\Application\DTO\SaveAlbumCommand;
+use Johncms\Modules\Album\Application\Exceptions\AlbumOwnerNotFoundException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumValidationException;
+use Johncms\Modules\Album\Application\Services\AlbumManagement;
 use Johncms\Modules\Album\Application\Services\RecentPublicPhotos;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
@@ -20,6 +23,7 @@ final readonly class SaveAlbumUseCase
         private AlbumPhotoRepositoryInterface $photoRepository,
         private RecentPublicPhotos $recentPhotos,
         private PasswordHasherInterface $hasher,
+        private TransactionManagerInterface $transactions,
     ) {
     }
 
@@ -50,11 +54,6 @@ final readonly class SaveAlbumUseCase
             $errors[] = __('Wrong data');
         }
 
-        // The album name must be unique within the owner's albums (only checked on create).
-        if (! $context->isEdit() && $this->albumRepository->existsByNameForUser($context->ownerId, $name)) {
-            $errors[] = __('The album already exists');
-        }
-
         if ($errors !== []) {
             throw new AlbumValidationException($errors);
         }
@@ -76,6 +75,20 @@ final readonly class SaveAlbumUseCase
             return;
         }
 
-        $this->albumRepository->create($context->ownerId, $name, $description, $hash, $access);
+        $this->transactions->run(function () use ($context, $name, $description, $hash, $access): void {
+            if (! $this->albumRepository->lockOwner($context->ownerId)) {
+                throw new AlbumOwnerNotFoundException();
+            }
+
+            if ($this->albumRepository->countByOwner($context->ownerId) >= AlbumManagement::MAX_ALBUMS) {
+                throw new AlbumValidationException([sprintf(__('You can have up to %d albums.'), AlbumManagement::MAX_ALBUMS)]);
+            }
+
+            if ($this->albumRepository->existsByNameForUser($context->ownerId, $name)) {
+                throw new AlbumValidationException([__('The album already exists')]);
+            }
+
+            $this->albumRepository->create($context->ownerId, $name, $description, $hash, $access);
+        });
     }
 }

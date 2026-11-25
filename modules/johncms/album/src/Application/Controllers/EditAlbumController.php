@@ -75,6 +75,8 @@ final readonly class EditAlbumController
 
         try {
             $this->saveAlbumUseCase->execute($command, $context);
+        } catch (AlbumOwnerNotFoundException $e) {
+            return $this->renderError($e->getMessage(), Response::HTTP_NOT_FOUND);
         } catch (AlbumValidationException $e) {
             return $this->renderForm($context, $command->toFormData(), $e->getErrors());
         }
@@ -97,7 +99,7 @@ final readonly class EditAlbumController
         } catch (AlbumOwnerNotFoundException $e) {
             return $this->renderError($e->getMessage(), Response::HTTP_NOT_FOUND);
         } catch (AlbumEditForbiddenException $e) {
-            return $this->renderError($e->getMessage(), 403);
+            return $this->renderError($e->getMessage(), Response::HTTP_FORBIDDEN);
         }
     }
 
@@ -108,7 +110,7 @@ final readonly class EditAlbumController
         } catch (AlbumNotFoundException $e) {
             return $this->renderError($e->getMessage(), Response::HTTP_NOT_FOUND);
         } catch (AlbumEditForbiddenException $e) {
-            return $this->renderError($e->getMessage(), 403);
+            return $this->renderError($e->getMessage(), Response::HTTP_FORBIDDEN);
         }
     }
 

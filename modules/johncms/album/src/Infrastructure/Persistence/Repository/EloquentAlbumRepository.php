@@ -20,6 +20,16 @@ final class EloquentAlbumRepository implements AlbumRepositoryInterface
         return User::query()->find($userId);
     }
 
+    public function lockOwner(int $ownerId): bool
+    {
+        return User::query()->whereKey($ownerId)->lockForUpdate()->first(['id']) !== null;
+    }
+
+    public function countByOwner(int $ownerId): int
+    {
+        return Album::query()->where('user_id', $ownerId)->count();
+    }
+
     public function findById(int $albumId): ?Album
     {
         return Album::query()->find($albumId);

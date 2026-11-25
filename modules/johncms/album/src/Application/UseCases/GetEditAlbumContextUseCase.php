@@ -4,21 +4,17 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Application\UseCases;
 
-use Johncms\Auth\Authorization\AccessCheckerInterface;
-use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Album\Application\DTO\EditAlbumContextDTO;
-use Johncms\Modules\Album\Application\Exceptions\AlbumEditForbiddenException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumNotFoundException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumOwnerNotFoundException;
-use Johncms\Modules\Album\Application\Services\AlbumPermissions;
+use Johncms\Modules\Album\Application\Services\AlbumManagement;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
 
 final readonly class GetEditAlbumContextUseCase
 {
     public function __construct(
-        private AccessCheckerInterface $accessChecker,
+        private AlbumManagement $management,
         private AlbumRepositoryInterface $albumRepository,
-        private CurrentUser $currentUser,
     ) {
     }
 
@@ -31,7 +27,7 @@ final readonly class GetEditAlbumContextUseCase
             throw new AlbumOwnerNotFoundException();
         }
 
-        $this->ensureCanManage($ownerId);
+        $this->management->ensureAllowed($ownerId);
 
         return new EditAlbumContextDTO(ownerId: $ownerId);
     }
@@ -46,18 +42,8 @@ final readonly class GetEditAlbumContextUseCase
             throw new AlbumNotFoundException();
         }
 
-        $this->ensureCanManage($album->user_id);
+        $this->management->ensureAllowed($album->user_id);
 
         return new EditAlbumContextDTO(ownerId: $album->user_id, album: $album);
-    }
-
-    private function ensureCanManage(int $ownerId): void
-    {
-        $isOwner = $ownerId === $this->currentUser->id() && ! isset($this->currentUser->user()->ban['1']);
-        $canModerate = $this->accessChecker->allows(AlbumPermissions::MODERATE);
-
-        if (! $isOwner && ! $canModerate) {
-            throw new AlbumEditForbiddenException();
-        }
     }
 }
