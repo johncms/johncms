@@ -68,40 +68,12 @@ interface AlbumPhotoRepositoryInterface
      */
     public function getPhotosByAlbum(int $albumId, int $limit, int $offset): Collection;
 
-    /**
-     * Get the album photo at the given offset (newest first), or null when out of range.
-     */
-    public function getPhotoByAlbumOffset(int $albumId, int $offset): ?AlbumPhoto;
+    /** @return array{previous: ?int, next: ?int} */
+    public function neighbors(int $albumId, int $photoId): array;
 
-    /**
-     * Whether the user has already been counted as a viewer of the photo.
-     */
-    public function hasUserView(int $userId, int $photoId): bool;
+    public function recordView(int $userId, int $photoId, int $time): void;
 
-    /**
-     * Record a unique view of the photo by the user.
-     */
-    public function addView(int $userId, int $photoId, int $time): void;
-
-    /**
-     * Recalculate and store the cached views counter of the photo.
-     */
-    public function refreshViewsCount(int $photoId): void;
-
-    /**
-     * Whether the user has already been counted as a downloader of the photo.
-     */
-    public function hasUserDownload(int $userId, int $photoId): bool;
-
-    /**
-     * Record a unique download of the photo by the user.
-     */
-    public function addDownload(int $userId, int $photoId, int $time): void;
-
-    /**
-     * Recalculate and store the cached downloads counter of the photo.
-     */
-    public function refreshDownloadsCount(int $photoId): void;
+    public function recordDownload(int $userId, int $photoId, int $time): void;
 
     /**
      * Increment the cached positive votes counter of the photo.

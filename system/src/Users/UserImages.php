@@ -90,22 +90,58 @@ final readonly class UserImages
      */
     public function storePhoto(int $userId, callable $generate, callable $generatePreview): void
     {
-        $this->storage->storeGenerated($this->photoPath($userId), $generate);
-        $this->storage->storeGenerated($this->photoPreviewPath($userId), $generatePreview);
+        $directory = sys_get_temp_dir() . '/johncms-profile-' . bin2hex(random_bytes(12));
+        if (! mkdir($directory, 0700)) {
+            throw new StorageException('Could not prepare temporary profile images.');
+        }
+
+        $photo = $directory . '/original.jpg';
+        $preview = $directory . '/preview.jpg';
+        try {
+            $generate($photo);
+            $generatePreview($preview);
+            $this->replacePhoto($userId, $photo, $preview);
+        } finally {
+            if (is_file($photo)) {
+                unlink($photo);
+            }
+            if (is_file($preview)) {
+                unlink($preview);
+            }
+            rmdir($directory);
+        }
     }
 
-    /**
-     * Take the photo of the profile from two files that are already on the disk.
-     *
-     * What "use this album picture as my photo" does: the pictures are on the same disk, so
-     * this is a copy rather than a download and an upload.
-     *
-     * @throws StorageException
-     */
-    public function copyPhotoFrom(int $userId, string $sourcePath, string $sourcePreviewPath): void
+    private function replacePhoto(int $userId, string $photo, string $preview): void
     {
-        $this->storage->copy($sourcePath, $this->photoPath($userId));
-        $this->storage->copy($sourcePreviewPath, $this->photoPreviewPath($userId));
+        $paths = [$this->photoPath($userId), $this->photoPreviewPath($userId)];
+        $previous = array_map(
+            fn (string $path): ?string => $this->storage->exists($path) ? $this->storage->read($path) : null,
+            $paths
+        );
+
+        try {
+            $this->storage->storeFile($paths[0], $photo);
+            $this->storage->storeFile($paths[1], $preview);
+        } catch (StorageException $failure) {
+            $restoreFailure = null;
+            foreach ($paths as $index => $path) {
+                try {
+                    if ($previous[$index] === null) {
+                        $this->storage->delete($path);
+                    } else {
+                        $this->storage->store($path, $previous[$index]);
+                    }
+                } catch (StorageException $exception) {
+                    $restoreFailure ??= $exception;
+                }
+            }
+            if ($restoreFailure !== null) {
+                throw new StorageException(message: 'Could not restore the previous profile photo: ' . $restoreFailure->getMessage(), previous: $failure);
+            }
+
+            throw $failure;
+        }
     }
 
     public function deletePhoto(int $userId): void

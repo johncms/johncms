@@ -11,7 +11,6 @@ use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Smilies\SmiliesRendererInterface;
 use Johncms\Utils\DateFormatterInterface;
 use Johncms\Utils\PlainTextFormatter;
-use Johncms\Modules\Album\Infrastructure\Storage\AlbumPhotoStorage;
 
 /**
  * Builds presentation data for album photos (formerly the Albums\Photo accessors).
@@ -23,7 +22,7 @@ final readonly class PhotoPresenter
     public function __construct(
         private DateFormatterInterface $dateFormatter,
         private SmiliesRendererInterface $smiliesRenderer,
-        private AlbumPhotoStorage $photos,
+        private AlbumPhotoStorageInterface $photos,
     ) {
     }
 
@@ -84,7 +83,7 @@ final readonly class PhotoPresenter
             editUrl: '/album/photo/' . $photo->id . '/edit',
             moveUrl: '/album/photo/' . $photo->id . '/move',
             deleteUrl: '/album/photo/' . $photo->id . '/delete',
-            addToProfileUrl: '/album/photo/' . $photo->id . '?profile=1',
+            addToProfileUrl: '/album/photo/' . $photo->id . '/profile',
         );
     }
 

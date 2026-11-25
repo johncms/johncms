@@ -623,3 +623,21 @@ msgstr "Можно создать не больше %d альбомов."
 
 msgid "Delete this album and its %d photos, including votes and comments?"
 msgstr "Удалить альбом вместе с фотографиями (%d), голосами и комментариями?"
+
+msgid "%d of %d"
+msgstr "%d из %d"
+
+msgid "Previous"
+msgstr "Предыдущее"
+
+msgid "Next"
+msgstr "Следующее"
+
+msgid "Photos"
+msgstr "Фотографии"
+
+msgid "This will create a separate copy visible according to your profile settings."
+msgstr "Будет создана отдельная копия, видимая по правилам вашего профиля."
+
+msgid "The photo could not be copied to the profile."
+msgstr "Не удалось скопировать фото в профиль."

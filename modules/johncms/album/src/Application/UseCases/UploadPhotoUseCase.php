@@ -11,7 +11,7 @@ use Johncms\Modules\Album\Application\Exceptions\ImageUploadException;
 use Johncms\Modules\Album\Application\Services\RecentPublicPhotos;
 use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
-use Johncms\Modules\Album\Infrastructure\Storage\AlbumPhotoStorage;
+use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 use Johncms\Storage\StorageException;
 
 final readonly class UploadPhotoUseCase
@@ -25,7 +25,7 @@ final readonly class UploadPhotoUseCase
     public function __construct(
         private ImageProcessorInterface $imageProcessor,
         private AlbumPhotoRepositoryInterface $photoRepository,
-        private AlbumPhotoStorage $photos,
+        private AlbumPhotoStorageInterface $photos,
         private RecentPublicPhotos $recentPhotos,
     ) {
     }

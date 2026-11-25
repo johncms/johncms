@@ -8,6 +8,7 @@ use Illuminate\Database\Capsule\Manager as Capsule;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Query\JoinClause;
+use Illuminate\Database\UniqueConstraintViolationException;
 use Johncms\Database\Query\DailyCounts;
 use Johncms\Modules\Album\Application\Comments\AlbumCommentSubject;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
@@ -115,61 +116,49 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
             ->get();
     }
 
-    public function getPhotoByAlbumOffset(int $albumId, int $offset): ?AlbumPhoto
+    public function neighbors(int $albumId, int $photoId): array
     {
-        return AlbumPhoto::query()
-            ->with(['album', 'user'])
-            ->where('album_id', $albumId)
-            ->orderByDesc('id')
-            ->offset(max(0, $offset))
-            ->limit(1)
-            ->first();
+        $photos = AlbumPhoto::query();
+        $photos->where('album_id', $albumId);
+        $previous = (clone $photos)->where('id', '>', $photoId)->orderBy('id')->value('id');
+        $next = $photos->where('id', '<', $photoId)->orderByDesc('id')->value('id');
+
+        return [
+            'previous' => $previous !== null ? (int) $previous : null,
+            'next'     => $next !== null ? (int) $next : null,
+        ];
     }
 
-    public function hasUserView(int $userId, int $photoId): bool
+    public function recordView(int $userId, int $photoId, int $time): void
     {
-        return Capsule::table('cms_album_views')
-            ->where('user_id', $userId)
-            ->where('file_id', $photoId)
-            ->exists();
+        $this->recordInteraction('cms_album_views', 'views', $userId, $photoId, $time);
     }
 
-    public function addView(int $userId, int $photoId, int $time): void
+    public function recordDownload(int $userId, int $photoId, int $time): void
     {
-        Capsule::table('cms_album_views')->insert([
-            'user_id' => $userId,
-            'file_id' => $photoId,
-            'time'    => $time,
-        ]);
+        $this->recordInteraction('cms_album_downloads', 'downloads', $userId, $photoId, $time);
     }
 
-    public function refreshViewsCount(int $photoId): void
+    private function recordInteraction(string $table, string $counter, int $userId, int $photoId, int $time): void
     {
-        $views = Capsule::table('cms_album_views')->where('file_id', $photoId)->count();
-        AlbumPhoto::query()->where('id', $photoId)->update(['views' => $views]);
-    }
+        Capsule::connection()->transaction(function () use ($table, $counter, $userId, $photoId, $time): void {
+            if ($this->lockById($photoId) === null) {
+                return;
+            }
 
-    public function hasUserDownload(int $userId, int $photoId): bool
-    {
-        return Capsule::table('cms_album_downloads')
-            ->where('user_id', $userId)
-            ->where('file_id', $photoId)
-            ->exists();
-    }
+            try {
+                Capsule::table($table)->insert([
+                    'user_id' => $userId,
+                    'file_id' => $photoId,
+                    'time'    => $time,
+                ]);
+            } catch (UniqueConstraintViolationException) {
+                return;
+            }
 
-    public function addDownload(int $userId, int $photoId, int $time): void
-    {
-        Capsule::table('cms_album_downloads')->insert([
-            'user_id' => $userId,
-            'file_id' => $photoId,
-            'time'    => $time,
-        ]);
-    }
-
-    public function refreshDownloadsCount(int $photoId): void
-    {
-        $downloads = Capsule::table('cms_album_downloads')->where('file_id', $photoId)->count();
-        AlbumPhoto::query()->where('id', $photoId)->update(['downloads' => $downloads]);
+            $count = Capsule::table($table)->where('file_id', $photoId)->count();
+            AlbumPhoto::query()->whereKey($photoId)->update([$counter => $count]);
+        });
     }
 
     public function incrementVotePlus(int $photoId): void

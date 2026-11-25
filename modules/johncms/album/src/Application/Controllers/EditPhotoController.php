@@ -14,7 +14,7 @@ use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Symfony\Component\HttpFoundation\Response;
-use Johncms\Modules\Album\Infrastructure\Storage\AlbumPhotoStorage;
+use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 
 final readonly class EditPhotoController
 {
@@ -23,7 +23,7 @@ final readonly class EditPhotoController
         private CurrentUser $currentUser,
         private GetEditPhotoContextUseCase $getContextUseCase,
         private EditPhotoUseCase $editPhotoUseCase,
-        private AlbumPhotoStorage $photos,
+        private AlbumPhotoStorageInterface $photos,
     ) {
     }
 

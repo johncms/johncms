@@ -9,10 +9,11 @@ final readonly class PhotoPageResultDTO
     public function __construct(
         public int $albumId,
         public int $ownerId,
-        public ?PhotoDetailDTO $photo,
+        public PhotoDetailDTO $photo,
         public int $total,
-        public int $offset,
-        public string $successMessage,
+        public int $position,
+        public ?int $previousId,
+        public ?int $nextId,
     ) {
     }
 }

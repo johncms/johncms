@@ -10,6 +10,7 @@ use Johncms\Modules\Album\Application\Controllers\DownloadPhotoController;
 use Johncms\Modules\Album\Application\Controllers\EditAlbumController;
 use Johncms\Modules\Album\Application\Controllers\EditPhotoController;
 use Johncms\Modules\Album\Application\Controllers\MovePhotoController;
+use Johncms\Modules\Album\Application\Controllers\PhotoProfileController;
 use Johncms\Modules\Album\Application\Controllers\ShowAlbumController;
 use Johncms\Modules\Album\Application\Controllers\ShowPhotoController;
 use Johncms\Modules\Album\Application\Controllers\SortAlbumController;
@@ -81,6 +82,10 @@ return static function (RouteCollection $router): void {
 
         // Photo file download (counts a unique download and redirects to the file).
         $r->get('/album/photo/{img:number}/download', DownloadPhotoController::class)->name('album.photo.download');
+
+        $r->post('/album/photo/{img:number}/profile', PhotoProfileController::class)
+            ->name('album.photo.profile')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
 
         // The discussion of a photo: the comments of the core, under the address it always had.
         CommentRoutes::register($r, '/album/photo/{id:number}/comments', AlbumCommentSubject::TYPE, 'album.photo.comments');

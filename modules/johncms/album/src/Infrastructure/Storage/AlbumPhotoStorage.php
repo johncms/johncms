@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Infrastructure\Storage;
 
+use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 use Johncms\Storage\StorageException;
 use Johncms\Storage\StorageInterface;
 
@@ -14,7 +15,7 @@ use Johncms\Storage\StorageInterface;
  * directory they sit in is the one thing the module decides, and it used to be spelled out in
  * six use cases at once.
  */
-final readonly class AlbumPhotoStorage
+final readonly class AlbumPhotoStorage implements AlbumPhotoStorageInterface
 {
     public function __construct(
         private StorageInterface $storage,
@@ -37,6 +38,11 @@ final readonly class AlbumPhotoStorage
     public function exists(int $userId, string $name): bool
     {
         return $name !== '' && $this->storage->exists($this->path($userId, $name));
+    }
+
+    public function withLocalCopy(int $userId, string $name, callable $handle): mixed
+    {
+        return $this->storage->withLocalCopy($this->path($userId, $name), $handle);
     }
 
     /**

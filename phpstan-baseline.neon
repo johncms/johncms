@@ -55,64 +55,16 @@ parameters:
 			path: modules/johncms/admin/src/Infrastructure/Persistence/Repository/EloquentDashboardRepository.php
 
 		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Album\\Application\\Controllers\\EditPhotoController should not depend on Johncms\\Modules\\Album\\Infrastructure\\Storage\\AlbumPhotoStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/album/src/Application/Controllers/EditPhotoController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Album\\Domain\\Models\\Album\:\:\$photos_count\.$#'
 			identifier: property.notFound
 			count: 2
 			path: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php
 
 		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Album\\Application\\Services\\PhotoPresenter should not depend on Johncms\\Modules\\Album\\Infrastructure\\Storage\\AlbumPhotoStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/album/src/Application/Services/PhotoPresenter.php
-
-		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Album\\Application\\UseCases\\DeletePhotoUseCase should not depend on Johncms\\Modules\\Album\\Infrastructure\\Storage\\AlbumPhotoStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/album/src/Application/UseCases/DeletePhotoUseCase.php
-
-		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Album\\Application\\UseCases\\DownloadPhotoUseCase should not depend on Johncms\\Modules\\Album\\Infrastructure\\Storage\\AlbumPhotoStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/album/src/Application/UseCases/DownloadPhotoUseCase.php
-
-		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Album\\Application\\UseCases\\GetPhotoViewUseCase should not depend on Johncms\\Modules\\Album\\Infrastructure\\Storage\\AlbumPhotoStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/album/src/Application/UseCases/GetPhotoViewUseCase.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Users\\User\:\:\$count\.$#'
 			identifier: property.notFound
 			count: 1
 			path: modules/johncms/album/src/Application/UseCases/GetUsersListUseCase.php
-
-		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Album\\Application\\UseCases\\UploadPhotoUseCase should not depend on Johncms\\Modules\\Album\\Infrastructure\\Storage\\AlbumPhotoStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Album\\Infrastructure\\Persistence\\Repository\\EloquentAlbumPhotoRepository\:\:getPhotoByAlbumOffset\(\) never returns Johncms\\Modules\\Album\\Domain\\Models\\AlbumPhoto so it can be removed from the return type\.$#'
-			identifier: return.unusedType
-			count: 1
-			path: modules/johncms/album/src/Infrastructure/Persistence/Repository/EloquentAlbumPhotoRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Album\\Infrastructure\\Persistence\\Repository\\EloquentAlbumPhotoRepository\:\:getPhotoByAlbumOffset\(\) should return Johncms\\Modules\\Album\\Domain\\Models\\AlbumPhoto\|null but returns stdClass\|null\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/album/src/Infrastructure/Persistence/Repository/EloquentAlbumPhotoRepository.php
 
 		-
 			message: '#^Call to an undefined method Illuminate\\Database\\Query\\Builder\:\:getQuery\(\)\.$#'

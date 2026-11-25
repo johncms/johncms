@@ -147,6 +147,12 @@
       'You cannot vote for this photo.' => 'Вы не можете голосовать за это фото.',
       'You can have up to %d albums.' => 'Можно создать не больше %d альбомов.',
       'Delete this album and its %d photos, including votes and comments?' => 'Удалить альбом вместе с фотографиями (%d), голосами и комментариями?',
+      '%d of %d' => '%d из %d',
+      'Previous' => 'Предыдущее',
+      'Next' => 'Следующее',
+      'Photos' => 'Фотографии',
+      'This will create a separate copy visible according to your profile settings.' => 'Будет создана отдельная копия, видимая по правилам вашего профиля.',
+      'The photo could not be copied to the profile.' => 'Не удалось скопировать фото в профиль.',
     ),
   ),
 );

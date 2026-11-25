@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
+use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumVoteRepositoryInterface;
@@ -42,6 +43,7 @@ return static function (ContainerConfigurator $container): void {
     // consumers when the container is compiled and then no longer answers to a name, so
     // asking for it takes the page down; public keeps it in the container.
     $services->set(AlbumPhotoStorage::class)->autowire()->public();
+    $services->alias(AlbumPhotoStorageInterface::class, AlbumPhotoStorage::class);
 
     $services->set(AlbumRepositoryInterface::class, EloquentAlbumRepository::class)->public();
     $services->set(AlbumPhotoRepositoryInterface::class, EloquentAlbumPhotoRepository::class)->public();

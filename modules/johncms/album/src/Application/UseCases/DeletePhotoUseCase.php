@@ -11,7 +11,7 @@ use Johncms\Modules\Album\Application\Services\RecentPublicPhotos;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumVoteRepositoryInterface;
-use Johncms\Modules\Album\Infrastructure\Storage\AlbumPhotoStorage;
+use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 use Johncms\Storage\StorageException;
 use Psr\Log\LoggerInterface;
 
@@ -21,7 +21,7 @@ final readonly class DeletePhotoUseCase
         private AlbumPhotoRepositoryInterface $photoRepository,
         private AlbumVoteRepositoryInterface $voteRepository,
         private CommentsService $comments,
-        private AlbumPhotoStorage $storage,
+        private AlbumPhotoStorageInterface $storage,
         private RecentPublicPhotos $recentPhotos,
         private TransactionManagerInterface $transactions,
         private LoggerInterface $logger,

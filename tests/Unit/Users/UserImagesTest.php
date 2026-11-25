@@ -5,10 +5,12 @@ declare(strict_types=1);
 namespace Tests\Unit\Users;
 
 use Johncms\Storage\FlysystemStorage;
+use Johncms\Storage\StorageException;
 use Johncms\Storage\StorageInterface;
 use Johncms\Users\UserImages;
 use League\Flysystem\Filesystem;
 use League\Flysystem\InMemory\InMemoryFilesystemAdapter;
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -86,6 +88,50 @@ final class UserImagesTest extends TestCase
         self::assertTrue($this->images->hasPhoto(7));
         self::assertSame('/upload/users/photo/7.jpg', $this->images->photoUrl(7));
         self::assertSame('/upload/users/photo/7_small.jpg', $this->images->photoPreviewUrl(7));
+    }
+
+    #[DataProvider('failedWrites')]
+    public function testRestoresBothProfileImagesWhenOneWriteFails(int $failedWrite): void
+    {
+        $before = ['users/photo/7.jpg' => 'old original', 'users/photo/7_small.jpg' => 'old preview'];
+        $files = $before;
+        $writes = 0;
+        $disk = $this->createMock(StorageInterface::class);
+        $disk->method('exists')->willReturn(true);
+        $disk->method('read')->willReturnCallback(static fn (string $path): string => $before[$path]);
+        $disk->method('storeFile')->willReturnCallback(
+            static function (string $path, string $source) use (&$files, &$writes, $failedWrite): void {
+                $files[$path] = file_get_contents($source);
+                if (++$writes === $failedWrite) {
+                    throw new StorageException('Failed during write');
+                }
+            }
+        );
+        $disk->method('store')->willReturnCallback(static function (string $path, string $contents) use (&$files): void {
+            $files[$path] = $contents;
+        });
+
+        try {
+            (new UserImages($disk))->storePhoto(
+                7,
+                static function (string $target): void {
+                    file_put_contents($target, 'new original');
+                },
+                static function (string $target): void {
+                    file_put_contents($target, 'new preview');
+                }
+            );
+            self::fail('The storage failure must reach the caller.');
+        } catch (StorageException $failure) {
+            self::assertSame('Failed during write', $failure->getMessage());
+        }
+        self::assertSame($before, $files);
+    }
+
+    public static function failedWrites(): iterable
+    {
+        yield 'original' => [1];
+        yield 'preview' => [2];
     }
 
     /**

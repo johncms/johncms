@@ -115,6 +115,52 @@ final class ActionsTest extends FunctionalTestCase
         self::assertFalse(AlbumPhoto::query()->whereKey($otherPhoto)->exists());
     }
 
+    public function testPhotoNeighborsHaveTheirOwnAddressesAndPageDoesNotSelectAPhoto(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $album = Fixture::insert('cms_album_cat', ['user_id' => $owner->id, 'access' => 4]);
+        $first = Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $owner->id, 'description' => 'Oldest fixture']);
+        $second = Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $owner->id, 'description' => 'Middle fixture']);
+        $third = Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $owner->id, 'description' => 'Newest fixture']);
+        $cookies = $this->actingAs(FunctionalUserFactory::create());
+
+        $url = '/album/photo/' . $second;
+        foreach ([$url . '?page=1', $url . '?page=300'] as $request) {
+            $response = $this->handleRequest($request, cookies: $cookies);
+            self::assertSame(200, $response->getStatusCode());
+            $html = (string) $response->getContent();
+            self::assertStringContainsString('Middle fixture', $html);
+            self::assertStringNotContainsString('Newest fixture', $html);
+            self::assertStringContainsString('href="/album/photo/' . $third . '" rel="prev"', $html);
+            self::assertStringContainsString('href="/album/photo/' . $first . '" rel="next"', $html);
+        }
+        self::assertSame(1, Capsule::table('cms_album_views')->where('file_id', $second)->count());
+        self::assertSame(0, Capsule::table('cms_album_views')->whereIn('file_id', [$first, $third])->count());
+    }
+
+    public function testProfilePhotoActionIsAConfirmedPostOfTheAlbumOwner(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $album = Fixture::insert('cms_album_cat', ['user_id' => $owner->id, 'access' => 4]);
+        $photo = Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $owner->id]);
+        $url = '/album/photo/' . $photo;
+        $cookies = $this->actingAs($owner);
+        $legacy = $this->handleRequest($url . '?profile=1', cookies: $cookies);
+        self::assertSame(200, $legacy->getStatusCode());
+        self::assertStringNotContainsString('data-toast="success"', (string) $legacy->getContent());
+        self::assertSame(404, $this->handleRequest($url . '/profile', cookies: $cookies)->getStatusCode());
+
+        $unconfirmed = $this->handleRequest(uri: $url . '/profile', method: 'POST', parameters: $this->withCsrfToken(), cookies: $cookies);
+        self::assertSame(409, $unconfirmed->getStatusCode());
+        $forbidden = $this->handleRequest(
+            uri: $url . '/profile',
+            method: 'POST',
+            parameters: $this->withCsrfToken(['confirmed' => '1']),
+            cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()),
+        );
+        self::assertSame(403, $forbidden->getStatusCode());
+    }
+
     public function testVotingRequiresPhotoAccessAndCanOnlyBeDoneOnce(): void
     {
         $owner = FunctionalUserFactory::create(['postforum' => 6, 'datereg' => time() - 4 * 86400]);

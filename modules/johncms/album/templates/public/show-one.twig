@@ -1,9 +1,11 @@
 {#
     One photo with its details.
 
-    @param ?PhotoDetailDTO photo           Null when the album has no photos.
+    @var photo \Johncms\Modules\Album\Application\DTO\PhotoDetailDTO
     @param int      total
-    @param ?Markup  pagination
+    @var photo_position int
+    @var previous_url string|null
+    @var next_url string|null
     @param string   success_message
     @param string   album_url
     @param string   album_list_url
@@ -11,11 +13,8 @@
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
-    {% if photo is null %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}
-    {% endif %}
     {% if success_message|default('') %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-success border-0', alert: success_message} only %}
+        {% include '@theme/components/toast.twig' with {message: success_message} only %}
     {% endif %}
 
     {% if photo is not null %}
@@ -66,7 +65,7 @@
             </div>
         {% endif %}
 
-        {% if photo.canManage %}
+        {% if photo.canManage or photo.isOwner %}
             <div class="btn-group mt-3">
                 <div class="dropdown">
                     <button class="btn btn-danger dropdown-toggle btn-sm" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
@@ -74,10 +73,14 @@
                     </button>
                     <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
                         {% if photo.isOwner %}
-                            <a class="dropdown-item" href="{{ photo.addToProfileUrl }}">
-                                {{ __('Add to Profile') }}
-                            </a>
+                            <form action="{{ photo.addToProfileUrl }}" method="post"
+                                  data-confirm="{{ __('This will create a separate copy visible according to your profile settings.') }}"
+                                  data-confirm-button="{{ __('Add to Profile') }}">
+                                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                <button type="submit" class="dropdown-item">{{ __('Add to Profile') }}</button>
+                            </form>
                         {% endif %}
+                        {% if photo.canManage %}
                         <a class="dropdown-item" href="{{ photo.editUrl }}">{{ __('Edit') }}</a>
                         <a class="dropdown-item" href="{{ photo.moveUrl }}">{{ __('Move') }}</a>
                         <form action="{{ photo.deleteUrl }}" method="post"
@@ -86,21 +89,18 @@
                             <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
                             <button type="submit" class="dropdown-item text-danger">{{ __('Delete') }}</button>
                         </form>
+                        {% endif %}
                     </div>
                 </div>
             </div>
         {% endif %}
     {% endif %}
 
-    {% if pagination %}
-        <div class="mt-4">
-            {{ pagination }}
-        </div>
-    {% endif %}
-
-    {% if total > 0 %}
-        <div>{{ __('Total') }}: {{ total }}</div>
-    {% endif %}
+    <nav class="d-flex align-items-center gap-3 mt-4" aria-label="{{ __('Photos') }}">
+        {% if previous_url %}<a href="{{ previous_url }}" rel="prev">{{ __('Previous') }}</a>{% endif %}
+        <span>{{ __('%d of %d')|format(photo_position, total) }}</span>
+        {% if next_url %}<a href="{{ next_url }}" rel="next">{{ __('Next') }}</a>{% endif %}
+    </nav>
 
     <div class="mt-2">
         <a href="{{ album_url }}">{{ __('Back') }}</a><br>

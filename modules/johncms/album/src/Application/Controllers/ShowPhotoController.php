@@ -5,10 +5,10 @@ declare(strict_types=1);
 namespace Johncms\Modules\Album\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
-use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Modules\Album\Application\Exceptions\AlbumAccessDeniedException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPasswordRequiredException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
+use Johncms\Modules\Album\Application\Services\AlbumMessages;
 use Johncms\Modules\Album\Application\UseCases\GetPhotoViewUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Request;
@@ -22,7 +22,7 @@ final readonly class ShowPhotoController
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private GetPhotoViewUseCase $useCase,
-        private PaginationFactory $paginationFactory,
+        private AlbumMessages $messages,
     ) {
     }
 
@@ -33,8 +33,6 @@ final readonly class ShowPhotoController
         if ($commentId > 0) {
             $url .= '?comment=' . $commentId;
         }
-        $page = $request->query->has('page') ? max(1, $request->queryInt('page')) : null;
-        $addToProfile = $request->query->has('profile');
 
         try {
             if ($request->isMethod('POST')) {
@@ -43,7 +41,7 @@ final readonly class ShowPhotoController
                 return new RedirectResponse($url, Response::HTTP_SEE_OTHER);
             }
 
-            $result = $this->useCase->execute($img, $page, $addToProfile);
+            $result = $this->useCase->execute($img);
         } catch (AlbumPhotoNotFoundException) {
             return $this->renderResult(__('Wrong data'), Response::HTTP_NOT_FOUND);
         } catch (AlbumAccessDeniedException $e) {
@@ -61,13 +59,8 @@ final readonly class ShowPhotoController
         $this->navChain->add(__('Albums'), '/album');
         $userAlbumsLabel = $result->ownerId === $this->currentUser->id() ? __('Your albums') : __('User albums');
         $this->navChain->add($userAlbumsLabel, '/album/user/' . $result->ownerId);
-        if ($result->photo !== null) {
-            $this->navChain->add($result->photo->albumName, '/album/' . $result->albumId);
-        }
+        $this->navChain->add($result->photo->albumName, '/album/' . $result->albumId);
         $this->navChain->add($title);
-
-        // One photo per page: the current page is the photo's 1-based position in the album.
-        $pagination = $this->paginationFactory->create($result->total, 1, 'page', $result->offset + 1);
 
         return new ViewResponse(
             '@album/public/show-one.twig',
@@ -76,10 +69,12 @@ final readonly class ShowPhotoController
                 'page_title'      => $title,
                 'photo'           => $result->photo,
                 'total'           => $result->total,
-                'success_message' => $result->successMessage,
+                'success_message' => $this->messages->pull(),
                 'album_list_url'  => '/album/user/' . $result->ownerId,
                 'album_url'       => '/album/' . $result->albumId,
-                'pagination'      => $pagination->hasPages() ? $pagination->render() : null,
+                'photo_position'  => $result->position,
+                'previous_url'    => $result->previousId !== null ? '/album/photo/' . $result->previousId : null,
+                'next_url'        => $result->nextId !== null ? '/album/photo/' . $result->nextId : null,
             ]
         );
     }

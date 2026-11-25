@@ -8,7 +8,7 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoFileMissingException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
-use Johncms\Modules\Album\Infrastructure\Storage\AlbumPhotoStorage;
+use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 
 final readonly class DownloadPhotoUseCase
 {
@@ -16,7 +16,7 @@ final readonly class DownloadPhotoUseCase
         private AlbumPhotoRepositoryInterface $photoRepository,
         private EnsureAlbumAccessUseCase $ensureAccess,
         private CurrentUser $currentUser,
-        private AlbumPhotoStorage $photos,
+        private AlbumPhotoStorageInterface $photos,
     ) {
     }
 
@@ -44,10 +44,7 @@ final readonly class DownloadPhotoUseCase
             throw new AlbumPhotoFileMissingException();
         }
 
-        if (! $this->photoRepository->hasUserDownload($this->currentUser->id(), $photo->id)) {
-            $this->photoRepository->addDownload($this->currentUser->id(), $photo->id, time());
-            $this->photoRepository->refreshDownloadsCount($photo->id);
-        }
+        $this->photoRepository->recordDownload($this->currentUser->id(), $photo->id, time());
 
         return $url;
     }
