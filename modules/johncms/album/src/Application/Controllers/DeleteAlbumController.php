@@ -4,56 +4,26 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Application\Controllers;
 
-use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Album\Application\DTO\DeleteAlbumContextDTO;
 use Johncms\Modules\Album\Application\Exceptions\AlbumEditForbiddenException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumNotFoundException;
 use Johncms\Modules\Album\Application\UseCases\DeleteAlbumUseCase;
 use Johncms\Modules\Album\Application\UseCases\GetDeleteAlbumContextUseCase;
-use Johncms\NavChain;
-use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Album\Application\Services\AlbumMessages;
+use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class DeleteAlbumController
 {
     public function __construct(
-        private NavChain $navChain,
-        private CurrentUser $currentUser,
+        private AlbumMessages $messages,
         private GetDeleteAlbumContextUseCase $getContextUseCase,
         private DeleteAlbumUseCase $deleteAlbumUseCase,
     ) {
     }
 
-    public function confirm(int $al): ViewResponse
-    {
-        $context = $this->resolveContext($al);
-        if ($context instanceof ViewResponse) {
-            return $context;
-        }
-
-        $album = $context->album;
-        $title = __('Delete album:') . ' ' . $album->name;
-
-        $this->navChain->add(__('Albums'), '/album');
-        $userAlbumsLabel = $album->user_id === $this->currentUser->id() ? __('Your albums') : __('User albums');
-        $this->navChain->add($userAlbumsLabel, '/album/user/' . $album->user_id);
-        $this->navChain->add($album->name, '/album/' . $album->id);
-        $this->navChain->add($title);
-
-        return new ViewResponse(
-            '@album/public/confirm-delete.twig',
-            [
-                'title'       => $title,
-                'page_title'  => $title,
-                'message'     => __('Are you sure you want to delete this album? If it contains photos, they also will be deleted.'),
-                'form_action' => '/album/' . $album->id . '/delete',
-                'back_url'    => '/album/user/' . $album->user_id,
-            ]
-        );
-    }
-
-    public function delete(int $al): ViewResponse
+    public function delete(int $al): ViewResponse|RedirectResponse
     {
         $context = $this->resolveContext($al);
         if ($context instanceof ViewResponse) {
@@ -65,15 +35,9 @@ final readonly class DeleteAlbumController
 
         $this->deleteAlbumUseCase->execute($album);
 
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'    => __('Delete album'),
-                'type'     => 'alert-success',
-                'message'  => __('Album deleted'),
-                'back_url' => '/album/user/' . $ownerId,
-            ]
-        );
+        $this->messages->add(__('Album deleted'));
+
+        return new RedirectResponse('/album/user/' . $ownerId, Response::HTTP_SEE_OTHER);
     }
 
     /**

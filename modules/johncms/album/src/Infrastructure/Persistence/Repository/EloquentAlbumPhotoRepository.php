@@ -56,19 +56,41 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         return $photo;
     }
 
-    public function getByAlbum(int $albumId): Collection
+    public function lockByAlbum(int $albumId): Collection
     {
-        return AlbumPhoto::query()->where('album_id', $albumId)->get();
+        $query = AlbumPhoto::query();
+        $query->where('album_id', $albumId)->orderBy('id')->lockForUpdate();
+
+        return $query->get();
     }
 
-    public function deleteByAlbum(int $albumId): void
+    public function deleteByIds(array $photoIds): void
     {
-        AlbumPhoto::query()->where('album_id', $albumId)->delete();
+        AlbumPhoto::query()->whereIn('id', $photoIds)->delete();
     }
 
-    public function deleteById(int $photoId): void
+    public function deleteInteractions(array $photoIds): void
     {
-        AlbumPhoto::query()->where('id', $photoId)->delete();
+        Capsule::table('cms_album_downloads')->whereIn('file_id', $photoIds)->delete();
+        Capsule::table('cms_album_views')->whereIn('file_id', $photoIds)->delete();
+    }
+
+    public function fileIsReferenced(int $ownerId, string $name): bool
+    {
+        return AlbumPhoto::query()
+            ->where('user_id', $ownerId)
+            ->where(static function (Builder $photo) use ($name): void {
+                $photo->where('img_name', $name)->orWhere('tmb_name', $name);
+            })
+            ->exists();
+    }
+
+    public function lockById(int $photoId): ?AlbumPhoto
+    {
+        $query = AlbumPhoto::query();
+        $query->whereKey($photoId)->lockForUpdate();
+
+        return $query->first();
     }
 
     public function countPhotosAfter(int $albumId, int $photoId): int

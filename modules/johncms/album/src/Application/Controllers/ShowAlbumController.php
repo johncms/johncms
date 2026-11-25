@@ -10,6 +10,7 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Album\Application\Exceptions\AlbumAccessDeniedException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumNotFoundException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPasswordRequiredException;
+use Johncms\Modules\Album\Application\Services\AlbumMessages;
 use Johncms\Modules\Album\Application\UseCases\GetAlbumViewUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Request;
@@ -25,6 +26,7 @@ final readonly class ShowAlbumController
         private GetAlbumViewUseCase $useCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private AlbumMessages $messages,
     ) {
     }
 
@@ -79,6 +81,7 @@ final readonly class ShowAlbumController
                 'upload_url'    => '/album/' . $result->albumId . '/upload',
                 'lock_url'      => $result->isUnlocked ? $url . '/lock' : '',
                 'pagination'    => $pagination->hasPages() ? $pagination->render() : null,
+                'message'       => $this->messages->pull(),
             ]
         );
     }

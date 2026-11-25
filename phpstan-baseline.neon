@@ -73,12 +73,6 @@ parameters:
 			path: modules/johncms/album/src/Application/Services/PhotoPresenter.php
 
 		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Album\\Application\\UseCases\\DeleteAlbumUseCase should not depend on Johncms\\Modules\\Album\\Infrastructure\\Storage\\AlbumPhotoStorage$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/album/src/Application/UseCases/DeleteAlbumUseCase.php
-
-		-
 			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Album\\Application\\UseCases\\DeletePhotoUseCase should not depend on Johncms\\Modules\\Album\\Infrastructure\\Storage\\AlbumPhotoStorage$#'
 			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
 			count: 1

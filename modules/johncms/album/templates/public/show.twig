@@ -7,10 +7,14 @@
     @param bool     has_add_photo
     @param string   upload_url
     @var lock_url string
+    @var message string|null
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message} only %}
+    {% endif %}
     {% if has_add_photo %}
         <div class="mb-3">
             <a href="{{ upload_url }}" class="btn btn-primary">{{ __('Add image') }}</a>

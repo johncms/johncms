@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Modules\Album\Application\Controllers\AlbumIndexController;
 use Johncms\Modules\Album\Application\Controllers\DeleteAlbumController;
 use Johncms\Modules\Album\Application\Controllers\DeletePhotoController;
@@ -49,9 +50,9 @@ return static function (RouteCollection $router): void {
         $r->get('/album/{al:number}/edit', [EditAlbumController::class, 'editForm'])->name('album.album.edit');
         $r->post('/album/{al:number}/edit', [EditAlbumController::class, 'editSave'])->name('album.album.edit.save');
 
-        // Delete an album with all its photos (GET confirmation + POST submit).
-        $r->get('/album/{al:number}/delete', [DeleteAlbumController::class, 'confirm'])->name('album.album.delete');
-        $r->post('/album/{al:number}/delete', [DeleteAlbumController::class, 'delete'])->name('album.album.delete.submit');
+        $r->post('/album/{al:number}/delete', [DeleteAlbumController::class, 'delete'])
+            ->name('album.album.delete.submit')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
 
         // Reorder an album within the owner's sort order (POST only).
         $r->post('/album/{al:number}/move-up', [SortAlbumController::class, 'moveUp'])->name('album.album.move-up');
@@ -69,9 +70,9 @@ return static function (RouteCollection $router): void {
         $r->get('/album/photo/{img:number}/move', [MovePhotoController::class, 'form'])->name('album.photo.move');
         $r->post('/album/photo/{img:number}/move', [MovePhotoController::class, 'move'])->name('album.photo.move.submit');
 
-        // Delete a photo with its files, votes and comments (GET confirmation + POST submit).
-        $r->get('/album/photo/{img:number}/delete', [DeletePhotoController::class, 'confirm'])->name('album.photo.delete');
-        $r->post('/album/photo/{img:number}/delete', [DeletePhotoController::class, 'delete'])->name('album.photo.delete.submit');
+        $r->post('/album/photo/{img:number}/delete', [DeletePhotoController::class, 'delete'])
+            ->name('album.photo.delete.submit')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
 
         // Vote for a photo (POST only); redirects back to the photo page.
         $r->post('/album/photo/{img:number}/vote/{type}', VotePhotoController::class)

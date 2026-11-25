@@ -80,7 +80,12 @@
                         {% endif %}
                         <a class="dropdown-item" href="{{ photo.editUrl }}">{{ __('Edit') }}</a>
                         <a class="dropdown-item" href="{{ photo.moveUrl }}">{{ __('Move') }}</a>
-                        <a class="dropdown-item" href="{{ photo.deleteUrl }}">{{ __('Delete') }}</a>
+                        <form action="{{ photo.deleteUrl }}" method="post"
+                              data-confirm="{{ __('Are you sure you want to delete this image?') }}"
+                              data-confirm-button="{{ __('Delete') }}">
+                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                            <button type="submit" class="dropdown-item text-danger">{{ __('Delete') }}</button>
+                        </form>
                     </div>
                 </div>
             </div>

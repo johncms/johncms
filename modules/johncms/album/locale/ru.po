@@ -620,3 +620,6 @@ msgstr "Вы не можете голосовать за это фото."
 
 msgid "You can have up to %d albums."
 msgstr "Можно создать не больше %d альбомов."
+
+msgid "Delete this album and its %d photos, including votes and comments?"
+msgstr "Удалить альбом вместе с фотографиями (%d), голосами и комментариями?"

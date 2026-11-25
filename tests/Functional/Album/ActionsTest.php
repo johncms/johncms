@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Album;
 
+use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
@@ -61,6 +62,57 @@ final class ActionsTest extends FunctionalTestCase
         self::assertSame(200, $make('Twentieth')->getStatusCode());
         self::assertSame(422, $make('Twenty-first')->getStatusCode());
         self::assertSame(20, Album::query()->where('user_id', $owner->id)->count());
+    }
+
+    public function testDeletionRequiresConfirmationAndRemovesThePhotosRelatedRecords(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $album = Fixture::insert('cms_album_cat', ['user_id' => $owner->id, 'access' => 4]);
+        $photo = Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $owner->id]);
+        foreach (['cms_album_views', 'cms_album_downloads', 'cms_album_votes'] as $table) {
+            Fixture::insert($table, ['file_id' => $photo, 'user_id' => $owner->id]);
+        }
+        Fixture::insert('comments', ['subject_type' => 'album', 'subject_id' => $photo, 'user_id' => $owner->id]);
+        $cookies = $this->actingAs($owner);
+        $albumUrl = '/album/' . $album;
+        $photoAction = '/album/photo/' . $photo . '/delete';
+        $albumAction = $albumUrl . '/delete';
+
+        foreach ([$photoAction, $albumAction] as $action) {
+            self::assertSame(404, $this->handleRequest($action, cookies: $cookies)->getStatusCode());
+            $unconfirmed = $this->handleRequest(uri: $action, method: 'POST', parameters: $this->withCsrfToken(), cookies: $cookies);
+            self::assertSame(409, $unconfirmed->getStatusCode());
+            $withoutToken = $this->handleRequest(uri: $action, method: 'POST', parameters: ['confirmed' => '1'], cookies: $cookies);
+            self::assertGreaterThanOrEqual(400, $withoutToken->getStatusCode());
+        }
+        self::assertTrue(AlbumPhoto::query()->whereKey($photo)->exists());
+
+        $response = $this->handleRequest(
+            uri: $photoAction,
+            method: 'POST',
+            parameters: $this->withCsrfToken(['confirmed' => '1']),
+            cookies: $cookies,
+        );
+        self::assertSame(303, $response->getStatusCode());
+        self::assertSame($albumUrl, $response->headers->get('Location'));
+        self::assertFalse(AlbumPhoto::query()->whereKey($photo)->exists());
+        foreach (['cms_album_views', 'cms_album_downloads', 'cms_album_votes'] as $table) {
+            self::assertFalse(Capsule::table($table)->where('file_id', $photo)->exists());
+        }
+        self::assertFalse(Capsule::table('comments')->where('subject_type', 'album')->where('subject_id', $photo)->exists());
+        self::assertStringContainsString('data-toast="success"', (string) $this->handleRequest($albumUrl, cookies: $cookies)->getContent());
+
+        $otherPhoto = Fixture::insert('cms_album_files', ['album_id' => $album, 'user_id' => $owner->id]);
+        $response = $this->handleRequest(
+            uri: $albumAction,
+            method: 'POST',
+            parameters: $this->withCsrfToken(['confirmed' => '1']),
+            cookies: $cookies,
+        );
+        self::assertSame(303, $response->getStatusCode());
+        self::assertSame('/album/user/' . $owner->id, $response->headers->get('Location'));
+        self::assertFalse(Album::query()->whereKey($album)->exists());
+        self::assertFalse(AlbumPhoto::query()->whereKey($otherPhoto)->exists());
     }
 
     public function testVotingRequiresPhotoAccessAndCanOnlyBeDoneOnce(): void

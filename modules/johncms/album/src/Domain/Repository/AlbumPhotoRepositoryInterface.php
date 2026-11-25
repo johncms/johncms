@@ -39,21 +39,21 @@ interface AlbumPhotoRepositoryInterface
     ): AlbumPhoto;
 
     /**
-     * Get every photo of an album (used when cascading album deletion).
+     * Lock the photos of an album during deletion.
      *
      * @return Collection<int, AlbumPhoto>
      */
-    public function getByAlbum(int $albumId): Collection;
+    public function lockByAlbum(int $albumId): Collection;
 
-    /**
-     * Delete every photo row belonging to an album.
-     */
-    public function deleteByAlbum(int $albumId): void;
+    /** @param list<int> $photoIds */
+    public function deleteByIds(array $photoIds): void;
 
-    /**
-     * Delete a single photo row by id.
-     */
-    public function deleteById(int $photoId): void;
+    /** @param list<int> $photoIds */
+    public function deleteInteractions(array $photoIds): void;
+
+    public function fileIsReferenced(int $ownerId, string $name): bool;
+
+    public function lockById(int $photoId): ?AlbumPhoto;
 
     /**
      * Count the photos of an album positioned before the given one

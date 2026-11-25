@@ -4,10 +4,14 @@
     @param array  owner      Row of the owner, as the user-row component takes it.
     @param array  albums
     @param string create_url Empty when the visitor may not create an album here.
+    @var message string|null
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message} only %}
+    {% endif %}
     <div class="mb-3">
         {% include '@album/public/components/user-row.twig' with {item: owner} only %}
     </div>
@@ -42,7 +46,12 @@
                         <button type="submit" class="btn btn-link p-0 me-2 align-baseline">{{ __('Down') }}</button>
                     </form>
                     <a href="{{ album.edit_url }}" class="me-2">{{ __('Edit') }}</a>
-                    <a href="{{ album.delete_url }}" class="me-2">{{ __('Delete') }}</a>
+                    <form action="{{ album.delete_url }}" method="post" class="d-inline"
+                          data-confirm="{{ __('Delete this album and its %d photos, including votes and comments?')|format(album.count_photos) }}"
+                          data-confirm-button="{{ __('Delete') }}">
+                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                        <button type="submit" class="btn btn-link text-danger p-0 me-2 align-baseline">{{ __('Delete') }}</button>
+                    </form>
                 </div>
             {% endif %}
         </div>

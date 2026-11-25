@@ -7,6 +7,7 @@ namespace Johncms\Modules\Album\Application\Controllers;
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Album\Application\Exceptions\AlbumOwnerNotFoundException;
+use Johncms\Modules\Album\Application\Services\AlbumMessages;
 use Johncms\Modules\Album\Application\UseCases\GetUserAlbumsUseCase;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\Response;
@@ -17,6 +18,7 @@ final readonly class UserAlbumsController
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private GetUserAlbumsUseCase $useCase,
+        private AlbumMessages $messages,
     ) {
     }
 
@@ -81,6 +83,7 @@ final readonly class UserAlbumsController
                 'albums'       => $albums,
                 'total_photos' => $totalPhotos,
                 'create_url'   => $result->canCreate ? '/album/user/' . $owner->id . '/create' : '',
+                'message'      => $this->messages->pull(),
             ]
         );
     }
