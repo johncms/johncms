@@ -1165,12 +1165,6 @@ parameters:
 			path: modules/johncms/notifications/src/Infrastructure/Persistence/Repository/EloquentNotificationRepository.php
 
 		-
-			message: '#^Property Johncms\\Modules\\Profile\\Application\\Controllers\\ChangePasswordController\:\:\$currentUser is never read, only written\.$#'
-			identifier: property.onlyWritten
-			count: 1
-			path: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Forum\\Domain\\Models\\ForumSection\:\:\$parentSection\.$#'
 			identifier: property.notFound
 			count: 2

@@ -41,7 +41,7 @@
                                     <span>{{ row.title }}</span>
                                     {% if row.count is defined %}<span class="counter badge rounded-pill counter-badge ms-auto">{{ row.count|format_number }}</span>{% endif %}
                                     {% if row.recent|default(0) %}<span class="badge rounded-pill bg-danger-subtle text-danger-emphasis" dir="ltr">+{{ row.recent|format_number }}</span>{% endif %}
-                                    {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14, class: 'site-icon--directional'} only %}
+                                    {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14, class: 'site-icon--directional' ~ (row.count is defined ? '' : ' ms-auto')} only %}
                                 </a>
                             {% endfor %}
                         </div>

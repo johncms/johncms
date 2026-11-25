@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Community;
 
 use Dom\HTMLDocument;
+use Illuminate\Database\Capsule\Manager as Capsule;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\FunctionalUserFactory;
 
@@ -52,6 +53,32 @@ final class CatalogTest extends FunctionalTestCase
         $empty = $this->search('?search=insignificant');
         self::assertSame('insignificant', $empty->querySelector('#community-search')?->getAttribute('value'));
         self::assertNotNull($empty->querySelector('.site-empty-state'));
+    }
+
+    public function testDirectoryQueriesDoNotGrowWithTheNumberOfRows(): void
+    {
+        $viewer = FunctionalUserFactory::createSupervisor();
+        $cookies = $this->actingAs($viewer);
+        $this->handleRequest('/community/users', cookies: $cookies);
+        $connection = Capsule::connection();
+        $connection->enableQueryLog();
+        try {
+            $connection->flushQueryLog();
+            self::assertSame(200, $this->handleRequest('/community/users', cookies: $cookies)->getStatusCode());
+            $initial = count($connection->getQueryLog());
+
+            for ($i = 0; $i < 6; ++$i) {
+                FunctionalUserFactory::createWithPermissions([]);
+            }
+
+            $connection->flushQueryLog();
+            $expanded = $this->handleRequest('/community/users', cookies: $cookies, catch: false);
+            self::assertSame(200, $expanded->getStatusCode());
+            self::assertSame($initial, count($connection->getQueryLog()));
+        } finally {
+            $connection->disableQueryLog();
+            $connection->flushQueryLog();
+        }
     }
 
     private function search(string $query): HTMLDocument

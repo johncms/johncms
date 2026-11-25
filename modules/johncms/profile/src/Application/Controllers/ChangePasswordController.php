@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Profile\Application\Controllers;
 
-use Johncms\Auth\CurrentUser;
 use Johncms\Auth\Session\SessionRevocationReason;
 use Johncms\Auth\Session\SignInManager;
 use Johncms\Http\View\ViewResponse;
@@ -24,7 +23,6 @@ final readonly class ChangePasswordController
     public function __construct(
         private NavChain $navChain,
         private Session $session,
-        private CurrentUser $currentUser,
         private GetChangePasswordContextUseCase $getChangePasswordContextUseCase,
         private ChangePasswordUseCase $changePasswordUseCase,
         private SignInManager $signInManager,

@@ -45,21 +45,6 @@
   }
 }
 
-.profile-avatar {
-  display: block;
-  @media (max-width: 991px) {
-    .avatar-image {
-      width: 80px;
-      height: 80px;
-    }
-    .user-status {
-      height: 13px;
-      width: 13px;
-    }
-  }
-}
-
-
 .site-user-list {
   display: flex;
   flex-direction: column;

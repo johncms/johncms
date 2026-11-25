@@ -86,13 +86,13 @@
                 </select>
             </div>
         {% endif %}
-        <div class="d-flex flex-wrap justify-content-between">
-            <div class="mb-1 me-1">
+        <div class="d-flex flex-wrap gap-2 justify-content-between">
+            <div class="d-flex flex-wrap gap-2">
                 <input type="submit" name="submit" value="{{ __('Save') }}" class="btn btn-primary"/>
                 <a href="/profile/account" class="btn btn-secondary">{{ __('Cancel') }}</a>
             </div>
             <div>
-                <button type="submit" formaction="/profile/settings/reset" formmethod="post" formnovalidate class="btn btn-danger">{{ __('Reset Settings') }}</button>
+                <button type="submit" formaction="/profile/settings/reset" formmethod="post" formnovalidate class="btn btn-outline-danger">{{ __('Reset Settings') }}</button>
             </div>
         </div>
     </form>

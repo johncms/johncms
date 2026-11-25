@@ -38,7 +38,6 @@ if (document.querySelector('[data-site-palette]')) {
 import './prism';
 import './lightbox';
 import './file-input';
-import './progress';
 import './main';
 
 import { createApp } from 'vue';
