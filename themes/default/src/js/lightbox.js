@@ -1,65 +1,74 @@
-// The pictures of the site open in a lightbox: the galleries of the posts and of the files of the
-// downloads, and the single pictures of a text. magnific-popup is a plugin of jQuery.
+// The pictures of the site open in a lightbox: galleries and single pictures in a text.
+// Magnific Popup expects HTML for a caption, loading state and error.
+function textHtml(value) {
+  const container = document.createElement('div');
+  container.textContent = value;
+  return container.innerHTML;
+}
+
+function caption(item, downloadLabel) {
+  const title = document.createElement('span');
+  title.textContent = item.el.attr('title') || '';
+  const source = item.el.attr('data-source');
+  if (!source) {
+    return title.innerHTML;
+  }
+
+  let url;
+  try {
+    url = new URL(source, window.location.href);
+  } catch {
+    return title.innerHTML;
+  }
+  if (!['http:', 'https:'].includes(url.protocol)) {
+    return title.innerHTML;
+  }
+
+  const link = document.createElement('a');
+  link.href = url.href;
+  link.target = '_blank';
+  link.rel = 'noopener';
+  link.className = 'image-source-link';
+  link.textContent = downloadLabel;
+  title.append(title.textContent ? ' · ' : '', link);
+  return title.innerHTML;
+}
+
 $(function () {
+  const {lightboxDownload, lightboxLoading, lightboxError} = document.body.dataset;
+  const image = {
+    verticalFit: true,
+    tError: textHtml(lightboxError || 'The image could not be loaded.'),
+    titleSrc: item => caption(item, lightboxDownload || 'Download')
+  };
+  const zoom = {
+    enabled: true,
+    duration: 300,
+    opener: element => element.find('img')
+  };
+
   $('.image-gallery').each(function () {
     $(this).magnificPopup({
       delegate: '.gallery-item',
       type: 'image',
-      tLoading: 'Loading image #%curr%...',
+      tLoading: textHtml(lightboxLoading || 'Loading image…'),
       mainClass: 'mfp-img-mobile',
       gallery: {
         enabled: true,
         navigateByImgClick: true,
         preload: [0, 1]
       },
-      image: {
-        tError: '<a href="%url%">The image #%curr%</a> could not be loaded.',
-        titleSrc: function (item) {
-          return item.el.attr('title') + ' &middot; <a class="image-source-link" href="' + item.el.attr('data-source') + '" target="_blank">Download</a>';
-        }
-      },
-      zoom: {
-        enabled: true,
-        duration: 300,
-        opener: function (element) {
-          return element.find('img');
-        }
-      },
+      image,
+      zoom
     });
   });
-  // Taken on the whole page: a picture that comes later, in a comment the live list brought, opens
-  // the same way.
+
+  // A single picture that arrives later in a live comment uses the same options.
   $(document.body).magnificPopup({
     delegate: '.image-preview',
     type: 'image',
-    image: {
-      verticalFit: true,
-      // The caption is built from text nodes: the title and the source come from user content.
-      titleSrc: function (item) {
-        const title = document.createElement('span');
-        title.textContent = item.el.attr('title') || '';
-        const source = item.el.attr('data-source');
-        if (source) {
-          const url = new URL(source, window.location.href);
-          if (['http:', 'https:'].includes(url.protocol)) {
-            const link = document.createElement('a');
-            link.href = url.href;
-            link.target = '_blank';
-            link.rel = 'noopener';
-            link.className = 'image-source-link';
-            link.textContent = 'Download';
-            title.append(' · ', link);
-          }
-        }
-        return title.innerHTML;
-      }
-    },
-    zoom: {
-      enabled: true,
-      duration: 300,
-      opener: function (element) {
-        return element.find('img');
-      }
-    }
+    tLoading: textHtml(lightboxLoading || 'Loading image…'),
+    image,
+    zoom
   });
 });

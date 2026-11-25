@@ -523,6 +523,9 @@ The number is shown so that support for the old scheme is not removed while it i
       'An answer to your message in the guestbook' => 'Ответ на ваше сообщение в гостевой',
       '<b>%s</b> answered your message in the guestbook' => '<b>%s</b> ответил на ваше сообщение в гостевой',
       '<b>%s</b> answered your message in the admin club' => '<b>%s</b> ответил на ваше сообщение в админ-клубе',
+      'Download' => 'Скачать',
+      'Loading image…' => 'Загрузка изображения…',
+      'The image could not be loaded.' => 'Не удалось загрузить изображение.',
     ),
   ),
 );
