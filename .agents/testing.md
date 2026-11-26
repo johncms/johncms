@@ -24,12 +24,29 @@ directly with the mode you need:
 docker exec -e XDEBUG_MODE=debug $(docker ps -q -f name=johncms.php-fpm) vendor/bin/phpunit --filter <test>
 ```
 
+### In parallel
+
+The composer scripts run the suites through ParaTest, one process per core: the unit suite first,
+then the functional one. The two never share a process — a unit test that boots a database of its
+own replaces the global connection, and a functional test after it would find no tables.
+
+Every worker boots the application once and takes test files as they come, so:
+
+* a helper class lives in a file of its own, never inside another test file — it would load only
+  in the worker that happened to run that file first;
+* against MySQL every worker gets a database of its own: `johncms_test` from
+  `TEST_DATABASE_URL` becomes `johncms_1_test`, `johncms_2_test` and so on (`TEST_TOKEN`).
+
+A single test, or a debugger session, still goes through PHPUnit itself:
+`vendor/bin/phpunit --filter <test>`.
+
 ### Order
 
-Tests run in random order, failed ones first. A failure that only some orders produce comes from
-process state a test relies on without setting it — a static property, `ConfigRepository`, the
-trusted proxies of `Request`. The seed is printed at the top of the run; repeat it with
-`--random-order-seed=<seed>`, and make the test set that state in `setUp()` itself.
+Tests run in random order. A failure that only some orders produce comes from process state a
+test relies on without setting it — a static property, `ConfigRepository`, the trusted proxies of
+`Request`. The seed is printed at the top of the run; repeat it with
+`vendor/bin/paratest --testsuite <suite> --order-by=random --random-order-seed=<seed>`, and make the
+test set that state in `setUp()` itself.
 
 ### The installer
 

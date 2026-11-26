@@ -56,6 +56,13 @@ final readonly class FunctionalDatabase
             ));
         }
 
+        // Run in parallel, every worker of paratest gets a database of its own: they would
+        // otherwise drop and rebuild the same one under each other. The name still ends in _test.
+        $worker = getenv('TEST_TOKEN');
+        if (is_string($worker) && ctype_digit($worker)) {
+            $name = substr($name, 0, -strlen('_test')) . '_' . $worker . '_test';
+        }
+
         return new self([
             'db_driver' => 'mysql',
             'db_host'   => $parts['host'] ?? '127.0.0.1',
