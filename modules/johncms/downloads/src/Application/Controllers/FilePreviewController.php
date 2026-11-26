@@ -21,8 +21,8 @@ use Symfony\Component\HttpFoundation\Response;
  */
 final readonly class FilePreviewController
 {
-    private const int PREVIEW_WIDTH = 220;
-    private const int PREVIEW_HEIGHT = 300;
+    /** The longest side of a preview: the picture is fitted whole, never cropped or padded. */
+    private const int PREVIEW_SIZE = 480;
 
     public function __construct(
         private DownloadFileRepositoryInterface $fileRepository,
@@ -77,7 +77,7 @@ final readonly class FilePreviewController
         }
 
         try {
-            $preview = $this->thumbnails->blurredBackdrop($realPath, self::PREVIEW_WIDTH, self::PREVIEW_HEIGHT);
+            $preview = $this->thumbnails->scaledDown($realPath, self::PREVIEW_SIZE, self::PREVIEW_SIZE);
         } catch (ImageProcessingException) {
             return $this->notFound();
         }
