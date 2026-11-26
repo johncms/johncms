@@ -35,7 +35,7 @@ final class CatalogTest extends FunctionalTestCase
             $response = $this->handleRequest('/album/users' . $filter, cookies: $cookies);
             self::assertSame(200, $response->getStatusCode());
             $html = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
-            $links = $html->querySelectorAll('a.site-user-row__name');
+            $links = $html->querySelectorAll('a.site-album-owner__name');
             $expectedLinks = array_map(static fn (int $id): string => '/album/user/' . $id, $expected);
             self::assertSame($expectedLinks, array_map(static fn ($link): string => $link->getAttribute('href'), iterator_to_array($links)));
         }

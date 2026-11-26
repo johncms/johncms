@@ -184,19 +184,31 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         ];
     }
 
-    public function latestIdsByAlbums(array $albumIds): array
+    public function latestIdsByAlbums(array $albumIds, int $perAlbum): array
     {
         if ($albumIds === []) {
             return [];
         }
 
-        return AlbumPhoto::query()
+        // One query for the whole list: the photos of each album are numbered from the newest
+        $ranked = AlbumPhoto::query()
             ->whereIn('album_id', $albumIds)
-            ->groupBy('album_id')
-            ->selectRaw('album_id, MAX(id) AS photo_id')
-            ->pluck('photo_id', 'album_id')
-            ->map(static fn (mixed $id): int => (int) $id)
-            ->all();
+            ->select(['album_id', 'id'])
+            ->selectRaw('ROW_NUMBER() OVER (PARTITION BY album_id ORDER BY id DESC) AS position');
+
+        $latest = [];
+        foreach (
+            AlbumPhoto::query()
+                ->fromSub($ranked, 'ranked')
+                ->where('position', '<=', $perAlbum)
+                ->orderBy('album_id')
+                ->orderBy('position')
+                ->get(['album_id', 'id']) as $row
+        ) {
+            $latest[(int) $row->album_id][] = (int) $row->id;
+        }
+
+        return $latest;
     }
 
     public function recordView(int $userId, int $photoId, int $time): void
@@ -435,6 +447,32 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         $query->orderByDesc('time')->orderByDesc('id')->limit($limit);
 
         return $query->get();
+    }
+
+    public function latestPublicIdsByOwners(array $ownerIds, int $perOwner): array
+    {
+        if ($ownerIds === []) {
+            return [];
+        }
+
+        $ranked = $this->publicPhotos()
+            ->whereIn('user_id', $ownerIds)
+            ->select(['user_id', 'id'])
+            ->selectRaw('ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY time DESC, id DESC) AS position');
+
+        $latest = [];
+        foreach (
+            AlbumPhoto::query()
+                ->fromSub($ranked, 'ranked')
+                ->where('position', '<=', $perOwner)
+                ->orderBy('user_id')
+                ->orderBy('position')
+                ->get(['user_id', 'id']) as $row
+        ) {
+            $latest[(int) $row->user_id][] = (int) $row->id;
+        }
+
+        return $latest;
     }
 
     /** @return Builder<AlbumPhoto> */

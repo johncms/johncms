@@ -15,7 +15,7 @@
 {% block page_subtitle %}
     <div class="site-page-heading__subtitle">
         <img class="site-album-avatar" src="{{ avatar(owner.id) }}" alt="" width="28" height="28">
-        <a href="{{ owner.album_url }}">{{ __('Profile') }}</a>
+        <a class="site-album-owner-link" href="{{ owner.album_url }}">{{ owner.nick }}</a>
         <span>
             {{ n__('%d album', '%d albums', owner.count_albums)|format(owner.count_albums) }}
             <span aria-hidden="true">·</span>
@@ -29,10 +29,15 @@
         <div class="site-album-grid site-album-grid--albums">
             {% for album in albums %}
                 <article class="site-album-tile site-album-tile--album" id="album-{{ album.id }}">
-                    {% include '@album/public/components/tile-image.twig' with {
-                        src: album.cover, large: album.coverLarge, alt: album.name,
-                        eager: loop.index <= 2, locked: album.coverLocked,
-                    } only %}
+                    <div class="site-album-cover{% if album.coverSide %} site-album-cover--collage{% endif %}">
+                        {% include '@album/public/components/tile-image.twig' with {
+                            src: album.cover, large: album.coverLarge, alt: album.name,
+                            eager: loop.index <= 2, locked: album.coverLocked,
+                        } only %}
+                        {% for side in album.coverSide %}
+                            {% include '@album/public/components/tile-image.twig' with {src: side, large: null, alt: '', eager: loop.parent.loop.index <= 2} only %}
+                        {% endfor %}
+                    </div>
                     <div class="site-album-tile__body">
                         <h2 class="site-album-tile__caption"><a class="stretched-link" href="{{ album.album_url }}">{{ album.name }}</a></h2>
                         <div class="site-album-tile__meta">

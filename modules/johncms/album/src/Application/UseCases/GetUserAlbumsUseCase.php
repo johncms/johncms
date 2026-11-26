@@ -60,7 +60,7 @@ final readonly class GetUserAlbumsUseCase
             albums: $albums,
             canCreate: $canCreate,
             canManage: $canManage,
-            coverIds: $this->photos->latestIdsByAlbums($visibleCoverIds),
+            coverIds: $this->photos->latestIdsByAlbums($visibleCoverIds, 3),
             lockedCovers: $lockedCovers,
         );
     }

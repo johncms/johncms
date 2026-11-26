@@ -49,7 +49,8 @@ final readonly class UserAlbumsController
         $last = $result->albums->count() - 1;
         foreach ($result->albums->values() as $index => $album) {
             $totalPhotos += $album->photos_count;
-            $coverId = $result->coverIds[$album->id] ?? null;
+            $coverIds = $result->coverIds[$album->id] ?? [];
+            $coverId = $coverIds[0] ?? null;
 
             $row = [
                 'id'           => $album->id,
@@ -62,6 +63,10 @@ final readonly class UserAlbumsController
                 'cover'        => $coverId !== null ? AlbumImages::url($coverId, AlbumImageVariant::Tile) : null,
                 'coverLarge'   => $coverId !== null ? AlbumImages::url($coverId, AlbumImageVariant::TileLarge) : null,
                 'coverLocked'  => isset($result->lockedCovers[$album->id]),
+                // The two photos before the cover fill the side of a collage; an album with fewer keeps one picture
+                'coverSide'    => count($coverIds) === 3
+                    ? array_map(static fn (int $id): string => AlbumImages::url($id, AlbumImageVariant::Tile), array_slice($coverIds, 1))
+                    : [],
             ];
 
             if ($result->canManage) {

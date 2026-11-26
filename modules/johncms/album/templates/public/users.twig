@@ -1,7 +1,7 @@
 {# @var users array #}
 {% extends '@theme/layouts/default.twig' %}
 
-{% block content_class %}site-content--contained{% endblock %}
+{% block content_class %}site-content--contained site-content--wide{% endblock %}
 {% block content %}
     <nav class="site-segmented mb-3" aria-label="{{ __('Album owners') }}">
         {% for filter in filters %}
@@ -9,7 +9,7 @@
         {% endfor %}
     </nav>
     {% if users %}
-        <div class="site-album-owners site-album-owners--list">
+        <div class="site-album-owners">
             {% for item in users %}
                 {% include '@album/public/components/owner.twig' with {item: item} only %}
             {% endfor %}

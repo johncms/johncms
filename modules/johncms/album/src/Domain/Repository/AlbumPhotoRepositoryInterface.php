@@ -81,9 +81,9 @@ interface AlbumPhotoRepositoryInterface
 
     /**
      * @param list<int> $albumIds
-     * @return array<int, int> Album ID to its latest photo ID.
+     * @return array<int, list<int>> Album ID to the IDs of its latest photos, the newest first.
      */
-    public function latestIdsByAlbums(array $albumIds): array;
+    public function latestIdsByAlbums(array $albumIds, int $perAlbum): array;
 
     /** @return array{previous: ?int, next: ?int} */
     public function neighbors(int $albumId, int $photoId): array;
@@ -167,6 +167,14 @@ interface AlbumPhotoRepositoryInterface
 
     /** @return Collection<int, AlbumPhoto> */
     public function getPublicByOwner(int $ownerId, int $limit): Collection;
+
+    /**
+     * The latest photos of open albums for each owner, in one query: the same for every viewer.
+     *
+     * @param list<int> $ownerIds
+     * @return array<int, list<int>> Owner ID to photo IDs, the newest first.
+     */
+    public function latestPublicIdsByOwners(array $ownerIds, int $perOwner): array;
 
     /**
      * The photos uploaded on each of the days starting at the given second.

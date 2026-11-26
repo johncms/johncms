@@ -1,13 +1,28 @@
-{# @var item array Album owner's data for the shared public user row. #}
-{% set counts %}
-    {{ n__('%d album', '%d albums', item.albums)|format(item.albums) }},
-    {{ n__('%d photo', '%d photos', item.photos)|format(item.photos) }}
-{% endset %}
-{% include '@theme/components/user-row.twig' with {
-    id: item.id,
-    name: item.name,
-    online: item.online,
-    profile_url: item.url,
-    subtitle: counts|trim,
-    role: item.role,
-} only %}
+{#
+    An album owner in the catalog and on the main page: a strip of their latest open photos,
+    then who they are and how much they keep.
+
+    @var item array{id: int, name: string, online: bool, role: string, albums: int, photos: int, url: string, previews: list<string>}
+#}
+<article class="site-album-owner">
+    <div class="site-album-owner__strip" aria-hidden="true">
+        {% for preview in item.previews %}
+            <span class="site-album-owner__thumb"><img src="{{ preview }}" alt="" width="160" height="120" loading="lazy" decoding="async" data-album-image></span>
+        {% endfor %}
+        {% set empty = 3 - item.previews|length %}
+        {% if empty > 0 %}{% for i in 1..empty %}<span class="site-album-owner__thumb"></span>{% endfor %}{% endif %}
+    </div>
+    <div class="site-album-owner__info">
+        <span class="site-album-owner__avatar">
+            <img src="{{ avatar(item.id) }}" alt="" width="36" height="36" loading="lazy">
+            {% if item.online %}<span class="site-album-owner__online"><span class="visually-hidden">{{ d__('system', 'Online') }}</span></span>{% endif %}
+        </span>
+        <div class="site-album-owner__text">
+            <a class="site-album-owner__name stretched-link" href="{{ item.url }}">{{ item.name }}</a>
+            {% if item.role %}<span class="site-album-owner__role">{{ item.role }}</span>{% endif %}
+            <span class="site-album-owner__counts">
+                {{ n__('%d album', '%d albums', item.albums)|format(item.albums) }} · {{ n__('%d photo', '%d photos', item.photos)|format(item.photos) }}
+            </span>
+        </div>
+    </div>
+</article>

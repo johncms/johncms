@@ -30,7 +30,7 @@ final readonly class UsersListController
             default => null,
         };
 
-        $title = __('List of users');
+        $title = __('Album owners');
         $this->navChain->add(__('Albums'), '/album');
         $this->navChain->add($title);
 

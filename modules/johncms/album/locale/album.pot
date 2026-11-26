@@ -34,7 +34,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/TopController.php:32
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:76
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:37
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:80
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:85
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:34
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:52
 msgid "Albums"
@@ -48,8 +48,8 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:70
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:103
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:78
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:81
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "Your albums"
 msgstr ""
 
@@ -61,7 +61,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:70
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:103
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:81
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "User albums"
 msgstr ""
 
@@ -212,12 +212,15 @@ msgstr ""
 msgid "Upload image"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:78
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 msgid "User albums:"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:33
-msgid "List of users"
+#: modules/johncms/album/src/Application/Services/AlbumFeedNavigation.php:34
+#: modules/johncms/album/templates/public/index.twig:45
+#: modules/johncms/album/templates/public/users.twig:6
+msgid "Album owners"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:56
@@ -245,14 +248,7 @@ msgid "Photo Albums"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
-#: modules/johncms/album/templates/public/show-one.twig:56
 msgid "Comments"
-msgstr ""
-
-#: modules/johncms/album/src/Application/Services/AlbumFeedNavigation.php:34
-#: modules/johncms/album/templates/public/index.twig:45
-#: modules/johncms/album/templates/public/users.twig:6
-msgid "Album owners"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:35
@@ -555,15 +551,15 @@ msgstr ""
 msgid "+%d over 3 days"
 msgstr ""
 
-#: modules/johncms/album/templates/public/components/owner.twig:3
+#: modules/johncms/album/templates/public/components/owner.twig:23
 #: modules/johncms/album/templates/public/list.twig:20
 msgid "%d album"
 msgid_plural "%d albums"
 msgstr[0] ""
 
-#: modules/johncms/album/templates/public/components/owner.twig:4
+#: modules/johncms/album/templates/public/components/owner.twig:23
 #: modules/johncms/album/templates/public/list.twig:22
-#: modules/johncms/album/templates/public/list.twig:39
+#: modules/johncms/album/templates/public/list.twig:44
 #: modules/johncms/album/templates/public/show.twig:30
 msgid "%d photo"
 msgid_plural "%d photos"
@@ -632,17 +628,13 @@ msgstr ""
 msgid "All owners"
 msgstr ""
 
-#: modules/johncms/album/templates/public/list.twig:18
-msgid "Profile"
-msgstr ""
-
-#: modules/johncms/album/templates/public/list.twig:46
+#: modules/johncms/album/templates/public/list.twig:51
 #: modules/johncms/album/templates/public/show-one.twig:45
 #: modules/johncms/album/templates/public/show.twig:11
 msgid "Actions"
 msgstr ""
 
-#: modules/johncms/album/templates/public/list.twig:56
+#: modules/johncms/album/templates/public/list.twig:61
 msgid "No albums yet."
 msgstr ""
 
@@ -674,11 +666,11 @@ msgstr ""
 msgid "Downloads"
 msgstr ""
 
-#: modules/johncms/album/templates/public/show-one.twig:61
+#: modules/johncms/album/templates/public/show-one.twig:60
 msgid "Rating"
 msgstr ""
 
-#: modules/johncms/album/templates/public/show-one.twig:70
+#: modules/johncms/album/templates/public/show-one.twig:69
 msgid "Download original"
 msgstr ""
 

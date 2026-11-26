@@ -12,7 +12,7 @@ final readonly class UserAlbumsResultDTO
 {
     /**
      * @param Collection<int, Album> $albums
-     * @param array<int, int> $coverIds
+     * @param array<int, list<int>> $coverIds The latest photos of each album open to the viewer, the newest first.
      * @param array<int, true> $lockedCovers
      */
     public function __construct(
