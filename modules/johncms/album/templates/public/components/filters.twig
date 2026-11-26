@@ -5,7 +5,8 @@
             {% include '@theme/components/icon.twig' with {name: item.icon, size: 14} only %}
             {{ item.label }}
             {% if item.count is not null %}
-                <span class="site-chip__count">{{ __('+%d over 3 days')|format(item.count) }}</span>
+                {% set fresh = __('+%d over 3 days')|format(item.count) %}
+                <span class="site-chip__count" title="{{ fresh }}"><span aria-hidden="true">+{{ item.count|format_number }}</span><span class="visually-hidden">{{ fresh }}</span></span>
             {% endif %}
         </a>
     {% endfor %}

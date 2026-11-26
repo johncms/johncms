@@ -288,27 +288,27 @@ msgstr "Последние комментарии"
 #: modules/album/src/Domain/Enums/TopFilter.php:45
 #: modules/album/templates/index.phtml:51
 msgid "Top Views"
-msgstr "ТОП просмотров"
+msgstr "Популярные"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:46
 #: modules/album/templates/index.phtml:50
 msgid "Top Downloads"
-msgstr "ТОП загрузок"
+msgstr "Скачиваемые"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:47
 #: modules/album/templates/index.phtml:52
 msgid "Top Comments"
-msgstr "ТОП комментариев"
+msgstr "Обсуждаемые"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:48
 #: modules/album/templates/index.phtml:49
 msgid "Top Votes"
-msgstr "ТОП голосов"
+msgstr "Лучшие"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:49
 #: modules/album/templates/index.phtml:53
 msgid "Top Worst"
-msgstr "Топ Худших"
+msgstr "Худшие"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:50
 msgid "Unread Comments"

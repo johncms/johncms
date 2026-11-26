@@ -6,6 +6,17 @@
   gap: .4rem;
 }
 .site-album-filters { margin-block-end: 1.75rem; }
+// On a phone the collections stay one row that scrolls sideways instead of four rows of chips.
+@media (max-width: 576px) {
+  .site-album-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-block-end: .25rem;
+    scrollbar-width: none;
+    &::-webkit-scrollbar { display: none; }
+    .site-chip { flex-shrink: 0; }
+  }
+}
 .site-album-inline .site-icon { flex-shrink: 0; }
 
 .site-album-section {
@@ -26,7 +37,7 @@
 .site-album-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(13rem, calc(50% - .375rem)), 1fr));
-  gap: .75rem;
+  gap: 1.25rem .75rem;
 
   &--albums { grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
 }
@@ -57,29 +68,50 @@
   position: relative;
   display: block;
   min-inline-size: 0;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: .75rem;
-  background: var(--bg-elev);
   color: var(--fg);
   text-decoration: none;
 
-  &:hover, &:focus-within { color: var(--fg); border-color: var(--border-strong); }
-  &--album { overflow: visible; }
-  &--album .site-album-picture { border-radius: .6875rem .6875rem 0 0; }
-  &__body { display: grid; gap: .375rem; padding: .625rem .75rem; }
+  // A photo stands on the page itself: the picture is rounded, the caption and the meta line
+  // sit under it. Hover brings the picture a little closer; focus draws a ring around it.
+  .site-album-picture { border-radius: .625rem; }
+  .site-album-picture img { transition: transform .25s ease; }
+  &:hover { color: var(--fg); }
+  &:hover .site-album-picture img { transform: scale(1.03); }
+  &:focus-visible { outline: 0; }
+  &:focus-visible .site-album-picture { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .site-album-picture img { transition: none; }
+    &:hover .site-album-picture img { transform: none; }
+  }
+
+  &__body { display: grid; gap: .125rem; padding: .5rem .125rem 0; }
   &__caption {
     overflow: hidden;
     margin: 0;
     font-size: .875rem;
-    font-weight: 650;
+    font-weight: 600;
     text-overflow: ellipsis;
     white-space: nowrap;
 
     a { color: var(--fg); text-decoration: none; }
   }
-  &--album &__caption { font-size: 1rem; }
-  &__meta { display: flex; justify-content: space-between; align-items: center; gap: .375rem; color: var(--fg-muted); font-size: .8125rem; }
+  &__meta { display: flex; justify-content: space-between; align-items: center; gap: .375rem; min-inline-size: 0; color: var(--fg-dim); font-size: .75rem; }
+
+  // An album keeps its card: a cover, then a title, counts and a description inside a frame.
+  &--album {
+    overflow: visible;
+    border: 1px solid var(--border);
+    border-radius: .75rem;
+    background: var(--bg-elev);
+
+    &:hover, &:focus-within { border-color: var(--border-strong); }
+    &:hover .site-album-picture img { transform: none; }
+    .site-album-picture { border-radius: .6875rem .6875rem 0 0; }
+  }
+  &--album &__body { gap: .375rem; padding: .625rem .75rem; }
+  &--album &__caption { font-size: 1rem; font-weight: 650; }
+  &--album &__meta { color: var(--fg-muted); font-size: .8125rem; }
   &__meta .site-album-inline { flex-wrap: nowrap; white-space: nowrap; }
   &__description {
     display: -webkit-box;

@@ -81,3 +81,12 @@ for (const form of document.querySelectorAll('[data-album-upload]')) {
     }
   });
 }
+
+// On a phone the collections are one scrolling row: bring the current one into view.
+const currentCollection = document.querySelector('.site-album-filters [aria-current="page"]');
+if (currentCollection) {
+  const row = currentCollection.parentElement;
+  if (row.scrollWidth > row.clientWidth) {
+    row.scrollLeft = currentCollection.offsetLeft - row.offsetLeft - (row.clientWidth - currentCollection.offsetWidth) / 2;
+  }
+}

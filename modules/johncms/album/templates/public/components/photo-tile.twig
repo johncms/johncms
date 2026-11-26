@@ -19,8 +19,10 @@
                     </span>
                 </span>
             {% elseif photo.commCount > 0 %}
-                <span class="site-album-inline site-album-tile__meta">
-                    {% include '@theme/components/icon.twig' with {name: 'message-square', size: 13} only %} {{ photo.commCount|format_number }}
+                <span class="site-album-tile__meta">
+                    <span class="site-album-inline">
+                        {% include '@theme/components/icon.twig' with {name: 'message-square', size: 13} only %} {{ photo.commCount|format_number }}
+                    </span>
                 </span>
             {% endif %}
         </span>
