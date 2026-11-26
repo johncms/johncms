@@ -24,6 +24,7 @@ docker-compose.override.yml
 /data/logs/*
 !/data/logs/.gitkeep
 /data/admin_tasks/
+/data/album-photos/
 /data/schedule/
 /data/locks/
 /data/system-update.json
