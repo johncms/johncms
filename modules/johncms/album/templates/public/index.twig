@@ -23,7 +23,7 @@
         <header class="site-album-section__heading">
             <h2>{{ __('Latest photos') }}</h2>
             {% if data.photos %}
-                <a href="/album/top">{{ __('All photos') }} {% include '@theme/components/icon.twig' with {name: 'arrow-right', size: 14, class: 'site-icon--directional'} only %}</a>
+                <a href="/album/top">{{ __('All photos') }} {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14, class: 'site-icon--directional'} only %}</a>
             {% endif %}
         </header>
         {% if data.photos %}
@@ -43,7 +43,7 @@
         <section class="site-album-section">
             <header class="site-album-section__heading">
                 <h2>{{ __('Album owners') }}</h2>
-                <a href="/album/users">{{ __('All owners') }} {% include '@theme/components/icon.twig' with {name: 'arrow-right', size: 14, class: 'site-icon--directional'} only %}</a>
+                <a href="/album/users">{{ __('All owners') }} {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14, class: 'site-icon--directional'} only %}</a>
             </header>
             <div class="site-album-owners">
                 {% for item in data.owners %}

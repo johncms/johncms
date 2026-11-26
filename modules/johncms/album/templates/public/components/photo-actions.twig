@@ -6,7 +6,7 @@
                   data-confirm-button="{{ __('Add to Profile') }}">
             <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
             <button type="submit" class="site-popover__item">
-                {% include '@theme/components/icon.twig' with {name: 'image', size: 14} only %} {{ __('Add to Profile') }}
+                {% include '@theme/components/icon.twig' with {name: 'images', size: 14} only %} {{ __('Add to Profile') }}
             </button>
         </form></li>
     {% endif %}

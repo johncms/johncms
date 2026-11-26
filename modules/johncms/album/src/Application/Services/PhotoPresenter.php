@@ -48,8 +48,8 @@ final readonly class PhotoPresenter
             metrics: [
                 'new'             => ['icon' => 'clock', 'value' => $this->dateFormatter->day($photo->time)],
                 'recent-comments' => ['icon' => 'clock', 'value' => $latestComment !== false ? $this->dateFormatter->day($latestComment) : ''],
-                'comments'        => ['icon' => 'message-circle', 'value' => $showDiscussion ? $photo->comm_count : 0],
-                'my-comments'     => ['icon' => 'message-circle', 'value' => $showDiscussion ? $photo->comm_count : 0],
+                'comments'        => ['icon' => 'message-square', 'value' => $showDiscussion ? $photo->comm_count : 0],
+                'my-comments'     => ['icon' => 'message-square', 'value' => $showDiscussion ? $photo->comm_count : 0],
                 'views'           => ['icon' => 'eye', 'value' => $photo->views],
                 'downloads'       => ['icon' => 'download', 'value' => $photo->downloads],
                 'votes'           => ['icon' => 'thumbs-up', 'value' => $photo->rating],

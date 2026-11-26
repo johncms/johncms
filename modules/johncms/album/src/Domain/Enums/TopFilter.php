@@ -66,10 +66,10 @@ enum TopFilter
             self::RecentComments => 'messages-square',
             self::Views          => 'eye',
             self::Downloads      => 'download',
-            self::Comments       => 'message-circle',
+            self::Comments       => 'message-square',
             self::Votes          => 'thumbs-up',
             self::Worst          => 'thumbs-down',
-            self::MyComments     => 'message-circle',
+            self::MyComments     => 'message-square',
         };
     }
 
