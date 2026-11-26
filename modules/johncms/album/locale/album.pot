@@ -245,6 +245,7 @@ msgid "Photo Albums"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
+#: modules/johncms/album/templates/public/show-one.twig:56
 msgid "Comments"
 msgstr ""
 
@@ -287,7 +288,7 @@ msgstr ""
 msgid "Run the album file migration. Existing public photo URLs can still be opened."
 msgstr ""
 
-#: modules/johncms/album/src/Application/Services/PhotoPresenter.php:117
+#: modules/johncms/album/src/Application/Services/PhotoPresenter.php:129
 #: modules/johncms/album/templates/public/components/photo-tile.twig:6
 #, php-format
 msgid "Photo from %s"
@@ -586,6 +587,14 @@ msgid "%d more photo"
 msgid_plural "%d more photos"
 msgstr[0] ""
 
+#: modules/johncms/album/templates/public/components/vote-buttons.twig:9
+msgid "Like"
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/vote-buttons.twig:10
+msgid "Dislike"
+msgstr ""
+
 #: modules/johncms/album/templates/public/enter-password.twig:18
 msgid "Albums of %s"
 msgstr ""
@@ -657,25 +666,20 @@ msgstr ""
 msgid "%d of %d"
 msgstr ""
 
-#: modules/johncms/album/templates/public/show-one.twig:53
-msgid "Download original"
-msgstr ""
-
-#: modules/johncms/album/templates/public/show-one.twig:56
-msgid "Date"
-msgstr ""
-
-#: modules/johncms/album/templates/public/show-one.twig:57
+#: modules/johncms/album/templates/public/show-one.twig:54
 msgid "Views"
 msgstr ""
 
-#: modules/johncms/album/templates/public/show-one.twig:58
+#: modules/johncms/album/templates/public/show-one.twig:55
 msgid "Downloads"
 msgstr ""
 
 #: modules/johncms/album/templates/public/show-one.twig:61
-#: modules/johncms/album/templates/public/show-one.twig:63
 msgid "Rating"
+msgstr ""
+
+#: modules/johncms/album/templates/public/show-one.twig:70
+msgid "Download original"
 msgstr ""
 
 #: modules/johncms/album/templates/public/show.twig:21

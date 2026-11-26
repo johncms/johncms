@@ -777,3 +777,9 @@ msgstr[3] "Ещё %d фото"
 
 msgid "Albums of %s"
 msgstr "Альбомы участника %s"
+
+msgid "Like"
+msgstr "Нравится"
+
+msgid "Dislike"
+msgstr "Не нравится"

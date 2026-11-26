@@ -49,21 +49,25 @@
                         </details>
                     {% endif %}
                 </header>
-                <a class="btn btn-primary site-album-photo__download" href="{{ photo.downloadUrl }}">
-                    {% include '@theme/components/icon.twig' with {name: 'download'} only %} {{ __('Download original') }}
-                </a>
-                <dl class="site-album-photo__stats">
-                    <div><dt>{{ __('Date') }}</dt><dd>{{ photo.displayDate }}</dd></div>
+                <p class="site-album-photo__date">{{ photo.displayDate }}</p>
+                <dl class="site-album-photo__figures">
                     <div><dt>{{ __('Views') }}</dt><dd>{{ photo.views|format_number }}</dd></div>
                     <div><dt>{{ __('Downloads') }}</dt><dd>{{ photo.downloads|format_number }}</dd></div>
                 </dl>
                 <div class="site-album-photo__rating">
-                    <div class="site-album-tile__meta"><strong>{{ __('Rating') }}</strong><span>{{ photo.rating|format_number }}</span></div>
-                    {% if photo.votePlus or photo.voteMinus %}
-                        <meter min="0" max="{{ photo.votePlus + photo.voteMinus }}" value="{{ photo.votePlus }}" aria-label="{{ __('Rating') }}"></meter>
+                    {% set votes = photo.votePlus + photo.voteMinus %}
+                    <div class="site-album-photo__rating-head">
+                        <span>{{ __('Rating') }}</span>
+                        <strong class="{{ photo.rating < 0 ? 'text-danger' : '' }}">{{ photo.rating > 0 ? '+' }}{{ photo.rating|format_number }}</strong>
+                    </div>
+                    {% if votes %}
+                        <div class="site-album-photo__ratio" style="--album-positive: {{ (photo.votePlus * 100 / votes)|round }}%" aria-hidden="true"></div>
                     {% endif %}
                     {% include '@album/public/components/vote-buttons.twig' with {photo: photo, return_page: discussion ? discussion.page : 1} only %}
                 </div>
+                <a class="btn btn-primary site-album-photo__download" href="{{ photo.downloadUrl }}">
+                    {% include '@theme/components/icon.twig' with {name: 'download'} only %} {{ __('Download original') }}
+                </a>
             </aside>
             {% if discussion %}
                 <div class="site-album-photo__discussion">

@@ -18,7 +18,8 @@ use Johncms\Utils\PlainTextFormatter;
  */
 final readonly class PhotoPresenter
 {
-    private const PREVIEW_TEXT_LIMIT = 100;
+    private const int TITLE_LIMIT = 80;
+    private const int PREVIEW_TEXT_LIMIT = 100;
 
     public function __construct(
         private DateFormatterInterface $dateFormatter,
@@ -108,14 +109,24 @@ final readonly class PhotoPresenter
         );
     }
 
+    /**
+     * The heading of a photo page: the first line of its description when it is short, else
+     * the first sentence of that line, else the name of the album. A heading is never cut off
+     * mid-word; the description below the photo always holds the whole text.
+     */
     public function title(AlbumPhoto $photo): string
     {
         $description = trim($photo->description);
         $firstLine = trim(substr($description, 0, strcspn($description, "\r\n")));
+        if ($firstLine !== '' && mb_strlen($firstLine) <= self::TITLE_LIMIT) {
+            return $firstLine;
+        }
 
-        return $firstLine === ''
-            ? sprintf(__('Photo from %s'), $photo->album->name)
-            : (mb_strlen($firstLine) > 80 ? mb_substr($firstLine, 0, 79) . '…' : $firstLine);
+        if (preg_match('/^(.+?[.!?…])\s/u', $firstLine, $sentence) === 1 && mb_strlen($sentence[1]) <= self::TITLE_LIMIT) {
+            return rtrim($sentence[1], '.');
+        }
+
+        return sprintf(__('Photo from %s'), $photo->album->name);
     }
 
     /** @return array{url: string, preview: string, description: string}|null */

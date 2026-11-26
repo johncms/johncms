@@ -1,40 +1,28 @@
 {#
-    The two vote counters of a photo, as buttons when the visitor may vote.
+    The two vote counters of a photo: buttons when the visitor may vote, plain counts otherwise.
 
-    @param PhotoViewDTO|PhotoDetailDTO photo
+    @var photo       \Johncms\Modules\Album\Application\DTO\PhotoDetailDTO
+    @var return_page int The page of the discussion to come back to.
 #}
-{% if photo.canVote %}
-    <form action="{{ photo.likeUrl }}" method="post" class="d-inline">
-        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        <input type="hidden" name="return_page" value="{{ return_page }}">
-        <button type="submit" class="btn btn-link text-decoration-none p-0 pe-2 align-baseline">
-            <svg class="icon download-button-icon mt-n2">
-                <use xlink:href="{{ asset('icons/sprite.svg') }}#like"></use>
-            </svg>
-            <span>{{ photo.votePlus }}</span>
-        </button>
-    </form>
-    <form action="{{ photo.dislikeUrl }}" method="post" class="d-inline">
-        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        <input type="hidden" name="return_page" value="{{ return_page }}">
-        <button type="submit" class="btn btn-link text-decoration-none p-0 pe-2 align-baseline">
-            <svg class="icon download-button-icon me-1">
-                <use xlink:href="{{ asset('icons/sprite.svg') }}#dislike"></use>
-            </svg>
-            <span>{{ photo.voteMinus }}</span>
-        </button>
-    </form>
-{% else %}
-    <div class="d-inline pe-2 text-muted">
-        <svg class="icon download-button-icon mt-n2">
-            <use xlink:href="{{ asset('icons/sprite.svg') }}#like"></use>
-        </svg>
-        <span>{{ photo.votePlus }}</span>
-    </div>
-    <div class="d-inline pe-2 text-muted">
-        <svg class="icon download-button-icon me-1">
-            <use xlink:href="{{ asset('icons/sprite.svg') }}#dislike"></use>
-        </svg>
-        <span>{{ photo.voteMinus }}</span>
-    </div>
-{% endif %}
+<div class="site-album-votes">
+    {% for vote in [
+        {url: photo.likeUrl, icon: 'thumbs-up', count: photo.votePlus, label: __('Like'), kind: 'plus'},
+        {url: photo.dislikeUrl, icon: 'thumbs-down', count: photo.voteMinus, label: __('Dislike'), kind: 'minus'},
+    ] %}
+        {% if photo.canVote %}
+            <form action="{{ vote.url }}" method="post">
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                <input type="hidden" name="return_page" value="{{ return_page }}">
+                <button type="submit" class="site-album-vote site-album-vote--{{ vote.kind }}" aria-label="{{ vote.label }}: {{ vote.count }}">
+                    {% include '@theme/components/icon.twig' with {name: vote.icon, size: 16} only %}
+                    <span>{{ vote.count|format_number }}</span>
+                </button>
+            </form>
+        {% else %}
+            <span class="site-album-vote site-album-vote--static" title="{{ vote.label }}">
+                {% include '@theme/components/icon.twig' with {name: vote.icon, size: 16} only %}
+                <span>{{ vote.count|format_number }}</span>
+            </span>
+        {% endif %}
+    {% endfor %}
+</div>
