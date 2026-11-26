@@ -767,3 +767,10 @@ msgstr "Запустите перенос файлов альбомов. Ста�
 
 msgid "The photo could not be uploaded."
 msgstr "Не удалось загрузить фотографию."
+
+msgid "%d more photo"
+msgid_plural "%d more photos"
+msgstr[0] "Ещё %d фото"
+msgstr[1] "Ещё %d фото"
+msgstr[2] "Ещё %d фото"
+msgstr[3] "Ещё %d фото"

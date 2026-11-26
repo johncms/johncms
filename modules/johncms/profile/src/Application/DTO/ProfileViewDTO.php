@@ -26,6 +26,7 @@ final readonly class ProfileViewDTO
         public string $activeBanReason,
         public array $counters,
         public array $buttons,
+        public ?ProfileActivityFeedDTO $activity,
         public array $sections,
     ) {
     }

@@ -9,6 +9,7 @@
     @var active_ban_reason string
     @var counters array
     @var buttons array
+    @var activity ?\Johncms\Modules\Profile\Application\DTO\ProfileActivityFeedDTO
     @var sections list<\Johncms\View\Profile\ProfileSection>
     @var karma_enabled bool
 #}
@@ -195,66 +196,98 @@
             </section>
         {% endif %}
 
-        <div class="site-profile__sections">
-            {# The sections with a preview come first, so that the short links stand together below them. #}
-            {% for section in sections|filter(section => section.previewTemplate)|merge(sections|filter(section => not section.previewTemplate)) %}
-                {% if section.previewTemplate %}
-                    {% embed '@theme/components/content-card.twig' with {
-                        title: section.title, icon: section.icon, url: section.url,
-                        link_label: __('Open section'), section: section
-                    } only %}
-                        {% block body %}
-                            {% if section.counterLabel %}<p class="small text-body-secondary">{{ section.counterLabel }}</p>{% endif %}
-                            {% include section.previewTemplate with section.previewData only %}
-                        {% endblock %}
-                    {% endembed %}
-                {% else %}
-                    <a href="{{ section.url }}" class="card site-profile__section">
-                        <div class="card-body">
-                            {% include '@theme/components/icon.twig' with {name: section.icon, size: 19} only %}
-                            <span>
-                                <strong>{{ section.title }}</strong>
-                                {% if section.counterLabel %}<small>{{ section.counterLabel }}</small>{% endif %}
-                            </span>
-                            {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 15, class: 'site-profile__section-arrow site-icon--directional'} only %}
+        <div class="site-profile__sections{% if not activity %} site-profile__sections--no-feed{% endif %}">
+            {% if activity %}
+                <section class="card site-profile-block site-profile-block--feed" aria-labelledby="profile-activity-title">
+                    <header class="site-profile-block__head">
+                        <span class="site-profile-block__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: 'messages-square', size: 16} only %}</span>
+                        <div class="site-profile-block__heading">
+                            <h2 id="profile-activity-title">{{ __('Activity') }}</h2>
+                            <p class="site-profile-block__summary">
+                                {%- set summary = [] -%}
+                                {%- if activity.messages is not null -%}
+                                    {%- set summary = summary|merge([n__('%s message', '%s messages', activity.messages)|format(activity.messages|format_number), n__('%s topic', '%s topics', activity.topics)|format(activity.topics|format_number)]) -%}
+                                {%- endif -%}
+                                {%- if activity.entries is not null -%}
+                                    {%- set summary = summary|merge([n__('%s guestbook entry', '%s guestbook entries', activity.entries)|format(activity.entries|format_number)]) -%}
+                                {%- endif -%}
+                                {{ summary|join(' · ') }}
+                            </p>
                         </div>
-                    </a>
-                {% endif %}
-            {% endfor %}
+                        <a class="site-profile-block__link" href="{{ activity.url }}">{{ __('View all') }}{% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}</a>
+                    </header>
+                    {% if activity.items %}
+                        {% include '@profile/public/components/activity-preview.twig' with {items: activity.items} only %}
+                    {% else %}
+                        <p class="site-profile-block__empty">{{ __('Nothing here yet.') }}</p>
+                    {% endif %}
+                </section>
+            {% endif %}
+
+            <div class="site-profile__side">
+                {% for section in sections %}
+                    <section class="card site-profile-block" aria-label="{{ section.title }}">
+                        <header class="site-profile-block__head">
+                            <span class="site-profile-block__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: section.icon, size: 16} only %}</span>
+                            <h2>{{ section.title }}</h2>
+                            <a class="site-profile-block__link" href="{{ section.url }}">
+                                {{- section.count is not null ? __('all %s')|format(section.count|format_number) : __('Open') -}}
+                                {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}
+                            </a>
+                        </header>
+                        {% if section.previewTemplate %}
+                            {% include section.previewTemplate with section.previewData only %}
+                        {% elseif section.counterLabel %}
+                            <p class="site-profile-block__empty">{{ section.counterLabel }}</p>
+                        {% endif %}
+                    </section>
+                {% endfor %}
+            </div>
         </div>
 
         {% if show_ip %}
-            {% embed '@theme/components/content-card.twig' with {title: d__('system', 'Technical data'), icon: 'shield', class: 'site-profile__technical', user: user} only %}
-                {% block body %}
-                    <dl class="site-profile__details">
-                        <dt>IP</dt>
-                        <dd>
-                            <a href="{{ user.search_ip_url }}" dir="ltr">{{ user.ip }}</a>
-                            <a href="{{ user.whois_ip_url }}" class="ms-2 small">{{ d__('system', 'IP Whois') }}</a>
-                        </dd>
-                        {% if user.ip_via_proxy %}
-                            <dt>{{ d__('system', 'Through a proxy') }}</dt>
+            <section class="site-profile__technical" aria-labelledby="profile-technical-title">
+                <h2 id="profile-technical-title" class="site-profile__block-title">{{ d__('system', 'Technical data') }}</h2>
+                <div class="card">
+                    <dl class="card-body site-profile__technical-list">
+                        <div>
+                            <dt>IP</dt>
                             <dd>
-                                <a href="{{ user.search_ip_via_proxy_url }}" dir="ltr">{{ user.ip_via_proxy }}</a>
-                                <a href="{{ user.whois_ip_via_proxy_url }}" class="ms-2 small">{{ d__('system', 'IP Whois') }}</a>
+                                <a href="{{ user.search_ip_url }}" class="font-monospace" dir="ltr">{{ user.ip }}</a>
+                                <a href="{{ user.whois_ip_url }}" class="ms-2 small">{{ d__('system', 'IP Whois') }}</a>
                             </dd>
+                        </div>
+                        {% if user.ip_via_proxy %}
+                            <div>
+                                <dt>{{ d__('system', 'Through a proxy') }}</dt>
+                                <dd>
+                                    <a href="{{ user.search_ip_via_proxy_url }}" class="font-monospace" dir="ltr">{{ user.ip_via_proxy }}</a>
+                                    <a href="{{ user.whois_ip_via_proxy_url }}" class="ms-2 small">{{ d__('system', 'IP Whois') }}</a>
+                                </dd>
+                            </div>
                         {% endif %}
-                        {% if user.browser %}<dt>{{ d__('system', 'Browser') }}</dt><dd>{{ user.browser }}</dd>{% endif %}
                         {% if user.ip_history_count %}
-                            <dt>{{ __('IP History') }}</dt>
-                            <dd><a href="{{ user.ip_history_url }}">{{ n__('%s address', '%s addresses', user.ip_history_count)|format(user.ip_history_count|format_number) }}</a></dd>
+                            <div>
+                                <dt>{{ __('IP History') }}</dt>
+                                <dd><a href="{{ user.ip_history_url }}">{{ n__('%s address', '%s addresses', user.ip_history_count)|format(user.ip_history_count|format_number) }}</a></dd>
+                            </div>
+                        {% endif %}
+                        {% if user.browser %}
+                            <div>
+                                <dt>User Agent</dt>
+                                <dd class="font-monospace small" dir="ltr">{{ user.browser }}</dd>
+                            </div>
                         {% endif %}
                     </dl>
-                {% endblock %}
-            {% endembed %}
+                </div>
+            </section>
         {% endif %}
 
         {% if user.admin_notes and can('users.notes.view') %}
-            {% embed '@theme/components/content-card.twig' with {
-                title: __('Admin Notes'), icon: 'file-text', class: 'site-profile__technical', notes: user.admin_notes
-            } only %}
-                {% block body %}<div class="site-profile__notes">{{ notes }}</div>{% endblock %}
-            {% endembed %}
+            <section class="site-profile__technical" aria-labelledby="profile-notes-title">
+                <h2 id="profile-notes-title" class="site-profile__block-title">{{ __('Admin Notes') }}</h2>
+                <div class="card"><div class="card-body site-profile__notes">{{ user.admin_notes }}</div></div>
+            </section>
         {% endif %}
     </div>
 {% endblock %}

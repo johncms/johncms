@@ -33,7 +33,7 @@ final class AlbumSectionTest extends FunctionalTestCase
             $profile = $this->handleRequest('/profile/' . $owner->id, cookies: $this->actingAs($viewer));
             self::assertSame(200, $profile->getStatusCode());
             $page = HTMLDocument::createFromString((string) $profile->getContent(), LIBXML_NOERROR);
-            $count = $page->querySelector('.site-profile__sections a[href="' . $albumUrl . '"] small');
+            $count = $page->querySelector('.site-profile__sections .site-profile-block__link[href="' . $albumUrl . '"]');
             self::assertNotNull($count);
             self::assertStringContainsString('10', $count->textContent);
         }

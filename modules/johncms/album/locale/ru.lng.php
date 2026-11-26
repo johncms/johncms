@@ -210,6 +210,13 @@
       'All existing files referenced by albums have left the public directory.' => 'Все существующие файлы альбомов перенесены из публичной папки.',
       'Run the album file migration. Existing public photo URLs can still be opened.' => 'Запустите перенос файлов альбомов. Старые публичные ссылки на фотографии ещё доступны.',
       'The photo could not be uploaded.' => 'Не удалось загрузить фотографию.',
+      '%d more photo' => 
+      array (
+        0 => 'Ещё %d фото',
+        1 => 'Ещё %d фото',
+        2 => 'Ещё %d фото',
+        3 => 'Ещё %d фото',
+      ),
     ),
   ),
 );

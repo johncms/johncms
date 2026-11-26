@@ -46,7 +46,12 @@ final readonly class AlbumProfileProvider implements ProfileSectionProviderInter
                 $count,
             ),
             previewTemplate: $thumbnails === [] ? null : '@album/public/components/profile-preview.twig',
-            previewData: ['photos' => $thumbnails],
+            previewData: [
+                'photos' => $thumbnails,
+                'more'   => max(0, $count - count($thumbnails)),
+                'url'    => '/album/user/' . $ownerId,
+            ],
+            count: $count > 0 ? $count : null,
         );
     }
 

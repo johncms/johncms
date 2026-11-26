@@ -1472,17 +1472,16 @@ msgid "Return to my account"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:16
-#: modules/johncms/profile/templates/public/view.twig:227
+#: modules/johncms/profile/templates/public/view.twig:250
 msgid "Technical data"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:26
-#: modules/johncms/profile/templates/public/view.twig:236
+#: modules/johncms/profile/templates/public/view.twig:262
 msgid "Through a proxy"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:30
-#: modules/johncms/profile/templates/public/view.twig:242
 msgid "Browser"
 msgstr ""
 
@@ -1492,8 +1491,8 @@ msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:42
 #: modules/johncms/online/templates/public/ip.twig:24
-#: modules/johncms/profile/templates/public/view.twig:233
-#: modules/johncms/profile/templates/public/view.twig:239
+#: modules/johncms/profile/templates/public/view.twig:257
+#: modules/johncms/profile/templates/public/view.twig:265
 msgid "IP Whois"
 msgstr ""
 

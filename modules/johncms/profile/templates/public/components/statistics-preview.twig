@@ -1,6 +1,10 @@
-{# @var activity array #}
-<dl class="site-profile__details">
-    {% if activity.forum is not null %}<dt>{{ __('Forum') }}</dt><dd>{{ activity.forum|format_number }}</dd>{% endif %}
-    {% if activity.guestbook is not null %}<dt>{{ __('Guestbook') }}</dt><dd>{{ activity.guestbook|format_number }}</dd>{% endif %}
-    <dt>{{ __('Comments') }}</dt><dd>{{ activity.comments|format_number }}</dd>
+{#
+    The figures of a member in their profile, as a strip: the number above, its caption below.
+
+    @var activity array{forum: ?int, guestbook: ?int, comments: int}
+#}
+<dl class="site-profile__figures mb-0">
+    {% if activity.forum is not null %}<div><dt>{{ __('Forum') }}</dt><dd>{{ activity.forum|format_number }}</dd></div>{% endif %}
+    {% if activity.guestbook is not null %}<div><dt>{{ __('Guestbook') }}</dt><dd>{{ activity.guestbook|format_number }}</dd></div>{% endif %}
+    <div><dt>{{ __('Comments') }}</dt><dd>{{ activity.comments|format_number }}</dd></div>
 </dl>

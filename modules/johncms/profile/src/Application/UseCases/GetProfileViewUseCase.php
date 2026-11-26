@@ -103,6 +103,8 @@ final readonly class GetProfileViewUseCase
             $activeBanReason = $lastBan->ban_reason;
         }
 
+        $sections = $this->sections->execute($profileUser);
+
         return new ProfileViewDTO(
             title: $isOwner ? __('My Profile') : __('User Profile'),
             user: $userData,
@@ -117,7 +119,8 @@ final readonly class GetProfileViewUseCase
             activeBanReason: $activeBanReason,
             counters: ['ban' => $profileUser->bans()->count()],
             buttons: $this->buildButtons($profileUser, $contactState, $targetStandsAbove, $targetStandsBelow),
-            sections: $this->sections->execute($profileUser),
+            activity: $sections->activity,
+            sections: $sections->sections,
         );
     }
 

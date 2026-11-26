@@ -1449,3 +1449,39 @@ msgstr[0] "голос за последние сутки"
 msgstr[1] "голоса за последние сутки"
 msgstr[2] "голосов за последние сутки"
 msgstr[3] "голоса за последние сутки"
+
+msgid "Guestbook entry"
+msgstr "Запись в гостевой"
+
+msgid "%s message"
+msgid_plural "%s messages"
+msgstr[0] "%s сообщение"
+msgstr[1] "%s сообщения"
+msgstr[2] "%s сообщений"
+msgstr[3] "%s сообщения"
+
+msgid "%s topic"
+msgid_plural "%s topics"
+msgstr[0] "%s тема"
+msgstr[1] "%s темы"
+msgstr[2] "%s тем"
+msgstr[3] "%s темы"
+
+msgid "%s guestbook entry"
+msgid_plural "%s guestbook entries"
+msgstr[0] "%s запись в гостевой"
+msgstr[1] "%s записи в гостевой"
+msgstr[2] "%s записей в гостевой"
+msgstr[3] "%s записи в гостевой"
+
+msgid "View all"
+msgstr "Смотреть всё"
+
+msgid "Nothing here yet."
+msgstr "Здесь пока пусто."
+
+msgid "all %s"
+msgstr "все %s"
+
+msgid "Open"
+msgstr "Открыть"

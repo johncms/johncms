@@ -1,8 +1,18 @@
-{# @var photos array #}
-<div class="d-flex flex-wrap gap-2">
+{#
+    Photos of the open albums in a profile: a strip of tiles, the last one telling how many more
+    there are.
+
+    @var photos array
+    @var more   int How many photos are not in the strip.
+    @var url    string The albums of the member.
+#}
+<div class="site-profile-photos">
     {% for photo in photos %}
-        <a href="{{ photo.url }}" aria-label="{{ photo.description ?: __('View photo') }}">
-            <img src="{{ photo.preview }}" alt="" width="60" height="60" class="object-fit-cover rounded" loading="lazy">
+        <a href="{{ photo.url }}" class="site-profile-photos__item" aria-label="{{ photo.description ?: __('View photo') }}">
+            <img src="{{ photo.preview }}" alt="" width="64" height="64" loading="lazy">
         </a>
     {% endfor %}
+    {% if more %}
+        <a href="{{ url }}" class="site-profile-photos__item site-profile-photos__more" aria-label="{{ n__('%d more photo', '%d more photos', more)|format(more) }}">+{{ more|format_number }}</a>
+    {% endif %}
 </div>

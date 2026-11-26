@@ -1,3 +1,16 @@
-{# @var author string @var date string @var text string #}
-{% if text %}<blockquote class="mb-2">{{ text }}</blockquote>{% endif %}
-<div class="site-profile-entry__heading small text-body-secondary"><strong>{{ author }}</strong><span>{{ date }}</span></div>
+{#
+    The latest entry of the guestbook of a member, in their profile.
+
+    @var author string
+    @var date   string
+    @var text   string
+#}
+<blockquote class="site-profile-quote">
+    {% if text %}<p class="site-profile-quote__text">«{{ text }}»</p>{% endif %}
+    <footer class="site-profile-quote__meta">
+        <span class="site-profile-quote__avatar" aria-hidden="true">{{ author|first|upper }}</span>
+        <strong>{{ author }}</strong>
+        <span aria-hidden="true">·</span>
+        <span>{{ date }}</span>
+    </footer>
+</blockquote>

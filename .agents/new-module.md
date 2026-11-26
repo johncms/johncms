@@ -296,6 +296,9 @@ service compiles fine and is never asked anything.
 A profile section provider gets the profile owner’s ID. Check the viewer’s access before
 returning the section and fetching its data. Apply visibility to the count and preview using
 the same access rules as the destination. Return null when the viewer cannot use the section.
+The section becomes a block beside the activity feed: `count` turns its header link into
+"all N", and `counterLabel` is the line shown instead of a preview when there is nothing to
+preview.
 An account row provider reads the current account from `CurrentUser` and takes no owner ID.
 
 The two Twig environments a page does not use — mail and the installer — are not autoconfigured:

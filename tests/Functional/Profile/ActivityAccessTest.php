@@ -118,7 +118,7 @@ final class ActivityAccessTest extends FunctionalTestCase
         $member = $this->handleRequest($url, cookies: $this->actingAs($owner));
         self::assertSame(200, $member->getStatusCode());
         $memberPage = (string) $member->getContent();
-        self::assertSame(5, substr_count($memberPage, 'site-profile-preview__item"'));
+        self::assertSame(5, substr_count($memberPage, 'site-profile-feed__row"'));
         self::assertStringContainsString('Public activity sample 4', $memberPage);
         self::assertStringNotContainsString('Hidden activity sample', $memberPage);
         self::assertStringNotContainsString('Admin club activity sample', $memberPage);
@@ -127,7 +127,7 @@ final class ActivityAccessTest extends FunctionalTestCase
         $staff = $this->handleRequest($url, cookies: $this->actingAs($moderator));
         self::assertSame(200, $staff->getStatusCode());
         $staffPage = (string) $staff->getContent();
-        self::assertStringContainsString('site-profile-preview__item--hidden', $staffPage);
+        self::assertStringContainsString('site-profile-feed__row--hidden', $staffPage);
         self::assertStringContainsString('Hidden activity sample', $staffPage);
         self::assertStringContainsString('Admin club activity sample', $staffPage);
         self::assertStringNotContainsString('Public activity sample 4', $staffPage);

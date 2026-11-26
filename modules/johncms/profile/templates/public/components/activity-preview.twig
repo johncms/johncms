@@ -1,13 +1,23 @@
-{# @var items array #}
-<ul class="list-unstyled mb-0 site-profile-preview">
+{#
+    The latest activity of a member in their profile: one row per message or guestbook entry.
+
+    @var items list<array{source: string, title: string, where: string, text: string, url: string, date: string, hidden: bool}>
+#}
+<ul class="site-profile-feed">
     {% for item in items %}
-        <li class="site-profile-preview__item{% if item.hidden %} site-profile-preview__item--hidden{% endif %}">
-            <header class="site-profile-entry__heading">
-                <a href="{{ item.url }}" class="fw-semibold">{{ item.title }}</a>
-                {% if item.hidden %}<span class="badge bg-danger-subtle text-danger-emphasis">{{ __('Hidden') }}</span>{% endif %}
-                <span class="small text-body-secondary">{{ item.date }}</span>
-            </header>
-            {% if item.text %}<p class="mt-1 mb-0">{{ item.text }}</p>{% endif %}
+        <li class="site-profile-feed__row{% if item.hidden %} site-profile-feed__row--hidden{% endif %}">
+            <span class="site-profile-feed__icon" aria-hidden="true">
+                {% include '@theme/components/icon.twig' with {name: item.source == 'forum' ? 'messages-square' : 'message-square', size: 14} only %}
+            </span>
+            <div class="site-profile-feed__body">
+                <div class="site-profile-feed__title">
+                    <a href="{{ item.url }}">{{ item.title }}</a>
+                    {% if item.hidden %}<span class="badge bg-danger-subtle text-danger-emphasis">{{ __('Hidden') }}</span>{% endif %}
+                    <span class="site-profile-feed__where">{{ item.source == 'forum' ? __('Forum') : __('Guestbook') }}{% if item.where %} → {{ item.where }}{% endif %}</span>
+                </div>
+                {% if item.text %}<p class="site-profile-feed__text">{{ item.text }}</p>{% endif %}
+            </div>
+            <span class="site-profile-feed__date">{{ item.date }}</span>
         </li>
     {% endfor %}
 </ul>

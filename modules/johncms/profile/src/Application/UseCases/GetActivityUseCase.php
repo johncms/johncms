@@ -101,7 +101,7 @@ final readonly class GetActivityUseCase
     }
 
     /**
-     * @return list<array{title: string, text: string, url: string, date: string, hidden: bool, timestamp: int}>
+     * @return list<array{source: string, title: string, where: string, text: string, url: string, date: string, hidden: bool, timestamp: int}>
      */
     public function recent(User $owner, int $limit): array
     {
@@ -114,7 +114,9 @@ final readonly class GetActivityUseCase
 
             foreach ($this->mapMessages($posts) as $post) {
                 $items[] = [
+                    'source'    => 'forum',
                     'title'     => $post['topic_name'],
+                    'where'     => $post['section_name'],
                     'text'      => mb_strimwidth($post['text'], 0, CommentExcerpt::LENGTH, '…', 'UTF-8'),
                     'url'       => $post['message_url'],
                     'date'      => $post['display_date'],
@@ -129,7 +131,9 @@ final readonly class GetActivityUseCase
             foreach ($entries as $entry) {
                 $timestamp = (int) $entry->getRawOriginal('time');
                 $items[] = [
-                    'title'     => __('Guestbook'),
+                    'source'    => 'guestbook',
+                    'title'     => __('Guestbook entry'),
+                    'where'     => '',
                     'text'      => $this->excerpt->of((string) $this->guestbookTextFormatter->formatPost($entry)),
                     'url'       => '/guestbook/entry/' . $entry->id,
                     'date'      => $this->dateFormatter->format($timestamp),
