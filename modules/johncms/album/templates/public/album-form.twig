@@ -18,12 +18,20 @@
         </div>
         <fieldset>
             <legend class="form-label">{{ __('Access') }}</legend>
-            {% for value, label in {4: __('Everyone'), 2: __('With Password'), 1: __('Only for me')} %}
-                <div class="form-check">
-                    <input type="radio" name="access" value="{{ value }}" id="access-{{ value }}" class="form-check-input" required{% if value == form_data.access %} checked{% endif %}>
-                    <label class="form-check-label" for="access-{{ value }}">{{ label }}</label>
-                </div>
-            {% endfor %}
+            <div class="site-album-access">
+                {% for option in [
+                    {value: 4, icon: 'users', label: __('Everyone'), hint: __('Every visitor of the site sees the photos.')},
+                    {value: 2, icon: 'lock-keyhole', label: __('With Password'), hint: __('Only those you tell the password to.')},
+                    {value: 1, icon: 'user', label: __('Only for me'), hint: __('Only you and the moderators.')},
+                ] %}
+                    <label class="site-album-access__option">
+                        <input type="radio" name="access" value="{{ option.value }}" class="form-check-input" required{% if option.value == form_data.access %} checked{% endif %}>
+                        <span class="site-album-access__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: option.icon, size: 18} only %}</span>
+                        <span class="site-album-access__label">{{ option.label }}</span>
+                        <span class="site-album-access__hint">{{ option.hint }}</span>
+                    </label>
+                {% endfor %}
+            </div>
         </fieldset>
         <div data-album-password>
             <label class="form-label" for="password">{{ __('Password') }}</label>

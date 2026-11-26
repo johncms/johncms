@@ -783,3 +783,15 @@ msgstr "Нравится"
 
 msgid "Dislike"
 msgstr "Не нравится"
+
+msgid "Drop a photo here or choose a file"
+msgstr "Перетащите фото сюда или выберите файл"
+
+msgid "Every visitor of the site sees the photos."
+msgstr "Фотографии видят все посетители сайта."
+
+msgid "Only those you tell the password to."
+msgstr "Только те, кому вы сообщите пароль."
+
+msgid "Only you and the moderators."
+msgstr "Только вы и модераторы."

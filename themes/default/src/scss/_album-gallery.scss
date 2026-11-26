@@ -344,6 +344,74 @@
   &__preview { max-inline-size: 100%; max-block-size: 14rem; border-radius: .5rem; object-fit: contain; }
 }
 
+// The upload field as a drop area. The native field stays in the page for the keyboard and the
+// form, out of sight once the script has shown the area.
+.site-album-drop {
+  &--enhanced > .form-label + .form-control { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+  &--enhanced:focus-within .site-album-drop__zone { border-color: var(--accent); }
+
+  &__zone {
+    display: grid;
+    place-items: center;
+    gap: .5rem;
+    min-block-size: 11rem;
+    padding: 1.25rem;
+    border: 2px dashed var(--border-strong);
+    border-radius: .75rem;
+    background: var(--bg-inset);
+    color: var(--fg-muted);
+    text-align: center;
+    cursor: pointer;
+    transition: border-color .12s, background-color .12s;
+
+    &:hover, &--over { border-color: var(--accent); background: var(--accent-soft); }
+  }
+  &--invalid &__zone { border-color: var(--danger); }
+  &__empty { display: grid; justify-items: center; gap: .5rem; }
+  &__empty strong { color: var(--fg); font-weight: 600; }
+  &__icon {
+    display: grid;
+    place-items: center;
+    inline-size: 3rem;
+    block-size: 3rem;
+    border-radius: 50%;
+    background: var(--bg-elev);
+    color: var(--accent);
+  }
+  &__zone--filled &__empty { display: none; }
+  &__preview { max-inline-size: 100%; max-block-size: 16rem; border-radius: .5rem; object-fit: contain; }
+  &__file { color: var(--fg-muted); font-size: .8125rem; overflow-wrap: anywhere; }
+}
+
+// The three access modes of an album as cards to choose from.
+.site-album-access {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: .625rem;
+
+  &__option {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-content: start;
+    gap: .25rem .625rem;
+    padding: .875rem;
+    border: 1px solid var(--border);
+    border-radius: .625rem;
+    background: var(--bg-elev);
+    cursor: pointer;
+    transition: border-color .12s, background-color .12s;
+
+    &:hover { border-color: var(--border-strong); }
+    &:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+    &:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+    input { position: absolute; inset-block-start: .875rem; inset-inline-end: .875rem; margin: 0; }
+  }
+  &__icon { grid-row: span 2; display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border-radius: .5rem; background: var(--bg-inset); color: var(--accent); }
+  &__label { padding-inline-end: 1.5rem; font-weight: 650; }
+  &__hint { color: var(--fg-muted); font-size: .8125rem; }
+}
+
 // The password prompt of a protected album: a narrow centred card naming the album and its owner.
 .site-album-lock {
   display: grid;

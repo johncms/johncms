@@ -305,7 +305,7 @@ msgid "You have not entered password"
 msgstr ""
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
-#: modules/johncms/album/templates/public/album-form.twig:29
+#: modules/johncms/album/templates/public/album-form.twig:37
 #: modules/johncms/album/templates/public/enter-password.twig:24
 #: modules/johncms/album/templates/public/enter-password.twig:26
 msgid "Password"
@@ -453,32 +453,32 @@ msgstr ""
 msgid "Choose file"
 msgstr ""
 
-#: modules/johncms/album/templates/public/add-photo.twig:11
+#: modules/johncms/album/templates/public/add-photo.twig:16
+msgid "Drop a photo here or choose a file"
+msgstr ""
+
+#: modules/johncms/album/templates/public/add-photo.twig:20
 msgid "JPG, PNG or GIF. Maximum file size: %d KB."
 msgstr ""
 
-#: modules/johncms/album/templates/public/add-photo.twig:16
-msgid "Preview"
-msgstr ""
-
-#: modules/johncms/album/templates/public/add-photo.twig:18
+#: modules/johncms/album/templates/public/add-photo.twig:26
 #: modules/johncms/album/templates/public/album-form.twig:16
 #: modules/johncms/album/templates/public/edit-photo.twig:8
 msgid "Description"
 msgstr ""
 
-#: modules/johncms/album/templates/public/add-photo.twig:21
+#: modules/johncms/album/templates/public/add-photo.twig:29
 #: modules/johncms/album/templates/public/edit-photo.twig:11
 msgid "Up to %d characters."
 msgstr ""
 
-#: modules/johncms/album/templates/public/add-photo.twig:24
+#: modules/johncms/album/templates/public/add-photo.twig:32
 #: modules/johncms/album/templates/public/show.twig:8
 msgid "Add image"
 msgstr ""
 
-#: modules/johncms/album/templates/public/add-photo.twig:25
-#: modules/johncms/album/templates/public/album-form.twig:42
+#: modules/johncms/album/templates/public/add-photo.twig:33
+#: modules/johncms/album/templates/public/album-form.twig:50
 #: modules/johncms/album/templates/public/edit-photo.twig:15
 #: modules/johncms/album/templates/public/move-photo.twig:21
 #: modules/johncms/album/templates/public/move-photo.twig:27
@@ -489,28 +489,40 @@ msgstr ""
 msgid "Access"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:21
+#: modules/johncms/album/templates/public/album-form.twig:23
 msgid "Everyone"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:21
+#: modules/johncms/album/templates/public/album-form.twig:23
+msgid "Every visitor of the site sees the photos."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:24
 #: modules/johncms/album/templates/public/components/access-label.twig:4
 msgid "With Password"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:21
+#: modules/johncms/album/templates/public/album-form.twig:24
+msgid "Only those you tell the password to."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only for me"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:34
+#: modules/johncms/album/templates/public/album-form.twig:25
+msgid "Only you and the moderators."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:42
 msgid "Leave blank to keep the current password."
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:36
+#: modules/johncms/album/templates/public/album-form.twig:44
 msgid "Enter a password for a password-protected album."
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:41
+#: modules/johncms/album/templates/public/album-form.twig:49
 #: modules/johncms/album/templates/public/edit-photo.twig:14
 msgid "Save"
 msgstr ""
@@ -551,13 +563,13 @@ msgstr ""
 msgid "+%d over 3 days"
 msgstr ""
 
-#: modules/johncms/album/templates/public/components/owner.twig:23
+#: modules/johncms/album/templates/public/components/owner.twig:24
 #: modules/johncms/album/templates/public/list.twig:20
 msgid "%d album"
 msgid_plural "%d albums"
 msgstr[0] ""
 
-#: modules/johncms/album/templates/public/components/owner.twig:23
+#: modules/johncms/album/templates/public/components/owner.twig:24
 #: modules/johncms/album/templates/public/list.twig:22
 #: modules/johncms/album/templates/public/list.twig:44
 #: modules/johncms/album/templates/public/show.twig:30

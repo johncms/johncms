@@ -220,6 +220,10 @@
       'Albums of %s' => 'Альбомы участника %s',
       'Like' => 'Нравится',
       'Dislike' => 'Не нравится',
+      'Drop a photo here or choose a file' => 'Перетащите фото сюда или выберите файл',
+      'Every visitor of the site sees the photos.' => 'Фотографии видят все посетители сайта.',
+      'Only those you tell the password to.' => 'Только те, кому вы сообщите пароль.',
+      'Only you and the moderators.' => 'Только вы и модераторы.',
     ),
   ),
 );

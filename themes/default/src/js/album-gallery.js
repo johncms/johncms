@@ -62,22 +62,49 @@ for (const form of document.querySelectorAll('[data-album-access-form]')) {
   update();
 }
 
+// The file field of the upload form becomes a drop area that shows the chosen photo.
 for (const form of document.querySelectorAll('[data-album-upload]')) {
-  const input = form.querySelector('input[type="file"]');
-  const preview = form.querySelector('[data-album-upload-preview]');
+  const drop = form.querySelector('[data-album-drop]');
+  const input = drop.querySelector('input[type="file"]');
+  const zone = drop.querySelector('[data-album-drop-zone]');
+  const preview = zone.querySelector('[data-album-upload-preview]');
+  const name = zone.querySelector('[data-album-drop-name]');
   let current;
-  input.addEventListener('change', () => {
+
+  drop.classList.add('site-album-drop--enhanced');
+  zone.hidden = false;
+
+  const show = () => {
     if (current) {
       URL.revokeObjectURL(current);
+      current = undefined;
     }
     const file = input.files[0];
-    preview.hidden = !file?.type.startsWith('image/');
-    if (preview.hidden) {
-      preview.removeAttribute('src');
-      current = undefined;
-    } else {
+    const image = Boolean(file?.type.startsWith('image/'));
+    zone.classList.toggle('site-album-drop__zone--filled', Boolean(file));
+    preview.hidden = !image;
+    if (image) {
       current = URL.createObjectURL(file);
       preview.src = current;
+    } else {
+      preview.removeAttribute('src');
+    }
+    name.hidden = !file;
+    name.textContent = file ? file.name : '';
+  };
+  input.addEventListener('change', show);
+
+  zone.addEventListener('dragover', event => {
+    event.preventDefault();
+    zone.classList.add('site-album-drop__zone--over');
+  });
+  zone.addEventListener('dragleave', () => zone.classList.remove('site-album-drop__zone--over'));
+  zone.addEventListener('drop', event => {
+    event.preventDefault();
+    zone.classList.remove('site-album-drop__zone--over');
+    if (event.dataTransfer?.files.length) {
+      input.files = event.dataTransfer.files;
+      show();
     }
   });
 }

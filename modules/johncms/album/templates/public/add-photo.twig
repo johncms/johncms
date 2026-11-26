@@ -3,17 +3,25 @@
 {% block content %}
     <form action="{{ action_url }}" method="post" enctype="multipart/form-data" class="site-album-form" data-album-upload>
         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        <div>
+        <div class="site-album-drop{{ error_message ? ' site-album-drop--invalid' }}" data-album-drop>
             <label class="form-label" for="file">{{ __('Choose file') }}</label>
             <input type="file" class="form-control{{ error_message ? ' is-invalid' }}" id="file" name="imagefile"
                    accept="image/jpeg,image/png,image/gif" required
                    aria-describedby="file-help{{ error_message ? ' file-errors' : '' }}">
+            {# The script turns the field into this drop area; without it the plain field above is used. #}
+            <label class="site-album-drop__zone" for="file" hidden data-album-drop-zone>
+                <img class="site-album-drop__preview" alt="" data-album-upload-preview hidden>
+                <span class="site-album-drop__empty">
+                    <span class="site-album-drop__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: 'upload', size: 22} only %}</span>
+                    <strong>{{ __('Drop a photo here or choose a file') }}</strong>
+                </span>
+                <span class="site-album-drop__file" data-album-drop-name hidden></span>
+            </label>
             <div class="form-text" id="file-help">{{ __('JPG, PNG or GIF. Maximum file size: %d KB.')|format(max_file_size) }}</div>
             {% if error_message %}
-                <div class="invalid-feedback" id="file-errors">{{ error_message|join(' ') }}</div>
+                <div class="invalid-feedback d-block" id="file-errors">{{ error_message|join(' ') }}</div>
             {% endif %}
         </div>
-        <img class="site-album-form__preview" alt="{{ __('Preview') }}" data-album-upload-preview hidden>
         <div>
             <label class="form-label" for="description">{{ __('Description') }}</label>
             <textarea id="description" name="description" class="form-control" rows="{{ field_height }}" maxlength="1500"
