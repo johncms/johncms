@@ -23,6 +23,7 @@ use Johncms\Modules\News\Application\Sitemap\NewsUrlsProvider;
 use Johncms\View\Twig\Extension\MailExtension;
 use Johncms\Http\Environment;
 use Johncms\Http\Session;
+use Johncms\Database\QueryLogReset;
 use Johncms\NavChain;
 use Johncms\View\Menu\MenuRegistry;
 use PHPUnit\Framework\TestCase;
@@ -86,6 +87,8 @@ final class ContainerCompilationTest extends TestCase
                 StaffTitles::class,
                 BanVoter::class,
                 CurrentUser::class,
+                // Empties the query log of the developer panel for the next page.
+                QueryLogReset::class,
                 CookieQueue::class,
                 Environment::class,
                 Session::class,

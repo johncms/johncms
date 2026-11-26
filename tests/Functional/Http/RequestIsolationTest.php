@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Http;
 
+use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Http\Environment;
 use Johncms\Http\Request;
 use Johncms\NavChain;
@@ -186,5 +187,28 @@ final class RequestIsolationTest extends FunctionalTestCase
         self::assertNotFalse(strpos($content, '<body'), 'The response is not a rendered page.');
 
         return $content;
+    }
+
+    /**
+     * With DEBUG on, the connection logs its queries for the developer panel. The log has to hold
+     * the queries of the current page only: carried over, it counted every earlier page and made
+     * each one slower to render than the last.
+     */
+    public function testTheQueryLogHoldsTheQueriesOfOneRequest(): void
+    {
+        $connection = Capsule::connection();
+        $connection->enableQueryLog();
+        try {
+            $this->handleRequest('/help');
+            $first = count($connection->getQueryLog());
+            $this->handleRequest('/help');
+            $second = count($connection->getQueryLog());
+        } finally {
+            $connection->disableQueryLog();
+            $connection->flushQueryLog();
+        }
+
+        self::assertGreaterThan(0, $first);
+        self::assertLessThanOrEqual($first, $second);
     }
 }
