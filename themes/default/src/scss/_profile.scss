@@ -267,9 +267,9 @@
     gap: .75rem;
     padding-block: .875rem;
   }
-  &__row + &__row { border-block-start: 1px solid var(--border); }
+  // A line divides two ordinary rows; a hidden row keeps its own dashed frame on every side.
+  &__row:not(&__row--hidden) + &__row:not(&__row--hidden) { border-block-start: 1px solid var(--border); }
   &__row--hidden { margin-block: .375rem; padding-inline: .625rem; border: 1px dashed var(--danger); border-radius: .5rem; }
-  &__row--hidden + &__row { border-block-start: 0; }
   &__icon {
     display: grid;
     place-items: center;
