@@ -563,13 +563,17 @@ msgstr ""
 msgid "+%d over 3 days"
 msgstr ""
 
-#: modules/johncms/album/templates/public/components/owner.twig:24
+#: modules/johncms/album/templates/public/components/owner.twig:17
+msgid "No public photos"
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:20
 msgid "%d album"
 msgid_plural "%d albums"
 msgstr[0] ""
 
-#: modules/johncms/album/templates/public/components/owner.twig:24
+#: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:22
 #: modules/johncms/album/templates/public/list.twig:44
 #: modules/johncms/album/templates/public/show.twig:30

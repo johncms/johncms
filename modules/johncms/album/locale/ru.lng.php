@@ -224,6 +224,7 @@
       'Every visitor of the site sees the photos.' => 'Фотографии видят все посетители сайта.',
       'Only those you tell the password to.' => 'Только те, кому вы сообщите пароль.',
       'Only you and the moderators.' => 'Только вы и модераторы.',
+      'No public photos' => 'Нет открытых фото',
     ),
   ),
 );

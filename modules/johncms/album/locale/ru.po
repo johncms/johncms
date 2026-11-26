@@ -795,3 +795,6 @@ msgstr "Только те, кому вы сообщите пароль."
 
 msgid "Only you and the moderators."
 msgstr "Только вы и модераторы."
+
+msgid "No public photos"
+msgstr "Нет открытых фото"

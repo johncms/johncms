@@ -5,13 +5,18 @@
     @var item array{id: int, name: string, online: bool, role: string, albums: int, photos: int, url: string, previews: list<string>}
 #}
 <article class="site-album-owner">
-    <div class="site-album-owner__strip" aria-hidden="true">
-        {% for preview in item.previews %}
-            <span class="site-album-owner__thumb"><img src="{{ preview }}" alt="" width="160" height="120" loading="lazy" decoding="async" data-album-image></span>
-        {% endfor %}
-        {% set empty = 3 - item.previews|length %}
-        {% if empty > 0 %}{% for i in 1..empty %}<span class="site-album-owner__thumb"></span>{% endfor %}{% endif %}
-    </div>
+    {% if item.previews %}
+        <div class="site-album-owner__strip" style="--album-owner-photos: {{ item.previews|length }}" aria-hidden="true">
+            {% for preview in item.previews %}
+                <span class="site-album-owner__thumb"><img src="{{ preview }}" alt="" width="160" height="120" loading="lazy" decoding="async" data-album-image></span>
+            {% endfor %}
+        </div>
+    {% else %}
+        <div class="site-album-owner__strip site-album-owner__strip--empty">
+            {% include '@theme/components/icon.twig' with {name: 'images', size: 22} only %}
+            <span>{{ __('No public photos') }}</span>
+        </div>
+    {% endif %}
     <div class="site-album-owner__info">
         <span class="site-album-owner__avatar">
             <img src="{{ avatar(item.id) }}" alt="" width="36" height="36" loading="lazy">
