@@ -157,7 +157,7 @@
   &__sections { grid-area: sections; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; gap: 1rem; }
   &__side { display: grid; gap: 1rem; min-inline-size: 0; }
   &__sections--no-feed { grid-template-columns: minmax(0, 1fr); }
-  &__sections--no-feed &__side { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); align-items: start; }
+  &__sections--no-feed &__side { grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); }
   &__technical { grid-column: 1 / -1; }
   &__technical-list {
     display: grid;

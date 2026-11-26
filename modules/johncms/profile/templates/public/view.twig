@@ -196,8 +196,10 @@
             </section>
         {% endif %}
 
-        <div class="site-profile__sections{% if not activity %} site-profile__sections--no-feed{% endif %}">
-            {% if activity %}
+        {# An empty feed is not worth the wide column: it becomes one more block among the others. #}
+        {% set feed = activity and activity.items %}
+        <div class="site-profile__sections{% if not feed %} site-profile__sections--no-feed{% endif %}">
+            {% if feed %}
                 <section class="card site-profile-block site-profile-block--feed" aria-labelledby="profile-activity-title">
                     <header class="site-profile-block__head">
                         <span class="site-profile-block__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: 'messages-square', size: 16} only %}</span>
@@ -216,15 +218,24 @@
                         </div>
                         <a class="site-profile-block__link" href="{{ activity.url }}">{{ __('View all') }}{% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}</a>
                     </header>
-                    {% if activity.items %}
-                        {% include '@profile/public/components/activity-preview.twig' with {items: activity.items} only %}
-                    {% else %}
-                        <p class="site-profile-block__empty">{{ __('Nothing here yet.') }}</p>
-                    {% endif %}
+                    {% include '@profile/public/components/activity-preview.twig' with {items: activity.items} only %}
                 </section>
             {% endif %}
 
             <div class="site-profile__side">
+                {% if activity and not feed %}
+                    <section class="card site-profile-block" aria-label="{{ __('Activity') }}">
+                        <header class="site-profile-block__head">
+                            <span class="site-profile-block__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: 'messages-square', size: 16} only %}</span>
+                            <h2>{{ __('Activity') }}</h2>
+                            <a class="site-profile-block__link" href="{{ activity.url }}">
+                                {{- __('Open') -}}
+                                {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}
+                            </a>
+                        </header>
+                        <p class="site-profile-block__empty">{{ __('No messages or guestbook entries yet.') }}</p>
+                    </section>
+                {% endif %}
                 {% for section in sections %}
                     <section class="card site-profile-block" aria-label="{{ section.title }}">
                         <header class="site-profile-block__head">

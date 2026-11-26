@@ -1477,8 +1477,8 @@ msgstr[3] "%s записи в гостевой"
 msgid "View all"
 msgstr "Смотреть всё"
 
-msgid "Nothing here yet."
-msgstr "Здесь пока пусто."
+msgid "No messages or guestbook entries yet."
+msgstr "Сообщений и записей в гостевой пока нет."
 
 msgid "all %s"
 msgstr "все %s"

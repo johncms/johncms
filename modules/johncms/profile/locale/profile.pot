@@ -90,7 +90,9 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:73
 #: modules/johncms/profile/templates/public/activity.twig:15
 #: modules/johncms/profile/templates/public/statistics.twig:28
-#: modules/johncms/profile/templates/public/view.twig:205
+#: modules/johncms/profile/templates/public/view.twig:207
+#: modules/johncms/profile/templates/public/view.twig:227
+#: modules/johncms/profile/templates/public/view.twig:230
 msgid "Activity"
 msgstr ""
 
@@ -210,7 +212,7 @@ msgid "Edit Profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:29
-#: modules/johncms/profile/templates/public/view.twig:271
+#: modules/johncms/profile/templates/public/view.twig:282
 msgid "IP History"
 msgstr ""
 
@@ -1145,42 +1147,43 @@ msgid "vote in the last 24 hours"
 msgid_plural "votes in the last 24 hours"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:209
+#: modules/johncms/profile/templates/public/view.twig:211
 msgid "%s message"
 msgid_plural "%s messages"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:209
+#: modules/johncms/profile/templates/public/view.twig:211
 msgid "%s topic"
 msgid_plural "%s topics"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:212
+#: modules/johncms/profile/templates/public/view.twig:214
 msgid "%s guestbook entry"
 msgid_plural "%s guestbook entries"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:217
+#: modules/johncms/profile/templates/public/view.twig:219
 msgid "View all"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:222
-msgid "Nothing here yet."
-msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:234
-msgid "all %s"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:234
+#: modules/johncms/profile/templates/public/view.twig:232
+#: modules/johncms/profile/templates/public/view.twig:245
 msgid "Open"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:272
+#: modules/johncms/profile/templates/public/view.twig:236
+msgid "No messages or guestbook entries yet."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:245
+msgid "all %s"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:283
 msgid "%s address"
 msgid_plural "%s addresses"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:288
+#: modules/johncms/profile/templates/public/view.twig:299
 msgid "Admin Notes"
 msgstr ""
