@@ -61,7 +61,7 @@
                     {% if photo.votePlus or photo.voteMinus %}
                         <meter min="0" max="{{ photo.votePlus + photo.voteMinus }}" value="{{ photo.votePlus }}" aria-label="{{ __('Rating') }}"></meter>
                     {% endif %}
-                    {% include '@album/public/components/vote-buttons.twig' with {photo: photo} only %}
+                    {% include '@album/public/components/vote-buttons.twig' with {photo: photo, return_page: discussion ? discussion.page : 1} only %}
                 </div>
             </aside>
             {% if discussion %}

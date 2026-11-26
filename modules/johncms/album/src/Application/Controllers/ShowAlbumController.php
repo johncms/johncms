@@ -85,7 +85,7 @@ final readonly class ShowAlbumController
                 'description'   => $result->description,
                 'access_mode'   => $result->accessMode,
                 'actions'       => [
-                    'edit_url'     => $url . '/edit',
+                    'edit_url'     => $url . '/edit?from=album',
                     'delete_url'   => $url . '/delete',
                     'up_url'       => '',
                     'down_url'     => '',

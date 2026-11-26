@@ -67,30 +67,6 @@ parameters:
 			path: modules/johncms/album/src/Infrastructure/Persistence/Repository/EloquentAlbumRepository.php
 
 		-
-			message: '#^Method Johncms\\Modules\\Album\\Infrastructure\\Persistence\\Repository\\EloquentAlbumRepository\:\:findNextBySort\(\) never returns Johncms\\Modules\\Album\\Domain\\Models\\Album so it can be removed from the return type\.$#'
-			identifier: return.unusedType
-			count: 1
-			path: modules/johncms/album/src/Infrastructure/Persistence/Repository/EloquentAlbumRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Album\\Infrastructure\\Persistence\\Repository\\EloquentAlbumRepository\:\:findNextBySort\(\) should return Johncms\\Modules\\Album\\Domain\\Models\\Album\|null but returns stdClass\|null\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/album/src/Infrastructure/Persistence/Repository/EloquentAlbumRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Album\\Infrastructure\\Persistence\\Repository\\EloquentAlbumRepository\:\:findPreviousBySort\(\) never returns Johncms\\Modules\\Album\\Domain\\Models\\Album so it can be removed from the return type\.$#'
-			identifier: return.unusedType
-			count: 1
-			path: modules/johncms/album/src/Infrastructure/Persistence/Repository/EloquentAlbumRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Album\\Infrastructure\\Persistence\\Repository\\EloquentAlbumRepository\:\:findPreviousBySort\(\) should return Johncms\\Modules\\Album\\Domain\\Models\\Album\|null but returns stdClass\|null\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/album/src/Infrastructure/Persistence/Repository/EloquentAlbumRepository.php
-
-		-
 			message: '#^Method Johncms\\Modules\\Album\\Infrastructure\\Persistence\\Repository\\EloquentAlbumRepository\:\:ownersQuery\(\) should return Illuminate\\Database\\Eloquent\\Builder\<Johncms\\Users\\User\> but returns Illuminate\\Database\\Query\\Builder\.$#'
 			identifier: return.type
 			count: 1

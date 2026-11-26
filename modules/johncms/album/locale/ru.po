@@ -710,3 +710,18 @@ msgid_plural "%d photos"
 msgstr[0] "%d фото"
 msgstr[1] "%d фото"
 msgstr[2] "%d фото"
+
+msgid "Enter a password for a password-protected album."
+msgstr "Пароль нужен только для альбома с паролем."
+
+msgid "JPG, PNG or GIF. Maximum file size: %d KB."
+msgstr "JPG, PNG или GIF. Максимальный размер файла — %d КБ."
+
+msgid "Up to %d characters."
+msgstr "До %d символов."
+
+msgid "There is no other album to move this photo to."
+msgstr "Создайте ещё один альбом, чтобы перенести в него фото."
+
+msgid "Preview"
+msgstr "Предпросмотр"

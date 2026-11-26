@@ -5,21 +5,24 @@ declare(strict_types=1);
 namespace Johncms\Modules\Album\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
-use Johncms\Modules\Album\Application\Exceptions\AlbumEditForbiddenException;
-use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
-use Johncms\Modules\Album\Application\UseCases\EditPhotoUseCase;
-use Johncms\Modules\Album\Application\UseCases\GetEditPhotoContextUseCase;
-use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
-use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
-use Symfony\Component\HttpFoundation\Response;
+use Johncms\Modules\Album\Application\Exceptions\AlbumEditForbiddenException;
+use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
 use Johncms\Modules\Album\Application\Services\AlbumImages;
+use Johncms\Modules\Album\Application\Services\AlbumMessages;
+use Johncms\Modules\Album\Application\UseCases\EditPhotoUseCase;
+use Johncms\Modules\Album\Application\UseCases\GetEditPhotoContextUseCase;
 use Johncms\Modules\Album\Domain\Enums\AlbumImageVariant;
+use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
+use Johncms\NavChain;
+use Symfony\Component\HttpFoundation\RedirectResponse;
+use Symfony\Component\HttpFoundation\Response;
 
 final readonly class EditPhotoController
 {
     public function __construct(
+        private AlbumMessages $messages,
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private GetEditPhotoContextUseCase $getContextUseCase,
@@ -37,7 +40,7 @@ final readonly class EditPhotoController
         return $this->renderForm($photo, $photo->description);
     }
 
-    public function save(Request $request, int $img): ViewResponse
+    public function save(Request $request, int $img): ViewResponse|RedirectResponse
     {
         $photo = $this->resolveContext($img);
         if ($photo instanceof ViewResponse) {
@@ -46,16 +49,9 @@ final readonly class EditPhotoController
 
         $this->editPhotoUseCase->execute($photo, $request->body('description', ''));
 
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'         => __('Edit image'),
-                'type'          => 'alert-success',
-                'message'       => __('Image successfully changed'),
-                'back_url'      => '/album/' . $photo->album_id,
-                'back_url_name' => __('Continue'),
-            ]
-        );
+        $this->messages->add(__('Image successfully changed'));
+
+        return new RedirectResponse('/album/photo/' . $photo->id, Response::HTTP_SEE_OTHER);
     }
 
     private function renderForm(AlbumPhoto $photo, string $description): ViewResponse
@@ -75,7 +71,7 @@ final readonly class EditPhotoController
                 'title'        => $title,
                 'page_title'   => $title,
                 'action_url'   => '/album/photo/' . $photo->id . '/edit',
-                'back_url'     => '/album/' . $photo->album_id,
+                'back_url'     => '/album/photo/' . $photo->id,
                 'image_url'    => AlbumImages::url($photo->id, AlbumImageVariant::Tile),
                 'description'  => $description,
                 'field_height' => $this->currentUser->user()->config->fieldHeight,

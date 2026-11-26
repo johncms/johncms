@@ -50,3 +50,34 @@ for (const image of document.querySelectorAll('img[data-album-image]')) {
     showMissing(image);
   }
 }
+
+for (const form of document.querySelectorAll('[data-album-access-form]')) {
+  const password = form.querySelector('[data-album-password]');
+  const update = () => {
+    const needed = form.querySelector('input[name="access"]:checked')?.value === '2';
+    password.hidden = !needed;
+    password.querySelector('input').disabled = !needed;
+  };
+  form.addEventListener('change', update);
+  update();
+}
+
+for (const form of document.querySelectorAll('[data-album-upload]')) {
+  const input = form.querySelector('input[type="file"]');
+  const preview = form.querySelector('[data-album-upload-preview]');
+  let current;
+  input.addEventListener('change', () => {
+    if (current) {
+      URL.revokeObjectURL(current);
+    }
+    const file = input.files[0];
+    preview.hidden = !file?.type.startsWith('image/');
+    if (preview.hidden) {
+      preview.removeAttribute('src');
+      current = undefined;
+    } else {
+      current = URL.createObjectURL(file);
+      preview.src = current;
+    }
+  });
+}

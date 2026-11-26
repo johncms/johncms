@@ -1,27 +1,17 @@
-{#
-    Editing the description of a photo.
-
-    @param string action_url
-    @param string back_url
-    @param string image_url
-    @param string description
-    @param int    field_height
-#}
 {% extends '@theme/layouts/default.twig' %}
-
+{% block content_class %}site-content--contained{% endblock %}
 {% block content %}
-    <form name="file_edit_form" action="{{ action_url }}" method="post">
+    <form action="{{ action_url }}" method="post" class="site-album-form">
         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        <div class="mb-3">
-            <img src="{{ image_url }}" alt=".">
+        <img class="site-album-form__preview" alt="{{ __('Photo') }}" src="{{ image_url }}" data-album-image>
+        <div>
+            <label class="form-label" for="description">{{ __('Description') }}</label>
+            <textarea name="description" id="description" class="form-control" rows="{{ field_height }}" maxlength="1500"
+                      aria-describedby="description-help">{{ description }}</textarea>
+            <div class="form-text" id="description-help">{{ __('Up to %d characters.')|format(1500) }}</div>
         </div>
-
-        <div class="form-group">
-            <label for="description">{{ __('Description') }}</label>
-            <textarea id="description" name="description" class="form-control" rows="{{ field_height }}">{{ description }}</textarea>
-        </div>
-        <div class="mt-3">
-            <button type="submit" name="submit" value="1" class="btn btn-primary">{{ __('Save') }}</button>
+        <div class="site-album-inline">
+            <button type="submit" class="btn btn-primary">{{ __('Save') }}</button>
             <a href="{{ back_url }}" class="btn btn-secondary">{{ __('Cancel') }}</a>
         </div>
     </form>

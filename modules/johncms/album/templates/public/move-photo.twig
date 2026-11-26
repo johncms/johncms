@@ -1,27 +1,30 @@
-{#
-    Moving a photo to another album.
-
-    @param string action_url
-    @param string back_url
-    @param array  albums
-#}
 {% extends '@theme/layouts/default.twig' %}
-
+{% block content_class %}site-content--contained{% endblock %}
 {% block content %}
-    <form name="file_edit_form" action="{{ action_url }}" method="post">
-        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        <div class="form-group">
-            <label for="al">{{ __('Select Album') }}</label>
-            <select name="al" id="al" class="form-control">
-                {% for album in albums %}
-                    <option value="{{ album.id }}">{{ album.name }}</option>
-                {% endfor %}
-            </select>
-        </div>
-
-        <div class="mt-3">
-            <button type="submit" name="submit" value="1" class="btn btn-primary">{{ __('Move') }}</button>
+    {% if albums %}
+        <form action="{{ action_url }}" method="post" class="site-album-form">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+            {% if error_message %}
+                <div class="alert alert-danger" role="alert">{{ error_message }}</div>
+            {% endif %}
+            <img class="site-album-form__preview" alt="{{ __('Photo') }}" src="{{ image_url }}" data-album-image>
+            <div>
+                <label class="form-label" for="al">{{ __('Select Album') }}</label>
+                <select name="al" id="al" class="form-select" required>
+                    {% for album in albums %}
+                        <option value="{{ album.id }}">{{ album.name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="site-album-inline">
+                <button type="submit" class="btn btn-primary">{{ __('Move') }}</button>
+                <a href="{{ back_url }}" class="btn btn-secondary">{{ __('Cancel') }}</a>
+            </div>
+        </form>
+    {% else %}
+        <div class="site-album-empty">
+            <p>{{ __('There is no other album to move this photo to.') }}</p>
             <a href="{{ back_url }}" class="btn btn-secondary">{{ __('Cancel') }}</a>
         </div>
-    </form>
+    {% endif %}
 {% endblock %}

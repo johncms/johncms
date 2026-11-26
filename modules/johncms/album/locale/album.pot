@@ -12,52 +12,54 @@ msgstr ""
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:72
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:86
-#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:69
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:65
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:65
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:62
+#: modules/johncms/album/templates/public/edit-photo.twig:6
+#: modules/johncms/album/templates/public/move-photo.twig:10
 msgid "Photo"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:80
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:62
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:164
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:198
-#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:65
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:61
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:162
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:201
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:61
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:58
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:68
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:113
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:140
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:100
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:128
-#: modules/johncms/album/src/Application/Controllers/SortAlbumController.php:67
+#: modules/johncms/album/src/Application/Controllers/SortAlbumController.php:68
 #: modules/johncms/album/src/Application/Controllers/TopController.php:32
-#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:80
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:76
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:37
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:79
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:80
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:34
-#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:48
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:52
 msgid "Albums"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:82
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:165
-#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:66
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:62
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:163
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:62
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:59
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:69
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:101
-#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:81
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:77
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:80
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:78
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:81
 msgid "Your albums"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:82
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:165
-#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:66
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:62
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:163
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:62
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:59
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:69
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:101
-#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:81
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:80
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:81
 msgid "User albums"
 msgstr ""
 
@@ -73,19 +75,19 @@ msgstr ""
 msgid "Delete image"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:89
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
 msgid "Album successfully changed"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:89
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
 msgid "Album successfully created"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:190
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 msgid "Edit Album"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:190
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 #: modules/johncms/album/templates/public/index.twig:36
 #: modules/johncms/album/templates/public/list.twig:8
 #: modules/johncms/album/templates/public/list.twig:11
@@ -93,34 +95,20 @@ msgid "Create Album"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:52
-#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:63
-#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:105
-msgid "Edit image"
-msgstr ""
-
-#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:54
 msgid "Image successfully changed"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:56
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:47
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:102
-#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:68
-msgid "Continue"
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:59
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:101
+msgid "Edit image"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:43
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:60
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:98
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:126
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:57
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:119
 msgid "Move image"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:45
-msgid "You must create at least one additional album in order to move the image"
-msgstr ""
-
-#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:100
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:95
 msgid "Image successfully moved to the selected album"
 msgstr ""
 
@@ -128,8 +116,8 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:55
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:105
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:63
-#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:28
-#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:35
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:29
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:36
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:54
 msgid "Wrong data"
 msgstr ""
@@ -175,21 +163,20 @@ msgstr ""
 msgid "View photo"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:54
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:57
 msgid "An error occurred"
 msgstr ""
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:64
-#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:78
-#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:120
-msgid "Upload image"
-msgstr ""
-
-#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:66
 msgid "Image uploaded"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:77
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:74
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:117
+msgid "Upload image"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:78
 msgid "User albums:"
 msgstr ""
 
@@ -209,7 +196,7 @@ msgstr ""
 msgid "Girls"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:37
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:38
 msgid "You cannot vote for this photo."
 msgstr ""
 
@@ -253,7 +240,7 @@ msgid "Photo from %s"
 msgstr ""
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:42
-#: modules/johncms/album/templates/public/album-form.twig:19
+#: modules/johncms/album/templates/public/album-form.twig:12
 msgid "Title"
 msgstr ""
 
@@ -267,8 +254,8 @@ msgid "You have not entered password"
 msgstr ""
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:49
-#: modules/johncms/album/templates/public/album-form.twig:27
-#: modules/johncms/album/templates/public/enter-password.twig:15
+#: modules/johncms/album/templates/public/album-form.twig:29
+#: modules/johncms/album/templates/public/enter-password.twig:16
 msgid "Password"
 msgstr ""
 
@@ -406,53 +393,71 @@ msgstr ""
 msgid "A lovely butterfly."
 msgstr ""
 
-#: modules/johncms/album/templates/public/add-photo.twig:21
+#: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"
 msgstr ""
 
-#: modules/johncms/album/templates/public/add-photo.twig:25
-msgid "Allowed format image JPG, JPEG, PNG, GIF<br>File size should not exceed %d kb."
+#: modules/johncms/album/templates/public/add-photo.twig:11
+msgid "JPG, PNG or GIF. Maximum file size: %d KB."
 msgstr ""
 
-#: modules/johncms/album/templates/public/add-photo.twig:29
-#: modules/johncms/album/templates/public/album-form.twig:23
-#: modules/johncms/album/templates/public/edit-photo.twig:20
+#: modules/johncms/album/templates/public/add-photo.twig:16
+msgid "Preview"
+msgstr ""
+
+#: modules/johncms/album/templates/public/add-photo.twig:18
+#: modules/johncms/album/templates/public/album-form.twig:16
+#: modules/johncms/album/templates/public/edit-photo.twig:8
 msgid "Description"
 msgstr ""
 
-#: modules/johncms/album/templates/public/add-photo.twig:33
-#: modules/johncms/album/templates/public/album-form.twig:51
-#: modules/johncms/album/templates/public/edit-photo.twig:24
-msgid "Save"
+#: modules/johncms/album/templates/public/add-photo.twig:21
+#: modules/johncms/album/templates/public/edit-photo.twig:11
+msgid "Up to %d characters."
 msgstr ""
 
-#: modules/johncms/album/templates/public/add-photo.twig:34
-#: modules/johncms/album/templates/public/album-form.twig:52
-#: modules/johncms/album/templates/public/edit-photo.twig:25
-#: modules/johncms/album/templates/public/enter-password.twig:26
-#: modules/johncms/album/templates/public/move-photo.twig:24
+#: modules/johncms/album/templates/public/add-photo.twig:24
+#: modules/johncms/album/templates/public/show.twig:8
+msgid "Add image"
+msgstr ""
+
+#: modules/johncms/album/templates/public/add-photo.twig:25
+#: modules/johncms/album/templates/public/album-form.twig:42
+#: modules/johncms/album/templates/public/edit-photo.twig:15
+#: modules/johncms/album/templates/public/enter-password.twig:27
+#: modules/johncms/album/templates/public/move-photo.twig:21
+#: modules/johncms/album/templates/public/move-photo.twig:27
 msgid "Cancel"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:30
-msgid "Leave blank to keep the current password."
-msgstr ""
-
-#: modules/johncms/album/templates/public/album-form.twig:34
+#: modules/johncms/album/templates/public/album-form.twig:20
 msgid "Access"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:39
+#: modules/johncms/album/templates/public/album-form.twig:21
 msgid "Everyone"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:43
+#: modules/johncms/album/templates/public/album-form.twig:21
 #: modules/johncms/album/templates/public/components/access-label.twig:4
 msgid "With Password"
 msgstr ""
 
-#: modules/johncms/album/templates/public/album-form.twig:47
+#: modules/johncms/album/templates/public/album-form.twig:21
 msgid "Only for me"
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:34
+msgid "Leave blank to keep the current password."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:36
+msgid "Enter a password for a password-protected album."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:41
+#: modules/johncms/album/templates/public/edit-photo.twig:14
+msgid "Save"
 msgstr ""
 
 #: modules/johncms/album/templates/public/components/access-label.twig:8
@@ -510,7 +515,7 @@ msgid "This will create a separate copy visible according to your profile settin
 msgstr ""
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:18
-#: modules/johncms/album/templates/public/move-photo.twig:23
+#: modules/johncms/album/templates/public/move-photo.twig:20
 msgid "Move"
 msgstr ""
 
@@ -518,11 +523,11 @@ msgstr ""
 msgid "Are you sure you want to delete this image?"
 msgstr ""
 
-#: modules/johncms/album/templates/public/enter-password.twig:13
+#: modules/johncms/album/templates/public/enter-password.twig:14
 msgid "You must type a password to view this album"
 msgstr ""
 
-#: modules/johncms/album/templates/public/enter-password.twig:25
+#: modules/johncms/album/templates/public/enter-password.twig:26
 msgid "Enter"
 msgstr ""
 
@@ -565,8 +570,12 @@ msgstr ""
 msgid "No albums yet."
 msgstr ""
 
-#: modules/johncms/album/templates/public/move-photo.twig:14
+#: modules/johncms/album/templates/public/move-photo.twig:12
 msgid "Select Album"
+msgstr ""
+
+#: modules/johncms/album/templates/public/move-photo.twig:26
+msgid "There is no other album to move this photo to."
 msgstr ""
 
 #: modules/johncms/album/templates/public/show-one.twig:20
@@ -600,10 +609,6 @@ msgstr ""
 #: modules/johncms/album/templates/public/show-one.twig:60
 #: modules/johncms/album/templates/public/show-one.twig:62
 msgid "Rating"
-msgstr ""
-
-#: modules/johncms/album/templates/public/show.twig:8
-msgid "Add image"
 msgstr ""
 
 #: modules/johncms/album/templates/public/show.twig:21

@@ -191,6 +191,11 @@
         2 => '%d фото',
         3 => '',
       ),
+      'Enter a password for a password-protected album.' => 'Пароль нужен только для альбома с паролем.',
+      'JPG, PNG or GIF. Maximum file size: %d KB.' => 'JPG, PNG или GIF. Максимальный размер файла — %d КБ.',
+      'Up to %d characters.' => 'До %d символов.',
+      'There is no other album to move this photo to.' => 'Создайте ещё один альбом, чтобы перенести в него фото.',
+      'Preview' => 'Предпросмотр',
     ),
   ),
 );

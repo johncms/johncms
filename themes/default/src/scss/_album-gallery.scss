@@ -202,3 +202,17 @@
   .site-album-tile__body { padding: .55rem .625rem; }
   .site-album-tile__meta { flex-wrap: wrap; }
 }
+
+.site-album-form {
+  display: grid;
+  gap: 1rem;
+  max-inline-size: 44rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background: var(--bg-elev);
+
+  .form-label { font-weight: 650; }
+  fieldset .form-check + .form-check { margin-block-start: .375rem; }
+  &__preview { max-inline-size: 100%; max-block-size: 14rem; border-radius: .5rem; object-fit: contain; }
+}

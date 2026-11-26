@@ -28,7 +28,7 @@
     {% if albums %}
         <div class="site-album-grid site-album-grid--albums">
             {% for album in albums %}
-                <article class="site-album-tile site-album-tile--album">
+                <article class="site-album-tile site-album-tile--album" id="album-{{ album.id }}">
                     {% include '@album/public/components/tile-image.twig' with {
                         src: album.cover, large: album.coverLarge, alt: album.name,
                         eager: loop.index <= 2, locked: album.coverLocked,

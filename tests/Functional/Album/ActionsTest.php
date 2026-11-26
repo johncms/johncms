@@ -59,7 +59,7 @@ final class ActionsTest extends FunctionalTestCase
             cookies: $cookies,
         );
 
-        self::assertSame(200, $make('Twentieth')->getStatusCode());
+        self::assertSame(303, $make('Twentieth')->getStatusCode());
         self::assertSame(422, $make('Twenty-first')->getStatusCode());
         self::assertSame(20, Album::query()->where('user_id', $owner->id)->count());
     }
@@ -162,6 +162,41 @@ final class ActionsTest extends FunctionalTestCase
             cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()),
         );
         self::assertSame(403, $forbidden->getStatusCode());
+    }
+
+    public function testPhotoManagementReturnsToTheSamePhotoAndAlbumOrderingIsStable(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $first = Fixture::insert('cms_album_cat', ['user_id' => $owner->id, 'access' => 4, 'sort' => 0, 'name' => 'First']);
+        $photo = Fixture::insert('cms_album_files', ['album_id' => $first, 'user_id' => $owner->id]);
+        $cookies = $this->actingAs($owner);
+        $url = '/album/photo/' . $photo;
+
+        $form = $this->handleRequest($url . '/move', cookies: $cookies);
+        self::assertSame(200, $form->getStatusCode());
+        self::assertStringNotContainsString('<select', (string) $form->getContent());
+        $second = Fixture::insert('cms_album_cat', ['user_id' => $owner->id, 'access' => 4, 'sort' => 0, 'name' => 'Second']);
+        foreach (['/edit' => ['description' => 'Updated image'], '/move' => ['al' => $second]] as $action => $data) {
+            $response = $this->handleRequest(
+                uri: $url . $action,
+                method: 'POST',
+                parameters: $this->withCsrfToken($data),
+                cookies: $cookies,
+            );
+            self::assertSame(303, $response->getStatusCode());
+            self::assertSame($url, $response->headers->get('Location'));
+        }
+        self::assertSame($second, AlbumPhoto::query()->findOrFail($photo)->album_id);
+
+        $response = $this->handleRequest(
+            uri: '/album/' . $second . '/move-up',
+            method: 'POST',
+            parameters: $this->withCsrfToken(),
+            cookies: $cookies,
+        );
+        self::assertSame('/album/user/' . $owner->id . '#album-' . $second, $response->headers->get('Location'));
+        self::assertSame(1, Album::query()->findOrFail($second)->sort);
+        self::assertSame(2, Album::query()->findOrFail($first)->sort);
     }
 
     public function testVotingRequiresPhotoAccessAndCanOnlyBeDoneOnce(): void

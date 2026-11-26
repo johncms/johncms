@@ -6,6 +6,7 @@
 {% if photo.canVote %}
     <form action="{{ photo.likeUrl }}" method="post" class="d-inline">
         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <input type="hidden" name="return_page" value="{{ return_page }}">
         <button type="submit" class="btn btn-link text-decoration-none p-0 pe-2 align-baseline">
             <svg class="icon download-button-icon mt-n2">
                 <use xlink:href="{{ asset('icons/sprite.svg') }}#like"></use>
@@ -15,6 +16,7 @@
     </form>
     <form action="{{ photo.dislikeUrl }}" method="post" class="d-inline">
         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <input type="hidden" name="return_page" value="{{ return_page }}">
         <button type="submit" class="btn btn-link text-decoration-none p-0 pe-2 align-baseline">
             <svg class="icon download-button-icon me-1">
                 <use xlink:href="{{ asset('icons/sprite.svg') }}#dislike"></use>

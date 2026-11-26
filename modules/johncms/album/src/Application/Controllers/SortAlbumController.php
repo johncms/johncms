@@ -11,6 +11,7 @@ use Johncms\Modules\Album\Application\UseCases\MoveAlbumUseCase;
 use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class SortAlbumController
@@ -21,7 +22,7 @@ final readonly class SortAlbumController
     ) {
     }
 
-    public function moveUp(int $al): ViewResponse
+    public function moveUp(int $al): ViewResponse|RedirectResponse
     {
         $album = $this->resolveContext($al);
         if ($album instanceof ViewResponse) {
@@ -30,10 +31,10 @@ final readonly class SortAlbumController
 
         $this->moveAlbumUseCase->moveUp($album);
 
-        redirect('/album/user/' . $album->user_id);
+        return new RedirectResponse('/album/user/' . $album->user_id . '#album-' . $album->id, Response::HTTP_SEE_OTHER);
     }
 
-    public function moveDown(int $al): ViewResponse
+    public function moveDown(int $al): ViewResponse|RedirectResponse
     {
         $album = $this->resolveContext($al);
         if ($album instanceof ViewResponse) {
@@ -42,7 +43,7 @@ final readonly class SortAlbumController
 
         $this->moveAlbumUseCase->moveDown($album);
 
-        redirect('/album/user/' . $album->user_id);
+        return new RedirectResponse('/album/user/' . $album->user_id . '#album-' . $album->id, Response::HTTP_SEE_OTHER);
     }
 
     /**

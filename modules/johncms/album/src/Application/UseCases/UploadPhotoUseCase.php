@@ -30,7 +30,7 @@ final readonly class UploadPhotoUseCase
     ) {
     }
 
-    public function execute(Album $album, UploadedFileDTO $file, string $description): void
+    public function execute(Album $album, UploadedFileDTO $file, string $description): int
     {
         $maxKb = (int) config('johncms')['flsz'];
         if ($file->size > 1024 * $maxKb) {
@@ -68,7 +68,7 @@ final readonly class UploadPhotoUseCase
             throw new ImageUploadException($exception->getMessage());
         }
 
-        $this->photoRepository->create(
+        $photo = $this->photoRepository->create(
             albumId: $album->id,
             userId: $album->user_id,
             imgName: $originalFile,
@@ -78,5 +78,7 @@ final readonly class UploadPhotoUseCase
             access: (int) $album->access,
         );
         $this->recentPhotos->invalidate();
+
+        return $photo->id;
     }
 }

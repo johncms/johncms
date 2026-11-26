@@ -52,6 +52,7 @@ final readonly class UserAlbumsController
             $coverId = $result->coverIds[$album->id] ?? null;
 
             $row = [
+                'id'           => $album->id,
                 'name'         => $album->name,
                 'description'  => $album->description,
                 'count_photos' => $album->photos_count,

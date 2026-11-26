@@ -21,18 +21,16 @@ final readonly class MovePhotoUseCase
 
     /**
      * Move the photo to the target album (which must belong to the photo's owner)
-     * and return that album's id for redirection.
+     * and keep the photo’s URL.
      */
-    public function execute(AlbumPhoto $photo, int $targetAlbumId): int
+    public function execute(AlbumPhoto $photo, int $targetAlbumId): void
     {
         $target = $this->albumRepository->findById($targetAlbumId);
-        if ($target === null || $target->user_id !== $photo->user_id) {
+        if ($target === null || $target->user_id !== $photo->user_id || $target->id === $photo->album_id) {
             throw new AlbumNotFoundException();
         }
 
         $this->photoRepository->moveToAlbum($photo->id, $target->id, (int) $target->access);
         $this->recentPhotos->invalidate();
-
-        return $target->id;
     }
 }

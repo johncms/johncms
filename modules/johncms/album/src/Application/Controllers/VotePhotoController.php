@@ -4,12 +4,13 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Application\Controllers;
 
+use Johncms\Http\Request;
+use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
 use Johncms\Modules\Album\Application\Exceptions\VoteNotAllowedException;
 use Johncms\Modules\Album\Application\UseCases\GetVotePhotoContextUseCase;
 use Johncms\Modules\Album\Application\UseCases\VotePhotoUseCase;
 use Johncms\Modules\Album\Domain\Enums\VoteType;
-use Johncms\Http\View\ViewResponse;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -21,7 +22,7 @@ final readonly class VotePhotoController
     ) {
     }
 
-    public function __invoke(int $img, string $type): ViewResponse|RedirectResponse
+    public function __invoke(Request $request, int $img, string $type): ViewResponse|RedirectResponse
     {
         $voteType = VoteType::tryFrom($type);
         if ($voteType === null) {
@@ -37,7 +38,10 @@ final readonly class VotePhotoController
             return $this->renderError(__('You cannot vote for this photo.'), Response::HTTP_FORBIDDEN);
         }
 
-        return new RedirectResponse('/album/photo/' . $photo->id, Response::HTTP_SEE_OTHER);
+        $page = $request->bodyInt('return_page', 1);
+        $url = '/album/photo/' . $photo->id . ($page > 1 ? '?page=' . $page : '');
+
+        return new RedirectResponse($url, Response::HTTP_SEE_OTHER);
     }
 
     private function renderError(string $message, int $status): ViewResponse

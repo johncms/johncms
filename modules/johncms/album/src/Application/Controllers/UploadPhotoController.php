@@ -5,22 +5,25 @@ declare(strict_types=1);
 namespace Johncms\Modules\Album\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
+use Johncms\Http\Request;
 use Johncms\Http\UploadedFileMapper;
+use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Album\Application\Exceptions\AlbumEditForbiddenException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumNotFoundException;
 use Johncms\Modules\Album\Application\Exceptions\ImageUploadException;
+use Johncms\Modules\Album\Application\Services\AlbumMessages;
 use Johncms\Modules\Album\Application\UseCases\GetUploadPhotoContextUseCase;
 use Johncms\Modules\Album\Application\UseCases\UploadPhotoUseCase;
 use Johncms\Modules\Album\Domain\Models\Album;
 use Johncms\NavChain;
-use Johncms\Http\Request;
-use Johncms\Http\View\ViewResponse;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
+use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class UploadPhotoController
 {
     public function __construct(
+        private AlbumMessages $messages,
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private GetUploadPhotoContextUseCase $getContextUseCase,
@@ -39,7 +42,7 @@ final readonly class UploadPhotoController
         return $this->renderForm($album, []);
     }
 
-    public function upload(Request $request, int $al): ViewResponse
+    public function upload(Request $request, int $al): ViewResponse|RedirectResponse
     {
         $album = $this->resolveContext($al);
         if ($album instanceof ViewResponse) {
@@ -53,27 +56,20 @@ final readonly class UploadPhotoController
             if (! $uploaded instanceof UploadedFile) {
                 throw new ImageUploadException(__('An error occurred'));
             }
-            $this->uploadPhotoUseCase->execute($album, $this->uploadedFileMapper->fromUploadedFile($uploaded), $description);
+            $photoId = $this->uploadPhotoUseCase->execute($album, $this->uploadedFileMapper->fromUploadedFile($uploaded), $description);
         } catch (ImageUploadException $e) {
-            return $this->renderForm($album, [$e->getMessage()]);
+            return $this->renderForm($album, [$e->getMessage()], $description);
         }
 
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'         => __('Upload image'),
-                'type'          => 'alert-success',
-                'message'       => __('Image uploaded'),
-                'back_url'      => '/album/' . $album->id,
-                'back_url_name' => __('Continue'),
-            ]
-        );
+        $this->messages->add(__('Image uploaded'));
+
+        return new RedirectResponse('/album/photo/' . $photoId, Response::HTTP_SEE_OTHER);
     }
 
     /**
      * @param list<string> $errors
      */
-    private function renderForm(Album $album, array $errors): ViewResponse
+    private function renderForm(Album $album, array $errors, string $description = ''): ViewResponse
     {
         $title = __('Upload image');
 
@@ -91,6 +87,7 @@ final readonly class UploadPhotoController
                 'action_url'    => '/album/' . $album->id . '/upload',
                 'back_url'      => '/album/' . $album->id,
                 'error_message' => $errors,
+                'description'   => $description,
                 'max_file_size' => (int) config('johncms.flsz'),
                 'field_height'  => $this->currentUser->user()->config->fieldHeight,
             ],

@@ -13,15 +13,18 @@ use Johncms\Modules\Album\Application\Exceptions\AlbumEditForbiddenException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumNotFoundException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumOwnerNotFoundException;
 use Johncms\Modules\Album\Application\Exceptions\AlbumValidationException;
+use Johncms\Modules\Album\Application\Services\AlbumMessages;
 use Johncms\Modules\Album\Application\UseCases\GetEditAlbumContextUseCase;
 use Johncms\Modules\Album\Application\UseCases\SaveAlbumUseCase;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\NavChain;
+use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
 final readonly class EditAlbumController
 {
     public function __construct(
+        private AlbumMessages $messages,
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private GetEditAlbumContextUseCase $getContextUseCase,
@@ -39,7 +42,7 @@ final readonly class EditAlbumController
         return $this->renderForm($context, $this->emptyFormData(), []);
     }
 
-    public function createSave(Request $request, int $id): ViewResponse
+    public function createSave(Request $request, int $id): ViewResponse|RedirectResponse
     {
         $context = $this->resolveCreateContext($id);
         if ($context instanceof ViewResponse) {
@@ -49,17 +52,17 @@ final readonly class EditAlbumController
         return $this->handleSave($request, $context);
     }
 
-    public function editForm(int $al): ViewResponse
+    public function editForm(Request $request, int $al): ViewResponse
     {
         $context = $this->resolveEditContext($al);
         if ($context instanceof ViewResponse) {
             return $context;
         }
 
-        return $this->renderForm($context, $this->formDataFromAlbum($context), []);
+        return $this->renderForm($context, $this->formDataFromAlbum($context), [], $request->query->getString('from') === 'album');
     }
 
-    public function editSave(Request $request, int $al): ViewResponse
+    public function editSave(Request $request, int $al): ViewResponse|RedirectResponse
     {
         $context = $this->resolveEditContext($al);
         if ($context instanceof ViewResponse) {
@@ -69,8 +72,9 @@ final readonly class EditAlbumController
         return $this->handleSave($request, $context);
     }
 
-    private function handleSave(Request $request, EditAlbumContextDTO $context): ViewResponse
+    private function handleSave(Request $request, EditAlbumContextDTO $context): ViewResponse|RedirectResponse
     {
+        $fromAlbum = $request->query->getString('from') === 'album';
         $command = $this->buildCommand($request);
 
         try {
@@ -78,18 +82,12 @@ final readonly class EditAlbumController
         } catch (AlbumOwnerNotFoundException $e) {
             return $this->renderError($e->getMessage(), Response::HTTP_NOT_FOUND);
         } catch (AlbumValidationException $e) {
-            return $this->renderForm($context, $command->toFormData(), $e->getErrors());
+            return $this->renderForm($context, $command->toFormData(), $e->getErrors(), $fromAlbum);
         }
 
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'    => $this->title($context),
-                'type'     => 'alert-success',
-                'message'  => $context->isEdit() ? __('Album successfully changed') : __('Album successfully created'),
-                'back_url' => '/album/user/' . $context->ownerId,
-            ]
-        );
+        $this->messages->add($context->isEdit() ? __('Album successfully changed') : __('Album successfully created'));
+
+        return new RedirectResponse($this->returnUrl($context, $fromAlbum), Response::HTTP_SEE_OTHER);
     }
 
     private function resolveCreateContext(int $id): EditAlbumContextDTO|ViewResponse
@@ -154,11 +152,11 @@ final readonly class EditAlbumController
      * @param array{name: string, description: string, access: int} $formData
      * @param list<string> $errors
      */
-    private function renderForm(EditAlbumContextDTO $context, array $formData, array $errors): ViewResponse
+    private function renderForm(EditAlbumContextDTO $context, array $formData, array $errors, bool $fromAlbum = false): ViewResponse
     {
         $title = $this->title($context);
         $actionUrl = $context->isEdit()
-            ? '/album/' . $context->album->id . '/edit'
+            ? '/album/' . $context->album->id . '/edit' . ($fromAlbum ? '?from=album' : '')
             : '/album/user/' . $context->ownerId . '/create';
 
         $this->navChain->add(__('Albums'), '/album');
@@ -176,7 +174,7 @@ final readonly class EditAlbumController
                 'page_title'     => $title,
                 'error_message'  => $errors,
                 'action_url'     => $actionUrl,
-                'back_url'       => '/album/user/' . $context->ownerId,
+                'back_url'       => $this->returnUrl($context, $fromAlbum),
                 'form_data'      => $formData,
                 'field_height'   => $this->currentUser->user()->config->fieldHeight,
                 'keeps_password' => $context->album?->access === AlbumAccess::Password->value && ! empty($context->album->password),
@@ -188,6 +186,11 @@ final readonly class EditAlbumController
     private function title(EditAlbumContextDTO $context): string
     {
         return $context->isEdit() ? __('Edit Album') : __('Create Album');
+    }
+
+    private function returnUrl(EditAlbumContextDTO $context, bool $fromAlbum): string
+    {
+        return $fromAlbum && $context->album !== null ? '/album/' . $context->album->id : '/album/user/' . $context->ownerId;
     }
 
     private function renderError(string $message, int $status): ViewResponse

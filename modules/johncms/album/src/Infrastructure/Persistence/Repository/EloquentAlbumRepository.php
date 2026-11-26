@@ -54,7 +54,8 @@ final class EloquentAlbumRepository implements AlbumRepositoryInterface
         $query = Album::query()
             ->where('user_id', $userId)
             ->withCount('photos')
-            ->orderBy('sort');
+            ->orderBy('sort')
+            ->orderBy('id');
         $this->applyVisibility($query->getQuery(), $restrictToVisibleForUser);
 
         return $query->get();
@@ -160,24 +161,6 @@ final class EloquentAlbumRepository implements AlbumRepositoryInterface
     public function delete(Album $album): void
     {
         $album->delete();
-    }
-
-    public function findPreviousBySort(int $userId, int $sort): ?Album
-    {
-        return Album::query()
-            ->where('user_id', $userId)
-            ->where('sort', '<', $sort)
-            ->orderByDesc('sort')
-            ->first();
-    }
-
-    public function findNextBySort(int $userId, int $sort): ?Album
-    {
-        return Album::query()
-            ->where('user_id', $userId)
-            ->where('sort', '>', $sort)
-            ->orderBy('sort')
-            ->first();
     }
 
     public function setSort(Album $album, int $sort): void
