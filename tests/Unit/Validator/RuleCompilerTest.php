@@ -8,7 +8,6 @@ use Gettext\Translator;
 use Gettext\TranslatorFunctions;
 use Johncms\Validator\RuleCompiler;
 use Johncms\Validator\RuleConstraintFactoryInterface;
-use Johncms\Validator\Rules\RequiresValueInterface;
 use Johncms\Validator\Rules\RuleInterface;
 use PHPUnit\Framework\TestCase;
 use RuntimeException;
@@ -123,44 +122,6 @@ final class RuleCompilerTest extends TestCase
         self::assertInstanceOf(Sequentially::class, $compiled);
 
         return $compiled;
-    }
-}
-
-final readonly class LengthRuleStub implements RequiresValueInterface
-{
-    public function __construct(
-        public ?int $min = null,
-        public ?int $max = null,
-        private bool $allowEmpty = false,
-        private ?string $message = null,
-    ) {
-    }
-
-    public function allowEmpty(): bool
-    {
-        return $this->allowEmpty;
-    }
-
-    public function message(): ?string
-    {
-        return $this->message;
-    }
-}
-
-final class LengthRuleFactoryStub implements RuleConstraintFactoryInterface
-{
-    public static function ruleClass(): string
-    {
-        return LengthRuleStub::class;
-    }
-
-    public function create(RuleInterface $rule): Constraint
-    {
-        if (! $rule instanceof LengthRuleStub) {
-            throw new RuntimeException('The factory was handed a rule it does not build.');
-        }
-
-        return new Length(min: $rule->min, max: $rule->max);
     }
 }
 
