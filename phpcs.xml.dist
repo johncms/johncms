@@ -4,6 +4,9 @@
 
     <!-- display progress -->
     <arg value="p"/>
+    <!-- Remembers the files that passed, so a second run checks only what changed. The file
+         lives with the other caches and is rebuilt whenever the rules change. -->
+    <arg name="cache" value="data/cache/phpcs.cache"/>
 
     <!-- Paths to check -->
     <file>config</file>

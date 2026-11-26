@@ -110,19 +110,35 @@
     },
     "scripts": {
         "check": [
+            "@putenv XDEBUG_MODE=off",
             "@cs-check",
             "@phpstan",
             "@test",
             "@twig-lint",
             "@twig-ide-check"
         ],
-        "cs-check": "phpcs",
-        "cs-fix": "phpcbf",
+        "cs-check": [
+            "@putenv XDEBUG_MODE=off",
+            "phpcs"
+        ],
+        "cs-fix": [
+            "@putenv XDEBUG_MODE=off",
+            "phpcbf"
+        ],
         "phpstan": "phpstan analyse --no-progress --memory-limit=1G",
         "phpstan-baseline": "phpstan analyse --no-progress --memory-limit=1G --generate-baseline=phpstan-baseline.neon",
-        "test": "phpunit --colors=always",
-        "test:unit": "phpunit --testsuite unit --colors=always",
-        "test:functional": "phpunit --testsuite functional --colors=always",
+        "test": [
+            "@putenv XDEBUG_MODE=off",
+            "phpunit --colors=always"
+        ],
+        "test:unit": [
+            "@putenv XDEBUG_MODE=off",
+            "phpunit --testsuite unit --colors=always"
+        ],
+        "test:functional": [
+            "@putenv XDEBUG_MODE=off",
+            "phpunit --testsuite functional --colors=always"
+        ],
         "test:install": "phpunit --testsuite install --colors=always",
         "test:coverage": [
             "@putenv XDEBUG_MODE=coverage",

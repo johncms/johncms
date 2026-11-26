@@ -13,6 +13,17 @@ CI runs them. The functional suite renders real pages, so the assets have to be 
 (`npm run build`) — a layout asks Vite for the entry point of its theme, and without the
 compiled bundle every page fails on the missing manifest.
 
+### Xdebug
+
+The container loads Xdebug, which slows PHP down about twice over. The composer scripts of the
+checks (`test*`, `cs-check`, `cs-fix`, `check`) switch it off with `XDEBUG_MODE=off`, and
+`test:coverage` turns it on for coverage only. To step through a test in a debugger, run PHPUnit
+directly with the mode you need:
+
+```bash
+docker exec -e XDEBUG_MODE=debug $(docker ps -q -f name=johncms.php-fpm) vendor/bin/phpunit --filter <test>
+```
+
 ### Order
 
 Tests run in random order, failed ones first. A failure that only some orders produce comes from
