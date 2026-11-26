@@ -67,7 +67,7 @@ final readonly class ActivityController
             );
         }
 
-        $pageTitle = __('Activity') . ' - ' . $result->profileName;
+        $pageTitle = sprintf(__('Activity: %s'), $result->profileName);
 
         $this->navChain->add($result->profileName, '/profile/' . $result->profileId);
         $this->navChain->add(__('Activity'));

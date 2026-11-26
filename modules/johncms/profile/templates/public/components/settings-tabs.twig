@@ -1,5 +1,5 @@
 {# @var buttons list<array> #}
-<nav class="site-segmented flex-wrap mb-3" aria-label="{{ __('Settings') }}">
+<nav class="site-segmented site-segmented--scroll mb-3" aria-label="{{ __('Settings') }}">
     {% for button in buttons %}
         <a href="{{ button.url }}" class="site-segmented__item"{% if button.active %} aria-current="page"{% endif %}>{{ button.name }}</a>
     {% endfor %}

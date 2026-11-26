@@ -33,6 +33,10 @@
   &__item { padding: .25rem .625rem; border-radius: .3125rem; color: var(--fg-muted); text-decoration: none; white-space: nowrap; }
   &__item:hover { color: var(--fg); }
   &__item[aria-current] { background: var(--bg-elev); color: var(--fg); box-shadow: 0 1px 2px rgb(0 0 0 / 15%); }
+
+  // One row that scrolls sideways on a narrow screen instead of wrapping into a second line.
+  &--scroll { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  &--scroll::-webkit-scrollbar { display: none; }
 }
 
 .site-icon-button {

@@ -65,12 +65,12 @@ final readonly class GetProfileSectionsUseCase
                 title: $subject->wording->heading,
                 icon: 'message-square',
                 url: $subject->discussionUrl,
+                counterLabel: $subject->wording->count($count),
                 previewTemplate: $last === null ? null : '@profile/public/components/guestbook-preview.twig',
                 previewData: $last === null ? [] : [
                     'author' => $last->author->name ?? $last->authorName,
                     'date'   => $last->createdAt,
                     'text'   => $this->excerpt->of((string) $last->text),
-                    'count'  => $subject->wording->count($count),
                 ],
             );
         }

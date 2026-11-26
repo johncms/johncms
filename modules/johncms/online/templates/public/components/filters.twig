@@ -1,5 +1,5 @@
 {# @var filters array The destinations and current mode of the online section. #}
-<nav class="site-segmented flex-wrap" aria-label="{{ __('Online') }}">
+<nav class="site-segmented site-segmented--scroll" aria-label="{{ __('Online') }}">
     {% for tab in filters %}
         <a href="{{ tab.url }}" class="site-segmented__item"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.name }}</a>
     {% endfor %}

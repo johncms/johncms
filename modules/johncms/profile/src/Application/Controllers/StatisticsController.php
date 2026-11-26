@@ -32,7 +32,7 @@ final readonly class StatisticsController
             );
         }
 
-        $title = $profileUser->name . ': ' . __('Statistic');
+        $title = sprintf(__('Statistic: %s'), $profileUser->name);
 
         $this->navChain->add($profileUser->name, '/profile/' . $profileUser->id);
         $this->navChain->add(__('Statistic'));

@@ -1369,3 +1369,33 @@ msgstr "Скрыто"
 
 msgid "Open section"
 msgstr "Открыть раздел"
+
+msgid "Activity: %s"
+msgstr "Активность: %s"
+
+msgid "Statistic: %s"
+msgstr "Статистика: %s"
+
+msgid "%s address"
+msgid_plural "%s addresses"
+msgstr[0] "%s адрес"
+msgstr[1] "%s адреса"
+msgstr[2] "%s адресов"
+msgstr[3] "%s адреса"
+
+msgid "Nobody has rated this member yet."
+msgstr "Участника ещё никто не оценивал."
+
+msgid "positive rating"
+msgid_plural "positive ratings"
+msgstr[0] "положительная оценка"
+msgstr[1] "положительные оценки"
+msgstr[2] "положительных оценок"
+msgstr[3] "положительной оценки"
+
+msgid "negative rating"
+msgid_plural "negative ratings"
+msgstr[0] "отрицательная оценка"
+msgstr[1] "отрицательные оценки"
+msgstr[2] "отрицательных оценок"
+msgstr[3] "отрицательной оценки"

@@ -12,7 +12,7 @@
 {% block content_class %}site-content--contained{% endblock %}
 
 {% block content %}
-    <nav class="site-segmented flex-wrap mb-3" aria-label="{{ __('Activity') }}">
+    <nav class="site-segmented site-segmented--scroll mb-3" aria-label="{{ __('Activity') }}">
         {% for filter in filters %}
             <a href="{{ filter.url }}" class="site-segmented__item"{% if filter.active %} aria-current="page"{% endif %}>{{ filter.name }}</a>
         {% endfor %}

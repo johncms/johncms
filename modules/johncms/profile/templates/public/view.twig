@@ -134,16 +134,22 @@
                     {% set positive_share = total > 0 ? (user.karma_plus * 100 / total)|round : 0 %}
                     <div class="site-profile-karma{% if not total %} site-profile-karma--empty{% endif %}" style="--karma-positive: {{ positive_share }}%">
                         <div class="site-profile-karma__ring"><span>{{ user.karma_points|format_number }}</span></div>
-                        {% if total %}<div class="site-profile-karma__ratio" aria-hidden="true"></div>{% endif %}
-                        <div class="site-profile-karma__votes">
-                            <a href="{{ user.positive_url }}"><strong>{{ user.karma_plus|format_number }}</strong> {{ __('Positive') }}</a>
-                            <a href="{{ user.negative_url }}"><strong>{{ user.karma_minus|format_number }}</strong> {{ __('Negative') }}</a>
+                        <div class="site-profile-karma__body">
+                            {% if total %}
+                                <div class="site-profile-karma__ratio" aria-hidden="true"></div>
+                                <div class="site-profile-karma__votes">
+                                    <a href="{{ user.positive_url }}" class="site-profile-karma__vote site-profile-karma__vote--plus"><strong>+{{ user.karma_plus|format_number }}</strong> {{ n__('positive rating', 'positive ratings', user.karma_plus) }}</a>
+                                    <a href="{{ user.negative_url }}" class="site-profile-karma__vote site-profile-karma__vote--minus"><strong>&minus;{{ user.karma_minus|format_number }}</strong> {{ n__('negative rating', 'negative ratings', user.karma_minus) }}</a>
+                                </div>
+                            {% else %}
+                                <p class="mb-0 text-body-secondary">{{ __('Nobody has rated this member yet.') }}</p>
+                            {% endif %}
+                            {% if user.karma_new|default(0) %}
+                                <a class="small" href="{{ user.karma_new_url }}">+ {{ user.karma_new }} {{ n__('vote', 'votes', user.karma_new) }}</a>
+                            {% endif %}
                         </div>
-                        {% if user.karma_new|default(0) %}
-                            <a class="small" href="{{ user.karma_new_url }}">+ {{ user.karma_new }} {{ n__('vote', 'votes', user.karma_new) }}</a>
-                        {% endif %}
                         {% if user.vote_url|default('') %}
-                            <a class="btn btn-primary btn-sm" href="{{ user.vote_url }}">{{ __('Vote') }}</a>
+                            <a class="btn btn-primary btn-sm site-profile-karma__action" href="{{ user.vote_url }}">{{ __('Vote') }}</a>
                         {% endif %}
                     </div>
                 {% endblock %}
@@ -151,7 +157,8 @@
         {% endif %}
 
         <div class="site-profile__sections">
-            {% for section in sections %}
+            {# The sections with a preview come first, so that the short links stand together below them. #}
+            {% for section in sections|filter(section => section.previewTemplate)|merge(sections|filter(section => not section.previewTemplate)) %}
                 {% if section.previewTemplate %}
                     {% embed '@theme/components/content-card.twig' with {
                         title: section.title, icon: section.icon, url: section.url,
@@ -196,7 +203,7 @@
                         {% if user.browser %}<dt>{{ d__('system', 'Browser') }}</dt><dd>{{ user.browser }}</dd>{% endif %}
                         {% if user.ip_history_count %}
                             <dt>{{ __('IP History') }}</dt>
-                            <dd><a href="{{ user.ip_history_url }}">{{ user.ip_history_count|format_number }}</a></dd>
+                            <dd><a href="{{ user.ip_history_url }}">{{ n__('%s address', '%s addresses', user.ip_history_count)|format(user.ip_history_count|format_number) }}</a></dd>
                         {% endif %}
                     </dl>
                 {% endblock %}

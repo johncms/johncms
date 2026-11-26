@@ -11,7 +11,7 @@
 {% block content_class %}site-content--contained{% endblock %}
 
 {% block content %}
-    <nav class="site-segmented flex-wrap mb-3" aria-label="{{ __('Top Activity') }}">
+    <nav class="site-segmented site-segmented--scroll mb-3" aria-label="{{ __('Top Activity') }}">
         {% for tab in tabs %}
             <a href="{{ tab.url }}" class="site-segmented__item"{% if tab.active %} aria-current="page"{% endif %}>{{ tab.name }}</a>
         {% endfor %}

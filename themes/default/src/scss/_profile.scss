@@ -3,7 +3,7 @@
   grid-template-columns: minmax(15rem, 2fr) minmax(0, 3fr);
   grid-template-areas:
     "identity facts"
-    "karma facts"
+    "karma karma"
     "sections sections";
   gap: 1rem;
   align-items: start;
@@ -50,10 +50,10 @@
   &__about { margin-block-start: 1rem; padding-block-start: 1rem; border-block-start: 1px solid var(--border); overflow-wrap: anywhere; }
   &__about h3 { margin-block-end: .5rem; font-size: .9375rem; font-weight: 700; }
   &__karma { grid-area: karma; }
-  &__sections { grid-area: sections; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  &__sections { grid-area: sections; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: .75rem; }
   &__section { text-decoration: none; color: var(--fg); }
   &__section:hover, &__section:focus-visible { --bs-card-border-color: var(--border-strong); color: var(--fg); }
-  &__section .card-body { display: flex; align-items: center; gap: .625rem; overflow-wrap: anywhere; }
+  &__section .card-body { display: flex; align-items: center; gap: .625rem; min-block-size: 4.75rem; overflow-wrap: anywhere; }
   &__section .site-icon { flex-shrink: 0; color: var(--accent); }
   &__section small { display: block; color: var(--fg-muted); }
   &__section-arrow { margin-inline-start: auto; }
@@ -74,12 +74,12 @@
   --karma-colors: var(--accent) 0 var(--karma-positive), var(--danger) var(--karma-positive) 100%;
 
   display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: .75rem;
+  gap: 1.5rem;
 
   &--empty { --karma-colors: var(--border) 0 100%; }
   &__ring {
+    flex-shrink: 0;
     display: grid;
     place-items: center;
     inline-size: 5.5rem;
@@ -105,7 +105,28 @@
     background: linear-gradient(to right, var(--karma-colors));
   }
   [dir="rtl"] &__ratio { background: linear-gradient(to left, var(--karma-colors)); }
-  &__votes { display: flex; flex-wrap: wrap; justify-content: center; gap: .375rem 1rem; font-size: .8125rem; }
+  &__body { display: flex; flex: 1; flex-direction: column; gap: .75rem; min-inline-size: 0; }
+  &__votes { display: flex; flex-wrap: wrap; gap: .375rem 1.25rem; font-size: .875rem; }
+  &__vote {
+    display: inline-flex;
+    align-items: baseline;
+    gap: .375rem;
+    color: var(--fg-muted);
+    text-decoration: none;
+    &::before { content: ""; align-self: center; inline-size: .5rem; block-size: .5rem; border-radius: 50%; background: var(--accent); }
+    strong { color: var(--fg); font-variant-numeric: tabular-nums; }
+    &:hover, &:focus-visible { color: var(--fg); text-decoration: underline; }
+  }
+  &__vote--minus::before { background: var(--danger); }
+  &__action { flex-shrink: 0; }
+
+  @media (max-width: 420px) {
+    flex-direction: column;
+    text-align: center;
+
+    &__body { align-self: stretch; }
+    &__votes { justify-content: center; }
+  }
 }
 
 .site-profile-entry {

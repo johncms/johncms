@@ -87,12 +87,16 @@ msgid "My Account"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:62
-#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:70
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:73
 #: modules/johncms/profile/src/Application/UseCases/GetProfileSectionsUseCase.php:38
 #: modules/johncms/profile/templates/public/activity.twig:15
 #: modules/johncms/profile/templates/public/statistics.twig:28
 msgid "Activity"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:70
+#, php-format
+msgid "Activity: %s"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:100
@@ -171,18 +175,18 @@ msgstr ""
 msgid "Ban the User"
 msgstr ""
 
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:37
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:39
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:41
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:52
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:50
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:70
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:72
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:74
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:103
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:101
 #: modules/johncms/profile/templates/public/account.twig:28
 #: modules/johncms/profile/templates/public/edit.twig:249
 msgid "Change Password"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:97
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:95
 msgid "Password successfully changed"
 msgstr ""
 
@@ -206,7 +210,7 @@ msgid "Edit Profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:29
-#: modules/johncms/profile/templates/public/view.twig:198
+#: modules/johncms/profile/templates/public/view.twig:205
 msgid "IP History"
 msgstr ""
 
@@ -328,11 +332,15 @@ msgid "Settings"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/StatisticsController.php:28
-#: modules/johncms/profile/src/Application/Controllers/StatisticsController.php:35
 #: modules/johncms/profile/src/Application/Controllers/StatisticsController.php:38
 #: modules/johncms/profile/src/Application/UseCases/GetProfileSectionsUseCase.php:46
 #: modules/johncms/profile/templates/public/statistics.twig:8
 msgid "Statistic"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/StatisticsController.php:35
+#, php-format
+msgid "Statistic: %s"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
@@ -423,13 +431,11 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:73
 #: modules/johncms/profile/templates/public/karma-vote.twig:17
-#: modules/johncms/profile/templates/public/view.twig:139
 msgid "Positive"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:74
 #: modules/johncms/profile/templates/public/karma-vote.twig:21
-#: modules/johncms/profile/templates/public/view.twig:140
 msgid "Negative"
 msgstr ""
 
@@ -847,7 +853,7 @@ msgid "Comment"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:35
-#: modules/johncms/profile/templates/public/view.twig:146
+#: modules/johncms/profile/templates/public/view.twig:152
 msgid "Vote"
 msgstr ""
 
@@ -1060,11 +1066,11 @@ msgstr ""
 msgid "Information"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:158
+#: modules/johncms/profile/templates/public/view.twig:165
 msgid "Open section"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:208
+#: modules/johncms/profile/templates/public/view.twig:215
 msgid "Admin Notes"
 msgstr ""
 
@@ -1084,7 +1090,26 @@ msgstr ""
 msgid "hidden"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:143
+#: modules/johncms/profile/templates/public/view.twig:141
+msgid "positive rating"
+msgid_plural "positive ratings"
+msgstr[0] ""
+
+#: modules/johncms/profile/templates/public/view.twig:142
+msgid "negative rating"
+msgid_plural "negative ratings"
+msgstr[0] ""
+
+#: modules/johncms/profile/templates/public/view.twig:145
+msgid "Nobody has rated this member yet."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:148
 msgid "vote"
 msgid_plural "votes"
+msgstr[0] ""
+
+#: modules/johncms/profile/templates/public/view.twig:206
+msgid "%s address"
+msgid_plural "%s addresses"
 msgstr[0] ""
