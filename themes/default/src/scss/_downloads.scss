@@ -145,10 +145,11 @@
   &__picture img { max-inline-size: 100%; max-block-size: 70vh; block-size: auto; border-radius: .375rem; }
 
   &__shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: .625rem; }
-  // A screenshot is fitted whole into its tile, an upright one with plain margins at the sides.
+  // A screenshot fills its tile; an upright one is cut nearer its top, where faces and headings sit.
+  // The lightbox shows it whole.
   &__shot { display: block; overflow: hidden; aspect-ratio: 16 / 10; border: 1px solid var(--border); border-radius: .5rem; background: var(--bg-inset); transition: border-color .12s; }
   &__shot:hover { border-color: var(--border-strong); }
-  &__shot img { inline-size: 100%; block-size: 100%; object-fit: contain; }
+  &__shot img { inline-size: 100%; block-size: 100%; object-fit: cover; object-position: center 25%; }
 
   &__props { display: grid; grid-template-columns: 1fr 1fr; margin: 0; overflow: hidden; border: 1px solid var(--border); border-radius: .5rem; }
   &__prop { display: flex; justify-content: space-between; gap: .75rem; padding: .625rem .875rem; border-block-end: 1px solid var(--border); font-size: .8125rem; }
