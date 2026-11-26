@@ -200,7 +200,7 @@
         {% set feed = activity and activity.items %}
         <div class="site-profile__sections{% if not feed %} site-profile__sections--no-feed{% endif %}">
             {% if feed %}
-                <section class="card site-profile-block site-profile-block--feed" aria-labelledby="profile-activity-title">
+                <section class="site-profile-block site-profile-block--feed" aria-labelledby="profile-activity-title">
                     <header class="site-profile-block__head">
                         <span class="site-profile-block__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: 'messages-square', size: 16} only %}</span>
                         <div class="site-profile-block__heading">
@@ -224,7 +224,7 @@
 
             <div class="site-profile__side">
                 {% if activity and not feed %}
-                    <section class="card site-profile-block" aria-label="{{ __('Activity') }}">
+                    <section class="site-profile-block" aria-label="{{ __('Activity') }}">
                         <header class="site-profile-block__head">
                             <span class="site-profile-block__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: 'messages-square', size: 16} only %}</span>
                             <h2>{{ __('Activity') }}</h2>
@@ -237,7 +237,7 @@
                     </section>
                 {% endif %}
                 {% for section in sections %}
-                    <section class="card site-profile-block" aria-label="{{ section.title }}">
+                    <section class="site-profile-block" aria-label="{{ section.title }}">
                         <header class="site-profile-block__head">
                             <span class="site-profile-block__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: section.icon, size: 16} only %}</span>
                             <h2>{{ section.title }}</h2>
