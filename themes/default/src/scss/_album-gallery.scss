@@ -163,6 +163,7 @@
   z-index: 0;
   display: grid;
   place-items: center;
+  grid-template-columns: minmax(0, 1fr);
   grid-area: scene;
   min-block-size: 12rem;
   overflow: hidden;
@@ -170,8 +171,16 @@
   border-radius: .75rem;
   background: var(--bg-inset);
 
-  .image-preview { grid-area: 1 / 1; display: grid; place-items: center; }
-  img { display: block; width: auto; height: auto; max-inline-size: 100%; max-block-size: min(75vh, 48rem); object-fit: contain; }
+  .image-preview {
+    display: grid;
+    grid-area: 1 / 1;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+    place-items: center;
+    inline-size: min(100%, 1280px, var(--album-preview-width, 100%));
+    max-block-size: min(75vh, 48rem);
+    aspect-ratio: var(--album-preview-ratio, 4 / 3);
+  }
+  img { display: block; width: auto; height: auto; max-inline-size: 100%; max-block-size: 100%; object-fit: contain; }
   &__missing { grid-area: 1 / 1; z-index: -1; color: var(--fg-dim); }
   &__control, &__count {
     position: absolute;

@@ -13,14 +13,12 @@ use Johncms\Modules\Album\Application\Exceptions\AlbumValidationException;
 use Johncms\Modules\Album\Application\Services\AlbumManagement;
 use Johncms\Modules\Album\Application\Services\RecentPublicPhotos;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
-use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumRepositoryInterface;
 
 final readonly class SaveAlbumUseCase
 {
     public function __construct(
         private AlbumRepositoryInterface $albumRepository,
-        private AlbumPhotoRepositoryInterface $photoRepository,
         private RecentPublicPhotos $recentPhotos,
         private PasswordHasherInterface $hasher,
         private TransactionManagerInterface $transactions,
@@ -66,7 +64,6 @@ final readonly class SaveAlbumUseCase
             $album = $context->album;
             $publicAccessChanged = ($album->access === AlbumAccess::Public->value) !== ($access === AlbumAccess::Public->value);
             // Cascade the album access level to all of its photos.
-            $this->photoRepository->setAccessForAlbum($album->id, $access);
             $this->albumRepository->update($album, $name, $description, $hash, $access);
             if ($publicAccessChanged) {
                 $this->recentPhotos->invalidate();

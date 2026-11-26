@@ -55,7 +55,7 @@ final class CommentsPageTest extends FunctionalTestCase
         $albumId = Fixture::insert('cms_album_cat', ['user_id' => $user->id, 'name' => 'An album', 'access' => 3]);
         $photoId = Fixture::insert(
             'cms_album_files',
-            ['user_id' => $user->id, 'album_id' => $albumId, 'img_name' => 'photo.jpg', 'access' => 3]
+            ['user_id' => $user->id, 'album_id' => $albumId, 'img_name' => 'photo.jpg']
         );
 
         $url = '/album/photo/' . $photoId;

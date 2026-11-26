@@ -43,7 +43,6 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         string $tmbName,
         string $description,
         int $time,
-        int $access,
         ?string $disk = null,
         ?int $width = null,
         ?int $height = null,
@@ -55,7 +54,6 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         $photo->tmb_name = $tmbName;
         $photo->description = $description;
         $photo->time = $time;
-        $photo->access = $access;
         $photo->disk = $disk;
         $photo->width = $width;
         $photo->height = $height;
@@ -248,12 +246,9 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         AlbumPhoto::query()->where('id', $photoId)->update(['description' => $description]);
     }
 
-    public function moveToAlbum(int $photoId, int $albumId, int $access): void
+    public function moveToAlbum(int $photoId, int $albumId): void
     {
-        AlbumPhoto::query()->where('id', $photoId)->update([
-            'album_id' => $albumId,
-            'access'   => $access,
-        ]);
+        AlbumPhoto::query()->where('id', $photoId)->update(['album_id' => $albumId]);
     }
 
     public function setUnreadComments(int $photoId, bool $unread): void
@@ -282,11 +277,6 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         $query->has('album')->where('user_id', $userId)->where('unread_comments', 1);
 
         return $query->count();
-    }
-
-    public function setAccessForAlbum(int $albumId, int $access): void
-    {
-        AlbumPhoto::query()->where('album_id', $albumId)->update(['access' => $access]);
     }
 
     public function countTop(

@@ -66,10 +66,7 @@ final readonly class PhotoPresenter
         bool $isOwner,
     ): PhotoDetailDTO {
         $description = trim($photo->description);
-        $firstLine = trim(strtok($description, "\r\n") ?: '');
-        $title = $firstLine === ''
-            ? sprintf(__('Photo from %s'), $photo->album->name)
-            : (mb_strlen($firstLine) > 80 ? mb_substr($firstLine, 0, 79) . '…' : $firstLine);
+        $title = $this->title($photo);
 
         return new PhotoDetailDTO(
             id: $photo->id,
@@ -79,10 +76,10 @@ final readonly class PhotoPresenter
             albumName: $photo->album->name ?? '',
             picture: AlbumImages::url($photo->id, AlbumImageVariant::Original),
             previewPicture: AlbumImages::url($photo->id, AlbumImageVariant::Fit),
-            // Escaped by the plain text formatter and given the smiley images, so it is markup.
             title: $title,
             width: $photo->width,
             height: $photo->height,
+            // Escaped by the plain text formatter and given the smiley images, so it is markup.
             formattedDescription: new Markup(
                 $description === $title ? '' : $this->smiliesRenderer->render(PlainTextFormatter::toHtml($description)),
                 'UTF-8'
@@ -109,6 +106,16 @@ final readonly class PhotoPresenter
             deleteUrl: '/album/photo/' . $photo->id . '/delete',
             addToProfileUrl: '/album/photo/' . $photo->id . '/profile',
         );
+    }
+
+    public function title(AlbumPhoto $photo): string
+    {
+        $description = trim($photo->description);
+        $firstLine = trim(substr($description, 0, strcspn($description, "\r\n")));
+
+        return $firstLine === ''
+            ? sprintf(__('Photo from %s'), $photo->album->name)
+            : (mb_strlen($firstLine) > 80 ? mb_substr($firstLine, 0, 79) . '…' : $firstLine);
     }
 
     /** @return array{url: string, preview: string, description: string}|null */

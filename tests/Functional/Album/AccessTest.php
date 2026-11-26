@@ -220,7 +220,6 @@ final class AccessTest extends FunctionalTestCase
         $photo = Fixture::insert('cms_album_files', [
             'user_id'     => $owner,
             'album_id'    => $album,
-            'access'      => $access->value,
             'description' => 'Album photo fixture',
         ]);
 

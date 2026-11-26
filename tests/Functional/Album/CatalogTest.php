@@ -26,9 +26,9 @@ final class CatalogTest extends FunctionalTestCase
         $this->album($man->id, AlbumAccess::Password->value);
         $this->album($woman->id, AlbumAccess::Public->value);
         $this->album($hidden->id, AlbumAccess::Private->value);
-        $this->photo($owner->id, $public, AlbumAccess::Private->value);
-        $this->photo($owner->id, $private, AlbumAccess::Public->value);
-        $this->photo($owner->id, $private, AlbumAccess::Public->value);
+        $this->photo($owner->id, $public);
+        $this->photo($owner->id, $private);
+        $this->photo($owner->id, $private);
         $cookies = $this->actingAs(FunctionalUserFactory::create());
 
         foreach (['' => [$owner->id, $man->id, $woman->id], '/boys' => [$man->id], '/girls' => [$woman->id]] as $filter => $expected) {
@@ -49,12 +49,12 @@ final class CatalogTest extends FunctionalTestCase
     {
         $owner = FunctionalUserFactory::create();
         $visitor = FunctionalUserFactory::create();
-        $public = $this->photo($owner->id, $this->album($owner->id, AlbumAccess::Public->value), AlbumAccess::Private->value);
+        $public = $this->photo($owner->id, $this->album($owner->id, AlbumAccess::Public->value));
         $closed = [
-            $this->photo($owner->id, $this->album($owner->id, AlbumAccess::Password->value), AlbumAccess::Public->value),
-            $this->photo($owner->id, $this->album($owner->id, 3), AlbumAccess::Public->value),
-            $this->photo($owner->id, $this->album($owner->id, null), AlbumAccess::Public->value),
-            $this->photo($owner->id, $this->album($owner->id, 5), AlbumAccess::Public->value),
+            $this->photo($owner->id, $this->album($owner->id, AlbumAccess::Password->value)),
+            $this->photo($owner->id, $this->album($owner->id, 3)),
+            $this->photo($owner->id, $this->album($owner->id, null)),
+            $this->photo($owner->id, $this->album($owner->id, 5)),
         ];
 
         $response = $this->handleRequest('/album/top/views', cookies: $this->actingAs($visitor));
@@ -97,20 +97,31 @@ final class CatalogTest extends FunctionalTestCase
         $private = $this->album($owner->id, AlbumAccess::Private->value);
         $protected = $this->album($owner->id, AlbumAccess::Password->value);
         $old = time() - 7 * 86400;
-        $first = $this->photo($owner->id, $public, AlbumAccess::Private->value, $old);
-        $second = $this->photo($owner->id, $public, AlbumAccess::Private->value, $old);
-        $this->photo($owner->id, $private, AlbumAccess::Public->value, time());
-        $this->photo($owner->id, $protected, AlbumAccess::Public->value, time());
+        $expected = [];
+        for ($index = 0; $index < 12; ++$index) {
+            $expected[] = '/album/photo/' . $this->photo($owner->id, $public, $old);
+        }
+        $expected = array_reverse($expected);
+        $this->photo($owner->id, $private, time());
+        $this->photo($owner->id, $protected, time());
 
         foreach ([$owner, FunctionalUserFactory::create(), FunctionalUserFactory::createSupervisor()] as $viewer) {
             $cookies = $this->actingAs($viewer);
-            foreach (['/album', '/album/top'] as $url) {
+            $perPage = $viewer->config->kmess;
+            $pages = [
+                '/album'     => $expected,
+                '/album/top' => array_slice($expected, 0, $perPage),
+            ];
+            if (count($expected) > $perPage) {
+                $pages['/album/top?page=2'] = array_slice($expected, $perPage);
+            }
+            foreach ($pages as $url => $photos) {
                 $response = $this->handleRequest($url, cookies: $cookies);
                 self::assertSame(200, $response->getStatusCode());
                 $html = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
                 $links = $html->querySelectorAll('a.site-album-tile');
                 self::assertSame(
-                    ['/album/photo/' . $second, '/album/photo/' . $first],
+                    $photos,
                     array_map(static fn ($link): string => $link->getAttribute('href'), iterator_to_array($links))
                 );
             }
@@ -119,11 +130,59 @@ final class CatalogTest extends FunctionalTestCase
         self::assertSame(0, $this->container()->get(RecentPublicPhotos::class)->count());
     }
 
+    public function testCollectionFiltersAndRecentCutoffs(): void
+    {
+        $owner = FunctionalUserFactory::create();
+        $album = $this->album($owner->id, AlbumAccess::Public->value);
+        $cookies = $this->actingAs($owner);
+        $now = time();
+        $addPhoto = static fn (array $attributes): int => Fixture::insert('cms_album_files', $attributes + [
+            'album_id' => $album,
+            'user_id'  => $owner->id,
+        ]);
+
+        $viewed = $addPhoto(['views' => 5, 'time' => $now - 3 * 86400 - 15]);
+        $downloaded = $addPhoto(['downloads' => 5, 'time' => $now - 3 * 86400 + 15]);
+        $liked = $addPhoto(['vote_plus' => 5]);
+        $disliked = $addPhoto(['vote_minus' => 5]);
+        $commented = $addPhoto(['comm_count' => 1, 'unread_comments' => 1]);
+        foreach ([$commented => $now - 86400 + 15, $viewed => $now - 86400 - 15] as $photo => $timestamp) {
+            Fixture::insert('comments', [
+                'subject_type' => 'album',
+                'subject_id'   => $photo,
+                'user_id'      => $owner->id,
+                'created_at'   => gmdate('Y-m-d H:i:s', $timestamp),
+            ]);
+        }
+        self::assertSame(1, $this->container()->get(RecentPublicPhotos::class)->count());
+
+        foreach ([
+            'views'           => $viewed,
+            'downloads'       => $downloaded,
+            'votes'           => $liked,
+            'worst'           => $disliked,
+            'comments'        => $commented,
+            'recent-comments' => $commented,
+            'my-comments'     => $commented,
+        ] as $filter => $expected) {
+            $response = $this->handleRequest('/album/top/' . $filter, cookies: $cookies);
+            self::assertSame(200, $response->getStatusCode());
+            $html = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+            $tiles = $html->querySelectorAll('a.site-album-tile');
+            self::assertCount(1, $tiles, $filter);
+            self::assertSame('/album/photo/' . $expected, $tiles->item(0)->getAttribute('href'));
+        }
+
+        $empty = $this->handleRequest('/album/top/my-comments', cookies: $this->actingAs(FunctionalUserFactory::create()));
+        self::assertSame(200, $empty->getStatusCode());
+        self::assertStringContainsString('site-album-empty', (string) $empty->getContent());
+    }
+
     public function testChangingAlbumVisibilityInvalidatesTheRecentPhotoCount(): void
     {
         $owner = FunctionalUserFactory::create();
         $album = $this->album($owner->id, AlbumAccess::Public->value);
-        $this->photo($owner->id, $album, AlbumAccess::Private->value, time());
+        $this->photo($owner->id, $album, time());
         $recent = $this->container()->get(RecentPublicPhotos::class);
         self::assertSame(1, $recent->cachedCount());
 
@@ -143,12 +202,11 @@ final class CatalogTest extends FunctionalTestCase
         return Fixture::insert('cms_album_cat', ['user_id' => $owner, 'access' => $access]);
     }
 
-    private function photo(int $owner, int $album, int $legacyAccess, int $time = 0): int
+    private function photo(int $owner, int $album, int $time = 0): int
     {
         return Fixture::insert('cms_album_files', [
             'user_id'  => $owner,
             'album_id' => $album,
-            'access'   => $legacyAccess,
             'time'     => $time,
             'views'    => 1,
         ]);

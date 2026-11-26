@@ -11,7 +11,8 @@
         <div class="site-album-photo">
             <div class="site-album-scene" data-album-navigation>
                 {% include '@theme/components/icon.twig' with {name: 'image-off', size: 32, class: 'site-album-scene__missing'} only %}
-                <a href="{{ photo.picture }}" data-source="{{ photo.downloadUrl }}" class="image-preview" title="{{ photo.title }}">
+                <a href="{{ photo.picture }}" data-source="{{ photo.downloadUrl }}" class="image-preview" title="{{ photo.title }}"
+                   {% if photo.width > 0 and photo.height > 0 %}style="--album-preview-width: {{ photo.width }}px; --album-preview-ratio: {{ photo.width }} / {{ photo.height }}"{% endif %}>
                     <img src="{{ photo.previewPicture }}" alt="{{ photo.title }}" decoding="async" data-album-image
                          {% if photo.width and photo.height %}width="{{ photo.width }}" height="{{ photo.height }}"{% endif %}>
                 </a>

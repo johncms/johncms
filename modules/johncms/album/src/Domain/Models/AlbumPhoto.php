@@ -27,7 +27,6 @@ use Johncms\Users\User;
  * @property int $time
  * @property bool $comments
  * @property int $comm_count
- * @property int $access
  * @property int $vote_plus
  * @property int $vote_minus
  * @property int $views
@@ -60,7 +59,6 @@ class AlbumPhoto extends Model
         'time',
         'comments',
         'comm_count',
-        'access',
         'vote_plus',
         'vote_minus',
         'views',
@@ -76,7 +74,6 @@ class AlbumPhoto extends Model
         'height'          => 'integer',
         'comments'        => 'boolean',
         'comm_count'      => 'integer',
-        'access'          => 'integer',
         'vote_plus'       => 'integer',
         'vote_minus'      => 'integer',
         'views'           => 'integer',

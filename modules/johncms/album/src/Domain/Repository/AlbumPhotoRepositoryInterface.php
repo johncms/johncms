@@ -35,7 +35,6 @@ interface AlbumPhotoRepositoryInterface
         string $tmbName,
         string $description,
         int $time,
-        int $access,
         ?string $disk = null,
         ?int $width = null,
         ?int $height = null,
@@ -109,9 +108,9 @@ interface AlbumPhotoRepositoryInterface
     public function updateDescription(int $photoId, string $description): void;
 
     /**
-     * Move the photo to another album, applying that album's access level.
+     * Move the photo to another album.
      */
-    public function moveToAlbum(int $photoId, int $albumId, int $access): void;
+    public function moveToAlbum(int $photoId, int $albumId): void;
 
     /**
      * Set the "unread comments" flag of the photo.
@@ -125,11 +124,6 @@ interface AlbumPhotoRepositoryInterface
      * The photos of a user that have comments their owner has not read.
      */
     public function countWithUnreadComments(int $userId): int;
-
-    /**
-     * Cascade an album's access level to all of its photos.
-     */
-    public function setAccessForAlbum(int $albumId, int $access): void;
 
     /**
      * Count photos for one of the "top" feeds (mirrors {@see getTop()} filters).

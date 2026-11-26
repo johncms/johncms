@@ -275,7 +275,7 @@ final class BanEnforcementTest extends FunctionalTestCase
     {
         $album = Fixture::insert('cms_album_cat', ['user_id' => $member->id, 'name' => 'Mine', 'access' => 4]);
 
-        return Fixture::insert('cms_album_files', ['user_id' => $member->id, 'album_id' => $album, 'img_name' => 'photo.jpg', 'access' => 4]);
+        return Fixture::insert('cms_album_files', ['user_id' => $member->id, 'album_id' => $album, 'img_name' => 'photo.jpg']);
     }
 
     /** Address of a new article open for comments. */

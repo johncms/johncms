@@ -70,7 +70,6 @@ final readonly class UploadPhotoUseCase
                     tmbName: '',
                     description: mb_substr($description, 0, self::MAX_DESCRIPTION_LENGTH),
                     time: time(),
-                    access: (int) $current->access,
                     disk: $disk,
                     width: $width,
                     height: $height,

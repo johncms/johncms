@@ -149,7 +149,6 @@ class Installer extends \Johncms\Modules\Installer
                     'time'            => $fileTime,
                     'comments'        => 1,
                     'comm_count'      => 0,
-                    'access'          => $album['access']->value,
                     'vote_plus'       => $photo['vote_plus'],
                     'vote_minus'      => $photo['vote_minus'],
                     'views'           => $photo['views'],

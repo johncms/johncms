@@ -83,7 +83,6 @@ final class AlbumSectionTest extends FunctionalTestCase
             Fixture::insert('cms_album_files', [
                 'user_id'  => $userId,
                 'album_id' => $album,
-                'access'   => AlbumAccess::Public->value,
             ]);
         }
     }

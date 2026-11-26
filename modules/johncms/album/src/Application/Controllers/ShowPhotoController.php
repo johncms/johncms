@@ -15,6 +15,7 @@ use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoNotFoundException;
 use Johncms\Modules\Album\Application\Services\AlbumMessages;
 use Johncms\Modules\Album\Application\Services\AlbumDiscussionAccess;
 use Johncms\Modules\Album\Application\Services\AlbumImages;
+use Johncms\Modules\Album\Application\Services\PhotoPresenter;
 use Johncms\Modules\Album\Domain\Enums\AlbumImageVariant;
 use Johncms\Modules\Album\Application\UseCases\GetPhotoViewUseCase;
 use Johncms\NavChain;
@@ -34,6 +35,7 @@ final readonly class ShowPhotoController
         private AlbumCommentSubject $commentSubject,
         private CommentDiscussionView $discussion,
         private PaginationGuard $paginationGuard,
+        private PhotoPresenter $presenter,
     ) {
     }
 
@@ -76,7 +78,6 @@ final readonly class ShowPhotoController
             return new RedirectResponse('/album/photo/' . $img . '/comments/comment/' . $commentId);
         }
 
-        $title = __('View photo');
         $discussion = null;
         if ($this->discussionAccess->allowsReading()) {
             $subject = $this->commentSubject->forAccessiblePhoto($albumPhoto);
@@ -92,7 +93,7 @@ final readonly class ShowPhotoController
                 throw new PageNotFoundException();
             }
 
-            return new ViewResponse('@theme/pages/comments-live.twig', ['title' => $title] + $discussion);
+            return new ViewResponse('@theme/pages/comments-live.twig', ['title' => $this->presenter->title($albumPhoto)] + $discussion);
         }
 
         $result = $this->useCase->execute($albumPhoto);

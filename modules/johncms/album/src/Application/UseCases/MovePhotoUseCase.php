@@ -30,7 +30,7 @@ final readonly class MovePhotoUseCase
             throw new AlbumNotFoundException();
         }
 
-        $this->photoRepository->moveToAlbum($photo->id, $target->id, (int) $target->access);
+        $this->photoRepository->moveToAlbum($photo->id, $target->id);
         $this->recentPhotos->invalidate();
     }
 }

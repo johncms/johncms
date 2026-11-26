@@ -137,7 +137,7 @@ final class CommentFeedTest extends FunctionalTestCase
         $this->libraryComment = '/library/article/' . $articleId . '/comments/comment/' . $libraryComment;
         $owner = FunctionalUserFactory::create()->id;
         $albumId = Fixture::insert('cms_album_cat', ['user_id' => $owner, 'name' => 'An album', 'access' => 4]);
-        $photoId = Fixture::insert('cms_album_files', ['user_id' => $owner, 'album_id' => $albumId, 'img_name' => 'photo.jpg', 'access' => 4]);
+        $photoId = Fixture::insert('cms_album_files', ['user_id' => $owner, 'album_id' => $albumId, 'img_name' => 'photo.jpg']);
         $albumComment = Fixture::insert('comments', [
             'subject_type' => 'album',
             'subject_id'   => $photoId,

@@ -86,6 +86,7 @@ final class AlbumDiscussionTest extends FunctionalTestCase
     public function testCommentPermalinkReturnsFromPasswordPromptToTheCommentPage(): void
     {
         $photo = $this->photo(2, 'album-password');
+        Capsule::table('cms_album_files')->where('id', $photo)->update(['description' => "Photo caption\nDetails"]);
         $viewer = FunctionalUserFactory::create();
         $cookies = $this->actingAs($viewer);
         $perPage = $viewer->config->kmess;
@@ -120,6 +121,9 @@ final class AlbumDiscussionTest extends FunctionalTestCase
         self::assertSame($url . '?page=2#comment-' . $comment, $this->handleRequest($permalink, cookies: $cookies)->headers->get('Location'));
         $page = $this->handleRequest($url . '?page=2', cookies: $cookies);
         self::assertStringContainsString('id="comment-' . $comment . '"', (string) $page->getContent());
+        $fragment = $this->handleRequest($url . '?page=2', server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'], cookies: $cookies);
+        self::assertSame(200, $fragment->getStatusCode());
+        self::assertStringContainsString('<title>Photo caption', (string) $fragment->getContent());
 
         $otherComment = $this->comment($viewer->id);
         self::assertSame(404, $this->handleRequest($url . '/comments/comment/' . $otherComment, cookies: $cookies)->getStatusCode());
@@ -197,7 +201,6 @@ final class AlbumDiscussionTest extends FunctionalTestCase
             'album_id' => $albumId,
             'img_name' => 'photo.jpg',
             'tmb_name' => 'photo_tmb.jpg',
-            'access'   => $access,
         ]);
     }
 
