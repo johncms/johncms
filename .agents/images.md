@@ -103,6 +103,15 @@ the path from the query string, and one of them could be talked into reading any
 disk with `../`. Where a name is unavoidable (a screenshot inside a directory), run it through
 `basename()` *and* check the resolved `realpath()` still starts with the directory it must be in.
 
+### Album previews
+
+Use `ThumbnailGenerator::fromDisk()` for album photos. It identifies a stored source by
+disk name, path and modification time. A cache hit avoids downloading the source to a
+temporary file. The album route serves 320 × 240 and 640 × 480 cropped frames, a 1280 × 1280
+fit and the original. It checks album access before considering the ETag and sends
+`Cache-Control: private, no-cache` so a previously known URL is revalidated after access
+changes. Media routes skip visit tracking and do not count views or downloads.
+
 ## Traps of the library
 
 Relevant when editing `InterventionImageProcessor`, and only there:

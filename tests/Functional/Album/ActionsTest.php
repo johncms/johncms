@@ -72,7 +72,12 @@ final class ActionsTest extends FunctionalTestCase
         foreach (['cms_album_views', 'cms_album_downloads', 'cms_album_votes'] as $table) {
             Fixture::insert($table, ['file_id' => $photo, 'user_id' => $owner->id]);
         }
-        Fixture::insert('comments', ['subject_type' => 'album', 'subject_id' => $photo, 'user_id' => $owner->id]);
+        Fixture::insert('comments', [
+            'subject_type' => 'album',
+            'subject_id'   => $photo,
+            'user_id'      => $owner->id,
+            'created_at'   => gmdate('Y-m-d H:i:s'),
+        ]);
         $cookies = $this->actingAs($owner);
         $albumUrl = '/album/' . $album;
         $photoAction = '/album/photo/' . $photo . '/delete';

@@ -199,6 +199,24 @@ Each area has a small class owning its directory, so a path is spelled out once:
 
 Add one when a new area needs files; do not spread `UPLOAD_PATH . '…'` through use cases again.
 
+## Album image storage and upgrade
+
+The album module keeps its own rows in `cms_album_files`. New uploads use the private
+`albums` disk, with unique names and dimensions recorded on the row. A null `disk` identifies
+a legacy image on the default disk. Configure S3 with a separate bucket whose public
+access is blocked and leave its base URL empty.
+
+Serve these images only through the album route, which checks access to the parent album.
+The image can be opened from the older location during an upgrade. A missing source
+triggers one reread of the record so a request can follow a concurrent disk switch.
+
+Run `album:migrate-files` after the database upgrade. It copies each legacy record, switches
+the record only after verifying the copy, then removes old files that no legacy record
+still references. `tmb_name` marks pending cleanup during this process. A missing original
+can be recovered from its legacy thumbnail. Old direct public URLs continue working until
+their copies are removed. The task reports unreferenced files and removes those only with
+`--delete-orphans`. System diagnostics shows pending records and cleanup.
+
 ## The downloads module stays on the filesystem
 
 It works with real directories on purpose, and that is not a debt to pay off. Its categories

@@ -28,6 +28,8 @@ interface AlbumRepositoryInterface
      */
     public function findById(int $albumId): ?Album;
 
+    public function lockById(int $albumId): ?Album;
+
     /**
      * Get the albums owned by a user except the given one, ordered by sort
      * (used as the target list when moving a photo to another album).

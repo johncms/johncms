@@ -7,6 +7,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:29
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:41
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:62
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:26
 msgid "Photo albums"
 msgstr ""
 
@@ -61,6 +62,42 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:81
 msgid "User albums"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
+msgid "Photos moved"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:44
+msgid "Previews used in place of originals"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:45
+msgid "Photos without files"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:46
+msgid "File operations failed"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:47
+msgid "Old copies removed"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
+msgid "Unreferenced files deleted"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
+msgid "Unreferenced files found"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
+msgid "Move album photos to private storage"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
+msgid "Moves the photos and removes old public copies that are no longer referenced."
 msgstr ""
 
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:38
@@ -119,6 +156,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:29
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:36
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:54
+#: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:63
 msgid "Wrong data"
 msgstr ""
 
@@ -233,6 +271,24 @@ msgid "%d photo in public albums"
 msgid_plural "%d photos in public albums"
 msgstr[0] ""
 
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:25
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:37
+msgid "Album photo storage"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:38
+#, php-format
+msgid "%d legacy photos, %d pending cleanups"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:42
+msgid "All existing files referenced by albums have left the public directory."
+msgstr ""
+
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:43
+msgid "Run the album file migration. Existing public photo URLs can still be opened."
+msgstr ""
+
 #: modules/johncms/album/src/Application/Services/PhotoPresenter.php:71
 #: modules/johncms/album/templates/public/components/photo-tile.twig:6
 #, php-format
@@ -269,8 +325,12 @@ msgstr ""
 msgid "The album already exists"
 msgstr ""
 
-#: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:37
+#: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:43
 msgid "The weight of the file exceeds"
+msgstr ""
+
+#: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:88
+msgid "The photo could not be uploaded."
 msgstr ""
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:43
@@ -305,91 +365,91 @@ msgstr ""
 msgid "Unread Comments"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:60
+#: modules/johncms/album/src/Install/Installer.php:57
 msgid "Nature"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:61
+#: modules/johncms/album/src/Install/Installer.php:58
 msgid "Landscapes and nature views"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:65
+#: modules/johncms/album/src/Install/Installer.php:62
 msgid "A mountain lake surrounded by peaks"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:66
+#: modules/johncms/album/src/Install/Installer.php:63
 msgid "A tiny bird chick in the grass"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:72
+#: modules/johncms/album/src/Install/Installer.php:69
 msgid "Animals"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:73
+#: modules/johncms/album/src/Install/Installer.php:70
 msgid "Photos of animals and insects"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:77
+#: modules/johncms/album/src/Install/Installer.php:74
 msgid "A bright rooster in close-up"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:78
+#: modules/johncms/album/src/Install/Installer.php:75
 msgid "A red squirrel on a tree branch"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:84
+#: modules/johncms/album/src/Install/Installer.php:81
 msgid "My photos"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:85
+#: modules/johncms/album/src/Install/Installer.php:82
 msgid "A personal collection of favorite shots"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:89
+#: modules/johncms/album/src/Install/Installer.php:86
 msgid "A butterfly on a flower"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:90
+#: modules/johncms/album/src/Install/Installer.php:87
 msgid "A grasshopper on a plant"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:96
+#: modules/johncms/album/src/Install/Installer.php:93
 msgid "Private album"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:97
+#: modules/johncms/album/src/Install/Installer.php:94
 msgid "A private album visible to its owner only"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:101
+#: modules/johncms/album/src/Install/Installer.php:98
 msgid "A shot from a private album"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:107
+#: modules/johncms/album/src/Install/Installer.php:104
 msgid "Password-protected album"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:108
+#: modules/johncms/album/src/Install/Installer.php:105
 msgid "An album protected by a password (password: demo)"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:112
+#: modules/johncms/album/src/Install/Installer.php:109
 msgid "A password-protected photo"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:222
+#: modules/johncms/album/src/Install/Installer.php:204
 msgid "A beautiful lake, such an atmospheric shot!"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:223
+#: modules/johncms/album/src/Install/Installer.php:205
 msgid "I would love to visit this place."
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:224
+#: modules/johncms/album/src/Install/Installer.php:206
 msgid "Great shot of the squirrel!"
 msgstr ""
 
-#: modules/johncms/album/src/Install/Installer.php:225
+#: modules/johncms/album/src/Install/Installer.php:207
 msgid "A lovely butterfly."
 msgstr ""
 

@@ -9,37 +9,31 @@ use Johncms\Modules\Album\Application\Exceptions\AlbumPhotoFileMissingException;
 use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
-use Johncms\Storage\StorageRegistryInterface;
 use Johncms\Storage\StorageException;
 use Johncms\Storage\StorageInterface;
+use Johncms\Storage\StorageRegistryInterface;
 
-/**
- * Where the pictures of the albums live.
- *
- * The names of the two files of a photo are columns of the row (`img_name`, `tmb_name`); the
- * directory they sit in is the one thing the module decides, and it used to be spelled out in
- * six use cases at once.
- */
+/** Resolves album images on the legacy or private disk while the photos are being migrated. */
 final readonly class AlbumPhotoStorage implements AlbumPhotoStorageInterface
 {
     public function __construct(
         private StorageInterface $storage,
+        private StorageInterface $privateDisk,
         private StorageRegistryInterface $disks,
         private AlbumPhotoRepositoryInterface $photos,
     ) {
     }
 
-    /**
-     * Path of one file of a photo on the disk.
-     *
-     * Public because a picture is copied to the profile from here, and a copy needs the address
-     * of both sides.
-     */
-    public function path(int $userId, string $name): string
+    private function path(int $userId, string $name): string
     {
         // The name comes out of the database, and it ends up in a path: an old row with a
         // directory separator in it must not be able to reach outside the album.
-        return 'users/album/' . $userId . '/' . basename($name);
+        $baseName = basename(str_replace('\\', '/', $name));
+        if ($baseName === '' || $baseName === '.' || $baseName === '..') {
+            throw new StorageException('Invalid album file name.');
+        }
+
+        return 'users/album/' . $userId . '/' . $baseName;
     }
 
     public function withPhotoSource(AlbumPhoto $photo, callable $read): mixed
@@ -68,11 +62,15 @@ final readonly class AlbumPhotoStorage implements AlbumPhotoStorageInterface
     private function read(AlbumPhoto $photo, callable $read): mixed
     {
         $diskName = $photo->disk ?? $this->disks->defaultName();
-        $disk = $this->disks->disk($diskName);
-        $path = $this->path($photo->user_id, $photo->img_name);
-        if ($photo->img_name === '' || ! $disk->exists($path)) {
-            throw new AlbumPhotoFileMissingException();
+        $disk = $this->disk($photo->disk);
+        $name = $photo->img_name;
+        if (! $this->exists($photo->user_id, $name, $photo->disk)) {
+            if ($photo->disk !== null || ! $this->exists($photo->user_id, $photo->tmb_name)) {
+                throw new AlbumPhotoFileMissingException();
+            }
+            $name = $photo->tmb_name;
         }
+        $path = $this->path($photo->user_id, $name);
 
         try {
             return $read($disk, $diskName, $path);
@@ -85,41 +83,63 @@ final readonly class AlbumPhotoStorage implements AlbumPhotoStorageInterface
         }
     }
 
-    public function exists(int $userId, string $name): bool
+    public function exists(int $userId, string $name, ?string $disk = null): bool
     {
-        return $name !== '' && $this->storage->exists($this->path($userId, $name));
+        return $name !== '' && $this->disk($disk)->exists($this->path($userId, $name));
     }
 
-    public function withLocalCopy(int $userId, string $name, callable $handle): mixed
+    public function store(int $userId, string $name, callable $generate, ?string $disk = null): void
     {
-        return $this->storage->withLocalCopy($this->path($userId, $name), $handle);
+        $this->disk($disk)->storeGenerated($this->path($userId, $name), $generate);
     }
 
-    /**
-     * Address of the picture, or an empty string when the file is missing — a row whose file
-     * somebody deleted by hand is a state the album has always tolerated.
-     */
-    public function url(int $userId, string $name): string
+    public function delete(int $userId, string $name, ?string $disk = null): void
     {
-        return $this->exists($userId, $name) ? $this->storage->url($this->path($userId, $name)) : '';
-    }
-
-    /**
-     * @param callable(string): void $generate Writes the picture to the path it is given.
-     * @throws StorageException
-     * @throws \Throwable Whatever the handler throws.
-     */
-    public function store(int $userId, string $name, callable $generate): void
-    {
-        $this->storage->storeGenerated($this->path($userId, $name), $generate);
-    }
-
-    public function delete(int $userId, string $name): void
-    {
-        if ($name === '') {
-            return;
+        if ($name !== '') {
+            $this->disk($disk)->delete($this->path($userId, $name));
         }
+    }
 
-        $this->storage->delete($this->path($userId, $name));
+    public function copyFromLegacy(int $userId, string $source, string $destination): array
+    {
+        $target = $this->path($userId, $destination);
+
+        return $this->storage->withLocalCopy($this->path($userId, $source), function (string $local) use ($target): array {
+            $size = filesize($local);
+            if ($size === false) {
+                throw new StorageException('Could not read the size of the old album image.');
+            }
+
+            $this->privateDisk->storeFile($target, $local);
+            if ($this->privateDisk->size($target) !== $size) {
+                throw new StorageException('The copied album image size differs from its source.');
+            }
+
+            $dimensions = @getimagesize($local);
+
+            return $dimensions === false ? [null, null] : [$dimensions[0], $dimensions[1]];
+        });
+    }
+
+    public function legacyFiles(): iterable
+    {
+        foreach ($this->storage->directories('users/album') as $directory) {
+            $ownerId = basename($directory);
+            if (! ctype_digit($ownerId) || (string) (int) $ownerId !== $ownerId) {
+                continue;
+            }
+            foreach ($this->storage->files($directory) as $path) {
+                yield ['owner' => (int) $ownerId, 'name' => basename($path), 'path' => $path];
+            }
+        }
+    }
+
+    private function disk(?string $disk): StorageInterface
+    {
+        return match ($disk) {
+            null               => $this->storage,
+            self::PRIVATE_DISK => $this->privateDisk,
+            default            => $this->disks->disk($disk),
+        };
     }
 }

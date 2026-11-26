@@ -12,6 +12,8 @@ use Johncms\Modules\Album\Infrastructure\Persistence\Repository\EloquentAlbumPho
 use Johncms\Modules\Album\Infrastructure\Persistence\Repository\EloquentAlbumRepository;
 use Johncms\Modules\Album\Infrastructure\Persistence\Repository\EloquentAlbumVoteRepository;
 use Johncms\Modules\Album\Infrastructure\Storage\AlbumPhotoStorage;
+use Johncms\Storage\StorageInterface;
+use Johncms\Storage\StorageRegistryInterface;
 
 return static function (ContainerConfigurator $container): void {
     $services = $container->services();
@@ -42,7 +44,13 @@ return static function (ContainerConfigurator $container): void {
     // model, a legacy service, an installer. A private definition is inlined into its
     // consumers when the container is compiled and then no longer answers to a name, so
     // asking for it takes the page down; public keeps it in the container.
-    $services->set(AlbumPhotoStorage::class)->autowire()->public();
+    $services->set('johncms.album.storage', StorageInterface::class)
+        ->factory([service(StorageRegistryInterface::class), 'disk'])
+        ->args([AlbumPhotoStorageInterface::PRIVATE_DISK]);
+    $services->set(AlbumPhotoStorage::class)
+        ->autowire()
+        ->arg('$privateDisk', service('johncms.album.storage'))
+        ->public();
     $services->alias(AlbumPhotoStorageInterface::class, AlbumPhotoStorage::class);
 
     $services->set(AlbumRepositoryInterface::class, EloquentAlbumRepository::class)->public();

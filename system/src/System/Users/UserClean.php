@@ -13,10 +13,15 @@ declare(strict_types=1);
 namespace Johncms\System\Users;
 
 use Johncms\Auth\AuthTables;
+use Johncms\Cache\CacheInterface;
 use Johncms\Comments\Application\CommentsService;
+use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploads;
+use Johncms\Storage\StorageException;
 use Johncms\Storage\StorageInterface;
+use Johncms\Storage\StorageRegistryInterface;
 use PDO;
+use Psr\Log\LoggerInterface;
 
 class UserClean
 {
@@ -29,6 +34,10 @@ class UserClean
         PDO $db,
         private CommentsService $comments,
         private EditorUploads $editorUploads,
+        private StorageRegistryInterface $disks,
+        private TransactionManagerInterface $transactions,
+        private CacheInterface $cache,
+        private LoggerInterface $logger,
     ) {
         $this->db = $db;
     }
@@ -57,10 +66,31 @@ class UserClean
      */
     public function removeAlbum(int $cleanId): void
     {
-        // Удаляем папку с файлами картинок
-        di(StorageInterface::class)->deleteDirectory('users/album/' . $cleanId);
+        $this->transactions->run(function () use ($cleanId): void {
+            $diskNames = $this->db->query(
+                'SELECT DISTINCT disk FROM cms_album_files WHERE disk IS NOT NULL AND user_id = ' . $cleanId
+            )->fetchAll(PDO::FETCH_COLUMN);
+            $diskNames = array_unique([$this->disks->defaultName(), 'albums', ...$diskNames]);
+            $this->removeAlbumRecords($cleanId);
 
-        // Чистим таблицы
+            $this->transactions->afterCommit(function () use ($cleanId, $diskNames): void {
+                foreach ($diskNames as $diskName) {
+                    try {
+                        $this->disks->disk($diskName)->deleteDirectory('users/album/' . $cleanId);
+                    } catch (StorageException $exception) {
+                        $this->logger->error('Could not remove an account’s album files.', [
+                            'user_id'   => $cleanId,
+                            'exception' => $exception,
+                        ]);
+                    }
+                }
+                $this->cache->invalidateTags('counters');
+            });
+        });
+    }
+
+    private function removeAlbumRecords(int $cleanId): void
+    {
         $photoIds = array_map('intval', $this->db->query("SELECT `id` FROM `cms_album_files` WHERE `user_id` = '" . $cleanId . "'")->fetchAll(PDO::FETCH_COLUMN));
         // The comments of the photos are the comments of the core, of the kind the album declares.
         $this->comments->deleteForSubjects('album', $photoIds);

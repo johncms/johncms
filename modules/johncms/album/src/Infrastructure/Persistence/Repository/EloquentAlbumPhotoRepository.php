@@ -11,6 +11,7 @@ use Illuminate\Database\Query\JoinClause;
 use Illuminate\Database\UniqueConstraintViolationException;
 use Johncms\Database\Query\DailyCounts;
 use Johncms\Modules\Album\Application\Comments\AlbumCommentSubject;
+use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\Modules\Album\Domain\Enums\TopFilter;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
@@ -42,7 +43,10 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         string $tmbName,
         string $description,
         int $time,
-        int $access
+        int $access,
+        ?string $disk = null,
+        ?int $width = null,
+        ?int $height = null,
     ): AlbumPhoto {
         $photo = new AlbumPhoto();
         $photo->album_id = $albumId;
@@ -52,6 +56,9 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         $photo->description = $description;
         $photo->time = $time;
         $photo->access = $access;
+        $photo->disk = $disk;
+        $photo->width = $width;
+        $photo->height = $height;
         $photo->save();
 
         return $photo;
@@ -76,14 +83,64 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
         Capsule::table('cms_album_views')->whereIn('file_id', $photoIds)->delete();
     }
 
-    public function fileIsReferenced(int $ownerId, string $name): bool
+    public function fileIsReferenced(int $ownerId, string $name, ?string $disk = null): bool
     {
         return AlbumPhoto::query()
             ->where('user_id', $ownerId)
+            ->where('disk', $disk)
             ->where(static function (Builder $photo) use ($name): void {
                 $photo->where('img_name', $name)->orWhere('tmb_name', $name);
             })
             ->exists();
+    }
+
+    public function legacyPhotos(bool $alreadyMoved): iterable
+    {
+        return $this->legacyQuery($alreadyMoved)->lazyById(100);
+    }
+
+    public function countLegacyPhotos(bool $alreadyMoved): int
+    {
+        return $this->legacyQuery($alreadyMoved)->count();
+    }
+
+    /** @return Builder<AlbumPhoto> */
+    private function legacyQuery(bool $alreadyMoved): Builder
+    {
+        $query = AlbumPhoto::query();
+        if ($alreadyMoved) {
+            $query->whereNotNull('disk')->where('tmb_name', '<>', '');
+        } else {
+            $query->whereNull('disk');
+        }
+
+        return $query;
+    }
+
+    public function markMigrated(AlbumPhoto $photo, string $name, string $marker, ?int $width, ?int $height): bool
+    {
+        return AlbumPhoto::query()
+            ->whereKey($photo->id)
+            ->whereNull('disk')
+            ->where('img_name', $photo->img_name)
+            ->where('tmb_name', $photo->tmb_name)
+            ->update([
+                'disk'     => AlbumPhotoStorageInterface::PRIVATE_DISK,
+                'img_name' => $name,
+                'tmb_name' => $marker,
+                'width'    => $width,
+                'height'   => $height,
+            ]) === 1;
+    }
+
+    public function clearMigrationMarker(AlbumPhoto $photo): void
+    {
+        AlbumPhoto::query()
+            ->whereKey($photo->id)
+            ->where('disk', $photo->disk)
+            ->where('img_name', $photo->img_name)
+            ->where('tmb_name', $photo->tmb_name)
+            ->update(['tmb_name' => '']);
     }
 
     public function lockById(int $photoId): ?AlbumPhoto

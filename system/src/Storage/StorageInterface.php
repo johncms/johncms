@@ -120,6 +120,9 @@ interface StorageInterface
      */
     public function files(string $directory): array;
 
+    /** @return list<string> Paths of the immediate subdirectories. */
+    public function directories(string $directory): array;
+
     /**
      * Copy a file to another path of the same disk, replacing whatever is there.
      *

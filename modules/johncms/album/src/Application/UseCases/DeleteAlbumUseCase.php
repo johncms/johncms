@@ -20,8 +20,13 @@ final readonly class DeleteAlbumUseCase
     public function execute(Album $album): void
     {
         $this->transactions->run(function () use ($album): void {
-            $this->deletePhotos->forAlbum($album->id);
-            $this->albums->delete($album);
+            $locked = $this->albums->lockById($album->id);
+            if ($locked === null) {
+                return;
+            }
+
+            $this->deletePhotos->forAlbum($locked->id);
+            $this->albums->delete($locked);
         });
     }
 }

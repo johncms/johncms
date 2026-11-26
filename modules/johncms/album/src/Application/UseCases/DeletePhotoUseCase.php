@@ -11,6 +11,7 @@ use Johncms\Modules\Album\Application\Services\RecentPublicPhotos;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 use Johncms\Modules\Album\Domain\Repository\AlbumVoteRepositoryInterface;
+use Johncms\Modules\Album\Application\Services\AlbumFileMigration;
 use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 use Johncms\Storage\StorageException;
 use Psr\Log\LoggerInterface;
@@ -67,19 +68,37 @@ final readonly class DeletePhotoUseCase
     private function deleteFiles(array $photos): void
     {
         foreach ($photos as $photo) {
-            foreach (array_unique([$photo->img_name, $photo->tmb_name]) as $name) {
-                if ($name === '' || $this->photoRepository->fileIsReferenced($photo->user_id, $name)) {
-                    continue;
+            $this->deleteFile($photo, $photo->img_name, $photo->disk);
+            if ($photo->disk === null) {
+                $this->deleteFile($photo, $photo->tmb_name, null);
+                $original = $photo->img_name !== '' ? $photo->img_name : $photo->tmb_name;
+                if ($original !== '') {
+                    $copy = AlbumFileMigration::migratedName($photo->id, $original);
+                    $this->deleteFile($photo, $copy, AlbumPhotoStorageInterface::PRIVATE_DISK);
                 }
-                try {
-                    $this->storage->delete($photo->user_id, $name);
-                } catch (StorageException $exception) {
-                    $this->logger->error('Album photo file could not be removed.', [
-                        'photo_id'   => $photo->id,
-                        'exception' => $exception,
-                    ]);
+            } elseif ($photo->tmb_name !== '') {
+                $prefix = $photo->id . '-';
+                if (str_starts_with($photo->img_name, $prefix)) {
+                    $this->deleteFile($photo, substr($photo->img_name, strlen($prefix)), null);
                 }
+                $this->deleteFile($photo, $photo->tmb_name, null);
             }
+        }
+    }
+
+    private function deleteFile(AlbumPhoto $photo, string $name, ?string $disk): void
+    {
+        if ($name === '' || $this->photoRepository->fileIsReferenced($photo->user_id, $name, $disk)) {
+            return;
+        }
+
+        try {
+            $this->storage->delete($photo->user_id, $name, $disk);
+        } catch (StorageException $exception) {
+            $this->logger->error('Album photo file could not be removed.', [
+                'photo_id'  => $photo->id,
+                'exception' => $exception,
+            ]);
         }
     }
 }

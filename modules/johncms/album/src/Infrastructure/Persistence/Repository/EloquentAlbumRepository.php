@@ -40,6 +40,14 @@ final class EloquentAlbumRepository implements AlbumRepositoryInterface
         return Album::query()->find($albumId);
     }
 
+    public function lockById(int $albumId): ?Album
+    {
+        $query = Album::query();
+        $query->whereKey($albumId)->lockForUpdate();
+
+        return $query->first();
+    }
+
     public function getUserAlbumsExcept(int $userId, int $excludeAlbumId): Collection
     {
         return Album::query()

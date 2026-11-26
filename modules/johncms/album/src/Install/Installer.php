@@ -15,16 +15,13 @@ namespace Johncms\Modules\Album\Install;
 use Gettext\TranslatorFunctions;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Auth\Password\PasswordHasherInterface;
-use Johncms\Image\ImageProcessorInterface;
 use Johncms\Modules\Album\Infrastructure\Storage\AlbumPhotoStorage;
+use Johncms\Modules\Album\Application\Services\AlbumPhotoStorageInterface;
 use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\System\i18n\Translator;
-use Throwable;
 
 class Installer extends \Johncms\Modules\Installer
 {
-    private const THUMB_WIDTH = 400;
-    private const THUMB_HEIGHT = 300;
     public function uninstall(): void
     {
     }
@@ -132,11 +129,11 @@ class Installer extends \Johncms\Modules\Installer
             foreach ($album['photos'] as $photo) {
                 $fileTime = $now + $fileSeq++;
                 $imgName = 'img_' . $fileTime . '.jpg';
-                $tmbName = 'tmb_' . $fileTime . '.jpg';
 
                 $sourcePath = $demoSource . DS . $photo['file'];
-                if (is_file($sourcePath)) {
-                    $this->copyDemoPhoto($sourcePath, $ownerId, $imgName, $tmbName);
+                $dimensions = is_file($sourcePath) ? getimagesize($sourcePath) : false;
+                if ($dimensions !== false) {
+                    $this->copyDemoPhoto($sourcePath, $ownerId, $imgName);
                 }
 
                 Capsule::table('cms_album_files')->insert([
@@ -145,7 +142,10 @@ class Installer extends \Johncms\Modules\Installer
                     'album_id'        => $album['id'],
                     'description'     => $photo['description'],
                     'img_name'        => $imgName,
-                    'tmb_name'        => $tmbName,
+                    'tmb_name'        => '',
+                    'disk'            => AlbumPhotoStorageInterface::PRIVATE_DISK,
+                    'width'           => $dimensions[0] ?? null,
+                    'height'          => $dimensions[1] ?? null,
                     'time'            => $fileTime,
                     'comments'        => 1,
                     'comm_count'      => 0,
@@ -180,33 +180,15 @@ class Installer extends \Johncms\Modules\Installer
      * mirroring the runtime upload flow. Falls back to the original image if
      * thumbnail generation is unavailable.
      */
-    private function copyDemoPhoto(string $sourcePath, int $ownerId, string $imgName, string $tmbName): void
+    private function copyDemoPhoto(string $source, int $ownerId, string $name): void
     {
         $photos = di(AlbumPhotoStorage::class);
-
-        if (! $photos->exists($ownerId, $imgName)) {
-            $photos->store($ownerId, $imgName, static function (string $target) use ($sourcePath): void {
-                copy($sourcePath, $target);
-            });
+        $disk = AlbumPhotoStorageInterface::PRIVATE_DISK;
+        if (! $photos->exists($ownerId, $name, $disk)) {
+            $photos->store($ownerId, $name, static function (string $target) use ($source): void {
+                copy($source, $target);
+            }, $disk);
         }
-
-        if ($photos->exists($ownerId, $tmbName)) {
-            return;
-        }
-
-        $photos->store($ownerId, $tmbName, static function (string $target) use ($sourcePath): void {
-            try {
-                di(ImageProcessorInterface::class)->saveBlurredThumbnail(
-                    $sourcePath,
-                    $target,
-                    self::THUMB_WIDTH,
-                    self::THUMB_HEIGHT
-                );
-            } catch (Throwable) {
-                // Thumbnail generation is best-effort; fall back to the full-size image.
-                copy($sourcePath, $target);
-            }
-        });
     }
 
     /**

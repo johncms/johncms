@@ -35,7 +35,10 @@ interface AlbumPhotoRepositoryInterface
         string $tmbName,
         string $description,
         int $time,
-        int $access
+        int $access,
+        ?string $disk = null,
+        ?int $width = null,
+        ?int $height = null,
     ): AlbumPhoto;
 
     /**
@@ -51,7 +54,16 @@ interface AlbumPhotoRepositoryInterface
     /** @param list<int> $photoIds */
     public function deleteInteractions(array $photoIds): void;
 
-    public function fileIsReferenced(int $ownerId, string $name): bool;
+    public function fileIsReferenced(int $ownerId, string $name, ?string $disk = null): bool;
+
+    /** @return iterable<AlbumPhoto> */
+    public function legacyPhotos(bool $alreadyMoved): iterable;
+
+    public function countLegacyPhotos(bool $alreadyMoved): int;
+
+    public function markMigrated(AlbumPhoto $photo, string $name, string $marker, ?int $width, ?int $height): bool;
+
+    public function clearMigrationMarker(AlbumPhoto $photo): void;
 
     public function lockById(int $photoId): ?AlbumPhoto;
 

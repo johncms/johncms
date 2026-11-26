@@ -40,6 +40,12 @@ return [
         //       ],
         //   ],
         'disks' => [
+            // For S3 use a separate private bucket with public access blocked and no base URL.
+            'albums' => [
+                'driver'     => 'local',
+                'root'       => DATA_PATH . 'album-photos',
+                'visibility' => 'private',
+            ],
             'local' => [
                 'driver' => 'local',
 

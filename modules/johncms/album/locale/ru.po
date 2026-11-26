@@ -725,3 +725,45 @@ msgstr "Создайте ещё один альбом, чтобы перенес
 
 msgid "Preview"
 msgstr "Предпросмотр"
+
+msgid "Move album photos to private storage"
+msgstr "Перенести фотографии альбомов в приватное хранилище"
+
+msgid "Moves the photos and removes old public copies that are no longer referenced."
+msgstr "Переносит фотографии и удаляет прежние публичные копии, на которые больше нет ссылок в базе."
+
+msgid "Photos moved"
+msgstr "Фотографий перенесено"
+
+msgid "Previews used in place of originals"
+msgstr "Миниатюр перенесено вместо оригиналов"
+
+msgid "Photos without files"
+msgstr "Фотографий без файлов"
+
+msgid "File operations failed"
+msgstr "Ошибок при работе с файлами"
+
+msgid "Old copies removed"
+msgstr "Прежних копий удалено"
+
+msgid "Unreferenced files deleted"
+msgstr "Удалены файлы без ссылок в базе"
+
+msgid "Unreferenced files found"
+msgstr "Найдены файлы без ссылок в базе"
+
+msgid "Album photo storage"
+msgstr "Хранилище фотографий альбомов"
+
+msgid "%d legacy photos, %d pending cleanups"
+msgstr "Фотографий в старом хранилище: %d. Копий ожидают удаления: %d."
+
+msgid "All existing files referenced by albums have left the public directory."
+msgstr "Все существующие файлы альбомов перенесены из публичной папки."
+
+msgid "Run the album file migration. Existing public photo URLs can still be opened."
+msgstr "Запустите перенос файлов альбомов. Старые публичные ссылки на фотографии ещё доступны."
+
+msgid "The photo could not be uploaded."
+msgstr "Не удалось загрузить фотографию."

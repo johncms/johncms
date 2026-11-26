@@ -132,6 +132,20 @@ final readonly class FlysystemStorage implements StorageInterface
         });
     }
 
+    public function directories(string $directory): array
+    {
+        return $this->guard(function () use ($directory): array {
+            $directories = [];
+            foreach ($this->filesystem->listContents($directory, false) as $item) {
+                if ($item->isDir()) {
+                    $directories[] = $item->path();
+                }
+            }
+
+            return $directories;
+        });
+    }
+
     public function copy(string $from, string $to): void
     {
         $this->write($to, fn() => $this->filesystem->copy($from, $to, ['visibility' => $this->visibility]));
