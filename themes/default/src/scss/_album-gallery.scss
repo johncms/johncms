@@ -231,3 +231,41 @@
   fieldset .form-check + .form-check { margin-block-start: .375rem; }
   &__preview { max-inline-size: 100%; max-block-size: 14rem; border-radius: .5rem; object-fit: contain; }
 }
+
+// The password prompt of a protected album: a narrow centred card naming the album and its owner.
+.site-album-lock {
+  display: grid;
+  justify-items: center;
+  gap: .75rem;
+  max-inline-size: 26rem;
+  margin: 2rem auto;
+  padding: 2rem 1.5rem 1.75rem;
+  border: 1px solid var(--border);
+  border-radius: .875rem;
+  background: var(--bg-elev);
+  text-align: center;
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    inline-size: 3.5rem;
+    block-size: 3.5rem;
+    border-radius: 50%;
+    background: var(--bg-inset);
+    color: var(--accent);
+  }
+  &__title { margin: .25rem 0 0; font-size: 1.5rem; font-weight: 750; letter-spacing: -.01em; overflow-wrap: anywhere; }
+  &__owner {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    color: var(--fg-muted);
+    font-size: .875rem;
+    text-decoration: none;
+    img { border-radius: 50%; object-fit: cover; }
+    &:hover, &:focus-visible { color: var(--accent); }
+  }
+  &__text { margin: 0; color: var(--fg-muted); font-size: .875rem; }
+  &__form { display: grid; gap: .625rem; inline-size: 100%; margin-block-start: .5rem; text-align: start; }
+  &__form .btn { display: inline-flex; justify-content: center; align-items: center; gap: .375rem; }
+}

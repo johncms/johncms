@@ -89,8 +89,8 @@
       'With Password' => 'По паролю',
       'Only for me' => 'Только для меня',
       'Delete' => 'Удалить',
-      'You must type a password to view this album' => 'Для доступа к данному альбому, необходимо ввести пароль',
-      'Enter' => 'Войти',
+      'The owner has protected this album with a password. Enter it to see the photos.' => 'Владелец закрыл альбом паролем. Введите его, чтобы увидеть фотографии.',
+      'Open the album' => 'Открыть альбом',
       'New Photos' => 'Новые фото',
       'New Comments' => 'Новые комментарии',
       'My Album' => 'Мой альбом',
@@ -217,6 +217,7 @@
         2 => 'Ещё %d фото',
         3 => 'Ещё %d фото',
       ),
+      'Albums of %s' => 'Альбомы участника %s',
     ),
   ),
 );

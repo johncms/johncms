@@ -28,6 +28,7 @@ final readonly class ShowPhotoController
 {
     public function __construct(
         private NavChain $navChain,
+        private AlbumPasswordPage $passwordPage,
         private CurrentUser $currentUser,
         private GetPhotoViewUseCase $useCase,
         private AlbumMessages $messages,
@@ -71,7 +72,7 @@ final readonly class ShowPhotoController
                 __('Album List'),
             );
         } catch (AlbumPasswordRequiredException $e) {
-            return $this->renderPasswordForm($url, $e);
+            return $this->passwordPage->render($e, $url);
         }
 
         if ($commentId > 0) {
@@ -121,30 +122,6 @@ final readonly class ShowPhotoController
                 'previous_image'  => $result->previousId !== null ? AlbumImages::url($result->previousId, AlbumImageVariant::Fit) : '',
                 'next_image'      => $result->nextId !== null ? AlbumImages::url($result->nextId, AlbumImageVariant::Fit) : '',
             ]
-        );
-    }
-
-    private function renderPasswordForm(string $url, AlbumPasswordRequiredException $e): ViewResponse
-    {
-        $title = __('Albums');
-        return new ViewResponse(
-            '@album/public/enter-password.twig',
-            [
-                'title'         => $title,
-                'page_title'    => $title,
-                'action_url'    => $url,
-                'back_url'      => '/album/user/' . $e->ownerId,
-                'error_message' => match (true) {
-                    $e->retryAfter > 0    => __('Too many attempts. Try again later.'),
-                    $e->incorrectPassword => __('Incorrect Password'),
-                    default              => '',
-                },
-            ],
-            match (true) {
-                $e->retryAfter > 0    => Response::HTTP_TOO_MANY_REQUESTS,
-                $e->incorrectPassword => Response::HTTP_UNPROCESSABLE_ENTITY,
-                default              => Response::HTTP_OK,
-            }
         );
     }
 

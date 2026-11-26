@@ -455,12 +455,12 @@ msgid "Delete"
 msgstr "Удалить"
 
 #: modules/album/templates/enter_password.phtml:31
-msgid "You must type a password to view this album"
-msgstr "Для доступа к данному альбому, необходимо ввести пароль"
+msgid "The owner has protected this album with a password. Enter it to see the photos."
+msgstr "Владелец закрыл альбом паролем. Введите его, чтобы увидеть фотографии."
 
 #: modules/album/templates/enter_password.phtml:39
-msgid "Enter"
-msgstr "Войти"
+msgid "Open the album"
+msgstr "Открыть альбом"
 
 #: modules/album/templates/index.phtml:22
 msgid "New Photos"
@@ -774,3 +774,6 @@ msgstr[0] "Ещё %d фото"
 msgstr[1] "Ещё %d фото"
 msgstr[2] "Ещё %d фото"
 msgstr[3] "Ещё %d фото"
+
+msgid "Albums of %s"
+msgstr "Альбомы участника %s"
