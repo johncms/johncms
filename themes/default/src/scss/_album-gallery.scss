@@ -100,8 +100,6 @@
 
   // An album stands on the page like a photo: the cover, then its title, counts and description.
   &--album { overflow: visible; }
-  &--album:hover .site-album-picture img { transform: none; }
-  &--album:hover .site-album-cover { transform: translateY(-2px); }
   &--album:focus-within .site-album-cover { outline: 2px solid var(--accent); outline-offset: 2px; }
   &--album &__body { gap: .25rem; padding: .625rem .125rem 0; }
   &--album &__caption { font-size: 1rem; font-weight: 650; }
@@ -127,10 +125,8 @@
 .site-album-cover {
   overflow: hidden;
   border-radius: .75rem;
-  transition: transform .2s ease;
 
   .site-album-picture { border-radius: 0; }
-  @media (prefers-reduced-motion: reduce) { transition: none; }
 }
 .site-album-cover--collage {
   display: grid;
@@ -161,11 +157,10 @@
   border: 1px solid var(--border);
   border-radius: .75rem;
   background: var(--bg-elev);
-  transition: border-color .12s, transform .2s ease;
+  transition: border-color .12s;
 
-  &:hover { border-color: var(--border-strong); transform: translateY(-2px); }
+  &:hover { border-color: var(--border-strong); }
   &:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
-  @media (prefers-reduced-motion: reduce) { transition: none; &:hover { transform: none; } }
 
   &__strip {
     display: grid;
