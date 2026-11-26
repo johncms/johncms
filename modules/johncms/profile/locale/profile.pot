@@ -210,7 +210,7 @@ msgid "Edit Profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:29
-#: modules/johncms/profile/templates/public/view.twig:241
+#: modules/johncms/profile/templates/public/view.twig:244
 msgid "IP History"
 msgstr ""
 
@@ -221,7 +221,8 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:210
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:224
 #: modules/johncms/profile/templates/public/karma.twig:21
-#: modules/johncms/profile/templates/public/view.twig:167
+#: modules/johncms/profile/templates/public/view.twig:169
+#: modules/johncms/profile/templates/public/view.twig:173
 msgid "Karma"
 msgstr ""
 
@@ -853,7 +854,7 @@ msgid "Comment"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:35
-#: modules/johncms/profile/templates/public/view.twig:188
+#: modules/johncms/profile/templates/public/view.twig:192
 msgid "Vote"
 msgstr ""
 
@@ -1120,34 +1121,34 @@ msgstr ""
 msgid "Collapse"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:201
-msgid "Open section"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:251
-msgid "Admin Notes"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:177
+#: modules/johncms/profile/templates/public/view.twig:179
 msgid "positive rating"
 msgid_plural "positive ratings"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:178
+#: modules/johncms/profile/templates/public/view.twig:180
 msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:181
+#: modules/johncms/profile/templates/public/view.twig:183
 msgid "Nobody has rated this member yet."
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:184
-msgid "vote"
-msgid_plural "votes"
+#: modules/johncms/profile/templates/public/view.twig:187
+msgid "vote in the last 24 hours"
+msgid_plural "votes in the last 24 hours"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:242
+#: modules/johncms/profile/templates/public/view.twig:204
+msgid "Open section"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:254
+msgid "Admin Notes"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:245
 msgid "%s address"
 msgid_plural "%s addresses"
 msgstr[0] ""

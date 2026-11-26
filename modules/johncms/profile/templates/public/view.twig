@@ -164,32 +164,35 @@
         </section>
 
         {% if karma_enabled %}
-            {% embed '@theme/components/content-card.twig' with {title: __('Karma'), icon: 'star', class: 'site-profile__karma', user: user} only %}
-                {% block body %}
-                    {% set total = user.karma_plus + user.karma_minus %}
-                    {% set positive_share = total > 0 ? (user.karma_plus * 100 / total)|round : 0 %}
-                    <div class="site-profile-karma{% if not total %} site-profile-karma--empty{% endif %}" style="--karma-positive: {{ positive_share }}%">
-                        <div class="site-profile-karma__ring"><span>{{ user.karma_points|format_number }}</span></div>
-                        <div class="site-profile-karma__body">
-                            {% if total %}
-                                <div class="site-profile-karma__ratio" aria-hidden="true"></div>
-                                <div class="site-profile-karma__votes">
-                                    <a href="{{ user.positive_url }}" class="site-profile-karma__vote site-profile-karma__vote--plus"><strong>+{{ user.karma_plus|format_number }}</strong> {{ n__('positive rating', 'positive ratings', user.karma_plus) }}</a>
-                                    <a href="{{ user.negative_url }}" class="site-profile-karma__vote site-profile-karma__vote--minus"><strong>&minus;{{ user.karma_minus|format_number }}</strong> {{ n__('negative rating', 'negative ratings', user.karma_minus) }}</a>
-                                </div>
-                            {% else %}
-                                <p class="mb-0 text-body-secondary">{{ __('Nobody has rated this member yet.') }}</p>
-                            {% endif %}
-                            {% if user.karma_new|default(0) %}
-                                <a class="small" href="{{ user.karma_new_url }}">+ {{ user.karma_new }} {{ n__('vote', 'votes', user.karma_new) }}</a>
-                            {% endif %}
-                        </div>
-                        {% if user.vote_url|default('') %}
-                            <a class="btn btn-primary btn-sm site-profile-karma__action" href="{{ user.vote_url }}">{{ __('Vote') }}</a>
+            {% set total = user.karma_plus + user.karma_minus %}
+            {% set positive_share = total > 0 ? (user.karma_plus * 100 / total)|round : 0 %}
+            <section class="card site-profile__karma" aria-label="{{ __('Karma') }}">
+                <div class="card-body site-profile-karma{% if not total %} site-profile-karma--empty{% endif %}" style="--karma-positive: {{ positive_share }}%">
+                    <div class="site-profile-karma__ring">
+                        <span class="site-profile-karma__points{% if user.karma_points < 0 %} site-profile-karma__points--negative{% endif %}">{{ user.karma_points|format_number }}</span>
+                        <span class="site-profile-karma__caption">{{ __('Karma') }}</span>
+                    </div>
+                    <div class="site-profile-karma__body">
+                        {% if total %}
+                            <div class="site-profile-karma__ratio" aria-hidden="true"></div>
+                            <div class="site-profile-karma__votes">
+                                <a href="{{ user.positive_url }}" class="site-profile-karma__vote site-profile-karma__vote--plus"><strong>+{{ user.karma_plus|format_number }}</strong> {{ n__('positive rating', 'positive ratings', user.karma_plus) }}</a>
+                                <a href="{{ user.negative_url }}" class="site-profile-karma__vote site-profile-karma__vote--minus"><strong>&minus;{{ user.karma_minus|format_number }}</strong> {{ n__('negative rating', 'negative ratings', user.karma_minus) }}</a>
+                            </div>
+                        {% else %}
+                            <p class="mb-0 text-body-secondary">{{ __('Nobody has rated this member yet.') }}</p>
+                        {% endif %}
+                        {% if user.karma_new|default(0) %}
+                            <div class="site-profile-karma__meta">
+                                <a href="{{ user.karma_new_url }}"><strong>{{ user.karma_new|format_number }}</strong> {{ n__('vote in the last 24 hours', 'votes in the last 24 hours', user.karma_new) }}</a>
+                            </div>
                         {% endif %}
                     </div>
-                {% endblock %}
-            {% endembed %}
+                    {% if user.vote_url|default('') %}
+                        <a class="btn btn-primary btn-lg site-profile-karma__action" href="{{ user.vote_url }}">{{ __('Vote') }}</a>
+                    {% endif %}
+                </div>
+            </section>
         {% endif %}
 
         <div class="site-profile__sections">

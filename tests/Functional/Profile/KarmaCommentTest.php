@@ -82,7 +82,7 @@ final class KarmaCommentTest extends FunctionalTestCase
             $page = HTMLDocument::createFromString((string) $profile->getContent(), LIBXML_NOERROR);
             $counter = $page->querySelector('a[href="' . $listUrl . '"]');
             self::assertNotNull($counter);
-            self::assertStringStartsWith('+ 1 ', trim($counter->textContent));
+            self::assertStringStartsWith('1 ', trim($counter->textContent));
 
             for ($i = 0; $i < 2; ++$i) {
                 $list = $this->handleRequest($listUrl, cookies: $cookies);

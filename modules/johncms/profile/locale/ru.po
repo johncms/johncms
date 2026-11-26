@@ -1442,3 +1442,10 @@ msgstr "Развернуть"
 
 msgid "Collapse"
 msgstr "Свернуть"
+
+msgid "vote in the last 24 hours"
+msgid_plural "votes in the last 24 hours"
+msgstr[0] "голос за последние сутки"
+msgstr[1] "голоса за последние сутки"
+msgstr[2] "голосов за последние сутки"
+msgstr[3] "голоса за последние сутки"
