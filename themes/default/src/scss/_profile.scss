@@ -1,6 +1,6 @@
 .site-profile {
   display: grid;
-  grid-template-columns: minmax(15rem, 2fr) minmax(0, 3fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   grid-template-areas:
     "identity facts"
     "karma karma"
@@ -8,36 +8,139 @@
   gap: 1rem;
   align-items: start;
 
+  &__identity, &__facts { align-self: stretch; min-inline-size: 0; }
   &__identity { grid-area: identity; text-align: center; }
-  &__identity h2 { margin: .75rem 0 .25rem; font-size: 1.375rem; font-weight: 750; overflow-wrap: anywhere; }
-  &__identity .card-body { padding: 1.375rem 1rem; }
-  &__avatar { position: relative; display: inline-block; }
-  &__avatar img { display: block; border-radius: 50%; object-fit: cover; }
-  &__online-dot {
-    position: absolute;
-    inset-inline-end: .125rem;
-    inset-block-end: .125rem;
-    inline-size: 1rem;
-    block-size: 1rem;
-    border: 3px solid var(--bg-elev);
+  &__identity .card-body { padding: 1.75rem 1.25rem 1.25rem; }
+  &__identity h2 { margin: 1rem 0 .25rem; font-size: 1.625rem; font-weight: 750; letter-spacing: -.01em; overflow-wrap: anywhere; }
+  &__handle { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .75rem; overflow-wrap: anywhere; }
+
+  // The avatar sits inside a ring: the share of positive karma when there are votes, a quiet
+  // border otherwise. The presence pin hangs over its lower edge.
+  &__avatar {
+    --karma-colors: var(--border) 0 100%;
+
+    position: relative;
+    display: inline-grid;
+    padding: .375rem;
     border-radius: 50%;
-    background: var(--accent);
+    background: conic-gradient(var(--karma-colors));
   }
-  &__presence, &__actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: .5rem; }
-  &__presence { margin-block: .75rem 1rem; color: var(--fg-muted); font-size: .8125rem; }
-  &__actions .btn { display: inline-flex; align-items: center; gap: .375rem; }
+  &__avatar--karma { --karma-colors: var(--accent) 0 var(--karma-positive), var(--danger) var(--karma-positive) 100%; }
+  &__avatar img {
+    display: block;
+    inline-size: 8rem;
+    block-size: 8rem;
+    border: .25rem solid var(--bg-elev);
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  &__presence-pin {
+    position: absolute;
+    inset-inline-start: 50%;
+    inset-block-end: -.375rem;
+    display: inline-flex;
+    align-items: center;
+    gap: .3125rem;
+    padding: .125rem .5rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--bg-elev);
+    color: var(--fg-muted);
+    font-family: var(--bs-font-monospace);
+    font-size: .625rem;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    translate: -50% 0;
+    &::before { content: ""; inline-size: .4375rem; block-size: .4375rem; border-radius: 50%; background: var(--fg-dim); }
+  }
+  [dir="rtl"] &__presence-pin { translate: 50% 0; }
+  &__presence-pin--online { color: var(--accent); &::before { background: var(--accent); } }
+  &__presence { margin-block: .75rem 1.125rem; color: var(--fg-muted); font-size: .8125rem; }
+  &__presence-dot { display: inline-block; inline-size: .375rem; block-size: .375rem; margin-inline-end: .4375rem; border-radius: 50%; background: var(--fg-dim); vertical-align: .1em; }
+  &__presence-dot--online { background: var(--accent); }
+
+  // Short figures in one strip: the number above, its caption below
+  &__figures {
+    display: flex;
+    margin: 0 0 1rem;
+    padding: .75rem .5rem;
+    border-radius: .625rem;
+    background: var(--bg-inset);
+    > div { display: flex; flex: 1; flex-direction: column-reverse; gap: .25rem; min-inline-size: 0; }
+    > div + div { border-inline-start: 1px solid var(--border); }
+    dd { margin: 0; font-size: 1.25rem; font-weight: 750; line-height: 1; font-variant-numeric: tabular-nums; }
+    dt { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .625rem; font-weight: 400; letter-spacing: .06em; text-transform: uppercase; }
+  }
+  &__actions { display: flex; gap: .5rem; }
+  &__actions > .btn, &__actions > .site-popover { flex: 1; }
+  &__actions .btn { display: inline-flex; justify-content: center; align-items: center; gap: .375rem; inline-size: 100%; }
   &__actions .site-popover__panel { text-align: start; }
-  &__facts { grid-area: facts; display: grid; gap: 1rem; min-inline-size: 0; }
+
+  &__facts { grid-area: facts; overflow-wrap: anywhere; }
+  &__facts .card-body { padding: 1.25rem 1.5rem; }
   &__status {
-    margin-block-end: 1rem;
-    padding: .625rem .875rem;
-    border-inline-start: 2px solid var(--accent);
+    display: flex;
+    align-items: baseline;
+    gap: .625rem;
+    margin-block-end: 1.25rem;
+    padding: .75rem 1rem;
+    border-inline-start: 3px solid var(--accent);
     border-radius: .375rem;
     background: var(--bg-inset);
-    overflow-wrap: anywhere;
+    font-style: italic;
+    font-weight: 600;
+    .site-icon { flex-shrink: 0; align-self: center; color: var(--accent); }
   }
   &__photo { display: block; margin-block-end: 1rem; }
   &__photo img { max-block-size: 15rem; object-fit: contain; }
+  &__block-title {
+    margin-block: 1.25rem .5rem;
+    color: var(--fg-dim);
+    font-family: var(--bs-font-monospace);
+    font-size: .6875rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    &:first-child { margin-block-start: 0; }
+  }
+  &__facts-list { margin: 0; }
+  &__fact {
+    display: grid;
+    grid-template-columns: minmax(max-content, 11.5rem) minmax(0, 1fr);
+    align-items: center;
+    gap: .875rem;
+    padding-block: .3125rem;
+    dt { display: flex; align-items: center; gap: .625rem; color: var(--fg-muted); font-weight: 400; }
+    dd { margin: 0; }
+  }
+  &__fact-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    inline-size: 1.75rem;
+    block-size: 1.75rem;
+    border: 1px solid var(--border);
+    border-radius: .375rem;
+    background: var(--bg-inset);
+    color: var(--fg-muted);
+  }
+  &__fact-note { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .75rem; }
+
+  // A long "about" is cut with a fade once the script has measured it; without the script the
+  // whole text stays visible.
+  &__about-body { position: relative; }
+  &__about--clamped &__about-body { max-block-size: 9rem; overflow: hidden; }
+  &__about--clamped &__about-body::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    block-size: 3rem;
+    background: linear-gradient(transparent, var(--bg-elev));
+  }
+  &__about-toggle { margin-block-start: .5rem; padding: 0; border: 0; background: none; color: var(--accent); font-size: .875rem; }
+  &__about-toggle:hover { text-decoration: underline; }
+
   &__details {
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
@@ -47,8 +150,6 @@
   }
   &__details dt { color: var(--fg-muted); font-weight: 500; }
   &__details dd { margin: 0; }
-  &__about { margin-block-start: 1rem; padding-block-start: 1rem; border-block-start: 1px solid var(--border); overflow-wrap: anywhere; }
-  &__about h3 { margin-block-end: .5rem; font-size: .9375rem; font-weight: 700; }
   &__karma { grid-area: karma; }
   &__sections { grid-area: sections; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: .75rem; }
   &__section { text-decoration: none; color: var(--fg); }
@@ -63,6 +164,11 @@
   @media (max-width: 720px) {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "identity" "facts" "karma" "sections";
+  }
+
+  @media (max-width: 420px) {
+    &__facts .card-body { padding: 1rem; }
+    &__fact { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
   }
 
   @media (max-width: 420px) {

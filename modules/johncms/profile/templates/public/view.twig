@@ -29,20 +29,24 @@
     <div class="site-profile">
         <section class="card site-profile__identity">
             <div class="card-body">
-                <div class="site-profile__avatar">
-                    <img src="{{ avatar(user.id) }}" alt="" width="96" height="96">
-                    {% if user.is_online %}<span class="site-profile__online-dot" aria-hidden="true"></span>{% endif %}
+                {% set karma_votes = karma_enabled ? user.karma_plus + user.karma_minus : 0 %}
+                <div class="site-profile__avatar{% if karma_votes %} site-profile__avatar--karma{% endif %}"{% if karma_votes %} style="--karma-positive: {{ (user.karma_plus * 100 / karma_votes)|round }}%"{% endif %}>
+                    <img src="{{ avatar(user.id) }}" alt="" width="128" height="128">
+                    <span class="site-profile__presence-pin{% if user.is_online %} site-profile__presence-pin--online{% endif %}">
+                        {{ user.is_online ? __('online') : __('offline') }}
+                    </span>
                 </div>
                 <h2>{{ user.imname ?: user.name }}</h2>
-                {% if user.imname and user.imname != user.name %}
-                    <div class="text-body-secondary">{{ user.name }}</div>
+                <div class="site-profile__handle">@{{ user.name }} <span aria-hidden="true">·</span> ID {{ user.id }}</div>
+                {% if user.rights_name %}
+                    <div class="mt-2"><span class="badge counter-badge rounded-pill">{{ user.rights_name }}</span></div>
                 {% endif %}
                 <p class="site-profile__presence">
-                    {% if user.rights_name %}<span class="badge counter-badge rounded-pill">{{ user.rights_name }}</span>{% endif %}
+                    <span class="site-profile__presence-dot{% if user.is_online %} site-profile__presence-dot--online{% endif %}" aria-hidden="true"></span>
                     {% if user.is_online %}
-                        <span>{{ __('Online') }}</span>
+                        {{ __('Online now') }}
                     {% elseif user.last_visit %}
-                        <span>{{ __('Last visit') }} · {{ user.last_visit }}</span>
+                        {{ __('Last visit') }} · {{ user.last_visit }}
                     {% endif %}
                 </p>
                 {% if active_ban %}
@@ -53,19 +57,36 @@
                 {% elseif counters.ban %}
                     <p class="small"><a href="/profile/{{ user.id }}/bans">{{ __('Violations') }} ({{ counters.ban }})</a></p>
                 {% endif %}
+                <dl class="site-profile__figures">
+                    <div>
+                        {% if user.years_on_site %}
+                            <dt>{{ n__('year on the site', 'years on the site', user.years_on_site) }}</dt>
+                            <dd>{{ user.years_on_site|format_number }}</dd>
+                        {% else %}
+                            <dt>{{ n__('day on the site', 'days on the site', user.days_on_site) }}</dt>
+                            <dd>{{ user.days_on_site|format_number }}</dd>
+                        {% endif %}
+                    </div>
+                    {% if user.forum_posts is not null %}
+                        <div>
+                            <dt>{{ n__('forum post', 'forum posts', user.forum_posts) }}</dt>
+                            <dd>{{ user.forum_posts|format_number }}</dd>
+                        </div>
+                    {% endif %}
+                </dl>
                 <div class="site-profile__actions">
                     {% if is_self %}
-                        <a href="/profile/{{ user.id }}/edit" class="btn btn-primary btn-sm">
+                        <a href="/profile/{{ user.id }}/edit" class="btn btn-primary">
                             {% include '@theme/components/icon.twig' with {name: 'pencil', size: 15} only %} {{ __('Edit profile') }}
                         </a>
                     {% else %}
                         {% if can_write %}
-                            <a href="/mail/write/{{ user.id }}" class="btn btn-primary btn-sm">
+                            <a href="/mail/write/{{ user.id }}" class="btn btn-primary">
                                 {% include '@theme/components/icon.twig' with {name: 'message-square', size: 15} only %} {{ __('Write') }}
                             </a>
                         {% endif %}
                         <details class="site-popover" data-site-popover>
-                            <summary class="btn btn-outline-secondary btn-sm">
+                            <summary class="btn btn-outline-secondary">
                                 {{ __('Actions') }} {% include '@theme/components/icon.twig' with {name: 'chevron-down', size: 14} only %}
                             </summary>
                             <div class="site-popover__panel">
@@ -84,48 +105,63 @@
             </div>
         </section>
 
-        <div class="site-profile__facts">
-            {% embed '@theme/components/content-card.twig' with {title: __('Information'), icon: 'user', user: user} only %}
-                {% block body %}
-                    {% if user.status %}<p class="site-profile__status">{{ user.status }}</p>{% endif %}
-                    {% if user.photo %}
-                        <a href="{{ user.photo.photo }}" data-source="{{ user.photo.photo }}" class="image-preview site-profile__photo">
-                            <img src="{{ user.photo.photo_preview }}" alt="{{ user.imname ?: user.name }}" class="img-fluid rounded" loading="lazy">
-                        </a>
-                    {% endif %}
-                    <dl class="site-profile__details">
-                        <dt>{{ __('Gender') }}</dt><dd>{{ user.gender ?: __('Not specified') }}</dd>
-                        {% if user.birthday_date %}<dt>{{ __('Birthday') }}</dt><dd>{{ user.birthday_date }}</dd>{% endif %}
-                        {% if user.live %}<dt>{{ __('City, Country') }}</dt><dd>{{ user.live }}</dd>{% endif %}
-                    </dl>
-                    {% if user.formatted_about %}
-                        <div class="site-profile__about">
-                            <h3>{{ __('About myself') }}</h3>
-                            <div>{{ user.formatted_about }}</div>
-                        </div>
-                    {% endif %}
-                {% endblock %}
-            {% endembed %}
+        <section class="card site-profile__facts" aria-label="{{ __('Information') }}">
+            <div class="card-body">
+                {% if user.status %}
+                    <p class="site-profile__status">
+                        {% include '@theme/components/icon.twig' with {name: 'quote', size: 15} only %}
+                        <span>{{ user.status }}</span>
+                    </p>
+                {% endif %}
+                {% if user.photo %}
+                    <a href="{{ user.photo.photo }}" data-source="{{ user.photo.photo }}" class="image-preview site-profile__photo">
+                        <img src="{{ user.photo.photo_preview }}" alt="{{ user.imname ?: user.name }}" class="img-fluid rounded" loading="lazy">
+                    </a>
+                {% endif %}
 
-            {% if user.mibile or email_visible or user.skype or user.website %}
-                {% embed '@theme/components/content-card.twig' with {title: __('Contacts'), icon: 'mail', user: user, email_visible: email_visible} only %}
-                    {% block body %}
-                        <dl class="site-profile__details">
-                            {% if user.mibile %}<dt>{{ __('Phone number') }}</dt><dd>{{ user.mibile }}</dd>{% endif %}
-                            {% if email_visible %}
-                                <dt>{{ __('E-mail') }}</dt>
-                                <dd>
-                                    {{ user.mail }}
-                                    {% if not user.mailvis %}<span class="text-body-secondary">[{{ __('hidden') }}]</span>{% endif %}
-                                </dd>
-                            {% endif %}
-                            {% if user.skype %}<dt>{{ __('Skype') }}</dt><dd>{{ user.skype }}</dd>{% endif %}
-                            {% if user.website %}<dt>{{ __('Site') }}</dt><dd>{{ user.website }}</dd>{% endif %}
-                        </dl>
-                    {% endblock %}
-                {% endembed %}
-            {% endif %}
-        </div>
+                <h3 class="site-profile__block-title">{{ __('Information') }}</h3>
+                <dl class="site-profile__facts-list">
+                    {% include '@profile/public/components/profile-fact.twig' with {icon: 'calendar', label: __('Registered'), value: user.registered} only %}
+                    {% if user.birthday_date %}
+                        {% include '@profile/public/components/profile-fact.twig' with {
+                            icon: 'star', label: __('Birthday'), value: user.birthday_date,
+                            note: user.age is not null ? n__('%d year old', '%d years old', user.age)|format(user.age) : ''
+                        } only %}
+                    {% endif %}
+                    {% include '@profile/public/components/profile-fact.twig' with {icon: 'user', label: __('Gender'), value: user.gender ?: __('Not specified')} only %}
+                    {% if user.live %}
+                        {% include '@profile/public/components/profile-fact.twig' with {icon: 'map-pin', label: __('City, Country'), value: user.live} only %}
+                    {% endif %}
+                </dl>
+
+                {% if user.mibile or email_visible or user.skype or user.website %}
+                    <h3 class="site-profile__block-title">{{ __('Contacts') }}</h3>
+                    <dl class="site-profile__facts-list">
+                        {% if user.mibile %}
+                            {% include '@profile/public/components/profile-fact.twig' with {icon: 'phone', label: __('Phone number'), value: user.mibile} only %}
+                        {% endif %}
+                        {% if email_visible %}
+                            {% include '@profile/public/components/profile-fact.twig' with {
+                                icon: 'mail', label: __('E-mail'), value: user.mail, note: user.mailvis ? '' : __('hidden')
+                            } only %}
+                        {% endif %}
+                        {% if user.skype %}
+                            {% include '@profile/public/components/profile-fact.twig' with {icon: 'message-square', label: __('Skype'), value: user.skype} only %}
+                        {% endif %}
+                        {% if user.website %}
+                            {% include '@profile/public/components/profile-fact.twig' with {icon: 'external-link', label: __('Site'), value: user.website} only %}
+                        {% endif %}
+                    </dl>
+                {% endif %}
+
+                {% if user.formatted_about %}
+                    <h3 class="site-profile__block-title">{{ __('About myself') }}</h3>
+                    <div class="site-profile__about" data-profile-about data-expand-label="{{ __('Expand') }}" data-collapse-label="{{ __('Collapse') }}">
+                        <div class="site-profile__about-body">{{ user.formatted_about }}</div>
+                    </div>
+                {% endif %}
+            </div>
+        </section>
 
         {% if karma_enabled %}
             {% embed '@theme/components/content-card.twig' with {title: __('Karma'), icon: 'star', class: 'site-profile__karma', user: user} only %}

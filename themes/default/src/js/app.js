@@ -38,6 +38,7 @@ if (document.querySelector('[data-site-palette]')) {
 import './prism';
 import './lightbox';
 import './album-gallery';
+import './profile-about';
 import './file-input';
 import './main';
 

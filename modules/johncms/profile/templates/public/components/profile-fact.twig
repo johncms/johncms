@@ -1,0 +1,12 @@
+{#
+    One line of the facts of a member: an icon, a label and a value.
+
+    @var icon  string Public icon name.
+    @var label string
+    @var value string|\Twig\Markup
+    @var note  string Optional quiet addition after the value.
+#}
+<div class="site-profile__fact">
+    <dt><span class="site-profile__fact-icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: icon, size: 14} only %}</span>{{ label }}</dt>
+    <dd>{{ value }}{% if note|default('') %} <span class="site-profile__fact-note">· {{ note }}</span>{% endif %}</dd>
+</div>

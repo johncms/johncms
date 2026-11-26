@@ -1399,3 +1399,46 @@ msgstr[0] "отрицательная оценка"
 msgstr[1] "отрицательные оценки"
 msgstr[2] "отрицательных оценок"
 msgstr[3] "отрицательной оценки"
+
+msgid "online"
+msgstr "онлайн"
+
+msgid "offline"
+msgstr "офлайн"
+
+msgid "Online now"
+msgstr "Сейчас на сайте"
+
+msgid "year on the site"
+msgid_plural "years on the site"
+msgstr[0] "год на сайте"
+msgstr[1] "года на сайте"
+msgstr[2] "лет на сайте"
+msgstr[3] "года на сайте"
+
+msgid "day on the site"
+msgid_plural "days on the site"
+msgstr[0] "день на сайте"
+msgstr[1] "дня на сайте"
+msgstr[2] "дней на сайте"
+msgstr[3] "дня на сайте"
+
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] "пост на форуме"
+msgstr[1] "поста на форуме"
+msgstr[2] "постов на форуме"
+msgstr[3] "поста на форуме"
+
+msgid "%d year old"
+msgid_plural "%d years old"
+msgstr[0] "%d год"
+msgstr[1] "%d года"
+msgstr[2] "%d лет"
+msgstr[3] "%d года"
+
+msgid "Expand"
+msgstr "Развернуть"
+
+msgid "Collapse"
+msgstr "Свернуть"
