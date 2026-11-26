@@ -162,14 +162,42 @@
   &__sections--no-feed &__side { grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1.5rem 2.5rem; }
   &__sections--no-feed .site-profile-block { padding-block-start: 1.25rem; border-block-start: 1px solid var(--border); }
   &__technical { grid-column: 1 / -1; margin-block-start: 1rem; }
+  // Technical data for the staff: a quiet inset panel with monospace captions, as a page of
+  // records rather than a card of the member.
   &__technical-list {
     display: grid;
     gap: .625rem;
     margin: 0;
-    > div { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 1fr); gap: .875rem; }
-    dt { color: var(--fg-muted); font-weight: 400; }
-    dd { margin: 0; overflow-wrap: anywhere; }
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: .625rem;
+    background: var(--bg-inset);
+    font-size: .8125rem;
+    > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); align-items: baseline; gap: .875rem; }
+    dt { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .65625rem; font-weight: 400; letter-spacing: .06em; text-transform: uppercase; }
+    dd { margin: 0; min-inline-size: 0; overflow-wrap: anywhere; }
   }
+  &__ip {
+    color: var(--accent);
+    font-family: var(--bs-font-monospace);
+    font-size: .78125rem;
+    text-decoration: none;
+    border-block-end: 1px dotted var(--accent);
+    &:hover, &:focus-visible { border-block-end-style: solid; }
+  }
+  &__whois { margin-inline-start: .625rem; color: var(--fg-muted); font-size: .75rem; }
+  &__ua summary {
+    overflow: hidden;
+    color: var(--fg-dim);
+    font-family: var(--bs-font-monospace);
+    font-size: .6875rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    cursor: pointer;
+    list-style: none;
+    &::-webkit-details-marker { display: none; }
+  }
+  &__ua[open] summary { color: var(--fg-muted); white-space: normal; word-break: break-all; }
   &__notes { white-space: pre-wrap; overflow-wrap: anywhere; }
 
   @media (max-width: 720px) {

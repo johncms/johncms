@@ -259,45 +259,54 @@
         {% if show_ip %}
             <section class="site-profile__technical" aria-labelledby="profile-technical-title">
                 <h2 id="profile-technical-title" class="site-profile__block-title">{{ d__('system', 'Technical data') }}</h2>
-                <div class="card">
-                    <dl class="card-body site-profile__technical-list">
+                <dl class="site-profile__technical-list">
+                    {% if user.last_visit %}
                         <div>
-                            <dt>IP</dt>
+                            <dt>{{ __('Last visit') }}</dt>
+                            <dd>{{ user.is_online ? __('Online now') : user.last_visit }}</dd>
+                        </div>
+                    {% endif %}
+                    <div>
+                        <dt>IP</dt>
+                        <dd>
+                            <a href="{{ user.search_ip_url }}" class="site-profile__ip" dir="ltr">{{ user.ip }}</a>
+                            <a href="{{ user.whois_ip_url }}" class="site-profile__whois">{{ d__('system', 'IP Whois') }}</a>
+                        </dd>
+                    </div>
+                    {% if user.ip_via_proxy %}
+                        <div>
+                            <dt>{{ d__('system', 'Through a proxy') }}</dt>
                             <dd>
-                                <a href="{{ user.search_ip_url }}" class="font-monospace" dir="ltr">{{ user.ip }}</a>
-                                <a href="{{ user.whois_ip_url }}" class="ms-2 small">{{ d__('system', 'IP Whois') }}</a>
+                                <a href="{{ user.search_ip_via_proxy_url }}" class="site-profile__ip" dir="ltr">{{ user.ip_via_proxy }}</a>
+                                <a href="{{ user.whois_ip_via_proxy_url }}" class="site-profile__whois">{{ d__('system', 'IP Whois') }}</a>
                             </dd>
                         </div>
-                        {% if user.ip_via_proxy %}
-                            <div>
-                                <dt>{{ d__('system', 'Through a proxy') }}</dt>
-                                <dd>
-                                    <a href="{{ user.search_ip_via_proxy_url }}" class="font-monospace" dir="ltr">{{ user.ip_via_proxy }}</a>
-                                    <a href="{{ user.whois_ip_via_proxy_url }}" class="ms-2 small">{{ d__('system', 'IP Whois') }}</a>
-                                </dd>
-                            </div>
-                        {% endif %}
-                        {% if user.ip_history_count %}
-                            <div>
-                                <dt>{{ __('IP History') }}</dt>
-                                <dd><a href="{{ user.ip_history_url }}">{{ n__('%s address', '%s addresses', user.ip_history_count)|format(user.ip_history_count|format_number) }}</a></dd>
-                            </div>
-                        {% endif %}
-                        {% if user.browser %}
-                            <div>
-                                <dt>User Agent</dt>
-                                <dd class="font-monospace small" dir="ltr">{{ user.browser }}</dd>
-                            </div>
-                        {% endif %}
-                    </dl>
-                </div>
+                    {% endif %}
+                    {% if user.ip_history_count %}
+                        <div>
+                            <dt>{{ __('IP History') }}</dt>
+                            <dd><a href="{{ user.ip_history_url }}">{{ n__('%s address', '%s addresses', user.ip_history_count)|format(user.ip_history_count|format_number) }}</a></dd>
+                        </div>
+                    {% endif %}
+                    {% if user.browser %}
+                        <div>
+                            <dt>User Agent</dt>
+                            <dd>
+                                {# One line cut with an ellipsis; opening it shows the whole string. #}
+                                <details class="site-profile__ua">
+                                    <summary dir="ltr">{{ user.browser }}</summary>
+                                </details>
+                            </dd>
+                        </div>
+                    {% endif %}
+                </dl>
             </section>
         {% endif %}
 
         {% if user.admin_notes and can('users.notes.view') %}
             <section class="site-profile__technical" aria-labelledby="profile-notes-title">
                 <h2 id="profile-notes-title" class="site-profile__block-title">{{ __('Admin Notes') }}</h2>
-                <div class="card"><div class="card-body site-profile__notes">{{ user.admin_notes }}</div></div>
+                <div class="site-profile__technical-list site-profile__notes">{{ user.admin_notes }}</div>
             </section>
         {% endif %}
     </div>
