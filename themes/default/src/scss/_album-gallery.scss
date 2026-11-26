@@ -47,6 +47,10 @@
     height: 100%;
     object-fit: cover;
   }
+
+  // The "no picture" icon waits behind a picture that is still loading; it shows only when
+  // there is no picture or the script has hidden one that failed.
+  &:has(> img:not([hidden])) > .site-icon { visibility: hidden; }
 }
 
 .site-album-tile {
@@ -157,6 +161,8 @@
     meter { display: block; inline-size: 100%; block-size: .75rem; margin-block: .375rem; accent-color: var(--accent); }
   }
 }
+
+.site-album-scene:has(img[data-album-image]:not([hidden])) > .site-album-scene__missing { visibility: hidden; }
 
 .site-album-scene {
   position: relative;
