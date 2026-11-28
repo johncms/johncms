@@ -21,6 +21,18 @@
 
 {% block content_class %}site-content--contained{% endblock %}
 
+{# What the visitor may do with the section stands beside its title, not after the row of chips. #}
+{% block page_actions %}
+    {% if can_upload and id %}
+        <a class="btn btn-primary btn-sm" href="/downloads/upload/{{ id }}/">
+            {% include '@theme/components/icon.twig' with {name: 'upload', size: 14} only %} {{ __('Upload File') }}
+        </a>
+    {% endif %}
+    {% if can_manage %}
+        {% include '@downloads/public/components/section-actions.twig' with {id: id, name: page_title, files: files_inside, has_children: categories is not empty} only %}
+    {% endif %}
+{% endblock %}
+
 {% block page_subtitle %}
     <p class="site-page-heading__subtitle">
         {% if summary %}<span>{{ summary }}</span>{% endif %}
@@ -40,18 +52,6 @@
             {% include '@downloads/public/components/collections-nav.twig' with {
                 total_new: total_new, new_url: new_url, can_review: can_review
             } only %}
-            {% if can_upload or can_manage %}
-                <div class="site-downloads__actions">
-                    {% if can_upload and id %}
-                        <a class="btn btn-primary btn-sm" href="/downloads/upload/{{ id }}/">
-                            {% include '@theme/components/icon.twig' with {name: 'upload', size: 14} only %} {{ __('Upload File') }}
-                        </a>
-                    {% endif %}
-                    {% if can_manage %}
-                        {% include '@downloads/public/components/section-actions.twig' with {id: id, name: page_title, files: files_inside, has_children: categories is not empty} only %}
-                    {% endif %}
-                </div>
-            {% endif %}
         </div>
 
         {% if categories %}

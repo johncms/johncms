@@ -1,7 +1,7 @@
 {# @var search_query string @var errors array #}
 <form action="/community/search/" method="get" role="search">
     <label for="community-search" class="visually-hidden">{{ __('Nickname') }}</label>
-    <div class="input-group has-validation">
+    <div class="input-group{% if errors %} has-validation{% endif %}">
         <input type="search" name="search" id="community-search" class="form-control{% if errors %} is-invalid{% endif %}"
                placeholder="{{ __('Nickname') }}" value="{{ search_query }}" aria-describedby="community-search-help"
                {% if errors %}aria-invalid="true"{% endif %}>
