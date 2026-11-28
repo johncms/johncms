@@ -1,0 +1,58 @@
+{#
+    The changing part of a topic: the result of the last action, the posts of the page, the bulk
+    deleting and the pagination. A region of the live list: a post sent from the form under the
+    topic and a page of the pagination swap it without reloading the page.
+
+    @var id                int
+    @var messages          \Johncms\Modules\Forum\Application\DTO\ForumPostDTO[]
+    @var pagination        \Twig\Markup|null
+    @var can_moderate      bool
+    @var one_post_in_sight bool
+    @var filter_by_author  bool
+    @var message           string The result of the last action, empty when there is none.
+    @var added             int    The post just written, 0 when there is none: it is brought into view.
+#}
+<div class="site-forum__region" data-live-list-region="forum-posts">
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message} only %}
+    {% endif %}
+
+    {# Where the focus goes when the page of posts changes. #}
+    <span class="visually-hidden" tabindex="-1" data-live-list-focus>{{ __('Posts') }}</span>
+
+    {% if pagination %}<div class="site-forum__pagination site-forum__pagination--top">{{ pagination }}</div>{% endif %}
+
+    {% if messages %}
+        <div class="site-forum-posts">
+            {% for post in messages %}
+                {% include '@forum/public/components/message.twig' with {
+                    post: post,
+                    can_moderate: can_moderate,
+                    last_post: one_post_in_sight and not post.isDeleted,
+                    added: post.id == added,
+                } only %}
+            {% endfor %}
+        </div>
+    {% else %}
+        {% include '@theme/components/empty-state.twig' with {
+            icon: 'messages-square',
+            title: __('No posts here'),
+            description: filter_by_author ? __('The filter by author leaves none of them.') : '',
+        } only %}
+    {% endif %}
+
+    {% if can_moderate and messages %}
+        <div class="site-forum-bulk">
+            {# The boxes of the posts belong to this form by its id: the posts hold forms of their own. #}
+            <form action="/forum/bulk-delete-posts/{{ id }}/" method="post" id="topic-bulk-delete"
+                  data-confirm="{{ __('Delete the chosen posts?') }}" data-confirm-button="{{ __('Delete') }}">
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                <button type="submit" class="btn btn-outline-danger btn-sm">
+                    {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %} {{ __('Delete selected') }}
+                </button>
+            </form>
+        </div>
+    {% endif %}
+
+    {% if pagination %}<div class="site-forum__pagination">{{ pagination }}</div>{% endif %}
+</div>

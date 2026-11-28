@@ -20,6 +20,8 @@
     @var move_targets      array        id, title — where the topic can be moved; empty unless the visitor may move it.
     @var change_form       array        name, meta_keywords, meta_description — what the dialog of changing the topic starts from.
     @var message           string       The result of the last action on the topic, empty when there is none.
+    @var added             int          The post just written, 0 when there is none.
+    @var reply_error       string       Why the post sent from under the topic was not taken; empty when it was.
     @var one_post_in_sight bool         Deleting the post in sight takes the topic with it.
     @var can_set_curators  bool
     @var token             string       One-time token of the reply form.
@@ -107,27 +109,20 @@
             <span class="site-forum-badge site-forum-badge--danger">{{ __('Deleted') }}</span>
             {% if state.deleted_by %}<span class="site-forum-topic-head__note">{{ __('deleted by %s')|format(state.deleted_by) }}</span>{% endif %}
         {% endif %}
-        <span class="site-page-stat">
-            <span class="site-page-stat__dot" aria-hidden="true"></span>
-            {{ n__('%s post', '%s posts', total)|format(total|format_number) }} ·
-            {{ n__('%s view', '%s views', views)|format(views|format_number) }}
-        </span>
+        {% include '@forum/public/components/topic-stats.twig' with {total: total, views: views} only %}
     </p>
 {% endblock %}
 
 {% block content %}
-    {# A discussion for comments.js: the posts and the reply form under it. #}
-    <div class="site-forum" data-comments>
+    {# A discussion for comments.js: the posts and the reply form under it. A live list: the post
+       sent from the form and the pages of posts come in without reloading the page. #}
+    <div class="site-forum" data-comments data-live-list>
         {% include '@forum/public/components/header.twig' with {
             unread_count: unread_count,
             files_count: files_count,
             files_url: '/forum/files/?t=' ~ id,
             files_name: __('Topic Files'),
         } only %}
-
-        {% if message %}
-            {% include '@theme/components/toast.twig' with {message: message} only %}
-        {% endif %}
 
         {% if filter_by_author %}
             <div class="alert alert-warning site-forum-filter">
@@ -152,40 +147,16 @@
             {{ block('reply') }}
         {% endif %}
 
-        {% if pagination %}<div class="site-forum__pagination site-forum__pagination--top">{{ pagination }}</div>{% endif %}
-
-        {% if messages %}
-            <div class="site-forum-posts">
-                {% for post in messages %}
-                    {% include '@forum/public/components/message.twig' with {
-                        post: post,
-                        can_moderate: can_moderate,
-                        last_post: one_post_in_sight and not post.isDeleted,
-                    } only %}
-                {% endfor %}
-            </div>
-        {% else %}
-            {% include '@theme/components/empty-state.twig' with {
-                icon: 'messages-square',
-                title: __('No posts here'),
-                description: filter_by_author ? __('The filter by author leaves none of them.') : '',
-            } only %}
-        {% endif %}
-
-        {% if can_moderate and messages %}
-            <div class="site-forum-bulk">
-                {# The boxes of the posts belong to this form by its id: the posts hold forms of their own. #}
-                <form action="/forum/bulk-delete-posts/{{ id }}/" method="post" id="topic-bulk-delete"
-                      data-confirm="{{ __('Delete the chosen posts?') }}" data-confirm-button="{{ __('Delete') }}">
-                    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                    <button type="submit" class="btn btn-outline-danger btn-sm">
-                        {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %} {{ __('Delete selected') }}
-                    </button>
-                </form>
-            </div>
-        {% endif %}
-
-        {% if pagination %}<div class="site-forum__pagination">{{ pagination }}</div>{% endif %}
+        {% include '@forum/public/components/topic-posts.twig' with {
+            id: id,
+            messages: messages,
+            pagination: pagination,
+            can_moderate: can_moderate,
+            one_post_in_sight: one_post_in_sight,
+            filter_by_author: filter_by_author,
+            message: message,
+            added: added,
+        } only %}
 
         {% if not reply_above %}
             {{ block('reply') }}
@@ -310,9 +281,11 @@
 {% block reply %}
     {% if write_access %}
         <section class="site-compose site-forum-reply" id="topic-reply">
-            <form class="site-compose__form" name="new_message" action="{{ reply_url }}" method="post" enctype="multipart/form-data">
+            {% include '@theme/components/comments/error.twig' with {error: reply_error ?: null} only %}
+            <form class="site-compose__form" id="topic-reply-form" name="new_message" action="{{ reply_url }}" method="post" enctype="multipart/form-data"
+                  data-live-list-form data-comment-form>
                 <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                <input type="hidden" name="token" value="{{ token }}">
+                {% include '@forum/public/components/reply-token.twig' with {token: token} only %}
                 {# The post the text answers, set by the Reply and Quote buttons; the label says which. #}
                 <input type="hidden" name="reply_to" value="" data-comment-reply-field>
                 <div class="site-compose__reply" data-comment-reply-label hidden>

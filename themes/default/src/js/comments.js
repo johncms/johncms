@@ -48,6 +48,8 @@ document.querySelectorAll('[data-comments]').forEach(discussion => {
     if (!form?.matches('[data-comment-form]') || discussion.querySelector('[data-live-list-region="comment-error"] .alert')) return;
     const editorField = form.querySelector('[data-editor]');
     if (editorField) clearEditor(editorField);
+    // The files went with the post in the forum.
+    for (const files of form.querySelectorAll('input[type="file"]')) files.value = '';
     reply?.clear();
   });
 });

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Forum\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Modules\Forum\Application\DTO\DeletePostOutcome;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Application\Exceptions\ForumAccessDeniedException;
 use Johncms\Modules\Forum\Application\Exceptions\ForumNotFoundException;
@@ -13,6 +14,7 @@ use Johncms\Modules\Forum\Application\UseCases\DeletePostUseCase;
 use Johncms\Modules\Forum\Application\UseCases\EnsureEditPostAccessUseCase;
 use Johncms\Modules\Forum\Application\UseCases\GetEditPostContextUseCase;
 use Johncms\Http\Request;
+use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 
 final readonly class DeletePostController
@@ -23,6 +25,7 @@ final readonly class DeletePostController
         private EnsureEditPostAccessUseCase $accessUseCase,
         private DeletePostUseCase $deletePostUseCase,
         private AccessCheckerInterface $accessChecker,
+        private Session $session,
     ) {
     }
 
@@ -56,6 +59,18 @@ final readonly class DeletePostController
         // Deleting for good is asked for explicitly; anything else hides the post.
         $hardDelete = $request->body('action', 'hide') === 'delete' && $this->accessChecker->allows(ForumPermissions::POST_DESTROY);
         $result = $this->deletePostUseCase->execute($context, $hardDelete);
-        redirect($result->redirectUrl);
+
+        $this->session->flash(ForumTopicController::MESSAGE, match ($result->outcome) {
+            DeletePostOutcome::PostHidden   => __('The post is hidden'),
+            DeletePostOutcome::PostDeleted  => __('The post is deleted'),
+            DeletePostOutcome::TopicHidden  => __('The topic is hidden'),
+            DeletePostOutcome::TopicDeleted => __('The topic is deleted'),
+        });
+
+        // A hidden post stays in its place for those who see hidden posts: they are taken back to it.
+        $anchor = $result->outcome === DeletePostOutcome::PostHidden && $this->accessChecker->allows(ForumPermissions::DELETED_VIEW)
+            ? '#post-' . $context->message->id
+            : '';
+        redirect($result->redirectUrl . $anchor);
     }
 }

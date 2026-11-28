@@ -1,0 +1,12 @@
+{#
+    The posts and views of a topic under its heading. A region of the live list: a post sent from
+    the page counts at once.
+
+    @var total int
+    @var views int
+#}
+<span class="site-page-stat" data-live-list-region="forum-topic-stats">
+    <span class="site-page-stat__dot" aria-hidden="true"></span>
+    {{ n__('%s post', '%s posts', total)|format(total|format_number) }} ·
+    {{ n__('%s view', '%s views', views)|format(views|format_number) }}
+</span>

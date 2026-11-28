@@ -147,7 +147,10 @@ final readonly class ReplyMessageController
             return $this->form($request, $context, $page, $sent, ['files' => [__('The files could not be saved. Try again.')]]);
         }
 
-        redirect($this->topicPathService->getTopicUrlById($result->topicId, $result->page > 1 ? $result->page : null) ?? '/forum/');
+        // On the page of the post and at the post itself: the page alone would leave the visitor at
+        // its top, not knowing whether the post went in.
+        $this->session->flash(ForumTopicController::MESSAGE, __('Your message is published'));
+        redirect(($this->topicPathService->getTopicUrlById($result->topicId, $result->page > 1 ? $result->page : null) ?? '/forum/') . '#post-' . $result->messageId);
     }
 
     /** What the editor opens with: the post quoted, or the name of its author to address. */

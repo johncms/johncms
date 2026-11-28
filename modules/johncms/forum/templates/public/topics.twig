@@ -12,6 +12,7 @@
     @var online        array  online_u, online_g
     @var files_count   string
     @var unread_count  string
+    @var message       string The result of the last action, a topic deleted for instance; empty when there was none.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
@@ -37,6 +38,10 @@
             files_url: files_url,
             files_name: __('Category Files'),
         } only %}
+
+        {% if message|default('') %}
+            {% include '@theme/components/toast.twig' with {message: message} only %}
+        {% endif %}
 
         {% if topics %}
             <div class="site-forum__rows" id="forum-topics">

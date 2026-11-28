@@ -12,6 +12,7 @@ use Johncms\Modules\Forum\Application\UseCases\EnsureEditPostAccessUseCase;
 use Johncms\Modules\Forum\Application\UseCases\GetDeletePostFileContextUseCase;
 use Johncms\Modules\Forum\Application\UseCases\GetEditPostContextUseCase;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Http\Session;
 
 final readonly class DeletePostFileController
 {
@@ -21,6 +22,7 @@ final readonly class DeletePostFileController
         private EnsureEditPostAccessUseCase $accessUseCase,
         private GetDeletePostFileContextUseCase $fileContextUseCase,
         private DeletePostFileUseCase $deletePostFileUseCase,
+        private Session $session,
     ) {
     }
 
@@ -53,6 +55,7 @@ final readonly class DeletePostFileController
         }
 
         $this->deletePostFileUseCase->execute($file->id, $file->filename);
-        redirect($context->backUrl);
+        $this->session->flash(ForumTopicController::MESSAGE, __('The file is deleted'));
+        redirect($context->backUrl . '#post-' . $context->message->id);
     }
 }

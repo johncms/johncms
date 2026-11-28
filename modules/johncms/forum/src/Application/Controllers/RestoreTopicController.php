@@ -6,6 +6,7 @@ namespace Johncms\Modules\Forum\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Http\Session;
 use Johncms\Modules\Forum\Application\Exceptions\ForumAccessDeniedException;
 use Johncms\Modules\Forum\Application\Exceptions\ForumNotFoundException;
 use Johncms\Modules\Forum\Application\Services\ForumErrorRenderer;
@@ -19,6 +20,7 @@ final readonly class RestoreTopicController
         private ForumErrorRenderer $forumErrorRenderer,
         private GetRestoreTopicContextUseCase $contextUseCase,
         private RestoreTopicUseCase $restoreTopicUseCase,
+        private Session $session,
     ) {
     }
 
@@ -39,6 +41,7 @@ final readonly class RestoreTopicController
         }
 
         $this->restoreTopicUseCase->execute($topic->id, $this->currentUser->user()->name);
+        $this->session->flash(ForumTopicController::MESSAGE, __('The topic is restored'));
         redirect($topic->url);
     }
 }

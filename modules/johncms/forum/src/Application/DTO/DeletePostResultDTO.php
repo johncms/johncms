@@ -8,6 +8,7 @@ final readonly class DeletePostResultDTO
 {
     public function __construct(
         public string $redirectUrl,
+        public DeletePostOutcome $outcome,
     ) {
     }
 }

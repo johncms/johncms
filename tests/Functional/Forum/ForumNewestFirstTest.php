@@ -60,11 +60,38 @@ final class ForumNewestFirstTest extends FunctionalTestCase
         Capsule::table('users')->where('id', $this->member->id)->update(['set_user' => serialize(['kmess' => 2])]);
         $topicUrl = '/forum/talk/a-topic-' . $this->topic . '/';
 
-        self::assertSame($topicUrl . '?page=2', $this->send('<p>A fourth post</p>')->headers->get('Location'));
+        $location = $this->send('<p>A fourth post</p>')->headers->get('Location');
+        self::assertSame($topicUrl . '?page=2#post-' . $this->latestPost(), $location);
 
         $this->setNewestFirst();
         Capsule::table('users')->where('id', $this->member->id)->update(['lastpost' => 0]);
-        self::assertSame($topicUrl, $this->send('<p>A fifth post, newest first</p>')->headers->get('Location'));
+        $location = $this->send('<p>A fifth post, newest first</p>')->headers->get('Location');
+        self::assertSame($topicUrl . '#post-' . $this->latestPost(), $location);
+    }
+
+    public function testThePageAfterAPostSaysItIsPublished(): void
+    {
+        $cookies = $this->actingAs($this->member);
+        $this->handleRequest(
+            uri: '/forum/new-message/' . $this->topic . '/',
+            method: 'POST',
+            parameters: $this->withCsrfToken([
+                'msg'    => '<p>A post to be told about</p>',
+                'token'  => $this->container()->get(ForumFormTokens::class)->issue(),
+                'submit' => '1',
+            ]),
+            cookies: $cookies,
+        );
+
+        $page = (string) $this->handleRequest('/forum/talk/a-topic-' . $this->topic . '/', cookies: $cookies)->getContent();
+
+        self::assertStringContainsString('data-toast="success">' . d__('forum', 'Your message is published') . '<', $page);
+        self::assertStringContainsString('id="post-' . $this->latestPost() . '"', $page);
+    }
+
+    private function latestPost(): int
+    {
+        return (int) Capsule::table('forum_messages')->where('topic_id', $this->topic)->max('id');
     }
 
     private function setNewestFirst(): void

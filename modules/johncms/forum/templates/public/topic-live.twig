@@ -1,0 +1,21 @@
+{#
+    The regions of a topic, as the live list asks for them: each replaces the region of the same
+    name on the page, and the title follows the page of posts. A fragment, so it extends nothing.
+    The variables are those of topic.twig.
+#}
+<title>{% include '@theme/components/document-title.twig' with {title: title} only %}</title>
+{% include '@forum/public/components/topic-stats.twig' with {total: total, views: views} only %}
+{% include '@forum/public/components/topic-posts.twig' with {
+    id: id,
+    messages: messages,
+    pagination: pagination,
+    can_moderate: can_moderate,
+    one_post_in_sight: one_post_in_sight,
+    filter_by_author: filter_by_author,
+    message: message,
+    added: added,
+} only %}
+{% include '@theme/components/comments/error.twig' with {error: reply_error ?: null} only %}
+{% if write_access %}
+    {% include '@forum/public/components/reply-token.twig' with {token: token} only %}
+{% endif %}

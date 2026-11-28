@@ -126,6 +126,58 @@ final class ForumPostDeletionTest extends FunctionalTestCase
         self::assertFalse(ForumFile::query()->withoutGlobalScopes()->whereKey($file)->exists());
     }
 
+    public function testAHiddenPostIsShownToTheModeratorWithTheResultSaid(): void
+    {
+        $this->post('first');
+        $post = $this->post('second');
+        $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
+
+        $response = $this->handleRequest(
+            uri: '/forum/delete-post/' . $post . '/',
+            method: 'POST',
+            parameters: $this->withCsrfToken(['confirmed' => '1']),
+            cookies: $cookies,
+        );
+
+        self::assertStringEndsWith('#post-' . $post, (string) $response->headers->get('Location'));
+        $page = (string) $this->handleRequest((string) $response->headers->get('Location'), cookies: $cookies)->getContent();
+        self::assertStringContainsString('data-toast="success">' . d__('forum', 'The post is hidden') . '<', $page);
+    }
+
+    public function testThePageAfterAPostDeletedForGoodSaysSo(): void
+    {
+        $this->post('first');
+        $post = $this->post('second');
+        $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
+
+        $response = $this->handleRequest(
+            uri: '/forum/delete-post/' . $post . '/',
+            method: 'POST',
+            parameters: $this->withCsrfToken(['confirmed' => '1', 'action' => 'delete']),
+            cookies: $cookies,
+        );
+
+        self::assertStringNotContainsString('#post-', (string) $response->headers->get('Location'));
+        $page = (string) $this->handleRequest((string) $response->headers->get('Location'), cookies: $cookies)->getContent();
+        self::assertStringContainsString('data-toast="success">' . d__('forum', 'The post is deleted') . '<', $page);
+    }
+
+    public function testTheSectionSaysTheTopicOfTheOnlyPostIsHidden(): void
+    {
+        $post = $this->post('the only one');
+        $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
+
+        $response = $this->handleRequest(
+            uri: '/forum/delete-post/' . $post . '/',
+            method: 'POST',
+            parameters: $this->withCsrfToken(['confirmed' => '1']),
+            cookies: $cookies,
+        );
+
+        $page = (string) $this->handleRequest((string) $response->headers->get('Location'), cookies: $cookies)->getContent();
+        self::assertStringContainsString('data-toast="success">' . d__('forum', 'The topic is hidden') . '<', $page);
+    }
+
     /**
      * @param array<string, mixed> $attributes
      */

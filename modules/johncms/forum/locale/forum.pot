@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "X-Domain: forum\n"
 
-#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:45
-#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:56
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:46
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:57
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:37
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:66
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:44
@@ -11,18 +11,18 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/CloseTopicController.php:35
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:37
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:48
-#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:51
-#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:50
-#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:43
-#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:54
-#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:36
-#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:47
-#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:36
-#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:46
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:71
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:44
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:55
-#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:40
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:54
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:52
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:48
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:59
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:37
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:48
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:37
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:47
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:73
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:45
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:56
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:41
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:52
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:38
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:54
@@ -30,40 +30,40 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:77
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:95
 #: modules/johncms/forum/src/Application/Controllers/PinTopicController.php:33
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:49
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:50
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:75
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:102
-#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:47
-#: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:34
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:49
+#: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:36
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:37
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:52
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:40
 msgid "Back"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:52
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:53
-#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:95
-#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:110
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:54
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:96
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:111
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:112
 #: modules/johncms/forum/templates/public/add-poll.twig:30
-#: modules/johncms/forum/templates/public/topic.twig:77
+#: modules/johncms/forum/templates/public/topic.twig:84
 msgid "Add Poll"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:54
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:55
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:42
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:35
-#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:45
-#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:44
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:53
-#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:38
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:46
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:45
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:54
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:39
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:50
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:50
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:52
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:65
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:67
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:57
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:58
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:35
 #: modules/johncms/forum/src/Application/Controllers/ShowPostController.php:37
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:45
@@ -74,22 +74,22 @@ msgstr ""
 msgid "Wrong data"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:79
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:82
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:80
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:83
 msgid "Enter the question of the poll."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:82
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:83
 msgid "A poll needs two answers at least."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:87
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:88
 msgid "Poll added"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:102
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:100
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:109
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:103
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:101
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:110
 msgid "Answer"
 msgstr ""
 
@@ -104,26 +104,26 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:54
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:112
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:127
-#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:41
-#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:40
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:44
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:42
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:46
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:61
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:120
-#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:56
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:63
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:123
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:57
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:57
 #: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:34
 #: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:42
 #: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:43
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:34
 #: modules/johncms/forum/src/Application/Controllers/ForumSectionController.php:45
-#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:72
 #: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:78
+#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:84
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:24
-#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:165
-#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:167
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:59
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:173
-#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:37
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:186
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:170
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:60
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:176
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:39
 #: modules/johncms/forum/src/Application/Controllers/ShowPostController.php:39
 #: modules/johncms/forum/src/Application/Controllers/ShowPostController.php:44
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:53
@@ -224,23 +224,23 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:91
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:96
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:97
-#: modules/johncms/forum/templates/public/topic.twig:51
-#: modules/johncms/forum/templates/public/topic.twig:248
+#: modules/johncms/forum/templates/public/topic.twig:56
+#: modules/johncms/forum/templates/public/topic.twig:227
 msgid "Change the topic"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:33
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:34
-#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:36
 #: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:37
-#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:58
-#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:63
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:38
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:59
 #: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:64
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:65
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:33
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:34
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:47
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:48
-#: modules/johncms/forum/templates/public/topic.twig:204
+#: modules/johncms/forum/templates/public/topic.twig:183
 msgid "Filter by author"
 msgstr ""
 
@@ -249,13 +249,13 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:88
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:93
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:94
-#: modules/johncms/forum/templates/public/topic.twig:190
+#: modules/johncms/forum/templates/public/topic.twig:169
 msgid "Curators"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:46
-#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:52
-#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:73
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:57
+#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:79
 msgid "Topic has been deleted or does not exists"
 msgstr ""
 
@@ -263,42 +263,64 @@ msgstr ""
 msgid "Curators saved"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:38
-#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:48
-#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:37
-#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:47
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:58
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:68
-#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:34
-#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:44
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:41
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:51
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:39
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:49
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:60
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:70
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:36
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:46
 msgid "Error"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:39
-#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:38
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:59
-#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:35
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:42
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:40
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:61
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:37
 msgid "Message does not exists or has been deleted"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:50
-#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:51
-#: modules/johncms/forum/templates/public/topic.twig:87
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:64
+msgid "The post is hidden"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:65
+msgid "The post is deleted"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:66
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:70
+msgid "The topic is hidden"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:67
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:67
+msgid "The topic is deleted"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:58
+msgid "The file is deleted"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:55
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:56
+#: modules/johncms/forum/templates/public/topic.twig:96
 msgid "Delete Topic"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:43
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:44
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:45
 #: modules/johncms/forum/templates/public/components/poll-form.twig:44
 msgid "Delete Answer"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:43
-#: modules/johncms/forum/templates/public/topic.twig:73
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:44
+#: modules/johncms/forum/templates/public/topic.twig:80
 msgid "Delete Poll"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:52
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:53
 msgid "Poll deleted"
 msgstr ""
 
@@ -310,45 +332,49 @@ msgstr ""
 msgid "File does not exist"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:83
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:85
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:40
 msgid "You have not entered the message"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:93
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:95
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:114
-#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:131
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:133
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:120
 msgid "The form was already sent or is out of date. Send it again if needed."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:106
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:108
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:150
-#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:157
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:160
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:147
 msgid "The files could not be saved. Try again."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:122
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:127
-#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:128
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:111
+msgid "Changes saved"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:125
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:130
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:131
 msgid "Edit Message"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:51
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:52
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:118
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:124
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:53
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:119
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:125
-#: modules/johncms/forum/templates/public/topic.twig:70
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:126
+#: modules/johncms/forum/templates/public/topic.twig:77
 msgid "Edit Poll"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:85
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:86
 msgid "A saved answer cannot be left empty: delete it with its button."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:90
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:91
 msgid "Poll changed"
 msgstr ""
 
@@ -399,15 +425,15 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:77
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:82
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:83
-#: modules/johncms/forum/templates/public/topic.twig:261
+#: modules/johncms/forum/templates/public/topic.twig:240
 msgid "Move topic"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:74
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:91
-#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:167
-#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:172
-#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:173
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:188
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:193
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:194
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:72
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:98
 msgid "New message"
@@ -425,23 +451,32 @@ msgstr ""
 msgid "You cannot write in a closed topic"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:72
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:155
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:152
+msgid "Your message is published"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:74
 msgid "Go to Section"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:169
-#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:174
-#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:175
-#: modules/johncms/forum/templates/public/topics.twig:23
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:155
+msgid "The topic is created"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:172
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:177
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:178
+#: modules/johncms/forum/templates/public/topics.twig:24
 msgid "New Topic"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:56
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:64
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:57
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:65
 msgid "Who voted in the poll"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:78
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:79
 msgid "No one has voted in this poll yet"
 msgstr ""
 
@@ -449,10 +484,18 @@ msgstr ""
 msgid "You can not reply to your own message"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:175
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:183
-#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:184
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:178
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:186
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:187
 msgid "Reply to message"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:55
+msgid "The post is restored"
+msgstr ""
+
+#: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:44
+msgid "The topic is restored"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:50
@@ -487,7 +530,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:48
 #: modules/johncms/forum/templates/public/index.twig:44
 #: modules/johncms/forum/templates/public/section.twig:46
-#: modules/johncms/forum/templates/public/topics.twig:59
+#: modules/johncms/forum/templates/public/topics.twig:64
 msgid "Who in Forum"
 msgstr ""
 
@@ -588,7 +631,7 @@ msgid "Message already exists"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
-#: modules/johncms/forum/templates/public/components/message.twig:118
+#: modules/johncms/forum/templates/public/components/message.twig:119
 msgid "Edit"
 msgstr ""
 
@@ -605,14 +648,14 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:61
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:86
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:44
-#: modules/johncms/forum/templates/public/components/message.twig:90
-#: modules/johncms/forum/templates/public/components/message.twig:93
-#: modules/johncms/forum/templates/public/components/message.twig:135
-#: modules/johncms/forum/templates/public/components/message.twig:138
+#: modules/johncms/forum/templates/public/components/message.twig:91
+#: modules/johncms/forum/templates/public/components/message.twig:94
+#: modules/johncms/forum/templates/public/components/message.twig:136
+#: modules/johncms/forum/templates/public/components/message.twig:139
 #: modules/johncms/forum/templates/public/components/poll-form.twig:79
-#: modules/johncms/forum/templates/public/topic.twig:171
-#: modules/johncms/forum/templates/public/topic.twig:273
-#: modules/johncms/forum/templates/public/topic.twig:294
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:48
+#: modules/johncms/forum/templates/public/topic.twig:252
+#: modules/johncms/forum/templates/public/topic.twig:274
 msgid "Delete"
 msgstr ""
 
@@ -706,6 +749,7 @@ msgid "Hidden by"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:84
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:21
 #: modules/johncms/forum/templates/public/filter-by-author.twig:44
 msgid "Posts"
 msgstr ""
@@ -784,22 +828,22 @@ msgstr ""
 msgid "A post may hold %d files at most."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:154
+#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:158
 #, php-format
 msgid "The file %s is larger than %d KB."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:158
+#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:162
 #, php-format
 msgid "The file %s was not uploaded completely. Choose it again."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:162
+#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:166
 #, php-format
 msgid "The file %s could not be uploaded. Choose it again."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:167
+#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:171
 #, php-format
 msgid "Files of this type cannot be attached: %s."
 msgstr ""
@@ -849,7 +893,7 @@ msgid "The section holds topics: move them out before it can hold sections"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:79
-#: modules/johncms/forum/templates/public/topics.twig:38
+#: modules/johncms/forum/templates/public/topics.twig:39
 msgid "Category Files"
 msgstr ""
 
@@ -858,53 +902,53 @@ msgid "Section files"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:115
-#: modules/johncms/forum/templates/public/topic.twig:117
+#: modules/johncms/forum/templates/public/topic.twig:124
 msgid "Topic Files"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:158
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:160
 #: modules/johncms/forum/templates/public/files-list.twig:41
 #: modules/johncms/forum/templates/public/files-sections.twig:36
 msgid "New Files"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:189
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:186
 msgid "List of sections"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:295
 msgid "Windows applications"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:296
 msgid "Java applications"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:300
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:297
 msgid "SIS"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:301
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
 msgid "txt"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:302
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
 msgid "Pictures"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:303
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:300
 msgid "Archive"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:304
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:301
 msgid "Videos"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:305
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:302
 msgid "MP3"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:306
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:303
 msgid "Other"
 msgstr ""
 
@@ -1301,7 +1345,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/curators.twig:45
 #: modules/johncms/forum/templates/public/edit-poll.twig:32
 #: modules/johncms/forum/templates/public/edit-post.twig:58
-#: modules/johncms/forum/templates/public/topic.twig:249
+#: modules/johncms/forum/templates/public/topic.twig:228
 msgid "Save"
 msgstr ""
 
@@ -1347,68 +1391,68 @@ msgstr ""
 msgid "Search the forum"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:29
+#: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited:"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:29
+#: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:32
+#: modules/johncms/forum/templates/public/components/message.twig:33
 #: modules/johncms/forum/templates/public/components/topic-row.twig:18
-#: modules/johncms/forum/templates/public/topic.twig:99
+#: modules/johncms/forum/templates/public/topic.twig:109
 msgid "Deleted"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:33
+#: modules/johncms/forum/templates/public/components/message.twig:34
 msgid "Post deleted:"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:35
+#: modules/johncms/forum/templates/public/components/message.twig:36
 msgid "Post restored by:"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:38
-#: modules/johncms/forum/templates/public/components/message.twig:40
+#: modules/johncms/forum/templates/public/components/message.twig:39
+#: modules/johncms/forum/templates/public/components/message.twig:41
 msgid "Select for deleting"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:52
+#: modules/johncms/forum/templates/public/components/message.twig:53
 msgid "A deleted post"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:67
+#: modules/johncms/forum/templates/public/components/message.twig:68
 msgid "Attached files"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:84
+#: modules/johncms/forum/templates/public/components/message.twig:85
 #: modules/johncms/forum/templates/public/files-list.twig:65
 msgid "Downloads"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:89
+#: modules/johncms/forum/templates/public/components/message.twig:90
 msgid "Delete the file?"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:110
-#: modules/johncms/forum/templates/public/topic.twig:39
+#: modules/johncms/forum/templates/public/components/message.twig:111
+#: modules/johncms/forum/templates/public/topic.twig:42
 msgid "Reply"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:113
+#: modules/johncms/forum/templates/public/components/message.twig:114
 msgid "Quote"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:125
+#: modules/johncms/forum/templates/public/components/message.twig:126
 msgid "Restore"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:132
+#: modules/johncms/forum/templates/public/components/message.twig:133
 msgid "Do you really want to delete?"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:133
+#: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "This is the last post of the topic: the topic is deleted with it."
 msgstr ""
 
@@ -1480,13 +1524,29 @@ msgstr[0] ""
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:57
 #: modules/johncms/forum/templates/public/components/stat.twig:12
-#: modules/johncms/forum/templates/public/topic.twig:104
+#: modules/johncms/forum/templates/public/components/topic-stats.twig:10
 msgid "%s post"
 msgid_plural "%s posts"
 msgstr[0] ""
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:59
 msgid "Open the section"
+msgstr ""
+
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:39
+msgid "No posts here"
+msgstr ""
+
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:40
+msgid "The filter by author leaves none of them."
+msgstr ""
+
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:48
+msgid "Delete the chosen posts?"
+msgstr ""
+
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:51
+msgid "Delete selected"
 msgstr ""
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:14
@@ -1498,12 +1558,12 @@ msgid "To the last page"
 msgstr ""
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
-#: modules/johncms/forum/templates/public/topic.twig:96
+#: modules/johncms/forum/templates/public/topic.twig:106
 msgid "Pinned"
 msgstr ""
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:17
-#: modules/johncms/forum/templates/public/topic.twig:97
+#: modules/johncms/forum/templates/public/topic.twig:107
 msgid "Closed"
 msgstr ""
 
@@ -1512,12 +1572,12 @@ msgid "last:"
 msgstr ""
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:32
-#: modules/johncms/forum/templates/public/topic.twig:100
+#: modules/johncms/forum/templates/public/topic.twig:110
 msgid "deleted by %s"
 msgstr ""
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:47
-#: modules/johncms/forum/templates/public/topic.twig:83
+#: modules/johncms/forum/templates/public/topic.twig:92
 msgid "Restore Topic"
 msgstr ""
 
@@ -1526,16 +1586,21 @@ msgid "Delete the topic for good?"
 msgstr ""
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:54
-#: modules/johncms/forum/templates/public/topic.twig:286
+#: modules/johncms/forum/templates/public/topic.twig:265
 msgid "Its posts, poll and files go too. This cannot be undone."
 msgstr ""
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 #: modules/johncms/forum/templates/public/components/topic-row.twig:58
-#: modules/johncms/forum/templates/public/topic.twig:225
-#: modules/johncms/forum/templates/public/topic.twig:285
+#: modules/johncms/forum/templates/public/topic.twig:204
+#: modules/johncms/forum/templates/public/topic.twig:264
 msgid "Delete for good"
 msgstr ""
+
+#: modules/johncms/forum/templates/public/components/topic-stats.twig:11
+msgid "%s view"
+msgid_plural "%s views"
+msgstr[0] ""
 
 #: modules/johncms/forum/templates/public/curators.twig:23
 msgid "Curators are chosen among those who write in the topic."
@@ -1555,8 +1620,8 @@ msgstr ""
 #: modules/johncms/forum/templates/public/edit-post.twig:36
 #: modules/johncms/forum/templates/public/new-topic.twig:59
 #: modules/johncms/forum/templates/public/reply-message.twig:47
-#: modules/johncms/forum/templates/public/topic.twig:323
-#: modules/johncms/forum/templates/public/topic.twig:325
+#: modules/johncms/forum/templates/public/topic.twig:304
+#: modules/johncms/forum/templates/public/topic.twig:306
 msgid "Message"
 msgstr ""
 
@@ -1584,8 +1649,8 @@ msgid "Filter will be display posts from selected authors only"
 msgstr ""
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:52
-#: modules/johncms/forum/templates/public/topic.twig:129
-#: modules/johncms/forum/templates/public/topic.twig:201
+#: modules/johncms/forum/templates/public/topic.twig:132
+#: modules/johncms/forum/templates/public/topic.twig:180
 msgid "Cancel Filter"
 msgstr ""
 
@@ -1594,7 +1659,7 @@ msgid "Filter"
 msgstr ""
 
 #: modules/johncms/forum/templates/public/move-topic.twig:26
-#: modules/johncms/forum/templates/public/topic.twig:262
+#: modules/johncms/forum/templates/public/topic.twig:241
 msgid "Move"
 msgstr ""
 
@@ -1619,7 +1684,7 @@ msgid "Create topic"
 msgstr ""
 
 #: modules/johncms/forum/templates/public/reply-message.twig:68
-#: modules/johncms/forum/templates/public/topic.twig:336
+#: modules/johncms/forum/templates/public/topic.twig:317
 msgid "Write"
 msgstr ""
 
@@ -1696,98 +1761,77 @@ msgstr ""
 msgid "Show period"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:46
+#: modules/johncms/forum/templates/public/topic.twig:50
 msgid "Actions with topic"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:54
+#: modules/johncms/forum/templates/public/topic.twig:59
 msgid "Move Topic"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:57
+#: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Unfix Topic"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:57
+#: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Pin Topic"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:60
+#: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Open Topic"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:60
+#: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Close Topic"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:64
+#: modules/johncms/forum/templates/public/topic.twig:70
 msgid "Curators of the Topic"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:105
-msgid "%s view"
-msgid_plural "%s views"
-msgstr[0] ""
-
-#: modules/johncms/forum/templates/public/topic.twig:126
+#: modules/johncms/forum/templates/public/topic.twig:129
 msgid "Filter by author is activated"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:162
-msgid "No posts here"
-msgstr ""
-
-#: modules/johncms/forum/templates/public/topic.twig:163
-msgid "The filter by author leaves none of them."
-msgstr ""
-
-#: modules/johncms/forum/templates/public/topic.twig:171
-msgid "Delete the chosen posts?"
-msgstr ""
-
-#: modules/johncms/forum/templates/public/topic.twig:174
-msgid "Delete selected"
-msgstr ""
-
-#: modules/johncms/forum/templates/public/topic.twig:212
+#: modules/johncms/forum/templates/public/topic.twig:191
 #: modules/johncms/forum/templates/public/visitors.twig:28
 msgid "Who is here"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:220
-#: modules/johncms/forum/templates/public/topic.twig:280
+#: modules/johncms/forum/templates/public/topic.twig:199
+#: modules/johncms/forum/templates/public/topic.twig:259
 msgid "Hide"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:226
+#: modules/johncms/forum/templates/public/topic.twig:205
 msgid "Its files go too. This cannot be undone."
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:271
+#: modules/johncms/forum/templates/public/topic.twig:250
 msgid "Delete the topic?"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:293
+#: modules/johncms/forum/templates/public/topic.twig:273
 msgid "Do you really want to delete a poll?"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:318
+#: modules/johncms/forum/templates/public/topic.twig:299
 msgid "Do not answer this post"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:343
+#: modules/johncms/forum/templates/public/topic.twig:324
 msgid "The topic is closed: no new posts."
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topic.twig:347
+#: modules/johncms/forum/templates/public/topic.twig:328
 msgid "Sign in to answer in the topic."
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topics.twig:51
+#: modules/johncms/forum/templates/public/topics.twig:56
 msgid "No topics in this section"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/topics.twig:52
+#: modules/johncms/forum/templates/public/topics.twig:57
 msgid "Start the first one."
 msgstr ""
 

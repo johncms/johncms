@@ -47,7 +47,9 @@ $(function () {
     opener: element => element.find('img')
   };
 
-  $('.image-gallery').each(function () {
+  // A gallery is set up once; the posts and comments a live list brings hold new ones.
+  const setUpGalleries = root => $(root).find('.image-gallery').not('[data-lightbox-ready]').each(function () {
+    this.dataset.lightboxReady = '1';
     $(this).magnificPopup({
       delegate: '.gallery-item',
       type: 'image',
@@ -62,6 +64,8 @@ $(function () {
       zoom
     });
   });
+  setUpGalleries(document);
+  document.addEventListener('live-list:update', event => setUpGalleries(event.target));
 
   // A single picture that arrives later in a live comment uses the same options.
   $(document.body).magnificPopup({

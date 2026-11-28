@@ -4,10 +4,11 @@
     @var post         \Johncms\Modules\Forum\Application\DTO\ForumPostDTO
     @var can_moderate bool The post can be marked for deleting together with others (the form #topic-bulk-delete).
     @var last_post    bool The post is the last one in sight: deleting it takes the topic with it.
+    @var added        bool The post was just written: the live list brings it into view.
 #}
 {% set author = post.author %}
 {# The data-comment-* marks are read by comments.js: Reply and Quote fill the form under the topic. #}
-<article class="site-comment site-forum-post{{ post.isDeleted ? ' site-forum-post--deleted' : '' }}" id="post-{{ post.id }}" data-comment data-comment-id="{{ post.id }}">
+<article class="site-comment site-forum-post{{ post.isDeleted ? ' site-forum-post--deleted' : '' }}" id="post-{{ post.id }}" data-comment data-comment-id="{{ post.id }}"{% if added|default(false) %} data-live-list-target{% endif %}>
     <div class="site-comment__avatar">
         {% if author.profileUrl %}<a href="{{ author.profileUrl }}" tabindex="-1" aria-hidden="true">{% endif %}
         <img src="{{ avatar(author.id ?? 0) }}" alt="" width="40" height="40" loading="lazy">

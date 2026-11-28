@@ -9,6 +9,7 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Domain\Storage\ForumAttachmentStorageInterface;
+use Johncms\Modules\Forum\Application\DTO\DeletePostOutcome;
 use Johncms\Modules\Forum\Application\DTO\DeletePostResultDTO;
 use Johncms\Modules\Forum\Application\DTO\EditPostContextDTO;
 use Johncms\Modules\Forum\Application\Services\ForumSectionPathService;
@@ -86,8 +87,10 @@ final readonly class DeletePostUseCase
 
                 $redirectUrl = $this->sectionPathService->getSectionUrlById($topic->section_id) ?? '/forum/';
                 $shouldRecountTopic = false;
+                $outcome = DeletePostOutcome::TopicDeleted;
             } else {
                 $redirectUrl = $this->topicPathService->getTopicUrl($topic, $page > 1 ? $page : null);
+                $outcome = DeletePostOutcome::PostDeleted;
             }
         } else {
             $this->fileRepository->markDeletedByPostId($message->id);
@@ -96,9 +99,11 @@ final readonly class DeletePostUseCase
                 $this->topicRepository->markDeleted($topic->id, $this->currentUser->user()->name);
                 $redirectUrl = $this->sectionPathService->getSectionUrlById($topic->section_id) ?? '/forum/';
                 $shouldRecountTopic = false;
+                $outcome = DeletePostOutcome::TopicHidden;
             } else {
                 $this->messageRepository->markDeletedById($message->id, $this->currentUser->user()->name);
                 $redirectUrl = $this->topicPathService->getTopicUrl($topic, $context->page > 1 ? $context->page : null);
+                $outcome = DeletePostOutcome::PostHidden;
             }
         }
 
@@ -106,6 +111,6 @@ final readonly class DeletePostUseCase
             $this->topicStatsRecalculator->recalculate($topic->id);
         }
 
-        return new DeletePostResultDTO($redirectUrl);
+        return new DeletePostResultDTO($redirectUrl, $outcome);
     }
 }

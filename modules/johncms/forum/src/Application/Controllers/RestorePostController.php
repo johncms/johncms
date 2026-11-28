@@ -11,6 +11,7 @@ use Johncms\Modules\Forum\Application\UseCases\EnsureEditPostAccessUseCase;
 use Johncms\Modules\Forum\Application\UseCases\GetEditPostContextUseCase;
 use Johncms\Modules\Forum\Application\UseCases\RestorePostUseCase;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Http\Session;
 
 final readonly class RestorePostController
 {
@@ -19,6 +20,7 @@ final readonly class RestorePostController
         private GetEditPostContextUseCase $contextUseCase,
         private EnsureEditPostAccessUseCase $accessUseCase,
         private RestorePostUseCase $restorePostUseCase,
+        private Session $session,
     ) {
     }
 
@@ -50,6 +52,7 @@ final readonly class RestorePostController
         }
 
         $this->restorePostUseCase->execute($context);
-        redirect($context->backUrl);
+        $this->session->flash(ForumTopicController::MESSAGE, __('The post is restored'));
+        redirect($context->backUrl . '#post-' . $context->message->id);
     }
 }

@@ -8,6 +8,7 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploadBindException;
 use Johncms\Http\Request;
+use Johncms\Http\Session;
 use Johncms\Http\UploadedFileMapper;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Forum\Application\DTO\EditPostContextDTO;
@@ -41,6 +42,7 @@ final readonly class EditPostController
         private ForumPostFiles $postFiles,
         private UploadedFileMapper $uploadedFiles,
         private NavChain $navChain,
+        private Session $session,
     ) {
     }
 
@@ -106,7 +108,8 @@ final readonly class EditPostController
             return $this->form($context, $page, $sent, ['files' => [__('The files could not be saved. Try again.')]]);
         }
 
-        redirect($context->topic->url . ($context->page > 1 ? '?page=' . $context->page : ''));
+        $this->session->flash(ForumTopicController::MESSAGE, __('Changes saved'));
+        redirect($context->topic->url . ($context->page > 1 ? '?page=' . $context->page : '') . '#post-' . $context->message->id);
     }
 
     /**

@@ -25,6 +25,12 @@ final readonly class ForumTopicController
     /** The result of an action on the topic (a vote, a poll removed), shown as a toast after the redirect. */
     public const string MESSAGE = 'forum_topic_message';
 
+    /** The post just written: the live list brings it into view, the redirect's anchor does not reach the server. */
+    public const string ADDED = 'forum_topic_added';
+
+    /** Why the post sent from under the topic was not taken, said above the form that keeps the text. */
+    public const string REPLY_ERROR = 'forum_topic_reply_error';
+
     public function __construct(
         private Session $session,
         private CurrentUser $currentUser,
@@ -90,8 +96,9 @@ final readonly class ForumTopicController
         $filterSuffix = $page > 1 ? '?page=' . $page : '';
         $canModerate = $this->accessChecker->allows(ForumPermissions::TOPIC_MODERATE);
 
+        // The live list asks for the changing parts alone: the posts, the error of the form, its token.
         return new ViewResponse(
-            '@forum/public/topic.twig',
+            $request->isXmlHttpRequest() ? '@forum/public/topic-live.twig' : '@forum/public/topic.twig',
             array_merge(
                 $result->viewData,
                 [
@@ -105,6 +112,8 @@ final readonly class ForumTopicController
                     ],
                     'views'            => (int) $topic->view_count,
                     'message'          => (string) $this->session->getFlash(self::MESSAGE),
+                    'added'            => (int) $this->session->getFlash(self::ADDED),
+                    'reply_error'      => (string) $this->session->getFlash(self::REPLY_ERROR),
                     // The count is empty in topics that were never recounted.
                     'one_post_in_sight' => (int) $topic->post_count <= 1,
                     'title'            => $meta->title,

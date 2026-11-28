@@ -15,6 +15,7 @@ use Johncms\Modules\Forum\Application\UseCases\DeleteTopicUseCase;
 use Johncms\Modules\Forum\Application\UseCases\GetDeleteTopicContextUseCase;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Http\Session;
 
 final readonly class DeleteTopicController
 {
@@ -25,6 +26,7 @@ final readonly class DeleteTopicController
         private DeleteTopicUseCase $deleteTopicUseCase,
         private ForumSectionPathService $sectionPathService,
         private AccessCheckerInterface $accessChecker,
+        private Session $session,
     ) {
     }
 
@@ -62,8 +64,10 @@ final readonly class DeleteTopicController
         // A moderator asking for more than they may delete hides the topic, as the dialog offers.
         if ($forGood && $this->accessChecker->allows(ForumPermissions::TOPIC_DESTROY)) {
             $this->deleteTopicUseCase->deleteTopic($topic->id);
+            $this->session->flash(ForumTopicController::MESSAGE, __('The topic is deleted'));
         } else {
             $this->deleteTopicUseCase->hideTopic($topic->id, $this->currentUser->user()->name);
+            $this->session->flash(ForumTopicController::MESSAGE, __('The topic is hidden'));
         }
 
         redirect($this->sectionPathService->getSectionUrlById($topic->section_id) ?? '/forum/');

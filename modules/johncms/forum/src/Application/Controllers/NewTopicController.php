@@ -27,6 +27,7 @@ use Johncms\Modules\Forum\Domain\Models\ForumMessage;
 use Johncms\Modules\Forum\Domain\Models\ForumTopic;
 use Johncms\Http\Environment;
 use Johncms\Http\Request;
+use Johncms\Http\Session;
 use Johncms\Http\UploadedFileMapper;
 use Johncms\Http\View\ViewResponse;
 use Symfony\Component\HttpFoundation\Response;
@@ -45,6 +46,7 @@ final readonly class NewTopicController
         private EditorContentNormalizer $editorContentNormalizer,
         private ContentRendererInterface $content,
         private NavChain $navChain,
+        private Session $session,
         private CurrentUser $currentUser,
         private ForumErrorRenderer $forumErrorRenderer,
         private GetNewTopicContextUseCase $contextUseCase,
@@ -150,6 +152,7 @@ final readonly class NewTopicController
                         return $result;
                     });
 
+                    $this->session->flash(ForumTopicController::MESSAGE, __('The topic is created'));
                     redirect($result->topicUrl);
                 } catch (EditorUploadBindException $exception) {
                     $errors = ['message' => [$exception->getMessage()]];

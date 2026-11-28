@@ -2036,3 +2036,30 @@ msgstr "Попробуйте другие слова или поищите в с
 
 msgid "Try other words or search in the topic names."
 msgstr "Попробуйте другие слова или поищите в названиях тем."
+
+msgid "Your message is published"
+msgstr "Ваше сообщение опубликовано"
+
+msgid "The topic is created"
+msgstr "Тема создана"
+
+msgid "The post is hidden"
+msgstr "Сообщение скрыто"
+
+msgid "The post is deleted"
+msgstr "Сообщение удалено"
+
+msgid "The topic is hidden"
+msgstr "Тема скрыта"
+
+msgid "The topic is deleted"
+msgstr "Тема удалена"
+
+msgid "The file is deleted"
+msgstr "Файл удалён"
+
+msgid "The post is restored"
+msgstr "Сообщение восстановлено"
+
+msgid "The topic is restored"
+msgstr "Тема восстановлена"

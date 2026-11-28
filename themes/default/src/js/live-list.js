@@ -57,6 +57,9 @@ function initLiveList(root) {
     const request = new AbortController();
     pending = request;
     root.setAttribute('aria-busy', 'true');
+    // Read before the buttons are disabled: a disabled button is left out of the form, and the one
+    // that sent it may carry a name the server looks for.
+    const body = form ? new FormData(form, submitter) : undefined;
     const buttons = form ? [...form.querySelectorAll('button[type="submit"], input[type="submit"]')] : [];
     buttons.forEach(button => button.disabled = true);
     // The focus is lost with the region it is in, so it is moved to the start of the new one.
@@ -67,7 +70,7 @@ function initLiveList(root) {
     try {
       response = await fetch(url, {
         method: form ? 'POST' : 'GET',
-        body: form ? new FormData(form, submitter) : undefined,
+        body,
         headers: {'X-Requested-With': 'XMLHttpRequest'},
         credentials: 'same-origin',
         cache: 'no-store',

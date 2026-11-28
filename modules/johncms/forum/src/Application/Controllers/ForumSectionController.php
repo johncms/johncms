@@ -70,6 +70,8 @@ final readonly class ForumSectionController
             $meta = new PageMeta($result->section->name, $page, $result->section->calculated_meta_description);
             $extra['title'] = $meta->title;
             $extra['description'] = $meta->description;
+            // A topic deleted or hidden from its own page lands here.
+            $extra['message'] = (string) $this->session->getFlash(ForumTopicController::MESSAGE);
         }
 
         return new ViewResponse($result->template, array_merge($result->viewData, $extra));

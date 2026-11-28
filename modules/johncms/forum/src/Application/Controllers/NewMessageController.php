@@ -114,7 +114,7 @@ final readonly class NewMessageController
             $errors = ['_form' => [__('The form was already sent or is out of date. Send it again if needed.')]];
         }
         if ($errors !== []) {
-            return $this->form($topic, $page, $sent, $replyTo, $errors);
+            return $this->refuse($request, $topic, $page, $sent, $replyTo, $errors);
         }
 
         if ($this->session->get('fsort_id') === $topic->id) {
@@ -145,12 +145,33 @@ final readonly class NewMessageController
                 return $result;
             });
         } catch (EditorUploadBindException $exception) {
-            return $this->form($topic, $page, $sent, $replyTo, ['message' => [$exception->getMessage()]]);
+            return $this->refuse($request, $topic, $page, $sent, $replyTo, ['message' => [$exception->getMessage()]]);
         } catch (StorageException) {
-            return $this->form($topic, $page, $sent, $replyTo, ['files' => [__('The files could not be saved. Try again.')]]);
+            return $this->refuse($request, $topic, $page, $sent, $replyTo, ['files' => [__('The files could not be saved. Try again.')]]);
         }
 
-        redirect($this->topicPathService->getTopicUrlById($result->topicId, $result->page > 1 ? $result->page : null) ?? '/forum/');
+        // On the page of the post and at the post itself: the page alone would leave the visitor at
+        // its top, not knowing whether the post went in.
+        $this->session->flash(ForumTopicController::MESSAGE, __('Your message is published'));
+        $this->session->flash(ForumTopicController::ADDED, $result->messageId);
+        redirect(($this->topicPathService->getTopicUrlById($result->topicId, $result->page > 1 ? $result->page : null) ?? '/forum/') . '#post-' . $result->messageId);
+    }
+
+    /**
+     * A post that was not taken. The live list keeps the text in the form under the topic, so it is
+     * given the topic again with the reason above the form; without the script the reason stands
+     * beside the fields on the page of the form.
+     *
+     * @param array<string, list<string>> $errors
+     */
+    private function refuse(Request $request, ForumTopic $topic, int $page, string $msg, int $replyTo, array $errors): ViewResponse
+    {
+        if (! $request->isXmlHttpRequest()) {
+            return $this->form($topic, $page, $msg, $replyTo, $errors);
+        }
+
+        $this->session->flash(ForumTopicController::REPLY_ERROR, implode(' ', array_merge(...array_values($errors))));
+        redirect($topic->url . ($page > 1 ? '?page=' . $page : '') . '#topic-reply');
     }
 
     /**
