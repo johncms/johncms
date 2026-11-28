@@ -83,7 +83,7 @@ final class SmiliesMapTest extends TestCase
     {
         $html = (new SmiliesRenderer($this->map()))->render('hi :smile');
 
-        self::assertSame('hi <img src="' . rtrim((string) (config('johncms')['homeurl'] ?? ''), '/') . '/assets/emoticons/simply/smile.gif" alt="" />', $html);
+        self::assertSame('hi <img class="smiley" src="' . rtrim((string) (config('johncms')['homeurl'] ?? ''), '/') . '/assets/emoticons/simply/smile.gif" alt="" />', $html);
     }
 
     private function map(): SmiliesMap

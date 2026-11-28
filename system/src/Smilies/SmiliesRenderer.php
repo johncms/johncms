@@ -43,7 +43,7 @@ final class SmiliesRenderer implements SmiliesRendererInterface
         $homeUrl = rtrim((string) (config('johncms')['homeurl'] ?? ''), '/');
 
         return $this->html[$key] = array_map(
-            static fn(string $path): string => '<img src="' . htmlspecialchars($homeUrl . '/' . $path) . '" alt="" />',
+            static fn(string $path): string => '<img class="smiley" src="' . htmlspecialchars($homeUrl . '/' . $path) . '" alt="" />',
             $paths
         );
     }

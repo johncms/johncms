@@ -49,3 +49,10 @@ kbd {
 ::selection {
   background: color-mix(in oklab, var(--accent) 30%, transparent);
 }
+
+// A smiley stands on the line of the text, as a letter does: the reset of Bootstrap centres an
+// image on the line, and a tall one then lifts the words beside it to its middle.
+img.smiley {
+  max-inline-size: 100%;
+  vertical-align: baseline;
+}
