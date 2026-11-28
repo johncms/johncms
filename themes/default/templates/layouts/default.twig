@@ -61,14 +61,14 @@
                 {% if layout_page_heading|trim %}<div class="site-page-heading">{{ layout_page_heading }}</div>{% endif %}
                 {% set layout_header_ads = ads('content_header') %}
                 {% if layout_header_ads %}
-                    <div class="site-ads site-ads--content">
+                    <div class="site-ads site-ads--content site-ads--header">
                         {% for block in layout_header_ads %}<div>{{ block }}</div>{% endfor %}
                     </div>
                 {% endif %}
                 {% block content %}{% endblock %}
                 {% set layout_footer_ads = ads('content_footer') %}
                 {% if layout_footer_ads %}
-                    <div class="site-ads site-ads--content">
+                    <div class="site-ads site-ads--content site-ads--footer">
                         {% for block in layout_footer_ads %}<div>{{ block }}</div>{% endfor %}
                     </div>
                 {% endif %}

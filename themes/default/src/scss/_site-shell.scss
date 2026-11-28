@@ -227,7 +227,9 @@
     a { color: inherit; }
   }
 
-  &--content { margin-block: 0 1.25rem; font-size: .8125rem; }
+  &--content { font-size: .8125rem; }
+  &--header { margin-block: 0 1.25rem; }
+  &--footer { margin-block: 1.5rem 0; }
 }
 
 .site-main {
@@ -440,7 +442,9 @@
   .site-page-heading { margin-block-end: 1.75rem; }
   .site-page-heading h1 { font-size: 2.5rem; font-weight: 800; line-height: 1.05; letter-spacing: -.03em; }
   .site-page-heading__subtitle { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: .75rem 0 0; color: var(--fg-muted); font-size: .90625rem; }
-  .site-ads--content { margin-block: 0 1.375rem; font-size: .75rem; }
+  .site-ads--content { font-size: .75rem; }
+  .site-ads--header { margin-block-end: 1.375rem; }
+  .site-ads--footer { margin-block-start: 1.75rem; }
 }
 
 .site-content.site-content--wide { max-inline-size: 76rem; }
