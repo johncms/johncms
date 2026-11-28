@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Album\Infrastructure\Persistence\Repository;
 
+use Closure;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
@@ -190,25 +191,13 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
             return [];
         }
 
-        // One query for the whole list: the photos of each album are numbered from the newest
-        $ranked = AlbumPhoto::query()
-            ->whereIn('album_id', $albumIds)
-            ->select(['album_id', 'id'])
-            ->selectRaw('ROW_NUMBER() OVER (PARTITION BY album_id ORDER BY id DESC) AS position');
-
-        $latest = [];
-        foreach (
-            AlbumPhoto::query()
-                ->fromSub($ranked, 'ranked')
-                ->where('position', '<=', $perAlbum)
-                ->orderBy('album_id')
-                ->orderBy('position')
-                ->get(['album_id', 'id']) as $row
-        ) {
-            $latest[(int) $row->album_id][] = (int) $row->id;
-        }
-
-        return $latest;
+        return $this->latestIdsByGroups(
+            column: 'album_id',
+            groupIds: $albumIds,
+            perGroup: $perAlbum,
+            newestFirst: ['id'],
+            photosOf: static fn (int $albumId): Builder => AlbumPhoto::query()->where('album_id', $albumId),
+        );
     }
 
     public function recordView(int $userId, int $photoId, int $time): void
@@ -455,21 +444,44 @@ final class EloquentAlbumPhotoRepository implements AlbumPhotoRepositoryInterfac
             return [];
         }
 
-        $ranked = $this->publicPhotos()
-            ->whereIn('user_id', $ownerIds)
-            ->select(['user_id', 'id'])
-            ->selectRaw('ROW_NUMBER() OVER (PARTITION BY user_id ORDER BY time DESC, id DESC) AS position');
+        return $this->latestIdsByGroups(
+            column: 'user_id',
+            groupIds: $ownerIds,
+            perGroup: $perOwner,
+            newestFirst: ['time', 'id'],
+            photosOf: fn (int $ownerId): Builder => $this->publicByOwner($ownerId),
+        );
+    }
+
+    /**
+     * The latest photos of several groups in one query: a limited query per group joined with UNION ALL,
+     * since MySQL 5.7 has no window functions to number the rows of each group.
+     *
+     * @param list<int> $groupIds
+     * @param non-empty-list<string> $newestFirst
+     * @param Closure(int): Builder<AlbumPhoto> $photosOf
+     * @return array<int, list<int>>
+     */
+    private function latestIdsByGroups(string $column, array $groupIds, int $perGroup, array $newestFirst, Closure $photosOf): array
+    {
+        $query = null;
+        foreach (array_unique($groupIds) as $groupId) {
+            $part = $photosOf($groupId)->select(array_unique([$column, 'id', ...$newestFirst]))->limit($perGroup);
+            foreach ($newestFirst as $order) {
+                $part->orderByDesc($order);
+            }
+            $query = $query === null ? $part : $query->unionAll($part);
+        }
+
+        // Ordering after the unions sorts their combined rows
+        $query->orderBy($column);
+        foreach ($newestFirst as $order) {
+            $query->orderByDesc($order);
+        }
 
         $latest = [];
-        foreach (
-            AlbumPhoto::query()
-                ->fromSub($ranked, 'ranked')
-                ->where('position', '<=', $perOwner)
-                ->orderBy('user_id')
-                ->orderBy('position')
-                ->get(['user_id', 'id']) as $row
-        ) {
-            $latest[(int) $row->user_id][] = (int) $row->id;
+        foreach ($query->get() as $row) {
+            $latest[(int) $row->{$column}][] = (int) $row->id;
         }
 
         return $latest;
