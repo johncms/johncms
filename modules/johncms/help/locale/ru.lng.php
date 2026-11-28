@@ -63,6 +63,40 @@
       'or' => 'или',
       'Delete' => 'Удалить',
       'Add' => 'Добавить',
+      'What may and may not be posted on the forum' => 'Что можно и чего нельзя публиковать на форуме',
+      'Ready-made pictures for the photo of your profile' => 'Готовые картинки для фото вашего профиля',
+      '%s avatar' => 
+      array (
+        0 => '%s аватар',
+        1 => '%s аватара',
+        2 => '%s аватаров',
+        3 => '%s аватаров',
+      ),
+      'Smilies for messages and your own set of favourites' => 'Смайлы для сообщений и ваш набор любимых',
+      '%s smiley' => 
+      array (
+        0 => '%s смайл',
+        1 => '%s смайла',
+        2 => '%s смайлов',
+        3 => '%s смайлов',
+      ),
+      'Choose an avatar to put it on your profile' => 'Выберите аватар, чтобы поставить его в профиль',
+      '%s set' => 
+      array (
+        0 => '%s набор',
+        1 => '%s набора',
+        2 => '%s наборов',
+        3 => '%s наборов',
+      ),
+      'The rules of the site and the pictures for your profile and messages' => 'Правила сайта и картинки для профиля и сообщений',
+      'The smilies you keep at hand in the editor' => 'Смайлы, которые всегда под рукой в редакторе',
+      'Your set is empty' => 'Ваш набор пуст',
+      'Pick smilies in the catalogue to keep them here' => 'Выберите смайлы в каталоге, и они появятся здесь',
+      'Tick the smilies to take them out of your set' => 'Отметьте смайлы, чтобы убрать их из набора',
+      'Remove from my smilies' => 'Убрать из моих смайлов',
+      'Tick the smilies to add them to your set' => 'Отметьте смайлы, чтобы добавить их в свой набор',
+      'In your set' => 'В наборе',
+      'Add to my smilies' => 'Добавить в мои смайлы',
     ),
   ),
 );

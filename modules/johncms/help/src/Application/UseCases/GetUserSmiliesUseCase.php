@@ -11,6 +11,8 @@ final readonly class GetUserSmiliesUseCase
 {
     public const USER_SMILIES_MAX = 20;
 
+    private const int PREVIEWS = 6;
+
     public function __construct(
         private CurrentUser $currentUser,
     ) {
@@ -25,7 +27,34 @@ final readonly class GetUserSmiliesUseCase
 
     public function categoryTitle(string $cat): string
     {
-        return $this->categories()[$cat] ?? ucfirst(htmlspecialchars($cat));
+        return $this->categories()[$cat] ?? ucfirst($cat);
+    }
+
+    /**
+     * The sets of smilies anyone may use, by name, each with a few of its smilies.
+     *
+     * @return list<array{url: string, name: string, count: int, previews: list<string>}>
+     */
+    public function sets(): array
+    {
+        $sets = [];
+        foreach (glob(ASSETS_PATH . 'emoticons/user/*', GLOB_ONLYDIR) ?: [] as $dir) {
+            $cat = basename($dir);
+            $files = $this->files($cat);
+            $sets[] = [
+                'url'      => '/help/smilies/' . urlencode($cat) . '/',
+                'name'     => $this->categoryTitle($cat),
+                'count'    => count($files),
+                'previews' => array_map(
+                    static fn(string $file): string => '/assets/emoticons/user/' . $cat . '/' . basename($file),
+                    array_slice($files, 0, self::PREVIEWS)
+                ),
+            ];
+        }
+
+        usort($sets, static fn(array $a, array $b): int => strcasecmp($a['name'], $b['name']));
+
+        return $sets;
     }
 
     public function count(string $cat): int

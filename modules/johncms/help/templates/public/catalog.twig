@@ -1,29 +1,77 @@
 {#
-    A catalogue of sets — of smilies or of avatars.
+    A catalogue of sets — of smilies or of avatars — each shown with a few of its pictures.
 
-    @param list<array{url: string, name: string, count: int}> items
-    @param string back_url
+    @var kind     string     smilies or avatars: the size of the pictures and the words of the counts.
+    @var sets     array[]    url, name, count, previews (picture URLs).
+    @var total    int        Pictures in all the sets together.
+    @var personal array|null url, count, max: the member's own set of smilies; null for a guest and for avatars.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block page_subtitle %}
+    {% if total %}
+        <p class="site-page-heading__subtitle">
+            <span class="site-page-stat">
+                <span class="site-page-stat__dot" aria-hidden="true"></span>
+                {{ n__('%s set', '%s sets', sets|length)|format(sets|length|format_number) }} ·
+                {% if kind == 'avatars' %}
+                    {{ n__('%s avatar', '%s avatars', total)|format(total|format_number) }}
+                {% else %}
+                    {{ n__('%s smiley', '%s smilies', total)|format(total|format_number) }}
+                {% endif %}
+            </span>
+        </p>
+    {% endif %}
+{% endblock %}
+
 {% block content %}
-    <div class="row">
-        <div class="col-md-6">
-            {% if items is empty %}
-                {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}
-            {% else %}
-                <div class="list-group">
-                    {% for item in items %}
-                        <a href="{{ item.url }}" class="list-group-item d-flex justify-content-between align-items-center">
-                            {{ item.name }}
-                            <span class="badge rounded-pill">{{ item.count }}</span>
-                        </a>
-                    {% endfor %}
+    <div class="site-help">
+        {% if personal %}
+            <a class="card site-help-personal" href="{{ personal.url }}">
+                <div class="card-body site-help-personal__main">
+                    <span class="site-help-link__icon" aria-hidden="true">
+                        {% include '@theme/components/icon.twig' with {name: 'star', size: 18} only %}
+                    </span>
+                    <span class="site-help-personal__body">
+                        <span class="site-help-link__title">{{ __('My smilies') }}</span>
+                        <span class="site-help-personal__progress" aria-hidden="true">
+                            <span style="inline-size: {{ (personal.count / personal.max * 100)|round }}%"></span>
+                        </span>
+                    </span>
+                    <span class="site-help-personal__count">{{ personal.count }} / {{ personal.max }}</span>
+                    <span class="site-help-link__chev" aria-hidden="true">
+                        {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14, class: 'site-icon--directional'} only %}
+                    </span>
                 </div>
-            {% endif %}
-            <div class="mt-3">
-                <a href="{{ back_url }}">{{ __('Back') }}</a>
+            </a>
+        {% endif %}
+
+        {% if sets is empty %}
+            {% include '@theme/components/empty-state.twig' with {
+                icon: kind == 'avatars' ? 'circle-user' : 'smile',
+                title: __('The list is empty'),
+                description: '',
+            } only %}
+        {% else %}
+            <div class="site-help-sets site-help-sets--{{ kind }}">
+                {% for set in sets %}
+                    <a class="card site-help-set" href="{{ set.url }}">
+                        <div class="card-body">
+                            <span class="site-help-set__previews" aria-hidden="true">
+                                {% for picture in set.previews %}
+                                    <img src="{{ picture }}" alt="" loading="lazy">
+                                {% endfor %}
+                            </span>
+                            <span class="site-help-set__foot">
+                                <span class="site-help-set__name">{{ set.name }}</span>
+                                <span class="site-help-set__count">{{ set.count|format_number }}</span>
+                            </span>
+                        </div>
+                    </a>
+                {% endfor %}
             </div>
-        </div>
+        {% endif %}
     </div>
 {% endblock %}

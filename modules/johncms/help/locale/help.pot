@@ -4,7 +4,7 @@ msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:42
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:54
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:46
 msgid "For administration"
 msgstr ""
 
@@ -13,13 +13,13 @@ msgid "Access forbidden"
 msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:52
-#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:29
+#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:31
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:50
 #: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:29
-#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:32
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:36
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:53
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:63
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:36
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:38
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:53
 #: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
@@ -29,16 +29,16 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:54
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:64
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:34
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:36
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:54
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:64
 msgid "Smiles"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:27
+#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:29
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:51
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:60
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
-#: modules/johncms/help/templates/public/index.twig:11
 msgid "Avatars"
 msgstr ""
 
@@ -60,17 +60,46 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:89
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:44
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:45
-#: modules/johncms/help/templates/public/catalog.twig:25
-#: modules/johncms/help/templates/public/components/list-footer.twig:19
-#: modules/johncms/help/templates/public/forum-rules.twig:41
-#: modules/johncms/help/templates/public/index.twig:15
 msgid "Back"
 msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:27
-#: modules/johncms/help/templates/public/index.twig:10
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:52
 msgid "Forum rules"
 msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:53
+#: modules/johncms/help/templates/public/forum-rules.twig:9
+msgid "What may and may not be posted on the forum"
+msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:61
+msgid "Ready-made pictures for the photo of your profile"
+msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:62
+#: modules/johncms/help/templates/public/avatar-list.twig:17
+#: modules/johncms/help/templates/public/catalog.twig:20
+#, php-format
+msgid "%s avatar"
+msgid_plural "%s avatars"
+msgstr[0] ""
+
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:68
+msgid "Smilies"
+msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:69
+msgid "Smilies for messages and your own set of favourites"
+msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:70
+#: modules/johncms/help/templates/public/catalog.twig:22
+#: modules/johncms/help/templates/public/smilies-list.twig:20
+#, php-format
+msgid "%s smiley"
+msgid_plural "%s smilies"
+msgstr[0] ""
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
@@ -85,8 +114,8 @@ msgid "You are not logged in"
 msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:46
-#: modules/johncms/help/templates/public/smilies-list.twig:24
+#: modules/johncms/help/templates/public/catalog.twig:38
+#: modules/johncms/help/templates/public/smilies-list.twig:39
 msgid "My smilies"
 msgstr ""
 
@@ -95,6 +124,8 @@ msgid "File does not exist"
 msgstr ""
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
+#: modules/johncms/help/templates/public/avatar-list.twig:35
+#: modules/johncms/help/templates/public/avatar-list.twig:36
 msgid "Set to Profile"
 msgstr ""
 
@@ -118,174 +149,190 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:89
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:84
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:113
 msgid "Animals"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:90
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:85
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:114
 msgid "Brawl, Weapons"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:91
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:86
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:115
 msgid "Emotions"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:92
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:87
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:116
 msgid "Flowers"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:93
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:88
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:117
 msgid "Food, Alcohol"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:94
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:89
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:118
 msgid "Gestures"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:95
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:90
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:119
 msgid "Holidays"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:96
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:91
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:120
 msgid "Love"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:97
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:92
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:121
 msgid "Miscellaneous"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:98
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:93
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:122
 msgid "Music, Dancing"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:99
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:94
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:123
 msgid "Sports"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:100
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:95
+#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:124
 msgid "Technology"
 msgstr ""
 
-#: modules/johncms/help/templates/public/avatar-list.twig:13
-#: modules/johncms/help/templates/public/catalog.twig:13
-#: modules/johncms/help/templates/public/my-smilies-list.twig:14
-#: modules/johncms/help/templates/public/smilies-list.twig:16
+#: modules/johncms/help/templates/public/avatar-list.twig:26
+#: modules/johncms/help/templates/public/catalog.twig:54
+#: modules/johncms/help/templates/public/smilies-list.twig:29
 msgid "The list is empty"
 msgstr ""
 
-#: modules/johncms/help/templates/public/components/list-footer.twig:15
+#: modules/johncms/help/templates/public/avatar-list.twig:29
+msgid "Choose an avatar to put it on your profile"
+msgstr ""
+
+#: modules/johncms/help/templates/public/catalog.twig:18
+msgid "%s set"
+msgid_plural "%s sets"
+msgstr[0] ""
+
+#: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
 msgstr ""
 
-#: modules/johncms/help/templates/public/confirm.twig:28
+#: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:8
+#: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:10
+#: modules/johncms/help/templates/public/forum-rules.twig:19
 msgid "Advertising messages"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:11
+#: modules/johncms/help/templates/public/forum-rules.twig:20
 msgid "The messages containing direct propagation of racial, national and religious animosity"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:12
+#: modules/johncms/help/templates/public/forum-rules.twig:21
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:13
+#: modules/johncms/help/templates/public/forum-rules.twig:22
 msgid "The messages obviously offending someone, espcially forum users"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:14
+#: modules/johncms/help/templates/public/forum-rules.twig:23
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:15
+#: modules/johncms/help/templates/public/forum-rules.twig:24
 msgid "Publishing deleted by moderator messages repeatedly"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:16
+#: modules/johncms/help/templates/public/forum-rules.twig:25
 msgid "Post messages not related to the topic"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:17
+#: modules/johncms/help/templates/public/forum-rules.twig:26
 msgid "Continuing topics that have been closed by moderator"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:20
+#: modules/johncms/help/templates/public/forum-rules.twig:32
 msgid "ABSOLUTELY FORBIDDEN"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:22
+#: modules/johncms/help/templates/public/forum-rules.twig:34
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:23
+#: modules/johncms/help/templates/public/forum-rules.twig:35
 msgid "Register the nicknames having offensive tone for other users"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:26
+#: modules/johncms/help/templates/public/forum-rules.twig:41
 msgid "UNACCEPTABLE"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:28
+#: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:29
+#: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:30
+#: modules/johncms/help/templates/public/forum-rules.twig:45
 msgid "Post messages written in translite"
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:31
+#: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:36
+#: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."
 msgstr ""
 
-#: modules/johncms/help/templates/public/forum-rules.twig:37
+#: modules/johncms/help/templates/public/forum-rules.twig:74
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
 msgstr ""
 
-#: modules/johncms/help/templates/public/index.twig:12
-msgid "Smilies"
+#: modules/johncms/help/templates/public/index.twig:11
+msgid "The rules of the site and the pictures for your profile and messages"
 msgstr ""
 
-#: modules/johncms/help/templates/public/my-smilies-list.twig:15
+#: modules/johncms/help/templates/public/my-smilies-list.twig:14
+msgid "The smilies you keep at hand in the editor"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:22
+msgid "Your set is empty"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:23
+msgid "Pick smilies in the catalogue to keep them here"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:27
+#: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
 msgstr ""
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:34
-#: modules/johncms/help/templates/public/smilies-list.twig:41
-msgid "or"
+msgid "Tick the smilies to take them out of your set"
 msgstr ""
 
-#: modules/johncms/help/templates/public/my-smilies-list.twig:43
-msgid "Delete"
+#: modules/johncms/help/templates/public/my-smilies-list.twig:60
+msgid "Remove from my smilies"
 msgstr ""
 
-#: modules/johncms/help/templates/public/smilies-list.twig:50
-msgid "Add"
+#: modules/johncms/help/templates/public/smilies-list.twig:37
+msgid "Tick the smilies to add them to your set"
+msgstr ""
+
+#: modules/johncms/help/templates/public/smilies-list.twig:57
+msgid "In your set"
+msgstr ""
+
+#: modules/johncms/help/templates/public/smilies-list.twig:66
+msgid "Add to my smilies"
 msgstr ""

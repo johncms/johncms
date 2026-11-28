@@ -73,7 +73,6 @@ final readonly class MySmiliesController
                 'total'       => $pagination->getTotal(),
                 'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
                 'form_action' => '/help/smilies/set/?page=' . $pagination->getCurrentPage(),
-                'back_url'    => '/help/smilies/',
             ]
         );
     }

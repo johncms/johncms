@@ -34,7 +34,6 @@ final readonly class ForumRulesController
             [
                 'title'      => $title,
                 'page_title' => $title,
-                'back_url'   => '/help/',
             ]
         );
     }

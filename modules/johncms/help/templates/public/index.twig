@@ -1,19 +1,40 @@
 {#
-    @param string back_url
+    Entry page of the help: the rules of the site and the pictures a member can use.
+
+    @var sections array[] url, icon, name, description, meta (a plural template with %s or ''), count.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block page_subtitle %}
+    <p class="site-page-heading__subtitle">{{ __('The rules of the site and the pictures for your profile and messages') }}</p>
+{% endblock %}
+
 {% block content %}
-    <div class="row">
-        <div class="col-md-6">
-            <div class="list-group">
-                <a href="/help/forum/" class="list-group-item">{{ __('Forum rules') }}</a>
-                <a href="/help/avatars/" class="list-group-item">{{ __('Avatars') }}</a>
-                <a href="/help/smilies/" class="list-group-item">{{ __('Smilies') }}</a>
-            </div>
-            <div class="mt-3">
-                <a href="{{ back_url }}">{{ __('Back') }}</a>
-            </div>
+    <div class="site-help">
+        <div class="site-help__list">
+            {% for section in sections %}
+                <a class="card site-help-link" href="{{ section.url }}">
+                    <div class="card-body site-help-link__main">
+                        <span class="site-help-link__icon" aria-hidden="true">
+                            {% include '@theme/components/icon.twig' with {name: section.icon, size: 18} only %}
+                        </span>
+                        <span class="site-help-link__body">
+                            <span class="site-help-link__titleline">
+                                <span class="site-help-link__title">{{ section.name }}</span>
+                                {% if section.meta %}
+                                    <span class="site-help-link__meta">{{ section.meta|format(section.count|format_number) }}</span>
+                                {% endif %}
+                            </span>
+                            <span class="site-help-link__desc">{{ section.description }}</span>
+                        </span>
+                        <span class="site-help-link__chev" aria-hidden="true">
+                            {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14, class: 'site-icon--directional'} only %}
+                        </span>
+                    </div>
+                </a>
+            {% endfor %}
         </div>
     </div>
 {% endblock %}

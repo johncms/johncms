@@ -1,57 +1,75 @@
 {#
-    Smilies of one set, with checkboxes to add them to the personal collection.
+    Smilies of one set. A member ticks the ones to add to the personal set; a guest only looks.
 
-    @param list<array{lat_smile: string, smile: string, picture: string, can_add: bool}> items
-    @param string   form_action
-    @param int      user_smilies_current How many the visitor already has.
-    @param int      user_smilies_max
-    @param int      total
-    @param ?Markup  pagination
-    @param string   back_url
+    @var items                array[]     lat_smile, smile, picture (URL), can_add.
+    @var form_action          string      Missing when the set is empty.
+    @var user_smilies_current int         How many the member already has; missing for a guest.
+    @var user_smilies_max     int         Missing for a guest.
+    @var total                int
+    @var pagination           \Twig\Markup|null
 #}
 {% extends '@theme/layouts/default.twig' %}
 
-{% block content %}
-    {% if items is empty %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}
-    {% else %}
-        {% if app.user.isValid %}<form action="{{ form_action }}" method="post">
-            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">{% endif %}
-        <div class="row">
-            <div class="col-md-6">
-                {% if user_smilies_current|default(0) %}
-                    <div class="alert alert-info">
-                        <a href="/help/smilies/my/">{{ __('My smilies') }}</a>
-                        ({{ user_smilies_current }} / {{ user_smilies_max }})
-                    </div>
-                {% endif %}
+{% block content_class %}site-content--contained{% endblock %}
 
-                <div class="list-group">
-                    {% for item in items %}
-                        <div class="list-group-item d-flex align-items-center">
-                            <div class="custom-control custom-checkbox align-items-center me-2">
-                                <input type="checkbox" class="custom-control-input" name="add_sm[]"
-                                       value="{{ item.lat_smile }}" id="check_{{ item.lat_smile }}"{% if not item.can_add %} disabled{% endif %}>
-                                <label class="custom-control-label" for="check_{{ item.lat_smile }}"></label>
-                            </div>
-                            <div class="me-3">
-                                <img src="{{ item.picture }}" alt="{{ item.smile }}">
-                            </div>
-                            <div>
-                                :{{ item.lat_smile }}: {{ __('or') }} :{{ item.smile }}:
-                            </div>
-                        </div>
-                    {% endfor %}
-                </div>
-            </div>
-        </div>
-        {% if app.user.isValid %}
-            <div class="mt-3">
-                <input type="submit" name="add" value="{{ __('Add') }}" class="btn btn-primary">
-            </div>
-            </form>
-        {% endif %}
+{% block page_subtitle %}
+    {% if total %}
+        <p class="site-page-heading__subtitle">
+            <span class="site-page-stat">
+                <span class="site-page-stat__dot" aria-hidden="true"></span>
+                {{ n__('%s smiley', '%s smilies', total)|format(total|format_number) }}
+            </span>
+        </p>
     {% endif %}
+{% endblock %}
 
-    {% include '@help/public/components/list-footer.twig' with {pagination: pagination, total: total, back_url: back_url} only %}
+{% block content %}
+    <div class="site-help">
+        {% if items is empty %}
+            {% include '@theme/components/empty-state.twig' with {icon: 'smile', title: __('The list is empty'), description: ''} only %}
+        {% else %}
+            {% set member = app.user.isValid %}
+            {% if member %}<form action="{{ form_action }}" method="post" class="site-help__form">
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">{% endif %}
+
+            {% if member %}
+                <div class="site-help__bar">
+                    <p class="site-help__hint">{{ __('Tick the smilies to add them to your set') }}</p>
+                    <a class="site-chip" href="/help/smilies/my/">
+                        {% include '@theme/components/icon.twig' with {name: 'star', size: 12} only %} {{ __('My smilies') }}
+                        <span class="site-chip__count">{{ user_smilies_current }} / {{ user_smilies_max }}</span>
+                    </a>
+                </div>
+            {% endif %}
+
+            <ul class="site-help-smilies">
+                {% for item in items %}
+                    <li>
+                        {% include '@help/public/components/smiley-tile.twig' with {
+                            selectable: member,
+                            name: 'add_sm[]',
+                            value: item.lat_smile,
+                            disabled: not item.can_add,
+                            src: item.picture,
+                            markup: null,
+                            code: ':' ~ item.lat_smile ~ ':',
+                            alias: item.smile != item.lat_smile ? ':' ~ item.smile ~ ':' : '',
+                            state: member and not item.can_add ? __('In your set') : '',
+                        } only %}
+                    </li>
+                {% endfor %}
+            </ul>
+
+            {% if member %}
+                <div class="site-help__actions">
+                    <button type="submit" name="add" value="1" class="btn btn-primary btn-sm">
+                        {% include '@theme/components/icon.twig' with {name: 'plus', size: 14} only %} {{ __('Add to my smilies') }}
+                    </button>
+                </div>
+                </form>
+            {% endif %}
+        {% endif %}
+
+        {% include '@help/public/components/list-footer.twig' with {pagination: pagination|default(null), total: total} only %}
+    </div>
 {% endblock %}

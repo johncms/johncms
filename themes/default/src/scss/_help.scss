@@ -1,0 +1,274 @@
+// The help: the links to its pages, the catalogues of smilies and avatars with a strip of each set,
+// the grids to pick smilies and avatars from, and the rules of the forum.
+
+.site-help {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-inline-size: 0;
+
+  &__list { display: flex; flex-direction: column; gap: .375rem; }
+  &__form { display: flex; flex-direction: column; gap: 1rem; margin: 0; }
+
+  // The hint above a grid and the way to the member's own set.
+  &__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; padding-block-end: 1rem; border-block-end: 1px solid var(--border); }
+  &__hint { margin: 0; color: var(--fg-muted); font-size: .84375rem; }
+
+  // What is done with the ticked tiles, kept in sight at the bottom of the screen on a long page.
+  &__actions {
+    position: sticky;
+    inset-block-end: 0;
+    z-index: 3;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .5rem;
+    padding-block: .75rem;
+    border-block-start: 1px solid var(--border);
+    background: var(--bg);
+  }
+  &__actions--center { position: static; justify-content: center; border: 0; }
+  &__actions .btn { display: inline-flex; align-items: center; gap: .375rem; }
+
+  &__footer { display: flex; flex-direction: column; gap: .75rem; }
+  &__total { display: flex; align-items: baseline; gap: .5rem; margin: 0; color: var(--fg-dim); font-size: .8125rem; }
+  &__total strong { color: var(--fg); font-weight: 600; font-variant-numeric: tabular-nums; }
+}
+
+// A page of the help in the list of its entry page; the whole card is the link.
+.site-help-link,
+.site-help-personal {
+  --bs-card-border-radius: .625rem;
+  --bs-card-spacer-y: .875rem;
+  --bs-card-spacer-x: 1rem;
+  color: var(--fg);
+  text-decoration: none;
+  transition: border-color .12s;
+  &:hover, &:focus-visible { border-color: var(--border-strong); color: var(--fg); }
+}
+
+.site-help-link {
+  &__main { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .875rem; }
+  &__icon {
+    display: grid;
+    place-items: center;
+    inline-size: 2.375rem;
+    block-size: 2.375rem;
+    border: 1px solid var(--border);
+    border-radius: .5rem;
+    background: var(--bg-inset);
+    color: var(--fg-muted);
+    transition: color .12s, border-color .12s;
+  }
+  &__body { display: flex; flex-direction: column; gap: .1875rem; min-inline-size: 0; }
+  &__titleline { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .625rem; }
+  &__title { font-size: .9375rem; font-weight: 700; letter-spacing: -.005em; line-height: 1.3; overflow-wrap: anywhere; transition: color .12s; }
+  &__meta { color: var(--fg-dim); font-size: .75rem; font-variant-numeric: tabular-nums; }
+  &__desc { color: var(--fg-muted); font-size: .8125rem; overflow-wrap: anywhere; }
+  &__chev { display: flex; color: var(--fg-dim); transition: transform .12s, color .12s; }
+}
+
+.site-help-link:hover,
+.site-help-link:focus-visible,
+.site-help-personal:hover,
+.site-help-personal:focus-visible {
+  .site-help-link__icon { border-color: color-mix(in oklab, var(--accent) 35%, var(--border)); color: var(--accent); }
+  .site-help-link__title { color: var(--accent); }
+  .site-help-link__chev { color: var(--accent); transform: translateX(2px); }
+}
+
+[dir="rtl"] .site-help-link__chev { transform: scaleX(-1); }
+
+// The member's own set of smilies above the catalogue: how full it is.
+.site-help-personal {
+  &__main { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: .875rem; }
+  &__body { display: flex; flex-direction: column; gap: .5rem; min-inline-size: 0; }
+  &__progress { display: block; max-inline-size: 16rem; block-size: .25rem; overflow: hidden; border-radius: 1rem; background: var(--bg-inset); }
+  &__progress span { display: block; block-size: 100%; border-radius: inherit; background: var(--accent); }
+  &__count { color: var(--fg-muted); font-size: .8125rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+}
+
+// The sets of a catalogue: a strip of pictures over the name and how many the set holds.
+.site-help-sets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr));
+  gap: .625rem;
+}
+
+.site-help-set {
+  --bs-card-border-radius: .625rem;
+  --bs-card-spacer-y: .875rem;
+  --bs-card-spacer-x: .875rem;
+  color: var(--fg);
+  text-decoration: none;
+  transition: border-color .12s;
+  &:hover, &:focus-visible { border-color: var(--border-strong); color: var(--fg); }
+
+  .card-body { display: flex; flex-direction: column; gap: .75rem; }
+
+  &__previews {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .375rem;
+    min-block-size: 3.25rem;
+    padding: .625rem;
+    overflow: hidden;
+    border-radius: .5rem;
+    background: var(--bg-inset);
+  }
+  &__previews img { flex: none; object-fit: contain; }
+  &__foot { display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; }
+  &__name { min-inline-size: 0; font-size: .875rem; font-weight: 700; overflow-wrap: anywhere; transition: color .12s; }
+  &:hover &__name, &:focus-visible &__name { color: var(--accent); }
+  &__count { color: var(--fg-dim); font-size: .75rem; font-variant-numeric: tabular-nums; }
+}
+
+.site-help-sets--smilies .site-help-set__previews { block-size: 3.25rem; flex-wrap: nowrap; }
+.site-help-sets--smilies .site-help-set__previews img { max-block-size: 2rem; max-inline-size: 2.25rem; }
+.site-help-sets--avatars .site-help-set__previews { flex-wrap: nowrap; }
+.site-help-sets--avatars .site-help-set__previews img { inline-size: 2.5rem; block-size: 2.5rem; border-radius: .375rem; }
+
+// Smilies to tick: the whole tile is the label of its checkbox.
+.site-help-smilies {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
+  gap: .5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-help-smiley {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .25rem;
+  block-size: 100%;
+  padding: .75rem .5rem .625rem;
+  border: 1px solid var(--border);
+  border-radius: .625rem;
+  background: var(--bg-elev);
+  text-align: center;
+  transition: border-color .12s, background-color .12s;
+
+  &__check { position: absolute; opacity: 0; pointer-events: none; }
+  &__mark {
+    position: absolute;
+    inset-block-start: .375rem;
+    inset-inline-end: .375rem;
+    display: grid;
+    place-items: center;
+    inline-size: 1.125rem;
+    block-size: 1.125rem;
+    border: 1px solid var(--border-strong);
+    border-radius: .3125rem;
+    background: var(--bg);
+    color: transparent;
+    transition: background-color .12s, border-color .12s, color .12s;
+  }
+  &__picture { display: grid; place-items: center; min-block-size: 2.75rem; }
+  &__picture img { max-inline-size: 100%; }
+  &__code { max-inline-size: 100%; color: var(--fg); font-family: var(--bs-font-monospace); font-size: .75rem; overflow-wrap: anywhere; }
+  &__alias { max-inline-size: 100%; color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .6875rem; overflow-wrap: anywhere; }
+  &__state { color: var(--accent); font-size: .6875rem; font-weight: 600; }
+}
+
+label.site-help-smiley { cursor: pointer; }
+label.site-help-smiley:hover { border-color: var(--border-strong); }
+.site-help-smiley:has(.site-help-smiley__check:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+.site-help-smiley:has(.site-help-smiley__check:checked) {
+  border-color: var(--accent);
+  background: color-mix(in oklab, var(--accent) 8%, var(--bg-elev));
+  .site-help-smiley__mark { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+}
+.site-help-smiley.is-disabled {
+  cursor: default;
+  background: var(--bg-inset);
+  .site-help-smiley__mark { display: none; }
+  &:hover { border-color: var(--border); }
+}
+
+// Avatars to pick from.
+.site-help-avatars {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr));
+  gap: .5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-help-avatar {
+  display: block;
+  padding: .375rem;
+  border: 1px solid var(--border);
+  border-radius: .625rem;
+  background: var(--bg-elev);
+  transition: border-color .12s, transform .12s;
+  img { display: block; inline-size: 100%; aspect-ratio: 1; border-radius: .375rem; object-fit: cover; }
+}
+a.site-help-avatar:hover, a.site-help-avatar:focus-visible { border-color: var(--accent); }
+
+// Asking before the avatar replaces the one on the profile.
+.site-help-confirm {
+  --bs-card-border-radius: .75rem;
+  --bs-card-spacer-y: 1.5rem;
+  --bs-card-spacer-x: 1.5rem;
+  max-inline-size: 26rem;
+  margin: 0;
+
+  &__body { display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center; }
+  &__picture { inline-size: 6rem; block-size: 6rem; border: 1px solid var(--border); border-radius: .75rem; object-fit: cover; }
+  &__message { margin: 0; color: var(--fg); font-size: .9375rem; }
+  &__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+  &__actions .btn { display: inline-flex; align-items: center; gap: .375rem; }
+}
+
+// The rules of the forum, one card per degree of a violation.
+.site-help-rules {
+  --bs-card-border-radius: .625rem;
+  --bs-card-spacer-y: 1.125rem;
+  --bs-card-spacer-x: 1.25rem;
+  --site-help-tone: var(--fg-muted);
+
+  &--warn { --site-help-tone: var(--warn); }
+  &--danger { --site-help-tone: var(--danger); }
+
+  &__title { display: flex; align-items: center; gap: .625rem; margin: 0 0 .875rem; color: var(--fg); font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+  &__icon {
+    display: grid;
+    place-items: center;
+    inline-size: 1.75rem;
+    block-size: 1.75rem;
+    border-radius: .4375rem;
+    background: color-mix(in oklab, var(--site-help-tone) 14%, transparent);
+    color: var(--site-help-tone);
+  }
+  &__list { display: flex; flex-direction: column; gap: .5rem; margin: 0; padding-inline-start: 1.375rem; color: var(--fg); font-size: .875rem; line-height: 1.55; }
+  &__list li::marker { color: var(--fg-dim); font-variant-numeric: tabular-nums; }
+}
+
+.site-help-note {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: .75rem;
+  padding: .875rem 1rem;
+  border: 1px dashed var(--border-strong);
+  border-radius: .625rem;
+  background: var(--bg-inset);
+  color: var(--fg-muted);
+  font-size: .84375rem;
+
+  > svg { margin-block-start: .125rem; color: var(--fg-dim); }
+  p { margin: 0; }
+  p + p { margin-block-start: .25rem; }
+}
+
+@media (max-width: 560px) {
+  .site-help-smilies { grid-template-columns: repeat(auto-fill, minmax(6.25rem, 1fr)); }
+  .site-help-avatars { grid-template-columns: repeat(auto-fill, minmax(4.5rem, 1fr)); }
+  .site-help-personal__main { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .site-help-personal .site-help-link__chev { display: none; }
+}

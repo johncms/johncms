@@ -1,0 +1,30 @@
+{#
+    One smiley in a grid: its picture and the codes that insert it. A member ticks it with the
+    checkbox the whole tile stands for.
+
+    @var selectable bool              The tile carries a checkbox.
+    @var name       string            Name of the checkbox.
+    @var value      string
+    @var disabled   bool              The checkbox cannot be ticked, see state.
+    @var src        string            URL of the picture, or '' when markup is given.
+    @var markup     \Twig\Markup|null The rendered picture, an image tag by contract.
+    @var code       string            The code typed in a message.
+    @var alias      string            The same code in Cyrillic, '' when it does not differ.
+    @var state      string            Why the tile cannot be ticked, '' otherwise.
+#}
+{% set id = 'smiley-' ~ name|replace({'[]': ''}) ~ '-' ~ value %}
+{% set tag = selectable ? 'label' : 'div' %}
+<{{ tag }} class="site-help-smiley{{ disabled and selectable ? ' is-disabled' }}"{% if selectable %} for="{{ id }}"{% endif %}>
+    {% if selectable %}
+        <input type="checkbox" class="site-help-smiley__check" name="{{ name }}" value="{{ value }}" id="{{ id }}"{% if disabled %} disabled{% endif %}>
+        <span class="site-help-smiley__mark" aria-hidden="true">
+            {% include '@theme/components/icon.twig' with {name: 'check', size: 12} only %}
+        </span>
+    {% endif %}
+    <span class="site-help-smiley__picture">
+        {% if markup %}{{ markup }}{% else %}<img src="{{ src }}" alt="{{ code }}" loading="lazy">{% endif %}
+    </span>
+    <span class="site-help-smiley__code">{{ code }}</span>
+    {% if alias %}<span class="site-help-smiley__alias">{{ alias }}</span>{% endif %}
+    {% if state %}<span class="site-help-smiley__state">{{ state }}</span>{% endif %}
+</{{ tag }}>

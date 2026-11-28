@@ -70,7 +70,6 @@ final readonly class UserSmiliesController
             'description' => $meta->description,
             'items'       => [],
             'total'       => $total,
-            'back_url'    => '/help/smilies/',
         ];
 
         if ($total > 0) {

@@ -1,34 +1,30 @@
 {#
-    Confirmation of an action, with a preview of what it applies to.
+    Asks before the chosen avatar replaces the one on the profile.
 
-    @param string form_action
-    @param string message
-    @param string img             URL of the preview, optional.
-    @param string back_url
-    @param string submit_btn_name
+    @var form_action     string
+    @var message         string
+    @var img             string URL of the avatar.
+    @var back_url        string
+    @var submit_btn_name string
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    <div class="row">
-        <div class="col-md-6">
-            <div class="alert alert-danger">
-                <div class="pb-2">
-                    {{ message }}
-                </div>
-                <div>
-                    <form action="{{ form_action }}" method="post">
-                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                        {% if img|default('') %}
-                            <div class="mb-3">
-                                <img src="{{ img }}" alt="." class="img-thumbnail">
-                            </div>
-                        {% endif %}
-                        <button type="submit" name="submit" value="1" class="btn btn-danger btn-sm">{{ submit_btn_name }}</button>
-                        <a href="{{ back_url }}" class="btn btn-outline-secondary btn-sm">{{ __('Cancel') }}</a>
-                    </form>
+    <div class="site-help">
+        <form action="{{ form_action }}" method="post" class="card site-help-confirm">
+            <div class="card-body site-help-confirm__body">
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                <img class="site-help-confirm__picture" src="{{ img }}" alt="">
+                <p class="site-help-confirm__message">{{ message }}</p>
+                <div class="site-help-confirm__actions">
+                    <button type="submit" name="submit" value="1" class="btn btn-primary btn-sm">
+                        {% include '@theme/components/icon.twig' with {name: 'check', size: 14} only %} {{ submit_btn_name }}
+                    </button>
+                    <a href="{{ back_url }}" class="btn btn-outline-secondary btn-sm">{{ __('Cancel') }}</a>
                 </div>
             </div>
-        </div>
+        </form>
     </div>
 {% endblock %}

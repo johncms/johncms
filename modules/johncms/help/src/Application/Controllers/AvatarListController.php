@@ -66,7 +66,6 @@ final readonly class AvatarListController
                 'items'      => $this->avatars->getPage($id, $pagination->getPerPage(), $pagination->getOffset()),
                 'total'      => $pagination->getTotal(),
                 'pagination' => $pagination->hasPages() ? $pagination->render() : null,
-                'back_url'   => '/help/avatars/',
             ]
         );
     }

@@ -1,33 +1,48 @@
 {#
-    Avatars of one set.
+    Avatars of one set. A member picks one to put on the profile; a guest only looks.
 
-    @param list<array{picture: string, set_url: ?string}> items
-    @param int      total
-    @param ?Markup  pagination
-    @param string   back_url
+    @var items      array[]  picture, set_url ('' when the avatar cannot be picked).
+    @var total      int
+    @var pagination \Twig\Markup|null
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block page_subtitle %}
+    {% if total %}
+        <p class="site-page-heading__subtitle">
+            <span class="site-page-stat">
+                <span class="site-page-stat__dot" aria-hidden="true"></span>
+                {{ n__('%s avatar', '%s avatars', total)|format(total|format_number) }}
+            </span>
+        </p>
+    {% endif %}
+{% endblock %}
+
 {% block content %}
-    {% if items is empty %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}
-    {% else %}
-        <div class="d-flex flex-wrap">
-            {% for item in items %}
-                <div class="flex-grow-0">
-                    <div style="width: 100px;" class="mb-2 me-2">
-                        {% if item.set_url|default('') %}
-                            <a href="{{ item.set_url }}">
-                                <img src="{{ item.picture }}" alt="." class="img-thumbnail">
+    <div class="site-help">
+        {% if items is empty %}
+            {% include '@theme/components/empty-state.twig' with {icon: 'circle-user', title: __('The list is empty'), description: ''} only %}
+        {% else %}
+            {% if app.user.isValid %}
+                <p class="site-help__hint">{{ __('Choose an avatar to put it on your profile') }}</p>
+            {% endif %}
+            <ul class="site-help-avatars">
+                {% for item in items %}
+                    <li>
+                        {% if item.set_url %}
+                            <a class="site-help-avatar" href="{{ item.set_url }}" title="{{ __('Set to Profile') }}">
+                                <img src="{{ item.picture }}" alt="{{ __('Set to Profile') }}" loading="lazy">
                             </a>
                         {% else %}
-                            <img src="{{ item.picture }}" alt="." class="img-thumbnail">
+                            <span class="site-help-avatar"><img src="{{ item.picture }}" alt="" loading="lazy"></span>
                         {% endif %}
-                    </div>
-                </div>
-            {% endfor %}
-        </div>
-    {% endif %}
+                    </li>
+                {% endfor %}
+            </ul>
+        {% endif %}
 
-    {% include '@help/public/components/list-footer.twig' with {pagination: pagination, total: total, back_url: back_url} only %}
+        {% include '@help/public/components/list-footer.twig' with {pagination: pagination, total: total} only %}
+    </div>
 {% endblock %}

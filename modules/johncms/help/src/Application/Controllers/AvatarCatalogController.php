@@ -13,12 +13,14 @@ declare(strict_types=1);
 namespace Johncms\Modules\Help\Application\Controllers;
 
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Help\Application\UseCases\GetAvatarsUseCase;
 use Johncms\NavChain;
 
 final readonly class AvatarCatalogController
 {
     public function __construct(
         private NavChain $navChain,
+        private GetAvatarsUseCase $avatars,
     ) {
     }
 
@@ -29,24 +31,17 @@ final readonly class AvatarCatalogController
         $this->navChain->add(__('Information, FAQ'), '/help/');
         $this->navChain->add($title, '/help/avatars/');
 
-        $dirs = glob(ASSETS_PATH . 'avatars/*', GLOB_ONLYDIR) ?: [];
-        $items = [];
-        foreach ($dirs as $dir) {
-            $nameFile = $dir . '/name.txt';
-            $items[] = [
-                'url'   => '/help/avatars/' . basename($dir) . '/',
-                'name'  => is_file($nameFile) ? trim((string) file_get_contents($nameFile)) : basename($dir),
-                'count' => count(glob($dir . '/*.png') ?: []),
-            ];
-        }
+        $sets = $this->avatars->sets();
 
         return new ViewResponse(
             '@help/public/catalog.twig',
             [
                 'title'      => $title,
                 'page_title' => $title,
-                'items'      => $items,
-                'back_url'   => '/help/',
+                'kind'       => 'avatars',
+                'sets'       => $sets,
+                'total'      => array_sum(array_column($sets, 'count')),
+                'personal'   => null,
             ]
         );
     }

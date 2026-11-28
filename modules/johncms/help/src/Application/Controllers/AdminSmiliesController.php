@@ -74,7 +74,6 @@ final readonly class AdminSmiliesController
                 'user_smilies_max'     => GetAdminSmiliesUseCase::USER_SMILIES_MAX,
                 'pagination'           => $pagination->hasPages() ? $pagination->render() : null,
                 'form_action'          => '/help/smilies/set/?adm=1&page=' . $pagination->getCurrentPage(),
-                'back_url'             => '/help/smilies/',
             ]
         );
     }

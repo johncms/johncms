@@ -11,6 +11,8 @@ final readonly class GetAdminSmiliesUseCase
 {
     public const USER_SMILIES_MAX = 20;
 
+    private const int PREVIEWS = 6;
+
     public function __construct(
         private CurrentUser $currentUser,
     ) {
@@ -19,6 +21,17 @@ final readonly class GetAdminSmiliesUseCase
     public function count(): int
     {
         return count($this->files());
+    }
+
+    /**
+     * @return list<string>
+     */
+    public function previews(): array
+    {
+        return array_map(
+            static fn(string $file): string => '/assets/emoticons/admin/' . $file,
+            array_slice($this->files(), 0, self::PREVIEWS)
+        );
     }
 
     public function userSmiliesCount(): int

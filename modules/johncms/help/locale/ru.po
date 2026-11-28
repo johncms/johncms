@@ -306,3 +306,63 @@ msgstr "Удалить"
 msgid "Add"
 msgstr "Добавить"
 
+
+msgid "What may and may not be posted on the forum"
+msgstr "Что можно и чего нельзя публиковать на форуме"
+
+msgid "Ready-made pictures for the photo of your profile"
+msgstr "Готовые картинки для фото вашего профиля"
+
+msgid "%s avatar"
+msgid_plural "%s avatars"
+msgstr[0] "%s аватар"
+msgstr[1] "%s аватара"
+msgstr[2] "%s аватаров"
+msgstr[3] "%s аватаров"
+
+msgid "Smilies for messages and your own set of favourites"
+msgstr "Смайлы для сообщений и ваш набор любимых"
+
+msgid "%s smiley"
+msgid_plural "%s smilies"
+msgstr[0] "%s смайл"
+msgstr[1] "%s смайла"
+msgstr[2] "%s смайлов"
+msgstr[3] "%s смайлов"
+
+msgid "Choose an avatar to put it on your profile"
+msgstr "Выберите аватар, чтобы поставить его в профиль"
+
+msgid "%s set"
+msgid_plural "%s sets"
+msgstr[0] "%s набор"
+msgstr[1] "%s набора"
+msgstr[2] "%s наборов"
+msgstr[3] "%s наборов"
+
+msgid "The rules of the site and the pictures for your profile and messages"
+msgstr "Правила сайта и картинки для профиля и сообщений"
+
+msgid "The smilies you keep at hand in the editor"
+msgstr "Смайлы, которые всегда под рукой в редакторе"
+
+msgid "Your set is empty"
+msgstr "Ваш набор пуст"
+
+msgid "Pick smilies in the catalogue to keep them here"
+msgstr "Выберите смайлы в каталоге, и они появятся здесь"
+
+msgid "Tick the smilies to take them out of your set"
+msgstr "Отметьте смайлы, чтобы убрать их из набора"
+
+msgid "Remove from my smilies"
+msgstr "Убрать из моих смайлов"
+
+msgid "Tick the smilies to add them to your set"
+msgstr "Отметьте смайлы, чтобы добавить их в свой набор"
+
+msgid "In your set"
+msgstr "В наборе"
+
+msgid "Add to my smilies"
+msgstr "Добавить в мои смайлы"

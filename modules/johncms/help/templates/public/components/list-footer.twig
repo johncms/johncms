@@ -1,20 +1,14 @@
 {#
-    Navigation, the total and the way back under a list.
+    The pages of a list and how many it holds.
 
-    @param ?Markup pagination Null when everything fits on one page.
-    @param int     total
-    @param string  back_url
+    @var pagination \Twig\Markup|null Null when everything fits on one page.
+    @var total      int
 #}
-<div class="mt-4">
-    {% if pagination|default(null) %}
-        <div>
-            {{ pagination }}
-        </div>
-    {% endif %}
-    {% if total > 0 %}
-        <div>{{ __('Total:') }} {{ total }}</div>
-    {% endif %}
-</div>
-<div>
-    <a href="{{ back_url }}">{{ __('Back') }}</a>
-</div>
+{% if pagination or total > 0 %}
+    <div class="site-help__footer">
+        {% if pagination %}<div class="site-help__pagination">{{ pagination }}</div>{% endif %}
+        {% if total > 0 %}
+            <p class="site-help__total"><span>{{ __('Total:') }}</span> <strong>{{ total|format_number }}</strong></p>
+        {% endif %}
+    </div>
+{% endif %}
