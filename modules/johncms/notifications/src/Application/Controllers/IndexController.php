@@ -28,9 +28,9 @@ final readonly class IndexController
     ) {
     }
 
-    public function __invoke(): ViewResponse
+    public function __invoke(Request $request): ViewResponse
     {
-        return $this->render(false, false);
+        return $this->render(false, $request->isXmlHttpRequest());
     }
 
     public function admin(Request $request): ViewResponse
@@ -38,7 +38,7 @@ final readonly class IndexController
         return $this->render(true, $request->isXmlHttpRequest());
     }
 
-    private function render(bool $admin, bool $offcanvas): ViewResponse
+    private function render(bool $admin, bool $panel): ViewResponse
     {
         $this->navChain->add(d__('notifications', 'Notifications'), $admin ? '/admin/notifications' : '/notifications/');
 
@@ -54,17 +54,15 @@ final readonly class IndexController
         $meta = new PageMeta(d__('notifications', 'Notifications'), $pagination->getCurrentPage());
 
         return new ViewResponse(
-            $admin
-                ? ($offcanvas ? '@notifications/admin/offcanvas.twig' : '@notifications/admin/index.twig')
-                : '@notifications/public/index.twig',
+            $this->template($admin, $panel),
             [
                 'title'         => $meta->title,
-                'unread_count'  => $admin ? ($this->systemNotifications->counters()['all'] ?? 0) : 0,
+                'unread_count'  => $this->systemNotifications->counters()['all'] ?? 0,
                 'message'       => $this->session->getFlash('message') ?? '',
                 'page_title'    => d__('notifications', 'Notifications'),
                 'description'   => $meta->description,
                 'notifications' => $result->systemNotifications,
-                'items'         => $admin ? $this->adminItems($result->items) : $result->items,
+                'items'         => $this->items($result->items),
                 'total'         => $pagination->getTotal(),
                 'pagination'    => $pagination->hasPages() ? $pagination->render() : null,
             ]
@@ -72,13 +70,26 @@ final readonly class IndexController
     }
 
     /**
-     * The events as the panel shows them: unread ones are marked, and the time is the date
-     * the panel prints everywhere.
+     * The side panel is asked for with XHR; without the script the bell leads to the page.
+     */
+    private function template(bool $admin, bool $panel): string
+    {
+        return match (true) {
+            $admin && $panel => '@notifications/admin/offcanvas.twig',
+            $admin           => '@notifications/admin/index.twig',
+            $panel           => '@notifications/public/panel.twig',
+            default          => '@notifications/public/index.twig',
+        };
+    }
+
+    /**
+     * The events as the lists show them: unread ones are marked, and the time is the date
+     * the site prints everywhere.
      *
      * @param list<Notification> $items
      * @return list<array{message: \Twig\Markup, unread: bool, created_at: int, icon: string}>
      */
-    private function adminItems(array $items): array
+    private function items(array $items): array
     {
         return array_map(
             static fn (Notification $item): array => [

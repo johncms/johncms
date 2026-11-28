@@ -107,7 +107,7 @@ final class NotificationsTest extends FunctionalTestCase
 
         self::assertSame(200, $response->getStatusCode());
         self::assertStringContainsString('Public event', (string) $response->getContent());
-        self::assertStringContainsString('action="/notifications/clear/"', (string) $response->getContent());
+        self::assertStringContainsString('action="/notifications/clear"', (string) $response->getContent());
         self::assertStringNotContainsString('admin-shell', (string) $response->getContent());
     }
 

@@ -38,7 +38,7 @@ final class SystemNotificationsTest extends FunctionalTestCase
         $page = $this->notificationsOf($member);
 
         self::assertSame(['/mail/incoming'], $this->listed($page));
-        self::assertSame('2', $page->querySelector('a.list-item[href="/mail/incoming"] .badge')?->textContent);
+        self::assertSame('2', $page->querySelector('a.site-notifications__link[href="/mail/incoming"] .site-nav__badge')?->textContent);
         self::assertTrue($this->hasUnread($page));
     }
 
@@ -99,7 +99,7 @@ final class SystemNotificationsTest extends FunctionalTestCase
         $page = $this->notificationsOf($member);
 
         self::assertSame(['/profile/' . $member->id . '/guestbook'], $this->listed($page));
-        self::assertSame('2', $page->querySelector('a.list-item .badge')?->textContent);
+        self::assertSame('2', $page->querySelector('a.site-notifications__link .site-nav__badge')?->textContent);
         self::assertTrue($this->hasUnread($page));
     }
 
@@ -112,7 +112,7 @@ final class SystemNotificationsTest extends FunctionalTestCase
         $page = $this->notificationsOf($member);
 
         self::assertSame(['/album/top/my-comments'], $this->listed($page));
-        self::assertSame('1', $page->querySelector('a.list-item .badge')?->textContent);
+        self::assertSame('1', $page->querySelector('a.site-notifications__link .site-nav__badge')?->textContent);
         self::assertTrue($this->hasUnread($page));
     }
 
@@ -141,7 +141,7 @@ final class SystemNotificationsTest extends FunctionalTestCase
     {
         $links = [];
 
-        foreach ($page->querySelectorAll('a.list-item') as $link) {
+        foreach ($page->querySelectorAll('a.site-notifications__link') as $link) {
             $links[] = (string) $link->getAttribute('href');
         }
 
@@ -156,7 +156,7 @@ final class SystemNotificationsTest extends FunctionalTestCase
 
         // The bell only shows a dot; the number is in its label and in the account menu.
         $dot = $page->querySelector('[data-site-notifications].site-control--dot') !== null;
-        $count = $page->querySelector('[data-site-account] a[href="/notifications/"] .site-nav__badge')?->textContent;
+        $count = $page->querySelector('[data-site-account] a[href="/notifications/"] .site-nav__badge:not([hidden])')?->textContent;
         self::assertSame($dot, $count !== null);
         if ($count !== null) {
             self::assertStringEndsWith(': ' . $count, (string) $bell->getAttribute('aria-label'));

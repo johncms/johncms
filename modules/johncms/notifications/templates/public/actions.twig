@@ -1,0 +1,15 @@
+{#
+    Clearing the events of the visitor, shared by the side panel and the page. The callers include
+    it only when there is something to clear. The question is asked in the dialog of the site: the
+    route refuses a form that comes without the answer.
+#}
+<form action="/notifications/clear" method="post" class="site-notifications__clear" data-site-notifications-clear
+      data-confirm="{{ d__('notifications', 'Clear all personal notifications? They cannot be restored.') }}"
+      data-confirm-button="{{ d__('notifications', 'Clear all') }}">
+    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+    <button type="submit" class="btn btn-outline-secondary btn-sm">
+        {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %}
+        {{ d__('notifications', 'Clear notifications') }}
+    </button>
+    <div class="alert alert-danger mt-2 mb-0" role="alert" data-site-notifications-error hidden>{{ d__('notifications', 'Could not clear notifications. Please try again.') }}</div>
+</form>

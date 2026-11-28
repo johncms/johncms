@@ -528,6 +528,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'The image could not be loaded.' => 'Не удалось загрузить изображение.',
       'Photo unavailable' => 'Фотография недоступна',
       'Password protected album' => 'Альбом с паролем',
+      'Loading' => 'Загрузка',
     ),
   ),
 );

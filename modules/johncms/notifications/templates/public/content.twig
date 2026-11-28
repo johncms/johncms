@@ -1,0 +1,66 @@
+{#
+    The notifications of the visitor, shared by the side panel and the page.
+
+    @param string  message       Flash message about the last action, may be empty.
+    @param array   notifications System notifications: moderation queues, unread mail, bans.
+    @param array   items         Events of the visitor: message (markup), unread, created_at, icon.
+    @param int     total         How many events there are in total.
+    @param ?Markup pagination    Rendered navigation, null when everything fits on one page.
+#}
+{% if message %}
+    <div class="site-notifications__status" role="status">
+        {% include '@theme/components/icon.twig' with {name: 'circle-check', size: 16} only %}
+        <span>{{ message }}</span>
+    </div>
+{% endif %}
+{% if notifications is not empty %}
+    <section class="site-notifications__section" aria-labelledby="site-notifications-attention">
+        <h3 class="site-notifications__caption" id="site-notifications-attention">{{ d__('notifications', 'Needs attention') }}</h3>
+        <div class="site-notifications__attention">
+            {% for notification in notifications %}
+                <a href="{{ notification.url }}" class="site-notifications__link">
+                    <span class="site-notifications__icon">
+                        {% include '@theme/components/icon.twig' with {name: notification.icon, size: 16} only %}
+                    </span>
+                    <span class="site-notifications__link-name">{{ notification.name }}</span>
+                    {% if notification.counter %}
+                        <span class="site-nav__badge" dir="ltr">{{ notification.counter|format_number }}</span>
+                    {% endif %}
+                    {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 15, class: 'site-notifications__chevron'} only %}
+                </a>
+            {% endfor %}
+        </div>
+    </section>
+{% endif %}
+<section class="site-notifications__section" aria-labelledby="site-notifications-personal">
+    <div class="site-notifications__heading">
+        <h3 class="site-notifications__caption" id="site-notifications-personal">{{ d__('notifications', 'Personal notifications') }}</h3>
+        {% if total > 0 %}<span class="site-notifications__total" dir="ltr">{{ total|format_number }}</span>{% endif %}
+    </div>
+    {% if total == 0 %}
+        {% include '@theme/components/empty-state.twig' with {
+            icon: 'bell',
+            title: d__('notifications', 'No personal notifications.'),
+            description: d__('notifications', 'New events will appear here.'),
+        } only %}
+    {% else %}
+        <div class="site-notifications__events">
+            {% for item in items %}
+                <div class="site-notifications__event{{ item.unread ? ' site-notifications__event--unread' }}">
+                    <div class="site-notifications__icon">
+                        {% include '@theme/components/icon.twig' with {name: item.icon, size: 16} only %}
+                    </div>
+                    <div class="site-notifications__event-body">
+                        {# The text of an event is markup by contract, see Notification::getMessageAttribute(). #}
+                        <div class="site-notifications__event-message">{{ item.message }}</div>
+                        <div class="site-notifications__event-time">
+                            {% if item.unread %}<span class="visually-hidden">{{ d__('notifications', 'New') }}, </span>{% endif %}
+                            <time datetime="{{ item.created_at|date('c') }}">{{ item.created_at|display_date }}</time>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        </div>
+        {% if pagination %}<div class="site-notifications__pagination">{{ pagination }}</div>{% endif %}
+    {% endif %}
+</section>

@@ -1816,3 +1816,6 @@ msgstr "Фотография недоступна"
 
 msgid "Password protected album"
 msgstr "Альбом с паролем"
+
+msgid "Loading"
+msgstr "Загрузка"

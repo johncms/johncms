@@ -10,7 +10,7 @@
     <div class="site-topbar__actions">
         {% include '@theme/components/site-preferences.twig' only %}
         {% if app.user.isValid %}
-            <a class="site-control site-control--icon{{ unread ? ' site-control--dot' }}" href="/notifications/" data-site-notifications aria-label="{{ d__('system', 'Notifications') }}{{ unread ? ': ' ~ unread|format_number }}" title="{{ d__('system', 'Notifications') }}">
+            <a class="site-control site-control--icon{{ unread ? ' site-control--dot' }}" href="/notifications/" data-site-notifications data-site-notifications-open aria-controls="site-notifications" data-notifications-label="{{ d__('system', 'Notifications') }}" aria-label="{{ d__('system', 'Notifications') }}{{ unread ? ': ' ~ unread|format_number }}" title="{{ d__('system', 'Notifications') }}">
                 {% include '@theme/components/icon.twig' with {name: 'bell'} only %}
             </a>
             <details class="site-popover site-popover--account" data-site-popover data-site-account>
@@ -34,10 +34,10 @@
                         </a>
                     </li>
                     <li>
-                        <a class="site-popover__item" href="/notifications/">
+                        <a class="site-popover__item" href="/notifications/" data-site-notifications-open aria-controls="site-notifications">
                             {% include '@theme/components/icon.twig' with {name: 'bell', size: 14} only %}
                             <span>{{ d__('system', 'Notifications') }}</span>
-                            {% if unread %}<span class="site-nav__badge" dir="ltr">{{ unread|format_number }}</span>{% endif %}
+                            <span class="site-nav__badge" dir="ltr" data-site-notifications-badge{% if not unread %} hidden{% endif %}>{{ unread|format_number }}</span>
                         </a>
                     </li>
                     {% if can('admin.access') %}

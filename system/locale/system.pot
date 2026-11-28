@@ -138,7 +138,6 @@ msgid "Who is online?"
 msgstr ""
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:28
-#: modules/johncms/notifications/templates/public/index.twig:72
 msgid "Settings"
 msgstr ""
 
@@ -154,32 +153,9 @@ msgstr ""
 msgid "Notifications"
 msgstr ""
 
-#: modules/johncms/notifications/templates/public/index.twig:17
-msgid "All notifications have already been read"
-msgstr ""
-
-#: modules/johncms/notifications/templates/public/index.twig:59
-msgid "Total"
-msgstr ""
-
-#: modules/johncms/notifications/templates/public/index.twig:67
-msgid "Clear notifications"
-msgstr ""
-
-#: modules/johncms/notifications/templates/public/settings.twig:27
-msgid "Display the number of unread messages in the forum"
-msgstr ""
-
-#: modules/johncms/notifications/templates/public/settings.twig:31
-#: themes/default/templates/components/style-guide/examples/confirm.twig:25
-#: themes/default/templates/pages/comment-edit.twig:42
-msgid "Save"
-msgstr ""
-
-#: modules/johncms/notifications/templates/public/settings.twig:32
-#: themes/default/templates/components/confirm-dialog.twig:21
-#: themes/default/templates/pages/comment-edit.twig:41
-msgid "Cancel"
+#: modules/johncms/notifications/templates/public/panel.twig:17
+#: themes/default/templates/components/toasts.twig:7
+msgid "Close"
 msgstr ""
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
@@ -1380,8 +1356,9 @@ msgid "Unknown author"
 msgstr ""
 
 #: themes/default/templates/components/comments/comment.twig:15
-#: themes/default/templates/components/user-row.twig:15
+#: themes/default/templates/components/user-row.twig:16
 #: themes/default/templates/layouts/default.twig:37
+#: modules/johncms/album/templates/public/components/owner.twig:23
 #: modules/johncms/forum/templates/public/components/message.twig:15
 msgid "Online"
 msgstr ""
@@ -1443,6 +1420,11 @@ msgstr ""
 msgid "Confirm"
 msgstr ""
 
+#: themes/default/templates/components/confirm-dialog.twig:21
+#: themes/default/templates/pages/comment-edit.twig:41
+msgid "Cancel"
+msgstr ""
+
 #: themes/default/templates/components/debug.twig:18
 msgid "Sql query log"
 msgstr ""
@@ -1477,7 +1459,7 @@ msgid "Technical data"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:26
-#: modules/johncms/profile/templates/public/view.twig:273
+#: modules/johncms/profile/templates/public/view.twig:278
 msgid "Through a proxy"
 msgstr ""
 
@@ -1491,8 +1473,8 @@ msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:42
 #: modules/johncms/online/templates/public/ip.twig:24
-#: modules/johncms/profile/templates/public/view.twig:268
-#: modules/johncms/profile/templates/public/view.twig:276
+#: modules/johncms/profile/templates/public/view.twig:273
+#: modules/johncms/profile/templates/public/view.twig:281
 msgid "IP Whois"
 msgstr ""
 
@@ -1642,6 +1624,7 @@ msgstr ""
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:5
 #: themes/default/templates/components/style-guide/examples/content-card.twig:7
+#: themes/default/templates/components/style-guide/examples/empty-state.twig:3
 #: themes/default/templates/components/style-guide/examples/typography.twig:7
 msgid "The text of a page: a description, a hint, a paragraph of help."
 msgstr ""
@@ -1678,6 +1661,11 @@ msgstr ""
 msgid "All of them"
 msgstr ""
 
+#: themes/default/templates/components/style-guide/examples/confirm.twig:25
+#: themes/default/templates/pages/comment-edit.twig:42
+msgid "Save"
+msgstr ""
+
 #: themes/default/templates/components/style-guide/examples/confirm.twig:27
 #: themes/default/templates/components/style-guide/examples/forms.twig:3
 msgid "Name"
@@ -1688,6 +1676,7 @@ msgid "Content cards"
 msgstr ""
 
 #: themes/default/templates/components/style-guide/examples/content-card.twig:6
+#: themes/default/templates/components/style-guide/examples/empty-state.twig:2
 msgid "Nothing to display yet."
 msgstr ""
 
@@ -1789,10 +1778,6 @@ msgstr ""
 #: themes/default/templates/pages/style-guide.twig:12
 #: themes/default/templates/pages/style-guide.twig:31
 msgid "Buttons"
-msgstr ""
-
-#: themes/default/templates/components/toasts.twig:7
-msgid "Close"
 msgstr ""
 
 #: themes/default/templates/emails/changed-email-notification.twig:9
@@ -1975,6 +1960,10 @@ msgstr ""
 msgid "Scroll page"
 msgstr ""
 
+#: themes/default/templates/layouts/default.twig:94
+msgid "Loading"
+msgstr ""
+
 #: themes/default/templates/pages/external-auth-profile.twig:18
 msgid "Almost done. Choose a username to finish creating your account."
 msgstr ""
@@ -2021,16 +2010,16 @@ msgid "Badges"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:18
-#: themes/default/templates/pages/style-guide.twig:62
+#: themes/default/templates/pages/style-guide.twig:63
 msgid "Tables"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:19
-#: themes/default/templates/pages/style-guide.twig:66
+#: themes/default/templates/pages/style-guide.twig:67
 msgid "Pagination"
 msgstr ""
 
 #: themes/default/templates/pages/style-guide.twig:20
-#: themes/default/templates/pages/style-guide.twig:70
+#: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr ""

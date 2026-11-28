@@ -1,0 +1,28 @@
+{#
+    Notifications loaded into the side panel of the site.
+
+    @param int     unread_count  What is still unread once the panel has marked its events.
+    @param string  message
+    @param array   notifications
+    @param array   items
+    @param int     total
+    @param ?Markup pagination
+#}
+<div class="offcanvas-header">
+    <h2 class="offcanvas-title" id="site-notifications-title">{{ d__('notifications', 'Notifications') }}</h2>
+    <a href="/notifications/settings" class="site-control site-control--icon ms-auto"
+       title="{{ d__('notifications', 'Notification settings') }}" aria-label="{{ d__('notifications', 'Notification settings') }}">
+        {% include '@theme/components/icon.twig' with {name: 'settings', size: 16} only %}
+    </a>
+    <button type="button" class="site-control site-control--icon" data-bs-dismiss="offcanvas" aria-label="{{ d__('system', 'Close') }}">
+        {% include '@theme/components/icon.twig' with {name: 'x', size: 16} only %}
+    </button>
+</div>
+<div class="offcanvas-body site-notifications__body" data-site-notifications-unread="{{ unread_count }}">
+    {% include '@notifications/public/content.twig' with {message: message, notifications: notifications, items: items, total: total, pagination: pagination} only %}
+</div>
+{% if total > 0 %}
+    <div class="site-notifications__footer">
+        {% include '@notifications/public/actions.twig' only %}
+    </div>
+{% endif %}

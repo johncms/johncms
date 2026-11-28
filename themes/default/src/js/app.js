@@ -20,6 +20,7 @@ import './menu';
 import './preferences';
 import './toast';
 import './confirm';
+import './notifications';
 import './editor';
 import './live-list';
 import './share';

@@ -25,9 +25,9 @@ final readonly class SettingsController
 
     public function __invoke(Request $request): Response|ViewResponse
     {
-        $title = __('Settings');
+        $title = d__('notifications', 'Notification settings');
 
-        $this->navChain->add(__('Notifications'), '/notifications/');
+        $this->navChain->add(d__('notifications', 'Notifications'), '/notifications/');
         $this->navChain->add($title, '/notifications/settings/');
 
         if ($request->getMethod() === 'POST') {
