@@ -1,11 +1,11 @@
 {# @var news iterable<array> Published articles selected by the module settings. #}
 {% embed '@theme/components/content-card.twig' with {
-    class: 'site-content-card--news', marker: true, id: 'home-news', title: d__('news', 'News'), icon: 'newspaper', url: '/news/', link_label: d__('news', 'All news'), news: news
+    class: 'site-content-card--news', id: 'home-news', title: d__('news', 'News'), icon: 'newspaper', url: '/news/', link_label: d__('news', 'All news'), news: news
 } only %}
     {% block body %}
         {% for article in news %}
             <article class="site-content-card__item">
-                <h3><a href="{{ article.url }}">{{ article.name }}</a></h3>
+                <h3><a class="stretched-link" href="{{ article.url }}">{{ article.name }}</a></h3>
                 {% if article.preview_text_safe is not empty %}
                     <div class="site-content-card__preview">{{ article.preview_text_safe }}</div>
                 {% endif %}
