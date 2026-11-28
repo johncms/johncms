@@ -19,7 +19,12 @@
 
         <aside class="admin-sidebar" id="admin-sidebar">
             <a class="admin-sidebar__brand" href="/admin/">
-                <span class="admin-sidebar__brand-mark">J</span>
+                {% set layout_site_logo = config('johncms.site_logo_url', '') %}
+                {% if layout_site_logo %}
+                    <img class="admin-sidebar__brand-logo" src="{{ layout_site_logo }}" alt="" width="32" height="32">
+                {% else %}
+                    <span class="admin-sidebar__brand-mark">J</span>
+                {% endif %}
                 <span class="admin-sidebar__brand-text">
                     <span class="admin-sidebar__brand-name">JohnCMS</span>
                     <span class="admin-sidebar__brand-sub">{{ d__('admin', 'Admin Panel') }}</span>

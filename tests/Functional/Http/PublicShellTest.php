@@ -60,6 +60,18 @@ final class PublicShellTest extends FunctionalTestCase
         }
     }
 
+    public function testTheLogoTakesThePlaceOfTheFirstLetterOfTheName(): void
+    {
+        $page = $this->withConfig(['johncms' => ['copyright' => 'Rivers', 'site_logo_url' => '']], fn () => $this->page('/'));
+        self::assertSame('R', $page->querySelector('.site-sidebar .site-brand__mark')?->textContent);
+        self::assertNull($page->querySelector('.site-brand__logo'));
+
+        $page = $this->withConfig(['johncms' => ['copyright' => 'Rivers', 'site_logo_url' => '/upload/site/logo-abc.png']], fn () => $this->page('/'));
+        self::assertSame('/upload/site/logo-abc.png', $page->querySelector('.site-sidebar .site-brand__logo')?->getAttribute('src'));
+        self::assertNull($page->querySelector('.site-brand__mark'));
+        self::assertSame('Rivers', $page->querySelector('.site-sidebar .site-brand__name')?->textContent);
+    }
+
     public function testBrandingAndLegalLinksComeFromTheSiteSettings(): void
     {
         $this->withConfig(['johncms' => [

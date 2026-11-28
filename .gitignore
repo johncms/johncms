@@ -67,6 +67,7 @@ docker-compose.override.yml
 /public/upload/news/
 /public/upload/collections/
 /public/upload/comments/
+/public/upload/site/
 
 # Generated sitemap files
 /public/sitemap.xml

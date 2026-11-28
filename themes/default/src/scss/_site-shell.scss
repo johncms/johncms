@@ -57,6 +57,14 @@
   font-weight: 800;
 }
 
+.site-brand__logo {
+  flex-shrink: 0;
+  inline-size: 2rem;
+  block-size: 2rem;
+  border-radius: .5rem;
+  object-fit: contain;
+}
+
 .site-brand__name {
   overflow: hidden;
   text-overflow: ellipsis;

@@ -60,6 +60,14 @@ $admin-topbar-height: 3.75rem;
   }
 }
 
+.admin-sidebar__brand-logo {
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  object-fit: contain;
+}
+
 .admin-sidebar__brand-mark {
   display: grid;
   place-items: center;

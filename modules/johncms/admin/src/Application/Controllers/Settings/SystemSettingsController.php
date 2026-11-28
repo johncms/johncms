@@ -6,14 +6,19 @@ namespace Johncms\Modules\Admin\Application\Controllers\Settings;
 
 use Johncms\Auth\RegistrationSettings;
 use Johncms\Http\Session;
+use Johncms\Http\UploadedFileMapper;
 use Johncms\Http\UploadLimits;
 use Johncms\Modules\Admin\Application\DTO\SystemSettingsDTO;
+use Johncms\Modules\Admin\Application\UseCases\UpdateSiteLogoUseCase;
 use Johncms\Modules\Admin\Application\UseCases\UpdateSystemSettingsUseCase;
+use Johncms\Modules\Admin\Domain\Enums\SiteLogoProblem;
 use Johncms\Modules\Admin\Domain\Exceptions\ConfigWriteException;
+use Johncms\Modules\Admin\Domain\Exceptions\SiteLogoException;
 use Johncms\Modules\Admin\Domain\Services\ThemeListProviderInterface;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
+use Symfony\Component\HttpFoundation\File\UploadedFile;
 
 final readonly class SystemSettingsController
 {
@@ -30,6 +35,8 @@ final readonly class SystemSettingsController
         private RegistrationSettings $registrationSettings,
         private Session $session,
         private UploadLimits $uploadLimits,
+        private UpdateSiteLogoUseCase $updateSiteLogoUseCase,
+        private UploadedFileMapper $uploadedFileMapper,
     ) {
     }
 
@@ -42,12 +49,45 @@ final readonly class SystemSettingsController
     {
         try {
             $this->updateSystemSettingsUseCase->execute($this->buildDto($request));
+            $this->saveLogo($request);
         } catch (ConfigWriteException) {
             return $this->renderForm(__('ERROR: Can not write file `system.local.php`'));
+        } catch (SiteLogoException $exception) {
+            // The rest of the form is already saved, so the page is opened anew to show it.
+            $this->session->flash('error_message', $this->logoError($exception->problem));
+            redirect(self::URL);
         }
 
         $this->session->flash('success_message', __('Settings are saved successfully'));
         redirect(self::URL);
+    }
+
+    /**
+     * @throws ConfigWriteException
+     * @throws SiteLogoException
+     */
+    private function saveLogo(Request $request): void
+    {
+        if ($request->bodyInt('remove_logo')) {
+            $this->updateSiteLogoUseCase->remove();
+
+            return;
+        }
+
+        $upload = $request->files->get('logo');
+        if ($upload instanceof UploadedFile && $upload->getError() !== UPLOAD_ERR_NO_FILE) {
+            $this->updateSiteLogoUseCase->upload($this->uploadedFileMapper->fromUploadedFile($upload));
+        }
+    }
+
+    private function logoError(SiteLogoProblem $problem): string
+    {
+        return match ($problem) {
+            SiteLogoProblem::NotUploaded  => __('The settings are saved, but the logo did not arrive. Choose the file again.'),
+            SiteLogoProblem::TooLarge     => sprintf(__('The settings are saved, but the logo is larger than %d MB.'), UpdateSiteLogoUseCase::MAX_BYTES / 1024 / 1024),
+            SiteLogoProblem::NotAPicture  => __('The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture.'),
+            SiteLogoProblem::NotProcessed => __('The settings are saved, but the picture of the logo could not be processed.'),
+        };
     }
 
     private function buildDto(Request $request): SystemSettingsDTO
@@ -94,8 +134,9 @@ final readonly class SystemSettingsController
                 'themes'          => $this->themeListProvider->getAvailable(),
                 'time_shifts'     => $this->timeShifts(),
                 'upload_limit'    => $this->uploadLimits->maxUploadBytes(),
+                'logo_max_bytes'  => UpdateSiteLogoUseCase::MAX_BYTES,
                 'form_action'     => self::URL,
-                'error_message'   => $errorMessage,
+                'error_message'   => $errorMessage !== '' ? $errorMessage : (string) $this->session->getFlash('error_message'),
                 'success_message' => (string) $this->session->getFlash('success_message'),
             ]
         );
@@ -149,6 +190,7 @@ final readonly class SystemSettingsController
             'mod_lib_comm'            => (bool) config('johncms.mod_lib_comm', false),
             'mod_down_comm'           => (bool) config('johncms.mod_down_comm', false),
             'registration_moderation' => $this->registrationSettings->moderationEnabled(),
+            'site_logo_url'           => (string) config('johncms.site_logo_url', ''),
         ];
     }
 }

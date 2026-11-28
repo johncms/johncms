@@ -62,6 +62,34 @@ final class SystemSettingsPageTest extends FunctionalTestCase
         self::assertStringContainsString('name="meta_desc"', $content);
     }
 
+    public function testTheLogoIsUploadedWithTheForm(): void
+    {
+        $content = $this->withConfig(['johncms' => ['site_logo_url' => '']], fn (): string => $this->page());
+
+        self::assertStringContainsString('enctype="multipart/form-data"', $content);
+        self::assertStringContainsString('<input type="file" id="logo" name="logo"', $content);
+        // Nothing to remove while the site has no logo.
+        self::assertStringNotContainsString('name="remove_logo"', $content);
+    }
+
+    public function testTheCurrentLogoIsShownAndCanBeRemoved(): void
+    {
+        $content = $this->withConfig(['johncms' => ['site_logo_url' => '/upload/site/logo-abc.png']], fn (): string => $this->page());
+
+        self::assertStringContainsString('<img src="/upload/site/logo-abc.png"', $content);
+        self::assertStringContainsString('name="remove_logo"', $content);
+    }
+
+    public function testThePanelShowsTheLogoOfTheSite(): void
+    {
+        $content = $this->withConfig(['johncms' => ['site_logo_url' => '']], fn (): string => $this->page());
+        self::assertStringContainsString('<span class="admin-sidebar__brand-mark">J</span>', $content);
+
+        $content = $this->withConfig(['johncms' => ['site_logo_url' => '/upload/site/logo-abc.png']], fn (): string => $this->page());
+        self::assertStringContainsString('<img class="admin-sidebar__brand-logo" src="/upload/site/logo-abc.png"', $content);
+        self::assertStringNotContainsString('admin-sidebar__brand-mark', $content);
+    }
+
     private function page(): string
     {
         $response = $this->handleRequest('/admin/settings', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()));

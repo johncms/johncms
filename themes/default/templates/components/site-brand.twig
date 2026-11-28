@@ -1,6 +1,11 @@
 {# Universal branding from the site settings, shared by the sidebar and the mobile top bar. #}
 {% set site_name = config('johncms.copyright') %}
+{% set site_logo = config('johncms.site_logo_url', '') %}
 <a class="site-brand" href="/">
-    <span class="site-brand__mark" aria-hidden="true">{{ site_name|slice(0, 1)|upper }}</span>
+    {% if site_logo %}
+        <img class="site-brand__logo" src="{{ site_logo }}" alt="" width="32" height="32">
+    {% else %}
+        <span class="site-brand__mark" aria-hidden="true">{{ site_name|slice(0, 1)|upper }}</span>
+    {% endif %}
     <span class="site-brand__name">{{ site_name }}</span>
 </a>

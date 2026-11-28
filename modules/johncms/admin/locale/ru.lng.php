@@ -964,6 +964,13 @@
       'The system update is not complete' => 'Обновление системы не завершено',
       'Run the system update to synchronize declarations and complete module updates.' => 'Запустите обновление системы, чтобы синхронизировать настройки и завершить обновление модулей.',
       'Update the system' => 'Обновить систему',
+      'The settings are saved, but the logo did not arrive. Choose the file again.' => 'Настройки сохранены, но логотип не загрузился. Выберите файл ещё раз.',
+      'The settings are saved, but the logo is larger than %d MB.' => 'Настройки сохранены, но логотип больше %d МБ.',
+      'The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture.' => 'Настройки сохранены, но логотип должен быть картинкой PNG, JPEG, WebP или GIF.',
+      'The settings are saved, but the picture of the logo could not be processed.' => 'Настройки сохранены, но картинку логотипа не удалось обработать.',
+      'Logo' => 'Логотип',
+      'Shown in the header instead of the first letter of the site name. A square picture: PNG, JPEG, WebP or GIF, up to %d MB.' => 'Показывается в шапке вместо первой буквы названия сайта. Квадратная картинка: PNG, JPEG, WebP или GIF, до %d МБ.',
+      'Remove the logo' => 'Удалить логотип',
     ),
   ),
 );

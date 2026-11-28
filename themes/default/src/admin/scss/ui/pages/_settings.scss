@@ -1,0 +1,26 @@
+// The general settings: the logo beside the letter it replaces, as the header of the site shows it.
+
+.admin-site-logo {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+
+  &__preview {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-size: 1.125rem;
+    font-weight: 800;
+  }
+  &__preview:has(img) { background: var(--bg-inset); }
+  &__preview img { width: 100%; height: 100%; object-fit: contain; }
+
+  &__fields { display: flex; flex: 1; flex-direction: column; gap: 0.5rem; min-width: 0; }
+  &__fields .form-text { margin-top: 0; }
+}

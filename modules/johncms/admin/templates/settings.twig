@@ -6,6 +6,7 @@
     @var array  themes          Names of the installed themes.
     @var array  time_shifts     value, label (the shift and the time it gives now).
     @var int    upload_limit    The largest upload PHP accepts, in bytes; zero when there is no limit.
+    @var int    logo_max_bytes  The largest logo the site takes, in bytes.
     @var string form_action
     @var string error_message   Empty unless the last save failed.
     @var string success_message Empty unless a save has just succeeded.
@@ -36,7 +37,7 @@
     {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error_message} only %}
     {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
 
-    <form method="post" action="{{ form_action }}" id="settings-form" class="row g-3 align-items-start">
+    <form method="post" action="{{ form_action }}" id="settings-form" class="row g-3 align-items-start" enctype="multipart/form-data">
         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
 
         <div class="col-lg-8 d-flex flex-column gap-3">
@@ -65,6 +66,25 @@
                         <div class="col-md-5">
                             <label class="form-label" for="copyright">{{ __('Site copyright') }}</label>
                             <input type="text" id="copyright" name="copyright" class="form-control" value="{{ settings.copyright }}">
+                        </div>
+                        <div class="col-12">
+                            <span class="form-label d-block" id="logo-label">{{ __('Logo') }}</span>
+                            <div class="admin-site-logo">
+                                <span class="admin-site-logo__preview" aria-hidden="true">
+                                    {% if settings.site_logo_url %}
+                                        <img src="{{ settings.site_logo_url }}" alt="" width="40" height="40">
+                                    {% else %}
+                                        {{ settings.copyright|slice(0, 1)|upper }}
+                                    {% endif %}
+                                </span>
+                                <div class="admin-site-logo__fields">
+                                    <input type="file" id="logo" name="logo" class="form-control" accept="image/png,image/jpeg,image/webp,image/gif" aria-labelledby="logo-label" aria-describedby="logo-help">
+                                    <div class="form-text" id="logo-help">{{ __('Shown in the header instead of the first letter of the site name. A square picture: PNG, JPEG, WebP or GIF, up to %d MB.')|format(logo_max_bytes / 1024 / 1024) }}</div>
+                                    {% if settings.site_logo_url %}
+                                        {{ ui.switch('remove_logo', __('Remove the logo'), false, '') }}
+                                    {% endif %}
+                                </div>
+                            </div>
                         </div>
                         <div class="col-12">
                             <label class="form-label" for="homepage_welcome">{{ __('Homepage welcome text') }}</label>
