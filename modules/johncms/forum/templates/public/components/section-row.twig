@@ -1,7 +1,7 @@
 {#
     A section in a listing of the forum: what it holds over all the sections under it and where the
-    last post was written. A section with sections under it opens them below; the title always
-    leads to the section itself.
+    last post was written. A section with sections under it opens them below; the title, stretched
+    over the head of the row, always leads to the section itself.
 
     @var row \Johncms\Modules\Forum\Application\DTO\ForumSectionRowDTO
 #}
@@ -13,7 +13,7 @@
         </span>
         <div class="site-forum-row__main">
             <h2 class="site-forum-row__titleline">
-                <a class="site-forum-row__title" href="{{ row.url }}">{{ row.name }}</a>
+                <a class="site-forum-row__title stretched-link" href="{{ row.url }}">{{ row.name }}</a>
                 <span class="site-forum-row__count" title="{{ __('Topics') }}">{{ row.topics|format_number }}</span>
             </h2>
             {% if row.description %}<p class="site-forum-row__desc">{{ row.description }}</p>{% endif %}

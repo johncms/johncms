@@ -59,6 +59,14 @@
   border: 1px solid var(--border);
   border-radius: .625rem;
   background: var(--bg-elev);
+  // A row with a profile is a link as a whole: the name covers it, and the links of the detail
+  // and the technical data of a moderator stay above that layer.
+  &--link { position: relative; transition: border-color .12s; }
+  &--link:hover, &--link:has(.stretched-link:focus-visible) { border-color: var(--border-strong); }
+  &--link:has(.stretched-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+  &--link:hover a.site-user-row__name, a.site-user-row__name:focus-visible { color: var(--accent); }
+  a.site-user-row__name:focus-visible { outline: none; }
+  &__detail a, .site-meta { position: relative; z-index: 2; }
   &__avatar { position: relative; flex-shrink: 0; }
   &__avatar img { display: block; inline-size: 2.5rem; block-size: 2.5rem; border-radius: 50%; object-fit: cover; }
   &__online { position: absolute; inset-block-end: 0; inset-inline-end: 0; inline-size: .625rem; block-size: .625rem; border: 2px solid var(--bg-elev); border-radius: 50%; background: var(--accent); }
@@ -67,6 +75,5 @@
   &__subtitle { color: var(--fg-dim); font-size: .75rem; }
   &__main { display: flex; flex: 1; flex-direction: column; gap: .125rem; min-inline-size: 0; }
   &__name { color: var(--fg); font-size: .875rem; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
-  a.site-user-row__name:hover { color: var(--accent); }
   &__detail { color: var(--fg-muted); font-size: .8125rem; overflow-wrap: anywhere; }
 }

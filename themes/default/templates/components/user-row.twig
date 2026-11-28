@@ -1,14 +1,15 @@
 {#
     @var id int
     @var name string
-    @var profile_url string Link target for the name, such as a profile or the owner’s albums.
+    @var profile_url string Link target for the name, such as a profile or the owner’s albums; the
+                            name then stretches over the whole row. Empty for a guest.
     @var online bool
     @var role string
     @var subtitle string
     @var detail string|\Twig\Markup
     @var origin ?array Technical data already authorized for this account.
 #}
-<article class="site-user-row">
+<article class="site-user-row{{ profile_url ? ' site-user-row--link' }}">
     <span class="site-user-row__avatar">
         <img src="{{ avatar(id) }}" alt="" width="40" height="40" loading="lazy">
         {% if online %}
@@ -18,7 +19,7 @@
     <div class="site-user-row__main">
         <div class="site-user-row__heading">
             {% if profile_url %}
-                <a class="site-user-row__name" href="{{ profile_url }}">{{ name }}</a>
+                <a class="site-user-row__name stretched-link" href="{{ profile_url }}">{{ name }}</a>
             {% else %}
                 <span class="site-user-row__name">{{ name }}</span>
             {% endif %}

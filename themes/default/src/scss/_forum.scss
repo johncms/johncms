@@ -27,13 +27,17 @@
   &:hover { border-color: var(--border-strong); }
   &:has(.collapse.show), &:has(.collapsing) { border-color: var(--accent); }
 
+  // The title link covers the head of the row; the last topic and the toggle stay above it. The
+  // subsections opened below keep links of their own.
   &__head {
+    position: relative;
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) minmax(0, 13.75rem) 1.75rem;
     gap: 1rem;
     align-items: center;
     padding: .875rem 1.125rem;
   }
+  &__head:has(.stretched-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: inherit; }
   &__icon {
     display: grid;
     place-items: center;
@@ -49,7 +53,9 @@
   &__main { min-inline-size: 0; }
   &__titleline { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 0 0 .25rem; font-size: .96875rem; line-height: 1.3; }
   &__title { color: var(--fg); font-weight: 700; letter-spacing: -.01em; text-decoration: none; }
-  &__title:hover { color: var(--accent); }
+  &__title:focus-visible { outline: none; }
+  &__head:hover &__title, &__title:focus-visible { color: var(--accent); }
+  &__last-topic, &__toggle { position: relative; z-index: 2; }
   &__count {
     display: inline-flex;
     align-items: center;
