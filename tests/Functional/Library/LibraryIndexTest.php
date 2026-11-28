@@ -50,8 +50,11 @@ final class LibraryIndexTest extends FunctionalTestCase
 
         $page = (string) $this->handleRequest('/library/', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
 
-        self::assertSame(2, substr_count($page, 'name="direction" value="up"'));
-        self::assertSame(2, substr_count($page, 'name="direction" value="down"'));
+        // Every section has both buttons; the first cannot go up and the last cannot go down.
+        self::assertSame(3, substr_count($page, 'name="direction" value="up"'));
+        self::assertSame(3, substr_count($page, 'name="direction" value="down"'));
+        self::assertSame(1, preg_match_all('#value="up">\s*<button[^>]* disabled>#', $page));
+        self::assertSame(1, preg_match_all('#value="down">\s*<button[^>]* disabled>#', $page));
         self::assertStringContainsString('href="/library/section/create"', $page);
         self::assertMatchesRegularExpression('#href="/library/premod">.*?<span class="site-chip__count">1</span>#s', $page);
     }

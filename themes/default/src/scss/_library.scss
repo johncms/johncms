@@ -106,18 +106,10 @@
   [dir="rtl"] &__chev { transform: scaleX(-1); }
   [dir="rtl"] &:hover &__chev { transform: scaleX(-1) translateX(2px); }
 
-  &__actions {
-    position: relative;
-    z-index: 2;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: .375rem 1rem;
-    padding: .5rem 1rem .625rem 4.25rem;
-    border-block-start: 1px dashed var(--border);
-    background: var(--bg-inset);
-  }
+  // What a moderator or a writer does with the section, the way the downloads lay it out.
+  &__actions { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .1875rem; }
   &__actions form { display: flex; margin: 0; }
+  &__actions .btn { display: inline-flex; align-items: center; gap: .25rem; margin-inline-end: .375rem; }
 }
 
 // An article in a listing: the title, two lines of its announcement, who wrote it and its score.
@@ -299,31 +291,11 @@
   &__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-block-start: .625rem; }
 }
 
-// A quiet text action under a card: up, down, edit, delete, write.
-.site-lib-action {
-  display: inline-flex;
-  align-items: center;
-  gap: .25rem;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: var(--fg-muted);
-  font-family: inherit;
-  font-size: .75rem;
-  line-height: 1.5;
-  text-decoration: none;
-  &:hover { color: var(--fg); text-decoration: underline; }
-  &--danger { color: var(--danger); }
-  &--danger:hover { color: var(--danger); }
-  &--write { color: var(--accent); font-weight: 600; }
-  &--write:hover { color: var(--accent); }
-}
-
 @media (max-width: 700px) {
   .site-lib-section {
     &__main { grid-template-columns: auto minmax(0, 1fr); gap: .625rem; }
     &__chev { display: none; }
-    &__actions { padding-inline-start: 1rem; }
+    &__actions { grid-column: 1 / -1; justify-self: end; }
   }
   .site-lib-article__rating { inline-size: 100%; margin-inline-start: 0; }
   .site-lib-card { --bs-card-spacer-y: 1.25rem; --bs-card-spacer-x: 1.125rem; }
