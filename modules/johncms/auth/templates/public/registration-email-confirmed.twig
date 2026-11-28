@@ -5,17 +5,30 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    {% if confirm_user is null %}
-        <div class="alert alert-danger">{{ __('User is not found') }}</div>
-    {% elseif confirm_user.email_confirmed %}
-        <div class="alert alert-success">{{ __('Thanks! Your e-mail has been successfully confirmed.') }}</div>
-        {% if not app.user.isValid %}
-            <div class="mt-2">
-                <a href="/login/" class="btn btn-primary">{{ d__('system', 'Log In') }}</a>
-            </div>
+    <div class="site-auth">
+        {% if confirm_user is null %}
+            {% include '@auth/public/components/state.twig' with {
+                tone: 'danger',
+                icon: 'triangle-alert',
+                message: __('User is not found'),
+            } only %}
+        {% elseif confirm_user.email_confirmed %}
+            {% include '@auth/public/components/state.twig' with {
+                tone: 'success',
+                icon: 'circle-check',
+                message: __('Thanks! Your e-mail has been successfully confirmed.'),
+                action_url: app.user.isValid ? '' : '/login',
+                action_label: __('Sign in'),
+            } only %}
+        {% else %}
+            {% include '@auth/public/components/state.twig' with {
+                tone: 'danger',
+                icon: 'triangle-alert',
+                message: __('Error when confirming e-mail. Invalid confirmation code.'),
+            } only %}
         {% endif %}
-    {% else %}
-        <div class="alert alert-danger">{{ __('Error when confirming e-mail. Invalid confirmation code.') }}</div>
-    {% endif %}
+    </div>
 {% endblock %}

@@ -5,10 +5,22 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    {% if confirmed %}
-        <div class="alert alert-success">{{ __('Thanks! Your e-mail has been successfully confirmed.') }}</div>
-    {% else %}
-        <div class="alert alert-danger">{{ __('Error when confirming e-mail. Invalid confirmation code.') }}</div>
-    {% endif %}
+    <div class="site-auth">
+        {% if confirmed %}
+            {% include '@auth/public/components/state.twig' with {
+                tone: 'success',
+                icon: 'circle-check',
+                message: __('Thanks! Your e-mail has been successfully confirmed.'),
+            } only %}
+        {% else %}
+            {% include '@auth/public/components/state.twig' with {
+                tone: 'danger',
+                icon: 'triangle-alert',
+                message: __('Error when confirming e-mail. Invalid confirmation code.'),
+            } only %}
+        {% endif %}
+    </div>
 {% endblock %}

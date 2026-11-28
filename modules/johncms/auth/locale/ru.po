@@ -256,3 +256,63 @@ msgstr "Пароль будет выслан на E-mail Адрес, указа�
 
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
 msgstr "Новый пароль будет сгенерирован и отправлен на адрес электронной почты, указанный в вашем профиле."
+
+msgid "Sign in"
+msgstr "Войти"
+
+msgid "Try again"
+msgstr "Попробовать ещё раз"
+
+msgid "Show password"
+msgstr "Показать пароль"
+
+msgid "Hide password"
+msgstr "Скрыть пароль"
+
+msgid "There were several failed attempts: confirm that you are not a robot."
+msgstr "Было несколько неудачных попыток: подтвердите, что вы не робот."
+
+msgid "Sign in to take part in the discussions and manage your profile."
+msgstr "Войдите, чтобы участвовать в обсуждениях и управлять своим профилем."
+
+msgid "No account yet?"
+msgstr "Ещё нет аккаунта?"
+
+msgid "Sign up"
+msgstr "Зарегистрироваться"
+
+msgid "A new profile on the site: it is free and takes a minute."
+msgstr "Новый профиль на сайте: это бесплатно и займёт минуту."
+
+msgid "To restore access to the account. Other members do not see it."
+msgstr "Нужен для восстановления доступа. Другие участники его не видят."
+
+msgid "About you"
+msgstr "О себе"
+
+msgid "optional"
+msgstr "необязательно"
+
+msgid "Not specified"
+msgstr "Не указан"
+
+msgid "Create an account"
+msgstr "Создать аккаунт"
+
+msgid "Already have an account?"
+msgstr "Уже есть аккаунт?"
+
+msgid "Get a new password"
+msgstr "Получить новый пароль"
+
+msgid "Enter your nickname and the e-mail address of your profile: we will send you a link to set a new password."
+msgstr "Укажите ник и e-mail вашего профиля: мы пришлём ссылку для установки нового пароля."
+
+msgid "If no e-mail address is specified in your profile, the password cannot be restored this way."
+msgstr "Если в профиле не указан e-mail, восстановить пароль этим способом не получится."
+
+msgid "Send the link"
+msgstr "Отправить ссылку"
+
+msgid "Remembered the password?"
+msgstr "Вспомнили пароль?"

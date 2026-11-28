@@ -75,11 +75,13 @@ final readonly class RestorePasswordController
         }
 
         return new ViewResponse(
-            '@theme/pages/result.twig',
+            '@auth/public/result.twig',
             [
-                'title'   => __('Restore password'),
-                'type'    => 'alert-success',
-                'message' => __('Check your e-mail for further information'),
+                'title'      => __('Restore password'),
+                'page_title' => __('Restore password'),
+                'tone'       => 'success',
+                'icon'       => 'mail',
+                'message'    => __('Check your e-mail for further information'),
             ]
         );
     }
@@ -116,13 +118,15 @@ final readonly class RestorePasswordController
         }
 
         return new ViewResponse(
-            '@theme/pages/result.twig',
+            '@auth/public/result.twig',
             [
-                'title'         => __('Restore password'),
-                'type'          => 'alert-success',
-                'message'       => new Markup(__('Password successfully changed.<br>New password sent to your E-mail address.'), 'UTF-8'),
-                'back_url'      => '/login',
-                'back_url_name' => __('Continue'),
+                'title'        => __('Restore password'),
+                'page_title'   => __('Restore password'),
+                'tone'         => 'success',
+                'icon'         => 'circle-check',
+                'message'      => new Markup(__('Password successfully changed.<br>New password sent to your E-mail address.'), 'UTF-8'),
+                'action_url'   => '/login',
+                'action_label' => __('Sign in'),
             ]
         );
     }
@@ -130,13 +134,15 @@ final readonly class RestorePasswordController
     private function error(string $message): ViewResponse
     {
         return new ViewResponse(
-            '@theme/pages/result.twig',
+            '@auth/public/result.twig',
             [
-                'title'         => __('Restore password'),
-                'type'          => 'alert-danger',
-                'message'       => $message,
-                'back_url'      => '/password-recovery',
-                'back_url_name' => __('Back'),
+                'title'        => __('Restore password'),
+                'page_title'   => __('Restore password'),
+                'tone'         => 'danger',
+                'icon'         => 'triangle-alert',
+                'message'      => $message,
+                'action_url'   => '/password-recovery',
+                'action_label' => __('Try again'),
             ]
         );
     }

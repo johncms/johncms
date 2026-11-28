@@ -1,0 +1,24 @@
+{#
+    The outcome of a request of the password recovery.
+
+    @param string        tone
+    @param string        icon
+    @param string|Markup message
+    @param string        action_url
+    @param string        action_label
+#}
+{% extends '@theme/layouts/default.twig' %}
+
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block content %}
+    <div class="site-auth">
+        {% include '@auth/public/components/state.twig' with {
+            tone: tone,
+            icon: icon,
+            message: message,
+            action_url: action_url|default(''),
+            action_label: action_label|default(''),
+        } only %}
+    </div>
+{% endblock %}

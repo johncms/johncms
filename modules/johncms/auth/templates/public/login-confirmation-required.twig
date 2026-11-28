@@ -5,16 +5,22 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    {% if confirm == 'email' %}
-        {% include '@theme/components/alert.twig' with {
-            alert_type: 'alert-info',
-            alert: __('You didn\'t confirm your email address. Please check your email and follow the instructions in it.')
-        } only %}
-    {% else %}
-        {% include '@theme/components/alert.twig' with {
-            alert_type: 'alert-info',
-            alert: __('Sorry, but your request for registration is not considered yet. Please, be patient.')
-        } only %}
-    {% endif %}
+    <div class="site-auth">
+        {% if confirm == 'email' %}
+            {% include '@auth/public/components/state.twig' with {
+                tone: 'warning',
+                icon: 'mail',
+                message: __('You didn\'t confirm your email address. Please check your email and follow the instructions in it.'),
+            } only %}
+        {% else %}
+            {% include '@auth/public/components/state.twig' with {
+                tone: 'warning',
+                icon: 'clock',
+                message: __('Sorry, but your request for registration is not considered yet. Please, be patient.'),
+            } only %}
+        {% endif %}
+    </div>
 {% endblock %}

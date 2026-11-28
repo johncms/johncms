@@ -1,9 +1,14 @@
 {# Registration is off, or the visitor is already logged in. #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    {% include '@theme/components/alert.twig' with {
-        alert_type: 'alert-info',
-        alert: __('Registration is temporarily closed')
-    } only %}
+    <div class="site-auth">
+        {% include '@auth/public/components/state.twig' with {
+            tone: 'info',
+            icon: 'lock-keyhole',
+            message: __('Registration is temporarily closed'),
+        } only %}
+    </div>
 {% endblock %}

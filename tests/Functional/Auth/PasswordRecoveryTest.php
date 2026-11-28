@@ -36,7 +36,7 @@ final class PasswordRecoveryTest extends FunctionalTestCase
 
         $page = (string) $this->handleRequest('/password-recovery/' . $user->id . '/' . $code, 'POST', $this->withCsrfToken())->getContent();
 
-        self::assertMatchesRegularExpression('#<div class="alert alert-success">[^<]+<br>[^<]+</div>#', $page);
+        self::assertMatchesRegularExpression('#<div class="site-auth__state-text">[^<]+<br>[^<]+</div>#', $page);
         self::assertStringNotContainsString('&lt;br&gt;', $page);
     }
 }

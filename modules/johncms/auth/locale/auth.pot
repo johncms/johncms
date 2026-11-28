@@ -3,7 +3,7 @@ msgstr ""
 "X-Domain: auth\n"
 
 #: modules/johncms/admin/templates/logout-dialog.twig:8
-#: modules/johncms/auth/templates/public/logout.twig:10
+#: modules/johncms/auth/templates/public/logout.twig:15
 msgid "Are you sure you want to leave the site?"
 msgstr ""
 
@@ -20,7 +20,7 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:126
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:140
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:141
-#: modules/johncms/auth/templates/public/login.twig:51
+#: modules/johncms/auth/templates/public/login.twig:58
 msgid "Login"
 msgstr ""
 
@@ -58,7 +58,7 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:40
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:45
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:46
-#: modules/johncms/auth/templates/public/logout.twig:13
+#: modules/johncms/auth/templates/public/logout.twig:17
 msgid "Logout"
 msgstr ""
 
@@ -70,9 +70,6 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:158
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:159
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:31
-#: modules/johncms/auth/templates/public/login.twig:54
-#: modules/johncms/auth/templates/public/registration.twig:17
-#: modules/johncms/auth/templates/public/registration.twig:111
 msgid "Registration"
 msgstr ""
 
@@ -85,12 +82,15 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:42
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:50
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:80
-#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:89
-#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:100
-#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:101
-#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:109
-#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:121
-#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:135
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:81
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:91
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:102
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:103
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:111
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:123
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:124
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:139
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:140
 msgid "Restore password"
 msgstr ""
 
@@ -98,23 +98,23 @@ msgstr ""
 msgid "Incorrect code"
 msgstr ""
 
-#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:82
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:84
 msgid "Check your e-mail for further information"
 msgstr ""
 
-#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:123
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:127
 msgid "Password successfully changed.<br>New password sent to your E-mail address."
 msgstr ""
 
-#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:125
-#: modules/johncms/auth/templates/public/login-captcha.twig:18
-#: modules/johncms/auth/templates/public/restore-password-set.twig:14
-#: modules/johncms/auth/templates/public/restore-password.twig:32
-msgid "Continue"
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:129
+#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:24
+#: modules/johncms/auth/templates/public/registration.twig:154
+#: modules/johncms/auth/templates/public/restore-password.twig:59
+msgid "Sign in"
 msgstr ""
 
-#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:139
-msgid "Back"
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:145
+msgid "Try again"
 msgstr ""
 
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:30
@@ -155,141 +155,204 @@ msgstr ""
 msgid "Password recovery"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/email-change-confirmed.twig:10
-#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:12
+#: modules/johncms/auth/templates/public/components/password-input.twig:33
+#: modules/johncms/auth/templates/public/components/password-input.twig:34
+msgid "Show password"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/components/password-input.twig:34
+msgid "Hide password"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/email-change-confirmed.twig:16
+#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:22
 msgid "Thanks! Your e-mail has been successfully confirmed."
 msgstr ""
 
-#: modules/johncms/auth/templates/public/email-change-confirmed.twig:12
-#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:19
+#: modules/johncms/auth/templates/public/email-change-confirmed.twig:22
+#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:30
 msgid "Error when confirming e-mail. Invalid confirmation code."
 msgstr ""
 
-#: modules/johncms/auth/templates/public/login-confirmation-required.twig:12
+#: modules/johncms/auth/templates/public/login-captcha.twig:14
+msgid "There were several failed attempts: confirm that you are not a robot."
+msgstr ""
+
+#: modules/johncms/auth/templates/public/login-captcha.twig:28
+msgid "Continue"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/login-confirmation-required.twig:16
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
 msgstr ""
 
-#: modules/johncms/auth/templates/public/login-confirmation-required.twig:17
+#: modules/johncms/auth/templates/public/login-confirmation-required.twig:22
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
 msgstr ""
 
 #: modules/johncms/auth/templates/public/login.twig:13
-msgid "Authorization"
+msgid "Sign in to take part in the discussions and manage your profile."
 msgstr ""
 
-#: modules/johncms/auth/templates/public/login.twig:18
-#: modules/johncms/auth/templates/public/login.twig:26
-#: modules/johncms/auth/templates/public/registration.twig:37
-#: modules/johncms/auth/templates/public/restore-password.twig:12
-#: modules/johncms/auth/templates/public/restore-password.twig:18
+#: modules/johncms/auth/templates/public/login.twig:24
+#: modules/johncms/auth/templates/public/login.twig:35
+#: modules/johncms/auth/templates/public/registration.twig:50
+#: modules/johncms/auth/templates/public/restore-password.twig:19
+#: modules/johncms/auth/templates/public/restore-password.twig:29
 msgid "Username"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/login.twig:30
-#: modules/johncms/auth/templates/public/login.twig:38
+#: modules/johncms/auth/templates/public/login.twig:41
+#: modules/johncms/auth/templates/public/login.twig:48
 msgid "Password"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/login.twig:49
-msgid "Remember me"
-msgstr ""
-
-#: modules/johncms/auth/templates/public/login.twig:52
+#: modules/johncms/auth/templates/public/login.twig:42
 msgid "Forgot password?"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/logout.twig:14
+#: modules/johncms/auth/templates/public/login.twig:55
+msgid "Remember me"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/login.twig:66
+msgid "No account yet?"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/login.twig:67
+msgid "Sign up"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/logout.twig:18
 msgid "Cancel"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration-closed.twig:7
+#: modules/johncms/auth/templates/public/registration-closed.twig:11
 msgid "Registration is temporarily closed"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:10
+#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:16
 msgid "User is not found"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration-result.twig:13
-msgid "Your registration data"
-msgstr ""
-
-#: modules/johncms/auth/templates/public/registration-result.twig:15
+#: modules/johncms/auth/templates/public/registration-result.twig:18
 msgid "Congratulations! You have successfully registered on the site."
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration-result.twig:18
+#: modules/johncms/auth/templates/public/registration-result.twig:20
 msgid "Your ID"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration-result.twig:19
+#: modules/johncms/auth/templates/public/registration-result.twig:22
 msgid "Your Username"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration-result.twig:20
+#: modules/johncms/auth/templates/public/registration-result.twig:24
 msgid "Your Password"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration-result.twig:23
+#: modules/johncms/auth/templates/public/registration-result.twig:30
 msgid "Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it."
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration-result.twig:25
+#: modules/johncms/auth/templates/public/registration-result.twig:35
 msgid "Please, wait until a moderator approves your registration"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration-result.twig:27
+#: modules/johncms/auth/templates/public/registration-result.twig:38
 msgid "Enter"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration.twig:20
+#: modules/johncms/auth/templates/public/registration.twig:17
+msgid "A new profile on the site: it is free and takes a minute."
+msgstr ""
+
+#: modules/johncms/auth/templates/public/registration.twig:25
 msgid "You can get authorized on the site after confirmation of your registration."
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration.twig:24
+#: modules/johncms/auth/templates/public/registration.twig:30
 msgid "Please, do not register names like 111, shhhh, uuuu, etc. They will be deleted. <br /> Also all the profiles registered via proxy servers will be deleted"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration.twig:28
+#: modules/johncms/auth/templates/public/registration.twig:37
 msgid "Choose Nickname"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration.twig:41
+#: modules/johncms/auth/templates/public/registration.twig:54
 msgid "Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration.twig:45
-#: modules/johncms/auth/templates/public/registration.twig:54
+#: modules/johncms/auth/templates/public/registration.twig:59
+#: modules/johncms/auth/templates/public/registration.twig:64
 msgid "Assign a password"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration.twig:60
-#: modules/johncms/auth/templates/public/registration.twig:67
+#: modules/johncms/auth/templates/public/registration.twig:73
 msgid "E-mail"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration.twig:73
+#: modules/johncms/auth/templates/public/registration.twig:87
+msgid "To restore access to the account. Other members do not see it."
+msgstr ""
+
+#: modules/johncms/auth/templates/public/registration.twig:93
+msgid "About you"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/registration.twig:94
+msgid "optional"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/registration.twig:98
 msgid "Select Gender"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration.twig:83
-#: modules/johncms/auth/templates/public/registration.twig:90
+#: modules/johncms/auth/templates/public/registration.twig:101
+msgid "Not specified"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/registration.twig:111
+#: modules/johncms/auth/templates/public/registration.twig:119
 msgid "Your name"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/registration.twig:95
+#: modules/johncms/auth/templates/public/registration.twig:124
 msgid "Tell us a little about yourself"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/restore-password-set.twig:12
+#: modules/johncms/auth/templates/public/registration.twig:148
+msgid "Create an account"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/registration.twig:153
+msgid "Already have an account?"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/restore-password-set.twig:15
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
 msgstr ""
 
-#: modules/johncms/auth/templates/public/restore-password.twig:22
-#: modules/johncms/auth/templates/public/restore-password.twig:28
+#: modules/johncms/auth/templates/public/restore-password-set.twig:16
+msgid "Get a new password"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/restore-password.twig:11
+msgid "Enter your nickname and the e-mail address of your profile: we will send you a link to set a new password."
+msgstr ""
+
+#: modules/johncms/auth/templates/public/restore-password.twig:33
 msgid "Your E-mail"
 msgstr ""
 
-#: modules/johncms/auth/templates/public/restore-password.twig:36
-msgid "Password will be send to E-mail address specified in your profile.<br />WARNING !! If E-mail address has not been specified in your profile, you will not be able to recover your password."
+#: modules/johncms/auth/templates/public/restore-password.twig:50
+msgid "If no e-mail address is specified in your profile, the password cannot be restored this way."
+msgstr ""
+
+#: modules/johncms/auth/templates/public/restore-password.twig:53
+msgid "Send the link"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/restore-password.twig:58
+msgid "Remembered the password?"
 msgstr ""

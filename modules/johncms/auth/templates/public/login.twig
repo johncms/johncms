@@ -7,52 +7,64 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block page_subtitle %}
+    <p class="site-page-heading__subtitle">{{ __('Sign in to take part in the discussions and manage your profile.') }}</p>
+{% endblock %}
+
 {% block content %}
-    <form method="post">
-        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        <h4>{{ __('Authorization') }}</h4>
+    <div class="site-auth">
         {% if error %}
             {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error} only %}
         {% endif %}
-        <div class="form-group">
-            <label for="login">{{ __('Username') }}</label>
-            <input type="text"
-                   class="form-control"
-                   maxlength="20"
-                   name="n"
-                   id="login"
-                   required
-                   value="{{ user_login }}"
-                   placeholder="{{ __('Username') }}"
-            >
+        <form method="post" class="site-auth__form">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+            <div>
+                <label class="form-label" for="login">{{ __('Username') }}</label>
+                <div class="site-auth-input">
+                    {% include '@theme/components/icon.twig' with {name: 'user', size: 16, class: 'site-auth-input__icon'} only %}
+                    <input type="text"
+                           class="form-control{{ error ? ' is-invalid' }}"
+                           maxlength="20"
+                           name="n"
+                           id="login"
+                           required
+                           autocomplete="username"
+                           value="{{ user_login }}"
+                           placeholder="{{ __('Username') }}"
+                           {%- if not user_login %} autofocus{% endif %}>
+                </div>
+            </div>
+            <div>
+                <div class="site-auth__label-row">
+                    <label class="form-label" for="password">{{ __('Password') }}</label>
+                    <a href="/password-recovery" class="site-auth__aside-link">{{ __('Forgot password?') }}</a>
+                </div>
+                {% include '@auth/public/components/password-input.twig' with {
+                    id: 'password',
+                    name: 'p',
+                    autocomplete: 'current-password',
+                    placeholder: __('Password'),
+                    invalid: error is not empty,
+                    autofocus: user_login is not empty,
+                } only %}
+            </div>
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input" name="remember" value="1" id="remember"{% if remember %} checked{% endif %}>
+                <label class="form-check-label" for="remember">{{ __('Remember me') }}</label>
+            </div>
+            <button type="submit" name="login" value="1" class="btn btn-primary btn-lg site-auth__submit">
+                {{ __('Login') }}
+                {% include '@theme/components/icon.twig' with {name: 'arrow-right', size: 16} only %}
+            </button>
+        </form>
+        <div class="site-auth__providers">
+            {% include '@theme/components/external-providers.twig' only %}
         </div>
-        <div class="form-group">
-            <label for="password">{{ __('Password') }}</label>
-            <input
-                type="password"
-                class="form-control"
-                name="p"
-                maxlength="20"
-                id="password"
-                required
-                placeholder="{{ __('Password') }}"
-            >
-        </div>
-        <div class="form-check mb-3">
-            <input type="checkbox"
-                   class="form-check-input"
-                   name="remember"
-                   value="1"
-                   id="remember"
-                   {{ remember ? 'checked' : '' }}
-            >
-            <label class="form-check-label" for="remember">{{ __('Remember me') }}</label>
-        </div>
-        <button type="submit" name="login" value="1" class="btn btn-fill btn-primary">{{ __('Login') }}</button>
-        <a href="/password-recovery" class="btn btn-link">{{ __('Forgot password?') }}</a>
-        <div class="mt-3">
-            <a href="/registration" class="me-2">{{ __('Registration') }}</a>
-        </div>
-    </form>
-    {% include '@theme/components/external-providers.twig' only %}
+        <p class="site-auth__switch">
+            <span>{{ __('No account yet?') }}</span>
+            <a href="/registration">{{ __('Sign up') }}</a>
+        </p>
+    </div>
 {% endblock %}

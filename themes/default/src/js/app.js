@@ -21,6 +21,7 @@ import './preferences';
 import './toast';
 import './confirm';
 import './notifications';
+import './password-toggle';
 import './editor';
 import './live-list';
 import './share';

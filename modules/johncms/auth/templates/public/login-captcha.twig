@@ -8,13 +8,26 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block page_subtitle %}
+    <p class="site-page-heading__subtitle">{{ __('There were several failed attempts: confirm that you are not a robot.') }}</p>
+{% endblock %}
+
 {% block content %}
-    <form method="post">
-        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        {% include '@theme/components/captcha.twig' with {captcha: captcha, errors: []} only %}
-        <input type="hidden" name="n" value="{{ user_login }}"/>
-        <input type="hidden" name="p" value="{{ user_pass }}"/>
-        {% if remember %}<input type="hidden" name="remember" value="1"/>{% endif %}
-        <input type="submit" name="login" value="{{ __('Continue') }}" class="btn btn-primary"/>
-    </form>
+    <div class="site-auth">
+        <form method="post" class="site-auth__form">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+            <div class="site-auth__captcha">
+                {% include '@theme/components/captcha.twig' with {captcha: captcha, errors: []} only %}
+            </div>
+            <input type="hidden" name="n" value="{{ user_login }}">
+            <input type="hidden" name="p" value="{{ user_pass }}">
+            {% if remember %}<input type="hidden" name="remember" value="1">{% endif %}
+            <button type="submit" name="login" value="1" class="btn btn-primary btn-lg site-auth__submit">
+                {{ __('Continue') }}
+                {% include '@theme/components/icon.twig' with {name: 'arrow-right', size: 16} only %}
+            </button>
+        </form>
+    </div>
 {% endblock %}

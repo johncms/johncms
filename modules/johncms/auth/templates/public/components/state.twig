@@ -1,0 +1,18 @@
+{#
+    The outcome of a step of signing in or signing up: what happened, in a quiet card under the
+    heading of the page, and where to go next.
+
+    @param string        tone         success, danger, warning or info.
+    @param string        icon         Public icon name.
+    @param string|Markup message
+    @param string        action_url   Omitted when there is nowhere to go.
+    @param string        action_label
+#}
+{% set tone = tone|default('info') %}
+<div class="site-auth__state site-auth__state--{{ tone }}" role="{{ tone == 'danger' ? 'alert' : 'status' }}">
+    <span class="site-auth__state-icon">{% include '@theme/components/icon.twig' with {name: icon, size: 22} only %}</span>
+    <div class="site-auth__state-text">{{ message }}</div>
+    {% if action_url|default('') %}
+        <a href="{{ action_url }}" class="btn btn-primary btn-lg site-auth__submit">{{ action_label }}</a>
+    {% endif %}
+</div>

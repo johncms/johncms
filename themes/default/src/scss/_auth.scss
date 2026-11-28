@@ -1,0 +1,275 @@
+// Signing in and signing up: a narrow column of the form under the heading of the page, a field
+// with its icon, the main button across the column, and the way to the neighbouring screen
+// under it. The outcomes of the steps are a quiet card with an icon (auth/public/components/state.twig).
+.site-auth {
+  max-inline-size: 30rem;
+
+  > .alert { margin-block-end: 1.25rem; }
+
+  &--wide { max-inline-size: 36rem; }
+}
+
+.site-auth__form {
+  display: grid;
+  gap: 1.25rem;
+
+  .form-label { display: block; font-weight: 600; font-size: .8125rem; }
+  .site-auth__label-row .form-label { display: inline-block; }
+  .form-text { margin-block-start: .375rem; font-size: .75rem; line-height: 1.5; }
+  .form-group { margin: 0; }
+}
+
+.site-auth__required { color: var(--danger); }
+
+.site-auth__label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-block-end: .5rem;
+
+  .form-label { margin: 0; }
+}
+
+.site-auth__aside-link { font-size: .8125rem; }
+
+// The icon sits inside the field, at its start; a password field has its eye at the end.
+.site-auth-input {
+  position: relative;
+
+  > .form-control { padding-inline-start: 2.375rem; }
+  > .site-auth-input__password { padding-inline-end: 2.75rem; }
+
+  // The mark of an invalid field stands where the eye is: it moves to the start of the eye.
+  > .site-auth-input__password.is-invalid {
+    padding-inline-end: calc(2.75rem + 1.5em);
+    background-position: right 2.75rem center;
+  }
+}
+
+[dir='rtl'] .site-auth-input > .site-auth-input__password.is-invalid { background-position: left 2.75rem center; }
+
+.site-auth-input__icon {
+  position: absolute;
+  inset-block-start: calc((2.5rem - 16px) / 2);
+  inset-inline-start: .75rem;
+  color: var(--fg-dim);
+  pointer-events: none;
+}
+
+.site-auth-input:focus-within .site-auth-input__icon { color: var(--fg-muted); }
+
+.site-auth-input__toggle {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 0;
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0 var(--bs-border-radius) var(--bs-border-radius) 0;
+  background: none;
+  color: var(--fg-muted);
+
+  &:hover { color: var(--fg); }
+  &:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+  .site-auth-input__eye-off { display: none; }
+
+  &[aria-pressed='true'] {
+    .site-auth-input__eye { display: none; }
+    .site-auth-input__eye-off { display: block; }
+  }
+}
+
+[dir='rtl'] .site-auth-input__toggle { border-radius: var(--bs-border-radius) 0 0 var(--bs-border-radius); }
+
+// The fields keep the height the icons are placed for, a phone included.
+.site-auth-input > .form-control { min-block-size: 2.5rem; }
+
+.site-auth__submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  inline-size: 100%;
+}
+
+.site-auth__notice {
+  display: flex;
+  align-items: flex-start;
+  gap: .625rem;
+  font-size: .8125rem;
+  line-height: 1.55;
+
+  > .site-icon { flex-shrink: 0; margin-block-start: .1875rem; }
+}
+
+// The optional part of the registration: set off by a line and named so.
+.site-auth__section {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 1.25rem 0 0;
+  border: 0;
+  border-block-start: 1px solid var(--border);
+}
+
+.site-auth__section-title {
+  display: flex;
+  align-items: baseline;
+  gap: .5rem;
+  float: none;
+  margin: 0;
+  font-size: .9375rem;
+  font-weight: 700;
+}
+
+.site-auth__optional {
+  color: var(--fg-dim);
+  font-size: .75rem;
+  font-weight: 400;
+}
+
+// The gender: one choice of a few, as a row of segments.
+.site-auth-choice {
+  display: flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  flex-wrap: wrap;
+  padding: .1875rem;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  background: var(--bg-inset);
+
+  &.is-invalid { border-color: var(--danger); }
+}
+
+.site-auth-choice__option {
+  padding: .375rem .875rem;
+  border-radius: .375rem;
+  color: var(--fg-muted);
+  font-size: .8125rem;
+  cursor: pointer;
+
+  &:hover { color: var(--fg); }
+
+  .btn-check:checked + & {
+    background: var(--bg-elev);
+    color: var(--fg);
+    font-weight: 600;
+    box-shadow: 0 0 0 1px var(--border), 0 1px 2px rgb(0 0 0 / .06);
+  }
+
+  .btn-check:focus-visible + & { outline: 2px solid var(--accent); outline-offset: 1px; }
+}
+
+.site-auth__captcha .form-group { margin: 0; }
+.site-auth__captcha label { margin-block-end: .5rem; font-size: .8125rem; font-weight: 600; }
+.site-auth__captcha .text-muted.small { margin-block-start: .375rem; color: var(--fg-dim) !important; font-size: .75rem; }
+
+.site-auth__consents {
+  display: grid;
+  gap: .5rem;
+
+  .form-group { margin: 0; }
+}
+
+.site-auth__providers:has(> *) {
+  margin-block-start: 1.5rem;
+
+  // The component of the providers is shared with the admin panel; here its buttons fill the row.
+  > div > .text-muted {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    color: var(--fg-dim) !important;
+    font-size: .6875rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+
+    &::before,
+    &::after { content: ''; flex: 1; block-size: 1px; background: var(--border); }
+  }
+
+  .btn { flex: 1 1 8rem; }
+}
+
+.site-auth__switch {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .375rem;
+  margin: 1.5rem 0 0;
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid var(--border);
+  color: var(--fg-muted);
+  font-size: .875rem;
+
+  a { font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+}
+
+.site-auth__state {
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+  padding: 2rem 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background: var(--bg-elev);
+  text-align: center;
+
+  > .alert { justify-self: stretch; text-align: start; }
+}
+
+.site-auth__state-icon {
+  display: grid;
+  place-items: center;
+  inline-size: 3rem;
+  block-size: 3rem;
+  border-radius: 50%;
+  background: var(--bg-inset);
+  color: var(--fg-muted);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+
+@each $tone in (success, danger, warning, info) {
+  .site-auth__state--#{$tone} .site-auth__state-icon {
+    background: var(--bs-#{$tone}-bg-subtle);
+    color: var(--bs-#{$tone});
+    box-shadow: inset 0 0 0 1px var(--bs-#{$tone}-border-subtle);
+  }
+}
+
+.site-auth__state-text {
+  max-inline-size: 26rem;
+  margin: 0;
+  font-size: .9375rem;
+  line-height: 1.6;
+}
+
+.site-auth__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+}
+
+.site-auth__facts {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: .5rem 1rem;
+  justify-self: stretch;
+  margin: 0;
+  padding: .875rem 1rem;
+  border-radius: .5rem;
+  background: var(--bg-inset);
+  font-size: .875rem;
+  text-align: start;
+
+  dt { color: var(--fg-muted); font-weight: 400; }
+  dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+}

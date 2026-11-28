@@ -9,21 +9,34 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--contained{% endblock %}
+
 {% block content %}
-    <h4>{{ __('Your registration data') }}</h4>
-    <p>
-        {{ __('Congratulations! You have successfully registered on the site.') }}
-    </p>
-    <p>
-        {{ __('Your ID') }}: <b>{{ usid }}</b><br>
-        {{ __('Your Username') }}: <b>{{ reg_nick }}</b><br>
-        {{ __('Your Password') }}: <b>{{ reg_pass }}</b>
-    </p>
-    {% if needs_email %}
-        <div class="alert alert-warning">{{ __('Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it.')|raw }}</div>
-    {% elseif needs_approval %}
-        <div class="alert alert-warning">{{ __('Please, wait until a moderator approves your registration') }}</div>
-    {% else %}
-        <a href="/" class="btn btn-primary">{{ __('Enter') }}</a>
-    {% endif %}
+    <div class="site-auth">
+        <div class="site-auth__state site-auth__state--success" role="status">
+            <span class="site-auth__state-icon">{% include '@theme/components/icon.twig' with {name: 'circle-check', size: 22} only %}</span>
+            <div class="site-auth__state-text">{{ __('Congratulations! You have successfully registered on the site.') }}</div>
+            <dl class="site-auth__facts">
+                <dt>{{ __('Your ID') }}</dt>
+                <dd>{{ usid }}</dd>
+                <dt>{{ __('Your Username') }}</dt>
+                <dd>{{ reg_nick }}</dd>
+                <dt>{{ __('Your Password') }}</dt>
+                <dd><code>{{ reg_pass }}</code></dd>
+            </dl>
+            {% if needs_email %}
+                <div class="alert alert-warning site-auth__notice mb-0">
+                    {% include '@theme/components/icon.twig' with {name: 'mail', size: 16} only %}
+                    <div>{{ __('Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it.')|raw }}</div>
+                </div>
+            {% elseif needs_approval %}
+                <div class="alert alert-warning site-auth__notice mb-0">
+                    {% include '@theme/components/icon.twig' with {name: 'clock', size: 16} only %}
+                    <div>{{ __('Please, wait until a moderator approves your registration') }}</div>
+                </div>
+            {% else %}
+                <a href="/" class="btn btn-primary btn-lg site-auth__submit">{{ __('Enter') }}</a>
+            {% endif %}
+        </div>
+    </div>
 {% endblock %}
