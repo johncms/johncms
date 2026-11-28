@@ -11,8 +11,8 @@
   // The comment just added, or the one a link leads to, lights up for a moment and keeps its border.
   &:target, &[data-live-list-target] { border-color: var(--accent); animation: site-comment-shown 1.6s ease-out; }
   &__avatar { position: relative; align-self: start; }
-  &__avatar img { display: block; inline-size: 2.5rem; block-size: 2.5rem; border-radius: .625rem; object-fit: cover; }
-  &__online { position: absolute; inset-block-end: -.125rem; inset-inline-end: -.125rem; inline-size: .625rem; block-size: .625rem; border: 2px solid var(--bg-elev); border-radius: 50%; background: var(--accent); }
+  &__avatar img { display: block; inline-size: 2.5rem; block-size: 2.5rem; border-radius: 50%; object-fit: cover; }
+  &__online { position: absolute; inset-block-end: 0; inset-inline-end: 0; inline-size: .625rem; block-size: .625rem; border: 2px solid var(--bg-elev); border-radius: 50%; background: var(--accent); }
   &__main { min-inline-size: 0; }
   &__header { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .5rem; margin-block-end: .375rem; }
   &__name { font-size: .875rem; font-weight: 700; color: var(--fg); text-decoration: none; overflow-wrap: anywhere; }
@@ -161,7 +161,7 @@
 @media (max-width: 520px) {
   .site-comment { grid-template-columns: auto minmax(0, 1fr); gap: .5rem .625rem; padding: .875rem 1rem; }
   .site-comment__avatar { align-self: center; }
-  .site-comment__avatar img { inline-size: 2rem; block-size: 2rem; border-radius: .5rem; }
+  .site-comment__avatar img { inline-size: 2rem; block-size: 2rem; border-radius: 50%; }
   .site-comment__main { display: contents; }
   .site-comment__main > * { grid-column: 1 / -1; }
   .site-comment__main > .site-comment__header { grid-column: 2; align-self: center; margin-block-end: 0; }
@@ -181,7 +181,7 @@
   &__region { scroll-margin-block-start: calc(var(--site-topbar-height) + 1rem); }
   &__feed { display: flex; flex-direction: column; gap: .75rem; }
   &__identity { display: flex; align-items: center; gap: .625rem; padding: .875rem 1rem; border-block-end: 1px solid var(--border); font-weight: 600; }
-  &__identity img { inline-size: 2rem; block-size: 2rem; border-radius: .5rem; object-fit: cover; }
+  &__identity img { inline-size: 2rem; block-size: 2rem; border-radius: 50%; object-fit: cover; }
   &__field { padding: .875rem 1rem; }
 }
 .site-comment {

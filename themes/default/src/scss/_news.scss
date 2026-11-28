@@ -150,7 +150,7 @@
   display: flex;
   align-items: center;
   gap: .75rem;
-  &__avatar { flex-shrink: 0; inline-size: 2.75rem; block-size: 2.75rem; border-radius: .625rem; object-fit: cover; }
+  &__avatar { flex-shrink: 0; inline-size: 2.75rem; block-size: 2.75rem; border-radius: 50%; object-fit: cover; }
   &__main { display: flex; flex-direction: column; min-inline-size: 0; }
   &__name { font-size: .875rem; font-weight: 700; color: var(--fg); text-decoration: none; overflow-wrap: anywhere; }
   a.site-news-author__name:hover { color: var(--accent); }
