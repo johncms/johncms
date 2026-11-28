@@ -1,0 +1,19 @@
+{#
+    The form of editing a post, as the script of the topic opens it in the post and as the live
+    list gets it back with what was wrong: a region named after the post, so only it is replaced
+    and the posts around it stay as they are. A fragment, so it extends nothing. The variables are
+    those of edit-post.twig.
+#}
+<div class="site-forum-post__edit" data-live-list-region="forum-edit-{{ post_id }}" data-forum-edit-form>
+    {% include '@forum/public/components/post-edit-form.twig' with {
+        action_url: action_url,
+        back_url: back_url,
+        msg: msg,
+        errors: errors,
+        token: token,
+        file_limits: file_limits,
+        files_attached: files_attached,
+        post_id: post_id,
+        inline: true,
+    } only %}
+</div>

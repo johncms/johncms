@@ -81,6 +81,14 @@ function initLiveList(root) {
         throw new Error('The list answered ' + response.status);
       }
 
+      // The answer may send the visitor elsewhere: what the form acted on is gone from this page.
+      const leave = response.headers.get('X-Live-List-Location');
+
+      if (leave) {
+        window.location.assign(new URL(leave, location.href));
+        return;
+      }
+
       // The server may have moved the request: to the last page, or back to the page after a form.
       // The address of an answer carries no anchor, so the one of the link is kept.
       const finalUrl = new URL(response.url);
@@ -89,13 +97,27 @@ function initLiveList(root) {
       template.innerHTML = await response.text();
 
       // A region may sit outside the root: the number of comments in the header of the article.
+      let replaced = 0;
       template.content.querySelectorAll('[data-live-list-region]').forEach(function (region) {
         const current = document.querySelector('[data-live-list-region="' + CSS.escape(region.dataset.liveListRegion) + '"]');
 
         if (current) {
           current.replaceWith(region);
+          replaced++;
         }
       });
+
+      // An answer from another address is a part of this page sent back where it stands — a form
+      // with what was wrong in it — and the page keeps its address; one with nothing to put on
+      // this page is a page of its own.
+      if (finalUrl.pathname !== path) {
+        if (replaced === 0) {
+          window.location.assign(response.url);
+          return;
+        }
+        root.dispatchEvent(new CustomEvent('live-list:update', {bubbles: true, detail: {form}}));
+        return;
+      }
 
       const title = template.content.querySelector('title');
 
@@ -179,12 +201,14 @@ function initLiveList(root) {
   root.addEventListener('submit', function (event) {
     const form = event.target.closest('form[data-live-list-form]');
 
-    if (!form || event.defaultPrevented || form.method.toLowerCase() !== 'post') {
+    // Read from the attributes: a field named action or method — the choice of a dialog — hides
+    // the properties of the same name.
+    if (!form || event.defaultPrevented || (form.getAttribute('method') ?? '').toLowerCase() !== 'post') {
       return;
     }
 
     event.preventDefault();
-    load(new URL(form.action, location.href), {form, submitter: event.submitter});
+    load(new URL(form.getAttribute('action') ?? '', location.href), {form, submitter: event.submitter});
   });
 
   window.addEventListener('popstate', function () {

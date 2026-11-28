@@ -133,7 +133,7 @@ if (panel) {
     error.hidden = true;
 
     try {
-      if (await load(form.action, {method: 'POST', body: new FormData(form)})) {
+      if (await load(new URL(form.getAttribute('action'), location.href).href, {method: 'POST', body: new FormData(form)})) {
         panel.querySelector('.offcanvas-title')?.setAttribute('tabindex', '-1');
         panel.querySelector('.offcanvas-title')?.focus();
       }

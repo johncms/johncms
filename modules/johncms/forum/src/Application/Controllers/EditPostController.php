@@ -76,23 +76,23 @@ final readonly class EditPostController
         }
 
         if (! $request->hasBody('submit')) {
-            return $this->form($context, $page, (string) $context->message->getRawOriginal('text'), []);
+            return $this->form($request, $context, $page, (string) $context->message->getRawOriginal('text'), []);
         }
 
         $sent = $request->body('msg');
         $msg = trim($this->editorContentNormalizer->trimEdgeEmptyBlocks($sent));
         if ($msg === '') {
-            return $this->form($context, $page, $sent, ['message' => [__('You have not entered the message')]]);
+            return $this->form($request, $context, $page, $sent, ['message' => [__('You have not entered the message')]]);
         }
 
         $files = $this->uploadedFiles->fromField($request->files->get('files'));
         $fileErrors = $this->postFiles->check($files, $this->postFiles->countOf($context->message->id));
         if ($fileErrors !== []) {
-            return $this->form($context, $page, $sent, ['files' => $fileErrors]);
+            return $this->form($request, $context, $page, $sent, ['files' => $fileErrors]);
         }
 
         if (! $this->formTokens->consume($request->body('token', ''))) {
-            return $this->form($context, $page, $sent, ['_form' => [__('The form was already sent or is out of date. Send it again if needed.')]]);
+            return $this->form($request, $context, $page, $sent, ['_form' => [__('The form was already sent or is out of date. Send it again if needed.')]]);
         }
 
         try {
@@ -103,12 +103,13 @@ final readonly class EditPostController
                 $this->postFiles->store($context->message->id, $files);
             });
         } catch (EditorUploadBindException $exception) {
-            return $this->form($context, $page, $sent, ['message' => [$exception->getMessage()]]);
+            return $this->form($request, $context, $page, $sent, ['message' => [$exception->getMessage()]]);
         } catch (StorageException) {
-            return $this->form($context, $page, $sent, ['files' => [__('The files could not be saved. Try again.')]]);
+            return $this->form($request, $context, $page, $sent, ['files' => [__('The files could not be saved. Try again.')]]);
         }
 
         $this->session->flash(ForumTopicController::MESSAGE, __('Changes saved'));
+        $this->session->flash(ForumTopicController::TARGET, $context->message->id);
         redirect($context->topic->url . ($context->page > 1 ? '?page=' . $context->page : '') . '#post-' . $context->message->id);
     }
 
@@ -118,15 +119,19 @@ final readonly class EditPostController
      *
      * @param array<string, list<string>> $errors
      */
-    private function form(EditPostContextDTO $context, int $page, string $message, array $errors): ViewResponse
+    private function form(Request $request, EditPostContextDTO $context, int $page, string $message, array $errors): ViewResponse
     {
+        // The script of the topic opens the form in the post and gets it back the same way: a region
+        // of the live list, answered with 200 so that the list takes it, the text and the reason in it.
+        $inline = $request->isXmlHttpRequest();
         $this->navChain->add(__('Forum'), '/forum/');
         ForumUtils::buildBreadcrumbs($context->section->id, $context->topic->name, $context->backUrl);
         $this->navChain->add(__('Edit Message'));
 
         return new ViewResponse(
-            '@forum/public/edit-post.twig',
+            $inline ? '@forum/public/edit-post-live.twig' : '@forum/public/edit-post.twig',
             [
+                'post_id'        => $context->message->id,
                 'title'          => __('Edit Message'),
                 'page_title'     => __('Edit Message'),
                 'action_url'     => '/forum/edit-post/' . $context->message->id . '/' . ($page > 1 ? '?page=' . $page : ''),
@@ -138,7 +143,7 @@ final readonly class EditPostController
                 'file_limits'    => $this->postFiles->limits(),
                 'files_attached' => $this->postFiles->countOf($context->message->id),
             ],
-            $errors ? Response::HTTP_UNPROCESSABLE_ENTITY : Response::HTTP_OK,
+            $errors && ! $inline ? Response::HTTP_UNPROCESSABLE_ENTITY : Response::HTTP_OK,
         );
     }
 }

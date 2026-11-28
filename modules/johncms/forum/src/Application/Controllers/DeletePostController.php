@@ -16,6 +16,7 @@ use Johncms\Modules\Forum\Application\UseCases\GetEditPostContextUseCase;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
+use Symfony\Component\HttpFoundation\Response;
 
 final readonly class DeletePostController
 {
@@ -29,7 +30,7 @@ final readonly class DeletePostController
     ) {
     }
 
-    public function __invoke(Request $request, int $id): ViewResponse
+    public function __invoke(Request $request, int $id): ViewResponse|Response
     {
         try {
             $context = $this->contextUseCase->execute($id);
@@ -67,10 +68,18 @@ final readonly class DeletePostController
             DeletePostOutcome::TopicDeleted => __('The topic is deleted'),
         });
 
+        // The topic went with its only post: the live list of its page leaves for the section rather
+        // than following the redirect itself, which would spend the message on a page it throws away.
+        if ($request->isXmlHttpRequest() && in_array($result->outcome, [DeletePostOutcome::TopicHidden, DeletePostOutcome::TopicDeleted], true)) {
+            return new Response('', Response::HTTP_OK, ['X-Live-List-Location' => $result->redirectUrl]);
+        }
+
         // A hidden post stays in its place for those who see hidden posts: they are taken back to it.
-        $anchor = $result->outcome === DeletePostOutcome::PostHidden && $this->accessChecker->allows(ForumPermissions::DELETED_VIEW)
-            ? '#post-' . $context->message->id
-            : '';
+        $anchor = '';
+        if ($result->outcome === DeletePostOutcome::PostHidden && $this->accessChecker->allows(ForumPermissions::DELETED_VIEW)) {
+            $anchor = '#post-' . $context->message->id;
+            $this->session->flash(ForumTopicController::TARGET, $context->message->id);
+        }
         redirect($result->redirectUrl . $anchor);
     }
 }

@@ -56,6 +56,7 @@ final readonly class DeletePostFileController
 
         $this->deletePostFileUseCase->execute($file->id, $file->filename);
         $this->session->flash(ForumTopicController::MESSAGE, __('The file is deleted'));
+        $this->session->flash(ForumTopicController::TARGET, $context->message->id);
         redirect($context->backUrl . '#post-' . $context->message->id);
     }
 }

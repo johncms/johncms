@@ -25,8 +25,11 @@ final readonly class ForumTopicController
     /** The result of an action on the topic (a vote, a poll removed), shown as a toast after the redirect. */
     public const string MESSAGE = 'forum_topic_message';
 
-    /** The post just written: the live list brings it into view, the redirect's anchor does not reach the server. */
-    public const string ADDED = 'forum_topic_added';
+    /**
+     * The post an action ended at — written, changed, hidden, restored: the live list brings it into
+     * view, since the anchor of the redirect does not reach the server.
+     */
+    public const string TARGET = 'forum_topic_target';
 
     /** Why the post sent from under the topic was not taken, said above the form that keeps the text. */
     public const string REPLY_ERROR = 'forum_topic_reply_error';
@@ -112,7 +115,7 @@ final readonly class ForumTopicController
                     ],
                     'views'            => (int) $topic->view_count,
                     'message'          => (string) $this->session->getFlash(self::MESSAGE),
-                    'added'            => (int) $this->session->getFlash(self::ADDED),
+                    'target'           => (int) $this->session->getFlash(self::TARGET),
                     'reply_error'      => (string) $this->session->getFlash(self::REPLY_ERROR),
                     // The count is empty in topics that were never recounted.
                     'one_post_in_sight' => (int) $topic->post_count <= 1,

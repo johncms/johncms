@@ -28,6 +28,7 @@ import './share';
 import './hover-popover';
 import './tooltips';
 import './comments';
+import './forum-edit';
 import './guestbook';
 
 if (document.querySelector('[data-site-icon-gallery]')) {

@@ -110,4 +110,13 @@ document.addEventListener('click', event => {
   whenEditorReady(field).then(editor => editor && insertAddressee(editor, trigger.dataset.editorReply));
 });
 
-editorFields().forEach(initialize);
+/**
+ * Starts the editors of the fields that came after the page: a form a script or a live list put
+ * on it. A field already started is left alone.
+ */
+export function setUpEditors(root = document) {
+  editorFields(root).filter(field => !editors.has(field)).forEach(initialize);
+}
+
+setUpEditors();
+document.addEventListener('live-list:update', event => setUpEditors(event.target));

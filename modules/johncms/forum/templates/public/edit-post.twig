@@ -10,6 +10,7 @@
     @var token          string One-time token of the form, kept in the session.
     @var file_limits    \Johncms\Modules\Forum\Application\DTO\ForumFileLimitsDTO
     @var files_attached int    Files the post holds already; deleted under the post in the topic.
+    @var post_id        int
 #}
 {% extends '@theme/layouts/default.twig' %}
 
@@ -20,43 +21,14 @@
 {% endblock %}
 
 {% block content %}
-    {% if errors._form|default([]) %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: errors._form|join(' ')} only %}
-    {% endif %}
-
-    <form class="site-forum-write" name="edit_post" action="{{ action_url }}" method="post" enctype="multipart/form-data">
-        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        <input type="hidden" name="token" value="{{ token }}">
-
-        <section class="site-forum-write__section">
-            <div class="site-forum-write__field">
-                {% include '@theme/components/editor.twig' with {
-                    name: 'msg',
-                    id: 'post-message',
-                    label: __('Message'),
-                    value: msg,
-                    errors: errors.message|default([])|join(' '),
-                    upload_url: '/forum/upload_file/',
-                    allow_upload: true,
-                } only %}
-            </div>
-            <div class="site-forum-write__field">
-                {% include '@forum/public/components/file-field.twig' with {
-                    id: 'post-files',
-                    limits: file_limits,
-                    errors: errors.files|default([]),
-                    attached: files_attached,
-                } only %}
-            </div>
-        </section>
-
-        <div class="site-forum-write__actions">
-            <a href="{{ back_url }}" class="btn btn-outline-secondary">
-                {% include '@theme/components/icon.twig' with {name: 'chevron-left', size: 14, class: 'site-icon--directional'} only %} {{ __('Cancel') }}
-            </a>
-            <button type="submit" name="submit" value="1" class="btn btn-primary">
-                {% include '@theme/components/icon.twig' with {name: 'check', size: 14} only %} {{ __('Save') }}
-            </button>
-        </div>
-    </form>
+    {% include '@forum/public/components/post-edit-form.twig' with {
+        action_url: action_url,
+        back_url: back_url,
+        msg: msg,
+        errors: errors,
+        token: token,
+        file_limits: file_limits,
+        files_attached: files_attached,
+        post_id: post_id,
+    } only %}
 {% endblock %}

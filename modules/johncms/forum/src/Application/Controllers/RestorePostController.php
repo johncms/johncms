@@ -53,6 +53,7 @@ final readonly class RestorePostController
 
         $this->restorePostUseCase->execute($context);
         $this->session->flash(ForumTopicController::MESSAGE, __('The post is restored'));
+        $this->session->flash(ForumTopicController::TARGET, $context->message->id);
         redirect($context->backUrl . '#post-' . $context->message->id);
     }
 }

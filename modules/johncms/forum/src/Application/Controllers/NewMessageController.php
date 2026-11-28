@@ -153,7 +153,7 @@ final readonly class NewMessageController
         // On the page of the post and at the post itself: the page alone would leave the visitor at
         // its top, not knowing whether the post went in.
         $this->session->flash(ForumTopicController::MESSAGE, __('Your message is published'));
-        $this->session->flash(ForumTopicController::ADDED, $result->messageId);
+        $this->session->flash(ForumTopicController::TARGET, $result->messageId);
         redirect(($this->topicPathService->getTopicUrlById($result->topicId, $result->page > 1 ? $result->page : null) ?? '/forum/') . '#post-' . $result->messageId);
     }
 

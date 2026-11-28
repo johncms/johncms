@@ -405,6 +405,19 @@
 
 .site-forum-preview { margin-block-end: 1rem; }
 
+// A post being edited in its place (src/js/forum-edit.js): the form stands where its text was,
+// the text, the files and the actions wait under it until the form closes.
+.site-forum-post--editing {
+  > .site-comment__main > :is(.site-comment__body, .site-comment__reply-to, .site-forum-files, .site-comment__footer) { display: none; }
+}
+
+.site-forum-post__edit { margin-block-start: .5rem; }
+
+.site-forum-write--inline {
+  .site-forum-write__section { padding: 0; border: 0; background: none; }
+  .site-forum-write__actions { justify-content: flex-end; }
+}
+
 @media (max-width: 720px) {
   .site-forum-write__section { padding: 1rem; }
 }

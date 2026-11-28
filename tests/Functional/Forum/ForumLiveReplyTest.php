@@ -14,9 +14,11 @@ use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
 
 /**
- * The form under a topic is sent by the live list: the answer is the redirect the browser follows
- * with the same header, and the topic answers it with its regions alone. A post refused comes back
- * the same way, with the reason above the form, which keeps the text.
+ * The topic as a live list. The form under it is sent without leaving the page: the answer is the
+ * redirect the browser follows with the same header, and the topic answers it with its regions
+ * alone; a post refused comes back the same way, with the reason above the form. A post is edited
+ * in its place, the form a region of its own, and deleting the only post of a topic sends the page
+ * to the section.
  */
 final class ForumLiveReplyTest extends FunctionalTestCase
 {
@@ -89,6 +91,95 @@ final class ForumLiveReplyTest extends FunctionalTestCase
         ], $this->member);
 
         self::assertSame(422, $response->getStatusCode());
+    }
+
+    public function testTheFormOfEditingComesAsARegionOfThePost(): void
+    {
+        $post = $this->ownPost('<p>My words</p>');
+
+        $response = $this->handleRequest('/forum/edit-post/' . $post . '/', server: self::XHR, cookies: $this->actingAs($this->member));
+
+        self::assertSame(200, $response->getStatusCode());
+        $body = (string) $response->getContent();
+        self::assertStringNotContainsString('<html', $body);
+        self::assertStringContainsString('data-live-list-region="forum-edit-' . $post . '"', $body);
+        self::assertStringContainsString('data-live-list-form', $body);
+        self::assertStringContainsString('My words', $body);
+    }
+
+    public function testARefusedEditComesBackInItsRegionWithTheText(): void
+    {
+        $post = $this->ownPost('<p>My words</p>');
+        $cookies = $this->actingAs($this->member);
+
+        $response = $this->handleRequest(
+            uri: '/forum/edit-post/' . $post . '/',
+            method: 'POST',
+            parameters: $this->withCsrfToken(['msg' => '<p>Changed words</p>', 'token' => 'spent', 'submit' => '1']),
+            server: self::XHR,
+            cookies: $cookies,
+        );
+
+        self::assertSame(200, $response->getStatusCode(), 'The live list takes only an answer that went right.');
+        $body = (string) $response->getContent();
+        self::assertStringContainsString('data-live-list-region="forum-edit-' . $post . '"', $body);
+        self::assertStringContainsString('alert-danger', $body);
+        self::assertStringContainsString('Changed words', $body);
+        self::assertSame('<p>My words</p>', Capsule::table('forum_messages')->where('id', $post)->value('text'));
+    }
+
+    public function testAnEditSavedIsBroughtIntoView(): void
+    {
+        $post = $this->ownPost('<p>My words</p>');
+        $cookies = $this->actingAs($this->member);
+
+        $response = $this->handleRequest(
+            uri: '/forum/edit-post/' . $post . '/',
+            method: 'POST',
+            parameters: $this->withCsrfToken([
+                'msg'    => '<p>Changed words</p>',
+                'token'  => $this->container()->get(ForumFormTokens::class)->issue(),
+                'submit' => '1',
+            ]),
+            server: self::XHR,
+            cookies: $cookies,
+        );
+
+        $body = (string) $this->handleRequest((string) $response->headers->get('Location'), server: self::XHR, cookies: $cookies)->getContent();
+        self::assertMatchesRegularExpression('#id="post-' . $post . '"[^>]*data-live-list-target#', $body);
+        self::assertStringContainsString('Changed words', $body);
+    }
+
+    public function testDeletingTheOnlyPostSendsTheLiveListToTheSection(): void
+    {
+        $only = (int) Capsule::table('forum_messages')->where('topic_id', $this->topic)->value('id');
+        $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
+
+        $response = $this->handleRequest(
+            uri: '/forum/delete-post/' . $only . '/',
+            method: 'POST',
+            parameters: $this->withCsrfToken(['confirmed' => '1']),
+            server: self::XHR,
+            cookies: $cookies,
+        );
+
+        self::assertSame(200, $response->getStatusCode());
+        self::assertSame('/forum/talk/', $response->headers->get('X-Live-List-Location'));
+        $section = (string) $this->handleRequest('/forum/talk/', cookies: $cookies)->getContent();
+        self::assertStringContainsString('data-toast="success">' . d__('forum', 'The topic is hidden') . '<', $section);
+    }
+
+    private function ownPost(string $text): int
+    {
+        Capsule::table('users')->where('id', $this->member->id)->update(['lastpost' => 0]);
+
+        return Fixture::insert('forum_messages', [
+            'topic_id'  => $this->topic,
+            'user_id'   => $this->member->id,
+            'user_name' => 'Member',
+            'date'      => time(),
+            'text'      => $text,
+        ]);
     }
 
     /**

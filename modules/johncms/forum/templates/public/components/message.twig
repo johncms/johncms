@@ -4,11 +4,11 @@
     @var post         \Johncms\Modules\Forum\Application\DTO\ForumPostDTO
     @var can_moderate bool The post can be marked for deleting together with others (the form #topic-bulk-delete).
     @var last_post    bool The post is the last one in sight: deleting it takes the topic with it.
-    @var added        bool The post was just written: the live list brings it into view.
+    @var target       bool The last action ended at the post: the live list brings it into view.
 #}
 {% set author = post.author %}
 {# The data-comment-* marks are read by comments.js: Reply and Quote fill the form under the topic. #}
-<article class="site-comment site-forum-post{{ post.isDeleted ? ' site-forum-post--deleted' : '' }}" id="post-{{ post.id }}" data-comment data-comment-id="{{ post.id }}"{% if added|default(false) %} data-live-list-target{% endif %}>
+<article class="site-comment site-forum-post{{ post.isDeleted ? ' site-forum-post--deleted' : '' }}" id="post-{{ post.id }}" data-comment data-comment-id="{{ post.id }}"{% if target|default(false) %} data-live-list-target{% endif %}>
     <div class="site-comment__avatar">
         {% if author.profileUrl %}<a href="{{ author.profileUrl }}" tabindex="-1" aria-hidden="true">{% endif %}
         <img src="{{ avatar(author.id ?? 0) }}" alt="" width="40" height="40" loading="lazy">
@@ -86,7 +86,7 @@
                             </span>
                         </span>
                         {% if file.deleteUrl %}
-                            <form method="post" action="{{ file.deleteUrl }}"
+                            <form method="post" action="{{ file.deleteUrl }}" data-live-list-form
                                   data-confirm="{{ __('Delete the file?') }}" data-confirm-text="{{ file.filename }}"
                                   data-confirm-button="{{ __('Delete') }}">
                                 <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
@@ -115,12 +115,13 @@
                         </a>
                     {% endif %}
                     {% if actions.editUrl %}
-                        <a class="btn btn-outline-secondary btn-xs" href="{{ actions.editUrl }}">
+                        {# Opens the form in the post (src/js/forum-edit.js); its page without the script. #}
+                        <a class="btn btn-outline-secondary btn-xs" href="{{ actions.editUrl }}" data-forum-edit>
                             {% include '@theme/components/icon.twig' with {name: 'pencil', size: 12} only %} {{ __('Edit') }}
                         </a>
                     {% endif %}
                     {% if actions.restoreUrl %}
-                        <form method="post" action="{{ actions.restoreUrl }}">
+                        <form method="post" action="{{ actions.restoreUrl }}" data-live-list-form>
                             <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
                             <button type="submit" class="btn btn-outline-secondary btn-xs">
                                 {% include '@theme/components/icon.twig' with {name: 'rotate-ccw', size: 12} only %} {{ __('Restore') }}
@@ -129,7 +130,7 @@
                     {% endif %}
                     {% if actions.deleteUrl %}
                         {# The choice of hiding or deleting for good is the template of the topic page. #}
-                        <form method="post" action="{{ actions.deleteUrl }}"
+                        <form method="post" action="{{ actions.deleteUrl }}" data-live-list-form
                               data-confirm="{{ __('Do you really want to delete?') }}"
                               {% if last_post %}data-confirm-text="{{ __('This is the last post of the topic: the topic is deleted with it.') }}"{% endif %}
                               {% if can('forum.post.destroy') %}data-confirm-fields="forum-post-delete-fields"{% endif %}

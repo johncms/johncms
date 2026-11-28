@@ -10,7 +10,7 @@
     @var one_post_in_sight bool
     @var filter_by_author  bool
     @var message           string The result of the last action, empty when there is none.
-    @var added             int    The post just written, 0 when there is none: it is brought into view.
+    @var target            int    The post the last action ended at, 0 when there is none: it is brought into view.
 #}
 <div class="site-forum__region" data-live-list-region="forum-posts">
     {% if message %}
@@ -29,7 +29,7 @@
                     post: post,
                     can_moderate: can_moderate,
                     last_post: one_post_in_sight and not post.isDeleted,
-                    added: post.id == added,
+                    target: post.id == target,
                 } only %}
             {% endfor %}
         </div>

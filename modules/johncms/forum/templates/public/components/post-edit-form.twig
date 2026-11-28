@@ -1,0 +1,60 @@
+{#
+    The form of editing a post: on a page of its own, and opened in the post itself by the script
+    (src/js/forum-edit.js), where it is a region of the live list of the topic.
+
+    @var action_url     string
+    @var back_url       string The page of the topic the post is on.
+    @var msg            string Source of the post, as it is stored or as it was sent.
+    @var errors         array  Validation messages by field: message, files; _form for the form as a whole.
+    @var token          string One-time token of the form, kept in the session.
+    @var file_limits    \Johncms\Modules\Forum\Application\DTO\ForumFileLimitsDTO
+    @var files_attached int    Files the post holds already; deleted under the post in the topic.
+    @var post_id        int
+    @var inline         bool   Opened in the post: the cancel button closes it.
+#}
+{% set field_id = inline|default(false) ? 'post-message-' ~ post_id : 'post-message' %}
+{% if errors._form|default([]) %}
+    {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: errors._form|join(' ')} only %}
+{% endif %}
+<form class="site-forum-write{{ inline|default(false) ? ' site-forum-write--inline' }}" name="edit_post" action="{{ action_url }}" method="post" enctype="multipart/form-data"
+      {%- if inline|default(false) %} data-live-list-form{% endif %}>
+    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+    <input type="hidden" name="token" value="{{ token }}">
+
+    <section class="site-forum-write__section">
+        <div class="site-forum-write__field">
+            {% include '@theme/components/editor.twig' with {
+                name: 'msg',
+                id: field_id,
+                label: __('Message'),
+                label_hidden: inline|default(false),
+                value: msg,
+                errors: errors.message|default([])|join(' '),
+                upload_url: '/forum/upload_file/',
+                allow_upload: true,
+            } only %}
+        </div>
+        <div class="site-forum-write__field">
+            {% include '@forum/public/components/file-field.twig' with {
+                id: inline|default(false) ? 'post-files-' ~ post_id : 'post-files',
+                limits: file_limits,
+                errors: errors.files|default([]),
+                attached: files_attached,
+                compact: inline|default(false),
+            } only %}
+        </div>
+    </section>
+
+    <div class="site-forum-write__actions">
+        {% if inline|default(false) %}
+            <button type="button" class="btn btn-outline-secondary" data-forum-edit-cancel>{{ __('Cancel') }}</button>
+        {% else %}
+            <a href="{{ back_url }}" class="btn btn-outline-secondary">
+                {% include '@theme/components/icon.twig' with {name: 'chevron-left', size: 14, class: 'site-icon--directional'} only %} {{ __('Cancel') }}
+            </a>
+        {% endif %}
+        <button type="submit" name="submit" value="1" class="btn btn-primary">
+            {% include '@theme/components/icon.twig' with {name: 'check', size: 14} only %} {{ __('Save') }}
+        </button>
+    </div>
+</form>

@@ -20,7 +20,7 @@
     @var move_targets      array        id, title — where the topic can be moved; empty unless the visitor may move it.
     @var change_form       array        name, meta_keywords, meta_description — what the dialog of changing the topic starts from.
     @var message           string       The result of the last action on the topic, empty when there is none.
-    @var added             int          The post just written, 0 when there is none.
+    @var target            int          The post the last action ended at, 0 when there is none.
     @var reply_error       string       Why the post sent from under the topic was not taken; empty when it was.
     @var one_post_in_sight bool         Deleting the post in sight takes the topic with it.
     @var can_set_curators  bool
@@ -155,7 +155,7 @@
             one_post_in_sight: one_post_in_sight,
             filter_by_author: filter_by_author,
             message: message,
-            added: added,
+            target: target,
         } only %}
 
         {% if not reply_above %}
