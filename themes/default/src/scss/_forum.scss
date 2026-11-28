@@ -2,7 +2,7 @@
 // the line of who is here.
 
 .site-forum {
-  &__rows { display: flex; flex-direction: column; gap: .25rem; }
+  &__rows { display: flex; flex-direction: column; gap: .375rem; }
 }
 
 .site-forum-toolbar {
@@ -179,8 +179,8 @@
   border: 1px solid var(--border);
   border-radius: .625rem;
   background: var(--bg-elev);
-  transition: border-color .12s, background-color .1s;
-  &:hover { border-color: var(--border-strong); background: color-mix(in oklab, var(--bg-elev) 60%, var(--bg-inset)); }
+  transition: border-color .12s;
+  &:hover { border-color: var(--border-strong); }
   &--pinned { border-color: color-mix(in oklab, var(--accent) 30%, var(--border)); }
   &--closed &__title { color: var(--fg-muted); }
   &--deleted { border-style: dashed; border-color: color-mix(in oklab, var(--danger) 30%, var(--border)); background: color-mix(in oklab, var(--danger) 5%, var(--bg-elev)); }
@@ -195,7 +195,9 @@
     border-radius: .5rem;
     background: var(--bg-inset);
     color: var(--fg-muted);
+    transition: color .12s, border-color .12s;
   }
+  &:hover &__icon { border-color: color-mix(in oklab, var(--accent) 35%, var(--border)); color: var(--accent); }
   &--pinned &__icon { border-color: color-mix(in oklab, var(--accent) 35%, transparent); color: var(--accent); }
   &--closed &__icon { color: var(--fg-dim); }
   &--deleted &__icon { border-color: color-mix(in oklab, var(--danger) 30%, transparent); background: var(--danger-soft); color: var(--danger); }

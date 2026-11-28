@@ -12,7 +12,7 @@
   &__heading { display: flex; align-items: center; gap: .625rem; margin-block-end: .75rem; font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
   &__count { padding: .125rem .4375rem; border: 1px solid var(--border); border-radius: .25rem; background: var(--bg-inset); color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .6875rem; font-weight: 400; letter-spacing: 0; text-transform: none; }
   &__list { display: flex; flex-direction: column; gap: .5rem; }
-  &__list--tight { gap: .25rem; }
+  &__list--tight { gap: .375rem; }
   &__pagination { margin-block-start: 1.25rem; }
 
   // The long text of a section under its news: rich text from the editor, quieter than an article.
@@ -66,10 +66,11 @@
   --bs-card-spacer-x: .875rem;
   --bs-card-border-radius: .625rem;
   text-decoration: none;
-  transition: border-color .12s, background-color .1s;
-  &:hover, &:focus-visible { border-color: var(--border-strong); background: color-mix(in oklab, var(--bg-elev) 60%, var(--bg-inset)); }
+  transition: border-color .12s;
+  &:hover, &:focus-visible { border-color: var(--border-strong); }
   &__body { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .875rem; align-items: center; }
-  &__icon { display: grid; place-items: center; inline-size: 2.125rem; block-size: 2.125rem; border: 1px solid var(--border); border-radius: .5rem; background: var(--bg-inset); color: var(--accent); }
+  &__icon { display: grid; place-items: center; inline-size: 2.125rem; block-size: 2.125rem; border: 1px solid var(--border); border-radius: .5rem; background: var(--bg-inset); color: var(--fg-muted); transition: color .12s, border-color .12s; }
+  &:hover &__icon, &:focus-visible &__icon { border-color: color-mix(in oklab, var(--accent) 35%, var(--border)); color: var(--accent); }
   &__main { display: flex; flex-direction: column; gap: .125rem; min-inline-size: 0; }
   &__head { display: flex; align-items: center; gap: .5rem; min-inline-size: 0; }
   &__title { font-size: .90625rem; font-weight: 700; color: var(--fg); overflow-wrap: anywhere; }

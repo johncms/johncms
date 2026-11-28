@@ -21,15 +21,15 @@
   &__sort-label { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .65625rem; letter-spacing: .08em; text-transform: uppercase; }
   &__order { display: grid; place-items: center; inline-size: 1.625rem; block-size: 1.625rem; border: 1px solid var(--border); border-radius: .375rem; background: var(--bg-elev); color: var(--fg-muted); }
   &__order:hover { border-color: var(--border-strong); color: var(--fg); }
-  &__list { display: flex; flex-direction: column; gap: .25rem; }
+  &__list { display: flex; flex-direction: column; gap: .375rem; }
   &__pagination { margin-block-start: 1rem; }
 }
 
 .site-dl-card,
 .site-dl-file {
   --bs-card-border-radius: .625rem;
-  transition: border-color .12s, background-color .1s;
-  &:hover, &:has(.stretched-link:focus-visible) { border-color: var(--border-strong); background: color-mix(in oklab, var(--bg-elev) 60%, var(--bg-inset)); }
+  transition: border-color .12s;
+  &:hover, &:has(.stretched-link:focus-visible) { border-color: var(--border-strong); }
   .stretched-link { color: var(--fg); text-decoration: none; }
   .stretched-link:focus-visible { outline: none; }
   &:hover .stretched-link, .stretched-link:focus-visible { color: var(--accent); }
@@ -39,20 +39,21 @@
   --bs-card-spacer-y: .875rem;
   --bs-card-spacer-x: 1rem;
   &__body { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .875rem; align-items: center; }
-  &__icon { display: grid; place-items: center; inline-size: 2.5rem; block-size: 2.5rem; border: 1px solid var(--border); border-radius: .5rem; background: var(--bg-inset); color: var(--accent); }
+  &__icon { display: grid; place-items: center; inline-size: 2.5rem; block-size: 2.5rem; border: 1px solid var(--border); border-radius: .5rem; background: var(--bg-inset); color: var(--fg-muted); transition: color .12s, border-color .12s; }
   &__main { display: flex; flex-direction: column; gap: .1875rem; min-inline-size: 0; }
   &__head { display: flex; align-items: center; gap: .5rem; margin: 0; font-size: .9375rem; font-weight: 700; letter-spacing: -.005em; }
   &__title { overflow-wrap: anywhere; }
   &__desc { margin: 0; color: var(--fg-muted); font-size: .78125rem; overflow-wrap: anywhere; }
   &__meta { margin: 0; color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .6875rem; }
   &__actions { position: relative; z-index: 2; display: flex; gap: .1875rem; }
+  &:hover &__icon, &:has(.stretched-link:focus-visible) &__icon { border-color: color-mix(in oklab, var(--accent) 35%, var(--border)); color: var(--accent); }
 }
 
 .site-dl-file {
   --bs-card-spacer-y: .75rem;
   --bs-card-spacer-x: .875rem;
   &__body { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .75rem; align-items: center; }
-  &__icon { display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border: 1px solid var(--border); border-radius: .4375rem; background: var(--bg-inset); color: var(--accent); }
+  &__icon { display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border: 1px solid var(--border); border-radius: .4375rem; background: var(--bg-inset); color: var(--fg-muted); transition: color .12s, border-color .12s; }
   &__main { display: flex; flex-direction: column; gap: .1875rem; min-inline-size: 0; }
   &__head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
   &__name { margin: 0; font-size: .875rem; font-weight: 600; overflow-wrap: anywhere; }
@@ -65,6 +66,7 @@
   &__download, &__actions { position: relative; z-index: 2; }
   &__download { display: inline-flex; align-items: center; gap: .375rem; font-family: var(--bs-font-monospace); font-size: .75rem; }
   &__actions { display: flex; gap: .375rem; }
+  &:hover &__icon, &:has(.stretched-link:focus-visible) &__icon { border-color: color-mix(in oklab, var(--accent) 35%, var(--border)); color: var(--accent); }
 }
 
 @media (max-width: 700px) {

@@ -56,16 +56,18 @@
     background: var(--bg-elev);
     color: var(--fg);
     text-decoration: none;
-    transition: border-color .12s, background-color .12s;
+    transition: border-color .12s;
 
     &:hover,
-    &:focus-visible { border-color: var(--border-strong); background: var(--bg-elev-2); color: var(--fg); text-decoration: none; }
+    &:focus-visible { border-color: var(--border-strong); color: var(--fg); text-decoration: none; }
   }
 
   &__tile-head { display: flex; justify-content: space-between; align-items: flex-start; gap: .75rem; min-block-size: 2.25rem; }
   &__tile-head > .badge { margin-inline-start: auto; }
-  &__tile-icon { display: inline-flex; align-items: center; justify-content: center; inline-size: 2.25rem; block-size: 2.25rem; border-radius: .5rem; background: var(--bg-inset); color: var(--accent); }
-  &__tile-title { font-weight: 600; overflow-wrap: anywhere; }
+  &__tile-icon { display: inline-flex; align-items: center; justify-content: center; inline-size: 2.25rem; block-size: 2.25rem; border: 1px solid var(--border); border-radius: .5rem; background: var(--bg-inset); color: var(--fg-muted); transition: color .12s, border-color .12s; }
+  &__tile-title { font-weight: 600; overflow-wrap: anywhere; transition: color .12s; }
+  &__tile:hover &__tile-icon, &__tile:focus-visible &__tile-icon { border-color: color-mix(in oklab, var(--accent) 35%, var(--border)); color: var(--accent); }
+  &__tile:hover &__tile-title, &__tile:focus-visible &__tile-title { color: var(--accent); }
 
   @include media-breakpoint-down(lg) {
     &__blocks { grid-template-columns: minmax(0, 1fr); }
