@@ -1405,3 +1405,9 @@ msgstr "Нет файлов, ожидающих модерации."
 
 msgid "The files the members upload appear here before they are published."
 msgstr "Файлы участников появляются здесь до публикации."
+
+msgid "No comments yet"
+msgstr "Комментариев пока нет"
+
+msgid "The comments on the files will appear here."
+msgstr "Здесь появятся комментарии к файлам."

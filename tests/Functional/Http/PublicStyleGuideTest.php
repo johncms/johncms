@@ -48,8 +48,10 @@ final class PublicStyleGuideTest extends FunctionalTestCase
         self::assertNotNull($page->querySelector('#typography'));
         self::assertNotNull($page->querySelector('#buttons .btn-primary[disabled]'));
         self::assertSame('noindex,follow', $page->querySelector('meta[name="robots"]')?->getAttribute('content'));
-        self::assertCount(21, $page->querySelectorAll('.site-guide__code'));
+        self::assertCount(22, $page->querySelectorAll('.site-guide__code'));
         self::assertNotNull($page->querySelector('#cards .site-user-row'));
+        // An empty list on a page, and the same one inside a card, where it drops its own frame.
+        self::assertCount(2, $page->querySelectorAll('#cards .site-empty-state'));
         self::assertCount(2, $page->querySelectorAll('#cards .site-album-tile'));
         self::assertNotNull($page->querySelector('#buttons .site-segmented [aria-current]'));
         self::assertNotNull($page->querySelector('#messages form[data-confirm]'));

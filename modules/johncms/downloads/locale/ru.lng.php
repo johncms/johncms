@@ -328,6 +328,8 @@
       'Approve all' => 'Одобрить все',
       'No files pending moderation.' => 'Нет файлов, ожидающих модерации.',
       'The files the members upload appear here before they are published.' => 'Файлы участников появляются здесь до публикации.',
+      'No comments yet' => 'Комментариев пока нет',
+      'The comments on the files will appear here.' => 'Здесь появятся комментарии к файлам.',
     ),
   ),
 );

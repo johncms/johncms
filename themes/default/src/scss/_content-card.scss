@@ -32,19 +32,34 @@
   &__meta { display: flex; flex-wrap: wrap; gap: .375rem 1rem; font-size: .75rem; color: var(--fg-muted); }
 }
 
+// An empty list keeps the place of the list: on a page it takes a dashed frame as wide as the
+// cards it stands in for; inside a card, which is a frame already, it goes without one.
 .site-empty-state {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: .625rem;
-  min-block-size: 13rem;
-  padding: 1.5rem 1rem;
+  padding: 2rem 1.5rem;
+  border: 1px dashed var(--border-strong);
+  border-radius: .625rem;
+  background: var(--bg-inset);
   text-align: center;
-  &__icon { display: inline-flex; align-items: center; justify-content: center; inline-size: 3rem; block-size: 3rem; margin-block-end: .5rem; border: 1px dashed var(--border-strong); border-radius: .75rem; background: var(--bg-inset); color: var(--fg-muted); }
+  &__icon { display: inline-flex; align-items: center; justify-content: center; inline-size: 3rem; block-size: 3rem; margin-block-end: .5rem; border: 1px solid var(--border); border-radius: .75rem; background: var(--bg-elev); color: var(--fg-muted); }
   &__title { margin: 0; font-weight: 600; }
   &__description { max-inline-size: 24rem; margin: 0; color: var(--fg-muted); font-size: .8125rem; overflow-wrap: anywhere; }
+  &__description:empty { display: none; }
 }
+
+.card .site-empty-state,
+.site-content-card .site-empty-state {
+  padding-block: 1.5rem;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.card .site-empty-state__icon,
+.site-content-card .site-empty-state__icon { border-style: dashed; background: var(--bg-inset); }
 
 // Landing-style news: full-width separators and a compact, quiet metadata row.
 .site-content-card__dot {

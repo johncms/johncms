@@ -818,9 +818,12 @@ msgstr ""
 msgid "Allow users to upload files"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/comments-review.twig:14
-#: modules/johncms/downloads/templates/public/move-file.twig:37
-msgid "The list is empty"
+#: modules/johncms/downloads/templates/public/comments-review.twig:16
+msgid "No comments yet"
+msgstr ""
+
+#: modules/johncms/downloads/templates/public/comments-review.twig:17
+msgid "The comments on the files will appear here."
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:15
@@ -1090,6 +1093,10 @@ msgstr ""
 
 #: modules/johncms/downloads/templates/public/move-file.twig:28
 msgid "Move file to this section"
+msgstr ""
+
+#: modules/johncms/downloads/templates/public/move-file.twig:37
+msgid "The list is empty"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/move-file.twig:46

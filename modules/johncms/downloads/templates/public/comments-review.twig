@@ -11,7 +11,11 @@
 {% block content %}
     <section class="site-discussion">
         {% if items is empty %}
-            <div class="site-discussion__empty">{{ __('The list is empty') }}</div>
+            {% include '@theme/components/empty-state.twig' with {
+                icon: 'messages-square',
+                title: __('No comments yet'),
+                description: __('The comments on the files will appear here.'),
+            } only %}
         {% else %}
             <div class="site-discussion__feed">
                 {% for item in items %}
