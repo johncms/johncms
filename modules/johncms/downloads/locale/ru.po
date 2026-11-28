@@ -1381,3 +1381,27 @@ msgstr[3] "Ещё %d файлов"
 
 msgid "published %s"
 msgstr "опубликован %s"
+
+msgid "All files approved"
+msgstr "Все файлы одобрены"
+
+msgid "The file \"%s\" is approved."
+msgstr "Файл «%s» одобрен."
+
+msgid "Approve"
+msgstr "Одобрить"
+
+msgid "Waiting for moderation"
+msgstr "Ждут модерации"
+
+msgid "Approve all files?"
+msgstr "Одобрить все файлы?"
+
+msgid "Approve all"
+msgstr "Одобрить все"
+
+msgid "No files pending moderation."
+msgstr "Нет файлов, ожидающих модерации."
+
+msgid "The files the members upload appear here before they are published."
+msgstr "Файлы участников появляются здесь до публикации."

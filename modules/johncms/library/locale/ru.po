@@ -592,7 +592,7 @@ msgstr "Переместить содержимое \"%s\" в:"
 #: modules/library/templates/delete_section.phtml:66
 #: modules/library/templates/premod.phtml:34
 msgid "Approve"
-msgstr "Подтвердить"
+msgstr "Одобрить"
 
 #: modules/library/templates/delete_section.phtml:71
 #, php-format

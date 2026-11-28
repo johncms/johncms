@@ -2,8 +2,8 @@
     One file in a listing. The title link stretches over the row; the download button, the
     comments and the buttons of a moderator stay above it.
 
-    @var file array Presented file, see FilePresenter::present(); accept_url and delete_url turn on
-                    the buttons of the moderation queue.
+    @var file array Presented file, see FilePresenter::present(); accept_url, edit_url and
+                    delete_url turn on the buttons of the moderation queue.
 #}
 <article class="card site-dl-file">
     <div class="card-body site-dl-file__body">
@@ -33,15 +33,21 @@
                 <form method="post" action="{{ file.accept_url }}">
                     <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
                     <input type="hidden" name="accept" value="{{ file.id }}">
-                    <button type="submit" class="btn btn-success btn-sm">{{ __('Accept') }}</button>
+                    <button type="submit" class="btn btn-outline-primary btn-xs">
+                        {% include '@theme/components/icon.twig' with {name: 'check', size: 12} only %} {{ __('Approve') }}
+                    </button>
                 </form>
+                <a class="btn btn-outline-secondary btn-xs" href="{{ file.edit_url }}">
+                    {% include '@theme/components/icon.twig' with {name: 'pencil', size: 12} only %} {{ __('Edit') }}
+                </a>
                 {% include '@downloads/public/components/delete-form.twig' with {
                     action: file.delete_url,
                     fields: {},
                     question: __('Delete the file “%s”?')|format(file.rus_name),
                     text: __('Its additional files, screenshots, comments and bookmarks are deleted with it. This cannot be undone.'),
                     label: __('Delete'),
-                    class: 'btn btn-outline-danger btn-sm',
+                    class: 'btn btn-outline-danger btn-xs',
+                    icon: 'trash-2',
                 } only %}
             </div>
         {% else %}

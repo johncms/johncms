@@ -1,50 +1,52 @@
 {#
-    Files waiting to be accepted by a moderator.
+    Files waiting to be approved by a moderator.
 
-    @var files      array        Presented files with accept_url and delete_url added.
+    @var files      array         Presented files with accept_url and delete_url added.
     @var total      int
-    @var pagination \Twig\Markup Null when everything fits on one page.
-    @var urls       array        downloads
+    @var pagination \Twig\Markup|null
+    @var message    string        Result of the last approval, shown as a toast; empty when there is none.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content_class %}site-content--contained{% endblock %}
 
 {% block content %}
-    {% if files is empty %}
-        <div class="row">
-            <div class="col-md-6">
-                <div class="alert alert-info">{{ __('The list is empty') }}</div>
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message} only %}
+    {% endif %}
+    <div class="site-downloads">
+        <section aria-labelledby="downloads-moderation-title">
+            <div class="site-downloads__heading-row">
+                <h2 class="site-downloads__heading" id="downloads-moderation-title">
+                    {{ __('Waiting for moderation') }} <span class="site-downloads__count">{{ total|format_number }}</span>
+                </h2>
+                {% if total > 1 %}
+                    <form action="/downloads/moderation/accept-all" method="post" class="site-downloads__actions"
+                        data-confirm="{{ __('Approve all files?') }}"
+                        data-confirm-text="{{ n__('%d file awaiting moderation becomes visible to everyone.', '%d files awaiting moderation become visible to everyone.', total)|format(total) }}"
+                        data-confirm-button="{{ __('Approve all') }}" data-confirm-tone="primary">
+                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                        <button type="submit" class="btn btn-primary btn-sm">
+                            {% include '@theme/components/icon.twig' with {name: 'check', size: 14} only %} {{ __('Approve all') }}
+                        </button>
+                    </form>
+                {% endif %}
             </div>
-        </div>
-    {% else %}
-        <div class="site-downloads__list">
-            {% for file in files %}
-                {% include '@downloads/public/components/file-row.twig' with {file: file} only %}
-            {% endfor %}
-        </div>
-    {% endif %}
 
-    {% if total %}
-        <form action="/downloads/moderation/accept-all" method="post" class="mb-2 mt-3"
-            data-confirm="{{ __('Accept all files?') }}"
-            data-confirm-text="{{ n__('%d file awaiting moderation becomes visible to everyone.', '%d files awaiting moderation become visible to everyone.', total)|format(total) }}"
-            data-confirm-button="{{ __('Accept all files') }}" data-confirm-tone="primary">
-            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-            <button type="submit" class="btn btn-primary">{{ __('Accept all files') }}</button>
-        </form>
-    {% endif %}
-
-    {% if total %}
-        <div>
-            <div>{{ __('Total') }}: {{ total }}</div>
-            {% if pagination %}
-                <div class="mt-1">{{ pagination }}</div>
+            {% if files %}
+                <div class="site-downloads__list">
+                    {% for file in files %}
+                        {% include '@downloads/public/components/file-row.twig' with {file: file} only %}
+                    {% endfor %}
+                </div>
+                {% if pagination %}<div class="site-downloads__pagination">{{ pagination }}</div>{% endif %}
+            {% else %}
+                {% include '@theme/components/empty-state.twig' with {
+                    icon: 'shield',
+                    title: __('No files pending moderation.'),
+                    description: __('The files the members upload appear here before they are published.'),
+                } only %}
             {% endif %}
-        </div>
-    {% endif %}
-
-    <div class="mt-3">
-        <a href="{{ urls.downloads }}">{{ __('Downloads') }}</a>
+        </section>
     </div>
 {% endblock %}

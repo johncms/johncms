@@ -105,7 +105,7 @@
       'Move all contents of section "%s" to the selected section and delete it?' => 'Переместить все содержимое раздела "%s" в выбранный раздел и удалить его?',
       'Yes, Move and Delete' => 'Да, переместить и удалить',
       'Move contents of "%s" to:' => 'Переместить содержимое "%s" в:',
-      'Approve' => 'Подтвердить',
+      'Approve' => 'Одобрить',
       'No sections available to move the contents of "%s" to.' => 'Нет разделов для перемещения содержимого "%s".',
       'Are you sure you want to delete section "%s" along with ALL its contents? This action cannot be undone.' => 'Вы уверены, что хотите удалить раздел "%s" вместе со всем его содержимым? Это действие не может быть отменено.',
       'Yes, Delete Everything' => 'Да, удалить всё',

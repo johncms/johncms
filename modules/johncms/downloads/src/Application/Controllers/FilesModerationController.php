@@ -6,6 +6,7 @@ namespace Johncms\Modules\Downloads\Application\Controllers;
 
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Session;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Http\View\ViewResponse;
@@ -14,11 +15,17 @@ use Johncms\Http\Request;
 
 final readonly class FilesModerationController
 {
+    private const string URL = '/downloads/moderation';
+
+    /** The result of an approval, shown as a toast once the queue is opened again. */
+    private const string MESSAGE = 'downloads_moderation_message';
+
     public function __construct(
         private NavChain $navChain,
         private FilePresenter $filePresenter,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private Session $session,
     ) {
     }
 
@@ -37,31 +44,21 @@ final readonly class FilesModerationController
     /** Carried out only from the confirmed form of the list (RequireConfirmationMiddleware). */
     public function acceptAll(): ViewResponse
     {
-        $this->navChain->add(__('Downloads'), '/downloads/');
-        $this->navChain->add(__('Files awaiting moderation'));
-
         DownloadFile::query()->where('type', 3)->update(['type' => 2]);
 
-        return new ViewResponse('@theme/pages/result.twig', [
-            'title'         => __('Files awaiting moderation'),
-            'type'          => 'alert-success',
-            'message'       => __('All files accepted'),
-            'back_url'      => '/downloads/',
-            'back_url_name' => __('Downloads'),
-        ]);
+        $this->session->flash(self::MESSAGE, __('All files approved'));
+        redirect(self::URL);
     }
 
     private function handleAcceptOne(int $id): ViewResponse
     {
-        DownloadFile::query()->where('id', $id)->where('type', 3)->update(['type' => 2]);
+        // One conditional update, so a file two moderators approve at once is approved once.
+        if (DownloadFile::query()->where('id', $id)->where('type', 3)->update(['type' => 2]) > 0) {
+            $name = (string) DownloadFile::query()->whereKey($id)->value('rus_name');
+            $this->session->flash(self::MESSAGE, sprintf(__('The file "%s" is approved.'), $name));
+        }
 
-        return new ViewResponse('@theme/pages/result.twig', [
-            'title'         => __('Files awaiting moderation'),
-            'type'          => 'alert-success',
-            'message'       => __('File accepted'),
-            'back_url'      => '/downloads/moderation',
-            'back_url_name' => __('Files awaiting moderation'),
-        ]);
+        redirect(self::URL);
     }
 
     private function showList(): ViewResponse
@@ -86,7 +83,8 @@ final readonly class FilesModerationController
 
             foreach ($rows as $file) {
                 $row = $this->filePresenter->present($file);
-                $row['accept_url'] = '/downloads/moderation';
+                $row['accept_url'] = self::URL;
+                $row['edit_url'] = '/downloads/edit-file/' . $file->id . '/';
                 $row['delete_url'] = '/downloads/delete-file/' . $file->id . '/';
                 $files[] = $row;
             }
@@ -98,7 +96,7 @@ final readonly class FilesModerationController
             'files'      => $files,
             'total'      => $total,
             'pagination' => $pagination->hasPages() ? $pagination->render() : null,
-            'urls'       => ['downloads' => '/downloads/'],
+            'message'    => (string) $this->session->getFlash(self::MESSAGE),
         ]);
     }
 }
