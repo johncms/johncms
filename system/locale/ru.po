@@ -1819,3 +1819,15 @@ msgstr "Альбом с паролем"
 
 msgid "Loading"
 msgstr "Загрузка"
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Light theme"
+msgstr "Светлая тема"
+
+msgid "Dark theme"
+msgstr "Тёмная тема"
+
+msgid "System theme"
+msgstr "Как в системе"

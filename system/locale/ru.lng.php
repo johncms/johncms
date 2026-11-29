@@ -529,6 +529,10 @@ The number is shown so that support for the old scheme is not removed while it i
       'Photo unavailable' => 'Фотография недоступна',
       'Password protected album' => 'Альбом с паролем',
       'Loading' => 'Загрузка',
+      'Theme' => 'Тема',
+      'Light theme' => 'Светлая тема',
+      'Dark theme' => 'Тёмная тема',
+      'System theme' => 'Как в системе',
     ),
   ),
 );
