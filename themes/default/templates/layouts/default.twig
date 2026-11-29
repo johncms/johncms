@@ -36,6 +36,10 @@
                     <span class="site-online__dot" aria-hidden="true"></span>
                     <span>{{ d__('system', 'Online') }} <bdi dir="ltr">{{ online() }}</bdi></span>
                 </a>
+                {# The topbar is too narrow on a phone, so the language and the theme move here. #}
+                <div class="site-sidebar__preferences">
+                    {% include '@theme/components/site-preferences.twig' only %}
+                </div>
             </div>
         </aside>
         <button type="button" class="site-scrim" data-site-nav-close tabindex="-1" aria-label="{{ d__('system', 'Close menu') }}"></button>

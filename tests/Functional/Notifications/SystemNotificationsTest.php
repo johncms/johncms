@@ -152,16 +152,18 @@ final class SystemNotificationsTest extends FunctionalTestCase
     {
         $bell = $page->querySelector('[data-site-notifications]');
         self::assertNotNull($bell);
-        self::assertSame('', trim($bell->textContent));
 
-        // The bell only shows a dot; the number is in its label and in the account menu.
-        $dot = $page->querySelector('[data-site-notifications].site-control--dot') !== null;
+        // The bell shows the number up to 9 and "9+" above it; the full number is in its label and in the account menu.
+        $unread = $page->querySelector('[data-site-notifications].site-topbar__bell--unread') !== null;
+        $shown = $page->querySelector('[data-site-notifications] [data-site-notifications-count-label]:not([hidden])')?->textContent;
         $count = $page->querySelector('[data-site-account] a[href="/notifications/"] .site-nav__badge:not([hidden])')?->textContent;
-        self::assertSame($dot, $count !== null);
+        self::assertSame($unread, $count !== null);
+        self::assertSame($unread, $shown !== null);
         if ($count !== null) {
             self::assertStringEndsWith(': ' . $count, (string) $bell->getAttribute('aria-label'));
+            self::assertSame((int) $count > 9 ? '9+' : $count, $shown);
         }
 
-        return $dot;
+        return $unread;
     }
 }

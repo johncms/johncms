@@ -8,16 +8,19 @@
         {% include '@theme/components/site-brand.twig' only %}
     </div>
     <div class="site-topbar__actions">
-        {% include '@theme/components/site-preferences.twig' only %}
+        <div class="site-topbar__preferences">
+            {% include '@theme/components/site-preferences.twig' only %}
+        </div>
         {% if app.user.isValid %}
-            <a class="site-control site-control--icon{{ unread ? ' site-control--dot' }}" href="/notifications/" data-site-notifications data-site-notifications-open aria-controls="site-notifications" data-notifications-label="{{ d__('system', 'Notifications') }}" aria-label="{{ d__('system', 'Notifications') }}{{ unread ? ': ' ~ unread|format_number }}" title="{{ d__('system', 'Notifications') }}">
-                {% include '@theme/components/icon.twig' with {name: 'bell'} only %}
+            <a class="site-control site-control--icon site-topbar__bell{{ unread ? ' site-topbar__bell--unread' }}" href="/notifications/" data-site-notifications data-site-notifications-count="{{ unread }}" data-site-notifications-open aria-controls="site-notifications" data-notifications-label="{{ d__('system', 'Notifications') }}" aria-label="{{ d__('system', 'Notifications') }}{{ unread ? ': ' ~ unread|format_number }}" title="{{ d__('system', 'Notifications') }}">
+                {% include '@theme/components/icon.twig' with {name: 'bell', class: 'site-topbar__bell-icon'} only %}
+                <span class="site-topbar__bell-count" dir="ltr" aria-hidden="true" data-site-notifications-count-label{% if not unread %} hidden{% endif %}>{{ unread > 9 ? 9|format_number ~ '+' : unread|format_number }}</span>
             </a>
             <details class="site-popover site-popover--account" data-site-popover data-site-account>
                 <summary class="site-topbar__account" aria-label="{{ d__('system', 'Personal') }}: {{ app.user.name }}">
                     <img class="site-avatar site-topbar__avatar" src="{{ avatar(app.user.id) }}" alt="" width="24" height="24">
                     <span class="site-topbar__account-name">{{ app.user.name }}</span>
-                    {% include '@theme/components/icon.twig' with {name: 'chevron-down', size: 12} only %}
+                    {% include '@theme/components/icon.twig' with {name: 'chevron-down', size: 12, class: 'site-topbar__account-chevron'} only %}
                 </summary>
                 <ul class="site-popover__panel">
                     <li class="site-popover__header">{{ app.user.name }}</li>

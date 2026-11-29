@@ -1,18 +1,22 @@
 // Public preferences use the same server contracts as before: siteTheme and ?setlng=.
-const picker = document.querySelector('[data-site-theme-picker]');
-if (picker) {
+// The topbar and the sidebar each carry a picker; only one of them is visible at a width.
+const pickers = [...document.querySelectorAll('[data-site-theme-picker]')];
+if (pickers.length) {
   const system = window.matchMedia('(prefers-color-scheme: dark)');
   const schemes = ['light', 'dark', 'auto'];
-  let selected = schemes.includes(picker.dataset.currentTheme) ? picker.dataset.currentTheme : 'auto';
+  const initial = pickers[0].dataset.currentTheme;
+  let selected = schemes.includes(initial) ? initial : 'auto';
 
   function update() {
     document.body.classList.remove(...schemes);
     document.body.classList.add(selected);
     const dark = selected === 'dark' || (selected === 'auto' && system.matches);
-    const use = picker.querySelector('summary use');
-    use.setAttribute('href', picker.dataset.iconSprite + '#' + (dark ? 'moon' : 'sun'));
-    picker.querySelectorAll('[data-site-theme]').forEach(button => {
-      button.setAttribute('aria-pressed', String(button.dataset.siteTheme === selected));
+    pickers.forEach(picker => {
+      const use = picker.querySelector('summary use');
+      use.setAttribute('href', picker.dataset.iconSprite + '#' + (dark ? 'moon' : 'sun'));
+      picker.querySelectorAll('[data-site-theme]').forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.siteTheme === selected));
+      });
     });
     const colors = selected === 'auto'
       ? [['#fafaf7', '(prefers-color-scheme: light)'], ['#0e1218', '(prefers-color-scheme: dark)']]
@@ -29,7 +33,7 @@ if (picker) {
     metas.slice(colors.length).forEach(meta => meta.remove());
   }
 
-  picker.addEventListener('click', event => {
+  pickers.forEach(picker => picker.addEventListener('click', event => {
     const button = event.target.closest('[data-site-theme]');
     if (!button || !schemes.includes(button.dataset.siteTheme)) return;
     selected = button.dataset.siteTheme;
@@ -37,7 +41,7 @@ if (picker) {
     update();
     picker.open = false;
     picker.querySelector('summary').focus();
-  });
+  }));
   system.addEventListener('change', update);
   update();
 }

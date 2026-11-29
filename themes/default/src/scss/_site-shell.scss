@@ -81,8 +81,24 @@
 }
 
 .site-sidebar__foot {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
   padding: .875rem .625rem;
   border-block-start: 1px solid var(--border);
+}
+
+.site-sidebar__preferences {
+  display: none;
+  align-items: center;
+  gap: .25rem;
+  margin-inline-start: auto;
+
+  // The trigger sits at the bottom of the drawer, so its menu opens upwards.
+  .site-popover__panel {
+    inset-block: auto calc(100% + .25rem);
+    max-block-size: 60dvh;
+  }
 }
 
 .site-online {
@@ -261,6 +277,12 @@
   margin-inline-start: auto;
 }
 
+.site-topbar__preferences {
+  display: flex;
+  align-items: center;
+  gap: .375rem;
+}
+
 .site-control {
   position: relative;
   display: inline-flex;
@@ -286,16 +308,48 @@
 
 .site-control--icon { inline-size: 1.875rem; padding: 0; }
 
-.site-control--dot::after {
-  content: '';
+// The number sits on the corner of the glyph, measured from the centre, so it stays on the icon
+// whatever the size of the button.
+.site-topbar__bell--unread { color: var(--fg); }
+
+.site-topbar__bell-count {
+  --site-bell-count-cutout: var(--bg-elev);
   position: absolute;
-  inset-block-start: 4px;
-  inset-inline-end: 4px;
-  inline-size: 6px;
-  block-size: 6px;
-  border: 1.5px solid var(--bg-elev);
-  border-radius: 50%;
+  inset-block-start: calc(50% - 15px);
+  inset-inline-start: calc(50% - 2px);
+  min-inline-size: 1.125rem;
+  block-size: 1.125rem;
+  padding-inline: .1875rem;
+  border: 2px solid var(--site-bell-count-cutout);
+  border-radius: 1rem;
   background: var(--danger);
+  color: #fff;
+  font-size: .625rem;
+  font-weight: 700;
+  line-height: calc(1.125rem - 4px);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+
+  &[hidden] { display: none; }
+}
+
+.site-topbar__bell--ring .site-topbar__bell-icon {
+  transform-origin: 50% 2px;
+  animation: site-bell-ring .9s ease-in-out .4s;
+}
+
+@keyframes site-bell-ring {
+  0%, 100% { transform: rotate(0); }
+  12% { transform: rotate(16deg); }
+  28% { transform: rotate(-14deg); }
+  44% { transform: rotate(10deg); }
+  60% { transform: rotate(-7deg); }
+  76% { transform: rotate(3deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-topbar__bell--ring .site-topbar__bell-icon { animation: none; }
 }
 
 .site-flag {
@@ -596,7 +650,7 @@
   .site-nav-pending .site-sidebar { display: none; }
 
   // Without JS the sidebar is ordinary document content and every navigation link is usable.
-  .site-shell { display: flex; flex-direction: column; }
+  .site-shell { --site-topbar-height: 3.5rem; display: flex; flex-direction: column; }
   .site-sidebar { position: static; inline-size: 100%; block-size: auto; padding-block: 1.25rem; border-inline-end: 0; }
   .site-sidebar__brand { min-block-size: 3.75rem; padding-block: .375rem .875rem; }
   .site-sidebar__body { overflow: visible; padding-block: 1.25rem; }
@@ -609,6 +663,29 @@
   .site-topbar__brand { display: flex; flex: 1; min-inline-size: 0; }
   .site-topbar__brand .site-brand__mark { display: none; }
   .site-topbar__actions { gap: .125rem; }
+
+  // A phone keeps only the buttons used daily in the topbar: bare icons, large enough for a finger.
+  .site-topbar__preferences,
+  .site-topbar .site-topbar__account-chevron { display: none; }
+  .site-sidebar__preferences { display: flex; }
+
+  .site-topbar {
+    .site-popover { --site-popover-trigger-height: 2.5rem; }
+
+    .site-control,
+    .site-topbar__account {
+      border-color: transparent;
+      background: transparent;
+
+      &:hover { border-color: transparent; background: var(--bg-elev-2); color: var(--fg); }
+    }
+
+    .site-control { min-inline-size: 2.5rem; block-size: 2.5rem; }
+    .site-control--icon { inline-size: 2.5rem; }
+    .site-topbar__account { justify-content: center; inline-size: 2.5rem; block-size: 2.5rem; padding: 0; }
+    .site-topbar__avatar { inline-size: 1.75rem; block-size: 1.75rem; }
+    .site-topbar__bell-count { --site-bell-count-cutout: var(--bg); }
+  }
   .site-content,
   .site-footer__inner,
   .site-footer-content { padding-inline: 1rem; }
