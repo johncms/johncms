@@ -23,7 +23,7 @@
                 <span class="site-comment__date" data-bs-toggle="tooltip" data-bs-placement="top" title="{{ __('Edited:') }} {{ post.updatedBy }} ({{ post.updateAt }}) [{{ post.editCount }}]">{{ __('Edited') }}</span>
             {% endif %}
         </header>
-        {% if post.user and post.user.status %}<div class="site-comment__status">{{ post.user.status }}</div>{% endif %}
+        {% if post.user and post.user.status %}<div class="site-comment__status"><q>{{ post.user.status }}</q></div>{% endif %}
         {% if post.replyTo %}
             {% set answered = post.replyTo %}
             {# The script scrolls to the entry when it is on the page; the address finds its page otherwise. #}

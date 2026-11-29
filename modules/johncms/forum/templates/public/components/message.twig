@@ -42,7 +42,7 @@
                 </label>
             {% endif %}
         </header>
-        {% if author.status %}<div class="site-comment__status">{{ author.status }}</div>{% endif %}
+        {% if author.status %}<div class="site-comment__status"><q>{{ author.status }}</q></div>{% endif %}
         {% if post.replyTo %}
             {% set answered = post.replyTo %}
             {% if answered.hidden %}

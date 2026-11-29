@@ -164,12 +164,15 @@
   .site-comment__avatar img { inline-size: 2rem; block-size: 2rem; border-radius: 50%; }
   .site-comment__main { display: contents; }
   .site-comment__main > * { grid-column: 1 / -1; }
-  .site-comment__main > .site-comment__header { grid-column: 2; align-self: center; margin-block-end: 0; }
+  .site-comment__main > .site-comment__header { grid-column: 2; align-self: center; row-gap: .125rem; margin-block-end: 0; line-height: 1.35; }
   // Two lines beside the avatar: who wrote, then when, with the number right after the date
   // rather than off at the edge. The empty item of the whole width breaks the line.
   .site-comment__main > .site-comment__header::after { content: ''; flex-basis: 100%; order: 1; }
   .site-comment__main > .site-comment__header > :is(.site-comment__date, .site-comment__anchor) { order: 2; }
   .site-comment__main > .site-comment__header > .site-comment__anchor { margin-inline-start: 0; }
+  // The status joins the author beside the avatar, so the text starts apart from all of them.
+  .site-comment:has(> .site-comment__main > .site-comment__status) > .site-comment__avatar { grid-row: span 2; }
+  .site-comment__main > .site-comment__status { grid-column: 2; margin-block: -.375rem .25rem; }
 }
 
 
@@ -185,5 +188,6 @@
   &__field { padding: .875rem 1rem; }
 }
 .site-comment {
-  &__status { margin-block-end: .5rem; color: var(--fg-muted); font-size: .75rem; overflow-wrap: anywhere; }
+  // The line a member wrote about themselves: a quotation of its author, not the start of the post.
+  &__status { margin-block-end: .625rem; color: var(--fg-dim); font-size: .75rem; font-style: italic; line-height: 1.35; overflow-wrap: anywhere; }
 }
