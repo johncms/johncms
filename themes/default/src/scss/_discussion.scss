@@ -171,7 +171,8 @@
   .site-comment__main > .site-comment__header > :is(.site-comment__date, .site-comment__anchor) { order: 2; }
   .site-comment__main > .site-comment__header > .site-comment__anchor { margin-inline-start: 0; }
   // The status joins the author beside the avatar, so the text starts apart from all of them.
-  .site-comment:has(> .site-comment__main > .site-comment__status) > .site-comment__avatar { grid-row: span 2; }
+  // Three lines are taller than the avatar: it stays level with the name and the date, as with two.
+  .site-comment:has(> .site-comment__main > .site-comment__status) > .site-comment__avatar { grid-row: span 2; align-self: start; }
   .site-comment__main > .site-comment__status { grid-column: 2; margin-block: -.375rem .25rem; }
 }
 
