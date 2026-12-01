@@ -147,7 +147,8 @@ Rules:
 * Keep commit subjects short.
 * Use module name as scope when applicable.
 * Omit scope for global changes.
-* You may add a commit body (for example with multiple `-m` flags) to document key changes such as new URLs, migrations, or architectural refactoring details.
+* Include a short English body in every commit, separated from the subject by a blank line.
+* Summarize the main changes in one sentence or up to three short bullets. Include the reason when it helps explain the change. Omit filler and details already covered by the subject.
 
 ## Pre-Commit Checklist
 
