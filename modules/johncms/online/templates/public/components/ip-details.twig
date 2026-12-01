@@ -5,7 +5,25 @@
     @var user_agents list<array{value: string, summary: string}>
 #}
 <div class="site-ip-details__content" data-site-ip-details-content>
-    {% if ip %}<p class="site-ip-details__address font-monospace text-break" dir="ltr">{{ ip }}</p>{% endif %}
+    {% if ip %}
+        <div class="site-ip-details__address d-flex flex-wrap align-items-center gap-2">
+            <span class="font-monospace text-break mw-100" dir="ltr">{{ ip }}</span>
+            <div class="d-flex align-items-center gap-1 flex-shrink-0 ms-auto">
+                <button type="button" class="site-ip-details__copy site-control site-control--icon" hidden
+                        data-copy-ip="{{ ip }}" data-copy-success="{{ d__('system', 'Copied') }}"
+                        data-copy-error="{{ d__('admin', 'An error occurred') }}"
+                        aria-label="{{ __('Copy IP') }}" title="{{ __('Copy IP') }}">
+                    {% include '@theme/components/icon.twig' with {name: 'copy', size: 16} only %}
+                </button>
+                {% if can('admin.access') %}
+                    <a class="site-control site-control--icon" href="/admin/ip-search?ip={{ ip|url_encode }}"
+                       aria-label="{{ d__('system', 'Search by IP') }}" title="{{ d__('system', 'Search by IP') }}">
+                        {% include '@theme/components/icon.twig' with {name: 'search', size: 16} only %}
+                    </a>
+                {% endif %}
+            </div>
+        </div>
+    {% endif %}
 
     <section class="site-ip-details__section">
         <h3 class="site-ip-details__heading">
@@ -61,7 +79,7 @@
         <section class="site-ip-details__section">
             <h3 class="site-ip-details__heading">
                 {% include '@theme/components/icon.twig' with {name: 'scroll-text', size: 16} only %}
-                {{ __('Recent User-Agents') }}
+                {{ __('User-Agents for this IP in the last 5 minutes') }}
             </h3>
             {% if user_agents %}
                 <ul class="site-ip-details__agents" role="list">

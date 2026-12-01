@@ -10,7 +10,7 @@
     {% if filters.history.active %}
         {{ __('Users who visited in the last two days and are no longer online.') }}
     {% elseif filters.guest.active|default(false) %}
-        {{ __('Guest sessions and their distinct User-Agents per IP over 5 minutes.') }}
+        {{ __('Guest sessions active in the last 5 minutes.') }}
     {% else %}
         {{ __('Registered users active in the last 5 minutes.') }}
     {% endif %}

@@ -85,9 +85,6 @@ msgstr "Переходов"
 msgid "Last active %s s ago"
 msgstr "Активность %s с назад"
 
-msgid "Different guest UA in 5 min: %s"
-msgstr "Разных UA гостей за 5 мин: %s"
-
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
 msgstr[0] "%s запрос / 5 мин."
@@ -104,8 +101,8 @@ msgstr "Разных UA в запросах за 5 мин: %s"
 msgid "Users who visited in the last two days and are no longer online."
 msgstr "Пользователи, которые заходили за последние двое суток и сейчас не онлайн."
 
-msgid "Guest sessions and their distinct User-Agents per IP over 5 minutes."
-msgstr "Гостевые сессии за 5 минут и число разных UA с каждого IP."
+msgid "Guest sessions active in the last 5 minutes."
+msgstr "Гостевые сессии, активные за последние 5 минут."
 
 msgid "Registered users active in the last 5 minutes."
 msgstr "Зарегистрированные пользователи, активные за последние 5 минут."
@@ -122,8 +119,11 @@ msgstr "Не удалось загрузить сведения об IP."
 msgid "Open IP details page"
 msgstr "Открыть страницу сведений об IP"
 
-msgid "Recent User-Agents"
-msgstr "Последние User-Agent"
+msgid "User-Agents for this IP in the last 5 minutes"
+msgstr "User-Agent по этому IP за последние 5 минут"
+
+msgid "Copy IP"
+msgstr "Копировать IP"
 
 msgid "No User-Agents recorded in the last 5 minutes."
 msgstr "За последние 5 минут User-Agent не зафиксированы."

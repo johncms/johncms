@@ -28,12 +28,9 @@ final readonly class GetOnlineGuestsUseCase
      */
     public function getPage(int $limit, int $offset): array
     {
-        $guests = $this->repository->getOnline($limit, $offset);
-        $ips = $guests->map(static fn (GuestSession $guest): string => $guest->ip)->unique()->values()->all();
-        $userAgentCounts = $this->repository->countUserAgentsByIp($ips);
         $now = time();
 
-        return $guests->map(
+        return $this->repository->getOnline($limit, $offset)->map(
             fn (GuestSession $guest): OnlineItemDTO => new OnlineItemDTO(
                 id:                   0,
                 name:                 __('Guest'),
@@ -47,7 +44,6 @@ final readonly class GetOnlineGuestsUseCase
                 ip:                   $guest->ip,
                 ipViaProxy:           $guest->ip_via_proxy,
                 browser:              $guest->browser,
-                userAgentCount:       $userAgentCounts[$guest->ip] ?? 0,
                 secondsSinceActivity: max(0, $now - $guest->lastdate),
             )
         )->all();

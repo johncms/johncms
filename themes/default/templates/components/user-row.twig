@@ -23,7 +23,6 @@
             {% else %}
                 <span class="site-user-row__name">{% block unlinked_name %}{{ name }}{% endblock %}</span>
             {% endif %}
-            {% block heading_action %}{% endblock %}
             {% if role|default('') %}<span class="site-user-row__role">{{ role }}</span>{% endif %}
             {% if subtitle|default('') %}<span class="site-user-row__subtitle">{{ subtitle }}</span>{% endif %}
             {% block heading_meta %}{% endblock %}

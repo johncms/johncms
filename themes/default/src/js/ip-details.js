@@ -1,4 +1,22 @@
 import { Offcanvas } from 'bootstrap';
+import { toast } from './toast';
+
+function enableCopy(container) {
+    const button = container.querySelector('[data-copy-ip]');
+    if (!button || typeof navigator.clipboard?.writeText !== 'function') return;
+
+    button.hidden = false;
+    button.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(button.dataset.copyIp);
+            toast(button.dataset.copySuccess);
+        } catch {
+            toast(button.dataset.copyError, {type: 'error'});
+        }
+    });
+}
+
+enableCopy(document);
 
 const panel = document.querySelector('[data-site-ip-details-panel]');
 
@@ -45,6 +63,7 @@ if (panel) {
             }
 
             body.replaceChildren(content);
+            enableCopy(content);
             body.scrollTop = 0;
         } catch {
             if (pending !== request) return;

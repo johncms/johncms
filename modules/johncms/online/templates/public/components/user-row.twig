@@ -10,7 +10,6 @@
     profile_url: item.profileUrl,
     online: item.isOnline,
     role: item.role,
-    subtitle: item.id == 0 ? subtitle : '',
     visit_summary: subtitle,
     activity: activity,
     detail: item.placeName,
@@ -18,32 +17,22 @@
 } only %}
     {% block unlinked_name %}
         {% if item.id == 0 and item.ip %}
-            <a class="site-user-row__ip" href="/admin/ip-search?ip={{ item.ip|url_encode }}" dir="ltr">{{ item.ip }}</a>
+            {{ _self.ip_link(item.ip) }}
         {% else %}
             {{ parent() }}
         {% endif %}
     {% endblock %}
 
-    {% block heading_action %}
-        {% if item.id == 0 and item.ip %}
-            {{ _self.copy_ip(item.ip) }}
-            {% if item.userAgentCount > 1 %}
-                <span class="site-user-row__subtitle">{{ __('Different guest UA in 5 min: %s', item.userAgentCount|format_number) }}</span>
-            {% endif %}
-        {% endif %}
-    {% endblock %}
-
     {% block heading_meta %}
-        {% if item.id == 0 and activity %}
-            <span class="site-user-row__subtitle text-nowrap">{{ activity }}</span>
+        {% if item.id == 0 %}
+            {{ _self.visit_stats(visit_summary, activity) }}
         {% endif %}
     {% endblock %}
 
     {% block stats %}
         {% if item.id != 0 %}
             <div class="site-user-row__stats">
-                <span class="site-user-row__subtitle">{{ visit_summary }}</span>
-                {% if activity %}<span class="site-user-row__subtitle text-nowrap">{{ activity }}</span>{% endif %}
+                {{ _self.visit_stats(visit_summary, activity) }}
             </div>
         {% endif %}
     {% endblock %}
@@ -53,10 +42,7 @@
         {% if (item.id != 0 and item.ip) or client %}
             <div class="site-user-row__metadata">
                 {% if item.id != 0 and item.ip %}
-                    <span class="d-inline-flex align-items-center gap-1 mw-100">
-                        <a class="site-user-row__ip" href="/admin/ip-search?ip={{ item.ip|url_encode }}" dir="ltr">{{ item.ip }}</a>
-                        {{ _self.copy_ip(item.ip) }}
-                    </span>
+                    {{ _self.ip_link(item.ip) }}
                 {% endif %}
                 {% if client %}
                     {% if item.id != 0 and item.ip %}
@@ -72,12 +58,14 @@
         {% endif %}
     {% endblock %}
 
-    {% macro copy_ip(ip) %}
-        <button type="button" class="site-user-row__copy btn" hidden
-                data-copy-ip="{{ ip }}" data-copy-success="{{ d__('system', 'Copied') }}"
-                data-copy-error="{{ d__('admin', 'An error occurred') }}"
-                aria-label="{{ d__('admin', 'Copy') }} IP" title="{{ d__('admin', 'Copy') }} IP">
-            {% include '@theme/components/icon.twig' with {name: 'copy', size: 12} only %}
-        </button>
+    {% macro visit_stats(summary, activity) %}
+        <span class="site-user-row__subtitle">
+            {{- summary }}{% if activity %} <span class="d-inline-block text-nowrap"><span aria-hidden="true">·</span> {{ activity }}</span>{% endif -%}
+        </span>
+    {% endmacro %}
+
+    {% macro ip_link(ip) %}
+        <a class="site-user-row__ip" href="/online/ip/details?ip={{ ip|url_encode }}" dir="ltr"
+           data-site-ip-details-open aria-controls="site-ip-details">{{ ip }}</a>
     {% endmacro %}
 {% endembed %}

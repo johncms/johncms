@@ -66,13 +66,14 @@
   &--link:has(.stretched-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
   &--link:hover a.site-user-row__name, a.site-user-row__name:focus-visible { color: var(--accent); }
   a.site-user-row__name:focus-visible { outline: none; }
-  &__detail a, &__ip, &__copy, .site-meta { position: relative; z-index: 2; }
+  &__detail a, &__ip, .site-meta { position: relative; z-index: 2; }
   > .site-meta { align-self: flex-start; flex-shrink: 0; }
   > .site-meta[open] { z-index: 3; }
   &__avatar { position: relative; flex-shrink: 0; align-self: flex-start; }
   &__avatar img { display: block; inline-size: 2.5rem; block-size: 2.5rem; border-radius: 50%; object-fit: cover; }
   &__online { position: absolute; inset-block-end: 0; inset-inline-end: 0; inline-size: .625rem; block-size: .625rem; border: 2px solid var(--bg-elev); border-radius: 50%; background: var(--accent); }
-  &__heading, &__stats { display: flex; flex-wrap: wrap; align-items: baseline; gap: .125rem .625rem; }
+  &__heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .125rem .625rem; }
+  &__stats { display: flex; }
   &__role { color: var(--fg-muted); font-size: .75rem; overflow-wrap: anywhere; }
   &__subtitle { color: var(--fg-dim); font-size: .75rem; }
   &__main { display: flex; flex: 1; flex-direction: column; gap: .125rem; min-inline-size: 0; }
@@ -90,25 +91,6 @@
     column-gap: inherit;
   }
   &__ip { overflow-wrap: anywhere; }
-  &__copy {
-    --bs-btn-color: var(--fg-muted);
-    --bs-btn-hover-color: var(--fg);
-    --bs-btn-hover-bg: var(--bg-inset);
-    --bs-btn-border-radius: .25rem;
-    --bs-btn-padding-y: 0;
-    --bs-btn-padding-x: 0;
-    flex-shrink: 0;
-    align-self: center;
-    justify-content: center;
-    inline-size: 1.25rem;
-    block-size: 1.25rem;
-
-    @media (pointer: coarse) {
-      inline-size: 1.5rem;
-      block-size: 1.5rem;
-    }
-  }
-  &__copy[hidden] { display: none; }
   &__detail { color: var(--fg-muted); font-size: .8125rem; overflow-wrap: anywhere; }
 }
 
@@ -126,9 +108,8 @@
     .site-user-row__heading { grid-area: 1 / 2; }
     .site-user-row__stats {
       grid-area: 2 / 2 / 3 / -1;
-      column-gap: .25rem;
 
-      .site-user-row__subtitle { font-size: .7rem; }
+      .site-user-row__subtitle { font-size: .6875rem; }
     }
     .site-user-row__detail,
     .site-user-row__metadata { grid-column: 1 / -1; }
@@ -172,6 +153,8 @@
   background: var(--bg-inset);
   font-weight: 600;
 }
+
+.site-ip-details__copy[hidden] { display: none; }
 
 .site-ip-details__section + .site-ip-details__section {
   padding-block-start: 1rem;

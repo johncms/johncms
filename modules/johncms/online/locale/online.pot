@@ -39,7 +39,7 @@ msgstr ""
 
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:35
 #: modules/johncms/online/templates/public/ip.twig:28
-#: modules/johncms/online/templates/public/ip.twig:37
+#: modules/johncms/online/templates/public/layout.twig:31
 msgid "IP details"
 msgstr ""
 
@@ -52,7 +52,7 @@ msgstr ""
 msgid "Access denied"
 msgstr ""
 
-#: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:39
+#: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:36
 msgid "Guest"
 msgstr ""
 
@@ -68,15 +68,19 @@ msgstr ""
 msgid "Members currently browsing the site will appear here."
 msgstr ""
 
-#: modules/johncms/online/templates/public/components/ip-details.twig:52
+#: modules/johncms/online/templates/public/components/ip-details.twig:15
+msgid "Copy IP"
+msgstr ""
+
+#: modules/johncms/online/templates/public/components/ip-details.twig:70
 msgid "Whois lookup is unavailable. Try again later."
 msgstr ""
 
-#: modules/johncms/online/templates/public/components/ip-details.twig:64
-msgid "Recent User-Agents"
+#: modules/johncms/online/templates/public/components/ip-details.twig:82
+msgid "User-Agents for this IP in the last 5 minutes"
 msgstr ""
 
-#: modules/johncms/online/templates/public/components/ip-details.twig:78
+#: modules/johncms/online/templates/public/components/ip-details.twig:96
 msgid "No User-Agents recorded in the last 5 minutes."
 msgstr ""
 
@@ -90,10 +94,6 @@ msgstr ""
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"
-msgstr ""
-
-#: modules/johncms/online/templates/public/components/user-row.twig:31
-msgid "Different guest UA in 5 min: %s"
 msgstr ""
 
 #: modules/johncms/online/templates/public/ip.twig:10
@@ -113,21 +113,21 @@ msgstr ""
 msgid "%s UA / 5 min"
 msgstr ""
 
-#: modules/johncms/online/templates/public/ip.twig:52
-msgid "Could not load IP details."
-msgstr ""
-
-#: modules/johncms/online/templates/public/ip.twig:53
-msgid "Open IP details page"
-msgstr ""
-
-#: modules/johncms/online/templates/public/ip.twig:57
+#: modules/johncms/online/templates/public/ip.twig:36
 #: modules/johncms/online/templates/public/users.twig:28
 msgid "List is empty"
 msgstr ""
 
-#: modules/johncms/online/templates/public/layout.twig:14
+#: modules/johncms/online/templates/public/layout.twig:15
 msgid "Total"
+msgstr ""
+
+#: modules/johncms/online/templates/public/layout.twig:46
+msgid "Could not load IP details."
+msgstr ""
+
+#: modules/johncms/online/templates/public/layout.twig:47
+msgid "Open IP details page"
 msgstr ""
 
 #: modules/johncms/online/templates/public/users.twig:11
@@ -135,7 +135,7 @@ msgid "Users who visited in the last two days and are no longer online."
 msgstr ""
 
 #: modules/johncms/online/templates/public/users.twig:13
-msgid "Guest sessions and their distinct User-Agents per IP over 5 minutes."
+msgid "Guest sessions active in the last 5 minutes."
 msgstr ""
 
 #: modules/johncms/online/templates/public/users.twig:15
