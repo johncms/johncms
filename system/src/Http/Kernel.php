@@ -212,10 +212,17 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
         $match = $this->routeMatcher->matchRequest($request);
         $request->attributes->set(Route::MEDIA_REQUEST_ATTRIBUTE, $match->mediaRequest);
 
-        // Failed page routes are still visits. The image requests made by a page are not.
-        if ($this->isWebRuntime() && ! $match->mediaRequest) {
-            $this->requestRateLog->record($this->clientIp($request) ?? '');
-            $this->ipHistoryRecorder->record();
+        if ($this->isWebRuntime()) {
+            // Media requests contribute their User-Agent without counting as page visits.
+            $this->requestRateLog->record(
+                ip:           $this->clientIp($request) ?? '',
+                userAgent:    $request->headers->get('User-Agent') ?? '',
+                countForRate: ! $match->mediaRequest,
+            );
+
+            if (! $match->mediaRequest) {
+                $this->ipHistoryRecorder->record();
+            }
         }
 
         if ($match->status === RouteMatchResult::METHOD_NOT_ALLOWED) {

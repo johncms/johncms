@@ -28,20 +28,27 @@ final readonly class GetOnlineGuestsUseCase
      */
     public function getPage(int $limit, int $offset): array
     {
-        return $this->repository->getOnline($limit, $offset)->map(
+        $guests = $this->repository->getOnline($limit, $offset);
+        $ips = $guests->map(static fn (GuestSession $guest): string => $guest->ip)->unique()->values()->all();
+        $userAgentCounts = $this->repository->countUserAgentsByIp($ips);
+        $now = time();
+
+        return $guests->map(
             fn (GuestSession $guest): OnlineItemDTO => new OnlineItemDTO(
-                id:              0,
-                name:            __('Guest'),
-                isOnline:        $guest->is_online,
-                profileUrl:      '',
-                role:            '',
-                lastVisit:       '',
-                pageChanges:     $guest->movings,
-                sessionDuration: DurationFormatter::format(time() - $guest->sestime),
-                placeName:       $this->userPlaceFormatter->format((string) $guest->place),
-                ip:              $guest->ip,
-                ipViaProxy:      $guest->ip_via_proxy,
-                browser:         $guest->browser,
+                id:                   0,
+                name:                 __('Guest'),
+                isOnline:             $guest->is_online,
+                profileUrl:           '',
+                role:                 '',
+                lastVisit:            '',
+                pageChanges:          $guest->movings,
+                sessionDuration:      DurationFormatter::format($now - $guest->sestime),
+                placeName:            $this->userPlaceFormatter->format((string) $guest->place),
+                ip:                   $guest->ip,
+                ipViaProxy:           $guest->ip_via_proxy,
+                browser:              $guest->browser,
+                userAgentCount:       $userAgentCounts[$guest->ip] ?? 0,
+                secondsSinceActivity: max(0, $now - $guest->lastdate),
             )
         )->all();
     }

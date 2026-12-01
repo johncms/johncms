@@ -491,7 +491,7 @@ return static function (ContainerConfigurator $container): void {
         ->arg('$providers', tagged_iterator('johncms.captcha_provider'));
 
     $services->set(AntifloodCheckerInterface::class, AntifloodChecker::class)->autowire();
-    $services->set(RequestRateLogInterface::class, FileRequestRateLog::class);
+    $services->alias(RequestRateLogInterface::class, FileRequestRateLog::class)->public();
     $services->set(SmiliesRendererInterface::class, SmiliesRenderer::class);
     $services->set(UserPlaceFormatter::class)
         ->autowire()

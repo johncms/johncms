@@ -1,0 +1,25 @@
+{#
+    @var filters array
+    @var total int Total entries in the current list across all pages.
+#}
+{% extends '@theme/layouts/default.twig' %}
+
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block page_subtitle %}
+    <p class="site-page-heading__subtitle">
+        <span>{% block online_summary %}{% endblock %}</span>
+        <span class="site-page-stat">
+            <span class="site-page-stat__dot" aria-hidden="true"></span>
+            {{ __('Total') }} {{ total|format_number }}
+        </span>
+    </p>
+{% endblock %}
+
+{% block content %}
+    <div class="mb-3">
+        {% include '@online/public/components/filters.twig' with {filters: filters} only %}
+    </div>
+
+    {% block online_list %}{% endblock %}
+{% endblock %}

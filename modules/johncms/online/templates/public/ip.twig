@@ -4,23 +4,26 @@
     @var total int
     @var pagination \Twig\Markup
 #}
-{% extends '@theme/layouts/default.twig' %}
+{% extends '@online/public/layout.twig' %}
 
-{% block content_class %}site-content--contained{% endblock %}
+{% block online_summary %}
+    {{ __('Page requests and distinct User-Agents over the last 5 minutes.') }}
+{% endblock %}
 
-{% block content %}
-    <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mb-3">
-        {% include '@online/public/components/filters.twig' with {filters: filters} only %}
-        <span class="small text-body-secondary">{{ __('Total') }} {{ total|format_number }}</span>
-    </div>
-
+{% block online_list %}
     {% if items %}
         <ul class="list-group">
             {% for item in items %}
-                <li class="list-group-item d-flex flex-wrap gap-2 align-items-center{% if item.current_user_ip %} bg-primary-subtle{% endif %}">
+                <li class="list-group-item site-ip-activity__row gap-2 align-items-center{% if item.current_user_ip %} bg-primary-subtle{% endif %}">
                     <a class="font-monospace" href="{{ item.search_ip }}" dir="ltr">{{ item.ip }}</a>
-                    <span class="badge counter-badge rounded-pill">{{ item.count|format_number }}</span>
-                    <a class="btn btn-outline-secondary btn-xs btn-icon ms-auto" href="{{ item.whois_ip }}"
+                    <div class="site-ip-activity__metrics d-flex flex-wrap column-gap-2 row-gap-1 text-body-secondary">
+                        <span>{{ n__('%s request / 5 min', '%s requests / 5 min', item.count, item.count|format_number) }}</span>
+                        <span class="d-inline-flex gap-2">
+                            <span aria-hidden="true">·</span>
+                            <span title="{{ __('Different request UA in 5 min: %s', item.user_agent_count|format_number) }}">{{ __('%s UA / 5 min', item.user_agent_count|format_number) }}</span>
+                        </span>
+                    </div>
+                    <a class="site-ip-activity__whois btn btn-outline-secondary btn-xs btn-icon" href="{{ item.whois_ip }}"
                        title="{{ d__('system', 'IP Whois') }}" aria-label="{{ d__('system', 'IP Whois') }}">
                         {% include '@theme/components/icon.twig' with {name: 'info', size: 14} only %}
                     </a>

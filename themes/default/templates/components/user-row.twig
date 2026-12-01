@@ -26,7 +26,9 @@
             {% block heading_action %}{% endblock %}
             {% if role|default('') %}<span class="site-user-row__role">{{ role }}</span>{% endif %}
             {% if subtitle|default('') %}<span class="site-user-row__subtitle">{{ subtitle }}</span>{% endif %}
+            {% block heading_meta %}{% endblock %}
         </div>
+        {% block stats %}{% endblock %}
         {% if detail|default('') %}<div class="site-user-row__detail">{{ detail }}</div>{% endif %}
         {% block metadata %}{% endblock %}
     </div>

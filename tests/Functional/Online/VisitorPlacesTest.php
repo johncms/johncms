@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Online;
 
+use Johncms\Modules\Online\Domain\Repository\OnlineGuestRepositoryInterface;
 use Johncms\Utils\DateFormatterInterface;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
@@ -74,6 +75,43 @@ final class VisitorPlacesTest extends FunctionalTestCase
         $page = $this->handleRequest('/online/guest', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()));
 
         self::assertStringContainsString(self::TOPIC, (string) $page->getContent());
+    }
+
+    public function testActiveGuestUserAgentsAreCountedExactlyPerIp(): void
+    {
+        $ip = '203.0.113.42';
+        $otherIp = '203.0.113.43';
+        $now = time();
+        foreach ([
+            [$ip, 'Firefox/120.0', $now, 0],
+            [$ip, 'Firefox/120.0', $now, 1],
+            [$ip, 'firefox/120.0', $now, 0],
+            [$ip, 'Firefox/119.0', $now - 301, 0],
+            [$ip, '', $now, 0],
+            [$otherIp, 'Chrome/120.0', $now, 0],
+        ] as $index => [$address, $agent, $lastActivity, $proxy]) {
+            Fixture::insert('cms_sessions', [
+                'session_id'   => str_pad((string) $index, 32, '0', STR_PAD_LEFT),
+                'ip'           => ip2long($address),
+                'ip_via_proxy' => $proxy,
+                'browser'      => $agent,
+                'lastdate'     => $lastActivity,
+                'sestime'      => $lastActivity,
+                'place'        => '/news',
+            ]);
+        }
+
+        $repository = $this->container()->get(OnlineGuestRepositoryInterface::class);
+
+        self::assertSame([$ip => 2], $repository->countUserAgentsByIp([$ip]));
+
+        $response = $this->handleRequest('/online/guest?setlng=ru', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()));
+        $page = (string) $response->getContent();
+
+        self::assertSame(200, $response->getStatusCode());
+        self::assertStringContainsString('Разных UA гостей за 5 мин: 2', $page);
+        self::assertStringNotContainsString('Разных UA гостей за 5 мин: 1', $page);
+        self::assertMatchesRegularExpression('/Активность [0-9]+ с назад/u', $page);
     }
 
     /**

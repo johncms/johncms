@@ -18,8 +18,8 @@ final class FileRequestRateLogTest extends TestCase
 
     protected function tearDown(): void
     {
-        if (file_exists($this->cacheFile)) {
-            unlink($this->cacheFile);
+        foreach (glob($this->cacheFile . '.*') ?: [] as $file) {
+            unlink($file);
         }
     }
 
@@ -40,19 +40,62 @@ final class FileRequestRateLogTest extends TestCase
         self::assertSame(['10.0.0.1'], $this->makeLog()->recentAddresses());
     }
 
-    public function testEntriesOlderThanTheRetentionWindowAreDropped(): void
+    public function testPageRequestsAndUserAgentsUseTheSameFiveMinuteWindow(): void
     {
-        file_put_contents(
-            $this->cacheFile,
-            pack('LL', ip2long('10.0.0.9'), time() - 61) . pack('LL', ip2long('10.0.0.8'), time() - 10)
-        );
+        $now = time();
+        $this->seedEntry('10.0.0.9', $now - 301, 'expired');
+        $this->seedEntry('10.0.0.2', $now - 240, 'older address');
+        $this->seedEntry('10.0.0.1', $now - 90, 'older User-Agent');
+        $this->seedEntry('10.0.0.1', $now - 10, 'recent User-Agent');
 
         $log = $this->makeLog();
-        $log->record('10.0.0.1');
 
-        self::assertSame(['10.0.0.8', '10.0.0.1'], $log->recentAddresses());
-        // The rewrite is what actually removes them, so a fresh reader must agree.
-        self::assertSame(['10.0.0.8', '10.0.0.1'], $this->makeLog()->recentAddresses());
+        self::assertSame(['10.0.0.2', '10.0.0.1', '10.0.0.1'], $log->recentAddresses());
+        self::assertSame(
+            ['10.0.0.2' => 1, '10.0.0.1' => 2],
+            $log->recentUserAgentCounts(['10.0.0.1', '10.0.0.2', '10.0.0.9'])
+        );
+    }
+
+    public function testUserAgentsAreCountedExactlyPerRequestedIp(): void
+    {
+        $log = $this->makeLog();
+        $log->record('10.0.0.1', 'Firefox/120.0');
+        $log->record('10.0.0.1', 'Firefox/120.0');
+        $log->record('10.0.0.1', 'firefox/120.0');
+        $log->record('10.0.0.1');
+        $log->record('10.0.0.2', 'Chrome/120.0');
+
+        self::assertSame(['10.0.0.1' => 2], $this->makeLog()->recentUserAgentCounts(['10.0.0.1']));
+        self::assertSame([], $log->recentUserAgentCounts(['10.0.0.3']));
+        self::assertSame([], $log->recentUserAgentCounts([]));
+    }
+
+    public function testMediaRequestsContributeUserAgentsWithoutChangingTheRequestRate(): void
+    {
+        $log = $this->makeLog();
+        $log->record('10.0.0.1', 'Page browser');
+        $log->record(ip: '10.0.0.1', userAgent: 'Media browser', countForRate: false);
+
+        self::assertSame(['10.0.0.1'], $log->recentAddresses());
+        self::assertSame(['10.0.0.1' => 2], $log->recentUserAgentCounts(['10.0.0.1']));
+    }
+
+    public function testWritingReusesAnExpiredBucket(): void
+    {
+        $now = time();
+        for ($offset = 360; $offset < 720; $offset += 60) {
+            $this->seedEntry('10.0.0.1', $now - $offset, 'expired');
+        }
+
+        $this->makeLog()->record('10.0.0.1', 'recent');
+
+        $files = glob($this->cacheFile . '.*') ?: [];
+        self::assertCount(6, $files);
+        foreach ($files as $file) {
+            self::assertSame(25, filesize($file));
+        }
+        self::assertSame(['10.0.0.1' => 1], $this->makeLog()->recentUserAgentCounts(['10.0.0.1']));
     }
 
     public function testAnEmptyLogReadsAsAnEmptyList(): void
@@ -71,6 +114,15 @@ final class FileRequestRateLogTest extends TestCase
         $log->record('');
 
         self::assertSame(['127.0.0.1', '127.0.0.1'], $log->recentAddresses());
+    }
+
+    private function seedEntry(string $ip, int $timestamp, string $agent): void
+    {
+        file_put_contents(
+            $this->cacheFile . '.' . (intdiv($timestamp, 60) % 6),
+            pack('LLCa16', ip2long($ip), $timestamp, 1, substr(hash('sha256', $agent, true), 0, 16)),
+            FILE_APPEND
+        );
     }
 
     private function makeLog(): FileRequestRateLog

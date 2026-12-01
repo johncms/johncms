@@ -25,6 +25,7 @@ use Johncms\Http\Environment;
 use Johncms\Http\Session;
 use Johncms\Database\QueryLogReset;
 use Johncms\NavChain;
+use Johncms\Security\FileRequestRateLog;
 use Johncms\View\Menu\MenuRegistry;
 use PHPUnit\Framework\TestCase;
 use Psr\Container\ContainerInterface;
@@ -103,6 +104,8 @@ final class ContainerCompilationTest extends TestCase
                 // Remembers the paths of the sections of the library for one request.
                 LibraryCategoryPathService::class,
                 NavChain::class,
+                // Shares the five-minute sample between the count and the list in one request.
+                FileRequestRateLog::class,
                 // Holds the menu items this visitor may open, which is a fact about one request.
                 MenuRegistry::class,
             ],

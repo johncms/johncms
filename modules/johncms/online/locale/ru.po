@@ -81,3 +81,34 @@ msgstr "Последний визит"
 
 msgid "Page changes"
 msgstr "Переходов"
+
+msgid "Last active %s s ago"
+msgstr "Активность %s с назад"
+
+msgid "Different guest UA in 5 min: %s"
+msgstr "Разных UA гостей за 5 мин: %s"
+
+msgid "%s request / 5 min"
+msgid_plural "%s requests / 5 min"
+msgstr[0] "%s запрос / 5 мин."
+msgstr[1] "%s запроса / 5 мин."
+msgstr[2] "%s запросов / 5 мин."
+msgstr[3] "%s запросов / 5 мин."
+
+msgid "%s UA / 5 min"
+msgstr "%s UA / 5 мин."
+
+msgid "Different request UA in 5 min: %s"
+msgstr "Разных UA в запросах за 5 мин: %s"
+
+msgid "Users who visited in the last two days and are no longer online."
+msgstr "Пользователи, которые заходили за последние двое суток и сейчас не онлайн."
+
+msgid "Guest sessions and their distinct User-Agents per IP over 5 minutes."
+msgstr "Гостевые сессии за 5 минут и число разных UA с каждого IP."
+
+msgid "Registered users active in the last 5 minutes."
+msgstr "Зарегистрированные пользователи, активные за последние 5 минут."
+
+msgid "Page requests and distinct User-Agents over the last 5 minutes."
+msgstr "Запросы к страницам и разные UA за последние 5 минут."

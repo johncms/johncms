@@ -23,6 +23,8 @@ final readonly class OnlineItemDTO
         public string $ip,
         public string $ipViaProxy,
         public string $browser,
+        public int $userAgentCount = 0,
+        public ?int $secondsSinceActivity = null,
     ) {
     }
 

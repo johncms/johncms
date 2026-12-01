@@ -12,133 +12,156 @@ declare(strict_types=1);
 
 namespace Johncms\Security;
 
+use Symfony\Contracts\Service\ResetInterface;
+
 /**
- * The request-rate log in a flat file: fixed-size records of an unsigned-int address and a
- * timestamp, rewritten on every request with the expired entries dropped.
- *
- * The record format only holds IPv4. An address that is not IPv4 — an IPv6 visitor, or none at
- * all under the console — is logged as the loopback address, which is what this log did when it
- * lived in Environment. Real IPv6 support means changing the record format here and the `ip`
- * columns of the schema; see .claude/ipv6-support-analysis.md.
+ * Six rotating minute buckets cover the five-minute window, including the oldest partial minute.
+ * Each entry holds an IPv4 address, a timestamp, a request-rate flag and a 128-bit fingerprint of the User-Agent.
  */
-final class FileRequestRateLog implements RequestRateLogInterface
+final class FileRequestRateLog implements RequestRateLogInterface, ResetInterface
 {
-    /** How long an entry stays in the log, in seconds. */
-    private const RETENTION = 60;
-
-    /** Size of one record: two unsigned longs, see pack()/unpack() below. */
-    private const RECORD_SIZE = 8;
-
+    private const BUCKET_DURATION = 60;
+    private const ACTIVITY_WINDOW = 300;
+    private const BUCKET_COUNT = 6;
+    private const RECORD_SIZE = 25;
     private const FALLBACK_IP = '127.0.0.1';
 
-    /**
-     * The entries read by the last record() call, so the page rendering them does not read the
-     * file a second time within the same request.
-     *
-     * @var list<string>|null
-     */
+    /** @var list<string>|null */
     private ?array $snapshot = null;
 
-    /**
-     * @param string|null $cacheFile Defaults to the file in the cache directory. Explicit only in
-     *                               tests: a scalar constructor argument without a default would
-     *                               make the class unautowirable and break the container.
-     */
-    public function __construct(
-        private readonly ?string $cacheFile = null,
-    ) {
+    public function __construct(private readonly ?string $cacheFile = null)
+    {
     }
 
-    public function record(string $ip): void
+    public function reset(): void
     {
-        $file = $this->file();
-        $handle = fopen($file, file_exists($file) ? 'r+' : 'w+');
+        $this->snapshot = null;
+    }
 
-        if ($handle === false || ! flock($handle, LOCK_EX)) {
-            if ($handle !== false) {
-                fclose($handle);
-            }
-
+    public function record(string $ip, string $userAgent = '', bool $countForRate = true): void
+    {
+        $this->reset();
+        $now = time();
+        $minute = intdiv($now, self::BUCKET_DURATION);
+        $handle = fopen($this->bucketFile($minute), 'c+b');
+        if ($handle === false) {
             return;
         }
 
-        $entries = $this->readEntries($handle);
-        $entries[] = ['ip' => $this->toLong($ip), 'time' => time()];
+        try {
+            if (! flock($handle, LOCK_EX)) {
+                return;
+            }
 
-        $this->write($handle, $entries);
+            $first = $this->readEntry($handle);
+            if ($first === null || intdiv($first['time'], self::BUCKET_DURATION) < $minute) {
+                if (! ftruncate($handle, 0)) {
+                    return;
+                }
+            } elseif (intdiv($first['time'], self::BUCKET_DURATION) > $minute) {
+                return;
+            }
 
-        $this->snapshot = array_map(
-            static fn (array $entry): string => long2ip($entry['ip']),
-            $entries
-        );
+            // Ignore a partial record left at the end of the bucket by an interrupted write.
+            fseek($handle, 0, SEEK_END);
+            $size = ftell($handle);
+            if ($size === false || fseek($handle, $size - ($size % self::RECORD_SIZE)) !== 0) {
+                return;
+            }
+
+            $fingerprint = $userAgent === '' ? '' : substr(hash('sha256', $userAgent, true), 0, 16);
+            fwrite($handle, pack('LLCa16', $this->toLong($ip), $now, (int) $countForRate, $fingerprint));
+        } finally {
+            fclose($handle);
+        }
     }
 
     public function recentAddresses(): array
     {
-        if ($this->snapshot !== null) {
-            return $this->snapshot;
+        if ($this->snapshot === null) {
+            $this->snapshot = [];
+            foreach ($this->recentEntries() as $entry) {
+                if ($entry['rate']) {
+                    $this->snapshot[] = long2ip($entry['ip']);
+                }
+            }
         }
 
-        $file = $this->file();
-
-        if (! file_exists($file)) {
-            return [];
-        }
-
-        $handle = fopen($file, 'r');
-
-        if ($handle === false) {
-            return [];
-        }
-
-        $entries = $this->readEntries($handle);
-        fclose($handle);
-
-        return array_map(
-            static fn (array $entry): string => long2ip($entry['ip']),
-            $entries
-        );
+        return $this->snapshot;
     }
 
-    /**
-     * Reads the entries still inside the retention window, leaving the handle where the rewrite
-     * expects it.
-     *
-     * @param resource $handle
-     * @return list<array{ip: int, time: int}>
-     */
-    private function readEntries($handle): array
+    public function recentUserAgentCounts(array $ips): array
     {
-        $entries = [];
+        if ($ips === []) {
+            return [];
+        }
+
+        $wanted = array_fill_keys($ips, true);
+        $fingerprints = [];
+        foreach ($this->recentEntries() as $entry) {
+            $ip = long2ip($entry['ip']);
+            if (isset($wanted[$ip]) && trim($entry['agent'], "\0") !== '') {
+                $fingerprints[$ip][$entry['agent']] = true;
+            }
+        }
+
+        return array_map(count(...), $fingerprints);
+    }
+
+    /** @return iterable<array{ip: int, time: int, rate: bool, agent: string}> */
+    private function recentEntries(): iterable
+    {
         $now = time();
+        $since = $now - self::ACTIVITY_WINDOW;
+        $firstMinute = intdiv($since, self::BUCKET_DURATION);
+        $lastMinute = intdiv($now, self::BUCKET_DURATION);
 
-        while ($block = fread($handle, self::RECORD_SIZE)) {
-            $entry = unpack('Lip/Ltime', $block);
-
-            if ($entry === false || ($now - $entry['time']) > self::RETENTION) {
+        for ($minute = $firstMinute; $minute <= $lastMinute; $minute++) {
+            $file = $this->bucketFile($minute);
+            if (! is_file($file)) {
                 continue;
             }
 
-            $entries[] = ['ip' => $entry['ip'], 'time' => $entry['time']];
-        }
+            $handle = fopen($file, 'rb');
+            if ($handle === false) {
+                continue;
+            }
 
-        return $entries;
+            try {
+                if (! flock($handle, LOCK_SH)) {
+                    continue;
+                }
+
+                while (($entry = $this->readEntry($handle)) !== null) {
+                    if ($entry['time'] >= $since && $entry['time'] <= $now) {
+                        yield $entry;
+                    }
+                }
+            } finally {
+                fclose($handle);
+            }
+        }
     }
 
     /**
      * @param resource $handle
-     * @param list<array{ip: int, time: int}> $entries
+     * @return array{ip: int, time: int, rate: bool, agent: string}|null
      */
-    private function write($handle, array $entries): void
+    private function readEntry($handle): ?array
     {
-        fseek($handle, 0);
-        ftruncate($handle, 0);
-
-        foreach ($entries as $entry) {
-            fwrite($handle, pack('LL', $entry['ip'], $entry['time']));
+        $block = fread($handle, self::RECORD_SIZE);
+        if ($block === false || strlen($block) !== self::RECORD_SIZE) {
+            return null;
         }
 
-        fclose($handle);
+        $entry = unpack('Lip/Ltime/Crate/a16agent', $block);
+
+        return $entry === false ? null : [
+            'ip'    => $entry['ip'],
+            'time'  => $entry['time'],
+            'rate'  => $entry['rate'] !== 0,
+            'agent' => $entry['agent'],
+        ];
     }
 
     private function toLong(string $ip): int
@@ -148,8 +171,8 @@ final class FileRequestRateLog implements RequestRateLogInterface
         return (int) sprintf('%u', ip2long($ipv4));
     }
 
-    private function file(): string
+    private function bucketFile(int $minute): string
     {
-        return $this->cacheFile ?? CACHE_PATH . 'ip-requests-list.cache';
+        return ($this->cacheFile ?? CACHE_PATH . 'ip-requests-v2.cache') . '.' . ($minute % self::BUCKET_COUNT);
     }
 }

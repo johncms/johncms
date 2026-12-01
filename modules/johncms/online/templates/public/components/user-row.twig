@@ -2,6 +2,7 @@
 {% set subtitle = item.lastVisit
     ? __('Last visit') ~ ' · ' ~ item.lastVisit
     : __('Page changes') ~ ' ' ~ item.pageChanges|format_number ~ ' · ' ~ item.sessionDuration %}
+{% set activity = item.secondsSinceActivity is not null ? __('Last active %s s ago', item.secondsSinceActivity|format_number) : '' %}
 {% embed '@theme/components/user-row.twig' with {
     item: item,
     id: item.id,
@@ -9,7 +10,9 @@
     profile_url: item.profileUrl,
     online: item.isOnline,
     role: item.role,
-    subtitle: subtitle,
+    subtitle: item.id == 0 ? subtitle : '',
+    visit_summary: subtitle,
+    activity: activity,
     detail: item.placeName,
     origin: {ip: item.ip, ip_via_proxy: item.ipViaProxy, browser: item.browser}
 } only %}
@@ -22,7 +25,27 @@
     {% endblock %}
 
     {% block heading_action %}
-        {% if item.id == 0 and item.ip %}{{ _self.copy_ip(item.ip) }}{% endif %}
+        {% if item.id == 0 and item.ip %}
+            {{ _self.copy_ip(item.ip) }}
+            {% if item.userAgentCount > 1 %}
+                <span class="site-user-row__subtitle">{{ __('Different guest UA in 5 min: %s', item.userAgentCount|format_number) }}</span>
+            {% endif %}
+        {% endif %}
+    {% endblock %}
+
+    {% block heading_meta %}
+        {% if item.id == 0 and activity %}
+            <span class="site-user-row__subtitle text-nowrap">{{ activity }}</span>
+        {% endif %}
+    {% endblock %}
+
+    {% block stats %}
+        {% if item.id != 0 %}
+            <div class="site-user-row__stats">
+                <span class="site-user-row__subtitle">{{ visit_summary }}</span>
+                {% if activity %}<span class="site-user-row__subtitle text-nowrap">{{ activity }}</span>{% endif %}
+            </div>
+        {% endif %}
     {% endblock %}
 
     {% block metadata %}

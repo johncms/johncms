@@ -4,16 +4,19 @@
     @var total int
     @var pagination \Twig\Markup
 #}
-{% extends '@theme/layouts/default.twig' %}
+{% extends '@online/public/layout.twig' %}
 
-{% block content_class %}site-content--contained{% endblock %}
+{% block online_summary %}
+    {% if filters.history.active %}
+        {{ __('Users who visited in the last two days and are no longer online.') }}
+    {% elseif filters.guest.active|default(false) %}
+        {{ __('Guest sessions and their distinct User-Agents per IP over 5 minutes.') }}
+    {% else %}
+        {{ __('Registered users active in the last 5 minutes.') }}
+    {% endif %}
+{% endblock %}
 
-{% block content %}
-    <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mb-3">
-        {% include '@online/public/components/filters.twig' with {filters: filters} only %}
-        <span class="small text-body-secondary">{{ __('Total') }} {{ total|format_number }}</span>
-    </div>
-
+{% block online_list %}
     {% if items %}
         <div class="site-user-list">
             {% for item in items %}

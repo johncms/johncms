@@ -67,11 +67,12 @@
   &--link:hover a.site-user-row__name, a.site-user-row__name:focus-visible { color: var(--accent); }
   a.site-user-row__name:focus-visible { outline: none; }
   &__detail a, &__ip, &__copy, .site-meta { position: relative; z-index: 2; }
-  .site-meta[open] { z-index: 3; }
-  &__avatar { position: relative; flex-shrink: 0; }
+  > .site-meta { align-self: flex-start; flex-shrink: 0; }
+  > .site-meta[open] { z-index: 3; }
+  &__avatar { position: relative; flex-shrink: 0; align-self: flex-start; }
   &__avatar img { display: block; inline-size: 2.5rem; block-size: 2.5rem; border-radius: 50%; object-fit: cover; }
   &__online { position: absolute; inset-block-end: 0; inset-inline-end: 0; inline-size: .625rem; block-size: .625rem; border: 2px solid var(--bg-elev); border-radius: 50%; background: var(--accent); }
-  &__heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .125rem .625rem; }
+  &__heading, &__stats { display: flex; flex-wrap: wrap; align-items: baseline; gap: .125rem .625rem; }
   &__role { color: var(--fg-muted); font-size: .75rem; overflow-wrap: anywhere; }
   &__subtitle { color: var(--fg-dim); font-size: .75rem; }
   &__main { display: flex; flex: 1; flex-direction: column; gap: .125rem; min-inline-size: 0; }
@@ -109,4 +110,42 @@
   }
   &__copy[hidden] { display: none; }
   &__detail { color: var(--fg-muted); font-size: .8125rem; overflow-wrap: anywhere; }
+}
+
+@include media-breakpoint-down(sm) {
+  .site-user-row:has(> .site-user-row__main > .site-user-row__stats) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: start;
+    row-gap: .125rem;
+
+    > .site-user-row__avatar { grid-area: 1 / 1 / span 2; }
+    > .site-meta { grid-area: 1 / 3; }
+    > .site-user-row__main { display: contents; }
+
+    .site-user-row__heading { grid-area: 1 / 2; }
+    .site-user-row__stats {
+      grid-area: 2 / 2 / 3 / -1;
+      column-gap: .25rem;
+
+      .site-user-row__subtitle { font-size: .7rem; }
+    }
+    .site-user-row__detail,
+    .site-user-row__metadata { grid-column: 1 / -1; }
+    .site-user-row__metadata { margin-block-start: .25rem; }
+  }
+}
+
+.site-ip-activity__row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+
+  .site-ip-activity__metrics { font-size: .75rem; }
+
+  @include media-breakpoint-down(sm) {
+    grid-template-columns: minmax(0, 1fr) auto;
+
+    .site-ip-activity__metrics { grid-area: 2 / 1 / auto / -1; }
+    .site-ip-activity__whois { grid-area: 1 / 2; }
+  }
 }

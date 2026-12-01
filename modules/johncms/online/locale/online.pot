@@ -45,7 +45,7 @@ msgstr ""
 msgid "Access denied"
 msgstr ""
 
-#: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:34
+#: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:39
 msgid "Guest"
 msgstr ""
 
@@ -69,12 +69,48 @@ msgstr ""
 msgid "Page changes"
 msgstr ""
 
-#: modules/johncms/online/templates/public/ip.twig:14
-#: modules/johncms/online/templates/public/users.twig:14
+#: modules/johncms/online/templates/public/components/user-row.twig:5
+msgid "Last active %s s ago"
+msgstr ""
+
+#: modules/johncms/online/templates/public/components/user-row.twig:31
+msgid "Different guest UA in 5 min: %s"
+msgstr ""
+
+#: modules/johncms/online/templates/public/ip.twig:10
+msgid "Page requests and distinct User-Agents over the last 5 minutes."
+msgstr ""
+
+#: modules/johncms/online/templates/public/ip.twig:20
+msgid "%s request / 5 min"
+msgid_plural "%s requests / 5 min"
+msgstr[0] ""
+
+#: modules/johncms/online/templates/public/ip.twig:23
+msgid "Different request UA in 5 min: %s"
+msgstr ""
+
+#: modules/johncms/online/templates/public/ip.twig:23
+msgid "%s UA / 5 min"
+msgstr ""
+
+#: modules/johncms/online/templates/public/ip.twig:35
+#: modules/johncms/online/templates/public/users.twig:28
+msgid "List is empty"
+msgstr ""
+
+#: modules/johncms/online/templates/public/layout.twig:14
 msgid "Total"
 msgstr ""
 
-#: modules/johncms/online/templates/public/ip.twig:32
-#: modules/johncms/online/templates/public/users.twig:25
-msgid "List is empty"
+#: modules/johncms/online/templates/public/users.twig:11
+msgid "Users who visited in the last two days and are no longer online."
+msgstr ""
+
+#: modules/johncms/online/templates/public/users.twig:13
+msgid "Guest sessions and their distinct User-Agents per IP over 5 minutes."
+msgstr ""
+
+#: modules/johncms/online/templates/public/users.twig:15
+msgid "Registered users active in the last 5 minutes."
 msgstr ""

@@ -22,23 +22,26 @@ final readonly class GetIpActivityUseCase
      * @param string $currentIp The address of the visitor reading the page, marked in the list.
      *                          Handed over by the controller: the address is a fact of the
      *                          request, which this layer must not reach for on its own.
-     * @return list<array{ip: string, search_ip: string, whois_ip: string, current_user_ip: bool, count: int}>
+     * @return list<array{ip: string, search_ip: string, whois_ip: string, current_user_ip: bool, count: int, user_agent_count: int}>
      */
     public function getPage(int $limit, int $offset, string $currentIp): array
     {
         $addresses = array_count_values($this->requestRateLog->recentAddresses());
         arsort($addresses);
 
+        $page = array_slice($addresses, $offset, $limit, true);
+        $userAgentCounts = $this->requestRateLog->recentUserAgentCounts(array_map(strval(...), array_keys($page)));
         $items = [];
 
-        foreach (array_slice($addresses, $offset, $limit, true) as $ip => $count) {
+        foreach ($page as $ip => $count) {
             $ip = (string) $ip;
             $items[] = [
-                'ip'              => $ip,
-                'search_ip'       => '/admin/ip-search?ip=' . $ip,
-                'whois_ip'        => '/admin/ip-whois?ip=' . $ip,
-                'current_user_ip' => $ip === $currentIp,
-                'count'           => $count,
+                'ip'               => $ip,
+                'search_ip'        => '/admin/ip-search?ip=' . $ip,
+                'whois_ip'         => '/admin/ip-whois?ip=' . $ip,
+                'current_user_ip'  => $ip === $currentIp,
+                'count'            => $count,
+                'user_agent_count' => $userAgentCounts[$ip] ?? 0,
             ];
         }
 
