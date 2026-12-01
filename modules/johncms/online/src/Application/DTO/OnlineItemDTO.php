@@ -30,6 +30,8 @@ final readonly class OnlineItemDTO
     {
         $client = UserAgentParser::parse($this->browser);
 
-        return $client['bot'] ?: implode(' · ', array_filter([$client['browser'], $client['os']]));
+        $browser = trim($client['browser'] . ' ' . $client['browserVersion']);
+
+        return $client['bot'] ?: implode(' · ', array_filter([$browser, $client['os']]));
     }
 }
