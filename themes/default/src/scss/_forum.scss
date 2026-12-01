@@ -15,6 +15,14 @@
   padding-block-end: .875rem;
   border-block-end: 1px solid var(--border);
   &__chips { display: flex; flex-wrap: wrap; gap: .375rem; }
+  &__unread {
+    border-color: color-mix(in oklab, var(--accent) 45%, var(--border));
+    background: color-mix(in oklab, var(--accent) 10%, var(--bg-elev));
+    color: var(--fg);
+    font-weight: 600;
+    &:hover, &:focus-visible { border-color: var(--accent); }
+    .badge { padding: .1875rem .375rem; font-family: var(--bs-font-monospace); font-size: .6875rem; }
+  }
   > .site-search-field { max-inline-size: 17.5rem; }
 }
 

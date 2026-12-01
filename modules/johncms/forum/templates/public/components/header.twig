@@ -15,9 +15,9 @@
 <div class="site-forum-toolbar">
     <nav class="site-forum-toolbar__chips" aria-label="{{ __('Topics') }}">
         {% if app.user.isValid %}
-            <a class="site-chip" href="/forum/unread/">
+            <a class="site-chip{% if unread_count %} site-forum-toolbar__unread{% endif %}" href="/forum/unread/">
                 {% include '@theme/components/icon.twig' with {name: 'sparkles', size: 12} only %} {{ __('Unread') }}
-                {% if unread_count %}<span class="site-chip__count">{{ unread_count }}</span>{% endif %}
+                {% if unread_count %}<span class="badge rounded-pill text-bg-primary">{{ unread_count }}</span>{% endif %}
             </a>
             <a class="site-chip" href="/forum/topics-period/">
                 {% include '@theme/components/icon.twig' with {name: 'calendar', size: 12} only %} {{ __('Show for Period') }}
