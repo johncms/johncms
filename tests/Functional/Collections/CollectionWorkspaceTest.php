@@ -277,7 +277,8 @@ final class CollectionWorkspaceTest extends FunctionalTestCase
         $filters = $document->querySelector('[data-live-list-region="filters"]');
         self::assertNull($document->querySelector('[data-live-list-region="options"]'), 'The extra filters live among the others.');
         self::assertStringContainsString($user->name, $filters->textContent);
-        $today = (new DateTimeImmutable())->format('Y-m-d');
+        $shift = (int) (config('johncms')['timeshift'] ?? 0);
+        $today = (new DateTimeImmutable())->modify(sprintf('%+d hours', $shift))->format('Y-m-d');
         self::assertNotNull($filters->querySelector('a[href*="created_from=' . $today . '"]'));
         self::assertNotNull($filters->querySelector('a[href*="min_views=100"]'));
         self::assertNotNull($filters->querySelector('input[data-filter-field="created_from"][type="date"]'));
