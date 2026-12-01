@@ -1,3 +1,4 @@
+import { toast } from './toast';
 /**
  * This file is part of JohnCMS Content Management System.
  *
@@ -18,7 +19,6 @@ import '../scss/app.scss';
 import './jquery.magnific-popup';
 import './menu';
 import './preferences';
-import './toast';
 import './confirm';
 import './notifications';
 import './password-toggle';
@@ -75,3 +75,17 @@ document.querySelectorAll('.vue_app').forEach(function (el) {
 
     app.mount(el);
 });
+
+if (typeof navigator.clipboard?.writeText === 'function') {
+    for (const button of document.querySelectorAll('[data-copy-ip]')) {
+        button.hidden = false;
+        button.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(button.dataset.copyIp);
+                toast(button.dataset.copySuccess);
+            } catch {
+                toast(button.dataset.copyError, {type: 'error'});
+            }
+        });
+    }
+}

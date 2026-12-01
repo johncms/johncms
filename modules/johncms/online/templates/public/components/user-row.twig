@@ -2,7 +2,8 @@
 {% set subtitle = item.lastVisit
     ? __('Last visit') ~ ' · ' ~ item.lastVisit
     : __('Page changes') ~ ' ' ~ item.pageChanges|format_number ~ ' · ' ~ item.sessionDuration %}
-{% include '@theme/components/user-row.twig' with {
+{% embed '@theme/components/user-row.twig' with {
+    item: item,
     id: item.id,
     name: item.name,
     profile_url: item.profileUrl,
@@ -12,3 +13,48 @@
     detail: item.placeName,
     origin: {ip: item.ip, ip_via_proxy: item.ipViaProxy, browser: item.browser}
 } only %}
+    {% block unlinked_name %}
+        {% if item.id == 0 and item.ip %}
+            <a class="site-user-row__ip" href="/admin/ip-search?ip={{ item.ip|url_encode }}" dir="ltr">{{ item.ip }}</a>
+        {% else %}
+            {{ parent() }}
+        {% endif %}
+    {% endblock %}
+
+    {% block heading_action %}
+        {% if item.id == 0 and item.ip %}{{ _self.copy_ip(item.ip) }}{% endif %}
+    {% endblock %}
+
+    {% block metadata %}
+        {% set client = item.clientSummary %}
+        {% if (item.id != 0 and item.ip) or client %}
+            <div class="site-user-row__metadata">
+                {% if item.id != 0 and item.ip %}
+                    <span class="d-inline-flex align-items-center gap-1 mw-100">
+                        <a class="site-user-row__ip" href="/admin/ip-search?ip={{ item.ip|url_encode }}" dir="ltr">{{ item.ip }}</a>
+                        {{ _self.copy_ip(item.ip) }}
+                    </span>
+                {% endif %}
+                {% if client %}
+                    {% if item.id != 0 and item.ip %}
+                        <span class="site-user-row__client">
+                            <span aria-hidden="true">·</span>
+                            <span>{{ client }}</span>
+                        </span>
+                    {% else %}
+                        <span>{{ client }}</span>
+                    {% endif %}
+                {% endif %}
+            </div>
+        {% endif %}
+    {% endblock %}
+
+    {% macro copy_ip(ip) %}
+        <button type="button" class="site-user-row__copy btn" hidden
+                data-copy-ip="{{ ip }}" data-copy-success="{{ d__('system', 'Copied') }}"
+                data-copy-error="{{ d__('admin', 'An error occurred') }}"
+                aria-label="{{ d__('admin', 'Copy') }} IP" title="{{ d__('admin', 'Copy') }} IP">
+            {% include '@theme/components/icon.twig' with {name: 'copy', size: 12} only %}
+        </button>
+    {% endmacro %}
+{% endembed %}

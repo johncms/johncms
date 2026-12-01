@@ -21,12 +21,14 @@
             {% if profile_url %}
                 <a class="site-user-row__name stretched-link" href="{{ profile_url }}">{{ name }}</a>
             {% else %}
-                <span class="site-user-row__name">{{ name }}</span>
+                <span class="site-user-row__name">{% block unlinked_name %}{{ name }}{% endblock %}</span>
             {% endif %}
+            {% block heading_action %}{% endblock %}
             {% if role|default('') %}<span class="site-user-row__role">{{ role }}</span>{% endif %}
             {% if subtitle|default('') %}<span class="site-user-row__subtitle">{{ subtitle }}</span>{% endif %}
         </div>
         {% if detail|default('') %}<div class="site-user-row__detail">{{ detail }}</div>{% endif %}
+        {% block metadata %}{% endblock %}
     </div>
     {% if origin|default(null) %}
         {% include '@theme/components/moderator-meta.twig' with {
