@@ -55,4 +55,12 @@ final class UserAgentParser
 
         return ['bot' => '', 'browser' => $browser, 'browserVersion' => $version[1] ?? '', 'os' => $os];
     }
+
+    public static function summarize(string $agent): string
+    {
+        $client = self::parse($agent);
+        $browser = trim($client['browser'] . ' ' . $client['browserVersion']);
+
+        return $client['bot'] ?: implode(' · ', array_filter([$browser, $client['os']]));
+    }
 }

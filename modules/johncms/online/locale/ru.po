@@ -112,3 +112,21 @@ msgstr "Зарегистрированные пользователи, акти�
 
 msgid "Page requests and distinct User-Agents over the last 5 minutes."
 msgstr "Запросы к страницам и разные UA за последние 5 минут."
+
+msgid "IP details"
+msgstr "Сведения об IP"
+
+msgid "Could not load IP details."
+msgstr "Не удалось загрузить сведения об IP."
+
+msgid "Open IP details page"
+msgstr "Открыть страницу сведений об IP"
+
+msgid "Recent User-Agents"
+msgstr "Последние User-Agent"
+
+msgid "No User-Agents recorded in the last 5 minutes."
+msgstr "За последние 5 минут User-Agent не зафиксированы."
+
+msgid "Whois lookup is unavailable. Try again later."
+msgstr "Whois недоступен. Попробуйте позже."

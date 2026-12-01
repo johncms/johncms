@@ -22,7 +22,7 @@ final readonly class GetIpActivityUseCase
      * @param string $currentIp The address of the visitor reading the page, marked in the list.
      *                          Handed over by the controller: the address is a fact of the
      *                          request, which this layer must not reach for on its own.
-     * @return list<array{ip: string, search_ip: string, whois_ip: string, current_user_ip: bool, count: int, user_agent_count: int}>
+     * @return list<array{ip: string, search_ip: string, details_url: string, current_user_ip: bool, count: int, user_agent_count: int}>
      */
     public function getPage(int $limit, int $offset, string $currentIp): array
     {
@@ -38,7 +38,7 @@ final readonly class GetIpActivityUseCase
             $items[] = [
                 'ip'               => $ip,
                 'search_ip'        => '/admin/ip-search?ip=' . $ip,
-                'whois_ip'         => '/admin/ip-whois?ip=' . $ip,
+                'details_url'      => '/online/ip/details?ip=' . rawurlencode($ip),
                 'current_user_ip'  => $ip === $currentIp,
                 'count'            => $count,
                 'user_agent_count' => $userAgentCounts[$ip] ?? 0,

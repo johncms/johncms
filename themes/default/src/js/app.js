@@ -21,6 +21,7 @@ import './menu';
 import './preferences';
 import './confirm';
 import './notifications';
+import './ip-details';
 import './password-toggle';
 import './editor';
 import './live-list';

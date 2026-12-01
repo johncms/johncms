@@ -30,10 +30,6 @@ final readonly class OnlineItemDTO
 
     public function getClientSummary(): string
     {
-        $client = UserAgentParser::parse($this->browser);
-
-        $browser = trim($client['browser'] . ' ' . $client['browserVersion']);
-
-        return $client['bot'] ?: implode(' · ', array_filter([$browser, $client['os']]));
+        return UserAgentParser::summarize($this->browser);
     }
 }

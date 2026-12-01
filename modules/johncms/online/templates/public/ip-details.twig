@@ -1,0 +1,13 @@
+{#
+    @var ip string
+    @var state string
+    @var registration ?\Johncms\Modules\Admin\Domain\ValueObjects\IpRegistration
+    @var user_agents list<array{value: string, summary: string}>
+#}
+{% extends '@theme/layouts/default.twig' %}
+
+{% block content_class %}site-content--contained{% endblock %}
+
+{% block content %}
+    {% include '@online/public/components/ip-details.twig' with {ip: ip, state: state, registration: registration, user_agents: user_agents} only %}
+{% endblock %}

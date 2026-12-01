@@ -1,0 +1,82 @@
+{#
+    @var ip string
+    @var state string
+    @var registration ?\Johncms\Modules\Admin\Domain\ValueObjects\IpRegistration
+    @var user_agents list<array{value: string, summary: string}>
+#}
+<div class="site-ip-details__content" data-site-ip-details-content>
+    {% if ip %}<p class="site-ip-details__address font-monospace text-break" dir="ltr">{{ ip }}</p>{% endif %}
+
+    <section class="site-ip-details__section">
+        <h3 class="site-ip-details__heading">
+            {% include '@theme/components/icon.twig' with {name: 'info', size: 16} only %}
+            {{ d__('system', 'IP Whois') }}
+        </h3>
+        {% if state == 'found' %}
+            {% set facts = [
+                {label: d__('admin', 'Network'), value: registration.name, hint: registration.handle},
+                {label: d__('admin', 'Range'), value: registration.range},
+                {label: d__('admin', 'Holder'), value: registration.organisation},
+                {label: d__('admin', 'Country'), value: registration.country},
+                {label: d__('admin', 'Abuse contact'), value: registration.abuseEmail},
+                {label: d__('admin', 'Registered'), value: registration.registeredAt},
+                {label: d__('admin', 'Updated'), value: registration.updatedAt},
+            ] %}
+            <dl class="site-ip-details__facts">
+                {% for fact in facts %}
+                    {% if fact.value or fact.hint|default('') %}
+                        <div class="site-ip-details__fact">
+                            <dt class="text-body-secondary fw-normal">{{ fact.label }}</dt>
+                            <dd class="text-break mb-0">{{ fact.value }}{% if fact.hint|default('') %} <span class="text-body-secondary">{{ fact.hint }}</span>{% endif %}</dd>
+                        </div>
+                    {% endif %}
+                {% endfor %}
+            </dl>
+            {% if registration.registry %}
+                <p class="small text-body-secondary text-break mb-1">{{ d__('admin', 'Source') }}: {{ registration.registry }}</p>
+            {% endif %}
+            {% if registration.sourceUrl %}
+                <a class="small text-break" href="{{ registration.sourceUrl }}" target="_blank" rel="noopener noreferrer">
+                    {{ d__('admin', 'Full answer of the registry') }}
+                </a>
+            {% endif %}
+        {% else %}
+            <p class="site-ip-details__status">
+                {% if state == 'invalid' %}
+                    {{ d__('admin', 'This is not an IP address.') }}
+                {% elseif state == 'private' %}
+                    {{ d__('admin', 'This is a local or reserved address: it belongs to no network of the registries.') }}
+                {% elseif state == 'unknown' %}
+                    {{ d__('admin', 'The registries know nothing about this address.') }}
+                {% elseif state == 'unavailable' %}
+                    {{ __('Whois lookup is unavailable. Try again later.') }}
+                {% else %}
+                    {{ d__('system', 'Access denied') }}
+                {% endif %}
+            </p>
+        {% endif %}
+    </section>
+
+    {% if ip %}
+        <section class="site-ip-details__section">
+            <h3 class="site-ip-details__heading">
+                {% include '@theme/components/icon.twig' with {name: 'scroll-text', size: 16} only %}
+                {{ __('Recent User-Agents') }}
+            </h3>
+            {% if user_agents %}
+                <ul class="site-ip-details__agents" role="list">
+                    {% for agent in user_agents %}
+                        <li class="site-ip-details__agent">
+                            {% if agent.summary %}
+                                <div class="site-ip-details__agent-summary"><bdi>{{ agent.summary }}</bdi></div>
+                            {% endif %}
+                            <div class="site-ip-details__agent-text font-monospace" dir="ltr">{{ agent.value }}</div>
+                        </li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p class="site-ip-details__status">{{ __('No User-Agents recorded in the last 5 minutes.') }}</p>
+            {% endif %}
+        </section>
+    {% endif %}
+</div>

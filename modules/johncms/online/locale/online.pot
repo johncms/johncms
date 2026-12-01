@@ -32,8 +32,15 @@ msgid "Who is online?"
 msgstr ""
 
 #: modules/johncms/online/src/Application/Controllers/IpController.php:29
+#: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:36
 #: modules/johncms/online/src/Application/FiltersBuilder.php:26
 msgid "IP Activity"
+msgstr ""
+
+#: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:35
+#: modules/johncms/online/templates/public/ip.twig:28
+#: modules/johncms/online/templates/public/ip.twig:37
+msgid "IP details"
 msgstr ""
 
 #: modules/johncms/online/src/Application/FiltersBuilder.php:20
@@ -59,6 +66,18 @@ msgstr ""
 
 #: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
+msgstr ""
+
+#: modules/johncms/online/templates/public/components/ip-details.twig:52
+msgid "Whois lookup is unavailable. Try again later."
+msgstr ""
+
+#: modules/johncms/online/templates/public/components/ip-details.twig:64
+msgid "Recent User-Agents"
+msgstr ""
+
+#: modules/johncms/online/templates/public/components/ip-details.twig:78
+msgid "No User-Agents recorded in the last 5 minutes."
 msgstr ""
 
 #: modules/johncms/online/templates/public/components/user-row.twig:3
@@ -94,7 +113,15 @@ msgstr ""
 msgid "%s UA / 5 min"
 msgstr ""
 
-#: modules/johncms/online/templates/public/ip.twig:35
+#: modules/johncms/online/templates/public/ip.twig:52
+msgid "Could not load IP details."
+msgstr ""
+
+#: modules/johncms/online/templates/public/ip.twig:53
+msgid "Open IP details page"
+msgstr ""
+
+#: modules/johncms/online/templates/public/ip.twig:57
 #: modules/johncms/online/templates/public/users.twig:28
 msgid "List is empty"
 msgstr ""

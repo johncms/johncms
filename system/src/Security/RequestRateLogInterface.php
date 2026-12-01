@@ -39,4 +39,7 @@ interface RequestRateLogInterface
      * @return array<string, int> Distinct nonempty User-Agents from requests in the last five minutes.
      */
     public function recentUserAgentCounts(array $ips): array;
+
+    /** @return list<string> Most recently seen distinct nonempty User-Agents for one address. */
+    public function recentUserAgents(string $ip, int $limit): array;
 }

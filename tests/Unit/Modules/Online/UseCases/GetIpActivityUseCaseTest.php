@@ -38,7 +38,7 @@ final class GetIpActivityUseCaseTest extends TestCase
         self::assertSame(2, $items[0]['count']);
         self::assertFalse($items[0]['current_user_ip']);
         self::assertSame('/admin/ip-search?ip=10.0.0.1', $items[0]['search_ip']);
-        self::assertSame('/admin/ip-whois?ip=10.0.0.1', $items[0]['whois_ip']);
+        self::assertSame('/online/ip/details?ip=10.0.0.1', $items[0]['details_url']);
 
         self::assertSame('10.0.0.2', $items[1]['ip']);
         self::assertSame(1, $items[1]['count']);

@@ -23,13 +23,35 @@
                             <span title="{{ __('Different request UA in 5 min: %s', item.user_agent_count|format_number) }}">{{ __('%s UA / 5 min', item.user_agent_count|format_number) }}</span>
                         </span>
                     </div>
-                    <a class="site-ip-activity__whois btn btn-outline-secondary btn-xs btn-icon" href="{{ item.whois_ip }}"
-                       title="{{ d__('system', 'IP Whois') }}" aria-label="{{ d__('system', 'IP Whois') }}">
+                    <a class="site-ip-activity__whois btn btn-outline-secondary btn-xs btn-icon" href="{{ item.details_url }}"
+                       data-site-ip-details-open aria-controls="site-ip-details"
+                       title="{{ __('IP details') }}" aria-label="{{ __('IP details') }}">
                         {% include '@theme/components/icon.twig' with {name: 'info', size: 14} only %}
                     </a>
                 </li>
             {% endfor %}
         </ul>
+        <div class="offcanvas offcanvas-end site-ip-details" tabindex="-1" id="site-ip-details"
+             aria-labelledby="site-ip-details-title" data-site-ip-details-panel>
+            <div class="offcanvas-header">
+                <h2 class="offcanvas-title" id="site-ip-details-title">{{ __('IP details') }}</h2>
+                <button type="button" class="site-control site-control--icon ms-auto" data-bs-dismiss="offcanvas" aria-label="{{ d__('system', 'Close') }}">
+                    {% include '@theme/components/icon.twig' with {name: 'x', size: 16} only %}
+                </button>
+            </div>
+            <div class="offcanvas-body"></div>
+        </div>
+        <template data-site-ip-details-loading>
+            <div class="d-flex h-100 align-items-center justify-content-center">
+                <div class="spinner-border text-body-tertiary" role="status">
+                    <span class="visually-hidden">{{ d__('system', 'Loading') }}</span>
+                </div>
+            </div>
+        </template>
+        <template data-site-ip-details-error>
+            <p class="mb-2" role="alert">{{ __('Could not load IP details.') }}</p>
+            <a href="#">{{ __('Open IP details page') }}</a>
+        </template>
         {% if pagination %}<div class="mt-3">{{ pagination }}</div>{% endif %}
     {% else %}
         {% include '@theme/components/empty-state.twig' with {icon: 'users', title: __('List is empty'), description: ''} only %}

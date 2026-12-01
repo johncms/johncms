@@ -55,6 +55,8 @@ final class FileRequestRateLogTest extends TestCase
             ['10.0.0.2' => 1, '10.0.0.1' => 2],
             $log->recentUserAgentCounts(['10.0.0.1', '10.0.0.2', '10.0.0.9'])
         );
+        self::assertSame(['recent User-Agent', 'older User-Agent'], $log->recentUserAgents('10.0.0.1', 10));
+        self::assertSame([], $log->recentUserAgents('10.0.0.9', 10));
     }
 
     public function testUserAgentsAreCountedExactlyPerRequestedIp(): void
@@ -81,6 +83,23 @@ final class FileRequestRateLogTest extends TestCase
         self::assertSame(['10.0.0.1' => 2], $log->recentUserAgentCounts(['10.0.0.1']));
     }
 
+    public function testDetailsReturnTheTenMostRecentDistinctUserAgentsForTheAddress(): void
+    {
+        $log = $this->makeLog();
+        for ($i = 1; $i <= 12; $i++) {
+            $log->record('10.0.0.1', 'Browser ' . $i);
+        }
+        $log->record('10.0.0.2', 'Other address');
+        $log->record('10.0.0.1', 'Browser 4');
+        $log->record('10.0.0.1');
+
+        self::assertSame(
+            ['Browser 4', 'Browser 12', 'Browser 11', 'Browser 10', 'Browser 9', 'Browser 8', 'Browser 7', 'Browser 6', 'Browser 5', 'Browser 3'],
+            $this->makeLog()->recentUserAgents('10.0.0.1', 10)
+        );
+        self::assertSame([], $log->recentUserAgents('10.0.0.3', 10));
+    }
+
     public function testWritingReusesAnExpiredBucket(): void
     {
         $now = time();
@@ -90,10 +109,10 @@ final class FileRequestRateLogTest extends TestCase
 
         $this->makeLog()->record('10.0.0.1', 'recent');
 
-        $files = glob($this->cacheFile . '.*') ?: [];
+        $files = glob($this->cacheFile . '.[0-5]') ?: [];
         self::assertCount(6, $files);
         foreach ($files as $file) {
-            self::assertSame(25, filesize($file));
+            self::assertSame(31, filesize($file));
         }
         self::assertSame(['10.0.0.1' => 1], $this->makeLog()->recentUserAgentCounts(['10.0.0.1']));
     }
@@ -118,9 +137,14 @@ final class FileRequestRateLogTest extends TestCase
 
     private function seedEntry(string $ip, int $timestamp, string $agent): void
     {
+        $file = $this->cacheFile . '.' . (intdiv($timestamp, 60) % 6);
+        $textFile = $file . '.ua';
+        $offset = is_file($textFile) ? filesize($textFile) : 0;
+        file_put_contents($textFile, $agent, FILE_APPEND);
+        clearstatcache(true, $textFile);
         file_put_contents(
-            $this->cacheFile . '.' . (intdiv($timestamp, 60) % 6),
-            pack('LLCa16', ip2long($ip), $timestamp, 1, substr(hash('sha256', $agent, true), 0, 16)),
+            $file,
+            pack('LLCa16LS', ip2long($ip), $timestamp, 1, substr(hash('sha256', $agent, true), 0, 16), $offset, strlen($agent)),
             FILE_APPEND
         );
     }

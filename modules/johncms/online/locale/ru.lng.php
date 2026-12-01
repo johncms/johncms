@@ -35,6 +35,12 @@
       'Guest sessions and their distinct User-Agents per IP over 5 minutes.' => 'Гостевые сессии за 5 минут и число разных UA с каждого IP.',
       'Registered users active in the last 5 minutes.' => 'Зарегистрированные пользователи, активные за последние 5 минут.',
       'Page requests and distinct User-Agents over the last 5 minutes.' => 'Запросы к страницам и разные UA за последние 5 минут.',
+      'IP details' => 'Сведения об IP',
+      'Could not load IP details.' => 'Не удалось загрузить сведения об IP.',
+      'Open IP details page' => 'Открыть страницу сведений об IP',
+      'Recent User-Agents' => 'Последние User-Agent',
+      'No User-Agents recorded in the last 5 minutes.' => 'За последние 5 минут User-Agent не зафиксированы.',
+      'Whois lookup is unavailable. Try again later.' => 'Whois недоступен. Попробуйте позже.',
     ),
   ),
 );

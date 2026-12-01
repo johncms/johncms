@@ -149,3 +149,89 @@
     .site-ip-activity__whois { grid-area: 1 / 2; }
   }
 }
+
+.site-ip-details {
+  --bs-offcanvas-width: min(30rem, 100vw);
+  --bs-offcanvas-padding-x: 1.25rem;
+  --bs-offcanvas-bg: var(--bg-elev);
+  --bs-offcanvas-color: var(--fg);
+
+  .offcanvas-header { border-block-end: 1px solid var(--border); }
+  .offcanvas-title { font-size: 1.125rem; font-weight: 700; }
+}
+
+.site-ip-details__content {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.site-ip-details__address {
+  margin: 0;
+  padding: .625rem .75rem;
+  border-radius: .5rem;
+  background: var(--bg-inset);
+  font-weight: 600;
+}
+
+.site-ip-details__section + .site-ip-details__section {
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.site-ip-details__heading {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin: 0 0 .625rem;
+  font-size: .875rem;
+  font-weight: 700;
+
+  > .site-icon { flex-shrink: 0; color: var(--accent); }
+}
+
+.site-ip-details__facts {
+  display: grid;
+  gap: .375rem;
+  margin-block-end: .625rem;
+  font-size: .8125rem;
+}
+
+.site-ip-details__fact {
+  display: grid;
+  grid-template-columns: minmax(0, 7rem) minmax(0, 1fr);
+  gap: .625rem;
+  align-items: baseline;
+  overflow-wrap: anywhere;
+}
+
+.site-ip-details__status {
+  margin: 0;
+  color: var(--fg-muted);
+  font-size: .8125rem;
+}
+
+.site-ip-details__agents {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-ip-details__agent {
+  padding-block: .625rem;
+
+  & + & { border-block-start: 1px solid var(--border); }
+}
+
+.site-ip-details__agent-summary {
+  margin-block-end: .25rem;
+  font-size: .8125rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.site-ip-details__agent-text {
+  color: var(--fg-muted);
+  font-size: .75rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
