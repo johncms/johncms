@@ -11,11 +11,12 @@
             {title: __('Statistics'), url: profile ~ '/statistics/'},
             {title: __('Guestbook'), url: profile ~ '/guestbook', count: account.guestbookCount}
         ]|merge(account.extraRows)},
-        {title: __('My Mailbox'), icon: 'mail', rows: [
+        {title: __('My Mailbox'), icon: 'mail', rows: (account.chatEnabled ? [
+            {title: __('Mail'), url: '/mail/chat', count: account.inbox, recent: account.newMessages}
+        ] : [
             {title: __('Received'), url: '/mail/incoming', count: account.inbox, recent: account.newMessages},
-            {title: __('Sent'), url: '/mail/outgoing', count: account.outbox, recent: account.unreadSent},
-            {title: __('Files'), url: '/mail/files', count: account.files}
-        ]},
+            {title: __('Sent'), url: '/mail/outgoing', count: account.outbox, recent: account.unreadSent}
+        ])|merge([{title: __('Files'), url: '/mail/files', count: account.files}])},
         {title: __('Contacts'), icon: 'users', rows: [
             {title: __('Contacts'), url: '/mail/contacts', count: account.contacts},
             {title: __('Blocked'), url: '/mail/blocklist', count: account.blockedContacts}

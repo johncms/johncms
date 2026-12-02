@@ -37,6 +37,10 @@ final readonly class WriteController
 
     public function send(Request $request, int $id): ViewResponse
     {
+
+        if (config('mail')['chat_enabled'] ?? false) {
+            pageNotFound();
+        }
         $text = trim($this->editorContentNormalizer->trimEdgeEmptyBlocks($request->body('text', '')));
 
         $uploaded = $request->files->get('fail');
@@ -69,6 +73,10 @@ final readonly class WriteController
 
     public function conversation(int $id): ViewResponse
     {
+
+        if (config('mail')['chat_enabled'] ?? false) {
+            redirect('/mail/chat/' . $id);
+        }
         try {
             $pagination = $this->paginationFactory->create($this->getConversationUseCase->count($id));
 

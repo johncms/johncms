@@ -12,6 +12,9 @@ declare(strict_types=1);
 
 return [
     'mail' => [
+        'chat_enabled'     => false,
+        'attachment_limit' => 5 * 1024 * 1024,
+
         /*
          * The mailer DSN. When it is set, everything below is ignored.
          *

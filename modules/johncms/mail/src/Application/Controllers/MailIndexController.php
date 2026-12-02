@@ -8,6 +8,6 @@ final readonly class MailIndexController
 {
     public function __invoke(): void
     {
-        redirect('/mail/incoming');
+        redirect((config('mail')['chat_enabled'] ?? false) ? '/mail/chat' : '/mail/incoming');
     }
 }

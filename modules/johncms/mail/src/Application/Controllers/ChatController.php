@@ -73,13 +73,13 @@ final readonly class ChatController
         return new RedirectResponse('/mail/chat/' . $id, Response::HTTP_SEE_OTHER);
     }
 
-    public function download(int $id): StreamedResponse
+    public function download(int $id, bool $legacy = false): StreamedResponse
     {
         if (! (config('mail')['chat_enabled'] ?? false)) {
             pageNotFound();
         }
 
-        $file = $this->attachment->execute($id);
+        $file = $legacy ? $this->attachment->fromLegacy($id) : $this->attachment->execute($id);
         if ($file === null) {
             pageNotFound();
         }

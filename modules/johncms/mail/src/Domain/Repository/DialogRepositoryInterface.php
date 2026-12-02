@@ -18,6 +18,14 @@ interface DialogRepositoryInterface
 
     public function markRead(int $dialogId, int $userId, int $messageId): void;
 
+    /** @return array{dialogs: int, unread: int, files: int} */
+    public function counts(int $userId): array;
+
+    /** @return list<array<string, mixed>> */
+    public function attachments(int $userId, int $limit, int $offset): array;
+
+    public function visibleIdForLegacy(int $userId, int $legacyId): ?int;
+
     public function attachmentId(int $userId, int $messageId): ?int;
 
     public function countDownload(int $messageId): void;
@@ -29,6 +37,9 @@ interface DialogRepositoryInterface
     public function edit(int $userId, int $peerId, int $messageId, string $text): bool;
 
     public function deleteForEveryone(int $userId, int $peerId, int $messageId): bool;
+
+    /** @return list<int> */
+    public function removeFor(int $userId): array;
 
     public function clear(int $dialogId, int $userId): void;
 }

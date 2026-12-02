@@ -144,6 +144,42 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
             ->update(['last_read_message_id' => $messageId]);
     }
 
+    public function counts(int $userId): array
+    {
+        $summary = $this->visibleMessages($userId)
+            ->selectRaw('COUNT(DISTINCT message.dialog_id) AS dialogs')
+            ->selectRaw('SUM(CASE WHEN message.author_id != ? AND message.id > COALESCE(member.last_read_message_id, 0) AND message.deleted_at IS NULL THEN 1 ELSE 0 END) AS unread', [$userId])
+            ->selectRaw('SUM(CASE WHEN message.file_id IS NOT NULL AND message.deleted_at IS NULL THEN 1 ELSE 0 END) AS files')
+            ->first();
+
+        return [
+            'dialogs' => (int) ($summary->dialogs ?? 0),
+            'unread'  => (int) ($summary->unread ?? 0),
+            'files'   => (int) ($summary->files ?? 0),
+        ];
+    }
+
+    public function attachments(int $userId, int $limit, int $offset): array
+    {
+        return $this->visibleMessages($userId)
+            ->join('users as author', 'author.id', '=', 'message.author_id')
+            ->whereNotNull('message.file_id')
+            ->whereNull('message.deleted_at')
+            ->orderByDesc('message.id')
+            ->limit($limit)
+            ->offset($offset)
+            ->get(['message.id', 'message.file_id', 'message.author_id', 'message.download_count', 'author.name'])
+            ->map(static fn (object $row): array => (array) $row)
+            ->all();
+    }
+
+    public function visibleIdForLegacy(int $userId, int $legacyId): ?int
+    {
+        $id = $this->visibleMessages($userId)->where('message.legacy_id', $legacyId)->value('message.id');
+
+        return $id === null ? null : (int) $id;
+    }
+
     public function attachmentId(int $userId, int $messageId): ?int
     {
         $id = $this->visibleMessages($userId)
@@ -219,6 +255,21 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
 
             return $message !== null && $operation($message);
         }, 3);
+    }
+
+    public function removeFor(int $userId): array
+    {
+        $ids = Capsule::table('mail_dialogs')
+            ->where('first_user_id', $userId)
+            ->orWhere('second_user_id', $userId)
+            ->orderBy('id')
+            ->lockForUpdate()
+            ->pluck('id')
+            ->all();
+        $files = Capsule::table('mail_messages')->whereIn('dialog_id', $ids)->whereNotNull('file_id')->pluck('file_id');
+        Capsule::table('mail_dialogs')->whereIn('id', $ids)->delete();
+
+        return $files->map(static fn (mixed $id): int => (int) $id)->all();
     }
 
     public function clear(int $dialogId, int $userId): void

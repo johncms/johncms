@@ -18,7 +18,6 @@ use Johncms\Comments\Application\CommentsService;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploads;
 use Johncms\Storage\StorageException;
-use Johncms\Storage\StorageInterface;
 use Johncms\Storage\StorageRegistryInterface;
 use PDO;
 use Psr\Log\LoggerInterface;
@@ -30,6 +29,7 @@ class UserClean
      */
     private $db;
 
+    /** @param iterable<UserMailCleanupInterface> $mailCleanup */
     public function __construct(
         PDO $db,
         private CommentsService $comments,
@@ -38,6 +38,7 @@ class UserClean
         private TransactionManagerInterface $transactions,
         private CacheInterface $cache,
         private LoggerInterface $logger,
+        private iterable $mailCleanup = [],
     ) {
         $this->db = $db;
     }
@@ -115,16 +116,17 @@ class UserClean
      */
     public function removeMail(int $cleanId): void
     {
+        foreach ($this->mailCleanup as $cleanup) {
+            $cleanup->removeMail($cleanId);
+        }
+
         // Удаляем файлы юзера из почты
         $req = $this->db->query(
-            "SELECT * FROM `cms_mail` WHERE (`user_id` OR `from_id` = '" . $cleanId . "') AND `file_name` != ''"
+            "SELECT `file_name` FROM `cms_mail` WHERE (`user_id` = '" . $cleanId . "' OR `from_id` = '" . $cleanId . "') AND `file_name` != ''"
         );
 
-        if ($req->rowCount()) {
-            while ($res = $req->fetch()) {
-                // Удаляем файлы почты
-                di(StorageInterface::class)->delete('mail/' . basename((string) $res['file_name']));
-            }
+        foreach ($req->fetchAll(PDO::FETCH_COLUMN) as $filename) {
+            $this->disks->disk()->delete('mail/' . basename((string) $filename));
         }
 
         $this->db->exec("DELETE FROM `cms_mail` WHERE `user_id` = '" . $cleanId . "'");

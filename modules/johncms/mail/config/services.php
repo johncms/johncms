@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
+use Johncms\Modules\Mail\Application\UseCases\CleanupUserChatsUseCase;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\LegacyMailImportRepositoryInterface;
@@ -37,6 +38,8 @@ return static function (ContainerConfigurator $container): void {
     )
         ->autowire()
         ->autoconfigure();
+
+    $services->set(CleanupUserChatsUseCase::class)->autowire()->tag('johncms.user_mail_cleanup');
 
     $services->set(MailMessageRepositoryInterface::class, EloquentMailMessageRepository::class)->public();
     $services->set(ContactRepositoryInterface::class, EloquentContactRepository::class)->public();

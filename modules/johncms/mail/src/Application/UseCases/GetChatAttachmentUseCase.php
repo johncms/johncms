@@ -18,6 +18,13 @@ final readonly class GetChatAttachmentUseCase
     ) {
     }
 
+    public function fromLegacy(int $legacyId): ?StoredFileStream
+    {
+        $id = $this->dialogs->visibleIdForLegacy($this->currentUser->id(), $legacyId);
+
+        return $id === null ? null : $this->execute($id);
+    }
+
     public function execute(int $messageId): ?StoredFileStream
     {
         $fileId = $this->dialogs->attachmentId($this->currentUser->id(), $messageId);

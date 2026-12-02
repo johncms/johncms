@@ -8,16 +8,22 @@ use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Mail\Application\Exceptions\MessageNotFoundException;
 use Johncms\Modules\Mail\Application\UseCases\DownloadFileUseCase;
 use Symfony\Component\HttpFoundation\RedirectResponse;
+use Symfony\Component\HttpFoundation\StreamedResponse;
 
 final readonly class DownloadFileController
 {
     public function __construct(
         private DownloadFileUseCase $downloadFileUseCase,
+        private ChatController $chat,
     ) {
     }
 
-    public function __invoke(int $id): RedirectResponse|ViewResponse
+    public function __invoke(int $id): RedirectResponse|StreamedResponse|ViewResponse
     {
+        if (config('mail')['chat_enabled'] ?? false) {
+            return $this->chat->download(id: $id, legacy: true);
+        }
+
         try {
             $fileUrl = $this->downloadFileUseCase->execute($id);
         } catch (MessageNotFoundException) {

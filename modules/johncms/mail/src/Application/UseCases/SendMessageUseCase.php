@@ -127,7 +127,10 @@ final readonly class SendMessageUseCase
 
     public function chatFileLimit(): int
     {
-        return min(5 * 1024 * 1024, max(0, (int) (config('johncms')['flsz'] ?? 0)) * 1024);
+        $moduleLimit = max(0, (int) config('mail.attachment_limit', 5 * 1024 * 1024));
+        $siteLimit = max(0, (int) config('johncms.flsz', 0)) * 1024;
+
+        return min($moduleLimit, $siteLimit);
     }
 
     private function sendChat(int $authorId, int $recipientId, string $text, ?UploadedFileDTO $upload): void

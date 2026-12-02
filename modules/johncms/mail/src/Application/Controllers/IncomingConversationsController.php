@@ -23,6 +23,10 @@ final readonly class IncomingConversationsController
 
     public function __invoke(): ViewResponse
     {
+
+        if (config('mail')['chat_enabled'] ?? false) {
+            redirect('/mail/chat');
+        }
         $pagination = $this->paginationFactory->create($this->getIncomingConversationsUseCase->count());
 
         $redirectUrl = $this->paginationGuard->redirectUrl($pagination);

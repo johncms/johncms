@@ -20,6 +20,7 @@ final readonly class AccountDTO
         public int $files,
         public int $contacts,
         public int $blockedContacts,
+        public bool $chatEnabled,
     ) {
     }
 }

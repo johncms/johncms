@@ -21,6 +21,10 @@ final readonly class ClearConversationController
 
     public function confirm(int $id): ViewResponse
     {
+
+        if (config('mail')['chat_enabled'] ?? false) {
+            redirect('/mail/chat/' . $id);
+        }
         try {
             $context = $this->getClearConversationContextUseCase->execute($id);
         } catch (UserNotFoundException) {
@@ -50,6 +54,10 @@ final readonly class ClearConversationController
 
     public function clear(int $id): ViewResponse
     {
+
+        if (config('mail')['chat_enabled'] ?? false) {
+            pageNotFound();
+        }
         try {
             $this->clearConversationUseCase->execute($id);
         } catch (UserNotFoundException) {

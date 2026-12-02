@@ -120,6 +120,7 @@ use Johncms\Validator\SymfonyValidatorFactory;
 use Johncms\Validator\ValidatorInterface;
 use Symfony\Component\Validator\Validator\ValidatorInterface as SymfonyValidatorEngine;
 use Johncms\Utils\DateFormatterInterface;
+use Johncms\System\Users\UserClean;
 use Johncms\Users\IgnoreListChecker;
 use Johncms\Users\IgnoreListCheckerInterface;
 use Johncms\Users\ProfileLinks;
@@ -402,6 +403,8 @@ return static function (ContainerConfigurator $container): void {
     $services->set(CommentSubjects::class)
         ->arg('$tagged', tagged_iterator('johncms.comment_subject'));
     $services->set(FilePathLockInterface::class, LocalFilePathLock::class);
+    $services->set(UserClean::class)
+        ->arg('$mailCleanup', tagged_iterator('johncms.user_mail_cleanup'));
     $services->set(FileStore::class, FileStore::class);
     $services->set(LoggerInterface::class)->factory(service(LoggerFactory::class));
     // The request is not a service: a controller takes it as an action argument, and a service

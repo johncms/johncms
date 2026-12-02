@@ -9,6 +9,7 @@ use Johncms\Modules\Mail\Application\Exceptions\ContactNotFoundException;
 use Johncms\Modules\Mail\Application\Services\MailFileService;
 use Johncms\Modules\Mail\Domain\Models\MailMessage;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\MailMessageRepositoryInterface;
 
 final readonly class DeleteContactUseCase
@@ -18,6 +19,7 @@ final readonly class DeleteContactUseCase
         private MailMessageRepositoryInterface $mailMessageRepository,
         private MailFileService $mailFileService,
         private CurrentUser $currentUser,
+        private DialogRepositoryInterface $dialogs,
     ) {
     }
 
@@ -26,6 +28,17 @@ final readonly class DeleteContactUseCase
         $contact = $this->contactRepository->findContact($this->currentUser->id(), $contactId);
         if ($contact === null) {
             throw new ContactNotFoundException();
+        }
+
+        if (config('mail')['chat_enabled'] ?? false) {
+            $userId = $this->currentUser->id();
+            $dialogId = $this->dialogs->dialogIdFor($userId, $contactId);
+            if ($dialogId !== null) {
+                $this->dialogs->clear($dialogId, $userId);
+            }
+            $this->contactRepository->removeContact($userId, $contactId);
+
+            return;
         }
 
         // Get all messages between users

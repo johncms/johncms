@@ -6,6 +6,7 @@ namespace Johncms\Modules\Profile\Application\UseCases;
 
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\MailMessageRepositoryInterface;
 use Johncms\Modules\Profile\Application\DTO\AccountDTO;
 use Johncms\View\Profile\AccountRowProviderInterface;
@@ -18,6 +19,7 @@ final readonly class GetAccountUseCase
         private MailMessageRepositoryInterface $mailRepository,
         private ContactRepositoryInterface $contactRepository,
         private CurrentUser $currentUser,
+        private DialogRepositoryInterface $dialogs,
     ) {
     }
 
@@ -33,17 +35,21 @@ final readonly class GetAccountUseCase
             }
         }
 
+        $chat = (bool) (config('mail')['chat_enabled'] ?? false);
+        $counts = $chat ? $this->dialogs->counts($userId) : null;
+
         return new AccountDTO(
             userId: $userId,
             extraRows: $extraRows,
             guestbookCount: $this->currentUser->user()->comm_count,
-            inbox: $this->mailRepository->countInbox($userId),
-            newMessages: $this->mailRepository->countNewInbox($userId),
-            outbox: $this->mailRepository->countOutbox($userId),
-            unreadSent: $this->mailRepository->countNewOutbox($userId),
-            files: $this->mailRepository->countAttachedFiles($userId),
+            inbox: $counts['dialogs'] ?? $this->mailRepository->countInbox($userId),
+            newMessages: $counts['unread'] ?? $this->mailRepository->countNewInbox($userId),
+            outbox: $chat ? 0 : $this->mailRepository->countOutbox($userId),
+            unreadSent: $chat ? 0 : $this->mailRepository->countNewOutbox($userId),
+            files: $counts['files'] ?? $this->mailRepository->countAttachedFiles($userId),
             contacts: $this->contactRepository->countContacts($userId),
             blockedContacts: $this->contactRepository->countBlocked($userId),
+            chatEnabled: $chat,
         );
     }
 }

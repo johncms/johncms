@@ -21,6 +21,10 @@ final readonly class DeleteMessageController
 
     public function confirm(int $id): ViewResponse
     {
+
+        if (config('mail')['chat_enabled'] ?? false) {
+            redirect('/mail/chat');
+        }
         try {
             $context = $this->getDeleteMessageContextUseCase->execute($id);
         } catch (MessageNotFoundException $e) {
@@ -50,6 +54,10 @@ final readonly class DeleteMessageController
 
     public function delete(int $id): ViewResponse
     {
+
+        if (config('mail')['chat_enabled'] ?? false) {
+            pageNotFound();
+        }
         try {
             $this->deleteMessageUseCase->execute($id);
         } catch (MessageNotFoundException $e) {
