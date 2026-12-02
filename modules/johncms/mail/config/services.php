@@ -5,8 +5,10 @@ declare(strict_types=1);
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\MailMessageRepositoryInterface;
 use Johncms\Modules\Mail\Infrastructure\Persistence\Repository\EloquentContactRepository;
+use Johncms\Modules\Mail\Infrastructure\Persistence\Repository\EloquentDialogRepository;
 use Johncms\Modules\Mail\Infrastructure\Persistence\Repository\EloquentMailMessageRepository;
 
 return static function (ContainerConfigurator $container): void {
@@ -36,4 +38,5 @@ return static function (ContainerConfigurator $container): void {
 
     $services->set(MailMessageRepositoryInterface::class, EloquentMailMessageRepository::class)->public();
     $services->set(ContactRepositoryInterface::class, EloquentContactRepository::class)->public();
+    $services->set(DialogRepositoryInterface::class, EloquentDialogRepository::class)->public();
 };
