@@ -1,5 +1,7 @@
 # Switch from legacy mail to conversations
 
+Fresh installations open conversations from the start. The following steps apply to upgrades.
+
 Rehearse the switch on a copy of the database and upload files. Record the import duration and the
 report, and inspect dialogs from both participant accounts before scheduling the live maintenance
 window.
@@ -18,11 +20,14 @@ window.
 4. Compare visible history, unread counts, and attachments for both participants on the
    rehearsal site. A previously hidden letter stays hidden from its owner. The last formerly
    read incoming letter sets the boundary for all older incoming letters in that dialog.
-5. Move the old `public/upload/mail/` directory outside the document root and retain it with
-   the backup. If that path is served through an alias, CDN, or object storage, deny public
-   requests and purge cached copies there as well. Verify an old direct URL returns 403 or 404
-   without a session. Keep the new mail disk private, without a public URL and with
-   `generic_download` disabled.
+5. Deny HTTP access to `/upload/mail/` and move the old `public/upload/mail/` directory
+   outside the document root. Retain it with the backup. For Nginx, add
+   `location ^~ /upload/mail/ { return 404; }` to the site server block. For Apache with
+   mod_rewrite, add `RewriteRule ^upload/mail(?:/|$) - [R=404,L]` before the front
+   controller rule in `public/.htaccess`. Apply the denial and purge cached copies on any
+   CDN or object storage that also served that directory. Verify that a direct legacy URL
+   returns 403 or 404 without a session. Keep the new mail disk private, without a public URL
+   and with `generic_download` disabled.
 6. Set `mail.chat_enabled` to `true` in `config/autoload/mail.local.php`. Verify the list, a
    profile link, notification count, two-way history, and an imported download using test
    accounts. Reopen traffic after those checks pass.

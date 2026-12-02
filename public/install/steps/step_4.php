@@ -82,6 +82,11 @@ if ($request->getMethod() === 'POST') {
         ];
         $configFile = "<?php\n\n" . 'return ' . var_export($system_settings, true) . ";\n";
 
+        $mailConfig = CONFIG_PATH . 'autoload/mail-chat.local.php';
+        if (! is_file($mailConfig) && file_put_contents($mailConfig, "<?php\n\nreturn ['mail' => ['chat_enabled' => true]];\n") === false) {
+            throw new RuntimeException('Cannot write the personal mail configuration.');
+        }
+
         if (file_put_contents(CONFIG_PATH . 'autoload/system.local.php', $configFile)) {
             // The built-in roles, from the same seeder the upgrade command uses, so a fresh
             // installation and an upgraded one cannot end up with different sets.
