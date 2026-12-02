@@ -54,3 +54,9 @@
 // Runtime component colors follow the public palette in every scheme.
 @import "theme-components";
 @import "dark";
+
+.site-mail-composer {
+  position: sticky;
+  inset-block-end: 0;
+  z-index: 1;
+}

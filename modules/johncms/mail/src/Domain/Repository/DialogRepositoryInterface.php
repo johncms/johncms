@@ -12,6 +12,8 @@ interface DialogRepositoryInterface
     /** @return list<array<string, mixed>> */
     public function history(int $userId, int $peerId, int $before, int $from): array;
 
+    public function latestVisible(int $userId, int $peerId): ?int;
+
     public function firstUnread(int $userId, int $peerId): ?int;
 
     public function append(int $authorId, int $recipientId, string $text, int $sentAt, ?int $fileId = null): int;

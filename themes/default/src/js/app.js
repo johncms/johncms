@@ -76,3 +76,7 @@ document.querySelectorAll('.vue_app').forEach(function (el) {
 
     app.mount(el);
 });
+
+if (document.querySelector('[data-mail-chat]')) {
+    import('./mail-chat');
+}

@@ -23,6 +23,34 @@ final readonly class GetChatUseCase
     ) {
     }
 
+    public function markSeen(int $peerId, int $messageId): void
+    {
+        $userId = $this->currentUser->id();
+        $dialogId = $this->dialogs->dialogIdFor($userId, $peerId);
+        if ($dialogId !== null) {
+            $this->dialogs->markRead($dialogId, $userId, $messageId);
+        }
+    }
+
+    /** @return list<array{id: int, name: string}> */
+    public function findRecipients(string $search): array
+    {
+        if (trim($search) === '') {
+            return [];
+        }
+
+        $prefix = strtr(mb_substr(trim($search), 0, 50), ['!' => '!!', '%' => '!%', '_' => '!_']);
+
+        return User::query()->where('id', '!=', $this->currentUser->id())
+            ->whereRaw("name LIKE ? ESCAPE '!'", [$prefix . '%'])
+            ->orderBy('name')
+            ->orderBy('id')
+            ->limit(20)
+            ->get(['id', 'name'])
+            ->map(static fn (object $user): array => ['id' => (int) $user->id, 'name' => (string) $user->name])
+            ->all();
+    }
+
     /** @return array<string, mixed> */
     public function execute(int $peerId, int $before, int $from, int $page): array
     {
@@ -40,9 +68,10 @@ final readonly class GetChatUseCase
             $newer = $before;
         }
 
+        $lastIncoming = null;
         foreach (array_reverse($messages) as $row) {
             if ((int) $row['author_id'] !== $userId && $row['deleted_at'] === null) {
-                $this->dialogs->markRead((int) $row['dialog_id'], $userId, (int) $row['id']);
+                $lastIncoming = (int) $row['id'];
                 break;
             }
         }
@@ -82,6 +111,9 @@ final readonly class GetChatUseCase
             'messages' => $messages,
             'older'    => $older,
             'newer'    => $newer,
+            'last_incoming' => $lastIncoming,
+            'from' => $from,
+            'latest' => $peer === null ? null : $this->dialogs->latestVisible($userId, $peer->id),
         ];
     }
 }

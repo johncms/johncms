@@ -32,4 +32,50 @@ final class ChatPageTest extends FunctionalTestCase
             self::assertStringNotContainsString('A private hello', (string) $response->getContent());
         });
     }
+
+    public function testUpdatesAdvanceReadStateAndReturnEditsToAnOpenChat(): void
+    {
+        $alice = FunctionalUserFactory::create();
+        $bob = FunctionalUserFactory::create();
+        $dialogs = di(DialogRepositoryInterface::class);
+        $message = $dialogs->append($alice->id, $bob->id, 'A private hello', time());
+
+        $this->withConfig(['mail' => ['chat_enabled' => true]], function () use ($alice, $bob, $dialogs, $message): void {
+            $bobCookies = $this->actingAs($bob);
+            $url = '/mail/chat/' . $alice->id;
+            $this->handleRequest($url, cookies: $bobCookies);
+            self::assertSame($message, $dialogs->firstUnread($bob->id, $alice->id));
+
+            $poll = fn (array $data) => $this->handleRequest(
+                $url . '/updates?from=-1',
+                'POST',
+                $this->withCsrfToken($data),
+                cookies: $bobCookies,
+                catch: false,
+            );
+            $seen = $poll(['seen' => (string) $message]);
+            self::assertSame(200, $seen->getStatusCode());
+            $snapshot = json_decode((string) $seen->getContent(), true);
+            self::assertNull($dialogs->firstUnread($bob->id, $alice->id));
+            self::assertSame(204, $poll(['cursor' => $snapshot['cursor']])->getStatusCode());
+
+            self::assertFalse($dialogs->edit($bob->id, $alice->id, $message, 'Edited by another user'));
+            self::assertTrue($dialogs->edit($alice->id, $bob->id, $message, 'Second version'));
+            $edit = $poll(['cursor' => $snapshot['cursor']]);
+            self::assertSame(200, $edit->getStatusCode());
+            self::assertStringContainsString('Second version', (string) $edit->getContent());
+            self::assertNull($dialogs->firstUnread($bob->id, $alice->id));
+
+            self::assertTrue($dialogs->deleteForEveryone($alice->id, $bob->id, $message));
+            $deleted = $poll(['cursor' => $snapshot['cursor']]);
+            self::assertStringNotContainsString('Second version', (string) $deleted->getContent());
+
+            $past = $dialogs->append($alice->id, $bob->id, 'Too old to edit', time() - 86401);
+            self::assertFalse($dialogs->edit($alice->id, $bob->id, $past, 'Replacement'));
+            self::assertFalse($dialogs->deleteForEveryone($alice->id, $bob->id, $past));
+
+            $this->handleRequest($url . '/seen/' . $past, server: ['HTTP_SEC_FETCH_SITE' => 'same-origin'], cookies: $bobCookies);
+            self::assertNull($dialogs->firstUnread($bob->id, $alice->id));
+        });
+    }
 }
