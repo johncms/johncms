@@ -2,6 +2,7 @@
     A topic in a listing. The title stretches over the row; the count of posts leads to the last
     page and, with the buttons of a moderator over a hidden topic, stays above the stretched link.
 
+    @var title_url string Optional destination for the title link.
     @var topic \Johncms\Modules\Forum\Application\DTO\ForumTopicRowDTO
 #}
 {% set icon = topic.deleted ? 'trash-2' : (topic.closed ? 'lock-keyhole' : (topic.hasPoll ? 'chart-column' : (topic.pinned ? 'pin' : 'message-square'))) %}
@@ -9,7 +10,7 @@
     <span class="site-forum-topic__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: icon, size: 14} only %}</span>
     <div class="site-forum-topic__main">
         <h2 class="site-forum-topic__titleline">
-            <a class="site-forum-topic__title stretched-link" href="{{ topic.url }}">{{ topic.name }}</a>
+            <a class="site-forum-topic__title stretched-link" href="{{ title_url ?? topic.url }}">{{ topic.name }}</a>
             <a class="site-forum-topic__count{{ topic.unread ? ' site-forum-topic__count--unread' }}" href="{{ topic.lastPageUrl }}"
                title="{{ topic.unread ? __('New posts — to the last page') : __('To the last page') }}">{{ topic.posts|format_number }}</a>
             {% if topic.pinned %}<span class="site-forum-badge site-forum-badge--accent">{{ __('Pinned') }}</span>{% endif %}

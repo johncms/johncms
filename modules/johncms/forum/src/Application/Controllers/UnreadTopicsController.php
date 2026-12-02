@@ -63,6 +63,7 @@ final readonly class UnreadTopicsController
                 'empty_message'       => __('The list is empty'),
                 'topics'              => $result->topics,
                 'total'               => $result->total,
+                'open_last_page'     => true,
                 'show_period'         => false,
                 'period_action'       => '/forum/topics-period/',
                 'mark_as_read_action' => $result->total > 0 ? '/forum/unread/mark-read/' : '',

@@ -64,6 +64,7 @@ final readonly class TopicsPeriodController
                 'empty_message'       => __('There is nothing new in this forum for selected period'),
                 'topics'              => $result->topics,
                 'total'               => $result->total,
+                'open_last_page'     => false,
                 'show_period'         => true,
                 'period_action'       => '/forum/topics-period/',
                 'mark_as_read_action' => '',

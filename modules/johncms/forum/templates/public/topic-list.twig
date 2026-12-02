@@ -6,6 +6,7 @@
     @var total               int
     @var pagination          \Twig\Markup Null when everything fits on one page.
     @var empty_message       string
+    @var open_last_page     bool   Open the last page when following a topic title.
     @var show_period         bool   Show the form that asks for a period.
     @var period_action       string
     @var period              int    Hours of the period shown; 0 when the page is not about a period.
@@ -50,7 +51,7 @@
         {% if topics %}
             <div class="site-forum__rows" id="forum-topics">
                 {% for topic in topics %}
-                    {% include '@forum/public/components/topic-row.twig' with {topic: topic} only %}
+                    {% include '@forum/public/components/topic-row.twig' with {topic: topic, title_url: open_last_page ? topic.lastPageUrl : topic.url} only %}
                 {% endfor %}
             </div>
             {% if pagination %}<div class="site-forum__pagination">{{ pagination }}</div>{% endif %}
