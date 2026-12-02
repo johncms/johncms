@@ -54,6 +54,7 @@
 
   &__main { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .875rem; }
   &__icon {
+    align-self: start;
     display: grid;
     place-items: center;
     inline-size: 2.375rem;

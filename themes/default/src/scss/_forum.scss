@@ -47,6 +47,7 @@
   }
   &__head:has(.stretched-link:focus-visible) { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: inherit; }
   &__icon {
+    align-self: start;
     display: grid;
     place-items: center;
     inline-size: 2.25rem;
