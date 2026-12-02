@@ -1,0 +1,75 @@
+{% extends '@theme/layouts/default.twig' %}
+
+{% block content %}
+    <div class="row g-3">
+        <aside class="col-lg-4 {{ peer ? 'd-none d-lg-block' : '' }}" aria-label="{{ __('Mail') }}">
+            <nav class="d-flex flex-wrap gap-3 mb-3">
+                <a href="/mail/contacts">{{ __('Contacts') }}</a>
+                <a href="/mail/blocklist">{{ __('Blacklist') }}</a>
+                <a href="/mail/files">{{ __('Attached files') }}</a>
+            </nav>
+            <div class="list-group">
+                {% for dialog in dialogs %}
+                    <a href="/mail/chat/{{ dialog.id }}" class="list-group-item list-group-item-action"
+                       {% if peer and peer.id == dialog.id %}aria-current="page"{% endif %}>
+                        <span class="d-flex align-items-center gap-2">
+                            <img src="{{ avatar(dialog.id) }}" width="36" height="36" class="rounded-circle" alt="">
+                            <span class="flex-grow-1 text-truncate">
+                                <strong>{{ dialog.name }}</strong>
+                                <span class="d-block text-truncate small">{{ dialog.preview }}</span>
+                            </span>
+                            <span class="text-body-secondary small">{{ dialog.date }}</span>
+                            {% if dialog.unread %}
+                                <span class="badge text-bg-primary">{{ dialog.unread }}</span>
+                            {% endif %}
+                        </span>
+                    </a>
+                {% else %}
+                    <p>{{ __('The list is empty') }}</p>
+                {% endfor %}
+            </div>
+            {% if page > 1 %}
+                <a href="?page={{ page - 1 }}">{{ __('Previous') }}</a>
+            {% endif %}
+            {% if dialogs|length == 30 %}
+                <a href="?page={{ page + 1 }}">{{ __('Next') }}</a>
+            {% endif %}
+        </aside>
+
+        {% if peer %}
+            <section class="col-lg-8" aria-label="{{ peer.name }}">
+                <a href="/mail/chat" class="d-lg-none">{{ __('Back') }}</a>
+                <h2 class="h5 text-break">{{ peer.name }}</h2>
+                {% if older %}
+                    <a href="?before={{ older }}">{{ __('Previous') }}</a>
+                {% endif %}
+                <div class="d-flex flex-column gap-2 my-3">
+                    {% for message in messages %}
+                        <article id="mail-message-{{ message.id }}"
+                                 class="border rounded-3 p-2 text-break {{ message.mine ? 'align-self-end bg-body-tertiary' : 'align-self-start' }}">
+                            {% if message.body %}
+                                {{ message.body }}
+                            {% endif %}
+                            <div class="small text-body-secondary">
+                                {{ message.date }}
+                                {% if message.read %} · {{ __('Read') }}{% endif %}
+                            </div>
+                        </article>
+                    {% endfor %}
+                </div>
+                {% if newer %}
+                    <a href="?from={{ newer }}" class="d-inline-block mb-3">{{ __('Next') }}</a>
+                {% endif %}
+                <form id="mail-latest" action="/mail/chat/{{ peer.id }}" method="post">
+                    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                    {% if error %}
+                        <p class="alert alert-danger" role="alert">{{ error }}</p>
+                    {% endif %}
+                    <label class="form-label" for="mail-text">{{ __('Message') }}</label>
+                    <textarea name="text" id="mail-text" class="form-control mb-2" rows="3" required>{{ text }}</textarea>
+                    <button class="btn btn-primary" type="submit">{{ __('Send') }}</button>
+                </form>
+            </section>
+        {% endif %}
+    </div>
+{% endblock %}

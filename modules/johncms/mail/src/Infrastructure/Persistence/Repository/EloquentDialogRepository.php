@@ -6,11 +6,87 @@ namespace Johncms\Modules\Mail\Infrastructure\Persistence\Repository;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Illuminate\Database\Query\Builder;
+use Illuminate\Database\Query\JoinClause;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use RuntimeException;
 
 final class EloquentDialogRepository implements DialogRepositoryInterface
 {
+    public function listFor(int $userId, int $page): array
+    {
+        $visible = $this->visibleMessages($userId)
+            ->selectRaw('MAX(message.id)')
+            ->whereColumn('member.dialog_id', 'dialog.id');
+        $unread = $this->visibleMessages($userId)
+            ->selectRaw('COUNT(*)')
+            ->whereColumn('member.dialog_id', 'dialog.id')
+            ->where('message.author_id', '!=', $userId)
+            ->whereNull('message.deleted_at')
+            ->whereRaw('message.id > COALESCE(member.last_read_message_id, 0)');
+
+        return Capsule::table('mail_dialogs as dialog')
+            ->join('mail_messages as latest', 'latest.dialog_id', '=', 'dialog.id')
+            ->join('users as peer', static function (JoinClause $join) use ($userId): void {
+                $join->whereRaw('peer.id = CASE WHEN dialog.first_user_id = ? THEN dialog.second_user_id ELSE dialog.first_user_id END', [$userId]);
+            })
+            ->where('latest.id', '=', $visible)
+            ->select(['peer.id', 'peer.name', 'latest.text', 'latest.deleted_at', 'latest.sent_at'])
+            ->selectSub($unread, 'unread')
+            ->orderByDesc('latest.id')
+            ->forPage($page, 30)
+            ->get()
+            ->map(static fn (object $row): array => (array) $row)
+            ->all();
+    }
+
+    public function history(int $userId, int $peerId, int $before, int $from): array
+    {
+        return $this->between($userId, $peerId)
+            ->join('mail_dialog_members as peer', static function (JoinClause $join) use ($peerId): void {
+                $join->on('peer.dialog_id', '=', 'dialog.id')->where('peer.user_id', $peerId);
+            })
+            ->when($before > 0, static fn (Builder $query): Builder => $query->where('message.id', '<', $before))
+            ->when($from > 0, static fn (Builder $query): Builder => $query->where('message.id', '>=', $from))
+            ->orderBy('message.id', $from > 0 ? 'asc' : 'desc')
+            ->limit(31)
+            ->get(['message.*', 'peer.last_read_message_id as peer_read_id'])
+            ->map(static fn (object $row): array => (array) $row)
+            ->all();
+    }
+
+    public function firstUnread(int $userId, int $peerId): ?int
+    {
+        $id = $this->between($userId, $peerId)
+            ->where('message.author_id', '!=', $userId)
+            ->whereNull('message.deleted_at')
+            ->whereRaw('message.id > COALESCE(member.last_read_message_id, 0)')
+            ->min('message.id');
+
+        return $id === null ? null : (int) $id;
+    }
+
+    private function between(int $userId, int $peerId): Builder
+    {
+        return $this->visibleMessages($userId)
+            ->join('mail_dialogs as dialog', 'dialog.id', '=', 'message.dialog_id')
+            ->where('dialog.first_user_id', min($userId, $peerId))
+            ->where('dialog.second_user_id', max($userId, $peerId));
+    }
+
+    private function visibleMessages(int $userId): Builder
+    {
+        return Capsule::table('mail_messages as message')
+            ->join('mail_dialog_members as member', 'member.dialog_id', '=', 'message.dialog_id')
+            ->where('member.user_id', $userId)
+            ->whereRaw('message.id > COALESCE(member.cleared_through_message_id, 0)')
+            ->whereNotExists(static function (Builder $query) use ($userId): void {
+                $query->select('hidden.message_id')
+                    ->from('mail_hidden_messages as hidden')
+                    ->whereColumn('hidden.message_id', 'message.id')
+                    ->where('hidden.user_id', $userId);
+            });
+    }
+
     public function append(int $authorId, int $recipientId, string $text, int $sentAt, ?int $fileId = null): int
     {
         $pair = [

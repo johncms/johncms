@@ -5,6 +5,7 @@ declare(strict_types=1);
 use Johncms\Modules\Mail\Application\Controllers\AddContactController;
 use Johncms\Modules\Mail\Application\Controllers\BlocklistIndexController;
 use Johncms\Modules\Mail\Application\Controllers\BlockUserController;
+use Johncms\Modules\Mail\Application\Controllers\ChatController;
 use Johncms\Modules\Mail\Application\Controllers\ClearConversationController;
 use Johncms\Modules\Mail\Application\Controllers\ContactController;
 use Johncms\Modules\Mail\Application\Controllers\DeleteContactController;
@@ -22,6 +23,9 @@ use Johncms\Router\RouteCollection;
 return static function (RouteCollection $router): void {
     // All routes require an authenticated user
     $mailGroup = $router->group('', function (RouteCollection $r): void {
+        $r->get('/mail/chat', [ChatController::class, 'index'])->name('mail.chat');
+        $r->get('/mail/chat/{id:number}', [ChatController::class, 'index'])->name('mail.chat.view');
+        $r->post('/mail/chat/{id:number}', [ChatController::class, 'send'])->name('mail.chat.send');
         $r->get('/mail', MailIndexController::class)->name('mail.index');
         $r->get('/mail/contacts', ContactController::class)->name('mail.contacts');
         $r->get('/mail/incoming', IncomingConversationsController::class)->name('mail.incoming');

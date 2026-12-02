@@ -13,6 +13,7 @@ use Johncms\Modules\Mail\Application\Exceptions\SendMessageException;
 use Johncms\Modules\Mail\Application\Services\MailFileService;
 use Johncms\Modules\Mail\Domain\Models\MailMessage;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\MailMessageRepositoryInterface;
 use Johncms\Security\AntifloodCheckerInterface;
 use Johncms\Users\User;
@@ -26,10 +27,11 @@ final readonly class SendMessageUseCase
         private MailFileService $mailFileService,
         private AntifloodCheckerInterface $antifloodChecker,
         private CurrentUser $currentUser,
+        private DialogRepositoryInterface $dialogRepository,
     ) {
     }
 
-    public function execute(SendMessageCommand $command): void
+    public function execute(SendMessageCommand $command, bool $chat = false): void
     {
         $me = $this->currentUser->id();
         $recipientId = $command->recipientId;
@@ -70,11 +72,14 @@ final readonly class SendMessageUseCase
 
         $fileName = '';
         $fileSize = 0;
+        if ($chat && $command->file !== null) {
+            throw new SendMessageException(__('Error uploading file'));
+        }
         if ($command->file !== null) {
             [$fileName, $fileSize] = $this->validateFile($command->file);
         }
 
-        $lastMessage = $this->mailMessageRepository->getLastMessageBetween($me, $recipientId);
+        $lastMessage = $chat ? null : $this->mailMessageRepository->getLastMessageBetween($me, $recipientId);
         if ($lastMessage !== null && $lastMessage->text === $text) {
             throw new SendMessageException(__('Message already exists'));
         }
@@ -91,15 +96,19 @@ final readonly class SendMessageUseCase
 
         $now = time();
 
-        $message = new MailMessage([
-            'user_id'   => $me,
-            'from_id'   => $recipientId,
-            'text'      => $text,
-            'time'      => $now,
-            'file_name' => $fileName,
-            'size'      => $fileSize,
-        ]);
-        $this->mailMessageRepository->save($message);
+        if ($chat) {
+            $this->dialogRepository->append($me, $recipientId, $text, $now);
+        } else {
+            $message = new MailMessage([
+                'user_id'   => $me,
+                'from_id'   => $recipientId,
+                'text'      => $text,
+                'time'      => $now,
+                'file_name' => $fileName,
+                'size'      => $fileSize,
+            ]);
+            $this->mailMessageRepository->save($message);
+        }
 
         $this->currentUser->user()->update(['lastpost' => $now]);
 
