@@ -4,7 +4,7 @@
     <div class="row g-3" data-mail-chat
          data-updates="{{ peer ? '/mail/chat/' ~ peer.id ~ '/updates' : '/mail/chat/updates' }}"
          data-csrf-token="{{ app.csrf_token }}" data-from="{{ from }}" data-latest="{{ latest }}" data-send-error="{{ __('Error sending message') }}">
-        <aside class="col-lg-4 {{ peer ? 'd-none d-lg-block' : '' }}" aria-label="{{ __('Mail') }}">
+        <aside class="col-lg-4 site-mail-sidebar {{ peer ? 'd-none d-lg-block' : '' }}" aria-label="{{ __('Mail') }}">
             <nav class="d-flex flex-wrap gap-3 mb-3">
                 <a href="/mail/contacts">{{ __('Contacts') }}</a>
                 <a href="/mail/blocklist">{{ __('Blacklist') }}</a>
@@ -12,7 +12,7 @@
             </nav>
             {% if not peer %}
                 <form action="/mail/chat" class="mb-3" role="search">
-                    <label class="form-label" for="mail-recipient">{{ __('New message') }}</label>
+                    <label class="form-label" for="mail-recipient">{{ __('Write') }}</label>
                     <div class="input-group">
                         <input class="form-control" id="mail-recipient" name="recipient" value="{{ search }}"
                                placeholder="{{ __('To Whom') }}" required maxlength="50">
@@ -42,11 +42,13 @@
 
         {% if peer %}
             <section class="col-lg-8" aria-label="{{ peer.name }}">
-                <a href="/mail/chat" class="d-lg-none" data-mail-back>{{ __('Back') }}</a>
-                <div class="d-flex flex-wrap justify-content-between gap-2">
-                    <h2 class="h5 text-break"><a href="/profile/{{ peer.id }}">{{ peer.name }}</a></h2>
-                    <a href="/mail/block/{{ peer.id }}">{{ __('Blacklist') }}</a>
-                </div>
+                <header class="site-mail-header bg-body border-bottom pb-2">
+                    <a href="/mail/chat" class="d-lg-none" data-mail-back>{{ __('Back') }}</a>
+                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+                        <h2 class="h5 text-break mb-0"><a href="/profile/{{ peer.id }}">{{ peer.name }}</a></h2>
+                        <a href="/mail/block/{{ peer.id }}">{{ __('Blacklist') }}</a>
+                    </div>
+                </header>
                 <a href="?before={{ older }}" data-mail-older {% if not older %}hidden{% endif %}>{{ __('Previous') }}</a>
                 <div class="d-flex flex-column gap-2 my-3" data-mail-messages>
                     {% include '@mail/public/components/chat-messages.twig' with {messages: messages, peer: peer} only %}
@@ -54,29 +56,33 @@
                 {% if last_incoming %}
                     <noscript><img src="/mail/chat/{{ peer.id }}/seen/{{ last_incoming }}" alt="" width="1" height="1" hidden></noscript>
                 {% endif %}
-                <a href="?from=-1#mail-latest" data-mail-latest class="btn btn-sm btn-outline-primary" {% if not newer %}hidden{% endif %}>{{ __('Go to the latest message') }}</a>
                 <a href="?from={{ newer }}" data-mail-newer {% if not newer %}hidden{% endif %}>{{ __('Next') }}</a>
-                {% if messages %}
-                    <details class="mb-3">
-                        <summary>{{ __('Clear messages') }}</summary>
-                        <form action="/mail/chat/{{ peer.id }}/change" method="post" class="mt-2">
-                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                            <p>{{ __('Only you will lose access to the previous messages.') }}</p>
-                            <button class="btn btn-sm btn-outline-danger" name="action" value="clear">{{ __('Clear messages') }}</button>
-                        </form>
-                    </details>
-                {% endif %}
+                <details class="mb-3" data-mail-clear {% if not messages %}hidden{% endif %}>
+                    <summary>{{ __('Clear messages') }}</summary>
+                    <form action="/mail/chat/{{ peer.id }}/change" method="post" class="mt-2">
+                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                        <p>{{ __('Only you will lose access to the previous messages.') }}</p>
+                        <button class="btn btn-sm btn-outline-danger" name="action" value="clear">{{ __('Clear messages') }}</button>
+                    </form>
+                </details>
                 <form id="mail-latest" class="site-mail-composer border rounded-3 bg-body p-3" action="/mail/chat/{{ peer.id }}" method="post" enctype="multipart/form-data">
                     <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                    <a href="?from=-1&read_latest=1#mail-latest" data-mail-latest class="btn btn-sm btn-outline-primary" {% if not newer %}hidden{% endif %}>{{ __('Go to the latest message') }}</a>
                     <p class="alert alert-danger" role="alert" data-mail-error {% if not error %}hidden{% endif %}>{{ error }}</p>
-                    <label class="form-label" for="mail-text">{{ __('Message') }}</label>
-                    <textarea name="text" id="mail-text" class="form-control mb-2" rows="3" required>{{ text }}</textarea>
-                    {% if file_limit > 0 %}
-                        <label for="mail-attachment" class="form-label">{{ __('Choose file') }}</label>
-                        <input type="file" id="mail-attachment" name="attachment" class="form-control" aria-describedby="mail-file-limit">
-                        <p id="mail-file-limit" class="form-text">{{ __('Maximum file size') }} {{ file_limit / 1024 }} KiB</p>
-                    {% endif %}
-                    <button class="btn btn-primary" type="submit">{{ __('Send') }}</button>
+                    <label class="visually-hidden" for="mail-text">{{ __('Message') }}</label>
+                    <textarea name="text" id="mail-text" class="form-control mb-2" rows="2" required
+                              placeholder="{{ __('Message') }}">{{ text }}</textarea>
+                    <div class="d-flex align-items-start gap-2">
+                        {% if file_limit > 0 %}
+                            <div class="site-mail-upload flex-grow-1">
+                                <label for="mail-attachment" class="visually-hidden">{{ __('Choose file') }}</label>
+                                <input type="file" id="mail-attachment" name="attachment" class="form-control form-control-sm"
+                                       aria-describedby="mail-file-limit">
+                                <p id="mail-file-limit" class="form-text mb-0">{{ __('Maximum file size') }} {{ file_limit / 1024 }} KiB</p>
+                            </div>
+                        {% endif %}
+                        <button class="btn btn-primary btn-sm ms-auto" type="submit">{{ __('Send') }}</button>
+                    </div>
                 </form>
             </section>
         {% endif %}

@@ -3,13 +3,17 @@
 
     @var active string Key of the section being looked at.
 #}
-{% set tabs = {
+{% set mailbox_tabs = chat_enabled|default(false) ? {
+    chat: {name: __('Mail'), url: '/mail/chat'}
+} : {
     incoming:  {name: __('Incoming messages'), url: '/mail/incoming'},
-    outgoing:  {name: __('Sent messages'),     url: '/mail/outgoing'},
+    outgoing:  {name: __('Sent messages'),     url: '/mail/outgoing'}
+} %}
+{% set tabs = mailbox_tabs|merge({
     files:     {name: __('Files'),             url: '/mail/files'},
     contacts:  {name: __('Contacts'),          url: '/mail/contacts'},
     blocklist: {name: __('Blacklist'),         url: '/mail/blocklist'}
-} %}
+}) %}
 <div class="mb-2">
     {% for key, tab in tabs %}
         <a href="{{ tab.url }}" class="btn btn-outline-secondary mb-1 {{ key == active|default('') ? 'active' : '' }}">{{ tab.name }}</a>

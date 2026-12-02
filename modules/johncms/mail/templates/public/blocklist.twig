@@ -9,7 +9,7 @@
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
-    {% include '@mail/public/components/nav.twig' with {active: nav_active} only %}
+    {% include '@mail/public/components/nav.twig' with {active: nav_active, chat_enabled: chat_enabled} only %}
 
     {% if total == 0 %}
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}

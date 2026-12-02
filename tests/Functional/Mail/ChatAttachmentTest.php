@@ -56,7 +56,14 @@ final class ChatAttachmentTest extends FunctionalTestCase
                     self::assertStringContainsString('no-store', (string) $response->headers->get('Cache-Control'));
                     self::assertSame(404, $this->handleRequest($download, cookies: $this->actingAs($outsider))->getStatusCode());
 
-                    di(DialogRepositoryInterface::class)->clear((int) $message->dialog_id, $bob->id);
+                    $dialogs = di(DialogRepositoryInterface::class);
+                    $dialogs->clear((int) $message->dialog_id, $bob->id);
+                    self::assertSame(404, $this->handleRequest($download, cookies: $bobCookies)->getStatusCode());
+
+                    $aliceCookies = $this->actingAs($alice);
+                    self::assertSame(200, $this->handleRequest($download, cookies: $aliceCookies)->getStatusCode());
+                    self::assertTrue($dialogs->deleteForEveryone($alice->id, $bob->id, (int) $message->id));
+                    self::assertSame(404, $this->handleRequest($download, cookies: $aliceCookies)->getStatusCode());
                     self::assertSame(404, $this->handleRequest($download, cookies: $bobCookies)->getStatusCode());
                 } finally {
                     $store->delete($fileId);

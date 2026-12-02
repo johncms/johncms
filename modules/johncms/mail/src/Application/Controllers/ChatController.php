@@ -76,7 +76,9 @@ final readonly class ChatController
             pageNotFound();
         }
 
-        $seen = filter_var($request->body('seen'), FILTER_VALIDATE_INT);
+        $seen = $id > 0 && $request->body('read_latest') === '1'
+            ? $this->chat->latestIncoming($id)
+            : filter_var($request->body('seen'), FILTER_VALIDATE_INT);
         if ($id > 0 && $seen > 0) {
             $this->chat->markSeen($id, $seen);
         }
@@ -97,7 +99,6 @@ final readonly class ChatController
             'older'    => $data['older'],
             'newer'    => $data['newer'],
             'latest'   => $data['latest'],
-            'last_incoming' => $data['last_incoming'],
         ], Response::HTTP_OK, $headers);
     }
 
@@ -164,6 +165,9 @@ final readonly class ChatController
     private function page(Request $request, int $id, string $text = '', ?string $error = null): ViewResponse
     {
         $data = $this->chatData($request, $id);
+        if ($id > 0 && $request->queryInt('read_latest') === 1) {
+            $data['last_incoming'] = $this->chat->latestIncoming($id);
+        }
         $search = mb_substr($request->queryParam('recipient'), 0, 50);
 
         return new ViewResponse('@mail/public/chat.twig', $data + [

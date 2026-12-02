@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Mail\Application\UseCases;
 
+use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
 use Johncms\Content\ContentContext;
 use Johncms\Content\ContentRendererInterface;
@@ -20,6 +21,7 @@ final readonly class GetChatUseCase
         private ContentRendererInterface $content,
         private DateFormatterInterface $dates,
         private FileStore $files,
+        private StaffTitles $staffTitles,
     ) {
     }
 
@@ -30,6 +32,11 @@ final readonly class GetChatUseCase
         if ($dialogId !== null) {
             $this->dialogs->markRead($dialogId, $userId, $messageId);
         }
+    }
+
+    public function latestIncoming(int $peerId): ?int
+    {
+        return $this->dialogs->latestIncoming($this->currentUser->id(), $peerId);
     }
 
     /** @return list<array{id: int, name: string}> */
@@ -62,9 +69,11 @@ final readonly class GetChatUseCase
         $rows = $peer === null ? [] : $this->dialogs->history($userId, $peer->id, $before, max(0, $from));
         $extra = count($rows) > 30 ? array_pop($rows) : null;
         $messages = $from > 0 ? $rows : array_reverse($rows);
-        $older = $messages !== [] && ($from > 0 || $extra !== null) ? (int) $messages[0]['id'] : null;
+        $range = $peer === null ? ['first' => null, 'last' => null] : $this->dialogs->visibleRange($userId, $peer->id);
+        $firstId = $messages === [] ? null : (int) $messages[0]['id'];
+        $older = $firstId !== null && $range['first'] < $firstId ? $firstId : null;
         $newer = $from > 0 && $extra !== null ? (int) $extra['id'] : null;
-        if ($before > 0) {
+        if ($newer === null && $before > 0 && $range['last'] >= $before) {
             $newer = $before;
         }
 
@@ -84,14 +93,19 @@ final readonly class GetChatUseCase
         }
         $files = array_column($this->files->getByIds($fileIds), null, 'id');
 
+        $adminSmilies = [];
         foreach ($messages as &$message) {
+            $authorId = (int) $message['author_id'];
             $message['file'] = $message['deleted_at'] === null ? ($files[(int) $message['file_id']] ?? null) : null;
-            $message['mine'] = (int) $message['author_id'] === $userId;
+            $message['mine'] = $authorId === $userId;
             $message['can_edit'] = $message['mine'] && $message['deleted_at'] === null && time() < (int) $message['sent_at'] + 86400;
             $message['read'] = $message['mine'] && (int) $message['peer_read_id'] >= (int) $message['id'];
             $message['date'] = $this->dates->format((int) $message['sent_at']);
             $message['body'] = $message['deleted_at'] === null
-                ? $this->content->render((string) $message['text'], new ContentContext())
+                ? $this->content->render(
+                    (string) $message['text'],
+                    new ContentContext(adminSmilies: $adminSmilies[$authorId] ??= $this->staffTitles->isStaff($authorId)),
+                )
                 : null;
         }
         unset($message);
@@ -113,7 +127,7 @@ final readonly class GetChatUseCase
             'newer'    => $newer,
             'last_incoming' => $lastIncoming,
             'from' => $from,
-            'latest' => $peer === null ? null : $this->dialogs->latestVisible($userId, $peer->id),
+            'latest' => $range['last'],
         ];
     }
 }

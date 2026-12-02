@@ -86,6 +86,7 @@ final readonly class SendMessageUseCase
 
         if ($command->file !== null) {
             [$fileName, $fileSize] = $this->validateFile($command->file);
+            $fileName = $this->mailFileService->uniqueFileName($fileName);
         }
 
         $lastMessage = $this->mailMessageRepository->getLastMessageBetween($me, $recipientId);
@@ -230,8 +231,6 @@ final readonly class SendMessageUseCase
             );
         }
 
-        $fileName = $this->mailFileService->uniqueFileName($parsed['filename'] . '.' . $parsed['fileext']);
-
-        return [$fileName, $size];
+        return [$parsed['filename'] . '.' . $parsed['fileext'], $size];
     }
 }

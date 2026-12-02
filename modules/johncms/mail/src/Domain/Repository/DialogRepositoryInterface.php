@@ -12,7 +12,10 @@ interface DialogRepositoryInterface
     /** @return list<array<string, mixed>> */
     public function history(int $userId, int $peerId, int $before, int $from): array;
 
-    public function latestVisible(int $userId, int $peerId): ?int;
+    /** @return array{first: ?int, last: ?int} */
+    public function visibleRange(int $userId, int $peerId): array;
+
+    public function latestIncoming(int $userId, int $peerId): ?int;
 
     public function firstUnread(int $userId, int $peerId): ?int;
 

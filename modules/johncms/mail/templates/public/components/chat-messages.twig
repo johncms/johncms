@@ -1,11 +1,11 @@
 {% for message in messages %}
     <article id="mail-message-{{ message.id }}" data-message-id="{{ message.id }}"
              {% if not message.mine and not message.deleted_at %}data-incoming{% endif %}
-             class="border rounded-3 p-2 text-break {{ message.mine ? 'align-self-end bg-body-tertiary' : 'align-self-start' }}">
+             class="site-mail-message border rounded-3 p-2 text-break {{ message.mine ? 'align-self-end bg-body-tertiary' : 'align-self-start' }}">
         {% if message.deleted_at %}
             <p class="mb-1 text-body-secondary">{{ __('Message deleted') }}</p>
         {% else %}
-            {{ message.body }}
+            <div class="site-mail-message__body post-body">{{ message.body }}</div>
         {% endif %}
         {% if message.file %}
             <a href="/mail/chat/attachment/{{ message.id }}">{{ message.file.name }}</a>
@@ -25,16 +25,16 @@
                     <textarea id="mail-edit-{{ message.id }}" name="text" class="form-control mb-2">{{ message.text }}</textarea>
                     <button class="btn btn-sm btn-outline-primary" name="action" value="edit">{{ __('Save') }}</button>
                     <details class="my-2">
-                    <summary>{{ __('Delete for both participants') }}</summary>
-                    <p class="my-2">{{ __('Both participants will lose access to the text and attachment.') }}</p>
-                    <button class="btn btn-sm btn-outline-danger" name="action" value="delete">{{ __('Delete') }}</button>
-                </details>
+                        <summary>{{ __('Delete for both participants') }}</summary>
+                        <p class="my-2">{{ __('Both participants will lose access to the text and attachment.') }}</p>
+                        <button class="btn btn-sm btn-outline-danger" name="action" value="delete">{{ __('Delete') }}</button>
+                    </details>
                 {% endif %}
                 <details class="my-2">
-                <summary>{{ __('Delete for me') }}</summary>
-                <p class="my-2">{{ __('Only you will lose access to this message.') }}</p>
-                <button class="btn btn-sm btn-outline-secondary" name="action" value="hide">{{ __('Delete') }}</button>
-            </details>
+                    <summary>{{ __('Delete for me') }}</summary>
+                    <p class="my-2">{{ __('Only you will lose access to this message.') }}</p>
+                    <button class="btn btn-sm btn-outline-secondary" name="action" value="hide">{{ __('Delete') }}</button>
+                </details>
             </form>
         </details>
     </article>

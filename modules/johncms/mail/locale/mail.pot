@@ -20,7 +20,7 @@ msgstr ""
 #: modules/johncms/mail/src/Application/Controllers/AddContactController.php:33
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:40
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:24
-#: modules/johncms/mail/src/Application/Controllers/ChatController.php:170
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:174
 #: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:35
 #: modules/johncms/mail/src/Application/Controllers/ContactController.php:36
 #: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:32
@@ -35,6 +35,7 @@ msgstr ""
 #: modules/johncms/mail/src/Application/Controllers/WriteController.php:104
 #: modules/johncms/mail/src/Application/Notifications/NewMailNotificationProvider.php:32
 #: modules/johncms/mail/templates/public/chat.twig:7
+#: modules/johncms/mail/templates/public/components/nav.twig:7
 msgid "Mail"
 msgstr ""
 
@@ -43,7 +44,7 @@ msgstr ""
 #: modules/johncms/mail/src/Application/Controllers/ContactController.php:39
 #: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:33
 #: modules/johncms/mail/templates/public/chat.twig:9
-#: modules/johncms/mail/templates/public/components/nav.twig:10
+#: modules/johncms/mail/templates/public/components/nav.twig:14
 msgid "Contacts"
 msgstr ""
 
@@ -82,8 +83,8 @@ msgstr ""
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:31
 #: modules/johncms/mail/src/Application/Controllers/UnblockUserController.php:36
 #: modules/johncms/mail/templates/public/chat.twig:10
-#: modules/johncms/mail/templates/public/chat.twig:48
-#: modules/johncms/mail/templates/public/components/nav.twig:11
+#: modules/johncms/mail/templates/public/chat.twig:49
+#: modules/johncms/mail/templates/public/components/nav.twig:15
 msgid "Blacklist"
 msgstr ""
 
@@ -101,7 +102,7 @@ msgstr ""
 msgid "Block"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/Controllers/ChatController.php:129
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:130
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:46
 msgid "Access forbidden"
 msgstr ""
@@ -146,7 +147,7 @@ msgstr ""
 #: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:71
 #: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:74
 #: modules/johncms/mail/src/Application/Controllers/WriteController.php:66
-#: modules/johncms/mail/templates/public/chat.twig:45
+#: modules/johncms/mail/templates/public/chat.twig:46
 #: modules/johncms/mail/templates/public/contacts.twig:65
 #: modules/johncms/mail/templates/public/conversations.twig:85
 #: modules/johncms/mail/templates/public/files.twig:55
@@ -198,18 +199,18 @@ msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:37
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:39
-#: modules/johncms/mail/templates/public/components/nav.twig:9
+#: modules/johncms/mail/templates/public/components/nav.twig:13
 msgid "Files"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/IncomingConversationsController.php:42
-#: modules/johncms/mail/templates/public/components/nav.twig:7
+#: modules/johncms/mail/templates/public/components/nav.twig:9
 msgid "Incoming messages"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/OutgoingConversationsController.php:41
 #: modules/johncms/mail/src/Application/Controllers/OutgoingConversationsController.php:43
-#: modules/johncms/mail/templates/public/components/nav.twig:8
+#: modules/johncms/mail/templates/public/components/nav.twig:10
 msgid "Sent messages"
 msgstr ""
 
@@ -233,7 +234,6 @@ msgid "Unblock"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/WriteController.php:101
-#: modules/johncms/mail/templates/public/chat.twig:15
 msgid "New message"
 msgstr ""
 
@@ -283,43 +283,43 @@ msgstr ""
 msgid "The user added you in the ignore list. Sending the message isn't possible."
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:93
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:94
 msgid "Message already exists"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:103
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:141
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:151
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:203
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:104
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:142
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:152
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:204
 msgid "Error uploading file"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:145
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:219
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:146
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:220
 msgid "The size of the file exceeds the maximum allowable upload"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:189
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:190
 msgid "To this user can write only contacts"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:193
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:194
 msgid "To this user can write only friends"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:209
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:210
 msgid "It is forbidden to upload files without a name"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:213
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:214
 msgid "It is forbidden to upload files without extension"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:223
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:224
 msgid "File name contains invalid characters"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:228
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:229
 msgid "Forbidden file type! By uploading permitted only files with the following extension"
 msgstr ""
 
@@ -345,6 +345,10 @@ msgstr ""
 msgid "Attached files"
 msgstr ""
 
+#: modules/johncms/mail/templates/public/chat.twig:15
+msgid "Write"
+msgstr ""
+
 #: modules/johncms/mail/templates/public/chat.twig:18
 #: modules/johncms/mail/templates/public/messages.twig:21
 #: modules/johncms/mail/templates/public/messages.twig:29
@@ -360,39 +364,40 @@ msgid "Nothing found"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:36
-#: modules/johncms/mail/templates/public/chat.twig:50
+#: modules/johncms/mail/templates/public/chat.twig:52
 msgid "Previous"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:39
-#: modules/johncms/mail/templates/public/chat.twig:58
+#: modules/johncms/mail/templates/public/chat.twig:59
 msgid "Next"
-msgstr ""
-
-#: modules/johncms/mail/templates/public/chat.twig:57
-msgid "Go to the latest message"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:64
 msgid "Only you will lose access to the previous messages."
 msgstr ""
 
+#: modules/johncms/mail/templates/public/chat.twig:70
+msgid "Go to the latest message"
+msgstr ""
+
 #: modules/johncms/mail/templates/public/chat.twig:72
+#: modules/johncms/mail/templates/public/chat.twig:74
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:24
 #: modules/johncms/mail/templates/public/messages.twig:36
 msgid "Message"
 msgstr ""
 
-#: modules/johncms/mail/templates/public/chat.twig:75
+#: modules/johncms/mail/templates/public/chat.twig:78
 #: modules/johncms/mail/templates/public/messages.twig:43
 msgid "Choose file"
 msgstr ""
 
-#: modules/johncms/mail/templates/public/chat.twig:77
+#: modules/johncms/mail/templates/public/chat.twig:81
 msgid "Maximum file size"
 msgstr ""
 
-#: modules/johncms/mail/templates/public/chat.twig:79
+#: modules/johncms/mail/templates/public/chat.twig:84
 #: modules/johncms/mail/templates/public/messages.twig:46
 msgid "Send"
 msgstr ""

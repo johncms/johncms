@@ -4,7 +4,10 @@ const messages = root.querySelector('[data-mail-messages]');
 const composer = root.querySelector('#mail-latest');
 const older = root.querySelector('[data-mail-older]');
 const newer = root.querySelector('[data-mail-newer]');
+const clear = root.querySelector('[data-mail-clear]');
 const latest = root.querySelector('[data-mail-latest]');
+const header = root.querySelector('.site-mail-header');
+const viewport = window.visualViewport;
 const params = new URLSearchParams(location.search);
 const historyPage = params.has('before') || Number(params.get('from')) > 0;
 const csrfToken = root.dataset.csrfToken;
@@ -13,15 +16,18 @@ let timer;
 let polling = false;
 let refreshPending = false;
 let jumpPending = false;
+let readLatestPending = params.get('read_latest') === '1';
 let lastSeen = 0;
 let request;
 
 function visibleIncoming() {
     let seen = lastSeen;
-    const bottom = Math.min(innerHeight, composer.getBoundingClientRect().top);
+    const viewportBottom = viewport ? viewport.height + viewport.offsetTop : innerHeight;
+    const bottom = Math.min(viewportBottom, composer.getBoundingClientRect().top);
+    const top = header.getBoundingClientRect().bottom;
     for (const message of messages.querySelectorAll('[data-incoming]')) {
         const rect = message.getBoundingClientRect();
-        if (rect.bottom > 72 && rect.top < bottom) {
+        if (rect.bottom > top && rect.top < bottom) {
             seen = Math.max(seen, Number(message.dataset.messageId));
         }
     }
@@ -29,11 +35,20 @@ function visibleIncoming() {
     return seen;
 }
 
+function scrollToLatest() {
+    const last = messages.lastElementChild;
+    if (last) {
+        last.scrollIntoView({block: 'end', behavior: 'instant'});
+        window.scrollBy({top: composer.getBoundingClientRect().height + 12, behavior: 'instant'});
+    }
+}
+
 function updateHistory(html) {
     const template = document.createElement('template');
     template.innerHTML = html;
     const previous = new Map(Array.from(messages.children, (node) => [node.id, node]));
-    const anchor = Array.from(previous.values()).find((node) => node.getBoundingClientRect().bottom > 72);
+    const headerBottom = header.getBoundingClientRect().bottom;
+    const anchor = Array.from(previous.values()).find((node) => node.getBoundingClientRect().bottom > headerBottom);
     const top = anchor?.getBoundingClientRect().top;
     const merged = [];
 
@@ -63,7 +78,7 @@ function updateHistory(html) {
     if (anchor && top !== undefined) {
         const replacement = document.getElementById(anchor.id);
         if (replacement) {
-            window.scrollBy(0, replacement.getBoundingClientRect().top - top);
+            window.scrollBy({top: replacement.getBoundingClientRect().top - top, behavior: 'instant'});
         }
     }
 }
@@ -83,7 +98,9 @@ async function poll() {
     clearTimeout(timer);
     request = new AbortController();
     const jump = jumpPending;
+    const readLatest = readLatestPending;
     jumpPending = false;
+    readLatestPending = false;
     const url = new URL(root.dataset.updates, location.origin);
     url.searchParams.set('page', params.get('page') ?? '1');
     const seen = messages ? visibleIncoming() : 0;
@@ -104,7 +121,12 @@ async function poll() {
     try {
         const response = await fetch(url, {
             method: 'POST',
-            body: new URLSearchParams({csrf_token: csrfToken, cursor, seen: String(seen)}),
+            body: new URLSearchParams({
+                csrf_token: csrfToken,
+                cursor: jump ? '' : cursor,
+                seen: String(seen),
+                read_latest: readLatest ? '1' : '',
+            }),
             cache: 'no-store',
             signal: request.signal,
         });
@@ -132,21 +154,22 @@ async function poll() {
         }
         if (messages) {
             updateHistory(data.messages);
+            clear.hidden = messages.children.length === 0;
             updateLink(older, 'before', data.older);
             updateLink(newer, 'from', data.newer);
             root.dataset.latest = data.latest ?? 0;
             const end = Number(messages.lastElementChild?.dataset.messageId ?? 0);
             latest.hidden = end >= Number(data.latest);
             if (jump) {
-                composer.scrollIntoView({block: 'end'});
-                lastSeen = Math.max(lastSeen, Number(data.last_incoming));
+                scrollToLatest();
                 refreshPending = true;
             } else if (follow && !composer.contains(document.activeElement)) {
-                messages.lastElementChild?.scrollIntoView({block: 'nearest'});
+                scrollToLatest();
             }
         }
-    } catch (error) {
+    } catch {
         jumpPending ||= jump;
+        readLatestPending ||= readLatest;
     } finally {
         polling = false;
         request = null;
@@ -182,9 +205,34 @@ document.addEventListener('visibilitychange', () => {
 window.addEventListener('online', () => refresh());
 
 if (composer) {
+    if (viewport) {
+        const adjustComposer = () => {
+            const typing = document.activeElement === composer.elements.text;
+            const inset = typing ? Math.max(0, innerHeight - viewport.height - viewport.offsetTop) : 0;
+            composer.style.setProperty('--mail-keyboard-inset', `${inset}px`);
+        };
+        viewport.addEventListener('resize', adjustComposer);
+        viewport.addEventListener('scroll', adjustComposer);
+        composer.addEventListener('focusin', adjustComposer);
+        composer.addEventListener('focusout', () => requestAnimationFrame(adjustComposer));
+    }
+
+    const navigation = performance.getEntriesByType('navigation')[0];
+    if (!historyPage && Number(root.dataset.from) <= 0 && navigation?.type !== 'back_forward') {
+        const startAtLatest = async () => {
+            await document.fonts.ready;
+            requestAnimationFrame(scrollToLatest);
+        };
+        if (document.readyState === 'complete') {
+            startAtLatest();
+        } else {
+            window.addEventListener('load', startAtLatest, {once: true});
+        }
+    }
+
     latest.addEventListener('click', (event) => {
         event.preventDefault();
-        cursor = '';
+        readLatestPending = true;
         refresh(true);
     });
 

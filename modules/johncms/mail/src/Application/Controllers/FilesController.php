@@ -50,6 +50,7 @@ final readonly class FilesController
                     'pagination' => $pagination->render(),
                     'back_url'   => $result->backUrl,
                     'nav_active' => 'files',
+                    'chat_enabled' => (bool) (config('mail')['chat_enabled'] ?? false),
                 ],
             ]
         );

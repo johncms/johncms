@@ -54,9 +54,24 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
             ->all();
     }
 
-    public function latestVisible(int $userId, int $peerId): ?int
+    public function visibleRange(int $userId, int $peerId): array
     {
-        $id = $this->between($userId, $peerId)->max('message.id');
+        $range = $this->between($userId, $peerId)
+            ->selectRaw('MIN(message.id) AS first_id, MAX(message.id) AS last_id')
+            ->first();
+
+        return [
+            'first' => isset($range->first_id) ? (int) $range->first_id : null,
+            'last'  => isset($range->last_id) ? (int) $range->last_id : null,
+        ];
+    }
+
+    public function latestIncoming(int $userId, int $peerId): ?int
+    {
+        $id = $this->between($userId, $peerId)
+            ->where('message.author_id', '!=', $userId)
+            ->whereNull('message.deleted_at')
+            ->max('message.id');
 
         return $id === null ? null : (int) $id;
     }

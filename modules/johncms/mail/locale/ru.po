@@ -382,3 +382,14 @@ msgstr "Отправить"
 msgid "Attached files"
 msgstr "Прикрепленные файлы"
 
+msgid "Write"
+msgstr "Написать"
+
+msgid "Read"
+msgstr "Прочитано"
+
+msgid "Edited"
+msgstr "Изменено"
+
+msgid "Go to the latest message"
+msgstr "К последнему сообщению"

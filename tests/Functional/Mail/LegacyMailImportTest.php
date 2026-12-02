@@ -36,6 +36,8 @@ final class LegacyMailImportTest extends FunctionalTestCase
         $dialogs = di(DialogRepositoryInterface::class);
         self::assertSame(['Third', 'First'], array_column($dialogs->history($bob, $alice, 0, 0), 'text'));
         self::assertSame(['Third', 'Second', 'First'], array_column($dialogs->history($alice, $bob, 0, 0), 'text'));
+        self::assertSame(['dialogs' => 1, 'unread' => 1, 'files' => 0], $dialogs->counts($bob));
+        self::assertSame(['dialogs' => 1, 'unread' => 0, 'files' => 0], $dialogs->counts($alice));
         $thirdId = (int) Capsule::table('mail_messages')->where('text', 'Third')->value('id');
         self::assertSame($thirdId, $dialogs->firstUnread($bob, $alice));
     }

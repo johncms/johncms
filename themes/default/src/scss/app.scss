@@ -55,8 +55,39 @@
 @import "theme-components";
 @import "dark";
 
+.site-mail-header,
 .site-mail-composer {
   position: sticky;
-  inset-block-end: 0;
   z-index: 1;
+}
+
+.site-mail-header {
+  inset-block-start: var(--site-topbar-height, 4rem);
+}
+
+.site-mail-composer {
+  inset-block-end: var(--mail-keyboard-inset, 0px);
+}
+
+.site-mail-upload {
+  min-inline-size: 0;
+}
+
+.site-mail-message {
+  max-inline-size: 90%;
+  scroll-margin-block-start: calc(var(--site-topbar-height, 4rem) + 3rem);
+}
+
+.site-mail-message__body > :last-child {
+  margin-block-end: .25rem;
+}
+
+@media (min-width: 992px) {
+  .site-mail-sidebar {
+    position: sticky;
+    align-self: start;
+    inset-block-start: calc(var(--site-topbar-height, 4rem) + 1rem);
+    max-block-size: calc(100dvh - var(--site-topbar-height, 4rem) - 2rem);
+    overflow: auto;
+  }
 }

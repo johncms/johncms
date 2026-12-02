@@ -32,6 +32,7 @@ final readonly class BlocklistIndexController
                 'blocklist' => $result['blocklist'],
                 'total' => $result['total'],
                 'nav_active' => 'blocklist',
+                'chat_enabled' => (bool) (config('mail')['chat_enabled'] ?? false),
             ]
         );
     }

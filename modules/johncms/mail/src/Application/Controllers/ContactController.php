@@ -51,6 +51,7 @@ final readonly class ContactController
                     'filters' => $result->filters,
                     'back_url' => $result->backUrl,
                     'nav_active' => 'contacts',
+                    'chat_enabled' => (bool) (config('mail')['chat_enabled'] ?? false),
                 ],
             ]
         );
