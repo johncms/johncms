@@ -144,6 +144,83 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
             ->update(['last_read_message_id' => $messageId]);
     }
 
+    public function attachmentId(int $userId, int $messageId): ?int
+    {
+        $id = $this->visibleMessages($userId)
+            ->where('message.id', $messageId)
+            ->whereNull('message.deleted_at')
+            ->value('message.file_id');
+
+        return $id === null ? null : (int) $id;
+    }
+
+    public function countDownload(int $messageId): void
+    {
+        Capsule::table('mail_messages')->where('id', $messageId)->increment('download_count');
+    }
+
+    public function dialogIdFor(int $userId, int $peerId): ?int
+    {
+        $id = Capsule::table('mail_dialogs')
+            ->where('first_user_id', min($userId, $peerId))
+            ->where('second_user_id', max($userId, $peerId))
+            ->value('id');
+
+        return $id === null ? null : (int) $id;
+    }
+
+    public function hide(int $userId, int $peerId, int $messageId): bool
+    {
+        return $this->mutateMessage($userId, $peerId, $messageId, static function () use ($userId, $messageId): bool {
+            Capsule::table('mail_hidden_messages')->insertOrIgnore(['message_id' => $messageId, 'user_id' => $userId]);
+
+            return true;
+        });
+    }
+
+    public function edit(int $userId, int $peerId, int $messageId, string $text): bool
+    {
+        return $this->changeAuthoredMessage($userId, $peerId, $messageId, ['text' => $text, 'edited_at' => time()]);
+    }
+
+    public function deleteForEveryone(int $userId, int $peerId, int $messageId): bool
+    {
+        return $this->changeAuthoredMessage($userId, $peerId, $messageId, ['deleted_at' => time(), 'text' => '']);
+    }
+
+    /** @param array<string, int|string> $values */
+    private function changeAuthoredMessage(int $userId, int $peerId, int $messageId, array $values): bool
+    {
+        return $this->mutateMessage($userId, $peerId, $messageId, static function (object $message) use ($userId, $messageId, $values): bool {
+            if ((int) $message->author_id !== $userId || $message->deleted_at !== null || time() >= (int) $message->sent_at + 86400) {
+                return false;
+            }
+
+            Capsule::table('mail_messages')->where('id', $messageId)->update($values);
+
+            return true;
+        });
+    }
+
+    /** @param callable(object): bool $operation */
+    private function mutateMessage(int $userId, int $peerId, int $messageId, callable $operation): bool
+    {
+        $dialogId = $this->dialogIdFor($userId, $peerId);
+        if ($dialogId === null) {
+            return false;
+        }
+
+        return Capsule::connection()->transaction(function () use ($dialogId, $userId, $messageId, $operation): bool {
+            Capsule::table('mail_dialogs')->where('id', $dialogId)->lockForUpdate()->first();
+            $message = $this->visibleMessages($userId)
+                ->where('message.dialog_id', $dialogId)
+                ->where('message.id', $messageId)
+                ->first(['message.author_id', 'message.deleted_at', 'message.sent_at']);
+
+            return $message !== null && $operation($message);
+        }, 3);
+    }
+
     public function clear(int $dialogId, int $userId): void
     {
         Capsule::connection()->transaction(function () use ($dialogId, $userId): void {

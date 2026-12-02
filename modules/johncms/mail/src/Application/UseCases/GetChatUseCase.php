@@ -7,6 +7,7 @@ namespace Johncms\Modules\Mail\Application\UseCases;
 use Johncms\Auth\CurrentUser;
 use Johncms\Content\ContentContext;
 use Johncms\Content\ContentRendererInterface;
+use Johncms\Files\FileStore;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Users\User;
 use Johncms\Utils\DateFormatterInterface;
@@ -18,6 +19,7 @@ final readonly class GetChatUseCase
         private DialogRepositoryInterface $dialogs,
         private ContentRendererInterface $content,
         private DateFormatterInterface $dates,
+        private FileStore $files,
     ) {
     }
 
@@ -45,8 +47,18 @@ final readonly class GetChatUseCase
             }
         }
 
+        $fileIds = [];
+        foreach ($messages as $message) {
+            if ($message['deleted_at'] === null && $message['file_id'] !== null) {
+                $fileIds[] = (int) $message['file_id'];
+            }
+        }
+        $files = array_column($this->files->getByIds($fileIds), null, 'id');
+
         foreach ($messages as &$message) {
+            $message['file'] = $message['deleted_at'] === null ? ($files[(int) $message['file_id']] ?? null) : null;
             $message['mine'] = (int) $message['author_id'] === $userId;
+            $message['can_edit'] = $message['mine'] && $message['deleted_at'] === null && time() < (int) $message['sent_at'] + 86400;
             $message['read'] = $message['mine'] && (int) $message['peer_read_id'] >= (int) $message['id'];
             $message['date'] = $this->dates->format((int) $message['sent_at']);
             $message['body'] = $message['deleted_at'] === null

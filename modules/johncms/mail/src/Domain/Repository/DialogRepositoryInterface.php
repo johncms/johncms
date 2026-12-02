@@ -18,5 +18,17 @@ interface DialogRepositoryInterface
 
     public function markRead(int $dialogId, int $userId, int $messageId): void;
 
+    public function attachmentId(int $userId, int $messageId): ?int;
+
+    public function countDownload(int $messageId): void;
+
+    public function dialogIdFor(int $userId, int $peerId): ?int;
+
+    public function hide(int $userId, int $peerId, int $messageId): bool;
+
+    public function edit(int $userId, int $peerId, int $messageId, string $text): bool;
+
+    public function deleteForEveryone(int $userId, int $peerId, int $messageId): bool;
+
     public function clear(int $dialogId, int $userId): void;
 }

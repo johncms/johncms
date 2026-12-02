@@ -18,6 +18,7 @@ use Johncms\Http\UploadedFileDTO;
 use Johncms\Storage\StorageException;
 use Johncms\Storage\StorageInterface;
 use Johncms\Storage\StorageRegistryInterface;
+use Johncms\Storage\StorageSettings;
 use Psr\Log\LoggerInterface;
 use Throwable;
 
@@ -53,6 +54,7 @@ final readonly class FileStore
         private FileRepositoryInterface $files,
         private LoggerInterface $logger,
         private FilePathLockInterface $locks = new LocalFilePathLock(),
+        private ?StorageSettings $settings = null,
     ) {
     }
 
@@ -172,10 +174,10 @@ final readonly class FileStore
      *
      * @throws FileStoreException when the row is there but the disk will not give the file up.
      */
-    public function openStream(int $id): ?StoredFileStream
+    public function openStream(int $id, bool $genericDownload = false): ?StoredFileStream
     {
         $file = $this->files->findById($id);
-        if ($file === null) {
+        if ($file === null || ($genericDownload && ! $this->allowsGenericDownload($file))) {
             return null;
         }
 
@@ -447,8 +449,17 @@ final readonly class FileStore
      */
     private function url(StoredFile $file, StorageInterface $storage): string
     {
+        if (! $this->allowsGenericDownload($file)) {
+            return '';
+        }
+
         $url = $storage->url($file->path);
 
         return $url === '' ? self::DOWNLOAD_PATH . $file->id : $url;
+    }
+
+    private function allowsGenericDownload(StoredFile $file): bool
+    {
+        return $this->settings?->disk($file->storage)->genericDownload ?? true;
     }
 }

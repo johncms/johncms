@@ -43,6 +43,7 @@ final readonly class DiskSettings
         public string $visibility = 'public',
         public array $permissions = [],
         public array $options = [],
+        public bool $genericDownload = true,
     ) {
     }
 }

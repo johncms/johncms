@@ -27,11 +27,8 @@ use Symfony\Component\HttpFoundation\StreamedResponse;
  * onto one: on the public disk anybody who has the address has the file, forever, whatever the
  * site thinks about it afterwards.
  *
- * A word about what this does *not* do: it serves any file that is registered, to anybody who
- * knows its id. The CMS has no notion yet of who owns an attachment — three modules relate
- * files to their records in three different ways — so there is nothing here to ask. Until there
- * is, a private disk buys the two things a public one cannot: paths that cannot be guessed or
- * listed, and files that stop being reachable the moment their row is deleted.
+ * Disks whose files require an application-specific access check disable this route in their
+ * configuration. Their modules serve streams through their own controllers.
  *
  * A disk that fails is left to the kernel: a registered file its disk will not give up is a
  * broken installation, and answering 404 would send whoever reports it looking for a deleted
@@ -55,7 +52,7 @@ final readonly class FileController
      */
     public function download(int $id): Response
     {
-        $file = $this->files->openStream($id);
+        $file = $this->files->openStream(id: $id, genericDownload: true);
         if ($file === null) {
             throw new PageNotFoundException();
         }

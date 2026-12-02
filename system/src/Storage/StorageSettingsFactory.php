@@ -53,6 +53,7 @@ final class StorageSettingsFactory
             visibility: (string) ($settings['visibility'] ?? 'public'),
             permissions: (array) ($settings['permissions'] ?? []),
             options: (array) ($settings['options'] ?? []),
+            genericDownload: (bool) ($settings['generic_download'] ?? true),
         );
     }
 

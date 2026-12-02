@@ -41,6 +41,12 @@ return [
         //   ],
         'disks' => [
             // For S3 use a separate private bucket with public access blocked and no base URL.
+            'mail' => [
+                'driver'          => 'local',
+                'root'            => DATA_PATH . 'storage/mail',
+                'visibility'      => 'private',
+                'generic_download' => false,
+            ],
             'albums' => [
                 'driver'     => 'local',
                 'root'       => DATA_PATH . 'album-photos',

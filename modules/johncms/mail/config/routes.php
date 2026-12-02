@@ -24,7 +24,9 @@ return static function (RouteCollection $router): void {
     // All routes require an authenticated user
     $mailGroup = $router->group('', function (RouteCollection $r): void {
         $r->get('/mail/chat', [ChatController::class, 'index'])->name('mail.chat');
+        $r->get('/mail/chat/attachment/{id:number}', [ChatController::class, 'download'])->name('mail.chat.attachment');
         $r->get('/mail/chat/{id:number}', [ChatController::class, 'index'])->name('mail.chat.view');
+        $r->post('/mail/chat/{id:number}/change', [ChatController::class, 'change'])->name('mail.chat.change');
         $r->post('/mail/chat/{id:number}', [ChatController::class, 'send'])->name('mail.chat.send');
         $r->get('/mail', MailIndexController::class)->name('mail.index');
         $r->get('/mail/contacts', ContactController::class)->name('mail.contacts');

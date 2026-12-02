@@ -47,26 +47,61 @@
                     {% for message in messages %}
                         <article id="mail-message-{{ message.id }}"
                                  class="border rounded-3 p-2 text-break {{ message.mine ? 'align-self-end bg-body-tertiary' : 'align-self-start' }}">
-                            {% if message.body %}
+                            {% if message.deleted_at %}
+                                <p class="mb-1 text-body-secondary">{{ __('Message deleted') }}</p>
+                            {% else %}
                                 {{ message.body }}
+                            {% endif %}
+                            {% if message.file %}
+                                <a href="/mail/chat/attachment/{{ message.id }}">{{ message.file.name }}</a>
                             {% endif %}
                             <div class="small text-body-secondary">
                                 {{ message.date }}
                                 {% if message.read %} · {{ __('Read') }}{% endif %}
+                                {% if message.edited_at and not message.deleted_at %} · {{ __('Edited') }}{% endif %}
                             </div>
+                            <details class="small mt-1">
+                                <summary>{{ __('Actions') }}</summary>
+                                <form action="/mail/chat/{{ peer.id }}/change" method="post" class="mt-2">
+                                    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                    <input type="hidden" name="message_id" value="{{ message.id }}">
+                                    {% if message.can_edit %}
+                                        <label for="mail-edit-{{ message.id }}">{{ __('Message') }}</label>
+                                        <textarea id="mail-edit-{{ message.id }}" name="text" class="form-control mb-2">{{ message.text }}</textarea>
+                                        <button class="btn btn-sm btn-outline-primary" name="action" value="edit">{{ __('Save') }}</button>
+                                        <button class="btn btn-sm btn-outline-danger" name="action" value="delete">{{ __('Delete for both participants') }}</button>
+                                    {% endif %}
+                                    <button class="btn btn-sm btn-outline-secondary" name="action" value="hide">{{ __('Delete for me') }}</button>
+                                </form>
+                            </details>
                         </article>
                     {% endfor %}
                 </div>
                 {% if newer %}
                     <a href="?from={{ newer }}" class="d-inline-block mb-3">{{ __('Next') }}</a>
                 {% endif %}
-                <form id="mail-latest" action="/mail/chat/{{ peer.id }}" method="post">
+                {% if messages %}
+                    <details class="mb-3">
+                        <summary>{{ __('Clear messages') }}</summary>
+                        <form action="/mail/chat/{{ peer.id }}/change" method="post" class="mt-2">
+                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                            <p>{{ __('Only you will lose access to the previous messages.') }}</p>
+                            <button class="btn btn-sm btn-outline-danger" name="action" value="clear">{{ __('Clear messages') }}</button>
+                        </form>
+                    </details>
+                {% endif %}
+                <form id="mail-latest" action="/mail/chat/{{ peer.id }}" method="post" enctype="multipart/form-data">
                     <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
                     {% if error %}
                         <p class="alert alert-danger" role="alert">{{ error }}</p>
                     {% endif %}
                     <label class="form-label" for="mail-text">{{ __('Message') }}</label>
                     <textarea name="text" id="mail-text" class="form-control mb-2" rows="3" required>{{ text }}</textarea>
+                    {% if file_limit > 0 %}
+                        <label for="mail-attachment" class="form-label">{{ __('Choose file') }}</label>
+                        <input type="file" id="mail-attachment" name="attachment" class="form-control" aria-describedby="mail-file-limit">
+                        <p id="mail-file-limit" class="form-text">{{ __('Maximum file size') }} {{ file_limit / 1024 }} KiB</p>
+                    {% endif %}
                     <button class="btn btn-primary" type="submit">{{ __('Send') }}</button>
                 </form>
             </section>
