@@ -5,11 +5,11 @@ declare(strict_types=1);
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
 use Johncms\Modules\Mail\Application\UseCases\CleanupUserChatsUseCase;
-use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Modules\Mail\Domain\Repository\BlocklistRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\LegacyMailImportRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\RecipientRepositoryInterface;
-use Johncms\Modules\Mail\Infrastructure\Persistence\Repository\EloquentContactRepository;
+use Johncms\Modules\Mail\Infrastructure\Persistence\Repository\EloquentBlocklistRepository;
 use Johncms\Modules\Mail\Infrastructure\Persistence\Repository\EloquentDialogRepository;
 use Johncms\Modules\Mail\Infrastructure\Persistence\Repository\EloquentRecipientRepository;
 use Johncms\Modules\Mail\Infrastructure\Persistence\Repository\LegacyMailImportRepository;
@@ -41,7 +41,7 @@ return static function (ContainerConfigurator $container): void {
 
     $services->set(CleanupUserChatsUseCase::class)->autowire()->tag('johncms.user_mail_cleanup');
 
-    $services->set(ContactRepositoryInterface::class, EloquentContactRepository::class)->public();
+    $services->set(BlocklistRepositoryInterface::class, EloquentBlocklistRepository::class)->public();
     $services->set(DialogRepositoryInterface::class, EloquentDialogRepository::class)->public();
     $services->set(RecipientRepositoryInterface::class, EloquentRecipientRepository::class);
     $services->set(LegacyMailImportRepositoryInterface::class, LegacyMailImportRepository::class)->autowire()->public();

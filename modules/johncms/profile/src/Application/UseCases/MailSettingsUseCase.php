@@ -21,9 +21,8 @@ final readonly class MailSettingsUseCase
     public function getCurrent(User $user): array
     {
         $settings = (array) $user->set_mail;
-        if (! isset($settings['access'])) {
-            $settings['access'] = 0;
-        }
+        // 9.x also stored 2, "only friends"; with no friends any more it means the same as 1
+        $settings['access'] = (int) ($settings['access'] ?? 0) === 0 ? 0 : 1;
 
         return $settings;
     }
@@ -34,7 +33,7 @@ final readonly class MailSettingsUseCase
     public function save(UpdateMailSettingsCommand $command, User $user): array
     {
         $settings = (array) $user->set_mail;
-        $settings['access'] = ($command->access >= 0 && $command->access <= 2) ? abs($command->access) : 0;
+        $settings['access'] = $command->access === 1 ? 1 : 0;
 
         $this->profileUserRepository->saveMailSettings($user->id, $settings);
 

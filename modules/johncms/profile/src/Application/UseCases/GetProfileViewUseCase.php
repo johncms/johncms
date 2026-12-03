@@ -11,7 +11,7 @@ use Johncms\Auth\Authorization\UserOriginVisibility;
 use DateTimeImmutable;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
-use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Modules\Mail\Domain\Repository\BlocklistRepositoryInterface;
 use Johncms\Users\Bans\BanAccess;
 use Johncms\Modules\Profile\Application\DTO\ProfileViewDTO;
 use Johncms\Modules\Profile\Application\Exceptions\KarmaVoteException;
@@ -38,7 +38,7 @@ final readonly class GetProfileViewUseCase
 
     public function __construct(
         private ProfileUserRepositoryInterface $profileUserRepository,
-        private ContactRepositoryInterface $contactRepository,
+        private BlocklistRepositoryInterface $blocklist,
         private KarmaRepositoryInterface $karmaRepository,
         private GetVoteContextUseCase $voteContext,
         private GetProfileSectionsUseCase $sections,
@@ -63,7 +63,7 @@ final readonly class GetProfileViewUseCase
 
         $config = config('johncms');
         $isOwner = $profileUser->id === $this->currentUser->id();
-        $contactState = $this->contactState($profileUser->id);
+        $blocked = $this->blocklist->isBlocked($this->currentUser->id(), $profileUser->id);
         // Where the two of them stand relative to each other: it decides the buttons and whether
         // the address the account signed in from is shown at all
         $ownLevel = $this->roleLevels->highest($this->identity->identity());
@@ -109,16 +109,16 @@ final readonly class GetProfileViewUseCase
             title: $isOwner ? __('My Profile') : __('User Profile'),
             user: $userData,
             showIp: $showIp,
-            canWrite: ! $this->isIgnored($profileUser->id)
-                && $contactState !== 2
+            canWrite: ! $this->blocklist->isBlocked($profileUser->id, $this->currentUser->id())
+                && ! $blocked
                 && ! isset($this->currentUser->user()->ban['1'])
                 && ! isset($this->currentUser->user()->ban['3']),
-            blocked: $contactState === 2,
+            blocked: $blocked,
             notifications: $notifications,
             activeBan: $activeBan,
             activeBanReason: $activeBanReason,
             counters: ['ban' => $profileUser->bans()->count()],
-            buttons: $this->buildButtons($profileUser, $contactState, $targetStandsAbove, $targetStandsBelow),
+            buttons: $this->buildButtons($profileUser, $targetStandsAbove, $targetStandsBelow),
             activity: $sections->activity,
             sections: $sections->sections,
         );
@@ -205,18 +205,11 @@ final readonly class GetProfileViewUseCase
      */
     private function buildButtons(
         User $profileUser,
-        int $contactState,
         bool $targetStandsAbove,
         bool $targetStandsBelow
     ): array {
         $buttons = [];
         $isOwner = $profileUser->id === $this->currentUser->id();
-
-        if ($contactState !== 2) {
-            $buttons[] = $contactState === 0
-                ? ['url' => '/mail/add/' . $profileUser->id, 'name' => __('Add to Contacts')]
-                : ['url' => '/mail/delete-contact/' . $profileUser->id, 'name' => __('Remove from Contacts')];
-        }
 
         // Each button leads to a screen with a guard of its own, and asks here exactly what that
         // guard asks: a button nobody may press is worse than no button.
@@ -231,28 +224,5 @@ final readonly class GetProfileViewUseCase
         }
 
         return $buttons;
-    }
-
-    /**
-     * Relationship of the current user to the target: 0 - none, 1 - in contacts, 2 - in blocklist.
-     */
-    private function contactState(int $targetId): int
-    {
-        $contact = $this->contactRepository->findContact($this->currentUser->id(), $targetId);
-        if ($contact === null) {
-            return 0;
-        }
-
-        return $contact->ban == 1 ? 2 : 1;
-    }
-
-    /**
-     * Whether the target user has the current user in their blocklist.
-     */
-    private function isIgnored(int $targetId): bool
-    {
-        $contact = $this->contactRepository->findContact($targetId, $this->currentUser->id());
-
-        return $contact !== null && $contact->ban == 1;
     }
 }

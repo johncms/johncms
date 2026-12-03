@@ -39,7 +39,7 @@ final readonly class UnblockUserController
 
         $data = [
             'form_action'     => '/mail/unblock/' . $userId . ($this->fromChat($request) ? '?back=chat' : ''),
-            'message'         => __('You really want to unblock contact?'),
+            'message'         => __('The user will be able to write to you again.'),
             'back_url'        => $this->fromChat($request) ? '/mail/' . $userId : '/mail/blocklist',
             'submit_btn_name' => __('Unblock'),
             'submit_class'    => 'btn-primary',

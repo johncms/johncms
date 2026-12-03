@@ -154,6 +154,8 @@
       'Remove from blacklist' => 'Убрать из чёрного списка',
       '%s is in your blacklist. Remove them from it to write again.' => '%s у вас в чёрном списке. Чтобы снова писать, уберите пользователя из него.',
       '%s has added you to their blacklist. You cannot write to them.' => '%s добавил(а) вас в чёрный список. Писать этому пользователю нельзя.',
+      'The user will be able to write to you again.' => 'Пользователь снова сможет вам писать.',
+      'This user only accepts messages from people they already have a conversation with.' => 'Этот пользователь принимает сообщения только от тех, с кем у него уже есть диалог.',
     ),
   ),
 );

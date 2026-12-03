@@ -1,12 +1,11 @@
 {#
-    The sections of the mail: the conversations, the attached files, the contacts and the blacklist.
+    The sections of the mail: the conversations, the attached files and the blacklist.
 
     @var active string Key of the section being looked at.
 #}
 {% set tabs = {
     chat:      {name: __('Messages'),  url: '/mail',           icon: 'message-square'},
     files:     {name: __('Files'),     url: '/mail/files',     icon: 'paperclip'},
-    contacts:  {name: __('Contacts'),  url: '/mail/contacts',  icon: 'users'},
     blocklist: {name: __('Blacklist'), url: '/mail/blocklist', icon: 'ban'}
 } %}
 <nav class="nav nav-underline site-mail-nav" aria-label="{{ __('Mail') }}">

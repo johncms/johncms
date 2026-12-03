@@ -183,7 +183,7 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:70
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:72
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:101
-#: modules/johncms/profile/templates/public/account.twig:27
+#: modules/johncms/profile/templates/public/account.twig:24
 #: modules/johncms/profile/templates/public/edit.twig:249
 msgid "Change Password"
 msgstr ""
@@ -207,7 +207,7 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:165
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:200
-#: modules/johncms/profile/templates/public/account.twig:23
+#: modules/johncms/profile/templates/public/account.twig:20
 msgid "Edit Profile"
 msgstr ""
 
@@ -252,7 +252,7 @@ msgid "Back"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:34
-#: modules/johncms/profile/templates/public/account.twig:29
+#: modules/johncms/profile/templates/public/account.twig:26
 msgid "Linked accounts"
 msgstr ""
 
@@ -284,7 +284,7 @@ msgid "For user %s default settings were set."
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
-#: modules/johncms/profile/templates/public/account.twig:28
+#: modules/johncms/profile/templates/public/account.twig:25
 msgid "My Devices"
 msgstr ""
 
@@ -331,7 +331,7 @@ msgid "Mail"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:162
-#: modules/johncms/profile/templates/public/account.twig:22
+#: modules/johncms/profile/templates/public/account.twig:19
 #: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
 msgid "Settings"
 msgstr ""
@@ -353,7 +353,7 @@ msgid "For registered users only"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:230
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:223
 msgid "Ban"
 msgstr ""
 
@@ -458,18 +458,10 @@ msgid "E-mail address is not confirmed"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:217
-msgid "Add to Contacts"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:218
-msgid "Remove from Contacts"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:224
 msgid "Edit"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:227
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:220
 #: modules/johncms/profile/templates/public/edit.twig:29
 #: modules/johncms/profile/templates/public/edit.twig:35
 #: modules/johncms/profile/templates/public/edit.twig:97
@@ -538,18 +530,11 @@ msgstr ""
 msgid "Files"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/account.twig:18
-#: modules/johncms/profile/templates/public/account.twig:19
-#: modules/johncms/profile/templates/public/edit.twig:175
-#: modules/johncms/profile/templates/public/view.twig:139
-msgid "Contacts"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/account.twig:20
+#: modules/johncms/profile/templates/public/account.twig:17
 msgid "Blocked"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/account.twig:24
+#: modules/johncms/profile/templates/public/account.twig:21
 msgid "System Settings"
 msgstr ""
 
@@ -636,7 +621,7 @@ msgstr ""
 #: modules/johncms/profile/templates/public/forum-settings.twig:30
 #: modules/johncms/profile/templates/public/images.twig:26
 #: modules/johncms/profile/templates/public/karma-vote.twig:36
-#: modules/johncms/profile/templates/public/mail-settings.twig:34
+#: modules/johncms/profile/templates/public/mail-settings.twig:35
 #: modules/johncms/profile/templates/public/password.twig:56
 #: modules/johncms/profile/templates/public/settings.twig:92
 msgid "Cancel"
@@ -743,6 +728,11 @@ msgstr ""
 msgid "About myself"
 msgstr ""
 
+#: modules/johncms/profile/templates/public/edit.twig:175
+#: modules/johncms/profile/templates/public/view.twig:139
+msgid "Contacts"
+msgstr ""
+
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:142
@@ -814,7 +804,7 @@ msgstr ""
 #: modules/johncms/profile/templates/public/edit.twig:273
 #: modules/johncms/profile/templates/public/forum-settings.twig:29
 #: modules/johncms/profile/templates/public/images.twig:25
-#: modules/johncms/profile/templates/public/mail-settings.twig:33
+#: modules/johncms/profile/templates/public/mail-settings.twig:34
 #: modules/johncms/profile/templates/public/password.twig:55
 #: modules/johncms/profile/templates/public/settings.twig:91
 msgid "Save"
@@ -900,7 +890,11 @@ msgid "All can write"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:29
-msgid "Only my contacts"
+msgid "Only people I already have a conversation with"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/mail-settings.twig:31
+msgid "Those in your blacklist cannot write to you either way."
 msgstr ""
 
 #: modules/johncms/profile/templates/public/password.twig:20

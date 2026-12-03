@@ -6,14 +6,14 @@ namespace Johncms\Modules\Mail\Application\Controllers;
 
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
-use Johncms\Modules\Mail\Application\UseCases\GetContactListUseCase;
+use Johncms\Modules\Mail\Application\UseCases\GetBlocklistUseCase;
 use Johncms\NavChain;
 
 final readonly class BlocklistIndexController
 {
     public function __construct(
         private NavChain $navChain,
-        private GetContactListUseCase $contacts,
+        private GetBlocklistUseCase $blocklist,
         private Session $session,
     ) {
     }
@@ -26,7 +26,7 @@ final readonly class BlocklistIndexController
 
         return new ViewResponse('@mail/public/blocklist.twig', [
             'title'        => __('Blacklist'),
-            'items'        => $this->contacts->getBlocklist(),
+            'items'        => $this->blocklist->execute(),
             'message'      => $this->session->getFlash('message') ?? '',
             'message_type' => $this->session->getFlash('message_type') ?? 'success',
         ]);

@@ -33,6 +33,13 @@ window.
    link, the notification count, two-way history, and an imported download. Reopen traffic after
    those checks pass.
 
+The mail has no contacts any more: whom a user talks to is the list of their conversations.
+`migrate` deletes the contacts of 9.x and keeps only the blacklist in `cms_contact`; the letters
+behind those contacts become conversations through the import. The setting "only my contacts"
+now lets write first only those the user already has a conversation with, and the "only friends"
+value of 9.x means the same. A contact added by the profile button without a single letter is
+not carried over: such a person has to be written to first.
+
 New attachments keep the name they were sent with. The kinds of files that can be attached are
 listed in `mail.attachment_extensions`; programs (exe, msi, apk, jar, ...) are no longer among the
 defaults. Add them back there if your community relies on them. Imported attachments are not

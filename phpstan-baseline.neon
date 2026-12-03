@@ -991,18 +991,6 @@ parameters:
 			path: modules/johncms/library/src/Application/UseCases/DeleteSectionUseCase.php
 
 		-
-			message: '#^Call to an undefined method Illuminate\\Database\\Query\\Builder\:\:with\(\)\.$#'
-			identifier: method.notFound
-			count: 1
-			path: modules/johncms/mail/src/Infrastructure/Persistence/Repository/EloquentContactRepository.php
-
-		-
-			message: '#^Property Johncms\\Modules\\Mail\\Domain\\Models\\Contact\:\:\$ban \(bool\) does not accept int\.$#'
-			identifier: assign.propertyType
-			count: 1
-			path: modules/johncms/mail/src/Infrastructure/Persistence/Repository/EloquentContactRepository.php
-
-		-
 			message: '#^Call to an undefined method Illuminate\\Database\\Query\\Builder\:\:unread\(\)\.$#'
 			identifier: method.notFound
 			count: 1

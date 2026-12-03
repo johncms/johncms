@@ -15,7 +15,7 @@ use Johncms\Modules\Mail\Application\DTO\SendMessageCommand;
 use Johncms\Modules\Mail\Application\Exceptions\SendMessageException;
 use Johncms\Modules\Mail\Application\Services\AttachmentRules;
 use Johncms\Modules\Mail\Domain\MessagePolicy;
-use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Modules\Mail\Domain\Repository\BlocklistRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Security\AntifloodCheckerInterface;
 use Johncms\Users\Repository\UserRepositoryInterface;
@@ -26,7 +26,7 @@ final readonly class SendMessageUseCase
 {
     public function __construct(
         private AccessCheckerInterface $accessChecker,
-        private ContactRepositoryInterface $contactRepository,
+        private BlocklistRepositoryInterface $blocklist,
         private AttachmentRules $attachments,
         private AntifloodCheckerInterface $antifloodChecker,
         private CurrentUser $currentUser,
@@ -73,10 +73,10 @@ final readonly class SendMessageUseCase
 
         $this->ensureRecipientAllowsMessages($recipient);
 
-        if ($this->contactRepository->isBlocked($me, $recipientId)) {
+        if ($this->blocklist->isBlocked($me, $recipientId)) {
             throw new SendMessageException(__('The user at your ignore list. Sending the message is impossible.'));
         }
-        if ($this->contactRepository->isBlocked($recipientId, $me)) {
+        if ($this->blocklist->isBlocked($recipientId, $me)) {
             throw new SendMessageException(__('The user added you in the ignore list. Sending the message isn\'t possible.'));
         }
 
@@ -112,10 +112,6 @@ final readonly class SendMessageUseCase
             $this->transactions->run(function () use ($authorId, $recipientId, $text, $file): void {
                 $now = time();
                 $this->dialogRepository->append($authorId, $recipientId, $text, $now, $file?->id);
-                $this->contactRepository->addContact($authorId, $recipientId);
-                $this->contactRepository->addContact($recipientId, $authorId);
-                $this->contactRepository->updateContactTime($authorId, $recipientId, $now);
-                $this->contactRepository->updateContactTime($recipientId, $authorId, $now);
                 $this->currentUser->user()->update(['lastpost' => $now]);
             });
         } catch (Throwable $exception) {
@@ -133,20 +129,14 @@ final readonly class SendMessageUseCase
             return;
         }
 
+        // 9.x also had 2, "only friends", with no way to name a friend: it closes the mail as 1 does.
         $setMail = is_array($recipient->set_mail) ? $recipient->set_mail : [];
-        $access = (int) ($setMail['access'] ?? 0);
-        if ($access === 0) {
+        if ((int) ($setMail['access'] ?? 0) === 0) {
             return;
         }
 
-        $contact = $this->contactRepository->findContact($recipient->id, $this->currentUser->id());
-
-        if ($access === 1 && $contact === null) {
-            throw new SendMessageException(__('To this user can write only contacts'));
-        }
-
-        if ($access === 2 && ($contact === null || ! $contact->friends)) {
-            throw new SendMessageException(__('To this user can write only friends'));
+        if ($this->dialogRepository->findDialogId($recipient->id, $this->currentUser->id()) === null) {
+            throw new SendMessageException(__('This user only accepts messages from people they already have a conversation with.'));
         }
     }
 

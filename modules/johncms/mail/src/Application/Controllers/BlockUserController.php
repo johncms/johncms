@@ -45,7 +45,7 @@ final readonly class BlockUserController
         $data = [
             'form_action'     => '/mail/block/' . $userId . ($this->fromChat($request) ? '?back=chat' : ''),
             'message'         => __('The user will not be able to write to you, and you will not be able to write to them until you unblock them.'),
-            'back_url'        => $this->fromChat($request) ? '/mail/' . $userId : '/mail/contacts',
+            'back_url'        => $this->fromChat($request) ? '/mail/' . $userId : '/profile/' . $userId . '/',
             'submit_btn_name' => __('Block'),
         ];
 

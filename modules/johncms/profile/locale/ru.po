@@ -1485,3 +1485,9 @@ msgstr "все %s"
 
 msgid "Open"
 msgstr "Открыть"
+
+msgid "Only people I already have a conversation with"
+msgstr "Только те, с кем у меня уже есть диалог"
+
+msgid "Those in your blacklist cannot write to you either way."
+msgstr "Пользователи из вашего чёрного списка не могут писать вам в любом случае."

@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Profile\Application\UseCases;
 
 use Johncms\Auth\CurrentUser;
-use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Modules\Mail\Domain\Repository\BlocklistRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Profile\Application\DTO\AccountDTO;
 use Johncms\View\Profile\AccountRowProviderInterface;
@@ -15,7 +15,7 @@ final readonly class GetAccountUseCase
     /** @param iterable<AccountRowProviderInterface> $accountRowProviders */
     public function __construct(
         private iterable $accountRowProviders,
-        private ContactRepositoryInterface $contactRepository,
+        private BlocklistRepositoryInterface $blocklist,
         private CurrentUser $currentUser,
         private DialogRepositoryInterface $dialogs,
     ) {
@@ -42,8 +42,7 @@ final readonly class GetAccountUseCase
             dialogs: $counts['dialogs'],
             newMessages: $counts['unread'],
             files: $counts['files'],
-            contacts: $this->contactRepository->countContacts($userId),
-            blockedContacts: $this->contactRepository->countBlocked($userId),
+            blocked: $this->blocklist->count($userId),
         );
     }
 }

@@ -4,8 +4,9 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Mail;
 
+use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Modules\Mail\Domain\MessagePolicy;
-use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Modules\Mail\Domain\Repository\BlocklistRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\FunctionalUserFactory;
@@ -119,28 +120,32 @@ final class ChatPageTest extends FunctionalTestCase
     {
         $alice = FunctionalUserFactory::create();
         $bob = FunctionalUserFactory::create();
+        // 2 is "only friends" of 9.x: it closes the mail to strangers as 1 does
         $bob->update(['set_mail' => ['access' => 2]]);
-        $contact = di(ContactRepositoryInterface::class);
+        $blocklist = di(BlocklistRepositoryInterface::class);
 
-        $uri = '/mail/' . $bob->id;
-        $cookies = $this->actingAs($alice);
-        $send = fn (string $text) => $this->handleRequest(
-            $uri,
+        $aliceCookies = $this->actingAs($alice);
+        $send = fn (string $text, array $cookies, int $to) => $this->handleRequest(
+            '/mail/' . $to,
             'POST',
             $this->withCsrfToken(['text' => $text]),
             cookies: $cookies,
             catch: false,
         );
 
-        self::assertSame(422, $send('Private message')->getStatusCode());
-        $contact->addContact($bob->id, $alice->id, ['friends' => 1]);
-        $contact->blockUser($bob->id, $alice->id);
-        self::assertSame(422, $send('Recipient blocked the sender')->getStatusCode());
-        $contact->unblockUser($bob->id, $alice->id);
-        $contact->blockUser($alice->id, $bob->id);
-        self::assertSame(422, $send('Sender blocked the recipient')->getStatusCode());
-        $contact->unblockUser($alice->id, $bob->id);
-        self::assertSame(303, $send('Allowed after unblocking')->getStatusCode());
+        self::assertSame(422, $send('A stranger writes first', $aliceCookies, $bob->id)->getStatusCode());
+        self::assertSame(303, $send('Bob starts the conversation', $this->actingAs($bob), $alice->id)->getStatusCode());
+        $aliceCookies = $this->actingAs($alice);
+        self::assertSame(303, $send('Now Alice may answer', $aliceCookies, $bob->id)->getStatusCode());
+
+        $blocklist->block($bob->id, $alice->id);
+        self::assertSame(422, $send('Recipient blocked the sender', $aliceCookies, $bob->id)->getStatusCode());
+        $blocklist->unblock($bob->id, $alice->id);
+        $blocklist->block($alice->id, $bob->id);
+        self::assertSame(422, $send('Sender blocked the recipient', $aliceCookies, $bob->id)->getStatusCode());
+        $blocklist->unblock($alice->id, $bob->id);
+        Capsule::table('users')->where('id', $alice->id)->update(['lastpost' => 0]);
+        self::assertSame(303, $send('Allowed after unblocking', $aliceCookies, $bob->id)->getStatusCode());
     }
 
     public function testAMessageLongerThanTheLimitIsRefusedWithItsDraftKept(): void
@@ -229,7 +234,7 @@ final class ChatPageTest extends FunctionalTestCase
     {
         $alice = FunctionalUserFactory::create();
         $bob = FunctionalUserFactory::create();
-        $contacts = di(ContactRepositoryInterface::class);
+        $blocklist = di(BlocklistRepositoryInterface::class);
         $aliceCookies = $this->actingAs($alice);
         $page = fn (array $cookies, int $peerId): string => (string) $this->handleRequest('/mail/' . $peerId, cookies: $cookies, catch: false)->getContent();
 
@@ -237,7 +242,7 @@ final class ChatPageTest extends FunctionalTestCase
         self::assertStringContainsString('data-mail-composer', $open);
         self::assertStringContainsString('/mail/block/' . $bob->id . '?back=chat', $open);
 
-        $contacts->blockUser($alice->id, $bob->id);
+        $blocklist->block($alice->id, $bob->id);
         $blocking = $page($aliceCookies, $bob->id);
         self::assertStringNotContainsString('data-mail-composer', $blocking);
         self::assertStringContainsString('site-mail-blocked', $blocking);

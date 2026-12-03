@@ -5,12 +5,12 @@ declare(strict_types=1);
 namespace Johncms\Modules\Mail\Application\UseCases;
 
 use Johncms\Auth\CurrentUser;
-use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Modules\Mail\Domain\Repository\BlocklistRepositoryInterface;
 
 final readonly class BlockUserUseCase
 {
     public function __construct(
-        private ContactRepositoryInterface $contactRepository,
+        private BlocklistRepositoryInterface $blocklist,
         private CurrentUser $currentUser,
     ) {
     }
@@ -27,6 +27,6 @@ final readonly class BlockUserUseCase
             throw new \InvalidArgumentException(__('You cannot block yourself'));
         }
 
-        $this->contactRepository->blockUser($this->currentUser->id(), $userIdToBlock);
+        $this->blocklist->block($this->currentUser->id(), $userIdToBlock);
     }
 }

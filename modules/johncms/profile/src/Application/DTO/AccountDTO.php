@@ -16,8 +16,7 @@ final readonly class AccountDTO
         public int $dialogs,
         public int $newMessages,
         public int $files,
-        public int $contacts,
-        public int $blockedContacts,
+        public int $blocked,
     ) {
     }
 }

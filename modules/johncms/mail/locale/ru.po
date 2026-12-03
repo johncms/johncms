@@ -591,3 +591,9 @@ msgstr "%s у вас в чёрном списке. Чтобы снова пис�
 
 msgid "%s has added you to their blacklist. You cannot write to them."
 msgstr "%s добавил(а) вас в чёрный список. Писать этому пользователю нельзя."
+
+msgid "The user will be able to write to you again."
+msgstr "Пользователь снова сможет вам писать."
+
+msgid "This user only accepts messages from people they already have a conversation with."
+msgstr "Этот пользователь принимает сообщения только от тех, с кем у него уже есть диалог."

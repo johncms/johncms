@@ -1,7 +1,7 @@
 {#
     The users whose messages do not reach the visitor.
 
-    @var items        array  \Johncms\Modules\Mail\Application\DTO\ContactItemDTO
+    @var items        array  \Johncms\Modules\Mail\Application\DTO\BlockedUserDTO
     @var message      string The result of the last action, empty for none.
     @var message_type string
 #}
@@ -23,7 +23,6 @@
                         meta: __('Blocked since %s')|format(item.since),
                         actions: [
                             {url: '/mail/unblock/' ~ item.id, label: __('Unblock'), icon: 'rotate-ccw'},
-                            {url: '/mail/delete-contact/' ~ item.id, label: __('Delete contact'), icon: 'trash-2', danger: true},
                         ],
                     } only %}
                 {% endfor %}
