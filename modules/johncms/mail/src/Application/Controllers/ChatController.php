@@ -18,6 +18,7 @@ use Johncms\Modules\Mail\Application\UseCases\GetChatAttachmentUseCase;
 use Johncms\Modules\Mail\Application\UseCases\GetChatUseCase;
 use Johncms\Modules\Mail\Application\UseCases\SendMessageUseCase;
 use Johncms\Modules\Mail\Domain\MessageAction;
+use Johncms\Http\Session;
 use Johncms\NavChain;
 use Johncms\View\RendererInterface;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
@@ -39,6 +40,7 @@ final readonly class ChatController
         private ChangeChatUseCase $changeChat,
         private RendererInterface $renderer,
         private NavChain $navChain,
+        private Session $session,
     ) {
     }
 
@@ -205,6 +207,8 @@ final readonly class ChatController
             'search'        => $search,
             'recipients'    => $this->chat->findRecipients($search),
             'unread_marker' => $openedAtStart ? $chat->firstUnread ?? 0 : 0,
+            'message'       => $this->session->getFlash('message') ?? '',
+            'message_type'  => $this->session->getFlash('message_type') ?? 'success',
         ], $error === null ? Response::HTTP_OK : Response::HTTP_UNPROCESSABLE_ENTITY);
     }
 

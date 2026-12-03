@@ -10,6 +10,7 @@ use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Symfony\Component\HttpFoundation\RedirectResponse;
+use Symfony\Component\HttpFoundation\Response;
 
 final readonly class BlockUserController
 {
@@ -32,7 +33,7 @@ final readonly class BlockUserController
                 $this->session->flash('message_type', 'error');
             }
 
-            return new RedirectResponse('/mail/blocklist');
+            return new RedirectResponse($this->fromChat($request) ? '/mail/' . $userId : '/mail/blocklist', Response::HTTP_SEE_OTHER);
         }
 
         // Show confirmation page
@@ -42,9 +43,9 @@ final readonly class BlockUserController
         $this->navChain->add(__('Block user'));
 
         $data = [
-            'form_action'     => '/mail/block/' . $userId,
+            'form_action'     => '/mail/block/' . $userId . ($this->fromChat($request) ? '?back=chat' : ''),
             'message'         => __('The user will not be able to write to you, and you will not be able to write to them until you unblock them.'),
-            'back_url'        => '/mail/' . $userId,
+            'back_url'        => $this->fromChat($request) ? '/mail/' . $userId : '/mail/contacts',
             'submit_btn_name' => __('Block'),
         ];
 
@@ -56,5 +57,11 @@ final readonly class BlockUserController
                 'data'       => $data,
             ]
         );
+    }
+
+    /** The action was asked for from the conversation, so the user returns there. */
+    private function fromChat(Request $request): bool
+    {
+        return $request->queryParam('back') === 'chat';
     }
 }

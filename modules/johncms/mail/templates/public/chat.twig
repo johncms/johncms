@@ -10,12 +10,17 @@
     @var search        string      What the search for a recipient was given.
     @var recipients    array       Users found, \Johncms\Modules\Mail\Domain\DTO\RecipientDTO.
     @var unread_marker int         The message the unread ones start from when the page was built, 0 for none.
+    @var message       string      The result of the last action, empty for none.
+    @var message_type  string
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content_class %}site-content--mail{% endblock %}
 
 {% block content %}
+    {% if message %}
+        {% include '@theme/components/toast.twig' with {message: message, type: message_type} only %}
+    {% endif %}
     {% set peer = chat.peer %}
     {% include '@mail/public/components/nav.twig' with {active: 'chat'} only %}
     <div class="site-mail{{ peer or compose ? ' site-mail--open' : '' }}" data-mail-chat

@@ -37,10 +37,17 @@
                     {% include '@theme/components/icon.twig' with {name: 'user', size: 15} only %}
                     <span>{{ __('Profile') }}</span>
                 </a>
-                <a class="site-popover__item" href="/mail/block/{{ peer.id }}">
-                    {% include '@theme/components/icon.twig' with {name: 'ban', size: 15} only %}
-                    <span>{{ __('Add to blacklist') }}</span>
-                </a>
+                {% if chat.blockedByMe %}
+                    <a class="site-popover__item" href="/mail/unblock/{{ peer.id }}?back=chat">
+                        {% include '@theme/components/icon.twig' with {name: 'rotate-ccw', size: 15} only %}
+                        <span>{{ __('Remove from blacklist') }}</span>
+                    </a>
+                {% else %}
+                    <a class="site-popover__item" href="/mail/block/{{ peer.id }}?back=chat">
+                        {% include '@theme/components/icon.twig' with {name: 'ban', size: 15} only %}
+                        <span>{{ __('Add to blacklist') }}</span>
+                    </a>
+                {% endif %}
                 <details data-mail-modal data-mail-clear {% if not chat.messages %}hidden{% endif %}>
                     <summary class="site-popover__item site-popover__item--danger">
                         {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 15} only %}
@@ -78,48 +85,62 @@
         </a>
     </div>
 
-    <form id="mail-latest" class="site-mail-composer" action="/mail/{{ peer.id }}" method="post" enctype="multipart/form-data"
-          data-mail-composer data-edit-action="/mail/{{ peer.id }}/change">
-        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-        <div class="site-mail-composer__editing" data-mail-editing hidden>
-            {% include '@theme/components/icon.twig' with {name: 'pencil', size: 15} only %}
-            <span>{{ __('Editing the message') }}</span>
-            <button type="button" class="btn btn-sm btn-icon ms-auto" data-mail-edit-cancel aria-label="{{ __('Cancel editing') }}">
-                {% include '@theme/components/icon.twig' with {name: 'x', size: 15} only %}
-            </button>
-        </div>
-        <p class="alert alert-danger site-mail-composer__error" role="alert" data-mail-error {% if not error %}hidden{% endif %}>{{ error }}</p>
-        {% include '@theme/components/editor.twig' with {
-            name: 'text',
-            id: 'mail-text',
-            label: __('Message'),
-            label_hidden: true,
-            value: text,
-            placeholder: __('Write a message…'),
-            toolbar: 'compact',
-            required: true,
-        } only %}
-        <div class="site-mail-composer__bar">
-            {% if file_limit > 0 %}
-                <div class="site-mail-attach" data-mail-attach>
-                    <label for="mail-attachment" class="btn btn-sm btn-icon site-mail-attach__button" title="{{ __('Attach a file') }}">
-                        {% include '@theme/components/icon.twig' with {name: 'paperclip', size: 17} only %}
-                        <span class="visually-hidden">{{ __('Attach a file') }}</span>
-                    </label>
-                    <input type="file" id="mail-attachment" name="attachment" class="form-control form-control-sm site-mail-attach__input"
-                           aria-describedby="mail-file-limit">
-                    <span class="site-mail-attach__chip" data-mail-file hidden>
-                        {% include '@theme/components/icon.twig' with {name: 'file', size: 14} only %}
-                        <span data-mail-file-name></span>
-                        <button type="button" class="btn-close" data-mail-file-remove aria-label="{{ __('Remove the file') }}"></button>
-                    </span>
-                    <small id="mail-file-limit" class="site-mail-attach__limit">{{ __('Up to %s')|format(file_limit|format_size) }}</small>
-                </div>
+    {% if chat.blockedByMe or chat.blockedMe %}
+        <div class="site-mail-blocked" id="mail-latest">
+            {% include '@theme/components/icon.twig' with {name: 'ban', size: 16} only %}
+            <p class="site-mail-blocked__text">
+                {{ chat.blockedByMe
+                    ? __('%s is in your blacklist. Remove them from it to write again.')|format(peer.name)
+                    : __('%s has added you to their blacklist. You cannot write to them.')|format(peer.name) }}
+            </p>
+            {% if chat.blockedByMe %}
+                <a href="/mail/unblock/{{ peer.id }}?back=chat" class="btn btn-sm btn-outline-secondary">{{ __('Unblock') }}</a>
             {% endif %}
-            <button class="btn btn-primary btn-sm site-mail-send" type="submit" title="{{ __('Send') }} (Ctrl+Enter)">
-                <span>{{ __('Send') }}</span>
-                {% include '@theme/components/icon.twig' with {name: 'send', size: 15} only %}
-            </button>
         </div>
-    </form>
+    {% else %}
+        <form id="mail-latest" class="site-mail-composer" action="/mail/{{ peer.id }}" method="post" enctype="multipart/form-data"
+              data-mail-composer data-edit-action="/mail/{{ peer.id }}/change">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+            <div class="site-mail-composer__editing" data-mail-editing hidden>
+                {% include '@theme/components/icon.twig' with {name: 'pencil', size: 15} only %}
+                <span>{{ __('Editing the message') }}</span>
+                <button type="button" class="btn btn-sm btn-icon ms-auto" data-mail-edit-cancel aria-label="{{ __('Cancel editing') }}">
+                    {% include '@theme/components/icon.twig' with {name: 'x', size: 15} only %}
+                </button>
+            </div>
+            <p class="alert alert-danger site-mail-composer__error" role="alert" data-mail-error {% if not error %}hidden{% endif %}>{{ error }}</p>
+            {% include '@theme/components/editor.twig' with {
+                name: 'text',
+                id: 'mail-text',
+                label: __('Message'),
+                label_hidden: true,
+                value: text,
+                placeholder: __('Write a message…'),
+                toolbar: 'compact',
+                required: true,
+            } only %}
+            <div class="site-mail-composer__bar">
+                {% if file_limit > 0 %}
+                    <div class="site-mail-attach" data-mail-attach>
+                        <label for="mail-attachment" class="btn btn-sm btn-icon site-mail-attach__button" title="{{ __('Attach a file') }}">
+                            {% include '@theme/components/icon.twig' with {name: 'paperclip', size: 17} only %}
+                            <span class="visually-hidden">{{ __('Attach a file') }}</span>
+                        </label>
+                        <input type="file" id="mail-attachment" name="attachment" class="form-control form-control-sm site-mail-attach__input"
+                               aria-describedby="mail-file-limit">
+                        <span class="site-mail-attach__chip" data-mail-file hidden>
+                            {% include '@theme/components/icon.twig' with {name: 'file', size: 14} only %}
+                            <span data-mail-file-name></span>
+                            <button type="button" class="btn-close" data-mail-file-remove aria-label="{{ __('Remove the file') }}"></button>
+                        </span>
+                        <small id="mail-file-limit" class="site-mail-attach__limit">{{ __('Up to %s')|format(file_limit|format_size) }}</small>
+                    </div>
+                {% endif %}
+                <button class="btn btn-primary btn-sm site-mail-send" type="submit" title="{{ __('Send') }} (Ctrl+Enter)">
+                    <span>{{ __('Send') }}</span>
+                    {% include '@theme/components/icon.twig' with {name: 'send', size: 15} only %}
+                </button>
+            </div>
+        </form>
+    {% endif %}
 </div>

@@ -224,4 +224,37 @@ final class ChatPageTest extends FunctionalTestCase
         $page = (string) $this->handleRequest('/mail?new=1', cookies: $cookies, catch: false)->getContent();
         self::assertStringContainsString('data-mail-search', $page);
     }
+
+    public function testABlockedConversationShowsWhyItCannotBeWrittenTo(): void
+    {
+        $alice = FunctionalUserFactory::create();
+        $bob = FunctionalUserFactory::create();
+        $contacts = di(ContactRepositoryInterface::class);
+        $aliceCookies = $this->actingAs($alice);
+        $page = fn (array $cookies, int $peerId): string => (string) $this->handleRequest('/mail/' . $peerId, cookies: $cookies, catch: false)->getContent();
+
+        $open = $page($aliceCookies, $bob->id);
+        self::assertStringContainsString('data-mail-composer', $open);
+        self::assertStringContainsString('/mail/block/' . $bob->id . '?back=chat', $open);
+
+        $contacts->blockUser($alice->id, $bob->id);
+        $blocking = $page($aliceCookies, $bob->id);
+        self::assertStringNotContainsString('data-mail-composer', $blocking);
+        self::assertStringContainsString('site-mail-blocked', $blocking);
+        self::assertStringContainsString('/mail/unblock/' . $bob->id . '?back=chat', $blocking);
+
+        $blocked = $page($this->actingAs($bob), $alice->id);
+        self::assertStringNotContainsString('data-mail-composer', $blocked);
+        self::assertStringContainsString('site-mail-blocked', $blocked);
+        self::assertStringNotContainsString('/mail/unblock/', $blocked);
+
+        $unblocked = $this->handleRequest(
+            '/mail/unblock/' . $bob->id . '?back=chat',
+            'POST',
+            $this->withCsrfToken(['submit' => '1']),
+            cookies: $aliceCookies,
+        );
+        self::assertSame('/mail/' . $bob->id, $unblocked->headers->get('Location'));
+        self::assertStringContainsString('data-mail-composer', $page($aliceCookies, $bob->id));
+    }
 }

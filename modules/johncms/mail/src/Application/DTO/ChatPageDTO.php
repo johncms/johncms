@@ -27,6 +27,10 @@ final readonly class ChatPageDTO
         public ?int $latest,
         /** The message the history is shown from, 0 when it ends with the latest one. */
         public int $from = 0,
+        /** The current user has the other participant in the blacklist. */
+        public bool $blockedByMe = false,
+        /** The other participant has the current user in the blacklist. */
+        public bool $blockedMe = false,
     ) {
     }
 

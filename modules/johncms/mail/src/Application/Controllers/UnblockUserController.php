@@ -10,6 +10,7 @@ use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Symfony\Component\HttpFoundation\RedirectResponse;
+use Symfony\Component\HttpFoundation\Response;
 
 final readonly class UnblockUserController
 {
@@ -27,7 +28,7 @@ final readonly class UnblockUserController
             $this->session->flash('message', __('User unblocked successfully'));
             $this->session->flash('message_type', 'success');
 
-            return new RedirectResponse('/mail/blocklist');
+            return new RedirectResponse($this->fromChat($request) ? '/mail/' . $userId : '/mail/blocklist', Response::HTTP_SEE_OTHER);
         }
 
         // Show confirmation page
@@ -37,9 +38,9 @@ final readonly class UnblockUserController
         $this->navChain->add(__('Unblock user'));
 
         $data = [
-            'form_action'     => '/mail/unblock/' . $userId,
+            'form_action'     => '/mail/unblock/' . $userId . ($this->fromChat($request) ? '?back=chat' : ''),
             'message'         => __('You really want to unblock contact?'),
-            'back_url'        => '/mail/blocklist',
+            'back_url'        => $this->fromChat($request) ? '/mail/' . $userId : '/mail/blocklist',
             'submit_btn_name' => __('Unblock'),
             'submit_class'    => 'btn-primary',
         ];
@@ -52,5 +53,11 @@ final readonly class UnblockUserController
                 'data'       => $data,
             ]
         );
+    }
+
+    /** The action was asked for from the conversation, so the user returns there. */
+    private function fromChat(Request $request): bool
+    {
+        return $request->queryParam('back') === 'chat';
     }
 }

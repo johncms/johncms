@@ -261,7 +261,7 @@ msgstr "Доступ запрещен"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:44
 msgid "Message cannot be empty"
-msgstr "Собщение не может быть пустым"
+msgstr "Сообщение не может быть пустым"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:48
 msgid "You cannot send messages to yourself"
@@ -274,11 +274,11 @@ msgstr "Вы не можете так часто добавлять сообще
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:61
 msgid "The user at your ignore list. Sending the message is impossible."
-msgstr "Пользователь у Вас в игноре. Отправка сообщения не возможна."
+msgstr "Пользователь у вас в чёрном списке. Отправка сообщения невозможна."
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:64
 msgid "The user added you in the ignore list. Sending the message isn't possible."
-msgstr "Пользователь добаил Вас в игнор. Отправка сообщения не возможна."
+msgstr "Пользователь добавил вас в чёрный список. Отправка сообщения невозможна."
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:75
 msgid "Message already exists"
@@ -582,3 +582,12 @@ msgstr "Файлов пока нет"
 
 msgid "Files sent in your conversations will be collected here."
 msgstr "Здесь соберутся файлы из ваших диалогов."
+
+msgid "Remove from blacklist"
+msgstr "Убрать из чёрного списка"
+
+msgid "%s is in your blacklist. Remove them from it to write again."
+msgstr "%s у вас в чёрном списке. Чтобы снова писать, уберите пользователя из него."
+
+msgid "%s has added you to their blacklist. You cannot write to them."
+msgstr "%s добавил(а) вас в чёрный список. Писать этому пользователю нельзя."

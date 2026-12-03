@@ -10,6 +10,7 @@ use Johncms\Modules\Mail\Application\DTO\ChatQuery;
 use Johncms\Modules\Mail\Application\DTO\ChatMessageDTO;
 use Johncms\Modules\Mail\Application\Services\ChatViewMapper;
 use Johncms\Modules\Mail\Domain\DTO\RecipientDTO;
+use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\RecipientRepositoryInterface;
 
@@ -28,6 +29,7 @@ final readonly class GetChatUseCase
         private DialogRepositoryInterface $dialogs,
         private RecipientRepositoryInterface $recipients,
         private ChatViewMapper $mapper,
+        private ContactRepositoryInterface $contacts,
     ) {
     }
 
@@ -74,6 +76,8 @@ final readonly class GetChatUseCase
             firstUnread: $firstUnread,
             latest: $latest,
             from: $from,
+            blockedByMe: $peer !== null && $this->contacts->isBlocked($userId, $peer->id),
+            blockedMe: $peer !== null && $this->contacts->isBlocked($peer->id, $userId),
         );
     }
 
