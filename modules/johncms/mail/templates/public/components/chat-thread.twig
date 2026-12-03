@@ -1,0 +1,125 @@
+{#
+    The open conversation: who it is with, its history and the form to answer.
+
+    @var chat          \Johncms\Modules\Mail\Application\DTO\ChatPageDTO
+    @var text          string
+    @var error         string|null
+    @var file_limit    int
+    @var unread_marker int
+#}
+{% set peer = chat.peer %}
+<div class="site-mail-thread">
+    <header class="site-mail-head">
+        <a href="/mail" class="btn btn-sm btn-icon site-mail-head__back" data-mail-back aria-label="{{ __('All conversations') }}">
+            {% include '@theme/components/icon.twig' with {name: 'arrow-left', size: 18} only %}
+        </a>
+        <a class="site-mail-head__peer" href="/profile/{{ peer.id }}/">
+            <span class="site-mail-avatar{{ peer.online ? ' is-online' : '' }}">
+                <img src="{{ avatar(peer.id) }}" width="40" height="40" alt="">
+            </span>
+            <span class="site-mail-head__who">
+                <strong>{{ peer.name }}</strong>
+                <small>
+                    {%- if peer.online -%}
+                        {{ __('Online') }}
+                    {%- elseif peer.lastSeen -%}
+                        {{ __('Last visit: %s')|format(peer.lastSeen) }}
+                    {%- endif -%}
+                </small>
+            </span>
+        </a>
+        <details class="site-popover site-mail-head__menu" data-site-popover>
+            <summary class="btn btn-sm btn-icon" aria-label="{{ __('Actions') }}">
+                {% include '@theme/components/icon.twig' with {name: 'ellipsis', size: 18} only %}
+            </summary>
+            <div class="site-popover__panel">
+                <a class="site-popover__item" href="/profile/{{ peer.id }}/">
+                    {% include '@theme/components/icon.twig' with {name: 'user', size: 15} only %}
+                    <span>{{ __('Profile') }}</span>
+                </a>
+                <a class="site-popover__item" href="/mail/block/{{ peer.id }}">
+                    {% include '@theme/components/icon.twig' with {name: 'ban', size: 15} only %}
+                    <span>{{ __('Add to blacklist') }}</span>
+                </a>
+                <details data-mail-modal data-mail-clear {% if not chat.messages %}hidden{% endif %}>
+                    <summary class="site-popover__item site-popover__item--danger">
+                        {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 15} only %}
+                        <span>{{ __('Clear messages') }}</span>
+                    </summary>
+                    <form action="/mail/{{ peer.id }}/change" method="post">
+                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                        <p>{{ __('The messages will disappear only for you; %s keeps them.')|format(peer.name) }}</p>
+                        <button class="btn btn-danger" name="action" value="clear">{{ __('Clear messages') }}</button>
+                    </form>
+                </details>
+            </div>
+        </details>
+    </header>
+
+    <div class="site-mail-body">
+        <div class="site-mail-scroll" data-mail-scroll>
+            <a href="?before={{ chat.older }}" class="btn btn-sm btn-outline-secondary site-mail-more" data-mail-older {% if not chat.older %}hidden{% endif %}>
+                {{ __('Earlier messages') }}
+            </a>
+            <div class="site-mail-timeline" data-mail-messages>
+                {% include '@mail/public/components/chat-messages.twig' with {chat: chat, unread_marker: unread_marker} only %}
+            </div>
+            <p class="site-mail-scroll__empty" data-mail-empty {% if chat.messages %}hidden{% endif %}>
+                {{ __('No messages yet. Say hello!') }}
+            </p>
+            <a href="?from={{ chat.newer }}" class="btn btn-sm btn-outline-secondary site-mail-more" data-mail-newer {% if not chat.newer %}hidden{% endif %}>
+                {{ __('Later messages') }}
+            </a>
+        </div>
+        <a href="?from=-1&amp;read_latest=1#mail-latest" class="btn btn-icon site-mail-jump" data-mail-latest
+           aria-label="{{ __('Go to the latest message') }}" {% if not chat.newer %}hidden{% endif %}>
+            {% include '@theme/components/icon.twig' with {name: 'arrow-down', size: 18} only %}
+            <span class="badge rounded-pill text-bg-primary" data-mail-latest-count hidden></span>
+        </a>
+    </div>
+
+    <form id="mail-latest" class="site-mail-composer" action="/mail/{{ peer.id }}" method="post" enctype="multipart/form-data"
+          data-mail-composer data-edit-action="/mail/{{ peer.id }}/change">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <div class="site-mail-composer__editing" data-mail-editing hidden>
+            {% include '@theme/components/icon.twig' with {name: 'pencil', size: 15} only %}
+            <span>{{ __('Editing the message') }}</span>
+            <button type="button" class="btn btn-sm btn-icon ms-auto" data-mail-edit-cancel aria-label="{{ __('Cancel editing') }}">
+                {% include '@theme/components/icon.twig' with {name: 'x', size: 15} only %}
+            </button>
+        </div>
+        <p class="alert alert-danger site-mail-composer__error" role="alert" data-mail-error {% if not error %}hidden{% endif %}>{{ error }}</p>
+        {% include '@theme/components/editor.twig' with {
+            name: 'text',
+            id: 'mail-text',
+            label: __('Message'),
+            label_hidden: true,
+            value: text,
+            placeholder: __('Write a message…'),
+            toolbar: 'compact',
+            required: true,
+        } only %}
+        <div class="site-mail-composer__bar">
+            {% if file_limit > 0 %}
+                <div class="site-mail-attach" data-mail-attach>
+                    <label for="mail-attachment" class="btn btn-sm btn-icon site-mail-attach__button" title="{{ __('Attach a file') }}">
+                        {% include '@theme/components/icon.twig' with {name: 'paperclip', size: 17} only %}
+                        <span class="visually-hidden">{{ __('Attach a file') }}</span>
+                    </label>
+                    <input type="file" id="mail-attachment" name="attachment" class="form-control form-control-sm site-mail-attach__input"
+                           aria-describedby="mail-file-limit">
+                    <span class="site-mail-attach__chip" data-mail-file hidden>
+                        {% include '@theme/components/icon.twig' with {name: 'file', size: 14} only %}
+                        <span data-mail-file-name></span>
+                        <button type="button" class="btn-close" data-mail-file-remove aria-label="{{ __('Remove the file') }}"></button>
+                    </span>
+                    <small id="mail-file-limit" class="site-mail-attach__limit">{{ __('Up to %s')|format(file_limit|format_size) }}</small>
+                </div>
+            {% endif %}
+            <button class="btn btn-primary btn-sm site-mail-send" type="submit" title="{{ __('Send') }} (Ctrl+Enter)">
+                <span>{{ __('Send') }}</span>
+                {% include '@theme/components/icon.twig' with {name: 'send', size: 15} only %}
+            </button>
+        </div>
+    </form>
+</div>

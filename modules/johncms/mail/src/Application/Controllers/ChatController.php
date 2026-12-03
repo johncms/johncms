@@ -18,6 +18,7 @@ use Johncms\Modules\Mail\Application\UseCases\GetChatAttachmentUseCase;
 use Johncms\Modules\Mail\Application\UseCases\GetChatUseCase;
 use Johncms\Modules\Mail\Application\UseCases\SendMessageUseCase;
 use Johncms\Modules\Mail\Domain\MessageAction;
+use Johncms\NavChain;
 use Johncms\View\RendererInterface;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\HeaderUtils;
@@ -28,6 +29,8 @@ use Symfony\Component\HttpFoundation\StreamedResponse;
 
 final readonly class ChatController
 {
+    private const int SEARCH_LENGTH = 50;
+
     public function __construct(
         private GetChatUseCase $chat,
         private SendMessageUseCase $sendMessage,
@@ -35,6 +38,7 @@ final readonly class ChatController
         private UploadedFileMapper $uploads,
         private ChangeChatUseCase $changeChat,
         private RendererInterface $renderer,
+        private NavChain $navChain,
     ) {
     }
 
@@ -83,6 +87,8 @@ final readonly class ChatController
             $request->queryInt('from'),
             $request->queryInt('before'),
             $request->queryInt('page', 1),
+            $request->queryInt('limit'),
+            $request->queryInt('unread'),
         ]));
         $headers = ['Cache-Control' => 'private, no-store'];
         if ($cursor === $request->body('cursor')) {
@@ -90,19 +96,24 @@ final readonly class ChatController
         }
 
         $chat = $this->load($request, $id, markRead: false);
+        $messages = [
+            'chat'          => $chat,
+            'unread_marker' => max(0, $request->queryInt('unread')),
+        ];
 
         return new JsonResponse([
             'cursor'   => $cursor,
             'dialogs'  => $this->renderer->render('@mail/public/components/chat-dialogs.twig', ['chat' => $chat]),
-            'messages' => $this->renderer->render('@mail/public/components/chat-messages.twig', ['chat' => $chat]),
+            'messages' => $this->renderer->render('@mail/public/components/chat-messages.twig', $messages),
             'older'    => $chat->older,
             'newer'    => $chat->newer,
             'latest'   => $chat->latest,
         ], Response::HTTP_OK, $headers);
     }
 
-    public function change(Request $request, int $id): RedirectResponse|ViewResponse
+    public function change(Request $request, int $id): RedirectResponse|ViewResponse|JsonResponse
     {
+        $json = $request->headers->get('Accept') === 'application/json';
         $action = MessageAction::tryFrom($request->body('action'));
         $messageId = filter_var($request->body('message_id'), FILTER_VALIDATE_INT) ?: 0;
         try {
@@ -111,10 +122,30 @@ final readonly class ChatController
             }
             $this->changeChat->execute($id, $action, $messageId, $request->body('text'));
         } catch (ChangeMessageException $exception) {
+            if ($json) {
+                return new JsonResponse(['error' => $exception->getMessage()], Response::HTTP_UNPROCESSABLE_ENTITY);
+            }
+
             return $this->page($request, $id, error: $exception->getMessage());
         }
 
+        if ($json) {
+            return new JsonResponse(['changed' => true]);
+        }
+
         return new RedirectResponse('/mail/' . $id, Response::HTTP_SEE_OTHER);
+    }
+
+    /** Users found as the name of a recipient is typed, for the search of the messenger. */
+    public function recipients(Request $request): Response
+    {
+        $search = mb_substr($request->queryParam('recipient'), 0, self::SEARCH_LENGTH);
+        $html = $this->renderer->render('@mail/public/components/recipients.twig', [
+            'search'     => $search,
+            'recipients' => $this->chat->findRecipients($search),
+        ]);
+
+        return new Response($html, Response::HTTP_OK, ['Cache-Control' => 'private, no-store']);
     }
 
     public function download(int $id): StreamedResponse
@@ -156,16 +187,24 @@ final readonly class ChatController
     {
         // Opening a conversation reads what it shows; a page answering a failed form does not.
         $chat = $this->load($request, $id, markRead: $error === null);
-        $search = mb_substr($request->queryParam('recipient'), 0, 50);
+        $search = mb_substr($request->queryParam('recipient'), 0, self::SEARCH_LENGTH);
+        $openedAtStart = $request->queryInt('from') === 0 && $request->queryInt('before') === 0;
+        $this->navChain->add(__('My Account'), '/profile/account');
+        $this->navChain->add(__('Mail'), '/mail');
+        if ($chat->peer !== null) {
+            $this->navChain->add($chat->peer->name);
+        }
 
         return new ViewResponse('@mail/public/chat.twig', [
-            'title'      => __('Mail'),
-            'chat'       => $chat,
-            'text'       => $text,
-            'error'      => $error,
-            'file_limit' => $this->sendMessage->attachmentLimit(),
-            'search'     => $search,
-            'recipients' => $this->chat->findRecipients($search),
+            'title'         => __('Mail'),
+            'chat'          => $chat,
+            'text'          => $text,
+            'error'         => $error,
+            'file_limit'    => $this->sendMessage->attachmentLimit(),
+            'compose'       => $id === 0 && ($request->queryInt('new') === 1 || $search !== ''),
+            'search'        => $search,
+            'recipients'    => $this->chat->findRecipients($search),
+            'unread_marker' => $openedAtStart ? $chat->firstUnread ?? 0 : 0,
         ], $error === null ? Response::HTTP_OK : Response::HTTP_UNPROCESSABLE_ENTITY);
     }
 
@@ -177,6 +216,7 @@ final readonly class ChatController
             from: $request->queryInt('from'),
             page: max(1, min(100000, $request->queryInt('page', 1))),
             markRead: $markRead,
+            limit: $request->queryInt('limit'),
         ));
 
         return $chat ?? pageNotFound();

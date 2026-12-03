@@ -21,4 +21,7 @@ interface DateFormatterInterface
 
     /** The day alone, with the month in words of the current language, e.g. «4 Feb 2026». */
     public function day(int $timestamp): string;
+
+    /** The time of day alone, in the form of the current language, e.g. «15:06». */
+    public function time(int $timestamp): string;
 }

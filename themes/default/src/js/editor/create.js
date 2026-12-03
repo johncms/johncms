@@ -14,7 +14,7 @@ const translations = import.meta.glob([
 ]);
 
 /** The public editor: what visitors write with in posts, comments and articles. */
-export async function createEditor(textarea, { language, uploadUrl }) {
+export async function createEditor(textarea, { language, uploadUrl, toolbar = 'full' }) {
   const locale = language.replaceAll('_', '-').toLowerCase();
   const translation = translations[`/node_modules/ckeditor5/dist/translations/${locale}.js`]
     ?? translations[`/node_modules/ckeditor5/dist/translations/${locale.split('-')[0]}.js`];
@@ -38,11 +38,14 @@ export async function createEditor(textarea, { language, uploadUrl }) {
     ui: { viewportOffset: { top: document.querySelector('.site-topbar')?.getBoundingClientRect().height ?? 0 } },
     translations: dictionary ? [dictionary] : [],
     toolbar: {
-      items: [
-        'heading', '|', 'bold', 'italic', 'link', 'fontColor', 'bulletedList', 'numberedList',
-        'removeFormat', '|', 'codeBlock', ...(uploadUrl ? ['insertImage'] : []),
-        'blockQuote', 'insertTable', 'mediaEmbed', 'undo', 'redo',
-      ],
+      items: toolbar === 'compact'
+        ? ['bold', 'italic', 'link', 'bulletedList', 'numberedList', 'blockQuote', 'codeBlock']
+        : [
+          'heading', '|', 'bold', 'italic', 'link', 'fontColor', 'bulletedList', 'numberedList',
+          'removeFormat', '|', 'codeBlock', ...(uploadUrl ? ['insertImage'] : []),
+          'blockQuote', 'insertTable', 'mediaEmbed', 'undo', 'redo',
+        ],
+      shouldNotGroupWhenFull: toolbar === 'compact',
     },
     image: {
       styles: { options: ['alignLeft', 'alignCenter', 'alignRight'] },

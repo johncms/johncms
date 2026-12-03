@@ -17,7 +17,18 @@ final readonly class ChatMessageDTO
         public string $text,
         /** The rendered text; null when the message was deleted. */
         public ?Markup $body,
+        /** Date and time, for the title of the time. */
         public string $date,
+        /** The time of day alone, shown in the bubble. */
+        public string $time,
+        /** The day it was sent: today, yesterday or the date. */
+        public string $day,
+        /** The first message of its day among those shown. */
+        public bool $dayStart,
+        /** The first of the messages one participant sent in a row. */
+        public bool $groupStart,
+        /** The last of the messages one participant sent in a row. */
+        public bool $groupEnd,
         public bool $edited,
         public bool $deleted,
         /** Whether the other participant has read a message of the current user. */

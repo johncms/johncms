@@ -18,6 +18,8 @@ final readonly class ChatQuery
         public int $page = 1,
         /** Whether showing the messages counts as reading them. */
         public bool $markRead = false,
+        /** How many messages at most; the page size unless the client holds more of them. */
+        public int $limit = 0,
     ) {
     }
 }

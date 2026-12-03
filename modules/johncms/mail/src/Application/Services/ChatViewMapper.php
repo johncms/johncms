@@ -25,6 +25,9 @@ final readonly class ChatViewMapper
 
     private const int PREVIEW_LENGTH = 100;
 
+    /** Messages of one author closer than this, in seconds, are shown as one group. */
+    private const int GROUP_GAP = 600;
+
     public function __construct(
         private ContentRendererInterface $content,
         private DateFormatterInterface $dates,
@@ -53,9 +56,10 @@ final readonly class ChatViewMapper
             peerId: $dialog->peerId,
             peerName: $dialog->peerName,
             online: $this->isOnline($dialog->peerLastSeen, $now),
-            date: $this->dates->format($dialog->lastMessage->sentAt),
+            date: $this->listDate($dialog->lastMessage->sentAt, $now),
             preview: $dialog->lastMessage->isDeleted() ? '' : $this->preview($dialog->lastMessage->text),
             deleted: $dialog->lastMessage->isDeleted(),
+            attachment: $dialog->lastMessage->fileId !== null,
             mine: $dialog->lastMessage->authorId === $userId,
             read: $dialog->peerReadId >= $dialog->lastMessage->id,
             unread: $dialog->unread,
@@ -77,8 +81,12 @@ final readonly class ChatViewMapper
         $files = array_column($this->files->getByIds($fileIds), null, 'id');
 
         $staff = [];
+        $days = array_map(fn (DialogMessageDTO $message): string => $this->dayLabel($message->sentAt, $now), $messages);
 
-        return array_map(function (DialogMessageDTO $message) use ($userId, $peerReadId, $now, $files, &$staff): ChatMessageDTO {
+        return array_map(function (DialogMessageDTO $message, int $index) use ($messages, $days, $userId, $peerReadId, $now, $files, &$staff): ChatMessageDTO {
+            $previous = $messages[$index - 1] ?? null;
+            $next = $messages[$index + 1] ?? null;
+            $dayStart = $previous === null || $days[$index - 1] !== $days[$index];
             $mine = $message->authorId === $userId;
             $body = null;
             if (! $message->isDeleted()) {
@@ -92,13 +100,18 @@ final readonly class ChatViewMapper
                 text: $message->text,
                 body: $body,
                 date: $this->dates->format($message->sentAt),
+                time: $this->dates->time($message->sentAt),
+                day: $days[$index],
+                dayStart: $dayStart,
+                groupStart: $dayStart || ! $this->sameGroup($previous, $message),
+                groupEnd: $next === null || $days[$index + 1] !== $days[$index] || ! $this->sameGroup($message, $next),
                 edited: $message->editedAt !== null,
                 deleted: $message->isDeleted(),
                 read: $mine && $peerReadId >= $message->id,
                 canChange: MessagePolicy::canChange($message, $userId, $now),
                 file: $message->isDeleted() || $message->fileId === null ? null : ($files[$message->fileId] ?? null),
             );
-        }, $messages);
+        }, $messages, array_keys($messages));
     }
 
     private function preview(string $html): string
@@ -106,6 +119,31 @@ final readonly class ChatViewMapper
         $text = trim((string) preg_replace('/\s+/u', ' ', html_entity_decode(strip_tags($html), ENT_QUOTES | ENT_HTML5)));
 
         return mb_strimwidth($text, 0, self::PREVIEW_LENGTH, '…');
+    }
+
+    private function sameGroup(DialogMessageDTO $earlier, DialogMessageDTO $later): bool
+    {
+        return $earlier->authorId === $later->authorId && $later->sentAt - $earlier->sentAt < self::GROUP_GAP;
+    }
+
+    /** Today, yesterday, or the date. */
+    private function dayLabel(int $timestamp, int $now): string
+    {
+        $day = $this->dates->day($timestamp);
+
+        return match ($day) {
+            $this->dates->day($now)         => __('Today'),
+            $this->dates->day($now - 86400) => __('Yesterday'),
+            default                         => $day,
+        };
+    }
+
+    /** The time of a message sent today, the day of an older one. */
+    private function listDate(int $timestamp, int $now): string
+    {
+        return $this->dates->day($timestamp) === $this->dates->day($now)
+            ? $this->dates->time($timestamp)
+            : $this->dayLabel($timestamp, $now);
     }
 
     private function isOnline(int $lastSeen, int $now): bool

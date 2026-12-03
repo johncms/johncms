@@ -19,6 +19,7 @@ return static function (RouteCollection $router): void {
     $mailGroup = $router->group('', function (RouteCollection $r): void {
         $r->get('/mail', [ChatController::class, 'index'])->name('mail.index');
         $r->post('/mail/updates', [ChatController::class, 'updates'])->name('mail.updates');
+        $r->get('/mail/recipients', [ChatController::class, 'recipients'])->name('mail.recipients');
         $r->get('/mail/attachment/{id:number}', [ChatController::class, 'download'])->name('mail.attachment');
         $r->get('/mail/{id:number}', [ChatController::class, 'index'])->name('mail.chat');
         $r->post('/mail/{id:number}', [ChatController::class, 'send'])->name('mail.send');

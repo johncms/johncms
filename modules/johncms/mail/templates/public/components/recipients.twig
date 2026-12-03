@@ -1,0 +1,26 @@
+{#
+    Users found by the search for a recipient.
+
+    @var search     string
+    @var recipients array \Johncms\Modules\Mail\Domain\DTO\RecipientDTO
+#}
+{% if recipients %}
+    <ul class="site-mail-list">
+        {% for recipient in recipients %}
+            <li>
+                <a href="/mail/{{ recipient.id }}" class="site-mail-item">
+                    <span class="site-mail-avatar">
+                        <img src="{{ avatar(recipient.id) }}" width="44" height="44" alt="" loading="lazy">
+                    </span>
+                    <span class="site-mail-item__main">
+                        <strong class="site-mail-item__name">{{ recipient.name }}</strong>
+                    </span>
+                </a>
+            </li>
+        {% endfor %}
+    </ul>
+{% elseif search %}
+    <p class="site-mail-compose__hint">{{ __('Nobody has a name starting with “%s”.')|format(search) }}</p>
+{% else %}
+    <p class="site-mail-compose__hint">{{ __('Type the first letters of a name to find the user.') }}</p>
+{% endif %}

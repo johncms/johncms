@@ -411,3 +411,129 @@ msgstr "Сообщение слишком длинное: не больше %d �
 
 msgid "A message can be changed only within a day after it was sent."
 msgstr "Сообщение можно изменить только в течение суток после отправки."
+
+msgid "Today"
+msgstr "Сегодня"
+
+msgid "Yesterday"
+msgstr "Вчера"
+
+msgid "Error sending message"
+msgstr "Не удалось отправить сообщение"
+
+msgid "Conversations"
+msgstr "Диалоги"
+
+msgid "Find a conversation"
+msgstr "Найти диалог"
+
+msgid "Messages"
+msgstr "Сообщения"
+
+msgid "Select a conversation"
+msgstr "Выберите диалог"
+
+msgid "Pick someone on the left or start a new conversation."
+msgstr "Выберите собеседника слева или начните новый диалог."
+
+msgid "All conversations"
+msgstr "Все диалоги"
+
+msgid "To whom"
+msgstr "Кому"
+
+msgid "Start typing a name"
+msgstr "Начните вводить имя"
+
+msgid "Search"
+msgstr "Найти"
+
+msgid "You:"
+msgstr "Вы:"
+
+msgid "File"
+msgstr "Файл"
+
+msgid "unread"
+msgstr "непрочитанных"
+
+msgid "Sent"
+msgstr "Отправлено"
+
+msgid "Nothing found"
+msgstr "Ничего не найдено"
+
+msgid "No conversations yet"
+msgstr "Диалогов пока нет"
+
+msgid "Messages you send and receive will appear here."
+msgstr "Здесь появятся сообщения, которые вы отправите и получите."
+
+msgid "Pages of conversations"
+msgstr "Страницы диалогов"
+
+msgid "Newer"
+msgstr "Новее"
+
+msgid "Older"
+msgstr "Старше"
+
+msgid "New messages"
+msgstr "Новые сообщения"
+
+msgid "edited"
+msgstr "изменено"
+
+msgid "Actions"
+msgstr "Действия"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Online"
+msgstr "В сети"
+
+msgid "Last visit: %s"
+msgstr "Последний визит: %s"
+
+msgid "Profile"
+msgstr "Профиль"
+
+msgid "Add to blacklist"
+msgstr "В чёрный список"
+
+msgid "The messages will disappear only for you; %s keeps them."
+msgstr "Сообщения исчезнут только у вас, у %s они останутся."
+
+msgid "Earlier messages"
+msgstr "Более ранние сообщения"
+
+msgid "No messages yet. Say hello!"
+msgstr "Сообщений пока нет. Напишите первым!"
+
+msgid "Later messages"
+msgstr "Более поздние сообщения"
+
+msgid "Editing the message"
+msgstr "Редактирование сообщения"
+
+msgid "Cancel editing"
+msgstr "Отменить редактирование"
+
+msgid "Write a message…"
+msgstr "Напишите сообщение…"
+
+msgid "Attach a file"
+msgstr "Прикрепить файл"
+
+msgid "Remove the file"
+msgstr "Убрать файл"
+
+msgid "Up to %s"
+msgstr "До %s"
+
+msgid "Nobody has a name starting with “%s”."
+msgstr "Нет пользователей, чьё имя начинается на «%s»."
+
+msgid "Type the first letters of a name to find the user."
+msgstr "Введите первые буквы имени, чтобы найти пользователя."

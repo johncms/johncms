@@ -1,0 +1,28 @@
+{#
+    The search for someone to write to. The script searches as the name is typed; without it the
+    form is sent.
+
+    @var search     string
+    @var recipients array \Johncms\Modules\Mail\Domain\DTO\RecipientDTO
+#}
+<div class="site-mail-compose">
+    <header class="site-mail-head">
+        <a href="/mail" class="btn btn-sm btn-icon site-mail-head__back" aria-label="{{ __('All conversations') }}">
+            {% include '@theme/components/icon.twig' with {name: 'arrow-left', size: 18} only %}
+        </a>
+        <h2 class="site-mail-head__title">{{ __('New message') }}</h2>
+    </header>
+    <form action="/mail" method="get" role="search" class="site-mail-compose__search" data-mail-search data-url="/mail/recipients">
+        <input type="hidden" name="new" value="1">
+        <label class="form-label" for="mail-recipient">{{ __('To whom') }}</label>
+        <div class="site-mail-compose__field">
+            {% include '@theme/components/icon.twig' with {name: 'search', size: 16} only %}
+            <input type="search" class="form-control" id="mail-recipient" name="recipient" value="{{ search }}"
+                   placeholder="{{ __('Start typing a name') }}" maxlength="50" autocomplete="off" autofocus>
+            <button class="btn btn-primary" data-mail-search-submit>{{ __('Search') }}</button>
+        </div>
+    </form>
+    <div class="site-mail-compose__results" data-mail-results aria-live="polite">
+        {% include '@mail/public/components/recipients.twig' with {search: search, recipients: recipients} only %}
+    </div>
+</div>

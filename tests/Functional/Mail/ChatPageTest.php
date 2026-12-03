@@ -160,4 +160,68 @@ final class ChatPageTest extends FunctionalTestCase
         self::assertStringContainsString('tail-of-the-draft', (string) $refused->getContent());
         self::assertSame(303, $send(str_repeat('a', MessagePolicy::MAX_LENGTH))->getStatusCode());
     }
+
+    public function testTheConversationOpensAtTheFirstUnreadMessageAndKeepsItsLine(): void
+    {
+        $alice = FunctionalUserFactory::create();
+        $bob = FunctionalUserFactory::create();
+        $dialogs = di(DialogRepositoryInterface::class);
+        $dialogs->append($bob->id, $alice->id, 'Already answered', time() - 60);
+        $first = $dialogs->append($alice->id, $bob->id, 'First unread', time());
+        $dialogs->append($alice->id, $bob->id, 'Second unread', time());
+        $bobCookies = $this->actingAs($bob);
+
+        $page = (string) $this->handleRequest('/mail/' . $alice->id, cookies: $bobCookies, catch: false)->getContent();
+        self::assertSame(1, substr_count($page, 'id="mail-unread"'));
+        self::assertLessThan(strpos($page, 'First unread'), strpos($page, 'id="mail-unread"'));
+        self::assertStringContainsString('data-unread="' . $first . '"', $page);
+
+        // The updates keep the line the client asks for, now that everything is read.
+        $update = $this->handleRequest(
+            '/mail/' . $alice->id . '/updates?from=-1&limit=60&unread=' . $first,
+            'POST',
+            $this->withCsrfToken([]),
+            cookies: $bobCookies,
+            catch: false,
+        );
+        $messages = json_decode((string) $update->getContent(), true)['messages'];
+        self::assertStringContainsString('id="mail-unread"', $messages);
+        self::assertStringContainsString('Already answered', $messages);
+    }
+
+    public function testAMessageIsEditedFromTheScriptWithAnAnswerInJson(): void
+    {
+        $alice = FunctionalUserFactory::create();
+        $bob = FunctionalUserFactory::create();
+        $message = di(DialogRepositoryInterface::class)->append($alice->id, $bob->id, 'Typo', time());
+        $change = fn (string $text) => $this->handleRequest(
+            '/mail/' . $bob->id . '/change',
+            'POST',
+            $this->withCsrfToken(['action' => 'edit', 'message_id' => (string) $message, 'text' => $text]),
+            server: ['HTTP_ACCEPT' => 'application/json'],
+            cookies: $this->actingAs($alice),
+            catch: false,
+        );
+
+        $refused = $change('   ');
+        self::assertSame(422, $refused->getStatusCode());
+        self::assertArrayHasKey('error', json_decode((string) $refused->getContent(), true));
+        $saved = $change('Fixed');
+        self::assertSame(['changed' => true], json_decode((string) $saved->getContent(), true));
+    }
+
+    public function testTheRecipientSearchFindsUsersByTheStartOfTheName(): void
+    {
+        $searcher = FunctionalUserFactory::create(['name' => 'Searcher']);
+        FunctionalUserFactory::create(['name' => 'Zebra_one']);
+        FunctionalUserFactory::create(['name' => 'Zebraone']);
+        $cookies = $this->actingAs($searcher);
+
+        $found = (string) $this->handleRequest('/mail/recipients?recipient=Zebra_', cookies: $cookies, catch: false)->getContent();
+        self::assertStringContainsString('Zebra_one', $found);
+        self::assertStringNotContainsString('Zebraone', $found);
+
+        $page = (string) $this->handleRequest('/mail?new=1', cookies: $cookies, catch: false)->getContent();
+        self::assertStringContainsString('data-mail-search', $page);
+    }
 }

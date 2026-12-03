@@ -1,0 +1,505 @@
+// The personal messages. The conversations and the open one sit side by side in a frame as high as
+// the window, each scrolling on its own; when the content column is narrow only one of them is
+// shown, and on a phone the frame takes the whole screen below the topbar.
+
+.site-content.site-content--mail {
+  container: site-mail / inline-size;
+  max-inline-size: 84rem;
+  padding-block: 1.25rem 1.5rem;
+
+  .site-page-heading { margin-block-end: .75rem; }
+}
+
+// The sections of the mail, shared by all of its pages.
+.site-mail-nav {
+  --bs-nav-link-padding-x: 0;
+  --bs-nav-link-padding-y: .625rem;
+  --bs-nav-underline-gap: 1.5rem;
+  --bs-nav-link-color: var(--fg-muted);
+  --bs-nav-link-hover-color: var(--fg);
+  --bs-nav-underline-link-active-color: var(--fg);
+  flex-wrap: nowrap;
+  margin-block-end: 1rem;
+  border-block-end: 1px solid var(--border);
+  overflow-x: auto;
+  scrollbar-width: none;
+
+  .nav-link { display: inline-flex; align-items: center; gap: .4375rem; font-size: .875rem; white-space: nowrap; }
+  .nav-link.active { font-weight: 600; border-block-end-color: var(--accent); }
+}
+
+.site-mail {
+  display: grid;
+  grid-template-columns: minmax(16rem, 22rem) minmax(0, 1fr);
+  block-size: clamp(28rem, calc(100dvh - var(--site-topbar-height) - 9.5rem), 64rem);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background: var(--bg-elev);
+  overflow: hidden;
+}
+
+// Avatars and read marks of the list and of the conversation.
+.site-mail-avatar {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+
+  img { display: block; border-radius: 50%; background: var(--bg-elev-2); object-fit: cover; }
+
+  &.is-online::after {
+    content: '';
+    position: absolute;
+    inset-block-end: 1px;
+    inset-inline-end: 1px;
+    inline-size: .625rem;
+    block-size: .625rem;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 2px var(--bg-elev);
+  }
+}
+
+.site-mail-tick {
+  display: inline-flex;
+  flex-shrink: 0;
+  color: var(--fg-dim);
+
+  &.is-read { color: var(--accent); }
+}
+
+// The conversations.
+.site-mail-sidebar {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 0;
+  border-inline-end: 1px solid var(--border);
+}
+
+.site-mail-sidebar__head {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .75rem;
+  border-block-end: 1px solid var(--border);
+}
+
+.site-mail-sidebar__new {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: .375rem;
+  margin-inline-start: auto;
+  white-space: nowrap;
+}
+
+// Once the filter is there the button keeps only its icon.
+.site-mail-filter:not([hidden]) ~ .site-mail-sidebar__new {
+  --bs-btn-padding-x: .5rem;
+
+  span { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+.site-mail-filter,
+.site-mail-compose__field {
+  position: relative;
+  flex: 1;
+  min-inline-size: 0;
+
+  > .site-icon { position: absolute; inset-block-start: 50%; inset-inline-start: .625rem; color: var(--fg-dim); pointer-events: none; translate: 0 -50%; }
+  .form-control { padding-inline-start: 2.25rem; }
+}
+
+.site-mail-sidebar__list {
+  flex: 1;
+  min-block-size: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.site-mail-list {
+  margin: 0;
+  padding: .375rem;
+  list-style: none;
+}
+
+.site-mail-item {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: .625rem;
+  border-radius: .5rem;
+  color: var(--fg);
+  text-decoration: none;
+
+  &:hover { background: var(--bg-elev-2); color: var(--fg); }
+  &[aria-current] { background: color-mix(in oklab, var(--accent) 14%, var(--bg-elev)); }
+
+  &__main { display: grid; flex: 1; gap: .125rem; min-inline-size: 0; }
+  &__line { display: flex; align-items: center; gap: .5rem; min-inline-size: 0; }
+  &__name { flex: 1; min-inline-size: 0; overflow: hidden; font-size: .90625rem; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+  &__date { flex-shrink: 0; color: var(--fg-dim); font-size: .75rem; }
+  &__preview { flex: 1; min-inline-size: 0; overflow: hidden; color: var(--fg-muted); font-size: .8125rem; text-overflow: ellipsis; white-space: nowrap; }
+  &__preview em { color: var(--fg-dim); font-style: normal; }
+  &__you { color: var(--fg-dim); }
+  &__badge { flex-shrink: 0; }
+
+  &.is-unread &__preview { color: var(--fg); }
+  &.is-unread &__date { color: var(--accent); }
+}
+
+.site-mail-list__empty { padding: 1.5rem 1rem; }
+.site-mail-list__nothing { margin: 0; padding: 1rem; color: var(--fg-muted); font-size: .875rem; text-align: center; }
+
+.site-mail-list__pages {
+  display: flex;
+  gap: .5rem;
+  padding: .25rem .75rem .75rem;
+
+  .btn { display: inline-flex; align-items: center; gap: .25rem; }
+}
+
+// The open conversation, the search for a recipient, or the hint to pick one.
+.site-mail-pane {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 0;
+  min-inline-size: 0;
+  background: var(--bg);
+}
+
+.site-mail-pane__empty {
+  display: grid;
+  justify-items: center;
+  gap: .75rem;
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.site-mail-thread,
+.site-mail-compose {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-block-size: 0;
+}
+
+.site-mail-head {
+  display: flex;
+  align-items: center;
+  gap: .625rem;
+  min-block-size: 3.75rem;
+  padding: .5rem .75rem;
+  border-block-end: 1px solid var(--border);
+  background: var(--bg-elev);
+
+  &__back { display: none; flex-shrink: 0; }
+  &__title { margin: 0; font-size: 1rem; font-weight: 600; }
+  &__peer { display: flex; align-items: center; gap: .625rem; min-inline-size: 0; color: var(--fg); text-decoration: none; }
+  &__peer:hover strong { color: var(--accent); }
+  &__who { display: grid; min-inline-size: 0; }
+  &__who strong,
+  &__who small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  &__who strong { font-size: .9375rem; }
+  &__who small { color: var(--fg-muted); font-size: .75rem; }
+  &__menu { margin-inline-start: auto; }
+}
+
+.site-mail-thread summary,
+.site-mail-compose summary { list-style: none; }
+
+.site-mail-thread summary::-webkit-details-marker { display: none; }
+
+// The history and the button to its latest message, which floats over it.
+.site-mail-body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-block-size: 0;
+}
+
+.site-mail-scroll {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-block-size: 0;
+  padding: .75rem clamp(.75rem, 3%, 1.5rem) 1rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  &__empty { margin: auto; color: var(--fg-muted); font-size: .875rem; }
+}
+
+.site-mail-more { align-self: center; margin-block: .25rem .5rem; }
+
+// Few messages stay at the bottom, next to the form, as in any messenger.
+.site-mail-timeline {
+  display: flex;
+  flex-direction: column;
+  margin-block-start: auto;
+}
+
+.site-mail-day {
+  align-self: center;
+  margin-block: .75rem .25rem;
+
+  span { display: inline-block; padding: .125rem .625rem; border-radius: 999px; background: var(--bg-elev-2); color: var(--fg-muted); font-size: .75rem; }
+}
+
+.site-mail-unread {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin-block: .75rem .25rem;
+  color: var(--accent);
+  font-size: .75rem;
+  font-weight: 600;
+
+  &::before,
+  &::after { content: ''; flex: 1; border-block-start: 1px solid color-mix(in oklab, var(--accent) 45%, transparent); }
+}
+
+// A message: the bubble, and the menu beside it.
+.site-mail-msg {
+  display: flex;
+  align-items: flex-end;
+  gap: .25rem;
+  max-inline-size: min(85%, 40rem);
+  margin-block-start: .125rem;
+  scroll-margin-block: 3rem;
+
+  &.is-first { margin-block-start: .625rem; }
+  &.is-theirs { align-self: flex-start; }
+  &.is-mine { flex-direction: row-reverse; align-self: flex-end; }
+}
+
+.site-mail-msg__bubble {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  column-gap: .625rem;
+  min-inline-size: 0;
+  padding: .4375rem .75rem .3125rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--bg-elev);
+  font-size: .9375rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+
+  .is-mine & { border-color: transparent; background: color-mix(in oklab, var(--accent) 16%, var(--bg-elev)); }
+  .is-theirs:not(.is-first) & { border-start-start-radius: .3125rem; }
+  .is-theirs:not(.is-last) & { border-end-start-radius: .3125rem; }
+  .is-mine:not(.is-first) & { border-start-end-radius: .3125rem; }
+  .is-mine:not(.is-last) & { border-end-end-radius: .3125rem; }
+}
+
+.site-mail-msg__body {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+
+  > :last-child { margin-block-end: 0; }
+  img, video, iframe { max-inline-size: 100%; block-size: auto; }
+}
+
+.site-mail-msg__deleted {
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+  margin: 0;
+  color: var(--fg-dim);
+  font-size: .875rem;
+  font-style: italic;
+}
+
+.site-mail-msg__file {
+  display: flex;
+  flex-basis: 100%;
+  align-items: center;
+  gap: .625rem;
+  min-inline-size: 0;
+  margin-block: .25rem;
+  padding: .5rem .625rem;
+  border-radius: .625rem;
+  background: color-mix(in oklab, var(--fg) 6%, transparent);
+  color: var(--fg);
+  text-decoration: none;
+
+  &:hover { background: color-mix(in oklab, var(--fg) 10%, transparent); color: var(--fg); }
+  small { flex-shrink: 0; color: var(--fg-muted); }
+}
+
+.site-mail-msg__file-icon {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  inline-size: 2rem;
+  block-size: 2rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.site-mail-msg__file-name { flex: 1; min-inline-size: 0; overflow: hidden; font-size: .875rem; font-weight: 500; text-overflow: ellipsis; white-space: nowrap; }
+
+.site-mail-msg__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  margin-inline-start: auto;
+  color: var(--fg-dim);
+  font-size: .6875rem;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.site-mail-msg__menu {
+  flex-shrink: 0;
+  opacity: 0;
+  transition: opacity .15s;
+
+  > summary { color: var(--fg-dim); }
+  .is-theirs & .site-popover__panel { inset-inline: 0 auto; }
+}
+
+.site-mail-msg:hover .site-mail-msg__menu,
+.site-mail-msg__menu[open],
+.site-mail-msg__menu:focus-within { opacity: 1; }
+
+// Under the last messages the menu would open below the frame.
+.site-mail-msg:nth-last-child(-n + 3) .site-popover__panel { inset-block: auto calc(100% + .125rem); }
+
+@media (hover: none) {
+  .site-mail-msg__menu { opacity: .7; }
+}
+
+// The form to answer.
+.site-mail-composer {
+  position: relative;
+  padding: .625rem .75rem .75rem;
+  border-block-start: 1px solid var(--border);
+  background: var(--bg-elev);
+
+  textarea { min-block-size: 2.75rem; resize: vertical; }
+  // More specific than the editor's own height, which comes with it later.
+  .site-editor .ck.ck-editor__main > .ck-editor__editable { min-block-size: 2.75rem; max-block-size: min(14rem, 30dvh); }
+
+  &__bar { display: flex; align-items: center; gap: .5rem; margin-block-start: .5rem; }
+  &__error { margin-block-end: .5rem; padding: .5rem .75rem; font-size: .875rem; }
+}
+
+.site-mail-composer__editing {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin-block-end: .5rem;
+  padding: .25rem .25rem .25rem .625rem;
+  border-inline-start: 3px solid var(--accent);
+  border-radius: .375rem;
+  background: var(--bg-elev-2);
+  color: var(--fg-muted);
+  font-size: .8125rem;
+}
+
+.site-mail-send {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: .375rem;
+  margin-inline-start: auto;
+}
+
+.site-mail-attach {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: .5rem;
+  min-inline-size: 0;
+
+  &__button { display: none; flex-shrink: 0; color: var(--fg-muted); }
+  &__input { max-inline-size: 18rem; }
+  &__limit { color: var(--fg-dim); font-size: .75rem; white-space: nowrap; }
+  &__chip:not([hidden]) ~ &__limit { display: none; }
+}
+
+.site-mail-attach__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+  min-inline-size: 0;
+  max-inline-size: 16rem;
+  padding: .1875rem .375rem .1875rem .625rem;
+  border-radius: 999px;
+  background: var(--bg-elev-2);
+  font-size: .8125rem;
+
+  span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .btn-close { flex-shrink: 0; font-size: .5rem; }
+}
+
+// With the script the paperclip stands for the field, and the search runs as the name is typed.
+.site-mail.is-ready {
+  .site-mail-attach__button { display: inline-flex; }
+  .site-mail-attach__input { position: absolute; inline-size: 1px; block-size: 1px; opacity: 0; pointer-events: none; }
+  [data-mail-search-submit] { display: none; }
+}
+
+.site-mail-jump {
+  position: absolute;
+  inset-block-end: 1rem;
+  inset-inline-end: 1.25rem;
+  z-index: 3;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--bg-elev);
+  box-shadow: 0 .25rem 1rem rgb(0 0 0 / 15%);
+  color: var(--fg);
+
+  &:hover { background: var(--bg-elev-2); color: var(--fg); }
+  .badge { position: absolute; inset-block-start: -.375rem; inset-inline-end: -.25rem; font-size: .625rem; }
+}
+
+.site-mail-compose__search { padding: 1rem 1rem .5rem; }
+.site-mail-compose__field { display: flex; gap: .5rem; }
+.site-mail-compose__results { flex: 1; min-block-size: 0; padding: 0 .5rem .5rem; overflow-y: auto; }
+.site-mail-compose__hint { padding: .5rem .75rem; color: var(--fg-muted); font-size: .875rem; }
+
+// One pane at a time: the list, or what was opened from it.
+@container site-mail (max-width: 48rem) {
+  .site-mail { grid-template-columns: minmax(0, 1fr); }
+  .site-mail-sidebar { border-inline-end: 0; }
+  .site-mail--open .site-mail-sidebar,
+  .site-mail:not(.site-mail--open) .site-mail-pane { display: none; }
+  .site-mail-head__back { display: inline-flex; }
+}
+
+// A phone: the frame fills the screen under the topbar, and an open conversation hides the rest.
+@media (max-width: 575.98px) {
+  .site-content.site-content--mail { padding: 0; }
+  .site-content--mail .site-page-heading,
+  .site-content--mail .site-mail-nav { margin-inline: 1rem; }
+  .site-content--mail .site-page-heading { margin-block-start: 1rem; }
+
+  .site-mail {
+    block-size: calc(100dvh - var(--site-topbar-height) - 3.25rem);
+    border-inline: 0;
+    border-block-end: 0;
+    border-radius: 0;
+  }
+
+  .site-content--mail:has(.site-mail--open) {
+    .site-page-heading,
+    .site-mail-nav { display: none; }
+    .site-mail { block-size: calc(100dvh - var(--site-topbar-height)); border-block-start: 0; }
+  }
+
+  .site-mail-msg { max-inline-size: 92%; }
+  .site-mail-attach__limit { display: none; }
+  .site-mail-send span { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}

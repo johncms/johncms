@@ -1,48 +1,81 @@
+{#
+    The messages of the open conversation, oldest first; the script merges them by id as they change.
+
+    @var chat          \Johncms\Modules\Mail\Application\DTO\ChatPageDTO
+    @var unread_marker int The message to put the line of new messages before, 0 for none.
+#}
 {% for message in chat.messages %}
+    {% if message.dayStart %}
+        <div class="site-mail-day" id="mail-day-{{ message.id }}"><span>{{ message.day }}</span></div>
+    {% endif %}
+    {% if unread_marker and message.id == unread_marker %}
+        <div class="site-mail-unread" id="mail-unread"><span>{{ __('New messages') }}</span></div>
+    {% endif %}
     <article id="mail-message-{{ message.id }}" data-message-id="{{ message.id }}"
              {% if message.incoming %}data-incoming{% endif %}
-             class="site-mail-message text-break {{ message.mine ? 'site-mail-message--mine' : 'site-mail-message--incoming' }}">
-        {% if message.deleted %}
-            <p class="mb-1 text-body-secondary">{{ __('Message deleted') }}</p>
-        {% else %}
-            <div class="site-mail-message__body post-body">{{ message.body }}</div>
-        {% endif %}
-        {% if message.file %}
-            <a href="/mail/attachment/{{ message.id }}">{{ message.file.name }}</a>
-        {% endif %}
-        <div class="site-mail-meta">
-            {{ message.date }}
-            {% if message.read %} · {{ __('Read') }}{% endif %}
-            {% if message.edited and not message.deleted %} · {{ __('Edited') }}{% endif %}
-            <details class="site-popover site-mail-command" data-site-popover>
-                <summary aria-label="{{ __('Actions') }}">•••</summary>
-                <div class="site-popover__panel">
-                    {% set actions = message.canChange ? ['edit', 'delete'] : ['delete'] %}
-                    {% for action in actions %}
-                        <details data-mail-modal>
-                            <summary class="site-popover__item {{ action == 'edit' ? '' : 'site-popover__item--danger' }}">
-                                {% include '@theme/components/icon.twig' with {name: action == 'edit' ? 'pencil' : 'trash-2', size: 15} only %}
-                                <span>{{ action == 'edit' ? d__('system', 'Edit') : __('Delete') }}</span>
-                            </summary>
-                            <form action="/mail/{{ chat.peer.id }}/change" method="post">
-                                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                                <input type="hidden" name="message_id" value="{{ message.id }}">
-                                {% if action == 'edit' %}
-                                    <label for="mail-edit-{{ message.id }}">{{ __('Message') }}</label>
-                                    <textarea id="mail-edit-{{ message.id }}" name="text" class="form-control mb-2">{{ message.text }}</textarea>
-                                    <button class="btn btn-primary" name="action" value="edit">{{ __('Save') }}</button>
-                                {% else %}
-                                    <p>{{ message.canChange ? __('Who should the message and its attachments be deleted for?') : __('The message and its attachments will be removed from your chat.') }}</p>
-                                    <button class="btn btn-outline-danger" name="action" value="hide">{{ __('Just me') }}</button>
-                                    {% if message.canChange %}
-                                        <button class="btn btn-danger" name="action" value="delete">{{ __('Both participants') }}</button>
-                                    {% endif %}
-                                {% endif %}
-                            </form>
-                        </details>
-                    {% endfor %}
-                </div>
-            </details>
+             class="site-mail-msg {{ message.mine ? 'is-mine' : 'is-theirs' }}{{ message.groupStart ? ' is-first' : '' }}{{ message.groupEnd ? ' is-last' : '' }}">
+        <div class="site-mail-msg__bubble">
+            {% if message.deleted %}
+                <p class="site-mail-msg__deleted">
+                    {% include '@theme/components/icon.twig' with {name: 'ban', size: 14} only %}
+                    {{ __('Message deleted') }}
+                </p>
+            {% else %}
+                <div class="site-mail-msg__body post-body">{{ message.body }}</div>
+            {% endif %}
+            {% if message.file %}
+                <a class="site-mail-msg__file" href="/mail/attachment/{{ message.id }}">
+                    <span class="site-mail-msg__file-icon">{% include '@theme/components/icon.twig' with {name: 'download', size: 16} only %}</span>
+                    <span class="site-mail-msg__file-name">{{ message.file.name }}</span>
+                    <small>{{ message.file.size|format_size }}</small>
+                </a>
+            {% endif %}
+            <span class="site-mail-msg__meta">
+                {% if message.edited and not message.deleted %}<span>{{ __('edited') }}</span>{% endif %}
+                <span title="{{ message.date }}">{{ message.time }}</span>
+                {% if message.mine and not message.deleted %}
+                    <span class="site-mail-tick{{ message.read ? ' is-read' : '' }}">
+                        {% include '@theme/components/icon.twig' with {name: message.read ? 'check-check' : 'check', size: 14, label: message.read ? __('Read') : __('Sent')} only %}
+                    </span>
+                {% endif %}
+            </span>
         </div>
+        <details class="site-popover site-mail-msg__menu" data-site-popover>
+            <summary class="btn btn-xs btn-icon" aria-label="{{ __('Actions') }}">
+                {% include '@theme/components/icon.twig' with {name: 'ellipsis', size: 15} only %}
+            </summary>
+            <div class="site-popover__panel">
+                {% if message.canChange %}
+                    <details data-mail-modal data-mail-edit>
+                        <summary class="site-popover__item">
+                            {% include '@theme/components/icon.twig' with {name: 'pencil', size: 15} only %}
+                            <span>{{ d__('system', 'Edit') }}</span>
+                        </summary>
+                        <form action="/mail/{{ chat.peer.id }}/change" method="post">
+                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                            <input type="hidden" name="message_id" value="{{ message.id }}">
+                            <label for="mail-edit-{{ message.id }}" class="form-label">{{ __('Message') }}</label>
+                            <textarea id="mail-edit-{{ message.id }}" name="text" class="form-control mb-2" rows="4" data-mail-source>{{ message.text }}</textarea>
+                            <button class="btn btn-primary" name="action" value="edit">{{ __('Save') }}</button>
+                        </form>
+                    </details>
+                {% endif %}
+                <details data-mail-modal>
+                    <summary class="site-popover__item site-popover__item--danger">
+                        {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 15} only %}
+                        <span>{{ __('Delete') }}</span>
+                    </summary>
+                    <form action="/mail/{{ chat.peer.id }}/change" method="post">
+                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                        <input type="hidden" name="message_id" value="{{ message.id }}">
+                        <p>{{ message.canChange ? __('Who should the message and its attachments be deleted for?') : __('The message and its attachments will be removed from your chat.') }}</p>
+                        <button class="btn btn-outline-danger" name="action" value="hide">{{ message.canChange ? __('Just me') : __('Delete') }}</button>
+                        {% if message.canChange %}
+                            <button class="btn btn-danger" name="action" value="delete">{{ __('Both participants') }}</button>
+                        {% endif %}
+                    </form>
+                </details>
+            </div>
+        </details>
     </article>
 {% endfor %}

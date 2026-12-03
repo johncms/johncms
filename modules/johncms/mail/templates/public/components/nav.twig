@@ -1,16 +1,20 @@
 {#
-    The tabs of the mail sections.
+    The sections of the mail: the conversations, the attached files, the contacts and the blacklist.
 
     @var active string Key of the section being looked at.
 #}
 {% set tabs = {
-    chat:      {name: __('Mail'),      url: '/mail'},
-    files:     {name: __('Files'),     url: '/mail/files'},
-    contacts:  {name: __('Contacts'),  url: '/mail/contacts'},
-    blocklist: {name: __('Blacklist'), url: '/mail/blocklist'}
+    chat:      {name: __('Messages'),  url: '/mail',           icon: 'message-square'},
+    files:     {name: __('Files'),     url: '/mail/files',     icon: 'paperclip'},
+    contacts:  {name: __('Contacts'),  url: '/mail/contacts',  icon: 'users'},
+    blocklist: {name: __('Blacklist'), url: '/mail/blocklist', icon: 'ban'}
 } %}
-<div class="mb-2">
+<nav class="nav nav-underline site-mail-nav" aria-label="{{ __('Mail') }}">
     {% for key, tab in tabs %}
-        <a href="{{ tab.url }}" class="btn btn-outline-secondary mb-1 {{ key == active|default('') ? 'active' : '' }}">{{ tab.name }}</a>
+        <a href="{{ tab.url }}" class="nav-link {{ key == active|default('') ? 'active' : '' }}"
+           {% if key == active|default('') %}aria-current="page"{% endif %}>
+            {% include '@theme/components/icon.twig' with {name: tab.icon, size: 15} only %}
+            <span>{{ tab.name }}</span>
+        </a>
     {% endfor %}
-</div>
+</nav>

@@ -1,22 +1,70 @@
-<div class="site-mail-list">
-    {% for dialog in chat.dialogs %}
-        <a href="/mail/{{ dialog.peerId }}" class="site-mail-row"
-           {% if chat.peer and chat.peer.id == dialog.peerId %}aria-current="page"{% endif %}>
-            <img src="{{ avatar(dialog.peerId) }}" width="44" height="44" alt="">
-            <span class="site-mail-row__content">
-                <strong>{{ dialog.peerName }}</strong>
-                <small>{{ dialog.date }}</small>
-                <span class="site-mail-preview">{{ dialog.deleted ? __('Message deleted') : dialog.preview }}</span>
-                {% if dialog.unread %}<span class="badge rounded-pill text-bg-primary">{{ dialog.unread }}</span>{% endif %}
-            </span>
-        </a>
-    {% else %}
-        <p>{{ __('The list is empty') }}</p>
-    {% endfor %}
-</div>
-{% if chat.page > 1 %}
-    <a href="?page={{ chat.page - 1 }}">{{ __('Previous') }}</a>
+{#
+    The list of conversations; the script replaces it as it changes.
+
+    @var chat \Johncms\Modules\Mail\Application\DTO\ChatPageDTO
+#}
+{% if chat.dialogs %}
+    <ul class="site-mail-list">
+        {% for dialog in chat.dialogs %}
+            {% set current = chat.peer and chat.peer.id == dialog.peerId %}
+            <li>
+                <a href="/mail/{{ dialog.peerId }}" class="site-mail-item{{ dialog.unread ? ' is-unread' : '' }}"
+                   data-mail-item data-name="{{ dialog.peerName|lower }}" {% if current %}aria-current="page"{% endif %}>
+                    <span class="site-mail-avatar{{ dialog.online ? ' is-online' : '' }}">
+                        <img src="{{ avatar(dialog.peerId) }}" width="44" height="44" alt="" loading="lazy">
+                    </span>
+                    <span class="site-mail-item__main">
+                        <span class="site-mail-item__line">
+                            <strong class="site-mail-item__name">{{ dialog.peerName }}</strong>
+                            <small class="site-mail-item__date">{{ dialog.date }}</small>
+                        </span>
+                        <span class="site-mail-item__line">
+                            <span class="site-mail-item__preview">
+                                {%- if dialog.mine %}<span class="site-mail-item__you">{{ __('You:') }}</span> {% endif -%}
+                                {%- if dialog.deleted -%}
+                                    <em>{{ __('Message deleted') }}</em>
+                                {%- elseif dialog.preview -%}
+                                    {{ dialog.preview }}
+                                {%- elseif dialog.attachment -%}
+                                    <em>{{ __('File') }}</em>
+                                {%- endif -%}
+                            </span>
+                            {% if dialog.unread %}
+                                <span class="badge rounded-pill text-bg-primary site-mail-item__badge">
+                                    {{ dialog.unread }}<span class="visually-hidden"> {{ __('unread') }}</span>
+                                </span>
+                            {% elseif dialog.mine and not dialog.deleted %}
+                                <span class="site-mail-tick{{ dialog.read ? ' is-read' : '' }}" title="{{ dialog.read ? __('Read') : __('Sent') }}">
+                                    {% include '@theme/components/icon.twig' with {name: dialog.read ? 'check-check' : 'check', size: 15, label: dialog.read ? __('Read') : __('Sent')} only %}
+                                </span>
+                            {% endif %}
+                        </span>
+                    </span>
+                </a>
+            </li>
+        {% endfor %}
+    </ul>
+    <p class="site-mail-list__nothing" data-mail-filter-empty hidden>{{ __('Nothing found') }}</p>
+{% else %}
+    <div class="site-mail-list__empty">
+        {% include '@theme/components/empty-state.twig' with {
+            icon: 'mail',
+            title: __('No conversations yet'),
+            description: __('Messages you send and receive will appear here.'),
+        } only %}
+    </div>
 {% endif %}
-{% if chat.hasNextPage %}
-    <a href="?page={{ chat.page + 1 }}">{{ __('Next') }}</a>
+{% if chat.page > 1 or chat.hasNextPage %}
+    <nav class="site-mail-list__pages" aria-label="{{ __('Pages of conversations') }}">
+        {% if chat.page > 1 %}
+            <a class="btn btn-sm btn-outline-secondary" href="?page={{ chat.page - 1 }}">
+                {% include '@theme/components/icon.twig' with {name: 'chevron-left', size: 14} only %}{{ __('Newer') }}
+            </a>
+        {% endif %}
+        {% if chat.hasNextPage %}
+            <a class="btn btn-sm btn-outline-secondary ms-auto" href="?page={{ chat.page + 1 }}">
+                {{ __('Older') }}{% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14} only %}
+            </a>
+        {% endif %}
+    </nav>
 {% endif %}

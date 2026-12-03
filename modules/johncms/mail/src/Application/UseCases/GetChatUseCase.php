@@ -18,6 +18,9 @@ final readonly class GetChatUseCase
     /** Conversations on a page of the list, and messages loaded at once. */
     public const int PAGE_SIZE = 30;
 
+    /** The most messages one request shows. */
+    public const int MAX_MESSAGES = 300;
+
     private const int SEARCH_LIMIT = 20;
 
     public function __construct(
@@ -120,8 +123,9 @@ final readonly class GetChatUseCase
         }
         $from = max(0, $from);
 
-        $rows = $this->dialogs->getHistory($dialogId, $userId, $query->before, $from, self::PAGE_SIZE + 1);
-        $extra = count($rows) > self::PAGE_SIZE ? array_pop($rows) : null;
+        $limit = max(self::PAGE_SIZE, min(self::MAX_MESSAGES, $query->limit));
+        $rows = $this->dialogs->getHistory($dialogId, $userId, $query->before, $from, $limit + 1);
+        $extra = count($rows) > $limit ? array_pop($rows) : null;
         $rows = $from > 0 ? $rows : array_reverse($rows);
         $range = $this->dialogs->visibleRange($dialogId, $userId);
 

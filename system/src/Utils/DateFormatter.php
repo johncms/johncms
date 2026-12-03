@@ -45,4 +45,11 @@ final readonly class DateFormatter implements DateFormatterInterface
 
         return Carbon::createFromTimestamp($timestamp, $shift)->locale($this->translator->getLocale())->isoFormat('D MMM YYYY');
     }
+
+    public function time(int $timestamp): string
+    {
+        $shift = (int) config('johncms.timeshift', 0) + $this->currentUser->user()->config->timeshift;
+
+        return Carbon::createFromTimestamp($timestamp, $shift)->locale($this->translator->getLocale())->isoFormat('LT');
+    }
 }
