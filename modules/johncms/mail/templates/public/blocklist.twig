@@ -18,13 +18,21 @@
         {% if items %}
             <ul class="site-mail-list">
                 {% for item in items %}
-                    {% include '@mail/public/components/person.twig' with {
+                    {% embed '@mail/public/components/person.twig' with {
                         person: item,
                         meta: __('Blocked since %s')|format(item.since),
-                        actions: [
-                            {url: '/mail/unblock/' ~ item.id, label: __('Unblock'), icon: 'rotate-ccw'},
-                        ],
                     } only %}
+                        {% block actions %}
+                            {% include '@mail/public/components/block-form.twig' with {
+                                user_id: person.id,
+                                name: person.name,
+                                blocked: true,
+                                class: 'btn btn-sm btn-icon btn-outline-secondary',
+                                icon_only: true,
+                                label: __('Unblock'),
+                            } only %}
+                        {% endblock %}
+                    {% endembed %}
                 {% endfor %}
             </ul>
         {% else %}

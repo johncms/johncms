@@ -90,9 +90,9 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:73
 #: modules/johncms/profile/templates/public/activity.twig:15
 #: modules/johncms/profile/templates/public/statistics.twig:28
-#: modules/johncms/profile/templates/public/view.twig:207
-#: modules/johncms/profile/templates/public/view.twig:227
-#: modules/johncms/profile/templates/public/view.twig:230
+#: modules/johncms/profile/templates/public/view.twig:209
+#: modules/johncms/profile/templates/public/view.twig:229
+#: modules/johncms/profile/templates/public/view.twig:232
 msgid "Activity"
 msgstr ""
 
@@ -212,7 +212,7 @@ msgid "Edit Profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:29
-#: modules/johncms/profile/templates/public/view.twig:287
+#: modules/johncms/profile/templates/public/view.twig:289
 msgid "IP History"
 msgstr ""
 
@@ -223,8 +223,8 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:210
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:224
 #: modules/johncms/profile/templates/public/karma.twig:21
-#: modules/johncms/profile/templates/public/view.twig:170
-#: modules/johncms/profile/templates/public/view.twig:174
+#: modules/johncms/profile/templates/public/view.twig:172
+#: modules/johncms/profile/templates/public/view.twig:176
 msgid "Karma"
 msgstr ""
 
@@ -719,29 +719,29 @@ msgstr ""
 
 #: modules/johncms/profile/templates/public/edit.twig:160
 #: modules/johncms/profile/templates/public/edit.twig:166
-#: modules/johncms/profile/templates/public/view.twig:134
+#: modules/johncms/profile/templates/public/view.twig:136
 msgid "City, Country"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/edit.twig:171
-#: modules/johncms/profile/templates/public/view.twig:159
+#: modules/johncms/profile/templates/public/view.twig:161
 msgid "About myself"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/edit.twig:175
-#: modules/johncms/profile/templates/public/view.twig:139
+#: modules/johncms/profile/templates/public/view.twig:141
 msgid "Contacts"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
-#: modules/johncms/profile/templates/public/view.twig:142
+#: modules/johncms/profile/templates/public/view.twig:144
 msgid "Phone number"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/edit.twig:188
 #: modules/johncms/profile/templates/public/edit.twig:194
-#: modules/johncms/profile/templates/public/view.twig:146
+#: modules/johncms/profile/templates/public/view.twig:148
 msgid "E-mail"
 msgstr ""
 
@@ -763,13 +763,13 @@ msgstr ""
 
 #: modules/johncms/profile/templates/public/edit.twig:212
 #: modules/johncms/profile/templates/public/edit.twig:218
-#: modules/johncms/profile/templates/public/view.twig:150
+#: modules/johncms/profile/templates/public/view.twig:152
 msgid "Skype"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/edit.twig:224
 #: modules/johncms/profile/templates/public/edit.twig:230
-#: modules/johncms/profile/templates/public/view.twig:153
+#: modules/johncms/profile/templates/public/view.twig:155
 msgid "Site"
 msgstr ""
 
@@ -844,7 +844,7 @@ msgid "Comment"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:35
-#: modules/johncms/profile/templates/public/view.twig:193
+#: modules/johncms/profile/templates/public/view.twig:195
 msgid "Vote"
 msgstr ""
 
@@ -1005,13 +1005,13 @@ msgid "Site Default"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/statistics.twig:11
-#: modules/johncms/profile/templates/public/view.twig:125
+#: modules/johncms/profile/templates/public/view.twig:127
 msgid "Registered"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/statistics.twig:12
 #: modules/johncms/profile/templates/public/view.twig:50
-#: modules/johncms/profile/templates/public/view.twig:265
+#: modules/johncms/profile/templates/public/view.twig:267
 msgid "Last visit"
 msgstr ""
 
@@ -1032,7 +1032,7 @@ msgid "offline"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/view.twig:48
-#: modules/johncms/profile/templates/public/view.twig:266
+#: modules/johncms/profile/templates/public/view.twig:268
 msgid "Online now"
 msgstr ""
 
@@ -1075,104 +1075,96 @@ msgstr ""
 msgid "Actions"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:98
-msgid "Unblock"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:100
-msgid "Block"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/view.twig:109
-#: modules/johncms/profile/templates/public/view.twig:123
+#: modules/johncms/profile/templates/public/view.twig:111
+#: modules/johncms/profile/templates/public/view.twig:125
 msgid "Information"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:128
+#: modules/johncms/profile/templates/public/view.twig:130
 msgid "Birthday"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:129
+#: modules/johncms/profile/templates/public/view.twig:131
 msgid "%d year old"
 msgid_plural "%d years old"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:132
+#: modules/johncms/profile/templates/public/view.twig:134
 msgid "Gender"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:132
+#: modules/johncms/profile/templates/public/view.twig:134
 msgid "Not specified"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:146
+#: modules/johncms/profile/templates/public/view.twig:148
 msgid "hidden"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:160
+#: modules/johncms/profile/templates/public/view.twig:162
 msgid "Expand"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:160
+#: modules/johncms/profile/templates/public/view.twig:162
 msgid "Collapse"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:180
+#: modules/johncms/profile/templates/public/view.twig:182
 msgid "positive rating"
 msgid_plural "positive ratings"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:181
+#: modules/johncms/profile/templates/public/view.twig:183
 msgid "negative rating"
 msgid_plural "negative ratings"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:184
+#: modules/johncms/profile/templates/public/view.twig:186
 msgid "Nobody has rated this member yet."
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:188
+#: modules/johncms/profile/templates/public/view.twig:190
 msgid "vote in the last 24 hours"
 msgid_plural "votes in the last 24 hours"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:211
+#: modules/johncms/profile/templates/public/view.twig:213
 msgid "%s message"
 msgid_plural "%s messages"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:211
+#: modules/johncms/profile/templates/public/view.twig:213
 msgid "%s topic"
 msgid_plural "%s topics"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:214
+#: modules/johncms/profile/templates/public/view.twig:216
 msgid "%s guestbook entry"
 msgid_plural "%s guestbook entries"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:219
+#: modules/johncms/profile/templates/public/view.twig:221
 msgid "View all"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:232
-#: modules/johncms/profile/templates/public/view.twig:245
+#: modules/johncms/profile/templates/public/view.twig:234
+#: modules/johncms/profile/templates/public/view.twig:247
 msgid "Open"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:236
+#: modules/johncms/profile/templates/public/view.twig:238
 msgid "No messages or guestbook entries yet."
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:245
+#: modules/johncms/profile/templates/public/view.twig:247
 msgid "all %s"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:288
+#: modules/johncms/profile/templates/public/view.twig:290
 msgid "%s address"
 msgid_plural "%s addresses"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:308
+#: modules/johncms/profile/templates/public/view.twig:310
 msgid "Admin Notes"
 msgstr ""

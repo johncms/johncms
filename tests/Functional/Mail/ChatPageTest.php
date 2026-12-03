@@ -240,26 +240,50 @@ final class ChatPageTest extends FunctionalTestCase
 
         $open = $page($aliceCookies, $bob->id);
         self::assertStringContainsString('data-mail-composer', $open);
-        self::assertStringContainsString('/mail/block/' . $bob->id . '?back=chat', $open);
+        self::assertStringContainsString('action="/mail/block/' . $bob->id . '"', $open);
+        self::assertStringContainsString('name="back" value="chat"', $open);
 
         $blocklist->block($alice->id, $bob->id);
         $blocking = $page($aliceCookies, $bob->id);
         self::assertStringNotContainsString('data-mail-composer', $blocking);
         self::assertStringContainsString('site-mail-blocked', $blocking);
-        self::assertStringContainsString('/mail/unblock/' . $bob->id . '?back=chat', $blocking);
+        self::assertStringContainsString('action="/mail/unblock/' . $bob->id . '"', $blocking);
 
         $blocked = $page($this->actingAs($bob), $alice->id);
         self::assertStringNotContainsString('data-mail-composer', $blocked);
         self::assertStringContainsString('site-mail-blocked', $blocked);
         self::assertStringNotContainsString('/mail/unblock/', $blocked);
 
-        $unblocked = $this->handleRequest(
-            '/mail/unblock/' . $bob->id . '?back=chat',
+        $unblock = fn (array $fields) => $this->handleRequest(
+            '/mail/unblock/' . $bob->id,
             'POST',
-            $this->withCsrfToken(['submit' => '1']),
+            $this->withCsrfToken($fields),
             cookies: $aliceCookies,
         );
+        // Without the answer of the dialog nothing happens
+        self::assertNotSame(303, $unblock(['back' => 'chat'])->getStatusCode());
+        self::assertTrue($blocklist->isBlocked($alice->id, $bob->id));
+        $unblocked = $unblock(['back' => 'chat', 'confirmed' => '1']);
         self::assertSame('/mail/' . $bob->id, $unblocked->headers->get('Location'));
         self::assertStringContainsString('data-mail-composer', $page($aliceCookies, $bob->id));
+    }
+
+    public function testBlockingLeadsBackOnlyToThePagesThatOfferIt(): void
+    {
+        $alice = FunctionalUserFactory::create();
+        $bob = FunctionalUserFactory::create();
+        $cookies = $this->actingAs($alice);
+        $post = fn (string $action, string $back) => $this->handleRequest(
+            '/mail/' . $action . '/' . $bob->id,
+            'POST',
+            $this->withCsrfToken(['back' => $back, 'confirmed' => '1']),
+            cookies: $cookies,
+        )->headers->get('Location');
+
+        self::assertSame('/profile/' . $bob->id . '/', $post('block', 'profile'));
+        self::assertTrue(di(BlocklistRepositoryInterface::class)->isBlocked($alice->id, $bob->id));
+        self::assertSame('/mail/blocklist', $post('unblock', 'https://example.com/'));
+        self::assertFalse(di(BlocklistRepositoryInterface::class)->isBlocked($alice->id, $bob->id));
+        self::assertNotSame(200, $this->handleRequest('/mail/block/' . $bob->id, cookies: $cookies)->getStatusCode());
     }
 }

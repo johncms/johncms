@@ -600,3 +600,15 @@ msgstr "Этот пользователь принимает сообщения 
 
 msgid "The mail is unavailable until the site update completes."
 msgstr "Почта недоступна до завершения обновления сайта."
+
+msgid "Remove %s from the blacklist?"
+msgstr "Убрать %s из чёрного списка?"
+
+msgid "Add %s to the blacklist?"
+msgstr "Добавить %s в чёрный список?"
+
+msgid "They will be able to write to you again."
+msgstr "Пользователь снова сможет вам писать."
+
+msgid "They will not be able to write to you, and you will not be able to write to them until you unblock them."
+msgstr "Пользователь не сможет вам писать, а вы — ему, пока вы его не разблокируете."

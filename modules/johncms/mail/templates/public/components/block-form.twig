@@ -1,0 +1,35 @@
+{#
+    Puts a user into the blacklist of the visitor or takes them out of it, after asking in the
+    dialog of the page. The route takes RequireConfirmationMiddleware, so without the script
+    nothing is carried out. Its texts name the mail domain, since the profile includes it too.
+
+    @var user_id   int
+    @var name      string Name of the user, for the question.
+    @var blocked   bool   The user is in the blacklist now: the form takes them out.
+    @var back      string Where to return: chat, profile, or empty for the blacklist.
+    @var class     string Classes of the button.
+    @var icon_only bool   Show the icon alone and leave the text to screen readers.
+    @var label     string Text of the button; the name of the action by default.
+#}
+{% set label = label|default(blocked ? d__('mail', 'Remove from blacklist') : d__('mail', 'Add to blacklist')) %}
+{% set icon = blocked ? 'rotate-ccw' : 'ban' %}
+<form method="post" action="/mail/{{ blocked ? 'unblock' : 'block' }}/{{ user_id }}"
+      data-confirm="{{ (blocked ? d__('mail', 'Remove %s from the blacklist?') : d__('mail', 'Add %s to the blacklist?'))|format(name) }}"
+      data-confirm-text="{{ blocked ? d__('mail', 'They will be able to write to you again.') : d__('mail', 'They will not be able to write to you, and you will not be able to write to them until you unblock them.') }}"
+      data-confirm-button="{{ blocked ? d__('mail', 'Unblock') : d__('mail', 'Block') }}"
+      {%- if blocked %} data-confirm-tone="primary"{% endif %}>
+    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+    {% if back|default('') %}
+        <input type="hidden" name="back" value="{{ back }}">
+    {% endif %}
+    {% if icon_only|default(false) %}
+        <button type="submit" class="{{ class }}" title="{{ label }}" aria-label="{{ label }}">
+            {% include '@theme/components/icon.twig' with {name: icon, size: 15} only %}
+        </button>
+    {% else %}
+        <button type="submit" class="{{ class }}">
+            {% include '@theme/components/icon.twig' with {name: icon, size: 15} only %}
+            <span>{{ label }}</span>
+        </button>
+    {% endif %}
+</form>

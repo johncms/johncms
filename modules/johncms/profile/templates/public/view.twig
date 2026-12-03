@@ -94,11 +94,13 @@
                                 {% for button in buttons %}
                                     <a class="site-popover__item" href="{{ button.url }}">{{ button.name }}</a>
                                 {% endfor %}
-                                {% if blocked %}
-                                    <a class="site-popover__item" href="/mail/unblock/{{ user.id }}">{{ __('Unblock') }}</a>
-                                {% else %}
-                                    <a class="site-popover__item" href="/mail/block/{{ user.id }}">{{ __('Block') }}</a>
-                                {% endif %}
+                                {% include '@mail/public/components/block-form.twig' with {
+                                    user_id: user.id,
+                                    name: user.name,
+                                    blocked: blocked,
+                                    back: 'profile',
+                                    class: 'site-popover__item',
+                                } only %}
                             </div>
                         </details>
                     {% endif %}

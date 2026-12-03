@@ -37,17 +37,13 @@
                     {% include '@theme/components/icon.twig' with {name: 'user', size: 15} only %}
                     <span>{{ __('Profile') }}</span>
                 </a>
-                {% if chat.blockedByMe %}
-                    <a class="site-popover__item" href="/mail/unblock/{{ peer.id }}?back=chat">
-                        {% include '@theme/components/icon.twig' with {name: 'rotate-ccw', size: 15} only %}
-                        <span>{{ __('Remove from blacklist') }}</span>
-                    </a>
-                {% else %}
-                    <a class="site-popover__item" href="/mail/block/{{ peer.id }}?back=chat">
-                        {% include '@theme/components/icon.twig' with {name: 'ban', size: 15} only %}
-                        <span>{{ __('Add to blacklist') }}</span>
-                    </a>
-                {% endif %}
+                {% include '@mail/public/components/block-form.twig' with {
+                    user_id: peer.id,
+                    name: peer.name,
+                    blocked: chat.blockedByMe,
+                    back: 'chat',
+                    class: 'site-popover__item',
+                } only %}
                 <details data-mail-modal data-mail-clear {% if not chat.messages %}hidden{% endif %}>
                     <summary class="site-popover__item site-popover__item--danger">
                         {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 15} only %}
@@ -94,7 +90,14 @@
                     : __('%s has added you to their blacklist. You cannot write to them.')|format(peer.name) }}
             </p>
             {% if chat.blockedByMe %}
-                <a href="/mail/unblock/{{ peer.id }}?back=chat" class="btn btn-sm btn-outline-secondary">{{ __('Unblock') }}</a>
+                {% include '@mail/public/components/block-form.twig' with {
+                    user_id: peer.id,
+                    name: peer.name,
+                    blocked: true,
+                    back: 'chat',
+                    class: 'btn btn-sm btn-outline-secondary',
+                    label: __('Unblock'),
+                } only %}
             {% endif %}
         </div>
     {% else %}

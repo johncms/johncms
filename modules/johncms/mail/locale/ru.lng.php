@@ -157,6 +157,10 @@
       'The user will be able to write to you again.' => 'Пользователь снова сможет вам писать.',
       'This user only accepts messages from people they already have a conversation with.' => 'Этот пользователь принимает сообщения только от тех, с кем у него уже есть диалог.',
       'The mail is unavailable until the site update completes.' => 'Почта недоступна до завершения обновления сайта.',
+      'Remove %s from the blacklist?' => 'Убрать %s из чёрного списка?',
+      'Add %s to the blacklist?' => 'Добавить %s в чёрный список?',
+      'They will be able to write to you again.' => 'Пользователь снова сможет вам писать.',
+      'They will not be able to write to you, and you will not be able to write to them until you unblock them.' => 'Пользователь не сможет вам писать, а вы — ему, пока вы его не разблокируете.',
     ),
   ),
 );

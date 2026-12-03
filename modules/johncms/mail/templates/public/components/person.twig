@@ -1,9 +1,8 @@
 {#
-    A user in a list of the mail, with what can be done about them.
+    A user in a list of the mail; what can be done about them goes into the block actions.
 
-    @var person  \Johncms\Modules\Mail\Application\DTO\BlockedUserDTO
-    @var meta    string Line under the name.
-    @var actions array  Each with url, label, icon and danger.
+    @var person \Johncms\Modules\Mail\Application\DTO\BlockedUserDTO
+    @var meta   string Line under the name.
 #}
 <li class="site-mail-row">
     <a href="/profile/{{ person.id }}/" class="site-mail-item">
@@ -16,11 +15,6 @@
         </span>
     </a>
     <div class="site-mail-row__actions">
-        {% for action in actions %}
-            <a href="{{ action.url }}" class="btn btn-sm btn-icon {{ action.danger|default(false) ? 'btn-outline-danger' : 'btn-outline-secondary' }}"
-               title="{{ action.label }}" aria-label="{{ action.label }}">
-                {% include '@theme/components/icon.twig' with {name: action.icon, size: 15} only %}
-            </a>
-        {% endfor %}
+        {% block actions %}{% endblock %}
     </div>
 </li>

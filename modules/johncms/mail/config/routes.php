@@ -6,6 +6,7 @@ use Johncms\Modules\Mail\Application\Controllers\BlockUserController;
 use Johncms\Modules\Mail\Application\Controllers\BlocklistIndexController;
 use Johncms\Modules\Mail\Application\Controllers\ChatController;
 use Johncms\Modules\Mail\Application\Controllers\FilesController;
+use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Modules\Mail\Application\Controllers\LegacyMailRedirectController;
 use Johncms\Modules\Mail\Application\Controllers\UnblockUserController;
 use Johncms\Modules\Mail\Application\Middlewares\AuthorizedUserMiddleware;
@@ -25,8 +26,10 @@ return static function (RouteCollection $router): void {
         $r->post('/mail/{id:number}/change', [ChatController::class, 'change'])->name('mail.chat.change');
 
         $r->get('/mail/blocklist', BlocklistIndexController::class)->name('mail.blocklist');
-        $r->map(['GET', 'POST'], '/mail/block/{userId:number}', BlockUserController::class)->name('mail.block');
-        $r->map(['GET', 'POST'], '/mail/unblock/{userId:number}', UnblockUserController::class)->name('mail.unblock');
+        $r->post('/mail/block/{userId:number}', BlockUserController::class)->name('mail.block')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
+        $r->post('/mail/unblock/{userId:number}', UnblockUserController::class)->name('mail.unblock')
+            ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->get('/mail/files', FilesController::class)->name('mail.files');
 
         // Addresses of the mailbox before conversations, still found in bookmarks and old posts.
