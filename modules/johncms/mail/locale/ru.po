@@ -612,3 +612,12 @@ msgstr "Пользователь снова сможет вам писать."
 
 msgid "They will not be able to write to you, and you will not be able to write to them until you unblock them."
 msgstr "Пользователь не сможет вам писать, а вы — ему, пока вы его не разблокируете."
+
+msgid "The change was not saved. Try again."
+msgstr "Изменение не сохранилось. Попробуйте ещё раз."
+
+msgid "Delete the message?"
+msgstr "Удалить сообщение?"
+
+msgid "Clear the conversation?"
+msgstr "Очистить переписку?"

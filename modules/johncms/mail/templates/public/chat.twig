@@ -26,7 +26,8 @@
     <div class="site-mail{{ peer or compose ? ' site-mail--open' : '' }}" data-mail-chat
          data-updates="{{ peer ? '/mail/' ~ peer.id ~ '/updates' : '/mail/updates' }}"
          data-csrf-token="{{ app.csrf_token }}" data-from="{{ chat.from }}" data-latest="{{ chat.latest }}"
-         data-unread="{{ unread_marker }}" data-send-error="{{ __('Error sending message') }}">
+         data-unread="{{ unread_marker }}" data-send-error="{{ __('Error sending message') }}"
+         data-change-error="{{ __('The change was not saved. Try again.') }}">
         <aside class="site-mail-sidebar" aria-label="{{ __('Conversations') }}">
             <div class="site-mail-sidebar__head">
                 <div class="site-mail-filter" data-mail-filter hidden>

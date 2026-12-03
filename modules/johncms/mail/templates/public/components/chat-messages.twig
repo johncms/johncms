@@ -60,7 +60,7 @@
                         </form>
                     </details>
                 {% endif %}
-                <details data-mail-modal>
+                <details data-mail-modal data-mail-title="{{ __('Delete the message?') }}">
                     <summary class="site-popover__item site-popover__item--danger">
                         {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 15} only %}
                         <span>{{ __('Delete') }}</span>
@@ -68,8 +68,8 @@
                     <form action="/mail/{{ chat.peer.id }}/change" method="post">
                         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
                         <input type="hidden" name="message_id" value="{{ message.id }}">
-                        <p>{{ message.canChange ? __('Who should the message and its attachments be deleted for?') : __('The message and its attachments will be removed from your chat.') }}</p>
-                        <button class="btn btn-outline-danger" name="action" value="hide">{{ message.canChange ? __('Just me') : __('Delete') }}</button>
+                        <p data-mail-question>{{ message.canChange ? __('Who should the message and its attachments be deleted for?') : __('The message and its attachments will be removed from your chat.') }}</p>
+                        <button class="btn {{ message.canChange ? 'btn-outline-danger' : 'btn-danger' }}" name="action" value="hide">{{ message.canChange ? __('Just me') : __('Delete') }}</button>
                         {% if message.canChange %}
                             <button class="btn btn-danger" name="action" value="delete">{{ __('Both participants') }}</button>
                         {% endif %}

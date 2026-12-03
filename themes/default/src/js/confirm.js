@@ -92,27 +92,43 @@ export function confirmAction({title, text = '', button = '', tone = 'danger', f
 /**
  * Show a server-rendered form with its own submit buttons in the shared modal.
  * Each button keeps its native name/value and submits the same POST as the inline form.
+ * With onSubmit the form is not sent: the callback gets its values, the button pressed included,
+ * and the dialog closes.
  */
-export function showActionForm(title, form, restoreFocus) {
+export function showActionForm(title, form, restoreFocus, {text = '', onSubmit = null} = {}) {
   modal ??= new Modal(element);
   const fields = element.querySelector('[data-confirm-fields]');
   const accept = element.querySelector('[data-confirm-accept]');
   const cancel = element.querySelector('[data-confirm-cancel]');
   const buttons = Array.from(form.querySelectorAll('button'));
+  const description = element.querySelector('[data-confirm-text]');
   element.querySelector('[data-confirm-title]').textContent = title;
-  element.querySelector('[data-confirm-text]').hidden = true;
+  description.textContent = text;
+  description.hidden = text === '';
   fields.setAttribute('action', form.getAttribute('action'));
   fields.method = form.method;
+  // Only hidden values and the buttons: the empty block would leave a gap under the question.
+  const visible = Array.from(form.children).some(child => !child.matches('input[type="hidden"], button'));
   fields.replaceChildren(...form.childNodes);
-  fields.hidden = false;
+  fields.hidden = !visible;
   accept.hidden = true;
   for (const button of buttons) {
     button.setAttribute('form', fields.id);
     accept.before(button);
   }
 
+  const send = event => {
+    event.preventDefault();
+    onSubmit(new FormData(fields, event.submitter));
+    modal.hide();
+  };
+  if (onSubmit) {
+    fields.addEventListener('submit', send);
+  }
+
   element.addEventListener('shown.bs.modal', () => cancel.focus(), {once: true});
   element.addEventListener('hidden.bs.modal', () => {
+    fields.removeEventListener('submit', send);
     buttons.forEach(button => button.remove());
     fields.replaceChildren();
     fields.removeAttribute('action');

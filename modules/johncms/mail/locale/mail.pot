@@ -142,32 +142,36 @@ msgid "Error sending message"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:30
+msgid "The change was not saved. Try again."
+msgstr ""
+
+#: modules/johncms/mail/templates/public/chat.twig:31
 msgid "Conversations"
 msgstr ""
 
-#: modules/johncms/mail/templates/public/chat.twig:34
 #: modules/johncms/mail/templates/public/chat.twig:35
+#: modules/johncms/mail/templates/public/chat.twig:36
 msgid "Find a conversation"
 msgstr ""
 
-#: modules/johncms/mail/templates/public/chat.twig:37
-#: modules/johncms/mail/templates/public/chat.twig:39
-#: modules/johncms/mail/templates/public/chat.twig:47
-#: modules/johncms/mail/templates/public/chat.twig:65
+#: modules/johncms/mail/templates/public/chat.twig:38
+#: modules/johncms/mail/templates/public/chat.twig:40
+#: modules/johncms/mail/templates/public/chat.twig:48
+#: modules/johncms/mail/templates/public/chat.twig:66
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:13
 msgid "New message"
 msgstr ""
 
-#: modules/johncms/mail/templates/public/chat.twig:47
+#: modules/johncms/mail/templates/public/chat.twig:48
 #: modules/johncms/mail/templates/public/components/nav.twig:7
 msgid "Messages"
 msgstr ""
 
-#: modules/johncms/mail/templates/public/chat.twig:62
+#: modules/johncms/mail/templates/public/chat.twig:63
 msgid "Select a conversation"
 msgstr ""
 
-#: modules/johncms/mail/templates/public/chat.twig:63
+#: modules/johncms/mail/templates/public/chat.twig:64
 msgid "Pick someone on the left or start a new conversation."
 msgstr ""
 
@@ -291,6 +295,10 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:63
+msgid "Delete the message?"
+msgstr ""
+
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:66
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:72
 msgid "Delete"
@@ -322,6 +330,10 @@ msgstr ""
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:38
 msgid "Profile"
+msgstr ""
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:47
+msgid "Clear the conversation?"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:50

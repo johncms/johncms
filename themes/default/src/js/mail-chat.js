@@ -4,6 +4,7 @@
  * without leaving the page. Every part also works as ordinary links and forms without it.
  */
 import { showActionForm } from './confirm';
+import { toast } from './toast';
 import { clearEditor, whenEditorReady } from './editor';
 
 const root = document.querySelector('[data-mail-chat]');
@@ -554,12 +555,37 @@ root.addEventListener('click', (event) => {
     const menu = summary.closest('[data-site-popover]');
     const message = summary.closest('[data-message-id]');
     const form = summary.parentElement.querySelector('form').cloneNode(true);
+    const question = form.querySelector('[data-mail-question]');
+    question?.remove();
     menu.open = false;
-    showActionForm(summary.textContent.trim(), form, () => {
+    showActionForm(summary.parentElement.dataset.mailTitle ?? summary.textContent.trim(), form, () => {
         const currentMenu = message ? document.getElementById(message.id)?.querySelector('[data-site-popover]') : menu;
         currentMenu?.querySelector('summary').focus();
+    }, {
+        text: question?.textContent.trim() ?? '',
+        onSubmit: (data) => change(form.getAttribute('action'), data),
     });
 });
+
+/** Deletes or clears without leaving the page, then shows the history as it is now. */
+async function change(action, data) {
+    try {
+        const response = await fetch(action, {
+            method: 'POST',
+            headers: {Accept: 'application/json'},
+            body: data,
+        });
+        const result = await response.json();
+        if (!response.ok || result.error) {
+            toast(result.error || root.dataset.changeError, {type: 'error'});
+            return;
+        }
+        cursor = '';
+        refresh();
+    } catch {
+        toast(root.dataset.changeError, {type: 'error'});
+    }
+}
 
 /* The search for a recipient */
 

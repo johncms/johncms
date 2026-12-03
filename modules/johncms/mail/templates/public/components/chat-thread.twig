@@ -44,14 +44,14 @@
                     back: 'chat',
                     class: 'site-popover__item',
                 } only %}
-                <details data-mail-modal data-mail-clear {% if not chat.messages %}hidden{% endif %}>
+                <details data-mail-modal data-mail-clear data-mail-title="{{ __('Clear the conversation?') }}" {% if not chat.messages %}hidden{% endif %}>
                     <summary class="site-popover__item site-popover__item--danger">
                         {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 15} only %}
                         <span>{{ __('Clear messages') }}</span>
                     </summary>
                     <form action="/mail/{{ peer.id }}/change" method="post">
                         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                        <p>{{ __('The messages will disappear only for you; %s keeps them.')|format(peer.name) }}</p>
+                        <p data-mail-question>{{ __('The messages will disappear only for you; %s keeps them.')|format(peer.name) }}</p>
                         <button class="btn btn-danger" name="action" value="clear">{{ __('Clear messages') }}</button>
                     </form>
                 </details>

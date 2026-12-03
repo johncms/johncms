@@ -161,6 +161,9 @@
       'Add %s to the blacklist?' => 'Добавить %s в чёрный список?',
       'They will be able to write to you again.' => 'Пользователь снова сможет вам писать.',
       'They will not be able to write to you, and you will not be able to write to them until you unblock them.' => 'Пользователь не сможет вам писать, а вы — ему, пока вы его не разблокируете.',
+      'The change was not saved. Try again.' => 'Изменение не сохранилось. Попробуйте ещё раз.',
+      'Delete the message?' => 'Удалить сообщение?',
+      'Clear the conversation?' => 'Очистить переписку?',
     ),
   ),
 );
