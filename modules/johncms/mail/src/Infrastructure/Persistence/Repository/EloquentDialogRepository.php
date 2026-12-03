@@ -270,12 +270,24 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
     {
         return $this->visibleMessages($userId)
             ->join('users as author', 'author.id', '=', 'message.author_id')
+            ->join('mail_dialog_members as peer_member', static function (JoinClause $join) use ($userId): void {
+                $join->on('peer_member.dialog_id', '=', 'message.dialog_id')->where('peer_member.user_id', '<>', $userId);
+            })
+            ->join('users as peer', 'peer.id', '=', 'peer_member.user_id')
             ->whereNotNull('message.file_id')
             ->whereNull('message.deleted_at')
             ->orderByDesc('message.id')
             ->limit($limit)
             ->offset($offset)
-            ->get(['message.id', 'message.file_id', 'message.author_id', 'message.download_count', 'author.name'])
+            ->get([
+                'message.id',
+                'message.file_id',
+                'message.author_id',
+                'message.download_count',
+                'author.name',
+                'peer.id as peer_id',
+                'peer.name as peer_name',
+            ])
             ->map(static fn (object $row): array => (array) $row)
             ->all();
     }

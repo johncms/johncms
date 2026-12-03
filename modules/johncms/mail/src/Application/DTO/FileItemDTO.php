@@ -11,6 +11,9 @@ final readonly class FileItemDTO
         public int $messageId,
         public int $authorId,
         public string $authorName,
+        /** The other participant of the conversation the file came in. */
+        public int $peerId,
+        public string $peerName,
         public string $fileName,
         public int $fileSize,
         public int $downloadCount,

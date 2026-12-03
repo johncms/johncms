@@ -26,8 +26,8 @@
                             </span>
                         </a>
                         <div class="site-mail-row__actions">
-                            <a href="/mail/{{ item.authorId }}" class="btn btn-sm btn-icon btn-outline-secondary"
-                               title="{{ __('Conversation with %s')|format(item.authorName) }}" aria-label="{{ __('Conversation with %s')|format(item.authorName) }}">
+                            <a href="/mail/{{ item.peerId }}?from={{ item.messageId }}" class="btn btn-sm btn-icon btn-outline-secondary"
+                               title="{{ __('Conversation with %s')|format(item.peerName) }}" aria-label="{{ __('Conversation with %s')|format(item.peerName) }}">
                                 {% include '@theme/components/icon.twig' with {name: 'message-square', size: 15} only %}
                             </a>
                         </div>

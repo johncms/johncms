@@ -39,6 +39,8 @@ final readonly class GetAttachedFilesUseCase
                 messageId: (int) $row['id'],
                 authorId: (int) $row['author_id'],
                 authorName: (string) $row['name'],
+                peerId: (int) $row['peer_id'],
+                peerName: (string) $row['peer_name'],
                 fileName: $file->name,
                 fileSize: $file->size,
                 downloadCount: (int) $row['download_count'],

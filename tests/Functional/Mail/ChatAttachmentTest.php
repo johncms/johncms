@@ -73,4 +73,29 @@ final class ChatAttachmentTest extends FunctionalTestCase
             unlink($path);
         }
     }
+
+    public function testTheFilesPageLeadsToTheConversationAtTheFileForBothParticipants(): void
+    {
+        $alice = FunctionalUserFactory::create();
+        $bob = FunctionalUserFactory::create();
+        $path = tempnam(sys_get_temp_dir(), 'mail-test-');
+        self::assertIsString($path);
+        file_put_contents($path, 'Notes');
+        $store = di(FileStore::class);
+        $file = $store->storeLocalFile(localPath: $path, directory: 'attachments', name: 'notes.txt', disk: 'mail');
+
+        try {
+            $messageId = di(DialogRepositoryInterface::class)->append($alice->id, $bob->id, 'The notes', time(), $file->id);
+            foreach ([[$alice, $bob], [$bob, $alice]] as [$viewer, $peer]) {
+                $cookies = $this->actingAs($viewer);
+                $page = (string) $this->handleRequest('/mail/files', cookies: $cookies)->getContent();
+                $link = '/mail/' . $peer->id . '?from=' . $messageId;
+                self::assertStringContainsString('href="' . $link . '"', $page);
+                self::assertSame(200, $this->handleRequest($link, cookies: $cookies)->getStatusCode());
+            }
+        } finally {
+            $store->delete($file->id);
+            unlink($path);
+        }
+    }
 }
