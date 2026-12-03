@@ -7,53 +7,86 @@ namespace Johncms\Modules\Mail\Infrastructure\Persistence\Repository;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Illuminate\Database\Query\Builder;
 use Illuminate\Database\Query\JoinClause;
-use Johncms\Modules\Mail\Domain\MessagePolicy;
+use Johncms\Modules\Mail\Domain\DTO\DialogMessageDTO;
+use Johncms\Modules\Mail\Domain\DTO\DialogSummaryDTO;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use RuntimeException;
 
 final class EloquentDialogRepository implements DialogRepositoryInterface
 {
-    private const int PAGE_SIZE = 30;
+    private const array MESSAGE_COLUMNS = [
+        'message.id',
+        'message.dialog_id',
+        'message.author_id',
+        'message.text',
+        'message.sent_at',
+        'message.edited_at',
+        'message.deleted_at',
+        'message.file_id',
+    ];
 
-    public function listFor(int $userId, int $page): array
+    public function findDialogId(int $userId, int $peerId): ?int
+    {
+        $id = Capsule::table('mail_dialogs')
+            ->where('first_user_id', min($userId, $peerId))
+            ->where('second_user_id', max($userId, $peerId))
+            ->value('id');
+
+        return $id === null ? null : (int) $id;
+    }
+
+    public function getList(int $userId, int $offset, int $limit): array
     {
         return Capsule::table('mail_dialog_members as member')
             ->join('mail_dialogs as dialog', 'dialog.id', '=', 'member.dialog_id')
-            ->join('mail_messages as latest', 'latest.id', '=', 'member.last_message_id')
-            ->join('users as peer', static function (JoinClause $join) use ($userId): void {
-                $join->whereRaw('peer.id = CASE WHEN dialog.first_user_id = ? THEN dialog.second_user_id ELSE dialog.first_user_id END', [$userId]);
+            ->join('mail_messages as message', 'message.id', '=', 'member.last_message_id')
+            ->join('mail_dialog_members as other', static function (JoinClause $join) use ($userId): void {
+                $join->on('other.dialog_id', '=', 'member.dialog_id')->where('other.user_id', '!=', $userId);
             })
+            ->join('users as peer', 'peer.id', '=', 'other.user_id')
             ->where('member.user_id', $userId)
-            ->select(['peer.id', 'peer.name', 'latest.text', 'latest.deleted_at', 'latest.sent_at', 'member.unread_count as unread'])
             ->orderByDesc('member.last_message_id')
-            ->offset(($page - 1) * self::PAGE_SIZE)
-            ->limit(self::PAGE_SIZE + 1)
-            ->get()
-            ->map(static fn (object $row): array => (array) $row)
+            ->offset($offset)
+            ->limit($limit)
+            ->get([
+                ...self::MESSAGE_COLUMNS,
+                'member.unread_count',
+                'other.last_read_message_id as peer_read_id',
+                'peer.id as peer_id',
+                'peer.name as peer_name',
+                'peer.lastdate as peer_last_seen',
+            ])
+            ->map(fn (object $row): DialogSummaryDTO => new DialogSummaryDTO(
+                peerId: (int) $row->peer_id,
+                peerName: (string) $row->peer_name,
+                peerLastSeen: (int) $row->peer_last_seen,
+                lastMessage: $this->message($row),
+                unread: (int) $row->unread_count,
+                peerReadId: (int) $row->peer_read_id,
+            ))
+            ->values()
             ->all();
     }
 
-    public function history(int $userId, int $peerId, int $before, int $from): array
+    public function getHistory(int $dialogId, int $userId, int $before, int $from, int $limit): array
     {
-        return $this->between($userId, $peerId)
-            ->join('mail_dialog_members as peer', static function (JoinClause $join) use ($peerId): void {
-                $join->on('peer.dialog_id', '=', 'dialog.id')->where('peer.user_id', $peerId);
-            })
+        return $this->visibleIn($dialogId, $userId)
             ->when($before > 0, static fn (Builder $query): Builder => $query->where('message.id', '<', $before))
             ->when($from > 0, static fn (Builder $query): Builder => $query->where('message.id', '>=', $from))
             ->orderBy('message.id', $from > 0 ? 'asc' : 'desc')
-            ->limit(self::PAGE_SIZE + 1)
-            ->get(['message.*', 'peer.last_read_message_id as peer_read_id'])
-            ->map(static fn (object $row): array => (array) $row)
+            ->limit($limit)
+            ->get(self::MESSAGE_COLUMNS)
+            ->map($this->message(...))
+            ->values()
             ->all();
     }
 
-    public function visibleRange(int $userId, int $peerId): array
+    public function visibleRange(int $dialogId, int $userId): array
     {
         // Ordered single rows rather than MIN/MAX: the index on (dialog_id, id) is walked from
-        // the end and stops at the first visible message instead of reading the whole history.
-        $first = $this->between($userId, $peerId)->orderBy('message.id')->value('message.id');
-        $last = $this->between($userId, $peerId)->orderByDesc('message.id')->value('message.id');
+        // either end and stops at the first visible message instead of reading the whole history.
+        $first = $this->visibleIn($dialogId, $userId)->orderBy('message.id')->value('message.id');
+        $last = $this->visibleIn($dialogId, $userId)->orderByDesc('message.id')->value('message.id');
 
         return [
             'first' => $first === null ? null : (int) $first,
@@ -61,47 +94,35 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
         ];
     }
 
-    public function latestIncoming(int $userId, int $peerId): ?int
+    public function latestIncoming(int $dialogId, int $userId): ?int
     {
-        $id = $this->between($userId, $peerId)
-            ->where('message.author_id', '!=', $userId)
-            ->whereNull('message.deleted_at')
-            ->max('message.id');
+        $id = $this->incoming($dialogId, $userId)->orderByDesc('message.id')->value('message.id');
 
         return $id === null ? null : (int) $id;
     }
 
-    public function firstUnread(int $userId, int $peerId): ?int
+    public function firstUnread(int $dialogId, int $userId): ?int
     {
-        $id = $this->between($userId, $peerId)
-            ->where('message.author_id', '!=', $userId)
-            ->whereNull('message.deleted_at')
+        $id = $this->incoming($dialogId, $userId)
             ->whereRaw('message.id > COALESCE(member.last_read_message_id, 0)')
-            ->min('message.id');
+            ->orderBy('message.id')
+            ->value('message.id');
 
         return $id === null ? null : (int) $id;
     }
 
-    private function between(int $userId, int $peerId): Builder
+    public function readBoundary(int $dialogId, int $userId): ?int
     {
-        return $this->visibleMessages($userId)
-            ->join('mail_dialogs as dialog', 'dialog.id', '=', 'message.dialog_id')
-            ->where('dialog.first_user_id', min($userId, $peerId))
-            ->where('dialog.second_user_id', max($userId, $peerId));
+        $id = $this->member($dialogId, $userId)->value('last_read_message_id');
+
+        return $id === null ? null : (int) $id;
     }
 
-    private function visibleMessages(int $userId): Builder
+    public function findVisibleMessage(int $dialogId, int $userId, int $messageId): ?DialogMessageDTO
     {
-        return Capsule::table('mail_messages as message')
-            ->join('mail_dialog_members as member', 'member.dialog_id', '=', 'message.dialog_id')
-            ->where('member.user_id', $userId)
-            ->whereRaw('message.id > COALESCE(member.cleared_through_message_id, 0)')
-            ->whereNotExists(static function (Builder $query) use ($userId): void {
-                $query->select('hidden.message_id')
-                    ->from('mail_hidden_messages as hidden')
-                    ->whereColumn('hidden.message_id', 'message.id')
-                    ->where('hidden.user_id', $userId);
-            });
+        $row = $this->visibleIn($dialogId, $userId)->where('message.id', $messageId)->first(self::MESSAGE_COLUMNS);
+
+        return $row === null ? null : $this->message($row);
     }
 
     public function append(int $authorId, int $recipientId, string $text, int $sentAt, ?int $fileId = null): int
@@ -149,28 +170,15 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
     {
         Capsule::connection()->transaction(function () use ($dialogId, $userId, $messageId): void {
             // Serialized with appends, so the unread count is worked out from the full history.
-            Capsule::table('mail_dialogs')->where('id', $dialogId)->lockForUpdate()->first();
+            $this->lock($dialogId);
+
+            if ($this->incoming($dialogId, $userId)->where('message.id', $messageId)->doesntExist()) {
+                return;
+            }
 
             $moved = $this->member($dialogId, $userId)
                 ->where(static function (Builder $query) use ($messageId): void {
                     $query->whereNull('last_read_message_id')->orWhere('last_read_message_id', '<', $messageId);
-                })
-                ->where(static function (Builder $query) use ($messageId): void {
-                    $query->whereNull('cleared_through_message_id')->orWhere('cleared_through_message_id', '<', $messageId);
-                })
-                ->whereExists(static function (Builder $query) use ($dialogId, $userId, $messageId): void {
-                    $query->select('id')
-                        ->from('mail_messages')
-                        ->where('dialog_id', $dialogId)
-                        ->where('id', $messageId)
-                        ->where('author_id', '!=', $userId)
-                        ->whereNull('deleted_at');
-                })
-                ->whereNotExists(static function (Builder $query) use ($userId, $messageId): void {
-                    $query->select('message_id')
-                        ->from('mail_hidden_messages')
-                        ->where('message_id', $messageId)
-                        ->where('user_id', $userId);
                 })
                 ->update(['last_read_message_id' => $messageId]);
 
@@ -178,6 +186,48 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
                 $this->refresh($dialogId, $userId);
                 // The author sees the message read.
                 $this->touch($dialogId);
+            }
+        }, 3);
+    }
+
+    public function lock(int $dialogId): void
+    {
+        Capsule::table('mail_dialogs')->where('id', $dialogId)->lockForUpdate()->first();
+    }
+
+    public function updateText(int $dialogId, int $messageId, string $text, int $editedAt): void
+    {
+        Capsule::table('mail_messages')->where('id', $messageId)->update(['text' => $text, 'edited_at' => $editedAt]);
+        $this->touch($dialogId);
+    }
+
+    public function markDeleted(int $dialogId, int $messageId, int $deletedAt): void
+    {
+        Capsule::table('mail_messages')->where('id', $messageId)->update(['deleted_at' => $deletedAt, 'text' => '']);
+        // A deleted message no longer counts as unread for the recipient.
+        $this->refresh($dialogId);
+    }
+
+    public function hide(int $dialogId, int $userId, int $messageId): void
+    {
+        Capsule::table('mail_hidden_messages')->insertOrIgnore(['message_id' => $messageId, 'user_id' => $userId]);
+        $this->refresh($dialogId, $userId);
+    }
+
+    public function clear(int $dialogId, int $userId): void
+    {
+        Capsule::connection()->transaction(function () use ($dialogId, $userId): void {
+            // Serialize against appends so the cutoff includes exactly the history at the time of clearing.
+            $this->lock($dialogId);
+
+            $latestId = Capsule::table('mail_messages')->where('dialog_id', $dialogId)->max('id');
+            if ($latestId !== null) {
+                $this->member($dialogId, $userId)->update([
+                    'cleared_through_message_id' => $latestId,
+                    'last_message_id'            => null,
+                    'unread_count'               => 0,
+                    'revision'                   => Capsule::connection()->raw('revision + 1'),
+                ]);
             }
         }, 3);
     }
@@ -252,71 +302,6 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
         Capsule::table('mail_messages')->where('id', $messageId)->increment('download_count');
     }
 
-    public function dialogIdFor(int $userId, int $peerId): ?int
-    {
-        $id = Capsule::table('mail_dialogs')
-            ->where('first_user_id', min($userId, $peerId))
-            ->where('second_user_id', max($userId, $peerId))
-            ->value('id');
-
-        return $id === null ? null : (int) $id;
-    }
-
-    public function hide(int $userId, int $peerId, int $messageId): bool
-    {
-        return $this->mutateMessage($userId, $peerId, $messageId, function (object $message, int $dialogId) use ($userId, $messageId): bool {
-            Capsule::table('mail_hidden_messages')->insertOrIgnore(['message_id' => $messageId, 'user_id' => $userId]);
-            $this->refresh($dialogId, $userId);
-
-            return true;
-        });
-    }
-
-    public function edit(int $userId, int $peerId, int $messageId, string $text): bool
-    {
-        return $this->changeAuthoredMessage($userId, $peerId, $messageId, ['text' => $text, 'edited_at' => time()]);
-    }
-
-    public function deleteForEveryone(int $userId, int $peerId, int $messageId): bool
-    {
-        return $this->changeAuthoredMessage($userId, $peerId, $messageId, ['deleted_at' => time(), 'text' => '']);
-    }
-
-    /** @param array<string, int|string> $values */
-    private function changeAuthoredMessage(int $userId, int $peerId, int $messageId, array $values): bool
-    {
-        return $this->mutateMessage($userId, $peerId, $messageId, function (object $message, int $dialogId) use ($userId, $messageId, $values): bool {
-            if ((int) $message->author_id !== $userId || $message->deleted_at !== null || ! MessagePolicy::canChange((int) $message->sent_at, time())) {
-                return false;
-            }
-
-            Capsule::table('mail_messages')->where('id', $messageId)->update($values);
-            // A deleted message no longer counts as unread for the recipient.
-            $this->refresh($dialogId);
-
-            return true;
-        });
-    }
-
-    /** @param callable(object, int): bool $operation */
-    private function mutateMessage(int $userId, int $peerId, int $messageId, callable $operation): bool
-    {
-        $dialogId = $this->dialogIdFor($userId, $peerId);
-        if ($dialogId === null) {
-            return false;
-        }
-
-        return Capsule::connection()->transaction(function () use ($dialogId, $userId, $messageId, $operation): bool {
-            Capsule::table('mail_dialogs')->where('id', $dialogId)->lockForUpdate()->first();
-            $message = $this->visibleMessages($userId)
-                ->where('message.dialog_id', $dialogId)
-                ->where('message.id', $messageId)
-                ->first(['message.author_id', 'message.deleted_at', 'message.sent_at']);
-
-            return $message !== null && $operation($message, $dialogId);
-        }, 3);
-    }
-
     public function removeFor(int $userId): array
     {
         $ids = Capsule::table('mail_dialogs')
@@ -332,22 +317,46 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
         return $files->map(static fn (mixed $id): int => (int) $id)->all();
     }
 
-    public function clear(int $dialogId, int $userId): void
+    private function message(object $row): DialogMessageDTO
     {
-        Capsule::connection()->transaction(function () use ($dialogId, $userId): void {
-            // Serialize against appends so the cutoff includes exactly the history at the time of clearing.
-            Capsule::table('mail_dialogs')->where('id', $dialogId)->lockForUpdate()->first();
+        return new DialogMessageDTO(
+            id: (int) $row->id,
+            dialogId: (int) $row->dialog_id,
+            authorId: (int) $row->author_id,
+            text: (string) $row->text,
+            sentAt: (int) $row->sent_at,
+            editedAt: $row->edited_at === null ? null : (int) $row->edited_at,
+            deletedAt: $row->deleted_at === null ? null : (int) $row->deleted_at,
+            fileId: $row->file_id === null ? null : (int) $row->file_id,
+        );
+    }
 
-            $latestId = Capsule::table('mail_messages')->where('dialog_id', $dialogId)->max('id');
-            if ($latestId !== null) {
-                $this->member($dialogId, $userId)->update([
-                    'cleared_through_message_id' => $latestId,
-                    'last_message_id'            => null,
-                    'unread_count'               => 0,
-                    'revision'                   => Capsule::connection()->raw('revision + 1'),
-                ]);
-            }
-        }, 3);
+    /** Messages of the conversation the participant can see. */
+    private function visibleIn(int $dialogId, int $userId): Builder
+    {
+        return $this->visibleMessages($userId)->where('message.dialog_id', $dialogId);
+    }
+
+    /** Visible messages of the conversation written by the other participant and not deleted. */
+    private function incoming(int $dialogId, int $userId): Builder
+    {
+        return $this->visibleIn($dialogId, $userId)
+            ->where('message.author_id', '!=', $userId)
+            ->whereNull('message.deleted_at');
+    }
+
+    private function visibleMessages(int $userId): Builder
+    {
+        return Capsule::table('mail_messages as message')
+            ->join('mail_dialog_members as member', 'member.dialog_id', '=', 'message.dialog_id')
+            ->where('member.user_id', $userId)
+            ->whereRaw('message.id > COALESCE(member.cleared_through_message_id, 0)')
+            ->whereNotExists(static function (Builder $query) use ($userId): void {
+                $query->select('hidden.message_id')
+                    ->from('mail_hidden_messages as hidden')
+                    ->whereColumn('hidden.message_id', 'message.id')
+                    ->where('hidden.user_id', $userId);
+            });
     }
 
     /**

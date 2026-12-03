@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Mail;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
+use Johncms\Modules\Mail\Domain\DTO\DialogSummaryDTO;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\FunctionalUserFactory;
@@ -57,33 +58,35 @@ final class DialogRepositoryTest extends FunctionalTestCase
         $first = $repository->append($alice, $bob, 'One', time());
         $second = $repository->append($alice, $bob, 'Two', time());
         $repository->append($carol, $bob, 'From Carol', time());
-        $dialogId = (int) $repository->dialogIdFor($alice, $bob);
+        $dialogId = (int) $repository->findDialogId($alice, $bob);
+        $texts = static fn (array $list): array => array_map(static fn (DialogSummaryDTO $dialog): string => $dialog->lastMessage->text, $list);
+        $unread = static fn (array $list): array => array_map(static fn (DialogSummaryDTO $dialog): int => $dialog->unread, $list);
 
         self::assertSame(['dialogs' => 2, 'unread' => 3, 'files' => 0], $repository->counts($bob));
         self::assertSame(0, $repository->unreadCount($alice));
-        self::assertSame(['From Carol', 'Two'], array_column($repository->listFor($bob, 1), 'text'));
-        self::assertSame([1, 2], array_column($repository->listFor($bob, 1), 'unread'));
+        self::assertSame(['From Carol', 'Two'], $texts($repository->getList($bob, 0, 30)));
+        self::assertSame([1, 2], $unread($repository->getList($bob, 0, 30)));
 
         $repository->markRead($dialogId, $bob, $first);
         self::assertSame(2, $repository->unreadCount($bob));
 
         // Hiding the latest message shows the one before it in the list and drops it from unread.
-        self::assertTrue($repository->hide($bob, $alice, $second));
+        $repository->hide($dialogId, $bob, $second);
         self::assertSame(1, $repository->unreadCount($bob));
-        self::assertSame('One', $this->row($repository->listFor($bob, 1), $alice)['text']);
-        self::assertSame('Two', $this->row($repository->listFor($alice, 1), $bob)['text']);
+        self::assertSame('One', $this->row($repository->getList($bob, 0, 30), $alice)->lastMessage->text);
+        self::assertSame('Two', $this->row($repository->getList($alice, 0, 30), $bob)->lastMessage->text);
 
         // Deleting for both participants keeps the place in the list but is no longer unread.
         $third = $repository->append($alice, $bob, 'Three', time());
         self::assertSame(2, $repository->unreadCount($bob));
-        self::assertTrue($repository->deleteForEveryone($alice, $bob, $third));
+        $repository->markDeleted($dialogId, $third, time());
         self::assertSame(1, $repository->unreadCount($bob));
-        self::assertNotNull($this->row($repository->listFor($bob, 1), $alice)['deleted_at']);
+        self::assertTrue($this->row($repository->getList($bob, 0, 30), $alice)->lastMessage->isDeleted());
 
         // Clearing takes the conversation out of the list of that participant only.
         $repository->clear($dialogId, $bob);
-        self::assertSame(['From Carol'], array_column($repository->listFor($bob, 1), 'text'));
-        self::assertCount(1, $repository->listFor($alice, 1));
+        self::assertSame(['From Carol'], $texts($repository->getList($bob, 0, 30)));
+        self::assertCount(1, $repository->getList($alice, 0, 30));
         self::assertSame(1, $repository->unreadCount($bob));
     }
 
@@ -93,7 +96,7 @@ final class DialogRepositoryTest extends FunctionalTestCase
         $bob = FunctionalUserFactory::create()->id;
         $repository = di(DialogRepositoryInterface::class);
         $message = $repository->append($alice, $bob, 'Hello', time());
-        $dialogId = (int) $repository->dialogIdFor($alice, $bob);
+        $dialogId = (int) $repository->findDialogId($alice, $bob);
 
         $alicesView = $repository->changesCursor($alice);
         self::assertSame($alicesView, $repository->changesCursor($alice));
@@ -104,22 +107,19 @@ final class DialogRepositoryTest extends FunctionalTestCase
 
         // Hiding a message changes the view of the one who hid it only.
         $bobsView = $repository->changesCursor($bob);
-        $repository->hide($bob, $alice, $message);
+        $repository->hide($dialogId, $bob, $message);
         self::assertNotSame($bobsView, $repository->changesCursor($bob));
         self::assertSame($alicesView, $repository->changesCursor($alice));
 
-        $repository->edit($alice, $bob, $message, 'Hello again');
+        $repository->updateText($dialogId, $message, 'Hello again', time());
         self::assertNotSame($alicesView, $repository->changesCursor($alice));
     }
 
-    /**
-     * @param list<array<string, mixed>> $rows
-     * @return array<string, mixed>
-     */
-    private function row(array $rows, int $peerId): array
+    /** @param list<DialogSummaryDTO> $rows */
+    private function row(array $rows, int $peerId): DialogSummaryDTO
     {
         foreach ($rows as $row) {
-            if ((int) $row['id'] === $peerId) {
+            if ($row->peerId === $peerId) {
                 return $row;
             }
         }

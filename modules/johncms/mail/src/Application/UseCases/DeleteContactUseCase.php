@@ -29,7 +29,7 @@ final readonly class DeleteContactUseCase
             throw new ContactNotFoundException();
         }
 
-        $dialogId = $this->dialogs->dialogIdFor($userId, $contactId);
+        $dialogId = $this->dialogs->findDialogId($userId, $contactId);
         if ($dialogId !== null) {
             $this->dialogs->clear($dialogId, $userId);
         }

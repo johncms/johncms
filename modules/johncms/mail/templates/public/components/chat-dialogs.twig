@@ -1,12 +1,12 @@
 <div class="site-mail-list">
-    {% for dialog in dialogs %}
-        <a href="/mail/{{ dialog.id }}" class="site-mail-row"
-           {% if peer and peer.id == dialog.id %}aria-current="page"{% endif %}>
-            <img src="{{ avatar(dialog.id) }}" width="44" height="44" alt="">
+    {% for dialog in chat.dialogs %}
+        <a href="/mail/{{ dialog.peerId }}" class="site-mail-row"
+           {% if chat.peer and chat.peer.id == dialog.peerId %}aria-current="page"{% endif %}>
+            <img src="{{ avatar(dialog.peerId) }}" width="44" height="44" alt="">
             <span class="site-mail-row__content">
-                <strong>{{ dialog.name }}</strong>
+                <strong>{{ dialog.peerName }}</strong>
                 <small>{{ dialog.date }}</small>
-                <span class="site-mail-preview">{{ dialog.deleted_at ? __('Message deleted') : dialog.preview }}</span>
+                <span class="site-mail-preview">{{ dialog.deleted ? __('Message deleted') : dialog.preview }}</span>
                 {% if dialog.unread %}<span class="badge rounded-pill text-bg-primary">{{ dialog.unread }}</span>{% endif %}
             </span>
         </a>
@@ -14,9 +14,9 @@
         <p>{{ __('The list is empty') }}</p>
     {% endfor %}
 </div>
-{% if page > 1 %}
-    <a href="?page={{ page - 1 }}">{{ __('Previous') }}</a>
+{% if chat.page > 1 %}
+    <a href="?page={{ chat.page - 1 }}">{{ __('Previous') }}</a>
 {% endif %}
-{% if has_next_page %}
-    <a href="?page={{ page + 1 }}">{{ __('Next') }}</a>
+{% if chat.hasNextPage %}
+    <a href="?page={{ chat.page + 1 }}">{{ __('Next') }}</a>
 {% endif %}

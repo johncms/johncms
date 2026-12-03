@@ -93,6 +93,7 @@
       'Just me' => 'Только у меня',
       'Both participants' => 'У обоих',
       'The message is too long: at most %d characters.' => 'Сообщение слишком длинное: не больше %d символов.',
+      'A message can be changed only within a day after it was sent.' => 'Сообщение можно изменить только в течение суток после отправки.',
     ),
   ),
 );

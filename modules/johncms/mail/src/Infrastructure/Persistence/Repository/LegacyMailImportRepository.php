@@ -131,7 +131,7 @@ final readonly class LegacyMailImportRepository implements LegacyMailImportRepos
             'download_count' => max(0, (int) $row->count),
         ]);
 
-        $dialogId = $this->dialogs->dialogIdFor($author, $recipient);
+        $dialogId = $this->dialogs->findDialogId($author, $recipient);
         if ($dialogId === null) {
             throw new RuntimeException('Unable to find the imported dialogue.');
         }
@@ -140,8 +140,7 @@ final readonly class LegacyMailImportRepository implements LegacyMailImportRepos
         }
         $hiddenFor = (int) $row->delete;
         if ($hiddenFor === $author || $hiddenFor === $recipient) {
-            $other = $hiddenFor === $author ? $recipient : $author;
-            $this->dialogs->hide($hiddenFor, $other, $messageId);
+            $this->dialogs->hide($dialogId, $hiddenFor, $messageId);
         }
     }
 

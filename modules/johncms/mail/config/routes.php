@@ -23,7 +23,6 @@ return static function (RouteCollection $router): void {
         $r->get('/mail/{id:number}', [ChatController::class, 'index'])->name('mail.chat');
         $r->post('/mail/{id:number}', [ChatController::class, 'send'])->name('mail.send');
         $r->post('/mail/{id:number}/updates', [ChatController::class, 'updates'])->name('mail.chat.updates');
-        $r->get('/mail/{id:number}/seen/{messageId:number}', [ChatController::class, 'seen'])->name('mail.chat.seen');
         $r->post('/mail/{id:number}/change', [ChatController::class, 'change'])->name('mail.chat.change');
 
         $r->get('/mail/contacts', ContactController::class)->name('mail.contacts');

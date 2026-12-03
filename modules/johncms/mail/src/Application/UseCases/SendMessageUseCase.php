@@ -18,6 +18,7 @@ use Johncms\Modules\Mail\Domain\MessagePolicy;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Security\AntifloodCheckerInterface;
+use Johncms\Users\Repository\UserRepositoryInterface;
 use Johncms\Users\User;
 use Throwable;
 
@@ -32,6 +33,7 @@ final readonly class SendMessageUseCase
         private DialogRepositoryInterface $dialogRepository,
         private FileStore $files,
         private TransactionManagerInterface $transactions,
+        private UserRepositoryInterface $users,
     ) {
     }
 
@@ -44,7 +46,7 @@ final readonly class SendMessageUseCase
             throw new SendMessageException(__('Access forbidden'));
         }
 
-        $recipient = User::query()->find($recipientId);
+        $recipient = $this->users->find($recipientId);
         if ($recipient === null) {
             throw new SendMessageException(__('User does not exists'));
         }
@@ -81,7 +83,8 @@ final readonly class SendMessageUseCase
         $this->store($me, $recipientId, $text, $command->file);
     }
 
-    public function chatFileLimit(): int
+    /** The largest attachment, in bytes; 0 when attachments are off. */
+    public function attachmentLimit(): int
     {
         $moduleLimit = max(0, (int) config('mail.attachment_limit', 5 * 1024 * 1024));
         $siteLimit = max(0, (int) config('johncms.flsz', 0)) * 1024;
@@ -97,7 +100,7 @@ final readonly class SendMessageUseCase
                 throw new SendMessageException(__('Error uploading file'));
             }
             $size = filesize($upload->tmpPath);
-            if ($size === false || $this->chatFileLimit() === 0 || $size > $this->chatFileLimit()) {
+            if ($size === false || $this->attachmentLimit() === 0 || $size > $this->attachmentLimit()) {
                 throw new SendMessageException(__('The size of the file exceeds the maximum allowable upload'));
             }
             $this->validateFile($upload, $size);

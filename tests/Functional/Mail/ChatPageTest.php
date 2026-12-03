@@ -33,18 +33,30 @@ final class ChatPageTest extends FunctionalTestCase
         self::assertStringNotContainsString('A private hello', (string) $response->getContent());
     }
 
+    public function testOpeningAConversationReadsWhatItShows(): void
+    {
+        $alice = FunctionalUserFactory::create();
+        $bob = FunctionalUserFactory::create();
+        $dialogs = di(DialogRepositoryInterface::class);
+        $dialogs->append($alice->id, $bob->id, 'A private hello', time());
+        self::assertSame(1, $dialogs->unreadCount($bob->id));
+
+        $page = $this->handleRequest('/mail/' . $alice->id, cookies: $this->actingAs($bob), catch: false);
+        self::assertSame(200, $page->getStatusCode());
+        self::assertSame(0, $dialogs->unreadCount($bob->id));
+    }
+
     public function testUpdatesAdvanceReadStateAndReturnEditsToAnOpenChat(): void
     {
         $alice = FunctionalUserFactory::create();
         $bob = FunctionalUserFactory::create();
         $dialogs = di(DialogRepositoryInterface::class);
         $message = $dialogs->append($alice->id, $bob->id, 'A private hello', time());
+        $dialogId = (int) $dialogs->findDialogId($alice->id, $bob->id);
 
         $bobCookies = $this->actingAs($bob);
+        $aliceCookies = $this->actingAs($alice);
         $url = '/mail/' . $alice->id;
-        $this->handleRequest($url, cookies: $bobCookies);
-        self::assertSame($message, $dialogs->firstUnread($bob->id, $alice->id));
-
         $poll = fn (array $data) => $this->handleRequest(
             $url . '/updates?from=-1',
             'POST',
@@ -52,49 +64,55 @@ final class ChatPageTest extends FunctionalTestCase
             cookies: $bobCookies,
             catch: false,
         );
+        $change = fn (array $cookies, int $peerId, array $data) => $this->handleRequest(
+            '/mail/' . $peerId . '/change',
+            'POST',
+            $this->withCsrfToken($data),
+            cookies: $cookies,
+            catch: false,
+        );
+
+        self::assertSame(200, $poll([])->getStatusCode());
+        self::assertSame($message, $dialogs->firstUnread($dialogId, $bob->id));
         $seen = $poll(['seen' => (string) $message]);
         self::assertSame(200, $seen->getStatusCode());
         $snapshot = json_decode((string) $seen->getContent(), true);
-        self::assertNull($dialogs->firstUnread($bob->id, $alice->id));
+        self::assertNull($dialogs->firstUnread($dialogId, $bob->id));
         self::assertSame(204, $poll(['cursor' => $snapshot['cursor']])->getStatusCode());
 
-        self::assertFalse($dialogs->edit($bob->id, $alice->id, $message, 'Edited by another user'));
-        self::assertTrue($dialogs->edit($alice->id, $bob->id, $message, 'Second version'));
-        $edit = $poll(['cursor' => $snapshot['cursor']]);
-        self::assertSame(200, $edit->getStatusCode());
-        self::assertStringContainsString('Second version', (string) $edit->getContent());
-        self::assertNull($dialogs->firstUnread($bob->id, $alice->id));
+        $edit = ['action' => 'edit', 'message_id' => (string) $message];
+        self::assertSame(422, $change($bobCookies, $alice->id, $edit + ['text' => 'Edited by another user'])->getStatusCode());
+        self::assertSame(303, $change($aliceCookies, $bob->id, $edit + ['text' => 'Second version'])->getStatusCode());
+        $edited = $poll(['cursor' => $snapshot['cursor']]);
+        self::assertSame(200, $edited->getStatusCode());
+        self::assertStringContainsString('Second version', (string) $edited->getContent());
 
-        $removed = $this->handleRequest(
-            '/mail/' . $bob->id . '/change',
-            'POST',
-            $this->withCsrfToken(['action' => 'delete', 'message_id' => (string) $message]),
-            cookies: $this->actingAs($alice),
-            catch: false,
-        );
-        self::assertSame(303, $removed->getStatusCode());
-        $deleted = $poll(['cursor' => $snapshot['cursor']]);
-        self::assertStringNotContainsString('Second version', (string) $deleted->getContent());
+        $delete = ['action' => 'delete', 'message_id' => (string) $message];
+        self::assertSame(303, $change($aliceCookies, $bob->id, $delete)->getStatusCode());
+        self::assertStringNotContainsString('Second version', (string) $poll(['cursor' => $snapshot['cursor']])->getContent());
 
-        $nearDeadline = $dialogs->append($alice->id, $bob->id, 'Still editable', time() - 86395);
-        self::assertTrue($dialogs->edit($alice->id, $bob->id, $nearDeadline, 'Updated just in time'));
-        self::assertTrue($dialogs->deleteForEveryone($alice->id, $bob->id, $nearDeadline));
+        $nearDeadline = (string) $dialogs->append($alice->id, $bob->id, 'Still editable', time() - 86395);
+        self::assertSame(303, $change($aliceCookies, $bob->id, ['action' => 'edit', 'message_id' => $nearDeadline, 'text' => 'Just in time'])->getStatusCode());
+        self::assertSame(303, $change($aliceCookies, $bob->id, ['action' => 'delete', 'message_id' => $nearDeadline])->getStatusCode());
 
-        $past = $dialogs->append($alice->id, $bob->id, 'Too old to edit', time() - 86401);
-        self::assertFalse($dialogs->edit($alice->id, $bob->id, $past, 'Replacement'));
-        self::assertFalse($dialogs->deleteForEveryone($alice->id, $bob->id, $past));
+        $past = (string) $dialogs->append($alice->id, $bob->id, 'Too old to edit', time() - 86401);
+        $expired = $change($aliceCookies, $bob->id, ['action' => 'edit', 'message_id' => $past, 'text' => 'Replacement']);
+        self::assertSame(422, $expired->getStatusCode());
+        self::assertMatchesRegularExpression('/data-mail-error >[^<]+</', (string) $expired->getContent());
+        self::assertSame(422, $change($aliceCookies, $bob->id, ['action' => 'delete', 'message_id' => $past])->getStatusCode());
+        self::assertSame(422, $change($aliceCookies, $bob->id, ['action' => 'unknown', 'message_id' => $past])->getStatusCode());
 
-        $this->handleRequest($url . '/seen/' . $past, server: ['HTTP_SEC_FETCH_SITE' => 'same-origin'], cookies: $bobCookies);
-        self::assertNull($dialogs->firstUnread($bob->id, $alice->id));
+        $poll(['seen' => $past]);
+        self::assertNull($dialogs->firstUnread($dialogId, $bob->id));
 
         $offscreen = $dialogs->append($alice->id, $bob->id, 'Incoming before a long string of replies', time());
         for ($i = 0; $i < 31; ++$i) {
             $dialogs->append($bob->id, $alice->id, 'Reply ' . $i, time());
         }
-        self::assertSame($offscreen, $dialogs->firstUnread($bob->id, $alice->id));
+        self::assertSame($offscreen, $dialogs->firstUnread($dialogId, $bob->id));
         $tail = $poll(['read_latest' => '1']);
         self::assertStringNotContainsString('Incoming before a long string of replies', json_decode((string) $tail->getContent(), true)['messages']);
-        self::assertNull($dialogs->firstUnread($bob->id, $alice->id));
+        self::assertNull($dialogs->firstUnread($dialogId, $bob->id));
     }
 
     public function testSendingHonorsPrivacyAndBlockingInBothDirections(): void

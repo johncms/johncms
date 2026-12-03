@@ -8,12 +8,16 @@ use Johncms\Files\StoredFileStream;
 use Johncms\Http\Request;
 use Johncms\Http\UploadedFileMapper;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Mail\Application\DTO\ChatPageDTO;
+use Johncms\Modules\Mail\Application\DTO\ChatQuery;
 use Johncms\Modules\Mail\Application\DTO\SendMessageCommand;
+use Johncms\Modules\Mail\Application\Exceptions\ChangeMessageException;
 use Johncms\Modules\Mail\Application\Exceptions\SendMessageException;
 use Johncms\Modules\Mail\Application\UseCases\ChangeChatUseCase;
 use Johncms\Modules\Mail\Application\UseCases\GetChatAttachmentUseCase;
 use Johncms\Modules\Mail\Application\UseCases\GetChatUseCase;
 use Johncms\Modules\Mail\Application\UseCases\SendMessageUseCase;
+use Johncms\Modules\Mail\Domain\MessageAction;
 use Johncms\View\RendererInterface;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\HeaderUtils;
@@ -53,7 +57,7 @@ final readonly class ChatController
                 return new JsonResponse(['error' => $exception->getMessage()], Response::HTTP_UNPROCESSABLE_ENTITY);
             }
 
-            return $this->page($request, $id, $text, $exception->getMessage());
+            return $this->page($request, $id, text: $text, error: $exception->getMessage());
         }
 
         if ($request->headers->get('Accept') === 'application/json') {
@@ -65,10 +69,9 @@ final readonly class ChatController
 
     public function updates(Request $request, int $id = 0): Response
     {
-        $seen = $id > 0 && $request->body('read_latest') === '1'
-            ? $this->chat->latestIncoming($id)
-            : filter_var($request->body('seen'), FILTER_VALIDATE_INT);
-        if ($id > 0 && $seen > 0) {
+        if ($id > 0 && $request->body('read_latest') === '1') {
+            $this->chat->markAllSeen($id);
+        } elseif ($id > 0 && ($seen = filter_var($request->body('seen'), FILTER_VALIDATE_INT)) > 0) {
             $this->chat->markSeen($id, $seen);
         }
 
@@ -86,38 +89,29 @@ final readonly class ChatController
             return new Response('', Response::HTTP_NO_CONTENT, $headers);
         }
 
-        $data = $this->chatData($request, $id);
-        $dialogs = $this->renderer->render('@mail/public/components/chat-dialogs.twig', $data);
-        $messages = $this->renderer->render('@mail/public/components/chat-messages.twig', $data);
+        $chat = $this->load($request, $id, markRead: false);
 
         return new JsonResponse([
             'cursor'   => $cursor,
-            'dialogs'  => $dialogs,
-            'messages' => $messages,
-            'older'    => $data['older'],
-            'newer'    => $data['newer'],
-            'latest'   => $data['latest'],
+            'dialogs'  => $this->renderer->render('@mail/public/components/chat-dialogs.twig', ['chat' => $chat]),
+            'messages' => $this->renderer->render('@mail/public/components/chat-messages.twig', ['chat' => $chat]),
+            'older'    => $chat->older,
+            'newer'    => $chat->newer,
+            'latest'   => $chat->latest,
         ], Response::HTTP_OK, $headers);
-    }
-
-    public function seen(Request $request, int $id, int $messageId): Response
-    {
-        $referrer = $request->headers->get('Referer', '');
-        if (
-            $request->headers->get('Sec-Fetch-Site') === 'same-origin'
-            || str_starts_with($referrer, $request->getSchemeAndHttpHost() . '/mail/')
-        ) {
-            $this->chat->markSeen($id, $messageId);
-        }
-
-        return new Response('', Response::HTTP_NO_CONTENT, ['Cache-Control' => 'private, no-store']);
     }
 
     public function change(Request $request, int $id): RedirectResponse|ViewResponse
     {
+        $action = MessageAction::tryFrom($request->body('action'));
         $messageId = filter_var($request->body('message_id'), FILTER_VALIDATE_INT) ?: 0;
-        if (! $this->changeChat->execute($id, $messageId, $request->body('action'), $request->body('text'))) {
-            return $this->page($request, $id, '', __('Access forbidden'));
+        try {
+            if ($action === null) {
+                throw ChangeMessageException::notFound();
+            }
+            $this->changeChat->execute($id, $action, $messageId, $request->body('text'));
+        } catch (ChangeMessageException $exception) {
+            return $this->page($request, $id, error: $exception->getMessage());
         }
 
         return new RedirectResponse('/mail/' . $id, Response::HTTP_SEE_OTHER);
@@ -160,31 +154,31 @@ final readonly class ChatController
 
     private function page(Request $request, int $id, string $text = '', ?string $error = null): ViewResponse
     {
-        $data = $this->chatData($request, $id);
-        if ($id > 0 && $request->queryInt('read_latest') === 1) {
-            $data['last_incoming'] = $this->chat->latestIncoming($id);
-        }
+        // Opening a conversation reads what it shows; a page answering a failed form does not.
+        $chat = $this->load($request, $id, markRead: $error === null);
         $search = mb_substr($request->queryParam('recipient'), 0, 50);
 
-        return new ViewResponse('@mail/public/chat.twig', $data + [
+        return new ViewResponse('@mail/public/chat.twig', [
             'title'      => __('Mail'),
+            'chat'       => $chat,
             'text'       => $text,
             'error'      => $error,
-            'file_limit' => $this->sendMessage->chatFileLimit(),
+            'file_limit' => $this->sendMessage->attachmentLimit(),
             'search'     => $search,
             'recipients' => $this->chat->findRecipients($search),
         ], $error === null ? Response::HTTP_OK : Response::HTTP_UNPROCESSABLE_ENTITY);
     }
 
-    /** @return array<string, mixed> */
-    private function chatData(Request $request, int $id): array
+    private function load(Request $request, int $id, bool $markRead): ChatPageDTO
     {
-        $page = max(1, min(100000, $request->queryInt('page', 1)));
-        $data = $this->chat->execute($id, max(0, $request->queryInt('before')), $request->queryInt('from'), $page);
-        if ($id > 0 && $data['peer'] === null) {
-            pageNotFound();
-        }
+        $chat = $this->chat->execute(new ChatQuery(
+            peerId: $id,
+            before: max(0, $request->queryInt('before')),
+            from: $request->queryInt('from'),
+            page: max(1, min(100000, $request->queryInt('page', 1))),
+            markRead: $markRead,
+        ));
 
-        return $data + ['page' => $page];
+        return $chat ?? pageNotFound();
     }
 }

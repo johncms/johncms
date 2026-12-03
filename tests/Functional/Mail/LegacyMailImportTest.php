@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Mail;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
+use Johncms\Modules\Mail\Domain\DTO\DialogMessageDTO;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\LegacyMailImportRepositoryInterface;
 use Tests\Functional\FunctionalTestCase;
@@ -34,11 +35,13 @@ final class LegacyMailImportTest extends FunctionalTestCase
         self::assertSame(3, Capsule::table('mail_messages')->count());
 
         $dialogs = di(DialogRepositoryInterface::class);
-        self::assertSame(['Third', 'First'], array_column($dialogs->history($bob, $alice, 0, 0), 'text'));
-        self::assertSame(['Third', 'Second', 'First'], array_column($dialogs->history($alice, $bob, 0, 0), 'text'));
+        $dialogId = (int) $dialogs->findDialogId($alice, $bob);
+        $texts = static fn (array $messages): array => array_map(static fn (DialogMessageDTO $message): string => $message->text, $messages);
+        self::assertSame(['Third', 'First'], $texts($dialogs->getHistory($dialogId, $bob, 0, 0, 30)));
+        self::assertSame(['Third', 'Second', 'First'], $texts($dialogs->getHistory($dialogId, $alice, 0, 0, 30)));
         self::assertSame(['dialogs' => 1, 'unread' => 1, 'files' => 0], $dialogs->counts($bob));
         self::assertSame(['dialogs' => 1, 'unread' => 0, 'files' => 0], $dialogs->counts($alice));
         $thirdId = (int) Capsule::table('mail_messages')->where('text', 'Third')->value('id');
-        self::assertSame($thirdId, $dialogs->firstUnread($bob, $alice));
+        self::assertSame($thirdId, $dialogs->firstUnread($dialogId, $bob));
     }
 }

@@ -408,3 +408,6 @@ msgstr "У обоих"
 
 msgid "The message is too long: at most %d characters."
 msgstr "Сообщение слишком длинное: не больше %d символов."
+
+msgid "A message can be changed only within a day after it was sent."
+msgstr "Сообщение можно изменить только в течение суток после отправки."

@@ -62,7 +62,7 @@ final class ChatAttachmentTest extends FunctionalTestCase
 
                     $aliceCookies = $this->actingAs($alice);
                     self::assertSame(200, $this->handleRequest($download, cookies: $aliceCookies)->getStatusCode());
-                    self::assertTrue($dialogs->deleteForEveryone($alice->id, $bob->id, (int) $message->id));
+                    $dialogs->markDeleted((int) $message->dialog_id, (int) $message->id, time());
                     self::assertSame(404, $this->handleRequest($download, cookies: $aliceCookies)->getStatusCode());
                     self::assertSame(404, $this->handleRequest($download, cookies: $bobCookies)->getStatusCode());
                 } finally {
