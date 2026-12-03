@@ -5,44 +5,59 @@
 #}
 {% extends '@install/layout.twig' %}
 
-{% macro field(name, label, value, errors, type) %}
-    <div class="form-group">
-        <label for="{{ name }}">{{ label }}</label>
-        <input type="{{ type|default('text') }}"
-               class="form-control {{ errors is not empty ? 'is-invalid' : '' }}"
-               name="{{ name }}"
-               id="{{ name }}"{% if type|default('text') != 'password' %} required{% endif %}
-               value="{{ value }}"
-               placeholder="{{ label }}"
-        >
-        {% include '@theme/components/field-errors.twig' with {errors: errors} only %}
-    </div>
-{% endmacro %}
-
 {% block content %}
-    {% import _self as form %}
-
-    <h4 class="mb-2 mt-3 font-weight-bold">{{ __('Database connection settings') }}</h4>
+    <p class="install__lead">{{ __('Database connection settings') }}</p>
 
     {% include '@theme/components/alert.twig' with {
-        alert_type: 'alert-danger',
-        alert: data.errors.unknown|default([])
+        alert_type: data.db_version_error ? 'alert-warning' : 'alert-danger',
+        alert: data.errors.unknown|default([]),
     } only %}
 
-    <form action="/install/?step=3" method="post" class="mb-3">
+    <form action="/install/?step=3" method="post" class="install-form">
         {% if data.db_version_error %}
             <input type="hidden" name="anyway_continue" value="yes">
         {% endif %}
 
-        {{ form.field('db_host', __('DB Host'), data.fields.db_host, data.errors.db_host|default([])) }}
-        {{ form.field('db_port', __('Port'), data.fields.db_port, data.errors.db_port|default([])) }}
-        {{ form.field('db_name', __('DB Name'), data.fields.db_name, data.errors.db_name|default([])) }}
-        {{ form.field('db_user', __('DB User'), data.fields.db_user, data.errors.db_user|default([])) }}
-        {{ form.field('db_password', __('DB Password'), data.fields.db_password, data.errors.db_password|default([]), 'password') }}
+        <div class="install-form__row">
+            {% include '@install/components/field.twig' with {
+                name: 'db_host',
+                label: __('DB Host'),
+                value: data.fields.db_host,
+                errors: data.errors.db_host|default([]),
+            } only %}
+            {% include '@install/components/field.twig' with {
+                name: 'db_port',
+                label: __('Port'),
+                value: data.fields.db_port,
+                errors: data.errors.db_port|default([]),
+                type: 'number',
+            } only %}
+        </div>
+        {% include '@install/components/field.twig' with {
+            name: 'db_name',
+            label: __('DB Name'),
+            value: data.fields.db_name,
+            errors: data.errors.db_name|default([]),
+        } only %}
+        {% include '@install/components/field.twig' with {
+            name: 'db_user',
+            label: __('DB User'),
+            value: data.fields.db_user,
+            errors: data.errors.db_user|default([]),
+        } only %}
+        {% include '@install/components/field.twig' with {
+            name: 'db_password',
+            label: __('DB Password'),
+            value: data.fields.db_password,
+            errors: data.errors.db_password|default([]),
+            type: 'password',
+            required: false,
+        } only %}
 
-        <div class="mt-3">
+        <div class="install__actions">
             <button type="submit" name="submit" value="submit" class="btn btn-primary"{% if data.next_step_disabled %} disabled{% endif %}>
                 {{ data.db_version_error ? __('Continue anyway') : __('Continue') }}
+                {% include '@theme/components/icon.twig' with {name: 'arrow-right'} only %}
             </button>
         </div>
     </form>

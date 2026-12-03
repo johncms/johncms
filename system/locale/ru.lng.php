@@ -533,6 +533,9 @@ The number is shown so that support for the old scheme is not removed while it i
       'Light theme' => 'Светлая тема',
       'Dark theme' => 'Тёмная тема',
       'System theme' => 'Как в системе',
+      'Installer directory' => 'Папка установщика',
+      'Removed' => 'Удалена',
+      'The site is already installed, so the installer is not needed. Delete the public/install/ directory; it comes back with every update unpacked over the site.' => 'Сайт уже установлен, установщик больше не нужен. Удалите папку public/install/: она появляется снова при каждом обновлении, распакованном поверх сайта.',
     ),
   ),
 );

@@ -18,7 +18,7 @@ use Johncms\Http\Request;
 /** @var LanguageFilesManagerInterface $languageFilesManager */
 $languageFilesManager = di(LanguageFilesManagerInterface::class);
 
-$viewData += ['title' => __('Preparing for installation'), 'page_title' => 'JohnCMS ' . CMS_VERSION];
+$viewData += ['title' => __('Preparing for installation'), 'page_title' => __('Welcome to JohnCMS installation wizard')];
 
 $request_locale = $request->queryParam('set_locale');
 

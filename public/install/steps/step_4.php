@@ -196,6 +196,9 @@ if ($request->getMethod() === 'POST') {
             // Drop cached counters so freshly seeded data is reflected right away.
             (new CacheClearCommand())->run(new ArrayInput([]), new NullOutput());
 
+            // Opens the last step to this session only: on an installed site it stays closed.
+            $_SESSION['install_completed'] = true;
+
             header('Location: /install/?step=5');
             exit;
         }

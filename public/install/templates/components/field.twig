@@ -1,0 +1,22 @@
+{#
+    One field of an installer form: its label, the input and the messages of its validation.
+
+    @param string       name
+    @param string       label
+    @param string|int   value
+    @param list<string> errors
+    @param string       type     text by default.
+    @param bool         required true by default.
+#}
+{% set type = type|default('text') %}
+<div>
+    <label class="form-label" for="{{ name }}">{{ label }}</label>
+    <input type="{{ type }}"
+           class="form-control{{ errors is not empty ? ' is-invalid' }}"
+           name="{{ name }}"
+           id="{{ name }}"
+           value="{{ value }}"
+           {%- if required|default(true) %} required{% endif %}
+           {%- if type == 'password' %} autocomplete="new-password"{% endif %}>
+    {% include '@theme/components/field-errors.twig' with {errors: errors} only %}
+</div>

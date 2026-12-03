@@ -283,3 +283,6 @@ msgstr "Перейти на сайт"
 
 msgid "The login needs at least one letter or digit"
 msgstr "В логине должна быть хотя бы одна буква или цифра"
+
+msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
+msgstr "Установщик больше не нужен: рекомендуем удалить папку <b>public/install/</b>. Пока она на месте, панель управления будет об этом напоминать."

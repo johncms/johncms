@@ -10,6 +10,7 @@
 
 declare(strict_types=1);
 
-$viewData += ['title' => __('Complete the installation'), 'page_title' => __('Complete the installation')];
+// The page carries its own heading, the congratulation.
+$viewData += ['title' => __('Complete the installation')];
 
 echo $view->render('@install/step-5.twig', $viewData);

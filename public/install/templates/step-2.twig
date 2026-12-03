@@ -6,40 +6,49 @@
 {% extends '@install/layout.twig' %}
 
 {% block content %}
-    <h4 class="mb-2 mt-3 font-weight-bold">{{ __('Checking extensions') }}</h4>
-    <div>
-        {% for extension in data.check_extensions %}
-            <div class="row border-bottom py-2">
-                <div class="col-9 col-md-8 font-weight-bold">{{ extension.name }}</div>
-                <div class="col-3 col-md-4 font-weight-bold {{ extension.error ? 'text-danger' : 'text-success' }}">
-                    {{ extension.value }}
-                </div>
-                {% if extension.error %}
-                    <div class="col-12 text-muted mt-1">
-                        {{ extension.description }}
-                    </div>
-                {% endif %}
-            </div>
-        {% endfor %}
-    </div>
-
-    <h4 class="mb-2 mt-4 font-weight-bold">{{ __('Permissions check (chmod)') }}</h4>
-    {% if data.folder_right_errors is empty %}
-        <div class="alert alert-success">{{ __('Everything is good') }}</div>
-    {% else %}
-        <div class="alert alert-danger">
-            {% for folder in data.folder_right_errors %}
-                <div class="font-weight-bold">{{ folder }}</div>
+    <section class="install__section">
+        <h2 class="install__section-title">{{ __('Checking extensions') }}</h2>
+        <ul class="list-group install-checks">
+            {% for extension in data.check_extensions %}
+                <li class="list-group-item{{ extension.error ? ' is-failed' }}">
+                    {% include '@theme/components/icon.twig' with {
+                        name: extension.error ? 'circle-x' : 'circle-check',
+                        class: 'install-checks__icon',
+                    } only %}
+                    <span>{{ extension.name }}</span>
+                    <span class="install-checks__value">{{ extension.value }}</span>
+                    {% if extension.error and extension.description %}
+                        <span class="install-checks__description">{{ extension.description }}</span>
+                    {% endif %}
+                </li>
             {% endfor %}
-        </div>
-        <div>{{ __('For the specified directories, you must set the permissions to allow writing (777).') }}</div>
-    {% endif %}
+        </ul>
+    </section>
 
-    <div class="mt-4 mb-2">
+    <section class="install__section">
+        <h2 class="install__section-title">{{ __('Permissions check (chmod)') }}</h2>
+        {% if data.folder_right_errors is empty %}
+            <div class="alert alert-success mb-0">{{ __('Everything is good') }}</div>
+        {% else %}
+            <div class="alert alert-danger mb-0">
+                {{ __('For the specified directories, you must set the permissions to allow writing (777).') }}
+                <ul class="install-paths">
+                    {% for folder in data.folder_right_errors %}
+                        <li><code>{{ folder }}</code></li>
+                    {% endfor %}
+                </ul>
+            </div>
+        {% endif %}
+    </section>
+
+    <div class="install__actions">
         {% if data.next_step_disabled %}
             <button type="button" class="btn btn-primary" disabled>{{ __('Continue') }}</button>
         {% else %}
-            <a href="/install/?step=3" class="btn btn-primary">{{ __('Continue') }}</a>
+            <a href="/install/?step=3" class="btn btn-primary">
+                {{ __('Continue') }}
+                {% include '@theme/components/icon.twig' with {name: 'arrow-right'} only %}
+            </a>
         {% endif %}
     </div>
 {% endblock %}

@@ -1831,3 +1831,12 @@ msgstr "Тёмная тема"
 
 msgid "System theme"
 msgstr "Как в системе"
+
+msgid "Installer directory"
+msgstr "Папка установщика"
+
+msgid "Removed"
+msgstr "Удалена"
+
+msgid "The site is already installed, so the installer is not needed. Delete the public/install/ directory; it comes back with every update unpacked over the site."
+msgstr "Сайт уже установлен, установщик больше не нужен. Удалите папку public/install/: она появляется снова при каждом обновлении, распакованном поверх сайта."

@@ -72,12 +72,18 @@ $viewData = ['locale' => $translator->getLocale()];
 
 $current_step = $request->queryInt('step', 1);
 
-if (
-    $current_step !== 5
-    && is_file(CONFIG_PATH . 'autoload/database.local.php')
-    && is_file(CONFIG_PATH . 'autoload/system.local.php')
-) {
+$installed = is_file(CONFIG_PATH . 'autoload/database.local.php') && is_file(CONFIG_PATH . 'autoload/system.local.php');
+
+// Only the session that has just finished the installation is shown its last step.
+$justInstalled = $current_step === 5 && ($_SESSION['install_completed'] ?? false) === true;
+
+if ($installed && ! $justInstalled) {
     die('<div style="text-align: center; font-size: xx-large"><strong>ERROR!</strong><br>The system is already installed</div>');
+}
+
+if (! $installed && $current_step === 5) {
+    header('Location: /install/');
+    exit;
 }
 
 $steps = [

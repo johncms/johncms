@@ -8,6 +8,9 @@ use Gettext\Translator;
 use Gettext\TranslatorFunctions;
 use Johncms\Cache\CacheSettings;
 use Johncms\Checker\Checks\DirectoriesCheck;
+use Johncms\Checker\Checks\InstallerDirectoryCheck;
+use Johncms\Checker\CheckProfile;
+use Johncms\Checker\CheckSeverity;
 use Johncms\Checker\CheckStatus;
 use Johncms\Checker\FilesystemProbeInterface;
 use Johncms\Checker\NativeFilesystemProbe;
@@ -52,6 +55,24 @@ final class FilesystemChecksTest extends TestCase
         self::assertSame(['filesystem.directory.storage.media'], array_column($failed, 'id'));
         self::assertContains('/separate-cache', array_column($results, 'name'));
         self::assertNotContains('storage.remote', array_keys($this->directories()->all()));
+    }
+
+    public function testALeftoverInstallerIsAWarningShownOnTheDashboard(): void
+    {
+        $path = sys_get_temp_dir() . '/johncms-installer-' . bin2hex(random_bytes(8));
+        mkdir($path);
+
+        try {
+            $present = (new InstallerDirectoryCheck($path))->run()[0];
+        } finally {
+            rmdir($path);
+        }
+        $removed = (new InstallerDirectoryCheck($path))->run()[0];
+
+        self::assertSame(CheckStatus::Failed, $present->status);
+        self::assertSame(CheckSeverity::Warning, $present->severity);
+        self::assertSame(CheckStatus::Passed, $removed->status);
+        self::assertContains(CheckProfile::Dashboard, InstallerDirectoryCheck::definition()->profiles);
     }
 
     public function testUnmeasurableDiskSpaceIsNotReportedAsHealthy(): void

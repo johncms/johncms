@@ -17,6 +17,7 @@ use Johncms\Config\ConfigRepository;
 use Johncms\Database\Migrations\Migrator;
 use Johncms\Database\Schema\SchemaInterface;
 use Johncms\Http\Request;
+use Twig\Markup;
 
 /** @var Request $request Built by the installer entry point, which includes this file. */
 
@@ -123,12 +124,22 @@ if ($request->getMethod() === 'POST') {
 
         if ($version_info['error']) {
             $db_version_error = true;
-            $errors['unknown'][] = __("Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk.");
-            $errors['unknown'][] = __("Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required.", $version_info['server_name'], $version_info['version_clean'], $version_info['required_version']);
+            // These messages carry markup of their own, so they reach the alert as Markup; the
+            // values reported by the server are escaped before they are put into it.
+            $errors['unknown'][] = new Markup(__("Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."), 'UTF-8');
+            $errors['unknown'][] = new Markup(
+                __(
+                    "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required.",
+                    htmlspecialchars($version_info['server_name']),
+                    htmlspecialchars($version_info['version_clean']),
+                    htmlspecialchars($version_info['required_version'])
+                ),
+                'UTF-8'
+            );
         }
 
         if (! $check_mysqlnd) {
-            $errors['unknown'][] = __("The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>.");
+            $errors['unknown'][] = new Markup(__("The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."), 'UTF-8');
             $errors['unknown'][] = __("Please contact your hosting provider's technical support to resolve this issue.");
         }
 

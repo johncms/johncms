@@ -112,7 +112,7 @@ msgid "Reading the news"
 msgstr ""
 
 #: config/places.global.php:24
-#: themes/default/templates/components/site-topbar.twig:27
+#: themes/default/templates/components/site-topbar.twig:30
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:14
 msgid "Profile"
 msgstr ""
@@ -137,24 +137,9 @@ msgstr ""
 msgid "Who is online?"
 msgstr ""
 
-#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:28
-msgid "Settings"
-msgstr ""
-
-#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:30
-#: themes/default/templates/admin/components/topbar.twig:58
-#: themes/default/templates/admin/components/topbar.twig:59
-#: themes/default/templates/admin/components/topbar.twig:74
-#: themes/default/templates/admin/components/ui/toasts.twig:7
-#: themes/default/templates/components/site-topbar.twig:13
-#: themes/default/templates/components/site-topbar.twig:39
-#: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:20
-#: themes/default/templates/components/toasts.twig:6
-msgid "Notifications"
-msgstr ""
-
 #: modules/johncms/notifications/templates/public/panel.twig:17
 #: themes/default/templates/components/toasts.twig:7
+#: modules/johncms/online/templates/public/layout.twig:32
 msgid "Close"
 msgstr ""
 
@@ -426,6 +411,7 @@ msgstr ""
 #: system/src/Http/ExceptionResponseFactory.php:128
 #: themes/default/templates/components/style-guide/examples/messages.twig:11
 #: themes/default/templates/components/style-guide/examples/toasts.twig:6
+#: modules/johncms/online/templates/public/components/ip-details.twig:72
 msgid "Access denied"
 msgstr ""
 
@@ -610,8 +596,9 @@ msgid "Debug mode"
 msgstr ""
 
 #: system/src/Checker/Checks/DebugModeCheck.php:21
+#: system/src/Checker/Checks/InstallerDirectoryCheck.php:30
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:22
-#: modules/johncms/profile/templates/public/account.twig:27
+#: modules/johncms/profile/templates/public/account.twig:28
 msgid "Security"
 msgstr ""
 
@@ -638,6 +625,18 @@ msgstr ""
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:37
 msgid "The PHP process must be able to write here or create this directory. Check its owner and permissions; granting access to everyone is not required."
+msgstr ""
+
+#: system/src/Checker/Checks/InstallerDirectoryCheck.php:29
+msgid "Installer directory"
+msgstr ""
+
+#: system/src/Checker/Checks/InstallerDirectoryCheck.php:44
+msgid "Removed"
+msgstr ""
+
+#: system/src/Checker/Checks/InstallerDirectoryCheck.php:47
+msgid "The site is already installed, so the installer is not needed. Delete the public/install/ directory; it comes back with every update unpacked over the site."
 msgstr ""
 
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:22
@@ -794,7 +793,7 @@ msgid "The owner has added you to the ignore list."
 msgstr ""
 
 #: system/src/Comments/Application/CommentsService.php:272
-#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:127
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:129
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:36
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
@@ -875,6 +874,7 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/confirm.twig:23
 #: themes/default/templates/components/style-guide/examples/confirm.twig:24
 #: themes/default/templates/components/style-guide/examples/controls.twig:12
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:25
 msgid "Edit"
 msgstr ""
 
@@ -1032,7 +1032,7 @@ msgid "Finish signing up"
 msgstr ""
 
 #: system/src/Http/Controller/StyleGuideController.php:18
-#: themes/default/templates/components/site-topbar.twig:53
+#: themes/default/templates/components/site-topbar.twig:56
 #: themes/default/templates/pages/style-guide.twig:9
 msgid "Style guide"
 msgstr ""
@@ -1281,8 +1281,19 @@ msgstr ""
 msgid "Select language"
 msgstr ""
 
+#: themes/default/templates/admin/components/topbar.twig:58
+#: themes/default/templates/admin/components/topbar.twig:59
+#: themes/default/templates/admin/components/topbar.twig:74
+#: themes/default/templates/admin/components/ui/toasts.twig:7
+#: themes/default/templates/components/site-topbar.twig:15
+#: themes/default/templates/components/site-topbar.twig:42
+#: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:20
+#: themes/default/templates/components/toasts.twig:6
+msgid "Notifications"
+msgstr ""
+
 #: themes/default/templates/admin/components/topbar.twig:94
-#: themes/default/templates/components/site-topbar.twig:61
+#: themes/default/templates/components/site-topbar.twig:64
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:28
 #: modules/johncms/admin/src/Application/Controllers/LogoutController.php:22
 #: modules/johncms/admin/templates/logout-dialog.twig:3
@@ -1359,7 +1370,7 @@ msgstr ""
 #: themes/default/templates/components/user-row.twig:16
 #: themes/default/templates/layouts/default.twig:37
 #: modules/johncms/album/templates/public/components/owner.twig:23
-#: modules/johncms/forum/templates/public/components/message.twig:15
+#: modules/johncms/forum/templates/public/components/message.twig:16
 msgid "Online"
 msgstr ""
 
@@ -1373,10 +1384,10 @@ msgstr ""
 
 #: themes/default/templates/components/comments/comment.twig:37
 #: themes/default/templates/components/comments/discussion.twig:48
-#: modules/johncms/forum/templates/public/components/message.twig:51
-#: modules/johncms/forum/templates/public/components/message.twig:58
+#: modules/johncms/forum/templates/public/components/message.twig:52
+#: modules/johncms/forum/templates/public/components/message.twig:59
 #: modules/johncms/forum/templates/public/reply-message.twig:38
-#: modules/johncms/forum/templates/public/topic.twig:321
+#: modules/johncms/forum/templates/public/topic.twig:294
 #: modules/johncms/guestbook/templates/public/components/entry.twig:32
 #: modules/johncms/guestbook/templates/public/index.twig:35
 msgid "In answer to:"
@@ -1468,11 +1479,12 @@ msgid "Browser"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:38
+#: modules/johncms/online/templates/public/components/ip-details.twig:20
 msgid "Search by IP"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:42
-#: modules/johncms/online/templates/public/ip.twig:24
+#: modules/johncms/online/templates/public/components/ip-details.twig:31
 #: modules/johncms/profile/templates/public/view.twig:273
 #: modules/johncms/profile/templates/public/view.twig:281
 msgid "IP Whois"
@@ -1519,9 +1531,8 @@ msgid "Menu"
 msgstr ""
 
 #: themes/default/templates/components/sidebar-user-menu.twig:6
-#: themes/default/templates/components/site-topbar.twig:67
-#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:15
-#: modules/johncms/forum/templates/public/topic.twig:356
+#: themes/default/templates/components/site-topbar.twig:70
+#: modules/johncms/forum/templates/public/topic.twig:329
 #: modules/johncms/homepage/templates/public/index.twig:22
 msgid "Log In"
 msgstr ""
@@ -1577,8 +1588,8 @@ msgstr ""
 msgid "System theme"
 msgstr ""
 
-#: themes/default/templates/components/site-topbar.twig:17
-#: themes/default/templates/components/site-topbar.twig:33
+#: themes/default/templates/components/site-topbar.twig:20
+#: themes/default/templates/components/site-topbar.twig:36
 msgid "Personal"
 msgstr ""
 
@@ -1736,6 +1747,7 @@ msgid "Copy the include"
 msgstr ""
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:10
+#: modules/johncms/online/templates/public/components/ip-details.twig:13
 msgid "Copied"
 msgstr ""
 
@@ -1952,15 +1964,16 @@ msgid "Skip to content"
 msgstr ""
 
 #: themes/default/templates/layouts/default.twig:22
-#: themes/default/templates/layouts/default.twig:41
+#: themes/default/templates/layouts/default.twig:45
 msgid "Close menu"
 msgstr ""
 
-#: themes/default/templates/layouts/default.twig:76
+#: themes/default/templates/layouts/default.twig:80
 msgid "Scroll page"
 msgstr ""
 
-#: themes/default/templates/layouts/default.twig:94
+#: themes/default/templates/layouts/default.twig:98
+#: modules/johncms/online/templates/public/layout.twig:41
 msgid "Loading"
 msgstr ""
 
