@@ -4,12 +4,14 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Mail\Application\Controllers;
 
+use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Mail\Application\Exceptions\ContactNotFoundException;
 use Johncms\Modules\Mail\Application\UseCases\DeleteContactUseCase;
 use Johncms\Modules\Mail\Application\UseCases\GetDeleteContactContextUseCase;
 use Johncms\NavChain;
-use Twig\Markup;
+use Symfony\Component\HttpFoundation\RedirectResponse;
+use Symfony\Component\HttpFoundation\Response;
 
 final readonly class DeleteContactController
 {
@@ -17,15 +19,16 @@ final readonly class DeleteContactController
         private NavChain $navChain,
         private GetDeleteContactContextUseCase $getDeleteContactContextUseCase,
         private DeleteContactUseCase $deleteContactUseCase,
+        private Session $session,
     ) {
     }
 
-    public function confirm(int $id): ViewResponse
+    public function confirm(int $id): ViewResponse|RedirectResponse
     {
         try {
             $context = $this->getDeleteContactContextUseCase->execute($id);
-        } catch (ContactNotFoundException $e) {
-            return $this->renderError($e->getMessage());
+        } catch (ContactNotFoundException) {
+            return $this->back(__('Contact not found'), 'error');
         }
 
         $this->navChain->add(__('My Account'), '/profile/account');
@@ -33,56 +36,37 @@ final readonly class DeleteContactController
         $this->navChain->add(__('Contacts'), '/mail/contacts');
         $this->navChain->add(__('Delete contact'));
 
-        $data = [
-            'form_action'     => '/mail/delete-contact/' . $id,
-            'message'         => new Markup(
-                __('When you delete a contact is deleted and all correspondence with him.<br>Are you sure you want to delete?'),
-                'UTF-8'
-            ),
-            'back_url'        => $context->backUrl,
-            'submit_btn_name' => __('Delete'),
-        ];
-
-        return new ViewResponse(
-            '@mail/public/confirm.twig',
-            [
-                'title'      => __('Delete'),
-                'page_title' => __('Delete'),
-                'data'       => $data,
-            ]
-        );
+        return new ViewResponse('@mail/public/confirm.twig', [
+            'title'      => __('Delete contact'),
+            'page_title' => __('Delete contact'),
+            'data'       => [
+                'form_action'     => '/mail/delete-contact/' . $id,
+                'message'         => sprintf(
+                    __('%s will be removed from your contacts and the conversation will be cleared for you. They keep their copy of it.'),
+                    $context->name,
+                ),
+                'back_url'        => '/mail/contacts',
+                'submit_btn_name' => __('Delete'),
+            ],
+        ]);
     }
 
-    public function delete(int $id): ViewResponse
+    public function delete(int $id): RedirectResponse
     {
         try {
             $this->deleteContactUseCase->execute($id);
-        } catch (ContactNotFoundException $e) {
-            return $this->renderError($e->getMessage());
+        } catch (ContactNotFoundException) {
+            return $this->back(__('Contact not found'), 'error');
         }
 
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'         => __('Delete'),
-                'type'          => 'alert-success',
-                'message'       => __('Contact deleted'),
-                'back_url'      => '/mail/contacts',
-                'back_url_name' => __('Back'),
-            ]
-        );
+        return $this->back(__('Contact deleted'), 'success');
     }
 
-    private function renderError(string $message): ViewResponse
+    private function back(string $message, string $type): RedirectResponse
     {
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'   => __('Delete'),
-                'type'    => 'alert-danger',
-                'message' => $message,
-                'back_url' => '/mail/contacts',
-            ]
-        );
+        $this->session->flash('message', $message);
+        $this->session->flash('message_type', $type);
+
+        return new RedirectResponse('/mail/contacts', Response::HTTP_SEE_OTHER);
     }
 }

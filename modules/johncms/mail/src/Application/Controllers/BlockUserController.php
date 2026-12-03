@@ -43,8 +43,8 @@ final readonly class BlockUserController
 
         $data = [
             'form_action'     => '/mail/block/' . $userId,
-            'message'         => __('You really want to block contact?'),
-            'back_url'        => '/mail/blocklist',
+            'message'         => __('The user will not be able to write to you, and you will not be able to write to them until you unblock them.'),
+            'back_url'        => '/mail/' . $userId,
             'submit_btn_name' => __('Block'),
         ];
 

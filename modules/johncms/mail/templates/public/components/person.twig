@@ -1,0 +1,26 @@
+{#
+    A user in a list of the mail, with what can be done about them.
+
+    @var person  \Johncms\Modules\Mail\Application\DTO\ContactItemDTO
+    @var meta    string Line under the name.
+    @var actions array  Each with url, label, icon and danger.
+#}
+<li class="site-mail-row">
+    <a href="/profile/{{ person.id }}/" class="site-mail-item">
+        <span class="site-mail-avatar{{ person.online ? ' is-online' : '' }}">
+            <img src="{{ avatar(person.id) }}" width="44" height="44" alt="" loading="lazy">
+        </span>
+        <span class="site-mail-item__main">
+            <strong class="site-mail-item__name">{{ person.name }}</strong>
+            <small class="site-mail-item__preview">{{ meta }}</small>
+        </span>
+    </a>
+    <div class="site-mail-row__actions">
+        {% for action in actions %}
+            <a href="{{ action.url }}" class="btn btn-sm btn-icon {{ action.danger|default(false) ? 'btn-outline-danger' : 'btn-outline-secondary' }}"
+               title="{{ action.label }}" aria-label="{{ action.label }}">
+                {% include '@theme/components/icon.twig' with {name: action.icon, size: 15} only %}
+            </a>
+        {% endfor %}
+    </div>
+</li>

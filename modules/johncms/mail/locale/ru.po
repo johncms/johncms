@@ -537,3 +537,48 @@ msgstr "Нет пользователей, чьё имя начинается н
 
 msgid "Type the first letters of a name to find the user."
 msgstr "Введите первые буквы имени, чтобы найти пользователя."
+
+msgid "The user will not be able to write to you, and you will not be able to write to them until you unblock them."
+msgstr "Пользователь не сможет писать вам, а вы ему, пока вы его не разблокируете."
+
+msgid "Contact not found"
+msgstr "Контакт не найден"
+
+msgid "%s will be removed from your contacts and the conversation will be cleared for you. They keep their copy of it."
+msgstr "%s исчезнет из ваших контактов, а переписка очистится у вас. У собеседника она останется."
+
+msgid "Files of this type cannot be attached. Allowed: %s."
+msgstr "Файлы этого типа прикреплять нельзя. Разрешены: %s."
+
+msgid "Blocked since %s"
+msgstr "В чёрном списке с %s"
+
+msgid "Nobody is blocked"
+msgstr "Никто не заблокирован"
+
+msgid "A blocked user cannot write to you. Block someone from the menu of your conversation with them."
+msgstr "Заблокированный пользователь не сможет вам писать. Заблокировать можно из меню диалога."
+
+msgid "In contacts since %s"
+msgstr "В контактах с %s"
+
+msgid "Write a message"
+msgstr "Написать сообщение"
+
+msgid "No contacts yet"
+msgstr "Контактов пока нет"
+
+msgid "People you write to are added here, and so are those you add from their profile."
+msgstr "Сюда попадают те, с кем вы переписываетесь, и те, кого вы добавили из профиля."
+
+msgid "Downloads: %d"
+msgstr "Скачиваний: %d"
+
+msgid "Conversation with %s"
+msgstr "Диалог с %s"
+
+msgid "No files yet"
+msgstr "Файлов пока нет"
+
+msgid "Files sent in your conversations will be collected here."
+msgstr "Здесь соберутся файлы из ваших диалогов."

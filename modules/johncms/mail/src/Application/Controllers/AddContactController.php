@@ -10,7 +10,10 @@ use Johncms\Modules\Mail\Application\Exceptions\CannotAddYourselfException;
 use Johncms\Modules\Mail\Application\Exceptions\ContactAlreadyExistsException;
 use Johncms\Modules\Mail\Application\UseCases\AddContactUseCase;
 use Johncms\Modules\Mail\Application\UseCases\GetAddContactContextUseCase;
+use Johncms\Http\Session;
 use Johncms\NavChain;
+use Symfony\Component\HttpFoundation\RedirectResponse;
+use Symfony\Component\HttpFoundation\Response;
 
 final readonly class AddContactController
 {
@@ -18,15 +21,16 @@ final readonly class AddContactController
         private NavChain $navChain,
         private GetAddContactContextUseCase $getAddContactContextUseCase,
         private AddContactUseCase $addContactUseCase,
+        private Session $session,
     ) {
     }
 
-    public function confirm(int $id): ViewResponse
+    public function confirm(int $id): ViewResponse|RedirectResponse
     {
         try {
-            $contactUser = $this->getAddContactContextUseCase->execute($id);
-        } catch (UserNotFoundException | CannotAddYourselfException | ContactAlreadyExistsException $e) {
-            return $this->renderError($e->getMessage());
+            $this->getAddContactContextUseCase->execute($id);
+        } catch (UserNotFoundException | CannotAddYourselfException | ContactAlreadyExistsException $exception) {
+            return $this->back($exception->getMessage(), 'error');
         }
 
         $this->navChain->add(__('My Account'), '/profile/account');
@@ -39,6 +43,7 @@ final readonly class AddContactController
             'message'         => __('You really want to add contact?'),
             'back_url'        => '/profile/' . $id,
             'submit_btn_name' => __('Add'),
+            'submit_class'    => 'btn-primary',
         ];
 
         return new ViewResponse(
@@ -51,36 +56,22 @@ final readonly class AddContactController
         );
     }
 
-    public function add(int $id): ViewResponse
+    public function add(int $id): RedirectResponse
     {
         try {
             $this->addContactUseCase->execute($id);
-        } catch (UserNotFoundException | CannotAddYourselfException | ContactAlreadyExistsException $e) {
-            return $this->renderError($e->getMessage());
+        } catch (UserNotFoundException | CannotAddYourselfException | ContactAlreadyExistsException $exception) {
+            return $this->back($exception->getMessage(), 'error');
         }
 
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'         => __('Add Contact'),
-                'type'          => 'alert-success',
-                'message'       => __('User has been added to your contact list'),
-                'back_url'      => '/mail/contacts',
-                'back_url_name' => __('Continue'),
-            ]
-        );
+        return $this->back(__('User has been added to your contact list'), 'success');
     }
 
-    private function renderError(string $message): ViewResponse
+    private function back(string $message, string $type): RedirectResponse
     {
-        return new ViewResponse(
-            '@theme/pages/result.twig',
-            [
-                'title'   => __('Add Contact'),
-                'type'    => 'alert-danger',
-                'message' => $message,
-                'back_url' => '/mail/contacts',
-            ]
-        );
+        $this->session->flash('message', $message);
+        $this->session->flash('message_type', $type);
+
+        return new RedirectResponse('/mail/contacts', Response::HTTP_SEE_OTHER);
     }
 }

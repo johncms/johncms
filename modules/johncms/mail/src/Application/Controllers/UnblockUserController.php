@@ -41,6 +41,7 @@ final readonly class UnblockUserController
             'message'         => __('You really want to unblock contact?'),
             'back_url'        => '/mail/blocklist',
             'submit_btn_name' => __('Unblock'),
+            'submit_class'    => 'btn-primary',
         ];
 
         return new ViewResponse(

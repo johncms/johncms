@@ -1,57 +1,48 @@
 {#
-    The files that came with the messages.
+    The files that came with the messages of the visitor's conversations.
 
-    @var data array nav_active, items, total, pagination, back_url
+    @var items      array        \Johncms\Modules\Mail\Application\DTO\FileItemDTO
+    @var total      int
+    @var pagination \Twig\Markup Empty when everything fits on one page.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{% block content_class %}site-content--mail{% endblock %}
+
 {% block content %}
-    {% include '@mail/public/components/nav.twig' with {active: data.nav_active|default('')} only %}
-
-    {% if data.items is empty %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}
+    {% include '@mail/public/components/nav.twig' with {active: 'files'} only %}
+    <div class="site-mail-panel">
+        {% if items %}
+            <ul class="site-mail-list">
+                {% for item in items %}
+                    <li class="site-mail-row">
+                        <a href="/mail/attachment/{{ item.messageId }}" class="site-mail-item">
+                            <span class="site-mail-msg__file-icon">{% include '@theme/components/icon.twig' with {name: 'download', size: 16} only %}</span>
+                            <span class="site-mail-item__main">
+                                <strong class="site-mail-item__name">{{ item.fileName }}</strong>
+                                <small class="site-mail-item__preview">
+                                    {{ item.fileSize|format_size }} · {{ item.authorName }} · {{ __('Downloads: %d')|format(item.downloadCount) }}
+                                </small>
+                            </span>
+                        </a>
+                        <div class="site-mail-row__actions">
+                            <a href="/mail/{{ item.authorId }}" class="btn btn-sm btn-icon btn-outline-secondary"
+                               title="{{ __('Conversation with %s')|format(item.authorName) }}" aria-label="{{ __('Conversation with %s')|format(item.authorName) }}">
+                                {% include '@theme/components/icon.twig' with {name: 'message-square', size: 15} only %}
+                            </a>
+                        </div>
+                    </li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            {% include '@theme/components/empty-state.twig' with {
+                icon: 'paperclip',
+                title: __('No files yet'),
+                description: __('Files sent in your conversations will be collected here.'),
+            } only %}
+        {% endif %}
+    </div>
+    {% if pagination %}
+        <div class="site-mail-pages">{{ pagination }}</div>
     {% endif %}
-
-    {% for item in data.items %}
-        <div class="user-row card shadow border-0 mb-2">
-            <div class="card-body">
-                <div class="d-flex align-items-start">
-                    <div class="user-avatar me-2 me-md-4">
-                        <div class="avatar-image rounded-circle overflow-hidden">
-                            <img src="{{ avatar(item.user_id) }}" class="img-fluid" alt=".">
-                        </div>
-                        <div class="user-status {{ item.user_is_online ? 'online' : 'offline' }} shadow"></div>
-                    </div>
-                    <div class="overflow-auto flex-grow-1">
-                        <div class="user-name">
-                            {% if item.user_id %}
-                                <a href="{{ item.profile_url }}" class="user-login me-2">{{ item.name }}</a>
-                            {% else %}
-                                <a class="user-login me-2">{{ item.name }}</a>
-                            {% endif %}
-                        </div>
-                        <div class="small">
-                            <a href="{{ item.download_url }}">{{ item.file_name }}</a> ({{ item.file_size }}) ({{ item.download_count }})
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="footer"></div>
-        </div>
-    {% endfor %}
-
-    <div class="mt-4">
-        {% if data.pagination %}
-            <div>
-                {{ data.pagination }}
-            </div>
-        {% endif %}
-
-        {% if data.total > 0 %}
-            <div>{{ __('Total:') }} {{ data.total }}</div>
-        {% endif %}
-    </div>
-    <div>
-        <a href="{{ data.back_url }}">{{ __('Back') }}</a>
-    </div>
 {% endblock %}

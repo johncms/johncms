@@ -503,3 +503,39 @@
   .site-mail-attach__limit { display: none; }
   .site-mail-send span { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
+
+// The contacts, the blacklist and the files: a list in the same frame, with its actions on the right.
+.site-mail-panel {
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  background: var(--bg-elev);
+
+}
+
+.site-mail-row {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding-inline-end: .5rem;
+  border-radius: .5rem;
+
+  &:hover { background: var(--bg-elev-2); }
+  .site-mail-item { flex: 1; min-inline-size: 0; }
+  .site-mail-item:hover { background: transparent; }
+  &__actions { display: flex; flex-shrink: 0; gap: .375rem; }
+}
+
+.site-mail-pages { margin-block-start: 1rem; }
+
+.site-mail-confirm {
+  --bs-card-spacer-y: 1.5rem;
+  --bs-card-spacer-x: 1.5rem;
+  --bs-card-border-radius: .75rem;
+  max-inline-size: 34rem;
+
+  &__text { margin-block-end: 1.25rem; }
+  &__actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem; }
+}
+
+// An empty list shows only its own frame.
+.site-mail-panel:has(> .site-empty-state) { border: 0; background: none; }

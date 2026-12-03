@@ -16,6 +16,13 @@ return [
         // (johncms.flsz) applies as well, whichever is smaller.
         'attachment_limit' => 5 * 1024 * 1024,
 
+        // The kinds of files, by extension, that can be attached to a personal message. Leave the
+        // option out to allow the documents, pictures, archives and media of
+        // Johncms\Modules\Mail\Application\Services\AttachmentRules::DEFAULT_EXTENSIONS. Programs
+        // (exe, apk, jar, ...) are left out on purpose: in a private message they are the usual way
+        // to send something harmful.
+        // 'attachment_extensions' => ['pdf', 'jpg', 'png', 'zip'],
+
         /*
          * The mailer DSN. When it is set, everything below is ignored.
          *

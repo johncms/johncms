@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Mail\Application\Controllers;
 
-use Johncms\Http\View\ViewResponse;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Mail\Application\UseCases\GetAttachedFilesUseCase;
 use Johncms\NavChain;
 
@@ -24,34 +24,22 @@ final readonly class FilesController
     public function __invoke(): ViewResponse
     {
         $pagination = $this->paginationFactory->create($this->getAttachedFilesUseCase->count());
-
         $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
         if ($redirectUrl !== null) {
             redirect($redirectUrl);
         }
 
-        $result = $this->getAttachedFilesUseCase->getPage($pagination->getPerPage(), $pagination->getOffset());
-
         $this->navChain->add(__('My Account'), '/profile/account');
         $this->navChain->add(__('Mail'), '/mail');
-        $this->navChain->add(__('Files'), '/mail/files');
+        $this->navChain->add(__('Files'));
+        $meta = new PageMeta(__('Files'), $pagination->getCurrentPage());
 
-        $pageTitle = __('Files');
-        $meta = new PageMeta($pageTitle, $pagination->getCurrentPage());
-        return new ViewResponse(
-            '@mail/public/files.twig',
-            [
-                'title'       => $meta->title,
-                'page_title'  => $pageTitle,
-                'description' => $meta->description,
-                'data' => [
-                    'items'      => $result->items->map(fn ($item) => $item->toArray())->all(),
-                    'total'      => $pagination->getTotal(),
-                    'pagination' => $pagination->render(),
-                    'back_url'   => $result->backUrl,
-                    'nav_active' => 'files',
-                ],
-            ]
-        );
+        return new ViewResponse('@mail/public/files.twig', [
+            'title'       => $meta->title,
+            'description' => $meta->description,
+            'items'       => $this->getAttachedFilesUseCase->getPage($pagination->getPerPage(), $pagination->getOffset()),
+            'total'       => $pagination->getTotal(),
+            'pagination'  => $pagination->render(),
+        ]);
     }
 }

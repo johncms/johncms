@@ -7,15 +7,19 @@ namespace Johncms\Modules\Mail\Application\UseCases;
 use Illuminate\Support\Collection;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Mail\Application\DTO\ContactItemDTO;
-use Johncms\Modules\Mail\Application\DTO\ContactListResultDTO;
 use Johncms\Modules\Mail\Domain\Models\Contact;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
+use Johncms\Utils\DateFormatterInterface;
 
 final readonly class GetContactListUseCase
 {
+    /** A user seen within this many seconds counts as online, as everywhere on the site. */
+    private const int ONLINE_WINDOW = 300;
+
     public function __construct(
         private ContactRepositoryInterface $contactRepository,
         private CurrentUser $currentUser,
+        private DateFormatterInterface $dates,
     ) {
     }
 
@@ -24,69 +28,39 @@ final readonly class GetContactListUseCase
         return $this->contactRepository->countContactList($this->currentUser->id());
     }
 
-    public function getPage(int $limit, int $offset): ContactListResultDTO
+    /** @return list<ContactItemDTO> */
+    public function getPage(int $limit, int $offset): array
     {
-        $contacts = $this->contactRepository->getContactList($this->currentUser->id(), $limit, $offset);
+        return $this->map($this->contactRepository->getContactList($this->currentUser->id(), $limit, $offset));
+    }
 
-        $filters = [
-            'all' => [
-                'name' => __('My Contacts'),
-                'url' => '/mail/contacts',
-                'active' => true,
-            ],
-            'positive' => [
-                'name' => __('Blocklist'),
-                'url' => '/mail/blocklist',
-                'active' => false,
-            ],
-        ];
-
-        return new ContactListResultDTO(
-            items: $this->mapContactsToDTO($contacts),
-            filters: $filters,
-            backUrl: '/profile/account',
-        );
+    /** @return list<ContactItemDTO> */
+    public function getBlocklist(): array
+    {
+        return $this->map($this->contactRepository->getBlocklist($this->currentUser->id()));
     }
 
     /**
      * @param Collection<int, Contact> $contacts
-     * @return Collection<int, ContactItemDTO>
+     * @return list<ContactItemDTO>
      */
-    private function mapContactsToDTO(Collection $contacts): Collection
+    private function map(Collection $contacts): array
     {
-        $items = collect();
+        $items = [];
         foreach ($contacts as $contact) {
-            $contactUser = $contact->contactUser;
-            if ($contactUser === null) {
+            $user = $contact->contactUser;
+            if ($user === null) {
                 continue;
             }
 
-            $items->push(new ContactItemDTO(
-                id: $contactUser->id,
-                name: $contactUser->name,
-                userIsOnline: $contactUser->lastdate >= (time() - 300),
-                buttons: $this->buildButtons($contactUser->id),
-            ));
+            $items[] = new ContactItemDTO(
+                id: $user->id,
+                name: $user->name,
+                online: $user->lastdate > time() - self::ONLINE_WINDOW,
+                since: $this->dates->day((int) $contact->time),
+            );
         }
 
         return $items;
-    }
-
-    private function buildButtons(int $contactId): array
-    {
-        return [
-            [
-                'url' => '/mail/' . $contactId,
-                'name' => __('Correspondence'),
-            ],
-            [
-                'url' => '/mail/delete-contact/' . $contactId,
-                'name' => __('Delete'),
-            ],
-            [
-                'url' => '/mail/block/' . $contactId,
-                'name' => __('Block User'),
-            ],
-        ];
     }
 }

@@ -13,7 +13,7 @@ use Johncms\Files\FileStoreException;
 use Johncms\Http\UploadedFileDTO;
 use Johncms\Modules\Mail\Application\DTO\SendMessageCommand;
 use Johncms\Modules\Mail\Application\Exceptions\SendMessageException;
-use Johncms\Modules\Mail\Application\Services\MailFileService;
+use Johncms\Modules\Mail\Application\Services\AttachmentRules;
 use Johncms\Modules\Mail\Domain\MessagePolicy;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
@@ -27,7 +27,7 @@ final readonly class SendMessageUseCase
     public function __construct(
         private AccessCheckerInterface $accessChecker,
         private ContactRepositoryInterface $contactRepository,
-        private MailFileService $mailFileService,
+        private AttachmentRules $attachments,
         private AntifloodCheckerInterface $antifloodChecker,
         private CurrentUser $currentUser,
         private DialogRepositoryInterface $dialogRepository,
@@ -86,10 +86,7 @@ final readonly class SendMessageUseCase
     /** The largest attachment, in bytes; 0 when attachments are off. */
     public function attachmentLimit(): int
     {
-        $moduleLimit = max(0, (int) config('mail.attachment_limit', 5 * 1024 * 1024));
-        $siteLimit = max(0, (int) config('johncms.flsz', 0)) * 1024;
-
-        return min($moduleLimit, $siteLimit);
+        return $this->attachments->limit();
     }
 
     private function store(int $authorId, int $recipientId, string $text, ?UploadedFileDTO $upload): void
@@ -103,9 +100,9 @@ final readonly class SendMessageUseCase
             if ($size === false || $this->attachmentLimit() === 0 || $size > $this->attachmentLimit()) {
                 throw new SendMessageException(__('The size of the file exceeds the maximum allowable upload'));
             }
-            $this->validateFile($upload, $size);
+            $name = $this->validateFile($upload);
             try {
-                $file = $this->files->storeUpload($upload, 'attachments', 'mail');
+                $file = $this->files->storeLocalFile($upload->tmpPath, 'attachments', $name, 'mail');
             } catch (FileStoreException $exception) {
                 throw new SendMessageException(__('Error uploading file'), 0, $exception);
             }
@@ -153,42 +150,25 @@ final readonly class SendMessageUseCase
         }
     }
 
-    /**
-     * @return array{0: string, 1: int} Stored file name and size
-     */
-    private function validateFile(UploadedFileDTO $file, ?int $actualSize = null): array
+    /** Returns the name the file is kept under. */
+    private function validateFile(UploadedFileDTO $file): string
     {
-        if (! $file->isValid()) {
-            throw new SendMessageException(__('Error uploading file'));
-        }
-
-        $parsed = $this->mailFileService->parseFileName((string) $file->clientName);
-
-        if ($parsed['filename'] === '') {
+        $name = $this->attachments->cleanName((string) $file->clientName);
+        $extension = $this->attachments->extensionOf($name);
+        if ($name === '' || $name === '.' . $extension) {
             throw new SendMessageException(__('It is forbidden to upload files without a name'));
         }
 
-        if ($parsed['fileext'] === '') {
+        if ($extension === '') {
             throw new SendMessageException(__('It is forbidden to upload files without extension'));
         }
 
-        $size = $actualSize ?? (int) $file->size;
-        $maxKb = (int) (config('johncms')['flsz'] ?? 0);
-        if ($size > 1024 * $maxKb) {
-            throw new SendMessageException(__('The size of the file exceeds the maximum allowable upload'));
-        }
-
-        if (preg_match('/[^a-z0-9.()+_-]/', $parsed['filename'])) {
-            throw new SendMessageException(__('File name contains invalid characters'));
-        }
-
-        if (! $this->mailFileService->isAllowedExtension($parsed['fileext'])) {
+        if (! $this->attachments->allows($extension)) {
             throw new SendMessageException(
-                __('Forbidden file type! By uploading permitted only files with the following extension')
-                . ': ' . implode(', ', MailFileService::ALLOWED_EXTENSIONS)
+                sprintf(__('Files of this type cannot be attached. Allowed: %s.'), implode(', ', $this->attachments->extensions()))
             );
         }
 
-        return [$parsed['filename'] . '.' . $parsed['fileext'], $size];
+        return $name;
     }
 }

@@ -8,7 +8,7 @@ final readonly class DeleteContactContextDTO
 {
     public function __construct(
         public int $contactId,
-        public string $backUrl,
+        public string $name,
     ) {
     }
 }

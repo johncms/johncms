@@ -33,6 +33,11 @@ window.
    link, the notification count, two-way history, and an imported download. Reopen traffic after
    those checks pass.
 
+New attachments keep the name they were sent with. The kinds of files that can be attached are
+listed in `mail.attachment_extensions`; programs (exe, msi, apk, jar, ...) are no longer among the
+defaults. Add them back there if your community relies on them. Imported attachments are not
+affected.
+
 To roll back, restore the database backup and the legacy upload directory with its web-server
 mapping, and run the previous release. Keep both copies until the upgrade is accepted: once users
 write in the conversations, going back loses what they wrote after the upgrade.
