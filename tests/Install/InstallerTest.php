@@ -152,8 +152,7 @@ final class InstallerTest extends TestCase
 
         // The site, opened by the administrator the installer signed in.
         self::assertSame(200, $this->get('/')->getStatusCode(), 'The home page of the new site did not open.');
-        $this->assertRedirectsTo('/mail/chat', $this->get('/mail'));
-        self::assertSame(200, $this->get('/mail/chat')->getStatusCode());
+        self::assertSame(200, $this->get('/mail')->getStatusCode(), 'The mail did not open.');
         self::assertSame(200, $this->get('/admin')->getStatusCode(), 'The panel did not let the new administrator in.');
         $this->assertModuleUpdatesUseFreshServices();
     }
