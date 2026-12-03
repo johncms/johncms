@@ -77,6 +77,10 @@ msgstr ""
 msgid "A message can be changed only within a day after it was sent."
 msgstr ""
 
+#: modules/johncms/mail/src/Application/Middlewares/MailAvailabilityMiddleware.php:34
+msgid "The mail is unavailable until the site update completes."
+msgstr ""
+
 #: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:135
 msgid "Today"
 msgstr ""

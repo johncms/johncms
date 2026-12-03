@@ -597,3 +597,6 @@ msgstr "Пользователь снова сможет вам писать."
 
 msgid "This user only accepts messages from people they already have a conversation with."
 msgstr "Этот пользователь принимает сообщения только от тех, с кем у него уже есть диалог."
+
+msgid "The mail is unavailable until the site update completes."
+msgstr "Почта недоступна до завершения обновления сайта."

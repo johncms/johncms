@@ -156,6 +156,7 @@
       '%s has added you to their blacklist. You cannot write to them.' => '%s добавил(а) вас в чёрный список. Писать этому пользователю нельзя.',
       'The user will be able to write to you again.' => 'Пользователь снова сможет вам писать.',
       'This user only accepts messages from people they already have a conversation with.' => 'Этот пользователь принимает сообщения только от тех, с кем у него уже есть диалог.',
+      'The mail is unavailable until the site update completes.' => 'Почта недоступна до завершения обновления сайта.',
     ),
   ),
 );

@@ -9,6 +9,7 @@ use Johncms\Modules\Mail\Application\Controllers\FilesController;
 use Johncms\Modules\Mail\Application\Controllers\LegacyMailRedirectController;
 use Johncms\Modules\Mail\Application\Controllers\UnblockUserController;
 use Johncms\Modules\Mail\Application\Middlewares\AuthorizedUserMiddleware;
+use Johncms\Modules\Mail\Application\Middlewares\MailAvailabilityMiddleware;
 use Johncms\Router\RouteCollection;
 
 return static function (RouteCollection $router): void {
@@ -36,4 +37,5 @@ return static function (RouteCollection $router): void {
         $r->get('/mail/load/{id:number}', [ChatController::class, 'downloadLegacy'])->name('mail.load');
     });
     $mailGroup->addMiddleware(AuthorizedUserMiddleware::class);
+    $mailGroup->addMiddleware(MailAvailabilityMiddleware::class);
 };

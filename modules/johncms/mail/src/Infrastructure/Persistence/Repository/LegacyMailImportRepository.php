@@ -11,11 +11,17 @@ use Johncms\Files\FileStore;
 use Johncms\Files\StoredFileDTO;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\LegacyMailImportRepositoryInterface;
+use RecursiveDirectoryIterator;
+use RecursiveIteratorIterator;
 use RuntimeException;
+use SplFileInfo;
 use Throwable;
 
 final readonly class LegacyMailImportRepository implements LegacyMailImportRepositoryInterface
 {
+    /** Where 9.x kept the attachments, inside the document root. */
+    private const string LEGACY_DIRECTORY = UPLOAD_PATH . 'mail';
+
     public function __construct(
         private DialogRepositoryInterface $dialogs,
         private FileStore $files,
@@ -25,7 +31,13 @@ final readonly class LegacyMailImportRepository implements LegacyMailImportRepos
 
     public function run(): array
     {
-        return $this->locks->synchronized('mail', 'legacy-import', $this->importBatches(...));
+        return $this->locks->synchronized('mail', 'legacy-import', function (): array {
+            $report = $this->importBatches();
+            $report['removed_files'] = ($report['removed_files'] ?? 0) + $this->removeLegacyDirectory();
+            Capsule::table('mail_import_checkpoint')->where('id', 1)->update(['report' => json_encode($report, JSON_THROW_ON_ERROR)]);
+
+            return $report;
+        });
     }
 
     /** @return array<string, int> */
@@ -42,6 +54,7 @@ final readonly class LegacyMailImportRepository implements LegacyMailImportRepos
             'missing_files'  => 0,
             'size_mismatch'  => 0,
             'legacy_subject' => 0,
+            'removed_files'  => 0,
         ] : json_decode(json: (string) $checkpoint->report, associative: true, flags: JSON_THROW_ON_ERROR);
 
         do {
@@ -176,5 +189,48 @@ final readonly class LegacyMailImportRepository implements LegacyMailImportRepos
         }
 
         return $file;
+    }
+
+    /**
+     * Deletes the attachment directory of 9.x once every letter has been imported.
+     *
+     * The imported attachments are verified copies by now. What else lies there belongs to no
+     * conversation — files of system letters, of spam, of deleted accounts and of letters deleted
+     * long ago — yet every file of it is open to anyone who knows its address. Files shared by
+     * several letters are only deleted here, after all of those letters took their copies.
+     * Symbolic links are removed, never followed.
+     */
+    private function removeLegacyDirectory(): int
+    {
+        if (! is_dir(self::LEGACY_DIRECTORY) || is_link(self::LEGACY_DIRECTORY)) {
+            return 0;
+        }
+
+        $removed = 0;
+        $entries = new RecursiveIteratorIterator(
+            new RecursiveDirectoryIterator(self::LEGACY_DIRECTORY, RecursiveDirectoryIterator::SKIP_DOTS),
+            RecursiveIteratorIterator::CHILD_FIRST,
+        );
+        /** @var SplFileInfo $entry */
+        foreach ($entries as $entry) {
+            $path = $entry->getPathname();
+            if ($entry->isDir() && ! $entry->isLink()) {
+                $this->removeOrFail(rmdir(...), $path);
+                continue;
+            }
+            $this->removeOrFail(unlink(...), $path);
+            $removed++;
+        }
+        $this->removeOrFail(rmdir(...), self::LEGACY_DIRECTORY);
+
+        return $removed;
+    }
+
+    /** @param callable(string): bool $remove */
+    private function removeOrFail(callable $remove, string $path): void
+    {
+        if (! $remove($path)) {
+            throw new RuntimeException('Unable to remove the legacy mail attachment: ' . $path . '. Check the permissions and run the update again.');
+        }
     }
 }

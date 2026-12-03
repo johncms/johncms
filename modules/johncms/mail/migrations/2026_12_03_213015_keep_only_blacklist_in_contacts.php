@@ -11,8 +11,8 @@ return new class extends Migration {
      * `cms_contact` keeps only the blacklist, which the core also reads.
      *
      * On a site coming from 9.x the contacts were rows with `ban` = 0, made by every letter sent and
-     * by the profile button; `mail:import-legacy` turns that correspondence into conversations, so
-     * nothing it needs is lost here. The flags `type`, `friends` and `man` were never set by 10.x.
+     * by the profile button; the update hook of the module turns that correspondence into
+     * conversations, so nothing it needs is lost here. The flags `type`, `friends` and `man` were never set by 10.x.
      *
      * There is no way back: the deleted rows are gone. Restore the backup taken before the upgrade.
      */
