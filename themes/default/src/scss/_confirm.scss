@@ -15,3 +15,17 @@
   &__text { margin: .5rem 0 0; color: var(--fg-muted); font-size: .875rem; line-height: 1.55; }
   &__fields { display: grid; gap: .5rem; margin-block-start: 1rem; }
 }
+
+.site-confirm .modal-footer:has(button[value="hide"]) {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: .375rem;
+
+  .btn {
+    flex: 0 1 auto;
+    min-inline-size: 0;
+    margin: 0;
+    padding-inline: .625rem;
+    white-space: normal;
+  }
+}

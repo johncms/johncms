@@ -1,18 +1,22 @@
-{% for dialog in dialogs %}
-    <a href="/mail/chat/{{ dialog.id }}" class="list-group-item list-group-item-action"
-       {% if peer and peer.id == dialog.id %}aria-current="page"{% endif %}>
-        <span class="d-flex align-items-center gap-2">
-            <img src="{{ avatar(dialog.id) }}" width="36" height="36" class="rounded-circle" alt="">
-            <span class="flex-grow-1 text-truncate">
+<div class="site-mail-list">
+    {% for dialog in dialogs %}
+        <a href="/mail/chat/{{ dialog.id }}" class="site-mail-row"
+           {% if peer and peer.id == dialog.id %}aria-current="page"{% endif %}>
+            <img src="{{ avatar(dialog.id) }}" width="44" height="44" alt="">
+            <span class="site-mail-row__content">
                 <strong>{{ dialog.name }}</strong>
-                <span class="d-block text-truncate small">{{ dialog.preview }}</span>
+                <small>{{ dialog.date }}</small>
+                <span class="site-mail-preview">{{ dialog.deleted_at ? __('Message deleted') : dialog.preview }}</span>
+                {% if dialog.unread %}<span class="badge rounded-pill text-bg-primary">{{ dialog.unread }}</span>{% endif %}
             </span>
-            <span class="text-body-secondary small">{{ dialog.date }}</span>
-            {% if dialog.unread %}
-                <span class="badge text-bg-primary">{{ dialog.unread }}</span>
-            {% endif %}
-        </span>
-    </a>
-{% else %}
-    <p>{{ __('The list is empty') }}</p>
-{% endfor %}
+        </a>
+    {% else %}
+        <p>{{ __('The list is empty') }}</p>
+    {% endfor %}
+</div>
+{% if page > 1 %}
+    <a href="?page={{ page - 1 }}">{{ __('Previous') }}</a>
+{% endif %}
+{% if has_next_page %}
+    <a href="?page={{ page + 1 }}">{{ __('Next') }}</a>
+{% endif %}

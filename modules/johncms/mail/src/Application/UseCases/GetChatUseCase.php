@@ -111,6 +111,10 @@ final readonly class GetChatUseCase
         unset($message);
 
         $dialogs = $this->dialogs->listFor($userId, $page);
+        $hasNextPage = count($dialogs) > 30;
+        if ($hasNextPage) {
+            array_pop($dialogs);
+        }
         foreach ($dialogs as &$dialog) {
             $dialog['date'] = $this->dates->format((int) $dialog['sent_at']);
             $dialog['preview'] = $dialog['deleted_at'] === null
@@ -122,6 +126,7 @@ final readonly class GetChatUseCase
         return [
             'peer'     => $peer,
             'dialogs'  => $dialogs,
+            'has_next_page' => $hasNextPage,
             'messages' => $messages,
             'older'    => $older,
             'newer'    => $newer,

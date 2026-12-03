@@ -35,11 +35,13 @@ final class SystemNotificationsTest extends FunctionalTestCase
         Fixture::insert('cms_mail', ['user_id' => $sender->id, 'from_id' => $member->id, 'text' => 'One']);
         Fixture::insert('cms_mail', ['user_id' => $sender->id, 'from_id' => $member->id, 'text' => 'Two']);
 
-        $page = $this->notificationsOf($member);
+        $this->withConfig(['mail' => ['chat_enabled' => false]], function () use ($member): void {
+            $page = $this->notificationsOf($member);
 
-        self::assertSame(['/mail/incoming'], $this->listed($page));
-        self::assertSame('2', $page->querySelector('a.site-notifications__link[href="/mail/incoming"] .site-nav__badge')?->textContent);
-        self::assertTrue($this->hasUnread($page));
+            self::assertSame(['/mail/incoming'], $this->listed($page));
+            self::assertSame('2', $page->querySelector('a.site-notifications__link[href="/mail/incoming"] .site-nav__badge')?->textContent);
+            self::assertTrue($this->hasUnread($page));
+        });
     }
 
     public function testTheStaffAreShownTheQueuesTheyLookAfter(): void

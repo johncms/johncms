@@ -88,6 +88,10 @@
       'Read' => 'Прочитано',
       'Edited' => 'Изменено',
       'Go to the latest message' => 'К последнему сообщению',
+      'Who should the message and its attachments be deleted for?' => 'У кого удалить сообщение и вложения?',
+      'The message and its attachments will be removed from your chat.' => 'Сообщение и вложения исчезнут только из вашей переписки.',
+      'Just me' => 'Только у меня',
+      'Both participants' => 'У обоих',
     ),
   ),
 );

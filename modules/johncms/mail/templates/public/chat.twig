@@ -1,18 +1,14 @@
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
-    <div class="row g-3" data-mail-chat
+    <div class="site-mail {{ peer ? 'site-mail--open' : 'site-mail--inbox' }}" data-mail-chat
          data-updates="{{ peer ? '/mail/chat/' ~ peer.id ~ '/updates' : '/mail/chat/updates' }}"
          data-csrf-token="{{ app.csrf_token }}" data-from="{{ from }}" data-latest="{{ latest }}" data-send-error="{{ __('Error sending message') }}">
-        <aside class="col-lg-4 site-mail-sidebar {{ peer ? 'd-none d-lg-block' : '' }}" aria-label="{{ __('Mail') }}">
-            <nav class="d-flex flex-wrap gap-3 mb-3">
-                <a href="/mail/contacts">{{ __('Contacts') }}</a>
-                <a href="/mail/blocklist">{{ __('Blacklist') }}</a>
-                <a href="/mail/files">{{ __('Attached files') }}</a>
-            </nav>
-            {% if not peer %}
-                <form action="/mail/chat" class="mb-3" role="search">
-                    <label class="form-label" for="mail-recipient">{{ __('Write') }}</label>
+        <aside class="site-mail-sidebar {{ peer ? 'd-none d-lg-block' : '' }}" aria-label="{{ __('Mail') }}">
+            <details class="site-mail-compose-picker" {% if search %}open{% endif %}>
+                <summary>{{ __('Write') }}</summary>
+                <form action="/mail/chat" class="mt-2" role="search">
+                    <label class="visually-hidden" for="mail-recipient">{{ __('Write') }}</label>
                     <div class="input-group">
                         <input class="form-control" id="mail-recipient" name="recipient" value="{{ search }}"
                                placeholder="{{ __('To Whom') }}" required maxlength="50">
@@ -28,44 +24,49 @@
                         {% endfor %}
                     </ul>
                 {% endif %}
-            {% endif %}
-            <div class="list-group" data-mail-dialogs>
-                {% include '@mail/public/components/chat-dialogs.twig' with {dialogs: dialogs, peer: peer} only %}
+            </details>
+            <div data-mail-dialogs>
+                {% include '@mail/public/components/chat-dialogs.twig' with {dialogs: dialogs, peer: peer, page: page, has_next_page: has_next_page} only %}
             </div>
-            {% if page > 1 %}
-                <a href="?page={{ page - 1 }}">{{ __('Previous') }}</a>
-            {% endif %}
-            {% if dialogs|length == 30 %}
-                <a href="?page={{ page + 1 }}">{{ __('Next') }}</a>
-            {% endif %}
+            <nav class="site-mail-links">
+                <a href="/mail/contacts">{{ __('Contacts') }}</a>
+                <a href="/mail/blocklist">{{ __('Blacklist') }}</a>
+                <a href="/mail/files">{{ __('Attached files') }}</a>
+            </nav>
         </aside>
 
         {% if peer %}
-            <section class="col-lg-8" aria-label="{{ peer.name }}">
-                <header class="site-mail-header bg-body border-bottom pb-2">
-                    <a href="/mail/chat" class="d-lg-none" data-mail-back>{{ __('Back') }}</a>
-                    <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
-                        <h2 class="h5 text-break mb-0"><a href="/profile/{{ peer.id }}">{{ peer.name }}</a></h2>
-                        <a href="/mail/block/{{ peer.id }}">{{ __('Blacklist') }}</a>
-                    </div>
+            <section class="site-mail-thread" aria-label="{{ peer.name }}">
+                <header class="site-mail-header">
+                    <a href="/mail/chat" class="site-mail-back d-lg-none" data-mail-back>{{ __('Back') }}</a>
+                    <a class="site-mail-peer" href="/profile/{{ peer.id }}">
+                        <img src="{{ avatar(peer.id) }}" width="38" height="38" alt="">
+                        <strong>{{ peer.name }}</strong>
+                    </a>
+                    <details class="site-mail-menu site-popover" data-site-popover>
+                        <summary aria-label="{{ __('Actions') }}">•••</summary>
+                        <div class="site-popover__panel">
+                            <a class="site-popover__item" href="/mail/block/{{ peer.id }}">{{ __('Blacklist') }}</a>
+                            <details class="site-mail-command" data-mail-modal data-mail-clear {% if not messages %}hidden{% endif %}>
+                                <summary class="site-popover__item site-popover__item--danger">{{ __('Clear messages') }}</summary>
+                                <form action="/mail/chat/{{ peer.id }}/change" method="post" class="mt-2">
+                                    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                    <p>{{ __('Only you will lose access to the previous messages.') }}</p>
+                                    <button class="btn btn-sm btn-outline-danger" name="action" value="clear">{{ __('Clear messages') }}</button>
+                                </form>
+                            </details>
+                        </div>
+                    </details>
                 </header>
                 <a href="?before={{ older }}" data-mail-older {% if not older %}hidden{% endif %}>{{ __('Previous') }}</a>
-                <div class="d-flex flex-column gap-2 my-3" data-mail-messages>
+                <div class="site-mail-timeline" data-mail-messages>
                     {% include '@mail/public/components/chat-messages.twig' with {messages: messages, peer: peer} only %}
                 </div>
                 {% if last_incoming %}
                     <noscript><img src="/mail/chat/{{ peer.id }}/seen/{{ last_incoming }}" alt="" width="1" height="1" hidden></noscript>
                 {% endif %}
                 <a href="?from={{ newer }}" data-mail-newer {% if not newer %}hidden{% endif %}>{{ __('Next') }}</a>
-                <details class="mb-3" data-mail-clear {% if not messages %}hidden{% endif %}>
-                    <summary>{{ __('Clear messages') }}</summary>
-                    <form action="/mail/chat/{{ peer.id }}/change" method="post" class="mt-2">
-                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                        <p>{{ __('Only you will lose access to the previous messages.') }}</p>
-                        <button class="btn btn-sm btn-outline-danger" name="action" value="clear">{{ __('Clear messages') }}</button>
-                    </form>
-                </details>
-                <form id="mail-latest" class="site-mail-composer border rounded-3 bg-body p-3" action="/mail/chat/{{ peer.id }}" method="post" enctype="multipart/form-data">
+                <form id="mail-latest" class="site-mail-composer" action="/mail/chat/{{ peer.id }}" method="post" enctype="multipart/form-data">
                     <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
                     <a href="?from=-1&read_latest=1#mail-latest" data-mail-latest class="btn btn-sm btn-outline-primary" {% if not newer %}hidden{% endif %}>{{ __('Go to the latest message') }}</a>
                     <p class="alert alert-danger" role="alert" data-mail-error {% if not error %}hidden{% endif %}>{{ error }}</p>

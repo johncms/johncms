@@ -1,3 +1,5 @@
+import { showActionForm } from './confirm';
+
 const root = document.querySelector('[data-mail-chat]');
 const dialogs = root.querySelector('[data-mail-dialogs]');
 const messages = root.querySelector('[data-mail-messages]');
@@ -90,6 +92,10 @@ function updateLink(link, key, value) {
     }
 }
 
+function nearLatest() {
+    return messages.getBoundingClientRect().bottom <= innerHeight + 60;
+}
+
 async function poll() {
     if (document.hidden || polling) {
         return;
@@ -109,7 +115,7 @@ async function poll() {
         const start = Number(messages.firstElementChild?.dataset.messageId ?? 0);
         const end = Number(messages.lastElementChild?.dataset.messageId ?? 0);
         const previousLatest = Number(root.dataset.latest);
-        follow = jump || (!historyPage && end >= previousLatest && messages.getBoundingClientRect().bottom <= innerHeight + 60);
+        follow = jump || (!historyPage && end >= previousLatest && nearLatest());
         if (follow || !start) {
             url.searchParams.set('from', '-1');
         } else {
@@ -140,6 +146,11 @@ async function poll() {
         const data = await response.json();
         if (document.hidden) {
             jumpPending ||= jump;
+            return;
+        }
+
+        if (follow && !jump && !nearLatest()) {
+            refreshPending = true;
             return;
         }
 
@@ -254,6 +265,8 @@ if (composer) {
         }
         button.disabled = true;
         error.hidden = true;
+        const file = composer.elements.attachment;
+        const submittedFile = file?.files[0];
         const formData = new FormData(composer);
         try {
             const response = await fetch(composer.action, {
@@ -272,8 +285,7 @@ if (composer) {
             if (text.value === formData.get('text')) {
                 text.value = '';
             }
-            const file = composer.elements.attachment;
-            if (file?.files[0] && file.files[0].name === formData.get('attachment')?.name) {
+            if (submittedFile && file.files[0] === submittedFile) {
                 file.value = '';
             }
             cursor = '';
@@ -288,3 +300,26 @@ if (composer) {
 }
 
 refresh();
+
+root.addEventListener('click', (event) => {
+    const summary = event.target.closest('[data-mail-modal] > summary');
+    if (!summary) {
+        return;
+    }
+
+    event.preventDefault();
+    const menu = summary.closest('[data-site-popover]');
+    const message = summary.closest('[data-message-id]');
+    const form = summary.parentElement.querySelector('form').cloneNode(true);
+    const editor = form.querySelector('textarea');
+    if (editor) {
+        editor.id = 'mail-dialog-edit';
+        form.querySelector('label').htmlFor = editor.id;
+    }
+
+    menu.open = false;
+    showActionForm(summary.textContent.trim(), form, () => {
+        const currentMenu = message ? document.getElementById(message.id)?.querySelector('[data-site-popover]') : menu;
+        currentMenu?.querySelector('summary').focus();
+    });
+});

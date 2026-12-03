@@ -67,7 +67,14 @@ final class ChatPageTest extends FunctionalTestCase
             self::assertStringContainsString('Second version', (string) $edit->getContent());
             self::assertNull($dialogs->firstUnread($bob->id, $alice->id));
 
-            self::assertTrue($dialogs->deleteForEveryone($alice->id, $bob->id, $message));
+            $removed = $this->handleRequest(
+                '/mail/chat/' . $bob->id . '/change',
+                'POST',
+                $this->withCsrfToken(['action' => 'delete', 'message_id' => (string) $message]),
+                cookies: $this->actingAs($alice),
+                catch: false,
+            );
+            self::assertSame(303, $removed->getStatusCode());
             $deleted = $poll(['cursor' => $snapshot['cursor']]);
             self::assertStringNotContainsString('Second version', (string) $deleted->getContent());
 

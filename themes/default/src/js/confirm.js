@@ -89,6 +89,41 @@ export function confirmAction({title, text = '', button = '', tone = 'danger', f
   });
 }
 
+/**
+ * Show a server-rendered form with its own submit buttons in the shared modal.
+ * Each button keeps its native name/value and submits the same POST as the inline form.
+ */
+export function showActionForm(title, form, restoreFocus) {
+  modal ??= new Modal(element);
+  const fields = element.querySelector('[data-confirm-fields]');
+  const accept = element.querySelector('[data-confirm-accept]');
+  const cancel = element.querySelector('[data-confirm-cancel]');
+  const buttons = Array.from(form.querySelectorAll('button'));
+  element.querySelector('[data-confirm-title]').textContent = title;
+  element.querySelector('[data-confirm-text]').hidden = true;
+  fields.setAttribute('action', form.getAttribute('action'));
+  fields.method = form.method;
+  fields.replaceChildren(...form.childNodes);
+  fields.hidden = false;
+  accept.hidden = true;
+  for (const button of buttons) {
+    button.setAttribute('form', fields.id);
+    accept.before(button);
+  }
+
+  element.addEventListener('shown.bs.modal', () => cancel.focus(), {once: true});
+  element.addEventListener('hidden.bs.modal', () => {
+    buttons.forEach(button => button.remove());
+    fields.replaceChildren();
+    fields.removeAttribute('action');
+    fields.removeAttribute('method');
+    fields.hidden = true;
+    accept.hidden = false;
+    restoreFocus();
+  }, {once: true});
+  modal.show();
+}
+
 document.addEventListener('submit', async event => {
   const form = event.target.closest('form[data-confirm]');
 

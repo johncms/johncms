@@ -34,6 +34,7 @@ final class EloquentDialogRepository implements DialogRepositoryInterface
             ->selectSub($unread, 'unread')
             ->orderByDesc('latest.id')
             ->forPage($page, 30)
+            ->limit(31)
             ->get()
             ->map(static fn (object $row): array => (array) $row)
             ->all();

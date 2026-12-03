@@ -1,7 +1,7 @@
 {% for message in messages %}
     <article id="mail-message-{{ message.id }}" data-message-id="{{ message.id }}"
              {% if not message.mine and not message.deleted_at %}data-incoming{% endif %}
-             class="site-mail-message border rounded-3 p-2 text-break {{ message.mine ? 'align-self-end bg-body-tertiary' : 'align-self-start' }}">
+             class="site-mail-message text-break {{ message.mine ? 'site-mail-message--mine' : 'site-mail-message--incoming' }}">
         {% if message.deleted_at %}
             <p class="mb-1 text-body-secondary">{{ __('Message deleted') }}</p>
         {% else %}
@@ -10,32 +10,39 @@
         {% if message.file %}
             <a href="/mail/chat/attachment/{{ message.id }}">{{ message.file.name }}</a>
         {% endif %}
-        <div class="small text-body-secondary">
+        <div class="site-mail-meta">
             {{ message.date }}
             {% if message.read %} · {{ __('Read') }}{% endif %}
             {% if message.edited_at and not message.deleted_at %} · {{ __('Edited') }}{% endif %}
+            <details class="site-popover site-mail-command" data-site-popover>
+                <summary aria-label="{{ __('Actions') }}">•••</summary>
+                <div class="site-popover__panel">
+                    {% set actions = message.can_edit ? ['edit', 'delete'] : ['delete'] %}
+                    {% for action in actions %}
+                        <details data-mail-modal>
+                            <summary class="site-popover__item {{ action == 'edit' ? '' : 'site-popover__item--danger' }}">
+                                {% include '@theme/components/icon.twig' with {name: action == 'edit' ? 'pencil' : 'trash-2', size: 15} only %}
+                                <span>{{ action == 'edit' ? d__('system', 'Edit') : __('Delete') }}</span>
+                            </summary>
+                            <form action="/mail/chat/{{ peer.id }}/change" method="post">
+                                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                <input type="hidden" name="message_id" value="{{ message.id }}">
+                                {% if action == 'edit' %}
+                                    <label for="mail-edit-{{ message.id }}">{{ __('Message') }}</label>
+                                    <textarea id="mail-edit-{{ message.id }}" name="text" class="form-control mb-2">{{ message.text }}</textarea>
+                                    <button class="btn btn-primary" name="action" value="edit">{{ __('Save') }}</button>
+                                {% else %}
+                                    <p>{{ message.can_edit ? __('Who should the message and its attachments be deleted for?') : __('The message and its attachments will be removed from your chat.') }}</p>
+                                    <button class="btn btn-outline-danger" name="action" value="hide">{{ __('Just me') }}</button>
+                                    {% if message.can_edit %}
+                                        <button class="btn btn-danger" name="action" value="delete">{{ __('Both participants') }}</button>
+                                    {% endif %}
+                                {% endif %}
+                            </form>
+                        </details>
+                    {% endfor %}
+                </div>
+            </details>
         </div>
-        <details class="small mt-1">
-            <summary>{{ __('Actions') }}</summary>
-            <form action="/mail/chat/{{ peer.id }}/change" method="post" class="mt-2">
-                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                <input type="hidden" name="message_id" value="{{ message.id }}">
-                {% if message.can_edit %}
-                    <label for="mail-edit-{{ message.id }}">{{ __('Message') }}</label>
-                    <textarea id="mail-edit-{{ message.id }}" name="text" class="form-control mb-2">{{ message.text }}</textarea>
-                    <button class="btn btn-sm btn-outline-primary" name="action" value="edit">{{ __('Save') }}</button>
-                    <details class="my-2">
-                        <summary>{{ __('Delete for both participants') }}</summary>
-                        <p class="my-2">{{ __('Both participants will lose access to the text and attachment.') }}</p>
-                        <button class="btn btn-sm btn-outline-danger" name="action" value="delete">{{ __('Delete') }}</button>
-                    </details>
-                {% endif %}
-                <details class="my-2">
-                    <summary>{{ __('Delete for me') }}</summary>
-                    <p class="my-2">{{ __('Only you will lose access to this message.') }}</p>
-                    <button class="btn btn-sm btn-outline-secondary" name="action" value="hide">{{ __('Delete') }}</button>
-                </details>
-            </form>
-        </details>
     </article>
 {% endfor %}

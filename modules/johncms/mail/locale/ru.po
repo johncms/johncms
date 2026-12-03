@@ -393,3 +393,15 @@ msgstr "Изменено"
 
 msgid "Go to the latest message"
 msgstr "К последнему сообщению"
+
+msgid "Who should the message and its attachments be deleted for?"
+msgstr "У кого удалить сообщение и вложения?"
+
+msgid "The message and its attachments will be removed from your chat."
+msgstr "Сообщение и вложения исчезнут только из вашей переписки."
+
+msgid "Just me"
+msgstr "Только у меня"
+
+msgid "Both participants"
+msgstr "У обоих"
