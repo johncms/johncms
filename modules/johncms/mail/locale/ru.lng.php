@@ -92,6 +92,7 @@
       'The message and its attachments will be removed from your chat.' => 'Сообщение и вложения исчезнут только из вашей переписки.',
       'Just me' => 'Только у меня',
       'Both participants' => 'У обоих',
+      'The message is too long: at most %d characters.' => 'Сообщение слишком длинное: не больше %d символов.',
     ),
   ),
 );

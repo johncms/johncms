@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Mail\Application\UseCases;
 
 use Johncms\Auth\CurrentUser;
+use Johncms\Modules\Mail\Domain\MessagePolicy;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 
 final readonly class ChangeChatUseCase
@@ -19,7 +20,7 @@ final readonly class ChangeChatUseCase
 
         return match ($action) {
             'hide' => $this->dialogs->hide($userId, $peerId, $messageId),
-            'edit' => trim($text) !== '' && $this->dialogs->edit($userId, $peerId, $messageId, trim($text)),
+            'edit' => trim($text) !== '' && mb_strlen(trim($text)) <= MessagePolicy::MAX_LENGTH && $this->dialogs->edit($userId, $peerId, $messageId, trim($text)),
             'delete' => $this->dialogs->deleteForEveryone($userId, $peerId, $messageId),
             'clear' => $this->clear($userId, $peerId),
             default => false,

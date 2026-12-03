@@ -9,6 +9,7 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Content\ContentContext;
 use Johncms\Content\ContentRendererInterface;
 use Johncms\Files\FileStore;
+use Johncms\Modules\Mail\Domain\MessagePolicy;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Users\User;
 use Johncms\Utils\DateFormatterInterface;
@@ -32,6 +33,12 @@ final readonly class GetChatUseCase
         if ($dialogId !== null) {
             $this->dialogs->markRead($dialogId, $userId, $messageId);
         }
+    }
+
+    /** Changes whenever anything the current user sees in their conversations changes. */
+    public function changesCursor(): string
+    {
+        return $this->dialogs->changesCursor($this->currentUser->id());
     }
 
     public function latestIncoming(int $peerId): ?int
@@ -98,7 +105,7 @@ final readonly class GetChatUseCase
             $authorId = (int) $message['author_id'];
             $message['file'] = $message['deleted_at'] === null ? ($files[(int) $message['file_id']] ?? null) : null;
             $message['mine'] = $authorId === $userId;
-            $message['can_edit'] = $message['mine'] && $message['deleted_at'] === null && time() < (int) $message['sent_at'] + 86400;
+            $message['can_edit'] = $message['mine'] && $message['deleted_at'] === null && MessagePolicy::canChange((int) $message['sent_at'], time());
             $message['read'] = $message['mine'] && (int) $message['peer_read_id'] >= (int) $message['id'];
             $message['date'] = $this->dates->format((int) $message['sent_at']);
             $message['body'] = $message['deleted_at'] === null

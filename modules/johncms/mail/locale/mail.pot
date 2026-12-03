@@ -15,7 +15,7 @@ msgstr ""
 #: modules/johncms/mail/src/Application/Controllers/AddContactController.php:33
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:40
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:24
-#: modules/johncms/mail/src/Application/Controllers/ChatController.php:161
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:170
 #: modules/johncms/mail/src/Application/Controllers/ContactController.php:36
 #: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:32
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:36
@@ -88,8 +88,8 @@ msgstr ""
 msgid "Block"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/Controllers/ChatController.php:111
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:43
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:120
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:44
 msgid "Access forbidden"
 msgstr ""
 
@@ -169,63 +169,68 @@ msgstr ""
 msgid "Block User"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:48
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:49
 msgid "User does not exists"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:53
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:54
 msgid "Message cannot be empty"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:57
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:58
+#, php-format
+msgid "The message is too long: at most %d characters."
+msgstr ""
+
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:62
 msgid "You cannot send messages to yourself"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:63
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:68
 #, php-format
 msgid "You cannot add the message so often. Please, wait %d sec."
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:70
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:75
 msgid "The user at your ignore list. Sending the message is impossible."
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:73
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:78
 msgid "The user added you in the ignore list. Sending the message isn't possible."
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:92
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:102
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:154
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:97
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:107
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:159
 msgid "Error uploading file"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:96
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:170
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:101
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:175
 msgid "The size of the file exceeds the maximum allowable upload"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:140
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:145
 msgid "To this user can write only contacts"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:144
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:149
 msgid "To this user can write only friends"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:160
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:165
 msgid "It is forbidden to upload files without a name"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:164
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:169
 msgid "It is forbidden to upload files without extension"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:174
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:179
 msgid "File name contains invalid characters"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:179
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:184
 msgid "Forbidden file type! By uploading permitted only files with the following extension"
 msgstr ""
 

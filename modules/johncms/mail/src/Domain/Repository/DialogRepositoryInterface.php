@@ -26,6 +26,12 @@ interface DialogRepositoryInterface
     /** @return array{dialogs: int, unread: int, files: int} */
     public function counts(int $userId): array;
 
+    /** Unread incoming messages across all conversations of the user. */
+    public function unreadCount(int $userId): int;
+
+    /** Changes whenever anything the user sees in their conversations changes. */
+    public function changesCursor(int $userId): string;
+
     /** @return list<array<string, mixed>> */
     public function attachments(int $userId, int $limit, int $offset): array;
 

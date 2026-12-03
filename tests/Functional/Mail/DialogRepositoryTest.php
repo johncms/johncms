@@ -46,4 +46,84 @@ final class DialogRepositoryTest extends FunctionalTestCase
         self::assertGreaterThan($reply, $newMessage);
         self::assertEquals($reply, $bobState->value('cleared_through_message_id'));
     }
+
+    public function testTheListStateFollowsWhatEachParticipantCanSee(): void
+    {
+        $alice = FunctionalUserFactory::create()->id;
+        $bob = FunctionalUserFactory::create()->id;
+        $carol = FunctionalUserFactory::create()->id;
+        $repository = di(DialogRepositoryInterface::class);
+
+        $first = $repository->append($alice, $bob, 'One', time());
+        $second = $repository->append($alice, $bob, 'Two', time());
+        $repository->append($carol, $bob, 'From Carol', time());
+        $dialogId = (int) $repository->dialogIdFor($alice, $bob);
+
+        self::assertSame(['dialogs' => 2, 'unread' => 3, 'files' => 0], $repository->counts($bob));
+        self::assertSame(0, $repository->unreadCount($alice));
+        self::assertSame(['From Carol', 'Two'], array_column($repository->listFor($bob, 1), 'text'));
+        self::assertSame([1, 2], array_column($repository->listFor($bob, 1), 'unread'));
+
+        $repository->markRead($dialogId, $bob, $first);
+        self::assertSame(2, $repository->unreadCount($bob));
+
+        // Hiding the latest message shows the one before it in the list and drops it from unread.
+        self::assertTrue($repository->hide($bob, $alice, $second));
+        self::assertSame(1, $repository->unreadCount($bob));
+        self::assertSame('One', $this->row($repository->listFor($bob, 1), $alice)['text']);
+        self::assertSame('Two', $this->row($repository->listFor($alice, 1), $bob)['text']);
+
+        // Deleting for both participants keeps the place in the list but is no longer unread.
+        $third = $repository->append($alice, $bob, 'Three', time());
+        self::assertSame(2, $repository->unreadCount($bob));
+        self::assertTrue($repository->deleteForEveryone($alice, $bob, $third));
+        self::assertSame(1, $repository->unreadCount($bob));
+        self::assertNotNull($this->row($repository->listFor($bob, 1), $alice)['deleted_at']);
+
+        // Clearing takes the conversation out of the list of that participant only.
+        $repository->clear($dialogId, $bob);
+        self::assertSame(['From Carol'], array_column($repository->listFor($bob, 1), 'text'));
+        self::assertCount(1, $repository->listFor($alice, 1));
+        self::assertSame(1, $repository->unreadCount($bob));
+    }
+
+    public function testTheCursorMovesOnlyWhenSomethingTheUserSeesChanges(): void
+    {
+        $alice = FunctionalUserFactory::create()->id;
+        $bob = FunctionalUserFactory::create()->id;
+        $repository = di(DialogRepositoryInterface::class);
+        $message = $repository->append($alice, $bob, 'Hello', time());
+        $dialogId = (int) $repository->dialogIdFor($alice, $bob);
+
+        $alicesView = $repository->changesCursor($alice);
+        self::assertSame($alicesView, $repository->changesCursor($alice));
+
+        // The author sees the message read.
+        $repository->markRead($dialogId, $bob, $message);
+        self::assertNotSame($alicesView, $alicesView = $repository->changesCursor($alice));
+
+        // Hiding a message changes the view of the one who hid it only.
+        $bobsView = $repository->changesCursor($bob);
+        $repository->hide($bob, $alice, $message);
+        self::assertNotSame($bobsView, $repository->changesCursor($bob));
+        self::assertSame($alicesView, $repository->changesCursor($alice));
+
+        $repository->edit($alice, $bob, $message, 'Hello again');
+        self::assertNotSame($alicesView, $repository->changesCursor($alice));
+    }
+
+    /**
+     * @param list<array<string, mixed>> $rows
+     * @return array<string, mixed>
+     */
+    private function row(array $rows, int $peerId): array
+    {
+        foreach ($rows as $row) {
+            if ((int) $row['id'] === $peerId) {
+                return $row;
+            }
+        }
+
+        self::fail('The conversation with ' . $peerId . ' is not listed.');
+    }
 }

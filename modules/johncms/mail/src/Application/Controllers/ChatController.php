@@ -72,14 +72,23 @@ final readonly class ChatController
             $this->chat->markSeen($id, $seen);
         }
 
-        $data = $this->chatData($request, $id);
-        $dialogs = $this->renderer->render('@mail/public/components/chat-dialogs.twig', $data);
-        $messages = $this->renderer->render('@mail/public/components/chat-messages.twig', $data);
-        $cursor = hash('sha256', $dialogs . $messages . ':' . $data['latest']);
+        // What the client shows depends on the changes of the conversations and on the part of
+        // them it asked for; when neither moved there is nothing to render.
+        $cursor = hash('sha256', implode(':', [
+            $this->chat->changesCursor(),
+            $id,
+            $request->queryInt('from'),
+            $request->queryInt('before'),
+            $request->queryInt('page', 1),
+        ]));
         $headers = ['Cache-Control' => 'private, no-store'];
         if ($cursor === $request->body('cursor')) {
             return new Response('', Response::HTTP_NO_CONTENT, $headers);
         }
+
+        $data = $this->chatData($request, $id);
+        $dialogs = $this->renderer->render('@mail/public/components/chat-dialogs.twig', $data);
+        $messages = $this->renderer->render('@mail/public/components/chat-messages.twig', $data);
 
         return new JsonResponse([
             'cursor'   => $cursor,

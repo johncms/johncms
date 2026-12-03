@@ -14,6 +14,7 @@ use Johncms\Http\UploadedFileDTO;
 use Johncms\Modules\Mail\Application\DTO\SendMessageCommand;
 use Johncms\Modules\Mail\Application\Exceptions\SendMessageException;
 use Johncms\Modules\Mail\Application\Services\MailFileService;
+use Johncms\Modules\Mail\Domain\MessagePolicy;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Security\AntifloodCheckerInterface;
@@ -51,6 +52,10 @@ final readonly class SendMessageUseCase
         $text = trim($command->text);
         if ($text === '') {
             throw new SendMessageException(__('Message cannot be empty'));
+        }
+
+        if (mb_strlen($text) > MessagePolicy::MAX_LENGTH) {
+            throw new SendMessageException(sprintf(__('The message is too long: at most %d characters.'), MessagePolicy::MAX_LENGTH));
         }
 
         if ($recipientId === $me) {

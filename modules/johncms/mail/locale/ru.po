@@ -405,3 +405,6 @@ msgstr "Только у меня"
 
 msgid "Both participants"
 msgstr "У обоих"
+
+msgid "The message is too long: at most %d characters."
+msgstr "Сообщение слишком длинное: не больше %d символов."

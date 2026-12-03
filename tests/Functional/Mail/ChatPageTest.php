@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Mail;
 
+use Johncms\Modules\Mail\Domain\MessagePolicy;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Tests\Functional\FunctionalTestCase;
@@ -122,5 +123,23 @@ final class ChatPageTest extends FunctionalTestCase
         self::assertSame(422, $send('Sender blocked the recipient')->getStatusCode());
         $contact->unblockUser($alice->id, $bob->id);
         self::assertSame(303, $send('Allowed after unblocking')->getStatusCode());
+    }
+
+    public function testAMessageLongerThanTheLimitIsRefusedWithItsDraftKept(): void
+    {
+        $alice = FunctionalUserFactory::create();
+        $bob = FunctionalUserFactory::create();
+        $send = fn (string $text) => $this->handleRequest(
+            '/mail/' . $bob->id,
+            'POST',
+            $this->withCsrfToken(['text' => $text]),
+            cookies: $this->actingAs($alice),
+            catch: false,
+        );
+
+        $refused = $send(str_repeat('a', MessagePolicy::MAX_LENGTH) . 'tail-of-the-draft');
+        self::assertSame(422, $refused->getStatusCode());
+        self::assertStringContainsString('tail-of-the-draft', (string) $refused->getContent());
+        self::assertSame(303, $send(str_repeat('a', MessagePolicy::MAX_LENGTH))->getStatusCode());
     }
 }
