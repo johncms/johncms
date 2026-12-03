@@ -47,8 +47,6 @@ docker-compose.override.yml
 !/public/upload/forum/attach/index.php
 /public/upload/forum/topics/*
 !/public/upload/forum/topics/index.php
-/public/upload/mail/*
-!/public/upload/mail/index.php
 /public/upload/users/album/*
 !/public/upload/users/album/index.php
 /public/upload/users/avatar/*
@@ -64,6 +62,7 @@ docker-compose.override.yml
 /public/upload/library/images/small/*
 !/public/upload/library/images/small/.gitkeep
 /public/upload/forum_files/*
+/public/upload/mail/
 /public/upload/guestbook/*
 /public/upload/news/
 /public/upload/collections/

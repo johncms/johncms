@@ -56,7 +56,6 @@ $folders = [
     UPLOAD_PATH . 'users/album/',
     UPLOAD_PATH . 'users/avatar/',
     UPLOAD_PATH . 'users/photo/',
-    UPLOAD_PATH . 'mail/',
     CONFIG_PATH . 'autoload/',
     // The sitemap and robots.txt are written here.
     PUBLIC_PATH,
