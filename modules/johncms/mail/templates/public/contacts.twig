@@ -1,12 +1,12 @@
 {#
-    The contacts of the visitor: who they wrote to and how much.
+    The contacts of the visitor.
 
     @var data array nav_active, items, total, pagination, back_url
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
-    {% include '@mail/public/components/nav.twig' with {active: data.nav_active|default(''), chat_enabled: data.chat_enabled} only %}
+    {% include '@mail/public/components/nav.twig' with {active: data.nav_active|default('')} only %}
 
     {% if data.items is empty %}
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}
@@ -28,12 +28,6 @@
                                 <a href="/profile/{{ item.id }}" class="user-login me-2">{{ item.name }}</a>
                             {% else %}
                                 <a class="user-login me-2">{{ item.name }}</a>
-                            {% endif %}
-                        </div>
-                        <div class="small">
-                            {{ item.countMessage }} {{ n__('message', 'messages', item.countMessage) }}
-                            {% if item.newCountMessage > 0 %}
-                                , + {{ item.newCountMessage }} {{ n__('unread message', 'unread messages', item.newCountMessage) }}
                             {% endif %}
                         </div>
                     </div>

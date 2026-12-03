@@ -1,6 +1,7 @@
-# Switch from legacy mail to conversations
+# Upgrade from the 9.x mailbox to conversations
 
-Fresh installations open conversations from the start. The following steps apply to upgrades.
+Personal messages are conversations; the incoming and outgoing letters of 9.x are imported into
+them once, during the upgrade. Fresh installations have nothing to import.
 
 Rehearse the switch on a copy of the database and upload files. Record the import duration and the
 report, and inspect dialogs from both participant accounts before scheduling the live maintenance
@@ -28,11 +29,10 @@ window.
    CDN or object storage that also served that directory. Verify that a direct legacy URL
    returns 403 or 404 without a session. Keep the new mail disk private, without a public URL
    and with `generic_download` disabled.
-6. Set `mail.chat_enabled` to `true` in `config/autoload/mail.local.php`. Verify the list, a
-   profile link, notification count, two-way history, and an imported download using test
-   accounts. Reopen traffic after those checks pass.
+6. Open the updated site to test accounts first. Verify the list of conversations, a profile
+   link, the notification count, two-way history, and an imported download. Reopen traffic after
+   those checks pass.
 
-Before reopening mail writes, roll back by disabling `mail.chat_enabled` and restoring the
-legacy upload directory and its web-server mapping. Keep both copies until the upgrade is accepted.
-Once users can write in the new chat, reverting requires reconciling new messages and member state
-before opening the old mailbox.
+To roll back, restore the database backup and the legacy upload directory with its web-server
+mapping, and run the previous release. Keep both copies until the upgrade is accepted: once users
+write in the conversations, going back loses what they wrote after the upgrade.

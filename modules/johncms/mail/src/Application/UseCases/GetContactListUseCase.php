@@ -10,13 +10,11 @@ use Johncms\Modules\Mail\Application\DTO\ContactItemDTO;
 use Johncms\Modules\Mail\Application\DTO\ContactListResultDTO;
 use Johncms\Modules\Mail\Domain\Models\Contact;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
-use Johncms\Modules\Mail\Domain\Repository\MailMessageRepositoryInterface;
 
 final readonly class GetContactListUseCase
 {
     public function __construct(
         private ContactRepositoryInterface $contactRepository,
-        private MailMessageRepositoryInterface $mailMessageRepository,
         private CurrentUser $currentUser,
     ) {
     }
@@ -63,14 +61,9 @@ final readonly class GetContactListUseCase
                 continue;
             }
 
-            $countMessage = $this->mailMessageRepository->countMessagesBetween($this->currentUser->id(), $contactUser->id);
-            $newCountMessage = $this->mailMessageRepository->countNewMessagesFrom($this->currentUser->id(), $contactUser->id);
-
             $items->push(new ContactItemDTO(
                 id: $contactUser->id,
                 name: $contactUser->name,
-                countMessage: $countMessage,
-                newCountMessage: $newCountMessage,
                 userIsOnline: $contactUser->lastdate >= (time() - 300),
                 buttons: $this->buildButtons($contactUser->id),
             ));
@@ -83,7 +76,7 @@ final readonly class GetContactListUseCase
     {
         return [
             [
-                'url' => '/mail/write/' . $contactId,
+                'url' => '/mail/' . $contactId,
                 'name' => __('Correspondence'),
             ],
             [

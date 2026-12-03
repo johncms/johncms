@@ -13,14 +13,11 @@ final readonly class AccountDTO
         public int $userId,
         public array $extraRows,
         public int $guestbookCount,
-        public int $inbox,
+        public int $dialogs,
         public int $newMessages,
-        public int $outbox,
-        public int $unreadSent,
         public int $files,
         public int $contacts,
         public int $blockedContacts,
-        public bool $chatEnabled,
     ) {
     }
 }

@@ -82,7 +82,7 @@
                         </a>
                     {% else %}
                         {% if can_write %}
-                            <a href="/mail/write/{{ user.id }}" class="btn btn-primary">
+                            <a href="/mail/{{ user.id }}" class="btn btn-primary">
                                 {% include '@theme/components/icon.twig' with {name: 'message-square', size: 15} only %} {{ __('Write') }}
                             </a>
                         {% endif %}

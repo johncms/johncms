@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Mail\Application\Controllers;
 
+use Johncms\Files\StoredFileStream;
 use Johncms\Http\Request;
 use Johncms\Http\UploadedFileMapper;
 use Johncms\Http\View\ViewResponse;
@@ -33,28 +34,20 @@ final readonly class ChatController
     ) {
     }
 
-    public function index(Request $request, int $id = 0): ViewResponse|RedirectResponse
+    public function index(Request $request, int $id = 0): ViewResponse
     {
-        if (! (config('mail')['chat_enabled'] ?? false)) {
-            return new RedirectResponse($id > 0 ? '/mail/write/' . $id : '/mail/incoming');
-        }
-
         return $this->page($request, $id);
     }
 
     public function send(Request $request, int $id): ViewResponse|RedirectResponse|JsonResponse
     {
-        if (! (config('mail')['chat_enabled'] ?? false)) {
-            return new RedirectResponse('/mail/write/' . $id, Response::HTTP_SEE_OTHER);
-        }
-
         $text = $request->body('text');
         $upload = $request->files->get('attachment');
         $file = $upload instanceof UploadedFile && $upload->getError() !== UPLOAD_ERR_NO_FILE
             ? $this->uploads->fromUploadedFile($upload)
             : null;
         try {
-            $this->sendMessage->execute(new SendMessageCommand($id, $text, $file), true);
+            $this->sendMessage->execute(new SendMessageCommand($id, $text, $file));
         } catch (SendMessageException $exception) {
             if ($request->headers->get('Accept') === 'application/json') {
                 return new JsonResponse(['error' => $exception->getMessage()], Response::HTTP_UNPROCESSABLE_ENTITY);
@@ -67,15 +60,11 @@ final readonly class ChatController
             return new JsonResponse(['sent' => true]);
         }
 
-        return new RedirectResponse('/mail/chat/' . $id . '?from=-1#mail-latest', Response::HTTP_SEE_OTHER);
+        return new RedirectResponse('/mail/' . $id . '?from=-1#mail-latest', Response::HTTP_SEE_OTHER);
     }
 
     public function updates(Request $request, int $id = 0): Response
     {
-        if (! (config('mail')['chat_enabled'] ?? false)) {
-            pageNotFound();
-        }
-
         $seen = $id > 0 && $request->body('read_latest') === '1'
             ? $this->chat->latestIncoming($id)
             : filter_var($request->body('seen'), FILTER_VALIDATE_INT);
@@ -104,14 +93,10 @@ final readonly class ChatController
 
     public function seen(Request $request, int $id, int $messageId): Response
     {
-        if (! (config('mail')['chat_enabled'] ?? false)) {
-            pageNotFound();
-        }
-
         $referrer = $request->headers->get('Referer', '');
         if (
             $request->headers->get('Sec-Fetch-Site') === 'same-origin'
-            || str_starts_with($referrer, $request->getSchemeAndHttpHost() . '/mail/chat/')
+            || str_starts_with($referrer, $request->getSchemeAndHttpHost() . '/mail/')
         ) {
             $this->chat->markSeen($id, $messageId);
         }
@@ -121,25 +106,27 @@ final readonly class ChatController
 
     public function change(Request $request, int $id): RedirectResponse|ViewResponse
     {
-        if (! (config('mail')['chat_enabled'] ?? false)) {
-            pageNotFound();
-        }
-
         $messageId = filter_var($request->body('message_id'), FILTER_VALIDATE_INT) ?: 0;
         if (! $this->changeChat->execute($id, $messageId, $request->body('action'), $request->body('text'))) {
             return $this->page($request, $id, '', __('Access forbidden'));
         }
 
-        return new RedirectResponse('/mail/chat/' . $id, Response::HTTP_SEE_OTHER);
+        return new RedirectResponse('/mail/' . $id, Response::HTTP_SEE_OTHER);
     }
 
-    public function download(int $id, bool $legacy = false): StreamedResponse
+    public function download(int $id): StreamedResponse
     {
-        if (! (config('mail')['chat_enabled'] ?? false)) {
-            pageNotFound();
-        }
+        return $this->stream($this->attachment->execute($id));
+    }
 
-        $file = $legacy ? $this->attachment->fromLegacy($id) : $this->attachment->execute($id);
+    /** A link to an attachment of the 9.x mailbox, by the id of its letter. */
+    public function downloadLegacy(int $id): StreamedResponse
+    {
+        return $this->stream($this->attachment->fromLegacy($id));
+    }
+
+    private function stream(?StoredFileStream $file): StreamedResponse
+    {
         if ($file === null) {
             pageNotFound();
         }

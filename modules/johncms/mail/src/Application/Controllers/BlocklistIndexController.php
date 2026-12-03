@@ -21,7 +21,7 @@ final readonly class BlocklistIndexController
         $result = $this->getBlocklistUseCase->execute();
 
         $this->navChain->add(__('My Account'), '/profile/account');
-        $this->navChain->add(__('Mail'), '/mail/incoming');
+        $this->navChain->add(__('Mail'), '/mail');
         $this->navChain->add(__('Blacklist'), '/mail/blocklist');
 
         return new ViewResponse(
@@ -32,7 +32,6 @@ final readonly class BlocklistIndexController
                 'blocklist' => $result['blocklist'],
                 'total' => $result['total'],
                 'nav_active' => 'blocklist',
-                'chat_enabled' => (bool) (config('mail')['chat_enabled'] ?? false),
             ]
         );
     }

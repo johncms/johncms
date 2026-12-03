@@ -14,10 +14,8 @@ use Johncms\Http\UploadedFileDTO;
 use Johncms\Modules\Mail\Application\DTO\SendMessageCommand;
 use Johncms\Modules\Mail\Application\Exceptions\SendMessageException;
 use Johncms\Modules\Mail\Application\Services\MailFileService;
-use Johncms\Modules\Mail\Domain\Models\MailMessage;
 use Johncms\Modules\Mail\Domain\Repository\ContactRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
-use Johncms\Modules\Mail\Domain\Repository\MailMessageRepositoryInterface;
 use Johncms\Security\AntifloodCheckerInterface;
 use Johncms\Users\User;
 use Throwable;
@@ -26,7 +24,6 @@ final readonly class SendMessageUseCase
 {
     public function __construct(
         private AccessCheckerInterface $accessChecker,
-        private MailMessageRepositoryInterface $mailMessageRepository,
         private ContactRepositoryInterface $contactRepository,
         private MailFileService $mailFileService,
         private AntifloodCheckerInterface $antifloodChecker,
@@ -37,7 +34,7 @@ final readonly class SendMessageUseCase
     ) {
     }
 
-    public function execute(SendMessageCommand $command, bool $chat = false): void
+    public function execute(SendMessageCommand $command): void
     {
         $me = $this->currentUser->id();
         $recipientId = $command->recipientId;
@@ -76,54 +73,7 @@ final readonly class SendMessageUseCase
             throw new SendMessageException(__('The user added you in the ignore list. Sending the message isn\'t possible.'));
         }
 
-        $fileName = '';
-        $fileSize = 0;
-        if ($chat) {
-            $this->sendChat($me, $recipientId, $text, $command->file);
-
-            return;
-        }
-
-        if ($command->file !== null) {
-            [$fileName, $fileSize] = $this->validateFile($command->file);
-            $fileName = $this->mailFileService->uniqueFileName($fileName);
-        }
-
-        $lastMessage = $this->mailMessageRepository->getLastMessageBetween($me, $recipientId);
-        if ($lastMessage !== null && $lastMessage->text === $text) {
-            throw new SendMessageException(__('Message already exists'));
-        }
-
-        // Ensure contact records exist in both directions (legacy keeps mutual contacts).
-        $contactExisted = $this->contactRepository->findContact($me, $recipientId) !== null;
-        $reverseExisted = $this->contactRepository->findContact($recipientId, $me) !== null;
-        $this->contactRepository->addContact($me, $recipientId);
-        $this->contactRepository->addContact($recipientId, $me);
-
-        if ($command->file !== null && ! $this->mailFileService->storeUploadedFile($command->file, $fileName)) {
-            throw new SendMessageException(__('Error uploading file'));
-        }
-
-        $now = time();
-
-        $message = new MailMessage([
-            'user_id'   => $me,
-            'from_id'   => $recipientId,
-            'text'      => $text,
-            'time'      => $now,
-            'file_name' => $fileName,
-            'size'      => $fileSize,
-        ]);
-        $this->mailMessageRepository->save($message);
-
-        $this->currentUser->user()->update(['lastpost' => $now]);
-
-        // Refresh contact activity time only when both records already existed
-        // (newly created contacts were just stored with the current time).
-        if ($contactExisted && $reverseExisted) {
-            $this->contactRepository->updateContactTime($me, $recipientId, $now);
-            $this->contactRepository->updateContactTime($recipientId, $me, $now);
-        }
+        $this->store($me, $recipientId, $text, $command->file);
     }
 
     public function chatFileLimit(): int
@@ -134,7 +84,7 @@ final readonly class SendMessageUseCase
         return min($moduleLimit, $siteLimit);
     }
 
-    private function sendChat(int $authorId, int $recipientId, string $text, ?UploadedFileDTO $upload): void
+    private function store(int $authorId, int $recipientId, string $text, ?UploadedFileDTO $upload): void
     {
         $file = null;
         if ($upload !== null) {

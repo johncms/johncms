@@ -991,42 +991,6 @@ parameters:
 			path: modules/johncms/library/src/Application/UseCases/DeleteSectionUseCase.php
 
 		-
-			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$read\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php
-
-		-
-			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$text\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php
-
-		-
-			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$time\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php
-
-		-
-			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$read\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php
-
-		-
-			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$text\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php
-
-		-
-			message: '#^Access to an undefined property Illuminate\\Database\\Eloquent\\Model\:\:\$time\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php
-
-		-
 			message: '#^Call to an undefined method Illuminate\\Database\\Query\\Builder\:\:with\(\)\.$#'
 			identifier: method.notFound
 			count: 1
@@ -1037,30 +1001,6 @@ parameters:
 			identifier: assign.propertyType
 			count: 1
 			path: modules/johncms/mail/src/Infrastructure/Persistence/Repository/EloquentContactRepository.php
-
-		-
-			message: '#^Call to an undefined static method Illuminate\\Database\\Capsule\\Manager\:\:raw\(\)\.$#'
-			identifier: staticMethod.notFound
-			count: 2
-			path: modules/johncms/mail/src/Infrastructure/Persistence/Repository/EloquentMailMessageRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Mail\\Infrastructure\\Persistence\\Repository\\EloquentMailMessageRepository\:\:getLastMessageBetween\(\) should return Johncms\\Modules\\Mail\\Domain\\Models\\MailMessage\|null but returns stdClass\|null\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/mail/src/Infrastructure/Persistence/Repository/EloquentMailMessageRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Mail\\Infrastructure\\Persistence\\Repository\\EloquentMailMessageRepository\:\:hydrateConversationUsers\(\) should return Illuminate\\Support\\Collection\<int, Johncms\\Users\\User\> but returns Illuminate\\Support\\Collection\<int, stdClass\|null\>\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/mail/src/Infrastructure/Persistence/Repository/EloquentMailMessageRepository.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Mail\\Infrastructure\\Persistence\\Repository\\EloquentMailMessageRepository\:\:notBannedContactScope\(\) should return Illuminate\\Database\\Eloquent\\Builder but returns Illuminate\\Database\\Query\\Builder\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/mail/src/Infrastructure/Persistence/Repository/EloquentMailMessageRepository.php
 
 		-
 			message: '#^Call to an undefined method Illuminate\\Database\\Query\\Builder\:\:unread\(\)\.$#'

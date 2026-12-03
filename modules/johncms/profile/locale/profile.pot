@@ -183,7 +183,7 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:70
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:72
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:101
-#: modules/johncms/profile/templates/public/account.twig:28
+#: modules/johncms/profile/templates/public/account.twig:27
 #: modules/johncms/profile/templates/public/edit.twig:249
 msgid "Change Password"
 msgstr ""
@@ -207,12 +207,12 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:165
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:200
-#: modules/johncms/profile/templates/public/account.twig:24
+#: modules/johncms/profile/templates/public/account.twig:23
 msgid "Edit Profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:29
-#: modules/johncms/profile/templates/public/view.twig:282
+#: modules/johncms/profile/templates/public/view.twig:287
 msgid "IP History"
 msgstr ""
 
@@ -252,7 +252,7 @@ msgid "Back"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:34
-#: modules/johncms/profile/templates/public/account.twig:30
+#: modules/johncms/profile/templates/public/account.twig:29
 msgid "Linked accounts"
 msgstr ""
 
@@ -284,7 +284,7 @@ msgid "For user %s default settings were set."
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
-#: modules/johncms/profile/templates/public/account.twig:29
+#: modules/johncms/profile/templates/public/account.twig:28
 msgid "My Devices"
 msgstr ""
 
@@ -326,11 +326,12 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:146
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:192
+#: modules/johncms/profile/templates/public/account.twig:15
 msgid "Mail"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:162
-#: modules/johncms/profile/templates/public/account.twig:23
+#: modules/johncms/profile/templates/public/account.twig:22
 #: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
 msgid "Settings"
 msgstr ""
@@ -533,30 +534,22 @@ msgstr ""
 msgid "My Mailbox"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/account.twig:15
-msgid "Received"
-msgstr ""
-
 #: modules/johncms/profile/templates/public/account.twig:16
-msgid "Sent"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/account.twig:17
 msgid "Files"
 msgstr ""
 
+#: modules/johncms/profile/templates/public/account.twig:18
 #: modules/johncms/profile/templates/public/account.twig:19
-#: modules/johncms/profile/templates/public/account.twig:20
 #: modules/johncms/profile/templates/public/edit.twig:175
 #: modules/johncms/profile/templates/public/view.twig:139
 msgid "Contacts"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/account.twig:21
+#: modules/johncms/profile/templates/public/account.twig:20
 msgid "Blocked"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/account.twig:25
+#: modules/johncms/profile/templates/public/account.twig:24
 msgid "System Settings"
 msgstr ""
 
@@ -1024,6 +1017,7 @@ msgstr ""
 
 #: modules/johncms/profile/templates/public/statistics.twig:12
 #: modules/johncms/profile/templates/public/view.twig:50
+#: modules/johncms/profile/templates/public/view.twig:265
 msgid "Last visit"
 msgstr ""
 
@@ -1044,6 +1038,7 @@ msgid "offline"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/view.twig:48
+#: modules/johncms/profile/templates/public/view.twig:266
 msgid "Online now"
 msgstr ""
 
@@ -1179,11 +1174,11 @@ msgstr ""
 msgid "all %s"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/view.twig:283
+#: modules/johncms/profile/templates/public/view.twig:288
 msgid "%s address"
 msgid_plural "%s addresses"
 msgstr[0] ""
 
-#: modules/johncms/profile/templates/public/view.twig:299
+#: modules/johncms/profile/templates/public/view.twig:308
 msgid "Admin Notes"
 msgstr ""

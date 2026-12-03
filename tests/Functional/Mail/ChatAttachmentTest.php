@@ -22,8 +22,8 @@ final class ChatAttachmentTest extends FunctionalTestCase
         self::assertIsString($path);
 
         try {
-            $this->withConfig(['mail' => ['chat_enabled' => true], 'johncms' => ['flsz' => 1]], function () use ($alice, $bob, $outsider, $path): void {
-                $uri = '/mail/chat/' . $bob->id;
+            $this->withConfig(['johncms' => ['flsz' => 1]], function () use ($alice, $bob, $outsider, $path): void {
+                $uri = '/mail/' . $bob->id;
                 $cookies = $this->actingAs($alice);
                 file_put_contents($path, random_bytes(1025));
                 $post = fn () => $this->handleRequest(
@@ -49,7 +49,7 @@ final class ChatAttachmentTest extends FunctionalTestCase
                 try {
                     self::assertSame('', $store->find($fileId)?->url);
                     self::assertSame(404, $this->handleRequest('/file/' . $fileId)->getStatusCode());
-                    $download = '/mail/chat/attachment/' . $message->id;
+                    $download = '/mail/attachment/' . $message->id;
                     $bobCookies = $this->actingAs($bob);
                     $response = $this->handleRequest($download, cookies: $bobCookies);
                     self::assertSame(200, $response->getStatusCode());

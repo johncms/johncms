@@ -9,7 +9,7 @@
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content %}
-    {% include '@mail/public/components/nav.twig' with {active: nav_active, chat_enabled: chat_enabled} only %}
+    {% include '@mail/public/components/nav.twig' with {active: nav_active} only %}
 
     {% if total == 0 %}
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-info', alert: __('The list is empty')} only %}
@@ -38,7 +38,7 @@
                                 {{ __('User since:') }} {{ blocked.datereg|display_date }}
                             </div>
                             <div class="mt-3">
-                                <a href="/mail/write/{{ blocked.id }}" class="btn btn-sm btn-outline-primary">{{ __('Correspondence') }}</a>
+                                <a href="/mail/{{ blocked.id }}" class="btn btn-sm btn-outline-primary">{{ __('Correspondence') }}</a>
                                 <a href="/mail/delete-contact/{{ blocked.id }}" class="btn btn-sm btn-outline-danger">{{ __('Delete') }}</a>
                                 <a href="/mail/unblock/{{ blocked.id }}" class="btn btn-sm btn-outline-warning">{{ __('Unblock') }}</a>
                             </div>

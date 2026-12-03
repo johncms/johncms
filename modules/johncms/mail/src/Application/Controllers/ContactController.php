@@ -33,7 +33,7 @@ final readonly class ContactController
         $result = $this->getContactListUseCase->getPage($pagination->getPerPage(), $pagination->getOffset());
 
         $this->navChain->add(__('My Account'), '/profile/account');
-        $this->navChain->add(__('Mail'), '/mail/incoming');
+        $this->navChain->add(__('Mail'), '/mail');
         $this->navChain->add(__('Contacts'), '/mail/contacts');
 
         $pageTitle = __('Contacts');
@@ -51,7 +51,6 @@ final readonly class ContactController
                     'filters' => $result->filters,
                     'back_url' => $result->backUrl,
                     'nav_active' => 'contacts',
-                    'chat_enabled' => (bool) (config('mail')['chat_enabled'] ?? false),
                 ],
             ]
         );

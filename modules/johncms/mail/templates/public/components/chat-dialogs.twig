@@ -1,6 +1,6 @@
 <div class="site-mail-list">
     {% for dialog in dialogs %}
-        <a href="/mail/chat/{{ dialog.id }}" class="site-mail-row"
+        <a href="/mail/{{ dialog.id }}" class="site-mail-row"
            {% if peer and peer.id == dialog.id %}aria-current="page"{% endif %}>
             <img src="{{ avatar(dialog.id) }}" width="44" height="44" alt="">
             <span class="site-mail-row__content">

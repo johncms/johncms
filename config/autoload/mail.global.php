@@ -12,7 +12,8 @@ declare(strict_types=1);
 
 return [
     'mail' => [
-        'chat_enabled'     => false,
+        // The largest attachment of a personal message, in bytes. The upload limit of the site
+        // (johncms.flsz) applies as well, whichever is smaller.
         'attachment_limit' => 5 * 1024 * 1024,
 
         /*

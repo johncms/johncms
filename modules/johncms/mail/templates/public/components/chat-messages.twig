@@ -8,7 +8,7 @@
             <div class="site-mail-message__body post-body">{{ message.body }}</div>
         {% endif %}
         {% if message.file %}
-            <a href="/mail/chat/attachment/{{ message.id }}">{{ message.file.name }}</a>
+            <a href="/mail/attachment/{{ message.id }}">{{ message.file.name }}</a>
         {% endif %}
         <div class="site-mail-meta">
             {{ message.date }}
@@ -24,7 +24,7 @@
                                 {% include '@theme/components/icon.twig' with {name: action == 'edit' ? 'pencil' : 'trash-2', size: 15} only %}
                                 <span>{{ action == 'edit' ? d__('system', 'Edit') : __('Delete') }}</span>
                             </summary>
-                            <form action="/mail/chat/{{ peer.id }}/change" method="post">
+                            <form action="/mail/{{ peer.id }}/change" method="post">
                                 <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
                                 <input type="hidden" name="message_id" value="{{ message.id }}">
                                 {% if action == 'edit' %}

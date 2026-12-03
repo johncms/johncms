@@ -30,7 +30,7 @@ final readonly class AddContactController
         }
 
         $this->navChain->add(__('My Account'), '/profile/account');
-        $this->navChain->add(__('Mail'), '/mail/incoming');
+        $this->navChain->add(__('Mail'), '/mail');
         $this->navChain->add(__('Contacts'), '/mail/contacts');
         $this->navChain->add(__('Add Contact'));
 

@@ -250,7 +250,7 @@ if (composer) {
     const back = root.querySelector('[data-mail-back]');
     back.addEventListener('click', (event) => {
         if (document.referrer && new URL(document.referrer).origin === location.origin
-            && new URL(document.referrer).pathname === '/mail/chat' && history.length > 1) {
+            && new URL(document.referrer).pathname === '/mail' && history.length > 1) {
             event.preventDefault();
             history.back();
         }

@@ -5,35 +5,22 @@ msgstr ""
 #: modules/johncms/mail/src/Application/Controllers/AddContactController.php:32
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:39
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:23
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:34
 #: modules/johncms/mail/src/Application/Controllers/ContactController.php:35
 #: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:31
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:34
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:35
-#: modules/johncms/mail/src/Application/Controllers/IncomingConversationsController.php:39
-#: modules/johncms/mail/src/Application/Controllers/OutgoingConversationsController.php:39
 #: modules/johncms/mail/src/Application/Controllers/UnblockUserController.php:34
-#: modules/johncms/mail/src/Application/Controllers/WriteController.php:103
 msgid "My Account"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/AddContactController.php:33
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:40
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:24
-#: modules/johncms/mail/src/Application/Controllers/ChatController.php:174
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:35
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:161
 #: modules/johncms/mail/src/Application/Controllers/ContactController.php:36
 #: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:32
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:35
-#: modules/johncms/mail/src/Application/Controllers/DownloadFileController.php:33
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:36
-#: modules/johncms/mail/src/Application/Controllers/IncomingConversationsController.php:40
-#: modules/johncms/mail/src/Application/Controllers/OutgoingConversationsController.php:40
 #: modules/johncms/mail/src/Application/Controllers/UnblockUserController.php:35
-#: modules/johncms/mail/src/Application/Controllers/WriteController.php:62
-#: modules/johncms/mail/src/Application/Controllers/WriteController.php:93
-#: modules/johncms/mail/src/Application/Controllers/WriteController.php:104
-#: modules/johncms/mail/src/Application/Notifications/NewMailNotificationProvider.php:32
+#: modules/johncms/mail/src/Application/Notifications/NewMailNotificationProvider.php:28
 #: modules/johncms/mail/templates/public/chat.twig:7
 #: modules/johncms/mail/templates/public/components/nav.twig:7
 msgid "Mail"
@@ -44,7 +31,7 @@ msgstr ""
 #: modules/johncms/mail/src/Application/Controllers/ContactController.php:39
 #: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:33
 #: modules/johncms/mail/templates/public/chat.twig:32
-#: modules/johncms/mail/templates/public/components/nav.twig:14
+#: modules/johncms/mail/templates/public/components/nav.twig:9
 msgid "Contacts"
 msgstr ""
 
@@ -69,7 +56,6 @@ msgid "User has been added to your contact list"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/AddContactController.php:69
-#: modules/johncms/mail/src/Application/Services/MailMessagePreviewService.php:39
 msgid "Continue"
 msgstr ""
 
@@ -84,7 +70,7 @@ msgstr ""
 #: modules/johncms/mail/src/Application/Controllers/UnblockUserController.php:36
 #: modules/johncms/mail/templates/public/chat.twig:33
 #: modules/johncms/mail/templates/public/chat.twig:49
-#: modules/johncms/mail/templates/public/components/nav.twig:15
+#: modules/johncms/mail/templates/public/components/nav.twig:10
 msgid "Blacklist"
 msgstr ""
 
@@ -102,62 +88,9 @@ msgstr ""
 msgid "Block"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/Controllers/ChatController.php:130
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:46
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:111
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:43
 msgid "Access forbidden"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:36
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:48
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:49
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:70
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:84
-#: modules/johncms/mail/templates/public/chat.twig:51
-#: modules/johncms/mail/templates/public/chat.twig:55
-#: modules/johncms/mail/templates/public/messages.twig:161
-msgid "Clear messages"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:40
-msgid "Confirm the deletion of messages"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:42
-#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:43
-#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:49
-#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:50
-#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:67
-#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:81
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:42
-#: modules/johncms/mail/src/Application/UseCases/GetContactListUseCase.php:91
-#: modules/johncms/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php:86
-#: modules/johncms/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php:86
-#: modules/johncms/mail/templates/public/blocklist.twig:42
-#: modules/johncms/mail/templates/public/components/chat-messages.twig:25
-#: modules/johncms/mail/templates/public/messages.twig:152
-msgid "Delete"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:72
-msgid "Messages are deleted"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:74
-#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:71
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:74
-#: modules/johncms/mail/src/Application/Controllers/WriteController.php:66
-#: modules/johncms/mail/templates/public/chat.twig:41
-#: modules/johncms/mail/templates/public/contacts.twig:65
-#: modules/johncms/mail/templates/public/conversations.twig:85
-#: modules/johncms/mail/templates/public/files.twig:55
-#: modules/johncms/mail/templates/public/messages.twig:176
-msgid "Back"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/ClearConversationController.php:86
-#: modules/johncms/mail/src/Application/Controllers/WriteController.php:95
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:51
-msgid "User does not exists"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:34
@@ -168,50 +101,32 @@ msgstr ""
 msgid "When you delete a contact is deleted and all correspondence with him.<br>Are you sure you want to delete?"
 msgstr ""
 
+#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:43
+#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:49
+#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:50
+#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:67
+#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:81
+#: modules/johncms/mail/src/Application/UseCases/GetContactListUseCase.php:84
+#: modules/johncms/mail/templates/public/blocklist.twig:42
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:25
+msgid "Delete"
+msgstr ""
+
 #: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:69
 msgid "Contact deleted"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:36
-msgid "Delete message"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:40
-msgid "You really want to remove the message?"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:48
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:49
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:70
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:84
-msgid "Deleting messages"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/DeleteMessageController.php:72
-#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:9
-#: modules/johncms/mail/templates/public/components/chat-messages.twig:6
-msgid "Message deleted"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/DownloadFileController.php:35
-msgid "Such file does not exist"
+#: modules/johncms/mail/src/Application/Controllers/DeleteContactController.php:71
+#: modules/johncms/mail/templates/public/chat.twig:41
+#: modules/johncms/mail/templates/public/contacts.twig:59
+#: modules/johncms/mail/templates/public/files.twig:55
+msgid "Back"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:37
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:39
-#: modules/johncms/mail/templates/public/components/nav.twig:13
+#: modules/johncms/mail/templates/public/components/nav.twig:8
 msgid "Files"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/IncomingConversationsController.php:42
-#: modules/johncms/mail/templates/public/components/nav.twig:9
-msgid "Incoming messages"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/Controllers/OutgoingConversationsController.php:41
-#: modules/johncms/mail/src/Application/Controllers/OutgoingConversationsController.php:43
-#: modules/johncms/mail/templates/public/components/nav.twig:10
-msgid "Sent messages"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/UnblockUserController.php:27
@@ -233,102 +148,91 @@ msgstr ""
 msgid "Unblock"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/Controllers/WriteController.php:101
-msgid "New message"
-msgstr ""
-
 #: modules/johncms/mail/src/Application/UseCases/BlockUserUseCase.php:27
 msgid "You cannot block yourself"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/GetContactListUseCase.php:35
+#: modules/johncms/mail/src/Application/UseCases/GetContactListUseCase.php:33
 msgid "My Contacts"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/GetContactListUseCase.php:40
+#: modules/johncms/mail/src/Application/UseCases/GetContactListUseCase.php:38
 msgid "Blocklist"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/GetContactListUseCase.php:87
-#: modules/johncms/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php:82
-#: modules/johncms/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php:82
+#: modules/johncms/mail/src/Application/UseCases/GetContactListUseCase.php:80
 #: modules/johncms/mail/templates/public/blocklist.twig:41
 msgid "Correspondence"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/GetContactListUseCase.php:95
-#: modules/johncms/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php:90
-#: modules/johncms/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php:90
+#: modules/johncms/mail/src/Application/UseCases/GetContactListUseCase.php:88
 msgid "Block User"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:56
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:48
+msgid "User does not exists"
+msgstr ""
+
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:53
 msgid "Message cannot be empty"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:60
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:57
 msgid "You cannot send messages to yourself"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:66
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:63
 #, php-format
 msgid "You cannot add the message so often. Please, wait %d sec."
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:73
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:70
 msgid "The user at your ignore list. Sending the message is impossible."
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:76
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:73
 msgid "The user added you in the ignore list. Sending the message isn't possible."
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:94
-msgid "Message already exists"
-msgstr ""
-
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:104
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:142
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:152
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:204
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:92
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:102
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:154
 msgid "Error uploading file"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:146
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:220
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:96
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:170
 msgid "The size of the file exceeds the maximum allowable upload"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:190
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:140
 msgid "To this user can write only contacts"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:194
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:144
 msgid "To this user can write only friends"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:210
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:160
 msgid "It is forbidden to upload files without a name"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:214
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:164
 msgid "It is forbidden to upload files without extension"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:224
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:174
 msgid "File name contains invalid characters"
 msgstr ""
 
-#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:229
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:179
 msgid "Forbidden file type! By uploading permitted only files with the following extension"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/blocklist.twig:15
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:14
 #: modules/johncms/mail/templates/public/contacts.twig:12
-#: modules/johncms/mail/templates/public/conversations.twig:12
 #: modules/johncms/mail/templates/public/files.twig:12
-#: modules/johncms/mail/templates/public/messages.twig:52
 msgid "The list is empty"
 msgstr ""
 
@@ -346,8 +250,6 @@ msgid "Write"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:14
-#: modules/johncms/mail/templates/public/messages.twig:21
-#: modules/johncms/mail/templates/public/messages.twig:29
 msgid "To Whom"
 msgstr ""
 
@@ -360,13 +262,17 @@ msgid "Nothing found"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:34
-#: modules/johncms/mail/templates/public/messages.twig:104
 msgid "Attached files"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:47
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:18
 msgid "Actions"
+msgstr ""
+
+#: modules/johncms/mail/templates/public/chat.twig:51
+#: modules/johncms/mail/templates/public/chat.twig:55
+msgid "Clear messages"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:54
@@ -390,12 +296,10 @@ msgstr ""
 #: modules/johncms/mail/templates/public/chat.twig:73
 #: modules/johncms/mail/templates/public/chat.twig:75
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:31
-#: modules/johncms/mail/templates/public/messages.twig:36
 msgid "Message"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:79
-#: modules/johncms/mail/templates/public/messages.twig:43
 msgid "Choose file"
 msgstr ""
 
@@ -404,8 +308,12 @@ msgid "Maximum file size"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:85
-#: modules/johncms/mail/templates/public/messages.twig:46
 msgid "Send"
+msgstr ""
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:9
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:6
+msgid "Message deleted"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:15
@@ -440,24 +348,7 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
-#: modules/johncms/mail/templates/public/contacts.twig:34
-#: modules/johncms/mail/templates/public/conversations.twig:41
-msgid "message"
-msgid_plural "messages"
-msgstr[0] ""
-
-#: modules/johncms/mail/templates/public/contacts.twig:36
-msgid "unread message"
-msgid_plural "unread messages"
-msgstr[0] ""
-
-#: modules/johncms/mail/templates/public/contacts.twig:61
-#: modules/johncms/mail/templates/public/conversations.twig:81
+#: modules/johncms/mail/templates/public/contacts.twig:55
 #: modules/johncms/mail/templates/public/files.twig:51
-#: modules/johncms/mail/templates/public/messages.twig:172
 msgid "Total:"
-msgstr ""
-
-#: modules/johncms/mail/templates/public/conversations.twig:44
-msgid "Last:"
 msgstr ""

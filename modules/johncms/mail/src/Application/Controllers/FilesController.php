@@ -33,7 +33,7 @@ final readonly class FilesController
         $result = $this->getAttachedFilesUseCase->getPage($pagination->getPerPage(), $pagination->getOffset());
 
         $this->navChain->add(__('My Account'), '/profile/account');
-        $this->navChain->add(__('Mail'), '/mail/incoming');
+        $this->navChain->add(__('Mail'), '/mail');
         $this->navChain->add(__('Files'), '/mail/files');
 
         $pageTitle = __('Files');
@@ -50,7 +50,6 @@ final readonly class FilesController
                     'pagination' => $pagination->render(),
                     'back_url'   => $result->backUrl,
                     'nav_active' => 'files',
-                    'chat_enabled' => (bool) (config('mail')['chat_enabled'] ?? false),
                 ],
             ]
         );

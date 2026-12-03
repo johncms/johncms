@@ -26,7 +26,7 @@ final class InstallerTest extends TestCase
     private const string PASSWORD = 'installer-test-password';
 
     /** What the installer writes into config/autoload, and the test removes when it is done. */
-    private const array WRITTEN = ['mail-chat.local.php', 'database.local.php', 'system.local.php', 'modules.local.php'];
+    private const array WRITTEN = ['database.local.php', 'system.local.php', 'modules.local.php'];
 
     /** What makes a checkout a site, and the installer refuse to run. */
     private const array INSTALLED = ['database.local.php', 'system.local.php'];

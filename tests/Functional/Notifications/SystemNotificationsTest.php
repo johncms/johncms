@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Notifications;
 
 use Dom\HTMLDocument;
+use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Users\User;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
@@ -27,21 +28,19 @@ final class SystemNotificationsTest extends FunctionalTestCase
         self::assertFalse($this->hasUnread($page));
     }
 
-    public function testTheLettersAMemberHasNotReadAreCounted(): void
+    public function testTheMessagesAMemberHasNotReadAreCounted(): void
     {
         $member = FunctionalUserFactory::create();
         $sender = FunctionalUserFactory::create();
-        Fixture::insert('cms_contact', ['user_id' => $member->id, 'from_id' => $sender->id]);
-        Fixture::insert('cms_mail', ['user_id' => $sender->id, 'from_id' => $member->id, 'text' => 'One']);
-        Fixture::insert('cms_mail', ['user_id' => $sender->id, 'from_id' => $member->id, 'text' => 'Two']);
+        $dialogs = di(DialogRepositoryInterface::class);
+        $dialogs->append($sender->id, $member->id, 'One', time());
+        $dialogs->append($sender->id, $member->id, 'Two', time());
 
-        $this->withConfig(['mail' => ['chat_enabled' => false]], function () use ($member): void {
-            $page = $this->notificationsOf($member);
+        $page = $this->notificationsOf($member);
 
-            self::assertSame(['/mail/incoming'], $this->listed($page));
-            self::assertSame('2', $page->querySelector('a.site-notifications__link[href="/mail/incoming"] .site-nav__badge')?->textContent);
-            self::assertTrue($this->hasUnread($page));
-        });
+        self::assertSame(['/mail'], $this->listed($page));
+        self::assertSame('2', $page->querySelector('a.site-notifications__link[href="/mail"] .site-nav__badge')?->textContent);
+        self::assertTrue($this->hasUnread($page));
     }
 
     public function testTheStaffAreShownTheQueuesTheyLookAfter(): void
