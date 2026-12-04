@@ -5,45 +5,47 @@
 
 {% block content %}
     {% set profile = '/profile/' ~ account.userId %}
-    {% set groups = [
-        {title: __('My Pages'), icon: 'user', rows: [
-            {title: __('Profile'), url: profile},
-            {title: __('Statistics'), url: profile ~ '/statistics/'},
-            {title: __('Guestbook'), url: profile ~ '/guestbook', count: account.guestbookCount}
-        ]|merge(account.extraRows)},
-        {title: __('My Mailbox'), icon: 'mail', rows: [
-            {title: __('Mail'), url: '/mail', count: account.dialogs, recent: account.newMessages},
-            {title: __('Files'), url: '/mail/files', count: account.files},
-            {title: __('Blocked'), url: '/mail/blocklist', count: account.blocked}
-        ]},
-        {title: __('Settings'), icon: 'settings', rows: [
-            {title: __('Edit Profile'), url: profile ~ '/edit'},
-            {title: __('System Settings'), url: '/profile/settings'}
-        ]},
-        {title: d__('system', 'Security'), icon: 'shield', rows: [
-            {title: __('Change Password'), url: profile ~ '/password'},
-            {title: __('My Devices'), url: '/profile/sessions'},
-            {title: __('Linked accounts'), url: '/profile/accounts'}
-        ]}
-    ] %}
-    <div class="row row-cols-1 row-cols-md-2 g-3">
-        {% for group in groups %}
-            <div class="col">
-                {% embed '@theme/components/content-card.twig' with {title: group.title, icon: group.icon, rows: group.rows} only %}
-                    {% block body %}
-                        <div class="list-group list-group-flush">
-                            {% for row in rows %}
-                                <a href="{{ row.url }}" class="list-group-item list-group-item-action d-flex align-items-center flex-wrap gap-2">
-                                    <span>{{ row.title }}</span>
-                                    {% if row.count is defined %}<span class="counter badge rounded-pill counter-badge ms-auto">{{ row.count|format_number }}</span>{% endif %}
-                                    {% if row.recent|default(0) %}<span class="badge rounded-pill bg-danger-subtle text-danger-emphasis" dir="ltr">+{{ row.recent|format_number }}</span>{% endif %}
-                                    {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14, class: 'site-icon--directional' ~ (row.count is defined ? '' : ' ms-auto')} only %}
-                                </a>
-                            {% endfor %}
-                        </div>
-                    {% endblock %}
-                {% endembed %}
+    {% set rows = [
+        {title: __('Mail'), url: '/mail', icon: 'mail', unread: account.newMessages},
+        {title: __('Guestbook'), url: profile ~ '/guestbook', icon: 'message-square', count: account.guestbookCount},
+    ]|merge(account.extraRows)|merge([
+        {title: __('System Settings'), url: '/profile/settings', icon: 'settings'},
+        {title: __('Change Password'), url: profile ~ '/password', icon: 'key-round'},
+        {title: __('My Devices'), url: '/profile/sessions', icon: 'shield'},
+        {title: __('Linked accounts'), url: '/profile/accounts', icon: 'circle-user'},
+    ]) %}
+
+    <div class="card mb-3">
+        <div class="card-body d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+            <div class="d-flex align-items-center gap-3">
+                <img class="site-avatar flex-shrink-0" src="{{ avatar(account.userId) }}" alt="" width="56" height="56">
+                <div>
+                    <h2 class="h5 mb-1 text-break">{{ account.name }}</h2>
+                    <div class="small text-body-secondary">{{ __('Registered') }} · {{ account.registered }}</div>
+                    <a class="small" href="{{ profile }}">{{ __('Public profile') }}</a>
+                </div>
             </div>
+            <a class="btn btn-primary btn-sm align-self-start align-self-sm-center flex-shrink-0" href="{{ profile }}/edit">{{ __('Edit Profile') }}</a>
+        </div>
+        <div class="card-footer py-3 bg-transparent">
+            {% include '@profile/public/components/statistics-preview.twig' with {activity: account.activity, user_id: account.userId} only %}
+        </div>
+    </div>
+
+    <div class="list-group">
+        {% for row in rows %}
+            <a href="{{ row.url }}" class="list-group-item list-group-item-action d-flex align-items-center gap-3 py-3">
+                {% include '@theme/components/icon.twig' with {name: row.icon|default('folder'), size: 16, class: 'flex-shrink-0 text-body-secondary'} only %}
+                <span class="me-auto">{{ row.title }}</span>
+                {% if row.unread|default(0) %}
+                    <span class="badge rounded-pill bg-danger-subtle text-danger-emphasis" dir="ltr">
+                        <span class="visually-hidden">{{ __('Unread messages') }} </span>{{ row.unread|format_number }}
+                    </span>
+                {% elseif row.count|default(0) %}
+                    <span class="counter small text-body-secondary">{{ row.count|format_number }}</span>
+                {% endif %}
+                {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 14, class: 'site-icon--directional flex-shrink-0'} only %}
+            </a>
         {% endfor %}
     </div>
 {% endblock %}

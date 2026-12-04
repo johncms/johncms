@@ -4,10 +4,12 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Profile;
 
+use Dom\HTMLDocument;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Auth\Authorization\RolePermission;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
+use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
@@ -15,6 +17,36 @@ use Tests\Support\FunctionalUserFactory;
 
 final class ActivityAccessTest extends FunctionalTestCase
 {
+    public function testTheAccountLinksDirectlyToActivityAndShowsOnlyUnreadMail(): void
+    {
+        $owner = FunctionalUserFactory::create(['komm' => 7]);
+        $sender = FunctionalUserFactory::create();
+        $cookies = $this->actingAs($owner);
+        $profileUrl = '/profile/' . $owner->id;
+
+        $response = $this->handleRequest('/profile/account', cookies: $cookies);
+        self::assertSame(200, $response->getStatusCode());
+        $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+        self::assertNotNull($page->querySelector('.site-profile__figures a[href="' . $profileUrl . '/activity"]'));
+        self::assertNotNull($page->querySelector('.site-profile__figures a[href="' . $profileUrl . '/activity/comments"]'));
+        self::assertSame('7', $page->querySelector('.site-profile__figures > div:last-child dd')?->textContent);
+        self::assertNull($page->querySelector('a[href="/mail"] .badge'));
+        self::assertNull($page->querySelector('a[href="/mail/files"], a[href="/mail/blocklist"]'));
+        self::assertSame(404, $this->handleRequest($profileUrl . '/statistics/', cookies: $cookies)->getStatusCode());
+
+        $this->container()->get(DialogRepositoryInterface::class)->append($sender->id, $owner->id, 'Unread mail', time());
+        RolePermission::query()->whereIn('permission', [ForumPermissions::VIEW, GuestbookPermissions::VIEW])->delete();
+
+        $response = $this->handleRequest('/profile/account', cookies: $cookies);
+        self::assertSame(200, $response->getStatusCode());
+        $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+        self::assertCount(1, $page->querySelectorAll('a[href="/mail"]'));
+        $unread = $page->querySelector('a[href="/mail"] .badge');
+        self::assertNotNull($unread);
+        self::assertStringEndsWith('1', trim($unread->textContent));
+        self::assertNull($page->querySelector('.site-profile__figures a'));
+    }
+
     #[DataProvider('activitySources')]
     public function testActivityRequiresTheSourcePermission(string $suffix, string $permission, string $moderationPermission): void
     {

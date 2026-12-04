@@ -1491,3 +1491,9 @@ msgstr "Только те, с кем у меня уже есть диалог"
 
 msgid "Those in your blacklist cannot write to you either way."
 msgstr "Пользователи из вашего чёрного списка не могут писать вам в любом случае."
+
+msgid "Public profile"
+msgstr "Публичный профиль"
+
+msgid "Unread messages"
+msgstr "Непрочитанные сообщения"

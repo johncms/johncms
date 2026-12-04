@@ -125,6 +125,16 @@
                 <h3 class="site-profile__block-title">{{ __('Information') }}</h3>
                 <dl class="site-profile__facts-list">
                     {% include '@profile/public/components/profile-fact.twig' with {icon: 'calendar', label: __('Registered'), value: user.registered} only %}
+                    {% if can('users.unconfirmed.view') %}
+                        {% if not user.preg and not user.regadm %}
+                            {% set registration_status = __('Pending confirmation') %}
+                        {% elseif user.preg and user.regadm %}
+                            {% set registration_status = __('Registration confirmed') ~ ' · ' ~ user.regadm %}
+                        {% else %}
+                            {% set registration_status = __('Free registration') %}
+                        {% endif %}
+                        {% include '@profile/public/components/profile-fact.twig' with {icon: 'user', label: __('Status'), value: registration_status} only %}
+                    {% endif %}
                     {% if user.birthday_date %}
                         {% include '@profile/public/components/profile-fact.twig' with {
                             icon: 'star', label: __('Birthday'), value: user.birthday_date,
@@ -243,10 +253,12 @@
                         <header class="site-profile-block__head">
                             <span class="site-profile-block__icon" aria-hidden="true">{% include '@theme/components/icon.twig' with {name: section.icon, size: 16} only %}</span>
                             <h2>{{ section.title }}</h2>
-                            <a class="site-profile-block__link" href="{{ section.url }}">
-                                {{- section.count is not null ? __('all %s')|format(section.count|format_number) : __('Open') -}}
-                                {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}
-                            </a>
+                            {% if section.url %}
+                                <a class="site-profile-block__link" href="{{ section.url }}">
+                                    {{- section.count is not null ? __('all %s')|format(section.count|format_number) : __('Open') -}}
+                                    {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}
+                                </a>
+                            {% endif %}
                         </header>
                         {% if section.previewTemplate %}
                             {% include section.previewTemplate with section.previewData only %}

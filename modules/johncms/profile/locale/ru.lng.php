@@ -426,6 +426,8 @@
       'Open' => 'Открыть',
       'Only people I already have a conversation with' => 'Только те, с кем у меня уже есть диалог',
       'Those in your blacklist cannot write to you either way.' => 'Пользователи из вашего чёрного списка не могут писать вам в любом случае.',
+      'Public profile' => 'Публичный профиль',
+      'Unread messages' => 'Непрочитанные сообщения',
     ),
   ),
 );

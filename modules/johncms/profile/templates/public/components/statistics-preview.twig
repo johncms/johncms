@@ -2,9 +2,38 @@
     The figures of a member in their profile, as a strip: the number above, its caption below.
 
     @var activity array{forum: ?int, guestbook: ?int, comments: int}
+    @var user_id int
 #}
 <dl class="site-profile__figures mb-0">
-    {% if activity.forum is not null %}<div><dt>{{ __('Forum') }}</dt><dd>{{ activity.forum|format_number }}</dd></div>{% endif %}
-    {% if activity.guestbook is not null %}<div><dt>{{ __('Guestbook') }}</dt><dd>{{ activity.guestbook|format_number }}</dd></div>{% endif %}
+    {% if activity.forum is not null %}
+        <div class="position-relative">
+            <dt>{{ __('Forum') }}</dt>
+            <dd>
+                {% if app.user.isValid %}
+                    <a class="stretched-link text-decoration-none d-inline-flex align-items-center gap-1" href="/profile/{{ user_id }}/activity">
+                        <span class="visually-hidden">{{ __('Forum') }} </span>{{ activity.forum|format_number }}
+                        {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}
+                    </a>
+                {% else %}
+                    {{ activity.forum|format_number }}
+                {% endif %}
+            </dd>
+        </div>
+    {% endif %}
+    {% if activity.guestbook is not null %}
+        <div class="position-relative">
+            <dt>{{ __('Guestbook') }}</dt>
+            <dd>
+                {% if app.user.isValid %}
+                    <a class="stretched-link text-decoration-none d-inline-flex align-items-center gap-1" href="/profile/{{ user_id }}/activity/comments">
+                        <span class="visually-hidden">{{ __('Guestbook') }} </span>{{ activity.guestbook|format_number }}
+                        {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}
+                    </a>
+                {% else %}
+                    {{ activity.guestbook|format_number }}
+                {% endif %}
+            </dd>
+        </div>
+    {% endif %}
     <div><dt>{{ __('Comments') }}</dt><dd>{{ activity.comments|format_number }}</dd></div>
 </dl>

@@ -8,15 +8,18 @@ use Johncms\View\Profile\AccountRow;
 
 final readonly class AccountDTO
 {
-    /** @param list<AccountRow> $extraRows */
+    /**
+     * @param list<AccountRow> $extraRows
+     * @param array{forum: ?int, guestbook: ?int, comments: int} $activity
+     */
     public function __construct(
         public int $userId,
+        public string $name,
+        public string $registered,
+        public array $activity,
         public array $extraRows,
         public int $guestbookCount,
-        public int $dialogs,
         public int $newMessages,
-        public int $files,
-        public int $blocked,
     ) {
     }
 }

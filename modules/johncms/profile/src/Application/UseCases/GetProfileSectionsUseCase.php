@@ -35,16 +35,15 @@ final readonly class GetProfileSectionsUseCase
 
     public function execute(User $owner): ProfileSectionsDTO
     {
-        $url = '/profile/' . $owner->id;
         $counts = $this->statistics->visibleActivity($owner);
 
         $sections = [
             new ProfileSection(
                 title: __('Statistic'),
                 icon: 'chart-column',
-                url: $url . '/statistics/',
+                url: '',
                 previewTemplate: '@profile/public/components/statistics-preview.twig',
-                previewData: ['activity' => $counts],
+                previewData: ['activity' => $counts, 'user_id' => $owner->id],
             ),
         ];
         foreach ($this->sectionProviders as $provider) {

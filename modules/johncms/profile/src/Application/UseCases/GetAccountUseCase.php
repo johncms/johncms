@@ -5,9 +5,9 @@ declare(strict_types=1);
 namespace Johncms\Modules\Profile\Application\UseCases;
 
 use Johncms\Auth\CurrentUser;
-use Johncms\Modules\Mail\Domain\Repository\BlocklistRepositoryInterface;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Profile\Application\DTO\AccountDTO;
+use Johncms\Utils\DateFormatterInterface;
 use Johncms\View\Profile\AccountRowProviderInterface;
 
 final readonly class GetAccountUseCase
@@ -15,15 +15,16 @@ final readonly class GetAccountUseCase
     /** @param iterable<AccountRowProviderInterface> $accountRowProviders */
     public function __construct(
         private iterable $accountRowProviders,
-        private BlocklistRepositoryInterface $blocklist,
         private CurrentUser $currentUser,
         private DialogRepositoryInterface $dialogs,
+        private GetProfileStatisticsUseCase $statistics,
+        private DateFormatterInterface $dateFormatter,
     ) {
     }
 
     public function execute(): AccountDTO
     {
-        $userId = $this->currentUser->id();
+        $user = $this->currentUser->user();
 
         $extraRows = [];
         foreach ($this->accountRowProviders as $provider) {
@@ -33,16 +34,14 @@ final readonly class GetAccountUseCase
             }
         }
 
-        $counts = $this->dialogs->counts($userId);
-
         return new AccountDTO(
-            userId: $userId,
+            userId: $user->id,
+            name: $user->name,
+            registered: $this->dateFormatter->day($user->datereg),
+            activity: $this->statistics->visibleActivity($user),
             extraRows: $extraRows,
-            guestbookCount: $this->currentUser->user()->comm_count,
-            dialogs: $counts['dialogs'],
-            newMessages: $counts['unread'],
-            files: $counts['files'],
-            blocked: $this->blocklist->count($userId),
+            guestbookCount: $user->comm_count,
+            newMessages: $this->dialogs->unreadCount($user->id),
         );
     }
 }

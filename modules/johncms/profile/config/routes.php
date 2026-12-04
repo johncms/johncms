@@ -16,7 +16,6 @@ use Johncms\Modules\Profile\Application\Controllers\ResetSettingsController;
 use Johncms\Modules\Profile\Application\Controllers\LinkedAccountsController;
 use Johncms\Modules\Profile\Application\Controllers\SessionsController;
 use Johncms\Modules\Profile\Application\Controllers\SettingsController;
-use Johncms\Modules\Profile\Application\Controllers\StatisticsController;
 use Johncms\Modules\Profile\Application\Middlewares\AuthorizedUserMiddleware;
 use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Router\RouteCollection;
@@ -41,7 +40,6 @@ return static function (RouteCollection $router): void {
         $r->post('/profile/settings/forum/reset', [SettingsController::class, 'resetForum'])->name('profile.settings.forum.reset');
         $r->get('/profile/settings/mail', [SettingsController::class, 'mail'])->name('profile.settings.mail');
         $r->post('/profile/settings/mail', [SettingsController::class, 'saveMail'])->name('profile.settings.mail.save');
-        $r->get('/profile/{id:number}/statistics', StatisticsController::class)->name('profile.statistics');
         $r->get('/profile/{id:number}/ip-history', IpHistoryController::class)->name('profile.ip-history');
         $r->get('/profile/{id:number}/password', [ChangePasswordController::class, 'form'])->name('profile.password');
         $r->post('/profile/{id:number}/password', [ChangePasswordController::class, 'change'])->name('profile.password.change');
