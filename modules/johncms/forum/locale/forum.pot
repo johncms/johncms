@@ -528,7 +528,7 @@ msgid "Unread"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:48
-#: modules/johncms/forum/templates/public/index.twig:44
+#: modules/johncms/forum/templates/public/index.twig:47
 #: modules/johncms/forum/templates/public/section.twig:46
 #: modules/johncms/forum/templates/public/topics.twig:64
 msgid "Who in Forum"
@@ -1101,7 +1101,7 @@ msgid "Settings"
 msgstr ""
 
 #: modules/johncms/forum/templates/admin/index.twig:35
-#: modules/johncms/forum/templates/public/index.twig:24
+#: modules/johncms/forum/templates/public/index.twig:27
 msgid "Files"
 msgstr ""
 
@@ -1114,7 +1114,7 @@ msgid "Hidden topics"
 msgstr ""
 
 #: modules/johncms/forum/templates/admin/index.twig:46
-#: modules/johncms/forum/templates/public/index.twig:36
+#: modules/johncms/forum/templates/public/index.twig:39
 msgid "The forum has no sections yet"
 msgstr ""
 
@@ -1669,6 +1669,10 @@ msgstr ""
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:54
 msgid "Filter"
+msgstr ""
+
+#: modules/johncms/forum/templates/public/index.twig:17
+msgid "Ask questions, share your experience, and join the discussions."
 msgstr ""
 
 #: modules/johncms/forum/templates/public/move-topic.twig:26

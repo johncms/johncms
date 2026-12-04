@@ -2072,3 +2072,6 @@ msgstr "Показывать на главной странице"
 
 msgid "The latest forum topics in a block of the home page."
 msgstr "Последние темы форума в блоке на главной странице."
+
+msgid "Ask questions, share your experience, and join the discussions."
+msgstr "Задавайте вопросы, делитесь опытом и участвуйте в обсуждениях."

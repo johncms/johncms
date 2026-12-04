@@ -12,7 +12,10 @@
 {% block content_class %}site-content--contained{% endblock %}
 
 {% block page_subtitle %}
-    {% include '@forum/public/components/stat.twig' with {totals: totals} only %}
+    {% include '@forum/public/components/stat.twig' with {
+        totals: totals,
+        summary: __('Ask questions, share your experience, and join the discussions.'),
+    } only %}
 {% endblock %}
 
 {% block content %}
