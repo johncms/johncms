@@ -19,6 +19,7 @@ automatically; `CLAUDE.md` is a symlink to it for Claude Code.
 | `pagination.md` | paginated lists, page titles / meta description |
 | `caching.md` | caching values, cache tags and invalidation |
 | `migrations.md` | changing the database schema, moving data, writing a migration |
+| `comments.md` | comments of the core on a module's objects, who may read them, mentions |
 | `content-pipeline.md` | rendering a user's text: media embeds, smilies, adding a step |
 | `images.md` | processing pictures: resizing, thumbnails, cached previews |
 | `storage.md` | storing files: disks, the file registry, public and private disks |
