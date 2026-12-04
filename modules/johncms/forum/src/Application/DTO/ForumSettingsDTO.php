@@ -8,6 +8,8 @@ final readonly class ForumSettingsDTO
 {
     public const int DEFAULT_MAX_FILES = 5;
     public const int MAX_FILES_LIMIT = 20;
+    public const int DEFAULT_HOMEPAGE_QUANTITY = 5;
+    public const int MAX_HOMEPAGE_QUANTITY = 20;
 
     public function __construct(
         public bool $fileCounters,
@@ -19,6 +21,8 @@ final readonly class ForumSettingsDTO
         public string $sectionDescription,
         public string $forumKeywords,
         public string $forumDescription,
+        public int $homepageQuantity = self::DEFAULT_HOMEPAGE_QUANTITY,
+        public bool $homepageShow = true,
     ) {
     }
 
@@ -38,12 +42,19 @@ final readonly class ForumSettingsDTO
             sectionDescription: (string) ($settings['section_description'] ?? ''),
             forumKeywords: (string) ($settings['forum_keywords'] ?? ''),
             forumDescription: (string) ($settings['forum_description'] ?? ''),
+            homepageQuantity: self::clampHomepageQuantity((int) ($settings['homepage_quantity'] ?? self::DEFAULT_HOMEPAGE_QUANTITY)),
+            homepageShow: (bool) ($settings['homepage_show'] ?? true),
         );
     }
 
     public static function clampMaxFiles(int $value): int
     {
         return max(1, min(self::MAX_FILES_LIMIT, $value));
+    }
+
+    public static function clampHomepageQuantity(int $value): int
+    {
+        return max(1, min(self::MAX_HOMEPAGE_QUANTITY, $value));
     }
 
     /**
@@ -60,6 +71,8 @@ final readonly class ForumSettingsDTO
             'section_description' => $this->sectionDescription,
             'forum_keywords'      => $this->forumKeywords,
             'forum_description'   => $this->forumDescription,
+            'homepage_quantity'   => $this->homepageQuantity,
+            'homepage_show'       => $this->homepageShow,
         ];
     }
 }

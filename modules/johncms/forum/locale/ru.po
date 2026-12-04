@@ -2063,3 +2063,12 @@ msgstr "Сообщение восстановлено"
 
 msgid "The topic is restored"
 msgstr "Тема восстановлена"
+
+msgid "Number of topics"
+msgstr "Количество тем"
+
+msgid "Show on home page"
+msgstr "Показывать на главной странице"
+
+msgid "The latest forum topics in a block of the home page."
+msgstr "Последние темы форума в блоке на главной странице."

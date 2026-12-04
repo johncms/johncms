@@ -531,6 +531,9 @@
       'The file is deleted' => 'Файл удалён',
       'The post is restored' => 'Сообщение восстановлено',
       'The topic is restored' => 'Тема восстановлена',
+      'Number of topics' => 'Количество тем',
+      'Show on home page' => 'Показывать на главной странице',
+      'The latest forum topics in a block of the home page.' => 'Последние темы форума в блоке на главной странице.',
     ),
   ),
 );

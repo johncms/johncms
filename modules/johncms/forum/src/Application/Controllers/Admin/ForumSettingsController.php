@@ -41,6 +41,8 @@ final readonly class ForumSettingsController
             sectionDescription: trim($request->body('section_description', '')),
             forumKeywords: trim($request->body('forum_keywords', '')),
             forumDescription: trim($request->body('forum_description', '')),
+            homepageQuantity: ForumSettingsDTO::clampHomepageQuantity($request->bodyInt('homepage_quantity', ForumSettingsDTO::DEFAULT_HOMEPAGE_QUANTITY)),
+            homepageShow: $request->hasBody('homepage_show'),
         );
 
         try {
@@ -60,15 +62,16 @@ final readonly class ForumSettingsController
         $this->navChain->add($title);
 
         return new ViewResponse('@forum/admin/settings.twig', [
-            'title'           => $title,
-            'page_title'      => $title,
-            'module_menu'     => ['forum' => true],
-            'settings'        => ForumSettingsDTO::fromArray($this->configRepository->getSettings()),
-            'max_files_limit' => ForumSettingsDTO::MAX_FILES_LIMIT,
-            'form_action'     => self::URL,
-            'list_url'        => '/admin/forum',
-            'error_message'   => $errorMessage,
-            'success_message' => (string) $this->session->getFlash('success_message'),
+            'title'                 => $title,
+            'page_title'            => $title,
+            'module_menu'           => ['forum' => true],
+            'settings'              => ForumSettingsDTO::fromArray($this->configRepository->getSettings()),
+            'max_files_limit'       => ForumSettingsDTO::MAX_FILES_LIMIT,
+            'max_homepage_quantity' => ForumSettingsDTO::MAX_HOMEPAGE_QUANTITY,
+            'form_action'           => self::URL,
+            'list_url'              => '/admin/forum',
+            'error_message'         => $errorMessage,
+            'success_message'       => (string) $this->session->getFlash('success_message'),
         ]);
     }
 }

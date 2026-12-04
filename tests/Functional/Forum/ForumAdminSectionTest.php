@@ -67,6 +67,8 @@ final class ForumAdminSectionTest extends FunctionalTestCase
                 'forum_keywords'      => 'forum, talk',
                 'section_description' => 'About #name#',
                 'topic_keywords'      => '#name#, topic',
+                'homepage_quantity'   => 8,
+                'homepage_show'       => false,
             ]]],
             fn (): string => (string) $this->handleRequest('/admin/forum/settings', cookies: $this->actingAs($owner))->getContent(),
         );
@@ -75,6 +77,8 @@ final class ForumAdminSectionTest extends FunctionalTestCase
         self::assertStringContainsString('>forum, talk</textarea>', $body);
         self::assertStringContainsString('>About #name#</textarea>', $body);
         self::assertStringContainsString('>#name#, topic</textarea>', $body);
+        self::assertMatchesRegularExpression('~id="forum-homepage_quantity"\s+min="1" max="20" value="8"~', $body);
+        self::assertStringContainsString('id="forum-homepage_show">', $body);
     }
 
     public function testTheOwnerOfTheSiteOpensTheSettings(): void
@@ -87,6 +91,7 @@ final class ForumAdminSectionTest extends FunctionalTestCase
         $response = $this->handleRequest('/admin/forum/settings', cookies: $this->actingAs($owner));
 
         self::assertSame(Response::HTTP_OK, $response->getStatusCode());
+        self::assertStringContainsString('id="forum-homepage_show" checked', (string) $response->getContent());
     }
 
     /**

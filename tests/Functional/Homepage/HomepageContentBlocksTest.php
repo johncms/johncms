@@ -58,7 +58,10 @@ final class HomepageContentBlocksTest extends FunctionalTestCase
         Fixture::insert('forum_topic', ['section_id' => $section, 'name' => 'Deleted', 'deleted' => 1, 'post_count' => 3, 'last_post_date' => time()]);
         Fixture::insert('forum_topic', ['section_id' => 999999, 'name' => 'Orphan', 'post_count' => 3, 'last_post_date' => time()]);
 
-        $page = $this->page();
+        $page = $this->withConfig(
+            ['forum' => ['settings' => ['homepage_show' => true, 'homepage_quantity' => 5]]],
+            fn (): HTMLDocument => $this->page(),
+        );
         $titles = [];
         foreach ($page->querySelectorAll('#home-forum h3 a') as $link) {
             $titles[] = $link->textContent;
@@ -66,6 +69,18 @@ final class HomepageContentBlocksTest extends FunctionalTestCase
         }
         self::assertSame(['Topic 1', 'Topic 2', 'Topic 3', 'Topic 4', 'Topic 5'], $titles);
         self::assertNull($page->querySelector('#home-forum .site-empty-state'));
+
+        $page = $this->withConfig(
+            ['forum' => ['settings' => ['homepage_show' => true, 'homepage_quantity' => 2]]],
+            fn (): HTMLDocument => $this->page(),
+        );
+        $links = $page->querySelectorAll('#home-forum h3 a');
+        self::assertCount(2, $links);
+        self::assertSame('Topic 1', $links->item(0)?->textContent);
+        self::assertSame('Topic 2', $links->item(1)?->textContent);
+
+        $page = $this->withConfig(['forum' => ['settings' => ['homepage_show' => false]]], fn (): HTMLDocument => $this->page());
+        self::assertNull($page->querySelector('#home-forum'));
     }
 
     public function testOnlineShowsPublicNamesWithoutPrivateSessionFieldsOrForbiddenProfileLinks(): void

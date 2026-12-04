@@ -6,6 +6,7 @@ namespace Johncms\Modules\Forum\Application\Homepage;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
+use Johncms\Modules\Forum\Application\DTO\ForumSettingsDTO;
 use Johncms\Users\ProfileLinksInterface;
 use Johncms\Modules\Forum\Application\Services\ForumSectionPathService;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
@@ -32,7 +33,7 @@ final readonly class LatestTopicsBlockProvider implements HomepageBlockProviderI
 
     public function homepageBlocks(): iterable
     {
-        if (! $this->accessChecker->allows(ForumPermissions::VIEW)) {
+        if (! config('forum.settings.homepage_show', true) || ! $this->accessChecker->allows(ForumPermissions::VIEW)) {
             return;
         }
 
@@ -40,8 +41,9 @@ final readonly class LatestTopicsBlockProvider implements HomepageBlockProviderI
         $newestFirst = $this->userSettings->newestFirst();
         $withHidden = $this->accessChecker->allows(ForumPermissions::DELETED_VIEW);
         $perPage = max(1, (int) $this->currentUser->user()->config->kmess);
+        $quantity = ForumSettingsDTO::clampHomepageQuantity((int) config('forum.settings.homepage_quantity', ForumSettingsDTO::DEFAULT_HOMEPAGE_QUANTITY));
         $items = [];
-        foreach ($this->topics->getLatest(5, onlyPublished: true, readerId: $readerId) as $topic) {
+        foreach ($this->topics->getLatest(limit: $quantity, onlyPublished: true, readerId: $readerId) as $topic) {
             $visiblePosts = (int) ($withHidden ? $topic['mod_post_count'] : $topic['post_count']);
             $page = $newestFirst ? 1 : (int) ceil($visiblePosts / $perPage);
             $url = $this->paths->getTopicUrlById((int) $topic['id'], $page);
