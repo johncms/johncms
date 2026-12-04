@@ -35,12 +35,46 @@
 // under the sticky header and under the picture opened in the popup.
 .ck.ck-balloon-panel.ck-powered-by-balloon { z-index: 1000; }
 
-// The suggestions after "@": they open in a balloon of the editor, outside the field.
+// The suggestions after "@": they open in a balloon of the editor, outside the field. The rows
+// sit inside the balloon with a margin and round corners; the row picked, by the keys or under the
+// pointer, is tinted with the accent instead of the focus frame of CKEditor, which looked like a field.
+.ck.ck-mentions {
+  --ck-mention-list-max-height: 20rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: .25rem;
+
+  > .ck-list__item { padding: 0; }
+
+  > .ck-list__item > .ck-button.ck-list-item-button {
+    &, &:focus, &:hover, &.ck-on {
+      min-block-size: 0;
+      padding: .25rem .5rem;
+      border: 0;
+      border-radius: .375rem;
+      box-shadow: none;
+      outline: none;
+      background: transparent;
+      color: var(--fg);
+    }
+
+    &:hover { background: var(--bg-elev-2); }
+  }
+
+  > .ck-list__item.ck-mentions__item_focused > .ck-button.ck-list-item-button {
+    &, &:hover { background: color-mix(in oklab, var(--accent) 14%, transparent); }
+
+    .site-mention-item__login { color: var(--accent); opacity: 1; }
+  }
+}
+
 .ck.ck-mentions .site-mention-item {
   display: flex;
   align-items: center;
   gap: .5rem;
-  min-inline-size: 14rem;
+  min-inline-size: 15rem;
 
   &__avatar {
     flex: none;
@@ -50,10 +84,12 @@
     block-size: 1.5rem;
     border-radius: 50%;
     object-fit: cover;
-    background: var(--bg-elev-2);
+    background: color-mix(in oklab, var(--accent) 16%, var(--bg-elev-1, transparent));
+    color: var(--accent);
     font-size: .75rem;
+    font-weight: 600;
   }
 
-  &__name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  &__login { margin-inline-start: auto; opacity: .7; }
+  &__name { min-inline-size: 0; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  &__login { margin-inline-start: auto; padding-inline-start: .75rem; color: var(--fg-muted); font-size: .875em; }
 }
