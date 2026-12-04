@@ -54,7 +54,7 @@ final readonly class UserSmiliesController
         $this->navChain->add(__('Smiles'), '/help/smilies/');
         $this->navChain->add($title);
 
-        $pagination = $this->paginationFactory->create($this->userSmilies->count($cat));
+        $pagination = $this->paginationFactory->create(total: $this->userSmilies->count($cat), perPage: 32);
 
         $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
         if ($redirectUrl !== null) {
