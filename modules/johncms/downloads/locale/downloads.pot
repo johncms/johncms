@@ -296,7 +296,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:118
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:119
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:16
-#: modules/johncms/downloads/templates/public/index.twig:47
+#: modules/johncms/downloads/templates/public/index.twig:28
 msgid "Upload File"
 msgstr ""
 
@@ -828,7 +828,7 @@ msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:15
 #: modules/johncms/downloads/templates/public/favorites.twig:18
-#: modules/johncms/downloads/templates/public/index.twig:75
+#: modules/johncms/downloads/templates/public/index.twig:79
 #: modules/johncms/downloads/templates/public/new-files.twig:25
 #: modules/johncms/downloads/templates/public/scan-dir.twig:29
 #: modules/johncms/downloads/templates/public/top-files.twig:18
@@ -957,7 +957,7 @@ msgid "Online"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:20
-#: modules/johncms/downloads/templates/public/index.twig:32
+#: modules/johncms/downloads/templates/public/index.twig:48
 msgid "%d file"
 msgid_plural "%d files"
 msgstr[0] ""
@@ -1015,49 +1015,53 @@ msgstr ""
 msgid "Choose screenshot"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/index.twig:30
+#: modules/johncms/downloads/templates/public/index.twig:39
+msgid "Browse the catalogue and download the files you need."
+msgstr ""
+
+#: modules/johncms/downloads/templates/public/index.twig:46
 msgid "%d subsection"
 msgid_plural "%d subsections"
 msgstr[0] ""
 
-#: modules/johncms/downloads/templates/public/index.twig:30
+#: modules/johncms/downloads/templates/public/index.twig:46
 msgid "%d section"
 msgid_plural "%d sections"
 msgstr[0] ""
 
-#: modules/johncms/downloads/templates/public/index.twig:60
+#: modules/johncms/downloads/templates/public/index.twig:64
 msgid "Subsections"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/index.twig:60
+#: modules/johncms/downloads/templates/public/index.twig:64
 msgid "Sections"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/index.twig:80
+#: modules/johncms/downloads/templates/public/index.twig:84
 msgid "Sorting"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/index.twig:87
+#: modules/johncms/downloads/templates/public/index.twig:91
 msgid "ascending"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/index.twig:87
+#: modules/johncms/downloads/templates/public/index.twig:91
 msgid "descending"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/index.twig:88
+#: modules/johncms/downloads/templates/public/index.twig:92
 msgid "Sort in descending order"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/index.twig:88
+#: modules/johncms/downloads/templates/public/index.twig:92
 msgid "Sort in ascending order"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/index.twig:99
+#: modules/johncms/downloads/templates/public/index.twig:103
 msgid "The section is empty"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/index.twig:99
+#: modules/johncms/downloads/templates/public/index.twig:103
 msgid "Files of the section will appear here."
 msgstr ""
 

@@ -1411,3 +1411,6 @@ msgstr "Комментариев пока нет"
 
 msgid "The comments on the files will appear here."
 msgstr "Здесь появятся комментарии к файлам."
+
+msgid "Browse the catalogue and download the files you need."
+msgstr "Просматривайте каталог и скачивайте нужные файлы."

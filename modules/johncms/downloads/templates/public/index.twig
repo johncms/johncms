@@ -35,7 +35,11 @@
 
 {% block page_subtitle %}
     <p class="site-page-heading__subtitle">
-        {% if summary %}<span>{{ summary }}</span>{% endif %}
+        {% if not id %}
+            <span>{{ __('Browse the catalogue and download the files you need.') }}</span>
+        {% elseif summary %}
+            <span>{{ summary }}</span>
+        {% endif %}
         <span class="site-page-stat">
             <span class="site-page-stat__dot" aria-hidden="true"></span>
             {% if stat.sections > 0 %}
