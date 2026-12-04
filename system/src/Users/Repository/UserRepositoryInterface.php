@@ -33,4 +33,12 @@ interface UserRepositoryInterface
      * The account with exactly this nickname. Nicknames are unique.
      */
     public function findByName(string $name): ?User;
+
+    /**
+     * The accounts holding these login names (users.name_lat); a name nobody holds is skipped.
+     *
+     * @param list<string> $namesLat
+     * @return list<User>
+     */
+    public function findManyByNameLat(array $namesLat): array;
 }

@@ -37,6 +37,18 @@ class EloquentUserRepository implements UserRepositoryInterface
         return User::query()->where('name_lat', '=', $nameLat)->first();
     }
 
+    public function findManyByNameLat(array $namesLat): array
+    {
+        if ($namesLat === []) {
+            return [];
+        }
+
+        /** @var list<User> $users */
+        $users = User::query()->whereIn('name_lat', $namesLat)->get()->values()->all();
+
+        return $users;
+    }
+
     public function findByName(string $name): ?User
     {
         return User::query()->where('name', '=', $name)->first();

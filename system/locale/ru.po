@@ -1840,3 +1840,21 @@ msgstr "Удалена"
 
 msgid "The site is already installed, so the installer is not needed. Delete the public/install/ directory; it comes back with every update unpacked over the site."
 msgstr "Сайт уже установлен, установщик больше не нужен. Удалите папку public/install/: она появляется снова при каждом обновлении, распакованном поверх сайта."
+
+msgid "Mentions"
+msgstr "Упоминания"
+
+msgid "You were mentioned"
+msgstr "Вас упомянули"
+
+msgid "<b>%s</b> mentioned you: %s"
+msgstr "<b>%s</b> упомянул(а) вас: %s"
+
+msgid "Mention people without the hourly limit and the account age limit"
+msgstr "Упоминать пользователей без часового лимита и ограничения для новых аккаунтов"
+
+msgid "You can mention at most %d user in one message."
+msgid_plural "You can mention at most %d users in one message."
+msgstr[0] "В одном сообщении можно упомянуть не больше %d пользователя."
+msgstr[1] "В одном сообщении можно упомянуть не больше %d пользователей."
+msgstr[2] "В одном сообщении можно упомянуть не больше %d пользователей."

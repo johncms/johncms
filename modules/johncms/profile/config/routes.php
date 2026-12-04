@@ -10,6 +10,7 @@ use Johncms\Modules\Profile\Application\Controllers\ChangePasswordController;
 use Johncms\Modules\Profile\Application\Controllers\EditProfileController;
 use Johncms\Modules\Profile\Application\Controllers\IpHistoryController;
 use Johncms\Modules\Profile\Application\Controllers\KarmaController;
+use Johncms\Modules\Profile\Application\Controllers\MentionProfileController;
 use Johncms\Modules\Profile\Application\Controllers\PhotoController;
 use Johncms\Modules\Profile\Application\Controllers\ProfileController;
 use Johncms\Modules\Profile\Application\Controllers\ResetSettingsController;
@@ -77,6 +78,8 @@ return static function (RouteCollection $router): void {
         $r->post('/profile/{id:number}/bans/{banId:number}/delete', [BanController::class, 'delete'])->name('profile.bans.delete.confirm')
             ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->get('/profile/{id:number}', ProfileController::class)->name('profile.view');
+        // The link of a mention: the login as written in the text.
+        $r->get('/profile/@{login:slug}', MentionProfileController::class)->name('profile.mention');
     });
     $profileGroup->addMiddleware(AuthorizedUserMiddleware::class);
 };

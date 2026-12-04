@@ -536,6 +536,17 @@ The number is shown so that support for the old scheme is not removed while it i
       'Installer directory' => 'Папка установщика',
       'Removed' => 'Удалена',
       'The site is already installed, so the installer is not needed. Delete the public/install/ directory; it comes back with every update unpacked over the site.' => 'Сайт уже установлен, установщик больше не нужен. Удалите папку public/install/: она появляется снова при каждом обновлении, распакованном поверх сайта.',
+      'Mentions' => 'Упоминания',
+      'You were mentioned' => 'Вас упомянули',
+      '<b>%s</b> mentioned you: %s' => '<b>%s</b> упомянул(а) вас: %s',
+      'Mention people without the hourly limit and the account age limit' => 'Упоминать пользователей без часового лимита и ограничения для новых аккаунтов',
+      'You can mention at most %d user in one message.' => 
+      array (
+        0 => 'В одном сообщении можно упомянуть не больше %d пользователя.',
+        1 => 'В одном сообщении можно упомянуть не больше %d пользователей.',
+        2 => 'В одном сообщении можно упомянуть не больше %d пользователей.',
+        3 => '',
+      ),
     ),
   ),
 );

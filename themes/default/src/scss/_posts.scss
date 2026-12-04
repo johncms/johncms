@@ -367,3 +367,17 @@
     margin-bottom: 0;
   }
 }
+
+// A mention of a member in a text (@login), set apart from the prose: a link to their profile
+// for a member, plain marked text for a guest.
+.site-mention {
+  padding-inline: .125rem;
+  border-radius: .25rem;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:is(a):hover { color: var(--accent-hover); text-decoration: underline; }
+}

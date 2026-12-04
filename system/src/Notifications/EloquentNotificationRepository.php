@@ -29,4 +29,22 @@ final readonly class EloquentNotificationRepository implements NotificationRepos
                 ->delete();
         }
     }
+
+    public function unreadRecipientsOfThread(string $module, string $thread, array $userIds): array
+    {
+        if ($userIds === []) {
+            return [];
+        }
+
+        return Notification::query()
+            ->withoutGlobalScope('access')
+            ->where('module', $module)
+            ->whereIn('user_id', $userIds)
+            ->whereNull('read_at')
+            ->where('fields->thread', $thread)
+            ->distinct()
+            ->pluck('user_id')
+            ->map(static fn (mixed $id): int => (int) $id)
+            ->all();
+    }
 }

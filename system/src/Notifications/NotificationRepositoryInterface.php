@@ -21,4 +21,13 @@ interface NotificationRepositoryInterface
      * @param list<int> $entityIds
      */
     public function deleteForEntities(string $module, string $eventType, array $entityIds): void;
+
+    /**
+     * Who of these users still has an unread notification of the module about this discussion
+     * (the "thread" field of its event).
+     *
+     * @param list<int> $userIds
+     * @return list<int>
+     */
+    public function unreadRecipientsOfThread(string $module, string $thread, array $userIds): array;
 }

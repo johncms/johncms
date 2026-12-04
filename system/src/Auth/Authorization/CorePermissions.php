@@ -84,6 +84,9 @@ final class CorePermissions implements PermissionProviderInterface
     /** Reply to, edit and delete the comments the modules keep in the shared engine. */
     public const COMMENTS_MODERATE = 'system.comments.moderate';
 
+    /** Mention people without the hourly limit and the age of the account asked of members. */
+    public const MENTIONS_UNLIMITED = 'system.mentions.unlimited';
+
     /**
      * Install, update, switch off and remove modules.
      *
@@ -157,6 +160,13 @@ final class CorePermissions implements PermissionProviderInterface
                 d__('system', 'Moderate the comments of the modules'),
                 $systemGroup,
                 [SystemRole::SuperModerator->value, SystemRole::Admin->value]
+            ),
+            new PermissionDefinition(
+                self::MENTIONS_UNLIMITED,
+                self::SYSTEM_GROUP,
+                d__('system', 'Mention people without the hourly limit and the account age limit'),
+                $systemGroup,
+                $staff
             ),
             // No default roles: whoever holds this can put arbitrary code on the site.
             new PermissionDefinition(

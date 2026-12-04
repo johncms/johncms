@@ -41,6 +41,11 @@ final class FakeUserRepository implements UserRepositoryInterface
         return array_find($this->users, static fn (User $user): bool => $user->name_lat === $nameLat);
     }
 
+    public function findManyByNameLat(array $namesLat): array
+    {
+        return array_values(array_filter($this->users, static fn (User $user): bool => in_array($user->name_lat, $namesLat, true)));
+    }
+
     public function findByName(string $name): ?User
     {
         return array_find($this->users, static fn (User $user): bool => $user->name === $name);

@@ -46,6 +46,24 @@ return [
             ],
         ],
     ],
+    // Somebody wrote @login of the recipient. The fields are plain text and escaped here.
+    'mentions' => [
+        'name'   => d__('system', 'Mentions'),
+        'events' => array_fill_keys(
+            ['forum_post', 'comment', 'guestbook'],
+            [
+                'name'    => d__('system', 'You were mentioned'),
+                'message' => static function (array $fields = []): string {
+                    $escape = static fn(string $key): string => htmlspecialchars((string) ($fields[$key] ?? ''), ENT_QUOTES, 'UTF-8');
+
+                    return '<a href="' . $escape('url') . '">'
+                        . sprintf(d__('system', '<b>%s</b> mentioned you: %s'), $escape('user_name'), $escape('place_title'))
+                        . '</a>'
+                        . ($escape('message') === '' ? '' : '<div class="text-muted small mt-1">' . $escape('message') . '</div>');
+                },
+            ],
+        ),
+    ],
     // The fields of an answer are stored as plain text and escaped here.
     'guestbook' => [
         'name'   => d__('system', 'Guestbook'),

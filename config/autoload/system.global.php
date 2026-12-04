@@ -13,6 +13,15 @@ return [
             'dayto'   => 22,
         ],
         'clean_time'              => 0,
+        // @login in posts and comments. Zero switches a limit off: max_per_text is how many
+        // people one text may mention (more is a form error), per_hour how many notifications
+        // one author may cause in an hour, min_account_age_hours how old an account has to be
+        // before its mentions tell anybody.
+        'mentions'                => [
+            'max_per_text'          => 5,
+            'per_hour'              => 30,
+            'min_account_age_hours' => 24,
+        ],
         // What happens to a picture uploaded into the text editor. `max_width` / `max_height`
         // are the bounds it is scaled down to fit in, zero leaving a side unconstrained;
         // `convert` is 'original', 'jpeg' or 'webp'.

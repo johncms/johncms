@@ -33,34 +33,47 @@ msgid "<b>%s</b> answered your comment: %s"
 msgstr ""
 
 #: config/notifications.global.php:51
+msgid "Mentions"
+msgstr ""
+
+#: config/notifications.global.php:55
+msgid "You were mentioned"
+msgstr ""
+
+#: config/notifications.global.php:60
+#, php-format
+msgid "<b>%s</b> mentioned you: %s"
+msgstr ""
+
+#: config/notifications.global.php:69
 #: config/places.global.php:18
 #: system/src/Users/Bans/BanKind.php:35
 msgid "Guestbook"
 msgstr ""
 
-#: config/notifications.global.php:54
+#: config/notifications.global.php:72
 msgid "An answer to your message in the guestbook"
 msgstr ""
 
-#: config/notifications.global.php:58
+#: config/notifications.global.php:76
 #, php-format
 msgid "<b>%s</b> answered your message in the guestbook"
 msgstr ""
 
-#: config/notifications.global.php:59
+#: config/notifications.global.php:77
 #, php-format
 msgid "<b>%s</b> answered your message in the admin club"
 msgstr ""
 
-#: config/notifications.global.php:68
+#: config/notifications.global.php:86
 msgid "Karma"
 msgstr ""
 
-#: config/notifications.global.php:71
+#: config/notifications.global.php:89
 msgid "New vote in karma"
 msgstr ""
 
-#: config/notifications.global.php:72
+#: config/notifications.global.php:90
 msgid "User <b>#user_name#</b> voted in <a href=\"#karma_url#\">your karma</a>."
 msgstr ""
 
@@ -73,7 +86,7 @@ msgid "Watching the photo album"
 msgstr ""
 
 #: config/places.global.php:14
-#: system/src/Auth/Authorization/CorePermissions.php:100
+#: system/src/Auth/Authorization/CorePermissions.php:103
 msgid "Users"
 msgstr ""
 
@@ -176,96 +189,100 @@ msgstr ""
 msgid "Back"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:98
+#: system/src/Auth/Authorization/CorePermissions.php:101
 msgid "Admin panel"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:99
+#: system/src/Auth/Authorization/CorePermissions.php:102
 #: system/src/Users/Bans/BanManager.php:84
 msgid "System"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:116
+#: system/src/Auth/Authorization/CorePermissions.php:119
 msgid "Access the admin panel"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:123
+#: system/src/Auth/Authorization/CorePermissions.php:126
 msgid "Change system settings"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:129
+#: system/src/Auth/Authorization/CorePermissions.php:132
 msgid "Manage roles and permissions"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:136
+#: system/src/Auth/Authorization/CorePermissions.php:139
 msgid "See error details and the developer panel"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:143
+#: system/src/Auth/Authorization/CorePermissions.php:146
 msgid "Post without waiting out the full antiflood delay"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:150
+#: system/src/Auth/Authorization/CorePermissions.php:153
 msgid "Use the smilies kept for the staff"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:157
+#: system/src/Auth/Authorization/CorePermissions.php:160
 msgid "Moderate the comments of the modules"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:165
+#: system/src/Auth/Authorization/CorePermissions.php:167
+msgid "Mention people without the hourly limit and the account age limit"
+msgstr ""
+
+#: system/src/Auth/Authorization/CorePermissions.php:175
 msgid "Install and remove modules"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:171
+#: system/src/Auth/Authorization/CorePermissions.php:181
 msgid "See where a visitor is on the site and where they came from"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:178
+#: system/src/Auth/Authorization/CorePermissions.php:188
 msgid "Browse the site as another user"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:185
+#: system/src/Auth/Authorization/CorePermissions.php:195
 msgid "Open an account awaiting confirmation"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:192
+#: system/src/Auth/Authorization/CorePermissions.php:202
 msgid "Edit the profile of another account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:199
+#: system/src/Auth/Authorization/CorePermissions.php:209
 msgid "Change the password of another account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:206
+#: system/src/Auth/Authorization/CorePermissions.php:216
 msgid "Reset the settings of another account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:213
+#: system/src/Auth/Authorization/CorePermissions.php:223
 msgid "Read the notes the staff keep about an account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:220
+#: system/src/Auth/Authorization/CorePermissions.php:230
 msgid "Read the e-mail address of an account that hides it"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:227
+#: system/src/Auth/Authorization/CorePermissions.php:237
 msgid "Ban from the site, private messages, comments and the guestbook"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:234
+#: system/src/Auth/Authorization/CorePermissions.php:244
 msgid "Ban from the forum"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:241
+#: system/src/Auth/Authorization/CorePermissions.php:251
 msgid "Ban from the library"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:248
+#: system/src/Auth/Authorization/CorePermissions.php:258
 msgid "Ban without an end date and lift a ban"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:255
+#: system/src/Auth/Authorization/CorePermissions.php:265
 msgid "Delete the record of a ban"
 msgstr ""
 
@@ -1115,6 +1132,12 @@ msgstr ""
 #, php-format
 msgid "The file is larger than %d KB"
 msgstr ""
+
+#: system/src/Mentions/MentionGuard.php:32
+#, php-format
+msgid "You can mention at most %d user in one message."
+msgid_plural "You can mention at most %d users in one message."
+msgstr[0] ""
 
 #: system/src/NavChain.php:76
 #: themes/default/templates/admin/pages/errors/403.twig:21

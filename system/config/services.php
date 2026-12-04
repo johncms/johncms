@@ -251,6 +251,9 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/Comments/CommentRoutes.php',
                 ROOT_PATH . 'system/src/Comments/Application/DTO',
                 ROOT_PATH . 'system/src/Comments/Application/Exceptions',
+                // Where a mention was written and the refusal of too many: not services.
+                ROOT_PATH . 'system/src/Mentions/MentionPlace.php',
+                ROOT_PATH . 'system/src/Mentions/Exceptions',
                 ROOT_PATH . 'system/src/Files',
                 // The manifest and the state of a module are value objects, and the two
                 // remaining pieces of the old installer take the name of a module as a string.
