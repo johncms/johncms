@@ -33,9 +33,9 @@ msgid "Close"
 msgstr ""
 
 #: system/src/Http/AdminAreaContext.php:33
-#: themes/default/templates/admin/layouts/default.twig:25
-#: themes/default/templates/admin/layouts/default.twig:29
-#: themes/default/templates/components/site-topbar.twig:47
+#: themes/default/templates/admin/layouts/default.twig:30
+#: themes/default/templates/admin/layouts/default.twig:34
+#: themes/default/templates/components/site-topbar.twig:53
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:22
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:22
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:29
@@ -79,6 +79,11 @@ msgid "Captcha"
 msgstr ""
 
 #: themes/default/templates/admin/components/settings-tabs.twig:12
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:54
+msgid "Mentions"
+msgstr ""
+
+#: themes/default/templates/admin/components/settings-tabs.twig:13
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
 msgstr ""
@@ -253,6 +258,8 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:95
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:106
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:55
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:123
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:131
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:6
@@ -293,8 +300,8 @@ msgid "My profile"
 msgstr ""
 
 #: themes/default/templates/admin/components/topbar.twig:87
-#: themes/default/templates/admin/layouts/default.twig:44
-#: themes/default/templates/admin/layouts/default.twig:46
+#: themes/default/templates/admin/layouts/default.twig:49
+#: themes/default/templates/admin/layouts/default.twig:51
 msgid "Back to the site"
 msgstr ""
 
@@ -346,8 +353,8 @@ msgid "default"
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/user-cell.twig:17
-#: themes/default/templates/admin/layouts/default.twig:40
-#: themes/default/templates/admin/layouts/default.twig:42
+#: themes/default/templates/admin/layouts/default.twig:45
+#: themes/default/templates/admin/layouts/default.twig:47
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:11
 #: modules/johncms/admin/templates/style-guide/examples/pills.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:21
@@ -356,16 +363,16 @@ msgstr ""
 msgid "Online"
 msgstr ""
 
-#: themes/default/templates/admin/layouts/default.twig:49
+#: themes/default/templates/admin/layouts/default.twig:54
 msgid "Expand the menu"
 msgstr ""
 
-#: themes/default/templates/admin/layouts/default.twig:52
+#: themes/default/templates/admin/layouts/default.twig:57
 msgid "Collapse the menu"
 msgstr ""
 
-#: themes/default/templates/admin/layouts/default.twig:96
-#: themes/default/templates/admin/layouts/default.twig:110
+#: themes/default/templates/admin/layouts/default.twig:101
+#: themes/default/templates/admin/layouts/default.twig:115
 #: modules/johncms/contacts/templates/admin/messages.twig:24
 msgid "Loading"
 msgstr ""
@@ -467,6 +474,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:40
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:54
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:52
 msgid "ERROR: Can not write file `system.local.php`"
@@ -477,6 +485,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:46
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:48
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:61
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:55
 msgid "Settings are saved successfully"
@@ -497,6 +506,7 @@ msgid "Done"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:102
+#: modules/johncms/online/templates/public/components/ip-details.twig:14
 msgid "An error occurred"
 msgstr ""
 
@@ -831,6 +841,42 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:94
 msgid "Mail Settings"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:68
+msgid "Mentions in one message"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:69
+msgid "users"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:72
+msgid "A message naming more people is not sent: the form asks to remove some."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:76
+msgid "Notifications per hour"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:77
+msgid "per hour"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:80
+msgid "How many members one author may notify by mentions in an hour. The message is posted anyway; those over the limit are not notified."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:84
+msgid "Age of the account"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:85
+msgid "hours"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:88
+msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:86
@@ -1634,6 +1680,7 @@ msgstr ""
 #: modules/johncms/admin/templates/ad-form.twig:76
 #: modules/johncms/admin/templates/ads.twig:56
 #: modules/johncms/admin/templates/ads.twig:78
+#: modules/johncms/admin/templates/mention-settings.twig:32
 msgid "Limits"
 msgstr ""
 
@@ -2412,14 +2459,17 @@ msgid "IPv4 or IPv6. The answer comes from the regional internet registry the ad
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:27
+#: modules/johncms/online/templates/public/components/ip-details.twig:64
 msgid "This is not an IP address."
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:29
+#: modules/johncms/online/templates/public/components/ip-details.twig:66
 msgid "This is a local or reserved address: it belongs to no network of the registries."
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:31
+#: modules/johncms/online/templates/public/components/ip-details.twig:68
 msgid "The registries know nothing about this address."
 msgstr ""
 
@@ -2432,22 +2482,27 @@ msgid "Members with this address"
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:51
+#: modules/johncms/online/templates/public/components/ip-details.twig:35
 msgid "Network"
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:52
+#: modules/johncms/online/templates/public/components/ip-details.twig:36
 msgid "Range"
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:53
+#: modules/johncms/online/templates/public/components/ip-details.twig:37
 msgid "Holder"
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:54
+#: modules/johncms/online/templates/public/components/ip-details.twig:38
 msgid "Country"
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:55
+#: modules/johncms/online/templates/public/components/ip-details.twig:39
 msgid "Abuse contact"
 msgstr ""
 
@@ -2455,18 +2510,22 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:8
 #: modules/johncms/admin/templates/user/view.twig:98
 #: modules/johncms/admin/templates/users-cleanup.twig:27
+#: modules/johncms/online/templates/public/components/ip-details.twig:40
 msgid "Registered"
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:57
+#: modules/johncms/online/templates/public/components/ip-details.twig:41
 msgid "Updated"
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:61
+#: modules/johncms/online/templates/public/components/ip-details.twig:54
 msgid "Source"
 msgstr ""
 
 #: modules/johncms/admin/templates/ip-whois.twig:63
+#: modules/johncms/online/templates/public/components/ip-details.twig:58
 msgid "Full answer of the registry"
 msgstr ""
 
@@ -2706,6 +2765,14 @@ msgstr ""
 
 #: modules/johncms/admin/templates/maintenance.twig:65
 msgid "Last output"
+msgstr ""
+
+#: modules/johncms/admin/templates/mention-settings.twig:23
+msgid "A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members."
+msgstr ""
+
+#: modules/johncms/admin/templates/mention-settings.twig:48
+msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
 msgstr ""
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:26

@@ -1,0 +1,56 @@
+{#
+    The limits of the @login mentions: how many people one message names, how many notifications an
+    author sends in an hour, how old an account has to be. 0 turns a limit off.
+
+    @var array  fields          name, label, unit, value, max, hint
+    @var string form_action
+    @var string error_message   Empty unless the last save failed.
+    @var string success_message Empty unless a save has just succeeded.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_tabs %}
+    {% include '@admin/components/settings-tabs.twig' with {active: 'mentions'} only %}
+{% endblock %}
+
+{% block content %}
+    <div class="row">
+        <div class="col-xxl-9">
+            {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error_message} only %}
+            {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
+
+            <p class="text-body-secondary">
+                {{ __('A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members.') }}
+            </p>
+
+            <form action="{{ form_action }}" method="post" class="d-flex flex-column gap-3">
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+
+                <div class="card">
+                    <div class="card-header">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'shield-check', size: 15, class: 'text-body-tertiary'} only %}
+                        {{ __('Limits') }}
+                    </div>
+                    <div class="card-body row g-3">
+                        {% for field in fields %}
+                            <div class="col-md-6 col-xl-4">
+                                <label class="form-label" for="mentions-{{ field.name }}">{{ field.label }}</label>
+                                <div class="input-group">
+                                    <input type="number" class="form-control" name="{{ field.name }}" id="mentions-{{ field.name }}" value="{{ field.value }}" min="0" max="{{ field.max }}" aria-describedby="mentions-{{ field.name }}-help">
+                                    <span class="input-group-text">{{ field.unit }}</span>
+                                </div>
+                                <div class="form-text" id="mentions-{{ field.name }}-help">{{ field.hint }}</div>
+                            </div>
+                        {% endfor %}
+                    </div>
+                    <div class="card-footer d-flex align-items-center gap-2 text-body-secondary">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'info', size: 15, class: 'text-body-tertiary'} only %}
+                        {{ __('0 turns a limit off. The staff are not limited by the hour and by the age of the account.') }}
+                    </div>
+                </div>
+
+                {% include '@admin/components/ui/form-footer.twig' with {cancel_url: '/admin/settings'} only %}
+            </form>
+        </div>
+    </div>
+{% endblock %}

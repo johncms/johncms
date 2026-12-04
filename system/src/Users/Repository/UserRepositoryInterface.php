@@ -41,4 +41,13 @@ interface UserRepositoryInterface
      * @return list<User>
      */
     public function findManyByNameLat(array $namesLat): array;
+
+    /**
+     * Confirmed members whose login starts with the prefix, for the suggestions of a mention: the
+     * login itself first, then the latest seen.
+     *
+     * @param list<int> $exceptIds
+     * @return list<User>
+     */
+    public function searchByNameLatPrefix(string $prefix, int $limit, array $exceptIds = []): array;
 }

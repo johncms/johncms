@@ -49,6 +49,13 @@
             <label class="form-check-label" for="youtube">{{ __('Youtube Player') }}</label>
         </div>
 
+        <h3>{{ __('Mentions') }}</h3>
+        <div class="form-check mb-1">
+            <input type="checkbox" class="form-check-input" name="mentions" value="1" id="mentions"{% if user_config.mentions %} checked{% endif %} aria-describedby="mentions-hint">
+            <label class="form-check-label" for="mentions">{{ __('Others can mention me') }}</label>
+        </div>
+        <p class="form-text mb-3" id="mentions-hint">{{ __('When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.')|format(app.user.name_lat) }}</p>
+
         <h3>{{ __('Text entering') }}</h3>
         <div class="mb-3">
             <label for="fieldHeight">{{ __('Height of field') }} (1-9)</label>

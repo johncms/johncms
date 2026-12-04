@@ -59,6 +59,7 @@ final readonly class SettingsController
             timeshift: $request->bodyInt('timeshift'),
             directUrl: $request->hasBody('directUrl'),
             youtube: $request->hasBody('youtube'),
+            mentions: $request->hasBody('mentions'),
             fieldHeight: $request->bodyInt('fieldHeight', 3),
             kmess: $request->bodyInt('kmess', 10),
             lng: trim($request->body('iso', '')),

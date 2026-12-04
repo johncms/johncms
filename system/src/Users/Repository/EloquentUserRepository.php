@@ -49,6 +49,27 @@ class EloquentUserRepository implements UserRepositoryInterface
         return $users;
     }
 
+    public function searchByNameLatPrefix(string $prefix, int $limit, array $exceptIds = []): array
+    {
+        if ($prefix === '' || $limit < 1) {
+            return [];
+        }
+
+        /** @var list<User> $users */
+        $users = User::query()
+            ->where('name_lat', 'like', addcslashes($prefix, '%_\\') . '%')
+            ->where('preg', 1)
+            ->when($exceptIds !== [], static fn ($query) => $query->whereNotIn('id', $exceptIds))
+            ->orderByRaw('name_lat = ? desc', [$prefix])
+            ->orderByDesc('lastdate')
+            ->limit($limit)
+            ->get()
+            ->values()
+            ->all();
+
+        return $users;
+    }
+
     public function findByName(string $name): ?User
     {
         return User::query()->where('name', '=', $name)->first();

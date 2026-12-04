@@ -39,6 +39,9 @@ class UserConfig
     /** @var int Показать Youtube player */
     public $youtube = 1;
 
+    /** @var int Whether others may mention the user: a mention notifies them and suggests their login */
+    public $mentions = 1;
+
     public function __construct(string $serializedArray = '')
     {
         if ($serializedArray !== '') {

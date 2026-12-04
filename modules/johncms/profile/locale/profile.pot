@@ -9,7 +9,7 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:67
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:35
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:40
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:163
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:164
 msgid "My Account"
 msgstr ""
 
@@ -18,13 +18,13 @@ msgstr ""
 msgid "Public profile"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:61
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:63
 #: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:29
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:109
 msgid "My Profile"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:71
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:73
 #: modules/johncms/profile/src/Application/Notifications/GuestbookNotificationProvider.php:34
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:47
 #: modules/johncms/profile/templates/public/ban.twig:35
@@ -34,63 +34,63 @@ msgstr ""
 msgid "Guestbook"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:72
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:74
 #, php-format
 msgid "Guestbook: %s"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:73
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:75
 #, php-format
 msgid "%d entry"
 msgid_plural "%d entries"
 msgstr[0] ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:74
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:76
 msgid "No entries yet. Be the first."
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:75
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:77
 msgid "Write an entry"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:76
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:78
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to write in the guestbook."
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:77
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:79
 msgid "The entry was added"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:78
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:80
 msgid "The entry was saved"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:79
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:81
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:145
 msgid "The entry was deleted"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:80
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:82
 msgid "Delete this entry?"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:82
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:84
 #, php-format
 msgid "Delete %d entry of %s here?"
 msgid_plural "Delete all %d entries of %s here?"
 msgstr[0] ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:86
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format
 msgid "%d entry was deleted"
 msgid_plural "%d entries were deleted"
 msgstr[0] ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:87
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:89
 msgid "Edit entry"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:90
 msgid "Enter the text of the entry"
 msgstr ""
 
@@ -110,7 +110,7 @@ msgid "Activity: %s"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:193
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
 #: modules/johncms/profile/templates/public/account.twig:23
 msgid "Messages"
 msgstr ""
@@ -285,28 +285,28 @@ msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
 msgstr[0] ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:95
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:118
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:202
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:96
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:119
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:203
 msgid "Settings saved successfully"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:102
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:206
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:103
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:207
 msgid "Default settings are set"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:162
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:163
 #: modules/johncms/profile/templates/public/account.twig:36
 #: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
 msgid "Settings"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:183
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:184
 msgid "General"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:188
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:189
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
 #: modules/johncms/profile/templates/public/ban.twig:41
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:16
@@ -593,7 +593,7 @@ msgstr ""
 #: modules/johncms/profile/templates/public/karma-vote.twig:36
 #: modules/johncms/profile/templates/public/mail-settings.twig:35
 #: modules/johncms/profile/templates/public/password.twig:53
-#: modules/johncms/profile/templates/public/settings.twig:92
+#: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
 msgstr ""
 
@@ -776,7 +776,7 @@ msgstr ""
 #: modules/johncms/profile/templates/public/images.twig:25
 #: modules/johncms/profile/templates/public/mail-settings.twig:34
 #: modules/johncms/profile/templates/public/password.twig:52
-#: modules/johncms/profile/templates/public/settings.twig:91
+#: modules/johncms/profile/templates/public/settings.twig:98
 msgid "Save"
 msgstr ""
 
@@ -789,7 +789,7 @@ msgid "Inverse sorting"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:31
-#: modules/johncms/profile/templates/public/settings.twig:95
+#: modules/johncms/profile/templates/public/settings.twig:102
 msgid "Reset Settings"
 msgstr ""
 
@@ -948,29 +948,41 @@ msgid "Youtube Player"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/settings.twig:52
+msgid "Mentions"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:55
+msgid "Others can mention me"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:57
+msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:54
 #: modules/johncms/profile/templates/public/settings.twig:61
+#: modules/johncms/profile/templates/public/settings.twig:68
 msgid "Height of field"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:65
+#: modules/johncms/profile/templates/public/settings.twig:72
 msgid "Appearance"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:67
 #: modules/johncms/profile/templates/public/settings.twig:74
+#: modules/johncms/profile/templates/public/settings.twig:81
 msgid "Size of Lists"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:79
-#: modules/johncms/profile/templates/public/settings.twig:81
+#: modules/johncms/profile/templates/public/settings.twig:86
+#: modules/johncms/profile/templates/public/settings.twig:88
 msgid "Select Language"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/settings.twig:84
+#: modules/johncms/profile/templates/public/settings.twig:91
 msgid "Site Default"
 msgstr ""
 

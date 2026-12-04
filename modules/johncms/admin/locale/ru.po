@@ -3380,3 +3380,39 @@ msgstr "Показывается в шапке вместо первой бук�
 
 msgid "Remove the logo"
 msgstr "Удалить логотип"
+
+msgid "Mentions"
+msgstr "Упоминания"
+
+msgid "Mentions in one message"
+msgstr "Упоминаний в одном сообщении"
+
+msgid "users"
+msgstr "польз."
+
+msgid "A message naming more people is not sent: the form asks to remove some."
+msgstr "Сообщение, где упомянуто больше людей, не отправится: форма попросит убрать лишних."
+
+msgid "Notifications per hour"
+msgstr "Уведомлений в час"
+
+msgid "per hour"
+msgstr "в час"
+
+msgid "How many members one author may notify by mentions in an hour. The message is posted anyway; those over the limit are not notified."
+msgstr "Скольких участников один автор может уведомить упоминаниями за час. Сообщение публикуется в любом случае, сверх лимита уведомления просто не отправляются."
+
+msgid "Age of the account"
+msgstr "Возраст аккаунта"
+
+msgid "hours"
+msgstr "ч"
+
+msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
+msgstr "Упоминания из более нового аккаунта никого не уведомляют: только что зарегистрированный бот не сможет дёргать участников."
+
+msgid "A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members."
+msgstr "Участник пишет @login в сообщении или комментарии — и этот пользователь получает уведомление. Ограничения не дают превратить это в способ рассылать спам."
+
+msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
+msgstr "0 выключает ограничение. На персонал не действуют лимит в час и возраст аккаунта."

@@ -2,11 +2,12 @@ import {
   ClassicEditor, Essentials, Paragraph, Heading, Bold, Italic, List, Link, CodeBlock, BlockQuote,
   ImageBlock, ImageInline, ImageInsertViaUrl, ImageUpload, ImageResize, ImageStyle, ImageToolbar,
   ImageCaption, ImageTextAlternative, Table, TableToolbar, FontColor, RemoveFormat, MediaEmbed,
-  SimpleUploadAdapter, PendingActions,
+  SimpleUploadAdapter, PendingActions, Mention,
 } from 'ckeditor5';
 import 'ckeditor5/ckeditor5.css';
 import '../../scss/editor.scss';
 import { csrfHeaders } from '../csrf';
+import { mentionConfig, PlainMentions } from './mentions';
 
 const translations = import.meta.glob([
   '/node_modules/ckeditor5/dist/translations/*.js',
@@ -14,7 +15,7 @@ const translations = import.meta.glob([
 ]);
 
 /** The public editor: what visitors write with in posts, comments and articles. */
-export async function createEditor(textarea, { language, uploadUrl, toolbar = 'full' }) {
+export async function createEditor(textarea, { language, uploadUrl, mentionsUrl, toolbar = 'full' }) {
   const locale = language.replaceAll('_', '-').toLowerCase();
   const translation = translations[`/node_modules/ckeditor5/dist/translations/${locale}.js`]
     ?? translations[`/node_modules/ckeditor5/dist/translations/${locale.split('-')[0]}.js`];
@@ -28,6 +29,9 @@ export async function createEditor(textarea, { language, uploadUrl, toolbar = 'f
   ];
   if (uploadUrl) {
     plugins.push(ImageUpload, SimpleUploadAdapter);
+  }
+  if (mentionsUrl) {
+    plugins.push(Mention, PlainMentions);
   }
 
   return ClassicEditor.create({
@@ -71,5 +75,6 @@ export async function createEditor(textarea, { language, uploadUrl, toolbar = 'f
       ],
     },
     ...(uploadUrl ? { simpleUpload: { uploadUrl, headers: csrfHeaders() } } : {}),
+    ...(mentionsUrl ? { mention: mentionConfig(mentionsUrl) } : {}),
   });
 }

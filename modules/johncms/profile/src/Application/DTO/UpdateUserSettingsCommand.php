@@ -10,6 +10,7 @@ final readonly class UpdateUserSettingsCommand
         public int $timeshift,
         public bool $directUrl,
         public bool $youtube,
+        public bool $mentions,
         public int $fieldHeight,
         public int $kmess,
         // Selected language ISO code (empty when the form provides none)

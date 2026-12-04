@@ -24,6 +24,7 @@
     blockquote { border-inline-start-color: var(--accent); color: var(--fg-muted); }
     .table table, .table table td, .table table th { border-color: var(--border-strong); }
     .table table th { background: var(--bg-elev-2); }
+    .mention { background: none; color: var(--accent); }
   }
 
   &__status { margin-block-start: .375rem; }
@@ -33,3 +34,26 @@
 // modals for the editor's own dropdowns. The badge only marks the corner of the editor: it stays
 // under the sticky header and under the picture opened in the popup.
 .ck.ck-balloon-panel.ck-powered-by-balloon { z-index: 1000; }
+
+// The suggestions after "@": they open in a balloon of the editor, outside the field.
+.ck.ck-mentions .site-mention-item {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  min-inline-size: 14rem;
+
+  &__avatar {
+    flex: none;
+    display: inline-grid;
+    place-items: center;
+    inline-size: 1.5rem;
+    block-size: 1.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--bg-elev-2);
+    font-size: .75rem;
+  }
+
+  &__name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  &__login { margin-inline-start: auto; opacity: .7; }
+}

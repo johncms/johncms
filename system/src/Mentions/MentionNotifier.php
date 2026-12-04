@@ -126,6 +126,7 @@ final readonly class MentionNotifier
             if (
                 $user->id === $author->id
                 || ! $user->preg
+                || ! $user->set_user->mentions
                 || in_array($user->id, $alreadyTold, true)
                 || $this->ignoreList->isBlockedBy($user->id, $author->id)
                 || ! ($place->visibleTo)($this->identityOf($user->id))

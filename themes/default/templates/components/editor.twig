@@ -19,6 +19,7 @@
      data-language="{{ app.locale }}"
      data-toolbar="{{ toolbar|default('full') }}"
      data-upload-url="{{ allow_upload|default(false) ? upload_url|default('') : '' }}"
+     {% if app.user.isValid %}data-mentions-url="/profile/mentions"{% endif %}
      data-upload-message="{{ d__('system', 'Wait for the image upload to finish.') }}"
      data-upload-error-message="{{ d__('system', 'The uploaded image could not be attached. Remove it and upload it again.') }}"
      data-error-message="{{ d__('system', 'Could not load the editor. You can edit the HTML below.') }}">

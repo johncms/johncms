@@ -28,6 +28,7 @@ final readonly class UserSettingsUseCase
         $settings['timeshift'] = $this->clamp($command->timeshift, -12, 12);
         $settings['directUrl'] = $command->directUrl;
         $settings['youtube'] = $command->youtube;
+        $settings['mentions'] = $command->mentions;
         $settings['fieldHeight'] = $this->clamp(abs($command->fieldHeight), 1, 9);
         $settings['kmess'] = $this->clamp(abs($command->kmess), 5, 99);
 

@@ -433,6 +433,9 @@
       'Account and security' => 'Аккаунт и безопасность',
       'General' => 'Общие',
       'Sections' => 'Разделы',
+      'Mentions' => 'Упоминания',
+      'Others can mention me' => 'Меня можно упоминать',
+      'When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you.' => 'Когда кто-то пишет @%s в сообщении или комментарии, вам приходит уведомление. Если выключить, ваш логин не будет подсказываться, а упоминания не будут вас уведомлять.',
     ),
   ),
 );

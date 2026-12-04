@@ -11,6 +11,7 @@ use Johncms\Modules\Profile\Application\Controllers\EditProfileController;
 use Johncms\Modules\Profile\Application\Controllers\IpHistoryController;
 use Johncms\Modules\Profile\Application\Controllers\KarmaController;
 use Johncms\Modules\Profile\Application\Controllers\MentionProfileController;
+use Johncms\Modules\Profile\Application\Controllers\MentionSuggestionsController;
 use Johncms\Modules\Profile\Application\Controllers\PhotoController;
 use Johncms\Modules\Profile\Application\Controllers\ProfileController;
 use Johncms\Modules\Profile\Application\Controllers\ResetSettingsController;
@@ -80,6 +81,8 @@ return static function (RouteCollection $router): void {
         $r->get('/profile/{id:number}', ProfileController::class)->name('profile.view');
         // The link of a mention: the login as written in the text.
         $r->get('/profile/@{login:slug}', MentionProfileController::class)->name('profile.mention');
+        // What the editor suggests after "@".
+        $r->get('/profile/mentions', MentionSuggestionsController::class)->name('profile.mention-suggestions');
     });
     $profileGroup->addMiddleware(AuthorizedUserMiddleware::class);
 };

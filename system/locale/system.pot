@@ -807,18 +807,18 @@ msgstr ""
 msgid "The owner has added you to the ignore list."
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:272
-#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:129
-#: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:36
+#: system/src/Comments/Application/CommentsService.php:276
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:138
+#: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:279
+#: system/src/Comments/Application/CommentsService.php:283
 msgid "Message already exists"
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:444
+#: system/src/Comments/Application/CommentsService.php:452
 #, php-format
 msgid "The comment is too long: at most %d characters."
 msgstr ""
@@ -1330,22 +1330,22 @@ msgid "Please wait..."
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/editor.twig:17
-#: themes/default/templates/components/editor.twig:22
+#: themes/default/templates/components/editor.twig:23
 msgid "Wait for the image upload to finish."
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/editor.twig:18
-#: themes/default/templates/components/editor.twig:23
+#: themes/default/templates/components/editor.twig:24
 msgid "The uploaded image could not be attached. Remove it and upload it again."
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/editor.twig:19
-#: themes/default/templates/components/editor.twig:24
+#: themes/default/templates/components/editor.twig:25
 msgid "Could not load the editor. You can edit the HTML below."
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/editor.twig:25
-#: themes/default/templates/components/editor.twig:30
+#: themes/default/templates/components/editor.twig:31
 #: themes/default/templates/pages/comment-edit.twig:33
 msgid "Text"
 msgstr ""
