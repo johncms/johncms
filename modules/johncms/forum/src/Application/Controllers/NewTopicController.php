@@ -30,6 +30,8 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\UploadedFileMapper;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Mentions\Exceptions\MentionLimitException;
+use Johncms\Mentions\MentionGuard;
 use Symfony\Component\HttpFoundation\Response;
 use Johncms\NavChain;
 use Johncms\Security\AntifloodCheckerInterface;
@@ -43,6 +45,7 @@ final readonly class NewTopicController
     public function __construct(
         private Environment $environment,
         private AntifloodCheckerInterface $antifloodChecker,
+        private MentionGuard $mentionGuard,
         private EditorContentNormalizer $editorContentNormalizer,
         private ContentRendererInterface $content,
         private NavChain $navChain,
@@ -122,6 +125,12 @@ final readonly class NewTopicController
             $validationResult = $this->validator->validate($data, $rules);
             foreach ($this->postFiles->check($files) as $fileError) {
                 $validationResult = $validationResult->withError('files', $fileError);
+            }
+
+            try {
+                $this->mentionGuard->check((string) $data['message']);
+            } catch (MentionLimitException $exception) {
+                $validationResult = $validationResult->withError('message', $exception->getMessage());
             }
 
             $flood = $this->antifloodChecker->getRemainingSeconds();

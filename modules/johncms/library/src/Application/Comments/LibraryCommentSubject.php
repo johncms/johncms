@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Comments;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Auth\Identity;
+use Johncms\Comments\CommentAudienceInterface;
 use Johncms\Comments\CommentSubjectDTO;
 use Johncms\Comments\CommentSubjectInterface;
 use Johncms\Modules\Library\Application\Controllers\ArticleController;
@@ -23,7 +25,7 @@ use Johncms\Modules\Library\Domain\Repository\LibraryTextRepositoryInterface;
  * removes the comments under it; the ban of the library closes its discussions too. An article
  * whose comments were switched off is still read with what it has, and takes no new ones.
  */
-final readonly class LibraryCommentSubject implements CommentSubjectInterface
+final readonly class LibraryCommentSubject implements CommentSubjectInterface, CommentAudienceInterface
 {
     public const string TYPE = 'library';
 
@@ -72,6 +74,14 @@ final readonly class LibraryCommentSubject implements CommentSubjectInterface
             ],
             embeddedIn: $this->lastPartUrl($url, (string) $article->getAttribute('text')),
         );
+    }
+
+    public function visibleTo(Identity $identity, int $id): bool
+    {
+        $article = $this->articles->findById($id);
+
+        return $article !== null
+            && ($article->getAttribute('premod') || $this->access->allowsFor($identity, LibraryPermissions::MODERATE));
     }
 
     public function hiddenIds(): array

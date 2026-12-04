@@ -30,4 +30,7 @@ interface NotificationRepositoryInterface
      * @return list<int>
      */
     public function unreadRecipientsOfThread(string $module, string $thread, array $userIds): array;
+
+    /** Every notification of the module about this discussion (the "thread" field of its event). */
+    public function deleteForThread(string $module, string $thread): void;
 }

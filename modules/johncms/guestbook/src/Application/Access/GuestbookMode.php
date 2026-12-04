@@ -6,6 +6,7 @@ namespace Johncms\Modules\Guestbook\Application\Access;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
+use Johncms\Auth\Identity;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
@@ -59,6 +60,13 @@ final readonly class GuestbookMode
         } elseif (! $adminClub) {
             $this->session->remove(self::SESSION_KEY);
         }
+    }
+
+    /** Whether the member may read the admin club: asked for somebody other than the visitor. */
+    public function adminClubOpenTo(Identity $identity): bool
+    {
+        return $this->accessChecker->allowsFor($identity, GuestbookPermissions::ADMIN_CLUB_VIEW)
+            || in_array($identity->userId, $this->guestAccess, true);
     }
 
     private function hasAdminClubAccess(): bool

@@ -7,6 +7,7 @@ namespace Johncms\Modules\Forum\Application\UseCases;
 use Johncms\Modules\Forum\Application\Services\ForumUserSettings;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
+use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Domain\Storage\ForumAttachmentStorageInterface;
 use Johncms\Modules\Forum\Application\DTO\DeletePostOutcome;
@@ -39,6 +40,7 @@ final readonly class DeletePostUseCase
         private AccessCheckerInterface $accessChecker,
         private ForumAttachmentStorageInterface $attachments,
         private ForumUserSettings $userSettings,
+        private ForumMentions $mentions,
     ) {
     }
 
@@ -106,6 +108,9 @@ final readonly class DeletePostUseCase
                 $outcome = DeletePostOutcome::PostHidden;
             }
         }
+
+        // Hidden or gone, the post no longer calls the people it named.
+        $this->mentions->postsDeleted([$message->id]);
 
         if ($shouldRecountTopic) {
             $this->topicStatsRecalculator->recalculate($topic->id);

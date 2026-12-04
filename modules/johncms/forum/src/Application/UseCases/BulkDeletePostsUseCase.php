@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Forum\Application\UseCases;
 
 use Johncms\Modules\Forum\Application\DTO\BulkDeletePostsResultDTO;
+use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Services\ForumSectionPathService;
 use Johncms\Modules\Forum\Application\Services\ForumTopicStatsRecalculator;
 use Johncms\Modules\Forum\Domain\Repository\ForumFileRepositoryInterface;
@@ -25,6 +26,7 @@ final readonly class BulkDeletePostsUseCase
         private ForumFileRepositoryInterface $fileRepository,
         private ForumTopicStatsRecalculator $topicStatsRecalculator,
         private ForumSectionPathService $sectionPathService,
+        private ForumMentions $mentions,
     ) {
     }
 
@@ -42,6 +44,7 @@ final readonly class BulkDeletePostsUseCase
             $topic = $this->topicRepository->findById($topicId);
             $this->topicRepository->markDeleted($topicId, $deletedBy);
             $this->fileRepository->markDeletedByTopicId($topicId);
+            $this->mentions->topicDeleted($topicId);
 
             return new BulkDeletePostsResultDTO(
                 topicHidden: true,
@@ -51,6 +54,7 @@ final readonly class BulkDeletePostsUseCase
 
         $this->messageRepository->markDeletedByIds($visibleIds, $deletedBy);
         $this->fileRepository->markDeletedByPostIds($visibleIds);
+        $this->mentions->postsDeleted($visibleIds);
         $this->topicStatsRecalculator->recalculate($topicId);
 
         return new BulkDeletePostsResultDTO(topicHidden: false, sectionUrl: '');

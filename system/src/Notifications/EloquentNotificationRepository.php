@@ -47,4 +47,13 @@ final readonly class EloquentNotificationRepository implements NotificationRepos
             ->map(static fn (mixed $id): int => (int) $id)
             ->all();
     }
+
+    public function deleteForThread(string $module, string $thread): void
+    {
+        Notification::query()
+            ->withoutGlobalScope('access')
+            ->where('module', $module)
+            ->where('fields->thread', $thread)
+            ->delete();
+    }
 }

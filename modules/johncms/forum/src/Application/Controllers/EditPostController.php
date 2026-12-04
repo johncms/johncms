@@ -11,6 +11,8 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\UploadedFileMapper;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Mentions\Exceptions\MentionLimitException;
+use Johncms\Mentions\MentionGuard;
 use Johncms\Modules\Forum\Application\DTO\EditPostContextDTO;
 use Johncms\Modules\Forum\Application\Exceptions\ForumAccessDeniedException;
 use Johncms\Modules\Forum\Application\Exceptions\ForumNotFoundException;
@@ -31,6 +33,7 @@ final readonly class EditPostController
 {
     public function __construct(
         private EditorContentNormalizer $editorContentNormalizer,
+        private MentionGuard $mentionGuard,
         private CurrentUser $currentUser,
         private ForumErrorRenderer $forumErrorRenderer,
         private GetEditPostContextUseCase $contextUseCase,
@@ -83,6 +86,12 @@ final readonly class EditPostController
         $msg = trim($this->editorContentNormalizer->trimEdgeEmptyBlocks($sent));
         if ($msg === '') {
             return $this->form($request, $context, $page, $sent, ['message' => [__('You have not entered the message')]]);
+        }
+
+        try {
+            $this->mentionGuard->check($msg);
+        } catch (MentionLimitException $exception) {
+            return $this->form($request, $context, $page, $sent, ['message' => [$exception->getMessage()]]);
         }
 
         $files = $this->uploadedFiles->fromField($request->files->get('files'));

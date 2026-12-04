@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Guestbook\Application\Controllers;
 
 use Johncms\EditorUploads\EditorUploadBindException;
+use Johncms\Mentions\Exceptions\MentionLimitException;
+use Johncms\Mentions\MentionGuard;
 use Johncms\Modules\Guestbook\Application\Exceptions\GuestbookAccessDeniedException;
 use Johncms\Modules\Guestbook\Application\Exceptions\GuestbookEntryNotFoundException;
 use Johncms\Modules\Guestbook\Application\UseCases\EditGuestbookEntryUseCase;
@@ -29,6 +31,7 @@ final readonly class EditEntryController
         private EnsureGuestbookEntryManageAccessUseCase $manageAccessUseCase,
         private EditGuestbookEntryUseCase $editUseCase,
         private ValidatorInterface $validator,
+        private MentionGuard $mentionGuard,
     ) {
     }
 
@@ -65,6 +68,11 @@ final readonly class EditEntryController
                 ['message' => $text],
                 ['message' => [new StringLength(min: 4, max: 16000)]]
             );
+            try {
+                $this->mentionGuard->check($text);
+            } catch (MentionLimitException $exception) {
+                $result = $result->withError('message', $exception->getMessage());
+            }
             $errors = $result->getErrors();
             if ($result->isValid()) {
                 try {

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\UseCases;
 
+use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Services\ForumUserSettings;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
@@ -25,6 +26,7 @@ final readonly class PostMessageUseCase
         private CurrentUser $currentUser,
         private AccessCheckerInterface $accessChecker,
         private ForumUserSettings $userSettings,
+        private ForumMentions $mentions,
     ) {
     }
 
@@ -43,6 +45,9 @@ final readonly class PostMessageUseCase
         if ($messageId === null) {
             $messageId = $this->insertMessage($topic, $messageText, $clientInfo);
         }
+
+        // Joined to the last post or not, only the text just written names anybody new.
+        $this->mentions->posted($topic, (int) $messageId, $messageText);
 
         $this->topicStatsRecalculator->recalculate($topic->id);
 

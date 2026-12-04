@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\UseCases;
 
+use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Services\ForumUserSettings;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\CurrentUser;
@@ -28,6 +29,7 @@ final readonly class ReplyMessageUseCase
         private Notification $notification,
         private AccessCheckerInterface $accessChecker,
         private ForumUserSettings $userSettings,
+        private ForumMentions $mentions,
     ) {
     }
 
@@ -61,6 +63,8 @@ final readonly class ReplyMessageUseCase
         $this->topicStatsRecalculator->recalculate($topic->id);
 
         $this->sendNotification($sourceMessage, $topic, (int) $message->id, $messageText);
+        // The author answered was told already, by the answer itself.
+        $this->mentions->posted($topic, (int) $message->id, $messageText, alreadyTold: [(int) $sourceMessage->user_id]);
 
         $page = $this->resolveMessagePage($topic->id);
 

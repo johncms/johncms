@@ -5,12 +5,14 @@ declare(strict_types=1);
 namespace Johncms\Modules\Forum\Application\Services;
 
 use Johncms\Auth\CurrentUser;
+use Johncms\Mentions\Exceptions\MentionLimitException;
+use Johncms\Mentions\MentionGuard;
 use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
 use Johncms\Security\AntifloodCheckerInterface;
 
 /**
  * What a new post or an answer has to pass before it is written: the antiflood, and a text that
- * is there, long enough and not the writer's last post sent again.
+ * is there, long enough, not the writer's last post sent again and not mentioning too many people.
  */
 final readonly class ForumPostChecks
 {
@@ -20,6 +22,7 @@ final readonly class ForumPostChecks
         private AntifloodCheckerInterface $antiflood,
         private ForumMessageRepositoryInterface $messages,
         private CurrentUser $currentUser,
+        private MentionGuard $mentions,
     ) {
     }
 
@@ -47,6 +50,12 @@ final readonly class ForumPostChecks
         $last = $this->messages->findLastMessageByUser($this->currentUser->id());
         if ($last !== null && $text === (string) $last->getRawOriginal('text')) {
             return ['message' => [__('Message already exists')]];
+        }
+
+        try {
+            $this->mentions->check($text);
+        } catch (MentionLimitException $exception) {
+            return ['message' => [$exception->getMessage()]];
         }
 
         return [];

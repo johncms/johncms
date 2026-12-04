@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\News\Application\Comments;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Auth\Identity;
+use Johncms\Comments\CommentAudienceInterface;
 use Johncms\Comments\CommentSubjectDTO;
 use Johncms\Comments\CommentSubjectInterface;
 use Johncms\Modules\News\Application\Collections\NewsCollectionAvailability;
@@ -20,7 +22,7 @@ use Johncms\Modules\News\Application\Services\NewsPermissions;
  * list of articles shows it. Writing takes the permission of the news, moderating the one of the
  * news or of all comments; the author removes their own comment.
  */
-final readonly class NewsCommentSubject implements CommentSubjectInterface
+final readonly class NewsCommentSubject implements CommentSubjectInterface, CommentAudienceInterface
 {
     public const string TYPE = 'news';
 
@@ -78,6 +80,20 @@ final readonly class NewsCommentSubject implements CommentSubjectInterface
             moderator: $this->access->allows(NewsPermissions::COMMENTS_MODERATE),
             authorCanDelete: true,
         );
+    }
+
+    /** A published article is read by everybody; a hidden one by nobody it could name. */
+    public function visibleTo(Identity $identity, int $id): bool
+    {
+        if (! $this->availability->ready()) {
+            return false;
+        }
+
+        try {
+            return ! in_array($id, $this->news->hiddenIds(), true);
+        } catch (NewsCollectionUnavailableException) {
+            return false;
+        }
     }
 
     public function hiddenIds(): ?array

@@ -6,6 +6,8 @@ namespace Johncms\Modules\Album\Application\Comments;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
+use Johncms\Auth\Identity;
+use Johncms\Comments\CommentAudienceInterface;
 use Johncms\Comments\CommentSubjectDTO;
 use Johncms\Comments\CommentSubjectInterface;
 use Johncms\Modules\Album\Application\Exceptions\AlbumAccessDeniedException;
@@ -13,6 +15,7 @@ use Johncms\Modules\Album\Application\Exceptions\AlbumPasswordRequiredException;
 use Johncms\Modules\Album\Application\Services\AlbumDiscussionAccess;
 use Johncms\Modules\Album\Application\Services\AlbumPermissions;
 use Johncms\Modules\Album\Application\UseCases\EnsureAlbumAccessUseCase;
+use Johncms\Modules\Album\Domain\Enums\AlbumAccess;
 use Johncms\Modules\Album\Domain\Models\AlbumPhoto;
 use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
 
@@ -23,7 +26,7 @@ use Johncms\Modules\Album\Domain\Repository\AlbumPhotoRepositoryInterface;
  * under its photos and keeps out those on their ignore list. A comment of somebody else marks the
  * photo as having unread comments, and the owner opening the discussion marks them read.
  */
-final readonly class AlbumCommentSubject implements CommentSubjectInterface
+final readonly class AlbumCommentSubject implements CommentSubjectInterface, CommentAudienceInterface
 {
     public const string TYPE = 'album';
 
@@ -86,6 +89,23 @@ final readonly class AlbumCommentSubject implements CommentSubjectInterface
                 ['name' => d__('album', 'Photo'), 'url' => $url],
             ],
         );
+    }
+
+    /** The owner and the moderators see every album; anybody else a public one only. */
+    public function visibleTo(Identity $identity, int $id): bool
+    {
+        if (! $this->discussion->allowsReadingFor($identity)) {
+            return false;
+        }
+
+        $album = $this->photos->findById($id)?->album;
+        if ($album === null) {
+            return false;
+        }
+
+        return $album->user_id === $identity->userId
+            || $this->access->allowsFor($identity, AlbumPermissions::MODERATE)
+            || AlbumAccess::fromStored($album->access)->isPublic();
     }
 
     public function hiddenIds(): array

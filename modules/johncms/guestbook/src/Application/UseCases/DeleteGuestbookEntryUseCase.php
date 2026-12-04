@@ -6,6 +6,7 @@ namespace Johncms\Modules\Guestbook\Application\UseCases;
 
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploads;
+use Johncms\Modules\Guestbook\Application\Services\GuestbookMentions;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookReplyNotifier;
 use Johncms\Modules\Guestbook\Application\Uploads\GuestbookEditorUploads;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
@@ -18,6 +19,7 @@ final readonly class DeleteGuestbookEntryUseCase
         private EditorUploads $uploads,
         private TransactionManagerInterface $transactions,
         private GuestbookReplyNotifier $replyNotifier,
+        private GuestbookMentions $mentions,
     ) {
     }
 
@@ -28,6 +30,7 @@ final readonly class DeleteGuestbookEntryUseCase
             $this->repository->delete($entry);
             $this->uploads->detach(GuestbookEditorUploads::OWNER_TYPE, [$entry->id]);
             $this->replyNotifier->withdrawn([$entry->id]);
+            $this->mentions->withdrawn([$entry->id]);
         });
     }
 }

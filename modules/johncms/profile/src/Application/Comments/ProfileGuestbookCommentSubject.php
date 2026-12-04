@@ -7,6 +7,8 @@ namespace Johncms\Modules\Profile\Application\Comments;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\CurrentUser;
+use Johncms\Auth\Identity;
+use Johncms\Comments\CommentAudienceInterface;
 use Johncms\Comments\CommentSubjectDTO;
 use Johncms\Comments\CommentWordingDTO;
 use Johncms\Comments\CommentSubjectInterface;
@@ -21,7 +23,7 @@ use Johncms\Modules\Profile\Domain\Repository\ProfileUserRepositoryInterface;
  * The owner removes the entries of their guestbook and keeps out those on their ignore list. What
  * others wrote after the owner last opened it is unread, and opening it reads everything.
  */
-final readonly class ProfileGuestbookCommentSubject implements CommentSubjectInterface
+final readonly class ProfileGuestbookCommentSubject implements CommentSubjectInterface, CommentAudienceInterface
 {
     public const string TYPE = 'profile_guestbook';
 
@@ -87,6 +89,15 @@ final readonly class ProfileGuestbookCommentSubject implements CommentSubjectInt
             editTitle: d__('profile', 'Edit entry'),
             emptyText: d__('profile', 'Enter the text of the entry'),
         );
+    }
+
+    /** Every member reads a guestbook, except that of an account awaiting confirmation. */
+    public function visibleTo(Identity $identity, int $id): bool
+    {
+        $owner = $this->users->findById($id);
+
+        return $owner !== null
+            && ($owner->preg || $this->access->allowsFor($identity, CorePermissions::USERS_UNCONFIRMED_VIEW));
     }
 
     public function hiddenIds(): array

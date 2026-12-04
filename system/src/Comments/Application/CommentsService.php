@@ -26,6 +26,8 @@ use Johncms\Content\ContentRendererInterface;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploadBindException;
 use Johncms\EditorUploads\EditorUploads;
+use Johncms\Mentions\Exceptions\MentionLimitException;
+use Johncms\Mentions\MentionGuard;
 use Johncms\Security\AntifloodCheckerInterface;
 use Johncms\Security\ClientInfoDTO;
 use Johncms\Security\HtmlSanitizerInterface;
@@ -64,6 +66,8 @@ final readonly class CommentsService
         private DateFormatterInterface $dates,
         private CommentExcerpt $excerpt,
         private CommentReplyNotifier $replyNotifier,
+        private MentionGuard $mentionGuard,
+        private CommentMentions $mentions,
     ) {
     }
 
@@ -299,6 +303,8 @@ final readonly class CommentsService
             if ($answeredAuthor !== null) {
                 $this->replyNotifier->replied($subject, $answeredAuthor, $comment->id, $html, $user);
             }
+            // The author answered was told already, by the answer itself.
+            $this->mentions->written($subject, $comment->id, $html, alreadyTold: $answeredAuthor !== null ? [$answeredAuthor] : []);
             $this->subjects->get($subject->type)?->commentsChanged($subject->id, 1);
             $this->comments->changeUserCommentCount($user->id, 1);
             $this->comments->touchLastPost($user->id, time());
@@ -319,7 +325,7 @@ final readonly class CommentsService
         $html = $this->prepare($subject, $text);
         $editor = $this->currentUser->user();
 
-        $this->transactions->run(function () use ($comment, $html, $editor): void {
+        $this->transactions->run(function () use ($subject, $comment, $html, $editor): void {
             // Read again under a lock: a comment deleted meanwhile takes no text and no picture.
             if ($this->comments->getLocked($comment->subject_type, $comment->subject_id, [$comment->id]) === []) {
                 throw new CommentNotFoundException();
@@ -332,6 +338,7 @@ final readonly class CommentsService
                 'edit_count'  => $comment->edit_count + 1,
             ]);
             $this->bindPictures($comment->id, $editor->id, $html);
+            $this->mentions->written($subject, $comment->id, $html, previousHtml: $comment->text);
         });
     }
 
@@ -414,6 +421,7 @@ final readonly class CommentsService
             $this->comments->delete($ids);
             $this->uploads->detach(CommentEditorUploads::OWNER_TYPE, $ids);
             $this->replyNotifier->withdrawn($ids);
+            $this->mentions->withdrawn($ids);
             foreach ($perSubject as $subject) {
                 // The module of a kind may be switched off: its objects are not counted then.
                 $this->subjects->get($subject['type'])?->commentsChanged($subject['id'], -$subject['count']);
@@ -443,6 +451,12 @@ final readonly class CommentsService
             throw new CommentValidationException(
                 sprintf(d__('system', 'The comment is too long: at most %d characters.'), self::MAX_LENGTH)
             );
+        }
+
+        try {
+            $this->mentionGuard->check($html);
+        } catch (MentionLimitException $exception) {
+            throw new CommentValidationException($exception->getMessage(), 0, $exception);
         }
 
         return $html;
@@ -477,6 +491,7 @@ final readonly class CommentsService
         $this->comments->delete($ids);
         $this->uploads->detach(CommentEditorUploads::OWNER_TYPE, $ids);
         $this->replyNotifier->withdrawn($ids);
+        $this->mentions->withdrawn($ids);
         foreach (array_count_values($authorsById) as $userId => $count) {
             $this->comments->changeUserCommentCount($userId, -$count);
         }

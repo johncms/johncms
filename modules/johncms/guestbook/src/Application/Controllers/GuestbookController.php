@@ -10,6 +10,8 @@ use Johncms\EditorUploads\EditorUploadBindException;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Mentions\Exceptions\MentionLimitException;
+use Johncms\Mentions\MentionGuard;
 use Johncms\Modules\Guestbook\Application\Access\GuestbookAccess;
 use Johncms\Modules\Guestbook\Application\Access\GuestbookMode;
 use Johncms\Modules\Guestbook\Application\DTO\CreateGuestbookEntryDTO;
@@ -39,6 +41,7 @@ final readonly class GuestbookController
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private ValidatorInterface $validator,
+        private MentionGuard $mentionGuard,
     ) {
     }
 
@@ -65,6 +68,11 @@ final readonly class GuestbookController
         if ($request->getMethod() === 'POST' && $this->access->canWrite()) {
             $formData = $this->form->getFormData($request);
             $result = $this->validator->validate($formData, $this->form->getValidationRules());
+            try {
+                $this->mentionGuard->check((string) $formData['message']);
+            } catch (MentionLimitException $exception) {
+                $result = $result->withError('message', $exception->getMessage());
+            }
             $errors = $result->getErrors();
             if ($result->isValid()) {
                 try {

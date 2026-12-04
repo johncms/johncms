@@ -9,6 +9,7 @@ use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploadBindException;
 use Johncms\EditorUploads\EditorUploads;
 use Johncms\Modules\Guestbook\Application\Exceptions\GuestbookEntryNotFoundException;
+use Johncms\Modules\Guestbook\Application\Services\GuestbookMentions;
 use Johncms\Modules\Guestbook\Application\Uploads\GuestbookEditorUploads;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
 use Johncms\Modules\Guestbook\Domain\Repository\GuestbookEntryRepositoryInterface;
@@ -20,6 +21,7 @@ final readonly class EditGuestbookEntryUseCase
         private CurrentUser $currentUser,
         private EditorUploads $uploads,
         private TransactionManagerInterface $transactions,
+        private GuestbookMentions $mentions,
     ) {
     }
 
@@ -31,6 +33,7 @@ final readonly class EditGuestbookEntryUseCase
     {
         $this->transactions->run(function () use ($entry, $text): void {
             $locked = $this->repository->findLocked($entry->id) ?? throw new GuestbookEntryNotFoundException();
+            $previousText = (string) $locked->text;
             $locked->text = $text;
             $locked->edit_who = $this->currentUser->user()->name;
             $locked->edit_time = time();
@@ -38,6 +41,7 @@ final readonly class EditGuestbookEntryUseCase
             $this->repository->save($locked);
 
             $this->uploads->bind(GuestbookEditorUploads::OWNER_TYPE, $locked->id, $this->currentUser->id(), $text);
+            $this->mentions->written($locked, previousHtml: $previousText);
         });
     }
 }

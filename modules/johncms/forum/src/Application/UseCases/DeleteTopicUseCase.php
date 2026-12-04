@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Forum\Application\UseCases;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
+use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Uploads\ForumMessagePictures;
 use Johncms\Modules\Forum\Domain\Storage\ForumAttachmentStorageInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumFileRepositoryInterface;
@@ -24,6 +25,7 @@ final readonly class DeleteTopicUseCase
         private ForumUnreadRepositoryInterface $unreadRepository,
         private ForumMessagePictures $pictures,
         private ForumAttachmentStorageInterface $attachments,
+        private ForumMentions $mentions,
     ) {
     }
 
@@ -31,6 +33,7 @@ final readonly class DeleteTopicUseCase
     {
         $this->topicRepository->markDeleted($topicId, $deletedBy);
         $this->fileRepository->markDeletedByTopicId($topicId);
+        $this->mentions->topicDeleted($topicId);
     }
 
     /**
@@ -48,6 +51,7 @@ final readonly class DeleteTopicUseCase
             $this->voteRepository->deleteVoteUsersByTopic($topicId);
             $this->unreadRepository->deleteByTopicId($topicId);
             $this->topicRepository->deleteById($topicId);
+            $this->mentions->topicDeleted($topicId);
         });
 
         foreach ($files as $file) {

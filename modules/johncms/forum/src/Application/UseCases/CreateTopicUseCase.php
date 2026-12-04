@@ -7,6 +7,7 @@ namespace Johncms\Modules\Forum\Application\UseCases;
 use Carbon\Carbon;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Forum\Application\DTO\NewTopicResultDTO;
+use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Services\ForumTopicSlugService;
 use Johncms\Modules\Forum\Application\Services\ForumTopicStatsRecalculator;
 use Johncms\Modules\Forum\Domain\Models\ForumMessage;
@@ -23,6 +24,7 @@ final readonly class CreateTopicUseCase
         private ForumTopicStatsRecalculator $topicStatsRecalculator,
         private ForumTopicSlugService $topicSlugService,
         private CurrentUser $currentUser,
+        private ForumMentions $mentions,
     ) {
     }
 
@@ -60,6 +62,7 @@ final readonly class CreateTopicUseCase
         $message->user_agent = $clientInfo->userAgent;
         $message->text = $messageText;
         $message->save();
+        $this->mentions->posted($topic, (int) $message->id, $messageText);
 
         $this->topicStatsRecalculator->recalculate($topic->id);
 

@@ -108,6 +108,12 @@ final readonly class MentionNotifier
         }
     }
 
+    /** The whole discussion is gone: a topic deleted with its posts. */
+    public function withdrawnFromThread(string $thread): void
+    {
+        $this->notifications->deleteForThread(self::MODULE, $thread);
+    }
+
     /**
      * @param list<string> $logins
      * @param list<int>    $alreadyTold

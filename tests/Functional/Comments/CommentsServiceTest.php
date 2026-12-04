@@ -10,6 +10,7 @@ use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentAccess;
 use Johncms\Comments\Application\CommentExcerpt;
+use Johncms\Comments\Application\CommentMentions;
 use Johncms\Comments\Application\CommentReplyNotifier;
 use Johncms\Comments\Application\CommentsService;
 use Johncms\Comments\Application\Exceptions\CommentAccessDeniedException;
@@ -27,6 +28,7 @@ use Johncms\EditorUploads\EditorUploads;
 use Johncms\EditorUploads\ImageSources;
 use Johncms\Files\FileStore;
 use Johncms\Http\UploadedFileDTO;
+use Johncms\Mentions\MentionGuard;
 use Johncms\Notifications\NotificationRepositoryInterface;
 use Johncms\Image\StoreEditorImageUseCase;
 use Johncms\Security\AntifloodCheckerInterface;
@@ -429,6 +431,8 @@ final class CommentsServiceTest extends FunctionalTestCase
                 ignoreList: $container->get(IgnoreListCheckerInterface::class),
                 excerpt: $excerpt,
             ),
+            mentionGuard: $container->get(MentionGuard::class),
+            mentions: $container->get(CommentMentions::class),
         );
     }
 

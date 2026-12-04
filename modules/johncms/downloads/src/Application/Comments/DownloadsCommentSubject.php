@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\Comments;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Auth\Identity;
+use Johncms\Comments\CommentAudienceInterface;
 use Johncms\Comments\CommentSubjectDTO;
 use Johncms\Comments\CommentSubjectInterface;
 use Johncms\Modules\Downloads\Application\Services\CategoryNavService;
@@ -19,7 +21,7 @@ use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
  * see them anyway; a file awaiting moderation is discussed by the moderators only. The file has no
  * owner who manages its comments: only the moderator deletes and edits them.
  */
-final readonly class DownloadsCommentSubject implements CommentSubjectInterface
+final readonly class DownloadsCommentSubject implements CommentSubjectInterface, CommentAudienceInterface
 {
     public const string TYPE = 'downloads';
 
@@ -64,6 +66,18 @@ final readonly class DownloadsCommentSubject implements CommentSubjectInterface
                 ['name' => (string) $file->rus_name, 'url' => $url],
             ],
         );
+    }
+
+    public function visibleTo(Identity $identity, int $id): bool
+    {
+        if (! config('johncms.mod_down_comm') && ! $this->access->allowsFor($identity, DownloadsPermissions::COMMENTS_ALWAYS_VIEW)) {
+            return false;
+        }
+
+        $file = $this->files->findFile($id);
+
+        return $file !== null
+            && ($file->type !== 3 || $this->access->allowsFor($identity, DownloadsPermissions::MODERATE));
     }
 
     public function hiddenIds(): ?array

@@ -9,6 +9,7 @@ use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploadBindException;
 use Johncms\EditorUploads\EditorUploads;
 use Johncms\Modules\Guestbook\Application\DTO\CreateGuestbookEntryDTO;
+use Johncms\Modules\Guestbook\Application\Services\GuestbookMentions;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookReplyNotifier;
 use Johncms\Modules\Guestbook\Application\Uploads\GuestbookEditorUploads;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
@@ -24,6 +25,7 @@ final readonly class CreateGuestbookEntryUseCase
         private EditorUploads $uploads,
         private TransactionManagerInterface $transactions,
         private GuestbookReplyNotifier $replyNotifier,
+        private GuestbookMentions $mentions,
     ) {
     }
 
@@ -60,6 +62,8 @@ final readonly class CreateGuestbookEntryUseCase
             if ($answered !== null) {
                 $this->replyNotifier->replied($answered, $entry);
             }
+            // The author answered was told already, by the answer itself.
+            $this->mentions->written($entry, alreadyTold: $answered !== null ? [(int) $answered->user_id] : []);
 
             if ($this->currentUser->isValid()) {
                 $this->userRepository->registerGuestbookPost($this->currentUser->user());
