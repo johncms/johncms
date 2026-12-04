@@ -32,7 +32,7 @@ final readonly class LinkedAccountsController
     public function index(): ViewResponse
     {
         $title = __('Linked accounts');
-        $this->navChain->add(__('Personal'), '/profile/account');
+        $this->navChain->add(__('My Account'), '/profile/account');
         $this->navChain->add($title);
 
         $accounts = $this->getLinkedAccounts->execute();

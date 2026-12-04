@@ -12,6 +12,7 @@ use Johncms\Modules\Profile\Application\Exceptions\ProfileAccessForbiddenExcepti
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
 use Johncms\Modules\Profile\Application\UseCases\GetEditContextUseCase;
 use Johncms\Modules\Profile\Application\UseCases\UploadPhotoUseCase;
+use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
@@ -22,6 +23,7 @@ final readonly class PhotoController
 {
     public function __construct(
         private NavChain $navChain,
+        private ProfileBreadcrumb $profileBreadcrumb,
         private Session $session,
         private GetEditContextUseCase $getEditContextUseCase,
         private UploadPhotoUseCase $uploadPhotoUseCase,
@@ -65,7 +67,7 @@ final readonly class PhotoController
     {
         $title = __('Upload Photo');
 
-        $this->navChain->add($context->isSelf ? __('My Profile') : __('Profile'), '/profile/' . $context->profileUser->id);
+        $this->profileBreadcrumb->add($context->profileUser->id, $context->profileUser->name);
         $this->navChain->add($title);
 
         return new ViewResponse(

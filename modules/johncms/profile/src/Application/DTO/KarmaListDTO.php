@@ -15,6 +15,7 @@ final readonly class KarmaListDTO
         public array $filters,
         public ?string $resetUrl,
         public string $backUrl,
+        public string $profileName,
     ) {
     }
 }

@@ -13,6 +13,10 @@ use Johncms\Modules\Profile\Application\Exceptions\ChangePasswordException;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
 use Johncms\Modules\Profile\Domain\Repository\ProfileUserRepositoryInterface;
 
+/**
+ * The signed-in member changes their own password. Somebody else's password is changed in the
+ * panel, never here.
+ */
 final readonly class ChangePasswordUseCase
 {
     public function __construct(
@@ -25,23 +29,17 @@ final readonly class ChangePasswordUseCase
 
     public function execute(ChangePasswordCommand $command): void
     {
-        $profileUser = $this->profileUserRepository->findById($command->profileUserId);
-        if ($profileUser === null) {
+        $user = $this->profileUserRepository->findById($this->currentUser->id());
+        if ($user === null) {
             throw new ProfileNotFoundException();
         }
 
-        $isSelf = $profileUser->id === $this->currentUser->id();
-
         $errors = [];
-        if ($isSelf) {
-            if (! $command->oldPassword || ! $command->newPassword || ! $command->confirmPassword) {
-                $errors['_form'][] = __('It is necessary to fill in all fields');
-            }
-        } elseif (! $command->newPassword || ! $command->confirmPassword) {
+        if (! $command->oldPassword || ! $command->newPassword || ! $command->confirmPassword) {
             $errors['_form'][] = __('It is necessary to fill in all fields');
         }
 
-        if (! $errors && $isSelf && ! $this->hasher->verify($command->oldPassword, $profileUser->password)) {
+        if (! $errors && ! $this->hasher->verify($command->oldPassword, $user->password)) {
             $errors['oldpass'][] = __('Old password entered incorrectly');
         }
 
@@ -58,9 +56,7 @@ final readonly class ChangePasswordUseCase
             throw new ChangePasswordException($errors);
         }
 
-        $this->profileUserRepository->updatePassword($profileUser->id, $this->hasher->hash($command->newPassword));
-        // The owner changing their own password and an administrator changing it for them are the
-        // same row here, told apart by the actor the logger fills in.
-        $this->eventLogger->log(AuthEventType::PasswordChanged, $profileUser->id);
+        $this->profileUserRepository->updatePassword($user->id, $this->hasher->hash($command->newPassword));
+        $this->eventLogger->log(AuthEventType::PasswordChanged, $user->id);
     }
 }

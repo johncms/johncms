@@ -17,19 +17,21 @@ msgstr ""
 #: modules/johncms/mail/src/Application/Controllers/ChatController.php:201
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:33
 #: modules/johncms/mail/src/Application/Notifications/NewMailNotificationProvider.php:28
-#: modules/johncms/mail/templates/public/components/nav.twig:11
-msgid "Mail"
+#: modules/johncms/mail/templates/public/chat.twig:48
+#: modules/johncms/mail/templates/public/components/nav.twig:13
+#: modules/johncms/mail/templates/public/components/nav.twig:14
+msgid "Messages"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:25
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:28
-#: modules/johncms/mail/templates/public/components/nav.twig:9
+#: modules/johncms/mail/templates/public/components/nav.twig:10
 msgid "Blacklist"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:34
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:35
-#: modules/johncms/mail/templates/public/components/nav.twig:8
+#: modules/johncms/mail/templates/public/components/nav.twig:9
 msgid "Files"
 msgstr ""
 
@@ -42,7 +44,7 @@ msgid "A message can be changed only within a day after it was sent."
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Middlewares/MailAvailabilityMiddleware.php:34
-msgid "The mail is unavailable until the site update completes."
+msgid "Messages are unavailable until the site update completes."
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:135
@@ -160,11 +162,6 @@ msgstr ""
 #: modules/johncms/mail/templates/public/chat.twig:66
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:13
 msgid "New message"
-msgstr ""
-
-#: modules/johncms/mail/templates/public/chat.twig:48
-#: modules/johncms/mail/templates/public/components/nav.twig:7
-msgid "Messages"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/chat.twig:63
@@ -397,6 +394,15 @@ msgstr ""
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:142
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:143
 msgid "Send"
+msgstr ""
+
+#: modules/johncms/mail/templates/public/components/nav.twig:8
+msgid "Dialogs"
+msgstr ""
+
+#: modules/johncms/mail/templates/public/components/nav.twig:22
+#: modules/johncms/mail/templates/public/components/nav.twig:24
+msgid "Who can write to me"
 msgstr ""
 
 #: modules/johncms/mail/templates/public/components/recipients.twig:23

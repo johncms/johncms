@@ -10,6 +10,7 @@ final readonly class AccountRow
         public string $title,
         public string $url,
         public int $count,
+        public string $icon = 'folder',
     ) {
     }
 }

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Mail;
 
+use Dom\HTMLDocument;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Modules\Mail\Domain\MessagePolicy;
 use Johncms\Modules\Mail\Domain\Repository\BlocklistRepositoryInterface;
@@ -13,6 +14,18 @@ use Tests\Support\FunctionalUserFactory;
 
 final class ChatPageTest extends FunctionalTestCase
 {
+    public function testEverySectionOfTheMessagesHasOneHeading(): void
+    {
+        $cookies = $this->actingAs(FunctionalUserFactory::create());
+
+        foreach (['/mail', '/mail/files', '/mail/blocklist'] as $url) {
+            $response = $this->handleRequest($url, cookies: $cookies, catch: false);
+            $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+
+            self::assertCount(1, $page->querySelectorAll('h1'), $url);
+        }
+    }
+
     public function testTheConversationAndItsPreviewAreVisibleOnlyToParticipants(): void
     {
         $alice = FunctionalUserFactory::create();

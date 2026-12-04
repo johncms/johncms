@@ -14,6 +14,7 @@ use Johncms\Modules\Profile\Application\Exceptions\ProfileAccessForbiddenExcepti
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
 use Johncms\Modules\Profile\Application\UseCases\GetBanFormContextUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetBanHistoryUseCase;
+use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
@@ -28,6 +29,7 @@ final readonly class BanController
 {
     public function __construct(
         private NavChain $navChain,
+        private ProfileBreadcrumb $profileBreadcrumb,
         private Session $session,
         private CurrentUser $currentUser,
         private BanAccess $banAccess,
@@ -153,7 +155,7 @@ final readonly class BanController
     {
         $title = __('Violations History');
 
-        $this->navChain->add(__('User Profile'), '/profile/' . $profileId);
+        $this->profileBreadcrumb->add($profileId, $dto->userName);
         $this->navChain->add($title);
 
         return new ViewResponse(
@@ -176,7 +178,7 @@ final readonly class BanController
     {
         $title = __('Ban the User');
 
-        $this->navChain->add(__('User Profile'), '/profile/' . $target->id);
+        $this->profileBreadcrumb->add($target->id, $target->name);
         $this->navChain->add($title);
 
         return new ViewResponse(

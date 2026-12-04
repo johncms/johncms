@@ -621,3 +621,12 @@ msgstr "Удалить сообщение?"
 
 msgid "Clear the conversation?"
 msgstr "Очистить переписку?"
+
+msgid "Dialogs"
+msgstr "Диалоги"
+
+msgid "Who can write to me"
+msgstr "Кто может мне писать"
+
+msgid "Messages are unavailable until the site update completes."
+msgstr "Сообщения недоступны до завершения обновления сайта."

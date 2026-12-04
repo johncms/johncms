@@ -30,7 +30,7 @@ final readonly class FilesController
         }
 
         $this->navChain->add(__('My Account'), '/profile/account');
-        $this->navChain->add(__('Mail'), '/mail');
+        $this->navChain->add(__('Messages'), '/mail');
         $this->navChain->add(__('Files'));
         $meta = new PageMeta(__('Files'), $pagination->getCurrentPage());
 

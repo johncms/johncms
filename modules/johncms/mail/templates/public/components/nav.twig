@@ -1,14 +1,17 @@
 {#
-    The sections of the mail: the conversations, the attached files and the blacklist.
+    The heading and the sections of the messages: the conversations, the attached files and the
+    blacklist, with a way to the setting of who may write.
 
     @var active string Key of the section being looked at.
 #}
 {% set tabs = {
-    chat:      {name: __('Messages'),  url: '/mail',           icon: 'message-square'},
+    chat:      {name: __('Dialogs'),   url: '/mail',           icon: 'message-square'},
     files:     {name: __('Files'),     url: '/mail/files',     icon: 'paperclip'},
     blocklist: {name: __('Blacklist'), url: '/mail/blocklist', icon: 'ban'}
 } %}
-<nav class="nav nav-underline site-mail-nav" aria-label="{{ __('Mail') }}">
+{# The frame takes the height of the screen, so the heading is for screen readers only. #}
+<h1 class="visually-hidden">{{ __('Messages') }}</h1>
+<nav class="nav nav-underline site-mail-nav" aria-label="{{ __('Messages') }}">
     {% for key, tab in tabs %}
         <a href="{{ tab.url }}" class="nav-link {{ key == active|default('') ? 'active' : '' }}"
            {% if key == active|default('') %}aria-current="page"{% endif %}>
@@ -16,4 +19,8 @@
             <span>{{ tab.name }}</span>
         </a>
     {% endfor %}
+    <a href="/profile/settings/mail" class="nav-link site-mail-nav__settings" title="{{ __('Who can write to me') }}">
+        {% include '@theme/components/icon.twig' with {name: 'settings', size: 15} only %}
+        <span class="site-mail-nav__settings-text">{{ __('Who can write to me') }}</span>
+    </a>
 </nav>

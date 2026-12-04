@@ -164,6 +164,9 @@
       'The change was not saved. Try again.' => 'Изменение не сохранилось. Попробуйте ещё раз.',
       'Delete the message?' => 'Удалить сообщение?',
       'Clear the conversation?' => 'Очистить переписку?',
+      'Dialogs' => 'Диалоги',
+      'Who can write to me' => 'Кто может мне писать',
+      'Messages are unavailable until the site update completes.' => 'Сообщения недоступны до завершения обновления сайта.',
     ),
   ),
 );

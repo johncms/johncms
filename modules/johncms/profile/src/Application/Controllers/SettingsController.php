@@ -50,7 +50,7 @@ final readonly class SettingsController
             $data['lng_list'] = $config['lng_list'];
         }
 
-        return $this->renderPage('@profile/public/settings.twig', __('General setting'), $data);
+        return $this->renderPage('@profile/public/settings.twig', $data);
     }
 
     public function saveGeneral(Request $request): ViewResponse
@@ -126,7 +126,6 @@ final readonly class SettingsController
     {
         return $this->renderPage(
             '@profile/public/forum-settings.twig',
-            __('Forum'),
             [
                 'buttons'         => $this->buttons('forum'),
                 'form_action'     => '/profile/settings/forum',
@@ -143,7 +142,6 @@ final readonly class SettingsController
     {
         return $this->renderPage(
             '@profile/public/mail-settings.twig',
-            __('Mail'),
             [
                 'buttons'         => $this->buttons('mail'),
                 'form_action'     => '/profile/settings/mail',
@@ -154,12 +152,15 @@ final readonly class SettingsController
     }
 
     /**
+     * Every tab is the same page, "Settings": the tabs name the section, the heading and the
+     * breadcrumbs do not repeat it.
+     *
      * @param array<string, mixed> $data
      */
-    private function renderPage(string $template, string $title, array $data): ViewResponse
+    private function renderPage(string $template, array $data): ViewResponse
     {
+        $title = __('Settings');
         $this->navChain->add(__('My Account'), '/profile/account');
-        $this->navChain->add(__('Settings'), '/profile/settings');
         $this->navChain->add($title);
 
         return new ViewResponse(
@@ -179,7 +180,7 @@ final readonly class SettingsController
         return [
             [
                 'url'    => '/profile/settings',
-                'name'   => __('General setting'),
+                'name'   => __('General'),
                 'active' => $active === 'general',
             ],
             [
@@ -189,7 +190,7 @@ final readonly class SettingsController
             ],
             [
                 'url'    => '/profile/settings/mail',
-                'name'   => __('Mail'),
+                'name'   => __('Messages'),
                 'active' => $active === 'mail',
             ],
         ];

@@ -245,12 +245,11 @@
                         <input type="checkbox" class="form-check-input" name="karma_off" value="1" id="karma_off"{% if form_data.karma_off %} checked{% endif %}>
                         <label class="form-check-label" for="karma_off">{{ __('Prohibit Karma') }}</label>
                     </div>
-                    <div class="mt-2 mb-3">
-                        <a href="/profile/{{ user.id }}/password" class="btn btn-outline-primary btn-sm">{{ __('Change Password') }}</a>
-                        {% if can_reset_settings %}
+                    {% if can_reset_settings %}
+                        <div class="mt-2 mb-3">
                             <button type="submit" formaction="/profile/{{ user.id }}/reset-settings" formmethod="post" formnovalidate class="btn btn-outline-primary btn-sm">{{ __('Reset User options to default') }}</button>
-                        {% endif %}
-                    </div>
+                        </div>
+                    {% endif %}
 
                     <h3>{{ __('Select gender') }}</h3>
                     {% for gender in genders %}

@@ -26,6 +26,22 @@
 
   .nav-link { display: inline-flex; align-items: center; gap: .4375rem; font-size: .875rem; white-space: nowrap; }
   .nav-link.active { font-weight: 600; border-block-end-color: var(--accent); }
+  &__settings { margin-inline-start: auto; }
+
+  // On a phone the tabs take the width: the setting keeps only its icon, the text stays for
+  // screen readers
+  @media (max-width: 575.98px) {
+    --bs-nav-underline-gap: 1rem;
+
+    &__settings-text {
+      position: absolute;
+      inline-size: 1px;
+      block-size: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
 }
 
 .site-mail {

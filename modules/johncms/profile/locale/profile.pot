@@ -2,17 +2,31 @@ msgid ""
 msgstr ""
 "X-Domain: profile\n"
 
+#: themes/default/templates/components/site-topbar.twig:20
+#: themes/default/templates/components/site-topbar.twig:39
+#: modules/johncms/auth/src/Application/Controllers/LogoutController.php:39
+#: modules/johncms/profile/src/Application/Controllers/AccountController.php:28
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:67
+#: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:35
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:40
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:163
+msgid "My Account"
+msgstr ""
+
+#: themes/default/templates/components/site-topbar.twig:31
+#: modules/johncms/profile/templates/public/account.twig:49
+msgid "Public profile"
+msgstr ""
+
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:61
-#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:167
-#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:68
-msgid "Profile"
+#: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:29
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:109
+msgid "My Profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:71
 #: modules/johncms/profile/src/Application/Notifications/GuestbookNotificationProvider.php:34
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:47
-#: modules/johncms/profile/templates/public/account.twig:10
 #: modules/johncms/profile/templates/public/ban.twig:35
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:16
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:25
@@ -52,7 +66,7 @@ msgid "The entry was saved"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:79
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:143
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:145
 msgid "The entry was deleted"
 msgstr ""
 
@@ -80,13 +94,9 @@ msgstr ""
 msgid "Enter the text of the entry"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/AccountController.php:23
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:161
-msgid "My Account"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:62
-#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:73
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:64
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:75
+#: modules/johncms/profile/templates/public/account.twig:63
 #: modules/johncms/profile/templates/public/activity.twig:15
 #: modules/johncms/profile/templates/public/view.twig:219
 #: modules/johncms/profile/templates/public/view.twig:239
@@ -94,181 +104,161 @@ msgstr ""
 msgid "Activity"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:70
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:72
 #, php-format
 msgid "Activity: %s"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:100
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:193
+#: modules/johncms/profile/templates/public/account.twig:23
 msgid "Messages"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:105
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
 msgid "Themes"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:110
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
 msgid "Guestbook entries"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:53
-#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:53
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:55
+#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:55
 msgid "An error occurred"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:60
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:62
 msgid "The avatar is successfully uploaded"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:66
-#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:102
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:104
 msgid "Upload Avatar"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:167
-#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:68
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:109
-msgid "My Profile"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:95
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:97
 msgid "User banned"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:109
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:130
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:225
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:234
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:139
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:111
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:132
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:227
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:236
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:141
 msgid "Wrong data"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:116
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:118
 msgid "Ban terminated"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:135
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:137
 msgid "Ban deleted"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:148
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:150
 msgid "Violations history cleared"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:154
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:156
 msgid "Violations History"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:156
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:179
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:164
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:187
-#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:30
-#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:109
-msgid "User Profile"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:177
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:201
-#: modules/johncms/profile/src/Application/Controllers/BanController.php:214
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:203
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:216
 msgid "Ban the User"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:37
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:39
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:50
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:70
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:72
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:101
-#: modules/johncms/profile/templates/public/account.twig:13
-#: modules/johncms/profile/templates/public/edit.twig:249
-msgid "Change Password"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:95
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:59
 msgid "Password successfully changed"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:67
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:157
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:66
+#: modules/johncms/profile/templates/public/account.twig:37
+msgid "Change Password"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:69
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:159
 msgid "Data saved"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:79
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:81
 msgid "Avatar is successfully removed"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:91
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:93
 msgid "Photo is successfully removed"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:165
-#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:200
-#: modules/johncms/profile/templates/public/account.twig:28
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:167
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:202
+#: modules/johncms/profile/templates/public/account.twig:61
 msgid "Edit Profile"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:29
+#: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:31
 #: modules/johncms/profile/templates/public/view.twig:301
 msgid "IP History"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:67
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:165
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:185
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:188
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:210
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:224
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:69
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:167
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:187
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:190
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:212
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:226
 #: modules/johncms/profile/templates/public/karma.twig:21
 #: modules/johncms/profile/templates/public/view.twig:182
 #: modules/johncms/profile/templates/public/view.twig:186
 msgid "Karma"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:75
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:235
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:77
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:237
 msgid "Access forbidden"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:87
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
 msgid "New responses"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:124
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:197
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:199
 msgid "Vote for"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:214
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:216
 #: modules/johncms/profile/templates/public/components/list-footer.twig:9
 msgid "Back"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:34
-#: modules/johncms/profile/templates/public/account.twig:15
+#: modules/johncms/profile/templates/public/account.twig:39
 msgid "Linked accounts"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:35
-#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:40
-msgid "Personal"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:58
 msgid "The service has been detached"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:60
+#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:62
 msgid "The photo is successfully uploaded"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:66
-#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:102
+#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:68
+#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:104
 msgid "Upload Photo"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:30
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:109
+msgid "User Profile"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:26
@@ -281,7 +271,7 @@ msgid "For user %s default settings were set."
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
-#: modules/johncms/profile/templates/public/account.twig:14
+#: modules/johncms/profile/templates/public/account.twig:38
 msgid "My Devices"
 msgstr ""
 
@@ -295,41 +285,34 @@ msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
 msgstr[0] ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:53
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:182
-msgid "General setting"
-msgstr ""
-
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:95
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:118
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:201
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:202
 msgid "Settings saved successfully"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:102
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:205
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:206
 msgid "Default settings are set"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:129
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:187
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:162
+#: modules/johncms/profile/templates/public/account.twig:36
+#: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
+msgid "Settings"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:183
+msgid "General"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:188
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
 #: modules/johncms/profile/templates/public/ban.twig:41
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:16
-#: modules/johncms/profile/templates/public/components/statistics-preview.twig:10
-#: modules/johncms/profile/templates/public/components/statistics-preview.twig:14
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:11
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:15
 msgid "Forum"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:146
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:192
-#: modules/johncms/profile/templates/public/account.twig:9
-msgid "Mail"
-msgstr ""
-
-#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:162
-#: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
-msgid "Settings"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
@@ -345,20 +328,19 @@ msgstr ""
 msgid "Delete a karma entry"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:38
-#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:41
+#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:45
+#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:43
 msgid "Old password entered incorrectly"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:49
+#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:47
 msgid "The password confirmation you entered is wrong"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:54
+#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:52
 msgid "The password must contain at least 6 characters"
 msgstr ""
 
@@ -383,7 +365,7 @@ msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:45
 #: modules/johncms/profile/templates/public/ban.twig:31
-#: modules/johncms/profile/templates/public/components/statistics-preview.twig:38
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:37
 msgid "Comments"
 msgstr ""
 
@@ -501,20 +483,28 @@ msgstr ""
 msgid "The weight of the file exceeds"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/account.twig:12
-msgid "System Settings"
+#: modules/johncms/profile/templates/public/account.twig:21
+msgid "Communication"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/account.twig:24
+msgid "My guestbook"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/account.twig:29
+msgid "Sections"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/account.twig:34
+msgid "Account and security"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/account.twig:58
 #: modules/johncms/profile/templates/public/view.twig:127
 msgid "Registered"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/account.twig:25
-msgid "Public profile"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/account.twig:42
+#: modules/johncms/profile/templates/public/account.twig:79
 msgid "Unread messages"
 msgstr ""
 
@@ -597,12 +587,12 @@ msgid "Apply Ban"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/ban.twig:84
-#: modules/johncms/profile/templates/public/edit.twig:274
+#: modules/johncms/profile/templates/public/edit.twig:273
 #: modules/johncms/profile/templates/public/forum-settings.twig:30
 #: modules/johncms/profile/templates/public/images.twig:26
 #: modules/johncms/profile/templates/public/karma-vote.twig:36
 #: modules/johncms/profile/templates/public/mail-settings.twig:35
-#: modules/johncms/profile/templates/public/password.twig:56
+#: modules/johncms/profile/templates/public/password.twig:53
 #: modules/johncms/profile/templates/public/settings.twig:92
 msgid "Cancel"
 msgstr ""
@@ -765,27 +755,27 @@ msgstr ""
 msgid "Prohibit Karma"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:251
+#: modules/johncms/profile/templates/public/edit.twig:250
 msgid "Reset User options to default"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:255
+#: modules/johncms/profile/templates/public/edit.twig:254
 msgid "Select gender"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:265
+#: modules/johncms/profile/templates/public/edit.twig:264
 msgid "Position on the Site"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:267
+#: modules/johncms/profile/templates/public/edit.twig:266
 msgid "Roles of the account"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/edit.twig:273
+#: modules/johncms/profile/templates/public/edit.twig:272
 #: modules/johncms/profile/templates/public/forum-settings.twig:29
 #: modules/johncms/profile/templates/public/images.twig:25
 #: modules/johncms/profile/templates/public/mail-settings.twig:34
-#: modules/johncms/profile/templates/public/password.twig:55
+#: modules/johncms/profile/templates/public/password.twig:52
 #: modules/johncms/profile/templates/public/settings.twig:91
 msgid "Save"
 msgstr ""
@@ -877,18 +867,18 @@ msgstr ""
 msgid "Those in your blacklist cannot write to you either way."
 msgstr ""
 
-#: modules/johncms/profile/templates/public/password.twig:20
-#: modules/johncms/profile/templates/public/password.twig:26
+#: modules/johncms/profile/templates/public/password.twig:18
+#: modules/johncms/profile/templates/public/password.twig:24
 msgid "Enter old password"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/password.twig:33
-#: modules/johncms/profile/templates/public/password.twig:39
+#: modules/johncms/profile/templates/public/password.twig:30
+#: modules/johncms/profile/templates/public/password.twig:36
 msgid "Enter new password"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/password.twig:44
-#: modules/johncms/profile/templates/public/password.twig:50
+#: modules/johncms/profile/templates/public/password.twig:41
+#: modules/johncms/profile/templates/public/password.twig:47
 msgid "Repeat password"
 msgstr ""
 

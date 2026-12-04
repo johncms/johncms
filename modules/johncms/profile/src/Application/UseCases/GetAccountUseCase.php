@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Profile\Application\UseCases;
 
+use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Mail\Domain\Repository\DialogRepositoryInterface;
 use Johncms\Modules\Profile\Application\DTO\AccountDTO;
@@ -19,6 +20,7 @@ final readonly class GetAccountUseCase
         private DialogRepositoryInterface $dialogs,
         private GetProfileStatisticsUseCase $statistics,
         private DateFormatterInterface $dateFormatter,
+        private StaffTitles $staffTitles,
     ) {
     }
 
@@ -36,7 +38,9 @@ final readonly class GetAccountUseCase
 
         return new AccountDTO(
             userId: $user->id,
-            name: $user->name,
+            displayName: $user->imname ?: $user->name,
+            login: $user->name,
+            staffTitle: $this->staffTitles->titleFor($user->id),
             registered: $this->dateFormatter->day($user->datereg),
             activity: $this->statistics->visibleActivity($user),
             extraRows: $extraRows,

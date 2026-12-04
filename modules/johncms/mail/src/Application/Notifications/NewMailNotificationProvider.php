@@ -25,7 +25,7 @@ final readonly class NewMailNotificationProvider implements SystemNotificationPr
         $count = $this->dialogs->unreadCount($this->currentUser->id());
 
         if ($count > 0) {
-            yield new SystemNotification('new_mail', d__('mail', 'Mail'), '/mail', $count, icon: 'mail');
+            yield new SystemNotification('new_mail', d__('mail', 'Messages'), '/mail', $count, icon: 'mail');
         }
     }
 }

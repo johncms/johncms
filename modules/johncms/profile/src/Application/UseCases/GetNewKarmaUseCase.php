@@ -57,6 +57,7 @@ final readonly class GetNewKarmaUseCase
             filters: [],
             resetUrl: null,
             backUrl: '/profile/' . $userId,
+            profileName: $this->currentUser->user()->name,
         );
     }
 }

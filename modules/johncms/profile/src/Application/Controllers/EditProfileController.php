@@ -15,6 +15,7 @@ use Johncms\Modules\Profile\Application\UseCases\DeleteAvatarUseCase;
 use Johncms\Modules\Profile\Application\UseCases\DeletePhotoUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetEditContextUseCase;
 use Johncms\Modules\Profile\Application\UseCases\UpdateProfileUseCase;
+use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
@@ -27,6 +28,7 @@ final readonly class EditProfileController
 {
     public function __construct(
         private NavChain $navChain,
+        private ProfileBreadcrumb $profileBreadcrumb,
         private GetEditContextUseCase $getEditContextUseCase,
         private UpdateProfileUseCase $updateProfileUseCase,
         private DeleteAvatarUseCase $deleteAvatarUseCase,
@@ -164,7 +166,7 @@ final readonly class EditProfileController
     {
         $title = __('Edit Profile');
 
-        $this->navChain->add($context->isSelf ? __('My Profile') : __('Profile'), '/profile/' . $context->profileUser->id);
+        $this->profileBreadcrumb->add($context->profileUser->id, $context->profileUser->name);
         $this->navChain->add($title);
 
         $userArray = $context->profileUser->toArray();

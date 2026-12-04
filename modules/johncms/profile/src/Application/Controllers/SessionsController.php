@@ -37,7 +37,7 @@ final readonly class SessionsController
     public function index(): ViewResponse
     {
         $title = __('My Devices');
-        $this->navChain->add(__('Personal'), '/profile/account');
+        $this->navChain->add(__('My Account'), '/profile/account');
         $this->navChain->add($title);
 
         return new ViewResponse(

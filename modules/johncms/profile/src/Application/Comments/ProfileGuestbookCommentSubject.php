@@ -58,7 +58,7 @@ final readonly class ProfileGuestbookCommentSubject implements CommentSubjectInt
             ownerId: $owner->id,
             ownerCanDelete: true,
             breadcrumbs: [
-                ['name' => d__('profile', 'Profile') . ': ' . $owner->name, 'url' => $url],
+                ['name' => $owner->id === $this->currentUser->id() ? d__('profile', 'My Profile') : $owner->name, 'url' => $url],
             ],
             wording: $this->wording(),
         );

@@ -79,6 +79,7 @@ final readonly class GetKarmaListUseCase
             filters: $filters,
             resetUrl: $mayDelete ? $base . '/clean' : null,
             backUrl: '/profile/' . $target->id,
+            profileName: $target->name,
         );
     }
 

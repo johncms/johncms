@@ -22,6 +22,7 @@ use Johncms\Modules\Profile\Application\UseCases\GetKarmaListUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetNewKarmaUseCase;
 use Johncms\Modules\Profile\Application\UseCases\GetVoteContextUseCase;
 use Johncms\Modules\Profile\Application\UseCases\VoteKarmaUseCase;
+use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
@@ -31,6 +32,7 @@ final readonly class KarmaController
 {
     public function __construct(
         private NavChain $navChain,
+        private ProfileBreadcrumb $profileBreadcrumb,
         private Session $session,
         private CurrentUser $currentUser,
         private AccessCheckerInterface $accessChecker,
@@ -161,7 +163,7 @@ final readonly class KarmaController
 
     private function renderList(string $title, int $profileId, KarmaListDTO $dto, Pagination $pagination): ViewResponse
     {
-        $this->navChain->add(__('User Profile'), '/profile/' . $profileId);
+        $this->profileBreadcrumb->add($profileId, $dto->profileName);
         $this->navChain->add(__('Karma'));
 
         return new ViewResponse(
@@ -184,7 +186,7 @@ final readonly class KarmaController
     {
         $title = __('Karma');
 
-        $this->navChain->add(__('User Profile'), '/profile/' . $context->targetId);
+        $this->profileBreadcrumb->add($context->targetId, $context->targetName);
         $this->navChain->add(__('Karma'));
 
         return new ViewResponse(

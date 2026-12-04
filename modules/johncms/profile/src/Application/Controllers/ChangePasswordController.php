@@ -4,113 +4,78 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Profile\Application\Controllers;
 
+use Johncms\Auth\CurrentUser;
 use Johncms\Auth\Session\SessionRevocationReason;
 use Johncms\Auth\Session\SignInManager;
-use Johncms\Http\View\ViewResponse;
-use Johncms\Modules\Profile\Application\DTO\ChangePasswordCommand;
-use Johncms\Modules\Profile\Application\DTO\ChangePasswordContextDTO;
-use Johncms\Modules\Profile\Application\Exceptions\ChangePasswordException;
-use Johncms\Modules\Profile\Application\Exceptions\ProfileAccessForbiddenException;
-use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
-use Johncms\Modules\Profile\Application\UseCases\ChangePasswordUseCase;
-use Johncms\Modules\Profile\Application\UseCases\GetChangePasswordContextUseCase;
-use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
+use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Profile\Application\DTO\ChangePasswordCommand;
+use Johncms\Modules\Profile\Application\Exceptions\ChangePasswordException;
+use Johncms\Modules\Profile\Application\UseCases\ChangePasswordUseCase;
+use Johncms\NavChain;
 
+/**
+ * The member changes their own password from the account. An administrator changes somebody
+ * else's in the panel.
+ */
 final readonly class ChangePasswordController
 {
+    private const URL = '/profile/password';
+
     public function __construct(
         private NavChain $navChain,
         private Session $session,
-        private GetChangePasswordContextUseCase $getChangePasswordContextUseCase,
+        private CurrentUser $currentUser,
         private ChangePasswordUseCase $changePasswordUseCase,
         private SignInManager $signInManager,
     ) {
     }
 
-    public function form(int $id): ViewResponse
+    public function form(): ViewResponse
     {
-        try {
-            $context = $this->getChangePasswordContextUseCase->execute($id);
-        } catch (ProfileNotFoundException $e) {
-            return $this->renderError(__('Change Password'), $e->getMessage());
-        } catch (ProfileAccessForbiddenException $e) {
-            return $this->renderError(__('Change Password'), $e->getMessage(), 403);
-        }
-
-        return $this->renderForm($context);
+        return $this->renderForm();
     }
 
-    /** @param array<string, list<string>> $errors */
-    private function renderForm(ChangePasswordContextDTO $context, array $errors = []): ViewResponse
+    public function change(Request $request): ViewResponse
     {
-        $title = $this->buildTitle($context);
-        $this->navChain->add($context->profileUserName, '/profile/' . $context->profileUserId);
-        $this->navChain->add(__('Change Password'));
-
-        return new ViewResponse(
-            '@profile/public/password.twig',
-            [
-                'title'                   => $title,
-                'page_title'              => $title,
-                'form_action'             => '/profile/' . $context->profileUserId . '/password',
-                'show_old_password_field' => $context->isSelf,
-                'back_url'                => '/profile/' . $context->profileUserId,
-                'errors'                  => $errors,
-            ]
-        );
-    }
-
-    public function change(Request $request, int $id): ViewResponse
-    {
-        try {
-            $context = $this->getChangePasswordContextUseCase->execute($id);
-        } catch (ProfileNotFoundException $e) {
-            return $this->renderError(__('Change Password'), $e->getMessage());
-        } catch (ProfileAccessForbiddenException $e) {
-            return $this->renderError(__('Change Password'), $e->getMessage(), 403);
-        }
-
-        $newPassword = trim($request->body('newpass', ''));
-
         try {
             $this->changePasswordUseCase->execute(new ChangePasswordCommand(
-                profileUserId: $context->profileUserId,
                 oldPassword: trim($request->body('oldpass', '')),
-                newPassword: $newPassword,
+                newPassword: trim($request->body('newpass', '')),
                 confirmPassword: trim($request->body('newconf', '')),
             ));
         } catch (ChangePasswordException $e) {
-            return $this->renderForm($context, $e->getErrors());
+            return $this->renderForm($e->getErrors());
         }
 
         // A changed password closes every other session: whoever knew the old one — including
         // somebody holding a copy of the cookie — is signed out everywhere but here.
         $this->signInManager->signOutEverywhereElse(
-            $context->profileUserId,
+            $this->currentUser->id(),
             SessionRevocationReason::PasswordChange
         );
 
-        $this->session->flash('profile.view.message', __('Password successfully changed'));
-        redirect('/profile/' . $context->profileUserId);
+        $this->session->flash(AccountController::MESSAGE_FLASH, __('Password successfully changed'));
+        redirect('/profile/account');
     }
 
-    private function buildTitle(ChangePasswordContextDTO $context): string
+    /** @param array<string, list<string>> $errors */
+    private function renderForm(array $errors = []): ViewResponse
     {
-        return $context->profileUserName . ': ' . __('Change Password');
-    }
+        $title = __('Change Password');
+        $this->navChain->add(__('My Account'), '/profile/account');
+        $this->navChain->add($title);
 
-    private function renderError(string $title, string $message, int $status = 200): ViewResponse
-    {
         return new ViewResponse(
-            '@theme/pages/result.twig',
+            '@profile/public/password.twig',
             [
-                'title'   => $title,
-                'type'    => 'alert-danger',
-                'message' => $message,
-            ],
-            $status
+                'title'       => $title,
+                'page_title'  => $title,
+                'form_action' => self::URL,
+                'back_url'    => '/profile/account',
+                'errors'      => $errors,
+            ]
         );
     }
 }

@@ -1,5 +1,6 @@
 {#
     The figures of a member in their profile, as a strip: the number above, its caption below.
+    A figure with a page of its own links to it; all of them look alike, the link shows on hover.
 
     @var activity array{forum: ?int, guestbook: ?int, comments: int}
     @var user_id int
@@ -10,9 +11,8 @@
             <dt>{{ __('Forum') }}</dt>
             <dd>
                 {% if app.user.isValid %}
-                    <a class="stretched-link text-decoration-none d-inline-flex align-items-center gap-1" href="/profile/{{ user_id }}/activity">
+                    <a class="site-profile__figure-link stretched-link" href="/profile/{{ user_id }}/activity">
                         <span class="visually-hidden">{{ __('Forum') }} </span>{{ activity.forum|format_number }}
-                        {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}
                     </a>
                 {% else %}
                     {{ activity.forum|format_number }}
@@ -25,9 +25,8 @@
             <dt>{{ __('Guestbook') }}</dt>
             <dd>
                 {% if app.user.isValid %}
-                    <a class="stretched-link text-decoration-none d-inline-flex align-items-center gap-1" href="/profile/{{ user_id }}/activity/comments">
+                    <a class="site-profile__figure-link stretched-link" href="/profile/{{ user_id }}/activity/comments">
                         <span class="visually-hidden">{{ __('Guestbook') }} </span>{{ activity.guestbook|format_number }}
-                        {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 12, class: 'site-icon--directional'} only %}
                     </a>
                 {% else %}
                     {{ activity.guestbook|format_number }}

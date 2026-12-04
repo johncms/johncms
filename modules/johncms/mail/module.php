@@ -15,5 +15,5 @@ return [
     // everything else uses: @mail in a template, d__('mail', …), --source=mail.
     'key'   => 'johncms/mail',
     'alias' => 'mail',
-    'name'  => 'Mail',
+    'name'  => 'Messages',
 ];

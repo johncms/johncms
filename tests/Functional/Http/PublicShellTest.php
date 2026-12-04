@@ -37,8 +37,7 @@ final class PublicShellTest extends FunctionalTestCase
 
         self::assertNull($page->querySelector('.site-user'), 'The account menu of a member lives in the topbar only.');
         self::assertNull($page->querySelector('[data-site-menu="staff"]'));
-        self::assertSame('A <member>', $page->querySelector('[data-site-account] .site-popover__header')?->textContent);
-        self::assertNotNull($page->querySelector('[data-site-account] a[href="/profile/' . $user->id . '"]'));
+        self::assertSame('A <member>', $page->querySelector('[data-site-account] a[href="/profile/' . $user->id . '"] .site-popover__identity-name')?->textContent);
         self::assertNotNull($page->querySelector('[data-site-account] a[href="/profile/account"]'));
         self::assertNotNull($page->querySelector('[data-site-account] a[href="/notifications/"]'));
         self::assertNotNull($page->querySelector('[data-site-account] a[href="/logout"]'));

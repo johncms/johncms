@@ -41,8 +41,8 @@ return static function (RouteCollection $router): void {
         $r->get('/profile/settings/mail', [SettingsController::class, 'mail'])->name('profile.settings.mail');
         $r->post('/profile/settings/mail', [SettingsController::class, 'saveMail'])->name('profile.settings.mail.save');
         $r->get('/profile/{id:number}/ip-history', IpHistoryController::class)->name('profile.ip-history');
-        $r->get('/profile/{id:number}/password', [ChangePasswordController::class, 'form'])->name('profile.password');
-        $r->post('/profile/{id:number}/password', [ChangePasswordController::class, 'change'])->name('profile.password.change');
+        $r->get('/profile/password', [ChangePasswordController::class, 'form'])->name('profile.password');
+        $r->post('/profile/password', [ChangePasswordController::class, 'change'])->name('profile.password.change');
         // The guestbook of a profile: the comments of the core, under the address it always had.
         CommentRoutes::register($r, '/profile/{id:number}/guestbook', ProfileGuestbookCommentSubject::TYPE, 'profile.guestbook');
         $r->post('/profile/{id:number}/reset-settings', ResetSettingsController::class)->name('profile.reset-settings');

@@ -1497,3 +1497,18 @@ msgstr "Публичный профиль"
 
 msgid "Unread messages"
 msgstr "Непрочитанные сообщения"
+
+msgid "Communication"
+msgstr "Общение"
+
+msgid "My guestbook"
+msgstr "Моя гостевая"
+
+msgid "Account and security"
+msgstr "Аккаунт и безопасность"
+
+msgid "General"
+msgstr "Общие"
+
+msgid "Sections"
+msgstr "Разделы"

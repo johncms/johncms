@@ -428,6 +428,11 @@
       'Those in your blacklist cannot write to you either way.' => 'Пользователи из вашего чёрного списка не могут писать вам в любом случае.',
       'Public profile' => 'Публичный профиль',
       'Unread messages' => 'Непрочитанные сообщения',
+      'Communication' => 'Общение',
+      'My guestbook' => 'Моя гостевая',
+      'Account and security' => 'Аккаунт и безопасность',
+      'General' => 'Общие',
+      'Sections' => 'Разделы',
     ),
   ),
 );

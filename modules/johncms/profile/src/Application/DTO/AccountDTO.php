@@ -14,7 +14,9 @@ final readonly class AccountDTO
      */
     public function __construct(
         public int $userId,
-        public string $name,
+        public string $displayName,
+        public string $login,
+        public string $staffTitle,
         public string $registered,
         public array $activity,
         public array $extraRows,

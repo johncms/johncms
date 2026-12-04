@@ -73,6 +73,10 @@
     dd { margin: 0; font-size: 1.25rem; font-weight: 750; line-height: 1; font-variant-numeric: tabular-nums; }
     dt { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .625rem; font-weight: 400; letter-spacing: .06em; text-transform: uppercase; }
   }
+  // A figure with a page of its own: looks like the others, the accent shows the link on hover
+  &__figure-link { color: inherit; text-decoration: none; }
+  &__figures > div:has(.site-profile__figure-link):hover dd,
+  &__figure-link:focus-visible { color: var(--accent); }
   &__actions { display: flex; gap: .5rem; }
   &__actions > .btn, &__actions > .site-popover { flex: 1; }
   &__actions .btn { display: inline-flex; justify-content: center; align-items: center; gap: .375rem; inline-size: 100%; }
@@ -424,4 +428,41 @@
 
   h3 { margin-block: .75rem; font-size: 1rem; font-weight: 700; }
   select.form-control { appearance: auto; }
+}
+
+// The personal account: who is signed in, their activity, and the sections they manage
+.site-account {
+  &__head { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+  &__avatar { display: block; flex-shrink: 0; border-radius: 50%; }
+  &__avatar img { display: block; inline-size: 4.5rem; block-size: 4.5rem; }
+  &__who { flex: 1; min-inline-size: 0; }
+  &__name { margin: 0; font-size: 1.375rem; font-weight: 750; letter-spacing: -.01em; overflow-wrap: anywhere; }
+  &__name a { color: var(--fg); text-decoration: none; }
+  &__name a:hover { color: var(--accent); }
+  &__handle { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .75rem; overflow-wrap: anywhere; }
+  &__meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-block-start: .375rem; color: var(--fg-muted); font-size: .8125rem; }
+  &__caption {
+    margin-block: 1.25rem .5rem;
+    color: var(--fg-dim);
+    font-family: var(--bs-font-monospace);
+    font-size: .6875rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  &__group &__caption { margin-block-start: 0; padding-inline: .25rem; }
+
+  // One column on a phone; on a wide screen the account and its security take the second
+  // column, everything else and the exit stack in the first
+  &__groups { display: grid; gap: 1.25rem; align-items: start; }
+
+  @media (min-width: 992px) {
+    &__groups { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: dense; }
+    &__groups > * { grid-column: 1; }
+    &__groups > &__group--account { grid-column: 2; grid-row: 1 / span 3; }
+  }
+}
+
+@media (max-width: 575.98px) {
+  .site-account__edit { inline-size: 100%; }
 }

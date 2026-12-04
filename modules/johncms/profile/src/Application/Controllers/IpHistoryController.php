@@ -11,6 +11,7 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileAccessForbiddenException;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
 use Johncms\Modules\Profile\Application\UseCases\GetIpHistoryUseCase;
+use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -18,6 +19,7 @@ final readonly class IpHistoryController
 {
     public function __construct(
         private NavChain $navChain,
+        private ProfileBreadcrumb $profileBreadcrumb,
         private GetIpHistoryUseCase $getIpHistoryUseCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
@@ -43,7 +45,7 @@ final readonly class IpHistoryController
             return $this->renderError($title, $e->getMessage(), 403);
         }
 
-        $this->navChain->add($result->profileName, $result->backUrl);
+        $this->profileBreadcrumb->add($id, $result->profileName);
         $this->navChain->add($title);
 
         $meta = new PageMeta($title, $pagination->getCurrentPage());

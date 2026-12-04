@@ -21,7 +21,7 @@ final readonly class BlocklistIndexController
     public function __invoke(): ViewResponse
     {
         $this->navChain->add(__('My Account'), '/profile/account');
-        $this->navChain->add(__('Mail'), '/mail');
+        $this->navChain->add(__('Messages'), '/mail');
         $this->navChain->add(__('Blacklist'));
 
         return new ViewResponse('@mail/public/blocklist.twig', [

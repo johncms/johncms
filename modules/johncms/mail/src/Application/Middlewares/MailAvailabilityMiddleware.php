@@ -31,7 +31,7 @@ final readonly class MailAvailabilityMiddleware implements MiddlewareInterface
             return $next($request);
         }
 
-        $message = __('The mail is unavailable until the site update completes.');
+        $message = __('Messages are unavailable until the site update completes.');
         if ($request->isXmlHttpRequest() || str_contains($request->headers->get('Accept', ''), 'application/json')) {
             return new JsonResponse(['message' => $message], Response::HTTP_SERVICE_UNAVAILABLE, ['Retry-After' => '300']);
         }

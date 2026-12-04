@@ -192,13 +192,13 @@ final readonly class ChatController
         $search = mb_substr($request->queryParam('recipient'), 0, self::SEARCH_LENGTH);
         $openedAtStart = $request->queryInt('from') === 0 && $request->queryInt('before') === 0;
         $this->navChain->add(__('My Account'), '/profile/account');
-        $this->navChain->add(__('Mail'), '/mail');
+        $this->navChain->add(__('Messages'), '/mail');
         if ($chat->peer !== null) {
             $this->navChain->add($chat->peer->name);
         }
 
         return new ViewResponse('@mail/public/chat.twig', [
-            'title'         => __('Mail'),
+            'title'         => __('Messages'),
             'chat'          => $chat,
             'text'          => $text,
             'error'         => $error,

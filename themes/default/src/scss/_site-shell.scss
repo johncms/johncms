@@ -460,6 +460,23 @@
   overflow-wrap: anywhere;
 }
 
+// The account menu opens with who is signed in; the block leads to their public profile.
+.site-popover__identity {
+  display: flex;
+  align-items: center;
+  gap: .625rem;
+  padding: .375rem .5625rem;
+  border-radius: .3125rem;
+  color: var(--fg);
+  text-decoration: none;
+
+  &:hover { background: var(--bg-elev-2); color: var(--fg); }
+  &:hover .site-popover__identity-hint { color: var(--accent); }
+}
+.site-popover__identity-text { display: grid; min-inline-size: 0; line-height: 1.3; }
+.site-popover__identity-name { font-size: .875rem; font-weight: 650; overflow-wrap: anywhere; }
+.site-popover__identity-hint { color: var(--fg-dim); font-size: .75rem; }
+
 .site-popover__divider { margin: .25rem 0; }
 
 .site-content,

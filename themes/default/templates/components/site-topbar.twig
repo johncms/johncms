@@ -17,23 +17,26 @@
                 <span class="site-topbar__bell-count" dir="ltr" aria-hidden="true" data-site-notifications-count-label{% if not unread %} hidden{% endif %}>{{ unread > 9 ? 9|format_number ~ '+' : unread|format_number }}</span>
             </a>
             <details class="site-popover site-popover--account" data-site-popover data-site-account>
-                <summary class="site-topbar__account" aria-label="{{ d__('system', 'Personal') }}: {{ app.user.name }}">
+                <summary class="site-topbar__account" aria-label="{{ d__('profile', 'My Account') }}: {{ app.user.name }}">
                     <img class="site-avatar site-topbar__avatar" src="{{ avatar(app.user.id) }}" alt="" width="24" height="24">
                     <span class="site-topbar__account-name">{{ app.user.name }}</span>
                     {% include '@theme/components/icon.twig' with {name: 'chevron-down', size: 12, class: 'site-topbar__account-chevron'} only %}
                 </summary>
                 <ul class="site-popover__panel">
-                    <li class="site-popover__header">{{ app.user.name }}</li>
                     <li>
-                        <a class="site-popover__item" href="/profile/{{ app.user.id }}">
-                            {% include '@theme/components/icon.twig' with {name: 'user', size: 14} only %}
-                            <span>{{ d__('system', 'Profile') }}</span>
+                        <a class="site-popover__identity" href="/profile/{{ app.user.id }}">
+                            <img class="site-avatar" src="{{ avatar(app.user.id) }}" alt="" width="32" height="32">
+                            <span class="site-popover__identity-text">
+                                <span class="site-popover__identity-name">{{ app.user.name }}</span>
+                                <span class="site-popover__identity-hint">{{ d__('profile', 'Public profile') }}</span>
+                            </span>
                         </a>
                     </li>
+                    <li><hr class="site-popover__divider"></li>
                     <li>
                         <a class="site-popover__item" href="/profile/account">
-                            {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %}
-                            <span>{{ d__('system', 'Personal') }}</span>
+                            {% include '@theme/components/icon.twig' with {name: 'user', size: 14} only %}
+                            <span>{{ d__('profile', 'My Account') }}</span>
                         </a>
                     </li>
                     <li>

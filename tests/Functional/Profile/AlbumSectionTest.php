@@ -13,7 +13,7 @@ use Tests\Support\FunctionalUserFactory;
 
 final class AlbumSectionTest extends FunctionalTestCase
 {
-    public function testProfileCountsOnlyPublicAlbumsAndAccountCountsAllPhotos(): void
+    public function testProfileCountsOnlyPublicAlbumsAndTheAccountDoesNotListThem(): void
     {
         $owner = FunctionalUserFactory::create();
         $visitor = FunctionalUserFactory::create();
@@ -41,9 +41,8 @@ final class AlbumSectionTest extends FunctionalTestCase
         $account = $this->handleRequest('/profile/account', cookies: $this->actingAs($owner));
         self::assertSame(200, $account->getStatusCode());
         $page = HTMLDocument::createFromString((string) $account->getContent(), LIBXML_NOERROR);
-        $count = $page->querySelector('a[href="' . $albumUrl . '"] .counter');
-        self::assertNotNull($count);
-        self::assertSame('15', trim($count->textContent));
+        // The own albums are reached from the albums; the account keeps to messages and settings.
+        self::assertNull($page->querySelector('.site-account__groups a[href="' . $albumUrl . '"]'));
     }
 
     public function testOpeningAProfileDoesNotClearAnUnlockedAlbumPassword(): void

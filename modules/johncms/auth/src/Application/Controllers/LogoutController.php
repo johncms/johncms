@@ -36,7 +36,7 @@ final readonly class LogoutController
 
         $referer = $request->server->getString('HTTP_REFERER', (string) config('johncms.homeurl'));
 
-        $this->navChain->add(__('Personal'), '/profile/account');
+        $this->navChain->add(d__('profile', 'My Account'), '/profile/account');
         $this->navChain->add(__('Logout'));
 
         return new ViewResponse(

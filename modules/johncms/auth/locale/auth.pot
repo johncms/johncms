@@ -51,10 +51,6 @@ msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] ""
 
-#: modules/johncms/auth/src/Application/Controllers/LogoutController.php:39
-msgid "Personal"
-msgstr ""
-
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:40
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:45
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:46

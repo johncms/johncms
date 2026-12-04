@@ -12,12 +12,14 @@ use Johncms\Modules\Profile\Application\Exceptions\ProfileAccessForbiddenExcepti
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
 use Johncms\Modules\Profile\Application\UseCases\GetActivityUseCase;
 use Johncms\Modules\Profile\Domain\Enums\ActivityType;
+use Johncms\Modules\Profile\Application\Services\ProfileBreadcrumb;
 use Johncms\NavChain;
 
 final readonly class ActivityController
 {
     public function __construct(
         private NavChain $navChain,
+        private ProfileBreadcrumb $profileBreadcrumb,
         private GetActivityUseCase $getActivityUseCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
@@ -69,7 +71,7 @@ final readonly class ActivityController
 
         $pageTitle = sprintf(__('Activity: %s'), $result->profileName);
 
-        $this->navChain->add($result->profileName, '/profile/' . $result->profileId);
+        $this->profileBreadcrumb->add($result->profileId, $result->profileName);
         $this->navChain->add(__('Activity'));
 
         $meta = new PageMeta($pageTitle, $pagination->getCurrentPage());
