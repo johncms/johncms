@@ -87,15 +87,21 @@ final class HomepageContentBlocksTest extends FunctionalTestCase
     public function testTopicDetailsRespectReadStateAndProfileVisibility(): void
     {
         $author = FunctionalUserFactory::create(['name' => 'Last responder']);
-        $reader = FunctionalUserFactory::create();
+        $reader = FunctionalUserFactory::create([
+            'set_user'  => serialize(['kmess' => 3]),
+            'set_forum' => serialize(['upfp' => 1]),
+        ]);
         $section = Fixture::insert('forum_sections', ['name' => 'Support', 'slug' => 'support']);
         $topicId = Fixture::insert('forum_topic', [
-            'section_id' => $section, 'name' => 'Detailed topic', 'slug' => 'details', 'post_count' => 4,
+            'section_id' => $section, 'name' => 'Detailed topic', 'slug' => 'details', 'post_count' => 11,
             'last_post_date' => time() - 60, 'last_post_author' => $author->id, 'last_post_author_name' => 'Old name',
             'pinned' => 1, 'closed' => 1, 'has_poll' => 1,
         ]);
 
+        $topicUrl = '/forum/support/details-' . $topicId . '/';
         $guest = $this->page();
+        self::assertSame($topicUrl . '?page=2', $guest->querySelector('#home-forum h3 a')?->getAttribute('href'));
+        self::assertSame($topicUrl . '?page=2', $guest->querySelector('#home-forum .site-topic__replies')?->getAttribute('href'));
         self::assertNull($guest->querySelector('#home-forum .site-topic--unread'));
         self::assertSame('Support', $guest->querySelector('#home-forum .site-topic__section a')?->textContent);
         self::assertSame('Last responder', $guest->querySelector('#home-forum .site-topic__author span')?->textContent);
@@ -108,7 +114,9 @@ final class HomepageContentBlocksTest extends FunctionalTestCase
         self::assertNotNull($page->querySelector('#home-forum .site-topic__author a[href="/profile/' . $author->id . '"]'));
         $replies = $page->querySelector('#home-forum .site-topic__replies');
         self::assertNotNull($replies);
-        self::assertSame('3', trim($replies->textContent));
+        self::assertSame($topicUrl, $page->querySelector('#home-forum h3 a')?->getAttribute('href'));
+        self::assertSame($topicUrl, $replies->getAttribute('href'));
+        self::assertSame('10', trim($replies->textContent));
 
         Fixture::insert('cms_forum_rdm', ['topic_id' => $topicId, 'user_id' => $reader->id, 'time' => time()]);
         $page = HTMLDocument::createFromString((string) $this->handleRequest('/', cookies: $cookies)->getContent(), LIBXML_NOERROR);

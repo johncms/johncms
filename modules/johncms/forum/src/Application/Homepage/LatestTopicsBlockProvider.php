@@ -10,6 +10,7 @@ use Johncms\Users\ProfileLinksInterface;
 use Johncms\Modules\Forum\Application\Services\ForumSectionPathService;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Application\Services\ForumTopicPathService;
+use Johncms\Modules\Forum\Application\Services\ForumUserSettings;
 use Johncms\Modules\Forum\Domain\Repository\ForumTopicRepositoryInterface;
 use Johncms\Utils\DateFormatterInterface;
 use Johncms\View\Homepage\HomepageBlock;
@@ -25,6 +26,7 @@ final readonly class LatestTopicsBlockProvider implements HomepageBlockProviderI
         private CurrentUser $currentUser,
         private ProfileLinksInterface $profileLinks,
         private ForumSectionPathService $sections,
+        private ForumUserSettings $userSettings,
     ) {
     }
 
@@ -35,9 +37,14 @@ final readonly class LatestTopicsBlockProvider implements HomepageBlockProviderI
         }
 
         $readerId = $this->currentUser->isValid() ? $this->currentUser->id() : null;
+        $newestFirst = $this->userSettings->newestFirst();
+        $withHidden = $this->accessChecker->allows(ForumPermissions::DELETED_VIEW);
+        $perPage = max(1, (int) $this->currentUser->user()->config->kmess);
         $items = [];
         foreach ($this->topics->getLatest(5, onlyPublished: true, readerId: $readerId) as $topic) {
-            $url = $this->paths->getTopicUrlById((int) $topic['id']);
+            $visiblePosts = (int) ($withHidden ? $topic['mod_post_count'] : $topic['post_count']);
+            $page = $newestFirst ? 1 : (int) ceil($visiblePosts / $perPage);
+            $url = $this->paths->getTopicUrlById((int) $topic['id'], $page);
             // A missing section has no topic page; never advertise a broken link.
             if ($url === null || $url === '/forum/' || (int) $topic['post_count'] < 1) {
                 continue;
