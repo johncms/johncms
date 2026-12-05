@@ -34,6 +34,9 @@ final readonly class ReactionsService
     /** Members on one page of those who put a reaction. */
     public const int REACTORS_PER_PAGE = 30;
 
+    /** An object holding this many reactions or fewer shows the faces of the members instead of numbers. */
+    public const int FACES = 3;
+
     private const string DATE_FORMAT = 'Y-m-d H:i:s';
 
     public function __construct(
@@ -68,6 +71,8 @@ final readonly class ReactionsService
         $counts = $this->reactions->countBySubjects($subjectType, $ids, $codes);
         $own = $this->currentUser->isValid() ? $this->reactions->getOwnBySubjects($subjectType, $ids, $this->currentUser->id()) : [];
         $mayReact = $this->access->mayReact($bans);
+        $few = array_keys(array_filter($counts, static fn (array $byCode): bool => array_sum($byCode) <= self::FACES));
+        $faces = $this->reactions->getReactorIdsBySubjects($subjectType, $few, $codes);
 
         $bars = [];
         foreach ($open as $id => $isOpen) {
@@ -75,6 +80,7 @@ final readonly class ReactionsService
                 subjectType: $subjectType,
                 subjectId: $id,
                 counts: $counts[$id] ?? [],
+                faces: $faces[$id] ?? [],
                 mine: $own[$id] ?? null,
                 canReact: $mayReact && $isOpen,
             );
@@ -114,7 +120,7 @@ final readonly class ReactionsService
 
             $now = gmdate(self::DATE_FORMAT);
             if ($own === null) {
-                $this->reactions->add($subject->type, $subject->id, $userId, $code, $now);
+                $this->reactions->add($subject->type, $subject->id, $userId, $code, $now, $subject->ownerId);
                 $this->notifier->added($subject, $userId, (string) $this->currentUser->user()->name, $reaction);
             } else {
                 $this->reactions->change($subject->type, $subject->id, $userId, $code, $now);
@@ -172,6 +178,19 @@ final readonly class ReactionsService
         $this->notifier->subjectsDeleted($subjectType, $subjectIds);
     }
 
+    /**
+     * Reactions of the set others put on what the member wrote; null when the reactions of the
+     * site are off.
+     */
+    public function receivedBy(int $userId): ?int
+    {
+        if (! $this->settings->enabled()) {
+            return null;
+        }
+
+        return $this->reactions->countReceived($userId, array_keys($this->catalog->all()));
+    }
+
     /** The reactions of an account that is deleted: the objects count them no more. */
     public function deleteForUser(int $userId): void
     {
@@ -198,9 +217,10 @@ final readonly class ReactionsService
     }
 
     /**
-     * @param array<string, int> $counts
+     * @param array<string, int>       $counts
+     * @param array<string, list<int>> $faces
      */
-    private function bar(string $subjectType, int $subjectId, array $counts, ?string $mine, bool $canReact): ReactionBarDTO
+    private function bar(string $subjectType, int $subjectId, array $counts, array $faces, ?string $mine, bool $canReact): ReactionBarDTO
     {
         $catalog = $this->catalog->all();
         $order = array_flip(array_keys($catalog));
@@ -208,7 +228,7 @@ final readonly class ReactionsService
 
         $chips = [];
         foreach ($counts as $code => $count) {
-            $chips[] = new ReactionChipDTO(reaction: $catalog[$code], count: $count, mine: $code === $mine);
+            $chips[] = new ReactionChipDTO(reaction: $catalog[$code], count: $count, mine: $code === $mine, faces: $faces[$code] ?? []);
         }
 
         return new ReactionBarDTO(

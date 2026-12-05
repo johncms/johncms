@@ -4,6 +4,9 @@
     picker. src/js/reactions.js sends a click to the address of the object and puts the answer —
     this same template — in place of the old one. Without the script the numbers are shown alone.
 
+    While the object holds only a few reactions, a chip shows the faces of those who put it in place
+    of the number, as the messengers do.
+
     Drawn as nothing when the object has no reactions and the visitor may put none.
 
     @var bar \Johncms\Reactions\Application\DTO\ReactionBarDTO
@@ -24,7 +27,15 @@
                     {%- if not bar.canReact %} aria-disabled="true"{% endif %}
                     aria-label="{{ reaction.title }}: {{ chip.count }}">
                 <img class="site-reactions__picture" src="{{ reaction.picture }}" alt="" loading="lazy">
-                <span class="site-reactions__count" aria-hidden="true">{{ chip.count }}</span>
+                {% if chip.faces %}
+                    <span class="site-reactions__faces" aria-hidden="true">
+                        {%- for face in chip.faces -%}
+                            <img class="site-reactions__face" src="{{ avatar(face) }}" alt="" width="18" height="18" loading="lazy">
+                        {%- endfor -%}
+                    </span>
+                {% else %}
+                    <span class="site-reactions__count" aria-hidden="true">{{ chip.count }}</span>
+                {% endif %}
             </button>
         {% endfor %}
         {% if folded > 0 %}

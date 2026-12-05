@@ -39,6 +39,19 @@
     &:not([aria-disabled="true"]):hover { background: color-mix(in oklab, var(--fg) 8%, transparent); color: var(--fg-muted); }
   }
 
+  // A few members: their avatars, overlapping a little, in place of the number.
+  &__faces { display: inline-flex; padding-inline-start: .125rem; }
+
+  &__face {
+    inline-size: 1.125rem;
+    block-size: 1.125rem;
+    border: 1.5px solid var(--bg-elev);
+    border-radius: 50%;
+    background: var(--bg-inset);
+    object-fit: cover;
+    & + & { margin-inline-start: -.375rem; }
+  }
+
   &__chip--mine,
   &__chip--mine:not([aria-disabled="true"]):hover {
     border-color: color-mix(in oklab, var(--accent) 30%, transparent);

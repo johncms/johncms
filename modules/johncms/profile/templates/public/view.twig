@@ -76,6 +76,12 @@
                             <dd>{{ user.forum_posts|format_number }}</dd>
                         </div>
                     {% endif %}
+                    {% if user.reactions_received %}
+                        <div>
+                            <dt>{{ n__('reaction received', 'reactions received', user.reactions_received) }}</dt>
+                            <dd>{{ user.reactions_received|format_number }}</dd>
+                        </div>
+                    {% endif %}
                 </dl>
                 <div class="site-profile__actions">
                     {% if is_self %}

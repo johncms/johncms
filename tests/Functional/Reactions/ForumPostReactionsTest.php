@@ -8,6 +8,7 @@ use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Config\ConfigRepository;
 use Johncms\Modules\Forum\Application\Reactions\ForumPostReactionSubject;
 use Johncms\Modules\Forum\Application\Services\ForumTopicStatsRecalculator;
+use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Reactions\Domain\Reaction;
 use Johncms\Users\User;
 use Symfony\Component\HttpFoundation\Response;
@@ -169,6 +170,37 @@ final class ForumPostReactionsTest extends FunctionalTestCase
         self::assertStringContainsString('data-reactions-add', $page);
     }
 
+    public function testAFewReactionsShowTheFacesOfTheMembersAndMoreShowNumbers(): void
+    {
+        $post = $this->post();
+        foreach (range(1, ReactionsService::FACES) as $ignored) {
+            $this->react($post, ':P', FunctionalUserFactory::create());
+        }
+
+        $page = $this->topicPage();
+        self::assertSame(ReactionsService::FACES, substr_count($page, 'site-reactions__face"'));
+        self::assertStringNotContainsString('site-reactions__count', $page);
+
+        $this->react($post, ':D', FunctionalUserFactory::create());
+
+        $page = $this->topicPage();
+        self::assertStringNotContainsString('site-reactions__face"', $page);
+        self::assertMatchesRegularExpression('/site-reactions__count" aria-hidden="true">' . ReactionsService::FACES . '</', $page);
+    }
+
+    public function testTheProfileCountsTheReactionsOthersPutOnThePostsOfTheMember(): void
+    {
+        $post = $this->post();
+        $this->react($post, ':P', FunctionalUserFactory::create());
+        $this->react($post, ':D', FunctionalUserFactory::create());
+        $this->react($post, ':D', User::query()->findOrFail($this->author));
+
+        self::assertSame(2, $this->withSet(fn (): ?int => $this->container()->get(ReactionsService::class)->receivedBy($this->author)), 'A reaction to one\'s own post is not counted.');
+
+        $profile = $this->withSet(fn (): string => (string) $this->handleRequest('/profile/' . $this->author, cookies: $this->actingAs(FunctionalUserFactory::create()))->getContent());
+        self::assertMatchesRegularExpression('/<dt>' . preg_quote(dn__('profile', 'reaction received', 'reactions received', 2), '/') . '<\/dt>\s*<dd>2<\/dd>/', $profile);
+    }
+
     public function testSwitchedOffReactionsAreNeitherShownNorTaken(): void
     {
         $post = $this->post();
@@ -256,6 +288,11 @@ final class ForumPostReactionsTest extends FunctionalTestCase
         } finally {
             $this->reactions = $outer;
         }
+    }
+
+    private function topicPage(): string
+    {
+        return $this->withSet(fn (): string => (string) $this->handleRequest('/forum/talk/a-topic-' . $this->topic . '/')->getContent());
     }
 
     private function post(): int

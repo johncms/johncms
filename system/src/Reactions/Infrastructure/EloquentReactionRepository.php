@@ -29,15 +29,53 @@ final readonly class EloquentReactionRepository implements ReactionRepositoryInt
             ->all();
     }
 
-    public function add(string $subjectType, int $subjectId, int $userId, string $reaction, string $createdAt): void
+    public function add(string $subjectType, int $subjectId, int $userId, string $reaction, string $createdAt, ?int $ownerId): void
     {
         Reaction::query()->create([
             'subject_type' => $subjectType,
             'subject_id'   => $subjectId,
             'user_id'      => $userId,
             'reaction'     => $reaction,
+            'owner_id'     => $ownerId,
             'created_at'   => $createdAt,
         ]);
+    }
+
+    public function getReactorIdsBySubjects(string $subjectType, array $subjectIds, array $codes): array
+    {
+        if ($subjectIds === [] || $codes === []) {
+            return [];
+        }
+
+        $rows = Reaction::query()
+            ->toBase()
+            ->where('subject_type', $subjectType)
+            ->whereIn('subject_id', $subjectIds)
+            ->whereIn('reaction', $codes)
+            ->orderBy('created_at')
+            ->orderBy('id')
+            ->get(['subject_id', 'reaction', 'user_id']);
+
+        $ids = [];
+        foreach ($rows as $row) {
+            $ids[(int) $row->subject_id][(string) $row->reaction][] = (int) $row->user_id;
+        }
+
+        return $ids;
+    }
+
+    public function countReceived(int $ownerId, array $codes): int
+    {
+        if ($codes === []) {
+            return 0;
+        }
+
+        return Reaction::query()
+            ->toBase()
+            ->where('owner_id', $ownerId)
+            ->where('user_id', '<>', $ownerId)
+            ->whereIn('reaction', $codes)
+            ->count();
     }
 
     public function change(string $subjectType, int $subjectId, int $userId, string $reaction, string $createdAt): void

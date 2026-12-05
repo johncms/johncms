@@ -17,7 +17,8 @@ interface ReactionRepositoryInterface
      */
     public function getCodesForUpdate(string $subjectType, int $subjectId): array;
 
-    public function add(string $subjectType, int $subjectId, int $userId, string $reaction, string $createdAt): void;
+    /** @param int|null $ownerId Who wrote the object, for the reactions they got. */
+    public function add(string $subjectType, int $subjectId, int $userId, string $reaction, string $createdAt, ?int $ownerId): void;
 
     public function change(string $subjectType, int $subjectId, int $userId, string $reaction, string $createdAt): void;
 
@@ -53,4 +54,21 @@ interface ReactionRepositoryInterface
     public function deleteForSubjects(string $subjectType, array $subjectIds): void;
 
     public function deleteForUser(int $userId): void;
+
+    /**
+     * The members behind each reaction of the objects, the earliest first: for objects that hold
+     * only a few, whose chips show faces instead of numbers.
+     *
+     * @param list<int>    $subjectIds
+     * @param list<string> $codes
+     * @return array<int, array<string, list<int>>> By the id of the object, then by the code.
+     */
+    public function getReactorIdsBySubjects(string $subjectType, array $subjectIds, array $codes): array;
+
+    /**
+     * Reactions of these kinds others put on what the member wrote.
+     *
+     * @param list<string> $codes
+     */
+    public function countReceived(int $ownerId, array $codes): int;
 }

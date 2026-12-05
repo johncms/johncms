@@ -18,6 +18,7 @@ use Johncms\Modules\Profile\Application\Exceptions\KarmaVoteException;
 use Johncms\Modules\Profile\Application\Exceptions\ProfileNotFoundException;
 use Johncms\Modules\Profile\Domain\Repository\KarmaRepositoryInterface;
 use Johncms\Modules\Profile\Domain\Repository\ProfileUserRepositoryInterface;
+use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Users\User;
 use Johncms\Utils\DateFormatterInterface;
 
@@ -49,6 +50,7 @@ final readonly class GetProfileViewUseCase
         private UserOriginVisibility $originVisibility,
         private CurrentUser $currentUser,
         private DateFormatterInterface $dateFormatter,
+        private ReactionsService $reactions,
     ) {
     }
 
@@ -127,7 +129,7 @@ final readonly class GetProfileViewUseCase
     /**
      * The registration, the age and the short figures under the name of the member.
      *
-     * @return array{registered: string, age: ?int, years_on_site: int, days_on_site: int, forum_posts: ?int}
+     * @return array{registered: string, age: ?int, years_on_site: int, days_on_site: int, forum_posts: ?int, reactions_received: ?int}
      */
     private function buildIdentityData(User $profileUser): array
     {
@@ -140,12 +142,14 @@ final readonly class GetProfileViewUseCase
         }
 
         return [
-            'registered'    => $this->dateFormatter->day($profileUser->datereg),
-            'age'           => $age,
-            'years_on_site' => $onSite->y,
-            'days_on_site'  => max(1, (int) $onSite->days),
+            'registered'         => $this->dateFormatter->day($profileUser->datereg),
+            'age'                => $age,
+            'years_on_site'      => $onSite->y,
+            'days_on_site'       => max(1, (int) $onSite->days),
             // The forum counts its posts only for those who may read it
-            'forum_posts'   => $this->accessChecker->allows(ForumPermissions::VIEW) ? $profileUser->postforum : null,
+            'forum_posts'        => $this->accessChecker->allows(ForumPermissions::VIEW) ? $profileUser->postforum : null,
+            // Null while the reactions of the site are off
+            'reactions_received' => $this->reactions->receivedBy($profileUser->id),
         ];
     }
 
