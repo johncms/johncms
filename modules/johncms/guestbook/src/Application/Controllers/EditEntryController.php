@@ -12,6 +12,7 @@ use Johncms\Modules\Guestbook\Application\Exceptions\GuestbookEntryNotFoundExcep
 use Johncms\Modules\Guestbook\Application\UseCases\EditGuestbookEntryUseCase;
 use Johncms\Modules\Guestbook\Application\UseCases\EnsureGuestbookEntryManageAccessUseCase;
 use Johncms\Modules\Guestbook\Application\UseCases\GetGuestbookEntryContextUseCase;
+use Johncms\Modules\Guestbook\Application\Services\GuestbookPaths;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Http\Session;
@@ -35,14 +36,14 @@ final readonly class EditEntryController
     ) {
     }
 
-    public function __invoke(Request $request): ViewResponse
+    public function __invoke(Request $request, bool $adminClub = false): ViewResponse
     {
-        $baseUrl = '/guestbook/';
+        $baseUrl = GuestbookPaths::feed($adminClub);
 
         $id = $request->queryInt('id');
         $errors = [];
         try {
-            $entry = $this->contextUseCase->execute($id);
+            $entry = $this->contextUseCase->execute($id, $adminClub);
             $this->manageAccessUseCase->execute($entry);
         } catch (GuestbookEntryNotFoundException) {
             pageNotFound();
@@ -77,7 +78,7 @@ final readonly class EditEntryController
             if ($result->isValid()) {
                 try {
                     $this->editUseCase->execute($entry, $text);
-                    $this->session->flash('message', __('The message was saved'));
+                    $this->session->flash($baseUrl . 'message', __('The message was saved'));
                     redirect($baseUrl);
                 } catch (GuestbookEntryNotFoundException) {
                     pageNotFound();
@@ -87,18 +88,19 @@ final readonly class EditEntryController
             }
         }
 
-        $this->navChain->add($entry->adm ? __('Admin Club') : __('Guestbook'), $baseUrl);
+        $this->navChain->add($adminClub ? __('Admin Club') : __('Guestbook'), $baseUrl);
         $this->navChain->add(__('Edit message'));
 
         return new ViewResponse(
             '@guestbook/public/edit.twig',
             [
-                'title'      => __('Edit message'),
-                'page_title' => __('Edit message'),
-                'id'         => $id,
-                'author'     => $entry->name,
-                'text'       => $text,
-                'errors'     => $errors,
+                'title'       => __('Edit message'),
+                'page_title'  => __('Edit message'),
+                'form_action' => $baseUrl . 'edit?id=' . $id,
+                'back_url'    => $baseUrl . '#guestbook-entry-' . $id,
+                'author'      => $entry->name,
+                'text'        => $text,
+                'errors'      => $errors,
             ]
         );
     }

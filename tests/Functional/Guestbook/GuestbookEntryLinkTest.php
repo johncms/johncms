@@ -64,10 +64,19 @@ final class GuestbookEntryLinkTest extends FunctionalTestCase
 
         $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
         $response = $this->handleRequest('/guestbook/entry/' . $id, cookies: $cookies);
-        self::assertSame('/guestbook/#guestbook-entry-' . $id, $response->headers->get('Location'));
+        self::assertSame('/admin-club/#guestbook-entry-' . $id, $response->headers->get('Location'));
 
-        $page = HTMLDocument::createFromString((string) $this->handleRequest('/guestbook/', cookies: $cookies)->getContent(), LIBXML_NOERROR);
-        self::assertNotNull($page->querySelector('#guestbook-entry-' . $id), 'The link switched the visitor to the club.');
+        for ($i = 0; $i < 10; $i++) {
+            Fixture::insert('guest', ['adm' => 1, 'name' => 'Admin', 'text' => 'Club message ' . $i, 'time' => time() + 1]);
+        }
+        $later = $this->handleRequest('/guestbook/entry/' . $id, cookies: $cookies);
+        self::assertSame('/admin-club/?page=2#guestbook-entry-' . $id, $later->headers->get('Location'));
+
+        $club = HTMLDocument::createFromString((string) $this->handleRequest('/admin-club/?page=2', cookies: $cookies)->getContent(), LIBXML_NOERROR);
+        self::assertNotNull($club->querySelector('#guestbook-entry-' . $id));
+        self::assertSame('/admin-club/?page=2', $club->querySelector('[data-guestbook-form]')?->getAttribute('action'));
+        $guestbook = HTMLDocument::createFromString((string) $this->handleRequest('/guestbook/', cookies: $cookies)->getContent(), LIBXML_NOERROR);
+        self::assertNull($guestbook->querySelector('#guestbook-entry-' . $id));
     }
 
     public function testAMissingEntryIsNotFound(): void

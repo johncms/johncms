@@ -18,8 +18,6 @@ use Johncms\Config\ConfigRepository;
 use Johncms\Content\ContentRendererInterface;
 use Johncms\Content\Html\HtmlFragment;
 use Johncms\Http\Request;
-use Johncms\Http\Session;
-use Johncms\Modules\Guestbook\Application\Access\GuestbookMode;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookEntryTextFormatter;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 use Johncms\Modules\Guestbook\Application\UseCases\ListGuestbookEntriesUseCase;
@@ -29,14 +27,12 @@ use Johncms\Users\User;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\RequestStack;
-use Symfony\Component\HttpFoundation\Session\Storage\MockArraySessionStorage;
 use Tests\Support\FakeAccessChecker;
 use Tests\Support\FakeAuthenticator;
 use Tests\Support\FakeProfileLinks;
 use Tests\Support\FakeRoleRepository;
 use Tests\Support\FakeUserRepository;
 use Tests\Support\IdentityFactory;
-use Tests\Support\CurrentUserFactory;
 use Tests\Support\UserFactory;
 use Twig\Markup;
 
@@ -44,17 +40,15 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
 {
     private GuestbookEntryRepositoryInterface&MockObject $repository;
 
-    private Session $session;
 
     private FakeRoleRepository $roles;
 
     protected function setUp(): void
     {
         ConfigRepository::init([]);
-        // rights_name дёргает d__() — нужен зарегистрированный переводчик (возвращает оригиналы)
+        // Register a translator so the formatter can look up staff titles.
         TranslatorFunctions::register(new Translator());
         $this->repository = $this->createMock(GuestbookEntryRepositoryInterface::class);
-        $this->session = new Session(new MockArraySessionStorage());
         $this->roles = new FakeRoleRepository();
         $this->roles->add('user', level: 10, isDefault: true);
         $this->roles->add('moderator', level: 30);
@@ -63,13 +57,11 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
 
     public function testCountPassesAdminClubModeToRepository(): void
     {
-        $this->session->set('ga', 1);
-
         $this->repository->expects(self::once())->method('countEntries')->with(true)->willReturn(42);
 
-        $useCase = $this->makeUseCase(granted: [GuestbookPermissions::ADMIN_CLUB_VIEW]);
+        $useCase = $this->makeUseCase();
 
-        self::assertSame(42, $useCase->count());
+        self::assertSame(42, $useCase->count(true));
     }
 
     public function testGetPagePassesModeAndSlicingToRepository(): void
@@ -82,7 +74,7 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
 
         $useCase = $this->makeUseCase();
 
-        self::assertSame([], $useCase->getPage(10, 20));
+        self::assertSame([], $useCase->getPage(false, 10, 20));
     }
 
     public function testMapsEntryToDtoWithoutMetaForRegularUser(): void
@@ -93,7 +85,7 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
 
         $this->repository->method('getEntries')->willReturn(new Collection([$entry]));
 
-        $dtos = $this->makeUseCase()->getPage(10, 0);
+        $dtos = $this->makeUseCase()->getPage(false, 10, 0);
 
         self::assertCount(1, $dtos);
         $dto = $dtos[0];
@@ -125,7 +117,7 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
 
         $dto = $this->makeUseCase(
             granted: [GuestbookPermissions::ENTRY_MANAGE, CorePermissions::USERS_ORIGIN_VIEW]
-        )->getPage(10, 0)[0];
+        )->getPage(false, 10, 0)[0];
 
         self::assertNotNull($dto->meta);
         self::assertSame('127.0.0.1', $dto->meta->ip);
@@ -143,7 +135,7 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
 
         $dto = $this->makeUseCase(
             granted: [GuestbookPermissions::ENTRY_MANAGE]
-        )->getPage(10, 0)[0];
+        )->getPage(false, 10, 0)[0];
 
         self::assertNull($dto->user);
         self::assertFalse($dto->isOnline);
@@ -154,12 +146,23 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
         self::assertSame('/guestbook/delpost', $dto->meta->deleteUrl);
     }
 
+    public function testClubEntriesUseClubModerationUrls(): void
+    {
+        $entry = $this->makeEntry(['adm' => true], null);
+        $this->repository->expects(self::once())->method('getEntries')->with(true, 10, 0)->willReturn(new Collection([$entry]));
+
+        $dto = $this->makeUseCase(granted: [GuestbookPermissions::ENTRY_MANAGE])->getPage(true, 10, 0)[0];
+
+        self::assertNotNull($dto->meta);
+        self::assertSame('/admin-club/edit?id=10', $dto->meta->editUrl);
+        self::assertSame('/admin-club/delpost', $dto->meta->deleteUrl);
+    }
+
     /**
      * @param list<string> $granted
      */
     private function makeUseCase(array $granted = []): ListGuestbookEntriesUseCase
     {
-        $legacyUser = UserFactory::make(attributes: ['id' => 1]);
         $accessChecker = new FakeAccessChecker($granted);
 
         $stack = new RequestStack();
@@ -174,7 +177,6 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
         return new ListGuestbookEntriesUseCase(
             $this->repository,
             $currentUser,
-            new GuestbookMode(CurrentUserFactory::withProfile($legacyUser), $this->session, $accessChecker),
             $this->makeTextFormatter(),
             $accessChecker,
             new RoleLevels($this->roles),
@@ -204,6 +206,7 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
     private function makeEntry(array $attributes, ?User $author): GuestbookEntry
     {
         $entry = new GuestbookEntry(array_merge([
+            'adm'            => false,
             'time'           => '',
             'user_id'        => 0,
             'name'           => 'Guest',

@@ -6,6 +6,7 @@ namespace Tests\Unit\Users;
 
 use Gettext\Translator;
 use Gettext\TranslatorFunctions;
+use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Users\UserPlaceFormatter;
 use Johncms\Users\VisitorPlaceProviderInterface;
 use PHPUnit\Framework\TestCase;
@@ -36,6 +37,18 @@ final class UserPlaceFormatterTest extends TestCase
         ]);
 
         self::assertStringContainsString('/news/"', (string) $formatter->format('/news'));
+    }
+
+    public function testClubPlacesAreDisplayedAsThePublicGuestbook(): void
+    {
+        foreach ([[], [CorePermissions::USERS_ORIGIN_VIEW]] as $permissions) {
+            $formatter = new UserPlaceFormatter(new FakeAccessChecker($permissions), []);
+
+            $guestbook = (string) $formatter->format('/guestbook/');
+            self::assertStringContainsString('/guestbook/"', $guestbook);
+            self::assertSame($guestbook, (string) $formatter->format('/admin-club/'));
+            self::assertSame($guestbook, (string) $formatter->format('/admin-club/edit?id=10'));
+        }
     }
 
     private function provider(string $prefix, string $name): VisitorPlaceProviderInterface

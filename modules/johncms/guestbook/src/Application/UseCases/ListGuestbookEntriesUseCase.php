@@ -10,12 +10,12 @@ use Johncms\Auth\Authorization\RoleLevels;
 use Johncms\Auth\Authorization\StaffTitles;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentExcerpt;
-use Johncms\Modules\Guestbook\Application\Access\GuestbookMode;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryDTO;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryMetaDTO;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryReplyDTO;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryUserDTO;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookEntryTextFormatter;
+use Johncms\Modules\Guestbook\Application\Services\GuestbookPaths;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
 use Johncms\Modules\Guestbook\Domain\Repository\GuestbookEntryRepositoryInterface;
@@ -27,7 +27,6 @@ final readonly class ListGuestbookEntriesUseCase
     public function __construct(
         private GuestbookEntryRepositoryInterface $repository,
         private CurrentUser $currentUser,
-        private GuestbookMode $mode,
         private GuestbookEntryTextFormatter $textFormatter,
         private AccessCheckerInterface $accessChecker,
         private RoleLevels $roleLevels,
@@ -37,17 +36,17 @@ final readonly class ListGuestbookEntriesUseCase
     ) {
     }
 
-    public function count(): int
+    public function count(bool $adminClub): int
     {
-        return $this->repository->countEntries($this->mode->isAdminClub());
+        return $this->repository->countEntries($adminClub);
     }
 
     /**
      * @return GuestbookEntryDTO[]
      */
-    public function getPage(int $limit, int $offset): array
+    public function getPage(bool $adminClub, int $limit, int $offset): array
     {
-        $entries = $this->repository->getEntries($this->mode->isAdminClub(), $limit, $offset);
+        $entries = $this->repository->getEntries($adminClub, $limit, $offset);
 
         // The whole page asks about the standing of its authors at once, rather than a query per
         // row: the answer decides which entries carry the buttons of the staff.
@@ -83,10 +82,10 @@ final readonly class ListGuestbookEntriesUseCase
      * The entry a text being written answers, as the form recalls it: null when there is no such
      * entry in the guestbook being read.
      */
-    public function findAnswered(int $id): ?GuestbookEntryReplyDTO
+    public function findAnswered(bool $adminClub, int $id): ?GuestbookEntryReplyDTO
     {
         $entry = $id > 0 ? $this->repository->find($id) : null;
-        if ($entry === null || $entry->adm !== $this->mode->isAdminClub()) {
+        if ($entry === null || $entry->adm !== $adminClub) {
             return null;
         }
 
@@ -137,12 +136,14 @@ final readonly class ListGuestbookEntriesUseCase
             return null;
         }
 
+        $baseUrl = GuestbookPaths::feed($entry->adm);
+
         return new GuestbookEntryMetaDTO(
             ip:          $canSeeOrigin ? $entry->ip : null,
             userAgent:   $canSeeOrigin ? $entry->browser : null,
             canManage:   $canManage,
-            editUrl:     $canManage ? '/guestbook/edit?id=' . $entry->id : null,
-            deleteUrl:   $canManage ? '/guestbook/delpost' : null,
+            editUrl:     $canManage ? $baseUrl . 'edit?id=' . $entry->id : null,
+            deleteUrl:   $canManage ? $baseUrl . 'delpost' : null,
         );
     }
 

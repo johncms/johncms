@@ -6,7 +6,7 @@ namespace Johncms\Modules\Guestbook\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
 use Johncms\Exceptions\PageNotFoundException;
-use Johncms\Modules\Guestbook\Application\Access\GuestbookMode;
+use Johncms\Modules\Guestbook\Application\Services\GuestbookPaths;
 use Johncms\Modules\Guestbook\Application\Exceptions\GuestbookEntryNotFoundException;
 use Johncms\Modules\Guestbook\Application\UseCases\LocateGuestbookEntryUseCase;
 use Symfony\Component\HttpFoundation\RedirectResponse;
@@ -19,7 +19,6 @@ final readonly class EntryLinkController
 {
     public function __construct(
         private CurrentUser $currentUser,
-        private GuestbookMode $mode,
         private LocateGuestbookEntryUseCase $locate,
     ) {
     }
@@ -32,11 +31,8 @@ final readonly class EntryLinkController
             throw new PageNotFoundException();
         }
 
-        // The guestbook a visitor reads is kept in the session; the link opens the one of the entry.
-        $this->mode->enter($place->adminClub);
-
         return new RedirectResponse(
-            '/guestbook/' . ($place->page > 1 ? '?page=' . $place->page : '') . '#guestbook-entry-' . $place->id
+            GuestbookPaths::feed($place->adminClub) . ($place->page > 1 ? '?page=' . $place->page : '') . '#guestbook-entry-' . $place->id
         );
     }
 }

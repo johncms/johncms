@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Guestbook\Application\Menu;
 
+use Johncms\Modules\Guestbook\Application\Services\GuestbookPaths;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 use Johncms\Modules\Guestbook\Domain\Repository\GuestbookEntryRepositoryInterface;
 use Johncms\View\Menu\MenuArea;
@@ -27,7 +28,7 @@ final readonly class GuestbookMenuItemProvider implements MenuItemProviderInterf
         yield new MenuItem(
             MenuArea::Main,
             d__('guestbook', 'Guestbook'),
-            '/guestbook/ga',
+            GuestbookPaths::PUBLIC_FEED,
             icon: 'chat',
             permission: GuestbookPermissions::VIEW,
             weight: 30,
@@ -37,7 +38,7 @@ final readonly class GuestbookMenuItemProvider implements MenuItemProviderInterf
         yield new MenuItem(
             MenuArea::Staff,
             d__('guestbook', 'Admin Chat'),
-            '/guestbook/ga?do=set',
+            GuestbookPaths::ADMIN_CLUB,
             icon: 'forum',
             permission: GuestbookPermissions::ADMIN_CLUB_VIEW,
             weight: 20,

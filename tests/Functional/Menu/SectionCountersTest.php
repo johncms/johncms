@@ -21,7 +21,7 @@ use Tests\Support\FunctionalUserFactory;
 final class SectionCountersTest extends FunctionalTestCase
 {
     private const array SECTIONS = [
-        '/news/', '/forum/', '/guestbook/ga', '/downloads/', '/library/', '/community/', '/help/', '/contacts/',
+        '/news/', '/forum/', '/guestbook/', '/downloads/', '/library/', '/community/', '/help/', '/contacts/',
     ];
 
     public function testAGuestIsShownTheSectionsOfTheSite(): void
@@ -33,7 +33,7 @@ final class SectionCountersTest extends FunctionalTestCase
         }
 
         self::assertArrayNotHasKey('/admin/', $menu);
-        self::assertArrayNotHasKey('/guestbook/ga?do=set', $menu);
+        self::assertArrayNotHasKey('/admin-club/', $menu);
     }
 
     public function testTheAlbumsAreShownOnlyToAMemberAsTheyAreClosedToAGuest(): void
@@ -47,7 +47,7 @@ final class SectionCountersTest extends FunctionalTestCase
         $menu = $this->menu($this->page('/', FunctionalUserFactory::createSupervisor()));
 
         self::assertArrayHasKey('/admin/', $menu);
-        self::assertArrayHasKey('/guestbook/ga?do=set', $menu);
+        self::assertArrayHasKey('/admin-club/', $menu);
     }
 
     public function testNothingNewMeansNoBadge(): void
@@ -77,8 +77,8 @@ final class SectionCountersTest extends FunctionalTestCase
 
         $menu = $this->menu($this->page('/', FunctionalUserFactory::createSupervisor()));
 
-        self::assertSame('+1', $menu['/guestbook/ga']);
-        self::assertSame('+2', $menu['/guestbook/ga?do=set']);
+        self::assertSame('+1', $menu['/guestbook/']);
+        self::assertSame('+2', $menu['/admin-club/']);
     }
 
     public function testTheNewFilesArticlesAndPhotosAreCounted(): void

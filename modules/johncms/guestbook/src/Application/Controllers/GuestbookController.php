@@ -13,13 +13,13 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Mentions\Exceptions\MentionLimitException;
 use Johncms\Mentions\MentionGuard;
 use Johncms\Modules\Guestbook\Application\Access\GuestbookAccess;
-use Johncms\Modules\Guestbook\Application\Access\GuestbookMode;
 use Johncms\Modules\Guestbook\Application\DTO\CreateGuestbookEntryDTO;
 use Johncms\Modules\Guestbook\Application\Forms\GuestbookForm;
 use Johncms\Modules\Guestbook\Application\UseCases\CreateGuestbookEntryUseCase;
 use Johncms\Modules\Guestbook\Application\UseCases\ListGuestbookEntriesUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Environment;
+use Johncms\Modules\Guestbook\Application\Services\GuestbookPaths;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Http\Session;
@@ -33,7 +33,6 @@ final readonly class GuestbookController
         private Environment $environment,
         private CurrentUser $currentUser,
         private GuestbookAccess $access,
-        private GuestbookMode $mode,
         private ListGuestbookEntriesUseCase $guestbookEntries,
         private CreateGuestbookEntryUseCase $createEntry,
         private CaptchaManager $captcha,
@@ -45,13 +44,13 @@ final readonly class GuestbookController
     ) {
     }
 
-    public function __invoke(Request $request): ViewResponse
+    public function __invoke(Request $request, bool $adminClub = false): ViewResponse
     {
-        $pageTitle = $this->mode->isGuestbook() ? __('Guestbook') : __('Admin Club');
-        $baseUrl = '/guestbook/';
+        $pageTitle = $adminClub ? __('Admin Club') : __('Guestbook');
+        $baseUrl = GuestbookPaths::feed($adminClub);
         $this->navChain->add($pageTitle, $baseUrl);
 
-        if (! $this->access->canRead()) {
+        if (! $adminClub && ! $this->access->canRead()) {
             return new ViewResponse(
                 '@theme/pages/result.twig',
                 [
@@ -63,7 +62,7 @@ final readonly class GuestbookController
             );
         }
 
-        $errors = $this->session->getFlash('errors') ?? [];
+        $errors = $this->session->getFlash($baseUrl . 'errors') ?? [];
 
         if ($request->getMethod() === 'POST' && $this->access->canWrite()) {
             $formData = $this->form->getFormData($request);
@@ -78,7 +77,7 @@ final readonly class GuestbookController
                 try {
                     $entry = $this->createEntry->execute(
                         new CreateGuestbookEntryDTO(
-                            adminClub: $this->mode->isAdminClub(),
+                            adminClub: $adminClub,
                             name:      $this->currentUser->isValid() ? $this->currentUser->user()->name : $formData['name'],
                             text:      $formData['message'],
                             ip:        $this->environment->getIp(false),
@@ -86,8 +85,8 @@ final readonly class GuestbookController
                             replyTo:   $request->bodyInt('reply_to'),
                         )
                     );
-                    $this->session->flash('guestbook_added', $entry->id);
-                    $this->session->flash('message', __('Your message was added successfully'));
+                    $this->session->flash($baseUrl . 'guestbook_added', $entry->id);
+                    $this->session->flash($baseUrl . 'message', __('Your message was added successfully'));
                     redirect($baseUrl);
                 } catch (EditorUploadBindException $exception) {
                     $errors = ['message' => [$exception->getMessage()]];
@@ -95,7 +94,7 @@ final readonly class GuestbookController
             }
         }
 
-        $pagination = $this->paginationFactory->create(total: $this->guestbookEntries->count(), fragment: 'guestbook-feed');
+        $pagination = $this->paginationFactory->create(total: $this->guestbookEntries->count($adminClub), fragment: 'guestbook-feed');
 
         if ($request->getMethod() !== 'POST') {
             $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
@@ -106,9 +105,9 @@ final readonly class GuestbookController
 
         $meta = new PageMeta($pageTitle, $pagination->getCurrentPage());
 
-        $posts = $this->guestbookEntries->getPage($pagination->getPerPage(), $pagination->getOffset());
+        $posts = $this->guestbookEntries->getPage($adminClub, $pagination->getPerPage(), $pagination->getOffset());
         $showCaptcha = $this->access->canWrite() && ! $this->currentUser->isValid();
-        $message = $this->session->getFlash('message');
+        $message = $this->session->getFlash($baseUrl . 'message');
         $refreshCaptcha = $request->getMethod() === 'POST' || $message !== null;
         $challenge = $showCaptcha && (! $request->isXmlHttpRequest() || $refreshCaptcha)
             ? $this->captcha->challenge(GuestbookForm::CAPTCHA_SCOPE)
@@ -122,10 +121,11 @@ final readonly class GuestbookController
                 'description'      => $meta->description,
                 'posts'            => $posts,
                 'messages_total'   => $pagination->getTotal(),
-                'summary'          => $this->mode->isAdminClub()
+                'summary'          => $adminClub
                     ? __('Project team chat. Discuss work-related matters here.')
                     : __('Public project chat. Be kind to each other and avoid flooding.'),
-                'page'             => $pagination->getCurrentPage(),
+                'form_action'      => $baseUrl . ($pagination->getCurrentPage() > 1 ? '?page=' . $pagination->getCurrentPage() : ''),
+                'clear_action'     => $baseUrl . 'clean',
                 'pagination'       => $pagination->hasPages() ? $pagination->render(withRange: true) : null,
                 'can_write'        => $this->access->canWrite(),
                 'can_clear'        => $this->access->canClear(),
@@ -133,11 +133,11 @@ final readonly class GuestbookController
                 'form_data'        => $this->form->getFormData($request),
                 // A form sent back with an error still answers the entry it answered.
                 'answered'         => $request->getMethod() === 'POST'
-                    ? $this->guestbookEntries->findAnswered($request->bodyInt('reply_to'))
+                    ? $this->guestbookEntries->findAnswered($adminClub, $request->bodyInt('reply_to'))
                     : null,
                 'captcha'          => $challenge,
                 'message'          => $message,
-                'added'            => $this->session->getFlash('guestbook_added'),
+                'added'            => $this->session->getFlash($baseUrl . 'guestbook_added'),
                 'refresh_captcha'  => $refreshCaptcha && ($challenge === null || $challenge->provider === 'image'),
             ]
         );

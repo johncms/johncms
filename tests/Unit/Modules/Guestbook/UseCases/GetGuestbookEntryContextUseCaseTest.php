@@ -14,14 +14,23 @@ final class GetGuestbookEntryContextUseCaseTest extends TestCase
 {
     public function testReturnsEntryWhenFound(): void
     {
-        $entry = new GuestbookEntry();
+        $entry = new GuestbookEntry(['adm' => false]);
 
         $repository = $this->createMock(GuestbookEntryRepositoryInterface::class);
         $repository->expects(self::once())->method('find')->with(10)->willReturn($entry);
 
         $useCase = new GetGuestbookEntryContextUseCase($repository);
 
-        self::assertSame($entry, $useCase->execute(10));
+        self::assertSame($entry, $useCase->execute(10, false));
+    }
+
+    public function testThrowsWhenAnEntryBelongsToTheOtherFeed(): void
+    {
+        $repository = $this->createMock(GuestbookEntryRepositoryInterface::class);
+        $repository->method('find')->willReturn(new GuestbookEntry(['adm' => true]));
+
+        $this->expectException(GuestbookEntryNotFoundException::class);
+        (new GetGuestbookEntryContextUseCase($repository))->execute(10, false);
     }
 
     public function testThrowsWhenEntryNotFound(): void
@@ -32,6 +41,6 @@ final class GetGuestbookEntryContextUseCaseTest extends TestCase
         $useCase = new GetGuestbookEntryContextUseCase($repository);
 
         $this->expectException(GuestbookEntryNotFoundException::class);
-        $useCase->execute(99);
+        $useCase->execute(99, false);
     }
 }

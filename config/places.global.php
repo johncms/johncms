@@ -10,6 +10,8 @@
 
 return [
     '/'                => '<a href="#home#/">' . d__('system', 'On the Homepage') . '</a>',
+    '/admin-club'      => '<a href="#home#/guestbook/">' . d__('system', 'Guestbook') . '</a>',
+    '/admin-club/edit' => '<a href="#home#/guestbook/">' . d__('system', 'Guestbook') . '</a>',
     '/album'           => '<a href="#home#/album/">' . d__('system', 'Watching the photo album') . '</a>',
     '/community'       => '<a href="#home#/community/">' . d__('system', 'Users') . '</a>',
     '/community/users' => '<a href="#home#/community/users/">' . d__('system', 'Users List') . '</a>',

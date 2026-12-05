@@ -7,7 +7,7 @@ namespace Johncms\Modules\Guestbook\Application\Services;
 use Johncms\Auth\Identity;
 use Johncms\Mentions\MentionNotifier;
 use Johncms\Mentions\MentionPlace;
-use Johncms\Modules\Guestbook\Application\Access\GuestbookMode;
+use Johncms\Modules\Guestbook\Application\Access\GuestbookAccess;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
 
 /**
@@ -20,7 +20,7 @@ final readonly class GuestbookMentions
 
     public function __construct(
         private MentionNotifier $notifier,
-        private GuestbookMode $mode,
+        private GuestbookAccess $access,
     ) {
     }
 
@@ -39,7 +39,7 @@ final readonly class GuestbookMentions
                 title: $adminClub ? d__('guestbook', 'Admin Club') : d__('guestbook', 'Guestbook'),
                 url: '/guestbook/entry/' . $entry->id,
                 thread: $adminClub ? 'guestbook_club' : 'guestbook',
-                visibleTo: fn (Identity $identity): bool => ! $adminClub || $this->mode->adminClubOpenTo($identity),
+                visibleTo: fn (Identity $identity): bool => ! $adminClub || $this->access->adminClubOpenTo($identity),
             ),
             html: (string) $entry->text,
             previousHtml: $previousHtml,

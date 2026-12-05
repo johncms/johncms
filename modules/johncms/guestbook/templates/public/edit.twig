@@ -1,5 +1,6 @@
 {#
-    @var id int
+    @var form_action string
+    @var back_url string
     @var author string
     @var text string Raw text of the entry, for editing.
     @var errors array
@@ -11,7 +12,7 @@
 {% block content %}
     <section class="site-compose mt-0" aria-label="{{ __('Message') }}">
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: errors._form|default([])} only %}
-        <form class="site-compose__form" action="/guestbook/edit?id={{ id }}" method="post">
+        <form class="site-compose__form" action="{{ form_action }}" method="post">
             <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}"/>
             <div class="p-3 border-bottom">
                 <div class="site-comment__header mb-0">
@@ -30,7 +31,7 @@
                 allow_upload: true
             } only %}
             <div class="site-compose__actions flex-wrap gap-2 justify-content-between">
-                <a href="/guestbook/#guestbook-entry-{{ id }}" class="btn btn-outline-secondary">
+                <a href="{{ back_url }}" class="btn btn-outline-secondary">
                     {% include '@theme/components/icon.twig' with {name: 'chevron-left', size: 14, class: 'site-icon--directional'} only %}
                     {{ __('Back') }}
                 </a>

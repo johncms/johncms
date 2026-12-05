@@ -9,6 +9,7 @@ use Johncms\Modules\Guestbook\Application\Exceptions\GuestbookEntryNotFoundExcep
 use Johncms\Modules\Guestbook\Application\UseCases\DeleteGuestbookEntryUseCase;
 use Johncms\Modules\Guestbook\Application\UseCases\EnsureGuestbookEntryManageAccessUseCase;
 use Johncms\Modules\Guestbook\Application\UseCases\GetGuestbookEntryContextUseCase;
+use Johncms\Modules\Guestbook\Application\Services\GuestbookPaths;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Http\Session;
@@ -24,13 +25,13 @@ final readonly class DeleteEntryController
     ) {
     }
 
-    public function __invoke(Request $request): ViewResponse
+    public function __invoke(Request $request, bool $adminClub = false): ViewResponse
     {
-        $baseUrl = '/guestbook/';
+        $baseUrl = GuestbookPaths::feed($adminClub);
         $id = $request->bodyInt('id');
 
         try {
-            $entry = $this->contextUseCase->execute($id);
+            $entry = $this->contextUseCase->execute($id, $adminClub);
             $this->manageAccessUseCase->execute($entry);
         } catch (GuestbookEntryNotFoundException) {
             return new ViewResponse(
@@ -40,7 +41,8 @@ final readonly class DeleteEntryController
                     'message'  => __('Wrong data'),
                     'type'     => 'alert-danger',
                     'back_url' => $baseUrl,
-                ]
+                ],
+                Response::HTTP_NOT_FOUND
             );
         } catch (GuestbookAccessDeniedException) {
             return new ViewResponse(
@@ -56,7 +58,7 @@ final readonly class DeleteEntryController
         }
 
         $this->deleteUseCase->execute($entry);
-        $this->session->flash('message', __('The message was deleted'));
+        $this->session->flash($baseUrl . 'message', __('The message was deleted'));
         redirect($baseUrl);
     }
 }

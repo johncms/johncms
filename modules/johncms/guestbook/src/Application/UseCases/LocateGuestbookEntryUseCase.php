@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Guestbook\Application\UseCases;
 
-use Johncms\Modules\Guestbook\Application\Access\GuestbookMode;
+use Johncms\Modules\Guestbook\Application\Access\GuestbookAccess;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryPlaceDTO;
 use Johncms\Modules\Guestbook\Application\Exceptions\GuestbookEntryNotFoundException;
 use Johncms\Modules\Guestbook\Domain\Repository\GuestbookEntryRepositoryInterface;
@@ -17,7 +17,7 @@ final readonly class LocateGuestbookEntryUseCase
 {
     public function __construct(
         private GuestbookEntryRepositoryInterface $repository,
-        private GuestbookMode $mode,
+        private GuestbookAccess $access,
     ) {
     }
 
@@ -28,7 +28,7 @@ final readonly class LocateGuestbookEntryUseCase
     public function execute(int $id, int $perPage): GuestbookEntryPlaceDTO
     {
         $entry = $this->repository->find($id);
-        if ($entry === null || ! $this->mode->canEnter($entry->adm)) {
+        if ($entry === null || ($entry->adm && ! $this->access->canReadAdminClub())) {
             throw new GuestbookEntryNotFoundException();
         }
 

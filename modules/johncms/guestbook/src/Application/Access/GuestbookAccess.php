@@ -6,6 +6,7 @@ namespace Johncms\Modules\Guestbook\Application\Access;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
+use Johncms\Auth\Identity;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 
 final readonly class GuestbookAccess
@@ -19,6 +20,16 @@ final readonly class GuestbookAccess
     public function canRead(): bool
     {
         return $this->accessChecker->allows(GuestbookPermissions::VIEW);
+    }
+
+    public function canReadAdminClub(): bool
+    {
+        return $this->accessChecker->allows(GuestbookPermissions::ADMIN_CLUB_VIEW);
+    }
+
+    public function adminClubOpenTo(Identity $identity): bool
+    {
+        return $this->accessChecker->allowsFor($identity, GuestbookPermissions::ADMIN_CLUB_VIEW);
     }
 
     public function canWrite(): bool

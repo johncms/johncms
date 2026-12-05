@@ -15,10 +15,10 @@ final readonly class GetGuestbookEntryContextUseCase
     ) {
     }
 
-    public function execute(int $id): GuestbookEntry
+    public function execute(int $id, bool $adminClub): GuestbookEntry
     {
         $entry = $this->repository->find($id);
-        if ($entry === null) {
+        if ($entry === null || $entry->adm !== $adminClub) {
             throw new GuestbookEntryNotFoundException();
         }
 
