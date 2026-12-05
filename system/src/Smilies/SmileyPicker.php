@@ -76,6 +76,19 @@ final readonly class SmileyPicker
     }
 
     /**
+     * A short sum of what sets() would give for the same arguments, apart from the names of the
+     * sets, which depend on the language: it changes whenever the list does.
+     *
+     * @param list<string> $own
+     */
+    public function fingerprint(bool $withAdminSmilies, array $own = []): string
+    {
+        $map = $this->map->get();
+
+        return hash('xxh3', serialize([$map['usr'], $withAdminSmilies ? $map['adm'] : [], $own]));
+    }
+
+    /**
      * The smilies a member picked, in their order. A name whose picture was taken out, or one of
      * the staff the member may no longer use, is left out.
      *

@@ -6,8 +6,9 @@ import { Plugin, View, createDropdown, IconEmoji } from 'ckeditor5';
  * code starts with what was typed. The text keeps the plain code: the server draws the picture
  * when it shows the text, so nothing the editor adds is stored.
  *
- * The sets are asked for when they are first needed, not with the page, and once for every
- * editor of the page.
+ * The sets are asked for as soon as the editor is made, once for every editor of the page. The
+ * address carries the version of the list, so the browser answers from its cache until the list
+ * changes.
  */
 
 /** The set opened last, so the favourite one is open the next time, on any page. */
@@ -199,6 +200,8 @@ export class Smilies extends Plugin {
     const editor = this.editor;
     const config = editor.config.get('siteSmilies');
     const load = () => loadSets(config.url);
+    // Asked at once: from the cache of the browser it is there before anyone opens the panel.
+    load().catch(() => {});
 
     editor.ui.componentFactory.add('smilies', locale => {
       const dropdown = createDropdown(locale);

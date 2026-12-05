@@ -57,11 +57,40 @@ final class SmileyPickerTest extends FunctionalTestCase
         self::assertSame('admin', end($sets)['id']);
     }
 
-    public function testTheEditorKnowsWhereToAskForThem(): void
+    public function testTheBrowserKeepsTheListOfTheVersionTheEditorAsksFor(): void
     {
-        $content = (string) $this->handleRequest('/guestbook')->getContent();
+        $url = $this->editorUrl();
+        self::assertMatchesRegularExpression('#^/smilies/picker\?v=[0-9a-f]{12}$#', $url);
 
-        self::assertStringContainsString('data-smilies-url="/smilies/picker"', $content);
+        $current = $this->handleRequest($url);
+        self::assertSame(Response::HTTP_OK, $current->getStatusCode());
+        self::assertTrue($current->headers->hasCacheControlDirective('immutable'));
+        self::assertSame('31536000', $current->headers->getCacheControlDirective('max-age'));
+        self::assertTrue($current->headers->hasCacheControlDirective('private'));
+
+        $old = $this->handleRequest('/smilies/picker?v=000000000000');
+        self::assertSame(Response::HTTP_OK, $old->getStatusCode());
+        self::assertTrue($old->headers->hasCacheControlDirective('no-cache'));
+        self::assertFalse($old->headers->hasCacheControlDirective('immutable'));
+    }
+
+    public function testTheVersionChangesWithTheSetOfAMember(): void
+    {
+        $member = FunctionalUserFactory::create(['smileys' => serialize(['aaa'])]);
+        $before = $this->editorUrl($member);
+
+        User::query()->where('id', $member->id)->update(['smileys' => serialize(['aaa', 'ah'])]);
+
+        self::assertNotSame($before, $this->editorUrl($member));
+        self::assertNotSame($before, $this->editorUrl());
+    }
+
+    private function editorUrl(?User $visitor = null): string
+    {
+        $content = (string) $this->handleRequest('/guestbook', cookies: $visitor === null ? [] : $this->actingAs($visitor))->getContent();
+        self::assertSame(1, preg_match('#data-smilies-url="([^"]+)"#', $content, $match));
+
+        return html_entity_decode($match[1]);
     }
 
     /** @return list<array{id: string, title: string, smilies: list<array{code: string, url: string}>}> */

@@ -72,6 +72,22 @@ final class SmileyPickerTest extends TestCase
         self::assertNotContains(SmileyPicker::OWN, $this->ids($this->picker()->sets(withAdminSmilies: false, own: ['missing'])));
     }
 
+    public function testTheFingerprintChangesWithTheList(): void
+    {
+        $picker = $this->picker();
+        $guest = $picker->fingerprint(withAdminSmilies: false);
+
+        self::assertSame($guest, $this->picker()->fingerprint(withAdminSmilies: false));
+        self::assertNotSame($guest, $picker->fingerprint(withAdminSmilies: true));
+        self::assertNotSame($guest, $picker->fingerprint(withAdminSmilies: false, own: ['kot']));
+
+        touch($this->base . '/emoticons/user/zoo/zebra.gif');
+        $rebuilt = new SmiliesMap(new SmileyFolders($this->base . '/emoticons'), $this->base . '/cache/');
+        $rebuilt->rebuild();
+
+        self::assertNotSame($guest, $this->picker()->fingerprint(withAdminSmilies: false));
+    }
+
     private function picker(): SmileyPicker
     {
         return new SmileyPicker(
