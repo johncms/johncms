@@ -1,0 +1,41 @@
+{#
+    The reactions under an object of any module: a chip per smiley with the number of members who
+    put it, the visitor's own marked, the rarer ones folded into "+N", and the button that opens the
+    picker. src/js/reactions.js sends a click to the address of the object and puts the answer —
+    this same template — in place of the old one. Without the script the numbers are shown alone.
+
+    Drawn as nothing when the object has no reactions and the visitor may put none.
+
+    @var bar \Johncms\Reactions\Application\DTO\ReactionBarDTO
+#}
+{% if bar.chips or bar.canReact %}
+    {% set folded = bar.chips|length - bar.visible %}
+    <div class="site-reactions" data-reactions data-reactions-url="{{ bar.url }}"
+         {%- if bar.canReact %} data-reactions-active{% endif %}
+         {%- if bar.full %} data-reactions-full{% endif %}
+         data-reactions-error="{{ d__('system', 'The reaction was not saved. Try again.') }}"
+         role="group" aria-label="{{ d__('system', 'Reactions') }}">
+        {% for chip in bar.chips %}
+            {% set reaction = chip.reaction %}
+            <button type="button" class="site-reactions__chip{{ chip.mine ? ' site-reactions__chip--mine' }}{{ loop.index > bar.visible ? ' site-reactions__chip--folded' }}"
+                    data-reaction="{{ reaction.code }}" data-reaction-picture="{{ reaction.picture }}" data-reaction-title="{{ reaction.title }}"
+                    data-reaction-count="{{ chip.count }}"
+                    aria-pressed="{{ chip.mine ? 'true' : 'false' }}"
+                    {%- if not bar.canReact %} aria-disabled="true"{% endif %}
+                    aria-label="{{ reaction.title }}: {{ chip.count }}">
+                <img class="site-reactions__picture" src="{{ reaction.picture }}" alt="" loading="lazy">
+                <span class="site-reactions__count" aria-hidden="true">{{ chip.count }}</span>
+            </button>
+        {% endfor %}
+        {% if folded > 0 %}
+            <button type="button" class="site-reactions__more" data-reactions-more
+                    aria-label="{{ dn__('system', 'Show one more reaction', 'Show %d more reactions', folded)|format(folded) }}">+{{ folded }}</button>
+        {% endif %}
+        {% if bar.canReact %}
+            <button type="button" class="site-reactions__add" data-reactions-add
+                    title="{{ d__('system', 'Add a reaction') }}" aria-label="{{ d__('system', 'Add a reaction') }}" aria-haspopup="true">
+                {% include '@theme/components/icon.twig' with {name: 'smile-plus', size: 15} only %}
+            </button>
+        {% endif %}
+    </div>
+{% endif %}

@@ -17,6 +17,7 @@ use Johncms\Cache\CacheInterface;
 use Johncms\Comments\Application\CommentsService;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploads;
+use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Storage\StorageException;
 use Johncms\Storage\StorageRegistryInterface;
 use PDO;
@@ -38,6 +39,7 @@ class UserClean
         private TransactionManagerInterface $transactions,
         private CacheInterface $cache,
         private LoggerInterface $logger,
+        private ReactionsService $reactions,
         private iterable $mailCleanup = [],
     ) {
         $this->db = $db;
@@ -55,6 +57,8 @@ class UserClean
         }
         // The pictures uploaded from an editor and never sent belong to nobody else.
         $this->editorUploads->detachUser($cleanId);
+        // The reactions of the account count no more under the objects of others.
+        $this->reactions->deleteForUser($cleanId);
         // Удаляем пользователя
         $this->db->exec("DELETE FROM `users` WHERE `id` = '" . $cleanId . "'");
     }

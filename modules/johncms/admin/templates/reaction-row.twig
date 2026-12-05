@@ -1,0 +1,24 @@
+{#
+    A smiley of the set of reactions, with the buttons that move and remove it
+    (src/admin/js/reaction-settings.js). Empty values make the template of a new row.
+
+    @var code    string
+    @var picture string
+#}
+<li class="admin-reaction-set__item" data-reaction-row data-code="{{ code }}">
+    <input type="hidden" name="allowed[]" value="{{ code }}">
+    <img src="{{ picture }}" alt="" class="admin-reaction-set__picture">
+    <code class="admin-reaction-set__code">{{ code }}</code>
+    <span class="admin-reaction-set__quick badge text-bg-primary">{{ __('Quick') }}</span>
+    <span class="admin-reaction-set__actions">
+        <button type="button" class="btn btn-sm btn-outline-secondary btn-icon" data-reaction-op="up" aria-label="{{ __('Move up') }}" title="{{ __('Move up') }}">
+            {% include '@admin/components/ui/icon.twig' with {name: 'arrow-up', size: 14} only %}
+        </button>
+        <button type="button" class="btn btn-sm btn-outline-secondary btn-icon" data-reaction-op="down" aria-label="{{ __('Move down') }}" title="{{ __('Move down') }}">
+            {% include '@admin/components/ui/icon.twig' with {name: 'arrow-down', size: 14} only %}
+        </button>
+        <button type="button" class="btn btn-sm btn-outline-danger btn-icon" data-reaction-op="remove" aria-label="{{ __('Remove') }}" title="{{ __('Remove') }}">
+            {% include '@admin/components/ui/icon.twig' with {name: 'x', size: 14} only %}
+        </button>
+    </span>
+</li>

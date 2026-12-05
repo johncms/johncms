@@ -69,6 +69,9 @@ use Johncms\Files\FileRepositoryInterface;
 use Johncms\Database\EloquentTransactionManager;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\Comments\CommentSubjects;
+use Johncms\Reactions\Domain\ReactionRepositoryInterface;
+use Johncms\Reactions\Infrastructure\EloquentReactionRepository;
+use Johncms\Reactions\ReactionSubjects;
 use Johncms\Comments\Domain\CommentRepositoryInterface;
 use Johncms\Comments\Infrastructure\EloquentCommentRepository;
 use Johncms\EditorUploads\EditorUploadConsumers;
@@ -251,6 +254,12 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/Comments/CommentRoutes.php',
                 ROOT_PATH . 'system/src/Comments/Application/DTO',
                 ROOT_PATH . 'system/src/Comments/Application/Exceptions',
+                // The same for the reactions: a row, value objects and refusals.
+                ROOT_PATH . 'system/src/Reactions/Domain/Reaction.php',
+                ROOT_PATH . 'system/src/Reactions/ReactionDTO.php',
+                ROOT_PATH . 'system/src/Reactions/ReactionSubjectDTO.php',
+                ROOT_PATH . 'system/src/Reactions/Application/DTO',
+                ROOT_PATH . 'system/src/Reactions/Application/Exceptions',
                 // Where a mention was written and the refusal of too many: not services.
                 ROOT_PATH . 'system/src/Mentions/MentionPlace.php',
                 ROOT_PATH . 'system/src/Mentions/Exceptions',
@@ -407,6 +416,9 @@ return static function (ContainerConfigurator $container): void {
     $services->alias(NotificationRepositoryInterface::class, EloquentNotificationRepository::class);
     $services->set(CommentSubjects::class)
         ->arg('$tagged', tagged_iterator('johncms.comment_subject'));
+    $services->alias(ReactionRepositoryInterface::class, EloquentReactionRepository::class);
+    $services->set(ReactionSubjects::class)
+        ->arg('$tagged', tagged_iterator('johncms.reaction_subject'));
     $services->set(FilePathLockInterface::class, LocalFilePathLock::class);
     $services->set(UserClean::class)
         ->arg('$mailCleanup', tagged_iterator('johncms.user_mail_cleanup'));

@@ -1915,3 +1915,46 @@ msgstr "Не удалось загрузить смайлы. Попробуйт�
 
 msgid "No smilies yet."
 msgstr "Смайлов пока нет."
+
+msgid "Sign in to react."
+msgstr "Войдите, чтобы ставить реакции."
+
+msgid "No reactions are taken here."
+msgstr "Здесь нельзя ставить реакции."
+
+msgid "You are banned and cannot react here."
+msgstr "Вы заблокированы и не можете ставить здесь реакции."
+
+msgid "This reaction cannot be put."
+msgstr "Такую реакцию поставить нельзя."
+
+msgid "Too many reactions in a short time. Try again in a minute."
+msgstr "Слишком много реакций за короткое время. Попробуйте через минуту."
+
+msgid "There are too many different reactions here already: join one of them."
+msgstr "Здесь уже слишком много разных реакций: присоединитесь к одной из них."
+
+msgid "The reaction was not saved. Try again."
+msgstr "Реакция не сохранилась. Попробуйте ещё раз."
+
+msgid "Reactions"
+msgstr "Реакции"
+
+msgid "Show one more reaction"
+msgid_plural "Show %d more reactions"
+msgstr[0] "Показать ещё %d реакцию"
+msgstr[1] "Показать ещё %d реакции"
+msgstr[2] "Показать ещё %d реакций"
+msgstr[3] "Показать ещё %d реакции"
+
+msgid "Add a reaction"
+msgstr "Добавить реакцию"
+
+msgid "Deleted account"
+msgstr "Удалённый аккаунт"
+
+msgid "Show more"
+msgstr "Показать ещё"
+
+msgid "Nobody yet"
+msgstr "Пока никого"

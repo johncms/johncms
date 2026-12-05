@@ -6,6 +6,7 @@ namespace Tests\Functional\Album;
 
 use Johncms\Cache\CacheInterface;
 use Johncms\Comments\Application\CommentsService;
+use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploads;
 use Johncms\Files\FilePathLockInterface;
@@ -175,6 +176,7 @@ final class TransferTest extends FunctionalTestCase
             $transactions,
             $this->container()->get(CacheInterface::class),
             new NullLogger(),
+            $this->container()->get(ReactionsService::class),
         );
         $clean->removeAlbum($owner->id);
         $clean->removeUser($owner->id);

@@ -50,6 +50,7 @@ final readonly class ViewPostUseCase
 
         [$post] = $this->postRows->present(
             messages: [$message],
+            topic: $topic,
             editableIds: [],
             canReply: $canReply,
             page: $page,

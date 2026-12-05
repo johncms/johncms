@@ -137,6 +137,7 @@ final readonly class ViewForumTopicUseCase
             && (! $topic->closed || $canModerateTopic);
         $messages = $this->postRows->present(
             messages: $messagesCollection,
+            topic: $topic,
             editableIds: $editableIds,
             canReply: $canReply,
             page: $page,

@@ -40,3 +40,4 @@ import './collection-repeated-values';
 import './collection-relations';
 import './collection-files';
 import './collection-bulk';
+import './reaction-settings';

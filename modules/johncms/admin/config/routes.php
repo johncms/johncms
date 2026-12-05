@@ -17,6 +17,7 @@ use Johncms\Modules\Admin\Application\Controllers\Settings\AntifloodSettingsCont
 use Johncms\Modules\Admin\Application\Controllers\Settings\CountersController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\CaptchaSettingsController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\MentionSettingsController;
+use Johncms\Modules\Admin\Application\Controllers\Settings\ReactionSettingsController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\EditorImageSettingsController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\MailSettingsController;
 use Johncms\Modules\Admin\Application\Controllers\Settings\SystemSettingsController;
@@ -178,6 +179,9 @@ return static function (RouteCollection $router): void {
             $sr->get('/admin/settings/mentions', [MentionSettingsController::class, 'form'])->name('admin.settings.mentions');
             $sr->post('/admin/settings/mentions', [MentionSettingsController::class, 'save'])
                 ->name('admin.settings.mentions.save');
+            $sr->get('/admin/settings/reactions', [ReactionSettingsController::class, 'form'])->name('admin.settings.reactions');
+            $sr->post('/admin/settings/reactions', [ReactionSettingsController::class, 'save'])
+                ->name('admin.settings.reactions.save');
             $sr->get('/admin/antiflood', [AntifloodSettingsController::class, 'form'])->name('admin.antiflood');
             $sr->post('/admin/antiflood', [AntifloodSettingsController::class, 'save'])->name('admin.antiflood.save');
 

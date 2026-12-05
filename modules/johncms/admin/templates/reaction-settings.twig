@@ -1,0 +1,100 @@
+{#
+    The reactions under the posts: whether they are on, how many kinds one post holds and shows,
+    and the smilies of the picker in its order — the first is the quick one. The set is arranged by
+    src/admin/js/reaction-settings.js; without it the form keeps the set as it is.
+
+    @var bool   enabled
+    @var int    max_kinds
+    @var int    visible_chips
+    @var int    max_allowed     The most smilies the set may hold.
+    @var array  chosen          code, picture: the set, in its order.
+    @var array  offered         code, picture: every smiley a member could put.
+    @var string form_action
+    @var string error_message   Empty unless the last save failed.
+    @var string success_message Empty unless a save has just succeeded.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_tabs %}
+    {% include '@admin/components/settings-tabs.twig' with {active: 'reactions'} only %}
+{% endblock %}
+
+{% block content %}
+    <div class="row">
+        <div class="col-xxl-9">
+            {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error_message} only %}
+            {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
+
+            <p class="text-body-secondary">
+                {{ __('Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it.') }}
+            </p>
+
+            <form action="{{ form_action }}" method="post" class="d-flex flex-column gap-3">
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+
+                <div class="card">
+                    <div class="card-header">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'settings', size: 15, class: 'text-body-tertiary'} only %}
+                        {{ __('General') }}
+                    </div>
+                    <div class="card-body row g-3">
+                        <div class="col-12">
+                            <div class="form-check form-switch">
+                                <input class="form-check-input" type="checkbox" role="switch" name="enabled" value="1" id="reactions-enabled"{% if enabled %} checked{% endif %}>
+                                <label class="form-check-label" for="reactions-enabled">{{ __('Reactions are on') }}</label>
+                            </div>
+                            <div class="form-text">{{ __('Switched off, they are not shown and cannot be put; those already put are kept.') }}</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label" for="reactions-max-kinds">{{ __('Different reactions on a post') }}</label>
+                            <input type="number" class="form-control" name="max_kinds" id="reactions-max-kinds" value="{{ max_kinds }}" min="1" max="{{ max_allowed }}" aria-describedby="reactions-max-kinds-help">
+                            <div class="form-text" id="reactions-max-kinds-help">{{ __('Once a post holds as many, members can only join one of them.') }}</div>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label" for="reactions-visible">{{ __('Shown before "+N"') }}</label>
+                            <input type="number" class="form-control" name="visible_chips" id="reactions-visible" value="{{ visible_chips }}" min="1" max="{{ max_allowed }}" aria-describedby="reactions-visible-help">
+                            <div class="form-text" id="reactions-visible-help">{{ __('The rarer reactions of a post fold into a button that shows them.') }}</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" data-reaction-set data-limit="{{ max_allowed }}">
+                    <div class="card-header">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'smile', size: 15, class: 'text-body-tertiary'} only %}
+                        {{ __('The set of reactions') }}
+                    </div>
+                    <div class="card-body d-flex flex-column gap-3">
+                        <p class="text-body-secondary mb-0">
+                            {{ __('The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it.') }}
+                            {{ __('At most %d.', max_allowed)|format(max_allowed) }}
+                        </p>
+                        <ol class="admin-reaction-set" data-reaction-chosen aria-label="{{ __('The set of reactions') }}">
+                            {% for reaction in chosen %}
+                                {% include '@admin/reaction-row.twig' with {code: reaction.code, picture: reaction.picture} only %}
+                            {% endfor %}
+                        </ol>
+                        <p class="text-body-secondary mb-0" data-reaction-empty{% if chosen %} hidden{% endif %}>{{ __('No reactions are chosen: members cannot react.') }}</p>
+                        <p class="visually-hidden" role="status" data-reaction-status></p>
+
+                        <div>
+                            <label class="form-label" for="reactions-search">{{ __('Add a smiley') }}</label>
+                            <input type="search" class="form-control mb-2" id="reactions-search" data-reaction-search placeholder="{{ __('Search by code') }}" autocomplete="off">
+                            <div class="admin-reaction-offer" data-reaction-offer>
+                                {% for smiley in offered %}
+                                    <button type="button" class="admin-reaction-offer__item" data-reaction-add="{{ smiley.code }}" data-picture="{{ smiley.picture }}" title="{{ smiley.code }}" aria-label="{{ smiley.code }}">
+                                        <img src="{{ smiley.picture }}" alt="" loading="lazy">
+                                    </button>
+                                {% endfor %}
+                            </div>
+                        </div>
+                    </div>
+                    <template data-reaction-template>
+                        {% include '@admin/reaction-row.twig' with {code: '', picture: ''} only %}
+                    </template>
+                </div>
+
+                {% include '@admin/components/ui/form-footer.twig' with {cancel_url: '/admin/settings'} only %}
+            </form>
+        </div>
+    </div>
+{% endblock %}

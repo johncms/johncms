@@ -3,7 +3,7 @@ msgstr ""
 "X-Domain: system\n"
 
 #: config/notifications.global.php:14
-#: config/places.global.php:17
+#: config/places.global.php:19
 #: system/src/Users/Bans/BanKind.php:34
 msgid "Forum"
 msgstr ""
@@ -46,8 +46,11 @@ msgid "<b>%s</b> mentioned you: %s"
 msgstr ""
 
 #: config/notifications.global.php:69
-#: config/places.global.php:18
+#: config/places.global.php:13
+#: config/places.global.php:14
+#: config/places.global.php:20
 #: system/src/Users/Bans/BanKind.php:35
+#: modules/johncms/guestbook/src/Application/Services/GuestbookVisitorPlaceFormatter.php:22
 msgid "Guestbook"
 msgstr ""
 
@@ -81,33 +84,33 @@ msgstr ""
 msgid "On the Homepage"
 msgstr ""
 
-#: config/places.global.php:13
+#: config/places.global.php:15
 msgid "Watching the photo album"
 msgstr ""
 
-#: config/places.global.php:14
+#: config/places.global.php:16
 #: system/src/Auth/Authorization/CorePermissions.php:103
 msgid "Users"
 msgstr ""
 
-#: config/places.global.php:15
+#: config/places.global.php:17
 msgid "Users List"
 msgstr ""
 
-#: config/places.global.php:16
+#: config/places.global.php:18
 msgid "Downloads"
 msgstr ""
 
-#: config/places.global.php:19
+#: config/places.global.php:21
 msgid "Reading the FAQ"
 msgstr ""
 
-#: config/places.global.php:20
+#: config/places.global.php:22
 #: system/src/Users/Bans/BanKind.php:36
 msgid "Library"
 msgstr ""
 
-#: config/places.global.php:21
+#: config/places.global.php:23
 #: system/src/Http/Controller/ExternalAuthController.php:215
 #: system/src/Http/Controller/ExternalAuthController.php:220
 #: system/src/Http/Controller/ExternalAuthController.php:340
@@ -116,35 +119,35 @@ msgstr ""
 msgid "Login"
 msgstr ""
 
-#: config/places.global.php:22
+#: config/places.global.php:24
 msgid "Personal correspondence"
 msgstr ""
 
-#: config/places.global.php:23
+#: config/places.global.php:25
 msgid "Reading the news"
 msgstr ""
 
-#: config/places.global.php:24
+#: config/places.global.php:26
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:14
 msgid "Profile"
 msgstr ""
 
-#: config/places.global.php:25
+#: config/places.global.php:27
 msgid "Redirect on external link to another site"
 msgstr ""
 
-#: config/places.global.php:26
+#: config/places.global.php:28
 msgid "Registered on the site"
 msgstr ""
 
-#: config/places.global.php:27
+#: config/places.global.php:29
 msgid "List of users"
 msgstr ""
 
-#: config/places.global.php:28
-#: config/places.global.php:29
 #: config/places.global.php:30
 #: config/places.global.php:31
+#: config/places.global.php:32
+#: config/places.global.php:33
 #: modules/johncms/community/templates/public/index.twig:22
 msgid "Who is online?"
 msgstr ""
@@ -1147,6 +1150,31 @@ msgstr[0] ""
 msgid "Home"
 msgstr ""
 
+#: system/src/Reactions/Application/ReactionAccess.php:43
+msgid "Sign in to react."
+msgstr ""
+
+#: system/src/Reactions/Application/ReactionAccess.php:46
+msgid "No reactions are taken here."
+msgstr ""
+
+#: system/src/Reactions/Application/ReactionAccess.php:49
+msgid "You are banned and cannot react here."
+msgstr ""
+
+#: system/src/Reactions/Application/ReactionsService.php:97
+#: system/src/Reactions/Application/ReactionsService.php:133
+msgid "This reaction cannot be put."
+msgstr ""
+
+#: system/src/Reactions/Application/ReactionsService.php:102
+msgid "Too many reactions in a short time. Try again in a minute."
+msgstr ""
+
+#: system/src/Reactions/Application/ReactionsService.php:193
+msgid "There are too many different reactions here already: join one of them."
+msgstr ""
+
 #: system/src/Smilies/SmileyCategories.php:16
 msgid "Animals"
 msgstr ""
@@ -1195,15 +1223,15 @@ msgstr ""
 msgid "Technology"
 msgstr ""
 
-#: system/src/Smilies/SmileyPicker.php:44
+#: system/src/Smilies/SmileyPicker.php:52
 msgid "My smilies"
 msgstr ""
 
-#: system/src/Smilies/SmileyPicker.php:47
+#: system/src/Smilies/SmileyPicker.php:55
 msgid "Simple"
 msgstr ""
 
-#: system/src/Smilies/SmileyPicker.php:64
+#: system/src/Smilies/SmileyPicker.php:72
 msgid "For administration"
 msgstr ""
 
@@ -1472,7 +1500,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/reply-message.twig:38
 #: modules/johncms/forum/templates/public/topic.twig:294
 #: modules/johncms/guestbook/templates/public/components/entry.twig:32
-#: modules/johncms/guestbook/templates/public/index.twig:35
+#: modules/johncms/guestbook/templates/public/index.twig:37
 msgid "In answer to:"
 msgstr ""
 
@@ -1564,12 +1592,12 @@ msgid "Return to my account"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:16
-#: modules/johncms/profile/templates/public/view.twig:275
+#: modules/johncms/profile/templates/public/view.twig:277
 msgid "Technical data"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:26
-#: modules/johncms/profile/templates/public/view.twig:292
+#: modules/johncms/profile/templates/public/view.twig:294
 msgid "Through a proxy"
 msgstr ""
 
@@ -1584,8 +1612,8 @@ msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:42
 #: modules/johncms/online/templates/public/components/ip-details.twig:31
-#: modules/johncms/profile/templates/public/view.twig:287
-#: modules/johncms/profile/templates/public/view.twig:295
+#: modules/johncms/profile/templates/public/view.twig:289
+#: modules/johncms/profile/templates/public/view.twig:297
 msgid "IP Whois"
 msgstr ""
 
@@ -1601,6 +1629,35 @@ msgstr ""
 #: themes/default/templates/components/pagination.twig:33
 #: themes/default/templates/components/pagination.twig:36
 msgid "Next page"
+msgstr ""
+
+#: themes/default/templates/components/reactions/bar.twig:16
+msgid "The reaction was not saved. Try again."
+msgstr ""
+
+#: themes/default/templates/components/reactions/bar.twig:17
+msgid "Reactions"
+msgstr ""
+
+#: themes/default/templates/components/reactions/bar.twig:32
+msgid "Show one more reaction"
+msgid_plural "Show %d more reactions"
+msgstr[0] ""
+
+#: themes/default/templates/components/reactions/bar.twig:36
+msgid "Add a reaction"
+msgstr ""
+
+#: themes/default/templates/components/reactions/reactors.twig:19
+msgid "Deleted account"
+msgstr ""
+
+#: themes/default/templates/components/reactions/reactors.twig:26
+msgid "Show more"
+msgstr ""
+
+#: themes/default/templates/components/reactions/reactors.twig:30
+msgid "Nobody yet"
 msgstr ""
 
 #: themes/default/templates/components/share.twig:16

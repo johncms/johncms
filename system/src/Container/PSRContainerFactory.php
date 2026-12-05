@@ -22,6 +22,7 @@ use Johncms\View\Dashboard\DashboardAttentionProviderInterface;
 use Johncms\View\Dashboard\DashboardMetricProviderInterface;
 use Johncms\EditorUploads\EditorUploadConsumerInterface;
 use Johncms\Comments\CommentSubjectInterface;
+use Johncms\Reactions\ReactionSubjectInterface;
 use Johncms\View\Homepage\HomepageBlockProviderInterface;
 use Johncms\View\Profile\AccountRowProviderInterface;
 use Johncms\View\Profile\ProfileSectionProviderInterface;
@@ -140,6 +141,7 @@ class PSRContainerFactory
             CommentFeedSourceInterface::class          => 'johncms.comment_feed_source',
             EditorUploadConsumerInterface::class       => 'johncms.editor_upload_consumer',
             CommentSubjectInterface::class             => 'johncms.comment_subject',
+            ReactionSubjectInterface::class            => 'johncms.reaction_subject',
             // The web environment. A template of mail or of the installer is served by an
             // environment of its own, and what belongs there is tagged by hand — see the
             // extensions at the end of services.php.

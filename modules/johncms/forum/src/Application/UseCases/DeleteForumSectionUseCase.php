@@ -7,10 +7,12 @@ namespace Johncms\Modules\Forum\Application\UseCases;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\Modules\Forum\Application\DTO\SectionDeletionContextDTO;
 use Johncms\Modules\Forum\Application\Exceptions\SectionDeletionException;
+use Johncms\Modules\Forum\Application\Reactions\ForumPostReactionSubject;
 use Johncms\Modules\Forum\Application\Services\ForumTreeOptions;
 use Johncms\Modules\Forum\Application\Uploads\ForumMessagePictures;
 use Johncms\Modules\Forum\Domain\Models\ForumSection;
 use Johncms\Modules\Forum\Domain\Repository\ForumStructureRepositoryInterface;
+use Johncms\Reactions\Application\ReactionsService;
 
 /**
  * Deletes a section of the forum.
@@ -26,6 +28,7 @@ final readonly class DeleteForumSectionUseCase
         private ForumTreeOptions $treeOptions,
         private ForumMessagePictures $pictures,
         private TransactionManagerInterface $transactions,
+        private ReactionsService $reactions,
     ) {
     }
 
@@ -71,7 +74,9 @@ final readonly class DeleteForumSectionUseCase
 
             $filenames = $this->repository->attachedFilenames($section->id);
             $this->transactions->run(function () use ($section): void {
-                $this->pictures->detach($this->repository->deleteSectionCascade($section->id));
+                $postIds = $this->repository->deleteSectionCascade($section->id);
+                $this->pictures->detach($postIds);
+                $this->reactions->deleteForSubjects(ForumPostReactionSubject::TYPE, $postIds);
             });
 
             return $filenames;

@@ -29,6 +29,7 @@ import './share';
 import './hover-popover';
 import './tooltips';
 import './comments';
+import './reactions';
 import './forum-edit';
 import './guestbook';
 

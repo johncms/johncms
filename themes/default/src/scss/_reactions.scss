@@ -1,0 +1,246 @@
+// The reactions under an object (@theme/components/reactions/bar.twig) and the panels of
+// src/js/reactions.js: the picker, with the smiley under the pointer shown above the row, and the
+// card of a reaction with who put it.
+//
+// The chips stay quiet beside the text of a post: no border and a faint tint, the visitor's own
+// one tinted with the accent.
+
+.site-reactions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .375rem;
+  min-inline-size: 0;
+
+  &[aria-busy="true"] { opacity: .65; pointer-events: none; }
+
+  &__chip,
+  &__more,
+  &__add {
+    display: inline-flex;
+    align-items: center;
+    gap: .3125rem;
+    block-size: 1.75rem;
+    padding: 0 .5625rem 0 .375rem;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    background: color-mix(in oklab, var(--fg) 4%, transparent);
+    color: var(--fg-dim);
+    font-size: .75rem;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    transition: background-color .15s, border-color .15s, color .15s;
+  }
+
+  &__chip {
+    cursor: pointer;
+    &[aria-disabled="true"] { cursor: default; }
+    &:not([aria-disabled="true"]):hover { background: color-mix(in oklab, var(--fg) 8%, transparent); color: var(--fg-muted); }
+  }
+
+  &__chip--mine,
+  &__chip--mine:not([aria-disabled="true"]):hover {
+    border-color: color-mix(in oklab, var(--accent) 30%, transparent);
+    background: color-mix(in oklab, var(--accent) 10%, transparent);
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  &__chip--folded { display: none; }
+  &--expanded &__chip--folded { display: inline-flex; }
+
+  &__chip--popped { animation: site-reaction-pop .35s ease-out; }
+
+  &__picture {
+    inline-size: auto;
+    max-inline-size: 2.5rem;
+    block-size: auto;
+    max-block-size: 1.25rem;
+    object-fit: contain;
+  }
+
+  &__more {
+    padding-inline: .5625rem;
+    cursor: pointer;
+    &:hover { background: color-mix(in oklab, var(--fg) 8%, transparent); color: var(--fg-muted); }
+  }
+
+  &__add {
+    justify-content: center;
+    inline-size: 1.75rem;
+    padding: 0;
+    background: transparent;
+    color: var(--fg-dim);
+    cursor: pointer;
+    &:hover, &[aria-expanded="true"] { background: color-mix(in oklab, var(--fg) 6%, transparent); color: var(--accent); }
+  }
+}
+
+@keyframes site-reaction-pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+
+// The panels hang off the body, placed by the script next to what opened them.
+.site-reactions-pop {
+  position: absolute;
+  z-index: 1060;
+  max-inline-size: calc(100vw - 1rem);
+  padding: .5rem;
+  border: 1px solid var(--border-strong);
+  border-radius: .75rem;
+  background: var(--bg-elev);
+  box-shadow: 0 .75rem 2rem rgb(0 0 0 / 14%);
+  animation: site-reaction-pop-in .12s ease-out;
+}
+
+@keyframes site-reaction-pop-in {
+  from { opacity: 0; transform: translateY(-.25rem); }
+}
+
+// As large as the picture is, never larger, and never past the box.
+.site-reactions-preview {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  inline-size: 6rem;
+  block-size: 6rem;
+
+  // As large as the picture is, never larger, and never past the frame.
+  img { max-inline-size: 100%; max-block-size: 100%; object-fit: contain; }
+}
+
+.site-reactions-picker {
+  &__lens {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: .25rem;
+    margin-block-end: .375rem;
+    padding: .375rem;
+    border-radius: .5rem;
+    background: var(--bg-inset);
+  }
+
+  &__title {
+    overflow: hidden;
+    max-inline-size: 100%;
+    block-size: 1.125rem;
+    color: var(--fg-muted);
+    font-family: var(--bs-font-monospace);
+    font-size: .75rem;
+    line-height: 1.125rem;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  // Cells of one size: a wide or a tall picture shrinks into its cell, the lens shows it whole.
+  &__row {
+    display: grid;
+    grid-template-columns: repeat(var(--site-reactions-columns, 8), 2.5rem);
+    gap: .25rem;
+  }
+
+  &__item {
+    display: grid;
+    place-items: center;
+    inline-size: 2.5rem;
+    block-size: 2.5rem;
+    padding: .25rem;
+    border: 1px solid transparent;
+    border-radius: .5rem;
+    background: transparent;
+    transition: background-color .15s;
+
+    img { max-inline-size: 100%; max-block-size: 100%; object-fit: contain; }
+    &:hover, &:focus-visible { background: var(--bg-inset); }
+    &[aria-pressed="true"] { border-color: color-mix(in oklab, var(--accent) 55%, var(--border)); background: color-mix(in oklab, var(--accent) 14%, var(--bg-elev)); }
+  }
+}
+
+.site-reactions-card {
+  inline-size: 15rem;
+
+  &__head {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .25rem .25rem .5rem;
+  }
+
+
+  &__title {
+    display: flex;
+    flex-direction: column;
+    gap: .125rem;
+    min-inline-size: 0;
+    strong { overflow: hidden; color: var(--fg); font-family: var(--bs-font-monospace); font-size: .8125rem; text-overflow: ellipsis; }
+  }
+
+  &__count { color: var(--fg-dim); font-size: .75rem; }
+
+  &__people {
+    max-block-size: 14rem;
+    overflow-y: auto;
+    border-block-start: 1px solid var(--border);
+    &[aria-busy="true"] { min-block-size: 2rem; }
+  }
+}
+
+.site-reactors {
+  &__list { margin: 0; padding: .375rem 0 0; list-style: none; }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .25rem;
+    font-size: .8125rem;
+  }
+
+  &__avatar { flex-shrink: 0; border-radius: 50%; object-fit: cover; }
+  &__name { overflow: hidden; color: var(--fg); text-overflow: ellipsis; white-space: nowrap; }
+  &__name--gone { color: var(--fg-dim); }
+
+  &__next {
+    display: block;
+    padding: .375rem .25rem .125rem;
+    font-size: .75rem;
+  }
+
+  &__empty { margin: 0; padding: .5rem .25rem 0; color: var(--fg-dim); font-size: .75rem; }
+
+  &__next[aria-busy="true"] { opacity: .5; pointer-events: none; }
+
+  // A member still loading: the avatar and the name as grey shapes.
+  &__placeholder {
+    position: relative;
+    block-size: 2rem;
+    margin-inline: .25rem;
+    &::before, &::after {
+      position: absolute;
+      inset-block-start: .25rem;
+      content: "";
+      background: var(--bg-inset);
+      animation: site-reactors-loading 1.2s ease-in-out infinite;
+    }
+    &::before { inset-inline-start: 0; inline-size: 1.5rem; block-size: 1.5rem; border-radius: 50%; }
+    &::after { inset-inline-start: 2rem; inset-block-start: .5rem; inline-size: 55%; block-size: 1rem; border-radius: .25rem; }
+    &:first-child { margin-block-start: .375rem; }
+  }
+}
+
+@keyframes site-reactors-loading {
+  50% { opacity: .45; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-reactions__chip--popped,
+  .site-reactions-pop { animation: none; }
+  .site-reactions-picker__item { transition: none; }
+  .site-reactors__placeholder::before,
+  .site-reactors__placeholder::after { animation: none; }
+}

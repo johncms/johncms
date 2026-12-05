@@ -3416,3 +3416,48 @@ msgstr "Участник пишет @login в сообщении или комм
 
 msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
 msgstr "0 выключает ограничение. На персонал не действуют лимит в час и возраст аккаунта."
+
+msgid "Reactions"
+msgstr "Реакции"
+
+msgid "Quick"
+msgstr "Быстрая"
+
+msgid "Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it."
+msgstr "Участники отмечают посты смайлами, как в мессенджере: у каждого одна реакция, клик по другой заменяет её."
+
+msgid "Reactions are on"
+msgstr "Реакции включены"
+
+msgid "Switched off, they are not shown and cannot be put; those already put are kept."
+msgstr "Когда выключены, они не показываются и их нельзя поставить; уже поставленные сохраняются."
+
+msgid "Different reactions on a post"
+msgstr "Разных реакций у поста"
+
+msgid "Once a post holds as many, members can only join one of them."
+msgstr "Когда у поста столько реакций, можно только присоединиться к одной из них."
+
+msgid "Shown before \"+N\""
+msgstr "Видно до «+N»"
+
+msgid "The rarer reactions of a post fold into a button that shows them."
+msgstr "Более редкие реакции поста сворачиваются в кнопку, которая их показывает."
+
+msgid "The set of reactions"
+msgstr "Набор реакций"
+
+msgid "The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it."
+msgstr "В окне выбора они идут в этом порядке. Первая — быстрая реакция: её ставит двойной тап по посту."
+
+msgid "At most %d."
+msgstr "Не больше %d."
+
+msgid "No reactions are chosen: members cannot react."
+msgstr "Реакции не выбраны: участники не смогут их ставить."
+
+msgid "Add a smiley"
+msgstr "Добавить смайл"
+
+msgid "Search by code"
+msgstr "Поиск по коду"

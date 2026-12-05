@@ -18,9 +18,13 @@ use Johncms\Modules\Forum\Application\DTO\PostEditInfoDTO;
 use Johncms\Modules\Forum\Application\DTO\PostFileDTO;
 use Johncms\Modules\Forum\Application\DTO\PostModerationDTO;
 use Johncms\Modules\Forum\Application\DTO\PostReplyDTO;
+use Johncms\Modules\Forum\Application\Reactions\ForumPostReactionSubject;
 use Johncms\Modules\Forum\Domain\Models\ForumFile;
 use Johncms\Modules\Forum\Domain\Models\ForumMessage;
+use Johncms\Modules\Forum\Domain\Models\ForumTopic;
 use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
+use Johncms\Reactions\Application\DTO\ReactionBarDTO;
+use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Users\ProfileLinksInterface;
 use Johncms\Utils\DateFormatterInterface;
 
@@ -29,7 +33,8 @@ use Johncms\Utils\DateFormatterInterface;
  * may be done with each.
  *
  * Takes the posts with the columns of the author joined (ForumMessage::scopeUsers) and the files
- * loaded; the roles of all the authors and the posts they answer are read at once.
+ * loaded; the roles of all the authors, the posts they answer and the reactions under them are
+ * read at once.
  */
 final readonly class ForumPostRows
 {
@@ -45,17 +50,19 @@ final readonly class ForumPostRows
         private DateFormatterInterface $dateFormatter,
         private ForumMessageRepositoryInterface $messageRepository,
         private CommentExcerpt $excerpt,
+        private ReactionsService $reactions,
     ) {
     }
 
     /**
-     * @param iterable<ForumMessage> $messages
+     * @param iterable<ForumMessage> $messages    The posts of the topic.
+     * @param ForumTopic             $topic       The topic of the posts: a closed one takes no reactions.
      * @param array<int, true>       $editableIds The posts the visitor may change, deleting them included.
      * @param bool                   $canReply    The visitor writes in the topic: they may answer the posts of others.
      * @param int                    $page        The page of the topic the posts are on; the answer returns there.
      * @return list<ForumPostDTO>
      */
-    public function present(iterable $messages, array $editableIds, bool $canReply, int $page): array
+    public function present(iterable $messages, ForumTopic $topic, array $editableIds, bool $canReply, int $page): array
     {
         $messages = is_array($messages) ? $messages : iterator_to_array($messages, false);
         $this->staffTitles->preload(array_map(static fn (ForumMessage $message): int => (int) $message->user_id, $messages));
@@ -65,6 +72,12 @@ final readonly class ForumPostRows
         $answered = $this->messageRepository->getAnsweredByIds(array_values(array_unique(array_filter(
             array_map(static fn (ForumMessage $message): ?int => $message->reply_to_id, $messages)
         ))));
+
+        $open = [];
+        foreach ($messages as $message) {
+            $open[$message->id] = ForumPostReactionSubject::takesReactions($message, $topic);
+        }
+        $reactions = $this->reactions->bars(ForumPostReactionSubject::TYPE, $open, ForumPostReactionSubject::BANS);
 
         $posts = [];
         foreach ($messages as $message) {
@@ -76,6 +89,7 @@ final readonly class ForumPostRows
                 seesOrigin: $seesOrigin,
                 seesHidden: $seesHidden,
                 answered: $answered[$message->reply_to_id ?? 0] ?? null,
+                reactions: $reactions[$message->id] ?? null,
             );
         }
 
@@ -90,6 +104,7 @@ final readonly class ForumPostRows
         bool $seesOrigin,
         bool $seesHidden,
         ?ForumMessage $answered,
+        ?ReactionBarDTO $reactions,
     ): ForumPostDTO {
         $authorId = (int) $message->user_id;
         $deleted = $message->deleted;
@@ -117,6 +132,7 @@ final readonly class ForumPostRows
                 : null,
             actions: $this->actions($message->id, $authorId, $canEdit, $canReply, $page, $deleted && $seesHidden),
             replyTo: $answered === null ? null : $this->replyTo($answered, $seesHidden),
+            reactions: $reactions,
         );
     }
 

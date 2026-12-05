@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\DTO;
 
+use Johncms\Reactions\Application\DTO\ReactionBarDTO;
 use Twig\Markup;
 
 /**
@@ -32,6 +33,8 @@ final readonly class ForumPostDTO
         public PostActionsDTO $actions,
         /** The post it answers; null when it answers none or that one is gone. */
         public ?PostReplyDTO $replyTo,
+        /** The reactions under the post; null when the reactions of the site are off. */
+        public ?ReactionBarDTO $reactions,
     ) {
     }
 }

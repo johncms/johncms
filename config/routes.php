@@ -8,6 +8,7 @@ use Johncms\Http\Controller\FileController;
 use Johncms\Http\Controller\ImpersonationController;
 use Johncms\Http\Controller\SmileyPickerController;
 use Johncms\Http\Controller\StyleGuideController;
+use Johncms\Reactions\Controllers\ReactionsController;
 use Johncms\Router\RouteCollection;
 use Johncms\Smilies\VisitorSmilies;
 
@@ -22,6 +23,16 @@ return static function (RouteCollection $router): void {
 
     // The smilies of the editor. A core route: every module that takes a text draws the editor.
     $router->get(VisitorSmilies::URL, SmileyPickerController::class)->name('smilies.picker');
+
+    // The reactions under the objects of every module: a core route keyed by the kind of the
+    // object, which the module declares through ReactionSubjectInterface.
+    $router->get('/reactions', [ReactionsController::class, 'catalog'])->name('reactions.catalog');
+    $router->post('/reactions/{subject}/{id:number}', [ReactionsController::class, 'toggle'])
+        ->name('reactions.toggle')
+        ->requirements(['subject' => '[a-z0-9_]+']);
+    $router->get('/reactions/{subject}/{id:number}/users', [ReactionsController::class, 'reactors'])
+        ->name('reactions.users')
+        ->requirements(['subject' => '[a-z0-9_]+']);
 
     // Browsing as another user. Core routes rather than routes of the admin module: leaving has to
     // work from every page of the site, and the banner offering it is drawn by the theme.

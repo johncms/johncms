@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Forum\Application\UseCases;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
+use Johncms\Modules\Forum\Application\Reactions\ForumPostReactionSubject;
 use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Uploads\ForumMessagePictures;
 use Johncms\Modules\Forum\Domain\Storage\ForumAttachmentStorageInterface;
@@ -13,6 +14,7 @@ use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumTopicRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumUnreadRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumVoteRepositoryInterface;
+use Johncms\Reactions\Application\ReactionsService;
 use Throwable;
 
 final readonly class DeleteTopicUseCase
@@ -26,6 +28,7 @@ final readonly class DeleteTopicUseCase
         private ForumMessagePictures $pictures,
         private ForumAttachmentStorageInterface $attachments,
         private ForumMentions $mentions,
+        private ReactionsService $reactions,
     ) {
     }
 
@@ -44,7 +47,9 @@ final readonly class DeleteTopicUseCase
         $files = $this->fileRepository->getByTopicId($topicId);
 
         Capsule::connection()->transaction(function () use ($topicId): void {
-            $this->pictures->detach($this->messageRepository->getIdsByTopicIds([$topicId]));
+            $postIds = $this->messageRepository->getIdsByTopicIds([$topicId]);
+            $this->pictures->detach($postIds);
+            $this->reactions->deleteForSubjects(ForumPostReactionSubject::TYPE, $postIds);
             $this->fileRepository->deleteByTopicId($topicId);
             $this->messageRepository->deleteByTopicId($topicId);
             $this->voteRepository->deleteVotesByTopic($topicId);

@@ -1,0 +1,32 @@
+{#
+    A page of the members who put one reaction on an object, the latest first: a fragment the card
+    of the reaction (src/js/reactions.js) loads when it opens, and a link to the next page.
+
+    @var page \Johncms\Reactions\Application\DTO\ReactorPageDTO
+    @var url  string Address of the pages, without the query.
+#}
+<div class="site-reactors" data-reactors data-reactors-total="{{ page.total }}">
+    {% if page.reactors %}
+        <ul class="site-reactors__list">
+            {% for reactor in page.reactors %}
+                <li class="site-reactors__item">
+                    <img class="site-reactors__avatar" src="{{ avatar(reactor.id) }}" alt="" width="24" height="24" loading="lazy">
+                    {% if reactor.profileUrl %}
+                        <a class="site-reactors__name" href="{{ reactor.profileUrl }}">{{ reactor.name }}</a>
+                    {% elseif reactor.name %}
+                        <span class="site-reactors__name">{{ reactor.name }}</span>
+                    {% else %}
+                        <span class="site-reactors__name site-reactors__name--gone">{{ d__('system', 'Deleted account') }}</span>
+                    {% endif %}
+                </li>
+            {% endfor %}
+        </ul>
+        {% if page.nextPage %}
+            <a class="site-reactors__next" href="{{ url }}?reaction={{ page.reaction.code|url_encode }}&amp;page={{ page.nextPage }}" data-reactors-next>
+                {{ d__('system', 'Show more') }}
+            </a>
+        {% endif %}
+    {% else %}
+        <p class="site-reactors__empty">{{ d__('system', 'Nobody yet') }}</p>
+    {% endif %}
+</div>

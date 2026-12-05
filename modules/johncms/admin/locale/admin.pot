@@ -61,6 +61,7 @@ msgid "Update the system"
 msgstr ""
 
 #: themes/default/templates/admin/components/settings-tabs.twig:8
+#: modules/johncms/admin/templates/reaction-settings.twig:38
 msgid "General"
 msgstr ""
 
@@ -84,6 +85,11 @@ msgid "Mentions"
 msgstr ""
 
 #: themes/default/templates/admin/components/settings-tabs.twig:13
+#: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:57
+msgid "Reactions"
+msgstr ""
+
+#: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
 msgstr ""
@@ -260,6 +266,8 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:106
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:62
+#: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:58
+#: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:75
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:123
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:131
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:6
@@ -475,6 +483,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
+#: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:48
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:54
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:52
 msgid "ERROR: Can not write file `system.local.php`"
@@ -486,6 +495,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:48
+#: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:51
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:61
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:55
 msgid "Settings are saved successfully"
@@ -1403,11 +1413,13 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:33
 #: modules/johncms/admin/templates/ads.twig:107
+#: modules/johncms/admin/templates/reaction-row.twig:14
 msgid "Move up"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:36
 #: modules/johncms/admin/templates/ads.twig:110
+#: modules/johncms/admin/templates/reaction-row.twig:17
 msgid "Move down"
 msgstr ""
 
@@ -1461,6 +1473,7 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:40
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
+#: modules/johncms/admin/templates/reaction-row.twig:20
 msgid "Remove"
 msgstr ""
 
@@ -2860,6 +2873,63 @@ msgstr ""
 
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "A system module cannot be switched off or removed."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-row.twig:12
+msgid "Quick"
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:29
+msgid "Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:44
+msgid "Reactions are on"
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:46
+msgid "Switched off, they are not shown and cannot be put; those already put are kept."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:49
+msgid "Different reactions on a post"
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:51
+msgid "Once a post holds as many, members can only join one of them."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:54
+msgid "Shown before \"+N\""
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:56
+msgid "The rarer reactions of a post fold into a button that shows them."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:64
+#: modules/johncms/admin/templates/reaction-settings.twig:71
+msgid "The set of reactions"
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:68
+msgid "The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:69
+msgid "At most %d."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:76
+msgid "No reactions are chosen: members cannot react."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:80
+msgid "Add a smiley"
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:81
+msgid "Search by code"
 msgstr ""
 
 #: modules/johncms/admin/templates/role-form.twig:27

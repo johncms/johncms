@@ -8,7 +8,7 @@
 #}
 {% set author = post.author %}
 {# The data-comment-* marks are read by comments.js: Reply and Quote fill the form under the topic. #}
-<article class="site-comment site-forum-post{{ post.isDeleted ? ' site-forum-post--deleted' : '' }}" id="post-{{ post.id }}" data-comment data-comment-id="{{ post.id }}"{% if target|default(false) %} data-live-list-target{% endif %}>
+<article class="site-comment site-forum-post{{ post.isDeleted ? ' site-forum-post--deleted' : '' }}" id="post-{{ post.id }}" data-comment data-comment-id="{{ post.id }}" data-reactions-host{% if target|default(false) %} data-live-list-target{% endif %}>
     <div class="site-comment__avatar">
         {% if author.profileUrl %}<a href="{{ author.profileUrl }}" tabindex="-1" aria-hidden="true">{% endif %}
         <img src="{{ avatar(author.id ?? 0) }}" alt="" width="40" height="40" loading="lazy">
@@ -102,8 +102,13 @@
         {% endif %}
 
         {% set actions = post.actions %}
-        {% if actions.replyUrl or actions.editUrl or post.origin %}
+        {% set reactions = post.reactions and (post.reactions.chips or post.reactions.canReact) %}
+        {% if reactions or actions.replyUrl or actions.editUrl or post.origin %}
             <footer class="site-comment__footer">
+                {% if reactions %}
+                    {# A double tap on the post puts the quick reaction (src/js/reactions.js). #}
+                    {% include '@theme/components/reactions/bar.twig' with {bar: post.reactions} only %}
+                {% endif %}
                 <div class="site-comment__actions">
                     {% if actions.replyUrl %}
                         {# The page of the answer works without the script; with it, the form under the topic is used. #}

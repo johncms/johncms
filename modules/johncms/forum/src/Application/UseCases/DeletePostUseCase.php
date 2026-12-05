@@ -7,6 +7,7 @@ namespace Johncms\Modules\Forum\Application\UseCases;
 use Johncms\Modules\Forum\Application\Services\ForumUserSettings;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
+use Johncms\Modules\Forum\Application\Reactions\ForumPostReactionSubject;
 use Johncms\Modules\Forum\Application\Services\ForumMentions;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Domain\Storage\ForumAttachmentStorageInterface;
@@ -22,6 +23,7 @@ use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumTopicRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumUnreadRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumVoteRepositoryInterface;
+use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Users\User;
 
 final readonly class DeletePostUseCase
@@ -41,6 +43,7 @@ final readonly class DeletePostUseCase
         private ForumAttachmentStorageInterface $attachments,
         private ForumUserSettings $userSettings,
         private ForumMentions $mentions,
+        private ReactionsService $reactions,
     ) {
     }
 
@@ -80,6 +83,7 @@ final readonly class DeletePostUseCase
             $page = max(1, $page);
 
             $this->messageRepository->deleteById($message->id);
+            $this->reactions->deleteForSubjects(ForumPostReactionSubject::TYPE, [$message->id]);
 
             if ($context->posts < 2) {
                 $this->voteRepository->deleteVotesByTopic($topic->id);
