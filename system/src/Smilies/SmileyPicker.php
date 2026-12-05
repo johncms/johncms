@@ -8,8 +8,8 @@ namespace Johncms\Smilies;
  * The smilies the editor offers, set by set: the ones a member picked, the simple ones, the
  * categories of the catalogue by name, and those of the staff to whom they are allowed.
  *
- * Read from the cached map, so the folders are not looked at. A code is offered in Latin letters
- * only: its Cyrillic spelling draws the same picture.
+ * Read from the cached map, so the folders are not looked at. A code is offered in Latin letters;
+ * its Cyrillic spelling, which draws the same picture, comes along as an alias.
  */
 final readonly class SmileyPicker
 {
@@ -30,11 +30,19 @@ final readonly class SmileyPicker
         $map = $this->map->get();
         $paths = $withAdminSmilies ? $map['usr'] + $map['adm'] : $map['usr'];
 
+        // The Cyrillic spelling of a code is kept with its Latin one, to be found by either.
+        $aliases = [];
+        foreach ($paths as $code => $path) {
+            if ($code !== $this->code($this->folder($path), $path)) {
+                $aliases[$path][] = $code;
+            }
+        }
+
         $folders = [];
         foreach ($paths as $code => $path) {
             $folder = $this->folder($path);
             if ($code === $this->code($folder, $path)) {
-                $folders[$folder][] = new SmileyDTO(code: $code, path: '/' . $path);
+                $folders[$folder][] = new SmileyDTO(code: $code, path: '/' . $path, aliases: $aliases[$path] ?? []);
             }
         }
 

@@ -7,8 +7,8 @@ import {
 import 'ckeditor5/ckeditor5.css';
 import '../../scss/editor.scss';
 import { csrfHeaders } from '../csrf';
-import { mentionConfig, PlainMentions } from './mentions';
-import { Smilies, smiliesConfig } from './smilies';
+import { mentionFeed, PlainMentions } from './mentions';
+import { PlainSmileySuggestions, Smilies, smileyFeed, smiliesConfig } from './smilies';
 
 const translations = import.meta.glob([
   '/node_modules/ckeditor5/dist/translations/*.js',
@@ -32,11 +32,17 @@ export async function createEditor(textarea, dataset) {
   if (uploadUrl) {
     plugins.push(ImageUpload, SimpleUploadAdapter);
   }
+  const feeds = [];
   if (mentionsUrl) {
-    plugins.push(Mention, PlainMentions);
+    plugins.push(PlainMentions);
+    feeds.push(mentionFeed(mentionsUrl));
   }
   if (smiliesUrl) {
-    plugins.push(Smilies);
+    plugins.push(Smilies, PlainSmileySuggestions);
+    feeds.push(smileyFeed(smiliesUrl));
+  }
+  if (feeds.length > 0) {
+    plugins.push(Mention);
   }
   const smilies = smiliesUrl ? ['smilies'] : [];
 
@@ -81,7 +87,7 @@ export async function createEditor(textarea, dataset) {
       ],
     },
     ...(uploadUrl ? { simpleUpload: { uploadUrl, headers: csrfHeaders() } } : {}),
-    ...(mentionsUrl ? { mention: mentionConfig(mentionsUrl) } : {}),
+    ...(feeds.length > 0 ? { mention: { feeds } } : {}),
     ...(smiliesUrl ? { siteSmilies: smiliesConfig(dataset) } : {}),
   });
 }

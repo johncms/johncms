@@ -2,10 +2,12 @@ import { Plugin, View, createDropdown, IconEmoji } from 'ckeditor5';
 
 /**
  * The smilies of the editor: a button of the toolbar opens a panel of pictures, set by set, and a
- * click puts the code of the smiley at the caret. The text keeps the plain code: the server draws
- * the picture when it shows the text, so nothing the editor adds is stored.
+ * click puts the code of the smiley at the caret; after ":" the editor suggests the smilies whose
+ * code starts with what was typed. The text keeps the plain code: the server draws the picture
+ * when it shows the text, so nothing the editor adds is stored.
  *
- * The sets are asked for when the panel is first opened, not with the page.
+ * The sets are asked for when they are first needed, not with the page, and once for every
+ * editor of the page.
  */
 
 /** The set opened last, so the favourite one is open the next time, on any page. */
@@ -27,24 +29,24 @@ function rememberSet(id) {
   }
 }
 
-/** The sets of the smilies: [{id, title, smilies: [{code, url}]}]. One request per page. */
-function loader(url) {
-  let request = null;
+const requests = new Map();
 
-  return () => {
-    request ??= fetch(url, { headers: { Accept: 'application/json' }, credentials: 'same-origin' })
+/** The sets of the smilies: [{id, title, smilies: [{code, url, aliases}]}]. One request per page. */
+function loadSets(url) {
+  if (!requests.has(url)) {
+    requests.set(url, fetch(url, { headers: { Accept: 'application/json' }, credentials: 'same-origin' })
       .then(response => {
         if (!response.ok) throw new Error(`The smilies could not be loaded: ${response.status}.`);
         return response.json();
       })
       .then(data => data.sets ?? [])
       .catch(error => {
-        request = null;
+        requests.delete(url);
         throw error;
-      });
+      }));
+  }
 
-    return request;
-  };
+  return requests.get(url);
 }
 
 /**
@@ -196,7 +198,7 @@ export class Smilies extends Plugin {
   init() {
     const editor = this.editor;
     const config = editor.config.get('siteSmilies');
-    const load = loader(config.url);
+    const load = () => loadSets(config.url);
 
     editor.ui.componentFactory.add('smilies', locale => {
       const dropdown = createDropdown(locale);
@@ -280,4 +282,85 @@ export function smiliesConfig(dataset) {
     errorMessage: dataset.smiliesErrorMessage,
     emptyMessage: dataset.smiliesEmptyMessage,
   };
+}
+
+const SUGGESTIONS = 10;
+
+/** The name of a code without its colons, the way it is typed after the marker. */
+const bare = code => code.replace(/^:|:$/g, '').toLowerCase();
+
+/**
+ * The smilies whose code, in Latin letters or in Cyrillic, starts with the query, then those that
+ * merely contain it. A smiley of several sets is offered once.
+ */
+function suggestSmilies(sets, query) {
+  const needle = query.toLowerCase();
+  const seen = new Set();
+  const found = [];
+  for (const smiley of sets.flatMap(set => set.smilies)) {
+    if (seen.has(smiley.code)) continue;
+    seen.add(smiley.code);
+    const names = [smiley.code, ...(smiley.aliases ?? [])].map(bare);
+    const rank = names.includes(needle) ? 0 : names.some(name => name.startsWith(needle)) ? 1
+      : names.some(name => name.includes(needle)) ? 2 : -1;
+    if (rank >= 0) found.push({ rank, smiley });
+  }
+
+  return found
+    .sort((a, b) => a.rank - b.rank)
+    .slice(0, SUGGESTIONS)
+    .map(({ smiley }) => ({ id: smiley.code, text: smiley.code, url: smiley.url }));
+}
+
+/** One suggestion: the picture and the code. Text only, never HTML of the server. */
+function renderSuggestion(item) {
+  const row = document.createElement('span');
+  row.className = 'site-smiley-suggestion';
+
+  const picture = document.createElement('img');
+  picture.className = 'site-smiley-suggestion__picture';
+  picture.src = item.url;
+  picture.alt = '';
+
+  const code = document.createElement('span');
+  code.className = 'site-smiley-suggestion__code';
+  code.textContent = item.text;
+
+  row.append(picture, code);
+
+  return row;
+}
+
+/** The feed of the Mention plugin that suggests the smilies after ":". */
+export function smileyFeed(url) {
+  return {
+    marker: ':',
+    minimumCharacters: 1,
+    dropdownLimit: SUGGESTIONS,
+    itemRenderer: renderSuggestion,
+    feed: query => (/\s/.test(query) ? [] : loadSets(url).then(sets => suggestSmilies(sets, query), () => [])),
+  };
+}
+
+/**
+ * A smiley picked from the suggestions goes in as the plain code, the way the panel puts it: the
+ * command of the Mention plugin would mark it as a mention.
+ */
+export class PlainSmileySuggestions extends Plugin {
+  static get pluginName() {
+    return 'SitePlainSmileySuggestions';
+  }
+
+  // After the init of every plugin: the command is registered by the Mention plugin.
+  afterInit() {
+    const editor = this.editor;
+    this.listenTo(editor.commands.get('mention'), 'execute', (event, [options]) => {
+      if (options.marker !== ':') return;
+      event.stop();
+      const model = editor.model;
+      model.change(writer => {
+        model.insertContent(writer.createText(`${options.text} `), options.range ?? model.document.selection.getFirstRange());
+      });
+    }, { priority: 'high' });
+  }
 }

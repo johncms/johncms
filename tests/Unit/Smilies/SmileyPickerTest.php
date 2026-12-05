@@ -47,6 +47,8 @@ final class SmileyPickerTest extends TestCase
         self::assertSame([':D'], $this->codes($sets[0]));
         self::assertSame([':kot:'], $this->codes($sets[1]));
         self::assertSame('/assets/emoticons/user/animals/kot.gif', $sets[1]->smilies[0]->path);
+        self::assertSame([':кот:'], $sets[1]->smilies[0]->aliases);
+        self::assertSame([], $sets[0]->smilies[0]->aliases);
     }
 
     public function testTheSmiliesOfTheStaffAreOfferedOnlyToThem(): void

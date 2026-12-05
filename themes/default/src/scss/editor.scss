@@ -94,6 +94,25 @@
   &__login { margin-inline-start: auto; padding-inline-start: .75rem; color: var(--fg-muted); font-size: .875em; }
 }
 
+// The smilies suggested after ":": the picture, fitted into a square whatever its size, and the code.
+.ck.ck-mentions .site-smiley-suggestion {
+  display: flex;
+  align-items: center;
+  gap: .625rem;
+  min-inline-size: 12rem;
+
+  &__picture {
+    flex: none;
+    inline-size: 2rem;
+    block-size: 2rem;
+    object-fit: contain;
+  }
+
+  &__code { font-family: var(--bs-font-monospace, monospace); font-size: .875em; }
+}
+
+.ck.ck-mentions > .ck-list__item.ck-mentions__item_focused .site-smiley-suggestion__code { color: var(--accent); }
+
 // The smilies of the toolbar: the sets as tabs over a grid of pictures. The pictures are of any
 // size, so a cell is square and a picture is fitted into it, never stretched. Nested in the panel
 // to outweigh the reset of CKEditor, which takes the padding and the borders off its children.

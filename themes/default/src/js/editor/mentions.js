@@ -64,14 +64,13 @@ function renderItem(item) {
   return row;
 }
 
-export function mentionConfig(url) {
+/** The feed of the Mention plugin that suggests the members after "@". */
+export function mentionFeed(url) {
   return {
-    feeds: [{
-      marker: '@',
-      feed: feed(url),
-      minimumCharacters: MIN_LENGTH,
-      itemRenderer: renderItem,
-    }],
+    marker: '@',
+    feed: feed(url),
+    minimumCharacters: MIN_LENGTH,
+    itemRenderer: renderItem,
   };
 }
 
