@@ -5,12 +5,12 @@ declare(strict_types=1);
 namespace Johncms\Modules\Profile\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
+use Johncms\Http\CacheableJsonResponse;
 use Johncms\Http\Request;
 use Johncms\Users\LoginName;
 use Johncms\Users\Repository\UserRepositoryInterface;
 use Johncms\Users\User;
 use Johncms\Users\UserImages;
-use Symfony\Component\HttpFoundation\JsonResponse;
 
 /**
  * The members the editor suggests after "@": confirmed ones whose login starts with what was typed
@@ -28,7 +28,7 @@ final readonly class MentionSuggestionsController
     ) {
     }
 
-    public function __invoke(Request $request): JsonResponse
+    public function __invoke(Request $request): CacheableJsonResponse
     {
         $prefix = LoginName::of(ltrim($request->queryParam('q', ''), '@'));
         if (strlen($prefix) < self::MIN_LENGTH) {
@@ -43,9 +43,9 @@ final readonly class MentionSuggestionsController
     }
 
     /** @param list<User> $users */
-    private function respond(array $users): JsonResponse
+    private function respond(array $users): CacheableJsonResponse
     {
-        $response = new JsonResponse([
+        $response = new CacheableJsonResponse([
             'users' => array_map(
                 fn (User $user): array => [
                     'login'  => (string) $user->name_lat,
