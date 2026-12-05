@@ -2,50 +2,50 @@ msgid ""
 msgstr ""
 "X-Domain: system\n"
 
-#: config/notifications.global.php:14
+#: config/notifications.global.php:34
 #: config/places.global.php:19
 #: system/src/Users/Bans/BanKind.php:34
 msgid "Forum"
 msgstr ""
 
-#: config/notifications.global.php:17
+#: config/notifications.global.php:37
 msgid "New reply on the forum"
 msgstr ""
 
-#: config/notifications.global.php:26
+#: config/notifications.global.php:46
 #, php-format
 msgid "<a href=\"%s\">User <b>%s</b> responded to your message in the topic %s</a>"
 msgstr ""
 
-#: config/notifications.global.php:34
+#: config/notifications.global.php:54
 #: system/src/Comments/CommentWordingDTO.php:57
 #: system/src/Users/Bans/BanKind.php:33
 msgid "Comments"
 msgstr ""
 
-#: config/notifications.global.php:37
+#: config/notifications.global.php:57
 msgid "An answer to your comment"
 msgstr ""
 
-#: config/notifications.global.php:42
+#: config/notifications.global.php:62
 #, php-format
 msgid "<b>%s</b> answered your comment: %s"
 msgstr ""
 
-#: config/notifications.global.php:51
+#: config/notifications.global.php:71
 msgid "Mentions"
 msgstr ""
 
-#: config/notifications.global.php:55
+#: config/notifications.global.php:75
 msgid "You were mentioned"
 msgstr ""
 
-#: config/notifications.global.php:60
+#: config/notifications.global.php:80
 #, php-format
 msgid "<b>%s</b> mentioned you: %s"
 msgstr ""
 
-#: config/notifications.global.php:69
+#: config/notifications.global.php:89
 #: config/places.global.php:13
 #: config/places.global.php:14
 #: config/places.global.php:20
@@ -54,54 +54,94 @@ msgstr ""
 msgid "Guestbook"
 msgstr ""
 
-#: config/notifications.global.php:72
+#: config/notifications.global.php:92
 msgid "An answer to your message in the guestbook"
 msgstr ""
 
-#: config/notifications.global.php:76
+#: config/notifications.global.php:96
 #, php-format
 msgid "<b>%s</b> answered your message in the guestbook"
 msgstr ""
 
-#: config/notifications.global.php:77
+#: config/notifications.global.php:97
 #, php-format
 msgid "<b>%s</b> answered your message in the admin club"
 msgstr ""
 
-#: config/notifications.global.php:89
-#: themes/default/templates/components/reactions/bar.twig:17
+#: config/notifications.global.php:109
+#: themes/default/templates/components/reactions/bar.twig:20
 msgid "Reactions"
 msgstr ""
 
-#: config/notifications.global.php:92
+#: config/notifications.global.php:112
 msgid "Reactions to your posts"
 msgstr ""
 
-#: config/notifications.global.php:100
+#: config/notifications.global.php:115
 #, php-format
 msgid "<b>%s</b> reacted to your post in the topic %s"
 msgstr ""
 
-#: config/notifications.global.php:101
+#: config/notifications.global.php:116
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your post in the topic %s"
 msgstr ""
 
-#: config/notifications.global.php:102
+#: config/notifications.global.php:117
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
 msgstr[0] ""
 
-#: config/notifications.global.php:112
+#: config/notifications.global.php:129
+msgid "Reactions to your comments"
+msgstr ""
+
+#: config/notifications.global.php:132
+#, php-format
+msgid "<b>%s</b> reacted to your comment: %s"
+msgstr ""
+
+#: config/notifications.global.php:133
+#, php-format
+msgid "<b>%s</b> and <b>%s</b> reacted to your comment: %s"
+msgstr ""
+
+#: config/notifications.global.php:134
+#, php-format
+msgid "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
+msgid_plural "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
+msgstr[0] ""
+
+#: config/notifications.global.php:146
+msgid "Reactions to your messages in the guestbook"
+msgstr ""
+
+#: config/notifications.global.php:149
+#, php-format
+msgid "<b>%s</b> reacted to your message in the guestbook"
+msgstr ""
+
+#: config/notifications.global.php:150
+#, php-format
+msgid "<b>%s</b> and <b>%s</b> reacted to your message in the guestbook"
+msgstr ""
+
+#: config/notifications.global.php:151
+#, php-format
+msgid "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
+msgid_plural "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
+msgstr[0] ""
+
+#: config/notifications.global.php:164
 msgid "Karma"
 msgstr ""
 
-#: config/notifications.global.php:115
+#: config/notifications.global.php:167
 msgid "New vote in karma"
 msgstr ""
 
-#: config/notifications.global.php:116
+#: config/notifications.global.php:168
 msgid "User <b>#user_name#</b> voted in <a href=\"#karma_url#\">your karma</a>."
 msgstr ""
 
@@ -835,18 +875,18 @@ msgstr ""
 msgid "The owner has added you to the ignore list."
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:276
+#: system/src/Comments/Application/CommentsService.php:286
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:138
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:283
+#: system/src/Comments/Application/CommentsService.php:293
 msgid "Message already exists"
 msgstr ""
 
-#: system/src/Comments/Application/CommentsService.php:452
+#: system/src/Comments/Application/CommentsService.php:463
 #, php-format
 msgid "The comment is too long: at most %d characters."
 msgstr ""
@@ -911,7 +951,7 @@ msgid "Enter the comment text"
 msgstr ""
 
 #: system/src/Comments/Controllers/CommentsController.php:156
-#: themes/default/templates/components/comments/comment.twig:60
+#: themes/default/templates/components/comments/comment.twig:65
 #: themes/default/templates/components/style-guide/examples/button-states.twig:11
 #: themes/default/templates/components/style-guide/examples/button-states.twig:13
 #: themes/default/templates/components/style-guide/examples/confirm.twig:23
@@ -1187,16 +1227,16 @@ msgstr ""
 msgid "You are banned and cannot react here."
 msgstr ""
 
-#: system/src/Reactions/Application/ReactionsService.php:97
-#: system/src/Reactions/Application/ReactionsService.php:135
+#: system/src/Reactions/Application/ReactionsService.php:103
+#: system/src/Reactions/Application/ReactionsService.php:141
 msgid "This reaction cannot be put."
 msgstr ""
 
-#: system/src/Reactions/Application/ReactionsService.php:101
+#: system/src/Reactions/Application/ReactionsService.php:107
 msgid "Too many reactions in a short time. Try again in a minute."
 msgstr ""
 
-#: system/src/Reactions/Application/ReactionsService.php:196
+#: system/src/Reactions/Application/ReactionsService.php:215
 msgid "There are too many different reactions here already: join one of them."
 msgstr ""
 
@@ -1529,19 +1569,19 @@ msgstr ""
 msgid "In answer to:"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:49
+#: themes/default/templates/components/comments/comment.twig:54
 #: themes/default/templates/components/style-guide/examples/button-states.twig:20
 msgid "Reply"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:55
-#: modules/johncms/guestbook/templates/public/components/entry.twig:53
+#: themes/default/templates/components/comments/comment.twig:60
+#: modules/johncms/guestbook/templates/public/components/entry.twig:58
 msgid "Quote"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:65
-#: themes/default/templates/components/comments/comment.twig:69
-#: themes/default/templates/components/comments/comment.twig:76
+#: themes/default/templates/components/comments/comment.twig:70
+#: themes/default/templates/components/comments/comment.twig:74
+#: themes/default/templates/components/comments/comment.twig:81
 #: themes/default/templates/components/style-guide/examples/button-states.twig:22
 #: themes/default/templates/components/style-guide/examples/confirm.twig:3
 #: themes/default/templates/components/style-guide/examples/confirm.twig:4
@@ -1549,7 +1589,7 @@ msgstr ""
 msgid "Delete"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:81
+#: themes/default/templates/components/comments/comment.twig:86
 msgid "All of the author"
 msgstr ""
 
@@ -1617,12 +1657,12 @@ msgid "Return to my account"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:16
-#: modules/johncms/profile/templates/public/view.twig:277
+#: modules/johncms/profile/templates/public/view.twig:283
 msgid "Technical data"
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:26
-#: modules/johncms/profile/templates/public/view.twig:294
+#: modules/johncms/profile/templates/public/view.twig:300
 msgid "Through a proxy"
 msgstr ""
 
@@ -1637,8 +1677,8 @@ msgstr ""
 
 #: themes/default/templates/components/moderator-meta.twig:42
 #: modules/johncms/online/templates/public/components/ip-details.twig:31
-#: modules/johncms/profile/templates/public/view.twig:289
-#: modules/johncms/profile/templates/public/view.twig:297
+#: modules/johncms/profile/templates/public/view.twig:295
+#: modules/johncms/profile/templates/public/view.twig:303
 msgid "IP Whois"
 msgstr ""
 
@@ -1656,16 +1696,16 @@ msgstr ""
 msgid "Next page"
 msgstr ""
 
-#: themes/default/templates/components/reactions/bar.twig:16
+#: themes/default/templates/components/reactions/bar.twig:19
 msgid "The reaction was not saved. Try again."
 msgstr ""
 
-#: themes/default/templates/components/reactions/bar.twig:32
+#: themes/default/templates/components/reactions/bar.twig:43
 msgid "Show one more reaction"
 msgid_plural "Show %d more reactions"
 msgstr[0] ""
 
-#: themes/default/templates/components/reactions/bar.twig:36
+#: themes/default/templates/components/reactions/bar.twig:47
 msgid "Add a reaction"
 msgstr ""
 

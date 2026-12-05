@@ -32,9 +32,15 @@ final readonly class GuestbookAccess
         return $this->accessChecker->allowsFor($identity, GuestbookPermissions::ADMIN_CLUB_VIEW);
     }
 
+    /** The permission to write, before the bans: the reactions check those themselves. */
+    public function canPost(): bool
+    {
+        return $this->accessChecker->allows(GuestbookPermissions::POST);
+    }
+
     public function canWrite(): bool
     {
-        return $this->accessChecker->allows(GuestbookPermissions::POST)
+        return $this->canPost()
             && ! isset($this->currentUser->user()->ban['1'])
             && ! isset($this->currentUser->user()->ban['13']);
     }

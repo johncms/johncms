@@ -23,6 +23,7 @@ use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 use Johncms\Modules\Guestbook\Application\UseCases\ListGuestbookEntriesUseCase;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
 use Johncms\Modules\Guestbook\Domain\Repository\GuestbookEntryRepositoryInterface;
+use Johncms\Reactions\Application\ReactionBarsInterface;
 use Johncms\Users\User;
 use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
@@ -183,6 +184,7 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
             new StaffTitles($this->roles),
             new FakeProfileLinks(),
             new CommentExcerpt(new HtmlFragment()),
+            $this->createStub(ReactionBarsInterface::class),
         );
     }
 

@@ -26,7 +26,7 @@ use Johncms\Users\ProfileLinksInterface;
  * again takes it back. Only the smilies of the catalog are shown and counted; the votes for a
  * smiley that left it stay, and come back with it.
  */
-final readonly class ReactionsService
+final readonly class ReactionsService implements ReactionBarsInterface
 {
     /** The addresses of the reactions of an object: `/reactions/<kind>/<id>`. */
     public const string URL = '/reactions/';

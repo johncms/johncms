@@ -8,6 +8,26 @@
  * @link      https://johncms.com JohnCMS Project
  */
 
+/**
+ * The text of a notification of reactions: the smiley of the latest member, then who reacted, in the
+ * words of the event — one member, two, or the latest one and how many more.
+ */
+$reactionNotice = static function (array $fields, callable $one, callable $two, callable $many): string {
+    $escape = static fn (mixed $value): string => htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
+    $names = array_map(static fn (mixed $user): string => $escape(is_array($user) ? ($user['name'] ?? '') : ''), (array) ($fields['users'] ?? []));
+    $count = max(1, (int) ($fields['count'] ?? count($names)));
+    $place = $escape($fields['place_title'] ?? '');
+
+    $text = match (true) {
+        $count === 1                       => $one($names[0] ?? '', $place),
+        $count === 2 && count($names) >= 2 => $two($names[0], $names[1], $place),
+        default                            => $many($count - 1, $names[0] ?? '', $place),
+    };
+    $picture = ($fields['picture'] ?? '') === '' ? '' : '<img src="' . $escape($fields['picture']) . '" alt="" class="site-reaction-notice__picture"> ';
+
+    return '<a href="' . $escape($fields['url'] ?? '/') . '" class="site-reaction-notice">' . $picture . '<span>' . $text . '</span></a>';
+};
+
 return [
     // Шаблоны уведомлений для модуля форума
     'forum' => [
@@ -83,28 +103,60 @@ return [
         ],
     ],
     // Members reacted to an object of the recipient; one notification gathers them until it is read.
-    // The fields are plain text and escaped here: the latest members first, how many there are, the
-    // smiley of the latest one, where the object is and its address.
+    // The fields are plain text and escaped by $reactionNotice: the latest members first, how many
+    // there are, the smiley of the latest one, where the object is and its address.
     'reactions' => [
         'name'   => d__('system', 'Reactions'),
         'events' => [
             'forum_post' => [
                 'name'    => d__('system', 'Reactions to your posts'),
-                'message' => static function (array $fields = []): string {
-                    $escape = static fn(mixed $value): string => htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
-                    $names = array_map(static fn(mixed $user): string => $escape(is_array($user) ? ($user['name'] ?? '') : ''), (array) ($fields['users'] ?? []));
-                    $count = max(1, (int) ($fields['count'] ?? count($names)));
-                    $place = $escape($fields['place_title'] ?? '');
-
-                    $text = match (true) {
-                        $count === 1 => d__('system', '<b>%s</b> reacted to your post in the topic %s', $names[0] ?? '', $place),
-                        $count === 2 && count($names) >= 2 => d__('system', '<b>%s</b> and <b>%s</b> reacted to your post in the topic %s', $names[0], $names[1], $place),
-                        default => dn__('system', '<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s', '<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s', $count - 1, $count - 1, $names[0] ?? '', $place),
-                    };
-                    $picture = ($fields['picture'] ?? '') === '' ? '' : '<img src="' . $escape($fields['picture']) . '" alt="" class="site-reaction-notice__picture"> ';
-
-                    return '<a href="' . $escape($fields['url'] ?? '/') . '" class="site-reaction-notice">' . $picture . '<span>' . $text . '</span></a>';
-                },
+                'message' => static fn (array $fields = []): string => $reactionNotice(
+                    $fields,
+                    static fn (string $name, string $place): string => d__('system', '<b>%s</b> reacted to your post in the topic %s', $name, $place),
+                    static fn (string $first, string $second, string $place): string => d__('system', '<b>%s</b> and <b>%s</b> reacted to your post in the topic %s', $first, $second, $place),
+                    static fn (int $more, string $name, string $place): string => dn__(
+                        'system',
+                        '<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s',
+                        '<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s',
+                        $more,
+                        $more,
+                        $name,
+                        $place,
+                    ),
+                ),
+            ],
+            'comment' => [
+                'name'    => d__('system', 'Reactions to your comments'),
+                'message' => static fn (array $fields = []): string => $reactionNotice(
+                    $fields,
+                    static fn (string $name, string $place): string => d__('system', '<b>%s</b> reacted to your comment: %s', $name, $place),
+                    static fn (string $first, string $second, string $place): string => d__('system', '<b>%s</b> and <b>%s</b> reacted to your comment: %s', $first, $second, $place),
+                    static fn (int $more, string $name, string $place): string => dn__(
+                        'system',
+                        '<b>%2$s</b> and %1$d more reacted to your comment: %3$s',
+                        '<b>%2$s</b> and %1$d more reacted to your comment: %3$s',
+                        $more,
+                        $more,
+                        $name,
+                        $place,
+                    ),
+                ),
+            ],
+            'guestbook' => [
+                'name'    => d__('system', 'Reactions to your messages in the guestbook'),
+                'message' => static fn (array $fields = []): string => $reactionNotice(
+                    $fields,
+                    static fn (string $name, string $place): string => d__('system', '<b>%s</b> reacted to your message in the guestbook', $name),
+                    static fn (string $first, string $second, string $place): string => d__('system', '<b>%s</b> and <b>%s</b> reacted to your message in the guestbook', $first, $second),
+                    static fn (int $more, string $name, string $place): string => dn__(
+                        'system',
+                        '<b>%2$s</b> and %1$d more reacted to your message in the guestbook',
+                        '<b>%2$s</b> and %1$d more reacted to your message in the guestbook',
+                        $more,
+                        $more,
+                        $name,
+                    ),
+                ),
             ],
         ],
     ],

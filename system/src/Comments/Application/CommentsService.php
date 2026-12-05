@@ -28,6 +28,8 @@ use Johncms\EditorUploads\EditorUploadBindException;
 use Johncms\EditorUploads\EditorUploads;
 use Johncms\Mentions\Exceptions\MentionLimitException;
 use Johncms\Mentions\MentionGuard;
+use Johncms\Reactions\Application\DTO\ReactionBarDTO;
+use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Security\AntifloodCheckerInterface;
 use Johncms\Security\ClientInfoDTO;
 use Johncms\Security\HtmlSanitizerInterface;
@@ -68,6 +70,7 @@ final readonly class CommentsService
         private CommentReplyNotifier $replyNotifier,
         private MentionGuard $mentionGuard,
         private CommentMentions $mentions,
+        private ReactionsService $reactions,
     ) {
     }
 
@@ -94,9 +97,15 @@ final readonly class CommentsService
             ? $this->comments->countByAuthors($subject->type, $subject->id, $this->authorIds($rows))
             : [];
 
+        $bars = $this->reactions->bars(
+            CommentReactionSubject::TYPE,
+            array_fill_keys(array_map(static fn(Comment $row): int => $row->id, $rows), $subject->open),
+            $subject->bans,
+        );
+
         $comments = [];
         foreach ($this->views($rows) as $index => $view) {
-            $comments[] = $view($subject, $offset + $index + 1, $authorCounts);
+            $comments[] = $view($subject, $offset + $index + 1, $authorCounts, $bars[$rows[$index]->id] ?? null);
         }
 
         $refusal = $this->access->writeRefusal($subject);
@@ -159,7 +168,7 @@ final readonly class CommentsService
      * position, and how many comments each author left there.
      *
      * @param list<Comment> $rows
-     * @return list<callable(CommentSubjectDTO, int, array<int, int>): CommentViewDTO>
+     * @return list<callable(CommentSubjectDTO, int, array<int, int>, ReactionBarDTO|null=): CommentViewDTO>
      */
     private function views(array $rows): array
     {
@@ -174,7 +183,7 @@ final readonly class CommentsService
         foreach ($rows as $row) {
             $user = $users[$row->user_id] ?? null;
             $parent = $row->reply_to_id === null ? null : ($answered[$row->reply_to_id] ?? null);
-            $views[] = fn(CommentSubjectDTO $subject, int $number, array $authorCounts): CommentViewDTO => new CommentViewDTO(
+            $views[] = fn(CommentSubjectDTO $subject, int $number, array $authorCounts, ?ReactionBarDTO $reactions = null): CommentViewDTO => new CommentViewDTO(
                 id: $row->id,
                 number: $number,
                 text: $this->content->render($row->text, new ContentContext(adminSmilies: $row->staff_smilies)),
@@ -198,6 +207,7 @@ final readonly class CommentsService
                     'user_agent'   => $row->author_user_agent ?? '',
                 ] : null,
                 replyTo: $parent === null ? null : $this->recalled($subject, $parent, $users[$parent->user_id]->name ?? null),
+                reactions: $reactions,
             );
         }
 
@@ -422,6 +432,7 @@ final readonly class CommentsService
             $this->uploads->detach(CommentEditorUploads::OWNER_TYPE, $ids);
             $this->replyNotifier->withdrawn($ids);
             $this->mentions->withdrawn($ids);
+            $this->reactions->deleteForSubjects(CommentReactionSubject::TYPE, $ids);
             foreach ($perSubject as $subject) {
                 // The module of a kind may be switched off: its objects are not counted then.
                 $this->subjects->get($subject['type'])?->commentsChanged($subject['id'], -$subject['count']);
@@ -492,6 +503,7 @@ final readonly class CommentsService
         $this->uploads->detach(CommentEditorUploads::OWNER_TYPE, $ids);
         $this->replyNotifier->withdrawn($ids);
         $this->mentions->withdrawn($ids);
+        $this->reactions->deleteForSubjects(CommentReactionSubject::TYPE, $ids);
         foreach (array_count_values($authorsById) as $userId => $count) {
             $this->comments->changeUserCommentCount($userId, -$count);
         }

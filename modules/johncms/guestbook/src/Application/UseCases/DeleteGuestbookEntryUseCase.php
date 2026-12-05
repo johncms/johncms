@@ -6,11 +6,13 @@ namespace Johncms\Modules\Guestbook\Application\UseCases;
 
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\EditorUploads\EditorUploads;
+use Johncms\Modules\Guestbook\Application\Reactions\GuestbookEntryReactionSubject;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookMentions;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookReplyNotifier;
 use Johncms\Modules\Guestbook\Application\Uploads\GuestbookEditorUploads;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
 use Johncms\Modules\Guestbook\Domain\Repository\GuestbookEntryRepositoryInterface;
+use Johncms\Reactions\Application\ReactionsService;
 
 final readonly class DeleteGuestbookEntryUseCase
 {
@@ -20,6 +22,7 @@ final readonly class DeleteGuestbookEntryUseCase
         private TransactionManagerInterface $transactions,
         private GuestbookReplyNotifier $replyNotifier,
         private GuestbookMentions $mentions,
+        private ReactionsService $reactions,
     ) {
     }
 
@@ -31,6 +34,7 @@ final readonly class DeleteGuestbookEntryUseCase
             $this->uploads->detach(GuestbookEditorUploads::OWNER_TYPE, [$entry->id]);
             $this->replyNotifier->withdrawn([$entry->id]);
             $this->mentions->withdrawn([$entry->id]);
+            $this->reactions->deleteForSubjects(GuestbookEntryReactionSubject::TYPE, [$entry->id]);
         });
     }
 }

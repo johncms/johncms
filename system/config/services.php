@@ -69,6 +69,8 @@ use Johncms\Files\FileRepositoryInterface;
 use Johncms\Database\EloquentTransactionManager;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\Comments\CommentSubjects;
+use Johncms\Reactions\Application\ReactionBarsInterface;
+use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Reactions\Domain\ReactionRepositoryInterface;
 use Johncms\Reactions\Infrastructure\EloquentReactionRepository;
 use Johncms\Reactions\ReactionSubjects;
@@ -417,6 +419,7 @@ return static function (ContainerConfigurator $container): void {
     $services->set(CommentSubjects::class)
         ->arg('$tagged', tagged_iterator('johncms.comment_subject'));
     $services->alias(ReactionRepositoryInterface::class, EloquentReactionRepository::class);
+    $services->alias(ReactionBarsInterface::class, ReactionsService::class);
     $services->set(ReactionSubjects::class)
         ->arg('$tagged', tagged_iterator('johncms.reaction_subject'));
     $services->set(FilePathLockInterface::class, LocalFilePathLock::class);

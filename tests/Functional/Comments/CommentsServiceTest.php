@@ -11,8 +11,10 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentAccess;
 use Johncms\Comments\Application\CommentExcerpt;
 use Johncms\Comments\Application\CommentMentions;
+use Johncms\Comments\Application\CommentReactionSubject;
 use Johncms\Comments\Application\CommentReplyNotifier;
 use Johncms\Comments\Application\CommentsService;
+use Johncms\Comments\Application\DTO\CommentPageDTO;
 use Johncms\Comments\Application\Exceptions\CommentAccessDeniedException;
 use Johncms\Comments\Application\Exceptions\CommentNotFoundException;
 use Johncms\Comments\Application\Exceptions\CommentValidationException;
@@ -31,6 +33,7 @@ use Johncms\Http\UploadedFileDTO;
 use Johncms\Mentions\MentionGuard;
 use Johncms\Notifications\NotificationRepositoryInterface;
 use Johncms\Image\StoreEditorImageUseCase;
+use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Security\AntifloodCheckerInterface;
 use Johncms\Security\ClientInfoDTO;
 use Johncms\Security\HtmlSanitizerInterface;
@@ -433,7 +436,48 @@ final class CommentsServiceTest extends FunctionalTestCase
             ),
             mentionGuard: $container->get(MentionGuard::class),
             mentions: $container->get(CommentMentions::class),
+            reactions: $container->get(ReactionsService::class),
         );
+    }
+
+    public function testTheCommentsOfAPageCarryTheirReactions(): void
+    {
+        $id = $this->insertComment(FunctionalUserFactory::create()->id);
+        Fixture::insert('reactions', [
+            'subject_type' => CommentReactionSubject::TYPE,
+            'subject_id'   => $id,
+            'user_id'      => FunctionalUserFactory::create()->id,
+            'reaction'     => ':D',
+            'created_at'   => gmdate('Y-m-d H:i:s'),
+        ]);
+
+        $page = $this->withConfig(
+            ['johncms' => ['reactions' => ['enabled' => true, 'allowed' => [':D']]]],
+            fn (): CommentPageDTO => $this->comments->page($this->object(), 10, 0),
+        );
+
+        $bar = $page->comments[0]->reactions;
+        self::assertNotNull($bar);
+        self::assertSame('/reactions/comment/' . $id, $bar->url);
+        self::assertCount(1, $bar->chips);
+        self::assertSame(':D', $bar->chips[0]->reaction->code);
+        self::assertSame(1, $bar->chips[0]->count);
+    }
+
+    public function testADeletedCommentTakesItsReactionsWithIt(): void
+    {
+        $id = $this->insertComment(FunctionalUserFactory::create()->id);
+        Fixture::insert('reactions', [
+            'subject_type' => CommentReactionSubject::TYPE,
+            'subject_id'   => $id,
+            'user_id'      => FunctionalUserFactory::create()->id,
+            'reaction'     => ':D',
+            'created_at'   => gmdate('Y-m-d H:i:s'),
+        ]);
+
+        $this->comments->deleteForSubjects(self::TYPE, [self::OBJECT]);
+
+        self::assertSame(0, Capsule::table('reactions')->where('subject_type', CommentReactionSubject::TYPE)->where('subject_id', $id)->count());
     }
 
     public function testAnAnswerKeepsTheCommentItAnswersAndTellsItsAuthor(): void

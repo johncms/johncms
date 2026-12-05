@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Guestbook\Application\DTO;
 
+use Johncms\Reactions\Application\DTO\ReactionBarDTO;
 use Twig\Markup;
 
 final readonly class GuestbookEntryDTO
@@ -21,6 +22,7 @@ final readonly class GuestbookEntryDTO
         public ?GuestbookEntryUserDTO $user,
         public ?GuestbookEntryMetaDTO $meta,
         public ?GuestbookEntryReplyDTO $replyTo = null,
+        public ?ReactionBarDTO $reactions = null,
     ) {
     }
 }

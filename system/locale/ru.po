@@ -1974,3 +1974,35 @@ msgstr[0] "<b>%2$s</b> и ещё %1$d участник отреагировал�
 msgstr[1] "<b>%2$s</b> и ещё %1$d участника отреагировали на ваш пост в теме %3$s"
 msgstr[2] "<b>%2$s</b> и ещё %1$d участников отреагировали на ваш пост в теме %3$s"
 msgstr[3] "<b>%2$s</b> и ещё %1$d участника отреагировали на ваш пост в теме %3$s"
+
+msgid "Reactions to your comments"
+msgstr "Реакции на ваши комментарии"
+
+msgid "<b>%s</b> reacted to your comment: %s"
+msgstr "<b>%s</b> отреагировал(а) на ваш комментарий: %s"
+
+msgid "<b>%s</b> and <b>%s</b> reacted to your comment: %s"
+msgstr "<b>%s</b> и <b>%s</b> отреагировали на ваш комментарий: %s"
+
+msgid "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
+msgid_plural "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
+msgstr[0] "<b>%2$s</b> и ещё %1$d участник отреагировали на ваш комментарий: %3$s"
+msgstr[1] "<b>%2$s</b> и ещё %1$d участника отреагировали на ваш комментарий: %3$s"
+msgstr[2] "<b>%2$s</b> и ещё %1$d участников отреагировали на ваш комментарий: %3$s"
+msgstr[3] "<b>%2$s</b> и ещё %1$d участника отреагировали на ваш комментарий: %3$s"
+
+msgid "Reactions to your messages in the guestbook"
+msgstr "Реакции на ваши сообщения в гостевой"
+
+msgid "<b>%s</b> reacted to your message in the guestbook"
+msgstr "<b>%s</b> отреагировал(а) на ваше сообщение в гостевой"
+
+msgid "<b>%s</b> and <b>%s</b> reacted to your message in the guestbook"
+msgstr "<b>%s</b> и <b>%s</b> отреагировали на ваше сообщение в гостевой"
+
+msgid "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
+msgid_plural "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
+msgstr[0] "<b>%2$s</b> и ещё %1$d участник отреагировали на ваше сообщение в гостевой"
+msgstr[1] "<b>%2$s</b> и ещё %1$d участника отреагировали на ваше сообщение в гостевой"
+msgstr[2] "<b>%2$s</b> и ещё %1$d участников отреагировали на ваше сообщение в гостевой"
+msgstr[3] "<b>%2$s</b> и ещё %1$d участника отреагировали на ваше сообщение в гостевой"

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Comments\Application\DTO;
 
+use Johncms\Reactions\Application\DTO\ReactionBarDTO;
 use Twig\Markup;
 
 /** One comment as the discussion shows it to the current visitor. */
@@ -17,6 +18,7 @@ final readonly class CommentViewDTO
      * @param int                   $authorCommentCount Comments of the same author under the subject.
      * @param array{ip: string, ip_via_proxy: string, user_agent: string}|null $origin For the staff only.
      * @param CommentReplyDTO|null  $replyTo            The comment it answers; null when none, or when that one is gone.
+     * @param ReactionBarDTO|null   $reactions          Null in a feed and while the reactions of the site are off.
      */
     public function __construct(
         public int $id,
@@ -33,6 +35,7 @@ final readonly class CommentViewDTO
         public int $authorCommentCount,
         public ?array $origin,
         public ?CommentReplyDTO $replyTo = null,
+        public ?ReactionBarDTO $reactions = null,
     ) {
     }
 }

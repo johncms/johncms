@@ -2,7 +2,7 @@
     @var post \Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryDTO
     @var can_write bool
 #}
-<article class="site-comment" id="guestbook-entry-{{ post.id }}" data-comment data-comment-id="{{ post.id }}"{% if added|default(false) %} data-live-list-target{% endif %}>
+<article class="site-comment" id="guestbook-entry-{{ post.id }}" data-comment data-comment-id="{{ post.id }}" data-reactions-host{% if added|default(false) %} data-live-list-target{% endif %}>
     <div class="site-comment__avatar">
         {% if post.user and post.user.profileUrl %}<a href="{{ post.user.profileUrl }}">{% endif %}
         <img src="{{ avatar(post.user ? post.user.id : 0) }}" alt="" width="40" height="40" loading="lazy">
@@ -37,8 +37,13 @@
         <div class="site-comment__body ck-content" data-comment-body>
             {{ post.text }}
         </div>
-        {% if can_write or post.meta %}
+        {% set reactions = post.reactions and (post.reactions.chips or post.reactions.canReact) %}
+        {% if reactions or can_write or post.meta %}
             <footer class="site-comment__footer">
+                {% if reactions %}
+                    {# A double tap on the entry puts the quick reaction (src/js/reactions.js). #}
+                    {% include '@theme/components/reactions/bar.twig' with {bar: post.reactions} only %}
+                {% endif %}
                 <div class="site-comment__actions">
                     {# A guest is answered too: whoever wrote the entry, the answer recalls it. #}
                     {% if can_write and (post.userId == 0 or post.userId != (app.user.isValid ? app.user.id : 0)) %}

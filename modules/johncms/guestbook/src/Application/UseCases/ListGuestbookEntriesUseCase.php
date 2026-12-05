@@ -14,11 +14,13 @@ use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryDTO;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryMetaDTO;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryReplyDTO;
 use Johncms\Modules\Guestbook\Application\DTO\GuestbookEntryUserDTO;
+use Johncms\Modules\Guestbook\Application\Reactions\GuestbookEntryReactionSubject;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookEntryTextFormatter;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPaths;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
 use Johncms\Modules\Guestbook\Domain\Repository\GuestbookEntryRepositoryInterface;
+use Johncms\Reactions\Application\ReactionBarsInterface;
 use Johncms\Users\ProfileLinksInterface;
 use Johncms\Users\User;
 
@@ -33,6 +35,7 @@ final readonly class ListGuestbookEntriesUseCase
         private StaffTitles $staffTitles,
         private ProfileLinksInterface $profileLinks,
         private CommentExcerpt $excerpt,
+        private ReactionBarsInterface $reactions,
     ) {
     }
 
@@ -60,7 +63,13 @@ final readonly class ListGuestbookEntriesUseCase
             $entries->map(static fn (GuestbookEntry $entry): ?int => $entry->reply_to_id)->all()
         ))));
 
-        return $entries->map(function (GuestbookEntry $entry) use ($authorLevels, $answered) {
+        $bars = $this->reactions->bars(
+            GuestbookEntryReactionSubject::TYPE,
+            array_fill_keys($entries->map(static fn (GuestbookEntry $entry): int => $entry->id)->all(), $this->accessChecker->allows(GuestbookPermissions::POST)),
+            GuestbookEntryReactionSubject::BANS,
+        );
+
+        return $entries->map(function (GuestbookEntry $entry) use ($authorLevels, $answered, $bars) {
             return new GuestbookEntryDTO(
                 id:        $entry->id,
                 name:      $entry->name,
@@ -74,6 +83,7 @@ final readonly class ListGuestbookEntriesUseCase
                 user:      $this->getUser($entry),
                 meta:      $this->getMeta($entry, $authorLevels),
                 replyTo:   $this->getReplyTo($answered[$entry->reply_to_id ?? 0] ?? null),
+                reactions: $bars[$entry->id] ?? null,
             );
         })->all();
     }
