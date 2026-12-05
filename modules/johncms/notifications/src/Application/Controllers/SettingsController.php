@@ -10,6 +10,7 @@ use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Reactions\Application\ReactionNotifier;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -71,7 +72,10 @@ final readonly class SettingsController
 
     private function save(Request $request, string $returnUrl): RedirectResponse
     {
-        $this->saveSettingsUseCase->execute((bool) $request->bodyInt('show_forum_unread'));
+        $this->saveSettingsUseCase->execute(
+            showForumUnread: (bool) $request->bodyInt('show_forum_unread'),
+            reactions: (bool) $request->bodyInt('reactions'),
+        );
         $this->session->flash('message', d__('notifications', 'Settings saved!'));
 
         return new RedirectResponse($returnUrl);
@@ -82,6 +86,12 @@ final readonly class SettingsController
      */
     private function currentSettings(): array
     {
-        return array_merge(['show_forum_unread' => true], ($this->currentUser->user()->notification_settings ?? []));
+        return array_merge(
+            [
+                'show_forum_unread'       => true,
+                ReactionNotifier::SETTING => true,
+            ],
+            ($this->currentUser->user()->notification_settings ?? []),
+        );
     }
 }

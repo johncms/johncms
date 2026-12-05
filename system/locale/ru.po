@@ -1958,3 +1958,19 @@ msgstr "Показать ещё"
 
 msgid "Nobody yet"
 msgstr "Пока никого"
+
+msgid "Reactions to your posts"
+msgstr "Реакции на ваши посты"
+
+msgid "<b>%s</b> reacted to your post in the topic %s"
+msgstr "<b>%s</b> отреагировал(а) на ваш пост в теме %s"
+
+msgid "<b>%s</b> and <b>%s</b> reacted to your post in the topic %s"
+msgstr "<b>%s</b> и <b>%s</b> отреагировали на ваш пост в теме %s"
+
+msgid "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
+msgid_plural "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
+msgstr[0] "<b>%2$s</b> и ещё %1$d участник отреагировали на ваш пост в теме %3$s"
+msgstr[1] "<b>%2$s</b> и ещё %1$d участника отреагировали на ваш пост в теме %3$s"
+msgstr[2] "<b>%2$s</b> и ещё %1$d участников отреагировали на ваш пост в теме %3$s"
+msgstr[3] "<b>%2$s</b> и ещё %1$d участника отреагировали на ваш пост в теме %3$s"

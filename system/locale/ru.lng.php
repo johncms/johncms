@@ -585,6 +585,16 @@ The number is shown so that support for the old scheme is not removed while it i
       'Deleted account' => 'Удалённый аккаунт',
       'Show more' => 'Показать ещё',
       'Nobody yet' => 'Пока никого',
+      'Reactions to your posts' => 'Реакции на ваши посты',
+      '<b>%s</b> reacted to your post in the topic %s' => '<b>%s</b> отреагировал(а) на ваш пост в теме %s',
+      '<b>%s</b> and <b>%s</b> reacted to your post in the topic %s' => '<b>%s</b> и <b>%s</b> отреагировали на ваш пост в теме %s',
+      '<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s' =>
+      array (
+        0 => '<b>%2$s</b> и ещё %1$d участник отреагировали на ваш пост в теме %3$s',
+        1 => '<b>%2$s</b> и ещё %1$d участника отреагировали на ваш пост в теме %3$s',
+        2 => '<b>%2$s</b> и ещё %1$d участников отреагировали на ваш пост в теме %3$s',
+        3 => '<b>%2$s</b> и ещё %1$d участника отреагировали на ваш пост в теме %3$s',
+      ),
     ),
   ),
 );

@@ -45,6 +45,7 @@ final readonly class ReactionsService
         private TransactionManagerInterface $transactions,
         private CurrentUser $currentUser,
         private ProfileLinksInterface $profileLinks,
+        private ReactionNotifier $notifier,
     ) {
     }
 
@@ -93,19 +94,18 @@ final readonly class ReactionsService
     public function toggle(ReactionSubjectDTO $subject, string $code): ReactionBarDTO
     {
         $this->access->ensureCanReact($subject);
-        if ($this->catalog->find($code) === null) {
-            throw new ReactionRejectedException(d__('system', 'This reaction cannot be put.'));
-        }
+        $reaction = $this->catalog->find($code) ?? throw new ReactionRejectedException(d__('system', 'This reaction cannot be put.'));
 
         $userId = $this->currentUser->id();
         if (! $this->rateLimiter->take($userId)) {
             throw new ReactionRateLimitException(d__('system', 'Too many reactions in a short time. Try again in a minute.'));
         }
 
-        $this->transactions->run(function () use ($subject, $code, $userId): void {
+        $this->transactions->run(function () use ($subject, $code, $reaction, $userId): void {
             $own = $this->reactions->findOwnForUpdate($subject->type, $subject->id, $userId);
             if ($own === $code) {
                 $this->reactions->remove($subject->type, $subject->id, $userId);
+                $this->notifier->removed($subject, $userId);
 
                 return;
             }
@@ -115,8 +115,10 @@ final readonly class ReactionsService
             $now = gmdate(self::DATE_FORMAT);
             if ($own === null) {
                 $this->reactions->add($subject->type, $subject->id, $userId, $code, $now);
+                $this->notifier->added($subject, $userId, (string) $this->currentUser->user()->name, $reaction);
             } else {
                 $this->reactions->change($subject->type, $subject->id, $userId, $code, $now);
+                $this->notifier->replaced($subject, $userId, $reaction);
             }
         });
 
@@ -159,14 +161,15 @@ final readonly class ReactionsService
     }
 
     /**
-     * The reactions of objects that are deleted. Called by the module inside the transaction that
-     * deletes them.
+     * The reactions of objects that are deleted, and the notifications about them. Called by the
+     * module inside the transaction that deletes them.
      *
      * @param list<int> $subjectIds
      */
     public function deleteForSubjects(string $subjectType, array $subjectIds): void
     {
         $this->reactions->deleteForSubjects($subjectType, $subjectIds);
+        $this->notifier->subjectsDeleted($subjectType, $subjectIds);
     }
 
     /** The reactions of an account that is deleted: the objects count them no more. */

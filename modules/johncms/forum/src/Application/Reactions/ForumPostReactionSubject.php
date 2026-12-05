@@ -53,6 +53,8 @@ final readonly class ForumPostReactionSubject implements ReactionSubjectInterfac
             ownerId: $message->user_id > 0 ? (int) $message->user_id : null,
             open: self::takesReactions($message, $topic),
             bans: self::BANS,
+            title: (string) $topic->name,
+            url: '/forum/post/' . $message->id . '/',
         );
     }
 

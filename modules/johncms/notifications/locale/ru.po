@@ -83,3 +83,6 @@ msgstr "Настройки уведомлений"
 
 msgid "New"
 msgstr "Новое"
+
+msgid "Tell me when members react to my posts"
+msgstr "Сообщать, когда на мои посты реагируют"

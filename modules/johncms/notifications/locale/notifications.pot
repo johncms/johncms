@@ -9,19 +9,20 @@ msgstr ""
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:43
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:54
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:62
+#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:31
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:12
 #: modules/johncms/notifications/templates/public/panel.twig:12
-#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:30
 msgid "Notifications"
 msgstr ""
 
-#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:52
+#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:29
+#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:53
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:14
 #: modules/johncms/notifications/templates/public/panel.twig:14
 msgid "Notification settings"
 msgstr ""
 
-#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:75
+#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:79
 msgid "Settings saved!"
 msgstr ""
 
@@ -74,7 +75,6 @@ msgstr ""
 
 #: modules/johncms/notifications/templates/admin/index.twig:15
 #: modules/johncms/notifications/templates/public/index.twig:18
-#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:28
 msgid "Settings"
 msgstr ""
 
@@ -83,10 +83,15 @@ msgstr ""
 msgid "Display the number of unread messages in the forum"
 msgstr ""
 
-#: modules/johncms/notifications/templates/public/settings.twig:28
+#: modules/johncms/notifications/templates/admin/settings.twig:28
+#: modules/johncms/notifications/templates/public/settings.twig:30
+msgid "Tell me when members react to my posts"
+msgstr ""
+
+#: modules/johncms/notifications/templates/public/settings.twig:34
 msgid "Save"
 msgstr ""
 
-#: modules/johncms/notifications/templates/public/settings.twig:29
+#: modules/johncms/notifications/templates/public/settings.twig:35
 msgid "Cancel"
 msgstr ""

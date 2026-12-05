@@ -41,6 +41,8 @@
 }
 
 .site-notifications-settings {
+  display: grid;
+  gap: .75rem;
   padding: 1rem 1.25rem;
   border: 1px solid var(--border);
   border-radius: .75rem;
@@ -179,4 +181,13 @@
   display: inline-flex;
   align-items: center;
   gap: .375rem;
+}
+
+// A notification of reactions: the smiley of the latest member before the text, never larger than a line.
+.site-reaction-notice__picture {
+  max-inline-size: 2rem;
+  max-block-size: 1.25rem;
+  margin-inline-end: .125rem;
+  vertical-align: -.25rem;
+  object-fit: contain;
 }

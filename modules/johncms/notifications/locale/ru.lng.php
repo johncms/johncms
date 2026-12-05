@@ -24,6 +24,7 @@
       'New events will appear here.' => 'Здесь появятся новые события.',
       'Notification settings' => 'Настройки уведомлений',
       'New' => 'Новое',
+      'Tell me when members react to my posts' => 'Сообщать, когда на мои посты реагируют',
     ),
   ),
 );

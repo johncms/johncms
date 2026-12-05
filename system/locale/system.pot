@@ -68,15 +68,40 @@ msgstr ""
 msgid "<b>%s</b> answered your message in the admin club"
 msgstr ""
 
-#: config/notifications.global.php:86
+#: config/notifications.global.php:89
+#: themes/default/templates/components/reactions/bar.twig:17
+msgid "Reactions"
+msgstr ""
+
+#: config/notifications.global.php:92
+msgid "Reactions to your posts"
+msgstr ""
+
+#: config/notifications.global.php:100
+#, php-format
+msgid "<b>%s</b> reacted to your post in the topic %s"
+msgstr ""
+
+#: config/notifications.global.php:101
+#, php-format
+msgid "<b>%s</b> and <b>%s</b> reacted to your post in the topic %s"
+msgstr ""
+
+#: config/notifications.global.php:102
+#, php-format
+msgid "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
+msgid_plural "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
+msgstr[0] ""
+
+#: config/notifications.global.php:112
 msgid "Karma"
 msgstr ""
 
-#: config/notifications.global.php:89
+#: config/notifications.global.php:115
 msgid "New vote in karma"
 msgstr ""
 
-#: config/notifications.global.php:90
+#: config/notifications.global.php:116
 msgid "User <b>#user_name#</b> voted in <a href=\"#karma_url#\">your karma</a>."
 msgstr ""
 
@@ -1163,15 +1188,15 @@ msgid "You are banned and cannot react here."
 msgstr ""
 
 #: system/src/Reactions/Application/ReactionsService.php:97
-#: system/src/Reactions/Application/ReactionsService.php:133
+#: system/src/Reactions/Application/ReactionsService.php:135
 msgid "This reaction cannot be put."
 msgstr ""
 
-#: system/src/Reactions/Application/ReactionsService.php:102
+#: system/src/Reactions/Application/ReactionsService.php:101
 msgid "Too many reactions in a short time. Try again in a minute."
 msgstr ""
 
-#: system/src/Reactions/Application/ReactionsService.php:193
+#: system/src/Reactions/Application/ReactionsService.php:196
 msgid "There are too many different reactions here already: join one of them."
 msgstr ""
 
@@ -1633,10 +1658,6 @@ msgstr ""
 
 #: themes/default/templates/components/reactions/bar.twig:16
 msgid "The reaction was not saved. Try again."
-msgstr ""
-
-#: themes/default/templates/components/reactions/bar.twig:17
-msgid "Reactions"
 msgstr ""
 
 #: themes/default/templates/components/reactions/bar.twig:32

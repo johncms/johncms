@@ -131,3 +131,12 @@
     color: var(--warn);
   }
 }
+
+// A notification of reactions: the smiley of the latest member before the text, never larger than a line.
+.site-reaction-notice__picture {
+  max-inline-size: 2rem;
+  max-block-size: 1.25rem;
+  margin-inline-end: .125rem;
+  vertical-align: -.25rem;
+  object-fit: contain;
+}

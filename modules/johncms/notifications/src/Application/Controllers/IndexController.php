@@ -98,8 +98,9 @@ final readonly class IndexController
                 'unread'     => $item->getRawOriginal('read_at') === null,
                 'created_at' => Carbon::parse($item->getRawOriginal('created_at'))->getTimestamp(),
                 'icon'       => match ($item->module) {
-                    'forum' => 'message-square',
-                    'karma' => 'thumbs-up',
+                    'forum'     => 'message-square',
+                    'karma'     => 'thumbs-up',
+                    'reactions' => 'smile-plus',
                     default => 'bell',
                 },
             ],
