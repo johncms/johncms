@@ -21,21 +21,24 @@ final class GuestbookDeletionTest extends FunctionalTestCase
         $moderator = FunctionalUserFactory::createSupervisor();
         $id = Fixture::insert('guest', ['adm' => 0, 'name' => 'Visitor', 'text' => 'Message', 'time' => time()]);
 
+        $path = '/guestbook/delpost/' . $id;
         $page = HTMLDocument::createFromString((string) $this->handleRequest('/guestbook/', cookies: $this->actingAs($moderator))->getContent(), LIBXML_NOERROR);
-        $form = $page->querySelector('#guestbook-entry-' . $id . ' form[action="/guestbook/delpost"][data-confirm]');
+        $form = $page->querySelector('#guestbook-entry-' . $id . ' form[action="' . $path . '"][data-confirm]');
         self::assertNotNull($form, 'The entry is deleted by a form that asks first, not by a link.');
-        self::assertSame((string) $id, $form->querySelector('input[name="id"]')?->getAttribute('value'));
+        self::assertNull($form->querySelector('input[name="id"]'));
 
-        $this->handleRequest('/guestbook/delpost?id=' . $id, cookies: $this->actingAs($moderator));
+        $this->handleRequest($path, cookies: $this->actingAs($moderator));
         self::assertTrue(GuestbookEntry::query()->whereKey($id)->exists(), 'Opening the address deletes nothing.');
 
-        $unconfirmed = $this->postForm('/guestbook/delpost', ['id' => (string) $id], $moderator);
+        $unconfirmed = $this->postForm($path, [], $moderator);
         self::assertSame(409, $unconfirmed->getStatusCode(), 'Without the answer of the dialog nothing is deleted.');
         self::assertTrue(GuestbookEntry::query()->whereKey($id)->exists());
 
-        $deleted = $this->postForm('/guestbook/delpost', ['id' => (string) $id, 'confirmed' => '1'], $moderator);
+        $otherId = Fixture::insert('guest', ['adm' => 0, 'name' => 'Visitor', 'text' => 'Another message', 'time' => time()]);
+        $deleted = $this->postForm($path, ['id' => (string) $otherId, 'confirmed' => '1'], $moderator);
         self::assertSame(302, $deleted->getStatusCode());
         self::assertFalse(GuestbookEntry::query()->whereKey($id)->exists());
+        self::assertTrue(GuestbookEntry::query()->whereKey($otherId)->exists());
     }
 
     public function testTheGuestbookIsClearedForThePeriodChosenInTheDialog(): void
@@ -50,12 +53,12 @@ final class GuestbookDeletionTest extends FunctionalTestCase
         self::assertNotNull($form);
         $fields = $page->querySelector('template#' . $form->getAttribute('data-confirm-fields'));
         self::assertNotNull($fields, 'The period is chosen in the dialog.');
-        self::assertStringContainsString('name="cl" value="1"', $fields->innerHTML);
+        self::assertStringContainsString('name="period" value="1"', $fields->innerHTML);
 
-        $this->postForm('/guestbook/clean', ['cl' => '2'], $moderator);
+        $this->postForm('/guestbook/clean', ['period' => '2'], $moderator);
         self::assertSame(2, GuestbookEntry::query()->count(), 'Without the answer of the dialog nothing is cleared.');
 
-        $this->postForm('/guestbook/clean', ['cl' => '1', 'confirmed' => '1'], $moderator);
+        $this->postForm('/guestbook/clean', ['period' => '1', 'confirmed' => '1'], $moderator);
         self::assertFalse(GuestbookEntry::query()->whereKey($old)->exists());
         self::assertTrue(GuestbookEntry::query()->whereKey($fresh)->exists());
     }

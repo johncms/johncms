@@ -20,11 +20,11 @@ return static function (RouteCollection $router): void {
     $router->map(['GET', 'POST'], '/guestbook', GuestbookController::class)->name('guestbook.index');
     $router->get('/guestbook/entry/{id:number}', EntryLinkController::class)->name('guestbook.entry');
     $router
-        ->map(['GET', 'POST'], '/guestbook/edit', EditEntryController::class)
+        ->map(['GET', 'POST'], '/guestbook/edit/{id:number}', EditEntryController::class)
         ->name('guestbook.edit')
         ->addMiddleware(GuestbookEditAccessMiddleware::class);
     $router
-        ->post('/guestbook/delpost', DeleteEntryController::class)
+        ->post('/guestbook/delpost/{id:number}', DeleteEntryController::class)
         ->name('guestbook.delete')
         ->addMiddleware(GuestbookEditAccessMiddleware::class)
         ->addMiddleware(RequireConfirmationMiddleware::class);
@@ -43,12 +43,12 @@ return static function (RouteCollection $router): void {
             ->name('guestbook.admin_club.index')
             ->defaults(['adminClub' => true]);
         $club
-            ->map(['GET', 'POST'], GuestbookPaths::ADMIN_CLUB . 'edit', EditEntryController::class)
+            ->map(['GET', 'POST'], GuestbookPaths::ADMIN_CLUB . 'edit/{id:number}', EditEntryController::class)
             ->name('guestbook.admin_club.edit')
             ->defaults(['adminClub' => true])
             ->addMiddleware(GuestbookEditAccessMiddleware::class);
         $club
-            ->post(GuestbookPaths::ADMIN_CLUB . 'delpost', DeleteEntryController::class)
+            ->post(GuestbookPaths::ADMIN_CLUB . 'delpost/{id:number}', DeleteEntryController::class)
             ->name('guestbook.admin_club.delete')
             ->defaults(['adminClub' => true])
             ->addMiddleware(GuestbookEditAccessMiddleware::class)

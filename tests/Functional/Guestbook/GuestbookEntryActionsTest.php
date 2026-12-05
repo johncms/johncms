@@ -23,8 +23,8 @@ final class GuestbookEntryActionsTest extends FunctionalTestCase
 
         $entry = $this->entry($id, FunctionalUserFactory::createSupervisor());
 
-        self::assertNotNull($entry->querySelector('.site-comment__actions a[href="/guestbook/edit?id=' . $id . '"]'));
-        self::assertNotNull($entry->querySelector('.site-comment__actions form[action="/guestbook/delpost"] button.site-comment__delete'));
+        self::assertNotNull($entry->querySelector('.site-comment__actions a[href="/guestbook/edit/' . $id . '"]'));
+        self::assertNotNull($entry->querySelector('.site-comment__actions form[action="/guestbook/delpost/' . $id . '"] button.site-comment__delete'));
         $origin = $entry->querySelector('.site-comment__actions details.site-meta');
         self::assertNotNull($origin, 'Where the entry came from is behind the button of the staff.');
         self::assertStringContainsString('127.0.0.1', $origin->textContent);
@@ -39,7 +39,7 @@ final class GuestbookEntryActionsTest extends FunctionalTestCase
         $entry = $this->entry($id, FunctionalUserFactory::create());
 
         self::assertNull($entry->querySelector('a[href^="/guestbook/edit"]'));
-        self::assertNull($entry->querySelector('form[action="/guestbook/delpost"]'));
+        self::assertNull($entry->querySelector('form[action^="/guestbook/delpost/"]'));
         self::assertNull($entry->querySelector('.site-meta'));
         self::assertStringNotContainsString('127.0.0.1', $entry->textContent);
         self::assertNotNull($entry->querySelector('[data-comment-reply]'), 'A member answers the entry of a guest.');

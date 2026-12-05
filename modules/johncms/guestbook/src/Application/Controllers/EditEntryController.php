@@ -36,11 +36,10 @@ final readonly class EditEntryController
     ) {
     }
 
-    public function __invoke(Request $request, bool $adminClub = false): ViewResponse
+    public function __invoke(Request $request, int $id, bool $adminClub = false): ViewResponse
     {
         $baseUrl = GuestbookPaths::feed($adminClub);
 
-        $id = $request->queryInt('id');
         $errors = [];
         try {
             $entry = $this->contextUseCase->execute($id, $adminClub);
@@ -96,7 +95,7 @@ final readonly class EditEntryController
             [
                 'title'       => __('Edit message'),
                 'page_title'  => __('Edit message'),
-                'form_action' => $baseUrl . 'edit?id=' . $id,
+                'form_action' => $baseUrl . 'edit/' . $id,
                 'back_url'    => $baseUrl . '#guestbook-entry-' . $id,
                 'author'      => $entry->name,
                 'text'        => $text,

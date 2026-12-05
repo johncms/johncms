@@ -29,7 +29,7 @@ final class RequireConfirmationMiddlewareTest extends TestCase
 
     public function testAConfirmedRequestPasses(): void
     {
-        $response = $this->handle(Request::create('/guestbook/delpost', 'POST', ['confirmed' => '1']));
+        $response = $this->handle(Request::create('/guestbook/delpost/5', 'POST', ['confirmed' => '1']));
 
         self::assertSame(self::PASSED, $response->getContent());
     }
@@ -39,7 +39,7 @@ final class RequireConfirmationMiddlewareTest extends TestCase
      */
     public function testAnUnconfirmedRequestIsRefused(): void
     {
-        $response = $this->handle(Request::create('/guestbook/delpost', 'POST', ['id' => '5']));
+        $response = $this->handle(Request::create('/guestbook/delpost/5', 'POST'));
 
         self::assertSame(Response::HTTP_CONFLICT, $response->getStatusCode());
         self::assertSame('refused', $response->getContent());
@@ -47,14 +47,14 @@ final class RequireConfirmationMiddlewareTest extends TestCase
 
     public function testAConfirmationInTheQueryDoesNotCount(): void
     {
-        $response = $this->handle(Request::create('/guestbook/delpost?confirmed=1', 'POST'));
+        $response = $this->handle(Request::create('/guestbook/delpost/5?confirmed=1', 'POST'));
 
         self::assertSame(Response::HTTP_CONFLICT, $response->getStatusCode());
     }
 
     public function testAnAjaxRequestIsRefusedWithJson(): void
     {
-        $request = Request::create('/guestbook/delpost', 'POST', server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest']);
+        $request = Request::create('/guestbook/delpost/5', 'POST', server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest']);
 
         $response = $this->handle($request);
 
@@ -64,7 +64,7 @@ final class RequireConfirmationMiddlewareTest extends TestCase
 
     public function testASafeMethodIsNotChecked(): void
     {
-        $response = $this->handle(Request::create('/guestbook/delpost', 'GET'));
+        $response = $this->handle(Request::create('/guestbook/delpost/5', 'GET'));
 
         self::assertSame(self::PASSED, $response->getContent());
     }

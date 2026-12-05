@@ -78,7 +78,7 @@ final class GuestbookPicturesTest extends FunctionalTestCase
 
         self::assertSame(['owner_type' => 'guestbook', 'owner_id' => $entry], $this->registration($picture['id']));
 
-        $this->postForm('/guestbook/edit?id=' . $entry, ['message' => '<p>No picture any more</p>'], $moderator);
+        $this->postForm('/guestbook/edit/' . $entry, ['message' => '<p>No picture any more</p>'], $moderator);
         self::assertNull($this->registration($picture['id']));
     }
 
@@ -90,7 +90,7 @@ final class GuestbookPicturesTest extends FunctionalTestCase
         $this->postForm('/guestbook/', ['message' => $this->withPicture($first['url'])], $author);
         $entry = (int) Capsule::table('guest')->value('id');
 
-        $this->postForm('/guestbook/delpost', ['id' => (string) $entry, 'confirmed' => '1'], $moderator);
+        $this->postForm('/guestbook/delpost/' . $entry, ['confirmed' => '1'], $moderator);
 
         self::assertNull($this->registration($first['id']));
 
@@ -99,7 +99,7 @@ final class GuestbookPicturesTest extends FunctionalTestCase
         $other = Fixture::insert('guest', ['adm' => 0, 'user_id' => $author->id, 'name' => 'Author', 'text' => $this->withPicture($second['url']), 'time' => time()]);
         Capsule::table('editor_uploads')->where('file_id', $second['id'])->update(['owner_type' => 'guestbook', 'owner_id' => $other]);
 
-        $this->postForm('/guestbook/clean', ['cl' => '2', 'confirmed' => '1'], $moderator);
+        $this->postForm('/guestbook/clean', ['period' => '2', 'confirmed' => '1'], $moderator);
 
         self::assertSame(0, Capsule::table('guest')->count());
         self::assertNull($this->registration($second['id']));

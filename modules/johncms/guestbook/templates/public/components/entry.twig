@@ -59,7 +59,6 @@
                         </a>
                         <form method="post" action="{{ post.meta.deleteUrl }}" data-live-list-form data-confirm="{{ __('Delete this message?') }}" data-confirm-button="{{ __('Delete') }}">
                             <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                            <input type="hidden" name="id" value="{{ post.id }}">
                             <button type="submit" class="btn btn-outline-secondary btn-xs btn-icon site-comment__delete" title="{{ __('Delete') }}" aria-label="{{ __('Delete') }}">
                                 {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 12} only %}
                             </button>

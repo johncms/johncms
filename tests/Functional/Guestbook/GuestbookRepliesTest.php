@@ -109,7 +109,7 @@ final class GuestbookRepliesTest extends FunctionalTestCase
         $answer = GuestbookEntry::query()->where('reply_to_id', $entry)->firstOrFail();
         self::assertSame(1, Capsule::table('notifications')->count());
 
-        $this->postForm('/guestbook/delpost', ['id' => (string) $answer->id, 'confirmed' => '1'], FunctionalUserFactory::createSupervisor());
+        $this->postForm('/guestbook/delpost/' . $answer->id, ['confirmed' => '1'], FunctionalUserFactory::createSupervisor());
 
         self::assertSame(0, Capsule::table('notifications')->count());
     }

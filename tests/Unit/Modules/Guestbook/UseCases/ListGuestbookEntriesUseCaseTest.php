@@ -142,8 +142,8 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
 
         self::assertNotNull($dto->meta);
         self::assertTrue($dto->meta->canManage);
-        self::assertSame('/guestbook/edit?id=10', $dto->meta->editUrl);
-        self::assertSame('/guestbook/delpost', $dto->meta->deleteUrl);
+        self::assertSame('/guestbook/edit/10', $dto->meta->editUrl);
+        self::assertSame('/guestbook/delpost/10', $dto->meta->deleteUrl);
     }
 
     public function testClubEntriesUseClubModerationUrls(): void
@@ -154,8 +154,8 @@ final class ListGuestbookEntriesUseCaseTest extends TestCase
         $dto = $this->makeUseCase(granted: [GuestbookPermissions::ENTRY_MANAGE])->getPage(true, 10, 0)[0];
 
         self::assertNotNull($dto->meta);
-        self::assertSame('/admin-club/edit?id=10', $dto->meta->editUrl);
-        self::assertSame('/admin-club/delpost', $dto->meta->deleteUrl);
+        self::assertSame('/admin-club/edit/10', $dto->meta->editUrl);
+        self::assertSame('/admin-club/delpost/10', $dto->meta->deleteUrl);
     }
 
     /**

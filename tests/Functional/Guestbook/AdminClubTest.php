@@ -8,6 +8,7 @@ use Dom\HTMLDocument;
 use Johncms\Auth\Authorization\RolePermission;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
+use Johncms\Users\UserPlaceFormatterInterface;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
@@ -35,7 +36,7 @@ final class AdminClubTest extends FunctionalTestCase
         self::assertStringNotContainsString('A secret word', $this->feedText('/guestbook/', []));
         $cookies = $this->actingAs(FunctionalUserFactory::create());
 
-        foreach (['/admin-club/', '/admin-club/edit?id=' . $id] as $path) {
+        foreach (['/admin-club/', '/admin-club/edit/' . $id] as $path) {
             self::assertSame(404, $this->handleRequest($path)->getStatusCode());
             self::assertSame(404, $this->handleRequest($path, cookies: $cookies)->getStatusCode());
         }
@@ -69,11 +70,11 @@ final class AdminClubTest extends FunctionalTestCase
         Fixture::insert('guest', ['adm' => 0, 'name' => 'Visitor', 'text' => 'Public', 'time' => time()]);
         Fixture::insert('guest', ['adm' => 1, 'name' => 'Admin', 'text' => 'Secret', 'time' => time()]);
 
-        $this->postForm('/guestbook/clean', ['cl' => '2', 'confirmed' => '1'], $moderator);
+        $this->postForm('/guestbook/clean', ['period' => '2', 'confirmed' => '1'], $moderator);
         self::assertTrue(GuestbookEntry::query()->sole()->adm, 'Only the club entry survives a clean of the public guestbook.');
 
         Fixture::insert('guest', ['adm' => 0, 'name' => 'Visitor', 'text' => 'Public again', 'time' => time()]);
-        $response = $this->postForm('/admin-club/clean', ['cl' => '2', 'confirmed' => '1'], $moderator);
+        $response = $this->postForm('/admin-club/clean', ['period' => '2', 'confirmed' => '1'], $moderator);
         self::assertSame('/admin-club/', $response->headers->get('Location'));
         self::assertFalse(GuestbookEntry::query()->sole()->adm, 'Only the public entry survives a clean of the club.');
     }
@@ -84,19 +85,19 @@ final class AdminClubTest extends FunctionalTestCase
         $id = Fixture::insert('guest', ['adm' => 1, 'name' => 'Admin', 'text' => 'Draft', 'time' => time()]);
 
         $base = '/admin-club/';
-        $edit = $base . 'edit?id=' . $id;
+        $edit = $base . 'edit/' . $id;
         $cookies = $this->actingAs($moderator);
         $feed = $this->page($base, $cookies);
         self::assertNotNull($feed->querySelector('[data-guestbook-form][action="/admin-club/"]'));
         self::assertNotNull($feed->querySelector('form[action="/admin-club/clean"]'));
         self::assertNotNull($feed->querySelector('a[href="' . $edit . '"]'));
-        self::assertNotNull($feed->querySelector('form[action="/admin-club/delpost"]'));
+        self::assertNotNull($feed->querySelector('form[action="/admin-club/delpost/' . $id . '"]'));
 
         $form = $this->page($edit, $cookies);
         self::assertNotNull($form->querySelector('form[action="' . $edit . '"]'));
         self::assertNotNull($form->querySelector('a[href="/admin-club/#guestbook-entry-' . $id . '"]'));
 
-        $response = $this->postForm($edit, ['message' => 'Polished'], $moderator);
+        $response = $this->postForm($edit . '?id=0', ['message' => 'Polished'], $moderator);
         self::assertSame('/admin-club/', $response->headers->get('Location'));
 
         self::assertSame('Polished', (string) GuestbookEntry::query()->findOrFail($id)->getRawOriginal('text'));
@@ -107,7 +108,7 @@ final class AdminClubTest extends FunctionalTestCase
         $moderator = FunctionalUserFactory::createSupervisor();
         $id = Fixture::insert('guest', ['adm' => 1, 'name' => 'Admin', 'text' => 'Secret', 'time' => time()]);
 
-        $response = $this->postForm('/admin-club/delpost', ['id' => (string) $id, 'confirmed' => '1'], $moderator);
+        $response = $this->postForm('/admin-club/delpost/' . $id, ['confirmed' => '1'], $moderator);
 
         self::assertSame('/admin-club/', $response->headers->get('Location'));
         self::assertNull(GuestbookEntry::query()->find($id));
@@ -121,10 +122,10 @@ final class AdminClubTest extends FunctionalTestCase
         $clubId = Fixture::insert('guest', ['adm' => 1, 'name' => 'Admin', 'text' => 'Private', 'time' => time()]);
 
         foreach (['/guestbook/' => $clubId, '/admin-club/' => $publicId] as $base => $id) {
-            $edit = $base . 'edit?id=' . $id;
+            $edit = $base . 'edit/' . $id;
             self::assertSame(404, $this->handleRequest($edit, cookies: $cookies)->getStatusCode());
             self::assertSame(404, $this->postForm($edit, ['message' => 'Changed'], $staff)->getStatusCode());
-            self::assertSame(404, $this->postForm($base . 'delpost', ['id' => (string) $id, 'confirmed' => '1'], $staff)->getStatusCode());
+            self::assertSame(404, $this->postForm($base . 'delpost/' . $id, ['confirmed' => '1'], $staff)->getStatusCode());
         }
 
         self::assertSame('Public', GuestbookEntry::query()->findOrFail($publicId)->text);
@@ -138,10 +139,10 @@ final class AdminClubTest extends FunctionalTestCase
         $id = Fixture::insert('guest', ['adm' => 1, 'name' => 'Admin', 'text' => 'Private', 'time' => time()]);
 
         foreach (['/guestbook/', '/admin-club/'] as $base) {
-            $edit = $base . 'edit?id=' . $id;
+            $edit = $base . 'edit/' . $id;
             self::assertSame(404, $this->handleRequest($edit, cookies: $cookies)->getStatusCode());
             self::assertSame(404, $this->postForm($edit, ['message' => 'Changed'], $moderator)->getStatusCode());
-            self::assertSame(404, $this->postForm($base . 'delpost', ['id' => (string) $id, 'confirmed' => '1'], $moderator)->getStatusCode());
+            self::assertSame(404, $this->postForm($base . 'delpost/' . $id, ['confirmed' => '1'], $moderator)->getStatusCode());
         }
         self::assertSame(404, $this->handleRequest('/guestbook/entry/' . $id, cookies: $cookies)->getStatusCode());
         self::assertSame('Private', GuestbookEntry::query()->findOrFail($id)->text);
@@ -182,6 +183,15 @@ final class AdminClubTest extends FunctionalTestCase
         $club = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
         self::assertNotNull($club->querySelector('#guestbook-feed [data-toast]'));
         self::assertNotNull($club->querySelector('[data-guestbook-added]'));
+    }
+
+    public function testClubModerationRoutesAreDisplayedAsThePublicGuestbookInOnlineLists(): void
+    {
+        $formatter = $this->container()->get(UserPlaceFormatterInterface::class);
+
+        $guestbook = (string) $formatter->format('/guestbook/');
+        self::assertSame($guestbook, (string) $formatter->format('/admin-club/edit/10'));
+        self::assertSame($guestbook, (string) $formatter->format('/admin-club/delpost/10'));
     }
 
     public function testTheOldSwitchingRouteIsGone(): void

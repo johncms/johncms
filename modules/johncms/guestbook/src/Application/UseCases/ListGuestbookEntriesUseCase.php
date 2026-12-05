@@ -142,8 +142,8 @@ final readonly class ListGuestbookEntriesUseCase
             ip:          $canSeeOrigin ? $entry->ip : null,
             userAgent:   $canSeeOrigin ? $entry->browser : null,
             canManage:   $canManage,
-            editUrl:     $canManage ? $baseUrl . 'edit?id=' . $entry->id : null,
-            deleteUrl:   $canManage ? $baseUrl . 'delpost' : null,
+            editUrl:     $canManage ? $baseUrl . 'edit/' . $entry->id : null,
+            deleteUrl:   $canManage ? $baseUrl . 'delpost/' . $entry->id : null,
         );
     }
 

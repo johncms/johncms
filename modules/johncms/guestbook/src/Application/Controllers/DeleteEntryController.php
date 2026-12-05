@@ -10,7 +10,6 @@ use Johncms\Modules\Guestbook\Application\UseCases\DeleteGuestbookEntryUseCase;
 use Johncms\Modules\Guestbook\Application\UseCases\EnsureGuestbookEntryManageAccessUseCase;
 use Johncms\Modules\Guestbook\Application\UseCases\GetGuestbookEntryContextUseCase;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPaths;
-use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Http\Session;
 use Symfony\Component\HttpFoundation\Response;
@@ -25,10 +24,9 @@ final readonly class DeleteEntryController
     ) {
     }
 
-    public function __invoke(Request $request, bool $adminClub = false): ViewResponse
+    public function __invoke(int $id, bool $adminClub = false): ViewResponse
     {
         $baseUrl = GuestbookPaths::feed($adminClub);
-        $id = $request->bodyInt('id');
 
         try {
             $entry = $this->contextUseCase->execute($id, $adminClub);

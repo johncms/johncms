@@ -101,12 +101,12 @@ final class BanEnforcementTest extends FunctionalTestCase
     {
         $entry = Fixture::insert('guest', ['name' => 'Somebody', 'text' => 'Hello', 'time' => time()]);
         $moderator = FunctionalUserFactory::createWithPermissions([GuestbookPermissions::ENTRY_MANAGE]);
-        self::assertSame(200, $this->statusOf('/guestbook/edit?id=' . $entry, $moderator));
+        self::assertSame(200, $this->statusOf('/guestbook/edit/' . $entry, $moderator));
 
         $this->ban($moderator, 13);
 
         // The editor of the guestbook does not exist for whoever may not use it
-        self::assertSame(404, $this->statusOf('/guestbook/edit?id=' . $entry, $moderator));
+        self::assertSame(404, $this->statusOf('/guestbook/edit/' . $entry, $moderator));
     }
 
     public function testAModeratorOfTheLibraryBannedFromItWritesNoArticle(): void

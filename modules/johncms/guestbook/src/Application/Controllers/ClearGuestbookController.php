@@ -21,7 +21,7 @@ final readonly class ClearGuestbookController
     public function __invoke(Request $request, bool $adminClub = false): never
     {
         $baseUrl = GuestbookPaths::feed($adminClub);
-        $period = ClearGuestbookPeriod::tryFrom($request->bodyInt('cl'))
+        $period = ClearGuestbookPeriod::tryFrom($request->bodyInt('period'))
             ?? ClearGuestbookPeriod::OlderThanWeek;
 
         $this->clearUseCase->execute($adminClub, $period);
