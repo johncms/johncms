@@ -914,3 +914,48 @@ msgstr "رجل"
 
 msgid "Woman"
 msgstr "امرأة"
+
+msgid "Animals"
+msgstr "الحيوانات"
+
+msgid "Brawl, Weapons"
+msgstr "شجار، الأسلحة"
+
+msgid "Emotions"
+msgstr "العواطف"
+
+msgid "Flowers"
+msgstr "زهور"
+
+msgid "Food, Alcohol"
+msgstr "الغذاء والكحول (لا ينصح به)"
+
+msgid "Gestures"
+msgstr "الحركات"
+
+msgid "Holidays"
+msgstr "الاجازات"
+
+msgid "Love"
+msgstr "الحب"
+
+msgid "Miscellaneous"
+msgstr "منوعات"
+
+msgid "Music, Dancing"
+msgstr "الموسيقى والرقص"
+
+msgid "Sports"
+msgstr "الرياضة"
+
+msgid "Technology"
+msgstr "تكنولوجيا"
+
+msgid "My smilies"
+msgstr "ابتساماتي"
+
+msgid "For administration"
+msgstr "الإدارة"
+
+msgid "Smilies"
+msgstr "الابتسامات"

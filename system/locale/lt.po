@@ -911,3 +911,48 @@ msgstr "Vyras"
 
 msgid "Woman"
 msgstr "Moteris"
+
+msgid "Animals"
+msgstr "Gyvūnai"
+
+msgid "Brawl, Weapons"
+msgstr "Kova, ginklai"
+
+msgid "Emotions"
+msgstr "Emocijos"
+
+msgid "Flowers"
+msgstr "Gėlės"
+
+msgid "Food, Alcohol"
+msgstr "Maistas, Alkoholis"
+
+msgid "Gestures"
+msgstr "Gestai"
+
+msgid "Holidays"
+msgstr "Atostogos"
+
+msgid "Love"
+msgstr "Meilė"
+
+msgid "Miscellaneous"
+msgstr "Kiti"
+
+msgid "Music, Dancing"
+msgstr "Muzika, Šokiai"
+
+msgid "Sports"
+msgstr "Sportas"
+
+msgid "Technology"
+msgstr "Technologijos"
+
+msgid "My smilies"
+msgstr "Mano šypsenėlės"
+
+msgid "For administration"
+msgstr "Administracijai"
+
+msgid "Smilies"
+msgstr "Šypsenėlės"

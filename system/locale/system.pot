@@ -1147,6 +1147,66 @@ msgstr[0] ""
 msgid "Home"
 msgstr ""
 
+#: system/src/Smilies/SmileyCategories.php:16
+msgid "Animals"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:17
+msgid "Brawl, Weapons"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:18
+msgid "Emotions"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:19
+msgid "Flowers"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:20
+msgid "Food, Alcohol"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:21
+msgid "Gestures"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:22
+msgid "Holidays"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:23
+msgid "Love"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:24
+msgid "Miscellaneous"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:25
+msgid "Music, Dancing"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:26
+msgid "Sports"
+msgstr ""
+
+#: system/src/Smilies/SmileyCategories.php:27
+msgid "Technology"
+msgstr ""
+
+#: system/src/Smilies/SmileyPicker.php:44
+msgid "My smilies"
+msgstr ""
+
+#: system/src/Smilies/SmileyPicker.php:47
+msgid "Simple"
+msgstr ""
+
+#: system/src/Smilies/SmileyPicker.php:64
+msgid "For administration"
+msgstr ""
+
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
 msgstr ""
@@ -1330,22 +1390,22 @@ msgid "Please wait..."
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/editor.twig:17
-#: themes/default/templates/components/editor.twig:23
+#: themes/default/templates/components/editor.twig:28
 msgid "Wait for the image upload to finish."
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/editor.twig:18
-#: themes/default/templates/components/editor.twig:24
+#: themes/default/templates/components/editor.twig:29
 msgid "The uploaded image could not be attached. Remove it and upload it again."
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/editor.twig:19
-#: themes/default/templates/components/editor.twig:25
+#: themes/default/templates/components/editor.twig:30
 msgid "Could not load the editor. You can edit the HTML below."
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/editor.twig:25
-#: themes/default/templates/components/editor.twig:31
+#: themes/default/templates/components/editor.twig:36
 #: themes/default/templates/pages/comment-edit.twig:33
 msgid "Text"
 msgstr ""
@@ -1473,6 +1533,22 @@ msgstr ""
 
 #: themes/default/templates/components/debug.twig:29
 msgid "Time"
+msgstr ""
+
+#: themes/default/templates/components/editor.twig:24
+msgid "Smilies"
+msgstr ""
+
+#: themes/default/templates/components/editor.twig:25
+msgid "Loading the smilies…"
+msgstr ""
+
+#: themes/default/templates/components/editor.twig:26
+msgid "Could not load the smilies. Try again later."
+msgstr ""
+
+#: themes/default/templates/components/editor.twig:27
+msgid "No smilies yet."
 msgstr ""
 
 #: themes/default/templates/components/external-providers.twig:11

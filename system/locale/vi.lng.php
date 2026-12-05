@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=1; plural=0;',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'Forum' => 'Diễn đàn',
       'New reply on the forum' => 'Một trả lời bình luận của bạn trên diễn đàn',
@@ -184,6 +184,21 @@ PHP sẽ hoạt động với trình điều khiển mặc định: <a href="htt
       'Till cancel' => 'Vô thời hạn (đến khi hủy lệnh cấm)',
       'Man' => 'Hot Boy',
       'Woman' => 'Hot Girl',
+      'Animals' => 'Động vật',
+      'Brawl, Weapons' => 'Cuộc Ẩu Đả, Vũ Khí',
+      'Emotions' => 'Cảm xúc',
+      'Flowers' => 'Hoa',
+      'Food, Alcohol' => 'Thức Ăn, Rượu',
+      'Gestures' => 'Cử chỉ',
+      'Holidays' => 'Ngày nghỉ',
+      'Love' => 'Tình yêu',
+      'Miscellaneous' => 'Linh tinh',
+      'Music, Dancing' => 'Âm nhạc, khiêu vũ',
+      'Sports' => 'Thể thao',
+      'Technology' => 'Công nghệ',
+      'My smilies' => 'Biểu tượng mặt cười của tôi',
+      'For administration' => 'Dành Cho Quản Lý',
+      'Smilies' => 'Biểu tượng mặt cười',
     ),
   ),
 );

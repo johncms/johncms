@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100>0 && n%100<20)) ? 1 : 2);',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'New reply on the forum' => 'Răspuns nou pe forum',
       '<a href="%s">User <b>%s</b> responded to your message in the topic %s</a>' => '<a href="%s">Utilizatorul <b>%s</b> a raspuns la mesajul tau în subiectul %s</a>',
@@ -64,7 +64,7 @@
       'Added' => 'Adaugat',
       'ERROR' => 'EROARE',
       'Somewhere on the site' => 'Undeva pe site',
-      'Day' => 
+      'Day' =>
       array (
         0 => 'Ziua',
         1 => 'Zile',
@@ -191,6 +191,21 @@ PHP ar trebui să funcționeze cu șoferul implicit: <a href="https://www.php.ne
       'Till cancel' => 'Pana se anuleaza',
       'Man' => 'Barbat',
       'Woman' => 'Femeie',
+      'Animals' => 'Animale',
+      'Brawl, Weapons' => 'Arme',
+      'Emotions' => 'Emotii',
+      'Flowers' => 'Flori',
+      'Food, Alcohol' => 'Mancare, Alcool',
+      'Gestures' => 'Gesturi',
+      'Holidays' => 'Sarbatori',
+      'Love' => 'Dragoste',
+      'Miscellaneous' => 'Diverse',
+      'Music, Dancing' => 'Muzica, Dans',
+      'Sports' => 'Sporturi',
+      'Technology' => 'Tehnologie',
+      'My smilies' => 'Emoticoanele mele',
+      'For administration' => 'Pentru administratie',
+      'Smilies' => 'Emoticoane',
     ),
   ),
 );

@@ -903,3 +903,45 @@ msgstr "Ер адам"
 
 msgid "Woman"
 msgstr "Әйел адам"
+
+msgid "Animals"
+msgstr "Жануарлар"
+
+msgid "Brawl, Weapons"
+msgstr "Төбелес, Қару-Жарақ"
+
+msgid "Emotions"
+msgstr "Эмоциялар"
+
+msgid "Flowers"
+msgstr "Гүлдер"
+
+msgid "Food, Alcohol"
+msgstr "Азық-Түлік, Алкоголь"
+
+msgid "Gestures"
+msgstr "Бұлғау"
+
+msgid "Holidays"
+msgstr "Мерекелер"
+
+msgid "Love"
+msgstr "Махаббат"
+
+msgid "Miscellaneous"
+msgstr "Әр түрлі"
+
+msgid "Music, Dancing"
+msgstr "Музыка, Би"
+
+msgid "Sports"
+msgstr "Спорт"
+
+msgid "Technology"
+msgstr "«Технология»"
+
+msgid "For administration"
+msgstr "Әкімшілік"
+
+msgid "Smilies"
+msgstr "Смайлдар"

@@ -1858,3 +1858,60 @@ msgid_plural "You can mention at most %d users in one message."
 msgstr[0] "В одном сообщении можно упомянуть не больше %d пользователя."
 msgstr[1] "В одном сообщении можно упомянуть не больше %d пользователей."
 msgstr[2] "В одном сообщении можно упомянуть не больше %d пользователей."
+
+msgid "Animals"
+msgstr "Животные"
+
+msgid "Brawl, Weapons"
+msgstr "Драки, Оружие"
+
+msgid "Emotions"
+msgstr "Эмоции"
+
+msgid "Flowers"
+msgstr "Цветы"
+
+msgid "Food, Alcohol"
+msgstr "Еда, алкоголь"
+
+msgid "Gestures"
+msgstr "Жесты"
+
+msgid "Holidays"
+msgstr "Праздники"
+
+msgid "Love"
+msgstr "Любовь"
+
+msgid "Miscellaneous"
+msgstr "Разное"
+
+msgid "Music, Dancing"
+msgstr "Музыка, танцы"
+
+msgid "Sports"
+msgstr "Спорт"
+
+msgid "Technology"
+msgstr "Техника"
+
+msgid "My smilies"
+msgstr "Мои смайлы"
+
+msgid "For administration"
+msgstr "Для администрации"
+
+msgid "Smilies"
+msgstr "Смайлы"
+
+msgid "Simple"
+msgstr "Простые"
+
+msgid "Loading the smilies…"
+msgstr "Загружаем смайлы…"
+
+msgid "Could not load the smilies. Try again later."
+msgstr "Не удалось загрузить смайлы. Попробуйте позже."
+
+msgid "No smilies yet."
+msgstr "Смайлов пока нет."

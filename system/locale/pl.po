@@ -909,3 +909,48 @@ msgstr "Mężczyzna"
 
 msgid "Woman"
 msgstr "Kobieta"
+
+msgid "Animals"
+msgstr "Zwierzęta"
+
+msgid "Brawl, Weapons"
+msgstr "Bijatyka, Broń"
+
+msgid "Emotions"
+msgstr "Emotikony"
+
+msgid "Flowers"
+msgstr "Kwiaty"
+
+msgid "Food, Alcohol"
+msgstr "Jedzenie, Alkohol"
+
+msgid "Gestures"
+msgstr "Gesty"
+
+msgid "Holidays"
+msgstr "Wakacje"
+
+msgid "Love"
+msgstr "Miłość"
+
+msgid "Miscellaneous"
+msgstr "Różne"
+
+msgid "Music, Dancing"
+msgstr "Muzyka, Taniec"
+
+msgid "Sports"
+msgstr "Sport"
+
+msgid "Technology"
+msgstr "Technologia"
+
+msgid "My smilies"
+msgstr "Moje emotikony"
+
+msgid "For administration"
+msgstr "Dla administracji"
+
+msgid "Smilies"
+msgstr "Emotikonki"

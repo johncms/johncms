@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=2; plural=(n != 1);',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'Forum' => 'Форум',
       'New reply on the forum' => 'Форумда жаңа жауап',
@@ -68,7 +68,7 @@
       'Added' => 'Қосылды',
       'ERROR' => 'Қате',
       'Somewhere on the site' => 'Сайттың бір жерінде',
-      'Day' => 
+      'Day' =>
       array (
         0 => 'Күні',
         1 => 'Күндер',
@@ -140,6 +140,20 @@
       'Till cancel' => 'Бас тартуға дейін',
       'Man' => 'Ер адам',
       'Woman' => 'Әйел адам',
+      'Animals' => 'Жануарлар',
+      'Brawl, Weapons' => 'Төбелес, Қару-Жарақ',
+      'Emotions' => 'Эмоциялар',
+      'Flowers' => 'Гүлдер',
+      'Food, Alcohol' => 'Азық-Түлік, Алкоголь',
+      'Gestures' => 'Бұлғау',
+      'Holidays' => 'Мерекелер',
+      'Love' => 'Махаббат',
+      'Miscellaneous' => 'Әр түрлі',
+      'Music, Dancing' => 'Музыка, Би',
+      'Sports' => 'Спорт',
+      'Technology' => '«Технология»',
+      'For administration' => 'Әкімшілік',
+      'Smilies' => 'Смайлдар',
     ),
   ),
 );

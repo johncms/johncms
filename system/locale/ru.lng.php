@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'Forum' => 'Форум',
       'New reply on the forum' => 'Новый ответ на форуме',
@@ -70,7 +70,7 @@
       'Added' => 'Добавлено',
       'ERROR' => 'ОШИБКА',
       'Somewhere on the site' => 'Где-то на сайте',
-      'Day' => 
+      'Day' =>
       array (
         0 => 'день',
         1 => 'дня',
@@ -208,7 +208,7 @@ PHP должен работать с драйвером по умолчанию:
       'Open in admin panel' => 'Открыть в админ-панели',
       'Remember me' => 'Запомнить меня',
       'Too many attempts. Try again in %s.' => 'Слишком много попыток. Повторите через %s.',
-      '%d minute' => 
+      '%d minute' =>
       array (
         0 => '%d минуту',
         1 => '%d минуты',
@@ -486,7 +486,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'The comment was saved' => 'Комментарий сохранён',
       'Edit comment' => 'Изменить комментарий',
       'The comment was deleted' => 'Комментарий удалён',
-      '%d comment was deleted' => 
+      '%d comment was deleted' =>
       array (
         0 => 'Удалён %d комментарий',
         1 => 'Удалено %d комментария',
@@ -497,7 +497,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Unknown author' => 'Неизвестный автор',
       'Edited by %s, %s' => 'Изменил %s, %s',
       'Delete this comment?' => 'Удалить этот комментарий?',
-      'Delete %d comment of %s here?' => 
+      'Delete %d comment of %s here?' =>
       array (
         0 => 'Удалить все %d комментарий %s здесь?',
         1 => 'Удалить все %d комментария %s здесь?',
@@ -505,7 +505,7 @@ The number is shown so that support for the old scheme is not removed while it i
         3 => 'Удалить все %d комментариев %s здесь?',
       ),
       'All of the author' => 'Все автора',
-      '%d comment' => 
+      '%d comment' =>
       array (
         0 => '%d комментарий',
         1 => '%d комментария',
@@ -540,13 +540,32 @@ The number is shown so that support for the old scheme is not removed while it i
       'You were mentioned' => 'Вас упомянули',
       '<b>%s</b> mentioned you: %s' => '<b>%s</b> упомянул(а) вас: %s',
       'Mention people without the hourly limit and the account age limit' => 'Упоминать пользователей без часового лимита и ограничения для новых аккаунтов',
-      'You can mention at most %d user in one message.' => 
+      'You can mention at most %d user in one message.' =>
       array (
         0 => 'В одном сообщении можно упомянуть не больше %d пользователя.',
         1 => 'В одном сообщении можно упомянуть не больше %d пользователей.',
         2 => 'В одном сообщении можно упомянуть не больше %d пользователей.',
         3 => '',
       ),
+      'Animals' => 'Животные',
+      'Brawl, Weapons' => 'Драки, Оружие',
+      'Emotions' => 'Эмоции',
+      'Flowers' => 'Цветы',
+      'Food, Alcohol' => 'Еда, алкоголь',
+      'Gestures' => 'Жесты',
+      'Holidays' => 'Праздники',
+      'Love' => 'Любовь',
+      'Miscellaneous' => 'Разное',
+      'Music, Dancing' => 'Музыка, танцы',
+      'Sports' => 'Спорт',
+      'Technology' => 'Техника',
+      'My smilies' => 'Мои смайлы',
+      'For administration' => 'Для администрации',
+      'Smilies' => 'Смайлы',
+      'Simple' => 'Простые',
+      'Loading the smilies…' => 'Загружаем смайлы…',
+      'Could not load the smilies. Try again later.' => 'Не удалось загрузить смайлы. Попробуйте позже.',
+      'No smilies yet.' => 'Смайлов пока нет.',
     ),
   ),
 );

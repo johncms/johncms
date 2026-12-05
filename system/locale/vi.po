@@ -909,3 +909,48 @@ msgstr "Hot Boy"
 
 msgid "Woman"
 msgstr "Hot Girl"
+
+msgid "Animals"
+msgstr "Động vật"
+
+msgid "Brawl, Weapons"
+msgstr "Cuộc Ẩu Đả, Vũ Khí"
+
+msgid "Emotions"
+msgstr "Cảm xúc"
+
+msgid "Flowers"
+msgstr "Hoa"
+
+msgid "Food, Alcohol"
+msgstr "Thức Ăn, Rượu"
+
+msgid "Gestures"
+msgstr "Cử chỉ"
+
+msgid "Holidays"
+msgstr "Ngày nghỉ"
+
+msgid "Love"
+msgstr "Tình yêu"
+
+msgid "Miscellaneous"
+msgstr "Linh tinh"
+
+msgid "Music, Dancing"
+msgstr "Âm nhạc, khiêu vũ"
+
+msgid "Sports"
+msgstr "Thể thao"
+
+msgid "Technology"
+msgstr "Công nghệ"
+
+msgid "My smilies"
+msgstr "Biểu tượng mặt cười của tôi"
+
+msgid "For administration"
+msgstr "Dành Cho Quản Lý"
+
+msgid "Smilies"
+msgstr "Biểu tượng mặt cười"

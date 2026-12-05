@@ -21,8 +21,10 @@ final class SmiliesMap
 {
     public const string CACHE_FILE = 'smilies-list.cache';
 
+    /** The folder of the pictures from the root of the site. */
+    public const string URL = 'assets/emoticons/';
+
     private const int FORMAT = 2;
-    private const string URL = 'assets/emoticons/';
 
     /** @var array{usr: array<string, string>, adm: array<string, string>}|null */
     private ?array $map = null;

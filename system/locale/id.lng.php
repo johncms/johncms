@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=1; plural=0;',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'New reply on the forum' => 'Baru membalas di forum',
       'New vote in karma' => 'Suara baru di karma',
@@ -107,6 +107,21 @@
       'Till cancel' => 'Sampai membatalkan',
       'Man' => 'Pria',
       'Woman' => 'Wanita',
+      'Animals' => 'Binatang',
+      'Brawl, Weapons' => 'Perkelahian, Senjata',
+      'Emotions' => 'Emosi',
+      'Flowers' => 'Bunga',
+      'Food, Alcohol' => 'Makanan, Alkohol',
+      'Gestures' => 'Gerakan',
+      'Holidays' => 'Liburan',
+      'Love' => 'Cinta',
+      'Miscellaneous' => 'Lainnya',
+      'Music, Dancing' => 'Musik, Tari',
+      'Sports' => 'Olahraga',
+      'Technology' => 'Teknologi',
+      'My smilies' => 'Smile saya',
+      'For administration' => 'Untuk admin',
+      'Smilies' => 'Smile',
     ),
   ),
 );

@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'Forum' => 'Форум',
       'New reply on the forum' => 'Нова відповідь на форумі',
@@ -68,7 +68,7 @@
       'Added' => 'Додано',
       'ERROR' => 'Помилка',
       'Somewhere on the site' => 'Десь на сайті',
-      'Day' => 
+      'Day' =>
       array (
         0 => 'День',
         1 => 'Дні',
@@ -192,7 +192,7 @@ PHP повинен працювати з драйвером за замовчу�
       'Edited' => 'Відредаговано',
       'Remember me' => 'Запам\'ятати мене',
       'Too many attempts. Try again in %s.' => 'Забагато спроб. Повторіть через %s.',
-      '%d minute' => 
+      '%d minute' =>
       array (
         0 => '%d хвилину',
         1 => '%d хвилини',
@@ -222,6 +222,21 @@ The number is shown so that support for the old scheme is not removed while it i
       'Till cancel' => 'До відміни',
       'Man' => 'Чоловік',
       'Woman' => 'Жінка',
+      'Animals' => 'Тварини',
+      'Brawl, Weapons' => 'Бійки, Зброя',
+      'Emotions' => 'Емоції',
+      'Flowers' => 'Квіти',
+      'Food, Alcohol' => 'Їжа, Алкоголь',
+      'Gestures' => 'Жести',
+      'Holidays' => 'Свята',
+      'Love' => 'Кохання',
+      'Miscellaneous' => 'Різне',
+      'Music, Dancing' => 'Музика, Танці',
+      'Sports' => 'Спорт',
+      'Technology' => 'Технології',
+      'My smilies' => 'Мої смайли',
+      'For administration' => 'Для адміністрації',
+      'Smilies' => 'Смайли',
     ),
   ),
 );

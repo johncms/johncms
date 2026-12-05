@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=4; plural=(n%10==1 && (n%100>19 || n%100<11) ? 0 : (n%10>=2 && n%10<=9) && (n%100>19 || n%100<11) ? 1 : n%1!=0 ? 2: 3);',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'Forum' => 'Forumas',
       'New reply on the forum' => 'Naujas atsakyti forume',
@@ -65,7 +65,7 @@
       'Added' => 'Pridėta',
       'ERROR' => 'KLAIDA',
       'Somewhere on the site' => 'Kažkur apie svetainę',
-      'Day' => 
+      'Day' =>
       array (
         0 => 'Dieną',
         1 => 'Dienos',
@@ -119,6 +119,21 @@
       'Till cancel' => 'Iki atšaukimo',
       'Man' => 'Vyras',
       'Woman' => 'Moteris',
+      'Animals' => 'Gyvūnai',
+      'Brawl, Weapons' => 'Kova, ginklai',
+      'Emotions' => 'Emocijos',
+      'Flowers' => 'Gėlės',
+      'Food, Alcohol' => 'Maistas, Alkoholis',
+      'Gestures' => 'Gestai',
+      'Holidays' => 'Atostogos',
+      'Love' => 'Meilė',
+      'Miscellaneous' => 'Kiti',
+      'Music, Dancing' => 'Muzika, Šokiai',
+      'Sports' => 'Sportas',
+      'Technology' => 'Technologijos',
+      'My smilies' => 'Mano šypsenėlės',
+      'For administration' => 'Administracijai',
+      'Smilies' => 'Šypsenėlės',
     ),
   ),
 );

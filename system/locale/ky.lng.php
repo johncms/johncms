@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=2; plural=(n != 1);',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'Forum' => 'Форум',
       'New reply on the forum' => 'Форумда жаңы жооп',
@@ -69,7 +69,7 @@
       'Added' => 'Кошулду',
       'ERROR' => 'КАТА',
       'Somewhere on the site' => 'Сайттын бир жеринде',
-      'Day' => 
+      'Day' =>
       array (
         0 => 'Күн',
         1 => 'Күнү',
@@ -206,6 +206,21 @@ PHP демейки драйвер менен иштеши керек: <a href="h
       'Till cancel' => 'Жок кылынганга чейин',
       'Man' => 'Эркек',
       'Woman' => 'Аял',
+      'Animals' => 'Жаныбарлар',
+      'Brawl, Weapons' => 'Уруш, курал-жарактар',
+      'Emotions' => 'Сезимдер',
+      'Flowers' => 'Гүлдөр',
+      'Food, Alcohol' => 'Тамак-аш, ичимдик',
+      'Gestures' => 'Кыймыл - аракет, ымдоо,  белги берүү',
+      'Holidays' => 'Майрамдар',
+      'Love' => 'Сүйүү',
+      'Miscellaneous' => 'Ар түрдүү',
+      'Music, Dancing' => 'Ыр, бий',
+      'Sports' => 'Спорт',
+      'Technology' => 'Техника',
+      'My smilies' => 'Менин смайлдарым',
+      'For administration' => 'Администратор үчүн',
+      'Smilies' => 'Смайлдар',
     ),
   ),
 );

@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=2; plural=(n > 1);',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'New reply on the forum' => 'Forumda yangi javob',
       '<a href="%s">User <b>%s</b> responded to your message in the topic %s</a>' => '<a href="%s">Foydalanuvchi <b>%s</b> %s mavzusidagi xabaringizga javob berdi</a>',
@@ -66,7 +66,7 @@
       'Added' => 'Qo\'shildi',
       'ERROR' => 'XATOLIK',
       'Somewhere on the site' => 'Saytning biron bir joyida',
-      'Day' => 
+      'Day' =>
       array (
         0 => 'Kun',
         1 => 'Kunlar',
@@ -160,6 +160,21 @@ PHP standart drayver bilan ishlashi kerak: <a href="https://www.php.net/manual/e
       'Till cancel' => 'Bekor qilishgacha',
       'Man' => 'Erkak',
       'Woman' => 'Ayol',
+      'Animals' => 'Hayvonlar',
+      'Brawl, Weapons' => 'Urush, Qurol',
+      'Emotions' => 'His-tuyg\'ular',
+      'Flowers' => 'Gullar',
+      'Food, Alcohol' => 'Oziq-Ovqat, Spirtli Ichimliklar',
+      'Gestures' => 'Imo-ishoralar',
+      'Holidays' => 'Bayramona',
+      'Love' => 'Sevgi',
+      'Miscellaneous' => 'Turli xil',
+      'Music, Dancing' => 'Musiqa, Raqs',
+      'Sports' => 'Sport',
+      'Technology' => 'Texnologiya',
+      'My smilies' => 'Mening kulgichlarim',
+      'For administration' => 'Ma\'muriyati uchun',
+      'Smilies' => 'Kulgichlar',
     ),
   ),
 );

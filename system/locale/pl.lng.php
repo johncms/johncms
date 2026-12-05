@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'New reply on the forum' => 'Nowa odpowiedź na forum',
       'New vote in karma' => 'Nowy głos w karmie',
@@ -63,7 +63,7 @@
       'Added' => 'Dodano',
       'ERROR' => 'BŁĄD',
       'Somewhere on the site' => 'Gdzieś na stronie',
-      'Day' => 
+      'Day' =>
       array (
         0 => 'Dzień',
         1 => 'Dni',
@@ -153,6 +153,21 @@ PHP powinien pracować z domyślnym sterownikiem: <a href="https://www.php.net/m
       'Till cancel' => 'Do odwołania',
       'Man' => 'Mężczyzna',
       'Woman' => 'Kobieta',
+      'Animals' => 'Zwierzęta',
+      'Brawl, Weapons' => 'Bijatyka, Broń',
+      'Emotions' => 'Emotikony',
+      'Flowers' => 'Kwiaty',
+      'Food, Alcohol' => 'Jedzenie, Alkohol',
+      'Gestures' => 'Gesty',
+      'Holidays' => 'Wakacje',
+      'Love' => 'Miłość',
+      'Miscellaneous' => 'Różne',
+      'Music, Dancing' => 'Muzyka, Taniec',
+      'Sports' => 'Sport',
+      'Technology' => 'Technologia',
+      'My smilies' => 'Moje emotikony',
+      'For administration' => 'Dla administracji',
+      'Smilies' => 'Emotikonki',
     ),
   ),
 );

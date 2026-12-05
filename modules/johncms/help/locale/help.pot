@@ -149,54 +149,6 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:113
-msgid "Animals"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:114
-msgid "Brawl, Weapons"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:115
-msgid "Emotions"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:116
-msgid "Flowers"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:117
-msgid "Food, Alcohol"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:118
-msgid "Gestures"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:119
-msgid "Holidays"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:120
-msgid "Love"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:121
-msgid "Miscellaneous"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:122
-msgid "Music, Dancing"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:123
-msgid "Sports"
-msgstr ""
-
-#: modules/johncms/help/src/Application/UseCases/GetUserSmiliesUseCase.php:124
-msgid "Technology"
-msgstr ""
-
 #: modules/johncms/help/templates/public/avatar-list.twig:26
 #: modules/johncms/help/templates/public/catalog.twig:54
 #: modules/johncms/help/templates/public/smilies-list.twig:29

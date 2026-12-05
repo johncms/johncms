@@ -8,6 +8,7 @@ import 'ckeditor5/ckeditor5.css';
 import '../../scss/editor.scss';
 import { csrfHeaders } from '../csrf';
 import { mentionConfig, PlainMentions } from './mentions';
+import { Smilies, smiliesConfig } from './smilies';
 
 const translations = import.meta.glob([
   '/node_modules/ckeditor5/dist/translations/*.js',
@@ -15,7 +16,8 @@ const translations = import.meta.glob([
 ]);
 
 /** The public editor: what visitors write with in posts, comments and articles. */
-export async function createEditor(textarea, { language, uploadUrl, mentionsUrl, toolbar = 'full' }) {
+export async function createEditor(textarea, dataset) {
+  const { language, uploadUrl, mentionsUrl, smiliesUrl, toolbar = 'full' } = dataset;
   const locale = language.replaceAll('_', '-').toLowerCase();
   const translation = translations[`/node_modules/ckeditor5/dist/translations/${locale}.js`]
     ?? translations[`/node_modules/ckeditor5/dist/translations/${locale.split('-')[0]}.js`];
@@ -33,6 +35,10 @@ export async function createEditor(textarea, { language, uploadUrl, mentionsUrl,
   if (mentionsUrl) {
     plugins.push(Mention, PlainMentions);
   }
+  if (smiliesUrl) {
+    plugins.push(Smilies);
+  }
+  const smilies = smiliesUrl ? ['smilies'] : [];
 
   return ClassicEditor.create({
     attachTo: textarea,
@@ -43,9 +49,9 @@ export async function createEditor(textarea, { language, uploadUrl, mentionsUrl,
     translations: dictionary ? [dictionary] : [],
     toolbar: {
       items: toolbar === 'compact'
-        ? ['bold', 'italic', 'link', 'bulletedList', 'numberedList', 'blockQuote', 'codeBlock']
+        ? ['bold', 'italic', ...smilies, 'link', 'bulletedList', 'numberedList', 'blockQuote', 'codeBlock']
         : [
-          'heading', '|', 'bold', 'italic', 'link', 'fontColor', 'bulletedList', 'numberedList',
+          'heading', '|', 'bold', 'italic', ...smilies, 'link', 'fontColor', 'bulletedList', 'numberedList',
           'removeFormat', '|', 'codeBlock', ...(uploadUrl ? ['insertImage'] : []),
           'blockQuote', 'insertTable', 'mediaEmbed', 'undo', 'redo',
         ],
@@ -76,5 +82,6 @@ export async function createEditor(textarea, { language, uploadUrl, mentionsUrl,
     },
     ...(uploadUrl ? { simpleUpload: { uploadUrl, headers: csrfHeaders() } } : {}),
     ...(mentionsUrl ? { mention: mentionConfig(mentionsUrl) } : {}),
+    ...(smiliesUrl ? { siteSmilies: smiliesConfig(dataset) } : {}),
   });
 }

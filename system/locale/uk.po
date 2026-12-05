@@ -938,3 +938,48 @@ msgstr "Чоловік"
 
 msgid "Woman"
 msgstr "Жінка"
+
+msgid "Animals"
+msgstr "Тварини"
+
+msgid "Brawl, Weapons"
+msgstr "Бійки, Зброя"
+
+msgid "Emotions"
+msgstr "Емоції"
+
+msgid "Flowers"
+msgstr "Квіти"
+
+msgid "Food, Alcohol"
+msgstr "Їжа, Алкоголь"
+
+msgid "Gestures"
+msgstr "Жести"
+
+msgid "Holidays"
+msgstr "Свята"
+
+msgid "Love"
+msgstr "Кохання"
+
+msgid "Miscellaneous"
+msgstr "Різне"
+
+msgid "Music, Dancing"
+msgstr "Музика, Танці"
+
+msgid "Sports"
+msgstr "Спорт"
+
+msgid "Technology"
+msgstr "Технології"
+
+msgid "My smilies"
+msgstr "Мої смайли"
+
+msgid "For administration"
+msgstr "Для адміністрації"
+
+msgid "Smilies"
+msgstr "Смайли"

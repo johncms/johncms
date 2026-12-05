@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Help\Application\UseCases;
 
 use Johncms\Auth\CurrentUser;
+use Johncms\Smilies\SmileyCategories;
 use Johncms\Utils\Transliterator;
 
 final readonly class GetUserSmiliesUseCase
@@ -15,6 +16,7 @@ final readonly class GetUserSmiliesUseCase
 
     public function __construct(
         private CurrentUser $currentUser,
+        private SmileyCategories $categories,
     ) {
     }
 
@@ -27,7 +29,7 @@ final readonly class GetUserSmiliesUseCase
 
     public function categoryTitle(string $cat): string
     {
-        return $this->categories()[$cat] ?? ucfirst($cat);
+        return $this->categories->title($cat);
     }
 
     /**
@@ -102,26 +104,5 @@ final readonly class GetUserSmiliesUseCase
     private function userSmilies(): array
     {
         return is_array($this->currentUser->user()->smileys) ? array_values($this->currentUser->user()->smileys) : [];
-    }
-
-    /**
-     * @return array<string, string>
-     */
-    private function categories(): array
-    {
-        return [
-            'animals'       => __('Animals'),
-            'brawl_weapons' => __('Brawl, Weapons'),
-            'emotions'      => __('Emotions'),
-            'flowers'       => __('Flowers'),
-            'food_alcohol'  => __('Food, Alcohol'),
-            'gestures'      => __('Gestures'),
-            'holidays'      => __('Holidays'),
-            'love'          => __('Love'),
-            'misc'          => __('Miscellaneous'),
-            'music'         => __('Music, Dancing'),
-            'sports'        => __('Sports'),
-            'technology'    => __('Technology'),
-        ];
     }
 }

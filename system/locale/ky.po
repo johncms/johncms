@@ -918,3 +918,48 @@ msgstr "Эркек"
 
 msgid "Woman"
 msgstr "Аял"
+
+msgid "Animals"
+msgstr "Жаныбарлар"
+
+msgid "Brawl, Weapons"
+msgstr "Уруш, курал-жарактар"
+
+msgid "Emotions"
+msgstr "Сезимдер"
+
+msgid "Flowers"
+msgstr "Гүлдөр"
+
+msgid "Food, Alcohol"
+msgstr "Тамак-аш, ичимдик"
+
+msgid "Gestures"
+msgstr "Кыймыл - аракет, ымдоо,  белги берүү"
+
+msgid "Holidays"
+msgstr "Майрамдар"
+
+msgid "Love"
+msgstr "Сүйүү"
+
+msgid "Miscellaneous"
+msgstr "Ар түрдүү"
+
+msgid "Music, Dancing"
+msgstr "Ыр, бий"
+
+msgid "Sports"
+msgstr "Спорт"
+
+msgid "Technology"
+msgstr "Техника"
+
+msgid "My smilies"
+msgstr "Менин смайлдарым"
+
+msgid "For administration"
+msgstr "Администратор үчүн"
+
+msgid "Smilies"
+msgstr "Смайлдар"

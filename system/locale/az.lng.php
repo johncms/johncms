@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=2; plural=(n != 1);',
-  'messages' => 
+  'messages' =>
   array (
-    '' => 
+    '' =>
     array (
       'New reply on the forum' => 'Yeni cavab forumda',
       '<a href="%s">User <b>%s</b> responded to your message in the topic %s</a>' => 'İstifadəçi <a href="%s"> <b>%s</b> cavab mesaj mövzu %s</a>',
@@ -66,7 +66,7 @@
       'Added' => 'Əlavə edildi',
       'ERROR' => 'Səhv',
       'Somewhere on the site' => 'Haradasa saytında',
-      'Day' => 
+      'Day' =>
       array (
         0 => 'Gün',
         1 => 'Gün',
@@ -170,6 +170,21 @@
       'Till cancel' => 'Ləğv qədər',
       'Man' => 'Kişi',
       'Woman' => 'Qadın',
+      'Animals' => 'Heyvanlar',
+      'Brawl, Weapons' => 'Döyüş, Silah,',
+      'Emotions' => 'Emosiyalar',
+      'Flowers' => 'Güllər',
+      'Food, Alcohol' => 'Qida, Alkoqol',
+      'Gestures' => 'Hərəkətlər',
+      'Holidays' => 'Bayramlar',
+      'Love' => 'Sevgi',
+      'Miscellaneous' => 'Müxtəlif',
+      'Music, Dancing' => 'Musiqi, Rəqslər',
+      'Sports' => 'İdman',
+      'Technology' => '"Texnologiya"',
+      'My smilies' => 'Smayllarım',
+      'For administration' => 'Adminstrasiya üçün',
+      'Smilies' => 'Smayllar',
     ),
   ),
 );

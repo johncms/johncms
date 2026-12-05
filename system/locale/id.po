@@ -908,3 +908,48 @@ msgstr "Pria"
 
 msgid "Woman"
 msgstr "Wanita"
+
+msgid "Animals"
+msgstr "Binatang"
+
+msgid "Brawl, Weapons"
+msgstr "Perkelahian, Senjata"
+
+msgid "Emotions"
+msgstr "Emosi"
+
+msgid "Flowers"
+msgstr "Bunga"
+
+msgid "Food, Alcohol"
+msgstr "Makanan, Alkohol"
+
+msgid "Gestures"
+msgstr "Gerakan"
+
+msgid "Holidays"
+msgstr "Liburan"
+
+msgid "Love"
+msgstr "Cinta"
+
+msgid "Miscellaneous"
+msgstr "Lainnya"
+
+msgid "Music, Dancing"
+msgstr "Musik, Tari"
+
+msgid "Sports"
+msgstr "Olahraga"
+
+msgid "Technology"
+msgstr "Teknologi"
+
+msgid "My smilies"
+msgstr "Smile saya"
+
+msgid "For administration"
+msgstr "Untuk admin"
+
+msgid "Smilies"
+msgstr "Smile"

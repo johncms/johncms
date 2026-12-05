@@ -908,3 +908,48 @@ msgstr "Kişi"
 
 msgid "Woman"
 msgstr "Qadın"
+
+msgid "Animals"
+msgstr "Heyvanlar"
+
+msgid "Brawl, Weapons"
+msgstr "Döyüş, Silah,"
+
+msgid "Emotions"
+msgstr "Emosiyalar"
+
+msgid "Flowers"
+msgstr "Güllər"
+
+msgid "Food, Alcohol"
+msgstr "Qida, Alkoqol"
+
+msgid "Gestures"
+msgstr "Hərəkətlər"
+
+msgid "Holidays"
+msgstr "Bayramlar"
+
+msgid "Love"
+msgstr "Sevgi"
+
+msgid "Miscellaneous"
+msgstr "Müxtəlif"
+
+msgid "Music, Dancing"
+msgstr "Musiqi, Rəqslər"
+
+msgid "Sports"
+msgstr "İdman"
+
+msgid "Technology"
+msgstr "\"Texnologiya\""
+
+msgid "My smilies"
+msgstr "Smayllarım"
+
+msgid "For administration"
+msgstr "Adminstrasiya üçün"
+
+msgid "Smilies"
+msgstr "Smayllar"

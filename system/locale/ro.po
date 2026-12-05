@@ -908,3 +908,48 @@ msgstr "Barbat"
 
 msgid "Woman"
 msgstr "Femeie"
+
+msgid "Animals"
+msgstr "Animale"
+
+msgid "Brawl, Weapons"
+msgstr "Arme"
+
+msgid "Emotions"
+msgstr "Emotii"
+
+msgid "Flowers"
+msgstr "Flori"
+
+msgid "Food, Alcohol"
+msgstr "Mancare, Alcool"
+
+msgid "Gestures"
+msgstr "Gesturi"
+
+msgid "Holidays"
+msgstr "Sarbatori"
+
+msgid "Love"
+msgstr "Dragoste"
+
+msgid "Miscellaneous"
+msgstr "Diverse"
+
+msgid "Music, Dancing"
+msgstr "Muzica, Dans"
+
+msgid "Sports"
+msgstr "Sporturi"
+
+msgid "Technology"
+msgstr "Tehnologie"
+
+msgid "My smilies"
+msgstr "Emoticoanele mele"
+
+msgid "For administration"
+msgstr "Pentru administratie"
+
+msgid "Smilies"
+msgstr "Emoticoane"

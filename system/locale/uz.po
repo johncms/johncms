@@ -910,3 +910,48 @@ msgstr "Erkak"
 
 msgid "Woman"
 msgstr "Ayol"
+
+msgid "Animals"
+msgstr "Hayvonlar"
+
+msgid "Brawl, Weapons"
+msgstr "Urush, Qurol"
+
+msgid "Emotions"
+msgstr "His-tuyg'ular"
+
+msgid "Flowers"
+msgstr "Gullar"
+
+msgid "Food, Alcohol"
+msgstr "Oziq-Ovqat, Spirtli Ichimliklar"
+
+msgid "Gestures"
+msgstr "Imo-ishoralar"
+
+msgid "Holidays"
+msgstr "Bayramona"
+
+msgid "Love"
+msgstr "Sevgi"
+
+msgid "Miscellaneous"
+msgstr "Turli xil"
+
+msgid "Music, Dancing"
+msgstr "Musiqa, Raqs"
+
+msgid "Sports"
+msgstr "Sport"
+
+msgid "Technology"
+msgstr "Texnologiya"
+
+msgid "My smilies"
+msgstr "Mening kulgichlarim"
+
+msgid "For administration"
+msgstr "Ma'muriyati uchun"
+
+msgid "Smilies"
+msgstr "Kulgichlar"
