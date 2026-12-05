@@ -117,6 +117,8 @@
 .site-reactions-preview {
   display: grid;
   flex-shrink: 0;
+  // One track the size of the frame: an auto track would leave the percentages below nothing to resolve against.
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   place-items: center;
   inline-size: 6rem;
   block-size: 6rem;
@@ -159,6 +161,7 @@
 
   &__item {
     display: grid;
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr);
     place-items: center;
     inline-size: 2.5rem;
     block-size: 2.5rem;
