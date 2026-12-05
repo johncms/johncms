@@ -38,7 +38,9 @@
                     </span>
                 </div>
                 <h2>{{ user.imname ?: user.name }}</h2>
-                <div class="site-profile__handle">@{{ user.name }} <span aria-hidden="true">·</span> ID {{ user.id }}</div>
+                <div class="site-profile__handle">
+                    {% if user.name_lat %}@{{ user.name_lat }} <span aria-hidden="true">·</span> {% endif %}ID {{ user.id }}
+                </div>
                 {% if user.rights_name %}
                     <div class="mt-2"><span class="badge counter-badge rounded-pill">{{ user.rights_name }}</span></div>
                 {% endif %}

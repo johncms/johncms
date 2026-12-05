@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Profile;
 
+use Dom\HTMLDocument;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\FunctionalUserFactory;
@@ -24,13 +25,16 @@ final class GuestAccessTest extends FunctionalTestCase
         self::assertStringContainsString('href="/login/"', (string) $response->getContent());
     }
 
-    public function testAMemberOpensTheProfile(): void
+    public function testAMemberOpensTheProfileAndSeesTheMentionLogin(): void
     {
-        $owner = FunctionalUserFactory::create();
+        $owner = FunctionalUserFactory::create(['name' => 'Симба', 'name_lat' => 'simba']);
 
         $response = $this->handleRequest('/profile/' . $owner->id, cookies: $this->actingAs(FunctionalUserFactory::create()));
 
         self::assertSame(Response::HTTP_OK, $response->getStatusCode());
+        $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+        self::assertSame('Симба', $page->querySelector('.site-profile__identity h2')?->textContent);
+        self::assertSame('@simba · ID ' . $owner->id, trim($page->querySelector('.site-profile__handle')->textContent ?? ''));
     }
 
     public function testASignedInVisitorIsNotOfferedToSignInOnARefusal(): void
