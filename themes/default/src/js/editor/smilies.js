@@ -1,10 +1,11 @@
 import { Plugin, View, createDropdown, IconEmoji } from 'ckeditor5';
+import { SmileyEditing } from './smiley-editing';
 
 /**
  * The smilies of the editor: a button of the toolbar opens a panel of pictures, set by set, and a
- * click puts the code of the smiley at the caret; after ":" the editor suggests the smilies whose
- * code starts with what was typed. The text keeps the plain code: the server draws the picture
- * when it shows the text, so nothing the editor adds is stored.
+ * click puts the smiley at the caret; after ":" the editor suggests the smilies whose code starts
+ * with what was typed. The editor shows the pictures, the text keeps the plain codes (see
+ * smiley-editing.js).
  *
  * The sets are asked for as soon as the editor is made, once for every editor of the page. The
  * address carries the version of the list, so the browser answers from its cache until the list
@@ -141,7 +142,7 @@ class SmileyPanelView extends View {
     button.className = 'site-smilies__item';
     button.title = smiley.code;
     button.setAttribute('aria-label', smiley.code);
-    button.addEventListener('click', () => this.onPick(smiley.code));
+    button.addEventListener('click', () => this.onPick(smiley));
 
     const picture = document.createElement('img');
     picture.src = smiley.url;
@@ -196,12 +197,21 @@ export class Smilies extends Plugin {
     return 'SiteSmilies';
   }
 
+  static get requires() {
+    return [SmileyEditing];
+  }
+
   init() {
     const editor = this.editor;
     const config = editor.config.get('siteSmilies');
     const load = () => loadSets(config.url);
-    // Asked at once: from the cache of the browser it is there before anyone opens the panel.
-    load().catch(() => {});
+    // Asked at once: the codes of the text become pictures as soon as it is there, and from the
+    // cache of the browser it is there before the editor is drawn.
+    load()
+      .then(sets => {
+        if (editor.state !== 'destroyed') editor.plugins.get(SmileyEditing).setSets(sets);
+      })
+      .catch(() => {});
 
     editor.ui.componentFactory.add('smilies', locale => {
       const dropdown = createDropdown(locale);
@@ -211,7 +221,7 @@ export class Smilies extends Plugin {
 
       const panel = new SmileyPanelView(locale, {
         label: config.label,
-        onPick: code => this.insert(code),
+        onPick: smiley => editor.execute('insertSmiley', { code: smiley.code, src: smiley.url }),
       });
       dropdown.panelView.children.add(panel);
 
@@ -259,20 +269,6 @@ export class Smilies extends Plugin {
       });
 
       return dropdown;
-    });
-  }
-
-  /**
-   * Puts the code at the caret, in place of the selected text if any. A space keeps it apart from
-   * the text around it: `:D` right after a colon, or with letters after it, reads as another code.
-   */
-  insert(code) {
-    const model = this.editor.model;
-    model.change(writer => {
-      const selection = model.document.selection;
-      const before = selection.getFirstPosition().nodeBefore;
-      const separated = !before?.is('$text') || /\s$/.test(before.data);
-      model.insertContent(writer.createText(`${separated ? '' : ' '}${code} `), selection);
     });
   }
 }
@@ -346,8 +342,8 @@ export function smileyFeed(url) {
 }
 
 /**
- * A smiley picked from the suggestions goes in as the plain code, the way the panel puts it: the
- * command of the Mention plugin would mark it as a mention.
+ * A smiley picked from the suggestions goes in the way the panel puts it: the command of the
+ * Mention plugin would insert the code as the text of a mention.
  */
 export class PlainSmileySuggestions extends Plugin {
   static get pluginName() {
@@ -360,10 +356,7 @@ export class PlainSmileySuggestions extends Plugin {
     this.listenTo(editor.commands.get('mention'), 'execute', (event, [options]) => {
       if (options.marker !== ':') return;
       event.stop();
-      const model = editor.model;
-      model.change(writer => {
-        model.insertContent(writer.createText(`${options.text} `), options.range ?? model.document.selection.getFirstRange());
-      });
+      editor.execute('insertSmiley', { code: options.text, src: options.mention.url, range: options.range });
     }, { priority: 'high' });
   }
 }
