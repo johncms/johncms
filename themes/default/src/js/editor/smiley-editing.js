@@ -12,6 +12,9 @@ import { Command, Plugin, UpcastWriter, Widget, toWidget, viewToModelPositionOut
  *
  * The codes are known once the list of the smilies is loaded; a text that came in before that is
  * gone through again when it is, outside the history of the undo.
+ *
+ * A code typed by hand becomes a smiley when the word ends, with a space or a new line, the way
+ * the editor turns "**" into bold: the undo right after brings the code back as text.
  */
 
 const MODEL = 'smiley';
@@ -118,6 +121,7 @@ export class SmileyEditing extends Plugin {
     this.wrapDataProcessor();
 
     editor.commands.add('insertSmiley', new InsertSmileyCommand(editor));
+    this.convertTyped();
     editor.editing.mapper.on(
       'viewToModelPosition',
       viewToModelPositionOutsideModelElement(editor.model, element => element.hasClass('site-smiley')),
@@ -233,34 +237,87 @@ export class SmileyEditing extends Plugin {
   /** The codes already in the model become smilies; not a step the author can undo. */
   convertModel() {
     const model = this.editor.model;
-    const root = model.document.getRoot();
-    const texts = [];
-    for (const { item } of model.createRangeIn(root)) {
-      if (item.is('$textProxy') && !item.getAncestors().some(node => node.is('element', 'codeBlock'))) {
-        texts.push(item.textNode);
-      }
+    const texts = new Set();
+    for (const { item } of model.createRangeIn(model.document.getRoot())) {
+      if (item.is('$textProxy') && !inCodeBlock(item)) texts.add(item.textNode);
     }
-    if (texts.length === 0) return;
+    if (texts.size === 0) return;
 
     model.enqueueChange({ isUndoable: false }, writer => {
-      for (const text of new Set(texts)) {
-        if (!text.parent) continue;
-        const matches = this.codes.find(text.data);
-        // From the end, so the offsets of the codes before stay true.
-        const start = text.startOffset;
-        const parent = text.parent;
-        // The formatting of the text goes with the code: bold text keeps a bold smiley.
-        const attributes = [...text.getAttributes()];
-        for (const { start: at, code, src } of matches.reverse()) {
-          const position = writer.createPositionAt(parent, start + at);
-          writer.remove(writer.createRange(position, position.getShiftedBy(code.length)));
-          const smiley = writer.createElement(MODEL, { code, src });
-          writer.insert(smiley, position);
-          for (const [key, value] of attributes) {
-            if (model.schema.checkAttribute(smiley, key)) writer.setAttribute(key, value, smiley);
-          }
-        }
+      for (const text of texts) {
+        if (text.parent) this.replaceCodes(writer, text, 0, text.data.length);
       }
     });
   }
+
+  /**
+   * Watches the typing: a space, or a new line, ends a word, and the codes of that word become
+   * smilies. Only the word: what the author typed long ago and left as text is not touched.
+   */
+  convertTyped() {
+    const editor = this.editor;
+    const model = editor.model;
+
+    this.listenTo(model.document, 'change:data', (_event, batch) => {
+      if (!batch.isTyping || !this.codes) return;
+      const position = model.document.selection.getFirstPosition();
+      if (!model.document.selection.isCollapsed || !position) return;
+      const text = textBefore(position);
+      if (!text || !/\s$/.test(text.node.data.slice(0, text.offset))) return;
+      model.enqueueChange(writer => this.replaceWord(writer, text.node, text.offset - 1));
+    });
+
+    // Before the line is split: the word in front of the caret is the one that ends.
+    for (const name of ['enter', 'shiftEnter']) {
+      const command = editor.commands.get(name);
+      if (!command) continue;
+      this.listenTo(command, 'execute', () => {
+        if (!this.codes || !model.document.selection.isCollapsed) return;
+        const text = textBefore(model.document.selection.getFirstPosition());
+        if (text) model.change(writer => this.replaceWord(writer, text.node, text.offset));
+      }, { priority: 'high' });
+    }
+  }
+
+  /** The codes of the word that ends at the offset of a text node. */
+  replaceWord(writer, node, end) {
+    const word = node.data.slice(0, end).match(/\S+$/);
+    if (word) this.replaceCodes(writer, node, end - word[0].length, end);
+  }
+
+  /**
+   * Replaces the codes found between two offsets of a text node with smilies, from the last one,
+   * so the offsets of those before stay true. The formatting of the text goes with them.
+   */
+  replaceCodes(writer, node, from, to) {
+    const schema = this.editor.model.schema;
+    const matches = this.codes.find(node.data.slice(from, to));
+    if (matches.length === 0) return;
+
+    const parent = node.parent;
+    const start = node.startOffset + from;
+    const attributes = [...node.getAttributes()];
+    for (const { start: at, code, src } of matches.reverse()) {
+      const position = writer.createPositionAt(parent, start + at);
+      writer.remove(writer.createRange(position, position.getShiftedBy(code.length)));
+      const smiley = writer.createElement(MODEL, { code, src });
+      writer.insert(smiley, position);
+      for (const [key, value] of attributes) {
+        if (schema.checkAttribute(smiley, key)) writer.setAttribute(key, value, smiley);
+      }
+    }
+  }
+}
+
+/** Whether a piece of text stands in a block of code, where the codes stay as they are. */
+function inCodeBlock(item) {
+  return item.getAncestors().some(node => node.is('element', 'codeBlock'));
+}
+
+/** The text node in front of a position and the offset of the position in it, if text is there. */
+function textBefore(position) {
+  const node = position.textNode ?? position.nodeBefore;
+  if (!node || !node.is('$text') || inCodeBlock(node)) return null;
+
+  return { node, offset: position.offset - node.startOffset };
 }
