@@ -262,6 +262,9 @@ What this asks of new code:
   its visitor online; one that reads by POST keeps polling visitors online forever.
 * **Send `X-Requested-With: XMLHttpRequest` from every `fetch()`** (axios does it by default).
   A browser without `Sec-Fetch-Dest` falls back to it, and the controllers ask it as well.
+* **A poll that has to be a POST** (it marks something read, it needs the CSRF token) tells the
+  server when the visitor did nothing in it, and the controller calls `$request->markPassive()`:
+  the poll then keeps nobody online. Reference: the `idle` field of the chat of `mail`.
 * **Do not register the visit anywhere else.** A controller of a script writing `place` itself
   undoes the rule; a request that must not count at all is a media route.
 

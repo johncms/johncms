@@ -212,8 +212,9 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
 
         // A request of the script of a page is no visit of another one. Looking something up (a
         // hover, a list of suggestions, polling) leaves the visitor alone; an action (a reaction,
-        // a message) keeps them online without moving them from the page they are on.
-        if (! $request->isMethodSafe()) {
+        // a message) keeps them online without moving them from the page they are on. A POST its
+        // controller found to be no action (a poll with nothing read) is a look-up as well.
+        if (! $request->isMethodSafe() && ! ($request instanceof Request && $request->isPassive())) {
             new UserStat(container: $this->container, activityOnly: true);
         }
     }

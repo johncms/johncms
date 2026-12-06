@@ -75,6 +75,12 @@ final readonly class ChatController
 
     public function updates(Request $request, int $id = 0): Response
     {
+        // The script polls on its own while the chat is open: a poll the reader did nothing in
+        // keeps nobody online.
+        if ($request->body('idle') === '1') {
+            $request->markPassive();
+        }
+
         if ($id > 0 && $request->body('read_latest') === '1') {
             $this->chat->markAllSeen($id);
         } elseif ($id > 0 && ($seen = filter_var($request->body('seen'), FILTER_VALIDATE_INT)) > 0) {

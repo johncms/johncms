@@ -221,11 +221,14 @@ async function poll() {
     try {
         const response = await fetch(url, {
             method: 'POST',
+            headers: {'X-Requested-With': 'XMLHttpRequest'},
             body: new URLSearchParams({
                 csrf_token: csrfToken,
                 cursor: jumping ? '' : cursor,
                 seen: String(seen),
                 read_latest: readLatest ? '1' : '',
+                // Nothing new read and nothing asked for: a poll of the timer alone.
+                idle: !jumping && !readLatest && seen <= lastSeen ? '1' : '',
             }),
             cache: 'no-store',
             signal: request.signal,
@@ -309,6 +312,7 @@ async function loadOlder() {
     try {
         const response = await fetch(url, {
             method: 'POST',
+            headers: {'X-Requested-With': 'XMLHttpRequest'},
             body: new URLSearchParams({csrf_token: csrfToken}),
             cache: 'no-store',
         });
@@ -513,7 +517,7 @@ if (composer) {
         try {
             const response = await fetch(editedId ? composer.dataset.editAction : composer.action, {
                 method: 'POST',
-                headers: {Accept: 'application/json'},
+                headers: {Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest'},
                 body: formData,
             });
             const result = await response.json();
@@ -572,7 +576,7 @@ async function change(action, data) {
     try {
         const response = await fetch(action, {
             method: 'POST',
-            headers: {Accept: 'application/json'},
+            headers: {Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest'},
             body: data,
         });
         const result = await response.json();
@@ -603,7 +607,7 @@ if (search) {
             const url = new URL(search.dataset.url, location.origin);
             url.searchParams.set('recipient', input.value.trim());
             try {
-                const response = await fetch(url, {signal: searchRequest.signal});
+                const response = await fetch(url, {headers: {'X-Requested-With': 'XMLHttpRequest'}, signal: searchRequest.signal});
                 if (response.ok) {
                     results.innerHTML = await response.text();
                     const address = new URL(location.href);

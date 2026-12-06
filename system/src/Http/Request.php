@@ -43,6 +43,23 @@ final class Request extends BaseRequest
      */
     private ?InputBag $payload = null;
 
+    /** The attribute saying the request is no activity of the visitor; see markPassive(). */
+    private const string PASSIVE_ATTRIBUTE = '_passive';
+
+    /**
+     * Says the request is no activity of the visitor: a script polling on its own, with nothing
+     * done by the visitor. "Who is online" leaves the visitor as they were.
+     */
+    public function markPassive(): void
+    {
+        $this->attributes->set(self::PASSIVE_ATTRIBUTE, true);
+    }
+
+    public function isPassive(): bool
+    {
+        return $this->attributes->getBoolean(self::PASSIVE_ATTRIBUTE);
+    }
+
     /** Read a string from the request body (form-encoded or JSON). */
     public function body(string $key, string $default = ''): string
     {

@@ -62,10 +62,23 @@ final class BackgroundRequestsTest extends FunctionalTestCase
         self::assertGreaterThan(time() - 60, $member->sestime, 'The session that was over starts again.');
     }
 
-    /** @param array<string, string> $server */
-    private function visit(string $uri, string $method, array $server): void
+    /** The chat polls on its own while it is open: a poll the reader did nothing in is no activity. */
+    public function testAnIdlePollOfTheChatKeepsNobodyOnline(): void
     {
-        $request = Request::create($uri, $method, [], $this->actingAs($this->member), [], $server);
+        $this->visit('/mail/updates', 'POST', ['HTTP_SEC_FETCH_DEST' => 'empty'], $this->withCsrfToken(['idle' => '1']));
+        self::assertLessThan(time() - 60, $this->fresh()->lastdate);
+
+        $this->visit('/mail/updates', 'POST', ['HTTP_SEC_FETCH_DEST' => 'empty'], $this->withCsrfToken());
+        self::assertGreaterThan(time() - 60, $this->fresh()->lastdate);
+    }
+
+    /**
+     * @param array<string, string> $server
+     * @param array<string, string> $parameters
+     */
+    private function visit(string $uri, string $method, array $server, array $parameters = []): void
+    {
+        $request = Request::create($uri, $method, $parameters, $this->actingAs($this->member), [], $server);
         $_SERVER['REQUEST_URI'] = $request->getRequestUri();
         $_GET = $request->query->all();
 
