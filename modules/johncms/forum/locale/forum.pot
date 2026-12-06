@@ -631,7 +631,7 @@ msgid "Message already exists"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
-#: modules/johncms/forum/templates/public/components/message.twig:125
+#: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"
 msgstr ""
 
@@ -650,8 +650,8 @@ msgstr ""
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:44
 #: modules/johncms/forum/templates/public/components/message.twig:91
 #: modules/johncms/forum/templates/public/components/message.twig:94
-#: modules/johncms/forum/templates/public/components/message.twig:142
-#: modules/johncms/forum/templates/public/components/message.twig:145
+#: modules/johncms/forum/templates/public/components/message.twig:151
+#: modules/johncms/forum/templates/public/components/message.twig:154
 #: modules/johncms/forum/templates/public/components/poll-form.twig:79
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:48
 #: modules/johncms/forum/templates/public/topic.twig:252
@@ -1457,15 +1457,15 @@ msgstr ""
 msgid "Quote"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:132
+#: modules/johncms/forum/templates/public/components/message.twig:141
 msgid "Restore"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:139
+#: modules/johncms/forum/templates/public/components/message.twig:148
 msgid "Do you really want to delete?"
 msgstr ""
 
-#: modules/johncms/forum/templates/public/components/message.twig:140
+#: modules/johncms/forum/templates/public/components/message.twig:149
 msgid "This is the last post of the topic: the topic is deleted with it."
 msgstr ""
 

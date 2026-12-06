@@ -1,0 +1,19 @@
+{# The menu of a post for those who manage it: its actions, then the technical data. Closes once an action is chosen. #}
+<div class="site-comment__actions">
+    <a class="btn btn-outline-secondary btn-xs" href="#">
+        {% include '@theme/components/icon.twig' with {name: 'message-square', size: 12} only %} {{ d__('system', 'Reply') }}
+    </a>
+    {% embed '@theme/components/post-menu.twig' with {
+        ip: '203.0.113.42',
+        user_agent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36',
+    } only %}
+        {% block items %}
+            <a class="site-popover__item" href="#">
+                {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %}<span>{{ d__('system', 'Edit') }}</span>
+            </a>
+            <button type="button" class="site-popover__item site-popover__item--danger">
+                {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %}<span>{{ d__('system', 'Delete') }}</span>
+            </button>
+        {% endblock %}
+    {% endembed %}
+</div>

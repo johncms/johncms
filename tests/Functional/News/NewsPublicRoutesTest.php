@@ -173,8 +173,8 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
         self::assertNull($rendered->querySelector('.site-meta'), 'Only moderators see the address.');
         self::assertNull($rendered->querySelector('form[action="/news/comments/' . $id . '/delete"]'), 'A guest cannot delete.');
         $moderated = HTMLDocument::createFromString((string) $this->handleRequest('/news/entry.html', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent(), LIBXML_NOERROR);
-        $meta = $moderated->querySelector('#comment-' . $comment . ' details.site-meta[data-hover-popover]');
-        self::assertNotNull($meta, 'A moderator gets the address in a popover, not in the row.');
+        $meta = $moderated->querySelector('#comment-' . $comment . ' details.site-post-menu');
+        self::assertNotNull($meta, 'A moderator gets the address in the menu of the comment, not in the row.');
         self::assertNotNull($meta->querySelector('a[href^="/admin/ip-search?ip="]'));
         self::assertNotNull($meta->querySelector('a[href^="/admin/ip-whois?ip="]'));
 

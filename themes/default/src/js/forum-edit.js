@@ -89,5 +89,7 @@ function close(post) {
   whenEditorReady(field).then(editor => editor?.destroy());
   form?.remove();
   post.classList.remove(OPEN);
-  post.querySelector('a[data-forum-edit]')?.focus();
+  // The link lives in the closed menu of the post: its button takes the focus back.
+  const link = post.querySelector('a[data-forum-edit]');
+  (link?.closest('details:not([open])')?.querySelector('summary') ?? link)?.focus();
 }

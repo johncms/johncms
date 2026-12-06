@@ -62,6 +62,14 @@ document.addEventListener('click', event => {
   document.querySelectorAll('[data-site-popover][open]').forEach(details => {
     if (!details.contains(event.target)) details.open = false;
   });
+
+  // A menu of actions closes once one is chosen. On the next turn: the click still submits its
+  // form, and whatever the action opens (a confirmation, an inline form) finds the menu gone.
+  const chosen = event.target.closest('[data-site-popover-autoclose][open] .site-popover__item');
+  if (chosen) {
+    const menu = chosen.closest('[data-site-popover]');
+    setTimeout(() => { menu.open = false; });
+  }
 });
 document.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;

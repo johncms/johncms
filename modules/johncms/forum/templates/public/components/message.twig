@@ -119,40 +119,44 @@
                             {% include '@theme/components/icon.twig' with {name: 'quote', size: 12} only %} {{ __('Quote') }}
                         </a>
                     {% endif %}
-                    {% if actions.editUrl %}
-                        {# Opens the form in the post (src/js/forum-edit.js); its page without the script. #}
-                        <a class="btn btn-outline-secondary btn-xs" href="{{ actions.editUrl }}" data-forum-edit>
-                            {% include '@theme/components/icon.twig' with {name: 'pencil', size: 12} only %} {{ __('Edit') }}
-                        </a>
-                    {% endif %}
-                    {% if actions.restoreUrl %}
-                        <form method="post" action="{{ actions.restoreUrl }}" data-live-list-form>
-                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                            <button type="submit" class="btn btn-outline-secondary btn-xs">
-                                {% include '@theme/components/icon.twig' with {name: 'rotate-ccw', size: 12} only %} {{ __('Restore') }}
-                            </button>
-                        </form>
-                    {% endif %}
-                    {% if actions.deleteUrl %}
-                        {# The choice of hiding or deleting for good is the template of the topic page. #}
-                        <form method="post" action="{{ actions.deleteUrl }}" data-live-list-form
-                              data-confirm="{{ __('Do you really want to delete?') }}"
-                              {% if last_post %}data-confirm-text="{{ __('This is the last post of the topic: the topic is deleted with it.') }}"{% endif %}
-                              {% if can('forum.post.destroy') %}data-confirm-fields="forum-post-delete-fields"{% endif %}
-                              data-confirm-button="{{ __('Delete') }}">
-                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                            <button type="submit" class="btn btn-outline-secondary btn-xs btn-icon site-comment__delete"
-                                    title="{{ __('Delete') }}" aria-label="{{ __('Delete') }}">
-                                {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 12} only %}
-                            </button>
-                        </form>
-                    {% endif %}
-                    {% if post.origin %}
-                        {% include '@theme/components/moderator-meta.twig' with {
-                            ip: post.origin.ip,
-                            ip_via_proxy: post.origin.ipViaProxy,
-                            user_agent: post.origin.userAgent,
+                    {% if actions.editUrl or actions.restoreUrl or actions.deleteUrl or post.origin %}
+                        {% embed '@theme/components/post-menu.twig' with {
+                            actions: actions,
+                            last_post: last_post|default(false),
+                            ip: post.origin ? post.origin.ip : '',
+                            ip_via_proxy: post.origin ? post.origin.ipViaProxy : '',
+                            user_agent: post.origin ? post.origin.userAgent : '',
                         } only %}
+                            {% block items %}
+                                {% if actions.editUrl %}
+                                    {# Opens the form in the post (src/js/forum-edit.js); its page without the script. #}
+                                    <a class="site-popover__item" href="{{ actions.editUrl }}" data-forum-edit>
+                                        {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %}<span>{{ __('Edit') }}</span>
+                                    </a>
+                                {% endif %}
+                                {% if actions.restoreUrl %}
+                                    <form method="post" action="{{ actions.restoreUrl }}" data-live-list-form>
+                                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                        <button type="submit" class="site-popover__item">
+                                            {% include '@theme/components/icon.twig' with {name: 'rotate-ccw', size: 14} only %}<span>{{ __('Restore') }}</span>
+                                        </button>
+                                    </form>
+                                {% endif %}
+                                {% if actions.deleteUrl %}
+                                    {# The choice of hiding or deleting for good is the template of the topic page. #}
+                                    <form method="post" action="{{ actions.deleteUrl }}" data-live-list-form
+                                          data-confirm="{{ __('Do you really want to delete?') }}"
+                                          {% if last_post %}data-confirm-text="{{ __('This is the last post of the topic: the topic is deleted with it.') }}"{% endif %}
+                                          {% if can('forum.post.destroy') %}data-confirm-fields="forum-post-delete-fields"{% endif %}
+                                          data-confirm-button="{{ __('Delete') }}">
+                                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                        <button type="submit" class="site-popover__item site-popover__item--danger">
+                                            {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %}<span>{{ __('Delete') }}</span>
+                                        </button>
+                                    </form>
+                                {% endif %}
+                            {% endblock %}
+                        {% endembed %}
                     {% endif %}
                 </div>
             </footer>

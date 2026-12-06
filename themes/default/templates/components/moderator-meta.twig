@@ -17,31 +17,7 @@
             {% include '@theme/components/icon.twig' with {name: 'shield', size: 12} only %}
         </summary>
         <div class="site-popover__panel site-meta__panel">
-            <dl class="site-meta__list">
-                {% if ip %}
-                    <dt>IP</dt>
-                    <dd dir="ltr">{{ ip }}</dd>
-                {% endif %}
-                {% if ip_via_proxy %}
-                    <dt>{{ d__('system', 'Through a proxy') }}</dt>
-                    <dd dir="ltr">{{ ip_via_proxy }}</dd>
-                {% endif %}
-                {% if user_agent %}
-                    <dt>{{ d__('system', 'Browser') }}</dt>
-                    <dd class="site-meta__agent">{{ user_agent }}</dd>
-                {% endif %}
-            </dl>
-            {% if ip %}
-                <hr class="site-popover__divider">
-                <a class="site-popover__item" href="/admin/ip-search?ip={{ ip|url_encode }}">
-                    {% include '@theme/components/icon.twig' with {name: 'search', size: 14} only %}
-                    <span>{{ d__('system', 'Search by IP') }}</span>
-                </a>
-                <a class="site-popover__item" href="/admin/ip-whois?ip={{ ip|url_encode }}">
-                    {% include '@theme/components/icon.twig' with {name: 'info', size: 14} only %}
-                    <span>{{ d__('system', 'IP Whois') }}</span>
-                </a>
-            {% endif %}
+            {% include '@theme/components/moderator-meta-list.twig' with {ip: ip, ip_via_proxy: ip_via_proxy, user_agent: user_agent} only %}
         </div>
     </details>
 {% endif %}

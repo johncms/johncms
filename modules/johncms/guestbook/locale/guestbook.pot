@@ -14,14 +14,14 @@ msgstr ""
 msgid "Full clearing is finished"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:39
+#: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
 msgid "Delete message"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:40
+#: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:39
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:50
-#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:51
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:54
 msgid "Wrong data"
 msgstr ""
 
@@ -29,42 +29,44 @@ msgstr ""
 msgid "The message was deleted"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:50
-#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:83
-#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:88
-#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:89
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:96
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:97
 msgid "Edit message"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:72
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:82
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:47
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
+#: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:82
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:47
-#: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:29
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
+#: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:30
+#: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
 msgid "Guestbook"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:56
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:58
 msgid "Guestbook is closed"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:82
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:89
 msgid "Your message was added successfully"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:118
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:125
 msgid "Project team chat. Discuss work-related matters here."
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:119
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:126
 msgid "Public project chat. Be kind to each other and avoid flooding."
 msgstr ""
 
@@ -72,7 +74,7 @@ msgstr ""
 msgid "guestbook entries today"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:39
+#: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
 msgstr ""
 
@@ -135,21 +137,20 @@ msgstr ""
 msgid "Edited"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/components/entry.twig:57
+#: modules/johncms/guestbook/templates/public/components/entry.twig:52
 msgid "Reply"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/components/entry.twig:68
-#: modules/johncms/guestbook/templates/public/components/entry.twig:74
+#: modules/johncms/guestbook/templates/public/components/entry.twig:70
 msgid "Edit"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/components/entry.twig:76
+#: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/components/entry.twig:76
-#: modules/johncms/guestbook/templates/public/components/entry.twig:81
+#: modules/johncms/guestbook/templates/public/components/entry.twig:72
+#: modules/johncms/guestbook/templates/public/components/entry.twig:75
 msgid "Delete"
 msgstr ""
 
@@ -162,56 +163,56 @@ msgid "%d message"
 msgid_plural "%d messages"
 msgstr[0] ""
 
-#: modules/johncms/guestbook/templates/public/edit.twig:12
-#: modules/johncms/guestbook/templates/public/edit.twig:24
-#: modules/johncms/guestbook/templates/public/edit.twig:26
-#: modules/johncms/guestbook/templates/public/index.twig:61
-#: modules/johncms/guestbook/templates/public/index.twig:63
+#: modules/johncms/guestbook/templates/public/edit.twig:13
+#: modules/johncms/guestbook/templates/public/edit.twig:25
+#: modules/johncms/guestbook/templates/public/edit.twig:27
+#: modules/johncms/guestbook/templates/public/index.twig:64
+#: modules/johncms/guestbook/templates/public/index.twig:66
 msgid "Message"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/edit.twig:35
+#: modules/johncms/guestbook/templates/public/edit.twig:36
 msgid "Back"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/edit.twig:39
+#: modules/johncms/guestbook/templates/public/edit.twig:40
 msgid "Save"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:39
+#: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:45
-#: modules/johncms/guestbook/templates/public/index.twig:53
+#: modules/johncms/guestbook/templates/public/index.twig:48
+#: modules/johncms/guestbook/templates/public/index.twig:56
 msgid "Name"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:71
+#: modules/johncms/guestbook/templates/public/index.twig:74
 msgid "Write"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:76
+#: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:84
+#: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:84
-#: modules/johncms/guestbook/templates/public/index.twig:86
+#: modules/johncms/guestbook/templates/public/index.twig:87
+#: modules/johncms/guestbook/templates/public/index.twig:89
 msgid "Clear"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:89
+#: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:89
+#: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 day"
 msgstr ""
 
-#: modules/johncms/guestbook/templates/public/index.twig:89
+#: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
 msgstr ""

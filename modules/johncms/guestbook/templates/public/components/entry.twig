@@ -58,22 +58,26 @@
                             {% include '@theme/components/icon.twig' with {name: 'quote', size: 12} only %} {{ d__('system', 'Quote') }}
                         </button>
                     {% endif %}
-                    {% if post.meta and post.meta.canManage %}
-                        <a class="btn btn-outline-secondary btn-xs" href="{{ post.meta.editUrl }}">
-                            {% include '@theme/components/icon.twig' with {name: 'pencil', size: 12} only %} {{ __('Edit') }}
-                        </a>
-                        <form method="post" action="{{ post.meta.deleteUrl }}" data-live-list-form data-confirm="{{ __('Delete this message?') }}" data-confirm-button="{{ __('Delete') }}">
-                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                            <button type="submit" class="btn btn-outline-secondary btn-xs btn-icon site-comment__delete" title="{{ __('Delete') }}" aria-label="{{ __('Delete') }}">
-                                {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 12} only %}
-                            </button>
-                        </form>
-                    {% endif %}
                     {% if post.meta %}
-                        {% include '@theme/components/moderator-meta.twig' with {
+                        {% embed '@theme/components/post-menu.twig' with {
+                            post: post,
                             ip: post.meta.ip,
                             user_agent: post.meta.userAgent,
                         } only %}
+                            {% block items %}
+                                {% if post.meta.canManage %}
+                                    <a class="site-popover__item" href="{{ post.meta.editUrl }}">
+                                        {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %}<span>{{ __('Edit') }}</span>
+                                    </a>
+                                    <form method="post" action="{{ post.meta.deleteUrl }}" data-live-list-form data-confirm="{{ __('Delete this message?') }}" data-confirm-button="{{ __('Delete') }}">
+                                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                        <button type="submit" class="site-popover__item site-popover__item--danger">
+                                            {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %}<span>{{ __('Delete') }}</span>
+                                        </button>
+                                    </form>
+                                {% endif %}
+                            {% endblock %}
+                        {% endembed %}
                     {% endif %}
                 </div>
             </footer>

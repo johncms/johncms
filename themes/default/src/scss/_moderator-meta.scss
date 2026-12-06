@@ -21,3 +21,18 @@
   dd { margin: 0; color: var(--fg); font-family: var(--bs-font-monospace); overflow-wrap: anywhere; }
   .site-meta__agent { color: var(--fg-muted); font-family: inherit; line-height: 1.45; }
 }
+
+// The menu of a post (@theme/components/post-menu.twig): the actions of those who manage it, then
+// the technical data, in one popover at the end of the row of actions.
+.site-post-menu {
+  > summary {
+    list-style: none;
+    &::-webkit-details-marker { display: none; }
+  }
+
+  .site-post-menu__panel { z-index: 20; min-inline-size: 13rem; max-inline-size: min(22rem, calc(100vw - 3rem)); }
+  .site-post-menu__items form { display: contents; }
+  // Nothing to manage, only the data to see: the list of actions takes no room.
+  .site-post-menu__items:not(:has(*)) { display: none; }
+  .site-post-menu__items:has(*) + .site-post-menu__meta { margin-block-start: .25rem; padding-block-start: .25rem; border-block-start: 1px solid var(--border); }
+}

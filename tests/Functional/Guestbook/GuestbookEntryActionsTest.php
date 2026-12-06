@@ -12,24 +12,24 @@ use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
 
 /**
- * The row under an entry: the buttons of whoever may act on it, and where it came from in the
- * button of the staff, as under a comment.
+ * The row under an entry: the answer and the quotation for whoever writes, and the menu of the
+ * staff with editing, deleting and where the entry came from, as under a comment.
  */
 final class GuestbookEntryActionsTest extends FunctionalTestCase
 {
-    public function testTheStaffActsFromButtonsAndSeesTheOriginBehindTheShield(): void
+    public function testTheStaffActsFromTheMenuOfTheEntryAndSeesItsOriginThere(): void
     {
         $id = Fixture::insert('guest', ['adm' => 0, 'name' => 'Visitor', 'text' => '<p>Message</p>', 'time' => time(), 'ip' => 2130706433, 'browser' => 'Test browser']);
 
         $entry = $this->entry($id, FunctionalUserFactory::createSupervisor());
 
-        self::assertNotNull($entry->querySelector('.site-comment__actions a[href="/guestbook/edit/' . $id . '"]'));
-        self::assertNotNull($entry->querySelector('.site-comment__actions form[action="/guestbook/delpost/' . $id . '"] button.site-comment__delete'));
-        $origin = $entry->querySelector('.site-comment__actions details.site-meta');
-        self::assertNotNull($origin, 'Where the entry came from is behind the button of the staff.');
-        self::assertStringContainsString('127.0.0.1', $origin->textContent);
-        self::assertStringContainsString('Test browser', $origin->textContent);
-        self::assertNull($entry->querySelector('details.site-popover:not(.site-meta)'), 'Nothing is hidden in a menu any more.');
+        $menu = $entry->querySelector('.site-comment__actions details.site-post-menu');
+        self::assertNotNull($menu, 'What the staff may do is in one menu at the end of the row.');
+        self::assertNotNull($menu->querySelector('a.site-popover__item[href="/guestbook/edit/' . $id . '"]'));
+        self::assertNotNull($menu->querySelector('form[action="/guestbook/delpost/' . $id . '"][data-confirm] button.site-popover__item--danger'));
+        self::assertStringContainsString('127.0.0.1', $menu->textContent);
+        self::assertStringContainsString('Test browser', $menu->textContent);
+        self::assertNull($entry->querySelector('.site-comment__actions > a[href^="/guestbook/edit"]'), 'Editing is not a button of the row.');
     }
 
     public function testAMemberSeesNeitherTheButtonsOfTheStaffNorTheOrigin(): void

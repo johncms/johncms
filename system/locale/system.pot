@@ -951,12 +951,13 @@ msgid "Enter the comment text"
 msgstr ""
 
 #: system/src/Comments/Controllers/CommentsController.php:156
-#: themes/default/templates/components/comments/comment.twig:65
+#: themes/default/templates/components/comments/comment.twig:76
 #: themes/default/templates/components/style-guide/examples/button-states.twig:11
 #: themes/default/templates/components/style-guide/examples/button-states.twig:13
 #: themes/default/templates/components/style-guide/examples/confirm.twig:23
 #: themes/default/templates/components/style-guide/examples/confirm.twig:24
 #: themes/default/templates/components/style-guide/examples/controls.twig:12
+#: themes/default/templates/components/style-guide/examples/post-menu.twig:12
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:52
 msgid "Edit"
 msgstr ""
@@ -1227,16 +1228,16 @@ msgstr ""
 msgid "You are banned and cannot react here."
 msgstr ""
 
-#: system/src/Reactions/Application/ReactionsService.php:103
-#: system/src/Reactions/Application/ReactionsService.php:141
+#: system/src/Reactions/Application/ReactionsService.php:106
+#: system/src/Reactions/Application/ReactionsService.php:148
 msgid "This reaction cannot be put."
 msgstr ""
 
-#: system/src/Reactions/Application/ReactionsService.php:107
+#: system/src/Reactions/Application/ReactionsService.php:110
 msgid "Too many reactions in a short time. Try again in a minute."
 msgstr ""
 
-#: system/src/Reactions/Application/ReactionsService.php:215
+#: system/src/Reactions/Application/ReactionsService.php:222
 msgid "There are too many different reactions here already: join one of them."
 msgstr ""
 
@@ -1571,6 +1572,7 @@ msgstr ""
 
 #: themes/default/templates/components/comments/comment.twig:54
 #: themes/default/templates/components/style-guide/examples/button-states.twig:20
+#: themes/default/templates/components/style-guide/examples/post-menu.twig:4
 msgid "Reply"
 msgstr ""
 
@@ -1579,17 +1581,18 @@ msgstr ""
 msgid "Quote"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:70
-#: themes/default/templates/components/comments/comment.twig:74
 #: themes/default/templates/components/comments/comment.twig:81
+#: themes/default/templates/components/comments/comment.twig:86
+#: themes/default/templates/components/comments/comment.twig:92
 #: themes/default/templates/components/style-guide/examples/button-states.twig:22
 #: themes/default/templates/components/style-guide/examples/confirm.twig:3
 #: themes/default/templates/components/style-guide/examples/confirm.twig:4
 #: themes/default/templates/components/style-guide/examples/controls.twig:13
+#: themes/default/templates/components/style-guide/examples/post-menu.twig:15
 msgid "Delete"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:86
+#: themes/default/templates/components/comments/comment.twig:97
 msgid "All of the author"
 msgstr ""
 
@@ -1656,30 +1659,30 @@ msgstr ""
 msgid "Return to my account"
 msgstr ""
 
-#: themes/default/templates/components/moderator-meta.twig:16
-#: modules/johncms/profile/templates/public/view.twig:283
-msgid "Technical data"
-msgstr ""
-
-#: themes/default/templates/components/moderator-meta.twig:26
+#: themes/default/templates/components/moderator-meta-list.twig:19
 #: modules/johncms/profile/templates/public/view.twig:300
 msgid "Through a proxy"
 msgstr ""
 
-#: themes/default/templates/components/moderator-meta.twig:30
+#: themes/default/templates/components/moderator-meta-list.twig:23
 msgid "Browser"
 msgstr ""
 
-#: themes/default/templates/components/moderator-meta.twig:38
+#: themes/default/templates/components/moderator-meta-list.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:20
 msgid "Search by IP"
 msgstr ""
 
-#: themes/default/templates/components/moderator-meta.twig:42
+#: themes/default/templates/components/moderator-meta-list.twig:35
 #: modules/johncms/online/templates/public/components/ip-details.twig:31
 #: modules/johncms/profile/templates/public/view.twig:295
 #: modules/johncms/profile/templates/public/view.twig:303
 msgid "IP Whois"
+msgstr ""
+
+#: themes/default/templates/components/moderator-meta.twig:16
+#: modules/johncms/profile/templates/public/view.twig:283
+msgid "Technical data"
 msgstr ""
 
 #: themes/default/templates/components/pagination.twig:13
@@ -1694,6 +1697,10 @@ msgstr ""
 #: themes/default/templates/components/pagination.twig:33
 #: themes/default/templates/components/pagination.twig:36
 msgid "Next page"
+msgstr ""
+
+#: themes/default/templates/components/post-menu.twig:17
+msgid "More actions"
 msgstr ""
 
 #: themes/default/templates/components/reactions/bar.twig:19

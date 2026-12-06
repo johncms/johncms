@@ -1,0 +1,28 @@
+{#
+    The menu of a post for those who manage it, at the end of its row of actions: what the page
+    puts into the block `items` (edit, restore, delete — each a `.site-popover__item`), then the
+    technical data of the post. The actions everybody has (reply, quote) stay in the row.
+
+    Meant for {% embed %}; embed it only when there is something to put in it. The panel opens
+    towards the start from the end of the button.
+
+    @param string ip           Empty when the visitor may not see the technical data.
+    @param string ip_via_proxy
+    @param string user_agent
+#}
+{% set ip = ip|default('') %}
+{% set ip_via_proxy = ip_via_proxy|default('') %}
+{% set user_agent = user_agent|default('') %}
+<details class="site-popover site-post-menu" data-site-popover data-site-popover-autoclose>
+    <summary class="btn btn-outline-secondary btn-xs btn-icon" title="{{ d__('system', 'More actions') }}" aria-label="{{ d__('system', 'More actions') }}">
+        {% include '@theme/components/icon.twig' with {name: 'ellipsis', size: 12} only %}
+    </summary>
+    <div class="site-popover__panel site-post-menu__panel">
+        <div class="site-post-menu__items">{% block items %}{% endblock %}</div>
+        {% if ip or ip_via_proxy or user_agent %}
+            <div class="site-post-menu__meta">
+                {% include '@theme/components/moderator-meta-list.twig' with {ip: ip, ip_via_proxy: ip_via_proxy, user_agent: user_agent} only %}
+            </div>
+        {% endif %}
+    </div>
+</details>

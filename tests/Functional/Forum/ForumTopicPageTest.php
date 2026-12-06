@@ -67,8 +67,8 @@ final class ForumTopicPageTest extends FunctionalTestCase
     {
         $this->post('A post', ['user_agent' => 'Firefox']);
 
-        self::assertStringNotContainsString('class="site-popover site-meta"', $this->page(FunctionalUserFactory::create()));
-        self::assertStringContainsString('class="site-popover site-meta"', $this->page(FunctionalUserFactory::createSupervisor()));
+        self::assertStringNotContainsString('class="site-meta__list"', $this->page(FunctionalUserFactory::create()));
+        self::assertStringContainsString('class="site-meta__list"', $this->page(FunctionalUserFactory::createSupervisor()));
     }
 
     public function testAHiddenPostIsShownMarkedToThoseWhoSeeTheHiddenOnes(): void
