@@ -32,16 +32,24 @@
  * Nothing here is needed for the page to work: without the script the links and the forms lead to
  * the same addresses as plain pages, and a failed request falls back to them.
  */
-function initLiveList(root) {
+interface Load {
+  /** The form being sent, if it is not a link that is followed. */
+  form?: HTMLFormElement | null;
+  submitter?: HTMLElement | null;
+  /** How the address of the page follows: a new entry, or not at all (the back button). */
+  history?: 'push' | 'none';
+}
+
+function initLiveList(root: HTMLElement): void {
   const path = location.pathname;
   // The query of the page on screen: a change of the address that keeps it, the jump to an anchor
   // of a comment for instance, asks for nothing.
   let shown = location.search;
-  let pending = null;
+  let pending: AbortController | null = null;
   // A form being sent is not cut off: its answer is what tells the page the text was taken.
   let sending = false;
 
-  async function load(url, options = {}) {
+  async function load(url: URL, options: Load = {}): Promise<void> {
     const {form = null, submitter = null, history = 'push'} = options;
 
     if (sending) {
@@ -65,7 +73,7 @@ function initLiveList(root) {
     // The focus is lost with the region it is in, so it is moved to the start of the new one.
     const active = document.activeElement;
     const hadFocus = active !== null && root.contains(active) && active.closest('[data-live-list-region]') !== null;
-    let response = null;
+    let response: Response | null = null;
 
     try {
       response = await fetch(url, {
@@ -99,7 +107,7 @@ function initLiveList(root) {
       // A region may sit outside the root: the number of comments in the header of the article.
       let replaced = 0;
       template.content.querySelectorAll('[data-live-list-region]').forEach(function (region) {
-        const current = document.querySelector('[data-live-list-region="' + CSS.escape(region.dataset.liveListRegion) + '"]');
+        const current = document.querySelector('[data-live-list-region="' + CSS.escape(region.dataset.liveListRegion ?? '') + '"]');
 
         if (current) {
           current.replaceWith(region);
@@ -154,7 +162,7 @@ function initLiveList(root) {
 
       root.dispatchEvent(new CustomEvent('live-list:update', {bubbles: true, detail: {form}}));
     } catch (error) {
-      if (error.name === 'AbortError') {
+      if (error instanceof DOMException && error.name === 'AbortError') {
         return;
       }
 
@@ -177,8 +185,8 @@ function initLiveList(root) {
     }
   }
 
-  root.addEventListener('click', function (event) {
-    const link = event.target.closest('a[href]');
+  root.addEventListener('click', function (event: MouseEvent) {
+    const link = (event.target as Element).closest('a[href]');
 
     if (!link || !link.closest('[data-live-list-region]') || event.defaultPrevented || event.button !== 0
       || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target || link.hasAttribute('download')) {
@@ -198,8 +206,8 @@ function initLiveList(root) {
 
   // A handler that cancels the form — a confirmation, an upload still running — has had its say:
   // they listen on the form itself or while the event goes down.
-  root.addEventListener('submit', function (event) {
-    const form = event.target.closest('form[data-live-list-form]');
+  root.addEventListener('submit', function (event: SubmitEvent) {
+    const form = (event.target as Element).closest('form[data-live-list-form]');
 
     // Read from the attributes: a field named action or method — the choice of a dialog — hides
     // the properties of the same name.
@@ -220,7 +228,7 @@ function initLiveList(root) {
   // Back from another page the browser may show the HTML it got first, without what the list
   // brought later: the comment just added, for instance. An entry the list has written to is
   // asked for again then.
-  const navigation = /** @type {PerformanceNavigationTiming | undefined} */ (performance.getEntriesByType('navigation')[0]);
+  const navigation = (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined);
 
   if (history.state?.liveList && navigation?.type === 'back_forward') {
     load(new URL(location.href), {history: 'none'});

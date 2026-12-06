@@ -7,6 +7,7 @@
  */
 
 import { Modal } from 'bootstrap';
+import { required } from './dom';
 
 /**
  * Asking before an action, in the dialog of the page (components/confirm-dialog.twig) instead of
@@ -40,26 +41,55 @@ import { Modal } from 'bootstrap';
  * page, where the same form stands on its own. The focus goes back to the link afterwards.
  */
 const element = document.querySelector('[data-confirm-dialog]');
-const approved = new WeakSet();
-const openers = new WeakMap();
+const approved = new WeakSet<HTMLFormElement>();
+const openers = new WeakMap<HTMLFormElement, HTMLElement>();
 const FIELD = 'confirmed';
-let modal = null;
+
+export interface ConfirmQuestion {
+  title: string;
+  text?: string;
+  button?: string;
+  tone?: string;
+  fields?: HTMLTemplateElement | null;
+}
+
+/** The parts of the dialog, found once it is first needed. */
+interface Dialog {
+  modal: Modal;
+  title: HTMLElement;
+  text: HTMLElement;
+  fields: HTMLFormElement;
+  accept: HTMLButtonElement;
+  cancel: HTMLButtonElement;
+}
+
+let dialog: Dialog | null = null;
+
+function parts(root: HTMLElement): Dialog {
+  dialog ??= {
+    modal: new Modal(root),
+    title: required(root, '[data-confirm-title]', HTMLElement),
+    text: required(root, '[data-confirm-text]', HTMLElement),
+    fields: required(root, '[data-confirm-fields]', HTMLFormElement),
+    accept: required(root, '[data-confirm-accept]', HTMLButtonElement),
+    cancel: required(root, '[data-confirm-cancel]', HTMLButtonElement),
+  };
+
+  return dialog;
+}
 
 /** Resolves to true when the user goes ahead, to false when the dialog is closed otherwise. */
-export function confirmAction({title, text = '', button = '', tone = 'danger', fields = null}) {
+export function confirmAction({title, text = '', button = '', tone = 'danger', fields = null}: ConfirmQuestion): Promise<boolean> {
   if (!element) {
     return Promise.resolve(window.confirm(title));
   }
 
-  modal ??= new Modal(element);
-  const accept = element.querySelector('[data-confirm-accept]');
-  const description = element.querySelector('[data-confirm-text]');
-  element.querySelector('[data-confirm-title]').textContent = title;
-  description.textContent = text;
-  description.hidden = text === '';
-  accept.textContent = button || element.dataset.defaultButton;
+  const {modal, accept, cancel, fields: fieldset, ...labels} = parts(element);
+  labels.title.textContent = title;
+  labels.text.textContent = text;
+  labels.text.hidden = text === '';
+  accept.textContent = button || (element.dataset.defaultButton ?? '');
   accept.className = 'btn btn-' + (tone === 'primary' ? 'primary' : 'danger');
-  const fieldset = element.querySelector('[data-confirm-fields]');
   fieldset.replaceChildren(...(fields ? [fields.content.cloneNode(true)] : []));
   fieldset.hidden = fields === null;
 
@@ -69,10 +99,10 @@ export function confirmAction({title, text = '', button = '', tone = 'danger', f
       answer = true;
       modal.hide();
     };
-    const onShown = () => element.querySelector('[data-confirm-cancel]').focus();
+    const onShown = () => cancel.focus();
 
     // Enter in a field of the dialog goes ahead, as the button would.
-    const onSubmit = event => {
+    const onSubmit = (event: SubmitEvent) => {
       event.preventDefault();
       onAccept();
     };
@@ -95,17 +125,22 @@ export function confirmAction({title, text = '', button = '', tone = 'danger', f
  * With onSubmit the form is not sent: the callback gets its values, the button pressed included,
  * and the dialog closes.
  */
-export function showActionForm(title, form, restoreFocus, {text = '', onSubmit = null} = {}) {
-  modal ??= new Modal(element);
-  const fields = element.querySelector('form[data-confirm-fields]');
-  const accept = element.querySelector('[data-confirm-accept]');
-  const cancel = element.querySelector('[data-confirm-cancel]');
+export function showActionForm(
+  title: string,
+  form: HTMLFormElement,
+  restoreFocus: () => void,
+  {text = '', onSubmit = null}: {text?: string, onSubmit?: ((data: FormData) => void) | null} = {},
+): void {
+  if (!element) {
+    throw new Error('The page has no dialog to show the form in.');
+  }
+
+  const {modal, accept, cancel, fields, ...labels} = parts(element);
   const buttons = Array.from(form.querySelectorAll('button'));
-  const description = element.querySelector('[data-confirm-text]');
-  element.querySelector('[data-confirm-title]').textContent = title;
-  description.textContent = text;
-  description.hidden = text === '';
-  fields.setAttribute('action', form.getAttribute('action'));
+  labels.title.textContent = title;
+  labels.text.textContent = text;
+  labels.text.hidden = text === '';
+  fields.setAttribute('action', form.getAttribute('action') ?? '');
   fields.method = form.method;
   // Only hidden values and the buttons: the empty block would leave a gap under the question.
   const visible = Array.from(form.children).some(child => !child.matches('input[type="hidden"], button'));
@@ -117,9 +152,9 @@ export function showActionForm(title, form, restoreFocus, {text = '', onSubmit =
     accept.before(button);
   }
 
-  const send = event => {
+  const send = (event: SubmitEvent) => {
     event.preventDefault();
-    onSubmit(new FormData(fields, event.submitter));
+    onSubmit?.(new FormData(fields, event.submitter));
     modal.hide();
   };
   if (onSubmit) {
@@ -141,7 +176,7 @@ export function showActionForm(title, form, restoreFocus, {text = '', onSubmit =
 }
 
 document.addEventListener('submit', async event => {
-  const form = /** @type {Element} */ (event.target).closest('form[data-confirm]');
+  const form = (event.target as Element).closest('form[data-confirm]');
 
   if (!form) {
     return;
@@ -160,7 +195,7 @@ document.addEventListener('submit', async event => {
   const fields = form.dataset.confirmFields ? document.getElementById(form.dataset.confirmFields) : null;
   const yes = await confirmAction({
     fields: fields instanceof HTMLTemplateElement ? fields : null,
-    title: form.dataset.confirm,
+    title: form.dataset.confirm ?? '',
     text: form.dataset.confirmText ?? '',
     button: form.dataset.confirmButton ?? '',
     tone: form.dataset.confirmTone ?? 'danger',
@@ -172,17 +207,18 @@ document.addEventListener('submit', async event => {
   }
 
   if (yes && form.isConnected) {
-    setAnswer(form, new FormData(element.querySelector('form[data-confirm-fields]')));
+    // Asked in the window of the browser, where the page has no dialog, the answer is the yes alone.
+    setAnswer(form, element ? new FormData(parts(element).fields) : new FormData());
     approved.add(form);
     form.requestSubmit(submitter?.isConnected ? submitter : null);
   }
 }, true);
 
 document.addEventListener('click', event => {
-  const link = /** @type {Element} */ (event.target).closest('a[data-confirm-form]');
-  const form = link ? document.getElementById(link.dataset.confirmForm) : null;
+  const link = (event.target as Element).closest('a[data-confirm-form]');
+  const form = link?.dataset.confirmForm ? document.getElementById(link.dataset.confirmForm) : null;
 
-  if (!(form instanceof HTMLFormElement) || !form.matches('[data-confirm]')) {
+  if (!link || !(form instanceof HTMLFormElement) || !form.matches('[data-confirm]')) {
     return;
   }
 
@@ -195,7 +231,7 @@ document.addEventListener('click', event => {
  * Puts the answer into the form — the field the server checks and the values chosen in the
  * dialog — or, given null, takes the previous one out.
  */
-function setAnswer(form, values) {
+function setAnswer(form: HTMLFormElement, values: FormData | null): void {
   form.querySelectorAll(':scope > input[data-confirm-answer]').forEach(input => input.remove());
 
   if (values === null) {
@@ -208,7 +244,7 @@ function setAnswer(form, values) {
     const input = document.createElement('input');
     input.type = 'hidden';
     input.name = name;
-    input.value = value;
+    input.value = String(value);
     input.dataset.confirmAnswer = '';
     form.append(input);
   }

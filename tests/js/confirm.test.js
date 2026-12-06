@@ -53,7 +53,7 @@ beforeAll(async () => {
             <input type="hidden" name="csrf_token" value="token">
         </form>
     `;
-    await import('../../themes/default/src/js/confirm.js');
+    await import('../../themes/default/src/js/confirm.ts');
 });
 
 beforeEach(() => {

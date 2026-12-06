@@ -152,7 +152,7 @@ if (panel) {
     }
   });
 
-  // The dialog of the site asks first (src/js/confirm.js) and holds the form back until the answer
+  // The dialog of the site asks first (src/js/confirm.ts) and holds the form back until the answer
   // is yes; the form that gets through is sent here and the panel shows the list after it.
   document.addEventListener('submit', async event => {
     const form = /** @type {Element} */ (event.target).closest('form[data-site-notifications-clear]');

@@ -61,7 +61,7 @@ beforeAll(async () => {
     });
     Element.prototype.scrollIntoView = vi.fn();
     server = fakeServer(() => html(''));
-    await import('../../themes/default/src/js/live-list.js');
+    await import('../../themes/default/src/js/live-list.ts');
 });
 
 beforeEach(() => {

@@ -13,7 +13,7 @@ use Symfony\Component\HttpFoundation\Response;
  * The gate of a route whose action cannot be undone: it is carried out only when the visitor
  * answered yes in the dialog of the page.
  *
- * The dialog (src/js/confirm.js) puts the confirmed field into the form once the answer is yes.
+ * The dialog (src/js/confirm.ts) puts the confirmed field into the form once the answer is yes.
  * A form sent without it — the script did not load, or broke — is refused here before it reaches
  * the controller: a button that does nothing is better than a removal nobody agreed to. The field
  * guards against a careless submission, not a forged one; that is what the CSRF check is for.

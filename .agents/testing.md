@@ -189,33 +189,43 @@ kernel would have logged.
 
 ## Scripts
 
-The scripts of the themes have a suite of their own: Vitest, in `tests/js`, each file in a page
-of its own (happy-dom). ESLint (`eslint.config.js`) looks for mistakes only — an unused variable,
-a name that is not defined — and leaves the formatting alone.
+The scripts of the themes have checks of their own. They run on the host — the php-fpm image has
+no Node — and `verify.sh` runs them before `composer check`:
 
 ```bash
-npm test            # once, as the gate runs it
-npm run test:watch  # again on every change
-npm run lint
-npm run typecheck
+npm run lint        # ESLint (eslint.config.js): mistakes only, the formatting is left alone
+npm run typecheck   # TypeScript
+npm test            # Vitest, tests/js; npm run test:watch runs it again on every change
 ```
 
-They run on the host — the php-fpm image has no Node — and `verify.sh` runs them before
-`composer check`.
+### Types
 
-`npm run typecheck` is TypeScript reading the scripts as they are, with their JSDoc
-(`tsconfig.json`: `checkJs`, not strict yet):
+The scripts are moving to TypeScript one file at a time. A new script is written in TypeScript;
+a script that is changed anyway may move with its change, its tests first. `npm run typecheck`
+checks both kinds:
 
-* An element takes its type from the selector it was found by (`themes/default/src/types/dom.d.ts`):
-  name the tag where the markup has it — `details[data-site-popover]`, `form[data-mail-composer]`,
-  `template[data-…]` — and the script gets `open`, `elements`, `content` without a word more. A
-  selector without a tag gives an `HTMLElement`; anything else is said with a cast:
-  `/** @type {HTMLInputElement} */ (form.elements.namedItem('text'))`.
-* The target of an event is an `EventTarget`: `/** @type {Element} */ (event.target).closest(…)`.
+* `tsconfig.json` — the `.ts` files, strict. A part of the markup a script cannot do without is
+  found with `required(root, selector, HTMLButtonElement)` (`src/js/dom.ts`), which says what is
+  missing instead of failing on null later.
+* `tsconfig.js.json` — the `.js` files left, read with their JSDoc, not strict. Four admin
+  scripts that read the fields of their forms by name start with `// @ts-nocheck`: the mark goes
+  when the file is typed.
+
+In both:
+
+* An element takes its type from the selector it was found by
+  (`themes/default/src/types/dom.d.ts`): name the tag where the markup has it —
+  `details[data-site-popover]`, `form[data-mail-composer]`, `template[data-…]` — and the script
+  gets `open`, `elements`, `content` without a word more. A selector without a tag gives an
+  `HTMLElement`; anything else is a cast: `form.elements.namedItem('text') as HTMLTextAreaElement`,
+  in JSDoc `/** @type {HTMLTextAreaElement} */ (form.elements.namedItem('text'))`.
+* The target of an event is an `EventTarget`: `(event.target as Element).closest(…)`.
 * What the scripts find on `window` — jQuery, axios, Prism, the captchas — and the event of the
   live list are declared in `themes/default/src/types/globals.d.ts`.
-* Four admin scripts that read the fields of their forms by name start with `// @ts-nocheck`: the
-  mark goes when the file is typed. A new script gets none.
+
+### Tests
+
+Each file of `tests/js` runs in a page of its own (happy-dom).
 
 * A script sets itself up on the markup as it loads. The test puts the markup on the page first,
   with the data attributes the template gives it, then imports the script, in `beforeAll`: one

@@ -403,7 +403,7 @@
 
 .site-popover--account { --site-popover-trigger-height: 2rem; }
 
-// Not enough room below the button: the panel opens above it (src/js/popover-placement.js).
+// Not enough room below the button: the panel opens above it (src/js/popover-placement.ts).
 .site-popover--up > .site-popover__panel { inset-block: auto calc(100% + .125rem); }
 
 .site-popover__panel {

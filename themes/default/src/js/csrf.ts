@@ -13,10 +13,10 @@
  * header, so anything posting without a form — axios, and the upload adapter of CKEditor, which
  * sends its own XHR and never sees the axios defaults — has to send it explicitly.
  */
-export function csrfToken() {
+export function csrfToken(): string {
     return document.querySelector('meta[name="csrf-token"]')?.content ?? '';
 }
 
-export function csrfHeaders() {
+export function csrfHeaders(): {'X-CSRF-Token': string} {
     return { 'X-CSRF-Token': csrfToken() };
 }

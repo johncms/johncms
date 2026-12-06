@@ -4,6 +4,16 @@
 // would cross an edge there; then it lines up with the other side of the button. The room is what
 // is seen of the page — under the top bar, inside any frame that clips or scrolls on its own (the
 // messages of a chat) — and is measured anew on every opening, as the page has scrolled since.
+import { required } from './dom';
+
+/** The part of the window a panel may take: the edges, as getBoundingClientRect() gives them. */
+interface Room {
+  top: number;
+  bottom: number;
+  left: number;
+  right: number;
+}
+
 const GAP = 8;
 const UP = 'site-popover--up';
 
@@ -22,8 +32,8 @@ document.addEventListener('toggle', event => {
   placeSideways(panel, room);
 }, true);
 
-function placeVertically(popover, panel, room) {
-  const button = popover.querySelector(':scope > summary').getBoundingClientRect();
+function placeVertically(popover: HTMLDetailsElement, panel: HTMLElement, room: Room): void {
+  const button = required(popover, ':scope > summary', HTMLElement).getBoundingClientRect();
   const below = room.bottom - button.bottom - GAP;
   const above = button.top - room.top - GAP;
   if (panel.offsetHeight <= below || above <= below) return;
@@ -33,7 +43,7 @@ function placeVertically(popover, panel, room) {
   if (panel.offsetHeight > above) panel.style.maxBlockSize = `${above}px`;
 }
 
-function placeSideways(panel, room) {
+function placeSideways(panel: HTMLElement, room: Room): void {
   const rect = panel.getBoundingClientRect();
   if (rect.right > room.right - GAP) {
     // Lined up with the right edge of the button, it grows to the left.
@@ -46,8 +56,8 @@ function placeSideways(panel, room) {
 }
 
 /** The part of the window the popover is seen in: below the top bar, within the frames that clip it. */
-function visibleRoom(popover) {
-  const room = {
+function visibleRoom(popover: HTMLElement): Room {
+  const room: Room = {
     top: Math.max(0, document.querySelector('.site-topbar')?.getBoundingClientRect().bottom ?? 0),
     bottom: window.innerHeight,
     left: 0,

@@ -121,7 +121,7 @@ bundle has its own implementation with the same contract, since the bundles shar
 | | public site | panel |
 | --- | --- | --- |
 | server | `@theme/components/toast.twig` | `@admin/components/ui/toast.twig` |
-| script | `src/js/toast.js` | `src/admin/js/toast.js` |
+| script | `src/js/toast.ts` | `src/admin/js/toast.js` |
 | stack | `layouts/base.twig` | `admin/layouts/base.twig` |
 | example | `/style-guide`, Messages | `/admin/style-guide`, Alerts |
 
@@ -190,7 +190,7 @@ reworked, one form at a time, not in a sweep.
 A part of a page that changes without a full reload — an admin list with tabs, search and
 filters, the pages of the comments below an article — follows one protocol. The panel and the
 public site each have their own script for it, since their bundles share no code:
-`src/admin/js/live-list.js` (reference: `admin::users`) and `src/js/live-list.js` (reference:
+`src/admin/js/live-list.js` (reference: `admin::users`) and `src/js/live-list.ts` (reference:
 the discussion of `news`). Never import one bundle's script into the other.
 
 ```twig
@@ -272,7 +272,7 @@ What this asks of new code:
 
 A form that must be confirmed — a deletion, a cleanup — carries `data-confirm="<question>"`, with
 `data-confirm-button` for the button that goes ahead, an optional `data-confirm-text` under the
-question and `data-confirm-tone="primary"` when the action is not destructive. `src/js/confirm.js`
+question and `data-confirm-tone="primary"` when the action is not destructive. `src/js/confirm.ts`
 asks in the dialog of the layout (`@theme/components/confirm-dialog.twig`), never in
 `window.confirm()`, and sends the form again with the same button on yes; a script asks with
 `confirmAction()`. It listens while the submit event goes down, so it comes before any other
