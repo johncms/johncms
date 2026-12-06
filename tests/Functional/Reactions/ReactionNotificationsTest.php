@@ -105,6 +105,25 @@ final class ReactionNotificationsTest extends FunctionalTestCase
         self::assertSame([], $this->notifications(), 'Nobody is left in it: it goes.');
     }
 
+    /** A member no longer named among the latest ones is still counted out and in again. */
+    public function testAMemberBeyondTheNamedOnesIsCountedWhenTheyComeAndGo(): void
+    {
+        $post = $this->post();
+        $first = FunctionalUserFactory::create(['name' => 'First']);
+        $this->react($post, ':D', $first);
+        for ($i = 0; $i < 50; $i++) {
+            $this->react($post, ':D', FunctionalUserFactory::create());
+        }
+        self::assertSame(51, $this->notifications()[0]['count']);
+        self::assertNotContains('First', array_column($this->notifications()[0]['users'], 'name'));
+
+        $this->react($post, ':D', $first);
+        self::assertSame(50, $this->notifications()[0]['count']);
+
+        $this->react($post, ':D', $first);
+        self::assertSame(51, $this->notifications()[0]['count']);
+    }
+
     public function testAReactionAfterTheAuthorReadTheNotificationStartsANewOne(): void
     {
         $post = $this->post();

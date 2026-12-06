@@ -25,7 +25,10 @@ final readonly class ReactionNotifier
     /** The setting of the owner, under notification_settings; on unless turned off. */
     public const string SETTING = 'reactions';
 
-    /** Members a notification names at most; the rest are only counted. */
+    /**
+     * Members a notification names at most; the rest are only counted. Who is in it at all is
+     * kept apart, by id, so a member who is no longer named can still take their reaction back.
+     */
     private const int KEPT = 50;
 
     public function __construct(
@@ -49,21 +52,21 @@ final readonly class ReactionNotifier
                 $ownerId,
                 $userId,
                 $subject->id,
-                $this->fields($subject, [['id' => $userId, 'name' => $userName]], 1, $reaction),
+                $this->fields($subject, [['id' => $userId, 'name' => $userName]], [$userId], 1, $reaction),
             );
 
             return;
         }
 
-        $named = (array) ($existing->fields['users'] ?? []);
-        $others = $this->without($named, $userId);
-        // A member already named comes to the front without being counted twice.
-        $count = (int) ($existing->fields['count'] ?? count($named)) + (count($others) === count($named) ? 1 : 0);
-        $members = [['id' => $userId, 'name' => $userName], ...$others];
+        $ids = self::idsOf($existing->fields);
+        // A member already in it comes to the front without being counted twice.
+        $count = (int) ($existing->fields['count'] ?? count($ids)) + (in_array($userId, $ids, true) ? 0 : 1);
+        $ids = [$userId, ...array_values(array_diff($ids, [$userId]))];
+        $members = [['id' => $userId, 'name' => $userName], ...$this->without((array) ($existing->fields['users'] ?? []), $userId)];
 
         $this->notifications->updateFields(
             $existing->id,
-            $this->fields($subject, array_slice($members, 0, self::KEPT), $count, $reaction),
+            $this->fields($subject, array_slice($members, 0, self::KEPT), $ids, $count, $reaction),
             raise: true,
         );
     }
@@ -71,7 +74,7 @@ final readonly class ReactionNotifier
     /** The member put another smiley: the notification shows it if they are in it, and says nothing new. */
     public function replaced(ReactionSubjectDTO $subject, int $userId, ReactionDTO $reaction): void
     {
-        $existing = $this->unreadNaming($subject, $userId);
+        $existing = $this->unreadWith($subject, $userId);
         if ($existing !== null) {
             $this->notifications->updateFields($existing->id, ['picture' => $reaction->picture] + $existing->fields, raise: false);
         }
@@ -79,21 +82,27 @@ final readonly class ReactionNotifier
 
     public function removed(ReactionSubjectDTO $subject, int $userId): void
     {
-        $existing = $this->unreadNaming($subject, $userId);
+        $existing = $this->unreadWith($subject, $userId);
         if ($existing === null) {
             return;
         }
 
         $fields = $existing->fields;
-        $members = $this->without((array) $fields['users'], $userId);
+        $ids = array_values(array_diff(self::idsOf($fields), [$userId]));
         $count = max(0, (int) ($fields['count'] ?? 1) - 1);
-        if ($members === [] || $count === 0) {
+        if ($ids === [] || $count === 0) {
             $this->notifications->delete($existing->id);
 
             return;
         }
 
-        $this->notifications->updateFields($existing->id, ['users' => $members, 'count' => $count] + $fields, raise: false);
+        // The named members are all gone, the others still are: the latest of them is named.
+        $members = $this->without((array) ($fields['users'] ?? []), $userId);
+        if ($members === []) {
+            $members = [['id' => $ids[0], 'name' => (string) ($this->users->find($ids[0])?->name ?? '')]];
+        }
+
+        $this->notifications->updateFields($existing->id, ['users' => $members, 'ids' => $ids, 'count' => $count] + $fields, raise: false);
     }
 
     /**
@@ -125,17 +134,33 @@ final readonly class ReactionNotifier
         return $owner->id;
     }
 
-    /** The unread notification of the owner that names the member, if there is one. */
-    private function unreadNaming(ReactionSubjectDTO $subject, int $userId): ?Notification
+    /** The unread notification of the owner the member is in, if there is one. */
+    private function unreadWith(ReactionSubjectDTO $subject, int $userId): ?Notification
     {
         if ($subject->ownerId === null) {
             return null;
         }
 
         $existing = $this->notifications->findUnread(self::MODULE, $subject->type, $subject->id, $subject->ownerId);
-        $named = array_column((array) ($existing?->fields['users'] ?? []), 'id');
+        if ($existing === null) {
+            return null;
+        }
 
-        return in_array($userId, $named, true) ? $existing : null;
+        return in_array($userId, self::idsOf($existing->fields), true) ? $existing : null;
+    }
+
+    /**
+     * Every member in the notification, the latest first; a notification written before the ids
+     * were kept has only the named ones.
+     *
+     * @param array<array-key, mixed> $fields
+     * @return list<int>
+     */
+    private static function idsOf(array $fields): array
+    {
+        $ids = $fields['ids'] ?? array_column((array) ($fields['users'] ?? []), 'id');
+
+        return array_values(array_map(intval(...), (array) $ids));
     }
 
     /**
@@ -157,13 +182,15 @@ final readonly class ReactionNotifier
     /**
      * What the template of the event reads (config/notifications.global.php), as plain text.
      *
-     * @param list<array{id: int, name: string}> $members The latest first.
+     * @param list<array{id: int, name: string}> $members The latest first, KEPT at most.
+     * @param list<int>                          $ids     Every member in it, the latest first.
      * @return array<string, mixed>
      */
-    private function fields(ReactionSubjectDTO $subject, array $members, int $count, ReactionDTO $reaction): array
+    private function fields(ReactionSubjectDTO $subject, array $members, array $ids, int $count, ReactionDTO $reaction): array
     {
         return [
             'users'       => $members,
+            'ids'         => $ids,
             'count'       => $count,
             'picture'     => $reaction->picture,
             'place_title' => $subject->title,
