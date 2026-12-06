@@ -386,9 +386,6 @@
 .site-mail-msg__menu[open],
 .site-mail-msg__menu:focus-within { opacity: 1; }
 
-// Under the last messages the menu would open below the frame.
-.site-mail-msg:nth-last-child(-n + 3) .site-popover__panel { inset-block: auto calc(100% + .125rem); }
-
 @media (hover: none) {
   .site-mail-msg__menu { opacity: .7; }
 }
