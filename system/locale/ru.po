@@ -1510,6 +1510,9 @@ msgstr "Предыдущая страница"
 msgid "Next page"
 msgstr "Следующая страница"
 
+msgid "More actions"
+msgstr "Ещё действия"
+
 msgid "Typography"
 msgstr "Типографика"
 

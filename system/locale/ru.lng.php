@@ -412,6 +412,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Dropdown menus' => 'Выпадающие меню',
       'Previous page' => 'Предыдущая страница',
       'Next page' => 'Следующая страница',
+      'More actions' => 'Ещё действия',
       'Typography' => 'Типографика',
       'Buttons' => 'Кнопки',
       'Markup' => 'Разметка',
