@@ -14,7 +14,10 @@ final readonly class EloquentRateLimitRepository implements RateLimitRepositoryI
         // Two first requests at once: one inserts the row, the other finds it.
         RateLimitCounter::query()->insertOrIgnore(['key' => $key, 'hits' => 0, 'until' => 0]);
 
-        return RateLimitCounter::query()->where('key', $key)->lockForUpdate()->firstOrFail();
+        $query = RateLimitCounter::query()->where('key', $key);
+        $query->lockForUpdate();
+
+        return $query->firstOrFail();
     }
 
     public function save(RateLimitCounter $counter): void

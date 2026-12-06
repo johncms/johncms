@@ -99,7 +99,7 @@ final readonly class ReactionNotifier
         // The named members are all gone, the others still are: the latest of them is named.
         $members = $this->without((array) ($fields['users'] ?? []), $userId);
         if ($members === []) {
-            $members = [['id' => $ids[0], 'name' => (string) ($this->users->find($ids[0])?->name ?? '')]];
+            $members = [['id' => $ids[0], 'name' => (string) ($this->users->find($ids[0])->name ?? '')]];
         }
 
         $this->notifications->updateFields($existing->id, ['users' => $members, 'ids' => $ids, 'count' => $count] + $fields, raise: false);
