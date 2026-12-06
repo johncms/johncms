@@ -391,9 +391,9 @@ final class CommentsServiceTest extends FunctionalTestCase
         $container = $this->container();
         $subjects = new CommentSubjects([$this->subject]);
         $transactions = new class implements TransactionManagerInterface {
-            public function run(callable $operation): mixed
+            public function run(callable $operation, int $attempts = 1): mixed
             {
-                return Capsule::connection()->transaction($operation);
+                return Capsule::connection()->transaction($operation, $attempts);
             }
 
             public function afterCommit(callable $callback): void

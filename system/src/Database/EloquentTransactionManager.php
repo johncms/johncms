@@ -12,9 +12,9 @@ use Illuminate\Database\Capsule\Manager as Capsule;
  */
 final readonly class EloquentTransactionManager implements TransactionManagerInterface
 {
-    public function run(callable $operation): mixed
+    public function run(callable $operation, int $attempts = 1): mixed
     {
-        return Capsule::connection()->transaction($operation);
+        return Capsule::connection()->transaction($operation, $attempts);
     }
 
     public function afterCommit(callable $callback): void

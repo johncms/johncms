@@ -39,6 +39,9 @@ final readonly class ReactionsService implements ReactionBarsInterface
 
     private const string DATE_FORMAT = 'Y-m-d H:i:s';
 
+    /** A click the database broke off as a deadlock with another one is tried again. */
+    private const int ATTEMPTS = 3;
+
     public function __construct(
         private ReactionRepositoryInterface $reactions,
         private ReactionCatalog $catalog,
@@ -108,6 +111,10 @@ final readonly class ReactionsService implements ReactionBarsInterface
         }
 
         $this->transactions->run(function () use ($subject, $code, $reaction, $userId): void {
+            // The reactions of the object are locked first and the member's own after them: the
+            // same order for everybody, so two members wait for each other instead of each holding
+            // what the other needs.
+            $held = $this->reactions->countKindsForUpdate($subject->type, $subject->id);
             $own = $this->reactions->findOwnForUpdate($subject->type, $subject->id, $userId);
             if ($own === $code) {
                 $this->reactions->remove($subject->type, $subject->id, $userId);
@@ -116,7 +123,7 @@ final readonly class ReactionsService implements ReactionBarsInterface
                 return;
             }
 
-            $this->ensureRoomFor($subject, $code, $own);
+            $this->ensureRoomFor($held, $code, $own);
 
             $now = gmdate(self::DATE_FORMAT);
             if ($own === null) {
@@ -126,7 +133,7 @@ final readonly class ReactionsService implements ReactionBarsInterface
                 $this->reactions->change($subject->type, $subject->id, $userId, $code, $now);
                 $this->notifier->replaced($subject, $userId, $reaction);
             }
-        });
+        }, self::ATTEMPTS);
 
         return $this->bars($subject->type, [$subject->id => true], $subject->bans)[$subject->id];
     }
@@ -201,11 +208,11 @@ final readonly class ReactionsService implements ReactionBarsInterface
      * A new kind is refused once the object holds as many as it may. The kind the member replaces
      * leaves the count when nobody else holds it.
      *
+     * @param array<string, int> $held How many members put each code on the object.
      * @throws ReactionRejectedException
      */
-    private function ensureRoomFor(ReactionSubjectDTO $subject, string $code, ?string $replaced): void
+    private function ensureRoomFor(array $held, string $code, ?string $replaced): void
     {
-        $held = array_count_values($this->reactions->getCodesForUpdate($subject->type, $subject->id));
         if ($replaced !== null && isset($held[$replaced])) {
             $held[$replaced]--;
         }

@@ -10,12 +10,13 @@ interface ReactionRepositoryInterface
     public function findOwnForUpdate(string $subjectType, int $subjectId, int $userId): ?string;
 
     /**
-     * The codes of the reactions the object holds, a row each, locked until the transaction
-     * ends: two members putting a new kind at once wait for each other.
+     * How many members put each code on the object, its reactions locked until the transaction
+     * ends: two members reacting to the object at once wait for each other here, before either
+     * locks a row of their own.
      *
-     * @return list<string>
+     * @return array<string, int>
      */
-    public function getCodesForUpdate(string $subjectType, int $subjectId): array;
+    public function countKindsForUpdate(string $subjectType, int $subjectId): array;
 
     /** @param int|null $ownerId Who wrote the object, for the reactions they got. */
     public function add(string $subjectType, int $subjectId, int $userId, string $reaction, string $createdAt, ?int $ownerId): void;

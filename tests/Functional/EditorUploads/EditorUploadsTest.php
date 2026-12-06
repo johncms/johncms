@@ -427,9 +427,9 @@ final class EditorUploadsTest extends FunctionalTestCase
             {
             }
 
-            public function run(callable $operation): mixed
+            public function run(callable $operation, int $attempts = 1): mixed
             {
-                return Capsule::connection()->transaction($operation);
+                return Capsule::connection()->transaction($operation, $attempts);
             }
 
             public function afterCommit(callable $callback): void

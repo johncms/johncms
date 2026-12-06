@@ -17,16 +17,23 @@ final readonly class EloquentReactionRepository implements ReactionRepositoryInt
         return $code === null ? null : (string) $code;
     }
 
-    public function getCodesForUpdate(string $subjectType, int $subjectId): array
+    public function countKindsForUpdate(string $subjectType, int $subjectId): array
     {
-        return Reaction::query()
+        $rows = Reaction::query()
             ->where('subject_type', $subjectType)
             ->where('subject_id', $subjectId)
             ->toBase()
+            ->selectRaw('reaction, COUNT(*) AS held')
+            ->groupBy('reaction')
             ->lockForUpdate()
-            ->pluck('reaction')
-            ->map(static fn (mixed $code): string => (string) $code)
-            ->all();
+            ->get();
+
+        $kinds = [];
+        foreach ($rows as $row) {
+            $kinds[(string) $row->reaction] = (int) $row->held;
+        }
+
+        return $kinds;
     }
 
     public function add(string $subjectType, int $subjectId, int $userId, string $reaction, string $createdAt, ?int $ownerId): void
