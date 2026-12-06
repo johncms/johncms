@@ -95,7 +95,7 @@ function expand(bar) {
 }
 
 document.addEventListener('click', event => {
-  const chip = event.target.closest('[data-reactions] [data-reaction]');
+  const chip = /** @type {Element} */ (event.target).closest('[data-reactions] [data-reaction]');
   if (chip) {
     // The card a long press opened takes the click that ends it.
     if (chip.dataset.reactionHeld) {
@@ -107,13 +107,13 @@ document.addEventListener('click', event => {
     return;
   }
 
-  const more = event.target.closest('[data-reactions-more]');
+  const more = /** @type {Element} */ (event.target).closest('[data-reactions-more]');
   if (more) {
     expand(more.closest('[data-reactions]'));
     return;
   }
 
-  const add = event.target.closest('[data-reactions-add]');
+  const add = /** @type {Element} */ (event.target).closest('[data-reactions-add]');
   if (add) {
     if (floating.anchor === add) {
       closeFloating();
@@ -255,8 +255,8 @@ async function openPicker(bar, button) {
   }
 
   row.addEventListener('keydown', event => {
-    const items = [...row.children];
-    const index = items.indexOf(document.activeElement);
+    const items = /** @type {HTMLElement[]} */ ([...row.children]);
+    const index = items.indexOf(/** @type {HTMLElement} */ (document.activeElement));
     const step = {ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1}[event.key];
     if (step === undefined || index < 0) return;
     event.preventDefault();
@@ -267,7 +267,7 @@ async function openPicker(bar, button) {
   showInLens(offered.find(reaction => reaction.code === mine) ?? offered[0]);
   showFloating(picker, button, false);
   button.setAttribute('aria-expanded', 'true');
-  (row.querySelector('[aria-pressed="true"]') ?? row.firstElementChild).focus({preventScroll: true});
+  (row.querySelector('[aria-pressed="true"]') ?? /** @type {HTMLElement} */ (row.firstElementChild)).focus({preventScroll: true});
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -343,7 +343,7 @@ async function loadReactors(people, url, card, anchor) {
 }
 
 document.addEventListener('click', event => {
-  const next = event.target.closest('.site-reactions-card [data-reactors-next]');
+  const next = /** @type {Element} */ (event.target).closest('.site-reactions-card a[data-reactors-next]');
   if (!next) return;
   event.preventDefault();
   const people = next.closest('.site-reactions-card__people');
@@ -355,8 +355,8 @@ document.addEventListener('click', event => {
 let hoverTimer = 0;
 document.addEventListener('pointerover', event => {
   if (event.pointerType !== 'mouse') return;
-  const chip = event.target.closest('[data-reactions] [data-reaction]');
-  if (!chip || chip.contains(event.relatedTarget)) return;
+  const chip = /** @type {Element} */ (event.target).closest('[data-reactions] [data-reaction]');
+  if (!chip || chip.contains(/** @type {Node | null} */ (event.relatedTarget))) return;
   clearTimeout(hoverTimer);
   if (floating.anchor === chip) {
     clearTimeout(floating.timer);
@@ -366,8 +366,8 @@ document.addEventListener('pointerover', event => {
 });
 document.addEventListener('pointerout', event => {
   if (event.pointerType !== 'mouse') return;
-  const chip = event.target.closest('[data-reactions] [data-reaction]');
-  if (!chip || chip.contains(event.relatedTarget)) return;
+  const chip = /** @type {Element} */ (event.target).closest('[data-reactions] [data-reaction]');
+  if (!chip || chip.contains(/** @type {Node | null} */ (event.relatedTarget))) return;
   clearTimeout(hoverTimer);
   if (floating.anchor === chip && floating.hovered && !floating.element?.contains(event.relatedTarget)) scheduleClose();
 });
@@ -376,7 +376,7 @@ document.addEventListener('pointerout', event => {
 let pressTimer = 0;
 document.addEventListener('pointerdown', event => {
   if (event.pointerType === 'mouse') return;
-  const chip = event.target.closest('[data-reactions] [data-reaction]');
+  const chip = /** @type {Element} */ (event.target).closest('[data-reactions] [data-reaction]');
   if (!chip) return;
   clearTimeout(pressTimer);
   pressTimer = setTimeout(() => {
@@ -385,14 +385,14 @@ document.addEventListener('pointerdown', event => {
   }, LONG_PRESS);
 });
 for (const type of ['pointerup', 'pointercancel', 'pointermove']) {
-  document.addEventListener(type, event => {
+  document.addEventListener(type, (/** @type {PointerEvent} */ event) => {
     if (type === 'pointermove' && Math.abs(event.movementX) + Math.abs(event.movementY) < 4) return;
     clearTimeout(pressTimer);
   });
 }
 // A long press would otherwise open the menu of the picture.
 document.addEventListener('contextmenu', event => {
-  if (event.target.closest('[data-reactions] [data-reaction]')) event.preventDefault();
+  if (/** @type {Element} */ (event.target).closest('[data-reactions] [data-reaction]')) event.preventDefault();
 });
 
 // ---------------------------------------------------------------------------------------------
@@ -401,9 +401,9 @@ document.addEventListener('contextmenu', event => {
 let lastTap = {host: null, time: 0};
 document.addEventListener('pointerup', event => {
   if (event.pointerType !== 'touch') return;
-  const host = event.target.closest('[data-reactions-host]');
+  const host = /** @type {Element} */ (event.target).closest('[data-reactions-host]');
   // A tap on a link, a button, a field or the reactions themselves is theirs.
-  if (!host || event.target.closest('a, button, input, textarea, select, label, [data-reactions], .ck-content img')) {
+  if (!host || /** @type {Element} */ (event.target).closest('a, button, input, textarea, select, label, [data-reactions], .ck-content img')) {
     lastTap = {host: null, time: 0};
     return;
   }

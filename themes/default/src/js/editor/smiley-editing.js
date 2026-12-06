@@ -71,7 +71,7 @@ export class SmileyCodes {
  */
 class InsertSmileyCommand extends Command {
   refresh() {
-    this.isEnabled = this.editor.model.schema.checkChild(this.editor.model.document.selection.focus.parent, MODEL);
+    this.isEnabled = this.editor.model.schema.checkChild(/** @type {import('ckeditor5').ModelElement} */ (this.editor.model.document.selection.focus.parent), MODEL);
   }
 
   execute({ code, src, range }) {
@@ -140,7 +140,7 @@ export class SmileyEditing extends Plugin {
     conversion.for('editingDowncast').elementToElement({
       model: MODEL,
       view: (element, { writer }) => {
-        const code = element.getAttribute('code');
+        const code = String(element.getAttribute('code'));
         const wrapper = writer.createContainerElement('span', { class: 'site-smiley', title: code });
         writer.insert(writer.createPositionAt(wrapper, 0), writer.createEmptyElement('img', {
           src: element.getAttribute('src'),
@@ -155,7 +155,7 @@ export class SmileyEditing extends Plugin {
     conversion.for('dataDowncast').elementToElement({
       model: MODEL,
       view: (element, { writer }) => writer.createContainerElement(DATA_ELEMENT, {}, [
-        writer.createText(element.getAttribute('code')),
+        writer.createText(String(element.getAttribute('code'))),
       ]),
     });
 

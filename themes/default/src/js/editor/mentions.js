@@ -40,9 +40,9 @@ function renderItem(item) {
   const row = document.createElement('span');
   row.className = 'site-mention-item';
 
-  const avatar = document.createElement(item.avatar ? 'img' : 'span');
+  const avatar = item.avatar ? document.createElement('img') : document.createElement('span');
   avatar.className = 'site-mention-item__avatar';
-  if (item.avatar) {
+  if (avatar instanceof HTMLImageElement) {
     avatar.src = item.avatar;
     avatar.alt = '';
     avatar.width = 24;

@@ -30,7 +30,7 @@ automatically; `CLAUDE.md` is a symlink to it for Claude Code.
 | `testing.md` | writing a test: the two PHP suites, the functional harness, accounts and fixtures, the tests of the scripts |
 | `system-checks.md` | adding system diagnostics, selecting profiles and testing probes |
 | `review/` | self-review protocol and checklists, run on demand (see below) |
-| `scripts/verify.sh` | the deterministic gate: the lint and tests of the scripts on the host, then `composer check` (coding standard, phpstan, tests, Twig lint, `ide-twig.json`) in the container — the list CI runs |
+| `scripts/verify.sh` | the deterministic gate: the lint, types and tests of the scripts on the host, then `composer check` (coding standard, phpstan, tests, Twig lint, `ide-twig.json`) in the container — the list CI runs |
 
 **`.claude/`** contains only thin wrappers that declare the reviewers and the
 `/review-self` command in Claude Code's format and then point at `.agents/`. No rule is

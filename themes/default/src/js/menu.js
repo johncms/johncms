@@ -24,8 +24,8 @@ if (sidebar && main && opener) {
   opener.addEventListener('click', event => {
     if (!mobile.matches) return;
     event.preventDefault();
-    returnFocus = document.activeElement;
-    document.querySelectorAll('[data-site-popover][open]').forEach(details => { details.open = false; });
+    returnFocus = /** @type {HTMLElement} */ (document.activeElement);
+    document.querySelectorAll('details[data-site-popover][open]').forEach(details => { details.open = false; });
     document.body.classList.add('site-nav-motion', 'site-nav-open');
     sidebar.inert = false;
     main.inert = true;
@@ -46,7 +46,7 @@ if (sidebar && main && opener) {
       close();
     } else if (event.key === 'Tab') {
       const focusable = [...sidebar.querySelectorAll('a[href], button, summary, input, select, textarea, [tabindex="0"]')]
-        .filter(element => !element.disabled && element.getClientRects().length > 0);
+        .filter(element => !('disabled' in element && element.disabled) && element.getClientRects().length > 0);
       const first = focusable[0];
       const last = focusable.at(-1);
       if (event.shiftKey && document.activeElement === first) {

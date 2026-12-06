@@ -11,7 +11,7 @@ const root = document.querySelector('[data-mail-chat]');
 const dialogs = root.querySelector('[data-mail-dialogs]');
 const scroller = root.querySelector('[data-mail-scroll]');
 const messages = root.querySelector('[data-mail-messages]');
-const composer = root.querySelector('[data-mail-composer]');
+const composer = root.querySelector('form[data-mail-composer]');
 const older = root.querySelector('[data-mail-older]');
 const newer = root.querySelector('[data-mail-newer]');
 const empty = root.querySelector('[data-mail-empty]');
@@ -369,7 +369,7 @@ if (messages) {
     });
 
     // Opened at the latest message, or at the first one not read yet.
-    const navigation = performance.getEntriesByType('navigation')[0];
+    const navigation = /** @type {PerformanceNavigationTiming | undefined} */ (performance.getEntriesByType('navigation')[0]);
     if (!historyPage && navigation?.type !== 'back_forward') {
         const marker = messages.querySelector('#mail-unread');
         if (marker) {
@@ -411,11 +411,11 @@ if (messages) {
 
 if (composer) {
     const field = composer.querySelector('[data-editor]');
-    const textarea = composer.elements.text;
+    const textarea = /** @type {HTMLTextAreaElement} */ (composer.elements.namedItem('text'));
     const error = composer.querySelector('[data-mail-error]');
     const button = composer.querySelector('button[type="submit"]');
     const editing = composer.querySelector('[data-mail-editing]');
-    const file = composer.elements.attachment;
+    const file = /** @type {HTMLInputElement | null} */ (composer.elements.namedItem('attachment'));
     const chip = composer.querySelector('[data-mail-file]');
     let editedId = 0;
     let draft = '';
@@ -481,12 +481,12 @@ if (composer) {
     });
 
     root.addEventListener('click', (event) => {
-        const summary = event.target.closest('[data-mail-edit] > summary');
+        const summary = /** @type {Element} */ (event.target).closest('[data-mail-edit] > summary');
         if (!summary) {
             return;
         }
         event.preventDefault();
-        summary.closest('[data-site-popover]').open = false;
+        summary.closest('details[data-site-popover]').open = false;
         const message = summary.closest('[data-message-id]');
         if (!editedId) {
             draft = textarea.value;
@@ -497,7 +497,7 @@ if (composer) {
         if (file) {
             file.closest('[data-mail-attach]').hidden = true;
         }
-        setText(message.querySelector('[data-mail-source]').value);
+        setText(message.querySelector('textarea[data-mail-source]').value);
     });
 
     composer.addEventListener('submit', async (event) => {
@@ -550,15 +550,15 @@ if (composer) {
 /* Deleting and clearing: a confirmation over the page */
 
 root.addEventListener('click', (event) => {
-    const summary = event.target.closest('[data-mail-modal]:not([data-mail-edit]) > summary');
+    const summary = /** @type {Element} */ (event.target).closest('[data-mail-modal]:not([data-mail-edit]) > summary');
     if (!summary) {
         return;
     }
 
     event.preventDefault();
-    const menu = summary.closest('[data-site-popover]');
+    const menu = summary.closest('details[data-site-popover]');
     const message = summary.closest('[data-message-id]');
-    const form = summary.parentElement.querySelector('form').cloneNode(true);
+    const form = /** @type {HTMLFormElement} */ (summary.parentElement.querySelector('form').cloneNode(true));
     const question = form.querySelector('[data-mail-question]');
     question?.remove();
     menu.open = false;
@@ -593,9 +593,9 @@ async function change(action, data) {
 
 /* The search for a recipient */
 
-const search = root.querySelector('[data-mail-search]');
+const search = root.querySelector('form[data-mail-search]');
 if (search) {
-    const input = search.elements.recipient;
+    const input = /** @type {HTMLInputElement} */ (search.elements.namedItem('recipient'));
     const results = root.querySelector('[data-mail-results]');
     let searchTimer;
     let searchRequest;

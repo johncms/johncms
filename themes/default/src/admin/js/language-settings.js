@@ -7,8 +7,8 @@ document.querySelectorAll('[data-language-settings]').forEach(function (form) {
 
   function update() {
     rows.forEach(function (row) {
-      const isDefault = row.querySelector('[data-language-default]').checked;
-      const enabled = row.querySelector('[data-language-enabled]');
+      const isDefault = row.querySelector('input[data-language-default]').checked;
+      const enabled = row.querySelector('input[data-language-enabled]');
 
       if (isDefault) {
         enabled.checked = true;

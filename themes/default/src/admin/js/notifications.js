@@ -27,7 +27,7 @@ document.addEventListener('admin:offcanvas-loaded', function (event) {
 });
 
 document.addEventListener('click', function (event) {
-  const cancel = event.target.closest('[data-notifications-clear-cancel]');
+  const cancel = /** @type {Element} */ (event.target).closest('[data-notifications-clear-cancel]');
   if (!cancel) {
     return;
   }
@@ -43,7 +43,7 @@ document.addEventListener('click', function (event) {
 });
 
 document.addEventListener('submit', async function (event) {
-  const form = event.target.closest('[data-notifications-clear]');
+  const form = /** @type {Element} */ (event.target).closest('form[data-notifications-clear]');
   if (!form) {
     return;
   }

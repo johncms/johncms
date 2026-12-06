@@ -125,7 +125,7 @@ if (stack) {
   document.addEventListener('live-list:update', showMarked);
 
   document.addEventListener('click', event => {
-    const trigger = event.target.closest('[data-toast-show]');
+    const trigger = /** @type {Element} */ (event.target).closest('[data-toast-show]');
 
     if (trigger) {
       toast(trigger.dataset.toastMessage, {type: trigger.dataset.toastShow});

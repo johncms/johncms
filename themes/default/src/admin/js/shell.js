@@ -52,11 +52,11 @@ function toggleFolded() {
 }
 
 document.addEventListener('click', function (event) {
-  if (event.target.closest('[data-admin-nav-open]')) {
+  if (/** @type {Element} */ (event.target).closest('[data-admin-nav-open]')) {
     setNavOpen(true);
-  } else if (event.target.closest('[data-admin-nav-close]')) {
+  } else if (/** @type {Element} */ (event.target).closest('[data-admin-nav-close]')) {
     setNavOpen(false);
-  } else if (event.target.closest('[data-admin-sidebar-fold]')) {
+  } else if (/** @type {Element} */ (event.target).closest('[data-admin-sidebar-fold]')) {
     toggleFolded();
   }
 });

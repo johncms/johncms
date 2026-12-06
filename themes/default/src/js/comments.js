@@ -12,7 +12,7 @@ import { clearEditor, focusEditor, whenEditorReady } from './editor';
 // the page of a module, and the guestbook, whose entries answer one another the same way. The
 // comments are swapped by the live list, so the clicks are taken on the whole discussion.
 document.querySelectorAll('[data-comments]').forEach(discussion => {
-  const field = discussion.querySelector('[data-comment-reply-field]')?.form.querySelector('[data-editor]');
+  const field = discussion.querySelector('input[data-comment-reply-field]')?.form.querySelector('[data-editor]');
   const reply = replyLabel(discussion);
   if (field) {
     whenEditorReady(field).then(editor => {
@@ -21,7 +21,7 @@ document.querySelectorAll('[data-comments]').forEach(discussion => {
   }
 
   discussion.addEventListener('click', event => {
-    const answer = event.target.closest('[data-comment-reply]');
+    const answer = /** @type {Element} */ (event.target).closest('[data-comment-reply]');
     if (answer && reply) {
       event.preventDefault();
       reply.set(answer.closest('[data-comment]'));
@@ -31,7 +31,7 @@ document.querySelectorAll('[data-comments]').forEach(discussion => {
 
     // The comment an answer recalls is shown where it is when it is on this page; its address
     // finds the page it is on otherwise.
-    const recalled = event.target.closest('[data-comment-reply-to]');
+    const recalled = /** @type {Element} */ (event.target).closest('[data-comment-reply-to]');
     if (recalled && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
       const target = discussion.querySelector('[data-comment-id="' + CSS.escape(recalled.dataset.commentReplyTo) + '"]');
       if (target) {
@@ -98,7 +98,7 @@ function enableQuotes(discussion, editor, reply) {
   discussion.addEventListener('live-list:update', reveal);
 
   discussion.addEventListener('click', event => {
-    const comment = event.target.closest('[data-comment-quote]')?.closest('[data-comment]');
+    const comment = /** @type {Element} */ (event.target).closest('[data-comment-quote]')?.closest('[data-comment]');
     if (!comment) return;
     // In the forum the button is a link to the page of the answer, the way without the script.
     event.preventDefault();

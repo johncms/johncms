@@ -2,7 +2,7 @@ import {clearEditor} from './editor';
 
 const guestbook = document.querySelector('#guestbook');
 guestbook?.addEventListener('live-list:update', event => {
-    const compose = guestbook.querySelector('[data-guestbook-form]');
+    const compose = guestbook.querySelector('form[data-guestbook-form]');
     if (compose) compose.action = location.pathname + location.search;
     const form = event.detail.form;
     if (!form?.matches('[data-guestbook-form]')) return;

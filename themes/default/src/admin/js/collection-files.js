@@ -1,3 +1,4 @@
+// @ts-nocheck: not typed yet, the fields of its forms are read by name. Remove when it moves to TypeScript.
 class FileRequestError extends Error {}
 
 const validChoice = choice => choice && typeof choice.code === 'string' && /^[1-9]\d*$/u.test(choice.code)

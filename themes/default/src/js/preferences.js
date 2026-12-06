@@ -1,6 +1,6 @@
 // Public preferences use the same server contracts as before: siteTheme and ?setlng=.
 // The topbar and the sidebar each carry a picker; only one of them is visible at a width.
-const pickers = [...document.querySelectorAll('[data-site-theme-picker]')];
+const pickers = [...document.querySelectorAll('details[data-site-theme-picker]')];
 if (pickers.length) {
   const system = window.matchMedia('(prefers-color-scheme: dark)');
   const schemes = ['light', 'dark', 'auto'];
@@ -34,7 +34,7 @@ if (pickers.length) {
   }
 
   pickers.forEach(picker => picker.addEventListener('click', event => {
-    const button = event.target.closest('[data-site-theme]');
+    const button = /** @type {Element} */ (event.target).closest('[data-site-theme]');
     if (!button || !schemes.includes(button.dataset.siteTheme)) return;
     selected = button.dataset.siteTheme;
     document.cookie = 'siteTheme=' + selected + '; path=/; max-age=31536000; SameSite=Lax';
@@ -47,7 +47,7 @@ if (pickers.length) {
 }
 
 const current = new URL(window.location.href);
-document.querySelectorAll('[data-site-language]').forEach(link => {
+document.querySelectorAll('a[data-site-language]').forEach(link => {
   const url = new URL(current);
   url.searchParams.set('setlng', link.dataset.siteLanguage);
   link.href = url.toString();
@@ -59,21 +59,21 @@ if (current.searchParams.has('setlng')) {
 
 // Native disclosures also close on Escape and when clicking outside them.
 document.addEventListener('click', event => {
-  document.querySelectorAll('[data-site-popover][open]').forEach(details => {
-    if (!details.contains(event.target)) details.open = false;
+  document.querySelectorAll('details[data-site-popover][open]').forEach(details => {
+    if (!details.contains(/** @type {Node} */ (event.target))) details.open = false;
   });
 
   // A menu of actions closes once one is chosen. On the next turn: the click still submits its
   // form, and whatever the action opens (a confirmation, an inline form) finds the menu gone.
-  const chosen = event.target.closest('[data-site-popover-autoclose][open] .site-popover__item');
+  const chosen = /** @type {Element} */ (event.target).closest('[data-site-popover-autoclose][open] .site-popover__item');
   if (chosen) {
-    const menu = chosen.closest('[data-site-popover]');
+    const menu = chosen.closest('details[data-site-popover]');
     setTimeout(() => { menu.open = false; });
   }
 });
 document.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;
-  document.querySelectorAll('[data-site-popover][open]').forEach(details => {
+  document.querySelectorAll('details[data-site-popover][open]').forEach(details => {
     details.open = false;
     details.querySelector('summary').focus();
   });

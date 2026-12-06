@@ -1,3 +1,4 @@
+// @ts-nocheck: not typed yet, the fields of its forms are read by name. Remove when it moves to TypeScript.
 /** Name/code binding uses the same multilingual transliteration as the server writer. */
 document.querySelectorAll('[data-slug-field]').forEach(root => {
   const form = root.closest('form');

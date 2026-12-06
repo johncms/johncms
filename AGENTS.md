@@ -158,7 +158,7 @@ Before committing:
 
 * Changes are scoped to the task.
 * No unrelated files were modified.
-* The verification gate passes — the lint and tests of the scripts (`npm run lint`, `npm test`), then style check, static analysis, tests and the Twig checks (`composer check`), the same list CI runs:
+* The verification gate passes — the lint, types and tests of the scripts (`npm run lint`, `npm run typecheck`, `npm test`), then style check, static analysis, tests and the Twig checks (`composer check`), the same list CI runs:
 
 ```bash
 sh .agents/scripts/verify.sh

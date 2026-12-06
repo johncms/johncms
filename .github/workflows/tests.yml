@@ -32,9 +32,10 @@ jobs:
           CI: true
 
       # The scripts of the themes, as the local gate checks them before the PHP list.
-      - name: Lint and test the scripts
+      - name: Lint, type-check and test the scripts
         run: |
           npm run lint
+          npm run typecheck
           npm test
 
       - name: Get composer cache directory

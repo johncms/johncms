@@ -3,7 +3,7 @@
  * SMTP, the command of sendmail. Without the script every card stays visible.
  */
 document.querySelectorAll('[data-mail-settings]').forEach(function (form) {
-  const transports = form.querySelectorAll('[data-mail-transport]');
+  const transports = form.querySelectorAll('input[data-mail-transport]');
   const cards = form.querySelectorAll('[data-mail-for]');
 
   function update() {

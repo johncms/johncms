@@ -7,7 +7,7 @@ const COPIED_FOR = 1500;
 const shareSheet = typeof navigator.share === 'function' && window.matchMedia('(pointer: coarse)').matches;
 const clipboard = typeof navigator.clipboard?.writeText === 'function';
 
-for (const share of document.querySelectorAll('[data-share]')) {
+for (const share of document.querySelectorAll('details[data-share]')) {
     const url = new URL(share.dataset.shareUrl, window.location.href).href;
 
     if (shareSheet) {

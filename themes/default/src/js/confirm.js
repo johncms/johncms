@@ -97,7 +97,7 @@ export function confirmAction({title, text = '', button = '', tone = 'danger', f
  */
 export function showActionForm(title, form, restoreFocus, {text = '', onSubmit = null} = {}) {
   modal ??= new Modal(element);
-  const fields = element.querySelector('[data-confirm-fields]');
+  const fields = element.querySelector('form[data-confirm-fields]');
   const accept = element.querySelector('[data-confirm-accept]');
   const cancel = element.querySelector('[data-confirm-cancel]');
   const buttons = Array.from(form.querySelectorAll('button'));
@@ -141,7 +141,7 @@ export function showActionForm(title, form, restoreFocus, {text = '', onSubmit =
 }
 
 document.addEventListener('submit', async event => {
-  const form = event.target.closest('form[data-confirm]');
+  const form = /** @type {Element} */ (event.target).closest('form[data-confirm]');
 
   if (!form) {
     return;
@@ -172,14 +172,14 @@ document.addEventListener('submit', async event => {
   }
 
   if (yes && form.isConnected) {
-    setAnswer(form, new FormData(element.querySelector('[data-confirm-fields]')));
+    setAnswer(form, new FormData(element.querySelector('form[data-confirm-fields]')));
     approved.add(form);
     form.requestSubmit(submitter?.isConnected ? submitter : null);
   }
 }, true);
 
 document.addEventListener('click', event => {
-  const link = event.target.closest('a[data-confirm-form]');
+  const link = /** @type {Element} */ (event.target).closest('a[data-confirm-form]');
   const form = link ? document.getElementById(link.dataset.confirmForm) : null;
 
   if (!(form instanceof HTMLFormElement) || !form.matches('[data-confirm]')) {

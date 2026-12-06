@@ -20,9 +20,10 @@ export async function createEditor(textarea, { language, uploadUrl }) {
   const locale = language.replaceAll('_', '-').toLowerCase();
   const translation = translations[`/node_modules/ckeditor5/dist/translations/${locale}.js`]
     ?? translations[`/node_modules/ckeditor5/dist/translations/${locale.split('-')[0]}.js`];
-  const dictionary = translation ? (await translation()).default : null;
+  const dictionary = translation ? /** @type {{default: import('ckeditor5').Translations}} */ (await translation()).default : null;
   const uiLanguage = dictionary ? Object.keys(dictionary)[0] : 'en';
 
+  /** @type {import('ckeditor5').EditorConfig['plugins']} */
   const plugins = [
     Essentials, PendingActions, Paragraph, Heading, Bold, Italic, Underline, Strikethrough,
     List, Link, CodeBlock, BlockQuote, ImageBlock, ImageInline, ImageInsertViaUrl, ImageResize, ImageStyle,
@@ -78,12 +79,13 @@ export async function createEditor(textarea, { language, uploadUrl }) {
         { model: 'heading2', view: 'h2', title: 'Heading 2', class: 'ck-heading_heading2' },
         { model: 'heading3', view: 'h3', title: 'Heading 3', class: 'ck-heading_heading3' },
         { model: 'heading4', view: 'h4', title: 'Heading 4', class: 'ck-heading_heading4' },
-        ...['success', 'info', 'danger', 'warning'].map(type => ({
+        // The types of CKEditor name a model of an element heading*, the editor takes any name.
+        .../** @type {import('ckeditor5').HeadingOption[]} */ (/** @type {unknown} */ (['success', 'info', 'danger', 'warning'].map(type => ({
           model: `alert${type[0].toUpperCase()}${type.slice(1)}`,
           view: { name: 'div', classes: ['alert', `alert-${type}`] },
           title: `alert-${type}`,
           class: `alert alert-${type}`,
-        })),
+        })))),
       ],
     },
     ...(uploadUrl ? { simpleUpload: { uploadUrl, headers: { ...csrfHeaders(), 'X-Requested-With': 'XMLHttpRequest' } } } : {}),

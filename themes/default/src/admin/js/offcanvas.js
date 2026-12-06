@@ -59,7 +59,7 @@ panels.forEach(function (panel) {
   }
 
   document.addEventListener('click', function (event) {
-    const trigger = event.target.closest('a');
+    const trigger = /** @type {Element} */ (event.target).closest('a');
     const navigation = trigger && panel.contains(trigger)
       && panel.dataset.adminOffcanvasNavigation === new URL(trigger.href).pathname;
     const target = trigger?.dataset.adminOffcanvasTarget;

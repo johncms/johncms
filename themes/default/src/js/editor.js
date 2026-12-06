@@ -5,6 +5,7 @@
 const editors = new WeakMap();
 let editorModule;
 
+/** @param {ParentNode} [root] */
 export function editorFields(root = document) {
   return [...root.querySelectorAll('[data-editor]')];
 }
@@ -103,7 +104,7 @@ export function insertAddressee(editor, name) {
 
 // Links and buttons that answer someone, for pages with one editor: data-editor-reply="name".
 document.addEventListener('click', event => {
-  const trigger = event.target.closest('[data-editor-reply]');
+  const trigger = /** @type {Element} */ (event.target).closest('[data-editor-reply]');
   const field = editorFields()[0];
   if (!trigger || !field) return;
   event.preventDefault();
@@ -114,9 +115,9 @@ document.addEventListener('click', event => {
  * Starts the editors of the fields that came after the page: a form a script or a live list put
  * on it. A field already started is left alone.
  */
-export function setUpEditors(root = document) {
+export function setUpEditors(/** @type {ParentNode} */ root = document) {
   editorFields(root).filter(field => !editors.has(field)).forEach(initialize);
 }
 
 setUpEditors();
-document.addEventListener('live-list:update', event => setUpEditors(event.target));
+document.addEventListener('live-list:update', event => setUpEditors(/** @type {Element} */ (event.target)));

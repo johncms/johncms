@@ -5,7 +5,7 @@ Follow the protocol in `.agents/review/README.md`.
 
 ## Deterministic Gate
 
-Report the outcome of `sh .agents/scripts/verify.sh` — the lint and tests of the scripts, then
+Report the outcome of `sh .agents/scripts/verify.sh` — the lint, types and tests of the scripts, then
 `composer check`: the coding standard, PHPStan, both test suites, the Twig lint and the `ide-twig.json` check. Every failure is a `BLOCKER`. Quote the failing output, do not summarize it
 as "some tests fail".
 

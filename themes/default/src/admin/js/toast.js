@@ -126,7 +126,7 @@ if (stack) {
   document.addEventListener('admin:offcanvas-loaded', showMarked);
 
   document.addEventListener('click', event => {
-    const trigger = event.target.closest('[data-admin-toast-show]');
+    const trigger = /** @type {Element} */ (event.target).closest('[data-admin-toast-show]');
 
     if (trigger) {
       toast(trigger.dataset.adminToastMessage, {type: trigger.dataset.adminToastShow});

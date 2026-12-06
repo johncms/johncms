@@ -1,3 +1,4 @@
+// @ts-nocheck: third-party code, kept as it was downloaded.
 /*! Magnific Popup - v1.1.0 - 2016-02-20
 * http://dimsemenov.com/plugins/magnific-popup/
 * Copyright (c) 2016 Dmitry Semenov; */

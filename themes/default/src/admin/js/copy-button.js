@@ -3,12 +3,12 @@
  * turns into a tick for a moment so that the copy is seen to have happened.
  */
 document.addEventListener('click', function (event) {
-  const button = event.target.closest('[data-copy]');
+  const button = /** @type {Element} */ (event.target).closest('[data-copy]');
   if (!button) {
     return;
   }
 
-  const field = document.querySelector(button.dataset.copy);
+  const field = /** @type {HTMLInputElement | HTMLTextAreaElement | null} */ (document.querySelector(button.dataset.copy));
   if (!field || !navigator.clipboard) {
     return;
   }

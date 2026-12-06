@@ -3,11 +3,11 @@
  * preview shows the first title with the chosen color and style.
  */
 document.querySelectorAll('[data-ad-form]').forEach(function (form) {
-  const name = form.querySelector('[data-ad-name]');
-  const color = form.querySelector('[data-ad-color]');
-  const picker = form.querySelector('[data-ad-color-picker]');
+  const name = form.querySelector('input[data-ad-name]');
+  const color = form.querySelector('input[data-ad-color]');
+  const picker = form.querySelector('input[data-ad-color-picker]');
   const preview = form.querySelector('[data-ad-preview]');
-  const styles = form.querySelectorAll('[data-ad-style]');
+  const styles = form.querySelectorAll('input[data-ad-style]');
   const hex = /^[\da-f]{6}$/i;
   const classes = {bold: 'fw-bold', italic: 'fst-italic', underline: 'text-decoration-underline'};
 

@@ -1,0 +1,29 @@
+{
+    "compilerOptions": {
+        "strict": false,
+        "target": "ES2022",
+        "module": "ESNext",
+        "moduleResolution": "Bundler",
+        "lib": [
+            "ES2023",
+            "DOM",
+            "DOM.Iterable"
+        ],
+        "allowJs": true,
+        "checkJs": true,
+        "noEmit": true,
+        "skipLibCheck": true,
+        "resolveJsonModule": true,
+        "types": [
+            "vite/client"
+        ],
+        "moduleDetection": "force"
+    },
+    "include": [
+        "themes/*/src/**/*.js",
+        "themes/*/src/**/*.d.ts"
+    ],
+    "exclude": [
+        "themes/*/src/admin/icons/*.js"
+    ]
+}

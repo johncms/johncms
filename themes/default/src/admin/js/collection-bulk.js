@@ -1,3 +1,4 @@
+// @ts-nocheck: not typed yet, the fields of its forms are read by name. Remove when it moves to TypeScript.
 /**
  * The selection of the list of the items: a box in the head selects the page, a bar at the foot of
  * the list says how many are chosen and offers what can be done to them. The choice survives a

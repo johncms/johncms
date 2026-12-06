@@ -203,7 +203,7 @@ export class Smilies extends Plugin {
 
   init() {
     const editor = this.editor;
-    const config = editor.config.get('siteSmilies');
+    const config = /** @type {SmiliesConfig} */ (editor.config.get('siteSmilies'));
     const load = () => loadSets(config.url);
     // Asked at once: the codes of the text become pictures as soon as it is there, and from the
     // cache of the browser it is there before the editor is drawn.
@@ -272,6 +272,8 @@ export class Smilies extends Plugin {
     });
   }
 }
+
+/** @typedef {ReturnType<typeof smiliesConfig>} SmiliesConfig */
 
 export function smiliesConfig(dataset) {
   return {

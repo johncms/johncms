@@ -5,7 +5,7 @@
  * copied link does not switch the language again.
  */
 document.addEventListener('click', function (event) {
-  const link = event.target.closest('[data-language-link]');
+  const link = /** @type {Element} */ (event.target).closest('[data-language-link]');
   if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
     return;
   }

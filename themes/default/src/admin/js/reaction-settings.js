@@ -4,11 +4,11 @@
  */
 document.querySelectorAll('[data-reaction-set]').forEach(root => {
   const list = root.querySelector('[data-reaction-chosen]');
-  const template = root.querySelector('[data-reaction-template]');
+  const template = root.querySelector('template[data-reaction-template]');
   const empty = root.querySelector('[data-reaction-empty]');
   const status = root.querySelector('[data-reaction-status]');
-  const search = root.querySelector('[data-reaction-search]');
-  const offers = [...root.querySelectorAll('[data-reaction-add]')];
+  const search = root.querySelector('input[data-reaction-search]');
+  const offers = [...root.querySelectorAll('button[data-reaction-add]')];
   const limit = Number(root.dataset.limit);
   const rows = () => [...list.querySelectorAll('[data-reaction-row]')];
 
@@ -16,8 +16,8 @@ document.querySelectorAll('[data-reaction-set]').forEach(root => {
     const entries = rows();
     const chosen = new Set(entries.map(row => row.dataset.code));
     entries.forEach((row, index) => {
-      row.querySelector('[data-reaction-op="up"]').disabled = index === 0;
-      row.querySelector('[data-reaction-op="down"]').disabled = index === entries.length - 1;
+      row.querySelector('button[data-reaction-op="up"]').disabled = index === 0;
+      row.querySelector('button[data-reaction-op="down"]').disabled = index === entries.length - 1;
     });
     for (const offer of offers) {
       offer.disabled = chosen.has(offer.dataset.reactionAdd) || entries.length >= limit;
@@ -28,9 +28,9 @@ document.querySelectorAll('[data-reaction-set]').forEach(root => {
   refresh();
 
   root.addEventListener('click', event => {
-    const add = event.target.closest('[data-reaction-add]');
+    const add = /** @type {Element} */ (event.target).closest('button[data-reaction-add]');
     if (add && !add.disabled) {
-      const row = template.content.firstElementChild.cloneNode(true);
+      const row = /** @type {HTMLElement} */ (template.content.firstElementChild.cloneNode(true));
       row.dataset.code = add.dataset.reactionAdd;
       row.querySelector('input').value = add.dataset.reactionAdd;
       row.querySelector('img').src = add.dataset.picture;
@@ -41,7 +41,7 @@ document.querySelectorAll('[data-reaction-set]').forEach(root => {
       return;
     }
 
-    const button = event.target.closest('[data-reaction-op]');
+    const button = /** @type {Element} */ (event.target).closest('button[data-reaction-op]');
     if (!button || button.disabled) return;
     const row = button.closest('[data-reaction-row]');
     const operation = button.dataset.reactionOp;

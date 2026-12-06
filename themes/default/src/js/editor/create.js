@@ -21,9 +21,10 @@ export async function createEditor(textarea, dataset) {
   const locale = language.replaceAll('_', '-').toLowerCase();
   const translation = translations[`/node_modules/ckeditor5/dist/translations/${locale}.js`]
     ?? translations[`/node_modules/ckeditor5/dist/translations/${locale.split('-')[0]}.js`];
-  const dictionary = translation ? (await translation()).default : null;
+  const dictionary = translation ? /** @type {{default: import('ckeditor5').Translations}} */ (await translation()).default : null;
   const uiLanguage = dictionary ? Object.keys(dictionary)[0] : 'en';
 
+  /** @type {import('ckeditor5').EditorConfig['plugins']} */
   const plugins = [
     Essentials, PendingActions, Paragraph, Heading, Bold, Italic, List, Link, CodeBlock, BlockQuote,
     ImageBlock, ImageInline, ImageInsertViaUrl, ImageResize, ImageStyle, ImageToolbar, ImageCaption,

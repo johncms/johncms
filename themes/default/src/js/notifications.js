@@ -136,7 +136,7 @@ if (panel) {
   }
 
   document.addEventListener('click', event => {
-    const link = event.target.closest('a');
+    const link = /** @type {Element} */ (event.target).closest('a');
     if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target) {
       return;
     }
@@ -155,7 +155,7 @@ if (panel) {
   // The dialog of the site asks first (src/js/confirm.js) and holds the form back until the answer
   // is yes; the form that gets through is sent here and the panel shows the list after it.
   document.addEventListener('submit', async event => {
-    const form = event.target.closest('[data-site-notifications-clear]');
+    const form = /** @type {Element} */ (event.target).closest('form[data-site-notifications-clear]');
     if (!form || event.defaultPrevented || !panel.contains(form)) {
       return;
     }

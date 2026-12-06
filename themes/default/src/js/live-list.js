@@ -220,7 +220,7 @@ function initLiveList(root) {
   // Back from another page the browser may show the HTML it got first, without what the list
   // brought later: the comment just added, for instance. An entry the list has written to is
   // asked for again then.
-  const navigation = performance.getEntriesByType('navigation')[0];
+  const navigation = /** @type {PerformanceNavigationTiming | undefined} */ (performance.getEntriesByType('navigation')[0]);
 
   if (history.state?.liveList && navigation?.type === 'back_forward') {
     load(new URL(location.href), {history: 'none'});

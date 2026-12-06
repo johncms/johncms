@@ -46,7 +46,7 @@ document.querySelectorAll('[data-admin-icon-gallery]').forEach(async function (g
     filter();
 
     grid.addEventListener('click', async function (event) {
-      const button = event.target.closest('[data-icon-name]');
+      const button = /** @type {Element} */ (event.target).closest('[data-icon-name]');
       if (!button || !navigator.clipboard) {
         return;
       }

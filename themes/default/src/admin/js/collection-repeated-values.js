@@ -1,3 +1,4 @@
+// @ts-nocheck: not typed yet, the fields of its forms are read by name. Remove when it moves to TypeScript.
 import { createRelationPicker } from './relation-picker';
 import { initializeAdminEditors, labelAdminEditors, removeAdminEditors, focusAdminEditor, setAdminEditorValue } from './editor';
 

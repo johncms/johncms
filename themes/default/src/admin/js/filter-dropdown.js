@@ -4,7 +4,7 @@
  * open for a click into a field, and the menu keeps working after a live list redraws it.
  */
 document.addEventListener('input', event => {
-  const field = event.target.closest('[data-filter-search]');
+  const field = /** @type {Element} */ (event.target).closest('input[data-filter-search]');
   if (!field) return;
   const query = field.value.trim().toLocaleLowerCase();
   field.closest('.dropdown-menu').querySelectorAll('.dropdown-item').forEach(item => {
@@ -13,7 +13,7 @@ document.addEventListener('input', event => {
 });
 
 document.addEventListener('shown.bs.dropdown', event => {
-  event.target.closest('.dropdown')?.querySelector('[data-filter-search]')?.focus();
+  /** @type {Element} */ (event.target).closest('.dropdown')?.querySelector('[data-filter-search]')?.focus();
 });
 
 /**
@@ -36,8 +36,8 @@ const apply = custom => {
 };
 
 for (const type of ['input', 'change', 'keydown']) {
-  document.addEventListener(type, event => {
-    const custom = event.target.closest?.('[data-filter-custom]');
+  document.addEventListener(type, (/** @type {KeyboardEvent} */ event) => {
+    const custom = event.target instanceof Element ? event.target.closest('[data-filter-custom]') : null;
     if (!custom) return;
     event.stopPropagation();
     if (type === 'keydown' && event.key === 'Enter') {
@@ -48,6 +48,6 @@ for (const type of ['input', 'change', 'keydown']) {
 }
 
 document.addEventListener('click', event => {
-  const button = event.target.closest('[data-filter-apply]');
+  const button = /** @type {Element} */ (event.target).closest('[data-filter-apply]');
   if (button) apply(button.closest('[data-filter-custom]'));
 });

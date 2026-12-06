@@ -69,7 +69,7 @@ if (element) {
   }
 
   document.addEventListener('click', function (event) {
-    const trigger = event.target.closest('[data-admin-modal]');
+    const trigger = /** @type {Element} */ (event.target).closest('[data-admin-modal]');
 
     if (!trigger || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
       return;
@@ -80,8 +80,8 @@ if (element) {
   });
 
   document.addEventListener('submit', function (event) {
-    const form = event.target;
-    const submitter = event.submitter;
+    const form = /** @type {HTMLFormElement} */ (event.target);
+    const submitter = /** @type {HTMLButtonElement | HTMLInputElement | null} */ (event.submitter);
 
     if (!form.hasAttribute('data-admin-modal') && !submitter?.hasAttribute('data-admin-modal')) {
       return;

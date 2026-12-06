@@ -23,13 +23,13 @@ import { focusEditor, setUpEditors, whenEditorReady } from './editor';
 const OPEN = 'site-forum-post--editing';
 
 document.addEventListener('click', async event => {
-  const cancel = event.target.closest('[data-forum-edit-cancel]');
+  const cancel = /** @type {Element} */ (event.target).closest('[data-forum-edit-cancel]');
   if (cancel) {
     close(cancel.closest('[data-comment]'));
     return;
   }
 
-  const link = event.target.closest('a[data-forum-edit]');
+  const link = /** @type {Element} */ (event.target).closest('a[data-forum-edit]');
   if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
     return;
   }

@@ -5,7 +5,7 @@
 document.querySelectorAll('[data-language-switch]').forEach(function (switcher) {
   const form = switcher.closest('form') || document;
   const panels = form.querySelectorAll('[data-language-panel]');
-  const value = switcher.querySelector('[data-language-value]');
+  const value = switcher.querySelector('input[data-language-value]');
   const label = switcher.querySelector('[data-language-label]');
   const checkTemplate = switcher.querySelector('template[data-language-check]');
   const options = switcher.querySelectorAll('[data-language-option]');

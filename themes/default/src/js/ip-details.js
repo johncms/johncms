@@ -23,13 +23,13 @@ const panel = document.querySelector('[data-site-ip-details-panel]');
 if (panel) {
     const offcanvas = Offcanvas.getOrCreateInstance(panel);
     const body = panel.querySelector('.offcanvas-body');
-    const loading = document.querySelector('[data-site-ip-details-loading]');
-    const error = document.querySelector('[data-site-ip-details-error]');
+    const loading = document.querySelector('template[data-site-ip-details-loading]');
+    const error = document.querySelector('template[data-site-ip-details-error]');
     let pending = null;
     let trigger = null;
 
     document.addEventListener('click', async event => {
-        const link = event.target.closest('a[data-site-ip-details-open]');
+        const link = /** @type {Element} */ (event.target).closest('a[data-site-ip-details-open]');
         if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target) {
             return;
         }
