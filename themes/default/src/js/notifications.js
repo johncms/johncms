@@ -37,7 +37,7 @@ if (panel) {
 
   // Storage may be unavailable (private mode, blocked site data): the bell then simply never rings.
   function rememberUnread(count) {
-    let seen = null;
+    let seen;
     try {
       seen = window.localStorage.getItem(seenKey);
       window.localStorage.setItem(seenKey, String(count));

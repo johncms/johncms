@@ -22,6 +22,9 @@
 #   resolves to. It is generated from the same registry the loader uses, and a module added to
 #   the configuration leaves it stale, with template navigation quietly broken. Regenerate with:
 #     docker exec $(docker ps -q -f name=johncms.php-fpm) php system/bin/console twig:ide-config
+#
+# The scripts of the themes are checked first, on the host, since the php-fpm image has no Node:
+# `npm run lint` (ESLint, eslint.config.js) and `npm test` (Vitest, tests/js). See .agents/testing.md.
 
 set -e
 
@@ -41,6 +44,21 @@ if [ -z "$CONTAINER" ]; then
     echo "Error: the ${PROJECT_NAME}.php-fpm container is not running. Start it with 'docker compose up -d'." >&2
     exit 1
 fi
+
+if ! command -v npm >/dev/null 2>&1; then
+    echo "Error: npm is not installed: the scripts of the themes are checked with Node on the host." >&2
+    exit 1
+fi
+
+if [ ! -d "$ROOT/node_modules" ]; then
+    echo "Error: the packages of the scripts are not installed. Run 'npm install' first." >&2
+    exit 1
+fi
+
+echo "==> scripts: lint"
+(cd "$ROOT" && npm run --silent lint)
+echo "==> scripts: tests"
+(cd "$ROOT" && npm run --silent test)
 
 # -v prints the name of every step before it runs, so a failure says which one it was.
 docker exec "$CONTAINER" composer -v check

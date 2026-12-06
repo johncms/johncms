@@ -25,7 +25,7 @@ guide first:
 * Writing or changing a template or its styles (namespaces, environments, components, Bootstrap components), requests of a page's script and "who is online" → read `.agents/templates.md`
 * Validating a form, adding a validation rule, messages of a rule → read `.agents/validation.md`
 * Asking a form for a captcha, adding a captcha provider → read `.agents/captcha.md`
-* Writing a test: the two suites, the harness of a functional test, accounts and fixtures → read `.agents/testing.md`
+* Writing a test: the two suites, the harness of a functional test, accounts and fixtures, the tests of the scripts → read `.agents/testing.md`
 * Adding or changing a system diagnostic check → read `.agents/system-checks.md`
 * Self-review, when the user asks for it (architecture, security, PHP quality, localization) → read `.agents/review/README.md`
 
@@ -158,7 +158,7 @@ Before committing:
 
 * Changes are scoped to the task.
 * No unrelated files were modified.
-* The verification gate passes — style check, static analysis, tests and the Twig checks (`composer check`, the same list CI runs):
+* The verification gate passes — the lint and tests of the scripts (`npm run lint`, `npm test`), then style check, static analysis, tests and the Twig checks (`composer check`), the same list CI runs:
 
 ```bash
 sh .agents/scripts/verify.sh

@@ -1,6 +1,7 @@
 # Tests
 
-Two suites, run by the same command:
+Two suites of the PHP code, run by the same command (the scripts of the themes have their own,
+see [Scripts](#scripts)):
 
 ```bash
 docker exec $(docker ps -q -f name=johncms.php-fpm) composer test            # both
@@ -185,6 +186,36 @@ the system check page skips MySQL-only checks for SQLite and is crawled on both 
 
 When a request answers 500, `handleRequest(..., catch: false)` hands the test the exception the
 kernel would have logged.
+
+## Scripts
+
+The scripts of the themes have a suite of their own: Vitest, in `tests/js`, each file in a page
+of its own (happy-dom). ESLint (`eslint.config.js`) looks for mistakes only — an unused variable,
+a name that is not defined — and leaves the formatting alone.
+
+```bash
+npm test            # once, as the gate runs it
+npm run test:watch  # again on every change
+npm run lint
+```
+
+They run on the host — the php-fpm image has no Node — and `verify.sh` runs both before
+`composer check`.
+
+* A script sets itself up on the markup as it loads. The test puts the markup on the page first,
+  with the data attributes the template gives it, then imports the script, in `beforeAll`: one
+  import per file, since its handlers stay on the document.
+* The server is `fakeServer()` (`tests/js/support/server.js`): `fetch` answers with what its
+  handler returns and every request is kept. Assert what the script sent — the address, the
+  method, the headers, the fields — and what the page shows after the answer; `settle()` lets
+  the answer and what the script does with it run.
+* A script with a timer, the poll of the chat, takes fake timers for `setTimeout` alone and waits
+  with `setImmediate` (`mail-chat.test.js`).
+* What the test is not about — CKEditor, the dialog of Bootstrap — is replaced with `vi.mock`.
+* happy-dom lays nothing out: sizes and positions are zero. A script that reads them gets a stub
+  of `getBoundingClientRect`; how a page looks is not tested here.
+* Where happy-dom differs from a browser, `tests/js/support/setup.js` corrects it. A test that
+  fails only for that is fixed there, not in the script.
 
 ## Before changing untested code
 

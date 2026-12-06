@@ -1,0 +1,68 @@
+import js from '@eslint/js';
+import vue from 'eslint-plugin-vue';
+import globals from 'globals';
+
+/**
+ * The rules for the scripts of the themes, their tests and the build configuration.
+ *
+ * Only what points at a mistake: an unused variable, a name that is not defined, code that cannot
+ * run. Formatting is left to the editor, as the codebase has two styles of indentation in it.
+ */
+export default [
+    {
+        ignores: [
+            'node_modules/',
+            'vendor/',
+            'public/',
+            'data/',
+            'docs/',
+            // Local tooling of the agents, not part of the site.
+            '.claude/',
+            // Third-party code, kept as it was downloaded.
+            'themes/*/src/js/jquery.magnific-popup.js',
+            'themes/*/src/js/prism.js',
+        ],
+    },
+    js.configs.recommended,
+    ...vue.configs['flat/essential'],
+    {
+        files: ['themes/**/*.{js,vue}'],
+        languageOptions: {
+            globals: {
+                ...globals.browser,
+                // Published by src/js/bootstrap.js for the scripts of the templates.
+                $: 'readonly',
+                jQuery: 'readonly',
+                axios: 'readonly',
+                _: 'readonly',
+                Prism: 'readonly',
+                flatpickr: 'readonly',
+            },
+        },
+    },
+    {
+        files: ['*.config.js', 'themes/*/src/admin/icons/*.js'],
+        languageOptions: {
+            globals: globals.node,
+        },
+    },
+    {
+        // A page of happy-dom inside Node: the globals of both.
+        files: ['tests/js/**/*.js'],
+        languageOptions: {
+            globals: {...globals.browser, ...globals.node},
+        },
+    },
+    {
+        rules: {
+            // An argument kept for the signature of a callback, or a value read in a destructuring
+            // to leave it out of the rest, is fine when its name says so.
+            'no-unused-vars': ['error', {
+                args: 'after-used',
+                argsIgnorePattern: '^_',
+                ignoreRestSiblings: true,
+                caughtErrors: 'none',
+            }],
+        },
+    },
+];

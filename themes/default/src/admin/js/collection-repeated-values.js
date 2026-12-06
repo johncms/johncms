@@ -105,7 +105,7 @@ document.querySelectorAll('[data-collection-field-settings]').forEach(form => {
   let lookupOptions = JSON.parse(lookup.dataset.options);
   let lookupRequest;
   const fieldErrors = JSON.parse(form.dataset.fieldErrors);
-  for (const [key, message] of Object.entries(fieldErrors)) {
+  for (const key of Object.keys(fieldErrors)) {
     const [name, index] = key.split('.');
     const inputs = [...form.querySelectorAll('[name]')].filter(input => input.type !== 'hidden' && input.name === (index === undefined ? name : `${name}[]`));
     for (const input of index === undefined ? inputs : inputs.slice(Number(index), Number(index) + 1)) {
