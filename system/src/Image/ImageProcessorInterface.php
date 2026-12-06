@@ -60,6 +60,24 @@ interface ImageProcessorInterface
     ): void;
 
     /**
+     * Write a copy scaled down like saveScaledDown(), with every frame of an animation kept.
+     *
+     * For a picture whose animation is the point of it, a logo for instance. Every frame is
+     * scaled, so it costs as many times more as there are frames: the other methods keep the
+     * first frame alone. The target has to be of a format that animates (GIF) — written to a
+     * PNG or a JPEG, the animation comes out as its first frame.
+     *
+     * @throws ImageProcessingException
+     */
+    public function saveScaledDownAnimated(
+        string $source,
+        string $target,
+        ?int $width = null,
+        ?int $height = null,
+        int $quality = self::DEFAULT_QUALITY,
+    ): void;
+
+    /**
      * Write a copy of the source at its original size, in the format of the target extension.
      *
      * What a caller reaches for when it stores an upload under a fixed extension: the picture

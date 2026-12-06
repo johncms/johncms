@@ -40,6 +40,9 @@ final class InterventionImageProcessor implements ImageProcessorInterface
      */
     private ?ImageManager $manager = null;
 
+    /** The same, decoding every frame of an animation: for saveScaledDownAnimated() alone. */
+    private ?ImageManager $animationManager = null;
+
     public function saveScaledDown(
         string $source,
         string $target,
@@ -54,6 +57,28 @@ final class InterventionImageProcessor implements ImageProcessorInterface
         try {
             $this->save(
                 $this->manager()->decodePath($source)->scaleDown($width, $height),
+                $target,
+                $quality
+            );
+        } catch (InterventionException $exception) {
+            throw $this->failure($source, $exception);
+        }
+    }
+
+    public function saveScaledDownAnimated(
+        string $source,
+        string $target,
+        ?int $width = null,
+        ?int $height = null,
+        int $quality = self::DEFAULT_QUALITY,
+    ): void {
+        if ($width === null && $height === null) {
+            throw new ImageProcessingException('At least one of $width and $height must be given.');
+        }
+
+        try {
+            $this->save(
+                $this->animationManager()->decodePath($source)->scaleDown($width, $height),
                 $target,
                 $quality
             );
@@ -233,15 +258,25 @@ final class InterventionImageProcessor implements ImageProcessorInterface
 
     private function manager(): ImageManager
     {
-        return $this->manager ??= new ImageManager(
+        // The CMS stores a single frame of everything it is given. Decoding an animation would
+        // mean resizing and blurring every frame of it, only to write the first one.
+        return $this->manager ??= $this->createManager(decodeAnimation: false);
+    }
+
+    private function animationManager(): ImageManager
+    {
+        return $this->animationManager ??= $this->createManager(decodeAnimation: true);
+    }
+
+    private function createManager(bool $decodeAnimation): ImageManager
+    {
+        return new ImageManager(
             extension_loaded('imagick') ? ImagickDriver::class : GdDriver::class,
             // A picture uploaded from a phone carries its orientation in the EXIF instead of in
             // the pixels; without this it is stored lying on its side. Needs ext-exif, and
             // degrades to no rotation when the extension is missing.
             autoOrientation: true,
-            // The CMS stores a single frame of everything it is given. Decoding an animation
-            // would mean resizing and blurring every frame of it, only to write the first one.
-            decodeAnimation: false,
+            decodeAnimation: $decodeAnimation,
             // Visitors upload photos straight from a camera: the metadata of one carries the
             // GPS coordinates of where it was taken, and the stored file is public.
             strip: true,

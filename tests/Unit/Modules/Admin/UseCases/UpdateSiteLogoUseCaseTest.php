@@ -15,6 +15,7 @@ use League\Flysystem\Filesystem;
 use League\Flysystem\InMemory\InMemoryFilesystemAdapter;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\NullLogger;
+use Tests\Support\AnimatedGif;
 use Tests\Support\FakeSystemConfigRepository;
 
 final class UpdateSiteLogoUseCaseTest extends TestCase
@@ -51,6 +52,23 @@ final class UpdateSiteLogoUseCaseTest extends TestCase
 
         $size = getimagesizefromstring($this->disk->read($path));
         self::assertSame([128, 128, 'image/png'], [$size[0], $size[1], $size['mime']]);
+    }
+
+    public function testAnAnimatedGifStaysAGifWithEveryFrame(): void
+    {
+        AnimatedGif::write($file = $this->directory . DIRECTORY_SEPARATOR . 'logo.gif', 400, 400, 4);
+        $repository = new FakeSystemConfigRepository();
+
+        $this->useCase($repository)->upload(new UploadedFileDTO('logo.gif', 'image/gif', filesize($file), $file, UPLOAD_ERR_OK));
+
+        $path = $repository->saved['site_logo'];
+        self::assertMatchesRegularExpression('#^site/logo-[0-9a-f]{12}\.gif$#', $path);
+        self::assertSame('/upload/' . $path, $repository->saved['site_logo_url']);
+
+        file_put_contents($stored = $this->directory . DIRECTORY_SEPARATOR . 'stored.gif', $this->disk->read($path));
+        $size = getimagesize($stored);
+        self::assertSame([128, 128, 'image/gif'], [$size[0], $size[1], $size['mime']]);
+        self::assertSame(4, AnimatedGif::frames($stored));
     }
 
     public function testANewLogoTakesThePlaceOfThePreviousOne(): void

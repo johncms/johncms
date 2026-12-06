@@ -37,6 +37,12 @@ Fitting within bounds:
 | --- | --- |
 | `saveScaledDown($source, $target, ?$width, ?$height, $quality)` | a copy that fits within the bounds, aspect ratio kept, **never enlarged**; a null side is unconstrained, so a width alone scales by width |
 | `saveConverted($source, $target, $quality)` | the same picture at its original size, re-encoded |
+| `saveScaledDownAnimated($source, $target, ?$width, ?$height, $quality)` | `saveScaledDown()` with every frame of an animated GIF kept, when the target is a `.gif` |
+
+Every other method keeps the **first frame** of an animation: the CMS does not decode the rest
+unless asked, since each frame costs a resize of its own. Reach for `saveScaledDownAnimated()`
+where the animation is the point of the picture — the logo of the site keeps it — and store the
+result as `.gif`: PNG and JPEG have nowhere to put the frames, and GD writes WebP as one frame.
 
 Arriving at an exact size — they differ in what they give up for it:
 

@@ -10,6 +10,7 @@ use Johncms\Image\ImageProcessorInterface;
 use Johncms\Image\InterventionImageProcessor;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
+use Tests\Support\AnimatedGif;
 
 /**
  * The processor is the only place that knows the imaging library, so these tests are what
@@ -68,6 +69,46 @@ final class InterventionImageProcessorTest extends TestCase
         $this->processor->saveScaledDown($source, $target = $this->path('out.jpg'), 800, 600);
 
         self::assertSame([100, 50], $this->sizeOf($target));
+    }
+
+    public function testScaledDownKeepsTheFirstFrameOfAnAnimationAlone(): void
+    {
+        AnimatedGif::write($source = $this->path('source.gif'), 300, 150, 3);
+
+        $this->processor->saveScaledDown($source, $target = $this->path('out.gif'), 100, 100);
+
+        self::assertSame([100, 50], $this->sizeOf($target));
+        self::assertSame(1, AnimatedGif::frames($target));
+    }
+
+    public function testScaledDownAnimatedScalesEveryFrameAndKeepsThem(): void
+    {
+        AnimatedGif::write($source = $this->path('source.gif'), 300, 150, 3);
+
+        $this->processor->saveScaledDownAnimated($source, $target = $this->path('out.gif'), 100, 100);
+
+        self::assertSame([100, 50], $this->sizeOf($target));
+        self::assertSame('image/gif', $this->mimeOf($target));
+        self::assertSame(3, AnimatedGif::frames($target));
+    }
+
+    public function testScaledDownAnimatedWritesAPictureThatDoesNotAnimateAsItIs(): void
+    {
+        $source = $this->createImage('source.jpg', 300, 300);
+
+        $this->processor->saveScaledDownAnimated($source, $target = $this->path('out.gif'), 100, 100);
+
+        self::assertSame([100, 100], $this->sizeOf($target));
+        self::assertSame(1, AnimatedGif::frames($target));
+    }
+
+    public function testScaledDownAnimatedRequiresAtLeastOneSide(): void
+    {
+        AnimatedGif::write($source = $this->path('source.gif'), 30, 30, 2);
+
+        $this->expectException(ImageProcessingException::class);
+
+        $this->processor->saveScaledDownAnimated($source, $this->path('out.gif'));
     }
 
     public function testScaledDownRequiresAtLeastOneSide(): void

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Admin\Infrastructure\Storage;
 
+use InvalidArgumentException;
 use Johncms\Modules\Admin\Domain\Services\SiteLogoStorageInterface;
 use Johncms\Storage\StorageException;
 use Johncms\Storage\StorageInterface;
@@ -20,6 +21,8 @@ final readonly class SiteLogoStorage implements SiteLogoStorageInterface
 {
     private const string DIRECTORY = 'site/';
 
+    private const array EXTENSIONS = ['png', 'gif'];
+
     public function __construct(
         private StorageInterface $storage,
         private LoggerInterface $logger,
@@ -27,14 +30,20 @@ final readonly class SiteLogoStorage implements SiteLogoStorageInterface
     }
 
     /**
-     * @param callable(string): void $generate Writes the logo, as a PNG, to the path it is given.
+     * @param callable(string): void $generate Writes the logo to the path it is given, in the
+     *                                         format of the extension of that path.
+     * @param string $extension The format of the logo: "png", or "gif" for one that animates.
      * @return string Path of the stored logo on the disk.
      * @throws StorageException
      * @throws \Throwable Whatever the handler throws.
      */
-    public function store(callable $generate): string
+    public function store(callable $generate, string $extension): string
     {
-        $path = self::DIRECTORY . 'logo-' . bin2hex(random_bytes(6)) . '.png';
+        if (! in_array($extension, self::EXTENSIONS, true)) {
+            throw new InvalidArgumentException(sprintf('A logo is stored as PNG or GIF, not as "%s".', $extension));
+        }
+
+        $path = self::DIRECTORY . 'logo-' . bin2hex(random_bytes(6)) . '.' . $extension;
         $this->storage->storeGenerated($path, $generate);
 
         return $path;

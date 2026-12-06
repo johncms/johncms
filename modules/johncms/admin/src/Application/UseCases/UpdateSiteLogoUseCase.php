@@ -42,12 +42,19 @@ final readonly class UpdateSiteLogoUseCase
      */
     public function upload(UploadedFileDTO $upload): void
     {
-        $this->check($upload);
+        $type = $this->check($upload);
 
         try {
-            $path = $this->logos->store(
-                fn(string $target) => $this->imageProcessor->saveScaledDown($upload->tmpPath, $target, self::SIDE, self::SIDE)
-            );
+            // A GIF stays a GIF, with its animation; anything else is redrawn as a PNG.
+            $path = $type === 'image/gif'
+                ? $this->logos->store(
+                    fn(string $target) => $this->imageProcessor->saveScaledDownAnimated($upload->tmpPath, $target, self::SIDE, self::SIDE),
+                    'gif'
+                )
+                : $this->logos->store(
+                    fn(string $target) => $this->imageProcessor->saveScaledDown($upload->tmpPath, $target, self::SIDE, self::SIDE),
+                    'png'
+                );
         } catch (ImageProcessingException | StorageException $exception) {
             throw new SiteLogoException(SiteLogoProblem::NotProcessed, $exception);
         }
@@ -77,9 +84,10 @@ final readonly class UpdateSiteLogoUseCase
     }
 
     /**
+     * @return string The type of the picture, read from its contents.
      * @throws SiteLogoException
      */
-    private function check(UploadedFileDTO $upload): void
+    private function check(UploadedFileDTO $upload): string
     {
         if (! $upload->isValid() || ! is_file($upload->tmpPath)) {
             throw new SiteLogoException(SiteLogoProblem::NotUploaded);
@@ -94,6 +102,8 @@ final readonly class UpdateSiteLogoUseCase
         if ($image === false || ! in_array($image['mime'], self::TYPES, true)) {
             throw new SiteLogoException(SiteLogoProblem::NotAPicture);
         }
+
+        return $image['mime'];
     }
 
     /**
