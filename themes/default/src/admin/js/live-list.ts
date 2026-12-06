@@ -27,18 +27,21 @@
  */
 const TYPING_PAUSE = 300;
 
-function initLiveList(root) {
-  const form = root.querySelector('[data-live-list-form]');
-  const path = new URL(form ? form.action : location.href, location.href).pathname;
-  let pending = null;
-  let typing = null;
+/** How the address of the page follows: a new entry, the same one (typing), or not at all (the back button). */
+type HistoryStep = 'push' | 'replace' | 'none';
 
-  function isTextField(element) {
+function initLiveList(root: HTMLElement): void {
+  const form = root.querySelector('form[data-live-list-form]');
+  const path = new URL(form ? form.action : location.href, location.href).pathname;
+  let pending: AbortController | null = null;
+  let typing: ReturnType<typeof setTimeout> | undefined;
+
+  function isTextField(element: Element): boolean {
     return element.matches('input[type="search"], input[type="text"]');
   }
 
   // The address the form leads to, without the fields left empty.
-  function formUrl() {
+  function formUrl(form: HTMLFormElement): URL {
     const url = new URL(form.action, location.href);
 
     for (const [name, value] of new FormData(form)) {
@@ -52,7 +55,7 @@ function initLiveList(root) {
 
   // A field outside the regions is not replaced, so it is set from the address instead: a click on
   // a chip that drops the search empties the search field. The field being typed into is left be.
-  function syncFields(url) {
+  function syncFields(url: URL): void {
     if (!form) {
       return;
     }
@@ -66,7 +69,7 @@ function initLiveList(root) {
     });
   }
 
-  async function load(url, history) {
+  async function load(url: URL, history: HistoryStep): Promise<void> {
     if (pending) {
       pending.abort();
     }
@@ -93,7 +96,7 @@ function initLiveList(root) {
       template.innerHTML = await response.text();
 
       template.content.querySelectorAll('[data-live-list-region]').forEach(function (region) {
-        const current = root.querySelector('[data-live-list-region="' + CSS.escape(region.dataset.liveListRegion) + '"]');
+        const current = root.querySelector('[data-live-list-region="' + CSS.escape(region.dataset.liveListRegion ?? '') + '"]');
 
         if (current) {
           current.replaceWith(region);
@@ -109,7 +112,7 @@ function initLiveList(root) {
       syncFields(finalUrl);
       root.dispatchEvent(new CustomEvent('live-list:update', {bubbles: true}));
     } catch (error) {
-      if (error.name !== 'AbortError') {
+      if (!(error instanceof DOMException && error.name === 'AbortError')) {
         window.location.assign(url);
       }
     } finally {
@@ -122,30 +125,30 @@ function initLiveList(root) {
 
   if (form) {
     form.addEventListener('input', function (event) {
-      if (!isTextField(event.target)) {
+      if (!isTextField(event.target as Element)) {
         return;
       }
 
       clearTimeout(typing);
       // Typing makes no entries of its own in the history of the browser.
-      typing = setTimeout(() => load(formUrl(), 'replace'), TYPING_PAUSE);
+      typing = setTimeout(() => load(formUrl(form), 'replace'), TYPING_PAUSE);
     });
 
     form.addEventListener('change', function (event) {
-      if (!isTextField(event.target)) {
-        load(formUrl(), 'push');
+      if (!isTextField(event.target as Element)) {
+        load(formUrl(form), 'push');
       }
     });
 
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       clearTimeout(typing);
-      load(formUrl(), 'push');
+      load(formUrl(form), 'push');
     });
   }
 
-  root.addEventListener('click', function (event) {
-    const link = event.target.closest('a[href]');
+  root.addEventListener('click', function (event: MouseEvent) {
+    const link = (event.target as Element).closest('a[href]');
 
     if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey
       || link.target || link.hasAttribute('download')) {

@@ -3301,7 +3301,7 @@ msgid "Lists of records"
 msgstr ""
 
 #: modules/johncms/admin/templates/style-guide.twig:82
-msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.js."
+msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
 msgstr ""
 
 #: modules/johncms/admin/templates/style-guide.twig:87

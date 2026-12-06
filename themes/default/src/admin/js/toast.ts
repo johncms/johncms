@@ -22,14 +22,16 @@
  * on it, and while the page is hidden. The stack (components/ui/toasts.twig) is a polite live
  * region, an error toast is an alert of its own, so a screen reader reads out what comes in.
  */
-const DURATION = {success: 5000, info: 5000, warning: 7000, error: 8000};
-const ICON = {success: 'circle-check', info: 'info', warning: 'triangle-alert', error: 'circle-x'};
+export type ToastType = 'success' | 'info' | 'warning' | 'error';
+
+const DURATION: Record<ToastType, number> = {success: 5000, info: 5000, warning: 7000, error: 8000};
+const ICON: Record<ToastType, string> = {success: 'circle-check', info: 'info', warning: 'triangle-alert', error: 'circle-x'};
 // Older toasts make way: a long stack would cover the page.
 const LIMIT = 4;
 
 const stack = document.querySelector('[data-admin-toasts]');
 
-function icon(name, className) {
+function icon(name: string, className: string): SVGSVGElement {
   const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
   svg.setAttribute('class', 'admin-icon ' + className);
   svg.setAttribute('width', '18');
@@ -37,12 +39,12 @@ function icon(name, className) {
   svg.setAttribute('aria-hidden', 'true');
   svg.setAttribute('focusable', 'false');
   const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
-  use.setAttribute('href', stack.dataset.iconSprite + '#' + name);
+  use.setAttribute('href', stack?.dataset.iconSprite + '#' + name);
   svg.append(use);
   return svg;
 }
 
-function dismiss(element) {
+function dismiss(element: Element): void {
   if (element.classList.contains('admin-toast--leaving')) {
     return;
   }
@@ -54,12 +56,16 @@ function dismiss(element) {
   setTimeout(remove, 400);
 }
 
-/** Shows a toast: success, info, warning or error. The message is text. */
-export function toast(message, {type = 'success', duration = DURATION[type] ?? DURATION.info} = {}) {
+/**
+ * Shows a toast: success, info, warning or error. The message is text. A type the server names
+ * that is none of these is shown as info.
+ */
+export function toast(message: string | undefined, {type = 'success', duration}: {type?: string, duration?: number} = {}): void {
   if (!stack || !message) {
     return;
   }
 
+  const kind: ToastType = type in DURATION ? type as ToastType : 'info';
   const element = document.createElement('div');
   element.className = 'admin-toast admin-toast--' + type;
 
@@ -74,16 +80,16 @@ export function toast(message, {type = 'success', duration = DURATION[type] ?? D
   const close = document.createElement('button');
   close.type = 'button';
   close.className = 'admin-toast__close';
-  close.setAttribute('aria-label', stack.dataset.closeLabel);
+  close.setAttribute('aria-label', stack.dataset.closeLabel ?? '');
   close.append(icon('x', 'admin-toast__close-icon'));
   close.addEventListener('click', () => dismiss(element));
 
   const bar = document.createElement('div');
   bar.className = 'admin-toast__bar';
-  bar.style.animationDuration = duration + 'ms';
+  bar.style.animationDuration = (duration ?? DURATION[kind]) + 'ms';
   bar.addEventListener('animationend', () => dismiss(element));
 
-  element.append(icon(ICON[type] ?? ICON.info, 'admin-toast__icon'), text, close, bar);
+  element.append(icon(ICON[kind], 'admin-toast__icon'), text, close, bar);
   stack.append(element);
 
   const shown = stack.querySelectorAll('.admin-toast:not(.admin-toast--leaving)');
@@ -93,7 +99,7 @@ export function toast(message, {type = 'success', duration = DURATION[type] ?? D
 }
 
 /** Reads a message out to a screen reader without showing it: the page shows the result already. */
-export function announce(message) {
+export function announce(message: string | undefined): void {
   if (!stack || !message) {
     return;
   }
@@ -106,7 +112,7 @@ export function announce(message) {
 }
 
 // The alerts the server marked as toasts, wherever they are on the page now.
-function showMarked() {
+function showMarked(): void {
   for (const marked of document.querySelectorAll('[data-admin-toast]')) {
     const message = marked.textContent.trim();
 
@@ -126,7 +132,7 @@ if (stack) {
   document.addEventListener('admin:offcanvas-loaded', showMarked);
 
   document.addEventListener('click', event => {
-    const trigger = /** @type {Element} */ (event.target).closest('[data-admin-toast-show]');
+    const trigger = (event.target as Element).closest('[data-admin-toast-show]');
 
     if (trigger) {
       toast(trigger.dataset.adminToastMessage, {type: trigger.dataset.adminToastShow});

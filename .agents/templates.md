@@ -121,7 +121,7 @@ bundle has its own implementation with the same contract, since the bundles shar
 | | public site | panel |
 | --- | --- | --- |
 | server | `@theme/components/toast.twig` | `@admin/components/ui/toast.twig` |
-| script | `src/js/toast.ts` | `src/admin/js/toast.js` |
+| script | `src/js/toast.ts` | `src/admin/js/toast.ts` |
 | stack | `layouts/base.twig` | `admin/layouts/base.twig` |
 | example | `/style-guide`, Messages | `/admin/style-guide`, Alerts |
 
@@ -190,7 +190,7 @@ reworked, one form at a time, not in a sweep.
 A part of a page that changes without a full reload — an admin list with tabs, search and
 filters, the pages of the comments below an article — follows one protocol. The panel and the
 public site each have their own script for it, since their bundles share no code:
-`src/admin/js/live-list.js` (reference: `admin::users`) and `src/js/live-list.ts` (reference:
+`src/admin/js/live-list.ts` (reference: `admin::users`) and `src/js/live-list.ts` (reference:
 the discussion of `news`). Never import one bundle's script into the other.
 
 ```twig

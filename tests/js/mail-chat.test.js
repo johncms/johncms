@@ -2,7 +2,7 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vites
 import { empty, fakeServer, json } from './support/server.js';
 
 // The editor is CKEditor, which has nothing to do here: the form keeps its plain field.
-vi.mock('../../themes/default/src/js/editor.js', () => ({
+vi.mock('../../themes/default/src/js/editor.ts', () => ({
     clearEditor: vi.fn(async field => {
         field.value = '';
     }),

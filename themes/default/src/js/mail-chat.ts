@@ -7,7 +7,7 @@ import { showActionForm } from './confirm';
 import { toast } from './toast';
 import { clearEditor, whenEditorReady } from './editor';
 import { required } from './dom';
-import type { Editor, EventInfo, ViewDocumentKeyEventData } from 'ckeditor5';
+import type { EventInfo, ViewDocumentKeyEventData } from 'ckeditor5';
 
 /** The open conversation: its parts come with its history, which the list alone has not. */
 interface Thread {
@@ -459,7 +459,7 @@ if (composer) {
 
     const setText = async (value: string) => {
         textarea.value = value;
-        const editor: Editor | null = await whenEditorReady(field);
+        const editor = await whenEditorReady(field);
         editor?.setData(value);
         editor?.editing.view.focus();
         if (!editor) {
@@ -505,7 +505,7 @@ if (composer) {
             composer.requestSubmit();
         }
     });
-    whenEditorReady(field).then((editor: Editor | null) => {
+    whenEditorReady(field).then((editor) => {
         editor?.editing.view.document.on('keydown', (event: EventInfo, data: ViewDocumentKeyEventData) => {
             if (sendOnShortcut(data.domEvent)) {
                 data.preventDefault();
