@@ -4,21 +4,39 @@
  * shows the text, so nothing the editor adds is stored.
  */
 
+import type { DowncastAttributeEvent, Editor, MentionFeed, MentionFeedItem } from 'ckeditor5';
+
+/** A member as /profile/mentions lists them. */
+interface Member {
+  login: string;
+  name: string;
+  avatar: string | null;
+}
+
+/** A suggestion: the "@login" the text takes, and what the row shows. */
+interface MemberSuggestion {
+  id: string;
+  text: string;
+  name: string;
+  avatar: string | null;
+}
+
 const MIN_LENGTH = 2;
 
 /** The members whose login starts with the query; one request per query while the page is open. */
-function feed(url) {
-  const cache = new Map();
+function feed(url: string): (query: string) => Promise<MemberSuggestion[]> {
+  const cache = new Map<string, Promise<MemberSuggestion[]>>();
 
   return query => {
     const key = query.toLowerCase();
-    if (!cache.has(key)) {
-      const request = fetch(`${url}?q=${encodeURIComponent(key)}`, {
+    let request = cache.get(key);
+    if (!request) {
+      request = fetch(`${url}?q=${encodeURIComponent(key)}`, {
         headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
         credentials: 'same-origin',
       })
         .then(response => (response.ok ? response.json() : { users: [] }))
-        .then(data => (data.users ?? []).map(user => ({
+        .then((data: { users?: Member[] }) => (data.users ?? []).map(user => ({
           id: `@${user.login}`,
           text: `@${user.login}`,
           name: user.name,
@@ -31,25 +49,31 @@ function feed(url) {
       cache.set(key, request);
     }
 
-    return cache.get(key);
+    return request;
   };
 }
 
 /** One suggestion: the avatar, the name and the login. Text only, never HTML of the server. */
-function renderItem(item) {
+function renderItem(feedItem: MentionFeedItem): HTMLElement {
+  // The feed above gives members alone.
+  const item = feedItem as MemberSuggestion;
   const row = document.createElement('span');
   row.className = 'site-mention-item';
 
-  const avatar = item.avatar ? document.createElement('img') : document.createElement('span');
-  avatar.className = 'site-mention-item__avatar';
-  if (avatar instanceof HTMLImageElement) {
-    avatar.src = item.avatar;
-    avatar.alt = '';
-    avatar.width = 24;
-    avatar.height = 24;
+  let avatar: HTMLElement;
+  if (item.avatar) {
+    const picture = document.createElement('img');
+    picture.src = item.avatar;
+    picture.alt = '';
+    picture.width = 24;
+    picture.height = 24;
+    avatar = picture;
   } else {
+    // No picture: the first letter of the name, or of the login.
+    avatar = document.createElement('span');
     avatar.textContent = (item.name || item.text.slice(1)).slice(0, 1).toUpperCase();
   }
+  avatar.className = 'site-mention-item__avatar';
 
   const name = document.createElement('span');
   name.className = 'site-mention-item__name';
@@ -65,7 +89,7 @@ function renderItem(item) {
 }
 
 /** The feed of the Mention plugin that suggests the members after "@". */
-export function mentionFeed(url) {
+export function mentionFeed(url: string): MentionFeed {
   return {
     marker: '@',
     feed: feed(url),
@@ -78,8 +102,8 @@ export function mentionFeed(url) {
  * The mention a member picked is saved as the plain text it shows: the attribute is taken before
  * the converter of the Mention plugin would wrap it in a span.
  */
-export function PlainMentions(editor) {
-  editor.data.downcastDispatcher.on('attribute:mention', (event, data, conversionApi) => {
+export function PlainMentions(editor: Editor): void {
+  editor.data.downcastDispatcher.on<DowncastAttributeEvent>('attribute:mention', (event, data, conversionApi) => {
     conversionApi.consumable.consume(data.item, event.name);
   }, { priority: 'high' });
 }

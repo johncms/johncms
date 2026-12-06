@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { createEditor } from '../../themes/default/src/js/editor/create.js';
+import { createEditor } from '../../themes/default/src/js/editor/create.ts';
 import { fakeServer, json } from './support/server.js';
 
 let editor;

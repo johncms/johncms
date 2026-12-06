@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { ClassicEditor, Essentials, Mention, Paragraph, _setModelData } from 'ckeditor5';
-import { PlainMentions, mentionFeed } from '../../themes/default/src/js/editor/mentions.js';
+import { PlainMentions, mentionFeed } from '../../themes/default/src/js/editor/mentions.ts';
 import { fakeServer, html, json } from './support/server.js';
 
 // The members as /users/mentions gives them.

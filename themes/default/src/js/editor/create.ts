@@ -4,6 +4,7 @@ import {
   ImageCaption, ImageTextAlternative, Table, TableToolbar, FontColor, RemoveFormat, MediaEmbed,
   SimpleUploadAdapter, PendingActions, Mention,
 } from 'ckeditor5';
+import type { EditorConfig, MentionFeed, Translations } from 'ckeditor5';
 import 'ckeditor5/ckeditor5.css';
 import '../../scss/editor.scss';
 import { csrfHeaders } from '../csrf';
@@ -16,16 +17,15 @@ const translations = import.meta.glob([
 ]);
 
 /** The public editor: what visitors write with in posts, comments and articles. */
-export async function createEditor(textarea, dataset) {
-  const { language, uploadUrl, mentionsUrl, smiliesUrl, toolbar = 'full' } = dataset;
+export async function createEditor(textarea: HTMLTextAreaElement, dataset: DOMStringMap): Promise<ClassicEditor> {
+  const { language = 'en', uploadUrl, mentionsUrl, smiliesUrl, toolbar = 'full' } = dataset;
   const locale = language.replaceAll('_', '-').toLowerCase();
   const translation = translations[`/node_modules/ckeditor5/dist/translations/${locale}.js`]
     ?? translations[`/node_modules/ckeditor5/dist/translations/${locale.split('-')[0]}.js`];
-  const dictionary = translation ? /** @type {{default: import('ckeditor5').Translations}} */ (await translation()).default : null;
+  const dictionary = translation ? (await translation() as { default: Translations }).default : null;
   const uiLanguage = dictionary ? Object.keys(dictionary)[0] : 'en';
 
-  /** @type {import('ckeditor5').EditorConfig['plugins']} */
-  const plugins = [
+  const plugins: NonNullable<EditorConfig['plugins']> = [
     Essentials, PendingActions, Paragraph, Heading, Bold, Italic, List, Link, CodeBlock, BlockQuote,
     ImageBlock, ImageInline, ImageInsertViaUrl, ImageResize, ImageStyle, ImageToolbar, ImageCaption,
     ImageTextAlternative, Table, TableToolbar, FontColor, RemoveFormat, MediaEmbed,
@@ -33,7 +33,7 @@ export async function createEditor(textarea, dataset) {
   if (uploadUrl) {
     plugins.push(ImageUpload, SimpleUploadAdapter);
   }
-  const feeds = [];
+  const feeds: MentionFeed[] = [];
   if (mentionsUrl) {
     plugins.push(PlainMentions);
     feeds.push(mentionFeed(mentionsUrl));
