@@ -43,6 +43,11 @@ interface Match {
 }
 
 const MODEL = 'smiley';
+/**
+ * The attribute of a smiley that holds its code. Not "code": that is the attribute of inline code
+ * (the Code plugin), which a smiley, an inline object, would take for formatting.
+ */
+const CODE = 'smileyCode';
 /** The element that carries a code between the view of the data and the model. Never stored. */
 const DATA_ELEMENT = 'site-smiley-code';
 /** Where the server does not draw smilies, and so neither does the editor. */
@@ -114,7 +119,7 @@ class InsertSmileyCommand extends Command {
       const separated = !before || !before.is('$text') || /\s$/.test(before.data);
       // The formatting at the caret goes with the smiley and the spaces, as with a typed letter.
       const formatting = [...model.document.selection.getAttributes()];
-      const smiley = writer.createElement(MODEL, { code, src });
+      const smiley = writer.createElement(MODEL, { [CODE]: code, src });
       for (const [key, value] of formatting) {
         if (model.schema.checkAttribute(smiley, key)) writer.setAttribute(key, value, smiley);
       }
@@ -144,7 +149,7 @@ export class SmileyEditing extends Plugin {
 
     editor.model.schema.register(MODEL, {
       inheritAllFrom: '$inlineObject',
-      allowAttributes: ['code', 'src'],
+      allowAttributes: [CODE, 'src'],
     });
     editor.model.schema.addChildCheck((context, definition) => {
       if (definition.name === MODEL && [...context].some(item => item.name === 'codeBlock')) return false;
@@ -173,7 +178,7 @@ export class SmileyEditing extends Plugin {
     conversion.for('editingDowncast').elementToElement({
       model: MODEL,
       view: (element, { writer }) => {
-        const code = String(element.getAttribute('code'));
+        const code = String(element.getAttribute(CODE));
         const wrapper = writer.createContainerElement('span', { class: 'site-smiley', title: code });
         writer.insert(writer.createPositionAt(wrapper, 0), writer.createEmptyElement('img', {
           src: element.getAttribute('src'),
@@ -188,7 +193,7 @@ export class SmileyEditing extends Plugin {
     conversion.for('dataDowncast').elementToElement({
       model: MODEL,
       view: (element, { writer }) => writer.createContainerElement(DATA_ELEMENT, {}, [
-        writer.createText(String(element.getAttribute('code'))),
+        writer.createText(String(element.getAttribute(CODE))),
       ]),
     });
 
@@ -197,7 +202,7 @@ export class SmileyEditing extends Plugin {
       dispatcher.on<UpcastElementEvent>(`element:${DATA_ELEMENT}`, (_event, data, api) => {
         if (!api.consumable.consume(data.viewItem, { name: true })) return;
         const smiley = api.writer.createElement(MODEL, {
-          code: data.viewItem.getAttribute('data-code'),
+          [CODE]: data.viewItem.getAttribute('data-code'),
           src: data.viewItem.getAttribute('data-src'),
         });
         if (!api.safeInsert(smiley, data.modelCursor)) return;
@@ -338,7 +343,7 @@ export class SmileyEditing extends Plugin {
     for (const { start: at, code, src } of matches.reverse()) {
       const position = writer.createPositionAt(parent, start + at);
       writer.remove(writer.createRange(position, position.getShiftedBy(code.length)));
-      const smiley = writer.createElement(MODEL, { code, src });
+      const smiley = writer.createElement(MODEL, { [CODE]: code, src });
       writer.insert(smiley, position);
       for (const [key, value] of attributes) {
         if (schema.checkAttribute(smiley, key)) writer.setAttribute(key, value, smiley);

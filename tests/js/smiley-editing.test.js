@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { Bold, ClassicEditor, CodeBlock, Essentials, Paragraph, _getModelData, _setModelData } from 'ckeditor5';
+import { Bold, ClassicEditor, Code, CodeBlock, Essentials, Paragraph, _getModelData, _setModelData } from 'ckeditor5';
 import { SmileyCodes, SmileyEditing } from '../../themes/default/src/js/editor/smiley-editing.ts';
 
 // The sets as /smilies/picker gives them: a code, its picture, and its Cyrillic spellings.
@@ -16,12 +16,11 @@ const SETS = [
 let editor;
 
 /** A real editor on the page, with the smilies known unless the test says otherwise. */
-async function createEditor({data = '', sets = SETS} = {}) {
+async function createEditor({data = '', sets = SETS, plugins = []} = {}) {
     document.body.innerHTML = '<textarea></textarea>';
     editor = await ClassicEditor.create(document.querySelector('textarea'), {
         licenseKey: 'GPL',
-        // As the editor of the site has them: no Code, whose attribute is named as that of a smiley.
-        plugins: [Essentials, Paragraph, Bold, CodeBlock, SmileyEditing],
+        plugins: [Essentials, Paragraph, Bold, CodeBlock, SmileyEditing, ...plugins],
     });
     if (sets) editor.plugins.get(SmileyEditing).setSets(sets);
     if (data) editor.setData(data);
@@ -64,7 +63,7 @@ describe('the text of the form', () => {
     it('shows the codes as pictures and gives them back as the same codes', async () => {
         await createEditor({data: '<p>Hi :) and :cat:</p>'});
 
-        expect(model()).toBe('<paragraph>Hi <smiley code=":)" src="/s/smile.gif"></smiley> and <smiley code=":cat:" src="/s/cat.gif"></smiley></paragraph>');
+        expect(model()).toBe('<paragraph>Hi <smiley smileyCode=":)" src="/s/smile.gif"></smiley> and <smiley smileyCode=":cat:" src="/s/cat.gif"></smiley></paragraph>');
         expect(editor.getData()).toBe('<p>Hi :) and :cat:</p>');
     });
 
@@ -83,12 +82,19 @@ describe('the text of the form', () => {
         expect(editor.getData()).toBe('<pre><code class="language-plaintext">:) :cat:</code></pre>');
     });
 
+    it('is not taken for inline code, and leaves the codes of inline code as characters', async () => {
+        await createEditor({data: '<p>Hi :) and <code>:cat:</code></p>', plugins: [Code]});
+
+        expect(model()).toBe('<paragraph>Hi <smiley smileyCode=":)" src="/s/smile.gif"></smiley> and <$text code="true">:cat:</$text></paragraph>');
+        expect(editor.getData()).toBe('<p>Hi :) and <code>:cat:</code></p>');
+    });
+
     it('keeps them as characters in a block of code when the smilies come after the text', async () => {
         await createEditor({data: '<pre><code class="language-plaintext">:)</code></pre><p>:)</p>', sets: null});
 
         editor.plugins.get(SmileyEditing).setSets(SETS);
 
-        expect(model()).toBe('<codeBlock language="plaintext">:)</codeBlock><paragraph><smiley code=":)" src="/s/smile.gif"></smiley></paragraph>');
+        expect(model()).toBe('<codeBlock language="plaintext">:)</codeBlock><paragraph><smiley smileyCode=":)" src="/s/smile.gif"></smiley></paragraph>');
     });
 
     it('turns the codes into pictures once the smilies come, as a step the undo does not take back', async () => {
@@ -97,14 +103,14 @@ describe('the text of the form', () => {
 
         editor.plugins.get(SmileyEditing).setSets(SETS);
 
-        expect(model()).toBe('<paragraph>Hi <smiley code=":)" src="/s/smile.gif"></smiley></paragraph>');
+        expect(model()).toBe('<paragraph>Hi <smiley smileyCode=":)" src="/s/smile.gif"></smiley></paragraph>');
         expect(editor.commands.get('undo').isEnabled).toBe(false);
     });
 
     it('gives the smiley the formatting of the code it replaced', async () => {
         await createEditor({data: '<p><strong>:)</strong></p>'});
 
-        expect(model()).toBe('<paragraph><smiley bold="true" code=":)" src="/s/smile.gif"></smiley></paragraph>');
+        expect(model()).toBe('<paragraph><smiley bold="true" smileyCode=":)" src="/s/smile.gif"></smiley></paragraph>');
         expect(editor.getData()).toBe('<p><strong>:)</strong></p>');
     });
 
@@ -113,7 +119,7 @@ describe('the text of the form', () => {
 
         editor.plugins.get(SmileyEditing).setSets(SETS);
 
-        expect(model()).toBe('<paragraph><smiley bold="true" code=":)" src="/s/smile.gif"></smiley></paragraph>');
+        expect(model()).toBe('<paragraph><smiley bold="true" smileyCode=":)" src="/s/smile.gif"></smiley></paragraph>');
     });
 });
 
@@ -125,7 +131,7 @@ describe('typing', () => {
         expect(model()).toBe('<paragraph>Hi :)</paragraph>');
 
         type(' ');
-        expect(model()).toBe('<paragraph>Hi <smiley code=":)" src="/s/smile.gif"></smiley> </paragraph>');
+        expect(model()).toBe('<paragraph>Hi <smiley smileyCode=":)" src="/s/smile.gif"></smiley> </paragraph>');
     });
 
     it('brings the code back as text on the undo right after', async () => {
@@ -143,7 +149,7 @@ describe('typing', () => {
 
         editor.execute('enter');
 
-        expect(model()).toBe('<paragraph>Bye <smiley code=":cat:" src="/s/cat.gif"></smiley></paragraph><paragraph></paragraph>');
+        expect(model()).toBe('<paragraph>Bye <smiley smileyCode=":cat:" src="/s/cat.gif"></smiley></paragraph><paragraph></paragraph>');
     });
 
     it('leaves a code typed into a block of code as it is', async () => {
@@ -172,7 +178,7 @@ describe('the command that puts a smiley', () => {
 
         editor.execute('insertSmiley', {code: ':cat:', src: '/s/cat.gif'});
 
-        expect(model()).toBe('<paragraph>word <smiley code=":cat:" src="/s/cat.gif"></smiley> </paragraph>');
+        expect(model()).toBe('<paragraph>word <smiley smileyCode=":cat:" src="/s/cat.gif"></smiley> </paragraph>');
         expect(editor.getData()).toBe('<p>word :cat:&nbsp;</p>');
     });
 
@@ -182,7 +188,7 @@ describe('the command that puts a smiley', () => {
 
         editor.execute('insertSmiley', {code: ':)', src: '/s/smile.gif'});
 
-        expect(model()).toBe('<paragraph>word <smiley code=":)" src="/s/smile.gif"></smiley> </paragraph>');
+        expect(model()).toBe('<paragraph>word <smiley smileyCode=":)" src="/s/smile.gif"></smiley> </paragraph>');
     });
 
     it('takes the formatting at the caret', async () => {
@@ -191,7 +197,7 @@ describe('the command that puts a smiley', () => {
 
         editor.execute('insertSmiley', {code: ':)', src: '/s/smile.gif'});
 
-        expect(model()).toBe('<paragraph><$text bold="true">a </$text><smiley bold="true" code=":)" src="/s/smile.gif"></smiley><$text bold="true"> </$text></paragraph>');
+        expect(model()).toBe('<paragraph><$text bold="true">a </$text><smiley bold="true" smileyCode=":)" src="/s/smile.gif"></smiley><$text bold="true"> </$text></paragraph>');
     });
 
     it('is off inside a block of code', async () => {

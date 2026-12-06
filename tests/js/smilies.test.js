@@ -92,7 +92,7 @@ describe('the list of the smilies', () => {
     it('turns the codes of the text into pictures as soon as it comes', async () => {
         await createEditor({data: '<p>Hi :cat:</p>'});
 
-        expect(model()).toBe('<paragraph>Hi <smiley code=":cat:" src="/s/cat.gif"></smiley></paragraph>');
+        expect(model()).toBe('<paragraph>Hi <smiley smileyCode=":cat:" src="/s/cat.gif"></smiley></paragraph>');
     });
 
     it('is asked for again after it failed', async () => {
@@ -245,6 +245,6 @@ describe('the suggestions after ":"', () => {
 
         editor.execute('mention', {marker: ':', mention: {id: ':cat:', text: ':cat:', url: '/s/cat.gif'}, text: ':cat:', range});
 
-        expect(model()).toBe('<paragraph>Hi <smiley code=":cat:" src="/s/cat.gif"></smiley> </paragraph>');
+        expect(model()).toBe('<paragraph>Hi <smiley smileyCode=":cat:" src="/s/cat.gif"></smiley> </paragraph>');
     });
 });
