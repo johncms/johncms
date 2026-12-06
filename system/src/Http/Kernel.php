@@ -204,7 +204,33 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
 
         // Register the location of the visitor on the site. Moved here from handleRaw(): it is a
         // post-response side effect (a database write), not something the response depends on.
-        new UserStat($this->container);
+        if (! self::isBackground($request)) {
+            new UserStat($this->container);
+
+            return;
+        }
+
+        // A request of the script of a page is no visit of another one. Looking something up (a
+        // hover, a list of suggestions, polling) leaves the visitor alone; an action (a reaction,
+        // a message) keeps them online without moving them from the page they are on.
+        if (! $request->isMethodSafe()) {
+            new UserStat(container: $this->container, activityOnly: true);
+        }
+    }
+
+    /**
+     * Whether the script of a page sent the request rather than the browser navigating to it. The
+     * browser says so itself in Sec-Fetch-Dest, whatever the script sets; without it (an old
+     * browser, a bot) the header of the scripts of the site decides.
+     */
+    private static function isBackground(HttpFoundationRequest $request): bool
+    {
+        $destination = $request->headers->get('Sec-Fetch-Dest');
+        if ($destination !== null) {
+            return ! in_array($destination, ['document', 'iframe', 'frame'], true);
+        }
+
+        return $request->isXmlHttpRequest();
     }
 
     private function handleRaw(Request $request): Response

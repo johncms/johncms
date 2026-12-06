@@ -39,18 +39,50 @@ class UserStat
      */
     private $config;
 
-    public function __construct(ContainerInterface $container)
+    /**
+     * @param bool $activityOnly An action taken in the background of a page, not a visit of
+     *     another one: the visitor is still online, but where they are stays as it was.
+     */
+    public function __construct(ContainerInterface $container, bool $activityOnly = false)
     {
         $this->db = $container->get(\PDO::class);
         $this->env = $container->get(Environment::class);
         $this->user = $container->get(CurrentUser::class)->user();
         $this->config = config();
 
-        if ($this->user->isValid()) {
+        if ($activityOnly) {
+            $this->touch();
+        } elseif ($this->user->isValid()) {
             $this->processUser();
         } else {
             $this->processGuest();
         }
+    }
+
+    /**
+     * Only the time of the last activity moves; a session over by now starts again. The session
+     * is set before the time: MySQL reads the columns a statement has already changed.
+     */
+    private function touch(): void
+    {
+        if ($this->user->isValid()) {
+            $update = $this->db->prepare(
+                'UPDATE `users` SET `sestime` = CASE WHEN `lastdate` < ? THEN ? ELSE `sestime` END, `lastdate` = ? WHERE `id` = ?'
+            );
+            $update->execute([time() - 300, time(), time(), $this->user->id]);
+
+            return;
+        }
+
+        $update = $this->db->prepare(
+            'UPDATE `cms_sessions` SET `sestime` = CASE WHEN `lastdate` < ? THEN ? ELSE `sestime` END, `lastdate` = ? WHERE `session_id` = ?'
+        );
+        $update->execute([time() - 300, time(), time(), $this->guestSession()]);
+    }
+
+    private function guestSession(): string
+    {
+        return md5($this->env->getIp() . $this->env->getIpViaProxy() . $this->env->getUserAgent());
     }
 
     private function processUser(): void
@@ -102,7 +134,7 @@ class UserStat
     private function processGuest(): void
     {
         $place = $this->determinePlace();
-        $session = md5($this->env->getIp() . $this->env->getIpViaProxy() . $this->env->getUserAgent());
+        $session = $this->guestSession();
 
         $stmt = $this->db->prepare('SELECT * FROM `cms_sessions` WHERE `session_id` = ?');
         $stmt->execute([$session]);
