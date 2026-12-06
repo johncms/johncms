@@ -31,6 +31,9 @@ interface CollectionsPublicApiInterface
 
     public function findItem(int $collectionId, int $id): ?CollectionItemDTO;
 
+    /** Whether findItem() finds the item at the moment, without loading it. */
+    public function isItemVisible(int $collectionId, int $id): bool;
+
     /**
      * The items findItem() does not find at the moment, for a query of another module that has to
      * leave them out before it is paginated: the comments of the items, for instance.

@@ -90,7 +90,7 @@ final readonly class NewsCommentSubject implements CommentSubjectInterface, Comm
         }
 
         try {
-            return ! in_array($id, $this->news->hiddenIds(), true);
+            return $this->news->isVisible($id);
         } catch (NewsCollectionUnavailableException) {
             return false;
         }

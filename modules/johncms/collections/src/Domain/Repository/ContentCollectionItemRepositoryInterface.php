@@ -66,6 +66,9 @@ interface ContentCollectionItemRepositoryInterface
      */
     public function findVisibleById(int $collectionId, int $id, ?SectionTree $sections = null): ?ContentCollectionItem;
 
+    /** Whether findVisibleById() finds the item, without loading it. */
+    public function isVisible(int $collectionId, int $id, ?SectionTree $sections = null): bool;
+
     /**
      * The items of the collection a visitor does not see at the moment: switched off, not yet or
      * no longer published, in a hidden section, or all of them while the collection is off.

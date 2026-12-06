@@ -112,8 +112,11 @@ final class NewsCollectionReadTest extends FunctionalTestCase
         $top = $this->section('top');
         $child = $this->section('child', $top);
         $id = $this->item(name: 'Hidden branch', section: $child, tags: ['private-tag']);
+        self::assertTrue($this->news->isVisible($id));
         Capsule::table('collection_sections')->where('id', $top)->update(['active' => false]);
         self::assertNull($this->news->findById($id));
+        self::assertFalse($this->news->isVisible($id));
+        self::assertFalse($this->news->isVisible($id + 1000), 'An article that is not there is not visible either.');
         self::assertSame(0, $this->news->count(new NewsQueryDTO(search: 'Body')));
         self::assertSame([], $this->news->sections());
         self::assertSame([], iterator_to_array($this->news->sitemap('https://example.test')));
@@ -126,6 +129,7 @@ final class NewsCollectionReadTest extends FunctionalTestCase
         Capsule::table('collection_sections')->where('id', $top)->update(['active' => true]);
         Capsule::table('collection_items')->where('id', $id)->update(['active_from' => '2099-01-01 00:00:00']);
         self::assertNull($this->news->findById($id));
+        self::assertFalse($this->news->isVisible($id));
         self::assertSame(0, $this->news->count());
         Capsule::table('collections')->where('id', $this->collection)->update(['active' => false]);
         self::assertSame([], iterator_to_array($this->news->sitemap('https://example.test')));

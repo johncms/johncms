@@ -26,6 +26,9 @@ interface NewsReadServiceInterface
 
     public function findById(int $itemId): ?NewsArticleViewDTO;
 
+    /** Whether findById() finds the article at the moment, without reading it. */
+    public function isVisible(int $itemId): bool;
+
     /**
      * The articles findById() does not find at the moment: drafts, scheduled, in a hidden section.
      *

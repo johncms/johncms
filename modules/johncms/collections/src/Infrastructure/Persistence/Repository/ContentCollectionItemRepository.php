@@ -223,6 +223,13 @@ final class ContentCollectionItemRepository implements ContentCollectionItemRepo
         return $query->first();
     }
 
+    public function isVisible(int $collectionId, int $id, ?SectionTree $sections = null): bool
+    {
+        $query = ContentCollectionItem::query()->where('id', $id);
+        $this->publication->apply(builder: $query, collectionId: $collectionId, at: new DateTimeImmutable('now', new DateTimeZone('UTC')), sections: $sections);
+        return $query->exists();
+    }
+
     public function getHiddenIds(int $collectionId, DateTimeImmutable $at, ?SectionTree $sections = null): array
     {
         $visible = ContentCollectionItem::query();

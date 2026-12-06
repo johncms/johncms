@@ -81,6 +81,11 @@ final readonly class CollectionsPublicApi implements CollectionsPublicApiInterfa
         return $item === null ? null : $this->mapper->item($item);
     }
 
+    public function isItemVisible(int $collectionId, int $id): bool
+    {
+        return $this->items->isVisible(collectionId: $collectionId, id: $id, sections: $this->structures->of($collectionId)->sections);
+    }
+
     public function getHiddenItemIds(int $collectionId): array
     {
         return $this->items->getHiddenIds(
