@@ -245,6 +245,26 @@ header, so the fragment comes from the page controller as usual:
 * **A form that asks first** carries `data-confirm` (see Confirmations below): the question is
   asked before the script sends the form, which then sends only a form that was let through.
 
+## Requests of a script and "who is online"
+
+"Who is online" follows the pages a visitor opens, not what the scripts of a page ask for.
+`Kernel::terminate()` tells the two apart by `Sec-Fetch-Dest`, which the browser sets itself
+(`document`/`iframe` is a page, anything else a script); without it, by `X-Requested-With`.
+
+* **A page opened by the browser** moves the visitor there: place, session, movings.
+* **A GET of a script** — a hover, suggestions, polling, a live list — changes nothing.
+* **A POST of a script** — a reaction, a message — refreshes the last activity only: the visitor
+  stays online on the page they are on.
+
+What this asks of new code:
+
+* **Look-ups are GET, actions are POST.** A script that changes something by GET does not keep
+  its visitor online; one that reads by POST keeps polling visitors online forever.
+* **Send `X-Requested-With: XMLHttpRequest` from every `fetch()`** (axios does it by default).
+  A browser without `Sec-Fetch-Dest` falls back to it, and the controllers ask it as well.
+* **Do not register the visit anywhere else.** A controller of a script writing `place` itself
+  undoes the rule; a request that must not count at all is a media route.
+
 ## Confirmations (the public site)
 
 A form that must be confirmed — a deletion, a cleanup — carries `data-confirm="<question>"`, with
