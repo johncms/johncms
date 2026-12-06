@@ -53,7 +53,7 @@ import { createApp } from 'vue';
 // Prism is loaded in manual mode, see ./bootstrap. Code swapped in by a live list is highlighted
 // on arrival.
 window.Prism.highlightAll();
-document.addEventListener('live-list:update', event => window.Prism.highlightAllUnder(event.target));
+document.addEventListener('live-list:update', event => window.Prism.highlightAllUnder(/** @type {Element} */ (event.target)));
 
 /**
  * The following block of code may be used to automatically register your

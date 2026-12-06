@@ -12,13 +12,20 @@ interface Captcha {
 }
 
 declare global {
+    /** What the scripts ask of Prism (src/js/prism.js), loaded in manual mode. */
+    interface PrismStatic {
+        manual?: boolean;
+        highlightAll(): void;
+        highlightAllUnder(container: ParentNode): void;
+    }
+
     interface Window {
         $: typeof jQueryStatic;
         jQuery: typeof jQueryStatic;
         axios: AxiosStatic;
         _: LoDashStatic;
         flatpickr: typeof flatpickrFunction;
-        Prism: any;
+        Prism: PrismStatic;
         hcaptcha?: Captcha;
         smartCaptcha?: Captcha;
     }
@@ -28,9 +35,9 @@ declare global {
     const axios: AxiosStatic;
     const _: LoDashStatic;
     const flatpickr: typeof flatpickrFunction;
-    const Prism: any;
+    const Prism: PrismStatic;
 
-    /** What a live list (src/js/live-list.js) tells the page once its regions are in place. */
+    /** What a live list (src/js/live-list.ts) tells the page once its regions are in place. */
     interface LiveListUpdate {
         form: HTMLFormElement | null;
     }

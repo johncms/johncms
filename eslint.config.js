@@ -1,6 +1,7 @@
 import js from '@eslint/js';
 import vue from 'eslint-plugin-vue';
 import globals from 'globals';
+import tseslint from 'typescript-eslint';
 
 /**
  * The rules for the scripts of the themes, their tests and the build configuration.
@@ -8,6 +9,15 @@ import globals from 'globals';
  * Only what points at a mistake: an unused variable, a name that is not defined, code that cannot
  * run. Formatting is left to the editor, as the codebase has two styles of indentation in it.
  */
+// An argument kept for the signature of a callback, or a value read in a destructuring to leave it
+// out of the rest, is fine when its name says so.
+const UNUSED = {
+    args: 'after-used',
+    argsIgnorePattern: '^_',
+    ignoreRestSiblings: true,
+    caughtErrors: 'none',
+};
+
 export default [
     {
         ignores: [
@@ -26,7 +36,7 @@ export default [
     js.configs.recommended,
     ...vue.configs['flat/essential'],
     {
-        files: ['themes/**/*.{js,vue}'],
+        files: ['themes/**/*.{js,ts,vue}'],
         languageOptions: {
             globals: {
                 ...globals.browser,
@@ -53,16 +63,20 @@ export default [
             globals: {...globals.browser, ...globals.node},
         },
     },
+    // The scripts moved to TypeScript: its parser, and the rules of typescript-eslint in place of
+    // those the compiler already checks (an undefined name, for one).
+    ...tseslint.configs.recommended.map(config => ({...config, files: ['**/*.ts']})),
     {
+        files: ['**/*.ts'],
         rules: {
-            // An argument kept for the signature of a callback, or a value read in a destructuring
-            // to leave it out of the rest, is fine when its name says so.
-            'no-unused-vars': ['error', {
-                args: 'after-used',
-                argsIgnorePattern: '^_',
-                ignoreRestSiblings: true,
-                caughtErrors: 'none',
-            }],
+            'no-unused-vars': 'off',
+            '@typescript-eslint/no-unused-vars': ['error', UNUSED],
+        },
+    },
+    {
+        files: ['**/*.{js,vue}'],
+        rules: {
+            'no-unused-vars': ['error', UNUSED],
         },
     },
 ];
