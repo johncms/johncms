@@ -86,6 +86,6 @@ export async function createEditor(textarea, { language, uploadUrl }) {
         })),
       ],
     },
-    ...(uploadUrl ? { simpleUpload: { uploadUrl, headers: csrfHeaders() } } : {}),
+    ...(uploadUrl ? { simpleUpload: { uploadUrl, headers: { ...csrfHeaders(), 'X-Requested-With': 'XMLHttpRequest' } } } : {}),
   });
 }

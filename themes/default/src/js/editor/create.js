@@ -86,7 +86,7 @@ export async function createEditor(textarea, dataset) {
         { model: 'heading4', view: 'h4', title: 'Heading 4', class: 'ck-heading_heading4' },
       ],
     },
-    ...(uploadUrl ? { simpleUpload: { uploadUrl, headers: csrfHeaders() } } : {}),
+    ...(uploadUrl ? { simpleUpload: { uploadUrl, headers: { ...csrfHeaders(), 'X-Requested-With': 'XMLHttpRequest' } } } : {}),
     ...(feeds.length > 0 ? { mention: { feeds } } : {}),
     ...(smiliesUrl ? { siteSmilies: smiliesConfig(dataset) } : {}),
   });

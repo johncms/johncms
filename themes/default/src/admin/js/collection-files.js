@@ -100,7 +100,7 @@ document.querySelectorAll('[data-file-field]').forEach(root => {
     body.append('upload', file);
     body.append('csrf_token', form.elements.namedItem('csrf_token').value);
     try {
-      const response = await fetch(root.dataset.uploadUrl, {method: 'POST', body, signal: controller.signal, headers: {'Accept': 'application/json'}});
+      const response = await fetch(root.dataset.uploadUrl, {method: 'POST', body, signal: controller.signal, headers: {'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest'}});
       const data = await response.json();
       if (!response.ok || data.uploaded !== 1) throw new FileRequestError(data.error?.message || root.dataset.uploadError);
       const choice = {code: data.code ?? String(data.id), label: data.name, url: data.url, sizeLabel: data.size_label, image: data.image};
@@ -163,7 +163,7 @@ document.querySelectorAll('[data-file-field]').forEach(root => {
     try {
       const url = new URL(root.dataset.source, window.location.origin);
       url.searchParams.set('q', pickerQuery.value);
-      const response = await fetch(url, {signal: controller.signal, headers: {'Accept': 'application/json'}});
+      const response = await fetch(url, {signal: controller.signal, headers: {'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest'}});
       const data = await response.json();
       if (!response.ok) throw new FileRequestError(data.error?.message || root.dataset.error);
       if (!Array.isArray(data.files) || data.files.some(choice => !validChoice(choice))) throw new FileRequestError(root.dataset.error);

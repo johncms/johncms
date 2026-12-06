@@ -5,7 +5,7 @@ document.querySelectorAll('[data-admin-icon-gallery]').forEach(async function (g
   const status = gallery.querySelector('[data-icon-status]');
 
   try {
-    const response = await fetch(gallery.dataset.sprite);
+    const response = await fetch(gallery.dataset.sprite, {headers: {'X-Requested-With': 'XMLHttpRequest'}});
     if (!response.ok) {
       throw new Error(`Could not load the icon sprite: HTTP ${response.status}`);
     }

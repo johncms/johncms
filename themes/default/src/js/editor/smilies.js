@@ -36,7 +36,7 @@ const requests = new Map();
 /** The sets of the smilies: [{id, title, smilies: [{code, url, aliases}]}]. One request per page. */
 function loadSets(url) {
   if (!requests.has(url)) {
-    requests.set(url, fetch(url, { headers: { Accept: 'application/json' }, credentials: 'same-origin' })
+    requests.set(url, fetch(url, { headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' }, credentials: 'same-origin' })
       .then(response => {
         if (!response.ok) throw new Error(`The smilies could not be loaded: ${response.status}.`);
         return response.json();

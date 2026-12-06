@@ -30,7 +30,7 @@ let catalogRequest = null;
 
 // The smilies of the picker, the same for every object: asked for once, when first needed.
 function catalog() {
-  catalogRequest ??= fetch('/reactions', {credentials: 'same-origin'})
+  catalogRequest ??= fetch('/reactions', {headers: {'X-Requested-With': 'XMLHttpRequest'}, credentials: 'same-origin'})
     .then(response => response.ok ? response.json() : {reactions: []})
     .then(data => data.reactions ?? [])
     .catch(() => {

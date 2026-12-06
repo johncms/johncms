@@ -14,7 +14,7 @@ function feed(url) {
     const key = query.toLowerCase();
     if (!cache.has(key)) {
       const request = fetch(`${url}?q=${encodeURIComponent(key)}`, {
-        headers: { Accept: 'application/json' },
+        headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' },
         credentials: 'same-origin',
       })
         .then(response => (response.ok ? response.json() : { users: [] }))

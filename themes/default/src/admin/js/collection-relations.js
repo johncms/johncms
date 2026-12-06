@@ -50,7 +50,7 @@ document.querySelectorAll('[data-collection-relation]').forEach(root => {
       try {
         const url = new URL(root.dataset.source, window.location.origin);
         url.searchParams.set('q', term);
-        const response = await fetch(url, {signal: request.signal, headers: {'Accept': 'application/json'}});
+        const response = await fetch(url, {signal: request.signal, headers: {'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest'}});
         const data = await response.json();
         if (!response.ok || !Array.isArray(data.options) || data.options.some(option => typeof option.code !== 'string' || typeof option.label !== 'string')) {
           throw new Error(root.dataset.error);
