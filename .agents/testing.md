@@ -237,6 +237,10 @@ Each file of `tests/js` runs in a page of its own (happy-dom).
 * A script with a timer, the poll of the chat, takes fake timers for `setTimeout` alone and waits
   with `setImmediate` (`mail-chat.test.js`).
 * What the test is not about — CKEditor, the dialog of Bootstrap — is replaced with `vi.mock`.
+* A plugin of the editor is tested in a real CKEditor, which runs in happy-dom: `ClassicEditor.create()`
+  on a textarea with the plugins the test needs and `licenseKey: 'GPL'`, the model read with
+  `_getModelData`, typing done with the `insertText` command (`smiley-editing.test.js`). Take the
+  plugins the editor of the site has: one more can change what the plugin does.
 * happy-dom lays nothing out: sizes and positions are zero. A script that reads them gets a stub
   of `getBoundingClientRect`; how a page looks is not tested here.
 * Where happy-dom differs from a browser, `tests/js/support/setup.js` corrects it. A test that
