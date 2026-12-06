@@ -69,7 +69,7 @@ beforeAll(async () => {
         newer: 0,
         latest: 12,
     }));
-    await import('../../themes/default/src/js/mail-chat.js');
+    await import('../../themes/default/src/js/mail-chat.ts');
     await flush();
 });
 

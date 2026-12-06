@@ -22,7 +22,7 @@ use Symfony\Component\HttpFoundation\Response;
 
 /**
  * The reactions of an object of any module, asked for by the script of the reactions
- * (src/js/reactions.js). The module describes the object through ReactionSubjectInterface; the
+ * (src/js/reactions.ts). The module describes the object through ReactionSubjectInterface; the
  * routes are the core's, keyed by the kind of the object.
  */
 final readonly class ReactionsController

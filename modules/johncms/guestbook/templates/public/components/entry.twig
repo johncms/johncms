@@ -41,7 +41,7 @@
         {% if reactions or can_write or post.meta %}
             <footer class="site-comment__footer">
                 {% if reactions %}
-                    {# A double tap on the entry puts the quick reaction (src/js/reactions.js). #}
+                    {# A double tap on the entry puts the quick reaction (src/js/reactions.ts). #}
                     {% include '@theme/components/reactions/bar.twig' with {bar: post.reactions} only %}
                 {% endif %}
                 <div class="site-comment__actions">

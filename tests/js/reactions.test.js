@@ -39,7 +39,7 @@ beforeAll(async () => {
         <article id="post" data-reactions-host></article>
     `;
     server = fakeServer(() => json({reactions: CATALOG}));
-    await import('../../themes/default/src/js/reactions.js');
+    await import('../../themes/default/src/js/reactions.ts');
 });
 
 beforeEach(() => {
