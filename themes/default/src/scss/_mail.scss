@@ -512,6 +512,12 @@
     .site-mail { block-size: calc(100dvh - var(--site-topbar-height)); border-block-start: 0; }
   }
 
+  // The lists of the other tabs lie across the screen as the frame of the conversations does;
+  // what is not a list keeps the margin of the tabs.
+  .site-content--mail .site-mail-panel { border-inline: 0; border-radius: 0; }
+  .site-content--mail .site-mail-panel > .site-empty-state,
+  .site-content--mail .site-mail-pages { margin-inline: 1rem; }
+
   .site-mail-msg { max-inline-size: 92%; }
   .site-mail-attach__limit { display: none; }
   .site-mail-send span { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -522,7 +528,6 @@
   border: 1px solid var(--border);
   border-radius: .75rem;
   background: var(--bg-elev);
-
 }
 
 .site-mail-row {
