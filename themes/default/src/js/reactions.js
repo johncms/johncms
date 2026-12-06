@@ -199,13 +199,21 @@ function preview(src, alt) {
 // ---------------------------------------------------------------------------------------------
 // The picker
 
+// A full object takes only the kinds it already holds, unless the member's own reaction is the
+// only one of its kind: replacing it takes that kind away, so a new one fits in its place.
+function takesNewKinds(bar) {
+  if (!bar.hasAttribute('data-reactions-full')) return true;
+  const mine = bar.querySelector('[data-reaction][aria-pressed="true"]');
+
+  return mine !== null && mine.dataset.reactionCount === '1';
+}
+
 async function openPicker(bar, button) {
   const all = await catalog();
   if (!bar.isConnected) return;
   const held = new Set([...bar.querySelectorAll('[data-reaction]')].map(chip => chip.dataset.reaction));
   const mine = bar.querySelector('[data-reaction][aria-pressed="true"]')?.dataset.reaction;
-  // A full object takes only the kinds it already holds.
-  const offered = bar.hasAttribute('data-reactions-full') ? all.filter(reaction => held.has(reaction.code)) : all;
+  const offered = takesNewKinds(bar) ? all : all.filter(reaction => held.has(reaction.code));
   if (offered.length === 0) return;
 
   const picker = document.createElement('div');
@@ -407,7 +415,7 @@ document.addEventListener('pointerup', event => {
     if (!bar) return;
     catalog().then(all => {
       const quick = all[0];
-      if (quick && (!bar.hasAttribute('data-reactions-full') || bar.querySelector('[data-reaction="' + CSS.escape(quick.code) + '"]'))) {
+      if (quick && (takesNewKinds(bar) || bar.querySelector('[data-reaction="' + CSS.escape(quick.code) + '"]'))) {
         toggle(bar, quick.code);
       }
     });
