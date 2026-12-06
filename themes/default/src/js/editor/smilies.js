@@ -216,7 +216,7 @@ export class Smilies extends Plugin {
     editor.ui.componentFactory.add('smilies', locale => {
       const dropdown = createDropdown(locale);
       dropdown.buttonView.set({ label: config.label, icon: IconEmoji, tooltip: true });
-      dropdown.bind('isEnabled').to(editor.model.document, 'isReadOnly', readOnly => !readOnly);
+      dropdown.bind('isEnabled').to(editor, 'isReadOnly', readOnly => !readOnly);
       dropdown.panelView.extendTemplate({ attributes: { class: ['site-smilies-panel'] } });
 
       const panel = new SmileyPanelView(locale, {
