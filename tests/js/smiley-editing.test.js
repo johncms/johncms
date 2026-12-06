@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { Bold, ClassicEditor, CodeBlock, Essentials, Paragraph, _getModelData, _setModelData } from 'ckeditor5';
-import { SmileyCodes, SmileyEditing } from '../../themes/default/src/js/editor/smiley-editing.js';
+import { SmileyCodes, SmileyEditing } from '../../themes/default/src/js/editor/smiley-editing.ts';
 
 // The sets as /smilies/picker gives them: a code, its picture, and its Cyrillic spellings.
 const SETS = [

@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { ClassicEditor, Essentials, Mention, Paragraph, _getModelData, _setModelData } from 'ckeditor5';
-import { PlainSmileySuggestions, Smilies, smileyFeed, smiliesConfig } from '../../themes/default/src/js/editor/smilies.js';
+import { PlainSmileySuggestions, Smilies, smileyFeed, smiliesConfig } from '../../themes/default/src/js/editor/smilies.ts';
 import { fakeServer, json, settle } from './support/server.js';
 
 const SETS = [

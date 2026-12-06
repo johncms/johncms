@@ -1,11 +1,39 @@
 import { Plugin, View, createDropdown, IconEmoji } from 'ckeditor5';
+import type {
+  CommandExecuteEvent, Locale, MentionFeed, MentionFeedItem, ModelRange, ObservableChangeEvent, ViewDocumentKeyDownEvent,
+} from 'ckeditor5';
+import { required } from '../dom';
 import { SmileyEditing } from './smiley-editing';
+import type { Smiley, SmileySet } from './smiley-editing';
+
+/** What the editor of a page takes from the data attributes of its field (components/editor.twig). */
+export interface SmiliesConfig {
+  /** The address of the list, with its version. */
+  url: string;
+  label: string;
+  loadingMessage: string;
+  errorMessage: string;
+  emptyMessage: string;
+}
+
+declare module '@ckeditor/ckeditor5-core' {
+  interface EditorConfig {
+    siteSmilies?: SmiliesConfig;
+  }
+}
+
+/** A suggestion after ":": the code, and its picture. */
+interface SmileySuggestion {
+  id: string;
+  text: string;
+  url: string;
+}
 
 /**
  * The smilies of the editor: a button of the toolbar opens a panel of pictures, set by set, and a
  * click puts the smiley at the caret; after ":" the editor suggests the smilies whose code starts
  * with what was typed. The editor shows the pictures, the text keeps the plain codes (see
- * smiley-editing.js).
+ * smiley-editing.ts).
  *
  * The sets are asked for as soon as the editor is made, once for every editor of the page. The
  * address carries the version of the list, so the browser answers from its cache until the list
@@ -15,7 +43,7 @@ import { SmileyEditing } from './smiley-editing';
 /** The set opened last, so the favourite one is open the next time, on any page. */
 const LAST_SET_KEY = 'johncms.editor.smilies.set';
 
-function lastSet() {
+function lastSet(): string | null {
   try {
     return localStorage.getItem(LAST_SET_KEY);
   } catch {
@@ -23,7 +51,7 @@ function lastSet() {
   }
 }
 
-function rememberSet(id) {
+function rememberSet(id: string): void {
   try {
     localStorage.setItem(LAST_SET_KEY, id);
   } catch {
@@ -31,24 +59,26 @@ function rememberSet(id) {
   }
 }
 
-const requests = new Map();
+const requests = new Map<string, Promise<SmileySet[]>>();
 
-/** The sets of the smilies: [{id, title, smilies: [{code, url, aliases}]}]. One request per page. */
-function loadSets(url) {
-  if (!requests.has(url)) {
-    requests.set(url, fetch(url, { headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' }, credentials: 'same-origin' })
+/** The sets of the smilies. One request per page; a failed one is made again when asked. */
+function loadSets(url: string): Promise<SmileySet[]> {
+  let request = requests.get(url);
+  if (!request) {
+    request = fetch(url, { headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' }, credentials: 'same-origin' })
       .then(response => {
         if (!response.ok) throw new Error(`The smilies could not be loaded: ${response.status}.`);
         return response.json();
       })
-      .then(data => data.sets ?? [])
+      .then((data: { sets?: SmileySet[] }) => data.sets ?? [])
       .catch(error => {
         requests.delete(url);
         throw error;
-      }));
+      });
+    requests.set(url, request);
   }
 
-  return requests.get(url);
+  return request;
 }
 
 /**
@@ -56,14 +86,17 @@ function loadSets(url) {
  * can hold dozens of pictures, and only the tab that is open is drawn.
  */
 class SmileyPanelView extends View {
-  constructor(locale, { label, onPick }) {
+  private readonly label: string;
+  private readonly onPick: (smiley: Smiley) => void;
+  private sets: SmileySet[] = [];
+  private active = 0;
+  /** Whether the panel takes the focus when it opens: only for the keyboard. */
+  takesFocus = true;
+
+  constructor(locale: Locale, { label, onPick }: { label: string, onPick: (smiley: Smiley) => void }) {
     super(locale);
     this.label = label;
     this.onPick = onPick;
-    this.sets = [];
-    this.active = 0;
-    /** Whether the panel takes the focus when it opens: only for the keyboard. */
-    this.takesFocus = true;
     this.setTemplate({
       tag: 'div',
       attributes: { class: ['site-smilies'], role: 'dialog', 'aria-label': label },
@@ -75,14 +108,20 @@ class SmileyPanelView extends View {
     });
   }
 
-  showMessage(text) {
+  /** The element of the panel, there once the dropdown has drawn it. */
+  private get root(): HTMLElement {
+    if (!this.element) throw new Error('The panel of the smilies is not rendered yet.');
+    return this.element;
+  }
+
+  showMessage(text: string): void {
     const message = document.createElement('p');
     message.className = 'site-smilies__message';
     message.textContent = text;
-    this.element.replaceChildren(message);
+    this.root.replaceChildren(message);
   }
 
-  showSets(sets) {
+  showSets(sets: SmileySet[]): void {
     this.sets = sets;
     this.active = 0;
 
@@ -102,7 +141,7 @@ class SmileyPanelView extends View {
       tab.setAttribute('role', 'tab');
       tab.textContent = set.title;
       // The focus follows only from a tab that had it: a click leaves it in the text.
-      tab.addEventListener('click', () => this.select(index, { focus: this.element.contains(document.activeElement) }));
+      tab.addEventListener('click', () => this.select(index, { focus: this.root.contains(document.activeElement) }));
       tabs.append(tab);
     });
     tabs.addEventListener('keydown', event => this.moveBetweenTabs(event));
@@ -113,16 +152,16 @@ class SmileyPanelView extends View {
       tabs.scrollLeft += event.deltaY;
     }, { passive: false });
 
-    this.element.replaceChildren(tabs, grid);
+    this.root.replaceChildren(tabs, grid);
     const remembered = sets.findIndex(set => set.id === lastSet());
     this.select(Math.max(remembered, 0), { focus: false, remember: false });
   }
 
   /** Opens a set: the tab is marked and its pictures are drawn. */
-  select(index, { focus = true, remember = true } = {}) {
+  select(index: number, { focus = true, remember = true } = {}): void {
     this.active = index;
     if (remember) rememberSet(this.sets[index].id);
-    const tabs = [...this.element.querySelectorAll('.site-smilies__tab')];
+    const tabs = [...this.root.querySelectorAll('.site-smilies__tab')];
     tabs.forEach((tab, i) => {
       tab.setAttribute('aria-selected', String(i === index));
       tab.tabIndex = i === index ? 0 : -1;
@@ -130,13 +169,13 @@ class SmileyPanelView extends View {
     if (focus) tabs[index].focus();
     tabs[index].scrollIntoView({ block: 'nearest', inline: 'nearest' });
 
-    const grid = this.element.querySelector('.site-smilies__grid');
+    const grid = required(this.root, '.site-smilies__grid', HTMLElement);
     grid.setAttribute('aria-label', this.sets[index].title);
     grid.replaceChildren(...this.sets[index].smilies.map(smiley => this.smileyButton(smiley)));
     grid.scrollTop = 0;
   }
 
-  smileyButton(smiley) {
+  private smileyButton(smiley: Smiley): HTMLButtonElement {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'site-smilies__item';
@@ -155,14 +194,15 @@ class SmileyPanelView extends View {
   }
 
   /** The arrows move between the tabs, the way a list of tabs is walked. */
-  moveBetweenTabs(event) {
+  private moveBetweenTabs(event: KeyboardEvent): void {
     const last = this.sets.length - 1;
-    const next = {
+    const steps: Record<string, number> = {
       ArrowRight: this.active === last ? 0 : this.active + 1,
       ArrowLeft: this.active === 0 ? last : this.active - 1,
       Home: 0,
       End: last,
-    }[event.key];
+    };
+    const next: number | undefined = steps[event.key];
     if (next === undefined) return;
     event.preventDefault();
     event.stopPropagation();
@@ -170,9 +210,9 @@ class SmileyPanelView extends View {
   }
 
   /** Called by the dropdown whenever it opens; the panel takes the focus when the keyboard opened it. */
-  focus() {
+  focus(): void {
     if (!this.takesFocus) return;
-    this.element.querySelector('.site-smilies__tab[aria-selected="true"]')?.focus();
+    this.root.querySelector('.site-smilies__tab[aria-selected="true"]')?.focus();
   }
 }
 
@@ -180,7 +220,8 @@ class SmileyPanelView extends View {
  * Moves the panel sideways into the screen. On a phone the button sits in the middle of the
  * toolbar, and the panel, wider than the room on either side of it, would go over an edge.
  */
-function keepInViewport(panel) {
+function keepInViewport(panel: HTMLElement | null): void {
+  if (!panel) return;
   panel.style.translate = '';
   const margin = 12;
   const { left, right } = panel.getBoundingClientRect();
@@ -194,16 +235,17 @@ const MODIFIER_KEYS = new Set(['Shift', 'Control', 'Alt', 'Meta', 'CapsLock', 'A
 
 export class Smilies extends Plugin {
   static get pluginName() {
-    return 'SiteSmilies';
+    return 'SiteSmilies' as const;
   }
 
   static get requires() {
-    return [SmileyEditing];
+    return [SmileyEditing] as const;
   }
 
-  init() {
+  init(): void {
     const editor = this.editor;
-    const config = /** @type {SmiliesConfig} */ (editor.config.get('siteSmilies'));
+    const config = editor.config.get('siteSmilies');
+    if (!config) throw new Error('The editor has the smilies but no siteSmilies in its configuration.');
     const load = () => loadSets(config.url);
     // Asked at once: the codes of the text become pictures as soon as it is there, and from the
     // cache of the browser it is there before the editor is drawn.
@@ -227,16 +269,16 @@ export class Smilies extends Plugin {
 
       // Opened by the pointer, the panel leaves the focus in the text; by the keyboard, it takes it.
       dropdown.buttonView.on('render', () => {
-        dropdown.buttonView.element.addEventListener('pointerdown', () => {
+        dropdown.buttonView.element?.addEventListener('pointerdown', () => {
           panel.takesFocus = false;
         });
-        dropdown.buttonView.element.addEventListener('keydown', () => {
+        dropdown.buttonView.element?.addEventListener('keydown', () => {
           panel.takesFocus = true;
         });
       }, { priority: 'low' });
 
       // Writing on closes the panel: the smilies were picked, the text goes on from them.
-      this.listenTo(editor.editing.view.document, 'keydown', (_event, data) => {
+      this.listenTo<ViewDocumentKeyDownEvent>(editor.editing.view.document, 'keydown', (_event, data) => {
         if (dropdown.isOpen && !MODIFIER_KEYS.has(data.domEvent.key)) {
           dropdown.isOpen = false;
         }
@@ -244,7 +286,7 @@ export class Smilies extends Plugin {
 
       let loaded = false;
       const place = () => requestAnimationFrame(() => keepInViewport(dropdown.panelView.element));
-      dropdown.on('change:isOpen', (_event, _name, isOpen) => {
+      dropdown.on<ObservableChangeEvent<boolean>>('change:isOpen', (_event, _name, isOpen) => {
         if (!isOpen) return;
         place();
         if (loaded) return;
@@ -273,31 +315,29 @@ export class Smilies extends Plugin {
   }
 }
 
-/** @typedef {ReturnType<typeof smiliesConfig>} SmiliesConfig */
-
-export function smiliesConfig(dataset) {
+export function smiliesConfig(dataset: DOMStringMap): SmiliesConfig {
   return {
-    url: dataset.smiliesUrl,
-    label: dataset.smiliesLabel,
-    loadingMessage: dataset.smiliesLoadingMessage,
-    errorMessage: dataset.smiliesErrorMessage,
-    emptyMessage: dataset.smiliesEmptyMessage,
+    url: dataset.smiliesUrl ?? '',
+    label: dataset.smiliesLabel ?? '',
+    loadingMessage: dataset.smiliesLoadingMessage ?? '',
+    errorMessage: dataset.smiliesErrorMessage ?? '',
+    emptyMessage: dataset.smiliesEmptyMessage ?? '',
   };
 }
 
 const SUGGESTIONS = 10;
 
 /** The name of a code without its colons, the way it is typed after the marker. */
-const bare = code => code.replace(/^:|:$/g, '').toLowerCase();
+const bare = (code: string): string => code.replace(/^:|:$/g, '').toLowerCase();
 
 /**
  * The smilies whose code, in Latin letters or in Cyrillic, starts with the query, then those that
  * merely contain it. A smiley of several sets is offered once.
  */
-function suggestSmilies(sets, query) {
+function suggestSmilies(sets: SmileySet[], query: string): SmileySuggestion[] {
   const needle = query.toLowerCase();
-  const seen = new Set();
-  const found = [];
+  const seen = new Set<string>();
+  const found: Array<{ rank: number, smiley: Smiley }> = [];
   for (const smiley of sets.flatMap(set => set.smilies)) {
     if (seen.has(smiley.code)) continue;
     seen.add(smiley.code);
@@ -314,7 +354,9 @@ function suggestSmilies(sets, query) {
 }
 
 /** One suggestion: the picture and the code. Text only, never HTML of the server. */
-function renderSuggestion(item) {
+function renderSuggestion(feedItem: MentionFeedItem): HTMLElement {
+  // The feed below gives smilies alone.
+  const item = feedItem as SmileySuggestion;
   const row = document.createElement('span');
   row.className = 'site-smiley-suggestion';
 
@@ -333,13 +375,13 @@ function renderSuggestion(item) {
 }
 
 /** The feed of the Mention plugin that suggests the smilies after ":". */
-export function smileyFeed(url) {
+export function smileyFeed(url: string): MentionFeed {
   return {
     marker: ':',
     minimumCharacters: 1,
     dropdownLimit: SUGGESTIONS,
     itemRenderer: renderSuggestion,
-    feed: query => (/\s/.test(query) ? [] : loadSets(url).then(sets => suggestSmilies(sets, query), () => [])),
+    feed: (query: string) => (/\s/.test(query) ? [] : loadSets(url).then(sets => suggestSmilies(sets, query), () => [])),
   };
 }
 
@@ -353,9 +395,12 @@ export class PlainSmileySuggestions extends Plugin {
   }
 
   // After the init of every plugin: the command is registered by the Mention plugin.
-  afterInit() {
+  afterInit(): void {
     const editor = this.editor;
-    this.listenTo(editor.commands.get('mention'), 'execute', (event, [options]) => {
+    const mention = editor.commands.get('mention');
+    if (!mention) return;
+    this.listenTo<CommandExecuteEvent>(mention, 'execute', (event, args) => {
+      const options = args[0] as { marker: string, text: string, range?: ModelRange, mention: SmileySuggestion };
       if (options.marker !== ':') return;
       event.stop();
       editor.execute('insertSmiley', { code: options.text, src: options.mention.url, range: options.range });

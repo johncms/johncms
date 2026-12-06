@@ -1,4 +1,8 @@
 import { Command, Plugin, UpcastWriter, Widget, toWidget, viewToModelPositionOutsideModelElement } from 'ckeditor5';
+import type {
+  ModelDocumentChangeEvent, ModelItem, ModelPosition, ModelRange, ModelText, ModelWriter, UpcastElementEvent,
+  ViewDocumentFragment, ViewElement, ViewNode,
+} from 'ckeditor5';
 
 /**
  * A smiley inside the editor is its picture, but the text keeps the plain code: the server draws
@@ -17,6 +21,27 @@ import { Command, Plugin, UpcastWriter, Widget, toWidget, viewToModelPositionOut
  * the editor turns "**" into bold: the undo right after brings the code back as text.
  */
 
+/** A smiley as /smilies/picker lists it: its code, its picture, and other spellings of the code. */
+export interface Smiley {
+  code: string;
+  url: string;
+  aliases?: string[];
+}
+
+/** A set of the smilies: a tab of the panel. */
+export interface SmileySet {
+  id: string;
+  title: string;
+  smilies: Smiley[];
+}
+
+/** A code found in a text: where it starts, and the picture it stands for. */
+interface Match {
+  start: number;
+  code: string;
+  src: string;
+}
+
 const MODEL = 'smiley';
 /** The element that carries a code between the view of the data and the model. Never stored. */
 const DATA_ELEMENT = 'site-smiley-code';
@@ -28,8 +53,11 @@ const SKIPPED = new Set(['code', 'pre', 'script', 'style', 'textarea']);
  * place the longest code first.
  */
 export class SmileyCodes {
-  constructor(sets) {
-    this.pictures = new Map();
+  private readonly pictures = new Map<string, string>();
+  private readonly longest: number;
+  private readonly shortest: number;
+
+  constructor(sets: SmileySet[]) {
     for (const smiley of sets.flatMap(set => set.smilies)) {
       for (const code of [smiley.code, ...(smiley.aliases ?? [])]) {
         if (!this.pictures.has(code)) this.pictures.set(code, smiley.url);
@@ -41,15 +69,16 @@ export class SmileyCodes {
   }
 
   /** The codes of a text: [{start, code, src}], in their order and never overlapping. */
-  find(text) {
-    const found = [];
+  find(text: string): Match[] {
+    const found: Match[] = [];
     let i = 0;
     while (i < text.length) {
-      let match = null;
+      let match: Match | null = null;
       for (let length = Math.min(this.longest, text.length - i); length >= this.shortest; length--) {
-        const code = text.substr(i, length);
-        if (this.pictures.has(code)) {
-          match = { start: i, code, src: this.pictures.get(code) };
+        const code = text.slice(i, i + length);
+        const src = this.pictures.get(code);
+        if (src !== undefined) {
+          match = { start: i, code, src };
           break;
         }
       }
@@ -70,14 +99,17 @@ export class SmileyCodes {
  * spaces: `:D` right after a colon, or with letters after it, reads as another code.
  */
 class InsertSmileyCommand extends Command {
-  refresh() {
-    this.isEnabled = this.editor.model.schema.checkChild(/** @type {import('ckeditor5').ModelElement} */ (this.editor.model.document.selection.focus.parent), MODEL);
+  override refresh(): void {
+    const focus = this.editor.model.document.selection.focus;
+    this.isEnabled = !!focus && this.editor.model.schema.checkChild(focus, MODEL);
   }
 
-  execute({ code, src, range }) {
+  /** The range is that of the code typed, when a suggestion puts the smiley in its place. */
+  override execute({ code, src, range }: { code: string, src: string, range?: ModelRange }): void {
     const model = this.editor.model;
     model.change(writer => {
       const target = range ?? model.document.selection.getFirstRange();
+      if (!target) return;
       const before = target.start.nodeBefore;
       const separated = !before || !before.is('$text') || /\s$/.test(before.data);
       // The formatting at the caret goes with the smiley and the spaces, as with a typed letter.
@@ -96,18 +128,19 @@ class InsertSmileyCommand extends Command {
 }
 
 export class SmileyEditing extends Plugin {
+  /** The codes, once the list is loaded; until then a code stays text. */
+  private codes: SmileyCodes | null = null;
+
   static get pluginName() {
-    return 'SiteSmileyEditing';
+    return 'SiteSmileyEditing' as const;
   }
 
   static get requires() {
-    return [Widget];
+    return [Widget] as const;
   }
 
-  init() {
+  init(): void {
     const editor = this.editor;
-    /** The codes, once the list is loaded; until then a code stays text. */
-    this.codes = null;
 
     editor.model.schema.register(MODEL, {
       inheritAllFrom: '$inlineObject',
@@ -129,12 +162,12 @@ export class SmileyEditing extends Plugin {
   }
 
   /** Called with the list of the smilies: the codes the text already holds become pictures. */
-  setSets(sets) {
+  setSets(sets: SmileySet[]): void {
     this.codes = new SmileyCodes(sets);
     this.convertModel();
   }
 
-  defineConverters() {
+  private defineConverters(): void {
     const conversion = this.editor.conversion;
 
     conversion.for('editingDowncast').elementToElement({
@@ -161,7 +194,7 @@ export class SmileyEditing extends Plugin {
 
     // By hand rather than elementToElement(): the code inside is the smiley, not text to convert.
     conversion.for('upcast').add(dispatcher => {
-      dispatcher.on(`element:${DATA_ELEMENT}`, (_event, data, api) => {
+      dispatcher.on<UpcastElementEvent>(`element:${DATA_ELEMENT}`, (_event, data, api) => {
         if (!api.consumable.consume(data.viewItem, { name: true })) return;
         const smiley = api.writer.createElement(MODEL, {
           code: data.viewItem.getAttribute('data-code'),
@@ -177,24 +210,26 @@ export class SmileyEditing extends Plugin {
    * Between the HTML and the view of the data: a code coming in becomes the element of a smiley,
    * the element going out becomes its code again. The clipboard goes through the same processor.
    */
-  wrapDataProcessor() {
+  private wrapDataProcessor(): void {
     const processor = this.editor.data.processor;
     const viewDocument = this.editor.data.viewDocument;
     const toView = processor.toView.bind(processor);
     const toData = processor.toData.bind(processor);
 
-    processor.toView = html => {
+    processor.toView = (html: string) => {
       const fragment = toView(html);
       if (this.codes) this.markCodes(new UpcastWriter(viewDocument), fragment);
       return fragment;
     };
-    processor.toData = fragment => {
+    processor.toData = (fragment: ViewDocumentFragment) => {
       this.unwrapCodes(new UpcastWriter(viewDocument), fragment);
       return toData(fragment);
     };
   }
 
-  markCodes(writer, parent) {
+  private markCodes(writer: UpcastWriter, parent: ViewElement | ViewDocumentFragment): void {
+    const codes = this.codes;
+    if (!codes) return;
     for (const child of [...parent.getChildren()]) {
       if (child.is('element')) {
         if (!SKIPPED.has(child.name)) this.markCodes(writer, child);
@@ -202,10 +237,10 @@ export class SmileyEditing extends Plugin {
       }
       if (!child.is('$text')) continue;
 
-      const matches = this.codes.find(child.data);
+      const matches = codes.find(child.data);
       if (matches.length === 0) continue;
 
-      const nodes = [];
+      const nodes: ViewNode[] = [];
       let from = 0;
       for (const { start, code, src } of matches) {
         if (start > from) nodes.push(writer.createText(child.data.slice(from, start)));
@@ -220,12 +255,12 @@ export class SmileyEditing extends Plugin {
     }
   }
 
-  unwrapCodes(writer, parent) {
+  private unwrapCodes(writer: UpcastWriter, parent: ViewElement | ViewDocumentFragment): void {
     for (const child of [...parent.getChildren()]) {
       if (!child.is('element')) continue;
       if (child.name === DATA_ELEMENT) {
         const index = parent.getChildIndex(child);
-        const code = [...child.getChildren()].map(text => text.data).join('');
+        const code = [...child.getChildren()].map(text => (text.is('$text') ? text.data : '')).join('');
         writer.remove(child);
         writer.insertChild(index, writer.createText(code), parent);
       } else {
@@ -235,10 +270,12 @@ export class SmileyEditing extends Plugin {
   }
 
   /** The codes already in the model become smilies; not a step the author can undo. */
-  convertModel() {
+  private convertModel(): void {
     const model = this.editor.model;
-    const texts = new Set();
-    for (const { item } of model.createRangeIn(model.document.getRoot())) {
+    const root = model.document.getRoot();
+    if (!root) return;
+    const texts = new Set<ModelText>();
+    for (const { item } of model.createRangeIn(root)) {
       if (item.is('$textProxy') && !inCodeBlock(item)) texts.add(item.textNode);
     }
     if (texts.size === 0) return;
@@ -254,11 +291,11 @@ export class SmileyEditing extends Plugin {
    * Watches the typing: a space, or a new line, ends a word, and the codes of that word become
    * smilies. Only the word: what the author typed long ago and left as text is not touched.
    */
-  convertTyped() {
+  private convertTyped(): void {
     const editor = this.editor;
     const model = editor.model;
 
-    this.listenTo(model.document, 'change:data', (_event, batch) => {
+    this.listenTo<ModelDocumentChangeEvent>(model.document, 'change:data', (_event, batch) => {
       if (!batch.isTyping || !this.codes) return;
       const position = model.document.selection.getFirstPosition();
       if (!model.document.selection.isCollapsed || !position) return;
@@ -273,14 +310,15 @@ export class SmileyEditing extends Plugin {
       if (!command) continue;
       this.listenTo(command, 'execute', () => {
         if (!this.codes || !model.document.selection.isCollapsed) return;
-        const text = textBefore(model.document.selection.getFirstPosition());
+        const position = model.document.selection.getFirstPosition();
+        const text = position && textBefore(position);
         if (text) model.change(writer => this.replaceWord(writer, text.node, text.offset));
       }, { priority: 'high' });
     }
   }
 
   /** The codes of the word that ends at the offset of a text node. */
-  replaceWord(writer, node, end) {
+  private replaceWord(writer: ModelWriter, node: ModelText, end: number): void {
     const word = node.data.slice(0, end).match(/\S+$/);
     if (word) this.replaceCodes(writer, node, end - word[0].length, end);
   }
@@ -289,12 +327,12 @@ export class SmileyEditing extends Plugin {
    * Replaces the codes found between two offsets of a text node with smilies, from the last one,
    * so the offsets of those before stay true. The formatting of the text goes with them.
    */
-  replaceCodes(writer, node, from, to) {
+  private replaceCodes(writer: ModelWriter, node: ModelText, from: number, to: number): void {
     const schema = this.editor.model.schema;
-    const matches = this.codes.find(node.data.slice(from, to));
-    if (matches.length === 0) return;
-
+    const matches = this.codes?.find(node.data.slice(from, to)) ?? [];
     const parent = node.parent;
+    if (matches.length === 0 || !parent || node.startOffset === null) return;
+
     const start = node.startOffset + from;
     const attributes = [...node.getAttributes()];
     for (const { start: at, code, src } of matches.reverse()) {
@@ -310,14 +348,14 @@ export class SmileyEditing extends Plugin {
 }
 
 /** Whether a piece of text stands in a block of code, where the codes stay as they are. */
-function inCodeBlock(item) {
+function inCodeBlock(item: ModelItem): boolean {
   return item.getAncestors().some(node => node.is('element', 'codeBlock'));
 }
 
 /** The text node in front of a position and the offset of the position in it, if text is there. */
-function textBefore(position) {
+function textBefore(position: ModelPosition): { node: ModelText, offset: number } | null {
   const node = position.textNode ?? position.nodeBefore;
-  if (!node || !node.is('$text') || inCodeBlock(node)) return null;
+  if (!node || !node.is('$text') || inCodeBlock(node) || node.startOffset === null) return null;
 
   return { node, offset: position.offset - node.startOffset };
 }
