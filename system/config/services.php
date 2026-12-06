@@ -69,6 +69,8 @@ use Johncms\Files\FileRepositoryInterface;
 use Johncms\Database\EloquentTransactionManager;
 use Johncms\Database\TransactionManagerInterface;
 use Johncms\Comments\CommentSubjects;
+use Johncms\RateLimit\Domain\RateLimitRepositoryInterface;
+use Johncms\RateLimit\Infrastructure\EloquentRateLimitRepository;
 use Johncms\Reactions\Application\ReactionBarsInterface;
 use Johncms\Reactions\Application\ReactionsService;
 use Johncms\Reactions\Domain\ReactionRepositoryInterface;
@@ -262,6 +264,8 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/Reactions/ReactionSubjectDTO.php',
                 ROOT_PATH . 'system/src/Reactions/Application/DTO',
                 ROOT_PATH . 'system/src/Reactions/Application/Exceptions',
+                // The row of a rate limit counter.
+                ROOT_PATH . 'system/src/RateLimit/Domain/RateLimitCounter.php',
                 // Where a mention was written and the refusal of too many: not services.
                 ROOT_PATH . 'system/src/Mentions/MentionPlace.php',
                 ROOT_PATH . 'system/src/Mentions/Exceptions',
@@ -419,6 +423,7 @@ return static function (ContainerConfigurator $container): void {
     $services->set(CommentSubjects::class)
         ->arg('$tagged', tagged_iterator('johncms.comment_subject'));
     $services->alias(ReactionRepositoryInterface::class, EloquentReactionRepository::class);
+    $services->alias(RateLimitRepositoryInterface::class, EloquentRateLimitRepository::class);
     $services->alias(ReactionBarsInterface::class, ReactionsService::class);
     $services->set(ReactionSubjects::class)
         ->arg('$tagged', tagged_iterator('johncms.reaction_subject'));
