@@ -14,7 +14,7 @@ use Johncms\Modules\Forum\Domain\Models\ForumTopic;
  * The mentions of the forum: a post tells the members it names, and a deleted post or topic
  * takes that back.
  *
- * Whoever may not read the forum, or a hidden topic, learns nothing of it from a notification.
+ * Whoever may not read the forum, or a hidden topic or post, learns nothing of it from a notification.
  */
 final readonly class ForumMentions
 {
@@ -29,10 +29,17 @@ final readonly class ForumMentions
     /**
      * @param string    $previousHtml The text before an edit: only the people it adds are told.
      * @param list<int> $alreadyTold  Members told of the post otherwise (the author it answers).
+     * @param bool      $postHidden   The post itself is hidden: a moderator edits it.
      */
-    public function posted(ForumTopic $topic, int $postId, string $html, string $previousHtml = '', array $alreadyTold = []): void
-    {
-        $hidden = (bool) $topic->deleted;
+    public function posted(
+        ForumTopic $topic,
+        int $postId,
+        string $html,
+        string $previousHtml = '',
+        array $alreadyTold = [],
+        bool $postHidden = false,
+    ): void {
+        $hidden = $postHidden || (bool) $topic->deleted;
 
         $this->notifier->notify(
             place: new MentionPlace(

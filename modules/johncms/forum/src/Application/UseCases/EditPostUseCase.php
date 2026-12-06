@@ -28,6 +28,12 @@ final readonly class EditPostUseCase
         $message->text = $messageText;
 
         $this->messageRepository->save($message);
-        $this->mentions->posted($context->topic, $message->id, $messageText, previousHtml: $previousText);
+        $this->mentions->posted(
+            topic: $context->topic,
+            postId: $message->id,
+            html: $messageText,
+            previousHtml: $previousText,
+            postHidden: (bool) $message->deleted,
+        );
     }
 }

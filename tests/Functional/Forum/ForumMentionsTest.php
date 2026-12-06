@@ -85,6 +85,29 @@ final class ForumMentionsTest extends FunctionalTestCase
         self::assertSame([$this->mentioned->id], $this->told());
     }
 
+    /** A moderator naming a member in a hidden post tells nobody who may not see it. */
+    public function testAnEditOfAHiddenPostTellsNobodyWhoCannotSeeIt(): void
+    {
+        $post = Fixture::insert('forum_messages', [
+            'topic_id'   => $this->topic,
+            'user_id'    => $this->writer->id,
+            'user_name'  => $this->writer->name,
+            'date'       => time() - 7200,
+            'text'       => 'Nobody named here',
+            'deleted'    => 1,
+            'deleted_by' => 'Moderator',
+        ]);
+
+        $response = $this->postForm('/forum/edit-post/' . $post, [
+            'msg'    => '<p>Now naming @mentioned</p>',
+            'token'  => $this->container()->get(ForumFormTokens::class)->issue(),
+            'submit' => '1',
+        ], FunctionalUserFactory::createSupervisor());
+
+        self::assertSame(302, $response->getStatusCode());
+        self::assertSame([], $this->told());
+    }
+
     public function testADeletedTopicTakesTheMentionBack(): void
     {
         $this->send('/forum/new-message/' . $this->topic . '/', '<p>@mentioned look</p>');
