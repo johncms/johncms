@@ -27,6 +27,7 @@ import './editor';
 import './live-list';
 import './share';
 import './hover-popover';
+import './popover-placement';
 import './tooltips';
 import './comments';
 import './reactions';
