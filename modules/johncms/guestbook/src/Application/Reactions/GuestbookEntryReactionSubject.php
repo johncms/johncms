@@ -34,12 +34,8 @@ final readonly class GuestbookEntryReactionSubject implements ReactionSubjectInt
 
     public function find(int $id): ?ReactionSubjectDTO
     {
-        if (! $this->access->canRead()) {
-            return null;
-        }
-
         $entry = $this->entries->find($id);
-        if ($entry === null || ($entry->adm && ! $this->access->canReadAdminClub())) {
+        if ($entry === null || ! $this->access->canRead($entry->adm)) {
             return null;
         }
 

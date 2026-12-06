@@ -5,8 +5,10 @@ declare(strict_types=1);
 namespace Tests\Functional\Reactions;
 
 use Illuminate\Database\Capsule\Manager as Capsule;
+use Johncms\Auth\Authorization\RolePermission;
 use Johncms\Comments\Application\CommentReactionSubject;
 use Johncms\Modules\Guestbook\Application\Reactions\GuestbookEntryReactionSubject;
+use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
 use Johncms\Modules\Profile\Application\Comments\ProfileGuestbookCommentSubject;
 use Johncms\Reactions\Application\ReactionNotifier;
 use Johncms\Users\User;
@@ -71,6 +73,16 @@ final class CommentAndGuestbookReactionsTest extends FunctionalTestCase
 
         self::assertSame(Response::HTTP_NOT_FOUND, $this->react(GuestbookEntryReactionSubject::TYPE, $entry, FunctionalUserFactory::create())->getStatusCode());
         self::assertSame(Response::HTTP_OK, $this->react(GuestbookEntryReactionSubject::TYPE, $entry, FunctionalUserFactory::createSupervisor())->getStatusCode());
+    }
+
+    /** The club is read with its own permission: a member let in reacts there with the guestbook closed. */
+    public function testAnEntryOfTheAdminClubIsThereForAMemberLetIntoTheClubOnly(): void
+    {
+        RolePermission::query()->where('permission', GuestbookPermissions::VIEW)->delete();
+        $entry = $this->entry(FunctionalUserFactory::create(), adminClub: true);
+        $staff = FunctionalUserFactory::createWithPermissions([GuestbookPermissions::ADMIN_CLUB_VIEW, GuestbookPermissions::POST]);
+
+        self::assertSame(Response::HTTP_OK, $this->react(GuestbookEntryReactionSubject::TYPE, $entry, $staff)->getStatusCode());
     }
 
     public function testAMemberBannedFromTheGuestbookCannotReactThere(): void

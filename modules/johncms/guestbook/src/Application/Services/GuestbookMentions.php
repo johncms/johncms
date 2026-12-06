@@ -12,7 +12,8 @@ use Johncms\Modules\Guestbook\Domain\Models\GuestbookEntry;
 
 /**
  * The mentions of the guestbook: an entry tells the members it names, and a deleted entry takes
- * that back. A mention in the admin club reaches only those let into it.
+ * that back. A mention reaches only those who read the feed of the entry: the guestbook, or the
+ * admin club.
  */
 final readonly class GuestbookMentions
 {
@@ -39,7 +40,7 @@ final readonly class GuestbookMentions
                 title: $adminClub ? d__('guestbook', 'Admin Club') : d__('guestbook', 'Guestbook'),
                 url: '/guestbook/entry/' . $entry->id,
                 thread: $adminClub ? 'guestbook_club' : 'guestbook',
-                visibleTo: fn (Identity $identity): bool => ! $adminClub || $this->access->adminClubOpenTo($identity),
+                visibleTo: fn (Identity $identity): bool => $this->access->openTo($identity, $adminClub),
             ),
             html: (string) $entry->text,
             previousHtml: $previousHtml,

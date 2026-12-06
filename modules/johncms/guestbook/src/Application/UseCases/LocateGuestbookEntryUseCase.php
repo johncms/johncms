@@ -22,13 +22,13 @@ final readonly class LocateGuestbookEntryUseCase
     }
 
     /**
-     * @throws GuestbookEntryNotFoundException when there is no such entry, or it is in the admin
-     *     club and the visitor is not let into it: an entry of the club is not admitted to exist.
+     * @throws GuestbookEntryNotFoundException when there is no such entry, or the visitor may not
+     *     read its feed: an entry of the club is not admitted to exist.
      */
     public function execute(int $id, int $perPage): GuestbookEntryPlaceDTO
     {
         $entry = $this->repository->find($id);
-        if ($entry === null || ($entry->adm && ! $this->access->canReadAdminClub())) {
+        if ($entry === null || ! $this->access->canRead($entry->adm)) {
             throw new GuestbookEntryNotFoundException();
         }
 

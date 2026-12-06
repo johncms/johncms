@@ -17,19 +17,19 @@ final readonly class GuestbookAccess
     ) {
     }
 
-    public function canRead(): bool
+    /**
+     * Whether the visitor reads the feed: the admin club is read with a permission of its own,
+     * not with the one of the guestbook. Its page, its entries and their reactions ask this.
+     */
+    public function canRead(bool $adminClub = false): bool
     {
-        return $this->accessChecker->allows(GuestbookPermissions::VIEW);
+        return $this->accessChecker->allows(self::readPermission($adminClub));
     }
 
-    public function canReadAdminClub(): bool
+    /** Whether the member reads the feed, by the rule of canRead(): whom its mentions may reach. */
+    public function openTo(Identity $identity, bool $adminClub): bool
     {
-        return $this->accessChecker->allows(GuestbookPermissions::ADMIN_CLUB_VIEW);
-    }
-
-    public function adminClubOpenTo(Identity $identity): bool
-    {
-        return $this->accessChecker->allowsFor($identity, GuestbookPermissions::ADMIN_CLUB_VIEW);
+        return $this->accessChecker->allowsFor($identity, self::readPermission($adminClub));
     }
 
     /** The permission to write, before the bans: the reactions check those themselves. */
@@ -48,5 +48,10 @@ final readonly class GuestbookAccess
     public function canClear(): bool
     {
         return $this->accessChecker->allows(GuestbookPermissions::CLEAR);
+    }
+
+    private static function readPermission(bool $adminClub): string
+    {
+        return $adminClub ? GuestbookPermissions::ADMIN_CLUB_VIEW : GuestbookPermissions::VIEW;
     }
 }

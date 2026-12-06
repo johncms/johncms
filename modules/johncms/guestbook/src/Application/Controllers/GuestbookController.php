@@ -50,7 +50,7 @@ final readonly class GuestbookController
         $baseUrl = GuestbookPaths::feed($adminClub);
         $this->navChain->add($pageTitle, $baseUrl);
 
-        if (! $adminClub && ! $this->access->canRead()) {
+        if (! $this->access->canRead($adminClub)) {
             return new ViewResponse(
                 '@theme/pages/result.twig',
                 [

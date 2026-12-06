@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Guestbook;
 
+use Johncms\Auth\Authorization\RolePermission;
 use Johncms\Mentions\MentionNotifier;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookMentions;
 use Johncms\Modules\Guestbook\Application\Services\GuestbookPermissions;
@@ -36,6 +37,24 @@ final class GuestbookMentionsTest extends FunctionalTestCase
 
         self::assertSame(302, $response->getStatusCode());
         self::assertSame([$this->mentioned->id], $this->told());
+    }
+
+    public function testAMemberWhoMayNotReadTheGuestbookIsNotTold(): void
+    {
+        RolePermission::query()->where('permission', GuestbookPermissions::VIEW)->delete();
+        $reader = $this->member('reader', [GuestbookPermissions::VIEW]);
+        $entry = GuestbookEntry::query()->findOrFail(Fixture::insert('guest', [
+            'adm'     => 0,
+            'user_id' => $this->writer->id,
+            'name'    => $this->writer->name,
+            'text'    => '<p>@mentioned and @reader, a word</p>',
+            'time'    => time(),
+        ]));
+
+        $this->handleRequest('/', cookies: $this->actingAs($this->writer));
+        $this->container()->get(GuestbookMentions::class)->written($entry);
+
+        self::assertSame([$reader->id], $this->told());
     }
 
     public function testTooManyMentionsAreRefusedWithTheForm(): void
