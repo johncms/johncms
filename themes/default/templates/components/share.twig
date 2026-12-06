@@ -20,7 +20,7 @@
          data-share-url="{{ url }}" data-share-title="{{ title }}"
          data-share-copied="{{ d__('system', 'Link copied') }}"
          data-share-error="{{ d__('system', 'Could not copy the link.') }}">
-    <summary class="btn btn-sm btn-outline-secondary site-share__toggle">
+    <summary class="btn btn-sm btn-outline-secondary site-share__toggle" title="{{ d__('system', 'Share') }}">
         {% include '@theme/components/icon.twig' with {name: 'share-2', size: 14} only %}
         <span>{{ d__('system', 'Share') }}</span>
     </summary>

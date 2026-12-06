@@ -12,3 +12,22 @@
   .site-popover__panel { z-index: 20; min-inline-size: 11rem; }
   .site-popover__item .site-icon { color: var(--fg-dim); }
 }
+
+// On a phone the button keeps only its icon, so it stays in the row of the votes and counters;
+// the word stays for screen readers.
+@media (max-width: 520px) {
+  .site-share__toggle {
+    --bs-btn-padding-x: 0;
+    inline-size: calc(var(--bs-btn-line-height) * 1em + 2 * var(--bs-btn-padding-y) + 2 * var(--bs-btn-border-width));
+    justify-content: center;
+
+    > span {
+      position: absolute;
+      inline-size: 1px;
+      block-size: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+}
