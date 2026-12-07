@@ -46,7 +46,7 @@ beforeAll(async () => {
 
         return plugin.apply(this, args);
     };
-    await import('../../themes/default/src/js/lightbox.js');
+    await import('../../themes/default/src/js/lightbox.ts');
     await wait(0);
 });
 

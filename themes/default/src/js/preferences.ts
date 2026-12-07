@@ -1,24 +1,30 @@
 // Public preferences use the same server contracts as before: siteTheme and ?setlng=.
 // The topbar and the sidebar each carry a picker; only one of them is visible at a width.
+import { required } from './dom';
+
+const SCHEMES = ['light', 'dark', 'auto'] as const;
+type Scheme = typeof SCHEMES[number];
+
+const isScheme = (value: string | undefined): value is Scheme => SCHEMES.includes(value as Scheme);
+
 const pickers = [...document.querySelectorAll('details[data-site-theme-picker]')];
 if (pickers.length) {
   const system = window.matchMedia('(prefers-color-scheme: dark)');
-  const schemes = ['light', 'dark', 'auto'];
   const initial = pickers[0].dataset.currentTheme;
-  let selected = schemes.includes(initial) ? initial : 'auto';
+  let selected: Scheme = isScheme(initial) ? initial : 'auto';
 
   function update() {
-    document.body.classList.remove(...schemes);
+    document.body.classList.remove(...SCHEMES);
     document.body.classList.add(selected);
     const dark = selected === 'dark' || (selected === 'auto' && system.matches);
     pickers.forEach(picker => {
-      const use = picker.querySelector('summary use');
+      const use = required(picker, 'summary use', SVGUseElement);
       use.setAttribute('href', picker.dataset.iconSprite + '#' + (dark ? 'moon' : 'sun'));
       picker.querySelectorAll('[data-site-theme]').forEach(button => {
         button.setAttribute('aria-pressed', String(button.dataset.siteTheme === selected));
       });
     });
-    const colors = selected === 'auto'
+    const colors: Array<[string, string | null]> = selected === 'auto'
       ? [['#fafaf7', '(prefers-color-scheme: light)'], ['#0e1218', '(prefers-color-scheme: dark)']]
       : [[dark ? '#0e1218' : '#fafaf7', null]];
     const metas = [...document.querySelectorAll('meta[name="theme-color"]')];
@@ -34,13 +40,14 @@ if (pickers.length) {
   }
 
   pickers.forEach(picker => picker.addEventListener('click', event => {
-    const button = /** @type {Element} */ (event.target).closest('[data-site-theme]');
-    if (!button || !schemes.includes(button.dataset.siteTheme)) return;
-    selected = button.dataset.siteTheme;
+    const button = (event.target as Element).closest('[data-site-theme]');
+    const scheme = button?.dataset.siteTheme;
+    if (!isScheme(scheme)) return;
+    selected = scheme;
     document.cookie = 'siteTheme=' + selected + '; path=/; max-age=31536000; SameSite=Lax';
     update();
     picker.open = false;
-    picker.querySelector('summary').focus();
+    picker.querySelector('summary')?.focus();
   }));
   system.addEventListener('change', update);
   update();
@@ -49,7 +56,7 @@ if (pickers.length) {
 const current = new URL(window.location.href);
 document.querySelectorAll('a[data-site-language]').forEach(link => {
   const url = new URL(current);
-  url.searchParams.set('setlng', link.dataset.siteLanguage);
+  url.searchParams.set('setlng', link.dataset.siteLanguage ?? '');
   link.href = url.toString();
 });
 if (current.searchParams.has('setlng')) {
@@ -60,21 +67,23 @@ if (current.searchParams.has('setlng')) {
 // Native disclosures also close on Escape and when clicking outside them.
 document.addEventListener('click', event => {
   document.querySelectorAll('details[data-site-popover][open]').forEach(details => {
-    if (!details.contains(/** @type {Node} */ (event.target))) details.open = false;
+    if (!details.contains((event.target as Node))) details.open = false;
   });
 
   // A menu of actions closes once one is chosen. On the next turn: the click still submits its
   // form, and whatever the action opens (a confirmation, an inline form) finds the menu gone.
-  const chosen = /** @type {Element} */ (event.target).closest('[data-site-popover-autoclose][open] .site-popover__item');
+  const chosen = (event.target as Element).closest('[data-site-popover-autoclose][open] .site-popover__item');
   if (chosen) {
     const menu = chosen.closest('details[data-site-popover]');
-    setTimeout(() => { menu.open = false; });
+    setTimeout(() => {
+      if (menu) menu.open = false;
+    });
   }
 });
 document.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;
   document.querySelectorAll('details[data-site-popover][open]').forEach(details => {
     details.open = false;
-    details.querySelector('summary').focus();
+    details.querySelector('summary')?.focus();
   });
 });

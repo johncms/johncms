@@ -66,7 +66,7 @@ beforeAll(async () => {
             <p>Some text</p>
         </details>
         <p id="outside">Text of the page</p>`;
-    await import('../../themes/default/src/js/preferences.js');
+    await import('../../themes/default/src/js/preferences.ts');
 });
 
 describe('the theme', () => {

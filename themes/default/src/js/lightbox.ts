@@ -1,12 +1,17 @@
 // The pictures of the site open in a lightbox: galleries and single pictures in a text.
 // Magnific Popup expects HTML for a caption, loading state and error.
-function textHtml(value) {
+/** What Magnific Popup hands the caption: the link it opened the picture from. */
+interface LightboxItem {
+  el: JQuery;
+}
+
+function textHtml(value: string): string {
   const container = document.createElement('div');
   container.textContent = value;
   return container.innerHTML;
 }
 
-function caption(item, downloadLabel) {
+function caption(item: LightboxItem, downloadLabel: string): string {
   const title = document.createElement('span');
   title.textContent = item.el.attr('title') || '';
   const source = item.el.attr('data-source');
@@ -39,16 +44,16 @@ $(function () {
   const image = {
     verticalFit: true,
     tError: textHtml(lightboxError || 'The image could not be loaded.'),
-    titleSrc: item => caption(item, lightboxDownload || 'Download')
+    titleSrc: (item: LightboxItem) => caption(item, lightboxDownload || 'Download')
   };
   const zoom = {
     enabled: true,
     duration: 300,
-    opener: element => element.find('img')
+    opener: (element: JQuery) => element.find('img')
   };
 
   // A gallery is set up once; the posts and comments a live list brings hold new ones.
-  const setUpGalleries = root => $(root).find('.image-gallery').not('[data-lightbox-ready]').each(function () {
+  const setUpGalleries = (root: Element | Document) => $(root).find('.image-gallery').not('[data-lightbox-ready]').each(function () {
     this.dataset.lightboxReady = '1';
     $(this).magnificPopup({
       delegate: '.gallery-item',
@@ -65,7 +70,9 @@ $(function () {
     });
   });
   setUpGalleries(document);
-  document.addEventListener('live-list:update', event => setUpGalleries(event.target));
+  document.addEventListener('live-list:update', event => {
+    if (event.target instanceof Element) setUpGalleries(event.target);
+  });
 
   // A single picture that arrives later in a live comment uses the same options.
   $(document.body).magnificPopup({
