@@ -48,7 +48,7 @@ function click(element, options = {}) {
 }
 
 beforeAll(async () => {
-    await import('../../themes/default/src/js/forum-edit.js');
+    await import('../../themes/default/src/js/forum-edit.ts');
 });
 
 beforeEach(() => {

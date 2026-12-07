@@ -6,6 +6,7 @@
  * @link      https://johncms.com JohnCMS Project
  */
 
+import { required } from './dom';
 import { focusEditor, setUpEditors, whenEditorReady } from './editor';
 
 /**
@@ -23,13 +24,13 @@ import { focusEditor, setUpEditors, whenEditorReady } from './editor';
 const OPEN = 'site-forum-post--editing';
 
 document.addEventListener('click', async event => {
-  const cancel = /** @type {Element} */ (event.target).closest('[data-forum-edit-cancel]');
+  const cancel = (event.target as Element).closest('[data-forum-edit-cancel]');
   if (cancel) {
     close(cancel.closest('[data-comment]'));
     return;
   }
 
-  const link = /** @type {Element} */ (event.target).closest('a[data-forum-edit]');
+  const link = (event.target as Element).closest('a[data-forum-edit]');
   if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
     return;
   }
@@ -63,7 +64,7 @@ document.addEventListener('click', async event => {
       throw new Error('The answer holds no form of editing.');
     }
 
-    post.querySelector('.site-comment__body').after(form);
+    required(post, '.site-comment__body', HTMLElement).after(form);
     post.classList.add(OPEN);
     setUpEditors(form);
     focus(post);
@@ -74,12 +75,12 @@ document.addEventListener('click', async event => {
   }
 });
 
-function focus(post) {
+function focus(post: HTMLElement): void {
   const field = post.querySelector('[data-forum-edit-form] [data-editor]');
   whenEditorReady(field).then(editor => editor ? focusEditor(editor) : field?.querySelector('textarea')?.focus());
 }
 
-function close(post) {
+function close(post: HTMLElement | null): void {
   if (!post) {
     return;
   }

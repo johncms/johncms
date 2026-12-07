@@ -414,7 +414,7 @@
 
 .site-forum-preview { margin-block-end: 1rem; }
 
-// A post being edited in its place (src/js/forum-edit.js): the form stands where its text was,
+// A post being edited in its place (src/js/forum-edit.ts): the form stands where its text was,
 // the text, the files and the actions wait under it until the form closes.
 .site-forum-post--editing {
   > .site-comment__main > :is(.site-comment__body, .site-comment__reply-to, .site-forum-files, .site-comment__footer) { display: none; }

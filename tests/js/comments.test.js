@@ -75,7 +75,7 @@ beforeAll(async () => {
     });
     editors.set(field, editor);
 
-    await import('../../themes/default/src/js/comments.js');
+    await import('../../themes/default/src/js/comments.ts');
     await flush();
 });
 

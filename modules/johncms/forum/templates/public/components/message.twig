@@ -7,7 +7,7 @@
     @var target       bool The last action ended at the post: the live list brings it into view.
 #}
 {% set author = post.author %}
-{# The data-comment-* marks are read by comments.js: Reply and Quote fill the form under the topic. #}
+{# The data-comment-* marks are read by comments.ts: Reply and Quote fill the form under the topic. #}
 <article class="site-comment site-forum-post{{ post.isDeleted ? ' site-forum-post--deleted' : '' }}" id="post-{{ post.id }}" data-comment data-comment-id="{{ post.id }}" data-reactions-host{% if target|default(false) %} data-live-list-target{% endif %}>
     <div class="site-comment__avatar">
         {% if author.profileUrl %}<a href="{{ author.profileUrl }}" tabindex="-1" aria-hidden="true">{% endif %}
@@ -129,7 +129,7 @@
                         } only %}
                             {% block items %}
                                 {% if actions.editUrl %}
-                                    {# Opens the form in the post (src/js/forum-edit.js); its page without the script. #}
+                                    {# Opens the form in the post (src/js/forum-edit.ts); its page without the script. #}
                                     <a class="site-popover__item" href="{{ actions.editUrl }}" data-forum-edit>
                                         {% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %}<span>{{ __('Edit') }}</span>
                                     </a>

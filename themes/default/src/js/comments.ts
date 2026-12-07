@@ -6,13 +6,21 @@
  * @link      https://johncms.com JohnCMS Project
  */
 
+import type { ClassicEditor } from 'ckeditor5';
+import { required } from './dom';
 import { clearEditor, focusEditor, whenEditorReady } from './editor';
+
+/** The label above the form that says which comment the text answers. */
+interface ReplyLabel {
+  set(comment: HTMLElement): void;
+  clear(): void;
+}
 
 // A discussion of the core (components/comments/discussion.twig), on a page of its own or within
 // the page of a module, and the guestbook, whose entries answer one another the same way. The
 // comments are swapped by the live list, so the clicks are taken on the whole discussion.
 document.querySelectorAll('[data-comments]').forEach(discussion => {
-  const field = discussion.querySelector('input[data-comment-reply-field]')?.form.querySelector('[data-editor]');
+  const field = discussion.querySelector('input[data-comment-reply-field]')?.form?.querySelector('[data-editor]');
   const reply = replyLabel(discussion);
   if (field) {
     whenEditorReady(field).then(editor => {
@@ -21,19 +29,20 @@ document.querySelectorAll('[data-comments]').forEach(discussion => {
   }
 
   discussion.addEventListener('click', event => {
-    const answer = /** @type {Element} */ (event.target).closest('[data-comment-reply]');
+    const answer = (event.target as Element).closest('[data-comment-reply]');
     if (answer && reply) {
       event.preventDefault();
-      reply.set(answer.closest('[data-comment]'));
-      whenEditorReady(field).then(editor => editor ? focusEditor(editor) : field.querySelector('textarea').focus());
+      const comment = answer.closest('[data-comment]');
+      if (comment) reply.set(comment);
+      whenEditorReady(field).then(editor => editor ? focusEditor(editor) : field?.querySelector('textarea')?.focus());
       return;
     }
 
     // The comment an answer recalls is shown where it is when it is on this page; its address
     // finds the page it is on otherwise.
-    const recalled = /** @type {Element} */ (event.target).closest('[data-comment-reply-to]');
+    const recalled = (event.target as Element).closest('[data-comment-reply-to]');
     if (recalled && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
-      const target = discussion.querySelector('[data-comment-id="' + CSS.escape(recalled.dataset.commentReplyTo) + '"]');
+      const target = discussion.querySelector('[data-comment-id="' + CSS.escape(recalled.dataset.commentReplyTo ?? '') + '"]');
       if (target) {
         event.preventDefault();
         location.hash = target.id;
@@ -55,8 +64,8 @@ document.querySelectorAll('[data-comments]').forEach(discussion => {
 });
 
 // The label above the form that says which comment the text answers, and the field that sends it.
-function replyLabel(discussion) {
-  const input = discussion.querySelector('[data-comment-reply-field]');
+function replyLabel(discussion: HTMLElement): ReplyLabel | null {
+  const input = discussion.querySelector('input[data-comment-reply-field]');
   const label = discussion.querySelector('[data-comment-reply-label]');
   if (!input || !label) return null;
 
@@ -64,14 +73,14 @@ function replyLabel(discussion) {
     input.value = '';
     label.hidden = true;
   };
-  label.querySelector('[data-comment-reply-cancel]').addEventListener('click', clear);
+  required(label, '[data-comment-reply-cancel]', HTMLElement).addEventListener('click', clear);
 
   return {
     set(comment) {
       // Built from text nodes: the name and the text are user content.
-      input.value = comment.dataset.commentId;
-      label.querySelector('[data-comment-reply-name]').textContent = comment.querySelector('[data-comment-author]').textContent.trim();
-      label.querySelector('[data-comment-reply-excerpt]').textContent = ownWords(comment);
+      input.value = comment.dataset.commentId ?? '';
+      required(label, '[data-comment-reply-name]', HTMLElement).textContent = required(comment, '[data-comment-author]', HTMLElement).textContent.trim();
+      required(label, '[data-comment-reply-excerpt]', HTMLElement).textContent = ownWords(comment);
       label.hidden = false;
     },
     clear,
@@ -79,8 +88,8 @@ function replyLabel(discussion) {
 }
 
 // The start of the words of the comment, the quotes it holds left out.
-function ownWords(comment) {
-  const body = comment.querySelector('[data-comment-body]').cloneNode(true);
+function ownWords(comment: HTMLElement): string {
+  const body = required(comment, '[data-comment-body]', HTMLElement).cloneNode(true) as HTMLElement;
   body.querySelectorAll('blockquote').forEach(quote => quote.remove());
   const text = body.textContent.replace(/\s+/g, ' ').trim();
   return text.length > 80 ? text.slice(0, 80).trimEnd() + '…' : text;
@@ -88,7 +97,7 @@ function ownWords(comment) {
 
 // A quote needs the editor of the form, so its buttons appear once the editor is ready. The text
 // quoted is answered too.
-function enableQuotes(discussion, editor, reply) {
+function enableQuotes(discussion: HTMLElement, editor: ClassicEditor, reply: ReplyLabel | null): void {
   const reveal = () => {
     for (const button of discussion.querySelectorAll('[data-comment-quote]')) {
       button.hidden = false;
@@ -98,14 +107,14 @@ function enableQuotes(discussion, editor, reply) {
   discussion.addEventListener('live-list:update', reveal);
 
   discussion.addEventListener('click', event => {
-    const comment = /** @type {Element} */ (event.target).closest('[data-comment-quote]')?.closest('[data-comment]');
+    const comment = (event.target as Element).closest('[data-comment-quote]')?.closest('[data-comment]');
     if (!comment) return;
     // In the forum the button is a link to the page of the answer, the way without the script.
     event.preventDefault();
     // Built from text nodes: the quoted comment is user content.
-    const author = comment.querySelector('[data-comment-author]').textContent.trim();
-    const date = comment.querySelector('[data-comment-date]').textContent.trim();
-    const text = comment.querySelector('[data-comment-body]').textContent.trim();
+    const author = required(comment, '[data-comment-author]', HTMLElement).textContent.trim();
+    const date = required(comment, '[data-comment-date]', HTMLElement).textContent.trim();
+    const text = required(comment, '[data-comment-body]', HTMLElement).textContent.trim();
     const blockquote = document.createElement('blockquote');
     const paragraph = document.createElement('p');
     paragraph.textContent = author + ', ' + date + ': ' + text;
