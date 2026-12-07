@@ -20,7 +20,7 @@ return [
     // bundle of its parent.
     'entries' => [
         'public' => 'themes/default/src/js/app.ts',
-        'admin'  => 'themes/default/src/admin/js/app.js',
+        'admin'  => 'themes/default/src/admin/js/app.ts',
     ],
 
     // Values a template may read as app.theme.settings.*

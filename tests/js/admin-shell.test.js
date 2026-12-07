@@ -13,7 +13,7 @@ beforeAll(async () => {
             <a href="/admin/" data-tip="Dashboard"><span>Dashboard</span></a>
             <button type="button" data-admin-sidebar-fold><span>Fold</span></button>
         </aside>`;
-    await import('../../themes/default/src/admin/js/shell.js');
+    await import('../../themes/default/src/admin/js/shell.ts');
 });
 
 beforeEach(() => {

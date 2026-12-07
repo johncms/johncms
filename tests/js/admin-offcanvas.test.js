@@ -42,7 +42,7 @@ beforeAll(async () => {
         <div class="offcanvas" id="notifications" data-admin-offcanvas-panel data-admin-offcanvas-navigation="/admin/notifications"></div>
         <div class="offcanvas" id="messages" data-admin-offcanvas-panel></div>
         <template data-admin-offcanvas-loading-template><div>Loading</div></template>`;
-    await import('../../themes/default/src/admin/js/offcanvas.js');
+    await import('../../themes/default/src/admin/js/offcanvas.ts');
 });
 
 beforeEach(() => {

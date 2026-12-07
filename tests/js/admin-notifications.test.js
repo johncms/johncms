@@ -41,7 +41,7 @@ beforeAll(async () => {
         <span class="badge" data-notifications-badge>3</span>
         <div id="admin-notifications"></div>
         <main id="page"></main>`;
-    await import('../../themes/default/src/admin/js/notifications.js');
+    await import('../../themes/default/src/admin/js/notifications.ts');
 });
 
 beforeEach(() => {

@@ -19,7 +19,7 @@
 const STORAGE_KEY = 'johncms.admin.sidebar';
 const root = document.documentElement;
 
-function setNavOpen(open) {
+function setNavOpen(open: boolean): void {
   root.classList.toggle('admin-nav-open', open);
   document.querySelectorAll('[data-admin-nav-open]').forEach(button => button.setAttribute('aria-expanded', String(open)));
 }
@@ -27,9 +27,9 @@ function setNavOpen(open) {
 function syncTips() {
   const folded = root.classList.contains('admin-sidebar-folded');
 
-  document.querySelectorAll('.admin-sidebar [data-tip]').forEach(function (element) {
+  document.querySelectorAll<HTMLElement>('.admin-sidebar [data-tip]').forEach(function (element) {
     if (folded) {
-      element.setAttribute('title', element.dataset.tip);
+      element.setAttribute('title', element.dataset.tip ?? '');
     } else {
       element.removeAttribute('title');
     }
@@ -52,11 +52,11 @@ function toggleFolded() {
 }
 
 document.addEventListener('click', function (event) {
-  if (/** @type {Element} */ (event.target).closest('[data-admin-nav-open]')) {
+  if ((event.target as Element).closest('[data-admin-nav-open]')) {
     setNavOpen(true);
-  } else if (/** @type {Element} */ (event.target).closest('[data-admin-nav-close]')) {
+  } else if ((event.target as Element).closest('[data-admin-nav-close]')) {
     setNavOpen(false);
-  } else if (/** @type {Element} */ (event.target).closest('[data-admin-sidebar-fold]')) {
+  } else if ((event.target as Element).closest('[data-admin-sidebar-fold]')) {
     toggleFolded();
   }
 });

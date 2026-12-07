@@ -6,31 +6,37 @@
  * @link      https://johncms.com JohnCMS Project
  */
 
-function initThemeToggle() {
-  const toggle = document.querySelector('[data-theme-toggle]');
+type Theme = 'light' | 'dark' | 'auto';
 
-  if (!toggle) {
+const THEMES: readonly string[] = ['light', 'dark', 'auto'];
+
+function initThemeToggle(): void {
+  const found = document.querySelector<HTMLElement>('[data-theme-toggle]');
+
+  if (!found) {
     return;
   }
 
-  const validThemes = ['light', 'dark', 'auto'];
+  // Named again, so that the functions below see it found.
+  const toggle: HTMLElement = found;
+
   const body = document.body;
   const iconUse = toggle.querySelector('use');
   const prefersDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
 
-  function isDark(theme) {
+  function isDark(theme: Theme): boolean {
     if (theme === 'dark') {
       return true;
     }
 
-    return theme === 'auto' && prefersDark && prefersDark.matches;
+    return theme === 'auto' && Boolean(prefersDark?.matches);
   }
 
-  function normalizeTheme(theme) {
-    return validThemes.includes(theme) ? theme : 'auto';
+  function normalizeTheme(theme: string): Theme {
+    return THEMES.includes(theme) ? theme as Theme : 'auto';
   }
 
-  function getCurrentTheme() {
+  function getCurrentTheme(): Theme {
     if (body.classList.contains('dark')) {
       return 'dark';
     }
@@ -42,9 +48,9 @@ function initThemeToggle() {
     return 'auto';
   }
 
-  function updateToggleState(theme) {
+  function updateToggleState(theme: Theme): void {
     const darkMode = isDark(theme);
-    const title = darkMode ? toggle.dataset.titleLight : toggle.dataset.titleDark;
+    const title = (darkMode ? toggle.dataset.titleLight : toggle.dataset.titleDark) ?? '';
     const icon = darkMode ? 'sun' : 'moon';
     const iconHref = toggle.dataset.iconSprite + '#' + icon;
 
@@ -57,14 +63,14 @@ function initThemeToggle() {
     }
   }
 
-  function applyTheme(theme) {
+  function applyTheme(theme: string): void {
     const normalizedTheme = normalizeTheme(theme);
     body.classList.remove('light', 'dark', 'auto');
     body.classList.add(normalizedTheme);
     updateToggleState(normalizedTheme);
   }
 
-  function persistTheme(theme) {
+  function persistTheme(theme: Theme): void {
     document.cookie = 'siteTheme=' + encodeURIComponent(theme) + '; path=/; max-age=31536000; SameSite=Lax';
   }
 

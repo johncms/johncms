@@ -2,20 +2,22 @@
  * Confirm clearing personal notifications on the page and in the panel.
  * In the panel, follow the POST redirect as XHR to refresh its contents and the header.
  */
-const pending = new WeakSet();
+import { required } from './dom';
 
-function updateCounters(panel) {
-  const state = panel.querySelector('[data-notifications-unread]');
+const pending = new WeakSet<HTMLFormElement>();
+
+function updateCounters(panel: ParentNode): void {
+  const state = panel.querySelector<HTMLElement>('[data-notifications-unread]');
   if (!state) {
     return;
   }
 
   const count = Number(state.dataset.notificationsUnread);
-  document.querySelectorAll('[data-notifications-bell]').forEach(function (bell) {
+  document.querySelectorAll<HTMLElement>('[data-notifications-bell]').forEach(function (bell) {
     bell.classList.toggle('admin-topbar__btn--dot', count > 0);
     bell.setAttribute('aria-label', bell.dataset.notificationsLabel + (count > 0 ? ': ' + count : ''));
   });
-  document.querySelectorAll('[data-notifications-badge]').forEach(function (badge) {
+  document.querySelectorAll<HTMLElement>('[data-notifications-badge]').forEach(function (badge) {
     badge.textContent = String(count);
     badge.hidden = count === 0;
     badge.classList.toggle('d-none', count === 0);
@@ -23,27 +25,27 @@ function updateCounters(panel) {
 }
 
 document.addEventListener('admin:offcanvas-loaded', function (event) {
-  updateCounters(event.target);
+  if (event.target instanceof Element) updateCounters(event.target);
 });
 
 document.addEventListener('click', function (event) {
-  const cancel = /** @type {Element} */ (event.target).closest('[data-notifications-clear-cancel]');
+  const cancel = (event.target as Element).closest('[data-notifications-clear-cancel]');
   if (!cancel) {
     return;
   }
 
-  const form = cancel.closest('[data-notifications-clear]');
-  if (pending.has(form)) {
+  const form = cancel.closest('form[data-notifications-clear]');
+  if (!form || pending.has(form)) {
     return;
   }
-  form.querySelector('[data-notifications-confirm]').hidden = true;
-  form.querySelector('[data-notifications-actions]').hidden = false;
-  form.querySelector('[data-notifications-clear-error]').hidden = true;
-  form.querySelector('[data-notifications-clear-start]').focus();
+  required(form, '[data-notifications-confirm]', HTMLElement).hidden = true;
+  required(form, '[data-notifications-actions]', HTMLElement).hidden = false;
+  required(form, '[data-notifications-clear-error]', HTMLElement).hidden = true;
+  required(form, '[data-notifications-clear-start]', HTMLElement).focus();
 });
 
 document.addEventListener('submit', async function (event) {
-  const form = /** @type {Element} */ (event.target).closest('form[data-notifications-clear]');
+  const form = (event.target as Element).closest('form[data-notifications-clear]');
   if (!form) {
     return;
   }
@@ -53,12 +55,12 @@ document.addEventListener('submit', async function (event) {
     return;
   }
 
-  const confirmation = form.querySelector('[data-notifications-confirm]');
+  const confirmation = required(form, '[data-notifications-confirm]', HTMLElement);
   if (confirmation.hidden) {
     event.preventDefault();
-    form.querySelector('[data-notifications-actions]').hidden = true;
+    required(form, '[data-notifications-actions]', HTMLElement).hidden = true;
     confirmation.hidden = false;
-    form.querySelector('[data-notifications-confirm-title]').focus();
+    required(form, '[data-notifications-confirm-title]', HTMLElement).focus();
     return;
   }
 
@@ -70,8 +72,8 @@ document.addEventListener('submit', async function (event) {
   event.preventDefault();
   const body = new FormData(form);
   const buttons = form.querySelectorAll('button');
-  const error = form.querySelector('[data-notifications-clear-error]');
-  const spinner = form.querySelector('[data-notifications-clear-spinner]');
+  const error = required(form, '[data-notifications-clear-error]', HTMLElement);
+  const spinner = required(form, '[data-notifications-clear-spinner]', HTMLElement);
   pending.add(form);
   buttons.forEach(button => { button.disabled = true; });
   form.setAttribute('aria-busy', 'true');
@@ -99,7 +101,7 @@ document.addEventListener('submit', async function (event) {
     panel.innerHTML = html;
     updateCounters(panel);
     panel.querySelector('.offcanvas-title')?.setAttribute('tabindex', '-1');
-    panel.querySelector('.offcanvas-title')?.focus();
+    panel.querySelector<HTMLElement>('.offcanvas-title')?.focus();
   } catch {
     error.hidden = false;
   } finally {

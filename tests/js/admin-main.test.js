@@ -18,14 +18,14 @@ async function load({current = 'light', dark = false} = {}) {
     };
     pickers = [];
     vi.stubGlobal('matchMedia', () => system);
-    await import('../../themes/default/src/admin/js/globals.js');
+    await import('../../themes/default/src/admin/js/globals.ts');
     window.flatpickr = (selector, options) => pickers.push([selector, options]);
     document.cookie = 'siteTheme=; max-age=0; path=/';
     document.body.className = '';
     document.body.innerHTML = `
         <button type="button" data-theme-toggle data-current-theme="${current}" data-icon-sprite="/icons/admin.svg"
                 data-title-dark="Set Dark Theme" data-title-light="Set Light Theme"><svg><use href=""></use></svg></button>`;
-    await import('../../themes/default/src/admin/js/main.js');
+    await import('../../themes/default/src/admin/js/main.ts');
     await new Promise(resolve => setTimeout(resolve, 0));
 }
 

@@ -44,10 +44,10 @@ beforeAll(async () => {
                 <input type="checkbox" data-permission>
             </fieldset>
         </div>`;
-    await import('../../themes/default/src/admin/js/mail-settings.js');
-    await import('../../themes/default/src/admin/js/language-settings.js');
-    await import('../../themes/default/src/admin/js/ad-form-preview.js');
-    await import('../../themes/default/src/admin/js/role-permissions.js');
+    await import('../../themes/default/src/admin/js/mail-settings.ts');
+    await import('../../themes/default/src/admin/js/language-settings.ts');
+    await import('../../themes/default/src/admin/js/ad-form-preview.ts');
+    await import('../../themes/default/src/admin/js/role-permissions.ts');
 });
 
 describe('the settings of mail', () => {

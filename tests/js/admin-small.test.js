@@ -48,10 +48,10 @@ beforeAll(async () => {
     short.getBoundingClientRect = () => ({left: 0, width: 300});
     short.querySelector('.active').getBoundingClientRect = () => ({left: 200, width: 100});
 
-    await import('../../themes/default/src/admin/js/copy-button.js');
-    await import('../../themes/default/src/admin/js/language-menu.js');
-    await import('../../themes/default/src/admin/js/tabs.js');
-    await import('../../themes/default/src/admin/js/filter-dropdown.js');
+    await import('../../themes/default/src/admin/js/copy-button.ts');
+    await import('../../themes/default/src/admin/js/language-menu.ts');
+    await import('../../themes/default/src/admin/js/tabs.ts');
+    await import('../../themes/default/src/admin/js/filter-dropdown.ts');
 });
 
 beforeEach(() => {

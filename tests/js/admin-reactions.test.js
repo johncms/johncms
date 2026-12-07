@@ -24,7 +24,7 @@ async function load(codes, limit = 3) {
             <div>${['like', 'love', 'laugh', 'angry'].map(offer).join('')}</div>
             <template data-reaction-template>${row()}</template>
         </div>`;
-    await import('../../themes/default/src/admin/js/reaction-settings.js');
+    await import('../../themes/default/src/admin/js/reaction-settings.ts');
 }
 
 const chosen = () => [...document.querySelectorAll('[data-reaction-chosen] [data-reaction-row]')].map(item => item.dataset.code);

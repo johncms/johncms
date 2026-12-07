@@ -283,7 +283,7 @@ handler of the form. Without the script the form is sent at once.
 A confirmation that needs data from the server (what deleting an account leaves behind) is a
 dialog, not a page — `admin::users/delete-dialog` is the reference:
 
-* The link carries `data-admin-modal`; `src/admin/js/modal.js` opens its address in the modal of
+* The link carries `data-admin-modal`; `src/admin/js/modal.ts` opens its address in the modal of
   the layout.
 * The controller answers `isXmlHttpRequest()` with a template that `{% embed %}`s
   `@admin/components/ui/dialog.twig` (blocks `body` and `footer`), and a plain visit with a page

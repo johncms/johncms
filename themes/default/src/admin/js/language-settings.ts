@@ -2,13 +2,15 @@
  * The languages of the site: the default language is always on the site, so its switch is locked
  * on, and choosing another default turns that one on and frees the previous one.
  */
+import { required } from './dom';
+
 document.querySelectorAll('[data-language-settings]').forEach(function (form) {
   const rows = Array.from(form.querySelectorAll('tr')).filter(row => row.querySelector('[data-language-default]'));
 
   function update() {
     rows.forEach(function (row) {
-      const isDefault = row.querySelector('input[data-language-default]').checked;
-      const enabled = row.querySelector('input[data-language-enabled]');
+      const isDefault = required(row, 'input[data-language-default]', HTMLInputElement).checked;
+      const enabled = required(row, 'input[data-language-enabled]', HTMLInputElement);
 
       if (isDefault) {
         enabled.checked = true;

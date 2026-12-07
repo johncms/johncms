@@ -6,6 +6,8 @@
  * @link      https://johncms.com JohnCMS Project
  */
 
+import { required } from './dom';
+
 /**
  * The permissions of a role, switched on group by group (admin::role-form).
  *
@@ -21,12 +23,12 @@
  * only a part of it is on. The counters follow every switch. The checkbox of a group has no name,
  * so only the permissions themselves are posted.
  */
-function initPermissionMatrix(root) {
+function initPermissionMatrix(root: Element): void {
   const total = root.querySelector('[data-permission-total]');
   const groups = Array.from(root.querySelectorAll('[data-permission-group]'));
 
-  function permissionsOf(group) {
-    return Array.from(group.querySelectorAll('[data-permission]'));
+  function permissionsOf(group: Element | null): HTMLInputElement[] {
+    return Array.from(group?.querySelectorAll<HTMLInputElement>('[data-permission]') ?? []);
   }
 
   function refresh() {
@@ -35,10 +37,10 @@ function initPermissionMatrix(root) {
     groups.forEach(function (group) {
       const permissions = permissionsOf(group);
       const on = permissions.filter((permission) => permission.checked).length;
-      const all = group.querySelector('[data-permission-all]');
+      const all = required(group, '[data-permission-all]', HTMLInputElement);
 
       granted += on;
-      group.querySelector('[data-permission-count]').textContent = String(on);
+      required(group, '[data-permission-count]', HTMLElement).textContent = String(on);
       all.checked = on === permissions.length;
       all.indeterminate = on > 0 && on < permissions.length;
     });
@@ -49,9 +51,10 @@ function initPermissionMatrix(root) {
   }
 
   root.addEventListener('change', function (event) {
-    if (event.target.matches('[data-permission-all]')) {
-      const checked = event.target.checked;
-      permissionsOf(event.target.closest('[data-permission-group]')).forEach(function (permission) {
+    const target = event.target;
+    if (target instanceof HTMLInputElement && target.matches('[data-permission-all]')) {
+      const checked = target.checked;
+      permissionsOf(target.closest('[data-permission-group]')).forEach(function (permission) {
         permission.checked = checked;
       });
     }

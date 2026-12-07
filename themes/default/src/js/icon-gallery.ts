@@ -1,6 +1,6 @@
-/** Read names from the sprite so the searchable gallery cannot fall behind the icon set. */
 import { required } from './dom';
 
+/** Read names from the sprite so the searchable gallery cannot fall behind the icon set. */
 document.querySelectorAll<HTMLElement>('[data-site-icon-gallery]').forEach(async function (gallery) {
   const search = required(gallery, 'input[type="search"]', HTMLInputElement);
   const grid = required(gallery, '[data-icon-grid]', HTMLElement);

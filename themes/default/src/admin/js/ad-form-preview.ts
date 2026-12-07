@@ -2,20 +2,22 @@
  * The form of an advertising link: the color picker follows the hex field and back, and the
  * preview shows the first title with the chosen color and style.
  */
+import { required } from './dom';
+
 document.querySelectorAll('[data-ad-form]').forEach(function (form) {
-  const name = form.querySelector('input[data-ad-name]');
-  const color = form.querySelector('input[data-ad-color]');
-  const picker = form.querySelector('input[data-ad-color-picker]');
-  const preview = form.querySelector('[data-ad-preview]');
+  const name = required(form, 'input[data-ad-name]', HTMLInputElement);
+  const color = required(form, 'input[data-ad-color]', HTMLInputElement);
+  const picker = required(form, 'input[data-ad-color-picker]', HTMLInputElement);
+  const preview = required(form, '[data-ad-preview]', HTMLElement);
   const styles = form.querySelectorAll('input[data-ad-style]');
   const hex = /^[\da-f]{6}$/i;
-  const classes = {bold: 'fw-bold', italic: 'fst-italic', underline: 'text-decoration-underline'};
+  const classes: Record<string, string> = {bold: 'fw-bold', italic: 'fst-italic', underline: 'text-decoration-underline'};
 
   function update() {
     const title = name.value.split('|').map(part => part.trim()).find(part => part !== '');
     const value = color.value.trim().replace(/^#/, '');
 
-    preview.textContent = title || preview.dataset.empty;
+    preview.textContent = title || (preview.dataset.empty ?? '');
     preview.style.color = hex.test(value) ? '#' + value : '';
 
     if (hex.test(value)) {
@@ -23,7 +25,8 @@ document.querySelectorAll('[data-ad-form]').forEach(function (form) {
     }
 
     styles.forEach(function (style) {
-      preview.classList.toggle(classes[style.dataset.adStyle], style.checked);
+      const className = classes[style.dataset.adStyle ?? ''];
+      if (className) preview.classList.toggle(className, style.checked);
     });
   }
 

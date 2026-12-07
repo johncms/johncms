@@ -9,9 +9,9 @@
 /**
  * Tabs that do not fit a narrow screen scroll sideways (scss/ui/_navs.scss), so the open one may
  * be out of sight. The row is scrolled to it when the page opens and when a live list puts its
- * tabs back (live-list.js).
+ * tabs back (live-list.ts).
  */
-function revealActiveTab(nav) {
+function revealActiveTab(nav: Element): void {
   const link = nav.querySelector('.nav-link.active');
 
   if (!link || nav.scrollWidth <= nav.clientWidth) {
@@ -25,10 +25,12 @@ function revealActiveTab(nav) {
   nav.scrollLeft += linkBox.left - navBox.left - (navBox.width - linkBox.width) / 2;
 }
 
-function revealIn(scope) {
+function revealIn(scope: ParentNode): void {
   scope.querySelectorAll('.nav-tabs').forEach(revealActiveTab);
 }
 
 revealIn(document);
 
-document.addEventListener('live-list:update', event => revealIn(event.target));
+document.addEventListener('live-list:update', event => {
+  if (event.target instanceof Element) revealIn(event.target);
+});

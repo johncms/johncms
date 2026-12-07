@@ -18,7 +18,7 @@ async function load({answer = () => html(sprite), query = '', clipboard = true} 
     Object.defineProperty(navigator, 'clipboard', {configurable: true, value: clipboard ? {writeText} : undefined});
     vi.spyOn(console, 'error').mockImplementation(() => {});
     document.body.innerHTML = markup(query);
-    await import('../../themes/default/src/admin/js/icon-gallery.js');
+    await import('../../themes/default/src/admin/js/icon-gallery.ts');
     await settle();
 
     return {server, writeText};

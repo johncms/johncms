@@ -6,10 +6,10 @@
     @param string value   The title of the chosen option.
     @param bool   applied Whether the filter narrows the list: anything but its first option.
     @param array  options title, url, active; divider sets the option apart from the ones above.
-    @param bool   searchable A field above the options narrows them as it is typed into (src/admin/js/filter-dropdown.js).
+    @param bool   searchable A field above the options narrows them as it is typed into (src/admin/js/filter-dropdown.ts).
     @param array  custom  One's own value under the options: action, hidden (name => value), fields
                           (name, label, type, value), submit. Not a form: the menu sits inside the form
-                          of a live list, so src/admin/js/filter-dropdown.js builds the address. May be absent.
+                          of a live list, so src/admin/js/filter-dropdown.ts builds the address. May be absent.
 #}
 <div class="dropdown">
     <button type="button" class="admin-filter{{ applied ? ' admin-filter--applied' }}" data-bs-toggle="dropdown" aria-expanded="false">

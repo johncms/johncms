@@ -7,6 +7,7 @@
  */
 
 import { Modal } from 'bootstrap';
+import { required } from './dom';
 
 /**
  * The dialogs of the panel: a link with data-admin-modal opens its address in the modal of the
@@ -25,12 +26,12 @@ import { Modal } from 'bootstrap';
 const element = document.getElementById('admin-modal');
 
 if (element) {
-  const dialog = element.querySelector('.modal-dialog');
-  const loading = element.querySelector('template[data-admin-modal-loading]');
+  const dialog = required(element, '.modal-dialog', HTMLElement);
+  const loading = required(element, 'template[data-admin-modal-loading]', HTMLTemplateElement);
   const modal = Modal.getOrCreateInstance(element);
-  let pending = null;
+  let pending: AbortController | null = null;
 
-  async function open(url, trigger, init = {}, fallback = () => window.location.assign(url)) {
+  async function open(url: string, trigger: HTMLElement, init: RequestInit = {}, fallback = () => window.location.assign(url)): Promise<void> {
     if (pending) {
       pending.abort();
     }
@@ -56,9 +57,9 @@ if (element) {
       dialog.innerHTML = await response.text();
       // A dialog that asks to delete something gives the focus to nothing in particular, so that
       // Enter does not confirm it; one with a field to fill names it with autofocus.
-      dialog.querySelector('[autofocus]')?.focus();
+      dialog.querySelector<HTMLElement>('[autofocus]')?.focus();
     } catch (error) {
-      if (error.name !== 'AbortError') {
+      if (!(error instanceof DOMException && error.name === 'AbortError')) {
         fallback();
       }
     } finally {
@@ -69,7 +70,7 @@ if (element) {
   }
 
   document.addEventListener('click', function (event) {
-    const trigger = /** @type {Element} */ (event.target).closest('[data-admin-modal]');
+    const trigger = (event.target as Element).closest<HTMLElement>('[data-admin-modal]');
 
     // A form, or the button that sends one, posts through the submit event below: taken as a
     // link here, it would ask for the page itself and never send the form.
@@ -82,18 +83,17 @@ if (element) {
     }
 
     event.preventDefault();
-    open(trigger.getAttribute('href') ?? trigger.dataset.adminModal, trigger);
+    open(trigger.getAttribute('href') ?? trigger.dataset.adminModal ?? '', trigger);
   });
 
-  /** @param {Element | null} element */
-  function isSubmitButton(element) {
+  function isSubmitButton(element: Element | null): boolean {
     return (element instanceof HTMLButtonElement || element instanceof HTMLInputElement)
       && element.form !== null && element.type === 'submit';
   }
 
   document.addEventListener('submit', function (event) {
-    const form = /** @type {HTMLFormElement} */ (event.target);
-    const submitter = /** @type {HTMLButtonElement | HTMLInputElement | null} */ (event.submitter);
+    const form = (event.target as HTMLFormElement);
+    const submitter = (event.submitter as HTMLButtonElement | HTMLInputElement | null);
 
     if (!form.hasAttribute('data-admin-modal') && !submitter?.hasAttribute('data-admin-modal')) {
       return;

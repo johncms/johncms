@@ -15,7 +15,7 @@ beforeAll(async () => {
             <div data-language-panel="ru">Русский текст</div>
         </form>
         <div data-language-panel="en" id="outside">Another form</div>`;
-    await import('../../themes/default/src/admin/js/language-panels.js');
+    await import('../../themes/default/src/admin/js/language-panels.ts');
 });
 
 const panel = code => document.querySelector(`form [data-language-panel="${code}"]`);

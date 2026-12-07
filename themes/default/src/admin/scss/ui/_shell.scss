@@ -1,7 +1,7 @@
 // The chrome of the panel (layouts/default.twig): the sidebar beside the page on a wide screen,
 // over it on a narrow one; the top bar, the head of the page and the footer.
 //
-// The states are classes of <html> set by src/admin/js/shell.js: admin-sidebar-folded (the
+// The states are classes of <html> set by src/admin/js/shell.ts: admin-sidebar-folded (the
 // sidebar folded to its icons) and admin-nav-open (the menu opened on a narrow screen).
 
 $admin-sidebar-width: 15rem;

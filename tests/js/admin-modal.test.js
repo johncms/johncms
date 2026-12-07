@@ -38,7 +38,7 @@ beforeAll(async () => {
         </form>
         <div class="modal" id="admin-modal"><div class="modal-dialog"></div>
             <template data-admin-modal-loading><div>Loading</div></template></div>`;
-    await import('../../themes/default/src/admin/js/modal.js');
+    await import('../../themes/default/src/admin/js/modal.ts');
 });
 
 beforeEach(() => {

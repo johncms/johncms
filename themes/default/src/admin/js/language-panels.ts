@@ -2,25 +2,27 @@
  * Show the fields of the language chosen in a language switch (components/ui/language-switch.twig)
  * and hide those of the others: every [data-language-panel] of the same form.
  */
+import { required } from './dom';
+
 document.querySelectorAll('[data-language-switch]').forEach(function (switcher) {
   const form = switcher.closest('form') || document;
-  const panels = form.querySelectorAll('[data-language-panel]');
+  const panels = form.querySelectorAll<HTMLElement>('[data-language-panel]');
   const value = switcher.querySelector('input[data-language-value]');
-  const label = switcher.querySelector('[data-language-label]');
-  const checkTemplate = switcher.querySelector('template[data-language-check]');
-  const options = switcher.querySelectorAll('[data-language-option]');
+  const label = required(switcher, '[data-language-label]', HTMLElement);
+  const checkTemplate = required(switcher, 'template[data-language-check]', HTMLTemplateElement);
+  const options = switcher.querySelectorAll<HTMLElement>('[data-language-option]');
 
-  function showLanguage(code) {
+  function showLanguage(code: string | undefined): void {
     const option = Array.from(options).find(item => item.dataset.languageCode === code);
 
     if (!option) {
       return;
     }
 
-    if (value) {
+    if (value && code) {
       value.value = code;
     }
-    label.textContent = option.dataset.languageLabel;
+    label.textContent = option.dataset.languageLabel ?? '';
 
     panels.forEach(function (panel) {
       panel.hidden = panel.dataset.languagePanel !== code;
@@ -28,7 +30,7 @@ document.querySelectorAll('[data-language-switch]').forEach(function (switcher) 
 
     options.forEach(function (item) {
       const active = item === option;
-      const check = item.querySelector('.admin-filter__check');
+      const check = required(item, '.admin-filter__check', HTMLElement);
 
       item.classList.toggle('active', active);
       item.setAttribute('aria-pressed', active ? 'true' : 'false');

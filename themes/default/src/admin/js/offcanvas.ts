@@ -5,15 +5,16 @@
  * The controller answers XHR requests with the offcanvas contents alone.
  */
 import { Offcanvas } from 'bootstrap';
+import { required } from './dom';
 
-const panels = document.querySelectorAll('[data-admin-offcanvas-panel]');
+const panels = document.querySelectorAll<HTMLElement>('[data-admin-offcanvas-panel]');
 
 panels.forEach(function (panel) {
-  const loading = document.querySelector('template[data-admin-offcanvas-loading-template]');
+  const loading = required(document, 'template[data-admin-offcanvas-loading-template]', HTMLTemplateElement);
   const offcanvas = Offcanvas.getOrCreateInstance(panel);
-  let pending = null;
+  let pending: AbortController | null = null;
 
-  async function open(url, trigger) {
+  async function open(url: string, trigger: HTMLElement): Promise<void> {
     if (pending) {
       pending.abort();
     }
@@ -48,7 +49,7 @@ panels.forEach(function (panel) {
       panel.innerHTML = await response.text();
       panel.dispatchEvent(new CustomEvent('admin:offcanvas-loaded', {bubbles: true}));
     } catch (error) {
-      if (error.name !== 'AbortError') {
+      if (!(error instanceof DOMException && error.name === 'AbortError')) {
         window.location.assign(url);
       }
     } finally {
@@ -59,7 +60,7 @@ panels.forEach(function (panel) {
   }
 
   document.addEventListener('click', function (event) {
-    const trigger = /** @type {Element} */ (event.target).closest('a');
+    const trigger = (event.target as Element).closest('a');
     const navigation = trigger && panel.contains(trigger)
       && panel.dataset.adminOffcanvasNavigation === new URL(trigger.href).pathname;
     const target = trigger?.dataset.adminOffcanvasTarget;
