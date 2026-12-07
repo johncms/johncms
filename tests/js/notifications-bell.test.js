@@ -14,7 +14,7 @@ describe('the bell', () => {
             <div data-site-notifications-panel></div>
             <template data-site-notifications-loading></template>`;
 
-        await import('../../themes/default/src/js/notifications.js');
+        await import('../../themes/default/src/js/notifications.ts');
 
         expect(document.querySelector('[data-site-notifications]').classList.contains('site-topbar__bell--ring')).toBe(false);
         expect(localStorage.getItem('siteNotificationsSeen')).toBe('3');

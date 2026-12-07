@@ -63,7 +63,7 @@ beforeAll(async () => {
                 </label>
             </div>
         </form>`;
-    await import('../../themes/default/src/js/album-gallery.js');
+    await import('../../themes/default/src/js/album-gallery.ts');
 });
 
 beforeEach(() => {

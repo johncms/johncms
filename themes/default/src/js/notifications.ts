@@ -7,6 +7,7 @@
  */
 
 import { Offcanvas } from 'bootstrap';
+import { required } from './dom';
 
 /**
  * The notifications in a panel at the side of the page, the way the admin panel shows them.
@@ -28,16 +29,20 @@ import { Offcanvas } from 'bootstrap';
 const panel = document.querySelector('[data-site-notifications-panel]');
 
 if (panel) {
-  const loading = document.querySelector('template[data-site-notifications-loading]');
-  const offcanvas = Offcanvas.getOrCreateInstance(panel);
-  let pending = null;
+  setUpPanel(panel);
+}
 
-  const isList = url => ['/notifications', '/notifications/'].includes(new URL(url, location.href).pathname);
+function setUpPanel(panel: HTMLElement): void {
+  const loading = required(document, 'template[data-site-notifications-loading]', HTMLTemplateElement);
+  const offcanvas = Offcanvas.getOrCreateInstance(panel);
+  let pending: AbortController | null = null;
+
+  const isList = (url: string) => ['/notifications', '/notifications/'].includes(new URL(url, location.href).pathname);
   const seenKey = 'siteNotificationsSeen';
 
   // Storage may be unavailable (private mode, blocked site data): the bell then simply never rings.
-  function rememberUnread(count) {
-    let seen;
+  function rememberUnread(count: number): boolean {
+    let seen: string | null;
     try {
       seen = window.localStorage.getItem(seenKey);
       window.localStorage.setItem(seenKey, String(count));
@@ -48,7 +53,7 @@ if (panel) {
     return count > Number(seen ?? 0);
   }
 
-  function ring(bell) {
+  function ring(bell: HTMLElement): void {
     const icon = bell.querySelector('.site-topbar__bell-icon');
     if (!icon) {
       return;
@@ -58,7 +63,7 @@ if (panel) {
     icon.addEventListener('animationend', () => bell.classList.remove('site-topbar__bell--ring'), {once: true});
   }
 
-  function updateCounters() {
+  function updateCounters(): void {
     const state = panel.querySelector('[data-site-notifications-unread]');
     if (!state) {
       return;
@@ -84,7 +89,7 @@ if (panel) {
     });
   }
 
-  async function load(url, options = {}) {
+  async function load(url: string, options: RequestInit = {}): Promise<boolean> {
     pending?.abort();
     const request = new AbortController();
     pending = request;
@@ -112,7 +117,7 @@ if (panel) {
 
       return true;
     } catch (error) {
-      if (error.name === 'AbortError') {
+      if (error instanceof DOMException && error.name === 'AbortError') {
         return false;
       }
       throw error;
@@ -123,7 +128,7 @@ if (panel) {
     }
   }
 
-  async function open(url, trigger) {
+  async function open(url: string, trigger: HTMLElement): Promise<void> {
     trigger.closest('details[open]')?.removeAttribute('open');
     panel.replaceChildren(loading.content.cloneNode(true));
     offcanvas.show(trigger);
@@ -136,7 +141,7 @@ if (panel) {
   }
 
   document.addEventListener('click', event => {
-    const link = /** @type {Element} */ (event.target).closest('a');
+    const link = (event.target as Element).closest('a');
     if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target) {
       return;
     }
@@ -155,20 +160,20 @@ if (panel) {
   // The dialog of the site asks first (src/js/confirm.ts) and holds the form back until the answer
   // is yes; the form that gets through is sent here and the panel shows the list after it.
   document.addEventListener('submit', async event => {
-    const form = /** @type {Element} */ (event.target).closest('form[data-site-notifications-clear]');
+    const form = (event.target as Element).closest('form[data-site-notifications-clear]');
     if (!form || event.defaultPrevented || !panel.contains(form)) {
       return;
     }
 
     event.preventDefault();
     const buttons = form.querySelectorAll('button');
-    const error = form.querySelector('[data-site-notifications-error]');
+    const error = required(form, '[data-site-notifications-error]', HTMLElement);
     buttons.forEach(button => { button.disabled = true; });
     form.setAttribute('aria-busy', 'true');
     error.hidden = true;
 
     try {
-      if (await load(new URL(form.getAttribute('action'), location.href).href, {method: 'POST', body: new FormData(form)})) {
+      if (await load(new URL(form.getAttribute('action') ?? '', location.href).href, {method: 'POST', body: new FormData(form)})) {
         panel.querySelector('.offcanvas-title')?.setAttribute('tabindex', '-1');
         panel.querySelector('.offcanvas-title')?.focus();
       }

@@ -61,7 +61,7 @@ beforeAll(async () => {
         </details>
         <div class="offcanvas" id="site-notifications" data-site-notifications-panel></div>
         <template data-site-notifications-loading><div class="offcanvas-body">Loading</div></template>`;
-    await import('../../themes/default/src/js/notifications.js');
+    await import('../../themes/default/src/js/notifications.ts');
 });
 
 beforeEach(() => {

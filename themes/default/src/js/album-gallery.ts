@@ -1,7 +1,10 @@
+import { required } from './dom';
+
 const navigation = document.querySelector('[data-album-navigation]');
 if (navigation) {
   const preload = () => {
-    if (/** @type {{connection?: {saveData: boolean}}} */ (navigator).connection?.saveData) {
+    // The Network Information API, in Chromium alone: the visitor asked to spare the data.
+    if ((navigator as Navigator & {connection?: {saveData: boolean}}).connection?.saveData) {
       return;
     }
     for (const link of navigation.querySelectorAll('[data-album-preload]')) {
@@ -28,7 +31,7 @@ if (navigation) {
     const previous = rtl ? 'ArrowRight' : 'ArrowLeft';
     const next = rtl ? 'ArrowLeft' : 'ArrowRight';
     const relation = event.key === previous ? 'prev' : event.key === next ? 'next' : null;
-    const link = relation && /** @type {HTMLAnchorElement | null} */ (navigation.querySelector('a[rel="' + relation + '"]'));
+    const link = relation && (navigation.querySelector('a[rel="' + relation + '"]') as HTMLAnchorElement | null);
     if (link) {
       event.preventDefault();
       location.assign(link.href);
@@ -36,7 +39,7 @@ if (navigation) {
   });
 }
 
-function showMissing(image) {
+function showMissing(image: HTMLImageElement): void {
   image.hidden = true;
 }
 document.addEventListener('error', event => {
@@ -52,11 +55,12 @@ for (const image of document.querySelectorAll('img[data-album-image]')) {
 }
 
 for (const form of document.querySelectorAll('[data-album-access-form]')) {
-  const password = form.querySelector('[data-album-password]');
+  const password = required(form, '[data-album-password]', HTMLElement);
+  const passwordField = required(password, 'input', HTMLInputElement);
   const update = () => {
     const needed = form.querySelector('input[name="access"]:checked')?.value === '2';
     password.hidden = !needed;
-    password.querySelector('input').disabled = !needed;
+    passwordField.disabled = !needed;
   };
   form.addEventListener('change', update);
   update();
@@ -64,12 +68,12 @@ for (const form of document.querySelectorAll('[data-album-access-form]')) {
 
 // The file field of the upload form becomes a drop area that shows the chosen photo.
 for (const form of document.querySelectorAll('[data-album-upload]')) {
-  const drop = form.querySelector('[data-album-drop]');
-  const input = drop.querySelector('input[type="file"]');
-  const zone = drop.querySelector('[data-album-drop-zone]');
-  const preview = zone.querySelector('img[data-album-upload-preview]');
-  const name = zone.querySelector('[data-album-drop-name]');
-  let current;
+  const drop = required(form, '[data-album-drop]', HTMLElement);
+  const input = required(drop, 'input[type="file"]', HTMLInputElement);
+  const zone = required(drop, '[data-album-drop-zone]', HTMLElement);
+  const preview = required(zone, 'img[data-album-upload-preview]', HTMLImageElement);
+  const name = required(zone, '[data-album-drop-name]', HTMLElement);
+  let current: string | undefined;
 
   drop.classList.add('site-album-drop--enhanced');
   zone.hidden = false;
@@ -79,11 +83,11 @@ for (const form of document.querySelectorAll('[data-album-upload]')) {
       URL.revokeObjectURL(current);
       current = undefined;
     }
-    const file = input.files[0];
+    const file = input.files?.[0];
     const image = Boolean(file?.type.startsWith('image/'));
     zone.classList.toggle('site-album-drop__zone--filled', Boolean(file));
     preview.hidden = !image;
-    if (image) {
+    if (file && image) {
       current = URL.createObjectURL(file);
       preview.src = current;
     } else {
@@ -113,7 +117,7 @@ for (const form of document.querySelectorAll('[data-album-upload]')) {
 const currentCollection = document.querySelector('.site-album-filters [aria-current="page"]');
 if (currentCollection) {
   const row = currentCollection.parentElement;
-  if (row.scrollWidth > row.clientWidth) {
+  if (row && row.scrollWidth > row.clientWidth) {
     row.scrollLeft = currentCollection.offsetLeft - row.offsetLeft - (row.clientWidth - currentCollection.offsetWidth) / 2;
   }
 }
