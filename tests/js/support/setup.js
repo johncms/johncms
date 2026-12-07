@@ -20,3 +20,26 @@ Element.prototype.closest = function (selectors) {
 
     return found?.[PropertySymbol.proxy] ?? found;
 };
+
+// A radio checked unchecks the others of its group, but happy-dom forgets to drop what it cached
+// of them: a query for ":checked" made before still finds the one unchecked. Their caches are
+// dropped when a radio is checked, by a script or by a click (which sets it past the property).
+function forgetGroup(radio) {
+    if (radio.type !== 'radio' || !radio.name || !radio.checked) return;
+    const root = radio.form ?? radio.getRootNode();
+    for (const other of root.querySelectorAll(`input[type="radio"][name="${CSS.escape(radio.name)}"]`)) {
+        other[PropertySymbol.clearCache]();
+    }
+}
+
+const checked = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'checked');
+Object.defineProperty(HTMLInputElement.prototype, 'checked', {
+    ...checked,
+    set(value) {
+        checked.set.call(this, value);
+        forgetGroup(this);
+    },
+});
+window.addEventListener('click', event => {
+    if (event.target instanceof HTMLInputElement) forgetGroup(event.target);
+}, true);
