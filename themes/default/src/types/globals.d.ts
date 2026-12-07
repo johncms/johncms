@@ -1,5 +1,5 @@
 /**
- * What the scripts of the theme find on window: the libraries src/js/bootstrap.js publishes for the
+ * What the scripts of the theme find on window: the libraries src/js/bootstrap.ts publishes for the
  * scripts of the templates, and the captchas, which load from their own servers.
  */
 import type jQueryStatic from 'jquery';

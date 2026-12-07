@@ -16,7 +16,7 @@ function choose(input, ...files) {
 
 beforeAll(async () => {
     document.body.innerHTML = field('first') + '<div class="custom-file"><input type="file" id="plain"><label class="custom-file-label">Plain</label></div>';
-    await import('../../themes/default/src/js/file-input.js');
+    await import('../../themes/default/src/js/file-input.ts');
 });
 
 describe('the label of a file field', () => {

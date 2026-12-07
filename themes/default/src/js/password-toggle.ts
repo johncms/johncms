@@ -17,7 +17,7 @@
  * the caret where they were.
  */
 document.querySelectorAll('[data-password-toggle]').forEach(button => {
-  const field = document.getElementById(button.getAttribute('aria-controls'));
+  const field = document.getElementById(button.getAttribute('aria-controls') ?? '');
   if (!(field instanceof HTMLInputElement)) {
     return;
   }
@@ -25,7 +25,7 @@ document.querySelectorAll('[data-password-toggle]').forEach(button => {
   button.hidden = false;
   button.addEventListener('click', () => {
     const shown = field.type === 'password';
-    const label = shown ? button.dataset.labelHide : button.dataset.labelShow;
+    const label = (shown ? button.dataset.labelHide : button.dataset.labelShow) ?? '';
     field.type = shown ? 'text' : 'password';
     button.setAttribute('aria-pressed', String(shown));
     button.setAttribute('aria-label', label);

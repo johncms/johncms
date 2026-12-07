@@ -27,7 +27,7 @@ async function load({sheet = false, touch = sheet, clipboard = true, share = vi.
     const writeText = vi.fn(async () => {});
     Object.defineProperty(navigator, 'clipboard', {configurable: true, value: clipboard ? {writeText} : undefined});
     document.body.innerHTML = markup;
-    await import('../../themes/default/src/js/share.js');
+    await import('../../themes/default/src/js/share.ts');
 
     return {share, writeText};
 }

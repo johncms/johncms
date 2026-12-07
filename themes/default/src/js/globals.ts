@@ -26,7 +26,7 @@ window._ = lodash;
  * document.currentScript. That is null inside an ES module and makes the bundled
  * build throw, so it is switched to manual mode and ./app highlights explicitly.
  */
-window.Prism = /** @type {PrismStatic} */ (/** @type {unknown} */ ({ manual: true }));
+window.Prism = { manual: true } as unknown as PrismStatic;
 
 axios.defaults.headers.common['X-Requested-With'] = 'XMLHttpRequest';
 

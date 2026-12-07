@@ -16,6 +16,7 @@ $(function () {
   const scrollButton = document.querySelector(".to-top");
 
   function updateButtonState() {
+    if (!scrollButton) return;
     const scrollTop = window.scrollY;
     const scrollable = document.documentElement.scrollHeight > window.innerHeight;
 

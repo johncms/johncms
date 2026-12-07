@@ -11,7 +11,7 @@ beforeAll(async () => {
         <button type="button" data-password-toggle hidden aria-controls="password" aria-pressed="false"
                 aria-label="Show password" title="Show password" data-label-show="Show password" data-label-hide="Hide password"></button>
         <button type="button" id="lost" data-password-toggle hidden aria-controls="missing"></button>`;
-    await import('../../themes/default/src/js/password-toggle.js');
+    await import('../../themes/default/src/js/password-toggle.ts');
 });
 
 describe('the button of a password field', () => {

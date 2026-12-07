@@ -10,7 +10,7 @@ beforeAll(async () => {
             <span id="first" data-bs-toggle="tooltip" title="Edited">*</span>
         </section>
         <span title="Plain">plain</span>`;
-    await import('../../themes/default/src/js/tooltips.js');
+    await import('../../themes/default/src/js/tooltips.ts');
 });
 
 describe('a tooltip', () => {

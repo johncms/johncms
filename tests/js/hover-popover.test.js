@@ -11,7 +11,7 @@ async function load({mouse = true} = {}) {
     vi.resetModules();
     vi.stubGlobal('matchMedia', () => ({matches: mouse}));
     document.body.innerHTML = `<section id="list">${popover('first')}</section>`;
-    await import('../../themes/default/src/js/hover-popover.js');
+    await import('../../themes/default/src/js/hover-popover.ts');
 }
 
 const first = () => document.getElementById('first');

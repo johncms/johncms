@@ -18,7 +18,7 @@ async function load(answer = () => html(sprite), {query = ''} = {}) {
     Object.defineProperty(navigator, 'clipboard', {configurable: true, value: {writeText}});
     vi.spyOn(console, 'error').mockImplementation(() => {});
     document.body.innerHTML = markup.replace('<input type="search">', `<input type="search" value="${query}">`);
-    await import('../../themes/default/src/js/icon-gallery.js');
+    await import('../../themes/default/src/js/icon-gallery.ts');
     await settle();
 
     return {server, writeText};

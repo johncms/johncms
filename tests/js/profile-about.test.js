@@ -15,7 +15,7 @@ beforeAll(async () => {
         return Number(this.dataset.height ?? 0);
     }});
     document.body.innerHTML = about('long', 400) + about('short', 148);
-    await import('../../themes/default/src/js/profile-about.js');
+    await import('../../themes/default/src/js/profile-about.ts');
 });
 
 describe('a long text about oneself', () => {

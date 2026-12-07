@@ -1,11 +1,14 @@
 /** Read names from the sprite so the searchable gallery cannot fall behind the icon set. */
-document.querySelectorAll('[data-site-icon-gallery]').forEach(async function (gallery) {
-  const search = gallery.querySelector('input[type="search"]');
-  const grid = gallery.querySelector('[data-icon-grid]');
-  const status = gallery.querySelector('[data-icon-status]');
+import { required } from './dom';
+
+document.querySelectorAll<HTMLElement>('[data-site-icon-gallery]').forEach(async function (gallery) {
+  const search = required(gallery, 'input[type="search"]', HTMLInputElement);
+  const grid = required(gallery, '[data-icon-grid]', HTMLElement);
+  const status = required(gallery, '[data-icon-status]', HTMLElement);
+  const spriteUrl = gallery.dataset.sprite ?? '';
 
   try {
-    const response = await fetch(gallery.dataset.sprite, {headers: {'X-Requested-With': 'XMLHttpRequest'}});
+    const response = await fetch(spriteUrl, {headers: {'X-Requested-With': 'XMLHttpRequest'}});
     if (!response.ok) {
       throw new Error(`Could not load the icon sprite: HTTP ${response.status}`);
     }
@@ -16,7 +19,7 @@ document.querySelectorAll('[data-site-icon-gallery]').forEach(async function (ga
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'site-guide-icons__item';
-      button.title = gallery.dataset.copyLabel;
+      button.title = gallery.dataset.copyLabel ?? '';
       button.dataset.iconName = id;
 
       const icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -25,7 +28,7 @@ document.querySelectorAll('[data-site-icon-gallery]').forEach(async function (ga
       icon.setAttribute('height', '20');
       icon.setAttribute('aria-hidden', 'true');
       const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
-      use.setAttribute('href', `${gallery.dataset.sprite}#${id}`);
+      use.setAttribute('href', `${spriteUrl}#${id}`);
       icon.append(use);
 
       const label = document.createElement('span');
@@ -38,15 +41,15 @@ document.querySelectorAll('[data-site-icon-gallery]').forEach(async function (ga
 
     const filter = () => {
       const query = search.value.trim().toLowerCase();
-      grid.querySelectorAll('[data-icon-name]').forEach(button => {
-        button.hidden = !button.dataset.iconName.includes(query);
+      grid.querySelectorAll<HTMLElement>('[data-icon-name]').forEach(button => {
+        button.hidden = !(button.dataset.iconName ?? '').includes(query);
       });
     };
     search.addEventListener('input', filter);
     filter();
 
     grid.addEventListener('click', async function (event) {
-      const button = /** @type {Element} */ (event.target).closest('[data-icon-name]');
+      const button = (event.target as Element).closest('[data-icon-name]');
       if (!button) {
         return;
       }
@@ -56,13 +59,13 @@ document.querySelectorAll('[data-site-icon-gallery]').forEach(async function (ga
         status.classList.remove('text-danger');
         status.textContent = `${gallery.dataset.copiedLabel}: ${name}`;
       } catch (error) {
-        status.textContent = gallery.dataset.errorMessage;
+        status.textContent = gallery.dataset.errorMessage ?? '';
         status.classList.add('text-danger');
         console.error('Could not copy the icon include.', error);
       }
     });
   } catch (error) {
-    status.textContent = gallery.dataset.loadErrorMessage;
+    status.textContent = gallery.dataset.loadErrorMessage ?? '';
     status.classList.add('text-danger');
     console.error('Could not initialize the icon gallery.', error);
   }

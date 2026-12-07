@@ -13,7 +13,7 @@ function scrollTo(top) {
 }
 
 beforeAll(async () => {
-    await import('../../themes/default/src/js/globals.js');
+    await import('../../themes/default/src/js/globals.ts');
     window.Prism = {highlightAllUnder: element => highlighted.push(element)};
     window.flatpickr = (selector, options) => pickers.push([selector, options]);
     Object.defineProperty(document.documentElement, 'scrollHeight', {configurable: true, value: 3000});
@@ -23,7 +23,7 @@ beforeAll(async () => {
         <div class="post-body" id="first"><pre><code>a</code></pre></div>
         <div class="post-body" id="second"></div>
         <div class="to-top to-top_hidden"></div>`;
-    await import('../../themes/default/src/js/main.js');
+    await import('../../themes/default/src/js/main.ts');
     await new Promise(resolve => setTimeout(resolve, 0));
 });
 

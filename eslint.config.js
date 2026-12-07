@@ -40,7 +40,7 @@ export default [
         languageOptions: {
             globals: {
                 ...globals.browser,
-                // Published by src/js/bootstrap.js for the scripts of the templates.
+                // Published by src/js/bootstrap.ts for the scripts of the templates.
                 $: 'readonly',
                 jQuery: 'readonly',
                 axios: 'readonly',

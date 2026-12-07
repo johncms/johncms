@@ -38,7 +38,7 @@ beforeAll(async () => {
         {href: '/d.png', source: '/d-full.png'},
     ]) + '<div id="comments"></div>';
 
-    await import('../../themes/default/src/js/globals.js');
+    await import('../../themes/default/src/js/globals.ts');
     await import('../../themes/default/src/js/jquery.magnific-popup.js');
     const plugin = window.$.fn.magnificPopup;
     window.$.fn.magnificPopup = function (...args) {

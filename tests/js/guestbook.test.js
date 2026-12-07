@@ -26,7 +26,7 @@ function updated(form = compose()) {
 
 beforeAll(async () => {
     document.body.innerHTML = '<div id="guestbook" data-live-list></div>';
-    await import('../../themes/default/src/js/guestbook.js');
+    await import('../../themes/default/src/js/guestbook.ts');
 });
 
 beforeEach(() => {
