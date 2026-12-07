@@ -1,17 +1,18 @@
 import { Offcanvas } from 'bootstrap';
+import { required } from './dom';
 import { toast } from './toast';
 
-function enableCopy(container) {
-    const button = container.querySelector('[data-copy-ip]');
+function enableCopy(container: ParentNode): void {
+    const button = container.querySelector<HTMLElement>('[data-copy-ip]');
     if (!button || typeof navigator.clipboard?.writeText !== 'function') return;
 
     button.hidden = false;
     button.addEventListener('click', async () => {
         try {
-            await navigator.clipboard.writeText(button.dataset.copyIp);
-            toast(button.dataset.copySuccess);
+            await navigator.clipboard.writeText(button.dataset.copyIp ?? '');
+            toast(button.dataset.copySuccess ?? '');
         } catch {
-            toast(button.dataset.copyError, {type: 'error'});
+            toast(button.dataset.copyError ?? '', {type: 'error'});
         }
     });
 }
@@ -21,15 +22,19 @@ enableCopy(document);
 const panel = document.querySelector('[data-site-ip-details-panel]');
 
 if (panel) {
+    setUpPanel(panel);
+}
+
+function setUpPanel(panel: Element): void {
     const offcanvas = Offcanvas.getOrCreateInstance(panel);
-    const body = panel.querySelector('.offcanvas-body');
-    const loading = document.querySelector('template[data-site-ip-details-loading]');
-    const error = document.querySelector('template[data-site-ip-details-error]');
-    let pending = null;
-    let trigger = null;
+    const body = required(panel, '.offcanvas-body', HTMLElement);
+    const loading = required(document, 'template[data-site-ip-details-loading]', HTMLTemplateElement);
+    const error = required(document, 'template[data-site-ip-details-error]', HTMLTemplateElement);
+    let pending: AbortController | null = null;
+    let trigger: HTMLAnchorElement | null = null;
 
     document.addEventListener('click', async event => {
-        const link = /** @type {Element} */ (event.target).closest('a[data-site-ip-details-open]');
+        const link = (event.target as Element).closest('a[data-site-ip-details-open]');
         if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target) {
             return;
         }
@@ -69,7 +74,7 @@ if (panel) {
             if (pending !== request) return;
 
             body.replaceChildren(error.content.cloneNode(true));
-            body.querySelector('a').href = link.href;
+            required(body, 'a', HTMLAnchorElement).href = link.href;
         } finally {
             if (pending === request) {
                 pending = null;

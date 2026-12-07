@@ -38,7 +38,7 @@ async function load({path = '/', narrow = true, menu = ''} = {}) {
     document.body.className = '';
     document.body.innerHTML = layout(menu);
     const screen = fakeScreen(narrow);
-    await import('../../themes/default/src/js/menu.js');
+    await import('../../themes/default/src/js/menu.ts');
 
     return screen;
 }
@@ -254,7 +254,7 @@ describe('the current section of the menu', () => {
         vi.resetModules();
         history.replaceState(null, '', '/forum/7');
         document.body.innerHTML = menu;
-        await import('../../themes/default/src/js/menu.js');
+        await import('../../themes/default/src/js/menu.ts');
 
         expect(current()).toEqual(['Forum']);
     });

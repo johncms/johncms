@@ -1,11 +1,18 @@
 // The public drawer is progressive enhancement: without this module the sidebar stays in flow.
+import { required } from './dom';
+
 const sidebar = document.getElementById('site-sidebar');
 const main = document.querySelector('.site-main');
 const opener = document.querySelector('[data-site-nav-open]');
 
-if (sidebar && main && opener) {
+if (sidebar && main instanceof HTMLElement && opener instanceof HTMLElement) {
+  setUpDrawer(sidebar, main, opener);
+}
+
+function setUpDrawer(sidebar: HTMLElement, main: HTMLElement, opener: HTMLElement): void {
+  const closeButton = required(sidebar, '[data-site-nav-close]', HTMLElement);
   const mobile = window.matchMedia('(max-width: 991.98px)');
-  let returnFocus = opener;
+  let returnFocus: HTMLElement = opener;
 
   function isOpen() {
     return document.body.classList.contains('site-nav-open');
@@ -24,7 +31,7 @@ if (sidebar && main && opener) {
   opener.addEventListener('click', event => {
     if (!mobile.matches) return;
     event.preventDefault();
-    returnFocus = /** @type {HTMLElement} */ (document.activeElement);
+    returnFocus = document.activeElement instanceof HTMLElement ? document.activeElement : opener;
     document.querySelectorAll('details[data-site-popover][open]').forEach(details => { details.open = false; });
     document.body.classList.add('site-nav-motion', 'site-nav-open');
     sidebar.inert = false;
@@ -32,7 +39,7 @@ if (sidebar && main && opener) {
     sidebar.setAttribute('role', 'dialog');
     sidebar.setAttribute('aria-modal', 'true');
     opener.setAttribute('aria-expanded', 'true');
-    sidebar.querySelector('[data-site-nav-close]').focus({preventScroll: true});
+    closeButton.focus({preventScroll: true});
   });
 
   document.querySelectorAll('[data-site-nav-close]').forEach(button => {
@@ -45,10 +52,11 @@ if (sidebar && main && opener) {
       event.preventDefault();
       close();
     } else if (event.key === 'Tab') {
-      const focusable = [...sidebar.querySelectorAll('a[href], button, summary, input, select, textarea, [tabindex="0"]')]
+      const focusable = [...sidebar.querySelectorAll<HTMLElement>('a[href], button, summary, input, select, textarea, [tabindex="0"]')]
         .filter(element => !('disabled' in element && element.disabled) && element.getClientRects().length > 0);
       const first = focusable[0];
       const last = focusable.at(-1);
+      if (!first || !last) return;
       if (event.shiftKey && document.activeElement === first) {
         event.preventDefault();
         last.focus({preventScroll: true});
@@ -61,11 +69,11 @@ if (sidebar && main && opener) {
 
   mobile.addEventListener('change', () => {
     const focused = document.activeElement;
-    const wasInSidebar = sidebar.contains(focused);
+    const wasInSidebar = focused !== null && sidebar.contains(focused);
     document.body.classList.remove('site-nav-motion');
     close(false);
     if (wasInSidebar && (mobile.matches || focused.getClientRects().length === 0)) {
-      (mobile.matches ? opener : sidebar.querySelector('a[href]')).focus();
+      (mobile.matches ? opener : sidebar.querySelector('a[href]'))?.focus();
     }
   });
   // A page restored from the back-forward cache comes back as it was left, with the drawer open.

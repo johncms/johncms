@@ -62,7 +62,7 @@ beforeAll(async () => {
         </div>
         <template data-site-ip-details-loading><div>Loading</div></template>
         <template data-site-ip-details-error><p role="alert">Could not load</p><a href="#">Open the page</a></template>`;
-    await import('../../themes/default/src/js/ip-details.js');
+    await import('../../themes/default/src/js/ip-details.ts');
 });
 
 beforeEach(() => {
