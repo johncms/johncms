@@ -37,7 +37,7 @@ async function load({multiple = false, values = [], available = true, limit = 3,
     vi.resetModules();
     const server = fakeServer(answer);
     document.body.innerHTML = markup({multiple, values, available, limit});
-    await import('../../themes/default/src/admin/js/collection-relations.js');
+    await import('../../themes/default/src/admin/js/collection-relations.ts');
 
     return server;
 }

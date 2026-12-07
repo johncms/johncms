@@ -5,39 +5,78 @@
  *
  * getTarget() names the collection searched: {value, label}; an empty value disables the search.
  */
-export function createRelationPicker({form, lookup, isActive, isMultiple, getValues, setValues, getOptions, getLimit, getTarget, search, cancelSearch}) {
-  const input = lookup.querySelector('[data-relation-input]');
-  const label = lookup.querySelector(`label[for="${input.id}"]`);
+import { required } from './dom';
+
+/** A record that can be chosen: its number and its name, which may end with the number. */
+export interface RelationOption {
+  code: string;
+  label: string;
+}
+
+export interface RelationPickerOptions {
+  form: HTMLFormElement;
+  lookup: HTMLElement;
+  isActive: () => boolean;
+  isMultiple: () => boolean;
+  getValues: () => string[];
+  /** Keeps the values; false when the page refused them. */
+  setValues: (values: string[]) => Promise<boolean>;
+  getOptions: () => RelationOption[];
+  getLimit: () => number;
+  getTarget: () => {value: string, label: string};
+  /** The records found for the term, or null when the search failed or was superseded. */
+  search: (term: string) => Promise<RelationOption[] | null>;
+  cancelSearch: () => void;
+}
+
+export interface RelationPicker {
+  refresh: () => void;
+  label: (code: string) => string;
+}
+
+export function createRelationPicker({form, lookup, isActive, isMultiple, getValues, setValues, getOptions, getLimit, getTarget, search, cancelSearch}: RelationPickerOptions): RelationPicker {
+  const input = required(lookup, 'input[data-relation-input]', HTMLInputElement);
+  const label = required(lookup, `label[for="${input.id}"]`, HTMLLabelElement);
   const originalLabel = label.textContent;
-  const selected = lookup.querySelector('[data-relation-selected]');
-  const control = lookup.querySelector('[data-relation-control]');
-  const popup = lookup.querySelector('[data-relation-popup]');
-  const results = lookup.querySelector('[data-relation-results]');
-  const footer = lookup.querySelector('[data-relation-footer]');
-  const count = lookup.querySelector('[data-relation-count]');
-  const done = lookup.querySelector('[data-relation-done]');
-  const clear = lookup.querySelector('[data-relation-clear]');
-  const warning = lookup.querySelector('[data-relation-warning]');
-  const status = lookup.querySelector('[data-relation-status]');
+  const selected = required(lookup, '[data-relation-selected]', HTMLElement);
+  const control = required(lookup, '[data-relation-control]', HTMLElement);
+  const popup = required(lookup, '[data-relation-popup]', HTMLElement);
+  const results = required(lookup, '[data-relation-results]', HTMLElement);
+  const footer = required(lookup, '[data-relation-footer]', HTMLElement);
+  const count = required(lookup, '[data-relation-count]', HTMLElement);
+  const done = required(lookup, '[data-relation-done]', HTMLElement);
+  const clear = required(lookup, '[data-relation-clear]', HTMLElement);
+  const warning = required(lookup, '[data-relation-warning]', HTMLElement);
+  const status = required(lookup, '[data-relation-status]', HTMLElement);
   const strings = lookup.dataset;
-  const labels = new Map();
+  const text = (value: string | undefined) => value ?? '';
+  const icon = (action: string) => required(lookup, `template[data-relation-icon="${action}"]`, HTMLTemplateElement).content.cloneNode(true);
+  const labels = new Map<string, string>();
   let active = false;
   let multiple = isMultiple();
-  let options = [];
+  let options: RelationOption[] = [];
   let highlighted = -1;
-  let shownTerm = null;
-  let timer;
+  let shownTerm: string | null = null;
+  let timer: ReturnType<typeof setTimeout> | undefined;
   let revision = 0;
   let scope = getTarget().value;
   let busy = false;
   let loading = false;
   let focusing = false;
-  const title = option => {
+  const title = (option: RelationOption) => {
     const suffix = ` (#${option.code})`;
     return option.label.endsWith(suffix) ? option.label.slice(0, -suffix.length) : option.label;
   };
-  const name = code => labels.get(code) ?? `${strings.relationUnavailable} (#${code})`;
-  const searchTerm = () => !isMultiple() && getValues().length && input.value === name(getValues()[0]) ? '' : input.value;
+  const name = (code: string) => labels.get(code) ?? `${strings.relationUnavailable} (#${code})`;
+  const first = () => getValues()[0];
+  const searchTerm = () => {
+    const value = first();
+    return !isMultiple() && value !== undefined && input.value === name(value) ? '' : input.value;
+  };
+  const nameOfFirst = () => {
+    const value = first();
+    return value === undefined ? '' : name(value);
+  };
   const position = () => {
     if (popup.hidden) return;
     const rect = control.getBoundingClientRect();
@@ -61,7 +100,7 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
     input.setAttribute('aria-expanded', 'false');
     input.removeAttribute('aria-activedescendant');
     highlighted = -1;
-    if (restore && !isMultiple()) input.value = getValues().length ? name(getValues()[0]) : '';
+    if (restore && !isMultiple()) input.value = nameOfFirst();
   };
   const open = () => {
     popup.hidden = false;
@@ -77,20 +116,20 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
     const chosen = new Set(getValues());
     results.setAttribute('aria-multiselectable', String(isMultiple()));
     [...results.children].forEach((button, index) => {
-      const checked = chosen.has(options[index].code);
+      const checked = chosen.has(options[index]?.code ?? '');
       button.setAttribute('aria-selected', String(checked));
-      const mark = button.querySelector('[data-relation-check]');
+      const mark = required(button, '[data-relation-check]', HTMLElement);
       mark.hidden = !isMultiple();
       mark.replaceChildren();
-      if (checked) mark.append(lookup.querySelector('[data-relation-icon="check"]').content.cloneNode(true));
+      if (checked) mark.append(icon('check'));
     });
     const limit = getLimit();
     count.textContent = limit < 1000
-      ? strings.relationCountLimit.replace('%d', String(chosen.size)).replace('%d', String(limit))
-      : strings.relationCountLabel.replace('%d', String(chosen.size));
+      ? text(strings.relationCountLimit).replace('%d', String(chosen.size)).replace('%d', String(limit))
+      : text(strings.relationCountLabel).replace('%d', String(chosen.size));
     footer.hidden = !isMultiple();
   };
-  const change = async values => {
+  const change = async (values: string[]): Promise<boolean> => {
     if (busy) return false;
     busy = true;
     try {
@@ -101,7 +140,7 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
       busy = false;
     }
   };
-  const choose = async code => {
+  const choose = async (code: string) => {
     cancelSearch();
     status.textContent = '';
     clearTimeout(timer);
@@ -123,7 +162,7 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
       focusInput();
     }
   };
-  const highlight = index => {
+  const highlight = (index: number) => {
     highlighted = index;
     [...results.children].forEach((button, i) => button.classList.toggle('active', i === index));
     const option = results.children[index];
@@ -135,7 +174,7 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
       else if (rect.bottom > list.bottom) results.scrollTop += rect.bottom - list.bottom;
     }
   };
-  const show = (items, term) => {
+  const show = (items: RelationOption[], term: string) => {
     const scroll = shownTerm === term ? results.scrollTop : 0;
     const focusedCode = shownTerm === term ? options[highlighted]?.code : null;
     shownTerm = term;
@@ -171,21 +210,21 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
     results.hidden = options.length === 0;
     input.removeAttribute('aria-activedescendant');
     highlighted = -1;
-    status.textContent = options.length ? (items.length >= 30 ? strings.relationMore : '') : (term.trim() ? strings.empty : strings.relationNoRecords);
+    status.textContent = text(options.length ? (items.length >= 30 ? strings.relationMore : '') : (term.trim() ? strings.empty : strings.relationNoRecords));
     syncOptions();
     open();
     results.scrollTop = scroll;
     const restored = options.findIndex(option => option.code === focusedCode);
     if (restored >= 0) highlight(restored);
   };
-  const load = async term => {
+  const load = async (term: string) => {
     if (!isActive() || !getTarget().value || input.matches(':disabled')) return;
     clearTimeout(timer);
     const current = ++revision;
     loading = true;
     if (getOptions().length) show(getOptions(), term);
     else { results.hidden = true; open(); }
-    status.textContent = strings.relationLoading;
+    status.textContent = text(strings.relationLoading);
     const items = await search(term);
     if (current !== revision || !isActive()) return;
     loading = false;
@@ -211,7 +250,7 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
     active = enabled;
     selected.hidden = !enabled || !multiple || getValues().length === 0;
     clear.hidden = !enabled || multiple || getValues().length === 0;
-    input.parentElement.classList.toggle('input-group', !enabled || !clear.hidden);
+    input.parentElement?.classList.toggle('input-group', !enabled || !clear.hidden);
     if (!enabled) {
       control.after(status);
       warning.hidden = true;
@@ -234,49 +273,50 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
     const values = getValues();
     const valid = new Set(getOptions().map(option => option.code));
     const invalid = values.some(code => !valid.has(code));
-    input.setCustomValidity(invalid ? strings.relationInvalid : '');
+    input.setCustomValidity(invalid ? text(strings.relationInvalid) : '');
     input.classList.toggle('is-invalid', invalid);
     input.setAttribute('aria-invalid', String(invalid));
     warning.hidden = !invalid;
-    warning.textContent = invalid ? strings.relationInvalid : '';
+    warning.textContent = invalid ? text(strings.relationInvalid) : '';
     input.disabled = !target.value;
-    input.placeholder = target.value ? strings.relationContext.replace('%s', target.label) : strings.relationTarget;
+    input.placeholder = target.value ? text(strings.relationContext).replace('%s', target.label) : text(strings.relationTarget);
     input.setAttribute('role', 'combobox');
     input.setAttribute('aria-autocomplete', 'list');
     input.setAttribute('aria-controls', results.id);
     input.setAttribute('aria-describedby', `${status.id} ${warning.id}`);
     if (!input.hasAttribute('aria-expanded')) input.setAttribute('aria-expanded', 'false');
-    if (strings.relationSingular) label.textContent = multiple ? strings.relationPlural : strings.relationSingular;
+    if (strings.relationSingular) label.textContent = text(multiple ? strings.relationPlural : strings.relationSingular);
     selected.replaceChildren();
     values.forEach((code, index) => {
       const row = document.createElement('li');
       row.className = 'relation-default-item';
-      const text = document.createElement('span');
-      text.className = 'relation-default-item-label';
-      text.textContent = name(code);
-      if (!valid.has(code)) text.classList.add('text-danger');
+      const caption = document.createElement('span');
+      caption.className = 'relation-default-item-label';
+      caption.textContent = name(code);
+      if (!valid.has(code)) caption.classList.add('text-danger');
       const id = document.createElement('small');
       id.className = 'text-muted';
       id.textContent = `#${code}`;
-      row.append(text, id);
-      for (const [action, caption] of [...(values.length > 1 ? [['up', strings.relationUp], ['down', strings.relationDown]] : []), ['remove', strings.relationRemove]]) {
+      row.append(caption, id);
+      const actions: [string, string][] = [...(values.length > 1 ? [['up', text(strings.relationUp)], ['down', text(strings.relationDown)]] as [string, string][] : []), ['remove', text(strings.relationRemove)]];
+      for (const [action, hint] of actions) {
         const button = document.createElement('button');
         button.type = 'button';
         button.className = 'btn btn-outline-secondary btn-sm';
-        button.append(lookup.querySelector(`[data-relation-icon="${action}"]`).content.cloneNode(true));
-        button.setAttribute('aria-label', caption);
-        button.title = caption;
+        button.append(icon(action));
+        button.setAttribute('aria-label', hint);
+        button.title = hint;
         button.disabled = (action === 'up' && index === 0) || (action === 'down' && index === values.length - 1);
         button.addEventListener('click', async () => {
           const next = [...values];
           if (action === 'remove') next.splice(index, 1);
           else {
             const other = index + (action === 'up' ? -1 : 1);
-            [next[index], next[other]] = [next[other], next[index]];
+            [next[index], next[other]] = [next[other] ?? '', next[index] ?? ''];
           }
           await change(next);
           const rows = selected.querySelectorAll('.relation-default-item');
-          const focus = rows[Math.min(index, rows.length - 1)]?.querySelector('button:not(:disabled)');
+          const focus = rows[Math.min(index, rows.length - 1)]?.querySelector<HTMLElement>('button:not(:disabled)');
           if (focus) focus.focus({preventScroll: true});
           else focusInput();
         });
@@ -284,7 +324,7 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
       }
       selected.append(row);
     });
-    if (!multiple && (shapeChanged || (document.activeElement !== input && popup.hidden))) input.value = values.length ? name(values[0]) : '';
+    if (!multiple && (shapeChanged || (document.activeElement !== input && popup.hidden))) input.value = nameOfFirst();
     syncOptions();
     position();
   };
@@ -319,11 +359,12 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
       else highlight(highlighted < 0 ? (down ? 0 : options.length - 1) : (highlighted + (down ? 1 : -1) + options.length) % options.length);
     } else if (event.key === 'Enter') {
       event.preventDefault();
-      if (!popup.hidden && !results.hidden && highlighted >= 0) choose(options[highlighted].code);
+      const option = options[highlighted];
+      if (!popup.hidden && !results.hidden && option) choose(option.code);
       else load(searchTerm());
     }
   });
-  const outside = element => !control.contains(element) && !selected.contains(element);
+  const outside = (element: EventTarget | null) => !(element instanceof Node) || (!control.contains(element) && !selected.contains(element));
   document.addEventListener('pointerdown', event => { if (active && outside(event.target)) close(); });
   document.addEventListener('focusin', event => { if (active && outside(event.target)) close(); });
   input.addEventListener('blur', event => { if (active && outside(event.relatedTarget)) close(); });
@@ -332,7 +373,7 @@ export function createRelationPicker({form, lookup, isActive, isMultiple, getVal
     close();
     shownTerm = null;
     refresh();
-    if (active && !isMultiple()) input.value = getValues().length ? name(getValues()[0]) : '';
+    if (active && !isMultiple()) input.value = nameOfFirst();
   }));
   clear.addEventListener('click', async () => {
     close();

@@ -37,6 +37,7 @@ import './icon-gallery';
 import './slug-field';
 import './collection-tags';
 import './collection-repeated-values';
+import './collection-field-settings';
 import './collection-relations';
 import './collection-files';
 import './collection-bulk';

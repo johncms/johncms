@@ -50,7 +50,7 @@ async function load(values = ['a', 'b', 'c'], limit = 5) {
     document.body.innerHTML = markup(values, limit);
     changes = 0;
     document.querySelector('[data-collection-repeat]').addEventListener('collection:values-changed', () => changes++);
-    await import('../../themes/default/src/admin/js/collection-repeated-values.js');
+    await import('../../themes/default/src/admin/js/collection-repeated-values.ts');
 }
 
 const root = () => document.querySelector('[data-collection-repeat]');

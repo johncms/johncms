@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { settle } from './support/server.js';
-import { createRelationPicker } from '../../themes/default/src/admin/js/relation-picker.js';
+import { createRelationPicker } from '../../themes/default/src/admin/js/relation-picker.ts';
 
 /** The search of records (collections admin/components/relation-picker.twig). */
 const markup = ({labels = false} = {}) => `
