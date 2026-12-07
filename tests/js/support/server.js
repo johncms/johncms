@@ -23,11 +23,19 @@ export function fakeServer(handler) {
         };
         server.requests.push(request);
 
-        if (init.signal?.aborted) {
-            throw new DOMException('The request was aborted.', 'AbortError');
+        const signal = init.signal;
+        const aborted = () => new DOMException('The request was aborted.', 'AbortError');
+        if (signal?.aborted) {
+            throw aborted();
         }
 
-        const answer = await server.handler(request);
+        // As a browser does, a request stopped on its way rejects at once, whatever comes later.
+        const answer = await (signal
+            ? Promise.race([
+                server.handler(request),
+                new Promise((resolve, reject) => signal.addEventListener('abort', () => reject(aborted()), {once: true})),
+            ])
+            : server.handler(request));
 
         return answer.response(request);
     }));

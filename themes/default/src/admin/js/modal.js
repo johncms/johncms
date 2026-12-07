@@ -71,6 +71,12 @@ if (element) {
   document.addEventListener('click', function (event) {
     const trigger = /** @type {Element} */ (event.target).closest('[data-admin-modal]');
 
+    // A form, or the button that sends one, posts through the submit event below: taken as a
+    // link here, it would ask for the page itself and never send the form.
+    if (trigger instanceof HTMLFormElement || isSubmitButton(trigger)) {
+      return;
+    }
+
     if (!trigger || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
       return;
     }
@@ -78,6 +84,12 @@ if (element) {
     event.preventDefault();
     open(trigger.getAttribute('href') ?? trigger.dataset.adminModal, trigger);
   });
+
+  /** @param {Element | null} element */
+  function isSubmitButton(element) {
+    return (element instanceof HTMLButtonElement || element instanceof HTMLInputElement)
+      && element.form !== null && element.type === 'submit';
+  }
 
   document.addEventListener('submit', function (event) {
     const form = /** @type {HTMLFormElement} */ (event.target);
