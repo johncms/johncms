@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { createEditor } from '../../themes/default/src/admin/js/editor/create.js';
+import { createEditor } from '../../themes/default/src/admin/js/editor/create.ts';
 
 let editor;
 

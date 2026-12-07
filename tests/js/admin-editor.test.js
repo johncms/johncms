@@ -4,7 +4,7 @@ import { ClassicEditor, Essentials, ImageBlock, ImageUpload, Paragraph, PendingA
 // The editor is the real CKEditor, with what the module of the panel relies on; the test holds it
 // back while it "loads", or makes it fail, through the module that creates it.
 const creation = vi.hoisted(() => ({gate: null, fail: false, calls: 0}));
-vi.mock('../../themes/default/src/admin/js/editor/create.js', () => ({
+vi.mock('../../themes/default/src/admin/js/editor/create.ts', () => ({
     createEditor: async textarea => {
         creation.calls++;
         await creation.gate;
@@ -68,7 +68,7 @@ const uploaded = (editor, image, data) => editor.plugins.get('ImageUploadEditing
 
 beforeAll(async () => {
     document.body.innerHTML = `<form id="page">${field('page', {invalid: true})}</form>`;
-    admin = await import('../../themes/default/src/admin/js/editor.js');
+    admin = await import('../../themes/default/src/admin/js/editor.ts');
 });
 
 beforeEach(() => {
