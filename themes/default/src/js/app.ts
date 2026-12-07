@@ -48,12 +48,14 @@ import './profile-about';
 import './file-input';
 import './main';
 
-import { createApp } from 'vue';
+import { createApp, type Component } from 'vue';
 
 // Prism is loaded in manual mode, see ./bootstrap. Code swapped in by a live list is highlighted
 // on arrival.
 window.Prism.highlightAll();
-document.addEventListener('live-list:update', event => window.Prism.highlightAllUnder(/** @type {Element} */ (event.target)));
+document.addEventListener('live-list:update', event => {
+    if (event.target instanceof Element) window.Prism.highlightAllUnder(event.target);
+});
 
 /**
  * The following block of code may be used to automatically register your
@@ -63,7 +65,7 @@ document.addEventListener('live-list:update', event => window.Prism.highlightAll
  * Автозагрузка компонентов
  * Eg. ./components/ExampleComponent.vue -> <example-component></example-component>
  */
-const components = import.meta.glob('./components/**/*.vue', { eager: true, import: 'default' });
+const components = import.meta.glob<Component>('./components/**/*.vue', { eager: true, import: 'default' });
 
 /**
  * The site is server rendered, so Vue is mounted as separate islands: every
@@ -73,7 +75,7 @@ document.querySelectorAll('.vue_app').forEach(function (el) {
     const app = createApp({});
 
     Object.entries(components).forEach(function ([path, component]) {
-        app.component(path.split('/').pop().replace(/\.vue$/, ''), /** @type {import('vue').Component} */ (component));
+        app.component((path.split('/').pop() ?? path).replace(/\.vue$/, ''), component);
     });
 
     app.mount(el);

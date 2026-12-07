@@ -132,7 +132,7 @@
             Если теме нужны собственные стили и скрипты, положите исходники в <code>/themes/имя_темы/src</code>,
             добавьте точку входа в <code>vite.config.js</code> и укажите её в манифесте темы:
         </p>
-        <pre class="p-3 bg-light border rounded"><code>{{ "'entries' => [\n    'public' => 'themes/имя_темы/src/js/app.js',\n],"|e }}</code></pre>
+        <pre class="p-3 bg-light border rounded"><code>{{ "'entries' => [\n    'public' => 'themes/имя_темы/src/js/app.ts',\n],"|e }}</code></pre>
         <p>
             Тогда макет, унаследованный от темы <strong>default</strong>, загрузит именно вашу сборку.
             Собирается всё командой <code>npm run build</code>, а во время работы удобнее <code>npm run dev</code>.

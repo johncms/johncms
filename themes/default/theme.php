@@ -19,7 +19,7 @@ return [
     // Vite entry points. A theme that only overrides templates leaves them out and gets the
     // bundle of its parent.
     'entries' => [
-        'public' => 'themes/default/src/js/app.js',
+        'public' => 'themes/default/src/js/app.ts',
         'admin'  => 'themes/default/src/admin/js/app.js',
     ],
 
