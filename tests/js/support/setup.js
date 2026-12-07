@@ -43,3 +43,25 @@ Object.defineProperty(HTMLInputElement.prototype, 'checked', {
 window.addEventListener('click', event => {
     if (event.target instanceof HTMLInputElement) forgetGroup(event.target);
 }, true);
+
+// The constructor of an option, new Option(text, value), is missing from happy-dom.
+if (typeof window.Option === 'undefined') {
+    window.Option = function Option(text = '', value = undefined, defaultSelected = false, selected = false) {
+        const option = document.createElement('option');
+        option.text = text;
+        if (value !== undefined) option.value = value;
+        option.defaultSelected = defaultSelected;
+        option.selected = selected;
+
+        return option;
+    };
+}
+
+// The selected options of a select are cached by happy-dom and stay as they were once another option
+// is chosen; they are read from the options instead.
+Object.defineProperty(HTMLSelectElement.prototype, 'selectedOptions', {
+    configurable: true,
+    get() {
+        return [...this.options].filter(option => option.selected);
+    },
+});
