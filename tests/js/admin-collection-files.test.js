@@ -76,7 +76,7 @@ async function load(values = [''], {rows = 0, answer = () => json({files: Object
         }
     });
     HTMLDialogElement.prototype.showModal ??= function () { this.open = true; };
-    await import('../../themes/default/src/admin/js/collection-files.js');
+    await import('../../themes/default/src/admin/js/collection-files.ts');
 
     return server;
 }

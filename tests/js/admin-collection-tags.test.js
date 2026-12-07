@@ -16,7 +16,7 @@ async function load(value = '', {invalid = false, answer = () => json({tags: []}
     vi.resetModules();
     const server = fakeServer(answer);
     document.body.innerHTML = markup(value, invalid);
-    await import('../../themes/default/src/admin/js/collection-tags.js');
+    await import('../../themes/default/src/admin/js/collection-tags.ts');
 
     return server;
 }

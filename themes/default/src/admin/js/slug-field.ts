@@ -1,18 +1,34 @@
-// @ts-nocheck: not typed yet, the fields of its forms are read by name. Remove when it moves to TypeScript.
-/** Name/code binding uses the same multilingual transliteration as the server writer. */
-document.querySelectorAll('[data-slug-field]').forEach(root => {
-  const form = root.closest('form');
-  const name = form?.elements.namedItem(root.dataset.source);
-  const code = root.querySelector('[data-slug-input]');
-  const linked = root.querySelector('[data-slug-linked]');
-  const toggle = root.querySelector('[data-slug-toggle]');
-  const refresh = root.querySelector('[data-slug-refresh]');
-  const status = root.querySelector('[data-slug-status]');
-  const spinner = root.querySelector('[data-slug-spinner]');
-  if (!form || !(name instanceof HTMLInputElement) || !code || !linked || !refresh || !status || !spinner || !toggle) return;
+import { required } from './dom';
 
-  let timer;
-  let request;
+/** Name/code binding uses the same multilingual transliteration as the server writer. */
+document.querySelectorAll<HTMLElement>('[data-slug-field]').forEach(root => {
+  const form = root.closest('form');
+  const name = form?.elements.namedItem(root.dataset.source ?? '');
+  const code = root.querySelector<HTMLInputElement>('[data-slug-input]');
+  const linked = root.querySelector<HTMLInputElement>('[data-slug-linked]');
+  const toggle = root.querySelector<HTMLElement>('[data-slug-toggle]');
+  const refresh = root.querySelector<HTMLElement>('[data-slug-refresh]');
+  const status = root.querySelector<HTMLElement>('[data-slug-status]');
+  const spinner = root.querySelector<HTMLElement>('[data-slug-spinner]');
+  if (!form || !(name instanceof HTMLInputElement) || !code || !linked || !refresh || !status || !spinner || !toggle) return;
+  setUpField({root, form, name, code, linked, toggle, refresh, status, spinner});
+});
+
+interface SlugField {
+  root: HTMLElement;
+  form: HTMLFormElement;
+  name: HTMLInputElement;
+  code: HTMLInputElement;
+  linked: HTMLInputElement;
+  toggle: HTMLElement;
+  refresh: HTMLElement;
+  status: HTMLElement;
+  spinner: HTMLElement;
+}
+
+function setUpField({root, form, name, code, linked, toggle, refresh, status, spinner}: SlugField): void {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  let request: AbortController | null = null;
   let applying = false;
   let dirty = false;
   let sourceName = name.value;
@@ -23,7 +39,7 @@ document.querySelectorAll('[data-slug-field]').forEach(root => {
     status.hidden = !message;
     status.classList.toggle('text-danger', error);
   };
-  const setBusy = busy => {
+  const setBusy = (busy: boolean) => {
     spinner.hidden = !busy;
     refresh.hidden = busy;
     code.setAttribute('aria-busy', String(busy));
@@ -39,13 +55,13 @@ document.querySelectorAll('[data-slug-field]').forEach(root => {
   const syncMode = () => {
     code.readOnly = linked.checked;
     toggle.setAttribute('aria-pressed', String(linked.checked));
-    const title = linked.checked ? toggle.dataset.linkedTitle : toggle.dataset.manualTitle;
+    const title = (linked.checked ? toggle.dataset.linkedTitle : toggle.dataset.manualTitle) ?? '';
     toggle.title = title;
     toggle.setAttribute('aria-label', title);
-    root.querySelector('[data-slug-linked-icon]').hidden = !linked.checked;
-    root.querySelector('[data-slug-manual-icon]').hidden = linked.checked;
+    required(root, '[data-slug-linked-icon]', HTMLElement).hidden = !linked.checked;
+    required(root, '[data-slug-manual-icon]', HTMLElement).hidden = linked.checked;
   };
-  const generate = async (once = false) => {
+  const generate = async (once = false): Promise<boolean> => {
     cancel();
     if ((!linked.checked && !once) || composing) return false;
     const wasLinked = linked.checked;
@@ -64,13 +80,14 @@ document.querySelectorAll('[data-slug-field]').forEach(root => {
     show();
     const body = new FormData();
     body.set('name', title);
-    body.set('csrf_token', form.elements.namedItem('csrf_token')?.value ?? '');
+    const token = form.elements.namedItem('csrf_token');
+    body.set('csrf_token', token instanceof HTMLInputElement ? token.value : '');
     try {
-      const response = await fetch(root.dataset.url, {
+      const response = await fetch(root.dataset.url ?? '', {
         method: 'POST', credentials: 'same-origin', headers: {'Accept': 'application/json', 'X-Requested-With': 'XMLHttpRequest'}, body, signal: controller.signal,
       });
       if (!response.ok) throw new Error('Slug request failed');
-      const data = await response.json();
+      const data: {slug?: unknown} = await response.json();
       if (typeof data.slug !== 'string') throw new Error('Invalid slug response');
       if (request !== controller || linked.checked !== wasLinked || name.value !== title) return false;
       code.value = data.slug;
@@ -82,7 +99,7 @@ document.querySelectorAll('[data-slug-field]').forEach(root => {
       show();
       return true;
     } catch (error) {
-      if (request === controller && error.name !== 'AbortError') show(root.dataset.error, true);
+      if (request === controller && !(error instanceof DOMException && error.name === 'AbortError')) show(root.dataset.error, true);
       return false;
     } finally {
       if (request === controller) { request = null; setBusy(false); }
@@ -135,10 +152,10 @@ document.querySelectorAll('[data-slug-field]').forEach(root => {
       show(); syncMode();
     });
   });
-  root.querySelectorAll('[data-slug-control]').forEach(control => { control.hidden = false; });
+  root.querySelectorAll<HTMLElement>('[data-slug-control]').forEach(control => { control.hidden = false; });
   name.closest('[data-slug-name]')?.classList.add('admin-slug-name-column');
   root.closest('[data-slug-code]')?.classList.add('admin-slug-code-column');
   syncMode();
   // Opening an existing form must never rewrite its canonical code.
   if (linked.checked && !code.value && name.value.trim()) generate();
-});
+}

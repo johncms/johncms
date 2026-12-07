@@ -51,7 +51,7 @@
             add_url: add_url, can_create: can_create, create_label: create_label,
         } only %}
         {% if bulk %}
-            {# Shown by src/admin/js/collection-bulk.js once a record is selected; the form above serves without it. #}
+            {# Shown by src/admin/js/collection-bulk.ts once a record is selected; the form above serves without it. #}
             <div class="collection-bulk-bar" data-bulk-bar data-limit="100" data-count-label="{{ __('Selected: %d') }}" data-hidden-label="{{ __('%d not shown') }}" data-limit-label="{{ __('Select at most %d records.') }}" hidden>
                 <span class="collection-bulk-bar__count" data-bulk-count></span>
                 <div class="collection-bulk-bar__actions">

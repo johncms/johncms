@@ -1,11 +1,12 @@
 /** The textarea remains the form contract and the fallback without JavaScript. */
-document.querySelectorAll('[data-collection-tags]').forEach(root => {
+document.querySelectorAll<HTMLElement>('[data-collection-tags]').forEach(root => {
   const textarea = root.querySelector('textarea');
   if (!textarea) return;
-  const normalize = value => value.trim().replace(/\s+/gu, ' ').toLowerCase();
+  const normalize = (value: string) => value.trim().replace(/\s+/gu, ' ').toLowerCase();
   let tags = [...new Set(textarea.value.split(/\r?\n/u).map(normalize).filter(Boolean))];
-  let pending;
-  let timer;
+  let pending: AbortController | undefined;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const placeholder = root.dataset.placeholder ?? '';
   const chips = document.createElement('div');
   chips.className = 'd-flex flex-wrap gap-2 mb-2';
   const controls = document.createElement('div');
@@ -17,15 +18,15 @@ document.querySelectorAll('[data-collection-tags]').forEach(root => {
   textarea.id = `${input.id}-source`;
   input.className = textarea.classList.contains('is-invalid') ? 'form-control is-invalid' : 'form-control';
   if (textarea.classList.contains('is-invalid')) input.setAttribute('aria-invalid', 'true');
-  input.placeholder = root.dataset.placeholder;
-  input.setAttribute('aria-label', root.dataset.placeholder);
+  input.placeholder = placeholder;
+  input.setAttribute('aria-label', placeholder);
   const suggestions = document.createElement('datalist');
   suggestions.id = `${textarea.id}-suggestions`;
   input.setAttribute('list', suggestions.id);
   const add = document.createElement('button');
   add.type = 'button';
   add.className = 'btn btn-outline-secondary';
-  add.textContent = root.dataset.addLabel;
+  add.textContent = root.dataset.addLabel ?? '';
   const status = document.createElement('div');
   status.className = 'form-text text-danger';
   status.setAttribute('role', 'status');
@@ -69,22 +70,23 @@ document.querySelectorAll('[data-collection-tags]').forEach(root => {
     clearTimeout(timer);
     pending?.abort();
     timer = setTimeout(async () => {
-      pending = new AbortController();
+      const request = new AbortController();
+      pending = request;
       try {
-        const url = new URL(root.dataset.source, window.location.origin);
+        const url = new URL(root.dataset.source ?? '', window.location.origin);
         url.searchParams.set('q', input.value);
-        const response = await fetch(url, { signal: pending.signal, headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' } });
+        const response = await fetch(url, { signal: request.signal, headers: { Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' } });
         if (!response.ok) throw new Error(`Tag suggestions returned ${response.status}`);
-        const data = await response.json();
+        const data: {tags?: unknown} = await response.json();
         if (!Array.isArray(data.tags)) throw new Error('Invalid tag suggestions');
-        suggestions.replaceChildren(...data.tags.filter(value => typeof value === 'string').map(value => {
+        suggestions.replaceChildren(...data.tags.filter((value): value is string => typeof value === 'string').map(value => {
           const option = document.createElement('option');
           option.value = value;
           return option;
         }));
         status.textContent = '';
       } catch (error) {
-        if (error.name !== 'AbortError') status.textContent = root.dataset.error;
+        if (!(error instanceof DOMException && error.name === 'AbortError')) status.textContent = root.dataset.error ?? '';
       }
     }, 200);
   });

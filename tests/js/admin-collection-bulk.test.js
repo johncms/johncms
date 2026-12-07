@@ -30,7 +30,7 @@ const markup = (ids, limit = 100) => `
 async function load(ids = [1, 2, 3], limit = 100) {
     vi.resetModules();
     document.body.innerHTML = markup(ids, limit);
-    await import('../../themes/default/src/admin/js/collection-bulk.js');
+    await import('../../themes/default/src/admin/js/collection-bulk.ts');
 }
 
 const bar = () => document.querySelector('[data-bulk-bar]');
@@ -221,7 +221,7 @@ describe('a list without the bar', () => {
         vi.resetModules();
         document.body.innerHTML = '<div data-live-list><input type="checkbox" name="ids[]" value="1" form="collection-bulk-form"></div>';
 
-        await import('../../themes/default/src/admin/js/collection-bulk.js');
+        await import('../../themes/default/src/admin/js/collection-bulk.ts');
         tick(box(1));
 
         expect(box(1).closest('tr')).toBeNull();

@@ -28,7 +28,7 @@ async function load(options = {}, answer = slugOf) {
     vi.resetModules();
     const server = fakeServer(answer);
     document.body.innerHTML = markup(options);
-    await import('../../themes/default/src/admin/js/slug-field.js');
+    await import('../../themes/default/src/admin/js/slug-field.ts');
 
     return server;
 }
