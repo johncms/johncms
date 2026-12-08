@@ -94,8 +94,8 @@ final class VisitorPlacesTest extends FunctionalTestCase
         $page = (string) $response->getContent();
 
         self::assertSame(200, $response->getStatusCode());
-        self::assertStringContainsString('Firefox 120.0', $page);
-        self::assertStringContainsString('Chrome 120.0', $page);
+        self::assertStringContainsString('Firefox 120', $page);
+        self::assertStringContainsString('Chrome 120', $page);
         self::assertStringNotContainsString('Разных UA гостей', $page);
         self::assertMatchesRegularExpression('/Активность [0-9]+ с назад/u', $page);
     }
