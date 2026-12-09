@@ -8,9 +8,8 @@ use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Modules\Downloads\Application\Exceptions\UserNotFoundException;
 use Johncms\Modules\Downloads\Application\UseCases\ViewUserFilesUseCase;
 use Johncms\Http\View\ViewResponse;
@@ -27,8 +26,7 @@ final readonly class UserFilesController
         private FilePresenter $filePresenter,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -83,15 +81,7 @@ final readonly class UserFilesController
         $this->navChain->add($pageTitle);
 
         $meta = new PageMeta($documentTitle, $pagination->getCurrentPage());
-        $canonicalQuery = $pagination->getCurrentPage() > 1
-            ? ['page' => $pagination->getCurrentPage()]
-            : [];
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        '/downloads/user-files/' . $id . '/',
-            queryParams: [],
-            addParams:   $canonicalQuery,
-        );
+        $canonical = $this->canonicalUrls->buildPaginated($request, '/downloads/user-files/' . $id . '/', $pagination->getCurrentPage());
 
         return new ViewResponse(
             '@downloads/public/user-files.twig',

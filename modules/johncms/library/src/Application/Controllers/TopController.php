@@ -5,9 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Controllers;
 
 use Johncms\Http\PageMeta;
-use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\View\LibraryArticleCards;
@@ -28,8 +27,7 @@ final readonly class TopController
         private LibrarySectionTreeReader $sectionTree,
         private LibraryArticleCards $articleCards,
         private LibraryToolbar $toolbar,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -40,12 +38,7 @@ final readonly class TopController
 
         $pageTitle = __('Rating articles');
         $meta = new PageMeta($pageTitle . ' — ' . __('Library'), 1);
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        '/library/top',
-            queryParams: [],
-            addParams:   $sort === 'read' ? [] : ['sort' => $sort],
-        );
+        $canonical = $this->canonicalUrls->build($request, '/library/top', $sort === 'read' ? [] : ['sort' => $sort]);
 
         $this->navChain->add(__('Library'), '/library/');
         $this->navChain->add($pageTitle);

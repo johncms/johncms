@@ -8,8 +8,7 @@ use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\QueryStringBuilder;
-use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Downloads\Application\Exceptions\DownloadNotFoundException;
 use Johncms\Modules\Downloads\Application\Services\DownloadCategoryPathService;
 use Johncms\Modules\Downloads\Application\UseCases\ViewNewFilesUseCase;
@@ -28,8 +27,7 @@ final readonly class NewFilesController
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private DownloadCategoryPathService $categoryPathService,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -76,15 +74,7 @@ final readonly class NewFilesController
         if ($categoryId > 0) {
             $canonicalQuery['id'] = $categoryId;
         }
-        if ($pagination->getCurrentPage() > 1) {
-            $canonicalQuery['page'] = $pagination->getCurrentPage();
-        }
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        '/downloads/new/',
-            queryParams: [],
-            addParams:   $canonicalQuery,
-        );
+        $canonical = $this->canonicalUrls->buildPaginated($request, '/downloads/new/', $pagination->getCurrentPage(), $canonicalQuery);
 
         return new ViewResponse(
             '@downloads/public/new-files.twig',

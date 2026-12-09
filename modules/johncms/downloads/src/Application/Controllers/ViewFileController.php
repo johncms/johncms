@@ -26,7 +26,7 @@ use Johncms\NavChain;
 use Johncms\Utils\DateFormatterInterface;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
-use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\View\ViewResponse;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -52,7 +52,7 @@ final readonly class ViewFileController
         private DownloadsCommentSubject $commentSubject,
         private CommentDiscussionView $discussion,
         private PaginationGuard $paginationGuard,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -195,7 +195,7 @@ final readonly class ViewFileController
                 'page_title'       => $pageTitle,
                 'description'      => $meta->description,
                 // Each page of the discussion is a page of its own; any other query is not.
-                'canonical'        => $this->siteBaseUrl->resolve($request) . $fileUrl . ($page > 1 ? '?page=' . $page : ''),
+                'canonical'        => $this->canonicalUrls->buildPaginated($request, $fileUrl, $page),
                 'id'               => $id,
                 'file_url'         => $fileUrl,
                 'file'             => $fileData,

@@ -8,9 +8,8 @@ use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Downloads\Application\UseCases\SearchFilesUseCase;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
 use Johncms\Http\Request;
@@ -23,8 +22,7 @@ final readonly class SearchController
         private FilePresenter $filePresenter,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -48,7 +46,7 @@ final readonly class SearchController
                 '@downloads/public/search.twig',
                 [
                     'title'                 => $documentTitle,
-                    'canonical'             => $this->siteBaseUrl->resolve($request) . '/downloads/search/',
+                    'canonical'             => $this->canonicalUrls->build($request, '/downloads/search/'),
                     'page_title'            => $pageTitle,
                     'description'           => $documentTitle,
                     'files'                 => [],
@@ -79,15 +77,7 @@ final readonly class SearchController
         if ($result->searchInDescription) {
             $canonicalQuery['id'] = 1;
         }
-        if ($pagination->getCurrentPage() > 1) {
-            $canonicalQuery['page'] = $pagination->getCurrentPage();
-        }
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        '/downloads/search/',
-            queryParams: [],
-            addParams:   $canonicalQuery,
-        );
+        $canonical = $this->canonicalUrls->buildPaginated($request, '/downloads/search/', $pagination->getCurrentPage(), $canonicalQuery);
 
         $files = [];
         foreach ($result->files as $file) {

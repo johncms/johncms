@@ -9,9 +9,8 @@ use Johncms\Comments\Application\CommentDiscussionView;
 use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\News\Application\Collections\NewsReadServiceInterface;
 use Johncms\Modules\News\Application\Comments\NewsCommentSubject;
@@ -37,8 +36,7 @@ final readonly class ArticleController
         private NewsCommentSubject $commentSubject,
         private CommentDiscussionView $discussion,
         private PaginationGuard $paginationGuard,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -58,15 +56,7 @@ final readonly class ArticleController
         $metadata = $article->metadata();
         $meta = new PageMeta($metadata['title'], $pagination->getCurrentPage(), $metadata['description']);
 
-        $canonicalQuery = $pagination->getCurrentPage() > 1
-            ? ['page' => $pagination->getCurrentPage()]
-            : [];
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        $article->url,
-            queryParams: [],
-            addParams:   $canonicalQuery,
-        );
+        $canonical = $this->canonicalUrls->buildPaginated($request, $article->url, $pagination->getCurrentPage());
 
         $discussion = $this->discussion->data($subject, $pagination) + ['titled' => true];
         // The live list asks for a page of the discussion: the article is not viewed again.

@@ -8,9 +8,8 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
@@ -38,8 +37,7 @@ final readonly class SectionController
         private LibrarySectionTreeReader $sectionTree,
         private LibrarySectionCards $sectionCards,
         private LibraryArticleCards $articleCards,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -89,7 +87,7 @@ final readonly class SectionController
 
         $meta = new PageMeta($category->name . ' — ' . __('Library'), $pagination->getCurrentPage());
         $page = array_slice($children, $pagination->getOffset(), $pagination->getPerPage());
-        $canonical = $this->canonical($request, $this->categoryPathService->getCategoryUrl($category), $pagination->getCurrentPage());
+        $canonical = $this->canonicalUrls->buildPaginated($request, $this->categoryPathService->getCategoryUrl($category), $pagination->getCurrentPage());
 
         return new ViewResponse('@library/public/sections.twig', [
             'title'      => $meta->title,
@@ -122,7 +120,7 @@ final readonly class SectionController
 
         $meta = new PageMeta($category->name . ' — ' . __('Library'), $pagination->getCurrentPage());
         $openToMembers = (int) $category->user_add > 0;
-        $canonical = $this->canonical($request, $this->categoryPathService->getCategoryUrl($category), $pagination->getCurrentPage());
+        $canonical = $this->canonicalUrls->buildPaginated($request, $this->categoryPathService->getCategoryUrl($category), $pagination->getCurrentPage());
 
         $articles = LibraryText::query()
             ->select(['id', 'cat_id', 'slug', 'name', 'time', 'uploader', 'uploader_id', 'count_views', 'comm_count', 'announce'])
@@ -149,17 +147,5 @@ final readonly class SectionController
             'pagination' => $pagination->hasPages() ? $pagination->render() : null,
             'message'    => $this->messages->pull(),
         ]);
-    }
-
-    private function canonical(Request $request, string $path, int $page): string
-    {
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        $path,
-            queryParams: [],
-            addParams:   $page > 1 ? ['page' => $page] : [],
-        );
-
-        return $canonical;
     }
 }

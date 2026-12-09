@@ -7,9 +7,8 @@ namespace Johncms\Modules\Downloads\Application\Controllers;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Modules\Downloads\Application\UseCases\ViewTopUsersUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -23,8 +22,7 @@ final readonly class TopUsersController
         private ViewTopUsersUseCase $useCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -63,15 +61,7 @@ final readonly class TopUsersController
         $this->navChain->add($pageTitle);
 
         $meta = new PageMeta($documentTitle, $pagination->getCurrentPage());
-        $canonicalQuery = $pagination->getCurrentPage() > 1
-            ? ['page' => $pagination->getCurrentPage()]
-            : [];
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        '/downloads/top-users/',
-            queryParams: [],
-            addParams:   $canonicalQuery,
-        );
+        $canonical = $this->canonicalUrls->buildPaginated($request, '/downloads/top-users/', $pagination->getCurrentPage());
 
         return new ViewResponse(
             '@downloads/public/top-users.twig',

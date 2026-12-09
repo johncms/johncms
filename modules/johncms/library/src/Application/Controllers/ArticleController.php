@@ -8,12 +8,12 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentDiscussionView;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
 use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
@@ -54,7 +54,7 @@ final readonly class ArticleController
         private LibraryMessages $messages,
         private LibraryCommentSubject $commentSubject,
         private CommentDiscussionView $discussion,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -137,11 +137,15 @@ final readonly class ArticleController
         $this->navChain->add($pageTitle);
 
         $rate = new Rating($id);
+        $canonicalPages = array_filter(
+            [self::PART => $part, $comments->getPageParamName() => $isLastPart ? $comments->getCurrentPage() : 1],
+            static fn (int $page): bool => $page > 1,
+        );
 
         return new ViewResponse('@library/public/article.twig', [
             'title'       => $meta->title,
             'page_title'  => $pageTitle,
-            'canonical'   => $this->siteBaseUrl->resolve($request) . $this->canonicalPath($subject->url, [self::PART => $part, $comments->getPageParamName() => $isLastPart ? $comments->getCurrentPage() : 1]),
+            'canonical'   => $this->canonicalUrls->build($request, $subject->url, $canonicalPages),
             'article'     => [
                 'id'        => $id,
                 'url'       => $article->url,
@@ -169,17 +173,5 @@ final readonly class ArticleController
             ],
             'message'     => $this->messages->pull(),
         ]);
-    }
-
-    /**
-     * The address of the page of the text, with the page of its discussion: a first page is left out.
-     *
-     * @param array<string, int> $pages The page of each pagination by its parameter.
-     */
-    private function canonicalPath(string $articleUrl, array $pages): string
-    {
-        $query = array_filter($pages, static fn(int $page): bool => $page > 1);
-
-        return $query === [] ? $articleUrl : $articleUrl . '?' . http_build_query($query);
     }
 }

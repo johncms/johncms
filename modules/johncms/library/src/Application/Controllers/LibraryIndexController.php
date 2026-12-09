@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Library\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\LegacyRedirectHandler;
@@ -26,7 +26,7 @@ final readonly class LibraryIndexController
         private LibrarySectionTreeReader $sectionTree,
         private LibrarySectionCards $sectionCards,
         private LibraryToolbar $toolbar,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -42,7 +42,7 @@ final readonly class LibraryIndexController
 
         return new ViewResponse('@library/public/index.twig', [
             'title'      => __('Library'),
-            'canonical'  => $this->siteBaseUrl->resolve($request) . '/library/',
+            'canonical'  => $this->canonicalUrls->build($request, '/library/'),
             'page_title' => __('Library'),
             'sections'   => $sections,
             'stat'       => [

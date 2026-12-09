@@ -7,9 +7,8 @@ namespace Johncms\Modules\News\Application\Controllers;
 use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\News\Application\Collections\NewsReadServiceInterface;
 use Johncms\Modules\News\Application\DTO\NewsQueryDTO;
@@ -23,8 +22,7 @@ final readonly class SectionController
         private NavChain $navChain,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -50,15 +48,7 @@ final readonly class SectionController
         }
 
         $canonicalPath = $section->url ?? '/news/';
-        $canonicalQuery = $pagination->getCurrentPage() > 1
-            ? ['page' => $pagination->getCurrentPage()]
-            : [];
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        $canonicalPath,
-            queryParams: [],
-            addParams:   $canonicalQuery,
-        );
+        $canonical = $this->canonicalUrls->buildPaginated($request, $canonicalPath, $pagination->getCurrentPage());
 
         $articles = $this->news->articles(new NewsQueryDTO(sectionId: $id, limit: $pagination->getPerPage(), offset: $pagination->getOffset()));
         return new ViewResponse('@news/public/index.twig', ($section?->metadata() ?? $this->news->rootMetadata()) + [

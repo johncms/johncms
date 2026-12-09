@@ -8,7 +8,7 @@ use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\View\LibraryArticleCards;
@@ -26,7 +26,7 @@ final readonly class NewArticlesController
         private LibrarySectionTreeReader $sectionTree,
         private LibraryArticleCards $articleCards,
         private LibraryToolbar $toolbar,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -50,7 +50,7 @@ final readonly class NewArticlesController
 
         return new ViewResponse('@library/public/new.twig', [
             'title'       => $meta->title,
-            'canonical'   => $this->canonical($request, $pagination->getCurrentPage()),
+            'canonical'   => $this->canonicalUrls->buildPaginated($request, '/library/new', $pagination->getCurrentPage()),
             'page_title'  => $pageTitle,
             'description' => $meta->description,
             'total'       => $total,
@@ -58,10 +58,5 @@ final readonly class NewArticlesController
             'toolbar'     => $this->toolbar->data('new'),
             'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
         ]);
-    }
-
-    private function canonical(Request $request, int $page): string
-    {
-        return $this->siteBaseUrl->resolve($request) . '/library/new' . ($page > 1 ? '?page=' . $page : '');
     }
 }

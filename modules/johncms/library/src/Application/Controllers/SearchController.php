@@ -7,9 +7,8 @@ namespace Johncms\Modules\Library\Application\Controllers;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\Services\Utils;
@@ -33,8 +32,7 @@ final readonly class SearchController
         private LibrarySectionTreeReader $sectionTree,
         private LibraryArticleCards $articleCards,
         private LibraryToolbar $toolbar,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -66,14 +64,11 @@ final readonly class SearchController
         if ($redirectUrl !== null) {
             redirect($redirectUrl);
         }
-        if ($searched && $pagination->getCurrentPage() > 1) {
-            $canonicalQuery['page'] = $pagination->getCurrentPage();
-        }
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        '/library/search',
-            queryParams: [],
-            addParams:   $canonicalQuery,
+        $canonical = $this->canonicalUrls->buildPaginated(
+            $request,
+            '/library/search',
+            $searched ? $pagination->getCurrentPage() : 1,
+            $canonicalQuery,
         );
 
         $pageTitle = $searched ? __('Search results for: %s', $query) : __('Search');

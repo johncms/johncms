@@ -10,8 +10,7 @@ use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\QueryStringBuilder;
-use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Application\Services\CatalogPresenter;
 use Johncms\Modules\Downloads\Application\Services\DownloadCategoryPathService;
@@ -31,8 +30,7 @@ final readonly class DownloadCategoryController
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private DownloadsAccess $downloadsAccess,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -67,15 +65,7 @@ final readonly class DownloadCategoryController
         if ($sort['order'] !== 'desc') {
             $canonicalQuery['order'] = $sort['order'];
         }
-        if ($pagination->getCurrentPage() > 1) {
-            $canonicalQuery['page'] = $pagination->getCurrentPage();
-        }
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        $categoryUrl,
-            queryParams: [],
-            addParams:   $canonicalQuery,
-        );
+        $canonical = $this->canonicalUrls->buildPaginated($request, $categoryUrl, $pagination->getCurrentPage(), $canonicalQuery);
         $totalNew = DownloadFile::query()
             ->where('type', 2)
             ->where('time', '>', time() - FilePresenter::NEW_FILE_PERIOD)

@@ -5,8 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Application\UseCases\ViewTopFilesUseCase;
@@ -21,7 +21,7 @@ final readonly class TopFilesController
         private NavChain $navChain,
         private ViewTopFilesUseCase $useCase,
         private FilePresenter $filePresenter,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -57,7 +57,7 @@ final readonly class TopFilesController
                 'title'       => $pageTitle . ' — ' . __('Downloads'),
                 'page_title'  => $pageTitle,
                 'description' => $pageTitle . ' — ' . __('Downloads'),
-                'canonical'   => $this->siteBaseUrl->resolve($request) . $canonicalPath,
+                'canonical'   => $this->canonicalUrls->build($request, $canonicalPath),
                 'files'       => $files,
                 'buttons'     => $result->buttons,
             ]

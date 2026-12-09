@@ -8,9 +8,8 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Application\Services\CatalogPresenter;
@@ -30,8 +29,7 @@ final readonly class IndexController
         private CatalogPresenter $catalog,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private SiteBaseUrl $siteBaseUrl,
-        private QueryStringBuilder $queryStringBuilder,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -62,15 +60,7 @@ final readonly class IndexController
         if ($sort['order'] !== 'desc') {
             $canonicalQuery['order'] = $sort['order'];
         }
-        if ($pagination->getCurrentPage() > 1) {
-            $canonicalQuery['page'] = $pagination->getCurrentPage();
-        }
-        $canonical = $this->siteBaseUrl->resolve($request);
-        $canonical .= $this->queryStringBuilder->build(
-            path:        '/downloads/',
-            queryParams: [],
-            addParams:   $canonicalQuery,
-        );
+        $canonical = $this->canonicalUrls->buildPaginated($request, '/downloads/', $pagination->getCurrentPage(), $canonicalQuery);
 
         return new ViewResponse('@downloads/public/index.twig', [
             'title'        => $meta->title,
