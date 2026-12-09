@@ -8,6 +8,7 @@ use Dom\HTMLDocument;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Files\FileStore;
 use Johncms\Comments\Application\CommentAccess;
+use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
@@ -15,8 +16,9 @@ use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
 
 /**
- * The discussion of a file of the downloads, served by the controller of the core comments:
- * real requests through the kernel, the routes the module declared and the templates of the theme.
+ * The discussion of a file of the downloads: shown under the file, on its page, and written,
+ * edited and deleted through the controller of the core comments under the address it always had.
+ * Real requests through the kernel, the routes the module declared and the templates of the theme.
  */
 final class DownloadsDiscussionTest extends FunctionalTestCase
 {
@@ -64,23 +66,65 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
         $later = $this->comment($author, '2026-01-02 10:00:00', '<p>Later</p>');
         $earlier = $this->comment($author, '2026-01-01 10:00:00', '<p>Earlier</p>');
 
-        $response = $this->handleRequest($this->url());
+        $response = $this->handleRequest($this->fileUrl());
 
         self::assertSame(Response::HTTP_OK, $response->getStatusCode());
-        self::assertSame(['comment-' . $earlier, 'comment-' . $later], $this->commentIds($this->page($response)));
+        $page = $this->page($response);
+        self::assertSame(['comment-' . $earlier, 'comment-' . $later], $this->commentIds($page));
+        self::assertNotNull($page->querySelector('.site-dlf__main #comments[data-comments]'));
+        self::assertSame('2', trim((string) $page->querySelector('[data-live-list-region="comments-stat"]')?->textContent));
+        self::assertSame('#comments', $page->querySelector('[data-live-list-region="comments-stat"]')?->getAttribute('href'));
     }
 
-    public function testThePageCarriesItsTitleCanonicalAndRobots(): void
+    public function testThePageOfTheFileStaysIndexedAndItsOwnCanonical(): void
     {
-        $empty = $this->page($this->handleRequest($this->url()));
-        self::assertSame('noindex,follow', $empty->querySelector('meta[name="robots"]')?->getAttribute('content'));
+        $empty = $this->page($this->handleRequest($this->fileUrl()));
+        self::assertNull($empty->querySelector('meta[name="robots"]'), 'A file without comments is still a page of its own.');
+        self::assertNotNull($empty->querySelector('#comments[data-comments]'));
 
         $this->comment(FunctionalUserFactory::create()->id);
-        $page = $this->page($this->handleRequest($this->url()));
+        $page = $this->page($this->handleRequest($this->fileUrl()));
 
         self::assertNull($page->querySelector('meta[name="robots"]'));
-        self::assertStringEndsWith($this->url(), (string) $page->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+        self::assertStringEndsWith($this->fileUrl(), (string) $page->querySelector('link[rel="canonical"]')?->getAttribute('href'));
         self::assertStringContainsString('A file', (string) $page->querySelector('title')?->textContent);
+    }
+
+    public function testTheAddressOfTheDiscussionLeadsToTheFile(): void
+    {
+        $response = $this->handleRequest($this->url());
+        self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
+        self::assertSame($this->fileUrl() . '#comments', $response->headers->get('Location'));
+
+        $response = $this->handleRequest($this->url() . '?page=2');
+        self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
+        self::assertSame($this->fileUrl() . '?page=2#comments', $response->headers->get('Location'));
+    }
+
+    public function testTheListOfFilesLeadsToTheDiscussionOnThePageOfTheFile(): void
+    {
+        Capsule::table('download__files')->where('id', $this->fileId)->update(['time' => time()]);
+
+        $page = $this->page($this->handleRequest('/downloads/new'));
+
+        self::assertNotNull($page->querySelector('a[href="' . $this->fileUrl() . '#comments"]'));
+        self::assertNull($page->querySelector('a[href^="/downloads/comments/"]'));
+    }
+
+    public function testWithTheCommentsSwitchedOffThePageOfTheFileHasNoDiscussion(): void
+    {
+        $this->comment(FunctionalUserFactory::create()->id);
+
+        $this->withConfig(['johncms' => ['mod_down_comm' => false]], function (): void {
+            $page = $this->page($this->handleRequest($this->fileUrl()));
+            self::assertNull($page->querySelector('#comments'));
+            self::assertNull($page->querySelector('[data-live-list-region="comments-stat"]'));
+            self::assertSame(Response::HTTP_NOT_FOUND, $this->handleRequest($this->url())->getStatusCode());
+
+            $moderator = $this->actingAs(FunctionalUserFactory::createSupervisor());
+            $page = $this->page($this->handleRequest($this->fileUrl(), cookies: $moderator));
+            self::assertCount(1, $page->querySelectorAll('#comments [data-comment]'), 'The moderator reads them anyway.');
+        });
     }
 
     public function testASecondPageIsItsOwnCanonicalAndANonExistentOneRedirects(): void
@@ -90,21 +134,23 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
             $this->comment($author, gmdate('Y-m-d H:i:s', 1_700_000_000 + $i));
         }
 
-        $page = $this->page($this->handleRequest($this->url() . '?page=2'));
-        self::assertStringEndsWith($this->url() . '?page=2', (string) $page->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+        $page = $this->page($this->handleRequest($this->fileUrl() . '?page=2'));
+        self::assertStringEndsWith($this->fileUrl() . '?page=2', (string) $page->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+        self::assertCount(10, $page->querySelectorAll('#comments [data-comment]'), 'The second ten of the 25.');
 
-        self::assertSame(Response::HTTP_FOUND, $this->handleRequest($this->url() . '?page=99')->getStatusCode());
+        self::assertSame(Response::HTTP_FOUND, $this->handleRequest($this->fileUrl() . '?page=99')->getStatusCode());
     }
 
     public function testTheLiveListGetsTheRegionsOnly(): void
     {
         $this->comment(FunctionalUserFactory::create()->id);
 
-        $content = (string) $this->handleRequest($this->url(), server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'])->getContent();
+        $content = (string) $this->handleRequest($this->fileUrl(), server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'])->getContent();
 
         self::assertStringNotContainsString('<html', $content);
         self::assertStringContainsString('data-live-list-region="comments"', $content);
         self::assertStringContainsString('data-live-list-region="comment-error"', $content);
+        self::assertStringContainsString('data-live-list-region="comments-stat"', $content);
         self::assertStringContainsString('<title>', $content);
     }
 
@@ -117,7 +163,7 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
         $id = (int) Capsule::table('comments')->where('subject_type', 'downloads')->where('subject_id', $this->fileId)->value('id');
         self::assertGreaterThan(0, $id);
         self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
-        self::assertSame($this->url() . '#comment-' . $id, $response->headers->get('Location'));
+        self::assertSame($this->fileUrl() . '#comment-' . $id, $response->headers->get('Location'));
         self::assertSame(1, (int) Capsule::table('download__files')->where('id', $this->fileId)->value('comm_count'));
     }
 
@@ -127,9 +173,9 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
         $cookies = $this->actingAs($author);
 
         $response = $this->handleRequest($this->url(), 'POST', $this->withCsrfToken(['text' => '<p></p>']), cookies: $cookies);
-        self::assertSame($this->url() . '#comment-form', $response->headers->get('Location'));
+        self::assertSame($this->fileUrl() . '#comment-form', $response->headers->get('Location'));
 
-        $page = $this->page($this->handleRequest($this->url(), cookies: $cookies));
+        $page = $this->page($this->handleRequest($this->fileUrl(), cookies: $cookies));
         self::assertSame(d__('system', 'Enter the comment text'), trim((string) $page->querySelector('[data-live-list-region="comment-error"] .alert')?->textContent));
         self::assertSame(0, Capsule::table('comments')->where('subject_type', 'downloads')->count());
     }
@@ -142,7 +188,7 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
         $cookies = $this->actingAs(FunctionalUserFactory::create());
 
         $this->handleRequest($this->url(), 'POST', $this->withCsrfToken(['text' => '<p></p>', 'reply_to' => (string) $answered]), cookies: $cookies);
-        $form = $this->page($this->handleRequest($this->url(), cookies: $cookies))->querySelector('[data-comment-form]');
+        $form = $this->page($this->handleRequest($this->fileUrl(), cookies: $cookies))->querySelector('[data-comment-form]');
         self::assertSame((string) $answered, $form?->querySelector('[data-comment-reply-field]')?->getAttribute('value'));
         $label = $form->querySelector('[data-comment-reply-label]');
         self::assertFalse($label?->hasAttribute('hidden'));
@@ -150,7 +196,7 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
         self::assertSame('The first words', $label->querySelector('[data-comment-reply-excerpt]')?->textContent);
 
         $this->handleRequest($this->url(), 'POST', $this->withCsrfToken(['text' => '<p></p>', 'reply_to' => (string) $ofOtherFile]), cookies: $cookies);
-        $form = $this->page($this->handleRequest($this->url(), cookies: $cookies))->querySelector('[data-comment-form]');
+        $form = $this->page($this->handleRequest($this->fileUrl(), cookies: $cookies))->querySelector('[data-comment-form]');
         self::assertSame('', $form?->querySelector('[data-comment-reply-field]')?->getAttribute('value'), 'A comment of another discussion is not recalled.');
         self::assertTrue($form->querySelector('[data-comment-reply-label]')?->hasAttribute('hidden'));
     }
@@ -192,7 +238,7 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
         $response = $this->handleRequest($this->url() . '/comment/' . $ids[11], cookies: $this->actingAs($user));
 
         self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
-        self::assertSame($this->url() . '?page=2#comment-' . $ids[11], $response->headers->get('Location'));
+        self::assertSame($this->fileUrl() . '?page=2#comment-' . $ids[11], $response->headers->get('Location'));
     }
 
     public function testTheAuthorEditsForFiveMinutesAndNotAfter(): void
@@ -255,7 +301,7 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
 
         $response = $this->postForm($this->url() . '/delete', ['comment_id' => $id, 'confirmed' => '1', 'page' => '1'], $moderator);
 
-        self::assertSame($this->url() . '#comments', $response->headers->get('Location'));
+        self::assertSame($this->fileUrl() . '#comments', $response->headers->get('Location'));
         self::assertFalse(Capsule::table('comments')->where('id', $id)->exists());
         self::assertSame(0, (int) Capsule::table('download__files')->where('id', $this->fileId)->value('comm_count'));
     }
@@ -291,9 +337,16 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
         self::assertSame($comment, (int) Capsule::table('editor_uploads')->where('file_id', $stored['id'])->where('owner_type', 'comment')->value('owner_id'));
     }
 
+    /** The address of the discussion, where its forms are posted. */
     private function url(): string
     {
         return '/downloads/comments/' . $this->fileId;
+    }
+
+    /** The page of the file, which shows the discussion. */
+    private function fileUrl(): string
+    {
+        return (string) $this->container()->get(DownloadFilePathService::class)->getFileUrlById($this->fileId);
     }
 
     private function file(): int

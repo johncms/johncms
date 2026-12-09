@@ -12,6 +12,7 @@ use Johncms\Comments\CommentSubjectInterface;
 use Johncms\Modules\Downloads\Application\Services\CategoryNavService;
 use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
+use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 
 /**
@@ -20,6 +21,9 @@ use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
  * The discussion is there while the comments of the downloads are switched on, or for those who
  * see them anyway; a file awaiting moderation is discussed by the moderators only. The file has no
  * owner who manages its comments: only the moderator deletes and edits them.
+ *
+ * The discussion is shown on the page of the file, under it: the address of the discussion leads
+ * there, and the forms come back to it.
  */
 final readonly class DownloadsCommentSubject implements CommentSubjectInterface, CommentAudienceInterface
 {
@@ -52,6 +56,16 @@ final readonly class DownloadsCommentSubject implements CommentSubjectInterface,
             return null;
         }
 
+        return $this->forFile($file);
+    }
+
+    /** The discussion of a file the page has already read and shown; null while the visitor does not see the comments. */
+    public function forFile(DownloadFile $file): ?CommentSubjectDTO
+    {
+        if (! $this->commentsShown()) {
+            return null;
+        }
+
         $url = $this->paths->getFileUrl($file);
 
         return new CommentSubjectDTO(
@@ -65,6 +79,7 @@ final readonly class DownloadsCommentSubject implements CommentSubjectInterface,
                 ...$this->categoryNav->crumbsForFileDir((string) $file->dir),
                 ['name' => (string) $file->rus_name, 'url' => $url],
             ],
+            embeddedIn: $url,
         );
     }
 

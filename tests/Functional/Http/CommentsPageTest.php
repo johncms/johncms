@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Http;
 
+use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
@@ -46,7 +47,12 @@ final class CommentsPageTest extends FunctionalTestCase
             ['type' => 2, 'name' => 'file.zip', 'dir' => $directory, 'rus_name' => 'A file']
         );
 
-        $this->assertCommentsPageIsRendered('/downloads/comments/' . $fileId);
+        // The discussion of a file is shown under the file; its own address leads there.
+        $url = (string) $this->container()->get(DownloadFilePathService::class)->getFileUrlById($fileId);
+        $response = $this->handleRequest('/downloads/comments/' . $fileId);
+        self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
+        self::assertSame($url . '#comments', $response->headers->get('Location'));
+        $this->assertCommentsPageIsRendered($url);
     }
 
     public function testPhotoCommentsPage(): void

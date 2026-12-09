@@ -13,7 +13,8 @@
     @var message          string       Result of the last vote or change of the favorites.
     @var can_manage       bool         The visitor may edit and delete the file.
     @var can_move         bool         The visitor may move the file to another folder.
-    @var comments_enabled bool
+    @var discussion       array|null   The variables of the discussion (CommentDiscussionView), shown under the
+                                       file; null while the visitor does not see the comments.
 #}
 {% extends '@theme/layouts/default.twig' %}
 
@@ -107,13 +108,10 @@
                     </section>
                 {% endif %}
 
-                {% if comments_enabled %}
-                    <a class="site-dlf__comments site-dlf__after-side" href="/downloads/comments/{{ id }}">
-                        {% include '@theme/components/icon.twig' with {name: 'message-square', size: 15} only %}
-                        <span>{{ __('Comments') }}</span>
-                        <span class="site-downloads__count">{{ file.comm_count|format_number }}</span>
-                        {% include '@theme/components/icon.twig' with {name: 'chevron-right', size: 13} only %}
-                    </a>
+                {% if discussion %}
+                    <div class="site-dlf__discussion site-dlf__after-side">
+                        {% include '@theme/components/comments/discussion.twig' with discussion only %}
+                    </div>
                 {% endif %}
             </div>
 
@@ -163,6 +161,13 @@
                                 {% include '@theme/components/icon.twig' with {name: 'user', size: 12} only %}
                                 <dt>{{ __('Uploaded by') }}</dt>
                                 <dd><a href="/downloads/user-files/{{ file.upload_user.id }}/">{{ file.upload_user.name }}</a></dd>
+                            </div>
+                        {% endif %}
+                        {% if discussion %}
+                            <div class="site-dlf__stat">
+                                {% include '@theme/components/icon.twig' with {name: 'message-square', size: 12} only %}
+                                <dt>{{ __('Comments') }}</dt>
+                                <dd>{% include '@downloads/public/components/comments-stat.twig' with {count: discussion.total} only %}</dd>
                             </div>
                         {% endif %}
                     </dl>

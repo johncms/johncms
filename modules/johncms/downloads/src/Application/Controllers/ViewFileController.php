@@ -6,6 +6,9 @@ namespace Johncms\Modules\Downloads\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
+use Johncms\Comments\Application\CommentDiscussionView;
+use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Modules\Downloads\Application\Comments\DownloadsCommentSubject;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Application\Services\CategoryNavService;
@@ -23,6 +26,7 @@ use Johncms\NavChain;
 use Johncms\Utils\DateFormatterInterface;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -45,6 +49,10 @@ final readonly class ViewFileController
         private DownloadFilePathService $filePathService,
         private DownloadCategoryPathService $categoryPathService,
         private DateFormatterInterface $dateFormatter,
+        private DownloadsCommentSubject $commentSubject,
+        private CommentDiscussionView $discussion,
+        private PaginationGuard $paginationGuard,
+        private SiteBaseUrl $siteBaseUrl,
     ) {
     }
 
@@ -110,6 +118,25 @@ final readonly class ViewFileController
             redirect($this->filePathService->getFileUrl($file));
         }
 
+        // The discussion of the file is shown under it; its pages are those of this page.
+        $subject = $this->commentSubject->forFile($file);
+        $comments = $subject !== null ? $this->discussion->pagination($subject) : null;
+        $redirectUrl = $comments !== null ? $this->paginationGuard->redirectUrl($comments) : null;
+        if ($redirectUrl !== null) {
+            redirect($redirectUrl);
+        }
+
+        $pageTitle = $file->rus_name;
+        $page = $comments?->getCurrentPage() ?? 1;
+        $meta = new PageMeta($pageTitle . ' — ' . __('Downloads'), $page);
+        $fileUrl = $this->filePathService->getFileUrl($file);
+        $discussion = $subject !== null && $comments !== null ? $this->discussion->data($subject, $comments) + ['titled' => true] : null;
+
+        // The live list asks for a page of the discussion: the rest of the page is not built again.
+        if ($discussion !== null && $request->isXmlHttpRequest()) {
+            return new ViewResponse('@downloads/public/comments-live.twig', ['title' => $meta->title, 'discussion' => $discussion]);
+        }
+
         $vote = $this->voteUseCase->execute($id, false, true);
 
         $inBookmarks = $this->currentUser->isValid()
@@ -161,19 +188,16 @@ final readonly class ViewFileController
             );
         }
 
-        $pageTitle = $file->rus_name;
-        $meta = new PageMeta($pageTitle . ' — ' . __('Downloads'), 1);
-
-        $config = config('johncms');
-
         return new ViewResponse(
             '@downloads/public/view.twig',
             [
                 'title'            => $meta->title,
                 'page_title'       => $pageTitle,
                 'description'      => $meta->description,
+                // Each page of the discussion is a page of its own; any other query is not.
+                'canonical'        => $this->siteBaseUrl->resolve($request) . $fileUrl . ($page > 1 ? '?page=' . $page : ''),
                 'id'               => $id,
-                'file_url'         => $this->filePathService->getFileUrl($file),
+                'file_url'         => $fileUrl,
                 'file'             => $fileData,
                 'in_bookmarks'     => (bool) $inBookmarks,
                 'message'          => (string) $this->session->getFlash(self::MESSAGE),
@@ -188,7 +212,7 @@ final readonly class ViewFileController
                 ],
                 'can_manage'       => $this->accessChecker->allows(DownloadsPermissions::MODERATE),
                 'can_move'         => $this->accessChecker->allows(DownloadsPermissions::FILE_MOVE),
-                'comments_enabled' => ! empty($config['mod_down_comm']) || $this->accessChecker->allows(DownloadsPermissions::COMMENTS_ALWAYS_VIEW),
+                'discussion'       => $discussion,
             ]
         );
     }

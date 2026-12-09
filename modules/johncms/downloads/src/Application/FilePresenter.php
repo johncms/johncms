@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Comments\Application\CommentDiscussionView;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
@@ -83,7 +84,8 @@ final class FilePresenter
 
         $data['comments_url'] = '';
         if ($config['mod_down_comm'] || $this->accessChecker->allows(DownloadsPermissions::COMMENTS_ALWAYS_VIEW)) {
-            $data['comments_url'] = '/downloads/comments/' . $file->id;
+            // The discussion is under the file, on its page.
+            $data['comments_url'] = $data['detail_url'] . '#' . CommentDiscussionView::ANCHOR;
         }
 
         return $data;

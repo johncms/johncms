@@ -167,10 +167,6 @@
   &__file-name { overflow: hidden; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
   &__file-size { color: var(--fg-dim); font-family: var(--bs-font-monospace); font-size: .6875rem; }
 
-  &__comments { display: flex; align-items: center; gap: .625rem; padding: .875rem 1.125rem; border: 1px solid var(--border); border-radius: .625rem; background: var(--bg-inset); color: var(--fg); font-size: .875rem; text-decoration: none; transition: border-color .12s; }
-  &__comments:hover { border-color: var(--accent); color: var(--accent); }
-  &__comments > .site-icon:first-child { color: var(--accent); }
-  &__comments > .site-icon:last-child { margin-inline-start: auto; color: var(--fg-dim); }
 
   &__download { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: .75rem; align-items: center; padding: .875rem 1rem; border-radius: .75rem; background: var(--accent); color: var(--accent-ink); text-decoration: none; box-shadow: 0 4px 16px color-mix(in oklab, var(--accent) 30%, transparent); transition: filter .12s; }
   &__download:hover { color: var(--accent-ink); filter: brightness(1.05); }
