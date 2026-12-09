@@ -8,6 +8,9 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
@@ -35,10 +38,12 @@ final readonly class SectionController
         private LibrarySectionTreeReader $sectionTree,
         private LibrarySectionCards $sectionCards,
         private LibraryArticleCards $articleCards,
+        private SiteBaseUrl $siteBaseUrl,
+        private QueryStringBuilder $queryStringBuilder,
     ) {
     }
 
-    public function __invoke(string $categoryPath): ViewResponse
+    public function __invoke(Request $request, string $categoryPath): ViewResponse
     {
         $category = $this->categoryPathService->findCategoryByPath($categoryPath);
 
@@ -64,13 +69,13 @@ final readonly class SectionController
         $isAdmin = $this->accessChecker->allows(LibraryPermissions::MODERATE);
 
         if ($category->dir) {
-            return $this->renderSectionsList($category, $isAdmin);
+            return $this->renderSectionsList($request, $category, $isAdmin);
         }
 
-        return $this->renderBookList($category, $isAdmin);
+        return $this->renderBookList($request, $category, $isAdmin);
     }
 
-    private function renderSectionsList(LibraryCategory $category, bool $isAdmin): ViewResponse
+    private function renderSectionsList(Request $request, LibraryCategory $category, bool $isAdmin): ViewResponse
     {
         $id = $category->id;
         $tree = $this->sectionTree->read();
@@ -84,9 +89,11 @@ final readonly class SectionController
 
         $meta = new PageMeta($category->name . ' — ' . __('Library'), $pagination->getCurrentPage());
         $page = array_slice($children, $pagination->getOffset(), $pagination->getPerPage());
+        $canonical = $this->canonical($request, $this->categoryPathService->getCategoryUrl($category), $pagination->getCurrentPage());
 
         return new ViewResponse('@library/public/sections.twig', [
             'title'      => $meta->title,
+            'canonical'  => $canonical,
             'page_title' => $category->name,
             'summary'    => (string) $category->description,
             'stat'       => [
@@ -102,7 +109,7 @@ final readonly class SectionController
         ]);
     }
 
-    private function renderBookList(LibraryCategory $category, bool $isAdmin): ViewResponse
+    private function renderBookList(Request $request, LibraryCategory $category, bool $isAdmin): ViewResponse
     {
         $id = $category->id;
         $total = LibraryText::query()->where('cat_id', $id)->where('premod', 1)->count();
@@ -115,6 +122,7 @@ final readonly class SectionController
 
         $meta = new PageMeta($category->name . ' — ' . __('Library'), $pagination->getCurrentPage());
         $openToMembers = (int) $category->user_add > 0;
+        $canonical = $this->canonical($request, $this->categoryPathService->getCategoryUrl($category), $pagination->getCurrentPage());
 
         $articles = LibraryText::query()
             ->select(['id', 'cat_id', 'slug', 'name', 'time', 'uploader', 'uploader_id', 'count_views', 'comm_count', 'announce'])
@@ -127,6 +135,7 @@ final readonly class SectionController
 
         return new ViewResponse('@library/public/articles.twig', [
             'title'      => $meta->title,
+            'canonical'  => $canonical,
             'page_title' => $category->name,
             'summary'    => (string) $category->description,
             'total'      => $total,
@@ -140,5 +149,17 @@ final readonly class SectionController
             'pagination' => $pagination->hasPages() ? $pagination->render() : null,
             'message'    => $this->messages->pull(),
         ]);
+    }
+
+    private function canonical(Request $request, string $path, int $page): string
+    {
+        $canonical = $this->siteBaseUrl->resolve($request);
+        $canonical .= $this->queryStringBuilder->build(
+            path:        $path,
+            queryParams: [],
+            addParams:   $page > 1 ? ['page' => $page] : [],
+        );
+
+        return $canonical;
     }
 }

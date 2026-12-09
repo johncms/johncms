@@ -49,7 +49,7 @@ final readonly class SectionController
             redirect($redirect);
         }
 
-        $canonicalPath = $section?->url ?? '/news/';
+        $canonicalPath = $section->url ?? '/news/';
         $canonicalQuery = $pagination->getCurrentPage() > 1
             ? ['page' => $pagination->getCurrentPage()]
             : [];

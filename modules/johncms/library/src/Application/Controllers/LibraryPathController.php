@@ -22,7 +22,7 @@ final readonly class LibraryPathController
     public function __invoke(Request $request, string $libraryPath): ViewResponse
     {
         if ($this->categoryPathService->findCategoryByPath($libraryPath) !== null) {
-            return $this->sectionController->__invoke($libraryPath);
+            return $this->sectionController->__invoke($request, $libraryPath);
         }
 
         if ($this->articlePathService->parseArticlePath('/library/' . ltrim($libraryPath, '/')) !== null) {

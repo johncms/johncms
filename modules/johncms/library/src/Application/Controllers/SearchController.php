@@ -7,7 +7,9 @@ namespace Johncms\Modules\Library\Application\Controllers;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\QueryStringBuilder;
 use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\Services\Utils;
@@ -31,6 +33,8 @@ final readonly class SearchController
         private LibrarySectionTreeReader $sectionTree,
         private LibraryArticleCards $articleCards,
         private LibraryToolbar $toolbar,
+        private SiteBaseUrl $siteBaseUrl,
+        private QueryStringBuilder $queryStringBuilder,
     ) {
     }
 
@@ -48,12 +52,29 @@ final readonly class SearchController
             : '';
         $searched = $query !== '' && $error === '';
 
+        $canonicalQuery = [];
+        if ($searched) {
+            $canonicalQuery['search'] = $query;
+            if ($inTitle) {
+                $canonicalQuery['t'] = 1;
+            }
+        }
+
         $total = $searched ? $this->repository->searchCount($query, $inTitle) : 0;
         $pagination = $this->paginationFactory->create($total);
         $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
         if ($redirectUrl !== null) {
             redirect($redirectUrl);
         }
+        if ($searched && $pagination->getCurrentPage() > 1) {
+            $canonicalQuery['page'] = $pagination->getCurrentPage();
+        }
+        $canonical = $this->siteBaseUrl->resolve($request);
+        $canonical .= $this->queryStringBuilder->build(
+            path:        '/library/search',
+            queryParams: [],
+            addParams:   $canonicalQuery,
+        );
 
         $pageTitle = $searched ? __('Search results for: %s', $query) : __('Search');
         $meta = new PageMeta($pageTitle . ' — ' . __('Library'), $pagination->getCurrentPage());
@@ -71,6 +92,7 @@ final readonly class SearchController
             'title'       => $meta->title,
             'page_title'  => $pageTitle,
             'description' => $meta->description,
+            'canonical'   => $canonical,
             'query'       => $query,
             'in_titles'   => $inTitle,
             'searched'    => $searched,

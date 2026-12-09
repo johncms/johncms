@@ -7,7 +7,9 @@ namespace Johncms\Modules\Library\Application\Controllers;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\QueryStringBuilder;
 use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
 use Johncms\Modules\Library\Application\Services\Hashtags;
@@ -26,6 +28,8 @@ final readonly class TagsController
         private LibrarySectionTreeReader $sectionTree,
         private LibraryArticleCards $articleCards,
         private LibraryToolbar $toolbar,
+        private SiteBaseUrl $siteBaseUrl,
+        private QueryStringBuilder $queryStringBuilder,
     ) {
     }
 
@@ -60,6 +64,16 @@ final readonly class TagsController
 
         $pageTitle = __('Articles tagged: %s', $tag);
         $meta = new PageMeta($pageTitle . ' — ' . __('Library'), $pagination->getCurrentPage());
+        $canonicalQuery = ['tag' => $tag];
+        if ($pagination->getCurrentPage() > 1) {
+            $canonicalQuery['page'] = $pagination->getCurrentPage();
+        }
+        $canonical = $this->siteBaseUrl->resolve($request);
+        $canonical .= $this->queryStringBuilder->build(
+            path:        '/library/tags',
+            queryParams: [],
+            addParams:   $canonicalQuery,
+        );
 
         $ids = array_map('intval', array_slice($articleIds, $pagination->getOffset(), $pagination->getPerPage()));
         $articles = LibraryText::query()
@@ -73,6 +87,7 @@ final readonly class TagsController
             'title'       => $meta->title,
             'page_title'  => $pageTitle,
             'description' => $meta->description,
+            'canonical'   => $canonical,
             'tag'         => $tag,
             'total'       => $total,
             'articles'    => $this->articleCards->present($articles, $this->sectionTree->read()),
