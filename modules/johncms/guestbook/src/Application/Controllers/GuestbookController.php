@@ -10,6 +10,8 @@ use Johncms\EditorUploads\EditorUploadBindException;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Mentions\Exceptions\MentionLimitException;
 use Johncms\Mentions\MentionGuard;
 use Johncms\Modules\Guestbook\Application\Access\GuestbookAccess;
@@ -41,6 +43,8 @@ final readonly class GuestbookController
         private PaginationGuard $paginationGuard,
         private ValidatorInterface $validator,
         private MentionGuard $mentionGuard,
+        private SiteBaseUrl $siteBaseUrl,
+        private QueryStringBuilder $queryStringBuilder,
     ) {
     }
 
@@ -105,6 +109,13 @@ final readonly class GuestbookController
 
         $meta = new PageMeta($pageTitle, $pagination->getCurrentPage());
 
+        $canonical = $this->siteBaseUrl->resolve($request);
+        $canonical .= $this->queryStringBuilder->build(
+            path:        $baseUrl,
+            queryParams: [],
+            addParams:   $pagination->getCurrentPage() > 1 ? ['page' => $pagination->getCurrentPage()] : [],
+        );
+
         $posts = $this->guestbookEntries->getPage($adminClub, $pagination->getPerPage(), $pagination->getOffset());
         $showCaptcha = $this->access->canWrite() && ! $this->currentUser->isValid();
         $message = $this->session->getFlash($baseUrl . 'message');
@@ -116,29 +127,30 @@ final readonly class GuestbookController
         return new ViewResponse(
             $request->isXmlHttpRequest() ? '@guestbook/public/live.twig' : '@guestbook/public/index.twig',
             [
-                'title'            => $meta->title,
-                'page_title'       => $pageTitle,
-                'description'      => $meta->description,
-                'posts'            => $posts,
-                'messages_total'   => $pagination->getTotal(),
-                'summary'          => $adminClub
+                'title'           => $meta->title,
+                'page_title'      => $pageTitle,
+                'description'     => $meta->description,
+                'canonical'       => $canonical,
+                'posts'           => $posts,
+                'messages_total'  => $pagination->getTotal(),
+                'summary'         => $adminClub
                     ? __('Project team chat. Discuss work-related matters here.')
                     : __('Public project chat. Be kind to each other and avoid flooding.'),
-                'form_action'      => $baseUrl . ($pagination->getCurrentPage() > 1 ? '?page=' . $pagination->getCurrentPage() : ''),
-                'clear_action'     => $baseUrl . 'clean',
-                'pagination'       => $pagination->hasPages() ? $pagination->render(withRange: true) : null,
-                'can_write'        => $this->access->canWrite(),
-                'can_clear'        => $this->access->canClear(),
-                'errors'           => $errors,
-                'form_data'        => $this->form->getFormData($request),
+                'form_action'     => $baseUrl . ($pagination->getCurrentPage() > 1 ? '?page=' . $pagination->getCurrentPage() : ''),
+                'clear_action'    => $baseUrl . 'clean',
+                'pagination'      => $pagination->hasPages() ? $pagination->render(withRange: true) : null,
+                'can_write'       => $this->access->canWrite(),
+                'can_clear'       => $this->access->canClear(),
+                'errors'          => $errors,
+                'form_data'       => $this->form->getFormData($request),
                 // A form sent back with an error still answers the entry it answered.
-                'answered'         => $request->getMethod() === 'POST'
+                'answered'        => $request->getMethod() === 'POST'
                     ? $this->guestbookEntries->findAnswered($adminClub, $request->bodyInt('reply_to'))
                     : null,
-                'captcha'          => $challenge,
-                'message'          => $message,
-                'added'            => $this->session->getFlash($baseUrl . 'guestbook_added'),
-                'refresh_captcha'  => $refreshCaptcha && ($challenge === null || $challenge->provider === 'image'),
+                'captcha'         => $challenge,
+                'message'         => $message,
+                'added'           => $this->session->getFlash($baseUrl . 'guestbook_added'),
+                'refresh_captcha' => $refreshCaptcha && ($challenge === null || $challenge->provider === 'image'),
             ]
         );
     }
