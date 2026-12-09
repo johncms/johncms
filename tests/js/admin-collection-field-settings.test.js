@@ -170,7 +170,7 @@ async function load(settings = {}) {
         ...settings,
     });
     await import('../../themes/default/src/admin/js/collection-repeated-values.ts');
-    await import('../../themes/default/src/admin/js/collection-field-settings.js');
+    await import('../../themes/default/src/admin/js/collection-field-settings.ts');
     await settle();
 }
 
@@ -1233,7 +1233,7 @@ describe('the default of an HTML field', () => {
 
         await switchType('html');
 
-        expect(console.error).toHaveBeenCalledWith('Could not update default editors.', expect.any(TypeError));
+        expect(console.error).toHaveBeenCalledWith('Could not update default editors.', expect.any(Error));
     });
 });
 
