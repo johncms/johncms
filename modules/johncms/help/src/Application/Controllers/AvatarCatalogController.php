@@ -13,9 +13,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Help\Application\Controllers;
 
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\View\ViewResponse;
-use Johncms\Modules\Help\Application\HelpCanonicalPath;
 use Johncms\Modules\Help\Application\UseCases\GetAvatarsUseCase;
 use Johncms\NavChain;
 
@@ -24,8 +23,7 @@ final readonly class AvatarCatalogController
     public function __construct(
         private NavChain $navChain,
         private GetAvatarsUseCase $avatars,
-        private HelpCanonicalPath $canonicalPath,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -42,7 +40,7 @@ final readonly class AvatarCatalogController
             '@help/public/catalog.twig',
             [
                 'title'      => $title,
-                'canonical'  => $this->siteBaseUrl->resolve($request) . $this->canonicalPath->forPage('/help/avatars/'),
+                'canonical'  => $this->canonicalUrls->build($request, '/help/avatars/'),
                 'page_title' => $title,
                 'kind'       => 'avatars',
                 'sets'       => $sets,

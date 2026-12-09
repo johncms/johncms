@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Community\Application\Controllers;
 
+use Johncms\Http\Request;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Community\Application\UseCases\ViewIndexUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -15,10 +17,11 @@ final readonly class CommunityIndexController
         private NavChain $navChain,
         private ModuleRegistry $modules,
         private ViewIndexUseCase $viewIndexUseCase,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
-    public function __invoke(): ViewResponse
+    public function __invoke(Request $request): ViewResponse
     {
         $title = __('Users');
         $this->navChain->add($title, '/community/');
@@ -30,6 +33,7 @@ final readonly class CommunityIndexController
             '@community/public/index.twig',
             [
                 'title'      => $result->title,
+                'canonical'  => $this->canonicalUrls->build($request, '/community/'),
                 'page_title' => $result->pageTitle,
                 'show_online' => isset($this->modules->enabled()['johncms/online']),
                 'counters'   => [

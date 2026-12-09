@@ -15,10 +15,9 @@ namespace Johncms\Modules\Help\Application\Controllers;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Help\Application\UseCases\GetAvatarsUseCase;
 use Johncms\Http\View\ViewResponse;
-use Johncms\Modules\Help\Application\HelpCanonicalPath;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -29,8 +28,7 @@ final readonly class AvatarListController
         private GetAvatarsUseCase $avatars,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private HelpCanonicalPath $canonicalPath,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -67,7 +65,8 @@ final readonly class AvatarListController
             '@help/public/avatar-list.twig',
             [
                 'title'      => $title,
-                'canonical'  => $this->siteBaseUrl->resolve($request) . $this->canonicalPath->forPage(
+                'canonical'  => $this->canonicalUrls->buildPaginated(
+                    $request,
                     '/help/avatars/' . rawurlencode($id) . '/',
                     $pagination->getCurrentPage(),
                 ),

@@ -13,9 +13,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Help\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
-use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\View\ViewResponse;
-use Johncms\Modules\Help\Application\HelpCanonicalPath;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Symfony\Component\HttpFoundation\Response;
@@ -25,8 +24,7 @@ final readonly class SetAvatarController
     public function __construct(
         private NavChain $navChain,
         private CurrentUser $currentUser,
-        private HelpCanonicalPath $canonicalPath,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -99,7 +97,7 @@ final readonly class SetAvatarController
             '@help/public/confirm.twig',
             [
                 'title'           => $pageTitle,
-                'canonical'       => $this->siteBaseUrl->resolve($request) . $this->canonicalPath->forPage('/help/avatars/' . rawurlencode($id) . '/set/' . $avatar . '/'),
+                'canonical'       => $this->canonicalUrls->build($request, '/help/avatars/' . rawurlencode($id) . '/set/' . $avatar . '/'),
                 'page_title'      => $pageTitle,
                 'form_action'     => '/help/avatars/' . $id . '/set/' . $avatar . '/',
                 'message'         => __('Are you sure you want to set yourself this avatar?'),

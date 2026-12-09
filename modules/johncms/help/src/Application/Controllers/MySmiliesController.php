@@ -14,12 +14,11 @@ namespace Johncms\Modules\Help\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Help\Application\UseCases\GetMySmiliesUseCase;
-use Johncms\Modules\Help\Application\HelpCanonicalPath;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\Response;
@@ -32,8 +31,7 @@ final readonly class MySmiliesController
         private GetMySmiliesUseCase $mySmilies,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private HelpCanonicalPath $canonicalPath,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -72,7 +70,7 @@ final readonly class MySmiliesController
             '@help/public/my-smilies-list.twig',
             [
                 'title'       => $meta->title,
-                'canonical'   => $this->siteBaseUrl->resolve($request) . $this->canonicalPath->forPage('/help/smilies/my/', $pagination->getCurrentPage()),
+                'canonical'   => $this->canonicalUrls->buildPaginated($request, '/help/smilies/my/', $pagination->getCurrentPage()),
                 'page_title'  => $title,
                 'description' => $meta->description,
                 'items'       => $this->mySmilies->getPage($pagination->getPerPage(), $pagination->getOffset()),

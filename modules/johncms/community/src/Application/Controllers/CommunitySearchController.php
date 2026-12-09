@@ -7,6 +7,7 @@ namespace Johncms\Modules\Community\Application\Controllers;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Community\Application\UseCases\ViewSearchUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -21,6 +22,7 @@ final readonly class CommunitySearchController
         private ViewSearchUseCase $viewSearchUseCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -50,11 +52,18 @@ final readonly class CommunitySearchController
             : [];
 
         $meta = new PageMeta($pageTitle, $pagination->getCurrentPage());
+        $canonicalQuery = $hasSearch ? ['search' => $search] : [];
 
         return new ViewResponse(
             '@community/public/search.twig',
             [
                 'title'        => $meta->title,
+                'canonical'    => $this->canonicalUrls->buildPaginated(
+                    $request,
+                    '/community/search/',
+                    $pagination->getCurrentPage(),
+                    $canonicalQuery,
+                ),
                 'page_title'   => $pageTitle,
                 'description'  => $meta->description,
                 'search_query' => $search,

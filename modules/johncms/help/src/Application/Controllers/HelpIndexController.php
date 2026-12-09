@@ -13,8 +13,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Help\Application\Controllers;
 
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
-use Johncms\Modules\Help\Application\HelpCanonicalPath;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Help\Application\HelpLegacyRedirectHandler;
 use Johncms\Modules\Help\Application\UseCases\GetAvatarsUseCase;
 use Johncms\Modules\Help\Application\UseCases\GetUserSmiliesUseCase;
@@ -28,8 +27,7 @@ final readonly class HelpIndexController
         private HelpLegacyRedirectHandler $legacyRedirectHandler,
         private GetAvatarsUseCase $avatars,
         private GetUserSmiliesUseCase $smilies,
-        private HelpCanonicalPath $canonicalPath,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -48,7 +46,7 @@ final readonly class HelpIndexController
             '@help/public/index.twig',
             [
                 'title'      => $title,
-                'canonical'  => $this->siteBaseUrl->resolve($request) . $this->canonicalPath->forPage('/help/'),
+                'canonical'  => $this->canonicalUrls->build($request, '/help/'),
                 'page_title' => $title,
                 'sections'   => [
                     [

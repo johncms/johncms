@@ -17,8 +17,7 @@ use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
-use Johncms\Modules\Help\Application\HelpCanonicalPath;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Help\Application\UseCases\GetUserSmiliesUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -32,8 +31,7 @@ final readonly class UserSmiliesController
         private GetUserSmiliesUseCase $userSmilies,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private HelpCanonicalPath $canonicalPath,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -73,7 +71,8 @@ final readonly class UserSmiliesController
             'title'       => $meta->title,
             'page_title'  => $title,
             'description' => $meta->description,
-            'canonical'   => $this->siteBaseUrl->resolve($request) . $this->canonicalPath->forPage(
+            'canonical'   => $this->canonicalUrls->buildPaginated(
+                $request,
                 '/help/smilies/' . rawurlencode($cat) . '/',
                 $pagination->getCurrentPage(),
             ),

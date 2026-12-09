@@ -13,17 +13,15 @@ declare(strict_types=1);
 namespace Johncms\Modules\Help\Application\Controllers;
 
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\View\ViewResponse;
-use Johncms\Modules\Help\Application\HelpCanonicalPath;
 use Johncms\NavChain;
 
 final readonly class ForumRulesController
 {
     public function __construct(
         private NavChain $navChain,
-        private HelpCanonicalPath $canonicalPath,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -38,7 +36,7 @@ final readonly class ForumRulesController
             '@help/public/forum-rules.twig',
             [
                 'title'      => $title,
-                'canonical'  => $this->siteBaseUrl->resolve($request) . $this->canonicalPath->forPage('/help/forum/'),
+                'canonical'  => $this->canonicalUrls->build($request, '/help/forum/'),
                 'page_title' => $title,
             ]
         );

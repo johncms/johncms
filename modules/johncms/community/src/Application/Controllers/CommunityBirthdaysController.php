@@ -7,6 +7,8 @@ namespace Johncms\Modules\Community\Application\Controllers;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Request;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Community\Application\UseCases\ViewBirthdaysUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -20,10 +22,11 @@ final readonly class CommunityBirthdaysController
         private ViewBirthdaysUseCase $viewBirthdaysUseCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
-    public function __invoke(): ViewResponse
+    public function __invoke(Request $request): ViewResponse
     {
         $communityTitle = __('Community');
         $this->navChain->add($communityTitle, '/community/');
@@ -50,6 +53,7 @@ final readonly class CommunityBirthdaysController
             '@community/public/users.twig',
             [
                 'pagination'  => $pagination->hasPages() ? $pagination->render() : null,
+                'canonical'   => $this->canonicalUrls->buildPaginated($request, '/community/birthdays/', $pagination->getCurrentPage()),
                 'title'       => $meta->title,
                 'page_title'  => $pageTitle,
                 'description' => $meta->description,

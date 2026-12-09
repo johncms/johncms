@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Community\Application\Controllers;
 
 use Johncms\Modules\Community\Application\UseCases\ViewTopUseCase;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
 use Johncms\Modules\Community\Application\Services\CommunityUserRows;
@@ -16,6 +17,7 @@ final readonly class CommunityTopController
         private NavChain $navChain,
         private CommunityUserRows $userRows,
         private ViewTopUseCase $viewTopUseCase,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -30,11 +32,13 @@ final readonly class CommunityTopController
         $result = $this->viewTopUseCase->execute($mod);
 
         $this->navChain->add($result->pageTitle);
+        $canonicalPath = '/community/top/' . ($result->activeTab === 'forum' ? '' : $result->activeTab . '/');
 
         return new ViewResponse(
             '@community/public/top.twig',
             [
                 'title'      => $result->title,
+                'canonical'  => $this->canonicalUrls->build($request, $canonicalPath),
                 'page_title' => $result->pageTitle,
                 'total'      => $result->total,
                 'active_tab' => $result->activeTab,

@@ -1,0 +1,67 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Tests\Unit\Http;
+
+use Johncms\Config\ConfigRepository;
+use Johncms\Http\CanonicalUrlBuilder;
+use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
+use PHPUnit\Framework\TestCase;
+
+final class CanonicalUrlBuilderTest extends TestCase
+{
+    private CanonicalUrlBuilder $builder;
+
+    protected function setUp(): void
+    {
+        ConfigRepository::init(['johncms' => ['homeurl' => 'https://example.com/']]);
+        $this->builder = new CanonicalUrlBuilder(new SiteBaseUrl(), new QueryStringBuilder());
+    }
+
+    public function testBuildUsesTheAbsoluteSiteAddressAndExplicitFilters(): void
+    {
+        $request = Request::create('http://internal/community/search?utm_source=newsletter');
+
+        self::assertSame(
+            'https://example.com/community/search/?search=Ada+Lovelace&sort=recent',
+            $this->builder->build(
+                $request,
+                '/community/search/',
+                ['search' => 'Ada Lovelace', 'sort' => 'recent'],
+            ),
+        );
+    }
+
+    public function testFirstPageOmitsPageAndDoesNotCopyRequestQueryParameters(): void
+    {
+        $request = Request::create('https://example.com/help/avatars/animals/?page=8&utm_source=newsletter');
+
+        self::assertSame(
+            'https://example.com/help/avatars/animals/',
+            $this->builder->buildPaginated(
+                $request,
+                '/help/avatars/animals/',
+                1,
+                ['page' => 8],
+            ),
+        );
+    }
+
+    public function testLaterPageKeepsFiltersAndUsesTheCurrentPage(): void
+    {
+        $request = Request::create('https://example.com/community/search?page=3');
+
+        self::assertSame(
+            'https://example.com/community/search/?search=Ada+Lovelace&page=3',
+            $this->builder->buildPaginated(
+                $request,
+                '/community/search/',
+                3,
+                ['search' => 'Ada Lovelace', 'page' => 2],
+            ),
+        );
+    }
+}

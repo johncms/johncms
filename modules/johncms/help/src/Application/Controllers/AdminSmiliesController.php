@@ -18,9 +18,8 @@ use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
-use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\View\ViewResponse;
-use Johncms\Modules\Help\Application\HelpCanonicalPath;
 use Johncms\Modules\Help\Application\UseCases\GetAdminSmiliesUseCase;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\Response;
@@ -33,8 +32,7 @@ final readonly class AdminSmiliesController
         private GetAdminSmiliesUseCase $adminSmilies,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private HelpCanonicalPath $canonicalPath,
-        private SiteBaseUrl $siteBaseUrl,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -71,7 +69,7 @@ final readonly class AdminSmiliesController
             '@help/public/smilies-list.twig',
             [
                 'title'                => $meta->title,
-                'canonical'            => $this->siteBaseUrl->resolve($request) . $this->canonicalPath->forPage('/help/smilies/admin/', $pagination->getCurrentPage()),
+                'canonical'            => $this->canonicalUrls->buildPaginated($request, '/help/smilies/admin/', $pagination->getCurrentPage()),
                 'page_title'           => $title,
                 'description'          => $meta->description,
                 'items'                => $this->adminSmilies->getPage($pagination->getPerPage(), $pagination->getOffset()),
