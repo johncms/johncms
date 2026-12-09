@@ -65,3 +65,28 @@ Object.defineProperty(HTMLSelectElement.prototype, 'selectedOptions', {
         return [...this.options].filter(option => option.selected);
     },
 });
+
+// An option parsed as selected: happy-dom chooses the option at the index of the count of the selected
+// ones instead of the last of them, and keeps no index for a single one, so a select written with a
+// selected option shows another. The last option selected is the one chosen, as a browser does.
+const updateSelectedness = HTMLSelectElement.prototype[PropertySymbol.updateSelectedness];
+HTMLSelectElement.prototype[PropertySymbol.updateSelectedness] = function (selectedOption) {
+    if (selectedOption || this.hasAttribute('multiple')) return updateSelectedness.call(this, selectedOption);
+    const selected = [...this.querySelectorAll('option')].filter(option => option[PropertySymbol.selectedness]);
+
+    return updateSelectedness.call(this, selected.at(-1));
+};
+
+// A field in a disabled fieldset is disabled too, unless it is in the first legend of that fieldset;
+// happy-dom matches ":disabled" only by the field's own attribute.
+const matches = Element.prototype.matches;
+Element.prototype.matches = function (selectors) {
+    if (selectors !== ':disabled' || matches.call(this, selectors)) return matches.call(this, selectors);
+    if (!matches.call(this, 'button, input, select, textarea')) return false;
+    for (let fieldset = this.parentElement?.closest('fieldset[disabled]'); fieldset; fieldset = fieldset.parentElement?.closest('fieldset[disabled]')) {
+        const legend = fieldset.querySelector(':scope > legend');
+        if (!legend?.contains(this)) return true;
+    }
+
+    return false;
+};
