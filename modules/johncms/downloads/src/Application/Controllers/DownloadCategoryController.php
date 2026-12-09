@@ -10,6 +10,8 @@ use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Application\Services\CatalogPresenter;
 use Johncms\Modules\Downloads\Application\Services\DownloadCategoryPathService;
@@ -29,6 +31,8 @@ final readonly class DownloadCategoryController
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private DownloadsAccess $downloadsAccess,
+        private SiteBaseUrl $siteBaseUrl,
+        private QueryStringBuilder $queryStringBuilder,
     ) {
     }
 
@@ -56,6 +60,22 @@ final readonly class DownloadCategoryController
         $sort = $this->catalog->sort($request->query->getString('sort'), $request->query->getString('order'));
         $meta = new PageMeta($title, $pagination->getCurrentPage());
         $config = config('johncms');
+        $canonicalQuery = [];
+        if ($sort['field'] !== 'time') {
+            $canonicalQuery['sort'] = $sort['field'];
+        }
+        if ($sort['order'] !== 'desc') {
+            $canonicalQuery['order'] = $sort['order'];
+        }
+        if ($pagination->getCurrentPage() > 1) {
+            $canonicalQuery['page'] = $pagination->getCurrentPage();
+        }
+        $canonical = $this->siteBaseUrl->resolve($request);
+        $canonical .= $this->queryStringBuilder->build(
+            path:        $categoryUrl,
+            queryParams: [],
+            addParams:   $canonicalQuery,
+        );
         $totalNew = DownloadFile::query()
             ->where('type', 2)
             ->where('time', '>', time() - FilePresenter::NEW_FILE_PERIOD)
@@ -63,26 +83,27 @@ final readonly class DownloadCategoryController
             ->count();
 
         return new ViewResponse('@downloads/public/index.twig', [
-            'title'       => $meta->title,
-            'page_title'  => $title,
-            'description' => $meta->description,
-            'id'          => $category->id,
-            'summary'     => (string) $category->desc,
-            'stat'        => [
+            'title'        => $meta->title,
+            'page_title'   => $title,
+            'description'  => $meta->description,
+            'canonical'    => $canonical,
+            'id'           => $category->id,
+            'summary'      => (string) $category->desc,
+            'stat'         => [
                 'sections' => count($categories),
                 'files'    => $totalFiles,
             ],
             'files_inside' => DownloadFile::query()->where('refid', $category->id)->count(),
-            'total_new'   => $totalNew,
-            'new_url'     => '/downloads/new/?id=' . $category->id,
-            'categories'  => $categories,
-            'files'       => $totalFiles > 0 ? $this->catalog->files($category->id, $sort, $pagination->getOffset(), $pagination->getPerPage()) : [],
-            'total_files' => $totalFiles,
-            'sort'        => $totalFiles > 1 ? $this->catalog->sortLinks($categoryUrl, $sort) : null,
-            'pagination'  => $pagination->hasPages() ? $pagination->render(withRange: true) : null,
-            'can_upload'  => $this->downloadsAccess->mayUpload($category),
-            'can_manage'  => $this->accessChecker->allows(DownloadsPermissions::MODERATE),
-            'can_review'  => ! empty($config['mod_down_comm']) || $this->accessChecker->allows(DownloadsPermissions::COMMENTS_ALWAYS_VIEW),
+            'total_new'    => $totalNew,
+            'new_url'      => '/downloads/new/?id=' . $category->id,
+            'categories'   => $categories,
+            'files'        => $totalFiles > 0 ? $this->catalog->files($category->id, $sort, $pagination->getOffset(), $pagination->getPerPage()) : [],
+            'total_files'  => $totalFiles,
+            'sort'         => $totalFiles > 1 ? $this->catalog->sortLinks($categoryUrl, $sort) : null,
+            'pagination'   => $pagination->hasPages() ? $pagination->render(withRange: true) : null,
+            'can_upload'   => $this->downloadsAccess->mayUpload($category),
+            'can_manage'   => $this->accessChecker->allows(DownloadsPermissions::MODERATE),
+            'can_review'   => ! empty($config['mod_down_comm']) || $this->accessChecker->allows(DownloadsPermissions::COMMENTS_ALWAYS_VIEW),
         ]);
     }
 

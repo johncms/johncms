@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Application\UseCases\ViewTopFilesUseCase;
@@ -19,10 +21,11 @@ final readonly class TopFilesController
         private NavChain $navChain,
         private ViewTopFilesUseCase $useCase,
         private FilePresenter $filePresenter,
+        private SiteBaseUrl $siteBaseUrl,
     ) {
     }
 
-    public function __invoke(string $sort = 'popular'): ViewResponse
+    public function __invoke(Request $request, string $sort = 'popular'): ViewResponse
     {
         $downloadSort = $sort === 'popular' ? DownloadTopSort::Popular : DownloadTopSort::fromSlug($sort);
         $config = config('johncms');
@@ -44,6 +47,9 @@ final readonly class TopFilesController
 
         $this->navChain->add(__('Downloads'), '/downloads/');
         $this->navChain->add($pageTitle);
+        $canonicalPath = $downloadSort->slug() === 'popular'
+            ? '/downloads/top/'
+            : '/downloads/top/' . $downloadSort->slug() . '/';
 
         return new ViewResponse(
             '@downloads/public/top-files.twig',
@@ -51,6 +57,7 @@ final readonly class TopFilesController
                 'title'       => $pageTitle . ' — ' . __('Downloads'),
                 'page_title'  => $pageTitle,
                 'description' => $pageTitle . ' — ' . __('Downloads'),
+                'canonical'   => $this->siteBaseUrl->resolve($request) . $canonicalPath,
                 'files'       => $files,
                 'buttons'     => $result->buttons,
             ]

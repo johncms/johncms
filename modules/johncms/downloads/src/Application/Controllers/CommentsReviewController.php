@@ -9,6 +9,9 @@ use Johncms\Comments\Application\CommentsService;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\Comments\DownloadsCommentSubject;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
@@ -28,10 +31,12 @@ final readonly class CommentsReviewController
         private CommentsService $comments,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private SiteBaseUrl $siteBaseUrl,
+        private QueryStringBuilder $queryStringBuilder,
     ) {
     }
 
-    public function __invoke(): ViewResponse|RedirectResponse
+    public function __invoke(Request $request): ViewResponse | RedirectResponse
     {
         if (! config('johncms.mod_down_comm') && ! $this->accessChecker->allows(DownloadsPermissions::COMMENTS_ALWAYS_VIEW)) {
             return new ViewResponse(
@@ -57,6 +62,15 @@ final readonly class CommentsReviewController
         $this->navChain->add(__('Downloads'), '/downloads/');
         $this->navChain->add($pageTitle);
         $meta = new PageMeta($pageTitle . ' — ' . __('Downloads'), $pagination->getCurrentPage());
+        $canonicalQuery = $pagination->getCurrentPage() > 1
+            ? ['page' => $pagination->getCurrentPage()]
+            : [];
+        $canonical = $this->siteBaseUrl->resolve($request);
+        $canonical .= $this->queryStringBuilder->build(
+            path:        '/downloads/comments-review/',
+            queryParams: [],
+            addParams:   $canonicalQuery,
+        );
 
         return new ViewResponse(
             '@downloads/public/comments-review.twig',
@@ -64,6 +78,7 @@ final readonly class CommentsReviewController
                 'title'       => $meta->title,
                 'page_title'  => $pageTitle,
                 'description' => $meta->description,
+                'canonical'   => $canonical,
                 'items'       => $this->comments->latest(
                     DownloadsCommentSubject::TYPE,
                     $pagination->getPerPage(),

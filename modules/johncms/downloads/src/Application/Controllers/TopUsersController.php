@@ -7,6 +7,9 @@ namespace Johncms\Modules\Downloads\Application\Controllers;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Modules\Downloads\Application\UseCases\ViewTopUsersUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -20,10 +23,12 @@ final readonly class TopUsersController
         private ViewTopUsersUseCase $useCase,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private SiteBaseUrl $siteBaseUrl,
+        private QueryStringBuilder $queryStringBuilder,
     ) {
     }
 
-    public function __invoke(): ViewResponse
+    public function __invoke(Request $request): ViewResponse
     {
         $pagination = $this->paginationFactory->create($this->useCase->count());
 
@@ -58,6 +63,15 @@ final readonly class TopUsersController
         $this->navChain->add($pageTitle);
 
         $meta = new PageMeta($documentTitle, $pagination->getCurrentPage());
+        $canonicalQuery = $pagination->getCurrentPage() > 1
+            ? ['page' => $pagination->getCurrentPage()]
+            : [];
+        $canonical = $this->siteBaseUrl->resolve($request);
+        $canonical .= $this->queryStringBuilder->build(
+            path:        '/downloads/top-users/',
+            queryParams: [],
+            addParams:   $canonicalQuery,
+        );
 
         return new ViewResponse(
             '@downloads/public/top-users.twig',
@@ -65,6 +79,7 @@ final readonly class TopUsersController
                 'title'       => $meta->title,
                 'page_title'  => $pageTitle,
                 'description' => $meta->description,
+                'canonical'   => $canonical,
                 'users'       => $users,
                 'total'       => $pagination->getTotal(),
                 'pagination'  => $pagination->hasPages() ? $pagination->render(withRange: true) : null,

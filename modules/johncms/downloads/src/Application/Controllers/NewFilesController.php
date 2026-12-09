@@ -8,6 +8,8 @@ use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Modules\Downloads\Application\Exceptions\DownloadNotFoundException;
 use Johncms\Modules\Downloads\Application\Services\DownloadCategoryPathService;
 use Johncms\Modules\Downloads\Application\UseCases\ViewNewFilesUseCase;
@@ -26,6 +28,8 @@ final readonly class NewFilesController
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private DownloadCategoryPathService $categoryPathService,
+        private SiteBaseUrl $siteBaseUrl,
+        private QueryStringBuilder $queryStringBuilder,
     ) {
     }
 
@@ -68,6 +72,19 @@ final readonly class NewFilesController
         $documentTitle = $pageTitle . ' — ' . __('Downloads');
 
         $meta = new PageMeta($documentTitle, $pagination->getCurrentPage());
+        $canonicalQuery = [];
+        if ($categoryId > 0) {
+            $canonicalQuery['id'] = $categoryId;
+        }
+        if ($pagination->getCurrentPage() > 1) {
+            $canonicalQuery['page'] = $pagination->getCurrentPage();
+        }
+        $canonical = $this->siteBaseUrl->resolve($request);
+        $canonical .= $this->queryStringBuilder->build(
+            path:        '/downloads/new/',
+            queryParams: [],
+            addParams:   $canonicalQuery,
+        );
 
         return new ViewResponse(
             '@downloads/public/new-files.twig',
@@ -75,6 +92,7 @@ final readonly class NewFilesController
                 'title'       => $meta->title,
                 'page_title'  => $pageTitle,
                 'description' => $meta->description,
+                'canonical'   => $canonical,
                 'pagination'  => $pagination->hasPages() ? $pagination->render(withRange: true) : null,
                 'files'       => $files,
                 'total'       => $pagination->getTotal(),

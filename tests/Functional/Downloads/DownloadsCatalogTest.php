@@ -73,6 +73,36 @@ final class DownloadsCatalogTest extends FunctionalTestCase
         self::assertSame('/downloads/docs/?sort=name&order=asc#downloads-files', $page->querySelector('.site-downloads__order')?->getAttribute('href'));
     }
 
+    public function testCatalogCanonicalKeepsNormalizedSortingAndPage(): void
+    {
+        $category = Fixture::insert('download__category', ['name' => 'docs', 'slug' => 'docs', 'dir' => $this->directory . '/docs', 'rus_name' => 'Documents', 'total' => 11]);
+        for ($index = 1; $index <= 11; $index++) {
+            Fixture::insert('download__files', [
+                'type'     => 2,
+                'refid'    => $category,
+                'name'     => sprintf('file-%02d.zip', $index),
+                'dir'      => $this->directory . '/docs',
+                'rus_name' => sprintf('File %02d', $index),
+                'time'     => $index,
+            ]);
+        }
+
+        $root = $this->page('/downloads/?utm_source=campaign');
+        self::assertStringEndsWith('/downloads/', (string) $root->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+
+        $firstPage = $this->page('/downloads/docs/?sort=name&order=asc&utm_source=campaign');
+        self::assertStringEndsWith('/downloads/docs/?sort=name&order=asc', (string) $firstPage->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+
+        $secondPage = $this->page('/downloads/docs/?sort=name&order=asc&page=2&utm_source=campaign');
+        self::assertStringEndsWith('/downloads/docs/?sort=name&order=asc&page=2', (string) $secondPage->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+
+        $pageOne = $this->handleRequest('/downloads/docs/?sort=name&order=asc&page=1&utm_source=campaign');
+        self::assertSame('/downloads/docs/?sort=name&order=asc&utm_source=campaign#downloads-files', $pageOne->headers->get('Location'));
+
+        $legacy = $this->handleRequest('/downloads?id=' . $category . '&sort=name&order=asc&page=2');
+        self::assertSame('/downloads/docs/?sort=name&order=asc&page=2', $legacy->headers->get('Location'));
+    }
+
     public function testTheHeadingOfACategoryCountsItsOwnFiles(): void
     {
         $docs = Fixture::insert('download__category', ['name' => 'docs', 'slug' => 'docs', 'dir' => $this->directory . '/docs', 'rus_name' => 'Documents', 'total' => 3]);

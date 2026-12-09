@@ -27,12 +27,21 @@ final class DownloadLegacyRedirectResolver
         }
 
         $url = $this->categoryPathService->getCategoryUrl($category);
+        $redirectQuery = [];
+
+        if (($query['sort'] ?? null) === 'name') {
+            $redirectQuery['sort'] = 'name';
+        }
+
+        if (($query['order'] ?? null) === 'asc') {
+            $redirectQuery['order'] = 'asc';
+        }
 
         $page = isset($query['page']) ? abs((int) $query['page']) : 0;
         if ($page > 1) {
-            $url .= '?page=' . $page;
+            $redirectQuery['page'] = $page;
         }
 
-        return $url;
+        return $url . ($redirectQuery !== [] ? '?' . http_build_query($redirectQuery) : '');
     }
 }

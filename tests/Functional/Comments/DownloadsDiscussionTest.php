@@ -141,6 +141,21 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
         self::assertSame(Response::HTTP_FOUND, $this->handleRequest($this->fileUrl() . '?page=99')->getStatusCode());
     }
 
+    public function testCommentsReviewUsesItsOwnPagedCanonical(): void
+    {
+        $author = FunctionalUserFactory::create()->id;
+        for ($index = 0; $index < 11; $index++) {
+            $this->comment($author, gmdate('Y-m-d H:i:s', 1_700_000_000 + $index));
+        }
+
+        $page = $this->withConfig(
+            ['johncms' => ['mod_down_comm' => true]],
+            fn (): HTMLDocument => $this->page($this->handleRequest('/downloads/comments-review/?page=2&utm_source=campaign'))
+        );
+
+        self::assertStringEndsWith('/downloads/comments-review/?page=2', (string) $page->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+    }
+
     public function testTheLiveListGetsTheRegionsOnly(): void
     {
         $this->comment(FunctionalUserFactory::create()->id);
