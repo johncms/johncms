@@ -47,6 +47,13 @@ server {
         }
     }
 
+    # Entry point of JohnCMS 8 and older, still linked from search engines and other sites.
+    # Handed to the front controller, which answers with a 301 to the current address;
+    # REQUEST_URI keeps the original path, rewrite keeps the query string.
+    location = /forum/index.php {
+        rewrite ^ /index.php last;
+    }
+
     location ~ \.php$ {
         fastcgi_pass ${COMPOSE_PROJECT_NAME}.php-fpm:9000;
         fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
