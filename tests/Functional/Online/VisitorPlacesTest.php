@@ -90,7 +90,9 @@ final class VisitorPlacesTest extends FunctionalTestCase
             ]);
         }
 
-        $response = $this->handleRequest('/online/guest?setlng=ru', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()));
+        $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
+        $this->handleRequest('/online/guest?setlng=ru', cookies: $cookies);
+        $response = $this->handleRequest('/online/guest', cookies: $cookies);
         $page = (string) $response->getContent();
 
         self::assertSame(200, $response->getStatusCode());

@@ -19,7 +19,7 @@
         {% if languages|length > 1 %}
             {# Links rather than a dialog: ?setlng= is read by the core on any page, so the menu
                needs no module of the site and no script. language-menu.ts keeps the rest of the
-               query of the page and takes setlng back out of the address once it has done. #}
+               query of the page; the server takes setlng back out of the address. #}
             <div class="dropdown">
                 <button type="button" class="admin-topbar__btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="{{ d__('system', 'Select language') }}">
                     <img class="admin-flag" src="{{ asset('images/flags/' ~ app.locale|lower ~ '.svg') }}" alt="">

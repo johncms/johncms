@@ -59,10 +59,6 @@ document.querySelectorAll('a[data-site-language]').forEach(link => {
   url.searchParams.set('setlng', link.dataset.siteLanguage ?? '');
   link.href = url.toString();
 });
-if (current.searchParams.has('setlng')) {
-  current.searchParams.delete('setlng');
-  window.history.replaceState(window.history.state, '', current.toString());
-}
 
 // Native disclosures also close on Escape and when clicking outside them.
 document.addEventListener('click', event => {

@@ -86,8 +86,11 @@ final class NewsCollectionDeclarationTest extends FunctionalTestCase
         $sync->synchronize();
         $hints = ['page_title' => $title, 'description' => $other, 'keywords' => $other];
         $user = FunctionalUserFactory::createSupervisor();
+        $cookies = $this->actingAs($user);
         foreach (['ru', 'en'] as $locale) {
-            $response = $this->handleRequest('/admin/collections/' . $collection->id . '/items/new?setlng=' . $locale, cookies: $this->actingAs($user));
+            // The link keeps the language and sends back to the page, which then opens in it.
+            $this->handleRequest('/admin/collections/' . $collection->id . '/items/new?setlng=' . $locale, cookies: $cookies);
+            $response = $this->handleRequest('/admin/collections/' . $collection->id . '/items/new', cookies: $cookies);
             self::assertSame(200, $response->getStatusCode());
             $document = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
             foreach ($hints as $code => $message) {

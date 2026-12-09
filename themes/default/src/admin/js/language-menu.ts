@@ -1,8 +1,7 @@
 /**
  * The language menu of the top bar. Its links are ?setlng=<code>, which drops the rest of the
- * query of the page; here they keep it — the filters of a list, the page of it. And once the page
- * has come back in the new language, setlng is taken out of the address, so that a reload or a
- * copied link does not switch the language again.
+ * query of the page; here they keep it — the filters of a list, the page of it. The server keeps
+ * the language and sends the visitor back to the address without setlng.
  */
 document.addEventListener('click', function (event) {
   const link = (event.target as Element).closest('[data-language-link]');
@@ -15,9 +14,3 @@ document.addEventListener('click', function (event) {
   url.searchParams.set('setlng', link.dataset.languageLink ?? '');
   window.location.assign(url.toString());
 });
-
-const current = new URL(window.location.href);
-if (current.searchParams.has('setlng')) {
-  current.searchParams.delete('setlng');
-  window.history.replaceState(window.history.state, '', current.toString());
-}

@@ -19,6 +19,7 @@ use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\Controller\ActionInvoker;
 use Johncms\Http\Middleware\CsrfMiddleware;
 use Johncms\Http\Middleware\ImpersonationAuditMiddleware;
+use Johncms\Http\Middleware\LanguageSwitchMiddleware;
 use Johncms\Http\Middleware\RequirePermissionMiddleware;
 use Johncms\Http\Middleware\TrimStringsMiddleware;
 use Johncms\Logs\DebugDetailsPolicy;
@@ -289,6 +290,9 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
         return $this->middlewareDispatcher->dispatch(
             request: $request,
             middlewares: [
+                // First: the address with the language in it only sends the visitor back without
+                // it, the language already kept above. Nothing behind it has to see the request.
+                LanguageSwitchMiddleware::class,
                 TrimStringsMiddleware::class,
                 // Before the middlewares of the route, so a forged request is rejected without
                 // reaching the logic of the module. Routes opt out with Route::withoutCsrf().

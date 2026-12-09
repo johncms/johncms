@@ -47,7 +47,7 @@ function press(key, target = document.body) {
 
 beforeAll(async () => {
     vi.stubGlobal('matchMedia', () => system);
-    history.replaceState({from: 'test'}, '', '/forum/7?page=2&setlng=ru#post-3');
+    history.replaceState({from: 'test'}, '', '/forum/7?page=2#post-3');
     document.cookie = 'siteTheme=; max-age=0; path=/';
     document.head.innerHTML = '<meta name="theme-color" content="#0e1218">';
     document.body.className = 'dark';
@@ -137,11 +137,6 @@ describe('the languages', () => {
     it('are offered on the page the visitor is on, with its address kept', () => {
         expect(document.querySelector('[data-site-language="uk"]').getAttribute('href'))
             .toBe('https://site.test/forum/7?page=2&setlng=uk#post-3');
-    });
-
-    it('leave no trace of the one just chosen in the address', () => {
-        expect(location.href).toBe('https://site.test/forum/7?page=2#post-3');
-        expect(history.state).toEqual({from: 'test'});
     });
 });
 
