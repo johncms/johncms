@@ -3,5 +3,12 @@ Disallow: /admin/
 Disallow: /download/arctemp/
 Disallow: /files/forum/attach/
 Disallow: /*setTheme=
+# Tools of the reader that carry no content of their own
+Disallow: /forum/filter/
+Disallow: /forum/files/
+Disallow: /forum/search/
+Disallow: /redirect/
 Allow: /
+# The language is a choice of the visitor rather than a version of the page (Yandex)
+Clean-param: setlng
 Sitemap: https://johncms.loc/sitemap.xml
