@@ -23,7 +23,7 @@
             {% endif %}
             {% if author and author.rightsName %}<span class="site-comment__role">{{ author.rightsName }}</span>{% endif %}
             {# The date is the lasting link of the comment; in a feed of the latest ones too, which knows no page. #}
-            {% include '@theme/components/message-link.twig' with {url: subject.discussionUrl ~ '/comment/' ~ comment.id, date: comment.createdAt} only %}
+            {% include '@theme/components/message-link.twig' with {url: subject.discussionUrl ~ '/comment/' ~ comment.id, date: comment.createdAt, datetime: comment.createdAtIso} only %}
             {% if comment.editCount > 0 %}
                 <span class="site-comment__date" data-bs-toggle="tooltip" data-bs-placement="top" title="{{ d__('system', 'Edited by %s, %s')|format(comment.editorName, comment.editedAt) }}{% if comment.editCount > 1 %} [{{ comment.editCount }}]{% endif %}">{{ d__('system', 'Edited') }}</span>
             {% endif %}

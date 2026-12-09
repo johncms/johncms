@@ -71,19 +71,20 @@ final readonly class ListGuestbookEntriesUseCase
 
         return $entries->map(function (GuestbookEntry $entry) use ($authorLevels, $answered, $bars) {
             return new GuestbookEntryDTO(
-                id:        $entry->id,
-                name:      $entry->name,
-                isOnline:  $entry->is_online,
-                createdAt: $entry->time,
-                updateAt:  (string) $entry->edit_time,
-                editCount: $entry->edit_count,
-                updatedBy: $entry->edit_who,
-                text:      $this->textFormatter->formatPost($entry),
-                userId:    $entry->user_id,
-                user:      $this->getUser($entry),
-                meta:      $this->getMeta($entry, $authorLevels),
-                replyTo:   $this->getReplyTo($answered[$entry->reply_to_id ?? 0] ?? null),
-                reactions: $bars[$entry->id] ?? null,
+                id:           $entry->id,
+                name:         $entry->name,
+                isOnline:     $entry->is_online,
+                createdAt:    $entry->time,
+                createdAtIso: gmdate(DATE_ATOM, (int) $entry->getRawOriginal('time')),
+                updateAt:     (string) $entry->edit_time,
+                editCount:    $entry->edit_count,
+                updatedBy:    $entry->edit_who,
+                text:         $this->textFormatter->formatPost($entry),
+                userId:       $entry->user_id,
+                user:         $this->getUser($entry),
+                meta:         $this->getMeta($entry, $authorLevels),
+                replyTo:      $this->getReplyTo($answered[$entry->reply_to_id ?? 0] ?? null),
+                reactions:    $bars[$entry->id] ?? null,
             );
         })->all();
     }

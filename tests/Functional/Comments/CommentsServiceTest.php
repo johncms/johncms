@@ -186,7 +186,6 @@ final class CommentsServiceTest extends FunctionalTestCase
         $page = $this->comments->page($this->object(), 10, 0);
 
         self::assertSame([$earlier, $later, $last], array_map(static fn($comment): int => $comment->id, $page->comments));
-        self::assertSame([1, 2, 3], array_map(static fn($comment): int => $comment->number, $page->comments));
         self::assertSame(2, $this->comments->pageOf($this->object(), $last, 2));
         self::assertSame(1, $this->comments->pageOf($this->object(), $earlier, 2));
     }

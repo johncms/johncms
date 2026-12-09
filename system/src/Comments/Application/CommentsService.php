@@ -105,7 +105,7 @@ final readonly class CommentsService
 
         $comments = [];
         foreach ($this->views($rows) as $index => $view) {
-            $comments[] = $view($subject, $offset + $index + 1, $authorCounts, $bars[$rows[$index]->id] ?? null);
+            $comments[] = $view($subject, $authorCounts, $bars[$rows[$index]->id] ?? null);
         }
 
         $refusal = $this->access->writeRefusal($subject);
@@ -145,7 +145,7 @@ final readonly class CommentsService
             }
             $latest[] = new LatestCommentDTO(
                 subject: $subject,
-                comment: $view($subject, 0, []),
+                comment: $view($subject, []),
                 authorId: $row->user_id,
                 html: $row->text,
                 writtenAt: $this->timestamp($row->created_at),
@@ -164,11 +164,11 @@ final readonly class CommentsService
     }
 
     /**
-     * What a comment shows, for each row: a function of the subject it is shown under, its
-     * position, and how many comments each author left there.
+     * What a comment shows, for each row: a function of the subject it is shown under and of how
+     * many comments each author left there.
      *
      * @param list<Comment> $rows
-     * @return list<callable(CommentSubjectDTO, int, array<int, int>, ReactionBarDTO|null=): CommentViewDTO>
+     * @return list<callable(CommentSubjectDTO, array<int, int>, ReactionBarDTO|null=): CommentViewDTO>
      */
     private function views(array $rows): array
     {
@@ -183,11 +183,11 @@ final readonly class CommentsService
         foreach ($rows as $row) {
             $user = $users[$row->user_id] ?? null;
             $parent = $row->reply_to_id === null ? null : ($answered[$row->reply_to_id] ?? null);
-            $views[] = fn(CommentSubjectDTO $subject, int $number, array $authorCounts, ?ReactionBarDTO $reactions = null): CommentViewDTO => new CommentViewDTO(
+            $views[] = fn(CommentSubjectDTO $subject, array $authorCounts, ?ReactionBarDTO $reactions = null): CommentViewDTO => new CommentViewDTO(
                 id: $row->id,
-                number: $number,
                 text: $this->content->render($row->text, new ContentContext(adminSmilies: $row->staff_smilies)),
                 createdAt: $this->dates->format($this->timestamp($row->created_at)),
+                createdAtIso: gmdate(DATE_ATOM, $this->timestamp($row->created_at)),
                 author: $user === null ? null : new CommentAuthorDTO(
                     id: $user->id,
                     name: $user->name,

@@ -11,7 +11,7 @@ use Twig\Markup;
 final readonly class CommentViewDTO
 {
     /**
-     * @param int                   $number             Position in the discussion, from 1.
+     * @param string                $createdAtIso       When it was written, ISO 8601 in UTC: the datetime attribute of its date.
      * @param CommentAuthorDTO|null $author             Null when the account is gone or was never known.
      * @param string                $authorName         The name it was written under.
      * @param string                $editedAt           Empty when it was never edited.
@@ -22,9 +22,9 @@ final readonly class CommentViewDTO
      */
     public function __construct(
         public int $id,
-        public int $number,
         public Markup $text,
         public string $createdAt,
+        public string $createdAtIso,
         public ?CommentAuthorDTO $author,
         public string $authorName,
         public string $editedAt,

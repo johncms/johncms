@@ -117,6 +117,7 @@ final readonly class ForumPostRows
                 new ContentContext(adminSmilies: $this->staffTitles->isStaff($authorId))
             ),
             createdAt: $this->dateFormatter->format((int) $message->date),
+            createdAtIso: gmdate(DATE_ATOM, (int) $message->date),
             author: $this->author($message, $authorId),
             editInfo: $this->editInfo($message),
             files: $this->files($message, $canEdit),

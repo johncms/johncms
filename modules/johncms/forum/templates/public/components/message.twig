@@ -24,7 +24,7 @@
             {% endif %}
             {% if author.rightsName %}<span class="site-comment__role">{{ author.rightsName }}</span>{% endif %}
             {# The date is the lasting link of the post: it opens on a page of its own. #}
-            {% include '@theme/components/message-link.twig' with {url: post.url, date: post.createdAt} only %}
+            {% include '@theme/components/message-link.twig' with {url: post.url, date: post.createdAt, datetime: post.createdAtIso} only %}
             {% if post.editInfo %}
                 <span class="site-comment__date" data-bs-toggle="tooltip" data-bs-placement="top"
                       title="{{ __('Edited:') }} {{ post.editInfo.editorName }} ({{ post.editInfo.editedAt }}) [{{ post.editInfo.editCount }}]">{{ __('Edited') }}</span>

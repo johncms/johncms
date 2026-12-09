@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Forum;
 
 use Dom\HTMLDocument;
+use Illuminate\Database\Capsule\Manager as Capsule;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
@@ -57,6 +58,8 @@ final class ForumPostLinkTest extends FunctionalTestCase
         self::assertNotNull($link);
         self::assertSame('nofollow', $link->getAttribute('rel'), 'A search engine is not asked to follow it to the page it is on.');
         self::assertTrue($link->hasAttribute('data-message-link'), 'A click copies it.');
+        $written = (int) Capsule::table('forum_messages')->where('id', $post)->value('date');
+        self::assertSame(gmdate(DATE_ATOM, $written), $link->querySelector('time')?->getAttribute('datetime'));
     }
 
     public function testAHiddenPostIsFoundOnlyByWhoeverMaySeeIt(): void

@@ -50,13 +50,15 @@ final class GuestbookEntryLinkTest extends FunctionalTestCase
 
     public function testTheDateOfAnEntryIsItsLink(): void
     {
-        $id = Fixture::insert('guest', ['adm' => 0, 'name' => 'Visitor', 'text' => 'Message', 'time' => time()]);
+        $time = time() - 60;
+        $id = Fixture::insert('guest', ['adm' => 0, 'name' => 'Visitor', 'text' => 'Message', 'time' => $time]);
 
         $page = HTMLDocument::createFromString((string) $this->handleRequest('/guestbook/')->getContent(), LIBXML_NOERROR);
         $link = $page->querySelector('#guestbook-entry-' . $id . ' a.site-comment__date[href="/guestbook/entry/' . $id . '"]');
         self::assertNotNull($link);
         self::assertSame('nofollow', $link->getAttribute('rel'), 'A search engine is not asked to follow it to the page it is on.');
         self::assertTrue($link->hasAttribute('data-message-link'), 'A click copies it.');
+        self::assertSame(gmdate(DATE_ATOM, $time), $link->querySelector('time')?->getAttribute('datetime'));
     }
 
     public function testAnEntryOfTheAdminClubOpensTheClubForTheStaffAndDoesNotExistForOthers(): void

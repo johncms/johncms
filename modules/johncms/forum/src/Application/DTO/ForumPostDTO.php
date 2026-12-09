@@ -20,6 +20,8 @@ final readonly class ForumPostDTO
         public string $url,
         public Markup $body,
         public string $createdAt,
+        /** When it was written, ISO 8601 in UTC: the datetime attribute of its date. */
+        public string $createdAtIso,
         public PostAuthorDTO $author,
         public ?PostEditInfoDTO $editInfo,
         public array $files,

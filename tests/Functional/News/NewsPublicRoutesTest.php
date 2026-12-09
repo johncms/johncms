@@ -173,6 +173,8 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
         $link = $rendered->querySelector('a[data-message-link]');
         self::assertSame('/news/comments/' . $id . '/comment/' . $comment, $link?->getAttribute('href'), 'The date is the lasting link of the comment.');
         self::assertSame('nofollow', $link->getAttribute('rel'), 'A search engine is not asked to follow it to the page it is on.');
+        $written = (string) Capsule::table('comments')->where('id', $comment)->value('created_at');
+        self::assertSame(gmdate(DATE_ATOM, (int) strtotime($written . ' UTC')), $link->querySelector('time')?->getAttribute('datetime'));
         self::assertNull($rendered->querySelector('.site-meta'), 'Only moderators see the address.');
         self::assertNull($rendered->querySelector('form[action="/news/comments/' . $id . '/delete"]'), 'A guest cannot delete.');
         $moderated = HTMLDocument::createFromString((string) $this->handleRequest('/news/entry.html', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent(), LIBXML_NOERROR);

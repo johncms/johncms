@@ -4,8 +4,9 @@
     script or with a key held, it is an ordinary link, and its menu copies it as well. The link
     only leads to the page of the feed, so a search engine is not asked to follow it.
 
-    @param string url  The lasting link of the message.
-    @param string date When it was written, as shown.
+    @param string url      The lasting link of the message.
+    @param string date     When it was written, as shown.
+    @param string datetime When it was written, ISO 8601: for search engines and assistive technology.
 #}
 <a class="site-comment__date" href="{{ url }}" rel="nofollow" title="{{ d__('system', 'Copy link') }}"
-   data-message-link data-copied="{{ d__('system', 'Link copied') }}" data-copy-error="{{ d__('system', 'Could not copy the link.') }}"><time data-comment-date>{{ date }}</time></a>
+   data-message-link data-copied="{{ d__('system', 'Link copied') }}" data-copy-error="{{ d__('system', 'Could not copy the link.') }}"><time datetime="{{ datetime }}" data-comment-date>{{ date }}</time></a>
