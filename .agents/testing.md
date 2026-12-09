@@ -200,25 +200,21 @@ npm test            # Vitest, tests/js; npm run test:watch runs it again on ever
 
 ### Types
 
-The scripts are moving to TypeScript one file at a time. A new script is written in TypeScript;
-a script that is changed anyway may move with its change, its tests first. `npm run typecheck`
-checks both kinds:
+The scripts of the themes are written in TypeScript, and `npm run typecheck` checks them strictly
+(`tsconfig.json`). A part of the markup a script cannot do without is found with
+`required(root, selector, HTMLButtonElement)` (`src/js/dom.ts`), which says what is missing
+instead of failing on null later. The only `.js` files left are third-party code kept as it was
+downloaded (`prism.js`, `jquery.magnific-popup.js`, marked `// @ts-nocheck`) and the build script
+of the icon sprite; they are not type-checked.
 
-* `tsconfig.json` — the `.ts` files, strict. A part of the markup a script cannot do without is
-  found with `required(root, selector, HTMLButtonElement)` (`src/js/dom.ts`), which says what is
-  missing instead of failing on null later.
-* `tsconfig.js.json` — the `.js` files left, read with their JSDoc, not strict. Four admin
-  scripts that read the fields of their forms by name start with `// @ts-nocheck`: the mark goes
-  when the file is typed.
-
-In both:
+Types:
 
 * An element takes its type from the selector it was found by
   (`themes/default/src/types/dom.d.ts`): name the tag where the markup has it —
   `details[data-site-popover]`, `form[data-mail-composer]`, `template[data-…]` — and the script
   gets `open`, `elements`, `content` without a word more. A selector without a tag gives an
-  `HTMLElement`; anything else is a cast: `form.elements.namedItem('text') as HTMLTextAreaElement`,
-  in JSDoc `/** @type {HTMLTextAreaElement} */ (form.elements.namedItem('text'))`.
+  `HTMLElement`; anything else is a cast, `form.elements.namedItem('text') as HTMLTextAreaElement`, or
+  better a `required()` with the class expected.
 * The target of an event is an `EventTarget`: `(event.target as Element).closest(…)`.
 * What the scripts find on `window` — jQuery, axios, Prism, the captchas — and the event of the
   live list are declared in `themes/default/src/types/globals.d.ts`.

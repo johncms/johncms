@@ -25,7 +25,7 @@
 #
 # The scripts of the themes are checked first, on the host, since the php-fpm image has no Node:
 # `npm run lint` (ESLint, eslint.config.js), `npm run typecheck` (TypeScript: the .ts files
-# strict, tsconfig.json, the .js ones with their JSDoc, tsconfig.js.json) and `npm test` (Vitest, tests/js). See .agents/testing.md.
+# strict, tsconfig.json) and `npm test` (Vitest, tests/js). See .agents/testing.md.
 
 set -e
 
