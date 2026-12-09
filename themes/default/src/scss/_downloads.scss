@@ -117,6 +117,8 @@
   align-items: start;
 
   &__main { display: flex; flex-direction: column; gap: .5rem; min-inline-size: 0; }
+  // The discussion is a part of its own under the file: set apart as under an article of the news.
+  &__discussion { margin-block-start: 1rem; }
   &__side { position: sticky; inset-block-start: 5rem; display: flex; flex-direction: column; gap: .625rem; min-inline-size: 0; }
   &__side-col { display: flex; flex-direction: column; gap: .625rem; min-inline-size: 0; }
   &__get { display: flex; flex-direction: column; gap: .375rem; }

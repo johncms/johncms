@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Forum;
 
+use Dom\HTMLDocument;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
@@ -44,6 +45,18 @@ final class ForumPostLinkTest extends FunctionalTestCase
         self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
         self::assertSame('/forum/talk/a-topic-' . $this->topic . '/#post-' . $post, $response->headers->get('Location'));
         self::assertStringContainsString('no-store', (string) $response->headers->get('Cache-Control'));
+    }
+
+    public function testTheDateOfAPostIsItsLink(): void
+    {
+        $post = $this->post([]);
+
+        $page = HTMLDocument::createFromString((string) $this->handleRequest('/forum/talk/a-topic-' . $this->topic . '/')->getContent(), LIBXML_NOERROR);
+        $link = $page->querySelector('#post-' . $post . ' a.site-comment__date[href="/forum/post/' . $post . '/"]');
+
+        self::assertNotNull($link);
+        self::assertSame('nofollow', $link->getAttribute('rel'), 'A search engine is not asked to follow it to the page it is on.');
+        self::assertTrue($link->hasAttribute('data-message-link'), 'A click copies it.');
     }
 
     public function testAHiddenPostIsFoundOnlyByWhoeverMaySeeIt(): void

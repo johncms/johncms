@@ -26,6 +26,7 @@ import './password-toggle';
 import './editor';
 import './live-list';
 import './share';
+import './message-link';
 import './hover-popover';
 import './popover-placement';
 import './tooltips';

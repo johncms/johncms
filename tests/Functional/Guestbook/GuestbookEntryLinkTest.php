@@ -53,7 +53,10 @@ final class GuestbookEntryLinkTest extends FunctionalTestCase
         $id = Fixture::insert('guest', ['adm' => 0, 'name' => 'Visitor', 'text' => 'Message', 'time' => time()]);
 
         $page = HTMLDocument::createFromString((string) $this->handleRequest('/guestbook/')->getContent(), LIBXML_NOERROR);
-        self::assertNotNull($page->querySelector('#guestbook-entry-' . $id . ' a.site-comment__date[href="/guestbook/entry/' . $id . '"]'));
+        $link = $page->querySelector('#guestbook-entry-' . $id . ' a.site-comment__date[href="/guestbook/entry/' . $id . '"]');
+        self::assertNotNull($link);
+        self::assertSame('nofollow', $link->getAttribute('rel'), 'A search engine is not asked to follow it to the page it is on.');
+        self::assertTrue($link->hasAttribute('data-message-link'), 'A click copies it.');
     }
 
     public function testAnEntryOfTheAdminClubOpensTheClubForTheStaffAndDoesNotExistForOthers(): void

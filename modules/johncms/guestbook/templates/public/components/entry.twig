@@ -18,7 +18,7 @@
             {% endif %}
             {% if post.user and post.user.rightsName %}<span class="site-comment__role">{{ post.user.rightsName }}</span>{% endif %}
             {# The date is the lasting link of the entry: the number of an entry is its id, which says nothing to a reader. #}
-            <a class="site-comment__date" href="/guestbook/entry/{{ post.id }}" data-comment-date><time>{{ post.createdAt }}</time></a>
+            {% include '@theme/components/message-link.twig' with {url: '/guestbook/entry/' ~ post.id, date: post.createdAt} only %}
             {% if post.editCount %}
                 <span class="site-comment__date" data-bs-toggle="tooltip" data-bs-placement="top" title="{{ __('Edited:') }} {{ post.updatedBy }} ({{ post.updateAt }}) [{{ post.editCount }}]">{{ __('Edited') }}</span>
             {% endif %}

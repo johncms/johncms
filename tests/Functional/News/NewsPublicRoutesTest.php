@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\News;
 
 use Dom\HTMLDocument;
+use Dom\ParentNode;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Http\Kernel;
 use Johncms\Http\Request;
@@ -169,7 +170,9 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
         $rendered = $document->querySelector('#comment-' . $comment);
         self::assertNotNull($rendered, 'Comments are part of the page, not loaded afterwards.');
         self::assertSame('Comment', trim($rendered->querySelector('.site-comment__body')->textContent));
-        self::assertSame('#1', trim($rendered->querySelector('.site-comment__anchor')->textContent));
+        $link = $rendered->querySelector('a[data-message-link]');
+        self::assertSame('/news/comments/' . $id . '/comment/' . $comment, $link?->getAttribute('href'), 'The date is the lasting link of the comment.');
+        self::assertSame('nofollow', $link->getAttribute('rel'), 'A search engine is not asked to follow it to the page it is on.');
         self::assertNull($rendered->querySelector('.site-meta'), 'Only moderators see the address.');
         self::assertNull($rendered->querySelector('form[action="/news/comments/' . $id . '/delete"]'), 'A guest cannot delete.');
         $moderated = HTMLDocument::createFromString((string) $this->handleRequest('/news/entry.html', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent(), LIBXML_NOERROR);
@@ -215,7 +218,7 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
         $document = HTMLDocument::createFromString('<!doctype html><body>' . $fragment->getContent(), LIBXML_NOERROR);
         $region = $document->querySelector('[data-live-list-region="comments"]');
         self::assertNotNull($region, 'The live list gets the region of the discussion.');
-        self::assertSame('#11', trim($region->querySelector('.site-comment__anchor')->textContent));
+        self::assertSame(['Comment 11'], $this->bodies($region));
         self::assertNull($document->querySelector('.site-news-article__body'), 'The fragment holds the discussion only.');
         self::assertStringStartsWith('Long body — ' . d__('system', 'Page') . ' 2 | ', (string) $document->querySelector('title')?->textContent, 'The title follows the page of comments.');
         self::assertSame('11', trim((string) $document->querySelector('[data-live-list-region="comments-stat"]')?->textContent), 'The count in the header of the article follows the discussion.');
@@ -228,7 +231,7 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
         self::assertSame('/news/entry.html?page=2#comment-form', $response->headers->get('Location'));
         $document = HTMLDocument::createFromString((string) $this->handleRequest('/news/entry.html?page=2', cookies: $this->actingAs($user))->getContent(), LIBXML_NOERROR);
         self::assertNotNull($document->querySelector('#comment-form .alert-danger'));
-        self::assertSame('#11', trim($document->querySelector('.site-comment__anchor')->textContent));
+        self::assertSame(['Comment 11'], $this->bodies($document));
         self::assertNotNull($document->querySelector('form#comment-form-news-' . $id));
 
         $this->postForm('/news/comments/' . $id, ['text' => '<p>&nbsp;</p>', 'page' => '2'], $user);
@@ -381,5 +384,20 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
     {
         $request = Request::create($url, 'POST', [], $cookies, [], ['CONTENT_TYPE' => 'application/json', 'HTTP_ACCEPT' => 'application/json', 'HTTP_X_CSRF_TOKEN' => $this->container()->get(Csrf::class)->getToken()], json_encode($body, JSON_THROW_ON_ERROR));
         return $this->container()->get(Kernel::class)->handle($request);
+    }
+
+    /**
+     * The texts of the comments shown, in their order.
+     *
+     * @return list<string>
+     */
+    private function bodies(ParentNode $root): array
+    {
+        $bodies = [];
+        foreach ($root->querySelectorAll('[data-comment] .site-comment__body') as $body) {
+            $bodies[] = trim((string) $body->textContent);
+        }
+
+        return $bodies;
     }
 }

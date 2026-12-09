@@ -1,0 +1,11 @@
+{#
+    The date of a message of a feed (a comment, a post of the forum, an entry of the guestbook) as
+    its lasting link. A click copies the link (src/js/message-link.ts); without a clipboard, the
+    script or with a key held, it is an ordinary link, and its menu copies it as well. The link
+    only leads to the page of the feed, so a search engine is not asked to follow it.
+
+    @param string url  The lasting link of the message.
+    @param string date When it was written, as shown.
+#}
+<a class="site-comment__date" href="{{ url }}" rel="nofollow" title="{{ d__('system', 'Copy link') }}"
+   data-message-link data-copied="{{ d__('system', 'Link copied') }}" data-copy-error="{{ d__('system', 'Could not copy the link.') }}"><time data-comment-date>{{ date }}</time></a>
