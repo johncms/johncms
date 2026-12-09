@@ -124,12 +124,11 @@ class Environment implements ResetInterface
     public function getUserAgent(): string
     {
         if ($this->userAgent === null) {
-            $userAgent = $this->request()->server->filter(
-                'HTTP_USER_AGENT',
-                'Not Recognised',
-                FILTER_SANITIZE_SPECIAL_CHARS
-            );
-            $this->userAgent = mb_substr((string) $userAgent, 0, 150);
+            // Kept as sent: templates escape it on output, an escaped copy would be escaped twice.
+            $userAgent = $this->request()->server->get('HTTP_USER_AGENT', 'Not Recognised');
+            // The width of the narrowest column it is stored in (varchar 255): crawlers such as
+            // Applebot send strings longer than the 150 characters once kept here.
+            $this->userAgent = mb_substr((string) $userAgent, 0, 255);
         }
 
         return $this->userAgent;

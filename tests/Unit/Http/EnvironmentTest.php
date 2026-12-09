@@ -150,6 +150,32 @@ final class EnvironmentTest extends TestCase
         self::assertSame('Test/1.0', $clientInfo->userAgent);
     }
 
+    public function testKeepsALongUserAgentWhole(): void
+    {
+        $applebot = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) '
+            . 'Version/17.4 Safari/605.1.15 (Applebot/0.1; +http://www.apple.com/go/applebot)';
+
+        $env = $this->environmentFor(['REMOTE_ADDR' => '203.0.113.7', 'HTTP_USER_AGENT' => $applebot]);
+
+        self::assertSame($applebot, $env->getUserAgent());
+    }
+
+    public function testKeepsTheUserAgentUnescaped(): void
+    {
+        $agent = 'Bot "quoted" <tag> & co';
+
+        $env = $this->environmentFor(['REMOTE_ADDR' => '203.0.113.7', 'HTTP_USER_AGENT' => $agent]);
+
+        self::assertSame($agent, $env->getUserAgent());
+    }
+
+    public function testCutsTheUserAgentToTheWidthOfItsColumn(): void
+    {
+        $env = $this->environmentFor(['REMOTE_ADDR' => '203.0.113.7', 'HTTP_USER_AGENT' => str_repeat('a', 300)]);
+
+        self::assertSame(str_repeat('a', 255), $env->getUserAgent());
+    }
+
     public function testClientInfoLeavesTheProxyAddressEmptyForADirectVisitor(): void
     {
         // The Ip cast turns an empty address into 0, which is what the previous int-zero return
