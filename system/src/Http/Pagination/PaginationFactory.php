@@ -26,13 +26,18 @@ final readonly class PaginationFactory
     ) {
     }
 
-    /** @param string $fragment Id of the element the page links lead to, without "#"; see Pagination. */
+    /**
+     * @param string       $fragment      Id of the element the page links lead to, without "#"; see Pagination.
+     * @param list<string> $foreignParams Parameters of another pagination on the page that means nothing
+     *                                    on the other pages of this one: its links leave them out.
+     */
     public function create(
         int $total,
         ?int $perPage = null,
         string $pageParamName = 'page',
         ?int $currentPage = null,
         string $fragment = '',
+        array $foreignParams = [],
     ): Pagination {
         $request = $this->request();
         $perPage ??= (int) $this->currentUser->user()->config->kmess;
@@ -42,7 +47,7 @@ final readonly class PaginationFactory
             queryStringBuilder: $this->queryStringBuilder,
             renderer:           $this->renderer,
             currentPath:        $request->getPathInfo(),
-            currentQuery:       $request->query->all(),
+            currentQuery:       array_diff_key($request->query->all(), array_flip($foreignParams)),
             total:              $total,
             perPage:            $perPage,
             currentPage:        $currentPage,

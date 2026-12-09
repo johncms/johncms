@@ -13,6 +13,7 @@ use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
 use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
@@ -53,6 +54,7 @@ final readonly class ArticleController
         private LibraryMessages $messages,
         private LibraryCommentSubject $commentSubject,
         private CommentDiscussionView $discussion,
+        private SiteBaseUrl $siteBaseUrl,
     ) {
     }
 
@@ -82,20 +84,27 @@ final readonly class ArticleController
         $pages = $this->textRenderer->splitIntoPages((string) $article->text);
 
         // One text page per page of this pagination. The discussion is under the last one and pages by
-        // its own parameter there.
-        $parts = $this->paginationFactory->create(total: count($pages), perPage: 1, pageParamName: self::PART);
+        // its own parameter there: a page of the text leaves that parameter out of its links.
+        $comments = $this->discussion->pagination($subject);
+        $parts = $this->paginationFactory->create(
+            total: count($pages),
+            perPage: 1,
+            pageParamName: self::PART,
+            foreignParams: [$comments->getPageParamName()],
+        );
         $redirectUrl = $this->paginationGuard->redirectUrl($parts);
         if ($redirectUrl !== null) {
             redirect($redirectUrl);
         }
         $part = $parts->getCurrentPage();
-        $comments = $this->discussion->pagination($subject);
         $isLastPart = $part === count($pages);
-        if ($isLastPart) {
-            $redirectUrl = $this->paginationGuard->redirectUrl($comments);
-            if ($redirectUrl !== null) {
-                redirect($redirectUrl);
-            }
+        // A page of the discussion asked of a page of the text without it: that address never exists.
+        if (! $isLastPart && $request->query->has($comments->getPageParamName())) {
+            redirect($parts->getUrl($part), Response::HTTP_MOVED_PERMANENTLY);
+        }
+        $redirectUrl = $isLastPart ? $this->paginationGuard->redirectUrl($comments) : null;
+        if ($redirectUrl !== null) {
+            redirect($redirectUrl);
         }
 
         $pageTitle = (string) $article->name;
@@ -132,6 +141,7 @@ final readonly class ArticleController
         return new ViewResponse('@library/public/article.twig', [
             'title'       => $meta->title,
             'page_title'  => $pageTitle,
+            'canonical'   => $this->siteBaseUrl->resolve($request) . $this->canonicalPath($subject->url, [self::PART => $part, $comments->getPageParamName() => $isLastPart ? $comments->getCurrentPage() : 1]),
             'article'     => [
                 'id'        => $id,
                 'url'       => $article->url,
@@ -159,5 +169,17 @@ final readonly class ArticleController
             ],
             'message'     => $this->messages->pull(),
         ]);
+    }
+
+    /**
+     * The address of the page of the text, with the page of its discussion: a first page is left out.
+     *
+     * @param array<string, int> $pages The page of each pagination by its parameter.
+     */
+    private function canonicalPath(string $articleUrl, array $pages): string
+    {
+        $query = array_filter($pages, static fn(int $page): bool => $page > 1);
+
+        return $query === [] ? $articleUrl : $articleUrl . '?' . http_build_query($query);
     }
 }

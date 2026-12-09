@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Comments;
 
+use Dom\Element;
+use Dom\HTMLDocument;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Johncms\Database\ConnectionInterface;
 use Johncms\Database\Schema\SchemaInterface;
@@ -157,6 +159,43 @@ final class LibraryDiscussionTest extends FunctionalTestCase
         }
         $later = $this->postForm($this->url(), ['text' => '<p>Late</p>'], FunctionalUserFactory::create());
         self::assertMatchesRegularExpression('#^' . preg_quote($this->articleUrl(), '#') . '\?part=3&page=\d+\#comment-\d+$#', (string) $later->headers->get('Location'));
+    }
+
+    public function testAPageOfTheTextKeepsNoPageOfTheDiscussion(): void
+    {
+        $paragraphs = '';
+        foreach (['first', 'second', 'third'] as $part) {
+            $paragraphs .= '<p>' . $part . ' ' . str_repeat('word ', 1300) . '</p>';
+        }
+        Capsule::table('library_texts')->where('id', $this->articleId)->update(['text' => $paragraphs]);
+        // A guest reads ten comments a page: two pages of the discussion.
+        for ($i = 0; $i < 11; $i++) {
+            $this->comment(FunctionalUserFactory::create()->id);
+        }
+        $url = $this->articleUrl();
+
+        $last = HTMLDocument::createFromString((string) $this->handleRequest($url . '?part=3&page=2')->getContent(), LIBXML_NOERROR);
+        $parts = array_map(
+            static fn(Element $link): string => (string) $link->getAttribute('href'),
+            iterator_to_array($last->querySelectorAll('.site-lib-text__parts a[href]')),
+        );
+
+        self::assertNotEmpty($parts);
+        foreach ($parts as $href) {
+            self::assertStringNotContainsString('page=', $href, 'The page of the discussion is not carried to another page of the text.');
+        }
+        self::assertStringEndsWith($url . '?part=3&page=2', (string) $last->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+
+        // A page of the text that has no discussion does not take a page of it.
+        $fromFirst = $this->handleRequest($url . '?page=2');
+        self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $fromFirst->getStatusCode());
+        self::assertSame($url, $fromFirst->headers->get('Location'));
+        self::assertSame($url . '?part=2', $this->handleRequest($url . '?part=2&page=2')->headers->get('Location'));
+
+        $second = HTMLDocument::createFromString((string) $this->handleRequest($url . '?part=2')->getContent(), LIBXML_NOERROR);
+        self::assertStringEndsWith($url . '?part=2', (string) $second->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+        $first = HTMLDocument::createFromString((string) $this->handleRequest($url)->getContent(), LIBXML_NOERROR);
+        self::assertStringEndsWith($url, (string) $first->querySelector('link[rel="canonical"]')?->getAttribute('href'));
     }
 
     public function testTheOldCommentsMoveIntoTheCore(): void
