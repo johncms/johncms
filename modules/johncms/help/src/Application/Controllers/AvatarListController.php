@@ -14,8 +14,11 @@ namespace Johncms\Modules\Help\Application\Controllers;
 
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Modules\Help\Application\UseCases\GetAvatarsUseCase;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Help\Application\HelpCanonicalPath;
 use Johncms\NavChain;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -26,10 +29,12 @@ final readonly class AvatarListController
         private GetAvatarsUseCase $avatars,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private HelpCanonicalPath $canonicalPath,
+        private SiteBaseUrl $siteBaseUrl,
     ) {
     }
 
-    public function __invoke(string $id): ViewResponse
+    public function __invoke(Request $request, string $id): ViewResponse
     {
         if (! $this->avatars->directoryExists($id)) {
             return new ViewResponse(
@@ -62,6 +67,10 @@ final readonly class AvatarListController
             '@help/public/avatar-list.twig',
             [
                 'title'      => $title,
+                'canonical'  => $this->siteBaseUrl->resolve($request) . $this->canonicalPath->forPage(
+                    '/help/avatars/' . rawurlencode($id) . '/',
+                    $pagination->getCurrentPage(),
+                ),
                 'page_title' => $title,
                 'items'      => $this->avatars->getPage($id, $pagination->getPerPage(), $pagination->getOffset()),
                 'total'      => $pagination->getTotal(),

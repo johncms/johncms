@@ -14,6 +14,7 @@ use Johncms\Modules\Contacts\Application\UseCases\SubmitContactMessageUseCase;
 use Johncms\NavChain;
 use Johncms\Http\Environment;
 use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Validator\Rules\Identical;
@@ -35,6 +36,7 @@ final readonly class ContactsController
         private ConsentService $consentService,
         private SubmitContactMessageUseCase $submitMessage,
         private ValidatorInterface $validator,
+        private SiteBaseUrl $siteBaseUrl,
     ) {
     }
 
@@ -106,6 +108,7 @@ final readonly class ContactsController
             '@contacts/public/index.twig',
             [
                 'title'          => $pageTitle,
+                'canonical'      => $this->siteBaseUrl->resolve($request) . self::URL,
                 'page_title'     => $pageTitle,
                 'contacts'       => $pageData,
                 'form_action'    => self::URL,

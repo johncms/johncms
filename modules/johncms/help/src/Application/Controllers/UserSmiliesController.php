@@ -16,6 +16,9 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
+use Johncms\Modules\Help\Application\HelpCanonicalPath;
 use Johncms\Modules\Help\Application\UseCases\GetUserSmiliesUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -29,10 +32,12 @@ final readonly class UserSmiliesController
         private GetUserSmiliesUseCase $userSmilies,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private HelpCanonicalPath $canonicalPath,
+        private SiteBaseUrl $siteBaseUrl,
     ) {
     }
 
-    public function __invoke(string $cat): ViewResponse
+    public function __invoke(Request $request, string $cat): ViewResponse
     {
         if (! $this->userSmilies->isValidCategory($cat)) {
             return new ViewResponse(
@@ -68,6 +73,10 @@ final readonly class UserSmiliesController
             'title'       => $meta->title,
             'page_title'  => $title,
             'description' => $meta->description,
+            'canonical'   => $this->siteBaseUrl->resolve($request) . $this->canonicalPath->forPage(
+                '/help/smilies/' . rawurlencode($cat) . '/',
+                $pagination->getCurrentPage(),
+            ),
             'items'       => [],
             'total'       => $total,
         ];
