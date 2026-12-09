@@ -326,6 +326,7 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/Http/PageMeta.php',
                 ROOT_PATH . 'system/src/Http/View/ViewResponse.php',
                 ROOT_PATH . 'system/src/Http/CachedImageResponse.php',
+                ROOT_PATH . 'system/src/Http/MessageLinkResponse.php',
                 // The request is not a service: it belongs to a cycle, and a container-built one
                 // would be an empty request assembled from the globals of whoever asked first.
                 ROOT_PATH . 'system/src/Http/Request.php',

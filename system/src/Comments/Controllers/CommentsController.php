@@ -17,6 +17,7 @@ use Johncms\Comments\CommentSubjectDTO;
 use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\EditorImageUploadResponder;
 use Johncms\Http\Environment;
+use Johncms\Http\MessageLinkResponse;
 use Johncms\Http\ExceptionResponseFactory;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationGuard;
@@ -106,7 +107,7 @@ final readonly class CommentsController
         ]);
     }
 
-    public function permalink(string $subject, int $id, int $comment): RedirectResponse
+    public function permalink(string $subject, int $id, int $comment): MessageLinkResponse
     {
         $object = $this->subject($subject, $id);
         try {
@@ -115,7 +116,7 @@ final readonly class CommentsController
             throw new PageNotFoundException();
         }
 
-        return new RedirectResponse($this->pageUrl($object, $page) . '#comment-' . $comment);
+        return new MessageLinkResponse($this->pageUrl($object, $page) . '#comment-' . $comment);
     }
 
     public function edit(Request $request, string $subject, int $id, int $comment): Response|ViewResponse

@@ -191,6 +191,7 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
 
         $response = $this->handleRequest($this->url() . '/comment/' . $ids[11], cookies: $this->actingAs($user));
 
+        self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
         self::assertSame($this->url() . '?page=2#comment-' . $ids[11], $response->headers->get('Location'));
     }
 

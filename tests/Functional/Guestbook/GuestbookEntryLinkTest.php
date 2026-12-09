@@ -22,7 +22,8 @@ final class GuestbookEntryLinkTest extends FunctionalTestCase
         }
 
         $first = $this->handleRequest('/guestbook/entry/' . $oldest);
-        self::assertSame(302, $first->getStatusCode());
+        self::assertSame(301, $first->getStatusCode(), 'A search engine keeps the page of the feed rather than the link.');
+        self::assertStringContainsString('no-store', (string) $first->headers->get('Cache-Control'), 'The browser asks again: the page moves as the feed grows.');
         self::assertSame('/guestbook/#guestbook-entry-' . $oldest, $first->headers->get('Location'), 'Ten entries fit on the first page.');
 
         Fixture::insert('guest', ['adm' => 0, 'name' => 'Visitor', 'text' => 'Newest', 'time' => time()]);
