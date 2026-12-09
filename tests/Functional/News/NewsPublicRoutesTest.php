@@ -101,6 +101,30 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
         self::assertStringNotContainsString('Every version', $document->querySelector('.site-news__description')->textContent);
     }
 
+    public function testArchiveCanonicalUsesSectionPathAndOnlyTheCurrentPage(): void
+    {
+        $sections = $this->container()->get(CollectionSectionsApiInterface::class);
+        $section = $sections->addSection(new CollectionSectionFormDTO($this->collection, null, 'releases', 'Releases', null, true, 100));
+        for ($index = 1; $index <= 11; $index++) {
+            $this->item(body: 'Release ' . $index, section: $section, code: 'release-' . $index);
+        }
+
+        $root = HTMLDocument::createFromString((string) $this->handleRequest('/news/')->getContent(), LIBXML_NOERROR);
+        self::assertStringEndsWith('/news/', (string) $root->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+
+        $firstPage = HTMLDocument::createFromString((string) $this->handleRequest('/news/releases/?utm_source=campaign')->getContent(), LIBXML_NOERROR);
+        self::assertStringEndsWith('/news/releases/', (string) $firstPage->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+
+        $secondPage = HTMLDocument::createFromString((string) $this->handleRequest('/news/releases/?page=2&utm_source=campaign')->getContent(), LIBXML_NOERROR);
+        self::assertStringEndsWith('/news/releases/?page=2', (string) $secondPage->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+
+        $pageOne = $this->handleRequest('/news/releases/?page=1&utm_source=campaign');
+        self::assertSame('/news/releases/?utm_source=campaign', $pageOne->headers->get('Location'));
+
+        $outOfRange = $this->handleRequest('/news/releases/?page=100&utm_source=campaign');
+        self::assertSame('/news/releases/?page=2&utm_source=campaign', $outOfRange->headers->get('Location'));
+    }
+
     public function testMainPageShowsTheShortDescriptionOfTheSettings(): void
     {
         $document = $this->withConfig(
@@ -207,11 +231,17 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
         }
 
         $document = HTMLDocument::createFromString((string) $this->handleRequest('/news/entry.html')->getContent(), LIBXML_NOERROR);
+        self::assertStringEndsWith('/news/entry.html', (string) $document->querySelector('link[rel="canonical"]')?->getAttribute('href'));
         self::assertNotNull(
             $document->querySelector('.site-discussion__pagination a[href="/news/entry.html?page=2#comments"]'),
             'A page of comments opens on the discussion, not on the top of the article.',
         );
         self::assertSame('/news/entry.html?page=2#comments', $this->handleRequest('/news/entry.html?page=9')->headers->get('Location'));
+
+        $tracked = HTMLDocument::createFromString((string) $this->handleRequest('/news/entry.html?utm_source=campaign')->getContent(), LIBXML_NOERROR);
+        self::assertStringEndsWith('/news/entry.html', (string) $tracked->querySelector('link[rel="canonical"]')?->getAttribute('href'));
+        $secondPage = HTMLDocument::createFromString((string) $this->handleRequest('/news/entry.html?page=2&utm_source=campaign')->getContent(), LIBXML_NOERROR);
+        self::assertStringEndsWith('/news/entry.html?page=2', (string) $secondPage->querySelector('link[rel="canonical"]')?->getAttribute('href'));
 
         $views = $this->api->getItem($id)->viewCount;
         // A view is counted once per session: forget it, so that only the kind of request decides.

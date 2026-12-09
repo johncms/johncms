@@ -5,9 +5,12 @@ declare(strict_types=1);
 namespace Johncms\Modules\News\Application\Controllers;
 
 use Johncms\Exceptions\PageNotFoundException;
-use Johncms\Http\View\ViewResponse;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\QueryStringBuilder;
+use Johncms\Http\Request;
+use Johncms\Http\SiteBaseUrl;
+use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\News\Application\Collections\NewsReadServiceInterface;
 use Johncms\Modules\News\Application\DTO\NewsQueryDTO;
 use Johncms\Modules\News\Application\Exceptions\NewsItemNotFoundException;
@@ -20,10 +23,12 @@ final readonly class SectionController
         private NavChain $navChain,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private SiteBaseUrl $siteBaseUrl,
+        private QueryStringBuilder $queryStringBuilder,
     ) {
     }
 
-    public function index(string $category = ''): ViewResponse
+    public function index(Request $request, string $category = ''): ViewResponse
     {
         $this->navChain->add(d__('news', 'News'), '/news/');
         try {
@@ -43,8 +48,21 @@ final readonly class SectionController
         if ($redirect !== null) {
             redirect($redirect);
         }
+
+        $canonicalPath = $section?->url ?? '/news/';
+        $canonicalQuery = $pagination->getCurrentPage() > 1
+            ? ['page' => $pagination->getCurrentPage()]
+            : [];
+        $canonical = $this->siteBaseUrl->resolve($request);
+        $canonical .= $this->queryStringBuilder->build(
+            path:        $canonicalPath,
+            queryParams: [],
+            addParams:   $canonicalQuery,
+        );
+
         $articles = $this->news->articles(new NewsQueryDTO(sectionId: $id, limit: $pagination->getPerPage(), offset: $pagination->getOffset()));
         return new ViewResponse('@news/public/index.twig', ($section?->metadata() ?? $this->news->rootMetadata()) + [
+            'canonical' => $canonical,
             'sections' => array_map(static fn ($entry): array => $entry->toTemplate(), $this->news->sections($id)),
             'articles' => array_map(static fn ($entry): array => $entry->toTemplate(), $articles),
             'articles_total' => $total,
