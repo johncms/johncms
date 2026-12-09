@@ -178,12 +178,12 @@ final class ForumReplyTest extends FunctionalTestCase
         // Two posts on a page; the size of a page is a setting of the visitor.
         Capsule::table('users')->where('id', $this->writer->id)->update(['set_user' => serialize(['kmess' => 2])]);
 
-        self::assertStringContainsString('href="' . $topicUrl . '#post-' . $first . '"', $this->postPage($first));
-        self::assertStringContainsString('href="' . $topicUrl . '?page=2#post-' . $third . '"', $this->postPage($third));
+        self::assertSame($topicUrl . '#post-' . $first, $this->postLink($first));
+        self::assertSame($topicUrl . '?page=2#post-' . $third, $this->postLink($third));
 
         Capsule::table('users')->where('id', $this->writer->id)->update(['set_forum' => serialize(['upfp' => 1])]);
-        self::assertStringContainsString('href="' . $topicUrl . '?page=2#post-' . $first . '"', $this->postPage($first), 'The newest come first.');
-        self::assertStringContainsString('href="' . $topicUrl . '#post-' . $third . '"', $this->postPage($third));
+        self::assertSame($topicUrl . '?page=2#post-' . $first, $this->postLink($first), 'The newest come first.');
+        self::assertSame($topicUrl . '#post-' . $third, $this->postLink($third));
     }
 
     public function testThePostAnAnswerRecallsOpensWhenTheFilterLeavesItOut(): void
@@ -198,7 +198,8 @@ final class ForumReplyTest extends FunctionalTestCase
         self::assertStringNotContainsString('id="post-' . $answered . '"', $topic, 'The filter leaves the post out.');
         self::assertStringContainsString('href="/forum/post/' . $answered . '/"', $topic);
 
-        self::assertStringContainsString('<p>A question</p>', $this->postPage($answered));
+        self::assertSame('/forum/talk/a-topic-' . $this->topic . '/#post-' . $answered, $this->postLink($answered));
+        self::assertStringContainsString('id="post-' . $answered . '"', $this->topicPage($this->writer), 'Following the link takes the filter off.');
     }
 
     /**
@@ -231,12 +232,12 @@ final class ForumReplyTest extends FunctionalTestCase
         return (string) $response->getContent();
     }
 
-    private function postPage(int $post): string
+    private function postLink(int $post): string
     {
         $response = $this->handleRequest('/forum/post/' . $post . '/', cookies: $this->actingAs($this->writer));
-        self::assertSame(200, $response->getStatusCode());
+        self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
 
-        return (string) $response->getContent();
+        return (string) $response->headers->get('Location');
     }
 
     private function topic(string $slug): int

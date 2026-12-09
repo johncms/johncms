@@ -78,18 +78,8 @@ final class ForumLegacyRedirectResolver
                 return '/forum/';
             }
 
-            $url = '/forum/post/' . $id . '/';
-
-            $page = isset($query['page']) ? abs((int) $query['page']) : 0;
-            $start = isset($query['start']) ? abs((int) $query['start']) : 0;
-            if ($page <= 1 && $start > 0) {
-                $page = (int) floor($start / max(1, (int) $this->currentUser->user()->config->kmess)) + 1;
-            }
-            if ($page > 1) {
-                $url .= '?page=' . $page;
-            }
-
-            return $url;
+            // The link to the post finds its page itself, for whoever opens it.
+            return '/forum/post/' . $id . '/';
         }
 
         if ($act === 'new') {

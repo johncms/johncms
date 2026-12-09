@@ -44,7 +44,7 @@ use Johncms\Modules\Forum\Application\Controllers\ReplyMessageController;
 use Johncms\Modules\Forum\Application\Controllers\RestorePostController;
 use Johncms\Modules\Forum\Application\Controllers\RestoreTopicController;
 use Johncms\Modules\Forum\Application\Controllers\SetFilterByAuthorController;
-use Johncms\Modules\Forum\Application\Controllers\ShowPostController;
+use Johncms\Modules\Forum\Application\Controllers\PostLinkController;
 use Johncms\Modules\Forum\Application\Controllers\SubmitVoteController;
 use Johncms\Modules\Forum\Application\Controllers\TopicsPeriodController;
 use Johncms\Modules\Forum\Application\Controllers\UnreadTopicsController;
@@ -108,7 +108,7 @@ return static function (RouteCollection $router): void {
         $r->post('/forum/filter/{id:number}/clear', ClearFilterByAuthorController::class)->name('forum.filter_clear');
         $r->post('/forum/filter/{id:number}/set', SetFilterByAuthorController::class)->name('forum.filter_set');
         $r->get('/forum/latest-topics', LatestTopicsController::class)->name('forum.latest_topics');
-        $r->get('/forum/post/{id:number}', ShowPostController::class)->name('forum.post');
+        $r->get('/forum/post/{id:number}', PostLinkController::class)->name('forum.post');
         $r->get('/forum/poll-voters/{id:number}', PollVotersController::class)->name('forum.poll_voters');
         $r->get('/forum/visitors', ViewForumVisitorsController::class)->name('forum.visitors');
         $r->get('/forum/topic-visitors/{id:number}', ViewTopicVisitorsController::class)->name('forum.topic_visitors');

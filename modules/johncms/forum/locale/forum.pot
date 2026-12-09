@@ -65,7 +65,6 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:67
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:58
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:35
-#: modules/johncms/forum/src/Application/Controllers/ShowPostController.php:37
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:45
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:70
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:42
@@ -124,8 +123,6 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:60
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:176
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:39
-#: modules/johncms/forum/src/Application/Controllers/ShowPostController.php:39
-#: modules/johncms/forum/src/Application/Controllers/ShowPostController.php:44
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:53
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:52
 #: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:49
@@ -500,12 +497,6 @@ msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:50
 msgid "You have not selected any author"
-msgstr ""
-
-#: modules/johncms/forum/src/Application/Controllers/ShowPostController.php:35
-#: modules/johncms/forum/src/Application/Controllers/ShowPostController.php:70
-#: modules/johncms/forum/src/Application/Controllers/ShowPostController.php:75
-msgid "Show post"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:47
@@ -1755,10 +1746,6 @@ msgstr ""
 
 #: modules/johncms/forum/templates/public/section.twig:38
 msgid "There are no sections in this category"
-msgstr ""
-
-#: modules/johncms/forum/templates/public/show-post.twig:21
-msgid "Show in the topic"
 msgstr ""
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
