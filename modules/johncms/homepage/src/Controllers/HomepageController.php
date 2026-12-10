@@ -39,14 +39,15 @@ final readonly class HomepageController
         return new ViewResponse(
             '@homepage/public/index.twig',
             [
-                'canonical'   => $home,
-                'title'       => $config['meta_title'] ?? '',
-                'keywords'    => $config['meta_key'],
-                'description' => $config['meta_desc'],
-                'blocks'      => array_values(array_filter($blocks, static fn (HomepageBlock $block): bool => $block->position === HomepageBlockPosition::Content)),
-                'bottom_blocks' => array_values(array_filter($blocks, static fn (HomepageBlock $block): bool => $block->position === HomepageBlockPosition::Bottom)),
-                'site_name'   => $config['copyright'],
-                'welcome_text' => trim($config['homepage_welcome'] ?? ''),
+                'canonical'     => $home,
+                'title'         => $config['meta_title'] ?? '',
+                'keywords'      => $config['meta_key'],
+                'description'   => $config['meta_desc'],
+                'hero_blocks'   => $this->at($blocks, HomepageBlockPosition::Hero),
+                'blocks'        => $this->at($blocks, HomepageBlockPosition::Content),
+                'bottom_blocks' => $this->at($blocks, HomepageBlockPosition::Bottom),
+                'site_name'     => $config['copyright'],
+                'welcome_text'  => trim($config['homepage_welcome'] ?? ''),
             ]
         );
     }
@@ -55,6 +56,15 @@ final readonly class HomepageController
      * The site and whoever runs it, for the knowledge panel of a search engine. The logo is the one
      * set in the settings, if any: the icon of the theme is not a logo of the site.
      */
+    /**
+     * @param list<HomepageBlock> $blocks
+     * @return list<HomepageBlock>
+     */
+    private function at(array $blocks, HomepageBlockPosition $position): array
+    {
+        return array_values(array_filter($blocks, static fn (HomepageBlock $block): bool => $block->position === $position));
+    }
+
     private function describeSite(Request $request, string $home, string $name, string $logo): void
     {
         $organization = ['@type' => 'Organization', '@id' => $home . '#organization', 'name' => $name, 'url' => $home];

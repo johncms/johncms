@@ -1,0 +1,69 @@
+// A full-width band of a page that spans the content area edge to edge (.site-content--flush):
+// the sections a module opens the home page with, and the rest of that page after them.
+.site-section {
+  padding: 3.5rem 3rem;
+  border-block-end: 1px solid var(--border);
+
+  &--alt { background: var(--bg-inset); }
+
+  &__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem 1.5rem;
+    margin-block-end: 1.75rem;
+  }
+
+  &__label {
+    margin-block-end: .5rem;
+    color: var(--accent);
+    font-family: var(--bs-font-monospace);
+    font-size: .71875rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    max-inline-size: 40rem;
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -.025em;
+    overflow-wrap: anywhere;
+  }
+
+  &__desc {
+    max-inline-size: 32.5rem;
+    margin: .625rem 0 0;
+    color: var(--fg-muted);
+    font-size: .9375rem;
+    line-height: 1.55;
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: .375rem;
+    padding: .5rem .75rem;
+    border: 1px solid var(--border);
+    border-radius: .5rem;
+    color: var(--fg-muted);
+    font-family: var(--bs-font-monospace);
+    font-size: .8125rem;
+    text-decoration: none;
+    transition: color .12s, border-color .12s;
+
+    &:hover,
+    &:focus-visible { border-color: var(--border-strong); color: var(--fg); text-decoration: none; }
+  }
+
+  @media (max-width: 1200px) { padding: 2.75rem 1.75rem; }
+
+  @media (max-width: 900px) {
+    padding: 2.5rem 1.25rem;
+
+    &__title { font-size: 1.625rem; }
+  }
+}

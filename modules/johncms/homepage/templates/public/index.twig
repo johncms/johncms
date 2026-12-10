@@ -1,4 +1,5 @@
 {#
+    @var hero_blocks list<\Johncms\View\Homepage\HomepageBlock> Full-width sections opening the page, in place of the greeting.
     @var blocks list<\Johncms\View\Homepage\HomepageBlock> Module blocks, in order.
     @var bottom_blocks list<\Johncms\View\Homepage\HomepageBlock> Blocks below the navigation tiles.
     @var site_name string Site name from the system settings.
@@ -6,23 +7,32 @@
 #}
 {% extends '@theme/layouts/default.twig' %}
 
+{# Sections of their own span the content area edge to edge; the rest of the page keeps its margins inside one of them. #}
+{% block content_class %}{% if hero_blocks|default([]) %}site-content--flush{% endif %}{% endblock %}
+
 {% block content %}
-    <div class="site-home">
-        <section class="site-home__welcome" aria-labelledby="site-home-title">
-            <h1 id="site-home-title">{{ site_name }}</h1>
-            {% if welcome_text %}<p class="site-home__intro">{{ welcome_text }}</p>{% endif %}
-            {% if not app.user.isValid %}
-                <div class="site-home__actions">
-                    {% if can('registration.register') %}
-                        <a class="btn btn-primary" href="/registration">
-                            {% include '@theme/components/icon.twig' with {name: 'user-plus', size: 14} only %}
-                            {{ d__('system', 'Registration') }}
-                        </a>
-                    {% endif %}
-                    <a class="btn btn-secondary" href="/login">{{ d__('system', 'Log In') }}</a>
-                </div>
-            {% endif %}
-        </section>
+    {% set hero_blocks = hero_blocks|default([]) %}
+    {% for block in hero_blocks %}
+        {% include block.template with block.data only %}
+    {% endfor %}
+    <div class="site-home{% if hero_blocks %} site-section{% endif %}">
+        {% if not hero_blocks %}
+            <section class="site-home__welcome" aria-labelledby="site-home-title">
+                <h1 id="site-home-title">{{ site_name }}</h1>
+                {% if welcome_text %}<p class="site-home__intro">{{ welcome_text }}</p>{% endif %}
+                {% if not app.user.isValid %}
+                    <div class="site-home__actions">
+                        {% if can('registration.register') %}
+                            <a class="btn btn-primary" href="/registration">
+                                {% include '@theme/components/icon.twig' with {name: 'user-plus', size: 14} only %}
+                                {{ d__('system', 'Registration') }}
+                            </a>
+                        {% endif %}
+                        <a class="btn btn-secondary" href="/login">{{ d__('system', 'Log In') }}</a>
+                    </div>
+                {% endif %}
+            </section>
+        {% endif %}
 
         {% if blocks %}
             <div class="site-home__blocks">

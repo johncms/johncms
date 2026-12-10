@@ -112,6 +112,13 @@ Modules contribute home-page content through `HomepageBlockProviderInterface`. T
 below the section tiles. Weights still order blocks within each position. Existing providers
 need no change and keep full-width rendering unless they opt into the shared content card.
 
+`Hero` blocks open the page as full-width sections, for a site that wants a landing page instead
+of the greeting. When there is one, the greeting (with the H1 of the site name) is dropped, the
+content area loses its width limit and margins (`site-content--flush`) and the rest of the page
+goes inside one `.site-section` band. A `Hero` template is a band itself: wrap it in
+`<section class="site-section">` (`site-section--alt` for the shaded one, `__head`, `__label`,
+`__title`, `__desc`, `__link` for its heading), and let the first one carry the page's `<h1>`.
+
 ## Toasts
 
 The result of an action — saved, deleted, refused — is a toast at the top centre of the page,

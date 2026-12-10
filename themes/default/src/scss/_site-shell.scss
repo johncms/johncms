@@ -523,6 +523,17 @@
 
 .site-content.site-content--wide { max-inline-size: 76rem; }
 
+// The whole width of the content area, for a page made of full-width bands (.site-section). What
+// still sits outside the bands — the impersonation warning, the ads of the content — keeps the
+// margins of a page.
+.site-content.site-content--flush {
+  max-inline-size: none;
+  padding: 0;
+
+  > .alert,
+  > .site-ads--content { margin: 1rem 2rem; }
+}
+
 @media (max-width: 700px) {
   .site-content.site-content--contained { padding: 1.5rem 1rem 2.5rem; }
   .site-content.site-content--contained .site-page-heading h1 { font-size: 1.875rem; }
