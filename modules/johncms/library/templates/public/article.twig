@@ -107,7 +107,7 @@
                     {% if article.tags %}
                         <dt>{% include '@theme/components/icon.twig' with {name: 'tag', size: 11} only %} {{ __('Tags') }}</dt>
                         <dd class="site-lib-about__value site-lib-about__tags">
-                            {% for tag in article.tags %}<a href="/library/tags?tag={{ tag|url_encode }}">#{{ tag }}</a>{% endfor %}
+                            {% for tag in article.tags %}<a href="/library/tags/?tag={{ tag|url_encode }}">#{{ tag }}</a>{% endfor %}
                         </dd>
                     {% endif %}
                 </dl>

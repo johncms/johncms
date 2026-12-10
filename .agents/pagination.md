@@ -1,4 +1,4 @@
-# Pagination & Page Meta
+# Pagination, Page Meta & Canonical URLs
 
 ## Page Title and Description with Pagination
 
@@ -23,6 +23,55 @@ Rules:
 * Page 1 receives no suffix — `title` and `description` stay unchanged.
 * If `description` is omitted or empty, `PageMeta` uses `title` as the base for the description.
 * The separator is ` — ` (em dash with spaces), followed by the translated word "Page" from `d__('system', 'Page')`.
+
+## Canonical URL
+
+Every public page that a guest can open and a search engine can index passes an absolute
+`canonical` to its template; `@theme/layouts/base.twig` prints the `<link rel="canonical">`.
+Build it with `Johncms\Http\CanonicalUrlBuilder` (DI service), never by gluing
+`config('johncms.homeurl')` or `SiteBaseUrl` to a path by hand: the builder takes the site address
+from `SiteBaseUrl`, so every page agrees on the scheme and host.
+
+```php
+use Johncms\Http\CanonicalUrlBuilder;
+
+// in constructor: CanonicalUrlBuilder $canonicalUrls
+
+// A page without pagination.
+'canonical' => $this->canonicalUrls->build($request, '/help/smilies/'),
+
+// A paginated list: page 1 has no `page` parameter, a later page puts it after the filters.
+'canonical' => $this->canonicalUrls->buildPaginated(
+    $request,
+    '/downloads/search/',
+    $pagination->getCurrentPage(),
+    ['search' => $query],
+),
+```
+
+Rules:
+
+* **Path form.** A page path ends with `/`: `/library/`, `/library/new/`, `/downloads/top/commented/`.
+  The router accepts a path with or without the slash (routes are declared without it, see
+  `RequestPathNormalizer`), so the canonical is what tells search engines which one counts. Links
+  to the page in templates and redirects use the same form. Endpoints that are not pages (POST
+  actions, file downloads, JSON) are out of this rule.
+* **Query parameters are explicit.** Pass only the parameters that select different content (a
+  search query, a filter, a non-default sort). Never copy `$request->query`: tracking tags,
+  junk and default values must not make a second address of the same page. Leave a default out
+  (`sort=time&order=desc` in downloads, `sort=read` in the library top) — the address without it
+  is the canonical one. Keep the order of the parameters stable.
+* **The page parameter.** Use `buildPaginated()` with the current page from `Pagination`, not the
+  raw query value. A list whose pagination uses another parameter name (a discussion under a text)
+  passes it as `pageParam:`.
+* **Where it is not set.** A page only a signed-in user opens (personal lists, staff areas,
+  confirmation screens of an action) needs no canonical: no search engine sees it. Leave it out
+  when the page is a controller of its own; when one controller serves a public page and a closed
+  one alike (the guestbook and the club of the staff), keep the canonical for both rather than add
+  a condition — on a closed page it does no harm. A page
+  of search results gets `<meta name="robots" content="noindex,follow">` in its `meta` block and a
+  canonical with the search query; the empty form points to the path without parameters.
+* An error page (404, access denied) gets no canonical.
 
 ## Pagination
 

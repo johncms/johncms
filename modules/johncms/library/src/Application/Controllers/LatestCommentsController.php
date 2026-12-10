@@ -34,7 +34,7 @@ final readonly class LatestCommentsController
 
         return new ViewResponse('@library/public/latest-comments.twig', [
             'title'      => __('Latest comments'),
-            'canonical'  => $this->canonicalUrls->build($request, '/library/latest-comments'),
+            'canonical'  => $this->canonicalUrls->build($request, '/library/latest-comments/'),
             'page_title' => __('Latest comments'),
             'items'      => $this->comments->latest(LibraryCommentSubject::TYPE, self::LIMIT, 0),
             'toolbar'    => $this->toolbar->data('comments'),

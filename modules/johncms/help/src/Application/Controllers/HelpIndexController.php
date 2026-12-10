@@ -12,8 +12,8 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Help\Application\Controllers;
 
-use Johncms\Http\Request;
 use Johncms\Http\CanonicalUrlBuilder;
+use Johncms\Http\Request;
 use Johncms\Modules\Help\Application\HelpLegacyRedirectHandler;
 use Johncms\Modules\Help\Application\UseCases\GetAvatarsUseCase;
 use Johncms\Modules\Help\Application\UseCases\GetUserSmiliesUseCase;

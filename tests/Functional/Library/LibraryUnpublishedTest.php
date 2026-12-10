@@ -22,7 +22,7 @@ final class LibraryUnpublishedTest extends FunctionalTestCase
         Fixture::insert('library_tags', ['lib_text_id' => $hidden, 'tag_name' => 'secret']);
         Fixture::insert('cms_library_rating', ['st_id' => $hidden, 'user_id' => 1, 'point' => 5]);
 
-        foreach (['/library/top', '/library/top?sort=rating', '/library/top?sort=comm', '/library/new', '/library/tags?tag=secret'] as $url) {
+        foreach (['/library/top/', '/library/top/?sort=rating', '/library/top/?sort=comm', '/library/new/', '/library/tags/?tag=secret'] as $url) {
             self::assertStringNotContainsString('Hidden draft', (string) $this->handleRequest($url)->getContent(), $url);
         }
     }

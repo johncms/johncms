@@ -23,11 +23,11 @@ final readonly class LegacyRedirectHandler
         $do  = $request->queryParam('do', '');
 
         if ($act === 'lastcom') {
-            redirect('/library/latest-comments', 301);
+            redirect('/library/latest-comments/', 301);
         }
 
         if ($act === 'tags' && $request->query->has('tag')) {
-            redirect('/library/tags?tag=' . urlencode($request->queryParam('tag')), 301);
+            redirect('/library/tags/?tag=' . urlencode($request->queryParam('tag')), 301);
         }
 
         if ($id > 0 && $do === 'dir') {

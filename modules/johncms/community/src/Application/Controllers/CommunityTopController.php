@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Community\Application\Controllers;
 
-use Johncms\Modules\Community\Application\UseCases\ViewTopUseCase;
 use Johncms\Http\CanonicalUrlBuilder;
+use Johncms\Modules\Community\Application\UseCases\ViewTopUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
 use Johncms\Modules\Community\Application\Services\CommunityUserRows;

@@ -7,6 +7,7 @@ namespace Johncms\Modules\Downloads\Application\Controllers;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentDiscussionView;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Downloads\Application\Comments\DownloadsCommentSubject;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
@@ -26,7 +27,6 @@ use Johncms\NavChain;
 use Johncms\Utils\DateFormatterInterface;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\View\ViewResponse;
 use Symfony\Component\HttpFoundation\Response;
 

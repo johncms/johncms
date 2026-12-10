@@ -11,6 +11,7 @@ final class DownloadLegacyRedirectResolver
     public function __construct(
         private DownloadCategoryRepositoryInterface $categoryRepository,
         private DownloadCategoryPathService $categoryPathService,
+        private CatalogPresenter $catalog,
     ) {
     }
 
@@ -27,15 +28,10 @@ final class DownloadLegacyRedirectResolver
         }
 
         $url = $this->categoryPathService->getCategoryUrl($category);
-        $redirectQuery = [];
-
-        if (($query['sort'] ?? null) === 'name') {
-            $redirectQuery['sort'] = 'name';
-        }
-
-        if (($query['order'] ?? null) === 'asc') {
-            $redirectQuery['order'] = 'asc';
-        }
+        $redirectQuery = $this->catalog->sortQuery($this->catalog->sort(
+            is_string($query['sort'] ?? null) ? $query['sort'] : '',
+            is_string($query['order'] ?? null) ? $query['order'] : '',
+        ));
 
         $page = isset($query['page']) ? abs((int) $query['page']) : 0;
         if ($page > 1) {

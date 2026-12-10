@@ -6,10 +6,10 @@ namespace Johncms\Modules\Downloads\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Comments\Application\CommentsService;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\Comments\DownloadsCommentSubject;

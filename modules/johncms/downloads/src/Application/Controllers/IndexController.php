@@ -5,10 +5,10 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\FilePresenter;
@@ -53,14 +53,7 @@ final readonly class IndexController
         $sort = $this->catalog->sort($request->query->getString('sort'), $request->query->getString('order'));
         $meta = new PageMeta(__('Downloads'), $pagination->getCurrentPage());
         $config = config('johncms');
-        $canonicalQuery = [];
-        if ($sort['field'] !== 'time') {
-            $canonicalQuery['sort'] = $sort['field'];
-        }
-        if ($sort['order'] !== 'desc') {
-            $canonicalQuery['order'] = $sort['order'];
-        }
-        $canonical = $this->canonicalUrls->buildPaginated($request, '/downloads/', $pagination->getCurrentPage(), $canonicalQuery);
+        $canonical = $this->canonicalUrls->buildPaginated($request, '/downloads/', $pagination->getCurrentPage(), $this->catalog->sortQuery($sort));
 
         return new ViewResponse('@downloads/public/index.twig', [
             'title'        => $meta->title,

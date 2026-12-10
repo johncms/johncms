@@ -26,13 +26,20 @@ final readonly class CanonicalUrlBuilder
     }
 
     /**
+     * The first page leaves the page parameter out; any later page puts it after the filters.
+     *
      * @param array<string, mixed> $queryParams
      */
-    public function buildPaginated(Request $request, string $path, int $page, array $queryParams = []): string
-    {
-        unset($queryParams['page']);
+    public function buildPaginated(
+        Request $request,
+        string $path,
+        int $page,
+        array $queryParams = [],
+        string $pageParam = 'page',
+    ): string {
+        unset($queryParams[$pageParam]);
         if ($page > 1) {
-            $queryParams['page'] = $page;
+            $queryParams[$pageParam] = $page;
         }
 
         return $this->build($request, $path, $queryParams);

@@ -11,10 +11,10 @@
 {% endmacro %}
 {% import _self as nav %}
 <nav class="site-library__chips" aria-label="{{ __('Collections') }}">
-    {{ nav.chip('new', toolbar.current, '/library/new', 'sparkles', __('New Articles'), toolbar.new) }}
-    {{ nav.chip('search', toolbar.current, '/library/search', 'search', __('Search'), 0) }}
-    {{ nav.chip('top', toolbar.current, '/library/top', 'star', __('Rating articles'), 0) }}
-    {{ nav.chip('comments', toolbar.current, '/library/latest-comments', 'message-square', __('Latest comments'), 0) }}
+    {{ nav.chip('new', toolbar.current, '/library/new/', 'sparkles', __('New Articles'), toolbar.new) }}
+    {{ nav.chip('search', toolbar.current, '/library/search/', 'search', __('Search'), 0) }}
+    {{ nav.chip('top', toolbar.current, '/library/top/', 'star', __('Rating articles'), 0) }}
+    {{ nav.chip('comments', toolbar.current, '/library/latest-comments/', 'message-square', __('Latest comments'), 0) }}
     {% if toolbar.premod is not null %}
         {{ nav.chip('premod', toolbar.current, '/library/premod', 'shield', __('Moderation Articles'), toolbar.premod) }}
     {% endif %}

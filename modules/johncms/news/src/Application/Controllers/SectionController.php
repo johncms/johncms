@@ -5,9 +5,9 @@ declare(strict_types=1);
 namespace Johncms\Modules\News\Application\Controllers;
 
 use Johncms\Exceptions\PageNotFoundException;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\News\Application\Collections\NewsReadServiceInterface;

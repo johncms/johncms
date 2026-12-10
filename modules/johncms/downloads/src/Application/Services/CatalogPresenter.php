@@ -163,19 +163,32 @@ final readonly class CatalogPresenter
         ];
     }
 
-    private function sortUrl(string $baseUrl, string $field, string $order): string
+    /**
+     * The query of a sort: the default one, newest first, is left out, so every order has one address.
+     *
+     * @param array{field: string, order: string} $sort
+     * @return array{sort?: string, order?: string}
+     */
+    public function sortQuery(array $sort): array
     {
         $query = [];
 
-        if ($field !== 'time') {
-            $query['sort'] = $field;
+        if ($sort['field'] !== 'time') {
+            $query['sort'] = $sort['field'];
         }
 
-        if ($order !== 'desc') {
-            $query['order'] = $order;
+        if ($sort['order'] !== 'desc') {
+            $query['order'] = $sort['order'];
         }
 
-        return $baseUrl . ($query ? '?' . http_build_query($query) : '') . '#downloads-files';
+        return $query;
+    }
+
+    private function sortUrl(string $baseUrl, string $field, string $order): string
+    {
+        $query = $this->sortQuery(['field' => $field, 'order' => $order]);
+
+        return $baseUrl . ($query !== [] ? '?' . http_build_query($query) : '') . '#downloads-files';
     }
 
     /** @param array<string, int|string> $lastByDir */

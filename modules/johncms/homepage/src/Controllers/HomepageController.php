@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Homepage\Controllers;
 
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -16,6 +17,7 @@ final readonly class HomepageController
     public function __construct(
         private NavChain $navChain,
         private HomepageBlocks $blocks,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -33,7 +35,7 @@ final readonly class HomepageController
         return new ViewResponse(
             '@homepage/public/index.twig',
             [
-                'canonical'   => $config['homeurl'] . '/',
+                'canonical'   => $this->canonicalUrls->build($request, '/'),
                 'title'       => $config['meta_title'] ?? '',
                 'keywords'    => $config['meta_key'],
                 'description' => $config['meta_desc'],

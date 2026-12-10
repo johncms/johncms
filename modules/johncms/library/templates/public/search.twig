@@ -22,7 +22,7 @@
             {% include '@library/public/components/toolbar.twig' with {toolbar: toolbar} only %}
         </div>
 
-        <form action="/library/search" method="get" class="site-library__search" role="search">
+        <form action="/library/search/" method="get" class="site-library__search" role="search">
             <div class="site-search-field{% if error %} is-invalid{% endif %}">
                 <input name="search" type="search" value="{{ query }}" maxlength="64" minlength="4" required
                     placeholder="{{ __('Search query') }}" aria-label="{{ __('Search query') }}"

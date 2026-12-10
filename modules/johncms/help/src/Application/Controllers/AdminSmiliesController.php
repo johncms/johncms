@@ -17,8 +17,6 @@ use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\Request;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Help\Application\UseCases\GetAdminSmiliesUseCase;
 use Johncms\NavChain;
@@ -32,11 +30,10 @@ final readonly class AdminSmiliesController
         private GetAdminSmiliesUseCase $adminSmilies,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
-    public function __invoke(Request $request): ViewResponse
+    public function __invoke(): ViewResponse
     {
         if (! $this->accessChecker->allows(CorePermissions::SMILIES_ADMIN_USE)) {
             return new ViewResponse(
@@ -69,7 +66,6 @@ final readonly class AdminSmiliesController
             '@help/public/smilies-list.twig',
             [
                 'title'                => $meta->title,
-                'canonical'            => $this->canonicalUrls->buildPaginated($request, '/help/smilies/admin/', $pagination->getCurrentPage()),
                 'page_title'           => $title,
                 'description'          => $meta->description,
                 'items'                => $this->adminSmilies->getPage($pagination->getPerPage(), $pagination->getOffset()),

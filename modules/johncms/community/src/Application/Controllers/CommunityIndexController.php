@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Community\Application\Controllers;
 
-use Johncms\Http\Request;
 use Johncms\Http\CanonicalUrlBuilder;
+use Johncms\Http\Request;
 use Johncms\Modules\Community\Application\UseCases\ViewIndexUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;

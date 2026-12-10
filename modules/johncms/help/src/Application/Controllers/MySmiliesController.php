@@ -13,8 +13,6 @@ declare(strict_types=1);
 namespace Johncms\Modules\Help\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
-use Johncms\Http\Request;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
@@ -31,11 +29,10 @@ final readonly class MySmiliesController
         private GetMySmiliesUseCase $mySmilies,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
-        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
-    public function __invoke(Request $request): ViewResponse
+    public function __invoke(): ViewResponse
     {
         if (! $this->currentUser->isValid()) {
             return new ViewResponse(
@@ -70,7 +67,6 @@ final readonly class MySmiliesController
             '@help/public/my-smilies-list.twig',
             [
                 'title'       => $meta->title,
-                'canonical'   => $this->canonicalUrls->buildPaginated($request, '/help/smilies/my/', $pagination->getCurrentPage()),
                 'page_title'  => $title,
                 'description' => $meta->description,
                 'items'       => $this->mySmilies->getPage($pagination->getPerPage(), $pagination->getOffset()),

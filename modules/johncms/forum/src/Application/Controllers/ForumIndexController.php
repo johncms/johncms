@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\Controllers;
 
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Forum\Application\Services\UnreadTopicsCounter;
 use Johncms\Modules\Forum\Application\Services\ForumLegacyRedirectResolver;
 use Johncms\Modules\Forum\Application\UseCases\ViewForumIndexUseCase;
@@ -19,6 +20,7 @@ final readonly class ForumIndexController
         private ForumLegacyRedirectResolver $legacyRedirectResolver,
         private ViewForumIndexUseCase $viewForumIndexUseCase,
         private UnreadTopicsCounter $unreadTopics,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -36,7 +38,7 @@ final readonly class ForumIndexController
         return new ViewResponse(
             '@forum/public/index.twig',
             [
-                'canonical'    => (string) config('johncms.homeurl') . '/forum/',
+                'canonical'    => $this->canonicalUrls->build($request, '/forum/'),
                 'keywords'     => $result->keywords,
                 'description'  => $result->description,
                 'title'        => __('Forum'),

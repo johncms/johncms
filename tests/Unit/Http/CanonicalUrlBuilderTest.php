@@ -64,4 +64,20 @@ final class CanonicalUrlBuilderTest extends TestCase
             ),
         );
     }
+
+    public function testLaterPageUsesTheGivenPageParameterAfterTheFilters(): void
+    {
+        $request = Request::create('https://example.com/library/fiction/story-7/?part=2&comments_page=4&page=9');
+
+        self::assertSame(
+            'https://example.com/library/fiction/story-7/?part=2&comments_page=4',
+            $this->builder->buildPaginated(
+                request:     $request,
+                path:        '/library/fiction/story-7/',
+                page:        4,
+                queryParams: ['part' => 2, 'comments_page' => 9],
+                pageParam:   'comments_page',
+            ),
+        );
+    }
 }

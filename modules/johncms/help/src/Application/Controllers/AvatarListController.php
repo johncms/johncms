@@ -12,10 +12,10 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Help\Application\Controllers;
 
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Help\Application\UseCases\GetAvatarsUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;

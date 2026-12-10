@@ -5,12 +5,12 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Downloads\Application\Access\DownloadsAccess;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Application\Services\CatalogPresenter;
 use Johncms\Modules\Downloads\Application\Services\DownloadCategoryPathService;
@@ -58,14 +58,7 @@ final readonly class DownloadCategoryController
         $sort = $this->catalog->sort($request->query->getString('sort'), $request->query->getString('order'));
         $meta = new PageMeta($title, $pagination->getCurrentPage());
         $config = config('johncms');
-        $canonicalQuery = [];
-        if ($sort['field'] !== 'time') {
-            $canonicalQuery['sort'] = $sort['field'];
-        }
-        if ($sort['order'] !== 'desc') {
-            $canonicalQuery['order'] = $sort['order'];
-        }
-        $canonical = $this->canonicalUrls->buildPaginated($request, $categoryUrl, $pagination->getCurrentPage(), $canonicalQuery);
+        $canonical = $this->canonicalUrls->buildPaginated($request, $categoryUrl, $pagination->getCurrentPage(), $this->catalog->sortQuery($sort));
         $totalNew = DownloadFile::query()
             ->where('type', 2)
             ->where('time', '>', time() - FilePresenter::NEW_FILE_PERIOD)

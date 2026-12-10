@@ -137,15 +137,18 @@ final readonly class ArticleController
         $this->navChain->add($pageTitle);
 
         $rate = new Rating($id);
-        $canonicalPages = array_filter(
-            [self::PART => $part, $comments->getPageParamName() => $isLastPart ? $comments->getCurrentPage() : 1],
-            static fn (int $page): bool => $page > 1,
+        $canonical = $this->canonicalUrls->buildPaginated(
+            request:     $request,
+            path:        $subject->url,
+            page:        $isLastPart ? $comments->getCurrentPage() : 1,
+            queryParams: $part > 1 ? [self::PART => $part] : [],
+            pageParam:   $comments->getPageParamName(),
         );
 
         return new ViewResponse('@library/public/article.twig', [
             'title'       => $meta->title,
             'page_title'  => $pageTitle,
-            'canonical'   => $this->canonicalUrls->build($request, $subject->url, $canonicalPages),
+            'canonical'   => $canonical,
             'article'     => [
                 'id'        => $id,
                 'url'       => $article->url,

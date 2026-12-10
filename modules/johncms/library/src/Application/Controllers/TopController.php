@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Controllers;
 
-use Johncms\Http\PageMeta;
 use Johncms\Http\CanonicalUrlBuilder;
+use Johncms\Http\PageMeta;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
@@ -38,7 +38,7 @@ final readonly class TopController
 
         $pageTitle = __('Rating articles');
         $meta = new PageMeta($pageTitle . ' — ' . __('Library'), 1);
-        $canonical = $this->canonicalUrls->build($request, '/library/top', $sort === 'read' ? [] : ['sort' => $sort]);
+        $canonical = $this->canonicalUrls->build($request, '/library/top/', $sort === 'read' ? [] : ['sort' => $sort]);
 
         $this->navChain->add(__('Library'), '/library/');
         $this->navChain->add($pageTitle);
@@ -55,9 +55,9 @@ final readonly class TopController
             'description' => $meta->description,
             'canonical'   => $canonical,
             'sorts'       => [
-                ['label' => __('Most readings'), 'url' => '/library/top',             'active' => $sort === 'read'],
-                ['label' => __('By rating'),     'url' => '/library/top?sort=rating', 'active' => $sort === 'rating'],
-                ['label' => __('By comments'),   'url' => '/library/top?sort=comm',   'active' => $sort === 'comm'],
+                ['label' => __('Most readings'), 'url' => '/library/top/',             'active' => $sort === 'read'],
+                ['label' => __('By rating'),     'url' => '/library/top/?sort=rating', 'active' => $sort === 'rating'],
+                ['label' => __('By comments'),   'url' => '/library/top/?sort=comm',   'active' => $sort === 'comm'],
             ],
             'articles'    => $this->articleCards->present($texts, $this->sectionTree->read()),
             'toolbar'     => $this->toolbar->data('top'),

@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Community\Application\Controllers;
 
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Community\Application\UseCases\ViewSearchUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -35,7 +35,7 @@ final readonly class CommunitySearchController
         $pageTitle = __('User Search');
         $this->navChain->add($pageTitle);
 
-        $search = trim(rawurldecode($request->queryParam('search', '')));
+        $search = trim($request->queryParam('search', ''));
         $errors = $this->viewSearchUseCase->validate($search);
         $hasSearch = $search !== '' && $errors === [];
 

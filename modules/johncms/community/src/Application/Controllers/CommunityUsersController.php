@@ -4,11 +4,11 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Community\Application\Controllers;
 
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Community\Application\UseCases\ViewUsersUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;

@@ -4,11 +4,11 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Application\Controllers;
 
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Downloads\Application\UseCases\SearchFilesUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;

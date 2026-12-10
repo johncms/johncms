@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Library\Application\Controllers;
 
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
-use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Sections\LibrarySectionTreeReader;
@@ -66,7 +66,7 @@ final readonly class SearchController
         }
         $canonical = $this->canonicalUrls->buildPaginated(
             $request,
-            '/library/search',
+            '/library/search/',
             $searched ? $pagination->getCurrentPage() : 1,
             $canonicalQuery,
         );

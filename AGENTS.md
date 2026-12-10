@@ -12,7 +12,7 @@ guide first:
 
 * Module layers, dependency rules, refactoring principles, repository rules → read `.agents/architecture.md`
 * Actions with access checks (guard → context → action), exception mapping → read `.agents/access-guard.md`
-* Paginated lists, page titles / meta description → read `.agents/pagination.md`
+* Paginated lists, page titles / meta description, canonical URLs → read `.agents/pagination.md`
 * Caching values, cache tags and invalidation → read `.agents/caching.md`
 * Changing the database schema, moving data, migrations → read `.agents/migrations.md`
 * Adding comments to a module's objects, deciding who may read a discussion, mentions (`@login`) → read `.agents/comments.md`
