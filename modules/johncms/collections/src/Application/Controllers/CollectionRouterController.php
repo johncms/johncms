@@ -126,9 +126,9 @@ final readonly class CollectionRouterController
         $perPage = isset($collection->settings['per_page']) ? (int) $collection->settings['per_page'] : null;
         $pagination = $this->paginationFactory->create($this->listItems->count($collection->id, $sectionId, $at), $perPage);
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $items = $this->listItems->getPage($collection->id, $sectionId, $pagination->getPerPage(), $pagination->getOffset(), $at);

@@ -59,9 +59,9 @@ final readonly class UserBansController
 
         $pagination = $this->paginationFactory->create($this->getBans->count($user));
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $base = '/admin/users/' . $user->id . '/bans';

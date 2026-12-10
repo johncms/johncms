@@ -33,9 +33,9 @@ final readonly class ContactMessageListController
         $status = ContactMessageStatus::tryFromString(is_string($statusParam) ? $statusParam : null);
 
         $pagination = $this->paginationFactory->create($this->messages->count($status));
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $title = __('Contact messages');

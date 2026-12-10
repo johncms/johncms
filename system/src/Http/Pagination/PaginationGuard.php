@@ -21,12 +21,11 @@ final readonly class PaginationGuard
     }
 
     /**
-     * Returns the URL to redirect to when the requested page is not canonical:
-     * an explicit page=1 or an invalid value leads to the URL without the page
-     * parameter, an out-of-range page leads to the last page. Returns null when
-     * the requested page is valid.
+     * Returns the redirect for a request of a non-canonical page: an explicit page=1 or an
+     * invalid value moves permanently to the URL without the page parameter, an out-of-range
+     * page moves temporarily to the last page. Returns null when the requested page is valid.
      */
-    public function redirectUrl(Pagination $pagination): ?string
+    public function redirect(Pagination $pagination): ?PaginationRedirect
     {
         $paramName = $pagination->getPageParamName();
         $queryParams = $this->request()->query->all();
@@ -38,11 +37,11 @@ final readonly class PaginationGuard
         $page = is_scalar($raw) ? filter_var($raw, FILTER_VALIDATE_INT) : false;
 
         if ($page === false || $page <= 1) {
-            return $pagination->getUrl(1);
+            return PaginationRedirect::permanent($pagination->getUrl(1));
         }
 
         if ($page > $pagination->getTotalPages()) {
-            return $pagination->getUrl($pagination->getTotalPages());
+            return PaginationRedirect::temporary($pagination->getUrl($pagination->getTotalPages()));
         }
 
         return null;

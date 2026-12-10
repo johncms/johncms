@@ -62,9 +62,9 @@ final readonly class SearchController
 
         $pagination = $this->paginationFactory->create($this->useCase->count($rawQuery, $searchInDescription));
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $result = $this->useCase->getPage($rawQuery, $searchInDescription, $pagination->getPerPage(), $pagination->getOffset());

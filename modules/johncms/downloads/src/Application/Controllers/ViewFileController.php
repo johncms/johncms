@@ -121,9 +121,9 @@ final readonly class ViewFileController
         // The discussion of the file is shown under it; its pages are those of this page.
         $subject = $this->commentSubject->forFile($file);
         $comments = $subject !== null ? $this->discussion->pagination($subject) : null;
-        $redirectUrl = $comments !== null ? $this->paginationGuard->redirectUrl($comments) : null;
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $comments !== null ? $this->paginationGuard->redirect($comments) : null;
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $pageTitle = $file->rus_name;

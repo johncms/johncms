@@ -45,9 +45,9 @@ final readonly class PremodController
         $total = LibraryText::query()->where('premod', 0)->count();
 
         $pagination = $this->paginationFactory->create($total);
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $articles = LibraryText::query()

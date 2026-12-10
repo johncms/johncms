@@ -24,9 +24,9 @@ final readonly class FilesController
     public function __invoke(): ViewResponse
     {
         $pagination = $this->paginationFactory->create($this->getAttachedFilesUseCase->count());
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $this->navChain->add(__('My Account'), '/profile/account');

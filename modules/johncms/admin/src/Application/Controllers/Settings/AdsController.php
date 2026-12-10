@@ -46,9 +46,9 @@ final readonly class AdsController
 
         $pagination = $this->paginationFactory->create($this->getList->count($type));
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $ads = $this->getList->getPage($type, $pagination->getPerPage(), $pagination->getOffset());

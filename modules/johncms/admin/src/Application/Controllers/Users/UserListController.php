@@ -42,9 +42,9 @@ final readonly class UserListController
         $filter = $this->filterMapper->fromQuery($request->query->all());
         $pagination = $this->paginationFactory->create($this->getUserList->count($filter));
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $stats = $this->getUserList->stats();

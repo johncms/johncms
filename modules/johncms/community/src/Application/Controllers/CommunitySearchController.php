@@ -41,9 +41,9 @@ final readonly class CommunitySearchController
 
         $pagination = $this->paginationFactory->create($hasSearch ? $this->viewSearchUseCase->count($search) : 0);
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $total = $pagination->getTotal();

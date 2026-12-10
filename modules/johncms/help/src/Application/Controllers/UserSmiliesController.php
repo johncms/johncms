@@ -59,9 +59,9 @@ final readonly class UserSmiliesController
 
         $pagination = $this->paginationFactory->create(total: $this->userSmilies->count($cat), perPage: 32);
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $meta = new PageMeta($title . ' — ' . __('Smiles'), $pagination->getCurrentPage());

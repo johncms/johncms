@@ -49,9 +49,9 @@ final readonly class ArticleController
         }
         $subject = $this->commentSubject->forArticle($article);
         $pagination = $this->discussion->pagination($subject);
-        $redirect = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirect !== null) {
-            redirect($redirect);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
         $metadata = $article->metadata();
         $meta = new PageMeta($metadata['title'], $pagination->getCurrentPage(), $metadata['description']);

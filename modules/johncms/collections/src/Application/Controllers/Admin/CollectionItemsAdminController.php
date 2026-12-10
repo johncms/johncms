@@ -79,9 +79,9 @@ final readonly class CollectionItemsAdminController
         $tree = $this->listItems->sectionTree($collection_id);
         $pagination = $this->paginationFactory->create($this->listItems->count($collection_id, $filter, $tree));
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $listUrl = $pagination->getUrl($pagination->getCurrentPage());

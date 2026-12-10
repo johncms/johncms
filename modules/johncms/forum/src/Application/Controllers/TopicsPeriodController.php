@@ -56,9 +56,9 @@ final readonly class TopicsPeriodController
         $this->navChain->add($caption);
 
         $pagination = $this->paginationFactory->create($result->total, null, 'page', $page);
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         return new ViewResponse(

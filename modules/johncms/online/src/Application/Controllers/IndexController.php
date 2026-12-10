@@ -33,9 +33,9 @@ final readonly class IndexController
 
         $pagination = $this->paginationFactory->create($this->onlineUsers->count());
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $meta = new PageMeta($pageTitle . ' — ' . __('Online'), $pagination->getCurrentPage());

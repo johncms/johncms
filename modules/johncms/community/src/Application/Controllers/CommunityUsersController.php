@@ -37,9 +37,9 @@ final readonly class CommunityUsersController
 
         $pagination = $this->paginationFactory->create($this->viewUsersUseCase->count());
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $total = $pagination->getTotal();

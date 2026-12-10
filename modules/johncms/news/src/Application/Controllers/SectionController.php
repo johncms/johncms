@@ -42,9 +42,9 @@ final readonly class SectionController
         $id = $section?->record->id;
         $total = $this->news->count(new NewsQueryDTO(sectionId: $id));
         $pagination = $this->paginationFactory->create($total);
-        $redirect = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirect !== null) {
-            redirect($redirect);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $canonicalPath = $section->url ?? '/news/';

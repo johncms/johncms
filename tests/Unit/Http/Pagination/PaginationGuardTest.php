@@ -6,11 +6,13 @@ namespace Tests\Unit\Http\Pagination;
 
 use Johncms\Http\Pagination\Pagination;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Pagination\PaginationRedirect;
 use Johncms\Http\QueryStringBuilder;
 use Johncms\Http\Request;
 use Johncms\View\RendererInterface;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\RequestStack;
+use Symfony\Component\HttpFoundation\Response;
 
 final class PaginationGuardTest extends TestCase
 {
@@ -18,21 +20,25 @@ final class PaginationGuardTest extends TestCase
     {
         $request = $this->makeRequest([]);
 
-        self::assertNull($this->guard($request)->redirectUrl($this->makePagination($request)));
+        self::assertNull($this->guard($request)->redirect($this->makePagination($request)));
     }
 
     public function testNoRedirectForValidPageInRange(): void
     {
         $request = $this->makeRequest(['page' => '3']);
 
-        self::assertNull($this->guard($request)->redirectUrl($this->makePagination($request)));
+        self::assertNull($this->guard($request)->redirect($this->makePagination($request)));
     }
 
     public function testExplicitFirstPageRedirectsToUrlWithoutPageParameter(): void
     {
         $request = $this->makeRequest(['page' => '1']);
 
-        self::assertSame('/guestbook/', $this->guard($request)->redirectUrl($this->makePagination($request)));
+        $this->assertRedirect(
+            expectedUrl: '/guestbook/',
+            expectedStatus: Response::HTTP_MOVED_PERMANENTLY,
+            redirect: $this->guard($request)->redirect($this->makePagination($request)),
+        );
     }
 
     public function testInvalidPageValueRedirectsToUrlWithoutPageParameter(): void
@@ -40,10 +46,11 @@ final class PaginationGuardTest extends TestCase
         foreach (['abc', '0', '-5', '2.5'] as $value) {
             $request = $this->makeRequest(['page' => $value]);
 
-            self::assertSame(
-                '/guestbook/',
-                $this->guard($request)->redirectUrl($this->makePagination($request)),
-                'page=' . $value
+            $this->assertRedirect(
+                expectedUrl: '/guestbook/',
+                expectedStatus: Response::HTTP_MOVED_PERMANENTLY,
+                redirect: $this->guard($request)->redirect($this->makePagination($request)),
+                message: 'page=' . $value,
             );
         }
     }
@@ -52,16 +59,21 @@ final class PaginationGuardTest extends TestCase
     {
         $request = $this->makeRequest(['page' => ['2']]);
 
-        self::assertSame('/guestbook/', $this->guard($request)->redirectUrl($this->makePagination($request)));
+        $this->assertRedirect(
+            expectedUrl: '/guestbook/',
+            expectedStatus: Response::HTTP_MOVED_PERMANENTLY,
+            redirect: $this->guard($request)->redirect($this->makePagination($request)),
+        );
     }
 
     public function testOutOfRangePageRedirectsToLastPage(): void
     {
         $request = $this->makeRequest(['page' => '99']);
 
-        self::assertSame(
-            '/guestbook/?page=5',
-            $this->guard($request)->redirectUrl($this->makePagination($request, total: 50))
+        $this->assertRedirect(
+            expectedUrl: '/guestbook/?page=5',
+            expectedStatus: Response::HTTP_FOUND,
+            redirect: $this->guard($request)->redirect($this->makePagination($request, total: 50)),
         );
     }
 
@@ -69,10 +81,18 @@ final class PaginationGuardTest extends TestCase
     {
         $request = $this->makeRequest(['page' => '2']);
 
-        self::assertSame(
-            '/guestbook/',
-            $this->guard($request)->redirectUrl($this->makePagination($request, total: 5))
+        $this->assertRedirect(
+            expectedUrl: '/guestbook/',
+            expectedStatus: Response::HTTP_FOUND,
+            redirect: $this->guard($request)->redirect($this->makePagination($request, total: 5)),
         );
+    }
+
+    private function assertRedirect(string $expectedUrl, int $expectedStatus, ?PaginationRedirect $redirect, string $message = ''): void
+    {
+        self::assertNotNull($redirect, $message);
+        self::assertSame($expectedUrl, $redirect->url, $message);
+        self::assertSame($expectedStatus, $redirect->status, $message);
     }
 
     private function guard(Request $request): PaginationGuard

@@ -331,6 +331,7 @@ return static function (ContainerConfigurator $container): void {
                 // would be an empty request assembled from the globals of whoever asked first.
                 ROOT_PATH . 'system/src/Http/Request.php',
                 ROOT_PATH . 'system/src/Http/Pagination/Pagination.php',
+                ROOT_PATH . 'system/src/Http/Pagination/PaginationRedirect.php',
                 ROOT_PATH . 'system/src/Http/UploadedFileDTO.php',
                 ROOT_PATH . 'system/src/Security/ClientInfoDTO.php',
                 // A policy is a value object a module builds itself, and the exception carries a

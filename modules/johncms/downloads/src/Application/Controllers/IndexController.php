@@ -45,9 +45,9 @@ final readonly class IndexController
         $categories = $this->catalog->categories(0);
         $totalFiles = $this->catalog->countFiles(0);
         $pagination = $this->paginationFactory->create(total: $totalFiles, fragment: 'downloads-files');
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $sort = $this->catalog->sort($request->query->getString('sort'), $request->query->getString('order'));

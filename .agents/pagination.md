@@ -81,7 +81,7 @@ Components:
 
 * `PaginationFactory` (DI service) — builds a `Pagination` from a total count. Inject it into controllers.
 * `Pagination` — immutable, no service-locator: holds page math (`getOffset()`, `getPerPage()`, `getCurrentPage()`, `getTotalPages()`, `hasPages()`), builds URLs (`getUrl()`), exposes items (`getItems()`), and renders the template (`render()`).
-* `PaginationGuard` (DI service) — returns a redirect URL for non-canonical pages; it does **not** redirect itself (keeps it testable). The controller calls `redirect()` explicitly.
+* `PaginationGuard` (DI service) — returns a `PaginationRedirect` (URL and status) for non-canonical pages; it does **not** redirect itself (keeps it testable). The controller calls `redirect()` explicitly and passes the status on.
 
 ### Controller flow
 
@@ -97,9 +97,9 @@ $pagination = $this->paginationFactory->create($this->listUseCase->count());
 
 // 2. Canonical-page guard — only on the GET/render branch, never after a POST action.
 if ($this->request->getMethod() !== 'POST') {
-    $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-    if ($redirectUrl !== null) {
-        redirect($redirectUrl);
+    $pageRedirect = $this->paginationGuard->redirect($pagination);
+    if ($pageRedirect !== null) {
+        redirect($pageRedirect->url, $pageRedirect->status);
     }
 }
 
@@ -140,4 +140,7 @@ Repositories take explicit `limit`/`offset` and return `Collection`; never call 
 * `render(withRange: true)` also says which records the page shows out of how many ("Showing 21–40
   of 151") beside the links. Use it for a long list whose total is not in sight at its end (the news
   of a section); a short list or one that shows its total next to the links leaves it off.
-* Redirect statuses are 302 for now (matching the old fork); the canonical strip may become 301 later if `redirect()` gains a status parameter.
+* Redirect statuses differ by how long the answer holds. `?page=1` and a malformed value never
+  become a page of their own, so they move with 301. A page past the end may appear once the list
+  grows, so it moves with 302: a browser keeps a 301 in its cache and would go on redirecting after
+  the page exists.

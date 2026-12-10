@@ -77,9 +77,9 @@ final readonly class CommentsController
         }
 
         $pagination = $this->view->pagination($object);
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            return new RedirectResponse($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            return new RedirectResponse($pageRedirect->url, $pageRedirect->status);
         }
 
         $total = $pagination->getTotal();

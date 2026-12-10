@@ -35,9 +35,9 @@ final readonly class ConsentListController
         $total = $this->repository->count();
         $pagination = $this->paginationFactory->create($total);
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $successMessage = $this->session->getFlash('success_message');

@@ -36,9 +36,9 @@ final readonly class ConsentLogController
         $total = $this->repository->count();
         $pagination = $this->paginationFactory->create($total);
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $entries = $this->repository->getPage($pagination->getPerPage(), $pagination->getOffset());

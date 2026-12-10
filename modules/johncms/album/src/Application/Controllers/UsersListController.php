@@ -36,9 +36,9 @@ final readonly class UsersListController
 
         $pagination = $this->paginationFactory->create($this->useCase->count($gender));
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $total = $pagination->getTotal();

@@ -83,9 +83,9 @@ final readonly class ShowPhotoController
         if ($this->discussionAccess->allowsReading()) {
             $subject = $this->commentSubject->forAccessiblePhoto($albumPhoto);
             $pagination = $this->discussion->pagination($subject);
-            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-            if ($redirectUrl !== null) {
-                return new RedirectResponse($redirectUrl);
+            $pageRedirect = $this->paginationGuard->redirect($pagination);
+            if ($pageRedirect !== null) {
+                return new RedirectResponse($pageRedirect->url, $pageRedirect->status);
             }
             $discussion = $this->discussion->data($subject, $pagination) + ['titled' => true];
         }

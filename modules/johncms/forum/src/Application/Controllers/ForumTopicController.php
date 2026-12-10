@@ -96,9 +96,9 @@ final readonly class ForumTopicController
             'page',
             $page
         );
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $meta = new PageMeta($result->title, $page, $topic->calculated_meta_description);

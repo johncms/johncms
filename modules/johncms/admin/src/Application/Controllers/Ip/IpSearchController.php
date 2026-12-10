@@ -43,9 +43,9 @@ final readonly class IpSearchController
 
         $pagination = $this->paginationFactory->create($this->searchUsersByIp->count($search, $searchMode));
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $result = $this->searchUsersByIp->getPage($search, $searchMode, $pagination->getPerPage(), $pagination->getOffset());

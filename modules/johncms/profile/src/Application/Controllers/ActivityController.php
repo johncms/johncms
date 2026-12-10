@@ -46,9 +46,9 @@ final readonly class ActivityController
         try {
             $pagination = $this->paginationFactory->create($this->getActivityUseCase->count($id, $type));
 
-            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-            if ($redirectUrl !== null) {
-                redirect($redirectUrl);
+            $pageRedirect = $this->paginationGuard->redirect($pagination);
+            if ($pageRedirect !== null) {
+                redirect($pageRedirect->url, $pageRedirect->status);
             }
 
             $result = $this->getActivityUseCase->getPage(

@@ -33,9 +33,9 @@ final readonly class GuestController
 
         $pagination = $this->paginationFactory->create($this->onlineGuests->count());
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $meta = new PageMeta($pageTitle . ' — ' . __('Online'), $pagination->getCurrentPage());

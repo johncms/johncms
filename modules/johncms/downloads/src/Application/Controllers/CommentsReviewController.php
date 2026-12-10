@@ -51,9 +51,9 @@ final readonly class CommentsReviewController
         }
 
         $pagination = $this->paginationFactory->create($this->comments->countOfType(DownloadsCommentSubject::TYPE));
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            return new RedirectResponse($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            return new RedirectResponse($pageRedirect->url, $pageRedirect->status);
         }
 
         $pageTitle = __('Review comments');

@@ -47,9 +47,9 @@ final readonly class SearchController
             $spec = new NewsQueryDTO(search: $tags ? '' : $term, tag: $tags ? $term : null);
             $total = $this->news->count($spec);
             $pager = $this->paginationFactory->create($total);
-            $redirect = $this->paginationGuard->redirectUrl($pager);
-            if ($redirect !== null) {
-                redirect($redirect);
+            $pageRedirect = $this->paginationGuard->redirect($pager);
+            if ($pageRedirect !== null) {
+                redirect($pageRedirect->url, $pageRedirect->status);
             }
             $articles = array_map(
                 static fn ($entry): array => $entry->toTemplate(),

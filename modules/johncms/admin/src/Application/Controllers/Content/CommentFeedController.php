@@ -30,9 +30,9 @@ final readonly class CommentFeedController
     {
         $pagination = $this->paginationFactory->create($this->getCommentFeed->count());
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $title = __('Comments');

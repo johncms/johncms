@@ -44,9 +44,9 @@ final readonly class BanListController
         $filter = $this->filterMapper->fromQuery($request->query->all());
         $pagination = $this->paginationFactory->create($this->getBanList->count($filter));
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $entries = $this->getBanList->getPage($filter, $pagination->getPerPage(), $pagination->getOffset());

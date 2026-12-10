@@ -99,9 +99,9 @@ final readonly class GuestbookController
         $pagination = $this->paginationFactory->create(total: $this->guestbookEntries->count($adminClub), fragment: 'guestbook-feed');
 
         if ($request->getMethod() !== 'POST') {
-            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-            if ($redirectUrl !== null) {
-                redirect($redirectUrl);
+            $pageRedirect = $this->paginationGuard->redirect($pagination);
+            if ($pageRedirect !== null) {
+                redirect($pageRedirect->url, $pageRedirect->status);
             }
         }
 

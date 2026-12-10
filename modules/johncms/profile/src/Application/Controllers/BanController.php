@@ -46,9 +46,9 @@ final readonly class BanController
         try {
             $pagination = $this->paginationFactory->create($this->getBanHistoryUseCase->count($id));
 
-            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-            if ($redirectUrl !== null) {
-                redirect($redirectUrl);
+            $pageRedirect = $this->paginationGuard->redirect($pagination);
+            if ($pageRedirect !== null) {
+                redirect($pageRedirect->url, $pageRedirect->status);
             }
 
             $dto = $this->getBanHistoryUseCase->getPage($id, $pagination->getPerPage(), $pagination->getOffset());

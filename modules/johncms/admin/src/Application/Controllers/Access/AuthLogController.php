@@ -42,9 +42,9 @@ final readonly class AuthLogController
         $filter = $this->filterMapper->fromQuery($request->query->all());
         $pagination = $this->paginationFactory->create($this->getAuthLog->count($filter));
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $userName = $filter->userId === null ? null : $this->getAuthLog->userName($filter->userId);

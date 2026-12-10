@@ -50,9 +50,9 @@ final readonly class DownloadCategoryController
         $categories = $this->catalog->categories($category->id);
         $totalFiles = $this->catalog->countFiles($category->id);
         $pagination = $this->paginationFactory->create(total: $totalFiles, fragment: 'downloads-files');
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $sort = $this->catalog->sort($request->query->getString('sort'), $request->query->getString('order'));

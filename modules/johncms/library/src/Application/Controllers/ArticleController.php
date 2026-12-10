@@ -92,9 +92,9 @@ final readonly class ArticleController
             pageParamName: self::PART,
             foreignParams: [$comments->getPageParamName()],
         );
-        $redirectUrl = $this->paginationGuard->redirectUrl($parts);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($parts);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
         $part = $parts->getCurrentPage();
         $isLastPart = $part === count($pages);
@@ -102,9 +102,9 @@ final readonly class ArticleController
         if (! $isLastPart && $request->query->has($comments->getPageParamName())) {
             redirect($parts->getUrl($part), Response::HTTP_MOVED_PERMANENTLY);
         }
-        $redirectUrl = $isLastPart ? $this->paginationGuard->redirectUrl($comments) : null;
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $isLastPart ? $this->paginationGuard->redirect($comments) : null;
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $pageTitle = (string) $article->name;

@@ -59,9 +59,9 @@ final readonly class CollectionsAdminController
     {
         $pagination = $this->paginationFactory->create($this->listCollections->count());
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $collections = $this->listCollections->getPage($pagination->getPerPage(), $pagination->getOffset());

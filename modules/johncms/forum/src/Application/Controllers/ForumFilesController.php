@@ -65,9 +65,9 @@ final readonly class ForumFilesController
         $viewData = $result->viewData;
         if ($result->template === '@forum/public/files-list.twig') {
             $pagination = $this->paginationFactory->create((int) ($viewData['total'] ?? 0), null, 'page', $page);
-            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-            if ($redirectUrl !== null) {
-                redirect($redirectUrl);
+            $pageRedirect = $this->paginationGuard->redirect($pagination);
+            if ($pageRedirect !== null) {
+                redirect($pageRedirect->url, $pageRedirect->status);
             }
             $viewData['pagination'] = $pagination->hasPages() ? $pagination->render(withRange: true) : null;
         }

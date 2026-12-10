@@ -56,9 +56,9 @@ final readonly class KarmaController
         try {
             $pagination = $this->paginationFactory->create($this->getKarmaListUseCase->count($id, $type));
 
-            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-            if ($redirectUrl !== null) {
-                redirect($redirectUrl);
+            $pageRedirect = $this->paginationGuard->redirect($pagination);
+            if ($pageRedirect !== null) {
+                redirect($pageRedirect->url, $pageRedirect->status);
             }
 
             $dto = $this->getKarmaListUseCase->getPage($id, $type, $pagination->getPerPage(), $pagination->getOffset());
@@ -79,9 +79,9 @@ final readonly class KarmaController
 
         $pagination = $this->paginationFactory->create($this->getNewKarmaUseCase->count());
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $dto = $this->getNewKarmaUseCase->getPage($pagination->getPerPage(), $pagination->getOffset());

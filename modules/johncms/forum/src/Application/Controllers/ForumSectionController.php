@@ -67,9 +67,9 @@ final readonly class ForumSectionController
 
         if ($result->template === '@forum/public/topics.twig') {
             $pagination = $this->paginationFactory->create((int) $result->viewData['total'], null, 'page', $page);
-            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-            if ($redirectUrl !== null) {
-                redirect($redirectUrl);
+            $pageRedirect = $this->paginationGuard->redirect($pagination);
+            if ($pageRedirect !== null) {
+                redirect($pageRedirect->url, $pageRedirect->status);
             }
             $extra['pagination'] = $pagination->hasPages() ? $pagination->render(withRange: true) : null;
 

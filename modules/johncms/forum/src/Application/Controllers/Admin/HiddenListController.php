@@ -46,9 +46,9 @@ final readonly class HiddenListController
         $filter = $this->filterMapper->fromQuery($request->query->all());
         $pagination = $this->paginationFactory->create($this->hidden->count($filter));
 
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $posts = $filter->tab === HiddenListTab::POSTS;

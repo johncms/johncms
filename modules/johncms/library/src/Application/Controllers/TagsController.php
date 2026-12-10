@@ -55,9 +55,9 @@ final readonly class TagsController
         $total = count($articleIds);
 
         $pagination = $this->paginationFactory->create($total);
-        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
-        if ($redirectUrl !== null) {
-            redirect($redirectUrl);
+        $pageRedirect = $this->paginationGuard->redirect($pagination);
+        if ($pageRedirect !== null) {
+            redirect($pageRedirect->url, $pageRedirect->status);
         }
 
         $pageTitle = __('Articles tagged: %s', $tag);
