@@ -1,7 +1,6 @@
 {
     "name": "johncms/johncms",
     "description": "Content Management System",
-    "version": "9.7.0",
     "homepage": "https://johncms.com",
     "license": "GPL-3.0-only",
     "keywords": [

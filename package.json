@@ -1,6 +1,6 @@
 {
     "name": "johncms",
-    "version": "9.5.1",
+    "private": true,
     "description": "JohnCMS Content Management System",
     "homepage": "https://johncms.com",
     "license": "GPL-3.0",
