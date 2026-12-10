@@ -35,6 +35,16 @@ final class CanonicalUrlBuilderTest extends TestCase
         );
     }
 
+    public function testAnAddressOfAFileBecomesAbsoluteWhateverItIs(): void
+    {
+        $request = Request::create('http://internal/library/');
+
+        self::assertSame('https://example.com/upload/cover.png', $this->builder->absolute($request, '/upload/cover.png'));
+        self::assertSame('https://cdn.example.com/cover.png', $this->builder->absolute($request, 'https://cdn.example.com/cover.png'));
+        self::assertSame('https://cdn.example.com/cover.png', $this->builder->absolute($request, '//cdn.example.com/cover.png'));
+        self::assertSame('', $this->builder->absolute($request, ''));
+    }
+
     public function testFirstPageOmitsPageAndDoesNotCopyRequestQueryParameters(): void
     {
         $request = Request::create('https://example.com/help/avatars/animals/?page=8&utm_source=newsletter');

@@ -32,6 +32,15 @@ final readonly class LibraryCoverStorage
     }
 
     /**
+     * The cover the page of an article shows, the big one; empty when the article has none. The
+     * address is the one the storage hands out: a path of the site or a URL.
+     */
+    public function pageCoverUrl(int $articleId): string
+    {
+        return $this->exists($articleId, LibraryCoverSize::Big) ? $this->url($articleId, LibraryCoverSize::Big) : '';
+    }
+
+    /**
      * @throws StorageException
      */
     public function read(int $articleId, LibraryCoverSize $size): string

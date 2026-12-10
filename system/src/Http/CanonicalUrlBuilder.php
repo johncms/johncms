@@ -26,6 +26,23 @@ final readonly class CanonicalUrlBuilder
     }
 
     /**
+     * An address that may be a path of the site or a URL already, such as the address of a file
+     * a storage hands out, as an absolute URL. Empty stays empty: there is nothing to point to.
+     */
+    public function absolute(Request $request, string $url): string
+    {
+        if ($url === '' || preg_match('~^https?://~i', $url) === 1) {
+            return $url;
+        }
+
+        if (str_starts_with($url, '//')) {
+            return 'https:' . $url;
+        }
+
+        return $this->siteBaseUrl->resolve($request) . '/' . ltrim($url, '/');
+    }
+
+    /**
      * The first page leaves the page parameter out; any later page puts it after the filters.
      *
      * @param array<string, mixed> $queryParams

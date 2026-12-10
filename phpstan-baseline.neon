@@ -685,12 +685,6 @@ parameters:
 			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
 
 		-
-			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\Controllers\\ArticleController should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverSize$#'
-			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
-			count: 1
-			path: modules/johncms/library/src/Application/Controllers/ArticleController.php
-
-		-
 			message: '#^testTheDomainAndTheApplicationDependOnNoInfrastructure\: Johncms\\Modules\\Library\\Application\\Controllers\\ArticleController should not depend on Johncms\\Modules\\Library\\Infrastructure\\Storage\\LibraryCoverStorage$#'
 			identifier: phpat.testTheDomainAndTheApplicationDependOnNoInfrastructure
 			count: 1

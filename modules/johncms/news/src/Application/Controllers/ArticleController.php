@@ -17,6 +17,7 @@ use Johncms\Modules\News\Application\Comments\NewsCommentSubject;
 use Johncms\Modules\News\Application\DTO\NewsArticleViewDTO;
 use Johncms\Modules\News\Application\DTO\NewsQueryDTO;
 use Johncms\Modules\News\Application\Exceptions\NewsItemNotFoundException;
+use Johncms\Modules\News\Application\Services\NewsArticleStructuredData;
 use Johncms\Modules\News\Application\Services\NewsPermissions;
 use Johncms\NavChain;
 
@@ -37,6 +38,7 @@ final readonly class ArticleController
         private CommentDiscussionView $discussion,
         private PaginationGuard $paginationGuard,
         private CanonicalUrlBuilder $canonicalUrls,
+        private NewsArticleStructuredData $structuredData,
     ) {
     }
 
@@ -73,6 +75,7 @@ final readonly class ArticleController
         }
         $this->navChain->add($article->record->name);
         $this->news->registerView($article);
+        $this->structuredData->describe($article, $this->canonicalUrls->build($request, $article->url), $metadata['description']);
         $related = $this->news->related($article, self::RELATED);
         $popular = $this->news->popular(self::POPULAR_DAYS, self::POPULAR, [
             $article->record->id,
@@ -80,7 +83,7 @@ final readonly class ArticleController
         ]);
 
         return new ViewResponse('@news/public/article.twig', ['title' => $meta->title, 'description' => $meta->description] + $metadata + [
-            'canonical' => $canonical,
+            'canonical' => $canonical, 'og_type' => 'article',
             'article' => $article->toTemplate(), 'current_section' => $section?->toTemplate(),
             'related' => array_map(static fn (NewsArticleViewDTO $entry): array => $entry->toTemplate(), $related),
             'popular' => array_map(static fn (NewsArticleViewDTO $entry): array => $entry->toTemplate(), $popular),

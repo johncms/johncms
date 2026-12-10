@@ -8,9 +8,11 @@ use Dom\HTMLDocument;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
+use Tests\Support\FunctionalUserFactory;
 
 /**
- * An article is described by the start of its text, then by its announcement, then by its name.
+ * An article is described by the start of its text, then by its announcement, then by its name,
+ * and to search engines as an Article once it is published.
  */
 final class LibraryArticleMetaTest extends FunctionalTestCase
 {
@@ -38,7 +40,35 @@ final class LibraryArticleMetaTest extends FunctionalTestCase
         self::assertSame('Arrays', $this->description($article));
     }
 
-    private function article(string $text, string $announce): int
+    public function testAPublishedArticleIsAnArticleOfSchemaOrg(): void
+    {
+        $article = $this->article(text: '<p>Arrays hold values.</p>', announce: '');
+
+        $page = $this->page($article);
+        $node = $this->node($page);
+        $url = (string) $this->container()->get(LibraryArticlePathService::class)->getArticleUrlById($article);
+
+        self::assertSame('article', $page->querySelector('meta[property="og:type"]')?->getAttribute('content'));
+        self::assertNotNull($node);
+        self::assertSame('Arrays', $node['headline']);
+        self::assertSame('Arrays hold values.', $node['description']);
+        self::assertSame(['@type' => 'Person', 'name' => 'Writer'], $node['author']);
+        self::assertStringEndsWith($url, $node['url']);
+        self::assertSame($page->querySelector('link[rel="canonical"]')?->getAttribute('href'), $node['url']);
+    }
+
+    public function testAnArticleWaitingForModerationIsNotDescribed(): void
+    {
+        $article = $this->article(text: '<p>Arrays hold values.</p>', announce: '', published: false);
+        $moderator = FunctionalUserFactory::createSupervisor();
+
+        $url = (string) $this->container()->get(LibraryArticlePathService::class)->getArticleUrlById($article);
+        $page = HTMLDocument::createFromString((string) $this->handleRequest($url, cookies: $this->actingAs($moderator))->getContent(), LIBXML_NOERROR);
+
+        self::assertNull($this->node($page));
+    }
+
+    private function article(string $text, string $announce, bool $published = true): int
     {
         $section = Fixture::insert('library_cats', ['name' => 'Lessons', 'slug' => 'lessons']);
 
@@ -48,18 +78,40 @@ final class LibraryArticleMetaTest extends FunctionalTestCase
             'slug'     => 'arrays',
             'announce' => $announce,
             'text'     => $text,
-            'premod'   => 1,
+            'uploader' => 'Writer',
+            'time'     => time(),
+            'premod'   => $published ? 1 : 0,
         ]);
     }
 
     private function description(int $article): string
     {
+        return (string) $this->page($article)->querySelector('meta[name="description"]')?->getAttribute('content');
+    }
+
+    private function page(int $article): HTMLDocument
+    {
         $url = (string) $this->container()->get(LibraryArticlePathService::class)->getArticleUrlById($article);
         $response = $this->handleRequest($url);
         self::assertSame(200, $response->getStatusCode(), $url);
 
-        $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+        return HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+    }
 
-        return (string) $page->querySelector('meta[name="description"]')?->getAttribute('content');
+    /** @return array<string, mixed>|null */
+    private function node(HTMLDocument $page): ?array
+    {
+        $script = $page->querySelector('script[type="application/ld+json"]');
+        if ($script === null) {
+            return null;
+        }
+
+        foreach (json_decode((string) $script->textContent, true, flags: JSON_THROW_ON_ERROR)['@graph'] as $node) {
+            if ($node['@type'] === 'Article') {
+                return $node;
+            }
+        }
+
+        return null;
     }
 }

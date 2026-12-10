@@ -19,6 +19,7 @@ use Johncms\Modules\Library\Application\Access\LibraryAccess;
 use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
 use Johncms\Modules\Library\Application\Services\ArticleMetaDescription;
+use Johncms\Modules\Library\Application\Services\ArticleStructuredData;
 use Johncms\Modules\Library\Application\Services\ArticleTextRenderer;
 use Johncms\Modules\Library\Application\Services\Hashtags;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
@@ -28,7 +29,6 @@ use Johncms\Modules\Library\Application\Services\Rating;
 use Johncms\Modules\Library\Application\Services\Tree;
 use Johncms\Modules\Library\Domain\Models\LibraryCategory;
 use Johncms\Modules\Library\Domain\Models\LibraryText;
-use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverSize;
 use Johncms\Modules\Library\Infrastructure\Storage\LibraryCoverStorage;
 use Johncms\NavChain;
 use Johncms\Utils\DateFormatterInterface;
@@ -57,6 +57,7 @@ final readonly class ArticleController
         private CommentDiscussionView $discussion,
         private CanonicalUrlBuilder $canonicalUrls,
         private ArticleMetaDescription $metaDescription,
+        private ArticleStructuredData $structuredData,
     ) {
     }
 
@@ -110,10 +111,11 @@ final readonly class ArticleController
         }
 
         $pageTitle = (string) $article->name;
+        $description = $this->metaDescription->of($article, $pages[0]);
         $meta = new PageMeta(
             $pageTitle . ' — ' . __('Library'),
             $isLastPart ? max($part, $comments->getCurrentPage()) : $part,
-            $this->metaDescription->of($article, $pages[0]),
+            $description,
         );
         $discussion = $isLastPart ? $this->discussion->data($subject, $comments) + ['titled' => true] : null;
 
@@ -142,6 +144,10 @@ final readonly class ArticleController
         $dirNav->printNavPanel();
         $this->navChain->add($pageTitle);
 
+        // The big cover is the one the page shows: the picture of its preview and of its markup.
+        $cover = $this->canonicalUrls->absolute($request, $this->covers->pageCoverUrl($id));
+        $this->structuredData->describe($article, $this->canonicalUrls->build($request, $subject->url), $description, $cover);
+
         $rate = new Rating($id);
         $canonical = $this->canonicalUrls->buildPaginated(
             request:     $request,
@@ -156,6 +162,8 @@ final readonly class ArticleController
             'description' => $meta->description,
             'page_title'  => $pageTitle,
             'canonical'   => $canonical,
+            'og_type'     => 'article',
+            'og_image'    => $cover,
             'article'     => [
                 'id'        => $id,
                 'url'       => $article->url,
@@ -164,7 +172,7 @@ final readonly class ArticleController
                 'views'     => (int) $article->count_views,
                 'author_id' => (int) $article->uploader_id > 0 ? (int) $article->uploader_id : null,
                 'author'    => (string) $article->uploader,
-                'cover'     => $part === 1 && $this->covers->exists($id, LibraryCoverSize::Big),
+                'cover'     => $part === 1 && $cover !== '',
                 'tags'      => (new Hashtags($id))->getTagNames(),
                 'rate'      => $rate->getRate(),
                 'votes'     => $rate->getVotesCount(),

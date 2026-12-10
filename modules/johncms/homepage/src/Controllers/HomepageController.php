@@ -59,7 +59,7 @@ final readonly class HomepageController
     {
         $organization = ['@type' => 'Organization', '@id' => $home . '#organization', 'name' => $name, 'url' => $home];
         if ($logo !== '') {
-            $organization['logo'] = preg_match('~^https?://~i', $logo) === 1 ? $logo : $this->canonicalUrls->build($request, $logo);
+            $organization['logo'] = $this->canonicalUrls->absolute($request, $logo);
         }
 
         $this->structuredData->add($organization);
