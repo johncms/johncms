@@ -2,22 +2,23 @@
 
 declare(strict_types=1);
 
-namespace Johncms\Modules\Forum\Application\Services;
+namespace Johncms\Content;
 
 use Johncms\Content\Html\HtmlFragment;
 use Johncms\Security\HtmlSanitizerInterface;
 
 /**
- * The start of a post as plain words on one line, for the description of its topic.
+ * The start of a text a user wrote, as plain words on one line: the meta description of a page
+ * that shows it (a topic of the forum, an article of the library).
  *
  * Only what the author wrote in words is kept. Code, quotes, embedded video and links say
- * nothing in a search snippet, and a post made of nothing else gives an empty string, so that
- * the caller can fall back on the name of the topic.
+ * nothing in a search snippet, and a text made of nothing else gives an empty string, so that
+ * the caller can fall back on something else, the name of the page for one.
  *
- * Old posts are plain text with line breaks and BBCode left over from earlier versions; their
+ * Old texts are plain text with line breaks and BBCode left over from earlier versions; their
  * code and video blocks are dropped the same way.
  */
-final readonly class TopicTextExcerpt
+final readonly class DescriptionExcerpt
 {
     public const int LENGTH = 160;
 

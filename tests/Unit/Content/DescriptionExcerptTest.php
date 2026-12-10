@@ -2,22 +2,22 @@
 
 declare(strict_types=1);
 
-namespace Tests\Unit\Modules\Forum\Application\Services;
+namespace Tests\Unit\Content;
 
 use Johncms\Config\ConfigRepository;
+use Johncms\Content\DescriptionExcerpt;
 use Johncms\Content\Html\HtmlFragment;
-use Johncms\Modules\Forum\Application\Services\TopicTextExcerpt;
 use Johncms\Security\HtmlPurifierFactory;
 use Johncms\Security\HtmlSanitizer;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 /**
- * The description of a topic is the start of its first post in words: code, quotes, video and
- * links are not what a search snippet should show, in the posts of the editor and in the plain
- * text with BBCode of the old versions alike.
+ * A meta description is the start of a text in words: code, quotes, video and links are not what
+ * a search snippet should show, in the texts of the editor and in the plain text with BBCode of
+ * the old versions alike.
  */
-final class TopicTextExcerptTest extends TestCase
+final class DescriptionExcerptTest extends TestCase
 {
     protected function setUp(): void
     {
@@ -70,9 +70,9 @@ final class TopicTextExcerptTest extends TestCase
         self::assertSame('alpha bravo…', $this->excerpt()->of('alpha bravo charlie delta', 15), 'Half a word is dropped.');
     }
 
-    private function excerpt(): TopicTextExcerpt
+    private function excerpt(): DescriptionExcerpt
     {
-        return new TopicTextExcerpt(
+        return new DescriptionExcerpt(
             sanitizer: new HtmlSanitizer(new HtmlPurifierFactory()),
             fragment: new HtmlFragment(),
         );

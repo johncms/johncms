@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 
+use Johncms\Modules\Library\Application\Services\ArticleMetaDescription;
 use Johncms\Modules\Library\Application\Services\ArticleTextRenderer;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
 use Johncms\Modules\Library\Application\Services\LibraryCategoryPathService;
@@ -32,6 +33,7 @@ return static function (ContainerConfigurator $container): void {
         ->public();
 
     $services->set(ArticleTextRenderer::class)->autowire()->public();
+    $services->set(ArticleMetaDescription::class)->autowire()->public();
     // autoconfigure() tags it as resettable, so the paths it remembers do not outlive the request.
     $services->set(LibraryCategoryPathService::class)->autowire()->autoconfigure()->public();
     $services->set(LibraryArticlePathService::class)->autowire()->public();

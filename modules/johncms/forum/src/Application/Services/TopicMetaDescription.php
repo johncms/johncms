@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Forum\Application\Services;
 
+use Johncms\Content\DescriptionExcerpt;
 use Johncms\Modules\Forum\Domain\Models\ForumTopic;
 use Johncms\Modules\Forum\Domain\Repository\ForumConfigRepositoryInterface;
 use Johncms\Modules\Forum\Domain\Repository\ForumMessageRepositoryInterface;
@@ -24,7 +25,7 @@ final readonly class TopicMetaDescription
     public function __construct(
         private ForumConfigRepositoryInterface $config,
         private ForumMessageRepositoryInterface $messages,
-        private TopicTextExcerpt $excerpt,
+        private DescriptionExcerpt $excerpt,
     ) {
     }
 

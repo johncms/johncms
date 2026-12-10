@@ -18,6 +18,7 @@ use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Library\Application\Access\LibraryAccess;
 use Johncms\Modules\Library\Application\Comments\LibraryCommentSubject;
 use Johncms\Modules\Library\Application\Flash\LibraryMessages;
+use Johncms\Modules\Library\Application\Services\ArticleMetaDescription;
 use Johncms\Modules\Library\Application\Services\ArticleTextRenderer;
 use Johncms\Modules\Library\Application\Services\Hashtags;
 use Johncms\Modules\Library\Application\Services\LibraryArticlePathService;
@@ -55,6 +56,7 @@ final readonly class ArticleController
         private LibraryCommentSubject $commentSubject,
         private CommentDiscussionView $discussion,
         private CanonicalUrlBuilder $canonicalUrls,
+        private ArticleMetaDescription $metaDescription,
     ) {
     }
 
@@ -108,7 +110,11 @@ final readonly class ArticleController
         }
 
         $pageTitle = (string) $article->name;
-        $meta = new PageMeta($pageTitle . ' — ' . __('Library'), $isLastPart ? max($part, $comments->getCurrentPage()) : $part);
+        $meta = new PageMeta(
+            $pageTitle . ' — ' . __('Library'),
+            $isLastPart ? max($part, $comments->getCurrentPage()) : $part,
+            $this->metaDescription->of($article, $pages[0]),
+        );
         $discussion = $isLastPart ? $this->discussion->data($subject, $comments) + ['titled' => true] : null;
 
         // The live list asks for a page of the discussion: the article is not read again.
@@ -147,6 +153,7 @@ final readonly class ArticleController
 
         return new ViewResponse('@library/public/article.twig', [
             'title'       => $meta->title,
+            'description' => $meta->description,
             'page_title'  => $pageTitle,
             'canonical'   => $canonical,
             'article'     => [
