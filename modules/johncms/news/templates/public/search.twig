@@ -6,8 +6,11 @@
     @var form_action string
     @var form_field string
     @var form_placeholder string
+    @var noindex bool A text search, which stays out of the index; the articles of a tag do not.
 #}
 {% extends '@theme/layouts/default.twig' %}
+
+{% block meta %}{% if noindex %}<meta name="robots" content="noindex,follow">{% endif %}{% endblock %}
 
 {% block content_class %}site-content--contained{% endblock %}
 

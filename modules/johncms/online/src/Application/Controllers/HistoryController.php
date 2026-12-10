@@ -4,9 +4,11 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Online\Application\Controllers;
 
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Request;
 use Johncms\Modules\Online\Application\FiltersBuilder;
 use Johncms\Modules\Online\Application\UseCases\GetUsersHistoryUseCase;
 use Johncms\Http\View\ViewResponse;
@@ -20,10 +22,11 @@ final readonly class HistoryController
         private GetUsersHistoryUseCase $usersHistory,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
-    public function __invoke(): ViewResponse
+    public function __invoke(Request $request): ViewResponse
     {
         $pageTitle = __('History');
 
@@ -50,6 +53,7 @@ final readonly class HistoryController
                 'title'       => $meta->title,
                 'page_title'  => $pageTitle,
                 'description' => $meta->description,
+                'canonical'   => $this->canonicalUrls->buildPaginated(request: $request, path: '/online/history/', page: $pagination->getCurrentPage()),
                 'filters'     => $filters,
                 'pagination'  => $pagination->render(),
                 'total'       => $total,

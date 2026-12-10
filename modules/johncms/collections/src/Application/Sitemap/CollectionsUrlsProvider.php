@@ -40,11 +40,11 @@ final class CollectionsUrlsProvider implements SitemapUrlProviderInterface
         $at = new DateTimeImmutable('now', new DateTimeZone('UTC'));
         foreach ($this->collectionRepository->getPublicCodeMap() as $code => $collectionId) {
             $base = $homeUrl . '/' . $code;
-            yield new SitemapUrlEntry($base);
+            yield new SitemapUrlEntry($base . '/');
 
             $sectionPaths = $this->buildSectionPaths($collectionId);
             foreach ($sectionPaths as $path) {
-                yield new SitemapUrlEntry($base . '/' . $path);
+                yield new SitemapUrlEntry($base . '/' . $path . '/');
             }
 
             foreach ($this->itemRepository->getVisibleForSitemap($collectionId, $at) as $item) {

@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Tests\Unit\Http;
 
+use Gettext\Translator;
+use Gettext\TranslatorFunctions;
 use Johncms\Http\PageMeta;
 use PHPUnit\Framework\TestCase;
 
@@ -12,6 +14,12 @@ use PHPUnit\Framework\TestCase;
  */
 final class PageMetaTest extends TestCase
 {
+    protected function setUp(): void
+    {
+        // d__() is only declared once a translator is registered.
+        TranslatorFunctions::register(new Translator());
+    }
+
     public function testADescriptionOfItsOwnIsKept(): void
     {
         $meta = new PageMeta('Downloads', 1, 'Files for the site');

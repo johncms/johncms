@@ -7,9 +7,11 @@ namespace Johncms\Modules\Collections\Application\Controllers;
 use DateTimeImmutable;
 use DateTimeZone;
 use Johncms\Database\Migrations\PendingMigrations;
+use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Collections\Application\DTO\PublicItemDTO;
 use Johncms\Modules\Collections\Application\Services\CollectionCodeCacheInterface;
@@ -39,10 +41,11 @@ final readonly class CollectionRouterController
         private PaginationGuard $paginationGuard,
         private ItemContentFormatter $content,
         private PendingMigrations $migrations,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
-    public function __invoke(string $route): ViewResponse
+    public function __invoke(Request $request, string $route): ViewResponse
     {
         // The catch-all answers every unknown address, and a schema waiting for its migrations
         // cannot be asked which of them exist.
@@ -74,7 +77,7 @@ final readonly class CollectionRouterController
                 $this->notFound();
             }
 
-            return $this->renderDetail($collection, $sectionId, substr($last, 0, -5));
+            return $this->renderDetail($request, $collection, $sectionId, substr($last, 0, -5));
         }
 
         $sectionId = $this->resolveSection($collection->id, $segments);
@@ -82,7 +85,7 @@ final readonly class CollectionRouterController
             $this->notFound();
         }
 
-        return $this->renderListing($collection, $sectionId, '/' . trim($route, '/'));
+        return $this->renderListing($request, $collection, $sectionId);
     }
 
     /**
@@ -94,7 +97,7 @@ final readonly class CollectionRouterController
     {
         $rows = [];
         foreach ($this->sectionRepository->getActiveChildren($collectionId, $sectionId) as $section) {
-            $rows[] = ['name' => $section->name, 'url' => $basePath . '/' . $section->code];
+            $rows[] = ['name' => $section->name, 'url' => $basePath . $section->code . '/'];
         }
 
         return $rows;
@@ -120,7 +123,7 @@ final readonly class CollectionRouterController
         return $parent;
     }
 
-    private function renderListing(ContentCollection $collection, ?int $sectionId, string $basePath): ViewResponse
+    private function renderListing(Request $request, ContentCollection $collection, ?int $sectionId): ViewResponse
     {
         $at = new DateTimeImmutable('now', new DateTimeZone('UTC'));
         $perPage = isset($collection->settings['per_page']) ? (int) $collection->settings['per_page'] : null;
@@ -137,8 +140,9 @@ final readonly class CollectionRouterController
         $section = $sectionId !== null ? $this->sectionRepository->findById($sectionId) : null;
         $metadata = $section->metadata ?? [];
         $text = static fn (string $key): string => is_string($metadata[$key] ?? null) ? $metadata[$key] : '';
+        // The root of a collection is titled by its name once, not as a section of itself.
         $meta = new PageMeta(
-            $this->content->plain($text('meta_title')) ?: $this->content->plain($title . ' — ' . $collection->name),
+            $this->content->plain($text('meta_title')) ?: $this->content->plain($section !== null ? $title . ' — ' . $collection->name : $title),
             $pagination->getCurrentPage(),
             $this->content->plain($text('meta_description') ?: ($section?->description ?: $collection->description))
         );
@@ -153,8 +157,13 @@ final readonly class CollectionRouterController
                 'title'       => $meta->title,
                 'page_title'  => $title,
                 'description' => $meta->description,
+                'canonical'   => $this->canonicalUrls->buildPaginated(
+                    request: $request,
+                    path:    $this->path($collection, $sectionId),
+                    page:    $pagination->getCurrentPage(),
+                ),
                 'keywords'    => $this->content->plain($text('meta_keywords')),
-                'sections'    => $this->childSectionRows($collection->id, $sectionId, $basePath),
+                'sections'    => $this->childSectionRows($collection->id, $sectionId, $this->path($collection, $sectionId)),
                 'items'       => array_map(fn (PublicItemDTO $item): array => [
                     'name'    => $item->name,
                     'preview' => $item->previewText,
@@ -192,7 +201,7 @@ final readonly class CollectionRouterController
         return $paths;
     }
 
-    private function renderDetail(ContentCollection $collection, ?int $sectionId, string $code): ViewResponse
+    private function renderDetail(Request $request, ContentCollection $collection, ?int $sectionId, string $code): ViewResponse
     {
         $detail = $this->getItem->execute($collection->id, $sectionId, $code);
         if ($detail === null) {
@@ -210,6 +219,7 @@ final readonly class CollectionRouterController
                 'title'       => $meta->title,
                 'page_title'  => $detail->name,
                 'description' => $meta->description,
+                'canonical'   => $this->canonicalUrls->build($request, $this->path($collection, $sectionId) . $code . '.html'),
                 'keywords'    => $detail->metaKeywords,
                 'item'        => $detail,
             ]
@@ -222,19 +232,32 @@ final readonly class CollectionRouterController
      */
     private function breadcrumbs(ContentCollection $collection, ?int $sectionId): string
     {
-        $url = '/' . $collection->code;
+        $url = '/' . $collection->code . '/';
         $this->navChain->add($collection->name, $url);
         $title = $collection->name;
 
         if ($sectionId !== null) {
             foreach ($this->sectionRepository->getPathTo($sectionId) as $section) {
-                $url .= '/' . $section->code;
+                $url .= $section->code . '/';
                 $this->navChain->add($section->name, $url);
                 $title = $section->name;
             }
         }
 
         return $title;
+    }
+
+    /** The address of a level: the codes of the collection and its sections, with the closing slash of a page. */
+    private function path(ContentCollection $collection, ?int $sectionId): string
+    {
+        $path = '/' . $collection->code . '/';
+        if ($sectionId !== null) {
+            foreach ($this->sectionRepository->getPathTo($sectionId) as $section) {
+                $path .= $section->code . '/';
+            }
+        }
+
+        return $path;
     }
 
     private function notFound(): never

@@ -70,9 +70,9 @@ final class CollectionsUrlsProviderTest extends TestCase
         }
 
         self::assertEqualsCanonicalizing([
-            'https://example.test/blog',
-            'https://example.test/blog/tech',
-            'https://example.test/blog/tech/sub',
+            'https://example.test/blog/',
+            'https://example.test/blog/tech/',
+            'https://example.test/blog/tech/sub/',
             'https://example.test/blog/tech/hello.html',
             'https://example.test/blog/root-item.html',
         ], $locs);

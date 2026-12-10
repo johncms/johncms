@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\News\Application\Controllers;
 
+use Johncms\Http\CanonicalUrlBuilder;
+use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
@@ -20,6 +22,7 @@ final readonly class SearchController
         private NavChain $navChain,
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
+        private CanonicalUrlBuilder $canonicalUrls,
     ) {
     }
 
@@ -43,6 +46,7 @@ final readonly class SearchController
         $articles = [];
         $pagination = null;
         $total = null;
+        $page = 1;
         if ($term !== '') {
             $spec = new NewsQueryDTO(search: $tags ? '' : $term, tag: $tags ? $term : null);
             $total = $this->news->count($spec);
@@ -56,10 +60,20 @@ final readonly class SearchController
                 $this->news->articles(new NewsQueryDTO(search: $spec->search, tag: $spec->tag, limit: $pager->getPerPage(), offset: $pager->getOffset()))
             );
             $pagination = $pager->hasPages() ? $pager->render(withRange: true) : null;
+            $page = $pager->getCurrentPage();
         }
+
+        // The articles of a tag are a page of their own, named by the tag and kept in the index.
+        // A text search is not: its address names the form alone and the page stays out of the index.
+        $path = $tags ? '/news/search_tags/' : '/news/search/';
+        $meta = new PageMeta($tags && $term !== '' ? $term . ' — ' . $title : $title, $page);
+        $canonical = $tags && $term !== ''
+            ? $this->canonicalUrls->buildPaginated(request: $request, path: $path, page: $page, queryParams: ['tag' => $term])
+            : $this->canonicalUrls->build($request, $path);
         return new ViewResponse('@news/public/search.twig', array_replace($this->news->rootMetadata(), [
-            'title' => $title, 'page_title' => $title, 'query' => $query, 'articles' => $articles, 'pagination' => $pagination, 'total' => $total,
-            'form_action' => $tags ? '/news/search_tags/' : '/news/search/', 'form_field' => $tags ? 'tag' : 'query',
+            'title' => $meta->title, 'page_title' => $title, 'query' => $query, 'articles' => $articles, 'pagination' => $pagination, 'total' => $total,
+            'description' => $meta->description, 'canonical' => $canonical, 'noindex' => ! $tags,
+            'form_action' => $path, 'form_field' => $tags ? 'tag' : 'query',
             'form_placeholder' => $tags ? d__('news', 'Enter a tag') : d__('news', 'Search query'),
         ]));
     }
