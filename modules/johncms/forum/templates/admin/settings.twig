@@ -95,7 +95,10 @@
                     <div class="card-body d-flex flex-column gap-3">
                         <div class="form-text mt-0">{{ __('Used where the topic has no keywords or description of its own.') }}</div>
                         <div>{{ form.textarea('topic_keywords', __('Topic keywords'), settings.topicKeywords) }}</div>
-                        <div>{{ form.textarea('topic_description', __('Topic description'), settings.topicDescription) }}</div>
+                        <div>
+                            {{ form.textarea('topic_description', __('Topic description'), settings.topicDescription) }}
+                            <div class="form-text">{{ __('The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left.') }}</div>
+                        </div>
                     </div>
                 </div>
 

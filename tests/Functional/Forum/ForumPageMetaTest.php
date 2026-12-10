@@ -51,6 +51,57 @@ final class ForumPageMetaTest extends FunctionalTestCase
         self::assertStringContainsString('<meta name="description" content="About the topic' . $this->suffix() . '">', $html);
     }
 
+    public function testATopicWithoutItsOwnDescriptionIsDescribedByItsFirstPost(): void
+    {
+        $topic = $this->topic($this->section(), 1);
+        $this->post($topic, '<p>A question</p><pre><code>echo 1;</code></pre><p>about the forum.</p>');
+        $this->post($topic, '<p>An answer</p>');
+
+        $html = $this->withTopicDescription('#text#', '/forum/talk/topic-1-' . $topic . '/');
+
+        self::assertStringContainsString('<meta name="description" content="A question about the forum.">', $html);
+    }
+
+    public function testADeletedFirstPostIsPassedOver(): void
+    {
+        $topic = $this->topic($this->section(), 1);
+        $this->post($topic, '<p>Removed by a moderator</p>', deleted: true);
+        $this->post($topic, '<p>What stays</p>');
+
+        $html = $this->withTopicDescription('#text#', '/forum/talk/topic-1-' . $topic . '/');
+
+        self::assertStringContainsString('<meta name="description" content="What stays">', $html);
+    }
+
+    public function testAFirstPostOfNothingButVideoGivesTheNameOfTheTopic(): void
+    {
+        $topic = $this->topic($this->section(), 1);
+        $this->post($topic, '<oembed url="https://www.youtube.com/watch?v=dQw4w9WgXcQ"></oembed>');
+
+        $html = $this->withTopicDescription('#name#: #text#', '/forum/talk/topic-1-' . $topic . '/');
+
+        self::assertStringContainsString('<meta name="description" content="Topic 1: Topic 1">', $html);
+    }
+
+    private function withTopicDescription(string $template, string $uri): string
+    {
+        return (string) $this->withConfig(
+            ['forum' => ['settings' => ['topic_description' => $template]]],
+            fn() => $this->handleRequest($uri)->getContent()
+        );
+    }
+
+    private function post(int $topic, string $text, bool $deleted = false): void
+    {
+        Fixture::insert('forum_messages', [
+            'topic_id'  => $topic,
+            'user_name' => 'Author',
+            'date'      => time(),
+            'text'      => $text,
+            'deleted'   => $deleted ? 1 : 0,
+        ]);
+    }
+
     private function secondPage(string $uri): string
     {
         return (string) $this->withConfig(

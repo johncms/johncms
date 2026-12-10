@@ -113,6 +113,12 @@ final class ForumNewestFirstTest extends FunctionalTestCase
         $response = $this->handleRequest('/forum/talk/a-topic-' . $this->topic . '/', cookies: $this->actingAs($this->member));
         self::assertSame(200, $response->getStatusCode());
 
-        return (string) $response->getContent();
+        // The posts are compared by where they stand in the body: the head carries the first post
+        // too, in the meta description of the topic.
+        $page = (string) $response->getContent();
+        $body = strpos($page, '<body');
+        self::assertNotFalse($body);
+
+        return substr($page, $body);
     }
 }

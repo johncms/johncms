@@ -20,7 +20,8 @@ return [
             'homepage_quantity'   => 5,
 
             'topic_keywords'      => '',
-            'topic_description'   => '',
+            // #text# is the start of the first post of the topic (TopicMetaDescription).
+            'topic_description'   => '#text#',
             'section_keywords'    => '',
             'section_description' => '',
             'forum_keywords'      => '',

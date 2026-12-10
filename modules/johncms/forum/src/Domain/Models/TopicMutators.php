@@ -20,7 +20,6 @@ use Johncms\Utils\ShortNumberFormatter;
  *
  * @package Forum\Models
  *
- * @property string $calculated_meta_description
  * @property string $calculated_meta_keywords
  */
 trait TopicMutators
@@ -78,22 +77,6 @@ trait TopicMutators
     public function getFormattedViewCountAttribute(): string
     {
         return ShortNumberFormatter::format($this->view_count ?? 0);
-    }
-
-    /**
-     * Topic meta description
-     *
-     * @return string
-     */
-    public function getCalculatedMetaDescriptionAttribute(): string
-    {
-        if (! empty($this->meta_description)) {
-            return $this->meta_description;
-        }
-
-        $config = config('forum')['settings'];
-        $template = $config['topic_description'] ?? '';
-        return str_replace('#name#', $this->name, $template);
     }
 
     /**

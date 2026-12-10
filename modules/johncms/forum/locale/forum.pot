@@ -23,14 +23,14 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:45
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:56
 #: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:41
-#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:52
+#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:54
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:38
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:54
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:69
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:77
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:95
 #: modules/johncms/forum/src/Application/Controllers/PinTopicController.php:33
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:50
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:52
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:75
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:102
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:49
@@ -58,15 +58,15 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:45
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:54
 #: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:39
-#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:50
+#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:52
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:50
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:52
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:65
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:67
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:58
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:60
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:35
-#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:45
-#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:70
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:47
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:72
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:42
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:52
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:53
@@ -109,25 +109,25 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:66
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:136
 #: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:57
-#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:57
-#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:34
-#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:42
-#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:43
-#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:34
-#: modules/johncms/forum/src/Application/Controllers/ForumSectionController.php:45
-#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:81
-#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:87
+#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:59
+#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:36
+#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:44
+#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:45
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:36
+#: modules/johncms/forum/src/Application/Controllers/ForumSectionController.php:47
+#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:85
+#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:91
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:24
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:186
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:179
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:60
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:62
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:176
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:39
-#: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:53
-#: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:52
-#: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:49
-#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:47
-#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:72
+#: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:55
+#: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:54
+#: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:51
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:49
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:74
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:36
 #: modules/johncms/forum/src/Application/Menu/ForumMenuItemProvider.php:27
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:60
@@ -252,7 +252,7 @@ msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:46
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:57
-#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:82
+#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:86
 msgid "Topic has been deleted or does not exists"
 msgstr ""
 
@@ -375,27 +375,27 @@ msgstr ""
 msgid "Poll changed"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:48
-#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:49
+#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:50
+#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:51
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:127
 #: modules/johncms/forum/templates/public/files-list.twig:33
 #: modules/johncms/forum/templates/public/files-sections.twig:34
 msgid "Forum Files"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:35
-#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:50
-#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:51
-#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:68
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:37
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:52
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:53
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:70
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:103
 msgid "Forum search"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:55
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:57
 msgid "The query takes from 4 to 64 characters."
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:67
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:69
 #, php-format
 msgid "Search results for: %s"
 msgstr ""
@@ -405,9 +405,9 @@ msgid "Last 10"
 msgstr ""
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:33
-#: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:63
-#: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:59
-#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:91
+#: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:69
+#: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:65
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:97
 #: modules/johncms/forum/templates/public/curators.twig:22
 #: modules/johncms/forum/templates/public/files-list.twig:81
 #: modules/johncms/forum/templates/public/files-sections.twig:59
@@ -468,12 +468,12 @@ msgstr ""
 msgid "New Topic"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:57
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:65
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:59
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:67
 msgid "Who voted in the poll"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:79
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:85
 msgid "No one has voted in this poll yet"
 msgstr ""
 
@@ -503,31 +503,31 @@ msgstr ""
 msgid "Vote accepted"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:52
+#: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:64
+#: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:51
+#: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:53
 #: modules/johncms/forum/templates/homepage/latest.twig:10
 #: modules/johncms/forum/templates/public/components/header.twig:19
 msgid "Unread"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:48
+#: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:50
 #: modules/johncms/forum/templates/public/index.twig:47
 #: modules/johncms/forum/templates/public/section.twig:46
 #: modules/johncms/forum/templates/public/topics.twig:64
 msgid "Who in Forum"
 msgstr ""
 
-#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:43
-#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:68
-#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:78
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:45
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:70
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:80
 msgid "Who in Topic"
 msgstr ""
 
@@ -1304,8 +1304,12 @@ msgstr ""
 msgid "Topic keywords"
 msgstr ""
 
-#: modules/johncms/forum/templates/admin/settings.twig:98
+#: modules/johncms/forum/templates/admin/settings.twig:99
 msgid "Topic description"
+msgstr ""
+
+#: modules/johncms/forum/templates/admin/settings.twig:100
+msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
 msgstr ""
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3

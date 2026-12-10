@@ -1713,6 +1713,9 @@ msgstr "Используются, если у раздела нет своих �
 msgid "Used where the topic has no keywords or description of its own."
 msgstr "Используются, если у темы нет своих ключевых слов или описания."
 
+msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
+msgstr "В описании доступен и #text#: начало первого сообщения темы без кода, цитат, видео и ссылок, а если от него ничего не осталось — название темы."
+
 msgid "Anybody"
 msgstr "Кто угодно"
 

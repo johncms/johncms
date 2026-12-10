@@ -391,6 +391,7 @@
       'The number of attached files on the main page of the forum, in its sections and topics.' => 'Число прикреплённых файлов на главной форума, в разделах и темах.',
       'Used where the section has no keywords or description of its own.' => 'Используются, если у раздела нет своих ключевых слов или описания.',
       'Used where the topic has no keywords or description of its own.' => 'Используются, если у темы нет своих ключевых слов или описания.',
+      'The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left.' => 'В описании доступен и #text#: начало первого сообщения темы без кода, цитат, видео и ссылок, а если от него ничего не осталось — название темы.',
       'Anybody' => 'Кто угодно',
       'Author or topic' => 'Автор или тема',
       'Change the search or reset the filters.' => 'Измените поиск или сбросьте фильтры.',

@@ -8,6 +8,7 @@ use Johncms\Modules\Forum\Application\Services\UnreadTopicsCounter;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
+use Johncms\Modules\Forum\Application\Services\TopicMetaDescription;
 use Johncms\Modules\Forum\Application\Services\TopicMoveTargets;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
@@ -45,6 +46,7 @@ final readonly class ForumTopicController
         private AccessCheckerInterface $accessChecker,
         private UnreadTopicsCounter $unreadTopics,
         private TopicMoveTargets $moveTargets,
+        private TopicMetaDescription $metaDescription,
     ) {
     }
 
@@ -101,7 +103,7 @@ final readonly class ForumTopicController
             redirect($pageRedirect->url, $pageRedirect->status);
         }
 
-        $meta = new PageMeta($result->title, $page, $topic->calculated_meta_description);
+        $meta = new PageMeta($result->title, $page, $this->metaDescription->of($topic));
         $filterSuffix = $page > 1 ? '?page=' . $page : '';
         $canModerate = $this->accessChecker->allows(ForumPermissions::TOPIC_MODERATE);
 
