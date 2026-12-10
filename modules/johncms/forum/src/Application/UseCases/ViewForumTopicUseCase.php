@@ -183,6 +183,7 @@ final readonly class ViewForumTopicUseCase
         }
 
         $canonical = config('johncms.homeurl') . $this->topicPathService->getTopicUrl($topic, $page > 1 ? $page : null);
+        $firstPageUrl = config('johncms.homeurl') . $this->topicPathService->getTopicUrl($topic);
 
         return new ForumTopicPageResultDTO(
             viewData: [
@@ -207,6 +208,8 @@ final readonly class ViewForumTopicUseCase
             ],
             canonical: $canonical,
             title: (string) $topic->name,
+            firstPageUrl: $firstPageUrl,
+            firstPost: $this->messageRepository->findFirstVisibleByTopicId($topic->id),
         );
     }
 

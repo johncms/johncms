@@ -10,6 +10,7 @@ use Johncms\Auth\CurrentUser;
 use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Application\Services\TopicMetaDescription;
 use Johncms\Modules\Forum\Application\Services\TopicMoveTargets;
+use Johncms\Modules\Forum\Application\Services\TopicStructuredData;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
@@ -47,6 +48,7 @@ final readonly class ForumTopicController
         private UnreadTopicsCounter $unreadTopics,
         private TopicMoveTargets $moveTargets,
         private TopicMetaDescription $metaDescription,
+        private TopicStructuredData $structuredData,
     ) {
     }
 
@@ -103,7 +105,10 @@ final readonly class ForumTopicController
             redirect($pageRedirect->url, $pageRedirect->status);
         }
 
-        $meta = new PageMeta($result->title, $page, $this->metaDescription->of($topic));
+        $meta = new PageMeta($result->title, $page, $this->metaDescription->of($topic, $result->firstPost));
+        if (! $request->isXmlHttpRequest()) {
+            $this->structuredData->describe($topic, $result->firstPost, $result->firstPageUrl);
+        }
         $filterSuffix = $page > 1 ? '?page=' . $page : '';
         $canModerate = $this->accessChecker->allows(ForumPermissions::TOPIC_MODERATE);
 
@@ -114,6 +119,7 @@ final readonly class ForumTopicController
                 $result->viewData,
                 [
                     'canonical'        => $result->canonical,
+                    'og_type'          => 'article',
                     // What the heading says of the topic; the columns may be empty in the table.
                     'state'            => [
                         'closed'     => (bool) $topic->closed,

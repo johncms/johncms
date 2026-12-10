@@ -130,19 +130,20 @@ class ForumMessageRepository implements ForumMessageRepositoryInterface
             ->first();
     }
 
-    public function findFirstVisibleTextByTopicId(int $topicId): ?string
+    public function findFirstVisibleByTopicId(int $topicId): ?ForumMessage
     {
-        $text = ForumMessage::query()
+        $message = ForumMessage::query()
             ->withoutGlobalScope('access')
+            ->select(['id', 'topic_id', 'user_id', 'user_name', 'date', 'text'])
             ->where('topic_id', $topicId)
             ->where(static function ($query): void {
                 $query->whereNull('deleted')
                     ->orWhere('deleted', '!=', 1);
             })
             ->orderBy('id')
-            ->value('text');
+            ->first();
 
-        return $text === null ? null : (string) $text;
+        return $message instanceof ForumMessage ? $message : null;
     }
 
     public function countAllByTopicId(int $topicId, array $filterUserIds = []): int

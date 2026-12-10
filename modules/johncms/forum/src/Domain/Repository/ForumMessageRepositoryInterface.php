@@ -46,10 +46,10 @@ interface ForumMessageRepositoryInterface
     public function findFirstByTopicId(int $topicId): ?ForumMessage;
 
     /**
-     * The stored text of the first post of a topic that is not deleted, whoever is looking:
-     * what a guest and a search engine see first.
+     * The first post of a topic that is not deleted, whoever is looking: what a guest and a
+     * search engine see first. Only its author, date and stored text are read.
      */
-    public function findFirstVisibleTextByTopicId(int $topicId): ?string;
+    public function findFirstVisibleByTopicId(int $topicId): ?ForumMessage;
 
     /**
      * Count all messages of a topic (including deleted), optionally filtered by author.
