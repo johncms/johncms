@@ -148,7 +148,7 @@ final class BanEnforcementTest extends FunctionalTestCase
         $member = $this->bannedMember($kind);
 
         $this->withContactForm(fn () => $this->handleRequest(
-            '/contacts',
+            '/contacts/',
             'POST',
             $this->withCsrfToken(['email' => 'member@example.com', 'message' => 'Please have another look at my ban.']),
             cookies: $this->actingAs($member)
@@ -235,7 +235,7 @@ final class BanEnforcementTest extends FunctionalTestCase
                 '[name="th"]',
             ],
             'forum post' => ['/forum/edit-post/' . $this->postOf($member), 'form[name="edit_post"]'],
-            'guestbook' => ['/guestbook', 'form[action="/guestbook/"]'],
+            'guestbook' => ['/guestbook/', 'form[action="/guestbook/"]'],
             'library article' => [
                 '/library/article/create?id=' . Fixture::insert('library_cats', ['name' => 'Shelf', 'dir' => 0, 'user_add' => 1]),
                 'form [name="announce"]',

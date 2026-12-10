@@ -58,9 +58,11 @@ Rules:
 
 * **Path form.** A page path ends with `/`: `/library/`, `/library/new/`, `/downloads/top/commented/`.
   The router accepts a path with or without the slash (routes are declared without it, see
-  `RequestPathNormalizer`), so the canonical is what tells search engines which one counts. Links
-  to the page in templates and redirects use the same form. Endpoints that are not pages (POST
-  actions, file downloads, JSON) are out of this rule.
+  `RequestPathNormalizer`), so the canonical is what tells search engines which one counts. A GET
+  of a page without the slash its canonical has is answered with a 301 to the address with it,
+  query kept (`CanonicalSlashRedirect`, run by the kernel): name the canonical and the redirect
+  comes with it. Links to the page in templates, redirects and requests in tests use the same
+  form. Endpoints that are not pages (POST actions, file downloads, JSON) are out of this rule.
 * **Query parameters are explicit.** Pass only the parameters that select different content (a
   search query, a filter, a non-default sort). Never copy `$request->query`: tracking tags,
   junk and default values must not make a second address of the same page. Leave a default out

@@ -64,6 +64,7 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
         private MiddlewareDispatcher $middlewareDispatcher,
         private ActionInvoker $actionInvoker,
         private ResponseNormalizer $responseNormalizer,
+        private CanonicalSlashRedirect $canonicalSlashRedirect,
         private ExceptionResponseFactory $exceptionResponses,
         private DebugDetailsPolicy $debugDetailsPolicy,
         private LoggerInterface $logger,
@@ -306,9 +307,13 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
                 ImpersonationAuditMiddleware::class,
                 ...$match->middlewares,
             ],
-            handler: fn (Request $request): Response => $this->responseNormalizer->normalize(
-                $this->invokeController($match->handler, $request, $match->params)
-            ),
+            handler: function (Request $request) use ($match): Response {
+                $result = $this->invokeController($match->handler, $request, $match->params);
+
+                // A page opened without its trailing slash moves to its canonical address.
+                return $this->canonicalSlashRedirect->redirectFor($request, $result)
+                    ?? $this->responseNormalizer->normalize($result);
+            },
         );
     }
 

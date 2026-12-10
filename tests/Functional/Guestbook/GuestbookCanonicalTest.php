@@ -20,13 +20,13 @@ final class GuestbookCanonicalTest extends FunctionalTestCase
             Fixture::insert('guest', ['adm' => 0, 'name' => 'Visitor', 'text' => 'Word ' . $index, 'time' => time() - $index]);
         }
 
-        self::assertStringEndsWith('/guestbook/', (string) $this->canonical('/guestbook?utm_source=campaign'));
+        self::assertStringEndsWith('/guestbook/', (string) $this->canonical('/guestbook/?utm_source=campaign'));
         self::assertStringEndsWith('/guestbook/?page=2', (string) $this->canonical('/guestbook/?page=2&utm_source=campaign'));
     }
 
     public function testTheClubOfTheStaffNamesItsAddress(): void
     {
-        self::assertStringEndsWith('/admin-club/', (string) $this->canonical('/admin-club?utm_source=campaign', $this->actingAs(FunctionalUserFactory::createSupervisor())));
+        self::assertStringEndsWith('/admin-club/', (string) $this->canonical('/admin-club/?utm_source=campaign', $this->actingAs(FunctionalUserFactory::createSupervisor())));
     }
 
     /** @param array<string, string> $cookies */

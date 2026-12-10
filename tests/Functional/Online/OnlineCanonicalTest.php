@@ -14,8 +14,8 @@ final class OnlineCanonicalTest extends FunctionalTestCase
 {
     public function testTheListsNameTheirPath(): void
     {
-        self::assertStringEndsWith('/online/', $this->canonical('/online?utm_source=campaign'));
-        self::assertStringEndsWith('/online/history/', $this->canonical('/online/history?utm_source=campaign'));
+        self::assertStringEndsWith('/online/', $this->canonical('/online/?utm_source=campaign'));
+        self::assertStringEndsWith('/online/history/', $this->canonical('/online/history/?utm_source=campaign'));
     }
 
     private function canonical(string $uri): string

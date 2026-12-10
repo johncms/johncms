@@ -30,6 +30,6 @@ final class SectionPathTest extends FunctionalTestCase
 
     private function online(): string
     {
-        return (string) $this->handleRequest('/online')->getContent();
+        return (string) $this->handleRequest('/online/')->getContent();
     }
 }

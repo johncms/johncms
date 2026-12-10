@@ -53,7 +53,7 @@ final class IpDetailsTest extends FunctionalTestCase
         ]);
         $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
 
-        foreach (['/online', '/online/guest', '/online/history'] as $path) {
+        foreach (['/online/', '/online/guest/', '/online/history/'] as $path) {
             $response = $this->handleRequest($path, cookies: $cookies);
             $html = (string) $response->getContent();
 

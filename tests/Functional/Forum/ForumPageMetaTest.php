@@ -134,6 +134,15 @@ final class ForumPageMetaTest extends FunctionalTestCase
         return ' — ' . d__('system', 'Page') . ' 2';
     }
 
+    /** A missing topic is titled as the 404 page, not as one more page of the forum. */
+    public function testAMissingTopicIsTitledAsAMissingPage(): void
+    {
+        $response = $this->handleRequest('/forum/talk/topic-1-99999999/');
+
+        self::assertSame(404, $response->getStatusCode());
+        self::assertMatchesRegularExpression('~<title>[^<]*404~u', (string) $response->getContent());
+    }
+
     private function section(): int
     {
         return Fixture::insert('forum_sections', [

@@ -68,6 +68,15 @@ final class LibraryArticleMetaTest extends FunctionalTestCase
         self::assertNull($this->node($page));
     }
 
+    /** A missing article is titled as the 404 page, not as one more page of the library. */
+    public function testAMissingArticleIsTitledAsAMissingPage(): void
+    {
+        $response = $this->handleRequest('/library/lessons/missing-99999999/');
+
+        self::assertSame(404, $response->getStatusCode());
+        self::assertMatchesRegularExpression('~<title>[^<]*404~u', (string) $response->getContent());
+    }
+
     private function article(string $text, string $announce, bool $published = true): int
     {
         $section = Fixture::insert('library_cats', ['name' => 'Lessons', 'slug' => 'lessons']);

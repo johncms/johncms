@@ -16,7 +16,7 @@ final class UserOriginVisibilityTest extends FunctionalTestCase
     public function testOriginIsVisibleOnlyForAccountsAtOrBelowTheVisitorLevel(string $route): void
     {
         $visitor = FunctionalUserFactory::createWithPermissions([CorePermissions::USERS_ORIGIN_VIEW], level: 30);
-        $lastVisit = $route === '/online/history' ? time() - 3600 : time();
+        $lastVisit = $route === '/online/history/' ? time() - 3600 : time();
         $visible = FunctionalUserFactory::createWithPermissions(
             permissions: [],
             attributes: [
@@ -81,8 +81,8 @@ final class UserOriginVisibilityTest extends FunctionalTestCase
     public static function publicSurfaces(): iterable
     {
         yield 'profile' => ['/profile/{id}'];
-        yield 'community' => ['/community/users'];
-        yield 'online' => ['/online'];
-        yield 'history' => ['/online/history'];
+        yield 'community' => ['/community/users/'];
+        yield 'online' => ['/online/'];
+        yield 'history' => ['/online/history/'];
     }
 }

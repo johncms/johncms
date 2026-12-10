@@ -55,7 +55,7 @@ final class AdministrationTest extends FunctionalTestCase
 
     private function page(): string
     {
-        $response = $this->handleRequest('/community/administration', cookies: $this->actingAs(FunctionalUserFactory::create()));
+        $response = $this->handleRequest('/community/administration/', cookies: $this->actingAs(FunctionalUserFactory::create()));
         self::assertSame(Response::HTTP_OK, $response->getStatusCode());
 
         return (string) $response->getContent();

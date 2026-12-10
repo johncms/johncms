@@ -82,7 +82,7 @@ final class CollectionContentRenderingTest extends FunctionalTestCase
     public function testSectionMetadataControlsListingAndUniversalFormPreservesCustomKeys(): void
     {
         $section = Fixture::insert('collection_sections', ['collection_id' => $this->collection, 'code' => 'section', 'name' => 'Section', 'active' => 1, 'metadata' => json_encode(['meta_title' => '<b>Section SEO</b>', 'meta_description' => '<p>Section description</p>', 'meta_keywords' => 'cms', 'custom' => 'keep'])]);
-        $html = (string) $this->handleRequest('/content-pipeline/section')->getContent();
+        $html = (string) $this->handleRequest('/content-pipeline/section/')->getContent();
         self::assertStringContainsString('<title>Section SEO | ', $html);
         self::assertStringContainsString('name="description" content="Section description"', $html);
         $user = FunctionalUserFactory::createSupervisor();

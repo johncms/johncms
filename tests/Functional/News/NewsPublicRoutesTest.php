@@ -53,11 +53,11 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
         self::assertStringNotContainsString('First body', $second, 'The same code in another section is another article.');
         self::assertSame(404, $this->handleRequest('/news/same.html')->getStatusCode());
         self::assertSame(404, $this->handleRequest('/news/draft.html')->getStatusCode());
-        $tags = (string) $this->handleRequest('/news/search_tags?tag=PHP')->getContent();
+        $tags = (string) $this->handleRequest('/news/search_tags/?tag=PHP')->getContent();
         self::assertStringContainsString('/news/a/same.html', $tags);
         self::assertStringNotContainsString('/news/b/same.html', $tags);
         $this->container()->get(CollectionSearchIndexer::class)->rebuildCollection($this->collection);
-        $search = (string) $this->handleRequest('/news/search?query=First%20body')->getContent();
+        $search = (string) $this->handleRequest('/news/search/?query=First%20body')->getContent();
         self::assertStringContainsString('/news/a/same.html', $search);
         $this->handleRequest('/news/a/same.html');
         self::assertSame(1, $this->api->getItem($first)->viewCount);
@@ -349,26 +349,26 @@ final class NewsPublicRoutesTest extends FunctionalTestCase
         self::assertSame(404, $this->handleRequest('/news/a//b/entry.html')->getStatusCode());
         self::assertSame(404, $this->handleRequest('/news/a/../entry.html')->getStatusCode());
         foreach (['%C2%A0', '%FF'] as $empty) {
-            $response = $this->handleRequest('/news/search?query=' . $empty);
+            $response = $this->handleRequest('/news/search/?query=' . $empty);
             self::assertSame(200, $response->getStatusCode());
             self::assertStringNotContainsString('/news/matching.html', (string) $response->getContent());
         }
-        $long = $this->handleRequest('/news/search?query=' . str_repeat('a', 300));
+        $long = $this->handleRequest('/news/search/?query=' . str_repeat('a', 300));
         self::assertSame(200, $long->getStatusCode());
-        self::assertStringContainsString('/news/matching.html', (string) $this->handleRequest('/news/search?query=matching')->getContent());
+        self::assertStringContainsString('/news/matching.html', (string) $this->handleRequest('/news/search/?query=matching')->getContent());
     }
 
     public function testSearchResultsCountWhatWasFoundAndLeadBackFromTheirEnd(): void
     {
         $this->item(body: 'Matching body', code: 'matching');
         $this->container()->get(CollectionSearchIndexer::class)->rebuildCollection($this->collection);
-        $found = HTMLDocument::createFromString((string) $this->handleRequest('/news/search?query=matching')->getContent(), LIBXML_NOERROR);
+        $found = HTMLDocument::createFromString((string) $this->handleRequest('/news/search/?query=matching')->getContent(), LIBXML_NOERROR);
         self::assertStringContainsString(sprintf(dn__('news', '%d publication', '%d publications', 1), 1), $found->querySelector('.site-page-stat')->textContent);
         self::assertNotNull($found->querySelector('.site-news__footer a[href="/news/"]'), 'A long list of results leads back from its end too.');
 
-        $nothing = HTMLDocument::createFromString((string) $this->handleRequest('/news/search?query=absent')->getContent(), LIBXML_NOERROR);
+        $nothing = HTMLDocument::createFromString((string) $this->handleRequest('/news/search/?query=absent')->getContent(), LIBXML_NOERROR);
         self::assertNull($nothing->querySelector('.site-news__footer'), 'An empty result has the way back right above it.');
-        $blank = HTMLDocument::createFromString((string) $this->handleRequest('/news/search')->getContent(), LIBXML_NOERROR);
+        $blank = HTMLDocument::createFromString((string) $this->handleRequest('/news/search/')->getContent(), LIBXML_NOERROR);
         self::assertNull($blank->querySelector('.site-page-stat'), 'Nothing is counted before anything is searched for.');
     }
 

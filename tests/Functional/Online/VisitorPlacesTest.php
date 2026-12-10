@@ -26,7 +26,7 @@ final class VisitorPlacesTest extends FunctionalTestCase
     {
         FunctionalUserFactory::create(['lastdate' => time(), 'place' => $this->topicUrl()]);
 
-        $page = (string) $this->handleRequest('/online')->getContent();
+        $page = (string) $this->handleRequest('/online/')->getContent();
 
         self::assertStringContainsString(self::TOPIC, $page);
         self::assertStringContainsString('href="' . $this->topicUrl() . '"', $page);
@@ -38,7 +38,7 @@ final class VisitorPlacesTest extends FunctionalTestCase
 
         self::assertMatchesRegularExpression(
             '~<a href="[^"]*/news/">~',
-            (string) $this->handleRequest('/online')->getContent()
+            (string) $this->handleRequest('/online/')->getContent()
         );
     }
 
@@ -46,7 +46,7 @@ final class VisitorPlacesTest extends FunctionalTestCase
     {
         FunctionalUserFactory::create(['lastdate' => time() - 3600, 'place' => $this->topicUrl()]);
 
-        self::assertStringContainsString(self::TOPIC, (string) $this->handleRequest('/online/history')->getContent());
+        self::assertStringContainsString(self::TOPIC, (string) $this->handleRequest('/online/history/')->getContent());
     }
 
     public function testHistoryShowsTheLastVisitRatherThanTheStartOfTheSession(): void
@@ -55,7 +55,7 @@ final class VisitorPlacesTest extends FunctionalTestCase
         $sessionStart = $lastVisit - 7200;
         FunctionalUserFactory::create(['lastdate' => $lastVisit, 'sestime' => $sessionStart]);
 
-        $page = (string) $this->handleRequest('/online/history')->getContent();
+        $page = (string) $this->handleRequest('/online/history/')->getContent();
         $dates = $this->container()->get(DateFormatterInterface::class);
 
         self::assertStringContainsString($dates->format($lastVisit), $page);
@@ -71,7 +71,7 @@ final class VisitorPlacesTest extends FunctionalTestCase
             'place'      => $this->topicUrl(),
         ]);
 
-        $page = $this->handleRequest('/online/guest', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()));
+        $page = $this->handleRequest('/online/guest/', cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()));
 
         self::assertStringContainsString(self::TOPIC, (string) $page->getContent());
     }
@@ -91,8 +91,8 @@ final class VisitorPlacesTest extends FunctionalTestCase
         }
 
         $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
-        $this->handleRequest('/online/guest?setlng=ru', cookies: $cookies);
-        $response = $this->handleRequest('/online/guest', cookies: $cookies);
+        $this->handleRequest('/online/guest/?setlng=ru', cookies: $cookies);
+        $response = $this->handleRequest('/online/guest/', cookies: $cookies);
         $page = (string) $response->getContent();
 
         self::assertSame(200, $response->getStatusCode());

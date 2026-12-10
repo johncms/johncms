@@ -77,7 +77,7 @@ final class CollectionPublicationTest extends FunctionalTestCase
             self::assertStringNotContainsString('entry.html', $url);
         }
         self::assertSame(404, $this->handleRequest('/publication/top/child/entry.html')->getStatusCode());
-        $listing = $this->handleRequest('/publication');
+        $listing = $this->handleRequest('/publication/');
         self::assertStringNotContainsString('entry.html', (string) $listing->getContent());
     }
 
@@ -145,7 +145,7 @@ final class CollectionPublicationTest extends FunctionalTestCase
         self::assertNotNull($this->public->findItem($this->collection, $id));
         self::assertNotNull($this->public->findItemByCode($this->collection, null, 'entry'));
         self::assertSame(200, $this->handleRequest('/publication/entry.html')->getStatusCode());
-        self::assertStringContainsString('entry.html', (string) $this->handleRequest('/publication')->getContent());
+        self::assertStringContainsString('entry.html', (string) $this->handleRequest('/publication/')->getContent());
         $urls = array_map(static fn ($entry) => $entry->loc, iterator_to_array($this->container()->get(CollectionsUrlsProvider::class)->getEntries('https://example.test')));
         self::assertContains('https://example.test/publication/entry.html', $urls);
     }
@@ -184,7 +184,7 @@ final class CollectionPublicationTest extends FunctionalTestCase
         self::assertCount(2, $this->public->getItems(new ContentCollectionItemQuery(collectionId: $this->collection, filters: [
             new FieldFilterDTO('item.published_at', FilterOperator::Eq, new DateTimeImmutable('2003-01-01T00:00:00Z')),
         ])));
-        $html = (string) $this->handleRequest('/publication')->getContent();
+        $html = (string) $this->handleRequest('/publication/')->getContent();
         self::assertLessThan(strpos($html, 'fallback.html'), strpos($html, 'explicit.html'));
     }
 

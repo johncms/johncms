@@ -16,12 +16,12 @@ final class HelpCanonicalTest extends FunctionalTestCase
 {
     public function testThePublicPagesNameTheirPath(): void
     {
-        self::assertStringEndsWith('/help/', $this->canonical('/help?utm_source=campaign'));
-        self::assertStringEndsWith('/help/forum/', $this->canonical('/help/forum?utm_source=campaign'));
-        self::assertStringEndsWith('/help/smilies/', $this->canonical('/help/smilies?utm_source=campaign'));
-        self::assertStringEndsWith('/help/smilies/animals/', $this->canonical('/help/smilies/animals?utm_source=campaign'));
-        self::assertStringEndsWith('/help/avatars/', $this->canonical('/help/avatars?utm_source=campaign'));
-        self::assertStringEndsWith('/help/avatars/10/', $this->canonical('/help/avatars/10?utm_source=campaign'));
+        self::assertStringEndsWith('/help/', $this->canonical('/help/?utm_source=campaign'));
+        self::assertStringEndsWith('/help/forum/', $this->canonical('/help/forum/?utm_source=campaign'));
+        self::assertStringEndsWith('/help/smilies/', $this->canonical('/help/smilies/?utm_source=campaign'));
+        self::assertStringEndsWith('/help/smilies/animals/', $this->canonical('/help/smilies/animals/?utm_source=campaign'));
+        self::assertStringEndsWith('/help/avatars/', $this->canonical('/help/avatars/?utm_source=campaign'));
+        self::assertStringEndsWith('/help/avatars/10/', $this->canonical('/help/avatars/10/?utm_source=campaign'));
     }
 
     public function testThePagesOfASignedInUserNameNoAddress(): void

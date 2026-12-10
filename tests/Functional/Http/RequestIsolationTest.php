@@ -35,8 +35,8 @@ final class RequestIsolationTest extends FunctionalTestCase
      */
     public function testTheSameRequestTwiceProducesTheSameResponse(): void
     {
-        $first = $this->handleRequest('/help');
-        $second = $this->handleRequest('/help');
+        $first = $this->handleRequest('/help/');
+        $second = $this->handleRequest('/help/');
 
         self::assertSame(Response::HTTP_OK, $first->getStatusCode());
         self::assertSame($first->getStatusCode(), $second->getStatusCode());
@@ -53,9 +53,9 @@ final class RequestIsolationTest extends FunctionalTestCase
      */
     public function testARequestInBetweenDoesNotChangeTheAnswerOfTheNextOne(): void
     {
-        $first = $this->handleRequest('/help');
-        $this->handleRequest('/forum');
-        $third = $this->handleRequest('/help');
+        $first = $this->handleRequest('/help/');
+        $this->handleRequest('/forum/');
+        $third = $this->handleRequest('/help/');
 
         self::assertSame($this->body($first), $this->body($third));
     }
@@ -67,8 +67,8 @@ final class RequestIsolationTest extends FunctionalTestCase
      */
     public function testAControllerAnswersTheRequestItIsServing(): void
     {
-        $first = (string) $this->handleRequest('/community/search?search=alphaquery')->getContent();
-        $second = (string) $this->handleRequest('/community/search?search=betaquery')->getContent();
+        $first = (string) $this->handleRequest('/community/search/?search=alphaquery')->getContent();
+        $second = (string) $this->handleRequest('/community/search/?search=betaquery')->getContent();
 
         self::assertStringContainsString('value="alphaquery"', $first);
         self::assertStringContainsString(
@@ -87,12 +87,12 @@ final class RequestIsolationTest extends FunctionalTestCase
     {
         // Out of range for an empty result set, so the guard redirects to the last existing page.
         // Which page it redirects to is what proves it read this request rather than the previous one.
-        $response = $this->handleRequest('/community/search?search=alphaquery&page=7');
+        $response = $this->handleRequest('/community/search/?search=alphaquery&page=7');
 
         self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
         self::assertStringNotContainsString('page=7', (string) $response->headers->get('Location', ''));
 
-        $second = $this->handleRequest('/community/search?search=alphaquery');
+        $second = $this->handleRequest('/community/search/?search=alphaquery');
 
         self::assertSame(
             Response::HTTP_OK,
@@ -105,10 +105,10 @@ final class RequestIsolationTest extends FunctionalTestCase
     {
         $navChain = $this->container()->get(NavChain::class);
 
-        $this->handleRequest('/community/search');
+        $this->handleRequest('/community/search/');
         $afterFirst = $navChain->getAll();
 
-        $this->handleRequest('/community/search');
+        $this->handleRequest('/community/search/');
         $afterSecond = $navChain->getAll();
 
         self::assertNotSame([], $afterFirst, 'The route builds no breadcrumbs, so the test proves nothing.');
@@ -128,7 +128,7 @@ final class RequestIsolationTest extends FunctionalTestCase
     {
         $environment = $this->container()->get(Environment::class);
 
-        $this->handleRequest('/help', server: ['REMOTE_ADDR' => '203.0.113.7']);
+        $this->handleRequest('/help/', server: ['REMOTE_ADDR' => '203.0.113.7']);
 
         self::assertNotSame(
             '203.0.113.7',
@@ -136,7 +136,7 @@ final class RequestIsolationTest extends FunctionalTestCase
             'Environment kept the address of the request that has been served.'
         );
 
-        $this->handleRequest('/help', server: ['REMOTE_ADDR' => '203.0.113.9']);
+        $this->handleRequest('/help/', server: ['REMOTE_ADDR' => '203.0.113.9']);
 
         self::assertNotSame('203.0.113.9', $environment->getClientInfo()->ip);
     }
@@ -152,7 +152,7 @@ final class RequestIsolationTest extends FunctionalTestCase
         $requestStack = $this->container()->get(RequestStack::class);
         $bootRequest = $requestStack->getCurrentRequest();
 
-        $this->handleRequest('/help?marker=first');
+        $this->handleRequest('/help/?marker=first');
 
         self::assertSame(
             $bootRequest,
@@ -160,7 +160,7 @@ final class RequestIsolationTest extends FunctionalTestCase
             'The request of a finished cycle is still on the stack.'
         );
 
-        $this->handleRequest('/help?marker=second');
+        $this->handleRequest('/help/?marker=second');
 
         self::assertSame($bootRequest, $requestStack->getCurrentRequest());
     }
@@ -199,9 +199,9 @@ final class RequestIsolationTest extends FunctionalTestCase
         $connection = Capsule::connection();
         $connection->enableQueryLog();
         try {
-            $this->handleRequest('/help');
+            $this->handleRequest('/help/');
             $first = count($connection->getQueryLog());
-            $this->handleRequest('/help');
+            $this->handleRequest('/help/');
             $second = count($connection->getQueryLog());
         } finally {
             $connection->disableQueryLog();

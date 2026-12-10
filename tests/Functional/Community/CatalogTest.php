@@ -19,7 +19,7 @@ final class CatalogTest extends FunctionalTestCase
         FunctionalUserFactory::createWithPermissions([], $birthday + ['name' => 'UnverifiedBirthdayMember', 'email_confirmed' => 0]);
 
         $this->withConfig(['johncms' => ['user_email_confirmation' => 1]], function (): void {
-            $response = $this->handleRequest('/community');
+            $response = $this->handleRequest('/community/');
             self::assertSame(200, $response->getStatusCode());
             $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
             foreach (['administration', 'birthdays'] as $section) {
@@ -29,7 +29,7 @@ final class CatalogTest extends FunctionalTestCase
             }
 
             foreach (['users', 'birthdays'] as $section) {
-                $page = (string) $this->handleRequest('/community/' . $section)->getContent();
+                $page = (string) $this->handleRequest('/community/' . $section . '/')->getContent();
                 $first = strpos($page, 'FirstBirthdayMember');
                 $second = strpos($page, 'SecondBirthdayMember');
                 self::assertNotFalse($first);
@@ -59,12 +59,12 @@ final class CatalogTest extends FunctionalTestCase
     {
         $viewer = FunctionalUserFactory::createSupervisor();
         $cookies = $this->actingAs($viewer);
-        $this->handleRequest('/community/users', cookies: $cookies);
+        $this->handleRequest('/community/users/', cookies: $cookies);
         $connection = Capsule::connection();
         $connection->enableQueryLog();
         try {
             $connection->flushQueryLog();
-            self::assertSame(200, $this->handleRequest('/community/users', cookies: $cookies)->getStatusCode());
+            self::assertSame(200, $this->handleRequest('/community/users/', cookies: $cookies)->getStatusCode());
             $initial = count($connection->getQueryLog());
 
             for ($i = 0; $i < 6; ++$i) {
@@ -72,7 +72,7 @@ final class CatalogTest extends FunctionalTestCase
             }
 
             $connection->flushQueryLog();
-            $expanded = $this->handleRequest('/community/users', cookies: $cookies, catch: false);
+            $expanded = $this->handleRequest('/community/users/', cookies: $cookies, catch: false);
             self::assertSame(200, $expanded->getStatusCode());
             self::assertSame($initial, count($connection->getQueryLog()));
         } finally {
@@ -83,7 +83,7 @@ final class CatalogTest extends FunctionalTestCase
 
     private function search(string $query): HTMLDocument
     {
-        $response = $this->handleRequest('/community/search' . $query);
+        $response = $this->handleRequest('/community/search/' . $query);
         self::assertSame(200, $response->getStatusCode());
 
         return HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);

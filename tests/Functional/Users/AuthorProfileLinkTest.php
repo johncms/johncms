@@ -21,8 +21,8 @@ final class AuthorProfileLinkTest extends FunctionalTestCase
         $author = FunctionalUserFactory::create(['name' => 'Bilbo']);
         Fixture::insert('guest', ['user_id' => $author->id, 'name' => 'Bilbo', 'text' => 'Hello', 'time' => time()]);
 
-        self::assertStringNotContainsString($this->link($author), $this->page('/guestbook'));
-        self::assertStringContainsString($this->link($author), $this->page('/guestbook', FunctionalUserFactory::create()));
+        self::assertStringNotContainsString($this->link($author), $this->page('/guestbook/'));
+        self::assertStringContainsString($this->link($author), $this->page('/guestbook/', FunctionalUserFactory::create()));
     }
 
     public function testAMemberIsLedToTheirOwnProfileAsWell(): void
@@ -30,15 +30,15 @@ final class AuthorProfileLinkTest extends FunctionalTestCase
         $author = FunctionalUserFactory::create(['name' => 'Bilbo']);
         Fixture::insert('guest', ['user_id' => $author->id, 'name' => 'Bilbo', 'text' => 'Hello', 'time' => time()]);
 
-        self::assertStringContainsString($this->link($author), $this->page('/guestbook', $author));
+        self::assertStringContainsString($this->link($author), $this->page('/guestbook/', $author));
     }
 
     public function testAGuestSeesTheVisitorsOnlineWithoutALink(): void
     {
         $member = FunctionalUserFactory::create(['lastdate' => time()]);
 
-        self::assertStringNotContainsString($this->link($member), $this->page('/online'));
-        self::assertStringContainsString($this->link($member), $this->page('/online', FunctionalUserFactory::create()));
+        self::assertStringNotContainsString($this->link($member), $this->page('/online/'));
+        self::assertStringContainsString($this->link($member), $this->page('/online/', FunctionalUserFactory::create()));
     }
 
     private function link(User $user): string

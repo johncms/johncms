@@ -31,6 +31,12 @@ final readonly class ForumIndexController
             redirect($legacyRedirectUrl, 301);
         }
 
+        // The entry point of JohnCMS 8 and older opens the forum too (see RequestPathNormalizer):
+        // without the parameters of an old link it only moves to the address of the forum.
+        if (str_starts_with($request->getRequestUri(), '/forum/index.php')) {
+            redirect('/forum/', 301);
+        }
+
         $result = $this->viewForumIndexUseCase->execute();
 
         $this->navChain->add(__('Forum'), '/forum/');

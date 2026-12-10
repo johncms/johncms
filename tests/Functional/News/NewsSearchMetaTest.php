@@ -22,7 +22,7 @@ final class NewsSearchMetaTest extends FunctionalTestCase
 
     public function testATagKeepsTheTagInItsAddressAndTitle(): void
     {
-        $page = $this->page('/news/search_tags?tag=php&utm_source=campaign');
+        $page = $this->page('/news/search_tags/?tag=php&utm_source=campaign');
 
         self::assertStringEndsWith('/news/search_tags/?tag=php', $this->canonical($page));
         self::assertStringStartsWith('php — ' . d__('news', 'Search by tags'), (string) $page->querySelector('title')?->textContent);
@@ -31,7 +31,7 @@ final class NewsSearchMetaTest extends FunctionalTestCase
 
     public function testATextSearchStaysOutOfTheIndex(): void
     {
-        $page = $this->page('/news/search?query=release');
+        $page = $this->page('/news/search/?query=release');
 
         self::assertStringEndsWith('/news/search/', $this->canonical($page));
         self::assertSame('noindex,follow', $page->querySelector('meta[name="robots"]')?->getAttribute('content'));

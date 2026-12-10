@@ -87,7 +87,7 @@ final class SmileyPickerTest extends FunctionalTestCase
 
     private function editorUrl(?User $visitor = null): string
     {
-        $content = (string) $this->handleRequest('/guestbook', cookies: $visitor === null ? [] : $this->actingAs($visitor))->getContent();
+        $content = (string) $this->handleRequest('/guestbook/', cookies: $visitor === null ? [] : $this->actingAs($visitor))->getContent();
         self::assertSame(1, preg_match('#data-smilies-url="([^"]+)"#', $content, $match));
 
         return html_entity_decode($match[1]);

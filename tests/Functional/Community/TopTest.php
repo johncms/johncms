@@ -18,7 +18,7 @@ final class TopTest extends FunctionalTestCase
         FunctionalUserFactory::create(['name' => 'UnverifiedMember', 'email_confirmed' => 0, $counter => 110]);
 
         $this->withConfig(['johncms' => ['karma' => ['on' => 1], 'user_email_confirmation' => 1]], function () use ($mode): void {
-            $response = $this->handleRequest('/community/top/' . $mode);
+            $response = $this->handleRequest('/community/top/' . $mode . '/');
             self::assertSame(200, $response->getStatusCode());
             $page = (string) $response->getContent();
             self::assertStringContainsString('RankedMember', $page);
@@ -33,7 +33,7 @@ final class TopTest extends FunctionalTestCase
         FunctionalUserFactory::create(['name' => 'KarmaLeader', 'karma_plus' => 10]);
 
         $this->withConfig(['johncms' => ['karma' => ['on' => 0]]], function (): void {
-            $response = $this->handleRequest('/community/top/karma');
+            $response = $this->handleRequest('/community/top/karma/');
             self::assertSame(200, $response->getStatusCode());
             $page = (string) $response->getContent();
             self::assertStringNotContainsString('href="/community/top/karma/"', $page);

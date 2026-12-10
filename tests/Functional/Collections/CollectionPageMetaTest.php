@@ -34,7 +34,7 @@ final class CollectionPageMetaTest extends FunctionalTestCase
     {
         $this->item('terms', null);
 
-        $page = $this->page('/legal?utm_source=campaign');
+        $page = $this->page('/legal/?utm_source=campaign');
 
         self::assertStringStartsWith('Legal |', (string) $page->querySelector('title')?->textContent);
         self::assertStringEndsWith('/legal/', $this->canonical($page));
@@ -45,7 +45,7 @@ final class CollectionPageMetaTest extends FunctionalTestCase
         $section = Fixture::insert('collection_sections', ['collection_id' => $this->collection, 'code' => 'policies', 'name' => 'Policies', 'active' => 1]);
         $this->item('cookies', $section);
 
-        $listing = $this->page('/legal/policies?utm_source=campaign');
+        $listing = $this->page('/legal/policies/?utm_source=campaign');
         self::assertStringStartsWith('Policies — Legal |', (string) $listing->querySelector('title')?->textContent);
         self::assertStringEndsWith('/legal/policies/', $this->canonical($listing));
         self::assertNotNull($this->page('/legal/')->querySelector('a[href="/legal/policies/"]'), 'A link to a section ends with the slash.');

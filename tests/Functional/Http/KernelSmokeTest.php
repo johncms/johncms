@@ -43,26 +43,26 @@ final class KernelSmokeTest extends FunctionalTestCase
     {
         $routes = [
             '/',
-            '/community/search',
-            '/forum',
-            '/forum/files',
-            '/forum/search',
-            '/forum/latest-topics',
-            '/news',
-            '/downloads',
-            '/downloads/top',
-            '/library',
-            '/guestbook',
-            '/help',
-            '/community',
-            '/community/users',
-            '/community/birthdays',
-            '/community/administration',
-            '/online',
-            '/online/history',
-            '/login',
-            '/registration',
-            '/contacts',
+            '/community/search/',
+            '/forum/',
+            '/forum/files/',
+            '/forum/search/',
+            '/forum/latest-topics/',
+            '/news/',
+            '/downloads/',
+            '/downloads/top/',
+            '/library/',
+            '/guestbook/',
+            '/help/',
+            '/community/',
+            '/community/users/',
+            '/community/birthdays/',
+            '/community/administration/',
+            '/online/',
+            '/online/history/',
+            '/login/',
+            '/registration/',
+            '/contacts/',
             '/redirect?url=https%3A%2F%2Fexample.com%2F',
         ];
 
@@ -152,11 +152,36 @@ final class KernelSmokeTest extends FunctionalTestCase
         self::assertSame(Response::HTTP_BAD_REQUEST, $response->getStatusCode());
     }
 
-    public function testLegacyForumEntryPointIsRoutedToTheForum(): void
+    /**
+     * The entry point of JohnCMS 8 and older moves to the forum, so the forum does not answer at
+     * two addresses; an old link with parameters still goes where it pointed.
+     */
+    public function testLegacyForumEntryPointMovesToTheForum(): void
     {
         $response = $this->handleRequest('/forum/index.php');
 
-        self::assertSame(Response::HTTP_OK, $response->getStatusCode());
+        self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
+        self::assertSame('/forum/', $response->headers->get('Location'));
+    }
+
+    /**
+     * A page opened without its trailing slash moves to its canonical address, keeping the query.
+     */
+    public function testPageWithoutTrailingSlashMovesToItsCanonicalAddress(): void
+    {
+        $response = $this->handleRequest('/online?sort=1');
+
+        self::assertSame(Response::HTTP_MOVED_PERMANENTLY, $response->getStatusCode());
+        self::assertSame('/online/?sort=1', $response->headers->get('Location'));
+    }
+
+    /**
+     * A canonical that does not end with a slash is the address itself: such a page stays where
+     * it is, as does a request already carrying the slash.
+     */
+    public function testPageWhoseCanonicalHasNoTrailingSlashIsNotRedirected(): void
+    {
+        self::assertSame(Response::HTTP_OK, $this->handleRequest('/forum/')->getStatusCode());
     }
 
     public function testTrailingSlashIsAcceptedForTheSameRoute(): void

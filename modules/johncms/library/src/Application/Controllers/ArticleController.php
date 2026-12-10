@@ -72,16 +72,10 @@ final readonly class ArticleController
         $article = LibraryText::query()->find($id);
         $subject = $article !== null ? $this->commentSubject->find($id) : null;
 
+        // The 404 page with its own title, not the name of the library: a missing article must not
+        // read in search results as one more page of the library.
         if ($article === null || $subject === null) {
-            return new ViewResponse(
-                '@theme/pages/result.twig',
-                [
-                    'title'   => __('Library'),
-                    'type'    => 'alert-danger',
-                    'message' => __('Articles do not exist'),
-                ],
-                Response::HTTP_NOT_FOUND
-            );
+            pageNotFound(message: __('Articles do not exist'));
         }
 
         $pages = $this->textRenderer->splitIntoPages((string) $article->text);

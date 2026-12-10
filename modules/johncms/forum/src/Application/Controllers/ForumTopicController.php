@@ -83,10 +83,9 @@ final readonly class ForumTopicController
         } catch (ForumNotFoundException) {
             // ForumNotFoundException always maps to FORUM_NOT_FOUND (404), the same status
             // pageNotFound() answers with.
-            pageNotFound(
-                title: __('Forum'),
-                message: __('Topic has been deleted or does not exists'),
-            );
+            // The title of the 404 page, not the name of the forum: a missing topic must not read
+            // in search results as one more page of the forum.
+            pageNotFound(message: __('Topic has been deleted or does not exists'));
         }
 
         $topic = $result->viewData['topic'];

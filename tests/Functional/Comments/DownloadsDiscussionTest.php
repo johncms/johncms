@@ -105,7 +105,7 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
     {
         Capsule::table('download__files')->where('id', $this->fileId)->update(['time' => time()]);
 
-        $page = $this->page($this->handleRequest('/downloads/new'));
+        $page = $this->page($this->handleRequest('/downloads/new/'));
 
         self::assertNotNull($page->querySelector('a[href="' . $this->fileUrl() . '#comments"]'));
         self::assertNull($page->querySelector('a[href^="/downloads/comments/"]'));
@@ -229,7 +229,7 @@ final class DownloadsDiscussionTest extends FunctionalTestCase
 
     public function testAMissingFileHasNoDiscussion(): void
     {
-        self::assertSame(Response::HTTP_NOT_FOUND, $this->handleRequest('/downloads/comments/999999')->getStatusCode());
+        self::assertSame(Response::HTTP_NOT_FOUND, $this->handleRequest('/downloads/comments/999999/')->getStatusCode());
     }
 
     public function testTheAddressesOfTheOldEngineLeadToTheList(): void
