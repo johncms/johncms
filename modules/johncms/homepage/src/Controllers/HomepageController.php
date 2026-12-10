@@ -8,6 +8,7 @@ use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Request;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
+use Johncms\Seo\StructuredData;
 use Johncms\View\Homepage\HomepageBlocks;
 use Johncms\View\Homepage\HomepageBlock;
 use Johncms\View\Homepage\HomepageBlockPosition;
@@ -18,6 +19,7 @@ final readonly class HomepageController
         private NavChain $navChain,
         private HomepageBlocks $blocks,
         private CanonicalUrlBuilder $canonicalUrls,
+        private StructuredData $structuredData,
     ) {
     }
 
@@ -31,11 +33,13 @@ final readonly class HomepageController
 
         $config = config('johncms');
         $blocks = $this->blocks->all();
+        $home = $this->canonicalUrls->build($request, '/');
+        $this->describeSite($request, $home, (string) $config['copyright'], (string) ($config['site_logo_url'] ?? ''));
 
         return new ViewResponse(
             '@homepage/public/index.twig',
             [
-                'canonical'   => $this->canonicalUrls->build($request, '/'),
+                'canonical'   => $home,
                 'title'       => $config['meta_title'] ?? '',
                 'keywords'    => $config['meta_key'],
                 'description' => $config['meta_desc'],
@@ -45,5 +49,26 @@ final readonly class HomepageController
                 'welcome_text' => trim($config['homepage_welcome'] ?? ''),
             ]
         );
+    }
+
+    /**
+     * The site and whoever runs it, for the knowledge panel of a search engine. The logo is the one
+     * set in the settings, if any: the icon of the theme is not a logo of the site.
+     */
+    private function describeSite(Request $request, string $home, string $name, string $logo): void
+    {
+        $organization = ['@type' => 'Organization', '@id' => $home . '#organization', 'name' => $name, 'url' => $home];
+        if ($logo !== '') {
+            $organization['logo'] = preg_match('~^https?://~i', $logo) === 1 ? $logo : $this->canonicalUrls->build($request, $logo);
+        }
+
+        $this->structuredData->add($organization);
+        $this->structuredData->add([
+            '@type'     => 'WebSite',
+            '@id'       => $home . '#website',
+            'name'      => $name,
+            'url'       => $home,
+            'publisher' => ['@id' => $home . '#organization'],
+        ]);
     }
 }

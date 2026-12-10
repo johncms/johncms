@@ -149,3 +149,21 @@ Repositories take explicit `limit`/`offset` and return `Collection`; never call 
   become a page of their own, so they move with 301. A page past the end may appear once the list
   grows, so it moves with 302: a browser keeps a 301 in its cache and would go on redirecting after
   the page exists.
+
+## Link previews and structured data
+
+* **Open Graph is printed by the layout**, from what the page already passes: `og:url` is the
+  `canonical`, `og:title` the `title`, `og:description` the `description`. A page without a
+  canonical gets no Open Graph tags. A controller adds only what the layout cannot know:
+  `og_type` (`article` for a text; `website` when left out) and `og_image` (a picture of the
+  page, a path or a URL; without it — `johncms.og_image`, then the logo of the site, then the
+  icon of the theme).
+* **JSON-LD goes through `Johncms\Seo\StructuredData`** (DI service, cleared after each request):
+  the controller adds schema.org nodes as arrays without `@context`, and the layout prints them as
+  one `@graph`. Do not write `<script type="application/ld+json">` in a template: the runtime
+  encodes the graph so that the text of a user cannot close the script.
+* Put in a node only what the page shows, and the text of a user only as plain text through
+  `DescriptionExcerpt`. Use absolute URLs (`CanonicalUrlBuilder`).
+* The breadcrumbs are added to the graph by the layout itself, from `NavChain`, on every page with
+  a canonical: a `BreadcrumbList` in JSON-LD, the only form Yandex builds them from. Do not add one
+  in a controller, and do not put RDFa or microdata of it back into `components/breadcrumbs.twig`.

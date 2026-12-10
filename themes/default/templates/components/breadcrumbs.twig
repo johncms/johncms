@@ -1,19 +1,21 @@
-{# The navigation chain of the page, as the controllers have built it. #}
+{#
+    The navigation chain of the page, as the controllers have built it. Search engines read it from
+    the JSON-LD graph of the head (SeoRuntime::structuredData()), so the markup here carries none.
+#}
 {% set items = breadcrumbs() %}
 {% if items %}
     <nav class="site-breadcrumbs" aria-label="breadcrumb">
-        <ol class="breadcrumb" vocab="https://schema.org/" typeof="BreadcrumbList">
-            {% for key, item in items %}
+        <ol class="breadcrumb">
+            {% for item in items %}
                 {% set name = item.name|default('') %}
-                <li class="breadcrumb-item {{ item.active|default(false) ? 'active' }}" property="itemListElement" typeof="ListItem">
+                <li class="breadcrumb-item {{ item.active|default(false) ? 'active' }}">
                     {% if item.url|default('') and not item.active|default(false) %}
-                        <a property="item" typeof="WebPage" href="{{ item.url }}" title="{{ name }}">
-                            <span property="name">{{ name }}</span>
+                        <a href="{{ item.url }}" title="{{ name }}">
+                            <span>{{ name }}</span>
                         </a>
                     {% else %}
-                        <span property="name"{% if item.active|default(false) %} aria-current="page"{% endif %}>{{ name }}</span>
+                        <span{% if item.active|default(false) %} aria-current="page"{% endif %}>{{ name }}</span>
                     {% endif %}
-                    <meta property="position" content="{{ key + 1 }}">
                 </li>
             {% endfor %}
         </ol>

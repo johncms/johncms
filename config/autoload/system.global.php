@@ -33,6 +33,10 @@ return [
             'convert'    => 'original',
         ],
         'copyright'               => 'JohnCMS',
+        // The picture of a link preview (Open Graph) for a page without one of its own: a path on
+        // the site or a URL, 1200×630 is what the services show widest. Empty: the logo of the
+        // site, then the icon of the theme, as a small square preview.
+        'og_image'                => '',
         'homepage_welcome'        => '',
         'email'                   => 'no-reply@example.com',
         'flsz'                    => 1000,

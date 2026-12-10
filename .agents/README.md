@@ -16,7 +16,7 @@ automatically; `CLAUDE.md` is a symlink to it for Claude Code.
 | `access-guard.md` | guard → context → action, exception mapping |
 | `escaping.md` | user input handling, output escaping, sanitizing user HTML |
 | `localization.md` | translations, `.po`/`.pot`/`.lng.php`, `__()` strings |
-| `pagination.md` | paginated lists, page titles / meta description, canonical URLs |
+| `pagination.md` | paginated lists, page titles / meta description, canonical URLs, Open Graph and JSON-LD |
 | `caching.md` | caching values, cache tags and invalidation |
 | `migrations.md` | changing the database schema, moving data, writing a migration |
 | `comments.md` | comments of the core on a module's objects, who may read them, mentions |

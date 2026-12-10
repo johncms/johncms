@@ -55,7 +55,7 @@ final class PublicShellTest extends FunctionalTestCase
             $page = $this->page($url);
 
             self::assertCount(1, $page->querySelectorAll('h1'), $url);
-            self::assertCount(1, $page->querySelectorAll('[typeof="BreadcrumbList"]'), $url);
+            self::assertCount(1, $page->querySelectorAll('nav.site-breadcrumbs'), $url);
         }
     }
 

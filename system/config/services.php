@@ -162,6 +162,7 @@ use Johncms\View\Twig\Extension\FormatExtension;
 use Johncms\View\Twig\Extension\MailExtension;
 use Johncms\View\Twig\Extension\MenuExtension;
 use Johncms\View\Twig\Extension\I18nExtension;
+use Johncms\View\Twig\Extension\SeoExtension;
 use Johncms\View\Twig\Extension\SiteExtension;
 use Johncms\View\Twig\TemplatePathRegistry;
 use Johncms\View\Twig\TwigEnvironmentFactory;
@@ -662,6 +663,7 @@ return static function (ContainerConfigurator $container): void {
     $services->set(FormatExtension::class)
         ->tag('johncms.twig_extension.mail');
     $services->set(SiteExtension::class);
+    $services->set(SeoExtension::class);
     $services->set(AuthExtension::class);
     // The renderer is handed over as a closure: a controller that returns a string or a Response
     // of its own must not have the template environment assembled behind it.
