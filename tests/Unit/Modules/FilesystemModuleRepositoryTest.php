@@ -98,8 +98,15 @@ final class FilesystemModuleRepositoryTest extends TestCase
 
         foreach ($modules as $key => $manifest) {
             self::assertSame($key, $manifest->key);
-            self::assertSame('johncms/' . $manifest->alias, $key, 'The alias of a bundled module is its name.');
             self::assertSame(MODULES_PATH . str_replace('/', DS, $key), $manifest->path);
+
+            // A site may keep modules of its own vendor beside the bundled ones (module:install
+            // puts them there too); they carry their own alias and version.
+            if (! str_starts_with($key, 'johncms/')) {
+                continue;
+            }
+
+            self::assertSame('johncms/' . $manifest->alias, $key, 'The alias of a bundled module is its name.');
             self::assertNull($manifest->version, 'A bundled module has the version of the CMS.');
         }
 
