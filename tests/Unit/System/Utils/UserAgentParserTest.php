@@ -61,6 +61,22 @@ final class UserAgentParserTest extends TestCase
             'facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)',
             'facebookexternalhit',
         ];
+        yield 'meta web indexer posing as edge' => [
+            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))',
+            'meta-webindexer',
+        ];
+        yield 'crawler named only by the link after its version' => [
+            'Mozilla/5.0 (compatible; ExampleIndexer/2.0 (+https://example.com/about-our-indexer))',
+            'ExampleIndexer',
+        ];
+        yield 'crawler with the link after a semicolon' => [
+            'Mozilla/5.0 (compatible; Archivist/1.4; +http://example.org/archivist.html)',
+            'Archivist',
+        ];
+        yield 'crawler with a model between the name and the version' => [
+            'Mozilla/5.0 (compatible; Qwantify/Bleriot/1.1; +https://help.qwant.com/bot)',
+            'Qwantify',
+        ];
         yield 'yahoo' => [
             'Mozilla/5.0 (compatible; Yahoo! Slurp; http://help.yahoo.com/help/us/ysearch/slurp)',
             'Slurp',

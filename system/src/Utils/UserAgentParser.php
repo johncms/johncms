@@ -18,7 +18,7 @@ final class UserAgentParser
     private const string KNOWN_BOTS = 'Googlebot(?:-Image|-News|-Video)?|AdsBot-Google(?:-Mobile)?|Mediapartners-Google'
         . '|Google-InspectionTool|GoogleOther|bingbot|YandexBot|Yandex(?:Images|Metrika|Direct|Favicons|Webmaster)'
         . '|DuckDuckBot|Baiduspider|Applebot|PetalBot|AhrefsBot|SemrushBot|GPTBot|ChatGPT-User|Claude-User'
-        . '|Perplexity-User|facebookexternalhit|meta-external(?:agent|fetcher)|Slurp|Mail\.RU_Bot|vkShare'
+        . '|Perplexity-User|facebookexternalhit|meta-(?:externalagent|externalfetcher|webindexer)|Slurp|Mail\.RU_Bot|vkShare'
         . '|WhatsApp|HeadlessChrome|Chrome-Lighthouse';
 
     /** Libraries and command-line tools: they put their own name first. */
@@ -90,6 +90,14 @@ final class UserAgentParser
         // "Slackbot-LinkExpanding". The token must not be part of a URL or a longer word, so neither
         // "example.com/bot.html" nor the phone model "CUBOT P50" is taken for a bot name.
         if (preg_match('~(?<![\w./-])([a-z][\w-]*?(?:bot|crawler|spider))(?=[-/;)])~i', $agent, $bot)) {
+            return $bot[1];
+        }
+
+        // A crawler of any name that follows the convention of pointing to the page about it right
+        // after its version: "SomeIndexer/1.1 (+https://…)", "SomeIndexer/1.1; +https://…", or with
+        // a model between the name and the version, "Qwantify/Bleriot/1.1". No browser puts such a
+        // link in its agent.
+        if (preg_match('~(?<![\w./-])([a-z][\w.-]*)(?:/[a-z][\w.-]*)*/[0-9][\w.]*\s*(?:\(|;\s*)\+https?://~i', $agent, $bot)) {
             return $bot[1];
         }
 
