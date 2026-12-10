@@ -127,6 +127,19 @@ final class ForumTopicPageTest extends FunctionalTestCase
         self::assertStringNotContainsString('action="/forum/poll-vote/', (string) $response->getContent());
     }
 
+    public function testAPageBeyondTheTopicLeadsToItsLastPage(): void
+    {
+        for ($i = 0; $i < 11; $i++) {
+            $this->post('Post ' . $i);
+        }
+        $url = '/forum/talk/a-topic-' . $this->topic . '/';
+
+        self::assertSame($url . '?page=2', $this->handleRequest($url . '?page=9')->headers->get('Location'));
+        self::assertSame($url, $this->handleRequest($url . '?page=1')->headers->get('Location'));
+        self::assertSame($url, $this->handleRequest($url . '?page=junk')->headers->get('Location'));
+        self::assertSame(200, $this->handleRequest($url . '?page=2')->getStatusCode());
+    }
+
     private function page(User|int $as, int $page = 1): string
     {
         $response = $this->handleRequest(

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Forum\Application\Controllers;
 
 use Johncms\Http\Pagination\PaginationFactory;
+use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Forum\Application\DTO\PollVotersQueryDTO;
 use Johncms\Modules\Forum\Application\Exceptions\ForumAccessDeniedException;
 use Johncms\Modules\Forum\Application\Exceptions\ForumNotFoundException;
@@ -26,6 +27,7 @@ final readonly class PollVotersController
         private ViewPollVotersUseCase $viewPollVotersUseCase,
         private ForumTopicPathService $topicPathService,
         private PaginationFactory $paginationFactory,
+        private PaginationGuard $paginationGuard,
         private ForumTopicRepositoryInterface $topics,
         private ForumTopicBreadcrumbs $breadcrumbs,
     ) {
@@ -70,6 +72,10 @@ final readonly class PollVotersController
         }
 
         $pagination = $this->paginationFactory->create($result->total, null, 'page', $page);
+        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+        if ($redirectUrl !== null) {
+            redirect($redirectUrl);
+        }
 
         return new ViewResponse(
             '@forum/public/poll-voters.twig',

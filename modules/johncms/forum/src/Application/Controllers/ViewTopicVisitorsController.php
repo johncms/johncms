@@ -12,6 +12,7 @@ use Johncms\Modules\Forum\Application\Services\ForumErrorRenderer;
 use Johncms\Modules\Forum\Application\Services\ForumTopicPathService;
 use Johncms\Modules\Forum\Application\UseCases\EnsureForumUserAccessUseCase;
 use Johncms\Http\Pagination\PaginationFactory;
+use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Forum\Application\UseCases\ViewTopicVisitorsUseCase;
 use Johncms\Modules\Forum\Domain\Repository\ForumTopicRepositoryInterface;
 use Johncms\Http\Request;
@@ -29,6 +30,7 @@ final readonly class ViewTopicVisitorsController
         private ForumTopicRepositoryInterface $topicRepository,
         private ForumTopicPathService $topicPathService,
         private PaginationFactory $paginationFactory,
+        private PaginationGuard $paginationGuard,
     ) {
     }
 
@@ -82,6 +84,10 @@ final readonly class ViewTopicVisitorsController
         }
 
         $pagination = $this->paginationFactory->create($result->total, null, 'page', $page);
+        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+        if ($redirectUrl !== null) {
+            redirect($redirectUrl);
+        }
 
         return new ViewResponse(
             '@forum/public/visitors.twig',

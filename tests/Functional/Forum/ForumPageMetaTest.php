@@ -27,7 +27,8 @@ final class ForumPageMetaTest extends FunctionalTestCase
     public function testTheSecondPageOfASectionNamesItsNumber(): void
     {
         $section = $this->section();
-        for ($i = 1; $i <= 3; $i++) {
+        // More topics than fit on a page of the default size: page 2 has to exist, or it redirects.
+        for ($i = 1; $i <= 11; $i++) {
             $this->topic($section, $i);
         }
 
@@ -40,7 +41,7 @@ final class ForumPageMetaTest extends FunctionalTestCase
     public function testTheSecondPageOfATopicNamesItsNumber(): void
     {
         $topic = $this->topic($this->section(), 1, 'About the topic');
-        for ($i = 1; $i <= 3; $i++) {
+        for ($i = 1; $i <= 11; $i++) {
             Fixture::insert('forum_messages', ['topic_id' => $topic, 'user_name' => 'Author', 'date' => time(), 'text' => 'Post ' . $i]);
         }
 

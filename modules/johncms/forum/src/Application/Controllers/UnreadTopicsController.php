@@ -10,6 +10,7 @@ use Johncms\Modules\Forum\Application\Exceptions\ForumAccessDeniedException;
 use Johncms\Modules\Forum\Application\Services\ForumErrorRenderer;
 use Johncms\Modules\Forum\Application\UseCases\EnsureForumUserAccessUseCase;
 use Johncms\Http\Pagination\PaginationFactory;
+use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Forum\Application\UseCases\ViewUnreadTopicsUseCase;
 use Johncms\Http\View\ViewResponse;
 use Johncms\NavChain;
@@ -29,6 +30,7 @@ final readonly class UnreadTopicsController
         private ForumErrorRenderer $forumErrorRenderer,
         private ViewUnreadTopicsUseCase $viewUnreadTopicsUseCase,
         private PaginationFactory $paginationFactory,
+        private PaginationGuard $paginationGuard,
     ) {
     }
 
@@ -53,6 +55,10 @@ final readonly class UnreadTopicsController
         $this->navChain->add($caption);
 
         $pagination = $this->paginationFactory->create($result->total, null, 'page', $page);
+        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+        if ($redirectUrl !== null) {
+            redirect($redirectUrl);
+        }
 
         return new ViewResponse(
             '@forum/public/topic-list.twig',

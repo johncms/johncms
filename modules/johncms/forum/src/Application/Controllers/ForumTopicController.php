@@ -11,6 +11,7 @@ use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Application\Services\TopicMoveTargets;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
+use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Forum\Application\Exceptions\ForumNotFoundException;
 use Johncms\Modules\Forum\Application\ForumUtils;
 use Johncms\Modules\Forum\Application\UseCases\ViewForumTopicUseCase;
@@ -40,6 +41,7 @@ final readonly class ForumTopicController
         private NavChain $navChain,
         private ViewForumTopicUseCase $viewForumTopicUseCase,
         private PaginationFactory $paginationFactory,
+        private PaginationGuard $paginationGuard,
         private AccessCheckerInterface $accessChecker,
         private UnreadTopicsCounter $unreadTopics,
         private TopicMoveTargets $moveTargets,
@@ -94,6 +96,10 @@ final readonly class ForumTopicController
             'page',
             $page
         );
+        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+        if ($redirectUrl !== null) {
+            redirect($redirectUrl);
+        }
 
         $meta = new PageMeta($result->title, $page, $topic->calculated_meta_description);
         $filterSuffix = $page > 1 ? '?page=' . $page : '';

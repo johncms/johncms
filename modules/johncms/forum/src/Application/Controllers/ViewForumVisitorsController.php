@@ -6,6 +6,7 @@ namespace Johncms\Modules\Forum\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\Pagination\PaginationFactory;
+use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Forum\Application\DTO\ForumVisitorsQueryDTO;
 use Johncms\Modules\Forum\Application\Exceptions\ForumAccessDeniedException;
 use Johncms\Modules\Forum\Application\Services\ForumErrorRenderer;
@@ -24,6 +25,7 @@ final readonly class ViewForumVisitorsController
         private ForumErrorRenderer $forumErrorRenderer,
         private ViewForumVisitorsUseCase $viewForumVisitorsUseCase,
         private PaginationFactory $paginationFactory,
+        private PaginationGuard $paginationGuard,
     ) {
     }
 
@@ -50,6 +52,10 @@ final readonly class ViewForumVisitorsController
         $this->navChain->add($caption);
 
         $pagination = $this->paginationFactory->create($result->total, null, 'page', $page);
+        $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+        if ($redirectUrl !== null) {
+            redirect($redirectUrl);
+        }
 
         return new ViewResponse(
             '@forum/public/visitors.twig',

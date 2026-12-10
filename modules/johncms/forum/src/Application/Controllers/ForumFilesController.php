@@ -6,6 +6,7 @@ namespace Johncms\Modules\Forum\Application\Controllers;
 
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\Pagination\PaginationFactory;
+use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Forum\Application\DTO\ForumFilesQueryDTO;
 use Johncms\Modules\Forum\Application\Exceptions\ForumNotFoundException;
 use Johncms\Modules\Forum\Application\Services\ForumErrorRenderer;
@@ -22,6 +23,7 @@ final readonly class ForumFilesController
         private ForumErrorRenderer $forumErrorRenderer,
         private ViewForumFilesUseCase $viewForumFilesUseCase,
         private PaginationFactory $paginationFactory,
+        private PaginationGuard $paginationGuard,
     ) {
     }
 
@@ -63,6 +65,10 @@ final readonly class ForumFilesController
         $viewData = $result->viewData;
         if ($result->template === '@forum/public/files-list.twig') {
             $pagination = $this->paginationFactory->create((int) ($viewData['total'] ?? 0), null, 'page', $page);
+            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+            if ($redirectUrl !== null) {
+                redirect($redirectUrl);
+            }
             $viewData['pagination'] = $pagination->hasPages() ? $pagination->render(withRange: true) : null;
         }
 

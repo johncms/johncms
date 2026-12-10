@@ -7,6 +7,7 @@ namespace Johncms\Modules\Forum\Application\Controllers;
 use Johncms\Modules\Forum\Application\Services\UnreadTopicsCounter;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
+use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Forum\Application\Exceptions\ForumNotFoundException;
 use Johncms\Modules\Forum\Application\ForumUtils;
 use Johncms\Modules\Forum\Application\UseCases\ViewForumSectionUseCase;
@@ -23,6 +24,7 @@ final readonly class ForumSectionController
         private NavChain $navChain,
         private ViewForumSectionUseCase $viewForumSectionUseCase,
         private PaginationFactory $paginationFactory,
+        private PaginationGuard $paginationGuard,
         private UnreadTopicsCounter $unreadTopics,
     ) {
     }
@@ -65,6 +67,10 @@ final readonly class ForumSectionController
 
         if ($result->template === '@forum/public/topics.twig') {
             $pagination = $this->paginationFactory->create((int) $result->viewData['total'], null, 'page', $page);
+            $redirectUrl = $this->paginationGuard->redirectUrl($pagination);
+            if ($redirectUrl !== null) {
+                redirect($redirectUrl);
+            }
             $extra['pagination'] = $pagination->hasPages() ? $pagination->render(withRange: true) : null;
 
             $meta = new PageMeta($result->section->name, $page, $result->section->calculated_meta_description);
