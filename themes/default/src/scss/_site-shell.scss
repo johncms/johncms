@@ -483,7 +483,6 @@
 .site-popover__divider { margin: .25rem 0; }
 
 .site-content,
-.site-footer__inner,
 .site-footer-content {
   inline-size: 100%;
   max-inline-size: 78rem;
@@ -598,7 +597,9 @@
   }
 }
 
-.site-footer__inner { padding-block: 1.25rem; }
+// The row of the site spans the window like the band of the footer itself, so on a wide screen
+// the copyright keeps to the far edge instead of stopping where the column of text ends.
+.site-footer__inner { padding: 1.25rem 2rem; }
 
 // Script-only counters draw nothing, so the row gets its spacing only when something is visible.
 .site-footer__counters {
