@@ -21,7 +21,12 @@ $this->render->addData([
 Rules:
 
 * Page 1 receives no suffix — `title` and `description` stay unchanged.
-* If `description` is omitted or empty, `PageMeta` uses `title` as the base for the description.
+* If `description` is omitted, empty, or the same as `title`, the page gets **no** description:
+  one that repeats the title tells a search engine nothing, and without one it builds the snippet
+  from the text of the page. Do not pass the title in its place.
+* A description taken from what a user wrote (a post, an article, the description of a file) goes
+  through `Johncms\Content\DescriptionExcerpt` first: it keeps the words, drops code, quotes,
+  video and links, and cuts at a word.
 * The separator is ` — ` (em dash with spaces), followed by the translated word "Page" from `d__('system', 'Page')`.
 
 ## Canonical URL

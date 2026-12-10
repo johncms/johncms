@@ -48,10 +48,11 @@ final readonly class ForumSectionController
         ForumUtils::buildBreadcrumbs($result->section->parent, $result->section->name, $result->section->url);
 
 
+        // A list of subsections has one page; through PageMeta for the rule of a description that only repeats the name.
         $extra = [
             'canonical'    => $result->canonical,
             'keywords'     => $result->section->calculated_meta_keywords,
-            'description'  => $result->section->calculated_meta_description,
+            'description'  => (new PageMeta($result->section->name, 1, $result->section->calculated_meta_description))->description,
             'title'        => $result->section->name,
             'page_title'   => $result->section->name,
             'id'           => $result->section->id,

@@ -17,6 +17,7 @@ use Johncms\Modules\Downloads\Application\Services\DownloadCategoryPathService;
 use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Services\ScreenService;
+use Johncms\Content\DescriptionExcerpt;
 use Johncms\Http\PageMeta;
 use Johncms\Modules\Downloads\Application\Exceptions\FileNotFoundException;
 use Johncms\Modules\Downloads\Application\Services\FileMediaInfoService;
@@ -53,6 +54,7 @@ final readonly class ViewFileController
         private CommentDiscussionView $discussion,
         private PaginationGuard $paginationGuard,
         private CanonicalUrlBuilder $canonicalUrls,
+        private DescriptionExcerpt $excerpt,
     ) {
     }
 
@@ -128,7 +130,7 @@ final readonly class ViewFileController
 
         $pageTitle = $file->rus_name;
         $page = $comments?->getCurrentPage() ?? 1;
-        $meta = new PageMeta($pageTitle . ' — ' . __('Downloads'), $page);
+        $meta = new PageMeta($pageTitle . ' — ' . __('Downloads'), $page, $this->excerpt->of((string) $file->about));
         $fileUrl = $this->filePathService->getFileUrl($file);
         $discussion = $subject !== null && $comments !== null ? $this->discussion->data($subject, $comments) + ['titled' => true] : null;
 

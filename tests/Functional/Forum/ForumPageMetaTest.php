@@ -83,6 +83,25 @@ final class ForumPageMetaTest extends FunctionalTestCase
         self::assertStringContainsString('<meta name="description" content="Topic 1: Topic 1">', $html);
     }
 
+    public function testATemplateThatGivesOnlyTheNameLeavesNoDescription(): void
+    {
+        $section = Fixture::insert('forum_sections', [
+            'name'         => 'Quiet',
+            'slug'         => 'quiet',
+            'parent'       => 0,
+            'section_type' => 1,
+            'description'  => '',
+        ]);
+        $this->topic($section, 1);
+
+        $html = (string) $this->withConfig(
+            ['forum' => ['settings' => ['section_description' => '#name#']]],
+            fn() => $this->handleRequest('/forum/quiet/')->getContent()
+        );
+
+        self::assertStringNotContainsString('<meta name="description"', $html);
+    }
+
     private function withTopicDescription(string $template, string $uri): string
     {
         return (string) $this->withConfig(

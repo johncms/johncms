@@ -8,6 +8,7 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Downloads\Application\Access\DownloadsAccess;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
+use Johncms\Content\DescriptionExcerpt;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
@@ -31,6 +32,7 @@ final readonly class DownloadCategoryController
         private PaginationGuard $paginationGuard,
         private DownloadsAccess $downloadsAccess,
         private CanonicalUrlBuilder $canonicalUrls,
+        private DescriptionExcerpt $excerpt,
     ) {
     }
 
@@ -56,7 +58,7 @@ final readonly class DownloadCategoryController
         }
 
         $sort = $this->catalog->sort($request->query->getString('sort'), $request->query->getString('order'));
-        $meta = new PageMeta($title, $pagination->getCurrentPage());
+        $meta = new PageMeta($title, $pagination->getCurrentPage(), $this->excerpt->of((string) $category->desc));
         $config = config('johncms');
         $canonical = $this->canonicalUrls->buildPaginated($request, $categoryUrl, $pagination->getCurrentPage(), $this->catalog->sortQuery($sort));
         $totalNew = DownloadFile::query()
