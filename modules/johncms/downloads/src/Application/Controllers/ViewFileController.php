@@ -19,6 +19,8 @@ use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Services\ScreenService;
 use Johncms\Content\DescriptionExcerpt;
 use Johncms\Http\PageMeta;
+use Johncms\Modules\Downloads\Application\DTO\FileSchemaContextDTO;
+use Johncms\Modules\Downloads\Application\StructuredData\FileStructuredData;
 use Johncms\Modules\Downloads\Application\Exceptions\FileNotFoundException;
 use Johncms\Modules\Downloads\Application\Services\FileMediaInfoService;
 use Johncms\Modules\Downloads\Application\UseCases\ToggleBookmarkUseCase;
@@ -55,6 +57,7 @@ final readonly class ViewFileController
         private PaginationGuard $paginationGuard,
         private CanonicalUrlBuilder $canonicalUrls,
         private DescriptionExcerpt $excerpt,
+        private FileStructuredData $structuredData,
     ) {
     }
 
@@ -130,7 +133,8 @@ final readonly class ViewFileController
 
         $pageTitle = $file->rus_name;
         $page = $comments?->getCurrentPage() ?? 1;
-        $meta = new PageMeta($pageTitle . ' — ' . __('Downloads'), $page, $this->excerpt->of((string) $file->about));
+        $description = $this->excerpt->of((string) $file->about);
+        $meta = new PageMeta($pageTitle . ' — ' . __('Downloads'), $page, $description);
         $fileUrl = $this->filePathService->getFileUrl($file);
         $discussion = $subject !== null && $comments !== null ? $this->discussion->data($subject, $comments) + ['titled' => true] : null;
 
@@ -161,6 +165,29 @@ final readonly class ViewFileController
             $extension,
             ScreenService::getScreens($id)
         );
+
+        $screenshots = array_values(array_filter(array_map(
+            fn (array $screenshot): string => $this->canonicalUrls->absolute($request, (string) ($screenshot['url'] ?? '')),
+            $mediaInfo->screenshots
+        )));
+        // A file waiting for moderation is seen by the moderators alone.
+        if ($file->type !== 3) {
+            $this->structuredData->describe(
+                file: new FileSchemaContextDTO(
+                    id:          $id,
+                    categoryId:  (int) $file->refid > 0 ? (int) $file->refid : null,
+                    name:        $file->rus_name,
+                    url:         $this->canonicalUrls->build($request, $fileUrl),
+                    downloadUrl: $this->canonicalUrls->build($request, '/downloads/load/' . $id . '/'),
+                    screenshots: $screenshots,
+                    votesPlus:   $vote->plus,
+                    votesMinus:  $vote->minus,
+                ),
+                description: $description,
+                author:      $result->uploadUser->name ?? '',
+                addedAt:     (int) $file->time,
+            );
+        }
 
         $fileData = array_merge($file->toArray(), [
             'file_type'        => $mediaInfo->fileType,
@@ -198,6 +225,7 @@ final readonly class ViewFileController
                 'description'      => $meta->description,
                 // Each page of the discussion is a page of its own; any other query is not.
                 'canonical'        => $this->canonicalUrls->buildPaginated($request, $fileUrl, $page),
+                'og_image'         => $screenshots[0] ?? '',
                 'id'               => $id,
                 'file_url'         => $fileUrl,
                 'file'             => $fileData,

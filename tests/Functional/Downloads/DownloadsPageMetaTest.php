@@ -41,6 +41,21 @@ final class DownloadsPageMetaTest extends FunctionalTestCase
         self::assertSame('Requirements and installation. Back up the site first.', $this->description('/downloads/system/release-' . $file . '/'));
     }
 
+    public function testAFileIsANeutralCreativeWork(): void
+    {
+        $file = $this->file('<p>Requirements and installation.</p>');
+
+        $response = $this->handleRequest('/downloads/system/release-' . $file . '/');
+        $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+        $graph = json_decode((string) $page->querySelector('script[type="application/ld+json"]')?->textContent, true, flags: JSON_THROW_ON_ERROR)['@graph'];
+        $work = array_values(array_filter($graph, static fn (array $node): bool => $node['@type'] === 'CreativeWork'))[0] ?? null;
+
+        self::assertNotNull($work);
+        self::assertSame('Release', $work['name']);
+        self::assertSame('Requirements and installation.', $work['description']);
+        self::assertStringEndsWith('/downloads/system/release-' . $file . '/', $work['url']);
+    }
+
     public function testAFileWithoutADescriptionGetsNone(): void
     {
         $file = $this->file('');

@@ -167,3 +167,7 @@ Repositories take explicit `limit`/`offset` and return `Collection`; never call 
 * The breadcrumbs are added to the graph by the layout itself, from `NavChain`, on every page with
   a canonical: a `BreadcrumbList` in JSON-LD, the only form Yandex builds them from. Do not add one
   in a controller, and do not put RDFa or microdata of it back into `components/breadcrumbs.twig`.
+* A file of the downloads is a neutral `CreativeWork`: the downloads cannot tell a program from a
+  song. A module that knows what some files are implements
+  `Johncms\Modules\Downloads\Application\StructuredData\FileSchemaExtensionInterface` and tags it
+  `johncms.downloads.file_schema`.
