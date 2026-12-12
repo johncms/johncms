@@ -207,7 +207,7 @@ Retries require columns in the `email_messages` table that are not present on si
 php system/bin/console migrate
 ```
 
-You can also do this in the admin panel under maintenance tasks — “Update the database”. New installations have the required columns from the start. See [Database migrations](../../database/migrations.md) (in Russian) for details.
+You can also do this in the admin panel under maintenance tasks — “Update the database”. New installations have the required columns from the start. See [Database migrations](../database/migrations.md) for details.
 
 ### Configure email sending
 
@@ -229,4 +229,4 @@ If you are upgrading from an older version, note the change:
 
 The `USE_CRON` constant in `config/constants.php` has been removed. Sending is handled only by the scheduler, so there is no setting to switch.
 
-See [Task scheduler (schedule)](../../console/scheduler.md) (in Russian) for details.
+See [Task scheduler (schedule)](../console/scheduler.md) for details.

@@ -191,7 +191,7 @@ $this->message = $message ?? d__('my-module', 'Invalid promo code');
 public string $message = 'Invalid promo code';
 ```
 
-Write placeholders in the `%name%` format. After adding a message, run `composer translate-scan`, then `composer translate`. See [Localization](../../../localization/translating.md) (in Russian) for details.
+Write placeholders in the `%name%` format. After adding a message, run `composer translate-scan`, then `composer translate`. See [Localization](../../localization/translating.md) for details.
 
 ## Access to other form fields
 

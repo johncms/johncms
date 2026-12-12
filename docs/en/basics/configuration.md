@@ -179,4 +179,4 @@ notifications.global.php — the templates of notifications. Its settings can be
 
 places.global.php — the places where users are on the site. Its settings can be overridden or extended in places.local.php.
 
-routes.php — the routing setup, described in detail here: [Routing](../../modules/routing.md) (in Russian).
+routes.php — the routing setup, described in detail here: [Routing](../modules/routing.md).

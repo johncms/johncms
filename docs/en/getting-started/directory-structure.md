@@ -41,7 +41,7 @@ System data such as the cache and the logs.
 ### modules
 
 The modules of the system, each inside the folder of its vendor (`modules/<vendor>/<module>`); everything shipped with the CMS is in `modules/johncms`.\
-The structure of a module folder is described in [Module structure](../../modules/structure.md) (in Russian).
+The structure of a module folder is described in [Module structure](../modules/structure.md).
 
 ### system
 

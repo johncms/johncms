@@ -109,7 +109,7 @@ Checks the answer for the captcha selected in the site settings. The captcha dec
 | --------- | ----------- | ----------------------------------- |
 | `scope`   | `'default'` | Name of the form protected by captcha |
 
-The scope must match the one used when the form requested a challenge, or the answer will be checked in the wrong place. See [Captcha](../../../basics/captcha.md) (in Russian) for details.
+The scope must match the one used when the form requested a challenge, or the answer will be checked in the wrong place. See [Captcha](../captcha.md) for details.
 
 ## Flood — protection against frequent submissions
 
