@@ -72,6 +72,8 @@ docker-compose.override.yml
 # Generated sitemap files
 /public/sitemap.xml
 /public/sitemap-*.xml
+# Created from config/robots.txt.dist and kept by the sitemap generation; the rules belong to the site
+/public/robots.txt
 
 # Codex runtime marker
 .codex

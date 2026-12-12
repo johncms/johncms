@@ -1,3 +1,5 @@
+# Rules for search robots. public/robots.txt is created from config/robots.txt.dist when it
+# is missing; edit public/robots.txt freely, the sitemap generation only rewrites its Sitemap line.
 User-agent: *
 Disallow: /admin/
 Disallow: /download/arctemp/
@@ -11,4 +13,3 @@ Disallow: /redirect/
 Allow: /
 # The language is a choice of the visitor rather than a version of the page (Yandex)
 Clean-param: setlng
-Sitemap: https://johncms.loc/sitemap.xml

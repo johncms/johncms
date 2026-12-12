@@ -26,11 +26,48 @@ final class RobotsTxtUpdaterTest extends TestCase
         exec('rm -rf ' . escapeshellarg($this->publicPath));
     }
 
-    public function testAMissingFileIsCreatedWithTheSitemapLineAlone(): void
+    public function testAMissingFileWithoutDefaultsIsCreatedWithTheSitemapLineAlone(): void
     {
         $this->update();
 
         self::assertSame($this->lines(['Sitemap: https://example.com/sitemap.xml']), $this->robots());
+    }
+
+    public function testAMissingFileIsCreatedFromTheDefaultRules(): void
+    {
+        $this->writeDefaults(['User-agent: *', 'Disallow: /admin/', 'Sitemap: https://johncms.loc/sitemap.xml', '']);
+
+        $this->update();
+
+        self::assertSame(
+            $this->lines(['User-agent: *', 'Disallow: /admin/', 'Sitemap: https://example.com/sitemap.xml']),
+            $this->robots()
+        );
+    }
+
+    /**
+     * The default rules only start the file: once it exists, the rules of the administrator stay
+     * even when the defaults of a newer version differ.
+     */
+    public function testAnExistingFileWinsOverTheDefaultRules(): void
+    {
+        $this->writeDefaults(['User-agent: *', 'Disallow: /admin/', 'Disallow: /new-rule/']);
+        $this->write(['User-agent: *', 'Disallow: /private/']);
+
+        $this->update();
+
+        self::assertSame(
+            $this->lines(['User-agent: *', 'Disallow: /private/', 'Sitemap: https://example.com/sitemap.xml']),
+            $this->robots()
+        );
+    }
+
+    public function testTheShippedDefaultsCarryNoSitemapLine(): void
+    {
+        $defaults = (string) file_get_contents(CONFIG_PATH . 'robots.txt.dist');
+
+        self::assertStringContainsString('User-agent: *', $defaults);
+        self::assertDoesNotMatchRegularExpression('/^\s*sitemap:/im', $defaults);
     }
 
     public function testTheRulesOfTheSiteAreKeptAndTheSitemapLineGoesLast(): void
@@ -104,7 +141,7 @@ final class RobotsTxtUpdaterTest extends TestCase
 
     private function update(): void
     {
-        (new RobotsTxtUpdater($this->publicPath))->update('https://example.com');
+        (new RobotsTxtUpdater($this->publicPath, $this->publicPath . 'robots.txt.dist'))->update('https://example.com');
     }
 
     /**
@@ -113,6 +150,14 @@ final class RobotsTxtUpdaterTest extends TestCase
     private function write(array $lines): void
     {
         file_put_contents($this->publicPath . 'robots.txt', implode(PHP_EOL, $lines));
+    }
+
+    /**
+     * @param list<string> $lines
+     */
+    private function writeDefaults(array $lines): void
+    {
+        file_put_contents($this->publicPath . 'robots.txt.dist', implode(PHP_EOL, $lines));
     }
 
     private function robots(): string

@@ -292,7 +292,7 @@ final class SitemapGeneratorTest extends TestCase
         return new SitemapGenerator(
             new CoreUrlsProvider(),
             $providers,
-            new RobotsTxtUpdater($this->publicPath),
+            new RobotsTxtUpdater($this->publicPath, $this->publicPath . 'robots.txt.dist'),
             $this->publicPath,
             $this->cachePath,
         );
