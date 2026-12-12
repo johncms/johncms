@@ -176,10 +176,13 @@ docker exec $(docker ps -q -f name=johncms.php-fpm) composer cs-fix
 
 ## Documentation
 
-* `docs/` — documentation of the current version, published at `johncms.com/documentation/`. Not shipped with the CMS (`export-ignore`).
+* `docs/` — documentation of the current version, published at `johncms.com/docs/`. Not shipped with the CMS (`export-ignore`).
 * File names must be in English (e.g. `getting-started.md`), not transliterated Russian.
 * When adding or removing pages, always update `docs/SUMMARY.md` to reflect the change.
 * The documentation is built with VitePress: use its containers (`::: info`, `::: tip`, `::: warning`, `::: danger`) for notes and `::: code-group` with ```` ```php [path/to/file.php] ```` for a titled code block. GitBook tags (`{% hint %}`, `{% code %}`) are not supported.
+* Russian is the source language, at the root of `docs/`. The English translation lives in `docs/en/` with the same file names and its own `docs/en/SUMMARY.md`, which lists only translated pages; the site pairs a page with its translation by path.
+* Every English page starts with front matter naming the commit of the Russian page it was translated from: `source: <hash>` (`git log -1 --format=%h -- docs/<page>.md`). When you update a translation, bring it in line with the Russian page and update `source`. A Russian page changed after `source` gets a "may lag behind" banner on its translation.
+* An English page links an untranslated page at its Russian path (`../../basics/caching.md`) and says "(in Russian)" after the link.
 
 ## Docker Command Policy
 
