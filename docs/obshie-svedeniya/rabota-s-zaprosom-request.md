@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/obshie-svedeniya/rabota-s-zaprosom-request
----
-
 # Работа с запросом (Request)
 
 Данные HTTP запроса в JohnCMS представлены классом **\Johncms\Http\Request**. Это тонкая обёртка над `Symfony\Component\HttpFoundation\Request`: доступны все методы HttpFoundation (`getClientIp()`, `isSecure()`, `getPathInfo()`, бэги `query`, `request`, `cookies`, `files`, `headers`, `server`, `attributes`), а обёртка добавляет к ним несколько коротких методов для самых частых операций чтения.
@@ -42,9 +35,9 @@ final class MyController
 
 Запрос объявляют только те действия, которые действительно его читают. Если действие лишь показывает форму — параметр не нужен.
 
-{% hint style="danger" %}
+::: danger
 Не сохраняйте запрос в конструкторе или в свойстве контроллера. Контроллеры — синглтоны контейнера, поэтому сохранённый запрос переживёт цикл, которому принадлежит, и в worker-режиме следующие посетители получат ответ по данным первого. По той же причине приватным методам контроллера запрос передают параметром.
-{% endhint %}
+:::
 
 ### В middleware — аргумент `handle()`
 
@@ -78,9 +71,9 @@ if ($currentPage->isHomePage()) {
 }
 ```
 
-{% hint style="warning" %}
+::: warning
 `di(\Johncms\Http\Request::class)` и `$container->get(Request::class)` бросают исключение: такого сервиса нет. Если вы встретили этот вызов в старом коде или стороннем модуле — его нужно заменить на аргумент действия.
-{% endhint %}
+:::
 
 ## Получение данных из строки запроса ($\_GET)
 
@@ -217,6 +210,6 @@ $file->moveTo(UPLOAD_PATH . 'photos/' . $newName);
 
 Доступные поля DTO: `clientName`, `mimeType`, `size`, `tmpPath`, `error`.
 
-{% hint style="danger" %}
+::: danger
 В примерах рассмотрен простой вариант сохранения файлов без проверок допустимых типов и размеров. Имя файла, полученное от клиента, использовать как имя на диске нельзя — генерируйте своё.
-{% endhint %}
+:::

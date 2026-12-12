@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/eloquent-orm/obshie-svedeniya-i-nachalo-raboty
----
-
 # Общие сведения и начало работы
 
 ## Введение
@@ -51,8 +44,8 @@ CREATE TABLE `posts`
 Теперь создадим модель.\
 В папке **src/Domain/Models** создайте файл **Post.php** со следующим содержимым
 
-{% code title="src/Domain/Models/Post.php" %}
-```php
+::: code-group
+```php [src/Domain/Models/Post.php]
 <?php
 
 namespace Mysite\Blog\Domain\Models;
@@ -68,7 +61,7 @@ class Post extends Model
 
 }
 ```
-{% endcode %}
+:::
 
 На этом модель готова и она уже работоспособна.
 
@@ -206,6 +199,6 @@ foreach ($all_posts as $post) {
 }
 ```
 
-{% hint style="info" %}
+::: info
 Все методы, доступные в конструкторе запросов, также доступны при работе с моделями Eloquent. Вы можете использовать любой из них в запросах Eloquent.
-{% endhint %}
+:::

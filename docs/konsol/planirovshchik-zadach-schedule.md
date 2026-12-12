@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/konsol/planirovshchik-zadach-schedule
----
-
 # Планировщик задач (schedule)
 
 Для периодических задач в JohnCMS используется встроенный планировщик:

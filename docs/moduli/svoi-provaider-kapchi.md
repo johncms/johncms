@@ -137,9 +137,9 @@ protected function extraSettingsFields(): array
 $theme = $this->options()->string('theme', 'auto');
 ```
 
-{% hint style="warning" %}
+::: warning
 Секреты объявляйте типом `Password`. Такое поле никогда не отдаётся обратно в браузер: страница показывает лишь то, что значение сохранено. Пустое поле при сохранении означает «оставить как было», а не «стереть».
-{% endhint %}
+:::
 
 ## Нетиповой случай
 

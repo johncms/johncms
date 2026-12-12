@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/polzovateli/rabota-s-tekushim-avtorizovannym-polzovatelem
----
-
 # Работа с текущим авторизованным пользователем
 
 Часто возникает необходимость получить данные пользователя который в данный момент находится на сайте и в зависимости от его свойств показать какую-либо информацию ему или наоборот скрыть.

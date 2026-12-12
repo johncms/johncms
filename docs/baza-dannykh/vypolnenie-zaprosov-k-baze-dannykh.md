@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/baza-dannykh/vypolnenie-zaprosov-k-baze-dannykh
----
-
 # Выполнение запросов к базе данных
 
 На данный момент в JohnCMS доступны несколько вариантов выполнения запросов к базе данных.
@@ -33,10 +26,10 @@ while ($row = $req->fetch()) {
 
 Этот пример выведет список имен пользователей, которые есть в таблице users.
 
-{% hint style="danger" %}
+::: danger
 **Обратите внимание**\
 При работе с этим вариантом вы должны самостоятельно заботиться о безопасности запросов.
-{% endhint %}
+:::
 
 ## **Конструктор запросов (Query Builder)**
 

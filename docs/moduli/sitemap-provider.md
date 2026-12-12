@@ -1,8 +1,5 @@
 ---
 description: Как добавить URL-адреса своего модуля в автоматически генерируемый Sitemap
-metaLinks:
-  alternates:
-    - https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/moduli/sitemap-provider
 ---
 
 # Sitemap-провайдер

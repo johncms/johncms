@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/baza-dannykh/nastroiki-podklyucheniya-k-baze-dannykh
----
-
 # Настройки подключения к базе данных
 
 JohnCMS как и многие другие системы для работы использует базу данных.\
@@ -40,6 +33,6 @@ array (
 В параметре db\_port указывается порт, который используется для подключения к БД.\
 В параметре **db\_driver** указывается драйвер для работы с базой данных.
 
-{% hint style="info" %}
+::: info
 В настоящее время полностью поддерживается работа с **MySQL 5.6.4** и выше.
-{% endhint %}
+:::

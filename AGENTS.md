@@ -179,6 +179,7 @@ docker exec $(docker ps -q -f name=johncms.php-fpm) composer cs-fix
 * `docs/` — documentation of the current version, published at `johncms.com/documentation/`. Not shipped with the CMS (`export-ignore`).
 * File names must be in English (e.g. `getting-started.md`), not transliterated Russian.
 * When adding or removing pages, always update `docs/SUMMARY.md` to reflect the change.
+* The documentation is built with VitePress: use its containers (`::: info`, `::: tip`, `::: warning`, `::: danger`) for notes and `::: code-group` with ```` ```php [path/to/file.php] ```` for a titled code block. GitBook tags (`{% hint %}`, `{% code %}`) are not supported.
 
 ## Docker Command Policy
 

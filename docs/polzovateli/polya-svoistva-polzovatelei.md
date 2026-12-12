@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/polzovateli/polya-svoistva-polzovatelei
----
-
 # Поля (свойства) пользователей
 
 Для работы с пользователями в JohnCMS используется класс **`\Johncms\Users\User()`**\

@@ -4,14 +4,14 @@
 `<модуль>.<объект>.<действие>` (`forum.post`, `users.ban.manage`), который модуль объявляет сам.
 Права выдаются **ролям**, а роли — аккаунтам; редактор ролей находится в `/admin/roles`.
 
-{% hint style="warning" %}
+::: warning
 **Изменение в 10.0.** Раньше доступ определялся числом `users.rights` (0 — пользователь, 3 —
 модератор форума, 9 — супервизор) и настройками `mod_forum`, `mod_guest`, `mod_lib`, `mod_down`,
 `mod_reg`, `active`. Ни того, ни другого больше нет: число заменено ролями, настройки — правами
 `forum.view`, `forum.post`, `guestbook.view`, `guestbook.post`, `library.view`, `downloads.view`,
 `community.view`, `registration.register`. Сравнения с `rights` и чтение `mod_*` в стороннем
 модуле нужно переписать на проверку права.
-{% endhint %}
+:::
 
 ## Проверка права
 

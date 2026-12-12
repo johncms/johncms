@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/obshie-svedeniya/shablony-elektronnykh-soobshenii-email
----
-
 # Шаблоны электронных сообщений (email)
 
 Начиная с JohnCMS 9.3 в системе появилась поддержка шаблонов для email.

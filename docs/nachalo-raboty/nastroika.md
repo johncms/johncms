@@ -1,9 +1,3 @@
----
-metaLinks:
-  alternates:
-    - https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/nachalo-raboty/nastroika
----
-
 # Настройка
 
 После установки JohnCMS перейдите в панель администратора.
@@ -25,6 +19,6 @@ php /path/to/project/system/bin/console schedule:run --no-interaction
 
 Подробная инструкция: [Планировщик задач (schedule)](../konsol/planirovshchik-zadach-schedule.md)
 
-{% hint style="info" %}
+::: info
 Далее по желанию Вы можете проверить и изменить все остальные параметры системы. Для этого просто переходите в другие разделы панели администратора и меняйте настройки так, как Вам необходимо.
-{% endhint %}
+:::

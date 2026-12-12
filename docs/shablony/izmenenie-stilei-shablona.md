@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/shablony/izmenenie-stilei-shablona
----
-
 # Изменение стилей шаблона
 
 ## Что понадобится

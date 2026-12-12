@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/obshie-svedeniya/otpravka-elektronnoi-pochty-email
----
-
 # Отправка электронной почты (email)
 
 В JohnCMS для отправки электронной почты используется [symfony/mailer](https://symfony.com/doc/current/mailer.html). Способ отправки скрыт за общим интерфейсом, поэтому вы можете выбрать наиболее подходящий вашему хостингу транспорт, не меняя код: письма ставятся в очередь одинаково в любом случае.

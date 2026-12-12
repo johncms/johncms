@@ -1,10 +1,3 @@
----
-metaLinks:
-  alternates:
-    - >-
-      https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/nachalo-raboty/struktura-failov-papok
----
-
 # Структура файлов/папок
 
 JohnCMS имеет следующую структуру папок:
@@ -16,9 +9,9 @@ JohnCMS имеет следующую структуру папок:
 * system
 * themes
 
-{% hint style="info" %}
+::: info
 Корнем сайта (document root) является папка **public**. Всё остальное лежит рядом с ней и по HTTP недоступно.
-{% endhint %}
+:::
 
 ### public
 

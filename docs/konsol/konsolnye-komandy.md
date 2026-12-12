@@ -1,9 +1,3 @@
----
-metaLinks:
-  alternates:
-    - https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/konsol/konsolnye-komandy
----
-
 # Консольные команды
 
 В JohnCMS есть единая консольная точка входа:

@@ -1,9 +1,3 @@
----
-metaLinks:
-  alternates:
-    - https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/obshie-svedeniya/validaciya
----
-
 # Валидация
 
 ## Зачем нужен валидатор
@@ -12,9 +6,9 @@ metaLinks:
 
 Внутри работает [symfony/validator](https://symfony.com/doc/current/validation.html), но в коде модуля вы его не видите: правила — это объекты JohnCMS, а движок скрыт за интерфейсом. Это позволяет заменить движок, не переписывая формы.
 
-{% hint style="warning" %}
+::: warning
 В версиях до 10.0 валидатор создавался через `new \Johncms\Validator\Validator($data, $rules)`, а правила задавались строками. Этот класс удалён. Как перенести старый код — в таблице соответствий в конце страницы.
-{% endhint %}
+:::
 
 ## Быстрый старт
 

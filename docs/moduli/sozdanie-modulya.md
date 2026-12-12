@@ -1,9 +1,3 @@
----
-metaLinks:
-  alternates:
-    - https://app.gitbook.com/s/5NJeWEeBonlrBhBrVHEz/moduli/sozdanie-modulya
----
-
 # Создание модуля
 
 Давайте создадим свой первый простой модуль.\
@@ -45,8 +39,8 @@ metaLinks:
 
 Папка становится модулем, когда в ней есть файл **module.php** — манифест. Создайте его в корне папки модуля:
 
-{% code title="modules/mysite/partners/module.php" %}
-```php
+::: code-group
+```php [modules/mysite/partners/module.php]
 <?php
 
 declare(strict_types=1);
@@ -69,13 +63,13 @@ return [
     'autoload' => ['psr-4' => ['Mysite\\Partners\\' => 'src/']],
 ];
 ```
-{% endcode %}
+:::
 
 Таким образом, пространством имён нашего модуля будет **Mysite\Partners**, и оно указывает на папку **modules/mysite/partners/src**. Классы регистрируются при загрузке модуля, поэтому `composer dump-autoload` выполнять не нужно — и выключённый модуль перестаёт быть видимым в том числе для автозагрузчика.
 
-{% hint style="info" %}
+::: info
 Пространство имён `Johncms\Modules\…` занято модулями поставки — для своего модуля берите собственное, чтобы классы не столкнулись.
-{% endhint %}
+:::
 
 Если `alias` не указать, он будет собран из ключа — `mysite.partners`. Короткое имя удобнее, но оно должно быть свободно: два модуля не могут занимать одно. Заняты и два имени, которые не принадлежат ни одному модулю: `system` — так называются миграции и переводы самой CMS, `theme` — пространство имён шаблонов темы. Модуль с таким алиасом система пометит как сломанный и устанавливать откажется. Совпадать с названием папки алиас не обязан — модуль `mysite/partner-list` с алиасом `partners` точно так же будет отвечать на `@partners`, `d__('partners', …)` и `migrate --source=partners`.
 
@@ -89,8 +83,8 @@ return [
 
 Давайте создадим файл **PartnersController.php** со следующим содержимым:
 
-{% code title="modules/mysite/partners/src/Application/Controllers/PartnersController.php" %}
-```php
+::: code-group
+```php [modules/mysite/partners/src/Application/Controllers/PartnersController.php]
 <?php
 
 declare(strict_types=1);
@@ -112,7 +106,7 @@ final readonly class PartnersController
     }
 }
 ```
-{% endcode %}
+:::
 
 Разберёмся с этим кодом:
 
@@ -168,8 +162,8 @@ return new ViewResponse(
 
 ### Полный код файла контроллера
 
-{% code title="modules/mysite/partners/src/Application/Controllers/PartnersController.php" %}
-```php
+::: code-group
+```php [modules/mysite/partners/src/Application/Controllers/PartnersController.php]
 <?php
 
 declare(strict_types=1);
@@ -222,7 +216,7 @@ final readonly class PartnersController
     }
 }
 ```
-{% endcode %}
+:::
 
 ## Регистрация сервисов
 
@@ -230,8 +224,8 @@ final readonly class PartnersController
 
 Объявление лежит в файле **config/services.php** внутри модуля и подхватывается автоматически:
 
-{% code title="modules/mysite/partners/config/services.php" %}
-```php
+::: code-group
+```php [modules/mysite/partners/config/services.php]
 <?php
 
 declare(strict_types=1);
@@ -248,7 +242,7 @@ return static function (ContainerConfigurator $container): void {
         ->public();
 };
 ```
-{% endcode %}
+:::
 
 * `autowire()` — зависимости конструкторов подставляются по типам аргументов;
 * `autoconfigure()` — классы, реализующие точки расширения (права доступа, пункты меню, провайдер капчи и т.д.), подхватываются без отдельной регистрации;
@@ -265,8 +259,8 @@ return static function (ContainerConfigurator $container): void {
 `@partners/public/index.twig`. Регистрировать пространство имён не нужно — оно появляется
 само, как только модуль установлен.
 
-{% code title="modules/mysite/partners/templates/public/index.twig" %}
-```twig
+::: code-group
+```twig [modules/mysite/partners/templates/public/index.twig]
 {#
     Список партнёров.
 
@@ -287,20 +281,20 @@ return static function (ContainerConfigurator $container): void {
     </ul>
 {% endblock %}
 ```
-{% endcode %}
+:::
 
-{% hint style="info" %}
+::: info
 Twig экранирует всё, что печатает, поэтому отдельно вызывать `htmlspecialchars()` не нужно —
 и наоборот, не стоит экранировать данные при сохранении в базу.
-{% endhint %}
+:::
 
 ## Добавление маршрута
 
 Наш модуль почти готов, но пока ещё не доступен в браузере. Давайте это исправим.\
 Чтобы у модуля появились адреса страниц, нужно создать файл `config/routes.php` внутри папки модуля. Система подхватит его автоматически.
 
-{% code title="modules/mysite/partners/config/routes.php" %}
-```php
+::: code-group
+```php [modules/mysite/partners/config/routes.php]
 <?php
 
 declare(strict_types=1);
@@ -318,7 +312,7 @@ return static function (RouteCollection $router): void {
     $router->get('/partners', PartnersController::class)->name('partners.index');
 };
 ```
-{% endcode %}
+:::
 
 Маршрут объявлен без завершающего слэша, а в ссылках слэш ставится (`/partners/`) — это общая
 [конвенция](marshrutizaciya-routing.md), работают оба варианта.
@@ -346,8 +340,8 @@ php system/bin/console module:list
 Теперь давайте сообщим модулю online, что у нас появился модуль партнёров и нужно в списке пользователей онлайн отображать тех, кто смотрит эту страницу.\
 Для этого перейдём в папку **config** и создадим в ней файл **places.local.php**, если его ещё нет.
 
-{% code title="/config/places.local.php" %}
-```php
+::: code-group
+```php [/config/places.local.php]
 <?php
 
 declare(strict_types=1);
@@ -356,7 +350,7 @@ return [
     '/partners' => '<a href="/partners/">Смотрит партнёров</a>',
 ];
 ```
-{% endcode %}
+:::
 
 Ключ — это путь страницы без завершающего слэша, таким его видит система. Файл дополняет
 `places.global.php`, где лежат отметки модулей поставки.
