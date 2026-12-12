@@ -1,4 +1,0 @@
-[submodule "docs"]
-	path = docs
-	url = git@github.com:johncms/documentation.git
-	branch = 10.0

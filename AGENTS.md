@@ -176,7 +176,7 @@ docker exec $(docker ps -q -f name=johncms.php-fpm) composer cs-fix
 
 ## Documentation
 
-* `docs/` — GitBook documentation submodule.
+* `docs/` — documentation of the current version, published at `johncms.com/documentation/`. Not shipped with the CMS (`export-ignore`).
 * File names must be in English (e.g. `getting-started.md`), not transliterated Russian.
 * When adding or removing pages, always update `docs/SUMMARY.md` to reflect the change.
 

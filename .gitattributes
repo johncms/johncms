@@ -15,3 +15,6 @@
 
 composer.lock text eol=lf merge=ours
 package-lock.json text eol=lf merge=ours
+
+# The documentation is published on johncms.com, not shipped with the CMS
+/docs export-ignore
