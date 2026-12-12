@@ -32,7 +32,7 @@ The only folder a browser can reach. It holds the entry point `index.php`, `favi
 The configuration files the system needs.\
 **routes.php** sets up the addresses of the pages.\
 **constants.php** holds the constants the system needs.\
-The **autoload** subfolder holds the files the system loads by itself. Configuration files are described in detail here: [Configuration files](../../basics/configuration.md) (in Russian).
+The **autoload** subfolder holds the files the system loads by itself. Configuration files are described in detail here: [Configuration files](../basics/configuration.md).
 
 ### data
 
