@@ -421,7 +421,7 @@ Historical collection imports use `CollectionsImportApiInterface` inside `Instal
 `SystemUpdater` opens the shared `SystemOperationContext` only around the hook and closes it in
 `finally`; declarations and ordinary user operations have no import scope. No request parameter
 can enable it. Use the collections API for reads and mutations; it returns immutable DTOs,
-with explicit `item.*` / `field.*` query references. See `docs/moduli/collections.md`.
+with explicit `item.*` / `field.*` query references. See `docs/modules/collections.md`.
 
 ## Collection content lifecycle
 
@@ -448,4 +448,4 @@ literal domain/message arguments. Declare a dependency on collections. Schema sy
 before update hooks; incompatible changes require explicit trusted schema/data conversion
 and are validated after hooks. Never adopt custom fields on code collisions. Register
 `CollectionOwnerUrlProviderInterface` with `johncms.collections.owner_urls` for owner URLs;
-owned collections have no duplicate catch-all pages. See `docs/moduli/collections.md`.
+owned collections have no duplicate catch-all pages. See `docs/modules/collections.md`.

@@ -151,7 +151,7 @@ Injecting the full write API there creates a cycle through the dispatcher and it
 Related owner writes use `CollectionItemRelationsApiInterface` to serialize with item deletion;
 `publishedOnly: true` checks the publication policy using current reads inside the transaction.
 Owner cleanup checks shared file references inside its cleanup transaction, through
-`CollectionFileReferencesApiInterface`. See `docs/moduli/collections.md`.
+`CollectionFileReferencesApiInterface`. See `docs/modules/collections.md`.
 
 Another module reaches the collections only through what they publish: `Application\Api`, its
 DTOs and exceptions, `Application\Extension`, `Domain\Query` and `Domain\Enums`. Their services,

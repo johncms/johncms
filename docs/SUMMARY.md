@@ -1,90 +1,90 @@
 # Table of contents
 
-* [Введение](README.md)
+* [Введение](index.md)
 
 ## Начало работы
 
-* [Обновление с версии 9.9](nachalo-raboty/obnovlenie-s-versii-9.9.md)
-* [Установка и системные требования](nachalo-raboty/ustanovka-i-sistemnye-trebovaniya.md)
-* [Настройка](nachalo-raboty/nastroika.md)
-* [Структура файлов/папок](nachalo-raboty/struktura-failov-papok.md)
+* [Обновление с версии 9.9](getting-started/upgrade-from-9-9.md)
+* [Установка и системные требования](getting-started/installation.md)
+* [Настройка](getting-started/setup.md)
+* [Структура файлов/папок](getting-started/directory-structure.md)
 
 ## Общие сведения
 
-* [Проблемы и их решение](obshie-svedeniya/problemy-i-ikh-reshenie.md)
-* [Конфигурационные файлы (configs)](obshie-svedeniya/konfiguracionnye-faily-configs.md)
-* [Шаблоны электронных сообщений (email)](obshie-svedeniya/shablony-elektronnykh-soobshenii-email.md)
-* [Отправка электронной почты (email)](obshie-svedeniya/otpravka-elektronnoi-pochty-email.md)
-* [Работа с уведомлениями](obshie-svedeniya/rabota-s-uvedomleniyami.md)
-* [Согласия (Consent)](obshie-svedeniya/consent.md)
-* [Работа с запросом (Request)](obshie-svedeniya/rabota-s-zaprosom-request.md)
-* [Пагинация](obshie-svedeniya/pagination.md)
-* [Кэширование](obshie-svedeniya/caching.md)
-* [Обработка изображений](obshie-svedeniya/images.md)
-* [Валидация](obshie-svedeniya/validaciya/README.md)
-  * [Правила валидации](obshie-svedeniya/validaciya/rules.md)
-  * [Свои правила валидации](obshie-svedeniya/validaciya/custom-rules.md)
-* [Капча](obshie-svedeniya/captcha.md)
-* [Защита от CSRF](obshie-svedeniya/zashita-ot-csrf.md)
-* [Очистка HTML (санитайзер)](obshie-svedeniya/html-sanitizer.md)
-* [Вывод пользовательского контента](obshie-svedeniya/content-pipeline.md)
-* [Хранилище файлов (диски)](obshie-svedeniya/storage.md)
-* [Загруженные файлы (реестр)](obshie-svedeniya/files.md)
+* [Проблемы и их решение](basics/troubleshooting.md)
+* [Конфигурационные файлы (configs)](basics/configuration.md)
+* [Шаблоны электронных сообщений (email)](basics/email-templates.md)
+* [Отправка электронной почты (email)](basics/sending-email.md)
+* [Работа с уведомлениями](basics/notifications.md)
+* [Согласия (Consent)](basics/consent.md)
+* [Работа с запросом (Request)](basics/request.md)
+* [Пагинация](basics/pagination.md)
+* [Кэширование](basics/caching.md)
+* [Обработка изображений](basics/images.md)
+* [Валидация](basics/validation/index.md)
+  * [Правила валидации](basics/validation/rules.md)
+  * [Свои правила валидации](basics/validation/custom-rules.md)
+* [Капча](basics/captcha.md)
+* [Защита от CSRF](basics/csrf.md)
+* [Очистка HTML (санитайзер)](basics/html-sanitizer.md)
+* [Вывод пользовательского контента](basics/content-pipeline.md)
+* [Хранилище файлов (диски)](basics/storage.md)
+* [Загруженные файлы (реестр)](basics/files.md)
 
 ## Консоль
 
-* [Консольные команды](konsol/konsolnye-komandy.md)
-* [Планировщик задач (schedule)](konsol/planirovshchik-zadach-schedule.md)
-* [Задачи обслуживания в админке](konsol/zadachi-obsluzhivaniya-v-adminke.md)
+* [Консольные команды](console/commands.md)
+* [Планировщик задач (schedule)](console/scheduler.md)
+* [Задачи обслуживания в админке](console/maintenance-tasks.md)
 
 ## Шаблоны
 
-* [Структура стандартного шаблона](shablony/struktura-standartnogo-shablona.md)
-* [Изменение стилей шаблона](shablony/izmenenie-stilei-shablona.md)
-* [Создание собственного шаблона](shablony/sozdanie-sobstvennogo-shablona.md)
+* [Структура стандартного шаблона](themes/default-theme-structure.md)
+* [Изменение стилей шаблона](themes/customizing-styles.md)
+* [Создание собственного шаблона](themes/creating-a-theme.md)
 
 ## Модули
 
-* [Установка и удаление модулей](moduli/ustanovka-modulei.md)
-* [Структура модуля](moduli/struktura-modulya.md)
-* [Коллекции: PHP API](moduli/collections.md)
-* [Создание модуля](moduli/sozdanie-modulya.md)
-* [Публикация модуля](moduli/publikaciya-modulya.md)
-* [Маршрутизация (роутинг)](moduli/marshrutizaciya-routing.md)
-* [Права доступа (permissions)](moduli/prava-dostupa.md)
-* [Свой сервис входа](moduli/svoi-servis-vkhoda.md)
-* [Свой провайдер капчи](moduli/svoi-provaider-kapchi.md)
-* [Sitemap-провайдер](moduli/sitemap-provider.md)
-* [Место посетителя](moduli/visitor-place-provider.md)
-* [Системные уведомления](moduli/system-notification-provider.md)
-* [Блок главной страницы](moduli/homepage-block-provider.md)
-* [Главная панели управления](moduli/admin-dashboard.md)
-* [Комментарии к объектам модуля](moduli/comment-subject.md)
-* [Лента комментариев](moduli/comment-feed-source.md)
+* [Установка и удаление модулей](modules/installation.md)
+* [Структура модуля](modules/structure.md)
+* [Коллекции: PHP API](modules/collections.md)
+* [Создание модуля](modules/creating-a-module.md)
+* [Публикация модуля](modules/publishing.md)
+* [Маршрутизация (роутинг)](modules/routing.md)
+* [Права доступа (permissions)](modules/permissions.md)
+* [Свой сервис входа](modules/login-provider.md)
+* [Свой провайдер капчи](modules/captcha-provider.md)
+* [Sitemap-провайдер](modules/sitemap-provider.md)
+* [Место посетителя](modules/visitor-place-provider.md)
+* [Системные уведомления](modules/system-notification-provider.md)
+* [Блок главной страницы](modules/homepage-block-provider.md)
+* [Главная панели управления](modules/admin-dashboard.md)
+* [Комментарии к объектам модуля](modules/comment-subject.md)
+* [Лента комментариев](modules/comment-feed-source.md)
 
 ## Мультиязычность
 
-* [Перевод JohnCMS на другие языки](multiyazychnost/perevod-johncms-na-drugie-yazyki.md)
-* [Исправление ошибок в переводе](multiyazychnost/ispravlenie-oshibok-v-perevode.md)
+* [Перевод JohnCMS на другие языки](localization/translating.md)
+* [Исправление ошибок в переводе](localization/fixing-translations.md)
 
 ## База данных
 
-* [Настройки подключения к базе данных](baza-dannykh/nastroiki-podklyucheniya-k-baze-dannykh.md)
-* [Миграции базы данных](baza-dannykh/migracii.md)
-* [Выполнение запросов к базе данных](baza-dannykh/vypolnenie-zaprosov-k-baze-dannykh.md)
-* [Вставка записей (insert)](baza-dannykh/vstavka-zapisei-insert.md)
-* [Обновление записей (update)](baza-dannykh/obnovlenie-zapisei-update.md)
-* [Удаление записей (delete)](baza-dannykh/udalenie-zapisei-delete.md)
+* [Настройки подключения к базе данных](database/connection.md)
+* [Миграции базы данных](database/migrations.md)
+* [Выполнение запросов к базе данных](database/queries.md)
+* [Вставка записей (insert)](database/insert.md)
+* [Обновление записей (update)](database/update.md)
+* [Удаление записей (delete)](database/delete.md)
 
 ## Eloquent ORM
 
-* [Общие сведения и начало работы](eloquent-orm/obshie-svedeniya-i-nachalo-raboty.md)
+* [Общие сведения и начало работы](eloquent/getting-started.md)
 
 ## Пользователи
 
-* [Поля (свойства) пользователей](polzovateli/polya-svoistva-polzovatelei.md)
-* [Работа с пользователями в примерах](polzovateli/rabota-s-polzovatelyami-v-primerakh.md)
-* [Работа с текущим авторизованным пользователем](polzovateli/rabota-s-tekushim-avtorizovannym-polzovatelem.md)
-* [Журнал входов (аудит)](polzovateli/zhurnal-vkhodov.md)
-* [Вход под пользователем](polzovateli/vkhod-pod-polzovatelem.md)
-* [Вход через внешние сервисы](polzovateli/vkhod-cherez-vneshnie-servisy.md)
+* [Поля (свойства) пользователей](users/fields.md)
+* [Работа с пользователями в примерах](users/examples.md)
+* [Работа с текущим авторизованным пользователем](users/current-user.md)
+* [Журнал входов (аудит)](users/login-audit.md)
+* [Вход под пользователем](users/impersonation.md)
+* [Вход через внешние сервисы](users/external-login.md)
