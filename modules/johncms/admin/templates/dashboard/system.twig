@@ -29,7 +29,7 @@
             {% if not system.schedulerRuns %}
                 <p class="admin-system__hint">{{ __('Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:') }}</p>
                 <code class="admin-system__cron">{{ system.cronLine }}</code>
-                <a class="small" href="https://docs.johncms.com/konsol/planirovshchik-zadach-schedule" target="_blank" rel="noopener">{{ __('How to set up the scheduler') }}</a>
+                <a class="small" href="https://johncms.com/docs/console/scheduler" target="_blank" rel="noopener">{{ __('How to set up the scheduler') }}</a>
             {% endif %}
         </div>
 

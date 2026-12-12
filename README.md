@@ -106,7 +106,7 @@ For detailed Docker configuration instructions see [.docker/readme.md](.docker/r
 
 ## Documentation
 
-Full documentation is available at [docs.johncms.com](https://docs.johncms.com/).
+Full documentation is available at [johncms.com/docs](https://johncms.com/docs/).
 
 ## Contributing & Translations
 

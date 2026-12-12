@@ -275,8 +275,8 @@ msgstr "Эгер сизге жардам керек болсо, анда <a href
 
 #: install/templates/step_5.phtml:12
 #, fuzzy
-msgid "Also, if necessary, you can familiarize yourself with <a href=\"https://docs.johncms.com/\" class=\"text-underline\">the documentation</a>"
-msgstr "Ошондой эле, зарыл болсо, <a href=\"https://docs.johncms.com/\" class=\"text-underline\">документация</a> менен таанышып чыга аласыз"
+msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
+msgstr "Ошондой эле, зарыл болсо, %sдокументация%s менен таанышып чыга аласыз"
 
 #: install/templates/step_5.phtml:15
 msgid "Go to website"

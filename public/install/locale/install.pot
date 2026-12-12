@@ -2,27 +2,27 @@ msgid ""
 msgstr ""
 "X-Domain: install\n"
 
-#: public/install/index.php:96
+#: public/install/index.php:91
 #: public/install/steps/step_1.php:21
 msgid "Preparing for installation"
 msgstr ""
 
-#: public/install/index.php:101
+#: public/install/index.php:96
 #: public/install/steps/step_2.php:21
 msgid "Checking parameters"
 msgstr ""
 
-#: public/install/index.php:106
+#: public/install/index.php:101
 #: public/install/steps/step_3.php:24
 msgid "Database"
 msgstr ""
 
-#: public/install/index.php:111
-#: public/install/steps/step_4.php:40
+#: public/install/index.php:106
+#: public/install/steps/step_4.php:39
 msgid "Setting"
 msgstr ""
 
-#: public/install/index.php:116
+#: public/install/index.php:111
 msgid "Completion"
 msgstr ""
 
@@ -63,11 +63,11 @@ msgstr ""
 msgid "Database does not exist"
 msgstr ""
 
-#: public/install/steps/step_4.php:66
+#: public/install/steps/step_4.php:65
 msgid "The login needs at least one letter or digit"
 msgstr ""
 
-#: public/install/steps/step_4.php:209
+#: public/install/steps/step_4.php:201
 msgid "ERROR: Can't write system.local.php"
 msgstr ""
 
@@ -188,7 +188,7 @@ msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" cl
 msgstr ""
 
 #: public/install/templates/step-5.twig:23
-msgid "Also, if necessary, you can familiarize yourself with <a href=\"https://docs.johncms.com/\" class=\"text-underline\">the documentation</a>"
+msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
 msgstr ""
 
 #: public/install/templates/step-5.twig:26

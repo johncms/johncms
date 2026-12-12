@@ -360,6 +360,9 @@ Detailed change can see in the [repository log](https://github.com/johncms/johnc
 
 #### Изменения
 
+- Документация переехала с `docs.johncms.com` на [johncms.com/docs](https://johncms.com/docs/):
+  на неё ведут ссылки панели управления, установщика и `README.md`. Старые адреса перенаправляются.
+
 - `public/robots.txt` больше не входит в поставку и не хранится в git. Правила по умолчанию лежат
   в `config/robots.txt.dist`: из них файл создаётся, только если его ещё нет. Существующий
   `robots.txt` остаётся как есть, генерация sitemap по-прежнему обновляет в нём только строку `Sitemap`.

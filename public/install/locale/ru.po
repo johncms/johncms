@@ -274,8 +274,8 @@ msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" cl
 msgstr "Если вам нужна помощь, вы можете посетить <a href=\"https://johncms.com/forum/\" class=\"text-underline\">наш форум</a>."
 
 #: install/templates/step_5.phtml:12
-msgid "Also, if necessary, you can familiarize yourself with <a href=\"https://docs.johncms.com/\" class=\"text-underline\">the documentation</a>"
-msgstr "Также, при необходимости, вы можете ознакомиться с <a href=\"https://docs.johncms.com/\" class=\"text-underline\">документацией</a>."
+msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
+msgstr "Также, при необходимости, вы можете ознакомиться с %sдокументацией%s."
 
 #: install/templates/step_5.phtml:15
 msgid "Go to website"

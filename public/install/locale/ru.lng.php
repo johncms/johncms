@@ -62,7 +62,7 @@
       'ATTENTION!' => 'ВНИМАНИЕ!',
       'Now you need to delete the folder <b>/install/</b>' => 'Теперь вам нужно удалить папку <b>/install/</b>',
       'If you need help, you can visit <a href="https://johncms.com/forum/" class="text-underline">our forum</a>.' => 'Если вам нужна помощь, вы можете посетить <a href="https://johncms.com/forum/" class="text-underline">наш форум</a>.',
-      'Also, if necessary, you can familiarize yourself with <a href="https://docs.johncms.com/" class="text-underline">the documentation</a>' => 'Также, при необходимости, вы можете ознакомиться с <a href="https://docs.johncms.com/" class="text-underline">документацией</a>.',
+      'Also, if necessary, you can familiarize yourself with %sthe documentation%s' => 'Также, при необходимости, вы можете ознакомиться с %sдокументацией%s.',
       'Go to website' => 'Перейти на сайт',
       'The login needs at least one letter or digit' => 'В логине должна быть хотя бы одна буква или цифра',
       'The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there.' => 'Установщик больше не нужен: рекомендуем удалить папку <b>public/install/</b>. Пока она на месте, панель управления будет об этом напоминать.',
