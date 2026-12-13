@@ -3461,3 +3461,129 @@ msgstr "Добавить смайл"
 
 msgid "Search by code"
 msgstr "Поиск по коду"
+
+msgid "Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one."
+msgstr "Каждый цвет — CSS-переменная. Светлая и тёмная схемы отличаются только её значениями, поэтому странице, окрашенной этими переменными, для тёмной схемы ничего не нужно."
+
+msgid "Type"
+msgstr "Шрифты"
+
+msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
+msgstr "Системный шрифт устройства и моноширинный — для кода, идентификаторов и служебной информации."
+
+msgid "Icons"
+msgstr "Иконки"
+
+msgid "Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include."
+msgstr "Иконки Lucide из спрайта панели. Иконка принимает цвет окружающего текста. Нажмите на иконку, чтобы скопировать код её подключения."
+
+msgid "Buttons"
+msgstr "Кнопки"
+
+msgid "One primary action per screen, secondary buttons for the rest, a danger button for what cannot be undone."
+msgstr "Одно основное действие на экран, второстепенные кнопки — для остального, красная кнопка — для того, что нельзя отменить."
+
+msgid "Badges"
+msgstr "Бейджи"
+
+msgid "A solid badge counts something, a soft one tells a state."
+msgstr "Залитый бейдж что-то считает, бледный — показывает состояние."
+
+msgid "Alerts"
+msgstr "Уведомления"
+
+msgid "A message about the page or the result of an action."
+msgstr "Сообщение о странице или о результате действия."
+
+msgid "Cards"
+msgstr "Карточки"
+
+msgid "A raised surface for a group of content. A table or a list put straight into a card runs to its edges."
+msgstr "Приподнятая поверхность для группы содержимого. Таблица или список прямо внутри карточки растягиваются до её краёв."
+
+msgid "Forms"
+msgstr "Формы"
+
+msgid "A label above every field, the help and the errors below it."
+msgstr "Подпись над каждым полем, подсказка и ошибки — под ним."
+
+msgid "Records are listed in a table inside a card, with the pagination in its footer."
+msgstr "Записи выводятся таблицей внутри карточки, постраничная навигация — в её подвале."
+
+msgid "Tabs switch between the views of one page, pills filter a list."
+msgstr "Вкладки переключают представления одной страницы, «таблетки» фильтруют список."
+
+msgid "Both open above the page and are Bootstrap components, driven by its data attributes. A dialog with content from the server opens from a link with data-admin-modal and is a page of its own without the script."
+msgstr "Оба открываются поверх страницы и являются компонентами Bootstrap, которые управляются его data-атрибутами. Диалог с содержимым с сервера открывается по ссылке с data-admin-modal, а без скрипта становится отдельной страницей."
+
+msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
+msgstr "Из чего собирается список панели. Поместите области списка в data-live-list, и он будет следовать за поиском и фильтрами без перезагрузки страницы: см. src/admin/js/live-list.ts."
+
+msgid "Lists and progress"
+msgstr "Списки и прогресс"
+
+msgid "A list of links or settings, and how far a long task has gone."
+msgstr "Список ссылок или настроек и ход выполнения долгой задачи."
+
+msgid "The page"
+msgstr "Страница"
+
+msgid "Cards, panels, menus"
+msgstr "Карточки, панели, меню"
+
+msgid "A raised surface under the pointer"
+msgstr "Приподнятая поверхность под указателем"
+
+msgid "Fields, code, sunken blocks"
+msgstr "Поля, код, утопленные блоки"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Labels, meta information, placeholders"
+msgstr "Подписи, служебная информация, плейсхолдеры"
+
+msgid "Hairlines and frames"
+msgstr "Тонкие линии и рамки"
+
+msgid "A frame under the pointer, a menu"
+msgstr "Рамка под указателем, меню"
+
+msgid "Main actions, links, focus"
+msgstr "Основные действия, ссылки, фокус"
+
+msgid "Errors and deletion"
+msgstr "Ошибки и удаление"
+
+msgid "Warnings, what is waiting"
+msgstr "Предупреждения, то, что ждёт"
+
+msgid "Neutral notices"
+msgstr "Нейтральные уведомления"
+
+msgid "Copied"
+msgstr "Скопировано"
+
+msgid "Error"
+msgstr "Ошибка"
+
+msgid "Markup"
+msgstr "Разметка"
+
+msgid "The cache has not been cleared for a long time."
+msgstr "Кеш давно не очищался."
+
+msgid "Published"
+msgstr "Опубликовано"
+
+msgid "Scheduled"
+msgstr "Запланировано"
+
+msgid "Draft"
+msgstr "Черновик"
+
+msgid "The text of a page: a description, a hint, a paragraph of help. 14px, the system font of the device."
+msgstr "Текст страницы: описание, подсказка, абзац справки. 14px, системный шрифт устройства."
+
+msgid "Nobody but the administration sees it."
+msgstr "Его видит только администрация."

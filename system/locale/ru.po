@@ -2009,3 +2009,27 @@ msgstr[0] "<b>%2$s</b> и ещё %1$d участник отреагировал�
 msgstr[1] "<b>%2$s</b> и ещё %1$d участника отреагировали на ваше сообщение в гостевой"
 msgstr[2] "<b>%2$s</b> и ещё %1$d участников отреагировали на ваше сообщение в гостевой"
 msgstr[3] "<b>%2$s</b> и ещё %1$d участника отреагировали на ваше сообщение в гостевой"
+
+msgid "Please wait..."
+msgstr "Пожалуйста, подождите..."
+
+msgid "The uploaded image could not be attached. Remove it and upload it again."
+msgstr "Не удалось прикрепить загруженное изображение. Удалите его и загрузите снова."
+
+msgid "Could not load the editor. You can edit the HTML below."
+msgstr "Не удалось загрузить редактор. HTML можно отредактировать ниже."
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Online"
+msgstr "Онлайн"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+msgid "Scroll page"
+msgstr "Прокрутить страницу"

@@ -1,9 +1,9 @@
 <?php return array (
   'domain' => 'system',
   'plural-forms' => 'nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));',
-  'messages' =>
+  'messages' => 
   array (
-    '' =>
+    '' => 
     array (
       'Forum' => 'Форум',
       'New reply on the forum' => 'Новый ответ на форуме',
@@ -70,7 +70,7 @@
       'Added' => 'Добавлено',
       'ERROR' => 'ОШИБКА',
       'Somewhere on the site' => 'Где-то на сайте',
-      'Day' =>
+      'Day' => 
       array (
         0 => 'день',
         1 => 'дня',
@@ -208,7 +208,7 @@ PHP должен работать с драйвером по умолчанию:
       'Open in admin panel' => 'Открыть в админ-панели',
       'Remember me' => 'Запомнить меня',
       'Too many attempts. Try again in %s.' => 'Слишком много попыток. Повторите через %s.',
-      '%d minute' =>
+      '%d minute' => 
       array (
         0 => '%d минуту',
         1 => '%d минуты',
@@ -487,7 +487,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'The comment was saved' => 'Комментарий сохранён',
       'Edit comment' => 'Изменить комментарий',
       'The comment was deleted' => 'Комментарий удалён',
-      '%d comment was deleted' =>
+      '%d comment was deleted' => 
       array (
         0 => 'Удалён %d комментарий',
         1 => 'Удалено %d комментария',
@@ -498,7 +498,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Unknown author' => 'Неизвестный автор',
       'Edited by %s, %s' => 'Изменил %s, %s',
       'Delete this comment?' => 'Удалить этот комментарий?',
-      'Delete %d comment of %s here?' =>
+      'Delete %d comment of %s here?' => 
       array (
         0 => 'Удалить все %d комментарий %s здесь?',
         1 => 'Удалить все %d комментария %s здесь?',
@@ -506,7 +506,7 @@ The number is shown so that support for the old scheme is not removed while it i
         3 => 'Удалить все %d комментариев %s здесь?',
       ),
       'All of the author' => 'Все автора',
-      '%d comment' =>
+      '%d comment' => 
       array (
         0 => '%d комментарий',
         1 => '%d комментария',
@@ -541,7 +541,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'You were mentioned' => 'Вас упомянули',
       '<b>%s</b> mentioned you: %s' => '<b>%s</b> упомянул(а) вас: %s',
       'Mention people without the hourly limit and the account age limit' => 'Упоминать пользователей без часового лимита и ограничения для новых аккаунтов',
-      'You can mention at most %d user in one message.' =>
+      'You can mention at most %d user in one message.' => 
       array (
         0 => 'В одном сообщении можно упомянуть не больше %d пользователя.',
         1 => 'В одном сообщении можно упомянуть не больше %d пользователей.',
@@ -575,7 +575,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'There are too many different reactions here already: join one of them.' => 'Здесь уже слишком много разных реакций: присоединитесь к одной из них.',
       'The reaction was not saved. Try again.' => 'Реакция не сохранилась. Попробуйте ещё раз.',
       'Reactions' => 'Реакции',
-      'Show one more reaction' =>
+      'Show one more reaction' => 
       array (
         0 => 'Показать ещё %d реакцию',
         1 => 'Показать ещё %d реакции',
@@ -589,7 +589,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Reactions to your posts' => 'Реакции на ваши посты',
       '<b>%s</b> reacted to your post in the topic %s' => '<b>%s</b> отреагировал(а) на ваш пост в теме %s',
       '<b>%s</b> and <b>%s</b> reacted to your post in the topic %s' => '<b>%s</b> и <b>%s</b> отреагировали на ваш пост в теме %s',
-      '<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s' =>
+      '<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s' => 
       array (
         0 => '<b>%2$s</b> и ещё %1$d участник отреагировали на ваш пост в теме %3$s',
         1 => '<b>%2$s</b> и ещё %1$d участника отреагировали на ваш пост в теме %3$s',
@@ -599,7 +599,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Reactions to your comments' => 'Реакции на ваши комментарии',
       '<b>%s</b> reacted to your comment: %s' => '<b>%s</b> отреагировал(а) на ваш комментарий: %s',
       '<b>%s</b> and <b>%s</b> reacted to your comment: %s' => '<b>%s</b> и <b>%s</b> отреагировали на ваш комментарий: %s',
-      '<b>%2$s</b> and %1$d more reacted to your comment: %3$s' =>
+      '<b>%2$s</b> and %1$d more reacted to your comment: %3$s' => 
       array (
         0 => '<b>%2$s</b> и ещё %1$d участник отреагировали на ваш комментарий: %3$s',
         1 => '<b>%2$s</b> и ещё %1$d участника отреагировали на ваш комментарий: %3$s',
@@ -609,13 +609,21 @@ The number is shown so that support for the old scheme is not removed while it i
       'Reactions to your messages in the guestbook' => 'Реакции на ваши сообщения в гостевой',
       '<b>%s</b> reacted to your message in the guestbook' => '<b>%s</b> отреагировал(а) на ваше сообщение в гостевой',
       '<b>%s</b> and <b>%s</b> reacted to your message in the guestbook' => '<b>%s</b> и <b>%s</b> отреагировали на ваше сообщение в гостевой',
-      '<b>%2$s</b> and %1$d more reacted to your message in the guestbook' =>
+      '<b>%2$s</b> and %1$d more reacted to your message in the guestbook' => 
       array (
         0 => '<b>%2$s</b> и ещё %1$d участник отреагировали на ваше сообщение в гостевой',
         1 => '<b>%2$s</b> и ещё %1$d участника отреагировали на ваше сообщение в гостевой',
         2 => '<b>%2$s</b> и ещё %1$d участников отреагировали на ваше сообщение в гостевой',
         3 => '<b>%2$s</b> и ещё %1$d участника отреагировали на ваше сообщение в гостевой',
       ),
+      'Please wait...' => 'Пожалуйста, подождите...',
+      'The uploaded image could not be attached. Remove it and upload it again.' => 'Не удалось прикрепить загруженное изображение. Удалите его и загрузите снова.',
+      'Could not load the editor. You can edit the HTML below.' => 'Не удалось загрузить редактор. HTML можно отредактировать ниже.',
+      'Text' => 'Текст',
+      'Online' => 'Онлайн',
+      'Menu' => 'Меню',
+      'Skip to content' => 'Перейти к содержимому',
+      'Scroll page' => 'Прокрутить страницу',
     ),
   ),
 );
