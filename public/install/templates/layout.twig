@@ -3,13 +3,14 @@
     its own beyond the steps and knows nothing of a visitor.
 
     @var string locale
+    @var bool   is_rtl Whether the language is written from right to left.
     @var string title
     @var string page_title
     @var string cms_version
     @var array  steps Steps of the installation: name, active (finished), current.
 #}
 <!DOCTYPE html>
-<html lang="{{ locale }}" dir="{{ locale == 'ar' ? 'rtl' : 'ltr' }}">
+<html lang="{{ locale }}" dir="{{ is_rtl ? 'rtl' : 'ltr' }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,7 +18,7 @@
     <meta name="robots" content="noindex, nofollow">
     <meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0e1218" media="(prefers-color-scheme: dark)">
-    {{ vite('public', locale == 'ar') }}
+    {{ vite('public', is_rtl) }}
     <link rel="icon" type="image/svg+xml" href="{{ asset('images/icon.svg') }}">
     <link rel="shortcut icon" href="{{ asset('images/favicon.ico') }}">
     {% block styles %}{% endblock %}

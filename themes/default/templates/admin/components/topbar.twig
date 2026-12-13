@@ -22,7 +22,9 @@
                query of the page; the server takes setlng back out of the address. #}
             <div class="dropdown">
                 <button type="button" class="admin-topbar__btn" data-bs-toggle="dropdown" aria-expanded="false" aria-label="{{ d__('system', 'Select language') }}">
-                    <img class="admin-flag" src="{{ asset('images/flags/' ~ app.locale|lower ~ '.svg') }}" alt="">
+                    {% if asset_exists('images/flags/' ~ app.locale|lower ~ '.svg') %}
+                        <img class="admin-flag" src="{{ asset('images/flags/' ~ app.locale|lower ~ '.svg') }}" alt="">
+                    {% endif %}
                     <span class="admin-topbar__btn-label">{{ languages[app.locale].name|default(app.locale) }}</span>
                     {% include '@admin/components/ui/icon.twig' with {name: 'chevron-down', size: 12, class: 'text-body-tertiary'} only %}
                 </button>
@@ -30,7 +32,9 @@
                     {% for code, language in languages %}
                         <li>
                             <a class="dropdown-item{{ code == app.locale ? ' active' }}" href="?setlng={{ code|url_encode }}" lang="{{ code }}" data-language-link="{{ code }}"{% if code == app.locale %} aria-current="true"{% endif %}>
-                                <img class="admin-flag" src="{{ asset('images/flags/' ~ code|lower ~ '.svg') }}" alt="">
+                                {% if asset_exists('images/flags/' ~ code|lower ~ '.svg') %}
+                                    <img class="admin-flag" src="{{ asset('images/flags/' ~ code|lower ~ '.svg') }}" alt="">
+                                {% endif %}
                                 <span class="flex-grow-1">{{ language.name|default(code) }}</span>
                                 {% if code == app.locale %}
                                     {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 14} only %}

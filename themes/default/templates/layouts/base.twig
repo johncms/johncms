@@ -16,7 +16,7 @@
     the page that happens to be called the same.
 #}
 <!DOCTYPE html>
-<html lang="{{ app.locale }}" dir="{{ app.locale == 'ar' ? 'rtl' : 'ltr' }}">
+<html lang="{{ app.locale }}" dir="{{ app.is_rtl ? 'rtl' : 'ltr' }}">
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -67,7 +67,7 @@
             document.documentElement.classList.remove('site-nav-pending');
         }, {once: true});
     </script>
-    {% block vite %}{{ vite('public', app.locale == 'ar') }}{% endblock %}
+    {% block vite %}{{ vite('public', app.is_rtl) }}{% endblock %}
     {% block module_assets %}{{ module_assets('public') }}{% endblock %}
     <link rel="icon" type="image/svg+xml" href="{{ asset('images/icon.svg') }}">
     <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('images/favicon-32x32.png') }}">

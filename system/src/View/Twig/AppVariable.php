@@ -7,6 +7,7 @@ namespace Johncms\View\Twig;
 use Johncms\Auth\CurrentUser;
 use Johncms\Http\CurrentPage;
 use Johncms\Security\Csrf;
+use Johncms\System\i18n\TextDirection;
 use Johncms\System\i18n\Translator;
 use Johncms\Users\User;
 use Johncms\View\ColorScheme;
@@ -84,6 +85,12 @@ final readonly class AppVariable
     public function getLocale(): string
     {
         return $this->translator->getLocale();
+    }
+
+    /** Whether the language of the page is written from right to left. */
+    public function isRtl(): bool
+    {
+        return TextDirection::isRightToLeft($this->getLocale());
     }
 
     public function getColorScheme(): string

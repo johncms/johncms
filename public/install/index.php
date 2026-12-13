@@ -13,6 +13,7 @@ declare(strict_types=1);
 use Gettext\TranslatorFunctions;
 use Johncms\Http\Request;
 use Johncms\Http\RequestFactory;
+use Johncms\System\i18n\TextDirection;
 use Johncms\System\i18n\Translator;
 use Johncms\View\Twig\TwigRenderer;
 use Symfony\Component\HttpFoundation\RequestStack;
@@ -68,7 +69,10 @@ TranslatorFunctions::register($translator);
 $view = new TwigRenderer($container->get('johncms.twig.install'));
 
 // Shared by every step; a step adds its own title and data to this.
-$viewData = ['locale' => $translator->getLocale()];
+$viewData = [
+    'locale' => $translator->getLocale(),
+    'is_rtl' => TextDirection::isRightToLeft($translator->getLocale()),
+];
 
 $current_step = $request->queryInt('step', 1);
 

@@ -18,7 +18,7 @@
 #}
 {% set layout_document_title = title|default('') ?: config('johncms.copyright') %}
 <!DOCTYPE html>
-<html lang="{{ app.locale }}" dir="{{ app.locale == 'ar' ? 'rtl' : 'ltr' }}">
+<html lang="{{ app.locale }}" dir="{{ app.is_rtl ? 'rtl' : 'ltr' }}">
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -42,7 +42,7 @@
         <link rel="canonical" href="{{ canonical }}">
     {% endif %}
     <meta name="theme-color" content="#586776">
-    {% block vite %}{{ vite('admin', app.locale == 'ar') }}{% endblock %}
+    {% block vite %}{{ vite('admin', app.is_rtl) }}{% endblock %}
     {% block module_assets %}{{ module_assets('admin') }}{% endblock %}
     <link rel="shortcut icon" href="{{ asset('images/favicon.ico') }}">
     {% block styles %}{% endblock %}
