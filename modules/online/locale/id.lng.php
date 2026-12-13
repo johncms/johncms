@@ -11,6 +11,7 @@
       'Who is online?' => 'Siapa yang Aktif?',
       'IP Activity' => 'Aktivitas IP',
       'Users' => 'Pengguna',
+      'Access denied' => 'Akses ditolak',
       'Guest' => 'Pengunjung',
       'List is empty' => 'Daftar kosong',
     ),

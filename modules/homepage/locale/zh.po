@@ -5,80 +5,80 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/homepage/locale/homepage.pot\n"
+"X-Crowdin-File: /9.x/modules/homepage/locale/homepage.pot\n"
 "X-Crowdin-File-ID: 488\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:38\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/homepage/templates/index.phtml:13
 msgid "Free, Open Source content management system"
-msgstr ""
+msgstr "免費、開源的內容管理系統"
 
 #: modules/homepage/templates/index.phtml:20
 msgid "Download"
-msgstr ""
+msgstr "下載"
 
 #: modules/homepage/templates/index.phtml:26
 msgid "Documentation"
-msgstr ""
+msgstr "說明文件"
 
 #: modules/homepage/templates/index.phtml:53
 #: modules/homepage/templates/index.phtml:137
 msgid "News"
-msgstr ""
+msgstr "新聞"
 
 #: modules/homepage/templates/index.phtml:163
 msgid "Features"
-msgstr ""
+msgstr "功能特色"
 
 #: modules/homepage/templates/index.phtml:169
 msgid "Responsive Layout"
-msgstr ""
+msgstr "響應式版面"
 
 #: modules/homepage/templates/index.phtml:172
 msgid "Your site will appear equally well on both computers and mobile devices."
-msgstr ""
+msgstr "您的網站在電腦和行動裝置上都能完美顯示。"
 
 #: modules/homepage/templates/index.phtml:179
 msgid "Template System"
-msgstr ""
+msgstr "範本系統"
 
 #: modules/homepage/templates/index.phtml:182
 msgid "Using templates, you can completely change the style of your site so that it becomes unique and not like the others."
-msgstr ""
+msgstr "使用範本，您可以完全改變網站的風格，讓它獨一無二、與眾不同。"
 
 #: modules/homepage/templates/index.phtml:189
 msgid "High Performance"
-msgstr ""
+msgstr "高效能"
 
 #: modules/homepage/templates/index.phtml:192
 msgid "When developing JohnCMS we pay special attention to system performance.<br>Your website will not require a powerful server for as long as possible."
-msgstr ""
+msgstr "開發 JohnCMS 時，我們特別重視系統效能。<br>您的網站將盡可能長久地不需要強大的伺服器。"
 
 #: modules/homepage/templates/index.phtml:199
 msgid "Multilingual"
-msgstr ""
+msgstr "多語言"
 
 #: modules/homepage/templates/index.phtml:202
 msgid "Reach the maximum audience in different languages. Several languages have already been built into the system.<br>And if you don't have the desired language, you can easily add it using advanced translation tools that support johnCMS."
-msgstr ""
+msgstr "以多種語言觸及最多的受眾。系統已內建多種語言。<br>如果沒有您需要的語言，也可以使用 JohnCMS 支援的進階翻譯工具輕鬆新增。"
 
 #: modules/homepage/templates/index.phtml:211
 msgid "Modularity"
-msgstr ""
+msgstr "模組化"
 
 #: modules/homepage/templates/index.phtml:214
 msgid "The most popular modules are built into the system.<br>You can install ready-made additional modules, create them yourself or order development of new modules from other developers."
-msgstr ""
+msgstr "系統已內建最熱門的模組。<br>您可以安裝現成的附加模組、自行開發，或委託其他開發者開發新模組。"
 
 #: modules/homepage/templates/index.phtml:218
 msgid "Free License"
-msgstr ""
+msgstr "免費授權"
 
 #: modules/homepage/templates/index.phtml:228
 msgid "The GNU GPL-3 license gives you the right to distribute and modify JohnCMS."
-msgstr ""
+msgstr "GNU GPL-3 授權賦予您散布和修改 JohnCMS 的權利。"
 

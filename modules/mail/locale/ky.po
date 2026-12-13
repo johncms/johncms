@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ky\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/mail/locale/mail.pot\n"
+"X-Crowdin-File: /9.x/modules/mail/locale/mail.pot\n"
 "X-Crowdin-File-ID: 492\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-07-12 12:39\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/mail/src/Application/Controllers/AddContactController.php:36
 #: modules/mail/src/Application/Controllers/BlockUserController.php:42
@@ -59,7 +59,6 @@ msgstr "Байланыштар"
 #: modules/mail/src/Application/Controllers/AddContactController.php:52
 #: modules/mail/src/Application/Controllers/AddContactController.php:69
 #: modules/mail/src/Application/Controllers/AddContactController.php:83
-#, fuzzy
 msgid "Add Contact"
 msgstr "Байланыш кошуу"
 
@@ -81,7 +80,6 @@ msgid "Continue"
 msgstr "Улантуу"
 
 #: modules/mail/src/Application/Controllers/BlockUserController.php:30
-#, fuzzy
 msgid "User blocked successfully"
 msgstr "Колдонуучу ийгиликтүү бөгөттөлдү"
 
@@ -97,7 +95,6 @@ msgstr "Кара тизме"
 #: modules/mail/src/Application/Controllers/BlockUserController.php:45
 #: modules/mail/src/Application/Controllers/BlockUserController.php:48
 #: modules/mail/src/Application/Controllers/BlockUserController.php:49
-#, fuzzy
 msgid "Block user"
 msgstr "Колдонуучуну бөгөттөө"
 
@@ -159,7 +156,6 @@ msgid "User does not exists"
 msgstr "Мындай колдонуучу жок"
 
 #: modules/mail/src/Application/Controllers/DeleteContactController.php:37
-#, fuzzy
 msgid "Delete contact"
 msgstr "Байланышты өчүрүү"
 
@@ -212,14 +208,12 @@ msgid "Sent messages"
 msgstr "Жөнөтүлгөн билдирүү"
 
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:29
-#, fuzzy
 msgid "User unblocked successfully"
 msgstr "Колдонуучунун бөгөтү ийгиликтүү алынды"
 
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:40
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:43
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:44
-#, fuzzy
 msgid "Unblock user"
 msgstr "Колдонуучунун бөгөтүн алуу"
 
@@ -237,7 +231,6 @@ msgid "New message"
 msgstr "Жаңы билдирүү кошуу"
 
 #: modules/mail/src/Application/UseCases/BlockUserUseCase.php:27
-#, fuzzy
 msgid "You cannot block yourself"
 msgstr "Өзүңүздү бөгөттөй албайсыз"
 
@@ -333,7 +326,6 @@ msgid "The list is empty"
 msgstr "Тизмеси бош"
 
 #: modules/mail/templates/blocklist.phtml:52
-#, fuzzy
 msgid "User since:"
 msgstr "Катталган күнү:"
 

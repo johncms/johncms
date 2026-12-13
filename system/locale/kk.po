@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: kk\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/system/locale/system.pot\n"
+"X-Crowdin-File: /9.x/system/locale/system.pot\n"
 "X-Crowdin-File-ID: 504\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kazakh\n"
 "Language: kk_KZ\n"
-"PO-Revision-Date: 2026-07-12 12:35\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: config/notifications.global.php:20
 #: config/places.global.php:17
@@ -701,20 +701,20 @@ msgid "Time"
 msgstr "Уақыт"
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:23
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:194
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:202
 #: modules/admin/templates/sidebar-admin-menu.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:321
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:24
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:352
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:360
 msgid "Set Light Theme"
 msgstr ""
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:23
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:193
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:201
 #: modules/admin/templates/sidebar-admin-menu.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:320
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:24
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:351
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:359
 msgid "Set Dark Theme"
 msgstr ""
 
@@ -730,11 +730,15 @@ msgstr "Фотоальбом"
 msgid "Information, FAQ"
 msgstr "Ақпарат сұрақтар мен жауаптар"
 
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:139
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:136
+msgid "Contacts"
+msgstr "Менің контактілерім"
+
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:147
 msgid "Admin Panel"
 msgstr "Әкімшілік панелі"
 
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:148
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:156
 msgid "Admin Chat"
 msgstr "Админ Чат"
 
@@ -770,7 +774,7 @@ msgstr ""
 
 #: themes/default/templates/system/layout/default.phtml:232
 msgid "Accept"
-msgstr ""
+msgstr "Қабылдау"
 
 #: themes/default/templates/system/mail/layouts/default.phtml:115
 msgid "The email is generated automatically. Please don't answer it. <br> To contact us, use the contact information on our website."
@@ -805,7 +809,7 @@ msgstr ""
 
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:10
 msgid "Confirm email change"
-msgstr ""
+msgstr "Электрондық поштаның өзгеруін растаңыз"
 
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:18
 msgid "To continue please click the confirm button"
@@ -818,6 +822,27 @@ msgstr "Растау"
 
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:27
 msgid "If you have not registered on our site, please ignore this email."
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:11
+msgid "New message from the contact form"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:15
+#, php-format
+msgid "A new message has been sent through the contact form on the <a href=\"%s\">%s</a> website"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:18
+msgid "Sender:"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:19
+msgid "E-mail:"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:25
+msgid "Open in admin panel"
 msgstr ""
 
 #: themes/default/templates/system/mail/templates/registration.phtml:10

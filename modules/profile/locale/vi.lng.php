@@ -10,6 +10,7 @@
       'Messages' => 'Tin nhắn',
       'Themes' => 'Chủ đề',
       'Comments' => 'Bình luận',
+      'An error occurred' => 'Đã xảy ra lỗi',
       'Upload Avatar' => 'Tải lên hình đại diện',
       'Repeat' => 'Lặp lại',
       'The avatar is successfully uploaded' => 'Các avatar là tải lên thành công',

@@ -9,6 +9,7 @@
       'All messages older than 1 day were deleted' => 'Bütün mesajlar 1 gündən sonra silinir',
       'Full clearing is finished' => 'Tam təmizlənməsi başa çatıb',
       'Delete message' => 'Məlumatların silinməsi',
+      'Wrong data' => 'Səhv məlumatlar',
       'Edit message' => 'Mesaji Dəyiş',
       'Guestbook' => 'Qonaq otağı',
       'Admin Club' => 'Admin klubu',

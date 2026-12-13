@@ -11,6 +11,7 @@
       'Who is online?' => 'Kas Prisijungę?',
       'IP Activity' => 'IP Aktyvumas',
       'Users' => 'Vartotojai',
+      'Access denied' => 'Prieiga nesuteikta',
       'Guest' => 'Svečias',
       'List is empty' => 'Sąrašas tuščias',
       'Total' => 'Viso',

@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ar\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/profile/locale/profile.pot\n"
+"X-Crowdin-File: /9.x/modules/profile/locale/profile.pot\n"
 "X-Crowdin-File-ID: 498\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-07-12 12:40\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/profile/src/Application/Controllers/AccountController.php:27
 #: modules/profile/src/Application/Controllers/SettingsController.php:159
@@ -44,7 +44,7 @@ msgstr "التعليقات"
 #: modules/profile/src/Application/Controllers/AvatarController.php:52
 #: modules/profile/src/Application/Controllers/PhotoController.php:52
 msgid "An error occurred"
-msgstr ""
+msgstr "حدث خطأ"
 
 #: modules/profile/src/Application/Controllers/AvatarController.php:59
 #: modules/profile/src/Application/Controllers/AvatarController.php:71

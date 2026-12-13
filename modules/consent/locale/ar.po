@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:45
 msgid "Record deleted"
@@ -49,7 +49,7 @@ msgstr ""
 
 #: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:38
 msgid "Wrong data"
-msgstr ""
+msgstr "بيانات خاطئة"
 
 #: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:44
 msgid "ERROR: Can not write file `system.local.php`"
@@ -95,7 +95,7 @@ msgstr ""
 #: modules/consent/templates/admin/cookie-banner.phtml:71
 #: modules/consent/templates/admin/form.phtml:101
 msgid "Save"
-msgstr ""
+msgstr "حفظ"
 
 #: modules/consent/templates/admin/delete.phtml:15
 msgid "Are you sure you want to delete this consent?"
@@ -104,12 +104,12 @@ msgstr ""
 #: modules/consent/templates/admin/delete.phtml:23
 #: modules/consent/templates/admin/list.phtml:63
 msgid "Delete"
-msgstr ""
+msgstr "حذف"
 
 #: modules/consent/templates/admin/delete.phtml:24
 #: modules/consent/templates/admin/form.phtml:102
 msgid "Cancel"
-msgstr ""
+msgstr "الغاء"
 
 #: modules/consent/templates/admin/form.phtml:24
 #: modules/consent/templates/admin/list.phtml:31
@@ -128,11 +128,11 @@ msgstr ""
 #: modules/consent/templates/admin/form.phtml:59
 #: modules/consent/templates/admin/list.phtml:33
 msgid "Title"
-msgstr ""
+msgstr "عنوان"
 
 #: modules/consent/templates/admin/form.phtml:71
 msgid "Text"
-msgstr ""
+msgstr "نص"
 
 #: modules/consent/templates/admin/form.phtml:93
 msgid "Required (blocks the form without the checkbox)"
@@ -146,7 +146,7 @@ msgstr ""
 #: modules/consent/templates/admin/list.phtml:25
 #: modules/consent/templates/admin/log.phtml:14
 msgid "The list is empty"
-msgstr ""
+msgstr "فارغة"
 
 #: modules/consent/templates/admin/list.phtml:35
 msgid "Required"
@@ -155,34 +155,34 @@ msgstr ""
 #: modules/consent/templates/admin/list.phtml:49
 #: modules/consent/templates/admin/list.phtml:56
 msgid "Yes"
-msgstr ""
+msgstr "نعم"
 
 #: modules/consent/templates/admin/list.phtml:51
 #: modules/consent/templates/admin/list.phtml:58
 msgid "No"
-msgstr ""
+msgstr "لا"
 
 #: modules/consent/templates/admin/list.phtml:62
 msgid "Edit"
-msgstr ""
+msgstr "تحرير"
 
 #: modules/consent/templates/admin/log.phtml:21
 msgid "User"
-msgstr ""
+msgstr "مستخدم"
 
 #: modules/consent/templates/admin/log.phtml:24
 msgid "IP address"
-msgstr ""
+msgstr "عنوان IP"
 
 #: modules/consent/templates/admin/log.phtml:25
 msgid "Date"
-msgstr ""
+msgstr "تاريخ"
 
 #: modules/consent/templates/admin/log.phtml:36
 msgid "Guest"
-msgstr ""
+msgstr "زائر"
 
 #: modules/consent/templates/admin/log.phtml:54
 msgid "Back"
-msgstr ""
+msgstr "رجوع"
 

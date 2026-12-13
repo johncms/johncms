@@ -1,6 +1,6 @@
 <?php return array (
   'domain' => 'contacts',
-  'plural-forms' => 'nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);',
+  'plural-forms' => 'nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));',
   'messages' => 
   array (
     '' => 
@@ -10,7 +10,7 @@
       'Contacts' => 'Контакты',
       'Contact messages' => 'Обращения',
       'The message is marked as processed' => 'Сообщение отмечено как обработанное',
-      'Message' => 'Сообщение',
+      'Message from %s' => 'Сообщение от %s',
       'Wrong data' => 'Неверные данные',
       'ERROR: Can not write file `system.local.php`' => 'ОШИБКА: Не удалось записать файл `system.local.php`',
       'Changes saved successfully' => 'Изменения успешно сохранены',
@@ -26,7 +26,7 @@
       'The list is empty' => 'Список пуст',
       'Date' => 'Дата',
       'Sender' => 'Отправитель',
-      'Message from %s' => 'Сообщение от %s',
+      'Message' => 'Сообщение',
       'Status' => 'Статус',
       'E-mail' => 'E-mail',
       'IP address' => 'IP-адрес',

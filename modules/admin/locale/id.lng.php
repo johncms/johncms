@@ -201,6 +201,8 @@
       'Status:' => 'Status',
       'Disabled' => 'Keluarga',
       'Display mode:' => 'Mode Tampilan',
+      'Yes' => 'Ya',
+      'No' => 'Tidak',
       'Disable' => 'Nonaktifkan',
       'Enable' => 'Aktifkan',
       'Parent section:' => 'Bagian induk:',
@@ -314,6 +316,7 @@
       'Delete user:' => 'Hapus pengguna',
       'Are you sure that you want to delete this user?' => 'Apakah Anda yakin ingin menghapus pengguna ini?',
       'All threads and posts created by the user go in the hidden state' => 'Semua thread dan posting yang dibuat oleh pengguna pergi dalam keadaan tersembunyi',
+      'Contacts' => 'Kontak',
     ),
   ),
 );

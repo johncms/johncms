@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: id\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/library/locale/library.pot\n"
+"X-Crowdin-File: /9.x/modules/library/locale/library.pot\n"
 "X-Crowdin-File-ID: 490\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Indonesian\n"
 "Language: id_ID\n"
-"PO-Revision-Date: 2026-07-12 12:38\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:38
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:51
@@ -89,7 +89,7 @@ msgstr "Tulis Artikel"
 #: modules/library/src/Application/Controllers/CreateArticleController.php:58
 #: modules/library/src/Application/Controllers/CreateSectionController.php:37
 msgid "Access denied"
-msgstr ""
+msgstr "Akses ditolak"
 
 #: modules/library/src/Application/Controllers/CreateArticleController.php:85
 #, php-format
@@ -623,7 +623,7 @@ msgstr ""
 
 #: modules/library/templates/delete_section.phtml:105
 msgid "Continue"
-msgstr ""
+msgstr "Lanjutkan"
 
 #: modules/library/templates/edit_article.phtml:17
 #: modules/library/templates/edit_section.phtml:16

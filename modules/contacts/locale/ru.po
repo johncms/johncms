@@ -1,144 +1,223 @@
 msgid ""
 msgstr ""
 "X-Domain: contacts\n"
+"Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
+"X-Crowdin-Project: johncms\n"
+"X-Crowdin-Project-ID: 383801\n"
+"X-Crowdin-Language: ru\n"
+"X-Crowdin-File: /9.x/modules/contacts/locale/contacts.pot\n"
+"X-Crowdin-File-ID: 523\n"
+"Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Language: ru\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"Language-Team: Russian\n"
+"Language: ru_RU\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:45
 msgid "Record deleted"
 msgstr "Запись удалена"
 
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:50
 msgid "Delete message"
 msgstr "Удаление сообщения"
 
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:51
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:45
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:45
+#: modules/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:137
+#: modules/contacts/src/Application/Controllers/ContactsController.php:48
 msgid "Contacts"
 msgstr "Контакты"
 
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:52
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:44
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:46
+#: modules/contacts/templates/admin/settings.phtml:45
 msgid "Contact messages"
 msgstr "Обращения"
 
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:40
 msgid "The message is marked as processed"
 msgstr "Сообщение отмечено как обработанное"
 
-msgid "Message"
-msgstr "Сообщение"
-
-msgid "Wrong data"
-msgstr "Неверные данные"
-
-msgid "ERROR: Can not write file `system.local.php`"
-msgstr "ОШИБКА: Не удалось записать файл `system.local.php`"
-
-msgid "Changes saved successfully"
-msgstr "Изменения успешно сохранены"
-
-msgid "You must accept the consent to continue"
-msgstr "Необходимо принять согласие для продолжения"
-
-msgid "Your message has been sent. We will reply as soon as possible."
-msgstr "Ваше сообщение отправлено. Мы ответим вам в ближайшее время."
-
-msgid "New message from the contact form"
-msgstr "Новое сообщение из формы обратной связи"
-
-msgid "Are you sure you want to delete this message?"
-msgstr "Вы действительно хотите удалить это сообщение?"
-
-msgid "Delete"
-msgstr "Удалить"
-
-msgid "Cancel"
-msgstr "Отмена"
-
-msgid "All"
-msgstr "Все"
-
-msgid "New"
-msgstr "Новые"
-
-msgid "Processed"
-msgstr "Обработанные"
-
-msgid "The list is empty"
-msgstr "Список пуст"
-
-msgid "Date"
-msgstr "Дата"
-
-msgid "Sender"
-msgstr "Отправитель"
-
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:44
+#, php-format
 msgid "Message from %s"
 msgstr "Сообщение от %s"
 
+#: modules/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:43
+#: modules/contacts/templates/index.phtml:161
+msgid "Wrong data"
+msgstr "Неверные данные"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:49
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "ОШИБКА: Не удалось записать файл `system.local.php`"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:52
+msgid "Changes saved successfully"
+msgstr "Изменения успешно сохранены"
+
+#: modules/contacts/src/Application/Controllers/ContactsController.php:69
+msgid "You must accept the consent to continue"
+msgstr "Необходимо принять согласие для продолжения"
+
+#: modules/contacts/src/Application/Controllers/ContactsController.php:106
+msgid "Your message has been sent. We will reply as soon as possible."
+msgstr "Ваше сообщение отправлено. Мы ответим вам в ближайшее время."
+
+#: modules/contacts/src/Application/UseCases/SubmitContactMessageUseCase.php:67
+msgid "New message from the contact form"
+msgstr "Новое сообщение из формы обратной связи"
+
+#: modules/contacts/templates/admin/messages/delete.phtml:15
+msgid "Are you sure you want to delete this message?"
+msgstr "Вы действительно хотите удалить это сообщение?"
+
+#: modules/contacts/templates/admin/messages/delete.phtml:22
+#: modules/contacts/templates/admin/messages/index.phtml:71
+#: modules/contacts/templates/admin/messages/view.phtml:73
+msgid "Delete"
+msgstr "Удалить"
+
+#: modules/contacts/templates/admin/messages/delete.phtml:23
+msgid "Cancel"
+msgstr "Отмена"
+
+#: modules/contacts/templates/admin/messages/index.phtml:16
+msgid "All"
+msgstr "Все"
+
+#: modules/contacts/templates/admin/messages/index.phtml:17
+#: modules/contacts/templates/admin/messages/index.phtml:65
+#: modules/contacts/templates/admin/messages/view.phtml:45
+msgid "New"
+msgstr "Новые"
+
+#: modules/contacts/templates/admin/messages/index.phtml:18
+#: modules/contacts/templates/admin/messages/index.phtml:67
+#: modules/contacts/templates/admin/messages/view.phtml:40
+msgid "Processed"
+msgstr "Обработанные"
+
+#: modules/contacts/templates/admin/messages/index.phtml:39
+msgid "The list is empty"
+msgstr "Список пуст"
+
+#: modules/contacts/templates/admin/messages/index.phtml:45
+#: modules/contacts/templates/admin/messages/view.phtml:26
+msgid "Date"
+msgstr "Дата"
+
+#: modules/contacts/templates/admin/messages/index.phtml:46
+#: modules/contacts/templates/admin/messages/view.phtml:29
+msgid "Sender"
+msgstr "Отправитель"
+
+#: modules/contacts/templates/admin/messages/index.phtml:47
+#: modules/contacts/templates/admin/messages/view.phtml:57
+#: modules/contacts/templates/index.phtml:103
+msgid "Message"
+msgstr "Сообщение"
+
+#: modules/contacts/templates/admin/messages/index.phtml:48
+#: modules/contacts/templates/admin/messages/view.phtml:37
 msgid "Status"
 msgstr "Статус"
 
+#: modules/contacts/templates/admin/messages/view.phtml:32
+#: modules/contacts/templates/index.phtml:33
 msgid "E-mail"
 msgstr "E-mail"
 
+#: modules/contacts/templates/admin/messages/view.phtml:49
 msgid "IP address"
 msgstr "IP-адрес"
 
+#: modules/contacts/templates/admin/messages/view.phtml:64
 msgid "Back"
 msgstr "Назад"
 
+#: modules/contacts/templates/admin/messages/view.phtml:69
 msgid "Mark as processed"
 msgstr "Отметить как обработанное"
 
+#: modules/contacts/templates/admin/settings.phtml:20
+#: modules/contacts/templates/index.phtml:47
 msgid "Address"
 msgstr "Адрес"
 
+#: modules/contacts/templates/admin/settings.phtml:25
+#: modules/contacts/templates/index.phtml:52
 msgid "Working hours"
 msgstr "Часы работы"
 
+#: modules/contacts/templates/admin/settings.phtml:30
 msgid "Text above the contact information"
 msgstr "Текст над контактной информацией"
 
+#: modules/contacts/templates/admin/settings.phtml:58
 msgid "Enable feedback form"
 msgstr "Включить форму обратной связи"
 
+#: modules/contacts/templates/admin/settings.phtml:62
 msgid "E-mail for notifications"
 msgstr "E-mail для уведомлений"
 
+#: modules/contacts/templates/admin/settings.phtml:63
 msgid "Leave empty to use the site e-mail from the system settings."
 msgstr "Оставьте пустым, чтобы использовать e-mail сайта из системных настроек."
 
+#: modules/contacts/templates/admin/settings.phtml:72
 msgid "Public e-mail"
 msgstr "Публичный e-mail"
 
+#: modules/contacts/templates/admin/settings.phtml:81
+#: modules/contacts/templates/index.phtml:40
 msgid "Phone"
 msgstr "Телефон"
 
+#: modules/contacts/templates/admin/settings.phtml:90
 msgid "Social networks and messengers"
 msgstr "Социальные сети и мессенджеры"
 
+#: modules/contacts/templates/admin/settings.phtml:91
 msgid "One link per line in the format: Title|https://example.com"
 msgstr "По одной ссылке в строке в формате: Название|https://example.com"
 
+#: modules/contacts/templates/admin/settings.phtml:125
 msgid "Save"
 msgstr "Сохранить"
 
+#: modules/contacts/templates/index.phtml:57
 msgid "We are on the web"
 msgstr "Мы в сети"
 
+#: modules/contacts/templates/index.phtml:70
 msgid "Feedback form"
 msgstr "Форма обратной связи"
 
+#: modules/contacts/templates/index.phtml:76
 msgid "Your name"
 msgstr "Ваше имя"
 
+#: modules/contacts/templates/index.phtml:90
 msgid "E-mail for reply"
 msgstr "E-mail для ответа"
 
+#: modules/contacts/templates/index.phtml:115
 msgid "Leave this field empty"
 msgstr "Оставьте это поле пустым"
 
+#: modules/contacts/templates/index.phtml:120
 msgid "Verification code"
 msgstr "Код проверки"
 
+#: modules/contacts/templates/index.phtml:122
 msgid "Enter verification code"
 msgstr "Введите код проверки"
 
+#: modules/contacts/templates/index.phtml:164
 msgid "Send"
 msgstr "Отправить"
+

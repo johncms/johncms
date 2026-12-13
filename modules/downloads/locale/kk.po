@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: kk\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/downloads/locale/downloads.pot\n"
+"X-Crowdin-File: /9.x/modules/downloads/locale/downloads.pot\n"
 "X-Crowdin-File-ID: 480\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kazakh\n"
 "Language: kk_KZ\n"
-"PO-Revision-Date: 2026-07-12 12:36\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:53
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:300
@@ -688,7 +688,7 @@ msgstr ""
 #: modules/downloads/templates/top.phtml:29
 #: modules/downloads/templates/top_users.phtml:23
 msgid "List is empty"
-msgstr ""
+msgstr "Тізім бос"
 
 #: modules/downloads/templates/bookmarks.phtml:32
 #: modules/downloads/templates/files_moderation.phtml:40
@@ -705,7 +705,7 @@ msgstr "Барлығы"
 #: modules/downloads/templates/move_file.phtml:36
 #: modules/downloads/templates/new_files.phtml:22
 msgid "The list is empty"
-msgstr ""
+msgstr "Тізім бос"
 
 #: modules/downloads/templates/comments_review.phtml:43
 msgid "Edited:"
@@ -805,7 +805,7 @@ msgstr ""
 #: modules/downloads/templates/file_upload.phtml:26
 #: modules/downloads/templates/files_more.phtml:46
 msgid "Choose file"
-msgstr ""
+msgstr "Файлды таңдау"
 
 #: modules/downloads/templates/edit_screen.phtml:51
 #: modules/downloads/templates/file_upload.phtml:29
@@ -925,15 +925,15 @@ msgstr ""
 
 #: modules/downloads/templates/index.phtml:70
 msgid "Up"
-msgstr ""
+msgstr "Жоғары"
 
 #: modules/downloads/templates/index.phtml:71
 msgid "Down"
-msgstr ""
+msgstr "Төмен"
 
 #: modules/downloads/templates/index.phtml:81
 msgid "List of files"
-msgstr ""
+msgstr "Файлдар тізімі"
 
 #: modules/downloads/templates/index.phtml:86
 msgid "Sorting"
@@ -957,7 +957,7 @@ msgstr ""
 
 #: modules/downloads/templates/index.phtml:96
 msgid "Sort"
-msgstr ""
+msgstr "Сұрыптау"
 
 #: modules/downloads/templates/index.phtml:132
 msgid "Import File"

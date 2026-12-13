@@ -11,6 +11,7 @@
       'Who is online?' => 'Kim online?',
       'IP Activity' => 'IP Faollik',
       'Users' => 'Foydalanuvchilar',
+      'Access denied' => 'Kirish rad etildi',
       'Guest' => 'Mehmon',
       'List is empty' => 'Ro\'yhat bo\'sh',
       'Total' => 'Jami',

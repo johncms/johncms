@@ -204,6 +204,8 @@
       'Status:' => 'Būklė:',
       'Disabled' => 'Neįgaliesiems',
       'Display mode:' => 'Vaizdo režimas:',
+      'Yes' => 'Taip',
+      'No' => 'Ne',
       'Disable' => 'Išjungti',
       'Enable' => 'Įjungti',
       'Parent section:' => 'Tėvų skyriuje:',
@@ -320,6 +322,7 @@
       'Delete user:' => 'Panaikinti vartotojų:',
       'Are you sure that you want to delete this user?' => 'Ar esate tikri, kad norite ištrinti šį vartotoją?',
       'All threads and posts created by the user go in the hidden state' => 'Visas temas ir žinutes, sukurtas vartotojas, eikite paslėptas narė',
+      'Contacts' => 'Kontaktai',
     ),
   ),
 );

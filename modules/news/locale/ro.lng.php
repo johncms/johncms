@@ -83,6 +83,7 @@
       'Published:' => 'Publicat:',
       'Author:' => 'Autor',
       'Tags:' => 'Tag-uri:',
+      'Rating:' => 'Voturi',
       'Write a comment' => 'Scrie un comentariu',
       'Send' => 'Trimite',
       'Quote' => 'Citeaza',

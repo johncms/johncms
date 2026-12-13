@@ -10,6 +10,7 @@
       'Messages' => 'الرسائل',
       'Themes' => 'الثيمات',
       'Comments' => 'التعليقات',
+      'An error occurred' => 'حدث خطأ',
       'Upload Avatar' => 'رفع صورة رمزية',
       'Repeat' => 'التكرار',
       'The avatar is successfully uploaded' => 'تم تحميل الصورة الرمزية بنجاح',

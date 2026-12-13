@@ -402,6 +402,7 @@
       'All threads and posts created by the user go in the hidden state' => 'Всі теми і пости, створені користувачем, перейдуть у прихований стан',
       'Collections' => 'Колекції',
       'Consents' => 'Згоди',
+      'Contacts' => 'Контакти',
       'Cookie banner' => 'Банер cookie',
     ),
   ),

@@ -11,6 +11,7 @@
       'Who is online?' => 'online kim var?',
       'IP Activity' => 'Top fəaliyyət',
       'Users' => 'İstifadəçilər',
+      'Access denied' => 'Giris engellendi',
       'Guest' => 'Qonaq',
       'List is empty' => 'Siyahı boşdur',
       'Total' => 'Ümumi',

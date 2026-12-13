@@ -10,6 +10,7 @@
       'Who is online?' => 'Kto jest online?',
       'IP Activity' => 'Aktywność IP',
       'Users' => 'Użytkownicy',
+      'Access denied' => 'Odmowa dostępu',
       'Guest' => 'Gość',
       'List is empty' => 'Lista jest pusta',
       'Total' => 'Wszystkich',

@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ky\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/downloads/locale/downloads.pot\n"
+"X-Crowdin-File: /9.x/modules/downloads/locale/downloads.pot\n"
 "X-Crowdin-File-ID: 480\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-07-12 12:36\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:53
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:300
@@ -331,7 +331,6 @@ msgstr "Пикирлер"
 #: modules/downloads/src/Application/Controllers/FileCommentsController.php:92
 #: modules/downloads/src/Application/Controllers/ViewFileController.php:108
 #: modules/downloads/src/Application/Controllers/ViewFileController.php:110
-#, fuzzy
 msgid "The file is awaiting moderation"
 msgstr "Файл модерацияны күтүүдө"
 
@@ -341,7 +340,6 @@ msgstr "Файл модерацияны күтүүдө"
 #: modules/downloads/src/Application/Controllers/FilesModerationController.php:60
 #: modules/downloads/src/Application/Controllers/FilesModerationController.php:64
 #: modules/downloads/src/Application/Controllers/FilesModerationController.php:73
-#, fuzzy
 msgid "Files awaiting moderation"
 msgstr "Модерацияны күтүп жаткан файлдар"
 
@@ -448,7 +446,7 @@ msgid "Invalid file name length. Allowed a minimum of 3 and a maximum of 64 char
 msgstr "Файлдын аталышынын узундугу жараксыз. 3төн кем эмес жана 64 белгиден ашпоого уруксат берилет."
 
 #: modules/downloads/src/Application/Controllers/SearchController.php:87
-#, fuzzy, php-format
+#, php-format
 msgid "Search results for: %s"
 msgstr "%s боюнча издөөнүн жыйынтыктары"
 
@@ -489,7 +487,6 @@ msgid "Downloads are closed"
 msgstr "Жүктөөлөр жабык"
 
 #: modules/downloads/src/Application/Middlewares/DownloadsAdminMiddleware.php:27
-#, fuzzy
 msgid "Not found"
 msgstr "Табылган жок"
 
@@ -554,167 +551,134 @@ msgid "Resolution"
 msgstr "Уруксат"
 
 #: modules/downloads/src/Install/Installer.php:64
-#, fuzzy
 msgid "Music"
 msgstr "Музыка"
 
 #: modules/downloads/src/Install/Installer.php:65
-#, fuzzy
 msgid "Demo royalty-free audio tracks"
 msgstr "Автордук акысы жок демо аудио тректер"
 
 #: modules/downloads/src/Install/Installer.php:71
-#, fuzzy
 msgid "Atmospheric instrumental track for videos and podcasts."
 msgstr "Видеолор жана подкасттар үчүн атмосфералык инструменталдык трек."
 
 #: modules/downloads/src/Install/Installer.php:79
-#, fuzzy
 msgid "Energetic chiptune track, a great fit for game projects."
 msgstr "Оюн долбоорлоруна абдан ылайыктуу, энергиялуу chiptune трек."
 
 #: modules/downloads/src/Install/Installer.php:87
-#, fuzzy
 msgid "Calm background music for streams and videos."
 msgstr "Стримдер жана видеолор үчүн тынч фондук музыка."
 
 #: modules/downloads/src/Install/Installer.php:97
-#, fuzzy
 msgid "Video"
 msgstr "Видео"
 
 #: modules/downloads/src/Install/Installer.php:98
-#, fuzzy
 msgid "Demo video clips"
 msgstr "Демо видео клиптер"
 
 #: modules/downloads/src/Install/Installer.php:103
-#, fuzzy
 msgid "Hornbill in the jungle"
 msgstr "Жунглидеги мүйүзтумшук"
 
 #: modules/downloads/src/Install/Installer.php:104
-#, fuzzy
 msgid "A short clip of a great hornbill against a tropical forest."
 msgstr "Тропикалык токойдун фонундагы чоң мүйүзтумшуктун кыска клиби."
 
 #: modules/downloads/src/Install/Installer.php:111
-#, fuzzy
 msgid "Mountain under storm clouds"
 msgstr "Бороон булуттарынын астындагы тоо"
 
 #: modules/downloads/src/Install/Installer.php:112
-#, fuzzy
 msgid "A lone mountain on a green plain under heavy storm clouds."
 msgstr "Оор бороон булуттарынын астында, жашыл түздүктөгү жалгыз тоо."
 
 #: modules/downloads/src/Install/Installer.php:119
-#, fuzzy
 msgid "Snowstorm in the mountains"
 msgstr "Тоолордогу кар бороону"
 
 #: modules/downloads/src/Install/Installer.php:120
-#, fuzzy
 msgid "Snow-covered mountain slopes swept by a strong wind."
 msgstr "Катуу шамал каптаган, кар баскан тоо беттери."
 
 #: modules/downloads/src/Install/Installer.php:130
-#, fuzzy
 msgid "Images"
 msgstr "Сүрөттөр"
 
 #: modules/downloads/src/Install/Installer.php:131
-#, fuzzy
 msgid "Demo photos"
 msgstr "Демо сүрөттөр"
 
 #: modules/downloads/src/Install/Installer.php:136
-#, fuzzy
 msgid "Mountain lake"
 msgstr "Тоо көлү"
 
 #: modules/downloads/src/Install/Installer.php:137
-#, fuzzy
 msgid "A calm lake surrounded by mountains."
 msgstr "Тоолор менен курчалган тынч көл."
 
 #: modules/downloads/src/Install/Installer.php:144
-#, fuzzy
 msgid "Grasshopper"
 msgstr "Чегиртке"
 
 #: modules/downloads/src/Install/Installer.php:145
-#, fuzzy
 msgid "A macro photo of a grasshopper on a plant."
 msgstr "Өсүмдүктүн үстүндөгү чегирткенин макро сүрөтү."
 
 #: modules/downloads/src/Install/Installer.php:152
-#, fuzzy
 msgid "Rooster"
 msgstr "Короз"
 
 #: modules/downloads/src/Install/Installer.php:153
-#, fuzzy
 msgid "A bright rooster in close-up."
 msgstr "Жакындан тартылган ажайып короз."
 
 #: modules/downloads/src/Install/Installer.php:160
-#, fuzzy
 msgid "Green-veined white butterfly"
 msgstr "Жашыл тамырлуу ак көпөлөк"
 
 #: modules/downloads/src/Install/Installer.php:161
-#, fuzzy
 msgid "A green-veined white butterfly on a flower."
 msgstr "Гүлдүн үстүндөгү жашыл тамырлуу ак көпөлөк."
 
 #: modules/downloads/src/Install/Installer.php:168
-#, fuzzy
 msgid "Bird chick"
 msgstr "Балапан"
 
 #: modules/downloads/src/Install/Installer.php:169
-#, fuzzy
 msgid "A tiny bird chick in the grass."
 msgstr "Чөптүн арасындагы кичинекей балапан."
 
 #: modules/downloads/src/Install/Installer.php:176
-#, fuzzy
 msgid "Squirrel"
 msgstr "Тыйын чычкан"
 
 #: modules/downloads/src/Install/Installer.php:177
-#, fuzzy
 msgid "A red squirrel on a tree branch."
 msgstr "Дарактын бутагындагы кызыл тыйын чычкан."
 
 #: modules/downloads/src/Install/Installer.php:187
-#, fuzzy
 msgid "Documents"
 msgstr "Документтер"
 
 #: modules/downloads/src/Install/Installer.php:188
-#, fuzzy
 msgid "Demo documents and archives"
 msgstr "Демо документтер жана архивдер"
 
 #: modules/downloads/src/Install/Installer.php:193
-#, fuzzy
 msgid "Text document"
 msgstr "Текст документи"
 
 #: modules/downloads/src/Install/Installer.php:194
-#, fuzzy
 msgid "An example of a plain text file."
 msgstr "Жөнөкөй текст файлынын мисалы."
 
 #: modules/downloads/src/Install/Installer.php:201
-#, fuzzy
 msgid "File archive"
 msgstr "Файл архиви"
 
 #: modules/downloads/src/Install/Installer.php:202
-#, fuzzy
 msgid "An example ZIP archive with nested files."
 msgstr "Ичинде файлдары бар ZIP архивинин мисалы."
 
@@ -934,7 +898,6 @@ msgid "Download the additional file"
 msgstr "Кошумча файлды жүктөп алыңыз"
 
 #: modules/downloads/templates/folder_delete.phtml:23
-#, fuzzy
 msgid "Folder"
 msgstr "Папка"
 

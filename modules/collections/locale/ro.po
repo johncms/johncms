@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Romanian\n"
 "Language: ro_RO\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:48
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:360
@@ -30,7 +30,7 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:153
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:107
 msgid "Changes saved"
-msgstr ""
+msgstr "Modificări salvate"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:114
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:138
@@ -49,7 +49,7 @@ msgstr ""
 #: modules/collections/templates/admin/items/index.phtml:47
 #: modules/collections/templates/admin/sections/index.phtml:60
 msgid "Delete"
-msgstr ""
+msgstr "Sterge"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
 msgid "Are you sure you want to delete the field?"
@@ -76,7 +76,7 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:348
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:254
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "Campurile necesare nu au fost completate"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:283
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:378
@@ -115,7 +115,7 @@ msgstr ""
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:315
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:316
 msgid "Date and time"
@@ -160,7 +160,7 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:88
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:115
 msgid "Wrong data"
-msgstr ""
+msgstr "Date gresite"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:69
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:472
@@ -193,11 +193,11 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:427
 #: modules/collections/templates/admin/index.phtml:46
 msgid "Sections"
-msgstr ""
+msgstr "Sectiuni"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:150
 msgid "A section with this code already exists"
-msgstr ""
+msgstr "O secţiune cu acest cod există deja"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:175
 msgid "Are you sure you want to delete the section?"
@@ -209,12 +209,12 @@ msgstr ""
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:264
 msgid "Edit section"
-msgstr ""
+msgstr "Editeaza sectiune"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:264
 #: modules/collections/templates/admin/sections/index.phtml:32
 msgid "New section"
-msgstr ""
+msgstr "in functie de sectiune"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:102
 msgid "A collection with this code already exists"
@@ -247,15 +247,15 @@ msgstr ""
 
 #: modules/collections/src/Install/Installer.php:53
 msgid "Author"
-msgstr ""
+msgstr "Autor"
 
 #: modules/collections/src/Install/Installer.php:66
 msgid "Rating"
-msgstr ""
+msgstr "Voturi"
 
 #: modules/collections/src/Install/Installer.php:76
 msgid "Technology"
-msgstr ""
+msgstr "Tehnologie"
 
 #: modules/collections/src/Install/Installer.php:89
 msgid "Hello, world!"
@@ -279,21 +279,21 @@ msgstr ""
 #: modules/collections/templates/admin/items/form.phtml:135
 #: modules/collections/templates/admin/sections/form.phtml:61
 msgid "Cancel"
-msgstr ""
+msgstr "Anuleaza"
 
 #: modules/collections/templates/admin/fields/form.phtml:32
 #: modules/collections/templates/admin/form.phtml:30
 #: modules/collections/templates/admin/items/form.phtml:34
 #: modules/collections/templates/admin/sections/form.phtml:34
 msgid "Name"
-msgstr ""
+msgstr "Nume"
 
 #: modules/collections/templates/admin/fields/form.phtml:37
 #: modules/collections/templates/admin/form.phtml:35
 #: modules/collections/templates/admin/items/form.phtml:39
 #: modules/collections/templates/admin/sections/form.phtml:39
 msgid "Code"
-msgstr ""
+msgstr "Cod"
 
 #: modules/collections/templates/admin/fields/form.phtml:39
 #: modules/collections/templates/admin/sections/form.phtml:41
@@ -302,14 +302,14 @@ msgstr ""
 
 #: modules/collections/templates/admin/fields/form.phtml:43
 msgid "Type"
-msgstr ""
+msgstr "Tip"
 
 #: modules/collections/templates/admin/fields/form.phtml:52
 #: modules/collections/templates/admin/form.phtml:46
 #: modules/collections/templates/admin/items/form.phtml:57
 #: modules/collections/templates/admin/sections/form.phtml:50
 msgid "Sorting"
-msgstr ""
+msgstr "Sortare"
 
 #: modules/collections/templates/admin/fields/form.phtml:58
 #: modules/collections/templates/admin/fields/index.phtml:39
@@ -325,7 +325,7 @@ msgstr ""
 #: modules/collections/templates/admin/items/form.phtml:134
 #: modules/collections/templates/admin/sections/form.phtml:60
 msgid "Save"
-msgstr ""
+msgstr "Salveaza"
 
 #: modules/collections/templates/admin/fields/index.phtml:19
 #: modules/collections/templates/admin/items/index.phtml:20
@@ -339,7 +339,7 @@ msgstr ""
 #: modules/collections/templates/admin/sections/index.phtml:36
 #: modules/collections/templates/public/listing.phtml:22
 msgid "The list is empty"
-msgstr ""
+msgstr "Lista este goala"
 
 #: modules/collections/templates/admin/fields/index.phtml:40
 msgid "Multiple"
@@ -350,14 +350,14 @@ msgstr ""
 #: modules/collections/templates/admin/items/index.phtml:46
 #: modules/collections/templates/admin/sections/index.phtml:59
 msgid "Edit"
-msgstr ""
+msgstr "Editeaza"
 
 #: modules/collections/templates/admin/fields/index.phtml:51
 #: modules/collections/templates/admin/index.phtml:63
 #: modules/collections/templates/admin/items/index.phtml:56
 #: modules/collections/templates/admin/sections/index.phtml:69
 msgid "Back"
-msgstr ""
+msgstr "Inapoi"
 
 #: modules/collections/templates/admin/form.phtml:37
 msgid "Machine code for the URL and API: lowercase latin letters, digits, hyphen and underscore"
@@ -366,7 +366,7 @@ msgstr ""
 #: modules/collections/templates/admin/form.phtml:41
 #: modules/collections/templates/admin/sections/form.phtml:45
 msgid "Description"
-msgstr ""
+msgstr "Descriere"
 
 #: modules/collections/templates/admin/form.phtml:51
 msgid "Items per page"
@@ -380,7 +380,7 @@ msgstr ""
 #: modules/collections/templates/admin/items/form.phtml:95
 #: modules/collections/templates/admin/sections/form.phtml:56
 msgid "Active"
-msgstr ""
+msgstr "Activ"
 
 #: modules/collections/templates/admin/form.phtml:67
 msgid "Public (accessible by URL)"
@@ -394,17 +394,17 @@ msgstr ""
 #: modules/collections/templates/admin/items/index.phtml:39
 #: modules/collections/templates/admin/sections/index.phtml:51
 msgid "On"
-msgstr ""
+msgstr "Activat"
 
 #: modules/collections/templates/admin/index.phtml:38
 #: modules/collections/templates/admin/items/index.phtml:41
 #: modules/collections/templates/admin/sections/index.phtml:53
 msgid "Off"
-msgstr ""
+msgstr "Dezactivat"
 
 #: modules/collections/templates/admin/index.phtml:58
 msgid "Total:"
-msgstr ""
+msgstr "Total"
 
 #: modules/collections/templates/admin/items/form.phtml:41
 msgid "Machine code: lowercase latin letters, digits, hyphen and underscore. Leave empty to generate it from the name automatically"
@@ -412,7 +412,7 @@ msgstr ""
 
 #: modules/collections/templates/admin/items/form.phtml:46
 msgid "Section"
-msgstr ""
+msgstr "Sectiune"
 
 #: modules/collections/templates/admin/items/form.phtml:48
 msgid "— none —"
@@ -420,15 +420,15 @@ msgstr ""
 
 #: modules/collections/templates/admin/items/form.phtml:62
 msgid "Active from"
-msgstr ""
+msgstr "Activ de la"
 
 #: modules/collections/templates/admin/items/form.phtml:67
 msgid "Active to"
-msgstr ""
+msgstr "Activ la"
 
 #: modules/collections/templates/admin/items/form.phtml:73
 msgid "Preview text"
-msgstr ""
+msgstr "Previzualizare text"
 
 #: modules/collections/templates/admin/items/form.phtml:84
 msgid "Detail text"

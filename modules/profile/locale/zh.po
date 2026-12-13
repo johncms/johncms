@@ -5,18 +5,18 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/profile/locale/profile.pot\n"
+"X-Crowdin-File: /9.x/modules/profile/locale/profile.pot\n"
 "X-Crowdin-File-ID: 498\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:40\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/profile/src/Application/Controllers/AccountController.php:27
 #: modules/profile/src/Application/Controllers/SettingsController.php:159
 msgid "My Account"
-msgstr ""
+msgstr "我的帳號"
 
 #: modules/profile/src/Application/Controllers/ActivityController.php:65
 #: modules/profile/src/Application/Controllers/ActivityController.php:72
@@ -24,44 +24,44 @@ msgstr ""
 #: modules/profile/templates/statistics.phtml:51
 #: modules/profile/templates/view.phtml:255
 msgid "Activity"
-msgstr ""
+msgstr "活動"
 
 #: modules/profile/src/Application/Controllers/ActivityController.php:107
 msgid "Messages"
-msgstr ""
+msgstr "訊息"
 
 #: modules/profile/src/Application/Controllers/ActivityController.php:112
 msgid "Themes"
-msgstr ""
+msgstr "主題"
 
 #: modules/profile/src/Application/Controllers/ActivityController.php:117
 #: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42
 #: modules/profile/templates/ban.phtml:46
 #: modules/profile/templates/statistics.phtml:55
 msgid "Comments"
-msgstr ""
+msgstr "評論"
 
 #: modules/profile/src/Application/Controllers/AvatarController.php:52
 #: modules/profile/src/Application/Controllers/PhotoController.php:52
 msgid "An error occurred"
-msgstr ""
+msgstr "發生錯誤"
 
 #: modules/profile/src/Application/Controllers/AvatarController.php:59
 #: modules/profile/src/Application/Controllers/AvatarController.php:71
 #: modules/profile/src/Application/Controllers/AvatarController.php:82
 #: modules/profile/src/Application/Controllers/AvatarController.php:125
 msgid "Upload Avatar"
-msgstr ""
+msgstr "上傳頭像"
 
 #: modules/profile/src/Application/Controllers/AvatarController.php:63
 #: modules/profile/src/Application/Controllers/ChangePasswordController.php:97
 #: modules/profile/src/Application/Controllers/PhotoController.php:63
 msgid "Repeat"
-msgstr ""
+msgstr "重試"
 
 #: modules/profile/src/Application/Controllers/AvatarController.php:73
 msgid "The avatar is successfully uploaded"
-msgstr ""
+msgstr "頭像已成功上傳"
 
 #: modules/profile/src/Application/Controllers/AvatarController.php:75
 #: modules/profile/src/Application/Controllers/ChangePasswordController.php:114
@@ -71,14 +71,14 @@ msgstr ""
 #: modules/profile/templates/restore_password.phtml:43
 #: modules/profile/templates/restore_password_set.phtml:19
 msgid "Continue"
-msgstr ""
+msgstr "繼續"
 
 #: modules/profile/src/Application/Controllers/AvatarController.php:84
 #: modules/profile/src/Application/Controllers/EditProfileController.php:190
 #: modules/profile/src/Application/Controllers/PhotoController.php:84
 #: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:76
 msgid "My Profile"
-msgstr ""
+msgstr "我的個人檔案"
 
 #: modules/profile/src/Application/Controllers/AvatarController.php:84
 #: modules/profile/src/Application/Controllers/EditProfileController.php:190
@@ -86,7 +86,7 @@ msgstr ""
 #: modules/profile/src/Application/Controllers/PhotoController.php:84
 #: modules/profile/templates/account.phtml:30
 msgid "Profile"
-msgstr ""
+msgstr "個人檔案"
 
 #: modules/profile/src/Application/Controllers/BanController.php:90
 #: modules/profile/src/Application/Controllers/BanController.php:119
@@ -106,37 +106,37 @@ msgstr ""
 #: modules/profile/src/Application/Controllers/KarmaController.php:196
 #: modules/profile/src/Application/UseCases/GetRecoveryContextUseCase.php:23
 msgid "Wrong data"
-msgstr ""
+msgstr "資料錯誤"
 
 #: modules/profile/src/Application/Controllers/BanController.php:107
 msgid "User banned"
-msgstr ""
+msgstr "使用者已被封鎖"
 
 #: modules/profile/src/Application/Controllers/BanController.php:125
 #: modules/profile/src/Application/Controllers/BanController.php:152
 msgid "Ban termination"
-msgstr ""
+msgstr "終止封鎖"
 
 #: modules/profile/src/Application/Controllers/BanController.php:126
 msgid "Ban time is going to the end. Infrigement will be saved in the bans history"
-msgstr ""
+msgstr "封鎖時間將結束，違規紀錄將保留在封鎖歷史中"
 
 #: modules/profile/src/Application/Controllers/BanController.php:127
 msgid "Terminate Ban"
-msgstr ""
+msgstr "終止封鎖"
 
 #: modules/profile/src/Application/Controllers/BanController.php:152
 msgid "Ban terminated"
-msgstr ""
+msgstr "封鎖已終止"
 
 #: modules/profile/src/Application/Controllers/BanController.php:168
 #: modules/profile/src/Application/Controllers/BanController.php:193
 msgid "Delete ban"
-msgstr ""
+msgstr "刪除封鎖"
 
 #: modules/profile/src/Application/Controllers/BanController.php:169
 msgid "Removing ban along with a record in the bans history"
-msgstr ""
+msgstr "移除封鎖，並一併刪除封鎖歷史中的紀錄"
 
 #: modules/profile/src/Application/Controllers/BanController.php:170
 #: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:182
@@ -144,37 +144,37 @@ msgstr ""
 #: modules/profile/templates/edit.phtml:128
 #: modules/profile/templates/karma_delete.phtml:33
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/profile/src/Application/Controllers/BanController.php:193
 msgid "Ban deleted"
-msgstr ""
+msgstr "封鎖已刪除"
 
 #: modules/profile/src/Application/Controllers/BanController.php:198
 #: modules/profile/src/Application/Controllers/BanController.php:213
 msgid "Violations history can be cleared by Supervisor only"
-msgstr ""
+msgstr "只有監督者可以清除違規紀錄"
 
 #: modules/profile/src/Application/Controllers/BanController.php:203
 #: modules/profile/src/Application/Controllers/BanController.php:222
 msgid "Violations history"
-msgstr ""
+msgstr "違規紀錄"
 
 #: modules/profile/src/Application/Controllers/BanController.php:204
 msgid "Are you sure want to clean entire history of user violations?"
-msgstr ""
+msgstr "確定要清除該使用者的全部違規紀錄嗎？"
 
 #: modules/profile/src/Application/Controllers/BanController.php:205
 msgid "Clear"
-msgstr ""
+msgstr "清除"
 
 #: modules/profile/src/Application/Controllers/BanController.php:222
 msgid "Violations history cleared"
-msgstr ""
+msgstr "違規紀錄已清除"
 
 #: modules/profile/src/Application/Controllers/BanController.php:227
 msgid "Violations History"
-msgstr ""
+msgstr "違規紀錄"
 
 #: modules/profile/src/Application/Controllers/BanController.php:229
 #: modules/profile/src/Application/Controllers/BanController.php:261
@@ -184,13 +184,13 @@ msgstr ""
 #: modules/profile/src/Application/Controllers/ProfileController.php:32
 #: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:76
 msgid "User Profile"
-msgstr ""
+msgstr "使用者個人檔案"
 
 #: modules/profile/src/Application/Controllers/BanController.php:259
 #: modules/profile/src/Application/Controllers/BanController.php:313
 #: modules/profile/src/Application/Controllers/BanController.php:330
 msgid "Ban the User"
-msgstr ""
+msgstr "封鎖使用者"
 
 #: modules/profile/src/Application/Controllers/ChangePasswordController.php:39
 #: modules/profile/src/Application/Controllers/ChangePasswordController.php:42
@@ -201,33 +201,33 @@ msgstr ""
 #: modules/profile/templates/account.phtml:85
 #: modules/profile/templates/edit.phtml:278
 msgid "Change Password"
-msgstr ""
+msgstr "變更密碼"
 
 #: modules/profile/src/Application/Controllers/ChangePasswordController.php:112
 msgid "Password successfully changed"
-msgstr ""
+msgstr "密碼已成功變更"
 
 #: modules/profile/src/Application/Controllers/ConfirmNewEmailController.php:27
 msgid "Email confirmation"
-msgstr ""
+msgstr "電子郵件確認"
 
 #: modules/profile/src/Application/Controllers/EditProfileController.php:69
 msgid "Data saved"
-msgstr ""
+msgstr "資料已儲存"
 
 #: modules/profile/src/Application/Controllers/EditProfileController.php:84
 msgid "Avatar is successfully removed"
-msgstr ""
+msgstr "頭像已成功移除"
 
 #: modules/profile/src/Application/Controllers/EditProfileController.php:99
 msgid "Photo is successfully removed"
-msgstr ""
+msgstr "照片已成功移除"
 
 #: modules/profile/src/Application/Controllers/EditProfileController.php:188
 #: modules/profile/src/Application/Controllers/EditProfileController.php:230
 #: modules/profile/templates/account.phtml:84
 msgid "Edit Profile"
-msgstr ""
+msgstr "編輯個人檔案"
 
 #: modules/profile/src/Application/Controllers/GuestbookController.php:40
 #: modules/profile/src/Application/Controllers/GuestbookController.php:48
@@ -239,12 +239,12 @@ msgstr ""
 #: modules/profile/templates/statistics.phtml:54
 #: modules/profile/templates/view.phtml:291
 msgid "Guestbook"
-msgstr ""
+msgstr "留言板"
 
 #: modules/profile/src/Application/Controllers/IpHistoryController.php:32
 #: modules/profile/templates/view.phtml:88
 msgid "IP History"
-msgstr ""
+msgstr "IP 歷史記錄"
 
 #: modules/profile/src/Application/Controllers/KarmaController.php:67
 #: modules/profile/src/Application/Controllers/KarmaController.php:123
@@ -257,27 +257,27 @@ msgstr ""
 #: modules/profile/src/Application/Controllers/KarmaController.php:303
 #: modules/profile/templates/view.phtml:121
 msgid "Karma"
-msgstr ""
+msgstr "聲望"
 
 #: modules/profile/src/Application/Controllers/KarmaController.php:83
 msgid "New responses"
-msgstr ""
+msgstr "新回應"
 
 #: modules/profile/src/Application/Controllers/KarmaController.php:125
 msgid "You have successfully voted"
-msgstr ""
+msgstr "您已成功投票"
 
 #: modules/profile/src/Application/Controllers/KarmaController.php:148
 msgid "Do you really want to delete comment?"
-msgstr ""
+msgstr "確定要刪除此評論嗎？"
 
 #: modules/profile/src/Application/Controllers/KarmaController.php:183
 msgid "Do you really want to delete all reviews about user?"
-msgstr ""
+msgstr "確定要刪除關於此使用者的所有評價嗎？"
 
 #: modules/profile/src/Application/Controllers/KarmaController.php:250
 msgid "Vote for"
-msgstr ""
+msgstr "投票給"
 
 #: modules/profile/src/Application/Controllers/KarmaController.php:293
 #: modules/profile/src/Application/Controllers/RestorePasswordController.php:135
@@ -286,31 +286,31 @@ msgstr ""
 #: modules/profile/templates/karma.phtml:86
 #: modules/profile/templates/statistics.phtml:59
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/profile/src/Application/Controllers/KarmaController.php:314
 msgid "Access forbidden"
-msgstr ""
+msgstr "禁止存取"
 
 #: modules/profile/src/Application/Controllers/PhotoController.php:59
 #: modules/profile/src/Application/Controllers/PhotoController.php:71
 #: modules/profile/src/Application/Controllers/PhotoController.php:82
 #: modules/profile/src/Application/Controllers/PhotoController.php:125
 msgid "Upload Photo"
-msgstr ""
+msgstr "上傳照片"
 
 #: modules/profile/src/Application/Controllers/PhotoController.php:73
 msgid "The photo is successfully uploaded"
-msgstr ""
+msgstr "照片已成功上傳"
 
 #: modules/profile/src/Application/Controllers/ResetSettingsController.php:29
 msgid "Reset user settings"
-msgstr ""
+msgstr "重設使用者設定"
 
 #: modules/profile/src/Application/Controllers/ResetSettingsController.php:50
 #, php-format
 msgid "For user %s default settings were set."
-msgstr ""
+msgstr "已為使用者 %s 套用預設設定。"
 
 #: modules/profile/src/Application/Controllers/RestorePasswordController.php:36
 #: modules/profile/src/Application/Controllers/RestorePasswordController.php:51
@@ -325,35 +325,35 @@ msgstr ""
 #: modules/profile/templates/restore_password_set.phtml:10
 #: modules/profile/templates/restore_password_set.phtml:11
 msgid "Restore password"
-msgstr ""
+msgstr "找回密碼"
 
 #: modules/profile/src/Application/Controllers/RestorePasswordController.php:60
 msgid "Incorrect code"
-msgstr ""
+msgstr "代碼錯誤"
 
 #: modules/profile/src/Application/Controllers/RestorePasswordController.php:80
 msgid "Check your e-mail for further information"
-msgstr ""
+msgstr "請查看您的電子郵件以取得進一步資訊"
 
 #: modules/profile/src/Application/Controllers/RestorePasswordController.php:119
 msgid "Password successfully changed.<br>New password sent to your E-mail address."
-msgstr ""
+msgstr "密碼已成功變更。<br>新密碼已寄送至您的電子郵件地址。"
 
 #: modules/profile/src/Application/Controllers/SettingsController.php:50
 #: modules/profile/src/Application/Controllers/SettingsController.php:186
 msgid "General setting"
-msgstr ""
+msgstr "一般設定"
 
 #: modules/profile/src/Application/Controllers/SettingsController.php:96
 #: modules/profile/src/Application/Controllers/SettingsController.php:117
 #: modules/profile/src/Application/Controllers/SettingsController.php:206
 msgid "Settings saved successfully"
-msgstr ""
+msgstr "設定已成功儲存"
 
 #: modules/profile/src/Application/Controllers/SettingsController.php:101
 #: modules/profile/src/Application/Controllers/SettingsController.php:211
 msgid "Default settings are set"
-msgstr ""
+msgstr "已套用預設設定"
 
 #: modules/profile/src/Application/Controllers/SettingsController.php:127
 #: modules/profile/src/Application/Controllers/SettingsController.php:191
@@ -361,17 +361,17 @@ msgstr ""
 #: modules/profile/templates/ban.phtml:56
 #: modules/profile/templates/statistics.phtml:53
 msgid "Forum"
-msgstr ""
+msgstr "論壇"
 
 #: modules/profile/src/Application/Controllers/SettingsController.php:144
 #: modules/profile/src/Application/Controllers/SettingsController.php:196
 msgid "Mail"
-msgstr ""
+msgstr "郵件"
 
 #: modules/profile/src/Application/Controllers/SettingsController.php:160
 #: modules/profile/templates/account.phtml:81
 msgid "Settings"
-msgstr ""
+msgstr "設定"
 
 #: modules/profile/src/Application/Controllers/StatisticsController.php:32
 #: modules/profile/src/Application/Controllers/StatisticsController.php:39
@@ -379,295 +379,295 @@ msgstr ""
 #: modules/profile/templates/statistics.phtml:27
 #: modules/profile/templates/view.phtml:267
 msgid "Statistic"
-msgstr ""
+msgstr "統計"
 
 #: modules/profile/src/Application/UseCases/BanUserUseCase.php:28
 msgid "Reason not specified"
-msgstr ""
+msgstr "未指定原因"
 
 #: modules/profile/src/Application/UseCases/BanUserUseCase.php:35
 msgid "There is no required data"
-msgstr ""
+msgstr "缺少必要資料"
 
 #: modules/profile/src/Application/UseCases/BanUserUseCase.php:45
 msgid "You have no rights to ban in this section"
-msgstr ""
+msgstr "您沒有在此版區封鎖使用者的權限"
 
 #: modules/profile/src/Application/UseCases/BanUserUseCase.php:49
 msgid "Ban already active"
-msgstr ""
+msgstr "封鎖已生效"
 
 #: modules/profile/src/Application/UseCases/BanUserUseCase.php:64
 msgid "System"
-msgstr ""
+msgstr "系統"
 
 #: modules/profile/src/Application/UseCases/BanUserUseCase.php:64
 #: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:185
 msgid "Ban"
-msgstr ""
+msgstr "封鎖"
 
 #: modules/profile/src/Application/UseCases/CancelBanUseCase.php:34
 msgid "Ban not active"
-msgstr ""
+msgstr "封鎖未生效"
 
 #: modules/profile/src/Application/UseCases/ChangePasswordUseCase.php:33
 #: modules/profile/src/Application/UseCases/ChangePasswordUseCase.php:36
 msgid "It is necessary to fill in all fields"
-msgstr ""
+msgstr "必須填寫所有欄位"
 
 #: modules/profile/src/Application/UseCases/ChangePasswordUseCase.php:40
 msgid "Old password entered incorrectly"
-msgstr ""
+msgstr "舊密碼輸入錯誤"
 
 #: modules/profile/src/Application/UseCases/ChangePasswordUseCase.php:44
 msgid "The password confirmation you entered is wrong"
-msgstr ""
+msgstr "您輸入的確認密碼不正確"
 
 #: modules/profile/src/Application/UseCases/ChangePasswordUseCase.php:48
 msgid "The password must contain at least 3 characters"
-msgstr ""
+msgstr "密碼至少需要 3 個字元"
 
 #: modules/profile/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:35
 msgid "Your new password"
-msgstr ""
+msgstr "您的新密碼"
 
 #: modules/profile/src/Application/UseCases/GetBanFormContextUseCase.php:34
 msgid "You do not have enought rights to ban this user"
-msgstr ""
+msgstr "您沒有足夠的權限封鎖此使用者"
 
 #: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:39
 #: modules/profile/templates/ban.phtml:38
 msgid "Full block"
-msgstr ""
+msgstr "完全封鎖"
 
 #: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:40
 #: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:41
 #: modules/profile/templates/ban.phtml:42
 msgid "Private messages"
-msgstr ""
+msgstr "私人訊息"
 
 #: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:45
 #: modules/profile/templates/ban.phtml:62
 msgid "Library"
-msgstr ""
+msgstr "圖書館"
 
 #: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:61
 msgid "Cancel Ban"
-msgstr ""
+msgstr "取消封鎖"
 
 #: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:64
 msgid "Delete Ban"
-msgstr ""
+msgstr "刪除封鎖"
 
 #: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:71
 #: modules/profile/templates/ban.phtml:88
 msgid "Till cancel"
-msgstr ""
+msgstr "直到取消"
 
 #: modules/profile/src/Application/UseCases/GetEditContextUseCase.php:34
 msgid "You cannot edit profile of higher administration"
-msgstr ""
+msgstr "您無法編輯更高層級管理人員的個人檔案"
 
 #: modules/profile/src/Application/UseCases/GetKarmaListUseCase.php:61
 msgid "All"
-msgstr ""
+msgstr "全部"
 
 #: modules/profile/src/Application/UseCases/GetKarmaListUseCase.php:62
 #: modules/profile/templates/karma_vote.phtml:41
 #: modules/profile/templates/view.phtml:136
 msgid "Positive"
-msgstr ""
+msgstr "正面"
 
 #: modules/profile/src/Application/UseCases/GetKarmaListUseCase.php:63
 #: modules/profile/templates/karma_vote.phtml:45
 #: modules/profile/templates/view.phtml:142
 msgid "Negative"
-msgstr ""
+msgstr "負面"
 
 #: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:151
 #: modules/profile/templates/statistics.phtml:33
 msgid "Pending confirmation"
-msgstr ""
+msgstr "等待確認"
 
 #: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:154
 msgid "E-mail address is not confirmed"
-msgstr ""
+msgstr "電子郵件地址尚未確認"
 
 #: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:170
 msgid "Add to Contacts"
-msgstr ""
+msgstr "加入聯絡人"
 
 #: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:171
 msgid "Remove from Contacts"
-msgstr ""
+msgstr "從聯絡人移除"
 
 #: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:179
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 
 #: modules/profile/src/Application/UseCases/GetRecoveryContextUseCase.php:28
 #: modules/profile/src/Application/UseCases/SendPasswordRecoveryUseCase.php:36
 msgid "User does not exists"
-msgstr ""
+msgstr "使用者不存在"
 
 #: modules/profile/src/Application/UseCases/GetRecoveryContextUseCase.php:32
 msgid "Password recovery is impossible"
-msgstr ""
+msgstr "無法找回密碼"
 
 #: modules/profile/src/Application/UseCases/GetRecoveryContextUseCase.php:38
 msgid "Time allotted for the password recovery has been exceeded"
-msgstr ""
+msgstr "已超過找回密碼的時限"
 
 #: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:35
 msgid "You are not allowed to vote for users"
-msgstr ""
+msgstr "您不被允許對使用者投票"
 
 #: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:42
 msgid "It is forbidden to vote for administration"
-msgstr ""
+msgstr "禁止對管理人員投票"
 
 #: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "Cheating karma is forbidden"
-msgstr ""
+msgstr "禁止刷聲望"
 
 #: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:51
 #, php-format
 msgid "Users can take part in voting if they have stayed on a site not less %s and their score on the forum %d posts."
-msgstr ""
+msgstr "使用者必須在網站上停留至少 %s，且在論壇發文達 %d 篇，才能參與投票。"
 
 #: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:52
 msgid "days"
-msgstr ""
+msgstr "天"
 
 #: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:59
 msgid "You can vote for single user just one time for 24 hours"
-msgstr ""
+msgstr "24 小時內只能對同一位使用者投票一次"
 
 #: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:65
 #, php-format
 msgid "You have exceeded the limit of votes. New voices will be added %s"
-msgstr ""
+msgstr "您已超過投票次數上限。新的投票次數將於 %s 增加"
 
 #: modules/profile/src/Application/UseCases/SendPasswordRecoveryUseCase.php:31
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "必填欄位尚未填寫"
 
 #: modules/profile/src/Application/UseCases/SendPasswordRecoveryUseCase.php:40
 msgid "Invalid Email address"
-msgstr ""
+msgstr "電子郵件地址無效"
 
 #: modules/profile/src/Application/UseCases/SendPasswordRecoveryUseCase.php:44
 msgid "Password can be recovered 1 time per day"
-msgstr ""
+msgstr "每天只能找回密碼 1 次"
 
 #: modules/profile/src/Application/UseCases/SendPasswordRecoveryUseCase.php:59
 msgid "Password recovery"
-msgstr ""
+msgstr "找回密碼"
 
 #: modules/profile/src/Application/UseCases/UpdateProfileUseCase.php:123
 msgid "Confirm email change"
-msgstr ""
+msgstr "確認變更電子郵件"
 
 #: modules/profile/src/Application/UseCases/UpdateProfileUseCase.php:140
 msgid "The procedure for changing the email address was started"
-msgstr ""
+msgstr "已開始變更電子郵件地址的程序"
 
 #: modules/profile/src/Application/UseCases/UploadAvatarUseCase.php:23
 #: modules/profile/src/Application/UseCases/UploadPhotoUseCase.php:23
 msgid "The weight of the file exceeds"
-msgstr ""
+msgstr "檔案大小超過"
 
 #: modules/profile/templates/account.phtml:26
 msgid "My Pages"
-msgstr ""
+msgstr "我的頁面"
 
 #: modules/profile/templates/account.phtml:33
 msgid "Statistics"
-msgstr ""
+msgstr "統計"
 
 #: modules/profile/templates/account.phtml:36
 #: modules/profile/templates/view.phtml:279
 msgid "Photo Album"
-msgstr ""
+msgstr "相簿"
 
 #: modules/profile/templates/account.phtml:45
 msgid "My Mailbox"
-msgstr ""
+msgstr "我的信箱"
 
 #: modules/profile/templates/account.phtml:49
 msgid "Received"
-msgstr ""
+msgstr "已收到"
 
 #: modules/profile/templates/account.phtml:56
 msgid "Sent"
-msgstr ""
+msgstr "已傳送"
 
 #: modules/profile/templates/account.phtml:63
 msgid "Files"
-msgstr ""
+msgstr "檔案"
 
 #: modules/profile/templates/account.phtml:68
 #: modules/profile/templates/account.phtml:72
 #: modules/profile/templates/edit.phtml:196
 #: modules/profile/templates/view.phtml:203
 msgid "Contacts"
-msgstr ""
+msgstr "聯絡人"
 
 #: modules/profile/templates/account.phtml:76
 msgid "Blocked"
-msgstr ""
+msgstr "已封鎖"
 
 #: modules/profile/templates/account.phtml:86
 msgid "System Settings"
-msgstr ""
+msgstr "系統設定"
 
 #: modules/profile/templates/activity.phtml:37
 #: modules/profile/templates/ip_history.phtml:46
 #: modules/profile/templates/karma.phtml:38
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/profile/templates/activity.phtml:53
 #: modules/profile/templates/ip_history.phtml:66
 #: modules/profile/templates/karma.phtml:82
 msgid "Total:"
-msgstr ""
+msgstr "總計："
 
 #: modules/profile/templates/ban.phtml:32
 msgid "Ban:"
-msgstr ""
+msgstr "封鎖："
 
 #: modules/profile/templates/ban.phtml:34
 msgid "Ban type"
-msgstr ""
+msgstr "封鎖類型"
 
 #: modules/profile/templates/ban.phtml:66
 msgid "Ban time"
-msgstr ""
+msgstr "封鎖時間"
 
 #: modules/profile/templates/ban.phtml:68
 msgid "Time"
-msgstr ""
+msgstr "時間"
 
 #: modules/profile/templates/ban.phtml:73
 msgid "Minutes (60 max.)"
-msgstr ""
+msgstr "分鐘（最多 60）"
 
 #: modules/profile/templates/ban.phtml:77
 msgid "Hours (24 max.)"
-msgstr ""
+msgstr "小時（最多 24）"
 
 #: modules/profile/templates/ban.phtml:82
 msgid "Days (30 max.)"
-msgstr ""
+msgstr "天（最多 30）"
 
 #: modules/profile/templates/ban.phtml:93
 msgid "Reason"
-msgstr ""
+msgstr "原因"
 
 #: modules/profile/templates/ban.phtml:99
 msgid "Apply Ban"
-msgstr ""
+msgstr "執行封鎖"
 
 #: modules/profile/templates/ban.phtml:100
 #: modules/profile/templates/ban_cancel.phtml:33
@@ -680,229 +680,229 @@ msgstr ""
 #: modules/profile/templates/password.phtml:63
 #: modules/profile/templates/settings.phtml:114
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/profile/templates/ban_history.phtml:25
 msgid "User:"
-msgstr ""
+msgstr "使用者："
 
 #: modules/profile/templates/ban_history.phtml:37
 msgid "Active"
-msgstr ""
+msgstr "生效中"
 
 #: modules/profile/templates/ban_history.phtml:46
 msgid "Blocked by:"
-msgstr ""
+msgstr "封鎖者："
 
 #: modules/profile/templates/ban_history.phtml:50
 msgid "Time:"
-msgstr ""
+msgstr "時間："
 
 #: modules/profile/templates/ban_history.phtml:54
 msgid "Remains:"
-msgstr ""
+msgstr "剩餘："
 
 #: modules/profile/templates/ban_history.phtml:73
 msgid "List is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/profile/templates/ban_history.phtml:80
 msgid "Total"
-msgstr ""
+msgstr "總計"
 
 #: modules/profile/templates/ban_history.phtml:90
 msgid "Clear history"
-msgstr ""
+msgstr "清除紀錄"
 
 #: modules/profile/templates/confirm_new_email.phtml:13
 msgid "Thanks! Your e-mail has been successfully confirmed."
-msgstr ""
+msgstr "謝謝！您的電子郵件已成功確認。"
 
 #: modules/profile/templates/confirm_new_email.phtml:15
 msgid "Error when confirming e-mail. Invalid confirmation code."
-msgstr ""
+msgstr "確認電子郵件時發生錯誤，確認碼無效。"
 
 #: modules/profile/templates/edit.phtml:52
 #: modules/profile/templates/restore_password.phtml:12
 #: modules/profile/templates/restore_password.phtml:18
 msgid "Username"
-msgstr ""
+msgstr "使用者名稱"
 
 #: modules/profile/templates/edit.phtml:57
 #: modules/profile/templates/edit.phtml:64
 #: modules/profile/templates/edit.phtml:75
 msgid "Nickname"
-msgstr ""
+msgstr "暱稱"
 
 #: modules/profile/templates/edit.phtml:71
 msgid "Min.2, Max. 20"
-msgstr ""
+msgstr "最少 2 個，最多 20 個字元"
 
 #: modules/profile/templates/edit.phtml:79
 #: modules/profile/templates/edit.phtml:85
 #: modules/profile/templates/view.phtml:167
 msgid "Status"
-msgstr ""
+msgstr "狀態"
 
 #: modules/profile/templates/edit.phtml:91
 msgid "Max. 50"
-msgstr ""
+msgstr "最多 50 個字元"
 
 #: modules/profile/templates/edit.phtml:95
 msgid "Avatar"
-msgstr ""
+msgstr "頭像"
 
 #: modules/profile/templates/edit.phtml:103
 #: modules/profile/templates/edit.phtml:126
 msgid "Upload"
-msgstr ""
+msgstr "上傳"
 
 #: modules/profile/templates/edit.phtml:105
 msgid "Select in Catalog"
-msgstr ""
+msgstr "從目錄中選擇"
 
 #: modules/profile/templates/edit.phtml:115
 #: modules/profile/templates/edit.phtml:119
 #: modules/profile/templates/view.phtml:159
 msgid "Photo"
-msgstr ""
+msgstr "照片"
 
 #: modules/profile/templates/edit.phtml:133
 msgid "Personal info"
-msgstr ""
+msgstr "個人資訊"
 
 #: modules/profile/templates/edit.phtml:136
 #: modules/profile/templates/edit.phtml:142
 msgid "Your name"
-msgstr ""
+msgstr "您的名字"
 
 #: modules/profile/templates/edit.phtml:150
 msgid "Date of birth (d.m.y)"
-msgstr ""
+msgstr "出生日期（日.月.年）"
 
 #: modules/profile/templates/edit.phtml:153
 msgid "Day"
-msgstr ""
+msgstr "日"
 
 #: modules/profile/templates/edit.phtml:161
 msgid "Month"
-msgstr ""
+msgstr "月"
 
 #: modules/profile/templates/edit.phtml:169
 msgid "Year"
-msgstr ""
+msgstr "年"
 
 #: modules/profile/templates/edit.phtml:179
 #: modules/profile/templates/edit.phtml:185
 #: modules/profile/templates/view.phtml:191
 msgid "City, Country"
-msgstr ""
+msgstr "城市、國家"
 
 #: modules/profile/templates/edit.phtml:192
 msgid "About myself"
-msgstr ""
+msgstr "關於我"
 
 #: modules/profile/templates/edit.phtml:198
 #: modules/profile/templates/edit.phtml:204
 #: modules/profile/templates/view.phtml:206
 msgid "Phone number"
-msgstr ""
+msgstr "電話號碼"
 
 #: modules/profile/templates/edit.phtml:211
 #: modules/profile/templates/edit.phtml:217
 #: modules/profile/templates/view.phtml:212
 msgid "E-mail"
-msgstr ""
+msgstr "電子郵件"
 
 #: modules/profile/templates/edit.phtml:224
 msgid "The new email address is:"
-msgstr ""
+msgstr "新的電子郵件地址是："
 
 #: modules/profile/templates/edit.phtml:225
 msgid "Please check your email and confirm it."
-msgstr ""
+msgstr "請查看您的電子郵件並進行確認。"
 
 #: modules/profile/templates/edit.phtml:232
 msgid "Show in Profile"
-msgstr ""
+msgstr "在個人檔案中顯示"
 
 #: modules/profile/templates/edit.phtml:234
 msgid "Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account."
-msgstr ""
+msgstr "警告！請正確填寫電子郵件，您的密碼將寄送至此帳號登記的電子郵件地址。"
 
 #: modules/profile/templates/edit.phtml:237
 #: modules/profile/templates/edit.phtml:243
 #: modules/profile/templates/view.phtml:221
 msgid "Skype"
-msgstr ""
+msgstr "Skype"
 
 #: modules/profile/templates/edit.phtml:251
 #: modules/profile/templates/edit.phtml:257
 #: modules/profile/templates/view.phtml:227
 msgid "Site"
-msgstr ""
+msgstr "網站"
 
 #: modules/profile/templates/edit.phtml:265
 msgid "Administrative Functions"
-msgstr ""
+msgstr "管理功能"
 
 #: modules/profile/templates/edit.phtml:268
 msgid "Admin notes"
-msgstr ""
+msgstr "管理員備註"
 
 #: modules/profile/templates/edit.phtml:275
 msgid "Prohibit Karma"
-msgstr ""
+msgstr "禁止聲望"
 
 #: modules/profile/templates/edit.phtml:280
 msgid "Reset User options to default"
-msgstr ""
+msgstr "將使用者選項重設為預設值"
 
 #: modules/profile/templates/edit.phtml:284
 msgid "Select gender"
-msgstr ""
+msgstr "選擇性別"
 
 #: modules/profile/templates/edit.phtml:287
 #: modules/profile/templates/view.phtml:181
 msgid "Man"
-msgstr ""
+msgstr "男"
 
 #: modules/profile/templates/edit.phtml:291
 #: modules/profile/templates/view.phtml:183
 msgid "Woman"
-msgstr ""
+msgstr "女"
 
 #: modules/profile/templates/edit.phtml:295
 msgid "Position on the Site"
-msgstr ""
+msgstr "在網站上的職位"
 
 #: modules/profile/templates/edit.phtml:298
 msgid "User"
-msgstr ""
+msgstr "使用者"
 
 #: modules/profile/templates/edit.phtml:302
 msgid "Forum Moderator"
-msgstr ""
+msgstr "論壇版主"
 
 #: modules/profile/templates/edit.phtml:306
 msgid "Download Moderator"
-msgstr ""
+msgstr "下載區版主"
 
 #: modules/profile/templates/edit.phtml:310
 msgid "Library Moderator"
-msgstr ""
+msgstr "圖書館版主"
 
 #: modules/profile/templates/edit.phtml:314
 msgid "Super Moderator"
-msgstr ""
+msgstr "超級版主"
 
 #: modules/profile/templates/edit.phtml:320
 msgid "Administrator"
-msgstr ""
+msgstr "管理員"
 
 #: modules/profile/templates/edit.phtml:324
 msgid "Supervisor"
-msgstr ""
+msgstr "監督者"
 
 #: modules/profile/templates/edit.phtml:332
 #: modules/profile/templates/forum_settings.phtml:73
@@ -911,285 +911,285 @@ msgstr ""
 #: modules/profile/templates/password.phtml:62
 #: modules/profile/templates/settings.phtml:113
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/profile/templates/forum_settings.phtml:42
 msgid "Basic settings"
-msgstr ""
+msgstr "基本設定"
 
 #: modules/profile/templates/forum_settings.phtml:46
 msgid "Inverse sorting"
-msgstr ""
+msgstr "反向排序"
 
 #: modules/profile/templates/forum_settings.phtml:50
 msgid "Use the form of a quick answer"
-msgstr ""
+msgstr "使用快速回覆表單"
 
 #: modules/profile/templates/forum_settings.phtml:54
 msgid "Preview of messages"
-msgstr ""
+msgstr "訊息預覽"
 
 #: modules/profile/templates/forum_settings.phtml:57
 msgid "Attach first post"
-msgstr ""
+msgstr "附上第一篇文章"
 
 #: modules/profile/templates/forum_settings.phtml:61
 msgid "Always"
-msgstr ""
+msgstr "永遠"
 
 #: modules/profile/templates/forum_settings.phtml:65
 msgid "In unread topics"
-msgstr ""
+msgstr "在未讀主題中"
 
 #: modules/profile/templates/forum_settings.phtml:69
 msgid "Never"
-msgstr ""
+msgstr "從不"
 
 #: modules/profile/templates/forum_settings.phtml:75
 #: modules/profile/templates/settings.phtml:117
 msgid "Reset Settings"
-msgstr ""
+msgstr "重設設定"
 
 #: modules/profile/templates/images.phtml:51
 msgid "Choose file"
-msgstr ""
+msgstr "選擇檔案"
 
 #: modules/profile/templates/images.phtml:54
 #, php-format
 msgid "Allowed image formats: JPG, PNG, GIF. File size should not exceed %d kb.<br>The new image will replace old (if was)."
-msgstr ""
+msgstr "允許的圖片格式：JPG、PNG、GIF。檔案大小不得超過 %d KB。<br>新圖片將取代舊圖片（如果有）。"
 
 #: modules/profile/templates/ip_history.phtml:38
 msgid "IP address"
-msgstr ""
+msgstr "IP 位址"
 
 #: modules/profile/templates/ip_history.phtml:39
 msgid "Date"
-msgstr ""
+msgstr "日期"
 
 #: modules/profile/templates/karma.phtml:71
 msgid "Reset Karma"
-msgstr ""
+msgstr "重設聲望"
 
 #: modules/profile/templates/karma_vote.phtml:38
 msgid "Type of vote"
-msgstr ""
+msgstr "投票類型"
 
 #: modules/profile/templates/karma_vote.phtml:49
 msgid "Votes quantity"
-msgstr ""
+msgstr "投票數量"
 
 #: modules/profile/templates/karma_vote.phtml:58
 msgid "Comment"
-msgstr ""
+msgstr "評論"
 
 #: modules/profile/templates/karma_vote.phtml:60
 msgid "Min. 2, Max. 500 characters"
-msgstr ""
+msgstr "最少 2 個，最多 500 個字元"
 
 #: modules/profile/templates/karma_vote.phtml:65
 #: modules/profile/templates/view.phtml:148
 msgid "Vote"
-msgstr ""
+msgstr "投票"
 
 #: modules/profile/templates/mail_settings.phtml:44
 msgid "Who can write you?"
-msgstr ""
+msgstr "誰可以傳訊息給您？"
 
 #: modules/profile/templates/mail_settings.phtml:48
 msgid "All can write"
-msgstr ""
+msgstr "所有人都可以"
 
 #: modules/profile/templates/mail_settings.phtml:52
 msgid "Only my contacts"
-msgstr ""
+msgstr "僅限我的聯絡人"
 
 #: modules/profile/templates/message_row.phtml:29
 msgid "To message"
-msgstr ""
+msgstr "前往訊息"
 
 #: modules/profile/templates/password.phtml:30
 #: modules/profile/templates/password.phtml:36
 msgid "Enter old password"
-msgstr ""
+msgstr "請輸入舊密碼"
 
 #: modules/profile/templates/password.phtml:42
 #: modules/profile/templates/password.phtml:48
 msgid "Enter new password"
-msgstr ""
+msgstr "請輸入新密碼"
 
 #: modules/profile/templates/password.phtml:52
 #: modules/profile/templates/password.phtml:58
 msgid "Repeat password"
-msgstr ""
+msgstr "再次輸入密碼"
 
 #: modules/profile/templates/restore_password.phtml:22
 #: modules/profile/templates/restore_password.phtml:28
 msgid "Your E-mail"
-msgstr ""
+msgstr "您的電子郵件"
 
 #: modules/profile/templates/restore_password.phtml:31
 #: modules/profile/templates/restore_password.phtml:40
 msgid "Verification code"
-msgstr ""
+msgstr "驗證碼"
 
 #: modules/profile/templates/restore_password.phtml:33
 msgid "Enter verification code"
-msgstr ""
+msgstr "請輸入驗證碼"
 
 #: modules/profile/templates/restore_password.phtml:46
 msgid "Password will be send to E-mail address specified in your profile.<br />WARNING !! If E-mail address has not been specified in your profile, you will not be able to recover your password."
-msgstr ""
+msgstr "密碼將寄送至您個人檔案中填寫的電子郵件地址。<br />警告！！如果您的個人檔案中沒有填寫電子郵件地址，將無法找回密碼。"
 
 #: modules/profile/templates/restore_password_set.phtml:17
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
-msgstr ""
+msgstr "系統將產生新密碼，並寄送至您個人檔案中填寫的電子郵件地址。"
 
 #: modules/profile/templates/settings.phtml:45
 msgid "Time settings"
-msgstr ""
+msgstr "時間設定"
 
 #: modules/profile/templates/settings.phtml:47
 #: modules/profile/templates/settings.phtml:55
 msgid "Shift of time"
-msgstr ""
+msgstr "時差"
 
 #: modules/profile/templates/settings.phtml:58
 msgid "System time"
-msgstr ""
+msgstr "系統時間"
 
 #: modules/profile/templates/settings.phtml:62
 msgid "System Functions"
-msgstr ""
+msgstr "系統功能"
 
 #: modules/profile/templates/settings.phtml:65
 msgid "Direct URL"
-msgstr ""
+msgstr "直接網址"
 
 #: modules/profile/templates/settings.phtml:69
 msgid "Youtube Player"
-msgstr ""
+msgstr "YouTube 播放器"
 
 #: modules/profile/templates/settings.phtml:72
 msgid "Text entering"
-msgstr ""
+msgstr "文字輸入"
 
 #: modules/profile/templates/settings.phtml:74
 #: modules/profile/templates/settings.phtml:81
 msgid "Height of field"
-msgstr ""
+msgstr "欄位高度"
 
 #: modules/profile/templates/settings.phtml:85
 msgid "Appearance"
-msgstr ""
+msgstr "外觀"
 
 #: modules/profile/templates/settings.phtml:87
 #: modules/profile/templates/settings.phtml:94
 msgid "Size of Lists"
-msgstr ""
+msgstr "列表大小"
 
 #: modules/profile/templates/settings.phtml:99
 #: modules/profile/templates/settings.phtml:101
 msgid "Select Language"
-msgstr ""
+msgstr "選擇語言"
 
 #: modules/profile/templates/settings.phtml:106
 msgid "Site Default"
-msgstr ""
+msgstr "網站預設"
 
 #: modules/profile/templates/statistics.phtml:35
 msgid "Registration confirmed"
-msgstr ""
+msgstr "註冊已確認"
 
 #: modules/profile/templates/statistics.phtml:37
 msgid "Free registration"
-msgstr ""
+msgstr "免費註冊"
 
 #: modules/profile/templates/statistics.phtml:42
 msgid "Registered"
-msgstr ""
+msgstr "註冊時間"
 
 #: modules/profile/templates/statistics.phtml:46
 #: modules/profile/templates/view.phtml:46
 #: modules/profile/templates/view.phtml:71
 msgid "Last visit"
-msgstr ""
+msgstr "最後造訪"
 
 #: modules/profile/templates/view.phtml:46
 msgid "Online"
-msgstr ""
+msgstr "線上"
 
 #: modules/profile/templates/view.phtml:58
 msgid "User is banned"
-msgstr ""
+msgstr "使用者已被封鎖"
 
 #: modules/profile/templates/view.phtml:61
 msgid "Reason:"
-msgstr ""
+msgstr "原因："
 
 #: modules/profile/templates/view.phtml:67
 msgid "Violations"
-msgstr ""
+msgstr "違規紀錄"
 
 #: modules/profile/templates/view.phtml:76
 msgid "User Agent"
-msgstr ""
+msgstr "使用者代理"
 
 #: modules/profile/templates/view.phtml:78
 msgid "Ip"
-msgstr ""
+msgstr "IP"
 
 #: modules/profile/templates/view.phtml:79
 #: modules/profile/templates/view.phtml:82
 msgid "Whois"
-msgstr ""
+msgstr "Whois"
 
 #: modules/profile/templates/view.phtml:97
 msgid "Write"
-msgstr ""
+msgstr "發訊息"
 
 #: modules/profile/templates/view.phtml:100
 msgid "Block"
-msgstr ""
+msgstr "封鎖"
 
 #: modules/profile/templates/view.phtml:102
 msgid "Unblock"
-msgstr ""
+msgstr "解除封鎖"
 
 #: modules/profile/templates/view.phtml:106
 msgid "Actions"
-msgstr ""
+msgstr "操作"
 
 #: modules/profile/templates/view.phtml:115
 msgid "Edit profile"
-msgstr ""
+msgstr "編輯個人檔案"
 
 #: modules/profile/templates/view.phtml:128
 msgid "vote"
 msgid_plural "votes"
-msgstr[0] ""
+msgstr[0] "票"
 
 #: modules/profile/templates/view.phtml:156
 msgid "Information"
-msgstr ""
+msgstr "資訊"
 
 #: modules/profile/templates/view.phtml:173
 msgid "Birthday"
-msgstr ""
+msgstr "生日"
 
 #: modules/profile/templates/view.phtml:178
 msgid "Gender"
-msgstr ""
+msgstr "性別"
 
 #: modules/profile/templates/view.phtml:185
 msgid "Not specified"
-msgstr ""
+msgstr "未指定"
 
 #: modules/profile/templates/view.phtml:215
 msgid "hidden"
-msgstr ""
+msgstr "隱藏"
 
 #: modules/profile/templates/view.phtml:238
 msgid "Admin Notes"
-msgstr ""
+msgstr "管理員備註"
 

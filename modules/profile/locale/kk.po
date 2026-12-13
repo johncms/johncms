@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: kk\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/profile/locale/profile.pot\n"
+"X-Crowdin-File: /9.x/modules/profile/locale/profile.pot\n"
 "X-Crowdin-File-ID: 498\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kazakh\n"
 "Language: kk_KZ\n"
-"PO-Revision-Date: 2026-07-12 12:40\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/profile/src/Application/Controllers/AccountController.php:27
 #: modules/profile/src/Application/Controllers/SettingsController.php:159
@@ -44,7 +44,7 @@ msgstr "Пікірлер"
 #: modules/profile/src/Application/Controllers/AvatarController.php:52
 #: modules/profile/src/Application/Controllers/PhotoController.php:52
 msgid "An error occurred"
-msgstr ""
+msgstr "Қате пайда болды"
 
 #: modules/profile/src/Application/Controllers/AvatarController.php:59
 #: modules/profile/src/Application/Controllers/AvatarController.php:71
@@ -639,7 +639,7 @@ msgstr "Тыйым салу"
 
 #: modules/profile/templates/ban.phtml:34
 msgid "Ban type"
-msgstr ""
+msgstr "Тыйым салу түрі"
 
 #: modules/profile/templates/ban.phtml:66
 msgid "Ban time"
@@ -1129,7 +1129,7 @@ msgstr "Себеп:"
 
 #: modules/profile/templates/view.phtml:67
 msgid "Violations"
-msgstr ""
+msgstr "Ереже бұзушылықтар"
 
 #: modules/profile/templates/view.phtml:76
 msgid "User Agent"

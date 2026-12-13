@@ -1,0 +1,223 @@
+msgid ""
+msgstr ""
+"X-Domain: contacts\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: johncms\n"
+"X-Crowdin-Project-ID: 383801\n"
+"X-Crowdin-Language: zh-TW\n"
+"X-Crowdin-File: /9.x/modules/contacts/locale/contacts.pot\n"
+"X-Crowdin-File-ID: 523\n"
+"Project-Id-Version: johncms\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Chinese Traditional\n"
+"Language: zh_TW\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:45
+msgid "Record deleted"
+msgstr "紀錄已刪除"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:50
+msgid "Delete message"
+msgstr "刪除訊息"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:51
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:45
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:45
+#: modules/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:137
+#: modules/contacts/src/Application/Controllers/ContactsController.php:48
+msgid "Contacts"
+msgstr "聯絡我們"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:52
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:44
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:46
+#: modules/contacts/templates/admin/settings.phtml:45
+msgid "Contact messages"
+msgstr "聯絡訊息"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:40
+msgid "The message is marked as processed"
+msgstr "訊息已標記為已處理"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:44
+#, php-format
+msgid "Message from %s"
+msgstr "來自 %s 的訊息"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:43
+#: modules/contacts/templates/index.phtml:161
+msgid "Wrong data"
+msgstr "資料錯誤"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:49
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "錯誤：無法寫入檔案 `system.local.php`"
+
+#: modules/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:52
+msgid "Changes saved successfully"
+msgstr "變更已成功儲存"
+
+#: modules/contacts/src/Application/Controllers/ContactsController.php:69
+msgid "You must accept the consent to continue"
+msgstr "您必須同意才能繼續"
+
+#: modules/contacts/src/Application/Controllers/ContactsController.php:106
+msgid "Your message has been sent. We will reply as soon as possible."
+msgstr "您的訊息已送出，我們會盡快回覆。"
+
+#: modules/contacts/src/Application/UseCases/SubmitContactMessageUseCase.php:67
+msgid "New message from the contact form"
+msgstr "聯絡表單的新訊息"
+
+#: modules/contacts/templates/admin/messages/delete.phtml:15
+msgid "Are you sure you want to delete this message?"
+msgstr "確定要刪除此訊息嗎？"
+
+#: modules/contacts/templates/admin/messages/delete.phtml:22
+#: modules/contacts/templates/admin/messages/index.phtml:71
+#: modules/contacts/templates/admin/messages/view.phtml:73
+msgid "Delete"
+msgstr "刪除"
+
+#: modules/contacts/templates/admin/messages/delete.phtml:23
+msgid "Cancel"
+msgstr "取消"
+
+#: modules/contacts/templates/admin/messages/index.phtml:16
+msgid "All"
+msgstr "全部"
+
+#: modules/contacts/templates/admin/messages/index.phtml:17
+#: modules/contacts/templates/admin/messages/index.phtml:65
+#: modules/contacts/templates/admin/messages/view.phtml:45
+msgid "New"
+msgstr "新訊息"
+
+#: modules/contacts/templates/admin/messages/index.phtml:18
+#: modules/contacts/templates/admin/messages/index.phtml:67
+#: modules/contacts/templates/admin/messages/view.phtml:40
+msgid "Processed"
+msgstr "已處理"
+
+#: modules/contacts/templates/admin/messages/index.phtml:39
+msgid "The list is empty"
+msgstr "列表是空的"
+
+#: modules/contacts/templates/admin/messages/index.phtml:45
+#: modules/contacts/templates/admin/messages/view.phtml:26
+msgid "Date"
+msgstr "日期"
+
+#: modules/contacts/templates/admin/messages/index.phtml:46
+#: modules/contacts/templates/admin/messages/view.phtml:29
+msgid "Sender"
+msgstr "寄件人"
+
+#: modules/contacts/templates/admin/messages/index.phtml:47
+#: modules/contacts/templates/admin/messages/view.phtml:57
+#: modules/contacts/templates/index.phtml:103
+msgid "Message"
+msgstr "訊息"
+
+#: modules/contacts/templates/admin/messages/index.phtml:48
+#: modules/contacts/templates/admin/messages/view.phtml:37
+msgid "Status"
+msgstr "狀態"
+
+#: modules/contacts/templates/admin/messages/view.phtml:32
+#: modules/contacts/templates/index.phtml:33
+msgid "E-mail"
+msgstr "電子郵件"
+
+#: modules/contacts/templates/admin/messages/view.phtml:49
+msgid "IP address"
+msgstr "IP 位址"
+
+#: modules/contacts/templates/admin/messages/view.phtml:64
+msgid "Back"
+msgstr "返回"
+
+#: modules/contacts/templates/admin/messages/view.phtml:69
+msgid "Mark as processed"
+msgstr "標記為已處理"
+
+#: modules/contacts/templates/admin/settings.phtml:20
+#: modules/contacts/templates/index.phtml:47
+msgid "Address"
+msgstr "地址"
+
+#: modules/contacts/templates/admin/settings.phtml:25
+#: modules/contacts/templates/index.phtml:52
+msgid "Working hours"
+msgstr "營業時間"
+
+#: modules/contacts/templates/admin/settings.phtml:30
+msgid "Text above the contact information"
+msgstr "聯絡資訊上方的文字"
+
+#: modules/contacts/templates/admin/settings.phtml:58
+msgid "Enable feedback form"
+msgstr "啟用意見回饋表單"
+
+#: modules/contacts/templates/admin/settings.phtml:62
+msgid "E-mail for notifications"
+msgstr "接收通知的電子郵件"
+
+#: modules/contacts/templates/admin/settings.phtml:63
+msgid "Leave empty to use the site e-mail from the system settings."
+msgstr "留空將使用系統設定中的網站電子郵件。"
+
+#: modules/contacts/templates/admin/settings.phtml:72
+msgid "Public e-mail"
+msgstr "公開的電子郵件"
+
+#: modules/contacts/templates/admin/settings.phtml:81
+#: modules/contacts/templates/index.phtml:40
+msgid "Phone"
+msgstr "電話"
+
+#: modules/contacts/templates/admin/settings.phtml:90
+msgid "Social networks and messengers"
+msgstr "社群網路與通訊軟體"
+
+#: modules/contacts/templates/admin/settings.phtml:91
+msgid "One link per line in the format: Title|https://example.com"
+msgstr "每行一個連結，格式為：標題|https://example.com"
+
+#: modules/contacts/templates/admin/settings.phtml:125
+msgid "Save"
+msgstr "儲存"
+
+#: modules/contacts/templates/index.phtml:57
+msgid "We are on the web"
+msgstr "我們的社群"
+
+#: modules/contacts/templates/index.phtml:70
+msgid "Feedback form"
+msgstr "意見回饋表單"
+
+#: modules/contacts/templates/index.phtml:76
+msgid "Your name"
+msgstr "您的名字"
+
+#: modules/contacts/templates/index.phtml:90
+msgid "E-mail for reply"
+msgstr "回覆用的電子郵件"
+
+#: modules/contacts/templates/index.phtml:115
+msgid "Leave this field empty"
+msgstr "請將此欄位留空"
+
+#: modules/contacts/templates/index.phtml:120
+msgid "Verification code"
+msgstr "驗證碼"
+
+#: modules/contacts/templates/index.phtml:122
+msgid "Enter verification code"
+msgstr "請輸入驗證碼"
+
+#: modules/contacts/templates/index.phtml:164
+msgid "Send"
+msgstr "傳送"
+

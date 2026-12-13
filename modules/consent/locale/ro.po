@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Romanian\n"
 "Language: ro_RO\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:45
 msgid "Record deleted"
@@ -49,7 +49,7 @@ msgstr ""
 
 #: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:38
 msgid "Wrong data"
-msgstr ""
+msgstr "Date gresite"
 
 #: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:44
 msgid "ERROR: Can not write file `system.local.php`"
@@ -95,7 +95,7 @@ msgstr ""
 #: modules/consent/templates/admin/cookie-banner.phtml:71
 #: modules/consent/templates/admin/form.phtml:101
 msgid "Save"
-msgstr ""
+msgstr "Salveaza"
 
 #: modules/consent/templates/admin/delete.phtml:15
 msgid "Are you sure you want to delete this consent?"
@@ -104,12 +104,12 @@ msgstr ""
 #: modules/consent/templates/admin/delete.phtml:23
 #: modules/consent/templates/admin/list.phtml:63
 msgid "Delete"
-msgstr ""
+msgstr "Sterge"
 
 #: modules/consent/templates/admin/delete.phtml:24
 #: modules/consent/templates/admin/form.phtml:102
 msgid "Cancel"
-msgstr ""
+msgstr "Anuleaza"
 
 #: modules/consent/templates/admin/form.phtml:24
 #: modules/consent/templates/admin/list.phtml:31
@@ -128,7 +128,7 @@ msgstr ""
 #: modules/consent/templates/admin/form.phtml:59
 #: modules/consent/templates/admin/list.phtml:33
 msgid "Title"
-msgstr ""
+msgstr "Titlu"
 
 #: modules/consent/templates/admin/form.phtml:71
 msgid "Text"
@@ -141,12 +141,12 @@ msgstr ""
 #: modules/consent/templates/admin/form.phtml:98
 #: modules/consent/templates/admin/list.phtml:36
 msgid "Active"
-msgstr ""
+msgstr "Activ"
 
 #: modules/consent/templates/admin/list.phtml:25
 #: modules/consent/templates/admin/log.phtml:14
 msgid "The list is empty"
-msgstr ""
+msgstr "Lista este goala"
 
 #: modules/consent/templates/admin/list.phtml:35
 msgid "Required"
@@ -155,34 +155,34 @@ msgstr ""
 #: modules/consent/templates/admin/list.phtml:49
 #: modules/consent/templates/admin/list.phtml:56
 msgid "Yes"
-msgstr ""
+msgstr "Da"
 
 #: modules/consent/templates/admin/list.phtml:51
 #: modules/consent/templates/admin/list.phtml:58
 msgid "No"
-msgstr ""
+msgstr "Nu"
 
 #: modules/consent/templates/admin/list.phtml:62
 msgid "Edit"
-msgstr ""
+msgstr "Editeaza"
 
 #: modules/consent/templates/admin/log.phtml:21
 msgid "User"
-msgstr ""
+msgstr "Utilizator"
 
 #: modules/consent/templates/admin/log.phtml:24
 msgid "IP address"
-msgstr ""
+msgstr "Adresa IP"
 
 #: modules/consent/templates/admin/log.phtml:25
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #: modules/consent/templates/admin/log.phtml:36
 msgid "Guest"
-msgstr ""
+msgstr "Oaspete"
 
 #: modules/consent/templates/admin/log.phtml:54
 msgid "Back"
-msgstr ""
+msgstr "Inapoi"
 

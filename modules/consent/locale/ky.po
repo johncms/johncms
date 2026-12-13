@@ -11,15 +11,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:45
-#, fuzzy
 msgid "Record deleted"
 msgstr "Жазуу өчүрүлдү"
 
 #: modules/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:50
-#, fuzzy
 msgid "Delete consent"
 msgstr "Макулдукту өчүрүү"
 
@@ -27,30 +25,25 @@ msgstr "Макулдукту өчүрүү"
 #: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:107
 #: modules/consent/src/Application/Controllers/Admin/ConsentListController.php:32
 #: modules/consent/src/Application/Controllers/Admin/ConsentLogController.php:33
-#, fuzzy
 msgid "Consents"
 msgstr "Макулдуктар"
 
 #: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:97
 #: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:47
-#, fuzzy
 msgid "Changes saved successfully"
 msgstr "Өзгөрүүлөр ийгиликтүү сакталды"
 
 #: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:105
-#, fuzzy
 msgid "Edit consent"
 msgstr "Макулдукту оңдоо"
 
 #: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:105
 #: modules/consent/templates/admin/list.phtml:20
-#, fuzzy
 msgid "Add consent"
 msgstr "Макулдук кошуу"
 
 #: modules/consent/src/Application/Controllers/Admin/ConsentLogController.php:32
 #: modules/consent/templates/admin/list.phtml:21
-#, fuzzy
 msgid "Consent log"
 msgstr "Макулдуктардын журналы"
 
@@ -59,38 +52,31 @@ msgid "Wrong data"
 msgstr "Туура эмес маалымат"
 
 #: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:44
-#, fuzzy
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "КАТА: `system.local.php` файлын жазуу мүмкүн эмес"
 
 #: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:82
-#, fuzzy
 msgid "Cookie banner"
 msgstr "Куки-баннер"
 
 #: modules/consent/src/Application/Controllers/ConsentViewController.php:32
 #: modules/consent/templates/admin/log.phtml:22
-#, fuzzy
 msgid "Consent"
 msgstr "Макулдук"
 
 #: modules/consent/src/Application/Controllers/ConsentViewController.php:34
-#, fuzzy
 msgid "The requested page was not found"
 msgstr "Суралган бет табылган жок"
 
 #: modules/consent/templates/admin/cookie-banner.phtml:31
-#, fuzzy
 msgid "Enable banner"
 msgstr "Баннерди күйгүзүү"
 
 #: modules/consent/templates/admin/cookie-banner.phtml:35
-#, fuzzy
 msgid "Banner text"
 msgstr "Баннердин тексти"
 
 #: modules/consent/templates/admin/cookie-banner.phtml:36
-#, fuzzy
 msgid "Leave empty to use the default text with a link to the Privacy Policy."
 msgstr "Купуялык саясатына шилтемеси бар демейки текстти колдонуу үчүн бош калтырыңыз."
 
@@ -99,12 +85,10 @@ msgstr "Купуялык саясатына шилтемеси бар демей
 #: modules/consent/templates/admin/form.phtml:80
 #: modules/consent/templates/admin/list.phtml:34
 #: modules/consent/templates/admin/log.phtml:23
-#, fuzzy
 msgid "Version"
 msgstr "Версия"
 
 #: modules/consent/templates/admin/cookie-banner.phtml:62
-#, fuzzy
 msgid "Increase the version to show the banner again to everyone."
 msgstr "Баннерди баарына кайра көрсөтүү үчүн версияны жогорулатыңыз."
 
@@ -114,7 +98,6 @@ msgid "Save"
 msgstr "Сактоо"
 
 #: modules/consent/templates/admin/delete.phtml:15
-#, fuzzy
 msgid "Are you sure you want to delete this consent?"
 msgstr "Бул макулдукту өчүрүүнү чын эле каалайсызбы?"
 
@@ -130,18 +113,15 @@ msgstr "Токтотуу"
 
 #: modules/consent/templates/admin/form.phtml:24
 #: modules/consent/templates/admin/list.phtml:31
-#, fuzzy
 msgid "Context"
 msgstr "Контекст"
 
 #: modules/consent/templates/admin/form.phtml:39
-#, fuzzy
 msgid "Where the consent is shown, e.g. register, feedback, newsletter."
 msgstr "Макулдук кайда көрсөтүлөт, мисалы: register, feedback, newsletter."
 
 #: modules/consent/templates/admin/form.phtml:43
 #: modules/consent/templates/admin/list.phtml:32
-#, fuzzy
 msgid "Language"
 msgstr "Тил"
 
@@ -155,7 +135,6 @@ msgid "Text"
 msgstr "Текст"
 
 #: modules/consent/templates/admin/form.phtml:93
-#, fuzzy
 msgid "Required (blocks the form without the checkbox)"
 msgstr "Милдеттүү (белги коюлмайынча форманы бөгөттөйт)"
 
@@ -170,7 +149,6 @@ msgid "The list is empty"
 msgstr "Тизмеси бош"
 
 #: modules/consent/templates/admin/list.phtml:35
-#, fuzzy
 msgid "Required"
 msgstr "Милдеттүү"
 

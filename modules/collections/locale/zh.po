@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:48
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:360
@@ -19,25 +19,25 @@ msgstr ""
 #: modules/collections/templates/admin/index.phtml:44
 #: modules/collections/templates/admin/items/form.phtml:100
 msgid "Fields"
-msgstr ""
+msgstr "欄位"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:111
 msgid "A field with this code already exists"
-msgstr ""
+msgstr "已存在使用此代碼的欄位"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:114
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:138
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:153
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:107
 msgid "Changes saved"
-msgstr ""
+msgstr "變更已儲存"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:114
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:138
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:153
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:107
 msgid "Created successfully"
-msgstr ""
+msgstr "已成功建立"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:131
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:155
@@ -49,89 +49,89 @@ msgstr ""
 #: modules/collections/templates/admin/items/index.phtml:47
 #: modules/collections/templates/admin/sections/index.phtml:60
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
 msgid "Are you sure you want to delete the field?"
-msgstr ""
+msgstr "確定要刪除此欄位嗎？"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:151
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:175
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:194
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:135
 msgid "Deleted successfully"
-msgstr ""
+msgstr "已成功刪除"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:196
 msgid "Edit field"
-msgstr ""
+msgstr "編輯欄位"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:196
 #: modules/collections/templates/admin/fields/index.phtml:22
 msgid "New field"
-msgstr ""
+msgstr "新欄位"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:279
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:374
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:348
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:254
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "必填欄位尚未填寫"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:283
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:378
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:352
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:258
 msgid "The code may contain only lowercase latin letters, digits, hyphen and underscore"
-msgstr ""
+msgstr "代碼只能包含小寫拉丁字母、數字、連字號和底線"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:287
 msgid "Unknown field type"
-msgstr ""
+msgstr "未知的欄位類型"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:309
 msgid "String"
-msgstr ""
+msgstr "字串"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:310
 msgid "Text"
-msgstr ""
+msgstr "文字"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:311
 msgid "HTML"
-msgstr ""
+msgstr "HTML"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:312
 msgid "Integer"
-msgstr ""
+msgstr "整數"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:313
 msgid "Number (fractional)"
-msgstr ""
+msgstr "數字（小數）"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:314
 msgid "Boolean"
-msgstr ""
+msgstr "布林值"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:315
 msgid "Date"
-msgstr ""
+msgstr "日期"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:316
 msgid "Date and time"
-msgstr ""
+msgstr "日期和時間"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:317
 msgid "File"
-msgstr ""
+msgstr "檔案"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:318
 msgid "Select"
-msgstr ""
+msgstr "下拉選單"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:319
 msgid "Relation"
-msgstr ""
+msgstr "關聯"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:330
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:348
@@ -147,7 +147,7 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:164
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:278
 msgid "Collections"
-msgstr ""
+msgstr "收藏"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:353
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:365
@@ -160,7 +160,7 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:88
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:115
 msgid "Wrong data"
-msgstr ""
+msgstr "資料錯誤"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:69
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:472
@@ -168,24 +168,24 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:494
 #: modules/collections/templates/admin/index.phtml:43
 msgid "Items"
-msgstr ""
+msgstr "項目"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:134
 msgid "An item with this code already exists"
-msgstr ""
+msgstr "已存在使用此代碼的項目"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:160
 msgid "Are you sure you want to delete the item?"
-msgstr ""
+msgstr "確定要刪除此項目嗎？"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:218
 msgid "Edit item"
-msgstr ""
+msgstr "編輯項目"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:218
 #: modules/collections/templates/admin/items/index.phtml:23
 msgid "New item"
-msgstr ""
+msgstr "新項目"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:67
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:405
@@ -193,85 +193,85 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:427
 #: modules/collections/templates/admin/index.phtml:46
 msgid "Sections"
-msgstr ""
+msgstr "版區"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:150
 msgid "A section with this code already exists"
-msgstr ""
+msgstr "已存在使用此代碼的版區"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:175
 msgid "Are you sure you want to delete the section?"
-msgstr ""
+msgstr "確定要刪除此版區嗎？"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:176
 msgid "Nested sections will be deleted too."
-msgstr ""
+msgstr "巢狀版區也會一併刪除。"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:264
 msgid "Edit section"
-msgstr ""
+msgstr "編輯版區"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:264
 #: modules/collections/templates/admin/sections/index.phtml:32
 msgid "New section"
-msgstr ""
+msgstr "新版區"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:102
 msgid "A collection with this code already exists"
-msgstr ""
+msgstr "已存在使用此代碼的收藏"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:104
 msgid "This code is reserved and cannot be used"
-msgstr ""
+msgstr "此代碼為保留字，無法使用"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:124
 msgid "Are you sure you want to delete the collection?"
-msgstr ""
+msgstr "確定要刪除此收藏嗎？"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:163
 msgid "Edit collection"
-msgstr ""
+msgstr "編輯收藏"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:163
 #: modules/collections/templates/admin/index.phtml:20
 msgid "New collection"
-msgstr ""
+msgstr "新收藏"
 
 #: modules/collections/src/Install/Installer.php:40
 msgid "Blog"
-msgstr ""
+msgstr "部落格"
 
 #: modules/collections/src/Install/Installer.php:41
 msgid "Demo blog collection."
-msgstr ""
+msgstr "示範部落格收藏。"
 
 #: modules/collections/src/Install/Installer.php:53
 msgid "Author"
-msgstr ""
+msgstr "作者"
 
 #: modules/collections/src/Install/Installer.php:66
 msgid "Rating"
-msgstr ""
+msgstr "評分"
 
 #: modules/collections/src/Install/Installer.php:76
 msgid "Technology"
-msgstr ""
+msgstr "科技"
 
 #: modules/collections/src/Install/Installer.php:89
 msgid "Hello, world!"
-msgstr ""
+msgstr "Hello, world!"
 
 #: modules/collections/src/Install/Installer.php:99
 msgid "<p>The first item of the demo collection.</p>"
-msgstr ""
+msgstr "<p>示範收藏的第一個項目。</p>"
 
 #: modules/collections/src/Install/Installer.php:100
 msgid "<p>The first item of the demo collection. Edit it in the admin panel.</p>"
-msgstr ""
+msgstr "<p>示範收藏的第一個項目，您可以在管理面板中編輯它。</p>"
 
 #: modules/collections/src/Install/Installer.php:112
 msgid "John"
-msgstr ""
+msgstr "John"
 
 #: modules/collections/templates/admin/delete_confirm.phtml:22
 #: modules/collections/templates/admin/fields/form.phtml:68
@@ -279,59 +279,59 @@ msgstr ""
 #: modules/collections/templates/admin/items/form.phtml:135
 #: modules/collections/templates/admin/sections/form.phtml:61
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/collections/templates/admin/fields/form.phtml:32
 #: modules/collections/templates/admin/form.phtml:30
 #: modules/collections/templates/admin/items/form.phtml:34
 #: modules/collections/templates/admin/sections/form.phtml:34
 msgid "Name"
-msgstr ""
+msgstr "名稱"
 
 #: modules/collections/templates/admin/fields/form.phtml:37
 #: modules/collections/templates/admin/form.phtml:35
 #: modules/collections/templates/admin/items/form.phtml:39
 #: modules/collections/templates/admin/sections/form.phtml:39
 msgid "Code"
-msgstr ""
+msgstr "代碼"
 
 #: modules/collections/templates/admin/fields/form.phtml:39
 #: modules/collections/templates/admin/sections/form.phtml:41
 msgid "Machine code: lowercase latin letters, digits, hyphen and underscore"
-msgstr ""
+msgstr "機器代碼：小寫拉丁字母、數字、連字號和底線"
 
 #: modules/collections/templates/admin/fields/form.phtml:43
 msgid "Type"
-msgstr ""
+msgstr "類型"
 
 #: modules/collections/templates/admin/fields/form.phtml:52
 #: modules/collections/templates/admin/form.phtml:46
 #: modules/collections/templates/admin/items/form.phtml:57
 #: modules/collections/templates/admin/sections/form.phtml:50
 msgid "Sorting"
-msgstr ""
+msgstr "排序"
 
 #: modules/collections/templates/admin/fields/form.phtml:58
 #: modules/collections/templates/admin/fields/index.phtml:39
 msgid "Required"
-msgstr ""
+msgstr "必填"
 
 #: modules/collections/templates/admin/fields/form.phtml:63
 msgid "Allow multiple values"
-msgstr ""
+msgstr "允許多個值"
 
 #: modules/collections/templates/admin/fields/form.phtml:67
 #: modules/collections/templates/admin/form.phtml:72
 #: modules/collections/templates/admin/items/form.phtml:134
 #: modules/collections/templates/admin/sections/form.phtml:60
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/collections/templates/admin/fields/index.phtml:19
 #: modules/collections/templates/admin/items/index.phtml:20
 #: modules/collections/templates/admin/sections/index.phtml:22
 msgid "Collection"
-msgstr ""
+msgstr "收藏"
 
 #: modules/collections/templates/admin/fields/index.phtml:26
 #: modules/collections/templates/admin/index.phtml:24
@@ -339,110 +339,110 @@ msgstr ""
 #: modules/collections/templates/admin/sections/index.phtml:36
 #: modules/collections/templates/public/listing.phtml:22
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/collections/templates/admin/fields/index.phtml:40
 msgid "Multiple"
-msgstr ""
+msgstr "多個"
 
 #: modules/collections/templates/admin/fields/index.phtml:43
 #: modules/collections/templates/admin/index.phtml:48
 #: modules/collections/templates/admin/items/index.phtml:46
 #: modules/collections/templates/admin/sections/index.phtml:59
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 
 #: modules/collections/templates/admin/fields/index.phtml:51
 #: modules/collections/templates/admin/index.phtml:63
 #: modules/collections/templates/admin/items/index.phtml:56
 #: modules/collections/templates/admin/sections/index.phtml:69
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/collections/templates/admin/form.phtml:37
 msgid "Machine code for the URL and API: lowercase latin letters, digits, hyphen and underscore"
-msgstr ""
+msgstr "用於網址和 API 的機器代碼：小寫拉丁字母、數字、連字號和底線"
 
 #: modules/collections/templates/admin/form.phtml:41
 #: modules/collections/templates/admin/sections/form.phtml:45
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: modules/collections/templates/admin/form.phtml:51
 msgid "Items per page"
-msgstr ""
+msgstr "每頁項目數"
 
 #: modules/collections/templates/admin/form.phtml:57
 msgid "Use sections"
-msgstr ""
+msgstr "使用版區"
 
 #: modules/collections/templates/admin/form.phtml:62
 #: modules/collections/templates/admin/items/form.phtml:95
 #: modules/collections/templates/admin/sections/form.phtml:56
 msgid "Active"
-msgstr ""
+msgstr "啟用"
 
 #: modules/collections/templates/admin/form.phtml:67
 msgid "Public (accessible by URL)"
-msgstr ""
+msgstr "公開（可透過網址存取）"
 
 #: modules/collections/templates/admin/form.phtml:68
 msgid "A private collection has no public page and is available only through the API"
-msgstr ""
+msgstr "私人收藏沒有公開頁面，只能透過 API 存取"
 
 #: modules/collections/templates/admin/index.phtml:36
 #: modules/collections/templates/admin/items/index.phtml:39
 #: modules/collections/templates/admin/sections/index.phtml:51
 msgid "On"
-msgstr ""
+msgstr "開啟"
 
 #: modules/collections/templates/admin/index.phtml:38
 #: modules/collections/templates/admin/items/index.phtml:41
 #: modules/collections/templates/admin/sections/index.phtml:53
 msgid "Off"
-msgstr ""
+msgstr "關閉"
 
 #: modules/collections/templates/admin/index.phtml:58
 msgid "Total:"
-msgstr ""
+msgstr "總計："
 
 #: modules/collections/templates/admin/items/form.phtml:41
 msgid "Machine code: lowercase latin letters, digits, hyphen and underscore. Leave empty to generate it from the name automatically"
-msgstr ""
+msgstr "機器代碼：小寫拉丁字母、數字、連字號和底線。留空將根據名稱自動產生"
 
 #: modules/collections/templates/admin/items/form.phtml:46
 msgid "Section"
-msgstr ""
+msgstr "版區"
 
 #: modules/collections/templates/admin/items/form.phtml:48
 msgid "— none —"
-msgstr ""
+msgstr "— 無 —"
 
 #: modules/collections/templates/admin/items/form.phtml:62
 msgid "Active from"
-msgstr ""
+msgstr "啟用開始時間"
 
 #: modules/collections/templates/admin/items/form.phtml:67
 msgid "Active to"
-msgstr ""
+msgstr "啟用結束時間"
 
 #: modules/collections/templates/admin/items/form.phtml:73
 msgid "Preview text"
-msgstr ""
+msgstr "預覽文字"
 
 #: modules/collections/templates/admin/items/form.phtml:84
 msgid "Detail text"
-msgstr ""
+msgstr "詳細內容"
 
 #: modules/collections/templates/admin/items/form.phtml:107
 msgid "One value per line"
-msgstr ""
+msgstr "每行一個值"
 
 #: modules/collections/templates/admin/sections/index.phtml:25
 msgid "Root"
-msgstr ""
+msgstr "根目錄"
 
 #: modules/collections/templates/admin/sections/index.phtml:58
 msgid "Open"
-msgstr ""
+msgstr "開啟"
 

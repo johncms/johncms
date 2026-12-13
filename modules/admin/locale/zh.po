@@ -5,31 +5,31 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/admin/locale/admin.pot\n"
+"X-Crowdin-File: /9.x/modules/admin/locale/admin.pot\n"
 "X-Crowdin-File-ID: 474\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:34\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: system/src/Http/Controller/AdminControllerContext.php:50
 #: modules/admin/src/Application/Controllers/DashboardController.php:27
 #: modules/admin/src/Application/Controllers/Ip/IpWhoisController.php:37
 #: modules/admin/templates/smilies.phtml:8
 msgid "Admin Panel"
-msgstr ""
+msgstr "管理面板"
 
 #: modules/admin/src/Application/Controllers/DashboardController.php:28
 msgid "Dashboard"
-msgstr ""
+msgstr "儀表板"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumDashboardController.php:27
 #: modules/admin/src/Application/Controllers/Forum/ForumSettingsController.php:74
 #: modules/admin/src/Application/Controllers/Forum/HiddenPostsController.php:52
 #: modules/admin/src/Application/Controllers/Forum/HiddenTopicsController.php:52
 msgid "Forum Management"
-msgstr ""
+msgstr "論壇管理"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumSettingsController.php:38
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:108
@@ -61,11 +61,11 @@ msgstr ""
 #: modules/admin/src/Application/Controllers/Users/KarmaController.php:40
 #: modules/admin/src/Application/Controllers/Users/UserCleanupController.php:38
 msgid "Wrong data"
-msgstr ""
+msgstr "資料錯誤"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumSettingsController.php:54
 msgid "ERROR: Can not write file `forum.local.php`"
-msgstr ""
+msgstr "錯誤：無法寫入檔案 `forum.local.php`"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumSettingsController.php:57
 #: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:61
@@ -74,19 +74,19 @@ msgstr ""
 #: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:49
 #: modules/admin/src/Application/Controllers/Users/KarmaController.php:56
 msgid "Settings are saved successfully"
-msgstr ""
+msgstr "設定已成功儲存"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumSettingsController.php:73
 msgid "Forum Settings"
-msgstr ""
+msgstr "論壇設定"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:48
 msgid "List of sections"
-msgstr ""
+msgstr "版區列表"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:52
 msgid "List of categories"
-msgstr ""
+msgstr "分類列表"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:57
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:91
@@ -95,24 +95,24 @@ msgstr ""
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:349
 #: modules/admin/templates/forum/index.phtml:26
 msgid "Forum structure"
-msgstr ""
+msgstr "論壇結構"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:85
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:143
 msgid "Invalid ID"
-msgstr ""
+msgstr "無效的 ID"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:90
 msgid "Add Section"
-msgstr ""
+msgstr "新增版區"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:90
 msgid "Add Category"
-msgstr ""
+msgstr "新增分類"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:117
 msgid "You have not entered Title"
-msgstr ""
+msgstr "您尚未輸入標題"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:119
 #: modules/admin/templates/ads_add.phtml:38
@@ -125,27 +125,27 @@ msgstr ""
 #: modules/admin/templates/forum/edit.phtml:26
 #: modules/admin/templates/settings.phtml:72
 msgid "Title"
-msgstr ""
+msgstr "標題"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:119
 msgid "Invalid length"
-msgstr ""
+msgstr "長度無效"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:122
 msgid "Description should be at least 2 characters in length"
-msgstr ""
+msgstr "描述至少需要 2 個字元"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:171
 msgid "Please select a valid parent"
-msgstr ""
+msgstr "請選擇有效的上層項目"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:189
 msgid "Delete section"
-msgstr ""
+msgstr "刪除版區"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:189
 msgid "Delete category"
-msgstr ""
+msgstr "刪除分類"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:256
 #: modules/admin/src/Application/Middlewares/AdminAccessMiddleware.php:54
@@ -156,38 +156,38 @@ msgstr ""
 #: modules/admin/templates/access.phtml:99
 #: modules/admin/templates/access.phtml:136
 msgid "Access denied"
-msgstr ""
+msgstr "拒絕存取"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:275
 msgid "Edit Section"
-msgstr ""
+msgstr "編輯版區"
 
 #: modules/admin/src/Application/Controllers/Forum/HiddenPostsController.php:51
 #: modules/admin/templates/forum/index.phtml:27
 msgid "Hidden posts"
-msgstr ""
+msgstr "隱藏的文章"
 
 #: modules/admin/src/Application/Controllers/Forum/HiddenPostsController.php:92
 #: modules/admin/src/Application/Services/HiddenPostRowMapper.php:70
 msgid "by topic"
-msgstr ""
+msgstr "依主題"
 
 #: modules/admin/src/Application/Controllers/Forum/HiddenPostsController.php:97
 #: modules/admin/src/Application/Controllers/Forum/HiddenTopicsController.php:92
 #: modules/admin/src/Application/Services/HiddenPostRowMapper.php:71
 #: modules/admin/src/Application/Services/HiddenTopicRowMapper.php:76
 msgid "by author"
-msgstr ""
+msgstr "依作者"
 
 #: modules/admin/src/Application/Controllers/Forum/HiddenTopicsController.php:51
 #: modules/admin/templates/forum/index.phtml:28
 msgid "Hidden topics"
-msgstr ""
+msgstr "隱藏的主題"
 
 #: modules/admin/src/Application/Controllers/Forum/HiddenTopicsController.php:97
 #: modules/admin/src/Application/Services/HiddenTopicRowMapper.php:77
 msgid "by section"
-msgstr ""
+msgstr "依版區"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:54
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:76
@@ -198,16 +198,16 @@ msgstr ""
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:250
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:298
 #: modules/admin/templates/sidebar-admin-menu.phtml:277
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:309
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:317
 msgid "Ban by IP"
-msgstr ""
+msgstr "依 IP 封鎖"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:75
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:229
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:249
 #: modules/admin/templates/ipban_add_confirm.phtml:46
 msgid "Add Ban"
-msgstr ""
+msgstr "新增封鎖"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:119
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:154
@@ -215,7 +215,7 @@ msgstr ""
 #: modules/admin/src/Application/Services/IpRangeParser.php:79
 #: modules/admin/src/Application/UseCases/PrepareIpBanUseCase.php:25
 msgid "Invalid IP"
-msgstr ""
+msgstr "無效的 IP"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:136
 #: modules/admin/templates/ip_whois.phtml:54
@@ -225,65 +225,65 @@ msgstr ""
 #: modules/admin/templates/sidebar-admin-menu.phtml:57
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:57
 msgid "Search"
-msgstr ""
+msgstr "搜尋"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:159
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:169
 msgid "This address not in the database"
-msgstr ""
+msgstr "此位址不在資料庫中"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:172
 msgid "Ban details"
-msgstr ""
+msgstr "封鎖詳情"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:183
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:268
 msgid "Not specified"
-msgstr ""
+msgstr "未指定"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:208
 msgid "Are you sure you wan to unban all IP?"
-msgstr ""
+msgstr "確定要解除封鎖所有 IP 嗎？"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:210
 msgid "Perform"
-msgstr ""
+msgstr "執行"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:239
 msgid "Address you entered conflicts with other who in the database"
-msgstr ""
+msgstr "您輸入的位址與資料庫中的其他位址衝突"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:255
 msgid "Ban range address"
-msgstr ""
+msgstr "封鎖位址範圍"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:256
 msgid "Ban on the subnet mask"
-msgstr ""
+msgstr "依子網路遮罩封鎖"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:257
 msgid "Ban IP address"
-msgstr ""
+msgstr "封鎖 IP 位址"
 
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:267
 #: modules/admin/templates/ads_index.phtml:49
 #: modules/admin/templates/counters_form.phtml:43
 msgid "Default"
-msgstr ""
+msgstr "預設"
 
 #: modules/admin/src/Application/Controllers/Ip/IpSearchController.php:56
 #: modules/admin/templates/search_ip.phtml:25
 #: modules/admin/templates/search_ip.phtml:27
 msgid "Search IP"
-msgstr ""
+msgstr "搜尋 IP"
 
 #: modules/admin/src/Application/Controllers/Ip/IpSearchController.php:81
 msgid "Actual IP"
-msgstr ""
+msgstr "目前的 IP"
 
 #: modules/admin/src/Application/Controllers/Ip/IpSearchController.php:86
 msgid "IP history"
-msgstr ""
+msgstr "IP 歷史記錄"
 
 #: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:56
 #: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:113
@@ -293,33 +293,33 @@ msgstr ""
 #: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:46
 #: modules/admin/src/Application/Controllers/Users/KarmaController.php:53
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "錯誤：無法寫入檔案 `system.local.php`"
 
 #: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:60
 msgid "Descriptions have been updated successfully"
-msgstr ""
+msgstr "描述已成功更新"
 
 #: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:67
 #: modules/admin/templates/languages/index.phtml:40
 msgid "Managing languages"
-msgstr ""
+msgstr "語言管理"
 
 #: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:68
 #: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:158
 msgid "Languages"
-msgstr ""
+msgstr "語言"
 
 #: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:97
 msgid "The language was successfully installed"
-msgstr ""
+msgstr "語言已成功安裝"
 
 #: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:102
 msgid "The language was successfully updated"
-msgstr ""
+msgstr "語言已成功更新"
 
 #: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:111
 msgid "The language was successfully deleted"
-msgstr ""
+msgstr "語言已成功刪除"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:54
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:135
@@ -329,15 +329,15 @@ msgstr ""
 #: modules/admin/templates/sidebar-admin-menu.phtml:175
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:183
 msgid "Advertisement"
-msgstr ""
+msgstr "廣告"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:103
 msgid "Link successfully changed"
-msgstr ""
+msgstr "連結已成功變更"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:103
 msgid "Link successfully added"
-msgstr ""
+msgstr "連結已成功新增"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:134
 #: modules/admin/templates/ads_confirm.phtml:21
@@ -353,62 +353,62 @@ msgstr ""
 #: modules/admin/templates/user_clean_confirm.phtml:31
 #: modules/admin/templates/usr_del.phtml:42
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:140
 msgid "Are you sure want to delete link?"
-msgstr ""
+msgstr "確定要刪除此連結嗎？"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:163
 msgid "Are you sure you want to delete all inactive links?"
-msgstr ""
+msgstr "確定要刪除所有未啟用的連結嗎？"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:196
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:101
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:135
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "必填欄位尚未填寫"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:202
 msgid "Invalid characters"
-msgstr ""
+msgstr "無效字元"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:205
 msgid "Color is specified incorrectly"
-msgstr ""
+msgstr "顏色設定不正確"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:302
 msgid "Edit link"
-msgstr ""
+msgstr "編輯連結"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:302
 #: modules/admin/templates/ads_index.phtml:73
 msgid "Add link"
-msgstr ""
+msgstr "新增連結"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:321
 #: modules/admin/templates/ads_add.phtml:71
 msgid "Before the menu"
-msgstr ""
+msgstr "選單之前"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:322
 #: modules/admin/templates/ads_add.phtml:71
 msgid "After the menu"
-msgstr ""
+msgstr "選單之後"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:323
 #: modules/admin/templates/ads_add.phtml:71
 msgid "At the top of the page"
-msgstr ""
+msgstr "頁面頂部"
 
 #: modules/admin/src/Application/Controllers/Settings/AdsController.php:324
 #: modules/admin/templates/ads_add.phtml:71
 msgid "At the bottom of the page"
-msgstr ""
+msgstr "頁面底部"
 
 #: modules/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:74
 msgid "Antiflood Settings"
-msgstr ""
+msgstr "防洪設定"
 
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:37
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:55
@@ -417,224 +417,224 @@ msgstr ""
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:201
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:229
 #: modules/admin/templates/sidebar-admin-menu.phtml:184
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:208
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:216
 msgid "Counters"
-msgstr ""
+msgstr "計數器"
 
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:54
 #: modules/admin/templates/counters_form.phtml:78
 msgid "Viewing"
-msgstr ""
+msgstr "檢視"
 
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:178
 msgid "Delete:"
-msgstr ""
+msgstr "刪除："
 
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:184
 #: modules/admin/templates/forum/del_confirm.phtml:15
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "確定要刪除嗎？"
 
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:221
 msgid "On all pages showing option 1"
-msgstr ""
+msgstr "所有頁面顯示選項 1"
 
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:222
 msgid "On all pages showing option 2"
-msgstr ""
+msgstr "所有頁面顯示選項 2"
 
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:223
 msgid "On the main showing option 1, on the other pages option 2"
-msgstr ""
+msgstr "首頁顯示選項 1，其他頁面顯示選項 2"
 
 #: modules/admin/src/Application/Controllers/Settings/ModulesAccessController.php:77
 #: modules/admin/templates/sidebar-admin-menu.phtml:151
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:151
 msgid "Permissions"
-msgstr ""
+msgstr "權限"
 
 #: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 #: modules/admin/templates/sidebar-admin-menu.phtml:215
 #: modules/admin/templates/smilies.phtml:8
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:239
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:247
 msgid "System Settings"
-msgstr ""
+msgstr "系統設定"
 
 #: modules/admin/src/Application/Controllers/System/EmoticonsController.php:43
 msgid "Error updating cache"
-msgstr ""
+msgstr "更新快取時發生錯誤"
 
 #: modules/admin/src/Application/Controllers/System/EmoticonsController.php:46
 msgid "Smilie cache updated successfully"
-msgstr ""
+msgstr "表情符號快取已成功更新"
 
 #: modules/admin/src/Application/Controllers/System/EmoticonsController.php:62
 msgid "Smilies"
-msgstr ""
+msgstr "表情符號"
 
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:32
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:46
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:78
 #: modules/admin/templates/sidebar-admin-menu.phtml:269
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:301
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:309
 msgid "Anti-Spyware"
-msgstr ""
+msgstr "反間諜軟體"
 
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:45
 #: modules/admin/templates/antispy.phtml:16
 msgid "Snapshot scan"
-msgstr ""
+msgstr "快照掃描"
 
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:54
 msgid "Snapshot is not created"
-msgstr ""
+msgstr "尚未建立快照"
 
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:56
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:77
 #: modules/admin/templates/antispy.phtml:22
 #: modules/admin/templates/antispy_create_confirm.phtml:24
 msgid "Create snapshot"
-msgstr ""
+msgstr "建立快照"
 
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:64
 msgid "Excellent!<br>All files are consistent with previously made image."
-msgstr ""
+msgstr "太好了！<br>所有檔案均與先前建立的映像一致。"
 
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:92
 msgid "Snapshot successfully created"
-msgstr ""
+msgstr "快照已成功建立"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
 msgid "The task has been queued and will start within a minute"
-msgstr ""
+msgstr "任務已加入佇列，將於一分鐘內開始執行"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:61
 msgid "The task has been completed"
-msgstr ""
+msgstr "任務已完成"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:62
 msgid "The task has failed"
-msgstr ""
+msgstr "任務執行失敗"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:67
 msgid "The task is already running"
-msgstr ""
+msgstr "任務已在執行中"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:85
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:271
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:279
 msgid "Maintenance"
-msgstr ""
+msgstr "維護"
 
 #: modules/admin/src/Application/Controllers/System/SystemCheckController.php:26
 #: modules/admin/src/Application/Controllers/System/SystemCheckController.php:27
 #: modules/admin/src/Application/Controllers/System/SystemCheckController.php:31
 #: modules/admin/templates/sidebar-admin-menu.phtml:239
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:263
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:271
 msgid "System check"
-msgstr ""
+msgstr "系統檢查"
 
 #: modules/admin/src/Application/Controllers/Users/AmnestyController.php:43
 msgid "Amnesty has been successful"
-msgstr ""
+msgstr "特赦已成功執行"
 
 #: modules/admin/src/Application/Controllers/Users/AmnestyController.php:44
 msgid "All the users with active bans were unbanned (Except for bans &quot;till cancel&quot;)"
-msgstr ""
+msgstr "所有處於封鎖中的使用者均已解除封鎖（「直到取消」的封鎖除外）"
 
 #: modules/admin/src/Application/Controllers/Users/AmnestyController.php:60
 #: modules/admin/src/Application/UseCases/ApplyAmnestyUseCase.php:28
 #: modules/admin/templates/ban_panel.phtml:41
 msgid "Amnesty"
-msgstr ""
+msgstr "特赦"
 
 #: modules/admin/src/Application/Controllers/Users/AmnestyController.php:61
 #: modules/admin/src/Application/Controllers/Users/BanListController.php:47
 #: modules/admin/templates/sidebar-admin-menu.phtml:94
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:94
 msgid "Ban Panel"
-msgstr ""
+msgstr "封鎖管理"
 
 #: modules/admin/src/Application/Controllers/Users/BanListController.php:66
 msgid "Term"
-msgstr ""
+msgstr "期限"
 
 #: modules/admin/src/Application/Controllers/Users/BanListController.php:67
 msgid "Violations"
-msgstr ""
+msgstr "違規紀錄"
 
 #: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:33
 #: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:60
 msgid "Delete user"
-msgstr ""
+msgstr "刪除使用者"
 
 #: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:84
 #: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:107
 msgid "User deleted"
-msgstr ""
+msgstr "使用者已刪除"
 
 #: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:93
 msgid "User does not exists"
-msgstr ""
+msgstr "使用者不存在"
 
 #: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:94
 msgid "You cannot delete higher administration"
-msgstr ""
+msgstr "您無法刪除更高層級的管理員"
 
 #: modules/admin/src/Application/Controllers/Users/KarmaController.php:62
 #: modules/admin/src/Application/Controllers/Users/KarmaController.php:102
 #: modules/admin/templates/sidebar-admin-menu.phtml:120
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:120
 msgid "Karma"
-msgstr ""
+msgstr "聲望"
 
 #: modules/admin/src/Application/Controllers/Users/KarmaController.php:74
 msgid "You really want to clear the Karma?"
-msgstr ""
+msgstr "確定要清除聲望嗎？"
 
 #: modules/admin/src/Application/Controllers/Users/KarmaController.php:84
 msgid "Karma is cleared"
-msgstr ""
+msgstr "聲望已清除"
 
 #: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:52
 msgid "Registration confirmation"
-msgstr ""
+msgstr "註冊確認"
 
 #: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:87
 #: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:97
 msgid "Registration is confirmed"
-msgstr ""
+msgstr "註冊已確認"
 
 #: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:117
 msgid "All unconfirmed registrations were removed"
-msgstr ""
+msgstr "所有未確認的註冊已移除"
 
 #: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:129
 msgid "All unconfirmed registrations with selected IP were deleted"
-msgstr ""
+msgstr "所選 IP 的所有未確認註冊已刪除"
 
 #: modules/admin/src/Application/Controllers/Users/StaffListController.php:27
 #: modules/admin/templates/sidebar-admin-menu.phtml:85
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:85
 msgid "Administration"
-msgstr ""
+msgstr "管理"
 
 #: modules/admin/src/Application/Controllers/Users/UserCleanupController.php:42
 msgid "Inactive profiles deleted"
-msgstr ""
+msgstr "未啟用的個人檔案已刪除"
 
 #: modules/admin/src/Application/Controllers/Users/UserCleanupController.php:58
 #: modules/admin/templates/sidebar-admin-menu.phtml:104
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:104
 msgid "Database cleanup"
-msgstr ""
+msgstr "資料庫清理"
 
 #: modules/admin/src/Application/Controllers/Users/UserListController.php:48
 msgid "List of Users"
-msgstr ""
+msgstr "使用者列表"
 
 #: modules/admin/src/Application/Controllers/Users/UserListController.php:69
 msgid "Nickname"
-msgstr ""
+msgstr "暱稱"
 
 #: modules/admin/src/Application/Controllers/Users/UsersController.php:32
 #: modules/admin/src/Application/Controllers/Users/UsersController.php:33
@@ -644,73 +644,73 @@ msgstr ""
 #: modules/admin/templates/users/login.phtml:5
 #: modules/admin/templates/users/login.phtml:45
 msgid "Login"
-msgstr ""
+msgstr "帳號"
 
 #: modules/admin/src/Application/Controllers/Users/UsersController.php:48
 msgid "You have not entered login"
-msgstr ""
+msgstr "您尚未輸入帳號"
 
 #: modules/admin/src/Application/Controllers/Users/UsersController.php:52
 msgid "You have not entered password"
-msgstr ""
+msgstr "您尚未輸入密碼"
 
 #: modules/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
-msgstr ""
+msgstr "安全碼不正確"
 
 #: modules/admin/src/Application/Controllers/Users/UsersController.php:114
 #: modules/admin/src/Application/Controllers/Users/UsersController.php:118
 msgid "Authorization failed"
-msgstr ""
+msgstr "授權失敗"
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:60
 #: modules/admin/src/Application/Services/AdRowMapper.php:75
 msgid "hits"
-msgstr ""
+msgstr "點擊數"
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:92
 msgid "Color:"
-msgstr ""
+msgstr "顏色："
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:95
 #: modules/admin/templates/ads_add.phtml:87
 msgid "Bold"
-msgstr ""
+msgstr "粗體"
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:98
 #: modules/admin/templates/ads_add.phtml:91
 msgid "Italic"
-msgstr ""
+msgstr "斜體"
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:101
 #: modules/admin/templates/ads_add.phtml:95
 msgid "Underline"
-msgstr ""
+msgstr "底線"
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:112
 #: modules/admin/templates/ads_add.phtml:78
 msgid "All pages"
-msgstr ""
+msgstr "所有頁面"
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:112
 #: modules/admin/templates/ads_add.phtml:78
 msgid "Only on Homepage"
-msgstr ""
+msgstr "僅限首頁"
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:112
 #: modules/admin/templates/ads_add.phtml:78
 msgid "On all, except Homepage"
-msgstr ""
+msgstr "除首頁外的所有頁面"
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:120
 #: modules/admin/templates/ads_add.phtml:60
 msgid "Everyone"
-msgstr ""
+msgstr "所有人"
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:120
 #: modules/admin/templates/ads_add.phtml:64
 msgid "Guests"
-msgstr ""
+msgstr "訪客"
 
 #: modules/admin/src/Application/Services/AdRowMapper.php:120
 #: modules/admin/templates/ads_add.phtml:68
@@ -719,63 +719,63 @@ msgstr ""
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:37
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:76
 msgid "Users"
-msgstr ""
+msgstr "使用者"
 
 #: modules/admin/src/Application/Services/BanListRowMapper.php:40
 msgid "Violations history"
-msgstr ""
+msgstr "違規紀錄"
 
 #: modules/admin/src/Application/Services/IpRangeParser.php:48
 msgid "First IP is entered incorrectly"
-msgstr ""
+msgstr "第一個 IP 輸入錯誤"
 
 #: modules/admin/src/Application/Services/IpRangeParser.php:56
 msgid "Second IP is entered incorrectly"
-msgstr ""
+msgstr "第二個 IP 輸入錯誤"
 
 #: modules/admin/src/Application/UseCases/GetStaffListUseCase.php:28
 msgid "Supervisors"
-msgstr ""
+msgstr "監督者"
 
 #: modules/admin/src/Application/UseCases/GetStaffListUseCase.php:29
 msgid "Administrators"
-msgstr ""
+msgstr "管理員"
 
 #: modules/admin/src/Application/UseCases/GetStaffListUseCase.php:30
 msgid "Super Moderators"
-msgstr ""
+msgstr "超級版主"
 
 #: modules/admin/src/Application/UseCases/GetStaffListUseCase.php:31
 msgid "Moderators"
-msgstr ""
+msgstr "版主"
 
 #: modules/admin/src/Application/UseCases/PrepareIpBanUseCase.php:42
 msgid "Ban impossible. Your own IP address in the range"
-msgstr ""
+msgstr "無法封鎖。您自己的 IP 位址在此範圍內"
 
 #: modules/admin/src/Domain/Enums/IpBanType.php:21
 #: modules/admin/templates/ads_index.phtml:48
 #: modules/admin/templates/ipban_add.phtml:35
 msgid "Redirect"
-msgstr ""
+msgstr "重新導向"
 
 #: modules/admin/src/Domain/Enums/IpBanType.php:22
 #: modules/admin/templates/access.phtml:124
 #: modules/admin/templates/ipban_add.phtml:31
 msgid "Registration"
-msgstr ""
+msgstr "註冊"
 
 #: modules/admin/src/Domain/Enums/IpBanType.php:23
 #: modules/admin/templates/ipban_add.phtml:27
 msgid "Block"
-msgstr ""
+msgstr "封鎖"
 
 #: modules/admin/templates/access.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:159
 #: modules/admin/templates/usr_del.phtml:36
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:159
 msgid "Forum"
-msgstr ""
+msgstr "論壇"
 
 #: modules/admin/templates/access.phtml:28
 #: modules/admin/templates/access.phtml:50
@@ -784,7 +784,7 @@ msgstr ""
 #: modules/admin/templates/access.phtml:114
 #: modules/admin/templates/access.phtml:128
 msgid "Access is allowed"
-msgstr ""
+msgstr "允許存取"
 
 #: modules/admin/templates/access.phtml:32
 #: modules/admin/templates/access.phtml:54
@@ -792,41 +792,41 @@ msgstr ""
 #: modules/admin/templates/access.phtml:95
 #: modules/admin/templates/access.phtml:118
 msgid "Only for authorized"
-msgstr ""
+msgstr "僅限已登入使用者"
 
 #: modules/admin/templates/access.phtml:36
 msgid "Read only"
-msgstr ""
+msgstr "唯讀"
 
 #: modules/admin/templates/access.phtml:46
 msgid "Guestbook"
-msgstr ""
+msgstr "留言板"
 
 #: modules/admin/templates/access.phtml:64
 msgid "Library"
-msgstr ""
+msgstr "圖書館"
 
 #: modules/admin/templates/access.phtml:81
 #: modules/admin/templates/access.phtml:104
 #: modules/admin/templates/usr_del.phtml:31
 msgid "Comments"
-msgstr ""
+msgstr "評論"
 
 #: modules/admin/templates/access.phtml:87
 msgid "Downloads"
-msgstr ""
+msgstr "下載"
 
 #: modules/admin/templates/access.phtml:110
 msgid "Community"
-msgstr ""
+msgstr "社群"
 
 #: modules/admin/templates/access.phtml:132
 msgid "With moderation"
-msgstr ""
+msgstr "需經審核"
 
 #: modules/admin/templates/access.phtml:142
 msgid "Administrators always have access to all closed modules and comments"
-msgstr ""
+msgstr "管理員始終可以存取所有已關閉的模組和評論"
 
 #: modules/admin/templates/access.phtml:144
 #: modules/admin/templates/ads_add.phtml:98
@@ -840,7 +840,7 @@ msgstr ""
 #: modules/admin/templates/languages/index.phtml:36
 #: modules/admin/templates/settings.phtml:112
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/admin/templates/admin_list.phtml:23
 #: modules/admin/templates/ads_index.phtml:61
@@ -852,7 +852,7 @@ msgstr ""
 #: modules/admin/templates/ipban.phtml:33
 #: modules/admin/templates/reg_list.phtml:31
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/admin/templates/admin_list.phtml:37
 #: modules/admin/templates/ads_index.phtml:68
@@ -862,7 +862,7 @@ msgstr ""
 #: modules/admin/templates/reg_list.phtml:49
 #: modules/admin/templates/search_ip.phtml:60
 msgid "Total:"
-msgstr ""
+msgstr "總計："
 
 #: modules/admin/templates/admin_list.phtml:41
 #: modules/admin/templates/ads_index.phtml:77
@@ -880,70 +880,70 @@ msgstr ""
 #: modules/admin/templates/reg_list.phtml:57
 #: modules/admin/templates/search_ip.phtml:64
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/admin/templates/ads_add.phtml:29
 #: modules/admin/templates/ads_add.phtml:30
 msgid "Link"
-msgstr ""
+msgstr "連結"
 
 #: modules/admin/templates/ads_add.phtml:34
 #: modules/admin/templates/ads_index.phtml:48
 msgid "Direct Link"
-msgstr ""
+msgstr "直接連結"
 
 #: modules/admin/templates/ads_add.phtml:35
 msgid "Click statistics won't be counted, If the direct link is turned on"
-msgstr ""
+msgstr "如果開啟直接連結，將不會統計點擊次數"
 
 #: modules/admin/templates/ads_add.phtml:40
 msgid "To change the name when updating pages, you must wtite names trought the symbol |"
-msgstr ""
+msgstr "若要在每次更新頁面時變更名稱，必須用符號 | 分隔各個名稱"
 
 #: modules/admin/templates/ads_add.phtml:43
 #: modules/admin/templates/ads_add.phtml:44
 msgid "Color"
-msgstr ""
+msgstr "顏色"
 
 #: modules/admin/templates/ads_add.phtml:45
 msgid "In the format FFFFFF, if you do not want to use link color, simply do not fill this field"
-msgstr ""
+msgstr "格式為 FFFFFF，如果不想設定連結顏色，請留空此欄位"
 
 #: modules/admin/templates/ads_add.phtml:48
 #: modules/admin/templates/ads_add.phtml:49
 msgid "Hits"
-msgstr ""
+msgstr "點擊數"
 
 #: modules/admin/templates/ads_add.phtml:50
 msgid "Number of hits for link existence which will be automatically removed from the page<br>0 - Unlimited"
-msgstr ""
+msgstr "連結達到此點擊數後將自動從頁面移除<br>0 - 無限制"
 
 #: modules/admin/templates/ads_add.phtml:53
 #: modules/admin/templates/ads_add.phtml:54
 msgid "Days"
-msgstr ""
+msgstr "天數"
 
 #: modules/admin/templates/ads_add.phtml:55
 msgid "Number of days for link existence which will be automatically removed from the page<br>0 - Unlimited"
-msgstr ""
+msgstr "連結存在此天數後將自動從頁面移除<br>0 - 無限制"
 
 #: modules/admin/templates/ads_add.phtml:57
 #: modules/admin/templates/ads_index.phtml:45
 #: modules/admin/templates/ads_index.phtml:56
 msgid "Show"
-msgstr ""
+msgstr "顯示"
 
 #: modules/admin/templates/ads_add.phtml:70
 msgid "Place"
-msgstr ""
+msgstr "位置"
 
 #: modules/admin/templates/ads_add.phtml:77
 msgid "Layout"
-msgstr ""
+msgstr "版面配置"
 
 #: modules/admin/templates/ads_add.phtml:84
 msgid "Styling links"
-msgstr ""
+msgstr "連結樣式"
 
 #: modules/admin/templates/ads_add.phtml:99
 #: modules/admin/templates/ads_confirm.phtml:23
@@ -970,273 +970,273 @@ msgstr ""
 #: modules/admin/templates/user_clean_confirm.phtml:32
 #: modules/admin/templates/usr_del.phtml:43
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/admin/templates/ads_index.phtml:36
 #: modules/admin/templates/counters.phtml:28
 msgid "On"
-msgstr ""
+msgstr "開啟"
 
 #: modules/admin/templates/ads_index.phtml:38
 #: modules/admin/templates/counters.phtml:30
 msgid "Off"
-msgstr ""
+msgstr "關閉"
 
 #: modules/admin/templates/ads_index.phtml:43
 msgid "Start date"
-msgstr ""
+msgstr "開始日期"
 
 #: modules/admin/templates/ads_index.phtml:44
 msgid "Disposition"
-msgstr ""
+msgstr "位置配置"
 
 #: modules/admin/templates/ads_index.phtml:46
 msgid "Agreement"
-msgstr ""
+msgstr "協議"
 
 #: modules/admin/templates/ads_index.phtml:47
 msgid "Remains"
-msgstr ""
+msgstr "剩餘"
 
 #: modules/admin/templates/ads_index.phtml:48
 msgid "Link type"
-msgstr ""
+msgstr "連結類型"
 
 #: modules/admin/templates/ads_index.phtml:49
 msgid "Style settings"
-msgstr ""
+msgstr "樣式設定"
 
 #: modules/admin/templates/ads_index.phtml:52
 #: modules/admin/templates/counters.phtml:35
 msgid "Up"
-msgstr ""
+msgstr "上移"
 
 #: modules/admin/templates/ads_index.phtml:53
 #: modules/admin/templates/counters.phtml:36
 msgid "Down"
-msgstr ""
+msgstr "下移"
 
 #: modules/admin/templates/ads_index.phtml:54
 #: modules/admin/templates/counters.phtml:37
 #: modules/admin/templates/counters_view.phtml:52
 #: modules/admin/templates/forum/structure.phtml:34
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 
 #: modules/admin/templates/ads_index.phtml:56
 msgid "Hide"
-msgstr ""
+msgstr "隱藏"
 
 #: modules/admin/templates/ads_index.phtml:74
 msgid "Delete inactive links"
-msgstr ""
+msgstr "刪除未啟用的連結"
 
 #: modules/admin/templates/amnesty.phtml:24
 msgid "Unban all"
-msgstr ""
+msgstr "全部解除封鎖"
 
 #: modules/admin/templates/amnesty.phtml:28
 msgid "Clear Ban database"
-msgstr ""
+msgstr "清除封鎖資料庫"
 
 #: modules/admin/templates/amnesty.phtml:32
 msgid "&quot;Unban All&quot; - terminating all active bans<br>&quot;Clear Database&quot; - terminates all bans and clears an offenses history"
-msgstr ""
+msgstr "「全部解除封鎖」- 終止所有生效中的封鎖<br>「清除資料庫」- 終止所有封鎖並清除違規紀錄"
 
 #: modules/admin/templates/antiflood.phtml:22
 msgid "Operation mode"
-msgstr ""
+msgstr "運作模式"
 
 #: modules/admin/templates/antiflood.phtml:26
 #: modules/admin/templates/antiflood.phtml:45
 msgid "Day"
-msgstr ""
+msgstr "白天"
 
 #: modules/admin/templates/antiflood.phtml:30
 #: modules/admin/templates/antiflood.phtml:49
 msgid "Night"
-msgstr ""
+msgstr "夜間"
 
 #: modules/admin/templates/antiflood.phtml:34
 msgid "Day / Night"
-msgstr ""
+msgstr "白天 / 夜間"
 
 #: modules/admin/templates/antiflood.phtml:35
 msgid "Automatic change from day to night mode, according to specified time set"
-msgstr ""
+msgstr "依照設定的時間，自動在白天與夜間模式之間切換"
 
 #: modules/admin/templates/antiflood.phtml:39
 msgid "Adaptive"
-msgstr ""
+msgstr "自適應"
 
 #: modules/admin/templates/antiflood.phtml:40
 msgid "If one of administration is online (on the site), the system work in &quot;day&quot; mode, if administration is offline, it switch to &quot;night&quot;"
-msgstr ""
+msgstr "如果有管理人員在線（在網站上），系統會以「白天」模式運作；如果管理人員離線，則切換為「夜間」模式"
 
 #: modules/admin/templates/antiflood.phtml:43
 msgid "Time limit"
-msgstr ""
+msgstr "時間限制"
 
 #: modules/admin/templates/antiflood.phtml:52
 msgid "Day mode"
-msgstr ""
+msgstr "白天模式"
 
 #: modules/admin/templates/antiflood.phtml:54
 msgid "Beginning of day"
-msgstr ""
+msgstr "白天開始時間"
 
 #: modules/admin/templates/antiflood.phtml:58
 msgid "End of day"
-msgstr ""
+msgstr "白天結束時間"
 
 #: modules/admin/templates/antispy.phtml:12
 msgid "Scan mode"
-msgstr ""
+msgstr "掃描模式"
 
 #: modules/admin/templates/antispy.phtml:18
 msgid "Compare the list of files and checksums with pre-made way. Allows you to identify unknow files, and unauthorized changes."
-msgstr ""
+msgstr "將檔案列表和校驗碼與預先建立的快照進行比對，可找出不明檔案和未經授權的修改。"
 
 #: modules/admin/templates/antispy.phtml:24
 msgid "Takes a snapshot of all script files from the site calculates their checksums and stored in the database."
-msgstr ""
+msgstr "為網站上所有程式檔案建立快照，計算其校驗碼並儲存至資料庫。"
 
 #: modules/admin/templates/antispy_create_confirm.phtml:15
 msgid "WARNING!!!<br>Before continuing make sure that all the files have been identified in the scanning mode distribution reliable and contain no unauthorized modifications."
-msgstr ""
+msgstr "警告！！！<br>繼續之前，請確認在掃描模式下所有檔案均已被識別為可信的發行版本，且沒有任何未經授權的修改。"
 
 #: modules/admin/templates/antispy_create_confirm.phtml:19
 msgid "This procedure creates a list of all script files to your site, calculates the checksums and writes to the database, for later comparison."
-msgstr ""
+msgstr "此程序會建立網站所有程式檔案的列表，計算校驗碼並寫入資料庫，以供日後比對。"
 
 #: modules/admin/templates/antispy_scan_result.phtml:14
 msgid "Snapshot Inconsistency<br>Warning! You need to pay attention to all files from the list. They have been added or modified since the image created."
-msgstr ""
+msgstr "快照不一致<br>警告！請注意列表中的所有檔案，它們是在建立快照後新增或修改的。"
 
 #: modules/admin/templates/antispy_scan_result.phtml:19
 msgid "List of files"
-msgstr ""
+msgstr "檔案列表"
 
 #: modules/admin/templates/ban_panel.phtml:18
 #: modules/admin/templates/userlist.phtml:18
 msgid "Sort"
-msgstr ""
+msgstr "排序"
 
 #: modules/admin/templates/counters.phtml:47
 #: modules/admin/templates/forum/add.phtml:68
 #: modules/admin/templates/forum/structure.phtml:40
 #: modules/admin/templates/ipban.phtml:57
 msgid "Add"
-msgstr ""
+msgstr "新增"
 
 #: modules/admin/templates/counters_add_confirm.phtml:28
 #: modules/admin/templates/counters_form.phtml:29
 #: modules/admin/templates/counters_form.phtml:51
 #: modules/admin/templates/counters_view.phtml:34
 msgid "Option 1"
-msgstr ""
+msgstr "選項 1"
 
 #: modules/admin/templates/counters_add_confirm.phtml:31
 #: modules/admin/templates/counters_form.phtml:34
 #: modules/admin/templates/counters_form.phtml:55
 #: modules/admin/templates/counters_view.phtml:37
 msgid "Option 2"
-msgstr ""
+msgstr "選項 2"
 
 #: modules/admin/templates/counters_add_confirm.phtml:49
 msgid "If the counter are displayed correctly and without errors, click &quot;Save&quot;.<br>Otherwise, click back button and correct errors."
-msgstr ""
+msgstr "如果計數器顯示正確且沒有錯誤，請點擊「儲存」。<br>否則，請點擊返回按鈕並修正錯誤。"
 
 #: modules/admin/templates/counters_form.phtml:25
 #: modules/admin/templates/counters_form.phtml:26
 msgid "Name"
-msgstr ""
+msgstr "名稱"
 
 #: modules/admin/templates/counters_form.phtml:31
 msgid "Code for main page"
-msgstr ""
+msgstr "首頁程式碼"
 
 #: modules/admin/templates/counters_form.phtml:36
 msgid "Code for other pages"
-msgstr ""
+msgstr "其他頁面程式碼"
 
 #: modules/admin/templates/counters_form.phtml:39
 msgid "Display mode"
-msgstr ""
+msgstr "顯示模式"
 
 #: modules/admin/templates/counters_form.phtml:46
 msgid "On the main showing option 1, on the other pages option 2.<br>If &quot;option 2&quot; not filled, counter would only appear on the main page."
-msgstr ""
+msgstr "首頁顯示選項 1，其他頁面顯示選項 2。<br>如果未填寫「選項 2」，計數器只會在首頁顯示。"
 
 #: modules/admin/templates/counters_form.phtml:60
 #: modules/admin/templates/counters_view.phtml:28
 msgid "Enabled"
-msgstr ""
+msgstr "已啟用"
 
 #: modules/admin/templates/counters_form.phtml:65
 #: modules/admin/templates/counters_view.phtml:43
 msgid "Load only after cookie consent"
-msgstr ""
+msgstr "僅在同意 Cookie 後載入"
 
 #: modules/admin/templates/counters_form.phtml:68
 msgid "If enabled, the counter code runs only after the visitor accepts the cookie banner. Requires the cookie banner to be enabled."
-msgstr ""
+msgstr "如果啟用，計數器程式碼只會在訪客接受 Cookie 橫幅後執行。需要先啟用 Cookie 橫幅。"
 
 #: modules/admin/templates/counters_form.phtml:72
 msgid "WARNING!"
-msgstr ""
+msgstr "警告！"
 
 #: modules/admin/templates/counters_form.phtml:73
 msgid "Make sure you have correctly entered the code. It must meet the standard of XML"
-msgstr ""
+msgstr "請確認程式碼輸入正確，必須符合 XML 標準"
 
 #: modules/admin/templates/counters_form.phtml:74
 msgid "If you click &quot;View&quot; and XHTML errors occured, then click &quot;Back&quot; button in your browser, return to this form and correct the errors."
-msgstr ""
+msgstr "如果點擊「檢視」後出現 XHTML 錯誤，請點擊瀏覽器的「返回」按鈕，回到此表單修正錯誤。"
 
 #: modules/admin/templates/counters_view.phtml:26
 msgid "Status:"
-msgstr ""
+msgstr "狀態："
 
 #: modules/admin/templates/counters_view.phtml:30
 msgid "Disabled"
-msgstr ""
+msgstr "已停用"
 
 #: modules/admin/templates/counters_view.phtml:40
 msgid "Display mode:"
-msgstr ""
+msgstr "顯示模式："
 
 #: modules/admin/templates/counters_view.phtml:44
 msgid "Yes"
-msgstr ""
+msgstr "是"
 
 #: modules/admin/templates/counters_view.phtml:44
 msgid "No"
-msgstr ""
+msgstr "否"
 
 #: modules/admin/templates/counters_view.phtml:50
 msgid "Disable"
-msgstr ""
+msgstr "停用"
 
 #: modules/admin/templates/counters_view.phtml:50
 msgid "Enable"
-msgstr ""
+msgstr "啟用"
 
 #: modules/admin/templates/emoticons.phtml:21
 msgid "Rebuild the smilies cache after adding or removing smilies in the assets/emoticons directory"
-msgstr ""
+msgstr "在 assets/emoticons 目錄中新增或移除表情符號後，請重建表情符號快取"
 
 #: modules/admin/templates/emoticons.phtml:26
 msgid "Update cache"
-msgstr ""
+msgstr "更新快取"
 
 #: modules/admin/templates/forum/add.phtml:23
 msgid "Parent section:"
-msgstr ""
+msgstr "上層版區："
 
 #: modules/admin/templates/forum/add.phtml:28
 msgid "Min. 2, Max. 30 characters"
-msgstr ""
+msgstr "最少 2 個，最多 30 個字元"
 
 #: modules/admin/templates/forum/add.phtml:32
 #: modules/admin/templates/forum/edit.phtml:40
@@ -1248,157 +1248,157 @@ msgstr ""
 #: modules/admin/templates/system/system_check.phtml:49
 #: modules/admin/templates/system/system_check.phtml:57
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: modules/admin/templates/forum/add.phtml:34
 #: modules/admin/templates/forum/edit.phtml:42
 msgid "Optional field"
-msgstr ""
+msgstr "選填欄位"
 
 #: modules/admin/templates/forum/add.phtml:34
 #: modules/admin/templates/forum/edit.phtml:42
 msgid "Min. 2, Max. 500 characters"
-msgstr ""
+msgstr "最少 2 個，最多 500 個字元"
 
 #: modules/admin/templates/forum/add.phtml:38
 #: modules/admin/templates/forum/add.phtml:41
 #: modules/admin/templates/forum/edit.phtml:54
 #: modules/admin/templates/forum/edit.phtml:55
 msgid "Common access"
-msgstr ""
+msgstr "一般存取"
 
 #: modules/admin/templates/forum/add.phtml:45
 #: modules/admin/templates/forum/edit.phtml:55
 msgid "Assign the newly created authors as curators"
-msgstr ""
+msgstr "將新建立主題的作者指派為管理者"
 
 #: modules/admin/templates/forum/add.phtml:49
 #: modules/admin/templates/forum/edit.phtml:55
 msgid "Allow authors to edit the 1st post"
-msgstr ""
+msgstr "允許作者編輯第一篇文章"
 
 #: modules/admin/templates/forum/add.phtml:53
 #: modules/admin/templates/forum/edit.phtml:55
 msgid "Only for reading"
-msgstr ""
+msgstr "唯讀"
 
 #: modules/admin/templates/forum/add.phtml:57
 #: modules/admin/templates/forum/edit.phtml:62
 msgid "Section type"
-msgstr ""
+msgstr "版區類型"
 
 #: modules/admin/templates/forum/add.phtml:60
 #: modules/admin/templates/forum/edit.phtml:65
 msgid "For subsections"
-msgstr ""
+msgstr "用於子版區"
 
 #: modules/admin/templates/forum/add.phtml:64
 #: modules/admin/templates/forum/edit.phtml:69
 msgid "For topics"
-msgstr ""
+msgstr "用於主題"
 
 #: modules/admin/templates/forum/del_confirm_move.phtml:18
 msgid "<h3>WARNING!</h3>There are subsections. Move them to another category."
-msgstr ""
+msgstr "<h3>警告！</h3>此處有子版區，請將它們移至其他分類。"
 
 #: modules/admin/templates/forum/del_confirm_move.phtml:25
 #: modules/admin/templates/forum/edit.phtml:73
 msgid "Category"
-msgstr ""
+msgstr "分類"
 
 #: modules/admin/templates/forum/del_confirm_move.phtml:32
 msgid "All categories, topics, and files will be moved into selected category. Old category will be removed."
-msgstr ""
+msgstr "所有版區、主題和檔案將移至所選分類，舊分類將被刪除。"
 
 #: modules/admin/templates/forum/del_confirm_move.phtml:35
 #: modules/admin/templates/forum/del_confirm_move_topics.phtml:42
 msgid "Move"
-msgstr ""
+msgstr "移動"
 
 #: modules/admin/templates/forum/del_confirm_move.phtml:41
 #: modules/admin/templates/forum/del_confirm_move_topics.phtml:46
 msgid "Complete removal"
-msgstr ""
+msgstr "完全刪除"
 
 #: modules/admin/templates/forum/del_confirm_move.phtml:43
 msgid "If you want to destroy all the information, first remove"
-msgstr ""
+msgstr "如果要刪除所有資訊，請先刪除"
 
 #: modules/admin/templates/forum/del_confirm_move.phtml:44
 msgid "subsections"
-msgstr ""
+msgstr "子版區"
 
 #: modules/admin/templates/forum/del_confirm_move_topics.phtml:19
 msgid "<h3>WARNING!</h3>There are topics in the section. You must move them to another section."
-msgstr ""
+msgstr "<h3>警告！</h3>此版區中有主題，您必須將它們移至其他版區。"
 
 #: modules/admin/templates/forum/del_confirm_move_topics.phtml:25
 msgid "Select section"
-msgstr ""
+msgstr "選擇版區"
 
 #: modules/admin/templates/forum/del_confirm_move_topics.phtml:32
 msgid "Other category"
-msgstr ""
+msgstr "其他分類"
 
 #: modules/admin/templates/forum/del_confirm_move_topics.phtml:39
 msgid "All the topics and files will be moved to selected section. Old section will be deleted."
-msgstr ""
+msgstr "所有主題和檔案將移至所選版區，舊版區將被刪除。"
 
 #: modules/admin/templates/forum/del_confirm_move_topics.phtml:47
 msgid "WARNING! All the information will be deleted"
-msgstr ""
+msgstr "警告！所有資訊都將被刪除"
 
 #: modules/admin/templates/forum/edit.phtml:30
 msgid "Min. 2, Max. 150 characters"
-msgstr ""
+msgstr "最少 2 個，最多 150 個字元"
 
 #: modules/admin/templates/forum/edit.phtml:34
 #: modules/admin/templates/forum/edit.phtml:35
 msgid "Order"
-msgstr ""
+msgstr "順序"
 
 #: modules/admin/templates/forum/edit.phtml:36
 msgid "Only numbers"
-msgstr ""
+msgstr "僅限數字"
 
 #: modules/admin/templates/forum/edit.phtml:46
 msgid "Meta description"
-msgstr ""
+msgstr "Meta 描述"
 
 #: modules/admin/templates/forum/edit.phtml:50
 msgid "Meta keywords"
-msgstr ""
+msgstr "Meta 關鍵字"
 
 #: modules/admin/templates/forum/hidden_posts.phtml:20
 #: modules/admin/templates/forum/hidden_topics.phtml:20
 msgid "Filtered:"
-msgstr ""
+msgstr "已篩選："
 
 #: modules/admin/templates/forum/hidden_posts.phtml:39
 msgid "Go to page"
-msgstr ""
+msgstr "前往頁面"
 
 #: modules/admin/templates/forum/hidden_posts.phtml:52
 #: modules/admin/templates/forum/hidden_topics.phtml:47
 msgid "Topic:"
-msgstr ""
+msgstr "主題："
 
 #: modules/admin/templates/forum/hidden_posts.phtml:76
 msgid "Edited:"
-msgstr ""
+msgstr "編輯者："
 
 #: modules/admin/templates/forum/hidden_posts.phtml:79
 msgid "Post deleted:"
-msgstr ""
+msgstr "文章刪除者："
 
 #: modules/admin/templates/forum/hidden_posts.phtml:81
 msgid "Post restored by:"
-msgstr ""
+msgstr "文章還原者："
 
 #: modules/admin/templates/forum/hidden_posts.phtml:84
 #: modules/admin/templates/forum/hidden_topics.phtml:80
 msgid "Filter:"
-msgstr ""
+msgstr "篩選："
 
 #: modules/admin/templates/forum/hidden_posts.phtml:104
 #: modules/admin/templates/forum/hidden_topics.phtml:100
@@ -1411,125 +1411,125 @@ msgstr ""
 #: modules/admin/templates/user_clean_confirm.phtml:25
 #: modules/admin/templates/userlist.phtml:36
 msgid "Total"
-msgstr ""
+msgstr "總計"
 
 #: modules/admin/templates/forum/hidden_topics.phtml:51
 msgid "Path:"
-msgstr ""
+msgstr "路徑："
 
 #: modules/admin/templates/forum/hidden_topics.phtml:77
 msgid "Topic deleted:"
-msgstr ""
+msgstr "主題刪除者："
 
 #: modules/admin/templates/forum/index.phtml:12
 msgid "Statistic"
-msgstr ""
+msgstr "統計"
 
 #: modules/admin/templates/forum/index.phtml:14
 msgid "Categories"
-msgstr ""
+msgstr "分類"
 
 #: modules/admin/templates/forum/index.phtml:15
 #: modules/admin/templates/forum/settings.phtml:41
 msgid "Sections"
-msgstr ""
+msgstr "版區"
 
 #: modules/admin/templates/forum/index.phtml:16
 #: modules/admin/templates/forum/settings.phtml:52
 msgid "Topics"
-msgstr ""
+msgstr "主題"
 
 #: modules/admin/templates/forum/index.phtml:17
 msgid "Messages"
-msgstr ""
+msgstr "訊息"
 
 #: modules/admin/templates/forum/index.phtml:18
 msgid "Files"
-msgstr ""
+msgstr "檔案"
 
 #: modules/admin/templates/forum/index.phtml:19
 msgid "Votes"
-msgstr ""
+msgstr "投票"
 
 #: modules/admin/templates/forum/index.phtml:21
 #: modules/admin/templates/forum/index.phtml:24
 msgid "Settings"
-msgstr ""
+msgstr "設定"
 
 #: modules/admin/templates/forum/settings.phtml:25
 msgid "Common settings"
-msgstr ""
+msgstr "一般設定"
 
 #: modules/admin/templates/forum/settings.phtml:28
 msgid "Show file counters"
-msgstr ""
+msgstr "顯示檔案計數"
 
 #: modules/admin/templates/forum/settings.phtml:32
 msgid "SEO settings"
-msgstr ""
+msgstr "SEO 設定"
 
 #: modules/admin/templates/forum/settings.phtml:34
 msgid "Forum keywords"
-msgstr ""
+msgstr "論壇關鍵字"
 
 #: modules/admin/templates/forum/settings.phtml:38
 msgid "Forum description"
-msgstr ""
+msgstr "論壇描述"
 
 #: modules/admin/templates/forum/settings.phtml:43
 msgid "Section keywords"
-msgstr ""
+msgstr "版區關鍵字"
 
 #: modules/admin/templates/forum/settings.phtml:45
 #: modules/admin/templates/forum/settings.phtml:50
 msgid "Macros available: #name#, #description#"
-msgstr ""
+msgstr "可用的巨集：#name#、#description#"
 
 #: modules/admin/templates/forum/settings.phtml:48
 msgid "Section description"
-msgstr ""
+msgstr "版區描述"
 
 #: modules/admin/templates/forum/settings.phtml:54
 msgid "Topic keywords"
-msgstr ""
+msgstr "主題關鍵字"
 
 #: modules/admin/templates/forum/settings.phtml:56
 #: modules/admin/templates/forum/settings.phtml:61
 msgid "Macros available: #name#"
-msgstr ""
+msgstr "可用的巨集：#name#"
 
 #: modules/admin/templates/forum/settings.phtml:59
 msgid "Topic description"
-msgstr ""
+msgstr "主題描述"
 
 #: modules/admin/templates/forum/structure.phtml:27
 msgid "View"
-msgstr ""
+msgstr "檢視"
 
 #: modules/admin/templates/index.phtml:4
 msgid "Show admin menu"
-msgstr ""
+msgstr "顯示管理選單"
 
 #: modules/admin/templates/index.phtml:12
 msgid "registered visitors today"
-msgstr ""
+msgstr "今日已註冊的訪客"
 
 #: modules/admin/templates/index.phtml:20
 msgid "users registered today"
-msgstr ""
+msgstr "今日註冊的使用者"
 
 #: modules/admin/templates/index.phtml:28
 msgid "posts on the forum today"
-msgstr ""
+msgstr "今日論壇文章"
 
 #: modules/admin/templates/ip_whois.phtml:50
 msgid "IP Address"
-msgstr ""
+msgstr "IP 位址"
 
 #: modules/admin/templates/ip_whois.phtml:60
 #: modules/admin/templates/search_ip.phtml:49
 msgid "Search results"
-msgstr ""
+msgstr "搜尋結果"
 
 #: modules/admin/templates/ipban.phtml:26
 #: modules/admin/templates/ipban_add.phtml:20
@@ -1537,361 +1537,361 @@ msgstr ""
 #: modules/admin/templates/ipban_search.phtml:19
 #: modules/admin/templates/ipban_search.phtml:20
 msgid "IP address"
-msgstr ""
+msgstr "IP 位址"
 
 #: modules/admin/templates/ipban.phtml:27
 #: modules/admin/templates/ipban_add.phtml:45
 #: modules/admin/templates/ipban_add_confirm.phtml:32
 msgid "Reason"
-msgstr ""
+msgstr "原因"
 
 #: modules/admin/templates/ipban.phtml:61
 msgid "Unban all IP"
-msgstr ""
+msgstr "解除封鎖所有 IP"
 
 #: modules/admin/templates/ipban_add.phtml:24
 #: modules/admin/templates/ipban_add_confirm.phtml:27
 msgid "Ban type"
-msgstr ""
+msgstr "封鎖類型"
 
 #: modules/admin/templates/ipban_add.phtml:39
 #: modules/admin/templates/ipban_add.phtml:40
 msgid "Redirect URL"
-msgstr ""
+msgstr "重新導向網址"
 
 #: modules/admin/templates/ipban_add.phtml:41
 msgid "If the ban on Redirect, then specify the URL"
-msgstr ""
+msgstr "如果封鎖方式為重新導向，請指定網址"
 
 #: modules/admin/templates/ipban_add.phtml:50
 msgid "Example:"
-msgstr ""
+msgstr "範例："
 
 #: modules/admin/templates/ipban_add.phtml:51
 msgid "Ban one address"
-msgstr ""
+msgstr "封鎖單一位址"
 
 #: modules/admin/templates/ipban_add.phtml:52
 msgid "Ban range of address"
-msgstr ""
+msgstr "封鎖位址範圍"
 
 #: modules/admin/templates/ipban_add.phtml:53
 msgid "Ban on a mask. There will banned from the entrie subnet, begining with address 0 and ending with 255"
-msgstr ""
+msgstr "依遮罩封鎖。將封鎖整個子網路，從位址 0 到 255"
 
 #: modules/admin/templates/ipban_add_confirm.phtml:24
 msgid "Ban mode"
-msgstr ""
+msgstr "封鎖模式"
 
 #: modules/admin/templates/ipban_add_confirm.phtml:30
 msgid "Redirect URL:"
-msgstr ""
+msgstr "重新導向網址："
 
 #: modules/admin/templates/ipban_add_confirm.phtml:42
 msgid "Please, check up correctness of the input data"
-msgstr ""
+msgstr "請檢查輸入的資料是否正確"
 
 #: modules/admin/templates/ipban_detail.phtml:26
 msgid "Ban type:"
-msgstr ""
+msgstr "封鎖類型："
 
 #: modules/admin/templates/ipban_detail.phtml:30
 msgid "Redirect to:"
-msgstr ""
+msgstr "重新導向至："
 
 #: modules/admin/templates/ipban_detail.phtml:34
 msgid "Reason:"
-msgstr ""
+msgstr "原因："
 
 #: modules/admin/templates/ipban_detail.phtml:37
 msgid "Banned by:"
-msgstr ""
+msgstr "封鎖者："
 
 #: modules/admin/templates/ipban_detail.phtml:40
 msgid "Date:"
-msgstr ""
+msgstr "日期："
 
 #: modules/admin/templates/ipban_detail.phtml:43
 msgid "Time:"
-msgstr ""
+msgstr "時間："
 
 #: modules/admin/templates/ipban_detail.phtml:48
 msgid "Delete Ban"
-msgstr ""
+msgstr "刪除封鎖"
 
 #: modules/admin/templates/ipban_search.phtml:23
 msgid "Enter a single address, mask and range are not allowed"
-msgstr ""
+msgstr "請輸入單一位址，不允許使用遮罩和範圍"
 
 #: modules/admin/templates/karma.phtml:26
 msgid "Voices per day"
-msgstr ""
+msgstr "每日投票次數"
 
 #: modules/admin/templates/karma.phtml:30
 msgid "Restriction for vote"
-msgstr ""
+msgstr "投票限制"
 
 #: modules/admin/templates/karma.phtml:33
 msgid "Forum posts"
-msgstr ""
+msgstr "論壇文章數"
 
 #: modules/admin/templates/karma.phtml:37
 msgid "General Settings"
-msgstr ""
+msgstr "一般設定"
 
 #: modules/admin/templates/karma.phtml:41
 msgid "Switch module ON"
-msgstr ""
+msgstr "啟用模組"
 
 #: modules/admin/templates/karma.phtml:46
 msgid "Forbid to vote for the administration"
-msgstr ""
+msgstr "禁止對管理人員投票"
 
 #: modules/admin/templates/karma.phtml:52
 msgid "Clear Karma"
-msgstr ""
+msgstr "清除聲望"
 
 #: modules/admin/templates/karma_clean_confirm.phtml:23
 msgid "Clear"
-msgstr ""
+msgstr "清除"
 
 #: modules/admin/templates/languages/index.phtml:25
 msgid "Default language"
-msgstr ""
+msgstr "預設語言"
 
 #: modules/admin/templates/languages/index.phtml:37
 msgid "Update List"
-msgstr ""
+msgstr "更新列表"
 
 #: modules/admin/templates/languages/manage.phtml:36
 msgid "Version:"
-msgstr ""
+msgstr "版本："
 
 #: modules/admin/templates/languages/manage.phtml:38
 msgid "New version:"
-msgstr ""
+msgstr "新版本："
 
 #: modules/admin/templates/languages/manage.phtml:41
 msgid "Installed"
-msgstr ""
+msgstr "已安裝"
 
 #: modules/admin/templates/languages/manage.phtml:43
 msgid "Not installed"
-msgstr ""
+msgstr "未安裝"
 
 #: modules/admin/templates/languages/manage.phtml:48
 msgid "The language files of this language are not writable! "
-msgstr ""
+msgstr "此語言的語言檔案無法寫入！"
 
 #: modules/admin/templates/languages/manage.phtml:53
 msgid "Install"
-msgstr ""
+msgstr "安裝"
 
 #: modules/admin/templates/languages/manage.phtml:56
 msgid "Update"
-msgstr ""
+msgstr "更新"
 
 #: modules/admin/templates/maintenance_tasks.phtml:15
 msgid "Queued"
-msgstr ""
+msgstr "排隊中"
 
 #: modules/admin/templates/maintenance_tasks.phtml:16
 msgid "Running"
-msgstr ""
+msgstr "執行中"
 
 #: modules/admin/templates/maintenance_tasks.phtml:17
 msgid "Completed"
-msgstr ""
+msgstr "已完成"
 
 #: modules/admin/templates/maintenance_tasks.phtml:18
 msgid "Failed"
-msgstr ""
+msgstr "失敗"
 
 #: modules/admin/templates/maintenance_tasks.phtml:35
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
-msgstr ""
+msgstr "背景任務會在一分鐘內由排程器啟動（需要為 \"schedule:run\" 設定 cron）。請重新整理頁面以更新狀態。"
 
 #: modules/admin/templates/maintenance_tasks.phtml:44
 msgid "Background"
-msgstr ""
+msgstr "背景"
 
 #: modules/admin/templates/maintenance_tasks.phtml:58
 msgid "Last run"
-msgstr ""
+msgstr "上次執行"
 
 #: modules/admin/templates/maintenance_tasks.phtml:63
 msgid "Last output"
-msgstr ""
+msgstr "上次輸出"
 
 #: modules/admin/templates/maintenance_tasks.phtml:71
 msgid "Queue the task"
-msgstr ""
+msgstr "將任務加入佇列"
 
 #: modules/admin/templates/maintenance_tasks.phtml:71
 msgid "Run"
-msgstr ""
+msgstr "執行"
 
 #: modules/admin/templates/maintenance_tasks.phtml:79
 msgid "There are no available tasks"
-msgstr ""
+msgstr "沒有可用的任務"
 
 #: modules/admin/templates/reg_list.phtml:37
 msgid "Approve"
-msgstr ""
+msgstr "核准"
 
 #: modules/admin/templates/reg_list.phtml:39
 msgid "Remove IP"
-msgstr ""
+msgstr "移除 IP"
 
 #: modules/admin/templates/reg_list.phtml:51
 msgid "Confirm all"
-msgstr ""
+msgstr "全部確認"
 
 #: modules/admin/templates/search_ip.phtml:33
 msgid "Sample queries:"
-msgstr ""
+msgstr "查詢範例："
 
 #: modules/admin/templates/search_ip.phtml:34
 msgid "Search for a single address"
-msgstr ""
+msgstr "搜尋單一位址"
 
 #: modules/admin/templates/search_ip.phtml:35
 msgid "Search a range address (forbidden to use mask symbol *)"
-msgstr ""
+msgstr "搜尋位址範圍（禁止使用遮罩符號 *）"
 
 #: modules/admin/templates/search_ip.phtml:36
 msgid "Search mask. Will be found all subnet addresses starting with 0 and ending with 255"
-msgstr ""
+msgstr "搜尋遮罩。將找出從 0 到 255 的所有子網路位址"
 
 #: modules/admin/templates/search_ip.phtml:47
 msgid "At your request, nothing found"
-msgstr ""
+msgstr "找不到符合您要求的結果"
 
 #: modules/admin/templates/settings.phtml:27
 msgid "Common Settings"
-msgstr ""
+msgstr "一般設定"
 
 #: modules/admin/templates/settings.phtml:29
 msgid "Web site address without the slash at the end"
-msgstr ""
+msgstr "網站位址（結尾不加斜線）"
 
 #: modules/admin/templates/settings.phtml:33
 msgid "Site copyright"
-msgstr ""
+msgstr "網站版權"
 
 #: modules/admin/templates/settings.phtml:37
 msgid "Site Email"
-msgstr ""
+msgstr "網站電子郵件"
 
 #: modules/admin/templates/settings.phtml:41
 msgid "Max. file size"
-msgstr ""
+msgstr "檔案大小上限"
 
 #: modules/admin/templates/settings.phtml:46
 msgid "Gzip compression"
-msgstr ""
+msgstr "Gzip 壓縮"
 
 #: modules/admin/templates/settings.phtml:51
 msgid "E-mail is required for registration"
-msgstr ""
+msgstr "註冊時必須填寫電子郵件"
 
 #: modules/admin/templates/settings.phtml:55
 msgid "Request a confirmation email to activate the user's account."
-msgstr ""
+msgstr "要求透過確認郵件啟用使用者帳號。"
 
 #: modules/admin/templates/settings.phtml:59
 msgid "Time shift"
-msgstr ""
+msgstr "時差"
 
 #: modules/admin/templates/settings.phtml:65
 msgid "System Time"
-msgstr ""
+msgstr "系統時間"
 
 #: modules/admin/templates/settings.phtml:70
 msgid "META tags"
-msgstr ""
+msgstr "META 標籤"
 
 #: modules/admin/templates/settings.phtml:76
 msgid "Keywords"
-msgstr ""
+msgstr "關鍵字"
 
 #: modules/admin/templates/settings.phtml:85
 msgid "Legal documents"
-msgstr ""
+msgstr "法律文件"
 
 #: modules/admin/templates/settings.phtml:86
 msgid "If the link is filled in, it will be displayed in the site footer."
-msgstr ""
+msgstr "如果填寫了連結，將會顯示在網站頁尾。"
 
 #: modules/admin/templates/settings.phtml:88
 msgid "Privacy Policy"
-msgstr ""
+msgstr "隱私權政策"
 
 #: modules/admin/templates/settings.phtml:92
 msgid "Terms of Use"
-msgstr ""
+msgstr "使用條款"
 
 #: modules/admin/templates/settings.phtml:96
 msgid "Personal Data Processing Policy"
-msgstr ""
+msgstr "個人資料處理政策"
 
 #: modules/admin/templates/settings.phtml:100
 msgid "Cookie Policy"
-msgstr ""
+msgstr "Cookie 政策"
 
 #: modules/admin/templates/settings.phtml:105
 msgid "Themes"
-msgstr ""
+msgstr "佈景主題"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:66
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:66
 msgid "On registration"
-msgstr ""
+msgstr "註冊時"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:112
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:112
 msgid "Antiflood"
-msgstr ""
+msgstr "防洪"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:134
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:134
 msgid "Modules"
-msgstr ""
+msgstr "模組"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:167
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:167
 msgid "News"
-msgstr ""
+msgstr "新聞"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:198
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:222
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:230
 msgid "System"
-msgstr ""
+msgstr "系統"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:223
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:247
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:255
 msgid "Update Smilies"
-msgstr ""
+msgstr "更新表情符號"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:231
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:255
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:263
 msgid "Language Settings"
-msgstr ""
+msgstr "語言設定"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:252
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:284
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:292
 msgid "Security"
-msgstr ""
+msgstr "安全性"
 
 #: modules/admin/templates/system/system_check.phtml:3
 msgid "Required parameters"
-msgstr ""
+msgstr "必要參數"
 
 #: modules/admin/templates/system/system_check.phtml:7
 #: modules/admin/templates/system/system_check.phtml:27
 #: modules/admin/templates/system/system_check.phtml:47
 msgid "Check name"
-msgstr ""
+msgstr "檢查項目"
 
 #: modules/admin/templates/system/system_check.phtml:8
 #: modules/admin/templates/system/system_check.phtml:16
@@ -1900,72 +1900,76 @@ msgstr ""
 #: modules/admin/templates/system/system_check.phtml:48
 #: modules/admin/templates/system/system_check.phtml:56
 msgid "Value"
-msgstr ""
+msgstr "數值"
 
 #: modules/admin/templates/system/system_check.phtml:23
 msgid "Database"
-msgstr ""
+msgstr "資料庫"
 
 #: modules/admin/templates/system/system_check.phtml:43
 msgid "Recommended parameters"
-msgstr ""
+msgstr "建議參數"
 
 #: modules/admin/templates/user_clean_confirm.phtml:23
 msgid "This category includes profiles, recorded more than 6 months ago, with the date of last visit for more than 5 months ago and with zero activity.<br>Can safely remove them."
-msgstr ""
+msgstr "此分類包含註冊超過 6 個月、最後一次造訪在 5 個月以前且沒有任何活動的個人檔案。<br>可以放心刪除。"
 
 #: modules/admin/templates/userlist.phtml:30
 msgid "List is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/admin/templates/users/captcha.phtml:16
 #: modules/admin/templates/users/captcha.phtml:25
 msgid "Verification code"
-msgstr ""
+msgstr "驗證碼"
 
 #: modules/admin/templates/users/captcha.phtml:18
 msgid "Enter verification code"
-msgstr ""
+msgstr "請輸入驗證碼"
 
 #: modules/admin/templates/users/captcha.phtml:34
 msgid "Continue"
-msgstr ""
+msgstr "繼續"
 
 #: modules/admin/templates/users/login.phtml:17
 msgid "Authorization"
-msgstr ""
+msgstr "授權"
 
 #: modules/admin/templates/users/login.phtml:22
 #: modules/admin/templates/users/login.phtml:30
 msgid "Username"
-msgstr ""
+msgstr "使用者名稱"
 
 #: modules/admin/templates/users/login.phtml:34
 #: modules/admin/templates/users/login.phtml:42
 msgid "Password"
-msgstr ""
+msgstr "密碼"
 
 #: modules/admin/templates/usr_del.phtml:22
 msgid "Delete user:"
-msgstr ""
+msgstr "刪除使用者："
 
 #: modules/admin/templates/usr_del.phtml:23
 msgid "Are you sure that you want to delete this user?"
-msgstr ""
+msgstr "確定要刪除此使用者嗎？"
 
 #: modules/admin/templates/usr_del.phtml:39
 msgid "All threads and posts created by the user go in the hidden state"
-msgstr ""
+msgstr "該使用者建立的所有主題和文章將會被隱藏"
 
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:175
 msgid "Collections"
-msgstr ""
+msgstr "收藏"
 
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:191
 msgid "Consents"
-msgstr ""
+msgstr "同意"
 
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:199
+msgid "Contacts"
+msgstr "聯絡人"
+
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:207
 msgid "Cookie banner"
-msgstr ""
+msgstr "Cookie 橫幅"
 

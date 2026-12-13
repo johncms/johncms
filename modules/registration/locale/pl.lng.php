@@ -12,6 +12,7 @@
       'Username' => 'Nazwa użytkownika',
       'Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)' => 'Min. 2, Max. 15 znaków.<br>Dozwolona jest cyrylica, alfabet łaciński, cyfry i symbole - = @ ! ? ~ _ ( ) [ ] . * (bez zera)',
       'Assign a password' => 'Przypisz hasło',
+      'E-mail' => 'Adres e-mail',
       'Select Gender' => 'Wybierz płeć',
       'Man' => 'Mężczyzna',
       'Woman' => 'Kobieta',

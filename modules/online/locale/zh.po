@@ -5,18 +5,18 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/online/locale/online.pot\n"
+"X-Crowdin-File: /9.x/modules/online/locale/online.pot\n"
 "X-Crowdin-File-ID: 496\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:40\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/online/src/Application/Controllers/GuestController.php:36
 #: modules/online/src/Application/FiltersBuilder.php:23
 msgid "Guests"
-msgstr ""
+msgstr "訪客"
 
 #: modules/online/src/Application/Controllers/GuestController.php:38
 #: modules/online/src/Application/Controllers/GuestController.php:56
@@ -28,41 +28,41 @@ msgstr ""
 #: modules/online/src/Application/Controllers/IpController.php:45
 #: modules/online/src/Application/Middlewares/OnlineAdminMiddleware.php:25
 msgid "Online"
-msgstr ""
+msgstr "線上"
 
 #: modules/online/src/Application/Controllers/HistoryController.php:36
 #: modules/online/src/Application/FiltersBuilder.php:19
 msgid "History"
-msgstr ""
+msgstr "歷史紀錄"
 
 #: modules/online/src/Application/Controllers/IndexController.php:36
 msgid "Who is online?"
-msgstr ""
+msgstr "誰在線上？"
 
 #: modules/online/src/Application/Controllers/IpController.php:32
 #: modules/online/src/Application/FiltersBuilder.php:24
 msgid "IP Activity"
-msgstr ""
+msgstr "IP 活動"
 
 #: modules/online/src/Application/FiltersBuilder.php:18
 msgid "Users"
-msgstr ""
+msgstr "使用者"
 
 #: modules/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
 msgid "Access denied"
-msgstr ""
+msgstr "拒絕存取"
 
 #: modules/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:34
 msgid "Guest"
-msgstr ""
+msgstr "訪客"
 
 #: modules/online/templates/ip.phtml:43
 #: modules/online/templates/users.phtml:30
 msgid "List is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/online/templates/ip.phtml:50
 #: modules/online/templates/users.phtml:37
 msgid "Total"
-msgstr ""
+msgstr "總計"
 

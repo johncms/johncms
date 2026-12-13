@@ -16,6 +16,7 @@
       'No' => 'Không',
       'PHP extension PDO must be installed' => 'Tiện ích mở rộng PDO của PHP phải được kích hoạt',
       'Imagick or GD extension' => 'Imagick hoặc GD extension',
+      'You must install the php extension Imagick or GD' => 'Bạn cần kích hoạt tiện ích PHP Imagick hoặc GD',
       'PHP extension zlib must be installed' => 'Tiện ích mở rộng zlib của PHP phải được kích hoạt',
       'PHP extension mbstring must be installed' => 'Tiện ích mở rộng mbstring phải được kích hoạt',
       'PHP extension fileinfo must be installed' => 'PHP extension fileinfo đã được kích hoạt',

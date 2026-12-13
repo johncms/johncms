@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ky\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/admin/locale/admin.pot\n"
+"X-Crowdin-File: /9.x/modules/admin/locale/admin.pot\n"
 "X-Crowdin-File-ID: 474\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-07-12 12:35\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: system/src/Http/Controller/AdminControllerContext.php:50
 #: modules/admin/src/Application/Controllers/DashboardController.php:27
@@ -64,7 +64,6 @@ msgid "Wrong data"
 msgstr "Туура эмес маалымат"
 
 #: modules/admin/src/Application/Controllers/Forum/ForumSettingsController.php:54
-#, fuzzy
 msgid "ERROR: Can not write file `forum.local.php`"
 msgstr "КАТА: `forum.local.php` файлын жазуу мүмкүн эмес"
 
@@ -199,7 +198,7 @@ msgstr "бөлүгү боюнча"
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:250
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:298
 #: modules/admin/templates/sidebar-admin-menu.phtml:277
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:309
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:317
 msgid "Ban by IP"
 msgstr "IP боюнча тыюу салуу"
 
@@ -293,7 +292,6 @@ msgstr "IP тарыхы"
 #: modules/admin/src/Application/Controllers/Settings/ModulesAccessController.php:44
 #: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:46
 #: modules/admin/src/Application/Controllers/Users/KarmaController.php:53
-#, fuzzy
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "КАТА: `system.local.php` файлын жазуу мүмкүн эмес"
 
@@ -419,7 +417,7 @@ msgstr "Антифлудду орнотуу"
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:201
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:229
 #: modules/admin/templates/sidebar-admin-menu.phtml:184
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:208
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:216
 msgid "Counters"
 msgstr "Эсептегичтер"
 
@@ -458,7 +456,7 @@ msgstr "Кирүү укугу"
 #: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 #: modules/admin/templates/sidebar-admin-menu.phtml:215
 #: modules/admin/templates/smilies.phtml:8
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:239
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:247
 msgid "System Settings"
 msgstr "Тутум орнотуулары"
 
@@ -478,7 +476,7 @@ msgstr "Смайлдар"
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:46
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:78
 #: modules/admin/templates/sidebar-admin-menu.phtml:269
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:301
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:309
 msgid "Anti-Spyware"
 msgstr "Антишпион"
 
@@ -507,28 +505,23 @@ msgid "Snapshot successfully created"
 msgstr "Сүрөт ийгиликтүү түзүлдү"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
-#, fuzzy
 msgid "The task has been queued and will start within a minute"
 msgstr "Тапшырма кезекке коюлду жана бир мүнөттүн ичинде башталат"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:61
-#, fuzzy
 msgid "The task has been completed"
 msgstr "Тапшырма аткарылды"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:62
-#, fuzzy
 msgid "The task has failed"
 msgstr "Тапшырма ката менен аяктады"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:67
-#, fuzzy
 msgid "The task is already running"
 msgstr "Тапшырма мурунтан эле аткарылып жатат"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:85
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:271
-#, fuzzy
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:279
 msgid "Maintenance"
 msgstr "Техникалык тейлөө"
 
@@ -536,7 +529,7 @@ msgstr "Техникалык тейлөө"
 #: modules/admin/src/Application/Controllers/System/SystemCheckController.php:27
 #: modules/admin/src/Application/Controllers/System/SystemCheckController.php:31
 #: modules/admin/templates/sidebar-admin-menu.phtml:239
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:263
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:271
 msgid "System check"
 msgstr "Тутумду текшерүү"
 
@@ -1182,12 +1175,10 @@ msgstr "Жандырылган"
 
 #: modules/admin/templates/counters_form.phtml:65
 #: modules/admin/templates/counters_view.phtml:43
-#, fuzzy
 msgid "Load only after cookie consent"
 msgstr "Куки-файлдарга макулдук берилгенден кийин гана жүктөө"
 
 #: modules/admin/templates/counters_form.phtml:68
-#, fuzzy
 msgid "If enabled, the counter code runs only after the visitor accepts the cookie banner. Requires the cookie banner to be enabled."
 msgstr "Күйгүзүлсө, эсептегичтин коду конок куки-баннерди кабыл алгандан кийин гана иштейт. Куки-баннер күйгүзүлгөн болушу керек."
 
@@ -1232,12 +1223,10 @@ msgid "Enable"
 msgstr "Жандыруу"
 
 #: modules/admin/templates/emoticons.phtml:21
-#, fuzzy
 msgid "Rebuild the smilies cache after adding or removing smilies in the assets/emoticons directory"
 msgstr "assets/emoticons каталогуна смайликтерди кошкондон же андан өчүргөндөн кийин смайликтердин кэшин жаңыртыңыз"
 
 #: modules/admin/templates/emoticons.phtml:26
-#, fuzzy
 msgid "Update cache"
 msgstr "Кэшти жаңыртуу"
 
@@ -1703,57 +1692,46 @@ msgid "Update"
 msgstr "Жаңыртуу"
 
 #: modules/admin/templates/maintenance_tasks.phtml:15
-#, fuzzy
 msgid "Queued"
 msgstr "Кезекте"
 
 #: modules/admin/templates/maintenance_tasks.phtml:16
-#, fuzzy
 msgid "Running"
 msgstr "Аткарылып жатат"
 
 #: modules/admin/templates/maintenance_tasks.phtml:17
-#, fuzzy
 msgid "Completed"
 msgstr "Аткарылды"
 
 #: modules/admin/templates/maintenance_tasks.phtml:18
-#, fuzzy
 msgid "Failed"
 msgstr "Ката менен аяктады"
 
 #: modules/admin/templates/maintenance_tasks.phtml:35
-#, fuzzy
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
 msgstr "Фондук тапшырмалар пландоочу тарабынан бир мүнөттүн ичинде башталат (\"schedule:run\" үчүн ырасталган cron талап кылынат). Статусту жаңыртуу үчүн бетти жаңылаңыз."
 
 #: modules/admin/templates/maintenance_tasks.phtml:44
-#, fuzzy
 msgid "Background"
 msgstr "Фондук"
 
 #: modules/admin/templates/maintenance_tasks.phtml:58
-#, fuzzy
 msgid "Last run"
 msgstr "Акыркы жолу аткарылганы"
 
 #: modules/admin/templates/maintenance_tasks.phtml:63
-#, fuzzy
 msgid "Last output"
 msgstr "Акыркы жыйынтык"
 
 #: modules/admin/templates/maintenance_tasks.phtml:71
-#, fuzzy
 msgid "Queue the task"
 msgstr "Тапшырманы кезекке коюу"
 
 #: modules/admin/templates/maintenance_tasks.phtml:71
-#, fuzzy
 msgid "Run"
 msgstr "Аткаруу"
 
 #: modules/admin/templates/maintenance_tasks.phtml:79
-#, fuzzy
 msgid "There are no available tasks"
 msgstr "Жеткиликтүү тапшырмалар жок"
 
@@ -1838,32 +1816,26 @@ msgid "Keywords"
 msgstr "Ачкыч сөздөр"
 
 #: modules/admin/templates/settings.phtml:85
-#, fuzzy
 msgid "Legal documents"
 msgstr "Укуктук документтер"
 
 #: modules/admin/templates/settings.phtml:86
-#, fuzzy
 msgid "If the link is filled in, it will be displayed in the site footer."
 msgstr "Шилтеме толтурулса, ал сайттын ылдыйкы бөлүгүндө көрсөтүлөт."
 
 #: modules/admin/templates/settings.phtml:88
-#, fuzzy
 msgid "Privacy Policy"
 msgstr "Купуялык саясаты"
 
 #: modules/admin/templates/settings.phtml:92
-#, fuzzy
 msgid "Terms of Use"
 msgstr "Колдонуу шарттары"
 
 #: modules/admin/templates/settings.phtml:96
-#, fuzzy
 msgid "Personal Data Processing Policy"
 msgstr "Жеке маалыматтарды иштетүү саясаты"
 
 #: modules/admin/templates/settings.phtml:100
-#, fuzzy
 msgid "Cookie Policy"
 msgstr "Куки-файлдар саясаты"
 
@@ -1892,22 +1864,22 @@ msgid "News"
 msgstr "Жаңылыктар"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:198
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:222
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:230
 msgid "System"
 msgstr "Тутум"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:223
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:247
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:255
 msgid "Update Smilies"
 msgstr "Смайлдарды жаңыртуу"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:231
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:255
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:263
 msgid "Language Settings"
 msgstr "Тилди орнотуулар"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:252
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:284
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:292
 msgid "Security"
 msgstr "Коопсуздук"
 
@@ -1986,17 +1958,18 @@ msgid "All threads and posts created by the user go in the hidden state"
 msgstr "Колдонуучу түзгөн бардык темалар жана билдирүүлөр жашыруун абалга өтөт"
 
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:175
-#, fuzzy
 msgid "Collections"
 msgstr "Жыйнактар"
 
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:191
-#, fuzzy
 msgid "Consents"
 msgstr "Макулдуктар"
 
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:199
-#, fuzzy
+msgid "Contacts"
+msgstr "Байланыштар"
+
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:207
 msgid "Cookie banner"
 msgstr "Куки-баннер"
 

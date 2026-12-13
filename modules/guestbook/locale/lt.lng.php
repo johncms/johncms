@@ -9,6 +9,7 @@
       'All messages older than 1 day were deleted' => 'Ištrinti visi pranešimai, vyresnieji už 1 dieną',
       'Full clearing is finished' => 'Viskas išvalytą sėkmingai',
       'Delete message' => 'Pašalinti pranešimą',
+      'Wrong data' => 'Klaidingi duomenys',
       'Edit message' => 'Redaguoti pranešimą',
       'Guestbook' => 'Svečių Knyga',
       'Admin Club' => 'Admin-Klubas',

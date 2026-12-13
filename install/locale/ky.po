@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ky\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/install/locale/install.pot\n"
+"X-Crowdin-File: /9.x/install/locale/install.pot\n"
 "X-Crowdin-File-ID: 506\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-07-12 12:42\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: install/index.php:66
 #: install/steps/step_1.php:24
@@ -274,7 +274,6 @@ msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" cl
 msgstr "Эгер сизге жардам керек болсо, анда <a href=\"https://forum.kg/\" class=\"text-underline\">кыргыз форумга</a> же <a href=\"https://johncms.com/forum/\" class=\"text-underline\">биздин форумга</a> кириңиз."
 
 #: install/templates/step_5.phtml:12
-#, fuzzy
 msgid "Also, if necessary, you can familiarize yourself with <a href=\"https://docs.johncms.com/\" class=\"text-underline\">the documentation</a>"
 msgstr "Ошондой эле, зарыл болсо, <a href=\"https://docs.johncms.com/\" class=\"text-underline\">документация</a> менен таанышып чыга аласыз"
 

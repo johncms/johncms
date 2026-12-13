@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ky\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/forum/locale/forum.pot\n"
+"X-Crowdin-File: /9.x/modules/forum/locale/forum.pot\n"
 "X-Crowdin-File-ID: 482\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-07-12 12:37\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/forum/src/Application/Controllers/AddFileController.php:47
 #: modules/forum/src/Application/Controllers/AddFileController.php:58
@@ -382,7 +382,7 @@ msgid "Invalid length"
 msgstr "Жараксыз узундук"
 
 #: modules/forum/src/Application/Controllers/ForumSearchController.php:67
-#, fuzzy, php-format
+#, php-format
 msgid "Search results for: %s"
 msgstr "%s боюнча издөөнүн жыйынтыктары"
 
@@ -498,7 +498,6 @@ msgstr "Билдирүүгө жооп берүү"
 #: modules/forum/src/Application/Controllers/RestorePostController.php:75
 #: modules/forum/src/Application/Controllers/RestorePostController.php:91
 #: modules/forum/src/Application/Controllers/RestorePostController.php:92
-#, fuzzy
 msgid "Restore Message"
 msgstr "Билдирүүнү калыбына келтирүү"
 
@@ -558,7 +557,6 @@ msgid "Forum is closed"
 msgstr "Форум жабык"
 
 #: modules/forum/src/Application/Exceptions/ForumErrorCode.php:54
-#, fuzzy
 msgid "Search query must be between 2 and 64 characters"
 msgstr "Издөө сурамы 2ден 64 белгиге чейин болушу керек"
 
@@ -730,27 +728,22 @@ msgid "Other"
 msgstr "Башка"
 
 #: modules/forum/src/Install/Installer.php:43
-#, fuzzy
 msgid "Communication"
 msgstr "Баарлашуу"
 
 #: modules/forum/src/Install/Installer.php:43
-#, fuzzy
 msgid "Free discussion on any topic"
 msgstr "Каалаган тема боюнча эркин талкуу"
 
 #: modules/forum/src/Install/Installer.php:44
-#, fuzzy
 msgid "Off-topic"
 msgstr "Тема сырткары"
 
 #: modules/forum/src/Install/Installer.php:45
-#, fuzzy
 msgid "Dating"
 msgstr "Таанышуу"
 
 #: modules/forum/src/Install/Installer.php:46
-#, fuzzy
 msgid "Site life"
 msgstr "Сайттын жашоосу"
 
@@ -759,7 +752,6 @@ msgid "News"
 msgstr "Жаңылыктар"
 
 #: modules/forum/src/Install/Installer.php:48
-#, fuzzy
 msgid "Suggestions and wishes"
 msgstr "Сунуштар жана каалоолор"
 
@@ -768,12 +760,10 @@ msgid "Miscellaneous"
 msgstr "Ар түрдүү"
 
 #: modules/forum/src/Install/Installer.php:70
-#, fuzzy
 msgid "Hello everyone!"
 msgstr "Баарыңарга салам!"
 
 #: modules/forum/src/Install/Installer.php:106
-#, fuzzy
 msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
 msgstr "<p>Сизди сайтыбызда көргөнүбүзгө кубанычтабыз :)</p><p>Таанышып алалы!</p>"
 
@@ -818,7 +808,6 @@ msgstr "Сурамжылоо"
 
 #: modules/forum/templates/add_poll.phtml:34
 #: modules/forum/templates/edit_poll.phtml:37
-#, fuzzy
 msgid "Maximum length: 200 characters"
 msgstr "Максималдуу узундугу: 200 белги"
 
@@ -1127,7 +1116,6 @@ msgid "Topic"
 msgstr "Тема"
 
 #: modules/forum/templates/restore_post.phtml:30
-#, fuzzy
 msgid "Do you really want to restore this post?"
 msgstr "Бул билдирүүнү калыбына келтирүүнү чын эле каалайсызбы?"
 

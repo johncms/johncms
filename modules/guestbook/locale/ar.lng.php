@@ -9,6 +9,7 @@
       'All messages older than 1 day were deleted' => 'تم حذف جميع الرسائل الأقدم من يوم 1',
       'Full clearing is finished' => 'الانتهاء من تطهير كامل',
       'Delete message' => 'حذف الرسالة',
+      'Wrong data' => 'بيانات خاطئة',
       'Edit message' => 'تحرير الرسالة',
       'Guestbook' => 'سجل الزوار',
       'Admin Club' => 'نادي المشرفين',

@@ -10,6 +10,7 @@
       'Who is online?' => 'Cine este online?',
       'IP Activity' => 'Activitate IP',
       'Users' => 'Utilizatori',
+      'Access denied' => 'Acess interzis',
       'Guest' => 'Oaspete',
       'List is empty' => 'Lista este goală',
       'Total' => 'Toatal',

@@ -9,6 +9,12 @@
       'Checking parameters' => 'مسح المعلمات',
       'Database' => 'قواعد البيانات',
       'Setting' => 'المشهدد',
+      'The PHP version must be at least %s' => 'يجب أن يكون إصدار PHP %s على الأقل',
+      'Yes' => 'نعم',
+      'No' => 'لا',
+      'Continue' => 'متابعه',
+      'E-mail' => 'البريد الإلكتروني',
+      'ATTENTION!' => 'تنبيه!',
     ),
   ),
 );

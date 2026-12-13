@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: tk\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/install/locale/install.pot\n"
+"X-Crowdin-File: /9.x/install/locale/install.pot\n"
 "X-Crowdin-File-ID: 506\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Turkmen\n"
 "Language: tk_TM\n"
-"PO-Revision-Date: 2026-07-12 12:42\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: install/index.php:66
 #: install/steps/step_1.php:24
@@ -42,12 +42,12 @@ msgstr ""
 
 #: install/steps/step_2.php:27
 msgid "PHP version"
-msgstr ""
+msgstr "PHP görnüşi"
 
 #: install/steps/step_2.php:30
 #, php-format
 msgid "The PHP version must be at least %s"
-msgstr ""
+msgstr "PHP görnüşi %s -den pes bolmaly däl"
 
 #: install/steps/step_2.php:34
 #: install/steps/step_2.php:40
@@ -67,39 +67,39 @@ msgstr ""
 
 #: install/steps/step_2.php:36
 msgid "PHP extension PDO must be installed"
-msgstr ""
+msgstr "PHP -däki PDO gurnalan bolmaly"
 
 #: install/steps/step_2.php:39
 msgid "Imagick or GD extension"
-msgstr ""
+msgstr "Düzüm Imagick ýada GD"
 
 #: install/steps/step_2.php:42
 msgid "You must install the php extension Imagick or GD"
-msgstr ""
+msgstr "Siz php Imagick ýada GD gurnamaly"
 
 #: install/steps/step_2.php:45
 msgid "zlib extension"
-msgstr ""
+msgstr "Düzüm zlib"
 
 #: install/steps/step_2.php:48
 msgid "PHP extension zlib must be installed"
-msgstr ""
+msgstr "Hökmany PHP zlib düzümi gurnamaly"
 
 #: install/steps/step_2.php:51
 msgid "mbstring extension"
-msgstr ""
+msgstr "Düzüm mbstring"
 
 #: install/steps/step_2.php:54
 msgid "PHP extension mbstring must be installed"
-msgstr ""
+msgstr "Hökmany PHP mbstring düzümi gurnamaly"
 
 #: install/steps/step_2.php:57
 msgid "fileinfo extension"
-msgstr ""
+msgstr "Düzüm fileinfo"
 
 #: install/steps/step_2.php:60
 msgid "PHP extension fileinfo must be installed"
-msgstr ""
+msgstr "Hökmany PHP fileinfo düzümi gurnamaly"
 
 #: install/steps/step_3.php:124
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
@@ -263,7 +263,7 @@ msgstr ""
 
 #: install/templates/step_5.phtml:7
 msgid "ATTENTION!"
-msgstr ""
+msgstr "Üns beriň!"
 
 #: install/templates/step_5.phtml:8
 msgid "Now you need to delete the folder <b>/install/</b>"

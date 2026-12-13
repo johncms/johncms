@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: id\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/install/locale/install.pot\n"
+"X-Crowdin-File: /9.x/install/locale/install.pot\n"
 "X-Crowdin-File-ID: 506\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Indonesian\n"
 "Language: id_ID\n"
-"PO-Revision-Date: 2026-07-12 12:42\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: install/index.php:66
 #: install/steps/step_1.php:24
@@ -55,7 +55,7 @@ msgstr ""
 #: install/steps/step_2.php:52
 #: install/steps/step_2.php:58
 msgid "Yes"
-msgstr ""
+msgstr "Ya"
 
 #: install/steps/step_2.php:34
 #: install/steps/step_2.php:40
@@ -63,7 +63,7 @@ msgstr ""
 #: install/steps/step_2.php:52
 #: install/steps/step_2.php:58
 msgid "No"
-msgstr ""
+msgstr "Tidak"
 
 #: install/steps/step_2.php:36
 msgid "PHP extension PDO must be installed"
@@ -165,7 +165,7 @@ msgstr ""
 #: install/templates/step_3.phtml:92
 #: install/templates/step_4.phtml:81
 msgid "Continue"
-msgstr ""
+msgstr "Lanjutkan"
 
 #: install/templates/step_2.phtml:3
 msgid "Checking extensions"
@@ -263,7 +263,7 @@ msgstr ""
 
 #: install/templates/step_5.phtml:7
 msgid "ATTENTION!"
-msgstr ""
+msgstr "PERHATIAN!"
 
 #: install/templates/step_5.phtml:8
 msgid "Now you need to delete the folder <b>/install/</b>"

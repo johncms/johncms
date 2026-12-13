@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ka\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/install/locale/install.pot\n"
+"X-Crowdin-File: /9.x/install/locale/install.pot\n"
 "X-Crowdin-File-ID: 506\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Georgian\n"
 "Language: ka_GE\n"
-"PO-Revision-Date: 2026-07-12 12:41\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: install/index.php:66
 #: install/steps/step_1.php:24
@@ -42,12 +42,12 @@ msgstr ""
 
 #: install/steps/step_2.php:27
 msgid "PHP version"
-msgstr ""
+msgstr "PHP ვერსია"
 
 #: install/steps/step_2.php:30
 #, php-format
 msgid "The PHP version must be at least %s"
-msgstr ""
+msgstr "PHP ვერსია  უნდა იყოს %s ან მეტი"
 
 #: install/steps/step_2.php:34
 #: install/steps/step_2.php:40
@@ -67,19 +67,19 @@ msgstr ""
 
 #: install/steps/step_2.php:36
 msgid "PHP extension PDO must be installed"
-msgstr ""
+msgstr "PHP-ს PDO დამატება უნდა იყოს დაინსტალებული"
 
 #: install/steps/step_2.php:39
 msgid "Imagick or GD extension"
-msgstr ""
+msgstr "Imagick ან GD დამატება"
 
 #: install/steps/step_2.php:42
 msgid "You must install the php extension Imagick or GD"
-msgstr ""
+msgstr "თქვენ უნდა დააინსტალოთ დამატება  Imagick ან GD"
 
 #: install/steps/step_2.php:45
 msgid "zlib extension"
-msgstr ""
+msgstr "zlib დამატება"
 
 #: install/steps/step_2.php:48
 msgid "PHP extension zlib must be installed"
@@ -87,7 +87,7 @@ msgstr ""
 
 #: install/steps/step_2.php:51
 msgid "mbstring extension"
-msgstr ""
+msgstr "mbstring დამატება"
 
 #: install/steps/step_2.php:54
 msgid "PHP extension mbstring must be installed"
@@ -263,7 +263,7 @@ msgstr ""
 
 #: install/templates/step_5.phtml:7
 msgid "ATTENTION!"
-msgstr ""
+msgstr "ყურადღება!"
 
 #: install/templates/step_5.phtml:8
 msgid "Now you need to delete the folder <b>/install/</b>"

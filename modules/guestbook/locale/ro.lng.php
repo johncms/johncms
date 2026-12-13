@@ -9,6 +9,7 @@
       'All messages older than 1 day were deleted' => 'Toate mesajele mai vechi de o zi au fost sterse',
       'Full clearing is finished' => 'Stergere totala finalizata',
       'Delete message' => 'Şterge mesajul',
+      'Wrong data' => 'Date gresite',
       'Edit message' => 'Editeaza mesaj',
       'Admin Club' => 'Club-Admin',
       'Guestbook is closed' => 'Guestbook este închis',

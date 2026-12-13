@@ -9,6 +9,7 @@
       'All messages older than 1 day were deleted' => '1 kundan oldingi barcha xabarlar o\'chirildi',
       'Full clearing is finished' => 'To\'liq tozalash yakunlandi',
       'Delete message' => 'Xabarlarni o‘chirish',
+      'Wrong data' => 'Noto\'g\'ri ma\'lumotlar',
       'Edit message' => 'Habarni tahrirlash',
       'Guestbook' => 'Mehmonlar kitobi',
       'Guestbook is closed' => 'Mehmonlar kitobi yopiq',

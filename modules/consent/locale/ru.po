@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:45
 msgid "Record deleted"
@@ -41,14 +41,6 @@ msgstr "Редактирование согласия"
 #: modules/consent/templates/admin/list.phtml:20
 msgid "Add consent"
 msgstr "Добавить согласие"
-
-#: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:141
-msgid "Registration form"
-msgstr "Форма регистрации"
-
-#: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:142
-msgid "Contacts form"
-msgstr "Форма обратной связи"
 
 #: modules/consent/src/Application/Controllers/Admin/ConsentLogController.php:32
 #: modules/consent/templates/admin/list.phtml:21
@@ -88,10 +80,6 @@ msgstr "Текст баннера"
 msgid "Leave empty to use the default text with a link to the Privacy Policy."
 msgstr "Оставьте пустым, чтобы использовать текст по умолчанию со ссылкой на Политику конфиденциальности."
 
-#: modules/consent/templates/admin/cookie-banner.phtml:38
-msgid "You can use simple HTML tags in the text, for example links:"
-msgstr "В тексте можно использовать простые HTML-теги, например ссылки:"
-
 #: modules/consent/templates/admin/cookie-banner.phtml:61
 #: modules/consent/templates/admin/delete.phtml:17
 #: modules/consent/templates/admin/form.phtml:80
@@ -129,8 +117,8 @@ msgid "Context"
 msgstr "Контекст"
 
 #: modules/consent/templates/admin/form.phtml:39
-msgid "The form where the consent is shown. Pick one of the suggestions or type the context of your own form."
-msgstr "Форма, в которой показывается согласие. Выберите один из вариантов или введите контекст своей формы."
+msgid "Where the consent is shown, e.g. register, feedback, newsletter."
+msgstr "Где показывается согласие, например: register, feedback, newsletter."
 
 #: modules/consent/templates/admin/form.phtml:43
 #: modules/consent/templates/admin/list.phtml:32
@@ -197,22 +185,4 @@ msgstr "Гость"
 #: modules/consent/templates/admin/log.phtml:54
 msgid "Back"
 msgstr "Назад"
-
-#: modules/consent/templates/admin/form.phtml:66
-msgid ""
-"Shown next to the checkbox in the form. HTML is allowed, for example links to "
-"other pages:"
-msgstr ""
-"Отображается рядом с чекбоксом в форме. Допускается HTML, например ссылки на "
-"другие страницы:"
-
-#: modules/consent/templates/admin/form.phtml:79
-msgid ""
-"Full text of the consent, shown on a separate page. Leave it empty if the "
-"consent has no page of its own: then the checkbox shows only the title, "
-"without a link to the text."
-msgstr ""
-"Полный текст согласия, отображается на отдельной странице. Оставьте поле "
-"пустым, если у согласия нет собственной страницы: тогда рядом с чекбоксом "
-"будет показан только заголовок, без ссылки на текст."
 

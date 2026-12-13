@@ -12,6 +12,7 @@
       'Username' => 'Vartotojo vardas',
       'Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)' => 'Min. 2, maks. 20 simbolių. < br / > leidžiama rusų ir lotynų abėcėlės, skaičių ir simbolių raštai - = @!? ~ _ ( ) [ ] . * (Išskyrus nulį)',
       'Assign a password' => 'Priskirti slaptažodį',
+      'E-mail' => 'El. paštas',
       'Select Gender' => 'Pasirinkite lytį',
       'Man' => 'Vyras',
       'Woman' => 'Moteris',

@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/forum/locale/forum.pot\n"
+"X-Crowdin-File: /9.x/modules/forum/locale/forum.pot\n"
 "X-Crowdin-File-ID: 482\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:37\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/forum/src/Application/Controllers/AddFileController.php:47
 #: modules/forum/src/Application/Controllers/AddFileController.php:58
@@ -74,17 +74,17 @@ msgstr ""
 #: modules/forum/templates/new_topic.phtml:111
 #: modules/forum/templates/reply_message.phtml:58
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/forum/src/Application/Controllers/AddFileController.php:55
 #: modules/forum/src/Application/Controllers/AddFileController.php:89
 msgid "Add file"
-msgstr ""
+msgstr "新增檔案"
 
 #: modules/forum/src/Application/Controllers/AddFileController.php:56
 #: modules/forum/src/Application/Exceptions/ForumErrorCode.php:56
 msgid "The time allotted for the file upload has expired"
-msgstr ""
+msgstr "檔案上傳時間已逾時"
 
 #: modules/forum/src/Application/Controllers/AddFileController.php:90
 #: modules/forum/src/Application/Controllers/AddFileController.php:91
@@ -94,7 +94,7 @@ msgstr ""
 #: modules/forum/src/Application/UseCases/AttachFileToPostUseCase.php:46
 #: modules/forum/src/Application/UseCases/AttachFileToPostUseCase.php:72
 msgid "Error uploading file"
-msgstr ""
+msgstr "上傳檔案時發生錯誤"
 
 #: modules/forum/src/Application/Controllers/AddFileController.php:93
 #: modules/forum/src/Application/Controllers/AddVoteController.php:105
@@ -102,7 +102,7 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/ForumSearchController.php:58
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:127
 msgid "Repeat"
-msgstr ""
+msgstr "重試"
 
 #: modules/forum/src/Application/Controllers/AddFileController.php:106
 #: modules/forum/src/Application/Controllers/AddFileController.php:107
@@ -113,7 +113,7 @@ msgstr ""
 #: modules/forum/templates/topic.phtml:137
 #: modules/forum/templates/topic.phtml:449
 msgid "Add File"
-msgstr ""
+msgstr "新增檔案"
 
 #: modules/forum/src/Application/Controllers/AddVoteController.php:49
 #: modules/forum/src/Application/Controllers/AddVoteController.php:50
@@ -123,7 +123,7 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/AddVoteController.php:101
 #: modules/forum/templates/topic.phtml:396
 msgid "Add Poll"
-msgstr ""
+msgstr "新增投票"
 
 #: modules/forum/src/Application/Controllers/AddVoteController.php:51
 #: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:65
@@ -153,26 +153,26 @@ msgstr ""
 #: modules/forum/src/Application/Exceptions/ForumErrorCode.php:52
 #: modules/forum/src/Application/Exceptions/ForumErrorCode.php:53
 msgid "Wrong data"
-msgstr ""
+msgstr "資料錯誤"
 
 #: modules/forum/src/Application/Controllers/AddVoteController.php:90
 msgid "Poll added"
-msgstr ""
+msgstr "投票已新增"
 
 #: modules/forum/src/Application/Controllers/AddVoteController.php:92
 #: modules/forum/src/Application/Controllers/EditVoteController.php:108
 msgid "Continue"
-msgstr ""
+msgstr "繼續"
 
 #: modules/forum/src/Application/Controllers/AddVoteController.php:103
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "必填欄位尚未填寫"
 
 #: modules/forum/src/Application/Controllers/AddVoteController.php:114
 #: modules/forum/src/Application/Controllers/EditVoteController.php:137
 #: modules/forum/src/Application/Controllers/EditVoteController.php:149
 msgid "Answer"
-msgstr ""
+msgstr "選項"
 
 #: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:62
 #: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:63
@@ -185,16 +185,16 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:118
 #: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:119
 msgid "Delete posts"
-msgstr ""
+msgstr "刪除文章"
 
 #: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:79
 #: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:108
 msgid "You did not choose something to delete"
-msgstr ""
+msgstr "您沒有選擇要刪除的項目"
 
 #: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:94
 msgid "Marked posts are deleted"
-msgstr ""
+msgstr "已刪除標記的文章"
 
 #: modules/forum/src/Application/Controllers/ChangeTopicController.php:40
 #: modules/forum/src/Application/Controllers/ChangeTopicController.php:41
@@ -202,7 +202,7 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/ChangeTopicController.php:99
 #: modules/forum/templates/topic.phtml:403
 msgid "Change the topic"
-msgstr ""
+msgstr "變更主題"
 
 #: modules/forum/src/Application/Controllers/ClearFilterByAuthorController.php:42
 #: modules/forum/src/Application/Controllers/ClearFilterByAuthorController.php:43
@@ -221,7 +221,7 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:74
 #: modules/forum/templates/topic.phtml:479
 msgid "Filter by author"
-msgstr ""
+msgstr "依作者篩選"
 
 #: modules/forum/src/Application/Controllers/ClearForumSearchHistoryController.php:44
 #: modules/forum/src/Application/Controllers/ClearForumSearchHistoryController.php:45
@@ -230,7 +230,7 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/ForumSearchController.php:68
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:91
 msgid "Forum search"
-msgstr ""
+msgstr "論壇搜尋"
 
 #: modules/forum/src/Application/Controllers/CuratorsController.php:47
 #: modules/forum/src/Application/Controllers/CuratorsController.php:48
@@ -240,13 +240,13 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/DeleteTopicController.php:57
 #: modules/forum/templates/topic.phtml:468
 msgid "Curators"
-msgstr ""
+msgstr "管理者"
 
 #: modules/forum/src/Application/Controllers/CuratorsController.php:49
 #: modules/forum/src/Application/Controllers/DeleteTopicController.php:58
 #: modules/forum/src/Application/ForumUtils.php:71
 msgid "Topic has been deleted or does not exists"
-msgstr ""
+msgstr "主題已被刪除或不存在"
 
 #: modules/forum/src/Application/Controllers/DeletePostController.php:46
 #: modules/forum/src/Application/Controllers/DeletePostController.php:57
@@ -257,14 +257,14 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/RestorePostController.php:46
 #: modules/forum/src/Application/Controllers/RestorePostController.php:57
 msgid "Error"
-msgstr ""
+msgstr "錯誤"
 
 #: modules/forum/src/Application/Controllers/DeletePostController.php:47
 #: modules/forum/src/Application/Controllers/DeletePostFileController.php:50
 #: modules/forum/src/Application/Controllers/EditPostController.php:55
 #: modules/forum/src/Application/Controllers/RestorePostController.php:47
 msgid "Message does not exists or has been deleted"
-msgstr ""
+msgstr "訊息不存在或已被刪除"
 
 #: modules/forum/src/Application/Controllers/DeletePostController.php:49
 #: modules/forum/src/Application/Controllers/DeletePostFileController.php:52
@@ -300,25 +300,25 @@ msgstr ""
 #: modules/forum/templates/new_topics.phtml:124
 #: modules/forum/templates/show_post.phtml:152
 msgid "Forum"
-msgstr ""
+msgstr "論壇"
 
 #: modules/forum/src/Application/Controllers/DeletePostController.php:75
 #: modules/forum/src/Application/Controllers/DeletePostController.php:93
 #: modules/forum/src/Application/Controllers/DeletePostController.php:94
 msgid "Delete Message"
-msgstr ""
+msgstr "刪除訊息"
 
 #: modules/forum/src/Application/Controllers/DeletePostFileController.php:78
 #: modules/forum/src/Application/Controllers/DeletePostFileController.php:94
 #: modules/forum/src/Application/Controllers/DeletePostFileController.php:95
 msgid "Delete file"
-msgstr ""
+msgstr "刪除檔案"
 
 #: modules/forum/src/Application/Controllers/DeleteTopicController.php:80
 #: modules/forum/src/Application/Controllers/DeleteTopicController.php:81
 #: modules/forum/templates/topic.phtml:415
 msgid "Delete Topic"
-msgstr ""
+msgstr "刪除主題"
 
 #: modules/forum/src/Application/Controllers/DeleteVoteController.php:49
 #: modules/forum/src/Application/Controllers/DeleteVoteController.php:62
@@ -326,31 +326,31 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/DeleteVoteController.php:75
 #: modules/forum/templates/topic.phtml:394
 msgid "Delete Poll"
-msgstr ""
+msgstr "刪除投票"
 
 #: modules/forum/src/Application/Controllers/DeleteVoteController.php:64
 msgid "Poll deleted"
-msgstr ""
+msgstr "投票已刪除"
 
 #: modules/forum/src/Application/Controllers/DownloadFileController.php:46
 msgid "Download file"
-msgstr ""
+msgstr "下載檔案"
 
 #: modules/forum/src/Application/Controllers/DownloadFileController.php:48
 msgid "File does not exist"
-msgstr ""
+msgstr "檔案不存在"
 
 #: modules/forum/src/Application/Controllers/EditPostController.php:81
 #: modules/forum/src/Application/Controllers/EditPostController.php:98
 #: modules/forum/src/Application/Controllers/EditPostController.php:122
 #: modules/forum/src/Application/Controllers/EditPostController.php:123
 msgid "Edit Message"
-msgstr ""
+msgstr "編輯訊息"
 
 #: modules/forum/src/Application/Controllers/EditPostController.php:83
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:125
 msgid "You have not entered the message"
-msgstr ""
+msgstr "您尚未輸入訊息"
 
 #: modules/forum/src/Application/Controllers/EditVoteController.php:51
 #: modules/forum/src/Application/Controllers/EditVoteController.php:52
@@ -360,35 +360,35 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/EditVoteController.php:158
 #: modules/forum/templates/topic.phtml:393
 msgid "Edit Poll"
-msgstr ""
+msgstr "編輯投票"
 
 #: modules/forum/src/Application/Controllers/EditVoteController.php:71
 #: modules/forum/src/Application/Controllers/EditVoteController.php:72
 msgid "Delete Answer"
-msgstr ""
+msgstr "刪除選項"
 
 #: modules/forum/src/Application/Controllers/EditVoteController.php:106
 msgid "Poll changed"
-msgstr ""
+msgstr "投票已變更"
 
 #: modules/forum/src/Application/Controllers/ForumFilesController.php:54
 #: modules/forum/src/Application/Controllers/ForumFilesController.php:55
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:117
 msgid "Forum Files"
-msgstr ""
+msgstr "論壇檔案"
 
 #: modules/forum/src/Application/Controllers/ForumSearchController.php:56
 msgid "Invalid length"
-msgstr ""
+msgstr "長度無效"
 
 #: modules/forum/src/Application/Controllers/ForumSearchController.php:67
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "%s 的搜尋結果"
 
 #: modules/forum/src/Application/Controllers/LatestTopicsController.php:27
 msgid "Last 10"
-msgstr ""
+msgstr "最新 10 則"
 
 #: modules/forum/src/Application/Controllers/LatestTopicsController.php:37
 #: modules/forum/src/Application/Controllers/UnreadTopicsController.php:65
@@ -399,7 +399,7 @@ msgstr ""
 #: modules/forum/templates/files_sections.phtml:53
 #: modules/forum/templates/filter_by_author.phtml:40
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:46
 #: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:47
@@ -408,16 +408,16 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/UnreadTopicsController.php:53
 #: modules/forum/templates/header.phtml:31
 msgid "Unread"
-msgstr ""
+msgstr "未讀"
 
 #: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:64
 msgid "All topics marked as read"
-msgstr ""
+msgstr "所有主題已標記為已讀"
 
 #: modules/forum/src/Application/Controllers/MoveTopicController.php:95
 #: modules/forum/src/Application/Controllers/MoveTopicController.php:96
 msgid "Move topic"
-msgstr ""
+msgstr "移動主題"
 
 #: modules/forum/src/Application/Controllers/NewMessageController.php:57
 #: modules/forum/src/Application/Controllers/NewMessageController.php:71
@@ -434,40 +434,40 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:136
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:150
 msgid "New message"
-msgstr ""
+msgstr "新訊息"
 
 #: modules/forum/src/Application/Controllers/NewMessageController.php:58
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:58
 #: modules/forum/src/Application/Exceptions/ForumErrorCode.php:37
 #: modules/forum/src/Application/Exceptions/ForumErrorCode.php:51
 msgid "Access forbidden"
-msgstr ""
+msgstr "禁止存取"
 
 #: modules/forum/src/Application/Controllers/NewMessageController.php:73
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:76
 msgid "You cannot write in a closed topic"
-msgstr ""
+msgstr "您無法在已關閉的主題中發文"
 
 #: modules/forum/src/Application/Controllers/NewMessageController.php:87
 #: modules/forum/src/Application/Controllers/NewTopicController.php:74
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:103
 #, php-format
 msgid "You cannot add the message so often<br>Please, wait %d sec."
-msgstr ""
+msgstr "您發文的頻率過高<br>請等待 %d 秒。"
 
 #: modules/forum/src/Application/Controllers/NewMessageController.php:110
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:138
 msgid "Text is too short"
-msgstr ""
+msgstr "內容太短"
 
 #: modules/forum/src/Application/Controllers/NewMessageController.php:124
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:152
 msgid "Message already exists"
-msgstr ""
+msgstr "訊息已存在"
 
 #: modules/forum/src/Application/Controllers/NewTopicController.php:60
 msgid "Go to Section"
-msgstr ""
+msgstr "前往版區"
 
 #: modules/forum/src/Application/Controllers/NewTopicController.php:72
 #: modules/forum/src/Application/Controllers/NewTopicController.php:153
@@ -475,90 +475,90 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/NewTopicController.php:158
 #: modules/forum/templates/topics.phtml:47
 msgid "New Topic"
-msgstr ""
+msgstr "新主題"
 
 #: modules/forum/src/Application/Controllers/PollVotersController.php:61
 #: modules/forum/src/Application/Controllers/PollVotersController.php:69
 msgid "Who voted in the poll"
-msgstr ""
+msgstr "誰參與了投票"
 
 #: modules/forum/src/Application/Controllers/PollVotersController.php:80
 msgid "No one has voted in this poll yet"
-msgstr ""
+msgstr "目前還沒有人參與此投票"
 
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:89
 msgid "You can not reply to your own message"
-msgstr ""
+msgstr "您不能回覆自己的訊息"
 
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:202
 #: modules/forum/src/Application/Controllers/ReplyMessageController.php:203
 msgid "Reply to message"
-msgstr ""
+msgstr "回覆訊息"
 
 #: modules/forum/src/Application/Controllers/RestorePostController.php:75
 #: modules/forum/src/Application/Controllers/RestorePostController.php:91
 #: modules/forum/src/Application/Controllers/RestorePostController.php:92
 msgid "Restore Message"
-msgstr ""
+msgstr "還原訊息"
 
 #: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:76
 msgid "You have not selected any author"
-msgstr ""
+msgstr "您沒有選擇任何作者"
 
 #: modules/forum/src/Application/Controllers/ShowPostController.php:43
 #: modules/forum/src/Application/Controllers/ShowPostController.php:100
 #: modules/forum/src/Application/Controllers/ShowPostController.php:105
 msgid "Show post"
-msgstr ""
+msgstr "顯示文章"
 
 #: modules/forum/src/Application/Controllers/SubmitVoteController.php:56
 msgid "Vote accepted"
-msgstr ""
+msgstr "投票已接受"
 
 #: modules/forum/src/Application/Controllers/TopicsPeriodController.php:57
 #, php-format
 msgid "All for period %d hours"
-msgstr ""
+msgstr "%d 小時內的所有內容"
 
 #: modules/forum/src/Application/Controllers/TopicsPeriodController.php:69
 msgid "There is nothing new in this forum for selected period"
-msgstr ""
+msgstr "所選期間內此論壇沒有新內容"
 
 #: modules/forum/src/Application/Controllers/UploadFileController.php:39
 #: modules/forum/src/Application/Controllers/UploadFileController.php:50
 msgid "Access denied"
-msgstr ""
+msgstr "拒絕存取"
 
 #: modules/forum/src/Application/Controllers/UploadFileController.php:62
 msgid "Only images are allowed"
-msgstr ""
+msgstr "只允許圖片"
 
 #: modules/forum/src/Application/Controllers/ViewForumVisitorsController.php:53
 #: modules/forum/templates/index.phtml:77
 #: modules/forum/templates/section.phtml:68
 #: modules/forum/templates/topics.phtml:123
 msgid "Who in Forum"
-msgstr ""
+msgstr "誰在論壇"
 
 #: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:49
 #: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:75
 #: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:85
 #: modules/forum/templates/who.phtml:32
 msgid "Who in Topic"
-msgstr ""
+msgstr "誰在主題中"
 
 #: modules/forum/src/Application/Exceptions/ForumErrorCode.php:49
 msgid "For registered users only"
-msgstr ""
+msgstr "僅限已註冊使用者"
 
 #: modules/forum/src/Application/Exceptions/ForumErrorCode.php:50
 #: modules/forum/templates/header.phtml:20
 msgid "Forum is closed"
-msgstr ""
+msgstr "論壇已關閉"
 
 #: modules/forum/src/Application/Exceptions/ForumErrorCode.php:54
 msgid "Search query must be between 2 and 64 characters"
-msgstr ""
+msgstr "搜尋關鍵字長度必須介於 2 到 64 個字元之間"
 
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:87
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:96
@@ -567,213 +567,213 @@ msgstr ""
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:136
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:156
 msgid "In the forum Main"
-msgstr ""
+msgstr "在論壇首頁"
 
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:88
 msgid "Here, in the List"
-msgstr ""
+msgstr "在列表中"
 
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:89
 msgid "Looking forum files"
-msgstr ""
+msgstr "正在瀏覽論壇檔案"
 
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:90
 msgid "In the unreads"
-msgstr ""
+msgstr "在未讀內容中"
 
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:107
 msgid "In the Category"
-msgstr ""
+msgstr "在分類中"
 
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:117
 msgid "In the Section"
-msgstr ""
+msgstr "在版區中"
 
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:142
 msgid "Answers in the Topic"
-msgstr ""
+msgstr "正在回覆主題"
 
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:146
 msgid "Writes in the Topic"
-msgstr ""
+msgstr "正在主題中發文"
 
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:149
 #: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:159
 msgid "In the Topic"
-msgstr ""
+msgstr "在主題中"
 
 #: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:43
 #: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:71
 msgid "Guest"
-msgstr ""
+msgstr "訪客"
 
 #: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:92
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
 #: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:90
 msgid "Forum moderator"
-msgstr ""
+msgstr "論壇版主"
 
 #: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:93
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
 #: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:91
 msgid "Download moderator"
-msgstr ""
+msgstr "下載區版主"
 
 #: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:94
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:300
 #: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:92
 msgid "Library moderator"
-msgstr ""
+msgstr "圖書館版主"
 
 #: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:95
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:301
 #: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:93
 msgid "Super moderator"
-msgstr ""
+msgstr "超級版主"
 
 #: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:96
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:302
 #: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:94
 msgid "Administrator"
-msgstr ""
+msgstr "管理員"
 
 #: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:97
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:303
 #: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:95
 msgid "Supervisor"
-msgstr ""
+msgstr "監督者"
 
 #: modules/forum/src/Application/UseCases/AttachFileToPostUseCase.php:55
 msgid "File size exceed"
-msgstr ""
+msgstr "檔案大小超過上限"
 
 #: modules/forum/src/Application/UseCases/AttachFileToPostUseCase.php:61
 msgid "The forbidden file format.<br>You can upload files of the following extension"
-msgstr ""
+msgstr "禁止的檔案格式。<br>您可以上傳以下副檔名的檔案"
 
 #: modules/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:29
 msgid "You cannot edit posts of higher administration"
-msgstr ""
+msgstr "您無法編輯更高層級管理人員的文章"
 
 #: modules/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:37
 msgid "You are trying to change another's post"
-msgstr ""
+msgstr "您正在嘗試修改他人的文章"
 
 #: modules/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:54
 msgid "Your message not already latest, you cannot change it"
-msgstr ""
+msgstr "您的訊息已不是最新一則，無法修改"
 
 #: modules/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:58
 msgid "You cannot edit your posts after 5 minutes"
-msgstr ""
+msgstr "發文超過 5 分鐘後便無法編輯"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:69
 #: modules/forum/templates/topics.phtml:31
 msgid "Category Files"
-msgstr ""
+msgstr "分類檔案"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:87
 msgid "Section files"
-msgstr ""
+msgstr "版區檔案"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:105
 #: modules/forum/templates/topic.phtml:38
 msgid "Topic Files"
-msgstr ""
+msgstr "主題檔案"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:148
 #: modules/forum/templates/files_list.phtml:32
 #: modules/forum/templates/files_sections.phtml:32
 msgid "New Files"
-msgstr ""
+msgstr "新檔案"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:180
 msgid "List of sections"
-msgstr ""
+msgstr "版區列表"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:313
 msgid "Windows applications"
-msgstr ""
+msgstr "Windows 應用程式"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:314
 msgid "Java applications"
-msgstr ""
+msgstr "Java 應用程式"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:315
 msgid "SIS"
-msgstr ""
+msgstr "SIS"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:316
 msgid "txt"
-msgstr ""
+msgstr "txt"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:317
 msgid "Pictures"
-msgstr ""
+msgstr "圖片"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:318
 msgid "Archive"
-msgstr ""
+msgstr "壓縮檔"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:319
 msgid "Videos"
-msgstr ""
+msgstr "影片"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:320
 msgid "MP3"
-msgstr ""
+msgstr "MP3"
 
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:321
 msgid "Other"
-msgstr ""
+msgstr "其他"
 
 #: modules/forum/src/Install/Installer.php:43
 msgid "Communication"
-msgstr ""
+msgstr "交流"
 
 #: modules/forum/src/Install/Installer.php:43
 msgid "Free discussion on any topic"
-msgstr ""
+msgstr "任何主題的自由討論"
 
 #: modules/forum/src/Install/Installer.php:44
 msgid "Off-topic"
-msgstr ""
+msgstr "閒聊"
 
 #: modules/forum/src/Install/Installer.php:45
 msgid "Dating"
-msgstr ""
+msgstr "交友"
 
 #: modules/forum/src/Install/Installer.php:46
 msgid "Site life"
-msgstr ""
+msgstr "網站動態"
 
 #: modules/forum/src/Install/Installer.php:47
 msgid "News"
-msgstr ""
+msgstr "新聞"
 
 #: modules/forum/src/Install/Installer.php:48
 msgid "Suggestions and wishes"
-msgstr ""
+msgstr "建議與願望"
 
 #: modules/forum/src/Install/Installer.php:49
 msgid "Miscellaneous"
-msgstr ""
+msgstr "其他"
 
 #: modules/forum/src/Install/Installer.php:70
 msgid "Hello everyone!"
-msgstr ""
+msgstr "大家好！"
 
 #: modules/forum/src/Install/Installer.php:106
 msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
-msgstr ""
+msgstr "<p>歡迎來到我們的網站 :)</p><p>一起來認識彼此吧！</p>"
 
 #: modules/forum/templates/add_file.phtml:29
 msgid "File attached"
-msgstr ""
+msgstr "檔案已附加"
 
 #: modules/forum/templates/add_file.phtml:32
 msgid "Add more"
-msgstr ""
+msgstr "繼續新增"
 
 #: modules/forum/templates/add_file.phtml:33
 #: modules/forum/templates/add_file.phtml:48
@@ -785,81 +785,81 @@ msgstr ""
 #: modules/forum/templates/move_topic.phtml:52
 #: modules/forum/templates/show_post.phtml:151
 msgid "Back to topic"
-msgstr ""
+msgstr "返回主題"
 
 #: modules/forum/templates/add_file.phtml:40
 msgid "Choose file"
-msgstr ""
+msgstr "選擇檔案"
 
 #: modules/forum/templates/add_file.phtml:44
 msgid "Max. Size"
-msgstr ""
+msgstr "大小上限"
 
 #: modules/forum/templates/add_file.phtml:47
 msgid "Upload"
-msgstr ""
+msgstr "上傳"
 
 #: modules/forum/templates/add_poll.phtml:31
 #: modules/forum/templates/add_poll.phtml:32
 #: modules/forum/templates/edit_poll.phtml:34
 #: modules/forum/templates/edit_poll.phtml:35
 msgid "Poll"
-msgstr ""
+msgstr "投票"
 
 #: modules/forum/templates/add_poll.phtml:34
 #: modules/forum/templates/edit_poll.phtml:37
 msgid "Maximum length: 200 characters"
-msgstr ""
+msgstr "最大長度：200 個字元"
 
 #: modules/forum/templates/add_poll.phtml:37
 #: modules/forum/templates/edit_poll.phtml:40
 msgid "Answers"
-msgstr ""
+msgstr "選項"
 
 #: modules/forum/templates/add_poll.phtml:43
 #: modules/forum/templates/edit_poll.phtml:53
 msgid "Maximum length: 150 characters"
-msgstr ""
+msgstr "最大長度：150 個字元"
 
 #: modules/forum/templates/add_poll.phtml:49
 #: modules/forum/templates/edit_poll.phtml:59
 msgid "Add Answer"
-msgstr ""
+msgstr "新增選項"
 
 #: modules/forum/templates/add_poll.phtml:52
 #: modules/forum/templates/edit_poll.phtml:62
 msgid "Delete last"
-msgstr ""
+msgstr "刪除最後一個"
 
 #: modules/forum/templates/add_poll.phtml:56
 #: modules/forum/templates/change_topic.phtml:51
 #: modules/forum/templates/edit_poll.phtml:66
 #: modules/forum/templates/edit_post.phtml:46
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/forum/templates/change_topic.phtml:29
 #: modules/forum/templates/change_topic.phtml:30
 msgid "Topic name"
-msgstr ""
+msgstr "主題名稱"
 
 #: modules/forum/templates/change_topic.phtml:37
 #: modules/forum/templates/new_topic.phtml:96
 msgid "Meta keywords"
-msgstr ""
+msgstr "Meta 關鍵字"
 
 #: modules/forum/templates/change_topic.phtml:44
 #: modules/forum/templates/new_topic.phtml:92
 msgid "Meta description"
-msgstr ""
+msgstr "Meta 描述"
 
 #: modules/forum/templates/clear_search_history.phtml:28
 msgid "Do you really want to clear the search history?"
-msgstr ""
+msgstr "確定要清除搜尋紀錄嗎？"
 
 #: modules/forum/templates/clear_search_history.phtml:31
 msgid "Clear"
-msgstr ""
+msgstr "清除"
 
 #: modules/forum/templates/clear_search_history.phtml:32
 #: modules/forum/templates/delete_answer.phtml:33
@@ -870,20 +870,20 @@ msgstr ""
 #: modules/forum/templates/mass_delete.phtml:41
 #: modules/forum/templates/restore_post.phtml:36
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/forum/templates/curators.phtml:31
 #: modules/forum/templates/filter_by_author.phtml:34
 msgid "Changes saved"
-msgstr ""
+msgstr "變更已儲存"
 
 #: modules/forum/templates/curators.phtml:51
 msgid "Assign"
-msgstr ""
+msgstr "指派"
 
 #: modules/forum/templates/delete_answer.phtml:29
 msgid "Do you really want to delete the answer?"
-msgstr ""
+msgstr "確定要刪除此選項嗎？"
 
 #: modules/forum/templates/delete_answer.phtml:32
 #: modules/forum/templates/delete_file.phtml:36
@@ -894,36 +894,36 @@ msgstr ""
 #: modules/forum/templates/topic.phtml:326
 #: modules/forum/templates/topic.phtml:371
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/forum/templates/delete_file.phtml:31
 #: modules/forum/templates/delete_post.phtml:37
 #: modules/forum/templates/delete_topic.phtml:31
 #: modules/forum/templates/mass_delete.phtml:31
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "確定要刪除嗎？"
 
 #: modules/forum/templates/delete_file.phtml:41
 #: modules/forum/templates/delete_post.phtml:50
 msgid "After deleting, one point will be subtracted from the counter of forum posts"
-msgstr ""
+msgstr "刪除後，論壇文章計數將減少一點"
 
 #: modules/forum/templates/delete_poll.phtml:29
 msgid "Do you really want to delete a poll?"
-msgstr ""
+msgstr "確定要刪除投票嗎？"
 
 #: modules/forum/templates/delete_post.phtml:33
 msgid "WARNING!<br>This is last post of topic. By deleting this post topic will be deleted (or hidden) too"
-msgstr ""
+msgstr "警告！<br>這是主題的最後一篇文章。刪除此文章後，主題也會被刪除（或隱藏）"
 
 #: modules/forum/templates/delete_post.phtml:44
 #: modules/forum/templates/delete_topic.phtml:36
 msgid "Hide"
-msgstr ""
+msgstr "隱藏"
 
 #: modules/forum/templates/delete_topic.phtml:47
 msgid "Perform"
-msgstr ""
+msgstr "執行"
 
 #: modules/forum/templates/edit_post.phtml:37
 #: modules/forum/templates/new_topic.phtml:81
@@ -931,26 +931,26 @@ msgstr ""
 #: modules/forum/templates/topic.phtml:126
 #: modules/forum/templates/topic.phtml:438
 msgid "Message"
-msgstr ""
+msgstr "訊息"
 
 #: modules/forum/templates/edit_post.phtml:49
 #: modules/forum/templates/new_topic.phtml:116
 #: modules/forum/templates/reply_message.phtml:58
 msgid "Smilies"
-msgstr ""
+msgstr "表情符號"
 
 #: modules/forum/templates/files_list.phtml:84
 #: modules/forum/templates/topic.phtml:244
 msgid "Link to post"
-msgstr ""
+msgstr "文章連結"
 
 #: modules/forum/templates/files_list.phtml:135
 msgid "To message"
-msgstr ""
+msgstr "前往訊息"
 
 #: modules/forum/templates/files_list.phtml:138
 msgid "To topic"
-msgstr ""
+msgstr "前往主題"
 
 #: modules/forum/templates/files_list.phtml:148
 #: modules/forum/templates/forum_search.phtml:72
@@ -960,105 +960,105 @@ msgstr ""
 #: modules/forum/templates/voted_users.phtml:44
 #: modules/forum/templates/who.phtml:52
 msgid "Total"
-msgstr ""
+msgstr "總計"
 
 #: modules/forum/templates/filter_by_author.phtml:43
 msgid "Filter will be display posts from selected authors only"
-msgstr ""
+msgstr "篩選後只會顯示所選作者的文章"
 
 #: modules/forum/templates/filter_by_author.phtml:63
 msgid "Filter"
-msgstr ""
+msgstr "篩選"
 
 #: modules/forum/templates/filter_by_author.phtml:65
 #: modules/forum/templates/topic.phtml:48
 #: modules/forum/templates/topic.phtml:476
 msgid "Cancel Filter"
-msgstr ""
+msgstr "取消篩選"
 
 #: modules/forum/templates/footer.phtml:29
 msgid "Forum rules"
-msgstr ""
+msgstr "論壇規則"
 
 #: modules/forum/templates/forum_search.phtml:29
 #: modules/forum/templates/forum_search.phtml:30
 msgid "Search query"
-msgstr ""
+msgstr "搜尋關鍵字"
 
 #: modules/forum/templates/forum_search.phtml:32
 msgid "Length of query: 4min., 64maks.<br>Search is case insensitive <br>Results are sorted by relevance."
-msgstr ""
+msgstr "查詢長度：最少 4 個，最多 64 個字元。<br>搜尋不區分大小寫<br>結果依相關性排序。"
 
 #: modules/forum/templates/forum_search.phtml:37
 msgid "Search in the topic names"
-msgstr ""
+msgstr "在主題名稱中搜尋"
 
 #: modules/forum/templates/forum_search.phtml:40
 #: modules/forum/templates/header.phtml:73
 msgid "Search"
-msgstr ""
+msgstr "搜尋"
 
 #: modules/forum/templates/forum_search.phtml:45
 msgid "Your search did not match any results"
-msgstr ""
+msgstr "找不到符合的結果"
 
 #: modules/forum/templates/forum_search.phtml:57
 #: modules/forum/templates/new_topics.phtml:96
 #: modules/forum/templates/topics.phtml:105
 msgid "Author"
-msgstr ""
+msgstr "作者"
 
 #: modules/forum/templates/forum_search.phtml:60
 msgid "Go to Message"
-msgstr ""
+msgstr "前往訊息"
 
 #: modules/forum/templates/forum_search.phtml:81
 msgid "Search History"
-msgstr ""
+msgstr "搜尋紀錄"
 
 #: modules/forum/templates/forum_search.phtml:89
 msgid "Clear history"
-msgstr ""
+msgstr "清除紀錄"
 
 #: modules/forum/templates/header.phtml:22
 msgid "Read only"
-msgstr ""
+msgstr "唯讀"
 
 #: modules/forum/templates/header.phtml:44
 msgid "Show for Period"
-msgstr ""
+msgstr "顯示期間"
 
 #: modules/forum/templates/header.phtml:53
 msgid "Last activity"
-msgstr ""
+msgstr "最後活動"
 
 #: modules/forum/templates/index.phtml:37
 msgid "Files"
-msgstr ""
+msgstr "檔案"
 
 #: modules/forum/templates/move_topic.phtml:33
 msgid "Category"
-msgstr ""
+msgstr "分類"
 
 #: modules/forum/templates/move_topic.phtml:38
 msgid "New section"
-msgstr ""
+msgstr "新版區"
 
 #: modules/forum/templates/move_topic.phtml:47
 msgid "Category is empty"
-msgstr ""
+msgstr "分類是空的"
 
 #: modules/forum/templates/move_topic.phtml:51
 msgid "Move"
-msgstr ""
+msgstr "移動"
 
 #: modules/forum/templates/move_topic.phtml:56
 msgid "Other categories"
-msgstr ""
+msgstr "其他分類"
 
 #: modules/forum/templates/new_topic.phtml:71
 msgid "Title"
-msgstr ""
+msgstr "標題"
 
 #: modules/forum/templates/new_topic.phtml:105
 #: modules/forum/templates/reply_message.phtml:55
@@ -1067,203 +1067,203 @@ msgstr ""
 #: modules/forum/templates/topic.phtml:452
 #: modules/forum/templates/topic.phtml:455
 msgid "Write"
-msgstr ""
+msgstr "發文"
 
 #: modules/forum/templates/new_topic.phtml:107
 msgid "Preview"
-msgstr ""
+msgstr "預覽"
 
 #: modules/forum/templates/new_topics.phtml:36
 msgid "Period"
-msgstr ""
+msgstr "期間"
 
 #: modules/forum/templates/new_topics.phtml:38
 msgid "Show period"
-msgstr ""
+msgstr "顯示期間"
 
 #: modules/forum/templates/new_topics.phtml:62
 #: modules/forum/templates/topics.phtml:59
 msgid "Pinned topic"
-msgstr ""
+msgstr "置頂主題"
 
 #: modules/forum/templates/new_topics.phtml:69
 #: modules/forum/templates/topics.phtml:66
 msgid "Topic has poll"
-msgstr ""
+msgstr "主題含有投票"
 
 #: modules/forum/templates/new_topics.phtml:76
 #: modules/forum/templates/topics.phtml:73
 msgid "Closed topic"
-msgstr ""
+msgstr "已關閉的主題"
 
 #: modules/forum/templates/new_topics.phtml:83
 #: modules/forum/templates/topics.phtml:80
 #: modules/forum/templates/topics.phtml:91
 msgid "Deleted topic"
-msgstr ""
+msgstr "已刪除的主題"
 
 #: modules/forum/templates/new_topics.phtml:97
 #: modules/forum/templates/topics.phtml:106
 msgid "Last post"
-msgstr ""
+msgstr "最新文章"
 
 #: modules/forum/templates/new_topics.phtml:119
 msgid "Mark as read"
-msgstr ""
+msgstr "標記為已讀"
 
 #: modules/forum/templates/reply_message.phtml:37
 msgid "Topic"
-msgstr ""
+msgstr "主題"
 
 #: modules/forum/templates/restore_post.phtml:30
 msgid "Do you really want to restore this post?"
-msgstr ""
+msgstr "確定要還原此文章嗎？"
 
 #: modules/forum/templates/restore_post.phtml:35
 #: modules/forum/templates/topic.phtml:373
 msgid "Restore"
-msgstr ""
+msgstr "還原"
 
 #: modules/forum/templates/section.phtml:36
 msgid "Section Files"
-msgstr ""
+msgstr "版區檔案"
 
 #: modules/forum/templates/section.phtml:45
 msgid "There are no sections in this category"
-msgstr ""
+msgstr "此分類中沒有版區"
 
 #: modules/forum/templates/show_post.phtml:65
 #: modules/forum/templates/topic.phtml:252
 msgid "Edited:"
-msgstr ""
+msgstr "編輯者："
 
 #: modules/forum/templates/show_post.phtml:66
 #: modules/forum/templates/topic.phtml:253
 msgid "Edited"
-msgstr ""
+msgstr "已編輯"
 
 #: modules/forum/templates/show_post.phtml:83
 #: modules/forum/templates/topic.phtml:294
 msgid "Attached files"
-msgstr ""
+msgstr "附加檔案"
 
 #: modules/forum/templates/show_post.phtml:138
 #: modules/forum/templates/topic.phtml:354
 msgid "Reply"
-msgstr ""
+msgstr "回覆"
 
 #: modules/forum/templates/show_post.phtml:143
 #: modules/forum/templates/topic.phtml:359
 msgid "Quote"
-msgstr ""
+msgstr "引用"
 
 #: modules/forum/templates/topic.phtml:44
 msgid "Filter by author is activated"
-msgstr ""
+msgstr "已啟用依作者篩選"
 
 #: modules/forum/templates/topic.phtml:55
 msgid "Topic closed"
-msgstr ""
+msgstr "主題已關閉"
 
 #: modules/forum/templates/topic.phtml:61
 msgid "Topic deleted by"
-msgstr ""
+msgstr "主題刪除者"
 
 #: modules/forum/templates/topic.phtml:65
 msgid "Undelete topic"
-msgstr ""
+msgstr "取消刪除主題"
 
 #: modules/forum/templates/topic.phtml:81
 #: modules/forum/templates/topic.phtml:111
 msgid "Vote"
-msgstr ""
+msgstr "投票"
 
 #: modules/forum/templates/topic.phtml:82
 msgid "Results"
-msgstr ""
+msgstr "結果"
 
 #: modules/forum/templates/topic.phtml:102
 msgid "Total votes"
-msgstr ""
+msgstr "總票數"
 
 #: modules/forum/templates/topic.phtml:261
 msgid "Post deleted:"
-msgstr ""
+msgstr "文章刪除者："
 
 #: modules/forum/templates/topic.phtml:262
 msgid "Deleted"
-msgstr ""
+msgstr "已刪除"
 
 #: modules/forum/templates/topic.phtml:268
 msgid "Post restored by:"
-msgstr ""
+msgstr "文章還原者："
 
 #: modules/forum/templates/topic.phtml:269
 msgid "Restored"
-msgstr ""
+msgstr "已還原"
 
 #: modules/forum/templates/topic.phtml:370
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 
 #: modules/forum/templates/topic.phtml:385
 msgid "Delete selected"
-msgstr ""
+msgstr "刪除所選"
 
 #: modules/forum/templates/topic.phtml:389
 msgid "Actions with topic"
-msgstr ""
+msgstr "主題操作"
 
 #: modules/forum/templates/topic.phtml:400
 msgid "Curators of the Topic"
-msgstr ""
+msgstr "主題管理者"
 
 #: modules/forum/templates/topic.phtml:406
 msgid "Open Topic"
-msgstr ""
+msgstr "開啟主題"
 
 #: modules/forum/templates/topic.phtml:408
 msgid "Close Topic"
-msgstr ""
+msgstr "關閉主題"
 
 #: modules/forum/templates/topic.phtml:412
 msgid "Restore Topic"
-msgstr ""
+msgstr "還原主題"
 
 #: modules/forum/templates/topic.phtml:418
 msgid "Unfix Topic"
-msgstr ""
+msgstr "取消置頂"
 
 #: modules/forum/templates/topic.phtml:420
 msgid "Pin Topic"
-msgstr ""
+msgstr "置頂主題"
 
 #: modules/forum/templates/topic.phtml:423
 msgid "Move Topic"
-msgstr ""
+msgstr "移動主題"
 
 #: modules/forum/templates/topic.phtml:500
 msgid "Who is here"
-msgstr ""
+msgstr "誰在這裡"
 
 #: modules/forum/templates/topics.phtml:40
 msgid "No topics in this section"
-msgstr ""
+msgstr "此版區中沒有主題"
 
 #: modules/forum/templates/topics.phtml:95
 msgid "Last page"
-msgstr ""
+msgstr "最後一頁"
 
 #: modules/forum/templates/voted_users.phtml:54
 #: modules/forum/templates/who.phtml:62
 msgid "Go to Topic"
-msgstr ""
+msgstr "前往主題"
 
 #: modules/forum/templates/who.phtml:38
 msgid "Users"
-msgstr ""
+msgstr "使用者"
 
 #: modules/forum/templates/who.phtml:39
 msgid "Guests"
-msgstr ""
+msgstr "訪客"
 

@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ka\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/system/locale/system.pot\n"
+"X-Crowdin-File: /9.x/system/locale/system.pot\n"
 "X-Crowdin-File-ID: 504\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Georgian\n"
 "Language: ka_GE\n"
-"PO-Revision-Date: 2026-07-12 12:34\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: config/notifications.global.php:20
 #: config/places.global.php:17
@@ -701,20 +701,20 @@ msgid "Time"
 msgstr ""
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:23
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:194
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:202
 #: modules/admin/templates/sidebar-admin-menu.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:321
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:24
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:352
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:360
 msgid "Set Light Theme"
 msgstr ""
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:23
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:193
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:201
 #: modules/admin/templates/sidebar-admin-menu.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:320
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:24
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:351
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:359
 msgid "Set Dark Theme"
 msgstr ""
 
@@ -730,11 +730,15 @@ msgstr ""
 msgid "Information, FAQ"
 msgstr ""
 
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:139
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:136
+msgid "Contacts"
+msgstr ""
+
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:147
 msgid "Admin Panel"
 msgstr ""
 
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:148
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:156
 msgid "Admin Chat"
 msgstr ""
 
@@ -819,6 +823,27 @@ msgstr "დადასტურება"
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:27
 msgid "If you have not registered on our site, please ignore this email."
 msgstr "თუ თქვენ არ გაგივლიათ რეგისტრაცია ჩვენს საიტზე, მაშინ უგულებელყავით ეს წერილი."
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:11
+msgid "New message from the contact form"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:15
+#, php-format
+msgid "A new message has been sent through the contact form on the <a href=\"%s\">%s</a> website"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:18
+msgid "Sender:"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:19
+msgid "E-mail:"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:25
+msgid "Open in admin panel"
+msgstr ""
 
 #: themes/default/templates/system/mail/templates/registration.phtml:10
 msgid "Registration on the website"

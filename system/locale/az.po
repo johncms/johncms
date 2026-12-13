@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: az\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/system/locale/system.pot\n"
+"X-Crowdin-File: /9.x/system/locale/system.pot\n"
 "X-Crowdin-File-ID: 504\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Azerbaijani\n"
 "Language: az_AZ\n"
-"PO-Revision-Date: 2026-07-12 12:35\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: config/notifications.global.php:20
 #: config/places.global.php:17
@@ -376,7 +376,7 @@ msgstr ""
 #: system/src/Checker/SystemChecker.php:96
 #: system/src/Checker/SystemChecker.php:122
 msgid "Yes"
-msgstr ""
+msgstr "Bəli"
 
 #: system/src/Checker/SystemChecker.php:39
 #: system/src/Checker/SystemChecker.php:47
@@ -387,7 +387,7 @@ msgstr ""
 #: system/src/Checker/SystemChecker.php:96
 #: system/src/Checker/SystemChecker.php:122
 msgid "No"
-msgstr ""
+msgstr "Xeyr"
 
 #: system/src/Checker/SystemChecker.php:42
 msgid "PHP extension PDO must be installed"
@@ -495,7 +495,6 @@ msgid "Text is too short"
 msgstr "Mətn çox qısadır."
 
 #: system/src/Comments.php:619
-#, fuzzy
 msgid "You cannot add the message so often<br>Please, wait"
 msgstr "Yeni mesaj yazmaq üçün gözləyin"
 
@@ -560,7 +559,6 @@ msgid "Supervisor"
 msgstr "SV"
 
 #: system/src/Validator/messages.php:13
-#, fuzzy
 msgid "You have a ban"
 msgstr "Sizin banınız var"
 
@@ -703,20 +701,20 @@ msgid "Time"
 msgstr "Vaxt"
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:23
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:194
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:202
 #: modules/admin/templates/sidebar-admin-menu.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:321
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:24
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:352
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:360
 msgid "Set Light Theme"
 msgstr ""
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:23
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:193
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:201
 #: modules/admin/templates/sidebar-admin-menu.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:320
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:24
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:351
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:359
 msgid "Set Dark Theme"
 msgstr ""
 
@@ -732,11 +730,15 @@ msgstr "Foto albom"
 msgid "Information, FAQ"
 msgstr "Məlumat, suallar və cavablar"
 
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:139
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:136
+msgid "Contacts"
+msgstr "Əlaqə"
+
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:147
 msgid "Admin Panel"
 msgstr "Admin Paneli"
 
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:148
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:156
 msgid "Admin Chat"
 msgstr "Admin klubu"
 
@@ -772,7 +774,7 @@ msgstr ""
 
 #: themes/default/templates/system/layout/default.phtml:232
 msgid "Accept"
-msgstr ""
+msgstr "Qəbul et"
 
 #: themes/default/templates/system/mail/layouts/default.phtml:115
 msgid "The email is generated automatically. Please don't answer it. <br> To contact us, use the contact information on our website."
@@ -821,6 +823,27 @@ msgstr "Təsdiqlə"
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:27
 msgid "If you have not registered on our site, please ignore this email."
 msgstr "Əgər siz hələ də qeydiyyatdan saytda edin проигнорируйте bu məktubu."
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:11
+msgid "New message from the contact form"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:15
+#, php-format
+msgid "A new message has been sent through the contact form on the <a href=\"%s\">%s</a> website"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:18
+msgid "Sender:"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:19
+msgid "E-mail:"
+msgstr ""
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:25
+msgid "Open in admin panel"
+msgstr ""
 
 #: themes/default/templates/system/mail/templates/registration.phtml:10
 msgid "Registration on the website"

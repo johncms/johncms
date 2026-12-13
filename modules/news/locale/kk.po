@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: kk\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/news/locale/news.pot\n"
+"X-Crowdin-File: /9.x/modules/news/locale/news.pot\n"
 "X-Crowdin-File-ID: 494\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kazakh\n"
 "Language: kk_KZ\n"
-"PO-Revision-Date: 2026-07-12 12:39\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/news/src/Application/Article.php:66
 msgid "The requested article was not found."
@@ -83,7 +83,7 @@ msgstr ""
 #: modules/news/src/Application/Controllers/Admin/AdminController.php:112
 #: modules/news/templates/admin/index.phtml:34
 msgid "Settings"
-msgstr ""
+msgstr "Баптаулар"
 
 #: modules/news/src/Application/Controllers/Admin/AdminController.php:153
 msgid "Settings saved!"
@@ -149,11 +149,11 @@ msgstr ""
 
 #: modules/news/src/Application/Controllers/CommentsController.php:214
 msgid "Access denied"
-msgstr ""
+msgstr "Рұқсат жоқ"
 
 #: modules/news/src/Application/Controllers/SearchController.php:40
 msgid "Search"
-msgstr ""
+msgstr "Іздеу"
 
 #: modules/news/src/Application/Controllers/SearchController.php:91
 msgid "Search by tags"
@@ -288,7 +288,7 @@ msgstr ""
 #: modules/news/templates/admin/settings.phtml:119
 #: modules/news/templates/admin/settings.phtml:126
 msgid "Keywords"
-msgstr ""
+msgstr "Түйін сөздер"
 
 #: modules/news/templates/admin/add_article.phtml:94
 #: modules/news/templates/admin/add_article.phtml:101
@@ -298,7 +298,7 @@ msgstr ""
 #: modules/news/templates/admin/settings.phtml:100
 #: modules/news/templates/admin/settings.phtml:130
 msgid "Description"
-msgstr ""
+msgstr "Сипаттамасы"
 
 #: modules/news/templates/admin/add_article.phtml:105
 #: modules/news/templates/admin/add_article.phtml:112
@@ -327,7 +327,7 @@ msgstr "Сақтау"
 #: modules/news/templates/admin/add_section.phtml:69
 #: modules/news/templates/public/article.phtml:92
 msgid "Back"
-msgstr ""
+msgstr "Артқа"
 
 #: modules/news/templates/admin/add_section.phtml:18
 #: modules/news/templates/admin/add_section.phtml:26
@@ -349,7 +349,7 @@ msgstr ""
 
 #: modules/news/templates/admin/del.phtml:20
 msgid "Section:"
-msgstr ""
+msgstr "Бөлім:"
 
 #: modules/news/templates/admin/del.phtml:23
 msgid "Article:"
@@ -382,7 +382,7 @@ msgstr ""
 #: modules/news/templates/admin/sections.phtml:48
 #: modules/news/templates/admin/sections.phtml:102
 msgid "Name"
-msgstr ""
+msgstr "Аты"
 
 #: modules/news/templates/admin/sections.phtml:49
 #: modules/news/templates/admin/sections.phtml:78
@@ -419,13 +419,13 @@ msgstr ""
 
 #: modules/news/templates/admin/sections.phtml:104
 msgid "Article"
-msgstr ""
+msgstr "Мақала"
 
 #: modules/news/templates/admin/sections.phtml:111
 #: modules/news/templates/public/article.phtml:63
 #: modules/news/templates/public/index.phtml:82
 msgid "The list is empty"
-msgstr ""
+msgstr "Тізім бос"
 
 #: modules/news/templates/admin/settings.phtml:30
 msgid "Home page settings"
@@ -477,7 +477,7 @@ msgstr ""
 
 #: modules/news/templates/public/article.phtml:27
 msgid "Author:"
-msgstr ""
+msgstr "Автор:"
 
 #: modules/news/templates/public/article.phtml:30
 msgid "Tags:"
@@ -485,7 +485,7 @@ msgstr ""
 
 #: modules/news/templates/public/article.phtml:36
 msgid "Rating:"
-msgstr ""
+msgstr "Рейтинг"
 
 #: modules/news/templates/public/article.phtml:57
 msgid "Write a comment"
@@ -493,19 +493,19 @@ msgstr ""
 
 #: modules/news/templates/public/article.phtml:58
 msgid "Send"
-msgstr ""
+msgstr "Жіберу"
 
 #: modules/news/templates/public/article.phtml:60
 msgid "Quote"
-msgstr ""
+msgstr "Дәйексөз"
 
 #: modules/news/templates/public/article.phtml:61
 msgid "Reply"
-msgstr ""
+msgstr "Жауап беру"
 
 #: modules/news/templates/public/article.phtml:62
 msgid "Comments"
-msgstr ""
+msgstr "Пікірлер"
 
 #: modules/news/templates/public/article.phtml:86
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to comment."
@@ -518,7 +518,7 @@ msgstr ""
 #: modules/news/templates/public/index.phtml:23
 #: modules/news/templates/public/search.phtml:14
 msgid "Search query"
-msgstr ""
+msgstr "Іздеу сұранысы"
 
 #: modules/news/templates/public/search.phtml:63
 #: modules/news/templates/public/search_by_tags.phtml:63

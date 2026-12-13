@@ -10,6 +10,7 @@
       'Messages' => 'Wiadomości',
       'Themes' => 'Tematy',
       'Comments' => 'Komentarze',
+      'An error occurred' => 'Wystąpił błąd',
       'Upload Avatar' => 'Prześlij awatar',
       'Repeat' => 'Powtórz',
       'The avatar is successfully uploaded' => 'Avatar pomyślnie przesłany',

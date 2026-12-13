@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: pl\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/mail/locale/mail.pot\n"
+"X-Crowdin-File: /9.x/modules/mail/locale/mail.pot\n"
 "X-Crowdin-File-ID: 492\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Polish\n"
 "Language: pl_PL\n"
-"PO-Revision-Date: 2026-07-12 12:39\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/mail/src/Application/Controllers/AddContactController.php:36
 #: modules/mail/src/Application/Controllers/BlockUserController.php:42
@@ -169,7 +169,7 @@ msgstr "Kontakt usunięty"
 
 #: modules/mail/src/Application/Controllers/DeleteMessageController.php:36
 msgid "Delete message"
-msgstr ""
+msgstr "Usuń wiadomość"
 
 #: modules/mail/src/Application/Controllers/DeleteMessageController.php:40
 msgid "You really want to remove the message?"
@@ -228,7 +228,7 @@ msgstr "Odblokuj"
 
 #: modules/mail/src/Application/Controllers/WriteController.php:95
 msgid "New message"
-msgstr ""
+msgstr "Nowa wiadomość"
 
 #: modules/mail/src/Application/UseCases/BlockUserUseCase.php:27
 msgid "You cannot block yourself"
@@ -257,7 +257,7 @@ msgstr "Blokuj użytkownika"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:34
 msgid "Access forbidden"
-msgstr ""
+msgstr "Dostęp zabroniony"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:44
 msgid "Message cannot be empty"

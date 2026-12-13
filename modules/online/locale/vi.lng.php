@@ -11,6 +11,7 @@
       'Who is online?' => 'Ai đang trực tuyến?',
       'IP Activity' => 'Hoạt động IP',
       'Users' => 'Thành viên',
+      'Access denied' => 'Truy cập bị từ chối',
       'Guest' => 'Khách',
       'List is empty' => 'Danh sách trống',
       'Total' => 'Tổng số',

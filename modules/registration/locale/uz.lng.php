@@ -12,6 +12,7 @@
       'Username' => 'Ismingiz',
       'Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)' => 'Min. 2, Maks. 20 ta belgi. <br /> Rus va lotin alifbolarining harflari, raqamlar va belgilar - = @! ? ~ _ () []. * (No\'ldan tashqari)',
       'Assign a password' => 'Parolingizni kiriting',
+      'E-mail' => 'Elektron manzili',
       'Select Gender' => 'Jinsni tanlang',
       'Man' => 'Erkak',
       'Woman' => 'Ayol',

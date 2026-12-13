@@ -5,23 +5,23 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/help/locale/help.pot\n"
+"X-Crowdin-File: /9.x/modules/help/locale/help.pot\n"
 "X-Crowdin-File-ID: 486\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:38\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/help/src/Application/Controllers/AdminSmiliesController.php:43
 #: modules/help/src/Application/Controllers/AdminSmiliesController.php:49
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:60
 msgid "For administration"
-msgstr ""
+msgstr "給管理人員"
 
 #: modules/help/src/Application/Controllers/AdminSmiliesController.php:45
 msgid "Access forbidden"
-msgstr ""
+msgstr "禁止存取"
 
 #: modules/help/src/Application/Controllers/AdminSmiliesController.php:51
 #: modules/help/src/Application/Controllers/AvatarCatalogController.php:33
@@ -33,7 +33,7 @@ msgstr ""
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:37
 #: modules/help/src/Application/Controllers/UserSmiliesController.php:53
 msgid "Information, FAQ"
-msgstr ""
+msgstr "資訊、常見問題"
 
 #: modules/help/src/Application/Controllers/AdminSmiliesController.php:52
 #: modules/help/src/Application/Controllers/AdminSmiliesController.php:62
@@ -43,25 +43,25 @@ msgstr ""
 #: modules/help/src/Application/Controllers/UserSmiliesController.php:54
 #: modules/help/src/Application/Controllers/UserSmiliesController.php:64
 msgid "Smiles"
-msgstr ""
+msgstr "表情符號"
 
 #: modules/help/src/Application/Controllers/AvatarCatalogController.php:31
 #: modules/help/src/Application/Controllers/AvatarListController.php:51
 #: modules/help/src/Application/Controllers/SetAvatarController.php:62
 #: modules/help/templates/index.phtml:30
 msgid "Avatars"
-msgstr ""
+msgstr "頭像"
 
 #: modules/help/src/Application/Controllers/AvatarListController.php:40
 #: modules/help/src/Application/Controllers/SetAvatarController.php:51
 #: modules/help/src/Application/Controllers/UserSmiliesController.php:43
 msgid "Wrong data"
-msgstr ""
+msgstr "資料錯誤"
 
 #: modules/help/src/Application/Controllers/AvatarListController.php:42
 #: modules/help/src/Application/Controllers/UserSmiliesController.php:45
 msgid "The directory does not exist"
-msgstr ""
+msgstr "目錄不存在"
 
 #: modules/help/src/Application/Controllers/AvatarListController.php:44
 #: modules/help/src/Application/Controllers/MySmiliesController.php:47
@@ -78,118 +78,118 @@ msgstr ""
 #: modules/help/templates/smiles.phtml:48
 #: modules/help/templates/smiles_list.phtml:88
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/help/src/Application/Controllers/ForumRulesController.php:31
 #: modules/help/templates/index.phtml:29
 msgid "Forum rules"
-msgstr ""
+msgstr "論壇規則"
 
 #: modules/help/src/Application/Controllers/MySmiliesController.php:43
 #: modules/help/src/Application/Controllers/SetAvatarController.php:38
 #: modules/help/src/Application/Controllers/SetMySmiliesController.php:38
 msgid "Access denied"
-msgstr ""
+msgstr "拒絕存取"
 
 #: modules/help/src/Application/Controllers/MySmiliesController.php:45
 #: modules/help/src/Application/Controllers/SetAvatarController.php:40
 #: modules/help/src/Application/Controllers/SetMySmiliesController.php:40
 msgid "You are not logged in"
-msgstr ""
+msgstr "您尚未登入"
 
 #: modules/help/src/Application/Controllers/MySmiliesController.php:51
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:52
 #: modules/help/templates/smiles_list.phtml:45
 msgid "My smilies"
-msgstr ""
+msgstr "我的表情符號"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:53
 msgid "File does not exist"
-msgstr ""
+msgstr "檔案不存在"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:59
 msgid "Set to Profile"
-msgstr ""
+msgstr "設為個人頭像"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:76
 msgid "Avatar has been successfully applied"
-msgstr ""
+msgstr "頭像已成功套用"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:78
 msgid "Continue"
-msgstr ""
+msgstr "繼續"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:85
 msgid "An error occurred"
-msgstr ""
+msgstr "發生錯誤"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:94
 msgid "Are you sure you want to set yourself this avatar?"
-msgstr ""
+msgstr "確定要將此圖片設為您的頭像嗎？"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:97
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:92
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:85
 msgid "Animals"
-msgstr ""
+msgstr "動物"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:93
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:86
 msgid "Brawl, Weapons"
-msgstr ""
+msgstr "打鬥、武器"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:94
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:87
 msgid "Emotions"
-msgstr ""
+msgstr "表情"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:95
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:88
 msgid "Flowers"
-msgstr ""
+msgstr "花朵"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:96
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:89
 msgid "Food, Alcohol"
-msgstr ""
+msgstr "食物、酒類"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:97
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:90
 msgid "Gestures"
-msgstr ""
+msgstr "手勢"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:98
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:91
 msgid "Holidays"
-msgstr ""
+msgstr "節日"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:99
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:92
 msgid "Love"
-msgstr ""
+msgstr "愛情"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:100
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:93
 msgid "Miscellaneous"
-msgstr ""
+msgstr "其他"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:101
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:94
 msgid "Music, Dancing"
-msgstr ""
+msgstr "音樂、舞蹈"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:102
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:95
 msgid "Sports"
-msgstr ""
+msgstr "運動"
 
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:103
 #: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:96
 msgid "Technology"
-msgstr ""
+msgstr "科技"
 
 #: modules/help/templates/avatar_list.phtml:33
 #: modules/help/templates/avatars.phtml:34
@@ -197,112 +197,112 @@ msgstr ""
 #: modules/help/templates/smiles.phtml:34
 #: modules/help/templates/smiles_list.phtml:33
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/help/templates/avatar_list.phtml:61
 #: modules/help/templates/my_smiles_list.phtml:77
 #: modules/help/templates/smiles_list.phtml:84
 msgid "Total:"
-msgstr ""
+msgstr "總計："
 
 #: modules/help/templates/confirm.phtml:40
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/help/templates/forum_rules.phtml:27
 msgid "FORBIDDEN"
-msgstr ""
+msgstr "禁止"
 
 #: modules/help/templates/forum_rules.phtml:29
 msgid "Advertising messages"
-msgstr ""
+msgstr "廣告訊息"
 
 #: modules/help/templates/forum_rules.phtml:30
 msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr ""
+msgstr "直接宣揚種族、民族和宗教仇恨的訊息"
 
 #: modules/help/templates/forum_rules.phtml:31
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr ""
+msgstr "任何辱罵、淫穢、粗俗、誹謗、仇恨、威脅及帶有性暗示的訊息，或任何可能違反相關法律的內容"
 
 #: modules/help/templates/forum_rules.phtml:32
 msgid "The messages obviously offending someone, espcially forum users"
-msgstr ""
+msgstr "明顯冒犯他人，特別是冒犯論壇使用者的訊息"
 
 #: modules/help/templates/forum_rules.phtml:33
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr ""
+msgstr "故意寫錯其他使用者的暱稱，使訊息帶有冒犯意味"
 
 #: modules/help/templates/forum_rules.phtml:34
 msgid "Publishing deleted by moderator messages repeatedly"
-msgstr ""
+msgstr "重複發布已被版主刪除的訊息"
 
 #: modules/help/templates/forum_rules.phtml:35
 msgid "Post messages not related to the topic"
-msgstr ""
+msgstr "發布與主題無關的訊息"
 
 #: modules/help/templates/forum_rules.phtml:36
 msgid "Continuing topics that have been closed by moderator"
-msgstr ""
+msgstr "在已被版主關閉的主題中繼續討論"
 
 #: modules/help/templates/forum_rules.phtml:39
 msgid "ABSOLUTELY FORBIDDEN"
-msgstr ""
+msgstr "絕對禁止"
 
 #: modules/help/templates/forum_rules.phtml:41
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr ""
+msgstr "在公開主題中抱怨其他使用者的不當行為或討論版主的工作。這類事情請使用私人訊息"
 
 #: modules/help/templates/forum_rules.phtml:42
 msgid "Register the nicknames having offensive tone for other users"
-msgstr ""
+msgstr "註冊帶有冒犯他人意味的暱稱"
 
 #: modules/help/templates/forum_rules.phtml:45
 msgid "UNACCEPTABLE"
-msgstr ""
+msgstr "不可接受"
 
 #: modules/help/templates/forum_rules.phtml:47
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr ""
+msgstr "完整引用上一位使用者的訊息，或引用已包含其他引用的訊息"
 
 #: modules/help/templates/forum_rules.phtml:48
 msgid "Post messages only contains external link"
-msgstr ""
+msgstr "發布只包含外部連結的訊息"
 
 #: modules/help/templates/forum_rules.phtml:49
 msgid "Post messages written in translite"
-msgstr ""
+msgstr "發布用拉丁字母拼寫俄文（translit）的訊息"
 
 #: modules/help/templates/forum_rules.phtml:50
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr ""
+msgstr "發布沒有意義的訊息：只有表情符號，或像「好」、「什麼？」、「有人在嗎？」之類的文章。"
 
 #: modules/help/templates/forum_rules.phtml:55
 msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr ""
+msgstr "無視上述警告發布的訊息將被修改或刪除。"
 
 #: modules/help/templates/forum_rules.phtml:56
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr ""
+msgstr "此規則適用於所有會員和版主，重複違規將會被封鎖甚至失去帳號。"
 
 #: modules/help/templates/index.phtml:31
 msgid "Smilies"
-msgstr ""
+msgstr "表情符號"
 
 #: modules/help/templates/my_smiles_list.phtml:36
 msgid "Add Smilies"
-msgstr ""
+msgstr "新增表情符號"
 
 #: modules/help/templates/my_smiles_list.phtml:55
 #: modules/help/templates/smiles_list.phtml:62
 msgid "or"
-msgstr ""
+msgstr "或"
 
 #: modules/help/templates/my_smiles_list.phtml:64
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/help/templates/smiles_list.phtml:71
 msgid "Add"
-msgstr ""
+msgstr "新增"
 

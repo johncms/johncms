@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/library/locale/library.pot\n"
+"X-Crowdin-File: /9.x/modules/library/locale/library.pot\n"
 "X-Crowdin-File-ID: 490\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:38\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:38
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:51
@@ -19,7 +19,7 @@ msgstr ""
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:71
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:93
 msgid "Comments"
-msgstr ""
+msgstr "評論"
 
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:40
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:53
@@ -31,7 +31,7 @@ msgstr ""
 #: modules/library/src/Application/Controllers/PremodController.php:41
 #: modules/library/src/Application/Middlewares/LibraryAccessMiddleware.php:28
 msgid "Access forbidden"
-msgstr ""
+msgstr "禁止存取"
 
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:42
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:55
@@ -70,13 +70,13 @@ msgstr ""
 #: modules/library/templates/helpers/printNavPanel.phtml:2
 #: modules/library/templates/tagcloud.phtml:2
 msgid "Library"
-msgstr ""
+msgstr "圖書館"
 
 #: modules/library/src/Application/Controllers/ArticleController.php:49
 #: modules/library/src/Application/Controllers/DeleteArticleController.php:47
 #: modules/library/src/Application/Controllers/EditArticleController.php:43
 msgid "Articles do not exist"
-msgstr ""
+msgstr "文章不存在"
 
 #: modules/library/src/Application/Controllers/CreateArticleController.php:44
 #: modules/library/src/Application/Controllers/CreateArticleController.php:47
@@ -84,38 +84,38 @@ msgstr ""
 #: modules/library/src/Application/Controllers/CreateArticleController.php:56
 #: modules/library/templates/booklist.phtml:46
 msgid "Write Article"
-msgstr ""
+msgstr "撰寫文章"
 
 #: modules/library/src/Application/Controllers/CreateArticleController.php:58
 #: modules/library/src/Application/Controllers/CreateSectionController.php:37
 msgid "Access denied"
-msgstr ""
+msgstr "拒絕存取"
 
 #: modules/library/src/Application/Controllers/CreateArticleController.php:85
 #, php-format
 msgid "You cannot add the Article so often<br>Please, wait %d sec."
-msgstr ""
+msgstr "您新增文章的頻率過高<br>請等待 %d 秒。"
 
 #: modules/library/src/Application/Controllers/CreateArticleController.php:90
 #: modules/library/src/Application/Controllers/CreateSectionController.php:70
 msgid "You have not entered the name"
-msgstr ""
+msgstr "您尚未輸入名稱"
 
 #: modules/library/src/Application/Controllers/CreateArticleController.php:106
 msgid "The file is invalid encoding, preferably UTF-8"
-msgstr ""
+msgstr "檔案編碼無效，建議使用 UTF-8"
 
 #: modules/library/src/Application/Controllers/CreateArticleController.php:110
 msgid "Invalid file format allowed * .txt"
-msgstr ""
+msgstr "檔案格式無效，只允許 *.txt"
 
 #: modules/library/src/Application/Controllers/CreateArticleController.php:115
 msgid "You have not entered text"
-msgstr ""
+msgstr "您尚未輸入內容"
 
 #: modules/library/src/Application/Controllers/CreateArticleController.php:145
 msgid "Photo uploading error"
-msgstr ""
+msgstr "上傳照片時發生錯誤"
 
 #: modules/library/src/Application/Controllers/CreateSectionController.php:35
 #: modules/library/src/Application/Controllers/CreateSectionController.php:47
@@ -124,11 +124,11 @@ msgstr ""
 #: modules/library/src/Application/Controllers/CreateSectionController.php:68
 #: modules/library/templates/main.phtml:65
 msgid "Create Section"
-msgstr ""
+msgstr "建立版區"
 
 #: modules/library/src/Application/Controllers/CreateSectionController.php:72
 msgid "Repeat"
-msgstr ""
+msgstr "重試"
 
 #: modules/library/src/Application/Controllers/DeleteArticleController.php:35
 #: modules/library/src/Application/Controllers/DeleteArticleController.php:45
@@ -141,49 +141,49 @@ msgstr ""
 #: modules/library/templates/premod.phtml:35
 #: modules/library/templates/sectionslist.phtml:59
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/library/src/Application/Controllers/DeleteArticleController.php:56
 #: modules/library/src/Application/Controllers/DeleteArticleController.php:59
 #: modules/library/src/Application/Controllers/DeleteArticleController.php:60
 msgid "Delete Article"
-msgstr ""
+msgstr "刪除文章"
 
 #: modules/library/src/Application/Controllers/DeleteArticleImageController.php:50
 #: modules/library/src/Application/Controllers/DeleteArticleImageController.php:53
 #: modules/library/src/Application/Controllers/DeleteArticleImageController.php:54
 #: modules/library/templates/edit_article.phtml:24
 msgid "Delete Cover Image"
-msgstr ""
+msgstr "刪除封面圖片"
 
 #: modules/library/src/Application/Controllers/DeleteSectionController.php:45
 #: modules/library/src/Application/Controllers/EditSectionController.php:51
 #: modules/library/src/Application/Controllers/SectionController.php:45
 msgid "Section does not exist"
-msgstr ""
+msgstr "版區不存在"
 
 #: modules/library/src/Application/Controllers/DeleteSectionController.php:53
 #: modules/library/src/Application/Controllers/DeleteSectionController.php:56
 #: modules/library/src/Application/Controllers/DeleteSectionController.php:57
 msgid "Delete Section"
-msgstr ""
+msgstr "刪除版區"
 
 #: modules/library/src/Application/Controllers/DeleteSectionController.php:130
 #, php-format
 msgid "Successfully deleted:<br>Directories: (%d)<br>Articles: (%d)<br>Tags: (%d)<br>Comments: (%d)<br>Images: (%d)"
-msgstr ""
+msgstr "已成功刪除：<br>目錄：(%d)<br>文章：(%d)<br>標籤：(%d)<br>評論：(%d)<br>圖片：(%d)"
 
 #: modules/library/src/Application/Controllers/DownloadArticleController.php:87
 msgid "Author name"
-msgstr ""
+msgstr "作者名字"
 
 #: modules/library/src/Application/Controllers/DownloadArticleController.php:87
 msgid "Author last name"
-msgstr ""
+msgstr "作者姓氏"
 
 #: modules/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Date"
-msgstr ""
+msgstr "日期"
 
 #: modules/library/src/Application/Controllers/EditArticleController.php:41
 #: modules/library/src/Application/Controllers/EditArticleController.php:54
@@ -191,7 +191,7 @@ msgstr ""
 #: modules/library/src/Application/Controllers/EditArticleController.php:68
 #: modules/library/src/Application/Controllers/EditArticleController.php:69
 msgid "Edit Article"
-msgstr ""
+msgstr "編輯文章"
 
 #: modules/library/src/Application/Controllers/EditSectionController.php:38
 #: modules/library/src/Application/Controllers/EditSectionController.php:49
@@ -199,19 +199,19 @@ msgstr ""
 #: modules/library/src/Application/Controllers/EditSectionController.php:62
 #: modules/library/src/Application/Controllers/EditSectionController.php:63
 msgid "Edit Section"
-msgstr ""
+msgstr "編輯版區"
 
 #: modules/library/src/Application/Controllers/LatestCommentsController.php:28
 #: modules/library/src/Application/Controllers/LatestCommentsController.php:31
 #: modules/library/src/Application/Controllers/LatestCommentsController.php:32
 #: modules/library/templates/main.phtml:34
 msgid "Latest comments"
-msgstr ""
+msgstr "最新評論"
 
 #: modules/library/src/Application/Controllers/NewArticlesController.php:44
 #: modules/library/templates/main.phtml:28
 msgid "New Articles"
-msgstr ""
+msgstr "新文章"
 
 #: modules/library/src/Application/Controllers/PremodController.php:39
 #: modules/library/src/Application/Controllers/PremodController.php:46
@@ -219,7 +219,7 @@ msgstr ""
 #: modules/library/src/Application/Controllers/PremodController.php:50
 #: modules/library/templates/main.phtml:68
 msgid "Moderation Articles"
-msgstr ""
+msgstr "待審核文章"
 
 #: modules/library/src/Application/Controllers/SearchController.php:36
 #: modules/library/src/Application/Controllers/SearchController.php:47
@@ -227,12 +227,12 @@ msgstr ""
 #: modules/library/templates/main.phtml:31
 #: modules/library/templates/search.phtml:25
 msgid "Search"
-msgstr ""
+msgstr "搜尋"
 
 #: modules/library/src/Application/Controllers/SearchController.php:73
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "%s 的搜尋結果"
 
 #: modules/library/src/Application/Controllers/TagsController.php:35
 #: modules/library/src/Application/Controllers/TagsController.php:42
@@ -240,7 +240,7 @@ msgstr ""
 #: modules/library/templates/article_create.phtml:66
 #: modules/library/templates/edit_article.phtml:64
 msgid "Tags"
-msgstr ""
+msgstr "標籤"
 
 #: modules/library/src/Application/Controllers/TagsController.php:44
 #: modules/library/src/Application/Controllers/TagsController.php:55
@@ -252,155 +252,155 @@ msgstr ""
 #: modules/library/templates/sectionslist.phtml:45
 #: modules/library/templates/top.phtml:52
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/library/src/Application/Controllers/TagsController.php:68
 #, php-format
 msgid "Articles tagged: %s"
-msgstr ""
+msgstr "標籤為 %s 的文章"
 
 #: modules/library/src/Application/Controllers/TopController.php:37
 #: modules/library/templates/main.phtml:33
 msgid "Rating articles"
-msgstr ""
+msgstr "文章評分"
 
 #: modules/library/src/Application/Controllers/TopController.php:50
 msgid "Most readings"
-msgstr ""
+msgstr "閱讀最多"
 
 #: modules/library/src/Application/Controllers/TopController.php:51
 msgid "By rating"
-msgstr ""
+msgstr "依評分"
 
 #: modules/library/src/Application/Controllers/TopController.php:52
 msgid "By comments"
-msgstr ""
+msgstr "依評論數"
 
 #: modules/library/src/Application/Middlewares/LibraryAccessMiddleware.php:26
 #: modules/library/templates/main.phtml:22
 msgid "Library is closed"
-msgstr ""
+msgstr "圖書館已關閉"
 
 #: modules/library/src/Install/Installer.php:41
 msgid "Programming"
-msgstr ""
+msgstr "程式設計"
 
 #: modules/library/src/Install/Installer.php:42
 msgid "Articles and guides on development"
-msgstr ""
+msgstr "開發相關的文章與指南"
 
 #: modules/library/src/Install/Installer.php:44
 msgid "Materials on the PHP language"
-msgstr ""
+msgstr "PHP 語言相關資料"
 
 #: modules/library/src/Install/Installer.php:46
 msgid "Materials on JavaScript"
-msgstr ""
+msgstr "JavaScript 相關資料"
 
 #: modules/library/src/Install/Installer.php:47
 msgid "Prose"
-msgstr ""
+msgstr "散文"
 
 #: modules/library/src/Install/Installer.php:48
 msgid "Short stories and essays"
-msgstr ""
+msgstr "短篇故事與隨筆"
 
 #: modules/library/src/Install/Installer.php:49
 msgid "User articles"
-msgstr ""
+msgstr "使用者文章"
 
 #: modules/library/src/Install/Installer.php:50
 msgid "A section where visitors can publish their own articles"
-msgstr ""
+msgstr "訪客可以發表自己文章的版區"
 
 #: modules/library/src/Install/Installer.php:78
 msgid "Getting started with PHP"
-msgstr ""
+msgstr "PHP 入門"
 
 #: modules/library/src/Install/Installer.php:79
 msgid "Installing PHP and your first script"
-msgstr ""
+msgstr "安裝 PHP 並撰寫第一個程式"
 
 #: modules/library/src/Install/Installer.php:80
 msgid "<p>PHP is a popular language for web development. In this article we cover installing the interpreter and running your first script.</p>"
-msgstr ""
+msgstr "<p>PHP 是一種熱門的網頁開發語言。本文將介紹如何安裝直譯器並執行您的第一個程式。</p>"
 
 #: modules/library/src/Install/Installer.php:82
 msgid "Arrays in PHP"
-msgstr ""
+msgstr "PHP 中的陣列"
 
 #: modules/library/src/Install/Installer.php:83
 msgid "Indexed and associative arrays"
-msgstr ""
+msgstr "索引陣列與關聯陣列"
 
 #: modules/library/src/Install/Installer.php:84
 msgid "<p>Arrays in PHP can be indexed or associative. Let us look at the main functions for working with them.</p>"
-msgstr ""
+msgstr "<p>PHP 中的陣列可以是索引陣列或關聯陣列。讓我們來看看處理陣列的主要函式。</p>"
 
 #: modules/library/src/Install/Installer.php:86
 msgid "JavaScript basics"
-msgstr ""
+msgstr "JavaScript 基礎"
 
 #: modules/library/src/Install/Installer.php:87
 msgid "Variables and functions"
-msgstr ""
+msgstr "變數與函式"
 
 #: modules/library/src/Install/Installer.php:88
 msgid "<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>"
-msgstr ""
+msgstr "<p>JavaScript 在瀏覽器中執行，讓網頁具有互動性。讓我們從變數和函式開始。</p>"
 
 #: modules/library/src/Install/Installer.php:90
 msgid "An autumn evening"
-msgstr ""
+msgstr "秋天的傍晚"
 
 #: modules/library/src/Install/Installer.php:91
 msgid "A short story"
-msgstr ""
+msgstr "短篇故事"
 
 #: modules/library/src/Install/Installer.php:92
 msgid "<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>"
-msgstr ""
+msgstr "<p>窗外下著溫暖的秋雨，城市慢慢沉入傍晚的暮色中。</p>"
 
 #: modules/library/src/Install/Installer.php:95
 msgid "My first article"
-msgstr ""
+msgstr "我的第一篇文章"
 
 #: modules/library/src/Install/Installer.php:96
 msgid "An example of a user publication"
-msgstr ""
+msgstr "使用者發表的範例"
 
 #: modules/library/src/Install/Installer.php:97
 msgid "<p>This is an example of an article added by a user. In this section anyone can publish their own material.</p>"
-msgstr ""
+msgstr "<p>這是一篇由使用者新增的範例文章。在此版區中，任何人都可以發表自己的作品。</p>"
 
 #: modules/library/src/Install/Installer.php:122
 msgid "<p>Great introduction, straight to the point!</p>"
-msgstr ""
+msgstr "<p>很棒的入門介紹，直接切入重點！</p>"
 
 #: modules/library/src/Install/Installer.php:123
 msgid "<p>Thanks, I bookmarked the article.</p>"
-msgstr ""
+msgstr "<p>謝謝，我已經把這篇文章加入書籤了。</p>"
 
 #: modules/library/src/Install/Installer.php:124
 msgid "<p>It is great that you can publish your own materials.</p>"
-msgstr ""
+msgstr "<p>可以發表自己的作品真是太棒了。</p>"
 
 #: modules/library/templates/article_create.phtml:14
 msgid "Article added"
-msgstr ""
+msgstr "文章已新增"
 
 #: modules/library/templates/article_create.phtml:16
 msgid "To Article"
-msgstr ""
+msgstr "前往文章"
 
 #: modules/library/templates/article_create.phtml:18
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
-msgstr ""
+msgstr "感謝您的投稿。經過審核後，您的文章將發表在圖書館中。"
 
 #: modules/library/templates/article_create.phtml:19
 #: modules/library/templates/section_create.phtml:16
 msgid "To Section"
-msgstr ""
+msgstr "前往版區"
 
 #: modules/library/templates/article_create.phtml:27
 #: modules/library/templates/article_create.phtml:28
@@ -411,42 +411,42 @@ msgstr ""
 #: modules/library/templates/section_create.phtml:21
 #: modules/library/templates/section_create.phtml:22
 msgid "Title"
-msgstr ""
+msgstr "標題"
 
 #: modules/library/templates/article_create.phtml:32
 #: modules/library/templates/edit_article.phtml:40
 msgid "Announce"
-msgstr ""
+msgstr "摘要"
 
 #: modules/library/templates/article_create.phtml:40
 #: modules/library/templates/edit_article.phtml:50
 msgid "Text"
-msgstr ""
+msgstr "內容"
 
 #: modules/library/templates/article_create.phtml:51
 #: modules/library/templates/edit_article.phtml:91
 msgid "Commenting on the Article"
-msgstr ""
+msgstr "對文章發表評論"
 
 #: modules/library/templates/article_create.phtml:56
 #: modules/library/templates/edit_article.phtml:28
 msgid "To upload a photo"
-msgstr ""
+msgstr "上傳照片"
 
 #: modules/library/templates/article_create.phtml:61
 msgid "Select the text file"
-msgstr ""
+msgstr "選擇文字檔"
 
 #: modules/library/templates/article_create.phtml:62
 msgid "Text entry field will be ignored"
-msgstr ""
+msgstr "文字輸入欄位將被忽略"
 
 #: modules/library/templates/article_create.phtml:71
 #: modules/library/templates/edit_article.phtml:101
 #: modules/library/templates/edit_section.phtml:79
 #: modules/library/templates/section_create.phtml:41
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/library/templates/article_create.phtml:72
 #: modules/library/templates/delete_article.phtml:22
@@ -458,46 +458,46 @@ msgstr ""
 #: modules/library/templates/edit_section.phtml:80
 #: modules/library/templates/section_create.phtml:42
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/library/templates/book.phtml:35
 msgid "Download file"
-msgstr ""
+msgstr "下載檔案"
 
 #: modules/library/templates/book.phtml:44
 msgid "The Tags:"
-msgstr ""
+msgstr "標籤："
 
 #: modules/library/templates/book.phtml:49
 msgid "Who added:"
-msgstr ""
+msgstr "新增者："
 
 #: modules/library/templates/book.phtml:53
 #: modules/library/templates/booklist.phtml:27
 #: modules/library/templates/new.phtml:26
 #: modules/library/templates/top.phtml:38
 msgid "Rating:"
-msgstr ""
+msgstr "評分："
 
 #: modules/library/templates/book.phtml:57
 #: modules/library/templates/search.phtml:37
 #: modules/library/templates/tags.phtml:26
 msgid "Number of readings:"
-msgstr ""
+msgstr "閱讀次數："
 
 #: modules/library/templates/book.phtml:62
 #: modules/library/templates/new.phtml:30
 #: modules/library/templates/tags.phtml:30
 #: modules/library/templates/top.phtml:42
 msgid "Comments:"
-msgstr ""
+msgstr "評論："
 
 #: modules/library/templates/book.phtml:76
 #: modules/library/templates/booklist.phtml:48
 #: modules/library/templates/helpers/sectionListAdminPanel.phtml:7
 #: modules/library/templates/sectionslist.phtml:58
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 
 #: modules/library/templates/booklist.phtml:26
 #: modules/library/templates/lastcom.phtml:17
@@ -507,7 +507,7 @@ msgstr ""
 #: modules/library/templates/tags.phtml:23
 #: modules/library/templates/top.phtml:35
 msgid "Author:"
-msgstr ""
+msgstr "作者："
 
 #: modules/library/templates/booklist.phtml:38
 #: modules/library/templates/new.phtml:38
@@ -516,202 +516,202 @@ msgstr ""
 #: modules/library/templates/sectionslist.phtml:50
 #: modules/library/templates/tags.phtml:38
 msgid "Total"
-msgstr ""
+msgstr "總計"
 
 #: modules/library/templates/delete_article.phtml:13
 #, php-format
 msgid "Article \"%s\" has been deleted."
-msgstr ""
+msgstr "文章「%s」已刪除。"
 
 #: modules/library/templates/delete_article.phtml:15
 #: modules/library/templates/delete_section.phtml:23
 #: modules/library/templates/delete_section.phtml:73
 #: modules/library/templates/delete_section.phtml:80
 msgid "Back to Library"
-msgstr ""
+msgstr "返回圖書館"
 
 #: modules/library/templates/delete_article.phtml:19
 #, php-format
 msgid "Are you sure you want to delete the article \"%s\"? This action cannot be undone."
-msgstr ""
+msgstr "確定要刪除文章「%s」嗎？此操作無法復原。"
 
 #: modules/library/templates/delete_article.phtml:21
 #: modules/library/templates/delete_article_image.phtml:21
 #: modules/library/templates/delete_section.phtml:29
 msgid "Yes, Delete"
-msgstr ""
+msgstr "是，刪除"
 
 #: modules/library/templates/delete_article_image.phtml:13
 #, php-format
 msgid "Cover image for article \"%s\" has been deleted."
-msgstr ""
+msgstr "文章「%s」的封面圖片已刪除。"
 
 #: modules/library/templates/delete_article_image.phtml:15
 #: modules/library/templates/edit_article.phtml:18
 msgid "Back to Article"
-msgstr ""
+msgstr "返回文章"
 
 #: modules/library/templates/delete_article_image.phtml:19
 #, php-format
 msgid "Are you sure you want to delete the cover image for article \"%s\"?"
-msgstr ""
+msgstr "確定要刪除文章「%s」的封面圖片嗎？"
 
 #: modules/library/templates/delete_section.phtml:21
 #, php-format
 msgid "Section \"%s\" has been deleted."
-msgstr ""
+msgstr "版區「%s」已刪除。"
 
 #: modules/library/templates/delete_section.phtml:27
 #, php-format
 msgid "Are you sure you want to delete the section \"%s\"? This action cannot be undone."
-msgstr ""
+msgstr "確定要刪除版區「%s」嗎？此操作無法復原。"
 
 #: modules/library/templates/delete_section.phtml:37
 #, php-format
 msgid "Contents of section \"%s\" have been moved successfully."
-msgstr ""
+msgstr "版區「%s」的內容已成功移動。"
 
 #: modules/library/templates/delete_section.phtml:39
 msgid "Go to Target Section"
-msgstr ""
+msgstr "前往目標版區"
 
 #: modules/library/templates/delete_section.phtml:43
 #, php-format
 msgid "Move all contents of section \"%s\" to the selected section and delete it?"
-msgstr ""
+msgstr "要將版區「%s」的所有內容移至所選版區並刪除該版區嗎？"
 
 #: modules/library/templates/delete_section.phtml:45
 msgid "Yes, Move and Delete"
-msgstr ""
+msgstr "是，移動並刪除"
 
 #: modules/library/templates/delete_section.phtml:55
 #, php-format
 msgid "Move contents of \"%s\" to:"
-msgstr ""
+msgstr "將「%s」的內容移至："
 
 #: modules/library/templates/delete_section.phtml:66
 #: modules/library/templates/premod.phtml:34
 msgid "Approve"
-msgstr ""
+msgstr "核准"
 
 #: modules/library/templates/delete_section.phtml:71
 #, php-format
 msgid "No sections available to move the contents of \"%s\" to."
-msgstr ""
+msgstr "沒有可用的版區可以移入「%s」的內容。"
 
 #: modules/library/templates/delete_section.phtml:84
 #, php-format
 msgid "Are you sure you want to delete section \"%s\" along with ALL its contents? This action cannot be undone."
-msgstr ""
+msgstr "確定要刪除版區「%s」及其所有內容嗎？此操作無法復原。"
 
 #: modules/library/templates/delete_section.phtml:86
 msgid "Yes, Delete Everything"
-msgstr ""
+msgstr "是，全部刪除"
 
 #: modules/library/templates/delete_section.phtml:94
 #, php-format
 msgid "Section \"%s\" contains subsections or articles. Choose how to delete it:"
-msgstr ""
+msgstr "版區「%s」包含子版區或文章，請選擇刪除方式："
 
 #: modules/library/templates/delete_section.phtml:98
 msgid "Move contents to another section, then delete"
-msgstr ""
+msgstr "將內容移至其他版區後再刪除"
 
 #: modules/library/templates/delete_section.phtml:102
 msgid "Delete section and all its contents"
-msgstr ""
+msgstr "刪除版區及其所有內容"
 
 #: modules/library/templates/delete_section.phtml:105
 msgid "Continue"
-msgstr ""
+msgstr "繼續"
 
 #: modules/library/templates/edit_article.phtml:17
 #: modules/library/templates/edit_section.phtml:16
 msgid "Changes saved successfully."
-msgstr ""
+msgstr "變更已成功儲存。"
 
 #: modules/library/templates/edit_article.phtml:59
 msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr ""
+msgstr "資料量過大，無法編輯文章內容！！！"
 
 #: modules/library/templates/edit_article.phtml:71
 #: modules/library/templates/edit_section.phtml:63
 msgid "Move to Section"
-msgstr ""
+msgstr "移至版區"
 
 #: modules/library/templates/edit_article.phtml:86
 msgid "Verified"
-msgstr ""
+msgstr "已驗證"
 
 #: modules/library/templates/edit_article.phtml:94
 msgid "Number of readings"
-msgstr ""
+msgstr "閱讀次數"
 
 #: modules/library/templates/edit_section.phtml:17
 msgid "Back to Section"
-msgstr ""
+msgstr "返回版區"
 
 #: modules/library/templates/edit_section.phtml:28
 #: modules/library/templates/section_create.phtml:26
 msgid "Section description"
-msgstr ""
+msgstr "版區描述"
 
 #: modules/library/templates/edit_section.phtml:34
 #: modules/library/templates/section_create.phtml:30
 msgid "Section type"
-msgstr ""
+msgstr "版區類型"
 
 #: modules/library/templates/edit_section.phtml:38
 #: modules/library/templates/section_create.phtml:33
 msgid "Articles"
-msgstr ""
+msgstr "文章"
 
 #: modules/library/templates/edit_section.phtml:43
 #: modules/library/templates/section_create.phtml:37
 msgid "Sections"
-msgstr ""
+msgstr "版區"
 
 #: modules/library/templates/edit_section.phtml:48
 msgid "Allow users to add their Articles?"
-msgstr ""
+msgstr "允許使用者新增自己的文章？"
 
 #: modules/library/templates/edit_section.phtml:52
 msgid "Yes"
-msgstr ""
+msgstr "是"
 
 #: modules/library/templates/edit_section.phtml:57
 msgid "No"
-msgstr ""
+msgstr "否"
 
 #: modules/library/templates/edit_section.phtml:66
 msgid "The ROOT"
-msgstr ""
+msgstr "根目錄"
 
 #: modules/library/templates/helpers/printvote.phtml:2
 msgid "Select a rating:"
-msgstr ""
+msgstr "選擇評分："
 
 #: modules/library/templates/helpers/printvote.phtml:8
 msgid "Vote"
-msgstr ""
+msgstr "投票"
 
 #: modules/library/templates/helpers/sectionListAdminPanel.phtml:2
 msgid "Up"
-msgstr ""
+msgstr "上移"
 
 #: modules/library/templates/helpers/sectionListAdminPanel.phtml:5
 msgid "Down"
-msgstr ""
+msgstr "下移"
 
 #: modules/library/templates/lastcom.phtml:29
 #: modules/library/templates/top.phtml:56
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/library/templates/new.phtml:20
 #: modules/library/templates/top.phtml:32
 msgid "Section:"
-msgstr ""
+msgstr "版區："
 
 #: modules/library/templates/new.phtml:43
 #: modules/library/templates/premod.phtml:48
@@ -719,59 +719,59 @@ msgstr ""
 #: modules/library/templates/tagcloud.phtml:6
 #: modules/library/templates/tags.phtml:42
 msgid "To Library"
-msgstr ""
+msgstr "前往圖書館"
 
 #: modules/library/templates/premod.phtml:16
 msgid "All Articles added in database"
-msgstr ""
+msgstr "所有已新增至資料庫的文章"
 
 #: modules/library/templates/premod.phtml:19
 msgid "Article"
-msgstr ""
+msgstr "文章"
 
 #: modules/library/templates/premod.phtml:19
 msgid "Added to the database"
-msgstr ""
+msgstr "已新增至資料庫"
 
 #: modules/library/templates/premod.phtml:44
 msgid "Approve all"
-msgstr ""
+msgstr "全部核准"
 
 #: modules/library/templates/premod.phtml:46
 msgid "No articles pending moderation."
-msgstr ""
+msgstr "沒有待審核的文章。"
 
 #: modules/library/templates/search.phtml:15
 #: modules/library/templates/search.phtml:16
 msgid "Search query"
-msgstr ""
+msgstr "搜尋關鍵字"
 
 #: modules/library/templates/search.phtml:22
 msgid "Search in titles Articles"
-msgstr ""
+msgstr "在文章標題中搜尋"
 
 #: modules/library/templates/search.phtml:56
 msgid "Length of query: 4 min 64 max<br>Search is case-insensitive letters<br>Results are sorted by relevance"
-msgstr ""
+msgstr "查詢長度：最少 4 個，最多 64 個字元<br>搜尋不區分大小寫<br>結果依相關性排序"
 
 #: modules/library/templates/search.phtml:63
 msgid "New Search"
-msgstr ""
+msgstr "重新搜尋"
 
 #: modules/library/templates/section_create.phtml:14
 msgid "Section created"
-msgstr ""
+msgstr "版區已建立"
 
 #: modules/library/templates/sectionslist.phtml:57
 msgid "Create"
-msgstr ""
+msgstr "建立"
 
 #: modules/library/templates/tagcloud.phtml:2
 msgid "Tag Cloud"
-msgstr ""
+msgstr "標籤雲"
 
 #: modules/library/templates/tagcloud.phtml:4
 #: modules/library/templates/top.phtml:19
 msgid "Sort"
-msgstr ""
+msgstr "排序"
 

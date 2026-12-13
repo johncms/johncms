@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: id\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/help/locale/help.pot\n"
+"X-Crowdin-File: /9.x/modules/help/locale/help.pot\n"
 "X-Crowdin-File-ID: 486\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Indonesian\n"
 "Language: id_ID\n"
-"PO-Revision-Date: 2026-07-12 12:38\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/help/src/Application/Controllers/AdminSmiliesController.php:43
 #: modules/help/src/Application/Controllers/AdminSmiliesController.php:49
@@ -56,12 +56,12 @@ msgstr "Avatar"
 #: modules/help/src/Application/Controllers/SetAvatarController.php:51
 #: modules/help/src/Application/Controllers/UserSmiliesController.php:43
 msgid "Wrong data"
-msgstr ""
+msgstr "Data salah"
 
 #: modules/help/src/Application/Controllers/AvatarListController.php:42
 #: modules/help/src/Application/Controllers/UserSmiliesController.php:45
 msgid "The directory does not exist"
-msgstr ""
+msgstr "Folder tidak ada"
 
 #: modules/help/src/Application/Controllers/AvatarListController.php:44
 #: modules/help/src/Application/Controllers/MySmiliesController.php:47
@@ -89,7 +89,7 @@ msgstr "Ketentuan Forum"
 #: modules/help/src/Application/Controllers/SetAvatarController.php:38
 #: modules/help/src/Application/Controllers/SetMySmiliesController.php:38
 msgid "Access denied"
-msgstr ""
+msgstr "Akses ditolak"
 
 #: modules/help/src/Application/Controllers/MySmiliesController.php:45
 #: modules/help/src/Application/Controllers/SetAvatarController.php:40
@@ -105,7 +105,7 @@ msgstr "Smile saya"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:53
 msgid "File does not exist"
-msgstr ""
+msgstr "Berkas tidak ada"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:59
 msgid "Set to Profile"

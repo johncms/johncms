@@ -50,9 +50,11 @@
       'Continue anyway' => 'Kontynuuj mimo to',
       'Website settings' => 'Ustawienia witryny',
       'Site address' => 'Adres strony',
+      'E-mail' => 'Adres e-mail',
       'Administrator data' => 'Dane administratora',
       'Admin login' => 'Logowanie administratora',
       'Admin password' => 'Hasło administratora',
+      'ATTENTION!' => 'UWAGA!',
     ),
   ),
 );

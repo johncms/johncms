@@ -11,6 +11,7 @@
       'Who is online?' => 'Кім желіде?',
       'IP Activity' => 'Белсенді IP',
       'Users' => 'Қолданушылар',
+      'Access denied' => 'Рұқсат жоқ',
       'Guest' => 'Қонақ',
       'List is empty' => 'Тізім бос',
       'Total' => 'Барлығы',

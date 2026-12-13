@@ -9,6 +9,7 @@
       'All messages older than 1 day were deleted' => 'Semua pesan lebih dari 1 hari berhasil dihapus',
       'Full clearing is finished' => 'Semua pesan berhasil dihapus',
       'Delete message' => 'Hapus pesan',
+      'Wrong data' => 'Data salah',
       'Edit message' => 'Mengedit pesan',
       'Guestbook' => 'Buku tamu',
       'Admin Club' => 'Klub Admin',

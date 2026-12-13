@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: id\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/news/locale/news.pot\n"
+"X-Crowdin-File: /9.x/modules/news/locale/news.pot\n"
 "X-Crowdin-File-ID: 494\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Indonesian\n"
 "Language: id_ID\n"
-"PO-Revision-Date: 2026-07-12 12:39\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/news/src/Application/Article.php:66
 msgid "The requested article was not found."
@@ -83,7 +83,7 @@ msgstr ""
 #: modules/news/src/Application/Controllers/Admin/AdminController.php:112
 #: modules/news/templates/admin/index.phtml:34
 msgid "Settings"
-msgstr ""
+msgstr "Pengaturan"
 
 #: modules/news/src/Application/Controllers/Admin/AdminController.php:153
 msgid "Settings saved!"
@@ -149,11 +149,11 @@ msgstr ""
 
 #: modules/news/src/Application/Controllers/CommentsController.php:214
 msgid "Access denied"
-msgstr ""
+msgstr "Akses ditolak"
 
 #: modules/news/src/Application/Controllers/SearchController.php:40
 msgid "Search"
-msgstr ""
+msgstr "Cari"
 
 #: modules/news/src/Application/Controllers/SearchController.php:91
 msgid "Search by tags"
@@ -288,7 +288,7 @@ msgstr ""
 #: modules/news/templates/admin/settings.phtml:119
 #: modules/news/templates/admin/settings.phtml:126
 msgid "Keywords"
-msgstr ""
+msgstr "Kata kunci"
 
 #: modules/news/templates/admin/add_article.phtml:94
 #: modules/news/templates/admin/add_article.phtml:101
@@ -298,12 +298,12 @@ msgstr ""
 #: modules/news/templates/admin/settings.phtml:100
 #: modules/news/templates/admin/settings.phtml:130
 msgid "Description"
-msgstr ""
+msgstr "Deskripsi"
 
 #: modules/news/templates/admin/add_article.phtml:105
 #: modules/news/templates/admin/add_article.phtml:112
 msgid "Tags"
-msgstr ""
+msgstr "Tag"
 
 #: modules/news/templates/admin/add_article.phtml:114
 msgid "Enter words or phrases separated by commas"
@@ -327,7 +327,7 @@ msgstr "Simpan"
 #: modules/news/templates/admin/add_section.phtml:69
 #: modules/news/templates/public/article.phtml:92
 msgid "Back"
-msgstr ""
+msgstr "Kembali"
 
 #: modules/news/templates/admin/add_section.phtml:18
 #: modules/news/templates/admin/add_section.phtml:26
@@ -349,7 +349,7 @@ msgstr ""
 
 #: modules/news/templates/admin/del.phtml:20
 msgid "Section:"
-msgstr ""
+msgstr "Bagian:"
 
 #: modules/news/templates/admin/del.phtml:23
 msgid "Article:"
@@ -382,7 +382,7 @@ msgstr ""
 #: modules/news/templates/admin/sections.phtml:48
 #: modules/news/templates/admin/sections.phtml:102
 msgid "Name"
-msgstr ""
+msgstr "Nama"
 
 #: modules/news/templates/admin/sections.phtml:49
 #: modules/news/templates/admin/sections.phtml:78
@@ -419,13 +419,13 @@ msgstr ""
 
 #: modules/news/templates/admin/sections.phtml:104
 msgid "Article"
-msgstr ""
+msgstr "Artikel"
 
 #: modules/news/templates/admin/sections.phtml:111
 #: modules/news/templates/public/article.phtml:63
 #: modules/news/templates/public/index.phtml:82
 msgid "The list is empty"
-msgstr ""
+msgstr "Daftar ini kosong"
 
 #: modules/news/templates/admin/settings.phtml:30
 msgid "Home page settings"
@@ -477,7 +477,7 @@ msgstr ""
 
 #: modules/news/templates/public/article.phtml:27
 msgid "Author:"
-msgstr ""
+msgstr "Penulis:"
 
 #: modules/news/templates/public/article.phtml:30
 msgid "Tags:"
@@ -493,19 +493,19 @@ msgstr ""
 
 #: modules/news/templates/public/article.phtml:58
 msgid "Send"
-msgstr ""
+msgstr "Kirim"
 
 #: modules/news/templates/public/article.phtml:60
 msgid "Quote"
-msgstr ""
+msgstr "Kutipan"
 
 #: modules/news/templates/public/article.phtml:61
 msgid "Reply"
-msgstr ""
+msgstr "Balas"
 
 #: modules/news/templates/public/article.phtml:62
 msgid "Comments"
-msgstr ""
+msgstr "Komentar"
 
 #: modules/news/templates/public/article.phtml:86
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to comment."
@@ -518,7 +518,7 @@ msgstr ""
 #: modules/news/templates/public/index.phtml:23
 #: modules/news/templates/public/search.phtml:14
 msgid "Search query"
-msgstr ""
+msgstr "Pencarian query"
 
 #: modules/news/templates/public/search.phtml:63
 #: modules/news/templates/public/search_by_tags.phtml:63

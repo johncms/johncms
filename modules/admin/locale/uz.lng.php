@@ -212,6 +212,8 @@
       'Status:' => 'Holati:',
       'Disabled' => 'O‘chirilgan',
       'Display mode:' => 'Ekran holati:',
+      'Yes' => 'Ha',
+      'No' => 'Yo\'q',
       'Disable' => 'O`chirish',
       'Enable' => 'Yoqish',
       'Parent section:' => 'Ota-qism:',
@@ -349,6 +351,7 @@
       'Delete user:' => 'Azoni o\'chirish',
       'Are you sure that you want to delete this user?' => 'Haqiqatan ham ushbu foydalanuvchini yo\'q qilmoqchimisiz?',
       'All threads and posts created by the user go in the hidden state' => 'Foydalanuvchi tomonidan yaratilgan barcha mavzular va xabarlar yashirin holatda bo\'ladi',
+      'Contacts' => 'Aloqalar',
     ),
   ),
 );

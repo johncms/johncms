@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: config/notifications.global.php:20
 #: config/places.global.php:17
@@ -335,10 +335,6 @@ msgstr "Перейти по ссылке"
 #: themes/default/templates/system/pages/result.phtml:33
 msgid "Back"
 msgstr "Назад"
-
-#: system/helpers.php:101
-msgid "ERROR: 404 Not Found"
-msgstr "Ошибка 404: страница не найдена"
 
 #: system/helpers.php:100
 msgid "You are looking for something that doesn't exist or may have moved"
@@ -708,20 +704,20 @@ msgid "Time"
 msgstr "Время"
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:23
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:194
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:202
 #: modules/admin/templates/sidebar-admin-menu.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:321
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:24
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:352
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:360
 msgid "Set Light Theme"
 msgstr "Установить светлую тему"
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:23
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:193
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:201
 #: modules/admin/templates/sidebar-admin-menu.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:320
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:24
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:351
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:359
 msgid "Set Dark Theme"
 msgstr "Установить темную тему"
 
@@ -737,11 +733,15 @@ msgstr "Фотоальбомы"
 msgid "Information, FAQ"
 msgstr "Информация, FAQ"
 
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:139
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:136
+msgid "Contacts"
+msgstr "Контакты"
+
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:147
 msgid "Admin Panel"
 msgstr "Админ панель"
 
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:148
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:156
 msgid "Admin Chat"
 msgstr "Админ Чат"
 
@@ -826,6 +826,27 @@ msgstr "Подтвердить"
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:27
 msgid "If you have not registered on our site, please ignore this email."
 msgstr "Если вы не регистрировались на нашем сайте – просто проигнорируйте это сообщение."
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:11
+msgid "New message from the contact form"
+msgstr "Новое сообщение из формы обратной связи"
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:15
+#, php-format
+msgid "A new message has been sent through the contact form on the <a href=\"%s\">%s</a> website"
+msgstr "На сайте <a href=\"%s\">%s</a> отправлено новое сообщение через форму обратной связи"
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:18
+msgid "Sender:"
+msgstr "Отправитель:"
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:19
+msgid "E-mail:"
+msgstr "E-mail:"
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:25
+msgid "Open in admin panel"
+msgstr "Открыть в админ-панели"
 
 #: themes/default/templates/system/mail/templates/registration.phtml:10
 msgid "Registration on the website"
@@ -922,21 +943,3 @@ msgstr "Изменено:"
 msgid "Edited"
 msgstr "Изменен"
 
-
-msgid "Contacts"
-msgstr "Контакты"
-
-msgid "New message from the contact form"
-msgstr "Новое сообщение из формы обратной связи"
-
-msgid "A new message has been sent through the contact form on the <a href=\"%s\">%s</a> website"
-msgstr "На сайте <a href=\"%s\">%s</a> отправлено новое сообщение через форму обратной связи"
-
-msgid "Sender:"
-msgstr "Отправитель:"
-
-msgid "E-mail:"
-msgstr "E-mail:"
-
-msgid "Open in admin panel"
-msgstr "Открыть в админ-панели"

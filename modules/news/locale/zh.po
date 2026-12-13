@@ -5,17 +5,17 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/news/locale/news.pot\n"
+"X-Crowdin-File: /9.x/modules/news/locale/news.pot\n"
 "X-Crowdin-File-ID: 494\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:39\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/news/src/Application/Article.php:66
 msgid "The requested article was not found."
-msgstr ""
+msgstr "找不到要求的文章。"
 
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:35
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:38
@@ -32,250 +32,250 @@ msgstr ""
 #: modules/news/src/Application/MetaTagsManager.php:105
 #: modules/news/src/Application/MetaTagsManager.php:106
 msgid "News"
-msgstr ""
+msgstr "新聞"
 
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:43
 #: modules/news/src/Application/Controllers/Admin/AdminController.php:52
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:35
 msgid "Section list"
-msgstr ""
+msgstr "版區列表"
 
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:58
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:59
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:76
 #: modules/news/templates/admin/sections.phtml:39
 msgid "Add article"
-msgstr ""
+msgstr "新增文章"
 
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:108
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:213
 msgid "The article name cannot be empty"
-msgstr ""
+msgstr "文章名稱不能為空"
 
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:138
 msgid "The article was created successfully"
-msgstr ""
+msgstr "文章已成功建立"
 
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:142
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:244
 msgid "An article with this code already exists"
-msgstr ""
+msgstr "已存在使用此代碼的文章"
 
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:163
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:164
 msgid "Edit article"
-msgstr ""
+msgstr "編輯文章"
 
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:240
 msgid "The article was updated successfully"
-msgstr ""
+msgstr "文章已成功更新"
 
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:293
 msgid "The article was successfully deleted"
-msgstr ""
+msgstr "文章已成功刪除"
 
 #: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:319
 #: modules/news/src/Application/Controllers/CommentsController.php:232
 msgid "Only images are allowed"
-msgstr ""
+msgstr "只允許圖片"
 
 #: modules/news/src/Application/Controllers/Admin/AdminController.php:111
 #: modules/news/src/Application/Controllers/Admin/AdminController.php:112
 #: modules/news/templates/admin/index.phtml:34
 msgid "Settings"
-msgstr ""
+msgstr "設定"
 
 #: modules/news/src/Application/Controllers/Admin/AdminController.php:153
 msgid "Settings saved!"
-msgstr ""
+msgstr "設定已儲存！"
 
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:50
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:51
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:68
 msgid "Create section"
-msgstr ""
+msgstr "建立版區"
 
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:90
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:172
 msgid "The section name cannot be empty"
-msgstr ""
+msgstr "版區名稱不能為空"
 
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:116
 msgid "The section was created successfully"
-msgstr ""
+msgstr "版區已成功建立"
 
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:120
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:195
 msgid "A section with this code already exists"
-msgstr ""
+msgstr "已存在使用此代碼的版區"
 
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:138
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:141
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:142
 msgid "Edit section"
-msgstr ""
+msgstr "編輯版區"
 
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:191
 msgid "The section was updated successfully"
-msgstr ""
+msgstr "版區已成功更新"
 
 #: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:240
 msgid "The section was successfully deleted"
-msgstr ""
+msgstr "版區已成功刪除"
 
 #: modules/news/src/Application/Controllers/CommentsController.php:49
 msgid "Bad Request"
-msgstr ""
+msgstr "錯誤的請求"
 
 #: modules/news/src/Application/Controllers/CommentsController.php:143
 msgid "You have a ban!"
-msgstr ""
+msgstr "您已被封鎖！"
 
 #: modules/news/src/Application/Controllers/CommentsController.php:148
 msgid "You are not logged in"
-msgstr ""
+msgstr "您尚未登入"
 
 #: modules/news/src/Application/Controllers/CommentsController.php:175
 msgid "The comment was added successfully"
-msgstr ""
+msgstr "評論已成功新增"
 
 #: modules/news/src/Application/Controllers/CommentsController.php:178
 msgid "Enter the comment text"
-msgstr ""
+msgstr "請輸入評論內容"
 
 #: modules/news/src/Application/Controllers/CommentsController.php:207
 msgid "The comment was deleted successfully"
-msgstr ""
+msgstr "評論已成功刪除"
 
 #: modules/news/src/Application/Controllers/CommentsController.php:214
 msgid "Access denied"
-msgstr ""
+msgstr "拒絕存取"
 
 #: modules/news/src/Application/Controllers/SearchController.php:40
 msgid "Search"
-msgstr ""
+msgstr "搜尋"
 
 #: modules/news/src/Application/Controllers/SearchController.php:91
 msgid "Search by tags"
-msgstr ""
+msgstr "依標籤搜尋"
 
 #: modules/news/src/Application/Controllers/VoteController.php:32
 msgid "The user is not authorized"
-msgstr ""
+msgstr "使用者未授權"
 
 #: modules/news/src/Application/Controllers/VoteController.php:48
 msgid "Your vote is accepted"
-msgstr ""
+msgstr "您的投票已接受"
 
 #: modules/news/src/Application/Section.php:76
 msgid "The requested section was not found."
-msgstr ""
+msgstr "找不到要求的版區。"
 
 #: modules/news/src/Install/Installer.php:42
 msgid "Site news"
-msgstr ""
+msgstr "網站新聞"
 
 #: modules/news/src/Install/Installer.php:43
 msgid "Announcements"
-msgstr ""
+msgstr "公告"
 
 #: modules/news/src/Install/Installer.php:67
 msgid "Welcome to the site!"
-msgstr ""
+msgstr "歡迎來到本站！"
 
 #: modules/news/src/Install/Installer.php:68
 msgid "<p>We are glad to welcome you to our site.</p>"
-msgstr ""
+msgstr "<p>很高興歡迎您來到我們的網站。</p>"
 
 #: modules/news/src/Install/Installer.php:69
 msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
-msgstr ""
+msgstr "<p>很高興歡迎您來到我們的網站。在這裡您會看到最新消息、實用資料和熱烈的討論。</p>"
 
 #: modules/news/src/Install/Installer.php:74
 msgid "The site is launched"
-msgstr ""
+msgstr "網站正式上線"
 
 #: modules/news/src/Install/Installer.php:75
 msgid "<p>Our site is officially open to visitors.</p>"
-msgstr ""
+msgstr "<p>我們的網站已正式對訪客開放。</p>"
 
 #: modules/news/src/Install/Installer.php:76
 msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
-msgstr ""
+msgstr "<p>我們的網站已正式對訪客開放。敬請關注後續更新，更多精彩內容即將推出！</p>"
 
 #: modules/news/src/Install/Installer.php:81
 msgid "Site rules"
-msgstr ""
+msgstr "網站規則"
 
 #: modules/news/src/Install/Installer.php:82
 msgid "<p>We ask all members to read the rules.</p>"
-msgstr ""
+msgstr "<p>請所有會員閱讀規則。</p>"
 
 #: modules/news/src/Install/Installer.php:83
 msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
-msgstr ""
+msgstr "<p>請所有會員閱讀網站規則。請互相尊重，避免無禮言行和垃圾訊息。管理團隊保留刪除違規內容的權利。</p>"
 
 #: modules/news/src/Install/Installer.php:88
 msgid "Maintenance"
-msgstr ""
+msgstr "維護"
 
 #: modules/news/src/Install/Installer.php:89
 msgid "<p>The scheduled maintenance is complete.</p>"
-msgstr ""
+msgstr "<p>定期維護已完成。</p>"
 
 #: modules/news/src/Install/Installer.php:90
 msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
-msgstr ""
+msgstr "<p>定期維護已順利完成，網站所有功能均正常運作。感謝您的耐心等候！</p>"
 
 #: modules/news/src/Install/Installer.php:130
 msgid "<p>Great news! Glad to see the site up and running.</p>"
-msgstr ""
+msgstr "<p>好消息！很高興看到網站順利運作。</p>"
 
 #: modules/news/src/Install/Installer.php:131
 msgid "<p>Congratulations on the launch! A lot of interesting things are ahead.</p>"
-msgstr ""
+msgstr "<p>恭喜上線！未來還有很多精彩內容。</p>"
 
 #: modules/news/src/Install/Installer.php:132
 msgid "<p>The rules are reasonable, all to the point.</p>"
-msgstr ""
+msgstr "<p>規則很合理，句句切中要點。</p>"
 
 #: modules/news/src/Install/Installer.php:133
 msgid "<p>Thanks for completing the work so quickly!</p>"
-msgstr ""
+msgstr "<p>謝謝你們這麼快就完成了工作！</p>"
 
 #: modules/news/templates/admin/add_article.phtml:21
 msgid "Active"
-msgstr ""
+msgstr "啟用"
 
 #: modules/news/templates/admin/add_article.phtml:25
 #: modules/news/templates/admin/add_article.phtml:33
 msgid "Article name"
-msgstr ""
+msgstr "文章名稱"
 
 #: modules/news/templates/admin/add_article.phtml:37
 #: modules/news/templates/admin/add_article.phtml:45
 msgid "Page title"
-msgstr ""
+msgstr "頁面標題"
 
 #: modules/news/templates/admin/add_article.phtml:49
 #: modules/news/templates/admin/add_article.phtml:56
 msgid "Active from"
-msgstr ""
+msgstr "啟用開始時間"
 
 #: modules/news/templates/admin/add_article.phtml:60
 #: modules/news/templates/admin/add_article.phtml:67
 msgid "Active to"
-msgstr ""
+msgstr "啟用結束時間"
 
 #: modules/news/templates/admin/add_article.phtml:71
 #: modules/news/templates/admin/add_article.phtml:78
 msgid "Article code"
-msgstr ""
+msgstr "文章代碼"
 
 #: modules/news/templates/admin/add_article.phtml:80
 #: modules/news/templates/admin/add_section.phtml:39
 msgid "Leave it empty for automatic generation"
-msgstr ""
+msgstr "留空將自動產生"
 
 #: modules/news/templates/admin/add_article.phtml:83
 #: modules/news/templates/admin/add_article.phtml:90
@@ -288,7 +288,7 @@ msgstr ""
 #: modules/news/templates/admin/settings.phtml:119
 #: modules/news/templates/admin/settings.phtml:126
 msgid "Keywords"
-msgstr ""
+msgstr "關鍵字"
 
 #: modules/news/templates/admin/add_article.phtml:94
 #: modules/news/templates/admin/add_article.phtml:101
@@ -298,234 +298,234 @@ msgstr ""
 #: modules/news/templates/admin/settings.phtml:100
 #: modules/news/templates/admin/settings.phtml:130
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: modules/news/templates/admin/add_article.phtml:105
 #: modules/news/templates/admin/add_article.phtml:112
 msgid "Tags"
-msgstr ""
+msgstr "標籤"
 
 #: modules/news/templates/admin/add_article.phtml:114
 msgid "Enter words or phrases separated by commas"
-msgstr ""
+msgstr "請輸入以逗號分隔的字詞或片語"
 
 #: modules/news/templates/admin/add_article.phtml:119
 msgid "Preview text"
-msgstr ""
+msgstr "預覽文字"
 
 #: modules/news/templates/admin/add_article.phtml:131
 msgid "Text"
-msgstr ""
+msgstr "內容"
 
 #: modules/news/templates/admin/add_article.phtml:139
 #: modules/news/templates/admin/add_section.phtml:68
 #: modules/news/templates/admin/settings.phtml:138
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/news/templates/admin/add_article.phtml:140
 #: modules/news/templates/admin/add_section.phtml:69
 #: modules/news/templates/public/article.phtml:92
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/news/templates/admin/add_section.phtml:18
 #: modules/news/templates/admin/add_section.phtml:26
 msgid "Section name"
-msgstr ""
+msgstr "版區名稱"
 
 #: modules/news/templates/admin/add_section.phtml:30
 #: modules/news/templates/admin/add_section.phtml:37
 msgid "Section code"
-msgstr ""
+msgstr "版區代碼"
 
 #: modules/news/templates/admin/add_section.phtml:64
 msgid "Text after a list"
-msgstr ""
+msgstr "列表後的文字"
 
 #: modules/news/templates/admin/del.phtml:11
 msgid "Confirm the action"
-msgstr ""
+msgstr "確認操作"
 
 #: modules/news/templates/admin/del.phtml:20
 msgid "Section:"
-msgstr ""
+msgstr "版區："
 
 #: modules/news/templates/admin/del.phtml:23
 msgid "Article:"
-msgstr ""
+msgstr "文章："
 
 #: modules/news/templates/admin/del.phtml:25
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "確定要刪除嗎？"
 
 #: modules/news/templates/admin/del.phtml:28
 #: modules/news/templates/admin/sections.phtml:70
 #: modules/news/templates/admin/sections.phtml:97
 #: modules/news/templates/public/article.phtml:59
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/news/templates/admin/del.phtml:29
 #: modules/news/templates/admin/settings.phtml:139
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/news/templates/admin/index.phtml:22
 msgid "Content management"
-msgstr ""
+msgstr "內容管理"
 
 #: modules/news/templates/admin/sections.phtml:40
 msgid "Add section"
-msgstr ""
+msgstr "新增版區"
 
 #: modules/news/templates/admin/sections.phtml:48
 #: modules/news/templates/admin/sections.phtml:102
 msgid "Name"
-msgstr ""
+msgstr "名稱"
 
 #: modules/news/templates/admin/sections.phtml:49
 #: modules/news/templates/admin/sections.phtml:78
 #: modules/news/templates/admin/sections.phtml:103
 msgid "Code"
-msgstr ""
+msgstr "代碼"
 
 #: modules/news/templates/admin/sections.phtml:50
 #: modules/news/templates/admin/sections.phtml:79
 #: modules/news/templates/admin/sections.phtml:104
 msgid "Type"
-msgstr ""
+msgstr "類型"
 
 #: modules/news/templates/admin/sections.phtml:51
 #: modules/news/templates/admin/sections.phtml:80
 #: modules/news/templates/admin/sections.phtml:105
 msgid "Created at"
-msgstr ""
+msgstr "建立時間"
 
 #: modules/news/templates/admin/sections.phtml:52
 #: modules/news/templates/admin/sections.phtml:81
 #: modules/news/templates/admin/sections.phtml:106
 msgid "Updated at"
-msgstr ""
+msgstr "更新時間"
 
 #: modules/news/templates/admin/sections.phtml:69
 #: modules/news/templates/admin/sections.phtml:96
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 
 #: modules/news/templates/admin/sections.phtml:79
 msgid "Section"
-msgstr ""
+msgstr "版區"
 
 #: modules/news/templates/admin/sections.phtml:104
 msgid "Article"
-msgstr ""
+msgstr "文章"
 
 #: modules/news/templates/admin/sections.phtml:111
 #: modules/news/templates/public/article.phtml:63
 #: modules/news/templates/public/index.phtml:82
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/news/templates/admin/settings.phtml:30
 msgid "Home page settings"
-msgstr ""
+msgstr "首頁設定"
 
 #: modules/news/templates/admin/settings.phtml:35
 msgid "Show on home page"
-msgstr ""
+msgstr "在首頁顯示"
 
 #: modules/news/templates/admin/settings.phtml:39
 msgid "Quantity of news"
-msgstr ""
+msgstr "新聞數量"
 
 #: modules/news/templates/admin/settings.phtml:43
 msgid "How many days to show?"
-msgstr ""
+msgstr "要顯示幾天？"
 
 #: modules/news/templates/admin/settings.phtml:45
 msgid "0 - always display."
-msgstr ""
+msgstr "0 - 永遠顯示。"
 
 #: modules/news/templates/admin/settings.phtml:48
 msgid "Meta tags for the main page"
-msgstr ""
+msgstr "首頁的 Meta 標籤"
 
 #: modules/news/templates/admin/settings.phtml:50
 #: modules/news/templates/admin/settings.phtml:57
 msgid "Module name"
-msgstr ""
+msgstr "模組名稱"
 
 #: modules/news/templates/admin/settings.phtml:76
 msgid "Meta tag templates for sections"
-msgstr ""
+msgstr "版區的 Meta 標籤範本"
 
 #: modules/news/templates/admin/settings.phtml:78
 #: modules/news/templates/admin/settings.phtml:85
 #: modules/news/templates/admin/settings.phtml:108
 #: modules/news/templates/admin/settings.phtml:115
 msgid "Title"
-msgstr ""
+msgstr "標題"
 
 #: modules/news/templates/admin/settings.phtml:106
 msgid "Meta tag templates for articles"
-msgstr ""
+msgstr "文章的 Meta 標籤範本"
 
 #: modules/news/templates/public/article.phtml:25
 msgid "Published:"
-msgstr ""
+msgstr "發布時間："
 
 #: modules/news/templates/public/article.phtml:27
 msgid "Author:"
-msgstr ""
+msgstr "作者："
 
 #: modules/news/templates/public/article.phtml:30
 msgid "Tags:"
-msgstr ""
+msgstr "標籤："
 
 #: modules/news/templates/public/article.phtml:36
 msgid "Rating:"
-msgstr ""
+msgstr "評分："
 
 #: modules/news/templates/public/article.phtml:57
 msgid "Write a comment"
-msgstr ""
+msgstr "撰寫評論"
 
 #: modules/news/templates/public/article.phtml:58
 msgid "Send"
-msgstr ""
+msgstr "傳送"
 
 #: modules/news/templates/public/article.phtml:60
 msgid "Quote"
-msgstr ""
+msgstr "引用"
 
 #: modules/news/templates/public/article.phtml:61
 msgid "Reply"
-msgstr ""
+msgstr "回覆"
 
 #: modules/news/templates/public/article.phtml:62
 msgid "Comments"
-msgstr ""
+msgstr "評論"
 
 #: modules/news/templates/public/article.phtml:86
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to comment."
-msgstr ""
+msgstr "您尚未登入。您必須<a href=\"/login/\">登入</a>才能發表評論。"
 
 #: modules/news/templates/public/index.phtml:16
 msgid "Admin panel"
-msgstr ""
+msgstr "管理面板"
 
 #: modules/news/templates/public/index.phtml:23
 #: modules/news/templates/public/search.phtml:14
 msgid "Search query"
-msgstr ""
+msgstr "搜尋關鍵字"
 
 #: modules/news/templates/public/search.phtml:63
 #: modules/news/templates/public/search_by_tags.phtml:63
 msgid "The search didn't yield any results."
-msgstr ""
+msgstr "搜尋沒有找到任何結果。"
 
 #: modules/news/templates/public/search_by_tags.phtml:14
 msgid "Enter a tag"
-msgstr ""
+msgstr "請輸入標籤"
 

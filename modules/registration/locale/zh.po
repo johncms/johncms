@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/registration/locale/registration.pot\n"
+"X-Crowdin-File: /9.x/modules/registration/locale/registration.pot\n"
 "X-Crowdin-File-ID: 500\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:41\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/registration/src/Application/Controllers/RegistrationController.php:46
 #: modules/registration/templates/index.phtml:4
@@ -23,130 +23,130 @@ msgstr ""
 #: modules/registration/templates/registration_result.phtml:4
 #: modules/registration/templates/registration_result.phtml:5
 msgid "Registration"
-msgstr ""
+msgstr "註冊"
 
 #: modules/registration/src/Application/Controllers/RegistrationController.php:104
 msgid "You must accept the consent to continue"
-msgstr ""
+msgstr "您必須同意才能繼續"
 
 #: modules/registration/src/Application/UseCases/RegisterUserUseCase.php:62
 msgid "Registration on the website"
-msgstr ""
+msgstr "網站註冊"
 
 #: modules/registration/templates/email_confirmed.phtml:11
 #: modules/registration/templates/email_confirmed.phtml:12
 msgid "Email confirmation"
-msgstr ""
+msgstr "電子郵件確認"
 
 #: modules/registration/templates/email_confirmed.phtml:17
 msgid "User is not found"
-msgstr ""
+msgstr "找不到使用者"
 
 #: modules/registration/templates/email_confirmed.phtml:19
 msgid "Thanks! Your e-mail has been successfully confirmed."
-msgstr ""
+msgstr "謝謝！您的電子郵件已成功確認。"
 
 #: modules/registration/templates/email_confirmed.phtml:26
 msgid "Error when confirming e-mail. Invalid confirmation code."
-msgstr ""
+msgstr "確認電子郵件時發生錯誤，確認碼無效。"
 
 #: modules/registration/templates/index.phtml:13
 msgid "You can get authorized on the site after confirmation of your registration."
-msgstr ""
+msgstr "註冊確認後，您即可登入網站。"
 
 #: modules/registration/templates/index.phtml:21
 msgid "Please, do not register names like 111, shhhh, uuuu, etc. They will be deleted. <br /> Also all the profiles registered via proxy servers will be deleted"
-msgstr ""
+msgstr "請不要註冊像 111、shhhh、uuuu 這類名稱，它們將被刪除。<br />所有透過代理伺服器註冊的帳號也將被刪除"
 
 #: modules/registration/templates/index.phtml:25
 msgid "Choose Nickname"
-msgstr ""
+msgstr "選擇暱稱"
 
 #: modules/registration/templates/index.phtml:34
 msgid "Username"
-msgstr ""
+msgstr "使用者名稱"
 
 #: modules/registration/templates/index.phtml:40
 msgid "Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)"
-msgstr ""
+msgstr "最少 2 個，最多 20 個字元。<br />允許使用俄文和拉丁字母、數字及符號 - = @ ! ? ~ _ ( ) [ ] . *（不可只有零）"
 
 #: modules/registration/templates/index.phtml:44
 #: modules/registration/templates/index.phtml:53
 msgid "Assign a password"
-msgstr ""
+msgstr "設定密碼"
 
 #: modules/registration/templates/index.phtml:61
 #: modules/registration/templates/index.phtml:68
 msgid "E-mail"
-msgstr ""
+msgstr "電子郵件"
 
 #: modules/registration/templates/index.phtml:76
 msgid "Select Gender"
-msgstr ""
+msgstr "選擇性別"
 
 #: modules/registration/templates/index.phtml:79
 msgid "Man"
-msgstr ""
+msgstr "男"
 
 #: modules/registration/templates/index.phtml:80
 msgid "Woman"
-msgstr ""
+msgstr "女"
 
 #: modules/registration/templates/index.phtml:87
 #: modules/registration/templates/index.phtml:94
 msgid "Your name"
-msgstr ""
+msgstr "您的名字"
 
 #: modules/registration/templates/index.phtml:101
 msgid "Tell us a little about yourself"
-msgstr ""
+msgstr "簡單介紹一下自己"
 
 #: modules/registration/templates/index.phtml:108
 #: modules/registration/templates/index.phtml:118
 msgid "Verification code"
-msgstr ""
+msgstr "驗證碼"
 
 #: modules/registration/templates/index.phtml:110
 msgid "Enter verification code"
-msgstr ""
+msgstr "請輸入驗證碼"
 
 #: modules/registration/templates/index.phtml:124
 msgid "If you cannot see the image code, enable graphics in your browser and refresh this page"
-msgstr ""
+msgstr "如果看不到驗證碼圖片，請在瀏覽器中啟用圖片顯示並重新整理此頁面"
 
 #: modules/registration/templates/registration_closed.phtml:12
 msgid "Registration is temporarily closed"
-msgstr ""
+msgstr "註冊暫時關閉"
 
 #: modules/registration/templates/registration_result.phtml:9
 msgid "Your registration data"
-msgstr ""
+msgstr "您的註冊資料"
 
 #: modules/registration/templates/registration_result.phtml:11
 msgid "Congratulations! You have successfully registered on the site."
-msgstr ""
+msgstr "恭喜！您已成功註冊本網站。"
 
 #: modules/registration/templates/registration_result.phtml:14
 msgid "Your ID"
-msgstr ""
+msgstr "您的 ID"
 
 #: modules/registration/templates/registration_result.phtml:15
 msgid "Your Username"
-msgstr ""
+msgstr "您的使用者名稱"
 
 #: modules/registration/templates/registration_result.phtml:16
 msgid "Your Password"
-msgstr ""
+msgstr "您的密碼"
 
 #: modules/registration/templates/registration_result.phtml:19
 msgid "Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "現在只需要確認您的電子郵件地址。<br>請查看您的電子郵件並依照其中的指示操作。"
 
 #: modules/registration/templates/registration_result.phtml:21
 msgid "Please, wait until a moderator approves your registration"
-msgstr ""
+msgstr "請等待版主核准您的註冊"
 
 #: modules/registration/templates/registration_result.phtml:23
 msgid "Enter"
-msgstr ""
+msgstr "進入"
 

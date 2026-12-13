@@ -402,8 +402,8 @@
       'All threads and posts created by the user go in the hidden state' => 'Все темы и сообщения созданные пользователем, перейдут в скрытое состояние',
       'Collections' => 'Коллекции',
       'Consents' => 'Согласия',
-      'Cookie banner' => 'Cookie-баннер',
       'Contacts' => 'Контакты',
+      'Cookie banner' => 'Cookie-баннер',
     ),
   ),
 );

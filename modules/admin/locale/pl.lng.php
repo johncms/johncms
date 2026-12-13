@@ -203,6 +203,8 @@
       'If you click &quot;View&quot; and XHTML errors occured, then click &quot;Back&quot; button in your browser, return to this form and correct the errors.' => 'Jeśli klikniesz &quot;Widok&quot; i wystąpił błąd XHTML kliknij przycisk &quot;Wróć&quot; w przeglądarce, aby wrócić do tego formularza i poprawić błędy.',
       'Disabled' => 'Wyłączone',
       'Display mode:' => 'Tryb wyświetlania:',
+      'Yes' => 'Jo',
+      'No' => 'Nie',
       'Disable' => 'Wyłącz',
       'Enable' => 'Włącz',
       'Parent section:' => 'Sekcja nadrzędna:',
@@ -318,6 +320,7 @@
       'Delete user:' => 'Usuń użytkownika:',
       'Are you sure that you want to delete this user?' => 'Na pewno chcesz usunąć tego użytkownika?',
       'All threads and posts created by the user go in the hidden state' => 'Wszystkie tematy i posty, utworzone przez użytkownika, zostaną ukryte',
+      'Contacts' => 'Kontakty',
     ),
   ),
 );

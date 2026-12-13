@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: vi\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/install/locale/install.pot\n"
+"X-Crowdin-File: /9.x/install/locale/install.pot\n"
 "X-Crowdin-File-ID: 506\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-07-12 12:42\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: install/index.php:66
 #: install/steps/step_1.php:24
@@ -75,7 +75,7 @@ msgstr "Imagick hoặc GD extension"
 
 #: install/steps/step_2.php:42
 msgid "You must install the php extension Imagick or GD"
-msgstr ""
+msgstr "Bạn cần kích hoạt tiện ích PHP Imagick hoặc GD"
 
 #: install/steps/step_2.php:45
 msgid "zlib extension"

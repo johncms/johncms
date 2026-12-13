@@ -1,0 +1,584 @@
+msgid ""
+msgstr ""
+"X-Domain: album\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Crowdin-Project: johncms\n"
+"X-Crowdin-Project-ID: 383801\n"
+"X-Crowdin-Language: sr-CS\n"
+"X-Crowdin-File: /9.x/modules/album/locale/album.pot\n"
+"X-Crowdin-File-ID: 476\n"
+"Project-Id-Version: johncms\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Serbian (Latin)\n"
+"Language: sr_CS\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
+
+#: modules/album/src/Application/Controllers/AlbumIndexController.php:29
+#: modules/album/src/Application/Controllers/DeleteAlbumController.php:43
+#: modules/album/src/Application/Controllers/DeleteAlbumController.php:127
+#: modules/album/src/Application/Controllers/DeletePhotoController.php:42
+#: modules/album/src/Application/Controllers/DownloadPhotoController.php:47
+#: modules/album/src/Application/Controllers/DownloadPhotoController.php:51
+#: modules/album/src/Application/Controllers/EditAlbumController.php:175
+#: modules/album/src/Application/Controllers/EditAlbumController.php:213
+#: modules/album/src/Application/Controllers/EditPhotoController.php:67
+#: modules/album/src/Application/Controllers/MovePhotoController.php:65
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:49
+#: modules/album/src/Application/Controllers/ShowAlbumController.php:66
+#: modules/album/src/Application/Controllers/ShowAlbumController.php:92
+#: modules/album/src/Application/Controllers/ShowAlbumController.php:113
+#: modules/album/src/Application/Controllers/ShowPhotoController.php:54
+#: modules/album/src/Application/Controllers/ShowPhotoController.php:86
+#: modules/album/src/Application/Controllers/SortAlbumController.php:91
+#: modules/album/src/Application/Controllers/TopController.php:34
+#: modules/album/src/Application/Controllers/UploadPhotoController.php:81
+#: modules/album/src/Application/Controllers/UserAlbumsController.php:37
+#: modules/album/src/Application/Controllers/UserAlbumsController.php:72
+#: modules/album/src/Application/Controllers/UsersListController.php:37
+#: modules/album/src/Application/Controllers/VotePhotoController.php:71
+#: modules/album/templates/index.phtml:30
+msgid "Albums"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DeleteAlbumController.php:41
+msgid "Delete album:"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DeleteAlbumController.php:44
+#: modules/album/src/Application/Controllers/DeletePhotoController.php:43
+#: modules/album/src/Application/Controllers/EditAlbumController.php:176
+#: modules/album/src/Application/Controllers/EditPhotoController.php:68
+#: modules/album/src/Application/Controllers/MovePhotoController.php:66
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:50
+#: modules/album/src/Application/Controllers/ShowAlbumController.php:68
+#: modules/album/src/Application/Controllers/ShowPhotoController.php:55
+#: modules/album/src/Application/Controllers/UploadPhotoController.php:82
+#: modules/album/src/Application/Controllers/UserAlbumsController.php:70
+#: modules/album/src/Application/Controllers/UserAlbumsController.php:73
+msgid "Your albums"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DeleteAlbumController.php:44
+#: modules/album/src/Application/Controllers/DeletePhotoController.php:43
+#: modules/album/src/Application/Controllers/EditAlbumController.php:176
+#: modules/album/src/Application/Controllers/EditPhotoController.php:68
+#: modules/album/src/Application/Controllers/MovePhotoController.php:66
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:50
+#: modules/album/src/Application/Controllers/ShowAlbumController.php:68
+#: modules/album/src/Application/Controllers/ShowPhotoController.php:55
+#: modules/album/src/Application/Controllers/UploadPhotoController.php:82
+#: modules/album/src/Application/Controllers/UserAlbumsController.php:73
+msgid "User albums"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DeleteAlbumController.php:60
+msgid "Are you sure you want to delete this album? If it contains photos, they also will be deleted."
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DeleteAlbumController.php:75
+#: modules/album/src/Application/Controllers/DeletePhotoController.php:75
+#: modules/album/src/Application/Controllers/DownloadPhotoController.php:30
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:39
+#: modules/album/src/Application/Controllers/ShowAlbumController.php:55
+#: modules/album/src/Application/Controllers/ShowPhotoController.php:42
+#: modules/album/src/Application/Controllers/SortAlbumController.php:36
+#: modules/album/src/Application/Controllers/SortAlbumController.php:51
+#: modules/album/src/Application/Controllers/VotePhotoController.php:35
+#: modules/album/src/Application/Controllers/VotePhotoController.php:39
+#: modules/album/src/Application/Controllers/VotePhotoController.php:46
+#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:42
+msgid "Wrong data"
+msgstr "Pogrešni podaci"
+
+#: modules/album/src/Application/Controllers/DeleteAlbumController.php:86
+msgid "Delete album"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DeleteAlbumController.php:88
+msgid "Album deleted"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DeletePhotoController.php:40
+#: modules/album/src/Application/Controllers/DeletePhotoController.php:85
+#: modules/album/src/Application/Controllers/DeletePhotoController.php:126
+msgid "Delete image"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DeletePhotoController.php:46
+#: modules/album/src/Application/Controllers/EditPhotoController.php:71
+#: modules/album/src/Application/Controllers/MovePhotoController.php:69
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:53
+#: modules/album/templates/show_one.phtml:45
+msgid "Photo"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DeletePhotoController.php:60
+msgid "Are you sure you want to delete this image?"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DeletePhotoController.php:87
+msgid "Image successfully deleted"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DownloadPhotoController.php:32
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:41
+msgid "Access forbidden"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/DownloadPhotoController.php:34
+msgid "File does not exist"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/EditAlbumController.php:90
+msgid "Album successfully changed"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/EditAlbumController.php:90
+msgid "Album successfully created"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/EditAlbumController.php:205
+msgid "Edit Album"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/EditAlbumController.php:205
+#: modules/album/templates/list.phtml:27
+msgid "Create Album"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/EditPhotoController.php:54
+#: modules/album/src/Application/Controllers/EditPhotoController.php:65
+#: modules/album/src/Application/Controllers/EditPhotoController.php:116
+msgid "Edit image"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/EditPhotoController.php:56
+msgid "Image successfully changed"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/EditPhotoController.php:58
+#: modules/album/src/Application/Controllers/MovePhotoController.php:51
+#: modules/album/src/Application/Controllers/MovePhotoController.php:113
+#: modules/album/src/Application/Controllers/UploadPhotoController.php:69
+msgid "Continue"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/MovePhotoController.php:47
+#: modules/album/src/Application/Controllers/MovePhotoController.php:64
+#: modules/album/src/Application/Controllers/MovePhotoController.php:109
+#: modules/album/src/Application/Controllers/MovePhotoController.php:140
+msgid "Move image"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/MovePhotoController.php:49
+msgid "You must create at least one additional album in order to move the image"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/MovePhotoController.php:111
+msgid "Image successfully moved to the selected album"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:54
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:64
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:78
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:97
+#: modules/album/templates/show_one.phtml:119
+msgid "Comments"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/PhotoCommentsController.php:101
+#: modules/album/src/Application/Controllers/ShowAlbumController.php:60
+#: modules/album/src/Application/Controllers/ShowPhotoController.php:47
+#: modules/album/templates/show_one.phtml:157
+msgid "Album List"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/ShowAlbumController.php:58
+#: modules/album/src/Application/Controllers/ShowPhotoController.php:45
+msgid "Access denied"
+msgstr "Pristup je onemogućen"
+
+#: modules/album/src/Application/Controllers/ShowAlbumController.php:103
+#: modules/album/src/Application/Controllers/ShowPhotoController.php:97
+msgid "Incorrect Password"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/ShowPhotoController.php:53
+#: modules/album/src/Application/Controllers/ShowPhotoController.php:107
+msgid "View photo"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/UploadPhotoController.php:55
+#: modules/album/src/Application/UseCases/UploadPhotoUseCase.php:37
+msgid "An error occurred"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/UploadPhotoController.php:65
+#: modules/album/src/Application/Controllers/UploadPhotoController.php:79
+#: modules/album/src/Application/Controllers/UploadPhotoController.php:128
+msgid "Upload image"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/UploadPhotoController.php:67
+msgid "Image uploaded"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/UserAlbumsController.php:70
+msgid "User albums:"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/UsersListController.php:36
+msgid "List of users"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/UsersListController.php:74
+msgid "All"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/UsersListController.php:75
+#: modules/album/templates/index.phtml:34
+msgid "Guys"
+msgstr ""
+
+#: modules/album/src/Application/Controllers/UsersListController.php:76
+#: modules/album/templates/index.phtml:38
+msgid "Girls"
+msgstr ""
+
+#: modules/album/src/Application/UseCases/GetPhotoViewUseCase.php:56
+msgid "Photo added to the profile"
+msgstr ""
+
+#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:32
+#: modules/album/templates/album_form.phtml:32
+msgid "Title"
+msgstr "Naslov"
+
+#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:32
+#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:38
+msgid "Invalid length"
+msgstr "Nevažeća dužina"
+
+#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:36
+msgid "You have not entered password"
+msgstr ""
+
+#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:38
+#: modules/album/templates/album_form.phtml:40
+#: modules/album/templates/enter_password.phtml:33
+msgid "Password"
+msgstr ""
+
+#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:47
+msgid "The album already exists"
+msgstr ""
+
+#: modules/album/src/Application/UseCases/UploadPhotoUseCase.php:32
+msgid "The weight of the file exceeds"
+msgstr ""
+
+#: modules/album/src/Domain/Enums/TopFilter.php:43
+msgid "New photos"
+msgstr ""
+
+#: modules/album/src/Domain/Enums/TopFilter.php:44
+msgid "Recent comments"
+msgstr ""
+
+#: modules/album/src/Domain/Enums/TopFilter.php:45
+#: modules/album/templates/index.phtml:51
+msgid "Top Views"
+msgstr ""
+
+#: modules/album/src/Domain/Enums/TopFilter.php:46
+#: modules/album/templates/index.phtml:50
+msgid "Top Downloads"
+msgstr ""
+
+#: modules/album/src/Domain/Enums/TopFilter.php:47
+#: modules/album/templates/index.phtml:52
+msgid "Top Comments"
+msgstr ""
+
+#: modules/album/src/Domain/Enums/TopFilter.php:48
+#: modules/album/templates/index.phtml:49
+msgid "Top Votes"
+msgstr ""
+
+#: modules/album/src/Domain/Enums/TopFilter.php:49
+#: modules/album/templates/index.phtml:53
+msgid "Top Worst"
+msgstr ""
+
+#: modules/album/src/Domain/Enums/TopFilter.php:50
+msgid "Unread Comments"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:65
+msgid "Nature"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:66
+msgid "Landscapes and nature views"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:70
+msgid "A mountain lake surrounded by peaks"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:71
+msgid "A tiny bird chick in the grass"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:77
+msgid "Animals"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:78
+msgid "Photos of animals and insects"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:82
+msgid "A bright rooster in close-up"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:83
+msgid "A red squirrel on a tree branch"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:89
+msgid "My photos"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:90
+msgid "A personal collection of favorite shots"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:94
+msgid "A butterfly on a flower"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:95
+msgid "A grasshopper on a plant"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:101
+msgid "Private album"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:102
+msgid "A private album visible to its owner only"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:106
+msgid "A shot from a private album"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:112
+msgid "Password-protected album"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:113
+msgid "An album protected by a password (password: demo)"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:117
+msgid "A password-protected photo"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:237
+msgid "A beautiful lake, such an atmospheric shot!"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:238
+msgid "I would love to visit this place."
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:239
+msgid "Great shot of the squirrel!"
+msgstr ""
+
+#: modules/album/src/Install/Installer.php:240
+msgid "A lovely butterfly."
+msgstr ""
+
+#: modules/album/templates/add_photo.phtml:33
+msgid "Choose file"
+msgstr ""
+
+#: modules/album/templates/add_photo.phtml:36
+#, php-format
+msgid "Allowed format image JPG, JPEG, PNG, GIF<br>File size should not exceed %d kb."
+msgstr ""
+
+#: modules/album/templates/add_photo.phtml:40
+#: modules/album/templates/album_form.phtml:36
+#: modules/album/templates/edit_photo.phtml:26
+msgid "Description"
+msgstr ""
+
+#: modules/album/templates/add_photo.phtml:44
+#: modules/album/templates/album_form.phtml:60
+#: modules/album/templates/edit_photo.phtml:30
+msgid "Save"
+msgstr ""
+
+#: modules/album/templates/add_photo.phtml:45
+#: modules/album/templates/album_form.phtml:61
+#: modules/album/templates/confirm_delete.phtml:29
+#: modules/album/templates/edit_photo.phtml:31
+#: modules/album/templates/enter_password.phtml:40
+#: modules/album/templates/move_photo.phtml:32
+msgid "Cancel"
+msgstr ""
+
+#: modules/album/templates/album_form.phtml:44
+msgid "Access"
+msgstr ""
+
+#: modules/album/templates/album_form.phtml:48
+msgid "Everyone"
+msgstr ""
+
+#: modules/album/templates/album_form.phtml:52
+msgid "With Password"
+msgstr ""
+
+#: modules/album/templates/album_form.phtml:56
+msgid "Only for me"
+msgstr ""
+
+#: modules/album/templates/confirm_delete.phtml:28
+#: modules/album/templates/list.phtml:55
+#: modules/album/templates/show_one.phtml:137
+msgid "Delete"
+msgstr "Obriši"
+
+#: modules/album/templates/enter_password.phtml:31
+msgid "You must type a password to view this album"
+msgstr ""
+
+#: modules/album/templates/enter_password.phtml:39
+msgid "Enter"
+msgstr ""
+
+#: modules/album/templates/index.phtml:22
+msgid "New Photos"
+msgstr ""
+
+#: modules/album/templates/index.phtml:26
+msgid "New Comments"
+msgstr ""
+
+#: modules/album/templates/index.phtml:42
+msgid "My Album"
+msgstr ""
+
+#: modules/album/templates/index.phtml:46
+#: modules/album/templates/show_one.phtml:67
+msgid "Rating"
+msgstr ""
+
+#: modules/album/templates/list.phtml:48
+msgid "Up"
+msgstr ""
+
+#: modules/album/templates/list.phtml:52
+msgid "Down"
+msgstr ""
+
+#: modules/album/templates/list.phtml:54
+#: modules/album/templates/show_one.phtml:135
+msgid "Edit"
+msgstr ""
+
+#: modules/album/templates/move_photo.phtml:22
+msgid "Select Album"
+msgstr ""
+
+#: modules/album/templates/move_photo.phtml:31
+#: modules/album/templates/show_one.phtml:136
+msgid "Move"
+msgstr ""
+
+#: modules/album/templates/show.phtml:28
+#: modules/album/templates/show_one.phtml:29
+#: modules/album/templates/top.phtml:26
+#: modules/album/templates/users.phtml:34
+msgid "The list is empty"
+msgstr ""
+
+#: modules/album/templates/show.phtml:35
+msgid "Add image"
+msgstr ""
+
+#: modules/album/templates/show.phtml:53
+#: modules/album/templates/top.phtml:42
+msgid "User:"
+msgstr ""
+
+#: modules/album/templates/show.phtml:56
+#: modules/album/templates/top.phtml:45
+msgid "Album:"
+msgstr ""
+
+#: modules/album/templates/show.phtml:126
+#: modules/album/templates/show_one.phtml:152
+#: modules/album/templates/top.phtml:115
+msgid "Total"
+msgstr ""
+
+#: modules/album/templates/show_one.phtml:57
+msgid "Views"
+msgstr ""
+
+#: modules/album/templates/show_one.phtml:58
+msgid "Downloads"
+msgstr ""
+
+#: modules/album/templates/show_one.phtml:59
+msgid "Date"
+msgstr ""
+
+#: modules/album/templates/show_one.phtml:61
+msgid "User"
+msgstr ""
+
+#: modules/album/templates/show_one.phtml:64
+msgid "Album"
+msgstr ""
+
+#: modules/album/templates/show_one.phtml:111
+msgid "Download"
+msgstr ""
+
+#: modules/album/templates/show_one.phtml:127
+msgid "Actions"
+msgstr ""
+
+#: modules/album/templates/show_one.phtml:132
+msgid "Add to Profile"
+msgstr ""
+
+#: modules/album/templates/show_one.phtml:156
+msgid "Back"
+msgstr ""
+
+#: modules/album/templates/user_row.phtml:33
+msgid "album"
+msgid_plural "albums"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: modules/album/templates/user_row.phtml:34
+msgid "photo"
+msgid_plural "photos"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: modules/album/templates/users.phtml:48
+msgid "Total:"
+msgstr ""
+

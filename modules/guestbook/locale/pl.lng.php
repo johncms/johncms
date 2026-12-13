@@ -9,6 +9,7 @@
       'All messages older than 1 day were deleted' => 'Wszystkie wiadomości starsze niż 1 dzień zostały usunięte',
       'Full clearing is finished' => 'Pełne czyszczenie zostało zakończone',
       'Delete message' => 'Usuń wiadomość',
+      'Wrong data' => 'Nieprawidłowe dane',
       'Edit message' => 'Edytuj wiadomość',
       'Guestbook' => 'Księga gości',
       'Admin Club' => 'Klub Admina',

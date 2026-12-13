@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Ukrainian\n"
 "Language: uk_UA\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: system/src/Http/Controller/AdminControllerContext.php:50
 #: modules/admin/src/Application/Controllers/DashboardController.php:27
@@ -198,7 +198,7 @@ msgstr "по розділу"
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:250
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:298
 #: modules/admin/templates/sidebar-admin-menu.phtml:277
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:309
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:317
 msgid "Ban by IP"
 msgstr "Бан по IP"
 
@@ -417,7 +417,7 @@ msgstr "Налаштування антифлуду"
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:201
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:229
 #: modules/admin/templates/sidebar-admin-menu.phtml:184
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:208
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:216
 msgid "Counters"
 msgstr "Лічильники"
 
@@ -456,7 +456,7 @@ msgstr "Дозволи"
 #: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 #: modules/admin/templates/sidebar-admin-menu.phtml:215
 #: modules/admin/templates/smilies.phtml:8
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:239
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:247
 msgid "System Settings"
 msgstr "Системні параметри"
 
@@ -476,7 +476,7 @@ msgstr "Смайли"
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:46
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:78
 #: modules/admin/templates/sidebar-admin-menu.phtml:269
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:301
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:309
 msgid "Anti-Spyware"
 msgstr "Антишпигун"
 
@@ -521,7 +521,7 @@ msgid "The task is already running"
 msgstr "Завдання вже виконується"
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:85
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:271
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:279
 msgid "Maintenance"
 msgstr "Технічні роботи"
 
@@ -529,7 +529,7 @@ msgstr "Технічні роботи"
 #: modules/admin/src/Application/Controllers/System/SystemCheckController.php:27
 #: modules/admin/src/Application/Controllers/System/SystemCheckController.php:31
 #: modules/admin/templates/sidebar-admin-menu.phtml:239
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:263
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:271
 msgid "System check"
 msgstr "Перевірка системи"
 
@@ -1864,22 +1864,22 @@ msgid "News"
 msgstr "Новини"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:198
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:222
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:230
 msgid "System"
 msgstr "Система"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:223
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:247
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:255
 msgid "Update Smilies"
 msgstr "Оновлення смайлів"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:231
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:255
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:263
 msgid "Language Settings"
 msgstr "Налаштування мови"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:252
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:284
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:292
 msgid "Security"
 msgstr "Безпека"
 
@@ -1966,6 +1966,10 @@ msgid "Consents"
 msgstr "Згоди"
 
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:199
+msgid "Contacts"
+msgstr "Контакти"
+
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:207
 msgid "Cookie banner"
 msgstr "Банер cookie"
 

@@ -210,6 +210,8 @@
       'Status:' => 'الحالة:',
       'Disabled' => 'معطل',
       'Display mode:' => 'وضع العرض',
+      'Yes' => 'نعم',
+      'No' => 'لا',
       'Disable' => 'تعطيل',
       'Enable' => 'تمكين',
       'Parent section:' => 'القسم الأصل:',
@@ -336,6 +338,7 @@
       'Delete user:' => 'حذف المستخدم',
       'Are you sure that you want to delete this user?' => 'هل أنت متأكد من أنك تريد حذف هذا المستخدم؟',
       'All threads and posts created by the user go in the hidden state' => 'جميع المواضيع والمشاركات التي تم إنشاؤها بواسطة المستخدم الذهاب في الدولة الخفية',
+      'Contacts' => 'جهات الاتصال',
     ),
   ),
 );

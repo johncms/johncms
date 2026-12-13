@@ -5,31 +5,31 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/guestbook/locale/guestbook.pot\n"
+"X-Crowdin-File: /9.x/modules/guestbook/locale/guestbook.pot\n"
 "X-Crowdin-File-ID: 484\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:37\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/guestbook/src/Application/Controllers/ClearGuestbookController.php:46
 msgid "All messages older than 1 week were deleted"
-msgstr ""
+msgstr "已刪除所有超過 1 週的訊息"
 
 #: modules/guestbook/src/Application/Controllers/ClearGuestbookController.php:47
 msgid "All messages older than 1 day were deleted"
-msgstr ""
+msgstr "已刪除所有超過 1 天的訊息"
 
 #: modules/guestbook/src/Application/Controllers/ClearGuestbookController.php:48
 msgid "Full clearing is finished"
-msgstr ""
+msgstr "已完成全部清除"
 
 #: modules/guestbook/src/Application/Controllers/DeleteEntryController.php:56
 #: modules/guestbook/src/Application/Controllers/DeleteEntryController.php:67
 #: modules/guestbook/templates/confirm_delete.phtml:6
 msgid "Delete message"
-msgstr ""
+msgstr "刪除訊息"
 
 #: modules/guestbook/src/Application/Controllers/DeleteEntryController.php:57
 #: modules/guestbook/src/Application/Controllers/DeleteEntryController.php:68
@@ -37,37 +37,37 @@ msgstr ""
 #: modules/guestbook/src/Application/Controllers/ReplyController.php:55
 #: modules/guestbook/src/Application/Controllers/UploadFileController.php:36
 msgid "Wrong data"
-msgstr ""
+msgstr "資料錯誤"
 
 #: modules/guestbook/src/Application/Controllers/DeleteEntryController.php:76
 msgid "The message was deleted"
-msgstr ""
+msgstr "訊息已刪除"
 
 #: modules/guestbook/src/Application/Controllers/EditEntryController.php:40
 #: modules/guestbook/src/Application/Controllers/EditEntryController.php:52
 #: modules/guestbook/templates/edit.phtml:3
 msgid "Edit message"
-msgstr ""
+msgstr "編輯訊息"
 
 #: modules/guestbook/src/Application/Controllers/EditEntryController.php:85
 msgid "The message was saved"
-msgstr ""
+msgstr "訊息已儲存"
 
 #: modules/guestbook/src/Application/Controllers/GuestbookController.php:50
 msgid "Guestbook"
-msgstr ""
+msgstr "留言板"
 
 #: modules/guestbook/src/Application/Controllers/GuestbookController.php:50
 msgid "Admin Club"
-msgstr ""
+msgstr "管理員俱樂部"
 
 #: modules/guestbook/src/Application/Controllers/GuestbookController.php:59
 msgid "Guestbook is closed"
-msgstr ""
+msgstr "留言板已關閉"
 
 #: modules/guestbook/src/Application/Controllers/GuestbookController.php:83
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "您的訊息已成功新增"
 
 #: modules/guestbook/src/Application/Controllers/ReplyController.php:42
 #: modules/guestbook/src/Application/Controllers/ReplyController.php:54
@@ -76,21 +76,23 @@ msgstr ""
 #: modules/guestbook/templates/reply.phtml:13
 #: modules/guestbook/templates/reply.phtml:26
 msgid "Reply"
-msgstr ""
+msgstr "回覆"
 
 #: modules/guestbook/src/Application/Controllers/ReplyController.php:87
 msgid "Your reply to the message was saved"
-msgstr ""
+msgstr "您對此訊息的回覆已儲存"
 
 #: modules/guestbook/src/Application/Controllers/UploadFileController.php:47
 msgid "Only images are allowed"
-msgstr ""
+msgstr "只允許圖片"
 
 #: modules/guestbook/src/Install/Installer.php:38
 msgid "Welcome to the Admin Club!\r\n"
 "Only Moderators and Administrators have access here.\r\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "歡迎來到管理員俱樂部！\r\n"
+"只有版主和管理員可以存取此處。\r\n"
+"一般使用者無法進入。"
 
 #: modules/guestbook/src/Install/Installer.php:42
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -101,122 +103,129 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "訪客留言板的視覺化編輯器支援完整的文字格式：<br>\n"
+"<span style=\"font-weight: bold\">粗體</span><br>\n"
+"<span style=\"font-style:italic\">斜體</span><br>\n"
+"<span style=\"text-decoration:underline\">底線</span><br>\n"
+"<span style=\"color:red\">紅色</span><br>\n"
+"<span style=\"color:green\">綠色</span><br>\n"
+"<span style=\"color:blue\">藍色</span><br>\n"
+"插入連結：<a href=\"https://johncms.com\">https://johncms.com</a>、圖片、表格、影片等等"
 
 #: modules/guestbook/src/Install/Installer.php:69
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "歡迎來到留言板！"
 
 #: modules/guestbook/src/Install/Installer.php:73
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "管理員的回覆範例"
 
 #: modules/guestbook/templates/clear.phtml:5
 msgid "Clear guestbook"
-msgstr ""
+msgstr "清除留言板"
 
 #: modules/guestbook/templates/clear.phtml:10
 msgid "Clearing parameters"
-msgstr ""
+msgstr "清除參數"
 
 #: modules/guestbook/templates/clear.phtml:13
 msgid "Older than 1 week"
-msgstr ""
+msgstr "超過 1 週"
 
 #: modules/guestbook/templates/clear.phtml:17
 msgid "Older than 1 day"
-msgstr ""
+msgstr "超過 1 天"
 
 #: modules/guestbook/templates/clear.phtml:21
 msgid "Clear all"
-msgstr ""
+msgstr "全部清除"
 
 #: modules/guestbook/templates/clear.phtml:25
 #: modules/guestbook/templates/index.phtml:221
 msgid "Clear"
-msgstr ""
+msgstr "清除"
 
 #: modules/guestbook/templates/clear.phtml:26
 #: modules/guestbook/templates/confirm_delete.phtml:15
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/guestbook/templates/confirm_delete.phtml:11
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "確定要刪除嗎？"
 
 #: modules/guestbook/templates/confirm_delete.phtml:14
 #: modules/guestbook/templates/index.phtml:206
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/guestbook/templates/edit.phtml:10
 #: modules/guestbook/templates/reply.phtml:20
 msgid "Author"
-msgstr ""
+msgstr "作者"
 
 #: modules/guestbook/templates/edit.phtml:15
 #: modules/guestbook/templates/index.phtml:62
 msgid "Message"
-msgstr ""
+msgstr "訊息"
 
 #: modules/guestbook/templates/edit.phtml:21
 #: modules/guestbook/templates/reply.phtml:32
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/guestbook/templates/edit.phtml:22
 #: modules/guestbook/templates/reply.phtml:33
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/guestbook/templates/index.phtml:21
 msgid "The guestbook is closed"
-msgstr ""
+msgstr "留言板已關閉"
 
 #: modules/guestbook/templates/index.phtml:44
 #: modules/guestbook/templates/index.phtml:52
 msgid "Name"
-msgstr ""
+msgstr "名稱"
 
 #: modules/guestbook/templates/index.phtml:69
 msgid "Verification code"
-msgstr ""
+msgstr "驗證碼"
 
 #: modules/guestbook/templates/index.phtml:71
 #: modules/guestbook/templates/index.phtml:79
 msgid "Symbols on the picture"
-msgstr ""
+msgstr "圖片中的字元"
 
 #: modules/guestbook/templates/index.phtml:85
 msgid "If you cannot see the image code, enable graphics in your browser and refresh this page"
-msgstr ""
+msgstr "如果看不到驗證碼圖片，請在瀏覽器中啟用圖片顯示並重新整理此頁面"
 
 #: modules/guestbook/templates/index.phtml:90
 msgid "Write"
-msgstr ""
+msgstr "發文"
 
 #: modules/guestbook/templates/index.phtml:101
 msgid "For registered users only"
-msgstr ""
+msgstr "僅限已註冊使用者"
 
 #: modules/guestbook/templates/index.phtml:109
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr ""
+msgstr "留言板是空的。<br><strong>來當第一個留言的人吧！:)</strong>"
 
 #: modules/guestbook/templates/index.phtml:146
 msgid "Guest"
-msgstr ""
+msgstr "訪客"
 
 #: modules/guestbook/templates/index.phtml:154
 msgid "Edited:"
-msgstr ""
+msgstr "編輯者："
 
 #: modules/guestbook/templates/index.phtml:155
 msgid "Edited"
-msgstr ""
+msgstr "已編輯"
 
 #: modules/guestbook/templates/index.phtml:205
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 

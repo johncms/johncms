@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: kk\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/forum/locale/forum.pot\n"
+"X-Crowdin-File: /9.x/modules/forum/locale/forum.pot\n"
 "X-Crowdin-File-ID: 482\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kazakh\n"
 "Language: kk_KZ\n"
-"PO-Revision-Date: 2026-07-12 12:37\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/forum/src/Application/Controllers/AddFileController.php:47
 #: modules/forum/src/Application/Controllers/AddFileController.php:58
@@ -379,7 +379,7 @@ msgstr ""
 
 #: modules/forum/src/Application/Controllers/ForumSearchController.php:56
 msgid "Invalid length"
-msgstr ""
+msgstr "Ұзындығы дұрыс емес"
 
 #: modules/forum/src/Application/Controllers/ForumSearchController.php:67
 #, php-format
@@ -399,7 +399,7 @@ msgstr ""
 #: modules/forum/templates/files_sections.phtml:53
 #: modules/forum/templates/filter_by_author.phtml:40
 msgid "The list is empty"
-msgstr ""
+msgstr "Тізім бос"
 
 #: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:46
 #: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:47
@@ -513,7 +513,7 @@ msgstr ""
 
 #: modules/forum/src/Application/Controllers/SubmitVoteController.php:56
 msgid "Vote accepted"
-msgstr ""
+msgstr "Дауыс қабылданды"
 
 #: modules/forum/src/Application/Controllers/TopicsPeriodController.php:57
 #, php-format
@@ -527,7 +527,7 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/UploadFileController.php:39
 #: modules/forum/src/Application/Controllers/UploadFileController.php:50
 msgid "Access denied"
-msgstr ""
+msgstr "Рұқсат жоқ"
 
 #: modules/forum/src/Application/Controllers/UploadFileController.php:62
 msgid "Only images are allowed"
@@ -749,7 +749,7 @@ msgstr ""
 
 #: modules/forum/src/Install/Installer.php:47
 msgid "News"
-msgstr ""
+msgstr "Жаңалықтар"
 
 #: modules/forum/src/Install/Installer.php:48
 msgid "Suggestions and wishes"
@@ -757,7 +757,7 @@ msgstr ""
 
 #: modules/forum/src/Install/Installer.php:49
 msgid "Miscellaneous"
-msgstr ""
+msgstr "Әр түрлі"
 
 #: modules/forum/src/Install/Installer.php:70
 msgid "Hello everyone!"
@@ -769,7 +769,7 @@ msgstr ""
 
 #: modules/forum/templates/add_file.phtml:29
 msgid "File attached"
-msgstr ""
+msgstr "Файл тіркелген"
 
 #: modules/forum/templates/add_file.phtml:32
 msgid "Add more"
@@ -894,14 +894,14 @@ msgstr ""
 #: modules/forum/templates/topic.phtml:326
 #: modules/forum/templates/topic.phtml:371
 msgid "Delete"
-msgstr ""
+msgstr "Жою"
 
 #: modules/forum/templates/delete_file.phtml:31
 #: modules/forum/templates/delete_post.phtml:37
 #: modules/forum/templates/delete_topic.phtml:31
 #: modules/forum/templates/mass_delete.phtml:31
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "Сіз шынымен жойғыңыз келеді ме?"
 
 #: modules/forum/templates/delete_file.phtml:41
 #: modules/forum/templates/delete_post.phtml:50
@@ -919,11 +919,11 @@ msgstr ""
 #: modules/forum/templates/delete_post.phtml:44
 #: modules/forum/templates/delete_topic.phtml:36
 msgid "Hide"
-msgstr ""
+msgstr "Жасыру"
 
 #: modules/forum/templates/delete_topic.phtml:47
 msgid "Perform"
-msgstr ""
+msgstr "Орындау"
 
 #: modules/forum/templates/edit_post.phtml:37
 #: modules/forum/templates/new_topic.phtml:81
@@ -937,7 +937,7 @@ msgstr ""
 #: modules/forum/templates/new_topic.phtml:116
 #: modules/forum/templates/reply_message.phtml:58
 msgid "Smilies"
-msgstr ""
+msgstr "Смайлдар"
 
 #: modules/forum/templates/files_list.phtml:84
 #: modules/forum/templates/topic.phtml:244
@@ -983,7 +983,7 @@ msgstr "Форум ережелері"
 #: modules/forum/templates/forum_search.phtml:29
 #: modules/forum/templates/forum_search.phtml:30
 msgid "Search query"
-msgstr ""
+msgstr "Іздеу сұранысы"
 
 #: modules/forum/templates/forum_search.phtml:32
 msgid "Length of query: 4min., 64maks.<br>Search is case insensitive <br>Results are sorted by relevance."
@@ -1038,7 +1038,7 @@ msgstr "Файлдар"
 
 #: modules/forum/templates/move_topic.phtml:33
 msgid "Category"
-msgstr ""
+msgstr "Бөлімдер"
 
 #: modules/forum/templates/move_topic.phtml:38
 msgid "New section"
@@ -1188,7 +1188,7 @@ msgstr ""
 
 #: modules/forum/templates/topic.phtml:261
 msgid "Post deleted:"
-msgstr ""
+msgstr "Хабар жойылды:"
 
 #: modules/forum/templates/topic.phtml:262
 msgid "Deleted"
@@ -1196,7 +1196,7 @@ msgstr ""
 
 #: modules/forum/templates/topic.phtml:268
 msgid "Post restored by:"
-msgstr ""
+msgstr "Хабар қалпына келтірілді:"
 
 #: modules/forum/templates/topic.phtml:269
 msgid "Restored"
@@ -1204,7 +1204,7 @@ msgstr ""
 
 #: modules/forum/templates/topic.phtml:370
 msgid "Edit"
-msgstr ""
+msgstr "Өзгерту"
 
 #: modules/forum/templates/topic.phtml:385
 msgid "Delete selected"

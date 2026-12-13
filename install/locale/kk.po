@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: kk\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/install/locale/install.pot\n"
+"X-Crowdin-File: /9.x/install/locale/install.pot\n"
 "X-Crowdin-File-ID: 506\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kazakh\n"
 "Language: kk_KZ\n"
-"PO-Revision-Date: 2026-07-12 12:42\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: install/index.php:66
 #: install/steps/step_1.php:24
@@ -42,12 +42,12 @@ msgstr "Аяқтау"
 
 #: install/steps/step_2.php:27
 msgid "PHP version"
-msgstr ""
+msgstr "PHP нұсқасы"
 
 #: install/steps/step_2.php:30
 #, php-format
 msgid "The PHP version must be at least %s"
-msgstr ""
+msgstr "PHP нұсқасы кем дегенде %s болуы тиіс"
 
 #: install/steps/step_2.php:34
 #: install/steps/step_2.php:40
@@ -67,39 +67,39 @@ msgstr "Жоқ"
 
 #: install/steps/step_2.php:36
 msgid "PHP extension PDO must be installed"
-msgstr ""
+msgstr "PDO кеңейтімі орнатылуы керек"
 
 #: install/steps/step_2.php:39
 msgid "Imagick or GD extension"
-msgstr ""
+msgstr "Imagick немесе GD кеңейтімі"
 
 #: install/steps/step_2.php:42
 msgid "You must install the php extension Imagick or GD"
-msgstr ""
+msgstr "Сіз Imagick немесе GD PHP кеңейтімін орнатуыңыз тиіс"
 
 #: install/steps/step_2.php:45
 msgid "zlib extension"
-msgstr ""
+msgstr "zlib кеңейтімі"
 
 #: install/steps/step_2.php:48
 msgid "PHP extension zlib must be installed"
-msgstr ""
+msgstr "zlib кеңейтімі орнатылуы керек"
 
 #: install/steps/step_2.php:51
 msgid "mbstring extension"
-msgstr ""
+msgstr "mbstring кеңейтімі"
 
 #: install/steps/step_2.php:54
 msgid "PHP extension mbstring must be installed"
-msgstr ""
+msgstr "mbstring кеңейтімі орнатылуы керек"
 
 #: install/steps/step_2.php:57
 msgid "fileinfo extension"
-msgstr ""
+msgstr "fileinfo кеңейтімі"
 
 #: install/steps/step_2.php:60
 msgid "PHP extension fileinfo must be installed"
-msgstr ""
+msgstr "fileinfo кеңейтімі орнатылуы керек"
 
 #: install/steps/step_3.php:124
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
@@ -263,7 +263,7 @@ msgstr ""
 
 #: install/templates/step_5.phtml:7
 msgid "ATTENTION!"
-msgstr ""
+msgstr "Назар аударыңыз!"
 
 #: install/templates/step_5.phtml:8
 msgid "Now you need to delete the folder <b>/install/</b>"

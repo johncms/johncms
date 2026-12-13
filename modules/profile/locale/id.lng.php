@@ -10,6 +10,7 @@
       'Messages' => 'Pesan',
       'Themes' => 'Tema',
       'Comments' => 'Komentar',
+      'An error occurred' => 'Terjadi kesalahan',
       'Upload Avatar' => 'Unggah Avatar',
       'Repeat' => 'Ulangi',
       'The avatar is successfully uploaded' => 'Avatar berhasil diunggah',

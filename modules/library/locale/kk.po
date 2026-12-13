@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: kk\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/library/locale/library.pot\n"
+"X-Crowdin-File: /9.x/modules/library/locale/library.pot\n"
 "X-Crowdin-File-ID: 490\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kazakh\n"
 "Language: kk_KZ\n"
-"PO-Revision-Date: 2026-07-12 12:38\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:38
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:51
@@ -31,7 +31,7 @@ msgstr "Пікірлер"
 #: modules/library/src/Application/Controllers/PremodController.php:41
 #: modules/library/src/Application/Middlewares/LibraryAccessMiddleware.php:28
 msgid "Access forbidden"
-msgstr ""
+msgstr "Кіруге тыйым салынған"
 
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:42
 #: modules/library/src/Application/Controllers/ArticleCommentsController.php:55
@@ -89,7 +89,7 @@ msgstr "Мақаланы жазу"
 #: modules/library/src/Application/Controllers/CreateArticleController.php:58
 #: modules/library/src/Application/Controllers/CreateSectionController.php:37
 msgid "Access denied"
-msgstr ""
+msgstr "Рұқсат жоқ"
 
 #: modules/library/src/Application/Controllers/CreateArticleController.php:85
 #, php-format
@@ -199,7 +199,7 @@ msgstr "Мақаланы өңдеу "
 #: modules/library/src/Application/Controllers/EditSectionController.php:62
 #: modules/library/src/Application/Controllers/EditSectionController.php:63
 msgid "Edit Section"
-msgstr ""
+msgstr "Бөлімді өзгерту"
 
 #: modules/library/src/Application/Controllers/LatestCommentsController.php:28
 #: modules/library/src/Application/Controllers/LatestCommentsController.php:31
@@ -623,7 +623,7 @@ msgstr ""
 
 #: modules/library/templates/delete_section.phtml:105
 msgid "Continue"
-msgstr ""
+msgstr "Жалғастыру"
 
 #: modules/library/templates/edit_article.phtml:17
 #: modules/library/templates/edit_section.phtml:16
@@ -659,7 +659,7 @@ msgstr ""
 #: modules/library/templates/edit_section.phtml:34
 #: modules/library/templates/section_create.phtml:30
 msgid "Section type"
-msgstr ""
+msgstr "Бөлімнің түрі"
 
 #: modules/library/templates/edit_section.phtml:38
 #: modules/library/templates/section_create.phtml:33

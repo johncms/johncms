@@ -10,6 +10,7 @@
       'Messages' => 'Mesajlar',
       'Themes' => 'Temalar',
       'Comments' => 'Şərhlər',
+      'An error occurred' => 'Xəta baş verdi',
       'Upload Avatar' => 'Avatar yüklə',
       'Repeat' => 'Təkrarla',
       'The avatar is successfully uploaded' => 'Şəkillər uğurla daşıyanlar',

@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ky\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/album/locale/album.pot\n"
+"X-Crowdin-File: /9.x/modules/album/locale/album.pot\n"
 "X-Crowdin-File-ID: 476\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-07-12 12:36\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/album/src/Application/Controllers/AlbumIndexController.php:29
 #: modules/album/src/Application/Controllers/DeleteAlbumController.php:43
@@ -91,7 +91,6 @@ msgid "Wrong data"
 msgstr "Туура эмес маалымат"
 
 #: modules/album/src/Application/Controllers/DeleteAlbumController.php:86
-#, fuzzy
 msgid "Delete album"
 msgstr "Альбомду өчүрүү"
 
@@ -118,7 +117,6 @@ msgid "Are you sure you want to delete this image?"
 msgstr "Сүрөттү чын эле жок кылгыңыз келеби?"
 
 #: modules/album/src/Application/Controllers/DeletePhotoController.php:87
-#, fuzzy
 msgid "Image successfully deleted"
 msgstr "Сүрөт ийгиликтүү өчүрүлдү"
 
@@ -317,22 +315,18 @@ msgid "Unread Comments"
 msgstr "Окулбаган комментарийлер"
 
 #: modules/album/src/Install/Installer.php:65
-#, fuzzy
 msgid "Nature"
 msgstr "Жаратылыш"
 
 #: modules/album/src/Install/Installer.php:66
-#, fuzzy
 msgid "Landscapes and nature views"
 msgstr "Пейзаждар жана жаратылыш көрүнүштөрү"
 
 #: modules/album/src/Install/Installer.php:70
-#, fuzzy
 msgid "A mountain lake surrounded by peaks"
 msgstr "Чокулар менен курчалган тоо көлү"
 
 #: modules/album/src/Install/Installer.php:71
-#, fuzzy
 msgid "A tiny bird chick in the grass"
 msgstr "Чөптүн арасындагы кичинекей балапан"
 
@@ -341,87 +335,70 @@ msgid "Animals"
 msgstr "Жаныбарлар"
 
 #: modules/album/src/Install/Installer.php:78
-#, fuzzy
 msgid "Photos of animals and insects"
 msgstr "Жаныбарлардын жана курт-кумурскалардын сүрөттөрү"
 
 #: modules/album/src/Install/Installer.php:82
-#, fuzzy
 msgid "A bright rooster in close-up"
 msgstr "Жакындан тартылган ажайып короз"
 
 #: modules/album/src/Install/Installer.php:83
-#, fuzzy
 msgid "A red squirrel on a tree branch"
 msgstr "Дарактын бутагындагы кызыл тыйын чычкан"
 
 #: modules/album/src/Install/Installer.php:89
-#, fuzzy
 msgid "My photos"
 msgstr "Менин сүрөттөрүм"
 
 #: modules/album/src/Install/Installer.php:90
-#, fuzzy
 msgid "A personal collection of favorite shots"
 msgstr "Сүйүктүү сүрөттөрдүн жеке жыйнагы"
 
 #: modules/album/src/Install/Installer.php:94
-#, fuzzy
 msgid "A butterfly on a flower"
 msgstr "Гүлдүн үстүндөгү көпөлөк"
 
 #: modules/album/src/Install/Installer.php:95
-#, fuzzy
 msgid "A grasshopper on a plant"
 msgstr "Өсүмдүктүн үстүндөгү чегиртке"
 
 #: modules/album/src/Install/Installer.php:101
-#, fuzzy
 msgid "Private album"
 msgstr "Жеке альбом"
 
 #: modules/album/src/Install/Installer.php:102
-#, fuzzy
 msgid "A private album visible to its owner only"
 msgstr "Ээсине гана көрүнүүчү жеке альбом"
 
 #: modules/album/src/Install/Installer.php:106
-#, fuzzy
 msgid "A shot from a private album"
 msgstr "Жеке альбомдон алынган сүрөт"
 
 #: modules/album/src/Install/Installer.php:112
-#, fuzzy
 msgid "Password-protected album"
 msgstr "Сыр сөз менен корголгон альбом"
 
 #: modules/album/src/Install/Installer.php:113
-#, fuzzy
 msgid "An album protected by a password (password: demo)"
 msgstr "Сыр сөз менен корголгон альбом (сыр сөз: demo)"
 
 #: modules/album/src/Install/Installer.php:117
-#, fuzzy
 msgid "A password-protected photo"
 msgstr "Сыр сөз менен корголгон сүрөт"
 
 #: modules/album/src/Install/Installer.php:237
-#, fuzzy
 msgid "A beautiful lake, such an atmospheric shot!"
 msgstr "Сонун көл, абдан таасирдүү сүрөт!"
 
 #: modules/album/src/Install/Installer.php:238
-#, fuzzy
 msgid "I would love to visit this place."
 msgstr "Мен бул жерге барууну абдан каалайт элем."
 
 #: modules/album/src/Install/Installer.php:239
-#, fuzzy
 msgid "Great shot of the squirrel!"
 msgstr "Тыйын чычкандын сүрөтү укмуш!"
 
 #: modules/album/src/Install/Installer.php:240
-#, fuzzy
 msgid "A lovely butterfly."
 msgstr "Сулуу көпөлөк."
 

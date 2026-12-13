@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/album/locale/album.pot\n"
+"X-Crowdin-File: /9.x/modules/album/locale/album.pot\n"
 "X-Crowdin-File-ID: 476\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:35\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/album/src/Application/Controllers/AlbumIndexController.php:29
 #: modules/album/src/Application/Controllers/DeleteAlbumController.php:43
@@ -38,11 +38,11 @@ msgstr ""
 #: modules/album/src/Application/Controllers/VotePhotoController.php:71
 #: modules/album/templates/index.phtml:30
 msgid "Albums"
-msgstr ""
+msgstr "相簿"
 
 #: modules/album/src/Application/Controllers/DeleteAlbumController.php:41
 msgid "Delete album:"
-msgstr ""
+msgstr "刪除相簿："
 
 #: modules/album/src/Application/Controllers/DeleteAlbumController.php:44
 #: modules/album/src/Application/Controllers/DeletePhotoController.php:43
@@ -56,7 +56,7 @@ msgstr ""
 #: modules/album/src/Application/Controllers/UserAlbumsController.php:70
 #: modules/album/src/Application/Controllers/UserAlbumsController.php:73
 msgid "Your albums"
-msgstr ""
+msgstr "您的相簿"
 
 #: modules/album/src/Application/Controllers/DeleteAlbumController.php:44
 #: modules/album/src/Application/Controllers/DeletePhotoController.php:43
@@ -69,11 +69,11 @@ msgstr ""
 #: modules/album/src/Application/Controllers/UploadPhotoController.php:82
 #: modules/album/src/Application/Controllers/UserAlbumsController.php:73
 msgid "User albums"
-msgstr ""
+msgstr "使用者相簿"
 
 #: modules/album/src/Application/Controllers/DeleteAlbumController.php:60
 msgid "Are you sure you want to delete this album? If it contains photos, they also will be deleted."
-msgstr ""
+msgstr "確定要刪除此相簿嗎？如果其中有照片，也會一併刪除。"
 
 #: modules/album/src/Application/Controllers/DeleteAlbumController.php:75
 #: modules/album/src/Application/Controllers/DeletePhotoController.php:75
@@ -88,21 +88,21 @@ msgstr ""
 #: modules/album/src/Application/Controllers/VotePhotoController.php:46
 #: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:42
 msgid "Wrong data"
-msgstr ""
+msgstr "資料錯誤"
 
 #: modules/album/src/Application/Controllers/DeleteAlbumController.php:86
 msgid "Delete album"
-msgstr ""
+msgstr "刪除相簿"
 
 #: modules/album/src/Application/Controllers/DeleteAlbumController.php:88
 msgid "Album deleted"
-msgstr ""
+msgstr "相簿已刪除"
 
 #: modules/album/src/Application/Controllers/DeletePhotoController.php:40
 #: modules/album/src/Application/Controllers/DeletePhotoController.php:85
 #: modules/album/src/Application/Controllers/DeletePhotoController.php:126
 msgid "Delete image"
-msgstr ""
+msgstr "刪除圖片"
 
 #: modules/album/src/Application/Controllers/DeletePhotoController.php:46
 #: modules/album/src/Application/Controllers/EditPhotoController.php:71
@@ -110,73 +110,73 @@ msgstr ""
 #: modules/album/src/Application/Controllers/PhotoCommentsController.php:53
 #: modules/album/templates/show_one.phtml:45
 msgid "Photo"
-msgstr ""
+msgstr "照片"
 
 #: modules/album/src/Application/Controllers/DeletePhotoController.php:60
 msgid "Are you sure you want to delete this image?"
-msgstr ""
+msgstr "確定要刪除此圖片嗎？"
 
 #: modules/album/src/Application/Controllers/DeletePhotoController.php:87
 msgid "Image successfully deleted"
-msgstr ""
+msgstr "圖片已成功刪除"
 
 #: modules/album/src/Application/Controllers/DownloadPhotoController.php:32
 #: modules/album/src/Application/Controllers/PhotoCommentsController.php:41
 msgid "Access forbidden"
-msgstr ""
+msgstr "禁止存取"
 
 #: modules/album/src/Application/Controllers/DownloadPhotoController.php:34
 msgid "File does not exist"
-msgstr ""
+msgstr "檔案不存在"
 
 #: modules/album/src/Application/Controllers/EditAlbumController.php:90
 msgid "Album successfully changed"
-msgstr ""
+msgstr "相簿已成功變更"
 
 #: modules/album/src/Application/Controllers/EditAlbumController.php:90
 msgid "Album successfully created"
-msgstr ""
+msgstr "相簿已成功建立"
 
 #: modules/album/src/Application/Controllers/EditAlbumController.php:205
 msgid "Edit Album"
-msgstr ""
+msgstr "編輯相簿"
 
 #: modules/album/src/Application/Controllers/EditAlbumController.php:205
 #: modules/album/templates/list.phtml:27
 msgid "Create Album"
-msgstr ""
+msgstr "建立相簿"
 
 #: modules/album/src/Application/Controllers/EditPhotoController.php:54
 #: modules/album/src/Application/Controllers/EditPhotoController.php:65
 #: modules/album/src/Application/Controllers/EditPhotoController.php:116
 msgid "Edit image"
-msgstr ""
+msgstr "編輯圖片"
 
 #: modules/album/src/Application/Controllers/EditPhotoController.php:56
 msgid "Image successfully changed"
-msgstr ""
+msgstr "圖片已成功變更"
 
 #: modules/album/src/Application/Controllers/EditPhotoController.php:58
 #: modules/album/src/Application/Controllers/MovePhotoController.php:51
 #: modules/album/src/Application/Controllers/MovePhotoController.php:113
 #: modules/album/src/Application/Controllers/UploadPhotoController.php:69
 msgid "Continue"
-msgstr ""
+msgstr "繼續"
 
 #: modules/album/src/Application/Controllers/MovePhotoController.php:47
 #: modules/album/src/Application/Controllers/MovePhotoController.php:64
 #: modules/album/src/Application/Controllers/MovePhotoController.php:109
 #: modules/album/src/Application/Controllers/MovePhotoController.php:140
 msgid "Move image"
-msgstr ""
+msgstr "移動圖片"
 
 #: modules/album/src/Application/Controllers/MovePhotoController.php:49
 msgid "You must create at least one additional album in order to move the image"
-msgstr ""
+msgstr "您必須至少再建立一個相簿才能移動圖片"
 
 #: modules/album/src/Application/Controllers/MovePhotoController.php:111
 msgid "Image successfully moved to the selected album"
-msgstr ""
+msgstr "圖片已成功移至所選相簿"
 
 #: modules/album/src/Application/Controllers/PhotoCommentsController.php:54
 #: modules/album/src/Application/Controllers/PhotoCommentsController.php:64
@@ -184,244 +184,244 @@ msgstr ""
 #: modules/album/src/Application/Controllers/PhotoCommentsController.php:97
 #: modules/album/templates/show_one.phtml:119
 msgid "Comments"
-msgstr ""
+msgstr "評論"
 
 #: modules/album/src/Application/Controllers/PhotoCommentsController.php:101
 #: modules/album/src/Application/Controllers/ShowAlbumController.php:60
 #: modules/album/src/Application/Controllers/ShowPhotoController.php:47
 #: modules/album/templates/show_one.phtml:157
 msgid "Album List"
-msgstr ""
+msgstr "相簿列表"
 
 #: modules/album/src/Application/Controllers/ShowAlbumController.php:58
 #: modules/album/src/Application/Controllers/ShowPhotoController.php:45
 msgid "Access denied"
-msgstr ""
+msgstr "拒絕存取"
 
 #: modules/album/src/Application/Controllers/ShowAlbumController.php:103
 #: modules/album/src/Application/Controllers/ShowPhotoController.php:97
 msgid "Incorrect Password"
-msgstr ""
+msgstr "密碼錯誤"
 
 #: modules/album/src/Application/Controllers/ShowPhotoController.php:53
 #: modules/album/src/Application/Controllers/ShowPhotoController.php:107
 msgid "View photo"
-msgstr ""
+msgstr "檢視照片"
 
 #: modules/album/src/Application/Controllers/UploadPhotoController.php:55
 #: modules/album/src/Application/UseCases/UploadPhotoUseCase.php:37
 msgid "An error occurred"
-msgstr ""
+msgstr "發生錯誤"
 
 #: modules/album/src/Application/Controllers/UploadPhotoController.php:65
 #: modules/album/src/Application/Controllers/UploadPhotoController.php:79
 #: modules/album/src/Application/Controllers/UploadPhotoController.php:128
 msgid "Upload image"
-msgstr ""
+msgstr "上傳圖片"
 
 #: modules/album/src/Application/Controllers/UploadPhotoController.php:67
 msgid "Image uploaded"
-msgstr ""
+msgstr "圖片已上傳"
 
 #: modules/album/src/Application/Controllers/UserAlbumsController.php:70
 msgid "User albums:"
-msgstr ""
+msgstr "使用者相簿："
 
 #: modules/album/src/Application/Controllers/UsersListController.php:36
 msgid "List of users"
-msgstr ""
+msgstr "使用者列表"
 
 #: modules/album/src/Application/Controllers/UsersListController.php:74
 msgid "All"
-msgstr ""
+msgstr "全部"
 
 #: modules/album/src/Application/Controllers/UsersListController.php:75
 #: modules/album/templates/index.phtml:34
 msgid "Guys"
-msgstr ""
+msgstr "男生"
 
 #: modules/album/src/Application/Controllers/UsersListController.php:76
 #: modules/album/templates/index.phtml:38
 msgid "Girls"
-msgstr ""
+msgstr "女生"
 
 #: modules/album/src/Application/UseCases/GetPhotoViewUseCase.php:56
 msgid "Photo added to the profile"
-msgstr ""
+msgstr "照片已新增至個人檔案"
 
 #: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:32
 #: modules/album/templates/album_form.phtml:32
 msgid "Title"
-msgstr ""
+msgstr "標題"
 
 #: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:32
 #: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:38
 msgid "Invalid length"
-msgstr ""
+msgstr "長度無效"
 
 #: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:36
 msgid "You have not entered password"
-msgstr ""
+msgstr "您尚未輸入密碼"
 
 #: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:38
 #: modules/album/templates/album_form.phtml:40
 #: modules/album/templates/enter_password.phtml:33
 msgid "Password"
-msgstr ""
+msgstr "密碼"
 
 #: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 msgid "The album already exists"
-msgstr ""
+msgstr "相簿已存在"
 
 #: modules/album/src/Application/UseCases/UploadPhotoUseCase.php:32
 msgid "The weight of the file exceeds"
-msgstr ""
+msgstr "檔案大小超過"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:43
 msgid "New photos"
-msgstr ""
+msgstr "新照片"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:44
 msgid "Recent comments"
-msgstr ""
+msgstr "最新評論"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:45
 #: modules/album/templates/index.phtml:51
 msgid "Top Views"
-msgstr ""
+msgstr "最多瀏覽"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:46
 #: modules/album/templates/index.phtml:50
 msgid "Top Downloads"
-msgstr ""
+msgstr "最多下載"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:47
 #: modules/album/templates/index.phtml:52
 msgid "Top Comments"
-msgstr ""
+msgstr "最多評論"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:48
 #: modules/album/templates/index.phtml:49
 msgid "Top Votes"
-msgstr ""
+msgstr "最多投票"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:49
 #: modules/album/templates/index.phtml:53
 msgid "Top Worst"
-msgstr ""
+msgstr "評價最差"
 
 #: modules/album/src/Domain/Enums/TopFilter.php:50
 msgid "Unread Comments"
-msgstr ""
+msgstr "未讀評論"
 
 #: modules/album/src/Install/Installer.php:65
 msgid "Nature"
-msgstr ""
+msgstr "大自然"
 
 #: modules/album/src/Install/Installer.php:66
 msgid "Landscapes and nature views"
-msgstr ""
+msgstr "風景與自然景觀"
 
 #: modules/album/src/Install/Installer.php:70
 msgid "A mountain lake surrounded by peaks"
-msgstr ""
+msgstr "群山環繞的高山湖泊"
 
 #: modules/album/src/Install/Installer.php:71
 msgid "A tiny bird chick in the grass"
-msgstr ""
+msgstr "草地上的小雛鳥"
 
 #: modules/album/src/Install/Installer.php:77
 msgid "Animals"
-msgstr ""
+msgstr "動物"
 
 #: modules/album/src/Install/Installer.php:78
 msgid "Photos of animals and insects"
-msgstr ""
+msgstr "動物與昆蟲照片"
 
 #: modules/album/src/Install/Installer.php:82
 msgid "A bright rooster in close-up"
-msgstr ""
+msgstr "色彩鮮豔的公雞特寫"
 
 #: modules/album/src/Install/Installer.php:83
 msgid "A red squirrel on a tree branch"
-msgstr ""
+msgstr "樹枝上的紅松鼠"
 
 #: modules/album/src/Install/Installer.php:89
 msgid "My photos"
-msgstr ""
+msgstr "我的照片"
 
 #: modules/album/src/Install/Installer.php:90
 msgid "A personal collection of favorite shots"
-msgstr ""
+msgstr "個人收藏的精選照片"
 
 #: modules/album/src/Install/Installer.php:94
 msgid "A butterfly on a flower"
-msgstr ""
+msgstr "花朵上的蝴蝶"
 
 #: modules/album/src/Install/Installer.php:95
 msgid "A grasshopper on a plant"
-msgstr ""
+msgstr "植物上的蚱蜢"
 
 #: modules/album/src/Install/Installer.php:101
 msgid "Private album"
-msgstr ""
+msgstr "私人相簿"
 
 #: modules/album/src/Install/Installer.php:102
 msgid "A private album visible to its owner only"
-msgstr ""
+msgstr "僅擁有者可見的私人相簿"
 
 #: modules/album/src/Install/Installer.php:106
 msgid "A shot from a private album"
-msgstr ""
+msgstr "私人相簿中的照片"
 
 #: modules/album/src/Install/Installer.php:112
 msgid "Password-protected album"
-msgstr ""
+msgstr "密碼保護相簿"
 
 #: modules/album/src/Install/Installer.php:113
 msgid "An album protected by a password (password: demo)"
-msgstr ""
+msgstr "受密碼保護的相簿（密碼：demo）"
 
 #: modules/album/src/Install/Installer.php:117
 msgid "A password-protected photo"
-msgstr ""
+msgstr "受密碼保護的照片"
 
 #: modules/album/src/Install/Installer.php:237
 msgid "A beautiful lake, such an atmospheric shot!"
-msgstr ""
+msgstr "美麗的湖泊，好有氛圍的照片！"
 
 #: modules/album/src/Install/Installer.php:238
 msgid "I would love to visit this place."
-msgstr ""
+msgstr "我很想去這個地方看看。"
 
 #: modules/album/src/Install/Installer.php:239
 msgid "Great shot of the squirrel!"
-msgstr ""
+msgstr "松鼠拍得真棒！"
 
 #: modules/album/src/Install/Installer.php:240
 msgid "A lovely butterfly."
-msgstr ""
+msgstr "好可愛的蝴蝶。"
 
 #: modules/album/templates/add_photo.phtml:33
 msgid "Choose file"
-msgstr ""
+msgstr "選擇檔案"
 
 #: modules/album/templates/add_photo.phtml:36
 #, php-format
 msgid "Allowed format image JPG, JPEG, PNG, GIF<br>File size should not exceed %d kb."
-msgstr ""
+msgstr "允許的圖片格式：JPG、JPEG、PNG、GIF<br>檔案大小不得超過 %d KB。"
 
 #: modules/album/templates/add_photo.phtml:40
 #: modules/album/templates/album_form.phtml:36
 #: modules/album/templates/edit_photo.phtml:26
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: modules/album/templates/add_photo.phtml:44
 #: modules/album/templates/album_form.phtml:60
 #: modules/album/templates/edit_photo.phtml:30
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/album/templates/add_photo.phtml:45
 #: modules/album/templates/album_form.phtml:61
@@ -430,151 +430,151 @@ msgstr ""
 #: modules/album/templates/enter_password.phtml:40
 #: modules/album/templates/move_photo.phtml:32
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/album/templates/album_form.phtml:44
 msgid "Access"
-msgstr ""
+msgstr "存取權限"
 
 #: modules/album/templates/album_form.phtml:48
 msgid "Everyone"
-msgstr ""
+msgstr "所有人"
 
 #: modules/album/templates/album_form.phtml:52
 msgid "With Password"
-msgstr ""
+msgstr "需要密碼"
 
 #: modules/album/templates/album_form.phtml:56
 msgid "Only for me"
-msgstr ""
+msgstr "僅限自己"
 
 #: modules/album/templates/confirm_delete.phtml:28
 #: modules/album/templates/list.phtml:55
 #: modules/album/templates/show_one.phtml:137
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/album/templates/enter_password.phtml:31
 msgid "You must type a password to view this album"
-msgstr ""
+msgstr "您必須輸入密碼才能檢視此相簿"
 
 #: modules/album/templates/enter_password.phtml:39
 msgid "Enter"
-msgstr ""
+msgstr "進入"
 
 #: modules/album/templates/index.phtml:22
 msgid "New Photos"
-msgstr ""
+msgstr "新照片"
 
 #: modules/album/templates/index.phtml:26
 msgid "New Comments"
-msgstr ""
+msgstr "新評論"
 
 #: modules/album/templates/index.phtml:42
 msgid "My Album"
-msgstr ""
+msgstr "我的相簿"
 
 #: modules/album/templates/index.phtml:46
 #: modules/album/templates/show_one.phtml:67
 msgid "Rating"
-msgstr ""
+msgstr "評分"
 
 #: modules/album/templates/list.phtml:48
 msgid "Up"
-msgstr ""
+msgstr "上移"
 
 #: modules/album/templates/list.phtml:52
 msgid "Down"
-msgstr ""
+msgstr "下移"
 
 #: modules/album/templates/list.phtml:54
 #: modules/album/templates/show_one.phtml:135
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 
 #: modules/album/templates/move_photo.phtml:22
 msgid "Select Album"
-msgstr ""
+msgstr "選擇相簿"
 
 #: modules/album/templates/move_photo.phtml:31
 #: modules/album/templates/show_one.phtml:136
 msgid "Move"
-msgstr ""
+msgstr "移動"
 
 #: modules/album/templates/show.phtml:28
 #: modules/album/templates/show_one.phtml:29
 #: modules/album/templates/top.phtml:26
 #: modules/album/templates/users.phtml:34
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/album/templates/show.phtml:35
 msgid "Add image"
-msgstr ""
+msgstr "新增圖片"
 
 #: modules/album/templates/show.phtml:53
 #: modules/album/templates/top.phtml:42
 msgid "User:"
-msgstr ""
+msgstr "使用者："
 
 #: modules/album/templates/show.phtml:56
 #: modules/album/templates/top.phtml:45
 msgid "Album:"
-msgstr ""
+msgstr "相簿："
 
 #: modules/album/templates/show.phtml:126
 #: modules/album/templates/show_one.phtml:152
 #: modules/album/templates/top.phtml:115
 msgid "Total"
-msgstr ""
+msgstr "總計"
 
 #: modules/album/templates/show_one.phtml:57
 msgid "Views"
-msgstr ""
+msgstr "瀏覽次數"
 
 #: modules/album/templates/show_one.phtml:58
 msgid "Downloads"
-msgstr ""
+msgstr "下載次數"
 
 #: modules/album/templates/show_one.phtml:59
 msgid "Date"
-msgstr ""
+msgstr "日期"
 
 #: modules/album/templates/show_one.phtml:61
 msgid "User"
-msgstr ""
+msgstr "使用者"
 
 #: modules/album/templates/show_one.phtml:64
 msgid "Album"
-msgstr ""
+msgstr "相簿"
 
 #: modules/album/templates/show_one.phtml:111
 msgid "Download"
-msgstr ""
+msgstr "下載"
 
 #: modules/album/templates/show_one.phtml:127
 msgid "Actions"
-msgstr ""
+msgstr "操作"
 
 #: modules/album/templates/show_one.phtml:132
 msgid "Add to Profile"
-msgstr ""
+msgstr "新增至個人檔案"
 
 #: modules/album/templates/show_one.phtml:156
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/album/templates/user_row.phtml:33
 msgid "album"
 msgid_plural "albums"
-msgstr[0] ""
+msgstr[0] "個相簿"
 
 #: modules/album/templates/user_row.phtml:34
 msgid "photo"
 msgid_plural "photos"
-msgstr[0] ""
+msgstr[0] "張照片"
 
 #: modules/album/templates/users.phtml:48
 msgid "Total:"
-msgstr ""
+msgstr "總計："
 

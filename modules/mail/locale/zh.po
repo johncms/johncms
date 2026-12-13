@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/mail/locale/mail.pot\n"
+"X-Crowdin-File: /9.x/modules/mail/locale/mail.pot\n"
 "X-Crowdin-File-ID: 492\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:39\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/mail/src/Application/Controllers/AddContactController.php:36
 #: modules/mail/src/Application/Controllers/BlockUserController.php:42
@@ -26,7 +26,7 @@ msgstr ""
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:37
 #: modules/mail/src/Application/Controllers/WriteController.php:97
 msgid "My Account"
-msgstr ""
+msgstr "我的帳號"
 
 #: modules/mail/src/Application/Controllers/AddContactController.php:37
 #: modules/mail/src/Application/Controllers/BlockUserController.php:43
@@ -44,7 +44,7 @@ msgstr ""
 #: modules/mail/src/Application/Controllers/WriteController.php:87
 #: modules/mail/src/Application/Controllers/WriteController.php:98
 msgid "Mail"
-msgstr ""
+msgstr "郵件"
 
 #: modules/mail/src/Application/Controllers/AddContactController.php:38
 #: modules/mail/src/Application/Controllers/ContactController.php:41
@@ -52,7 +52,7 @@ msgstr ""
 #: modules/mail/src/Application/Controllers/DeleteContactController.php:36
 #: modules/mail/templates/nav.phtml:15
 msgid "Contacts"
-msgstr ""
+msgstr "聯絡人"
 
 #: modules/mail/src/Application/Controllers/AddContactController.php:39
 #: modules/mail/src/Application/Controllers/AddContactController.php:51
@@ -60,28 +60,28 @@ msgstr ""
 #: modules/mail/src/Application/Controllers/AddContactController.php:69
 #: modules/mail/src/Application/Controllers/AddContactController.php:83
 msgid "Add Contact"
-msgstr ""
+msgstr "新增聯絡人"
 
 #: modules/mail/src/Application/Controllers/AddContactController.php:43
 msgid "You really want to add contact?"
-msgstr ""
+msgstr "確定要新增此聯絡人嗎？"
 
 #: modules/mail/src/Application/Controllers/AddContactController.php:45
 msgid "Add"
-msgstr ""
+msgstr "新增"
 
 #: modules/mail/src/Application/Controllers/AddContactController.php:71
 msgid "User has been added to your contact list"
-msgstr ""
+msgstr "使用者已加入您的聯絡人列表"
 
 #: modules/mail/src/Application/Controllers/AddContactController.php:73
 #: modules/mail/src/Application/Services/MailMessagePreviewService.php:43
 msgid "Continue"
-msgstr ""
+msgstr "繼續"
 
 #: modules/mail/src/Application/Controllers/BlockUserController.php:30
 msgid "User blocked successfully"
-msgstr ""
+msgstr "已成功封鎖使用者"
 
 #: modules/mail/src/Application/Controllers/BlockUserController.php:44
 #: modules/mail/src/Application/Controllers/BlocklistIndexController.php:31
@@ -90,21 +90,21 @@ msgstr ""
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:39
 #: modules/mail/templates/nav.phtml:16
 msgid "Blacklist"
-msgstr ""
+msgstr "黑名單"
 
 #: modules/mail/src/Application/Controllers/BlockUserController.php:45
 #: modules/mail/src/Application/Controllers/BlockUserController.php:48
 #: modules/mail/src/Application/Controllers/BlockUserController.php:49
 msgid "Block user"
-msgstr ""
+msgstr "封鎖使用者"
 
 #: modules/mail/src/Application/Controllers/BlockUserController.php:54
 msgid "You really want to block contact?"
-msgstr ""
+msgstr "確定要封鎖此聯絡人嗎？"
 
 #: modules/mail/src/Application/Controllers/BlockUserController.php:56
 msgid "Block"
-msgstr ""
+msgstr "封鎖"
 
 #: modules/mail/src/Application/Controllers/ClearConversationController.php:36
 #: modules/mail/src/Application/Controllers/ClearConversationController.php:48
@@ -113,11 +113,11 @@ msgstr ""
 #: modules/mail/src/Application/Controllers/ClearConversationController.php:80
 #: modules/mail/templates/messages.phtml:191
 msgid "Clear messages"
-msgstr ""
+msgstr "清除訊息"
 
 #: modules/mail/src/Application/Controllers/ClearConversationController.php:40
 msgid "Confirm the deletion of messages"
-msgstr ""
+msgstr "確認刪除訊息"
 
 #: modules/mail/src/Application/Controllers/ClearConversationController.php:42
 #: modules/mail/src/Application/Controllers/DeleteContactController.php:43
@@ -132,11 +132,11 @@ msgstr ""
 #: modules/mail/templates/blocklist.phtml:56
 #: modules/mail/templates/messages.phtml:183
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/mail/src/Application/Controllers/ClearConversationController.php:68
 msgid "Messages are deleted"
-msgstr ""
+msgstr "訊息已刪除"
 
 #: modules/mail/src/Application/Controllers/ClearConversationController.php:70
 #: modules/mail/src/Application/Controllers/DeleteContactController.php:71
@@ -147,175 +147,175 @@ msgstr ""
 #: modules/mail/templates/files.phtml:78
 #: modules/mail/templates/messages.phtml:206
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/mail/src/Application/Controllers/ClearConversationController.php:82
 #: modules/mail/src/Application/Controllers/WriteController.php:89
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:39
 msgid "User does not exists"
-msgstr ""
+msgstr "使用者不存在"
 
 #: modules/mail/src/Application/Controllers/DeleteContactController.php:37
 msgid "Delete contact"
-msgstr ""
+msgstr "刪除聯絡人"
 
 #: modules/mail/src/Application/Controllers/DeleteContactController.php:41
 msgid "When you delete a contact is deleted and all correspondence with him.<br>Are you sure you want to delete?"
-msgstr ""
+msgstr "刪除聯絡人時，與該聯絡人的所有對話紀錄也會一併刪除。<br>確定要刪除嗎？"
 
 #: modules/mail/src/Application/Controllers/DeleteContactController.php:69
 msgid "Contact deleted"
-msgstr ""
+msgstr "聯絡人已刪除"
 
 #: modules/mail/src/Application/Controllers/DeleteMessageController.php:36
 msgid "Delete message"
-msgstr ""
+msgstr "刪除訊息"
 
 #: modules/mail/src/Application/Controllers/DeleteMessageController.php:40
 msgid "You really want to remove the message?"
-msgstr ""
+msgstr "確定要刪除此訊息嗎？"
 
 #: modules/mail/src/Application/Controllers/DeleteMessageController.php:48
 #: modules/mail/src/Application/Controllers/DeleteMessageController.php:49
 #: modules/mail/src/Application/Controllers/DeleteMessageController.php:66
 #: modules/mail/src/Application/Controllers/DeleteMessageController.php:80
 msgid "Deleting messages"
-msgstr ""
+msgstr "刪除訊息"
 
 #: modules/mail/src/Application/Controllers/DeleteMessageController.php:68
 msgid "Message deleted"
-msgstr ""
+msgstr "訊息已刪除"
 
 #: modules/mail/src/Application/Controllers/DownloadFileController.php:32
 msgid "Such file does not exist"
-msgstr ""
+msgstr "此檔案不存在"
 
 #: modules/mail/src/Application/Controllers/FilesController.php:41
 #: modules/mail/src/Application/Controllers/FilesController.php:43
 #: modules/mail/templates/nav.phtml:14
 msgid "Files"
-msgstr ""
+msgstr "檔案"
 
 #: modules/mail/src/Application/Controllers/IncomingConversationsController.php:42
 #: modules/mail/templates/nav.phtml:12
 msgid "Incoming messages"
-msgstr ""
+msgstr "收到的訊息"
 
 #: modules/mail/src/Application/Controllers/OutgoingConversationsController.php:41
 #: modules/mail/src/Application/Controllers/OutgoingConversationsController.php:43
 #: modules/mail/templates/nav.phtml:13
 msgid "Sent messages"
-msgstr ""
+msgstr "已傳送的訊息"
 
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:29
 msgid "User unblocked successfully"
-msgstr ""
+msgstr "已成功解除封鎖使用者"
 
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:40
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:43
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:44
 msgid "Unblock user"
-msgstr ""
+msgstr "解除封鎖使用者"
 
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:49
 msgid "You really want to unblock contact?"
-msgstr ""
+msgstr "確定要解除封鎖此聯絡人嗎？"
 
 #: modules/mail/src/Application/Controllers/UnblockUserController.php:51
 #: modules/mail/templates/blocklist.phtml:57
 msgid "Unblock"
-msgstr ""
+msgstr "解除封鎖"
 
 #: modules/mail/src/Application/Controllers/WriteController.php:95
 msgid "New message"
-msgstr ""
+msgstr "新訊息"
 
 #: modules/mail/src/Application/UseCases/BlockUserUseCase.php:27
 msgid "You cannot block yourself"
-msgstr ""
+msgstr "您不能封鎖自己"
 
 #: modules/mail/src/Application/UseCases/GetContactListUseCase.php:35
 msgid "My Contacts"
-msgstr ""
+msgstr "我的聯絡人"
 
 #: modules/mail/src/Application/UseCases/GetContactListUseCase.php:40
 msgid "Blocklist"
-msgstr ""
+msgstr "封鎖列表"
 
 #: modules/mail/src/Application/UseCases/GetContactListUseCase.php:87
 #: modules/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php:76
 #: modules/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php:76
 #: modules/mail/templates/blocklist.phtml:55
 msgid "Correspondence"
-msgstr ""
+msgstr "對話"
 
 #: modules/mail/src/Application/UseCases/GetContactListUseCase.php:95
 #: modules/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php:84
 #: modules/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php:84
 msgid "Block User"
-msgstr ""
+msgstr "封鎖使用者"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:34
 msgid "Access forbidden"
-msgstr ""
+msgstr "禁止存取"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:44
 msgid "Message cannot be empty"
-msgstr ""
+msgstr "訊息不能為空"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:48
 msgid "You cannot send messages to yourself"
-msgstr ""
+msgstr "您不能傳送訊息給自己"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:54
 #, php-format
 msgid "You cannot add the message so often. Please, wait %d sec."
-msgstr ""
+msgstr "您傳送訊息的頻率過高，請等待 %d 秒。"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:61
 msgid "The user at your ignore list. Sending the message is impossible."
-msgstr ""
+msgstr "此使用者在您的忽略列表中，無法傳送訊息。"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:64
 msgid "The user added you in the ignore list. Sending the message isn't possible."
-msgstr ""
+msgstr "此使用者已將您加入忽略列表，無法傳送訊息。"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:75
 msgid "Message already exists"
-msgstr ""
+msgstr "訊息已存在"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:85
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:139
 msgid "Error uploading file"
-msgstr ""
+msgstr "上傳檔案時發生錯誤"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:125
 msgid "To this user can write only contacts"
-msgstr ""
+msgstr "只有聯絡人才能傳送訊息給此使用者"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:129
 msgid "To this user can write only friends"
-msgstr ""
+msgstr "只有好友才能傳送訊息給此使用者"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:145
 msgid "It is forbidden to upload files without a name"
-msgstr ""
+msgstr "禁止上傳沒有名稱的檔案"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:149
 msgid "It is forbidden to upload files without extension"
-msgstr ""
+msgstr "禁止上傳沒有副檔名的檔案"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:155
 msgid "The size of the file exceeds the maximum allowable upload"
-msgstr ""
+msgstr "檔案大小超過允許上傳的上限"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:159
 msgid "File name contains invalid characters"
-msgstr ""
+msgstr "檔案名稱包含無效字元"
 
 #: modules/mail/src/Application/UseCases/SendMessageUseCase.php:164
 msgid "Forbidden file type! By uploading permitted only files with the following extension"
-msgstr ""
+msgstr "禁止的檔案類型！只允許上傳以下副檔名的檔案"
 
 #: modules/mail/templates/blocklist.phtml:27
 #: modules/mail/templates/contact_list.phtml:25
@@ -323,56 +323,56 @@ msgstr ""
 #: modules/mail/templates/files.phtml:33
 #: modules/mail/templates/messages.phtml:80
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/mail/templates/blocklist.phtml:52
 msgid "User since:"
-msgstr ""
+msgstr "加入時間："
 
 #: modules/mail/templates/confirm.phtml:32
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/mail/templates/contact_list.phtml:49
 #: modules/mail/templates/conversations.phtml:64
 msgid "message"
 msgid_plural "messages"
-msgstr[0] ""
+msgstr[0] "則訊息"
 
 #: modules/mail/templates/contact_list.phtml:51
 msgid "unread message"
 msgid_plural "unread messages"
-msgstr[0] ""
+msgstr[0] "則未讀訊息"
 
 #: modules/mail/templates/contact_list.phtml:76
 #: modules/mail/templates/conversations.phtml:104
 #: modules/mail/templates/files.phtml:74
 #: modules/mail/templates/messages.phtml:202
 msgid "Total:"
-msgstr ""
+msgstr "總計："
 
 #: modules/mail/templates/conversations.phtml:67
 msgid "Last:"
-msgstr ""
+msgstr "最後："
 
 #: modules/mail/templates/messages.phtml:40
 #: modules/mail/templates/messages.phtml:48
 msgid "To Whom"
-msgstr ""
+msgstr "收件人"
 
 #: modules/mail/templates/messages.phtml:56
 msgid "Message"
-msgstr ""
+msgstr "訊息"
 
 #: modules/mail/templates/messages.phtml:67
 msgid "Choose file"
-msgstr ""
+msgstr "選擇檔案"
 
 #: modules/mail/templates/messages.phtml:70
 msgid "Send"
-msgstr ""
+msgstr "傳送"
 
 #: modules/mail/templates/messages.phtml:135
 msgid "Attached files"
-msgstr ""
+msgstr "附加檔案"
 

@@ -10,6 +10,7 @@
       'Messages' => 'Žinutės',
       'Themes' => 'Temos',
       'Comments' => 'Komentarai',
+      'An error occurred' => 'Įvyko klaida',
       'Upload Avatar' => 'Įkelti avatarą',
       'Repeat' => 'Pakartoti',
       'The avatar is successfully uploaded' => 'Avataras sėkmingai įkeltas',

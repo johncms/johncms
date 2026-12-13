@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kazakh\n"
 "Language: kk_KZ\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:48
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:360
@@ -49,7 +49,7 @@ msgstr ""
 #: modules/collections/templates/admin/items/index.phtml:47
 #: modules/collections/templates/admin/sections/index.phtml:60
 msgid "Delete"
-msgstr ""
+msgstr "Жою"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
 msgid "Are you sure you want to delete the field?"
@@ -76,7 +76,7 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:348
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:254
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "Міндетті жолдар толтырылмаған"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:283
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:378
@@ -95,7 +95,7 @@ msgstr ""
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:310
 msgid "Text"
-msgstr ""
+msgstr "Мәтін"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:311
 msgid "HTML"
@@ -115,7 +115,7 @@ msgstr ""
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:315
 msgid "Date"
-msgstr ""
+msgstr "Күні"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:316
 msgid "Date and time"
@@ -160,7 +160,7 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:88
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:115
 msgid "Wrong data"
-msgstr ""
+msgstr "Мәліметтер дұрыс емес"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:69
 #: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:472
@@ -193,7 +193,7 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:427
 #: modules/collections/templates/admin/index.phtml:46
 msgid "Sections"
-msgstr ""
+msgstr "Бөлімдер"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:150
 msgid "A section with this code already exists"
@@ -214,7 +214,7 @@ msgstr ""
 #: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:264
 #: modules/collections/templates/admin/sections/index.phtml:32
 msgid "New section"
-msgstr ""
+msgstr "Жаңа бөлім"
 
 #: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:102
 msgid "A collection with this code already exists"
@@ -247,15 +247,15 @@ msgstr ""
 
 #: modules/collections/src/Install/Installer.php:53
 msgid "Author"
-msgstr ""
+msgstr "Автор"
 
 #: modules/collections/src/Install/Installer.php:66
 msgid "Rating"
-msgstr ""
+msgstr "Рейтинг"
 
 #: modules/collections/src/Install/Installer.php:76
 msgid "Technology"
-msgstr ""
+msgstr "«Технология»"
 
 #: modules/collections/src/Install/Installer.php:89
 msgid "Hello, world!"
@@ -279,14 +279,14 @@ msgstr ""
 #: modules/collections/templates/admin/items/form.phtml:135
 #: modules/collections/templates/admin/sections/form.phtml:61
 msgid "Cancel"
-msgstr ""
+msgstr "Бас тарту"
 
 #: modules/collections/templates/admin/fields/form.phtml:32
 #: modules/collections/templates/admin/form.phtml:30
 #: modules/collections/templates/admin/items/form.phtml:34
 #: modules/collections/templates/admin/sections/form.phtml:34
 msgid "Name"
-msgstr ""
+msgstr "Аты"
 
 #: modules/collections/templates/admin/fields/form.phtml:37
 #: modules/collections/templates/admin/form.phtml:35
@@ -325,7 +325,7 @@ msgstr ""
 #: modules/collections/templates/admin/items/form.phtml:134
 #: modules/collections/templates/admin/sections/form.phtml:60
 msgid "Save"
-msgstr ""
+msgstr "Сақтау"
 
 #: modules/collections/templates/admin/fields/index.phtml:19
 #: modules/collections/templates/admin/items/index.phtml:20
@@ -339,7 +339,7 @@ msgstr ""
 #: modules/collections/templates/admin/sections/index.phtml:36
 #: modules/collections/templates/public/listing.phtml:22
 msgid "The list is empty"
-msgstr ""
+msgstr "Тізім бос"
 
 #: modules/collections/templates/admin/fields/index.phtml:40
 msgid "Multiple"
@@ -350,14 +350,14 @@ msgstr ""
 #: modules/collections/templates/admin/items/index.phtml:46
 #: modules/collections/templates/admin/sections/index.phtml:59
 msgid "Edit"
-msgstr ""
+msgstr "Өзгерту"
 
 #: modules/collections/templates/admin/fields/index.phtml:51
 #: modules/collections/templates/admin/index.phtml:63
 #: modules/collections/templates/admin/items/index.phtml:56
 #: modules/collections/templates/admin/sections/index.phtml:69
 msgid "Back"
-msgstr ""
+msgstr "Артқа"
 
 #: modules/collections/templates/admin/form.phtml:37
 msgid "Machine code for the URL and API: lowercase latin letters, digits, hyphen and underscore"
@@ -366,7 +366,7 @@ msgstr ""
 #: modules/collections/templates/admin/form.phtml:41
 #: modules/collections/templates/admin/sections/form.phtml:45
 msgid "Description"
-msgstr ""
+msgstr "Сипаттамасы"
 
 #: modules/collections/templates/admin/form.phtml:51
 msgid "Items per page"
@@ -394,17 +394,17 @@ msgstr ""
 #: modules/collections/templates/admin/items/index.phtml:39
 #: modules/collections/templates/admin/sections/index.phtml:51
 msgid "On"
-msgstr ""
+msgstr "Қосулы"
 
 #: modules/collections/templates/admin/index.phtml:38
 #: modules/collections/templates/admin/items/index.phtml:41
 #: modules/collections/templates/admin/sections/index.phtml:53
 msgid "Off"
-msgstr ""
+msgstr "Өшірулі"
 
 #: modules/collections/templates/admin/index.phtml:58
 msgid "Total:"
-msgstr ""
+msgstr "Барлығы:"
 
 #: modules/collections/templates/admin/items/form.phtml:41
 msgid "Machine code: lowercase latin letters, digits, hyphen and underscore. Leave empty to generate it from the name automatically"

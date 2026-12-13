@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: vi\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/admin/locale/admin.pot\n"
+"X-Crowdin-File: /9.x/modules/admin/locale/admin.pot\n"
 "X-Crowdin-File-ID: 474\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-07-12 12:34\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: system/src/Http/Controller/AdminControllerContext.php:50
 #: modules/admin/src/Application/Controllers/DashboardController.php:27
@@ -198,7 +198,7 @@ msgstr "trong phần"
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:250
 #: modules/admin/src/Application/Controllers/Ip/IpBanController.php:298
 #: modules/admin/templates/sidebar-admin-menu.phtml:277
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:309
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:317
 msgid "Ban by IP"
 msgstr "Cấm IP"
 
@@ -417,7 +417,7 @@ msgstr "Cài đặt antiflood"
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:201
 #: modules/admin/src/Application/Controllers/Settings/CountersController.php:229
 #: modules/admin/templates/sidebar-admin-menu.phtml:184
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:208
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:216
 msgid "Counters"
 msgstr "Đếm"
 
@@ -456,7 +456,7 @@ msgstr "Quyền truy cập"
 #: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 #: modules/admin/templates/sidebar-admin-menu.phtml:215
 #: modules/admin/templates/smilies.phtml:8
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:239
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:247
 msgid "System Settings"
 msgstr "Cài đặt hệ thống"
 
@@ -476,7 +476,7 @@ msgstr "Mặt cười"
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:46
 #: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:78
 #: modules/admin/templates/sidebar-admin-menu.phtml:269
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:301
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:309
 msgid "Anti-Spyware"
 msgstr "Chống Gián Điệp"
 
@@ -521,7 +521,7 @@ msgid "The task is already running"
 msgstr ""
 
 #: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:85
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:271
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:279
 msgid "Maintenance"
 msgstr ""
 
@@ -529,7 +529,7 @@ msgstr ""
 #: modules/admin/src/Application/Controllers/System/SystemCheckController.php:27
 #: modules/admin/src/Application/Controllers/System/SystemCheckController.php:31
 #: modules/admin/templates/sidebar-admin-menu.phtml:239
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:263
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:271
 msgid "System check"
 msgstr "Kiểm tra hệ thống"
 
@@ -1209,11 +1209,11 @@ msgstr "Chế độ hiển thị:"
 
 #: modules/admin/templates/counters_view.phtml:44
 msgid "Yes"
-msgstr ""
+msgstr "Có"
 
 #: modules/admin/templates/counters_view.phtml:44
 msgid "No"
-msgstr ""
+msgstr "Không"
 
 #: modules/admin/templates/counters_view.phtml:50
 msgid "Disable"
@@ -1865,22 +1865,22 @@ msgid "News"
 msgstr "Tin tức"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:198
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:222
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:230
 msgid "System"
 msgstr "Hệ thống"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:223
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:247
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:255
 msgid "Update Smilies"
 msgstr "Cập Nhật biểu tượng mặt cười"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:231
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:255
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:263
 msgid "Language Settings"
 msgstr "Thiết Lập Ngôn Ngữ"
 
 #: modules/admin/templates/sidebar-admin-menu.phtml:252
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:284
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:292
 msgid "Security"
 msgstr "Bảo mật"
 
@@ -1967,6 +1967,10 @@ msgid "Consents"
 msgstr ""
 
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:199
+msgid "Contacts"
+msgstr "Danh bạ"
+
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:207
 msgid "Cookie banner"
 msgstr ""
 

@@ -402,6 +402,7 @@
       'All threads and posts created by the user go in the hidden state' => 'Колдонуучу түзгөн бардык темалар жана билдирүүлөр жашыруун абалга өтөт',
       'Collections' => 'Жыйнактар',
       'Consents' => 'Макулдуктар',
+      'Contacts' => 'Байланыштар',
       'Cookie banner' => 'Куки-баннер',
     ),
   ),

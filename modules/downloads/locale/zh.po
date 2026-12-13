@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/downloads/locale/downloads.pot\n"
+"X-Crowdin-File: /9.x/modules/downloads/locale/downloads.pot\n"
 "X-Crowdin-File-ID: 480\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:36\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:53
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:300
@@ -88,11 +88,11 @@ msgstr ""
 #: modules/downloads/templates/top_users.phtml:35
 #: modules/downloads/templates/view.phtml:168
 msgid "Downloads"
-msgstr ""
+msgstr "下載"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:56
 msgid "Additional files"
-msgstr ""
+msgstr "附加檔案"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:129
 #: modules/downloads/src/Application/Controllers/EditFileController.php:51
@@ -101,20 +101,20 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/EditFileController.php:82
 #: modules/downloads/templates/view.phtml:143
 msgid "Edit File"
-msgstr ""
+msgstr "編輯檔案"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:171
 #: modules/downloads/src/Application/Controllers/DeleteFileController.php:62
 #: modules/downloads/templates/view.phtml:146
 msgid "Delete File"
-msgstr ""
+msgstr "刪除檔案"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:201
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:208
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:84
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:88
 msgid "Invalid Link"
-msgstr ""
+msgstr "無效的連結"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:218
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:279
@@ -122,7 +122,7 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/FilesUploadController.php:144
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:140
 msgid "File not attached"
-msgstr ""
+msgstr "未附加檔案"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:235
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:99
@@ -131,25 +131,25 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/FilesUploadController.php:116
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:113
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "必填欄位尚未填寫"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:239
 #: modules/downloads/src/Application/Controllers/FilesUploadController.php:120
 msgid "The weight of the file exceeds"
-msgstr ""
+msgstr "檔案大小超過"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:243
 #: modules/downloads/src/Application/Controllers/FilesUploadController.php:124
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:117
 msgid "Prohibited file type!<br>To upload allowed files that have the following extensions"
-msgstr ""
+msgstr "禁止的檔案類型！<br>只能上傳以下副檔名的檔案"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:271
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:273
 #: modules/downloads/templates/file_import_result.phtml:26
 #: modules/downloads/templates/file_upload_result.phtml:26
 msgid "File attached"
-msgstr ""
+msgstr "檔案已附加"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:275
 #: modules/downloads/src/Application/Controllers/EditScreenController.php:140
@@ -160,14 +160,14 @@ msgstr ""
 #: modules/downloads/templates/file_import_result.phtml:38
 #: modules/downloads/templates/view.phtml:165
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:284
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:46
 #: modules/downloads/src/Application/Controllers/ScanDirectoryController.php:143
 #: modules/downloads/src/Application/Controllers/SearchController.php:44
 msgid "Error"
-msgstr ""
+msgstr "錯誤"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:288
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:121
@@ -182,7 +182,7 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:142
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:220
 msgid "Repeat"
-msgstr ""
+msgstr "重試"
 
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:296
 #: modules/downloads/src/Application/Controllers/AdditionalFilesController.php:298
@@ -205,18 +205,18 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/ViewFileController.php:94
 #: modules/downloads/src/Application/Controllers/ViewFileController.php:96
 msgid "File not found"
-msgstr ""
+msgstr "找不到檔案"
 
 #: modules/downloads/src/Application/Controllers/CommentsReviewController.php:43
 #: modules/downloads/src/Application/Controllers/CommentsReviewController.php:45
 #: modules/downloads/src/Application/Controllers/FileCommentsController.php:45
 msgid "Comments are disabled"
-msgstr ""
+msgstr "評論已關閉"
 
 #: modules/downloads/src/Application/Controllers/CommentsReviewController.php:105
 #: modules/downloads/templates/index.phtml:161
 msgid "Review comments"
-msgstr ""
+msgstr "查看評論"
 
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:42
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:45
@@ -227,7 +227,7 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:158
 #: modules/downloads/templates/index.phtml:141
 msgid "Create Folder"
-msgstr ""
+msgstr "建立資料夾"
 
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:57
 #: modules/downloads/src/Application/Controllers/DeleteCategoryController.php:56
@@ -237,31 +237,31 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/NewFilesController.php:52
 #: modules/downloads/src/Application/Controllers/ScanDirectoryController.php:145
 msgid "The directory does not exist"
-msgstr ""
+msgstr "目錄不存在"
 
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:103
 msgid "Invalid characters"
-msgstr ""
+msgstr "無效字元"
 
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:109
 #: modules/downloads/src/Application/Controllers/EditCategoryController.php:113
 #: modules/downloads/templates/folder_form.phtml:50
 msgid "You can write only the following extensions"
-msgstr ""
+msgstr "只能使用以下副檔名"
 
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:135
 msgid "Error creating categories"
-msgstr ""
+msgstr "建立分類時發生錯誤"
 
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:160
 msgid "The Folder is created"
-msgstr ""
+msgstr "資料夾已建立"
 
 #: modules/downloads/src/Application/Controllers/CreateCategoryController.php:162
 #: modules/downloads/templates/file_import_result.phtml:34
 #: modules/downloads/templates/file_upload_result.phtml:40
 msgid "Continue"
-msgstr ""
+msgstr "繼續"
 
 #: modules/downloads/src/Application/Controllers/DeleteCategoryController.php:34
 #: modules/downloads/src/Application/Controllers/DeleteCategoryController.php:37
@@ -270,11 +270,11 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/DeleteCategoryController.php:54
 #: modules/downloads/templates/index.phtml:145
 msgid "Delete Folder"
-msgstr ""
+msgstr "刪除資料夾"
 
 #: modules/downloads/src/Application/Controllers/DeleteCategoryController.php:45
 msgid "Before removing, delete subdirectories"
-msgstr ""
+msgstr "刪除前，請先刪除子目錄"
 
 #: modules/downloads/src/Application/Controllers/EditCategoryController.php:44
 #: modules/downloads/src/Application/Controllers/EditCategoryController.php:53
@@ -282,41 +282,41 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/EditCategoryController.php:57
 #: modules/downloads/src/Application/Controllers/EditCategoryController.php:121
 msgid "Edit Folder"
-msgstr ""
+msgstr "編輯資料夾"
 
 #: modules/downloads/src/Application/Controllers/EditScreenController.php:67
 #: modules/downloads/templates/view.phtml:144
 msgid "Managing Screenshots"
-msgstr ""
+msgstr "管理截圖"
 
 #: modules/downloads/src/Application/Controllers/EditScreenController.php:112
 #: modules/downloads/src/Application/Controllers/EditScreenController.php:136
 #: modules/downloads/src/Application/Controllers/EditScreenController.php:144
 msgid "Upload screenshot"
-msgstr ""
+msgstr "上傳截圖"
 
 #: modules/downloads/src/Application/Controllers/EditScreenController.php:114
 #: modules/downloads/src/Application/Controllers/EditScreenController.php:146
 #: modules/downloads/templates/file_import_result.phtml:30
 #: modules/downloads/templates/file_upload_result.phtml:30
 msgid "Screenshot not attached"
-msgstr ""
+msgstr "未附加截圖"
 
 #: modules/downloads/src/Application/Controllers/EditScreenController.php:138
 #: modules/downloads/templates/file_import_result.phtml:28
 #: modules/downloads/templates/file_upload_result.phtml:28
 msgid "Screenshot is attached"
-msgstr ""
+msgstr "截圖已附加"
 
 #: modules/downloads/src/Application/Controllers/FavoritesController.php:41
 #: modules/downloads/src/Application/Exceptions/DownloadsErrorCode.php:26
 msgid "For registered users only"
-msgstr ""
+msgstr "僅限已註冊使用者"
 
 #: modules/downloads/src/Application/Controllers/FavoritesController.php:60
 #: modules/downloads/templates/index.phtml:163
 msgid "Favorites"
-msgstr ""
+msgstr "我的最愛"
 
 #: modules/downloads/src/Application/Controllers/FileCommentsController.php:43
 #: modules/downloads/src/Application/Controllers/FileCommentsController.php:103
@@ -325,14 +325,14 @@ msgstr ""
 #: modules/downloads/templates/comments_review.phtml:64
 #: modules/downloads/templates/view.phtml:131
 msgid "Comments"
-msgstr ""
+msgstr "評論"
 
 #: modules/downloads/src/Application/Controllers/FileCommentsController.php:90
 #: modules/downloads/src/Application/Controllers/FileCommentsController.php:92
 #: modules/downloads/src/Application/Controllers/ViewFileController.php:108
 #: modules/downloads/src/Application/Controllers/ViewFileController.php:110
 msgid "The file is awaiting moderation"
-msgstr ""
+msgstr "檔案正在等待審核"
 
 #: modules/downloads/src/Application/Controllers/FilesModerationController.php:33
 #: modules/downloads/src/Application/Controllers/FilesModerationController.php:36
@@ -341,46 +341,46 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/FilesModerationController.php:64
 #: modules/downloads/src/Application/Controllers/FilesModerationController.php:73
 msgid "Files awaiting moderation"
-msgstr ""
+msgstr "等待審核的檔案"
 
 #: modules/downloads/src/Application/Controllers/FilesModerationController.php:62
 msgid "File accepted"
-msgstr ""
+msgstr "檔案已接受"
 
 #: modules/downloads/src/Application/Controllers/FilesModerationController.php:75
 msgid "All files accepted"
-msgstr ""
+msgstr "所有檔案已接受"
 
 #: modules/downloads/src/Application/Controllers/FilesUploadController.php:56
 msgid "Access forbidden"
-msgstr ""
+msgstr "禁止存取"
 
 #: modules/downloads/src/Application/Controllers/FilesUploadController.php:65
 #: modules/downloads/src/Application/Controllers/FilesUploadController.php:66
 #: modules/downloads/templates/index.phtml:131
 #: modules/downloads/templates/index.phtml:153
 msgid "Upload File"
-msgstr ""
+msgstr "上傳檔案"
 
 #: modules/downloads/src/Application/Controllers/FilesUploadController.php:129
 #: modules/downloads/src/Application/Controllers/FilesUploadController.php:234
 msgid "Upload file"
-msgstr ""
+msgstr "上傳檔案"
 
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:59
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:60
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:138
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:216
 msgid "File import"
-msgstr ""
+msgstr "匯入檔案"
 
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:121
 msgid "The file name length must not exceed 100 characters"
-msgstr ""
+msgstr "檔案名稱長度不得超過 100 個字元"
 
 #: modules/downloads/src/Application/Controllers/ImportFileController.php:125
 msgid "The file name contains invalid characters"
-msgstr ""
+msgstr "檔案名稱包含無效字元"
 
 #: modules/downloads/src/Application/Controllers/MoveFileController.php:51
 #: modules/downloads/src/Application/Controllers/MoveFileController.php:90
@@ -389,298 +389,298 @@ msgstr ""
 #: modules/downloads/src/Application/Controllers/MoveFileController.php:118
 #: modules/downloads/templates/view.phtml:147
 msgid "Move File"
-msgstr ""
+msgstr "移動檔案"
 
 #: modules/downloads/src/Application/Controllers/MoveFileController.php:108
 msgid "This is the current directory"
-msgstr ""
+msgstr "這是目前的目錄"
 
 #: modules/downloads/src/Application/Controllers/MoveFileController.php:120
 msgid "The file has been moved"
-msgstr ""
+msgstr "檔案已移動"
 
 #: modules/downloads/src/Application/Controllers/MoveFileController.php:122
 #: modules/downloads/templates/index.phtml:147
 #: modules/downloads/templates/scan_dir.phtml:57
 msgid "Update counters"
-msgstr ""
+msgstr "更新計數"
 
 #: modules/downloads/src/Application/Controllers/NewFilesController.php:50
 #: modules/downloads/src/Application/Controllers/NewFilesController.php:65
 #: modules/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/downloads/templates/index.phtml:40
 msgid "New Files"
-msgstr ""
+msgstr "新檔案"
 
 #: modules/downloads/src/Application/Controllers/ScanDirectoryController.php:43
 #: modules/downloads/src/Application/Controllers/ScanDirectoryController.php:46
 #: modules/downloads/src/Application/Controllers/ScanDirectoryController.php:47
 msgid "Update"
-msgstr ""
+msgstr "更新"
 
 #: modules/downloads/src/Application/Controllers/ScanDirectoryController.php:114
 #: modules/downloads/templates/index.phtml:146
 #: modules/downloads/templates/scan_dir.phtml:54
 msgid "Remove missing files"
-msgstr ""
+msgstr "移除遺失的檔案"
 
 #: modules/downloads/src/Application/Controllers/ScanDirectoryController.php:116
 msgid "Database successfully updated"
-msgstr ""
+msgstr "資料庫已成功更新"
 
 #: modules/downloads/src/Application/Controllers/ScanDirectoryController.php:276
 #: modules/downloads/templates/file_upload.phtml:50
 #: modules/downloads/templates/import.phtml:47
 msgid "Download"
-msgstr ""
+msgstr "下載"
 
 #: modules/downloads/src/Application/Controllers/SearchController.php:38
 #: modules/downloads/src/Application/Controllers/SearchController.php:54
 #: modules/downloads/templates/index.phtml:43
 #: modules/downloads/templates/search.phtml:37
 msgid "Search"
-msgstr ""
+msgstr "搜尋"
 
 #: modules/downloads/src/Application/Controllers/SearchController.php:46
 msgid "Invalid file name length. Allowed a minimum of 3 and a maximum of 64 characters."
-msgstr ""
+msgstr "檔案名稱長度無效，最少 3 個、最多 64 個字元。"
 
 #: modules/downloads/src/Application/Controllers/SearchController.php:87
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "%s 的搜尋結果"
 
 #: modules/downloads/src/Application/Controllers/TopFilesController.php:42
 #: modules/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
 msgid "Most Commented"
-msgstr ""
+msgstr "評論最多"
 
 #: modules/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:31
 msgid "Most Downloaded"
-msgstr ""
+msgstr "下載最多"
 
 #: modules/downloads/src/Application/Controllers/TopFilesController.php:44
 #: modules/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:26
 msgid "Popular Files"
-msgstr ""
+msgstr "熱門檔案"
 
 #: modules/downloads/src/Application/Controllers/TopUsersController.php:48
 #: modules/downloads/src/Application/Controllers/UserFilesController.php:79
 msgid "User Files"
-msgstr ""
+msgstr "使用者檔案"
 
 #: modules/downloads/src/Application/Controllers/TopUsersController.php:57
 #: modules/downloads/templates/index.phtml:45
 msgid "Top Users"
-msgstr ""
+msgstr "熱門使用者"
 
 #: modules/downloads/src/Application/Controllers/UserFilesController.php:51
 msgid "User does not exists"
-msgstr ""
+msgstr "使用者不存在"
 
 #: modules/downloads/src/Application/Exceptions/DownloadsErrorCode.php:25
 #: modules/downloads/templates/index.phtml:32
 #: modules/downloads/templates/scan_dir.phtml:24
 #: modules/downloads/templates/view.phtml:23
 msgid "Downloads are closed"
-msgstr ""
+msgstr "下載已關閉"
 
 #: modules/downloads/src/Application/Middlewares/DownloadsAdminMiddleware.php:27
 msgid "Not found"
-msgstr ""
+msgstr "找不到"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
-msgstr ""
+msgstr "聲道"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:39
 msgid "Sample rate"
-msgstr ""
+msgstr "取樣率"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:40
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:71
 msgid "Bitrate"
-msgstr ""
+msgstr "位元率"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:41
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:74
 msgid "Duration"
-msgstr ""
+msgstr "時長"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/downloads/templates/edit_file_form.phtml:54
 #: modules/downloads/templates/edit_file_form.phtml:55
 msgid "Artist"
-msgstr ""
+msgstr "演出者"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/downloads/templates/edit_file_form.phtml:59
 #: modules/downloads/templates/edit_file_form.phtml:60
 msgid "Title"
-msgstr ""
+msgstr "標題"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/downloads/templates/edit_file_form.phtml:64
 #: modules/downloads/templates/edit_file_form.phtml:65
 msgid "Album"
-msgstr ""
+msgstr "專輯"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/downloads/templates/edit_file_form.phtml:69
 #: modules/downloads/templates/edit_file_form.phtml:70
 msgid "Genre"
-msgstr ""
+msgstr "類型"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/downloads/templates/edit_file_form.phtml:74
 #: modules/downloads/templates/edit_file_form.phtml:75
 msgid "Year"
-msgstr ""
+msgstr "年份"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:65
 msgid "Codec"
-msgstr ""
+msgstr "編碼器"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:68
 msgid "Frame rate"
-msgstr ""
+msgstr "影格率"
 
 #: modules/downloads/src/Application/Services/FileMediaInfoService.php:77
 msgid "Resolution"
-msgstr ""
+msgstr "解析度"
 
 #: modules/downloads/src/Install/Installer.php:64
 msgid "Music"
-msgstr ""
+msgstr "音樂"
 
 #: modules/downloads/src/Install/Installer.php:65
 msgid "Demo royalty-free audio tracks"
-msgstr ""
+msgstr "免版稅的示範音軌"
 
 #: modules/downloads/src/Install/Installer.php:71
 msgid "Atmospheric instrumental track for videos and podcasts."
-msgstr ""
+msgstr "適合影片和 Podcast 的氛圍器樂曲。"
 
 #: modules/downloads/src/Install/Installer.php:79
 msgid "Energetic chiptune track, a great fit for game projects."
-msgstr ""
+msgstr "充滿活力的晶片音樂，非常適合遊戲專案。"
 
 #: modules/downloads/src/Install/Installer.php:87
 msgid "Calm background music for streams and videos."
-msgstr ""
+msgstr "適合直播和影片的平靜背景音樂。"
 
 #: modules/downloads/src/Install/Installer.php:97
 msgid "Video"
-msgstr ""
+msgstr "影片"
 
 #: modules/downloads/src/Install/Installer.php:98
 msgid "Demo video clips"
-msgstr ""
+msgstr "示範影片片段"
 
 #: modules/downloads/src/Install/Installer.php:103
 msgid "Hornbill in the jungle"
-msgstr ""
+msgstr "叢林中的犀鳥"
 
 #: modules/downloads/src/Install/Installer.php:104
 msgid "A short clip of a great hornbill against a tropical forest."
-msgstr ""
+msgstr "一段熱帶森林中雙角犀鳥的短片。"
 
 #: modules/downloads/src/Install/Installer.php:111
 msgid "Mountain under storm clouds"
-msgstr ""
+msgstr "暴風雲下的山"
 
 #: modules/downloads/src/Install/Installer.php:112
 msgid "A lone mountain on a green plain under heavy storm clouds."
-msgstr ""
+msgstr "綠色平原上一座孤山，籠罩在厚重的暴風雲下。"
 
 #: modules/downloads/src/Install/Installer.php:119
 msgid "Snowstorm in the mountains"
-msgstr ""
+msgstr "山中的暴風雪"
 
 #: modules/downloads/src/Install/Installer.php:120
 msgid "Snow-covered mountain slopes swept by a strong wind."
-msgstr ""
+msgstr "被強風吹拂的積雪山坡。"
 
 #: modules/downloads/src/Install/Installer.php:130
 msgid "Images"
-msgstr ""
+msgstr "圖片"
 
 #: modules/downloads/src/Install/Installer.php:131
 msgid "Demo photos"
-msgstr ""
+msgstr "示範照片"
 
 #: modules/downloads/src/Install/Installer.php:136
 msgid "Mountain lake"
-msgstr ""
+msgstr "高山湖泊"
 
 #: modules/downloads/src/Install/Installer.php:137
 msgid "A calm lake surrounded by mountains."
-msgstr ""
+msgstr "群山環繞的平靜湖泊。"
 
 #: modules/downloads/src/Install/Installer.php:144
 msgid "Grasshopper"
-msgstr ""
+msgstr "蚱蜢"
 
 #: modules/downloads/src/Install/Installer.php:145
 msgid "A macro photo of a grasshopper on a plant."
-msgstr ""
+msgstr "植物上蚱蜢的微距照片。"
 
 #: modules/downloads/src/Install/Installer.php:152
 msgid "Rooster"
-msgstr ""
+msgstr "公雞"
 
 #: modules/downloads/src/Install/Installer.php:153
 msgid "A bright rooster in close-up."
-msgstr ""
+msgstr "色彩鮮豔的公雞特寫。"
 
 #: modules/downloads/src/Install/Installer.php:160
 msgid "Green-veined white butterfly"
-msgstr ""
+msgstr "暗脈菜粉蝶"
 
 #: modules/downloads/src/Install/Installer.php:161
 msgid "A green-veined white butterfly on a flower."
-msgstr ""
+msgstr "花朵上的暗脈菜粉蝶。"
 
 #: modules/downloads/src/Install/Installer.php:168
 msgid "Bird chick"
-msgstr ""
+msgstr "雛鳥"
 
 #: modules/downloads/src/Install/Installer.php:169
 msgid "A tiny bird chick in the grass."
-msgstr ""
+msgstr "草地上的小雛鳥。"
 
 #: modules/downloads/src/Install/Installer.php:176
 msgid "Squirrel"
-msgstr ""
+msgstr "松鼠"
 
 #: modules/downloads/src/Install/Installer.php:177
 msgid "A red squirrel on a tree branch."
-msgstr ""
+msgstr "樹枝上的紅松鼠。"
 
 #: modules/downloads/src/Install/Installer.php:187
 msgid "Documents"
-msgstr ""
+msgstr "文件"
 
 #: modules/downloads/src/Install/Installer.php:188
 msgid "Demo documents and archives"
-msgstr ""
+msgstr "示範文件和壓縮檔"
 
 #: modules/downloads/src/Install/Installer.php:193
 msgid "Text document"
-msgstr ""
+msgstr "文字文件"
 
 #: modules/downloads/src/Install/Installer.php:194
 msgid "An example of a plain text file."
-msgstr ""
+msgstr "純文字檔案範例。"
 
 #: modules/downloads/src/Install/Installer.php:201
 msgid "File archive"
-msgstr ""
+msgstr "壓縮檔"
 
 #: modules/downloads/src/Install/Installer.php:202
 msgid "An example ZIP archive with nested files."
-msgstr ""
+msgstr "包含巢狀檔案的 ZIP 壓縮檔範例。"
 
 #: modules/downloads/templates/bookmarks.phtml:23
 #: modules/downloads/templates/index.phtml:117
@@ -688,7 +688,7 @@ msgstr ""
 #: modules/downloads/templates/top.phtml:29
 #: modules/downloads/templates/top_users.phtml:23
 msgid "List is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/downloads/templates/bookmarks.phtml:32
 #: modules/downloads/templates/files_moderation.phtml:40
@@ -697,7 +697,7 @@ msgstr ""
 #: modules/downloads/templates/new_files.phtml:31
 #: modules/downloads/templates/search.phtml:50
 msgid "Total"
-msgstr ""
+msgstr "總計"
 
 #: modules/downloads/templates/comments_review.phtml:22
 #: modules/downloads/templates/files_moderation.phtml:25
@@ -705,21 +705,21 @@ msgstr ""
 #: modules/downloads/templates/move_file.phtml:36
 #: modules/downloads/templates/new_files.phtml:22
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: modules/downloads/templates/comments_review.phtml:43
 msgid "Edited:"
-msgstr ""
+msgstr "編輯者："
 
 #: modules/downloads/templates/comments_review.phtml:44
 msgid "Edited"
-msgstr ""
+msgstr "已編輯"
 
 #: modules/downloads/templates/comments_review.phtml:95
 #: modules/downloads/templates/files_more.phtml:33
 #: modules/downloads/templates/index.phtml:73
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 
 #: modules/downloads/templates/comments_review.phtml:98
 #: modules/downloads/templates/delete_additional.phtml:29
@@ -730,13 +730,13 @@ msgstr ""
 #: modules/downloads/templates/folder_delete.phtml:30
 #: modules/downloads/templates/index.phtml:74
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: modules/downloads/templates/delete_additional.phtml:24
 #: modules/downloads/templates/delete_file.phtml:24
 #: modules/downloads/templates/folder_delete.phtml:26
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "確定要刪除嗎？"
 
 #: modules/downloads/templates/delete_additional.phtml:30
 #: modules/downloads/templates/delete_file.phtml:30
@@ -752,7 +752,7 @@ msgstr ""
 #: modules/downloads/templates/move_file.phtml:44
 #: modules/downloads/templates/move_file_confirm.phtml:27
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/downloads/templates/edit_additional_form.phtml:24
 #: modules/downloads/templates/edit_additional_form.phtml:25
@@ -765,7 +765,7 @@ msgstr ""
 #: modules/downloads/templates/import.phtml:45
 #: modules/downloads/templates/import.phtml:46
 msgid "Link to download file"
-msgstr ""
+msgstr "檔案下載連結"
 
 #: modules/downloads/templates/edit_additional_form.phtml:30
 #: modules/downloads/templates/edit_file_form.phtml:83
@@ -775,51 +775,51 @@ msgstr ""
 #: modules/downloads/templates/folder_form.phtml:54
 #: modules/downloads/templates/import.phtml:75
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/downloads/templates/edit_file_form.phtml:25
 #: modules/downloads/templates/edit_file_form.phtml:26
 msgid "Name for display"
-msgstr ""
+msgstr "顯示名稱"
 
 #: modules/downloads/templates/edit_file_form.phtml:38
 #: modules/downloads/templates/file_upload.phtml:64
 #: modules/downloads/templates/folder_form.phtml:38
 #: modules/downloads/templates/import.phtml:61
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: modules/downloads/templates/edit_file_form.phtml:50
 msgid "Edit MP3 Tags"
-msgstr ""
+msgstr "編輯 MP3 標籤"
 
 #: modules/downloads/templates/edit_screen.phtml:24
 msgid "Current screenshots"
-msgstr ""
+msgstr "目前的截圖"
 
 #: modules/downloads/templates/edit_screen.phtml:43
 msgid "Add screenshot"
-msgstr ""
+msgstr "新增截圖"
 
 #: modules/downloads/templates/edit_screen.phtml:48
 #: modules/downloads/templates/file_upload.phtml:26
 #: modules/downloads/templates/files_more.phtml:46
 msgid "Choose file"
-msgstr ""
+msgstr "選擇檔案"
 
 #: modules/downloads/templates/edit_screen.phtml:51
 #: modules/downloads/templates/file_upload.phtml:29
 #: modules/downloads/templates/files_more.phtml:49
 msgid "Max. Size"
-msgstr ""
+msgstr "大小上限"
 
 #: modules/downloads/templates/file_import_result.phtml:37
 msgid "Import more"
-msgstr ""
+msgstr "繼續匯入"
 
 #: modules/downloads/templates/file_row.phtml:31
 msgid "Accept"
-msgstr ""
+msgstr "接受"
 
 #: modules/downloads/templates/file_upload.phtml:34
 #: modules/downloads/templates/file_upload.phtml:35
@@ -828,30 +828,30 @@ msgstr ""
 #: modules/downloads/templates/import.phtml:31
 #: modules/downloads/templates/import.phtml:32
 msgid "Save as"
-msgstr ""
+msgstr "另存為"
 
 #: modules/downloads/templates/file_upload.phtml:37
 #: modules/downloads/templates/files_more.phtml:61
 #: modules/downloads/templates/import.phtml:34
 msgid "max. 100 characters"
-msgstr ""
+msgstr "最多 100 個字元"
 
 #: modules/downloads/templates/file_upload.phtml:41
 #: modules/downloads/templates/file_upload.phtml:42
 #: modules/downloads/templates/import.phtml:38
 #: modules/downloads/templates/import.phtml:39
 msgid "File Name"
-msgstr ""
+msgstr "檔案名稱"
 
 #: modules/downloads/templates/file_upload.phtml:44
 #: modules/downloads/templates/import.phtml:41
 msgid "max. 200 characters"
-msgstr ""
+msgstr "最多 200 個字元"
 
 #: modules/downloads/templates/file_upload.phtml:56
 #: modules/downloads/templates/import.phtml:53
 msgid "Choose screenshot"
-msgstr ""
+msgstr "選擇截圖"
 
 #: modules/downloads/templates/file_upload.phtml:74
 #: modules/downloads/templates/files_more.phtml:71
@@ -860,221 +860,221 @@ msgstr ""
 #: modules/downloads/templates/import.phtml:71
 #: modules/downloads/templates/index.phtml:63
 msgid "Allowed extensions"
-msgstr ""
+msgstr "允許的副檔名"
 
 #: modules/downloads/templates/file_upload_result.phtml:36
 msgid "If you pass moderation, it will be added to the Downloads"
-msgstr ""
+msgstr "通過審核後，將會新增至下載區"
 
 #: modules/downloads/templates/file_upload_result.phtml:45
 msgid "Upload more"
-msgstr ""
+msgstr "繼續上傳"
 
 #: modules/downloads/templates/files_moderation.phtml:35
 msgid "Accept all files"
-msgstr ""
+msgstr "接受所有檔案"
 
 #: modules/downloads/templates/files_more.phtml:23
 msgid "Current files"
-msgstr ""
+msgstr "目前的檔案"
 
 #: modules/downloads/templates/files_more.phtml:41
 #: modules/downloads/templates/index.phtml:128
 msgid "Add file"
-msgstr ""
+msgstr "新增檔案"
 
 #: modules/downloads/templates/files_more.phtml:53
 msgid "Or link to it"
-msgstr ""
+msgstr "或提供連結"
 
 #: modules/downloads/templates/files_more.phtml:54
 #: modules/downloads/templates/import.phtml:25
 #: modules/downloads/templates/import.phtml:26
 msgid "Link to file"
-msgstr ""
+msgstr "檔案連結"
 
 #: modules/downloads/templates/files_more.phtml:67
 msgid "Download the additional file"
-msgstr ""
+msgstr "下載附加檔案"
 
 #: modules/downloads/templates/folder_delete.phtml:23
 msgid "Folder"
-msgstr ""
+msgstr "資料夾"
 
 #: modules/downloads/templates/folder_form.phtml:26
 #: modules/downloads/templates/folder_form.phtml:27
 msgid "Folder name"
-msgstr ""
+msgstr "資料夾名稱"
 
 #: modules/downloads/templates/folder_form.phtml:29
 msgid "Only latin characters and numbers"
-msgstr ""
+msgstr "僅限拉丁字母和數字"
 
 #: modules/downloads/templates/folder_form.phtml:33
 #: modules/downloads/templates/folder_form.phtml:34
 msgid "Title to display"
-msgstr ""
+msgstr "顯示標題"
 
 #: modules/downloads/templates/folder_form.phtml:44
 msgid "Allow users to upload files"
-msgstr ""
+msgstr "允許使用者上傳檔案"
 
 #: modules/downloads/templates/index.phtml:44
 msgid "Top Files"
-msgstr ""
+msgstr "熱門檔案"
 
 #: modules/downloads/templates/index.phtml:70
 msgid "Up"
-msgstr ""
+msgstr "上移"
 
 #: modules/downloads/templates/index.phtml:71
 msgid "Down"
-msgstr ""
+msgstr "下移"
 
 #: modules/downloads/templates/index.phtml:81
 msgid "List of files"
-msgstr ""
+msgstr "檔案列表"
 
 #: modules/downloads/templates/index.phtml:86
 msgid "Sorting"
-msgstr ""
+msgstr "排序方式"
 
 #: modules/downloads/templates/index.phtml:88
 msgid "by time"
-msgstr ""
+msgstr "依時間"
 
 #: modules/downloads/templates/index.phtml:89
 msgid "by name"
-msgstr ""
+msgstr "依名稱"
 
 #: modules/downloads/templates/index.phtml:93
 msgid "descending"
-msgstr ""
+msgstr "遞減"
 
 #: modules/downloads/templates/index.phtml:94
 msgid "ascending"
-msgstr ""
+msgstr "遞增"
 
 #: modules/downloads/templates/index.phtml:96
 msgid "Sort"
-msgstr ""
+msgstr "排序"
 
 #: modules/downloads/templates/index.phtml:132
 msgid "Import File"
-msgstr ""
+msgstr "匯入檔案"
 
 #: modules/downloads/templates/index.phtml:138
 msgid "Section actions"
-msgstr ""
+msgstr "版區操作"
 
 #: modules/downloads/templates/index.phtml:142
 msgid "Update Files"
-msgstr ""
+msgstr "更新檔案"
 
 #: modules/downloads/templates/index.phtml:144
 msgid "Change Folder"
-msgstr ""
+msgstr "變更資料夾"
 
 #: modules/downloads/templates/move_file.phtml:22
 msgid "Select a section to move"
-msgstr ""
+msgstr "選擇要移至的版區"
 
 #: modules/downloads/templates/move_file.phtml:29
 msgid "Move file to this section"
-msgstr ""
+msgstr "將檔案移至此版區"
 
 #: modules/downloads/templates/move_file.phtml:40
 msgid "Move file here"
-msgstr ""
+msgstr "將檔案移至此處"
 
 #: modules/downloads/templates/move_file_confirm.phtml:23
 msgid "Are you sure you want to move the file?"
-msgstr ""
+msgstr "確定要移動此檔案嗎？"
 
 #: modules/downloads/templates/move_file_confirm.phtml:26
 msgid "Move file"
-msgstr ""
+msgstr "移動檔案"
 
 #: modules/downloads/templates/scan_dir.phtml:31
 msgid "Current folder"
-msgstr ""
+msgstr "目前的資料夾"
 
 #: modules/downloads/templates/scan_dir.phtml:34
 msgid "Current folder and all subfolders"
-msgstr ""
+msgstr "目前的資料夾及所有子資料夾"
 
 #: modules/downloads/templates/scan_dir.phtml:38
 #: modules/downloads/templates/scan_dir.phtml:59
 msgid "Entire Downloads"
-msgstr ""
+msgstr "整個下載區"
 
 #: modules/downloads/templates/scan_dir.phtml:45
 msgid "Added"
-msgstr ""
+msgstr "新增時間"
 
 #: modules/downloads/templates/scan_dir.phtml:46
 msgid "Categories"
-msgstr ""
+msgstr "分類"
 
 #: modules/downloads/templates/scan_dir.phtml:47
 msgid "Files"
-msgstr ""
+msgstr "檔案"
 
 #: modules/downloads/templates/scan_dir.phtml:48
 #: modules/downloads/templates/view.phtml:145
 msgid "Additional Files"
-msgstr ""
+msgstr "附加檔案"
 
 #: modules/downloads/templates/search.phtml:27
 #: modules/downloads/templates/search.phtml:28
 msgid "Search query"
-msgstr ""
+msgstr "搜尋關鍵字"
 
 #: modules/downloads/templates/search.phtml:34
 msgid "Search in description"
-msgstr ""
+msgstr "在描述中搜尋"
 
 #: modules/downloads/templates/search.phtml:60
 msgid "Search by file Name and is case insensitive.<br>The length of the request: 2 min. 64 max."
-msgstr ""
+msgstr "依檔案名稱搜尋，不區分大小寫。<br>查詢長度：最少 2 個，最多 64 個字元。"
 
 #: modules/downloads/templates/search.phtml:66
 msgid "New Search"
-msgstr ""
+msgstr "重新搜尋"
 
 #: modules/downloads/templates/view.phtml:31
 msgid "Vote accepted"
-msgstr ""
+msgstr "投票已接受"
 
 #: modules/downloads/templates/view.phtml:43
 msgid "Screenshot:"
-msgstr ""
+msgstr "截圖："
 
 #: modules/downloads/templates/view.phtml:88
 msgid "File name:"
-msgstr ""
+msgstr "檔案名稱："
 
 #: modules/downloads/templates/view.phtml:89
 msgid "Uploaded by:"
-msgstr ""
+msgstr "上傳者："
 
 #: modules/downloads/templates/view.phtml:90
 msgid "Downloads:"
-msgstr ""
+msgstr "下載次數："
 
 #: modules/downloads/templates/view.phtml:91
 msgid "Rating:"
-msgstr ""
+msgstr "評分："
 
 #: modules/downloads/templates/view.phtml:139
 msgid "Actions"
-msgstr ""
+msgstr "操作"
 
 #: modules/downloads/templates/view.phtml:156
 msgid "Remove from Favorites"
-msgstr ""
+msgstr "從我的最愛移除"
 
 #: modules/downloads/templates/view.phtml:158
 msgid "Add to Favorites"
-msgstr ""
+msgstr "加入我的最愛"
 

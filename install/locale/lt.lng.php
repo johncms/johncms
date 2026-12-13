@@ -16,6 +16,9 @@
       'No' => 'Ne',
       'PHP extension PDO must be installed' => 'PDO turi buti irasyta',
       'Imagick or GD extension' => 'Imagick arba GD',
+      'Continue' => 'Tęsti',
+      'E-mail' => 'El. paštas',
+      'ATTENTION!' => 'DĖMESIO!',
     ),
   ),
 );

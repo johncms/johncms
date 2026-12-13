@@ -9,6 +9,7 @@
       'All messages older than 1 day were deleted' => '1 күннен асқан барлық хабарлар жойылады',
       'Full clearing is finished' => 'Толық тазалау аяқталды',
       'Delete message' => 'Хабарламаны жою',
+      'Wrong data' => 'Мәліметтер дұрыс емес',
       'Edit message' => 'Хабарларды өзгерту',
       'Guestbook' => 'Қонақ кітәпшасы',
       'Admin Club' => 'Админ Чат',

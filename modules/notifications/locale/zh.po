@@ -5,87 +5,87 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/notifications/locale/notifications.pot\n"
+"X-Crowdin-File: /9.x/modules/notifications/locale/notifications.pot\n"
 "X-Crowdin-File-ID: 502\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:41\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/notifications/src/Application/Controllers/ClearController.php:22
 msgid "Notifications are cleared!"
-msgstr ""
+msgstr "通知已清除！"
 
 #: modules/notifications/src/Application/Controllers/IndexController.php:30
 #: modules/notifications/src/Application/Controllers/IndexController.php:41
 #: modules/notifications/src/Application/Controllers/IndexController.php:44
 #: modules/notifications/src/Application/Controllers/SettingsController.php:31
 msgid "Notifications"
-msgstr ""
+msgstr "通知"
 
 #: modules/notifications/src/Application/Controllers/SettingsController.php:29
 #: modules/notifications/templates/index.phtml:72
 msgid "Settings"
-msgstr ""
+msgstr "設定"
 
 #: modules/notifications/src/Application/Controllers/SettingsController.php:37
 msgid "Settings saved!"
-msgstr ""
+msgstr "設定已儲存！"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:49
 msgid "Users on registration"
-msgstr ""
+msgstr "等待註冊審核的使用者"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:57
 msgid "Articles on moderation"
-msgstr ""
+msgstr "待審核的文章"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:65
 msgid "Downloads on moderation"
-msgstr ""
+msgstr "待審核的下載"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:75
 msgid "Ban"
-msgstr ""
+msgstr "封鎖"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:84
 msgid "New forum posts"
-msgstr ""
+msgstr "論壇新文章"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:93
 msgid "Mail"
-msgstr ""
+msgstr "郵件"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:102
 msgid "Guestbook"
-msgstr ""
+msgstr "留言板"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:111
 msgid "Comments"
-msgstr ""
+msgstr "評論"
 
 #: modules/notifications/templates/index.phtml:20
 msgid "All notifications have already been read"
-msgstr ""
+msgstr "所有通知都已讀取"
 
 #: modules/notifications/templates/index.phtml:60
 msgid "Total"
-msgstr ""
+msgstr "總計"
 
 #: modules/notifications/templates/index.phtml:67
 msgid "Clear notifications"
-msgstr ""
+msgstr "清除通知"
 
 #: modules/notifications/templates/settings.phtml:31
 msgid "Display the number of unread messages in the forum"
-msgstr ""
+msgstr "顯示論壇中的未讀訊息數"
 
 #: modules/notifications/templates/settings.phtml:35
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/notifications/templates/settings.phtml:36
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 

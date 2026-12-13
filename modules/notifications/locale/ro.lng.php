@@ -13,6 +13,7 @@
       'Articles on moderation' => 'Fisiere cu moderare',
       'Downloads on moderation' => 'Descărcări la moderare',
       'New forum posts' => 'Postări noi pe forum',
+      'Mail' => 'Mesagerie',
       'Comments' => 'Comentarii',
       'All notifications have already been read' => 'Toate notificările au fost deja citite',
       'Total' => 'Toatal',

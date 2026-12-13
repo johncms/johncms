@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ar\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/install/locale/install.pot\n"
+"X-Crowdin-File: /9.x/install/locale/install.pot\n"
 "X-Crowdin-File-ID: 506\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-07-12 12:41\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: install/index.php:66
 #: install/steps/step_1.php:24
@@ -47,7 +47,7 @@ msgstr ""
 #: install/steps/step_2.php:30
 #, php-format
 msgid "The PHP version must be at least %s"
-msgstr ""
+msgstr "يجب أن يكون إصدار PHP %s على الأقل"
 
 #: install/steps/step_2.php:34
 #: install/steps/step_2.php:40
@@ -55,7 +55,7 @@ msgstr ""
 #: install/steps/step_2.php:52
 #: install/steps/step_2.php:58
 msgid "Yes"
-msgstr ""
+msgstr "نعم"
 
 #: install/steps/step_2.php:34
 #: install/steps/step_2.php:40
@@ -63,7 +63,7 @@ msgstr ""
 #: install/steps/step_2.php:52
 #: install/steps/step_2.php:58
 msgid "No"
-msgstr ""
+msgstr "لا"
 
 #: install/steps/step_2.php:36
 msgid "PHP extension PDO must be installed"
@@ -165,7 +165,7 @@ msgstr ""
 #: install/templates/step_3.phtml:92
 #: install/templates/step_4.phtml:81
 msgid "Continue"
-msgstr ""
+msgstr "متابعه"
 
 #: install/templates/step_2.phtml:3
 msgid "Checking extensions"
@@ -228,7 +228,7 @@ msgstr ""
 #: install/templates/step_4.phtml:32
 #: install/templates/step_4.phtml:39
 msgid "E-mail"
-msgstr ""
+msgstr "البريد الإلكتروني"
 
 #: install/templates/step_4.phtml:46
 msgid "Administrator data"
@@ -263,7 +263,7 @@ msgstr ""
 
 #: install/templates/step_5.phtml:7
 msgid "ATTENTION!"
-msgstr ""
+msgstr "تنبيه!"
 
 #: install/templates/step_5.phtml:8
 msgid "Now you need to delete the folder <b>/install/</b>"

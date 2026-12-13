@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ar\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/online/locale/online.pot\n"
+"X-Crowdin-File: /9.x/modules/online/locale/online.pot\n"
 "X-Crowdin-File-ID: 496\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-07-12 12:40\n"
+"PO-Revision-Date: 2026-12-13 13:57\n"
 
 #: modules/online/src/Application/Controllers/GuestController.php:36
 #: modules/online/src/Application/FiltersBuilder.php:23
@@ -50,7 +50,7 @@ msgstr "الاعضاء"
 
 #: modules/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
 msgid "Access denied"
-msgstr ""
+msgstr "الوصول مرفوض"
 
 #: modules/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:34
 msgid "Guest"

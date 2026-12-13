@@ -5,13 +5,13 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ro\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/help/locale/help.pot\n"
+"X-Crowdin-File: /9.x/modules/help/locale/help.pot\n"
 "X-Crowdin-File-ID: 486\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Romanian\n"
 "Language: ro_RO\n"
-"PO-Revision-Date: 2026-07-12 12:37\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: modules/help/src/Application/Controllers/AdminSmiliesController.php:43
 #: modules/help/src/Application/Controllers/AdminSmiliesController.php:49
@@ -56,12 +56,12 @@ msgstr "Avatare"
 #: modules/help/src/Application/Controllers/SetAvatarController.php:51
 #: modules/help/src/Application/Controllers/UserSmiliesController.php:43
 msgid "Wrong data"
-msgstr ""
+msgstr "Date gresite"
 
 #: modules/help/src/Application/Controllers/AvatarListController.php:42
 #: modules/help/src/Application/Controllers/UserSmiliesController.php:45
 msgid "The directory does not exist"
-msgstr ""
+msgstr "Directorul nu exista"
 
 #: modules/help/src/Application/Controllers/AvatarListController.php:44
 #: modules/help/src/Application/Controllers/MySmiliesController.php:47
@@ -89,13 +89,13 @@ msgstr "Reguli in forum"
 #: modules/help/src/Application/Controllers/SetAvatarController.php:38
 #: modules/help/src/Application/Controllers/SetMySmiliesController.php:38
 msgid "Access denied"
-msgstr ""
+msgstr "Acess interzis"
 
 #: modules/help/src/Application/Controllers/MySmiliesController.php:45
 #: modules/help/src/Application/Controllers/SetAvatarController.php:40
 #: modules/help/src/Application/Controllers/SetMySmiliesController.php:40
 msgid "You are not logged in"
-msgstr ""
+msgstr "Nu ești autentificat"
 
 #: modules/help/src/Application/Controllers/MySmiliesController.php:51
 #: modules/help/src/Application/Controllers/SmiliesCatalogController.php:52
@@ -105,7 +105,7 @@ msgstr "Emoticoanele mele"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:53
 msgid "File does not exist"
-msgstr ""
+msgstr "Fisierul nu exista"
 
 #: modules/help/src/Application/Controllers/SetAvatarController.php:59
 msgid "Set to Profile"

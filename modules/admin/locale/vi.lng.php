@@ -214,6 +214,8 @@ Nếu bạn nhấp vào &quot;Xem&quot; và XHTML đã xảy ra lỗi, sau đó 
       'Status:' => 'Trạng thái:',
       'Disabled' => 'Đã tắt',
       'Display mode:' => 'Chế độ hiển thị:',
+      'Yes' => 'Có',
+      'No' => 'Không',
       'Disable' => 'Vô hiệu hóa',
       'Enable' => 'Kích hoạt',
       'Parent section:' => 'Chủ đề cha:',
@@ -358,6 +360,7 @@ Nếu bạn nhấp vào &quot;Xem&quot; và XHTML đã xảy ra lỗi, sau đó 
       'Delete user:' => 'Xoá người dùng:',
       'Are you sure that you want to delete this user?' => 'Bạn có chắc chắn rằng bạn muốn xóa người dùng này?',
       'All threads and posts created by the user go in the hidden state' => 'Chủ đề và bài viết được tạo ra bởi những người đi trong nước',
+      'Contacts' => 'Danh bạ',
     ),
   ),
 );

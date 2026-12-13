@@ -11,6 +11,7 @@
       'Who is online?' => 'المتواجدون الآن؟',
       'IP Activity' => 'نشاط IP',
       'Users' => 'الاعضاء',
+      'Access denied' => 'الوصول مرفوض',
       'Guest' => 'ضيف',
       'List is empty' => 'القائمة فارغة',
       'Total' => 'مجموع',

@@ -5,59 +5,59 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/system/locale/system.pot\n"
+"X-Crowdin-File: /9.x/system/locale/system.pot\n"
 "X-Crowdin-File-ID: 504\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:34\n"
+"PO-Revision-Date: 2026-12-13 13:58\n"
 
 #: config/notifications.global.php:20
 #: config/places.global.php:17
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:55
 #: modules/homepage/templates/index.phtml:68
 msgid "Forum"
-msgstr ""
+msgstr "論壇"
 
 #: config/notifications.global.php:23
 msgid "New reply on the forum"
-msgstr ""
+msgstr "論壇有新回覆"
 
 #: config/notifications.global.php:32
 #, php-format
 msgid "<a href=\"%s\">User <b>%s</b> responded to your message in the topic %s</a>"
-msgstr ""
+msgstr "<a href=\"%s\">使用者 <b>%s</b> 在主題 %s 中回覆了您的訊息</a>"
 
 #: config/notifications.global.php:39
 msgid "Karma"
-msgstr ""
+msgstr "聲望"
 
 #: config/notifications.global.php:42
 msgid "New vote in karma"
-msgstr ""
+msgstr "聲望有新投票"
 
 #: config/notifications.global.php:43
 msgid "User <b>#user_name#</b> voted in <a href=\"#karma_url#\">your karma</a>."
-msgstr ""
+msgstr "使用者 <b>#user_name#</b> 對<a href=\"#karma_url#\">您的聲望</a>投了票。"
 
 #: config/places.global.php:12
 msgid "On the Homepage"
-msgstr ""
+msgstr "在首頁"
 
 #: config/places.global.php:13
 msgid "Watching the photo album"
-msgstr ""
+msgstr "正在瀏覽相簿"
 
 #: config/places.global.php:14
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:106
 #: modules/homepage/templates/index.phtml:128
 msgid "Users"
-msgstr ""
+msgstr "使用者"
 
 #: config/places.global.php:15
 msgid "Users List"
-msgstr ""
+msgstr "使用者列表"
 
 #: config/places.global.php:16
 #: system/src/Comments.php:181
@@ -69,24 +69,24 @@ msgstr ""
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:81
 #: modules/homepage/templates/index.phtml:98
 msgid "Downloads"
-msgstr ""
+msgstr "下載"
 
 #: config/places.global.php:18
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:102
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:68
 #: modules/homepage/templates/index.phtml:83
 msgid "Guestbook"
-msgstr ""
+msgstr "留言板"
 
 #: config/places.global.php:19
 msgid "Reading the FAQ"
-msgstr ""
+msgstr "正在閱讀常見問題"
 
 #: config/places.global.php:20
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:94
 #: modules/homepage/templates/index.phtml:113
 msgid "Library"
-msgstr ""
+msgstr "圖書館"
 
 #: config/places.global.php:21
 #: modules/login/src/Application/Controllers/LoginController.php:28
@@ -99,134 +99,134 @@ msgstr ""
 #: modules/login/templates/login.phtml:38
 #: themes/default/templates/system/app/sidebar-user-menu.phtml:71
 msgid "Login"
-msgstr ""
+msgstr "登入"
 
 #: config/places.global.php:22
 msgid "Personal correspondence"
-msgstr ""
+msgstr "私人對話"
 
 #: config/places.global.php:23
 msgid "Reading the news"
-msgstr ""
+msgstr "正在閱讀新聞"
 
 #: config/places.global.php:24
 msgid "Profile"
-msgstr ""
+msgstr "個人檔案"
 
 #: config/places.global.php:25
 msgid "Redirect on external link to another site"
-msgstr ""
+msgstr "透過外部連結前往其他網站"
 
 #: config/places.global.php:26
 msgid "Registered on the site"
-msgstr ""
+msgstr "已在網站註冊"
 
 #: config/places.global.php:27
 msgid "List of users"
-msgstr ""
+msgstr "使用者列表"
 
 #: config/places.global.php:28
 #: config/places.global.php:29
 #: config/places.global.php:30
 #: config/places.global.php:31
 msgid "Who is online?"
-msgstr ""
+msgstr "誰在線上？"
 
 #: modules/language/templates/index.phtml:10
 msgid "Select language"
-msgstr ""
+msgstr "選擇語言"
 
 #: modules/language/templates/index.phtml:28
 msgid "Apply"
-msgstr ""
+msgstr "套用"
 
 #: modules/login/src/Application/Controllers/LoginController.php:36
 msgid "You have not entered login"
-msgstr ""
+msgstr "您尚未輸入帳號"
 
 #: modules/login/src/Application/Controllers/LoginController.php:40
 msgid "You have not entered password"
-msgstr ""
+msgstr "您尚未輸入密碼"
 
 #: modules/login/src/Application/Controllers/LogoutController.php:43
 #: themes/default/templates/system/app/sidebar-user-menu.phtml:53
 msgid "Personal"
-msgstr ""
+msgstr "個人"
 
 #: modules/login/src/Application/Controllers/LogoutController.php:44
 #: modules/login/templates/logout.phtml:4
 #: modules/login/templates/logout.phtml:5
 #: modules/login/templates/logout.phtml:11
 msgid "Logout"
-msgstr ""
+msgstr "登出"
 
 #: modules/login/src/Application/UseCases/PerformLoginUseCase.php:21
 #: modules/login/src/Application/UseCases/PerformLoginUseCase.php:48
 msgid "Authorization failed"
-msgstr ""
+msgstr "授權失敗"
 
 #: modules/login/src/Application/UseCases/PerformLoginUseCase.php:37
 #: system/src/Validator/messages.php:17
 msgid "The security code is not correct"
-msgstr ""
+msgstr "安全碼不正確"
 
 #: modules/login/templates/captcha.phtml:10
 #: modules/login/templates/captcha.phtml:19
 msgid "Verification code"
-msgstr ""
+msgstr "驗證碼"
 
 #: modules/login/templates/captcha.phtml:12
 msgid "Enter verification code"
-msgstr ""
+msgstr "請輸入驗證碼"
 
 #: modules/login/templates/captcha.phtml:24
 msgid "Continue"
-msgstr ""
+msgstr "繼續"
 
 #: modules/login/templates/confirm.phtml:20
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "您尚未確認電子郵件地址。請查看您的電子郵件並依照其中的指示操作。"
 
 #: modules/login/templates/confirm.phtml:28
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
-msgstr ""
+msgstr "抱歉，您的註冊申請尚未審核，請耐心等候。"
 
 #: modules/login/templates/login.phtml:10
 msgid "Authorization"
-msgstr ""
+msgstr "授權"
 
 #: modules/login/templates/login.phtml:15
 #: modules/login/templates/login.phtml:23
 msgid "Username"
-msgstr ""
+msgstr "使用者名稱"
 
 #: modules/login/templates/login.phtml:27
 #: modules/login/templates/login.phtml:35
 msgid "Password"
-msgstr ""
+msgstr "密碼"
 
 #: modules/login/templates/login.phtml:39
 msgid "Forgot password?"
-msgstr ""
+msgstr "忘記密碼？"
 
 #: modules/login/templates/login.phtml:41
 #: themes/default/templates/system/app/sidebar-user-menu.phtml:79
 msgid "Registration"
-msgstr ""
+msgstr "註冊"
 
 #: modules/login/templates/logout.phtml:9
 msgid "Are you sure you want to leave the site?"
-msgstr ""
+msgstr "確定要登出網站嗎？"
 
 #: modules/login/templates/logout.phtml:12
 #: modules/notifications/templates/settings.phtml:36
 #: themes/default/templates/system/pages/comments_delete.phtml:26
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/notifications/src/Application/Controllers/ClearController.php:22
 msgid "Notifications are cleared!"
-msgstr ""
+msgstr "通知已清除！"
 
 #: modules/notifications/src/Application/Controllers/IndexController.php:30
 #: modules/notifications/src/Application/Controllers/IndexController.php:41
@@ -234,93 +234,93 @@ msgstr ""
 #: modules/notifications/src/Application/Controllers/SettingsController.php:31
 #: themes/default/templates/system/app/sidebar-user-menu.phtml:41
 msgid "Notifications"
-msgstr ""
+msgstr "通知"
 
 #: modules/notifications/src/Application/Controllers/SettingsController.php:29
 #: modules/notifications/templates/index.phtml:72
 msgid "Settings"
-msgstr ""
+msgstr "設定"
 
 #: modules/notifications/src/Application/Controllers/SettingsController.php:37
 msgid "Settings saved!"
-msgstr ""
+msgstr "設定已儲存！"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:49
 msgid "Users on registration"
-msgstr ""
+msgstr "等待註冊審核的使用者"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:57
 msgid "Articles on moderation"
-msgstr ""
+msgstr "待審核的文章"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:65
 msgid "Downloads on moderation"
-msgstr ""
+msgstr "待審核的下載"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:75
 msgid "Ban"
-msgstr ""
+msgstr "封鎖"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:84
 msgid "New forum posts"
-msgstr ""
+msgstr "論壇新文章"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:93
 msgid "Mail"
-msgstr ""
+msgstr "郵件"
 
 #: modules/notifications/src/Application/UseCases/GetNotificationListUseCase.php:111
 msgid "Comments"
-msgstr ""
+msgstr "評論"
 
 #: modules/notifications/templates/index.phtml:20
 msgid "All notifications have already been read"
-msgstr ""
+msgstr "所有通知都已讀取"
 
 #: modules/notifications/templates/index.phtml:60
 msgid "Total"
-msgstr ""
+msgstr "總計"
 
 #: modules/notifications/templates/index.phtml:67
 msgid "Clear notifications"
-msgstr ""
+msgstr "清除通知"
 
 #: modules/notifications/templates/settings.phtml:31
 msgid "Display the number of unread messages in the forum"
-msgstr ""
+msgstr "顯示論壇中的未讀訊息數"
 
 #: modules/notifications/templates/settings.phtml:35
 msgid "Save"
-msgstr ""
+msgstr "儲存"
 
 #: modules/redirect/src/Application/Controllers/RedirectController.php:67
 msgid "Redirect to an external link"
-msgstr ""
+msgstr "重新導向至外部連結"
 
 #: modules/redirect/templates/index.phtml:27
 msgid "External Link"
-msgstr ""
+msgstr "外部連結"
 
 #: modules/redirect/templates/index.phtml:28
 msgid "ATTENTION!"
-msgstr ""
+msgstr "注意！"
 
 #: modules/redirect/templates/index.phtml:30
 msgid "You are going to leave our site and go to an external link"
-msgstr ""
+msgstr "您即將離開本站並前往外部連結"
 
 #: modules/redirect/templates/index.phtml:34
 msgid "Administration of our site is not responsible for the content of external sites"
-msgstr ""
+msgstr "本站管理團隊不對外部網站的內容負責"
 
 #: modules/redirect/templates/index.phtml:36
 #, php-format
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr ""
+msgstr "建議不要在第三方網站上輸入與 %s 相關的資料（帳號、密碼）"
 
 #: modules/redirect/templates/index.phtml:40
 msgid "Go to Link"
-msgstr ""
+msgstr "前往連結"
 
 #: modules/redirect/templates/index.phtml:44
 #: system/src/Comments.php:185
@@ -334,37 +334,37 @@ msgstr ""
 #: themes/default/templates/system/pages/comments_list.phtml:156
 #: themes/default/templates/system/pages/result.phtml:33
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: system/helpers.php:100
 msgid "You are looking for something that doesn't exist or may have moved"
-msgstr ""
+msgstr "您要找的內容不存在或已被移動"
 
 #: system/src-legacy/Bbcode.php:158
 msgid "Added"
-msgstr ""
+msgstr "新增時間"
 
 #: system/src-legacy/Tools.php:174
 msgid "ERROR"
-msgstr ""
+msgstr "錯誤"
 
 #: system/src-legacy/Tools.php:213
 msgid "Somewhere on the site"
-msgstr ""
+msgstr "在網站某處"
 
 #: system/src-legacy/Tools.php:410
 msgid "Day"
 msgid_plural "Days"
-msgstr[0] ""
+msgstr[0] "天"
 
 #: system/src/Checker/SystemChecker.php:29
 msgid "PHP version"
-msgstr ""
+msgstr "PHP 版本"
 
 #: system/src/Checker/SystemChecker.php:34
 #, php-format
 msgid "The PHP version must be at least %s"
-msgstr ""
+msgstr "PHP 版本必須至少為 %s"
 
 #: system/src/Checker/SystemChecker.php:39
 #: system/src/Checker/SystemChecker.php:47
@@ -375,7 +375,7 @@ msgstr ""
 #: system/src/Checker/SystemChecker.php:96
 #: system/src/Checker/SystemChecker.php:122
 msgid "Yes"
-msgstr ""
+msgstr "是"
 
 #: system/src/Checker/SystemChecker.php:39
 #: system/src/Checker/SystemChecker.php:47
@@ -386,100 +386,101 @@ msgstr ""
 #: system/src/Checker/SystemChecker.php:96
 #: system/src/Checker/SystemChecker.php:122
 msgid "No"
-msgstr ""
+msgstr "否"
 
 #: system/src/Checker/SystemChecker.php:42
 msgid "PHP extension PDO must be installed"
-msgstr ""
+msgstr "必須安裝 PHP 擴充功能 PDO"
 
 #: system/src/Checker/SystemChecker.php:45
 msgid "Imagick or GD extension"
-msgstr ""
+msgstr "Imagick 或 GD 擴充功能"
 
 #: system/src/Checker/SystemChecker.php:50
 msgid "You must install the php extension Imagick or GD"
-msgstr ""
+msgstr "必須安裝 PHP 擴充功能 Imagick 或 GD"
 
 #: system/src/Checker/SystemChecker.php:53
 msgid "zlib extension"
-msgstr ""
+msgstr "zlib 擴充功能"
 
 #: system/src/Checker/SystemChecker.php:58
 msgid "PHP extension zlib must be installed"
-msgstr ""
+msgstr "必須安裝 PHP 擴充功能 zlib"
 
 #: system/src/Checker/SystemChecker.php:61
 msgid "mbstring extension"
-msgstr ""
+msgstr "mbstring 擴充功能"
 
 #: system/src/Checker/SystemChecker.php:66
 msgid "PHP extension mbstring must be installed"
-msgstr ""
+msgstr "必須安裝 PHP 擴充功能 mbstring"
 
 #: system/src/Checker/SystemChecker.php:69
 msgid "fileinfo extension"
-msgstr ""
+msgstr "fileinfo 擴充功能"
 
 #: system/src/Checker/SystemChecker.php:74
 msgid "PHP extension fileinfo must be installed"
-msgstr ""
+msgstr "必須安裝 PHP 擴充功能 fileinfo"
 
 #: system/src/Checker/SystemChecker.php:86
 msgid "opcache extension"
-msgstr ""
+msgstr "opcache 擴充功能"
 
 #: system/src/Checker/SystemChecker.php:91
 msgid "It is recommended to install the php opcache extension for better performance."
-msgstr ""
+msgstr "建議安裝 PHP 擴充功能 opcache 以提升效能。"
 
 #: system/src/Checker/SystemChecker.php:99
 msgid "It is recommended to enable the php opcache extension to improve performance."
-msgstr ""
+msgstr "建議啟用 PHP 擴充功能 opcache 以提升效能。"
 
 #: system/src/Checker/SystemChecker.php:112
 msgid "Version of the database server"
-msgstr ""
+msgstr "資料庫伺服器版本"
 
 #: system/src/Checker/SystemChecker.php:117
 #, php-format
 msgid "The system requires a MySQL server version %s or higher or MariaDB %s or higher."
-msgstr ""
+msgstr "系統需要 MySQL %s 以上版本或 MariaDB %s 以上版本的伺服器。"
 
 #: system/src/Checker/SystemChecker.php:120
 msgid "mysqlnd test"
-msgstr ""
+msgstr "mysqlnd 測試"
 
 #: system/src/Checker/SystemChecker.php:125
 msgid "We use strict data type checks when developing the system. The CMS will not work correctly if the driver for working with the database returns incorrect data types.\n"
 "PHP should work with the default driver: <a href=\"https://www.php.net/manual/en/intro.mysqlnd.php\" target=\"_blank\">MySQL Native Driver (mysqlnd)</a>."
-msgstr ""
+msgstr "開發系統時我們使用嚴格的資料型別檢查。如果資料庫驅動程式回傳錯誤的資料型別，CMS 將無法正常運作。\n"
+"PHP 應使用預設驅動程式：<a href=\"https://www.php.net/manual/en/intro.mysqlnd.php\" target=\"_blank\">MySQL Native Driver (mysqlnd)</a>。"
 
 #: system/src/Comments.php:170
 #: system/src/Comments.php:239
 #: system/src/Comments.php:240
 #: themes/default/templates/system/pages/comments_list.phtml:124
 msgid "Reply"
-msgstr ""
+msgstr "回覆"
 
 #: system/src/Comments.php:183
 msgid "Administrator already replied to this message"
-msgstr ""
+msgstr "管理員已回覆此訊息"
 
 #: system/src/Comments.php:252
 #: system/src/Comments.php:351
 msgid "Wrong data"
-msgstr ""
+msgstr "資料錯誤"
 
 #: system/src/Comments.php:264
 #: system/src/Comments.php:338
 #: system/src/Comments.php:339
 #: themes/default/templates/system/pages/comments_list.phtml:136
 msgid "Edit"
-msgstr ""
+msgstr "編輯"
 
 #: system/src/Comments.php:278
 msgid "You cannot edit posts of higher administration"
-msgstr ""
+msgstr "您無法編輯更高層級管理人員的文章"
 
 #: system/src/Comments.php:363
 #: system/src/Comments.php:403
@@ -487,31 +488,31 @@ msgstr ""
 #: themes/default/templates/system/pages/comments_delete.phtml:24
 #: themes/default/templates/system/pages/comments_list.phtml:139
 msgid "Delete"
-msgstr ""
+msgstr "刪除"
 
 #: system/src/Comments.php:613
 msgid "Text is too short"
-msgstr ""
+msgstr "內容太短"
 
 #: system/src/Comments.php:619
 msgid "You cannot add the message so often<br>Please, wait"
-msgstr ""
+msgstr "您發文的頻率過高<br>請等待"
 
 #: system/src/Comments.php:619
 msgid "seconds"
-msgstr ""
+msgstr "秒"
 
 #: system/src/Comments.php:627
 msgid "Message already exists"
-msgstr ""
+msgstr "訊息已存在"
 
 #: system/src/Counters.php:160
 msgid "Unread"
-msgstr ""
+msgstr "未讀"
 
 #: system/src/Counters.php:166
 msgid "Last activity"
-msgstr ""
+msgstr "最後活動"
 
 #: system/src/Http/PageMeta.php:18
 #: modules/forum/src/Application/Controllers/ForumSearchController.php:100
@@ -520,264 +521,268 @@ msgstr ""
 #: modules/forum/src/Application/Controllers/ForumTopicController.php:159
 #: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:414
 msgid "Page"
-msgstr ""
+msgstr "頁"
 
 #: system/src/NavChain.php:63
 #: themes/default/templates/system/error/403.phtml:36
 msgid "Home"
-msgstr ""
+msgstr "首頁"
 
 #: system/src/UserProperties.php:68
 #: system/src/Users/UserMutators.php:61
 msgid "Forum moderator"
-msgstr ""
+msgstr "論壇版主"
 
 #: system/src/UserProperties.php:69
 #: system/src/Users/UserMutators.php:62
 msgid "Download moderator"
-msgstr ""
+msgstr "下載區版主"
 
 #: system/src/UserProperties.php:70
 #: system/src/Users/UserMutators.php:63
 msgid "Library moderator"
-msgstr ""
+msgstr "圖書館版主"
 
 #: system/src/UserProperties.php:71
 #: system/src/Users/UserMutators.php:64
 msgid "Super moderator"
-msgstr ""
+msgstr "超級版主"
 
 #: system/src/UserProperties.php:72
 #: system/src/Users/UserMutators.php:65
 msgid "Administrator"
-msgstr ""
+msgstr "管理員"
 
 #: system/src/UserProperties.php:73
 #: system/src/Users/UserMutators.php:66
 msgid "Supervisor"
-msgstr ""
+msgstr "監督者"
 
 #: system/src/Validator/messages.php:13
 msgid "You have a ban"
-msgstr ""
+msgstr "您已被封鎖"
 
 #: system/src/Validator/messages.php:21
 msgid "The form submitted did not originate from the expected site"
-msgstr ""
+msgstr "提交的表單並非來自預期的網站"
 
 #: system/src/Validator/messages.php:25
 #, php-format
 msgid "You cannot add the message so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "您發文的頻率過高，請等待 %value% 秒。"
 
 #: system/src/Validator/messages.php:29
 msgid "A record matching the input was found"
-msgstr ""
+msgstr "找到符合輸入內容的紀錄"
 
 #: system/src/Validator/messages.php:33
 msgid "No record matching the input was found"
-msgstr ""
+msgstr "找不到符合輸入內容的紀錄"
 
 #: system/src/Validator/messages.php:37
 #: system/src/Validator/messages.php:74
 msgid "Value is required and can't be empty"
-msgstr ""
+msgstr "此為必填欄位，不能為空"
 
 #: system/src/Validator/messages.php:41
 #, php-format
 msgid "The input is less than %min% characters long"
-msgstr ""
+msgstr "輸入內容少於 %min% 個字元"
 
 #: system/src/Validator/messages.php:42
 #, php-format
 msgid "The input is more than %max% characters long"
-msgstr ""
+msgstr "輸入內容超過 %max% 個字元"
 
 #: system/src/Validator/messages.php:46
 msgid "The input was not found in the haystack"
-msgstr ""
+msgstr "在可選項目中找不到輸入的內容"
 
 #: system/src/Validator/messages.php:50
 #: system/src/Validator/messages.php:61
 msgid "Invalid type given. String expected"
-msgstr ""
+msgstr "類型無效，必須是字串"
 
 #: system/src/Validator/messages.php:51
 msgid "The input is not a valid email address. Use the basic format local-part@hostname"
-msgstr ""
+msgstr "輸入的不是有效的電子郵件地址，請使用 local-part@hostname 的基本格式"
 
 #: system/src/Validator/messages.php:52
 #, php-format
 msgid "'%hostname%' is not a valid hostname for the email address"
-msgstr ""
+msgstr "「%hostname%」不是有效的電子郵件主機名稱"
 
 #: system/src/Validator/messages.php:53
 #, php-format
 msgid "'%hostname%' does not appear to have any valid MX or A records for the email address"
-msgstr ""
+msgstr "「%hostname%」似乎沒有任何有效的 MX 或 A 紀錄可用於電子郵件地址"
 
 #: system/src/Validator/messages.php:54
 #, php-format
 msgid "'%hostname%' is not in a routable network segment. The email address should not be resolved from public network"
-msgstr ""
+msgstr "「%hostname%」不在可路由的網段中，電子郵件地址不應從公共網路解析"
 
 #: system/src/Validator/messages.php:55
 #, php-format
 msgid "'%localPart%' can not be matched against dot-atom format"
-msgstr ""
+msgstr "「%localPart%」不符合 dot-atom 格式"
 
 #: system/src/Validator/messages.php:56
 #, php-format
 msgid "'%localPart%' can not be matched against quoted-string format"
-msgstr ""
+msgstr "「%localPart%」不符合 quoted-string 格式"
 
 #: system/src/Validator/messages.php:57
 msgid "'%localPart%' is not a valid local part for the email address"
-msgstr ""
+msgstr "「%localPart%」不是有效的電子郵件地址本地部分"
 
 #: system/src/Validator/messages.php:58
 msgid "The input exceeds the allowed length"
-msgstr ""
+msgstr "輸入內容超過允許的長度"
 
 #: system/src/Validator/messages.php:60
 msgid "The input appears to be a DNS hostname but the given punycode notation cannot be decoded"
-msgstr ""
+msgstr "輸入內容似乎是 DNS 主機名稱，但無法解碼其中的 punycode 表示法"
 
 #: system/src/Validator/messages.php:62
 msgid "The input appears to be a DNS hostname but contains a dash in an invalid position"
-msgstr ""
+msgstr "輸入內容似乎是 DNS 主機名稱，但連字號位置無效"
 
 #: system/src/Validator/messages.php:63
 msgid "The input does not match the expected structure for a DNS hostname"
-msgstr ""
+msgstr "輸入內容不符合 DNS 主機名稱的預期結構"
 
 #: system/src/Validator/messages.php:64
 msgid "The input appears to be a DNS hostname but cannot match against hostname schema for TLD '%tld%'"
-msgstr ""
+msgstr "輸入內容似乎是 DNS 主機名稱，但不符合頂級網域「%tld%」的主機名稱規則"
 
 #: system/src/Validator/messages.php:65
 msgid "The input does not appear to be a valid local network name"
-msgstr ""
+msgstr "輸入內容似乎不是有效的區域網路名稱"
 
 #: system/src/Validator/messages.php:66
 msgid "The input does not appear to be a valid URI hostname"
-msgstr ""
+msgstr "輸入內容似乎不是有效的 URI 主機名稱"
 
 #: system/src/Validator/messages.php:67
 msgid "The input appears to be an IP address, but IP addresses are not allowed"
-msgstr ""
+msgstr "輸入內容似乎是 IP 位址，但不允許使用 IP 位址"
 
 #: system/src/Validator/messages.php:68
 msgid "The input appears to be a local network name but local network names are not allowed"
-msgstr ""
+msgstr "輸入內容似乎是區域網路名稱，但不允許使用區域網路名稱"
 
 #: system/src/Validator/messages.php:69
 msgid "The input appears to be a DNS hostname but cannot extract TLD part"
-msgstr ""
+msgstr "輸入內容似乎是 DNS 主機名稱，但無法擷取頂級網域部分"
 
 #: system/src/Validator/messages.php:70
 msgid "The input appears to be a DNS hostname but cannot match TLD against known list"
-msgstr ""
+msgstr "輸入內容似乎是 DNS 主機名稱，但頂級網域不在已知列表中"
 
 #: system/src/Validator/messages.php:75
 msgid "Invalid type given. String, integer, float, boolean or array expected"
-msgstr ""
+msgstr "類型無效，必須是字串、整數、浮點數、布林值或陣列"
 
 #: themes/default/templates/system/app/debug.phtml:15
 msgid "Sql query log"
-msgstr ""
+msgstr "SQL 查詢紀錄"
 
 #: themes/default/templates/system/app/debug.phtml:26
 msgid "Query"
-msgstr ""
+msgstr "查詢"
 
 #: themes/default/templates/system/app/debug.phtml:27
 msgid "Bindings"
-msgstr ""
+msgstr "綁定參數"
 
 #: themes/default/templates/system/app/debug.phtml:28
 msgid "Time"
-msgstr ""
+msgstr "時間"
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:23
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:194
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:202
 #: modules/admin/templates/sidebar-admin-menu.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:321
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:24
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:352
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:360
 msgid "Set Light Theme"
-msgstr ""
+msgstr "切換為淺色主題"
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:23
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:193
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:201
 #: modules/admin/templates/sidebar-admin-menu.phtml:24
 #: modules/admin/templates/sidebar-admin-menu.phtml:320
 #: themes/admin/templates/system/app/sidebar-admin-menu.phtml:24
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:351
+#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:359
 msgid "Set Dark Theme"
-msgstr ""
+msgstr "切換為深色主題"
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:43
 msgid "News archive"
-msgstr ""
+msgstr "新聞存檔"
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:117
 msgid "Photo Albums"
-msgstr ""
+msgstr "相簿"
 
 #: themes/default/templates/system/app/sidebar-main-menu.phtml:128
 msgid "Information, FAQ"
-msgstr ""
+msgstr "資訊、常見問題"
 
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:139
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:136
+msgid "Contacts"
+msgstr "聯絡我們"
+
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:147
 msgid "Admin Panel"
-msgstr ""
+msgstr "管理面板"
 
-#: themes/default/templates/system/app/sidebar-main-menu.phtml:148
+#: themes/default/templates/system/app/sidebar-main-menu.phtml:156
 msgid "Admin Chat"
-msgstr ""
+msgstr "管理員聊天室"
 
 #: themes/default/templates/system/app/sidebar-user-menu.phtml:23
 #: modules/registration/templates/email_confirmed.phtml:22
 msgid "Log In"
-msgstr ""
+msgstr "登入"
 
 #: themes/default/templates/system/app/sidebar-user-menu.phtml:61
 msgid "Exit"
-msgstr ""
+msgstr "登出"
 
 #: themes/default/templates/system/layout/default.phtml:153
 msgid "Privacy Policy"
-msgstr ""
+msgstr "隱私權政策"
 
 #: themes/default/templates/system/layout/default.phtml:154
 msgid "Terms of Use"
-msgstr ""
+msgstr "使用條款"
 
 #: themes/default/templates/system/layout/default.phtml:155
 msgid "Personal Data Processing Policy"
-msgstr ""
+msgstr "個人資料處理政策"
 
 #: themes/default/templates/system/layout/default.phtml:156
 msgid "Cookie Policy"
-msgstr ""
+msgstr "Cookie 政策"
 
 #: themes/default/templates/system/layout/default.phtml:229
 #, php-format
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
-msgstr ""
+msgstr "我們使用 Cookie 來改善網站。繼續使用本網站即表示您同意我們的%s隱私權政策%s。"
 
 #: themes/default/templates/system/layout/default.phtml:232
 msgid "Accept"
-msgstr ""
+msgstr "接受"
 
 #: themes/default/templates/system/mail/layouts/default.phtml:115
 msgid "The email is generated automatically. Please don't answer it. <br> To contact us, use the contact information on our website."
-msgstr ""
+msgstr "此郵件由系統自動產生，請勿回覆。<br>如需聯絡我們，請使用網站上的聯絡資訊。"
 
 #: themes/default/templates/system/mail/templates/changed_email_notification.phtml:10
 msgid "Changing email address"
-msgstr ""
+msgstr "變更電子郵件地址"
 
 #: themes/default/templates/system/mail/templates/changed_email_notification.phtml:13
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:13
@@ -786,131 +791,152 @@ msgstr ""
 #: themes/default/templates/system/mail/templates/restore_password_complete.phtml:13
 #, php-format
 msgid "Hello, %s!"
-msgstr ""
+msgstr "%s，您好！"
 
 #: themes/default/templates/system/mail/templates/changed_email_notification.phtml:15
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:15
 #, php-format
 msgid "You have started the process of changing the email address on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "您已在 <a href=\"%s\">%s</a> 網站上開始變更電子郵件地址的程序"
 
 #: themes/default/templates/system/mail/templates/changed_email_notification.phtml:18
 msgid "The new email address is:"
-msgstr ""
+msgstr "新的電子郵件地址是："
 
 #: themes/default/templates/system/mail/templates/changed_email_notification.phtml:21
 msgid "If you have not started the procedure for changing email, please contact us in any way convenient for you."
-msgstr ""
+msgstr "如果您沒有申請變更電子郵件，請透過任何方便的方式與我們聯絡。"
 
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:10
 msgid "Confirm email change"
-msgstr ""
+msgstr "確認變更電子郵件"
 
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:18
 msgid "To continue please click the confirm button"
-msgstr ""
+msgstr "請點擊確認按鈕以繼續"
 
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:23
 #: themes/default/templates/system/mail/templates/registration.phtml:27
 msgid "Confirm"
-msgstr ""
+msgstr "確認"
 
 #: themes/default/templates/system/mail/templates/confirm_email_change.phtml:27
 msgid "If you have not registered on our site, please ignore this email."
-msgstr ""
+msgstr "如果您沒有在本站註冊，請忽略此郵件。"
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:11
+msgid "New message from the contact form"
+msgstr "聯絡表單的新訊息"
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:15
+#, php-format
+msgid "A new message has been sent through the contact form on the <a href=\"%s\">%s</a> website"
+msgstr "有人透過 <a href=\"%s\">%s</a> 網站的聯絡表單傳送了新訊息"
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:18
+msgid "Sender:"
+msgstr "寄件人："
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:19
+msgid "E-mail:"
+msgstr "電子郵件："
+
+#: themes/default/templates/system/mail/templates/contact_message.phtml:25
+msgid "Open in admin panel"
+msgstr "在管理面板中開啟"
 
 #: themes/default/templates/system/mail/templates/registration.phtml:10
 msgid "Registration on the website"
-msgstr ""
+msgstr "網站註冊"
 
 #: themes/default/templates/system/mail/templates/registration.phtml:15
 #, php-format
 msgid "You have successfully registered on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "您已成功在 <a href=\"%s\">%s</a> 網站上註冊"
 
 #: themes/default/templates/system/mail/templates/registration.phtml:18
 #: themes/default/templates/system/mail/templates/restore_password_complete.phtml:18
 msgid "Your login:"
-msgstr ""
+msgstr "您的帳號："
 
 #: themes/default/templates/system/mail/templates/registration.phtml:19
 #: themes/default/templates/system/mail/templates/restore_password_complete.phtml:19
 msgid "Your password:"
-msgstr ""
+msgstr "您的密碼："
 
 #: themes/default/templates/system/mail/templates/registration.phtml:19
 msgid "The one you specified when registering"
-msgstr ""
+msgstr "您註冊時設定的密碼"
 
 #: themes/default/templates/system/mail/templates/registration.phtml:22
 #, php-format
 msgid "To activate your account, please confirm your registration on the %s website."
-msgstr ""
+msgstr "若要啟用您的帳號，請在 %s 網站上確認註冊。"
 
 #: themes/default/templates/system/mail/templates/registration.phtml:31
 msgid "If you have not registered on our site, please ignore this email. In this case, the account will not be activated and will be automatically deleted."
-msgstr ""
+msgstr "如果您沒有在本站註冊，請忽略此郵件。此帳號將不會被啟用，並會自動刪除。"
 
 #: themes/default/templates/system/mail/templates/restore_password.phtml:9
 #: themes/default/templates/system/mail/templates/restore_password_complete.phtml:10
 msgid "Password recovery"
-msgstr ""
+msgstr "找回密碼"
 
 #: themes/default/templates/system/mail/templates/restore_password.phtml:14
 #, php-format
 msgid "You start process of password recovery on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "您已在 <a href=\"%s\">%s</a> 網站上開始找回密碼的程序"
 
 #: themes/default/templates/system/mail/templates/restore_password.phtml:17
 msgid "In order to recover your password, you must click on the link:"
-msgstr ""
+msgstr "若要找回密碼，請點擊以下連結："
 
 #: themes/default/templates/system/mail/templates/restore_password.phtml:22
 msgid "Restore"
-msgstr ""
+msgstr "找回"
 
 #: themes/default/templates/system/mail/templates/restore_password.phtml:25
 msgid "Link valid for 1 hour"
-msgstr ""
+msgstr "連結有效期限為 1 小時"
 
 #: themes/default/templates/system/mail/templates/restore_password.phtml:27
 msgid "If you receive this mail by mistake, just ignore this letter"
-msgstr ""
+msgstr "如果您誤收此郵件，請直接忽略"
 
 #: themes/default/templates/system/mail/templates/restore_password_complete.phtml:15
 #, php-format
 msgid "You have changed your password on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "您已在 <a href=\"%s\">%s</a> 網站上變更了密碼"
 
 #: themes/default/templates/system/mail/templates/restore_password_complete.phtml:22
 msgid "After logging in, you can change your password to new one."
-msgstr ""
+msgstr "登入後，您可以將密碼改為新的密碼。"
 
 #: themes/default/templates/system/pages/comments_delete.phtml:21
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "確定要刪除嗎？"
 
 #: themes/default/templates/system/pages/comments_delete.phtml:25
 msgid "Clear"
-msgstr ""
+msgstr "清除"
 
 #: themes/default/templates/system/pages/comments_form.phtml:23
 msgid "Message"
-msgstr ""
+msgstr "訊息"
 
 #: themes/default/templates/system/pages/comments_form.phtml:31
 msgid "Send"
-msgstr ""
+msgstr "傳送"
 
 #: themes/default/templates/system/pages/comments_list.phtml:39
 msgid "The list is empty"
-msgstr ""
+msgstr "列表是空的"
 
 #: themes/default/templates/system/pages/comments_list.phtml:84
 msgid "Edited:"
-msgstr ""
+msgstr "編輯者："
 
 #: themes/default/templates/system/pages/comments_list.phtml:85
 msgid "Edited"
-msgstr ""
+msgstr "已編輯"
 
