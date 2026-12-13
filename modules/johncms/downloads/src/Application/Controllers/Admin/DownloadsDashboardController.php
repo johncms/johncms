@@ -40,6 +40,7 @@ final readonly class DownloadsDashboardController
             'catalog_url'      => '/downloads/',
             'new_files_url'    => '/downloads/new/',
             'moderation_url'   => '/admin/downloads/moderation',
+            'maintenance_url'  => '/admin/downloads/maintenance',
             'rows'             => $this->rowMapper->map($this->categories->tree()),
             'add_category_url' => '/admin/downloads/categories/new',
             // A category deleted or reordered after saving reports here.

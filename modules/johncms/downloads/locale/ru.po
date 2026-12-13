@@ -1473,3 +1473,33 @@ msgstr[0] "Сразу будет опубликован %d файл, ожида�
 msgstr[1] "Сразу будут опубликованы %d файла, ожидающих модератора."
 msgstr[2] "Сразу будут опубликованы %d файлов, ожидающих модератора."
 msgstr[3] "Сразу будут опубликованы %d файлов, ожидающих модератора."
+
+msgid "Downloads maintenance"
+msgstr "Обслуживание загрузок"
+
+msgid "Scan section"
+msgstr "Сканировать раздел"
+
+msgid "Import a file here"
+msgstr "Импортировать файл сюда"
+
+msgid "Counters updated"
+msgstr "Счётчики обновлены"
+
+msgid "File attached. Screenshot not attached: %s"
+msgstr "Файл добавлен. Скриншот не прикреплён: %s"
+
+msgid "Scan the downloads directory"
+msgstr "Сканировать каталог загрузок"
+
+msgid "To scan one section, open it from its menu in the tree of the downloads."
+msgstr "Чтобы просканировать один раздел, откройте его из меню в дереве загрузок."
+
+msgid "The numbers of files shown beside the sections are counted again."
+msgstr "Числа файлов рядом с разделами будут пересчитаны."
+
+msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
+msgstr "Записи о файлах и папках, удалённых с диска, будут убраны из всех загрузок."
+
+msgid "The same markup as in the description of a file on the site."
+msgstr "Та же разметка, что и в описании файла на сайте."

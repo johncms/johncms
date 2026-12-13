@@ -1,0 +1,112 @@
+{#
+    Keeping the downloads in step with its folders: scanning for what was put on disk by hand,
+    counting the files of the categories again and deleting the records of what is gone. Opened for
+    one category, the page offers to scan that category and to import a file into it.
+
+    @var array|null section         id, title — the category the page was opened for.
+    @var array|null added           categories, files, additional_files — what a scan has just added.
+    @var string     scan_url
+    @var string     clean_url       The dialog of the cleaning.
+    @var string     recount_url
+    @var string     import_url      Empty without a category.
+    @var string     whole_url       The page for the whole downloads.
+    @var string     success_message Empty unless an action has just been performed.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% macro scan_button(scan_url, section_id, extras, label, primary) %}
+    <form method="post" action="{{ scan_url }}">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        <input type="hidden" name="section" value="{{ section_id }}">
+        <input type="hidden" name="extras" value="{{ extras ? 1 : 0 }}">
+        <button type="submit" class="btn {{ primary ? 'btn-primary' : 'btn-outline-secondary' }}">{{ label }}</button>
+    </form>
+{% endmacro %}
+
+{% block page_actions %}
+    {% if import_url %}
+        <a class="btn btn-primary" href="{{ import_url }}">
+            {% include '@admin/components/ui/icon.twig' with {name: 'download', size: 14} only %}
+            {{ __('Import File') }}
+        </a>
+    {% endif %}
+{% endblock %}
+
+{% block content %}
+    {% import _self as maintenance %}
+
+    {% if success_message %}
+        {% include '@admin/components/ui/toast.twig' with {message: success_message} only %}
+    {% endif %}
+
+    {% if added is not null %}
+        <div class="card mb-3">
+            <div class="card-header">
+                {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 15, class: 'text-body-tertiary'} only %}
+                {{ __('Added') }}
+            </div>
+            <div class="card-body">
+                {% include '@admin/components/ui/facts.twig' with {items: [
+                    {label: __('Categories'), value: added.categories|format_number},
+                    {label: __('Files'), value: added.files|format_number},
+                    {label: __('Additional Files'), value: added.additional_files|format_number},
+                ]} only %}
+            </div>
+        </div>
+    {% endif %}
+
+    <div class="row g-3">
+        <div class="col-xl-8">
+            <div class="card h-100">
+                <div class="card-header">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 15, class: 'text-body-tertiary'} only %}
+                    {{ __('Scan the downloads directory') }}
+                </div>
+                <div class="card-body d-flex flex-column gap-3">
+                    <p class="mb-0">{{ __('New files and folders found on disk are added to the downloads. Every option goes into the subfolders too.') }}</p>
+                    {% if section %}
+                        <p class="mb-0 fw-semibold">{{ section.title }}</p>
+                        <div class="d-flex flex-wrap gap-2">
+                            {{ maintenance.scan_button(scan_url, section.id, false, __('This folder'), true) }}
+                            {{ maintenance.scan_button(scan_url, section.id, true, __('This folder, with the screenshots and descriptions lying next to the files'), false) }}
+                        </div>
+                        <a href="{{ whole_url }}">{{ __('Entire Downloads') }}</a>
+                    {% else %}
+                        <div class="d-flex flex-wrap gap-2">
+                            {{ maintenance.scan_button(scan_url, 0, false, __('Entire Downloads'), true) }}
+                        </div>
+                        <div class="form-text mt-0">{{ __('To scan one section, open it from its menu in the tree of the downloads.') }}</div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-4 d-flex flex-column gap-3">
+            <div class="card">
+                <div class="card-header">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'refresh-cw', size: 15, class: 'text-body-tertiary'} only %}
+                    {{ __('Update counters') }}
+                </div>
+                <div class="card-body">
+                    <p>{{ __('The numbers of files shown beside the sections are counted again.') }}</p>
+                    <form method="post" action="{{ recount_url }}">
+                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                        <input type="hidden" name="section" value="{{ section ? section.id : 0 }}">
+                        <button type="submit" class="btn btn-outline-secondary">{{ __('Update counters') }}</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 15, class: 'text-body-tertiary'} only %}
+                    {{ __('Remove missing files') }}
+                </div>
+                <div class="card-body">
+                    <p>{{ __('The records of the files and folders deleted from the disk are removed from the whole downloads.') }}</p>
+                    <a class="btn btn-outline-danger" href="{{ clean_url }}" data-admin-modal>{{ __('Remove missing files') }}</a>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

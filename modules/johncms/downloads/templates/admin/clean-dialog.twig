@@ -1,0 +1,22 @@
+{#
+    Deleting the records of the files and folders missing on disk. Answered to the modal of the
+    panel as it is, and put into a page (dialog-page.twig) for a plain visit.
+
+    @var string title
+    @var string action
+    @var string close_url The maintenance page it was opened from.
+    @var int    section   The category the page was opened for, 0 for none: the way back.
+#}
+{% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, section: section} only %}
+    {% block body %}
+        <input type="hidden" name="section" value="{{ section }}">
+        <div class="alert alert-danger mb-0">{{ __('The records of all files and folders missing on disk are deleted throughout Downloads, together with their comments and bookmarks. This cannot be undone.') }}</div>
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        <button type="submit" class="btn btn-danger">
+            {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+            {{ __('Remove') }}
+        </button>
+    {% endblock %}
+{% endembed %}

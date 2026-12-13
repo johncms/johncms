@@ -22,4 +22,22 @@ final readonly class RecountCategoriesUseCase
             $category->update(['total' => $count]);
         });
     }
+
+    public function incrementCategoryAndParents(int $categoryId): void
+    {
+        $ids = [];
+        $currentId = $categoryId;
+        while ($currentId !== 0) {
+            $ids[] = $currentId;
+            $category = DownloadCategory::query()->select('refid')->find($currentId);
+            if ($category === null) {
+                break;
+            }
+            $currentId = (int) $category->refid;
+        }
+
+        if ($ids !== []) {
+            DownloadCategory::query()->whereIn('id', $ids)->increment('total');
+        }
+    }
 }

@@ -7,6 +7,7 @@
     @var string catalog_url
     @var string new_files_url
     @var string moderation_url
+    @var string maintenance_url
     @var array  rows             Built by CategoryTreeRowMapper.
     @var string add_category_url
     @var string success_message  Empty unless an action has just been performed.
@@ -14,6 +15,10 @@
 {% extends '@admin/layouts/default.twig' %}
 
 {% block page_actions %}
+    <a class="btn btn-secondary" href="{{ maintenance_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'wrench', size: 14} only %}
+        {{ __('Downloads maintenance') }}
+    </a>
     <a class="btn btn-secondary" href="{{ catalog_url }}">
         {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
         {{ d__('admin', 'Open on the site') }}

@@ -162,35 +162,10 @@ parameters:
 			count: 1
 			path: modules/johncms/contacts/src/Infrastructure/Persistence/Repository/ContactMessageRepository.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$id\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 3
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$rus_name\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$size\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$time\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
 
 		-
 			message: '#^Anonymous function has an unused use \$id\.$#'
@@ -198,11 +173,6 @@ parameters:
 			count: 1
 			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
 
-		-
-			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Eloquent\\Collection\<int,Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\>\:\:map\(\) contains unresolvable type\.$#'
-			identifier: argument.unresolvableType
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
 
 		-
 			message: '#^Parameter \#1 \$file of method Johncms\\Modules\\Downloads\\Application\\Services\\DownloadFilePathService\:\:getFileUrl\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, stdClass given\.$#'
@@ -259,35 +229,10 @@ parameters:
 			count: 1
 			path: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$refid\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php
 
-		-
-			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Query\\Builder\:\:each\(\) expects callable\(stdClass, int\)\: mixed, Closure\(Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadCategory\)\: void given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php
 
-		-
-			message: '#^Parameter \#1 \$callback of method Illuminate\\Database\\Query\\Builder\:\:each\(\) expects callable\(stdClass, int\)\: mixed, Closure\(Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile\)\: void given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php
 
 		-
 			message: '#^Parameter \#1 \$file of method Johncms\\Modules\\Downloads\\Application\\FilePresenter\:\:present\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, Illuminate\\Database\\Eloquent\\Model given\.$#'
@@ -361,23 +306,8 @@ parameters:
 			count: 2
 			path: modules/johncms/downloads/src/Application/Services/DownloadsErrorRenderer.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/downloads/src/Application/UseCases/DeleteFileUseCase.php
 
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadMoreFile\:\:\$name\.$#'
-			identifier: property.notFound
-			count: 3
-			path: modules/johncms/downloads/src/Application/UseCases/MoveFileUseCase.php
 
 		-
 			message: '#^Parameter \#3 \$uploadUser of class Johncms\\Modules\\Downloads\\Application\\DTO\\ViewFileResultDTO constructor expects Johncms\\Users\\User\|null, stdClass\|null given\.$#'

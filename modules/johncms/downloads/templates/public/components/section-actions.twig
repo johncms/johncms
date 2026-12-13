@@ -11,17 +11,15 @@
     <div class="site-popover__panel">
         {% if id %}
             <a class="site-popover__item" href="/downloads/upload/{{ id }}/">{% include '@theme/components/icon.twig' with {name: 'upload', size: 14} only %}<span>{{ __('Upload File') }}</span></a>
-            <a class="site-popover__item" href="/downloads/import/{{ id }}/">{% include '@theme/components/icon.twig' with {name: 'download', size: 14} only %}<span>{{ __('Import File') }}</span></a>
+            <a class="site-popover__item" href="/admin/downloads/maintenance/{{ id }}/import">{% include '@theme/components/icon.twig' with {name: 'download', size: 14} only %}<span>{{ __('Import File') }}</span></a>
             <hr class="site-popover__divider">
         {% endif %}
         <a class="site-popover__item" href="/admin/downloads/categories/new{{ id ? '?parent=' ~ id : '' }}">{% include '@theme/components/icon.twig' with {name: 'plus', size: 14} only %}<span>{{ __('Create Folder') }}</span></a>
         {% if id %}
             <a class="site-popover__item" href="/admin/downloads/categories/{{ id }}/edit">{% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %}<span>{{ __('Change Folder') }}</span></a>
         {% endif %}
-        <a class="site-popover__item" href="/downloads/scan-dir{{ id ? '?id=' ~ id : '' }}">{% include '@theme/components/icon.twig' with {name: 'folder', size: 14} only %}<span>{{ __('Update Files') }}</span></a>
-        {% include '@downloads/public/components/recount-form.twig' with {id: id, class: 'site-popover__item', with_icon: true} only %}
+        <a class="site-popover__item" href="/admin/downloads/maintenance{{ id ? '?section=' ~ id : '' }}">{% include '@theme/components/icon.twig' with {name: 'folder', size: 14} only %}<span>{{ __('Downloads maintenance') }}</span></a>
         <hr class="site-popover__divider">
-        {% include '@downloads/public/components/clean-form.twig' with {id: id, class: 'site-popover__item site-popover__item--danger', with_icon: true} only %}
         {% if id %}
             <a class="site-popover__item site-popover__item--danger" href="/admin/downloads/categories/{{ id }}/delete">{% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %}<span>{{ __('Delete Folder') }}</span></a>
         {% endif %}
