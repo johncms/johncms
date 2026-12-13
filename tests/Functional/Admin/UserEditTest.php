@@ -117,7 +117,7 @@ final class UserEditTest extends FunctionalTestCase
 
     public function testTheFieldsOfTheStaffAreNotTheOwnersToChange(): void
     {
-        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS], ['name' => 'Bilbo']);
+        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_VIEW], ['name' => 'Bilbo']);
 
         $this->postForm('/admin/users/' . $owner->id . '/edit', $this->profile(['name' => 'Baggins', 'karma_off' => '1', 'live' => 'Bag End']), $owner);
 

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Admin\Application\Menu;
 
 use Johncms\Auth\Authorization\CorePermissions;
+use Johncms\Modules\Admin\Application\Services\AdminPermissions;
 use Johncms\View\Menu\MenuArea;
 use Johncms\View\Menu\MenuItem;
 use Johncms\View\Menu\MenuItemProviderInterface;
@@ -26,9 +27,9 @@ final readonly class AdminPanelMenuItemProvider implements MenuItemProviderInter
             weight: 10,
         );
 
-        yield new MenuItem(MenuArea::AdminActions, d__('admin', 'Find a user'), '/admin/users', icon: 'search', permission: CorePermissions::ADMIN_ACCESS, weight: 10);
-        yield new MenuItem(MenuArea::AdminActions, d__('admin', 'Search by IP'), '/admin/ip-search', icon: 'network', permission: CorePermissions::ADMIN_ACCESS, weight: 20);
-        yield new MenuItem(MenuArea::AdminActions, d__('admin', 'Add an advertisement'), '/admin/ads/new', icon: 'megaphone', permission: CorePermissions::ADMIN_ACCESS, weight: 60);
+        yield new MenuItem(MenuArea::AdminActions, d__('admin', 'Find a user'), '/admin/users', icon: 'search', permission: CorePermissions::USERS_VIEW, weight: 10);
+        yield new MenuItem(MenuArea::AdminActions, d__('admin', 'Search by IP'), '/admin/ip-search', icon: 'network', permission: CorePermissions::USERS_ORIGIN_VIEW, weight: 20);
+        yield new MenuItem(MenuArea::AdminActions, d__('admin', 'Add an advertisement'), '/admin/ads/new', icon: 'megaphone', permission: AdminPermissions::ADS_MANAGE, weight: 60);
         yield new MenuItem(MenuArea::AdminActions, d__('admin', 'Site settings'), '/admin/settings', icon: 'settings', permission: CorePermissions::ADMIN_SETTINGS_MANAGE, weight: 90);
     }
 }

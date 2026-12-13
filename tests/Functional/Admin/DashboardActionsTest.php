@@ -34,12 +34,20 @@ final class DashboardActionsTest extends FunctionalTestCase
         );
     }
 
-    public function testAModeratorHasTheActionsOfThePanelAlone(): void
+    /**
+     * Each action leads to a screen of its own permission; entering the panel brings none of them.
+     */
+    public function testAModeratorHasTheActionsOfTheScreensTheyMayOpen(): void
     {
         self::assertSame(
-            ['/admin/users', '/admin/ip-search', '/admin/ads/new'],
-            $this->actionsOf(FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]))
+            ['/admin/users', '/admin/ip-search'],
+            $this->actionsOf(FunctionalUserFactory::createWithPermissions([
+                CorePermissions::ADMIN_ACCESS,
+                CorePermissions::USERS_VIEW,
+                CorePermissions::USERS_ORIGIN_VIEW,
+            ]))
         );
+        self::assertSame([], $this->actionsOf(FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS])));
     }
 
     public function testTheEditorOfTheNewsMayWriteThem(): void

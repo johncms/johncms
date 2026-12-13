@@ -80,7 +80,7 @@
                         </a>
                     </li>
                     <li>
-                        <a class="dropdown-item" href="/admin/users/{{ app.user.id }}">
+                        <a class="dropdown-item" href="{{ can('users.view') ? '/admin/users/' ~ app.user.id : profile_url(app.user.id) }}">
                             {% include '@admin/components/ui/icon.twig' with {name: 'user', size: 14} only %}
                             {{ d__('admin', 'My profile') }}
                         </a>

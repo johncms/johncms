@@ -92,6 +92,8 @@ $admin->permission(PartnersPermissions::MANAGE)->adminArea();
 
 This provides the translations used by the admin layout and menu, as well as the first breadcrumb. Without `adminArea()`, the page renders, but the surrounding menu remains in English.
 
+`adminArea()` also puts the page behind the entrance of the panel: the core requires `admin.access` on top of the route's permission and sends a guest to `/admin/login`. `admin.access` itself opens only the dashboard, the visitor's own notifications and signing out — every screen asks for a permission of its own, like `PartnersPermissions::MANAGE` above. So the entrance can be given to the moderator of a single module: the menu shows them only the lines whose screens they may open. The one page of the panel without this check is the sign-in screen, declared with `->withoutAdminAccess()`.
+
 ::: warning
 Group settings — middleware, `permission()`, `adminArea()` — are **not** passed to a nested group. A group inside another group declares them again.
 :::

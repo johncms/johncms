@@ -1890,3 +1890,6 @@ msgstr "Пользователи"
 msgid "Guests"
 msgstr "Гости"
 
+
+msgid "Manage the sections of the forum in the panel"
+msgstr "Управлять разделами форума в панели"

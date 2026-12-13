@@ -7,7 +7,7 @@
 #}
 {% embed '@admin/components/list-tabs.twig' with {tabs: controls.tabs, controls: controls, pending: pending} only %}
     {% block actions %}
-        {% if controls.status == 'pending' and pending %}
+        {% if controls.status == 'pending' and pending and can('users.registrations.moderate') %}
             <div class="admin-list-tabs__actions">
                 <form method="post" action="/admin/registrations/approve-all">
                     <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">

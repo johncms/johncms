@@ -64,7 +64,7 @@ final class NewsCollectionDeclarationTest extends FunctionalTestCase
         self::assertSame('/news/root.html', $urls->item($collection, $api->getItem($rootId)));
         self::assertSame('/news/top/child/', $urls->section($collection, $sections->findSection($collection->id, $child)));
         self::assertSame('/admin/news/settings', $urls->settings($collection));
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $response = $this->handleRequest('/admin/collections/' . $collection->id . '/items', cookies: $this->actingAs($user));
         self::assertSame(200, $response->getStatusCode());
         self::assertStringContainsString('/admin/news/settings', (string) $response->getContent());

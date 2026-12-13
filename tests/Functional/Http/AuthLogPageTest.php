@@ -26,8 +26,9 @@ final class AuthLogPageTest extends FunctionalTestCase
     {
         $response = $this->handleRequest(self::URL);
 
+        // The sign-in screen of the panel: the page belongs to it.
         self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
-        self::assertSame('/login', $response->headers->get('Location'));
+        self::assertSame('/admin/login', $response->headers->get('Location'));
     }
 
     public function testTheRouteIsBehindTheReadingPermission(): void

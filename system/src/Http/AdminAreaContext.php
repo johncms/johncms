@@ -14,9 +14,8 @@ use Johncms\System\i18n\Translator;
  * The panel domain is registered without becoming the default one — a page of the panel still
  * writes `__()` for the strings of its own module and names this one explicitly as `d__('admin')`.
  *
- * Entered by the access guards of the panel, so a page is in the panel exactly when a guard let it
- * in. The two routes declared outside those guards (the login screen and the system check) enter
- * it themselves.
+ * Entered by the kernel for every route declared with Route::adminArea(), before the gate of the
+ * panel runs, so a refusal is written in the translations of the panel too.
  */
 final readonly class AdminAreaContext
 {

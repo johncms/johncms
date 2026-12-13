@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Forum;
 
 use Johncms\Auth\Authorization\CorePermissions;
+use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use PHPUnit\Framework\Attributes\DataProvider;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
@@ -26,7 +27,7 @@ final class ForumAdminSectionTest extends FunctionalTestCase
     #[DataProvider('screenProvider')]
     public function testAnAdministratorOpensTheScreen(string $uri): void
     {
-        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE]);
 
         $response = $this->handleRequest($uri, cookies: $this->actingAs($admin));
 
@@ -47,7 +48,7 @@ final class ForumAdminSectionTest extends FunctionalTestCase
      */
     public function testTheSettingsAskForMoreThanOpeningThePanel(): void
     {
-        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE]);
 
         $response = $this->handleRequest('/admin/forum/settings', cookies: $this->actingAs($admin));
 
@@ -59,7 +60,7 @@ final class ForumAdminSectionTest extends FunctionalTestCase
      */
     public function testTheSettingsShowWhatIsConfigured(): void
     {
-        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::ADMIN_SETTINGS_MANAGE]);
+        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE, CorePermissions::ADMIN_SETTINGS_MANAGE]);
 
         $body = $this->withConfig(
             ['forum' => ['settings' => [
@@ -100,7 +101,7 @@ final class ForumAdminSectionTest extends FunctionalTestCase
      */
     public function testTheScreenIsWrittenInTheTranslationsOfTheForumAndOfThePanel(): void
     {
-        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE]);
 
         $response = $this->handleRequest('/admin/forum', cookies: $this->actingAs($admin));
 
@@ -116,7 +117,7 @@ final class ForumAdminSectionTest extends FunctionalTestCase
      */
     public function testTheForumScreenShowsEverySectionUnderItsParent(): void
     {
-        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE]);
         $category = Fixture::insert('forum_sections', ['name' => 'A category of its own', 'slug' => 'a-category', 'parent' => 0, 'section_type' => 0, 'sort' => 1]);
         $folder = Fixture::insert('forum_sections', ['name' => 'A folder inside', 'slug' => 'a-folder', 'parent' => $category, 'section_type' => 0, 'sort' => 1]);
         $section = Fixture::insert('forum_sections', ['name' => 'A section deep down', 'slug' => 'a-section', 'parent' => $folder, 'section_type' => 1, 'sort' => 1, 'access' => 4]);
@@ -142,7 +143,7 @@ final class ForumAdminSectionTest extends FunctionalTestCase
      */
     public function testTheListOfTheStructureHasNoAddressOfItsOwn(): void
     {
-        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE]);
 
         $response = $this->handleRequest('/admin/forum/structure', cookies: $this->actingAs($admin));
 

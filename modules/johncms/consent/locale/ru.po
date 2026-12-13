@@ -272,3 +272,6 @@ msgstr "Дата"
 msgid "Guest"
 msgstr "Гость"
 
+
+msgid "Manage the consents and the cookie banner"
+msgstr "Управлять согласиями и cookie-баннером"

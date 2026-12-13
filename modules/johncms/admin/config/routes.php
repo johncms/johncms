@@ -37,7 +37,6 @@ use Johncms\Modules\Admin\Application\Controllers\Users\UserCleanupController;
 use Johncms\Modules\Admin\Application\Controllers\Users\UserEditController;
 use Johncms\Modules\Admin\Application\Controllers\Users\UserListController;
 use Johncms\Modules\Admin\Application\Controllers\Users\UsersController;
-use Johncms\Modules\Admin\Application\Middlewares\AdminAccessMiddleware;
 use Johncms\Modules\Admin\Application\Controllers\Modules\ModulesController;
 use Johncms\Modules\Admin\Application\Controllers\Modules\ModuleUploadController;
 use Johncms\Modules\Admin\Application\Middlewares\SuperAdminAccessMiddleware;
@@ -45,44 +44,28 @@ use Johncms\Modules\Admin\Application\Services\AdminPermissions;
 use Johncms\Router\RouteCollection;
 
 return static function (RouteCollection $router): void {
-    // Public route: the admin login screen (no access guard).
+    // The sign-in screen of the panel: the one page of it that opens without admin.access.
     $router->map(['GET', 'POST'], '/admin/login', [UsersController::class, 'login'])
         ->name('admin.login')
-        ->adminArea();
+        ->adminArea()
+        ->withoutAdminAccess();
 
     $router->map(['GET', 'POST'], '/admin/system_check', [SystemCheckController::class, 'index'])
         ->name('admin.system_check')
         ->permission(AdminPermissions::SYSTEM_CHECK)
         ->adminArea();
 
-    // Routes migrated to the new architecture. The whole group is behind AdminAccessMiddleware,
-    // which asks admin.access; screens that need more than that add their own gate.
+    // The panel. The kernel asks admin.access of every page declared ->adminArea(); that alone
+    // opens the dashboard, the visitor's own notifications and signing out. Every other screen
+    // asks a permission of its own on top, so the right to enter can be given to the moderator
+    // of one module. Group settings do not propagate into nested groups: each declares its own
+    // permission and its own admin area.
     // Static segments are registered before the legacy catch-all below so they
     // win on first match (plain UrlMatcher, registration order).
     $adminGroup = $router->group('', function (RouteCollection $r): void {
         $r->get('/admin', DashboardController::class)->name('admin.index');
         $r->get('/admin/logout', [LogoutController::class, 'confirm'])->name('admin.logout');
         $r->post('/admin/logout', [LogoutController::class, 'logout'])->name('admin.logout.run');
-        $r->get('/admin/users', UserListController::class)->name('admin.users');
-        $r->get('/admin/users/{id:number}', UserCardController::class)->name('admin.users.view');
-        // Who may change which account is decided by the use cases: the permission and the place
-        // in the hierarchy, as for the profile of the site.
-        $r->get('/admin/users/{id:number}/edit', [UserEditController::class, 'form'])->name('admin.users.edit');
-        $r->post('/admin/users/{id:number}/edit', [UserEditController::class, 'save'])->name('admin.users.edit.save');
-        $r->get('/admin/users/{id:number}/password', [UserEditController::class, 'passwordForm'])->name('admin.users.password');
-        $r->post('/admin/users/{id:number}/password', [UserEditController::class, 'savePassword'])->name('admin.users.password.save');
-        $r->get('/admin/users/{id:number}/reset-settings', [UserEditController::class, 'resetConfirm'])->name('admin.users.reset_settings');
-        $r->post('/admin/users/{id:number}/reset-settings', [UserEditController::class, 'reset'])->name('admin.users.reset_settings.run');
-        // The bans, by the rules of BanAccess, checked by the controller.
-        $r->get('/admin/users/{id:number}/bans', [UserBansController::class, 'index'])->name('admin.users.bans');
-        $r->get('/admin/users/{id:number}/bans/new', [UserBansController::class, 'createForm'])->name('admin.users.bans.new');
-        $r->post('/admin/users/{id:number}/bans/new', [UserBansController::class, 'create'])->name('admin.users.bans.create');
-        $r->get('/admin/users/{id:number}/bans/clear', [UserBansController::class, 'clearConfirm'])->name('admin.users.bans.clear');
-        $r->post('/admin/users/{id:number}/bans/clear', [UserBansController::class, 'clear'])->name('admin.users.bans.clear.run');
-        $r->get('/admin/users/{id:number}/bans/{banId:number}/lift', [UserBansController::class, 'liftConfirm'])->name('admin.users.bans.lift');
-        $r->post('/admin/users/{id:number}/bans/{banId:number}/lift', [UserBansController::class, 'lift'])->name('admin.users.bans.lift.run');
-        $r->get('/admin/users/{id:number}/bans/{banId:number}/delete', [UserBansController::class, 'deleteConfirm'])->name('admin.users.bans.delete');
-        $r->post('/admin/users/{id:number}/bans/{banId:number}/delete', [UserBansController::class, 'delete'])->name('admin.users.bans.delete.run');
         // Who may open these is decided by the admin.roles.manage permission rather than by the
         // group: an administrator holds it, and a role standing above the visitor's own is
         // listed but not opened.
@@ -98,39 +81,80 @@ return static function (RouteCollection $router): void {
         $r->get('/admin/auth-log', AuthLogController::class)
             ->name('admin.auth_log')
             ->permission(AdminPermissions::AUTH_LOG_VIEW);
-        $r->get('/admin/users/{id:number}/roles', [UserRolesController::class, 'form'])->name('admin.users.roles');
-        $r->post('/admin/users/{id:number}/roles', [UserRolesController::class, 'save'])->name('admin.users.roles.save');
-        $r->get('/admin/ip-whois', IpWhoisController::class)->name('admin.ip_whois');
-        $r->get('/admin/ip-search', IpSearchController::class)->name('admin.ip_search');
-        $r->get('/admin/ip-search/{mode}', IpSearchController::class)
-            ->name('admin.ip_search.mode')
-            ->requirements(['mode' => 'history']);
-        $r->get('/admin/bans', BanListController::class)->name('admin.bans');
         // What the comment feed lists is decided by its sources: each shows its comments to whoever
         // moderates them.
         $r->get('/admin/comments', CommentFeedController::class)->name('admin.comments');
-        $r->post('/admin/registrations/approve', [RegistrationModerationController::class, 'approve'])->name('admin.registrations.approve');
-        $r->post('/admin/registrations/confirm-email', [RegistrationModerationController::class, 'confirmEmail'])->name('admin.registrations.confirm_email');
-        // Removing is confirmed first: the dialog says what would go (see the controller).
-        $r->get('/admin/registrations/{id:number}/delete', [RegistrationModerationController::class, 'deleteConfirm'])->name('admin.registrations.delete_confirm');
-        $r->get('/admin/registrations/delete-all', [RegistrationModerationController::class, 'deleteAllConfirm'])->name('admin.registrations.delete_all_confirm');
-        $r->get('/admin/registrations/delete-by-ip', [RegistrationModerationController::class, 'deleteByIpConfirm'])->name('admin.registrations.delete_by_ip_confirm');
-        $r->post('/admin/registrations/approve-all', [RegistrationModerationController::class, 'approveAll'])->name('admin.registrations.approve_all');
-        $r->post('/admin/registrations/delete', [RegistrationModerationController::class, 'delete'])->name('admin.registrations.delete');
-        $r->post('/admin/registrations/delete-all', [RegistrationModerationController::class, 'deleteAll'])->name('admin.registrations.delete_all');
-        $r->post('/admin/registrations/delete-by-ip', [RegistrationModerationController::class, 'deleteByIp'])->name('admin.registrations.delete_by_ip');
-        $r->get('/admin/ads', [AdsController::class, 'index'])->name('admin.ads');
-        $r->get('/admin/ads/new', [AdsController::class, 'newForm'])->name('admin.ads.new');
-        $r->post('/admin/ads', [AdsController::class, 'store'])->name('admin.ads.store');
-        $r->get('/admin/ads/clear', [AdsController::class, 'clearConfirm'])->name('admin.ads.clear_confirm');
-        $r->post('/admin/ads/clear', [AdsController::class, 'clear'])->name('admin.ads.clear');
-        $r->get('/admin/ads/{id:number}/edit', [AdsController::class, 'editForm'])->name('admin.ads.edit');
-        $r->post('/admin/ads/{id:number}/up', [AdsController::class, 'up'])->name('admin.ads.up');
-        $r->post('/admin/ads/{id:number}/down', [AdsController::class, 'down'])->name('admin.ads.down');
-        $r->post('/admin/ads/{id:number}/toggle', [AdsController::class, 'toggle'])->name('admin.ads.toggle');
-        $r->post('/admin/ads/{id:number}/restart', [AdsController::class, 'restart'])->name('admin.ads.restart');
-        $r->get('/admin/ads/{id:number}/delete', [AdsController::class, 'deleteConfirm'])->name('admin.ads.delete_confirm');
-        $r->post('/admin/ads/{id:number}/delete', [AdsController::class, 'delete'])->name('admin.ads.delete');
+        // The accounts. Who may change which account is decided further by the use cases: the
+        // permission of the action and the place in the hierarchy, as for the profile of the site.
+        $r->group('', function (RouteCollection $g): void {
+            $g->get('/admin/users', UserListController::class)->name('admin.users');
+            $g->get('/admin/users/{id:number}', UserCardController::class)->name('admin.users.view');
+            $g->get('/admin/users/{id:number}/edit', [UserEditController::class, 'form'])->name('admin.users.edit');
+            $g->post('/admin/users/{id:number}/edit', [UserEditController::class, 'save'])->name('admin.users.edit.save');
+            $g->get('/admin/users/{id:number}/password', [UserEditController::class, 'passwordForm'])->name('admin.users.password');
+            $g->post('/admin/users/{id:number}/password', [UserEditController::class, 'savePassword'])->name('admin.users.password.save');
+            $g->get('/admin/users/{id:number}/reset-settings', [UserEditController::class, 'resetConfirm'])->name('admin.users.reset_settings');
+            $g->post('/admin/users/{id:number}/reset-settings', [UserEditController::class, 'reset'])->name('admin.users.reset_settings.run');
+            // The bans, by the rules of BanAccess, checked by the controller.
+            $g->get('/admin/users/{id:number}/bans', [UserBansController::class, 'index'])->name('admin.users.bans');
+            $g->get('/admin/users/{id:number}/bans/new', [UserBansController::class, 'createForm'])->name('admin.users.bans.new');
+            $g->post('/admin/users/{id:number}/bans/new', [UserBansController::class, 'create'])->name('admin.users.bans.create');
+            $g->get('/admin/users/{id:number}/bans/clear', [UserBansController::class, 'clearConfirm'])->name('admin.users.bans.clear');
+            $g->post('/admin/users/{id:number}/bans/clear', [UserBansController::class, 'clear'])->name('admin.users.bans.clear.run');
+            $g->get('/admin/users/{id:number}/bans/{banId:number}/lift', [UserBansController::class, 'liftConfirm'])->name('admin.users.bans.lift');
+            $g->post('/admin/users/{id:number}/bans/{banId:number}/lift', [UserBansController::class, 'lift'])->name('admin.users.bans.lift.run');
+            $g->get('/admin/users/{id:number}/bans/{banId:number}/delete', [UserBansController::class, 'deleteConfirm'])->name('admin.users.bans.delete');
+            $g->post('/admin/users/{id:number}/bans/{banId:number}/delete', [UserBansController::class, 'delete'])->name('admin.users.bans.delete.run');
+            $g->get('/admin/users/{id:number}/roles', [UserRolesController::class, 'form'])->name('admin.users.roles');
+            $g->post('/admin/users/{id:number}/roles', [UserRolesController::class, 'save'])->name('admin.users.roles.save');
+        })->permission(CorePermissions::USERS_VIEW)->adminArea();
+
+        // Looking up an address names the accounts behind it.
+        $r->group('', function (RouteCollection $g): void {
+            $g->get('/admin/ip-whois', IpWhoisController::class)->name('admin.ip_whois');
+            $g->get('/admin/ip-search', IpSearchController::class)->name('admin.ip_search');
+            $g->get('/admin/ip-search/{mode}', IpSearchController::class)
+                ->name('admin.ip_search.mode')
+                ->requirements(['mode' => 'history']);
+        })->permission(CorePermissions::USERS_ORIGIN_VIEW)->adminArea();
+
+        $r->get('/admin/bans', BanListController::class)
+            ->name('admin.bans')
+            ->permission(CorePermissions::USERS_BANS_VIEW);
+
+        $r->group('', function (RouteCollection $g): void {
+            $g->post('/admin/registrations/approve', [RegistrationModerationController::class, 'approve'])->name('admin.registrations.approve');
+            $g->post('/admin/registrations/confirm-email', [RegistrationModerationController::class, 'confirmEmail'])->name('admin.registrations.confirm_email');
+            // Removing is confirmed first: the dialog says what would go (see the controller).
+            $g->get('/admin/registrations/{id:number}/delete', [RegistrationModerationController::class, 'deleteConfirm'])->name('admin.registrations.delete_confirm');
+            $g->get('/admin/registrations/delete-all', [RegistrationModerationController::class, 'deleteAllConfirm'])->name('admin.registrations.delete_all_confirm');
+            $g->get('/admin/registrations/delete-by-ip', [RegistrationModerationController::class, 'deleteByIpConfirm'])->name('admin.registrations.delete_by_ip_confirm');
+            $g->post('/admin/registrations/approve-all', [RegistrationModerationController::class, 'approveAll'])->name('admin.registrations.approve_all');
+            $g->post('/admin/registrations/delete', [RegistrationModerationController::class, 'delete'])->name('admin.registrations.delete');
+            $g->post('/admin/registrations/delete-all', [RegistrationModerationController::class, 'deleteAll'])->name('admin.registrations.delete_all');
+            $g->post('/admin/registrations/delete-by-ip', [RegistrationModerationController::class, 'deleteByIp'])->name('admin.registrations.delete_by_ip');
+        })->permission(CorePermissions::USERS_REGISTRATIONS_MODERATE)->adminArea();
+
+        $r->group('', function (RouteCollection $g): void {
+            $g->get('/admin/ads', [AdsController::class, 'index'])->name('admin.ads');
+            $g->get('/admin/ads/new', [AdsController::class, 'newForm'])->name('admin.ads.new');
+            $g->post('/admin/ads', [AdsController::class, 'store'])->name('admin.ads.store');
+            $g->get('/admin/ads/clear', [AdsController::class, 'clearConfirm'])->name('admin.ads.clear_confirm');
+            $g->post('/admin/ads/clear', [AdsController::class, 'clear'])->name('admin.ads.clear');
+            $g->get('/admin/ads/{id:number}/edit', [AdsController::class, 'editForm'])->name('admin.ads.edit');
+            $g->post('/admin/ads/{id:number}/up', [AdsController::class, 'up'])->name('admin.ads.up');
+            $g->post('/admin/ads/{id:number}/down', [AdsController::class, 'down'])->name('admin.ads.down');
+            $g->post('/admin/ads/{id:number}/toggle', [AdsController::class, 'toggle'])->name('admin.ads.toggle');
+            $g->post('/admin/ads/{id:number}/restart', [AdsController::class, 'restart'])->name('admin.ads.restart');
+            $g->get('/admin/ads/{id:number}/delete', [AdsController::class, 'deleteConfirm'])->name('admin.ads.delete_confirm');
+            $g->post('/admin/ads/{id:number}/delete', [AdsController::class, 'delete'])->name('admin.ads.delete');
+        })->permission(AdminPermissions::ADS_MANAGE)->adminArea();
+
+        $r->group('', function (RouteCollection $g): void {
+            $g->get('/admin/emoticons', [EmoticonsController::class, 'index'])->name('admin.emoticons');
+            $g->post('/admin/emoticons', [EmoticonsController::class, 'rebuild'])->name('admin.emoticons.rebuild');
+        })->permission(AdminPermissions::SMILIES_MANAGE)->adminArea();
+
         // The modules of the site. Deliberately outside the super-admin group: installing a
         // module is running its code here, which is a permission of its own, and requiring
         // admin.settings.manage on top would mean it cannot be handed out separately.
@@ -149,9 +173,6 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/modules/upload', [ModuleUploadController::class, 'upload'])
             ->name('admin.modules.upload.store')
             ->permission(CorePermissions::MODULES_MANAGE);
-
-        $r->get('/admin/emoticons', [EmoticonsController::class, 'index'])->name('admin.emoticons');
-        $r->post('/admin/emoticons', [EmoticonsController::class, 'rebuild'])->name('admin.emoticons.rebuild');
 
         // The components of the panel, for whoever builds a page of it: open to everyone let in.
         $r->get('/admin/style-guide', StyleGuideController::class)->name('admin.style_guide');
@@ -217,5 +238,5 @@ return static function (RouteCollection $router): void {
         });
         $superGroup->addMiddleware(SuperAdminAccessMiddleware::class)->adminArea();
     });
-    $adminGroup->addMiddleware(AdminAccessMiddleware::class)->adminArea();
+    $adminGroup->adminArea();
 };

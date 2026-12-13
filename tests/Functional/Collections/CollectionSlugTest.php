@@ -35,7 +35,7 @@ final class CollectionSlugTest extends FunctionalTestCase
     public function testSlugPreviewUsesSchemaOrCollectionContentAccessAndRequiresCsrf(): void
     {
         $collection = Fixture::insert('collections', ['code' => 'editor-slugs', 'name' => 'Slugs', 'settings' => '{"_content_permission":"news.manage"}']);
-        $editor = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $editor = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $url = '/admin/collections/' . $collection . '/slug';
         self::assertSame(200, $this->postForm($url, ['name' => 'Привет'], $editor)->getStatusCode());
         self::assertSame(403, $this->postForm('/admin/collections/slug', ['name' => 'Привет'], $editor)->getStatusCode());

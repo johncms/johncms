@@ -553,6 +553,9 @@ The number is shown so that support for the old scheme is not removed while it i
       'Tables' => 'Таблицы',
       'Pagination' => 'Пагинация',
       'Dropdown menus' => 'Выпадающие меню',
+      'Open the list and the cards of the accounts in the panel' => 'Открывать список и карточки аккаунтов в панели',
+      'Approve and remove the registrations waiting for a moderator' => 'Одобрять и удалять регистрации, ожидающие модератора',
+      'Open the list of the bans of the whole site' => 'Открывать список банов всего сайта',
     ),
   ),
 );

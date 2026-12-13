@@ -89,7 +89,7 @@ final readonly class UserActionsMapper
 
         // An account nobody has let in yet goes alone or with the others that came from its
         // address; one that has lived on the site goes with what it leaves behind.
-        if (! $user->preg) {
+        if (! $user->preg && $this->mayModerateRegistrations()) {
             $actions['delete'] = $this->link('/admin/registrations/' . $user->id . '/delete?' . $backToList, __('Delete'), 'trash-2', true, true);
             $actions['delete_ip'] = $this->link('/admin/registrations/delete-by-ip?ip=' . (int) $user->getRawOriginal('ip') . '&' . $backToList, __('Remove IP'), 'trash-2', true, true);
         } elseif ($this->accessChecker->allows(CorePermissions::ADMIN_SETTINGS_MANAGE)) {
@@ -106,7 +106,7 @@ final readonly class UserActionsMapper
      */
     public function approve(User $user, string $returnUrl): ?array
     {
-        return $user->preg ? null : $this->post('/admin/registrations/approve', ['id' => $user->id, 'back' => $returnUrl], __('Approve'), 'check');
+        return $user->preg || ! $this->mayModerateRegistrations() ? null : $this->post('/admin/registrations/approve', ['id' => $user->id, 'back' => $returnUrl], __('Approve'), 'check');
     }
 
     /**
@@ -117,7 +117,7 @@ final readonly class UserActionsMapper
      */
     public function confirmEmail(User $user, string $returnUrl): ?array
     {
-        return $this->registration->awaitsEmailConfirmation($user)
+        return $this->registration->awaitsEmailConfirmation($user) && $this->mayModerateRegistrations()
             ? $this->post('/admin/registrations/confirm-email', ['id' => $user->id, 'back' => $returnUrl], __('Confirm the e-mail'), 'mail-check')
             : null;
     }
@@ -134,6 +134,12 @@ final readonly class UserActionsMapper
             $banned                                            => 'banned',
             default                                            => 'active',
         };
+    }
+
+    /** Letting in and removing the accounts that wait is a permission of its own. */
+    private function mayModerateRegistrations(): bool
+    {
+        return $this->accessChecker->allows(CorePermissions::USERS_REGISTRATIONS_MODERATE);
     }
 
     private function maySignIn(User $user): bool

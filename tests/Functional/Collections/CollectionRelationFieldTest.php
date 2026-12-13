@@ -192,7 +192,7 @@ final class CollectionRelationFieldTest extends FunctionalTestCase
         Manager::table('collections')->where('id', $this->target)->update(['settings' => json_encode(['_content_permission' => 'forum.manage'])]);
         $this->field($this->target);
         $target = $this->api->addItem(new CollectionItemFormDTO($this->target, null, 'secret', 'Secret target title', true, null, null, 100, null, null, []));
-        $editor = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $editor = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = '/admin/collections/' . $this->source;
         $response = $this->handleRequest($base . '/items/new', cookies: $this->actingAs($editor));
         self::assertSame(200, $response->getStatusCode());
@@ -200,7 +200,7 @@ final class CollectionRelationFieldTest extends FunctionalTestCase
         self::assertSame(403, $this->handleRequest($base . '/relations/related', cookies: $this->actingAs($editor))->getStatusCode());
         self::assertSame(403, $this->postForm($base . '/items', ['name' => 'Forged', 'sort' => '100', 'field_related' => (string) $target], $editor)->getStatusCode());
         self::assertSame(1, Manager::table('collection_items')->count());
-        $permitted = FunctionalUserFactory::createWithPermissions(['news.manage', 'forum.manage']);
+        $permitted = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage', 'forum.manage']);
         self::assertSame(200, $this->handleRequest($base . '/relations/related', cookies: $this->actingAs($permitted))->getStatusCode());
         self::assertSame(302, $this->postForm($base . '/items', ['name' => 'Authorized', 'sort' => '100', 'field_related' => (string) $target], $permitted)->getStatusCode());
     }
@@ -213,7 +213,7 @@ final class CollectionRelationFieldTest extends FunctionalTestCase
         $linked = $this->api->addItem($this->form($this->target, 'linked'));
         $other = $this->api->addItem($this->form($this->target, 'other'));
         $source = $this->api->addItem($this->form($this->source, 'source', (string) $linked));
-        $editor = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $editor = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $form = ['id' => (string) $source, 'name' => 'Renamed', 'code' => 'source', 'sort' => '100', 'active' => '1'];
         self::assertSame(302, $this->postForm('/admin/collections/' . $this->source . '/items', $form + ['field_related' => (string) $linked], $editor)->getStatusCode());
         self::assertSame('Renamed', $this->api->getItem($source)->name);
@@ -231,7 +231,7 @@ final class CollectionRelationFieldTest extends FunctionalTestCase
         // A source-specific permission is enough for editing the source, but not its target.
         Manager::table('collections')->where('id', $this->source)->update(['settings' => json_encode(['_content_permission' => 'news.manage'])]);
         $access->method('allows')->willReturnCallback(static fn (string $permission): bool => $permission === 'news.manage');
-        $this->handleRequest('/admin/collections/' . $this->source . '/items', cookies: $this->actingAs(FunctionalUserFactory::createWithPermissions(['news.manage'])));
+        $this->handleRequest('/admin/collections/' . $this->source . '/items', cookies: $this->actingAs(FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage'])));
         $guard = new EnsureCollectionContentAccessUseCase($access, $this->container()->get(ContentCollectionRepositoryInterface::class));
         $api = new CollectionsUserApi(
             $guard, $this->api, $this->container()->get(CollectionSectionsApiInterface::class), $this->container()->get(CurrentUser::class),

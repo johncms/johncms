@@ -439,6 +439,7 @@
       'Start the first one.' => 'Начните первую.',
       'Users' => 'Пользователи',
       'Guests' => 'Гости',
+      'Manage the sections of the forum in the panel' => 'Управлять разделами форума в панели',
     ),
   ),
 );

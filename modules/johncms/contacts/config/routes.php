@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use Johncms\Modules\Admin\Application\Middlewares\AdminAccessMiddleware;
+use Johncms\Modules\Contacts\Application\Services\ContactsPermissions;
 use Johncms\Modules\Contacts\Application\Controllers\Admin\ContactMessageDeleteController;
 use Johncms\Modules\Contacts\Application\Controllers\Admin\ContactMessageListController;
 use Johncms\Modules\Contacts\Application\Controllers\Admin\ContactMessageViewController;
@@ -23,5 +23,5 @@ return static function (RouteCollection $router): void {
             ->name('admin.contacts.messages.view');
         $r->map(['GET', 'POST'], '/admin/contacts/messages/{id:number}/delete', ContactMessageDeleteController::class)
             ->name('admin.contacts.messages.delete');
-    })->addMiddleware(AdminAccessMiddleware::class)->adminArea();
+    })->permission(ContactsPermissions::MANAGE)->adminArea();
 };

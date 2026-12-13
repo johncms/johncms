@@ -14,7 +14,7 @@ final class SystemCheckTest extends FunctionalTestCase
 {
     public function testThePageIncludesCoreAndModuleChecksWithoutRunningWriteProbes(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions([AdminPermissions::SYSTEM_CHECK]);
+        $user = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, AdminPermissions::SYSTEM_CHECK]);
         $response = $this->handleRequest('/admin/system_check', cookies: $this->actingAs($user), catch: false);
         self::assertSame(200, $response->getStatusCode());
         $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
@@ -36,7 +36,7 @@ final class SystemCheckTest extends FunctionalTestCase
 
     public function testActiveChecksRequireACsrfToken(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions([AdminPermissions::SYSTEM_CHECK]);
+        $user = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, AdminPermissions::SYSTEM_CHECK]);
         $response = $this->handleRequest('/admin/system_check', 'POST', ['run_probes' => '1'], cookies: $this->actingAs($user));
         self::assertSame(403, $response->getStatusCode());
     }

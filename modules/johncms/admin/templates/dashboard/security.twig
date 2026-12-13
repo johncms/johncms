@@ -24,7 +24,7 @@
                     tone: security.failedSignIns ? 'danger' : '',
                 } only %}
             {% endif %}
-            {% include '@admin/components/ui/stat-card.twig' with {label: __('Active bans'), value: security.activeBans, url: '/admin/bans'} only %}
+            {% include '@admin/components/ui/stat-card.twig' with {label: __('Active bans'), value: security.activeBans, url: can('users.bans.view') ? '/admin/bans' : ''} only %}
             {% include '@admin/components/ui/stat-card.twig' with {label: __('Bans issued today'), value: security.bansToday} only %}
         </div>
 

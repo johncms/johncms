@@ -154,7 +154,7 @@ msgid "Watching the photo album"
 msgstr ""
 
 #: config/places.global.php:16
-#: system/src/Auth/Authorization/CorePermissions.php:103
+#: system/src/Auth/Authorization/CorePermissions.php:116
 msgid "Users"
 msgstr ""
 
@@ -257,100 +257,112 @@ msgstr ""
 msgid "Back"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:101
+#: system/src/Auth/Authorization/CorePermissions.php:114
 msgid "Admin panel"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:102
+#: system/src/Auth/Authorization/CorePermissions.php:115
 #: system/src/Users/Bans/BanManager.php:84
 msgid "System"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:119
+#: system/src/Auth/Authorization/CorePermissions.php:132
 msgid "Access the admin panel"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:126
+#: system/src/Auth/Authorization/CorePermissions.php:139
 msgid "Change system settings"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:132
+#: system/src/Auth/Authorization/CorePermissions.php:145
 msgid "Manage roles and permissions"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:139
+#: system/src/Auth/Authorization/CorePermissions.php:152
 msgid "See error details and the developer panel"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:146
+#: system/src/Auth/Authorization/CorePermissions.php:159
 msgid "Post without waiting out the full antiflood delay"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:153
+#: system/src/Auth/Authorization/CorePermissions.php:166
 msgid "Use the smilies kept for the staff"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:160
+#: system/src/Auth/Authorization/CorePermissions.php:173
 msgid "Moderate the comments of the modules"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:167
+#: system/src/Auth/Authorization/CorePermissions.php:180
 msgid "Mention people without the hourly limit and the account age limit"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:175
+#: system/src/Auth/Authorization/CorePermissions.php:188
 msgid "Install and remove modules"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:181
+#: system/src/Auth/Authorization/CorePermissions.php:194
 msgid "See where a visitor is on the site and where they came from"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:188
+#: system/src/Auth/Authorization/CorePermissions.php:201
 msgid "Browse the site as another user"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:195
+#: system/src/Auth/Authorization/CorePermissions.php:208
+msgid "Open the list and the cards of the accounts in the panel"
+msgstr ""
+
+#: system/src/Auth/Authorization/CorePermissions.php:215
+msgid "Approve and remove the registrations waiting for a moderator"
+msgstr ""
+
+#: system/src/Auth/Authorization/CorePermissions.php:222
+msgid "Open the list of the bans of the whole site"
+msgstr ""
+
+#: system/src/Auth/Authorization/CorePermissions.php:229
 msgid "Open an account awaiting confirmation"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:202
+#: system/src/Auth/Authorization/CorePermissions.php:236
 msgid "Edit the profile of another account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:209
+#: system/src/Auth/Authorization/CorePermissions.php:243
 msgid "Change the password of another account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:216
+#: system/src/Auth/Authorization/CorePermissions.php:250
 msgid "Reset the settings of another account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:223
+#: system/src/Auth/Authorization/CorePermissions.php:257
 msgid "Read the notes the staff keep about an account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:230
+#: system/src/Auth/Authorization/CorePermissions.php:264
 msgid "Read the e-mail address of an account that hides it"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:237
+#: system/src/Auth/Authorization/CorePermissions.php:271
 msgid "Ban from the site, private messages, comments and the guestbook"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:244
+#: system/src/Auth/Authorization/CorePermissions.php:278
 msgid "Ban from the forum"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:251
+#: system/src/Auth/Authorization/CorePermissions.php:285
 msgid "Ban from the library"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:258
+#: system/src/Auth/Authorization/CorePermissions.php:292
 msgid "Ban without an end date and lift a ban"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:265
+#: system/src/Auth/Authorization/CorePermissions.php:299
 msgid "Delete the record of a ban"
 msgstr ""
 
@@ -492,7 +504,7 @@ msgstr ""
 #: system/src/Comments/Application/CommentAccess.php:137
 #: system/src/Comments/Application/CommentAccess.php:147
 #: system/src/Http/EditorImageUploadResponder.php:103
-#: system/src/Http/ExceptionResponseFactory.php:128
+#: system/src/Http/ExceptionResponseFactory.php:129
 #: themes/default/templates/components/style-guide/examples/messages.twig:11
 #: themes/default/templates/components/style-guide/examples/toasts.twig:6
 #: modules/johncms/online/templates/public/components/ip-details.twig:72
@@ -1166,23 +1178,23 @@ msgstr ""
 msgid "Reload the page and submit the form again."
 msgstr ""
 
-#: system/src/Http/ExceptionResponseFactory.php:129
+#: system/src/Http/ExceptionResponseFactory.php:130
 msgid "You are not allowed to open this page."
 msgstr ""
 
-#: system/src/Http/ExceptionResponseFactory.php:155
+#: system/src/Http/ExceptionResponseFactory.php:156
 msgid "The action was not confirmed"
 msgstr ""
 
-#: system/src/Http/ExceptionResponseFactory.php:156
+#: system/src/Http/ExceptionResponseFactory.php:157
 msgid "Nothing was changed. Reload the page and try again."
 msgstr ""
 
-#: system/src/Http/ExceptionResponseFactory.php:196
+#: system/src/Http/ExceptionResponseFactory.php:197
 msgid "Bad Request"
 msgstr ""
 
-#: system/src/Http/ExceptionResponseFactory.php:211
+#: system/src/Http/ExceptionResponseFactory.php:212
 msgid "The operation was committed, but follow-up actions failed. Check the logs and rebuild derived data; do not repeat the operation."
 msgstr ""
 

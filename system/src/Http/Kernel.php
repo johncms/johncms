@@ -17,6 +17,7 @@ use Johncms\Exceptions\HttpRedirectException;
 use Johncms\Exceptions\MethodNotAllowedException;
 use Johncms\Exceptions\PageNotFoundException;
 use Johncms\Http\Controller\ActionInvoker;
+use Johncms\Http\Middleware\AdminAreaAccessMiddleware;
 use Johncms\Http\Middleware\CsrfMiddleware;
 use Johncms\Http\Middleware\ImpersonationAuditMiddleware;
 use Johncms\Http\Middleware\LanguageSwitchMiddleware;
@@ -288,6 +289,8 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
         // not, and rendered the whole menu in the source English.
         if ($match->adminArea) {
             $this->adminAreaContext->enter();
+            // A refusal further down answers with the page of the panel.
+            $request->attributes->set(Route::ADMIN_AREA_ATTRIBUTE, true);
         }
 
         // The handler passed to the pipeline already returns a Response: normalizing here, before
@@ -304,6 +307,10 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
                 // Before the middlewares of the route, so a forged request is rejected without
                 // reaching the logic of the module. Routes opt out with Route::withoutCsrf().
                 ...($match->csrfExempt ? [] : [CsrfMiddleware::class]),
+                // The gate of the panel, before the permission of the route: a guest is sent to the
+                // sign-in screen of the panel rather than to the one of the site, and the screen of
+                // a module never has to repeat it.
+                ...($match->adminArea && ! $match->adminAreaOpen ? [AdminAreaAccessMiddleware::class] : []),
                 // Before the middlewares of the route: whoever may not open the route at all has
                 // no business reaching the guards of the module behind it.
                 ...($match->permission !== null ? [RequirePermissionMiddleware::class] : []),

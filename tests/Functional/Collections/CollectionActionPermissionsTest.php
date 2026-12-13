@@ -35,7 +35,7 @@ final class CollectionActionPermissionsTest extends FunctionalTestCase
 
     public function testEditorCanSaveTextButCannotPublishOrCreateOrDeleteThroughHttpOrApi(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage', Permissions::EDIT]);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage', Permissions::EDIT]);
         $base = '/admin/collections/' . $this->collection . '/items';
         $html = (string) $this->handleRequest($base . '/' . $this->item . '/edit', cookies: $this->actingAs($user))->getContent();
         $document = HTMLDocument::createFromString($html, LIBXML_NOERROR);
@@ -68,12 +68,12 @@ final class CollectionActionPermissionsTest extends FunctionalTestCase
 
     public function testCreatorWithoutPublishingPermissionCreatesDraftsAndReadOnlyUsersSeeNoWriteActions(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage', Permissions::CREATE]);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage', Permissions::CREATE]);
         $base = '/admin/collections/' . $this->collection . '/items';
         self::assertSame(302, $this->postForm($base, ['name' => 'New draft', 'sort' => '100'], $user)->getStatusCode());
         self::assertSame(0, Capsule::table('collection_items')->where('name', 'New draft')->value('active'));
         self::assertSame(403, $this->postForm($base, ['name' => 'Forbidden publication', 'sort' => '100', 'active' => '1'], $user)->getStatusCode());
-        $reader = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $reader = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $html = (string) $this->handleRequest($base, cookies: $this->actingAs($reader))->getContent();
         $document = HTMLDocument::createFromString($html, LIBXML_NOERROR);
         self::assertNull($document->querySelector('a[href*="/items/new"]'));
@@ -87,7 +87,7 @@ final class CollectionActionPermissionsTest extends FunctionalTestCase
     {
         Capsule::table('collection_items')->where('id', $this->item)->update(['active' => 1, 'active_from' => '2020-01-01 12:34:56', 'active_to' => '2030-01-01 12:34:57']);
         $section = Fixture::insert('collection_sections', ['collection_id' => $this->collection, 'name' => 'Target', 'code' => 'target', 'active' => 1]);
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage', Permissions::EDIT]);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage', Permissions::EDIT]);
         $base = '/admin/collections/' . $this->collection . '/items';
         self::assertSame(302, $this->postForm($base, ['id' => $this->item, 'name' => 'Edited publication', 'code' => 'draft', 'sort' => '100'], $user)->getStatusCode());
         $row = Capsule::table('collection_items')->where('id', $this->item)->first();
@@ -113,7 +113,7 @@ final class CollectionActionPermissionsTest extends FunctionalTestCase
     public function testSectionManagerCannotActivateOrMoveActiveSectionsWithoutPublishingPermission(): void
     {
         $section = Fixture::insert('collection_sections', ['collection_id' => $this->collection, 'name' => 'Visible', 'code' => 'visible', 'active' => 1]);
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage', Permissions::SECTIONS]);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage', Permissions::SECTIONS]);
         $base = '/admin/collections/' . $this->collection . '/sections';
         self::assertSame(302, $this->postForm($base, ['id' => $section, 'name' => 'Renamed', 'code' => 'visible', 'sort' => '100'], $user)->getStatusCode());
         self::assertSame(1, Capsule::table('collection_sections')->where('id', $section)->value('active'));

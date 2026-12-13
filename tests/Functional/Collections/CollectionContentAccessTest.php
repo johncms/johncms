@@ -45,7 +45,7 @@ final class CollectionContentAccessTest extends FunctionalTestCase
 
     public function testEditorCanFillOnlyTheirCollectionAndHasNoSchemaNavigation(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = CollectionWorkspaceMapper::url($this->collection);
         $response = $this->handleRequest($base, cookies: $this->actingAs($user));
         self::assertSame(200, $response->getStatusCode());
@@ -63,7 +63,7 @@ final class CollectionContentAccessTest extends FunctionalTestCase
 
     public function testForgedIdsAndDirectRoutesCannotEscapeTheAuthorizedCollection(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         foreach ([
             '/admin/collections',
             '/admin/collections/' . $this->collection . '/fields',

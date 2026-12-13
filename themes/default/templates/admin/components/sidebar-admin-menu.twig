@@ -8,6 +8,9 @@
     @var array usr_menu    The key of the active item of the "Users" section.
     @var array module_menu The same for the "Modules" section.
     @var array sys_menu    The same for the "System" section.
+
+    Entering the panel opens no screen of it by itself: each line is shown by the permission its
+    screen asks, so the moderator of one module sees only what they may open.
 #}
 {% set counters = admin_counters() %}
 {% set can_manage_site = can('admin.settings.manage') %}
@@ -34,12 +37,12 @@
         title: d__('admin', 'Users'),
         active: usr_menu,
         items: [
-            {key: 'search_ip', url: '/admin/ip-search', icon: 'search', title: d__('admin', 'Search')},
-            {key: 'ip_whois', url: '/admin/ip-whois', icon: 'network', title: d__('admin', 'IP Whois')},
-            {key: 'userlist', url: '/admin/users', icon: 'users', title: d__('admin', 'Users'), count: counters.registrations, tone: 'danger'},
+            {key: 'search_ip', url: '/admin/ip-search', icon: 'search', title: d__('admin', 'Search'), shown: can('users.origin.view')},
+            {key: 'ip_whois', url: '/admin/ip-whois', icon: 'network', title: d__('admin', 'IP Whois'), shown: can('users.origin.view')},
+            {key: 'userlist', url: '/admin/users', icon: 'users', title: d__('admin', 'Users'), count: counters.registrations, tone: 'danger', shown: can('users.view')},
             {key: 'roles', url: '/admin/roles', icon: 'key-round', title: d__('admin', 'Roles'), shown: can('admin.roles.manage')},
             {key: 'auth_log', url: '/admin/auth-log', icon: 'history', title: d__('admin', 'Sign-in log'), shown: can('admin.auth_log.view')},
-            {key: 'ban_panel', url: '/admin/bans', icon: 'ban', title: d__('admin', 'Ban Panel'), count: counters.bans},
+            {key: 'ban_panel', url: '/admin/bans', icon: 'ban', title: d__('admin', 'Ban Panel'), count: counters.bans, shown: can('users.bans.view')},
             {key: 'comments', url: '/admin/comments', icon: 'message-square', title: d__('admin', 'Comments')},
             {key: 'usr_clean', url: '/admin/users/cleanup', icon: 'database', title: d__('admin', 'Database cleanup'), shown: can_manage_site},
             {key: 'antiflood', url: '/admin/antiflood', icon: 'gauge', title: d__('admin', 'Antiflood'), shown: can_manage_site},
@@ -50,12 +53,12 @@
         title: d__('admin', 'Modules'),
         active: module_menu,
         items: [
-            {key: 'forum', url: '/admin/forum', icon: 'messages-square', title: d__('admin', 'Forum')},
+            {key: 'forum', url: '/admin/forum', icon: 'messages-square', title: d__('admin', 'Forum'), shown: can('forum.sections.manage')},
             {key: 'collections', url: '/admin/collections', icon: 'layout-grid', title: d__('admin', 'Collections'), shown: can('collections.manage')},
-            {key: 'ads', url: '/admin/ads', icon: 'megaphone', title: d__('admin', 'Advertisement')},
-            {key: 'consents', url: '/admin/consents', icon: 'clipboard-check', title: d__('admin', 'Consents')},
-            {key: 'contacts', url: '/admin/contacts', icon: 'inbox', title: d__('admin', 'Contacts')},
-            {key: 'cookie_banner', url: '/admin/cookie-banner', icon: 'cookie', title: d__('admin', 'Cookie banner')},
+            {key: 'ads', url: '/admin/ads', icon: 'megaphone', title: d__('admin', 'Advertisement'), shown: can('admin.ads.manage')},
+            {key: 'consents', url: '/admin/consents', icon: 'clipboard-check', title: d__('admin', 'Consents'), shown: can('consent.manage')},
+            {key: 'contacts', url: '/admin/contacts', icon: 'inbox', title: d__('admin', 'Contacts'), shown: can('contacts.manage')},
+            {key: 'cookie_banner', url: '/admin/cookie-banner', icon: 'cookie', title: d__('admin', 'Cookie banner'), shown: can('consent.manage')},
             {key: 'counters', url: '/admin/counters', icon: 'chart-column', title: d__('admin', 'Counters'), shown: can_manage_site},
             {key: 'modules', url: '/admin/modules', icon: 'puzzle', title: d__('admin', 'Manage modules'), shown: can('system.modules.manage')},
         ]|merge(module_items),
@@ -64,11 +67,11 @@
         title: d__('admin', 'System'),
         active: sys_menu,
         items: [
-            {key: 'settings', url: '/admin/settings', icon: 'settings', title: d__('admin', 'Settings')},
-            {key: 'emoticons', url: '/admin/emoticons', icon: 'smile', title: d__('admin', 'Smilies')},
-            {key: 'languages', url: '/admin/languages', icon: 'languages', title: d__('admin', 'Language Settings')},
-            {key: 'system_check', url: '/admin/system_check/', icon: 'stethoscope', title: d__('admin', 'System check')},
-            {key: 'maintenance', url: '/admin/maintenance', icon: 'wrench', title: d__('admin', 'Maintenance')},
+            {key: 'settings', url: '/admin/settings', icon: 'settings', title: d__('admin', 'Settings'), shown: can_manage_site},
+            {key: 'emoticons', url: '/admin/emoticons', icon: 'smile', title: d__('admin', 'Smilies'), shown: can('admin.smilies.manage')},
+            {key: 'languages', url: '/admin/languages', icon: 'languages', title: d__('admin', 'Language Settings'), shown: can_manage_site},
+            {key: 'system_check', url: '/admin/system_check/', icon: 'stethoscope', title: d__('admin', 'System check'), shown: can('admin.system_check')},
+            {key: 'maintenance', url: '/admin/maintenance', icon: 'wrench', title: d__('admin', 'Maintenance'), shown: can_manage_site},
             {key: 'style_guide', url: '/admin/style-guide', icon: 'palette', title: d__('admin', 'Style guide')},
         ],
     },

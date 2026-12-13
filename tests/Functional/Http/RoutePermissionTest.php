@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Http;
 
+use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Modules\News\Application\Services\NewsPermissions;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\RouteCollection;
@@ -23,8 +24,9 @@ final class RoutePermissionTest extends FunctionalTestCase
     {
         $response = $this->handleRequest('/admin/news/settings');
 
+        // A page of the panel: its own sign-in screen.
         self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
-        self::assertSame('/login', $response->headers->get('Location'));
+        self::assertSame('/admin/login', $response->headers->get('Location'));
     }
 
     /**
@@ -45,11 +47,23 @@ final class RoutePermissionTest extends FunctionalTestCase
 
     public function testTheOneHoldingThePermissionIsLetIn(): void
     {
-        $editor = FunctionalUserFactory::createWithPermissions([NewsPermissions::MANAGE]);
+        $editor = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, NewsPermissions::MANAGE]);
 
         $response = $this->handleRequest('/admin/news/settings', cookies: $this->actingAs($editor));
 
         self::assertSame(Response::HTTP_OK, $response->getStatusCode());
+    }
+
+    /**
+     * The page belongs to the panel, and the panel asks admin.access of every page of it.
+     */
+    public function testThePermissionOfASectionDoesNotOpenThePanel(): void
+    {
+        $editor = FunctionalUserFactory::createWithPermissions([NewsPermissions::MANAGE]);
+
+        $response = $this->handleRequest('/admin/news/settings', cookies: $this->actingAs($editor));
+
+        self::assertSame(Response::HTTP_FORBIDDEN, $response->getStatusCode());
     }
 
     /**

@@ -170,6 +170,12 @@ in the source English — which is exactly what the news section did until this 
 Group settings do **not** propagate into a nested group: a group inside a group declares its own
 `->adminArea()`, the same way it declares its own middleware.
 
+`->adminArea()` is also the gate of the panel: the kernel asks `admin.access` of the page on top of
+its own permission. `admin.access` only lets a visitor in — the dashboard, their notifications —
+and every screen asks a permission of its own, so always declare one (`->permission(...)`) and
+never rely on the entrance alone. That is what lets the moderator of one module hold
+`admin.access`. Do not add an access middleware of your own for the panel.
+
 ## Getting into the menus
 
 A module that nobody can find is a module nobody uses, and both menus are templates of the theme.

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use Johncms\Modules\Admin\Application\Middlewares\AdminAccessMiddleware;
+use Johncms\Modules\Consent\Application\Services\ConsentPermissions;
 use Johncms\Modules\Consent\Application\Controllers\Admin\ConsentDeleteController;
 use Johncms\Modules\Consent\Application\Controllers\Admin\CookieBannerController;
 use Johncms\Modules\Consent\Application\Controllers\Admin\ConsentEditController;
@@ -26,5 +26,5 @@ return static function (RouteCollection $router): void {
         // Admin: cookie banner settings.
         $r->get('/admin/cookie-banner', [CookieBannerController::class, 'form'])->name('admin.cookie_banner');
         $r->post('/admin/cookie-banner', [CookieBannerController::class, 'save'])->name('admin.cookie_banner.save');
-    })->addMiddleware(AdminAccessMiddleware::class)->adminArea();
+    })->permission(ConsentPermissions::MANAGE)->adminArea();
 };

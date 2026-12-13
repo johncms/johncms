@@ -49,6 +49,9 @@ final class ForumPermissions implements PermissionProviderInterface
     /** Fill in the keywords and the description of a topic. */
     public const TOPIC_META_MANAGE = 'forum.topic.meta.manage';
 
+    /** Open the forum in the panel: add, change, reorder and close its sections. */
+    public const SECTIONS_MANAGE = 'forum.sections.manage';
+
     /** Delete a section of the forum together with the topics and the posts inside it. */
     public const STRUCTURE_DESTROY = 'forum.structure.destroy';
 
@@ -139,6 +142,13 @@ final class ForumPermissions implements PermissionProviderInterface
                 d__('forum', 'Fill in the keywords and the description of a topic'),
                 $group,
                 $moderators
+            ),
+            new PermissionDefinition(
+                self::SECTIONS_MANAGE,
+                self::GROUP,
+                d__('forum', 'Manage the sections of the forum in the panel'),
+                $group,
+                $administrators
             ),
             new PermissionDefinition(
                 self::STRUCTURE_DESTROY,

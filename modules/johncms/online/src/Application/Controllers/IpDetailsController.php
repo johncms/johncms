@@ -65,7 +65,7 @@ final readonly class IpDetailsController
     /** @return array{string, ?IpRegistration} */
     private function lookup(string $ip): array
     {
-        if (! $this->accessChecker->allows(CorePermissions::ADMIN_ACCESS)) {
+        if (! $this->accessChecker->allows(CorePermissions::USERS_ORIGIN_VIEW)) {
             return ['restricted', null];
         }
 

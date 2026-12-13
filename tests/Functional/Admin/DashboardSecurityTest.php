@@ -89,11 +89,21 @@ final class DashboardSecurityTest extends FunctionalTestCase
     {
         $this->refuse('203.0.113.7', 10);
 
-        $page = $this->dashboardOf(FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]));
+        $page = $this->dashboardOf(FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_BANS_VIEW]));
 
         self::assertNotNull($page->querySelector('.admin-security a[href="/admin/bans"]'));
         self::assertNull($page->querySelector('a[href^="/admin/auth-log"]'), 'Neither in the block nor among the lines that need attention.');
         self::assertSame([], $this->texts($page, 'a.admin-security__ip'));
+    }
+
+    /**
+     * The number of the bans is still shown; it leads to their list only for whoever may open it.
+     */
+    public function testTheBansLeadToTheirListOnlyForWhoeverMayOpenIt(): void
+    {
+        $page = $this->dashboardOf(FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]));
+
+        self::assertNull($page->querySelector('a[href="/admin/bans"]'));
     }
 
     private function refuse(string $ip, int $times): void

@@ -121,9 +121,10 @@ final readonly class ExceptionResponseFactory
      * A refusal: the visitor is signed in and the route is not theirs to open.
      *
      * Negotiated like the CSRF failure above, and for the same reason — the components of the
-     * theme read response.data.message.
+     * theme read response.data.message. A page of the panel answers with the page of the panel,
+     * not with that of the site.
      */
-    public function forbidden(bool $wantsJson = false, ?string $message = null): Response
+    public function forbidden(bool $wantsJson = false, ?string $message = null, bool $adminArea = false): Response
     {
         $title = d__('system', 'Access denied');
         $message ??= d__('system', 'You are not allowed to open this page.');
@@ -134,7 +135,7 @@ final readonly class ExceptionResponseFactory
 
         try {
             $body = $this->renderer->render(
-                '@theme/pages/errors/403.twig',
+                $adminArea ? '@admin/pages/errors/403.twig' : '@theme/pages/errors/403.twig',
                 ['title' => $title, 'message' => $message]
             );
         } catch (Throwable $throwable) {

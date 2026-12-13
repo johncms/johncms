@@ -195,7 +195,7 @@ final class CollectionPublicationTest extends FunctionalTestCase
         $url = '/admin/collections/' . $this->collection . '/items/' . $id . '/preview';
         self::assertContains($this->handleRequest($url)->getStatusCode(), [302, 403]);
         self::assertSame(403, $this->handleRequest($url, cookies: $this->actingAs(FunctionalUserFactory::create()))->getStatusCode());
-        $editor = FunctionalUserFactory::createWithPermissions([CollectionsPermissions::MANAGE]);
+        $editor = FunctionalUserFactory::createWithPermissions(['admin.access', CollectionsPermissions::MANAGE]);
         $response = $this->handleRequest($url, cookies: $this->actingAs($editor));
         self::assertSame(200, $response->getStatusCode());
         self::assertStringContainsString('Draft body', (string) $response->getContent());

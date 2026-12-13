@@ -897,6 +897,8 @@
         3 => '%d сообщений',
       ),
       'Confirm all' => 'Подтвердить всех',
+      'Manage the advertisement' => 'Управлять рекламой',
+      'Rebuild the catalogue of the smilies' => 'Пересобирать каталог смайлов',
     ),
   ),
 );

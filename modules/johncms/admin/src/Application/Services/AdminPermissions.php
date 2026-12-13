@@ -24,6 +24,12 @@ final class AdminPermissions implements PermissionProviderInterface
     /** Read the sign-in log: who signed in, what was refused, who changed whose roles. */
     public const AUTH_LOG_VIEW = 'admin.auth_log.view';
 
+    /** Add, change and remove the advertisement of the site. */
+    public const ADS_MANAGE = 'admin.ads.manage';
+
+    /** Rebuild the catalogue of the smilies from the files on disk. */
+    public const SMILIES_MANAGE = 'admin.smilies.manage';
+
     public function permissions(): iterable
     {
         $group = d__('admin', 'Admin Panel');
@@ -40,6 +46,20 @@ final class AdminPermissions implements PermissionProviderInterface
                 self::AUTH_LOG_VIEW,
                 self::GROUP,
                 d__('admin', 'Read the sign-in log'),
+                $group,
+                [SystemRole::Admin->value]
+            ),
+            new PermissionDefinition(
+                self::ADS_MANAGE,
+                self::GROUP,
+                d__('admin', 'Manage the advertisement'),
+                $group,
+                [SystemRole::Admin->value]
+            ),
+            new PermissionDefinition(
+                self::SMILIES_MANAGE,
+                self::GROUP,
+                d__('admin', 'Rebuild the catalogue of the smilies'),
                 $group,
                 [SystemRole::Admin->value]
             ),

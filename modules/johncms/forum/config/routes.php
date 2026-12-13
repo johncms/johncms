@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 use Johncms\Http\Middleware\RequireAuthMiddleware;
 use Johncms\Http\Middleware\RequireConfirmationMiddleware;
-use Johncms\Modules\Admin\Application\Middlewares\AdminAccessMiddleware;
 use Johncms\Modules\Admin\Application\Middlewares\SuperAdminAccessMiddleware;
 use Johncms\Modules\Forum\Application\Controllers\Admin\DeleteSectionController;
 use Johncms\Modules\Forum\Application\Controllers\Admin\ForumDashboardController;
@@ -57,9 +56,10 @@ use Johncms\Modules\Forum\Application\Middlewares\ForumBanMiddleware;
 use Johncms\Router\RouteCollection;
 
 return static function (RouteCollection $router): void {
-    // The forum as it is managed from the panel. Behind the gates of the panel rather than
-    // behind ForumAccessMiddleware: what these screens ask is "may this visitor administer the
-    // site", not "may this visitor read the forum".
+    // The forum as it is managed from the panel. Behind the gate of the panel and a permission
+    // of its own rather than behind ForumAccessMiddleware: what these screens ask is "may this
+    // visitor manage the forum", not "may this visitor read it". The hidden content keeps the
+    // permissions of its own routes.
     $adminGroup = $router->group('', function (RouteCollection $r): void {
         $r->get('/admin/forum', ForumDashboardController::class)->name('admin.forum');
         $r->get('/admin/forum/sections/new', [SectionFormController::class, 'create'])->name('admin.forum.sections.new');
@@ -87,7 +87,7 @@ return static function (RouteCollection $router): void {
         });
         $settingsGroup->addMiddleware(SuperAdminAccessMiddleware::class)->adminArea();
     });
-    $adminGroup->addMiddleware(AdminAccessMiddleware::class)->adminArea();
+    $adminGroup->permission(ForumPermissions::SECTIONS_MANAGE)->adminArea();
 
     // Upload file is a JSON API endpoint and keeps its own access check.
     $router->post('/forum/upload_file', UploadFileController::class)

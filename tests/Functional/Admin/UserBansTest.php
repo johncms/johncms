@@ -59,7 +59,7 @@ final class UserBansTest extends FunctionalTestCase
 
     public function testAModeratorOfTheForumIsOfferedAndGivenOnlyTheForumBan(): void
     {
-        $moderator = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_BAN_FORUM], level: 20);
+        $moderator = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_VIEW, CorePermissions::USERS_BAN_FORUM], level: 20);
         $member = FunctionalUserFactory::create();
         $cookies = $this->actingAs($moderator);
 

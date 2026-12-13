@@ -77,8 +77,8 @@ final class CollectionFileFieldTest extends FunctionalTestCase
             Fixture::insert('collection_file_links', ['file_id' => $id, 'item_id' => $item]);
         }
         $this->container()->get(CollectionSchemaApiInterface::class)->saveField(null, new CollectionFieldFormDTO($collection, 'attachment', 'Attachment', FieldType::File, false, false, 100));
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
-        $other = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
+        $other = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = '/admin/collections/' . $collection;
         $response = $this->handleRequest($base . '/files/attachment?q=visible', cookies: $this->actingAs($user));
         self::assertSame(200, $response->getStatusCode());

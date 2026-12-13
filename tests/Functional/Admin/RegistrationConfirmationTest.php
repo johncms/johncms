@@ -135,15 +135,21 @@ final class RegistrationConfirmationTest extends FunctionalTestCase
     }
 
     /**
-     * Moderating registrations is part of the panel itself: whoever may open it may let accounts
-     * in, remove the ones nobody has let in, and confirm an e-mail for its owner.
+     * Letting accounts in is a permission of its own: entering the panel is not enough for it.
      */
-    public function testAccessToThePanelIsEnoughToModerateRegistrations(): void
+    public function testModeratingRegistrationsIsAPermissionOfItsOwn(): void
     {
-        $staff = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $panel = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $staff = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_REGISTRATIONS_MODERATE]);
         $waiting = FunctionalUserFactory::create(['preg' => 0]);
+        $fields = ['id' => (string) $waiting->id, 'back' => '/admin/users?status=pending'];
 
-        $response = $this->postForm('/admin/registrations/approve', ['id' => (string) $waiting->id, 'back' => '/admin/users?status=pending'], $staff);
+        $refused = $this->postForm('/admin/registrations/approve', $fields, $panel);
+
+        self::assertSame(Response::HTTP_FORBIDDEN, $refused->getStatusCode());
+        self::assertFalse(User::query()->findOrFail($waiting->id)->preg);
+
+        $response = $this->postForm('/admin/registrations/approve', $fields, $staff);
 
         self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
         self::assertTrue(User::query()->findOrFail($waiting->id)->preg);

@@ -162,7 +162,7 @@ final class UserListTest extends FunctionalTestCase
     public function testAHiddenAddressAndTheOriginAreForWhoeverMayReadThem(): void
     {
         FunctionalUserFactory::create(['name' => 'Thranduil', 'mail' => 'hidden@example.com', 'mailvis' => 0]);
-        $moderator = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS], level: 20);
+        $moderator = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_VIEW], level: 20);
 
         $forModerator = $this->listOf('/admin/users?q=Thranduil', $moderator);
         self::assertStringContainsString('Thranduil', $forModerator);

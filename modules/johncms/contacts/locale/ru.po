@@ -297,3 +297,6 @@ msgstr "Оставьте это поле пустым"
 msgid "Send"
 msgstr "Отправить"
 
+
+msgid "Change the contacts and read the messages of visitors"
+msgstr "Изменять контакты и читать сообщения посетителей"

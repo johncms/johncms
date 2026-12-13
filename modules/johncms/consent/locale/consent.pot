@@ -15,6 +15,7 @@ msgstr ""
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:108
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentListController.php:32
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentLogController.php:33
+#: modules/johncms/consent/src/Application/Services/ConsentPermissions.php:29
 msgid "Consents"
 msgstr ""
 
@@ -55,6 +56,10 @@ msgstr ""
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:67
 msgid "Cookie banner"
+msgstr ""
+
+#: modules/johncms/consent/src/Application/Services/ConsentPermissions.php:28
+msgid "Manage the consents and the cookie banner"
 msgstr ""
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:31

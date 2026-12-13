@@ -33,6 +33,17 @@ final class DashboardMetricsTest extends FunctionalTestCase
         self::assertCount(7, $page->querySelectorAll('.admin-metric'));
     }
 
+    /**
+     * The number of the accounts is still shown; it leads to their list only for whoever may open it.
+     */
+    public function testTheCardOfTheAccountsLeadsToTheirListOnlyForWhoeverMayOpenIt(): void
+    {
+        $page = $this->dashboard([CorePermissions::ADMIN_ACCESS]);
+
+        self::assertNull($this->card($page, '/admin/users'));
+        self::assertCount(7, $page->querySelectorAll('.admin-metric'));
+    }
+
     public function testACardSaysTodayAndHowItMovedSinceTheDayBefore(): void
     {
         $now = time();
@@ -58,9 +69,12 @@ final class DashboardMetricsTest extends FunctionalTestCase
         self::assertNull($card->querySelector('.admin-metric__delta'));
     }
 
-    private function dashboard(): HTMLDocument
+    /**
+     * @param list<string> $permissions
+     */
+    private function dashboard(array $permissions = [CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_VIEW]): HTMLDocument
     {
-        $admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $admin = FunctionalUserFactory::createWithPermissions($permissions);
         $response = $this->handleRequest('/admin', cookies: $this->actingAs($admin));
 
         return HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);

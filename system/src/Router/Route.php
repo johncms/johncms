@@ -11,6 +11,7 @@ final class Route
     public const MODULE_ATTRIBUTE = '_module';
 
     public const ADMIN_AREA_ATTRIBUTE = '_admin_area';
+    public const ADMIN_AREA_OPEN_ATTRIBUTE = '_admin_area_open';
     public const CSRF_EXEMPT_ATTRIBUTE = '_csrf_exempt';
     public const PERMISSION_ATTRIBUTE = '_permission';
     public const PERMISSION_HIDDEN_ATTRIBUTE = '_permission_hidden';
@@ -104,13 +105,26 @@ final class Route
      * Marks the route as a page of the admin panel.
      *
      * What that buys is the panel context: the translations its layout and menu are written in,
-     * and the first link of the navigation chain. A module with a section of its own declares
+     * and the first link of the navigation chain — and the gate of the panel: the visitor needs
+     * admin.access on top of the permission of the route (see withoutAdminAccess()). A module with a section of its own declares
      * this — otherwise its pages render the menu of the panel in the source English, which is
      * exactly what happened to the news section.
      */
     public function adminArea(): self
     {
         $this->defaults[Route::ADMIN_AREA_ATTRIBUTE] = true;
+
+        return $this;
+    }
+
+    /**
+     * Lets a page of the panel open without admin.access. Every other page of the panel asks for
+     * it on top of its own permission; the one that cannot is the screen where a visitor signs in
+     * to get it. An exemption is a security decision, so it is written next to the route.
+     */
+    public function withoutAdminAccess(): self
+    {
+        $this->defaults[self::ADMIN_AREA_OPEN_ATTRIBUTE] = true;
 
         return $this;
     }

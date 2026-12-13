@@ -105,7 +105,7 @@ final class ForumPostPicturesTest extends FunctionalTestCase
         $author = FunctionalUserFactory::create();
         $picture = $this->upload($author);
         $this->post($author->id, $picture);
-        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::STRUCTURE_DESTROY]);
+        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE, ForumPermissions::STRUCTURE_DESTROY]);
 
         $this->postForm('/admin/forum/sections/' . $this->section . '/delete', ['mode' => 'destroy'], $owner);
 
@@ -118,7 +118,7 @@ final class ForumPostPicturesTest extends FunctionalTestCase
         $author = FunctionalUserFactory::create();
         $picture = $this->upload($author);
         $message = $this->post($author->id, $picture, hidden: true);
-        $purger = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::DELETED_VIEW, ForumPermissions::HIDDEN_PURGE]);
+        $purger = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE, ForumPermissions::DELETED_VIEW, ForumPermissions::HIDDEN_PURGE]);
 
         $this->postForm('/admin/forum/hidden/purge', ['confirmed' => '1'], $purger);
 

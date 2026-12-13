@@ -66,6 +66,7 @@
       'From 10 to 5000 characters.' => 'От 10 до 5000 символов.',
       'Leave this field empty' => 'Оставьте это поле пустым',
       'Send' => 'Отправить',
+      'Change the contacts and read the messages of visitors' => 'Изменять контакты и читать сообщения посетителей',
     ),
   ),
 );

@@ -41,7 +41,7 @@ final class CollectionSearchTest extends FunctionalTestCase
         self::assertSame(0, $public->countItems($this->query('customneedle')));
         self::assertSame(1, $public->getPage($this->query('customneedle', ['extra']))->total);
         self::assertSame(1, $public->countItems($this->query('Многострочный текст')));
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $response = $this->handleRequest('/admin/collections/' . $this->collection . '/items?q=customneedle', cookies: $this->actingAs($user));
         self::assertSame(200, $response->getStatusCode());
         self::assertStringContainsString('First', (string) $response->getContent());
@@ -89,7 +89,7 @@ final class CollectionSearchTest extends FunctionalTestCase
     public function testAdminSuggestionsAreScopedByPermissionAndTextareaRemainsAFallback(): void
     {
         $this->item(name: 'Draft', text: 'Body', values: ['labels' => ['draft-tag']], active: false);
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = '/admin/collections/' . $this->collection;
         $response = $this->handleRequest($base . '/tags/labels?q=dra', cookies: $this->actingAs($user));
         self::assertSame(['draft-tag'], json_decode((string) $response->getContent(), true)['tags']);

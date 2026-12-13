@@ -89,13 +89,20 @@ final class IpSearchTest extends FunctionalTestCase
         self::assertStringContainsString('>198.51.100.7</a>', $page, 'The row shows the address of the history.');
     }
 
+    /**
+     * Looking up an address names the accounts behind it, so the screen asks the permission of
+     * reading where a visitor came from; entering the panel is not enough.
+     */
     public function testTheAddressesAreForWhoeverMayReadThem(): void
     {
         FunctionalUserFactory::create(['name' => 'Bombadil', 'ip' => ip2long('198.51.100.7'), 'browser' => 'Lynx/2.9']);
         $staff = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS], level: 20);
 
         self::assertStringContainsString('Lynx/2.9', $this->page('/admin/ip-search?ip=198.51.100.7'));
-        self::assertStringNotContainsString('Lynx/2.9', $this->page('/admin/ip-search?ip=198.51.100.7', $staff));
+
+        $refused = $this->handleRequest('/admin/ip-search?ip=198.51.100.7', cookies: $this->actingAs($staff));
+
+        self::assertSame(Response::HTTP_FORBIDDEN, $refused->getStatusCode());
     }
 
     public function testThePageWithoutASearchSaysWhatToType(): void

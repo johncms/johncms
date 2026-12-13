@@ -120,7 +120,7 @@ final class BanPanelTest extends FunctionalTestCase
     {
         $inForce = $this->ban(FunctionalUserFactory::create(), BanKind::FORUM, time() + 3600);
         $finished = $this->ban(FunctionalUserFactory::create(), BanKind::FORUM, time() - 3600);
-        $moderator = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_BAN_MANAGE], level: 60);
+        $moderator = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_BANS_VIEW, CorePermissions::USERS_BAN_MANAGE], level: 60);
 
         $forSupervisor = $this->listOf('/admin/bans?status=all');
         $forModerator = $this->listOf('/admin/bans?status=all', $moderator);
@@ -133,7 +133,7 @@ final class BanPanelTest extends FunctionalTestCase
     public function testWhoGaveABanIsShownToWhoeverGivesThem(): void
     {
         $this->ban(FunctionalUserFactory::create(), BanKind::FORUM, time() + 3600, by: 'Elrond');
-        $staff = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS], level: 20);
+        $staff = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_BANS_VIEW], level: 20);
 
         self::assertStringContainsString('Elrond', $this->listOf('/admin/bans'));
         self::assertStringNotContainsString('Elrond', $this->listOf('/admin/bans', $staff));

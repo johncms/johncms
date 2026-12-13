@@ -65,6 +65,7 @@
       'IP address' => 'IP-адрес',
       'Date' => 'Дата',
       'Guest' => 'Гость',
+      'Manage the consents and the cookie banner' => 'Управлять согласиями и cookie-баннером',
     ),
   ),
 );

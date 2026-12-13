@@ -3884,3 +3884,9 @@ msgstr[3] "%d сообщений"
 msgid "Confirm all"
 msgstr "Подтвердить всех"
 
+
+msgid "Manage the advertisement"
+msgstr "Управлять рекламой"
+
+msgid "Rebuild the catalogue of the smilies"
+msgstr "Пересобирать каталог смайлов"

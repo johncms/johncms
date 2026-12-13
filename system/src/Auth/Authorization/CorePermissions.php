@@ -24,7 +24,11 @@ final class CorePermissions implements PermissionProviderInterface
 
     public const USERS_GROUP = 'users';
 
-    /** Enter the admin panel at all. */
+    /**
+     * Enter the admin panel: its dashboard, the visitor's own notifications, the comments their
+     * other permissions let them moderate. Every other screen of the panel asks a permission of
+     * its own on top of this one, so it can be given to the moderator of a single module.
+     */
     public const ADMIN_ACCESS = 'admin.access';
 
     /** Change what affects the whole site: system settings, IP bans, module structure. */
@@ -44,6 +48,15 @@ final class CorePermissions implements PermissionProviderInterface
 
     /** Browse the site as another account, to see what they see. */
     public const USERS_IMPERSONATE = 'users.impersonate';
+
+    /** Open the list and the cards of the accounts in the panel. */
+    public const USERS_VIEW = 'users.view';
+
+    /** Approve and remove the registrations waiting for a moderator. */
+    public const USERS_REGISTRATIONS_MODERATE = 'users.registrations.moderate';
+
+    /** Open the list of the bans of the whole site in the panel. */
+    public const USERS_BANS_VIEW = 'users.bans.view';
 
     /** Open an account that has not been confirmed yet. */
     public const USERS_UNCONFIRMED_VIEW = 'users.unconfirmed.view';
@@ -118,7 +131,7 @@ final class CorePermissions implements PermissionProviderInterface
                 self::GROUP,
                 d__('system', 'Access the admin panel'),
                 $adminGroup,
-                $administrators
+                $seniorStaff
             ),
             new PermissionDefinition(
                 self::ADMIN_SETTINGS_MANAGE,
@@ -188,6 +201,27 @@ final class CorePermissions implements PermissionProviderInterface
                 d__('system', 'Browse the site as another user'),
                 $usersGroup,
                 $administrators
+            ),
+            new PermissionDefinition(
+                self::USERS_VIEW,
+                self::USERS_GROUP,
+                d__('system', 'Open the list and the cards of the accounts in the panel'),
+                $usersGroup,
+                $seniorStaff
+            ),
+            new PermissionDefinition(
+                self::USERS_REGISTRATIONS_MODERATE,
+                self::USERS_GROUP,
+                d__('system', 'Approve and remove the registrations waiting for a moderator'),
+                $usersGroup,
+                $administrators
+            ),
+            new PermissionDefinition(
+                self::USERS_BANS_VIEW,
+                self::USERS_GROUP,
+                d__('system', 'Open the list of the bans of the whole site'),
+                $usersGroup,
+                $seniorStaff
             ),
             new PermissionDefinition(
                 self::USERS_UNCONFIRMED_VIEW,

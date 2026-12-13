@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Forum;
 
 use Johncms\Auth\Authorization\CorePermissions;
+use Johncms\Modules\Forum\Application\Services\ForumPermissions;
 use Johncms\Modules\Forum\Domain\Models\ForumFile;
 use Johncms\Modules\Forum\Domain\Models\ForumSection;
 use Johncms\Users\User;
@@ -25,7 +26,7 @@ final class ForumAdminSectionFormTest extends FunctionalTestCase
     {
         parent::setUp();
 
-        $this->admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $this->admin = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE]);
     }
 
     public function testANewSectionGoesToTheEndOfItsParent(): void

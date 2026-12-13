@@ -44,7 +44,7 @@ final class CollectionUploadsTest extends FunctionalTestCase
             collectionId: $this->collection, code: 'attachment', name: 'Attachment', type: FieldType::File, required: false, multiple: false, sort: 100,
             settings: ['allowed_mime_types' => ['text/plain'], 'max_file_bytes' => 32]
         ));
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = '/admin/collections/' . $this->collection;
         $token = $this->context($base, $user);
         $path = tempnam(sys_get_temp_dir(), 'field-upload-');
@@ -130,7 +130,7 @@ final class CollectionUploadsTest extends FunctionalTestCase
         $schema = $this->container()->get(CollectionSchemaApiInterface::class);
         $code = 'file' . count($schema->getFields($this->collection));
         $schema->saveField(null, new CollectionFieldFormDTO(collectionId: $this->collection, code: $code, name: 'File', type: FieldType::File, required: false, multiple: false, sort: 100, settings: $settings));
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = '/admin/collections/' . $this->collection;
         $token = $this->context($base, $user);
         $path = tempnam(sys_get_temp_dir(), 'field-upload-');
@@ -172,7 +172,7 @@ final class CollectionUploadsTest extends FunctionalTestCase
             collectionId: $this->collection, code: 'cover', name: 'Cover', type: FieldType::File, required: false, multiple: false, sort: 100,
             settings: ['allowed_mime_types' => ['image/png']]
         ));
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = '/admin/collections/' . $this->collection;
         $token = $this->context($base, $user);
         $path = $this->picture();
@@ -193,7 +193,7 @@ final class CollectionUploadsTest extends FunctionalTestCase
 
     public function testNewItemClaimsUploadsAndValidationFailureKeepsTheContext(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = '/admin/collections/' . $this->collection;
         $response = $this->handleRequest($base . '/items/new', cookies: $this->actingAs($user));
         self::assertSame(200, $response->getStatusCode());
@@ -214,8 +214,8 @@ final class CollectionUploadsTest extends FunctionalTestCase
 
     public function testOtherEditorAndCollectionCannotUseTheContextOrSpoofAttachedFileIds(): void
     {
-        $owner = FunctionalUserFactory::createWithPermissions(['news.manage']);
-        $other = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $owner = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
+        $other = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = '/admin/collections/' . $this->collection;
         $token = $this->context($base, $owner);
         $file = $this->upload($base, $token, $owner);
@@ -239,7 +239,7 @@ final class CollectionUploadsTest extends FunctionalTestCase
 
     public function testAnExistingItemContextCannotBeClaimedByAnotherItem(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $first = Fixture::insert('collection_items', ['collection_id' => $this->collection, 'code' => 'first', 'name' => 'First']);
         $second = Fixture::insert('collection_items', ['collection_id' => $this->collection, 'code' => 'second', 'name' => 'Second']);
         $base = '/admin/collections/' . $this->collection;
@@ -252,7 +252,7 @@ final class CollectionUploadsTest extends FunctionalTestCase
 
     public function testAFormSavesAfterItsContextLapsedOrWasRemoved(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $item = Fixture::insert('collection_items', ['collection_id' => $this->collection, 'code' => 'first', 'name' => 'First']);
         $base = '/admin/collections/' . $this->collection;
         $lapsed = $this->context($base, $user, $item);
@@ -268,7 +268,7 @@ final class CollectionUploadsTest extends FunctionalTestCase
 
     public function testALapsedContextKeepsItsFilesAndTheFormRenewsIt(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = '/admin/collections/' . $this->collection;
         $token = $this->context($base, $user);
         $file = $this->upload($base, $token, $user);
@@ -286,7 +286,7 @@ final class CollectionUploadsTest extends FunctionalTestCase
 
     public function testExpiredContextsAndNonImagesAreRejectedWithoutCreatingFiles(): void
     {
-        $user = FunctionalUserFactory::createWithPermissions(['news.manage']);
+        $user = FunctionalUserFactory::createWithPermissions(['admin.access', 'news.manage']);
         $base = '/admin/collections/' . $this->collection;
         $token = $this->context($base, $user);
         Capsule::table('collection_upload_contexts')->where('token', $token)->update(['created_at' => '2000-01-01 00:00:00']);

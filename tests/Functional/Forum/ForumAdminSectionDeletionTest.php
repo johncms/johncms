@@ -80,7 +80,7 @@ final class ForumAdminSectionDeletionTest extends FunctionalTestCase
 
     public function testTheOwnerOfTheStructureDeletesTheTopicsWithTheSection(): void
     {
-        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::STRUCTURE_DESTROY]);
+        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE, ForumPermissions::STRUCTURE_DESTROY]);
         $section = $this->section('Full', 0, 1, 1);
         $topic = Fixture::insert('forum_topic', ['section_id' => $section, 'name' => 'A topic', 'slug' => 'a-topic']);
         $message = Fixture::insert('forum_messages', ['topic_id' => $topic, 'text' => 'Hello']);
@@ -113,7 +113,7 @@ final class ForumAdminSectionDeletionTest extends FunctionalTestCase
 
     public function testHiddenTopicsAndPostsGoWithADeletedSection(): void
     {
-        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::STRUCTURE_DESTROY]);
+        $owner = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE, ForumPermissions::STRUCTURE_DESTROY]);
         $section = $this->section('Full', 0, 1, 1);
         $topic = Fixture::insert('forum_topic', ['section_id' => $section, 'name' => 'A hidden topic', 'slug' => 'a-hidden-topic', 'deleted' => 1]);
         $message = Fixture::insert('forum_messages', ['topic_id' => $topic, 'text' => 'Hello', 'deleted' => 1]);
@@ -179,7 +179,7 @@ final class ForumAdminSectionDeletionTest extends FunctionalTestCase
 
     private function admin(): User
     {
-        return FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        return FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, ForumPermissions::SECTIONS_MANAGE]);
     }
 
     private function section(string $name, int $parent, int $type, int $sort): int

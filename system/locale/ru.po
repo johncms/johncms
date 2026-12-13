@@ -2299,3 +2299,12 @@ msgstr "Пагинация"
 msgid "Dropdown menus"
 msgstr "Выпадающие меню"
 
+
+msgid "Open the list and the cards of the accounts in the panel"
+msgstr "Открывать список и карточки аккаунтов в панели"
+
+msgid "Approve and remove the registrations waiting for a moderator"
+msgstr "Одобрять и удалять регистрации, ожидающие модератора"
+
+msgid "Open the list of the bans of the whole site"
+msgstr "Открывать список банов всего сайта"

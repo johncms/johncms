@@ -23,7 +23,7 @@ final readonly class PendingRegistrationsNotificationProvider implements SystemN
 
     public function notifications(): iterable
     {
-        if (! $this->accessChecker->allows(CorePermissions::ADMIN_ACCESS)) {
+        if (! $this->accessChecker->allows(CorePermissions::USERS_REGISTRATIONS_MODERATE)) {
             return;
         }
 

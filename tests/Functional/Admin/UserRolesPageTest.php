@@ -53,7 +53,7 @@ final class UserRolesPageTest extends FunctionalTestCase
 
     public function testTheRolesAreForWhoeverManagesThem(): void
     {
-        $staff = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS], level: 20);
+        $staff = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_VIEW], level: 20);
         $member = FunctionalUserFactory::create();
 
         $response = $this->handleRequest('/admin/users/' . $member->id . '/roles', cookies: $this->actingAs($staff));
@@ -63,7 +63,7 @@ final class UserRolesPageTest extends FunctionalTestCase
 
     public function testTheRolesOfSomebodyStandingAboveAreNotChanged(): void
     {
-        $manager = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::ADMIN_ROLES_MANAGE], level: 20);
+        $manager = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_VIEW, CorePermissions::ADMIN_ROLES_MANAGE], level: 20);
         $supervisor = FunctionalUserFactory::createSupervisor();
         $before = UserRole::query()->where('user_id', $supervisor->id)->count();
 
@@ -102,7 +102,7 @@ final class UserRolesPageTest extends FunctionalTestCase
 
     public function testARoleAboveTheVisitorIsShownLocked(): void
     {
-        $manager = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::ADMIN_ROLES_MANAGE], level: 20);
+        $manager = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_VIEW, CorePermissions::ADMIN_ROLES_MANAGE], level: 20);
         $above = FunctionalUserFactory::createRole([], 50);
         $member = FunctionalUserFactory::create();
 
@@ -115,7 +115,7 @@ final class UserRolesPageTest extends FunctionalTestCase
     public function testTheTabIsOfferedToWhoeverManagesTheRoles(): void
     {
         $member = FunctionalUserFactory::create();
-        $staff = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS], level: 20);
+        $staff = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_VIEW], level: 20);
 
         $forSupervisor = (string) $this->handleRequest('/admin/users/' . $member->id, cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
         $staffResponse = $this->handleRequest('/admin/users/' . $member->id, cookies: $this->actingAs($staff));

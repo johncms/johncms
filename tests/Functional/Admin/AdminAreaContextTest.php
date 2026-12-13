@@ -32,8 +32,8 @@ final class AdminAreaContextTest extends FunctionalTestCase
 
         $body = (string) $response->getContent();
 
-        // A string of the panel domain: the menu of the panel, drawn on every page of it.
-        self::assertStringContainsString('Бан панель', $body);
+        // A string of the panel domain: a line of the menu every visitor of the panel is shown.
+        self::assertStringContainsString('Руководство по стилю', $body);
         self::assertStringContainsString('Админ панель', $body, 'The navigation chain of the panel.');
     }
 

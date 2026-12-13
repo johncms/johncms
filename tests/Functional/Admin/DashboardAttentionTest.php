@@ -40,6 +40,7 @@ final class DashboardAttentionTest extends FunctionalTestCase
 
         $page = $this->dashboardOf(FunctionalUserFactory::createWithPermissions([
             CorePermissions::ADMIN_ACCESS,
+            CorePermissions::USERS_REGISTRATIONS_MODERATE,
             DownloadsPermissions::MODERATE,
             LibraryPermissions::MODERATE,
         ]));

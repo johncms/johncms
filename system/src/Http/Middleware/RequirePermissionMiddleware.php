@@ -49,7 +49,10 @@ final readonly class RequirePermissionMiddleware implements MiddlewareInterface
             redirect('/login');
         }
 
-        return $this->exceptionResponses->forbidden($this->wantsJson($request));
+        return $this->exceptionResponses->forbidden(
+            wantsJson: $this->wantsJson($request),
+            adminArea: $request->attributes->getBoolean(Route::ADMIN_AREA_ATTRIBUTE),
+        );
     }
 
     /**

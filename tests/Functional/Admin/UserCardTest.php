@@ -45,7 +45,7 @@ final class UserCardTest extends FunctionalTestCase
             'admin_notes' => 'Keeps arguing in the guestbook',
         ]);
 
-        $moderator = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $moderator = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_VIEW]);
         $forModerator = $this->pageOf($member->id, $moderator);
 
         self::assertStringNotContainsString('hidden@example.com', $forModerator);
