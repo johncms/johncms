@@ -74,8 +74,7 @@
   .site-dl-card__body,
   .site-dl-file__body { grid-template-columns: auto minmax(0, 1fr); }
   .site-dl-card__actions,
-  .site-dl-file__download,
-  .site-dl-file__actions { grid-column: 1 / -1; justify-self: end; }
+  .site-dl-file__download { grid-column: 1 / -1; justify-self: end; }
   .site-dl-file__desc { white-space: normal; }
 }
 

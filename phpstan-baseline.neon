@@ -254,12 +254,6 @@ parameters:
 			path: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php
 
 		-
-			message: '#^Parameter \#1 \$file of method Johncms\\Modules\\Downloads\\Application\\FilePresenter\:\:present\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, stdClass given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/FilesModerationController.php
-
-		-
 			message: '#^Strict comparison using \!\=\= between int\<min, \-1\>\|int\<1, max\> and '''' will always evaluate to true\.$#'
 			identifier: notIdentical.alwaysTrue
 			count: 1

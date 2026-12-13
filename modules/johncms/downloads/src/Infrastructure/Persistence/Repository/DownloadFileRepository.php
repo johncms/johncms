@@ -242,4 +242,24 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
     {
         return array_map('intval', DownloadFile::query()->where('type', 3)->pluck('id')->all());
     }
+
+    public function getAwaitingModeration(int $limit, int $offset): Collection
+    {
+        return DownloadFile::query()->where('type', 3)->orderByDesc('time')->offset($offset)->limit($limit)->get();
+    }
+
+    public function approveAwaitingFile(int $id): ?string
+    {
+        // One conditional update, so a file two moderators approve at once is approved once.
+        if (DownloadFile::query()->where('id', $id)->where('type', 3)->update(['type' => 2]) === 0) {
+            return null;
+        }
+
+        return (string) DownloadFile::query()->whereKey($id)->value('rus_name');
+    }
+
+    public function approveAllAwaitingFiles(): void
+    {
+        DownloadFile::query()->where('type', 3)->update(['type' => 2]);
+    }
 }

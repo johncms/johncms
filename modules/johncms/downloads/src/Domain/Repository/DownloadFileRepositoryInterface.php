@@ -76,4 +76,12 @@ interface DownloadFileRepositoryInterface
      * @return list<int>
      */
     public function getIdsAwaitingModeration(): array;
+
+    /** @return Collection<int, DownloadFile> */
+    public function getAwaitingModeration(int $limit, int $offset): Collection;
+
+    /** Publishes a file still waiting for a moderator; its title, or null if it waits no more. */
+    public function approveAwaitingFile(int $id): ?string;
+
+    public function approveAllAwaitingFiles(): void;
 }

@@ -7,11 +7,11 @@ use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryFormControll
 use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryOrderController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DeleteCategoryController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsDashboardController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\ModerationController;
 use Johncms\Modules\Downloads\Application\Controllers\DownloadPathController;
 use Johncms\Modules\Downloads\Application\Controllers\IndexController;
 use Johncms\Modules\Downloads\Application\Controllers\RecountController;
 use Johncms\Modules\Downloads\Application\Controllers\ScanDirectoryController;
-use Johncms\Modules\Downloads\Application\Controllers\FilesModerationController;
 use Johncms\Modules\Downloads\Application\Controllers\ImportFileController;
 use Johncms\Modules\Downloads\Application\Controllers\CommentsReviewController;
 use Johncms\Modules\Downloads\Application\Controllers\DeleteFileController;
@@ -78,10 +78,6 @@ return static function (RouteCollection $router): void {
             ->name('downloads.move_file')
             ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->map(['GET', 'POST'], '/downloads/import/{id:number}', ImportFileController::class)->name('downloads.import');
-        $r->map(['GET', 'POST'], '/downloads/moderation', FilesModerationController::class)->name('downloads.moderation');
-        $r->post('/downloads/moderation/accept-all', [FilesModerationController::class, 'acceptAll'])
-            ->name('downloads.moderation.accept_all')
-            ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->post('/downloads/recount', RecountController::class)->name('downloads.recount');
         $r->map(['GET', 'POST'], '/downloads/scan-dir', ScanDirectoryController::class)->name('downloads.scan_dir');
         // Deletes the records of every file and folder missing on disk, in the whole downloads.
@@ -96,6 +92,12 @@ return static function (RouteCollection $router): void {
     // module opens this section of it.
     $admin = $router->group('', function (RouteCollection $r): void {
         $r->get('/admin/downloads', DownloadsDashboardController::class)->name('downloads.admin.index');
+        $r->get('/admin/downloads/moderation', [ModerationController::class, 'index'])->name('downloads.admin.moderation');
+        $r->post('/admin/downloads/moderation/{id:number}/accept', [ModerationController::class, 'accept'])->name('downloads.admin.moderation.accept');
+        $r->get('/admin/downloads/moderation/{id:number}/delete', [ModerationController::class, 'deleteDialog'])->name('downloads.admin.moderation.delete');
+        $r->post('/admin/downloads/moderation/{id:number}/delete', [ModerationController::class, 'delete'])->name('downloads.admin.moderation.delete.run');
+        $r->get('/admin/downloads/moderation/accept-all', [ModerationController::class, 'acceptAllDialog'])->name('downloads.admin.moderation.accept_all.dialog');
+        $r->post('/admin/downloads/moderation/accept-all', [ModerationController::class, 'acceptAll'])->name('downloads.admin.moderation.accept_all');
         $r->get('/admin/downloads/categories/new', [CategoryFormController::class, 'create'])->name('downloads.admin.categories.new');
         $r->post('/admin/downloads/categories/new', [CategoryFormController::class, 'store'])->name('downloads.admin.categories.store');
         $r->get('/admin/downloads/categories/{id:number}/edit', [CategoryFormController::class, 'edit'])->name('downloads.admin.categories.edit');

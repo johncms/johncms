@@ -46,7 +46,7 @@ final class DashboardAttentionTest extends FunctionalTestCase
         ]));
 
         self::assertEqualsCanonicalizing(
-            ['/admin/users?status=pending' => '2', '/library/premod' => '1', '/downloads/moderation' => '1'],
+            ['/admin/users?status=pending' => '2', '/library/premod' => '1', '/admin/downloads/moderation' => '1'],
             $this->listed($page)
         );
         self::assertNull($page->querySelector('.admin-attention__clear'));

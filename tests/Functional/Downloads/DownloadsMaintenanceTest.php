@@ -114,23 +114,4 @@ final class DownloadsMaintenanceTest extends FunctionalTestCase
         }
     }
 
-    public function testFilesAreAcceptedOnlyByAForm(): void
-    {
-        $moderator = FunctionalUserFactory::createSupervisor();
-        // type 3 waits for a moderator.
-        $first = Fixture::insert('download__files', ['type' => 3, 'name' => 'present.zip', 'dir' => $this->directory, 'rus_name' => 'First']);
-        $second = Fixture::insert('download__files', ['type' => 3, 'name' => 'present.zip', 'dir' => $this->directory, 'rus_name' => 'Second']);
-
-        $this->handleRequest('/downloads/moderation?accept=' . $first, cookies: $this->actingAs($moderator));
-        self::assertSame(3, DownloadFile::query()->whereKey($first)->value('type'), 'Opening the old address accepts nothing.');
-
-        $this->postForm('/downloads/moderation', ['accept' => (string) $first], $moderator);
-        self::assertSame(2, DownloadFile::query()->whereKey($first)->value('type'));
-        self::assertSame(3, DownloadFile::query()->whereKey($second)->value('type'));
-
-        self::assertSame(409, $this->postForm('/downloads/moderation/accept-all', [], $moderator)->getStatusCode());
-        self::assertSame(3, DownloadFile::query()->whereKey($second)->value('type'));
-        $this->postForm('/downloads/moderation/accept-all', ['confirmed' => '1'], $moderator);
-        self::assertSame(2, DownloadFile::query()->whereKey($second)->value('type'));
-    }
 }

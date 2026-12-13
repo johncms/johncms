@@ -31,7 +31,7 @@ final readonly class ModerationAttentionProvider implements DashboardAttentionPr
         $count = $this->files->countAwaitingModeration();
 
         if ($count > 0) {
-            yield new AttentionItem(d__('downloads', 'Downloads on moderation'), '/downloads/moderation', AttentionLevel::Pending, $count, 'download');
+            yield new AttentionItem(d__('downloads', 'Downloads on moderation'), '/admin/downloads/moderation', AttentionLevel::Pending, $count, 'download');
         }
     }
 }

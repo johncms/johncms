@@ -39,7 +39,7 @@ final readonly class DownloadsDashboardController
             'awaiting'         => $this->files->countAwaitingModeration(),
             'catalog_url'      => '/downloads/',
             'new_files_url'    => '/downloads/new/',
-            'moderation_url'   => '/downloads/moderation',
+            'moderation_url'   => '/admin/downloads/moderation',
             'rows'             => $this->rowMapper->map($this->categories->tree()),
             'add_category_url' => '/admin/downloads/categories/new',
             // A category deleted or reordered after saving reports here.

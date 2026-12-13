@@ -1442,3 +1442,34 @@ msgstr[0] "В нём %d подраздел: сначала удалите его
 msgstr[1] "В нём %d подраздела: сначала удалите их."
 msgstr[2] "В нём %d подразделов: сначала удалите их."
 msgstr[3] "В нём %d подразделов: сначала удалите их."
+
+msgid "Accept"
+msgstr "Принять"
+
+msgid "Accept all"
+msgstr "Принять все"
+
+msgid "Accept all files"
+msgstr "Принять все файлы"
+
+msgid "There are no files awaiting moderation"
+msgstr "Нет файлов, ожидающих модерации"
+
+msgid "Delete file"
+msgstr "Удалить файл"
+
+msgid "The file, its additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
+msgstr "Вместе с файлом удалятся его дополнительные файлы, скриншоты, комментарии и закладки. Отменить это нельзя."
+
+msgid "The file was deleted"
+msgstr "Файл удалён"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "%d file waiting for a moderator is published at once."
+msgid_plural "%d files waiting for a moderator are published at once."
+msgstr[0] "Сразу будет опубликован %d файл, ожидающий модератора."
+msgstr[1] "Сразу будут опубликованы %d файла, ожидающих модератора."
+msgstr[2] "Сразу будут опубликованы %d файлов, ожидающих модератора."
+msgstr[3] "Сразу будут опубликованы %d файлов, ожидающих модератора."

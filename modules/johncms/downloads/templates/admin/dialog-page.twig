@@ -1,0 +1,12 @@
+{#
+    A dialog of the downloads as a page: what a link with data-admin-modal leads to without the
+    script that opens it in the modal.
+
+    @var string dialog The template of the dialog.
+    @var array  data   What that template is given.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block content %}
+    {% include '@admin/components/ui/dialog-page.twig' with {dialog: dialog, data: data} only %}
+{% endblock %}
