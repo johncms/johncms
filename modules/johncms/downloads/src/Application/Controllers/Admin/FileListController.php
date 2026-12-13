@@ -1,0 +1,79 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Johncms\Modules\Downloads\Application\Controllers\Admin;
+
+use Johncms\Http\PageMeta;
+use Johncms\Http\Pagination\PaginationFactory;
+use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Http\Request;
+use Johncms\Http\Session;
+use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
+use Johncms\Modules\Downloads\Application\Services\FileListRowMapper;
+use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
+use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
+use Johncms\NavChain;
+
+/**
+ * Every file of the downloads, searched and narrowed to a section or a status.
+ *
+ * The page is a live list: as a search is typed or a filter is picked, its script asks the same
+ * address again and puts the parts that changed in place (downloads::admin/files/live). Without the
+ * script the same links and form work as plain pages.
+ */
+final readonly class FileListController
+{
+    public function __construct(
+        private NavChain $navChain,
+        private DownloadFileRepositoryInterface $files,
+        private DownloadCategoryRepositoryInterface $categories,
+        private FileListControlsMapper $controls,
+        private FileListRowMapper $rows,
+        private PaginationFactory $paginationFactory,
+        private PaginationGuard $paginationGuard,
+        private Session $session,
+    ) {
+    }
+
+    public function __invoke(Request $request): ViewResponse
+    {
+        $filter = $this->controls->fromQuery($request->query->all());
+        $tree = $this->categories->tree();
+        $section = $filter->sectionId > 0 ? $tree->firstWhere('id', $filter->sectionId) : null;
+        // A section that is gone narrows to nothing rather than to everything.
+        $directory = $filter->sectionId > 0 ? ($section->dir ?? "\0") : null;
+
+        $pagination = $this->paginationFactory->create($this->files->countForPanel($filter->search, $directory, $filter->status));
+        $redirect = $this->paginationGuard->redirect($pagination);
+        if ($redirect !== null) {
+            redirect($redirect->url, $redirect->status);
+        }
+
+        $data = [
+            'controls'   => $this->controls->map($filter, $tree),
+            'search'     => $filter->search,
+            'rows'       => $this->rows->map(
+                $this->files->getForPanel($filter->search, $directory, $filter->status, $pagination->getPerPage(), $pagination->getOffset())
+            ),
+            'total'      => $pagination->getTotal(),
+            'pagination' => $pagination->render(),
+        ];
+
+        if ($request->isXmlHttpRequest()) {
+            return new ViewResponse('@downloads/admin/files/live.twig', $data);
+        }
+
+        $title = __('Files');
+        $this->navChain->add(__('Downloads'), '/admin/downloads');
+        $this->navChain->add($title);
+
+        return new ViewResponse('@downloads/admin/files.twig', $data + [
+            'title'           => new PageMeta($title, $pagination->getCurrentPage())->title,
+            'page_title'      => $title,
+            'module_menu'     => ['/admin/downloads' => true],
+            'success_message' => (string) $this->session->getFlash('success_message'),
+        ]);
+    }
+}

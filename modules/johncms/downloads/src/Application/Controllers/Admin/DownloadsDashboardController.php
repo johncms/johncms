@@ -9,6 +9,7 @@ use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\Services\CategoryTreeRowMapper;
+use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\NavChain;
@@ -44,6 +45,7 @@ final readonly class DownloadsDashboardController
             'new_files_url'    => '/downloads/new/',
             'moderation_url'   => '/admin/downloads/moderation',
             'maintenance_url'  => '/admin/downloads/maintenance',
+            'files_url'        => FileListControlsMapper::PATH,
             // The settings are for the site owner only.
             'settings_url'     => $this->accessChecker->allows(CorePermissions::ADMIN_SETTINGS_MANAGE) ? '/admin/downloads/settings' : '',
             'rows'             => $this->rowMapper->map($this->categories->tree()),

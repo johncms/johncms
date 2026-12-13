@@ -8,6 +8,7 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Collection as SupportCollection;
 use Johncms\Database\Query\DailyCounts;
+use Johncms\Modules\Downloads\Domain\Enums\DownloadFileListStatus;
 use Johncms\Modules\Downloads\Domain\Enums\DownloadTopSort;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Modules\Downloads\Domain\Models\DownloadMoreFile;
@@ -227,10 +228,13 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
 
     public function findAdditionalFiles(int $fileId): Collection
     {
-        return DownloadMoreFile::query()
+        /** @var Collection<int, DownloadMoreFile> $files */
+        $files = DownloadMoreFile::query()
             ->where('refid', $fileId)
             ->orderBy('time')
             ->get();
+
+        return $files;
     }
 
     public function countAddedByDay(int $start, int $days): array
@@ -261,5 +265,57 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
     public function approveAllAwaitingFiles(): void
     {
         DownloadFile::query()->where('type', 3)->update(['type' => 2]);
+    }
+
+    public function countForPanel(string $search, ?string $directory, DownloadFileListStatus $status): int
+    {
+        return $this->panelQuery($search, $directory, $status)->count();
+    }
+
+    public function getForPanel(string $search, ?string $directory, DownloadFileListStatus $status, int $limit, int $offset): Collection
+    {
+        /** @var Collection<int, DownloadFile> $files */
+        $files = $this->panelQuery($search, $directory, $status)
+            ->with('category')
+            ->orderByDesc('time')
+            ->orderByDesc('id')
+            ->offset($offset)
+            ->limit($limit)
+            ->get();
+
+        return $files;
+    }
+
+    /**
+     * @return Builder<DownloadFile>
+     */
+    private function panelQuery(string $search, ?string $directory, DownloadFileListStatus $status): Builder
+    {
+        $query = DownloadFile::query();
+        $query->whereIn('type', match ($status) {
+            DownloadFileListStatus::ANY       => [2, 3],
+            DownloadFileListStatus::PUBLISHED => [2],
+            DownloadFileListStatus::AWAITING  => [3],
+        });
+
+        if ($directory !== null) {
+            // The folder itself and the folders inside it, not a neighbour whose name begins the same.
+            $query->where(static function (Builder $inside) use ($directory): void {
+                $inside->where('dir', $directory)
+                    ->orWhere('dir', 'like', strtr($directory, ['\\' => '\\\\', '_' => '\\_', '%' => '\\%']) . '/%');
+            });
+        }
+
+        if ($search !== '') {
+            $like = '%' . strtr($search, ['\\' => '\\\\', '_' => '\\_', '%' => '\\%']) . '%';
+            $query->where(static function (Builder $found) use ($search, $like): void {
+                $found->where('rus_name', 'like', $like)->orWhere('name', 'like', $like);
+                if (ctype_digit($search)) {
+                    $found->orWhere('id', (int) $search);
+                }
+            });
+        }
+
+        return $query;
     }
 }

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentDiscussionView;
 use Johncms\Http\CanonicalUrlBuilder;
@@ -240,8 +241,9 @@ final readonly class ViewFileController
                         ? $this->categoryPathService->getCategoryUrl($file->category)
                         : '/downloads/',
                 ],
-                'can_manage'       => $this->accessChecker->allows(DownloadsPermissions::MODERATE),
-                'can_move'         => $this->accessChecker->allows(DownloadsPermissions::FILE_MOVE),
+                'manage_url'       => $this->accessChecker->allows(DownloadsPermissions::MODERATE) && $this->accessChecker->allows(CorePermissions::ADMIN_ACCESS)
+                    ? '/admin/downloads/files/' . $id
+                    : '',
                 'discussion'       => $discussion,
             ]
         );

@@ -11,6 +11,7 @@ use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\Exceptions\FileNotFoundException;
 use Johncms\Modules\Downloads\Application\FilePresenter;
+use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\UseCases\ApproveAllDownloadFilesUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\ApproveDownloadFileUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\DeleteFileUseCase;
@@ -131,7 +132,7 @@ final readonly class ModerationController
     private function row(DownloadFile $file): array
     {
         $row = $this->filePresenter->present($file);
-        $row['edit_url'] = '/downloads/edit-file/' . $file->id . '/';
+        $row['edit_url'] = FileListControlsMapper::PATH . '/' . $file->id;
         $row['actions'] = [
             [
                 'method' => 'post',

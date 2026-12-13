@@ -2,22 +2,21 @@
 
 declare(strict_types=1);
 
-use Johncms\Modules\Downloads\Application\Controllers\AdditionalFilesController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryFormController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryOrderController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DeleteCategoryController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsDashboardController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsSettingsController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\FileAttachmentsController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\FileController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\FileListController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\FileMoveController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\ImportFileController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\MaintenanceController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\ModerationController;
 use Johncms\Modules\Downloads\Application\Controllers\DownloadPathController;
 use Johncms\Modules\Downloads\Application\Controllers\IndexController;
 use Johncms\Modules\Downloads\Application\Controllers\CommentsReviewController;
-use Johncms\Modules\Downloads\Application\Controllers\DeleteFileController;
-use Johncms\Modules\Downloads\Application\Controllers\EditFileController;
-use Johncms\Modules\Downloads\Application\Controllers\MoveFileController;
-use Johncms\Modules\Downloads\Application\Controllers\EditScreenController;
 use Johncms\Modules\Downloads\Application\Controllers\FavoritesController;
 use Johncms\Modules\Downloads\Application\Controllers\FilePreviewController;
 use Johncms\Modules\Downloads\Application\Controllers\FilesUploadController;
@@ -29,10 +28,8 @@ use Johncms\Modules\Downloads\Application\Controllers\TopUsersController;
 use Johncms\Modules\Downloads\Application\Controllers\UserFilesController;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Comments\CommentRoutes;
-use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Modules\Downloads\Application\Comments\DownloadsCommentSubject;
 use Johncms\Modules\Downloads\Application\Middlewares\DownloadsAccessMiddleware;
-use Johncms\Modules\Downloads\Application\Middlewares\DownloadsAdminMiddleware;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Router\RouteCollection;
 
@@ -62,26 +59,6 @@ return static function (RouteCollection $router): void {
     })
         ->addMiddleware(DownloadsAccessMiddleware::class);
 
-    $router->group('', function (RouteCollection $r): void {
-        $r->post('/downloads/delete-file/{id:number}', DeleteFileController::class)
-            ->name('downloads.delete_file')
-            ->addMiddleware(RequireConfirmationMiddleware::class);
-        $r->map(['GET', 'POST'], '/downloads/edit-file/{id:number}', EditFileController::class)->name('downloads.edit_file');
-        $r->map(['GET', 'POST'], '/downloads/edit-screen/{id:number}', EditScreenController::class)->name('downloads.edit_screen');
-        $r->post('/downloads/edit-screen/{id:number}/delete', [EditScreenController::class, 'delete'])
-            ->name('downloads.delete_screen')
-            ->addMiddleware(RequireConfirmationMiddleware::class);
-        $r->map(['GET', 'POST'], '/downloads/additional-files/{id:number}', AdditionalFilesController::class)->name('downloads.additional_files');
-        $r->post('/downloads/additional-files/{id:number}/delete', [AdditionalFilesController::class, 'delete'])
-            ->name('downloads.delete_additional_file')
-            ->addMiddleware(RequireConfirmationMiddleware::class);
-        $r->map(['GET', 'POST'], '/downloads/move-file/{id:number}', MoveFileController::class)
-            ->name('downloads.move_file')
-            ->addMiddleware(RequireConfirmationMiddleware::class);
-    })
-        ->addMiddleware(DownloadsAccessMiddleware::class)
-        ->addMiddleware(DownloadsAdminMiddleware::class);
-
     // The downloads in the panel: admin.access lets the visitor into the panel, the permission of the
     // module opens this section of it.
     $admin = $router->group('', function (RouteCollection $r): void {
@@ -99,6 +76,27 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/downloads/moderation/{id:number}/delete', [ModerationController::class, 'delete'])->name('downloads.admin.moderation.delete.run');
         $r->get('/admin/downloads/moderation/accept-all', [ModerationController::class, 'acceptAllDialog'])->name('downloads.admin.moderation.accept_all.dialog');
         $r->post('/admin/downloads/moderation/accept-all', [ModerationController::class, 'acceptAll'])->name('downloads.admin.moderation.accept_all');
+        $r->get('/admin/downloads/files', FileListController::class)->name('downloads.admin.files');
+        $r->get('/admin/downloads/files/{id:number}', [FileController::class, 'edit'])->name('downloads.admin.files.edit');
+        $r->post('/admin/downloads/files/{id:number}', [FileController::class, 'update'])->name('downloads.admin.files.update');
+        $r->get('/admin/downloads/files/{id:number}/delete', [FileController::class, 'deleteDialog'])->name('downloads.admin.files.delete');
+        $r->post('/admin/downloads/files/{id:number}/delete', [FileController::class, 'delete'])->name('downloads.admin.files.delete.run');
+        $r->post('/admin/downloads/files/{id:number}/screenshots', [FileAttachmentsController::class, 'uploadScreenshot'])->name('downloads.admin.files.screenshots');
+        $r->get('/admin/downloads/files/{id:number}/screenshots/{name}/delete', [FileAttachmentsController::class, 'deleteScreenshotDialog'])
+            ->name('downloads.admin.files.screenshots.delete')
+            ->requirements(['name' => '[A-Za-z0-9_.\-]+']);
+        $r->post('/admin/downloads/files/{id:number}/screenshots/{name}/delete', [FileAttachmentsController::class, 'deleteScreenshot'])
+            ->name('downloads.admin.files.screenshots.delete.run')
+            ->requirements(['name' => '[A-Za-z0-9_.\-]+']);
+        $r->post('/admin/downloads/files/{id:number}/attachments', [FileAttachmentsController::class, 'upload'])->name('downloads.admin.files.attachments');
+        $r->get('/admin/downloads/files/{id:number}/attachments/{attachmentId:number}/rename', [FileAttachmentsController::class, 'renameDialog'])
+            ->name('downloads.admin.files.attachments.rename');
+        $r->post('/admin/downloads/files/{id:number}/attachments/{attachmentId:number}/rename', [FileAttachmentsController::class, 'rename'])
+            ->name('downloads.admin.files.attachments.rename.run');
+        $r->get('/admin/downloads/files/{id:number}/attachments/{attachmentId:number}/delete', [FileAttachmentsController::class, 'deleteDialog'])
+            ->name('downloads.admin.files.attachments.delete');
+        $r->post('/admin/downloads/files/{id:number}/attachments/{attachmentId:number}/delete', [FileAttachmentsController::class, 'delete'])
+            ->name('downloads.admin.files.attachments.delete.run');
         $r->get('/admin/downloads/categories/new', [CategoryFormController::class, 'create'])->name('downloads.admin.categories.new');
         $r->post('/admin/downloads/categories/new', [CategoryFormController::class, 'store'])->name('downloads.admin.categories.store');
         $r->get('/admin/downloads/categories/{id:number}/edit', [CategoryFormController::class, 'edit'])->name('downloads.admin.categories.edit');
@@ -108,6 +106,13 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/downloads/categories/{id:number}/delete', [DeleteCategoryController::class, 'delete'])->name('downloads.admin.categories.delete.run');
     });
     $admin->permission(DownloadsPermissions::MODERATE)->adminArea();
+
+    // Moving a file is a permission of its own, for those who keep the order of the sections.
+    $move = $router->group('', function (RouteCollection $r): void {
+        $r->get('/admin/downloads/files/{id:number}/move', [FileMoveController::class, 'form'])->name('downloads.admin.files.move');
+        $r->post('/admin/downloads/files/{id:number}/move', [FileMoveController::class, 'move'])->name('downloads.admin.files.move.run');
+    });
+    $move->permission(DownloadsPermissions::FILE_MOVE)->adminArea();
 
     // The settings change the site as a whole, so they are for whoever manages its settings.
     $settings = $router->group('', function (RouteCollection $r): void {

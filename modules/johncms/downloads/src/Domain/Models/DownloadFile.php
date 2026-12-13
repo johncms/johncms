@@ -25,6 +25,7 @@ use Twig\Markup;
  * @property string      $about
  * @property string      $desc
  * @property int         $comm_count
+ * @property DownloadCategory|null $category
  */
 final class DownloadFile extends Model
 {

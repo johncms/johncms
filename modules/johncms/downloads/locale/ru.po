@@ -1501,9 +1501,6 @@ msgstr "Числа файлов рядом с разделами будут пе
 msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
 msgstr "Записи о файлах и папках, удалённых с диска, будут убраны из всех загрузок."
 
-msgid "The same markup as in the description of a file on the site."
-msgstr "Та же разметка, что и в описании файла на сайте."
-
 msgid "Comments in the downloads"
 msgstr "Комментарии в загрузках"
 
@@ -1521,3 +1518,93 @@ msgstr "Настройки загрузок"
 
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "Если выключить, комментарии к файлам увидят только те, чья роль позволяет видеть комментарии в любом случае."
+
+msgid "Delete screenshot"
+msgstr "Удалить скриншот"
+
+msgid "The screenshot was deleted"
+msgstr "Скриншот удалён"
+
+msgid "Rename the additional file"
+msgstr "Переименовать дополнительный файл"
+
+msgid "The file is saved"
+msgstr "Файл сохранён"
+
+msgid "Delete the additional file"
+msgstr "Удалить дополнительный файл"
+
+msgid "Choose the section to move the file to."
+msgstr "Выберите раздел, в который перенести файл."
+
+msgid "The file is missing on the disk, so it cannot be moved."
+msgstr "Файла нет на диске, поэтому его нельзя перенести."
+
+msgid "The file is moved to \"%s\"."
+msgstr "Файл перенесён в «%s»."
+
+msgid "Files of the section"
+msgstr "Файлы раздела"
+
+msgid "Any"
+msgstr "Любой"
+
+msgid "Published"
+msgstr "Опубликован"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "The additional file will be deleted from the disk. This cannot be undone."
+msgstr "Дополнительный файл будет удалён с диска. Это нельзя отменить."
+
+msgid "The screenshot will be deleted. This cannot be undone."
+msgstr "Скриншот будет удалён. Это нельзя отменить."
+
+msgid "The file “%s” is in the section “%s”."
+msgstr "Файл «%s» находится в разделе «%s»."
+
+msgid "Move to"
+msgstr "Перенести в"
+
+msgid "Choose the section"
+msgstr "Выберите раздел"
+
+msgid "Move"
+msgstr "Перенести"
+
+msgid "The file is missing on the disk: the visitors cannot download it."
+msgstr "Файла нет на диске: посетители не могут его скачать."
+
+msgid "Name on disk"
+msgstr "Имя на диске"
+
+msgid "Rename"
+msgstr "Переименовать"
+
+msgid "Select File"
+msgstr "Выберите файл"
+
+msgid "Or a link to it"
+msgstr "Или ссылка на него"
+
+msgid "Attach"
+msgstr "Прикрепить"
+
+msgid "Search files"
+msgstr "Поиск файлов"
+
+msgid "Title, name on disk or ID"
+msgstr "Название, имя на диске или ID"
+
+msgid "No files found"
+msgstr "Файлы не найдены"
+
+msgid "Change the search or reset the filters."
+msgstr "Измените запрос или сбросьте фильтры."
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Manage in the panel"
+msgstr "Управлять в панели"

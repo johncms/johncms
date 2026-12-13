@@ -1,0 +1,237 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Tests\Functional\Downloads;
+
+use Johncms\Auth\Authorization\CorePermissions;
+use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
+use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
+use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
+use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
+use Johncms\Modules\Downloads\Domain\Models\DownloadMoreFile;
+use Symfony\Component\HttpFoundation\File\UploadedFile;
+use Tests\Functional\FunctionalTestCase;
+use Tests\Support\Fixture;
+use Tests\Support\FunctionalUserFactory;
+
+/**
+ * The files of the downloads in the panel: the list, the page of a file with its screenshots and
+ * additional files, the move and the deletion. The public pages only lead there.
+ */
+final class DownloadsAdminFilesTest extends FunctionalTestCase
+{
+    private string $directory;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+
+        $this->directory = sys_get_temp_dir() . '/johncms-functional-' . bin2hex(random_bytes(4));
+        mkdir($this->directory);
+        file_put_contents($this->directory . '/file.zip', 'a download');
+    }
+
+    protected function tearDown(): void
+    {
+        $this->removeDirectory($this->directory);
+
+        parent::tearDown();
+    }
+
+    public function testTheListIsSearchedAndNarrowedToASectionWithItsSubsections(): void
+    {
+        $music = Fixture::insert('download__category', ['refid' => 0, 'name' => 'music', 'dir' => $this->directory . '/music', 'rus_name' => 'Music']);
+        $rock = Fixture::insert('download__category', ['refid' => $music, 'name' => 'rock', 'dir' => $this->directory . '/music/rock', 'rus_name' => 'Rock']);
+        Fixture::insert('download__category', ['refid' => 0, 'name' => 'music2', 'dir' => $this->directory . '/music2', 'rus_name' => 'Music 2']);
+        Fixture::insert('download__files', ['type' => 2, 'refid' => $music, 'name' => 'a.mp3', 'dir' => $this->directory . '/music', 'rus_name' => 'Song in music']);
+        Fixture::insert('download__files', ['type' => 3, 'refid' => $rock, 'name' => 'b.mp3', 'dir' => $this->directory . '/music/rock', 'rus_name' => 'Song in rock']);
+        Fixture::insert('download__files', ['type' => 2, 'name' => 'c.mp3', 'dir' => $this->directory . '/music2', 'rus_name' => 'Song next door']);
+        $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
+
+        $section = (string) $this->handleRequest('/admin/downloads/files?section=' . $music, cookies: $cookies)->getContent();
+        self::assertStringContainsString('Song in music', $section);
+        self::assertStringContainsString('Song in rock', $section, 'A subsection belongs to its section.');
+        self::assertStringNotContainsString('Song next door', $section, 'A folder whose name begins the same is another section.');
+
+        $awaiting = (string) $this->handleRequest('/admin/downloads/files?status=awaiting&q=Song', cookies: $cookies)->getContent();
+        self::assertStringContainsString('Song in rock', $awaiting);
+        self::assertStringNotContainsString('Song in music', $awaiting);
+
+        $fragment = $this->handleRequest('/admin/downloads/files?q=next+door', server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'], cookies: $cookies);
+        self::assertStringContainsString('data-live-list-region="results"', (string) $fragment->getContent());
+        self::assertStringContainsString('Song next door', (string) $fragment->getContent());
+        self::assertStringNotContainsString('<html', (string) $fragment->getContent(), 'The script gets the regions alone.');
+    }
+
+    public function testTheFilesAreForTheModeratorsOfTheDownloads(): void
+    {
+        $member = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+        $id = $this->file();
+
+        self::assertSame(403, $this->handleRequest('/admin/downloads/files', cookies: $this->actingAs($member))->getStatusCode());
+        self::assertSame(403, $this->postForm('/admin/downloads/files/' . $id . '/delete', [], $member)->getStatusCode());
+        self::assertTrue(DownloadFile::query()->whereKey($id)->exists());
+    }
+
+    public function testThePublicPageLeadsToThePanelInsteadOfManagingTheFileItself(): void
+    {
+        $id = $this->file();
+        $url = $this->container()->get(DownloadFilePathService::class)->getFileUrl(DownloadFile::query()->findOrFail($id));
+        $supervisor = (string) $this->handleRequest($url, cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()))->getContent();
+        self::assertStringContainsString('href="/admin/downloads/files/' . $id . '"', $supervisor);
+
+        $visitor = (string) $this->handleRequest($url, cookies: $this->actingAs(FunctionalUserFactory::create()))->getContent();
+        self::assertStringNotContainsString('/admin/downloads/files/', $visitor);
+
+        self::assertSame(404, $this->postForm('/downloads/edit-file/' . $id, ['text' => 'x', 'name_link' => 'x'], FunctionalUserFactory::createSupervisor())->getStatusCode());
+    }
+
+    public function testTheFileIsSavedAndARefusedFormKeepsWhatWasTyped(): void
+    {
+        $id = $this->file();
+        $moderator = FunctionalUserFactory::createSupervisor();
+
+        $refused = $this->postForm('/admin/downloads/files/' . $id, ['title' => '', 'link_text' => 'Get it', 'description' => 'Typed text'], $moderator);
+        self::assertSame(200, $refused->getStatusCode());
+        self::assertStringContainsString('Typed text', (string) $refused->getContent());
+        self::assertSame('A file', DownloadFile::query()->whereKey($id)->value('rus_name'));
+
+        $saved = $this->postForm('/admin/downloads/files/' . $id, ['title' => 'Renamed', 'link_text' => 'Get it', 'description' => '<p>About</p>'], $moderator);
+        self::assertSame(302, $saved->getStatusCode());
+        $file = DownloadFile::query()->findOrFail($id);
+        self::assertSame('Renamed', $file->rus_name);
+        self::assertSame('Get it', $file->text);
+        self::assertSame('<p>About</p>', $file->about, 'The description is kept as it was written; it is escaped when shown.');
+    }
+
+    public function testAFileIsDeletedOnlyByTheFormOfTheDialog(): void
+    {
+        $id = $this->file();
+        $moderator = FunctionalUserFactory::createSupervisor();
+
+        $dialog = $this->handleRequest('/admin/downloads/files/' . $id . '/delete', cookies: $this->actingAs($moderator));
+        self::assertSame(200, $dialog->getStatusCode());
+        self::assertStringContainsString('A file', (string) $dialog->getContent());
+        self::assertTrue(DownloadFile::query()->whereKey($id)->exists(), 'Opening the dialog deletes nothing.');
+
+        self::assertSame(302, $this->postForm('/admin/downloads/files/' . $id . '/delete', [], $moderator)->getStatusCode());
+        self::assertFalse(DownloadFile::query()->whereKey($id)->exists());
+        self::assertFileDoesNotExist($this->directory . '/file.zip');
+    }
+
+    public function testAnAdditionalFileIsAttachedRenamedAndDeletedOnlyThroughItsOwnFile(): void
+    {
+        $id = $this->file();
+        $other = $this->file('Another file');
+        $moderator = FunctionalUserFactory::createSupervisor();
+        $upload = $this->directory . '/upload.tmp';
+        file_put_contents($upload, 'an attachment');
+
+        $this->handleRequest(
+            '/admin/downloads/files/' . $id . '/attachments',
+            'POST',
+            $this->withCsrfToken(['title' => 'Attachment']),
+            cookies: $this->actingAs($moderator),
+            files: ['attachment' => new UploadedFile($upload, 'extra.zip', 'application/zip', UPLOAD_ERR_OK, true)],
+        );
+        $more = DownloadMoreFile::query()->where('refid', $id)->firstOrFail();
+        self::assertSame('Attachment', $more->rus_name);
+        self::assertFileExists($this->directory . '/' . $more->name);
+
+        $this->postForm('/admin/downloads/files/' . $id . '/attachments/' . $more->id . '/rename', ['title' => 'Renamed'], $moderator);
+        self::assertSame('Renamed', $more->refresh()->rus_name);
+
+        $foreign = $this->postForm('/admin/downloads/files/' . $other . '/attachments/' . $more->id . '/delete', [], $moderator);
+        self::assertSame(404, $foreign->getStatusCode(), 'An attachment of another file is not reached.');
+        self::assertTrue(DownloadMoreFile::query()->whereKey($more->id)->exists());
+
+        $this->postForm('/admin/downloads/files/' . $id . '/attachments/' . $more->id . '/delete', [], $moderator);
+        self::assertFalse(DownloadMoreFile::query()->whereKey($more->id)->exists());
+        self::assertFileDoesNotExist($this->directory . '/' . $more->name);
+    }
+
+    public function testAnAdditionalFileOfAForbiddenTypeIsRefused(): void
+    {
+        $id = $this->file();
+        $upload = $this->directory . '/upload.tmp';
+        file_put_contents($upload, '<?php echo 1;');
+
+        $response = $this->handleRequest(
+            '/admin/downloads/files/' . $id . '/attachments',
+            'POST',
+            $this->withCsrfToken(['title' => 'Script']),
+            cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()),
+            files: ['attachment' => new UploadedFile($upload, 'shell.php', 'text/plain', UPLOAD_ERR_OK, true)],
+        );
+
+        self::assertSame(302, $response->getStatusCode());
+        self::assertFalse(DownloadMoreFile::query()->where('refid', $id)->exists());
+        self::assertFileExists($upload, 'The upload is left where it was.');
+    }
+
+    public function testAScreenshotIsDeletedOnlyInTheFolderOfItsFile(): void
+    {
+        $id = $this->file();
+        $moderator = FunctionalUserFactory::createSupervisor();
+        $screens = \UPLOAD_PATH . 'downloads' . \DS . 'screen' . \DS . $id;
+        mkdir($screens, 0777, true);
+        file_put_contents($screens . '/shot.png', 'a picture');
+
+        try {
+            $page = (string) $this->handleRequest('/admin/downloads/files/' . $id, cookies: $this->actingAs($moderator))->getContent();
+            self::assertStringContainsString('/admin/downloads/files/' . $id . '/screenshots/shot.png/delete', $page);
+
+            // A name with a slash is no screenshot at all: no route takes it.
+            $this->postForm('/admin/downloads/files/' . $id . '/screenshots/..%2F..%2Ffile.zip/delete', [], $moderator);
+            self::assertFileExists($this->directory . '/file.zip');
+            self::assertSame(404, $this->postForm('/admin/downloads/files/' . $id . '/screenshots/missing.png/delete', [], $moderator)->getStatusCode());
+
+            $this->postForm('/admin/downloads/files/' . $id . '/screenshots/shot.png/delete', [], $moderator);
+            self::assertFileDoesNotExist($screens . '/shot.png');
+            self::assertFileExists($this->directory . '/file.zip');
+        } finally {
+            @unlink($screens . '/shot.png');
+            @rmdir($screens);
+        }
+    }
+
+    public function testAFileIsMovedOnlyByWhoeverMayMoveFiles(): void
+    {
+        $target = $this->directory . '/target';
+        mkdir($target);
+        $from = Fixture::insert('download__category', ['name' => 'from', 'dir' => $this->directory, 'rus_name' => 'From', 'total' => 1]);
+        $to = Fixture::insert('download__category', ['name' => 'target', 'dir' => $target, 'rus_name' => 'Target', 'total' => 0]);
+        $file = Fixture::insert('download__files', ['type' => 2, 'refid' => $from, 'name' => 'file.zip', 'dir' => $this->directory, 'rus_name' => 'Moved']);
+
+        $moderator = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, DownloadsPermissions::MODERATE]);
+        self::assertSame(403, $this->postForm('/admin/downloads/files/' . $file . '/move', ['section' => (string) $to], $moderator)->getStatusCode());
+        self::assertStringNotContainsString(
+            '/move"',
+            (string) $this->handleRequest('/admin/downloads/files/' . $file, cookies: $this->actingAs($moderator))->getContent(),
+            'The page offers no move to whoever may not.'
+        );
+        self::assertSame($from, DownloadFile::query()->whereKey($file)->value('refid'));
+
+        $moved = $this->postForm('/admin/downloads/files/' . $file . '/move', ['section' => (string) $to], FunctionalUserFactory::createSupervisor());
+        self::assertSame(302, $moved->getStatusCode());
+        self::assertSame($to, DownloadFile::query()->whereKey($file)->value('refid'));
+        self::assertFileExists($target . '/file.zip');
+        self::assertSame(1, DownloadCategory::query()->whereKey($to)->value('total'), 'The counters follow the move.');
+    }
+
+    private function file(string $title = 'A file'): int
+    {
+        $category = Fixture::insert('download__category', ['name' => 'files', 'dir' => $this->directory, 'rus_name' => 'Files', 'total' => 1]);
+
+        return Fixture::insert('download__files', ['type' => 2, 'refid' => $category, 'name' => 'file.zip', 'dir' => $this->directory, 'rus_name' => $title]);
+    }
+
+    private function removeDirectory(string $directory): void
+    {
+        foreach (glob($directory . '/*') ?: [] as $entry) {
+            is_dir($entry) ? $this->removeDirectory($entry) : unlink($entry);
+        }
+        rmdir($directory);
+    }
+}

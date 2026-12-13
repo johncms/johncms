@@ -6,8 +6,10 @@ namespace Johncms\Modules\Downloads\Domain\Repository;
 
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Collection as SupportCollection;
+use Johncms\Modules\Downloads\Domain\Enums\DownloadFileListStatus;
 use Johncms\Modules\Downloads\Domain\Enums\DownloadTopSort;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
+use Johncms\Modules\Downloads\Domain\Models\DownloadMoreFile;
 use Johncms\Users\User as UserModel;
 
 interface DownloadFileRepositoryInterface
@@ -61,6 +63,9 @@ interface DownloadFileRepositoryInterface
 
     public function existsByCategoryAndSlug(int $categoryId, string $slug, ?int $excludeFileId = null): bool;
 
+    /**
+     * @return Collection<int, DownloadMoreFile> Oldest first.
+     */
     public function findAdditionalFiles(int $fileId): Collection;
 
     /**
@@ -84,4 +89,17 @@ interface DownloadFileRepositoryInterface
     public function approveAwaitingFile(int $id): ?string;
 
     public function approveAllAwaitingFiles(): void;
+
+    /**
+     * The files of the list of the panel.
+     *
+     * @param string      $search    Part of the title or of the name on disk, or the id.
+     * @param string|null $directory The folder of a section: its files and those of its subsections.
+     */
+    public function countForPanel(string $search, ?string $directory, DownloadFileListStatus $status): int;
+
+    /**
+     * @return Collection<int, DownloadFile> The newest first.
+     */
+    public function getForPanel(string $search, ?string $directory, DownloadFileListStatus $status, int $limit, int $offset): Collection;
 }

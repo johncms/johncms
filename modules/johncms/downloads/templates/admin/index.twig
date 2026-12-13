@@ -8,6 +8,7 @@
     @var string new_files_url
     @var string moderation_url
     @var string maintenance_url
+    @var string files_url
     @var string settings_url     Empty unless the visitor may change the settings.
     @var array  rows             Built by CategoryTreeRowMapper.
     @var string add_category_url
@@ -22,6 +23,10 @@
             {{ __('Settings') }}
         </a>
     {% endif %}
+    <a class="btn btn-secondary" href="{{ files_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'file', size: 14} only %}
+        {{ __('Files') }}
+    </a>
     <a class="btn btn-secondary" href="{{ maintenance_url }}">
         {% include '@admin/components/ui/icon.twig' with {name: 'wrench', size: 14} only %}
         {{ __('Downloads maintenance') }}

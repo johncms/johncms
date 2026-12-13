@@ -1,11 +1,11 @@
 {#
-    Deleting a file of the queue. Answered to the modal of the panel as it is, and put into a page
+    Deleting a file, from the queue or from its page. Answered to the modal of the panel as it is, and put into a page
     (dialog-page.twig) for a plain visit.
 
     @var string title
     @var string name      The title of the file.
     @var string action
-    @var string close_url The queue.
+    @var string close_url Where the dialog was opened from.
 #}
 {% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, name: name} only %}
     {% block body %}

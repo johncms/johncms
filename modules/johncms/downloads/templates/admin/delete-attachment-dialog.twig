@@ -1,0 +1,22 @@
+{#
+    Deleting an additional file of a file. Answered to the modal of the panel as it is, and put
+    into a page (dialog-page.twig) for a plain visit.
+
+    @var string title
+    @var string name      The title of the additional file.
+    @var string action
+    @var string close_url The page of the file.
+#}
+{% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, name: name} only %}
+    {% block body %}
+        <p class="fw-semibold">{{ name }}</p>
+        <div class="alert alert-danger mb-0">{{ __('The additional file will be deleted from the disk. This cannot be undone.') }}</div>
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        <button type="submit" class="btn btn-danger">
+            {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+            {{ __('Delete') }}
+        </button>
+    {% endblock %}
+{% endembed %}

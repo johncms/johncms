@@ -5,11 +5,10 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\UseCases;
 
 use Johncms\Auth\CurrentUser;
-use Johncms\Image\ImageProcessingException;
-use Johncms\Image\ImageProcessorInterface;
 use Johncms\Modules\Downloads\Application\DTO\ImportFileDTO;
 use Johncms\Modules\Downloads\Application\Exceptions\ImportFileException;
 use Johncms\Modules\Downloads\Application\Services\CategoryUploadRules;
+use Johncms\Modules\Downloads\Application\Services\RemoteFileAddress;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 
@@ -21,12 +20,10 @@ use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
  */
 final readonly class ImportDownloadFileUseCase
 {
-    private const int SCREENSHOT_WIDTH = 1920;
-    private const int SCREENSHOT_HEIGHT = 1080;
-
     public function __construct(
         private CurrentUser $currentUser,
-        private ImageProcessorInterface $imageProcessor,
+        private AttachScreenshotUseCase $attachScreenshot,
+        private RemoteFileAddress $remoteAddress,
         private RecountCategoriesUseCase $recount,
     ) {
     }
@@ -46,7 +43,9 @@ final readonly class ImportDownloadFileUseCase
     public function execute(DownloadCategory $category, ImportFileDTO $form): ?string
     {
         $url = trim($form->url);
-        $this->checkAddress($url);
+        if (! $this->remoteAddress->isAllowed($url)) {
+            throw new ImportFileException([__('Invalid Link')]);
+        }
 
         $filename = basename((string) parse_url($url, PHP_URL_PATH));
         $extension = strtolower(pathinfo($filename, PATHINFO_EXTENSION));
@@ -96,39 +95,6 @@ final readonly class ImportDownloadFileUseCase
 
         $this->recount->incrementCategoryAndParents($category->id);
 
-        return $form->screenshotPath !== null ? $this->attachScreenshot($file, $form->screenshotPath) : null;
-    }
-
-    /**
-     * @throws ImportFileException
-     */
-    private function checkAddress(string $url): void
-    {
-        $scheme = parse_url($url, PHP_URL_SCHEME);
-
-        if ($url === '' || filter_var($url, FILTER_VALIDATE_URL) === false || ! in_array($scheme, ['http', 'https'], true)) {
-            throw new ImportFileException([__('Invalid Link')]);
-        }
-
-        $host = gethostbyname((string) parse_url($url, PHP_URL_HOST));
-        if (filter_var($host, FILTER_VALIDATE_IP, FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE) === false) {
-            throw new ImportFileException([__('Invalid Link')]);
-        }
-    }
-
-    private function attachScreenshot(DownloadFile $file, string $path): ?string
-    {
-        $directory = \UPLOAD_PATH . 'downloads' . \DS . 'screen' . \DS . $file->id;
-        if (! is_dir($directory) && ! mkdir($directory, 0777, true)) {
-            return __('File not attached');
-        }
-
-        try {
-            $this->imageProcessor->saveScaledDown($path, $directory . '/' . $file->id . '.png', self::SCREENSHOT_WIDTH, self::SCREENSHOT_HEIGHT);
-        } catch (ImageProcessingException $e) {
-            return $e->getMessage();
-        }
-
-        return null;
+        return $form->screenshotPath !== null ? $this->attachScreenshot->execute($file->id, $form->screenshotPath) : null;
     }
 }

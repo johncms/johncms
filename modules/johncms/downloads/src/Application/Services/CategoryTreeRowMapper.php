@@ -100,6 +100,7 @@ final readonly class CategoryTreeRowMapper
         if (! $last) {
             $actions[] = $this->action('post', $baseUrl . '/order', __('Down'), 'chevron-down', fields: ['direction' => 'down']);
         }
+        $actions[] = $this->action('get', FileListControlsMapper::PATH . '?section=' . $category->id, __('Files of the section'), 'file');
         $actions[] = $this->action('get', $this->paths->getCategoryUrl($category), d__('admin', 'Open on the site'), 'external-link');
         $actions[] = $this->action('get', '/admin/downloads/maintenance?section=' . $category->id, __('Scan section'), 'folder');
         $actions[] = $this->action('get', '/admin/downloads/maintenance/' . $category->id . '/import', __('Import a file here'), 'download');

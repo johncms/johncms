@@ -11,8 +11,7 @@
     @var category         array|null   name, url of the category the file is in.
     @var in_bookmarks     bool
     @var message          string       Result of the last vote or change of the favorites.
-    @var can_manage       bool         The visitor may edit and delete the file.
-    @var can_move         bool         The visitor may move the file to another folder.
+    @var manage_url       string       The page of the file in the panel; empty unless the visitor may manage it there.
     @var discussion       array|null   The variables of the discussion (CommentDiscussionView), shown under the
                                        file; null while the visitor does not see the comments.
 #}
@@ -78,8 +77,8 @@
                     <section class="site-dlf__section" aria-labelledby="dlf-screens-title">
                         <div class="site-dlf__section-head">
                             <h2 class="site-dlf__h2" id="dlf-screens-title">{{ __('Screenshots') }} <span class="site-downloads__count">{{ file.screenshots|length }}</span></h2>
-                            {% if can_manage %}
-                                <a class="btn btn-outline-secondary btn-sm" href="/downloads/edit-screen/{{ id }}/">{% include '@theme/components/icon.twig' with {name: 'pencil', size: 13} only %} {{ __('Manage') }}</a>
+                            {% if manage_url %}
+                                <a class="btn btn-outline-secondary btn-sm" href="{{ manage_url }}">{% include '@theme/components/icon.twig' with {name: 'pencil', size: 13} only %} {{ __('Manage') }}</a>
                             {% endif %}
                         </div>
                         <div class="site-dlf__shots image-gallery">
@@ -211,29 +210,10 @@
                         </form>
                     {% endif %}
 
-                    {% if can_manage %}
-                        <details class="site-popover site-dlf__actions" data-site-popover>
-                            <summary class="btn btn-outline-secondary">
-                                {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Actions') }}
-                            </summary>
-                            <div class="site-popover__panel">
-                                <a class="site-popover__item" href="/downloads/edit-file/{{ id }}/">{% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %}<span>{{ __('Edit File') }}</span></a>
-                                <a class="site-popover__item" href="/downloads/edit-screen/{{ id }}/">{% include '@theme/components/icon.twig' with {name: 'images', size: 14} only %}<span>{{ __('Managing Screenshots') }}</span></a>
-                                <a class="site-popover__item" href="/downloads/additional-files/{{ id }}/">{% include '@theme/components/icon.twig' with {name: 'file-archive', size: 14} only %}<span>{{ __('Additional Files') }}</span></a>
-                                {% if can_move %}
-                                    <a class="site-popover__item" href="/downloads/move-file/{{ id }}/">{% include '@theme/components/icon.twig' with {name: 'folder', size: 14} only %}<span>{{ __('Move File') }}</span></a>
-                                {% endif %}
-                                <hr class="site-popover__divider">
-                                {% include '@downloads/public/components/delete-form.twig' with {
-                                    action: '/downloads/delete-file/' ~ id,
-                                    fields: {},
-                                    question: __('Delete the file “%s”?')|format(file.rus_name),
-                                    text: __('Its additional files, screenshots, comments and bookmarks are deleted with it. This cannot be undone.'),
-                                    label: __('Delete File'),
-                                    class: 'site-popover__item site-popover__item--danger',
-                                } only %}
-                            </div>
-                        </details>
+                    {% if manage_url %}
+                        <a class="btn btn-outline-secondary" href="{{ manage_url }}">
+                            {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Manage in the panel') }}
+                        </a>
                     {% endif %}
                 </div>
             </aside>

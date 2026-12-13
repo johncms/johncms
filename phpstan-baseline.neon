@@ -168,62 +168,6 @@ parameters:
 
 
 		-
-			message: '#^Anonymous function has an unused use \$id\.$#'
-			identifier: closure.unusedUse
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
-
-
-		-
-			message: '#^Parameter \#1 \$file of method Johncms\\Modules\\Downloads\\Application\\Services\\DownloadFilePathService\:\:getFileUrl\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, stdClass given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
-
-		-
-			message: '#^Parameter \#2 \$file of method Johncms\\Modules\\Downloads\\Application\\Controllers\\AdditionalFilesController\:\:showList\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, stdClass given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
-
-		-
-			message: '#^Parameter \#3 \$file of method Johncms\\Modules\\Downloads\\Application\\Controllers\\AdditionalFilesController\:\:handleEdit\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, stdClass given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
-
-		-
-			message: '#^Parameter \#3 \$file of method Johncms\\Modules\\Downloads\\Application\\Controllers\\AdditionalFilesController\:\:handleUpload\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, stdClass given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php
-
-		-
-			message: '#^Using nullsafe property access "\?\-\>refid" on left side of \?\? is unnecessary\. Use \-\> instead\.$#'
-			identifier: nullsafe.neverNull
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/DeleteFileController.php
-
-
-		-
-			message: '#^Parameter \#1 \$file of method Johncms\\Modules\\Downloads\\Application\\Services\\DownloadFilePathService\:\:getFileUrl\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, stdClass given\.$#'
-			identifier: argument.type
-			count: 2
-			path: modules/johncms/downloads/src/Application/Controllers/EditFileController.php
-
-		-
-			message: '#^Parameter \#3 \$file of method Johncms\\Modules\\Downloads\\Application\\Controllers\\EditFileController\:\:handleSave\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, stdClass given\.$#'
-			identifier: argument.type
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/EditFileController.php
-
-		-
-			message: '#^Parameter \#1 \$file of method Johncms\\Modules\\Downloads\\Application\\Services\\DownloadFilePathService\:\:getFileUrl\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, stdClass given\.$#'
-			identifier: argument.type
-			count: 2
-			path: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php
-
-		-
 			message: '#^Strict comparison using \!\=\= between int\<min, \-1\>\|int\<1, max\> and '''' will always evaluate to true\.$#'
 			identifier: notIdentical.alwaysTrue
 			count: 1
@@ -265,12 +209,6 @@ parameters:
 			path: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php
 
 		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile\:\:\$category\.$#'
-			identifier: property.notFound
-			count: 2
-			path: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php
-
-		-
 			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile\:\:\$size\.$#'
 			identifier: property.notFound
 			count: 1
@@ -287,12 +225,6 @@ parameters:
 			identifier: argument.type
 			count: 1
 			path: modules/johncms/downloads/src/Application/Services/CategoryNavService.php
-
-		-
-			message: '#^Access to an undefined property Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile\:\:\$category\.$#'
-			identifier: property.notFound
-			count: 1
-			path: modules/johncms/downloads/src/Application/Services/DownloadFilePathService.php
 
 		-
 			message: '#^Using nullsafe property access on non\-nullable type Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadCategory\. Use \-\> instead\.$#'
@@ -314,12 +246,6 @@ parameters:
 			identifier: argument.type
 			count: 1
 			path: modules/johncms/downloads/src/Application/UseCases/ViewFileUseCase.php
-
-		-
-			message: '#^Method Johncms\\Modules\\Downloads\\Infrastructure\\Persistence\\Repository\\DownloadFileRepository\:\:findAdditionalFiles\(\) should return Illuminate\\Database\\Eloquent\\Collection but returns Illuminate\\Support\\Collection\<int, stdClass\>\.$#'
-			identifier: return.type
-			count: 1
-			path: modules/johncms/downloads/src/Infrastructure/Persistence/Repository/DownloadFileRepository.php
 
 		-
 			message: '#^Method Johncms\\Modules\\Downloads\\Infrastructure\\Persistence\\Repository\\DownloadFileRepository\:\:findFile\(\) never returns Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile so it can be removed from the return type\.$#'

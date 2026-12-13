@@ -114,35 +114,4 @@ final class DownloadsMaintenanceTest extends FunctionalTestCase
         self::assertStringContainsString('value="file:///etc/passwd"', (string) $response->getContent(), 'What was typed stays in the form.');
         self::assertFalse(DownloadFile::query()->where('refid', $category)->exists());
     }
-
-    public function testAFileIsMovedOnlyByAConfirmedForm(): void
-    {
-        $moderator = FunctionalUserFactory::createSupervisor();
-        $target = $this->directory . '/target';
-        mkdir($target);
-        file_put_contents($this->directory . '/moved.zip', 'a download');
-        $from = Fixture::insert('download__category', ['name' => 'from', 'dir' => $this->directory, 'rus_name' => 'From', 'total' => 0]);
-        $to = Fixture::insert('download__category', ['name' => 'target', 'dir' => $target, 'rus_name' => 'Target', 'total' => 0]);
-        $file = Fixture::insert('download__files', ['type' => 2, 'refid' => $from, 'name' => 'moved.zip', 'dir' => $this->directory, 'rus_name' => 'Moved']);
-
-        try {
-            $this->handleRequest('/downloads/move-file/' . $file . '/?catId=' . $to . '&do=transfer&yes', cookies: $this->actingAs($moderator));
-            self::assertSame($from, DownloadFile::query()->whereKey($file)->value('refid'), 'Opening the old address moves nothing.');
-
-            $unconfirmed = $this->postForm('/downloads/move-file/' . $file, ['catId' => (string) $to], $moderator);
-            self::assertSame(409, $unconfirmed->getStatusCode());
-            self::assertSame($from, DownloadFile::query()->whereKey($file)->value('refid'));
-
-            $moved = $this->postForm('/downloads/move-file/' . $file, ['catId' => (string) $to, 'confirmed' => '1'], $moderator);
-            self::assertSame(200, $moved->getStatusCode());
-            self::assertSame($to, DownloadFile::query()->whereKey($file)->value('refid'));
-            self::assertFileExists($target . '/moved.zip');
-            self::assertSame(1, DownloadCategory::query()->whereKey($to)->value('total'), 'The counters follow the move.');
-        } finally {
-            @unlink($target . '/moved.zip');
-            @unlink($this->directory . '/moved.zip');
-            rmdir($target);
-        }
-    }
-
 }

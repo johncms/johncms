@@ -1,0 +1,39 @@
+{#
+    Moving a file into another section: the file and its additional files go to its folder.
+
+    @var string name       The title of the file.
+    @var string current    The title of its section.
+    @var list   sections   id, title (the path of the section).
+    @var int    current_id
+    @var string error      Why the last attempt was refused.
+    @var string action_url
+    @var string cancel_url
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block content %}
+    {% if error %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error} only %}
+    {% endif %}
+
+    <form method="post" action="{{ action_url }}">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+
+        <div class="card">
+            <div class="card-body d-flex flex-column gap-3">
+                <p class="mb-0">{{ __('The file “%s” is in the section “%s”.')|format(name, current) }}</p>
+                <div>
+                    <label class="form-label" for="move-section">{{ __('Move to') }}</label>
+                    <select class="form-select" id="move-section" name="section" required>
+                        <option value="">{{ __('Choose the section') }}</option>
+                        {% for section in sections %}
+                            <option value="{{ section.id }}"{% if section.id == current_id %} disabled{% endif %}>{{ section.title }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        {% include '@admin/components/ui/form-footer.twig' with {cancel_url: cancel_url, submit_title: __('Move')} only %}
+    </form>
+{% endblock %}

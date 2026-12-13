@@ -61,3 +61,26 @@
   display: flex;
   justify-content: flex-end;
 }
+
+// The screenshots of a file (downloads::admin/file): small previews, each with its delete button.
+.admin-downloads-shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));
+  gap: 0.5rem;
+}
+.admin-downloads-shots__item {
+  position: relative;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--bs-border-radius);
+  }
+}
+.admin-downloads-shots__delete {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.25rem;
+}

@@ -1,0 +1,24 @@
+{#
+    The title of an additional file, the text of its link on the page of the file. Answered to the
+    modal of the panel as it is, and put into a page (dialog-page.twig) for a plain visit.
+
+    @var string title
+    @var string name      The name of the additional file on disk.
+    @var string value     Its title as it is.
+    @var string action
+    @var string close_url The page of the file.
+#}
+{% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, name: name, value: value} only %}
+    {% block body %}
+        <label class="form-label" for="attachment-rename">{{ __('Link to download file') }}</label>
+        <input type="text" class="form-control" id="attachment-rename" name="title" value="{{ value }}" maxlength="200" required>
+        <div class="form-text font-monospace">{{ name }}</div>
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        <button type="submit" class="btn btn-primary">
+            {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 14} only %}
+            {{ __('Save') }}
+        </button>
+    {% endblock %}
+{% endembed %}
