@@ -85,15 +85,6 @@ msgstr ""
 msgid "Additional files"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:134
-#: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:50
-#: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:53
-#: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:54
-#: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:75
-#: modules/johncms/downloads/templates/public/view.twig:215
-msgid "Edit File"
-msgstr ""
-
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:160
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:167
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:87
@@ -119,11 +110,6 @@ msgstr ""
 msgid "The weight of the file exceeds"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:203
-#: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:121
-msgid "Prohibited file type!<br>To upload allowed files that have the following extensions"
-msgstr ""
-
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:237
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:239
 #: modules/johncms/downloads/templates/public/import-result.twig:17
@@ -138,24 +124,6 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:127
 #: modules/johncms/downloads/templates/public/import-result.twig:31
 msgid "Back"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:250
-#: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:49
-#: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:151
-msgid "Error"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:254
-#: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:123
-#: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:139
-#: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:123
-#: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:79
-#: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:92
-#: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:119
-#: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:148
-#: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:228
-msgid "Repeat"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:261
@@ -206,26 +174,14 @@ msgstr ""
 msgid "The directory does not exist"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:105
-msgid "Invalid characters"
-msgstr ""
-
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:111
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:111
 #: modules/johncms/downloads/templates/public/category-form.twig:45
 msgid "You can write only the following extensions"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:137
-msgid "Error creating categories"
-msgstr ""
-
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:162
 msgid "The Folder is created"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:164
-msgid "Continue"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/DeleteCategoryController.php:31
@@ -246,11 +202,6 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:143
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:144
 msgid "Edit Folder"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:51
-#: modules/johncms/downloads/templates/public/view.twig:216
-msgid "Managing Screenshots"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:88
@@ -373,22 +324,11 @@ msgstr ""
 msgid "This is the current directory"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:117
-msgid "The file has been moved"
-msgstr ""
-
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:49
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:65
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:50
-#: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:66
-#: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:176
-#: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:177
-msgid "Update"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:123
@@ -472,10 +412,6 @@ msgstr ""
 
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:25
 msgid "Downloads are closed"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Middlewares/DownloadsAdminMiddleware.php:29
-msgid "Not found"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:148
@@ -699,18 +635,10 @@ msgstr ""
 msgid "An example ZIP archive with nested files."
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/additional-files.twig:16
-msgid "Current files"
-msgstr ""
-
 #: modules/johncms/downloads/templates/public/additional-files.twig:26
 #: modules/johncms/downloads/templates/public/components/category-card.twig:34
 #: modules/johncms/downloads/templates/public/components/file-row.twig:41
 msgid "Edit"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/additional-files.twig:30
-msgid "Delete the additional file “%s”?"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:32
@@ -721,23 +649,10 @@ msgstr ""
 msgid "Delete"
 msgstr "Obriši"
 
-#: modules/johncms/downloads/templates/public/additional-files.twig:44
-msgid "Add file"
-msgstr ""
-
 #: modules/johncms/downloads/templates/public/additional-files.twig:46
 #: modules/johncms/downloads/templates/public/edit-screenshots.twig:43
 #: modules/johncms/downloads/templates/public/upload.twig:42
 msgid "Choose file"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/additional-files.twig:49
-#: modules/johncms/downloads/templates/public/edit-screenshots.twig:46
-msgid "Max. Size"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/additional-files.twig:53
-msgid "Or link to it"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:54
@@ -769,10 +684,6 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/import.twig:37
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "Link to download file"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/additional-files.twig:67
-msgid "Download the additional file"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:70
@@ -859,15 +770,6 @@ msgstr ""
 msgid "Down"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/components/category-card.twig:38
-msgid "Delete the subsections first"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/category-card.twig:45
-#: modules/johncms/downloads/templates/public/components/section-actions.twig:35
-msgid "Delete the section “%s”?"
-msgstr ""
-
 #: modules/johncms/downloads/templates/public/components/category-card.twig:47
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:37
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
@@ -879,10 +781,6 @@ msgstr[2] ""
 #: modules/johncms/downloads/templates/public/components/category-card.twig:48
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:38
 msgid "The section is empty. This cannot be undone."
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/clean-form.twig:9
-msgid "Remove missing files?"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/clean-form.twig:10
@@ -911,20 +809,6 @@ msgstr ""
 msgid "Comments"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/components/file-row.twig:37
-msgid "Approve"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/file-row.twig:46
-#: modules/johncms/downloads/templates/public/view.twig:225
-msgid "Delete the file “%s”?"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/file-row.twig:47
-#: modules/johncms/downloads/templates/public/view.twig:226
-msgid "Its additional files, screenshots, comments and bookmarks are deleted with it. This cannot be undone."
-msgstr ""
-
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
 msgstr ""
@@ -945,24 +829,8 @@ msgstr ""
 msgid "Update counters"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/components/section-actions.twig:12
-msgid "Section actions"
-msgstr ""
-
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:17
 msgid "Import File"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/section-actions.twig:22
-msgid "Change Folder"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/section-actions.twig:24
-msgid "Update Files"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/section-actions.twig:30
-msgid "delete the subsections first"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:11
@@ -986,28 +854,12 @@ msgstr ""
 msgid "Edit MP3 Tags"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/edit-screenshots.twig:15
-msgid "Current screenshots"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/edit-screenshots.twig:27
-msgid "Delete the screenshot “%s”?"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/edit-screenshots.twig:41
-msgid "Add screenshot"
-msgstr ""
-
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "Add a file from its page to find it here."
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/import-result.twig:34
-msgid "Import more"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/import-result.twig:35
@@ -1088,46 +940,6 @@ msgstr ""
 msgid "Waiting for moderation"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/moderation.twig:25
-msgid "Approve all files?"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/moderation.twig:26
-msgid "%d file awaiting moderation becomes visible to everyone."
-msgid_plural "%d files awaiting moderation become visible to everyone."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-
-#: modules/johncms/downloads/templates/public/moderation.twig:27
-#: modules/johncms/downloads/templates/public/moderation.twig:30
-msgid "Approve all"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/moderation.twig:46
-msgid "No files pending moderation."
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/moderation.twig:47
-msgid "The files the members upload appear here before they are published."
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/move-file.twig:16
-msgid "Select a section to move"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/move-file.twig:28
-msgid "Move file to this section"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/move-file.twig:37
-msgid "The list is empty"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/move-file.twig:46
-msgid "Move file here"
-msgstr ""
-
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
 #: modules/johncms/downloads/templates/public/view.twig:27
@@ -1140,10 +952,6 @@ msgstr ""
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "Files added in the last three days appear here."
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/scan-dir.twig:16
-msgid "What to scan"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/scan-dir.twig:17
@@ -1362,8 +1170,3 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/view.twig:212
 msgid "Actions"
 msgstr ""
-
-#: modules/johncms/downloads/templates/public/view.twig:227
-msgid "Delete File"
-msgstr ""
-

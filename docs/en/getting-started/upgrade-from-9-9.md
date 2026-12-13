@@ -359,3 +359,13 @@ Article codes and canonical URLs are preserved. A previous bug that looked up ar
 An error in the data phase rolls back that phase in full. The message identifies the old article or section and the reason: fix the record and run `system:update` again. If the migration has already been committed, another run continues cleanup without duplicating records. The old `news_articles`, `news_sections`, `news_search_index` tables and `article_id` column are removed in the same run. MySQL DDL cannot be rolled back as a whole; if a failure damages the schema, restore the backup and run the update again.
 
 The “News” menu item now opens the collection workspace. The old CRUD URLs under `/admin/news` have been removed without redirects; home page and SEO settings remain at `/admin/news/settings` and are available from the owner's tab. Public Twig templates now receive prepared arrays with the old keys instead of Eloquent models. Add-ons that used `NewsArticle`, `NewsSection`, old repositories or `article_id` must be updated to use the collections API and `NewsReadServiceInterface`/`NewsDiscussionServiceInterface`.
+
+## Downloads are managed in the admin panel
+
+All management of the downloads has moved to the `/admin/downloads` section of the admin panel: the section tree, the file list with search and filters, the file page with screenshots and additional files, moving and deleting files, the moderation queue, scanning, recounting and import. The public part keeps browsing, downloading and uploading files; a moderator only sees a “Manage in the panel” link there.
+
+The old public URLs have been removed without redirects: they were forms, not pages for search engines. Among them are `/downloads/edit-file/{id}`, `/downloads/edit-screen/{id}`, `/downloads/additional-files/{id}`, `/downloads/move-file/{id}` and `/downloads/delete-file/{id}`.
+
+The admin section opens to users who have both `admin.access` and `downloads.moderate`; the “Download moderator” role gets `admin.access` by default. Moving a file also requires `downloads.file.move`.
+
+The downloads comments switch has moved from the system settings to `/admin/downloads/settings`; the value is stored under the same `mod_down_comm` key. That key used to switch the album comments as well; albums now have their own `mod_album_comm` key, enabled by default. If the downloads comments were switched off on your site, the album comments will be switched on after the upgrade: switch them off in the system settings if needed.

@@ -1,9 +1,7 @@
 {#
-    A category in the catalogue. The title link stretches over the card; the link of a moderator
-    to the category in the panel stays above it.
+    A category in the catalogue. The title link stretches over the card.
 
-    @var category   array See CatalogPresenter::categories().
-    @var can_manage bool
+    @var category array See CatalogPresenter::categories().
 #}
 <article class="card site-dl-card">
     <div class="card-body site-dl-card__body">
@@ -16,12 +14,5 @@
             {% if category.desc %}<p class="site-dl-card__desc">{{ category.desc }}</p>{% endif %}
             {% if category.last_date %}<p class="site-dl-card__meta">{{ __('updated %s')|format(category.last_date) }}</p>{% endif %}
         </div>
-        {% if can_manage %}
-            <div class="site-dl-card__actions">
-                <a class="site-icon-button" href="{{ category.edit_url }}" title="{{ __('Edit') }}" aria-label="{{ __('Edit') }}">
-                    {% include '@theme/components/icon.twig' with {name: 'pencil', size: 13} only %}
-                </a>
-            </div>
-        {% endif %}
     </div>
 </article>

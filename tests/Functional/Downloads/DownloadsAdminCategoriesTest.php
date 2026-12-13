@@ -170,12 +170,12 @@ final class DownloadsAdminCategoriesTest extends FunctionalTestCase
 
     public function testTheCatalogLeadsToThePanelInsteadOfItsOwnForms(): void
     {
-        $category = $this->category('Programs', 'programs', 0, $this->directory);
+        $this->category('Programs', 'programs', 0, $this->directory);
 
         $body = (string) $this->handleRequest('/downloads/', cookies: $this->actingAs($this->moderator))->getContent();
 
-        self::assertStringContainsString('href="/admin/downloads/categories/' . $category . '/edit"', $body);
-        self::assertStringNotContainsString('/downloads/categories/', str_replace('/admin/downloads/categories/', '', $body));
+        self::assertStringContainsString('href="/admin/downloads"', $body);
+        self::assertStringNotContainsString('/downloads/categories/', $body);
         self::assertSame(Response::HTTP_NOT_FOUND, $this->handleRequest('/downloads/categories/create', cookies: $this->actingAs($this->moderator))->getStatusCode());
     }
 

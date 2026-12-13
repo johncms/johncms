@@ -60,7 +60,6 @@ final readonly class CatalogPresenter
                 'total'       => (int) $category->total,
                 'url'         => $this->categoryPathService->getCategoryUrl($category),
                 'last_date'   => $lastTime > 0 ? $this->dateFormatter->day($lastTime) : '',
-                'edit_url'    => '/admin/downloads/categories/' . $category->id . '/edit',
             ];
         }
 

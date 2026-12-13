@@ -10,6 +10,7 @@ use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 
 final readonly class DownloadSlugService
 {
+    // The addresses of the public pages of the downloads: a section named so would be hidden by them.
     private const RESERVED_CATEGORY_SLUGS = [
         'new',
         'top',
@@ -19,18 +20,9 @@ final readonly class DownloadSlugService
         'load',
         'comments',
         'upload',
-        'moderation',
-        'edit-file',
-        'delete-file',
-        'edit-screen',
-        'additional-files',
-        'move-file',
-        'import',
-        'scan-dir',
-        'recount',
+        'preview',
         'top-users',
         'comments-review',
-        'categories',
     ];
 
     public function __construct(

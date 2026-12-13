@@ -85,15 +85,6 @@ msgstr "下載"
 msgid "Additional files"
 msgstr "附加檔案"
 
-#: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:134
-#: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:50
-#: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:53
-#: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:54
-#: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:75
-#: modules/johncms/downloads/templates/public/view.twig:215
-msgid "Edit File"
-msgstr "編輯檔案"
-
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:160
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:167
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:87
@@ -119,11 +110,6 @@ msgstr "必填欄位尚未填寫"
 msgid "The weight of the file exceeds"
 msgstr "檔案大小超過"
 
-#: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:203
-#: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:121
-msgid "Prohibited file type!<br>To upload allowed files that have the following extensions"
-msgstr "禁止的檔案類型！<br>只能上傳以下副檔名的檔案"
-
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:237
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:239
 #: modules/johncms/downloads/templates/public/import-result.twig:17
@@ -139,24 +125,6 @@ msgstr "檔案已附加"
 #: modules/johncms/downloads/templates/public/import-result.twig:31
 msgid "Back"
 msgstr "返回"
-
-#: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:250
-#: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:49
-#: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:151
-msgid "Error"
-msgstr "錯誤"
-
-#: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:254
-#: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:123
-#: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:139
-#: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:123
-#: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:79
-#: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:92
-#: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:119
-#: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:148
-#: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:228
-msgid "Repeat"
-msgstr "重試"
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:261
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:263
@@ -206,27 +174,15 @@ msgstr "建立資料夾"
 msgid "The directory does not exist"
 msgstr "目錄不存在"
 
-#: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:105
-msgid "Invalid characters"
-msgstr "無效字元"
-
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:111
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:111
 #: modules/johncms/downloads/templates/public/category-form.twig:45
 msgid "You can write only the following extensions"
 msgstr "只能使用以下副檔名"
 
-#: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:137
-msgid "Error creating categories"
-msgstr "建立分類時發生錯誤"
-
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:162
 msgid "The Folder is created"
 msgstr "資料夾已建立"
-
-#: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:164
-msgid "Continue"
-msgstr "繼續"
 
 #: modules/johncms/downloads/src/Application/Controllers/DeleteCategoryController.php:31
 #: modules/johncms/downloads/src/Application/Controllers/DeleteCategoryController.php:35
@@ -247,11 +203,6 @@ msgstr "刪除前，請先刪除子目錄"
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:144
 msgid "Edit Folder"
 msgstr "編輯資料夾"
-
-#: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:51
-#: modules/johncms/downloads/templates/public/view.twig:216
-msgid "Managing Screenshots"
-msgstr "管理截圖"
 
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:88
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:115
@@ -373,23 +324,12 @@ msgstr "移動檔案"
 msgid "This is the current directory"
 msgstr "這是目前的目錄"
 
-#: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:117
-msgid "The file has been moved"
-msgstr "檔案已移動"
-
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:49
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:65
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
 msgstr "新檔案"
-
-#: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:50
-#: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:66
-#: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:176
-#: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:177
-msgid "Update"
-msgstr "更新"
 
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:123
 #: modules/johncms/downloads/templates/public/components/clean-form.twig:14
@@ -473,10 +413,6 @@ msgstr "待審核的下載"
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:25
 msgid "Downloads are closed"
 msgstr "下載已關閉"
-
-#: modules/johncms/downloads/src/Application/Middlewares/DownloadsAdminMiddleware.php:29
-msgid "Not found"
-msgstr "找不到"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:148
 msgid "by time"
@@ -699,19 +635,11 @@ msgstr "壓縮檔"
 msgid "An example ZIP archive with nested files."
 msgstr "包含巢狀檔案的 ZIP 壓縮檔範例。"
 
-#: modules/johncms/downloads/templates/public/additional-files.twig:16
-msgid "Current files"
-msgstr "目前的檔案"
-
 #: modules/johncms/downloads/templates/public/additional-files.twig:26
 #: modules/johncms/downloads/templates/public/components/category-card.twig:34
 #: modules/johncms/downloads/templates/public/components/file-row.twig:41
 msgid "Edit"
 msgstr "編輯"
-
-#: modules/johncms/downloads/templates/public/additional-files.twig:30
-msgid "Delete the additional file “%s”?"
-msgstr ""
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:32
 #: modules/johncms/downloads/templates/public/components/category-card.twig:49
@@ -721,24 +649,11 @@ msgstr ""
 msgid "Delete"
 msgstr "刪除"
 
-#: modules/johncms/downloads/templates/public/additional-files.twig:44
-msgid "Add file"
-msgstr "新增檔案"
-
 #: modules/johncms/downloads/templates/public/additional-files.twig:46
 #: modules/johncms/downloads/templates/public/edit-screenshots.twig:43
 #: modules/johncms/downloads/templates/public/upload.twig:42
 msgid "Choose file"
 msgstr "選擇檔案"
-
-#: modules/johncms/downloads/templates/public/additional-files.twig:49
-#: modules/johncms/downloads/templates/public/edit-screenshots.twig:46
-msgid "Max. Size"
-msgstr "大小上限"
-
-#: modules/johncms/downloads/templates/public/additional-files.twig:53
-msgid "Or link to it"
-msgstr "或提供連結"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:54
 #: modules/johncms/downloads/templates/public/import.twig:16
@@ -770,10 +685,6 @@ msgstr "最多 100 個字元"
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "Link to download file"
 msgstr "檔案下載連結"
-
-#: modules/johncms/downloads/templates/public/additional-files.twig:67
-msgid "Download the additional file"
-msgstr "下載附加檔案"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:70
 #: modules/johncms/downloads/templates/public/category-form.twig:42
@@ -859,15 +770,6 @@ msgstr "上移"
 msgid "Down"
 msgstr "下移"
 
-#: modules/johncms/downloads/templates/public/components/category-card.twig:38
-msgid "Delete the subsections first"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/category-card.twig:45
-#: modules/johncms/downloads/templates/public/components/section-actions.twig:35
-msgid "Delete the section “%s”?"
-msgstr ""
-
 #: modules/johncms/downloads/templates/public/components/category-card.twig:47
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:37
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
@@ -877,10 +779,6 @@ msgstr[0] ""
 #: modules/johncms/downloads/templates/public/components/category-card.twig:48
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:38
 msgid "The section is empty. This cannot be undone."
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/clean-form.twig:9
-msgid "Remove missing files?"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/clean-form.twig:10
@@ -909,20 +807,6 @@ msgstr "新訊息"
 msgid "Comments"
 msgstr "評論"
 
-#: modules/johncms/downloads/templates/public/components/file-row.twig:37
-msgid "Approve"
-msgstr "核准"
-
-#: modules/johncms/downloads/templates/public/components/file-row.twig:46
-#: modules/johncms/downloads/templates/public/view.twig:225
-msgid "Delete the file “%s”?"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/file-row.twig:47
-#: modules/johncms/downloads/templates/public/view.twig:226
-msgid "Its additional files, screenshots, comments and bookmarks are deleted with it. This cannot be undone."
-msgstr ""
-
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
 msgstr ""
@@ -943,25 +827,9 @@ msgstr "移動檔案"
 msgid "Update counters"
 msgstr "更新計數"
 
-#: modules/johncms/downloads/templates/public/components/section-actions.twig:12
-msgid "Section actions"
-msgstr "版區操作"
-
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:17
 msgid "Import File"
 msgstr "匯入檔案"
-
-#: modules/johncms/downloads/templates/public/components/section-actions.twig:22
-msgid "Change Folder"
-msgstr "變更資料夾"
-
-#: modules/johncms/downloads/templates/public/components/section-actions.twig:24
-msgid "Update Files"
-msgstr "更新檔案"
-
-#: modules/johncms/downloads/templates/public/components/section-actions.twig:30
-msgid "delete the subsections first"
-msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:11
 msgid "Online"
@@ -982,18 +850,6 @@ msgstr "顯示名稱"
 msgid "Edit MP3 Tags"
 msgstr "編輯 MP3 標籤"
 
-#: modules/johncms/downloads/templates/public/edit-screenshots.twig:15
-msgid "Current screenshots"
-msgstr "目前的截圖"
-
-#: modules/johncms/downloads/templates/public/edit-screenshots.twig:27
-msgid "Delete the screenshot “%s”?"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/edit-screenshots.twig:41
-msgid "Add screenshot"
-msgstr "新增截圖"
-
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
 msgstr ""
@@ -1001,10 +857,6 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "Add a file from its page to find it here."
 msgstr ""
-
-#: modules/johncms/downloads/templates/public/import-result.twig:34
-msgid "Import more"
-msgstr "繼續匯入"
 
 #: modules/johncms/downloads/templates/public/import-result.twig:35
 #: modules/johncms/downloads/templates/public/upload-result.twig:44
@@ -1080,44 +932,6 @@ msgstr ""
 msgid "Waiting for moderation"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/moderation.twig:25
-msgid "Approve all files?"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/moderation.twig:26
-msgid "%d file awaiting moderation becomes visible to everyone."
-msgid_plural "%d files awaiting moderation become visible to everyone."
-msgstr[0] ""
-
-#: modules/johncms/downloads/templates/public/moderation.twig:27
-#: modules/johncms/downloads/templates/public/moderation.twig:30
-msgid "Approve all"
-msgstr "全部核准"
-
-#: modules/johncms/downloads/templates/public/moderation.twig:46
-msgid "No files pending moderation."
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/moderation.twig:47
-msgid "The files the members upload appear here before they are published."
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/move-file.twig:16
-msgid "Select a section to move"
-msgstr "選擇要移至的版區"
-
-#: modules/johncms/downloads/templates/public/move-file.twig:28
-msgid "Move file to this section"
-msgstr "將檔案移至此版區"
-
-#: modules/johncms/downloads/templates/public/move-file.twig:37
-msgid "The list is empty"
-msgstr "列表是空的"
-
-#: modules/johncms/downloads/templates/public/move-file.twig:46
-msgid "Move file here"
-msgstr "將檔案移至此處"
-
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
 #: modules/johncms/downloads/templates/public/view.twig:27
@@ -1130,10 +944,6 @@ msgstr ""
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "Files added in the last three days appear here."
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/scan-dir.twig:16
-msgid "What to scan"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/scan-dir.twig:17
@@ -1350,8 +1160,3 @@ msgstr "加入我的最愛"
 #: modules/johncms/downloads/templates/public/view.twig:212
 msgid "Actions"
 msgstr "操作"
-
-#: modules/johncms/downloads/templates/public/view.twig:227
-msgid "Delete File"
-msgstr "刪除檔案"
-

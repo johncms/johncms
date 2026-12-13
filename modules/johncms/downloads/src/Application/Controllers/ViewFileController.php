@@ -5,11 +5,11 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
-use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\CurrentUser;
 use Johncms\Comments\Application\CommentDiscussionView;
 use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\Pagination\PaginationGuard;
+use Johncms\Modules\Downloads\Application\Access\DownloadsPanelAccess;
 use Johncms\Modules\Downloads\Application\Comments\DownloadsCommentSubject;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\FilePresenter;
@@ -23,6 +23,7 @@ use Johncms\Http\PageMeta;
 use Johncms\Modules\Downloads\Application\DTO\FileSchemaContextDTO;
 use Johncms\Modules\Downloads\Application\StructuredData\FileStructuredData;
 use Johncms\Modules\Downloads\Application\Exceptions\FileNotFoundException;
+use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\Services\FileMediaInfoService;
 use Johncms\Modules\Downloads\Application\UseCases\ToggleBookmarkUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\ViewFileUseCase;
@@ -59,6 +60,7 @@ final readonly class ViewFileController
         private CanonicalUrlBuilder $canonicalUrls,
         private DescriptionExcerpt $excerpt,
         private FileStructuredData $structuredData,
+        private DownloadsPanelAccess $manageAccess,
     ) {
     }
 
@@ -241,9 +243,7 @@ final readonly class ViewFileController
                         ? $this->categoryPathService->getCategoryUrl($file->category)
                         : '/downloads/',
                 ],
-                'manage_url'       => $this->accessChecker->allows(DownloadsPermissions::MODERATE) && $this->accessChecker->allows(CorePermissions::ADMIN_ACCESS)
-                    ? '/admin/downloads/files/' . $id
-                    : '',
+                'manage_url'       => $this->manageAccess->allows() ? FileListControlsMapper::PATH . '/' . $id : '',
                 'discussion'       => $discussion,
             ]
         );

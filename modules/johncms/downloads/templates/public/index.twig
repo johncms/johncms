@@ -13,7 +13,7 @@
     @var sort        array|null   Links of the sorting, null when there is nothing to sort.
     @var pagination  \Twig\Markup|null
     @var can_upload  bool         The visitor may upload into this category.
-    @var can_manage  bool         The visitor may manage categories and files.
+    @var manage_url  string       The downloads in the panel; empty unless the visitor may manage them there.
     @var can_review  bool         The visitor may open the review of comments.
 #}
 {% extends '@theme/layouts/default.twig' %}
@@ -27,8 +27,10 @@
             {% include '@theme/components/icon.twig' with {name: 'upload', size: 14} only %} {{ __('Upload File') }}
         </a>
     {% endif %}
-    {% if can_manage %}
-        {% include '@downloads/public/components/section-actions.twig' with {id: id} only %}
+    {% if manage_url %}
+        <a class="btn btn-outline-secondary btn-sm" href="{{ manage_url }}">
+            {% include '@theme/components/icon.twig' with {name: 'settings', size: 14} only %} {{ __('Manage in the panel') }}
+        </a>
     {% endif %}
 {% endblock %}
 
@@ -65,7 +67,7 @@
                 </h2>
                 <div class="site-downloads__list">
                     {% for category in categories %}
-                        {% include '@downloads/public/components/category-card.twig' with {category: category, can_manage: can_manage} only %}
+                        {% include '@downloads/public/components/category-card.twig' with {category: category} only %}
                     {% endfor %}
                 </div>
             </section>

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Downloads;
 
 use Dom\HTMLDocument;
+use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
@@ -48,13 +49,25 @@ final class DownloadsCatalogTest extends FunctionalTestCase
         self::assertSame('/downloads/docs/', $card->querySelector('a.stretched-link')?->getAttribute('href'));
         self::assertStringContainsString('Manuals', $card->textContent);
         self::assertStringContainsString('2026', (string) $card->querySelector('.site-dl-card__meta')?->textContent);
-        self::assertNull($card->querySelector('.site-dl-card__actions'), 'A guest gets no buttons of a moderator.');
+    }
 
-        $moderated = $this->page('/downloads/', FunctionalUserFactory::createSupervisor());
-        $actions = $moderated->querySelector('.site-dl-card__actions');
-        self::assertNotNull($actions);
-        self::assertNull($actions->querySelector('form[action$="/sort"]'), 'A single category has nothing to be reordered with.');
-        self::assertNotNull($actions->querySelector('a[href$="/edit"]'));
+    public function testAModeratorIsLedToThePanelAndUploadsAnywhere(): void
+    {
+        $docs = Fixture::insert('download__category', ['name' => 'docs', 'slug' => 'docs', 'dir' => $this->directory . '/docs', 'rus_name' => 'Documents', 'field' => 0, 'sort' => 1]);
+        $supervisor = FunctionalUserFactory::createSupervisor();
+
+        $main = $this->page('/downloads/', $supervisor);
+        self::assertNotNull($main->querySelector('a[href="/admin/downloads"]'));
+        self::assertNull($main->querySelector('.site-dl-card a[href^="/admin/"]'), 'The cards carry no buttons of a moderator.');
+
+        $section = $this->page('/downloads/docs/', $supervisor);
+        self::assertNotNull($section->querySelector('a[href="/admin/downloads/files?section=' . $docs . '"]'));
+        self::assertNotNull($section->querySelector('a[href="/downloads/upload/' . $docs . '/"]'), 'A moderator uploads where the members may not.');
+
+        foreach ([null, FunctionalUserFactory::create(), FunctionalUserFactory::createWithPermissions([DownloadsPermissions::VIEW, DownloadsPermissions::MODERATE])] as $visitor) {
+            $page = $this->page('/downloads/docs/', $visitor);
+            self::assertNull($page->querySelector('a[href^="/admin/"]'), 'Only those the panel lets in are led there.');
+        }
     }
 
     public function testTheOrderOfTheFilesComesFromTheAddress(): void

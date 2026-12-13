@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\Controllers;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Modules\Downloads\Application\Access\DownloadsPanelAccess;
 use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
@@ -30,6 +31,7 @@ final readonly class IndexController
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private CanonicalUrlBuilder $canonicalUrls,
+        private DownloadsPanelAccess $manageAccess,
     ) {
     }
 
@@ -74,7 +76,7 @@ final readonly class IndexController
             'sort'         => $totalFiles > 1 ? $this->catalog->sortLinks('/downloads/', $sort) : null,
             'pagination'   => $pagination->hasPages() ? $pagination->render(withRange: true) : null,
             'can_upload'   => false,
-            'can_manage'   => $this->accessChecker->allows(DownloadsPermissions::MODERATE),
+            'manage_url'   => $this->manageAccess->allows() ? '/admin/downloads' : '',
             'can_review'   => ! empty($config['mod_down_comm']) || $this->accessChecker->allows(DownloadsPermissions::COMMENTS_ALWAYS_VIEW),
         ]);
     }

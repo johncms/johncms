@@ -7,6 +7,7 @@ namespace Johncms\Modules\Downloads\Application\Controllers;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Http\CanonicalUrlBuilder;
 use Johncms\Modules\Downloads\Application\Access\DownloadsAccess;
+use Johncms\Modules\Downloads\Application\Access\DownloadsPanelAccess;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Content\DescriptionExcerpt;
 use Johncms\Http\PageMeta;
@@ -15,6 +16,7 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Application\Services\CatalogPresenter;
 use Johncms\Modules\Downloads\Application\Services\DownloadCategoryPathService;
+use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Http\View\ViewResponse;
@@ -33,6 +35,7 @@ final readonly class DownloadCategoryController
         private DownloadsAccess $downloadsAccess,
         private CanonicalUrlBuilder $canonicalUrls,
         private DescriptionExcerpt $excerpt,
+        private DownloadsPanelAccess $manageAccess,
     ) {
     }
 
@@ -85,8 +88,9 @@ final readonly class DownloadCategoryController
             'total_files'  => $totalFiles,
             'sort'         => $totalFiles > 1 ? $this->catalog->sortLinks($categoryUrl, $sort) : null,
             'pagination'   => $pagination->hasPages() ? $pagination->render(withRange: true) : null,
-            'can_upload'   => $this->downloadsAccess->mayUpload($category),
-            'can_manage'   => $this->accessChecker->allows(DownloadsPermissions::MODERATE),
+            // A moderator uploads anywhere, the members where the section lets them.
+            'can_upload'   => $this->downloadsAccess->mayUpload($category) || $this->accessChecker->allows(DownloadsPermissions::MODERATE),
+            'manage_url'   => $this->manageAccess->allows() ? FileListControlsMapper::PATH . '?section=' . $category->id : '',
             'can_review'   => ! empty($config['mod_down_comm']) || $this->accessChecker->allows(DownloadsPermissions::COMMENTS_ALWAYS_VIEW),
         ]);
     }
