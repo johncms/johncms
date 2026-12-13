@@ -5,75 +5,15 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ro\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/homepage/locale/homepage.pot\n"
-"X-Crowdin-File-ID: 488\n"
+"X-Crowdin-File: /10.x/modules/johncms/homepage/locale/homepage.pot\n"
+"X-Crowdin-File-ID: 601\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Romanian\n"
 "Language: ro_RO\n"
-"PO-Revision-Date: 2026-07-12 12:38\n"
+"PO-Revision-Date: 2026-12-13 13:41\n"
 
-#: modules/homepage/templates/index.phtml:13
-msgid "Free, Open Source content management system"
-msgstr "Sistem gratuit de gestionare a conținutului Open Source"
-
-#: modules/homepage/templates/index.phtml:20
-msgid "Download"
-msgstr "Descarcă"
-
-#: modules/homepage/templates/index.phtml:26
-msgid "Documentation"
-msgstr "Documentație"
-
-#: modules/homepage/templates/index.phtml:163
-msgid "Features"
-msgstr "Caracteristici"
-
-#: modules/homepage/templates/index.phtml:169
-msgid "Responsive Layout"
-msgstr "Aspect Responsive"
-
-#: modules/homepage/templates/index.phtml:172
-msgid "Your site will appear equally well on both computers and mobile devices."
-msgstr "Site-ul dvs. va apărea la fel de bine pe calculatoare și dispozitive mobile."
-
-#: modules/homepage/templates/index.phtml:179
-msgid "Template System"
-msgstr "Sistem şablon"
-
-#: modules/homepage/templates/index.phtml:182
-msgid "Using templates, you can completely change the style of your site so that it becomes unique and not like the others."
-msgstr "Folosind șabloane, puteți schimba complet stilul site-ului dvs astfel încât acesta să devină unic și nu ca celelalte."
-
-#: modules/homepage/templates/index.phtml:189
-msgid "High Performance"
-msgstr "Performanță ridicată"
-
-#: modules/homepage/templates/index.phtml:192
-msgid "When developing JohnCMS we pay special attention to system performance.<br>Your website will not require a powerful server for as long as possible."
-msgstr "Atunci când dezvoltăm JohnCMS acordăm o atenţie deosebită performanţei sistemului.<br>Site-ul dumneavoastră nu va avea nevoie de un server puternic pentru cât mai mult timp posibil."
-
-#: modules/homepage/templates/index.phtml:199
-msgid "Multilingual"
-msgstr "Multilingv"
-
-#: modules/homepage/templates/index.phtml:202
-msgid "Reach the maximum audience in different languages. Several languages have already been built into the system.<br>And if you don't have the desired language, you can easily add it using advanced translation tools that support johnCMS."
-msgstr "Atinge publicul maxim în diferite limbi. Mai multe limbi au fost deja integrate în sistem.<br>Și dacă nu ai limba dorită, o poți adăuga cu ușurință folosind instrumente avansate de traducere care sprijină johnCMS."
-
-#: modules/homepage/templates/index.phtml:211
-msgid "Modularity"
-msgstr "Modularitate"
-
-#: modules/homepage/templates/index.phtml:214
-msgid "The most popular modules are built into the system.<br>You can install ready-made additional modules, create them yourself or order development of new modules from other developers."
-msgstr "Cele mai populare module sunt încorporate în sistem.<br>Puteți instala module suplimentare gata făcute, creați-le personal sau puteți ordona dezvoltarea de module noi de la alți dezvoltatori."
-
-#: modules/homepage/templates/index.phtml:218
-msgid "Free License"
-msgstr "Licență gratuită"
-
-#: modules/homepage/templates/index.phtml:228
-msgid "The GNU GPL-3 license gives you the right to distribute and modify JohnCMS."
-msgstr "Licența GNU GPL-3 vă dă dreptul de a distribui și modifica JohnCMS."
+#: modules/johncms/homepage/templates/public/index.twig:37
+msgid "Site sections"
+msgstr ""
 

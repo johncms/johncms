@@ -7,11 +7,10 @@
     array (
       'Notifications are cleared!' => 'تم مسح الإخطارات!',
       'Notifications' => 'تنبيهات',
-      'Settings' => 'الإعدادات',
       'Settings saved!' => 'تم حفظ الإعدادات!',
-      'All notifications have already been read' => 'تمت قراءة جميع الإخطارات بالفعل',
-      'Total' => 'مجموع',
       'Clear notifications' => 'مسح الإشعارات',
+      'Clear all' => 'تنظيف الكل',
+      'Settings' => 'الإعدادات',
       'Display the number of unread messages in the forum' => 'عرض عدد الرسائل غير المقروءة في المنتدى',
       'Save' => 'حفظ',
       'Cancel' => 'إلغاء الأمر',

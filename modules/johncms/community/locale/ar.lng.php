@@ -6,9 +6,9 @@
     '' => 
     array (
       'Community' => 'المجتمع',
-      'For registered users only' => 'للمستخدمين المسجلين فقط',
       'Administration' => 'الإدارة العليا',
       'Birthdays' => 'أعياد الميلاد',
+      'Users' => 'الاعضاء',
       'User Search' => 'بحث عن مستخدم',
       'List of users' => 'قائمة المستخدمين',
       'Nickname' => 'اسم الشهرة',
@@ -21,15 +21,11 @@
       'Most commentators' => 'الأكثر تعليقًا عليها',
       'Best Karma' => 'افضل المعجبين',
       'Most active in Forum' => 'الأكثر نشاطا في المنتدى',
-      'List is empty' => 'القائمة فارغة',
-      'Total' => 'مجموع',
       'Back' => 'رجوع',
-      'Look for the User' => 'ابحث عن المستخدم',
       'Search' => 'ابـحث',
       'The search is performed by Nickname and are case-insensitive.' => 'البحث بالاسم المستعار وهي حساسة لحالة الأحرف.',
-      'Users' => 'الاعضاء',
-      'Top Activity' => 'الاكثر نشاطآ',
-      'Username' => 'اسم المستخدم',
+      'Total' => 'مجموع',
+      'List is empty' => 'القائمة فارغة',
       'post' => 
       array (
         0 => 'المشاركات',
@@ -57,7 +53,7 @@
         4 => 'نقاط',
         5 => 'نقاط',
       ),
-      'Delete' => 'حذف',
+      'Top Activity' => 'الاكثر نشاطآ',
     ),
   ),
 );

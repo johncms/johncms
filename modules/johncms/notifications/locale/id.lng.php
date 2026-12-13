@@ -7,10 +7,10 @@
     array (
       'Notifications are cleared!' => 'Pemberitahuan dihapus!',
       'Notifications' => 'Pemberitahuan',
-      'Settings' => 'Pengaturan',
       'Settings saved!' => 'Pengaturan disimpan!',
-      'All notifications have already been read' => 'Semua pemberitahuan telah membaca',
       'Clear notifications' => 'Menghapus pemberitahuan',
+      'Clear all' => 'Hapus semua',
+      'Settings' => 'Pengaturan',
       'Display the number of unread messages in the forum' => 'Menampilkan jumlah pesan yang belum dibaca di forum',
       'Save' => 'Simpan',
       'Cancel' => 'Batal',

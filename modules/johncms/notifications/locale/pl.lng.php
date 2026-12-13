@@ -7,11 +7,10 @@
     array (
       'Notifications are cleared!' => 'Powiadomienia są wyczyszczone!',
       'Notifications' => 'Powiadomienia',
-      'Settings' => 'Ustawienia',
       'Settings saved!' => 'Ustawienia zapisane!',
-      'All notifications have already been read' => 'Wszystkie powiadomienia zostały już przeczytane',
-      'Total' => 'Wszystkich',
       'Clear notifications' => 'Wyczyść powiadomienia',
+      'Clear all' => 'Wyczyść wszystko',
+      'Settings' => 'Ustawienia',
       'Display the number of unread messages in the forum' => 'Wyświetl liczbę nieprzeczytanych wiadomości na forum',
       'Save' => 'Zapisz',
       'Cancel' => 'Anuluj',

@@ -5,304 +5,298 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: vi\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/help/locale/help.pot\n"
-"X-Crowdin-File-ID: 486\n"
+"X-Crowdin-File: /10.x/modules/johncms/help/locale/help.pot\n"
+"X-Crowdin-File-ID: 595\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-07-12 12:38\n"
+"PO-Revision-Date: 2026-12-13 13:41\n"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:43
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:49
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:60
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:42
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:46
 msgid "For administration"
 msgstr "Dành Cho Quản Lý"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:45
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:44
 msgid "Access forbidden"
 msgstr "Truy cập bị từ chối"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:51
-#: modules/help/src/Application/Controllers/AvatarCatalogController.php:33
-#: modules/help/src/Application/Controllers/AvatarListController.php:50
-#: modules/help/src/Application/Controllers/ForumRulesController.php:33
-#: modules/help/src/Application/Controllers/HelpIndexController.php:35
-#: modules/help/src/Application/Controllers/MySmiliesController.php:53
-#: modules/help/src/Application/Controllers/SetAvatarController.php:61
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:37
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:53
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:52
+#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:31
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:50
+#: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:29
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:36
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:53
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:63
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:38
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:53
+#: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
 msgstr "Thông tin, câu hỏi thường gặp"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:52
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:62
-#: modules/help/src/Application/Controllers/MySmiliesController.php:54
-#: modules/help/src/Application/Controllers/MySmiliesController.php:64
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:35
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:54
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:64
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:53
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:54
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:64
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:36
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:54
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:64
 msgid "Smiles"
 msgstr "Biểu tượng cảm xúc"
 
-#: modules/help/src/Application/Controllers/AvatarCatalogController.php:31
-#: modules/help/src/Application/Controllers/AvatarListController.php:51
-#: modules/help/src/Application/Controllers/SetAvatarController.php:62
-#: modules/help/templates/index.phtml:30
+#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:29
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:51
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:60
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
 msgstr "Avatar"
 
-#: modules/help/src/Application/Controllers/AvatarListController.php:40
-#: modules/help/src/Application/Controllers/SetAvatarController.php:51
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:43
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:38
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:41
 msgid "Wrong data"
-msgstr ""
+msgstr "Sai dữ liệu"
 
-#: modules/help/src/Application/Controllers/AvatarListController.php:42
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:45
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:40
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:43
 msgid "The directory does not exist"
-msgstr ""
+msgstr "Thư mục không tồn tại"
 
-#: modules/help/src/Application/Controllers/AvatarListController.php:44
-#: modules/help/src/Application/Controllers/MySmiliesController.php:47
-#: modules/help/src/Application/Controllers/SetAvatarController.php:42
-#: modules/help/src/Application/Controllers/SetAvatarController.php:55
-#: modules/help/src/Application/Controllers/SetAvatarController.php:87
-#: modules/help/src/Application/Controllers/SetMySmiliesController.php:42
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:47
-#: modules/help/templates/avatar_list.phtml:65
-#: modules/help/templates/avatars.phtml:48
-#: modules/help/templates/forum_rules.phtml:60
-#: modules/help/templates/index.phtml:34
-#: modules/help/templates/my_smiles_list.phtml:81
-#: modules/help/templates/smiles.phtml:48
-#: modules/help/templates/smiles_list.phtml:88
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:42
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:39
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:55
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:89
+#: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:44
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:45
 msgid "Back"
 msgstr "Quay lại"
 
-#: modules/help/src/Application/Controllers/ForumRulesController.php:31
-#: modules/help/templates/index.phtml:29
+#: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:27
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:52
 msgid "Forum rules"
 msgstr "Nội quy diễn đàn"
 
-#: modules/help/src/Application/Controllers/MySmiliesController.php:43
-#: modules/help/src/Application/Controllers/SetAvatarController.php:38
-#: modules/help/src/Application/Controllers/SetMySmiliesController.php:38
-msgid "Access denied"
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:53
+#: modules/johncms/help/templates/public/forum-rules.twig:9
+msgid "What may and may not be posted on the forum"
 msgstr ""
 
-#: modules/help/src/Application/Controllers/MySmiliesController.php:45
-#: modules/help/src/Application/Controllers/SetAvatarController.php:40
-#: modules/help/src/Application/Controllers/SetMySmiliesController.php:40
-msgid "You are not logged in"
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:61
+msgid "Ready-made pictures for the photo of your profile"
 msgstr ""
 
-#: modules/help/src/Application/Controllers/MySmiliesController.php:51
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:52
-#: modules/help/templates/smiles_list.phtml:45
-msgid "My smilies"
-msgstr "Biểu tượng mặt cười của tôi"
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:62
+#: modules/johncms/help/templates/public/avatar-list.twig:17
+#: modules/johncms/help/templates/public/catalog.twig:20
+#, php-format
+msgid "%s avatar"
+msgid_plural "%s avatars"
+msgstr[0] ""
 
-#: modules/help/src/Application/Controllers/SetAvatarController.php:53
-msgid "File does not exist"
-msgstr ""
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:59
-msgid "Set to Profile"
-msgstr "Thiết lập hồ sơ"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:76
-msgid "Avatar has been successfully applied"
-msgstr "Avatar đã được áp dụng thành công"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:78
-msgid "Continue"
-msgstr "Tiếp tục"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:85
-msgid "An error occurred"
-msgstr "Đã xảy ra lỗi"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:94
-msgid "Are you sure you want to set yourself this avatar?"
-msgstr "Bạn có chắc chắn muốn đặt mình avatar này?"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:97
-msgid "Save"
-msgstr "Lưu"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:92
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:85
-msgid "Animals"
-msgstr "Động vật"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:93
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:86
-msgid "Brawl, Weapons"
-msgstr "Cuộc Ẩu Đả, Vũ Khí"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:94
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:87
-msgid "Emotions"
-msgstr "Cảm xúc"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:95
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:88
-msgid "Flowers"
-msgstr "Hoa"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:96
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:89
-msgid "Food, Alcohol"
-msgstr "Thức Ăn, Rượu"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:97
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:90
-msgid "Gestures"
-msgstr "Cử chỉ"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:98
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:91
-msgid "Holidays"
-msgstr "Ngày nghỉ"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:99
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:92
-msgid "Love"
-msgstr "Tình yêu"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:100
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:93
-msgid "Miscellaneous"
-msgstr "Linh tinh"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:101
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:94
-msgid "Music, Dancing"
-msgstr "Âm nhạc, khiêu vũ"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:102
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:95
-msgid "Sports"
-msgstr "Thể thao"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:103
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:96
-msgid "Technology"
-msgstr "Công nghệ"
-
-#: modules/help/templates/avatar_list.phtml:33
-#: modules/help/templates/avatars.phtml:34
-#: modules/help/templates/my_smiles_list.phtml:33
-#: modules/help/templates/smiles.phtml:34
-#: modules/help/templates/smiles_list.phtml:33
-msgid "The list is empty"
-msgstr "Danh sách này là trống rỗng"
-
-#: modules/help/templates/avatar_list.phtml:61
-#: modules/help/templates/my_smiles_list.phtml:77
-#: modules/help/templates/smiles_list.phtml:84
-msgid "Total:"
-msgstr "Tổng cộng:"
-
-#: modules/help/templates/confirm.phtml:40
-msgid "Cancel"
-msgstr "Hủy bỏ"
-
-#: modules/help/templates/forum_rules.phtml:27
-msgid "FORBIDDEN"
-msgstr "BỊ CẤM"
-
-#: modules/help/templates/forum_rules.phtml:29
-msgid "Advertising messages"
-msgstr "Thông điệp quảng cáo"
-
-#: modules/help/templates/forum_rules.phtml:30
-msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr "Các tin nhắn chứa trực tiếp tuyên truyền phân biệt chủng tộc, quốc gia và tôn giáo thù oán"
-
-#: modules/help/templates/forum_rules.phtml:31
-msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr "Bất kỳ lăng mạ, khiêu dâm thô tục, vu khống, hận thù, đe dọa và tình dục định hướng thư hoặc bất cứ tài liệu khác mà có thể vi phạm pháp luật"
-
-#: modules/help/templates/forum_rules.phtml:32
-msgid "The messages obviously offending someone, espcially forum users"
-msgstr "Thông điệp rõ ràng là vi phạm một ai đó, đánh người dùng diễn đàn"
-
-#: modules/help/templates/forum_rules.phtml:33
-msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr "Cố ý để làm biến dạng một viết của nickname của các người sử dụng cho các mục đích của cho các tin nhắn một cuộc tấn công bóng râm"
-
-#: modules/help/templates/forum_rules.phtml:34
-msgid "Publishing deleted by moderator messages repeatedly"
-msgstr "Xuất bản đã bị xóa bởi người điều hành thông điệp nhiều lần"
-
-#: modules/help/templates/forum_rules.phtml:35
-msgid "Post messages not related to the topic"
-msgstr "Gửi tin nhắn không liên quan đến các chủ đề"
-
-#: modules/help/templates/forum_rules.phtml:36
-msgid "Continuing topics that have been closed by moderator"
-msgstr "Tiếp tục chủ đề đã được đóng cửa bởi người điều hành"
-
-#: modules/help/templates/forum_rules.phtml:39
-msgid "ABSOLUTELY FORBIDDEN"
-msgstr "HOÀN TOÀN BỊ CẤM"
-
-#: modules/help/templates/forum_rules.phtml:41
-msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr "Viết trong các chủ đề khu vực bất mãn với các hành động không phù hợp của người dùng khác và thảo luận về các điều phối viên làm việc. Sử dụng tin nhắn cá nhân cho mục đích này"
-
-#: modules/help/templates/forum_rules.phtml:42
-msgid "Register the nicknames having offensive tone for other users"
-msgstr "Đăng ký các biệt danh có giai điệu gây khó chịu cho người dùng khác"
-
-#: modules/help/templates/forum_rules.phtml:45
-msgid "UNACCEPTABLE"
-msgstr "KHÔNG THỂ CHẤP NHẬN"
-
-#: modules/help/templates/forum_rules.phtml:47
-msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr "Trích dẫn đầy đủ thông điệp của người sử dụng trước đây và báo tin nhắn đã có báo giá khác"
-
-#: modules/help/templates/forum_rules.phtml:48
-msgid "Post messages only contains external link"
-msgstr "Gửi tin nhắn chỉ chứa bên ngoài liên kết"
-
-#: modules/help/templates/forum_rules.phtml:49
-msgid "Post messages written in translite"
-msgstr "Đăng bài viết trong translite"
-
-#: modules/help/templates/forum_rules.phtml:50
-msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr "Gửi tin nhắn purposeless: bao gồm các biểu tượng mặt cười chỉ hoặc bài viết như \"Ok\", \"Cái gì?\", \"Là ai không?\", vv."
-
-#: modules/help/templates/forum_rules.phtml:55
-msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr "Thông điệp được đăng mặc dù các cảnh báo trên sẽ được thay đổi hoặc xóa bỏ."
-
-#: modules/help/templates/forum_rules.phtml:56
-msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr "Quy tắc này áp dụng cho tất cả các thành viên và người kiểm duyệt, lặp đi lặp lại hành động sẽ làm cho bạn có được ban hay thậm chí mất tài khoản của bạn."
-
-#: modules/help/templates/index.phtml:31
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:68
 msgid "Smilies"
 msgstr "Biểu tượng mặt cười"
 
-#: modules/help/templates/my_smiles_list.phtml:36
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:69
+msgid "Smilies for messages and your own set of favourites"
+msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:70
+#: modules/johncms/help/templates/public/catalog.twig:22
+#: modules/johncms/help/templates/public/smilies-list.twig:20
+#, php-format
+msgid "%s smiley"
+msgid_plural "%s smilies"
+msgstr[0] ""
+
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
+#: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:40
+msgid "Access denied"
+msgstr "Truy cập bị từ chối"
+
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:43
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
+#: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
+msgid "You are not logged in"
+msgstr "Bạn chưa đăng nhập"
+
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
+#: modules/johncms/help/templates/public/catalog.twig:38
+#: modules/johncms/help/templates/public/smilies-list.twig:39
+msgid "My smilies"
+msgstr "Biểu tượng mặt cười của tôi"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:53
+msgid "File does not exist"
+msgstr "Tập tin không tồn tại"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
+#: modules/johncms/help/templates/public/avatar-list.twig:35
+#: modules/johncms/help/templates/public/avatar-list.twig:36
+msgid "Set to Profile"
+msgstr "Thiết lập hồ sơ"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
+msgid "Avatar has been successfully applied"
+msgstr "Avatar đã được áp dụng thành công"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
+msgid "Continue"
+msgstr "Tiếp tục"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:87
+msgid "An error occurred"
+msgstr "Đã xảy ra lỗi"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
+msgid "Are you sure you want to set yourself this avatar?"
+msgstr "Bạn có chắc chắn muốn đặt mình avatar này?"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
+msgid "Save"
+msgstr "Lưu"
+
+#: modules/johncms/help/templates/public/avatar-list.twig:26
+#: modules/johncms/help/templates/public/catalog.twig:54
+#: modules/johncms/help/templates/public/smilies-list.twig:29
+msgid "The list is empty"
+msgstr "Danh sách này là trống rỗng"
+
+#: modules/johncms/help/templates/public/avatar-list.twig:29
+msgid "Choose an avatar to put it on your profile"
+msgstr ""
+
+#: modules/johncms/help/templates/public/catalog.twig:18
+msgid "%s set"
+msgid_plural "%s sets"
+msgstr[0] ""
+
+#: modules/johncms/help/templates/public/components/list-footer.twig:11
+msgid "Total:"
+msgstr "Tổng cộng:"
+
+#: modules/johncms/help/templates/public/confirm.twig:25
+msgid "Cancel"
+msgstr "Hủy bỏ"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:17
+msgid "FORBIDDEN"
+msgstr "BỊ CẤM"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:19
+msgid "Advertising messages"
+msgstr "Thông điệp quảng cáo"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:20
+msgid "The messages containing direct propagation of racial, national and religious animosity"
+msgstr "Các tin nhắn chứa trực tiếp tuyên truyền phân biệt chủng tộc, quốc gia và tôn giáo thù oán"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:21
+msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
+msgstr "Bất kỳ lăng mạ, khiêu dâm thô tục, vu khống, hận thù, đe dọa và tình dục định hướng thư hoặc bất cứ tài liệu khác mà có thể vi phạm pháp luật"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:22
+msgid "The messages obviously offending someone, espcially forum users"
+msgstr "Thông điệp rõ ràng là vi phạm một ai đó, đánh người dùng diễn đàn"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:23
+msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
+msgstr "Cố ý để làm biến dạng một viết của nickname của các người sử dụng cho các mục đích của cho các tin nhắn một cuộc tấn công bóng râm"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:24
+msgid "Publishing deleted by moderator messages repeatedly"
+msgstr "Xuất bản đã bị xóa bởi người điều hành thông điệp nhiều lần"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:25
+msgid "Post messages not related to the topic"
+msgstr "Gửi tin nhắn không liên quan đến các chủ đề"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:26
+msgid "Continuing topics that have been closed by moderator"
+msgstr "Tiếp tục chủ đề đã được đóng cửa bởi người điều hành"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:32
+msgid "ABSOLUTELY FORBIDDEN"
+msgstr "HOÀN TOÀN BỊ CẤM"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:34
+msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
+msgstr "Viết trong các chủ đề khu vực bất mãn với các hành động không phù hợp của người dùng khác và thảo luận về các điều phối viên làm việc. Sử dụng tin nhắn cá nhân cho mục đích này"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:35
+msgid "Register the nicknames having offensive tone for other users"
+msgstr "Đăng ký các biệt danh có giai điệu gây khó chịu cho người dùng khác"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:41
+msgid "UNACCEPTABLE"
+msgstr "KHÔNG THỂ CHẤP NHẬN"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:43
+msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
+msgstr "Trích dẫn đầy đủ thông điệp của người sử dụng trước đây và báo tin nhắn đã có báo giá khác"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:44
+msgid "Post messages only contains external link"
+msgstr "Gửi tin nhắn chỉ chứa bên ngoài liên kết"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:45
+msgid "Post messages written in translite"
+msgstr "Đăng bài viết trong translite"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:46
+msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
+msgstr "Gửi tin nhắn purposeless: bao gồm các biểu tượng mặt cười chỉ hoặc bài viết như \"Ok\", \"Cái gì?\", \"Là ai không?\", vv."
+
+#: modules/johncms/help/templates/public/forum-rules.twig:73
+msgid "Message posted despite the above warnings will be changed or deleted."
+msgstr "Thông điệp được đăng mặc dù các cảnh báo trên sẽ được thay đổi hoặc xóa bỏ."
+
+#: modules/johncms/help/templates/public/forum-rules.twig:74
+msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
+msgstr "Quy tắc này áp dụng cho tất cả các thành viên và người kiểm duyệt, lặp đi lặp lại hành động sẽ làm cho bạn có được ban hay thậm chí mất tài khoản của bạn."
+
+#: modules/johncms/help/templates/public/index.twig:11
+msgid "The rules of the site and the pictures for your profile and messages"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:14
+msgid "The smilies you keep at hand in the editor"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:22
+msgid "Your set is empty"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:23
+msgid "Pick smilies in the catalogue to keep them here"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:27
+#: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
 msgstr "Thêm biểu tượng mặt cười"
 
-#: modules/help/templates/my_smiles_list.phtml:55
-#: modules/help/templates/smiles_list.phtml:62
-msgid "or"
-msgstr "hoặc"
+#: modules/johncms/help/templates/public/my-smilies-list.twig:34
+msgid "Tick the smilies to take them out of your set"
+msgstr ""
 
-#: modules/help/templates/my_smiles_list.phtml:64
-msgid "Delete"
-msgstr "Xóa"
+#: modules/johncms/help/templates/public/my-smilies-list.twig:60
+msgid "Remove from my smilies"
+msgstr ""
 
-#: modules/help/templates/smiles_list.phtml:71
-msgid "Add"
-msgstr "Thêm"
+#: modules/johncms/help/templates/public/smilies-list.twig:37
+msgid "Tick the smilies to add them to your set"
+msgstr ""
+
+#: modules/johncms/help/templates/public/smilies-list.twig:57
+msgid "In your set"
+msgstr ""
+
+#: modules/johncms/help/templates/public/smilies-list.twig:66
+msgid "Add to my smilies"
+msgstr ""
 

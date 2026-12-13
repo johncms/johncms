@@ -7,11 +7,10 @@
     array (
       'Notifications are cleared!' => 'Notificările sunt șterse!',
       'Notifications' => 'Notificări',
-      'Settings' => 'Setari',
       'Settings saved!' => 'Setări salvate!',
-      'All notifications have already been read' => 'Toate notificările au fost deja citite',
-      'Total' => 'Toatal',
       'Clear notifications' => 'Ștergeți notificările',
+      'Clear all' => 'Sterge tot',
+      'Settings' => 'Setari',
       'Display the number of unread messages in the forum' => 'Afișează numărul de mesaje necitite în forum',
       'Save' => 'Salveaza',
       'Cancel' => 'Anuleaza',

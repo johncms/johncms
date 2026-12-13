@@ -5,628 +5,438 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ru\n"
-"X-Crowdin-File: /9.x/modules/mail/locale/mail.pot\n"
-"X-Crowdin-File-ID: 492\n"
+"X-Crowdin-File: /10.x/modules/johncms/mail/locale/mail.pot\n"
+"X-Crowdin-File-ID: 613\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:27\n"
 
-#: modules/mail/src/Application/Controllers/AddContactController.php:36
-#: modules/mail/src/Application/Controllers/BlockUserController.php:42
-#: modules/mail/src/Application/Controllers/BlocklistIndexController.php:29
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:34
-#: modules/mail/src/Application/Controllers/ContactController.php:39
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:34
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:34
-#: modules/mail/src/Application/Controllers/FilesController.php:39
-#: modules/mail/src/Application/Controllers/IncomingConversationsController.php:39
-#: modules/mail/src/Application/Controllers/OutgoingConversationsController.php:39
-#: modules/mail/src/Application/Controllers/UnblockUserController.php:37
-#: modules/mail/src/Application/Controllers/WriteController.php:97
-msgid "My Account"
-msgstr "Личный кабинет"
-
-#: modules/mail/src/Application/Controllers/AddContactController.php:37
-#: modules/mail/src/Application/Controllers/BlockUserController.php:43
-#: modules/mail/src/Application/Controllers/BlocklistIndexController.php:30
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:35
-#: modules/mail/src/Application/Controllers/ContactController.php:40
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:35
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:35
-#: modules/mail/src/Application/Controllers/DownloadFileController.php:30
-#: modules/mail/src/Application/Controllers/FilesController.php:40
-#: modules/mail/src/Application/Controllers/IncomingConversationsController.php:40
-#: modules/mail/src/Application/Controllers/OutgoingConversationsController.php:40
-#: modules/mail/src/Application/Controllers/UnblockUserController.php:38
-#: modules/mail/src/Application/Controllers/WriteController.php:60
-#: modules/mail/src/Application/Controllers/WriteController.php:87
-#: modules/mail/src/Application/Controllers/WriteController.php:98
-msgid "Mail"
-msgstr "Почта"
-
-#: modules/mail/src/Application/Controllers/AddContactController.php:38
-#: modules/mail/src/Application/Controllers/ContactController.php:41
-#: modules/mail/src/Application/Controllers/ContactController.php:43
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:36
-#: modules/mail/templates/nav.phtml:15
-msgid "Contacts"
-msgstr "Контакты"
-
-#: modules/mail/src/Application/Controllers/AddContactController.php:39
-#: modules/mail/src/Application/Controllers/AddContactController.php:51
-#: modules/mail/src/Application/Controllers/AddContactController.php:52
-#: modules/mail/src/Application/Controllers/AddContactController.php:69
-#: modules/mail/src/Application/Controllers/AddContactController.php:83
-msgid "Add Contact"
-msgstr "Добавить контакт"
-
-#: modules/mail/src/Application/Controllers/AddContactController.php:43
-msgid "You really want to add contact?"
-msgstr "Вы действительно хотите добавить контакт?"
-
-#: modules/mail/src/Application/Controllers/AddContactController.php:45
-msgid "Add"
-msgstr "Добавить"
-
-#: modules/mail/src/Application/Controllers/AddContactController.php:71
-msgid "User has been added to your contact list"
-msgstr "Пользователь добавлен в список контактов"
-
-#: modules/mail/src/Application/Controllers/AddContactController.php:73
-#: modules/mail/src/Application/Services/MailMessagePreviewService.php:43
-msgid "Continue"
-msgstr "Продолжить"
-
-#: modules/mail/src/Application/Controllers/BlockUserController.php:30
+#: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:27
 msgid "User blocked successfully"
 msgstr "Пользователь успешно заблокирован"
 
-#: modules/mail/src/Application/Controllers/BlockUserController.php:44
-#: modules/mail/src/Application/Controllers/BlocklistIndexController.php:31
-#: modules/mail/src/Application/Controllers/BlocklistIndexController.php:34
-#: modules/mail/src/Application/Controllers/BlocklistIndexController.php:35
-#: modules/mail/src/Application/Controllers/UnblockUserController.php:39
-#: modules/mail/templates/nav.phtml:16
+#: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:23
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:194
+#: modules/johncms/mail/src/Application/Controllers/FilesController.php:32
+msgid "My Account"
+msgstr "Личный кабинет"
+
+#: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:24
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:195
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:201
+#: modules/johncms/mail/src/Application/Controllers/FilesController.php:33
+#: modules/johncms/mail/src/Application/Notifications/NewMailNotificationProvider.php:28
+#: modules/johncms/mail/templates/public/chat.twig:48
+#: modules/johncms/mail/templates/public/components/nav.twig:13
+#: modules/johncms/mail/templates/public/components/nav.twig:14
+msgid "Messages"
+msgstr "Сообщения"
+
+#: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:25
+#: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:28
+#: modules/johncms/mail/templates/public/components/nav.twig:10
 msgid "Blacklist"
 msgstr "Чёрный список"
 
-#: modules/mail/src/Application/Controllers/BlockUserController.php:45
-#: modules/mail/src/Application/Controllers/BlockUserController.php:48
-#: modules/mail/src/Application/Controllers/BlockUserController.php:49
-msgid "Block user"
-msgstr "Заблокировать пользователя"
-
-#: modules/mail/src/Application/Controllers/BlockUserController.php:54
-msgid "You really want to block contact?"
-msgstr "Вы действительно хотите заблокировать контакт?"
-
-#: modules/mail/src/Application/Controllers/BlockUserController.php:56
-msgid "Block"
-msgstr "Заблокировать"
-
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:36
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:48
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:49
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:66
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:80
-#: modules/mail/templates/messages.phtml:191
-msgid "Clear messages"
-msgstr "Очистить сообщения"
-
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:40
-msgid "Confirm the deletion of messages"
-msgstr "Подтвердите удаление сообщений"
-
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:42
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:43
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:49
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:50
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:67
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:81
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:42
-#: modules/mail/src/Application/UseCases/GetContactListUseCase.php:91
-#: modules/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php:80
-#: modules/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php:80
-#: modules/mail/templates/blocklist.phtml:56
-#: modules/mail/templates/messages.phtml:183
-msgid "Delete"
-msgstr "Удалить"
-
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:68
-msgid "Messages are deleted"
-msgstr "Сообщения удалены"
-
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:70
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:71
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:70
-#: modules/mail/src/Application/Controllers/WriteController.php:64
-#: modules/mail/templates/contact_list.phtml:80
-#: modules/mail/templates/conversations.phtml:108
-#: modules/mail/templates/files.phtml:78
-#: modules/mail/templates/messages.phtml:206
-msgid "Back"
-msgstr "Назад"
-
-#: modules/mail/src/Application/Controllers/ClearConversationController.php:82
-#: modules/mail/src/Application/Controllers/WriteController.php:89
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:39
-msgid "User does not exists"
-msgstr "Такого пользователя не существует"
-
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:37
-msgid "Delete contact"
-msgstr "Удалить контакт"
-
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:41
-msgid "When you delete a contact is deleted and all correspondence with him.<br>Are you sure you want to delete?"
-msgstr "При удалении контакта, удаляется и вся переписка с ним.<br>Вы действительно хотите удалить?"
-
-#: modules/mail/src/Application/Controllers/DeleteContactController.php:69
-msgid "Contact deleted"
-msgstr "Контакт удален"
-
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:36
-msgid "Delete message"
-msgstr "Удалить сообщение"
-
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:40
-msgid "You really want to remove the message?"
-msgstr "Вы действительно хотите удалить сообщение?"
-
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:48
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:49
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:66
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:80
-msgid "Deleting messages"
-msgstr "Удаление сообщений"
-
-#: modules/mail/src/Application/Controllers/DeleteMessageController.php:68
-msgid "Message deleted"
-msgstr "Сообщение удалено"
-
-#: modules/mail/src/Application/Controllers/DownloadFileController.php:32
-msgid "Such file does not exist"
-msgstr "Такого файла не существует"
-
-#: modules/mail/src/Application/Controllers/FilesController.php:41
-#: modules/mail/src/Application/Controllers/FilesController.php:43
-#: modules/mail/templates/nav.phtml:14
+#: modules/johncms/mail/src/Application/Controllers/FilesController.php:34
+#: modules/johncms/mail/src/Application/Controllers/FilesController.php:35
+#: modules/johncms/mail/templates/public/components/nav.twig:9
 msgid "Files"
 msgstr "Файлы"
 
-#: modules/mail/src/Application/Controllers/IncomingConversationsController.php:42
-#: modules/mail/templates/nav.phtml:12
-msgid "Incoming messages"
-msgstr "Входящие сообщения"
-
-#: modules/mail/src/Application/Controllers/OutgoingConversationsController.php:41
-#: modules/mail/src/Application/Controllers/OutgoingConversationsController.php:43
-#: modules/mail/templates/nav.phtml:13
-msgid "Sent messages"
-msgstr "Отправленные сообщения"
-
-#: modules/mail/src/Application/Controllers/UnblockUserController.php:29
+#: modules/johncms/mail/src/Application/Controllers/UnblockUserController.php:25
 msgid "User unblocked successfully"
 msgstr "Пользователь успешно разблокирован."
 
-#: modules/mail/src/Application/Controllers/UnblockUserController.php:40
-#: modules/mail/src/Application/Controllers/UnblockUserController.php:43
-#: modules/mail/src/Application/Controllers/UnblockUserController.php:44
-msgid "Unblock user"
-msgstr "Разблокировать пользователя"
+#: modules/johncms/mail/src/Application/Exceptions/ChangeMessageException.php:19
+msgid "A message can be changed only within a day after it was sent."
+msgstr "Сообщение можно изменить только в течение суток после отправки."
 
-#: modules/mail/src/Application/Controllers/UnblockUserController.php:49
-msgid "You really want to unblock contact?"
-msgstr "Вы действительно хотите разблокировать контакт?"
+#: modules/johncms/mail/src/Application/Middlewares/MailAvailabilityMiddleware.php:34
+msgid "Messages are unavailable until the site update completes."
+msgstr "Сообщения недоступны до завершения обновления сайта."
 
-#: modules/mail/src/Application/Controllers/UnblockUserController.php:51
-#: modules/mail/templates/blocklist.phtml:57
-msgid "Unblock"
-msgstr "Разблокировать"
+#: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:135
+msgid "Today"
+msgstr "Сегодня"
 
-#: modules/mail/src/Application/Controllers/WriteController.php:95
-msgid "New message"
-msgstr "Новое сообщение"
+#: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:136
+msgid "Yesterday"
+msgstr "Вчера"
 
-#: modules/mail/src/Application/UseCases/BlockUserUseCase.php:27
+#: modules/johncms/mail/src/Application/UseCases/BlockUserUseCase.php:27
 msgid "You cannot block yourself"
 msgstr "Вы не можете заблокировать себя."
 
-#: modules/mail/src/Application/UseCases/GetContactListUseCase.php:35
-msgid "My Contacts"
-msgstr "Мои контакты"
-
-#: modules/mail/src/Application/UseCases/GetContactListUseCase.php:40
-msgid "Blocklist"
-msgstr "Заблокированные"
-
-#: modules/mail/src/Application/UseCases/GetContactListUseCase.php:87
-#: modules/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php:76
-#: modules/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php:76
-#: modules/mail/templates/blocklist.phtml:55
-msgid "Correspondence"
-msgstr "Переписка"
-
-#: modules/mail/src/Application/UseCases/GetContactListUseCase.php:95
-#: modules/mail/src/Application/UseCases/GetIncomingConversationsUseCase.php:84
-#: modules/mail/src/Application/UseCases/GetOutgoingConversationsUseCase.php:84
-msgid "Block User"
-msgstr "Заблокировать пользователя"
-
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:34
-msgid "Access forbidden"
-msgstr "Доступ запрещен"
-
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:44
+#: modules/johncms/mail/src/Application/UseCases/ChangeChatUseCase.php:70
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:56
 msgid "Message cannot be empty"
 msgstr "Сообщение не может быть пустым"
 
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:48
+#: modules/johncms/mail/src/Application/UseCases/ChangeChatUseCase.php:75
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:60
+#, php-format
+msgid "The message is too long: at most %d characters."
+msgstr "Сообщение слишком длинное: не больше %d символов."
+
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:46
+msgid "Access forbidden"
+msgstr "Доступ запрещен"
+
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:51
+msgid "User does not exists"
+msgstr "Такого пользователя не существует"
+
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:64
 msgid "You cannot send messages to yourself"
 msgstr "Самому себе нельзя отправлять сообщения"
 
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:54
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:70
 #, php-format
 msgid "You cannot add the message so often. Please, wait %d sec."
 msgstr "Вы не можете так часто добавлять сообщения. Пожалуйста, подождите %d секунд."
 
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:61
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:77
 msgid "The user at your ignore list. Sending the message is impossible."
 msgstr "Пользователь у вас в чёрном списке. Отправка сообщения невозможна."
 
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:64
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:80
 msgid "The user added you in the ignore list. Sending the message isn't possible."
 msgstr "Пользователь добавил вас в чёрный список. Отправка сообщения невозможна."
 
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:75
-msgid "Message already exists"
-msgstr "Такое сообщение уже было"
-
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:85
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:139
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:97
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:107
 msgid "Error uploading file"
 msgstr "Ошибка выгрузки файла"
 
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:125
-msgid "To this user can write only contacts"
-msgstr "Данному пользователю могут писать только контакты"
-
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:129
-msgid "To this user can write only friends"
-msgstr "Данному пользователю могут писать только друзья"
-
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:145
-msgid "It is forbidden to upload files without a name"
-msgstr "Запрещается выгружать файлы без имени"
-
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:149
-msgid "It is forbidden to upload files without extension"
-msgstr "Запрещается выгружать файлы без расширения"
-
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:155
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:101
 msgid "The size of the file exceeds the maximum allowable upload"
 msgstr "Размер выгружаемого файла превышает максимально допустимый"
 
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:159
-msgid "File name contains invalid characters"
-msgstr "В названии файла присутствуют недопустимые символы"
-
-#: modules/mail/src/Application/UseCases/SendMessageUseCase.php:164
-msgid "Forbidden file type! By uploading permitted only files with the following extension"
-msgstr "Запрещенный тип файла! К отправке разрешены только файлы, имеющие следующее расширение"
-
-#: modules/mail/templates/blocklist.phtml:27
-#: modules/mail/templates/contact_list.phtml:25
-#: modules/mail/templates/conversations.phtml:33
-#: modules/mail/templates/files.phtml:33
-#: modules/mail/templates/messages.phtml:80
-msgid "The list is empty"
-msgstr "Список пуст"
-
-#: modules/mail/templates/blocklist.phtml:52
-msgid "User since:"
-msgstr "Пользователь с:"
-
-#: modules/mail/templates/confirm.phtml:32
-msgid "Cancel"
-msgstr "Отмена"
-
-#: modules/mail/templates/contact_list.phtml:49
-#: modules/mail/templates/conversations.phtml:64
-msgid "message"
-msgid_plural "messages"
-msgstr[0] "сообщение"
-msgstr[1] "сообщения"
-msgstr[2] "сообщений"
-msgstr[3] "сообщений"
-
-#: modules/mail/templates/contact_list.phtml:51
-msgid "unread message"
-msgid_plural "unread messages"
-msgstr[0] "непрочитанное сообщение"
-msgstr[1] "непрочитанных сообщения"
-msgstr[2] "непрочитанных сообщений"
-msgstr[3] "непрочитанных сообщений"
-
-#: modules/mail/templates/contact_list.phtml:76
-#: modules/mail/templates/conversations.phtml:104
-#: modules/mail/templates/files.phtml:74
-#: modules/mail/templates/messages.phtml:202
-msgid "Total:"
-msgstr "Всего:"
-
-#: modules/mail/templates/conversations.phtml:67
-msgid "Last:"
-msgstr "Последнее:"
-
-#: modules/mail/templates/messages.phtml:40
-#: modules/mail/templates/messages.phtml:48
-msgid "To Whom"
-msgstr "Кому"
-
-#: modules/mail/templates/messages.phtml:56
-msgid "Message"
-msgstr "Сообщение"
-
-#: modules/mail/templates/messages.phtml:67
-msgid "Choose file"
-msgstr "Выберите файл"
-
-#: modules/mail/templates/messages.phtml:70
-msgid "Send"
-msgstr "Отправить"
-
-#: modules/mail/templates/messages.phtml:135
-msgid "Attached files"
-msgstr "Прикрепленные файлы"
-
-msgid "Write"
-msgstr "Написать"
-
-msgid "Read"
-msgstr "Прочитано"
-
-msgid "Edited"
-msgstr "Изменено"
-
-msgid "Go to the latest message"
-msgstr "К последнему сообщению"
-
-msgid "Who should the message and its attachments be deleted for?"
-msgstr "У кого удалить сообщение и вложения?"
-
-msgid "The message and its attachments will be removed from your chat."
-msgstr "Сообщение и вложения исчезнут только из вашей переписки."
-
-msgid "Just me"
-msgstr "Только у меня"
-
-msgid "Both participants"
-msgstr "У обоих"
-
-msgid "The message is too long: at most %d characters."
-msgstr "Сообщение слишком длинное: не больше %d символов."
-
-msgid "A message can be changed only within a day after it was sent."
-msgstr "Сообщение можно изменить только в течение суток после отправки."
-
-msgid "Today"
-msgstr "Сегодня"
-
-msgid "Yesterday"
-msgstr "Вчера"
-
-msgid "Error sending message"
-msgstr "Не удалось отправить сообщение"
-
-msgid "Conversations"
-msgstr "Диалоги"
-
-msgid "Find a conversation"
-msgstr "Найти диалог"
-
-msgid "Messages"
-msgstr "Сообщения"
-
-msgid "Select a conversation"
-msgstr "Выберите диалог"
-
-msgid "Pick someone on the left or start a new conversation."
-msgstr "Выберите собеседника слева или начните новый диалог."
-
-msgid "All conversations"
-msgstr "Все диалоги"
-
-msgid "To whom"
-msgstr "Кому"
-
-msgid "Start typing a name"
-msgstr "Начните вводить имя"
-
-msgid "Search"
-msgstr "Найти"
-
-msgid "You:"
-msgstr "Вы:"
-
-msgid "File"
-msgstr "Файл"
-
-msgid "unread"
-msgstr "непрочитанных"
-
-msgid "Sent"
-msgstr "Отправлено"
-
-msgid "Nothing found"
-msgstr "Ничего не найдено"
-
-msgid "No conversations yet"
-msgstr "Диалогов пока нет"
-
-msgid "Messages you send and receive will appear here."
-msgstr "Здесь появятся сообщения, которые вы отправите и получите."
-
-msgid "Pages of conversations"
-msgstr "Страницы диалогов"
-
-msgid "Newer"
-msgstr "Новее"
-
-msgid "Older"
-msgstr "Старше"
-
-msgid "New messages"
-msgstr "Новые сообщения"
-
-msgid "edited"
-msgstr "изменено"
-
-msgid "Actions"
-msgstr "Действия"
-
-msgid "Save"
-msgstr "Сохранить"
-
-msgid "Online"
-msgstr "В сети"
-
-msgid "Last visit: %s"
-msgstr "Последний визит: %s"
-
-msgid "Profile"
-msgstr "Профиль"
-
-msgid "Add to blacklist"
-msgstr "В чёрный список"
-
-msgid "The messages will disappear only for you; %s keeps them."
-msgstr "Сообщения исчезнут только у вас, у %s они останутся."
-
-msgid "Earlier messages"
-msgstr "Более ранние сообщения"
-
-msgid "No messages yet. Say hello!"
-msgstr "Сообщений пока нет. Напишите первым!"
-
-msgid "Later messages"
-msgstr "Более поздние сообщения"
-
-msgid "Editing the message"
-msgstr "Редактирование сообщения"
-
-msgid "Cancel editing"
-msgstr "Отменить редактирование"
-
-msgid "Write a message…"
-msgstr "Напишите сообщение…"
-
-msgid "Attach a file"
-msgstr "Прикрепить файл"
-
-msgid "Remove the file"
-msgstr "Убрать файл"
-
-msgid "Up to %s"
-msgstr "До %s"
-
-msgid "Nobody has a name starting with “%s”."
-msgstr "Нет пользователей, чьё имя начинается на «%s»."
-
-msgid "Type the first letters of a name to find the user."
-msgstr "Введите первые буквы имени, чтобы найти пользователя."
-
-msgid "The user will not be able to write to you, and you will not be able to write to them until you unblock them."
-msgstr "Пользователь не сможет писать вам, а вы ему, пока вы его не разблокируете."
-
-msgid "Contact not found"
-msgstr "Контакт не найден"
-
-msgid "%s will be removed from your contacts and the conversation will be cleared for you. They keep their copy of it."
-msgstr "%s исчезнет из ваших контактов, а переписка очистится у вас. У собеседника она останется."
-
-msgid "Files of this type cannot be attached. Allowed: %s."
-msgstr "Файлы этого типа прикреплять нельзя. Разрешены: %s."
-
-msgid "Blocked since %s"
-msgstr "В чёрном списке с %s"
-
-msgid "Nobody is blocked"
-msgstr "Никто не заблокирован"
-
-msgid "A blocked user cannot write to you. Block someone from the menu of your conversation with them."
-msgstr "Заблокированный пользователь не сможет вам писать. Заблокировать можно из меню диалога."
-
-msgid "In contacts since %s"
-msgstr "В контактах с %s"
-
-msgid "Write a message"
-msgstr "Написать сообщение"
-
-msgid "No contacts yet"
-msgstr "Контактов пока нет"
-
-msgid "People you write to are added here, and so are those you add from their profile."
-msgstr "Сюда попадают те, с кем вы переписываетесь, и те, кого вы добавили из профиля."
-
-msgid "Downloads: %d"
-msgstr "Скачиваний: %d"
-
-msgid "Conversation with %s"
-msgstr "Диалог с %s"
-
-msgid "No files yet"
-msgstr "Файлов пока нет"
-
-msgid "Files sent in your conversations will be collected here."
-msgstr "Здесь соберутся файлы из ваших диалогов."
-
-msgid "Remove from blacklist"
-msgstr "Убрать из чёрного списка"
-
-msgid "%s is in your blacklist. Remove them from it to write again."
-msgstr "%s у вас в чёрном списке. Чтобы снова писать, уберите пользователя из него."
-
-msgid "%s has added you to their blacklist. You cannot write to them."
-msgstr "%s добавил(а) вас в чёрный список. Писать этому пользователю нельзя."
-
-msgid "The user will be able to write to you again."
-msgstr "Пользователь снова сможет вам писать."
-
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:139
 msgid "This user only accepts messages from people they already have a conversation with."
 msgstr "Этот пользователь принимает сообщения только от тех, с кем у него уже есть диалог."
 
-msgid "The mail is unavailable until the site update completes."
-msgstr "Почта недоступна до завершения обновления сайта."
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:149
+msgid "It is forbidden to upload files without a name"
+msgstr "Запрещается выгружать файлы без имени"
 
-msgid "Remove %s from the blacklist?"
-msgstr "Убрать %s из чёрного списка?"
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:153
+msgid "It is forbidden to upload files without extension"
+msgstr "Запрещается выгружать файлы без расширения"
 
-msgid "Add %s to the blacklist?"
-msgstr "Добавить %s в чёрный список?"
+#: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:158
+#, php-format
+msgid "Files of this type cannot be attached. Allowed: %s."
+msgstr "Файлы этого типа прикреплять нельзя. Разрешены: %s."
 
-msgid "They will be able to write to you again."
-msgstr "Пользователь снова сможет вам писать."
+#: modules/johncms/mail/templates/public/blocklist.twig:23
+msgid "Blocked since %s"
+msgstr "В чёрном списке с %s"
 
-msgid "They will not be able to write to you, and you will not be able to write to them until you unblock them."
-msgstr "Пользователь не сможет вам писать, а вы — ему, пока вы его не разблокируете."
+#: modules/johncms/mail/templates/public/blocklist.twig:41
+msgid "Nobody is blocked"
+msgstr "Никто не заблокирован"
 
+#: modules/johncms/mail/templates/public/blocklist.twig:42
+msgid "A blocked user cannot write to you. Block someone from the menu of your conversation with them."
+msgstr "Заблокированный пользователь не сможет вам писать. Заблокировать можно из меню диалога."
+
+#: modules/johncms/mail/templates/public/blocklist.twig:32
+#: modules/johncms/mail/templates/public/components/block-form.twig:19
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:99
+msgid "Unblock"
+msgstr "Разблокировать"
+
+#: modules/johncms/mail/templates/public/chat.twig:29
+msgid "Error sending message"
+msgstr "Не удалось отправить сообщение"
+
+#: modules/johncms/mail/templates/public/chat.twig:30
 msgid "The change was not saved. Try again."
 msgstr "Изменение не сохранилось. Попробуйте ещё раз."
 
+#: modules/johncms/mail/templates/public/chat.twig:31
+msgid "Conversations"
+msgstr "Диалоги"
+
+#: modules/johncms/mail/templates/public/chat.twig:35
+#: modules/johncms/mail/templates/public/chat.twig:36
+msgid "Find a conversation"
+msgstr "Найти диалог"
+
+#: modules/johncms/mail/templates/public/chat.twig:38
+#: modules/johncms/mail/templates/public/chat.twig:40
+#: modules/johncms/mail/templates/public/chat.twig:48
+#: modules/johncms/mail/templates/public/chat.twig:66
+#: modules/johncms/mail/templates/public/components/chat-compose.twig:13
+msgid "New message"
+msgstr "Новое сообщение"
+
+#: modules/johncms/mail/templates/public/chat.twig:63
+msgid "Select a conversation"
+msgstr "Выберите диалог"
+
+#: modules/johncms/mail/templates/public/chat.twig:64
+msgid "Pick someone on the left or start a new conversation."
+msgstr "Выберите собеседника слева или начните новый диалог."
+
+#: modules/johncms/mail/templates/public/components/block-form.twig:14
+msgid "Remove from blacklist"
+msgstr "Убрать из чёрного списка"
+
+#: modules/johncms/mail/templates/public/components/block-form.twig:14
+msgid "Add to blacklist"
+msgstr "В чёрный список"
+
+#: modules/johncms/mail/templates/public/components/block-form.twig:17
+msgid "Remove %s from the blacklist?"
+msgstr "Убрать %s из чёрного списка?"
+
+#: modules/johncms/mail/templates/public/components/block-form.twig:17
+msgid "Add %s to the blacklist?"
+msgstr "Добавить %s в чёрный список?"
+
+#: modules/johncms/mail/templates/public/components/block-form.twig:18
+msgid "They will be able to write to you again."
+msgstr "Пользователь снова сможет вам писать."
+
+#: modules/johncms/mail/templates/public/components/block-form.twig:18
+msgid "They will not be able to write to you, and you will not be able to write to them until you unblock them."
+msgstr "Пользователь не сможет вам писать, а вы — ему, пока вы его не разблокируете."
+
+#: modules/johncms/mail/templates/public/components/block-form.twig:19
+msgid "Block"
+msgstr "Заблокировать"
+
+#: modules/johncms/mail/templates/public/components/chat-compose.twig:10
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:13
+msgid "All conversations"
+msgstr "Все диалоги"
+
+#: modules/johncms/mail/templates/public/components/chat-compose.twig:17
+msgid "To whom"
+msgstr "Кому"
+
+#: modules/johncms/mail/templates/public/components/chat-compose.twig:21
+msgid "Start typing a name"
+msgstr "Начните вводить имя"
+
+#: modules/johncms/mail/templates/public/components/chat-compose.twig:22
+msgid "Search"
+msgstr "Найти"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:23
+msgid "You:"
+msgstr "Вы:"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:25
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:21
+msgid "Message deleted"
+msgstr "Сообщение удалено"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:29
+msgid "File"
+msgstr "Файл"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:34
+msgid "unread"
+msgstr "непрочитанных"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:37
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:38
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:38
+msgid "Read"
+msgstr "Прочитано"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:37
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:38
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:38
+msgid "Sent"
+msgstr "Отправлено"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:47
+msgid "Nothing found"
+msgstr "Ничего не найдено"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:52
+msgid "No conversations yet"
+msgstr "Диалогов пока нет"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:53
+msgid "Messages you send and receive will appear here."
+msgstr "Здесь появятся сообщения, которые вы отправите и получите."
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:58
+msgid "Pages of conversations"
+msgstr "Страницы диалогов"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:61
+msgid "Newer"
+msgstr "Новее"
+
+#: modules/johncms/mail/templates/public/components/chat-dialogs.twig:66
+msgid "Older"
+msgstr "Старше"
+
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:12
+msgid "New messages"
+msgstr "Новые сообщения"
+
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:34
+msgid "edited"
+msgstr "изменено"
+
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:44
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:32
+msgid "Actions"
+msgstr "Действия"
+
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:57
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:118
+msgid "Message"
+msgstr "Сообщение"
+
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:59
+msgid "Save"
+msgstr "Сохранить"
+
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:63
 msgid "Delete the message?"
 msgstr "Удалить сообщение?"
 
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:66
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:72
+msgid "Delete"
+msgstr "Удалить"
+
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:71
+msgid "Who should the message and its attachments be deleted for?"
+msgstr "У кого удалить сообщение и вложения?"
+
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:71
+msgid "The message and its attachments will be removed from your chat."
+msgstr "Сообщение и вложения исчезнут только из вашей переписки."
+
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:72
+msgid "Just me"
+msgstr "Только у меня"
+
+#: modules/johncms/mail/templates/public/components/chat-messages.twig:74
+msgid "Both participants"
+msgstr "У обоих"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:24
+msgid "Online"
+msgstr "В сети"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:26
+msgid "Last visit: %s"
+msgstr "Последний визит: %s"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:38
+msgid "Profile"
+msgstr "Профиль"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:47
 msgid "Clear the conversation?"
 msgstr "Очистить переписку?"
 
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:50
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:55
+msgid "Clear messages"
+msgstr "Очистить сообщения"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:54
+msgid "The messages will disappear only for you; %s keeps them."
+msgstr "Сообщения исчезнут только у вас, у %s они останутся."
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:65
+msgid "Earlier messages"
+msgstr "Более ранние сообщения"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:71
+msgid "No messages yet. Say hello!"
+msgstr "Сообщений пока нет. Напишите первым!"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:74
+msgid "Later messages"
+msgstr "Более поздние сообщения"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:78
+msgid "Go to the latest message"
+msgstr "К последнему сообщению"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:89
+msgid "%s is in your blacklist. Remove them from it to write again."
+msgstr "%s у вас в чёрном списке. Чтобы снова писать, уберите пользователя из него."
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:90
+msgid "%s has added you to their blacklist. You cannot write to them."
+msgstr "%s добавил(а) вас в чёрный список. Писать этому пользователю нельзя."
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:109
+msgid "Editing the message"
+msgstr "Редактирование сообщения"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:110
+msgid "Cancel editing"
+msgstr "Отменить редактирование"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:121
+msgid "Write a message…"
+msgstr "Напишите сообщение…"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:128
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:130
+msgid "Attach a file"
+msgstr "Прикрепить файл"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:137
+msgid "Remove the file"
+msgstr "Убрать файл"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:139
+msgid "Up to %s"
+msgstr "До %s"
+
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:142
+#: modules/johncms/mail/templates/public/components/chat-thread.twig:143
+msgid "Send"
+msgstr "Отправить"
+
+#: modules/johncms/mail/templates/public/components/nav.twig:8
 msgid "Dialogs"
 msgstr "Диалоги"
 
+#: modules/johncms/mail/templates/public/components/nav.twig:22
+#: modules/johncms/mail/templates/public/components/nav.twig:24
 msgid "Who can write to me"
 msgstr "Кто может мне писать"
 
-msgid "Messages are unavailable until the site update completes."
-msgstr "Сообщения недоступны до завершения обновления сайта."
+#: modules/johncms/mail/templates/public/components/recipients.twig:23
+msgid "Nobody has a name starting with “%s”."
+msgstr "Нет пользователей, чьё имя начинается на «%s»."
+
+#: modules/johncms/mail/templates/public/components/recipients.twig:25
+msgid "Type the first letters of a name to find the user."
+msgstr "Введите первые буквы имени, чтобы найти пользователя."
+
+#: modules/johncms/mail/templates/public/files.twig:24
+msgid "Downloads: %d"
+msgstr "Скачиваний: %d"
+
+#: modules/johncms/mail/templates/public/files.twig:30
+msgid "Conversation with %s"
+msgstr "Диалог с %s"
+
+#: modules/johncms/mail/templates/public/files.twig:40
+msgid "No files yet"
+msgstr "Файлов пока нет"
+
+#: modules/johncms/mail/templates/public/files.twig:41
+msgid "Files sent in your conversations will be collected here."
+msgstr "Здесь соберутся файлы из ваших диалогов."
+

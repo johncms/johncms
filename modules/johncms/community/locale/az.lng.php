@@ -6,9 +6,9 @@
     '' => 
     array (
       'Community' => 'Cəmiyyət',
-      'For registered users only' => 'Ancaq qeydiyyatdan keçənlər üçün',
       'Administration' => 'Müdiriyyət',
       'Birthdays' => 'Doğum tarixi',
+      'Users' => 'İstifadəçilərr',
       'User Search' => 'Yeni Axtarış',
       'List of users' => 'İstifadəçilər',
       'Nickname' => 'Nik',
@@ -19,15 +19,11 @@
       'Most commentators' => 'Əksər şərhçilər',
       'Best Karma' => 'Ən Yaxşı Karma',
       'Most active in Forum' => 'Ən aktiv forum',
-      'List is empty' => 'Siyahı boşdur',
-      'Total' => 'Cəmi:',
       'Back' => 'Geri',
-      'Look for the User' => 'Axtarış istifadəçilər',
       'Search' => 'Axtar:',
       'The search is performed by Nickname and are case-insensitive.' => 'Axtarış üzrə həyata keçirilir нику və həssas kiçik.',
-      'Users' => 'İstifadəçilərr',
-      'Top Activity' => 'Top fəaliyyət',
-      'Username' => 'İstifadəçi adı',
+      'Total' => 'Cəmi:',
+      'List is empty' => 'Siyahı boşdur',
       'comment' => 
       array (
         0 => 'Şərhlər',
@@ -38,7 +34,7 @@
         0 => 'Cəhət',
         1 => 'xal',
       ),
-      'Delete' => 'Sil',
+      'Top Activity' => 'Top fəaliyyət',
     ),
   ),
 );

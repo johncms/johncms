@@ -5,300 +5,270 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ru\n"
-"X-Crowdin-File: /9.x/modules/consent/locale/consent.pot\n"
-"X-Crowdin-File-ID: 517\n"
+"X-Crowdin-File: /10.x/modules/johncms/consent/locale/consent.pot\n"
+"X-Crowdin-File-ID: 565\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:27\n"
 
-#: modules/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:45
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:35
 msgid "Record deleted"
 msgstr "Запись удалена"
 
-#: modules/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:50
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:39
+#: modules/johncms/consent/templates/admin/delete-dialog.twig:9
 msgid "Delete consent"
 msgstr "Удаление согласия"
 
-#: modules/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:51
-#: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:107
-#: modules/consent/src/Application/Controllers/Admin/ConsentListController.php:32
-#: modules/consent/src/Application/Controllers/Admin/ConsentLogController.php:33
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:54
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:108
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentListController.php:32
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentLogController.php:33
 msgid "Consents"
 msgstr "Согласия"
 
-#: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:97
-#: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:47
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:98
+#: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:46
 msgid "Changes saved successfully"
 msgstr "Изменения успешно сохранены"
 
-#: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:105
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:106
 msgid "Edit consent"
 msgstr "Редактирование согласия"
 
-#: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:105
-#: modules/consent/templates/admin/list.phtml:20
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:106
+#: modules/johncms/consent/templates/admin/list.twig:21
 msgid "Add consent"
 msgstr "Добавить согласие"
 
-#: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:141
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:138
 msgid "Registration form"
 msgstr "Форма регистрации"
 
-#: modules/consent/src/Application/Controllers/Admin/ConsentEditController.php:142
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:139
 msgid "Contacts form"
 msgstr "Форма обратной связи"
 
-#: modules/consent/src/Application/Controllers/Admin/ConsentLogController.php:32
-#: modules/consent/templates/admin/list.phtml:21
+#: modules/johncms/consent/src/Application/Controllers/Admin/ConsentLogController.php:32
+#: modules/johncms/consent/templates/admin/list.twig:17
 msgid "Consent log"
 msgstr "Журнал согласий"
 
-#: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:38
-msgid "Wrong data"
-msgstr "Неверные данные"
-
-#: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:44
+#: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:41
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "ОШИБКА: Не удаётся записать файл `system.local.php`"
 
-#: modules/consent/src/Application/Controllers/Admin/CookieBannerController.php:82
-msgid "Cookie banner"
-msgstr "Cookie-баннер"
-
-#: modules/consent/src/Application/Controllers/ConsentViewController.php:32
-#: modules/consent/templates/admin/log.phtml:22
-msgid "Consent"
-msgstr "Согласие"
-
-#: modules/consent/src/Application/Controllers/ConsentViewController.php:34
-msgid "The requested page was not found"
-msgstr "Запрашиваемая страница не найдена"
-
-#: modules/consent/templates/admin/cookie-banner.phtml:31
-msgid "Enable banner"
-msgstr "Включить баннер"
-
-#: modules/consent/templates/admin/cookie-banner.phtml:35
-msgid "Banner text"
-msgstr "Текст баннера"
-
-#: modules/consent/templates/admin/cookie-banner.phtml:36
-msgid "Leave empty to use the default text with a link to the Privacy Policy."
-msgstr "Оставьте пустым, чтобы использовать текст по умолчанию со ссылкой на Политику конфиденциальности."
-
-#: modules/consent/templates/admin/cookie-banner.phtml:38
-msgid "You can use simple HTML tags in the text, for example links:"
-msgstr "В тексте можно использовать простые HTML-теги, например ссылки:"
-
-#: modules/consent/templates/admin/cookie-banner.phtml:61
-#: modules/consent/templates/admin/delete.phtml:17
-#: modules/consent/templates/admin/form.phtml:80
-#: modules/consent/templates/admin/list.phtml:34
-#: modules/consent/templates/admin/log.phtml:23
-msgid "Version"
-msgstr "Версия"
-
-#: modules/consent/templates/admin/cookie-banner.phtml:62
-msgid "Increase the version to show the banner again to everyone."
-msgstr "Увеличьте версию, чтобы снова показать баннер всем."
-
-#: modules/consent/templates/admin/cookie-banner.phtml:71
-#: modules/consent/templates/admin/form.phtml:101
-msgid "Save"
-msgstr "Сохранить"
-
-#: modules/consent/templates/admin/delete.phtml:15
-msgid "Are you sure you want to delete this consent?"
-msgstr "Вы уверены, что хотите удалить это согласие?"
-
-#: modules/consent/templates/admin/delete.phtml:23
-#: modules/consent/templates/admin/list.phtml:63
-msgid "Delete"
-msgstr "Удалить"
-
-#: modules/consent/templates/admin/delete.phtml:24
-#: modules/consent/templates/admin/form.phtml:102
-msgid "Cancel"
-msgstr "Отмена"
-
-#: modules/consent/templates/admin/form.phtml:24
-#: modules/consent/templates/admin/list.phtml:31
-msgid "Context"
-msgstr "Контекст"
-
-#: modules/consent/templates/admin/form.phtml:39
-msgid "The form where the consent is shown. Pick one of the suggestions or type the context of your own form."
-msgstr "Форма, в которой показывается согласие. Выберите один из вариантов или введите контекст своей формы."
-
-#: modules/consent/templates/admin/form.phtml:43
-#: modules/consent/templates/admin/list.phtml:32
-msgid "Language"
-msgstr "Язык"
-
-#: modules/consent/templates/admin/form.phtml:59
-#: modules/consent/templates/admin/list.phtml:33
-msgid "Title"
-msgstr "Заголовок"
-
-#: modules/consent/templates/admin/form.phtml:71
-msgid "Text"
-msgstr "Текст"
-
-#: modules/consent/templates/admin/form.phtml:93
-msgid "Required (blocks the form without the checkbox)"
-msgstr "Обязательное (блокирует форму без установленного флажка)"
-
-#: modules/consent/templates/admin/form.phtml:98
-#: modules/consent/templates/admin/list.phtml:36
-msgid "Active"
-msgstr "Активно"
-
-#: modules/consent/templates/admin/list.phtml:25
-#: modules/consent/templates/admin/log.phtml:14
-msgid "The list is empty"
-msgstr "Список пуст"
-
-#: modules/consent/templates/admin/list.phtml:35
-msgid "Required"
-msgstr "Обязательное"
-
-#: modules/consent/templates/admin/list.phtml:49
-#: modules/consent/templates/admin/list.phtml:56
-msgid "Yes"
-msgstr "Да"
-
-#: modules/consent/templates/admin/list.phtml:51
-#: modules/consent/templates/admin/list.phtml:58
-msgid "No"
-msgstr "Нет"
-
-#: modules/consent/templates/admin/list.phtml:62
-msgid "Edit"
-msgstr "Редактировать"
-
-#: modules/consent/templates/admin/log.phtml:21
-msgid "User"
-msgstr "Пользователь"
-
-#: modules/consent/templates/admin/log.phtml:24
-msgid "IP address"
-msgstr "IP-адрес"
-
-#: modules/consent/templates/admin/log.phtml:25
-msgid "Date"
-msgstr "Дата"
-
-#: modules/consent/templates/admin/log.phtml:36
-msgid "Guest"
-msgstr "Гость"
-
-#: modules/consent/templates/admin/log.phtml:54
-msgid "Back"
-msgstr "Назад"
-
-#: modules/consent/templates/admin/form.phtml:66
-msgid ""
-"Shown next to the checkbox in the form. HTML is allowed, for example links to "
-"other pages:"
-msgstr ""
-"Отображается рядом с чекбоксом в форме. Допускается HTML, например ссылки на "
-"другие страницы:"
-
-#: modules/consent/templates/admin/form.phtml:79
-msgid ""
-"Full text of the consent, shown on a separate page. Leave it empty if the "
-"consent has no page of its own: then the checkbox shows only the title, "
-"without a link to the text."
-msgstr ""
-"Полный текст согласия, отображается на отдельной странице. Оставьте поле "
-"пустым, если у согласия нет собственной страницы: тогда рядом с чекбоксом "
-"будет показан только заголовок, без ссылки на текст."
-msgid "Consent details"
-msgstr "Параметры согласия"
-
-msgid "The form where the consent is shown. Pick a suggestion or enter your own context."
-msgstr "Форма, в которой отображается согласие. Выберите вариант или укажите свой контекст."
-
-msgid "Visitors see the consent text in this language."
-msgstr "Текст согласия будет показан посетителям на этом языке."
-
-msgid "Shown next to the checkbox. Simple HTML is allowed, for example links:"
-msgstr "Отображается рядом с флажком. Можно использовать простой HTML, например ссылки:"
-
-msgid "Consent text"
-msgstr "Текст согласия"
-
-msgid "Full text shown on a separate page. Leave empty if the checkbox should contain no link to a separate text page."
-msgstr "Полный текст на отдельной странице. Оставьте поле пустым, если не нужно добавлять ссылку на отдельную страницу."
-
-msgid "Behavior"
-msgstr "Настройки поведения"
-
-msgid "Change the version when the consent text or terms change."
-msgstr "Измените версию, если изменились текст или условия согласия."
-
-msgid "Required consent"
-msgstr "Обязательное согласие"
-
-msgid "When enabled, the form cannot be submitted until the visitor accepts this consent."
-msgstr "Если включено, форму нельзя отправить без согласия посетителя."
-
-msgid "Inactive consents are not shown in forms."
-msgstr "Неактивные согласия не отображаются в формах."
-
-msgid "Add a consent to request and record user approval."
-msgstr "Добавьте согласие, чтобы запрашивать его у пользователей и сохранять ответы."
-
-msgid "Optional"
-msgstr "Необязательное"
-
-msgid "Status"
-msgstr "Статус"
-
-msgid "Actions"
-msgstr "Действия"
-
-msgid "Inactive"
-msgstr "Неактивно"
-
-msgid "Cookie banner settings"
-msgstr "Настройки баннера cookie"
-
-msgid "Back to consents"
-msgstr "К списку согласий"
-
-msgid "Consent acceptance records will appear here."
-msgstr "Здесь будут отображаться записи о принятых согласиях."
-
-
-msgid "Total:"
-msgstr "Всего:"
-
+#: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:45
 msgid "Changes saved. The banner is shown to every visitor again."
 msgstr "Изменения сохранены. Баннер снова покажется всем посетителям."
 
+#: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:67
+msgid "Cookie banner"
+msgstr "Cookie-баннер"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:31
+msgid "Banner text"
+msgstr "Текст баннера"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:39
+#: modules/johncms/consent/templates/admin/form.twig:56
+msgid "Text"
+msgstr "Текст"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:43
+msgid "Leave empty to use the default text with a link to the Privacy Policy."
+msgstr "Оставьте пустым, чтобы использовать текст по умолчанию со ссылкой на Политику конфиденциальности."
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:44
+msgid "You can use simple HTML tags in the text, for example links:"
+msgstr "В тексте можно использовать простые HTML-теги, например ссылки:"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:49
 msgid "Visitors with this language see now"
 msgstr "Сейчас посетители с этим языком видят"
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:55
 msgid "The default text of the site with a link to the Privacy Policy."
 msgstr "Стандартный текст сайта со ссылкой на Политику конфиденциальности."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:60
 msgid "The preview shows the saved text."
 msgstr "В предпросмотре — сохранённый текст."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:71
 msgid "Showing"
 msgstr "Показ"
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:76
+msgid "Enable banner"
+msgstr "Включить баннер"
+
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:77
 msgid "The banner asks a visitor once and remembers the answer in the browser."
 msgstr "Баннер спрашивает посетителя один раз и запоминает ответ в браузере."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
 msgstr "Спросить всех заново"
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:82
 msgid "Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more."
 msgstr "Включите, если изменился текст или cookie сайта: все, кто уже принял баннер, увидят его ещё раз."
 
+#: modules/johncms/consent/templates/admin/cookie-banner.twig:84
 msgid "Version of the consent: %d"
 msgstr "Версия согласия: %d"
+
+#: modules/johncms/consent/templates/admin/delete-dialog.twig:16
+msgid "Are you sure you want to delete this consent?"
+msgstr "Вы уверены, что хотите удалить это согласие?"
+
+#: modules/johncms/consent/templates/admin/delete-dialog.twig:17
+#: modules/johncms/consent/templates/admin/form.twig:68
+#: modules/johncms/consent/templates/admin/list.twig:43
+#: modules/johncms/consent/templates/admin/log.twig:37
+msgid "Version"
+msgstr "Версия"
+
+#: modules/johncms/consent/templates/admin/delete-dialog.twig:21
+msgid "Cancel"
+msgstr "Отмена"
+
+#: modules/johncms/consent/templates/admin/delete-dialog.twig:22
+#: modules/johncms/consent/templates/admin/list.twig:66
+msgid "Delete"
+msgstr "Удалить"
+
+#: modules/johncms/consent/templates/admin/form.twig:21
+msgid "Consent details"
+msgstr "Параметры согласия"
+
+#: modules/johncms/consent/templates/admin/form.twig:26
+#: modules/johncms/consent/templates/admin/list.twig:40
+msgid "Context"
+msgstr "Контекст"
+
+#: modules/johncms/consent/templates/admin/form.twig:30
+msgid "The form where the consent is shown. Pick a suggestion or enter your own context."
+msgstr "Форма, в которой отображается согласие. Выберите вариант или укажите свой контекст."
+
+#: modules/johncms/consent/templates/admin/form.twig:33
+#: modules/johncms/consent/templates/admin/list.twig:41
+msgid "Language"
+msgstr "Язык"
+
+#: modules/johncms/consent/templates/admin/form.twig:38
+msgid "Visitors see the consent text in this language."
+msgstr "Текст согласия будет показан посетителям на этом языке."
+
+#: modules/johncms/consent/templates/admin/form.twig:42
+#: modules/johncms/consent/templates/admin/list.twig:42
+msgid "Title"
+msgstr "Заголовок"
+
+#: modules/johncms/consent/templates/admin/form.twig:45
+msgid "Shown next to the checkbox. Simple HTML is allowed, for example links:"
+msgstr "Отображается рядом с флажком. Можно использовать простой HTML, например ссылки:"
+
+#: modules/johncms/consent/templates/admin/form.twig:53
+msgid "Consent text"
+msgstr "Текст согласия"
+
+#: modules/johncms/consent/templates/admin/form.twig:57
+msgid "Full text shown on a separate page. Leave empty if the checkbox should contain no link to a separate text page."
+msgstr "Полный текст на отдельной странице. Оставьте поле пустым, если не нужно добавлять ссылку на отдельную страницу."
+
+#: modules/johncms/consent/templates/admin/form.twig:64
+msgid "Behavior"
+msgstr "Настройки поведения"
+
+#: modules/johncms/consent/templates/admin/form.twig:71
+msgid "Change the version when the consent text or terms change."
+msgstr "Измените версию, если изменились текст или условия согласия."
+
+#: modules/johncms/consent/templates/admin/form.twig:75
+msgid "Required consent"
+msgstr "Обязательное согласие"
+
+#: modules/johncms/consent/templates/admin/form.twig:76
+msgid "When enabled, the form cannot be submitted until the visitor accepts this consent."
+msgstr "Если включено, форму нельзя отправить без согласия посетителя."
+
+#: modules/johncms/consent/templates/admin/form.twig:80
+#: modules/johncms/consent/templates/admin/list.twig:62
+msgid "Active"
+msgstr "Активно"
+
+#: modules/johncms/consent/templates/admin/form.twig:81
+msgid "Inactive consents are not shown in forms."
+msgstr "Неактивные согласия не отображаются в формах."
+
+#: modules/johncms/consent/templates/admin/list.twig:32
+#: modules/johncms/consent/templates/admin/log.twig:26
+msgid "The list is empty"
+msgstr "Список пуст"
+
+#: modules/johncms/consent/templates/admin/list.twig:33
+msgid "Add a consent to request and record user approval."
+msgstr "Добавьте согласие, чтобы запрашивать его у пользователей и сохранять ответы."
+
+#: modules/johncms/consent/templates/admin/list.twig:44
+#: modules/johncms/consent/templates/admin/list.twig:59
+msgid "Required"
+msgstr "Обязательное"
+
+#: modules/johncms/consent/templates/admin/list.twig:45
+msgid "Status"
+msgstr "Статус"
+
+#: modules/johncms/consent/templates/admin/list.twig:46
+msgid "Actions"
+msgstr "Действия"
+
+#: modules/johncms/consent/templates/admin/list.twig:59
+msgid "Optional"
+msgstr "Необязательное"
+
+#: modules/johncms/consent/templates/admin/list.twig:62
+msgid "Inactive"
+msgstr "Неактивно"
+
+#: modules/johncms/consent/templates/admin/list.twig:65
+msgid "Edit"
+msgstr "Редактировать"
+
+#: modules/johncms/consent/templates/admin/list.twig:73
+#: modules/johncms/consent/templates/admin/log.twig:75
+msgid "Total:"
+msgstr "Всего:"
+
+#: modules/johncms/consent/templates/admin/log.twig:17
+msgid "Back to consents"
+msgstr "К списку согласий"
+
+#: modules/johncms/consent/templates/admin/log.twig:27
+msgid "Consent acceptance records will appear here."
+msgstr "Здесь будут отображаться записи о принятых согласиях."
+
+#: modules/johncms/consent/templates/admin/log.twig:35
+msgid "User"
+msgstr "Пользователь"
+
+#: modules/johncms/consent/templates/admin/log.twig:36
+msgid "Consent"
+msgstr "Согласие"
+
+#: modules/johncms/consent/templates/admin/log.twig:38
+msgid "IP address"
+msgstr "IP-адрес"
+
+#: modules/johncms/consent/templates/admin/log.twig:39
+msgid "Date"
+msgstr "Дата"
+
+#: modules/johncms/consent/templates/admin/log.twig:59
+msgid "Guest"
+msgstr "Гость"
+

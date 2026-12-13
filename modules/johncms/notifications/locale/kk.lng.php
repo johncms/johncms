@@ -7,11 +7,10 @@
     array (
       'Notifications are cleared!' => 'Хабарландырулар жойылды!',
       'Notifications' => 'Хабарландырулар',
-      'Settings' => 'Баптаулар',
       'Settings saved!' => 'Баптаулар сақталады!',
-      'All notifications have already been read' => 'Барлық хабарландырулар оқылған.',
-      'Total' => 'Барлығы',
       'Clear notifications' => 'Барлық ескертулерді тазалау.',
+      'Clear all' => 'Бәрін тазалау',
+      'Settings' => 'Баптаулар',
       'Display the number of unread messages in the forum' => 'Форумның оқылмаған жазбаларының санын көрсету',
       'Save' => 'Сақтау',
       'Cancel' => 'Бас тарту',

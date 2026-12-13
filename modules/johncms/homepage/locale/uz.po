@@ -5,75 +5,15 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: uz\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/homepage/locale/homepage.pot\n"
-"X-Crowdin-File-ID: 488\n"
+"X-Crowdin-File: /10.x/modules/johncms/homepage/locale/homepage.pot\n"
+"X-Crowdin-File-ID: 601\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Uzbek\n"
 "Language: uz_UZ\n"
-"PO-Revision-Date: 2026-07-12 12:38\n"
+"PO-Revision-Date: 2026-12-13 13:41\n"
 
-#: modules/homepage/templates/index.phtml:13
-msgid "Free, Open Source content management system"
-msgstr "Erkin, Ochiq Manba kontentni boshqarish tizimi"
-
-#: modules/homepage/templates/index.phtml:20
-msgid "Download"
-msgstr "Yuklab olish"
-
-#: modules/homepage/templates/index.phtml:26
-msgid "Documentation"
-msgstr "Hujjatlar"
-
-#: modules/homepage/templates/index.phtml:163
-msgid "Features"
-msgstr "Xususiyatlar"
-
-#: modules/homepage/templates/index.phtml:169
-msgid "Responsive Layout"
-msgstr "O'zgaruvchanlik"
-
-#: modules/homepage/templates/index.phtml:172
-msgid "Your site will appear equally well on both computers and mobile devices."
-msgstr "Kompyuter va mobilga moslashgan"
-
-#: modules/homepage/templates/index.phtml:179
-msgid "Template System"
-msgstr "Andoza Tizimi"
-
-#: modules/homepage/templates/index.phtml:182
-msgid "Using templates, you can completely change the style of your site so that it becomes unique and not like the others."
-msgstr "Shablonlar yordamida, noyob va boshqalar kabi emas bo'ladi, shunday qilib saytni, butunlay sizning uslubda o'zgartirish mumkin."
-
-#: modules/homepage/templates/index.phtml:189
-msgid "High Performance"
-msgstr "Yuqori Ishlash"
-
-#: modules/homepage/templates/index.phtml:192
-msgid "When developing JohnCMS we pay special attention to system performance.<br>Your website will not require a powerful server for as long as possible."
-msgstr "JohnCMS-ni ishlab chiqishda biz tizimning ishlashiga alohida e'tibor beramiz. <br> Veb-saytingiz iloji boricha uzoq vaqt davomida kuchli serverni talab qilmaydi."
-
-#: modules/homepage/templates/index.phtml:199
-msgid "Multilingual"
-msgstr "Bir necha tillarda"
-
-#: modules/homepage/templates/index.phtml:202
-msgid "Reach the maximum audience in different languages. Several languages have already been built into the system.<br>And if you don't have the desired language, you can easily add it using advanced translation tools that support johnCMS."
-msgstr "Turli tillarda maksimal auditoriyaga erishing. Tizimga allaqachon bir nechta tillar kiritilgan. Agar siz istagan tilga ega bo'lmasangiz, uni johnCMS-ni qo'llab-quvvatlaydigan ilg'or tarjima vositalari yordamida qo'shishingiz mumkin."
-
-#: modules/homepage/templates/index.phtml:211
-msgid "Modularity"
-msgstr "Modulli"
-
-#: modules/homepage/templates/index.phtml:214
-msgid "The most popular modules are built into the system.<br>You can install ready-made additional modules, create them yourself or order development of new modules from other developers."
-msgstr "Tizimda eng ommabop modullar o'rnatilgan. <br> Siz qo'shimcha qo'shimcha modullarni o'rnatib, ularni o'zingiz yaratishingiz yoki boshqa ishlab chiquvchilar tomonidan yangi modullarni ishlab chiqarishga buyurtma berishingiz mumkin."
-
-#: modules/homepage/templates/index.phtml:218
-msgid "Free License"
-msgstr "Bepul Litsenziya"
-
-#: modules/homepage/templates/index.phtml:228
-msgid "The GNU GPL-3 license gives you the right to distribute and modify JohnCMS."
-msgstr "GNU GPL-3 litsenziyasi sizga JohnCMS-ni tarqatish va o'zgartirish huquqini beradi."
+#: modules/johncms/homepage/templates/public/index.twig:37
+msgid "Site sections"
+msgstr ""
 

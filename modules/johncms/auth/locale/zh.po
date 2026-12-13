@@ -5,148 +5,363 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/registration/locale/registration.pot\n"
-"X-Crowdin-File-ID: 500\n"
+"X-Crowdin-File: /10.x/modules/johncms/auth/locale/auth.pot\n"
+"X-Crowdin-File-ID: 547\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:41\n"
+"PO-Revision-Date: 2026-12-13 13:40\n"
 
-#: modules/registration/src/Application/Controllers/RegistrationController.php:46
-#: modules/registration/templates/index.phtml:4
-#: modules/registration/templates/index.phtml:5
-#: modules/registration/templates/index.phtml:10
-#: modules/registration/templates/index.phtml:151
-#: modules/registration/templates/registration_closed.phtml:4
-#: modules/registration/templates/registration_closed.phtml:5
-#: modules/registration/templates/registration_result.phtml:4
-#: modules/registration/templates/registration_result.phtml:5
-msgid "Registration"
+#: modules/johncms/admin/templates/login.twig:47
+#: modules/johncms/auth/templates/public/login.twig:55
+msgid "Remember me"
 msgstr ""
 
-#: modules/registration/src/Application/Controllers/RegistrationController.php:104
-msgid "You must accept the consent to continue"
-msgstr ""
+#: modules/johncms/admin/templates/logout-dialog.twig:8
+#: modules/johncms/auth/templates/public/logout.twig:15
+msgid "Are you sure you want to leave the site?"
+msgstr "確定要登出網站嗎？"
 
-#: modules/registration/src/Application/UseCases/RegisterUserUseCase.php:62
-msgid "Registration on the website"
-msgstr ""
-
-#: modules/registration/templates/email_confirmed.phtml:11
-#: modules/registration/templates/email_confirmed.phtml:12
+#: modules/johncms/auth/src/Application/Controllers/ConfirmEmailChangeController.php:23
+#: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:31
+#: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:32
 msgid "Email confirmation"
+msgstr "電子郵件確認"
+
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:29
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:111
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:112
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:125
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:126
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:140
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:141
+#: modules/johncms/auth/templates/public/login.twig:58
+msgid "Login"
+msgstr "帳號"
+
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:52
+msgid "The security code is not correct"
+msgstr "安全碼不正確"
+
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:57
+#, php-format
+msgid "Too many attempts. Try again in %s."
 msgstr ""
 
-#: modules/registration/templates/email_confirmed.phtml:17
-msgid "User is not found"
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:63
+msgid "Authorization failed"
+msgstr "授權失敗"
+
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:75
+msgid "You have not entered login"
+msgstr "您尚未輸入帳號"
+
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:79
+msgid "You have not entered password"
+msgstr "您尚未輸入密碼"
+
+#: modules/johncms/auth/src/Application/Controllers/LoginController.php:93
+#, php-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] ""
+
+#: modules/johncms/auth/src/Application/Controllers/LogoutController.php:40
+#: modules/johncms/auth/src/Application/Controllers/LogoutController.php:45
+#: modules/johncms/auth/src/Application/Controllers/LogoutController.php:46
+#: modules/johncms/auth/templates/public/logout.twig:17
+msgid "Logout"
+msgstr "登出"
+
+#: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:57
+#: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:58
+#: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:63
+#: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:141
+#: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:142
+#: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:158
+#: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:159
+#: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:31
+msgid "Registration"
+msgstr "註冊"
+
+#: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:105
+msgid "You must accept the consent to continue"
+msgstr "您必須同意才能繼續"
+
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:36
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:41
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:42
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:50
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:80
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:81
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:91
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:102
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:103
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:111
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:123
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:124
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:139
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:140
+msgid "Restore password"
+msgstr "找回密碼"
+
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:62
+msgid "Incorrect code"
+msgstr "代碼錯誤"
+
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:84
+msgid "Check your e-mail for further information"
+msgstr "請查看您的電子郵件以取得進一步資訊"
+
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:127
+msgid "Password successfully changed.<br>New password sent to your E-mail address."
+msgstr "密碼已成功變更。<br>新密碼已寄送至您的電子郵件地址。"
+
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:129
+#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:24
+#: modules/johncms/auth/templates/public/registration.twig:154
+#: modules/johncms/auth/templates/public/restore-password.twig:59
+msgid "Sign in"
 msgstr ""
 
-#: modules/registration/templates/email_confirmed.phtml:19
+#: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:145
+msgid "Try again"
+msgstr ""
+
+#: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:30
+msgid "Register an account"
+msgstr ""
+
+#: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:42
+#: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:29
+msgid "Time allotted for the password recovery has been exceeded"
+msgstr "已超過找回密碼的時限"
+
+#: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:55
+msgid "Your new password"
+msgstr "您的新密碼"
+
+#: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:35
+#: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:40
+msgid "User does not exists"
+msgstr "使用者不存在"
+
+#: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:69
+msgid "Registration on the website"
+msgstr "網站註冊"
+
+#: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:34
+msgid "The required fields are not filled"
+msgstr "必填欄位尚未填寫"
+
+#: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:44
+msgid "Invalid Email address"
+msgstr "電子郵件地址無效"
+
+#: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:48
+msgid "Password can be recovered 1 time per day"
+msgstr "每天只能找回密碼 1 次"
+
+#: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:61
+msgid "Password recovery"
+msgstr "找回密碼"
+
+#: modules/johncms/auth/templates/public/components/password-input.twig:33
+#: modules/johncms/auth/templates/public/components/password-input.twig:34
+msgid "Show password"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/components/password-input.twig:34
+msgid "Hide password"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/email-change-confirmed.twig:16
+#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:22
 msgid "Thanks! Your e-mail has been successfully confirmed."
-msgstr ""
+msgstr "謝謝！您的電子郵件已成功確認。"
 
-#: modules/registration/templates/email_confirmed.phtml:26
+#: modules/johncms/auth/templates/public/email-change-confirmed.twig:22
+#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:30
 msgid "Error when confirming e-mail. Invalid confirmation code."
+msgstr "確認電子郵件時發生錯誤，確認碼無效。"
+
+#: modules/johncms/auth/templates/public/login-captcha.twig:14
+msgid "There were several failed attempts: confirm that you are not a robot."
 msgstr ""
 
-#: modules/registration/templates/index.phtml:13
-msgid "You can get authorized on the site after confirmation of your registration."
+#: modules/johncms/auth/templates/public/login-captcha.twig:28
+msgid "Continue"
+msgstr "繼續"
+
+#: modules/johncms/auth/templates/public/login-confirmation-required.twig:16
+msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
+msgstr "您尚未確認電子郵件地址。請查看您的電子郵件並依照其中的指示操作。"
+
+#: modules/johncms/auth/templates/public/login-confirmation-required.twig:22
+msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
+msgstr "抱歉，您的註冊申請尚未審核，請耐心等候。"
+
+#: modules/johncms/auth/templates/public/login.twig:13
+msgid "Sign in to take part in the discussions and manage your profile."
 msgstr ""
 
-#: modules/registration/templates/index.phtml:21
-msgid "Please, do not register names like 111, shhhh, uuuu, etc. They will be deleted. <br /> Also all the profiles registered via proxy servers will be deleted"
-msgstr ""
-
-#: modules/registration/templates/index.phtml:25
-msgid "Choose Nickname"
-msgstr ""
-
-#: modules/registration/templates/index.phtml:34
+#: modules/johncms/auth/templates/public/login.twig:24
+#: modules/johncms/auth/templates/public/login.twig:35
+#: modules/johncms/auth/templates/public/registration.twig:50
+#: modules/johncms/auth/templates/public/restore-password.twig:19
+#: modules/johncms/auth/templates/public/restore-password.twig:29
 msgid "Username"
+msgstr "使用者名稱"
+
+#: modules/johncms/auth/templates/public/login.twig:41
+#: modules/johncms/auth/templates/public/login.twig:48
+msgid "Password"
+msgstr "密碼"
+
+#: modules/johncms/auth/templates/public/login.twig:42
+msgid "Forgot password?"
+msgstr "忘記密碼？"
+
+#: modules/johncms/auth/templates/public/login.twig:66
+msgid "No account yet?"
 msgstr ""
 
-#: modules/registration/templates/index.phtml:40
-msgid "Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)"
+#: modules/johncms/auth/templates/public/login.twig:67
+msgid "Sign up"
 msgstr ""
 
-#: modules/registration/templates/index.phtml:44
-#: modules/registration/templates/index.phtml:53
-msgid "Assign a password"
-msgstr ""
+#: modules/johncms/auth/templates/public/logout.twig:18
+msgid "Cancel"
+msgstr "取消"
 
-#: modules/registration/templates/index.phtml:61
-#: modules/registration/templates/index.phtml:68
-msgid "E-mail"
-msgstr ""
-
-#: modules/registration/templates/index.phtml:76
-msgid "Select Gender"
-msgstr ""
-
-#: modules/registration/templates/index.phtml:79
-msgid "Man"
-msgstr ""
-
-#: modules/registration/templates/index.phtml:80
-msgid "Woman"
-msgstr ""
-
-#: modules/registration/templates/index.phtml:87
-#: modules/registration/templates/index.phtml:94
-msgid "Your name"
-msgstr ""
-
-#: modules/registration/templates/index.phtml:101
-msgid "Tell us a little about yourself"
-msgstr ""
-
-#: modules/registration/templates/index.phtml:108
-#: modules/registration/templates/index.phtml:118
-msgid "Verification code"
-msgstr ""
-
-#: modules/registration/templates/index.phtml:110
-msgid "Enter verification code"
-msgstr ""
-
-#: modules/registration/templates/index.phtml:124
-msgid "If you cannot see the image code, enable graphics in your browser and refresh this page"
-msgstr ""
-
-#: modules/registration/templates/registration_closed.phtml:12
+#: modules/johncms/auth/templates/public/registration-closed.twig:11
 msgid "Registration is temporarily closed"
-msgstr ""
+msgstr "註冊暫時關閉"
 
-#: modules/registration/templates/registration_result.phtml:9
-msgid "Your registration data"
-msgstr ""
+#: modules/johncms/auth/templates/public/registration-email-confirmed.twig:16
+msgid "User is not found"
+msgstr "找不到使用者"
 
-#: modules/registration/templates/registration_result.phtml:11
+#: modules/johncms/auth/templates/public/registration-result.twig:18
 msgid "Congratulations! You have successfully registered on the site."
-msgstr ""
+msgstr "恭喜！您已成功註冊本網站。"
 
-#: modules/registration/templates/registration_result.phtml:14
+#: modules/johncms/auth/templates/public/registration-result.twig:20
 msgid "Your ID"
-msgstr ""
+msgstr "您的 ID"
 
-#: modules/registration/templates/registration_result.phtml:15
+#: modules/johncms/auth/templates/public/registration-result.twig:22
 msgid "Your Username"
-msgstr ""
+msgstr "您的使用者名稱"
 
-#: modules/registration/templates/registration_result.phtml:16
+#: modules/johncms/auth/templates/public/registration-result.twig:24
 msgid "Your Password"
-msgstr ""
+msgstr "您的密碼"
 
-#: modules/registration/templates/registration_result.phtml:19
+#: modules/johncms/auth/templates/public/registration-result.twig:30
 msgid "Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "現在只需要確認您的電子郵件地址。<br>請查看您的電子郵件並依照其中的指示操作。"
 
-#: modules/registration/templates/registration_result.phtml:21
+#: modules/johncms/auth/templates/public/registration-result.twig:35
 msgid "Please, wait until a moderator approves your registration"
+msgstr "請等待版主核准您的註冊"
+
+#: modules/johncms/auth/templates/public/registration-result.twig:38
+msgid "Enter"
+msgstr "進入"
+
+#: modules/johncms/auth/templates/public/registration.twig:17
+msgid "A new profile on the site: it is free and takes a minute."
 msgstr ""
 
-#: modules/registration/templates/registration_result.phtml:23
-msgid "Enter"
+#: modules/johncms/auth/templates/public/registration.twig:25
+msgid "You can get authorized on the site after confirmation of your registration."
+msgstr "註冊確認後，您即可登入網站。"
+
+#: modules/johncms/auth/templates/public/registration.twig:30
+msgid "Please, do not register names like 111, shhhh, uuuu, etc. They will be deleted. <br /> Also all the profiles registered via proxy servers will be deleted"
+msgstr "請不要註冊像 111、shhhh、uuuu 這類名稱，它們將被刪除。<br />所有透過代理伺服器註冊的帳號也將被刪除"
+
+#: modules/johncms/auth/templates/public/registration.twig:37
+msgid "Choose Nickname"
+msgstr "選擇暱稱"
+
+#: modules/johncms/auth/templates/public/registration.twig:54
+msgid "Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)"
+msgstr "最少 2 個，最多 20 個字元。<br />允許使用俄文和拉丁字母、數字及符號 - = @ ! ? ~ _ ( ) [ ] . *（不可只有零）"
+
+#: modules/johncms/auth/templates/public/registration.twig:59
+#: modules/johncms/auth/templates/public/registration.twig:64
+msgid "Assign a password"
+msgstr "設定密碼"
+
+#: modules/johncms/auth/templates/public/registration.twig:73
+msgid "E-mail"
+msgstr "電子郵件"
+
+#: modules/johncms/auth/templates/public/registration.twig:87
+msgid "To restore access to the account. Other members do not see it."
+msgstr ""
+
+#: modules/johncms/auth/templates/public/registration.twig:93
+msgid "About you"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/registration.twig:94
+msgid "optional"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/registration.twig:98
+msgid "Select Gender"
+msgstr "選擇性別"
+
+#: modules/johncms/auth/templates/public/registration.twig:101
+msgid "Not specified"
+msgstr "未指定"
+
+#: modules/johncms/auth/templates/public/registration.twig:111
+#: modules/johncms/auth/templates/public/registration.twig:119
+msgid "Your name"
+msgstr "您的名字"
+
+#: modules/johncms/auth/templates/public/registration.twig:124
+msgid "Tell us a little about yourself"
+msgstr "簡單介紹一下自己"
+
+#: modules/johncms/auth/templates/public/registration.twig:148
+msgid "Create an account"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/registration.twig:153
+msgid "Already have an account?"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/restore-password-set.twig:15
+msgid "A new password will be generated and sent to the E-mail address specified in your profile."
+msgstr "系統將產生新密碼，並寄送至您個人檔案中填寫的電子郵件地址。"
+
+#: modules/johncms/auth/templates/public/restore-password-set.twig:16
+msgid "Get a new password"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/restore-password.twig:11
+msgid "Enter your nickname and the e-mail address of your profile: we will send you a link to set a new password."
+msgstr ""
+
+#: modules/johncms/auth/templates/public/restore-password.twig:33
+msgid "Your E-mail"
+msgstr "您的電子郵件"
+
+#: modules/johncms/auth/templates/public/restore-password.twig:50
+msgid "If no e-mail address is specified in your profile, the password cannot be restored this way."
+msgstr ""
+
+#: modules/johncms/auth/templates/public/restore-password.twig:53
+msgid "Send the link"
+msgstr ""
+
+#: modules/johncms/auth/templates/public/restore-password.twig:58
+msgid "Remembered the password?"
 msgstr ""
 

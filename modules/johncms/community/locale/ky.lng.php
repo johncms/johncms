@@ -6,9 +6,9 @@
     '' => 
     array (
       'Community' => 'Коомчулук',
-      'For registered users only' => 'Сайтта катталган колдонуучулар үчүн',
       'Administration' => 'Администрация',
       'Birthdays' => 'Туулган күндөр',
+      'Users' => 'Колдонуучулар',
       'User Search' => 'Колдонуучуну издөө',
       'List of users' => 'Колдонуучулардын тизмеси',
       'Nickname' => 'Ник',
@@ -21,15 +21,11 @@
       'Most commentators' => 'Эң көп комментарийлер',
       'Best Karma' => 'Эң жакшы Карма',
       'Most active in Forum' => 'Эң аракетчил форумда',
-      'List is empty' => 'Тизмеси бош',
-      'Total' => 'Баары',
       'Back' => 'Артка',
-      'Look for the User' => 'Колдонуучуларды издөө',
       'Search' => 'Издөө',
       'The search is performed by Nickname and are case-insensitive.' => 'Издөө Ник менен ишке ашырылат жана регистрди эске албайт.',
-      'Users' => 'Колдонуучулар',
-      'Top Activity' => 'Сайт эң аракетчилдер',
-      'Username' => 'Сиздин ысымыңыз',
+      'Total' => 'Баары',
+      'List is empty' => 'Тизмеси бош',
       'post' => 
       array (
         0 => 'пост',
@@ -45,7 +41,7 @@
         0 => 'балл',
         1 => 'балл',
       ),
-      'Delete' => 'Өчүрүү',
+      'Top Activity' => 'Сайт эң аракетчилдер',
     ),
   ),
 );

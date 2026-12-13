@@ -7,11 +7,10 @@
     array (
       'Notifications are cleared!' => 'Ogohlantirishlar tozalandi!',
       'Notifications' => 'Bildirishnoma',
-      'Settings' => 'Sozlovlar',
       'Settings saved!' => 'Sozlamalar saqlandi!',
-      'All notifications have already been read' => 'Yangi bildirishnomalar yo‘q',
-      'Total' => 'Jami',
       'Clear notifications' => 'Bildirishnomani tozalash.',
+      'Clear all' => 'Barchasini Tozalash',
+      'Settings' => 'Sozlovlar',
       'Display the number of unread messages in the forum' => 'Forumda o\'qilmagan xabarlar',
       'Save' => 'Saqlash',
       'Cancel' => 'Bekor qilish',

@@ -5,86 +5,113 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ru\n"
-"X-Crowdin-File: /9.x/modules/online/locale/online.pot\n"
-"X-Crowdin-File-ID: 496\n"
+"X-Crowdin-File: /10.x/modules/johncms/online/locale/online.pot\n"
+"X-Crowdin-File-ID: 631\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:27\n"
 
-#: modules/online/src/Application/Controllers/GuestController.php:36
-#: modules/online/src/Application/FiltersBuilder.php:23
+#: modules/johncms/online/src/Application/Controllers/GuestController.php:28
+#: modules/johncms/online/src/Application/FiltersBuilder.php:25
+#: modules/johncms/online/templates/homepage/users.twig:9
 msgid "Guests"
 msgstr "Гости"
 
-#: modules/online/src/Application/Controllers/GuestController.php:38
-#: modules/online/src/Application/Controllers/GuestController.php:56
-#: modules/online/src/Application/Controllers/HistoryController.php:38
-#: modules/online/src/Application/Controllers/HistoryController.php:56
-#: modules/online/src/Application/Controllers/IndexController.php:38
-#: modules/online/src/Application/Controllers/IndexController.php:56
-#: modules/online/src/Application/Controllers/IpController.php:34
-#: modules/online/src/Application/Controllers/IpController.php:45
-#: modules/online/src/Application/Middlewares/OnlineAdminMiddleware.php:25
+#: modules/johncms/online/src/Application/Controllers/GuestController.php:30
+#: modules/johncms/online/src/Application/Controllers/GuestController.php:41
+#: modules/johncms/online/src/Application/Controllers/HistoryController.php:30
+#: modules/johncms/online/src/Application/Controllers/HistoryController.php:41
+#: modules/johncms/online/src/Application/Controllers/IndexController.php:30
+#: modules/johncms/online/src/Application/Controllers/IndexController.php:41
+#: modules/johncms/online/src/Application/Controllers/IpController.php:31
+#: modules/johncms/online/src/Application/Controllers/IpController.php:42
+#: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
+#: modules/johncms/online/templates/public/components/filters.twig:2
 msgid "Online"
 msgstr "Онлайн"
 
-#: modules/online/src/Application/Controllers/HistoryController.php:36
-#: modules/online/src/Application/FiltersBuilder.php:19
+#: modules/johncms/online/src/Application/Controllers/HistoryController.php:28
+#: modules/johncms/online/src/Application/FiltersBuilder.php:21
 msgid "History"
 msgstr "История"
 
-#: modules/online/src/Application/Controllers/IndexController.php:36
+#: modules/johncms/online/src/Application/Controllers/IndexController.php:28
+#: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Who is online?"
 msgstr "Кто на сайте?"
 
-#: modules/online/src/Application/Controllers/IpController.php:32
-#: modules/online/src/Application/FiltersBuilder.php:24
+#: modules/johncms/online/src/Application/Controllers/IpController.php:29
+#: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:36
+#: modules/johncms/online/src/Application/FiltersBuilder.php:26
 msgid "IP Activity"
 msgstr "Активность IP"
 
-#: modules/online/src/Application/FiltersBuilder.php:18
+#: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:35
+#: modules/johncms/online/templates/public/ip.twig:28
+#: modules/johncms/online/templates/public/layout.twig:31
+msgid "IP details"
+msgstr "Сведения об IP"
+
+#: modules/johncms/online/src/Application/FiltersBuilder.php:20
+#: modules/johncms/online/templates/homepage/users.twig:8
 msgid "Users"
 msgstr "Пользователи"
 
-#: modules/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
+#: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:29
 msgid "Access denied"
 msgstr "Доступ закрыт"
 
-#: modules/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:34
+#: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:36
 msgid "Guest"
 msgstr "Гость"
 
-#: modules/online/templates/ip.phtml:43
-#: modules/online/templates/users.phtml:30
-msgid "List is empty"
-msgstr "Список пуст"
-
-#: modules/online/templates/ip.phtml:50
-#: modules/online/templates/users.phtml:37
-msgid "Total"
-msgstr "Всего"
-
-
+#: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Full list"
 msgstr "Полный список"
 
+#: modules/johncms/online/templates/homepage/users.twig:22
 msgid "No members online"
 msgstr "Пользователей онлайн пока нет"
 
+#: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
 msgstr "Здесь появятся пользователи, которые сейчас просматривают сайт."
 
+#: modules/johncms/online/templates/public/components/ip-details.twig:15
+msgid "Copy IP"
+msgstr "Копировать IP"
+
+#: modules/johncms/online/templates/public/components/ip-details.twig:70
+msgid "Whois lookup is unavailable. Try again later."
+msgstr "Whois недоступен. Попробуйте позже."
+
+#: modules/johncms/online/templates/public/components/ip-details.twig:82
+msgid "User-Agents for this IP in the last 5 minutes"
+msgstr "User-Agent по этому IP за последние 5 минут"
+
+#: modules/johncms/online/templates/public/components/ip-details.twig:96
+msgid "No User-Agents recorded in the last 5 minutes."
+msgstr "За последние 5 минут User-Agent не зафиксированы."
+
+#: modules/johncms/online/templates/public/components/user-row.twig:3
 msgid "Last visit"
 msgstr "Последний визит"
 
+#: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
 msgstr "Переходов"
 
+#: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"
 msgstr "Активность %s с назад"
 
+#: modules/johncms/online/templates/public/ip.twig:10
+msgid "Page requests and distinct User-Agents over the last 5 minutes."
+msgstr "Запросы к страницам и разные UA за последние 5 минут."
+
+#: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
 msgstr[0] "%s запрос / 5 мин."
@@ -92,41 +119,40 @@ msgstr[1] "%s запроса / 5 мин."
 msgstr[2] "%s запросов / 5 мин."
 msgstr[3] "%s запросов / 5 мин."
 
-msgid "%s UA / 5 min"
-msgstr "%s UA / 5 мин."
-
+#: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
 msgstr "Разных UA в запросах за 5 мин: %s"
 
-msgid "Users who visited in the last two days and are no longer online."
-msgstr "Пользователи, которые заходили за последние двое суток и сейчас не онлайн."
+#: modules/johncms/online/templates/public/ip.twig:23
+msgid "%s UA / 5 min"
+msgstr "%s UA / 5 мин."
 
-msgid "Guest sessions active in the last 5 minutes."
-msgstr "Гостевые сессии, активные за последние 5 минут."
+#: modules/johncms/online/templates/public/ip.twig:36
+#: modules/johncms/online/templates/public/users.twig:28
+msgid "List is empty"
+msgstr "Список пуст"
 
-msgid "Registered users active in the last 5 minutes."
-msgstr "Зарегистрированные пользователи, активные за последние 5 минут."
+#: modules/johncms/online/templates/public/layout.twig:15
+msgid "Total"
+msgstr "Всего"
 
-msgid "Page requests and distinct User-Agents over the last 5 minutes."
-msgstr "Запросы к страницам и разные UA за последние 5 минут."
-
-msgid "IP details"
-msgstr "Сведения об IP"
-
+#: modules/johncms/online/templates/public/layout.twig:46
 msgid "Could not load IP details."
 msgstr "Не удалось загрузить сведения об IP."
 
+#: modules/johncms/online/templates/public/layout.twig:47
 msgid "Open IP details page"
 msgstr "Открыть страницу сведений об IP"
 
-msgid "User-Agents for this IP in the last 5 minutes"
-msgstr "User-Agent по этому IP за последние 5 минут"
+#: modules/johncms/online/templates/public/users.twig:11
+msgid "Users who visited in the last two days and are no longer online."
+msgstr "Пользователи, которые заходили за последние двое суток и сейчас не онлайн."
 
-msgid "Copy IP"
-msgstr "Копировать IP"
+#: modules/johncms/online/templates/public/users.twig:13
+msgid "Guest sessions active in the last 5 minutes."
+msgstr "Гостевые сессии, активные за последние 5 минут."
 
-msgid "No User-Agents recorded in the last 5 minutes."
-msgstr "За последние 5 минут User-Agent не зафиксированы."
+#: modules/johncms/online/templates/public/users.twig:15
+msgid "Registered users active in the last 5 minutes."
+msgstr "Зарегистрированные пользователи, активные за последние 5 минут."
 
-msgid "Whois lookup is unavailable. Try again later."
-msgstr "Whois недоступен. Попробуйте позже."

@@ -5,304 +5,313 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ar\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/help/locale/help.pot\n"
-"X-Crowdin-File-ID: 486\n"
+"X-Crowdin-File: /10.x/modules/johncms/help/locale/help.pot\n"
+"X-Crowdin-File-ID: 595\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-07-12 12:37\n"
+"PO-Revision-Date: 2026-12-13 13:40\n"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:43
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:49
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:60
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:42
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:46
 msgid "For administration"
 msgstr "الإدارة"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:45
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:44
 msgid "Access forbidden"
 msgstr "ممنوع الوصول"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:51
-#: modules/help/src/Application/Controllers/AvatarCatalogController.php:33
-#: modules/help/src/Application/Controllers/AvatarListController.php:50
-#: modules/help/src/Application/Controllers/ForumRulesController.php:33
-#: modules/help/src/Application/Controllers/HelpIndexController.php:35
-#: modules/help/src/Application/Controllers/MySmiliesController.php:53
-#: modules/help/src/Application/Controllers/SetAvatarController.php:61
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:37
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:53
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:52
+#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:31
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:50
+#: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:29
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:36
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:53
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:63
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:38
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:53
+#: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
 msgstr "معلومات، أسئلة وأجوبة"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:52
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:62
-#: modules/help/src/Application/Controllers/MySmiliesController.php:54
-#: modules/help/src/Application/Controllers/MySmiliesController.php:64
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:35
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:54
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:64
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:53
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:54
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:64
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:36
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:54
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:64
 msgid "Smiles"
 msgstr "ابتسامات"
 
-#: modules/help/src/Application/Controllers/AvatarCatalogController.php:31
-#: modules/help/src/Application/Controllers/AvatarListController.php:51
-#: modules/help/src/Application/Controllers/SetAvatarController.php:62
-#: modules/help/templates/index.phtml:30
+#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:29
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:51
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:60
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
 msgstr "الصورة الشخصية"
 
-#: modules/help/src/Application/Controllers/AvatarListController.php:40
-#: modules/help/src/Application/Controllers/SetAvatarController.php:51
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:43
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:38
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:41
 msgid "Wrong data"
-msgstr ""
+msgstr "بيانات خاطئة"
 
-#: modules/help/src/Application/Controllers/AvatarListController.php:42
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:45
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:40
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:43
 msgid "The directory does not exist"
-msgstr ""
+msgstr "هذا الدليل غير موجود"
 
-#: modules/help/src/Application/Controllers/AvatarListController.php:44
-#: modules/help/src/Application/Controllers/MySmiliesController.php:47
-#: modules/help/src/Application/Controllers/SetAvatarController.php:42
-#: modules/help/src/Application/Controllers/SetAvatarController.php:55
-#: modules/help/src/Application/Controllers/SetAvatarController.php:87
-#: modules/help/src/Application/Controllers/SetMySmiliesController.php:42
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:47
-#: modules/help/templates/avatar_list.phtml:65
-#: modules/help/templates/avatars.phtml:48
-#: modules/help/templates/forum_rules.phtml:60
-#: modules/help/templates/index.phtml:34
-#: modules/help/templates/my_smiles_list.phtml:81
-#: modules/help/templates/smiles.phtml:48
-#: modules/help/templates/smiles_list.phtml:88
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:42
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:39
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:55
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:89
+#: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:44
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:45
 msgid "Back"
 msgstr "الرجوع"
 
-#: modules/help/src/Application/Controllers/ForumRulesController.php:31
-#: modules/help/templates/index.phtml:29
+#: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:27
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:52
 msgid "Forum rules"
 msgstr "قواعد المنتدى"
 
-#: modules/help/src/Application/Controllers/MySmiliesController.php:43
-#: modules/help/src/Application/Controllers/SetAvatarController.php:38
-#: modules/help/src/Application/Controllers/SetMySmiliesController.php:38
-msgid "Access denied"
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:53
+#: modules/johncms/help/templates/public/forum-rules.twig:9
+msgid "What may and may not be posted on the forum"
 msgstr ""
 
-#: modules/help/src/Application/Controllers/MySmiliesController.php:45
-#: modules/help/src/Application/Controllers/SetAvatarController.php:40
-#: modules/help/src/Application/Controllers/SetMySmiliesController.php:40
-msgid "You are not logged in"
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:61
+msgid "Ready-made pictures for the photo of your profile"
 msgstr ""
 
-#: modules/help/src/Application/Controllers/MySmiliesController.php:51
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:52
-#: modules/help/templates/smiles_list.phtml:45
-msgid "My smilies"
-msgstr "ابتساماتي"
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:62
+#: modules/johncms/help/templates/public/avatar-list.twig:17
+#: modules/johncms/help/templates/public/catalog.twig:20
+#, php-format
+msgid "%s avatar"
+msgid_plural "%s avatars"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
-#: modules/help/src/Application/Controllers/SetAvatarController.php:53
-msgid "File does not exist"
-msgstr ""
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:59
-msgid "Set to Profile"
-msgstr "تعيين ملف تعريف"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:76
-msgid "Avatar has been successfully applied"
-msgstr "تم بنجاح إزالة الحظر"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:78
-msgid "Continue"
-msgstr "الاستمرار"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:85
-msgid "An error occurred"
-msgstr "حدث خطأ"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:94
-msgid "Are you sure you want to set yourself this avatar?"
-msgstr "هل ترغب فعلا في استعمال الصّورة الرمزيّة الافتراضية؟"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:97
-msgid "Save"
-msgstr "حفظ"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:92
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:85
-msgid "Animals"
-msgstr "الحيوانات"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:93
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:86
-msgid "Brawl, Weapons"
-msgstr "شجار، الأسلحة"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:94
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:87
-msgid "Emotions"
-msgstr "العواطف"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:95
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:88
-msgid "Flowers"
-msgstr "زهور"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:96
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:89
-msgid "Food, Alcohol"
-msgstr "الغذاء والكحول (لا ينصح به)"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:97
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:90
-msgid "Gestures"
-msgstr "الحركات"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:98
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:91
-msgid "Holidays"
-msgstr "الاجازات"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:99
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:92
-msgid "Love"
-msgstr "الحب"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:100
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:93
-msgid "Miscellaneous"
-msgstr "منوعات"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:101
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:94
-msgid "Music, Dancing"
-msgstr "الموسيقى والرقص"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:102
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:95
-msgid "Sports"
-msgstr "الرياضة"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:103
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:96
-msgid "Technology"
-msgstr "تكنولوجيا"
-
-#: modules/help/templates/avatar_list.phtml:33
-#: modules/help/templates/avatars.phtml:34
-#: modules/help/templates/my_smiles_list.phtml:33
-#: modules/help/templates/smiles.phtml:34
-#: modules/help/templates/smiles_list.phtml:33
-msgid "The list is empty"
-msgstr "القائمة فارغة"
-
-#: modules/help/templates/avatar_list.phtml:61
-#: modules/help/templates/my_smiles_list.phtml:77
-#: modules/help/templates/smiles_list.phtml:84
-msgid "Total:"
-msgstr "مجموع"
-
-#: modules/help/templates/confirm.phtml:40
-msgid "Cancel"
-msgstr "إلغاء الأمر"
-
-#: modules/help/templates/forum_rules.phtml:27
-msgid "FORBIDDEN"
-msgstr "ممنوع"
-
-#: modules/help/templates/forum_rules.phtml:29
-msgid "Advertising messages"
-msgstr "حذف المراسلات"
-
-#: modules/help/templates/forum_rules.phtml:30
-msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr "الرسائل التي تحتوي على الانتشار المباشر من العنصرية والقومية والدينية العداء"
-
-#: modules/help/templates/forum_rules.phtml:31
-msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr "أي الرسائل المسيئة فاحشة والمبتذلة، افتراء، والبغيضة، وتهديد وتوجها جنسياً أو غيرها من المواد التي قد تنتهك أي من القوانين المعمول بها"
-
-#: modules/help/templates/forum_rules.phtml:32
-msgid "The messages obviously offending someone, espcially forum users"
-msgstr "الرسائل الواضح الإساءة إلى شخص ما ، espcially المنتدى المستخدمين"
-
-#: modules/help/templates/forum_rules.phtml:33
-msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr "عمدا تشويه كتابة الأسماء المستعارة للمستخدمين الآخرين قصد إعطاء رسالة ظل الهجومية"
-
-#: modules/help/templates/forum_rules.phtml:34
-msgid "Publishing deleted by moderator messages repeatedly"
-msgstr "حذف من قبل مشرف رسائل مرارا وتكرارا النشر"
-
-#: modules/help/templates/forum_rules.phtml:35
-msgid "Post messages not related to the topic"
-msgstr "نشر الرسائل التي لا تتصل بالموضوع"
-
-#: modules/help/templates/forum_rules.phtml:36
-msgid "Continuing topics that have been closed by moderator"
-msgstr "استمرار المواضيع التي تم إغلاقها بواسطة مدير"
-
-#: modules/help/templates/forum_rules.phtml:39
-msgid "ABSOLUTELY FORBIDDEN"
-msgstr "ممنوع تماما"
-
-#: modules/help/templates/forum_rules.phtml:41
-msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr "الكتابة في المواضيع العامة عدم الرضا غير لائقة من المستخدمين الآخرين ومناقشة حول المشرفين العامل. استخدام الرسائل الخاصة لهذا الغرض"
-
-#: modules/help/templates/forum_rules.phtml:42
-msgid "Register the nicknames having offensive tone for other users"
-msgstr "تسجيل الأسماء المستعارة الغير لائقة لهجة هجومية للمستخدمين الآخرين"
-
-#: modules/help/templates/forum_rules.phtml:45
-msgid "UNACCEPTABLE"
-msgstr "غير مقبول"
-
-#: modules/help/templates/forum_rules.phtml:47
-msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr "واقتبس الرسائل الكاملة للمستخدم السابقة واقتبس رسائل الفعل تحتوي على عروض الأسعار الأخرى"
-
-#: modules/help/templates/forum_rules.phtml:48
-msgid "Post messages only contains external link"
-msgstr "رسائل البريد فقط يحتوي على ارتباط خارجي"
-
-#: modules/help/templates/forum_rules.phtml:49
-msgid "Post messages written in translite"
-msgstr "آخر رسائل مكتوبة في translite"
-
-#: modules/help/templates/forum_rules.phtml:50
-msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr "نشر الرسائل بلا هدف: تتكون من الابتسامات فقط أو الوظائف مثل \"موافق\"، \"ماذا؟\"، \"من هناك؟\"، إلخ."
-
-#: modules/help/templates/forum_rules.phtml:55
-msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr "اي رسالة نشرت على الرغم من التحذيرات أعلاه سيتم تعديلها أو حذفها."
-
-#: modules/help/templates/forum_rules.phtml:56
-msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr "تنطبق هذه القاعدة على جميع الأعضاء و المشرفين الإجراءات المتكررة سوف تجعلك تحصل على الحظر أو حتى تفقد حسابك."
-
-#: modules/help/templates/index.phtml:31
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:68
 msgid "Smilies"
 msgstr "الابتسامات"
 
-#: modules/help/templates/my_smiles_list.phtml:36
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:69
+msgid "Smilies for messages and your own set of favourites"
+msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:70
+#: modules/johncms/help/templates/public/catalog.twig:22
+#: modules/johncms/help/templates/public/smilies-list.twig:20
+#, php-format
+msgid "%s smiley"
+msgid_plural "%s smilies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
+#: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:40
+msgid "Access denied"
+msgstr "الوصول مرفوض"
+
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:43
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
+#: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
+msgid "You are not logged in"
+msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
+#: modules/johncms/help/templates/public/catalog.twig:38
+#: modules/johncms/help/templates/public/smilies-list.twig:39
+msgid "My smilies"
+msgstr "ابتساماتي"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:53
+msgid "File does not exist"
+msgstr "ملف غير موجود"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
+#: modules/johncms/help/templates/public/avatar-list.twig:35
+#: modules/johncms/help/templates/public/avatar-list.twig:36
+msgid "Set to Profile"
+msgstr "تعيين ملف تعريف"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
+msgid "Avatar has been successfully applied"
+msgstr "تم بنجاح إزالة الحظر"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
+msgid "Continue"
+msgstr "الاستمرار"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:87
+msgid "An error occurred"
+msgstr "حدث خطأ"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
+msgid "Are you sure you want to set yourself this avatar?"
+msgstr "هل ترغب فعلا في استعمال الصّورة الرمزيّة الافتراضية؟"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
+msgid "Save"
+msgstr "حفظ"
+
+#: modules/johncms/help/templates/public/avatar-list.twig:26
+#: modules/johncms/help/templates/public/catalog.twig:54
+#: modules/johncms/help/templates/public/smilies-list.twig:29
+msgid "The list is empty"
+msgstr "القائمة فارغة"
+
+#: modules/johncms/help/templates/public/avatar-list.twig:29
+msgid "Choose an avatar to put it on your profile"
+msgstr ""
+
+#: modules/johncms/help/templates/public/catalog.twig:18
+msgid "%s set"
+msgid_plural "%s sets"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/help/templates/public/components/list-footer.twig:11
+msgid "Total:"
+msgstr "مجموع"
+
+#: modules/johncms/help/templates/public/confirm.twig:25
+msgid "Cancel"
+msgstr "إلغاء الأمر"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:17
+msgid "FORBIDDEN"
+msgstr "ممنوع"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:19
+msgid "Advertising messages"
+msgstr "حذف المراسلات"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:20
+msgid "The messages containing direct propagation of racial, national and religious animosity"
+msgstr "الرسائل التي تحتوي على الانتشار المباشر من العنصرية والقومية والدينية العداء"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:21
+msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
+msgstr "أي الرسائل المسيئة فاحشة والمبتذلة، افتراء، والبغيضة، وتهديد وتوجها جنسياً أو غيرها من المواد التي قد تنتهك أي من القوانين المعمول بها"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:22
+msgid "The messages obviously offending someone, espcially forum users"
+msgstr "الرسائل الواضح الإساءة إلى شخص ما ، espcially المنتدى المستخدمين"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:23
+msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
+msgstr "عمدا تشويه كتابة الأسماء المستعارة للمستخدمين الآخرين قصد إعطاء رسالة ظل الهجومية"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:24
+msgid "Publishing deleted by moderator messages repeatedly"
+msgstr "حذف من قبل مشرف رسائل مرارا وتكرارا النشر"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:25
+msgid "Post messages not related to the topic"
+msgstr "نشر الرسائل التي لا تتصل بالموضوع"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:26
+msgid "Continuing topics that have been closed by moderator"
+msgstr "استمرار المواضيع التي تم إغلاقها بواسطة مدير"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:32
+msgid "ABSOLUTELY FORBIDDEN"
+msgstr "ممنوع تماما"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:34
+msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
+msgstr "الكتابة في المواضيع العامة عدم الرضا غير لائقة من المستخدمين الآخرين ومناقشة حول المشرفين العامل. استخدام الرسائل الخاصة لهذا الغرض"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:35
+msgid "Register the nicknames having offensive tone for other users"
+msgstr "تسجيل الأسماء المستعارة الغير لائقة لهجة هجومية للمستخدمين الآخرين"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:41
+msgid "UNACCEPTABLE"
+msgstr "غير مقبول"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:43
+msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
+msgstr "واقتبس الرسائل الكاملة للمستخدم السابقة واقتبس رسائل الفعل تحتوي على عروض الأسعار الأخرى"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:44
+msgid "Post messages only contains external link"
+msgstr "رسائل البريد فقط يحتوي على ارتباط خارجي"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:45
+msgid "Post messages written in translite"
+msgstr "آخر رسائل مكتوبة في translite"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:46
+msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
+msgstr "نشر الرسائل بلا هدف: تتكون من الابتسامات فقط أو الوظائف مثل \"موافق\"، \"ماذا؟\"، \"من هناك؟\"، إلخ."
+
+#: modules/johncms/help/templates/public/forum-rules.twig:73
+msgid "Message posted despite the above warnings will be changed or deleted."
+msgstr "اي رسالة نشرت على الرغم من التحذيرات أعلاه سيتم تعديلها أو حذفها."
+
+#: modules/johncms/help/templates/public/forum-rules.twig:74
+msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
+msgstr "تنطبق هذه القاعدة على جميع الأعضاء و المشرفين الإجراءات المتكررة سوف تجعلك تحصل على الحظر أو حتى تفقد حسابك."
+
+#: modules/johncms/help/templates/public/index.twig:11
+msgid "The rules of the site and the pictures for your profile and messages"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:14
+msgid "The smilies you keep at hand in the editor"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:22
+msgid "Your set is empty"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:23
+msgid "Pick smilies in the catalogue to keep them here"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:27
+#: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
 msgstr "إضافة الابتسامات"
 
-#: modules/help/templates/my_smiles_list.phtml:55
-#: modules/help/templates/smiles_list.phtml:62
-msgid "or"
-msgstr "او"
+#: modules/johncms/help/templates/public/my-smilies-list.twig:34
+msgid "Tick the smilies to take them out of your set"
+msgstr ""
 
-#: modules/help/templates/my_smiles_list.phtml:64
-msgid "Delete"
-msgstr "حذف"
+#: modules/johncms/help/templates/public/my-smilies-list.twig:60
+msgid "Remove from my smilies"
+msgstr ""
 
-#: modules/help/templates/smiles_list.phtml:71
-msgid "Add"
-msgstr "اضف"
+#: modules/johncms/help/templates/public/smilies-list.twig:37
+msgid "Tick the smilies to add them to your set"
+msgstr ""
+
+#: modules/johncms/help/templates/public/smilies-list.twig:57
+msgid "In your set"
+msgstr ""
+
+#: modules/johncms/help/templates/public/smilies-list.twig:66
+msgid "Add to my smilies"
+msgstr ""
 

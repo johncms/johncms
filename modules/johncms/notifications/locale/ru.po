@@ -5,84 +5,105 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ru\n"
-"X-Crowdin-File: /9.x/modules/notifications/locale/notifications.pot\n"
-"X-Crowdin-File-ID: 502\n"
+"X-Crowdin-File: /10.x/modules/johncms/notifications/locale/notifications.pot\n"
+"X-Crowdin-File-ID: 625\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:27\n"
 
-#: modules/notifications/src/Application/Controllers/ClearController.php:22
+#: modules/johncms/notifications/src/Application/Controllers/ClearController.php:32
 msgid "Notifications are cleared!"
 msgstr "Уведомления очищены!"
 
-#: modules/notifications/src/Application/Controllers/IndexController.php:30
-#: modules/notifications/src/Application/Controllers/IndexController.php:41
-#: modules/notifications/src/Application/Controllers/IndexController.php:44
-#: modules/notifications/src/Application/Controllers/SettingsController.php:31
+#: modules/johncms/notifications/src/Application/Controllers/IndexController.php:43
+#: modules/johncms/notifications/src/Application/Controllers/IndexController.php:54
+#: modules/johncms/notifications/src/Application/Controllers/IndexController.php:62
+#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:31
+#: modules/johncms/notifications/templates/admin/offcanvas.twig:12
+#: modules/johncms/notifications/templates/public/panel.twig:12
 msgid "Notifications"
 msgstr "Уведомления"
 
-#: modules/notifications/src/Application/Controllers/SettingsController.php:29
-#: modules/notifications/templates/index.phtml:72
-msgid "Settings"
-msgstr "Настройки"
-
-#: modules/notifications/src/Application/Controllers/SettingsController.php:37
-msgid "Settings saved!"
-msgstr "Настройки сохранены!"
-
-#: modules/notifications/templates/index.phtml:20
-msgid "All notifications have already been read"
-msgstr "Все уведомления уже прочитаны"
-
-#: modules/notifications/templates/index.phtml:60
-msgid "Total"
-msgstr "Всего"
-
-#: modules/notifications/templates/index.phtml:67
-msgid "Clear notifications"
-msgstr "Очистить уведомления"
-
-#: modules/notifications/templates/settings.phtml:31
-msgid "Display the number of unread messages in the forum"
-msgstr "Показывать количество непрочитанных сообщений на форуме"
-
-#: modules/notifications/templates/settings.phtml:35
-msgid "Save"
-msgstr "Сохранить"
-
-#: modules/notifications/templates/settings.phtml:36
-msgid "Cancel"
-msgstr "Отмена"
-
-msgid "No personal notifications."
-msgstr "Личных уведомлений нет."
-
-msgid "Clear all personal notifications? They cannot be restored."
-msgstr "Удалить все личные уведомления? Восстановить их будет нельзя."
-
-msgid "Could not clear notifications. Please try again."
-msgstr "Не удалось очистить уведомления. Попробуйте ещё раз."
-
-msgid "Clear all"
-msgstr "Очистить все"
-
-msgid "Needs attention"
-msgstr "Требуют внимания"
-
-msgid "Personal notifications"
-msgstr "Личные уведомления"
-
-msgid "New events will appear here."
-msgstr "Здесь появятся новые события."
-
+#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:29
+#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:53
+#: modules/johncms/notifications/templates/admin/offcanvas.twig:14
+#: modules/johncms/notifications/templates/public/panel.twig:14
 msgid "Notification settings"
 msgstr "Настройки уведомлений"
 
+#: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:79
+msgid "Settings saved!"
+msgstr "Настройки сохранены!"
+
+#: modules/johncms/notifications/templates/admin/actions.twig:10
+#: modules/johncms/notifications/templates/public/actions.twig:12
+msgid "Clear notifications"
+msgstr "Очистить уведомления"
+
+#: modules/johncms/notifications/templates/admin/actions.twig:16
+#: modules/johncms/notifications/templates/public/actions.twig:7
+msgid "Clear all personal notifications? They cannot be restored."
+msgstr "Удалить все личные уведомления? Восстановить их будет нельзя."
+
+#: modules/johncms/notifications/templates/admin/actions.twig:18
+#: modules/johncms/notifications/templates/public/actions.twig:14
+msgid "Could not clear notifications. Please try again."
+msgstr "Не удалось очистить уведомления. Попробуйте ещё раз."
+
+#: modules/johncms/notifications/templates/admin/actions.twig:24
+#: modules/johncms/notifications/templates/public/actions.twig:8
+msgid "Clear all"
+msgstr "Очистить все"
+
+#: modules/johncms/notifications/templates/admin/content.twig:17
+#: modules/johncms/notifications/templates/admin/content.twig:18
+#: modules/johncms/notifications/templates/public/content.twig:18
+msgid "Needs attention"
+msgstr "Требуют внимания"
+
+#: modules/johncms/notifications/templates/admin/content.twig:35
+#: modules/johncms/notifications/templates/admin/content.twig:37
+#: modules/johncms/notifications/templates/public/content.twig:37
+msgid "Personal notifications"
+msgstr "Личные уведомления"
+
+#: modules/johncms/notifications/templates/admin/content.twig:43
+#: modules/johncms/notifications/templates/public/content.twig:43
+msgid "No personal notifications."
+msgstr "Личных уведомлений нет."
+
+#: modules/johncms/notifications/templates/admin/content.twig:44
+#: modules/johncms/notifications/templates/public/content.twig:44
+msgid "New events will appear here."
+msgstr "Здесь появятся новые события."
+
+#: modules/johncms/notifications/templates/admin/content.twig:56
+#: modules/johncms/notifications/templates/public/content.twig:57
 msgid "New"
 msgstr "Новое"
 
+#: modules/johncms/notifications/templates/admin/index.twig:15
+#: modules/johncms/notifications/templates/public/index.twig:18
+msgid "Settings"
+msgstr "Настройки"
+
+#: modules/johncms/notifications/templates/admin/settings.twig:22
+#: modules/johncms/notifications/templates/public/settings.twig:24
+msgid "Display the number of unread messages in the forum"
+msgstr "Показывать количество непрочитанных сообщений на форуме"
+
+#: modules/johncms/notifications/templates/admin/settings.twig:28
+#: modules/johncms/notifications/templates/public/settings.twig:30
 msgid "Tell me when members react to my posts"
 msgstr "Сообщать, когда на мои посты реагируют"
+
+#: modules/johncms/notifications/templates/public/settings.twig:34
+msgid "Save"
+msgstr "Сохранить"
+
+#: modules/johncms/notifications/templates/public/settings.twig:35
+msgid "Cancel"
+msgstr "Отмена"
+

@@ -5,444 +5,2130 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: de\n"
-"X-Crowdin-File: /9.x/modules/collections/locale/collections.pot\n"
-"X-Crowdin-File-ID: 511\n"
+"X-Crowdin-File: /10.x/modules/johncms/collections/locale/collections.pot\n"
+"X-Crowdin-File-ID: 553\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:40\n"
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:48
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:360
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:363
-#: modules/collections/templates/admin/index.phtml:44
-#: modules/collections/templates/admin/items/form.phtml:100
-msgid "Fields"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
+msgid "Publish now"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:111
-msgid "A field with this code already exists"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
+msgid "Hide items"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:114
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:138
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:153
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:107
-msgid "Changes saved"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
+msgid "Move items"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:114
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:138
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:153
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:107
-msgid "Created successfully"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
+#: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:34
+#: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:41
+msgid "Delete items"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:131
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:155
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:170
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:118
-#: modules/collections/templates/admin/delete_confirm.phtml:21
-#: modules/collections/templates/admin/fields/index.phtml:44
-#: modules/collections/templates/admin/index.phtml:49
-#: modules/collections/templates/admin/items/index.phtml:47
-#: modules/collections/templates/admin/sections/index.phtml:60
-msgid "Delete"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:50
+msgid "Publish the items"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
-msgid "Are you sure you want to delete the field?"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:51
+msgid "Hide the items"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:151
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:175
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:194
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:135
-msgid "Deleted successfully"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:52
+msgid "Move the items"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:196
-msgid "Edit field"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:53
+msgid "Delete the items"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:196
-#: modules/collections/templates/admin/fields/index.phtml:22
-msgid "New field"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:67
+msgid "The selection changed after confirmation. Nothing was changed. Open a new confirmation."
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:279
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:374
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:348
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:254
-msgid "The required fields are not filled"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:70
+#: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:55
+msgid "Relations or field defaults prevent deletion. Remove the references or change their deletion policy first."
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:283
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:378
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:352
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:258
-msgid "The code may contain only lowercase latin letters, digits, hyphen and underscore"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:121
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:52
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:87
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:73
+msgid "Choose a section of this collection."
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:287
-msgid "Unknown field type"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:129
+msgid "Every selected item must still belong to this collection. Nothing was changed."
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:309
-msgid "String"
+#: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:150
+msgid "Choose an available bulk action and between 1 and 100 distinct records."
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:310
-msgid "Text"
+#: modules/johncms/collections/src/Application/Api/CollectionItemRelationsApi.php:37
+#: modules/johncms/collections/src/Application/UseCases/DeleteCollectionItemUseCase.php:44
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:78
+msgid "The item does not belong to this collection or no longer exists."
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:311
-msgid "HTML"
+#: modules/johncms/collections/src/Application/Api/CollectionsApi.php:96
+msgid "The item is missing or not published."
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:312
-msgid "Integer"
+#: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:22
+msgid "Collection declarations"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:313
-msgid "Number (fractional)"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:314
-msgid "Boolean"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:315
-msgid "Date"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:316
-msgid "Date and time"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:317
-msgid "File"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:318
-msgid "Select"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:319
-msgid "Relation"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:330
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:348
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:351
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:461
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:479
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:482
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:394
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:412
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:415
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:55
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:119
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:164
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:278
+#: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:22
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:104
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:618
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:636
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:666
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:685
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:414
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:433
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:69
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:175
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:258
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:308
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:522
+#: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:38
+#: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:46
 msgid "Collections"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:353
-#: modules/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:365
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:385
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:484
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:496
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:417
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:429
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:79
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:88
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:115
-msgid "Wrong data"
+#: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:34
+msgid "Collection declarations match the database."
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:69
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:472
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:491
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:494
-#: modules/collections/templates/admin/index.phtml:43
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:37
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:104
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:189
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:106
+msgid "The form was truncated. Nothing was saved. Reduce the number of values or ask the administrator to raise the form input limit."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:62
+#, php-format
+msgid "Processed records: %d."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:73
+msgid "Every selected record is kept by relations or field defaults."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:81
+msgid "The destination contains conflicting record codes. Nothing was changed. Resolve the duplicates before moving."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:83
+msgid "The selection changed during processing. Nothing was changed. Open a new confirmation."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:106
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:694
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:695
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:160
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:204
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:70
+#: modules/johncms/collections/templates/admin/collections.twig:43
+#: modules/johncms/collections/templates/admin/sections.twig:40
 msgid "Items"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:134
-msgid "An item with this code already exists"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:118
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:122
+#: modules/johncms/collections/templates/admin/items-results.twig:36
+msgid "Bulk actions"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:160
-msgid "Are you sure you want to delete the item?"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:57
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:645
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:646
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:162
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:209
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:55
+#: modules/johncms/collections/templates/admin/collections.twig:45
+msgid "Fields"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:218
-msgid "Edit item"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:133
+msgid "A field with this code already exists"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:218
-#: modules/collections/templates/admin/items/index.phtml:23
-msgid "New item"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:217
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:131
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:127
+msgid "Changes saved"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:67
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:405
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:424
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:427
-#: modules/collections/templates/admin/index.phtml:46
-msgid "Sections"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:217
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:131
+msgid "Created successfully"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:150
-msgid "A section with this code already exists"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:143
+#: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:35
+#: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:62
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:40
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:72
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:58
+msgid "Collection not found."
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:175
-msgid "Are you sure you want to delete the section?"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:177
+#: modules/johncms/collections/src/Application/UseCases/DeleteCollectionFieldUseCase.php:40
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:53
+msgid "This field is managed by its module. Change the declaration or use its trusted update hook."
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:176
-msgid "Nested sections will be deleted too."
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:180
+msgid "Delete field"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:264
-msgid "Edit section"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:181
+msgid "Are you sure you want to delete the field?"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:264
-#: modules/collections/templates/admin/sections/index.phtml:32
-msgid "New section"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:211
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:281
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:212
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:192
+msgid "Deleted successfully"
 msgstr ""
 
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:102
-msgid "A collection with this code already exists"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:104
-msgid "This code is reserved and cannot be used"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:124
-msgid "Are you sure you want to delete the collection?"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:163
-msgid "Edit collection"
-msgstr ""
-
-#: modules/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:163
-#: modules/collections/templates/admin/index.phtml:20
-msgid "New collection"
-msgstr ""
-
-#: modules/collections/src/Install/Installer.php:40
-msgid "Blog"
-msgstr ""
-
-#: modules/collections/src/Install/Installer.php:41
-msgid "Demo blog collection."
-msgstr ""
-
-#: modules/collections/src/Install/Installer.php:53
-msgid "Author"
-msgstr ""
-
-#: modules/collections/src/Install/Installer.php:66
-msgid "Rating"
-msgstr ""
-
-#: modules/collections/src/Install/Installer.php:76
-msgid "Technology"
-msgstr ""
-
-#: modules/collections/src/Install/Installer.php:89
-msgid "Hello, world!"
-msgstr ""
-
-#: modules/collections/src/Install/Installer.php:99
-msgid "<p>The first item of the demo collection.</p>"
-msgstr ""
-
-#: modules/collections/src/Install/Installer.php:100
-msgid "<p>The first item of the demo collection. Edit it in the admin panel.</p>"
-msgstr ""
-
-#: modules/collections/src/Install/Installer.php:112
-msgid "John"
-msgstr ""
-
-#: modules/collections/templates/admin/delete_confirm.phtml:22
-#: modules/collections/templates/admin/fields/form.phtml:68
-#: modules/collections/templates/admin/form.phtml:73
-#: modules/collections/templates/admin/items/form.phtml:135
-#: modules/collections/templates/admin/sections/form.phtml:61
-msgid "Cancel"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/form.phtml:32
-#: modules/collections/templates/admin/form.phtml:30
-#: modules/collections/templates/admin/items/form.phtml:34
-#: modules/collections/templates/admin/sections/form.phtml:34
-msgid "Name"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/form.phtml:37
-#: modules/collections/templates/admin/form.phtml:35
-#: modules/collections/templates/admin/items/form.phtml:39
-#: modules/collections/templates/admin/sections/form.phtml:39
-msgid "Code"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/form.phtml:39
-#: modules/collections/templates/admin/sections/form.phtml:41
-msgid "Machine code: lowercase latin letters, digits, hyphen and underscore"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/form.phtml:43
-msgid "Type"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/form.phtml:52
-#: modules/collections/templates/admin/form.phtml:46
-#: modules/collections/templates/admin/items/form.phtml:57
-#: modules/collections/templates/admin/sections/form.phtml:50
-msgid "Sorting"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/form.phtml:58
-#: modules/collections/templates/admin/fields/index.phtml:39
-msgid "Required"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/form.phtml:63
-msgid "Allow multiple values"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/form.phtml:67
-#: modules/collections/templates/admin/form.phtml:72
-#: modules/collections/templates/admin/items/form.phtml:134
-#: modules/collections/templates/admin/sections/form.phtml:60
-msgid "Save"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/index.phtml:19
-#: modules/collections/templates/admin/items/index.phtml:20
-#: modules/collections/templates/admin/sections/index.phtml:22
-msgid "Collection"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/index.phtml:26
-#: modules/collections/templates/admin/index.phtml:24
-#: modules/collections/templates/admin/items/index.phtml:27
-#: modules/collections/templates/admin/sections/index.phtml:36
-#: modules/collections/templates/public/listing.phtml:22
-msgid "The list is empty"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/index.phtml:40
-msgid "Multiple"
-msgstr ""
-
-#: modules/collections/templates/admin/fields/index.phtml:43
-#: modules/collections/templates/admin/index.phtml:48
-#: modules/collections/templates/admin/items/index.phtml:46
-#: modules/collections/templates/admin/sections/index.phtml:59
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:245
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:257
 msgid "Edit"
 msgstr ""
 
-#: modules/collections/templates/admin/fields/index.phtml:51
-#: modules/collections/templates/admin/index.phtml:63
-#: modules/collections/templates/admin/items/index.phtml:56
-#: modules/collections/templates/admin/sections/index.phtml:69
-msgid "Back"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:246
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:261
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:214
+#: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:92
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:81
+#: modules/johncms/collections/templates/admin/items.twig:69
+msgid "Delete"
 msgstr ""
 
-#: modules/collections/templates/admin/form.phtml:37
-msgid "Machine code for the URL and API: lowercase latin letters, digits, hyphen and underscore"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:265
+msgid "Edit field"
 msgstr ""
 
-#: modules/collections/templates/admin/form.phtml:41
-#: modules/collections/templates/admin/sections/form.phtml:45
-msgid "Description"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:265
+#: modules/johncms/collections/templates/admin/fields.twig:16
+#: modules/johncms/collections/templates/admin/fields.twig:31
+msgid "New field"
 msgstr ""
 
-#: modules/collections/templates/admin/form.phtml:51
-msgid "Items per page"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:445
+msgid "Images"
 msgstr ""
 
-#: modules/collections/templates/admin/form.phtml:57
-msgid "Use sections"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:446
+msgid "Documents"
 msgstr ""
 
-#: modules/collections/templates/admin/form.phtml:62
-#: modules/collections/templates/admin/items/form.phtml:95
-#: modules/collections/templates/admin/sections/form.phtml:56
-msgid "Active"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:447
+msgid "Spreadsheets"
 msgstr ""
 
-#: modules/collections/templates/admin/form.phtml:67
-msgid "Public (accessible by URL)"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:448
+msgid "Presentations"
 msgstr ""
 
-#: modules/collections/templates/admin/form.phtml:68
-msgid "A private collection has no public page and is available only through the API"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:449
+msgid "Archives"
 msgstr ""
 
-#: modules/collections/templates/admin/index.phtml:36
-#: modules/collections/templates/admin/items/index.phtml:39
-#: modules/collections/templates/admin/sections/index.phtml:51
-msgid "On"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:450
+msgid "Audio"
 msgstr ""
 
-#: modules/collections/templates/admin/index.phtml:38
-#: modules/collections/templates/admin/items/index.phtml:41
-#: modules/collections/templates/admin/sections/index.phtml:53
-msgid "Off"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:451
+msgid "Video"
 msgstr ""
 
-#: modules/collections/templates/admin/index.phtml:58
-msgid "Total:"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:483
+msgid "Choose a valid initial date value."
 msgstr ""
 
-#: modules/collections/templates/admin/items/form.phtml:41
-msgid "Machine code: lowercase latin letters, digits, hyphen and underscore. Leave empty to generate it from the name automatically"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:550
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:498
+msgid "The required fields are not filled"
 msgstr ""
 
-#: modules/collections/templates/admin/items/form.phtml:46
-msgid "Section"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:555
+msgid "The code may contain only lowercase latin letters, digits, hyphen and underscore"
 msgstr ""
 
-#: modules/collections/templates/admin/items/form.phtml:48
-msgid "— none —"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:559
+msgid "Unknown field type"
 msgstr ""
 
-#: modules/collections/templates/admin/items/form.phtml:62
-msgid "Active from"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:583
+msgid "Page title"
 msgstr ""
 
-#: modules/collections/templates/admin/items/form.phtml:67
-msgid "Active to"
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:584
+#: modules/johncms/collections/templates/admin/section-form.twig:51
+msgid "Meta description"
 msgstr ""
 
-#: modules/collections/templates/admin/items/form.phtml:73
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:585
+#: modules/johncms/collections/templates/admin/section-form.twig:51
+msgid "Meta keywords"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:586
+msgid "Tags"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:597
+msgid "String"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:598
+msgid "Text"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:599
+msgid "HTML"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:600
+msgid "Integer"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:601
+msgid "Number (fractional)"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:602
+msgid "Boolean"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:603
+msgid "Date"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:604
+msgid "Date and time"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:605
+msgid "File"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:606
+msgid "Select"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:607
+msgid "Relation"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:638
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:648
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:687
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:697
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:435
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:445
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:92
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:146
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:152
+msgid "Wrong data"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:211
+msgid "The data changed during saving. Please try again."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:213
+msgid "An item with this code already exists"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:244
+msgid "Are you sure you want to delete the item?"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:279
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:210
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:190
+#: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:61
+#: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:43
+msgid "The contents changed during deletion. Check the counts and try again."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:60
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:442
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:443
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:161
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:207
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:54
+#: modules/johncms/collections/templates/admin/collections.twig:44
+msgid "Sections"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:126
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:94
+msgid "Use a JSON object of at most 1 MiB for section metadata."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:128
+msgid "A section with this code already exists"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:160
+msgid "Delete section"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:161
+msgid "Are you sure you want to delete the section?"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:162
+msgid "Nested sections will be deleted too."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:165
+msgid "Subsections"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:166
+msgid "Items in the subtree"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:202
+msgid "Choose whether to delete or move the items."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:258
+msgid "Items of the section"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:259
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:71
+msgid "New item"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:260
+msgid "New subsection"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
+msgid "Edit section"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
+#: modules/johncms/collections/templates/admin/sections.twig:16
+#: modules/johncms/collections/templates/admin/sections.twig:31
+msgid "New section"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:121
+msgid "A collection with this code already exists"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:123
+msgid "This code is reserved and cannot be used"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:132
+msgid "The collection is created. Add the fields its items carry."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:154
+#: modules/johncms/collections/templates/admin/collection/settings.twig:22
+#: modules/johncms/collections/templates/admin/collection/settings.twig:27
+msgid "Delete collection"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:157
+#: modules/johncms/collections/templates/admin/collection/settings.twig:23
+msgid "The collection is deleted with all its items, sections and fields. This cannot be undone."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:210
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:312
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:56
+msgid "Settings"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:212
+#: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:82
+#: modules/johncms/collections/templates/admin/collection/layout.twig:17
+msgid "Open on the site"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:257
+#: modules/johncms/collections/templates/admin/collections.twig:17
+#: modules/johncms/collections/templates/admin/collections.twig:34
+msgid "New collection"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:502
+#: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:37
+msgid "Use letters, digits, dot, plus, hyphen or underscore in the code."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionChangeDispatcher.php:31
+msgid "Enable the owning module before deleting its content."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:140
+#, php-format
+msgid "Collection %s is missing. Run system:update; rename any custom collection using code %s."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:148
+#, php-format
+msgid "Collection %s differs from its declaration. Run system:update."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:154
+#, php-format
+msgid "Field %s in %s is missing. Run system:update and resolve any conflicting field role."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:156
+#, php-format
+msgid "Field %s in %s belongs to the administrator. Rename this custom field before updating."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:158
+#, php-format
+msgid "Field %s in %s needs type or multiplicity conversion in the owner update hook."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:160
+#, php-format
+msgid "Field %s in %s needs option migration in the owner update hook."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:162
+#, php-format
+msgid "Field %s in %s differs from its declaration. Run system:update."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:39
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:64
+msgid "The section does not belong to this collection or no longer exists."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:47
+msgid "Sections are referenced by another collection. Fix these links before deleting."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:78
+#: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:52
+msgid "The contents changed after confirmation was opened. Check the new counts and confirm again."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldFormChoices.php:42
+msgid "Use a search term of at most 255 characters."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldFormChoices.php:49
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:99
+msgid "Choose an existing target collection."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:25
+msgid "Field settings must be a JSON object of at most 65535 bytes."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:28
+msgid "Use a hint of at most 2000 characters."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:36
+msgid "Use valid integer limits for field length and number of values."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:48
+msgid "Numeric limits must be finite numbers on a numeric field."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:53
+msgid "The minimum limit must not exceed the maximum."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:60
+msgid "Choose a file size limit from 1 byte to 1 GiB and at least one supported content type."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:64
+msgid "Choose supported file content types."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:69
+msgid "Choose a target collection for this relation field."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:72
+msgid "Use restrict or clear for relation deletion. Required relations must use restrict."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:82
+msgid "Use the current date preset only on date fields without a fixed default."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:88
+msgid "A file field has no default value."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:92
+msgid "Use a string default for one value or a list of strings for multiple values."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:96
+#: modules/johncms/collections/templates/admin/field-form.twig:180
+msgid "The default exceeds the configured number of values."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:100
+msgid "The default does not meet this field type and its limits."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:108
+#: modules/johncms/collections/templates/admin/components/option-settings.twig:2
+msgid "Use a list of at most 500 options with code, label and availability."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:117
+msgid "Each option needs a stable code, a label of at most 255 characters and boolean availability."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:121
+msgid "Option codes must be unique regardless of letter case."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:47
+msgid "Choose a file that was uploaded successfully."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:54
+msgid "This file content type is not supported."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:66
+msgid "The field changed during upload. Reopen the form and try again."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:85
+msgid "Choose a registered file field of this collection."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:29
+msgid "Enter a valid value for this field type."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:35
+msgid "The value does not meet the configured length limits."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:41
+msgid "The value is outside the configured numeric range."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:50
+#: modules/johncms/collections/templates/admin/field-form.twig:180
+msgid "Choose an available option for this field."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:137
+msgid "The file exceeds this field size limit or its content type is not allowed."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:147
+#: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:150
+msgid "The registered file is unavailable. Restore it or upload another file."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFileValues.php:129
+msgid "Choose a registered file of this collection or upload it in your current form."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:19
+#: modules/johncms/collections/templates/admin/collection/form.twig:33
+#: modules/johncms/collections/templates/admin/collection/form.twig:37
+#: modules/johncms/collections/templates/admin/field-form.twig:46
+#: modules/johncms/collections/templates/admin/field-form.twig:50
+#: modules/johncms/collections/templates/admin/item-form.twig:51
+#: modules/johncms/collections/templates/admin/section-form.twig:37
+msgid "Code"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:19
+#: modules/johncms/collections/templates/admin/item-form.twig:59
 msgid "Preview text"
 msgstr ""
 
-#: modules/collections/templates/admin/items/form.phtml:84
+#: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:20
+#: modules/johncms/collections/templates/admin/item-form.twig:64
 msgid "Detail text"
 msgstr ""
 
-#: modules/collections/templates/admin/items/form.phtml:107
+#: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:20
+#: modules/johncms/collections/templates/admin/item-form.twig:103
+msgid "Publication"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:21
+#: modules/johncms/collections/templates/admin/item-form.twig:127
+#: modules/johncms/collections/templates/admin/section-form.twig:68
+msgid "Place"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:100
+msgid "Fields of the collection"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:108
+msgid "Choose valid field groups, numeric ordering and available blocks. The name is always visible."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:139
+#: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:144
+msgid "A registered file no longer exists."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:273
+msgid "The upload context is missing, expired or belongs to another editor. Reopen the form."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:42
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:77
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:80
+msgid "Enter an integer between -2147483648 and 2147483647."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:45
+msgid "The preview text must not exceed 65535 bytes."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:51
+msgid "Enter a valid date and time."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:55
+msgid "The end date must not precede the start date."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:60
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:96
+msgid "Unknown collection field."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:71
+#: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:80
+msgid "Submit a single value or a list as defined by the field."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:106
+#: modules/johncms/collections/templates/admin/components/item-field.twig:5
+#: modules/johncms/collections/templates/admin/components/item-field.twig:11
+#: modules/johncms/collections/templates/admin/components/repeated-values.twig:3
+msgid "The field has too many values."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:109
+#, php-format
+msgid "Fill in the field \"%s\""
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:17
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:118
+msgid "Created by"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:18
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:36
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:147
+msgid "Created"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:19
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:36
+msgid "Updated"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:20
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:37
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:167
+msgid "Views"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:21
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:272
+#: modules/johncms/collections/templates/admin/item-form.twig:131
+#: modules/johncms/collections/templates/admin/section-form.twig:27
+#: modules/johncms/collections/templates/admin/sections.twig:39
+msgid "Section"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
+msgid "Author ID"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
+msgid "Creation date"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:168
+msgid "Minimum views"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:35
+#: modules/johncms/collections/templates/admin/collection/form.twig:100
+#: modules/johncms/collections/templates/admin/item-form.twig:127
+msgid "Order"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:35
+#: modules/johncms/collections/templates/admin/collection/form.twig:28
+#: modules/johncms/collections/templates/admin/field-form.twig:40
+#: modules/johncms/collections/templates/admin/item-form.twig:44
+#: modules/johncms/collections/templates/admin/section-form.twig:32
+msgid "Name"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:37
+#: modules/johncms/collections/templates/admin/item-form.twig:111
+msgid "Active from"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:83
+msgid "Choose available list columns, filters and a valid sort direction."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:74
+msgid "Module settings"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:70
+#: modules/johncms/collections/templates/admin/components/items-table.twig:27
+msgid "Item"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:72
+msgid "Edit item"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:72
+msgid "Delete item"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:104
+msgid "Record name (singular)"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:104
+msgid "Record list title"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:105
+msgid "New record page title"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:105
+msgid "Create action label"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:106
+msgid "Edit action label"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:106
+msgid "Delete action label"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:112
+msgid "Use known workspace labels with nonempty text of at most 120 characters."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:33
+#: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:40
+msgid "Create items"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:33
+#: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:40
+msgid "Edit items"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:34
+#: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:41
+msgid "Publish items"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:35
+#: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:42
+msgid "Manage sections"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:45
+msgid "Manage the collections"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:65
+msgid "Search"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:90
+msgid "Published"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:91
+#: modules/johncms/collections/templates/admin/sections.twig:72
+msgid "Hidden"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:92
+msgid "Scheduled"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:93
+msgid "Expired"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:113
+msgid "Anyone"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:130
+#: modules/johncms/collections/templates/admin/field-form.twig:189
+msgid "Today"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:131
+msgid "Last 7 days"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:132
+msgid "Last 30 days"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:133
+msgid "This year"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:136
+msgid "Any date"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:148
+msgid "Created from"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:149
+msgid "Created to"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:162
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:281
+msgid "Any"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:164
+#, php-format
+msgid "From %s"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:185
+msgid "Apply"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:192
+#, php-format
+msgid "%1$s – %2$s"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:193
+#, php-format
+msgid "Since %s"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:194
+#, php-format
+msgid "Until %s"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:211
+#: modules/johncms/collections/templates/admin/collection/form.twig:133
+msgid "Ascending"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:211
+#: modules/johncms/collections/templates/admin/collection/form.twig:133
+msgid "Descending"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:222
+#: modules/johncms/collections/templates/admin/collection/form.twig:192
+#: modules/johncms/collections/templates/admin/field-form.twig:248
+#: modules/johncms/collections/templates/admin/fields.twig:42
+#: modules/johncms/collections/templates/admin/item-form.twig:143
+#: modules/johncms/collections/templates/admin/section-form.twig:82
+msgid "Sorting"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:260
+msgid "All sections"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:261
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
+#: modules/johncms/collections/templates/admin/item-form.twig:134
+#: modules/johncms/collections/templates/admin/items-results.twig:37
+#: modules/johncms/collections/templates/admin/items.twig:64
+msgid "Without a section"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:287
+#: modules/johncms/collections/templates/admin/collections.twig:46
+#: modules/johncms/collections/templates/admin/components/items-table.twig:34
+#: modules/johncms/collections/templates/admin/sections.twig:41
+msgid "Status"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:75
+msgid "Preview"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:190
+#: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:194
+#: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:196
+#: modules/johncms/collections/templates/admin/components/file-value.twig:14
+msgid "Unavailable file"
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/DeleteCollectionFieldUseCase.php:37
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:44
+msgid "The field does not belong to this collection or no longer exists."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/DeleteCollectionItemUseCase.php:32
+#: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:38
+#: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:42
+msgid "Item not found."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:38
+msgid "Choose a destination section of this collection outside the deleted subtree."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:46
+msgid "Item codes conflict in the destination. Rename the conflicting items or choose another section."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:60
+msgid "A destination is only allowed when moving items."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/DeleteCollectionUseCase.php:39
+msgid "Other collections have relation fields targeting this collection. Remove or retarget those fields before deleting it."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:59
+msgid "Unknown patch property or invalid value type."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:47
+msgid "Owned fields can only be prepared by a trusted update hook of an owned collection."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:50
+msgid "A custom field cannot be adopted as an owner field. Rename it before updating."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:59
+msgid "Use a valid field code, label and role."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:63
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:64
+msgid "The tags role requires a multiple string field."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:72
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:73
+msgid "SEO roles require a text field."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:87
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:88
+msgid "Another field already uses this role."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:92
+#: modules/johncms/collections/templates/admin/field-form.twig:67
+msgid "Convert existing values explicitly before changing their type or multiplicity."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:102
+msgid "Convert existing relations explicitly before changing their target collection."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:107
+msgid "Relation defaults must reference existing items of the target collection."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:115
+msgid "A used option cannot be removed. Disable it instead."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:91
+msgid "Choose a valid author or use a system operation."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:101
+msgid "This field cannot be cleared."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:175
+msgid "Choose an existing item of the target collection."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:75
+msgid "A section cannot be moved into itself or its descendants."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:83
+#, php-format
+msgid "The short description must not exceed %d characters."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:86
+msgid "The section description must not exceed 65535 bytes."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:47
+msgid "The identity of a module-owned collection cannot be changed here."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:53
+msgid "Choose a valid content permission."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:61
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:67
+msgid "Choose existing text fields for search."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:77
+msgid "Choose existing fields for the form layout."
+msgstr ""
+
+#: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:83
+msgid "Choose valid permissions for known content actions."
+msgstr ""
+
+#: modules/johncms/collections/src/Install/Installer.php:50
+msgid "Blog"
+msgstr ""
+
+#: modules/johncms/collections/src/Install/Installer.php:51
+msgid "Demo blog collection."
+msgstr ""
+
+#: modules/johncms/collections/src/Install/Installer.php:63
+msgid "Author"
+msgstr ""
+
+#: modules/johncms/collections/src/Install/Installer.php:76
+msgid "Rating"
+msgstr ""
+
+#: modules/johncms/collections/src/Install/Installer.php:86
+msgid "Technology"
+msgstr ""
+
+#: modules/johncms/collections/src/Install/Installer.php:99
+msgid "Hello, world!"
+msgstr ""
+
+#: modules/johncms/collections/src/Install/Installer.php:109
+msgid "<p>The first item of the demo collection.</p>"
+msgstr ""
+
+#: modules/johncms/collections/src/Install/Installer.php:110
+msgid "<p>The first item of the demo collection. Edit it in the admin panel.</p>"
+msgstr ""
+
+#: modules/johncms/collections/src/Install/Installer.php:122
+msgid "John"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:34
+msgid "The records will be enabled immediately and their publication dates will be cleared."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:35
+msgid "The records will be disabled. Their publication dates will be preserved."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
+msgid "Destination section: %s"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:37
+msgid "Selected records and their associated data will be deleted permanently."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:39
+msgid "Selected records: %d."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:44
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:41
+msgid "Relation values to clear: %d."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:47
+msgid "Some records cannot be deleted:"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:53
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:77
+#: modules/johncms/collections/templates/admin/field-form.twig:206
+msgid "Cancel"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:53
+#: modules/johncms/collections/templates/admin/components/item-field.twig:20
+msgid "Close"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:55
+msgid "Confirm action"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/bulk-dialog.twig:57
+msgid "Delete the other %d"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:23
+#: modules/johncms/collections/templates/admin/collections.twig:42
+msgid "Collection"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:38
+msgid "The address of the collection on the site and its name in the API: lowercase latin letters, digits, hyphen and underscore."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:43
+msgid "Content permission"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:52
+msgid "Grant this permission to editors of this collection. Structure management requires collections.manage."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:56
+msgid "Additional searchable fields"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:63
+msgid "The name, preview and text are always searched. Select additional text fields here."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:67
+#: modules/johncms/collections/templates/admin/section-form.twig:47
+msgid "Description"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:74
+msgid "Workspace labels"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:76
+msgid "Custom labels are shown as entered. Leave a label empty to use its translated default."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:88
+msgid "Record form layout"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:91
+msgid "Group and order fields without changing their schema. Empty values inherit the module defaults."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:96
+msgid "Group"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:106
+msgid "Hidden blocks"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:107
+msgid "Hidden values are preserved when editing. The name is always visible and required."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:118
+msgid "Record list"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:122
+msgid "Columns"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:127
+msgid "Additional filters"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:132
+msgid "Default sort"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:133
+msgid "Direction"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:141
+msgid "Content action permissions"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:144
+msgid "Each action also requires content access. Empty selections inherit the content permission; schema managers keep full access."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:149
+msgid "Use content permission"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:159
+msgid "Visibility"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:164
+#: modules/johncms/collections/templates/admin/item-form.twig:107
+#: modules/johncms/collections/templates/admin/section-form.twig:89
+msgid "Active"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:165
+msgid "A turned off collection is not shown on the site and not given out by the API."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:169
+msgid "Public (accessible by URL)"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:170
+msgid "A private collection has no public page and is available only through the API"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:178
+msgid "Structure"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:183
+msgid "Use sections"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:184
+msgid "Items are grouped into a tree of sections, and the sections become a part of their address."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:188
+msgid "Items per page"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/form.twig:196
+msgid "The sorting orders the collections in the list of the panel: the smaller the number, the higher."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collection/layout.twig:40
+msgid "The collection is turned off: the site does not show it."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collections.twig:28
+msgid "There are no collections yet"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collections.twig:29
+msgid "A collection is a list of things of one kind: posts, products, cities. Start with one and describe the fields its items carry."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collections.twig:47
+#: modules/johncms/collections/templates/admin/collections.twig:70
+#: modules/johncms/collections/templates/admin/components/items-table.twig:35
+#: modules/johncms/collections/templates/admin/components/items-table.twig:78
+#: modules/johncms/collections/templates/admin/fields.twig:43
+#: modules/johncms/collections/templates/admin/fields.twig:64
+#: modules/johncms/collections/templates/admin/item-form.twig:87
+#: modules/johncms/collections/templates/admin/sections.twig:42
+#: modules/johncms/collections/templates/admin/sections.twig:76
+msgid "Actions"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collections.twig:62
+msgid "Turned off"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collections.twig:64
+msgid "Public"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collections.twig:66
+msgid "API only"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/collections.twig:78
+msgid "Total:"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/file-value.twig:6
+#: modules/johncms/collections/templates/admin/components/repeated-row.twig:21
+#: modules/johncms/collections/templates/admin/components/select-options.twig:1
+#: modules/johncms/collections/templates/admin/field-form.twig:180
+#: modules/johncms/collections/templates/admin/field-form.twig:188
+msgid "No value"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/file-value.twig:25
+#: modules/johncms/collections/templates/admin/components/item-field.twig:10
+msgid "The selected file is unavailable or incompatible. Choose another file or clear the value."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/file-value.twig:28
+msgid "Replace"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/file-value.twig:29
+msgid "Choose another"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/file-value.twig:30
+msgid "Remove"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/file-value.twig:35
+msgid "Drop a file here"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/file-value.twig:37
+#: modules/johncms/collections/templates/admin/components/file-value.twig:41
+msgid "Upload a file"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/file-value.twig:38
+msgid "Choose from uploaded"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:3
+msgid "Could not load related items."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:7
+msgid "The file is larger than the limit of this field."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:8
+msgid "Loading files..."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:8
+msgid "No matching files were found. Change your search or upload a new file."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:9
+msgid "Could not load files. Try again."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:9
+msgid "Up to 30 matching files. Refine your search to find another file."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:12
+msgid "A file is still uploading. Wait before changing values or saving."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:12
+msgid "Could not upload the file. Try again."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:13
+msgid "Files uploaded. Save the form to apply the selection."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:13
+msgid "File chosen. Save the form to apply the selection."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:13
+msgid "File selection cleared. Save the form to apply the change."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:19
+msgid "Choose a file"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:22
+msgid "Search by file name"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:31
+msgid "You need access to the target collection to choose related items."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:50
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:24
+#: modules/johncms/collections/templates/admin/components/repeated-values.twig:6
+#: modules/johncms/collections/templates/admin/field-form.twig:73
+#: modules/johncms/collections/templates/admin/fields.twig:56
+msgid "Required"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:55
+msgid "Add tag"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:55
+msgid "Remove tag"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:56
+msgid "Enter a tag"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:56
+msgid "Could not load tag suggestions."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/item-field.twig:58
 msgid "One value per line"
 msgstr ""
 
-#: modules/collections/templates/admin/sections/index.phtml:25
-msgid "Root"
+#: modules/johncms/collections/templates/admin/components/item-field.twig:90
+msgid "%1$s, up to %2$s"
 msgstr ""
 
-#: modules/collections/templates/admin/sections/index.phtml:58
-msgid "Open"
+#: modules/johncms/collections/templates/admin/components/items-table.twig:26
+msgid "Select all records on this page"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/items-table.twig:26
+msgid "Select records"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/items-table.twig:41
+msgid "Select record: %s"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/items-table.twig:58
+#: modules/johncms/collections/templates/admin/components/option-row.twig:20
+#: modules/johncms/collections/templates/admin/components/repeated-row.twig:22
+#: modules/johncms/collections/templates/admin/field-form.twig:180
+msgid "Yes"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/items-table.twig:58
+#: modules/johncms/collections/templates/admin/components/option-row.twig:21
+#: modules/johncms/collections/templates/admin/components/repeated-row.twig:23
+#: modules/johncms/collections/templates/admin/field-form.twig:180
+msgid "No"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/option-row.twig:3
+msgid "Option"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/option-row.twig:4
+msgid "Remove option"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/option-row.twig:8
+msgid "Option label"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/option-row.twig:13
+msgid "Option code"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/option-row.twig:18
+msgid "Available for new selection"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/option-settings.twig:3
+#: modules/johncms/collections/templates/admin/components/repeated-values.twig:4
+msgid "Could not change the value. Try again."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/option-settings.twig:4
+#: modules/johncms/collections/templates/admin/components/repeated-values.twig:5
+msgid "Values changed. Save the form to apply them."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/option-settings.twig:5
+msgid "Select options"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/option-settings.twig:6
+msgid "Keep codes stable when changing labels. Disable a used option instead of removing it."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/option-settings.twig:12
+msgid "Add option"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:14
+msgid "Select the target collection first."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:15
+msgid "Search in collection: %s"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:16
+msgid "This collection has no records yet."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:17
+msgid "Up to 30 matching items. Refine your search to find another item."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:19
+msgid "The selected record is unavailable in this collection. Clear it or select another record."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:20
+msgid "Unavailable record"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:21
+#: modules/johncms/collections/templates/admin/items.twig:55
+msgid "Selected: %d"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:21
+msgid "Selected: %d of %d"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
+#: modules/johncms/collections/templates/admin/components/repeat-actions.twig:10
+msgid "Move up"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
+#: modules/johncms/collections/templates/admin/components/repeat-actions.twig:11
+msgid "Move down"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
+#: modules/johncms/collections/templates/admin/components/repeated-row.twig:31
+msgid "Remove value"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:23
+msgid "No matching values were found. Refine your search."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:31
+msgid "Clear"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:34
+msgid "Search results"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/relation-picker.twig:37
+msgid "Done"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/repeated-row.twig:5
+msgid "Value"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/repeated-values.twig:17
+msgid "Selected options are stored once, in their first order."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/repeated-values.twig:18
+msgid "Add value"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/select-options.twig:7
+msgid "Unavailable option"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/components/select-options.twig:9
+msgid "Legacy option"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:47
+msgid "These items cannot be deleted, only moved:"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:47
+msgid "Deletion is not possible:"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:52
+msgid "Relation cleanup applies when items are deleted. Moving items preserves their relations."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:57
+msgid "Items of this section and its subsections"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:59
+msgid "Choose an action"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:60
+msgid "Permanently delete all items in the subtree"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:61
+msgid "Move all items to another section"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:65
+msgid "Destination section (when moving items)"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:67
+msgid "Choose a section"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/delete-dialog.twig:72
+msgid "All nested sections will be deleted. Moved items keep their codes, publication settings and values; visibility follows the destination section."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:19
+msgid "This field is managed by its module. Change its declaration in code."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:35
+#: modules/johncms/collections/templates/admin/fields.twig:39
+msgid "Field"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:52
+msgid "The name of the value in the API and the templates: lowercase latin letters, digits, hyphen and underscore."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:58
+#: modules/johncms/collections/templates/admin/fields.twig:40
+msgid "Type"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:74
+msgid "An item is not saved without a value."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:79
+msgid "Allow multiple values"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:83
+msgid "Hint"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:92
+msgid "Input settings"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:96
+msgid "Maximum file size"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:99
+msgid "File size unit"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:100
+msgid "Bytes"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:100
+msgid "KB"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:100
+msgid "MB"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:100
+msgid "GB"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:104
+msgid "The server accepts up to %s."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:106
+msgid "Allowed file types"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:128
+msgid "The actual file content is checked. Server upload and image limits also apply."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:131
+msgid "Target collection"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:133
+msgid "Choose a collection"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:137
+msgid "When a related item is deleted"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:139
+msgid "Prevent deletion"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:140
+msgid "Remove the link from the items"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:143
+msgid "A required relation always prevents deletion."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:144
+msgid "A record cannot be deleted while items link to it."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:145
+msgid "The link disappears from the items when the record is deleted."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:146
+msgid "A record chosen as a default value cannot be deleted until the default changes."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:153
+msgid "Minimum text length"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:158
+msgid "Maximum text length"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:163
+msgid "Minimum numeric value"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:168
+msgid "Maximum numeric value"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:173
+msgid "Maximum number of values"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:176
+msgid "Leave empty to use the storage limit."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:178
+msgid "HTML length includes markup. Limits apply to each value."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:179
+msgid "Strings are stored with a maximum of 255 characters. Limits apply to each value."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:183
+msgid "Use a default value"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:186
+msgid "Initial value"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:189
+msgid "Current date and time"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:190
+msgid "Specified date"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:193
+msgid "Filled when opening a new item form, using site time. You can edit the displayed value before saving."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:196
+msgid "Could not load default choices. Try again."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:198
+#: modules/johncms/collections/templates/admin/field-form.twig:199
+#: modules/johncms/collections/templates/admin/field-form.twig:210
+#: modules/johncms/collections/templates/admin/field-form.twig:265
+msgid "Default value"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:199
+#: modules/johncms/collections/templates/admin/field-form.twig:217
+msgid "Default values"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:203
+msgid "Choose the default value to keep. Other values remain in the draft until you save."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:205
+msgid "Use this value"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:220
+msgid "Pre-filled for new items. Existing items are not changed."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:221
+msgid "Use 1 for Yes and 0 for No."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:222
+msgid "Enter a date as YYYY-MM-DD, for example 2026-11-06."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:223
+msgid "Enter date and time as YYYY-MM-DD HH:MM:SS, for example 2026-11-06 12:30:00."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:233
+#: modules/johncms/collections/templates/admin/fields.twig:41
+msgid "Properties"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:237
+msgid "Field role"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:239
+msgid "Ordinary field"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:245
+msgid "A role gives the value a special meaning on the site."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:251
+msgid "The order of the fields in the form of an item and of the columns of the list."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:251
+msgid "The form of an item orders this field by the layout of the collection."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:255
+msgid "Show in the list of items"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:256
+msgid "The value becomes a column of the list of the items in the panel."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/field-form.twig:268
+#: modules/johncms/collections/templates/admin/item-preview.twig:14
+msgid "Back"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/fields.twig:25
+msgid "There are no fields yet"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/fields.twig:26
+msgid "Every item has a name, a code and two texts. Add a field for anything else it should carry: an author, a price, a date."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/fields.twig:57
+msgid "Multiple"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/fields.twig:58
+msgid "In the list"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/item-form.twig:53
+msgid "The last part of the address. Leave it empty to make it from the name."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/item-form.twig:89
+msgid "Save and continue editing"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/item-form.twig:96
+msgid "Save changes before opening the preview or the published page."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/item-form.twig:100
+msgid "Publication settings require a separate permission."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/item-form.twig:108
+msgid "A turned off item is not shown on the site, whatever its dates."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/item-form.twig:116
+msgid "Active to"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/item-form.twig:119
+msgid "Leave the dates empty to show the item from the moment it is saved and without an end."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/item-form.twig:146
+msgid "The smaller the number, the higher the item in the lists."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/item-preview.twig:8
+msgid "Preview. This page does not publish the item or count a view."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items-results.twig:19
+msgid "There are no items yet"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items-results.twig:19
+msgid "Nothing found"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items-results.twig:20
+msgid "Change the search or reset the filters."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items-results.twig:37
+msgid "Destination section for moving"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items-results.twig:38
+msgid "Continue"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items-results.twig:39
+msgid "Select between 1 and 100 records on this page, then continue to confirmation."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items-results.twig:47
+msgid "Found: %s"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items.twig:37
+msgid "Search the items"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items.twig:38
+msgid "Name, code or ID"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items.twig:55
+msgid "%d not shown"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items.twig:55
+msgid "Select at most %d records."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items.twig:58
+msgid "Publish"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items.twig:59
+msgid "Hide"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items.twig:62
+msgid "Move to"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/items.twig:71
+msgid "Clear selection"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/relation-blockers.twig:11
+msgid "«%1$s» is the default value of the field «%2$s»."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/relation-blockers.twig:12
+msgid "«%1$s» is linked from «%2$s» through the field «%3$s»."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/relation-blockers.twig:15
+msgid "The field «%1$s» of the collection «%2$s» links to this collection."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/relation-blockers.twig:24
+msgid "And %d more."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/section-form.twig:38
+msgid "Its part of the address: letters, digits, dot, plus, hyphen or underscore."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/section-form.twig:42
+msgid "Short description"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/section-form.twig:44
+msgid "Plain text of a sentence or two, under the heading of the section and on its card in the list."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/section-form.twig:51
+msgid "Meta title"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/section-form.twig:55
+msgid "Section metadata (JSON)"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/section-form.twig:57
+msgid "A JSON object with custom section settings. Use {} to clear it."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/section-form.twig:72
+msgid "Inside"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/section-form.twig:75
+msgid "The top of the collection"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/section-form.twig:84
+msgid "The smaller the number, the higher the section among its neighbours."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/section-form.twig:90
+msgid "A turned off section and what stands in it are not shown on the site."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/sections.twig:25
+msgid "There are no sections yet"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/sections.twig:26
+msgid "Sections group the items into a tree and become a part of their address on the site."
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/sections.twig:65
+msgid "Own: %s"
+msgstr ""
+
+#: modules/johncms/collections/templates/admin/sections.twig:70
+msgid "Shown"
+msgstr ""
+
+#: modules/johncms/collections/templates/public/listing.twig:20
+msgid "The list is empty"
 msgstr ""
 

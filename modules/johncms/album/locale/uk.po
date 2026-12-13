@@ -5,584 +5,734 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: uk\n"
-"X-Crowdin-File: /9.x/modules/album/locale/album.pot\n"
-"X-Crowdin-File-ID: 476\n"
+"X-Crowdin-File: /10.x/modules/johncms/album/locale/album.pot\n"
+"X-Crowdin-File-ID: 541\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Ukrainian\n"
 "Language: uk_UA\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:41\n"
 
-#: modules/album/src/Application/Controllers/AlbumIndexController.php:29
-#: modules/album/src/Application/Controllers/DeleteAlbumController.php:43
-#: modules/album/src/Application/Controllers/DeleteAlbumController.php:127
-#: modules/album/src/Application/Controllers/DeletePhotoController.php:42
-#: modules/album/src/Application/Controllers/DownloadPhotoController.php:47
-#: modules/album/src/Application/Controllers/DownloadPhotoController.php:51
-#: modules/album/src/Application/Controllers/EditAlbumController.php:175
-#: modules/album/src/Application/Controllers/EditAlbumController.php:213
-#: modules/album/src/Application/Controllers/EditPhotoController.php:67
-#: modules/album/src/Application/Controllers/MovePhotoController.php:65
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:49
-#: modules/album/src/Application/Controllers/ShowAlbumController.php:66
-#: modules/album/src/Application/Controllers/ShowAlbumController.php:92
-#: modules/album/src/Application/Controllers/ShowAlbumController.php:113
-#: modules/album/src/Application/Controllers/ShowPhotoController.php:54
-#: modules/album/src/Application/Controllers/ShowPhotoController.php:86
-#: modules/album/src/Application/Controllers/SortAlbumController.php:91
-#: modules/album/src/Application/Controllers/TopController.php:34
-#: modules/album/src/Application/Controllers/UploadPhotoController.php:81
-#: modules/album/src/Application/Controllers/UserAlbumsController.php:37
-#: modules/album/src/Application/Controllers/UserAlbumsController.php:72
-#: modules/album/src/Application/Controllers/UsersListController.php:37
-#: modules/album/src/Application/Controllers/VotePhotoController.php:71
-#: modules/album/templates/index.phtml:30
-msgid "Albums"
-msgstr "Альбоми"
+#: modules/johncms/album/src/Application/CommentFeed/AlbumCommentFeedSource.php:51
+#: modules/johncms/album/src/Application/Controllers/AlbumIndexController.php:36
+#: modules/johncms/album/src/Application/Services/AlbumPermissions.php:29
+#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:39
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:26
+msgid "Photo albums"
+msgstr ""
 
-#: modules/album/src/Application/Controllers/DeleteAlbumController.php:41
-msgid "Delete album:"
-msgstr "Видалити альбом:"
-
-#: modules/album/src/Application/Controllers/DeleteAlbumController.php:44
-#: modules/album/src/Application/Controllers/DeletePhotoController.php:43
-#: modules/album/src/Application/Controllers/EditAlbumController.php:176
-#: modules/album/src/Application/Controllers/EditPhotoController.php:68
-#: modules/album/src/Application/Controllers/MovePhotoController.php:66
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:50
-#: modules/album/src/Application/Controllers/ShowAlbumController.php:68
-#: modules/album/src/Application/Controllers/ShowPhotoController.php:55
-#: modules/album/src/Application/Controllers/UploadPhotoController.php:82
-#: modules/album/src/Application/Controllers/UserAlbumsController.php:70
-#: modules/album/src/Application/Controllers/UserAlbumsController.php:73
-msgid "Your albums"
-msgstr "Ваші альбоми"
-
-#: modules/album/src/Application/Controllers/DeleteAlbumController.php:44
-#: modules/album/src/Application/Controllers/DeletePhotoController.php:43
-#: modules/album/src/Application/Controllers/EditAlbumController.php:176
-#: modules/album/src/Application/Controllers/EditPhotoController.php:68
-#: modules/album/src/Application/Controllers/MovePhotoController.php:66
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:50
-#: modules/album/src/Application/Controllers/ShowAlbumController.php:68
-#: modules/album/src/Application/Controllers/ShowPhotoController.php:55
-#: modules/album/src/Application/Controllers/UploadPhotoController.php:82
-#: modules/album/src/Application/Controllers/UserAlbumsController.php:73
-msgid "User albums"
-msgstr "Альбоми користувачів"
-
-#: modules/album/src/Application/Controllers/DeleteAlbumController.php:60
-msgid "Are you sure you want to delete this album? If it contains photos, they also will be deleted."
-msgstr "Ви впевнені, що хочете видалити цей альбом? Якщо він містить фотографії, вони також будуть видалені."
-
-#: modules/album/src/Application/Controllers/DeleteAlbumController.php:75
-#: modules/album/src/Application/Controllers/DeletePhotoController.php:75
-#: modules/album/src/Application/Controllers/DownloadPhotoController.php:30
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:39
-#: modules/album/src/Application/Controllers/ShowAlbumController.php:55
-#: modules/album/src/Application/Controllers/ShowPhotoController.php:42
-#: modules/album/src/Application/Controllers/SortAlbumController.php:36
-#: modules/album/src/Application/Controllers/SortAlbumController.php:51
-#: modules/album/src/Application/Controllers/VotePhotoController.php:35
-#: modules/album/src/Application/Controllers/VotePhotoController.php:39
-#: modules/album/src/Application/Controllers/VotePhotoController.php:46
-#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:42
-msgid "Wrong data"
-msgstr "Невірні дані"
-
-#: modules/album/src/Application/Controllers/DeleteAlbumController.php:86
-msgid "Delete album"
-msgstr "Видалити альбом"
-
-#: modules/album/src/Application/Controllers/DeleteAlbumController.php:88
-msgid "Album deleted"
-msgstr "Альбом видалено"
-
-#: modules/album/src/Application/Controllers/DeletePhotoController.php:40
-#: modules/album/src/Application/Controllers/DeletePhotoController.php:85
-#: modules/album/src/Application/Controllers/DeletePhotoController.php:126
-msgid "Delete image"
-msgstr "Видалити зображення"
-
-#: modules/album/src/Application/Controllers/DeletePhotoController.php:46
-#: modules/album/src/Application/Controllers/EditPhotoController.php:71
-#: modules/album/src/Application/Controllers/MovePhotoController.php:69
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:53
-#: modules/album/templates/show_one.phtml:45
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:72
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:86
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:65
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:62
+#: modules/johncms/album/templates/public/edit-photo.twig:6
+#: modules/johncms/album/templates/public/move-photo.twig:10
 msgid "Photo"
 msgstr "Фото"
 
-#: modules/album/src/Application/Controllers/DeletePhotoController.php:60
-msgid "Are you sure you want to delete this image?"
-msgstr "Ви дійсно хочете видалити це зображення?"
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:80
+#: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:32
+#: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:62
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:162
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:201
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:61
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:58
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:69
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:117
+#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:102
+#: modules/johncms/album/src/Application/Controllers/SortAlbumController.php:68
+#: modules/johncms/album/src/Application/Controllers/TopController.php:32
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:76
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:37
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:85
+#: modules/johncms/album/src/Application/Controllers/UsersListController.php:34
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:52
+msgid "Albums"
+msgstr "Альбоми"
 
-#: modules/album/src/Application/Controllers/DeletePhotoController.php:87
-msgid "Image successfully deleted"
-msgstr "Зображення успішно видалено"
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:82
+#: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:163
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:62
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:59
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:70
+#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:103
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
+msgid "Your albums"
+msgstr "Ваші альбоми"
 
-#: modules/album/src/Application/Controllers/DownloadPhotoController.php:32
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:41
-msgid "Access forbidden"
-msgstr "Доступ заборонено"
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:82
+#: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:163
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:62
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:59
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:70
+#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:103
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
+msgid "User albums"
+msgstr "Альбоми користувачів"
 
-#: modules/album/src/Application/Controllers/DownloadPhotoController.php:34
-msgid "File does not exist"
-msgstr "Файл не існує"
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
+msgid "Photos moved"
+msgstr ""
 
-#: modules/album/src/Application/Controllers/EditAlbumController.php:90
-msgid "Album successfully changed"
-msgstr "Альбом успішно змінено"
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:44
+msgid "Previews used in place of originals"
+msgstr ""
 
-#: modules/album/src/Application/Controllers/EditAlbumController.php:90
-msgid "Album successfully created"
-msgstr "Альбом успішно створено"
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:45
+msgid "Photos without files"
+msgstr ""
 
-#: modules/album/src/Application/Controllers/EditAlbumController.php:205
-msgid "Edit Album"
-msgstr "Редагувати альбом"
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:46
+msgid "File operations failed"
+msgstr ""
 
-#: modules/album/src/Application/Controllers/EditAlbumController.php:205
-#: modules/album/templates/list.phtml:27
-msgid "Create Album"
-msgstr "Створити альбом"
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:47
+msgid "Old copies removed"
+msgstr ""
 
-#: modules/album/src/Application/Controllers/EditPhotoController.php:54
-#: modules/album/src/Application/Controllers/EditPhotoController.php:65
-#: modules/album/src/Application/Controllers/EditPhotoController.php:116
-msgid "Edit image"
-msgstr "Редагування зображення"
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
+msgid "Unreferenced files deleted"
+msgstr ""
 
-#: modules/album/src/Application/Controllers/EditPhotoController.php:56
-msgid "Image successfully changed"
-msgstr "Зображення успішно змінено"
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
+msgid "Unreferenced files found"
+msgstr ""
 
-#: modules/album/src/Application/Controllers/EditPhotoController.php:58
-#: modules/album/src/Application/Controllers/MovePhotoController.php:51
-#: modules/album/src/Application/Controllers/MovePhotoController.php:113
-#: modules/album/src/Application/Controllers/UploadPhotoController.php:69
-msgid "Continue"
-msgstr "Продовжити"
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
+msgid "Move album photos to private storage"
+msgstr ""
 
-#: modules/album/src/Application/Controllers/MovePhotoController.php:47
-#: modules/album/src/Application/Controllers/MovePhotoController.php:64
-#: modules/album/src/Application/Controllers/MovePhotoController.php:109
-#: modules/album/src/Application/Controllers/MovePhotoController.php:140
-msgid "Move image"
-msgstr "Перемістити зображення"
+#: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
+msgid "Moves the photos and removes old public copies that are no longer referenced."
+msgstr ""
 
-#: modules/album/src/Application/Controllers/MovePhotoController.php:49
-msgid "You must create at least one additional album in order to move the image"
-msgstr "Ви повинні створити принаймні один додатковий альбом для того, щоб перемістити зображення"
+#: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
+msgid "Too many attempts. Try again later."
+msgstr ""
 
-#: modules/album/src/Application/Controllers/MovePhotoController.php:111
-msgid "Image successfully moved to the selected album"
-msgstr "Зображення успішно перенесено в обраний альбом"
-
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:54
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:64
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:78
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:97
-#: modules/album/templates/show_one.phtml:119
-msgid "Comments"
-msgstr "Коментарі"
-
-#: modules/album/src/Application/Controllers/PhotoCommentsController.php:101
-#: modules/album/src/Application/Controllers/ShowAlbumController.php:60
-#: modules/album/src/Application/Controllers/ShowPhotoController.php:47
-#: modules/album/templates/show_one.phtml:157
-msgid "Album List"
-msgstr "Список альбомів"
-
-#: modules/album/src/Application/Controllers/ShowAlbumController.php:58
-#: modules/album/src/Application/Controllers/ShowPhotoController.php:45
-msgid "Access denied"
-msgstr "Доступ заборонено"
-
-#: modules/album/src/Application/Controllers/ShowAlbumController.php:103
-#: modules/album/src/Application/Controllers/ShowPhotoController.php:97
+#: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:47
 msgid "Incorrect Password"
 msgstr "Невірний пароль"
 
-#: modules/album/src/Application/Controllers/ShowPhotoController.php:53
-#: modules/album/src/Application/Controllers/ShowPhotoController.php:107
-msgid "View photo"
-msgstr "Переглянути фото"
+#: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:38
+msgid "Album deleted"
+msgstr "Альбом видалено"
 
-#: modules/album/src/Application/Controllers/UploadPhotoController.php:55
-#: modules/album/src/Application/UseCases/UploadPhotoUseCase.php:37
-msgid "An error occurred"
-msgstr "Виникла помилка"
+#: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:37
+msgid "Image successfully deleted"
+msgstr "Зображення успішно видалено"
 
-#: modules/album/src/Application/Controllers/UploadPhotoController.php:65
-#: modules/album/src/Application/Controllers/UploadPhotoController.php:79
-#: modules/album/src/Application/Controllers/UploadPhotoController.php:128
-msgid "Upload image"
-msgstr "Завантажити зображення"
+#: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:61
+msgid "Delete image"
+msgstr "Видалити зображення"
 
-#: modules/album/src/Application/Controllers/UploadPhotoController.php:67
-msgid "Image uploaded"
-msgstr "Зображення завантажено"
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
+msgid "Album successfully changed"
+msgstr "Альбом успішно змінено"
 
-#: modules/album/src/Application/Controllers/UserAlbumsController.php:70
-msgid "User albums:"
-msgstr "Альбоми користувачів:"
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
+msgid "Album successfully created"
+msgstr "Альбом успішно створено"
 
-#: modules/album/src/Application/Controllers/UsersListController.php:36
-msgid "List of users"
-msgstr "Список користувачів"
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
+msgid "Edit Album"
+msgstr "Редагувати альбом"
 
-#: modules/album/src/Application/Controllers/UsersListController.php:74
-msgid "All"
-msgstr "Всі"
+#: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
+#: modules/johncms/album/templates/public/index.twig:36
+#: modules/johncms/album/templates/public/list.twig:8
+#: modules/johncms/album/templates/public/list.twig:11
+msgid "Create Album"
+msgstr "Створити альбом"
 
-#: modules/album/src/Application/Controllers/UsersListController.php:75
-#: modules/album/templates/index.phtml:34
-msgid "Guys"
-msgstr "Хлопці"
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:52
+msgid "Image successfully changed"
+msgstr "Зображення успішно змінено"
 
-#: modules/album/src/Application/Controllers/UsersListController.php:76
-#: modules/album/templates/index.phtml:38
-msgid "Girls"
-msgstr "Дівчата"
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:59
+#: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:101
+msgid "Edit image"
+msgstr "Редагування зображення"
 
-#: modules/album/src/Application/UseCases/GetPhotoViewUseCase.php:56
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:57
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:119
+msgid "Move image"
+msgstr "Перемістити зображення"
+
+#: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:95
+msgid "Image successfully moved to the selected album"
+msgstr "Зображення успішно перенесено в обраний альбом"
+
+#: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:35
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:56
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:106
+#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:66
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:29
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:36
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:52
+#: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:63
+msgid "Wrong data"
+msgstr "Невірні дані"
+
+#: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:37
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:59
+#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:69
+msgid "Access denied"
+msgstr "Доступ заборонено"
+
+#: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:41
+msgid "The photo could not be copied to the profile."
+msgstr ""
+
+#: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:44
 msgid "Photo added to the profile"
 msgstr "Фото додано до профілю"
 
-#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:32
-#: modules/album/templates/album_form.phtml:32
-msgid "Title"
-msgstr "Назва"
-
-#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:32
-#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:38
-msgid "Invalid length"
-msgstr "Невірна довжина"
-
-#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:36
-msgid "You have not entered password"
-msgstr "Ви не ввели пароль"
-
-#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:38
-#: modules/album/templates/album_form.phtml:40
-#: modules/album/templates/enter_password.phtml:33
-msgid "Password"
-msgstr "Пароль"
-
-#: modules/album/src/Application/UseCases/SaveAlbumUseCase.php:47
-msgid "The album already exists"
-msgstr "Такий альбом вже є"
-
-#: modules/album/src/Application/UseCases/UploadPhotoUseCase.php:32
-msgid "The weight of the file exceeds"
-msgstr "Розмір файлу перевищує"
-
-#: modules/album/src/Domain/Enums/TopFilter.php:43
-msgid "New photos"
-msgstr "Нові фото"
-
-#: modules/album/src/Domain/Enums/TopFilter.php:44
-msgid "Recent comments"
-msgstr "Останні коментарі"
-
-#: modules/album/src/Domain/Enums/TopFilter.php:45
-#: modules/album/templates/index.phtml:51
-msgid "Top Views"
-msgstr "ТОП переглядів"
-
-#: modules/album/src/Domain/Enums/TopFilter.php:46
-#: modules/album/templates/index.phtml:50
-msgid "Top Downloads"
-msgstr "ТОП завантажень"
-
-#: modules/album/src/Domain/Enums/TopFilter.php:47
-#: modules/album/templates/index.phtml:52
-msgid "Top Comments"
-msgstr "ТОП коментарів"
-
-#: modules/album/src/Domain/Enums/TopFilter.php:48
-#: modules/album/templates/index.phtml:49
-msgid "Top Votes"
-msgstr "ТОП голосів"
-
-#: modules/album/src/Domain/Enums/TopFilter.php:49
-#: modules/album/templates/index.phtml:53
-msgid "Top Worst"
-msgstr "ТОП найгірших"
-
-#: modules/album/src/Domain/Enums/TopFilter.php:50
-msgid "Unread Comments"
-msgstr "Непрочитані коментарі"
-
-#: modules/album/src/Install/Installer.php:65
-msgid "Nature"
-msgstr "Природа"
-
-#: modules/album/src/Install/Installer.php:66
-msgid "Landscapes and nature views"
-msgstr "Пейзажі та краєвиди природи"
-
-#: modules/album/src/Install/Installer.php:70
-msgid "A mountain lake surrounded by peaks"
-msgstr "Гірське озеро в оточенні вершин"
-
-#: modules/album/src/Install/Installer.php:71
-msgid "A tiny bird chick in the grass"
-msgstr "Крихітне пташеня в траві"
-
-#: modules/album/src/Install/Installer.php:77
-msgid "Animals"
-msgstr "Тварини"
-
-#: modules/album/src/Install/Installer.php:78
-msgid "Photos of animals and insects"
-msgstr "Фотографії тварин і комах"
-
-#: modules/album/src/Install/Installer.php:82
-msgid "A bright rooster in close-up"
-msgstr "Яскравий півень великим планом"
-
-#: modules/album/src/Install/Installer.php:83
-msgid "A red squirrel on a tree branch"
-msgstr "Руда білка на гілці дерева"
-
-#: modules/album/src/Install/Installer.php:89
-msgid "My photos"
-msgstr "Мої фотографії"
-
-#: modules/album/src/Install/Installer.php:90
-msgid "A personal collection of favorite shots"
-msgstr "Особиста колекція улюблених знімків"
-
-#: modules/album/src/Install/Installer.php:94
-msgid "A butterfly on a flower"
-msgstr "Метелик на квітці"
-
-#: modules/album/src/Install/Installer.php:95
-msgid "A grasshopper on a plant"
-msgstr "Коник на рослині"
-
-#: modules/album/src/Install/Installer.php:101
-msgid "Private album"
-msgstr "Приватний альбом"
-
-#: modules/album/src/Install/Installer.php:102
-msgid "A private album visible to its owner only"
-msgstr "Приватний альбом, видимий лише його власнику"
-
-#: modules/album/src/Install/Installer.php:106
-msgid "A shot from a private album"
-msgstr "Знімок із приватного альбому"
-
-#: modules/album/src/Install/Installer.php:112
-msgid "Password-protected album"
-msgstr "Альбом, захищений паролем"
-
-#: modules/album/src/Install/Installer.php:113
-msgid "An album protected by a password (password: demo)"
-msgstr "Альбом, захищений паролем (пароль: demo)"
-
-#: modules/album/src/Install/Installer.php:117
-msgid "A password-protected photo"
-msgstr "Фотографія, захищена паролем"
-
-#: modules/album/src/Install/Installer.php:237
-msgid "A beautiful lake, such an atmospheric shot!"
-msgstr "Прекрасне озеро, такий атмосферний знімок!"
-
-#: modules/album/src/Install/Installer.php:238
-msgid "I would love to visit this place."
-msgstr "Я б залюбки відвідав це місце."
-
-#: modules/album/src/Install/Installer.php:239
-msgid "Great shot of the squirrel!"
-msgstr "Чудовий знімок білки!"
-
-#: modules/album/src/Install/Installer.php:240
-msgid "A lovely butterfly."
-msgstr "Чарівний метелик."
-
-#: modules/album/templates/add_photo.phtml:33
-msgid "Choose file"
-msgstr "Виберіть файл"
-
-#: modules/album/templates/add_photo.phtml:36
-#, php-format
-msgid "Allowed format image JPG, JPEG, PNG, GIF<br>File size should not exceed %d kb."
-msgstr "Для додавання дозволені зображення JPG, JPEG, PNG, GIF<br>Розмір файлу не повинен перевищувати %d kb."
-
-#: modules/album/templates/add_photo.phtml:40
-#: modules/album/templates/album_form.phtml:36
-#: modules/album/templates/edit_photo.phtml:26
-msgid "Description"
-msgstr "Опис"
-
-#: modules/album/templates/add_photo.phtml:44
-#: modules/album/templates/album_form.phtml:60
-#: modules/album/templates/edit_photo.phtml:30
-msgid "Save"
-msgstr "Зберегти"
-
-#: modules/album/templates/add_photo.phtml:45
-#: modules/album/templates/album_form.phtml:61
-#: modules/album/templates/confirm_delete.phtml:29
-#: modules/album/templates/edit_photo.phtml:31
-#: modules/album/templates/enter_password.phtml:40
-#: modules/album/templates/move_photo.phtml:32
-msgid "Cancel"
-msgstr "Скасувати"
-
-#: modules/album/templates/album_form.phtml:44
-msgid "Access"
-msgstr "Доступ"
-
-#: modules/album/templates/album_form.phtml:48
-msgid "Everyone"
-msgstr "Усі"
-
-#: modules/album/templates/album_form.phtml:52
-msgid "With Password"
-msgstr "По паролю"
-
-#: modules/album/templates/album_form.phtml:56
-msgid "Only for me"
-msgstr "Тільки для мене"
-
-#: modules/album/templates/confirm_delete.phtml:28
-#: modules/album/templates/list.phtml:55
-#: modules/album/templates/show_one.phtml:137
-msgid "Delete"
-msgstr "Видалити"
-
-#: modules/album/templates/enter_password.phtml:31
-msgid "You must type a password to view this album"
-msgstr "Для доступу до цього альбому необхідно ввести пароль"
-
-#: modules/album/templates/enter_password.phtml:39
-msgid "Enter"
-msgstr "Вхід"
-
-#: modules/album/templates/index.phtml:22
-msgid "New Photos"
-msgstr "Нові фото"
-
-#: modules/album/templates/index.phtml:26
-msgid "New Comments"
-msgstr "Нові коментарі"
-
-#: modules/album/templates/index.phtml:42
-msgid "My Album"
-msgstr "Мій альбом"
-
-#: modules/album/templates/index.phtml:46
-#: modules/album/templates/show_one.phtml:67
-msgid "Rating"
-msgstr "Рейтинг"
-
-#: modules/album/templates/list.phtml:48
-msgid "Up"
-msgstr "Вгору"
-
-#: modules/album/templates/list.phtml:52
-msgid "Down"
-msgstr "Вниз"
-
-#: modules/album/templates/list.phtml:54
-#: modules/album/templates/show_one.phtml:135
-msgid "Edit"
-msgstr "Редагувати"
-
-#: modules/album/templates/move_photo.phtml:22
-msgid "Select Album"
-msgstr "Виберіть альбом"
-
-#: modules/album/templates/move_photo.phtml:31
-#: modules/album/templates/show_one.phtml:136
-msgid "Move"
-msgstr "Перемістити"
-
-#: modules/album/templates/show.phtml:28
-#: modules/album/templates/show_one.phtml:29
-#: modules/album/templates/top.phtml:26
-#: modules/album/templates/users.phtml:34
-msgid "The list is empty"
-msgstr "Список порожній"
-
-#: modules/album/templates/show.phtml:35
-msgid "Add image"
-msgstr "Додати зображення"
-
-#: modules/album/templates/show.phtml:53
-#: modules/album/templates/top.phtml:42
-msgid "User:"
-msgstr "Користувач:"
-
-#: modules/album/templates/show.phtml:56
-#: modules/album/templates/top.phtml:45
-msgid "Album:"
-msgstr "Альбом:"
-
-#: modules/album/templates/show.phtml:126
-#: modules/album/templates/show_one.phtml:152
-#: modules/album/templates/top.phtml:115
-msgid "Total"
-msgstr "Всього"
-
-#: modules/album/templates/show_one.phtml:57
-msgid "Views"
-msgstr "Переглядів"
-
-#: modules/album/templates/show_one.phtml:58
-msgid "Downloads"
-msgstr "Завантаження"
-
-#: modules/album/templates/show_one.phtml:59
-msgid "Date"
-msgstr "Дата"
-
-#: modules/album/templates/show_one.phtml:61
-msgid "User"
-msgstr "Користувач"
-
-#: modules/album/templates/show_one.phtml:64
-msgid "Album"
-msgstr "Альбом"
-
-#: modules/album/templates/show_one.phtml:111
-msgid "Download"
-msgstr "Завантажити"
-
-#: modules/album/templates/show_one.phtml:127
-msgid "Actions"
-msgstr "Дії"
-
-#: modules/album/templates/show_one.phtml:132
+#: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:52
+#: modules/johncms/album/templates/public/components/photo-actions.twig:6
+#: modules/johncms/album/templates/public/components/photo-actions.twig:9
 msgid "Add to Profile"
 msgstr "Додати до профілю"
 
-#: modules/album/templates/show_one.phtml:156
-msgid "Back"
-msgstr "Назад"
+#: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:62
+#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:72
+msgid "Album List"
+msgstr "Список альбомів"
 
-#: modules/album/templates/user_row.phtml:33
-msgid "album"
-msgid_plural "albums"
-msgstr[0] "альбом"
-msgstr[1] "альбоми"
-msgstr[2] "альбоми"
-msgstr[3] "альбоми"
+#: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:133
+#: modules/johncms/album/templates/public/components/profile-preview.twig:11
+msgid "View photo"
+msgstr "Переглянути фото"
 
-#: modules/album/templates/user_row.phtml:34
-msgid "photo"
-msgid_plural "photos"
-msgstr[0] "фотографія"
-msgstr[1] "фотографії"
-msgstr[2] "фотографії"
-msgstr[3] "фотографій"
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:57
+msgid "An error occurred"
+msgstr "Виникла помилка"
 
-#: modules/album/templates/users.phtml:48
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:64
+msgid "Image uploaded"
+msgstr "Зображення завантажено"
+
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:74
+#: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:117
+msgid "Upload image"
+msgstr "Завантажити зображення"
+
+#: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
+msgid "User albums:"
+msgstr "Альбоми користувачів:"
+
+#: modules/johncms/album/src/Application/Controllers/UsersListController.php:33
+#: modules/johncms/album/src/Application/Services/AlbumFeedNavigation.php:34
+#: modules/johncms/album/templates/public/index.twig:45
+#: modules/johncms/album/templates/public/users.twig:6
+msgid "Album owners"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Controllers/UsersListController.php:56
+msgid "All"
+msgstr "Всі"
+
+#: modules/johncms/album/src/Application/Controllers/UsersListController.php:57
+msgid "Guys"
+msgstr "Хлопці"
+
+#: modules/johncms/album/src/Application/Controllers/UsersListController.php:58
+msgid "Girls"
+msgstr "Дівчата"
+
+#: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:38
+msgid "You cannot vote for this photo."
+msgstr ""
+
+#: modules/johncms/album/src/Application/Dashboard/AlbumMetricsProvider.php:25
+msgid "photos added today"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
+msgid "Photo Albums"
+msgstr "Фотоальбоми"
+
+#: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
+msgid "Comments"
+msgstr "Коментарі"
+
+#: modules/johncms/album/src/Application/Services/AlbumPermissions.php:35
+msgid "Manage the albums and the photos of another account"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Services/AlbumPermissions.php:42
+msgid "Read the comments of the photos while they are switched off"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:43
+#: modules/johncms/album/templates/public/index.twig:16
+#, php-format
+msgid "%d photo in public albums"
+msgid_plural "%d photos in public albums"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:25
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:37
+msgid "Album photo storage"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:38
+#, php-format
+msgid "%d legacy photos, %d pending cleanups"
+msgstr ""
+
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:42
+msgid "All existing files referenced by albums have left the public directory."
+msgstr ""
+
+#: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:43
+msgid "Run the album file migration. Existing public photo URLs can still be opened."
+msgstr ""
+
+#: modules/johncms/album/src/Application/Services/PhotoPresenter.php:129
+#: modules/johncms/album/templates/public/components/photo-tile.twig:6
+#, php-format
+msgid "Photo from %s"
+msgstr ""
+
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
+#: modules/johncms/album/templates/public/album-form.twig:12
+msgid "Title"
+msgstr "Назва"
+
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
+msgid "Invalid length"
+msgstr "Невірна довжина"
+
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:45
+msgid "You have not entered password"
+msgstr "Ви не ввели пароль"
+
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
+#: modules/johncms/album/templates/public/album-form.twig:37
+#: modules/johncms/album/templates/public/enter-password.twig:24
+#: modules/johncms/album/templates/public/enter-password.twig:26
+msgid "Password"
+msgstr "Пароль"
+
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:81
+#: modules/johncms/album/templates/public/list.twig:12
+#, php-format
+msgid "You can have up to %d albums."
+msgstr ""
+
+#: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:85
+msgid "The album already exists"
+msgstr "Такий альбом вже є"
+
+#: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:43
+msgid "The weight of the file exceeds"
+msgstr "Розмір файлу перевищує"
+
+#: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:87
+msgid "The photo could not be uploaded."
+msgstr ""
+
+#: modules/johncms/album/src/Domain/Enums/TopFilter.php:43
+msgid "New photos"
+msgstr "Нові фото"
+
+#: modules/johncms/album/src/Domain/Enums/TopFilter.php:44
+msgid "Recent comments"
+msgstr "Останні коментарі"
+
+#: modules/johncms/album/src/Domain/Enums/TopFilter.php:45
+msgid "Top Views"
+msgstr "ТОП переглядів"
+
+#: modules/johncms/album/src/Domain/Enums/TopFilter.php:46
+msgid "Top Downloads"
+msgstr "ТОП завантажень"
+
+#: modules/johncms/album/src/Domain/Enums/TopFilter.php:47
+msgid "Top Comments"
+msgstr "ТОП коментарів"
+
+#: modules/johncms/album/src/Domain/Enums/TopFilter.php:48
+msgid "Top Votes"
+msgstr "ТОП голосів"
+
+#: modules/johncms/album/src/Domain/Enums/TopFilter.php:49
+msgid "Top Worst"
+msgstr "ТОП найгірших"
+
+#: modules/johncms/album/src/Domain/Enums/TopFilter.php:50
+msgid "Unread Comments"
+msgstr "Непрочитані коментарі"
+
+#: modules/johncms/album/src/Install/Installer.php:57
+msgid "Nature"
+msgstr "Природа"
+
+#: modules/johncms/album/src/Install/Installer.php:58
+msgid "Landscapes and nature views"
+msgstr "Пейзажі та краєвиди природи"
+
+#: modules/johncms/album/src/Install/Installer.php:62
+msgid "A mountain lake surrounded by peaks"
+msgstr "Гірське озеро в оточенні вершин"
+
+#: modules/johncms/album/src/Install/Installer.php:63
+msgid "A tiny bird chick in the grass"
+msgstr "Крихітне пташеня в траві"
+
+#: modules/johncms/album/src/Install/Installer.php:69
+msgid "Animals"
+msgstr "Тварини"
+
+#: modules/johncms/album/src/Install/Installer.php:70
+msgid "Photos of animals and insects"
+msgstr "Фотографії тварин і комах"
+
+#: modules/johncms/album/src/Install/Installer.php:74
+msgid "A bright rooster in close-up"
+msgstr "Яскравий півень великим планом"
+
+#: modules/johncms/album/src/Install/Installer.php:75
+msgid "A red squirrel on a tree branch"
+msgstr "Руда білка на гілці дерева"
+
+#: modules/johncms/album/src/Install/Installer.php:81
+msgid "My photos"
+msgstr "Мої фотографії"
+
+#: modules/johncms/album/src/Install/Installer.php:82
+msgid "A personal collection of favorite shots"
+msgstr "Особиста колекція улюблених знімків"
+
+#: modules/johncms/album/src/Install/Installer.php:86
+msgid "A butterfly on a flower"
+msgstr "Метелик на квітці"
+
+#: modules/johncms/album/src/Install/Installer.php:87
+msgid "A grasshopper on a plant"
+msgstr "Коник на рослині"
+
+#: modules/johncms/album/src/Install/Installer.php:93
+msgid "Private album"
+msgstr "Приватний альбом"
+
+#: modules/johncms/album/src/Install/Installer.php:94
+msgid "A private album visible to its owner only"
+msgstr "Приватний альбом, видимий лише його власнику"
+
+#: modules/johncms/album/src/Install/Installer.php:98
+msgid "A shot from a private album"
+msgstr "Знімок із приватного альбому"
+
+#: modules/johncms/album/src/Install/Installer.php:104
+msgid "Password-protected album"
+msgstr "Альбом, захищений паролем"
+
+#: modules/johncms/album/src/Install/Installer.php:105
+msgid "An album protected by a password (password: demo)"
+msgstr "Альбом, захищений паролем (пароль: demo)"
+
+#: modules/johncms/album/src/Install/Installer.php:109
+msgid "A password-protected photo"
+msgstr "Фотографія, захищена паролем"
+
+#: modules/johncms/album/src/Install/Installer.php:203
+msgid "A beautiful lake, such an atmospheric shot!"
+msgstr "Прекрасне озеро, такий атмосферний знімок!"
+
+#: modules/johncms/album/src/Install/Installer.php:204
+msgid "I would love to visit this place."
+msgstr "Я б залюбки відвідав це місце."
+
+#: modules/johncms/album/src/Install/Installer.php:205
+msgid "Great shot of the squirrel!"
+msgstr "Чудовий знімок білки!"
+
+#: modules/johncms/album/src/Install/Installer.php:206
+msgid "A lovely butterfly."
+msgstr "Чарівний метелик."
+
+#: modules/johncms/album/templates/public/add-photo.twig:7
+msgid "Choose file"
+msgstr "Виберіть файл"
+
+#: modules/johncms/album/templates/public/add-photo.twig:16
+msgid "Drop a photo here or choose a file"
+msgstr ""
+
+#: modules/johncms/album/templates/public/add-photo.twig:20
+msgid "JPG, PNG or GIF. Maximum file size: %d KB."
+msgstr ""
+
+#: modules/johncms/album/templates/public/add-photo.twig:26
+#: modules/johncms/album/templates/public/album-form.twig:16
+#: modules/johncms/album/templates/public/edit-photo.twig:8
+msgid "Description"
+msgstr "Опис"
+
+#: modules/johncms/album/templates/public/add-photo.twig:29
+#: modules/johncms/album/templates/public/edit-photo.twig:11
+msgid "Up to %d characters."
+msgstr ""
+
+#: modules/johncms/album/templates/public/add-photo.twig:32
+#: modules/johncms/album/templates/public/show.twig:8
+msgid "Add image"
+msgstr "Додати зображення"
+
+#: modules/johncms/album/templates/public/add-photo.twig:33
+#: modules/johncms/album/templates/public/album-form.twig:50
+#: modules/johncms/album/templates/public/edit-photo.twig:15
+#: modules/johncms/album/templates/public/move-photo.twig:21
+#: modules/johncms/album/templates/public/move-photo.twig:27
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: modules/johncms/album/templates/public/album-form.twig:20
+msgid "Access"
+msgstr "Доступ"
+
+#: modules/johncms/album/templates/public/album-form.twig:23
+msgid "Everyone"
+msgstr "Усі"
+
+#: modules/johncms/album/templates/public/album-form.twig:23
+msgid "Every visitor of the site sees the photos."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:24
+#: modules/johncms/album/templates/public/components/access-label.twig:4
+msgid "With Password"
+msgstr "По паролю"
+
+#: modules/johncms/album/templates/public/album-form.twig:24
+msgid "Only those you tell the password to."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:25
+msgid "Only for me"
+msgstr "Тільки для мене"
+
+#: modules/johncms/album/templates/public/album-form.twig:25
+msgid "Only you and the moderators."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:42
+msgid "Leave blank to keep the current password."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:44
+msgid "Enter a password for a password-protected album."
+msgstr ""
+
+#: modules/johncms/album/templates/public/album-form.twig:49
+#: modules/johncms/album/templates/public/edit-photo.twig:14
+msgid "Save"
+msgstr "Зберегти"
+
+#: modules/johncms/album/templates/public/components/access-label.twig:8
+msgid "Private"
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/album-actions.twig:4
+#: modules/johncms/album/templates/public/components/photo-actions.twig:15
+msgid "Edit"
+msgstr "Редагувати"
+
+#: modules/johncms/album/templates/public/components/album-actions.twig:6
+msgid "Earlier"
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/album-actions.twig:6
+msgid "Later"
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/album-actions.twig:17
+msgid "Delete this album and its %d photos, including votes and comments?"
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/album-actions.twig:18
+#: modules/johncms/album/templates/public/components/album-actions.twig:21
+#: modules/johncms/album/templates/public/components/photo-actions.twig:22
+#: modules/johncms/album/templates/public/components/photo-actions.twig:25
+msgid "Delete"
+msgstr "Видалити"
+
+#: modules/johncms/album/templates/public/components/filters.twig:2
+msgid "Photo collections"
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/filters.twig:8
+msgid "+%d over 3 days"
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/owner.twig:17
+msgid "No public photos"
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/owner.twig:29
+#: modules/johncms/album/templates/public/list.twig:20
+msgid "%d album"
+msgid_plural "%d albums"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: modules/johncms/album/templates/public/components/owner.twig:29
+#: modules/johncms/album/templates/public/list.twig:22
+#: modules/johncms/album/templates/public/list.twig:44
+#: modules/johncms/album/templates/public/show.twig:30
+msgid "%d photo"
+msgid_plural "%d photos"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: modules/johncms/album/templates/public/components/photo-actions.twig:5
+msgid "This will create a separate copy visible according to your profile settings."
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/photo-actions.twig:18
+#: modules/johncms/album/templates/public/move-photo.twig:20
+msgid "Move"
+msgstr "Перемістити"
+
+#: modules/johncms/album/templates/public/components/photo-actions.twig:21
+msgid "Are you sure you want to delete this image?"
+msgstr "Ви дійсно хочете видалити це зображення?"
+
+#: modules/johncms/album/templates/public/components/profile-preview.twig:16
+msgid "%d more photo"
+msgid_plural "%d more photos"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: modules/johncms/album/templates/public/components/vote-buttons.twig:9
+msgid "Like"
+msgstr ""
+
+#: modules/johncms/album/templates/public/components/vote-buttons.twig:10
+msgid "Dislike"
+msgstr ""
+
+#: modules/johncms/album/templates/public/enter-password.twig:18
+msgid "Albums of %s"
+msgstr ""
+
+#: modules/johncms/album/templates/public/enter-password.twig:20
+msgid "The owner has protected this album with a password. Enter it to see the photos."
+msgstr ""
+
+#: modules/johncms/album/templates/public/enter-password.twig:32
+msgid "Open the album"
+msgstr ""
+
+#: modules/johncms/album/templates/public/index.twig:7
+msgid "My Albums"
+msgstr ""
+
+#: modules/johncms/album/templates/public/index.twig:14
+msgid "%d public album"
+msgid_plural "%d public albums"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: modules/johncms/album/templates/public/index.twig:24
+msgid "Latest photos"
+msgstr ""
+
+#: modules/johncms/album/templates/public/index.twig:26
+msgid "All photos"
+msgstr ""
+
+#: modules/johncms/album/templates/public/index.twig:33
+msgid "There are no public photos yet."
+msgstr ""
+
+#: modules/johncms/album/templates/public/index.twig:46
+msgid "All owners"
+msgstr ""
+
+#: modules/johncms/album/templates/public/list.twig:51
+#: modules/johncms/album/templates/public/show-one.twig:45
+#: modules/johncms/album/templates/public/show.twig:11
+msgid "Actions"
+msgstr "Дії"
+
+#: modules/johncms/album/templates/public/list.twig:61
+msgid "No albums yet."
+msgstr ""
+
+#: modules/johncms/album/templates/public/move-photo.twig:12
+msgid "Select Album"
+msgstr "Виберіть альбом"
+
+#: modules/johncms/album/templates/public/move-photo.twig:26
+msgid "There is no other album to move this photo to."
+msgstr ""
+
+#: modules/johncms/album/templates/public/show-one.twig:21
+msgid "Previous"
+msgstr ""
+
+#: modules/johncms/album/templates/public/show-one.twig:27
+msgid "Next"
+msgstr ""
+
+#: modules/johncms/album/templates/public/show-one.twig:31
+msgid "%d of %d"
+msgstr ""
+
+#: modules/johncms/album/templates/public/show-one.twig:54
+msgid "Views"
+msgstr "Переглядів"
+
+#: modules/johncms/album/templates/public/show-one.twig:55
+msgid "Downloads"
+msgstr "Завантаження"
+
+#: modules/johncms/album/templates/public/show-one.twig:60
+msgid "Rating"
+msgstr "Рейтинг"
+
+#: modules/johncms/album/templates/public/show-one.twig:69
+msgid "Download original"
+msgstr ""
+
+#: modules/johncms/album/templates/public/show.twig:21
+msgid "Close access"
+msgstr ""
+
+#: modules/johncms/album/templates/public/show.twig:41
+msgid "There are no photos in this album yet."
+msgstr ""
+
+#: modules/johncms/album/templates/public/top.twig:12
+msgid "%d–%d of %d"
+msgstr ""
+
+#: modules/johncms/album/templates/public/top.twig:15
+#: modules/johncms/album/templates/public/users.twig:22
+msgid "The list is empty"
+msgstr "Список порожній"
+
+#: modules/johncms/album/templates/public/users.twig:19
 msgid "Total:"
 msgstr "Всього:"
 
-msgid "Photo Albums"
-msgstr "Фотоальбоми"

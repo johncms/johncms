@@ -7,11 +7,10 @@
     array (
       'Notifications are cleared!' => 'Сповіщення очищено!',
       'Notifications' => 'Сповіщення',
-      'Settings' => 'Налаштування',
       'Settings saved!' => 'Налаштування збережено!',
-      'All notifications have already been read' => 'Всі сповіщення уже переглянуті',
-      'Total' => 'Всього',
       'Clear notifications' => 'Очистити сповіщення',
+      'Clear all' => 'Очистити все',
+      'Settings' => 'Налаштування',
       'Display the number of unread messages in the forum' => 'Показувати кількість непрочитаних повідомлень на форумі',
       'Save' => 'Зберегти',
       'Cancel' => 'Скасувати',

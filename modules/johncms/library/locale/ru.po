@@ -5,901 +5,554 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ru\n"
-"X-Crowdin-File: /9.x/modules/library/locale/library.pot\n"
-"X-Crowdin-File-ID: 490\n"
+"X-Crowdin-File: /10.x/modules/johncms/library/locale/library.pot\n"
+"X-Crowdin-File-ID: 607\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:41\n"
 
-#: modules/library/src/Application/Controllers/ArticleCommentsController.php:38
-#: modules/library/src/Application/Controllers/ArticleCommentsController.php:51
-#: modules/library/src/Application/Controllers/ArticleCommentsController.php:67
-#: modules/library/src/Application/Controllers/ArticleCommentsController.php:71
-#: modules/library/src/Application/Controllers/ArticleCommentsController.php:93
-msgid "Comments"
-msgstr "Комментарии"
-
-#: modules/library/src/Application/Controllers/ArticleCommentsController.php:40
-#: modules/library/src/Application/Controllers/ArticleCommentsController.php:53
-#: modules/library/src/Application/Controllers/DeleteArticleController.php:37
-#: modules/library/src/Application/Controllers/DeleteArticleImageController.php:37
-#: modules/library/src/Application/Controllers/DeleteSectionController.php:35
-#: modules/library/src/Application/Controllers/EditArticleController.php:56
-#: modules/library/src/Application/Controllers/EditSectionController.php:40
-#: modules/library/src/Application/Controllers/PremodController.php:41
-#: modules/library/src/Application/Middlewares/LibraryAccessMiddleware.php:28
-msgid "Access forbidden"
-msgstr "Доступ запрещен"
-
-#: modules/library/src/Application/Controllers/ArticleCommentsController.php:42
-#: modules/library/src/Application/Controllers/ArticleCommentsController.php:55
-#: modules/library/src/Application/Controllers/ArticleCommentsController.php:67
-#: modules/library/src/Application/Controllers/ArticleController.php:47
-#: modules/library/src/Application/Controllers/ArticleController.php:76
-#: modules/library/src/Application/Controllers/ArticleController.php:83
-#: modules/library/src/Application/Controllers/CreateArticleController.php:43
-#: modules/library/src/Application/Controllers/CreateArticleController.php:60
-#: modules/library/src/Application/Controllers/CreateSectionController.php:39
-#: modules/library/src/Application/Controllers/CreateSectionController.php:46
-#: modules/library/src/Application/Controllers/DeleteArticleController.php:51
-#: modules/library/src/Application/Controllers/DeleteArticleImageController.php:43
-#: modules/library/src/Application/Controllers/DeleteSectionController.php:49
-#: modules/library/src/Application/Controllers/EditArticleController.php:60
-#: modules/library/src/Application/Controllers/EditSectionController.php:55
-#: modules/library/src/Application/Controllers/LatestCommentsController.php:27
-#: modules/library/src/Application/Controllers/LibraryIndexController.php:36
-#: modules/library/src/Application/Controllers/LibraryIndexController.php:39
-#: modules/library/src/Application/Controllers/LibraryIndexController.php:40
-#: modules/library/src/Application/Controllers/NewArticlesController.php:45
-#: modules/library/src/Application/Controllers/NewArticlesController.php:47
-#: modules/library/src/Application/Controllers/PremodController.php:45
-#: modules/library/src/Application/Controllers/SearchController.php:35
-#: modules/library/src/Application/Controllers/SearchController.php:47
-#: modules/library/src/Application/Controllers/SearchController.php:74
-#: modules/library/src/Application/Controllers/SectionController.php:43
-#: modules/library/src/Application/Controllers/SectionController.php:51
-#: modules/library/src/Application/Controllers/SectionController.php:76
-#: modules/library/src/Application/Controllers/SectionController.php:125
-#: modules/library/src/Application/Controllers/TagsController.php:34
-#: modules/library/src/Application/Controllers/TagsController.php:69
-#: modules/library/src/Application/Controllers/TopController.php:38
-#: modules/library/src/Application/Controllers/TopController.php:40
-#: modules/library/src/Application/Middlewares/LibraryAccessMiddleware.php:34
-#: modules/library/templates/helpers/printNavPanel.phtml:2
-#: modules/library/templates/tagcloud.phtml:2
+#: modules/johncms/library/src/Application/CommentFeed/LibraryCommentFeedSource.php:48
+#: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:69
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:74
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:102
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:124
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:67
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:74
+#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:46
+#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:60
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:71
+#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:55
+#: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:29
+#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:35
+#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:42
+#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:43
+#: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:41
+#: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:43
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:42
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:39
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:59
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:49
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:59
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:85
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:116
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:34
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:62
+#: modules/johncms/library/src/Application/Controllers/TopController.php:38
+#: modules/johncms/library/src/Application/Controllers/TopController.php:40
+#: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:44
+#: modules/johncms/library/src/Application/Menu/LibraryMenuItemProvider.php:30
+#: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:37
+#: modules/johncms/library/src/Application/Services/LibraryPermissions.php:34
+#: modules/johncms/library/src/Application/Services/LibraryPermissions.php:41
 msgid "Library"
 msgstr "Библиотека"
 
-#: modules/library/src/Application/Controllers/ArticleController.php:49
-#: modules/library/src/Application/Controllers/DeleteArticleController.php:47
-#: modules/library/src/Application/Controllers/EditArticleController.php:43
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:76
 msgid "Articles do not exist"
 msgstr "Статьи не существует"
 
-#: modules/library/src/Application/Controllers/CreateArticleController.php:44
-#: modules/library/src/Application/Controllers/CreateArticleController.php:47
-#: modules/library/src/Application/Controllers/CreateArticleController.php:48
-#: modules/library/src/Application/Controllers/CreateArticleController.php:56
-#: modules/library/templates/booklist.phtml:46
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:63
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:78
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:102
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:103
+#: modules/johncms/library/templates/public/articles.twig:58
+#: modules/johncms/library/templates/public/components/section-card.twig:53
 msgid "Write Article"
 msgstr "Написать статью"
 
-#: modules/library/src/Application/Controllers/CreateArticleController.php:58
-#: modules/library/src/Application/Controllers/CreateSectionController.php:37
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:65
+#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:44
 msgid "Access denied"
 msgstr "Доступ запрещён"
 
-#: modules/library/src/Application/Controllers/CreateArticleController.php:85
-#, php-format
-msgid "You cannot add the Article so often<br>Please, wait %d sec."
-msgstr "Вы не можете так часто добавлять статьи<br>Пожалуйста, подождите %d секунд."
-
-#: modules/library/src/Application/Controllers/CreateArticleController.php:90
-#: modules/library/src/Application/Controllers/CreateSectionController.php:70
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:123
+#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:76
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:93
+#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:84
 msgid "You have not entered the name"
 msgstr "Вы не ввели название"
 
-#: modules/library/src/Application/Controllers/CreateArticleController.php:106
-msgid "The file is invalid encoding, preferably UTF-8"
-msgstr "Файл недопустимой кодировки, предпочтительно UTF-8"
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
+#, php-format
+msgid "You cannot add the Article so often. Please, wait %value% seconds."
+msgstr "Нельзя добавлять статьи так часто. Подождите %value% сек."
 
-#: modules/library/src/Application/Controllers/CreateArticleController.php:110
-msgid "Invalid file format allowed * .txt"
-msgstr "Неверный формат файла, допустим *.txt"
-
-#: modules/library/src/Application/Controllers/CreateArticleController.php:115
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:95
 msgid "You have not entered text"
 msgstr "Вы не ввели текст"
 
-#: modules/library/src/Application/Controllers/CreateArticleController.php:145
-msgid "Photo uploading error"
-msgstr "Ошибка выгрузки картинки"
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:142
+msgid "Invalid file format allowed * .txt"
+msgstr "Неверный формат файла, допустим *.txt"
 
-#: modules/library/src/Application/Controllers/CreateSectionController.php:35
-#: modules/library/src/Application/Controllers/CreateSectionController.php:47
-#: modules/library/src/Application/Controllers/CreateSectionController.php:50
-#: modules/library/src/Application/Controllers/CreateSectionController.php:51
-#: modules/library/src/Application/Controllers/CreateSectionController.php:68
-#: modules/library/templates/main.phtml:65
-msgid "Create Section"
-msgstr "Создать раздел"
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:149
+msgid "The file is invalid encoding, preferably UTF-8"
+msgstr "Файл недопустимой кодировки, предпочтительно UTF-8"
 
-#: modules/library/src/Application/Controllers/CreateSectionController.php:72
-msgid "Repeat"
-msgstr "Повторить"
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
+msgid "The article is saved, but its cover could not be uploaded."
+msgstr "Статья сохранена, но обложку загрузить не удалось."
 
-#: modules/library/src/Application/Controllers/DeleteArticleController.php:35
-#: modules/library/src/Application/Controllers/DeleteArticleController.php:45
-#: modules/library/src/Application/Controllers/DeleteArticleImageController.php:35
-#: modules/library/src/Application/Controllers/DeleteSectionController.php:33
-#: modules/library/src/Application/Controllers/DeleteSectionController.php:43
-#: modules/library/templates/book.phtml:77
-#: modules/library/templates/booklist.phtml:49
-#: modules/library/templates/helpers/sectionListAdminPanel.phtml:8
-#: modules/library/templates/premod.phtml:35
-#: modules/library/templates/sectionslist.phtml:59
-msgid "Delete"
-msgstr "Удалить"
-
-#: modules/library/src/Application/Controllers/DeleteArticleController.php:56
-#: modules/library/src/Application/Controllers/DeleteArticleController.php:59
-#: modules/library/src/Application/Controllers/DeleteArticleController.php:60
-msgid "Delete Article"
-msgstr "Удалить статью"
-
-#: modules/library/src/Application/Controllers/DeleteArticleImageController.php:50
-#: modules/library/src/Application/Controllers/DeleteArticleImageController.php:53
-#: modules/library/src/Application/Controllers/DeleteArticleImageController.php:54
-#: modules/library/templates/edit_article.phtml:24
-msgid "Delete Cover Image"
-msgstr "Удалить изображение обложки"
-
-#: modules/library/src/Application/Controllers/DeleteSectionController.php:45
-#: modules/library/src/Application/Controllers/EditSectionController.php:51
-#: modules/library/src/Application/Controllers/SectionController.php:45
-msgid "Section does not exist"
-msgstr "Раздел не существует"
-
-#: modules/library/src/Application/Controllers/DeleteSectionController.php:53
-#: modules/library/src/Application/Controllers/DeleteSectionController.php:56
-#: modules/library/src/Application/Controllers/DeleteSectionController.php:57
-msgid "Delete Section"
-msgstr "Удалить раздел"
-
-#: modules/library/src/Application/Controllers/DeleteSectionController.php:130
-#, php-format
-msgid "Successfully deleted:<br>Directories: (%d)<br>Articles: (%d)<br>Tags: (%d)<br>Comments: (%d)<br>Images: (%d)"
-msgstr "Успешно удалено:<br>Категорий: (%d)<br>Статей: (%d)<br>Тегов: (%d)<br>Комментариев: (%d)<br>Изображений: (%d)"
-
-#: modules/library/src/Application/Controllers/DownloadArticleController.php:87
-msgid "Author name"
-msgstr "Имя автора"
-
-#: modules/library/src/Application/Controllers/DownloadArticleController.php:87
-msgid "Author last name"
-msgstr "Фамилия автора"
-
-#: modules/library/src/Application/Controllers/DownloadArticleController.php:89
-msgid "Date"
-msgstr "Дата"
-
-#: modules/library/src/Application/Controllers/EditArticleController.php:41
-#: modules/library/src/Application/Controllers/EditArticleController.php:54
-#: modules/library/src/Application/Controllers/EditArticleController.php:65
-#: modules/library/src/Application/Controllers/EditArticleController.php:68
-#: modules/library/src/Application/Controllers/EditArticleController.php:69
-msgid "Edit Article"
-msgstr "Редактировать статью"
-
-#: modules/library/src/Application/Controllers/EditSectionController.php:38
-#: modules/library/src/Application/Controllers/EditSectionController.php:49
-#: modules/library/src/Application/Controllers/EditSectionController.php:59
-#: modules/library/src/Application/Controllers/EditSectionController.php:62
-#: modules/library/src/Application/Controllers/EditSectionController.php:63
-msgid "Edit Section"
-msgstr "Изменить раздел"
-
-#: modules/library/src/Application/Controllers/LatestCommentsController.php:28
-#: modules/library/src/Application/Controllers/LatestCommentsController.php:31
-#: modules/library/src/Application/Controllers/LatestCommentsController.php:32
-#: modules/library/templates/main.phtml:34
-msgid "Latest comments"
-msgstr "Последние комментарии"
-
-#: modules/library/src/Application/Controllers/NewArticlesController.php:44
-#: modules/library/templates/main.phtml:28
-msgid "New Articles"
-msgstr "Новые статьи"
-
-#: modules/library/src/Application/Controllers/PremodController.php:39
-#: modules/library/src/Application/Controllers/PremodController.php:46
-#: modules/library/src/Application/Controllers/PremodController.php:49
-#: modules/library/src/Application/Controllers/PremodController.php:50
-#: modules/library/templates/main.phtml:68
-msgid "Moderation Articles"
-msgstr "Модерация статей"
-
-#: modules/library/src/Application/Controllers/SearchController.php:36
-#: modules/library/src/Application/Controllers/SearchController.php:47
-#: modules/library/src/Application/Controllers/SearchController.php:50
-#: modules/library/templates/main.phtml:31
-#: modules/library/templates/search.phtml:25
-msgid "Search"
-msgstr "Поиск"
-
-#: modules/library/src/Application/Controllers/SearchController.php:73
-#, php-format
-msgid "Search results for: %s"
-msgstr "Результаты поиска по запросу: %s"
-
-#: modules/library/src/Application/Controllers/TagsController.php:35
-#: modules/library/src/Application/Controllers/TagsController.php:42
-#: modules/library/src/Application/Controllers/TagsController.php:53
-#: modules/library/templates/article_create.phtml:66
-#: modules/library/templates/edit_article.phtml:64
-msgid "Tags"
-msgstr "Тэги"
-
-#: modules/library/src/Application/Controllers/TagsController.php:44
-#: modules/library/src/Application/Controllers/TagsController.php:55
-#: modules/library/src/Application/Services/Hashtags.php:171
-#: modules/library/templates/booklist.phtml:34
-#: modules/library/templates/lastcom.phtml:24
-#: modules/library/templates/main.phtml:60
-#: modules/library/templates/search.phtml:50
-#: modules/library/templates/sectionslist.phtml:45
-#: modules/library/templates/top.phtml:52
-msgid "The list is empty"
-msgstr "Список пуст"
-
-#: modules/library/src/Application/Controllers/TagsController.php:68
-#, php-format
-msgid "Articles tagged: %s"
-msgstr "Метка статей: %s"
-
-#: modules/library/src/Application/Controllers/TopController.php:37
-#: modules/library/templates/main.phtml:33
-msgid "Rating articles"
-msgstr "Рейтинг статей"
-
-#: modules/library/src/Application/Controllers/TopController.php:50
-msgid "Most readings"
-msgstr "Самые читаемые"
-
-#: modules/library/src/Application/Controllers/TopController.php:51
-msgid "By rating"
-msgstr "По рейтингу"
-
-#: modules/library/src/Application/Controllers/TopController.php:52
-msgid "By comments"
-msgstr "По комментариям"
-
-#: modules/library/src/Application/Middlewares/LibraryAccessMiddleware.php:26
-#: modules/library/templates/main.phtml:22
-msgid "Library is closed"
-msgstr "Библиотека закрыта"
-
-#: modules/library/src/Install/Installer.php:41
-msgid "Programming"
-msgstr "Программирование"
-
-#: modules/library/src/Install/Installer.php:42
-msgid "Articles and guides on development"
-msgstr "Статьи и руководства по разработке"
-
-#: modules/library/src/Install/Installer.php:44
-msgid "Materials on the PHP language"
-msgstr "Материалы по языку PHP"
-
-#: modules/library/src/Install/Installer.php:46
-msgid "Materials on JavaScript"
-msgstr "Материалы по JavaScript"
-
-#: modules/library/src/Install/Installer.php:47
-msgid "Prose"
-msgstr "Проза"
-
-#: modules/library/src/Install/Installer.php:48
-msgid "Short stories and essays"
-msgstr "Рассказы и очерки"
-
-#: modules/library/src/Install/Installer.php:49
-msgid "User articles"
-msgstr "Пользовательские статьи"
-
-#: modules/library/src/Install/Installer.php:50
-msgid "A section where visitors can publish their own articles"
-msgstr "Раздел, в который посетители могут добавлять свои статьи"
-
-#: modules/library/src/Install/Installer.php:78
-msgid "Getting started with PHP"
-msgstr "Быстрый старт с PHP"
-
-#: modules/library/src/Install/Installer.php:79
-msgid "Installing PHP and your first script"
-msgstr "Установка PHP и первый скрипт"
-
-#: modules/library/src/Install/Installer.php:80
-msgid "<p>PHP is a popular language for web development. In this article we cover installing the interpreter and running your first script.</p>"
-msgstr "<p>PHP — популярный язык для веб-разработки. В этой статье мы рассмотрим установку интерпретатора и запуск первого скрипта.</p>"
-
-#: modules/library/src/Install/Installer.php:82
-msgid "Arrays in PHP"
-msgstr "Массивы в PHP"
-
-#: modules/library/src/Install/Installer.php:83
-msgid "Indexed and associative arrays"
-msgstr "Индексные и ассоциативные массивы"
-
-#: modules/library/src/Install/Installer.php:84
-msgid "<p>Arrays in PHP can be indexed or associative. Let us look at the main functions for working with them.</p>"
-msgstr "<p>Массивы в PHP бывают индексными и ассоциативными. Разберём основные функции для работы с ними.</p>"
-
-#: modules/library/src/Install/Installer.php:86
-msgid "JavaScript basics"
-msgstr "Основы JavaScript"
-
-#: modules/library/src/Install/Installer.php:87
-msgid "Variables and functions"
-msgstr "Переменные и функции"
-
-#: modules/library/src/Install/Installer.php:88
-msgid "<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>"
-msgstr "<p>JavaScript выполняется в браузере и делает страницы интерактивными. Начнём с переменных и функций.</p>"
-
-#: modules/library/src/Install/Installer.php:90
-msgid "An autumn evening"
-msgstr "Осенний вечер"
-
-#: modules/library/src/Install/Installer.php:91
-msgid "A short story"
-msgstr "Небольшой рассказ"
-
-#: modules/library/src/Install/Installer.php:92
-msgid "<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>"
-msgstr "<p>За окном шёл тёплый осенний дождь, и город неспешно погружался в вечерние сумерки.</p>"
-
-#: modules/library/src/Install/Installer.php:95
-msgid "My first article"
-msgstr "Моя первая статья"
-
-#: modules/library/src/Install/Installer.php:96
-msgid "An example of a user publication"
-msgstr "Пример пользовательской публикации"
-
-#: modules/library/src/Install/Installer.php:97
-msgid "<p>This is an example of an article added by a user. In this section anyone can publish their own material.</p>"
-msgstr "<p>Это пример статьи, добавленной пользователем. В этом разделе каждый желающий может опубликовать свой материал.</p>"
-
-#: modules/library/src/Install/Installer.php:122
-msgid "<p>Great introduction, straight to the point!</p>"
-msgstr "<p>Отличное введение, всё по делу!</p>"
-
-#: modules/library/src/Install/Installer.php:123
-msgid "<p>Thanks, I bookmarked the article.</p>"
-msgstr "<p>Спасибо, добавил статью в закладки.</p>"
-
-#: modules/library/src/Install/Installer.php:124
-msgid "<p>It is great that you can publish your own materials.</p>"
-msgstr "<p>Здорово, что можно публиковать свои материалы.</p>"
-
-#: modules/library/templates/article_create.phtml:14
-msgid "Article added"
-msgstr "Статья добавлена"
-
-#: modules/library/templates/article_create.phtml:16
-msgid "To Article"
-msgstr "К статье"
-
-#: modules/library/templates/article_create.phtml:18
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:205
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
 msgstr "Спасибо, что написали нам. После проверки модератором, Ваша статья будет опубликована в библиотеке."
 
-#: modules/library/templates/article_create.phtml:19
-#: modules/library/templates/section_create.phtml:16
-msgid "To Section"
-msgstr "В раздел"
+#: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:210
+msgid "Article added"
+msgstr "Статья добавлена"
 
-#: modules/library/templates/article_create.phtml:27
-#: modules/library/templates/article_create.phtml:28
-#: modules/library/templates/edit_article.phtml:33
-#: modules/library/templates/edit_article.phtml:36
-#: modules/library/templates/edit_section.phtml:21
-#: modules/library/templates/edit_section.phtml:24
-#: modules/library/templates/section_create.phtml:21
-#: modules/library/templates/section_create.phtml:22
-msgid "Title"
-msgstr "Заголовок"
+#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:42
+#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:64
+#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:96
+#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:97
+#: modules/johncms/library/templates/public/index.twig:51
+#: modules/johncms/library/templates/public/sections.twig:52
+msgid "Create Section"
+msgstr "Создать раздел"
 
-#: modules/library/templates/article_create.phtml:32
-#: modules/library/templates/edit_article.phtml:40
-msgid "Announce"
-msgstr "Анонс"
+#: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
+#, php-format
+msgid "Section \"%s\" has been created."
+msgstr "Раздел «%s» создан."
 
-#: modules/library/templates/article_create.phtml:40
-#: modules/library/templates/edit_article.phtml:50
-msgid "Text"
-msgstr "Текст"
+#: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
+#: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
+#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:41
+#: modules/johncms/library/templates/public/article-form.twig:136
+#: modules/johncms/library/templates/public/article.twig:72
+#: modules/johncms/library/templates/public/article.twig:73
+#: modules/johncms/library/templates/public/articles.twig:70
+#: modules/johncms/library/templates/public/components/section-card.twig:46
+#: modules/johncms/library/templates/public/components/section-delete.twig:37
+#: modules/johncms/library/templates/public/premod.twig:57
+#: modules/johncms/library/templates/public/premod.twig:58
+#: modules/johncms/library/templates/public/sections.twig:60
+msgid "Delete"
+msgstr "Удалить"
 
-#: modules/library/templates/article_create.phtml:51
-#: modules/library/templates/edit_article.phtml:91
-msgid "Commenting on the Article"
-msgstr "Комментируем статью"
+#: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:41
+#: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:34
+#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:43
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:64
+#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:45
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:105
+#: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:46
+#: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
+msgid "Access forbidden"
+msgstr "Доступ запрещен"
 
-#: modules/library/templates/article_create.phtml:56
-#: modules/library/templates/edit_article.phtml:28
-msgid "To upload a photo"
-msgstr "Загрузить фотографию"
-
-#: modules/library/templates/article_create.phtml:61
-msgid "Select the text file"
-msgstr "Выберите текстовый файл"
-
-#: modules/library/templates/article_create.phtml:62
-msgid "Text entry field will be ignored"
-msgstr "Поле ввода текста будет проигнорированно"
-
-#: modules/library/templates/article_create.phtml:71
-#: modules/library/templates/edit_article.phtml:101
-#: modules/library/templates/edit_section.phtml:79
-#: modules/library/templates/section_create.phtml:41
-msgid "Save"
-msgstr "Сохранить"
-
-#: modules/library/templates/article_create.phtml:72
-#: modules/library/templates/delete_article.phtml:22
-#: modules/library/templates/delete_article_image.phtml:22
-#: modules/library/templates/delete_section.phtml:30
-#: modules/library/templates/delete_section.phtml:46
-#: modules/library/templates/delete_section.phtml:87
-#: modules/library/templates/edit_article.phtml:102
-#: modules/library/templates/edit_section.phtml:80
-#: modules/library/templates/section_create.phtml:42
-msgid "Cancel"
-msgstr "Отмена"
-
-#: modules/library/templates/book.phtml:35
-msgid "Download file"
-msgstr "Скачать файл"
-
-#: modules/library/templates/book.phtml:44
-msgid "The Tags:"
-msgstr "Теги:"
-
-#: modules/library/templates/book.phtml:49
-msgid "Who added:"
-msgstr "Добавил:"
-
-#: modules/library/templates/book.phtml:53
-#: modules/library/templates/booklist.phtml:27
-#: modules/library/templates/new.phtml:26
-#: modules/library/templates/top.phtml:38
-msgid "Rating:"
-msgstr "Рейтинг:"
-
-#: modules/library/templates/book.phtml:57
-#: modules/library/templates/search.phtml:37
-#: modules/library/templates/tags.phtml:26
-msgid "Number of readings:"
-msgstr "Прочитано:"
-
-#: modules/library/templates/book.phtml:62
-#: modules/library/templates/new.phtml:30
-#: modules/library/templates/tags.phtml:30
-#: modules/library/templates/top.phtml:42
-msgid "Comments:"
-msgstr "Комментарии:"
-
-#: modules/library/templates/book.phtml:76
-#: modules/library/templates/booklist.phtml:48
-#: modules/library/templates/helpers/sectionListAdminPanel.phtml:7
-#: modules/library/templates/sectionslist.phtml:58
-msgid "Edit"
-msgstr "Изменить"
-
-#: modules/library/templates/booklist.phtml:26
-#: modules/library/templates/lastcom.phtml:17
-#: modules/library/templates/new.phtml:23
-#: modules/library/templates/premod.phtml:30
-#: modules/library/templates/search.phtml:34
-#: modules/library/templates/tags.phtml:23
-#: modules/library/templates/top.phtml:35
-msgid "Author:"
-msgstr "Автор:"
-
-#: modules/library/templates/booklist.phtml:38
-#: modules/library/templates/new.phtml:38
-#: modules/library/templates/premod.phtml:40
-#: modules/library/templates/search.phtml:42
-#: modules/library/templates/sectionslist.phtml:50
-#: modules/library/templates/tags.phtml:38
-msgid "Total"
-msgstr "Всего"
-
-#: modules/library/templates/delete_article.phtml:13
+#: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:55
 #, php-format
 msgid "Article \"%s\" has been deleted."
 msgstr "Статья \"%s\" успешно удалена."
 
-#: modules/library/templates/delete_article.phtml:15
-#: modules/library/templates/delete_section.phtml:23
-#: modules/library/templates/delete_section.phtml:73
-#: modules/library/templates/delete_section.phtml:80
-msgid "Back to Library"
-msgstr "Назад в библиотеку"
-
-#: modules/library/templates/delete_article.phtml:19
-#, php-format
-msgid "Are you sure you want to delete the article \"%s\"? This action cannot be undone."
-msgstr "Вы уверены, что хотите удалить статью \"%s\"? Это действие не может быть отменено."
-
-#: modules/library/templates/delete_article.phtml:21
-#: modules/library/templates/delete_article_image.phtml:21
-#: modules/library/templates/delete_section.phtml:29
-msgid "Yes, Delete"
-msgstr "Да, удалить"
-
-#: modules/library/templates/delete_article_image.phtml:13
+#: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:43
 #, php-format
 msgid "Cover image for article \"%s\" has been deleted."
 msgstr "Изображение обложки для статьи \"%s\" удалено."
 
-#: modules/library/templates/delete_article_image.phtml:15
-#: modules/library/templates/edit_article.phtml:18
-msgid "Back to Article"
-msgstr "Назад к статье"
-
-#: modules/library/templates/delete_article_image.phtml:19
-#, php-format
-msgid "Are you sure you want to delete the cover image for article \"%s\"?"
-msgstr "Вы уверены, что хотите удалить обложку для статьи \"%s\"?"
-
-#: modules/library/templates/delete_section.phtml:21
+#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
 msgstr "Раздел \"%s\" успешно удален."
 
-#: modules/library/templates/delete_section.phtml:27
+#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
-msgid "Are you sure you want to delete the section \"%s\"? This action cannot be undone."
-msgstr "Вы уверены, что хотите удалить раздел \"%s\"? Это действие не может быть отменено."
-
-#: modules/library/templates/delete_section.phtml:37
-#, php-format
-msgid "Contents of section \"%s\" have been moved successfully."
-msgstr "Содержимое раздела \"%s\" было успешно перемещено."
-
-#: modules/library/templates/delete_section.phtml:39
-msgid "Go to Target Section"
-msgstr "Перейти в целевой раздел"
-
-#: modules/library/templates/delete_section.phtml:43
-#, php-format
-msgid "Move all contents of section \"%s\" to the selected section and delete it?"
-msgstr "Переместить все содержимое раздела \"%s\" в выбранный раздел и удалить его?"
-
-#: modules/library/templates/delete_section.phtml:45
-msgid "Yes, Move and Delete"
-msgstr "Да, переместить и удалить"
-
-#: modules/library/templates/delete_section.phtml:55
-#, php-format
-msgid "Move contents of \"%s\" to:"
-msgstr "Переместить содержимое \"%s\" в:"
-
-#: modules/library/templates/delete_section.phtml:66
-#: modules/library/templates/premod.phtml:34
-msgid "Approve"
-msgstr "Одобрить"
-
-#: modules/library/templates/delete_section.phtml:71
-#, php-format
-msgid "No sections available to move the contents of \"%s\" to."
-msgstr "Нет разделов для перемещения содержимого \"%s\"."
-
-#: modules/library/templates/delete_section.phtml:84
-#, php-format
-msgid "Are you sure you want to delete section \"%s\" along with ALL its contents? This action cannot be undone."
-msgstr "Вы уверены, что хотите удалить раздел \"%s\" вместе со всем его содержимым? Это действие не может быть отменено."
-
-#: modules/library/templates/delete_section.phtml:86
-msgid "Yes, Delete Everything"
-msgstr "Да, удалить всё"
-
-#: modules/library/templates/delete_section.phtml:94
-#, php-format
-msgid "Section \"%s\" contains subsections or articles. Choose how to delete it:"
-msgstr "Раздел \"%s\" содержит подразделы или статьи. Выберите, как удалить его:"
-
-#: modules/library/templates/delete_section.phtml:98
-msgid "Move contents to another section, then delete"
-msgstr "Переместить содержимое в другой раздел, затем удалить"
-
-#: modules/library/templates/delete_section.phtml:102
-msgid "Delete section and all its contents"
-msgstr "Удалить раздел и всё его содержимое"
-
-#: modules/library/templates/delete_section.phtml:105
-msgid "Continue"
-msgstr "Продолжить"
-
-#: modules/library/templates/edit_article.phtml:17
-#: modules/library/templates/edit_section.phtml:16
-msgid "Changes saved successfully."
-msgstr "Изменения успешно сохранены"
-
-#: modules/library/templates/edit_article.phtml:59
-msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr "Текст статьи редактироваться не может, большой объем данных !!!"
-
-#: modules/library/templates/edit_article.phtml:71
-#: modules/library/templates/edit_section.phtml:63
-msgid "Move to Section"
-msgstr "Переместить в раздел"
-
-#: modules/library/templates/edit_article.phtml:86
-msgid "Verified"
-msgstr "Проверена"
-
-#: modules/library/templates/edit_article.phtml:94
-msgid "Number of readings"
-msgstr "Число прочтений"
-
-#: modules/library/templates/edit_section.phtml:17
-msgid "Back to Section"
-msgstr "Назад в раздел"
-
-#: modules/library/templates/edit_section.phtml:28
-#: modules/library/templates/section_create.phtml:26
-msgid "Section description"
-msgstr "Описание раздела"
-
-#: modules/library/templates/edit_section.phtml:34
-#: modules/library/templates/section_create.phtml:30
-msgid "Section type"
-msgstr "Тип раздела"
-
-#: modules/library/templates/edit_section.phtml:38
-#: modules/library/templates/section_create.phtml:33
-msgid "Articles"
-msgstr "Статьи"
-
-#: modules/library/templates/edit_section.phtml:43
-#: modules/library/templates/section_create.phtml:37
-msgid "Sections"
-msgstr "Разделы"
-
-#: modules/library/templates/edit_section.phtml:48
-msgid "Allow users to add their Articles?"
-msgstr "Разрешить пользователям добавлять свои статьи?"
-
-#: modules/library/templates/edit_section.phtml:52
-msgid "Yes"
-msgstr "Да"
-
-#: modules/library/templates/edit_section.phtml:57
-msgid "No"
-msgstr "Нет"
-
-#: modules/library/templates/edit_section.phtml:66
-msgid "The ROOT"
-msgstr "Корень"
-
-#: modules/library/templates/helpers/printvote.phtml:2
-msgid "Select a rating:"
-msgstr "Выберите оценку:"
-
-#: modules/library/templates/helpers/printvote.phtml:8
-msgid "Vote"
-msgstr "Голосовать"
-
-#: modules/library/templates/helpers/sectionListAdminPanel.phtml:2
-msgid "Up"
-msgstr "Вверх"
-
-#: modules/library/templates/helpers/sectionListAdminPanel.phtml:5
-msgid "Down"
-msgstr "Вниз"
-
-#: modules/library/templates/lastcom.phtml:29
-#: modules/library/templates/top.phtml:56
-msgid "Back"
-msgstr "Назад"
-
-#: modules/library/templates/new.phtml:20
-#: modules/library/templates/top.phtml:32
-msgid "Section:"
-msgstr "Раздел:"
-
-#: modules/library/templates/new.phtml:43
-#: modules/library/templates/premod.phtml:48
-#: modules/library/templates/search.phtml:65
-#: modules/library/templates/tagcloud.phtml:6
-#: modules/library/templates/tags.phtml:42
-msgid "To Library"
-msgstr "В библиотеку"
-
-#: modules/library/templates/premod.phtml:16
-msgid "All Articles added in database"
-msgstr "Все статьи добавлены в базу данных"
-
-#: modules/library/templates/premod.phtml:19
-msgid "Article"
-msgstr "Статья"
-
-#: modules/library/templates/premod.phtml:19
-msgid "Added to the database"
-msgstr "Добавлена в базу данных"
-
-#: modules/library/templates/premod.phtml:44
-msgid "Approve all"
-msgstr "Одобрить все"
-
-#: modules/library/templates/premod.phtml:46
-msgid "No articles pending moderation."
-msgstr "Нет статей, ожидающих модерации."
-
-#: modules/library/templates/search.phtml:15
-#: modules/library/templates/search.phtml:16
-msgid "Search query"
-msgstr "Запрос"
-
-#: modules/library/templates/search.phtml:22
-msgid "Search in titles Articles"
-msgstr "Искать в заголовках статей"
-
-#: modules/library/templates/search.phtml:56
-msgid "Length of query: 4 min 64 max<br>Search is case-insensitive letters<br>Results are sorted by relevance"
-msgstr "Длина запроса: 4 мин. 64 макс.<br>Поиск нечувствителен к регистру букв<br>Результаты отсортированы по релевантности"
-
-#: modules/library/templates/search.phtml:63
-msgid "New Search"
-msgstr "Новый поиск"
-
-#: modules/library/templates/section_create.phtml:14
-msgid "Section created"
-msgstr "Раздел создан"
-
-#: modules/library/templates/sectionslist.phtml:57
-msgid "Create"
-msgstr "Создать"
-
-#: modules/library/templates/tagcloud.phtml:2
-msgid "Tag Cloud"
-msgstr "Облако тегов"
-
-#: modules/library/templates/tagcloud.phtml:4
-#: modules/library/templates/top.phtml:19
-msgid "Sort"
-msgstr "Сортировка"
-
-
-msgid "Manage the sections and the articles"
-msgstr "Управлять разделами и статьями"
-
-msgid "Read the library"
-msgstr "Читать библиотеку"
-
-msgid "Articles on moderation"
-msgstr "Статьи на модерации"
-
-msgid "articles added today"
-msgstr "статей добавлено сегодня"
-
 msgid "Section \"%s\" has been deleted with all its contents."
 msgstr "Раздел «%s» удалён со всем содержимым."
 
+#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:63
+#, php-format
 msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
 msgstr "Раздел «%s» удалён, содержимое перенесено в «%s»."
 
+#: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:65
 msgid "Choose where the contents of the section go."
 msgstr "Выберите, куда перенести содержимое раздела."
 
-msgid "Delete the article?"
-msgstr "Удалить статью?"
+#: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
+msgid "Author name"
+msgstr "Имя автора"
 
-msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
-msgstr "Вместе с ней удалятся комментарии, теги и оценки. Это нельзя отменить."
+#: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
+msgid "Author last name"
+msgstr "Фамилия автора"
 
-msgid "Move the contents to another section"
-msgstr "Перенести содержимое в другой раздел"
+#: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:91
+msgid "Date"
+msgstr "Дата"
 
-msgid "Section"
-msgstr "Раздел"
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:62
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:76
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:127
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
+msgid "Edit Article"
+msgstr "Редактировать статью"
 
-msgid "Delete together with all the contents"
-msgstr "Удалить вместе со всем содержимым"
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:98
+msgid "Choose a section of articles"
+msgstr "Выберите раздел со статьями"
 
-msgid "Delete the section “%s”?"
-msgstr "Удалить раздел «%s»?"
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
+msgid "The changes are saved, but the cover could not be uploaded."
+msgstr "Изменения сохранены, но обложку загрузить не удалось."
 
-msgid "The section is empty. This cannot be undone."
-msgstr "Раздел пуст. Это нельзя отменить."
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
+#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
+msgid "Changes saved successfully."
+msgstr "Изменения успешно сохранены"
 
-msgid "The section holds sections or articles. Deleting them cannot be undone."
-msgstr "В разделе есть подразделы или статьи. Их удаление нельзя отменить."
+#: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
+msgid "Changes saved. The article is shown once a moderator publishes it."
+msgstr "Изменения сохранены. Статья появится, когда её опубликует модератор."
 
-msgid "Delete the cover image?"
-msgstr "Удалить обложку?"
+#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:43
+#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:57
+#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:98
+#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:99
+msgid "Edit Section"
+msgstr "Изменить раздел"
 
+#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:85
+msgid "Choose a section of sections"
+msgstr "Выберите раздел с подразделами"
+
+#: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
+msgid "The top of the library"
+msgstr "Корень библиотеки"
+
+#: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:30
+#: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
+#: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:34
+#: modules/johncms/library/templates/public/components/toolbar.twig:17
+msgid "Latest comments"
+msgstr "Последние комментарии"
+
+#: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:40
+#: modules/johncms/library/templates/public/components/toolbar.twig:14
+msgid "New Articles"
+msgstr "Новые статьи"
+
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:43
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:62
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:63
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:103
+#: modules/johncms/library/templates/public/components/toolbar.twig:19
+msgid "Moderation Articles"
+msgstr "Модерация статей"
+
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:80
+#, php-format
 msgid "The article \"%s\" is published."
 msgstr "Статья «%s» опубликована."
 
-msgid "Publish all the articles waiting for moderation?"
-msgstr "Опубликовать все статьи, ожидающие модерации?"
+#: modules/johncms/library/src/Application/Controllers/PremodController.php:93
+msgid "All Articles added in database"
+msgstr "Все статьи добавлены в базу данных"
 
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:40
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:58
+#: modules/johncms/library/templates/public/components/toolbar.twig:15
+#: modules/johncms/library/templates/public/search.twig:28
+msgid "Search"
+msgstr "Поиск"
+
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:47
+#, php-format
+msgid "The query takes from %d to %d characters."
+msgstr "Запрос — от %d до %d символов."
+
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:58
+#, php-format
+msgid "Search results for: %s"
+msgstr "Результаты поиска по запросу: %s"
+
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:51
+msgid "Section does not exist"
+msgstr "Раздел не существует"
+
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:35
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:43
+#: modules/johncms/library/templates/public/article-form.twig:68
+#: modules/johncms/library/templates/public/article.twig:108
+msgid "Tags"
+msgstr "Тэги"
+
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:45
+#: modules/johncms/library/templates/public/top.twig:31
+msgid "The list is empty"
+msgstr "Список пуст"
+
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:61
+#, php-format
+msgid "Articles tagged: %s"
+msgstr "Метка статей: %s"
+
+#: modules/johncms/library/src/Application/Controllers/TopController.php:37
+#: modules/johncms/library/templates/public/components/toolbar.twig:16
+msgid "Rating articles"
+msgstr "Рейтинг статей"
+
+#: modules/johncms/library/src/Application/Controllers/TopController.php:54
+msgid "Most readings"
+msgstr "Самые читаемые"
+
+#: modules/johncms/library/src/Application/Controllers/TopController.php:55
+msgid "By rating"
+msgstr "По рейтингу"
+
+#: modules/johncms/library/src/Application/Controllers/TopController.php:56
+msgid "By comments"
+msgstr "По комментариям"
+
+#: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
+#, php-format
 msgid "Thank you! Your score: %d of 5"
 msgstr "Спасибо! Ваша оценка: %d из 5"
 
+#: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:60
 msgid "Choose a score from one to five stars."
 msgstr "Выберите оценку от одной до пяти звёзд."
 
-msgid "open for writing"
-msgstr "можно писать"
+#: modules/johncms/library/src/Application/Dashboard/LibraryMetricsProvider.php:25
+msgid "articles added today"
+msgstr "статей добавлено сегодня"
 
-msgid "Collections"
-msgstr "Подборки"
+#: modules/johncms/library/src/Application/Dashboard/ModerationAttentionProvider.php:34
+#: modules/johncms/library/src/Application/Notifications/ModerationNotificationProvider.php:33
+msgid "Articles on moderation"
+msgstr "Статьи на модерации"
 
-msgid "Sections with the articles of the community"
-msgstr "Тематические разделы со статьями сообщества"
+#: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
+msgid "Library is closed"
+msgstr "Библиотека закрыта"
 
-msgid "%s section"
-msgid_plural "%s sections"
-msgstr[0] "%s раздел"
-msgstr[1] "%s раздела"
-msgstr[2] "%s разделов"
-msgstr[3] "%s разделов"
+#: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
+msgid "Read the library"
+msgstr "Читать библиотеку"
 
-msgid "%s article"
-msgid_plural "%s articles"
-msgstr[0] "%s статья"
-msgstr[1] "%s статьи"
-msgstr[2] "%s статей"
-msgstr[3] "%s статей"
+#: modules/johncms/library/src/Application/Services/LibraryPermissions.php:40
+msgid "Manage the sections and the articles"
+msgstr "Управлять разделами и статьями"
 
-msgid "The library has no sections yet"
-msgstr "В библиотеке пока нет разделов"
+#: modules/johncms/library/src/Install/Installer.php:35
+msgid "Programming"
+msgstr "Программирование"
 
-msgid "a new section of the library"
-msgstr "новый раздел библиотеки"
+#: modules/johncms/library/src/Install/Installer.php:36
+msgid "Articles and guides on development"
+msgstr "Статьи и руководства по разработке"
 
-msgid "%s subsection"
-msgid_plural "%s subsections"
-msgstr[0] "%s подраздел"
-msgstr[1] "%s подраздела"
-msgstr[2] "%s подразделов"
-msgstr[3] "%s подразделов"
+#: modules/johncms/library/src/Install/Installer.php:38
+msgid "Materials on the PHP language"
+msgstr "Материалы по языку PHP"
 
-msgid "The section is empty"
-msgstr "Раздел пуст"
+#: modules/johncms/library/src/Install/Installer.php:40
+msgid "Materials on JavaScript"
+msgstr "Материалы по JavaScript"
 
-msgid "Its subsections will appear here."
-msgstr "Здесь появятся его подразделы."
+#: modules/johncms/library/src/Install/Installer.php:41
+msgid "Prose"
+msgstr "Проза"
 
-msgid "Its articles will appear here."
-msgstr "Здесь появятся его статьи."
+#: modules/johncms/library/src/Install/Installer.php:42
+msgid "Short stories and essays"
+msgstr "Рассказы и очерки"
 
-msgid "Only the moderators write articles in this section."
-msgstr "В этом разделе писать статьи могут только модераторы."
+#: modules/johncms/library/src/Install/Installer.php:43
+msgid "User articles"
+msgstr "Пользовательские статьи"
 
-msgid "%s vote"
-msgid_plural "%s votes"
-msgstr[0] "%s голос"
-msgstr[1] "%s голоса"
-msgstr[2] "%s голосов"
-msgstr[3] "%s голосов"
+#: modules/johncms/library/src/Install/Installer.php:44
+msgid "A section where visitors can publish their own articles"
+msgstr "Раздел, в который посетители могут добавлять свои статьи"
 
-msgid "Rating %s of 5"
-msgstr "Рейтинг %s из 5"
+#: modules/johncms/library/src/Install/Installer.php:72
+msgid "Getting started with PHP"
+msgstr "Быстрый старт с PHP"
 
+#: modules/johncms/library/src/Install/Installer.php:73
+msgid "Installing PHP and your first script"
+msgstr "Установка PHP и первый скрипт"
+
+#: modules/johncms/library/src/Install/Installer.php:74
+msgid "<p>PHP is a popular language for web development. In this article we cover installing the interpreter and running your first script.</p>"
+msgstr "<p>PHP — популярный язык для веб-разработки. В этой статье мы рассмотрим установку интерпретатора и запуск первого скрипта.</p>"
+
+#: modules/johncms/library/src/Install/Installer.php:76
+msgid "Arrays in PHP"
+msgstr "Массивы в PHP"
+
+#: modules/johncms/library/src/Install/Installer.php:77
+msgid "Indexed and associative arrays"
+msgstr "Индексные и ассоциативные массивы"
+
+#: modules/johncms/library/src/Install/Installer.php:78
+msgid "<p>Arrays in PHP can be indexed or associative. Let us look at the main functions for working with them.</p>"
+msgstr "<p>Массивы в PHP бывают индексными и ассоциативными. Разберём основные функции для работы с ними.</p>"
+
+#: modules/johncms/library/src/Install/Installer.php:80
+msgid "JavaScript basics"
+msgstr "Основы JavaScript"
+
+#: modules/johncms/library/src/Install/Installer.php:81
+msgid "Variables and functions"
+msgstr "Переменные и функции"
+
+#: modules/johncms/library/src/Install/Installer.php:82
+msgid "<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>"
+msgstr "<p>JavaScript выполняется в браузере и делает страницы интерактивными. Начнём с переменных и функций.</p>"
+
+#: modules/johncms/library/src/Install/Installer.php:84
+msgid "An autumn evening"
+msgstr "Осенний вечер"
+
+#: modules/johncms/library/src/Install/Installer.php:85
+msgid "A short story"
+msgstr "Небольшой рассказ"
+
+#: modules/johncms/library/src/Install/Installer.php:86
+msgid "<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>"
+msgstr "<p>За окном шёл тёплый осенний дождь, и город неспешно погружался в вечерние сумерки.</p>"
+
+#: modules/johncms/library/src/Install/Installer.php:89
+msgid "My first article"
+msgstr "Моя первая статья"
+
+#: modules/johncms/library/src/Install/Installer.php:90
+msgid "An example of a user publication"
+msgstr "Пример пользовательской публикации"
+
+#: modules/johncms/library/src/Install/Installer.php:91
+msgid "<p>This is an example of an article added by a user. In this section anyone can publish their own material.</p>"
+msgstr "<p>Это пример статьи, добавленной пользователем. В этом разделе каждый желающий может опубликовать свой материал.</p>"
+
+#: modules/johncms/library/src/Install/Installer.php:116
+msgid "<p>Great introduction, straight to the point!</p>"
+msgstr "<p>Отличное введение, всё по делу!</p>"
+
+#: modules/johncms/library/src/Install/Installer.php:117
+msgid "<p>Thanks, I bookmarked the article.</p>"
+msgstr "<p>Спасибо, добавил статью в закладки.</p>"
+
+#: modules/johncms/library/src/Install/Installer.php:118
+msgid "<p>It is great that you can publish your own materials.</p>"
+msgstr "<p>Здорово, что можно публиковать свои материалы.</p>"
+
+#: modules/johncms/library/templates/public/article-form.twig:23
+msgid "In the section"
+msgstr "В разделе"
+
+#: modules/johncms/library/templates/public/article-form.twig:39
+msgid "Article"
+msgstr "Статья"
+
+#: modules/johncms/library/templates/public/article-form.twig:41
+#: modules/johncms/library/templates/public/section-form.twig:23
+msgid "Title"
+msgstr "Заголовок"
+
+#: modules/johncms/library/templates/public/article-form.twig:45
+msgid "Announce"
+msgstr "Анонс"
+
+#: modules/johncms/library/templates/public/article-form.twig:46
+msgid "Two lines under the title in the listings; up to 500 characters."
+msgstr "Две строки под заголовком в списках; до 500 символов."
+
+#: modules/johncms/library/templates/public/article-form.twig:51
+msgid "Text"
+msgstr "Текст"
+
+#: modules/johncms/library/templates/public/article-form.twig:54
+msgid "The text of the Article can not be edited, a large amount of data !!!"
+msgstr "Текст статьи редактироваться не может, большой объем данных !!!"
+
+#: modules/johncms/library/templates/public/article-form.twig:60
+msgid "Select the text file"
+msgstr "Выберите текстовый файл"
+
+#: modules/johncms/library/templates/public/article-form.twig:63
+msgid "A .txt file takes the place of the text above."
+msgstr "Файл .txt заменяет текст выше."
+
+#: modules/johncms/library/templates/public/article-form.twig:68
+msgid "Separated by commas."
+msgstr "Через запятую."
+
+#: modules/johncms/library/templates/public/article-form.twig:73
+msgid "Cover"
+msgstr "Обложка"
+
+#: modules/johncms/library/templates/public/article-form.twig:79
+msgid "Delete Cover Image"
+msgstr "Удалить изображение обложки"
+
+#: modules/johncms/library/templates/public/article-form.twig:85
+msgid "Replace the cover"
+msgstr "Заменить обложку"
+
+#: modules/johncms/library/templates/public/article-form.twig:85
+msgid "To upload a photo"
+msgstr "Загрузить фотографию"
+
+#: modules/johncms/library/templates/public/article-form.twig:91
+msgid "Settings"
+msgstr "Настройки"
+
+#: modules/johncms/library/templates/public/article-form.twig:95
+#: modules/johncms/library/templates/public/components/section-delete.twig:20
+#: modules/johncms/library/templates/public/section-form.twig:21
+msgid "Section"
+msgstr "Раздел"
+
+#: modules/johncms/library/templates/public/article-form.twig:107
+msgid "Commenting on the Article"
+msgstr "Комментируем статью"
+
+#: modules/johncms/library/templates/public/article-form.twig:113
+msgid "Verified"
+msgstr "Проверена"
+
+#: modules/johncms/library/templates/public/article-form.twig:116
+msgid "Number of readings"
+msgstr "Число прочтений"
+
+#: modules/johncms/library/templates/public/article-form.twig:120
+msgid "The section, the publication and the comments of the article are set by the moderators."
+msgstr "Раздел, публикацию и комментарии статьи настраивают модераторы."
+
+#: modules/johncms/library/templates/public/article-form.twig:126
+#: modules/johncms/library/templates/public/section-form.twig:74
+msgid "Cancel"
+msgstr "Отмена"
+
+#: modules/johncms/library/templates/public/article-form.twig:129
+msgid "Publish"
+msgstr "Опубликовать"
+
+#: modules/johncms/library/templates/public/article-form.twig:129
+#: modules/johncms/library/templates/public/section-form.twig:77
+msgid "Save"
+msgstr "Сохранить"
+
+#: modules/johncms/library/templates/public/article-form.twig:136
+msgid "Delete the cover image?"
+msgstr "Удалить обложку?"
+
+#: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
 msgstr "Из раздела «%s»"
 
+#: modules/johncms/library/templates/public/article.twig:24
 msgid "published %s"
 msgstr "опубликовано %s"
 
+#: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
 msgstr[0] "%s прочтение"
@@ -907,30 +560,110 @@ msgstr[1] "%s прочтения"
 msgstr[2] "%s прочтений"
 msgstr[3] "%s прочтений"
 
+#: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
 msgstr "Статья ждёт модерации: её видят только модераторы."
 
+#: modules/johncms/library/templates/public/article.twig:51
+msgid "Download file"
+msgstr "Скачать файл"
+
+#: modules/johncms/library/templates/public/article.twig:64
+#: modules/johncms/library/templates/public/articles.twig:63
+#: modules/johncms/library/templates/public/components/section-card.twig:42
+#: modules/johncms/library/templates/public/premod.twig:51
+#: modules/johncms/library/templates/public/sections.twig:55
+msgid "Edit"
+msgstr "Изменить"
+
+#: modules/johncms/library/templates/public/article.twig:70
+#: modules/johncms/library/templates/public/premod.twig:55
+msgid "Delete the article?"
+msgstr "Удалить статью?"
+
+#: modules/johncms/library/templates/public/article.twig:71
+#: modules/johncms/library/templates/public/premod.twig:56
+msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
+msgstr "Вместе с ней удалятся комментарии, теги и оценки. Это нельзя отменить."
+
+#: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
 msgstr "О статье"
 
+#: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
 msgstr "Добавил"
 
+#: modules/johncms/library/templates/public/article.twig:95
 msgid "Rating"
 msgstr "Рейтинг"
 
+#: modules/johncms/library/templates/public/article.twig:98
+#: modules/johncms/library/templates/public/components/article-card.twig:34
+msgid "%s vote"
+msgid_plural "%s votes"
+msgstr[0] "%s голос"
+msgstr[1] "%s голоса"
+msgstr[2] "%s голосов"
+msgstr[3] "%s голосов"
+
+#: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
 msgstr "Прочитано"
 
+#: modules/johncms/library/templates/public/article.twig:104
+#: modules/johncms/library/templates/public/components/article-card.twig:30
+msgid "Comments"
+msgstr "Комментарии"
+
+#: modules/johncms/library/templates/public/articles.twig:24
+#: modules/johncms/library/templates/public/index.twig:20
+#: modules/johncms/library/templates/public/sections.twig:23
+msgid "%s article"
+msgid_plural "%s articles"
+msgstr[0] "%s статья"
+msgstr[1] "%s статьи"
+msgstr[2] "%s статей"
+msgstr[3] "%s статей"
+
+#: modules/johncms/library/templates/public/articles.twig:41
+msgid "Total"
+msgstr "Всего"
+
+#: modules/johncms/library/templates/public/articles.twig:48
+#: modules/johncms/library/templates/public/sections.twig:43
+msgid "The section is empty"
+msgstr "Раздел пуст"
+
+#: modules/johncms/library/templates/public/articles.twig:49
+msgid "Its articles will appear here."
+msgstr "Здесь появятся его статьи."
+
+#: modules/johncms/library/templates/public/articles.twig:77
+msgid "Only the moderators write articles in this section."
+msgstr "В этом разделе писать статьи могут только модераторы."
+
+#: modules/johncms/library/templates/public/components/article-card.twig:21
+msgid "Author:"
+msgstr "Автор:"
+
+#: modules/johncms/library/templates/public/components/article-card.twig:29
+msgid "Readings"
+msgstr "Прочтения"
+
+#: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
 msgstr "перейти к обсуждению"
 
+#: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Your score: %d of 5"
 msgstr "Ваша оценка: %d из 5"
 
+#: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Rate the article"
 msgstr "Оцените статью"
 
+#: modules/johncms/library/templates/public/components/rating-vote.twig:18
 msgid "%d star"
 msgid_plural "%d stars"
 msgstr[0] "%d звезда"
@@ -938,128 +671,217 @@ msgstr[1] "%d звезды"
 msgstr[2] "%d звёзд"
 msgstr[3] "%d звёзд"
 
+#: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star to change the score"
 msgstr "нажмите на звезду, чтобы изменить оценку"
 
+#: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star from 1 to 5"
 msgstr "нажмите на звезду от 1 до 5"
 
-msgid "The query takes from %d to %d characters."
-msgstr "Запрос — от %d до %d символов."
+#: modules/johncms/library/templates/public/components/section-card.twig:15
+#: modules/johncms/library/templates/public/section-form.twig:55
+msgid "Articles"
+msgstr "Статьи"
 
-msgid "Readings"
-msgstr "Прочтения"
+#: modules/johncms/library/templates/public/components/section-card.twig:18
+msgid "open for writing"
+msgstr "можно писать"
 
+#: modules/johncms/library/templates/public/components/section-card.twig:36
+msgid "Up"
+msgstr "Вверх"
+
+#: modules/johncms/library/templates/public/components/section-card.twig:36
+msgid "Down"
+msgstr "Вниз"
+
+#: modules/johncms/library/templates/public/components/section-delete.twig:18
+msgid "Move the contents to another section"
+msgstr "Перенести содержимое в другой раздел"
+
+#: modules/johncms/library/templates/public/components/section-delete.twig:28
+msgid "Delete together with all the contents"
+msgstr "Удалить вместе со всем содержимым"
+
+#: modules/johncms/library/templates/public/components/section-delete.twig:35
+msgid "Delete the section “%s”?"
+msgstr "Удалить раздел «%s»?"
+
+#: modules/johncms/library/templates/public/components/section-delete.twig:36
+msgid "The section is empty. This cannot be undone."
+msgstr "Раздел пуст. Это нельзя отменить."
+
+#: modules/johncms/library/templates/public/components/section-delete.twig:36
+msgid "The section holds sections or articles. Deleting them cannot be undone."
+msgstr "В разделе есть подразделы или статьи. Их удаление нельзя отменить."
+
+#: modules/johncms/library/templates/public/components/stars.twig:8
+msgid "Rating %s of 5"
+msgstr "Рейтинг %s из 5"
+
+#: modules/johncms/library/templates/public/components/toolbar.twig:13
+msgid "Collections"
+msgstr "Подборки"
+
+#: modules/johncms/library/templates/public/index.twig:16
+msgid "Sections with the articles of the community"
+msgstr "Тематические разделы со статьями сообщества"
+
+#: modules/johncms/library/templates/public/index.twig:19
+msgid "%s section"
+msgid_plural "%s sections"
+msgstr[0] "%s раздел"
+msgstr[1] "%s раздела"
+msgstr[2] "%s разделов"
+msgstr[3] "%s разделов"
+
+#: modules/johncms/library/templates/public/index.twig:43
+msgid "The library has no sections yet"
+msgstr "В библиотеке пока нет разделов"
+
+#: modules/johncms/library/templates/public/index.twig:53
+msgid "a new section of the library"
+msgstr "новый раздел библиотеки"
+
+#: modules/johncms/library/templates/public/latest-comments.twig:19
 msgid "No comments yet"
 msgstr "Комментариев пока нет"
 
+#: modules/johncms/library/templates/public/latest-comments.twig:20
 msgid "The comments on the articles will appear here."
 msgstr "Здесь появятся комментарии к статьям."
 
+#: modules/johncms/library/templates/public/new.twig:19
 msgid "Over the last three days"
 msgstr "За последние три дня"
 
+#: modules/johncms/library/templates/public/new.twig:23
 msgid "No new articles"
 msgstr "Новых статей нет"
 
+#: modules/johncms/library/templates/public/new.twig:23
 msgid "The articles published over the last three days will appear here."
 msgstr "Здесь появятся статьи, опубликованные за последние три дня."
 
+#: modules/johncms/library/templates/public/premod.twig:24
+msgid "Publish all the articles waiting for moderation?"
+msgstr "Опубликовать все статьи, ожидающие модерации?"
+
+#: modules/johncms/library/templates/public/premod.twig:26
+#: modules/johncms/library/templates/public/premod.twig:28
+msgid "Approve all"
+msgstr "Одобрить все"
+
+#: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
 msgstr "Ждут модерации"
 
+#: modules/johncms/library/templates/public/premod.twig:70
+msgid "No articles pending moderation."
+msgstr "Нет статей, ожидающих модерации."
+
+#: modules/johncms/library/templates/public/premod.twig:71
 msgid "The articles the members write appear here before they are published."
 msgstr "Статьи участников появляются здесь до публикации."
 
+#: modules/johncms/library/templates/public/premod.twig:47
+msgid "Approve"
+msgstr "Одобрить"
+
+#: modules/johncms/library/templates/public/search.twig:26
+msgid "Search query"
+msgstr "Запрос"
+
+#: modules/johncms/library/templates/public/search.twig:34
+msgid "Search in titles Articles"
+msgstr "Искать в заголовках статей"
+
+#: modules/johncms/library/templates/public/search.twig:41
 msgid "Found"
 msgstr "Найдено"
 
+#: modules/johncms/library/templates/public/search.twig:45
 msgid "Nothing found"
 msgstr "Ничего не найдено"
 
+#: modules/johncms/library/templates/public/search.twig:45
 msgid "Try another word or search in the titles only."
 msgstr "Попробуйте другое слово или ищите только в заголовках."
 
+#: modules/johncms/library/templates/public/search.twig:50
 msgid "Search the library"
 msgstr "Поиск по библиотеке"
 
+#: modules/johncms/library/templates/public/search.twig:51
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
 msgstr "В текстах или заголовках статей, без учёта регистра; от 4 до 64 символов. Лучшие совпадения — первыми."
 
-msgid "No articles carry this tag"
-msgstr "Статей с этим тегом нет"
+#: modules/johncms/library/templates/public/section-form.twig:27
+msgid "Section description"
+msgstr "Описание раздела"
 
-msgid "Top articles"
-msgstr "Лучшие статьи"
-
-msgid "The articles read, rated and discussed will appear here."
-msgstr "Здесь появятся читаемые, оценённые и обсуждаемые статьи."
-
-msgid "You cannot add the Article so often. Please, wait %value% seconds."
-msgstr "Нельзя добавлять статьи так часто. Подождите %value% сек."
-
-msgid "The article is saved, but its cover could not be uploaded."
-msgstr "Статья сохранена, но обложку загрузить не удалось."
-
-msgid "Section \"%s\" has been created."
-msgstr "Раздел «%s» создан."
-
-msgid "Choose a section of articles"
-msgstr "Выберите раздел со статьями"
-
-msgid "The changes are saved, but the cover could not be uploaded."
-msgstr "Изменения сохранены, но обложку загрузить не удалось."
-
-msgid "Choose a section of sections"
-msgstr "Выберите раздел с подразделами"
-
-msgid "The top of the library"
-msgstr "Корень библиотеки"
-
-msgid "In the section"
-msgstr "В разделе"
-
-msgid "Two lines under the title in the listings; up to 500 characters."
-msgstr "Две строки под заголовком в списках; до 500 символов."
-
-msgid "A .txt file takes the place of the text above."
-msgstr "Файл .txt заменяет текст выше."
-
-msgid "Separated by commas."
-msgstr "Через запятую."
-
-msgid "Cover"
-msgstr "Обложка"
-
-msgid "Replace the cover"
-msgstr "Заменить обложку"
-
-msgid "Settings"
-msgstr "Настройки"
-
-msgid "The section, the publication and the comments of the article are set by the moderators."
-msgstr "Раздел, публикацию и комментарии статьи настраивают модераторы."
-
-msgid "Publish"
-msgstr "Опубликовать"
-
+#: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
 msgstr "Показывается под названием в списке и под заголовком раздела."
 
+#: modules/johncms/library/templates/public/section-form.twig:33
+msgid "Move to Section"
+msgstr "Переместить в раздел"
+
+#: modules/johncms/library/templates/public/section-form.twig:45
+msgid "Section type"
+msgstr "Тип раздела"
+
+#: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds sections."
 msgstr "В разделе — подразделы."
 
+#: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds articles."
 msgstr "В разделе — статьи."
 
+#: modules/johncms/library/templates/public/section-form.twig:49
 msgid "What a section holds is chosen while it is empty."
 msgstr "Тип раздела выбирается, пока он пуст."
 
+#: modules/johncms/library/templates/public/section-form.twig:59
+msgid "Sections"
+msgstr "Разделы"
+
+#: modules/johncms/library/templates/public/section-form.twig:66
 msgid "Members write articles here"
 msgstr "Участники могут писать сюда статьи"
 
+#: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
 msgstr "Для раздела со статьями; написанное публикует модератор."
 
-msgid "Changes saved. The article is shown once a moderator publishes it."
-msgstr "Изменения сохранены. Статья появится, когда её опубликует модератор."
+#: modules/johncms/library/templates/public/sections.twig:22
+msgid "%s subsection"
+msgid_plural "%s subsections"
+msgstr[0] "%s подраздел"
+msgstr[1] "%s подраздела"
+msgstr[2] "%s подразделов"
+msgstr[3] "%s подразделов"
+
+#: modules/johncms/library/templates/public/sections.twig:44
+msgid "Its subsections will appear here."
+msgstr "Здесь появятся его подразделы."
+
+#: modules/johncms/library/templates/public/tags.twig:25
+msgid "No articles carry this tag"
+msgstr "Статей с этим тегом нет"
+
+#: modules/johncms/library/templates/public/top.twig:17
+msgid "Sort"
+msgstr "Сортировка"
+
+#: modules/johncms/library/templates/public/top.twig:26
+msgid "Top articles"
+msgstr "Лучшие статьи"
+
+#: modules/johncms/library/templates/public/top.twig:31
+msgid "The articles read, rated and discussed will appear here."
+msgstr "Здесь появятся читаемые, оценённые и обсуждаемые статьи."
+

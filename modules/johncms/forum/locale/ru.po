@@ -5,1662 +5,1000 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ru\n"
-"X-Crowdin-File: /9.x/modules/forum/locale/forum.pot\n"
-"X-Crowdin-File-ID: 482\n"
+"X-Crowdin-File: /10.x/modules/johncms/forum/locale/forum.pot\n"
+"X-Crowdin-File-ID: 583\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:41\n"
 
-#: modules/forum/src/Application/Controllers/AddFileController.php:47
-#: modules/forum/src/Application/Controllers/AddFileController.php:58
-#: modules/forum/src/Application/Controllers/AddFileController.php:81
-#: modules/forum/src/Application/Controllers/AddVoteController.php:41
-#: modules/forum/src/Application/Controllers/AddVoteController.php:53
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:44
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:67
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:81
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:96
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:110
-#: modules/forum/src/Application/Controllers/ChangeTopicController.php:44
-#: modules/forum/src/Application/Controllers/ClearFilterByAuthorController.php:47
-#: modules/forum/src/Application/Controllers/ClearFilterByAuthorController.php:63
-#: modules/forum/src/Application/Controllers/CloseTopicController.php:41
-#: modules/forum/src/Application/Controllers/CuratorsController.php:39
-#: modules/forum/src/Application/Controllers/CuratorsController.php:51
-#: modules/forum/src/Application/Controllers/DeletePostController.php:60
-#: modules/forum/src/Application/Controllers/DeletePostController.php:79
-#: modules/forum/src/Application/Controllers/DeletePostFileController.php:63
-#: modules/forum/src/Application/Controllers/DeletePostFileController.php:82
-#: modules/forum/src/Application/Controllers/DeleteTopicController.php:48
-#: modules/forum/src/Application/Controllers/DeleteTopicController.php:60
-#: modules/forum/src/Application/Controllers/DeleteVoteController.php:41
-#: modules/forum/src/Application/Controllers/DeleteVoteController.php:52
-#: modules/forum/src/Application/Controllers/DeleteVoteController.php:66
-#: modules/forum/src/Application/Controllers/EditPostController.php:68
-#: modules/forum/src/Application/Controllers/EditPostController.php:102
-#: modules/forum/src/Application/Controllers/EditVoteController.php:43
-#: modules/forum/src/Application/Controllers/EditVoteController.php:55
-#: modules/forum/src/Application/Controllers/FilterByAuthorController.php:47
-#: modules/forum/src/Application/Controllers/ForumFilesController.php:58
-#: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:51
-#: modules/forum/src/Application/Controllers/MoveTopicController.php:47
-#: modules/forum/src/Application/Controllers/MoveTopicController.php:68
-#: modules/forum/src/Application/Controllers/MoveTopicController.php:84
-#: modules/forum/src/Application/Controllers/NewMessageController.php:60
-#: modules/forum/src/Application/Controllers/NewMessageController.php:75
-#: modules/forum/src/Application/Controllers/NewMessageController.php:89
-#: modules/forum/src/Application/Controllers/NewMessageController.php:112
-#: modules/forum/src/Application/Controllers/NewMessageController.php:126
-#: modules/forum/src/Application/Controllers/NewTopicController.php:76
-#: modules/forum/src/Application/Controllers/PinTopicController.php:39
-#: modules/forum/src/Application/Controllers/PollVotersController.php:53
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:60
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:78
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:91
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:105
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:140
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:154
-#: modules/forum/src/Application/Controllers/RestorePostController.php:60
-#: modules/forum/src/Application/Controllers/RestorePostController.php:79
-#: modules/forum/src/Application/Controllers/RestoreTopicController.php:39
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:47
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:63
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:78
-#: modules/forum/src/Application/Controllers/SubmitVoteController.php:42
-#: modules/forum/src/Application/Controllers/SubmitVoteController.php:58
-#: modules/forum/templates/edit_post.phtml:49
-#: modules/forum/templates/new_topic.phtml:111
-#: modules/forum/templates/reply_message.phtml:58
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:46
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:57
+#: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:37
+#: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:66
+#: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:44
+#: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:37
+#: modules/johncms/forum/src/Application/Controllers/CloseTopicController.php:35
+#: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:37
+#: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:48
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:55
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:52
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:48
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:59
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:37
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:48
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:37
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:47
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:76
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:45
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:56
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:41
+#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:54
+#: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:38
+#: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:54
+#: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:69
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:77
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:95
+#: modules/johncms/forum/src/Application/Controllers/PinTopicController.php:33
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:52
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:75
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:102
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:49
+#: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:36
+#: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:37
+#: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:52
+#: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:40
 msgid "Back"
 msgstr "Назад"
 
-#: modules/forum/src/Application/Controllers/AddFileController.php:55
-#: modules/forum/src/Application/Controllers/AddFileController.php:89
-msgid "Add file"
-msgstr "Добавить файл"
-
-#: modules/forum/src/Application/Controllers/AddFileController.php:56
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:56
-msgid "The time allotted for the file upload has expired"
-msgstr "Время отведенное для выгрузки файла истекло"
-
-#: modules/forum/src/Application/Controllers/AddFileController.php:90
-#: modules/forum/src/Application/Controllers/AddFileController.php:91
-#: modules/forum/src/Application/Controllers/UploadFileController.php:57
-#: modules/forum/src/Application/Controllers/UploadFileController.php:88
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:55
-#: modules/forum/src/Application/UseCases/AttachFileToPostUseCase.php:46
-#: modules/forum/src/Application/UseCases/AttachFileToPostUseCase.php:72
-msgid "Error uploading file"
-msgstr "Ошибка выгрузки файла"
-
-#: modules/forum/src/Application/Controllers/AddFileController.php:93
-#: modules/forum/src/Application/Controllers/AddVoteController.php:105
-#: modules/forum/src/Application/Controllers/EditPostController.php:85
-#: modules/forum/src/Application/Controllers/ForumSearchController.php:58
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:127
-msgid "Repeat"
-msgstr "Повторить"
-
-#: modules/forum/src/Application/Controllers/AddFileController.php:106
-#: modules/forum/src/Application/Controllers/AddFileController.php:107
-#: modules/forum/src/Application/Controllers/AddVoteController.php:122
-#: modules/forum/src/Application/Controllers/AddVoteController.php:123
-#: modules/forum/templates/new_topic.phtml:102
-#: modules/forum/templates/reply_message.phtml:52
-#: modules/forum/templates/topic.phtml:137
-#: modules/forum/templates/topic.phtml:449
-msgid "Add File"
-msgstr "Добавить файл"
-
-#: modules/forum/src/Application/Controllers/AddVoteController.php:49
-#: modules/forum/src/Application/Controllers/AddVoteController.php:50
-#: modules/forum/src/Application/Controllers/AddVoteController.php:87
-#: modules/forum/src/Application/Controllers/AddVoteController.php:88
-#: modules/forum/src/Application/Controllers/AddVoteController.php:100
-#: modules/forum/src/Application/Controllers/AddVoteController.php:101
-#: modules/forum/templates/topic.phtml:396
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:53
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:54
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:96
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:111
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:112
+#: modules/johncms/forum/templates/public/add-poll.twig:30
+#: modules/johncms/forum/templates/public/topic.twig:84
 msgid "Add Poll"
 msgstr "Добавить опрос"
 
-#: modules/forum/src/Application/Controllers/AddVoteController.php:51
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:65
-#: modules/forum/src/Application/Controllers/ChangeTopicController.php:42
-#: modules/forum/src/Application/Controllers/ClearFilterByAuthorController.php:45
-#: modules/forum/src/Application/Controllers/ClearFilterByAuthorController.php:61
-#: modules/forum/src/Application/Controllers/DeletePostController.php:77
-#: modules/forum/src/Application/Controllers/DeletePostFileController.php:80
-#: modules/forum/src/Application/Controllers/DeleteVoteController.php:50
-#: modules/forum/src/Application/Controllers/EditPostController.php:100
-#: modules/forum/src/Application/Controllers/EditVoteController.php:53
-#: modules/forum/src/Application/Controllers/FilterByAuthorController.php:45
-#: modules/forum/src/Application/Controllers/ForumFilesController.php:56
-#: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:49
-#: modules/forum/src/Application/Controllers/MoveTopicController.php:64
-#: modules/forum/src/Application/Controllers/MoveTopicController.php:66
-#: modules/forum/src/Application/Controllers/MoveTopicController.php:80
-#: modules/forum/src/Application/Controllers/MoveTopicController.php:82
-#: modules/forum/src/Application/Controllers/PollVotersController.php:62
-#: modules/forum/src/Application/Controllers/RestorePostController.php:77
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:45
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:61
-#: modules/forum/src/Application/Controllers/ShowPostController.php:45
-#: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:51
-#: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:77
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:42
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:52
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:53
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:55
+#: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:42
+#: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:35
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:46
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:45
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:54
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:39
+#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:52
+#: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:50
+#: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:52
+#: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:65
+#: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:67
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:60
+#: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:35
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:47
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:72
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:42
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:52
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:53
 msgid "Wrong data"
 msgstr "Неверные данные"
 
-#: modules/forum/src/Application/Controllers/AddVoteController.php:90
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:80
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:83
+msgid "Enter the question of the poll."
+msgstr "Введите вопрос опроса."
+
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:83
+msgid "A poll needs two answers at least."
+msgstr "В опросе должно быть не меньше двух ответов."
+
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:88
 msgid "Poll added"
 msgstr "Опрос добавлен"
 
-#: modules/forum/src/Application/Controllers/AddVoteController.php:92
-#: modules/forum/src/Application/Controllers/EditVoteController.php:108
-msgid "Continue"
-msgstr "Продолжить"
-
-#: modules/forum/src/Application/Controllers/AddVoteController.php:103
-msgid "The required fields are not filled"
-msgstr "Не заполнены обязательные поля"
-
-#: modules/forum/src/Application/Controllers/AddVoteController.php:114
-#: modules/forum/src/Application/Controllers/EditVoteController.php:137
-#: modules/forum/src/Application/Controllers/EditVoteController.php:149
+#: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:103
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:101
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:110
 msgid "Answer"
 msgstr "Ответ"
 
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:62
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:63
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:76
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:77
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:91
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:92
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:105
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:106
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:118
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:119
-msgid "Delete posts"
-msgstr "Удалить посты"
+#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:70
+msgid "The section was deleted"
+msgstr "Раздел удалён"
 
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:79
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:108
-msgid "You did not choose something to delete"
-msgstr "Вы ничего не выбрали для удаления"
-
-#: modules/forum/src/Application/Controllers/BulkDeletePostsController.php:94
-msgid "Marked posts are deleted"
-msgstr "Отмеченные посты удалены"
-
-#: modules/forum/src/Application/Controllers/ChangeTopicController.php:40
-#: modules/forum/src/Application/Controllers/ChangeTopicController.php:41
-#: modules/forum/src/Application/Controllers/ChangeTopicController.php:98
-#: modules/forum/src/Application/Controllers/ChangeTopicController.php:99
-#: modules/forum/templates/topic.phtml:403
-msgid "Change the topic"
-msgstr "Изменить тему"
-
-#: modules/forum/src/Application/Controllers/ClearFilterByAuthorController.php:42
-#: modules/forum/src/Application/Controllers/ClearFilterByAuthorController.php:43
-#: modules/forum/src/Application/Controllers/ClearFilterByAuthorController.php:59
-#: modules/forum/src/Application/Controllers/ClearFilterByAuthorController.php:60
-#: modules/forum/src/Application/Controllers/FilterByAuthorController.php:43
-#: modules/forum/src/Application/Controllers/FilterByAuthorController.php:44
-#: modules/forum/src/Application/Controllers/FilterByAuthorController.php:64
-#: modules/forum/src/Application/Controllers/FilterByAuthorController.php:69
-#: modules/forum/src/Application/Controllers/FilterByAuthorController.php:70
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:42
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:43
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:59
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:60
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:73
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:74
-#: modules/forum/templates/topic.phtml:479
-msgid "Filter by author"
-msgstr "Фильтр по автору"
-
-#: modules/forum/src/Application/Controllers/ClearForumSearchHistoryController.php:44
-#: modules/forum/src/Application/Controllers/ClearForumSearchHistoryController.php:45
-#: modules/forum/src/Application/Controllers/ForumSearchController.php:55
-#: modules/forum/src/Application/Controllers/ForumSearchController.php:64
-#: modules/forum/src/Application/Controllers/ForumSearchController.php:68
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:91
-msgid "Forum search"
-msgstr "Поиск форума"
-
-#: modules/forum/src/Application/Controllers/CuratorsController.php:47
-#: modules/forum/src/Application/Controllers/CuratorsController.php:48
-#: modules/forum/src/Application/Controllers/CuratorsController.php:93
-#: modules/forum/src/Application/Controllers/CuratorsController.php:94
-#: modules/forum/src/Application/Controllers/DeleteTopicController.php:56
-#: modules/forum/src/Application/Controllers/DeleteTopicController.php:57
-#: modules/forum/templates/topic.phtml:468
-msgid "Curators"
-msgstr "Кураторы"
-
-#: modules/forum/src/Application/Controllers/CuratorsController.php:49
-#: modules/forum/src/Application/Controllers/DeleteTopicController.php:58
-#: modules/forum/src/Application/ForumUtils.php:71
-msgid "Topic has been deleted or does not exists"
-msgstr "Тема удалена, или не существует"
-
-#: modules/forum/src/Application/Controllers/DeletePostController.php:46
-#: modules/forum/src/Application/Controllers/DeletePostController.php:57
-#: modules/forum/src/Application/Controllers/DeletePostFileController.php:49
-#: modules/forum/src/Application/Controllers/DeletePostFileController.php:60
-#: modules/forum/src/Application/Controllers/EditPostController.php:54
-#: modules/forum/src/Application/Controllers/EditPostController.php:65
-#: modules/forum/src/Application/Controllers/RestorePostController.php:46
-#: modules/forum/src/Application/Controllers/RestorePostController.php:57
-msgid "Error"
-msgstr "Ошибка"
-
-#: modules/forum/src/Application/Controllers/DeletePostController.php:47
-#: modules/forum/src/Application/Controllers/DeletePostFileController.php:50
-#: modules/forum/src/Application/Controllers/EditPostController.php:55
-#: modules/forum/src/Application/Controllers/RestorePostController.php:47
-msgid "Message does not exists or has been deleted"
-msgstr "Пост не существует, или был удален"
-
-#: modules/forum/src/Application/Controllers/DeletePostController.php:49
-#: modules/forum/src/Application/Controllers/DeletePostFileController.php:52
-#: modules/forum/src/Application/Controllers/DownloadFileController.php:50
-#: modules/forum/src/Application/Controllers/EditPostController.php:57
-#: modules/forum/src/Application/Controllers/FilterByAuthorController.php:62
-#: modules/forum/src/Application/Controllers/ForumFilesController.php:63
-#: modules/forum/src/Application/Controllers/ForumIndexController.php:42
-#: modules/forum/src/Application/Controllers/ForumIndexController.php:55
-#: modules/forum/src/Application/Controllers/ForumIndexController.php:56
-#: modules/forum/src/Application/Controllers/ForumSearchController.php:63
-#: modules/forum/src/Application/Controllers/ForumSectionController.php:43
-#: modules/forum/src/Application/Controllers/ForumTopicController.php:72
-#: modules/forum/src/Application/Controllers/LatestTopicsController.php:28
-#: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:66
-#: modules/forum/src/Application/Controllers/PollVotersController.php:64
-#: modules/forum/src/Application/Controllers/PollVotersController.php:70
-#: modules/forum/src/Application/Controllers/RestorePostController.php:49
-#: modules/forum/src/Application/Controllers/ShowPostController.php:47
-#: modules/forum/src/Application/Controllers/ShowPostController.php:64
-#: modules/forum/src/Application/Controllers/SubmitVoteController.php:53
-#: modules/forum/src/Application/Controllers/SubmitVoteController.php:54
-#: modules/forum/src/Application/Controllers/TopicsPeriodController.php:58
-#: modules/forum/src/Application/Controllers/UnreadTopicsController.php:54
-#: modules/forum/src/Application/Controllers/ViewForumVisitorsController.php:54
-#: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:53
-#: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:79
-#: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:86
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:36
-#: modules/forum/src/Application/ForumUtils.php:69
-#: modules/forum/templates/files_list.phtml:158
-#: modules/forum/templates/forum_search.phtml:93
-#: modules/forum/templates/new_topics.phtml:124
-#: modules/forum/templates/show_post.phtml:152
+#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:107
+#: modules/johncms/forum/src/Application/Controllers/Admin/ForumDashboardController.php:34
+#: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:61
+#: modules/johncms/forum/src/Application/Controllers/Admin/HiddenListController.php:78
+#: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:54
+#: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:112
+#: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:127
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:45
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:42
+#: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:46
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:66
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:136
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:57
+#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:59
+#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:36
+#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:44
+#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:45
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:36
+#: modules/johncms/forum/src/Application/Controllers/ForumSectionController.php:47
+#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:85
+#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:91
+#: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:24
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:186
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:179
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:62
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:176
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:39
+#: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:55
+#: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:54
+#: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:51
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:49
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:74
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:36
+#: modules/johncms/forum/src/Application/Menu/ForumMenuItemProvider.php:27
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:60
+#: modules/johncms/forum/src/Application/Services/ForumTopicBreadcrumbs.php:23
 msgid "Forum"
 msgstr "Форум"
 
-#: modules/forum/src/Application/Controllers/DeletePostController.php:75
-#: modules/forum/src/Application/Controllers/DeletePostController.php:93
-#: modules/forum/src/Application/Controllers/DeletePostController.php:94
-msgid "Delete Message"
-msgstr "Удалить сообщение"
+#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
+msgid "Delete category"
+msgstr "Удалить категорию"
 
-#: modules/forum/src/Application/Controllers/DeletePostFileController.php:78
-#: modules/forum/src/Application/Controllers/DeletePostFileController.php:94
-#: modules/forum/src/Application/Controllers/DeletePostFileController.php:95
-msgid "Delete file"
-msgstr "Удалить файл"
+#: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
+msgid "Delete section"
+msgstr "Удалить раздел"
 
-#: modules/forum/src/Application/Controllers/DeleteTopicController.php:80
-#: modules/forum/src/Application/Controllers/DeleteTopicController.php:81
-#: modules/forum/templates/topic.phtml:415
+#: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:51
+msgid "ERROR: Can not write file `forum.local.php`"
+msgstr "ОШИБКА: Невозможно записать forum.local.php"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:54
+msgid "Settings are saved successfully"
+msgstr "Настройки успешно сохранены"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:60
+msgid "Forum Settings"
+msgstr "Настройки форума"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/HiddenListController.php:77
+#: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:55
+msgid "Hidden"
+msgstr "Скрытое"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
+#: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
+msgid "Delete the hidden posts"
+msgstr "Удалить скрытые сообщения"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
+#: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
+msgid "Delete the hidden topics"
+msgstr "Удалить скрытые темы"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
+msgid "The hidden posts were deleted"
+msgstr "Скрытые сообщения удалены"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
+msgid "The hidden topics were deleted"
+msgstr "Скрытые темы удалены"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:54
+msgid "The section was created"
+msgstr "Раздел создан"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:76
+msgid "The section was saved"
+msgstr "Раздел сохранён"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
+msgid "Add Section"
+msgstr "Добавить раздел"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
+#: modules/johncms/forum/templates/admin/index.twig:25
+msgid "Add Category"
+msgstr "Добавить категорию"
+
+#: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:130
+msgid "Edit Section"
+msgstr "Редактировать раздел"
+
+#: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:44
+msgid "You did not choose something to delete"
+msgstr "Вы ничего не выбрали для удаления"
+
+#: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:49
+msgid "Every post of the topic was chosen, so the whole topic is deleted"
+msgstr "Выбраны все сообщения темы, поэтому удалена вся тема"
+
+#: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:52
+msgid "Marked posts are deleted"
+msgstr "Отмеченные посты удалены"
+
+#: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:61
+#: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:62
+msgid "Delete posts"
+msgstr "Удалить посты"
+
+#: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:40
+#: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:41
+#: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:91
+#: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:96
+#: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:97
+#: modules/johncms/forum/templates/public/topic.twig:56
+#: modules/johncms/forum/templates/public/topic.twig:227
+msgid "Change the topic"
+msgstr "Изменить тему"
+
+#: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:33
+#: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:34
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:37
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:38
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:59
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:64
+#: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:65
+#: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:33
+#: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:34
+#: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:47
+#: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:48
+#: modules/johncms/forum/templates/public/topic.twig:183
+msgid "Filter by author"
+msgstr "Фильтр по автору"
+
+#: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:44
+#: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:45
+#: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:88
+#: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:93
+#: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:94
+#: modules/johncms/forum/templates/public/topic.twig:169
+msgid "Curators"
+msgstr "Кураторы"
+
+#: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:46
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:57
+#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:86
+msgid "Topic has been deleted or does not exists"
+msgstr "Тема удалена, или не существует"
+
+#: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:84
+msgid "Curators saved"
+msgstr "Кураторы сохранены"
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:42
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:52
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:39
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:49
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:63
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:73
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:36
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:46
+msgid "Error"
+msgstr "Ошибка"
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:43
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:40
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:64
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:37
+msgid "Message does not exists or has been deleted"
+msgstr "Пост не существует, или был удален"
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:65
+msgid "The post is hidden"
+msgstr "Сообщение скрыто"
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:66
+msgid "The post is deleted"
+msgstr "Сообщение удалено"
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:67
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:70
+msgid "The topic is hidden"
+msgstr "Тема скрыта"
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:68
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:67
+msgid "The topic is deleted"
+msgstr "Тема удалена"
+
+#: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:58
+msgid "The file is deleted"
+msgstr "Файл удалён"
+
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:55
+#: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:56
+#: modules/johncms/forum/templates/public/topic.twig:96
 msgid "Delete Topic"
 msgstr "Удалить тему"
 
-#: modules/forum/src/Application/Controllers/DeleteVoteController.php:49
-#: modules/forum/src/Application/Controllers/DeleteVoteController.php:62
-#: modules/forum/src/Application/Controllers/DeleteVoteController.php:74
-#: modules/forum/src/Application/Controllers/DeleteVoteController.php:75
-#: modules/forum/templates/topic.phtml:394
-msgid "Delete Poll"
-msgstr "Удалить опрос"
-
-#: modules/forum/src/Application/Controllers/DeleteVoteController.php:64
-msgid "Poll deleted"
-msgstr "Опрос удален"
-
-#: modules/forum/src/Application/Controllers/DownloadFileController.php:46
-msgid "Download file"
-msgstr "Скачать файл"
-
-#: modules/forum/src/Application/Controllers/DownloadFileController.php:48
-msgid "File does not exist"
-msgstr "Файла не существует"
-
-#: modules/forum/src/Application/Controllers/EditPostController.php:81
-#: modules/forum/src/Application/Controllers/EditPostController.php:98
-#: modules/forum/src/Application/Controllers/EditPostController.php:122
-#: modules/forum/src/Application/Controllers/EditPostController.php:123
-msgid "Edit Message"
-msgstr "Изменить сообщение"
-
-#: modules/forum/src/Application/Controllers/EditPostController.php:83
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:125
-msgid "You have not entered the message"
-msgstr "Вы не ввели сообщение"
-
-#: modules/forum/src/Application/Controllers/EditVoteController.php:51
-#: modules/forum/src/Application/Controllers/EditVoteController.php:52
-#: modules/forum/src/Application/Controllers/EditVoteController.php:103
-#: modules/forum/src/Application/Controllers/EditVoteController.php:104
-#: modules/forum/src/Application/Controllers/EditVoteController.php:157
-#: modules/forum/src/Application/Controllers/EditVoteController.php:158
-#: modules/forum/templates/topic.phtml:393
-msgid "Edit Poll"
-msgstr "Изменить опрос"
-
-#: modules/forum/src/Application/Controllers/EditVoteController.php:71
-#: modules/forum/src/Application/Controllers/EditVoteController.php:72
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:44
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:45
+#: modules/johncms/forum/templates/public/components/poll-form.twig:44
 msgid "Delete Answer"
 msgstr "Удалить ответ"
 
-#: modules/forum/src/Application/Controllers/EditVoteController.php:106
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:44
+#: modules/johncms/forum/templates/public/topic.twig:80
+msgid "Delete Poll"
+msgstr "Удалить опрос"
+
+#: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:53
+msgid "Poll deleted"
+msgstr "Опрос удален"
+
+#: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:42
+msgid "Download file"
+msgstr "Скачать файл"
+
+#: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:44
+msgid "File does not exist"
+msgstr "Файла не существует"
+
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:88
+#: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:43
+msgid "You have not entered the message"
+msgstr "Вы не ввели сообщение"
+
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:104
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:114
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:142
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:120
+msgid "The form was already sent or is out of date. Send it again if needed."
+msgstr "Форма уже отправлена или устарела. Отправьте её ещё раз, если нужно."
+
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:117
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:150
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:169
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:147
+msgid "The files could not be saved. Try again."
+msgstr "Не удалось сохранить файлы. Попробуйте ещё раз."
+
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:120
+msgid "Changes saved"
+msgstr "Изменения сохранены"
+
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:138
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:144
+#: modules/johncms/forum/src/Application/Controllers/EditPostController.php:145
+msgid "Edit Message"
+msgstr "Изменить сообщение"
+
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:52
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:53
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:119
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:125
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:126
+#: modules/johncms/forum/templates/public/topic.twig:77
+msgid "Edit Poll"
+msgstr "Изменить опрос"
+
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:86
+msgid "A saved answer cannot be left empty: delete it with its button."
+msgstr "Сохранённый ответ нельзя оставить пустым: удалите его кнопкой рядом."
+
+#: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:91
 msgid "Poll changed"
 msgstr "Опрос изменен"
 
-#: modules/forum/src/Application/Controllers/ForumFilesController.php:54
-#: modules/forum/src/Application/Controllers/ForumFilesController.php:55
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:117
+#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:50
+#: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:51
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:127
+#: modules/johncms/forum/templates/public/files-list.twig:33
+#: modules/johncms/forum/templates/public/files-sections.twig:34
 msgid "Forum Files"
 msgstr "Файлы Форума"
 
-#: modules/forum/src/Application/Controllers/ForumSearchController.php:56
-msgid "Invalid length"
-msgstr "Недопустимая длина"
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:37
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:52
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:53
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:70
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:103
+msgid "Forum search"
+msgstr "Поиск форума"
 
-#: modules/forum/src/Application/Controllers/ForumSearchController.php:67
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:57
+msgid "The query takes from 4 to 64 characters."
+msgstr "Запрос — от 4 до 64 символов."
+
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:69
 #, php-format
 msgid "Search results for: %s"
 msgstr "Результаты поиска по запросу: %s"
 
-#: modules/forum/src/Application/Controllers/LatestTopicsController.php:27
+#: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:23
 msgid "Last 10"
 msgstr "Последние 10 тем"
 
-#: modules/forum/src/Application/Controllers/LatestTopicsController.php:37
-#: modules/forum/src/Application/Controllers/UnreadTopicsController.php:65
-#: modules/forum/src/Application/Controllers/ViewForumVisitorsController.php:64
-#: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:96
-#: modules/forum/templates/curators.phtml:36
-#: modules/forum/templates/files_list.phtml:40
-#: modules/forum/templates/files_sections.phtml:53
-#: modules/forum/templates/filter_by_author.phtml:40
+#: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:33
+#: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:69
+#: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:65
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:97
+#: modules/johncms/forum/templates/public/curators.twig:22
+#: modules/johncms/forum/templates/public/files-list.twig:81
+#: modules/johncms/forum/templates/public/files-sections.twig:59
+#: modules/johncms/forum/templates/public/filter-by-author.twig:28
 msgid "The list is empty"
 msgstr "Список пуст"
 
-#: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:46
-#: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:47
-#: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:61
-#: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:62
-#: modules/forum/src/Application/Controllers/UnreadTopicsController.php:53
-#: modules/forum/templates/header.phtml:31
-msgid "Unread"
-msgstr "Непрочитанные"
-
-#: modules/forum/src/Application/Controllers/MarkAllTopicsReadController.php:64
+#: modules/johncms/forum/src/Application/Controllers/MarkAllTopicsReadController.php:33
 msgid "All topics marked as read"
 msgstr "Все темы отмечены как прочитанные"
 
-#: modules/forum/src/Application/Controllers/MoveTopicController.php:95
-#: modules/forum/src/Application/Controllers/MoveTopicController.php:96
+#: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:77
+#: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:82
+#: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:83
+#: modules/johncms/forum/templates/public/topic.twig:240
 msgid "Move topic"
 msgstr "Переместить тему"
 
-#: modules/forum/src/Application/Controllers/NewMessageController.php:57
-#: modules/forum/src/Application/Controllers/NewMessageController.php:71
-#: modules/forum/src/Application/Controllers/NewMessageController.php:85
-#: modules/forum/src/Application/Controllers/NewMessageController.php:108
-#: modules/forum/src/Application/Controllers/NewMessageController.php:122
-#: modules/forum/src/Application/Controllers/NewMessageController.php:164
-#: modules/forum/src/Application/Controllers/NewMessageController.php:165
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:57
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:74
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:87
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:101
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:123
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:136
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:150
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:74
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:91
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:188
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:193
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:194
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:72
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:98
 msgid "New message"
 msgstr "Новое сообщение"
 
-#: modules/forum/src/Application/Controllers/NewMessageController.php:58
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:58
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:37
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:51
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:75
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:73
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:37
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:51
 msgid "Access forbidden"
 msgstr "Доступ запрещен"
 
-#: modules/forum/src/Application/Controllers/NewMessageController.php:73
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:76
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:93
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:90
 msgid "You cannot write in a closed topic"
 msgstr "Вы не можете писать в закрытую тему"
 
-#: modules/forum/src/Application/Controllers/NewMessageController.php:87
-#: modules/forum/src/Application/Controllers/NewTopicController.php:74
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:103
-#, php-format
-msgid "You cannot add the message so often<br>Please, wait %d sec."
-msgstr "Вы не можете так часто добавлять сообщения. Пожалуйста, подождите %d секунд."
+#: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:155
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:152
+msgid "Your message is published"
+msgstr "Ваше сообщение опубликовано"
 
-#: modules/forum/src/Application/Controllers/NewMessageController.php:110
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:138
-msgid "Text is too short"
-msgstr "Слишком короткий текст"
-
-#: modules/forum/src/Application/Controllers/NewMessageController.php:124
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:152
-msgid "Message already exists"
-msgstr "Такое сообщение уже было"
-
-#: modules/forum/src/Application/Controllers/NewTopicController.php:60
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:77
 msgid "Go to Section"
 msgstr "В раздел"
 
-#: modules/forum/src/Application/Controllers/NewTopicController.php:72
-#: modules/forum/src/Application/Controllers/NewTopicController.php:153
-#: modules/forum/src/Application/Controllers/NewTopicController.php:157
-#: modules/forum/src/Application/Controllers/NewTopicController.php:158
-#: modules/forum/templates/topics.phtml:47
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:164
+msgid "The topic is created"
+msgstr "Тема создана"
+
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:181
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:186
+#: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:187
+#: modules/johncms/forum/templates/public/topics.twig:24
 msgid "New Topic"
 msgstr "Новая тема"
 
-#: modules/forum/src/Application/Controllers/PollVotersController.php:61
-#: modules/forum/src/Application/Controllers/PollVotersController.php:69
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:59
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:67
 msgid "Who voted in the poll"
 msgstr "Пользователи, принявшие участие в опросе"
 
-#: modules/forum/src/Application/Controllers/PollVotersController.php:80
+#: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:85
 msgid "No one has voted in this poll yet"
 msgstr "В этом опросе пока никто не участвовал"
 
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:89
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:92
 msgid "You can not reply to your own message"
 msgstr "Вы не можете отвечать на собственное сообщение"
 
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:202
-#: modules/forum/src/Application/Controllers/ReplyMessageController.php:203
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:178
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:186
+#: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:187
 msgid "Reply to message"
 msgstr "Ответить на сообщение"
 
-#: modules/forum/src/Application/Controllers/RestorePostController.php:75
-#: modules/forum/src/Application/Controllers/RestorePostController.php:91
-#: modules/forum/src/Application/Controllers/RestorePostController.php:92
-msgid "Restore Message"
-msgstr "Восстановить сообщение"
+#: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:55
+msgid "The post is restored"
+msgstr "Сообщение восстановлено"
 
-#: modules/forum/src/Application/Controllers/SetFilterByAuthorController.php:76
+#: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:44
+msgid "The topic is restored"
+msgstr "Тема восстановлена"
+
+#: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:50
 msgid "You have not selected any author"
 msgstr "Вы не выбрали ни одного автора"
 
-#: modules/forum/src/Application/Controllers/ShowPostController.php:43
-#: modules/forum/src/Application/Controllers/ShowPostController.php:100
-#: modules/forum/src/Application/Controllers/ShowPostController.php:105
-msgid "Show post"
-msgstr "Просмотр поста"
-
-#: modules/forum/src/Application/Controllers/SubmitVoteController.php:56
+#: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:47
 msgid "Vote accepted"
 msgstr "Ваш голос принят"
 
-#: modules/forum/src/Application/Controllers/TopicsPeriodController.php:57
+#: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
 msgstr "Всего за период %d часов"
 
-#: modules/forum/src/Application/Controllers/TopicsPeriodController.php:69
+#: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"
 msgstr "За выбранный период нового на форуме нет"
 
-#: modules/forum/src/Application/Controllers/UploadFileController.php:39
-#: modules/forum/src/Application/Controllers/UploadFileController.php:50
-msgid "Access denied"
-msgstr "Доступ запрещен"
+#: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:53
+#: modules/johncms/forum/templates/homepage/latest.twig:10
+#: modules/johncms/forum/templates/public/components/header.twig:19
+msgid "Unread"
+msgstr "Непрочитанные"
 
-#: modules/forum/src/Application/Controllers/UploadFileController.php:62
-msgid "Only images are allowed"
-msgstr "Разрешены только изображения"
-
-#: modules/forum/src/Application/Controllers/ViewForumVisitorsController.php:53
-#: modules/forum/templates/index.phtml:77
-#: modules/forum/templates/section.phtml:68
-#: modules/forum/templates/topics.phtml:123
+#: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:50
+#: modules/johncms/forum/templates/public/index.twig:47
+#: modules/johncms/forum/templates/public/section.twig:46
+#: modules/johncms/forum/templates/public/topics.twig:64
 msgid "Who in Forum"
 msgstr "Кто в форуме"
 
-#: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:49
-#: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:75
-#: modules/forum/src/Application/Controllers/ViewTopicVisitorsController.php:85
-#: modules/forum/templates/who.phtml:32
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:45
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:70
+#: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:80
 msgid "Who in Topic"
 msgstr "Кто в теме"
 
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:49
+#: modules/johncms/forum/src/Application/Dashboard/ForumMetricsProvider.php:25
+msgid "posts on the forum today"
+msgstr "постов на форуме сегодня"
+
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:49
 msgid "For registered users only"
 msgstr "Только для зарегистрированных посетителей"
 
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:50
-#: modules/forum/templates/header.phtml:20
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:50
 msgid "Forum is closed"
 msgstr "Форум закрыт"
 
-#: modules/forum/src/Application/Exceptions/ForumErrorCode.php:54
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:54
 msgid "Search query must be between 2 and 64 characters"
 msgstr "Поисковый запрос должен быть от 2 до 64 символов"
 
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:87
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:96
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:104
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:114
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:136
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:156
-msgid "In the forum Main"
-msgstr "На главной форума"
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:55
+msgid "Error uploading file"
+msgstr "Ошибка выгрузки файла"
 
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:88
-msgid "Here, in the List"
-msgstr "Тут, в списке"
+#: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:56
+msgid "The time allotted for the file upload has expired"
+msgstr "Время отведенное для выгрузки файла истекло"
 
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:89
-msgid "Looking forum files"
-msgstr "Смотрит файлы форума"
-
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:90
-msgid "In the unreads"
-msgstr "Смотрит непрочитанное"
-
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:107
-msgid "In the Category"
-msgstr "В категории"
-
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:117
-msgid "In the Section"
-msgstr "В разделе"
-
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:142
-msgid "Answers in the Topic"
-msgstr "Отвечает в теме"
-
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:146
-msgid "Writes in the Topic"
-msgstr "Пишет в тему"
-
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:149
-#: modules/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:159
-msgid "In the Topic"
-msgstr "В теме"
-
-#: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:43
-#: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:71
+#: modules/johncms/forum/src/Application/Homepage/LatestTopicsBlockProvider.php:66
+#: modules/johncms/forum/src/Application/Services/ForumVisitorRowMapper.php:51
+#: modules/johncms/forum/src/Application/Services/ForumVisitorRowMapper.php:76
 msgid "Guest"
 msgstr "Гости"
 
-#: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:92
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
-#: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:90
-msgid "Forum moderator"
-msgstr "Модератор Форума"
-
-#: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:93
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
-#: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:91
-msgid "Download moderator"
-msgstr "Модератор Загрузок"
-
-#: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:94
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:300
-#: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:92
-msgid "Library moderator"
-msgstr "Модератор Библиотеки"
-
-#: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:95
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:301
-#: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:93
-msgid "Super moderator"
-msgstr "Супермодератор"
-
-#: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:96
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:302
-#: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:94
-msgid "Administrator"
-msgstr "Администратор"
-
-#: modules/forum/src/Application/Services/ForumVisitorRowMapper.php:97
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:303
-#: modules/forum/src/Application/UseCases/ViewPollVotersUseCase.php:95
-msgid "Supervisor"
-msgstr "Супервайзор"
-
-#: modules/forum/src/Application/UseCases/AttachFileToPostUseCase.php:55
-msgid "File size exceed"
-msgstr "Вес файла превышает"
-
-#: modules/forum/src/Application/UseCases/AttachFileToPostUseCase.php:61
-msgid "The forbidden file format.<br>You can upload files of the following extension"
-msgstr "Запрещенный тип файла!<br>К отправке разрешены только файлы, имеющие следующее расширения"
-
-#: modules/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:29
-msgid "You cannot edit posts of higher administration"
-msgstr "Вы не можете редактировать сообщение старшего Вас по должности"
-
-#: modules/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:37
-msgid "You are trying to change another's post"
-msgstr "Вы пытаетесь изменить чужой пост"
-
-#: modules/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:54
-msgid "Your message not already latest, you cannot change it"
-msgstr "Ваш пост уже не последний и Вы не можете его менять"
-
-#: modules/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:58
-msgid "You cannot edit your posts after 5 minutes"
-msgstr "С момента создания поста прошло более 5 минут и Вы не можете его редактировать"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:69
-#: modules/forum/templates/topics.phtml:31
-msgid "Category Files"
-msgstr "Файлы категории"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:87
-msgid "Section files"
-msgstr "Файлы раздела"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:105
-#: modules/forum/templates/topic.phtml:38
-msgid "Topic Files"
-msgstr "Файлы топика"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:148
-#: modules/forum/templates/files_list.phtml:32
-#: modules/forum/templates/files_sections.phtml:32
-msgid "New Files"
-msgstr "Новые файлы"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:180
-msgid "List of sections"
-msgstr "Список разделов"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:313
-msgid "Windows applications"
-msgstr "Приложения Windows"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:314
-msgid "Java applications"
-msgstr "Приложения Java"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:315
-msgid "SIS"
-msgstr "Приложения SIS"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:316
-msgid "txt"
-msgstr "Текстовые файлы"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:317
-msgid "Pictures"
-msgstr "Картинки"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:318
-msgid "Archive"
-msgstr "Архивы"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:319
-msgid "Videos"
-msgstr "Видео"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:320
-msgid "MP3"
-msgstr "МР3"
-
-#: modules/forum/src/Application/UseCases/ViewForumFilesUseCase.php:321
-msgid "Other"
-msgstr "Другое"
-
-#: modules/forum/src/Install/Installer.php:43
-msgid "Communication"
-msgstr "Общение"
-
-#: modules/forum/src/Install/Installer.php:43
-msgid "Free discussion on any topic"
-msgstr "Свободное общение на любую тему"
-
-#: modules/forum/src/Install/Installer.php:44
-msgid "Off-topic"
-msgstr "О разном"
-
-#: modules/forum/src/Install/Installer.php:45
-msgid "Dating"
-msgstr "Знакомства"
-
-#: modules/forum/src/Install/Installer.php:46
-msgid "Site life"
-msgstr "Жизнь ресурса"
-
-#: modules/forum/src/Install/Installer.php:47
-msgid "News"
-msgstr "Новости"
-
-#: modules/forum/src/Install/Installer.php:48
-msgid "Suggestions and wishes"
-msgstr "Предложения и пожелания"
-
-#: modules/forum/src/Install/Installer.php:49
-msgid "Miscellaneous"
-msgstr "Разное"
-
-#: modules/forum/src/Install/Installer.php:70
-msgid "Hello everyone!"
-msgstr "Привет всем!"
-
-#: modules/forum/src/Install/Installer.php:106
-msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
-msgstr "<p>Мы рады приветствовать Вас на нашем сайте :)</p><p>Давайте знакомиться!</p>"
-
-#: modules/forum/templates/add_file.phtml:29
-msgid "File attached"
-msgstr "Файл прикреплен"
-
-#: modules/forum/templates/add_file.phtml:32
-msgid "Add more"
-msgstr "Добавить ещё"
-
-#: modules/forum/templates/add_file.phtml:33
-#: modules/forum/templates/add_file.phtml:48
-#: modules/forum/templates/add_poll.phtml:57
-#: modules/forum/templates/change_topic.phtml:52
-#: modules/forum/templates/curators.phtml:53
-#: modules/forum/templates/edit_poll.phtml:67
-#: modules/forum/templates/filter_by_author.phtml:68
-#: modules/forum/templates/move_topic.phtml:52
-#: modules/forum/templates/show_post.phtml:151
-msgid "Back to topic"
-msgstr "Вернуться в тему"
-
-#: modules/forum/templates/add_file.phtml:40
-msgid "Choose file"
-msgstr "Выберите файл"
-
-#: modules/forum/templates/add_file.phtml:44
-msgid "Max. Size"
-msgstr "Макс. размер"
-
-#: modules/forum/templates/add_file.phtml:47
-msgid "Upload"
-msgstr "Выгрузить"
-
-#: modules/forum/templates/add_poll.phtml:31
-#: modules/forum/templates/add_poll.phtml:32
-#: modules/forum/templates/edit_poll.phtml:34
-#: modules/forum/templates/edit_poll.phtml:35
-msgid "Poll"
-msgstr "Опрос"
-
-#: modules/forum/templates/add_poll.phtml:34
-#: modules/forum/templates/edit_poll.phtml:37
-msgid "Maximum length: 200 characters"
-msgstr "Максимальная длина: 200 символов"
-
-#: modules/forum/templates/add_poll.phtml:37
-#: modules/forum/templates/edit_poll.phtml:40
-msgid "Answers"
-msgstr "Ответы"
-
-#: modules/forum/templates/add_poll.phtml:43
-#: modules/forum/templates/edit_poll.phtml:53
-msgid "Maximum length: 150 characters"
-msgstr "Максимальная длина: 150 символов"
-
-#: modules/forum/templates/add_poll.phtml:49
-#: modules/forum/templates/edit_poll.phtml:59
-msgid "Add Answer"
-msgstr "Добавить ответ"
-
-#: modules/forum/templates/add_poll.phtml:52
-#: modules/forum/templates/edit_poll.phtml:62
-msgid "Delete last"
-msgstr "Удалить последнее"
-
-#: modules/forum/templates/add_poll.phtml:56
-#: modules/forum/templates/change_topic.phtml:51
-#: modules/forum/templates/edit_poll.phtml:66
-#: modules/forum/templates/edit_post.phtml:46
-msgid "Save"
-msgstr "Сохранить"
-
-#: modules/forum/templates/change_topic.phtml:29
-#: modules/forum/templates/change_topic.phtml:30
-msgid "Topic name"
-msgstr "Название темы"
-
-#: modules/forum/templates/change_topic.phtml:37
-#: modules/forum/templates/new_topic.phtml:96
-msgid "Meta keywords"
-msgstr "Ключевые слова (Meta)"
-
-#: modules/forum/templates/change_topic.phtml:44
-#: modules/forum/templates/new_topic.phtml:92
-msgid "Meta description"
-msgstr "Описание (Meta)"
-
-#: modules/forum/templates/clear_search_history.phtml:28
-msgid "Do you really want to clear the search history?"
-msgstr "Вы действительно хотите очистить историю поиска?"
-
-#: modules/forum/templates/clear_search_history.phtml:31
-msgid "Clear"
-msgstr "Очистить"
-
-#: modules/forum/templates/clear_search_history.phtml:32
-#: modules/forum/templates/delete_answer.phtml:33
-#: modules/forum/templates/delete_file.phtml:37
-#: modules/forum/templates/delete_poll.phtml:33
-#: modules/forum/templates/delete_post.phtml:46
-#: modules/forum/templates/delete_topic.phtml:48
-#: modules/forum/templates/mass_delete.phtml:41
-#: modules/forum/templates/restore_post.phtml:36
-msgid "Cancel"
-msgstr "Отмена"
-
-#: modules/forum/templates/curators.phtml:31
-#: modules/forum/templates/filter_by_author.phtml:34
-msgid "Changes saved"
-msgstr "Изменения сохранены"
-
-#: modules/forum/templates/curators.phtml:51
-msgid "Assign"
-msgstr "Назначить"
-
-#: modules/forum/templates/delete_answer.phtml:29
-msgid "Do you really want to delete the answer?"
-msgstr "Вы действительно хотите удалить вариант ответа?"
-
-#: modules/forum/templates/delete_answer.phtml:32
-#: modules/forum/templates/delete_file.phtml:36
-#: modules/forum/templates/delete_poll.phtml:32
-#: modules/forum/templates/delete_post.phtml:42
-#: modules/forum/templates/delete_topic.phtml:41
-#: modules/forum/templates/mass_delete.phtml:40
-#: modules/forum/templates/topic.phtml:326
-#: modules/forum/templates/topic.phtml:371
-msgid "Delete"
-msgstr "Удалить"
-
-#: modules/forum/templates/delete_file.phtml:31
-#: modules/forum/templates/delete_post.phtml:37
-#: modules/forum/templates/delete_topic.phtml:31
-#: modules/forum/templates/mass_delete.phtml:31
-msgid "Do you really want to delete?"
-msgstr "Действительно хотите удалить?"
-
-#: modules/forum/templates/delete_file.phtml:41
-#: modules/forum/templates/delete_post.phtml:50
-msgid "After deleting, one point will be subtracted from the counter of forum posts"
-msgstr "В случае удаления, из счетчика постов форума будет вычтен один балл"
-
-#: modules/forum/templates/delete_poll.phtml:29
-msgid "Do you really want to delete a poll?"
-msgstr "Вы действительно хотите удалить опрос?"
-
-#: modules/forum/templates/delete_post.phtml:33
-msgid "WARNING!<br>This is last post of topic. By deleting this post topic will be deleted (or hidden) too"
-msgstr "ВНИМАНИЕ!<br>Это последний пост темы. Вместе с ним будет удалена (или скрыта) и сама тема"
-
-#: modules/forum/templates/delete_post.phtml:44
-#: modules/forum/templates/delete_topic.phtml:36
-msgid "Hide"
-msgstr "Скрыть"
-
-#: modules/forum/templates/delete_topic.phtml:47
-msgid "Perform"
-msgstr "Выполнить"
-
-#: modules/forum/templates/edit_post.phtml:37
-#: modules/forum/templates/new_topic.phtml:81
-#: modules/forum/templates/reply_message.phtml:42
-#: modules/forum/templates/topic.phtml:126
-#: modules/forum/templates/topic.phtml:438
-msgid "Message"
-msgstr "Сообщение"
-
-#: modules/forum/templates/edit_post.phtml:49
-#: modules/forum/templates/new_topic.phtml:116
-#: modules/forum/templates/reply_message.phtml:58
-msgid "Smilies"
-msgstr "Смайлы"
-
-#: modules/forum/templates/files_list.phtml:84
-#: modules/forum/templates/topic.phtml:244
-msgid "Link to post"
-msgstr "Ссылка на пост"
-
-#: modules/forum/templates/files_list.phtml:135
-msgid "To message"
-msgstr "К сообщению"
-
-#: modules/forum/templates/files_list.phtml:138
-msgid "To topic"
-msgstr "В тему"
-
-#: modules/forum/templates/files_list.phtml:148
-#: modules/forum/templates/forum_search.phtml:72
-#: modules/forum/templates/new_topics.phtml:107
-#: modules/forum/templates/topic.phtml:460
-#: modules/forum/templates/topics.phtml:111
-#: modules/forum/templates/voted_users.phtml:44
-#: modules/forum/templates/who.phtml:52
-msgid "Total"
-msgstr "Всего"
-
-#: modules/forum/templates/filter_by_author.phtml:43
-msgid "Filter will be display posts from selected authors only"
-msgstr "Фильтрация позволит отображать посты только от выбранных авторов"
-
-#: modules/forum/templates/filter_by_author.phtml:63
-msgid "Filter"
-msgstr "Фильтровать"
-
-#: modules/forum/templates/filter_by_author.phtml:65
-#: modules/forum/templates/topic.phtml:48
-#: modules/forum/templates/topic.phtml:476
-msgid "Cancel Filter"
-msgstr "Отменить фильтрацию"
-
-#: modules/forum/templates/footer.phtml:29
-msgid "Forum rules"
-msgstr "Правила форума"
-
-#: modules/forum/templates/forum_search.phtml:29
-#: modules/forum/templates/forum_search.phtml:30
-msgid "Search query"
-msgstr "Поисковый запрос"
-
-#: modules/forum/templates/forum_search.phtml:32
-msgid "Length of query: 4min., 64maks.<br>Search is case insensitive <br>Results are sorted by relevance."
-msgstr "Длина запроса: 4 мин., 64 макс.<br>Поиск нечувствителен к регистру букв<br>Результаты выводятся с сортировкой по релевантности."
-
-#: modules/forum/templates/forum_search.phtml:37
-msgid "Search in the topic names"
-msgstr "Искать в названиях тем"
-
-#: modules/forum/templates/forum_search.phtml:40
-#: modules/forum/templates/header.phtml:73
-msgid "Search"
-msgstr "Поиск"
-
-#: modules/forum/templates/forum_search.phtml:45
-msgid "Your search did not match any results"
-msgstr "По Вашему запросу ничего не найдено"
-
-#: modules/forum/templates/forum_search.phtml:57
-#: modules/forum/templates/new_topics.phtml:96
-#: modules/forum/templates/topics.phtml:105
-msgid "Author"
-msgstr "Автор"
-
-#: modules/forum/templates/forum_search.phtml:60
-msgid "Go to Message"
-msgstr "Перейти к сообщению"
-
-#: modules/forum/templates/forum_search.phtml:81
-msgid "Search History"
-msgstr "История поисковых запросов"
-
-#: modules/forum/templates/forum_search.phtml:89
-msgid "Clear history"
-msgstr "Очистить историю"
-
-#: modules/forum/templates/header.phtml:22
-msgid "Read only"
-msgstr "Только для чтения"
-
-#: modules/forum/templates/header.phtml:44
-msgid "Show for Period"
-msgstr "Показать за период"
-
-#: modules/forum/templates/header.phtml:53
-msgid "Last activity"
-msgstr "Последняя активность"
-
-#: modules/forum/templates/index.phtml:37
-msgid "Files"
-msgstr "Файлы"
-
-#: modules/forum/templates/move_topic.phtml:33
-msgid "Category"
-msgstr "Категория"
-
-#: modules/forum/templates/move_topic.phtml:38
-msgid "New section"
-msgstr "Новый раздел"
-
-#: modules/forum/templates/move_topic.phtml:47
-msgid "Category is empty"
-msgstr "Категория пуста"
-
-#: modules/forum/templates/move_topic.phtml:51
-msgid "Move"
-msgstr "Переместить"
-
-#: modules/forum/templates/move_topic.phtml:56
-msgid "Other categories"
-msgstr "Другие категории"
-
-#: modules/forum/templates/new_topic.phtml:71
-msgid "Title"
-msgstr "Название"
-
-#: modules/forum/templates/new_topic.phtml:105
-#: modules/forum/templates/reply_message.phtml:55
-#: modules/forum/templates/topic.phtml:140
-#: modules/forum/templates/topic.phtml:143
-#: modules/forum/templates/topic.phtml:452
-#: modules/forum/templates/topic.phtml:455
-msgid "Write"
-msgstr "Написать"
-
-#: modules/forum/templates/new_topic.phtml:107
-msgid "Preview"
-msgstr "Предпросмотр"
-
-#: modules/forum/templates/new_topics.phtml:36
-msgid "Period"
-msgstr "Период"
-
-#: modules/forum/templates/new_topics.phtml:38
-msgid "Show period"
-msgstr "Показать за период"
-
-#: modules/forum/templates/new_topics.phtml:62
-#: modules/forum/templates/topics.phtml:59
-msgid "Pinned topic"
-msgstr "Тема закреплена"
-
-#: modules/forum/templates/new_topics.phtml:69
-#: modules/forum/templates/topics.phtml:66
-msgid "Topic has poll"
-msgstr "В теме есть опрос"
-
-#: modules/forum/templates/new_topics.phtml:76
-#: modules/forum/templates/topics.phtml:73
-msgid "Closed topic"
-msgstr "Тема закрыта"
-
-#: modules/forum/templates/new_topics.phtml:83
-#: modules/forum/templates/topics.phtml:80
-#: modules/forum/templates/topics.phtml:91
-msgid "Deleted topic"
-msgstr "Тема удалена"
-
-#: modules/forum/templates/new_topics.phtml:97
-#: modules/forum/templates/topics.phtml:106
-msgid "Last post"
-msgstr "Последний пост"
-
-#: modules/forum/templates/new_topics.phtml:119
-msgid "Mark as read"
-msgstr "Отметить как прочитанное"
-
-#: modules/forum/templates/reply_message.phtml:37
-msgid "Topic"
-msgstr "Тема"
-
-#: modules/forum/templates/restore_post.phtml:30
-msgid "Do you really want to restore this post?"
-msgstr "Вы действительно хотите восстановить этот пост?"
-
-#: modules/forum/templates/restore_post.phtml:35
-#: modules/forum/templates/topic.phtml:373
-msgid "Restore"
-msgstr "Восстановить"
-
-#: modules/forum/templates/section.phtml:36
-msgid "Section Files"
-msgstr "Файлы раздела"
-
-#: modules/forum/templates/section.phtml:45
-msgid "There are no sections in this category"
-msgstr "В данной категории разделов нет"
-
-#: modules/forum/templates/show_post.phtml:65
-#: modules/forum/templates/topic.phtml:252
-msgid "Edited:"
-msgstr "Изм.:"
-
-#: modules/forum/templates/show_post.phtml:66
-#: modules/forum/templates/topic.phtml:253
-msgid "Edited"
-msgstr "Изменено"
-
-#: modules/forum/templates/show_post.phtml:83
-#: modules/forum/templates/topic.phtml:294
-msgid "Attached files"
-msgstr "Прикрепленные файлы"
-
-#: modules/forum/templates/show_post.phtml:138
-#: modules/forum/templates/topic.phtml:354
-msgid "Reply"
-msgstr "Ответить"
-
-#: modules/forum/templates/show_post.phtml:143
-#: modules/forum/templates/topic.phtml:359
-msgid "Quote"
-msgstr "Цитата"
-
-#: modules/forum/templates/topic.phtml:44
-msgid "Filter by author is activated"
-msgstr "Активирован фильтр по автору"
-
-#: modules/forum/templates/topic.phtml:55
-msgid "Topic closed"
-msgstr "Тема закрыта"
-
-#: modules/forum/templates/topic.phtml:61
-msgid "Topic deleted by"
-msgstr "Тему удалил"
-
-#: modules/forum/templates/topic.phtml:65
-msgid "Undelete topic"
-msgstr "Отменил удаление темы"
-
-#: modules/forum/templates/topic.phtml:81
-#: modules/forum/templates/topic.phtml:111
-msgid "Vote"
-msgstr "Голосовать"
-
-#: modules/forum/templates/topic.phtml:82
-msgid "Results"
-msgstr "Результаты"
-
-#: modules/forum/templates/topic.phtml:102
-msgid "Total votes"
-msgstr "Всего голосов"
-
-#: modules/forum/templates/topic.phtml:261
-msgid "Post deleted:"
-msgstr "Пост удалил:"
-
-#: modules/forum/templates/topic.phtml:262
-msgid "Deleted"
-msgstr "Удалено"
-
-#: modules/forum/templates/topic.phtml:268
-msgid "Post restored by:"
-msgstr "Пост восстановил:"
-
-#: modules/forum/templates/topic.phtml:269
-msgid "Restored"
-msgstr "Восстановлено"
-
-#: modules/forum/templates/topic.phtml:370
-msgid "Edit"
-msgstr "Изменить"
-
-#: modules/forum/templates/topic.phtml:385
-msgid "Delete selected"
-msgstr "Удалить выбранное"
-
-#: modules/forum/templates/topic.phtml:389
-msgid "Actions with topic"
-msgstr "Действия с темой"
-
-#: modules/forum/templates/topic.phtml:400
-msgid "Curators of the Topic"
-msgstr "Кураторы темы"
-
-#: modules/forum/templates/topic.phtml:406
-msgid "Open Topic"
-msgstr "Открыть тему"
-
-#: modules/forum/templates/topic.phtml:408
-msgid "Close Topic"
-msgstr "Закрыть тему"
-
-#: modules/forum/templates/topic.phtml:412
-msgid "Restore Topic"
-msgstr "Восстановить тему"
-
-#: modules/forum/templates/topic.phtml:418
-msgid "Unfix Topic"
-msgstr "Открепить тему"
-
-#: modules/forum/templates/topic.phtml:420
-msgid "Pin Topic"
-msgstr "Закрепить тему"
-
-#: modules/forum/templates/topic.phtml:423
-msgid "Move Topic"
-msgstr "Переместить тему"
-
-#: modules/forum/templates/topic.phtml:500
-msgid "Who is here"
-msgstr "Кто здесь"
-
-#: modules/forum/templates/topics.phtml:40
-msgid "No topics in this section"
-msgstr "В данном разделе нет ни одной темы"
-
-#: modules/forum/templates/topics.phtml:95
-msgid "Last page"
-msgstr "Последняя страница"
-
-#: modules/forum/templates/voted_users.phtml:54
-#: modules/forum/templates/who.phtml:62
-msgid "Go to Topic"
-msgstr "В тему"
-
-#: modules/forum/templates/who.phtml:38
-msgid "Users"
-msgstr "Пользователи"
-
-#: modules/forum/templates/who.phtml:39
-msgid "Guests"
-msgstr "Гости"
-
-
-msgid "Moderate topics: close, pin, move, edit, restore"
-msgstr "Модерировать темы: закрывать, закреплять, переносить, править, восстанавливать"
-
-msgid "Manage the poll of a topic"
-msgstr "Управлять опросом темы"
-
-msgid "See deleted topics and posts"
-msgstr "Видеть удалённые темы и сообщения"
-
-msgid "Appoint the curators of a topic"
-msgstr "Назначать кураторов темы"
-
-msgid "See who voted in a poll"
-msgstr "Видеть, кто как проголосовал"
-
-msgid "Delete a topic for good"
-msgstr "Удалять тему безвозвратно"
-
-msgid "Delete a post for good"
-msgstr "Удалять сообщение безвозвратно"
-
-msgid "Fill in the keywords and the description of a topic"
-msgstr "Заполнять ключевые слова и описание темы"
-
-msgid "Read the forum"
-msgstr "Читать форум"
-
-msgid "Write in the forum"
-msgstr "Писать на форуме"
-
-msgid "Forum Management"
-msgstr "Управление Форумом"
-
-msgid "ERROR: Can not write file `forum.local.php`"
-msgstr "ОШИБКА: Невозможно записать forum.local.php"
-
-msgid "Settings are saved successfully"
-msgstr "Настройки успешно сохранены"
-
-msgid "Forum Settings"
-msgstr "Настройки форума"
-
-msgid "List of categories"
-msgstr "Список категорий"
-
-msgid "Forum structure"
-msgstr "Структура форума"
-
-msgid "Invalid ID"
-msgstr "Неверный ID"
-
-msgid "Add Section"
-msgstr "Добавить раздел"
-
-msgid "Add Category"
-msgstr "Добавить категорию"
-
-msgid "You have not entered Title"
-msgstr "Вы не ввели название"
-
-msgid "Description should be at least 2 characters in length"
-msgstr "Длина описания должна быть не менее 2-х символов"
-
-msgid "Please select a valid parent"
-msgstr "Пожалуйста, выберите корректный родительский раздел"
-
-msgid "Delete section"
-msgstr "Удалить раздел"
-
-msgid "Delete category"
-msgstr "Удалить категорию"
-
-msgid "Edit Section"
-msgstr "Редактировать раздел"
-
-msgid "Hidden posts"
-msgstr "Скрытые посты"
-
-msgid "by topic"
-msgstr "по теме"
-
-msgid "by author"
-msgstr "по автору"
-
-msgid "Hidden topics"
-msgstr "Скрытые темы"
-
-msgid "by section"
-msgstr "по разделу"
-
-msgid "Add"
-msgstr "Добавить"
-
-msgid "Parent section:"
-msgstr "Родительский раздел:"
-
-msgid "Min. 2, Max. 30 characters"
-msgstr "Мин. 2, макс. 30 символов"
-
-msgid "Description"
-msgstr "Описание"
-
-msgid "Optional field"
-msgstr "Необязательное поле"
-
-msgid "Min. 2, Max. 500 characters"
-msgstr "Мин. 2, макс. 500 символов"
-
-msgid "Common access"
-msgstr "Общий доступ"
-
-msgid "Assign the newly created authors as curators"
-msgstr "Назначать создателей тем кураторами"
-
-msgid "Allow authors to edit the 1st post"
-msgstr "Разрешить авторам редактировать 1-й пост"
-
-msgid "Only for reading"
-msgstr "Только для чтения"
-
-msgid "Section type"
-msgstr "Тип раздела"
-
-msgid "For subsections"
-msgstr "Для подразделов"
-
-msgid "For topics"
-msgstr "Для тем"
-
-msgid "<h3>WARNING!</h3>There are subsections. Move them to another category."
-msgstr "<h3>ВНИМАНИЕ!</h3>Есть подчиненные разделы.<br>Их необходимо переместить в другую категорию"
-
-msgid "All categories, topics, and files will be moved into selected category. Old category will be removed."
-msgstr "Все разделы, темы и файлы будут перемещены в выбранную категорию. Старая категория будет удалена"
-
-msgid "Complete removal"
-msgstr "Полное удаление"
-
-msgid "If you want to destroy all the information, first remove"
-msgstr "Если хотите уничтожить всю информацию, вначале удалите"
-
-msgid "subsections"
-msgstr "подразделы"
-
-msgid "<h3>WARNING!</h3>There are topics in the section. You must move them to another section."
-msgstr "<h3>ВНИМАНИЕ!</h3>В разделе есть темы.<br>Их необходимо переместить в другой раздел"
-
-msgid "Select section"
-msgstr "Выберать раздел"
-
-msgid "Other category"
-msgstr "Другая категория"
-
-msgid "All the topics and files will be moved to selected section. Old section will be deleted."
-msgstr "Все темы и файлы будут перемещены в выбранный раздел. Старый раздел будет удален"
-
-msgid "WARNING! All the information will be deleted"
-msgstr "ВНИМАНИЕ! Будет удалена вся информация"
-
-msgid "Min. 2, Max. 150 characters"
-msgstr "Минимум 2, Макс. 150 символов"
-
-msgid "Order"
-msgstr "Порядок"
-
-msgid "Only numbers"
-msgstr "Только цифры"
-
-msgid "Filtered:"
-msgstr "Отфильтровано:"
-
-msgid "Go to page"
-msgstr "Перейти на страницу"
-
-msgid "Topic:"
-msgstr "Тема:"
-
-msgid "Filter:"
-msgstr "Фильтр:"
-
-msgid "Delete all"
-msgstr "Удалить все"
-
-msgid "Path:"
-msgstr "Путь:"
-
-msgid "Topic deleted:"
-msgstr "Тему удалил:"
-
-msgid "Statistic"
-msgstr "Статистика"
-
-msgid "Categories"
-msgstr "Категории"
-
-msgid "Sections"
-msgstr "Разделы"
-
-msgid "Topics"
-msgstr "Темы"
-
-msgid "Messages"
-msgstr "Сообщения"
-
-msgid "Votes"
-msgstr "Голосования"
-
-msgid "Settings"
-msgstr "Настройки"
-
-msgid "Common settings"
-msgstr "Общие настройки"
-
-msgid "Show file counters"
-msgstr "Показывать счётчики файлов"
-
-msgid "SEO settings"
-msgstr "Настройки SEO"
-
-msgid "Forum keywords"
-msgstr "Ключевые слова форума"
-
-msgid "Forum description"
-msgstr "Описание форума"
-
-msgid "Section keywords"
-msgstr "Ключевые слова раздела"
-
-msgid "Macros available: #name#, #description#"
-msgstr "Доступные макросы: #name#, #description#"
-
-msgid "Section description"
-msgstr "Описание раздела"
-
-msgid "Topic keywords"
-msgstr "Ключевые слова темы"
-
-msgid "Macros available: #name#"
-msgstr "Доступные макросы: #name#"
-
-msgid "Topic description"
-msgstr "Описание темы"
-
-msgid "View"
-msgstr "Просмотреть"
-
-msgid "Delete a forum section with everything in it"
-msgstr "Удалять раздел форума вместе со всем содержимым"
-
-msgid "Empty the lists of hidden topics and posts"
-msgstr "Очищать списки скрытых тем и сообщений"
-
+#: modules/johncms/forum/src/Application/Notifications/UnreadTopicsNotificationProvider.php:35
 msgid "New forum posts"
 msgstr "Новые сообщения на форуме"
 
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:76
+msgid "Read the forum"
+msgstr "Читать форум"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:85
+msgid "Write in the forum"
+msgstr "Писать на форуме"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:92
+msgid "Moderate topics: close, pin, move, edit, restore"
+msgstr "Модерировать темы: закрывать, закреплять, переносить, править, восстанавливать"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:99
+msgid "Manage the poll of a topic"
+msgstr "Управлять опросом темы"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:106
+msgid "See deleted topics and posts"
+msgstr "Видеть удалённые темы и сообщения"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:113
+msgid "Appoint the curators of a topic"
+msgstr "Назначать кураторов темы"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:120
+msgid "See who voted in a poll"
+msgstr "Видеть, кто как проголосовал"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:127
+msgid "Delete a topic for good"
+msgstr "Удалять тему безвозвратно"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:133
+msgid "Delete a post for good"
+msgstr "Удалять сообщение безвозвратно"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:139
+msgid "Fill in the keywords and the description of a topic"
+msgstr "Заполнять ключевые слова и описание темы"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:146
+msgid "Delete a forum section with everything in it"
+msgstr "Удалять раздел форума вместе со всем содержимым"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:152
+msgid "Empty the lists of hidden topics and posts"
+msgstr "Очищать списки скрытых тем и сообщений"
+
+#: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:47
+msgid "Text is too short"
+msgstr "Слишком короткий текст"
+
+#: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:52
+msgid "Message already exists"
+msgstr "Такое сообщение уже было"
+
+#: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
+#: modules/johncms/forum/templates/public/components/message.twig:134
+msgid "Edit"
+msgstr "Изменить"
+
+#: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:58
 msgid "Add subsection"
 msgstr "Добавить подраздел"
 
+#: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:60
+#: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:88
+#: modules/johncms/forum/templates/admin/section-form.twig:39
 msgid "Open on the site"
 msgstr "Открыть на сайте"
 
+#: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:61
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:86
+#: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:44
+#: modules/johncms/forum/templates/public/components/message.twig:91
+#: modules/johncms/forum/templates/public/components/message.twig:94
+#: modules/johncms/forum/templates/public/components/message.twig:151
+#: modules/johncms/forum/templates/public/components/message.twig:154
+#: modules/johncms/forum/templates/public/components/poll-form.twig:79
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:48
+#: modules/johncms/forum/templates/public/topic.twig:252
+#: modules/johncms/forum/templates/public/topic.twig:274
+msgid "Delete"
+msgstr "Удалить"
+
+#: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:72
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "Authors are curators"
 msgstr "Авторы — кураторы"
 
+#: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:73
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "Authors edit the first post"
 msgstr "Автор правит первый пост"
 
-msgid "The forum has no sections yet"
-msgstr "На форуме пока нет разделов"
+#: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:74
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
+msgid "Only for reading"
+msgstr "Только для чтения"
 
-msgid "Start with a category: the sections of the forum go into it."
-msgstr "Начните с категории: в неё входят разделы форума."
-
-msgid "Section"
-msgstr "Раздел"
-
-msgid "Contents"
-msgstr "Содержимое"
-
-msgid "Access"
-msgstr "Доступ"
-
-msgid "Actions"
-msgstr "Действия"
-
-msgid "%d topic"
-msgid_plural "%d topics"
-msgstr[0] "%d тема"
-msgstr[1] "%d темы"
-msgstr[2] "%d тем"
-msgstr[3] "%d тем"
-
-msgid "%d section"
-msgid_plural "%d sections"
-msgstr[0] "%d раздел"
-msgstr[1] "%d раздела"
-msgstr[2] "%d разделов"
-msgstr[3] "%d разделов"
-
-msgid "About the section"
-msgstr "О разделе"
-
-msgid "Address"
-msgstr "Адрес"
-
-msgid "A folder for other sections; no topics are started in it."
-msgstr "Папка для других разделов, темы в ней не создаются."
-
-msgid "Choose a section that holds sections, not this one or a section under it"
-msgstr "Выберите раздел для подразделов — не этот и не вложенный в него"
-
-msgid "Choose what the section holds"
-msgstr "Выберите, что содержит раздел"
-
-msgid "Choose who writes in the section"
-msgstr "Выберите, кто пишет в разделе"
-
-msgid "Left empty, they are made of the templates in the settings of the forum."
-msgstr "Если оставить пустыми, они берутся из шаблонов в настройках форума."
-
-msgid "Members start topics in it."
-msgstr "Пользователи создают в нём темы."
-
-msgid "Members write as everywhere on the forum."
-msgstr "Пользователи пишут, как везде на форуме."
-
-msgid "Nobody but the moderators writes in it."
-msgstr "Писать в нём могут только модераторы."
-
-msgid "Parent section"
-msgstr "Родительский раздел"
-
-msgid "Place in the tree"
-msgstr "Место в структуре"
-
-msgid "Save and close"
-msgstr "Сохранить и закрыть"
-
-msgid "Search engines"
-msgstr "Поисковые системы"
-
-msgid "Shown under the name of the section on the forum. Optional."
-msgstr "Показывается под названием раздела на форуме. Необязательно."
-
-msgid "Smaller goes higher. Left empty, the section goes to the end."
-msgstr "Чем меньше, тем выше. Если оставить пустым, раздел встанет в конец."
-
-msgid "The author of a new topic becomes its curator."
-msgstr "Автор новой темы становится её куратором."
-
-msgid "The author of a topic can edit its first post at any time, not only while it is the last."
-msgstr "Автор темы может править её первый пост в любой момент, а не только пока он последний."
-
+#: modules/johncms/forum/src/Application/Services/ForumTreeOptions.php:29
 msgid "The root: a category"
 msgstr "Корень: категория"
 
-msgid "The section holds sections: move them out before it can hold topics"
-msgstr "В разделе есть подразделы: переместите их, чтобы он мог содержать темы"
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:99
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:108
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:116
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:126
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:148
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:168
+msgid "In the forum Main"
+msgstr "На главной форума"
 
-msgid "The section holds topics: move them out before it can hold sections"
-msgstr "В разделе есть темы: переместите их, чтобы он мог содержать подразделы"
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:100
+msgid "Here, in the List"
+msgstr "Тут, в списке"
 
-msgid "The section is not saved: check the fields marked below."
-msgstr "Раздел не сохранён: проверьте отмеченные ниже поля."
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:101
+msgid "Looking forum files"
+msgstr "Смотрит файлы форума"
 
-msgid "The section moves with everything in it and goes to the end of its new parent."
-msgstr "Раздел переносится со всем содержимым и встаёт в конец нового родителя."
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:102
+msgid "In the unreads"
+msgstr "Смотрит непрочитанное"
 
-msgid "The section was created"
-msgstr "Раздел создан"
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:119
+msgid "In the Category"
+msgstr "В категории"
 
-msgid "The section was saved"
-msgstr "Раздел сохранён"
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:129
+msgid "In the Section"
+msgstr "В разделе"
 
-msgid "What the section holds"
-msgstr "Что содержит раздел"
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:154
+msgid "Answers in the Topic"
+msgstr "Отвечает в теме"
 
-msgid "Who writes in it"
-msgstr "Кто в нём пишет"
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:158
+msgid "Writes in the Topic"
+msgstr "Пишет в тему"
 
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:161
+#: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:171
+msgid "In the Topic"
+msgstr "В теме"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:59
+#: modules/johncms/forum/templates/public/components/header.twig:37
+#: modules/johncms/forum/templates/public/search.twig:43
+msgid "Search"
+msgstr "Поиск"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:62
+#: modules/johncms/forum/templates/admin/hidden-results.twig:69
+msgid "Author"
+msgstr "Автор"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:65
+#: modules/johncms/forum/templates/admin/hidden-results.twig:68
+#: modules/johncms/forum/templates/public/new-topic.twig:46
+msgid "Topic"
+msgstr "Тема"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:68
+#: modules/johncms/forum/templates/admin/index.twig:54
+msgid "Section"
+msgstr "Раздел"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:71
+#: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:120
+#: modules/johncms/forum/templates/admin/hidden-results.twig:72
+msgid "Hidden by"
+msgstr "Скрыл"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:84
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:21
+#: modules/johncms/forum/templates/public/filter-by-author.twig:44
+msgid "Posts"
+msgstr "Сообщения"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:85
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
+#: modules/johncms/forum/templates/admin/index.twig:33
+#: modules/johncms/forum/templates/admin/section-form.twig:150
+#: modules/johncms/forum/templates/public/components/header.twig:16
+#: modules/johncms/forum/templates/public/components/section-row.twig:17
+#: modules/johncms/forum/templates/public/components/section-row.twig:49
+msgid "Topics"
+msgstr "Темы"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:115
+msgid "Anybody"
+msgstr "Кто угодно"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:57
+msgid "Open in the topic"
+msgstr "Открыть в теме"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:58
+#: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:89
+msgid "Only this author"
+msgstr "Только этот автор"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:59
+msgid "Only this topic"
+msgstr "Только эта тема"
+
+#: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:90
+msgid "Only this section"
+msgstr "Только этот раздел"
+
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
+#: modules/johncms/forum/templates/admin/section-form.twig:149
+msgid "Sections"
+msgstr "Разделы"
+
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
+msgid "A folder for other sections; no topics are started in it."
+msgstr "Папка для других разделов, темы в ней не создаются."
+
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
+msgid "Members start topics in it."
+msgstr "Пользователи создают в нём темы."
+
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
+msgid "Common access"
+msgstr "Общий доступ"
+
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
+msgid "Members write as everywhere on the forum."
+msgstr "Пользователи пишут, как везде на форуме."
+
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
+msgid "The author of a new topic becomes its curator."
+msgstr "Автор новой темы становится её куратором."
+
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
+msgid "The author of a topic can edit its first post at any time, not only while it is the last."
+msgstr "Автор темы может править её первый пост в любой момент, а не только пока он последний."
+
+#: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
+msgid "Nobody but the moderators writes in it."
+msgstr "Писать в нём могут только модераторы."
+
+#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:92
+#, php-format
+msgid "A post may hold %d files at most, and this one holds %d already."
+msgstr "В сообщении может быть не больше %d файлов, а в этом уже %d."
+
+#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:93
+#, php-format
+msgid "A post may hold %d files at most."
+msgstr "В сообщении может быть не больше %d файлов."
+
+#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:158
+#, php-format
+msgid "The file %s is larger than %d KB."
+msgstr "Файл %s больше %d КБ."
+
+#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:162
+#, php-format
+msgid "The file %s was not uploaded completely. Choose it again."
+msgstr "Файл %s загрузился не полностью. Выберите его ещё раз."
+
+#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:166
+#, php-format
+msgid "The file %s could not be uploaded. Choose it again."
+msgstr "Не удалось загрузить файл %s. Выберите его ещё раз."
+
+#: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:171
+#, php-format
+msgid "Files of this type cannot be attached: %s."
+msgstr "Файлы такого типа прикреплять нельзя: %s."
+
+#: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:72
+msgid "Only the owner of the structure deletes topics with their section"
+msgstr "Удалять темы вместе с разделом может только владелец структуры"
+
+#: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:86
 msgid "Choose where what the section holds goes"
 msgstr "Выберите, куда перенести содержимое раздела"
 
-msgid "Delete the topics with the section"
-msgstr "Удалить темы вместе с разделом"
+#: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:35
+msgid "You cannot edit posts of higher administration"
+msgstr "Вы не можете редактировать сообщение старшего Вас по должности"
 
-msgid "It holds %d section."
-msgid_plural "It holds %d sections."
-msgstr[0] "В нём %d подраздел."
-msgstr[1] "В нём %d подраздела."
-msgstr[2] "В нём %d подразделов."
-msgstr[3] "В нём %d подразделов."
+#: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:43
+msgid "You are trying to change another's post"
+msgstr "Вы пытаетесь изменить чужой пост"
 
+#: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:60
+msgid "Your message not already latest, you cannot change it"
+msgstr "Ваш пост уже не последний и Вы не можете его менять"
+
+#: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:64
+msgid "You cannot edit your posts after 5 minutes"
+msgstr "С момента создания поста прошло более 5 минут и Вы не можете его редактировать"
+
+#: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:90
+msgid "Choose what the section holds"
+msgstr "Выберите, что содержит раздел"
+
+#: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:94
+msgid "Choose who writes in the section"
+msgstr "Выберите, кто пишет в разделе"
+
+#: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:118
+msgid "Choose a section that holds sections, not this one or a section under it"
+msgstr "Выберите раздел для подразделов — не этот и не вложенный в него"
+
+#: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:131
+msgid "The section holds sections: move them out before it can hold topics"
+msgstr "В разделе есть подразделы: переместите их, чтобы он мог содержать темы"
+
+#: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:135
+msgid "The section holds topics: move them out before it can hold sections"
+msgstr "В разделе есть темы: переместите их, чтобы он мог содержать подразделы"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:79
+#: modules/johncms/forum/templates/public/topics.twig:39
+msgid "Category Files"
+msgstr "Файлы категории"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:97
+msgid "Section files"
+msgstr "Файлы раздела"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:115
+#: modules/johncms/forum/templates/public/topic.twig:124
+msgid "Topic Files"
+msgstr "Файлы топика"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:160
+#: modules/johncms/forum/templates/public/files-list.twig:41
+#: modules/johncms/forum/templates/public/files-sections.twig:36
+msgid "New Files"
+msgstr "Новые файлы"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:186
+msgid "List of sections"
+msgstr "Список разделов"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:295
+msgid "Windows applications"
+msgstr "Приложения Windows"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:296
+msgid "Java applications"
+msgstr "Приложения Java"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:297
+msgid "SIS"
+msgstr "Приложения SIS"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
+msgid "txt"
+msgstr "Текстовые файлы"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
+msgid "Pictures"
+msgstr "Картинки"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:300
+msgid "Archive"
+msgstr "Архивы"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:301
+msgid "Videos"
+msgstr "Видео"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:302
+msgid "MP3"
+msgstr "МР3"
+
+#: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:303
+msgid "Other"
+msgstr "Другое"
+
+#: modules/johncms/forum/src/Install/Installer.php:37
+msgid "Communication"
+msgstr "Общение"
+
+#: modules/johncms/forum/src/Install/Installer.php:37
+msgid "Free discussion on any topic"
+msgstr "Свободное общение на любую тему"
+
+#: modules/johncms/forum/src/Install/Installer.php:38
+msgid "Off-topic"
+msgstr "О разном"
+
+#: modules/johncms/forum/src/Install/Installer.php:39
+msgid "Dating"
+msgstr "Знакомства"
+
+#: modules/johncms/forum/src/Install/Installer.php:40
+msgid "Site life"
+msgstr "Жизнь ресурса"
+
+#: modules/johncms/forum/src/Install/Installer.php:41
+msgid "News"
+msgstr "Новости"
+
+#: modules/johncms/forum/src/Install/Installer.php:42
+msgid "Suggestions and wishes"
+msgstr "Предложения и пожелания"
+
+#: modules/johncms/forum/src/Install/Installer.php:43
+msgid "Miscellaneous"
+msgstr "Разное"
+
+#: modules/johncms/forum/src/Install/Installer.php:64
+msgid "Hello everyone!"
+msgstr "Привет всем!"
+
+#: modules/johncms/forum/src/Install/Installer.php:100
+msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
+msgstr "<p>Мы рады приветствовать Вас на нашем сайте :)</p><p>Давайте знакомиться!</p>"
+
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:39
+msgid "The section is empty and is deleted for good."
+msgstr "Раздел пуст и будет удалён насовсем."
+
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:43
 msgid "It holds %d topic."
 msgid_plural "It holds %d topics."
 msgstr[0] "В нём %d тема."
@@ -1668,72 +1006,160 @@ msgstr[1] "В нём %d темы."
 msgstr[2] "В нём %d тем."
 msgstr[3] "В нём %d тем."
 
-msgid "Move the sections to"
-msgstr "Перенести подразделы в"
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:45
+msgid "It holds %d section."
+msgid_plural "It holds %d sections."
+msgstr[0] "В нём %d подраздел."
+msgstr[1] "В нём %d подраздела."
+msgstr[2] "В нём %d подразделов."
+msgstr[3] "В нём %d подразделов."
 
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the topics to"
 msgstr "Перенести темы в"
 
-msgid "Only the owner of the structure deletes topics with their section"
-msgstr "Удалять темы вместе с разделом может только владелец структуры"
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
+msgid "Move the sections to"
+msgstr "Перенести подразделы в"
 
-msgid "Their posts, polls and files go too. This cannot be undone."
-msgstr "Вместе с ними удалятся сообщения, опросы и файлы. Это нельзя отменить."
-
-msgid "There is no other section of topics to move them to: add one first."
-msgstr "Темы некуда перенести: сначала добавьте другой раздел для тем."
-
-msgid "The section is empty and is deleted for good."
-msgstr "Раздел пуст и будет удалён насовсем."
-
-msgid "The section was deleted"
-msgstr "Раздел удалён"
-
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "The topics keep their posts and files."
 msgstr "Темы сохранят свои сообщения и файлы."
 
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "They go to the end of the chosen section, with everything in them."
 msgstr "Они встанут в конец выбранного раздела со всем содержимым."
 
-msgid "Meta tags for the main page"
-msgstr "Мета-теги главной страницы форума"
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:68
+msgid "There is no other section of topics to move them to: add one first."
+msgstr "Темы некуда перенести: сначала добавьте другой раздел для тем."
 
-msgid "Meta tag templates for sections"
-msgstr "Шаблоны мета-тегов для разделов"
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:75
+msgid "Delete the topics with the section"
+msgstr "Удалить темы вместе с разделом"
 
-msgid "Meta tag templates for topics"
-msgstr "Шаблоны мета-тегов для тем"
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:76
+msgid "Their posts, polls and files go too. This cannot be undone."
+msgstr "Вместе с ними удалятся сообщения, опросы и файлы. Это нельзя отменить."
 
-msgid "The number of attached files on the main page of the forum, in its sections and topics."
-msgstr "Число прикреплённых файлов на главной форума, в разделах и темах."
+#: modules/johncms/forum/templates/admin/delete-section-dialog.twig:83
+#: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:41
+#: modules/johncms/forum/templates/public/change-topic.twig:27
+#: modules/johncms/forum/templates/public/components/poll-form.twig:69
+#: modules/johncms/forum/templates/public/components/post-edit-form.twig:50
+#: modules/johncms/forum/templates/public/components/post-edit-form.twig:53
+#: modules/johncms/forum/templates/public/curators.twig:44
+#: modules/johncms/forum/templates/public/move-topic.twig:25
+#: modules/johncms/forum/templates/public/new-topic.twig:92
+#: modules/johncms/forum/templates/public/reply-message.twig:65
+msgid "Cancel"
+msgstr "Отмена"
 
-msgid "Used where the section has no keywords or description of its own."
-msgstr "Используются, если у раздела нет своих ключевых слов или описания."
+#: modules/johncms/forum/templates/admin/hidden-results.twig:22
+msgid "No hidden posts"
+msgstr "Скрытых сообщений нет"
 
-msgid "Used where the topic has no keywords or description of its own."
-msgstr "Используются, если у темы нет своих ключевых слов или описания."
+#: modules/johncms/forum/templates/admin/hidden-results.twig:22
+msgid "No hidden topics"
+msgstr "Скрытых тем нет"
 
-msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
-msgstr "В описании доступен и #text#: начало первого сообщения темы без кода, цитат, видео и ссылок, а если от него ничего не осталось — название темы."
-
-msgid "Anybody"
-msgstr "Кто угодно"
-
-msgid "Author or topic"
-msgstr "Автор или тема"
-
+#: modules/johncms/forum/templates/admin/hidden-results.twig:23
 msgid "Change the search or reset the filters."
 msgstr "Измените поиск или сбросьте фильтры."
 
-msgid "Delete the hidden posts"
-msgstr "Удалить скрытые сообщения"
+#: modules/johncms/forum/templates/admin/hidden-results.twig:37
+#: modules/johncms/forum/templates/admin/hidden-results.twig:73
+#: modules/johncms/forum/templates/admin/hidden-results.twig:98
+#: modules/johncms/forum/templates/admin/index.twig:58
+#: modules/johncms/forum/templates/admin/index.twig:94
+msgid "Actions"
+msgstr "Действия"
 
-msgid "Delete the hidden topics"
-msgstr "Удалить скрытые темы"
+#: modules/johncms/forum/templates/admin/hidden-results.twig:48
+msgid "Hidden by %s"
+msgstr "Скрыл: %s"
 
+#: modules/johncms/forum/templates/admin/hidden-results.twig:70
+#: modules/johncms/forum/templates/admin/index.twig:34
+msgid "Messages"
+msgstr "Сообщения"
+
+#: modules/johncms/forum/templates/admin/hidden-results.twig:71
+msgid "Last post"
+msgstr "Последний пост"
+
+#: modules/johncms/forum/templates/admin/hidden-results.twig:109
+msgid "Found: %s"
+msgstr "Найдено: %s"
+
+#: modules/johncms/forum/templates/admin/hidden-results.twig:114
 msgid "Delete what is found"
 msgstr "Удалить найденное"
 
+#: modules/johncms/forum/templates/admin/hidden.twig:30
+msgid "Search the hidden"
+msgstr "Поиск по скрытому"
+
+#: modules/johncms/forum/templates/admin/hidden.twig:31
+msgid "Author or topic"
+msgstr "Автор или тема"
+
+#: modules/johncms/forum/templates/admin/index.twig:20
+msgid "Settings"
+msgstr "Настройки"
+
+#: modules/johncms/forum/templates/admin/index.twig:35
+#: modules/johncms/forum/templates/public/index.twig:27
+msgid "Files"
+msgstr "Файлы"
+
+#: modules/johncms/forum/templates/admin/index.twig:37
+msgid "Hidden posts"
+msgstr "Скрытые посты"
+
+#: modules/johncms/forum/templates/admin/index.twig:38
+msgid "Hidden topics"
+msgstr "Скрытые темы"
+
+#: modules/johncms/forum/templates/admin/index.twig:46
+#: modules/johncms/forum/templates/public/index.twig:39
+msgid "The forum has no sections yet"
+msgstr "На форуме пока нет разделов"
+
+#: modules/johncms/forum/templates/admin/index.twig:47
+msgid "Start with a category: the sections of the forum go into it."
+msgstr "Начните с категории: в неё входят разделы форума."
+
+#: modules/johncms/forum/templates/admin/index.twig:55
+msgid "Contents"
+msgstr "Содержимое"
+
+#: modules/johncms/forum/templates/admin/index.twig:56
+msgid "Access"
+msgstr "Доступ"
+
+#: modules/johncms/forum/templates/admin/index.twig:57
+#: modules/johncms/forum/templates/admin/section-form.twig:112
+msgid "Order"
+msgstr "Порядок"
+
+#: modules/johncms/forum/templates/admin/index.twig:81
+msgid "%d topic"
+msgid_plural "%d topics"
+msgstr[0] "%d тема"
+msgstr[1] "%d темы"
+msgstr[2] "%d тем"
+msgstr[3] "%d тем"
+
+#: modules/johncms/forum/templates/admin/index.twig:83
+msgid "%d section"
+msgid_plural "%d sections"
+msgstr[0] "%d раздел"
+msgstr[1] "%d раздела"
+msgstr[2] "%d разделов"
+msgstr[3] "%d разделов"
+
+#: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:22
 msgid "%d hidden post"
 msgid_plural "%d hidden posts"
 msgstr[0] "%d скрытое сообщение"
@@ -1741,6 +1167,7 @@ msgstr[1] "%d скрытых сообщения"
 msgstr[2] "%d скрытых сообщений"
 msgstr[3] "%d скрытых сообщений"
 
+#: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:24
 msgid "%d hidden topic"
 msgid_plural "%d hidden topics"
 msgstr[0] "%d скрытая тема"
@@ -1748,114 +1175,394 @@ msgstr[1] "%d скрытые темы"
 msgstr[2] "%d скрытых тем"
 msgstr[3] "%d скрытых тем"
 
-msgid "Found: %s"
-msgstr "Найдено: %s"
-
-msgid "Hidden"
-msgstr "Скрытое"
-
-msgid "Hidden by"
-msgstr "Скрыл"
-
-msgid "Hidden by %s"
-msgstr "Скрыл: %s"
-
-msgid "No hidden posts"
-msgstr "Скрытых сообщений нет"
-
-msgid "No hidden topics"
-msgstr "Скрытых тем нет"
-
-msgid "Only this author"
-msgstr "Только этот автор"
-
-msgid "Only this section"
-msgstr "Только этот раздел"
-
-msgid "Only this topic"
-msgstr "Только эта тема"
-
-msgid "Open in the topic"
-msgstr "Открыть в теме"
-
-msgid "Posts"
-msgstr "Сообщения"
-
-msgid "Search the hidden"
-msgstr "Поиск по скрытому"
-
-msgid "The hidden posts were deleted"
-msgstr "Скрытые сообщения удалены"
-
-msgid "The hidden topics were deleted"
-msgstr "Скрытые темы удалены"
-
+#: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:36
 msgid "They are deleted for good with their files. This cannot be undone."
 msgstr "Они удалятся насовсем вместе с файлами. Это нельзя отменить."
 
+#: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:37
 msgid "They are deleted for good with their posts and files. This cannot be undone."
 msgstr "Они удалятся насовсем вместе с сообщениями и файлами. Это нельзя отменить."
 
-msgid "posts on the forum today"
-msgstr "постов на форуме сегодня"
+#: modules/johncms/forum/templates/admin/section-form.twig:49
+msgid "The section is not saved: check the fields marked below."
+msgstr "Раздел не сохранён: проверьте отмеченные ниже поля."
 
+#: modules/johncms/forum/templates/admin/section-form.twig:60
+#: modules/johncms/forum/templates/public/new-topic.twig:49
+msgid "Title"
+msgstr "Название"
+
+#: modules/johncms/forum/templates/admin/section-form.twig:65
+msgid "Description"
+msgstr "Описание"
+
+#: modules/johncms/forum/templates/admin/section-form.twig:68
+msgid "Shown under the name of the section on the forum. Optional."
+msgstr "Показывается под названием раздела на форуме. Необязательно."
+
+#: modules/johncms/forum/templates/admin/section-form.twig:76
+msgid "What the section holds"
+msgstr "Что содержит раздел"
+
+#: modules/johncms/forum/templates/admin/section-form.twig:86
+msgid "Who writes in it"
+msgstr "Кто в нём пишет"
+
+#: modules/johncms/forum/templates/admin/section-form.twig:98
+msgid "Place in the tree"
+msgstr "Место в структуре"
+
+#: modules/johncms/forum/templates/admin/section-form.twig:102
+msgid "Parent section"
+msgstr "Родительский раздел"
+
+#: modules/johncms/forum/templates/admin/section-form.twig:109
+msgid "The section moves with everything in it and goes to the end of its new parent."
+msgstr "Раздел переносится со всем содержимым и встаёт в конец нового родителя."
+
+#: modules/johncms/forum/templates/admin/section-form.twig:114
+msgid "Smaller goes higher. Left empty, the section goes to the end."
+msgstr "Чем меньше, тем выше. Если оставить пустым, раздел встанет в конец."
+
+#: modules/johncms/forum/templates/admin/section-form.twig:122
+#: modules/johncms/forum/templates/public/new-topic.twig:77
+msgid "Search engines"
+msgstr "Поисковые системы"
+
+#: modules/johncms/forum/templates/admin/section-form.twig:126
+#: modules/johncms/forum/templates/public/components/change-topic-fields.twig:17
+#: modules/johncms/forum/templates/public/new-topic.twig:84
+msgid "Meta keywords"
+msgstr "Ключевые слова (Meta)"
+
+#: modules/johncms/forum/templates/admin/section-form.twig:131
+#: modules/johncms/forum/templates/public/components/change-topic-fields.twig:24
+#: modules/johncms/forum/templates/public/new-topic.twig:80
+msgid "Meta description"
+msgstr "Описание (Meta)"
+
+#: modules/johncms/forum/templates/admin/section-form.twig:134
+msgid "Left empty, they are made of the templates in the settings of the forum."
+msgstr "Если оставить пустыми, они берутся из шаблонов в настройках форума."
+
+#: modules/johncms/forum/templates/admin/section-form.twig:143
+msgid "About the section"
+msgstr "О разделе"
+
+#: modules/johncms/forum/templates/admin/section-form.twig:148
+msgid "Address"
+msgstr "Адрес"
+
+#: modules/johncms/forum/templates/admin/settings.twig:34
+msgid "Common settings"
+msgstr "Общие настройки"
+
+#: modules/johncms/forum/templates/admin/settings.twig:40
+msgid "Show file counters"
+msgstr "Показывать счётчики файлов"
+
+#: modules/johncms/forum/templates/admin/settings.twig:41
+msgid "The number of attached files on the main page of the forum, in its sections and topics."
+msgstr "Число прикреплённых файлов на главной форума, в разделах и темах."
+
+#: modules/johncms/forum/templates/admin/settings.twig:45
+msgid "Files in one post"
+msgstr "Файлов в одном сообщении"
+
+#: modules/johncms/forum/templates/admin/settings.twig:48
+msgid "How many files may be attached to a post, those already attached counted in."
+msgstr "Сколько файлов можно прикрепить к сообщению, включая уже прикреплённые."
+
+#: modules/johncms/forum/templates/admin/settings.twig:53
+msgid "Show on home page"
+msgstr "Показывать на главной странице"
+
+#: modules/johncms/forum/templates/admin/settings.twig:54
+msgid "The latest forum topics in a block of the home page."
+msgstr "Последние темы форума в блоке на главной странице."
+
+#: modules/johncms/forum/templates/admin/settings.twig:58
+msgid "Number of topics"
+msgstr "Количество тем"
+
+#: modules/johncms/forum/templates/admin/settings.twig:68
+msgid "Meta tags for the main page"
+msgstr "Мета-теги главной страницы форума"
+
+#: modules/johncms/forum/templates/admin/settings.twig:71
+msgid "Forum keywords"
+msgstr "Ключевые слова форума"
+
+#: modules/johncms/forum/templates/admin/settings.twig:72
+msgid "Forum description"
+msgstr "Описание форума"
+
+#: modules/johncms/forum/templates/admin/settings.twig:79
+msgid "Meta tag templates for sections"
+msgstr "Шаблоны мета-тегов для разделов"
+
+#: modules/johncms/forum/templates/admin/settings.twig:80
+msgid "Macros available: #name#, #description#"
+msgstr "Доступные макросы: #name#, #description#"
+
+#: modules/johncms/forum/templates/admin/settings.twig:83
+msgid "Used where the section has no keywords or description of its own."
+msgstr "Используются, если у раздела нет своих ключевых слов или описания."
+
+#: modules/johncms/forum/templates/admin/settings.twig:84
+msgid "Section keywords"
+msgstr "Ключевые слова раздела"
+
+#: modules/johncms/forum/templates/admin/settings.twig:85
+msgid "Section description"
+msgstr "Описание раздела"
+
+#: modules/johncms/forum/templates/admin/settings.twig:92
+msgid "Meta tag templates for topics"
+msgstr "Шаблоны мета-тегов для тем"
+
+#: modules/johncms/forum/templates/admin/settings.twig:93
+msgid "Macros available: #name#"
+msgstr "Доступные макросы: #name#"
+
+#: modules/johncms/forum/templates/admin/settings.twig:96
+msgid "Used where the topic has no keywords or description of its own."
+msgstr "Используются, если у темы нет своих ключевых слов или описания."
+
+#: modules/johncms/forum/templates/admin/settings.twig:97
+msgid "Topic keywords"
+msgstr "Ключевые слова темы"
+
+#: modules/johncms/forum/templates/admin/settings.twig:99
+msgid "Topic description"
+msgstr "Описание темы"
+
+#: modules/johncms/forum/templates/admin/settings.twig:100
+msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
+msgstr "В описании доступен и #text#: начало первого сообщения темы без кода, цитат, видео и ссылок, а если от него ничего не осталось — название темы."
+
+#: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "Latest discussions"
 msgstr "Свежее на форуме"
 
+#: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "All topics"
 msgstr "Все темы"
 
-msgid "Replies"
-msgstr "Ответы"
+#: modules/johncms/forum/templates/homepage/latest.twig:14
+msgid "Pinned topic"
+msgstr "Тема закреплена"
 
-msgid "No discussions yet"
-msgstr "Обсуждений пока нет"
+#: modules/johncms/forum/templates/homepage/latest.twig:15
+msgid "Closed topic"
+msgstr "Тема закрыта"
 
-msgid "New forum topics will appear here."
-msgstr "Здесь появятся новые темы форума."
+#: modules/johncms/forum/templates/homepage/latest.twig:16
+#: modules/johncms/forum/templates/public/components/topic-row.twig:17
+msgid "Poll"
+msgstr "Опрос"
 
+#: modules/johncms/forum/templates/homepage/latest.twig:23
 msgid "Last reply"
 msgstr "Последний ответ"
 
-msgid "No replies yet"
-msgstr "Нет ответов"
+#: modules/johncms/forum/templates/homepage/latest.twig:29
+msgid "Replies"
+msgstr "Ответы"
 
-msgid "Every post of the topic was chosen, so the whole topic is deleted"
-msgstr "Выбраны все сообщения темы, поэтому удалена вся тема"
+#: modules/johncms/forum/templates/homepage/latest.twig:37
+msgid "No discussions yet"
+msgstr "Обсуждений пока нет"
 
-msgid "Delete the chosen posts?"
-msgstr "Удалить выбранные сообщения?"
+#: modules/johncms/forum/templates/homepage/latest.twig:38
+msgid "New forum topics will appear here."
+msgstr "Здесь появятся новые темы форума."
 
-msgid "This is the last post of the topic: the topic is deleted with it."
-msgstr "Это последнее сообщение темы: тема удалится вместе с ним."
+#: modules/johncms/forum/templates/public/change-topic.twig:28
+#: modules/johncms/forum/templates/public/components/post-edit-form.twig:57
+#: modules/johncms/forum/templates/public/curators.twig:45
+#: modules/johncms/forum/templates/public/edit-poll.twig:32
+#: modules/johncms/forum/templates/public/topic.twig:228
+msgid "Save"
+msgstr "Сохранить"
 
-msgid "Its files go too. This cannot be undone."
-msgstr "Его файлы удалятся тоже. Отменить это нельзя."
+#: modules/johncms/forum/templates/public/components/change-topic-fields.twig:9
+msgid "Topic name"
+msgstr "Название темы"
 
-msgid "Delete the topic?"
-msgstr "Удалить тему?"
+#: modules/johncms/forum/templates/public/components/file-field.twig:12
+msgid "Attach files"
+msgstr "Прикрепить файлы"
 
-msgid "Its posts, poll and files go too. This cannot be undone."
-msgstr "Её сообщения, опрос и файлы удалятся тоже. Отменить это нельзя."
+#: modules/johncms/forum/templates/public/components/file-field.twig:16
+msgid "Up to %d files of %d KB each."
+msgstr "До %d файлов, каждый до %d КБ."
 
-msgid "Delete the file?"
-msgstr "Удалить файл?"
+#: modules/johncms/forum/templates/public/components/file-field.twig:18
+msgid "The post holds as many files as it may. Delete one to attach another."
+msgstr "В сообщении уже максимум файлов. Удалите один, чтобы прикрепить другой."
 
-msgid "Delete for good"
-msgstr "Удалить безвозвратно"
+#: modules/johncms/forum/templates/public/components/footer.twig:17
+msgid "Users / guests"
+msgstr "Пользователи / гости"
 
-msgid "There is no other section of topics to move it to."
-msgstr "Нет другого раздела с темами, куда её можно перенести."
+#: modules/johncms/forum/templates/public/components/footer.twig:22
+msgid "Forum rules"
+msgstr "Правила форума"
 
+#: modules/johncms/forum/templates/public/components/header.twig:12
+msgid "Read only"
+msgstr "Только для чтения"
+
+#: modules/johncms/forum/templates/public/components/header.twig:23
+msgid "Show for Period"
+msgstr "Показать за период"
+
+#: modules/johncms/forum/templates/public/components/header.twig:27
+msgid "Last activity"
+msgstr "Последняя активность"
+
+#: modules/johncms/forum/templates/public/components/header.twig:36
+#: modules/johncms/forum/templates/public/search.twig:41
+#: modules/johncms/forum/templates/public/search.twig:90
 msgid "Search the forum"
 msgstr "Поиск по форуму"
 
+#: modules/johncms/forum/templates/public/components/message.twig:30
+msgid "Edited:"
+msgstr "Изм.:"
+
+#: modules/johncms/forum/templates/public/components/message.twig:30
+msgid "Edited"
+msgstr "Изменено"
+
+#: modules/johncms/forum/templates/public/components/message.twig:33
+#: modules/johncms/forum/templates/public/components/topic-row.twig:19
+#: modules/johncms/forum/templates/public/topic.twig:109
+msgid "Deleted"
+msgstr "Удалено"
+
+#: modules/johncms/forum/templates/public/components/message.twig:34
+msgid "Post deleted:"
+msgstr "Пост удалил:"
+
+#: modules/johncms/forum/templates/public/components/message.twig:36
+msgid "Post restored by:"
+msgstr "Пост восстановил:"
+
+#: modules/johncms/forum/templates/public/components/message.twig:39
+#: modules/johncms/forum/templates/public/components/message.twig:41
+msgid "Select for deleting"
+msgstr "Отметить для удаления"
+
+#: modules/johncms/forum/templates/public/components/message.twig:53
+msgid "A deleted post"
+msgstr "Удалённое сообщение"
+
+#: modules/johncms/forum/templates/public/components/message.twig:68
+msgid "Attached files"
+msgstr "Прикрепленные файлы"
+
+#: modules/johncms/forum/templates/public/components/message.twig:85
+#: modules/johncms/forum/templates/public/files-list.twig:65
+msgid "Downloads"
+msgstr "Скачиваний"
+
+#: modules/johncms/forum/templates/public/components/message.twig:90
+msgid "Delete the file?"
+msgstr "Удалить файл?"
+
+#: modules/johncms/forum/templates/public/components/message.twig:116
+#: modules/johncms/forum/templates/public/topic.twig:42
+msgid "Reply"
+msgstr "Ответить"
+
+#: modules/johncms/forum/templates/public/components/message.twig:119
+msgid "Quote"
+msgstr "Цитата"
+
+#: modules/johncms/forum/templates/public/components/message.twig:141
+msgid "Restore"
+msgstr "Восстановить"
+
+#: modules/johncms/forum/templates/public/components/message.twig:148
+msgid "Do you really want to delete?"
+msgstr "Действительно хотите удалить?"
+
+#: modules/johncms/forum/templates/public/components/message.twig:149
+msgid "This is the last post of the topic: the topic is deleted with it."
+msgstr "Это последнее сообщение темы: тема удалится вместе с ним."
+
+#: modules/johncms/forum/templates/public/components/move-topic-fields.twig:9
+msgid "New section"
+msgstr "Новый раздел"
+
+#: modules/johncms/forum/templates/public/components/poll-form.twig:23
+msgid "Question"
+msgstr "Вопрос"
+
+#: modules/johncms/forum/templates/public/components/poll-form.twig:26
+msgid "Up to 200 characters."
+msgstr "До 200 символов."
+
+#: modules/johncms/forum/templates/public/components/poll-form.twig:32
+msgid "Answers"
+msgstr "Ответы"
+
+#: modules/johncms/forum/templates/public/components/poll-form.twig:33
+msgid "Two at least, up to 150 characters each. Empty fields are left out."
+msgstr "Не меньше двух, каждый до 150 символов. Пустые поля не сохраняются."
+
+#: modules/johncms/forum/templates/public/components/poll-form.twig:55
+msgid "Add Answer"
+msgstr "Добавить ответ"
+
+#: modules/johncms/forum/templates/public/components/poll-form.twig:60
+msgid "Delete last"
+msgstr "Удалить последнее"
+
+#: modules/johncms/forum/templates/public/components/poll-form.twig:78
+msgid "Do you really want to delete the answer?"
+msgstr "Вы действительно хотите удалить вариант ответа?"
+
+#: modules/johncms/forum/templates/public/components/poll.twig:26
+#: modules/johncms/forum/templates/public/components/poll.twig:52
+msgid "Vote"
+msgstr "Голосовать"
+
+#: modules/johncms/forum/templates/public/components/poll.twig:27
+msgid "Results"
+msgstr "Результаты"
+
+#: modules/johncms/forum/templates/public/components/poll.twig:44
+msgid "Total votes"
+msgstr "Всего голосов"
+
+#: modules/johncms/forum/templates/public/components/post-edit-form.twig:29
+#: modules/johncms/forum/templates/public/new-topic.twig:59
+#: modules/johncms/forum/templates/public/reply-message.twig:47
+#: modules/johncms/forum/templates/public/topic.twig:304
+#: modules/johncms/forum/templates/public/topic.twig:306
+msgid "Message"
+msgstr "Сообщение"
+
+#: modules/johncms/forum/templates/public/components/post-preview.twig:9
+#: modules/johncms/forum/templates/public/components/post-preview.twig:11
+#: modules/johncms/forum/templates/public/new-topic.twig:97
+msgid "Preview"
+msgstr "Предпросмотр"
+
+#: modules/johncms/forum/templates/public/components/section-row.twig:30
 msgid "No topics yet"
 msgstr "Тем пока нет"
 
+#: modules/johncms/forum/templates/public/components/section-row.twig:35
 msgid "Subsections of %s"
 msgstr "Подразделы: %s"
 
+#: modules/johncms/forum/templates/public/components/section-row.twig:56
+#: modules/johncms/forum/templates/public/components/stat.twig:11
+#: modules/johncms/forum/templates/public/topic-list.twig:35
 msgid "%s topic"
 msgid_plural "%s topics"
 msgstr[0] "%s тема"
@@ -1863,6 +1570,9 @@ msgstr[1] "%s темы"
 msgstr[2] "%s тем"
 msgstr[3] "%s тем"
 
+#: modules/johncms/forum/templates/public/components/section-row.twig:57
+#: modules/johncms/forum/templates/public/components/stat.twig:12
+#: modules/johncms/forum/templates/public/components/topic-stats.twig:10
 msgid "%s post"
 msgid_plural "%s posts"
 msgstr[0] "%s сообщение"
@@ -1870,51 +1580,75 @@ msgstr[1] "%s сообщения"
 msgstr[2] "%s сообщений"
 msgstr[3] "%s сообщений"
 
+#: modules/johncms/forum/templates/public/components/section-row.twig:59
 msgid "Open the section"
 msgstr "Открыть раздел"
 
-msgid "Users / guests"
-msgstr "Пользователи / гости"
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:39
+msgid "No posts here"
+msgstr "Здесь нет сообщений"
 
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:40
+msgid "The filter by author leaves none of them."
+msgstr "Фильтр по автору не оставил ни одного."
+
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:48
+msgid "Delete the chosen posts?"
+msgstr "Удалить выбранные сообщения?"
+
+#: modules/johncms/forum/templates/public/components/topic-posts.twig:51
+msgid "Delete selected"
+msgstr "Удалить выбранное"
+
+#: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "New posts — to the last page"
 msgstr "Новые сообщения — на последнюю страницу"
 
+#: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "To the last page"
 msgstr "На последнюю страницу"
 
+#: modules/johncms/forum/templates/public/components/topic-row.twig:16
+#: modules/johncms/forum/templates/public/topic.twig:106
 msgid "Pinned"
 msgstr "Закреп"
 
+#: modules/johncms/forum/templates/public/components/topic-row.twig:18
+#: modules/johncms/forum/templates/public/topic.twig:107
 msgid "Closed"
 msgstr "Закрыта"
 
+#: modules/johncms/forum/templates/public/components/topic-row.twig:27
 msgid "last:"
 msgstr "последний:"
 
+#: modules/johncms/forum/templates/public/components/topic-row.twig:33
+#: modules/johncms/forum/templates/public/topic.twig:110
 msgid "deleted by %s"
 msgstr "удалил %s"
 
+#: modules/johncms/forum/templates/public/components/topic-row.twig:48
+#: modules/johncms/forum/templates/public/topic.twig:92
+msgid "Restore Topic"
+msgstr "Восстановить тему"
+
+#: modules/johncms/forum/templates/public/components/topic-row.twig:55
 msgid "Delete the topic for good?"
 msgstr "Удалить тему безвозвратно?"
 
-msgid "Start the first one."
-msgstr "Начните первую."
+#: modules/johncms/forum/templates/public/components/topic-row.twig:55
+#: modules/johncms/forum/templates/public/topic.twig:265
+msgid "Its posts, poll and files go too. This cannot be undone."
+msgstr "Её сообщения, опрос и файлы удалятся тоже. Отменить это нельзя."
 
-msgid "Mark every topic as read?"
-msgstr "Отметить все темы прочитанными?"
+#: modules/johncms/forum/templates/public/components/topic-row.twig:56
+#: modules/johncms/forum/templates/public/components/topic-row.twig:59
+#: modules/johncms/forum/templates/public/topic.twig:204
+#: modules/johncms/forum/templates/public/topic.twig:264
+msgid "Delete for good"
+msgstr "Удалить безвозвратно"
 
-msgid "Hours"
-msgstr "Часов"
-
-msgid "Select for deleting"
-msgstr "Отметить для удаления"
-
-msgid "Downloads"
-msgstr "Скачиваний"
-
-msgid "Show in the topic"
-msgstr "Показать в теме"
-
+#: modules/johncms/forum/templates/public/components/topic-stats.twig:11
 msgid "%s view"
 msgid_plural "%s views"
 msgstr[0] "%s просмотр"
@@ -1922,159 +1656,237 @@ msgstr[1] "%s просмотра"
 msgstr[2] "%s просмотров"
 msgstr[3] "%s просмотров"
 
-msgid "No posts here"
-msgstr "Здесь нет сообщений"
-
-msgid "The filter by author leaves none of them."
-msgstr "Фильтр по автору не оставил ни одного."
-
-msgid "The topic is closed: no new posts."
-msgstr "Тема закрыта: новые сообщения не принимаются."
-
-msgid "Sign in to answer in the topic."
-msgstr "Чтобы ответить в теме, войдите на сайт."
-
-msgid "A deleted post"
-msgstr "Удалённое сообщение"
-
-msgid "Do not answer this post"
-msgstr "Не отвечать на это сообщение"
-
-msgid "The form was already sent or is out of date. Send it again if needed."
-msgstr "Форма уже отправлена или устарела. Отправьте её ещё раз, если нужно."
-
-msgid "The files could not be saved. Try again."
-msgstr "Не удалось сохранить файлы. Попробуйте ещё раз."
-
-msgid "A post may hold %d files at most, and this one holds %d already."
-msgstr "В сообщении может быть не больше %d файлов, а в этом уже %d."
-
-msgid "A post may hold %d files at most."
-msgstr "В сообщении может быть не больше %d файлов."
-
-msgid "The file %s is larger than %d KB."
-msgstr "Файл %s больше %d КБ."
-
-msgid "The file %s was not uploaded completely. Choose it again."
-msgstr "Файл %s загрузился не полностью. Выберите его ещё раз."
-
-msgid "The file %s could not be uploaded. Choose it again."
-msgstr "Не удалось загрузить файл %s. Выберите его ещё раз."
-
-msgid "Files of this type cannot be attached: %s."
-msgstr "Файлы такого типа прикреплять нельзя: %s."
-
-msgid "Files in one post"
-msgstr "Файлов в одном сообщении"
-
-msgid "How many files may be attached to a post, those already attached counted in."
-msgstr "Сколько файлов можно прикрепить к сообщению, включая уже прикреплённые."
-
-msgid "Attach files"
-msgstr "Прикрепить файлы"
-
-msgid "Up to %d files of %d KB each."
-msgstr "До %d файлов, каждый до %d КБ."
-
-msgid "The post holds as many files as it may. Delete one to attach another."
-msgstr "В сообщении уже максимум файлов. Удалите один, чтобы прикрепить другой."
-
-msgid "In the section"
-msgstr "В разделе"
-
-
-msgid "Create topic"
-msgstr "Создать тему"
-
-msgid "From 3 to 200 characters, not repeating a topic of this section."
-msgstr "От 3 до 200 символов, без повтора темы этого раздела."
-
-msgid "Left empty, the templates of the forum settings are used."
-msgstr "Если оставить пустыми, используются шаблоны из настроек форума."
-
-msgid "A curator moderates this topic only."
-msgstr "Куратор модерирует только эту тему."
-
-msgid "A poll needs two answers at least."
-msgstr "В опросе должно быть не меньше двух ответов."
-
-msgid "A saved answer cannot be left empty: delete it with its button."
-msgstr "Сохранённый ответ нельзя оставить пустым: удалите его кнопкой рядом."
-
+#: modules/johncms/forum/templates/public/curators.twig:23
 msgid "Curators are chosen among those who write in the topic."
 msgstr "Кураторов выбирают среди тех, кто пишет в теме."
 
-msgid "Curators saved"
-msgstr "Кураторы сохранены"
+#: modules/johncms/forum/templates/public/curators.twig:26
+#: modules/johncms/forum/templates/public/filter-by-author.twig:31
+#: modules/johncms/forum/templates/public/filter-by-author.twig:50
+#: modules/johncms/forum/templates/public/move-topic.twig:32
+msgid "Back to topic"
+msgstr "Вернуться в тему"
 
-msgid "Enter the question of the poll."
-msgstr "Введите вопрос опроса."
+#: modules/johncms/forum/templates/public/curators.twig:32
+msgid "A curator moderates this topic only."
+msgstr "Куратор модерирует только эту тему."
 
-msgid "Two at least, up to 150 characters each. Empty fields are left out."
-msgstr "Не меньше двух, каждый до 150 символов. Пустые поля не сохраняются."
+#: modules/johncms/forum/templates/public/files-list.twig:26
+#: modules/johncms/forum/templates/public/files-sections.twig:24
+#: modules/johncms/forum/templates/public/poll-voters.twig:23
+#: modules/johncms/forum/templates/public/visitors.twig:35
+msgid "Total"
+msgstr "Всего"
 
-msgid "Question"
-msgstr "Вопрос"
-
-msgid "Up to 200 characters."
-msgstr "До 200 символов."
-
-msgid "Found"
-msgstr "Найдено"
-
+#: modules/johncms/forum/templates/public/files-list.twig:63
 msgid "KB"
 msgstr "КБ"
 
-msgid "Over the posts or the names of the topics, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr "По сообщениям или названиям тем, без учёта регистра; от 4 до 64 символов. Сначала — лучшие совпадения."
+#: modules/johncms/forum/templates/public/files-list.twig:72
+msgid "To topic"
+msgstr "В тему"
 
+#: modules/johncms/forum/templates/public/files-sections.twig:60
 msgid "The files attached to the posts appear here."
 msgstr "Здесь появятся файлы, прикреплённые к сообщениям."
 
-msgid "The query takes from 4 to 64 characters."
-msgstr "Запрос — от 4 до 64 символов."
+#: modules/johncms/forum/templates/public/filter-by-author.twig:37
+msgid "Filter will be display posts from selected authors only"
+msgstr "Фильтрация позволит отображать посты только от выбранных авторов"
 
+#: modules/johncms/forum/templates/public/filter-by-author.twig:52
+#: modules/johncms/forum/templates/public/topic.twig:132
+#: modules/johncms/forum/templates/public/topic.twig:180
+msgid "Cancel Filter"
+msgstr "Отменить фильтрацию"
+
+#: modules/johncms/forum/templates/public/filter-by-author.twig:54
+msgid "Filter"
+msgstr "Фильтровать"
+
+#: modules/johncms/forum/templates/public/index.twig:17
+msgid "Ask questions, share your experience, and join the discussions."
+msgstr "Задавайте вопросы, делитесь опытом и участвуйте в обсуждениях."
+
+#: modules/johncms/forum/templates/public/move-topic.twig:26
+#: modules/johncms/forum/templates/public/topic.twig:241
+msgid "Move"
+msgstr "Переместить"
+
+#: modules/johncms/forum/templates/public/move-topic.twig:30
+msgid "There is no other section of topics to move it to."
+msgstr "Нет другого раздела с темами, куда её можно перенести."
+
+#: modules/johncms/forum/templates/public/new-topic.twig:24
+msgid "In the section"
+msgstr "В разделе"
+
+#: modules/johncms/forum/templates/public/new-topic.twig:52
+msgid "From 3 to 200 characters, not repeating a topic of this section."
+msgstr "От 3 до 200 символов, без повтора темы этого раздела."
+
+#: modules/johncms/forum/templates/public/new-topic.twig:78
+msgid "Left empty, the templates of the forum settings are used."
+msgstr "Если оставить пустыми, используются шаблоны из настроек форума."
+
+#: modules/johncms/forum/templates/public/new-topic.twig:100
+msgid "Create topic"
+msgstr "Создать тему"
+
+#: modules/johncms/forum/templates/public/reply-message.twig:68
+#: modules/johncms/forum/templates/public/topic.twig:317
+msgid "Write"
+msgstr "Написать"
+
+#: modules/johncms/forum/templates/public/search.twig:30
+msgid "Found"
+msgstr "Найдено"
+
+#: modules/johncms/forum/templates/public/search.twig:49
+msgid "Search in the topic names"
+msgstr "Искать в названиях тем"
+
+#: modules/johncms/forum/templates/public/search.twig:70
+msgid "Go to Topic"
+msgstr "В тему"
+
+#: modules/johncms/forum/templates/public/search.twig:83
+msgid "Your search did not match any results"
+msgstr "По Вашему запросу ничего не найдено"
+
+#: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the posts."
 msgstr "Попробуйте другие слова или поищите в сообщениях."
 
+#: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the topic names."
 msgstr "Попробуйте другие слова или поищите в названиях тем."
 
-msgid "Your message is published"
-msgstr "Ваше сообщение опубликовано"
+#: modules/johncms/forum/templates/public/search.twig:91
+msgid "Over the posts or the names of the topics, without regard to case; from 4 to 64 characters. The best matches come first."
+msgstr "По сообщениям или названиям тем, без учёта регистра; от 4 до 64 символов. Сначала — лучшие совпадения."
 
-msgid "The topic is created"
-msgstr "Тема создана"
+#: modules/johncms/forum/templates/public/search.twig:97
+msgid "Search History"
+msgstr "История поисковых запросов"
 
-msgid "The post is hidden"
-msgstr "Сообщение скрыто"
+#: modules/johncms/forum/templates/public/search.twig:103
+msgid "Do you really want to clear the search history?"
+msgstr "Вы действительно хотите очистить историю поиска?"
 
-msgid "The post is deleted"
-msgstr "Сообщение удалено"
+#: modules/johncms/forum/templates/public/search.twig:103
+msgid "Clear"
+msgstr "Очистить"
 
-msgid "The topic is hidden"
-msgstr "Тема скрыта"
+#: modules/johncms/forum/templates/public/search.twig:105
+msgid "Clear history"
+msgstr "Очистить историю"
 
-msgid "The topic is deleted"
-msgstr "Тема удалена"
+#: modules/johncms/forum/templates/public/section.twig:26
+msgid "Section Files"
+msgstr "Файлы раздела"
 
-msgid "The file is deleted"
-msgstr "Файл удалён"
+#: modules/johncms/forum/templates/public/section.twig:38
+msgid "There are no sections in this category"
+msgstr "В данной категории разделов нет"
 
-msgid "The post is restored"
-msgstr "Сообщение восстановлено"
+#: modules/johncms/forum/templates/public/topic-list.twig:23
+msgid "Mark every topic as read?"
+msgstr "Отметить все темы прочитанными?"
 
-msgid "The topic is restored"
-msgstr "Тема восстановлена"
+#: modules/johncms/forum/templates/public/topic-list.twig:23
+#: modules/johncms/forum/templates/public/topic-list.twig:26
+msgid "Mark as read"
+msgstr "Отметить как прочитанное"
 
-msgid "Number of topics"
-msgstr "Количество тем"
+#: modules/johncms/forum/templates/public/topic-list.twig:45
+msgid "Hours"
+msgstr "Часов"
 
-msgid "Show on home page"
-msgstr "Показывать на главной странице"
+#: modules/johncms/forum/templates/public/topic-list.twig:47
+msgid "Show period"
+msgstr "Показать за период"
 
-msgid "The latest forum topics in a block of the home page."
-msgstr "Последние темы форума в блоке на главной странице."
+#: modules/johncms/forum/templates/public/topic.twig:50
+msgid "Actions with topic"
+msgstr "Действия с темой"
 
-msgid "Ask questions, share your experience, and join the discussions."
-msgstr "Задавайте вопросы, делитесь опытом и участвуйте в обсуждениях."
+#: modules/johncms/forum/templates/public/topic.twig:59
+msgid "Move Topic"
+msgstr "Переместить тему"
+
+#: modules/johncms/forum/templates/public/topic.twig:62
+msgid "Unfix Topic"
+msgstr "Открепить тему"
+
+#: modules/johncms/forum/templates/public/topic.twig:62
+msgid "Pin Topic"
+msgstr "Закрепить тему"
+
+#: modules/johncms/forum/templates/public/topic.twig:65
+msgid "Open Topic"
+msgstr "Открыть тему"
+
+#: modules/johncms/forum/templates/public/topic.twig:65
+msgid "Close Topic"
+msgstr "Закрыть тему"
+
+#: modules/johncms/forum/templates/public/topic.twig:70
+msgid "Curators of the Topic"
+msgstr "Кураторы темы"
+
+#: modules/johncms/forum/templates/public/topic.twig:129
+msgid "Filter by author is activated"
+msgstr "Активирован фильтр по автору"
+
+#: modules/johncms/forum/templates/public/topic.twig:191
+#: modules/johncms/forum/templates/public/visitors.twig:28
+msgid "Who is here"
+msgstr "Кто здесь"
+
+#: modules/johncms/forum/templates/public/topic.twig:199
+#: modules/johncms/forum/templates/public/topic.twig:259
+msgid "Hide"
+msgstr "Скрыть"
+
+#: modules/johncms/forum/templates/public/topic.twig:205
+msgid "Its files go too. This cannot be undone."
+msgstr "Его файлы удалятся тоже. Отменить это нельзя."
+
+#: modules/johncms/forum/templates/public/topic.twig:250
+msgid "Delete the topic?"
+msgstr "Удалить тему?"
+
+#: modules/johncms/forum/templates/public/topic.twig:273
+msgid "Do you really want to delete a poll?"
+msgstr "Вы действительно хотите удалить опрос?"
+
+#: modules/johncms/forum/templates/public/topic.twig:299
+msgid "Do not answer this post"
+msgstr "Не отвечать на это сообщение"
+
+#: modules/johncms/forum/templates/public/topic.twig:324
+msgid "The topic is closed: no new posts."
+msgstr "Тема закрыта: новые сообщения не принимаются."
+
+#: modules/johncms/forum/templates/public/topic.twig:328
+msgid "Sign in to answer in the topic."
+msgstr "Чтобы ответить в теме, войдите на сайт."
+
+#: modules/johncms/forum/templates/public/topics.twig:56
+msgid "No topics in this section"
+msgstr "В данном разделе нет ни одной темы"
+
+#: modules/johncms/forum/templates/public/topics.twig:57
+msgid "Start the first one."
+msgstr "Начните первую."
+
+#: modules/johncms/forum/templates/public/visitors.twig:29
+#: modules/johncms/forum/templates/public/visitors.twig:33
+msgid "Users"
+msgstr "Пользователи"
+
+#: modules/johncms/forum/templates/public/visitors.twig:30
+msgid "Guests"
+msgstr "Гости"
+

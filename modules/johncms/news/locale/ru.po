@@ -5,846 +5,383 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ru\n"
-"X-Crowdin-File: /9.x/modules/news/locale/news.pot\n"
-"X-Crowdin-File-ID: 494\n"
+"X-Crowdin-File: /10.x/modules/johncms/news/locale/news.pot\n"
+"X-Crowdin-File-ID: 619\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
-
-#: modules/news/src/Application/Article.php:66
-msgid "The requested article was not found."
-msgstr "Запрошенная статья не найдена."
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:35
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:38
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:39
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:31
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:32
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:36
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:27
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:30
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:31
-#: modules/news/src/Application/Controllers/ArticleController.php:23
-#: modules/news/src/Application/Controllers/SearchController.php:29
-#: modules/news/src/Application/Controllers/SectionController.php:28
-#: modules/news/src/Application/MetaTagsManager.php:105
-#: modules/news/src/Application/MetaTagsManager.php:106
-msgid "News"
-msgstr "Новости"
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:58
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:59
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:76
-#: modules/news/templates/admin/sections.phtml:39
-msgid "Add article"
-msgstr "Добавить статью"
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:138
-msgid "The article was created successfully"
-msgstr "Статья успешно создана"
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:142
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:244
-msgid "An article with this code already exists"
-msgstr "Статья с таким кодом уже существует"
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:163
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:164
-msgid "Edit article"
-msgstr "Редактировать статью"
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:240
-msgid "The article was updated successfully"
-msgstr "Статья успешно обновлена"
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:293
-msgid "The article was successfully deleted"
-msgstr "Статья успешно удалена"
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:319
-#: modules/news/src/Application/Controllers/CommentsController.php:232
-msgid "Only images are allowed"
-msgstr "Разрешены только изображения"
-
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:111
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:112
-#: modules/news/templates/admin/index.phtml:34
-msgid "Settings"
-msgstr "Настройки"
-
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:153
-msgid "Settings saved!"
-msgstr "Настройки сохранены!"
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:50
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:51
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:68
-msgid "Create section"
-msgstr "Создать раздел"
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:116
-msgid "The section was created successfully"
-msgstr "Раздел успешно создан"
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:120
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:195
-msgid "A section with this code already exists"
-msgstr "Раздел с таким кодом уже существует"
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:138
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:141
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:142
-msgid "Edit section"
-msgstr "Редактировать раздел"
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:191
-msgid "The section was updated successfully"
-msgstr "Раздел успешно обновлен"
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:240
-msgid "The section was successfully deleted"
-msgstr "Раздел успешно удален"
-
-#: modules/news/src/Application/Controllers/CommentsController.php:49
-msgid "Bad Request"
-msgstr "Неверный запрос"
-
-#: modules/news/src/Application/Controllers/CommentsController.php:143
-msgid "You have a ban!"
-msgstr "У вас есть бан!"
-
-#: modules/news/src/Application/Controllers/CommentsController.php:148
-msgid "You are not logged in"
-msgstr "Вы не авторизованы"
-
-#: modules/news/src/Application/Controllers/CommentsController.php:175
-msgid "The comment was added successfully"
-msgstr "Комментарий успешно добавлен"
-
-#: modules/news/src/Application/Controllers/CommentsController.php:178
-msgid "Enter the comment text"
-msgstr "Введите текст комментария"
-
-#: modules/news/src/Application/Controllers/CommentsController.php:207
-msgid "The comment was deleted successfully"
-msgstr "Комментарий успешно удален"
-
-#: modules/news/src/Application/Controllers/CommentsController.php:214
-msgid "Access denied"
-msgstr "Нет доступа"
-
-#: modules/news/src/Application/Controllers/SearchController.php:40
-msgid "Search"
-msgstr "Поиск"
-
-#: modules/news/src/Application/Controllers/SearchController.php:91
-msgid "Search by tags"
-msgstr "Поиск по тегам"
-
-#: modules/news/src/Application/Controllers/VoteController.php:32
-msgid "The user is not authorized"
-msgstr "Пользователь не авторизован"
-
-#: modules/news/src/Application/Controllers/VoteController.php:48
-msgid "Your vote is accepted"
-msgstr "Ваш голос принят"
-
-#: modules/news/src/Application/Section.php:76
-msgid "The requested section was not found."
-msgstr "Запрашиваемый раздел не найден."
-
-#: modules/news/src/Install/Installer.php:42
-msgid "Site news"
-msgstr "Новости сайта"
-
-#: modules/news/src/Install/Installer.php:43
-msgid "Announcements"
-msgstr "Объявления"
-
-#: modules/news/src/Install/Installer.php:67
-msgid "Welcome to the site!"
-msgstr "Добро пожаловать на сайт!"
-
-#: modules/news/src/Install/Installer.php:68
-msgid "<p>We are glad to welcome you to our site.</p>"
-msgstr "<p>Рады приветствовать вас на нашем сайте.</p>"
-
-#: modules/news/src/Install/Installer.php:69
-msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
-msgstr "<p>Рады приветствовать вас на нашем сайте. Здесь вы найдёте актуальные новости, полезные материалы и живое общение.</p>"
-
-#: modules/news/src/Install/Installer.php:74
-msgid "The site is launched"
-msgstr "Сайт запущен"
-
-#: modules/news/src/Install/Installer.php:75
-msgid "<p>Our site is officially open to visitors.</p>"
-msgstr "<p>Наш сайт официально открыт для посетителей.</p>"
-
-#: modules/news/src/Install/Installer.php:76
-msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
-msgstr "<p>Наш сайт официально открыт для посетителей. Следите за обновлениями — впереди много интересного!</p>"
-
-#: modules/news/src/Install/Installer.php:81
-msgid "Site rules"
-msgstr "Правила сайта"
-
-#: modules/news/src/Install/Installer.php:82
-msgid "<p>We ask all members to read the rules.</p>"
-msgstr "<p>Просим всех участников ознакомиться с правилами.</p>"
-
-#: modules/news/src/Install/Installer.php:83
-msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
-msgstr "<p>Просим всех участников ознакомиться с правилами сайта. Уважайте друг друга, не допускайте грубости и спама. Администрация оставляет за собой право удалять материалы, нарушающие правила.</p>"
-
-#: modules/news/src/Install/Installer.php:88
-msgid "Maintenance"
-msgstr "Технические работы"
-
-#: modules/news/src/Install/Installer.php:89
-msgid "<p>The scheduled maintenance is complete.</p>"
-msgstr "<p>Плановые технические работы завершены.</p>"
-
-#: modules/news/src/Install/Installer.php:90
-msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
-msgstr "<p>Плановые технические работы успешно завершены. Все функции сайта работают в штатном режиме. Спасибо за терпение!</p>"
-
-#: modules/news/src/Install/Installer.php:130
-msgid "<p>Great news! Glad to see the site up and running.</p>"
-msgstr "<p>Отличная новость! Рад видеть сайт в работе.</p>"
-
-#: modules/news/src/Install/Installer.php:131
-msgid "<p>Congratulations on the launch! A lot of interesting things are ahead.</p>"
-msgstr "<p>Поздравляем с запуском! Впереди много всего интересного.</p>"
-
-#: modules/news/src/Install/Installer.php:132
-msgid "<p>The rules are reasonable, all to the point.</p>"
-msgstr "<p>Правила разумные, всё по делу.</p>"
-
-#: modules/news/src/Install/Installer.php:133
-msgid "<p>Thanks for completing the work so quickly!</p>"
-msgstr "<p>Спасибо за оперативное завершение работ!</p>"
-
-#: modules/news/templates/admin/add_article.phtml:21
-msgid "Active"
-msgstr "Активна"
-
-#: modules/news/templates/admin/add_article.phtml:25
-#: modules/news/templates/admin/add_article.phtml:33
-msgid "Article name"
-msgstr "Название статьи"
-
-#: modules/news/templates/admin/add_article.phtml:37
-#: modules/news/templates/admin/add_article.phtml:45
-msgid "Page title"
-msgstr "Заголовок страницы"
-
-#: modules/news/templates/admin/add_article.phtml:49
-#: modules/news/templates/admin/add_article.phtml:56
-msgid "Active from"
-msgstr "Начало активности"
-
-#: modules/news/templates/admin/add_article.phtml:60
-#: modules/news/templates/admin/add_article.phtml:67
-msgid "Active to"
-msgstr "Окончание активности"
-
-#: modules/news/templates/admin/add_article.phtml:71
-#: modules/news/templates/admin/add_article.phtml:78
-msgid "Article code"
-msgstr "Символьный код"
-
-#: modules/news/templates/admin/add_article.phtml:83
-#: modules/news/templates/admin/add_article.phtml:90
-#: modules/news/templates/admin/add_section.phtml:42
-#: modules/news/templates/admin/add_section.phtml:49
-#: modules/news/templates/admin/settings.phtml:61
-#: modules/news/templates/admin/settings.phtml:68
-#: modules/news/templates/admin/settings.phtml:89
-#: modules/news/templates/admin/settings.phtml:96
-#: modules/news/templates/admin/settings.phtml:119
-#: modules/news/templates/admin/settings.phtml:126
-msgid "Keywords"
-msgstr "Ключевые слова"
-
-#: modules/news/templates/admin/add_article.phtml:94
-#: modules/news/templates/admin/add_article.phtml:101
-#: modules/news/templates/admin/add_section.phtml:53
-#: modules/news/templates/admin/add_section.phtml:60
-#: modules/news/templates/admin/settings.phtml:72
-#: modules/news/templates/admin/settings.phtml:100
-#: modules/news/templates/admin/settings.phtml:130
-msgid "Description"
-msgstr "Описание"
-
-#: modules/news/templates/admin/add_article.phtml:105
-#: modules/news/templates/admin/add_article.phtml:112
-msgid "Tags"
-msgstr "Теги"
-
-#: modules/news/templates/admin/add_article.phtml:114
-msgid "Enter words or phrases separated by commas"
-msgstr "Введите слова или фразы, разделенные запятыми"
-
-#: modules/news/templates/admin/add_article.phtml:119
-msgid "Preview text"
-msgstr "Краткое описание"
-
-#: modules/news/templates/admin/add_article.phtml:131
-msgid "Text"
-msgstr "Текст"
-
-#: modules/news/templates/admin/add_article.phtml:139
-#: modules/news/templates/admin/add_section.phtml:68
-#: modules/news/templates/admin/settings.phtml:138
-msgid "Save"
-msgstr "Сохранить"
-
-#: modules/news/templates/admin/add_article.phtml:140
-#: modules/news/templates/admin/add_section.phtml:69
-#: modules/news/templates/public/article.phtml:92
-msgid "Back"
-msgstr "Назад"
-
-#: modules/news/templates/admin/add_section.phtml:18
-#: modules/news/templates/admin/add_section.phtml:26
-msgid "Section name"
-msgstr "Название раздела"
-
-#: modules/news/templates/admin/add_section.phtml:30
-#: modules/news/templates/admin/add_section.phtml:37
-msgid "Section code"
-msgstr "Код раздела"
-
-#: modules/news/templates/admin/add_section.phtml:64
-msgid "Text after a list"
-msgstr "Текст после списка"
-
-#: modules/news/templates/admin/del.phtml:28
-#: modules/news/templates/admin/sections.phtml:70
-#: modules/news/templates/admin/sections.phtml:97
-#: modules/news/templates/public/article.phtml:59
-msgid "Delete"
-msgstr "Удалить"
-
-#: modules/news/templates/admin/del.phtml:29
-#: modules/news/templates/admin/settings.phtml:139
-msgid "Cancel"
-msgstr "Отмена"
-
-#: modules/news/templates/admin/sections.phtml:40
-msgid "Add section"
-msgstr "Добавить раздел"
-
-#: modules/news/templates/admin/sections.phtml:49
-#: modules/news/templates/admin/sections.phtml:78
-#: modules/news/templates/admin/sections.phtml:103
-msgid "Code"
-msgstr "Код"
-
-#: modules/news/templates/admin/sections.phtml:69
-#: modules/news/templates/admin/sections.phtml:96
-msgid "Edit"
-msgstr "Изменить"
-
-#: modules/news/templates/admin/sections.phtml:79
-msgid "Section"
-msgstr "Раздел"
-
-#: modules/news/templates/admin/sections.phtml:104
-msgid "Article"
-msgstr "Статья"
-
-#: modules/news/templates/admin/sections.phtml:111
-#: modules/news/templates/public/article.phtml:63
-#: modules/news/templates/public/index.phtml:82
-msgid "The list is empty"
-msgstr "Список пуст"
-
-#: modules/news/templates/admin/settings.phtml:30
-msgid "Home page settings"
-msgstr "Настройки главной страницы"
-
-#: modules/news/templates/admin/settings.phtml:35
-msgid "Show on home page"
-msgstr "Показывать на главной странице"
-
-#: modules/news/templates/admin/settings.phtml:39
-msgid "Quantity of news"
-msgstr "Количество новостей"
-
-#: modules/news/templates/admin/settings.phtml:43
-msgid "How many days to show?"
-msgstr "Сколько дней показывать?"
-
-#: modules/news/templates/admin/settings.phtml:48
-msgid "Meta tags for the main page"
-msgstr "Мета-теги для главной страницы"
-
-#: modules/news/templates/admin/settings.phtml:50
-#: modules/news/templates/admin/settings.phtml:57
-msgid "Module name"
-msgstr "Название модуля"
-
-#: modules/news/templates/admin/settings.phtml:76
-msgid "Meta tag templates for sections"
-msgstr "Шаблоны мета-тегов для разделов"
-
-#: modules/news/templates/admin/settings.phtml:78
-#: modules/news/templates/admin/settings.phtml:85
-#: modules/news/templates/admin/settings.phtml:108
-#: modules/news/templates/admin/settings.phtml:115
-msgid "Title"
-msgstr "Заголовок"
-
-#: modules/news/templates/admin/settings.phtml:106
-msgid "Meta tag templates for articles"
-msgstr "Шаблоны мета-тегов для статей"
-
-#: modules/news/templates/public/article.phtml:25
-msgid "Published:"
-msgstr "Опубликовано:"
-
-#: modules/news/templates/public/article.phtml:27
-msgid "Author:"
-msgstr "Автор:"
-
-#: modules/news/templates/public/article.phtml:30
-msgid "Tags:"
-msgstr "Теги:"
-
-#: modules/news/templates/public/article.phtml:36
-msgid "Rating:"
-msgstr "Рейтинг:"
-
-#: modules/news/templates/public/article.phtml:57
-msgid "Write a comment"
-msgstr "Добавить комментарий"
-
-#: modules/news/templates/public/article.phtml:58
-msgid "Send"
-msgstr "Отправить"
-
-#: modules/news/templates/public/article.phtml:60
-msgid "Quote"
-msgstr "Цитата"
-
-#: modules/news/templates/public/article.phtml:61
-msgid "Reply"
-msgstr "Ответ"
-
-#: modules/news/templates/public/article.phtml:62
-msgid "Comments"
-msgstr "Комментарии"
-
-#: modules/news/templates/public/article.phtml:86
-msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to comment."
-msgstr "Вы не вошли в систему. Вы должны <a href=\"/login/\">авторизоваться</a> для комментирования."
-
-#: modules/news/templates/public/index.phtml:16
-msgid "Admin panel"
-msgstr "Админ панель"
-
-#: modules/news/templates/public/index.phtml:23
-#: modules/news/templates/public/search.phtml:14
-msgid "Search query"
-msgstr "Поисковый запрос"
-
-#: modules/news/templates/public/search.phtml:63
-#: modules/news/templates/public/search_by_tags.phtml:63
-msgid "The search didn't yield any results."
-msgstr "Поиск не дал результатов."
-
-#: modules/news/templates/public/search_by_tags.phtml:14
-msgid "Enter a tag"
-msgstr "Введите тег"
-
-
-msgid "Delete the comments of other people"
-msgstr "Удалять комментарии других людей"
-
-msgid "Comment on the news"
-msgstr "Комментировать новости"
-
-msgid "Manage the news"
-msgstr "Управлять новостями"
-
-msgid "News archive"
-msgstr "Архив новостей"
-
-msgid "%d article"
-msgid_plural "%d articles"
-msgstr[0] "%d статья"
-msgstr[1] "%d статьи"
-msgstr[2] "%d статей"
-msgstr[3] "%d статьи"
-
-msgid "%d comment"
-msgid_plural "%d comments"
-msgstr[0] "%d комментарий"
-msgstr[1] "%d комментария"
-msgstr[2] "%d комментариев"
-msgstr[3] "%d комментария"
-
-msgid "%d section under it"
-msgid_plural "%d sections under it"
-msgstr[0] "%d вложенный раздел"
-msgstr[1] "%d вложенных раздела"
-msgstr[2] "%d вложенных разделов"
-msgstr[3] "%d вложенных раздела"
-
-msgid "Actions"
-msgstr "Действия"
-
-msgid "All sections"
-msgstr "Все разделы"
-
-msgid "Any"
-msgstr "Любой"
-
-msgid "Anybody"
-msgstr "Любой"
-
-msgid "Articles"
-msgstr "Статьи"
-
-msgid "Articles of the section"
-msgstr "Статьи раздела"
-
-msgid "Author"
-msgstr "Автор"
-
-msgid "Change the search or reset the filters."
-msgstr "Измените поиск или сбросьте фильтры."
-
-msgid "Created"
-msgstr "Создано"
-
-msgid "Delete article"
-msgstr "Удалить статью"
-
-msgid "Delete section"
-msgstr "Удалить раздел"
-
-msgid "Draft"
-msgstr "Черновик"
-
-msgid "Expired"
-msgstr "Истекло"
-
-msgid "Found: %s"
-msgstr "Найдено: %s"
-
-msgid "Name, code or ID"
-msgstr "Название, код или ID"
-
-msgid "No articles"
-msgstr "Статей нет"
-
-msgid "No sections"
-msgstr "Разделов нет"
-
-msgid "Open on the site"
-msgstr "Открыть на сайте"
-
-msgid "Published"
-msgstr "Опубликовано"
-
-msgid "Root"
-msgstr "Корень"
-
-msgid "Scheduled"
-msgstr "Запланировано"
-
-msgid "Search the news"
-msgstr "Поиск по новостям"
-
-msgid "Sections"
-msgstr "Разделы"
-
-msgid "Status"
-msgstr "Статус"
-
-msgid "The article is deleted together with the files attached to it."
-msgstr "Статья удаляется вместе с прикреплёнными к ней файлами."
-
-msgid "The section is deleted together with everything under it."
-msgstr "Раздел удаляется вместе со всем, что в нём лежит."
-
-msgid "Updated"
-msgstr "Изменено"
-
-msgid "Views"
-msgstr "Просмотры"
-
-msgid "Choose one of the sections"
-msgstr "Выберите один из разделов"
-
-msgid "Enter the date as dd.mm.yyyy hh:mm"
-msgstr "Введите дату в виде дд.мм.гггг чч:мм"
-
-msgid "About the article"
-msgstr "О статье"
-
-msgid "Hidden since %s"
-msgstr "Скрыта с %s"
-
-msgid "In the lists of the news and on the home page"
-msgstr "В списках новостей и на главной"
-
-msgid "Left empty, the article is shown from the moment it is saved and with no end."
-msgstr "Если оставить пустыми, статья показывается с момента сохранения и без окончания."
-
-msgid "Publication"
-msgstr "Публикация"
-
-msgid "Save and close"
-msgstr "Сохранить и закрыть"
-
-msgid "Search engines"
-msgstr "Поисковики"
-
-msgid "Section and tags"
-msgstr "Раздел и теги"
-
-msgid "Seen by nobody on the site"
-msgstr "На сайте её никто не видит"
-
-msgid "Shown from %s"
-msgstr "Показывается с %s"
-
-msgid "Shown on the site"
-msgstr "Показывается на сайте"
-
-msgid "Switched off, the article is a draft that nobody on the site sees."
-msgstr "Если выключить, статья станет черновиком, который на сайте никто не видит."
-
-msgid "The article is not saved: check the fields marked below."
-msgstr "Статья не сохранена: проверьте отмеченные поля."
-
-msgid "The last part of the address of the article. Left empty, it is made of the name."
-msgstr "Последняя часть адреса статьи. Если оставить пустым, код составится из названия."
-
-msgid "dd.mm.yyyy hh:mm"
-msgstr "дд.мм.гггг чч:мм"
-
-msgid "Choose one of the sections, not this one or a section under it"
-msgstr "Выберите один из разделов, но не этот и не вложенный в него"
-
-msgid "A part of the address of the section and of its articles. Left empty, it is made of the name."
-msgstr "Часть адреса раздела и его статей. Если оставить пустым, код составится из названия."
-
-msgid "About the section"
-msgstr "О разделе"
-
-msgid "Parent section"
-msgstr "Родительский раздел"
-
-msgid "Place in the tree"
-msgstr "Место в дереве"
-
-msgid "The section is not saved: check the fields marked below."
-msgstr "Раздел не сохранён: проверьте отмеченные поля."
-
-msgid "The section moves with everything under it."
-msgstr "Раздел переносится вместе со всем, что в нём лежит."
-
-msgid "%s is replaced with the name of the article"
-msgstr "%s заменяется названием статьи"
-
-msgid "%s is replaced with the name of the section"
-msgstr "%s заменяется названием раздела"
-
-msgid "An article older than this leaves the block. 0 - always display."
-msgstr "Статья старше этого срока уходит из блока. 0 — показывать всегда."
-
-msgid "ERROR: Can not write file `news.local.php`"
-msgstr "ОШИБКА: не удалось записать файл `news.local.php`"
-
-msgid "From %d to %d"
-msgstr "От %d до %d"
-
-msgid "Left empty, the title is made of the template in the settings of the news."
-msgstr "Если оставить пустым, заголовок составится по шаблону из настроек новостей."
-
-msgid "Left empty, they are made of the template in the settings of the news."
-msgstr "Если оставить пустыми, они составятся по шаблону из настроек новостей."
-
-msgid "News settings"
-msgstr "Настройки новостей"
-
-msgid "The latest articles in a block of the home page."
-msgstr "Последние статьи в блоке на главной странице."
-
-msgid "The settings are not saved: check the fields marked below."
-msgstr "Настройки не сохранены: проверьте отмеченные поля."
-
-msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
-msgstr "Заголовок всегда составляется по шаблону, а ключевые слова и описание — если у раздела нет своих."
-
-msgid "Used where the article has no title, keywords or description of its own."
-msgstr "Используются, если у статьи нет своего заголовка, ключевых слов или описания."
-
-msgid "articles"
-msgstr "статей"
-
-msgid "days"
-msgstr "дней"
-
-msgid "Own: %s"
-msgstr "Своих: %s"
-
-msgid "Write the news"
-msgstr "Написать новость"
-
-msgid "All news"
-msgstr "Все новости"
-
-msgid "No news yet"
-msgstr "Новостей пока нет"
-
-msgid "Published news will appear here."
-msgstr "Здесь появятся опубликованные новости."
-
-msgid "Rating"
-msgstr "Рейтинг"
-
-msgid "Meta description"
-msgstr "Описание страницы"
-
-msgid "Meta keywords"
-msgstr "Ключевые слова"
-
-msgid "One of the comment attachments is not available."
-msgstr "Одно из вложений комментария недоступно."
-
-msgid "The comment is not available."
-msgstr "Комментарий недоступен."
-
-msgid "Choose an upvote or a downvote."
-msgstr "Выберите положительную или отрицательную оценку."
-
-msgid "The news collection is missing. Run system:update."
-msgstr "Коллекция новостей отсутствует. Выполните system:update."
-
-msgid "The requested article or section is not available."
-msgstr "Запрошенная статья или раздел недоступны."
-
-msgid "Vote on the news"
-msgstr "Оценивать новости"
-
-msgid "You are not allowed to comment on the news."
-msgstr "У вас нет права комментировать новости."
-
-msgid "You are not allowed to vote on the news."
-msgstr "У вас нет права оценивать новости."
-
-msgid "You are not allowed to delete this comment."
-msgstr "У вас нет права удалять этот комментарий."
-
+"PO-Revision-Date: 2026-12-13 13:41\n"
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionAvailability.php:44
+#: modules/johncms/news/src/Application/Middleware/NewsAvailabilityMiddleware.php:22
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:41
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:51
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:61
 msgid "News is unavailable until system:update completes."
 msgstr "Новости недоступны до завершения system:update."
 
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
+#: modules/johncms/news/src/Application/Collections/NewsViewMapper.php:129
+#: modules/johncms/news/src/Application/CommentFeed/NewsCommentFeedSource.php:50
+#: modules/johncms/news/src/Application/Comments/NewsCommentSubject.php:60
+#: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:78
+#: modules/johncms/news/src/Application/Controllers/ArticleController.php:62
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:38
+#: modules/johncms/news/src/Application/Controllers/SectionController.php:28
+#: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:38
+#: modules/johncms/news/src/Application/Services/NewsPermissions.php:31
+#: modules/johncms/news/templates/homepage/latest.twig:3
+#: modules/johncms/news/templates/public/article.twig:92
+msgid "News"
+msgstr "Новости"
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:35
+msgid "Page title"
+msgstr "Заголовок страницы"
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:39
+msgid "Left empty, the title is made of the template in the settings of the news."
+msgstr "Если оставить пустым, заголовок составится по шаблону из настроек новостей."
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:43
+msgid "Meta description"
+msgstr "Описание страницы"
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:47
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:55
+msgid "Left empty, they are made of the template in the settings of the news."
+msgstr "Если оставить пустыми, они составятся по шаблону из настроек новостей."
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:51
+msgid "Meta keywords"
+msgstr "Ключевые слова"
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:59
+msgid "Tags"
+msgstr "Теги"
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:73
 msgid "News item"
 msgstr "Новость"
 
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:75
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:76
 msgid "Add news"
 msgstr "Добавить новость"
 
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:77
 msgid "Edit news"
 msgstr "Редактировать новость"
 
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:78
 msgid "Delete news"
 msgstr "Удалить новость"
 
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:82
 msgid "Content"
 msgstr "Содержимое"
 
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:83
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:84
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:85
 msgid "SEO"
 msgstr "SEO"
 
-msgid "Like"
-msgstr "Нравится"
+#: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:34
+msgid "Choose an upvote or a downvote."
+msgstr "Выберите положительную или отрицательную оценку."
 
-msgid "Dislike"
-msgstr "Не нравится"
+#: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:50
+#: modules/johncms/news/src/Application/Collections/NewsReadService.php:315
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
+msgid "The requested article or section is not available."
+msgstr "Запрошенная статья или раздел недоступны."
 
-msgid "Loading..."
-msgstr "Загрузка…"
+#: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
+#: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
+#: modules/johncms/news/src/Application/Collections/NewsReadService.php:234
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:32
+msgid "The news collection is missing. Run system:update."
+msgstr "Коллекция новостей отсутствует. Выполните system:update."
 
-msgid "Copy link"
-msgstr "Скопировать ссылку"
+#: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:63
+msgid "ERROR: Can not write file `news.local.php`"
+msgstr "ОШИБКА: не удалось записать файл `news.local.php`"
 
-msgid "Link copied"
-msgstr "Ссылка скопирована"
+#: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:66
+msgid "Settings saved!"
+msgstr "Настройки сохранены!"
 
-msgid "Could not copy the link."
-msgstr "Не удалось скопировать ссылку."
+#: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:75
+msgid "Settings"
+msgstr "Настройки"
 
-msgid "Online"
-msgstr "В сети"
+#: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:83
+msgid "News settings"
+msgstr "Настройки новостей"
 
-msgid "Unknown user"
-msgstr "Неизвестный пользователь"
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:39
+msgid "Search by tags"
+msgstr "Поиск по тегам"
 
-msgid "Delete this comment?"
-msgstr "Удалить этот комментарий?"
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:39
+#: modules/johncms/news/templates/public/components/search-form.twig:4
+msgid "Search"
+msgstr "Поиск"
 
-msgid "Could not load the comments."
-msgstr "Не удалось загрузить комментарии."
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:63
+msgid "Enter a tag"
+msgstr "Введите тег"
 
-msgid "Could not send the comment."
-msgstr "Не удалось отправить комментарий."
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:63
+msgid "Search query"
+msgstr "Поисковый запрос"
 
-msgid "Could not delete the comment."
-msgstr "Не удалось удалить комментарий."
+#: modules/johncms/news/src/Application/Controllers/VoteController.php:26
+msgid "Your vote is accepted"
+msgstr "Ваш голос принят"
 
-msgid "Could not load the editor. You can use the text field."
-msgstr "Не удалось загрузить редактор. Можно воспользоваться текстовым полем."
+#: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:24
+msgid "News archive"
+msgstr "Архив новостей"
 
-msgid "Download"
-msgstr "Скачать"
+#: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:39
+msgid "Write the news"
+msgstr "Написать новость"
 
-msgid "Search news…"
-msgstr "Поиск по новостям…"
+#: modules/johncms/news/src/Application/Services/NewsPermissions.php:37
+msgid "Delete the comments of other people"
+msgstr "Удалять комментарии других людей"
 
-msgid "Publications"
-msgstr "Публикации"
+#: modules/johncms/news/src/Application/Services/NewsPermissions.php:44
+msgid "Comment on the news"
+msgstr "Комментировать новости"
 
-msgid "updated %s"
-msgstr "обновлён %s"
+#: modules/johncms/news/src/Application/Services/NewsPermissions.php:48
+msgid "Vote on the news"
+msgstr "Оценивать новости"
 
-msgid "%d section"
-msgid_plural "%d sections"
-msgstr[0] "%d раздел"
-msgstr[1] "%d раздела"
-msgstr[2] "%d разделов"
-msgstr[3] "%d раздела"
+#: modules/johncms/news/src/Application/Services/NewsPermissions.php:54
+msgid "Manage the news"
+msgstr "Управлять новостями"
 
-msgid "%d publication"
-msgid_plural "%d publications"
-msgstr[0] "%d публикация"
-msgstr[1] "%d публикации"
-msgstr[2] "%d публикаций"
-msgstr[3] "%d публикации"
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:44
+msgid "You are not allowed to comment on the news."
+msgstr "У вас нет права комментировать новости."
 
-msgid "Subsections"
-msgstr "Подразделы"
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:54
+msgid "You are not allowed to vote on the news."
+msgstr "У вас нет права оценивать новости."
 
-msgid "Section news"
-msgstr "Новости раздела"
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:64
+msgid "You are not allowed to delete this comment."
+msgstr "У вас нет права удалять этот комментарий."
 
-msgid "Read also"
-msgstr "Читайте также"
+#: modules/johncms/news/src/Install/Installer.php:52
+msgid "Site news"
+msgstr "Новости сайта"
 
-msgid "On the site since"
-msgstr "На сайте с"
+#: modules/johncms/news/src/Install/Installer.php:52
+msgid "Announcements"
+msgstr "Объявления"
 
+#: modules/johncms/news/src/Install/Installer.php:59
+msgid "Welcome to the site!"
+msgstr "Добро пожаловать на сайт!"
+
+#: modules/johncms/news/src/Install/Installer.php:60
+msgid "<p>We are glad to welcome you to our site.</p>"
+msgstr "<p>Рады приветствовать вас на нашем сайте.</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:61
+msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
+msgstr "<p>Рады приветствовать вас на нашем сайте. Здесь вы найдёте актуальные новости, полезные материалы и живое общение.</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:66
+msgid "The site is launched"
+msgstr "Сайт запущен"
+
+#: modules/johncms/news/src/Install/Installer.php:67
+msgid "<p>Our site is officially open to visitors.</p>"
+msgstr "<p>Наш сайт официально открыт для посетителей.</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:68
+msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
+msgstr "<p>Наш сайт официально открыт для посетителей. Следите за обновлениями — впереди много интересного!</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:73
+msgid "Site rules"
+msgstr "Правила сайта"
+
+#: modules/johncms/news/src/Install/Installer.php:74
+msgid "<p>We ask all members to read the rules.</p>"
+msgstr "<p>Просим всех участников ознакомиться с правилами.</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:75
+msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
+msgstr "<p>Просим всех участников ознакомиться с правилами сайта. Уважайте друг друга, не допускайте грубости и спама. Администрация оставляет за собой право удалять материалы, нарушающие правила.</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:80
+msgid "Maintenance"
+msgstr "Технические работы"
+
+#: modules/johncms/news/src/Install/Installer.php:81
+msgid "<p>The scheduled maintenance is complete.</p>"
+msgstr "<p>Плановые технические работы завершены.</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:82
+msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
+msgstr "<p>Плановые технические работы успешно завершены. Все функции сайта работают в штатном режиме. Спасибо за терпение!</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:103
+msgid "<p>Great news! Glad to see the site up and running.</p>"
+msgstr "<p>Отличная новость! Рад видеть сайт в работе.</p>"
+
+#: modules/johncms/news/templates/admin/settings.twig:41
+msgid "The settings are not saved: check the fields marked below."
+msgstr "Настройки не сохранены: проверьте отмеченные поля."
+
+#: modules/johncms/news/templates/admin/settings.twig:50
+msgid "Home page settings"
+msgstr "Настройки главной страницы"
+
+#: modules/johncms/news/templates/admin/settings.twig:57
+msgid "Show on home page"
+msgstr "Показывать на главной странице"
+
+#: modules/johncms/news/templates/admin/settings.twig:58
+msgid "The latest articles in a block of the home page."
+msgstr "Последние статьи в блоке на главной странице."
+
+#: modules/johncms/news/templates/admin/settings.twig:63
+msgid "Quantity of news"
+msgstr "Количество новостей"
+
+#: modules/johncms/news/templates/admin/settings.twig:66
+msgid "articles"
+msgstr "статей"
+
+#: modules/johncms/news/templates/admin/settings.twig:69
+msgid "From %d to %d"
+msgstr "От %d до %d"
+
+#: modules/johncms/news/templates/admin/settings.twig:72
+msgid "How many days to show?"
+msgstr "Сколько дней показывать?"
+
+#: modules/johncms/news/templates/admin/settings.twig:75
+msgid "days"
+msgstr "дней"
+
+#: modules/johncms/news/templates/admin/settings.twig:78
+msgid "An article older than this leaves the block. 0 - always display."
+msgstr "Статья старше этого срока уходит из блока. 0 — показывать всегда."
+
+#: modules/johncms/news/templates/admin/settings.twig:86
+msgid "The main page of the news"
+msgstr "Главная страница новостей"
+
+#: modules/johncms/news/templates/admin/settings.twig:89
+msgid "Module name"
+msgstr "Название модуля"
+
+#: modules/johncms/news/templates/admin/settings.twig:91
+msgid "Short description"
+msgstr "Краткое описание"
+
+#: modules/johncms/news/templates/admin/settings.twig:94
+msgid "Plain text of a sentence or two under the heading of the news on their main page."
+msgstr "Простой текст в одно-два предложения под заголовком на главной странице новостей."
+
+#: modules/johncms/news/templates/admin/settings.twig:96
+#: modules/johncms/news/templates/admin/settings.twig:110
+#: modules/johncms/news/templates/admin/settings.twig:124
+msgid "Keywords"
+msgstr "Ключевые слова"
+
+#: modules/johncms/news/templates/admin/settings.twig:97
+#: modules/johncms/news/templates/admin/settings.twig:111
+#: modules/johncms/news/templates/admin/settings.twig:125
+msgid "Description"
+msgstr "Описание"
+
+#: modules/johncms/news/templates/admin/settings.twig:104
+msgid "Meta tag templates for sections"
+msgstr "Шаблоны мета-тегов для разделов"
+
+#: modules/johncms/news/templates/admin/settings.twig:105
+msgid "%s is replaced with the name of the section"
+msgstr "%s заменяется названием раздела"
+
+#: modules/johncms/news/templates/admin/settings.twig:108
+msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
+msgstr "Заголовок всегда составляется по шаблону, а ключевые слова и описание — если у раздела нет своих."
+
+#: modules/johncms/news/templates/admin/settings.twig:109
+#: modules/johncms/news/templates/admin/settings.twig:123
+msgid "Title"
+msgstr "Заголовок"
+
+#: modules/johncms/news/templates/admin/settings.twig:118
+msgid "Meta tag templates for articles"
+msgstr "Шаблоны мета-тегов для статей"
+
+#: modules/johncms/news/templates/admin/settings.twig:119
+msgid "%s is replaced with the name of the article"
+msgstr "%s заменяется названием статьи"
+
+#: modules/johncms/news/templates/admin/settings.twig:122
+msgid "Used where the article has no title, keywords or description of its own."
+msgstr "Используются, если у статьи нет своего заголовка, ключевых слов или описания."
+
+#: modules/johncms/news/templates/homepage/latest.twig:3
+#: modules/johncms/news/templates/public/index.twig:61
+#: modules/johncms/news/templates/public/search.twig:29
+msgid "All news"
+msgstr "Все новости"
+
+#: modules/johncms/news/templates/homepage/latest.twig:13
+#: modules/johncms/news/templates/public/components/article-row.twig:22
+#: modules/johncms/news/templates/public/components/comments-stat.twig:7
+msgid "Comments"
+msgstr "Комментарии"
+
+#: modules/johncms/news/templates/homepage/latest.twig:17
+#: modules/johncms/news/templates/homepage/latest.twig:20
+#: modules/johncms/news/templates/public/article.twig:61
+#: modules/johncms/news/templates/public/article.twig:63
+#: modules/johncms/news/templates/public/components/article-row.twig:18
+#: modules/johncms/news/templates/public/components/article-row.twig:20
+#: modules/johncms/news/templates/public/components/side-list.twig:16
+#: modules/johncms/news/templates/public/components/side-list.twig:18
+msgid "Views"
+msgstr "Просмотры"
+
+#: modules/johncms/news/templates/homepage/latest.twig:22
+#: modules/johncms/news/templates/homepage/latest.twig:25
+#: modules/johncms/news/templates/public/article.twig:58
+#: modules/johncms/news/templates/public/components/article-row.twig:14
+#: modules/johncms/news/templates/public/components/article-row.twig:16
+msgid "Rating"
+msgstr "Рейтинг"
+
+#: modules/johncms/news/templates/homepage/latest.twig:32
+#: modules/johncms/news/templates/public/index.twig:69
+msgid "No news yet"
+msgstr "Новостей пока нет"
+
+#: modules/johncms/news/templates/homepage/latest.twig:33
+#: modules/johncms/news/templates/public/index.twig:69
+msgid "Published news will appear here."
+msgstr "Здесь появятся опубликованные новости."
+
+#: modules/johncms/news/templates/public/article.twig:18
 msgid "published %s"
 msgstr "опубликовано %s"
 
+#: modules/johncms/news/templates/public/article.twig:19
 msgid "%s view"
 msgid_plural "%s views"
 msgstr[0] "%s просмотр"
@@ -852,17 +389,88 @@ msgstr[1] "%s просмотра"
 msgstr[2] "%s просмотров"
 msgstr[3] "%s просмотра"
 
+#: modules/johncms/news/templates/public/article.twig:36
+msgid "Tags:"
+msgstr "Теги:"
+
+#: modules/johncms/news/templates/public/article.twig:41
+msgid "Edit"
+msgstr "Изменить"
+
+#: modules/johncms/news/templates/public/article.twig:58
+msgid "Like"
+msgstr "Нравится"
+
+#: modules/johncms/news/templates/public/article.twig:58
+msgid "Dislike"
+msgstr "Не нравится"
+
+#: modules/johncms/news/templates/public/article.twig:58
+msgid "Loading..."
+msgstr "Загрузка…"
+
+#: modules/johncms/news/templates/public/article.twig:78
+msgid "Author"
+msgstr "Автор"
+
+#: modules/johncms/news/templates/public/article.twig:97
+msgid "On the site since"
+msgstr "На сайте с"
+
+#: modules/johncms/news/templates/public/article.twig:109
+msgid "Read also"
+msgstr "Читайте также"
+
+#: modules/johncms/news/templates/public/article.twig:115
 msgid "Popular"
 msgstr "Популярное"
 
-msgid "No comments yet. Be the first."
-msgstr "Комментариев пока нет. Будьте первым."
+#: modules/johncms/news/templates/public/components/section-card.twig:8
+msgid "Publications"
+msgstr "Публикации"
 
-msgid "The main page of the news"
-msgstr "Главная страница новостей"
+#: modules/johncms/news/templates/public/components/section-card.twig:13
+msgid "updated %s"
+msgstr "обновлён %s"
 
-msgid "Short description"
-msgstr "Краткое описание"
+#: modules/johncms/news/templates/public/index.twig:20
+msgid "%d section"
+msgid_plural "%d sections"
+msgstr[0] "%d раздел"
+msgstr[1] "%d раздела"
+msgstr[2] "%d разделов"
+msgstr[3] "%d раздела"
 
-msgid "Plain text of a sentence or two under the heading of the news on their main page."
-msgstr "Простой текст в одно-два предложения под заголовком на главной странице новостей."
+#: modules/johncms/news/templates/public/index.twig:22
+#: modules/johncms/news/templates/public/search.twig:19
+msgid "%d publication"
+msgid_plural "%d publications"
+msgstr[0] "%d публикация"
+msgstr[1] "%d публикации"
+msgstr[2] "%d публикаций"
+msgstr[3] "%d публикации"
+
+#: modules/johncms/news/templates/public/index.twig:32
+msgid "Subsections"
+msgstr "Подразделы"
+
+#: modules/johncms/news/templates/public/index.twig:32
+msgid "Sections"
+msgstr "Разделы"
+
+#: modules/johncms/news/templates/public/index.twig:47
+msgid "Search news…"
+msgstr "Поиск по новостям…"
+
+#: modules/johncms/news/templates/public/index.twig:52
+msgid "Admin panel"
+msgstr "Админ панель"
+
+#: modules/johncms/news/templates/public/index.twig:61
+msgid "Section news"
+msgstr "Новости раздела"
+
+#: modules/johncms/news/templates/public/search.twig:45
+msgid "The search didn't yield any results."
+msgstr "Поиск не дал результатов."
+

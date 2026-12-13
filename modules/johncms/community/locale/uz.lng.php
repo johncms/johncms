@@ -6,9 +6,9 @@
     '' => 
     array (
       'Community' => 'Jamoa',
-      'For registered users only' => 'Faqat ro\'yxatdan o\'tgan foydalanuvchilar uchun',
       'Administration' => 'Ma\'muriyat',
       'Birthdays' => 'Tug\'ilgan kunlar',
+      'Users' => 'Foydalanuvchilar',
       'User Search' => 'Foydalanuvchi Qidiruv',
       'List of users' => 'Foydalanuvchilar ro‘yxati',
       'Nickname' => 'Taxallus',
@@ -20,15 +20,11 @@
       'Most commentators' => 'Eng k\'p sharxlovchilar',
       'Best Karma' => 'Eng Yaxshi Ovozlar',
       'Most active in Forum' => 'Eng faol Forum ichida',
-      'List is empty' => 'Ro\'yhat bo\'sh',
-      'Total' => 'Jami',
       'Back' => 'Ortga',
-      'Look for the User' => 'Foydalanuvchi qidirish',
       'Search' => 'Qidiruv',
       'The search is performed by Nickname and are case-insensitive.' => 'Tahallus bo\'yicha qidiruv va katta-kichik harflar farqlanmaydi',
-      'Users' => 'Foydalanuvchilar',
-      'Top Activity' => 'Eng faollar',
-      'Username' => 'Login',
+      'Total' => 'Jami',
+      'List is empty' => 'Ro\'yhat bo\'sh',
       'comment' => 
       array (
         0 => 'Sharx',
@@ -39,7 +35,7 @@
         0 => 'ball',
         1 => 'so\'mlar',
       ),
-      'Delete' => 'O\'chirish',
+      'Top Activity' => 'Eng faollar',
     ),
   ),
 );

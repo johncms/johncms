@@ -7,11 +7,10 @@
     array (
       'Notifications are cleared!' => 'Bildiriş silinəcək!',
       'Notifications' => 'Bildirişlər',
-      'Settings' => 'Düzəlişlər',
       'Settings saved!' => 'Düzəlişlər yadda saxlanıldı',
-      'All notifications have already been read' => 'Bildirişlər artıq oxunub arxive daxil olun tekrar üçün',
-      'Total' => 'Ümumi',
       'Clear notifications' => 'Bildirişləri təmizlə',
+      'Clear all' => 'Hamısın sil',
+      'Settings' => 'Düzəlişlər',
       'Display the number of unread messages in the forum' => 'Ekran sayının oxunmamış mesaj, forumda',
       'Save' => 'Yadda saxla',
       'Cancel' => 'Ləğv Et',

@@ -6,9 +6,9 @@
     '' => 
     array (
       'Community' => 'Społeczność',
-      'For registered users only' => 'Tylko dla zarejestrowanych',
       'Administration' => 'Administracja',
       'Birthdays' => 'Urodziny',
+      'Users' => 'Użytkownicy',
       'User Search' => 'Wyszukiwanie użytkowników',
       'List of users' => 'Lista użytkowników',
       'Nickname' => 'Nazwa użytkownika',
@@ -19,15 +19,11 @@
       'Most commentators' => 'Większość komentatorów',
       'Best Karma' => 'Najlepsza karma',
       'Most active in Forum' => 'Najbardziej aktywni na forum',
-      'List is empty' => 'Lista jest pusta',
-      'Total' => 'Wszystkich',
       'Back' => 'Powrót',
-      'Look for the User' => 'Znajdź użytkownika',
       'Search' => 'Szukaj',
       'The search is performed by Nickname and are case-insensitive.' => 'Wyszukiwanie jest wykonywane przez nick i jest rozróżniana wielkość liter.',
-      'Users' => 'Użytkownicy',
-      'Top Activity' => 'Najbardziej aktywni',
-      'Username' => 'Login',
+      'Total' => 'Wszystkich',
+      'List is empty' => 'Lista jest pusta',
       'comment' => 
       array (
         0 => 'komentarz',
@@ -42,7 +38,7 @@
         2 => 'punktów',
         3 => 'punktów',
       ),
-      'Delete' => 'Usuń',
+      'Top Activity' => 'Najbardziej aktywni',
     ),
   ),
 );

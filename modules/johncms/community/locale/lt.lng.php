@@ -6,9 +6,9 @@
     '' => 
     array (
       'Community' => 'Bendruomenė',
-      'For registered users only' => 'Tik registruotiems Vartotojams',
       'Administration' => 'Administravimas',
       'Birthdays' => 'Gimtadienis',
+      'Users' => 'Vartotojai',
       'User Search' => 'Vartotojo Paieška',
       'List of users' => 'Vartotojų sąrašas',
       'Nickname' => 'Slapyvardis',
@@ -20,15 +20,11 @@
       'Most commentators' => 'Dažniausi komentatoriai',
       'Best Karma' => 'Geriausia Karma',
       'Most active in Forum' => 'Aktyviausi Forume',
-      'List is empty' => 'Sąrašas tuščias',
-      'Total' => 'Viso',
       'Back' => 'Atgal',
-      'Look for the User' => 'Ieškoti vartotoja',
       'Search' => 'Paieška',
       'The search is performed by Nickname and are case-insensitive.' => 'Paieška atliekama pagal vartotojo slapyvardį, nejautrus didžiosioms arba mažosioms raidėms.',
-      'Users' => 'Vartotojai',
-      'Top Activity' => 'Top Aktyvumas',
-      'Username' => 'Vartotojo vardas',
+      'Total' => 'Viso',
+      'List is empty' => 'Sąrašas tuščias',
       'post' => 
       array (
         0 => 'pranešimas',
@@ -50,7 +46,7 @@
         2 => 'taškai',
         3 => 'taškai',
       ),
-      'Delete' => 'Ištrinti',
+      'Top Activity' => 'Top Aktyvumas',
     ),
   ),
 );

@@ -5,96 +5,119 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ky\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/guestbook/locale/guestbook.pot\n"
-"X-Crowdin-File-ID: 484\n"
+"X-Crowdin-File: /10.x/modules/johncms/guestbook/locale/guestbook.pot\n"
+"X-Crowdin-File-ID: 589\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-07-12 12:37\n"
+"PO-Revision-Date: 2026-12-13 13:46\n"
 
-#: modules/guestbook/src/Application/Controllers/ClearGuestbookController.php:46
+#: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
 msgstr "Бардык билдирүүлөр, 1 жумадан ашканы өчүрүлдү"
 
-#: modules/guestbook/src/Application/Controllers/ClearGuestbookController.php:47
+#: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:31
 msgid "All messages older than 1 day were deleted"
 msgstr "Бардык билдирүүлөр, 1 күндөн ашканы өчүрүлдү"
 
-#: modules/guestbook/src/Application/Controllers/ClearGuestbookController.php:48
+#: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
 msgstr "Толук тазалоо бүттү"
 
-#: modules/guestbook/src/Application/Controllers/DeleteEntryController.php:56
-#: modules/guestbook/src/Application/Controllers/DeleteEntryController.php:67
-#: modules/guestbook/templates/confirm_delete.phtml:6
+#: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
+#: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
 msgid "Delete message"
 msgstr "Билдирүүнү өчүрүү"
 
-#: modules/guestbook/src/Application/Controllers/DeleteEntryController.php:57
-#: modules/guestbook/src/Application/Controllers/DeleteEntryController.php:68
-#: modules/guestbook/src/Application/Controllers/EditEntryController.php:53
-#: modules/guestbook/src/Application/Controllers/ReplyController.php:55
-#: modules/guestbook/src/Application/Controllers/UploadFileController.php:36
+#: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:39
+#: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:50
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:54
 msgid "Wrong data"
 msgstr "Туура эмес маалымат"
 
-#: modules/guestbook/src/Application/Controllers/DeleteEntryController.php:76
+#: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
 msgstr "Билдирүү өчүрүлдү"
 
-#: modules/guestbook/src/Application/Controllers/EditEntryController.php:40
-#: modules/guestbook/src/Application/Controllers/EditEntryController.php:52
-#: modules/guestbook/templates/edit.phtml:3
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:96
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:97
 msgid "Edit message"
 msgstr "Билдирүү оңдоо"
 
-#: modules/guestbook/src/Application/Controllers/EditEntryController.php:85
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
 msgstr "Билдирүү сакталды"
 
-#: modules/guestbook/src/Application/Controllers/GuestbookController.php:50
-msgid "Guestbook"
-msgstr "Конок китеби"
-
-#: modules/guestbook/src/Application/Controllers/GuestbookController.php:50
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
+#: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
 msgstr "Админ клубу"
 
-#: modules/guestbook/src/Application/Controllers/GuestbookController.php:59
+#: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
+#: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:30
+#: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
+#: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
+msgid "Guestbook"
+msgstr "Конок китеби"
+
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:58
 msgid "Guestbook is closed"
 msgstr "Конок китеби жабык"
 
-#: modules/guestbook/src/Application/Controllers/GuestbookController.php:83
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:89
 msgid "Your message was added successfully"
 msgstr "Билдирүү ийгиликтүү жөнөтүлдү"
 
-#: modules/guestbook/src/Application/Controllers/ReplyController.php:42
-#: modules/guestbook/src/Application/Controllers/ReplyController.php:54
-#: modules/guestbook/templates/index.phtml:191
-#: modules/guestbook/templates/index.phtml:203
-#: modules/guestbook/templates/reply.phtml:13
-#: modules/guestbook/templates/reply.phtml:26
-msgid "Reply"
-msgstr "Жооп берүү"
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:125
+msgid "Project team chat. Discuss work-related matters here."
+msgstr ""
 
-#: modules/guestbook/src/Application/Controllers/ReplyController.php:87
-msgid "Your reply to the message was saved"
-msgstr "Билдирүүгө берген жообуңуз сакталды"
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:126
+msgid "Public project chat. Be kind to each other and avoid flooding."
+msgstr ""
 
-#: modules/guestbook/src/Application/Controllers/UploadFileController.php:47
-msgid "Only images are allowed"
-msgstr "Сүрөттөргө гана уруксат берилет"
+#: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
+msgid "guestbook entries today"
+msgstr ""
 
-#: modules/guestbook/src/Install/Installer.php:38
-#, fuzzy
+#: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
+msgid "Admin Chat"
+msgstr "Админ Чат"
+
+#: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
+msgid "Read the guestbook"
+msgstr ""
+
+#: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
+msgid "Leave an entry in the guestbook"
+msgstr ""
+
+#: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
+msgid "Edit and delete the entries of other people"
+msgstr ""
+
+#: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
+msgid "Empty the guestbook"
+msgstr ""
+
+#: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
+msgid "Enter the admin club"
+msgstr ""
+
+#: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\r\n"
 "Only Moderators and Administrators have access here.\r\n"
 "Regular users are not allowed in."
-msgstr "Админ клубуна кош келиңиз!\r\nБул жерге модераторлор жана администраторлор гана кире алат.\r\nКадимки колдонуучуларга уруксат жок."
+msgstr "Админ клубуна кош келиңиз!\r\n"
+"Бул жерге модераторлор жана администраторлор гана кире алат.\r\n"
+"Кадимки колдонуучуларга уруксат жок."
 
-#: modules/guestbook/src/Install/Installer.php:42
-#, fuzzy
+#: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"font-weight: bold\">bold</span><br>\n"
 "<span style=\"font-style:italic\">italic</span><br>\n"
@@ -103,126 +126,113 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr "Конок китеби визуалдык редактордо тексттин толук форматталышын колдойт:<br>\n<span style=\"font-weight: bold\">калың</span><br>\n<span style=\"font-style:italic\">кыйгач</span><br>\n<span style=\"text-decoration:underline\">асты сызылган</span><br>\n<span style=\"color:red\">кызыл</span><br>\n<span style=\"color:green\">жашыл</span><br>\n<span style=\"color:blue\">көк</span><br>\nШилтемелерди коюу: <a href=\"https://johncms.com\">https://johncms.com</a>, сүрөттөр, таблицалар, видеолор жана дагы көптөгөн нерселер"
+msgstr "Конок китеби визуалдык редактордо тексттин толук форматталышын колдойт:<br>\n"
+"<span style=\"font-weight: bold\">калың</span><br>\n"
+"<span style=\"font-style:italic\">кыйгач</span><br>\n"
+"<span style=\"text-decoration:underline\">асты сызылган</span><br>\n"
+"<span style=\"color:red\">кызыл</span><br>\n"
+"<span style=\"color:green\">жашыл</span><br>\n"
+"<span style=\"color:blue\">көк</span><br>\n"
+"Шилтемелерди коюу: <a href=\"https://johncms.com\">https://johncms.com</a>, сүрөттөр, таблицалар, видеолор жана дагы көптөгөн нерселер"
 
-#: modules/guestbook/src/Install/Installer.php:69
-#, fuzzy
+#: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
 msgstr "Конок китебине кош келиңиз!"
 
-#: modules/guestbook/src/Install/Installer.php:73
-#, fuzzy
+#: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
 msgstr "Администратордун жообунун мисалы"
 
-#: modules/guestbook/templates/clear.phtml:5
-msgid "Clear guestbook"
-msgstr "Конок китебин тазалоо"
-
-#: modules/guestbook/templates/clear.phtml:10
-msgid "Clearing parameters"
-msgstr "Тазалоо жолдору"
-
-#: modules/guestbook/templates/clear.phtml:13
-msgid "Older than 1 week"
-msgstr "1 жумадан жогору"
-
-#: modules/guestbook/templates/clear.phtml:17
-msgid "Older than 1 day"
-msgstr "1 күндөн жогору"
-
-#: modules/guestbook/templates/clear.phtml:21
-msgid "Clear all"
-msgstr "Баарын тазалоо"
-
-#: modules/guestbook/templates/clear.phtml:25
-#: modules/guestbook/templates/index.phtml:221
-msgid "Clear"
-msgstr "Тазалоо"
-
-#: modules/guestbook/templates/clear.phtml:26
-#: modules/guestbook/templates/confirm_delete.phtml:15
-msgid "Cancel"
-msgstr "Токтотуу"
-
-#: modules/guestbook/templates/confirm_delete.phtml:11
-msgid "Do you really want to delete?"
-msgstr "Сиз чын эле өчүрүп таштайсызбы?"
-
-#: modules/guestbook/templates/confirm_delete.phtml:14
-#: modules/guestbook/templates/index.phtml:206
-msgid "Delete"
-msgstr "Өчүрүү"
-
-#: modules/guestbook/templates/edit.phtml:10
-#: modules/guestbook/templates/reply.phtml:20
-msgid "Author"
-msgstr "Автору"
-
-#: modules/guestbook/templates/edit.phtml:15
-#: modules/guestbook/templates/index.phtml:62
-msgid "Message"
-msgstr "Билдирүү"
-
-#: modules/guestbook/templates/edit.phtml:21
-#: modules/guestbook/templates/reply.phtml:32
-msgid "Save"
-msgstr "Сактоо"
-
-#: modules/guestbook/templates/edit.phtml:22
-#: modules/guestbook/templates/reply.phtml:33
-msgid "Back"
-msgstr "Артка"
-
-#: modules/guestbook/templates/index.phtml:21
-msgid "The guestbook is closed"
-msgstr "Конок китеби жабык"
-
-#: modules/guestbook/templates/index.phtml:44
-#: modules/guestbook/templates/index.phtml:52
-msgid "Name"
-msgstr "Аты"
-
-#: modules/guestbook/templates/index.phtml:69
-msgid "Verification code"
-msgstr "Коопсуздук коду"
-
-#: modules/guestbook/templates/index.phtml:71
-#: modules/guestbook/templates/index.phtml:79
-msgid "Symbols on the picture"
-msgstr "Сүрөттөгү код"
-
-#: modules/guestbook/templates/index.phtml:85
-msgid "If you cannot see the image code, enable graphics in your browser and refresh this page"
-msgstr "Эгер сиз код менен сүрөттү көрбөсөңүз, анда браузериңиздеги жөндөөлөрдөн графикалык колдоо көрсөтүп, баракчаны жаңылаңыз"
-
-#: modules/guestbook/templates/index.phtml:90
-msgid "Write"
-msgstr "Жазуу"
-
-#: modules/guestbook/templates/index.phtml:101
-msgid "For registered users only"
-msgstr "Сайтта катталган колдонуучулар үчүн"
-
-#: modules/guestbook/templates/index.phtml:109
-msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr "Конок китеби бош<br><strong>Биринчи болуп жазуу калтыр</strong>"
-
-#: modules/guestbook/templates/index.phtml:146
+#: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
 msgstr "Конок"
 
-#: modules/guestbook/templates/index.phtml:154
+#: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
 msgstr "Өзгөртүлгөн"
 
-#: modules/guestbook/templates/index.phtml:155
+#: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
 msgstr "Өзгөртүүлөр"
 
-#: modules/guestbook/templates/index.phtml:205
+#: modules/johncms/guestbook/templates/public/components/entry.twig:52
+msgid "Reply"
+msgstr "Жооп берүү"
+
+#: modules/johncms/guestbook/templates/public/components/entry.twig:70
 msgid "Edit"
 msgstr "Оңдоо"
 
-msgid "Admin Chat"
-msgstr "Админ Чат"
+#: modules/johncms/guestbook/templates/public/components/entry.twig:72
+msgid "Delete this message?"
+msgstr ""
+
+#: modules/johncms/guestbook/templates/public/components/entry.twig:72
+#: modules/johncms/guestbook/templates/public/components/entry.twig:75
+msgid "Delete"
+msgstr "Өчүрүү"
+
+#: modules/johncms/guestbook/templates/public/components/feed.twig:8
+msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
+msgstr "Конок китеби бош<br><strong>Биринчи болуп жазуу калтыр</strong>"
+
+#: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
+msgid "%d message"
+msgid_plural "%d messages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/guestbook/templates/public/edit.twig:13
+#: modules/johncms/guestbook/templates/public/edit.twig:25
+#: modules/johncms/guestbook/templates/public/edit.twig:27
+#: modules/johncms/guestbook/templates/public/index.twig:64
+#: modules/johncms/guestbook/templates/public/index.twig:66
+msgid "Message"
+msgstr "Билдирүү"
+
+#: modules/johncms/guestbook/templates/public/edit.twig:36
+msgid "Back"
+msgstr "Артка"
+
+#: modules/johncms/guestbook/templates/public/edit.twig:40
+msgid "Save"
+msgstr "Сактоо"
+
+#: modules/johncms/guestbook/templates/public/index.twig:42
+msgid "Do not answer this entry"
+msgstr ""
+
+#: modules/johncms/guestbook/templates/public/index.twig:48
+#: modules/johncms/guestbook/templates/public/index.twig:56
+msgid "Name"
+msgstr "Аты"
+
+#: modules/johncms/guestbook/templates/public/index.twig:74
+msgid "Write"
+msgstr "Жазуу"
+
+#: modules/johncms/guestbook/templates/public/index.twig:79
+msgid "For registered users only"
+msgstr "Сайтта катталган колдонуучулар үчүн"
+
+#: modules/johncms/guestbook/templates/public/index.twig:87
+msgid "Clear guestbook"
+msgstr "Конок китебин тазалоо"
+
+#: modules/johncms/guestbook/templates/public/index.twig:87
+#: modules/johncms/guestbook/templates/public/index.twig:89
+msgid "Clear"
+msgstr "Тазалоо"
+
+#: modules/johncms/guestbook/templates/public/index.twig:92
+msgid "Older than 1 week"
+msgstr "1 жумадан жогору"
+
+#: modules/johncms/guestbook/templates/public/index.twig:92
+msgid "Older than 1 day"
+msgstr "1 күндөн жогору"
+
+#: modules/johncms/guestbook/templates/public/index.twig:92
+msgid "Clear all"
+msgstr "Баарын тазалоо"
+

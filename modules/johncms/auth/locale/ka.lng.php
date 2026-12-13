@@ -6,7 +6,6 @@
     '' => 
     array (
       'Login' => 'შესვლა',
-      'Personal' => 'პირადი',
       'The security code is not correct' => 'უსაფრთხოების კოდი არ არის სწორი',
       'Cancel' => 'უარყოფა',
     ),

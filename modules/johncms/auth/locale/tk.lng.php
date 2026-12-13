@@ -6,7 +6,6 @@
     '' => 
     array (
       'Login' => 'Içeri girmek',
-      'Personal' => 'Şahsy',
       'The security code is not correct' => 'Howusuzlyk kody nädogry',
       'Cancel' => 'Ýatyr',
     ),

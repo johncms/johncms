@@ -5,529 +5,463 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/news/locale/news.pot\n"
-"X-Crowdin-File-ID: 494\n"
+"X-Crowdin-File: /10.x/modules/johncms/news/locale/news.pot\n"
+"X-Crowdin-File-ID: 619\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-07-12 12:39\n"
+"PO-Revision-Date: 2026-12-13 13:40\n"
 
-#: modules/news/src/Application/Article.php:66
-msgid "The requested article was not found."
+#: modules/johncms/news/src/Application/Collections/NewsCollectionAvailability.php:44
+#: modules/johncms/news/src/Application/Middleware/NewsAvailabilityMiddleware.php:22
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:41
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:51
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:61
+msgid "News is unavailable until system:update completes."
 msgstr ""
 
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:35
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:38
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:39
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:31
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:32
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:36
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:27
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:30
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:31
-#: modules/news/src/Application/Controllers/ArticleController.php:23
-#: modules/news/src/Application/Controllers/SearchController.php:29
-#: modules/news/src/Application/Controllers/SectionController.php:28
-#: modules/news/src/Application/MetaTagsManager.php:105
-#: modules/news/src/Application/MetaTagsManager.php:106
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
+#: modules/johncms/news/src/Application/Collections/NewsViewMapper.php:129
+#: modules/johncms/news/src/Application/CommentFeed/NewsCommentFeedSource.php:50
+#: modules/johncms/news/src/Application/Comments/NewsCommentSubject.php:60
+#: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:78
+#: modules/johncms/news/src/Application/Controllers/ArticleController.php:62
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:38
+#: modules/johncms/news/src/Application/Controllers/SectionController.php:28
+#: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:38
+#: modules/johncms/news/src/Application/Services/NewsPermissions.php:31
+#: modules/johncms/news/templates/homepage/latest.twig:3
+#: modules/johncms/news/templates/public/article.twig:92
 msgid "News"
-msgstr ""
+msgstr "新聞"
 
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:43
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:52
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:35
-msgid "Section list"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:58
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:59
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:76
-#: modules/news/templates/admin/sections.phtml:39
-msgid "Add article"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:108
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:213
-msgid "The article name cannot be empty"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:138
-msgid "The article was created successfully"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:142
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:244
-msgid "An article with this code already exists"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:163
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:164
-msgid "Edit article"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:240
-msgid "The article was updated successfully"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:293
-msgid "The article was successfully deleted"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminArticleController.php:319
-#: modules/news/src/Application/Controllers/CommentsController.php:232
-msgid "Only images are allowed"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:111
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:112
-#: modules/news/templates/admin/index.phtml:34
-msgid "Settings"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminController.php:153
-msgid "Settings saved!"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:50
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:51
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:68
-msgid "Create section"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:90
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:172
-msgid "The section name cannot be empty"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:116
-msgid "The section was created successfully"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:120
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:195
-msgid "A section with this code already exists"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:138
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:141
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:142
-msgid "Edit section"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:191
-msgid "The section was updated successfully"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/Admin/AdminSectionController.php:240
-msgid "The section was successfully deleted"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/CommentsController.php:49
-msgid "Bad Request"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/CommentsController.php:143
-msgid "You have a ban!"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/CommentsController.php:148
-msgid "You are not logged in"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/CommentsController.php:175
-msgid "The comment was added successfully"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/CommentsController.php:178
-msgid "Enter the comment text"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/CommentsController.php:207
-msgid "The comment was deleted successfully"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/CommentsController.php:214
-msgid "Access denied"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/SearchController.php:40
-msgid "Search"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/SearchController.php:91
-msgid "Search by tags"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/VoteController.php:32
-msgid "The user is not authorized"
-msgstr ""
-
-#: modules/news/src/Application/Controllers/VoteController.php:48
-msgid "Your vote is accepted"
-msgstr ""
-
-#: modules/news/src/Application/Section.php:76
-msgid "The requested section was not found."
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:42
-msgid "Site news"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:43
-msgid "Announcements"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:67
-msgid "Welcome to the site!"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:68
-msgid "<p>We are glad to welcome you to our site.</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:69
-msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:74
-msgid "The site is launched"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:75
-msgid "<p>Our site is officially open to visitors.</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:76
-msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:81
-msgid "Site rules"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:82
-msgid "<p>We ask all members to read the rules.</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:83
-msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:88
-msgid "Maintenance"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:89
-msgid "<p>The scheduled maintenance is complete.</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:90
-msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:130
-msgid "<p>Great news! Glad to see the site up and running.</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:131
-msgid "<p>Congratulations on the launch! A lot of interesting things are ahead.</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:132
-msgid "<p>The rules are reasonable, all to the point.</p>"
-msgstr ""
-
-#: modules/news/src/Install/Installer.php:133
-msgid "<p>Thanks for completing the work so quickly!</p>"
-msgstr ""
-
-#: modules/news/templates/admin/add_article.phtml:21
-msgid "Active"
-msgstr ""
-
-#: modules/news/templates/admin/add_article.phtml:25
-#: modules/news/templates/admin/add_article.phtml:33
-msgid "Article name"
-msgstr ""
-
-#: modules/news/templates/admin/add_article.phtml:37
-#: modules/news/templates/admin/add_article.phtml:45
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:35
 msgid "Page title"
+msgstr "頁面標題"
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:39
+msgid "Left empty, the title is made of the template in the settings of the news."
 msgstr ""
 
-#: modules/news/templates/admin/add_article.phtml:49
-#: modules/news/templates/admin/add_article.phtml:56
-msgid "Active from"
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:43
+msgid "Meta description"
+msgstr "Meta 描述"
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:47
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:55
+msgid "Left empty, they are made of the template in the settings of the news."
 msgstr ""
 
-#: modules/news/templates/admin/add_article.phtml:60
-#: modules/news/templates/admin/add_article.phtml:67
-msgid "Active to"
-msgstr ""
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:51
+msgid "Meta keywords"
+msgstr "Meta 關鍵字"
 
-#: modules/news/templates/admin/add_article.phtml:71
-#: modules/news/templates/admin/add_article.phtml:78
-msgid "Article code"
-msgstr ""
-
-#: modules/news/templates/admin/add_article.phtml:80
-#: modules/news/templates/admin/add_section.phtml:39
-msgid "Leave it empty for automatic generation"
-msgstr ""
-
-#: modules/news/templates/admin/add_article.phtml:83
-#: modules/news/templates/admin/add_article.phtml:90
-#: modules/news/templates/admin/add_section.phtml:42
-#: modules/news/templates/admin/add_section.phtml:49
-#: modules/news/templates/admin/settings.phtml:61
-#: modules/news/templates/admin/settings.phtml:68
-#: modules/news/templates/admin/settings.phtml:89
-#: modules/news/templates/admin/settings.phtml:96
-#: modules/news/templates/admin/settings.phtml:119
-#: modules/news/templates/admin/settings.phtml:126
-msgid "Keywords"
-msgstr ""
-
-#: modules/news/templates/admin/add_article.phtml:94
-#: modules/news/templates/admin/add_article.phtml:101
-#: modules/news/templates/admin/add_section.phtml:53
-#: modules/news/templates/admin/add_section.phtml:60
-#: modules/news/templates/admin/settings.phtml:72
-#: modules/news/templates/admin/settings.phtml:100
-#: modules/news/templates/admin/settings.phtml:130
-msgid "Description"
-msgstr ""
-
-#: modules/news/templates/admin/add_article.phtml:105
-#: modules/news/templates/admin/add_article.phtml:112
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:59
 msgid "Tags"
+msgstr "標籤"
+
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:73
+msgid "News item"
 msgstr ""
 
-#: modules/news/templates/admin/add_article.phtml:114
-msgid "Enter words or phrases separated by commas"
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:75
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:76
+msgid "Add news"
 msgstr ""
 
-#: modules/news/templates/admin/add_article.phtml:119
-msgid "Preview text"
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:77
+msgid "Edit news"
 msgstr ""
 
-#: modules/news/templates/admin/add_article.phtml:131
-msgid "Text"
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:78
+msgid "Delete news"
 msgstr ""
 
-#: modules/news/templates/admin/add_article.phtml:139
-#: modules/news/templates/admin/add_section.phtml:68
-#: modules/news/templates/admin/settings.phtml:138
-msgid "Save"
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:82
+msgid "Content"
 msgstr ""
 
-#: modules/news/templates/admin/add_article.phtml:140
-#: modules/news/templates/admin/add_section.phtml:69
-#: modules/news/templates/public/article.phtml:92
-msgid "Back"
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:83
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:84
+#: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:85
+msgid "SEO"
 msgstr ""
 
-#: modules/news/templates/admin/add_section.phtml:18
-#: modules/news/templates/admin/add_section.phtml:26
-msgid "Section name"
+#: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:34
+msgid "Choose an upvote or a downvote."
 msgstr ""
 
-#: modules/news/templates/admin/add_section.phtml:30
-#: modules/news/templates/admin/add_section.phtml:37
-msgid "Section code"
+#: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:50
+#: modules/johncms/news/src/Application/Collections/NewsReadService.php:315
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
+msgid "The requested article or section is not available."
 msgstr ""
 
-#: modules/news/templates/admin/add_section.phtml:64
-msgid "Text after a list"
+#: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
+#: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
+#: modules/johncms/news/src/Application/Collections/NewsReadService.php:234
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:32
+msgid "The news collection is missing. Run system:update."
 msgstr ""
 
-#: modules/news/templates/admin/del.phtml:11
-msgid "Confirm the action"
+#: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:63
+msgid "ERROR: Can not write file `news.local.php`"
 msgstr ""
 
-#: modules/news/templates/admin/del.phtml:20
-msgid "Section:"
+#: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:66
+msgid "Settings saved!"
+msgstr "設定已儲存！"
+
+#: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:75
+msgid "Settings"
+msgstr "設定"
+
+#: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:83
+msgid "News settings"
 msgstr ""
 
-#: modules/news/templates/admin/del.phtml:23
-msgid "Article:"
-msgstr ""
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:39
+msgid "Search by tags"
+msgstr "依標籤搜尋"
 
-#: modules/news/templates/admin/del.phtml:25
-msgid "Do you really want to delete?"
-msgstr ""
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:39
+#: modules/johncms/news/templates/public/components/search-form.twig:4
+msgid "Search"
+msgstr "搜尋"
 
-#: modules/news/templates/admin/del.phtml:28
-#: modules/news/templates/admin/sections.phtml:70
-#: modules/news/templates/admin/sections.phtml:97
-#: modules/news/templates/public/article.phtml:59
-msgid "Delete"
-msgstr ""
-
-#: modules/news/templates/admin/del.phtml:29
-#: modules/news/templates/admin/settings.phtml:139
-msgid "Cancel"
-msgstr ""
-
-#: modules/news/templates/admin/index.phtml:22
-msgid "Content management"
-msgstr ""
-
-#: modules/news/templates/admin/sections.phtml:40
-msgid "Add section"
-msgstr ""
-
-#: modules/news/templates/admin/sections.phtml:48
-#: modules/news/templates/admin/sections.phtml:102
-msgid "Name"
-msgstr ""
-
-#: modules/news/templates/admin/sections.phtml:49
-#: modules/news/templates/admin/sections.phtml:78
-#: modules/news/templates/admin/sections.phtml:103
-msgid "Code"
-msgstr ""
-
-#: modules/news/templates/admin/sections.phtml:50
-#: modules/news/templates/admin/sections.phtml:79
-#: modules/news/templates/admin/sections.phtml:104
-msgid "Type"
-msgstr ""
-
-#: modules/news/templates/admin/sections.phtml:51
-#: modules/news/templates/admin/sections.phtml:80
-#: modules/news/templates/admin/sections.phtml:105
-msgid "Created at"
-msgstr ""
-
-#: modules/news/templates/admin/sections.phtml:52
-#: modules/news/templates/admin/sections.phtml:81
-#: modules/news/templates/admin/sections.phtml:106
-msgid "Updated at"
-msgstr ""
-
-#: modules/news/templates/admin/sections.phtml:69
-#: modules/news/templates/admin/sections.phtml:96
-msgid "Edit"
-msgstr ""
-
-#: modules/news/templates/admin/sections.phtml:79
-msgid "Section"
-msgstr ""
-
-#: modules/news/templates/admin/sections.phtml:104
-msgid "Article"
-msgstr ""
-
-#: modules/news/templates/admin/sections.phtml:111
-#: modules/news/templates/public/article.phtml:63
-#: modules/news/templates/public/index.phtml:82
-msgid "The list is empty"
-msgstr ""
-
-#: modules/news/templates/admin/settings.phtml:30
-msgid "Home page settings"
-msgstr ""
-
-#: modules/news/templates/admin/settings.phtml:35
-msgid "Show on home page"
-msgstr ""
-
-#: modules/news/templates/admin/settings.phtml:39
-msgid "Quantity of news"
-msgstr ""
-
-#: modules/news/templates/admin/settings.phtml:43
-msgid "How many days to show?"
-msgstr ""
-
-#: modules/news/templates/admin/settings.phtml:45
-msgid "0 - always display."
-msgstr ""
-
-#: modules/news/templates/admin/settings.phtml:48
-msgid "Meta tags for the main page"
-msgstr ""
-
-#: modules/news/templates/admin/settings.phtml:50
-#: modules/news/templates/admin/settings.phtml:57
-msgid "Module name"
-msgstr ""
-
-#: modules/news/templates/admin/settings.phtml:76
-msgid "Meta tag templates for sections"
-msgstr ""
-
-#: modules/news/templates/admin/settings.phtml:78
-#: modules/news/templates/admin/settings.phtml:85
-#: modules/news/templates/admin/settings.phtml:108
-#: modules/news/templates/admin/settings.phtml:115
-msgid "Title"
-msgstr ""
-
-#: modules/news/templates/admin/settings.phtml:106
-msgid "Meta tag templates for articles"
-msgstr ""
-
-#: modules/news/templates/public/article.phtml:25
-msgid "Published:"
-msgstr ""
-
-#: modules/news/templates/public/article.phtml:27
-msgid "Author:"
-msgstr ""
-
-#: modules/news/templates/public/article.phtml:30
-msgid "Tags:"
-msgstr ""
-
-#: modules/news/templates/public/article.phtml:36
-msgid "Rating:"
-msgstr ""
-
-#: modules/news/templates/public/article.phtml:57
-msgid "Write a comment"
-msgstr ""
-
-#: modules/news/templates/public/article.phtml:58
-msgid "Send"
-msgstr ""
-
-#: modules/news/templates/public/article.phtml:60
-msgid "Quote"
-msgstr ""
-
-#: modules/news/templates/public/article.phtml:61
-msgid "Reply"
-msgstr ""
-
-#: modules/news/templates/public/article.phtml:62
-msgid "Comments"
-msgstr ""
-
-#: modules/news/templates/public/article.phtml:86
-msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to comment."
-msgstr ""
-
-#: modules/news/templates/public/index.phtml:16
-msgid "Admin panel"
-msgstr ""
-
-#: modules/news/templates/public/index.phtml:23
-#: modules/news/templates/public/search.phtml:14
-msgid "Search query"
-msgstr ""
-
-#: modules/news/templates/public/search.phtml:63
-#: modules/news/templates/public/search_by_tags.phtml:63
-msgid "The search didn't yield any results."
-msgstr ""
-
-#: modules/news/templates/public/search_by_tags.phtml:14
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:63
 msgid "Enter a tag"
+msgstr "請輸入標籤"
+
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:63
+msgid "Search query"
+msgstr "搜尋關鍵字"
+
+#: modules/johncms/news/src/Application/Controllers/VoteController.php:26
+msgid "Your vote is accepted"
+msgstr "您的投票已接受"
+
+#: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:24
+msgid "News archive"
+msgstr "新聞存檔"
+
+#: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:39
+msgid "Write the news"
 msgstr ""
 
-msgid "News archive"
+#: modules/johncms/news/src/Application/Services/NewsPermissions.php:37
+msgid "Delete the comments of other people"
 msgstr ""
+
+#: modules/johncms/news/src/Application/Services/NewsPermissions.php:44
+msgid "Comment on the news"
+msgstr ""
+
+#: modules/johncms/news/src/Application/Services/NewsPermissions.php:48
+msgid "Vote on the news"
+msgstr ""
+
+#: modules/johncms/news/src/Application/Services/NewsPermissions.php:54
+msgid "Manage the news"
+msgstr ""
+
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:44
+msgid "You are not allowed to comment on the news."
+msgstr ""
+
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:54
+msgid "You are not allowed to vote on the news."
+msgstr ""
+
+#: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:64
+msgid "You are not allowed to delete this comment."
+msgstr ""
+
+#: modules/johncms/news/src/Install/Installer.php:52
+msgid "Site news"
+msgstr "網站新聞"
+
+#: modules/johncms/news/src/Install/Installer.php:52
+msgid "Announcements"
+msgstr "公告"
+
+#: modules/johncms/news/src/Install/Installer.php:59
+msgid "Welcome to the site!"
+msgstr "歡迎來到本站！"
+
+#: modules/johncms/news/src/Install/Installer.php:60
+msgid "<p>We are glad to welcome you to our site.</p>"
+msgstr "<p>很高興歡迎您來到我們的網站。</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:61
+msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
+msgstr "<p>很高興歡迎您來到我們的網站。在這裡您會看到最新消息、實用資料和熱烈的討論。</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:66
+msgid "The site is launched"
+msgstr "網站正式上線"
+
+#: modules/johncms/news/src/Install/Installer.php:67
+msgid "<p>Our site is officially open to visitors.</p>"
+msgstr "<p>我們的網站已正式對訪客開放。</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:68
+msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
+msgstr "<p>我們的網站已正式對訪客開放。敬請關注後續更新，更多精彩內容即將推出！</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:73
+msgid "Site rules"
+msgstr "網站規則"
+
+#: modules/johncms/news/src/Install/Installer.php:74
+msgid "<p>We ask all members to read the rules.</p>"
+msgstr "<p>請所有會員閱讀規則。</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:75
+msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
+msgstr "<p>請所有會員閱讀網站規則。請互相尊重，避免無禮言行和垃圾訊息。管理團隊保留刪除違規內容的權利。</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:80
+msgid "Maintenance"
+msgstr "維護"
+
+#: modules/johncms/news/src/Install/Installer.php:81
+msgid "<p>The scheduled maintenance is complete.</p>"
+msgstr "<p>定期維護已完成。</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:82
+msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
+msgstr "<p>定期維護已順利完成，網站所有功能均正常運作。感謝您的耐心等候！</p>"
+
+#: modules/johncms/news/src/Install/Installer.php:103
+msgid "<p>Great news! Glad to see the site up and running.</p>"
+msgstr "<p>好消息！很高興看到網站順利運作。</p>"
+
+#: modules/johncms/news/templates/admin/settings.twig:41
+msgid "The settings are not saved: check the fields marked below."
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:50
+msgid "Home page settings"
+msgstr "首頁設定"
+
+#: modules/johncms/news/templates/admin/settings.twig:57
+msgid "Show on home page"
+msgstr "在首頁顯示"
+
+#: modules/johncms/news/templates/admin/settings.twig:58
+msgid "The latest articles in a block of the home page."
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:63
+msgid "Quantity of news"
+msgstr "新聞數量"
+
+#: modules/johncms/news/templates/admin/settings.twig:66
+msgid "articles"
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:69
+msgid "From %d to %d"
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:72
+msgid "How many days to show?"
+msgstr "要顯示幾天？"
+
+#: modules/johncms/news/templates/admin/settings.twig:75
+msgid "days"
+msgstr "天"
+
+#: modules/johncms/news/templates/admin/settings.twig:78
+msgid "An article older than this leaves the block. 0 - always display."
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:86
+msgid "The main page of the news"
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:89
+msgid "Module name"
+msgstr "模組名稱"
+
+#: modules/johncms/news/templates/admin/settings.twig:91
+msgid "Short description"
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:94
+msgid "Plain text of a sentence or two under the heading of the news on their main page."
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:96
+#: modules/johncms/news/templates/admin/settings.twig:110
+#: modules/johncms/news/templates/admin/settings.twig:124
+msgid "Keywords"
+msgstr "關鍵字"
+
+#: modules/johncms/news/templates/admin/settings.twig:97
+#: modules/johncms/news/templates/admin/settings.twig:111
+#: modules/johncms/news/templates/admin/settings.twig:125
+msgid "Description"
+msgstr "描述"
+
+#: modules/johncms/news/templates/admin/settings.twig:104
+msgid "Meta tag templates for sections"
+msgstr "版區的 Meta 標籤範本"
+
+#: modules/johncms/news/templates/admin/settings.twig:105
+msgid "%s is replaced with the name of the section"
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:108
+msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:109
+#: modules/johncms/news/templates/admin/settings.twig:123
+msgid "Title"
+msgstr "標題"
+
+#: modules/johncms/news/templates/admin/settings.twig:118
+msgid "Meta tag templates for articles"
+msgstr "文章的 Meta 標籤範本"
+
+#: modules/johncms/news/templates/admin/settings.twig:119
+msgid "%s is replaced with the name of the article"
+msgstr ""
+
+#: modules/johncms/news/templates/admin/settings.twig:122
+msgid "Used where the article has no title, keywords or description of its own."
+msgstr ""
+
+#: modules/johncms/news/templates/homepage/latest.twig:3
+#: modules/johncms/news/templates/public/index.twig:61
+#: modules/johncms/news/templates/public/search.twig:29
+msgid "All news"
+msgstr ""
+
+#: modules/johncms/news/templates/homepage/latest.twig:13
+#: modules/johncms/news/templates/public/components/article-row.twig:22
+#: modules/johncms/news/templates/public/components/comments-stat.twig:7
+msgid "Comments"
+msgstr "評論"
+
+#: modules/johncms/news/templates/homepage/latest.twig:17
+#: modules/johncms/news/templates/homepage/latest.twig:20
+#: modules/johncms/news/templates/public/article.twig:61
+#: modules/johncms/news/templates/public/article.twig:63
+#: modules/johncms/news/templates/public/components/article-row.twig:18
+#: modules/johncms/news/templates/public/components/article-row.twig:20
+#: modules/johncms/news/templates/public/components/side-list.twig:16
+#: modules/johncms/news/templates/public/components/side-list.twig:18
+msgid "Views"
+msgstr "瀏覽次數"
+
+#: modules/johncms/news/templates/homepage/latest.twig:22
+#: modules/johncms/news/templates/homepage/latest.twig:25
+#: modules/johncms/news/templates/public/article.twig:58
+#: modules/johncms/news/templates/public/components/article-row.twig:14
+#: modules/johncms/news/templates/public/components/article-row.twig:16
+msgid "Rating"
+msgstr "評分"
+
+#: modules/johncms/news/templates/homepage/latest.twig:32
+#: modules/johncms/news/templates/public/index.twig:69
+msgid "No news yet"
+msgstr ""
+
+#: modules/johncms/news/templates/homepage/latest.twig:33
+#: modules/johncms/news/templates/public/index.twig:69
+msgid "Published news will appear here."
+msgstr ""
+
+#: modules/johncms/news/templates/public/article.twig:18
+msgid "published %s"
+msgstr ""
+
+#: modules/johncms/news/templates/public/article.twig:19
+msgid "%s view"
+msgid_plural "%s views"
+msgstr[0] ""
+
+#: modules/johncms/news/templates/public/article.twig:36
+msgid "Tags:"
+msgstr "標籤："
+
+#: modules/johncms/news/templates/public/article.twig:41
+msgid "Edit"
+msgstr "編輯"
+
+#: modules/johncms/news/templates/public/article.twig:58
+msgid "Like"
+msgstr ""
+
+#: modules/johncms/news/templates/public/article.twig:58
+msgid "Dislike"
+msgstr ""
+
+#: modules/johncms/news/templates/public/article.twig:58
+msgid "Loading..."
+msgstr ""
+
+#: modules/johncms/news/templates/public/article.twig:78
+msgid "Author"
+msgstr "作者"
+
+#: modules/johncms/news/templates/public/article.twig:97
+msgid "On the site since"
+msgstr ""
+
+#: modules/johncms/news/templates/public/article.twig:109
+msgid "Read also"
+msgstr ""
+
+#: modules/johncms/news/templates/public/article.twig:115
+msgid "Popular"
+msgstr ""
+
+#: modules/johncms/news/templates/public/components/section-card.twig:8
+msgid "Publications"
+msgstr ""
+
+#: modules/johncms/news/templates/public/components/section-card.twig:13
+msgid "updated %s"
+msgstr ""
+
+#: modules/johncms/news/templates/public/index.twig:20
+msgid "%d section"
+msgid_plural "%d sections"
+msgstr[0] ""
+
+#: modules/johncms/news/templates/public/index.twig:22
+#: modules/johncms/news/templates/public/search.twig:19
+msgid "%d publication"
+msgid_plural "%d publications"
+msgstr[0] ""
+
+#: modules/johncms/news/templates/public/index.twig:32
+msgid "Subsections"
+msgstr ""
+
+#: modules/johncms/news/templates/public/index.twig:32
+msgid "Sections"
+msgstr "版區"
+
+#: modules/johncms/news/templates/public/index.twig:47
+msgid "Search news…"
+msgstr ""
+
+#: modules/johncms/news/templates/public/index.twig:52
+msgid "Admin panel"
+msgstr "管理面板"
+
+#: modules/johncms/news/templates/public/index.twig:61
+msgid "Section news"
+msgstr ""
+
+#: modules/johncms/news/templates/public/search.twig:45
+msgid "The search didn't yield any results."
+msgstr "搜尋沒有找到任何結果。"
+

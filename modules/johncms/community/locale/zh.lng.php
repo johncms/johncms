@@ -3,5 +3,33 @@
   'plural-forms' => 'nplurals=1; plural=0;',
   'messages' => 
   array (
+    '' => 
+    array (
+      'Community' => '社群',
+      'Administration' => '管理',
+      'Birthdays' => '生日',
+      'Users' => '使用者',
+      'User Search' => '搜尋使用者',
+      'List of users' => '使用者列表',
+      'Nickname' => '暱稱',
+      'Invalid length' => '長度無效',
+      'Forum' => '論壇',
+      'Guestbook' => '留言板',
+      'Comments' => '評論',
+      'Karma' => '聲望',
+      'Most active in Guestbook' => '留言板最活躍',
+      'Most commentators' => '評論最多',
+      'Best Karma' => '聲望最高',
+      'Most active in Forum' => '論壇最活躍',
+      'Back' => '返回',
+      'Search' => '搜尋',
+      'The search is performed by Nickname and are case-insensitive.' => '依暱稱搜尋，不區分大小寫。',
+      'Total' => '總計',
+      'List is empty' => '列表是空的',
+      'post' => '篇文章',
+      'comment' => '則評論',
+      'point' => '分',
+      'Top Activity' => '最活躍',
+    ),
   ),
 );

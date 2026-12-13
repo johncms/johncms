@@ -5,75 +5,15 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: vi\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/homepage/locale/homepage.pot\n"
-"X-Crowdin-File-ID: 488\n"
+"X-Crowdin-File: /10.x/modules/johncms/homepage/locale/homepage.pot\n"
+"X-Crowdin-File-ID: 601\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-07-12 12:38\n"
+"PO-Revision-Date: 2026-12-13 13:41\n"
 
-#: modules/homepage/templates/index.phtml:13
-msgid "Free, Open Source content management system"
-msgstr "Mã nguồn mở miễn phí - Open Source content management system"
-
-#: modules/homepage/templates/index.phtml:20
-msgid "Download"
-msgstr "Tải xuống"
-
-#: modules/homepage/templates/index.phtml:26
-msgid "Documentation"
-msgstr "Tài Liệu"
-
-#: modules/homepage/templates/index.phtml:163
-msgid "Features"
-msgstr "Tính năng"
-
-#: modules/homepage/templates/index.phtml:169
-msgid "Responsive Layout"
-msgstr "Giao diện thân thiện"
-
-#: modules/homepage/templates/index.phtml:172
-msgid "Your site will appear equally well on both computers and mobile devices."
-msgstr "Trang web của bạn sẽ hiển thị tốt trên cả máy tính và thiết bị di động."
-
-#: modules/homepage/templates/index.phtml:179
-msgid "Template System"
-msgstr "Hệ thống Template"
-
-#: modules/homepage/templates/index.phtml:182
-msgid "Using templates, you can completely change the style of your site so that it becomes unique and not like the others."
-msgstr "Sử dụng các template giúp bạn có thể thay đổi nội dung hiển thị trang web tùy theo phong cách hay sở thích cá nhân và không giống bất kỳ ai."
-
-#: modules/homepage/templates/index.phtml:189
-msgid "High Performance"
-msgstr "Hiệu suất cao"
-
-#: modules/homepage/templates/index.phtml:192
-msgid "When developing JohnCMS we pay special attention to system performance.<br>Your website will not require a powerful server for as long as possible."
-msgstr "Khi phát triển JohnCMS chúng tôi đặc biệt chú ý đến hệ thống xử lý.<br>Trang web sẽ không yêu cầu một máy chủ mạnh mẽ cho một khoảng thời gian hoạt động dài."
-
-#: modules/homepage/templates/index.phtml:199
-msgid "Multilingual"
-msgstr "Đa ngôn ngữ"
-
-#: modules/homepage/templates/index.phtml:202
-msgid "Reach the maximum audience in different languages. Several languages have already been built into the system.<br>And if you don't have the desired language, you can easily add it using advanced translation tools that support johnCMS."
-msgstr "Tiếp cận được nhiều ngôn ngữ khác nhau. Rất nhiều ngôn ngữ đa quốc gia đã được thêm vào hệ thống. <br> Nếu không có ngôn ngữ của quốc gia bạn, bạn có thể dễ dàng thêm vào bằng công cụ dịch thuật được hỗ trợ bởi JohnCMS."
-
-#: modules/homepage/templates/index.phtml:211
-msgid "Modularity"
-msgstr "Khả năng Mô đum hóa"
-
-#: modules/homepage/templates/index.phtml:214
-msgid "The most popular modules are built into the system.<br>You can install ready-made additional modules, create them yourself or order development of new modules from other developers."
-msgstr "Hầu hết các mô đum phổ biến được thêm vào hệ thống. <br> Bạn có thể cài đặt các mô đum có sẵn, tạo ra mô đum mới của chính bạn hoặc mô đum của người phát triển khác."
-
-#: modules/homepage/templates/index.phtml:218
-msgid "Free License"
-msgstr "Bản quyền miễn phí"
-
-#: modules/homepage/templates/index.phtml:228
-msgid "The GNU GPL-3 license gives you the right to distribute and modify JohnCMS."
-msgstr "Giấy phép mã nguồn mở GNU GPL-3 cho các bạn có quyền phân phối và thay đổi JohnCMS."
+#: modules/johncms/homepage/templates/public/index.twig:37
+msgid "Site sections"
+msgstr ""
 

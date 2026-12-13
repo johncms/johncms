@@ -5,166 +5,147 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ro\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/community/locale/community.pot\n"
-"X-Crowdin-File-ID: 478\n"
+"X-Crowdin-File: /10.x/modules/johncms/community/locale/community.pot\n"
+"X-Crowdin-File-ID: 559\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Romanian\n"
 "Language: ro_RO\n"
-"PO-Revision-Date: 2026-07-12 12:36\n"
+"PO-Revision-Date: 2026-12-13 13:41\n"
 
-#: modules/community/src/Application/Controllers/AdministrationController.php:32
-#: modules/community/src/Application/Controllers/CommunityBirthdaysController.php:32
-#: modules/community/src/Application/Controllers/CommunityIndexController.php:27
-#: modules/community/src/Application/Controllers/CommunitySearchController.php:34
-#: modules/community/src/Application/Controllers/CommunityTopController.php:29
-#: modules/community/src/Application/Controllers/CommunityUsersController.php:32
-#: modules/community/src/Application/UseCases/ViewIndexUseCase.php:21
+#: modules/johncms/community/src/Application/Controllers/AdministrationController.php:28
+#: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:28
+#: modules/johncms/community/src/Application/Controllers/CommunitySearchController.php:29
+#: modules/johncms/community/src/Application/Controllers/CommunityTopController.php:24
+#: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:28
+#: modules/johncms/community/src/Application/Services/CommunityPermissions.php:28
 msgid "Community"
 msgstr "Comunitate"
 
-#: modules/community/src/Application/Controllers/AdministrationController.php:42
-#: modules/community/src/Application/Controllers/CommunityBirthdaysController.php:42
-#: modules/community/src/Application/Controllers/CommunityIndexController.php:37
-#: modules/community/src/Application/Controllers/CommunitySearchController.php:44
-#: modules/community/src/Application/Controllers/CommunityTopController.php:39
-#: modules/community/src/Application/Controllers/CommunityUsersController.php:42
-msgid "For registered users only"
-msgstr "Doar pentru utilizatori inregistrati"
-
-#: modules/community/src/Application/Controllers/AdministrationController.php:47
-#: modules/community/templates/index.phtml:45
+#: modules/johncms/community/src/Application/Controllers/AdministrationController.php:32
+#: modules/johncms/community/templates/public/index.twig:15
 msgid "Administration"
 msgstr "Administratie"
 
-#: modules/community/src/Application/Controllers/CommunityBirthdaysController.php:47
-#: modules/community/templates/index.phtml:50
+#: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:32
+#: modules/johncms/community/templates/public/index.twig:19
 msgid "Birthdays"
 msgstr "Aniversari"
 
-#: modules/community/src/Application/Controllers/CommunitySearchController.php:49
-#: modules/community/templates/administration.phtml:50
-#: modules/community/templates/search.phtml:84
-#: modules/community/templates/users.phtml:50
-msgid "User Search"
-msgstr "Cauta utilizatori"
-
-#: modules/community/src/Application/Controllers/CommunityUsersController.php:47
-msgid "List of users"
-msgstr "Lista de utilizatori"
-
-#: modules/community/src/Application/UseCases/ViewSearchUseCase.php:26
-#: modules/community/templates/index.phtml:32
-msgid "Nickname"
-msgstr "Porecla"
-
-#: modules/community/src/Application/UseCases/ViewSearchUseCase.php:26
-msgid "Invalid length"
-msgstr "Lungime invalida"
-
-#: modules/community/src/Application/UseCases/ViewTopUseCase.php:22
-msgid "Forum"
-msgstr ""
-
-#: modules/community/src/Application/UseCases/ViewTopUseCase.php:27
-msgid "Guestbook"
-msgstr ""
-
-#: modules/community/src/Application/UseCases/ViewTopUseCase.php:32
-msgid "Comments"
-msgstr "Comentarii"
-
-#: modules/community/src/Application/UseCases/ViewTopUseCase.php:41
-msgid "Karma"
-msgstr ""
-
-#: modules/community/src/Application/UseCases/ViewTopUseCase.php:50
-msgid "Most active in Guestbook"
-msgstr "Cei mai activi in Guestbook"
-
-#: modules/community/src/Application/UseCases/ViewTopUseCase.php:56
-msgid "Most commentators"
-msgstr "Cei mai multi comentatori"
-
-#: modules/community/src/Application/UseCases/ViewTopUseCase.php:63
-msgid "Best Karma"
-msgstr "Cea mai buna Karma"
-
-#: modules/community/src/Application/UseCases/ViewTopUseCase.php:68
-#: modules/community/src/Application/UseCases/ViewTopUseCase.php:74
-msgid "Most active in Forum"
-msgstr "Cei mai activi in Forum"
-
-#: modules/community/templates/administration.phtml:33
-#: modules/community/templates/search.phtml:67
-#: modules/community/templates/top.phtml:40
-#: modules/community/templates/users.phtml:33
-msgid "List is empty"
-msgstr "Lista este goală"
-
-#: modules/community/templates/administration.phtml:40
-#: modules/community/templates/search.phtml:74
-#: modules/community/templates/users.phtml:40
-msgid "Total"
-msgstr "Toatal"
-
-#: modules/community/templates/administration.phtml:53
-#: modules/community/templates/search.phtml:87
-#: modules/community/templates/top.phtml:47
-#: modules/community/templates/users.phtml:53
-msgid "Back"
-msgstr "Inapoi"
-
-#: modules/community/templates/index.phtml:30
-#: modules/community/templates/search.phtml:46
-msgid "Look for the User"
-msgstr "Cauta utilizatorul"
-
-#: modules/community/templates/index.phtml:34
-#: modules/community/templates/search.phtml:50
-msgid "Search"
-msgstr "Cauta"
-
-#: modules/community/templates/index.phtml:37
-#: modules/community/templates/search.phtml:53
-msgid "The search is performed by Nickname and are case-insensitive."
-msgstr "Cautarea se face dupa Nickname.Ai grija la majuscule."
-
-#: modules/community/templates/index.phtml:41
+#: modules/johncms/community/src/Application/Controllers/CommunityIndexController.php:23
+#: modules/johncms/community/src/Application/Menu/CommunityMenuItemProvider.php:25
+#: modules/johncms/community/src/Application/UseCases/ViewIndexUseCase.php:21
+#: modules/johncms/community/templates/public/index.twig:14
+#: modules/johncms/community/templates/public/index.twig:24
 msgid "Users"
 msgstr "Utilizatori"
 
-#: modules/community/templates/index.phtml:55
-msgid "Top Activity"
-msgstr "Activitati de top"
+#: modules/johncms/community/src/Application/Controllers/CommunitySearchController.php:33
+#: modules/johncms/community/templates/public/components/back-links.twig:3
+#: modules/johncms/community/templates/public/index.twig:7
+msgid "User Search"
+msgstr "Cauta utilizatori"
 
-#: modules/community/templates/search.phtml:48
-msgid "Username"
-msgstr "Nume"
+#: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:32
+msgid "List of users"
+msgstr "Lista de utilizatori"
 
-#: modules/community/templates/user_row.phtml:61
-#: modules/community/templates/user_row.phtml:67
+#: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
+msgid "Open the lists of the community"
+msgstr ""
+
+#: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
+#: modules/johncms/community/templates/public/components/search-form.twig:3
+#: modules/johncms/community/templates/public/components/search-form.twig:6
+msgid "Nickname"
+msgstr "Porecla"
+
+#: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
+msgid "Invalid length"
+msgstr "Lungime invalida"
+
+#: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:22
+msgid "Forum"
+msgstr ""
+
+#: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:27
+msgid "Guestbook"
+msgstr ""
+
+#: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:32
+msgid "Comments"
+msgstr "Comentarii"
+
+#: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:41
+msgid "Karma"
+msgstr ""
+
+#: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:54
+msgid "Most active in Guestbook"
+msgstr "Cei mai activi in Guestbook"
+
+#: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
+msgid "Most commentators"
+msgstr "Cei mai multi comentatori"
+
+#: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
+msgid "Best Karma"
+msgstr "Cea mai buna Karma"
+
+#: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:72
+msgid "Most active in Forum"
+msgstr "Cei mai activi in Forum"
+
+#: modules/johncms/community/templates/public/components/back-links.twig:2
+#: modules/johncms/community/templates/public/search.twig:28
+#: modules/johncms/community/templates/public/top.twig:24
+msgid "Back"
+msgstr "Inapoi"
+
+#: modules/johncms/community/templates/public/components/search-form.twig:8
+msgid "Search"
+msgstr "Cauta"
+
+#: modules/johncms/community/templates/public/components/search-form.twig:11
+msgid "The search is performed by Nickname and are case-insensitive."
+msgstr "Cautarea se face dupa Nickname.Ai grija la majuscule."
+
+#: modules/johncms/community/templates/public/components/user-list.twig:8
+msgid "Total"
+msgstr "Toatal"
+
+#: modules/johncms/community/templates/public/components/user-list.twig:12
+msgid "List is empty"
+msgstr "Lista este goală"
+
+#: modules/johncms/community/templates/public/components/user-row.twig:4
+#: modules/johncms/community/templates/public/components/user-row.twig:11
 msgid "post"
 msgid_plural "posts"
 msgstr[0] "postare"
 msgstr[1] "postări"
 msgstr[2] "postări"
 
-#: modules/community/templates/user_row.phtml:63
+#: modules/johncms/community/templates/public/components/user-row.twig:6
 msgid "comment"
 msgid_plural "comments"
 msgstr[0] "comentariu"
 msgstr[1] "Comentarii"
 msgstr[2] "Comentarii"
 
-#: modules/community/templates/user_row.phtml:65
+#: modules/johncms/community/templates/public/components/user-row.twig:9
 msgid "point"
 msgid_plural "points"
 msgstr[0] "punct"
 msgstr[1] "puncte"
 msgstr[2] "puncte"
 
-#: modules/community/templates/user_row.phtml:89
-msgid "Delete"
-msgstr "Șterge"
+#: modules/johncms/community/templates/public/index.twig:16
+#: modules/johncms/community/templates/public/top.twig:14
+msgid "Top Activity"
+msgstr "Activitati de top"
+
+#: modules/johncms/community/templates/public/search.twig:25
+msgid "No users found"
+msgstr ""
 

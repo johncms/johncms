@@ -5,1198 +5,1239 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ar\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/profile/locale/profile.pot\n"
-"X-Crowdin-File-ID: 498\n"
+"X-Crowdin-File: /10.x/modules/johncms/profile/locale/profile.pot\n"
+"X-Crowdin-File-ID: 637\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-07-12 12:40\n"
+"PO-Revision-Date: 2026-12-13 13:40\n"
 
-#: modules/profile/src/Application/Controllers/AccountController.php:27
-#: modules/profile/src/Application/Controllers/SettingsController.php:159
+#: themes/default/templates/components/site-topbar.twig:20
+#: themes/default/templates/components/site-topbar.twig:39
+#: modules/johncms/auth/src/Application/Controllers/LogoutController.php:39
+#: modules/johncms/profile/src/Application/Controllers/AccountController.php:28
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:67
+#: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:35
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:40
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:164
 msgid "My Account"
 msgstr "حسابي"
 
-#: modules/profile/src/Application/Controllers/ActivityController.php:65
-#: modules/profile/src/Application/Controllers/ActivityController.php:72
-#: modules/profile/src/Application/Controllers/ActivityController.php:75
-#: modules/profile/templates/statistics.phtml:51
-#: modules/profile/templates/view.phtml:255
-msgid "Activity"
-msgstr "النشاط"
-
-#: modules/profile/src/Application/Controllers/ActivityController.php:107
-msgid "Messages"
-msgstr "الرسائل"
-
-#: modules/profile/src/Application/Controllers/ActivityController.php:112
-msgid "Themes"
-msgstr "الثيمات"
-
-#: modules/profile/src/Application/Controllers/ActivityController.php:117
-#: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42
-#: modules/profile/templates/ban.phtml:46
-#: modules/profile/templates/statistics.phtml:55
-msgid "Comments"
-msgstr "التعليقات"
-
-#: modules/profile/src/Application/Controllers/AvatarController.php:52
-#: modules/profile/src/Application/Controllers/PhotoController.php:52
-msgid "An error occurred"
+#: themes/default/templates/components/site-topbar.twig:31
+#: modules/johncms/profile/templates/public/account.twig:49
+msgid "Public profile"
 msgstr ""
 
-#: modules/profile/src/Application/Controllers/AvatarController.php:59
-#: modules/profile/src/Application/Controllers/AvatarController.php:71
-#: modules/profile/src/Application/Controllers/AvatarController.php:82
-#: modules/profile/src/Application/Controllers/AvatarController.php:125
-msgid "Upload Avatar"
-msgstr "رفع صورة رمزية"
-
-#: modules/profile/src/Application/Controllers/AvatarController.php:63
-#: modules/profile/src/Application/Controllers/ChangePasswordController.php:97
-#: modules/profile/src/Application/Controllers/PhotoController.php:63
-msgid "Repeat"
-msgstr "التكرار"
-
-#: modules/profile/src/Application/Controllers/AvatarController.php:73
-msgid "The avatar is successfully uploaded"
-msgstr "تم تحميل الصورة الرمزية بنجاح"
-
-#: modules/profile/src/Application/Controllers/AvatarController.php:75
-#: modules/profile/src/Application/Controllers/ChangePasswordController.php:114
-#: modules/profile/src/Application/Controllers/KarmaController.php:127
-#: modules/profile/src/Application/Controllers/PhotoController.php:75
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:121
-#: modules/profile/templates/restore_password.phtml:43
-#: modules/profile/templates/restore_password_set.phtml:19
-msgid "Continue"
-msgstr "متابعه"
-
-#: modules/profile/src/Application/Controllers/AvatarController.php:84
-#: modules/profile/src/Application/Controllers/EditProfileController.php:190
-#: modules/profile/src/Application/Controllers/PhotoController.php:84
-#: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:76
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:63
+#: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:29
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:111
 msgid "My Profile"
 msgstr "ملفي الشخصي"
 
-#: modules/profile/src/Application/Controllers/AvatarController.php:84
-#: modules/profile/src/Application/Controllers/EditProfileController.php:190
-#: modules/profile/src/Application/Controllers/GuestbookController.php:47
-#: modules/profile/src/Application/Controllers/PhotoController.php:84
-#: modules/profile/templates/account.phtml:30
-msgid "Profile"
-msgstr "الملف الشخصي"
-
-#: modules/profile/src/Application/Controllers/BanController.php:90
-#: modules/profile/src/Application/Controllers/BanController.php:119
-#: modules/profile/src/Application/Controllers/BanController.php:139
-#: modules/profile/src/Application/Controllers/BanController.php:145
-#: modules/profile/src/Application/Controllers/BanController.php:164
-#: modules/profile/src/Application/Controllers/BanController.php:182
-#: modules/profile/src/Application/Controllers/BanController.php:188
-#: modules/profile/src/Application/Controllers/BanController.php:217
-#: modules/profile/src/Application/Controllers/BanController.php:340
-#: modules/profile/src/Application/Controllers/BanController.php:349
-#: modules/profile/src/Application/Controllers/EditProfileController.php:80
-#: modules/profile/src/Application/Controllers/EditProfileController.php:95
-#: modules/profile/src/Application/Controllers/KarmaController.php:142
-#: modules/profile/src/Application/Controllers/KarmaController.php:161
-#: modules/profile/src/Application/Controllers/KarmaController.php:167
-#: modules/profile/src/Application/Controllers/KarmaController.php:196
-#: modules/profile/src/Application/UseCases/GetRecoveryContextUseCase.php:23
-msgid "Wrong data"
-msgstr "بيانات خاطئة"
-
-#: modules/profile/src/Application/Controllers/BanController.php:107
-msgid "User banned"
-msgstr "تم حظر المستخدم"
-
-#: modules/profile/src/Application/Controllers/BanController.php:125
-#: modules/profile/src/Application/Controllers/BanController.php:152
-msgid "Ban termination"
-msgstr "إنهاء الحظر"
-
-#: modules/profile/src/Application/Controllers/BanController.php:126
-msgid "Ban time is going to the end. Infrigement will be saved in the bans history"
-msgstr "ستكون النهاية وقت الحظر. سيتم حفظ في تاريخ الحظر"
-
-#: modules/profile/src/Application/Controllers/BanController.php:127
-msgid "Terminate Ban"
-msgstr "إنهاء الحظر"
-
-#: modules/profile/src/Application/Controllers/BanController.php:152
-msgid "Ban terminated"
-msgstr "تم إنهاء الحظر"
-
-#: modules/profile/src/Application/Controllers/BanController.php:168
-#: modules/profile/src/Application/Controllers/BanController.php:193
-msgid "Delete ban"
-msgstr "حذف الحظر"
-
-#: modules/profile/src/Application/Controllers/BanController.php:169
-msgid "Removing ban along with a record in the bans history"
-msgstr "إزالة الحظر جنبا إلى جنب مع سجل الحظر التاريخ"
-
-#: modules/profile/src/Application/Controllers/BanController.php:170
-#: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:182
-#: modules/profile/templates/edit.phtml:108
-#: modules/profile/templates/edit.phtml:128
-#: modules/profile/templates/karma_delete.phtml:33
-msgid "Delete"
-msgstr "حذف"
-
-#: modules/profile/src/Application/Controllers/BanController.php:193
-msgid "Ban deleted"
-msgstr "تم حذف الحظر"
-
-#: modules/profile/src/Application/Controllers/BanController.php:198
-#: modules/profile/src/Application/Controllers/BanController.php:213
-msgid "Violations history can be cleared by Supervisor only"
-msgstr "يمكنك مسح محفوظات انتهاكات من المشرف فقط"
-
-#: modules/profile/src/Application/Controllers/BanController.php:203
-#: modules/profile/src/Application/Controllers/BanController.php:222
-msgid "Violations history"
-msgstr "تاريخ الانتهاكات"
-
-#: modules/profile/src/Application/Controllers/BanController.php:204
-msgid "Are you sure want to clean entire history of user violations?"
-msgstr "هل تريد بالتأكيد لتنظيف تاريخ الانتهاكات المستخدم بأكمله؟"
-
-#: modules/profile/src/Application/Controllers/BanController.php:205
-msgid "Clear"
-msgstr "تنظيف"
-
-#: modules/profile/src/Application/Controllers/BanController.php:222
-msgid "Violations history cleared"
-msgstr "تم مسح سجل الانتهاكات"
-
-#: modules/profile/src/Application/Controllers/BanController.php:227
-msgid "Violations History"
-msgstr "سجل الانتهاكات"
-
-#: modules/profile/src/Application/Controllers/BanController.php:229
-#: modules/profile/src/Application/Controllers/BanController.php:261
-#: modules/profile/src/Application/Controllers/KarmaController.php:206
-#: modules/profile/src/Application/Controllers/KarmaController.php:235
-#: modules/profile/src/Application/Controllers/KarmaController.php:262
-#: modules/profile/src/Application/Controllers/ProfileController.php:32
-#: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:76
-msgid "User Profile"
-msgstr "ملف تعريف المستخدم"
-
-#: modules/profile/src/Application/Controllers/BanController.php:259
-#: modules/profile/src/Application/Controllers/BanController.php:313
-#: modules/profile/src/Application/Controllers/BanController.php:330
-msgid "Ban the User"
-msgstr "حظر المستخدم"
-
-#: modules/profile/src/Application/Controllers/ChangePasswordController.php:39
-#: modules/profile/src/Application/Controllers/ChangePasswordController.php:42
-#: modules/profile/src/Application/Controllers/ChangePasswordController.php:47
-#: modules/profile/src/Application/Controllers/ChangePasswordController.php:73
-#: modules/profile/src/Application/Controllers/ChangePasswordController.php:76
-#: modules/profile/src/Application/Controllers/ChangePasswordController.php:121
-#: modules/profile/templates/account.phtml:85
-#: modules/profile/templates/edit.phtml:278
-msgid "Change Password"
-msgstr "تغيير كلمة السر"
-
-#: modules/profile/src/Application/Controllers/ChangePasswordController.php:112
-msgid "Password successfully changed"
-msgstr "تم تغيير كلمة المرور بنجاح"
-
-#: modules/profile/src/Application/Controllers/ConfirmNewEmailController.php:27
-msgid "Email confirmation"
-msgstr "تأكيد البريد الإلكتروني"
-
-#: modules/profile/src/Application/Controllers/EditProfileController.php:69
-msgid "Data saved"
-msgstr "تم حفظ البيانات بنجاح "
-
-#: modules/profile/src/Application/Controllers/EditProfileController.php:84
-msgid "Avatar is successfully removed"
-msgstr "يتم بنجاح إزالة الصورة الرمزية"
-
-#: modules/profile/src/Application/Controllers/EditProfileController.php:99
-msgid "Photo is successfully removed"
-msgstr "تتم إزالة الصور بنجاح"
-
-#: modules/profile/src/Application/Controllers/EditProfileController.php:188
-#: modules/profile/src/Application/Controllers/EditProfileController.php:230
-#: modules/profile/templates/account.phtml:84
-msgid "Edit Profile"
-msgstr "تعديل الملف الشخصي"
-
-#: modules/profile/src/Application/Controllers/GuestbookController.php:40
-#: modules/profile/src/Application/Controllers/GuestbookController.php:48
-#: modules/profile/src/Application/Controllers/GuestbookController.php:63
-#: modules/profile/src/Application/Controllers/GuestbookController.php:76
-#: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:44
-#: modules/profile/templates/account.phtml:40
-#: modules/profile/templates/ban.phtml:50
-#: modules/profile/templates/statistics.phtml:54
-#: modules/profile/templates/view.phtml:291
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:73
+#: modules/johncms/profile/src/Application/Notifications/GuestbookNotificationProvider.php:34
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:47
+#: modules/johncms/profile/templates/public/ban.twig:35
+#: modules/johncms/profile/templates/public/components/activity-preview.twig:16
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:25
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:29
 msgid "Guestbook"
 msgstr "سجل الزوار"
 
-#: modules/profile/src/Application/Controllers/IpHistoryController.php:32
-#: modules/profile/templates/view.phtml:88
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:74
+#, php-format
+msgid "Guestbook: %s"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:75
+#, php-format
+msgid "%d entry"
+msgid_plural "%d entries"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:76
+msgid "No entries yet. Be the first."
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:77
+msgid "Write an entry"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:78
+msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to write in the guestbook."
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:79
+msgid "The entry was added"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:80
+msgid "The entry was saved"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:81
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:145
+msgid "The entry was deleted"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:82
+msgid "Delete this entry?"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:84
+#, php-format
+msgid "Delete %d entry of %s here?"
+msgid_plural "Delete all %d entries of %s here?"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
+#, php-format
+msgid "%d entry was deleted"
+msgid_plural "%d entries were deleted"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:89
+msgid "Edit entry"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:90
+msgid "Enter the text of the entry"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:64
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:75
+#: modules/johncms/profile/templates/public/account.twig:63
+#: modules/johncms/profile/templates/public/activity.twig:15
+#: modules/johncms/profile/templates/public/view.twig:227
+#: modules/johncms/profile/templates/public/view.twig:247
+#: modules/johncms/profile/templates/public/view.twig:250
+msgid "Activity"
+msgstr "النشاط"
+
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:72
+#, php-format
+msgid "Activity: %s"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
+#: modules/johncms/profile/templates/public/account.twig:23
+msgid "Messages"
+msgstr "الرسائل"
+
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
+msgid "Themes"
+msgstr "الثيمات"
+
+#: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
+msgid "Guestbook entries"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:55
+#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:55
+msgid "An error occurred"
+msgstr "حدث خطأ"
+
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:62
+msgid "The avatar is successfully uploaded"
+msgstr "تم تحميل الصورة الرمزية بنجاح"
+
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
+#: modules/johncms/profile/src/Application/Controllers/AvatarController.php:104
+msgid "Upload Avatar"
+msgstr "رفع صورة رمزية"
+
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:97
+msgid "User banned"
+msgstr "تم حظر المستخدم"
+
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:111
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:132
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:227
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:236
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:141
+msgid "Wrong data"
+msgstr "بيانات خاطئة"
+
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:118
+msgid "Ban terminated"
+msgstr "تم إنهاء الحظر"
+
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:137
+msgid "Ban deleted"
+msgstr "تم حذف الحظر"
+
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:150
+msgid "Violations history cleared"
+msgstr "تم مسح سجل الانتهاكات"
+
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:156
+msgid "Violations History"
+msgstr "سجل الانتهاكات"
+
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:179
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:203
+#: modules/johncms/profile/src/Application/Controllers/BanController.php:216
+msgid "Ban the User"
+msgstr "حظر المستخدم"
+
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:59
+msgid "Password successfully changed"
+msgstr "تم تغيير كلمة المرور بنجاح"
+
+#: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:66
+#: modules/johncms/profile/templates/public/account.twig:37
+msgid "Change Password"
+msgstr "تغيير كلمة السر"
+
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:69
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:159
+msgid "Data saved"
+msgstr "تم حفظ البيانات بنجاح "
+
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:81
+msgid "Avatar is successfully removed"
+msgstr "يتم بنجاح إزالة الصورة الرمزية"
+
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:93
+msgid "Photo is successfully removed"
+msgstr "تتم إزالة الصور بنجاح"
+
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:167
+#: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:202
+#: modules/johncms/profile/templates/public/account.twig:61
+msgid "Edit Profile"
+msgstr "تعديل الملف الشخصي"
+
+#: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:31
+#: modules/johncms/profile/templates/public/view.twig:309
 msgid "IP History"
 msgstr "سجل ip"
 
-#: modules/profile/src/Application/Controllers/KarmaController.php:67
-#: modules/profile/src/Application/Controllers/KarmaController.php:123
-#: modules/profile/src/Application/Controllers/KarmaController.php:207
-#: modules/profile/src/Application/Controllers/KarmaController.php:233
-#: modules/profile/src/Application/Controllers/KarmaController.php:236
-#: modules/profile/src/Application/Controllers/KarmaController.php:260
-#: modules/profile/src/Application/Controllers/KarmaController.php:263
-#: modules/profile/src/Application/Controllers/KarmaController.php:289
-#: modules/profile/src/Application/Controllers/KarmaController.php:303
-#: modules/profile/templates/view.phtml:121
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:69
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:167
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:187
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:190
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:212
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:226
+#: modules/johncms/profile/templates/public/karma.twig:21
+#: modules/johncms/profile/templates/public/view.twig:190
+#: modules/johncms/profile/templates/public/view.twig:194
 msgid "Karma"
 msgstr "الاعجاب"
 
-#: modules/profile/src/Application/Controllers/KarmaController.php:83
-msgid "New responses"
-msgstr "ردود جديدة"
-
-#: modules/profile/src/Application/Controllers/KarmaController.php:125
-msgid "You have successfully voted"
-msgstr "قمت بالتصويت بنجاح."
-
-#: modules/profile/src/Application/Controllers/KarmaController.php:148
-msgid "Do you really want to delete comment?"
-msgstr "هل تريد حقاً حذف التعليق؟"
-
-#: modules/profile/src/Application/Controllers/KarmaController.php:183
-msgid "Do you really want to delete all reviews about user?"
-msgstr "هل تريد حذف كافة ملاحظات حول المستخدم حقاً؟"
-
-#: modules/profile/src/Application/Controllers/KarmaController.php:250
-msgid "Vote for"
-msgstr "صوت لـ"
-
-#: modules/profile/src/Application/Controllers/KarmaController.php:293
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:135
-#: modules/profile/templates/ban_history.phtml:96
-#: modules/profile/templates/ip_history.phtml:70
-#: modules/profile/templates/karma.phtml:86
-#: modules/profile/templates/statistics.phtml:59
-msgid "Back"
-msgstr "رجوع"
-
-#: modules/profile/src/Application/Controllers/KarmaController.php:314
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:77
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:237
 msgid "Access forbidden"
 msgstr "ممنوع الوصول"
 
-#: modules/profile/src/Application/Controllers/PhotoController.php:59
-#: modules/profile/src/Application/Controllers/PhotoController.php:71
-#: modules/profile/src/Application/Controllers/PhotoController.php:82
-#: modules/profile/src/Application/Controllers/PhotoController.php:125
-msgid "Upload Photo"
-msgstr "تحميل صورة"
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
+msgid "New responses"
+msgstr "ردود جديدة"
 
-#: modules/profile/src/Application/Controllers/PhotoController.php:73
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
+msgid "You have successfully voted"
+msgstr "قمت بالتصويت بنجاح."
+
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:199
+msgid "Vote for"
+msgstr "صوت لـ"
+
+#: modules/johncms/profile/src/Application/Controllers/KarmaController.php:216
+#: modules/johncms/profile/templates/public/components/list-footer.twig:9
+msgid "Back"
+msgstr "رجوع"
+
+#: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:34
+#: modules/johncms/profile/templates/public/account.twig:39
+msgid "Linked accounts"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:58
+msgid "The service has been detached"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:62
 msgid "The photo is successfully uploaded"
 msgstr "تم تحميل الصورة الرمزية بنجاح"
 
-#: modules/profile/src/Application/Controllers/ResetSettingsController.php:29
+#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:68
+#: modules/johncms/profile/src/Application/Controllers/PhotoController.php:104
+msgid "Upload Photo"
+msgstr "تحميل صورة"
+
+#: modules/johncms/profile/src/Application/Controllers/ProfileController.php:30
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:111
+msgid "User Profile"
+msgstr "ملف تعريف المستخدم"
+
+#: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:26
 msgid "Reset user settings"
 msgstr "إعادة تعيين إعدادات المستخدم"
 
-#: modules/profile/src/Application/Controllers/ResetSettingsController.php:50
+#: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:38
 #, php-format
 msgid "For user %s default settings were set."
 msgstr "تم تعيين الإعدادات الافتراضية للمستخدم %s."
 
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:36
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:51
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:78
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:87
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:105
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:117
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:131
-#: modules/profile/templates/restore_password.phtml:4
-#: modules/profile/templates/restore_password.phtml:5
-#: modules/profile/templates/restore_password.phtml:10
-#: modules/profile/templates/restore_password_set.phtml:10
-#: modules/profile/templates/restore_password_set.phtml:11
-msgid "Restore password"
-msgstr "استعادة كلمة المرور"
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
+#: modules/johncms/profile/templates/public/account.twig:38
+msgid "My Devices"
+msgstr ""
 
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:60
-msgid "Incorrect code"
-msgstr "رمز غير صحيح!"
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:67
+msgid "The device has been signed out"
+msgstr ""
 
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:80
-msgid "Check your e-mail for further information"
-msgstr "التحقق من البريد الإلكتروني الخاص بك للحصول على مزيد من المعلومات"
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:82
+#, php-format
+msgid "%d device has been signed out"
+msgid_plural "%d devices have been signed out"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
-#: modules/profile/src/Application/Controllers/RestorePasswordController.php:119
-msgid "Password successfully changed.<br>New password sent to your E-mail address."
-msgstr "تغيير كلمة المرور بنجاح. <br>كلمة المرور الجديدة أرسلت إلى عنوان البريد الإلكتروني الخاص بك."
-
-#: modules/profile/src/Application/Controllers/SettingsController.php:50
-#: modules/profile/src/Application/Controllers/SettingsController.php:186
-msgid "General setting"
-msgstr "الإعدادات العامة"
-
-#: modules/profile/src/Application/Controllers/SettingsController.php:96
-#: modules/profile/src/Application/Controllers/SettingsController.php:117
-#: modules/profile/src/Application/Controllers/SettingsController.php:206
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:96
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:119
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:203
 msgid "Settings saved successfully"
 msgstr "تم حفظ الإعدادات بنجاح"
 
-#: modules/profile/src/Application/Controllers/SettingsController.php:101
-#: modules/profile/src/Application/Controllers/SettingsController.php:211
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:103
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:207
 msgid "Default settings are set"
 msgstr "يتم تعيين الإعدادات الافتراضية"
 
-#: modules/profile/src/Application/Controllers/SettingsController.php:127
-#: modules/profile/src/Application/Controllers/SettingsController.php:191
-#: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:43
-#: modules/profile/templates/ban.phtml:56
-#: modules/profile/templates/statistics.phtml:53
-msgid "Forum"
-msgstr "منتديات"
-
-#: modules/profile/src/Application/Controllers/SettingsController.php:144
-#: modules/profile/src/Application/Controllers/SettingsController.php:196
-msgid "Mail"
-msgstr "البريـــد"
-
-#: modules/profile/src/Application/Controllers/SettingsController.php:160
-#: modules/profile/templates/account.phtml:81
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:163
+#: modules/johncms/profile/templates/public/account.twig:36
+#: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
 msgid "Settings"
 msgstr "الإعدادات"
 
-#: modules/profile/src/Application/Controllers/StatisticsController.php:32
-#: modules/profile/src/Application/Controllers/StatisticsController.php:39
-#: modules/profile/src/Application/Controllers/StatisticsController.php:42
-#: modules/profile/templates/statistics.phtml:27
-#: modules/profile/templates/view.phtml:267
-msgid "Statistic"
-msgstr "الإحصائيات"
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:184
+msgid "General"
+msgstr ""
 
-#: modules/profile/src/Application/UseCases/BanUserUseCase.php:28
-msgid "Reason not specified"
-msgstr "لم يتم تحديد السبب"
+#: modules/johncms/profile/src/Application/Controllers/SettingsController.php:189
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
+#: modules/johncms/profile/templates/public/ban.twig:41
+#: modules/johncms/profile/templates/public/components/activity-preview.twig:16
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:11
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:15
+msgid "Forum"
+msgstr "منتديات"
 
-#: modules/profile/src/Application/UseCases/BanUserUseCase.php:35
-msgid "There is no required data"
-msgstr "لا توجد أي بيانات مطلوبة"
+#: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
+msgid "For registered users only"
+msgstr "للمستخدمين المسجلين فقط"
 
-#: modules/profile/src/Application/UseCases/BanUserUseCase.php:45
-msgid "You have no rights to ban in this section"
-msgstr "لديك أية حقوق لحظر في هذا للقسم"
-
-#: modules/profile/src/Application/UseCases/BanUserUseCase.php:49
-msgid "Ban already active"
-msgstr "الحظر نشط بالفعل"
-
-#: modules/profile/src/Application/UseCases/BanUserUseCase.php:64
-msgid "System"
-msgstr "نظام"
-
-#: modules/profile/src/Application/UseCases/BanUserUseCase.php:64
-#: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:185
+#: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:227
 msgid "Ban"
 msgstr "الحظر"
 
-#: modules/profile/src/Application/UseCases/CancelBanUseCase.php:34
-msgid "Ban not active"
-msgstr "الحظر غير فعال"
+#: modules/johncms/profile/src/Application/Services/ProfilePermissions.php:29
+msgid "Delete a karma entry"
+msgstr ""
 
-#: modules/profile/src/Application/UseCases/ChangePasswordUseCase.php:33
-#: modules/profile/src/Application/UseCases/ChangePasswordUseCase.php:36
+#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
 msgstr "من الضروري تعبئة كافة الحقول"
 
-#: modules/profile/src/Application/UseCases/ChangePasswordUseCase.php:40
+#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:43
 msgid "Old password entered incorrectly"
 msgstr "كلمة المرور القديمة دخلت بشكل غير صحيح"
 
-#: modules/profile/src/Application/UseCases/ChangePasswordUseCase.php:44
+#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:47
 msgid "The password confirmation you entered is wrong"
 msgstr "تأكيد كلمة المرور الذي أدخلته خاطئ"
 
-#: modules/profile/src/Application/UseCases/ChangePasswordUseCase.php:48
-msgid "The password must contain at least 3 characters"
-msgstr "كلمة المرور يجب أن تحتوي على الأقل 3 أحرف"
+#: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:52
+msgid "The password must contain at least 6 characters"
+msgstr "كلمة المرور يجب أن تحتوي على الأقل 6 أحرف"
 
-#: modules/profile/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:35
-msgid "Your new password"
-msgstr "كلمة المرور الجديدة"
+#: modules/johncms/profile/src/Application/UseCases/GetActivityUseCase.php:135
+msgid "Guestbook entry"
+msgstr ""
 
-#: modules/profile/src/Application/UseCases/GetBanFormContextUseCase.php:34
+#: modules/johncms/profile/src/Application/UseCases/GetBanFormContextUseCase.php:34
 msgid "You do not have enought rights to ban this user"
 msgstr "ليس لديك حقوق كافية لحظر هذا المستخدم"
 
-#: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:39
-#: modules/profile/templates/ban.phtml:38
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42
+#: modules/johncms/profile/templates/public/ban.twig:23
 msgid "Full block"
 msgstr "حظر دائم"
 
-#: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:40
-#: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:41
-#: modules/profile/templates/ban.phtml:42
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:43
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:44
+#: modules/johncms/profile/templates/public/ban.twig:27
 msgid "Private messages"
 msgstr "الرسائل الخاصة"
 
-#: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:45
-#: modules/profile/templates/ban.phtml:62
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:45
+#: modules/johncms/profile/templates/public/ban.twig:31
+#: modules/johncms/profile/templates/public/components/statistics-preview.twig:37
+msgid "Comments"
+msgstr "التعليقات"
+
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:48
+#: modules/johncms/profile/templates/public/ban.twig:47
 msgid "Library"
 msgstr "مَكتبَة"
 
-#: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:61
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:70
 msgid "Cancel Ban"
 msgstr "إلغاء الحظر"
 
-#: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:64
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:71
+msgid "Ban time is going to the end. Infrigement will be saved in the bans history"
+msgstr "ستكون النهاية وقت الحظر. سيتم حفظ في تاريخ الحظر"
+
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:78
 msgid "Delete Ban"
 msgstr "حذف الحظر"
 
-#: modules/profile/src/Application/UseCases/GetBanHistoryUseCase.php:71
-#: modules/profile/templates/ban.phtml:88
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:79
+msgid "Removing ban along with a record in the bans history"
+msgstr "إزالة الحظر جنبا إلى جنب مع سجل الحظر التاريخ"
+
+#: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:91
+#: modules/johncms/profile/templates/public/ban.twig:73
 msgid "Till cancel"
 msgstr "حتى إلغاء الأمر"
 
-#: modules/profile/src/Application/UseCases/GetEditContextUseCase.php:34
+#: modules/johncms/profile/src/Application/UseCases/GetEditContextUseCase.php:45
 msgid "You cannot edit profile of higher administration"
 msgstr "لا يمكنك تحرير مناصب الإدارة العليا"
 
-#: modules/profile/src/Application/UseCases/GetKarmaListUseCase.php:61
+#: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:72
 msgid "All"
 msgstr "جميع"
 
-#: modules/profile/src/Application/UseCases/GetKarmaListUseCase.php:62
-#: modules/profile/templates/karma_vote.phtml:41
-#: modules/profile/templates/view.phtml:136
+#: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:73
+#: modules/johncms/profile/templates/public/karma-vote.twig:17
 msgid "Positive"
 msgstr "إيجابية"
 
-#: modules/profile/src/Application/UseCases/GetKarmaListUseCase.php:63
-#: modules/profile/templates/karma_vote.phtml:45
-#: modules/profile/templates/view.phtml:142
+#: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:74
+#: modules/johncms/profile/templates/public/karma-vote.twig:21
 msgid "Negative"
 msgstr "السلبية"
 
-#: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:151
-#: modules/profile/templates/statistics.phtml:33
+#: modules/johncms/profile/src/Application/UseCases/GetProfileSectionsUseCase.php:42
+msgid "Statistic"
+msgstr "الإحصائيات"
+
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:194
+#: modules/johncms/profile/templates/public/view.twig:138
 msgid "Pending confirmation"
 msgstr "في انتظار التأكيد"
 
-#: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:154
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:201
 msgid "E-mail address is not confirmed"
 msgstr "عنوان البريد الإلكتروني غير صالح"
 
-#: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:170
-msgid "Add to Contacts"
-msgstr "إضافة إلى جهات الاتصال"
-
-#: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:171
-msgid "Remove from Contacts"
-msgstr "إزالة من جهات الاتصال"
-
-#: modules/profile/src/Application/UseCases/GetProfileViewUseCase.php:179
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:221
 msgid "Edit"
 msgstr "تحرير"
 
-#: modules/profile/src/Application/UseCases/GetRecoveryContextUseCase.php:28
-#: modules/profile/src/Application/UseCases/SendPasswordRecoveryUseCase.php:36
-msgid "User does not exists"
-msgstr "المستخدم غير موجود"
+#: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:224
+#: modules/johncms/profile/templates/public/edit.twig:29
+#: modules/johncms/profile/templates/public/edit.twig:35
+#: modules/johncms/profile/templates/public/edit.twig:97
+#: modules/johncms/profile/templates/public/edit.twig:117
+#: modules/johncms/profile/templates/public/karma.twig:52
+#: modules/johncms/profile/templates/public/karma.twig:54
+msgid "Delete"
+msgstr "حذف"
 
-#: modules/profile/src/Application/UseCases/GetRecoveryContextUseCase.php:32
-msgid "Password recovery is impossible"
-msgstr "عفوا! لقد قمت باستعادة كلمة المرور مسبقآ"
-
-#: modules/profile/src/Application/UseCases/GetRecoveryContextUseCase.php:38
-msgid "Time allotted for the password recovery has been exceeded"
-msgstr "تم تجاوز الوقت المخصص لاسترداد كلمة المرور"
-
-#: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:35
+#: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
 msgstr "غير مسموح لك بالتصويت لصالح المستخدمين"
 
-#: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:42
+#: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:52
 msgid "It is forbidden to vote for administration"
 msgstr "يمنع التصويت للإدارة"
 
-#: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
+#: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:56
 msgid "Cheating karma is forbidden"
 msgstr "يمنع الغش بالاعجاب"
 
-#: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:51
+#: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:62
 #, php-format
 msgid "Users can take part in voting if they have stayed on a site not less %s and their score on the forum %d posts."
 msgstr "يمكن للمستخدمين المشاركة في التصويت إذا كانوا أقاموا على الموقع لا تقل %s و تقدمهم في المنتدى %d الوظائف."
 
-#: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:52
+#: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:63
 msgid "days"
 msgstr "أيام"
 
-#: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:59
+#: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:70
 msgid "You can vote for single user just one time for 24 hours"
 msgstr "يمكنك التصويت لمستخدم واحد مرة واحدة فقط لمدة 24 ساعة"
 
-#: modules/profile/src/Application/UseCases/GetVoteContextUseCase.php:65
+#: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:76
 #, php-format
 msgid "You have exceeded the limit of votes. New voices will be added %s"
 msgstr "لقد تجاوزت الحد الأقصى للتصويت. سيتم إضافة أصوات جديدة %s"
 
-#: modules/profile/src/Application/UseCases/SendPasswordRecoveryUseCase.php:31
-msgid "The required fields are not filled"
-msgstr "لا يتم ملء الحقول المطلوبة"
-
-#: modules/profile/src/Application/UseCases/SendPasswordRecoveryUseCase.php:40
-msgid "Invalid Email address"
-msgstr "عنوان البريد الإلكتروني غير صالح"
-
-#: modules/profile/src/Application/UseCases/SendPasswordRecoveryUseCase.php:44
-msgid "Password can be recovered 1 time per day"
-msgstr "كلمة المرور يمكن استردادها 1 مره في اليوم الواحد"
-
-#: modules/profile/src/Application/UseCases/SendPasswordRecoveryUseCase.php:59
-msgid "Password recovery"
-msgstr "استعادة كلمة السر"
-
-#: modules/profile/src/Application/UseCases/UpdateProfileUseCase.php:123
+#: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:123
 msgid "Confirm email change"
 msgstr "تأكيد البريد الإلكتروني تغيير"
 
-#: modules/profile/src/Application/UseCases/UpdateProfileUseCase.php:140
+#: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:140
 msgid "The procedure for changing the email address was started"
 msgstr "إجراءات تغيير عنوان البريد الإلكتروني بدأ"
 
-#: modules/profile/src/Application/UseCases/UploadAvatarUseCase.php:23
-#: modules/profile/src/Application/UseCases/UploadPhotoUseCase.php:23
+#: modules/johncms/profile/src/Application/UseCases/UploadAvatarUseCase.php:29
+#: modules/johncms/profile/src/Application/UseCases/UploadPhotoUseCase.php:31
 msgid "The weight of the file exceeds"
 msgstr "يتجاوز وزن الملف"
 
-#: modules/profile/templates/account.phtml:26
-msgid "My Pages"
-msgstr "صفحاتي"
-
-#: modules/profile/templates/account.phtml:33
-msgid "Statistics"
-msgstr "الإحصائيات"
-
-#: modules/profile/templates/account.phtml:36
-#: modules/profile/templates/view.phtml:279
-msgid "Photo Album"
-msgstr "ألبوم الصور"
-
-#: modules/profile/templates/account.phtml:45
-msgid "My Mailbox"
-msgstr "صندوق بريدي"
-
-#: modules/profile/templates/account.phtml:49
-msgid "Received"
-msgstr "المستلمة"
-
-#: modules/profile/templates/account.phtml:56
-msgid "Sent"
-msgstr "مرسلة"
-
-#: modules/profile/templates/account.phtml:63
-msgid "Files"
-msgstr "الملفات"
-
-#: modules/profile/templates/account.phtml:68
-#: modules/profile/templates/account.phtml:72
-#: modules/profile/templates/edit.phtml:196
-#: modules/profile/templates/view.phtml:203
-msgid "Contacts"
-msgstr "جهات الاتصال"
-
-#: modules/profile/templates/account.phtml:76
-msgid "Blocked"
-msgstr "تم الحظر"
-
-#: modules/profile/templates/account.phtml:86
-msgid "System Settings"
-msgstr "إعدادات النظام"
-
-#: modules/profile/templates/activity.phtml:37
-#: modules/profile/templates/ip_history.phtml:46
-#: modules/profile/templates/karma.phtml:38
-msgid "The list is empty"
-msgstr "فارغة"
-
-#: modules/profile/templates/activity.phtml:53
-#: modules/profile/templates/ip_history.phtml:66
-#: modules/profile/templates/karma.phtml:82
-msgid "Total:"
-msgstr "مجموع"
-
-#: modules/profile/templates/ban.phtml:32
-msgid "Ban:"
-msgstr "الحظر"
-
-#: modules/profile/templates/ban.phtml:34
-msgid "Ban type"
-msgstr "نوع الحظر"
-
-#: modules/profile/templates/ban.phtml:66
-msgid "Ban time"
-msgstr "وقت الحظر"
-
-#: modules/profile/templates/ban.phtml:68
-msgid "Time"
-msgstr "الوقت"
-
-#: modules/profile/templates/ban.phtml:73
-msgid "Minutes (60 max.)"
-msgstr "دقيقة (60 كحد أقصى)."
-
-#: modules/profile/templates/ban.phtml:77
-msgid "Hours (24 max.)"
-msgstr "ساعات (24 كحد أقصى)."
-
-#: modules/profile/templates/ban.phtml:82
-msgid "Days (30 max.)"
-msgstr "يوما (30 كحد أقصى.)"
-
-#: modules/profile/templates/ban.phtml:93
-msgid "Reason"
-msgstr "السبب"
-
-#: modules/profile/templates/ban.phtml:99
-msgid "Apply Ban"
-msgstr "تطبيق الحظر"
-
-#: modules/profile/templates/ban.phtml:100
-#: modules/profile/templates/ban_cancel.phtml:33
-#: modules/profile/templates/edit.phtml:333
-#: modules/profile/templates/forum_settings.phtml:74
-#: modules/profile/templates/images.phtml:60
-#: modules/profile/templates/karma_delete.phtml:34
-#: modules/profile/templates/karma_vote.phtml:66
-#: modules/profile/templates/mail_settings.phtml:57
-#: modules/profile/templates/password.phtml:63
-#: modules/profile/templates/settings.phtml:114
-msgid "Cancel"
-msgstr "الغاء"
-
-#: modules/profile/templates/ban_history.phtml:25
-msgid "User:"
-msgstr "المستخدم:"
-
-#: modules/profile/templates/ban_history.phtml:37
-msgid "Active"
-msgstr "نشط"
-
-#: modules/profile/templates/ban_history.phtml:46
-msgid "Blocked by:"
-msgstr "محظور بواسطة:"
-
-#: modules/profile/templates/ban_history.phtml:50
-msgid "Time:"
-msgstr "الوقت"
-
-#: modules/profile/templates/ban_history.phtml:54
-msgid "Remains:"
-msgstr "متبقى"
-
-#: modules/profile/templates/ban_history.phtml:73
-msgid "List is empty"
-msgstr "القائمة فارغة"
-
-#: modules/profile/templates/ban_history.phtml:80
-msgid "Total"
-msgstr "مجموع"
-
-#: modules/profile/templates/ban_history.phtml:90
-msgid "Clear history"
-msgstr "مسح المحفوظات"
-
-#: modules/profile/templates/confirm_new_email.phtml:13
-msgid "Thanks! Your e-mail has been successfully confirmed."
-msgstr "وذلك بفضل! البريد الإلكتروني الخاص بك بنجاح تأكيد."
-
-#: modules/profile/templates/confirm_new_email.phtml:15
-msgid "Error when confirming e-mail. Invalid confirmation code."
-msgstr "خطأ عند تأكيد البريد الإلكتروني. صالح رمز التأكيد."
-
-#: modules/profile/templates/edit.phtml:52
-#: modules/profile/templates/restore_password.phtml:12
-#: modules/profile/templates/restore_password.phtml:18
-msgid "Username"
-msgstr "اسم المستخدم"
-
-#: modules/profile/templates/edit.phtml:57
-#: modules/profile/templates/edit.phtml:64
-#: modules/profile/templates/edit.phtml:75
-msgid "Nickname"
-msgstr "الكنية"
-
-#: modules/profile/templates/edit.phtml:71
-msgid "Min.2, Max. 20"
-msgstr "الحد الأدنى 2، الحد. 30"
-
-#: modules/profile/templates/edit.phtml:79
-#: modules/profile/templates/edit.phtml:85
-#: modules/profile/templates/view.phtml:167
-msgid "Status"
-msgstr "الحالة"
-
-#: modules/profile/templates/edit.phtml:91
-msgid "Max. 50"
-msgstr "الحد. 500"
-
-#: modules/profile/templates/edit.phtml:95
-msgid "Avatar"
-msgstr "الصورة الشخصية"
-
-#: modules/profile/templates/edit.phtml:103
-#: modules/profile/templates/edit.phtml:126
-msgid "Upload"
-msgstr "رفع"
-
-#: modules/profile/templates/edit.phtml:105
-msgid "Select in Catalog"
-msgstr "حدد في الكتالوج"
-
-#: modules/profile/templates/edit.phtml:115
-#: modules/profile/templates/edit.phtml:119
-#: modules/profile/templates/view.phtml:159
-msgid "Photo"
-msgstr "صورة"
-
-#: modules/profile/templates/edit.phtml:133
-msgid "Personal info"
-msgstr "المعلومات الشخصية"
-
-#: modules/profile/templates/edit.phtml:136
-#: modules/profile/templates/edit.phtml:142
-msgid "Your name"
-msgstr "اسمك"
-
-#: modules/profile/templates/edit.phtml:150
-msgid "Date of birth (d.m.y)"
-msgstr "تاريخ الميلاد (d.m.y)"
-
-#: modules/profile/templates/edit.phtml:153
-msgid "Day"
-msgstr "اليوم"
-
-#: modules/profile/templates/edit.phtml:161
-msgid "Month"
-msgstr "شهر"
-
-#: modules/profile/templates/edit.phtml:169
-msgid "Year"
-msgstr "سنة"
-
-#: modules/profile/templates/edit.phtml:179
-#: modules/profile/templates/edit.phtml:185
-#: modules/profile/templates/view.phtml:191
-msgid "City, Country"
-msgstr "المدينة / الدولة"
-
-#: modules/profile/templates/edit.phtml:192
-msgid "About myself"
-msgstr "عن نفسي"
-
-#: modules/profile/templates/edit.phtml:198
-#: modules/profile/templates/edit.phtml:204
-#: modules/profile/templates/view.phtml:206
-msgid "Phone number"
-msgstr "رقم الهاتف"
-
-#: modules/profile/templates/edit.phtml:211
-#: modules/profile/templates/edit.phtml:217
-#: modules/profile/templates/view.phtml:212
-msgid "E-mail"
-msgstr "البريد الإلكتروني"
-
-#: modules/profile/templates/edit.phtml:224
-msgid "The new email address is:"
-msgstr "إضافة بريد إلكتروني جديد"
-
-#: modules/profile/templates/edit.phtml:225
-msgid "Please check your email and confirm it."
-msgstr "الرجاء التحقق من بريدك الإلكتروني للحصول علي رمز التاكيد."
-
-#: modules/profile/templates/edit.phtml:232
-msgid "Show in Profile"
-msgstr "عرض الملف الشخصي"
-
-#: modules/profile/templates/edit.phtml:234
-msgid "Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account."
-msgstr "تحذير! كتابة البريد الإلكتروني الخاص بك بشكل صحيح. سيتم إرسال كلمة المرور الخاصة بك إلى عنوان البريد الإلكتروني في سجل لهذا الحساب."
-
-#: modules/profile/templates/edit.phtml:237
-#: modules/profile/templates/edit.phtml:243
-#: modules/profile/templates/view.phtml:221
-msgid "Skype"
+#: modules/johncms/profile/templates/public/account.twig:21
+msgid "Communication"
 msgstr ""
 
-#: modules/profile/templates/edit.phtml:251
-#: modules/profile/templates/edit.phtml:257
-#: modules/profile/templates/view.phtml:227
-msgid "Site"
-msgstr "الموقع"
-
-#: modules/profile/templates/edit.phtml:265
-msgid "Administrative Functions"
-msgstr "المهام الإدارية"
-
-#: modules/profile/templates/edit.phtml:268
-msgid "Admin notes"
-msgstr "ملاحظات المشرف"
-
-#: modules/profile/templates/edit.phtml:275
-msgid "Prohibit Karma"
-msgstr "حظر الاعجاب"
-
-#: modules/profile/templates/edit.phtml:280
-msgid "Reset User options to default"
-msgstr "إعادة تعيين خيارات المستخدم الافتراضية"
-
-#: modules/profile/templates/edit.phtml:284
-msgid "Select gender"
-msgstr "حدد نوع الجنس"
-
-#: modules/profile/templates/edit.phtml:287
-#: modules/profile/templates/view.phtml:181
-msgid "Man"
-msgstr "ذكـــر"
-
-#: modules/profile/templates/edit.phtml:291
-#: modules/profile/templates/view.phtml:183
-msgid "Woman"
-msgstr "انثـــــى"
-
-#: modules/profile/templates/edit.phtml:295
-msgid "Position on the Site"
-msgstr "موقف بشأن الموقع"
-
-#: modules/profile/templates/edit.phtml:298
-msgid "User"
-msgstr "مستخدم"
-
-#: modules/profile/templates/edit.phtml:302
-msgid "Forum Moderator"
-msgstr "مشرف المنتدى"
-
-#: modules/profile/templates/edit.phtml:306
-msgid "Download Moderator"
-msgstr "تحميل مشرف"
-
-#: modules/profile/templates/edit.phtml:310
-msgid "Library Moderator"
-msgstr "مكتبة مشرف"
-
-#: modules/profile/templates/edit.phtml:314
-msgid "Super Moderator"
-msgstr "المشرف الممتاز"
-
-#: modules/profile/templates/edit.phtml:320
-msgid "Administrator"
-msgstr "مدير النظام"
-
-#: modules/profile/templates/edit.phtml:324
-msgid "Supervisor"
-msgstr "مشرف"
-
-#: modules/profile/templates/edit.phtml:332
-#: modules/profile/templates/forum_settings.phtml:73
-#: modules/profile/templates/images.phtml:59
-#: modules/profile/templates/mail_settings.phtml:56
-#: modules/profile/templates/password.phtml:62
-#: modules/profile/templates/settings.phtml:113
-msgid "Save"
-msgstr "حفظ"
-
-#: modules/profile/templates/forum_settings.phtml:42
-msgid "Basic settings"
-msgstr "الإعدادات الأساسية"
-
-#: modules/profile/templates/forum_settings.phtml:46
-msgid "Inverse sorting"
-msgstr "فرز معكوس"
-
-#: modules/profile/templates/forum_settings.phtml:50
-msgid "Use the form of a quick answer"
-msgstr "استخدم النموذج لإجابة سريعة"
-
-#: modules/profile/templates/forum_settings.phtml:54
-msgid "Preview of messages"
-msgstr "معاينة الرسائل"
-
-#: modules/profile/templates/forum_settings.phtml:57
-msgid "Attach first post"
-msgstr "إرفاق المشاركة الأولى"
-
-#: modules/profile/templates/forum_settings.phtml:61
-msgid "Always"
-msgstr "دومًا"
-
-#: modules/profile/templates/forum_settings.phtml:65
-msgid "In unread topics"
-msgstr "في مواضيع غير مقروءة"
-
-#: modules/profile/templates/forum_settings.phtml:69
-msgid "Never"
-msgstr "ابدًا"
-
-#: modules/profile/templates/forum_settings.phtml:75
-#: modules/profile/templates/settings.phtml:117
-msgid "Reset Settings"
-msgstr "إعادة تعيين الإعدادات"
-
-#: modules/profile/templates/images.phtml:51
-msgid "Choose file"
-msgstr "إختيار ملف"
-
-#: modules/profile/templates/images.phtml:54
-#, php-format
-msgid "Allowed image formats: JPG, PNG, GIF. File size should not exceed %d kb.<br>The new image will replace old (if was)."
-msgstr "يسمح تنسيقات الصور: JPG، PNG، GIF. يجب إلا يتجاوز حجم الملف %d kb. <br>صورة جديدة سوف تحل محل القديمة (إذا كان)."
-
-#: modules/profile/templates/ip_history.phtml:38
-msgid "IP address"
-msgstr "عنوان IP"
-
-#: modules/profile/templates/ip_history.phtml:39
-msgid "Date"
-msgstr "تاريخ"
-
-#: modules/profile/templates/karma.phtml:71
-msgid "Reset Karma"
-msgstr "اعادة تعيين المعجبين"
-
-#: modules/profile/templates/karma_vote.phtml:38
-msgid "Type of vote"
-msgstr "نوع من الأصوات"
-
-#: modules/profile/templates/karma_vote.phtml:49
-msgid "Votes quantity"
-msgstr "كمية الأصوات"
-
-#: modules/profile/templates/karma_vote.phtml:58
-msgid "Comment"
-msgstr "أضف تعليق"
-
-#: modules/profile/templates/karma_vote.phtml:60
-msgid "Min. 2, Max. 500 characters"
-msgstr "الحد الأدنى 2، الحد الاقصى. 500 حرف"
-
-#: modules/profile/templates/karma_vote.phtml:65
-#: modules/profile/templates/view.phtml:148
-msgid "Vote"
-msgstr "تصويت"
-
-#: modules/profile/templates/mail_settings.phtml:44
-msgid "Who can write you?"
-msgstr "الذين يمكن أن يكتب لك؟"
-
-#: modules/profile/templates/mail_settings.phtml:48
-msgid "All can write"
-msgstr "كل ما يمكن أن يكتب"
-
-#: modules/profile/templates/mail_settings.phtml:52
-msgid "Only my contacts"
-msgstr "فقط الأصدقاء"
-
-#: modules/profile/templates/message_row.phtml:29
-msgid "To message"
-msgstr "رسالة"
-
-#: modules/profile/templates/password.phtml:30
-#: modules/profile/templates/password.phtml:36
-msgid "Enter old password"
-msgstr "أدخل كلمة المرور القديمة"
-
-#: modules/profile/templates/password.phtml:42
-#: modules/profile/templates/password.phtml:48
-msgid "Enter new password"
-msgstr "أدخل كلمة مرور جديدة"
-
-#: modules/profile/templates/password.phtml:52
-#: modules/profile/templates/password.phtml:58
-msgid "Repeat password"
-msgstr "تكرار كلمة المرور"
-
-#: modules/profile/templates/restore_password.phtml:22
-#: modules/profile/templates/restore_password.phtml:28
-msgid "Your E-mail"
-msgstr "البريد الإلكتروني الخاص بك"
-
-#: modules/profile/templates/restore_password.phtml:31
-#: modules/profile/templates/restore_password.phtml:40
-msgid "Verification code"
-msgstr "رمز التحقق"
-
-#: modules/profile/templates/restore_password.phtml:33
-msgid "Enter verification code"
-msgstr "أدخل رمز التحقق"
-
-#: modules/profile/templates/restore_password.phtml:46
-msgid "Password will be send to E-mail address specified in your profile.<br />WARNING !! If E-mail address has not been specified in your profile, you will not be able to recover your password."
-msgstr "كلمة المرور سيتم إرسالها إلى عنوان البريد الإلكتروني المحدد في ملف التعريف الخاص بك.<br />تحذير!! إذا كان عنوان البريد الإلكتروني لم يتم تحديده في ملف التعريف الخاص بك, سوف لا تكون قادرة على استرداد كلمة المرور الخاصة بك."
-
-#: modules/profile/templates/restore_password_set.phtml:17
-msgid "A new password will be generated and sent to the E-mail address specified in your profile."
+#: modules/johncms/profile/templates/public/account.twig:24
+msgid "My guestbook"
 msgstr ""
 
-#: modules/profile/templates/settings.phtml:45
-msgid "Time settings"
-msgstr "استعادة الخيارات الإفتراضية"
+#: modules/johncms/profile/templates/public/account.twig:29
+msgid "Sections"
+msgstr "الأقسام"
 
-#: modules/profile/templates/settings.phtml:47
-#: modules/profile/templates/settings.phtml:55
-msgid "Shift of time"
-msgstr "تحول في الوقت"
+#: modules/johncms/profile/templates/public/account.twig:34
+msgid "Account and security"
+msgstr ""
 
-#: modules/profile/templates/settings.phtml:58
-msgid "System time"
-msgstr "وقت النظام"
-
-#: modules/profile/templates/settings.phtml:62
-msgid "System Functions"
-msgstr "وظائف النظام"
-
-#: modules/profile/templates/settings.phtml:65
-msgid "Direct URL"
-msgstr "رابط مباشر"
-
-#: modules/profile/templates/settings.phtml:69
-msgid "Youtube Player"
-msgstr "مشغل Youtube"
-
-#: modules/profile/templates/settings.phtml:72
-msgid "Text entering"
-msgstr "إدخال النص"
-
-#: modules/profile/templates/settings.phtml:74
-#: modules/profile/templates/settings.phtml:81
-msgid "Height of field"
-msgstr "ارتفاع حقل"
-
-#: modules/profile/templates/settings.phtml:85
-msgid "Appearance"
-msgstr "المظهر"
-
-#: modules/profile/templates/settings.phtml:87
-#: modules/profile/templates/settings.phtml:94
-msgid "Size of Lists"
-msgstr "حجم قوائم"
-
-#: modules/profile/templates/settings.phtml:99
-#: modules/profile/templates/settings.phtml:101
-msgid "Select Language"
-msgstr "اختر اللغة"
-
-#: modules/profile/templates/settings.phtml:106
-msgid "Site Default"
-msgstr "الموقع الافتراضي"
-
-#: modules/profile/templates/statistics.phtml:35
-msgid "Registration confirmed"
-msgstr "التسجيل أكتمل"
-
-#: modules/profile/templates/statistics.phtml:37
-msgid "Free registration"
-msgstr "التسجيل مجاني"
-
-#: modules/profile/templates/statistics.phtml:42
+#: modules/johncms/profile/templates/public/account.twig:58
+#: modules/johncms/profile/templates/public/view.twig:135
 msgid "Registered"
 msgstr "تم التسجيل"
 
-#: modules/profile/templates/statistics.phtml:46
-#: modules/profile/templates/view.phtml:46
-#: modules/profile/templates/view.phtml:71
+#: modules/johncms/profile/templates/public/account.twig:79
+msgid "Unread messages"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/activity.twig:22
+#: modules/johncms/profile/templates/public/ip-history.twig:25
+#: modules/johncms/profile/templates/public/karma.twig:29
+msgid "The list is empty"
+msgstr "فارغة"
+
+#: modules/johncms/profile/templates/public/ban-history.twig:20
+msgid "User:"
+msgstr "المستخدم:"
+
+#: modules/johncms/profile/templates/public/ban-history.twig:31
+msgid "Active"
+msgstr "نشط"
+
+#: modules/johncms/profile/templates/public/ban-history.twig:43
+msgid "Blocked by:"
+msgstr "محظور بواسطة:"
+
+#: modules/johncms/profile/templates/public/ban-history.twig:47
+msgid "Time:"
+msgstr "الوقت"
+
+#: modules/johncms/profile/templates/public/ban-history.twig:51
+msgid "Remains:"
+msgstr "متبقى"
+
+#: modules/johncms/profile/templates/public/ban-history.twig:70
+msgid "List is empty"
+msgstr "القائمة فارغة"
+
+#: modules/johncms/profile/templates/public/ban-history.twig:76
+msgid "Are you sure want to clean entire history of user violations?"
+msgstr "هل تريد بالتأكيد لتنظيف تاريخ الانتهاكات المستخدم بأكمله؟"
+
+#: modules/johncms/profile/templates/public/ban-history.twig:76
+msgid "Clear"
+msgstr "تنظيف"
+
+#: modules/johncms/profile/templates/public/ban-history.twig:78
+msgid "Clear history"
+msgstr "مسح المحفوظات"
+
+#: modules/johncms/profile/templates/public/ban.twig:17
+msgid "Ban:"
+msgstr "الحظر"
+
+#: modules/johncms/profile/templates/public/ban.twig:19
+msgid "Ban type"
+msgstr "نوع الحظر"
+
+#: modules/johncms/profile/templates/public/ban.twig:51
+msgid "Ban time"
+msgstr "وقت الحظر"
+
+#: modules/johncms/profile/templates/public/ban.twig:53
+msgid "Time"
+msgstr "الوقت"
+
+#: modules/johncms/profile/templates/public/ban.twig:58
+msgid "Minutes (60 max.)"
+msgstr "دقيقة (60 كحد أقصى)."
+
+#: modules/johncms/profile/templates/public/ban.twig:62
+msgid "Hours (24 max.)"
+msgstr "ساعات (24 كحد أقصى)."
+
+#: modules/johncms/profile/templates/public/ban.twig:67
+msgid "Days (30 max.)"
+msgstr "يوما (30 كحد أقصى.)"
+
+#: modules/johncms/profile/templates/public/ban.twig:78
+msgid "Reason"
+msgstr "السبب"
+
+#: modules/johncms/profile/templates/public/ban.twig:83
+msgid "Apply Ban"
+msgstr "تطبيق الحظر"
+
+#: modules/johncms/profile/templates/public/ban.twig:84
+#: modules/johncms/profile/templates/public/edit.twig:273
+#: modules/johncms/profile/templates/public/forum-settings.twig:30
+#: modules/johncms/profile/templates/public/images.twig:26
+#: modules/johncms/profile/templates/public/karma-vote.twig:36
+#: modules/johncms/profile/templates/public/mail-settings.twig:35
+#: modules/johncms/profile/templates/public/password.twig:53
+#: modules/johncms/profile/templates/public/settings.twig:99
+msgid "Cancel"
+msgstr "الغاء"
+
+#: modules/johncms/profile/templates/public/components/activity-preview.twig:15
+#: modules/johncms/profile/templates/public/components/message-row.twig:6
+#: modules/johncms/profile/templates/public/components/topic-row.twig:6
+msgid "Hidden"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/components/list-footer.twig:4
+msgid "Total:"
+msgstr "مجموع"
+
+#: modules/johncms/profile/templates/public/components/message-row.twig:13
+#: modules/johncms/profile/templates/public/components/topic-row.twig:13
+msgid "To message"
+msgstr "رسالة"
+
+#: modules/johncms/profile/templates/public/edit.twig:29
+msgid "Delete the avatar?"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/edit.twig:35
+msgid "Delete the photo?"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/edit.twig:45
+msgid "Username"
+msgstr "اسم المستخدم"
+
+#: modules/johncms/profile/templates/public/edit.twig:50
+#: modules/johncms/profile/templates/public/edit.twig:57
+#: modules/johncms/profile/templates/public/edit.twig:66
+msgid "Nickname"
+msgstr "الكنية"
+
+#: modules/johncms/profile/templates/public/edit.twig:62
+msgid "Min.2, Max. 20"
+msgstr "الحد الأدنى 2، الحد. 30"
+
+#: modules/johncms/profile/templates/public/edit.twig:70
+#: modules/johncms/profile/templates/public/edit.twig:76
+#: modules/johncms/profile/templates/public/view.twig:144
+msgid "Status"
+msgstr "الحالة"
+
+#: modules/johncms/profile/templates/public/edit.twig:80
+msgid "Max. 50"
+msgstr "الحد. 500"
+
+#: modules/johncms/profile/templates/public/edit.twig:84
+msgid "Avatar"
+msgstr "الصورة الشخصية"
+
+#: modules/johncms/profile/templates/public/edit.twig:92
+#: modules/johncms/profile/templates/public/edit.twig:115
+msgid "Upload"
+msgstr "رفع"
+
+#: modules/johncms/profile/templates/public/edit.twig:94
+msgid "Select in Catalog"
+msgstr "حدد في الكتالوج"
+
+#: modules/johncms/profile/templates/public/edit.twig:104
+#: modules/johncms/profile/templates/public/edit.twig:108
+msgid "Photo"
+msgstr "صورة"
+
+#: modules/johncms/profile/templates/public/edit.twig:122
+msgid "Personal info"
+msgstr "المعلومات الشخصية"
+
+#: modules/johncms/profile/templates/public/edit.twig:125
+#: modules/johncms/profile/templates/public/edit.twig:131
+msgid "Your name"
+msgstr "اسمك"
+
+#: modules/johncms/profile/templates/public/edit.twig:137
+msgid "Date of birth (d.m.y)"
+msgstr "تاريخ الميلاد (d.m.y)"
+
+#: modules/johncms/profile/templates/public/edit.twig:140
+msgid "Day"
+msgstr "اليوم"
+
+#: modules/johncms/profile/templates/public/edit.twig:146
+msgid "Month"
+msgstr "شهر"
+
+#: modules/johncms/profile/templates/public/edit.twig:152
+msgid "Year"
+msgstr "سنة"
+
+#: modules/johncms/profile/templates/public/edit.twig:160
+#: modules/johncms/profile/templates/public/edit.twig:166
+#: modules/johncms/profile/templates/public/view.twig:154
+msgid "City, Country"
+msgstr "المدينة / الدولة"
+
+#: modules/johncms/profile/templates/public/edit.twig:171
+#: modules/johncms/profile/templates/public/view.twig:179
+msgid "About myself"
+msgstr "عن نفسي"
+
+#: modules/johncms/profile/templates/public/edit.twig:175
+#: modules/johncms/profile/templates/public/view.twig:159
+msgid "Contacts"
+msgstr "جهات الاتصال"
+
+#: modules/johncms/profile/templates/public/edit.twig:177
+#: modules/johncms/profile/templates/public/edit.twig:183
+#: modules/johncms/profile/templates/public/view.twig:162
+msgid "Phone number"
+msgstr "رقم الهاتف"
+
+#: modules/johncms/profile/templates/public/edit.twig:188
+#: modules/johncms/profile/templates/public/edit.twig:194
+#: modules/johncms/profile/templates/public/view.twig:166
+msgid "E-mail"
+msgstr "البريد الإلكتروني"
+
+#: modules/johncms/profile/templates/public/edit.twig:199
+msgid "The new email address is:"
+msgstr "إضافة بريد إلكتروني جديد"
+
+#: modules/johncms/profile/templates/public/edit.twig:200
+msgid "Please check your email and confirm it."
+msgstr "الرجاء التحقق من بريدك الإلكتروني للحصول علي رمز التاكيد."
+
+#: modules/johncms/profile/templates/public/edit.twig:207
+msgid "Show in Profile"
+msgstr "عرض الملف الشخصي"
+
+#: modules/johncms/profile/templates/public/edit.twig:209
+msgid "Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account."
+msgstr "تحذير! كتابة البريد الإلكتروني الخاص بك بشكل صحيح. سيتم إرسال كلمة المرور الخاصة بك إلى عنوان البريد الإلكتروني في سجل لهذا الحساب."
+
+#: modules/johncms/profile/templates/public/edit.twig:212
+#: modules/johncms/profile/templates/public/edit.twig:218
+#: modules/johncms/profile/templates/public/view.twig:170
+msgid "Skype"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/edit.twig:224
+#: modules/johncms/profile/templates/public/edit.twig:230
+#: modules/johncms/profile/templates/public/view.twig:173
+msgid "Site"
+msgstr "الموقع"
+
+#: modules/johncms/profile/templates/public/edit.twig:236
+msgid "Administrative Functions"
+msgstr "المهام الإدارية"
+
+#: modules/johncms/profile/templates/public/edit.twig:239
+msgid "Admin notes"
+msgstr "ملاحظات المشرف"
+
+#: modules/johncms/profile/templates/public/edit.twig:246
+msgid "Prohibit Karma"
+msgstr "حظر الاعجاب"
+
+#: modules/johncms/profile/templates/public/edit.twig:250
+msgid "Reset User options to default"
+msgstr "إعادة تعيين خيارات المستخدم الافتراضية"
+
+#: modules/johncms/profile/templates/public/edit.twig:254
+msgid "Select gender"
+msgstr "حدد نوع الجنس"
+
+#: modules/johncms/profile/templates/public/edit.twig:264
+msgid "Position on the Site"
+msgstr "موقف بشأن الموقع"
+
+#: modules/johncms/profile/templates/public/edit.twig:266
+msgid "Roles of the account"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/edit.twig:272
+#: modules/johncms/profile/templates/public/forum-settings.twig:29
+#: modules/johncms/profile/templates/public/images.twig:25
+#: modules/johncms/profile/templates/public/mail-settings.twig:34
+#: modules/johncms/profile/templates/public/password.twig:52
+#: modules/johncms/profile/templates/public/settings.twig:98
+msgid "Save"
+msgstr "حفظ"
+
+#: modules/johncms/profile/templates/public/forum-settings.twig:21
+msgid "Basic settings"
+msgstr "الإعدادات الأساسية"
+
+#: modules/johncms/profile/templates/public/forum-settings.twig:25
+msgid "Inverse sorting"
+msgstr "فرز معكوس"
+
+#: modules/johncms/profile/templates/public/forum-settings.twig:31
+#: modules/johncms/profile/templates/public/settings.twig:102
+msgid "Reset Settings"
+msgstr "إعادة تعيين الإعدادات"
+
+#: modules/johncms/profile/templates/public/images.twig:15
+msgid "Choose file"
+msgstr "إختيار ملف"
+
+#: modules/johncms/profile/templates/public/images.twig:21
+msgid "Allowed image formats: JPG, PNG, GIF. File size should not exceed %d kb.<br>The new image will replace old (if was)."
+msgstr "يسمح تنسيقات الصور: JPG، PNG، GIF. يجب إلا يتجاوز حجم الملف %d kb. <br>صورة جديدة سوف تحل محل القديمة (إذا كان)."
+
+#: modules/johncms/profile/templates/public/karma-vote.twig:14
+msgid "Type of vote"
+msgstr "نوع من الأصوات"
+
+#: modules/johncms/profile/templates/public/karma-vote.twig:25
+msgid "Votes quantity"
+msgstr "كمية الأصوات"
+
+#: modules/johncms/profile/templates/public/karma-vote.twig:31
+msgid "Comment"
+msgstr "أضف تعليق"
+
+#: modules/johncms/profile/templates/public/karma-vote.twig:35
+#: modules/johncms/profile/templates/public/view.twig:213
+msgid "Vote"
+msgstr "تصويت"
+
+#: modules/johncms/profile/templates/public/karma.twig:52
+msgid "Do you really want to delete comment?"
+msgstr "هل تريد حقاً حذف التعليق؟"
+
+#: modules/johncms/profile/templates/public/karma.twig:65
+msgid "Do you really want to delete all reviews about user?"
+msgstr "هل تريد حذف كافة ملاحظات حول المستخدم حقاً؟"
+
+#: modules/johncms/profile/templates/public/karma.twig:65
+#: modules/johncms/profile/templates/public/karma.twig:67
+msgid "Reset Karma"
+msgstr "اعادة تعيين المعجبين"
+
+#: modules/johncms/profile/templates/public/linked-accounts.twig:26
+msgid "Unavailable"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/linked-accounts.twig:31
+msgid "Linked"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/linked-accounts.twig:37
+msgid "Detach"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/linked-accounts.twig:41
+msgid "No services are linked to your account"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/linked-accounts.twig:46
+msgid "Link another service"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/mail-settings.twig:21
+msgid "Who can write you?"
+msgstr "الذين يمكن أن يكتب لك؟"
+
+#: modules/johncms/profile/templates/public/mail-settings.twig:25
+msgid "All can write"
+msgstr "كل ما يمكن أن يكتب"
+
+#: modules/johncms/profile/templates/public/mail-settings.twig:29
+msgid "Only people I already have a conversation with"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/mail-settings.twig:31
+msgid "Those in your blacklist cannot write to you either way."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/password.twig:18
+#: modules/johncms/profile/templates/public/password.twig:24
+msgid "Enter old password"
+msgstr "أدخل كلمة المرور القديمة"
+
+#: modules/johncms/profile/templates/public/password.twig:30
+#: modules/johncms/profile/templates/public/password.twig:36
+msgid "Enter new password"
+msgstr "أدخل كلمة مرور جديدة"
+
+#: modules/johncms/profile/templates/public/password.twig:41
+#: modules/johncms/profile/templates/public/password.twig:47
+msgid "Repeat password"
+msgstr "تكرار كلمة المرور"
+
+#: modules/johncms/profile/templates/public/sessions.twig:18
+msgid "Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:27
+msgid "Unknown device"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:29
+msgid "This device"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:33
+msgid "IP address"
+msgstr "عنوان IP"
+
+#: modules/johncms/profile/templates/public/sessions.twig:34
+msgid "Last activity"
+msgstr "آخر نشاط"
+
+#: modules/johncms/profile/templates/public/sessions.twig:35
+msgid "Signed in"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:42
+msgid "Sign out"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:42
+msgid "Close"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:48
+msgid "No active devices"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:56
+msgid "Sign out on all other devices"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:25
+msgid "Time settings"
+msgstr "استعادة الخيارات الإفتراضية"
+
+#: modules/johncms/profile/templates/public/settings.twig:27
+#: modules/johncms/profile/templates/public/settings.twig:35
+msgid "Shift of time"
+msgstr "تحول في الوقت"
+
+#: modules/johncms/profile/templates/public/settings.twig:38
+msgid "System time"
+msgstr "وقت النظام"
+
+#: modules/johncms/profile/templates/public/settings.twig:42
+msgid "System Functions"
+msgstr "وظائف النظام"
+
+#: modules/johncms/profile/templates/public/settings.twig:45
+msgid "Direct URL"
+msgstr "رابط مباشر"
+
+#: modules/johncms/profile/templates/public/settings.twig:49
+msgid "Youtube Player"
+msgstr "مشغل Youtube"
+
+#: modules/johncms/profile/templates/public/settings.twig:52
+msgid "Mentions"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:55
+msgid "Others can mention me"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:57
+msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/settings.twig:59
+msgid "Text entering"
+msgstr "إدخال النص"
+
+#: modules/johncms/profile/templates/public/settings.twig:61
+#: modules/johncms/profile/templates/public/settings.twig:68
+msgid "Height of field"
+msgstr "ارتفاع حقل"
+
+#: modules/johncms/profile/templates/public/settings.twig:72
+msgid "Appearance"
+msgstr "المظهر"
+
+#: modules/johncms/profile/templates/public/settings.twig:74
+#: modules/johncms/profile/templates/public/settings.twig:81
+msgid "Size of Lists"
+msgstr "حجم قوائم"
+
+#: modules/johncms/profile/templates/public/settings.twig:86
+#: modules/johncms/profile/templates/public/settings.twig:88
+msgid "Select Language"
+msgstr "اختر اللغة"
+
+#: modules/johncms/profile/templates/public/settings.twig:91
+msgid "Site Default"
+msgstr "الموقع الافتراضي"
+
+#: modules/johncms/profile/templates/public/view.twig:37
+msgid "online"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:37
+msgid "offline"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:50
+#: modules/johncms/profile/templates/public/view.twig:288
+msgid "Online now"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:52
+#: modules/johncms/profile/templates/public/view.twig:287
 msgid "Last visit"
 msgstr "آخر زيارة:"
 
-#: modules/profile/templates/view.phtml:46
-msgid "Online"
-msgstr "متصل"
-
-#: modules/profile/templates/view.phtml:58
+#: modules/johncms/profile/templates/public/view.twig:57
 msgid "User is banned"
 msgstr "المستخدم محظور"
 
-#: modules/profile/templates/view.phtml:61
+#: modules/johncms/profile/templates/public/view.twig:58
 msgid "Reason:"
 msgstr "السبب"
 
-#: modules/profile/templates/view.phtml:67
+#: modules/johncms/profile/templates/public/view.twig:61
 msgid "Violations"
 msgstr "الانتهاكات"
 
-#: modules/profile/templates/view.phtml:76
-msgid "User Agent"
-msgstr "وكيل المستخدم"
+#: modules/johncms/profile/templates/public/view.twig:66
+msgid "year on the site"
+msgid_plural "years on the site"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
-#: modules/profile/templates/view.phtml:78
-msgid "Ip"
-msgstr "آي"
+#: modules/johncms/profile/templates/public/view.twig:69
+msgid "day on the site"
+msgid_plural "days on the site"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
-#: modules/profile/templates/view.phtml:79
-#: modules/profile/templates/view.phtml:82
-msgid "Whois"
-msgstr "من"
+#: modules/johncms/profile/templates/public/view.twig:75
+msgid "forum post"
+msgid_plural "forum posts"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
-#: modules/profile/templates/view.phtml:97
-msgid "Write"
-msgstr "اكتب"
+#: modules/johncms/profile/templates/public/view.twig:81
+msgid "reaction received"
+msgid_plural "reactions received"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
 
-#: modules/profile/templates/view.phtml:100
-msgid "Block"
-msgstr "حظر"
-
-#: modules/profile/templates/view.phtml:102
-msgid "Unblock"
-msgstr "رفع الحظر"
-
-#: modules/profile/templates/view.phtml:106
-msgid "Actions"
-msgstr "الإجراءات"
-
-#: modules/profile/templates/view.phtml:115
+#: modules/johncms/profile/templates/public/view.twig:89
 msgid "Edit profile"
 msgstr "تعديل الملف الشخصي"
 
-#: modules/profile/templates/view.phtml:128
-msgid "vote"
-msgid_plural "votes"
-msgstr[0] "الأصوات"
-msgstr[1] "صوت"
-msgstr[2] "الأصوات"
-msgstr[3] "الأصوات"
-msgstr[4] "الأصوات"
-msgstr[5] "الأصوات"
+#: modules/johncms/profile/templates/public/view.twig:94
+msgid "Write"
+msgstr "اكتب"
 
-#: modules/profile/templates/view.phtml:156
+#: modules/johncms/profile/templates/public/view.twig:99
+msgid "Actions"
+msgstr "الإجراءات"
+
+#: modules/johncms/profile/templates/public/view.twig:119
+#: modules/johncms/profile/templates/public/view.twig:133
 msgid "Information"
 msgstr "المعلومات"
 
-#: modules/profile/templates/view.phtml:173
+#: modules/johncms/profile/templates/public/view.twig:140
+msgid "Registration confirmed"
+msgstr "التسجيل أكتمل"
+
+#: modules/johncms/profile/templates/public/view.twig:142
+msgid "Free registration"
+msgstr "التسجيل مجاني"
+
+#: modules/johncms/profile/templates/public/view.twig:148
 msgid "Birthday"
 msgstr "عيد ميلاد"
 
-#: modules/profile/templates/view.phtml:178
+#: modules/johncms/profile/templates/public/view.twig:149
+msgid "%d year old"
+msgid_plural "%d years old"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/templates/public/view.twig:152
 msgid "Gender"
 msgstr "نوع الجنس"
 
-#: modules/profile/templates/view.phtml:185
+#: modules/johncms/profile/templates/public/view.twig:152
 msgid "Not specified"
 msgstr "غير محدد"
 
-#: modules/profile/templates/view.phtml:215
+#: modules/johncms/profile/templates/public/view.twig:166
 msgid "hidden"
 msgstr "أُخْفِيَتْ"
 
-#: modules/profile/templates/view.phtml:238
+#: modules/johncms/profile/templates/public/view.twig:180
+msgid "Expand"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:180
+msgid "Collapse"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:200
+msgid "positive rating"
+msgid_plural "positive ratings"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/templates/public/view.twig:201
+msgid "negative rating"
+msgid_plural "negative ratings"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/templates/public/view.twig:204
+msgid "Nobody has rated this member yet."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:208
+msgid "vote in the last 24 hours"
+msgid_plural "votes in the last 24 hours"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/templates/public/view.twig:231
+msgid "%s message"
+msgid_plural "%s messages"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/templates/public/view.twig:231
+msgid "%s topic"
+msgid_plural "%s topics"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/templates/public/view.twig:234
+msgid "%s guestbook entry"
+msgid_plural "%s guestbook entries"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/templates/public/view.twig:239
+msgid "View all"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:252
+#: modules/johncms/profile/templates/public/view.twig:266
+msgid "Open"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:256
+msgid "No messages or guestbook entries yet."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:266
+msgid "all %s"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/view.twig:310
+msgid "%s address"
+msgid_plural "%s addresses"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+msgstr[5] ""
+
+#: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
 msgstr "ملاحظات المشرف"
 
-msgid "The password must contain at least 6 characters"
-msgstr "كلمة المرور يجب أن تحتوي على الأقل 6 أحرف"

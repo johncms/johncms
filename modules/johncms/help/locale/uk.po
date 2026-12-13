@@ -5,304 +5,307 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: uk\n"
-"X-Crowdin-File: /9.x/modules/help/locale/help.pot\n"
-"X-Crowdin-File-ID: 486\n"
+"X-Crowdin-File: /10.x/modules/johncms/help/locale/help.pot\n"
+"X-Crowdin-File-ID: 595\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Ukrainian\n"
 "Language: uk_UA\n"
-"PO-Revision-Date: 2026-07-12 15:08\n"
+"PO-Revision-Date: 2026-12-13 13:41\n"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:43
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:49
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:60
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:42
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:46
 msgid "For administration"
 msgstr "Для адміністрації"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:45
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:44
 msgid "Access forbidden"
 msgstr "Доступ заборонено"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:51
-#: modules/help/src/Application/Controllers/AvatarCatalogController.php:33
-#: modules/help/src/Application/Controllers/AvatarListController.php:50
-#: modules/help/src/Application/Controllers/ForumRulesController.php:33
-#: modules/help/src/Application/Controllers/HelpIndexController.php:35
-#: modules/help/src/Application/Controllers/MySmiliesController.php:53
-#: modules/help/src/Application/Controllers/SetAvatarController.php:61
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:37
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:53
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:52
+#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:31
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:50
+#: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:29
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:36
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:53
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:63
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:38
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:53
+#: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
 msgstr "Інформація, FAQ"
 
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:52
-#: modules/help/src/Application/Controllers/AdminSmiliesController.php:62
-#: modules/help/src/Application/Controllers/MySmiliesController.php:54
-#: modules/help/src/Application/Controllers/MySmiliesController.php:64
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:35
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:54
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:64
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:53
+#: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:54
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:64
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:36
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:54
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:64
 msgid "Smiles"
 msgstr "Смайлики"
 
-#: modules/help/src/Application/Controllers/AvatarCatalogController.php:31
-#: modules/help/src/Application/Controllers/AvatarListController.php:51
-#: modules/help/src/Application/Controllers/SetAvatarController.php:62
-#: modules/help/templates/index.phtml:30
+#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:29
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:51
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:60
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
 msgstr "Аватари"
 
-#: modules/help/src/Application/Controllers/AvatarListController.php:40
-#: modules/help/src/Application/Controllers/SetAvatarController.php:51
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:43
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:38
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:41
 msgid "Wrong data"
 msgstr "Неправильні дані"
 
-#: modules/help/src/Application/Controllers/AvatarListController.php:42
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:45
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:40
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:43
 msgid "The directory does not exist"
 msgstr "Каталог не існує"
 
-#: modules/help/src/Application/Controllers/AvatarListController.php:44
-#: modules/help/src/Application/Controllers/MySmiliesController.php:47
-#: modules/help/src/Application/Controllers/SetAvatarController.php:42
-#: modules/help/src/Application/Controllers/SetAvatarController.php:55
-#: modules/help/src/Application/Controllers/SetAvatarController.php:87
-#: modules/help/src/Application/Controllers/SetMySmiliesController.php:42
-#: modules/help/src/Application/Controllers/UserSmiliesController.php:47
-#: modules/help/templates/avatar_list.phtml:65
-#: modules/help/templates/avatars.phtml:48
-#: modules/help/templates/forum_rules.phtml:60
-#: modules/help/templates/index.phtml:34
-#: modules/help/templates/my_smiles_list.phtml:81
-#: modules/help/templates/smiles.phtml:48
-#: modules/help/templates/smiles_list.phtml:88
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:42
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:39
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:55
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:89
+#: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:44
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:45
 msgid "Back"
 msgstr "Повернутися"
 
-#: modules/help/src/Application/Controllers/ForumRulesController.php:31
-#: modules/help/templates/index.phtml:29
+#: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:27
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:52
 msgid "Forum rules"
 msgstr "Правила форуму"
 
-#: modules/help/src/Application/Controllers/MySmiliesController.php:43
-#: modules/help/src/Application/Controllers/SetAvatarController.php:38
-#: modules/help/src/Application/Controllers/SetMySmiliesController.php:38
-msgid "Access denied"
-msgstr "Доступ заборонено"
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:53
+#: modules/johncms/help/templates/public/forum-rules.twig:9
+msgid "What may and may not be posted on the forum"
+msgstr ""
 
-#: modules/help/src/Application/Controllers/MySmiliesController.php:45
-#: modules/help/src/Application/Controllers/SetAvatarController.php:40
-#: modules/help/src/Application/Controllers/SetMySmiliesController.php:40
-msgid "You are not logged in"
-msgstr "Ви не авторизовані"
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:61
+msgid "Ready-made pictures for the photo of your profile"
+msgstr ""
 
-#: modules/help/src/Application/Controllers/MySmiliesController.php:51
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:52
-#: modules/help/templates/smiles_list.phtml:45
-msgid "My smilies"
-msgstr "Мої смайли"
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:62
+#: modules/johncms/help/templates/public/avatar-list.twig:17
+#: modules/johncms/help/templates/public/catalog.twig:20
+#, php-format
+msgid "%s avatar"
+msgid_plural "%s avatars"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
 
-#: modules/help/src/Application/Controllers/SetAvatarController.php:53
-msgid "File does not exist"
-msgstr "Файл не існує"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:59
-msgid "Set to Profile"
-msgstr "Встановити до профілю"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:76
-msgid "Avatar has been successfully applied"
-msgstr "Аватар успішно встановлений"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:78
-msgid "Continue"
-msgstr "Продовжити"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:85
-msgid "An error occurred"
-msgstr "Виникла помилка"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:94
-msgid "Are you sure you want to set yourself this avatar?"
-msgstr "Ви дійсно хочете встановити собі цей аватар?"
-
-#: modules/help/src/Application/Controllers/SetAvatarController.php:97
-msgid "Save"
-msgstr "Зберегти"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:92
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:85
-msgid "Animals"
-msgstr "Тварини"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:93
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:86
-msgid "Brawl, Weapons"
-msgstr "Бійки, Зброя"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:94
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:87
-msgid "Emotions"
-msgstr "Емоції"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:95
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:88
-msgid "Flowers"
-msgstr "Квіти"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:96
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:89
-msgid "Food, Alcohol"
-msgstr "Їжа, Алкоголь"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:97
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:90
-msgid "Gestures"
-msgstr "Жести"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:98
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:91
-msgid "Holidays"
-msgstr "Свята"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:99
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:92
-msgid "Love"
-msgstr "Кохання"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:100
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:93
-msgid "Miscellaneous"
-msgstr "Різне"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:101
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:94
-msgid "Music, Dancing"
-msgstr "Музика, Танці"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:102
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:95
-msgid "Sports"
-msgstr "Спорт"
-
-#: modules/help/src/Application/Controllers/SmiliesCatalogController.php:103
-#: modules/help/src/Application/UseCases/GetUserSmiliesUseCase.php:96
-msgid "Technology"
-msgstr "Технології"
-
-#: modules/help/templates/avatar_list.phtml:33
-#: modules/help/templates/avatars.phtml:34
-#: modules/help/templates/my_smiles_list.phtml:33
-#: modules/help/templates/smiles.phtml:34
-#: modules/help/templates/smiles_list.phtml:33
-msgid "The list is empty"
-msgstr "Список порожній"
-
-#: modules/help/templates/avatar_list.phtml:61
-#: modules/help/templates/my_smiles_list.phtml:77
-#: modules/help/templates/smiles_list.phtml:84
-msgid "Total:"
-msgstr "Всього:"
-
-#: modules/help/templates/confirm.phtml:40
-msgid "Cancel"
-msgstr "Скасувати"
-
-#: modules/help/templates/forum_rules.phtml:27
-msgid "FORBIDDEN"
-msgstr "ЗАБОРОНЕНО"
-
-#: modules/help/templates/forum_rules.phtml:29
-msgid "Advertising messages"
-msgstr "Рекламні повідомлення"
-
-#: modules/help/templates/forum_rules.phtml:30
-msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr "Повідомлення, що містять пряму пропаганду расової, національної та релігійної ворожнечі"
-
-#: modules/help/templates/forum_rules.phtml:31
-msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr "Будь-які образливі, непристойні, вульгарні, наклепницькі, ненависні, загрозливі і сексуально-орієнтовані повідомлення або будь-який інший матеріал, який може порушити будь-які відповідні закони"
-
-#: modules/help/templates/forum_rules.phtml:32
-msgid "The messages obviously offending someone, espcially forum users"
-msgstr "Повідомлення, явно ображаючі когось, особливо користувачів форуму"
-
-#: modules/help/templates/forum_rules.phtml:33
-msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr "Навмисно спотворювати написання ників інших користувачів з метою додання повідомленню образливого відтінку"
-
-#: modules/help/templates/forum_rules.phtml:34
-msgid "Publishing deleted by moderator messages repeatedly"
-msgstr "Повторна публікація видалених модератором повідомлень"
-
-#: modules/help/templates/forum_rules.phtml:35
-msgid "Post messages not related to the topic"
-msgstr "Відправляти повідомлення, які не відносяться до теми"
-
-#: modules/help/templates/forum_rules.phtml:36
-msgid "Continuing topics that have been closed by moderator"
-msgstr "Продовження тем, які були закриті модератором"
-
-#: modules/help/templates/forum_rules.phtml:39
-msgid "ABSOLUTELY FORBIDDEN"
-msgstr "КАТЕГОРИЧНО ЗАБОРОНЕНО"
-
-#: modules/help/templates/forum_rules.phtml:41
-msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr "Писати в публічних темах невдоволення неадекватними діями інших користувачів і обговорювати роботу модераторів. Використовуйте особисті повідомлення для цього"
-
-#: modules/help/templates/forum_rules.phtml:42
-msgid "Register the nicknames having offensive tone for other users"
-msgstr "Реєстрація ніків, які мають образливий тон для інших користувачів"
-
-#: modules/help/templates/forum_rules.phtml:45
-msgid "UNACCEPTABLE"
-msgstr "НЕПРИПУСТИМО"
-
-#: modules/help/templates/forum_rules.phtml:47
-msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr "Цитувати повні повідомлення попереднього користувача та цитувати повідомлення, які вже містять інші цитати"
-
-#: modules/help/templates/forum_rules.phtml:48
-msgid "Post messages only contains external link"
-msgstr "Публікувати повідомлення, які містять лише зовнішнє посилання"
-
-#: modules/help/templates/forum_rules.phtml:49
-msgid "Post messages written in translite"
-msgstr "Відправляти повідомлення, написані транслітом"
-
-#: modules/help/templates/forum_rules.phtml:50
-msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr "Публікація безглуздих повідомлень, які складаються лише зі смайлів або повідомлень типу \"Ок\", \"Що?\", \"Хто тут?\", і т. д."
-
-#: modules/help/templates/forum_rules.phtml:55
-msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr "Повідомлення, опубліковані незважаючи на попередження вище будуть змінені або видалені."
-
-#: modules/help/templates/forum_rules.phtml:56
-msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr "Це правило поширюється на всіх учасників та модераторів, повторні дії призведуть до отримання бану або навіть втрати аккаунту."
-
-#: modules/help/templates/index.phtml:31
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:68
 msgid "Smilies"
 msgstr "Смайли"
 
-#: modules/help/templates/my_smiles_list.phtml:36
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:69
+msgid "Smilies for messages and your own set of favourites"
+msgstr ""
+
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:70
+#: modules/johncms/help/templates/public/catalog.twig:22
+#: modules/johncms/help/templates/public/smilies-list.twig:20
+#, php-format
+msgid "%s smiley"
+msgid_plural "%s smilies"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
+#: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:40
+msgid "Access denied"
+msgstr "Доступ заборонено"
+
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:43
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
+#: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
+msgid "You are not logged in"
+msgstr "Ви не авторизовані"
+
+#: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
+#: modules/johncms/help/templates/public/catalog.twig:38
+#: modules/johncms/help/templates/public/smilies-list.twig:39
+msgid "My smilies"
+msgstr "Мої смайли"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:53
+msgid "File does not exist"
+msgstr "Файл не існує"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
+#: modules/johncms/help/templates/public/avatar-list.twig:35
+#: modules/johncms/help/templates/public/avatar-list.twig:36
+msgid "Set to Profile"
+msgstr "Встановити до профілю"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
+msgid "Avatar has been successfully applied"
+msgstr "Аватар успішно встановлений"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
+msgid "Continue"
+msgstr "Продовжити"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:87
+msgid "An error occurred"
+msgstr "Виникла помилка"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
+msgid "Are you sure you want to set yourself this avatar?"
+msgstr "Ви дійсно хочете встановити собі цей аватар?"
+
+#: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
+msgid "Save"
+msgstr "Зберегти"
+
+#: modules/johncms/help/templates/public/avatar-list.twig:26
+#: modules/johncms/help/templates/public/catalog.twig:54
+#: modules/johncms/help/templates/public/smilies-list.twig:29
+msgid "The list is empty"
+msgstr "Список порожній"
+
+#: modules/johncms/help/templates/public/avatar-list.twig:29
+msgid "Choose an avatar to put it on your profile"
+msgstr ""
+
+#: modules/johncms/help/templates/public/catalog.twig:18
+msgid "%s set"
+msgid_plural "%s sets"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: modules/johncms/help/templates/public/components/list-footer.twig:11
+msgid "Total:"
+msgstr "Всього:"
+
+#: modules/johncms/help/templates/public/confirm.twig:25
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:17
+msgid "FORBIDDEN"
+msgstr "ЗАБОРОНЕНО"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:19
+msgid "Advertising messages"
+msgstr "Рекламні повідомлення"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:20
+msgid "The messages containing direct propagation of racial, national and religious animosity"
+msgstr "Повідомлення, що містять пряму пропаганду расової, національної та релігійної ворожнечі"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:21
+msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
+msgstr "Будь-які образливі, непристойні, вульгарні, наклепницькі, ненависні, загрозливі і сексуально-орієнтовані повідомлення або будь-який інший матеріал, який може порушити будь-які відповідні закони"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:22
+msgid "The messages obviously offending someone, espcially forum users"
+msgstr "Повідомлення, явно ображаючі когось, особливо користувачів форуму"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:23
+msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
+msgstr "Навмисно спотворювати написання ників інших користувачів з метою додання повідомленню образливого відтінку"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:24
+msgid "Publishing deleted by moderator messages repeatedly"
+msgstr "Повторна публікація видалених модератором повідомлень"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:25
+msgid "Post messages not related to the topic"
+msgstr "Відправляти повідомлення, які не відносяться до теми"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:26
+msgid "Continuing topics that have been closed by moderator"
+msgstr "Продовження тем, які були закриті модератором"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:32
+msgid "ABSOLUTELY FORBIDDEN"
+msgstr "КАТЕГОРИЧНО ЗАБОРОНЕНО"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:34
+msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
+msgstr "Писати в публічних темах невдоволення неадекватними діями інших користувачів і обговорювати роботу модераторів. Використовуйте особисті повідомлення для цього"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:35
+msgid "Register the nicknames having offensive tone for other users"
+msgstr "Реєстрація ніків, які мають образливий тон для інших користувачів"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:41
+msgid "UNACCEPTABLE"
+msgstr "НЕПРИПУСТИМО"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:43
+msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
+msgstr "Цитувати повні повідомлення попереднього користувача та цитувати повідомлення, які вже містять інші цитати"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:44
+msgid "Post messages only contains external link"
+msgstr "Публікувати повідомлення, які містять лише зовнішнє посилання"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:45
+msgid "Post messages written in translite"
+msgstr "Відправляти повідомлення, написані транслітом"
+
+#: modules/johncms/help/templates/public/forum-rules.twig:46
+msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
+msgstr "Публікація безглуздих повідомлень, які складаються лише зі смайлів або повідомлень типу \"Ок\", \"Що?\", \"Хто тут?\", і т. д."
+
+#: modules/johncms/help/templates/public/forum-rules.twig:73
+msgid "Message posted despite the above warnings will be changed or deleted."
+msgstr "Повідомлення, опубліковані незважаючи на попередження вище будуть змінені або видалені."
+
+#: modules/johncms/help/templates/public/forum-rules.twig:74
+msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
+msgstr "Це правило поширюється на всіх учасників та модераторів, повторні дії призведуть до отримання бану або навіть втрати аккаунту."
+
+#: modules/johncms/help/templates/public/index.twig:11
+msgid "The rules of the site and the pictures for your profile and messages"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:14
+msgid "The smilies you keep at hand in the editor"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:22
+msgid "Your set is empty"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:23
+msgid "Pick smilies in the catalogue to keep them here"
+msgstr ""
+
+#: modules/johncms/help/templates/public/my-smilies-list.twig:27
+#: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
 msgstr "Додати смайли"
 
-#: modules/help/templates/my_smiles_list.phtml:55
-#: modules/help/templates/smiles_list.phtml:62
-msgid "or"
-msgstr "або"
+#: modules/johncms/help/templates/public/my-smilies-list.twig:34
+msgid "Tick the smilies to take them out of your set"
+msgstr ""
 
-#: modules/help/templates/my_smiles_list.phtml:64
-msgid "Delete"
-msgstr "Видалити"
+#: modules/johncms/help/templates/public/my-smilies-list.twig:60
+msgid "Remove from my smilies"
+msgstr ""
 
-#: modules/help/templates/smiles_list.phtml:71
-msgid "Add"
-msgstr "Додати"
+#: modules/johncms/help/templates/public/smilies-list.twig:37
+msgid "Tick the smilies to add them to your set"
+msgstr ""
+
+#: modules/johncms/help/templates/public/smilies-list.twig:57
+msgid "In your set"
+msgstr ""
+
+#: modules/johncms/help/templates/public/smilies-list.twig:66
+msgid "Add to my smilies"
+msgstr ""
 

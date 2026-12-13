@@ -7,11 +7,10 @@
     array (
       'Notifications are cleared!' => 'Pranešimai išvalytas!',
       'Notifications' => 'Pranešimai',
-      'Settings' => 'Nustatymai',
       'Settings saved!' => 'Nustatymai išsaugoti!',
-      'All notifications have already been read' => 'Visi pranešimai perskaityti',
-      'Total' => 'Viso',
       'Clear notifications' => 'Aišku pranešimų',
+      'Clear all' => 'Išvalyti viską',
+      'Settings' => 'Nustatymai',
       'Display the number of unread messages in the forum' => 'Rodyti neskaitytų žinučių skaičių forume',
       'Save' => 'Išsaugoti',
       'Cancel' => 'Atšaukti',

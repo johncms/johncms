@@ -6,9 +6,9 @@
     '' => 
     array (
       'Community' => 'Comunitate',
-      'For registered users only' => 'Doar pentru utilizatori inregistrati',
       'Administration' => 'Administratie',
       'Birthdays' => 'Aniversari',
+      'Users' => 'Utilizatori',
       'User Search' => 'Cauta utilizatori',
       'List of users' => 'Lista de utilizatori',
       'Nickname' => 'Porecla',
@@ -18,15 +18,11 @@
       'Most commentators' => 'Cei mai multi comentatori',
       'Best Karma' => 'Cea mai buna Karma',
       'Most active in Forum' => 'Cei mai activi in Forum',
-      'List is empty' => 'Lista este goală',
-      'Total' => 'Toatal',
       'Back' => 'Inapoi',
-      'Look for the User' => 'Cauta utilizatorul',
       'Search' => 'Cauta',
       'The search is performed by Nickname and are case-insensitive.' => 'Cautarea se face dupa Nickname.Ai grija la majuscule.',
-      'Users' => 'Utilizatori',
-      'Top Activity' => 'Activitati de top',
-      'Username' => 'Nume',
+      'Total' => 'Toatal',
+      'List is empty' => 'Lista este goală',
       'post' => 
       array (
         0 => 'postare',
@@ -45,7 +41,7 @@
         1 => 'puncte',
         2 => 'puncte',
       ),
-      'Delete' => 'Șterge',
+      'Top Activity' => 'Activitati de top',
     ),
   ),
 );

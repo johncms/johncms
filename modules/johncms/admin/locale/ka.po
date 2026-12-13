@@ -5,1618 +5,3860 @@ msgstr ""
 "X-Crowdin-Project: johncms\n"
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: ka\n"
-"X-Crowdin-File: /[johncms.johncms] 9.x/modules/admin/locale/admin.pot\n"
-"X-Crowdin-File-ID: 474\n"
+"X-Crowdin-File: /10.x/modules/johncms/admin/locale/admin.pot\n"
+"X-Crowdin-File-ID: 535\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Georgian\n"
 "Language: ka_GE\n"
-"PO-Revision-Date: 2026-07-12 12:34\n"
-
-#: system/src/Http/Controller/AdminControllerContext.php:50
-#: modules/admin/src/Application/Controllers/DashboardController.php:27
-#: modules/admin/src/Application/Controllers/Ip/IpWhoisController.php:37
-#: modules/admin/templates/smilies.phtml:8
-msgid "Admin Panel"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/DashboardController.php:28
-msgid "Dashboard"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Forum/ForumSettingsController.php:38
-#: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:108
-#: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:226
-#: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:248
-#: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:267
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:90
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:113
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:149
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:44
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:81
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:90
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:131
-#: modules/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:38
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:51
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:80
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:89
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:123
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:175
-#: modules/admin/src/Application/Controllers/Settings/ModulesAccessController.php:38
-#: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:40
-#: modules/admin/src/Application/Controllers/System/EmoticonsController.php:37
-#: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:45
-#: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:51
-#: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:65
-#: modules/admin/src/Application/Controllers/Users/AmnestyController.php:36
-#: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:64
-#: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:95
-#: modules/admin/src/Application/Controllers/Users/KarmaController.php:40
-#: modules/admin/src/Application/Controllers/Users/UserCleanupController.php:38
-msgid "Wrong data"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Forum/ForumSettingsController.php:57
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:61
-#: modules/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:47
-#: modules/admin/src/Application/Controllers/Settings/ModulesAccessController.php:47
-#: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:49
-#: modules/admin/src/Application/Controllers/Users/KarmaController.php:56
-msgid "Settings are saved successfully"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:119
-#: modules/admin/templates/ads_add.phtml:38
-#: modules/admin/templates/ads_add.phtml:39
-#: modules/admin/templates/counters_add_confirm.phtml:25
-#: modules/admin/templates/counters_view.phtml:23
-#: modules/admin/templates/forum/add.phtml:26
-#: modules/admin/templates/forum/add.phtml:27
-#: modules/admin/templates/forum/edit.phtml:25
-#: modules/admin/templates/forum/edit.phtml:26
-#: modules/admin/templates/settings.phtml:72
-msgid "Title"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Forum/ForumStructureController.php:256
-#: modules/admin/src/Application/Middlewares/AdminAccessMiddleware.php:54
-#: modules/admin/src/Application/Middlewares/SuperAdminAccessMiddleware.php:53
-#: modules/admin/templates/access.phtml:40
-#: modules/admin/templates/access.phtml:58
-#: modules/admin/templates/access.phtml:76
-#: modules/admin/templates/access.phtml:99
-#: modules/admin/templates/access.phtml:136
-msgid "Access denied"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:54
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:76
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:137
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:173
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:203
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:230
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:250
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:298
-#: modules/admin/templates/sidebar-admin-menu.phtml:277
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:309
-msgid "Ban by IP"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:75
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:229
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:249
-#: modules/admin/templates/ipban_add_confirm.phtml:46
-msgid "Add Ban"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:119
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:154
-#: modules/admin/src/Application/Services/IpRangeParser.php:32
-#: modules/admin/src/Application/Services/IpRangeParser.php:79
-#: modules/admin/src/Application/UseCases/PrepareIpBanUseCase.php:25
-msgid "Invalid IP"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:136
-#: modules/admin/templates/ip_whois.phtml:54
-#: modules/admin/templates/ipban.phtml:60
-#: modules/admin/templates/ipban_search.phtml:26
-#: modules/admin/templates/search_ip.phtml:29
-#: modules/admin/templates/sidebar-admin-menu.phtml:57
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:57
-msgid "Search"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:159
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:169
-msgid "This address not in the database"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:172
-msgid "Ban details"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:183
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:268
-msgid "Not specified"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:208
-msgid "Are you sure you wan to unban all IP?"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:210
-msgid "Perform"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:239
-msgid "Address you entered conflicts with other who in the database"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:255
-msgid "Ban range address"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:256
-msgid "Ban on the subnet mask"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:257
-msgid "Ban IP address"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpBanController.php:267
-#: modules/admin/templates/ads_index.phtml:49
-#: modules/admin/templates/counters_form.phtml:43
-msgid "Default"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpSearchController.php:56
-#: modules/admin/templates/search_ip.phtml:25
-#: modules/admin/templates/search_ip.phtml:27
-msgid "Search IP"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpSearchController.php:81
-msgid "Actual IP"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Ip/IpSearchController.php:86
-msgid "IP history"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:56
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:113
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:128
-#: modules/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:44
-#: modules/admin/src/Application/Controllers/Settings/ModulesAccessController.php:44
-#: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:46
-#: modules/admin/src/Application/Controllers/Users/KarmaController.php:53
-msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:60
-msgid "Descriptions have been updated successfully"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:67
-#: modules/admin/templates/languages/index.phtml:40
-msgid "Managing languages"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:68
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:158
-msgid "Languages"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:97
-msgid "The language was successfully installed"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:102
-msgid "The language was successfully updated"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Languages/LanguagesController.php:111
-msgid "The language was successfully deleted"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:54
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:135
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:158
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:303
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:335
-#: modules/admin/templates/sidebar-admin-menu.phtml:175
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:183
-msgid "Advertisement"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:103
-msgid "Link successfully changed"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:103
-msgid "Link successfully added"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:134
-#: modules/admin/templates/ads_confirm.phtml:21
-#: modules/admin/templates/ads_index.phtml:55
-#: modules/admin/templates/counters.phtml:38
-#: modules/admin/templates/counters_confirm.phtml:23
-#: modules/admin/templates/counters_view.phtml:53
-#: modules/admin/templates/forum/del_confirm.phtml:20
-#: modules/admin/templates/forum/del_confirm_move_topics.phtml:49
-#: modules/admin/templates/forum/structure.phtml:35
-#: modules/admin/templates/languages/manage.phtml:51
-#: modules/admin/templates/reg_list.phtml:38
-#: modules/admin/templates/user_clean_confirm.phtml:31
-#: modules/admin/templates/usr_del.phtml:42
-msgid "Delete"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:140
-msgid "Are you sure want to delete link?"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:163
-msgid "Are you sure you want to delete all inactive links?"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:196
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:101
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:135
-msgid "The required fields are not filled"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:202
-msgid "Invalid characters"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:205
-msgid "Color is specified incorrectly"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:302
-msgid "Edit link"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:302
-#: modules/admin/templates/ads_index.phtml:73
-msgid "Add link"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:321
-#: modules/admin/templates/ads_add.phtml:71
-msgid "Before the menu"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:322
-#: modules/admin/templates/ads_add.phtml:71
-msgid "After the menu"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:323
-#: modules/admin/templates/ads_add.phtml:71
-msgid "At the top of the page"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AdsController.php:324
-#: modules/admin/templates/ads_add.phtml:71
-msgid "At the bottom of the page"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:74
-msgid "Antiflood Settings"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:37
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:55
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:104
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:179
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:201
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:229
-#: modules/admin/templates/sidebar-admin-menu.phtml:184
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:208
-msgid "Counters"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:54
-#: modules/admin/templates/counters_form.phtml:78
-msgid "Viewing"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:178
-msgid "Delete:"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:184
-#: modules/admin/templates/forum/del_confirm.phtml:15
-msgid "Do you really want to delete?"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:221
-msgid "On all pages showing option 1"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:222
-msgid "On all pages showing option 2"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/CountersController.php:223
-msgid "On the main showing option 1, on the other pages option 2"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/ModulesAccessController.php:77
-#: modules/admin/templates/sidebar-admin-menu.phtml:151
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:151
-msgid "Permissions"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
-#: modules/admin/templates/sidebar-admin-menu.phtml:215
-#: modules/admin/templates/smilies.phtml:8
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:239
-msgid "System Settings"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/EmoticonsController.php:43
-msgid "Error updating cache"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/EmoticonsController.php:46
-msgid "Smilie cache updated successfully"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/EmoticonsController.php:62
-msgid "Smilies"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:32
-#: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:46
-#: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:78
-#: modules/admin/templates/sidebar-admin-menu.phtml:269
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:301
-msgid "Anti-Spyware"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:45
-#: modules/admin/templates/antispy.phtml:16
-msgid "Snapshot scan"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:54
-msgid "Snapshot is not created"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:56
-#: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:77
-#: modules/admin/templates/antispy.phtml:22
-#: modules/admin/templates/antispy_create_confirm.phtml:24
-msgid "Create snapshot"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:64
-msgid "Excellent!<br>All files are consistent with previously made image."
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/FileIntegrityController.php:92
-msgid "Snapshot successfully created"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:57
-msgid "The task has been queued and will start within a minute"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:61
-msgid "The task has been completed"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:62
-msgid "The task has failed"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:67
-msgid "The task is already running"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/MaintenanceTasksController.php:85
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:271
-msgid "Maintenance"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/System/SystemCheckController.php:26
-#: modules/admin/src/Application/Controllers/System/SystemCheckController.php:27
-#: modules/admin/src/Application/Controllers/System/SystemCheckController.php:31
-#: modules/admin/templates/sidebar-admin-menu.phtml:239
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:263
-msgid "System check"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/AmnestyController.php:43
-msgid "Amnesty has been successful"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/AmnestyController.php:44
-msgid "All the users with active bans were unbanned (Except for bans &quot;till cancel&quot;)"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/AmnestyController.php:60
-#: modules/admin/src/Application/UseCases/ApplyAmnestyUseCase.php:28
-#: modules/admin/templates/ban_panel.phtml:41
-msgid "Amnesty"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/AmnestyController.php:61
-#: modules/admin/src/Application/Controllers/Users/BanListController.php:47
-#: modules/admin/templates/sidebar-admin-menu.phtml:94
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:94
-msgid "Ban Panel"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/BanListController.php:66
-msgid "Term"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/BanListController.php:67
-msgid "Violations"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:33
-#: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:60
-msgid "Delete user"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:84
-#: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:107
-msgid "User deleted"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:93
-msgid "User does not exists"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/DeleteUserController.php:94
-msgid "You cannot delete higher administration"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/KarmaController.php:62
-#: modules/admin/src/Application/Controllers/Users/KarmaController.php:102
-#: modules/admin/templates/sidebar-admin-menu.phtml:120
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:120
-msgid "Karma"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/KarmaController.php:74
-msgid "You really want to clear the Karma?"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/KarmaController.php:84
-msgid "Karma is cleared"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:52
-msgid "Registration confirmation"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:87
-#: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:97
-msgid "Registration is confirmed"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:117
-msgid "All unconfirmed registrations were removed"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/RegistrationModerationController.php:129
-msgid "All unconfirmed registrations with selected IP were deleted"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/StaffListController.php:27
-#: modules/admin/templates/sidebar-admin-menu.phtml:85
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:85
-msgid "Administration"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/UserCleanupController.php:42
-msgid "Inactive profiles deleted"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/UserCleanupController.php:58
-#: modules/admin/templates/sidebar-admin-menu.phtml:104
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:104
-msgid "Database cleanup"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/UserListController.php:48
-msgid "List of Users"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/UserListController.php:69
-msgid "Nickname"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/UsersController.php:32
-#: modules/admin/src/Application/Controllers/Users/UsersController.php:33
-#: modules/admin/templates/users/captcha.phtml:4
-#: modules/admin/templates/users/captcha.phtml:5
-#: modules/admin/templates/users/login.phtml:4
-#: modules/admin/templates/users/login.phtml:5
-#: modules/admin/templates/users/login.phtml:45
-msgid "Login"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/UsersController.php:48
-msgid "You have not entered login"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/UsersController.php:52
-msgid "You have not entered password"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/UsersController.php:70
-msgid "The security code is not correct"
-msgstr ""
-
-#: modules/admin/src/Application/Controllers/Users/UsersController.php:114
-#: modules/admin/src/Application/Controllers/Users/UsersController.php:118
-msgid "Authorization failed"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:60
-#: modules/admin/src/Application/Services/AdRowMapper.php:75
-msgid "hits"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:92
-msgid "Color:"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:95
-#: modules/admin/templates/ads_add.phtml:87
-msgid "Bold"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:98
-#: modules/admin/templates/ads_add.phtml:91
-msgid "Italic"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:101
-#: modules/admin/templates/ads_add.phtml:95
-msgid "Underline"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:112
-#: modules/admin/templates/ads_add.phtml:78
-msgid "All pages"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:112
-#: modules/admin/templates/ads_add.phtml:78
-msgid "Only on Homepage"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:112
-#: modules/admin/templates/ads_add.phtml:78
-msgid "On all, except Homepage"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:120
-#: modules/admin/templates/ads_add.phtml:60
-msgid "Everyone"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:120
-#: modules/admin/templates/ads_add.phtml:64
-msgid "Guests"
-msgstr ""
-
-#: modules/admin/src/Application/Services/AdRowMapper.php:120
-#: modules/admin/templates/ads_add.phtml:68
-#: modules/admin/templates/sidebar-admin-menu.phtml:37
-#: modules/admin/templates/sidebar-admin-menu.phtml:76
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:37
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:76
-msgid "Users"
-msgstr ""
-
-#: modules/admin/src/Application/Services/BanListRowMapper.php:40
-msgid "Violations history"
-msgstr ""
-
-#: modules/admin/src/Application/Services/IpRangeParser.php:48
-msgid "First IP is entered incorrectly"
-msgstr ""
-
-#: modules/admin/src/Application/Services/IpRangeParser.php:56
-msgid "Second IP is entered incorrectly"
-msgstr ""
-
-#: modules/admin/src/Application/UseCases/GetStaffListUseCase.php:28
-msgid "Supervisors"
-msgstr ""
-
-#: modules/admin/src/Application/UseCases/GetStaffListUseCase.php:29
-msgid "Administrators"
-msgstr ""
-
-#: modules/admin/src/Application/UseCases/GetStaffListUseCase.php:30
-msgid "Super Moderators"
-msgstr ""
-
-#: modules/admin/src/Application/UseCases/GetStaffListUseCase.php:31
-msgid "Moderators"
-msgstr ""
-
-#: modules/admin/src/Application/UseCases/PrepareIpBanUseCase.php:42
-msgid "Ban impossible. Your own IP address in the range"
-msgstr ""
-
-#: modules/admin/src/Domain/Enums/IpBanType.php:21
-#: modules/admin/templates/ads_index.phtml:48
-#: modules/admin/templates/ipban_add.phtml:35
-msgid "Redirect"
-msgstr ""
-
-#: modules/admin/src/Domain/Enums/IpBanType.php:22
-#: modules/admin/templates/access.phtml:124
-#: modules/admin/templates/ipban_add.phtml:31
-msgid "Registration"
-msgstr ""
-
-#: modules/admin/src/Domain/Enums/IpBanType.php:23
-#: modules/admin/templates/ipban_add.phtml:27
-msgid "Block"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:24
-#: modules/admin/templates/sidebar-admin-menu.phtml:159
-#: modules/admin/templates/usr_del.phtml:36
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:159
-msgid "Forum"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:28
-#: modules/admin/templates/access.phtml:50
-#: modules/admin/templates/access.phtml:68
-#: modules/admin/templates/access.phtml:91
-#: modules/admin/templates/access.phtml:114
-#: modules/admin/templates/access.phtml:128
-msgid "Access is allowed"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:32
-#: modules/admin/templates/access.phtml:54
-#: modules/admin/templates/access.phtml:72
-#: modules/admin/templates/access.phtml:95
-#: modules/admin/templates/access.phtml:118
-msgid "Only for authorized"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:36
-msgid "Read only"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:46
-msgid "Guestbook"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:64
-msgid "Library"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:81
-#: modules/admin/templates/access.phtml:104
-#: modules/admin/templates/usr_del.phtml:31
-msgid "Comments"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:87
-msgid "Downloads"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:110
-msgid "Community"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:132
-msgid "With moderation"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:142
-msgid "Administrators always have access to all closed modules and comments"
-msgstr ""
-
-#: modules/admin/templates/access.phtml:144
-#: modules/admin/templates/ads_add.phtml:98
-#: modules/admin/templates/amnesty.phtml:36
-#: modules/admin/templates/antiflood.phtml:62
-#: modules/admin/templates/counters_add_confirm.phtml:53
-#: modules/admin/templates/forum/edit.phtml:82
-#: modules/admin/templates/forum/settings.phtml:64
-#: modules/admin/templates/ipban_add.phtml:57
-#: modules/admin/templates/karma.phtml:50
-#: modules/admin/templates/languages/index.phtml:36
-#: modules/admin/templates/settings.phtml:112
-msgid "Save"
-msgstr ""
-
-#: modules/admin/templates/admin_list.phtml:23
-#: modules/admin/templates/ads_index.phtml:61
-#: modules/admin/templates/ban_panel.phtml:26
-#: modules/admin/templates/counters.phtml:20
-#: modules/admin/templates/forum/hidden_posts.phtml:95
-#: modules/admin/templates/forum/hidden_topics.phtml:91
-#: modules/admin/templates/forum/structure.phtml:14
-#: modules/admin/templates/ipban.phtml:33
-#: modules/admin/templates/reg_list.phtml:31
-msgid "The list is empty"
-msgstr ""
-
-#: modules/admin/templates/admin_list.phtml:37
-#: modules/admin/templates/ads_index.phtml:68
-#: modules/admin/templates/ban_panel.phtml:38
-#: modules/admin/templates/counters.phtml:45
-#: modules/admin/templates/ipban.phtml:50
-#: modules/admin/templates/reg_list.phtml:49
-#: modules/admin/templates/search_ip.phtml:60
-msgid "Total:"
-msgstr ""
-
-#: modules/admin/templates/admin_list.phtml:41
-#: modules/admin/templates/ads_index.phtml:77
-#: modules/admin/templates/antispy_scan_result.phtml:27
-#: modules/admin/templates/ban_panel.phtml:47
-#: modules/admin/templates/counters.phtml:50
-#: modules/admin/templates/counters_view.phtml:54
-#: modules/admin/templates/forum/hidden_posts.phtml:118
-#: modules/admin/templates/forum/hidden_topics.phtml:114
-#: modules/admin/templates/forum/index.phtml:31
-#: modules/admin/templates/forum/structure.phtml:43
-#: modules/admin/templates/ipban.phtml:66
-#: modules/admin/templates/ipban_detail.phtml:55
-#: modules/admin/templates/languages/manage.phtml:63
-#: modules/admin/templates/reg_list.phtml:57
-#: modules/admin/templates/search_ip.phtml:64
-msgid "Back"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:29
-#: modules/admin/templates/ads_add.phtml:30
-msgid "Link"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:34
-#: modules/admin/templates/ads_index.phtml:48
-msgid "Direct Link"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:35
-msgid "Click statistics won't be counted, If the direct link is turned on"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:40
-msgid "To change the name when updating pages, you must wtite names trought the symbol |"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:43
-#: modules/admin/templates/ads_add.phtml:44
-msgid "Color"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:45
-msgid "In the format FFFFFF, if you do not want to use link color, simply do not fill this field"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:48
-#: modules/admin/templates/ads_add.phtml:49
-msgid "Hits"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:50
-msgid "Number of hits for link existence which will be automatically removed from the page<br>0 - Unlimited"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:53
-#: modules/admin/templates/ads_add.phtml:54
-msgid "Days"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:55
-msgid "Number of days for link existence which will be automatically removed from the page<br>0 - Unlimited"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:57
-#: modules/admin/templates/ads_index.phtml:45
-#: modules/admin/templates/ads_index.phtml:56
-msgid "Show"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:70
-msgid "Place"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:77
-msgid "Layout"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:84
-msgid "Styling links"
-msgstr ""
-
-#: modules/admin/templates/ads_add.phtml:99
-#: modules/admin/templates/ads_confirm.phtml:23
-#: modules/admin/templates/amnesty.phtml:37
-#: modules/admin/templates/antiflood.phtml:63
-#: modules/admin/templates/antispy_create_confirm.phtml:25
-#: modules/admin/templates/counters_add_confirm.phtml:54
-#: modules/admin/templates/counters_confirm.phtml:25
-#: modules/admin/templates/counters_form.phtml:79
-#: modules/admin/templates/emoticons.phtml:27
-#: modules/admin/templates/forum/add.phtml:69
-#: modules/admin/templates/forum/del_confirm.phtml:22
-#: modules/admin/templates/forum/del_confirm_move.phtml:36
-#: modules/admin/templates/forum/del_confirm_move_topics.phtml:51
-#: modules/admin/templates/forum/edit.phtml:83
-#: modules/admin/templates/forum/hidden_posts.phtml:21
-#: modules/admin/templates/forum/hidden_topics.phtml:21
-#: modules/admin/templates/ipban_add.phtml:58
-#: modules/admin/templates/ipban_add_confirm.phtml:47
-#: modules/admin/templates/ipban_confirm.phtml:24
-#: modules/admin/templates/ipban_search.phtml:27
-#: modules/admin/templates/karma.phtml:51
-#: modules/admin/templates/karma_clean_confirm.phtml:25
-#: modules/admin/templates/user_clean_confirm.phtml:32
-#: modules/admin/templates/usr_del.phtml:43
+"PO-Revision-Date: 2026-12-13 13:40\n"
+
+#: modules/johncms/notifications/templates/admin/actions.twig:20
+#: themes/default/templates/admin/components/ui/form-footer.twig:19
+#: themes/default/templates/admin/pages/confirm-dialog.twig:44
+#: modules/johncms/admin/templates/ad-clear-dialog.twig:19
+#: modules/johncms/admin/templates/ad-delete-dialog.twig:28
+#: modules/johncms/admin/templates/bans/amnesty-dialog.twig:31
+#: modules/johncms/admin/templates/counter-delete-dialog.twig:20
+#: modules/johncms/admin/templates/karma/clear-dialog.twig:20
+#: modules/johncms/admin/templates/logout-dialog.twig:11
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:62
+#: modules/johncms/admin/templates/style-guide/examples/card.twig:15
+#: modules/johncms/admin/templates/style-guide/examples/dialog.twig:13
+#: modules/johncms/admin/templates/style-guide/examples/modal.twig:10
+#: modules/johncms/admin/templates/style-guide/examples/modal.twig:16
+#: modules/johncms/admin/templates/user/ban-dialog.twig:64
+#: modules/johncms/admin/templates/user/password.twig:33
+#: modules/johncms/admin/templates/users/cleanup-dialog.twig:24
+#: modules/johncms/admin/templates/users/delete-dialog.twig:54
 msgid "Cancel"
 msgstr ""
 
-#: modules/admin/templates/ads_index.phtml:36
-#: modules/admin/templates/counters.phtml:28
-msgid "On"
+#: modules/johncms/notifications/templates/admin/offcanvas.twig:17
+#: themes/default/templates/admin/components/ui/dialog.twig:25
+#: themes/default/templates/admin/components/ui/toasts.twig:8
+#: themes/default/templates/admin/pages/result-dialog.twig:15
+#: modules/johncms/admin/templates/users/cleanup-dialog.twig:24
+#: modules/johncms/contacts/templates/admin/message-offcanvas.twig:17
+msgid "Close"
 msgstr ""
 
-#: modules/admin/templates/ads_index.phtml:38
-#: modules/admin/templates/counters.phtml:30
-msgid "Off"
+#: system/src/Http/AdminAreaContext.php:33
+#: themes/default/templates/admin/layouts/default.twig:30
+#: themes/default/templates/admin/layouts/default.twig:34
+#: themes/default/templates/admin/layouts/guest.twig:21
+#: themes/default/templates/components/site-topbar.twig:53
+#: modules/johncms/admin/src/Application/Controllers/DashboardController.php:22
+#: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:22
+#: modules/johncms/admin/src/Application/Services/AdminPermissions.php:29
+#: modules/johncms/admin/templates/style-guide/examples/breadcrumbs.twig:5
+msgid "Admin Panel"
 msgstr ""
 
-#: modules/admin/templates/ads_index.phtml:43
-msgid "Start date"
+#: themes/default/templates/admin/components/pending-migrations.twig:12
+msgid "The system update is not complete"
 msgstr ""
 
-#: modules/admin/templates/ads_index.phtml:44
-msgid "Disposition"
-msgstr ""
-
-#: modules/admin/templates/ads_index.phtml:46
-msgid "Agreement"
-msgstr ""
-
-#: modules/admin/templates/ads_index.phtml:47
-msgid "Remains"
-msgstr ""
-
-#: modules/admin/templates/ads_index.phtml:48
-msgid "Link type"
-msgstr ""
-
-#: modules/admin/templates/ads_index.phtml:49
-msgid "Style settings"
-msgstr ""
-
-#: modules/admin/templates/ads_index.phtml:52
-#: modules/admin/templates/counters.phtml:35
-msgid "Up"
-msgstr ""
-
-#: modules/admin/templates/ads_index.phtml:53
-#: modules/admin/templates/counters.phtml:36
-msgid "Down"
-msgstr ""
-
-#: modules/admin/templates/ads_index.phtml:54
-#: modules/admin/templates/counters.phtml:37
-#: modules/admin/templates/counters_view.phtml:52
-#: modules/admin/templates/forum/structure.phtml:34
-msgid "Edit"
-msgstr ""
-
-#: modules/admin/templates/ads_index.phtml:56
-msgid "Hide"
-msgstr ""
-
-#: modules/admin/templates/ads_index.phtml:74
-msgid "Delete inactive links"
-msgstr ""
-
-#: modules/admin/templates/amnesty.phtml:24
-msgid "Unban all"
-msgstr ""
-
-#: modules/admin/templates/amnesty.phtml:28
-msgid "Clear Ban database"
-msgstr ""
-
-#: modules/admin/templates/amnesty.phtml:32
-msgid "&quot;Unban All&quot; - terminating all active bans<br>&quot;Clear Database&quot; - terminates all bans and clears an offenses history"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:22
-msgid "Operation mode"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:26
-#: modules/admin/templates/antiflood.phtml:45
-msgid "Day"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:30
-#: modules/admin/templates/antiflood.phtml:49
-msgid "Night"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:34
-msgid "Day / Night"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:35
-msgid "Automatic change from day to night mode, according to specified time set"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:39
-msgid "Adaptive"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:40
-msgid "If one of administration is online (on the site), the system work in &quot;day&quot; mode, if administration is offline, it switch to &quot;night&quot;"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:43
-msgid "Time limit"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:52
-msgid "Day mode"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:54
-msgid "Beginning of day"
-msgstr ""
-
-#: modules/admin/templates/antiflood.phtml:58
-msgid "End of day"
-msgstr ""
-
-#: modules/admin/templates/antispy.phtml:12
-msgid "Scan mode"
-msgstr ""
-
-#: modules/admin/templates/antispy.phtml:18
-msgid "Compare the list of files and checksums with pre-made way. Allows you to identify unknow files, and unauthorized changes."
-msgstr ""
-
-#: modules/admin/templates/antispy.phtml:24
-msgid "Takes a snapshot of all script files from the site calculates their checksums and stored in the database."
-msgstr ""
-
-#: modules/admin/templates/antispy_create_confirm.phtml:15
-msgid "WARNING!!!<br>Before continuing make sure that all the files have been identified in the scanning mode distribution reliable and contain no unauthorized modifications."
-msgstr ""
-
-#: modules/admin/templates/antispy_create_confirm.phtml:19
-msgid "This procedure creates a list of all script files to your site, calculates the checksums and writes to the database, for later comparison."
-msgstr ""
-
-#: modules/admin/templates/antispy_scan_result.phtml:14
-msgid "Snapshot Inconsistency<br>Warning! You need to pay attention to all files from the list. They have been added or modified since the image created."
-msgstr ""
-
-#: modules/admin/templates/antispy_scan_result.phtml:19
-msgid "List of files"
-msgstr ""
-
-#: modules/admin/templates/ban_panel.phtml:18
-#: modules/admin/templates/userlist.phtml:18
-msgid "Sort"
-msgstr ""
-
-#: modules/admin/templates/counters.phtml:47
-#: modules/admin/templates/forum/add.phtml:68
-#: modules/admin/templates/forum/structure.phtml:40
-#: modules/admin/templates/ipban.phtml:57
-msgid "Add"
-msgstr ""
-
-#: modules/admin/templates/counters_add_confirm.phtml:28
-#: modules/admin/templates/counters_form.phtml:29
-#: modules/admin/templates/counters_form.phtml:51
-#: modules/admin/templates/counters_view.phtml:34
-msgid "Option 1"
-msgstr ""
-
-#: modules/admin/templates/counters_add_confirm.phtml:31
-#: modules/admin/templates/counters_form.phtml:34
-#: modules/admin/templates/counters_form.phtml:55
-#: modules/admin/templates/counters_view.phtml:37
-msgid "Option 2"
-msgstr ""
-
-#: modules/admin/templates/counters_add_confirm.phtml:49
-msgid "If the counter are displayed correctly and without errors, click &quot;Save&quot;.<br>Otherwise, click back button and correct errors."
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:25
-#: modules/admin/templates/counters_form.phtml:26
-msgid "Name"
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:31
-msgid "Code for main page"
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:36
-msgid "Code for other pages"
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:39
-msgid "Display mode"
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:46
-msgid "On the main showing option 1, on the other pages option 2.<br>If &quot;option 2&quot; not filled, counter would only appear on the main page."
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:60
-#: modules/admin/templates/counters_view.phtml:28
-msgid "Enabled"
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:65
-#: modules/admin/templates/counters_view.phtml:43
-msgid "Load only after cookie consent"
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:68
-msgid "If enabled, the counter code runs only after the visitor accepts the cookie banner. Requires the cookie banner to be enabled."
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:72
-msgid "WARNING!"
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:73
-msgid "Make sure you have correctly entered the code. It must meet the standard of XML"
-msgstr ""
-
-#: modules/admin/templates/counters_form.phtml:74
-msgid "If you click &quot;View&quot; and XHTML errors occured, then click &quot;Back&quot; button in your browser, return to this form and correct the errors."
-msgstr ""
-
-#: modules/admin/templates/counters_view.phtml:26
-msgid "Status:"
-msgstr ""
-
-#: modules/admin/templates/counters_view.phtml:30
-msgid "Disabled"
-msgstr ""
-
-#: modules/admin/templates/counters_view.phtml:40
-msgid "Display mode:"
-msgstr ""
-
-#: modules/admin/templates/counters_view.phtml:44
-msgid "Yes"
-msgstr ""
-
-#: modules/admin/templates/counters_view.phtml:44
-msgid "No"
-msgstr ""
-
-#: modules/admin/templates/counters_view.phtml:50
-msgid "Disable"
-msgstr ""
-
-#: modules/admin/templates/counters_view.phtml:50
-msgid "Enable"
-msgstr ""
-
-#: modules/admin/templates/emoticons.phtml:21
-msgid "Rebuild the smilies cache after adding or removing smilies in the assets/emoticons directory"
-msgstr ""
-
-#: modules/admin/templates/emoticons.phtml:26
-msgid "Update cache"
-msgstr ""
-
-#: modules/admin/templates/forum/add.phtml:32
-#: modules/admin/templates/forum/edit.phtml:40
-#: modules/admin/templates/settings.phtml:80
-#: modules/admin/templates/system/system_check.phtml:9
-#: modules/admin/templates/system/system_check.phtml:17
-#: modules/admin/templates/system/system_check.phtml:29
-#: modules/admin/templates/system/system_check.phtml:37
-#: modules/admin/templates/system/system_check.phtml:49
-#: modules/admin/templates/system/system_check.phtml:57
-msgid "Description"
-msgstr ""
-
-#: modules/admin/templates/forum/hidden_posts.phtml:104
-#: modules/admin/templates/forum/hidden_topics.phtml:100
-#: modules/admin/templates/reg_list.phtml:52
-msgid "Delete all"
-msgstr ""
-
-#: modules/admin/templates/forum/hidden_posts.phtml:111
-#: modules/admin/templates/forum/hidden_topics.phtml:107
-#: modules/admin/templates/user_clean_confirm.phtml:25
-#: modules/admin/templates/userlist.phtml:36
-msgid "Total"
-msgstr ""
-
-#: modules/admin/templates/index.phtml:4
-msgid "Show admin menu"
-msgstr ""
-
-#: modules/admin/templates/index.phtml:12
-msgid "registered visitors today"
-msgstr ""
-
-#: modules/admin/templates/index.phtml:20
-msgid "users registered today"
-msgstr ""
-
-#: modules/admin/templates/index.phtml:28
-msgid "posts on the forum today"
-msgstr ""
-
-#: modules/admin/templates/ip_whois.phtml:50
-msgid "IP Address"
-msgstr ""
-
-#: modules/admin/templates/ip_whois.phtml:60
-#: modules/admin/templates/search_ip.phtml:49
-msgid "Search results"
-msgstr ""
-
-#: modules/admin/templates/ipban.phtml:26
-#: modules/admin/templates/ipban_add.phtml:20
-#: modules/admin/templates/ipban_add.phtml:21
-#: modules/admin/templates/ipban_search.phtml:19
-#: modules/admin/templates/ipban_search.phtml:20
-msgid "IP address"
-msgstr ""
-
-#: modules/admin/templates/ipban.phtml:27
-#: modules/admin/templates/ipban_add.phtml:45
-#: modules/admin/templates/ipban_add_confirm.phtml:32
-msgid "Reason"
-msgstr ""
-
-#: modules/admin/templates/ipban.phtml:61
-msgid "Unban all IP"
-msgstr ""
-
-#: modules/admin/templates/ipban_add.phtml:24
-#: modules/admin/templates/ipban_add_confirm.phtml:27
-msgid "Ban type"
-msgstr ""
-
-#: modules/admin/templates/ipban_add.phtml:39
-#: modules/admin/templates/ipban_add.phtml:40
-msgid "Redirect URL"
-msgstr ""
-
-#: modules/admin/templates/ipban_add.phtml:41
-msgid "If the ban on Redirect, then specify the URL"
-msgstr ""
-
-#: modules/admin/templates/ipban_add.phtml:50
-msgid "Example:"
-msgstr ""
-
-#: modules/admin/templates/ipban_add.phtml:51
-msgid "Ban one address"
-msgstr ""
-
-#: modules/admin/templates/ipban_add.phtml:52
-msgid "Ban range of address"
-msgstr ""
-
-#: modules/admin/templates/ipban_add.phtml:53
-msgid "Ban on a mask. There will banned from the entrie subnet, begining with address 0 and ending with 255"
-msgstr ""
-
-#: modules/admin/templates/ipban_add_confirm.phtml:24
-msgid "Ban mode"
-msgstr ""
-
-#: modules/admin/templates/ipban_add_confirm.phtml:30
-msgid "Redirect URL:"
-msgstr ""
-
-#: modules/admin/templates/ipban_add_confirm.phtml:42
-msgid "Please, check up correctness of the input data"
-msgstr ""
-
-#: modules/admin/templates/ipban_detail.phtml:26
-msgid "Ban type:"
-msgstr ""
-
-#: modules/admin/templates/ipban_detail.phtml:30
-msgid "Redirect to:"
-msgstr ""
-
-#: modules/admin/templates/ipban_detail.phtml:34
-msgid "Reason:"
-msgstr ""
-
-#: modules/admin/templates/ipban_detail.phtml:37
-msgid "Banned by:"
-msgstr ""
-
-#: modules/admin/templates/ipban_detail.phtml:40
-msgid "Date:"
-msgstr ""
-
-#: modules/admin/templates/ipban_detail.phtml:43
-msgid "Time:"
-msgstr ""
-
-#: modules/admin/templates/ipban_detail.phtml:48
-msgid "Delete Ban"
-msgstr ""
-
-#: modules/admin/templates/ipban_search.phtml:23
-msgid "Enter a single address, mask and range are not allowed"
-msgstr ""
-
-#: modules/admin/templates/karma.phtml:26
-msgid "Voices per day"
-msgstr ""
-
-#: modules/admin/templates/karma.phtml:30
-msgid "Restriction for vote"
-msgstr ""
-
-#: modules/admin/templates/karma.phtml:33
-msgid "Forum posts"
-msgstr ""
-
-#: modules/admin/templates/karma.phtml:37
-msgid "General Settings"
-msgstr ""
-
-#: modules/admin/templates/karma.phtml:41
-msgid "Switch module ON"
-msgstr ""
-
-#: modules/admin/templates/karma.phtml:46
-msgid "Forbid to vote for the administration"
-msgstr ""
-
-#: modules/admin/templates/karma.phtml:52
-msgid "Clear Karma"
-msgstr ""
-
-#: modules/admin/templates/karma_clean_confirm.phtml:23
-msgid "Clear"
-msgstr ""
-
-#: modules/admin/templates/languages/index.phtml:25
-msgid "Default language"
-msgstr ""
-
-#: modules/admin/templates/languages/index.phtml:37
-msgid "Update List"
-msgstr ""
-
-#: modules/admin/templates/languages/manage.phtml:36
-msgid "Version:"
-msgstr ""
-
-#: modules/admin/templates/languages/manage.phtml:38
-msgid "New version:"
-msgstr ""
-
-#: modules/admin/templates/languages/manage.phtml:41
-msgid "Installed"
-msgstr ""
-
-#: modules/admin/templates/languages/manage.phtml:43
-msgid "Not installed"
-msgstr ""
-
-#: modules/admin/templates/languages/manage.phtml:48
-msgid "The language files of this language are not writable! "
-msgstr ""
-
-#: modules/admin/templates/languages/manage.phtml:53
-msgid "Install"
-msgstr ""
-
-#: modules/admin/templates/languages/manage.phtml:56
-msgid "Update"
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:15
-msgid "Queued"
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:16
-msgid "Running"
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:17
-msgid "Completed"
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:18
-msgid "Failed"
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:35
-msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:44
-msgid "Background"
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:58
-msgid "Last run"
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:63
-msgid "Last output"
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:71
-msgid "Queue the task"
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:71
-msgid "Run"
-msgstr ""
-
-#: modules/admin/templates/maintenance_tasks.phtml:79
-msgid "There are no available tasks"
-msgstr ""
-
-#: modules/admin/templates/reg_list.phtml:37
-msgid "Approve"
-msgstr ""
-
-#: modules/admin/templates/reg_list.phtml:39
-msgid "Remove IP"
-msgstr ""
-
-#: modules/admin/templates/reg_list.phtml:51
-msgid "Confirm all"
-msgstr ""
-
-#: modules/admin/templates/search_ip.phtml:33
-msgid "Sample queries:"
-msgstr ""
-
-#: modules/admin/templates/search_ip.phtml:34
-msgid "Search for a single address"
-msgstr ""
-
-#: modules/admin/templates/search_ip.phtml:35
-msgid "Search a range address (forbidden to use mask symbol *)"
-msgstr ""
-
-#: modules/admin/templates/search_ip.phtml:36
-msgid "Search mask. Will be found all subnet addresses starting with 0 and ending with 255"
-msgstr ""
-
-#: modules/admin/templates/search_ip.phtml:47
-msgid "At your request, nothing found"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:27
-msgid "Common Settings"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:29
-msgid "Web site address without the slash at the end"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:33
-msgid "Site copyright"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:37
-msgid "Site Email"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:41
-msgid "Max. file size"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:46
-msgid "Gzip compression"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:51
-msgid "E-mail is required for registration"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:55
-msgid "Request a confirmation email to activate the user's account."
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:59
-msgid "Time shift"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:65
-msgid "System Time"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:70
-msgid "META tags"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:76
-msgid "Keywords"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:85
-msgid "Legal documents"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:86
-msgid "If the link is filled in, it will be displayed in the site footer."
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:88
-msgid "Privacy Policy"
-msgstr ""
-
-#: modules/admin/templates/settings.phtml:92
-msgid "Terms of Use"
-msgstr ""
+#: themes/default/templates/admin/components/pending-migrations.twig:15
+msgid "The files of the site expect one change the database has not been through yet."
+msgid_plural "The files of the site expect %d changes the database has not been through yet."
+msgstr[0] ""
+msgstr[1] ""
+
+#: themes/default/templates/admin/components/pending-migrations.twig:17
+msgid "Run the system update to synchronize declarations and complete module updates."
+msgstr ""
+
+#: themes/default/templates/admin/components/pending-migrations.twig:21
+msgid "Update the system"
+msgstr ""
+
+#: themes/default/templates/admin/components/settings-tabs.twig:8
+#: modules/johncms/admin/templates/reaction-settings.twig:38
+msgid "General"
+msgstr ""
+
+#: themes/default/templates/admin/components/settings-tabs.twig:9
+msgid "Mail"
+msgstr ""
 
-#: modules/admin/templates/settings.phtml:96
-msgid "Personal Data Processing Policy"
+#: themes/default/templates/admin/components/settings-tabs.twig:10
+#: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:61
+msgid "Images in the editor"
+msgstr ""
+
+#: themes/default/templates/admin/components/settings-tabs.twig:11
+#: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:62
+msgid "Captcha"
 msgstr ""
+
+#: themes/default/templates/admin/components/settings-tabs.twig:12
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:54
+msgid "Mentions"
+msgstr ""
 
-#: modules/admin/templates/settings.phtml:100
-msgid "Cookie Policy"
+#: themes/default/templates/admin/components/settings-tabs.twig:13
+#: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:57
+msgid "Reactions"
 msgstr ""
 
-#: modules/admin/templates/settings.phtml:105
-msgid "Themes"
+#: themes/default/templates/admin/components/settings-tabs.twig:14
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
+msgid "Sign-in services"
 msgstr ""
 
-#: modules/admin/templates/sidebar-admin-menu.phtml:66
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:66
-msgid "On registration"
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:34
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:39
+#: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:134
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:375
+#: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:64
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:221
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:320
+#: modules/johncms/admin/src/Application/Controllers/Users/UserCardController.php:36
+#: modules/johncms/admin/src/Application/Controllers/Users/UserCardController.php:37
+#: modules/johncms/admin/src/Application/Controllers/Users/UserCardController.php:46
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:180
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:197
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:207
+#: modules/johncms/admin/src/Application/Controllers/Users/UserListController.php:67
+#: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
+#: modules/johncms/admin/templates/style-guide/examples/breadcrumbs.twig:6
+#: modules/johncms/admin/templates/style-guide/examples/list-group.twig:6
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:3
+#: modules/johncms/admin/templates/style-guide/examples/tabs.twig:4
+msgid "Users"
 msgstr ""
 
-#: modules/admin/templates/sidebar-admin-menu.phtml:112
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:112
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
+#: themes/default/templates/admin/components/ui/filter-dropdown.twig:22
+#: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:42
+#: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:39
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:50
+#: modules/johncms/admin/templates/style-guide.twig:151
+#: modules/johncms/admin/templates/style-guide/examples/filter-chips.twig:3
+#: modules/johncms/admin/templates/style-guide/examples/input-group.twig:7
+#: modules/johncms/admin/templates/style-guide/examples/input-group.twig:8
+msgid "Search"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:38
+#: modules/johncms/admin/src/Application/Controllers/Ip/IpWhoisController.php:26
+#: modules/johncms/admin/templates/dashboard/security.twig:39
+#: modules/johncms/admin/templates/dashboard/security.twig:40
+msgid "IP Whois"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:40
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:168
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:276
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:365
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:373
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:384
+#: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:136
+#: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:139
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:62
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:114
+#: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:16
+#: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:12
+#: modules/johncms/admin/templates/style-guide/examples/list-group.twig:10
+#: modules/johncms/admin/templates/style-guide/examples/row-actions.twig:6
+#: modules/johncms/admin/templates/style-guide/examples/tabs.twig:8
+#: modules/johncms/admin/templates/user-roles.twig:23
+msgid "Roles"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:41
+#: modules/johncms/admin/src/Application/Controllers/Access/AuthLogController.php:64
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:66
+#: modules/johncms/admin/templates/dashboard/security.twig:14
+msgid "Sign-in log"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
+#: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:41
+#: modules/johncms/admin/src/Application/Controllers/Users/BanListController.php:66
+msgid "Ban Panel"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:43
+#: modules/johncms/admin/src/Application/Controllers/Content/CommentFeedController.php:38
+#: modules/johncms/admin/templates/settings.twig:151
+#: modules/johncms/admin/templates/user/view.twig:55
+#: modules/johncms/admin/templates/users-cleanup.twig:31
+#: modules/johncms/admin/templates/users/delete-dialog.twig:41
+msgid "Comments"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:44
+#: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:34
+#: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:60
+msgid "Database cleanup"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:45
 msgid "Antiflood"
 msgstr ""
 
-#: modules/admin/templates/sidebar-admin-menu.phtml:134
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:134
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:46
+#: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:72
+#: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:93
+#: modules/johncms/admin/templates/user/view.twig:61
+#: modules/johncms/admin/templates/users/results.twig:28
+msgid "Karma"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:50
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:46
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:47
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:120
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:228
 msgid "Modules"
 msgstr ""
 
-#: modules/admin/templates/sidebar-admin-menu.phtml:167
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:167
-msgid "News"
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:53
+#: modules/johncms/admin/templates/user/view.twig:53
+#: modules/johncms/admin/templates/users-cleanup.twig:29
+#: modules/johncms/admin/templates/users/delete-dialog.twig:47
+msgid "Forum"
 msgstr ""
 
-#: modules/admin/templates/sidebar-admin-menu.phtml:198
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:222
-msgid "System"
-msgstr ""
-
-#: modules/admin/templates/sidebar-admin-menu.phtml:223
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:247
-msgid "Update Smilies"
-msgstr ""
-
-#: modules/admin/templates/sidebar-admin-menu.phtml:231
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:255
-msgid "Language Settings"
-msgstr ""
-
-#: modules/admin/templates/sidebar-admin-menu.phtml:252
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:284
-msgid "Security"
-msgstr ""
-
-#: modules/admin/templates/system/system_check.phtml:3
-msgid "Required parameters"
-msgstr ""
-
-#: modules/admin/templates/system/system_check.phtml:7
-#: modules/admin/templates/system/system_check.phtml:27
-#: modules/admin/templates/system/system_check.phtml:47
-msgid "Check name"
-msgstr ""
-
-#: modules/admin/templates/system/system_check.phtml:8
-#: modules/admin/templates/system/system_check.phtml:16
-#: modules/admin/templates/system/system_check.phtml:28
-#: modules/admin/templates/system/system_check.phtml:36
-#: modules/admin/templates/system/system_check.phtml:48
-#: modules/admin/templates/system/system_check.phtml:56
-msgid "Value"
-msgstr ""
-
-#: modules/admin/templates/system/system_check.phtml:23
-msgid "Database"
-msgstr ""
-
-#: modules/admin/templates/system/system_check.phtml:43
-msgid "Recommended parameters"
-msgstr ""
-
-#: modules/admin/templates/user_clean_confirm.phtml:23
-msgid "This category includes profiles, recorded more than 6 months ago, with the date of last visit for more than 5 months ago and with zero activity.<br>Can safely remove them."
-msgstr ""
-
-#: modules/admin/templates/userlist.phtml:30
-msgid "List is empty"
-msgstr ""
-
-#: modules/admin/templates/users/captcha.phtml:16
-#: modules/admin/templates/users/captcha.phtml:25
-msgid "Verification code"
-msgstr ""
-
-#: modules/admin/templates/users/captcha.phtml:18
-msgid "Enter verification code"
-msgstr ""
-
-#: modules/admin/templates/users/captcha.phtml:34
-msgid "Continue"
-msgstr ""
-
-#: modules/admin/templates/users/login.phtml:17
-msgid "Authorization"
-msgstr ""
-
-#: modules/admin/templates/users/login.phtml:22
-#: modules/admin/templates/users/login.phtml:30
-msgid "Username"
-msgstr ""
-
-#: modules/admin/templates/users/login.phtml:34
-#: modules/admin/templates/users/login.phtml:42
-msgid "Password"
-msgstr ""
-
-#: modules/admin/templates/usr_del.phtml:22
-msgid "Delete user:"
-msgstr ""
-
-#: modules/admin/templates/usr_del.phtml:23
-msgid "Are you sure that you want to delete this user?"
-msgstr ""
-
-#: modules/admin/templates/usr_del.phtml:39
-msgid "All threads and posts created by the user go in the hidden state"
-msgstr ""
-
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:175
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:54
 msgid "Collections"
 msgstr ""
 
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:191
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:55
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:56
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:169
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:203
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:352
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:431
+msgid "Advertisement"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:56
 msgid "Consents"
 msgstr ""
 
-#: themes/admin/templates/system/app/sidebar-admin-menu.phtml:199
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:57
+#: modules/johncms/admin/templates/user/edit.twig:75
+msgid "Contacts"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:58
+#: modules/johncms/admin/templates/counter-form.twig:94
 msgid "Cookie banner"
 msgstr ""
 
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:59
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:41
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:142
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:166
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:208
+msgid "Counters"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:60
+msgid "Manage modules"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:64
+#: modules/johncms/admin/templates/dashboard/system.twig:10
+#: modules/johncms/admin/templates/modules.twig:81
+msgid "System"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
+#: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:63
+#: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:72
+#: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:62
+#: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:38
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:45
+#: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:95
+#: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:106
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:55
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:62
+#: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:58
+#: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:75
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:123
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:131
+#: modules/johncms/admin/templates/style-guide/examples/card.twig:6
+msgid "Settings"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:68
+#: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:58
+msgid "Smilies"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:69
+msgid "Language Settings"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:70
+#: modules/johncms/admin/src/Application/Controllers/System/SystemCheckController.php:24
+#: modules/johncms/admin/templates/dashboard/system.twig:11
+msgid "System check"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:71
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:69
+msgid "Maintenance"
+msgstr ""
+
+#: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
+#: modules/johncms/admin/src/Application/Controllers/System/StyleGuideController.php:23
+msgid "Style guide"
+msgstr ""
+
+#: themes/default/templates/admin/components/topbar.twig:12
+msgid "Menu"
+msgstr ""
+
+#: themes/default/templates/admin/components/topbar.twig:85
+msgid "My profile"
+msgstr ""
+
+#: themes/default/templates/admin/components/topbar.twig:91
+#: themes/default/templates/admin/layouts/default.twig:49
+#: themes/default/templates/admin/layouts/default.twig:51
+#: themes/default/templates/admin/layouts/guest.twig:34
+msgid "Back to the site"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/filter-chips.twig:11
+msgid "Remove the filter"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/filter-chips.twig:18
+msgid "Reset filters"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:26
+#: themes/default/templates/admin/components/ui/form-footer.twig:46
+#: modules/johncms/admin/templates/style-guide/examples/card.twig:16
+msgid "Save"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:32
+msgid "More ways to save"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:38
+msgid "Save and close"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-fallback-hint.twig:9
+msgid "Visitors see this text in the language of their interface. When it is empty for that language, the text in the default language of the site — %s — is shown instead."
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-fallback-hint.twig:11
+msgid "When the default language is empty too, the English text is shown."
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-fallback-hint.twig:14
+msgid "It is enough to fill in the default language. Fill in another language only where its text has to differ."
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
+msgid "Change the default language"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:20
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:49
+msgid "Languages"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/language-switch.twig:44
+msgid "default"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/user-cell.twig:17
+#: themes/default/templates/admin/layouts/default.twig:45
+#: themes/default/templates/admin/layouts/default.twig:47
+#: modules/johncms/admin/templates/style-guide/examples/badges.twig:11
+#: modules/johncms/admin/templates/style-guide/examples/pills.twig:6
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:21
+#: modules/johncms/admin/templates/user/view.twig:18
+#: modules/johncms/admin/templates/users/results.twig:53
+msgid "Online"
+msgstr ""
+
+#: themes/default/templates/admin/layouts/default.twig:54
+msgid "Expand the menu"
+msgstr ""
+
+#: themes/default/templates/admin/layouts/default.twig:57
+msgid "Collapse the menu"
+msgstr ""
+
+#: themes/default/templates/admin/layouts/default.twig:101
+#: themes/default/templates/admin/layouts/default.twig:115
+#: modules/johncms/contacts/templates/admin/messages.twig:24
+msgid "Loading"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:124
+msgid "Delete role"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:138
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:188
+msgid "A built-in role cannot be deleted"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:142
+#, php-format
+msgid "The role \"%s\" is deleted for good. This cannot be undone."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
+msgid "It is held by one account, which loses everything the role granted it."
+msgid_plural "It is held by %d accounts, which lose everything the role granted them."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:151
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:142
+#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:39
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:93
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:96
+#: modules/johncms/admin/templates/ad-clear-dialog.twig:22
+#: modules/johncms/admin/templates/ad-delete-dialog.twig:31
+#: modules/johncms/admin/templates/ads.twig:120
+#: modules/johncms/admin/templates/counter-delete-dialog.twig:23
+#: modules/johncms/admin/templates/roles.twig:85
+#: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:17
+#: modules/johncms/admin/templates/style-guide/examples/dialog.twig:14
+#: modules/johncms/admin/templates/style-guide/examples/modal.twig:17
+#: modules/johncms/admin/templates/style-guide/examples/row-actions.twig:7
+#: modules/johncms/admin/templates/users/cleanup-dialog.twig:28
+#: modules/johncms/admin/templates/users/delete-dialog.twig:57
+msgid "Delete"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:193
+msgid "The role is deleted"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:226
+#: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:98
+#: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:71
+#: modules/johncms/admin/templates/style-guide/examples/alerts.twig:1
+#: modules/johncms/admin/templates/style-guide/examples/toasts.twig:3
+msgid "Changes saved successfully"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:229
+msgid "A role with this identifier already exists"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:260
+msgid "The identifier may hold lower case letters, digits and hyphens, and starts with a letter"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
+#: modules/johncms/admin/templates/roles.twig:13
+msgid "New role"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
+msgid "Role:"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:75
+msgid "The expiry date is not a date"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:158
+msgid "Roles of the user"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
+msgid "Dashboard"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:71
+#: modules/johncms/admin/templates/ip-search.twig:31
+msgid "Search IP"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:93
+msgid "Actual IP"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:94
+msgid "IP history"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:40
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
+#: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
+#: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:48
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:54
+#: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:52
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
+#: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
+#: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
+#: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:46
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:48
+#: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:51
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:61
+#: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:55
+msgid "Settings are saved successfully"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:45
+#: modules/johncms/admin/templates/modules.twig:19
+msgid "Install a module from a file"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:65
+msgid "Choose a zip file with the module"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:95
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:162
+msgid "Done"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:102
+#: modules/johncms/online/templates/public/components/ip-details.twig:14
+msgid "An error occurred"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:52
+msgid "Installed modules"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:53
+msgid "New modules"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:54
+msgid "Need attention"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:103
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:153
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:182
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:198
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:86
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:152
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:60
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:128
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:45
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:59
+#: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:104
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:247
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:281
+msgid "Wrong data"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:206
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:51
+msgid "The task has been queued and will start within a minute"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:223
+msgid "Install the module"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:224
+msgid "Switch the module on"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:225
+msgid "Switch the module off"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:226
+msgid "Update the module"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:227
+msgid "Remove the module"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
+msgid "Link successfully changed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
+msgid "Link successfully added"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
+msgid "The link is shown"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
+msgid "The link is hidden"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:129
+msgid "The link has used up its hits or days. Raise the limit in its settings or start it over to show it again."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:143
+msgid "The link starts over: its hits and days are counted anew, and it is shown."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:168
+#: modules/johncms/admin/templates/ad-delete-dialog.twig:12
+msgid "Delete link"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:185
+msgid "The link is deleted"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:192
+#: modules/johncms/admin/templates/ad-clear-dialog.twig:10
+#: modules/johncms/admin/templates/ads.twig:22
+msgid "Delete inactive links"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:194
+msgid "Are you sure you want to delete all inactive links?"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:214
+msgid "Inactive links deleted"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:250
+msgid "Enter the title of the link"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:255
+msgid "Enter the color as six hexadecimal digits, for example FF0000"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
+msgid "Edit link"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
+#: modules/johncms/admin/templates/ads.twig:26
+#: modules/johncms/admin/templates/ads.twig:46
+msgid "Add link"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
+#: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
+msgid "Everyone"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
+msgid "Visitors who are signed in and guests can see this link."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
+#: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
+#: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:57
+msgid "Guests"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
+msgid "Show this link only to visitors who are not signed in."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:375
+msgid "Show this link only to signed-in users."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
+msgid "Before the menu"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
+msgid "Above the site menu."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
+msgid "After the menu"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
+msgid "Below the site menu."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
+msgid "At the top of the page"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
+msgid "At the start of the page content."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
+msgid "At the bottom of the page"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
+msgid "After the page content."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
+#: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
+msgid "All pages"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
+msgid "Show on the homepage and every other page."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
+#: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
+msgid "Only on Homepage"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
+msgid "Show on the homepage only."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
+#: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
+msgid "On all, except Homepage"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
+msgid "Show on every page except the homepage."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:56
+msgid "Antiflood Settings"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
+#: modules/johncms/admin/templates/antiflood.twig:53
+#: modules/johncms/admin/templates/user/edit.twig:57
+msgid "Day"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
+msgid "The day delay applies all the time."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
+#: modules/johncms/admin/templates/antiflood.twig:54
+msgid "Night"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
+msgid "The night delay applies all the time."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:84
+msgid "Day / Night"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:85
+msgid "The day delay applies in the hours of the day set below, the night one the rest of the time."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:89
+msgid "Adaptive"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:90
+msgid "The day delay applies while somebody of the staff is on the site, the night one when nobody is."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:52
+msgid "ERROR: Can not write file `captcha.local.php`"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:85
+msgid "Enter the name of the counter"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:88
+msgid "Paste the code of the counter"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
+msgid "The counter is saved"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
+msgid "The counter is added"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
+msgid "The counter is turned on"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
+msgid "The counter is turned off"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:141
+#: modules/johncms/admin/templates/counter-delete-dialog.twig:10
+msgid "Delete counter"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:154
+msgid "The counter is deleted"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
+msgid "Edit counter"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
+#: modules/johncms/admin/templates/counters.twig:13
+#: modules/johncms/admin/templates/counters.twig:30
+msgid "Add counter"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:108
+msgid "Keep the original format"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:109
+msgid "A picture within the bounds is stored exactly as it was uploaded."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:114
+msgid "The lightest of the three. Every upload is re-encoded."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:119
+msgid "Every upload is re-encoded. A transparent background turns into a solid one."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:41
+msgid "ERROR: Can not write file `mail.local.php`"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:61
+#: modules/johncms/admin/templates/mail-settings.twig:126
+msgid "Test message"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:62
+msgid "If you are reading this, the mail settings of your website are working."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:65
+msgid "Invalid Email address"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:69
+msgid "The test message could not be sent."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:73
+#, php-format
+msgid "The test message was sent to %s."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:94
+msgid "Mail Settings"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:68
+msgid "Mentions in one message"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:69
+msgid "users"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:72
+msgid "A message naming more people is not sent: the form asks to remove some."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:76
+msgid "Notifications per hour"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:77
+msgid "per hour"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:80
+msgid "How many members one author may notify by mentions in an hour. The message is posted anyway; those over the limit are not notified."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:84
+msgid "Age of the account"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:85
+msgid "hours"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:88
+msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:86
+msgid "The settings are saved, but the logo did not arrive. Choose the file again."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:87
+#, php-format
+msgid "The settings are saved, but the logo is larger than %d MB."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:88
+msgid "The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
+msgid "The settings are saved, but the picture of the logo could not be processed."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
+msgid "System Settings"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
+#: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
+msgid "Error updating cache"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:40
+#, php-format
+msgid "The folders have changed, so the list of the smilies is built again. Pictures: %d."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:52
+#, php-format
+msgid "The list of the smilies is built again. Pictures: %d."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:55
+msgid "The task has been completed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:56
+msgid "The task has failed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:61
+msgid "The task is already running"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
+msgid "Routine"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
+msgid "Cleaning up and the caches. Safe to run at any time."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
+msgid "After an update"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
+msgid "Run them in this order once the files of the site have been updated."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:118
+msgid "Queued"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:119
+msgid "Running"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:120
+msgid "Completed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:121
+msgid "Failed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:40
+#: modules/johncms/admin/src/Application/UseCases/ApplyAmnestyUseCase.php:30
+#: modules/johncms/admin/templates/bans.twig:22
+#: modules/johncms/admin/templates/bans/amnesty-dialog.twig:10
+msgid "Amnesty"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:58
+msgid "Amnesty has been successful"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:59
+msgid "Every ban in force was lifted, except those given until lifted"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:41
+#: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:80
+#: modules/johncms/admin/templates/style-guide/examples/dialog.twig:8
+#: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:23
+#: modules/johncms/admin/templates/style-guide/examples/modal.twig:2
+#: modules/johncms/admin/templates/style-guide/examples/modal.twig:9
+#: modules/johncms/admin/templates/users/delete-dialog.twig:14
+msgid "Delete user"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:94
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:96
+msgid "User deleted"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:102
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:57
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:83
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:96
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:245
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:279
+#: modules/johncms/admin/src/Application/Controllers/Users/UserCardController.php:39
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
+msgid "User does not exists"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:103
+msgid "You cannot delete higher administration"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:71
+#: modules/johncms/admin/templates/karma.twig:82
+#: modules/johncms/admin/templates/karma.twig:87
+#: modules/johncms/admin/templates/karma/clear-dialog.twig:10
+msgid "Clear Karma"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:86
+msgid "Karma is cleared"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:50
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:69
+msgid "Registration is confirmed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:60
+msgid "The e-mail is confirmed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:79
+msgid "The account is not waiting for approval any more"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:83
+msgid "Delete the registration"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:84
+msgid "The account is removed for good. Nobody has let it in yet, so it leaves nothing behind."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:107
+msgid "Nobody is waiting for approval"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:111
+msgid "Delete all registrations"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:112
+#, php-format
+msgid "%d account waiting for approval is removed for good."
+msgid_plural "%d accounts waiting for approval are removed for good."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:116
+#: modules/johncms/admin/templates/users/tabs.twig:22
+msgid "Delete all"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:123
+msgid "All unconfirmed registrations were removed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:134
+msgid "Nobody from this address is waiting for approval"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:138
+msgid "Delete the registrations from an address"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:140
+#, php-format
+msgid "%1$d account waiting for approval registered from %2$s is removed for good."
+msgid_plural "%1$d accounts waiting for approval registered from %2$s are removed for good."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
+msgid "All unconfirmed registrations with selected IP were deleted"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:188
+msgid "Nothing to delete"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:114
+msgid "User banned"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:121
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:124
+#: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:50
+#: modules/johncms/admin/src/Application/Services/UserBansMapper.php:46
+msgid "Lift the ban"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:122
+msgid "The ban ends now. Its record stays in the history."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:132
+msgid "Ban terminated"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:139
+msgid "Delete the record of the ban"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:140
+msgid "The ban goes with its record in the history, and the karma it cost comes back."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:150
+msgid "Ban deleted"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:157
+#: modules/johncms/admin/templates/user/bans.twig:21
+msgid "Clear the history"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:158
+msgid "Every ban that has run out or was lifted goes, with the karma it cost. The bans in force stay."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:160
+#: modules/johncms/admin/templates/karma/clear-dialog.twig:23
+#: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
+msgid "Clear"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:168
+msgid "Violations history cleared"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:223
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:225
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:72
+#: modules/johncms/admin/templates/bans/results.twig:25
+#: modules/johncms/admin/templates/user/ban-dialog.twig:15
+#: modules/johncms/admin/templates/user/ban-dialog.twig:67
+#: modules/johncms/admin/templates/user/bans.twig:27
+#: modules/johncms/admin/templates/user/bans.twig:41
+msgid "Ban"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:312
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
+msgid "You cannot change this account"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:322
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:325
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:337
+#: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:347
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:117
+#: modules/johncms/admin/templates/user/view.twig:69
+msgid "Bans"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:59
+#: modules/johncms/admin/templates/users-cleanup.twig:74
+#: modules/johncms/admin/templates/users/cleanup-dialog.twig:10
+msgid "Delete inactive accounts"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:74
+#, php-format
+msgid "%d account deleted"
+msgid_plural "%d accounts deleted"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:69
+msgid "The profile is saved"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:103
+msgid "The password is changed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:116
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:76
+msgid "Reset settings"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:117
+msgid "The settings of the account and of its forum go back to the defaults."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:121
+msgid "Reset"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:145
+msgid "The settings are reset"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:155
+#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:53
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:110
+#: modules/johncms/admin/templates/ads.twig:102
+#: modules/johncms/admin/templates/roles.twig:75
+#: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:14
+#: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:20
+#: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:3
+#: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:10
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:14
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:24
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:36
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:47
+msgid "Edit"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:120
+#: modules/johncms/admin/templates/login.twig:34
+#: modules/johncms/admin/templates/mail-settings.twig:76
+msgid "Password"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
+msgid "The security code is not correct"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:72
+#, php-format
+msgid "Too many attempts. Try again in %s."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:80
+msgid "Authorization failed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:92
+msgid "You have not entered login"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:96
+msgid "You have not entered password"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:110
+#, php-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:121
+#: modules/johncms/admin/src/Application/Middlewares/AdminAccessMiddleware.php:54
+#: modules/johncms/admin/src/Application/Middlewares/SuperAdminAccessMiddleware.php:55
+#: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:37
+#: modules/johncms/admin/templates/style-guide/examples/alerts.twig:7
+#: modules/johncms/admin/templates/style-guide/examples/toasts.twig:6
+msgid "Access denied"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:175
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:176
+#: modules/johncms/admin/templates/login.twig:51
+msgid "Login"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Dashboard/PasswordGuessingAttentionProvider.php:41
+msgid "Addresses that may be guessing passwords"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
+#: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
 msgid "Users on registration"
 msgstr ""
+
+#: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
+msgid "The task scheduler (cron) has never run"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:45
+msgid "The task scheduler (cron) has stopped"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:53
+msgid "The disk is running out of space"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:36
+msgid "Critical system checks failed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:40
+msgid "System check recommendations"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:44
+msgid "Some system checks could not be completed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:25
+msgid "registered visitors today"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:27
+msgid "users registered today"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:29
+msgid "Find a user"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:30
+msgid "Search by IP"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:31
+msgid "Add an advertisement"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:32
+msgid "Site settings"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/AdminPermissions.php:35
+msgid "Open the report on the state of the installation"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/AdminPermissions.php:42
+msgid "Read the sign-in log"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:38
+#: modules/johncms/admin/templates/auth-log/results.twig:32
+#: modules/johncms/admin/templates/bans/results.twig:24
+#: modules/johncms/admin/templates/ip-search/results.twig:38
+#: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:6
+#: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:14
+#: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:5
+#: modules/johncms/admin/templates/users/results.twig:25
+msgid "User"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:72
+#: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:97
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:148
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:186
+#: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:15
+#: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:21
+#: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:24
+msgid "Any"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:78
+#: modules/johncms/admin/templates/auth-log/results.twig:31
+msgid "Event"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:87
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:200
+msgid "Any time"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:88
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:188
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:201
+msgid "In the last 24 hours"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:89
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:189
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:202
+msgid "In the last 7 days"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:90
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:203
+msgid "In the last 30 days"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:99
+msgid "Period"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:74
+msgid "Banned now"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:75
+msgid "Every offender"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:103
+msgid "Kind"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:53
+msgid "Violations history"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:54
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:50
+#: modules/johncms/admin/templates/style-guide/examples/row-actions.twig:5
+#: modules/johncms/admin/templates/user/edit.twig:50
+#: modules/johncms/admin/templates/user/view.twig:105
+msgid "Profile"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:33
+#: modules/johncms/admin/templates/ads.twig:107
+#: modules/johncms/admin/templates/reaction-row.twig:14
+msgid "Move up"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:36
+#: modules/johncms/admin/templates/ads.twig:110
+#: modules/johncms/admin/templates/reaction-row.twig:17
+msgid "Move down"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
+msgid "Turn off"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
+msgid "Turn on"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:61
+msgid "On every page"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:63
+msgid "Only on the homepage"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:64
+msgid "On every page, its own code on the homepage"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/IpRangeParser.php:32
+#: modules/johncms/admin/src/Application/Services/IpRangeParser.php:79
+msgid "Invalid IP"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/IpRangeParser.php:48
+msgid "First IP is entered incorrectly"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/IpRangeParser.php:56
+msgid "Second IP is entered incorrectly"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:31
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
+msgid "Switch on"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:34
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
+msgid "Switch off"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:37
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
+msgid "Update"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:40
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
+#: modules/johncms/admin/templates/reaction-row.twig:20
+msgid "Remove"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:61
+msgid "Switched on"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:62
+msgid "Switched off"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:63
+msgid "Not installed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:64
+msgid "Broken"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:65
+msgid "Incompatible"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:66
+msgid "Installation unfinished"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:58
+msgid "Everybody signed in"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
+msgid "Open on the site"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:83
+msgid "Browse as this user"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:94
+msgid "Remove IP"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:109
+msgid "Approve"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:121
+msgid "Confirm the e-mail"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserBansMapper.php:50
+msgid "Delete the record"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:107
+msgid "Overview"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:43
+#: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:20
+#: modules/johncms/admin/templates/user/view.twig:50
+#: modules/johncms/admin/templates/users/results.twig:26
+msgid "Activity"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:44
+#: modules/johncms/admin/templates/settings.twig:142
+#: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:6
+#: modules/johncms/admin/templates/users/results.twig:29
+msgid "Registration"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:116
+#: modules/johncms/admin/templates/style-guide/examples/pills.twig:3
+msgid "All"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:117
+#: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:4
+#: modules/johncms/admin/templates/user/view.twig:27
+#: modules/johncms/admin/templates/users.twig:29
+#: modules/johncms/admin/templates/users/results.twig:62
+msgid "Awaiting approval"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:124
+#: modules/johncms/admin/templates/user/view.twig:29
+#: modules/johncms/admin/templates/users/results.twig:64
+msgid "E-mail not confirmed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:127
+#: modules/johncms/admin/templates/style-guide/examples/badges.twig:10
+#: modules/johncms/admin/templates/style-guide/examples/list-group.twig:14
+#: modules/johncms/admin/templates/style-guide/examples/pills.twig:9
+#: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:5
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:33
+#: modules/johncms/admin/templates/style-guide/examples/tabs.twig:12
+#: modules/johncms/admin/templates/user/view.twig:31
+#: modules/johncms/admin/templates/users.twig:30
+#: modules/johncms/admin/templates/users/results.twig:66
+msgid "Banned"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:149
+#: modules/johncms/admin/templates/style-guide/examples/filter-chips.twig:4
+#: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:12
+#: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:16
+msgid "Staff"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:156
+#: modules/johncms/admin/templates/roles.twig:29
+#: modules/johncms/admin/templates/style-guide/examples/filter-chips.twig:4
+#: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:11
+#: modules/johncms/admin/templates/user-roles.twig:35
+msgid "Role"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:187
+#: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:3
+#: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:25
+#: modules/johncms/admin/templates/user/view.twig:41
+#: modules/johncms/admin/templates/users.twig:27
+msgid "Online now"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:190
+msgid "Not seen for half a year"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:204
+msgid "In the last year"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
+msgid "Free disk space"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:34
+#, php-format
+msgid "Free space: %s"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:38
+#, php-format
+msgid "Keep at least %d%% of the filesystem free for uploads, cache and logs."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
+#: modules/johncms/admin/templates/dashboard/system.twig:17
+msgid "Task scheduler (cron)"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:35
+msgid "Never run"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:38
+#, php-format
+msgid "Cron should run php system/bin/console schedule:run every minute. A heartbeat older than %d minutes means background tasks may have stopped."
+msgstr ""
+
+#: modules/johncms/admin/src/Application/UseCases/ChangeUserPasswordUseCase.php:45
+msgid "The password confirmation you entered is wrong"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:43
+msgid "You cannot manage a role that outranks your own"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:47
+msgid "You cannot place a role above your own"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/UseCases/EnsureUserRoleAccessUseCase.php:30
+msgid "You cannot change the roles of somebody who outranks you"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-delete-dialog.twig:21
+msgid "Are you sure want to delete link?"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:48
+#: modules/johncms/admin/templates/ads.twig:54
+msgid "Link"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:51
+msgid "Address"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:56
+#: modules/johncms/admin/templates/settings.twig:103
+#: modules/johncms/admin/templates/style-guide/examples/card.twig:10
+#: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:20
+msgid "Title"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:59
+msgid "Several titles separated by | are shown in turn, one per page view."
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:62
+msgid "Color"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:65
+msgid "Pick a color"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:70
+msgid "Six hexadecimal digits. Leave it empty to keep the color of the theme."
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:76
+#: modules/johncms/admin/templates/ads.twig:56
+#: modules/johncms/admin/templates/ads.twig:78
+#: modules/johncms/admin/templates/mention-settings.twig:32
+msgid "Limits"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:80
+msgid "Hits"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:82
+msgid "The link is hidden after this many clicks. 0 means no limit."
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:85
+msgid "Days"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:87
+msgid "The link is hidden this many days after it was added. 0 means no limit."
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:92
+msgid "Direct Link"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:93
+msgid "The link leads straight to the address: its clicks are not counted and the hit limit does not apply."
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:101
+#: modules/johncms/admin/templates/counter-form.twig:59
+#: modules/johncms/admin/templates/counter-form.twig:67
+msgid "Preview"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:106
+msgid "Title of the link"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:108
+msgid "This is how the link looks on the site; the colors of the theme may differ."
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:115
+msgid "Who sees it"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:122
+msgid "Place on the page"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:129
+msgid "Pages"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:136
+msgid "Styling links"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:138
+msgid "Bold"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:138
+msgid "Italic"
+msgstr ""
+
+#: modules/johncms/admin/templates/ad-form.twig:138
+msgid "Underline"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:40
+#: modules/johncms/admin/templates/external-providers.twig:22
+msgid "The list is empty"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:41
+msgid "There are no links in this place yet."
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:55
+#: modules/johncms/admin/templates/ads.twig:74
+msgid "Shown to"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:57
+#: modules/johncms/admin/templates/ads.twig:92
+#: modules/johncms/admin/templates/counters.twig:40
+#: modules/johncms/admin/templates/modules.twig:70
+#: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:7
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:12
+#: modules/johncms/admin/templates/user/edit.twig:65
+#: modules/johncms/admin/templates/users/results.twig:27
+msgid "Status"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:58
+#: modules/johncms/admin/templates/ads.twig:121
+#: modules/johncms/admin/templates/bans/results.twig:29
+#: modules/johncms/admin/templates/bans/results.twig:66
+#: modules/johncms/admin/templates/counters.twig:41
+#: modules/johncms/admin/templates/counters.twig:65
+#: modules/johncms/admin/templates/ip-search/results.twig:44
+#: modules/johncms/admin/templates/ip-search/results.twig:76
+#: modules/johncms/admin/templates/modules.twig:71
+#: modules/johncms/admin/templates/modules.twig:112
+#: modules/johncms/admin/templates/roles.twig:33
+#: modules/johncms/admin/templates/style-guide/examples/row-actions.twig:3
+#: modules/johncms/admin/templates/user/bans.twig:45
+#: modules/johncms/admin/templates/user/bans.twig:76
+#: modules/johncms/admin/templates/user/layout.twig:28
+#: modules/johncms/admin/templates/users/results.twig:33
+#: modules/johncms/admin/templates/users/results.twig:94
+msgid "Actions"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:81
+msgid "Hits are not counted"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:83
+msgid "%1$s of %2$s hit"
+msgid_plural "%1$s of %2$s hits"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/admin/templates/ads.twig:85
+msgid "%s hit"
+msgid_plural "%s hits"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/admin/templates/ads.twig:89
+msgid "Ends: %s"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:89
+msgid "Started: %s"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:94
+msgid "Shown"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:96
+msgid "Limit reached"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:98
+msgid "Hidden"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:113
+msgid "Hide"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:115
+msgid "Show"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:118
+msgid "Start over"
+msgstr ""
+
+#: modules/johncms/admin/templates/ads.twig:129
+#: modules/johncms/admin/templates/counters.twig:73
+#: modules/johncms/admin/templates/modules.twig:122
+msgid "Total:"
+msgstr ""
+
+#: modules/johncms/admin/templates/antiflood.twig:20
+msgid "The antiflood makes a visitor wait between two posts. The delay is different by day and by night, and the mode decides which of them applies."
+msgstr ""
+
+#: modules/johncms/admin/templates/antiflood.twig:29
+msgid "Operation mode"
+msgstr ""
+
+#: modules/johncms/admin/templates/antiflood.twig:49
+msgid "Time limit"
+msgstr ""
+
+#: modules/johncms/admin/templates/antiflood.twig:60
+msgid "seconds"
+msgstr "წამი"
+
+#: modules/johncms/admin/templates/antiflood.twig:62
+msgid "From %d to %d seconds"
+msgstr ""
+
+#: modules/johncms/admin/templates/antiflood.twig:68
+msgid "The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here."
+msgstr ""
+
+#: modules/johncms/admin/templates/antiflood.twig:75
+msgid "Day mode"
+msgstr ""
+
+#: modules/johncms/admin/templates/antiflood.twig:76
+msgid "For the \"Day / Night\" mode"
+msgstr ""
+
+#: modules/johncms/admin/templates/antiflood.twig:80
+msgid "Beginning of day"
+msgstr ""
+
+#: modules/johncms/admin/templates/antiflood.twig:81
+msgid "End of day"
+msgstr ""
+
+#: modules/johncms/admin/templates/antiflood.twig:89
+msgid "From %d:00 to %d:00"
+msgstr ""
+
+#: modules/johncms/admin/templates/auth-log.twig:22
+msgid "Search the log"
+msgstr ""
+
+#: modules/johncms/admin/templates/auth-log.twig:23
+msgid "Nickname, ID or IP"
+msgstr ""
+
+#: modules/johncms/admin/templates/auth-log/results.twig:22
+msgid "Nothing in the log"
+msgstr ""
+
+#: modules/johncms/admin/templates/auth-log/results.twig:23
+#: modules/johncms/admin/templates/bans/results.twig:17
+#: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:5
+#: modules/johncms/admin/templates/users/results.twig:18
+msgid "Change the search or reset the filters."
+msgstr ""
+
+#: modules/johncms/admin/templates/auth-log/results.twig:30
+#: modules/johncms/admin/templates/settings.twig:160
+msgid "Time"
+msgstr ""
+
+#: modules/johncms/admin/templates/auth-log/results.twig:33
+msgid "Performed by"
+msgstr ""
+
+#: modules/johncms/admin/templates/auth-log/results.twig:35
+msgid "Details"
+msgstr ""
+
+#: modules/johncms/admin/templates/auth-log/results.twig:58
+msgid "Everything from this address"
+msgstr ""
+
+#: modules/johncms/admin/templates/auth-log/results.twig:75
+#: modules/johncms/admin/templates/bans/results.twig:75
+#: modules/johncms/admin/templates/ip-search/results.twig:85
+#: modules/johncms/admin/templates/user/bans.twig:15
+#: modules/johncms/admin/templates/user/view.twig:157
+#: modules/johncms/admin/templates/users/results.twig:103
+msgid "Found: %s"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans.twig:37
+msgid "Search the banned"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans.twig:38
+msgid "Nickname or ID"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
+msgid "Unban all"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
+msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/amnesty-dialog.twig:25
+msgid "Clear Ban database"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/amnesty-dialog.twig:26
+msgid "Every ban ends and the history of violations is deleted for good. The karma the bans cost comes back."
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/amnesty-dialog.twig:34
+msgid "Grant the amnesty"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/results.twig:16
+msgid "Nobody is banned"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/results.twig:26
+#: modules/johncms/admin/templates/user/ban-dialog.twig:59
+#: modules/johncms/admin/templates/user/bans.twig:42
+msgid "Reason"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/results.twig:27
+#: modules/johncms/admin/templates/user/bans.twig:43
+msgid "Given"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/results.twig:28
+msgid "Violations"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/results.twig:48
+#: modules/johncms/admin/templates/user/bans.twig:54
+msgid "%s left"
+msgstr ""
+
+#: modules/johncms/admin/templates/bans/results.twig:51
+#: modules/johncms/admin/templates/user/bans.twig:57
+#: modules/johncms/admin/templates/user/view.twig:82
+#: modules/johncms/admin/templates/users/results.twig:67
+msgid "until %s"
+msgstr ""
+
+#: modules/johncms/admin/templates/captcha-settings.twig:61
+msgid "Pick the captcha the forms of the site ask for; fill in the keys of a service before picking it."
+msgstr ""
+
+#: modules/johncms/admin/templates/captcha-settings.twig:79
+msgid "Captcha services"
+msgstr ""
+
+#: modules/johncms/admin/templates/captcha-settings.twig:80
+msgid "Each needs the keys it gives in its own panel."
+msgstr ""
+
+#: modules/johncms/admin/templates/captcha-settings.twig:26
+msgid "In use"
+msgstr ""
+
+#: modules/johncms/admin/templates/captcha-settings.twig:28
+#: modules/johncms/admin/templates/external-providers.twig:40
+msgid "Not configured"
+msgstr ""
+
+#: modules/johncms/admin/templates/captcha-settings.twig:37
+msgid "This provider is not configured yet. Until it is, the forms fall back to the picture with a code."
+msgstr ""
+
+#: modules/johncms/admin/templates/captcha-settings.twig:50
+msgid "Nothing to set up."
+msgstr ""
+
+#: modules/johncms/admin/templates/comments.twig:11
+msgid "Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed."
+msgstr ""
+
+#: modules/johncms/admin/templates/comments.twig:23
+#: modules/johncms/admin/templates/index.twig:87
+msgid "No comments yet"
+msgstr ""
+
+#: modules/johncms/admin/templates/comments.twig:24
+#: modules/johncms/admin/templates/index.twig:88
+msgid "Only the comments of the sections you moderate are shown here."
+msgstr ""
+
+#: modules/johncms/admin/templates/comments/item.twig:14
+msgid "Deleted account"
+msgstr ""
+
+#: modules/johncms/admin/templates/comments/item.twig:22
+msgid "Open the comments"
+msgstr ""
+
+#: modules/johncms/admin/templates/components/settings-field.twig:27
+#: modules/johncms/admin/templates/external-providers.twig:69
+msgid "Saved. Fill in to replace."
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-delete-dialog.twig:16
+msgid "The code of the counter is removed from every page of the site."
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:35
+#: modules/johncms/admin/templates/counters.twig:38
+msgid "Counter"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:38
+#: modules/johncms/admin/templates/user/edit.twig:52
+#: modules/johncms/admin/templates/user/view.twig:108
+msgid "Name"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:39
+msgid "Yandex Metrica"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:41
+msgid "Seen only in the panel."
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:44
+#: modules/johncms/admin/templates/counter-form.twig:65
+msgid "Code"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:47
+msgid "Paste the code as the analytics service gives it. It is printed at the bottom of the page as it is."
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:50
+#: modules/johncms/admin/templates/counter-form.twig:65
+msgid "Second code"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:52
+msgid "Needed only when the homepage has its own code: the first code goes there, this one on the other pages."
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:72
+msgid "The saved code, run apart from the panel. A counter that only sends statistics shows nothing here."
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:80
+msgid "Showing"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:84
+#: modules/johncms/admin/templates/dashboard/system.twig:73
+msgid "Enabled"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:88
+msgid "Load only after cookie consent"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:89
+msgid "The code runs only after the visitor accepts the cookie banner."
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:93
+msgid "The cookie banner is turned off: nobody can accept it, so a counter waiting for the consent never loads."
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:101
+#: modules/johncms/admin/templates/counters.twig:39
+msgid "Where"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:104
+msgid "The code on every page"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:104
+msgid "The usual choice for an analytics service."
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:105
+msgid "Its own code on the homepage"
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:105
+msgid "The first code on the homepage, the second on the other pages. Without the second code the counter is only on the homepage."
+msgstr ""
+
+#: modules/johncms/admin/templates/counter-form.twig:108
+msgid "The second code on every page"
+msgstr ""
+
+#: modules/johncms/admin/templates/counters.twig:24
+msgid "There are no counters yet"
+msgstr ""
+
+#: modules/johncms/admin/templates/counters.twig:25
+msgid "A counter is the code of an analytics service, such as Yandex Metrica or Google Analytics, printed at the bottom of every page."
+msgstr ""
+
+#: modules/johncms/admin/templates/counters.twig:52
+msgid "After the cookie consent"
+msgstr ""
+
+#: modules/johncms/admin/templates/counters.twig:59
+msgid "On"
+msgstr ""
+
+#: modules/johncms/admin/templates/counters.twig:61
+msgid "Off"
+msgstr ""
+
+#: modules/johncms/admin/templates/counters.twig:74
+msgid "The site prints the counters in this order."
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/metric.twig:18
+#: modules/johncms/admin/templates/dashboard/metric.twig:29
+msgid "The day before: %d"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/metric.twig:23
+msgid "as the day before"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/metric.twig:41
+msgid "Over %d days: from %d to %d a day"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/security.twig:12
+msgid "Security"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/security.twig:21
+msgid "Failed sign-ins today"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/security.twig:27
+msgid "Active bans"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/security.twig:28
+msgid "Bans issued today"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/security.twig:32
+msgid "Refused most often today"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/security.twig:38
+msgid "Refused attempts"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/security.twig:46
+msgid "No sign-in was refused."
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/security.twig:49
+msgid "Staff sign-ins"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/security.twig:62
+msgid "Nobody of the staff has signed in yet."
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:20
+msgid "Runs"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:22
+msgid "Has never run"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:24
+msgid "Stopped"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:27
+#: modules/johncms/admin/templates/maintenance.twig:50
+msgid "Last run"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:27
+msgid "never"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:30
+msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:32
+msgid "How to set up the scheduler"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:39
+msgid "Versions"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:44
+msgid "Database"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:51
+#: modules/johncms/admin/templates/dashboard/system.twig:56
+msgid "Disk"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:59
+msgid "%s free of %s"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:61
+msgid "The host does not tell."
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:68
+msgid "Cache and logs"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:71
+msgid "Cache"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:72
+msgid "Logs"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:73
+msgid "Debug mode"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:73
+msgid "Disabled"
+msgstr ""
+
+#: modules/johncms/admin/templates/dashboard/system.twig:80
+msgid "Clear cache"
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:36
+msgid "Upload limit"
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:38
+msgid "Max. picture size"
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:41
+#: modules/johncms/admin/templates/settings.twig:179
+msgid "KB"
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:44
+msgid "The server accepts up to %s."
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:48
+msgid "The limit is above what the server accepts, so an upload larger than the server limit fails before the site sees it. Raise upload_max_filesize and post_max_size in php.ini, or lower this value."
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:55
+msgid "Resolution"
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:59
+msgid "Max. width"
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:66
+msgid "Max. height"
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:72
+msgid "A larger picture is scaled down to fit these bounds, keeping its proportions. A smaller one is left alone. Zero leaves the side unconstrained."
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:80
+msgid "Storage format"
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:94
+msgid "Quality"
+msgstr ""
+
+#: modules/johncms/admin/templates/editor-images.twig:99
+msgid "Applied when a picture is scaled down or re-encoded."
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:19
+msgid "Members can sign in with an account of a service turned on here. Register an application in the panel of the service, give it the callback address and fill in the keys it gives."
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:38
+msgid "Turned on"
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:46
+msgid "The service is turned on, but its button is not shown on the site until both keys are filled in."
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:52
+msgid "Members who sign in through it: %d. Without another way in: %d — turning the service off locks them out."
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:57
+msgid "Members who sign in through it: %d."
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:63
+msgid "Client ID"
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:67
+msgid "Client secret"
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:74
+msgid "Callback URL"
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:77
+msgid "Copy"
+msgstr ""
+
+#: modules/johncms/admin/templates/external-providers.twig:81
+msgid "Give this address to the service when registering the application."
+msgstr ""
+
+#: modules/johncms/admin/templates/index.twig:16
+msgid "Quick actions"
+msgstr ""
+
+#: modules/johncms/admin/templates/index.twig:33
+msgid "Needs attention"
+msgstr ""
+
+#: modules/johncms/admin/templates/index.twig:55
+msgid "Nothing needs attention: the queues are empty and the server is fine."
+msgstr ""
+
+#: modules/johncms/admin/templates/index.twig:73
+msgid "Latest comments"
+msgstr ""
+
+#: modules/johncms/admin/templates/index.twig:75
+msgid "All comments"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search.twig:32
+msgid "Address, range or mask"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search.twig:37
+msgid "or"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search/results.twig:18
+msgid "Not an address yet"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search/results.twig:24
+msgid "Who came from an address"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search/results.twig:25
+msgid "Type an address, a range of them or a mask with * in place of a number."
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search/results.twig:30
+#: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:4
+#: modules/johncms/admin/templates/users/results.twig:17
+msgid "Nobody found"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search/results.twig:31
+msgid "Look in the history of the addresses: the accounts may have moved on."
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search/results.twig:41
+msgid "Browser"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search/results.twig:43
+msgid "Came from it"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search/results.twig:43
+#: modules/johncms/admin/templates/user/view.twig:43
+#: modules/johncms/admin/templates/users-cleanup.twig:28
+msgid "Last visit"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-search/results.twig:65
+msgid "via"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:15
+msgid "IP Address"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:20
+msgid "Look up"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:23
+msgid "IPv4 or IPv6. The answer comes from the regional internet registry the address belongs to."
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:27
+#: modules/johncms/online/templates/public/components/ip-details.twig:64
+msgid "This is not an IP address."
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:29
+#: modules/johncms/online/templates/public/components/ip-details.twig:66
+msgid "This is a local or reserved address: it belongs to no network of the registries."
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:31
+#: modules/johncms/online/templates/public/components/ip-details.twig:68
+msgid "The registries know nothing about this address."
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:33
+msgid "The registry did not answer. Try again later; if it never answers, the hosting may be blocking requests to other sites."
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:45
+msgid "Members with this address"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:51
+#: modules/johncms/online/templates/public/components/ip-details.twig:35
+msgid "Network"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:52
+#: modules/johncms/online/templates/public/components/ip-details.twig:36
+msgid "Range"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:53
+#: modules/johncms/online/templates/public/components/ip-details.twig:37
+msgid "Holder"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:54
+#: modules/johncms/online/templates/public/components/ip-details.twig:38
+msgid "Country"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:55
+#: modules/johncms/online/templates/public/components/ip-details.twig:39
+msgid "Abuse contact"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:56
+#: modules/johncms/admin/templates/style-guide/examples/facts.twig:8
+#: modules/johncms/admin/templates/user/view.twig:98
+#: modules/johncms/admin/templates/users-cleanup.twig:27
+#: modules/johncms/online/templates/public/components/ip-details.twig:40
+msgid "Registered"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:57
+#: modules/johncms/online/templates/public/components/ip-details.twig:41
+msgid "Updated"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:61
+#: modules/johncms/online/templates/public/components/ip-details.twig:54
+msgid "Source"
+msgstr ""
+
+#: modules/johncms/admin/templates/ip-whois.twig:63
+#: modules/johncms/online/templates/public/components/ip-details.twig:58
+msgid "Full answer of the registry"
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:21
+msgid "The karma is what the users think of each other: a vote gives an account plus or minus points and may say why."
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:31
+msgid "General Settings"
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:37
+msgid "Switch module ON"
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:38
+msgid "Switched off, the karma is neither shown in the profiles nor voted for."
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:44
+msgid "Let the staff be voted for"
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:45
+msgid "Switched off, nobody may vote for an account holding a role."
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:54
+msgid "Voting"
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:58
+msgid "Points per day"
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:61
+msgid "points"
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:63
+msgid "How many points a user may give out in a day, one vote or several. A ban takes twice as many from the karma of the banned."
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:66
+msgid "Forum posts"
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:69
+msgid "posts"
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:71
+msgid "How many posts a user needs on the forum to vote. A week on the site is needed besides."
+msgstr ""
+
+#: modules/johncms/admin/templates/karma.twig:83
+msgid "Every vote is deleted and the karma of every account goes back to zero."
+msgstr ""
+
+#: modules/johncms/admin/templates/karma/clear-dialog.twig:16
+msgid "%d vote is deleted, and the karma of every account goes back to zero."
+msgid_plural "%d votes are deleted, and the karma of every account goes back to zero."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/admin/templates/karma/clear-dialog.twig:17
+msgid "This cannot be undone."
+msgstr ""
+
+#: modules/johncms/admin/templates/languages.twig:22
+msgid "Languages of the site"
+msgstr ""
+
+#: modules/johncms/admin/templates/languages.twig:28
+msgid "Language"
+msgstr ""
+
+#: modules/johncms/admin/templates/languages.twig:29
+#: modules/johncms/admin/templates/languages.twig:46
+msgid "Default"
+msgstr ""
+
+#: modules/johncms/admin/templates/languages.twig:30
+#: modules/johncms/admin/templates/languages.twig:50
+msgid "On the site"
+msgstr ""
+
+#: modules/johncms/admin/templates/languages.twig:68
+msgid "How it works"
+msgstr ""
+
+#: modules/johncms/admin/templates/languages.twig:71
+msgid "The default language is the one a guest sees first. It is always on the site."
+msgstr ""
+
+#: modules/johncms/admin/templates/languages.twig:72
+msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
+msgstr ""
+
+#: modules/johncms/admin/templates/languages.twig:73
+msgid "A member who has chosen a language that is turned off sees the site in the default language."
+msgstr ""
+
+#: modules/johncms/admin/templates/login-captcha.twig:12
+#: modules/johncms/admin/templates/login.twig:12
+msgid "Authorization"
+msgstr ""
+
+#: modules/johncms/admin/templates/login-captcha.twig:20
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:64
+msgid "Continue"
+msgstr ""
+
+#: modules/johncms/admin/templates/login.twig:19
+msgid "Username"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:32
+msgid "Through a mail server: your hosting, Yandex, Gmail or another service. The most reliable way."
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:33
+msgid "Through the sendmail program of the server the site runs on."
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:34
+msgid "Through the mail() function of PHP, as php.ini sets it up."
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:35
+msgid "Letters are not sent at all. For a copy of the site where mail must not go out."
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:37
+msgid "Do not send"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:45
+msgid "Sending method"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:60
+msgid "SMTP"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:64
+msgid "Server"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:68
+msgid "Port"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:72
+msgid "User name"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:80
+msgid "Encryption"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:83
+msgid "None"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:88
+msgid "ssl - encryption from the first byte, usually port 465. tls - STARTTLS, usually port 587."
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:95
+msgid "Sendmail"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:97
+msgid "Command"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:99
+msgid "Leave empty to use the setting of php.ini."
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:104
+msgid "Connection string"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:106
+msgid "DSN"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:108
+msgid "When it is filled in, the method of sending above is ignored. This is the only way to use a provider with its own API (Mailgun, Postmark, SES and others)."
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:113
+msgid "Development"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:115
+msgid "Send all mail to this address"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:117
+msgid "Every message goes to this address instead of its real recipients. For a test copy of the site; leave empty on a live one. Several addresses are separated by commas."
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:128
+msgid "Send a test message to"
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:130
+msgid "The message is sent immediately, bypassing the queue, so that the answer of the mail server is shown right here. Save the settings first."
+msgstr ""
+
+#: modules/johncms/admin/templates/mail-settings.twig:133
+msgid "Send"
+msgstr ""
+
+#: modules/johncms/admin/templates/maintenance.twig:19
+msgid "There are no available tasks"
+msgstr ""
+
+#: modules/johncms/admin/templates/maintenance.twig:35
+#: modules/johncms/admin/templates/maintenance.twig:77
+msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
+msgstr ""
+
+#: modules/johncms/admin/templates/maintenance.twig:37
+msgid "Background"
+msgstr ""
+
+#: modules/johncms/admin/templates/maintenance.twig:59
+msgid "Queue the task"
+msgstr ""
+
+#: modules/johncms/admin/templates/maintenance.twig:59
+msgid "Run"
+msgstr ""
+
+#: modules/johncms/admin/templates/maintenance.twig:65
+msgid "Last output"
+msgstr ""
+
+#: modules/johncms/admin/templates/mention-settings.twig:23
+msgid "A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members."
+msgstr ""
+
+#: modules/johncms/admin/templates/mention-settings.twig:48
+msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:26
+msgid "The module will be taken off the site. Its files stay where they are, and its tables are kept unless you ask for them to be removed."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:28
+msgid "The module stops working: no pages, no menu items. Its tables and data are untouched."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:30
+msgid "The pages and the menu items of the module come back."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:32
+msgid "The migrations of the module will be applied and its installer run."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:34
+msgid "The new migrations of the module will be applied."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:41
+msgid "Also install the demo data"
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:48
+msgid "Also delete its tables, data and permissions. This cannot be undone."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:55
+msgid "Run in the background"
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:56
+msgid "For a module with heavy migrations: the scheduler starts it within a minute."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
+#: modules/johncms/admin/templates/modules-upload.twig:43
+#: modules/johncms/admin/templates/modules.twig:108
+msgid "Install"
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-upload.twig:21
+#: modules/johncms/admin/templates/modules-upload.twig:24
+msgid "Zip archive with the module"
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-upload.twig:26
+msgid "The archive holds one directory with a module.php inside it. A module that is already installed is updated."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-upload.twig:28
+msgid "The largest archive the server accepts: %s."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules-upload.twig:38
+msgid "A module is code that runs on your site with the rights of your site. Install only what you trust."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules.twig:31
+msgid "What was done"
+msgstr ""
+
+#: modules/johncms/admin/templates/modules.twig:49
+msgid "New modules were found in the modules directory. They are not running until they are installed."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules.twig:50
+msgid "Show new modules"
+msgstr ""
+
+#: modules/johncms/admin/templates/modules.twig:60
+msgid "No modules are installed."
+msgstr ""
+
+#: modules/johncms/admin/templates/modules.twig:68
+msgid "Module"
+msgstr ""
+
+#: modules/johncms/admin/templates/modules.twig:69
+msgid "Version"
+msgstr ""
+
+#: modules/johncms/admin/templates/modules.twig:81
+msgid "A system module cannot be switched off or removed."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-row.twig:12
+msgid "Quick"
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:29
+msgid "Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:44
+msgid "Reactions are on"
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:46
+msgid "Switched off, they are not shown and cannot be put; those already put are kept."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:49
+msgid "Different reactions on a post"
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:51
+msgid "Once a post holds as many, members can only join one of them."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:54
+msgid "Shown before \"+N\""
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:56
+msgid "The rarer reactions of a post fold into a button that shows them."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:64
+#: modules/johncms/admin/templates/reaction-settings.twig:71
+msgid "The set of reactions"
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:68
+msgid "The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:69
+msgid "At most %d."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:76
+msgid "No reactions are chosen: members cannot react."
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:80
+msgid "Add a smiley"
+msgstr ""
+
+#: modules/johncms/admin/templates/reaction-settings.twig:81
+msgid "Search by code"
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:27
+msgid "Back"
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:36
+msgid "Main"
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:40
+#: modules/johncms/admin/templates/role-form.twig:63
+msgid "Role name"
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:41
+#: modules/johncms/admin/templates/role-form.twig:52
+msgid "Identifier"
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:42
+#: modules/johncms/admin/templates/role-form.twig:68
+#: modules/johncms/admin/templates/roles.twig:30
+#: modules/johncms/admin/templates/user-roles.twig:36
+msgid "Level"
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:46
+msgid "This is a built-in role: its name and its level are fixed, because the code refers to them. What it may do is yours to change."
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:56
+#: modules/johncms/admin/templates/role-form.twig:59
+msgid "Used in code and cannot be changed later, for example: news-editor"
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:71
+msgid "Who outranks whom. A role cannot be placed above your own."
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:82
+#: modules/johncms/admin/templates/roles.twig:31
+msgid "Permissions"
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:90
+msgid "A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel."
+msgstr ""
+
+#: modules/johncms/admin/templates/role-form.twig:125
+msgid "The role also carries permissions no installed module declares. They are kept as they are:"
+msgstr ""
+
+#: modules/johncms/admin/templates/roles.twig:21
+msgid "A role carries the permissions the code checks. The \"Guest\" role decides what the site shows without signing in, and \"User\" applies to everybody who is signed in."
+msgstr ""
+
+#: modules/johncms/admin/templates/roles.twig:32
+msgid "Accounts"
+msgstr ""
+
+#: modules/johncms/admin/templates/roles.twig:47
+msgid "Full access"
+msgstr ""
+
+#: modules/johncms/admin/templates/roles.twig:50
+msgid "Built-in"
+msgstr ""
+
+#: modules/johncms/admin/templates/roles.twig:58
+msgid "all"
+msgstr ""
+
+#: modules/johncms/admin/templates/roles.twig:79
+#: modules/johncms/admin/templates/roles.twig:81
+#: modules/johncms/admin/templates/user-roles.twig:65
+#: modules/johncms/admin/templates/user-roles.twig:67
+msgid "This role stands above your own"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:45
+#: modules/johncms/admin/templates/user/edit.twig:78
+#: modules/johncms/admin/templates/user/view.twig:115
+msgid "Site"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:49
+msgid "Address of the site"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:51
+msgid "Without the slash at the end."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:54
+msgid "Theme"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:62
+msgid "Site Email"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:64
+msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:67
+msgid "Site copyright"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:71
+msgid "Logo"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:82
+msgid "Shown in the header instead of the first letter of the site name. A square picture: PNG, JPEG, WebP or GIF, up to %d MB."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:84
+msgid "Remove the logo"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:90
+msgid "Homepage welcome text"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:92
+msgid "Optional plain text below the site name on the homepage. Independent of the search engine description."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:99
+msgid "Search engines"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:107
+msgid "Keywords"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:111
+#: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
+msgid "Description"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:114
+msgid "The title, keywords and description of the homepage."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:120
+msgid "Legal documents"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:124
+msgid "Privacy Policy"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:125
+msgid "Terms of Use"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:126
+msgid "Personal Data Processing Policy"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:127
+msgid "Cookie Policy"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:134
+msgid "If the link is filled in, it will be displayed in the site footer."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:144
+msgid "E-mail is required for registration"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:145
+msgid "Request a confirmation email to activate the user's account."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:146
+#: modules/johncms/admin/templates/style-guide/examples/alerts.twig:2
+#: modules/johncms/admin/templates/style-guide/examples/toasts.twig:4
+msgid "New accounts wait for confirmation"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:146
+msgid "An administrator lets every new account in by hand."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:153
+msgid "Comments in the library"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:154
+msgid "Comments in the downloads"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:155
+msgid "Who may open a module and write in it is set by the permissions of the roles."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:162
+msgid "Time of the site"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:168
+msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:173
+msgid "Files"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:176
+msgid "Max. file size"
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:182
+msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
+msgstr ""
+
+#: modules/johncms/admin/templates/settings.twig:184
+msgid "The server accepts files up to %s: a larger limit here does not help."
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:17
+msgid "Catalogue on the site"
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:21
+msgid "The list is built again when this page is opened; build it now if a picture does not show up."
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:23
+msgid "Build the list again"
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:62
+msgid "How to add a smiley"
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:65
+msgid "Put a picture (GIF, PNG or JPG) in one of the folders of %s. Its file name becomes the code. The site picks the new picture up when this page is opened."
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:67
+msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:68
+msgid "only the staff may use them."
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:69
+msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:77
+#: modules/johncms/admin/templates/user/edit.twig:86
+msgid "For the staff"
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:77
+msgid "Simple"
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:83
+msgid "Categories of the catalogue"
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:38
+msgid "The folder is empty."
+msgstr ""
+
+#: modules/johncms/admin/templates/smilies.twig:48
+msgid "Written as"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:15
+msgid "Colors"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:16
+msgid "Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:21
+msgid "Type"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:22
+msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:27
+msgid "Icons"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:28
+msgid "Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:33
+msgid "Buttons"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:34
+msgid "One primary action per screen, secondary buttons for the rest, a danger button for what cannot be undone."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:39
+msgid "Badges"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:40
+msgid "A solid badge counts something, a soft one tells a state."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:45
+msgid "Alerts"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:46
+msgid "A message about the page or the result of an action."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:51
+msgid "Cards"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:52
+msgid "A raised surface for a group of content. A table or a list put straight into a card runs to its edges."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:57
+msgid "Forms"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:58
+msgid "A label above every field, the help and the errors below it."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:63
+msgid "Tables"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:64
+msgid "Records are listed in a table inside a card, with the pagination in its footer."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:69
+msgid "Navigation"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:70
+msgid "Tabs switch between the views of one page, pills filter a list."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:75
+msgid "Menus and dialogs"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:76
+msgid "Both open above the page and are Bootstrap components, driven by its data attributes. A dialog with content from the server opens from a link with data-admin-modal and is a page of its own without the script."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:81
+msgid "Lists of records"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:82
+msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:87
+msgid "Lists and progress"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:88
+msgid "A list of links or settings, and how far a long task has gone."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:93
+msgid "The page"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:94
+msgid "Cards, panels, menus"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:95
+msgid "A raised surface under the pointer"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:96
+msgid "Fields, code, sunken blocks"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:97
+#: modules/johncms/admin/templates/style-guide/examples/editor.twig:3
+#: modules/johncms/admin/templates/style-guide/examples/editor.twig:8
+msgid "Text"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:98
+msgid "Secondary text"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:99
+msgid "Labels, meta information, placeholders"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:100
+msgid "Hairlines and frames"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:101
+msgid "A frame under the pointer, a menu"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:102
+msgid "Main actions, links, focus"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:103
+msgid "A tint of the accent"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:104
+msgid "Text on the accent"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:105
+msgid "Errors and deletion"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:106
+msgid "Warnings, what is waiting"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:107
+msgid "Neutral notices"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:111
+msgid "Contents"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:147
+msgid "Copy the include"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:148
+msgid "Copied"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide.twig:149
+msgid "Error"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/example.twig:13
+msgid "Markup"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/alerts.twig:4
+#: modules/johncms/admin/templates/style-guide/examples/icon.twig:5
+#: modules/johncms/admin/templates/system-check.twig:15
+msgid "Warning"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
+#: modules/johncms/admin/templates/style-guide/examples/toasts.twig:5
+msgid "The cache has not been cleared for a long time."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/badges.twig:8
+msgid "Published"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/badges.twig:9
+msgid "Scheduled"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/badges.twig:12
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:44
+msgid "Draft"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:10
+msgid "Add"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/card.twig:12
+#: modules/johncms/admin/templates/style-guide/examples/type.twig:6
+msgid "The text of a page: a description, a hint, a paragraph of help. 14px, the system font of the device."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/dialog.twig:10
+#: modules/johncms/admin/templates/users/delete-dialog.twig:35
+msgid "The account is deleted for good. This cannot be undone."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
+#: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:7
+#: modules/johncms/admin/templates/user/edit.twig:39
+#: modules/johncms/admin/templates/user/view.twig:97
+msgid "Email"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
+#: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:9
+#: modules/johncms/admin/templates/user/view.twig:97
+#: modules/johncms/admin/templates/users/results.twig:47
+msgid "hidden"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/facts.twig:7
+#: modules/johncms/admin/templates/user/edit.twig:53
+#: modules/johncms/admin/templates/user/view.twig:111
+msgid "City, Country"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:3
+#: modules/johncms/admin/templates/style-guide/examples/table.twig:11
+#: modules/johncms/admin/templates/user/edit.twig:27
+msgid "Nickname"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:9
+msgid "Nobody but the administration sees it."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:15
+#: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:7
+msgid "Moderator"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:22
+msgid "Fill in the title"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/input-group.twig:13
+#: modules/johncms/admin/templates/style-guide/examples/progress.twig:1
+msgid "Total"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/modal.twig:13
+msgid "The account and everything it wrote will be removed. This cannot be undone."
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:2
+#: modules/johncms/admin/templates/users.twig:26
+msgid "All accounts"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:6
+#: modules/johncms/admin/templates/users.twig:39
+msgid "Search users"
+msgstr ""
+
+#: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:7
+#: modules/johncms/admin/templates/users.twig:40
+msgid "Nickname, e-mail, ID or IP"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:52
+msgid "Checked at %s · PHP %s"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:57
+msgid "Check cache and storage"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:58
+msgid "Test reading and writing with temporary data, then remove it. This may take a few seconds."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:64
+msgid "Some required checks failed: the site may not work correctly until they are fixed."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:69
+msgid "No critical problems were found. Review the recommendations below."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:74
+msgid "The completed checks found no critical problems or warnings."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:80
+msgid "The diagnosis is incomplete: some checks could not run. Review their results and check the application log."
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:13
+msgid "Passed"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:14
+msgid "Critical"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:16
+msgid "Information"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:17
+msgid "Skipped"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:18
+msgid "Could not check"
+msgstr ""
+
+#: modules/johncms/admin/templates/system-check.twig:40
+msgid "Documentation"
+msgstr ""
+
+#: modules/johncms/admin/templates/user-roles.twig:24
+msgid "What each role may do"
+msgstr ""
+
+#: modules/johncms/admin/templates/user-roles.twig:28
+msgid "Everybody signed in holds the \"%s\" role; it is not given out."
+msgstr ""
+
+#: modules/johncms/admin/templates/user-roles.twig:37
+#: modules/johncms/admin/templates/user-roles.twig:63
+msgid "Valid until"
+msgstr ""
+
+#: modules/johncms/admin/templates/user-roles.twig:52
+msgid "Expired"
+msgstr ""
+
+#: modules/johncms/admin/templates/user-roles.twig:77
+msgid "Leave the date empty to grant the role without an end date."
+msgstr ""
+
+#: modules/johncms/admin/templates/user/ban-dialog.twig:33
+msgid "What it takes away"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/ban-dialog.twig:44
+#: modules/johncms/admin/templates/user/ban-dialog.twig:47
+msgid "How long"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/ban-dialog.twig:50
+msgid "Counted in"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/bans.twig:35
+msgid "No bans yet"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/bans.twig:44
+msgid "Length"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:24
+#: modules/johncms/admin/templates/user/view.twig:93
+msgid "Account"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:29
+#: modules/johncms/admin/templates/user/view.twig:109
+msgid "Gender"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:31
+msgid "Not specified"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:43
+msgid "Show the e-mail to everyone"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:55
+#: modules/johncms/admin/templates/user/view.twig:110
+msgid "Birthday"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:58
+msgid "Month"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:59
+msgid "Year"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:62
+msgid "A birthday needs the day, the month and the year"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:67
+#: modules/johncms/admin/templates/user/view.twig:116
+msgid "About"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:77
+#: modules/johncms/admin/templates/user/view.twig:112
+msgid "Phone number"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:91
+msgid "Nobody may vote for the karma of the account"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:96
+#: modules/johncms/admin/templates/user/view.twig:165
+msgid "Admin Notes"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/edit.twig:98
+msgid "Seen only by the staff who may read the notes."
+msgstr ""
+
+#: modules/johncms/admin/templates/user/password.twig:14
+#: modules/johncms/admin/templates/user/password.twig:17
+msgid "New password"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/password.twig:20
+msgid "At least 6 characters."
+msgstr ""
+
+#: modules/johncms/admin/templates/user/password.twig:23
+msgid "Repeat the password"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/password.twig:29
+msgid "Sign out on my other devices"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/password.twig:29
+msgid "Sign the account out on every device"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/password.twig:34
+msgid "Change the password"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:33
+#: modules/johncms/admin/templates/users/results.twig:69
+msgid "Active"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:54
+#: modules/johncms/admin/templates/users-cleanup.twig:30
+msgid "Guestbook"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:61
+msgid "off"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:71
+msgid "History: %s"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:71
+msgid "History"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:76
+msgid "No bans in force"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:98
+msgid "approved by %s"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:99
+msgid "Time on the site"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:117
+msgid "The user has not told anything about themselves"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:123
+msgid "Where from"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:127
+#: modules/johncms/admin/templates/user/view.twig:142
+msgid "Through a proxy"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:133
+msgid "Others from this address"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:141
+msgid "Earlier addresses"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:143
+msgid "Date"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:15
+msgid "The cleanup removes the accounts that were registered long ago, have not been seen for months and left next to nothing on the site."
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:23
+msgid "Who is removed"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:27
+msgid "more than 6 months ago"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:28
+msgid "more than 5 months ago"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:29
+msgid "no posts"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:30
+msgid "fewer than 10 posts"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:31
+msgid "fewer than 10"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:36
+msgid "An account holding a role is staff and is never removed, however quiet."
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:43
+msgid "What goes with them"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:48
+msgid "The account, its bans and the history of its addresses"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:49
+msgid "The photo album with its files"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:50
+msgid "The guestbook of the account"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:51
+msgid "Personal messages and contacts"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:52
+msgid "The karma votes about the account"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:53
+msgid "Its comments and guestbook posts"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:54
+msgid "The marks of what it has read in the forum"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:67
+msgid "To be removed"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:71
+#: modules/johncms/admin/templates/users/cleanup-dialog.twig:18
+msgid "The accounts are deleted for good. This cannot be undone."
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:80
+msgid "Nothing to clean up"
+msgstr ""
+
+#: modules/johncms/admin/templates/users-cleanup.twig:81
+#: modules/johncms/admin/templates/users/cleanup-dialog.twig:20
+msgid "No account meets the conditions now."
+msgstr ""
+
+#: modules/johncms/admin/templates/users.twig:28
+msgid "Registered today"
+msgstr ""
+
+#: modules/johncms/admin/templates/users/cleanup-dialog.twig:17
+msgid "%d account is removed together with everything it left on the site."
+msgid_plural "%d accounts are removed together with everything they left on the site."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/admin/templates/users/delete-dialog.twig:37
+msgid "Also hide what the user wrote"
+msgstr ""
+
+#: modules/johncms/admin/templates/users/delete-dialog.twig:50
+msgid "All threads and posts created by the user go in the hidden state"
+msgstr ""
+
+#: modules/johncms/admin/templates/users/results.twig:58
+msgid "%d message"
+msgid_plural "%d messages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/johncms/admin/templates/users/tabs.twig:17
+msgid "Confirm all"
+msgstr ""
+

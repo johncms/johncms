@@ -6,7 +6,6 @@
     '' => 
     array (
       'Login' => 'Logi sisse',
-      'Personal' => 'Isiklik',
       'The security code is not correct' => 'Turvakood on vale',
       'Cancel' => 'Loobu',
     ),
