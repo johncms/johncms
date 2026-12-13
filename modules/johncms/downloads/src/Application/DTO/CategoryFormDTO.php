@@ -1,0 +1,22 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Johncms\Modules\Downloads\Application\DTO;
+
+/**
+ * What the form of a category of the downloads sends. The folder is named once, when the category
+ * is created: it is a directory on disk, and the paths of its files are stored with its name.
+ */
+final readonly class CategoryFormDTO
+{
+    public function __construct(
+        public int $parentId,
+        public string $title,
+        public string $folder = '',
+        public string $description = '',
+        public bool $uploadsAllowed = false,
+        public string $extensions = '',
+    ) {
+    }
+}

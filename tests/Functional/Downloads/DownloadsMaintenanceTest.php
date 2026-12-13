@@ -133,19 +133,4 @@ final class DownloadsMaintenanceTest extends FunctionalTestCase
         $this->postForm('/downloads/moderation/accept-all', ['confirmed' => '1'], $moderator);
         self::assertSame(2, DownloadFile::query()->whereKey($second)->value('type'));
     }
-
-    public function testCategoriesAreReorderedOnlyByAForm(): void
-    {
-        $moderator = FunctionalUserFactory::createSupervisor();
-        $upper = Fixture::insert('download__category', ['name' => 'upper', 'dir' => $this->directory, 'rus_name' => 'Upper', 'sort' => 1]);
-        $lower = Fixture::insert('download__category', ['name' => 'lower', 'dir' => $this->directory, 'rus_name' => 'Lower', 'sort' => 2]);
-
-        $this->handleRequest('/downloads/categories/' . $lower . '/edit?do=up', cookies: $this->actingAs($moderator));
-        self::assertSame(2, DownloadCategory::query()->whereKey($lower)->value('sort'), 'Opening the old address reorders nothing.');
-
-        $response = $this->postForm('/downloads/categories/' . $lower . '/sort', ['direction' => 'up'], $moderator);
-        self::assertSame(302, $response->getStatusCode());
-        self::assertSame(1, DownloadCategory::query()->whereKey($lower)->value('sort'));
-        self::assertSame(2, DownloadCategory::query()->whereKey($upper)->value('sort'));
-    }
 }

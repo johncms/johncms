@@ -1,11 +1,8 @@
 {#
     The menu of a moderator: adding files and managing the category, or the whole downloads on the
-    main page.
+    main page. The categories themselves are managed in the panel.
 
-    @var id           int    Current category, 0 on the main page.
-    @var name         string Title of the category.
-    @var files        int    Files in it, those waiting for a moderator included: deleting it deletes them all.
-    @var has_children bool   It has subcategories, so it cannot be deleted.
+    @var id int Current category, 0 on the main page.
 #}
 <details class="site-popover" data-site-popover>
     <summary class="btn btn-outline-secondary btn-sm">
@@ -17,30 +14,16 @@
             <a class="site-popover__item" href="/downloads/import/{{ id }}/">{% include '@theme/components/icon.twig' with {name: 'download', size: 14} only %}<span>{{ __('Import File') }}</span></a>
             <hr class="site-popover__divider">
         {% endif %}
-        <a class="site-popover__item" href="/downloads/categories/create{{ id ? '?refid=' ~ id : '' }}">{% include '@theme/components/icon.twig' with {name: 'plus', size: 14} only %}<span>{{ __('Create Folder') }}</span></a>
+        <a class="site-popover__item" href="/admin/downloads/categories/new{{ id ? '?parent=' ~ id : '' }}">{% include '@theme/components/icon.twig' with {name: 'plus', size: 14} only %}<span>{{ __('Create Folder') }}</span></a>
         {% if id %}
-            <a class="site-popover__item" href="/downloads/categories/{{ id }}/edit">{% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %}<span>{{ __('Change Folder') }}</span></a>
+            <a class="site-popover__item" href="/admin/downloads/categories/{{ id }}/edit">{% include '@theme/components/icon.twig' with {name: 'pencil', size: 14} only %}<span>{{ __('Change Folder') }}</span></a>
         {% endif %}
         <a class="site-popover__item" href="/downloads/scan-dir{{ id ? '?id=' ~ id : '' }}">{% include '@theme/components/icon.twig' with {name: 'folder', size: 14} only %}<span>{{ __('Update Files') }}</span></a>
         {% include '@downloads/public/components/recount-form.twig' with {id: id, class: 'site-popover__item', with_icon: true} only %}
         <hr class="site-popover__divider">
         {% include '@downloads/public/components/clean-form.twig' with {id: id, class: 'site-popover__item site-popover__item--danger', with_icon: true} only %}
         {% if id %}
-            {% if has_children %}
-                <span class="site-popover__item" aria-disabled="true">{% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %}<span>{{ __('Delete Folder') }} — {{ __('delete the subsections first') }}</span></span>
-            {% else %}
-                {% include '@downloads/public/components/delete-form.twig' with {
-                    action: '/downloads/categories/' ~ id ~ '/delete',
-                    fields: {},
-                    question: __('Delete the section “%s”?')|format(name),
-                    text: files > 0
-                        ? n__('Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone.', 'Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone.', files)|format(files)
-                        : __('The section is empty. This cannot be undone.'),
-                    label: __('Delete Folder'),
-                    class: 'site-popover__item site-popover__item--danger',
-                    icon: 'trash-2',
-                } only %}
-            {% endif %}
+            <a class="site-popover__item site-popover__item--danger" href="/admin/downloads/categories/{{ id }}/delete">{% include '@theme/components/icon.twig' with {name: 'trash-2', size: 14} only %}<span>{{ __('Delete Folder') }}</span></a>
         {% endif %}
     </div>
 </details>

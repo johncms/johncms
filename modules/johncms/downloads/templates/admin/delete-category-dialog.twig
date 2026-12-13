@@ -1,0 +1,48 @@
+{#
+    Deleting a category of the downloads. Answered to the modal of the panel as it is, and put into
+    a page of its own (delete-category.twig) for a plain visit or a deletion that was refused.
+
+    A category with subcategories is not deleted: the dialog says so and offers nothing to submit.
+    Otherwise its files go with it, the ones waiting for a moderator too.
+
+    @var string title
+    @var string name
+    @var int    subcategories
+    @var int    files         Files right in it, the ones waiting for a moderator included.
+    @var string error         Empty unless the deletion was refused.
+    @var string form_action
+    @var string back_url      The tree of the downloads.
+#}
+{% embed '@admin/components/ui/dialog.twig' with {
+    title: title,
+    action: form_action,
+    close_url: back_url,
+    name: name,
+    subcategories: subcategories,
+    files: files,
+    error: error,
+} only %}
+    {% block body %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error} only %}
+        <p class="fw-semibold">{{ name }}</p>
+
+        {% if subcategories > 0 %}
+            <div class="alert alert-warning mb-0">
+                {{ n__('It holds %d subsection: delete it first.', 'It holds %d subsections: delete them first.', subcategories)|format(subcategories) }}
+            </div>
+        {% elseif files > 0 %}
+            <div class="alert alert-danger mb-0">
+                {{ n__('Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone.', 'Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone.', files)|format(files) }}
+            </div>
+        {% else %}
+            <div class="alert alert-danger mb-0">{{ __('The section is empty. This cannot be undone.') }}</div>
+        {% endif %}
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>
+        <button type="submit" class="btn btn-danger"{% if subcategories > 0 %} disabled{% endif %}>
+            {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+            {{ __('Delete') }}
+        </button>
+    {% endblock %}
+{% endembed %}

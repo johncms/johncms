@@ -1514,7 +1514,9 @@ msgid "Everybody signed in"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
-#: modules/johncms/downloads/templates/admin/index.twig:15
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
+#: modules/johncms/downloads/templates/admin/category-form.twig:24
+#: modules/johncms/downloads/templates/admin/index.twig:19
 msgid "Open on the site"
 msgstr ""
 

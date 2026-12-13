@@ -1,0 +1,129 @@
+{#
+    A category of the downloads, new or saved: its title and description on the left; where it
+    stands, who uploads into it and the facts on the right. The folder on disk is named once, when
+    the category is created, and so is its parent.
+
+    @var string form_action
+    @var bool   is_new
+    @var array  fields          parent, title, folder, description, uploads_allowed, extensions.
+    @var array  errors          Field => messages, from the last attempt.
+    @var list   parents         id, title — the top level and every category; empty for a saved one.
+    @var bool   can_set_rules   The visitor may decide who uploads into the category and what.
+    @var string extensions      Every extension a category may allow, joined into one line.
+    @var array  facts           id, directory, slug, subcategories, files; null for a new one.
+    @var string site_url        The category on the site; empty for a new one.
+    @var string list_url        The tree of the downloads.
+    @var string success_message Empty unless a save has just succeeded.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_actions %}
+    {% if site_url %}
+        <a class="btn btn-secondary" href="{{ site_url }}" target="_blank" rel="noopener">
+            {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
+            {{ d__('admin', 'Open on the site') }}
+        </a>
+    {% endif %}
+{% endblock %}
+
+{% block content %}
+    {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
+    {% if errors is not empty %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: __('The section is not saved: check the fields marked below.')} only %}
+    {% endif %}
+
+    <form method="post" action="{{ form_action }}" id="category-form">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+
+        <div class="row g-3">
+            <div class="col-xl-8 d-flex flex-column gap-3">
+                <div class="card">
+                    <div class="card-body d-flex flex-column gap-3">
+                        <div>
+                            <label class="form-label" for="category-title">{{ __('Title to display') }}</label>
+                            <input type="text" class="form-control form-control-lg{{ errors.title is defined ? ' is-invalid' }}" id="category-title" name="title" value="{{ fields.title }}" maxlength="200"{% if not is_new %} required{% endif %}>
+                            {% include '@theme/components/field-errors.twig' with {errors: errors.title|default([])} only %}
+                            {% if is_new %}
+                                <div class="form-text">{{ __('Left empty, the section is shown under the name of its folder.') }}</div>
+                            {% endif %}
+                        </div>
+                        <div>
+                            <label class="form-label" for="category-description">{{ __('Description') }}</label>
+                            <textarea class="form-control{{ errors.description is defined ? ' is-invalid' }}" id="category-description" name="description" rows="4" maxlength="500">{{ fields.description }}</textarea>
+                            {% include '@theme/components/field-errors.twig' with {errors: errors.description|default([])} only %}
+                        </div>
+                    </div>
+                </div>
+
+                {% if can_set_rules %}
+                    <div class="card">
+                        <div class="card-header">
+                            {% include '@admin/components/ui/icon.twig' with {name: 'upload', size: 15, class: 'text-body-tertiary'} only %}
+                            {{ __('Uploads of the members') }}
+                        </div>
+                        <div class="card-body d-flex flex-column gap-3">
+                            <div class="form-check form-switch">
+                                <input type="checkbox" class="form-check-input" role="switch" name="uploads_allowed" value="1" id="category-uploads"{% if fields.uploads_allowed %} checked{% endif %}>
+                                <label class="form-check-label" for="category-uploads">{{ __('Allow users to upload files') }}</label>
+                            </div>
+                            <div>
+                                <label class="form-label" for="category-extensions">{{ __('Allowed extensions') }}</label>
+                                <input type="text" class="form-control font-monospace{{ errors.extensions is defined ? ' is-invalid' }}" id="category-extensions" name="extensions" value="{{ fields.extensions }}" aria-describedby="category-extensions-help">
+                                {% include '@theme/components/field-errors.twig' with {errors: errors.extensions|default([])} only %}
+                                <div class="form-text" id="category-extensions-help">{{ __('Separated by commas, from these: %s')|format(extensions) }}</div>
+                            </div>
+                        </div>
+                    </div>
+                {% endif %}
+            </div>
+
+            <div class="col-xl-4 d-flex flex-column gap-3">
+                {% if is_new %}
+                    <div class="card">
+                        <div class="card-header">
+                            {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 15, class: 'text-body-tertiary'} only %}
+                            {{ __('Place in the tree') }}
+                        </div>
+                        <div class="card-body d-flex flex-column gap-3">
+                            <div>
+                                <label class="form-label" for="category-parent">{{ __('Parent section') }}</label>
+                                <select class="form-select{{ errors.parent is defined ? ' is-invalid' }}" id="category-parent" name="parent">
+                                    {% for parent in parents %}
+                                        <option value="{{ parent.id }}"{% if parent.id == fields.parent %} selected{% endif %}>{{ parent.title }}</option>
+                                    {% endfor %}
+                                </select>
+                                {% include '@theme/components/field-errors.twig' with {errors: errors.parent|default([])} only %}
+                            </div>
+                            <div>
+                                <label class="form-label" for="category-folder">{{ __('Folder name') }}</label>
+                                <input type="text" class="form-control font-monospace{{ errors.folder is defined ? ' is-invalid' }}" id="category-folder" name="folder" value="{{ fields.folder }}" maxlength="100" pattern="[0-9a-zA-Z]+" required aria-describedby="category-folder-help">
+                                {% include '@theme/components/field-errors.twig' with {errors: errors.folder|default([])} only %}
+                                <div class="form-text" id="category-folder-help">{{ __('Only latin characters and numbers') }}. {{ __('The folder and the parent cannot be changed later.') }}</div>
+                            </div>
+                        </div>
+                    </div>
+                {% endif %}
+
+                {% if facts %}
+                    <div class="card">
+                        <div class="card-header">
+                            {% include '@admin/components/ui/icon.twig' with {name: 'info', size: 15, class: 'text-body-tertiary'} only %}
+                            {{ __('About the section') }}
+                        </div>
+                        <div class="card-body">
+                            {% include '@admin/components/ui/facts.twig' with {items: [
+                                {label: 'ID', value: '#' ~ facts.id},
+                                {label: __('Folder'), value: facts.directory},
+                                {label: __('Address'), value: facts.slug},
+                                {label: __('Subsections'), value: facts.subcategories|format_number},
+                                {label: __('Files'), value: facts.files|format_number},
+                            ]} only %}
+                        </div>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+
+        {% include '@admin/components/ui/form-footer.twig' with {form: 'category-form', cancel_url: list_url, close: true, sticky: true} only %}
+    </form>
+{% endblock %}

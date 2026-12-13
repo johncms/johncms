@@ -78,7 +78,6 @@ final readonly class DownloadCategoryController
                 'sections' => count($categories),
                 'files'    => $totalFiles,
             ],
-            'files_inside' => DownloadFile::query()->where('refid', $category->id)->count(),
             'total_new'    => $totalNew,
             'new_url'      => '/downloads/new/?id=' . $category->id,
             'categories'   => $categories,

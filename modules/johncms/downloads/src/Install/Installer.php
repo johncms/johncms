@@ -29,7 +29,7 @@ class Installer extends \Johncms\Modules\Installer
         // selected by the user running the installer (falls back to the English source strings).
         $this->loadTranslations();
 
-        // Physical storage: category directories live under upload/downloads/files, matching CreateCategoryController.
+        // Physical storage: category directories live under upload/downloads/files, matching SaveDownloadCategoryUseCase.
         // `dir` is stored as a relative path (resolved against the project root at runtime).
         $baseRelative = 'upload/downloads/files';
         $baseAbsolute = UPLOAD_PATH . 'downloads' . DS . 'files';

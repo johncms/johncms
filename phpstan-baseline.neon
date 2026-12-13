@@ -234,11 +234,6 @@ parameters:
 			count: 1
 			path: modules/johncms/downloads/src/Application/Controllers/DeleteFileController.php
 
-		-
-			message: '#^Cannot call method save\(\) on stdClass\.$#'
-			identifier: method.nonObject
-			count: 1
-			path: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php
 
 		-
 			message: '#^Parameter \#1 \$file of method Johncms\\Modules\\Downloads\\Application\\Services\\DownloadFilePathService\:\:getFileUrl\(\) expects Johncms\\Modules\\Downloads\\Domain\\Models\\DownloadFile, stdClass given\.$#'

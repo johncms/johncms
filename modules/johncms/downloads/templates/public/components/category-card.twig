@@ -1,10 +1,9 @@
 {#
-    A category in the catalogue. The title link stretches over the card; the buttons of a
-    moderator stay above it.
+    A category in the catalogue. The title link stretches over the card; the link of a moderator
+    to the category in the panel stays above it.
 
-    @var category    array See CatalogPresenter::categories().
-    @var can_manage  bool
-    @var can_reorder bool  More than one category on the level.
+    @var category   array See CatalogPresenter::categories().
+    @var can_manage bool
 #}
 <article class="card site-dl-card">
     <div class="card-body site-dl-card__body">
@@ -19,39 +18,9 @@
         </div>
         {% if can_manage %}
             <div class="site-dl-card__actions">
-                {% if can_reorder %}
-                    {% for direction in ['up', 'down'] %}
-                        {% set edge = direction == 'up' ? category.is_first : category.is_last %}
-                        <form method="post" action="{{ category.sort_url }}">
-                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                            <input type="hidden" name="direction" value="{{ direction }}">
-                            <button type="submit" class="site-icon-button" title="{{ direction == 'up' ? __('Up') : __('Down') }}" aria-label="{{ direction == 'up' ? __('Up') : __('Down') }}"{% if edge %} disabled{% endif %}>
-                                {% include '@theme/components/icon.twig' with {name: 'chevron-' ~ direction, size: 13} only %}
-                            </button>
-                        </form>
-                    {% endfor %}
-                {% endif %}
                 <a class="site-icon-button" href="{{ category.edit_url }}" title="{{ __('Edit') }}" aria-label="{{ __('Edit') }}">
                     {% include '@theme/components/icon.twig' with {name: 'pencil', size: 13} only %}
                 </a>
-                {% if category.has_children %}
-                    <button type="button" class="site-icon-button" disabled title="{{ __('Delete the subsections first') }}" aria-label="{{ __('Delete the subsections first') }}">
-                        {% include '@theme/components/icon.twig' with {name: 'trash-2', size: 13} only %}
-                    </button>
-                {% else %}
-                    {% include '@downloads/public/components/delete-form.twig' with {
-                        action: category.delete_url,
-                        fields: {},
-                        question: __('Delete the section “%s”?')|format(category.rus_name),
-                        text: category.files_inside > 0
-                            ? n__('Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone.', 'Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone.', category.files_inside)|format(category.files_inside)
-                            : __('The section is empty. This cannot be undone.'),
-                        label: __('Delete'),
-                        class: 'site-icon-button site-icon-button--danger',
-                        icon: 'trash-2',
-                        icon_only: true,
-                    } only %}
-                {% endif %}
             </div>
         {% endif %}
     </div>

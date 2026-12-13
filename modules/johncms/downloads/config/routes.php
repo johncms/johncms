@@ -3,12 +3,12 @@
 declare(strict_types=1);
 
 use Johncms\Modules\Downloads\Application\Controllers\AdditionalFilesController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryFormController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryOrderController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\DeleteCategoryController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsDashboardController;
 use Johncms\Modules\Downloads\Application\Controllers\DownloadPathController;
 use Johncms\Modules\Downloads\Application\Controllers\IndexController;
-use Johncms\Modules\Downloads\Application\Controllers\CreateCategoryController;
-use Johncms\Modules\Downloads\Application\Controllers\DeleteCategoryController;
-use Johncms\Modules\Downloads\Application\Controllers\EditCategoryController;
 use Johncms\Modules\Downloads\Application\Controllers\RecountController;
 use Johncms\Modules\Downloads\Application\Controllers\ScanDirectoryController;
 use Johncms\Modules\Downloads\Application\Controllers\FilesModerationController;
@@ -82,12 +82,6 @@ return static function (RouteCollection $router): void {
         $r->post('/downloads/moderation/accept-all', [FilesModerationController::class, 'acceptAll'])
             ->name('downloads.moderation.accept_all')
             ->addMiddleware(RequireConfirmationMiddleware::class);
-        $r->map(['GET', 'POST'], '/downloads/categories/create', CreateCategoryController::class)->name('downloads.create_category');
-        $r->map(['GET', 'POST'], '/downloads/categories/{id:number}/edit', EditCategoryController::class)->name('downloads.edit_category');
-        $r->post('/downloads/categories/{id:number}/sort', [EditCategoryController::class, 'sort'])->name('downloads.sort_category');
-        $r->post('/downloads/categories/{id:number}/delete', DeleteCategoryController::class)
-            ->name('downloads.delete_category')
-            ->addMiddleware(RequireConfirmationMiddleware::class);
         $r->post('/downloads/recount', RecountController::class)->name('downloads.recount');
         $r->map(['GET', 'POST'], '/downloads/scan-dir', ScanDirectoryController::class)->name('downloads.scan_dir');
         // Deletes the records of every file and folder missing on disk, in the whole downloads.
@@ -98,10 +92,17 @@ return static function (RouteCollection $router): void {
         ->addMiddleware(DownloadsAccessMiddleware::class)
         ->addMiddleware(DownloadsAdminMiddleware::class);
 
-    // The downloads in the panel. Asks the permission of the module rather than admin.access: a
-    // moderator of the downloads works here without being let into the rest of the panel.
+    // The downloads in the panel: admin.access lets the visitor into the panel, the permission of the
+    // module opens this section of it.
     $admin = $router->group('', function (RouteCollection $r): void {
         $r->get('/admin/downloads', DownloadsDashboardController::class)->name('downloads.admin.index');
+        $r->get('/admin/downloads/categories/new', [CategoryFormController::class, 'create'])->name('downloads.admin.categories.new');
+        $r->post('/admin/downloads/categories/new', [CategoryFormController::class, 'store'])->name('downloads.admin.categories.store');
+        $r->get('/admin/downloads/categories/{id:number}/edit', [CategoryFormController::class, 'edit'])->name('downloads.admin.categories.edit');
+        $r->post('/admin/downloads/categories/{id:number}/edit', [CategoryFormController::class, 'update'])->name('downloads.admin.categories.update');
+        $r->post('/admin/downloads/categories/{id:number}/order', CategoryOrderController::class)->name('downloads.admin.categories.order');
+        $r->get('/admin/downloads/categories/{id:number}/delete', [DeleteCategoryController::class, 'index'])->name('downloads.admin.categories.delete');
+        $r->post('/admin/downloads/categories/{id:number}/delete', [DeleteCategoryController::class, 'delete'])->name('downloads.admin.categories.delete.run');
     });
     $admin->permission(DownloadsPermissions::MODERATE)->adminArea();
 

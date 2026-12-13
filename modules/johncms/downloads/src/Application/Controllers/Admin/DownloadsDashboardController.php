@@ -4,19 +4,25 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Application\Controllers\Admin;
 
+use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Downloads\Application\Services\CategoryTreeRowMapper;
+use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\NavChain;
 
 /**
- * The downloads in the panel. Its screens move here from the pages of the catalog one by one;
- * until then this page counts what waits for the staff and leads to it.
+ * The downloads in the panel: what waits for the staff, and the whole tree of the categories,
+ * each under its parent. The other screens move here from the pages of the catalog one by one.
  */
 final readonly class DownloadsDashboardController
 {
     public function __construct(
         private NavChain $navChain,
         private DownloadFileRepositoryInterface $files,
+        private DownloadCategoryRepositoryInterface $categories,
+        private CategoryTreeRowMapper $rowMapper,
+        private Session $session,
     ) {
     }
 
@@ -26,14 +32,18 @@ final readonly class DownloadsDashboardController
         $this->navChain->add($title);
 
         return new ViewResponse('@downloads/admin/index.twig', [
-            'title'          => $title,
-            'page_title'     => $title,
-            'module_menu'    => ['/admin/downloads' => true],
-            'new_files'      => $this->files->countNewFiles(),
-            'awaiting'       => $this->files->countAwaitingModeration(),
-            'catalog_url'    => '/downloads/',
-            'new_files_url'  => '/downloads/new/',
-            'moderation_url' => '/downloads/moderation',
+            'title'            => $title,
+            'page_title'       => $title,
+            'module_menu'      => ['/admin/downloads' => true],
+            'new_files'        => $this->files->countNewFiles(),
+            'awaiting'         => $this->files->countAwaitingModeration(),
+            'catalog_url'      => '/downloads/',
+            'new_files_url'    => '/downloads/new/',
+            'moderation_url'   => '/downloads/moderation',
+            'rows'             => $this->rowMapper->map($this->categories->tree()),
+            'add_category_url' => '/admin/downloads/categories/new',
+            // A category deleted or reordered after saving reports here.
+            'success_message'  => (string) $this->session->getFlash('success_message'),
         ]);
     }
 }

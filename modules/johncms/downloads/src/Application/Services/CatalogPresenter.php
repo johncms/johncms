@@ -49,27 +49,9 @@ final readonly class CatalogPresenter
             ->pluck('last_time', 'dir')
             ->all();
 
-        // A category with subcategories cannot be deleted; one query tells which ones have them.
-        $withChildren = DownloadCategory::query()
-            ->whereIn('refid', $categories->pluck('id')->all())
-            ->distinct()
-            ->pluck('refid')
-            ->map(static fn (mixed $id): int => (int) $id)
-            ->all();
-
-        // Deleting a category deletes every file in it, the ones waiting for a moderator too, so
-        // its question counts them all rather than the published total of the card.
-        $filesInside = DownloadFile::query()
-            ->whereIn('refid', $categories->pluck('id')->all())
-            ->groupBy('refid')
-            ->selectRaw('refid, COUNT(*) AS files')
-            ->pluck('files', 'refid')
-            ->all();
-
         $cards = [];
-        $last = count($categories) - 1;
 
-        foreach ($categories->values() as $position => $category) {
+        foreach ($categories as $category) {
             $lastTime = $this->lastTime((string) $category->dir, $lastByDir);
             $cards[] = [
                 'id'          => $category->id,
@@ -78,13 +60,7 @@ final readonly class CatalogPresenter
                 'total'       => (int) $category->total,
                 'url'         => $this->categoryPathService->getCategoryUrl($category),
                 'last_date'   => $lastTime > 0 ? $this->dateFormatter->day($lastTime) : '',
-                'sort_url'    => '/downloads/categories/' . $category->id . '/sort',
-                'edit_url'    => '/downloads/categories/' . $category->id . '/edit',
-                'delete_url'  => '/downloads/categories/' . $category->id . '/delete',
-                'is_first'    => $position === 0,
-                'is_last'     => $position === $last,
-                'has_children' => in_array($category->id, $withChildren, true),
-                'files_inside' => (int) ($filesInside[$category->id] ?? 0),
+                'edit_url'    => '/admin/downloads/categories/' . $category->id . '/edit',
             ];
         }
 

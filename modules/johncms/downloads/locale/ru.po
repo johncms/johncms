@@ -1373,3 +1373,72 @@ msgstr "Действия"
 msgid "Delete File"
 msgstr "Удалить файл"
 
+msgid "The section was saved"
+msgstr "Раздел сохранён"
+
+msgid "The section was deleted"
+msgstr "Раздел удалён"
+
+msgid "Top level"
+msgstr "Верхний уровень"
+
+msgid "Add subsection"
+msgstr "Добавить подраздел"
+
+msgid "A folder with this name already exists or cannot be created"
+msgstr "Папка с таким именем уже есть или не может быть создана"
+
+msgid "List the extensions the members may upload"
+msgstr "Перечислите расширения, которые могут загружать участники"
+
+msgid "The section is not saved: check the fields marked below."
+msgstr "Раздел не сохранён: проверьте отмеченные ниже поля."
+
+msgid "Left empty, the section is shown under the name of its folder."
+msgstr "Если оставить пустым, раздел будет показан под именем своей папки."
+
+msgid "Uploads of the members"
+msgstr "Загрузки участников"
+
+msgid "Separated by commas, from these: %s"
+msgstr "Через запятую, из этих: %s"
+
+msgid "Place in the tree"
+msgstr "Место в дереве"
+
+msgid "Parent section"
+msgstr "Родительский раздел"
+
+msgid "The folder and the parent cannot be changed later."
+msgstr "Папку и родителя потом изменить нельзя."
+
+msgid "About the section"
+msgstr "О разделе"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "Address"
+msgstr "Адрес"
+
+msgid "The downloads have no sections yet"
+msgstr "В загрузках пока нет разделов"
+
+msgid "Create a folder: the files of the downloads go into it."
+msgstr "Создайте папку: в неё попадут файлы загрузок."
+
+msgid "Section"
+msgstr "Раздел"
+
+msgid "Uploads"
+msgstr "Загрузки"
+
+msgid "Members upload"
+msgstr "Загружают участники"
+
+msgid "It holds %d subsection: delete it first."
+msgid_plural "It holds %d subsections: delete them first."
+msgstr[0] "В нём %d подраздел: сначала удалите его."
+msgstr[1] "В нём %d подраздела: сначала удалите их."
+msgstr[2] "В нём %d подразделов: сначала удалите их."
+msgstr[3] "В нём %d подразделов: сначала удалите их."

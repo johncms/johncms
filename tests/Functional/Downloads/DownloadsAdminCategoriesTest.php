@@ -1,0 +1,193 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Tests\Functional\Downloads;
+
+use Johncms\Auth\Authorization\CorePermissions;
+use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
+use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
+use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
+use Johncms\Users\User;
+use Symfony\Component\HttpFoundation\Response;
+use Tests\Functional\FunctionalTestCase;
+use Tests\Support\Fixture;
+use Tests\Support\FunctionalUserFactory;
+
+/**
+ * The categories of the downloads are managed in the panel: a new one is a folder made in the
+ * folder of its parent, a saved one keeps its folder, the upload rules are set only by whoever
+ * may decide them, and a category with subcategories is not deleted.
+ */
+final class DownloadsAdminCategoriesTest extends FunctionalTestCase
+{
+    private string $directory;
+
+    private User $moderator;
+
+    protected function setUp(): void
+    {
+        parent::setUp();
+
+        $this->directory = sys_get_temp_dir() . '/johncms-functional-' . bin2hex(random_bytes(4));
+        mkdir($this->directory);
+        $this->moderator = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, DownloadsPermissions::MODERATE]);
+    }
+
+    protected function tearDown(): void
+    {
+        foreach (array_reverse(glob($this->directory . '/{,*/}*', GLOB_BRACE | GLOB_ONLYDIR) ?: []) as $folder) {
+            @rmdir($folder);
+        }
+        @rmdir($this->directory);
+
+        parent::tearDown();
+    }
+
+    public function testTheTreeShowsEveryCategoryUnderItsParent(): void
+    {
+        $parent = $this->category('Programs', 'programs', 0, $this->directory);
+        $this->category('Archivers', 'archivers', $parent, $this->directory . '/programs');
+
+        $response = $this->handleRequest('/admin/downloads', cookies: $this->actingAs($this->moderator));
+        $body = (string) $response->getContent();
+
+        self::assertSame(Response::HTTP_OK, $response->getStatusCode());
+        self::assertStringContainsString('Programs', $body);
+        self::assertStringContainsString('Archivers', $body);
+        self::assertStringContainsString('--depth: 1', $body, 'A subcategory is indented under its parent.');
+        self::assertStringContainsString('href="/admin/downloads/categories/new"', $body);
+    }
+
+    public function testANewCategoryIsAFolderInTheFolderOfItsParent(): void
+    {
+        $parent = $this->category('Programs', 'programs', 0, $this->directory);
+        mkdir($this->directory . '/programs');
+
+        $response = $this->postForm('/admin/downloads/categories/new', [
+            'parent'      => (string) $parent,
+            'folder'      => 'games',
+            'title'       => 'Games',
+            'description' => 'Something to play',
+        ], $this->moderator);
+
+        $category = DownloadCategory::query()->where('name', 'games')->firstOrFail();
+        self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
+        self::assertSame('/admin/downloads/categories/' . $category->id . '/edit', $response->headers->get('Location'));
+        self::assertSame($parent, (int) $category->refid);
+        self::assertSame($this->directory . '/programs/games', $category->dir);
+        self::assertDirectoryExists($this->directory . '/programs/games');
+        self::assertSame('Something to play', $category->desc);
+        self::assertSame('games', $category->slug);
+        self::assertSame(0, (int) $category->field, 'The upload rules are not for this moderator.');
+    }
+
+    public function testAFolderWithAnythingButLatinLettersAndDigitsIsRefused(): void
+    {
+        $response = $this->postForm('/admin/downloads/categories/new', ['parent' => '0', 'folder' => 'my games', 'title' => 'Games'], $this->moderator);
+
+        self::assertSame(Response::HTTP_OK, $response->getStatusCode(), 'The form comes back with the error.');
+        self::assertFalse(DownloadCategory::query()->where('rus_name', 'Games')->exists());
+    }
+
+    public function testTheUploadRulesAreSetByWhoeverMayDecideThem(): void
+    {
+        $category = $this->category('Music', 'music', 0, $this->directory);
+        $owner = FunctionalUserFactory::createWithPermissions([
+            CorePermissions::ADMIN_ACCESS,
+            DownloadsPermissions::MODERATE,
+            DownloadsPermissions::UPLOAD_RULES_MANAGE,
+        ]);
+
+        $this->postForm('/admin/downloads/categories/' . $category . '/edit', [
+            'title'           => 'Music',
+            'uploads_allowed' => '1',
+            'extensions'      => 'MP3,ogg',
+        ], $owner);
+        self::assertSame(0, (int) DownloadCategory::query()->whereKey($category)->value('field'), 'An extension nobody allows is refused.');
+
+        $this->postForm('/admin/downloads/categories/' . $category . '/edit', [
+            'title'           => 'Music',
+            'uploads_allowed' => '1',
+            'extensions'      => 'MP3, aac ,mp3',
+        ], $owner);
+        $saved = DownloadCategory::query()->findOrFail($category);
+        self::assertSame(1, (int) $saved->field);
+        self::assertSame('mp3, aac', $saved->text, 'Stored the way the upload reads it.');
+
+        $this->postForm('/admin/downloads/categories/' . $category . '/edit', ['title' => 'Songs', 'uploads_allowed' => '0'], $this->moderator);
+        $saved = DownloadCategory::query()->findOrFail($category);
+        self::assertSame('Songs', $saved->rus_name);
+        self::assertSame(1, (int) $saved->field, 'A moderator who may not set the rules keeps them as they are.');
+        self::assertSame('mp3, aac', $saved->text);
+    }
+
+    public function testCategoriesAreReorderedOnTheirLevel(): void
+    {
+        $upper = $this->category('Upper', 'upper', 0, $this->directory, 1);
+        $lower = $this->category('Lower', 'lower', 0, $this->directory, 2);
+
+        $response = $this->postForm('/admin/downloads/categories/' . $lower . '/order', ['direction' => 'up'], $this->moderator);
+
+        self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
+        self::assertSame(1, DownloadCategory::query()->whereKey($lower)->value('sort'));
+        self::assertSame(2, DownloadCategory::query()->whereKey($upper)->value('sort'));
+    }
+
+    public function testACategoryIsDeletedWithItsFilesButNotWithSubcategories(): void
+    {
+        mkdir($this->directory . '/parent');
+        mkdir($this->directory . '/parent/child');
+        $parent = $this->category('Parent', 'parent', 0, $this->directory);
+        $child = $this->category('Child', 'child', $parent, $this->directory . '/parent');
+        Fixture::insert('download__files', ['refid' => $child, 'type' => 2, 'name' => 'gone.zip', 'dir' => $this->directory . '/parent/child', 'rus_name' => 'Gone']);
+
+        $dialog = $this->handleRequest('/admin/downloads/categories/' . $parent . '/delete', cookies: $this->actingAs($this->moderator));
+        self::assertSame(Response::HTTP_OK, $dialog->getStatusCode());
+        self::assertTrue(DownloadCategory::query()->whereKey($parent)->exists(), 'Opening the dialog deletes nothing.');
+
+        $refused = $this->postForm('/admin/downloads/categories/' . $parent . '/delete', [], $this->moderator);
+        self::assertSame(Response::HTTP_OK, $refused->getStatusCode(), 'The dialog comes back with why.');
+        self::assertTrue(DownloadCategory::query()->whereKey($parent)->exists());
+
+        $response = $this->postForm('/admin/downloads/categories/' . $child . '/delete', [], $this->moderator);
+        self::assertSame('/admin/downloads', $response->headers->get('Location'));
+        self::assertFalse(DownloadCategory::query()->whereKey($child)->exists());
+        self::assertFalse(DownloadFile::query()->where('refid', $child)->exists(), 'Its files go with it.');
+        self::assertDirectoryDoesNotExist($this->directory . '/parent/child');
+    }
+
+    public function testTheDialogCountsTheFilesWaitingForAModerator(): void
+    {
+        $category = $this->category('Documents', 'docs', 0, $this->directory);
+        // type 3 waits for a moderator; it is deleted with the category all the same.
+        Fixture::insert('download__files', ['refid' => $category, 'type' => 3, 'name' => 'a.zip', 'dir' => $this->directory . '/docs', 'rus_name' => 'Pending']);
+
+        $dialog = (string) $this->handleRequest('/admin/downloads/categories/' . $category . '/delete', cookies: $this->actingAs($this->moderator))->getContent();
+
+        self::assertMatchesRegularExpression('/\b1\b[^<]*файл/u', $dialog);
+    }
+
+    public function testTheCatalogLeadsToThePanelInsteadOfItsOwnForms(): void
+    {
+        $category = $this->category('Programs', 'programs', 0, $this->directory);
+
+        $body = (string) $this->handleRequest('/downloads/', cookies: $this->actingAs($this->moderator))->getContent();
+
+        self::assertStringContainsString('href="/admin/downloads/categories/' . $category . '/edit"', $body);
+        self::assertStringNotContainsString('/downloads/categories/', str_replace('/admin/downloads/categories/', '', $body));
+        self::assertSame(Response::HTTP_NOT_FOUND, $this->handleRequest('/downloads/categories/create', cookies: $this->actingAs($this->moderator))->getStatusCode());
+    }
+
+    private function category(string $title, string $folder, int $parent, string $baseDirectory, ?int $sort = null): int
+    {
+        return Fixture::insert('download__category', [
+            'refid'    => $parent,
+            'name'     => $folder,
+            'slug'     => $folder,
+            'dir'      => $baseDirectory . '/' . $folder,
+            'rus_name' => $title,
+            'sort'     => $sort ?? 0,
+        ]);
+    }
+}

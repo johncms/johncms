@@ -1,0 +1,63 @@
+// The tree of the downloads (downloads::admin/index): every category under its parent, indented by
+// how deep it stands; a top-level one reads as the head of what follows it.
+
+.admin-downloads-tree {
+  td {
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+  td:first-child {
+    width: 100%;
+    min-width: 16rem;
+    white-space: normal;
+  }
+}
+.admin-downloads-tree__section {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  padding-left: calc(var(--depth, 0) * 1.5rem);
+}
+.admin-downloads-tree__icon {
+  flex: none;
+  margin-top: 0.125rem;
+  color: var(--fg-dim);
+}
+.admin-downloads-tree__text {
+  min-width: 0;
+}
+.admin-downloads-tree__name {
+  color: var(--fg);
+
+  &:hover {
+    color: var(--accent);
+    text-decoration: none;
+  }
+}
+.admin-downloads-tree__description {
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: var(--fg-dim);
+}
+.admin-downloads-tree__root {
+  > td {
+    background-color: color-mix(in oklab, var(--fg) 2.5%, transparent);
+  }
+
+  .admin-downloads-tree__name {
+    font-weight: 600;
+  }
+
+  .admin-downloads-tree__icon {
+    color: var(--fg-muted);
+  }
+}
+.admin-downloads-tree__count {
+  color: var(--fg-muted);
+  font-variant-numeric: tabular-nums;
+}
+.admin-downloads-tree__actions {
+  display: flex;
+  justify-content: flex-end;
+}

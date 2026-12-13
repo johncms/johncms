@@ -1,11 +1,15 @@
 {#
-    The downloads in the panel: what waits for the staff, and the way to the catalog.
+    The downloads in the panel: what waits for the staff, and the whole tree of the categories,
+    each under its parent and indented by how deep it stands.
 
-    @var int    new_files      Files added over the last days.
-    @var int    awaiting       Files waiting for a moderator.
+    @var int    new_files        Files added over the last days.
+    @var int    awaiting         Files waiting for a moderator.
     @var string catalog_url
     @var string new_files_url
     @var string moderation_url
+    @var array  rows             Built by CategoryTreeRowMapper.
+    @var string add_category_url
+    @var string success_message  Empty unless an action has just been performed.
 #}
 {% extends '@admin/layouts/default.twig' %}
 
@@ -14,11 +18,68 @@
         {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
         {{ d__('admin', 'Open on the site') }}
     </a>
+    <a class="btn btn-primary" href="{{ add_category_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'plus', size: 14} only %}
+        {{ __('Create Folder') }}
+    </a>
 {% endblock %}
 
 {% block content %}
+    {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
+
     <div class="admin-stats">
         {% include '@admin/components/ui/stat-card.twig' with {label: __('New Files'), value: new_files, url: new_files_url} only %}
         {% include '@admin/components/ui/stat-card.twig' with {label: __('Waiting for moderation'), value: awaiting, url: moderation_url, tone: awaiting ? 'danger' : ''} only %}
+    </div>
+
+    <div class="card">
+        {% if rows is empty %}
+            {% include '@admin/components/ui/empty-state.twig' with {
+                icon: 'folder',
+                title: __('The downloads have no sections yet'),
+                description: __('Create a folder: the files of the downloads go into it.'),
+            } only %}
+        {% else %}
+            <div class="table-responsive">
+                <table class="table table-hover admin-downloads-tree">
+                    <thead>
+                        <tr>
+                            <th scope="col">{{ __('Section') }}</th>
+                            <th scope="col">{{ __('Files') }}</th>
+                            <th scope="col">{{ __('Uploads') }}</th>
+                            <th scope="col"><span class="visually-hidden">{{ __('Actions') }}</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in rows %}
+                            <tr class="{{ row.depth == 0 ? 'admin-downloads-tree__root' }}">
+                                <td>
+                                    <div class="admin-downloads-tree__section" style="--depth: {{ row.depth }}">
+                                        {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 15, class: 'admin-downloads-tree__icon'} only %}
+                                        <div class="admin-downloads-tree__text">
+                                            <a class="admin-downloads-tree__name" href="{{ row.edit_url }}">{{ row.title }}</a>
+                                            {% if row.description %}
+                                                <div class="admin-downloads-tree__description">{{ row.description }}</div>
+                                            {% endif %}
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="admin-downloads-tree__count">{{ row.files|format_number }}</td>
+                                <td>
+                                    {% if row.uploads %}
+                                        <span class="badge rounded-pill badge-dot text-bg-light">{{ __('Members upload') }}</span>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    <div class="admin-downloads-tree__actions">
+                                        {% include '@admin/components/ui/row-actions.twig' with {actions: row.actions, label: __('Actions')} only %}
+                                    </div>
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% endif %}
     </div>
 {% endblock %}
