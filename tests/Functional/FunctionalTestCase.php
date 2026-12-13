@@ -98,6 +98,12 @@ abstract class FunctionalTestCase extends TestCase
     ): Response {
         $request = Request::create($uri, $method, $parameters, $cookies, $files, $server);
 
+        // Symfony gives every request it creates an English browser, and the language of the
+        // browser picks the language of a guest. A test that means a browser language passes it.
+        if (! array_key_exists('HTTP_ACCEPT_LANGUAGE', $server)) {
+            $request->headers->remove('Accept-Language');
+        }
+
         // Legacy code still reads the superglobals directly — checkRedirect() through
         // pageNotFound() and UserStat. Keep them in sync with the request under test until all of
         // it goes through Request.

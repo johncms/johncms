@@ -61,6 +61,42 @@ final class LocaleResolverTest extends TestCase
         self::assertSame('ru', $this->session->get('lng'));
     }
 
+    public function testTheLanguageOfTheBrowserIsUsedWhenTheSiteOffersIt(): void
+    {
+        $locale = $this->resolve('/', new User(), 'ru-RU,ru;q=0.9');
+
+        self::assertSame('ru', $locale);
+        self::assertFalse($this->session->has('lng'), 'The language of the browser is not remembered.');
+    }
+
+    public function testTheFirstOfferedLanguageOfTheBrowserWins(): void
+    {
+        self::assertSame('ru', $this->resolve('/', new User(), 'de;q=1, en;q=0.5, ru;q=0.8'));
+    }
+
+    public function testABrowserWithoutAnOfferedLanguageGetsTheSystemLocale(): void
+    {
+        ConfigRepository::init(
+            [
+                'johncms' => [
+                    'lng'      => 'ru',
+                    'lng_list' => ['en' => 'English', 'ru' => 'Russian'],
+                ],
+            ]
+        );
+
+        self::assertSame('ru', $this->resolve('/', new User(), 'de-DE,fr;q=0.8'));
+    }
+
+    public function testTheProfileAndTheSessionComeBeforeTheBrowser(): void
+    {
+        self::assertSame('ru', $this->resolve('/', $this->userWithLocale('ru'), 'en'));
+
+        $this->session->set('lng', 'en');
+
+        self::assertSame('en', $this->resolve('/', new User(), 'ru'));
+    }
+
     public function testTheSystemLocaleIsTheFallback(): void
     {
         self::assertSame('en', $this->resolve('/', new User()));
@@ -87,10 +123,16 @@ final class LocaleResolverTest extends TestCase
         $resolver->resolve();
     }
 
-    private function resolve(string $uri, User $user): string
+    private function resolve(string $uri, User $user, ?string $acceptLanguage = null): string
     {
+        $request = Request::create($uri);
+
+        if ($acceptLanguage !== null) {
+            $request->headers->set('Accept-Language', $acceptLanguage);
+        }
+
         $stack = new RequestStack();
-        $stack->push(Request::create($uri));
+        $stack->push($request);
 
         return (new LocaleResolver($stack, $this->session, CurrentUserFactory::withProfile($user)))->resolve();
     }

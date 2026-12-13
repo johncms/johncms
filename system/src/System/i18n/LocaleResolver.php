@@ -20,7 +20,8 @@ use Symfony\Component\HttpFoundation\RequestStack;
 
 /**
  * The language of the request being served: the ?setlng parameter, then what the visitor picked
- * earlier in this session, then the language of their profile, then the system default.
+ * earlier in this session, then the language of their profile, then the first language of their
+ * browser the site offers, then the system default.
  *
  * A service of its own rather than a step of TranslatorServiceFactory: the translator is shared
  * and outlives the request, so the locale has to be recomputed for every request instead of being
@@ -61,7 +62,26 @@ final readonly class LocaleResolver
             return $userLocale;
         }
 
+        $browserLocale = $this->browserLocale($localeList);
+
+        if ($browserLocale !== null) {
+            return $browserLocale;
+        }
+
         return $systemLocale;
+    }
+
+    /**
+     * Whether the language of this visitor comes from their browser: nothing they chose — by a
+     * link, in this session or in their profile — decides it. A choice is always in the session
+     * once resolve() has run, so the answer is read there. A cache that keeps such a page has to
+     * keep one per Accept-Language.
+     */
+    public function followsBrowser(): bool
+    {
+        $locale = $this->session->get('lng');
+
+        return ! is_string($locale) || ! array_key_exists($locale, config('johncms.lng_list', []));
     }
 
     /**
@@ -77,6 +97,27 @@ final readonly class LocaleResolver
         $this->session->set('lng', $locale);
 
         return true;
+    }
+
+    /**
+     * The first language of the Accept-Language header, in the order of preference the browser
+     * gives, that the site offers. Only the language counts, not the region: zh-CN and zh-TW both
+     * open the Chinese of the site. Nothing is stored, so a visitor who changes the language of
+     * their system sees the site follow it.
+     *
+     * @param array<string, mixed> $localeList
+     */
+    private function browserLocale(array $localeList): ?string
+    {
+        foreach ($this->request()->getLanguages() as $language) {
+            $code = strtolower(explode('_', $language)[0]);
+
+            if (array_key_exists($code, $localeList)) {
+                return $code;
+            }
+        }
+
+        return null;
     }
 
     private function request(): Request

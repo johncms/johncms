@@ -133,6 +133,12 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
             // are attached here, where a response finally exists to carry them.
             $this->cookieQueue->applyTo($response);
 
+            // The language of a visitor who chose none comes from Accept-Language, so a shared cache
+            // must not hand the page in one language to a browser asking for another.
+            if ($this->localeResolver->followsBrowser()) {
+                $response->setVary('Accept-Language', false);
+            }
+
             return $response;
         } finally {
             // Pop even when handleRaw() throws (catch = false), or the stack grows by one request
