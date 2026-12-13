@@ -55,6 +55,6 @@ crowdin-upload:
 
 crowdin-upload-translations:
 	@echo "Uploading translations to Crowdin (branch ${CROWDIN_BRANCH})"
-	@crowdin upload translations --branch ${CROWDIN_BRANCH} --auto-approve-imported
+	@crowdin upload translations --branch ${CROWDIN_BRANCH} --auto-approve-imported --import-eq-suggestions
 
 crowdin-upload-all: crowdin-upload crowdin-upload-translations

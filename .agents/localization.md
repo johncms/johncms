@@ -26,7 +26,7 @@ Crowdin CLI runs **on the host** (not in the container) and is driven by `crowdi
 
 ```bash
 make crowdin-upload                # upload sources (.pot)
-make crowdin-upload-translations   # upload translations (.po), approved on import
+make crowdin-upload-translations   # upload translations (.po), approved on import, those equal to the source included
 make crowdin-upload-all            # both, in the correct order
 make crowdin-download              # download translations from Crowdin into .po
 ```
