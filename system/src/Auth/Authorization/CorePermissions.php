@@ -131,7 +131,9 @@ final class CorePermissions implements PermissionProviderInterface
                 self::GROUP,
                 d__('system', 'Access the admin panel'),
                 $adminGroup,
-                $seniorStaff
+                // The moderator of a module works in the section of the module; the entrance opens
+                // no other screen of the panel by itself.
+                [SystemRole::DownloadsModerator->value, ...$seniorStaff]
             ),
             new PermissionDefinition(
                 self::ADMIN_SETTINGS_MANAGE,

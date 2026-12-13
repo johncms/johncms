@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Functional\Downloads;
 
 use Johncms\Auth\Authorization\CorePermissions;
+use Johncms\Auth\Authorization\SystemRole;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
@@ -29,6 +30,24 @@ final class DownloadsAdminSectionTest extends FunctionalTestCase
         self::assertStringNotContainsString('href="/admin/users"', $body);
         self::assertStringNotContainsString('href="/admin/bans"', $body);
         self::assertStringNotContainsString('href="/admin/ads"', $body);
+    }
+
+    /**
+     * The built-in role is given what its work needs: the entrance and the section, nothing more.
+     */
+    public function testTheModeratorRoleOfTheDownloadsWorksInTheSection(): void
+    {
+        $moderator = FunctionalUserFactory::create([], [SystemRole::DownloadsModerator->value]);
+
+        $response = $this->handleRequest('/admin/downloads', cookies: $this->actingAs($moderator));
+        $body = (string) $response->getContent();
+
+        self::assertSame(Response::HTTP_OK, $response->getStatusCode());
+        self::assertStringNotContainsString('href="/admin/users"', $body);
+        self::assertSame(
+            Response::HTTP_FORBIDDEN,
+            $this->handleRequest('/admin/forum', cookies: $this->actingAs($moderator))->getStatusCode()
+        );
     }
 
     public function testThePermissionOfTheModuleDoesNotOpenThePanel(): void
