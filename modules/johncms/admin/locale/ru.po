@@ -2472,6 +2472,7 @@ msgid_plural "%d accounts deleted"
 msgstr[0] "Удалён %d аккаунт"
 msgstr[1] "Удалено %d аккаунта"
 msgstr[2] "Удалено %d аккаунтов"
+msgstr[3] "Удалено %d аккаунтов"
 
 msgid "The cleanup removes the accounts that were registered long ago, have not been seen for months and left next to nothing on the site."
 msgstr "Очистка удаляет аккаунты, которые зарегистрированы давно, не появлялись на сайте месяцами и почти ничего после себя не оставили."
@@ -2538,6 +2539,7 @@ msgid_plural "%d accounts are removed together with everything they left on the 
 msgstr[0] "Будет удалён %d аккаунт вместе со всем, что он оставил на сайте."
 msgstr[1] "Будет удалено %d аккаунта вместе со всем, что они оставили на сайте."
 msgstr[2] "Будет удалено %d аккаунтов вместе со всем, что они оставили на сайте."
+msgstr[3] "Будет удалено %d аккаунтов вместе со всем, что они оставили на сайте."
 
 msgid "The day delay applies all the time."
 msgstr "Всегда действует дневная задержка."
@@ -2604,6 +2606,7 @@ msgid_plural "%d votes are deleted, and the karma of every account goes back to 
 msgstr[0] "Будет удалён %d голос, а карма каждого аккаунта обнулится."
 msgstr[1] "Будет удалено %d голоса, а карма каждого аккаунта обнулится."
 msgstr[2] "Будет удалено %d голосов, а карма каждого аккаунта обнулится."
+msgstr[3] "Будет удалено %d голосов, а карма каждого аккаунта обнулится."
 
 msgid "This cannot be undone."
 msgstr "Это нельзя отменить."
