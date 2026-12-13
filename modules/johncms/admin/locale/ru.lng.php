@@ -899,6 +899,7 @@
       'Confirm all' => 'Подтвердить всех',
       'Manage the advertisement' => 'Управлять рекламой',
       'Rebuild the catalogue of the smilies' => 'Пересобирать каталог смайлов',
+      'Comments in the albums' => 'Комментарии в альбомах',
     ),
   ),
 );

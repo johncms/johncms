@@ -3890,3 +3890,6 @@ msgstr "Управлять рекламой"
 
 msgid "Rebuild the catalogue of the smilies"
 msgstr "Пересобирать каталог смайлов"
+
+msgid "Comments in the albums"
+msgstr "Комментарии в альбомах"

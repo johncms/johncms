@@ -69,7 +69,7 @@ final class AlbumDiscussionTest extends FunctionalTestCase
         $photoUrl = '/album/photo/' . $this->photoId;
         $this->comment($reader->id);
 
-        $this->withConfig(['johncms' => ['mod_down_comm' => false]], function () use ($owner, $reader, $photoUrl): void {
+        $this->withConfig(['johncms' => ['mod_album_comm' => false]], function () use ($owner, $reader, $photoUrl): void {
             $index = (string) $this->handleRequest('/album', cookies: $owner)->getContent();
             self::assertStringNotContainsString('/album/top/recent-comments', $index);
             $page = (string) $this->handleRequest($photoUrl, cookies: $owner)->getContent();

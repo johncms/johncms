@@ -359,6 +359,12 @@
       'The numbers of files shown beside the sections are counted again.' => 'Числа файлов рядом с разделами будут пересчитаны.',
       'The records of the files and folders deleted from the disk are removed from the whole downloads.' => 'Записи о файлах и папках, удалённых с диска, будут убраны из всех загрузок.',
       'The same markup as in the description of a file on the site.' => 'Та же разметка, что и в описании файла на сайте.',
+      'Comments in the downloads' => 'Комментарии в загрузках',
+      'Settings are saved successfully' => 'Настройки успешно сохранены',
+      'ERROR: Can not write file `system.local.php`' => 'ОШИБКА: Невозможно записать system.local.php',
+      'Settings' => 'Настройки',
+      'Downloads settings' => 'Настройки загрузок',
+      'Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway.' => 'Если выключить, комментарии к файлам увидят только те, чья роль позволяет видеть комментарии в любом случае.',
     ),
   ),
 );

@@ -7,6 +7,7 @@ use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryFormControll
 use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryOrderController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DeleteCategoryController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsDashboardController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsSettingsController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\ImportFileController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\MaintenanceController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\ModerationController;
@@ -26,6 +27,7 @@ use Johncms\Modules\Downloads\Application\Controllers\SearchController;
 use Johncms\Modules\Downloads\Application\Controllers\TopFilesController;
 use Johncms\Modules\Downloads\Application\Controllers\TopUsersController;
 use Johncms\Modules\Downloads\Application\Controllers\UserFilesController;
+use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Comments\CommentRoutes;
 use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Modules\Downloads\Application\Comments\DownloadsCommentSubject;
@@ -106,6 +108,13 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/downloads/categories/{id:number}/delete', [DeleteCategoryController::class, 'delete'])->name('downloads.admin.categories.delete.run');
     });
     $admin->permission(DownloadsPermissions::MODERATE)->adminArea();
+
+    // The settings change the site as a whole, so they are for whoever manages its settings.
+    $settings = $router->group('', function (RouteCollection $r): void {
+        $r->get('/admin/downloads/settings', [DownloadsSettingsController::class, 'form'])->name('downloads.admin.settings');
+        $r->post('/admin/downloads/settings', [DownloadsSettingsController::class, 'save'])->name('downloads.admin.settings.save');
+    });
+    $settings->permission(CorePermissions::ADMIN_SETTINGS_MANAGE)->adminArea();
 
     // Slug-based catch-all — must be registered last so specific routes take priority
     $router->group('', function (RouteCollection $r): void {

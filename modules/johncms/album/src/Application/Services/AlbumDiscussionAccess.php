@@ -15,13 +15,13 @@ final readonly class AlbumDiscussionAccess
 
     public function allowsReading(): bool
     {
-        return (bool) config('johncms.mod_down_comm')
+        return (bool) config('johncms.mod_album_comm')
             || $this->access->allows(AlbumPermissions::COMMENTS_ALWAYS_VIEW);
     }
 
     public function allowsReadingFor(Identity $identity): bool
     {
-        return (bool) config('johncms.mod_down_comm')
+        return (bool) config('johncms.mod_album_comm')
             || $this->access->allowsFor($identity, AlbumPermissions::COMMENTS_ALWAYS_VIEW);
     }
 }

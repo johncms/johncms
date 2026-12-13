@@ -7,6 +7,8 @@ namespace Symfony\Component\DependencyInjection\Loader\Configurator;
 use Johncms\Modules\Downloads\Application\StructuredData\FileStructuredData;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
+use Johncms\Modules\Downloads\Domain\Repository\DownloadsSettingsRepositoryInterface;
+use Johncms\Modules\Downloads\Infrastructure\Config\LocalDownloadsSettingsRepository;
 use Johncms\Modules\Downloads\Infrastructure\Persistence\Repository\DownloadCategoryRepository;
 use Johncms\Modules\Downloads\Infrastructure\Persistence\Repository\DownloadFileRepository;
 
@@ -42,4 +44,5 @@ return static function (ContainerConfigurator $container): void {
 
     $services->set(DownloadFileRepositoryInterface::class, DownloadFileRepository::class)->public();
     $services->set(DownloadCategoryRepositoryInterface::class, DownloadCategoryRepository::class)->public();
+    $services->set(DownloadsSettingsRepositoryInterface::class, LocalDownloadsSettingsRepository::class)->autowire()->public();
 };

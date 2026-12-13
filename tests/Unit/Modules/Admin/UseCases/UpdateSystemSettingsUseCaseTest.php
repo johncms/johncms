@@ -31,7 +31,7 @@ final class UpdateSystemSettingsUseCaseTest extends TestCase
             personalDataPolicyUrl: '',
             cookiePolicyUrl: '',
             libraryComments: true,
-            downloadsComments: true,
+            albumComments: true,
             registrationModeration: false,
             homepageWelcome: '<b>Welcome</b>',
         );

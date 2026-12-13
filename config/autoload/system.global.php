@@ -71,6 +71,7 @@ return [
         // so these stay settings; they are edited in /admin/settings.
         'mod_lib_comm'            => true,
         'mod_down_comm'           => true,
+        'mod_album_comm'          => true,
         // Deprecated: who may open a module and write in it is a permission of the guest and the
         // user roles. Kept only so that auth:migrate-legacy-access can read what a site had; they
         // are read nowhere else and disappear with the numeric access levels.

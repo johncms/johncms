@@ -4,6 +4,8 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Application\Controllers\Admin;
 
+use Johncms\Auth\Authorization\AccessCheckerInterface;
+use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\Services\CategoryTreeRowMapper;
@@ -23,6 +25,7 @@ final readonly class DownloadsDashboardController
         private DownloadCategoryRepositoryInterface $categories,
         private CategoryTreeRowMapper $rowMapper,
         private Session $session,
+        private AccessCheckerInterface $accessChecker,
     ) {
     }
 
@@ -41,6 +44,8 @@ final readonly class DownloadsDashboardController
             'new_files_url'    => '/downloads/new/',
             'moderation_url'   => '/admin/downloads/moderation',
             'maintenance_url'  => '/admin/downloads/maintenance',
+            // The settings are for the site owner only.
+            'settings_url'     => $this->accessChecker->allows(CorePermissions::ADMIN_SETTINGS_MANAGE) ? '/admin/downloads/settings' : '',
             'rows'             => $this->rowMapper->map($this->categories->tree()),
             'add_category_url' => '/admin/downloads/categories/new',
             // A category deleted or reordered after saving reports here.

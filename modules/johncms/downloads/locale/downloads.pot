@@ -9,7 +9,8 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:122
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:139
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:85
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsDashboardController.php:31
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsDashboardController.php:34
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:83
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:75
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:131
@@ -158,7 +159,7 @@ msgid "The section was saved"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:121
-#: modules/johncms/downloads/templates/admin/index.twig:28
+#: modules/johncms/downloads/templates/admin/index.twig:35
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:17
 msgid "Create Folder"
 msgstr ""
@@ -176,6 +177,18 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:90
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:24
 msgid "Delete Folder"
+msgstr ""
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:41
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr ""
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:44
+msgid "Settings are saved successfully"
+msgstr ""
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:50
+msgid "Downloads settings"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:37
@@ -205,7 +218,7 @@ msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:76
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:130
-#: modules/johncms/downloads/templates/admin/index.twig:20
+#: modules/johncms/downloads/templates/admin/index.twig:27
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:21
 msgid "Downloads maintenance"
 msgstr ""
@@ -361,7 +374,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:69
-#: modules/johncms/downloads/templates/admin/index.twig:36
+#: modules/johncms/downloads/templates/admin/index.twig:43
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
 msgstr ""
@@ -821,7 +834,7 @@ msgid "Subsections"
 msgstr ""
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:119
-#: modules/johncms/downloads/templates/admin/index.twig:53
+#: modules/johncms/downloads/templates/admin/index.twig:60
 #: modules/johncms/downloads/templates/admin/maintenance.twig:51
 #: modules/johncms/downloads/templates/public/components/category-card.twig:14
 #: modules/johncms/downloads/templates/public/favorites.twig:18
@@ -904,35 +917,39 @@ msgstr ""
 msgid "Choose screenshot"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/index.twig:37
-msgid "Waiting for moderation"
+#: modules/johncms/downloads/templates/admin/index.twig:22
+msgid "Settings"
 msgstr ""
 
 #: modules/johncms/downloads/templates/admin/index.twig:44
+msgid "Waiting for moderation"
+msgstr ""
+
+#: modules/johncms/downloads/templates/admin/index.twig:51
 msgid "The downloads have no sections yet"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/index.twig:45
+#: modules/johncms/downloads/templates/admin/index.twig:52
 msgid "Create a folder: the files of the downloads go into it."
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/index.twig:52
+#: modules/johncms/downloads/templates/admin/index.twig:59
 msgid "Section"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/index.twig:54
+#: modules/johncms/downloads/templates/admin/index.twig:61
 msgid "Uploads"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/index.twig:55
-#: modules/johncms/downloads/templates/admin/index.twig:80
+#: modules/johncms/downloads/templates/admin/index.twig:62
+#: modules/johncms/downloads/templates/admin/index.twig:87
 #: modules/johncms/downloads/templates/admin/moderation.twig:37
 #: modules/johncms/downloads/templates/admin/moderation.twig:51
 #: modules/johncms/downloads/templates/public/view.twig:217
 msgid "Actions"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/index.twig:75
+#: modules/johncms/downloads/templates/admin/index.twig:82
 msgid "Members upload"
 msgstr ""
 
@@ -1005,6 +1022,20 @@ msgstr ""
 msgid "Date"
 msgstr ""
 
+#: modules/johncms/downloads/templates/admin/settings.twig:24
+#: modules/johncms/downloads/templates/public/components/file-row.twig:22
+#: modules/johncms/downloads/templates/public/view.twig:169
+msgid "Comments"
+msgstr ""
+
+#: modules/johncms/downloads/templates/admin/settings.twig:30
+msgid "Comments in the downloads"
+msgstr ""
+
+#: modules/johncms/downloads/templates/admin/settings.twig:31
+msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
+msgstr ""
+
 #: modules/johncms/downloads/templates/public/additional-files.twig:16
 msgid "Current files"
 msgstr ""
@@ -1066,11 +1097,6 @@ msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:13
 msgid "New"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/components/file-row.twig:22
-#: modules/johncms/downloads/templates/public/view.twig:169
-msgid "Comments"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
