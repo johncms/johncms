@@ -9,22 +9,14 @@
 {% extends '@admin/layouts/guest.twig' %}
 
 {% block content %}
-    <div class="min-vh-100 d-flex align-items-center">
-        <div class="card w-100 mx-auto" style="max-width: 500px;">
-            <div class="card-body">
-                <form method="post">
-                    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                    <div class="text-center mb-2">
-                        <img src="{{ asset('images/logo.svg') }}" alt="logo" style="max-width: 200px;" class="img-fluid">
-                    </div>
+    <h1 class="admin-auth__title">{{ __('Authorization') }}</h1>
 
-                    {% include '@theme/components/captcha.twig' with {captcha: captcha, errors: []} only %}
-                    <input type="hidden" name="n" value="{{ user_login }}"/>
-                    <input type="hidden" name="p" value="{{ user_pass }}"/>
-                    {% if remember %}<input type="hidden" name="mem" value="1"/>{% endif %}
-                    <input type="submit" name="login" value="{{ __('Continue') }}" class="btn btn-primary"/>
-                </form>
-            </div>
-        </div>
-    </div>
+    <form method="post" class="admin-auth__form">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+        {% include '@theme/components/captcha.twig' with {captcha: captcha, errors: []} only %}
+        <input type="hidden" name="n" value="{{ user_login }}">
+        <input type="hidden" name="p" value="{{ user_pass }}">
+        {% if remember %}<input type="hidden" name="mem" value="1">{% endif %}
+        <button type="submit" name="login" value="1" class="btn btn-primary btn-lg w-100">{{ __('Continue') }}</button>
+    </form>
 {% endblock %}

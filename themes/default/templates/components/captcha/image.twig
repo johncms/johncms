@@ -6,9 +6,9 @@
 #}
 <div class="form-group">
     {% if captcha.params.image %}
-        <img class="d-block mb-2" alt="{{ __('Verification code') }}" src="{{ captcha.params.image }}">
+        <img class="d-block mb-2" alt="{{ d__('system', 'Verification code') }}" src="{{ captcha.params.image }}">
     {% endif %}
-    <label for="{{ captcha.fieldName }}">{{ __('Enter verification code') }}</label>
+    <label for="{{ captcha.fieldName }}">{{ d__('system', 'Enter verification code') }}</label>
     <input type="text"
            class="form-control {{ errors ? 'is-invalid' }}"
            maxlength="{{ captcha.params.length }}"
@@ -16,10 +16,10 @@
            id="{{ captcha.fieldName }}"
            autocomplete="off"
            required
-           placeholder="{{ __('Verification code') }}"
+           placeholder="{{ d__('system', 'Verification code') }}"
     >
     {% include '@theme/components/field-errors.twig' with {errors: errors} only %}
     <div class="text-muted small">
-        {{ __('If you cannot see the image code, enable graphics in your browser and refresh this page') }}
+        {{ d__('system', 'If you cannot see the image code, enable graphics in your browser and refresh this page') }}
     </div>
 </div>

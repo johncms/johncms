@@ -48,15 +48,16 @@ final readonly class UsersController
 
         $userLogin = trim($request->body('n', ''));
         $userPass = trim($request->body('p', ''));
+        $remember = $request->hasBody('mem');
 
         if (! $request->hasBody('login')) {
-            return $this->loginForm([], $userLogin);
+            return $this->loginForm([], $userLogin, $remember);
         }
 
         $errors = $this->missingFields($userLogin, $userPass);
 
         if ($errors !== []) {
-            return $this->loginForm($errors, $userLogin);
+            return $this->loginForm($errors, $userLogin, $remember);
         }
 
         $result = $this->authenticateUser->execute(
@@ -66,16 +67,17 @@ final readonly class UsersController
         return match ($result->status) {
             LoginStatus::Success => $this->handleSuccess($request, (int) $result->userId, $userLogin),
             LoginStatus::CaptchaRequired => $this->captchaForm($request, $userLogin, $userPass),
-            LoginStatus::CaptchaMismatch => $this->loginForm([__('The security code is not correct')], $userLogin),
+            LoginStatus::CaptchaMismatch => $this->loginForm([__('The security code is not correct')], $userLogin, $remember),
             LoginStatus::TooManyAttempts => $this->loginForm(
                 [sprintf(__('Too many attempts. Try again in %s.'), $this->waitTime($result->retryAfter))],
-                $userLogin
+                $userLogin,
+                $remember
             ),
             // An account still waiting for its address to be confirmed or for approval has no
             // business here, and saying which of the two it is would confirm the login exists.
             LoginStatus::EmailNotConfirmed,
             LoginStatus::ModerationPending,
-            LoginStatus::InvalidCredentials => $this->loginForm([__('Authorization failed')], $userLogin),
+            LoginStatus::InvalidCredentials => $this->loginForm([__('Authorization failed')], $userLogin, $remember),
         };
     }
 
@@ -116,7 +118,7 @@ final readonly class UsersController
     private function handleSuccess(Request $request, int $userId, string $userLogin): Response|ViewResponse
     {
         if (! $this->mayEnterAdminPanel($userId)) {
-            return $this->loginForm([__('Access denied')], $userLogin, Response::HTTP_FORBIDDEN);
+            return $this->loginForm([__('Access denied')], $userLogin, $request->hasBody('mem'), Response::HTTP_FORBIDDEN);
         }
 
         $this->signInManager->signIn($userId, $request->hasBody('mem'), $request);
@@ -138,13 +140,14 @@ final readonly class UsersController
     /**
      * @param array<int, string> $errors
      */
-    private function loginForm(array $errors, string $userLogin, int $status = Response::HTTP_OK): ViewResponse
+    private function loginForm(array $errors, string $userLogin, bool $remember, int $status = Response::HTTP_OK): ViewResponse
     {
         return new ViewResponse(
             '@admin/login.twig',
             $this->pageMeta() + [
                 'errors'     => $errors,
                 'user_login' => $userLogin,
+                'remember'   => $remember,
             ],
             $status
         );

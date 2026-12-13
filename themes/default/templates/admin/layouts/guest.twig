@@ -1,14 +1,39 @@
 {#
-    The layout of a page shown before the visitor is let into the panel: no sidebar, no chrome,
-    the content centred on an empty page.
+    The layout of a page shown before the visitor is let into the panel: no sidebar, no top bar,
+    just the brand of the panel and one card centred on the page.
+
+    A page fills content, the body of the card, and may replace footer, the link under the card.
 #}
 {% extends '@admin/layouts/base.twig' %}
 
-{# The page is shown outside the panel, so it keeps the light background of the card. #}
-{% block body_class %}{% endblock %}
-
 {% block body %}
-    <div class="wrapper bg-light">
-        {% block content %}{% endblock %}
-    </div>
+    {% set layout_site_logo = config('johncms.site_logo_url', '') %}
+    <main class="admin-auth">
+        <div class="admin-auth__inner">
+            <div class="admin-auth__brand">
+                {% if layout_site_logo %}
+                    <img class="admin-auth__brand-logo" src="{{ layout_site_logo }}" alt="" width="40" height="40">
+                {% else %}
+                    <span class="admin-auth__brand-mark" aria-hidden="true">J</span>
+                {% endif %}
+                <span class="admin-auth__brand-text">
+                    <span class="admin-auth__brand-name">JohnCMS</span>
+                    <span class="admin-auth__brand-sub">{{ d__('admin', 'Admin Panel') }}</span>
+                </span>
+            </div>
+
+            <div class="card admin-auth__card">
+                <div class="card-body">
+                    {% block content %}{% endblock %}
+                </div>
+            </div>
+
+            {% block footer %}
+                <a class="admin-auth__back" href="/">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'arrow-left', size: 14} only %}
+                    {{ d__('admin', 'Back to the site') }}
+                </a>
+            {% endblock %}
+        </div>
+    </main>
 {% endblock %}
