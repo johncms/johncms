@@ -22,17 +22,18 @@ docker exec $(docker ps -q -f name=johncms.php-fpm) composer translate
 
 ## Crowdin — Manual Commands
 
-Crowdin CLI runs **on the host** (not in the container) and is driven by `crowdin.yml`. Targets live in the `makefile` and default to the `9.x` branch (`CROWDIN_BRANCH`):
+Crowdin CLI runs **on the host** (not in the container) and is driven by `crowdin.yml`. Targets live in the `makefile` and work with the Crowdin branch named in `CROWDIN_BRANCH`, which defaults to the version of this git branch (`10.x`):
 
 ```bash
 make crowdin-upload                # upload sources (.pot)
-make crowdin-upload-translations   # upload translations (.po)
+make crowdin-upload-translations   # upload translations (.po), approved on import
 make crowdin-upload-all            # both, in the correct order
 make crowdin-download              # download translations from Crowdin into .po
 ```
 
 Rules:
 
+* **One Crowdin branch per version.** Each release branch of git syncs with the Crowdin branch of the same name: `10.x` with `10.x`, `9.x` with `9.x`, and each sets its own default of `CROWDIN_BRANCH` in the `makefile`. Never upload the sources of one version into the branch of another: Crowdin drops the strings the upload lacks, and the other version loses their translations. A temporary feature branch syncs nowhere: its strings go up from the release branch once merged.
 * **Sources first, translations second.** `crowdin upload translations` can only attach translations to strings that already exist in Crowdin, so new or changed msgids must be uploaded as `.pot` first. `make crowdin-upload-all` does this in order.
 * Uploading sources and uploading translations are **separate commands** — `crowdin upload` alone only pushes sources and will not publish your `.po` edits.
 * Do **not** run any Crowdin command on your own initiative. Uploading and downloading are outward-facing actions; run them only when explicitly asked.
@@ -45,6 +46,16 @@ Rules:
 * `.po` files are the only localization files that may be edited manually. Translate only the languages you were explicitly asked to; do not machine-translate the remaining languages on your own initiative.
 * After changing a `.po` file, always run `composer translate` to regenerate the matching `.lng.php` and commit both together.
 * When editing a `.po`, change **only the `msgstr` lines you are translating**. Do not reformat the file, rewrap lines, or reorder entries — tools like `polib` rewrite whole files by default and produce huge, unreviewable diffs.
+
+## Languages of the CMS
+
+The languages of the CMS are those of the Crowdin project, one code each (`%two_letters_code%`: `pt` is pt-BR, `zh` is zh-TW, `sr` is sr-CS). A language is installed by its `system/locale/<code>.ini` (`name` is the endonym in short form, `version`); the administrator enables the ones on offer in the panel, and the installer offers all installed. A language added to Crowdin also needs:
+
+* the `.ini` above;
+* its Open Graph locale in `SeoRuntime::LOCALES`;
+* its code in `TextDirection::RIGHT_TO_LEFT` when it is written from right to left (the layouts read `app.is_rtl`, the installer `is_rtl`).
+
+Its `.po` files arrive with `make crowdin-download`.
 
 ## Translation Functions
 

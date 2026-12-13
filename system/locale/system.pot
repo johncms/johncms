@@ -950,8 +950,8 @@ msgstr ""
 msgid "Enter the comment text"
 msgstr ""
 
-#: system/src/Comments/Controllers/CommentsController.php:156
-#: themes/default/templates/components/comments/comment.twig:76
+#: system/src/Comments/Controllers/CommentsController.php:157
+#: themes/default/templates/components/comments/comment.twig:75
 #: themes/default/templates/components/style-guide/examples/button-states.twig:11
 #: themes/default/templates/components/style-guide/examples/button-states.twig:13
 #: themes/default/templates/components/style-guide/examples/confirm.twig:23
@@ -1087,7 +1087,7 @@ msgstr ""
 #: system/src/Http/Controller/ExternalAuthController.php:185
 #: system/src/Http/Controller/ExternalAuthController.php:194
 #: themes/default/templates/components/sidebar-user-menu.twig:9
-#: modules/johncms/homepage/templates/public/index.twig:19
+#: modules/johncms/homepage/templates/public/index.twig:28
 msgid "Registration"
 msgstr ""
 
@@ -1186,9 +1186,9 @@ msgstr ""
 msgid "The operation was committed, but follow-up actions failed. Check the logs and rebuild derived data; do not repeat the operation."
 msgstr ""
 
-#: system/src/Http/PageMeta.php:18
-#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:97
-#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:106
+#: system/src/Http/PageMeta.php:26
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:103
+#: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:112
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:378
 msgid "Page"
 msgstr ""
@@ -1209,7 +1209,7 @@ msgid_plural "You can mention at most %d users in one message."
 msgstr[0] ""
 
 #: system/src/NavChain.php:76
-#: themes/default/templates/admin/pages/errors/403.twig:21
+#: themes/default/templates/admin/pages/errors/403.twig:19
 #: themes/default/templates/components/sidebar-main-menu.twig:13
 #: themes/default/templates/pages/errors/403.twig:19
 #: themes/default/templates/pages/errors/409.twig:14
@@ -1443,12 +1443,12 @@ msgid "'%hostname%' does not appear to have any valid MX or A records for the em
 msgstr ""
 
 #: themes/default/templates/admin/components/topbar.twig:9
-#: themes/default/templates/admin/components/topbar.twig:50
+#: themes/default/templates/admin/components/topbar.twig:54
 msgid "Set Light Theme"
 msgstr ""
 
 #: themes/default/templates/admin/components/topbar.twig:9
-#: themes/default/templates/admin/components/topbar.twig:49
+#: themes/default/templates/admin/components/topbar.twig:53
 msgid "Set Dark Theme"
 msgstr ""
 
@@ -1457,9 +1457,9 @@ msgstr ""
 msgid "Select language"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:58
-#: themes/default/templates/admin/components/topbar.twig:59
-#: themes/default/templates/admin/components/topbar.twig:74
+#: themes/default/templates/admin/components/topbar.twig:62
+#: themes/default/templates/admin/components/topbar.twig:63
+#: themes/default/templates/admin/components/topbar.twig:78
 #: themes/default/templates/admin/components/ui/toasts.twig:7
 #: themes/default/templates/components/site-topbar.twig:15
 #: themes/default/templates/components/site-topbar.twig:45
@@ -1468,7 +1468,7 @@ msgstr ""
 msgid "Notifications"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:94
+#: themes/default/templates/admin/components/topbar.twig:98
 #: themes/default/templates/components/site-topbar.twig:67
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:28
 #: modules/johncms/admin/src/Application/Controllers/LogoutController.php:22
@@ -1538,7 +1538,7 @@ msgid "If you cannot see the image code, enable graphics in your browser and ref
 msgstr ""
 
 #: themes/default/templates/components/comments/comment.twig:11
-#: themes/default/templates/components/comments/comment.twig:38
+#: themes/default/templates/components/comments/comment.twig:37
 #: themes/default/templates/components/comments/discussion.twig:49
 msgid "Unknown author"
 msgstr ""
@@ -1551,15 +1551,15 @@ msgstr ""
 msgid "Online"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:27
+#: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited by %s, %s"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:27
+#: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:37
+#: themes/default/templates/components/comments/comment.twig:36
 #: themes/default/templates/components/comments/discussion.twig:48
 #: modules/johncms/forum/templates/public/components/message.twig:52
 #: modules/johncms/forum/templates/public/components/message.twig:59
@@ -1570,20 +1570,20 @@ msgstr ""
 msgid "In answer to:"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:54
+#: themes/default/templates/components/comments/comment.twig:53
 #: themes/default/templates/components/style-guide/examples/button-states.twig:20
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:4
 msgid "Reply"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:60
+#: themes/default/templates/components/comments/comment.twig:59
 #: modules/johncms/guestbook/templates/public/components/entry.twig:58
 msgid "Quote"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:81
-#: themes/default/templates/components/comments/comment.twig:86
-#: themes/default/templates/components/comments/comment.twig:92
+#: themes/default/templates/components/comments/comment.twig:80
+#: themes/default/templates/components/comments/comment.twig:85
+#: themes/default/templates/components/comments/comment.twig:91
 #: themes/default/templates/components/style-guide/examples/button-states.twig:22
 #: themes/default/templates/components/style-guide/examples/confirm.twig:3
 #: themes/default/templates/components/style-guide/examples/confirm.twig:4
@@ -1592,7 +1592,7 @@ msgstr ""
 msgid "Delete"
 msgstr ""
 
-#: themes/default/templates/components/comments/comment.twig:97
+#: themes/default/templates/components/comments/comment.twig:96
 msgid "All of the author"
 msgstr ""
 
@@ -1657,6 +1657,21 @@ msgstr ""
 
 #: themes/default/templates/components/impersonation-banner.twig:15
 msgid "Return to my account"
+msgstr ""
+
+#: themes/default/templates/components/message-link.twig:11
+#: themes/default/templates/components/share.twig:31
+msgid "Copy link"
+msgstr ""
+
+#: themes/default/templates/components/message-link.twig:12
+#: themes/default/templates/components/share.twig:21
+msgid "Link copied"
+msgstr ""
+
+#: themes/default/templates/components/message-link.twig:12
+#: themes/default/templates/components/share.twig:22
+msgid "Could not copy the link."
 msgstr ""
 
 #: themes/default/templates/components/moderator-meta-list.twig:19
@@ -1732,20 +1747,9 @@ msgstr ""
 msgid "Odnoklassniki"
 msgstr ""
 
-#: themes/default/templates/components/share.twig:21
-msgid "Link copied"
-msgstr ""
-
-#: themes/default/templates/components/share.twig:22
-msgid "Could not copy the link."
-msgstr ""
-
+#: themes/default/templates/components/share.twig:23
 #: themes/default/templates/components/share.twig:25
 msgid "Share"
-msgstr ""
-
-#: themes/default/templates/components/share.twig:31
-msgid "Copy link"
 msgstr ""
 
 #: themes/default/templates/components/sidebar-main-menu.twig:10
@@ -1757,7 +1761,7 @@ msgstr ""
 #: themes/default/templates/components/sidebar-user-menu.twig:6
 #: themes/default/templates/components/site-topbar.twig:73
 #: modules/johncms/forum/templates/public/topic.twig:329
-#: modules/johncms/homepage/templates/public/index.twig:22
+#: modules/johncms/homepage/templates/public/index.twig:31
 msgid "Log In"
 msgstr ""
 
@@ -2166,15 +2170,15 @@ msgstr ""
 msgid "If you receive this mail by mistake, just ignore this letter"
 msgstr ""
 
-#: themes/default/templates/layouts/base.twig:61
+#: themes/default/templates/layouts/base.twig:83
 msgid "Download"
 msgstr ""
 
-#: themes/default/templates/layouts/base.twig:62
+#: themes/default/templates/layouts/base.twig:84
 msgid "Loading image…"
 msgstr ""
 
-#: themes/default/templates/layouts/base.twig:63
+#: themes/default/templates/layouts/base.twig:85
 msgid "The image could not be loaded."
 msgstr ""
 

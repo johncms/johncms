@@ -35,6 +35,7 @@ msgstr ""
 #: system/src/Http/AdminAreaContext.php:33
 #: themes/default/templates/admin/layouts/default.twig:30
 #: themes/default/templates/admin/layouts/default.twig:34
+#: themes/default/templates/admin/layouts/guest.twig:21
 #: themes/default/templates/components/site-topbar.twig:53
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:22
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:22
@@ -303,13 +304,14 @@ msgstr ""
 msgid "Menu"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:81
+#: themes/default/templates/admin/components/topbar.twig:85
 msgid "My profile"
 msgstr ""
 
-#: themes/default/templates/admin/components/topbar.twig:87
+#: themes/default/templates/admin/components/topbar.twig:91
 #: themes/default/templates/admin/layouts/default.twig:49
 #: themes/default/templates/admin/layouts/default.twig:51
+#: themes/default/templates/admin/layouts/guest.twig:34
 msgid "Back to the site"
 msgstr ""
 
@@ -1222,40 +1224,39 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:120
-#: modules/johncms/admin/templates/login.twig:35
-#: modules/johncms/admin/templates/login.twig:43
+#: modules/johncms/admin/templates/login.twig:34
 #: modules/johncms/admin/templates/mail-settings.twig:76
 msgid "Password"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:69
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:71
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:72
 #, php-format
 msgid "Too many attempts. Try again in %s."
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:78
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:80
 msgid "Authorization failed"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:90
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:92
 msgid "You have not entered login"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:94
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:96
 msgid "You have not entered password"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:108
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:110
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] ""
 
-#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:119
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:121
 #: modules/johncms/admin/src/Application/Middlewares/AdminAccessMiddleware.php:54
 #: modules/johncms/admin/src/Application/Middlewares/SuperAdminAccessMiddleware.php:55
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:37
@@ -1264,9 +1265,9 @@ msgstr[0] ""
 msgid "Access denied"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:172
-#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:173
-#: modules/johncms/admin/templates/login.twig:46
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:175
+#: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:176
+#: modules/johncms/admin/templates/login.twig:51
 msgid "Login"
 msgstr ""
 
@@ -2616,42 +2617,42 @@ msgid "Language"
 msgstr ""
 
 #: modules/johncms/admin/templates/languages.twig:29
-#: modules/johncms/admin/templates/languages.twig:44
+#: modules/johncms/admin/templates/languages.twig:46
 msgid "Default"
 msgstr ""
 
 #: modules/johncms/admin/templates/languages.twig:30
-#: modules/johncms/admin/templates/languages.twig:48
+#: modules/johncms/admin/templates/languages.twig:50
 msgid "On the site"
 msgstr ""
 
-#: modules/johncms/admin/templates/languages.twig:66
+#: modules/johncms/admin/templates/languages.twig:68
 msgid "How it works"
 msgstr ""
 
-#: modules/johncms/admin/templates/languages.twig:69
+#: modules/johncms/admin/templates/languages.twig:71
 msgid "The default language is the one a guest sees first. It is always on the site."
 msgstr ""
 
-#: modules/johncms/admin/templates/languages.twig:70
+#: modules/johncms/admin/templates/languages.twig:72
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
 msgstr ""
 
-#: modules/johncms/admin/templates/languages.twig:71
+#: modules/johncms/admin/templates/languages.twig:73
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
 msgstr ""
 
-#: modules/johncms/admin/templates/login-captcha.twig:25
+#: modules/johncms/admin/templates/login-captcha.twig:12
+#: modules/johncms/admin/templates/login.twig:12
+msgid "Authorization"
+msgstr ""
+
+#: modules/johncms/admin/templates/login-captcha.twig:20
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:64
 msgid "Continue"
 msgstr ""
 
 #: modules/johncms/admin/templates/login.twig:19
-msgid "Authorization"
-msgstr ""
-
-#: modules/johncms/admin/templates/login.twig:23
-#: modules/johncms/admin/templates/login.twig:31
 msgid "Username"
 msgstr ""
 

@@ -2,6 +2,11 @@ msgid ""
 msgstr ""
 "X-Domain: auth\n"
 
+#: modules/johncms/admin/templates/login.twig:47
+#: modules/johncms/auth/templates/public/login.twig:55
+msgid "Remember me"
+msgstr ""
+
 #: modules/johncms/admin/templates/logout-dialog.twig:8
 #: modules/johncms/auth/templates/public/logout.twig:15
 msgid "Are you sure you want to leave the site?"
@@ -205,10 +210,6 @@ msgstr ""
 
 #: modules/johncms/auth/templates/public/login.twig:42
 msgid "Forgot password?"
-msgstr ""
-
-#: modules/johncms/auth/templates/public/login.twig:55
-msgid "Remember me"
 msgstr ""
 
 #: modules/johncms/auth/templates/public/login.twig:66

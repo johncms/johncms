@@ -43,7 +43,7 @@ prepare-dev:
 	@cp -R .docker/certbot/conf/live/test-app.loc .docker/certbot/conf/live/${APP_HOST}
 	@cp .docker/docker-compose.dev.yml ./docker-compose.override.yml
 
-CROWDIN_BRANCH ?= 9.x
+CROWDIN_BRANCH ?= 10.x
 
 crowdin-download:
 	@echo "Downloading translations from Crowdin (branch ${CROWDIN_BRANCH})"
@@ -55,6 +55,6 @@ crowdin-upload:
 
 crowdin-upload-translations:
 	@echo "Uploading translations to Crowdin (branch ${CROWDIN_BRANCH})"
-	@crowdin upload translations --branch ${CROWDIN_BRANCH}
+	@crowdin upload translations --branch ${CROWDIN_BRANCH} --auto-approve-imported
 
 crowdin-upload-all: crowdin-upload crowdin-upload-translations
