@@ -2034,3 +2034,9 @@ msgstr "Перейти к содержимому"
 
 msgid "Scroll page"
 msgstr "Прокрутить страницу"
+
+msgid "Wait for the image upload to finish."
+msgstr "Дождитесь окончания загрузки изображения."
+
+msgid "Close menu"
+msgstr "Закрыть меню"

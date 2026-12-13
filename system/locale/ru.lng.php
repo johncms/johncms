@@ -624,6 +624,8 @@ The number is shown so that support for the old scheme is not removed while it i
       'Menu' => 'Меню',
       'Skip to content' => 'Перейти к содержимому',
       'Scroll page' => 'Прокрутить страницу',
+      'Wait for the image upload to finish.' => 'Дождитесь окончания загрузки изображения.',
+      'Close menu' => 'Закрыть меню',
     ),
   ),
 );

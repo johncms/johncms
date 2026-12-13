@@ -3590,3 +3590,42 @@ msgstr "Текст страницы: описание, подсказка, аб�
 
 msgid "Nobody but the administration sees it."
 msgstr "Его видит только администрация."
+
+msgid "Colors"
+msgstr "Цвета"
+
+msgid "Tables"
+msgstr "Таблицы"
+
+msgid "Navigation"
+msgstr "Навигация"
+
+msgid "Menus and dialogs"
+msgstr "Меню и диалоги"
+
+msgid "Lists of records"
+msgstr "Списки записей"
+
+msgid "Secondary text"
+msgstr "Второстепенный текст"
+
+msgid "A tint of the accent"
+msgstr "Оттенок акцентного цвета"
+
+msgid "Text on the accent"
+msgstr "Текст на акцентном цвете"
+
+msgid "Contents"
+msgstr "Содержание"
+
+msgid "Copy the include"
+msgstr "Скопировать подключение"
+
+msgid "Moderator"
+msgstr "Модератор"
+
+msgid "Fill in the title"
+msgstr "Заполните заголовок"
+
+msgid "The account and everything it wrote will be removed. This cannot be undone."
+msgstr "Аккаунт и всё, что он написал, будут удалены. Это нельзя отменить."
