@@ -3,19 +3,20 @@ msgstr ""
 "X-Domain: downloads\n"
 
 #: modules/johncms/downloads/src/Application/CommentFeed/DownloadsCommentFeedSource.php:48
-#: modules/johncms/downloads/src/Application/Comments/DownloadsCommentSubject.php:62
+#: modules/johncms/downloads/src/Application/Comments/DownloadsCommentSubject.php:78
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:70
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:265
-#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:44
-#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:57
-#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:59
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsDashboardController.php:25
+#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:47
+#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:60
+#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:62
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:40
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:54
 #: modules/johncms/downloads/src/Application/Controllers/DeleteCategoryController.php:30
 #: modules/johncms/downloads/src/Application/Controllers/DeleteCategoryController.php:39
 #: modules/johncms/downloads/src/Application/Controllers/DeleteCategoryController.php:49
 #: modules/johncms/downloads/src/Application/Controllers/DeleteFileController.php:48
-#: modules/johncms/downloads/src/Application/Controllers/DownloadCategoryController.php:42
+#: modules/johncms/downloads/src/Application/Controllers/DownloadCategoryController.php:46
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:47
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:47
@@ -29,48 +30,49 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:77
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:53
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:59
-#: modules/johncms/downloads/src/Application/Controllers/IndexController.php:41
-#: modules/johncms/downloads/src/Application/Controllers/IndexController.php:52
-#: modules/johncms/downloads/src/Application/Controllers/IndexController.php:57
+#: modules/johncms/downloads/src/Application/Controllers/IndexController.php:43
+#: modules/johncms/downloads/src/Application/Controllers/IndexController.php:54
+#: modules/johncms/downloads/src/Application/Controllers/IndexController.php:60
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:74
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:48
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:130
-#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:53
-#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:64
-#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:68
+#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:55
+#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:66
+#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:70
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:45
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:65
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:155
-#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:32
-#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:41
-#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:70
-#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:45
-#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:51
-#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:53
-#: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:55
-#: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:57
-#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:45
-#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:49
-#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:75
-#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:77
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:98
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:120
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:165
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:205
+#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:34
+#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:43
+#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:73
+#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:48
+#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:57
+#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:59
+#: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:58
+#: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:60
+#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:48
+#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:52
+#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:78
+#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:80
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:111
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:137
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:153
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:259
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:19
-#: modules/johncms/downloads/src/Application/Menu/DownloadsMenuItemProvider.php:30
+#: modules/johncms/downloads/src/Application/Menu/DownloadsMenuItemProvider.php:32
+#: modules/johncms/downloads/src/Application/Menu/DownloadsMenuItemProvider.php:47
 #: modules/johncms/downloads/src/Application/Middlewares/DownloadsAdminMiddleware.php:27
 #: modules/johncms/downloads/src/Application/Middlewares/DownloadsAdminMiddleware.php:31
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:39
 #: modules/johncms/downloads/templates/public/components/file-row.twig:18
 #: modules/johncms/downloads/templates/public/components/file-row.twig:20
 #: modules/johncms/downloads/templates/public/scan-dir.twig:39
-#: modules/johncms/downloads/templates/public/view.twig:158
+#: modules/johncms/downloads/templates/public/view.twig:156
 msgid "Downloads"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:73
-#: modules/johncms/downloads/templates/public/view.twig:134
+#: modules/johncms/downloads/templates/public/view.twig:132
 msgid "Additional files"
 msgstr ""
 
@@ -79,7 +81,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:53
 #: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:54
 #: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:75
-#: modules/johncms/downloads/templates/public/view.twig:215
+#: modules/johncms/downloads/templates/public/view.twig:220
 msgid "Edit File"
 msgstr ""
 
@@ -159,17 +161,17 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:72
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:126
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:128
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:201
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:203
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:255
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:257
 msgid "File not found"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:40
-#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:42
+#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:43
+#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:45
 msgid "Comments are disabled"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:56
+#: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:59
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:26
 msgid "Review comments"
 msgstr ""
@@ -190,7 +192,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:45
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:63
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:51
-#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
+#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:53
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:153
 msgid "The directory does not exist"
 msgstr ""
@@ -238,7 +240,7 @@ msgid "Edit Folder"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:51
-#: modules/johncms/downloads/templates/public/view.twig:216
+#: modules/johncms/downloads/templates/public/view.twig:221
 msgid "Managing Screenshots"
 msgstr ""
 
@@ -305,8 +307,8 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/file-row.twig:54
 #: modules/johncms/downloads/templates/public/components/file-row.twig:55
 #: modules/johncms/downloads/templates/public/import.twig:38
-#: modules/johncms/downloads/templates/public/view.twig:120
-#: modules/johncms/downloads/templates/public/view.twig:127
+#: modules/johncms/downloads/templates/public/view.twig:118
+#: modules/johncms/downloads/templates/public/view.twig:125
 msgid "Download"
 msgstr ""
 
@@ -354,7 +356,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:83
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:103
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:115
-#: modules/johncms/downloads/templates/public/view.twig:219
+#: modules/johncms/downloads/templates/public/view.twig:224
 msgid "Move File"
 msgstr ""
 
@@ -366,9 +368,10 @@ msgstr ""
 msgid "The file has been moved"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:49
-#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:65
+#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
+#: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:69
+#: modules/johncms/downloads/templates/admin/index.twig:21
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
 msgstr ""
@@ -389,64 +392,64 @@ msgstr ""
 msgid "Database successfully updated"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:33
-#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:40
+#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:35
+#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:19
-#: modules/johncms/downloads/templates/public/search.twig:27
+#: modules/johncms/downloads/templates/public/search.twig:29
 msgid "Search"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:55
+#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:58
 msgid "The query has to be from 2 to 64 characters long."
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:69
+#: modules/johncms/downloads/src/Application/Controllers/SearchController.php:72
 #, php-format
 msgid "Search results for: %s"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:40
+#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
 msgid "Most Commented"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:41
+#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:44
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:31
 msgid "Most Downloaded"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:42
+#: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:45
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:26
 msgid "Popular Files"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:54
+#: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:21
 msgid "Top Users"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:47
+#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:50
 msgid "User does not exists"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:74
+#: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:77
 msgid "User Files"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:94
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:96
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:107
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:109
 msgid "The file is awaiting moderation"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:240
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:294
 msgid "Vote accepted"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:254
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:308
 msgid "The file is added to the favorites"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:254
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:308
 msgid "The file is removed from the favorites"
 msgstr ""
 
@@ -688,6 +691,11 @@ msgstr ""
 msgid "An example ZIP archive with nested files."
 msgstr ""
 
+#: modules/johncms/downloads/templates/admin/index.twig:22
+#: modules/johncms/downloads/templates/public/moderation.twig:21
+msgid "Waiting for moderation"
+msgstr ""
+
 #: modules/johncms/downloads/templates/public/additional-files.twig:16
 msgid "Current files"
 msgstr ""
@@ -810,7 +818,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/edit-file.twig:28
 #: modules/johncms/downloads/templates/public/import.twig:48
 #: modules/johncms/downloads/templates/public/upload.twig:71
-#: modules/johncms/downloads/templates/public/view.twig:71
+#: modules/johncms/downloads/templates/public/view.twig:72
 msgid "Description"
 msgstr ""
 
@@ -894,7 +902,7 @@ msgid "New"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:23
-#: modules/johncms/downloads/templates/public/view.twig:113
+#: modules/johncms/downloads/templates/public/view.twig:169
 msgid "Comments"
 msgstr ""
 
@@ -903,12 +911,12 @@ msgid "Approve"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:46
-#: modules/johncms/downloads/templates/public/view.twig:225
+#: modules/johncms/downloads/templates/public/view.twig:230
 msgid "Delete the file “%s”?"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:47
-#: modules/johncms/downloads/templates/public/view.twig:226
+#: modules/johncms/downloads/templates/public/view.twig:231
 msgid "Its additional files, screenshots, comments and bookmarks are deleted with it. This cannot be undone."
 msgstr ""
 
@@ -1065,10 +1073,6 @@ msgstr ""
 msgid "Files of the section will appear here."
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/moderation.twig:21
-msgid "Waiting for moderation"
-msgstr ""
-
 #: modules/johncms/downloads/templates/public/moderation.twig:25
 msgid "Approve all files?"
 msgstr ""
@@ -1109,7 +1113,7 @@ msgstr ""
 
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
-#: modules/johncms/downloads/templates/public/view.twig:27
+#: modules/johncms/downloads/templates/public/view.twig:28
 msgid "In the section"
 msgstr ""
 
@@ -1151,39 +1155,39 @@ msgid "Categories"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/scan-dir.twig:30
-#: modules/johncms/downloads/templates/public/view.twig:217
+#: modules/johncms/downloads/templates/public/view.twig:222
 msgid "Additional Files"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/search.twig:25
+#: modules/johncms/downloads/templates/public/search.twig:27
 msgid "Search query"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/search.twig:33
+#: modules/johncms/downloads/templates/public/search.twig:35
 msgid "Search in description"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/search.twig:42
+#: modules/johncms/downloads/templates/public/search.twig:44
 msgid "Found"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/search.twig:43
+#: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Nothing found"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/search.twig:43
+#: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Try another word or search in the descriptions too."
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/search.twig:45
+#: modules/johncms/downloads/templates/public/search.twig:47
 msgid "New Search"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/search.twig:48
+#: modules/johncms/downloads/templates/public/search.twig:50
 msgid "Search the files"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/search.twig:48
+#: modules/johncms/downloads/templates/public/search.twig:50
 msgid "By the name of a file, without regard to case; from 2 to 64 characters."
 msgstr ""
 
@@ -1272,74 +1276,74 @@ msgstr ""
 msgid "Files this user uploads appear here."
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:24
+#: modules/johncms/downloads/templates/public/view.twig:25
 msgid "published %s"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:37
+#: modules/johncms/downloads/templates/public/view.twig:38
 msgid "Awaiting moderation"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:79
+#: modules/johncms/downloads/templates/public/view.twig:80
 msgid "Screenshots"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:81
+#: modules/johncms/downloads/templates/public/view.twig:82
 msgid "Manage"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:86
 #: modules/johncms/downloads/templates/public/view.twig:87
+#: modules/johncms/downloads/templates/public/view.twig:88
 msgid "Screenshot:"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:97
+#: modules/johncms/downloads/templates/public/view.twig:98
 msgid "File properties"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:143
+#: modules/johncms/downloads/templates/public/view.twig:141
 msgid "One more file"
 msgid_plural "%d more files"
 msgstr[0] ""
 
-#: modules/johncms/downloads/templates/public/view.twig:164
+#: modules/johncms/downloads/templates/public/view.twig:162
 msgid "Uploaded by"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:173
+#: modules/johncms/downloads/templates/public/view.twig:178
 msgid "Rating"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:177
-#: modules/johncms/downloads/templates/public/view.twig:186
+#: modules/johncms/downloads/templates/public/view.twig:182
+#: modules/johncms/downloads/templates/public/view.twig:191
 msgid "Like"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:180
-#: modules/johncms/downloads/templates/public/view.twig:187
+#: modules/johncms/downloads/templates/public/view.twig:185
+#: modules/johncms/downloads/templates/public/view.twig:192
 msgid "Dislike"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:193
+#: modules/johncms/downloads/templates/public/view.twig:198
 msgid "%d%% approve"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:195
+#: modules/johncms/downloads/templates/public/view.twig:200
 msgid "No votes yet"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:204
+#: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Remove from Favorites"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:204
+#: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:212
+#: modules/johncms/downloads/templates/public/view.twig:217
 msgid "Actions"
 msgstr ""
 
-#: modules/johncms/downloads/templates/public/view.twig:227
+#: modules/johncms/downloads/templates/public/view.twig:232
 msgid "Delete File"
 msgstr ""

@@ -1,0 +1,24 @@
+{#
+    The downloads in the panel: what waits for the staff, and the way to the catalog.
+
+    @var int    new_files      Files added over the last days.
+    @var int    awaiting       Files waiting for a moderator.
+    @var string catalog_url
+    @var string new_files_url
+    @var string moderation_url
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{% block page_actions %}
+    <a class="btn btn-secondary" href="{{ catalog_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
+        {{ d__('admin', 'Open on the site') }}
+    </a>
+{% endblock %}
+
+{% block content %}
+    <div class="admin-stats">
+        {% include '@admin/components/ui/stat-card.twig' with {label: __('New Files'), value: new_files, url: new_files_url} only %}
+        {% include '@admin/components/ui/stat-card.twig' with {label: __('Waiting for moderation'), value: awaiting, url: moderation_url, tone: awaiting ? 'danger' : ''} only %}
+    </div>
+{% endblock %}

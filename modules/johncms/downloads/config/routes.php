@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use Johncms\Modules\Downloads\Application\Controllers\AdditionalFilesController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsDashboardController;
 use Johncms\Modules\Downloads\Application\Controllers\DownloadPathController;
 use Johncms\Modules\Downloads\Application\Controllers\IndexController;
 use Johncms\Modules\Downloads\Application\Controllers\CreateCategoryController;
@@ -31,6 +32,7 @@ use Johncms\Http\Middleware\RequireConfirmationMiddleware;
 use Johncms\Modules\Downloads\Application\Comments\DownloadsCommentSubject;
 use Johncms\Modules\Downloads\Application\Middlewares\DownloadsAccessMiddleware;
 use Johncms\Modules\Downloads\Application\Middlewares\DownloadsAdminMiddleware;
+use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Router\RouteCollection;
 
 return static function (RouteCollection $router): void {
@@ -95,6 +97,13 @@ return static function (RouteCollection $router): void {
     })
         ->addMiddleware(DownloadsAccessMiddleware::class)
         ->addMiddleware(DownloadsAdminMiddleware::class);
+
+    // The downloads in the panel. Asks the permission of the module rather than admin.access: a
+    // moderator of the downloads works here without being let into the rest of the panel.
+    $admin = $router->group('', function (RouteCollection $r): void {
+        $r->get('/admin/downloads', DownloadsDashboardController::class)->name('downloads.admin.index');
+    });
+    $admin->permission(DownloadsPermissions::MODERATE)->adminArea();
 
     // Slug-based catch-all — must be registered last so specific routes take priority
     $router->group('', function (RouteCollection $r): void {

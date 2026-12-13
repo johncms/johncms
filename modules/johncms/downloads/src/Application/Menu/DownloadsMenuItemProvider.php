@@ -14,6 +14,8 @@ use Johncms\View\Menu\MenuItemProviderInterface;
 /**
  * The downloads in the main menu, with the files of the last days. The count is the same for every
  * visitor, so it is kept for a while under the tag of the counters.
+ *
+ * And in the menu of the panel, for those who manage them.
  */
 final readonly class DownloadsMenuItemProvider implements MenuItemProviderInterface
 {
@@ -38,6 +40,15 @@ final readonly class DownloadsMenuItemProvider implements MenuItemProviderInterf
                 fn (): int => $this->files->countNewFiles(),
                 ['counters']
             ),
+        );
+
+        yield new MenuItem(
+            area: MenuArea::Admin,
+            title: d__('downloads', 'Downloads'),
+            url: '/admin/downloads',
+            icon: 'download',
+            permission: DownloadsPermissions::MODERATE,
+            weight: 40,
         );
     }
 }
