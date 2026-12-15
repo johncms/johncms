@@ -78,25 +78,25 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/scan-dir.twig:39
 #: modules/johncms/downloads/templates/public/view.twig:158
 msgid "Downloads"
-msgstr ""
+msgstr "Downloads"
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:73
 #: modules/johncms/downloads/templates/public/view.twig:134
 msgid "Additional files"
-msgstr ""
+msgstr "Zusatzdateien"
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:160
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:167
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:87
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:91
 msgid "Invalid Link"
-msgstr ""
+msgstr "Ungültiger Link"
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:177
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:245
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:146
 msgid "File not attached"
-msgstr ""
+msgstr "Keine Datei angehängt"
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:194
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:101
@@ -104,17 +104,17 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/EditFileController.php:77
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:116
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "Die Pflichtfelder sind nicht ausgefüllt"
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:198
 msgid "The weight of the file exceeds"
-msgstr ""
+msgstr "Die Dateigröße überschreitet"
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:237
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:239
 #: modules/johncms/downloads/templates/public/import-result.twig:17
 msgid "File attached"
-msgstr ""
+msgstr "Datei angehängt"
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:241
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:128
@@ -124,7 +124,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:127
 #: modules/johncms/downloads/templates/public/import-result.twig:31
 msgid "Back"
-msgstr ""
+msgstr "Zurück"
 
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:261
 #: modules/johncms/downloads/src/Application/Controllers/AdditionalFilesController.php:263
@@ -141,17 +141,17 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:201
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:203
 msgid "File not found"
-msgstr ""
+msgstr "Datei nicht gefunden"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:40
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:42
 msgid "Comments are disabled"
-msgstr ""
+msgstr "Kommentare sind deaktiviert"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:56
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:26
 msgid "Review comments"
-msgstr ""
+msgstr "Kommentare ansehen"
 
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:50
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:62
@@ -162,7 +162,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:160
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:20
 msgid "Create Folder"
-msgstr ""
+msgstr "Ordner erstellen"
 
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:52
 #: modules/johncms/downloads/src/Application/Controllers/DeleteCategoryController.php:47
@@ -172,17 +172,17 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:153
 msgid "The directory does not exist"
-msgstr ""
+msgstr "Das Verzeichnis existiert nicht"
 
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:111
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:111
 #: modules/johncms/downloads/templates/public/category-form.twig:45
 msgid "You can write only the following extensions"
-msgstr ""
+msgstr "Du kannst nur Dateien mit folgenden Endungen angeben"
 
 #: modules/johncms/downloads/src/Application/Controllers/CreateCategoryController.php:162
 msgid "The Folder is created"
-msgstr ""
+msgstr "Der Ordner wurde erstellt"
 
 #: modules/johncms/downloads/src/Application/Controllers/DeleteCategoryController.php:31
 #: modules/johncms/downloads/src/Application/Controllers/DeleteCategoryController.php:35
@@ -190,11 +190,11 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:30
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:39
 msgid "Delete Folder"
-msgstr ""
+msgstr "Ordner löschen"
 
 #: modules/johncms/downloads/src/Application/Controllers/DeleteCategoryController.php:37
 msgid "Before removing, delete subdirectories"
-msgstr ""
+msgstr "Lösche zuerst die Unterbereiche"
 
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:43
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:53
@@ -202,55 +202,55 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:143
 #: modules/johncms/downloads/src/Application/Controllers/EditCategoryController.php:144
 msgid "Edit Folder"
-msgstr ""
+msgstr "Ordner bearbeiten"
 
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:88
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:115
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:124
 msgid "Upload screenshot"
-msgstr ""
+msgstr "Screenshot hochladen"
 
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:90
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:117
 #: modules/johncms/downloads/templates/public/import-result.twig:23
 #: modules/johncms/downloads/templates/public/upload-result.twig:31
 msgid "Screenshot not attached"
-msgstr ""
+msgstr "Kein Screenshot angehängt"
 
 #: modules/johncms/downloads/src/Application/Controllers/EditScreenController.php:126
 #: modules/johncms/downloads/templates/public/import-result.twig:21
 #: modules/johncms/downloads/templates/public/upload-result.twig:29
 msgid "Screenshot is attached"
-msgstr ""
+msgstr "Screenshot angehängt"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:37
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:26
 msgid "For registered users only"
-msgstr ""
+msgstr "Nur für registrierte Benutzer"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:23
 msgid "Favorites"
-msgstr ""
+msgstr "Favoriten"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesModerationController.php:35
 #: modules/johncms/downloads/src/Application/Controllers/FilesModerationController.php:94
 #: modules/johncms/downloads/src/Application/Controllers/FilesModerationController.php:95
 msgid "Files awaiting moderation"
-msgstr ""
+msgstr "Dateien in der Moderation"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesModerationController.php:49
 msgid "All files approved"
-msgstr ""
+msgstr "Alle Dateien wurden freigegeben"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesModerationController.php:58
 #, php-format
 msgid "The file \"%s\" is approved."
-msgstr ""
+msgstr "Die Datei „%s“ wurde freigegeben."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:70
 msgid "Access forbidden"
-msgstr ""
+msgstr "Zugriff verweigert"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:80
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:99
@@ -260,7 +260,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:16
 #: modules/johncms/downloads/templates/public/index.twig:28
 msgid "Upload File"
-msgstr ""
+msgstr "Datei hochladen"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:107
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:284
@@ -270,28 +270,28 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/view.twig:120
 #: modules/johncms/downloads/templates/public/view.twig:127
 msgid "Download"
-msgstr ""
+msgstr "Herunterladen"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:151
 msgid "Choose the file to upload."
-msgstr ""
+msgstr "Wähle die Datei aus, die du hochladen möchtest."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:157
 #, php-format
 msgid "The file is larger than %d KB."
-msgstr ""
+msgstr "Die Datei ist größer als %d KB."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:161
 msgid "Files of this type cannot be uploaded here."
-msgstr ""
+msgstr "Dateien dieses Typs können hier nicht hochgeladen werden."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:182
 msgid "The file could not be saved. Try again."
-msgstr ""
+msgstr "Die Datei konnte nicht gespeichert werden. Versuche es erneut."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:269
 msgid "Upload file"
-msgstr ""
+msgstr "Datei hochladen"
 
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:61
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:70
@@ -301,15 +301,15 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:192
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:224
 msgid "File import"
-msgstr ""
+msgstr "Datei importieren"
 
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:127
 msgid "The file name length must not exceed 100 characters"
-msgstr ""
+msgstr "Der Dateiname darf höchstens 100 Zeichen lang sein"
 
 #: modules/johncms/downloads/src/Application/Controllers/ImportFileController.php:131
 msgid "The file name contains invalid characters"
-msgstr ""
+msgstr "Der Dateiname enthält ungültige Zeichen"
 
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:82
@@ -318,328 +318,328 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:115
 #: modules/johncms/downloads/templates/public/view.twig:219
 msgid "Move File"
-msgstr ""
+msgstr "Datei verschieben"
 
 #: modules/johncms/downloads/src/Application/Controllers/MoveFileController.php:105
 msgid "This is the current directory"
-msgstr ""
+msgstr "Dies ist das aktuelle Verzeichnis"
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:49
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:65
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
-msgstr ""
+msgstr "Neue Dateien"
 
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:123
 #: modules/johncms/downloads/templates/public/components/clean-form.twig:14
 msgid "Remove missing files"
-msgstr ""
+msgstr "Fehlende Dateien entfernen"
 
 #: modules/johncms/downloads/src/Application/Controllers/ScanDirectoryController.php:125
 msgid "Database successfully updated"
-msgstr ""
+msgstr "Datenbank erfolgreich aktualisiert"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:33
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:40
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:19
 #: modules/johncms/downloads/templates/public/search.twig:27
 msgid "Search"
-msgstr ""
+msgstr "Suchen"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:55
 msgid "The query has to be from 2 to 64 characters long."
-msgstr ""
+msgstr "Die Suchanfrage muss zwischen 2 und 64 Zeichen lang sein."
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:69
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Suchergebnisse für: %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:40
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
 msgid "Most Commented"
-msgstr ""
+msgstr "Am häufigsten kommentiert"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:41
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:31
 msgid "Most Downloaded"
-msgstr ""
+msgstr "Am häufigsten heruntergeladen"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:42
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:26
 msgid "Popular Files"
-msgstr ""
+msgstr "Beliebte Dateien"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:54
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:21
 msgid "Top Users"
-msgstr ""
+msgstr "Top-Benutzer"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:47
 msgid "User does not exists"
-msgstr ""
+msgstr "Benutzer existiert nicht"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:74
 msgid "User Files"
-msgstr ""
+msgstr "Dateien des Benutzers"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:94
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:96
 msgid "The file is awaiting moderation"
-msgstr ""
+msgstr "Die Datei wartet auf Freigabe"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:240
 msgid "Vote accepted"
-msgstr ""
+msgstr "Stimme angenommen"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:254
 msgid "The file is added to the favorites"
-msgstr ""
+msgstr "Die Datei wurde zu den Favoriten hinzugefügt"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:254
 msgid "The file is removed from the favorites"
-msgstr ""
+msgstr "Die Datei wurde aus den Favoriten entfernt"
 
 #: modules/johncms/downloads/src/Application/Dashboard/DownloadsMetricsProvider.php:25
 msgid "files added today"
-msgstr ""
+msgstr "heute hinzugefügt"
 
 #: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:34
 #: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:33
 msgid "Downloads on moderation"
-msgstr ""
+msgstr "Downloads in der Moderation"
 
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:25
 msgid "Downloads are closed"
-msgstr ""
+msgstr "Downloads sind geschlossen"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:148
 msgid "by time"
-msgstr ""
+msgstr "nach Datum"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:148
 msgid "by name"
-msgstr ""
+msgstr "nach Namen"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:51
 msgid "Open the downloads"
-msgstr ""
+msgstr "Downloads öffnen"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:58
 msgid "Manage folders and files"
-msgstr ""
+msgstr "Ordner und Dateien verwalten"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:65
 msgid "Move a file to another folder"
-msgstr ""
+msgstr "Datei in einen anderen Ordner verschieben"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:72
 msgid "Decide who may upload into a folder and in which formats"
-msgstr ""
+msgstr "Festlegen, wer Dateien in einen Ordner hochladen darf und welche Dateiformate zulässig sind"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:78
 msgid "Read the comments of the files while they are switched off"
-msgstr ""
+msgstr "Kommentare zu Dateien lesen, auch wenn sie deaktiviert sind"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
-msgstr ""
+msgstr "Kanäle"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:39
 msgid "Sample rate"
-msgstr ""
+msgstr "Abtastrate"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:40
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:71
 msgid "Bitrate"
-msgstr ""
+msgstr "Bitrate"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:41
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:74
 msgid "Duration"
-msgstr ""
+msgstr "Dauer"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/johncms/downloads/templates/public/edit-file.twig:38
 #: modules/johncms/downloads/templates/public/edit-file.twig:39
 msgid "Artist"
-msgstr ""
+msgstr "Interpret"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/johncms/downloads/templates/public/edit-file.twig:43
 #: modules/johncms/downloads/templates/public/edit-file.twig:44
 msgid "Title"
-msgstr ""
+msgstr "Titel"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/johncms/downloads/templates/public/edit-file.twig:48
 #: modules/johncms/downloads/templates/public/edit-file.twig:49
 msgid "Album"
-msgstr ""
+msgstr "Album"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/johncms/downloads/templates/public/edit-file.twig:53
 #: modules/johncms/downloads/templates/public/edit-file.twig:54
 msgid "Genre"
-msgstr ""
+msgstr "Genre"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/johncms/downloads/templates/public/edit-file.twig:58
 #: modules/johncms/downloads/templates/public/edit-file.twig:59
 msgid "Year"
-msgstr ""
+msgstr "Jahr"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:65
 msgid "Codec"
-msgstr ""
+msgstr "Codec"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:68
 msgid "Frame rate"
-msgstr ""
+msgstr "Bildrate"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:77
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:92
 msgid "Resolution"
-msgstr ""
+msgstr "Auflösung"
 
 #: modules/johncms/downloads/src/Install/Installer.php:58
 msgid "Music"
-msgstr ""
+msgstr "Musik"
 
 #: modules/johncms/downloads/src/Install/Installer.php:59
 msgid "Demo royalty-free audio tracks"
-msgstr ""
+msgstr "Lizenzfreie Audiobeispiele"
 
 #: modules/johncms/downloads/src/Install/Installer.php:65
 msgid "Atmospheric instrumental track for videos and podcasts."
-msgstr ""
+msgstr "Atmosphärischer Instrumentaltitel für Videos und Podcasts."
 
 #: modules/johncms/downloads/src/Install/Installer.php:73
 msgid "Energetic chiptune track, a great fit for game projects."
-msgstr ""
+msgstr "Ein energiegeladener Chiptune-Titel, ideal für Spiele."
 
 #: modules/johncms/downloads/src/Install/Installer.php:81
 msgid "Calm background music for streams and videos."
-msgstr ""
+msgstr "Ruhige Hintergrundmusik für Streams und Videos."
 
 #: modules/johncms/downloads/src/Install/Installer.php:91
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: modules/johncms/downloads/src/Install/Installer.php:92
 msgid "Demo video clips"
-msgstr ""
+msgstr "Videobeispiele"
 
 #: modules/johncms/downloads/src/Install/Installer.php:97
 msgid "Hornbill in the jungle"
-msgstr ""
+msgstr "Doppelhornvogel im Dschungel"
 
 #: modules/johncms/downloads/src/Install/Installer.php:98
 msgid "A short clip of a great hornbill against a tropical forest."
-msgstr ""
+msgstr "Ein kurzer Clip eines Doppelhornvogels vor tropischer Waldkulisse."
 
 #: modules/johncms/downloads/src/Install/Installer.php:105
 msgid "Mountain under storm clouds"
-msgstr ""
+msgstr "Berg unter Gewitterwolken"
 
 #: modules/johncms/downloads/src/Install/Installer.php:106
 msgid "A lone mountain on a green plain under heavy storm clouds."
-msgstr ""
+msgstr "Ein einzelner Berg in einer grünen Ebene unter dunklen Gewitterwolken."
 
 #: modules/johncms/downloads/src/Install/Installer.php:113
 msgid "Snowstorm in the mountains"
-msgstr ""
+msgstr "Schneesturm in den Bergen"
 
 #: modules/johncms/downloads/src/Install/Installer.php:114
 msgid "Snow-covered mountain slopes swept by a strong wind."
-msgstr ""
+msgstr "Verschneite Berghänge im starken Wind."
 
 #: modules/johncms/downloads/src/Install/Installer.php:124
 msgid "Images"
-msgstr ""
+msgstr "Bilder"
 
 #: modules/johncms/downloads/src/Install/Installer.php:125
 msgid "Demo photos"
-msgstr ""
+msgstr "Fotobeispiele"
 
 #: modules/johncms/downloads/src/Install/Installer.php:130
 msgid "Mountain lake"
-msgstr ""
+msgstr "Bergsee"
 
 #: modules/johncms/downloads/src/Install/Installer.php:131
 msgid "A calm lake surrounded by mountains."
-msgstr ""
+msgstr "Ein ruhiger See, umgeben von Bergen."
 
 #: modules/johncms/downloads/src/Install/Installer.php:138
 msgid "Grasshopper"
-msgstr ""
+msgstr "Heuschrecke"
 
 #: modules/johncms/downloads/src/Install/Installer.php:139
 msgid "A macro photo of a grasshopper on a plant."
-msgstr ""
+msgstr "Eine Makroaufnahme einer Heuschrecke auf einer Pflanze."
 
 #: modules/johncms/downloads/src/Install/Installer.php:146
 msgid "Rooster"
-msgstr ""
+msgstr "Hahn"
 
 #: modules/johncms/downloads/src/Install/Installer.php:147
 msgid "A bright rooster in close-up."
-msgstr ""
+msgstr "Ein farbenprächtiger Hahn aus nächster Nähe."
 
 #: modules/johncms/downloads/src/Install/Installer.php:154
 msgid "Green-veined white butterfly"
-msgstr ""
+msgstr "Aurorafalter"
 
 #: modules/johncms/downloads/src/Install/Installer.php:155
 msgid "A green-veined white butterfly on a flower."
-msgstr ""
+msgstr "Ein Aurorafalter auf einer Blüte."
 
 #: modules/johncms/downloads/src/Install/Installer.php:162
 msgid "Bird chick"
-msgstr ""
+msgstr "Vogelküken"
 
 #: modules/johncms/downloads/src/Install/Installer.php:163
 msgid "A tiny bird chick in the grass."
-msgstr ""
+msgstr "Ein winziges Vogelküken im Gras."
 
 #: modules/johncms/downloads/src/Install/Installer.php:170
 msgid "Squirrel"
-msgstr ""
+msgstr "Eichhörnchen"
 
 #: modules/johncms/downloads/src/Install/Installer.php:171
 msgid "A red squirrel on a tree branch."
-msgstr ""
+msgstr "Ein rotes Eichhörnchen auf einem Ast."
 
 #: modules/johncms/downloads/src/Install/Installer.php:181
 msgid "Documents"
-msgstr ""
+msgstr "Dokumente"
 
 #: modules/johncms/downloads/src/Install/Installer.php:182
 msgid "Demo documents and archives"
-msgstr ""
+msgstr "Beispieldokumente und Archive"
 
 #: modules/johncms/downloads/src/Install/Installer.php:187
 msgid "Text document"
-msgstr ""
+msgstr "Textdokument"
 
 #: modules/johncms/downloads/src/Install/Installer.php:188
 msgid "An example of a plain text file."
-msgstr ""
+msgstr "Ein Beispiel für eine einfache Textdatei."
 
 #: modules/johncms/downloads/src/Install/Installer.php:195
 msgid "File archive"
-msgstr ""
+msgstr "Dateiarchiv"
 
 #: modules/johncms/downloads/src/Install/Installer.php:196
 msgid "An example ZIP archive with nested files."
-msgstr ""
+msgstr "Ein Beispiel für ein ZIP-Archiv mit verschachtelten Dateien."
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:26
 #: modules/johncms/downloads/templates/public/components/category-card.twig:34
 #: modules/johncms/downloads/templates/public/components/file-row.twig:41
 msgid "Edit"
-msgstr ""
+msgstr "Bearbeiten"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:32
 #: modules/johncms/downloads/templates/public/components/category-card.twig:49
@@ -647,19 +647,19 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/file-row.twig:48
 #: modules/johncms/downloads/templates/public/edit-screenshots.twig:29
 msgid "Delete"
-msgstr ""
+msgstr "Löschen"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:46
 #: modules/johncms/downloads/templates/public/edit-screenshots.twig:43
 #: modules/johncms/downloads/templates/public/upload.twig:42
 msgid "Choose file"
-msgstr ""
+msgstr "Datei auswählen"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:54
 #: modules/johncms/downloads/templates/public/import.twig:16
 #: modules/johncms/downloads/templates/public/import.twig:17
 msgid "Link to file"
-msgstr ""
+msgstr "Dateilink"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:58
 #: modules/johncms/downloads/templates/public/additional-files.twig:59
@@ -667,12 +667,12 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/import.twig:23
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "Save as"
-msgstr ""
+msgstr "Speichern unter"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:61
 #: modules/johncms/downloads/templates/public/import.twig:25
 msgid "max. 100 characters"
-msgstr ""
+msgstr "max. 100 Zeichen"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:65
 #: modules/johncms/downloads/templates/public/additional-files.twig:66
@@ -684,7 +684,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/import.twig:37
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "Link to download file"
-msgstr ""
+msgstr "Download-Link"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:70
 #: modules/johncms/downloads/templates/public/category-form.twig:42
@@ -692,7 +692,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/import.twig:54
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Allowed extensions"
-msgstr ""
+msgstr "Zulässige Dateiendungen"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:74
 #: modules/johncms/downloads/templates/public/category-form.twig:50
@@ -703,7 +703,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/move-file.twig:52
 #: modules/johncms/downloads/templates/public/upload.twig:80
 msgid "Cancel"
-msgstr ""
+msgstr "Abbrechen"
 
 #: modules/johncms/downloads/templates/public/additional-files.twig:77
 #: modules/johncms/downloads/templates/public/category-form.twig:53
@@ -712,21 +712,21 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/edit-screenshots.twig:55
 #: modules/johncms/downloads/templates/public/import.twig:61
 msgid "Save"
-msgstr ""
+msgstr "Speichern"
 
 #: modules/johncms/downloads/templates/public/category-form.twig:21
 #: modules/johncms/downloads/templates/public/category-form.twig:22
 msgid "Folder name"
-msgstr ""
+msgstr "Ordnername"
 
 #: modules/johncms/downloads/templates/public/category-form.twig:24
 msgid "Only latin characters and numbers"
-msgstr ""
+msgstr "Nur lateinische Buchstaben und Ziffern"
 
 #: modules/johncms/downloads/templates/public/category-form.twig:28
 #: modules/johncms/downloads/templates/public/category-form.twig:29
 msgid "Title to display"
-msgstr ""
+msgstr "Angezeigter Titel"
 
 #: modules/johncms/downloads/templates/public/category-form.twig:33
 #: modules/johncms/downloads/templates/public/edit-file.twig:28
@@ -734,19 +734,19 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/upload.twig:71
 #: modules/johncms/downloads/templates/public/view.twig:71
 msgid "Description"
-msgstr ""
+msgstr "Beschreibung"
 
 #: modules/johncms/downloads/templates/public/category-form.twig:39
 msgid "Allow users to upload files"
-msgstr ""
+msgstr "Benutzern das Hochladen von Dateien erlauben"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"
-msgstr ""
+msgstr "Noch keine Kommentare"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:17
 msgid "The comments on the files will appear here."
-msgstr ""
+msgstr "Hier erscheinen die Kommentare zu den Dateien."
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:15
 #: modules/johncms/downloads/templates/public/favorites.twig:18
@@ -756,412 +756,738 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/top-files.twig:18
 #: modules/johncms/downloads/templates/public/user-files.twig:20
 msgid "Files"
-msgstr ""
+msgstr "Dateien"
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:18
 msgid "updated %s"
-msgstr ""
+msgstr "aktualisiert %s"
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:28
 msgid "Up"
-msgstr ""
+msgstr "Nach oben"
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:28
 msgid "Down"
-msgstr ""
+msgstr "Nach unten"
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:47
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:37
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
 msgid_plural "Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Mit dem Bereich wird auch %d Datei mitsamt Kommentaren und Screenshots gelöscht. Das kann nicht rückgängig gemacht werden."
+msgstr[1] "Mit dem Bereich werden auch %d Dateien mitsamt Kommentaren und Screenshots gelöscht. Das kann nicht rückgängig gemacht werden."
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:48
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:38
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Der Bereich ist leer. Das kann nicht rückgängig gemacht werden."
 
 #: modules/johncms/downloads/templates/public/components/clean-form.twig:10
 msgid "The records of all files and folders missing on disk are deleted throughout Downloads, together with their comments and bookmarks. This cannot be undone."
-msgstr ""
+msgstr "In den Downloads werden alle Einträge zu Dateien und Ordnern entfernt, die auf dem Datenträger fehlen. Dabei werden auch Kommentare und Lesezeichen gelöscht. Das kann nicht rückgängig gemacht werden."
 
 #: modules/johncms/downloads/templates/public/components/clean-form.twig:11
 msgid "Remove"
-msgstr ""
+msgstr "Entfernen"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:17
 msgid "Collections"
-msgstr ""
+msgstr "Sammlungen"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:20
 #: modules/johncms/downloads/templates/public/top-files.twig:19
 msgid "Top Files"
-msgstr ""
+msgstr "Top-Dateien"
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:14
 msgid "New"
-msgstr ""
+msgstr "Neu"
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:23
 #: modules/johncms/downloads/templates/public/view.twig:113
 msgid "Comments"
-msgstr ""
+msgstr "Kommentare"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
-msgstr ""
+msgstr "Datei verschieben?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the section “%s”."
-msgstr ""
+msgstr "Die Datei „%s“ wird in den Bereich „%s“ verschoben."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the opened section."
-msgstr ""
+msgstr "Die Datei „%s“ wird in den geöffneten Bereich verschoben."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"
-msgstr ""
+msgstr "Datei verschieben"
 
 #: modules/johncms/downloads/templates/public/components/recount-form.twig:11
 msgid "Update counters"
-msgstr ""
+msgstr "Zähler aktualisieren"
 
 #: modules/johncms/downloads/templates/public/components/section-actions.twig:17
 msgid "Import File"
-msgstr ""
+msgstr "Datei importieren"
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:11
 msgid "Online"
-msgstr ""
+msgstr "Online"
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:20
 #: modules/johncms/downloads/templates/public/index.twig:48
 msgid "%d file"
 msgid_plural "%d files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d Datei"
+msgstr[1] "%d Dateien"
 
 #: modules/johncms/downloads/templates/public/edit-file.twig:17
 #: modules/johncms/downloads/templates/public/edit-file.twig:18
 msgid "Name for display"
-msgstr ""
+msgstr "Anzeigename"
 
 #: modules/johncms/downloads/templates/public/edit-file.twig:35
 msgid "Edit MP3 Tags"
-msgstr ""
+msgstr "MP3-Tags bearbeiten"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
-msgstr ""
+msgstr "Deine Favoriten sind leer"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "Add a file from its page to find it here."
-msgstr ""
+msgstr "Füge eine Datei über ihre Seite zu den Favoriten hinzu, damit sie hier erscheint."
 
 #: modules/johncms/downloads/templates/public/import-result.twig:35
 #: modules/johncms/downloads/templates/public/upload-result.twig:44
 msgid "Open the file"
-msgstr ""
+msgstr "Datei öffnen"
 
 #: modules/johncms/downloads/templates/public/import.twig:29
 #: modules/johncms/downloads/templates/public/import.twig:30
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "File Name"
-msgstr ""
+msgstr "Dateiname"
 
 #: modules/johncms/downloads/templates/public/import.twig:32
 msgid "max. 200 characters"
-msgstr ""
+msgstr "max. 200 Zeichen"
 
 #: modules/johncms/downloads/templates/public/import.twig:42
 #: modules/johncms/downloads/templates/public/upload.twig:66
 msgid "Choose screenshot"
-msgstr ""
+msgstr "Screenshot auswählen"
 
 #: modules/johncms/downloads/templates/public/index.twig:39
 msgid "Browse the catalogue and download the files you need."
-msgstr ""
+msgstr "Durchstöbere den Katalog und lade die gewünschten Dateien herunter."
 
 #: modules/johncms/downloads/templates/public/index.twig:46
 msgid "%d subsection"
 msgid_plural "%d subsections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d Unterbereich"
+msgstr[1] "%d Unterbereiche"
 
 #: modules/johncms/downloads/templates/public/index.twig:46
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d Bereich"
+msgstr[1] "%d Bereiche"
 
 #: modules/johncms/downloads/templates/public/index.twig:64
 msgid "Subsections"
-msgstr ""
+msgstr "Unterbereiche"
 
 #: modules/johncms/downloads/templates/public/index.twig:64
 msgid "Sections"
-msgstr ""
+msgstr "Bereiche"
 
 #: modules/johncms/downloads/templates/public/index.twig:84
 msgid "Sorting"
-msgstr ""
+msgstr "Sortierung"
 
 #: modules/johncms/downloads/templates/public/index.twig:91
 msgid "ascending"
-msgstr ""
+msgstr "Aufsteigend"
 
 #: modules/johncms/downloads/templates/public/index.twig:91
 msgid "descending"
-msgstr ""
+msgstr "Absteigend"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "Sort in descending order"
-msgstr ""
+msgstr "Absteigend sortieren"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "Sort in ascending order"
-msgstr ""
+msgstr "Aufsteigend sortieren"
 
 #: modules/johncms/downloads/templates/public/index.twig:103
 msgid "The section is empty"
-msgstr ""
+msgstr "Der Bereich ist leer"
 
 #: modules/johncms/downloads/templates/public/index.twig:103
 msgid "Files of the section will appear here."
-msgstr ""
+msgstr "Hier erscheinen die Dateien des Bereichs."
 
 #: modules/johncms/downloads/templates/public/moderation.twig:21
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Wartet auf Freigabe"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
 #: modules/johncms/downloads/templates/public/view.twig:27
 msgid "In the section"
-msgstr ""
+msgstr "Im Bereich"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "No new files"
-msgstr ""
+msgstr "Keine neuen Dateien"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "Files added in the last three days appear here."
-msgstr ""
+msgstr "Hier erscheinen Dateien, die in den letzten drei Tagen hinzugefügt wurden."
 
 #: modules/johncms/downloads/templates/public/scan-dir.twig:17
 msgid "New files and folders found on disk are added to the downloads. Every option goes into the subfolders too."
-msgstr ""
+msgstr "Neue Dateien und Ordner auf dem Datenträger werden zu den Downloads hinzugefügt. Jede Option gilt auch für Unterordner."
 
 #: modules/johncms/downloads/templates/public/scan-dir.twig:19
 msgid "This folder"
-msgstr ""
+msgstr "Dieser Ordner"
 
 #: modules/johncms/downloads/templates/public/scan-dir.twig:20
 msgid "This folder, with the screenshots and descriptions lying next to the files"
-msgstr ""
+msgstr "Dieser Ordner einschließlich der Screenshots und Beschreibungen neben den Dateien"
 
 #: modules/johncms/downloads/templates/public/scan-dir.twig:22
 #: modules/johncms/downloads/templates/public/scan-dir.twig:36
 msgid "Entire Downloads"
-msgstr ""
+msgstr "Gesamte Downloads"
 
 #: modules/johncms/downloads/templates/public/scan-dir.twig:26
 msgid "Added"
-msgstr ""
+msgstr "Hinzugefügt"
 
 #: modules/johncms/downloads/templates/public/scan-dir.twig:28
 msgid "Categories"
-msgstr ""
+msgstr "Kategorien"
 
 #: modules/johncms/downloads/templates/public/scan-dir.twig:30
 #: modules/johncms/downloads/templates/public/view.twig:217
 msgid "Additional Files"
-msgstr ""
+msgstr "Zusatzdateien"
 
 #: modules/johncms/downloads/templates/public/search.twig:25
 msgid "Search query"
-msgstr ""
+msgstr "Suchbegriff"
 
 #: modules/johncms/downloads/templates/public/search.twig:33
 msgid "Search in description"
-msgstr ""
+msgstr "In Beschreibungen suchen"
 
 #: modules/johncms/downloads/templates/public/search.twig:42
 msgid "Found"
-msgstr ""
+msgstr "Gefunden"
 
 #: modules/johncms/downloads/templates/public/search.twig:43
 msgid "Nothing found"
-msgstr ""
+msgstr "Nichts gefunden"
 
 #: modules/johncms/downloads/templates/public/search.twig:43
 msgid "Try another word or search in the descriptions too."
-msgstr ""
+msgstr "Versuche es mit einem anderen Suchbegriff oder suche zusätzlich in den Beschreibungen."
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "New Search"
-msgstr ""
+msgstr "Neue Suche"
 
 #: modules/johncms/downloads/templates/public/search.twig:48
 msgid "Search the files"
-msgstr ""
+msgstr "Dateien durchsuchen"
 
 #: modules/johncms/downloads/templates/public/search.twig:48
 msgid "By the name of a file, without regard to case; from 2 to 64 characters."
-msgstr ""
+msgstr "Nach Dateinamen suchen, unabhängig von Groß- und Kleinschreibung; 2 bis 64 Zeichen."
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "List is empty"
-msgstr ""
+msgstr "Die Liste ist leer"
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 msgid "The top fills up as files are downloaded."
-msgstr ""
+msgstr "Die Rangliste füllt sich, sobald Dateien heruntergeladen werden."
 
 #: modules/johncms/downloads/templates/public/top-users.twig:18
 msgid "Users"
-msgstr ""
+msgstr "Benutzer"
 
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "Users who upload files appear here."
-msgstr ""
+msgstr "Hier erscheinen Nutzer, die Dateien hochladen."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:21
 msgid "File “%s” is uploaded"
-msgstr ""
+msgstr "Datei „%s“ hochgeladen"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:24
 msgid "It appears in the downloads once a moderator accepts it."
-msgstr ""
+msgstr "Die Datei erscheint in den Downloads, sobald ein Moderator sie freigibt."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:26
 msgid "It is already in the section “%s”."
-msgstr ""
+msgstr "Die Datei befindet sich bereits im Bereich „%s“."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:42
 msgid "Upload more"
-msgstr ""
+msgstr "Weitere Dateien hochladen"
 
 #: modules/johncms/downloads/templates/public/upload.twig:33
 msgid "Choose the file again: the browser does not keep it after an error."
-msgstr ""
+msgstr "Wähle die Datei erneut aus. Nach einem Fehler behält der Browser sie nicht."
 
 #: modules/johncms/downloads/templates/public/upload.twig:39
 msgid "File"
-msgstr ""
+msgstr "Datei"
 
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Up to %d KB."
-msgstr ""
+msgstr "Bis zu %d KB."
 
 #: modules/johncms/downloads/templates/public/upload.twig:52
 msgid "A moderator checks the file before it appears in the downloads."
-msgstr ""
+msgstr "Ein Moderator prüft die Datei, bevor sie in den Downloads erscheint."
 
 #: modules/johncms/downloads/templates/public/upload.twig:57
 msgid "Names"
-msgstr ""
+msgstr "Namen"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "The title on the site; the name of the file if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Der Titel auf der Website. Wenn du das Feld leer lässt, wird der Dateiname verwendet. Maximal 200 Zeichen."
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
-msgstr ""
+msgstr "Der Dateiname auf dem Datenträger ohne Endung. Wenn du das Feld leer lässt, wird der ursprüngliche Name verwendet. Maximal 100 Zeichen."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "The text of the download link. Up to 200 characters."
-msgstr ""
+msgstr "Der Text des Download-Links. Maximal 200 Zeichen."
 
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
-msgstr ""
+msgstr "Screenshot und Beschreibung"
 
 #: modules/johncms/downloads/templates/public/upload.twig:68
 msgid "Optional. More screenshots can be added on the page of the file."
-msgstr ""
+msgstr "Optional. Weitere Screenshots kannst du auf der Dateiseite hinzufügen."
 
 #: modules/johncms/downloads/templates/public/upload.twig:83
 msgid "Upload"
-msgstr ""
+msgstr "Hochladen"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "No files yet"
-msgstr ""
+msgstr "Noch keine Dateien"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "Files this user uploads appear here."
-msgstr ""
+msgstr "Hier erscheinen die Dateien, die dieser Nutzer hochlädt."
 
 #: modules/johncms/downloads/templates/public/view.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "veröffentlicht %s"
 
 #: modules/johncms/downloads/templates/public/view.twig:37
 msgid "Awaiting moderation"
-msgstr ""
+msgstr "Wartet auf Freigabe"
 
 #: modules/johncms/downloads/templates/public/view.twig:79
 msgid "Screenshots"
-msgstr ""
+msgstr "Screenshots"
 
 #: modules/johncms/downloads/templates/public/view.twig:81
 msgid "Manage"
-msgstr ""
+msgstr "Verwalten"
 
 #: modules/johncms/downloads/templates/public/view.twig:86
 #: modules/johncms/downloads/templates/public/view.twig:87
 msgid "Screenshot:"
-msgstr ""
+msgstr "Screenshot:"
 
 #: modules/johncms/downloads/templates/public/view.twig:97
 msgid "File properties"
-msgstr ""
+msgstr "Dateieigenschaften"
 
 #: modules/johncms/downloads/templates/public/view.twig:143
 msgid "One more file"
 msgid_plural "%d more files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eine weitere Datei"
+msgstr[1] "%d weitere Dateien"
 
 #: modules/johncms/downloads/templates/public/view.twig:164
 msgid "Uploaded by"
-msgstr ""
+msgstr "Hochgeladen von"
 
 #: modules/johncms/downloads/templates/public/view.twig:173
 msgid "Rating"
-msgstr ""
+msgstr "Bewertung"
 
 #: modules/johncms/downloads/templates/public/view.twig:177
 #: modules/johncms/downloads/templates/public/view.twig:186
 msgid "Like"
-msgstr ""
+msgstr "Gefällt mir"
 
 #: modules/johncms/downloads/templates/public/view.twig:180
 #: modules/johncms/downloads/templates/public/view.twig:187
 msgid "Dislike"
-msgstr ""
+msgstr "Gefällt mir nicht"
 
 #: modules/johncms/downloads/templates/public/view.twig:193
 msgid "%d%% approve"
-msgstr ""
+msgstr "%d%% Zustimmung"
 
 #: modules/johncms/downloads/templates/public/view.twig:195
 msgid "No votes yet"
-msgstr ""
+msgstr "Noch keine Stimmen"
 
 #: modules/johncms/downloads/templates/public/view.twig:204
 msgid "Remove from Favorites"
-msgstr ""
+msgstr "Aus den Favoriten entfernen"
 
 #: modules/johncms/downloads/templates/public/view.twig:204
 msgid "Add to Favorites"
-msgstr ""
+msgstr "Zu den Favoriten hinzufügen"
 
 #: modules/johncms/downloads/templates/public/view.twig:212
 msgid "Actions"
-msgstr ""
+msgstr "Aktionen"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:85
+msgid "The section was saved"
+msgstr "Der Bereich wurde gespeichert"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:55
+msgid "The section was deleted"
+msgstr "Der Bereich wurde gelöscht"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:41
+msgid "ERROR: Can not write file `system.local.php`"
+msgstr "FEHLER: Die Datei `system.local.php` kann nicht geschrieben werden"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:44
+msgid "Settings are saved successfully"
+msgstr "Einstellungen erfolgreich gespeichert"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:50
+msgid "Downloads settings"
+msgstr "Download-Einstellungen"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:58
+#: modules/johncms/downloads/templates/admin/file.twig:119
+msgid "Delete screenshot"
+msgstr "Screenshot löschen"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:72
+msgid "The screenshot was deleted"
+msgstr "Der Screenshot wurde gelöscht"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:103
+msgid "Rename the additional file"
+msgstr "Zusätzliche Datei umbenennen"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:122
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:80
+msgid "The file is saved"
+msgstr "Die Datei wurde gespeichert"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:131
+msgid "Delete the additional file"
+msgstr "Zusätzliche Datei löschen"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:147
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:125
+msgid "The file was deleted"
+msgstr "Die Datei wurde gelöscht"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:108
+msgid "Delete file"
+msgstr "Datei löschen"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:44
+msgid "Choose the section to move the file to."
+msgstr "Wähle den Bereich aus, in den die Datei verschoben werden soll."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:50
+msgid "The file is missing on the disk, so it cannot be moved."
+msgstr "Die Datei fehlt auf dem Datenträger und kann deshalb nicht verschoben werden."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:56
+#, php-format
+msgid "The file is moved to \"%s\"."
+msgstr "Die Datei wurde nach „%s“ verschoben."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:61
+#, php-format
+msgid "File attached. Screenshot not attached: %s"
+msgstr "Datei angehängt. Kein Screenshot angehängt: %s"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:76
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:130
+#: modules/johncms/downloads/templates/admin/index.twig:32
+msgid "Downloads maintenance"
+msgstr "Wartung der Downloads"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:105
+msgid "Counters updated"
+msgstr "Zähler aktualisiert"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:88
+msgid "Accept all files"
+msgstr "Alle Dateien freigeben"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:140
+msgid "Accept"
+msgstr "Freigeben"
+
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:48
+msgid "Top level"
+msgstr "Oberste Ebene"
+
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
+msgid "Add subsection"
+msgstr "Unterbereich hinzufügen"
+
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
+msgid "Files of the section"
+msgstr "Dateien im Bereich"
+
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:105
+msgid "Scan section"
+msgstr "Bereich durchsuchen"
+
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
+msgid "Import a file here"
+msgstr "Datei hier importieren"
+
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:96
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:119
+msgid "Any"
+msgstr "Beliebig"
+
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:107
+#: modules/johncms/downloads/templates/admin/file.twig:103
+#: modules/johncms/downloads/templates/admin/files/results.twig:25
+#: modules/johncms/downloads/templates/admin/index.twig:64
+msgid "Section"
+msgstr "Bereich"
+
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:120
+#: modules/johncms/downloads/templates/admin/file.twig:104
+msgid "Published"
+msgstr "Veröffentlicht"
+
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:130
+#: modules/johncms/downloads/templates/admin/file.twig:104
+msgid "Status"
+msgstr "Status"
+
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:62
+msgid "A folder with this name already exists or cannot be created"
+msgstr "Ein Ordner mit diesem Namen existiert bereits oder kann nicht erstellt werden"
+
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:119
+msgid "List the extensions the members may upload"
+msgstr "Liste die Dateiendungen auf, die Mitglieder hochladen dürfen"
+
+#: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:12
+msgid "%d file waiting for a moderator is published at once."
+msgid_plural "%d files waiting for a moderator are published at once."
+msgstr[0] "%d auf Freigabe wartende Datei wird auf einmal veröffentlicht."
+msgstr[1] "%d auf Freigabe wartende Dateien werden auf einmal veröffentlicht."
+
+#: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:18
+#: modules/johncms/downloads/templates/admin/moderation.twig:17
+msgid "Accept all"
+msgstr "Alle freigeben"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:32
+msgid "The section is not saved: check the fields marked below."
+msgstr "Der Bereich wurde nicht gespeichert. Überprüfe die unten markierten Felder."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:47
+msgid "Left empty, the section is shown under the name of its folder."
+msgstr "Wenn du das Feld leer lässt, wird der Bereich unter dem Namen seines Ordners angezeigt."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:62
+msgid "Uploads of the members"
+msgstr "Uploads von Mitgliedern"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:73
+msgid "Separated by commas, from these: %s"
+msgstr "Aus diesen, durch Kommas getrennt: %s"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:85
+msgid "Place in the tree"
+msgstr "Position im Verzeichnisbaum"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:89
+msgid "Parent section"
+msgstr "Übergeordneter Bereich"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:101
+msgid "The folder and the parent cannot be changed later."
+msgstr "Der Ordner und der übergeordnete Bereich können später nicht mehr geändert werden."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:111
+msgid "About the section"
+msgstr "Beschreibung des Bereichs"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:116
+msgid "Folder"
+msgstr "Ordner"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:117
+msgid "Address"
+msgstr "Adresse"
+
+#: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:13
+msgid "The additional file will be deleted from the disk. This cannot be undone."
+msgstr "Die zusätzliche Datei wird vom Datenträger gelöscht. Das kann nicht rückgängig gemacht werden."
+
+#: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:31
+msgid "It holds %d subsection: delete it first."
+msgid_plural "It holds %d subsections: delete them first."
+msgstr[0] "Dieser Bereich enthält %d Unterbereich. Lösche ihn zuerst."
+msgstr[1] "Dieser Bereich enthält %d Unterbereiche. Lösche sie zuerst."
+
+#: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:13
+msgid "The file, its additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
+msgstr "Die Datei sowie ihre Zusatzdateien, Screenshots, Kommentare und Lesezeichen werden gelöscht. Das kann nicht rückgängig gemacht werden."
+
+#: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:13
+msgid "The screenshot will be deleted. This cannot be undone."
+msgstr "Der Screenshot wird gelöscht. Das kann nicht rückgängig gemacht werden."
+
+#: modules/johncms/downloads/templates/admin/file-move.twig:24
+msgid "The file “%s” is in the section “%s”."
+msgstr "Die Datei „%s“ befindet sich im Bereich „%s“."
+
+#: modules/johncms/downloads/templates/admin/file-move.twig:26
+msgid "Move to"
+msgstr "Verschieben nach"
+
+#: modules/johncms/downloads/templates/admin/file-move.twig:28
+msgid "Choose the section"
+msgstr "Bereich auswählen"
+
+#: modules/johncms/downloads/templates/admin/file-move.twig:37
+msgid "Move"
+msgstr "Verschieben"
+
+#: modules/johncms/downloads/templates/admin/file.twig:53
+msgid "The file is missing on the disk: the visitors cannot download it."
+msgstr "Die Datei fehlt auf dem Datenträger und kann von Besuchern nicht heruntergeladen werden."
+
+#: modules/johncms/downloads/templates/admin/file.twig:102
+msgid "Name on disk"
+msgstr "Dateiname auf dem Datenträger"
+
+#: modules/johncms/downloads/templates/admin/file.twig:149
+msgid "Rename"
+msgstr "Umbenennen"
+
+#: modules/johncms/downloads/templates/admin/file.twig:160
+msgid "Select File"
+msgstr "Datei auswählen"
+
+#: modules/johncms/downloads/templates/admin/file.twig:164
+msgid "Or a link to it"
+msgstr "Oder einen Link dazu"
+
+#: modules/johncms/downloads/templates/admin/file.twig:178
+msgid "Attach"
+msgstr "Anhängen"
+
+#: modules/johncms/downloads/templates/admin/files.twig:27
+msgid "Search files"
+msgstr "Dateien suchen"
+
+#: modules/johncms/downloads/templates/admin/files.twig:28
+msgid "Title, name on disk or ID"
+msgstr "Titel, Dateiname oder ID"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:16
+msgid "No files found"
+msgstr "Keine Dateien gefunden"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:17
+msgid "Change the search or reset the filters."
+msgstr "Ändere die Suchanfrage oder setze die Filter zurück."
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:26
+msgid "Size"
+msgstr "Größe"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:27
+#: modules/johncms/downloads/templates/admin/moderation.twig:36
+msgid "Date"
+msgstr "Datum"
+
+#: modules/johncms/downloads/templates/admin/index.twig:23
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: modules/johncms/downloads/templates/admin/index.twig:56
+msgid "The downloads have no sections yet"
+msgstr "Für Downloads gibt es noch keine Bereiche"
+
+#: modules/johncms/downloads/templates/admin/index.twig:57
+msgid "Create a folder: the files of the downloads go into it."
+msgstr "Erstelle einen Ordner für die Dateien der Downloads."
+
+#: modules/johncms/downloads/templates/admin/index.twig:66
+msgid "Uploads"
+msgstr "Uploads"
+
+#: modules/johncms/downloads/templates/admin/index.twig:87
+msgid "Members upload"
+msgstr "Uploads durch Mitglieder"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:63
+msgid "Scan the downloads directory"
+msgstr "Download-Verzeichnis durchsuchen"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:78
+msgid "To scan one section, open it from its menu in the tree of the downloads."
+msgstr "Um nur einen Bereich zu durchsuchen, öffne ihn über sein Menü im Verzeichnisbaum der Downloads."
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:91
+msgid "The numbers of files shown beside the sections are counted again."
+msgstr "Die neben den Bereichen angezeigten Dateizahlen werden neu berechnet."
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:106
+msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
+msgstr "Die Einträge zu Dateien und Ordnern, die vom Datenträger gelöscht wurden, werden aus den gesamten Downloads entfernt."
+
+#: modules/johncms/downloads/templates/admin/moderation.twig:29
+msgid "There are no files awaiting moderation"
+msgstr "Es warten keine Dateien auf Freigabe"
+
+#: modules/johncms/downloads/templates/admin/settings.twig:30
+msgid "Comments in the downloads"
+msgstr "Kommentare in den Downloads"
+
+#: modules/johncms/downloads/templates/admin/settings.twig:31
+msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
+msgstr "Wenn die Kommentare deaktiviert sind, können sie nur Nutzer sehen, deren Rolle den Zugriff darauf ohnehin erlaubt."
+
+#: modules/johncms/downloads/templates/public/index.twig:32
+#: modules/johncms/downloads/templates/public/view.twig:215
+msgid "Manage in the panel"
+msgstr "Im Adminbereich verwalten"
