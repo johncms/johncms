@@ -102,8 +102,8 @@ msgstr "<b>%s</b> und <b>%s</b> haben auf deinen Beitrag im Thema %s reagiert"
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
-msgstr[0] "<b>%2$s</b> und %1$d weitere hat auf deinen Beitrag im Thema %3$s reagiert"
-msgstr[1] "<b>%2$s</b> und %1$d weitere haben auf deinen Beitrag im Thema %3$s reagiert"
+msgstr[0] "<b>%2$s</b> und %1$d weitere Person haben auf deinen Beitrag im Thema %3$s reagiert"
+msgstr[1] "<b>%2$s</b> und %1$d weitere Personen haben auf deinen Beitrag im Thema %3$s reagiert"
 
 #: config/notifications.global.php:129
 msgid "Reactions to your comments"
@@ -123,8 +123,8 @@ msgstr "<b>%s</b> und <b>%s</b> haben auf deinen Kommentar reagiert: %s"
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
-msgstr[0] "<b>%2$s</b> und %1$d weitere hat auf deinen Kommentar reagiert: %3$s"
-msgstr[1] "<b>%2$s</b> und %1$d weitere haben auf deinen Kommentar reagiert: %3$s"
+msgstr[0] "<b>%2$s</b> und %1$d weitere Person haben auf deinen Kommentar reagiert: %3$s"
+msgstr[1] "<b>%2$s</b> und %1$d weitere Personen haben auf deinen Kommentar reagiert: %3$s"
 
 #: config/notifications.global.php:146
 msgid "Reactions to your messages in the guestbook"
@@ -144,8 +144,8 @@ msgstr "<b>%s</b> und <b>%s</b> haben auf deinen Gästebucheintrag reagiert"
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
-msgstr[0] "<b>%2$s</b> und %1$d weitere hat auf deinen Gästebucheintrag reagiert"
-msgstr[1] "<b>%2$s</b> und %1$d weitere haben auf deinen Gästebucheintrag reagiert"
+msgstr[0] "<b>%2$s</b> und %1$d weitere Person haben auf deinen Gästebucheintrag reagiert"
+msgstr[1] "<b>%2$s</b> und %1$d weitere Personen haben auf deinen Gästebucheintrag reagiert"
 
 #: config/notifications.global.php:164
 msgid "Karma"
@@ -204,7 +204,7 @@ msgstr "Private Nachrichten"
 
 #: config/places.global.php:25
 msgid "Reading the news"
-msgstr "Die Neuigkeiten lesen"
+msgstr "News lesen"
 
 #: config/places.global.php:26
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:14
@@ -259,7 +259,7 @@ msgstr "Die Administration unserer Website ist nicht für die Inhalte externer W
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Gib auf Websites Dritter nach Möglichkeit keine Daten zu %s (Benutzername, Passwort) an"
+msgstr "Gib Zugangsdaten zu %s (Benutzername, Passwort) möglichst nicht auf Websites Dritter ein"
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"
@@ -298,19 +298,19 @@ msgstr "Fehlerdetails und Entwicklerbereich anzeigen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:146
 msgid "Post without waiting out the full antiflood delay"
-msgstr "Beitrag veröffentlichen, ohne die vollständige Flood-Sperre abzuwarten"
+msgstr "Beiträge ohne Einhaltung der vollen Wartezeit des Flood-Schutzes schreiben"
 
 #: system/src/Auth/Authorization/CorePermissions.php:153
 msgid "Use the smilies kept for the staff"
-msgstr "Für Mitarbeiter reservierte Smileys verwenden"
+msgstr "Für Teammitglieder reservierte Smileys verwenden"
 
 #: system/src/Auth/Authorization/CorePermissions.php:160
 msgid "Moderate the comments of the modules"
-msgstr "Kommentare der Module moderieren"
+msgstr "Kommentare in Modulen moderieren"
 
 #: system/src/Auth/Authorization/CorePermissions.php:167
 msgid "Mention people without the hourly limit and the account age limit"
-msgstr "Benutzer ohne Stundenlimit und Mindestkontodauer erwähnen"
+msgstr "Erwähnungen ohne Stundenlimit und Mindestalter für das eigene Konto zulassen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:175
 msgid "Install and remove modules"
@@ -322,11 +322,11 @@ msgstr "Anzeigen, wo sich ein Besucher auf der Website befindet und von wo er ge
 
 #: system/src/Auth/Authorization/CorePermissions.php:188
 msgid "Browse the site as another user"
-msgstr "Die Website als ein anderer Benutzer ansehen"
+msgstr "Die Website als anderer Benutzer nutzen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:195
 msgid "Open an account awaiting confirmation"
-msgstr "Auf ein Konto zugreifen, das noch auf Bestätigung wartet"
+msgstr "Auf noch nicht freigeschaltete Konten zugreifen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:202
 msgid "Edit the profile of another account"
@@ -342,7 +342,7 @@ msgstr "Die Einstellungen eines anderen Kontos zurücksetzen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:223
 msgid "Read the notes the staff keep about an account"
-msgstr "Interne Notizen der Mitarbeiter zu einem Konto lesen"
+msgstr "Interne Notizen des Teams zu einem Benutzerkonto lesen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:230
 msgid "Read the e-mail address of an account that hides it"
@@ -350,15 +350,15 @@ msgstr "Die E-Mail-Adresse eines Kontos lesen, wenn der Benutzer sie verbirgt"
 
 #: system/src/Auth/Authorization/CorePermissions.php:237
 msgid "Ban from the site, private messages, comments and the guestbook"
-msgstr "Sperren für die Website, private Nachrichten, Kommentare und das Gästebuch verhängen"
+msgstr "Benutzer für die Website, private Nachrichten, Kommentare und das Gästebuch sperren"
 
 #: system/src/Auth/Authorization/CorePermissions.php:244
 msgid "Ban from the forum"
-msgstr "Für das Forum sperren"
+msgstr "Benutzer für das Forum sperren"
 
 #: system/src/Auth/Authorization/CorePermissions.php:251
 msgid "Ban from the library"
-msgstr "Für die Bibliothek sperren"
+msgstr "Benutzer für die Bibliothek sperren"
 
 #: system/src/Auth/Authorization/CorePermissions.php:258
 msgid "Ban without an end date and lift a ban"
@@ -383,7 +383,7 @@ msgstr "Forummoderator"
 
 #: system/src/Auth/Authorization/SystemRole.php:106
 msgid "Download moderator"
-msgstr "Downloadmoderator"
+msgstr "Download-Moderator"
 
 #: system/src/Auth/Authorization/SystemRole.php:107
 msgid "Library moderator"
@@ -400,7 +400,7 @@ msgstr "Administrator"
 
 #: system/src/Auth/Authorization/SystemRole.php:110
 msgid "Supervisor"
-msgstr "Aufseher"
+msgstr "Superadministrator"
 
 #: system/src/Auth/Events/AuthEventType.php:56
 msgid "Signed in"
@@ -440,15 +440,15 @@ msgstr "Rolle entzogen"
 
 #: system/src/Auth/Events/AuthEventType.php:65
 msgid "Started browsing as the user"
-msgstr "Ansicht als Benutzer gestartet"
+msgstr "Anmeldung im Namen des Benutzers gestartet"
 
 #: system/src/Auth/Events/AuthEventType.php:66
 msgid "Stopped browsing as the user"
-msgstr "Ansicht als Benutzer beendet"
+msgstr "Anmeldung im Namen des Benutzers beendet"
 
 #: system/src/Auth/Events/AuthEventType.php:67
 msgid "Action while browsing as the user"
-msgstr "Aktion während der Ansicht als Benutzer"
+msgstr "Aktion im Namen des Benutzers"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:87
 msgid "The sign-in was cancelled"
@@ -531,7 +531,7 @@ msgstr "Die E-Mail-Adresse des Kontos wurde noch nicht bestätigt. Daher kann si
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:191
 msgid "You cannot browse as somebody who outranks you"
-msgstr "Du kannst die Website nicht als Benutzer mit höherem Rang ansehen"
+msgstr "Du kannst nicht als Benutzer mit höheren Rechten auftreten"
 
 #: system/src/Captcha/CaptchaFailure.php:49
 #: system/src/Validator/Rules/Captcha.php:33
@@ -608,7 +608,7 @@ msgstr "Schwellenwert"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:115
 msgid "Between 0 and 1. Submissions scored below it are refused; raising it stops more bots and more people"
-msgstr "Zwischen 0 und 1. Einsendungen mit einem niedrigeren Wert werden abgelehnt. Ein höherer Wert hält mehr Bots, aber auch mehr Menschen ab"
+msgstr "Zwischen 0 und 1. Einsendungen mit einem niedrigeren Wert werden abgelehnt. Ein höherer Wert filtert mehr Bots, aber auch mehr echte Benutzer aus"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:38
 msgid "Yandex SmartCaptcha"
@@ -624,12 +624,12 @@ msgstr "Server-Schlüssel"
 
 #: system/src/Checker/Checks/CacheCheck.php:25
 msgid "Cache read and write"
-msgstr "Cache lesen und schreiben"
+msgstr "Cache-Lese- und Schreibzugriff"
 
 #: system/src/Checker/Checks/CacheCheck.php:25
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Cache and storage"
-msgstr "Cache und Speicher"
+msgstr "Cache und Dateispeicher"
 
 #: system/src/Checker/Checks/CacheCheck.php:37
 msgid "The application cache is disabled in configuration."
@@ -678,16 +678,16 @@ msgstr "Nein"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:45
 msgid "Database integers must be returned as integers. Enable MySQL Native Driver (mysqlnd) and check the PDO connection settings."
-msgstr "Datenbank-Ganzzahlen müssen als Ganzzahlen zurückgegeben werden. Installiere den MySQL Native Driver (mysqlnd) und überprüfe die PDO-Verbindungseinstellungen."
+msgstr "Ganzzahlwerte aus der Datenbank müssen als Ganzzahlen zurückgegeben werden. Aktiviere den MySQL Native Driver (mysqlnd) und prüfe die PDO-Verbindungseinstellungen."
 
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:23
 msgid "Version of the database server"
-msgstr "Datenbankserverversion"
+msgstr "Version des Datenbankservers"
 
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:46
 #, php-format
 msgid "The system requires a MySQL server version %s or higher or MariaDB %s or higher."
-msgstr "Das System benötigt MySQL-Serverversion %s oder höher oder MariaDB %s oder höher."
+msgstr "Das System benötigt mindestens MySQL %s oder MariaDB %s."
 
 #: system/src/Checker/Checks/DebugModeCheck.php:21
 msgid "Debug mode"
@@ -823,12 +823,12 @@ msgstr "Die PHP-Erweiterung %s muss für den Webserver installiert und aktiviert
 
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Storage read and write"
-msgstr "Speicher lesen und schreiben"
+msgstr "Lese- und Schreibzugriff auf Dateispeicher"
 
 #: system/src/Checker/Checks/StorageCheck.php:52
 #, php-format
 msgid "Storage: %s"
-msgstr "Speicher: %s"
+msgstr "Dateispeicher: %s"
 
 #: system/src/Checker/Checks/StorageCheck.php:56
 #: system/src/Checker/SystemChecker.php:67
@@ -838,11 +838,11 @@ msgstr "Prüfung nicht möglich"
 
 #: system/src/Checker/Checks/StorageCheck.php:61
 msgid "The storage test could not finish. Check its configuration and application log, including any failure to remove the temporary test file."
-msgstr "Der Speichertest konnte nicht abgeschlossen werden. Überprüfe die Konfiguration und das Anwendungsprotokoll, einschließlich eines möglichen Fehlers beim Entfernen der temporären Testdatei."
+msgstr "Der Dateispeichertest konnte nicht abgeschlossen werden. Überprüfe die Konfiguration und das Anwendungsprotokoll, auch auf Fehler beim Entfernen der temporären Testdatei."
 
 #: system/src/Checker/Checks/StorageCheck.php:62
 msgid "A temporary file was written, read back and removed. The contents must match what was written."
-msgstr "Eine temporäre Datei wurde geschrieben, zurückgelesen und entfernt. Der Inhalt muss mit den geschriebenen Daten übereinstimmen."
+msgstr "Eine temporäre Datei wurde geschrieben, zurückgelesen und entfernt. Der gelesene Inhalt muss mit dem geschriebenen übereinstimmen."
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:24
 msgid "Upload limits"
@@ -893,7 +893,7 @@ msgstr "Der Besitzer hat dich zur Ignorierliste hinzugefügt."
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
-msgstr "Du kannst nicht so häufig schreiben. Warte %d Sekunden."
+msgstr "Du schreibst zu oft. Warte %d Sekunden."
 
 #: system/src/Comments/Application/CommentsService.php:293
 msgid "Message already exists"
@@ -948,7 +948,7 @@ msgstr "Diesen Kommentar löschen?"
 #, php-format
 msgid "Delete %d comment of %s here?"
 msgid_plural "Delete all %d comments of %s here?"
-msgstr[0] "Hier %d Kommentar von %s löschen?"
+msgstr[0] "Möchtest du %d Kommentar von %s hier löschen?"
 msgstr[1] "Hier alle %d Kommentare von %s löschen?"
 
 #: system/src/Comments/CommentWordingDTO.php:72
@@ -984,7 +984,7 @@ msgstr "Cache leeren"
 
 #: system/src/Console/Commands/CacheClearCommand.php:20
 msgid "Remove all application cache files"
-msgstr "Alle Anwendungscache-Dateien entfernen"
+msgstr "Alle Dateien des Anwendungscaches entfernen"
 
 #: system/src/Console/Commands/CachePoolClearCommand.php:31
 msgid "Clear the application cache"
@@ -1008,7 +1008,7 @@ msgstr "Anmeldedaten bereinigen"
 
 #: system/src/Console/Commands/CronCleanupAuthDataCommand.php:26
 msgid "Removes long-dead sessions, expired password recovery links and old audit entries."
-msgstr "Entfernt längst abgelaufene Sitzungen, ungültige Links zur Passwortwiederherstellung und alte Prüfprotokolle."
+msgstr "Entfernt längst abgelaufene Sitzungen, abgelaufene Links zur Passwortwiederherstellung und alte Einträge im Audit-Protokoll."
 
 #: system/src/Console/Commands/CronCleanupSentEmailsCommand.php:31
 msgid "Clean up the mail queue"
@@ -1016,7 +1016,7 @@ msgstr "E-Mail-Warteschlange bereinigen"
 
 #: system/src/Console/Commands/CronCleanupSentEmailsCommand.php:31
 msgid "Removes messages that were delivered long ago. Messages that could not be delivered are kept."
-msgstr "Entfernt bereits vor längerer Zeit zugestellte Nachrichten. Nicht zustellbare Nachrichten bleiben erhalten."
+msgstr "Entfernt bereits vor längerer Zeit zugestellte E-Mails. Nicht zustellbare bleiben erhalten."
 
 #: system/src/Console/Commands/CronGenerateSitemapCommand.php:24
 msgid "Generate sitemap"
@@ -1032,7 +1032,7 @@ msgstr "Datenbank aktualisieren"
 
 #: system/src/Console/Commands/MigrateCommand.php:32
 msgid "Brings the database up to what the files of the site expect. Safe to run more than once: what has already been applied is skipped."
-msgstr "Bringt die Datenbank auf den Stand, den die Website-Dateien voraussetzen. Kann gefahrlos mehrfach ausgeführt werden: Bereits angewendete Änderungen werden übersprungen."
+msgstr "Bringt die Datenbank auf den von den Website-Dateien erwarteten Stand. Kann gefahrlos mehrfach ausgeführt werden: Bereits angewendete Änderungen werden übersprungen."
 
 #: system/src/Console/Commands/ModuleInstallCommand.php:33
 msgid "Install a module"
@@ -1040,7 +1040,7 @@ msgstr "Modul installieren"
 
 #: system/src/Console/Commands/ModuleInstallCommand.php:33
 msgid "Runs the migrations of a module and its installer."
-msgstr "Führt die Migrationen und das Installationsskript eines Moduls aus."
+msgstr "Führt die Migrationen eines Moduls aus und startet dessen Installer."
 
 #: system/src/Console/Commands/ModulePublishAssetsCommand.php:36
 msgid "Publish the assets of the modules"
@@ -1048,7 +1048,7 @@ msgstr "Modul-Assets veröffentlichen"
 
 #: system/src/Console/Commands/ModulePublishAssetsCommand.php:36
 msgid "Copies the styles, scripts and images of the installed modules into the document root."
-msgstr "Kopiert Styles, Skripte und Bilder der installierten Module in das Dokumentenstammverzeichnis."
+msgstr "Kopiert Styles, Skripte und Bilder der installierten Module in das Document-Root."
 
 #: system/src/Console/Commands/ModuleSyncCommand.php:39
 msgid "Refresh the list of modules"
@@ -1072,7 +1072,7 @@ msgstr "Modul aktualisieren"
 
 #: system/src/Console/Commands/ModuleUpdateCommand.php:27
 msgid "Runs the migrations of a module and its update hook."
-msgstr "Führt die Migrationen und den Aktualisierungsschritt eines Moduls aus."
+msgstr "Führt die Migrationen und den Update-Hook eines Moduls aus."
 
 #: system/src/Console/Commands/SystemUpdateCommand.php:20
 msgid "Update the system"
@@ -1080,7 +1080,7 @@ msgstr "System aktualisieren"
 
 #: system/src/Console/Commands/SystemUpdateCommand.php:20
 msgid "Applies migrations, synchronizes declarations and completes module updates."
-msgstr "Wendet Migrationen an, synchronisiert Deklarationen und schließt Modulaktualisierungen ab."
+msgstr "Wendet Migrationen an, synchronisiert Moduldeklarationen und schließt Modulaktualisierungen ab."
 
 #: system/src/EditorUploads/EditorUploads.php:71
 msgid "Too many uploaded pictures are waiting to be sent. Send the text you uploaded them for, or try again tomorrow."
@@ -1164,7 +1164,7 @@ msgstr "Fehler beim Hochladen der Datei"
 
 #: system/src/Http/ExceptionResponseFactory.php:48
 msgid "Method Not Allowed"
-msgstr "Methode nicht erlaubt"
+msgstr "Methode nicht zulässig"
 
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
@@ -1256,7 +1256,7 @@ msgstr "Zu viele Reaktionen in kurzer Zeit. Versuche es in einer Minute erneut."
 
 #: system/src/Reactions/Application/ReactionsService.php:222
 msgid "There are too many different reactions here already: join one of them."
-msgstr "Es gibt hier bereits zu viele verschiedene Reaktionen. Schließe dich einer bestehenden an."
+msgstr "Es gibt hier bereits zu viele verschiedene Reaktionen. Reagiere mit einer der bestehenden."
 
 #: system/src/Smilies/SmileyCategories.php:16
 msgid "Animals"
@@ -1264,7 +1264,7 @@ msgstr "Tiere"
 
 #: system/src/Smilies/SmileyCategories.php:17
 msgid "Brawl, Weapons"
-msgstr "Kampf, Waffen"
+msgstr "Kämpfe, Waffen"
 
 #: system/src/Smilies/SmileyCategories.php:18
 msgid "Emotions"
@@ -1316,7 +1316,7 @@ msgstr "Einfach"
 
 #: system/src/Smilies/SmileyPicker.php:72
 msgid "For administration"
-msgstr "Für die Administration"
+msgstr "Für das Team"
 
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
@@ -1365,7 +1365,7 @@ msgstr "Sperre bereits aktiv"
 
 #: system/src/Users/Bans/BanManager.php:84
 msgid "Ban"
-msgstr "Sperren"
+msgstr "Sperre"
 
 #: system/src/Users/Bans/BanManager.php:107
 msgid "Ban not active"
@@ -1373,11 +1373,11 @@ msgstr "Sperre nicht aktiv"
 
 #: system/src/Users/Gender.php:27
 msgid "Man"
-msgstr "Mann"
+msgstr "Männlich"
 
 #: system/src/Users/Gender.php:28
 msgid "Woman"
-msgstr "Frau"
+msgstr "Weiblich"
 
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
@@ -1408,7 +1408,7 @@ msgstr "Die Eingabe ist keine gültige E-Mail-Adresse. Verwende das Grundformat 
 
 #: system/src/Validator/RuleFactories/IdenticalRuleFactory.php:28
 msgid "The two given tokens do not match"
-msgstr "Die beiden angegebenen Tokens stimmen nicht überein"
+msgstr "Die beiden angegebenen Werte stimmen nicht überein"
 
 #: system/src/Validator/RuleFactories/PatternRuleFactory.php:31
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:33
@@ -1445,15 +1445,15 @@ msgstr "Du kannst nicht so oft Nachrichten hinzufügen. Bitte warte %value% Seku
 
 #: system/src/Validator/Rules/InArray.php:36
 msgid "The input was not found in the haystack"
-msgstr "Die Eingabe wurde im Suchtext nicht gefunden"
+msgstr "Die Eingabe entspricht keinem der zulässigen Werte"
 
 #: system/src/Validator/Rules/ModelExists.php:34
 msgid "No record matching the input was found"
-msgstr "Es wurde kein passender Datensatz für die Eingabe gefunden"
+msgstr "Es wurde kein Eintrag gefunden, der mit deiner Eingabe übereinstimmt"
 
 #: system/src/Validator/Rules/ModelNotExists.php:34
 msgid "A record matching the input was found"
-msgstr "Ein passender Datensatz für die Eingabe wurde gefunden"
+msgstr "Ein Eintrag mit diesen Angaben ist bereits vorhanden"
 
 #: system/src/Validator/Rules/MxRecord.php:29
 #, php-format
@@ -1463,12 +1463,12 @@ msgstr "Für '%hostname%' scheinen keine gültigen MX- oder A-Einträge für die
 #: themes/default/templates/admin/components/topbar.twig:9
 #: themes/default/templates/admin/components/topbar.twig:54
 msgid "Set Light Theme"
-msgstr "Helles Design einstellen"
+msgstr "Helles Design aktivieren"
 
 #: themes/default/templates/admin/components/topbar.twig:9
 #: themes/default/templates/admin/components/topbar.twig:53
 msgid "Set Dark Theme"
-msgstr "Dunkles Design einstellen"
+msgstr "Dunkles Design aktivieren"
 
 #: themes/default/templates/admin/components/topbar.twig:24
 #: themes/default/templates/components/site-preferences.twig:5
@@ -1553,7 +1553,7 @@ msgstr "Bestätigungscode eingeben"
 
 #: themes/default/templates/components/captcha/image.twig:23
 msgid "If you cannot see the image code, enable graphics in your browser and refresh this page"
-msgstr "Falls du den Bildcode nicht sehen kannst, aktiviere Grafiken in deinem Browser und lade diese Seite neu"
+msgstr "Falls du den Bildcode nicht sehen kannst, aktiviere die Bildanzeige in deinem Browser und lade diese Seite neu"
 
 #: themes/default/templates/components/comments/comment.twig:11
 #: themes/default/templates/components/comments/comment.twig:37
@@ -1612,7 +1612,7 @@ msgstr "Löschen"
 
 #: themes/default/templates/components/comments/comment.twig:96
 msgid "All of the author"
-msgstr "Alle von diesem Autor"
+msgstr "Alle Kommentare des Autors"
 
 #: themes/default/templates/components/comments/discussion.twig:53
 msgid "Do not answer this comment"
@@ -1667,11 +1667,11 @@ msgstr "Noch keine Smileys."
 
 #: themes/default/templates/components/external-providers.twig:11
 msgid "Or sign in with"
-msgstr "Oder anmelden mit"
+msgstr "Oder melde dich an mit"
 
 #: themes/default/templates/components/impersonation-banner.twig:11
 msgid "You are browsing the site as %s."
-msgstr "Du siehst die Website als %s."
+msgstr "Du nutzt die Website im Namen von %s."
 
 #: themes/default/templates/components/impersonation-banner.twig:15
 msgid "Return to my account"
@@ -1720,7 +1720,7 @@ msgstr "Technische Daten"
 
 #: themes/default/templates/components/pagination.twig:13
 msgid "Showing %1$s–%2$s of %3$s"
-msgstr "%1$s–%2$s von %3$s werden angezeigt"
+msgstr "Es werden %1$s–%2$s von %3$s angezeigt"
 
 #: themes/default/templates/components/pagination.twig:23
 #: themes/default/templates/components/pagination.twig:26
@@ -1833,7 +1833,7 @@ msgstr "Dunkles Design"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "System theme"
-msgstr "Systemdesign"
+msgstr "Systemeinstellung"
 
 #: themes/default/templates/components/style-guide/example.twig:8
 msgid "Markup"
