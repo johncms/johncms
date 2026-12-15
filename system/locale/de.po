@@ -213,7 +213,7 @@ msgstr "Profil"
 
 #: config/places.global.php:27
 msgid "Redirect on external link to another site"
-msgstr "Weiterleitung auf eine externe Website"
+msgstr "Über einen externen Link zu einer anderen Website"
 
 #: config/places.global.php:28
 msgid "Registered on the site"
@@ -239,7 +239,7 @@ msgstr "Schließen"
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
 msgid "Redirect to an external link"
-msgstr "Zu einem externen Link weiterleiten"
+msgstr "Weiterleitung zu einem externen Link"
 
 #: modules/johncms/redirect/templates/public/index.twig:13
 msgid "External Link"
@@ -251,19 +251,19 @@ msgstr "ACHTUNG!"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"
-msgstr "Du verlässt unsere Website und wirst zu einem externen Link weitergeleitet"
+msgstr "Du verlässt unsere Website und folgst einem externen Link."
 
 #: modules/johncms/redirect/templates/public/index.twig:20
 msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "Die Administration unserer Website ist nicht für die Inhalte externer Websites verantwortlich"
+msgstr "Die Betreiber unserer Website sind nicht für die Inhalte externer Websites verantwortlich."
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Gib Zugangsdaten zu %s (Benutzername, Passwort) möglichst nicht auf Websites Dritter ein"
+msgstr "Gib deine Zugangsdaten für %s (Benutzername, Passwort) möglichst nicht auf Websites Dritter ein."
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"
-msgstr "Zum Link"
+msgstr "Weiter zur externen Website"
 
 #: modules/johncms/redirect/templates/public/index.twig:31
 #: themes/default/templates/admin/pages/result.twig:21
