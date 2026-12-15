@@ -47,7 +47,7 @@
       'Old password entered incorrectly' => 'köhnə parolunuzun səhv daxil etdiz',
       'The password confirmation you entered is wrong' => 'Parolu düzgün təsdiq edin',
       'The password must contain at least 6 characters' => 'Şifrə ən az 6 işarədən ibarət olmalıdır',
-      'You do not have enought rights to ban this user' => 'Siz kifayət qədər kateqoriyaları üçün забанить bu istifadəçi',
+      'You do not have enough rights to ban this user' => 'Siz kifayət qədər kateqoriyaları üçün забанить bu istifadəçi',
       'Full block' => 'Tam bloku',
       'Private messages' => 'Özəl Mesajlar',
       'Comments' => 'Şərhlər',

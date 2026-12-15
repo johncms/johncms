@@ -48,7 +48,7 @@
       'It is necessary to fill in all fields' => '必須填寫所有欄位',
       'Old password entered incorrectly' => '舊密碼輸入錯誤',
       'The password confirmation you entered is wrong' => '您輸入的確認密碼不正確',
-      'You do not have enought rights to ban this user' => '您沒有足夠的權限封鎖此使用者',
+      'You do not have enough rights to ban this user' => '您沒有足夠的權限封鎖此使用者',
       'Full block' => '完全封鎖',
       'Private messages' => '私人訊息',
       'Comments' => '評論',

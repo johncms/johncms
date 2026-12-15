@@ -79,7 +79,7 @@
       'Reason not specified' => 'Tidak ada alasan',
       'There is no required data' => 'Data yang diperlukan tidak ada',
       'You have no rights to ban in this section' => 'Anda tidak memiliki hak untuk memblokir bagian ini',
-      'You do not have enought rights to ban this user' => 'Anda tidak memiliki hak untuk memblokir pengguna ini',
+      'You do not have enough rights to ban this user' => 'Anda tidak memiliki hak untuk memblokir pengguna ini',
       'Ban already active' => 'Blokir telah aktif',
       'Ban' => 'Blokir',
       'Ban not active' => 'Blokir tidak aktif',

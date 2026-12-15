@@ -1357,7 +1357,7 @@ msgstr "Сиздин бөлүмүңүздө тыюу салууга укугуң
 
 #: system/src/Users/Bans/BanManager.php:69
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:183
-msgid "You do not have enought rights to ban this user"
+msgid "You do not have enough rights to ban this user"
 msgstr "Бул колдонуучуну тыюу салууга жетиштүү укуктарыңыз жок"
 
 #: system/src/Users/Bans/BanManager.php:73

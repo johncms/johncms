@@ -80,7 +80,7 @@
       'Reason not specified' => 'Priežastis nenurodyta',
       'There is no required data' => 'Nėra reikiamų duomenų',
       'You have no rights to ban in this section' => 'Jūs neturite teisės uždrausti šiame skyriuje',
-      'You do not have enought rights to ban this user' => 'Jūs neturitw teisės blokuoti šį vartotoją',
+      'You do not have enough rights to ban this user' => 'Jūs neturitw teisės blokuoti šį vartotoją',
       'Ban already active' => 'Jau užblokuotas',
       'Ban' => 'Blokuoti',
       'Ban not active' => 'Blokas neaktyvus',

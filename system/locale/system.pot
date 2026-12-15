@@ -270,99 +270,99 @@ msgstr ""
 msgid "Access the admin panel"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:139
+#: system/src/Auth/Authorization/CorePermissions.php:141
 msgid "Change system settings"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:145
+#: system/src/Auth/Authorization/CorePermissions.php:147
 msgid "Manage roles and permissions"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:152
+#: system/src/Auth/Authorization/CorePermissions.php:154
 msgid "See error details and the developer panel"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:159
+#: system/src/Auth/Authorization/CorePermissions.php:161
 msgid "Post without waiting out the full antiflood delay"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:166
+#: system/src/Auth/Authorization/CorePermissions.php:168
 msgid "Use the smilies kept for the staff"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:173
+#: system/src/Auth/Authorization/CorePermissions.php:175
 msgid "Moderate the comments of the modules"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:180
+#: system/src/Auth/Authorization/CorePermissions.php:182
 msgid "Mention people without the hourly limit and the account age limit"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:188
+#: system/src/Auth/Authorization/CorePermissions.php:190
 msgid "Install and remove modules"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:194
+#: system/src/Auth/Authorization/CorePermissions.php:196
 msgid "See where a visitor is on the site and where they came from"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:201
+#: system/src/Auth/Authorization/CorePermissions.php:203
 msgid "Browse the site as another user"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:208
+#: system/src/Auth/Authorization/CorePermissions.php:210
 msgid "Open the list and the cards of the accounts in the panel"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:215
+#: system/src/Auth/Authorization/CorePermissions.php:217
 msgid "Approve and remove the registrations waiting for a moderator"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:222
+#: system/src/Auth/Authorization/CorePermissions.php:224
 msgid "Open the list of the bans of the whole site"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:229
+#: system/src/Auth/Authorization/CorePermissions.php:231
 msgid "Open an account awaiting confirmation"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:236
+#: system/src/Auth/Authorization/CorePermissions.php:238
 msgid "Edit the profile of another account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:243
+#: system/src/Auth/Authorization/CorePermissions.php:245
 msgid "Change the password of another account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:250
+#: system/src/Auth/Authorization/CorePermissions.php:252
 msgid "Reset the settings of another account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:257
+#: system/src/Auth/Authorization/CorePermissions.php:259
 msgid "Read the notes the staff keep about an account"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:264
+#: system/src/Auth/Authorization/CorePermissions.php:266
 msgid "Read the e-mail address of an account that hides it"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:271
+#: system/src/Auth/Authorization/CorePermissions.php:273
 msgid "Ban from the site, private messages, comments and the guestbook"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:278
+#: system/src/Auth/Authorization/CorePermissions.php:280
 msgid "Ban from the forum"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:285
+#: system/src/Auth/Authorization/CorePermissions.php:287
 msgid "Ban from the library"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:292
+#: system/src/Auth/Authorization/CorePermissions.php:294
 msgid "Ban without an end date and lift a ban"
 msgstr ""
 
-#: system/src/Auth/Authorization/CorePermissions.php:299
+#: system/src/Auth/Authorization/CorePermissions.php:301
 msgid "Delete the record of a ban"
 msgstr ""
 
@@ -1351,7 +1351,7 @@ msgstr ""
 
 #: system/src/Users/Bans/BanManager.php:69
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:183
-msgid "You do not have enought rights to ban this user"
+msgid "You do not have enough rights to ban this user"
 msgstr ""
 
 #: system/src/Users/Bans/BanManager.php:73

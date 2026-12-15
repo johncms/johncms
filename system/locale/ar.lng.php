@@ -84,7 +84,7 @@
       'Reason not specified' => 'لم يتم تحديد السبب',
       'There is no required data' => 'لا توجد أي بيانات مطلوبة',
       'You have no rights to ban in this section' => 'لديك أية حقوق لحظر في هذا للقسم',
-      'You do not have enought rights to ban this user' => 'ليس لديك حقوق كافية لحظر هذا المستخدم',
+      'You do not have enough rights to ban this user' => 'ليس لديك حقوق كافية لحظر هذا المستخدم',
       'Ban already active' => 'الحظر نشط بالفعل',
       'Ban' => 'الحظر',
       'Ban not active' => 'الحظر غير فعال',

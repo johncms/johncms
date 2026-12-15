@@ -82,7 +82,7 @@
       'Reason not specified' => 'Себебі көрсетілмеген',
       'There is no required data' => 'Қажетті деректер жоқ',
       'You have no rights to ban in this section' => 'Сіздің бұл бөлімде тыйым салуға құқығыңыз жоқ',
-      'You do not have enought rights to ban this user' => 'Сізде жеткілікті құқықтары жоқ',
+      'You do not have enough rights to ban this user' => 'Сізде жеткілікті құқықтары жоқ',
       'Ban already active' => 'Мұндай тыйым бұрыннан бар',
       'Ban' => 'Тыйым салу',
       'Ban not active' => 'Тыйым салу қолданылмайды',

@@ -81,7 +81,7 @@
       'Reason not specified' => 'Şəkil göstərilməyib!',
       'There is no required data' => 'Heç bir zəruri məlumat',
       'You have no rights to ban in this section' => 'Yoxdur hüquqlarının ban, bu bölmədə',
-      'You do not have enought rights to ban this user' => 'Siz kifayət qədər kateqoriyaları üçün забанить bu istifadəçi',
+      'You do not have enough rights to ban this user' => 'Siz kifayət qədər kateqoriyaları üçün забанить bu istifadəçi',
       'Ban already active' => 'Qadağa artıq fəaliyyət göstərir',
       'Ban not active' => 'Qadağa işləmir',
       'Man' => 'Kişi',

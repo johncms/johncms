@@ -96,7 +96,7 @@
       'Reason not specified' => 'Motivul nu este specificat',
       'There is no required data' => 'Nu necesita date',
       'You have no rights to ban in this section' => 'Nu ai nici o permisiune sa banezi in aceasta sectiune',
-      'You do not have enought rights to ban this user' => 'Nu ai permisiunea necesara sa banezi acest utilizator',
+      'You do not have enough rights to ban this user' => 'Nu ai permisiunea necesara sa banezi acest utilizator',
       'Ban already active' => 'Ban deja activ',
       'Ban not active' => 'Banare inactiva',
       'Man' => 'Barbat',

@@ -82,7 +82,7 @@
       'Reason not specified' => 'Nie podano powodu',
       'There is no required data' => 'Nie ma wymaganych danych',
       'You have no rights to ban in this section' => 'Nie masz uprawnień, aby banować w tej sekcji',
-      'You do not have enought rights to ban this user' => 'Nie masz wystarczających uprawnień do zbanowania tego użytkownika',
+      'You do not have enough rights to ban this user' => 'Nie masz wystarczających uprawnień do zbanowania tego użytkownika',
       'Ban already active' => 'Ban jest już aktywny',
       'Ban' => 'Banuj',
       'Ban not active' => 'Ban nie jest aktywny',

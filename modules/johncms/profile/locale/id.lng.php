@@ -47,7 +47,7 @@
       'Old password entered incorrectly' => 'Kata sandi lama salah',
       'The password confirmation you entered is wrong' => 'Konfirmasi kata sandi salah',
       'The password must contain at least 6 characters' => 'Kata sandi harus berisi minimal 6 karakter',
-      'You do not have enought rights to ban this user' => 'Anda tidak memiliki hak untuk memblokir pengguna ini',
+      'You do not have enough rights to ban this user' => 'Anda tidak memiliki hak untuk memblokir pengguna ini',
       'Full block' => 'Blokir penuh',
       'Private messages' => 'Pesan Pribadi',
       'Comments' => 'Komentar',

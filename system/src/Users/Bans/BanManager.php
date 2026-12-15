@@ -66,7 +66,7 @@ final readonly class BanManager
         }
 
         if (! $this->access->outranks($target->id)) {
-            $error = d__('system', 'You do not have enought rights to ban this user');
+            $error = d__('system', 'You do not have enough rights to ban this user');
         }
 
         if ($this->bans->countActiveByType($target->id, $kind) > 0) {

@@ -31,7 +31,7 @@ final readonly class GetBanFormContextUseCase
         }
 
         if (! $this->banAccess->mayBanAnything() || ! $this->banAccess->outranks($target->id)) {
-            throw new ProfileAccessForbiddenException(__('You do not have enought rights to ban this user'));
+            throw new ProfileAccessForbiddenException(__('You do not have enough rights to ban this user'));
         }
 
         return $target;

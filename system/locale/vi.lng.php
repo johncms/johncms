@@ -96,7 +96,7 @@
       'Reason not specified' => 'Lý do không xác định',
       'There is no required data' => 'Không có yêu cầu dữ liệu',
       'You have no rights to ban in this section' => 'Bạn không có quyền cấm thành viên ngoài thẩm quyền',
-      'You do not have enought rights to ban this user' => 'Bạn không có quyền để cấm người dùng này',
+      'You do not have enough rights to ban this user' => 'Bạn không có quyền để cấm người dùng này',
       'Ban already active' => 'Người dùng đã bị cấm từ trước',
       'Ban' => 'Cấm',
       'Ban not active' => 'Lệnh cấm vô hiệu lực',

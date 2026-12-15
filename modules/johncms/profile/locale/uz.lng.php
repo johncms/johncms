@@ -48,7 +48,7 @@
       'Old password entered incorrectly' => 'Eski parol noto\'g\'ri kiritilgan',
       'The password confirmation you entered is wrong' => 'Siz kiritgan parol noto‘g‘ri',
       'The password must contain at least 6 characters' => 'Parol kamida 6 ta belgidan iborat bo\'lishi kerak',
-      'You do not have enought rights to ban this user' => 'Sizda ushbu foydalanuvchini to\'sish uchun etarli huquqlaringiz yo\'q',
+      'You do not have enough rights to ban this user' => 'Sizda ushbu foydalanuvchini to\'sish uchun etarli huquqlaringiz yo\'q',
       'Full block' => 'To\'liq blokirovka',
       'Private messages' => 'Shaxsiy habarlar',
       'Comments' => 'Sharxlar',

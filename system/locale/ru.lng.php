@@ -350,7 +350,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Reason not specified' => 'Причина не указана',
       'There is no required data' => 'Отсутствуют необходимые данные',
       'You have no rights to ban in this section' => 'Вы не имеете права банить не в своем разделе',
-      'You do not have enought rights to ban this user' => 'У Вас не хватает прав, чтобы забанить данного пользователя',
+      'You do not have enough rights to ban this user' => 'У Вас не хватает прав, чтобы забанить данного пользователя',
       'Ban already active' => 'Такой бан уже есть',
       'Ban' => 'Бан',
       'Ban not active' => 'Бан уже не активен',

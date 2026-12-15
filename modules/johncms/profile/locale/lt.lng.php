@@ -48,7 +48,7 @@
       'Old password entered incorrectly' => 'Senas slaptažodis įvestas neteisingai',
       'The password confirmation you entered is wrong' => 'Naujo slaptažodžio patvirtinimas įvestas neteisingai',
       'The password must contain at least 6 characters' => 'Slaptažodis negali sudaryti mažiau, negu 6 simboliai',
-      'You do not have enought rights to ban this user' => 'Jūs neturitw teisės blokuoti šį vartotoją',
+      'You do not have enough rights to ban this user' => 'Jūs neturitw teisės blokuoti šį vartotoją',
       'Full block' => 'Pilnas blokiravimas',
       'Private messages' => 'Asmeninės žinutės',
       'Comments' => 'Komentarai',

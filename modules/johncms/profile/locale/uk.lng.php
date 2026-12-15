@@ -58,7 +58,7 @@
       'Old password entered incorrectly' => 'Старий пароль введено невірно',
       'The password confirmation you entered is wrong' => 'Підтвердження паролю введено невірно',
       'The password must contain at least 6 characters' => 'Пароль повинен містити щонайменше 6 символів',
-      'You do not have enought rights to ban this user' => 'Ви не маєте достатньо прав, щоб забанити цього користувача',
+      'You do not have enough rights to ban this user' => 'Ви не маєте достатньо прав, щоб забанити цього користувача',
       'Full block' => 'Повний блок',
       'Private messages' => 'Приватні повідомлення',
       'Comments' => 'Коментарі',

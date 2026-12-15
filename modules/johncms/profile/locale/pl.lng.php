@@ -47,7 +47,7 @@
       'Old password entered incorrectly' => 'Stare hasło jest nieprawidłowe',
       'The password confirmation you entered is wrong' => 'Potwierdzone przez Ciebie hasło jest błędne',
       'The password must contain at least 6 characters' => 'Hasło musi zawierać co najmniej 6 znaków',
-      'You do not have enought rights to ban this user' => 'Nie masz wystarczających uprawnień do zbanowania tego użytkownika',
+      'You do not have enough rights to ban this user' => 'Nie masz wystarczających uprawnień do zbanowania tego użytkownika',
       'Full block' => 'Pełna blokada',
       'Private messages' => 'Prywatne wiadomości',
       'Comments' => 'Komentarze',

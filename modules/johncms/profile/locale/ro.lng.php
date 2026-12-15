@@ -45,7 +45,7 @@
       'Old password entered incorrectly' => 'Parola veche nu este corecta',
       'The password confirmation you entered is wrong' => 'Confirmarea parolei a fost introdusa gresit',
       'The password must contain at least 6 characters' => 'Parola trebuie sa contina cel putin 6 caractere',
-      'You do not have enought rights to ban this user' => 'Nu ai permisiunea necesara sa banezi acest utilizator',
+      'You do not have enough rights to ban this user' => 'Nu ai permisiunea necesara sa banezi acest utilizator',
       'Full block' => 'Blocare totala',
       'Private messages' => 'Mesaje private',
       'Comments' => 'Comentarii',

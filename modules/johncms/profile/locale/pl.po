@@ -372,7 +372,7 @@ msgid "Guestbook entry"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanFormContextUseCase.php:34
-msgid "You do not have enought rights to ban this user"
+msgid "You do not have enough rights to ban this user"
 msgstr "Nie masz wystarczających uprawnień do zbanowania tego użytkownika"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42

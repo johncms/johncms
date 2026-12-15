@@ -49,7 +49,7 @@
       'Old password entered incorrectly' => 'Mật khẩu cũ đã nhập sai',
       'The password confirmation you entered is wrong' => 'Mật mã xác nhận bạn nhập là sai',
       'The password must contain at least 6 characters' => 'Mật khẩu phải chứa ít nhất 6 ký tự',
-      'You do not have enought rights to ban this user' => 'Bạn không có quyền để cấm người dùng này',
+      'You do not have enough rights to ban this user' => 'Bạn không có quyền để cấm người dùng này',
       'Full block' => 'Thành viên bị chặn',
       'Private messages' => 'Tin nhắn riêng',
       'Comments' => 'Bình luận',

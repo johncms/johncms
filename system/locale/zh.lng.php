@@ -101,7 +101,7 @@
       'Reason not specified' => '未指定原因',
       'There is no required data' => '缺少必要資料',
       'You have no rights to ban in this section' => '您沒有在此版區封鎖使用者的權限',
-      'You do not have enought rights to ban this user' => '您沒有足夠的權限封鎖此使用者',
+      'You do not have enough rights to ban this user' => '您沒有足夠的權限封鎖此使用者',
       'Ban already active' => '封鎖已生效',
       'Ban' => '封鎖',
       'Ban not active' => '封鎖未生效',

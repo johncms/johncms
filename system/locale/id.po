@@ -1349,7 +1349,7 @@ msgstr "Anda tidak memiliki hak untuk memblokir bagian ini"
 
 #: system/src/Users/Bans/BanManager.php:69
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:183
-msgid "You do not have enought rights to ban this user"
+msgid "You do not have enough rights to ban this user"
 msgstr "Anda tidak memiliki hak untuk memblokir pengguna ini"
 
 #: system/src/Users/Bans/BanManager.php:73

@@ -1349,7 +1349,7 @@ msgstr "Bạn không có quyền cấm thành viên ngoài thẩm quyền"
 
 #: system/src/Users/Bans/BanManager.php:69
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:183
-msgid "You do not have enought rights to ban this user"
+msgid "You do not have enough rights to ban this user"
 msgstr "Bạn không có quyền để cấm người dùng này"
 
 #: system/src/Users/Bans/BanManager.php:73

@@ -101,7 +101,7 @@
       'Reason not specified' => 'Себеби көрсөтүлгөн жок',
       'There is no required data' => 'Керектүү маалыматтар жок',
       'You have no rights to ban in this section' => 'Сиздин бөлүмүңүздө тыюу салууга укугуңуз жок',
-      'You do not have enought rights to ban this user' => 'Бул колдонуучуну тыюу салууга жетиштүү укуктарыңыз жок',
+      'You do not have enough rights to ban this user' => 'Бул колдонуучуну тыюу салууга жетиштүү укуктарыңыз жок',
       'Ban already active' => 'Мындай тыюу салуу буга чейин бар эле ',
       'Ban' => 'Тыюу салуу',
       'Ban not active' => 'Мындан ары тыйуу салуу жок',

@@ -89,7 +89,7 @@
       'Reason not specified' => 'Sabab ko\'rsatilmagan',
       'There is no required data' => 'Kerakli ma\'lumotlar yo\'q',
       'You have no rights to ban in this section' => 'Ushbu bo\'limda taqiqlash huquqingiz yo\'q',
-      'You do not have enought rights to ban this user' => 'Sizda ushbu foydalanuvchini to\'sish uchun etarli huquqlaringiz yo\'q',
+      'You do not have enough rights to ban this user' => 'Sizda ushbu foydalanuvchini to\'sish uchun etarli huquqlaringiz yo\'q',
       'Ban already active' => 'To\'siq allaqachon faol',
       'Ban' => 'To\'sib qo\'yish',
       'Ban not active' => 'To\'siq faol emas',

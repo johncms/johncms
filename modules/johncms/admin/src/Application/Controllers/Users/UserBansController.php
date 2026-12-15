@@ -180,7 +180,7 @@ final readonly class UserBansController
         $user = $this->getBans->user($id);
 
         if (! $this->mapper->mayBan($user)) {
-            throw new BanException(d__('system', 'You do not have enought rights to ban this user'));
+            throw new BanException(d__('system', 'You do not have enough rights to ban this user'));
         }
 
         return $user;

@@ -36,7 +36,7 @@
       'For registered users only' => 'Тек қана тіркелген қолданушылар үшін',
       'Ban' => 'Тыйым салу',
       'The password must contain at least 6 characters' => 'Құписөз құрамы 6 симболдан кем болмауы керек',
-      'You do not have enought rights to ban this user' => 'Сізде жеткілікті құқықтары жоқ',
+      'You do not have enough rights to ban this user' => 'Сізде жеткілікті құқықтары жоқ',
       'Full block' => 'Толық құлыптау',
       'Private messages' => 'Жеке хабарламалар',
       'Comments' => 'Пікірлер',

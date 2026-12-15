@@ -1349,7 +1349,7 @@ msgstr "您沒有在此版區封鎖使用者的權限"
 
 #: system/src/Users/Bans/BanManager.php:69
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:183
-msgid "You do not have enought rights to ban this user"
+msgid "You do not have enough rights to ban this user"
 msgstr "您沒有足夠的權限封鎖此使用者"
 
 #: system/src/Users/Bans/BanManager.php:73

@@ -49,7 +49,7 @@
       'Old password entered incorrectly' => 'Эски сырсөз туура эмес киргизилген',
       'The password confirmation you entered is wrong' => 'Жаңы сырсөздү ырастоо туура эмес киргизилди',
       'The password must contain at least 6 characters' => 'Сырсөз кеминде 6 белгиден турушу керек',
-      'You do not have enought rights to ban this user' => 'Бул колдонуучуну тыюу салууга жетиштүү укуктарыңыз жок',
+      'You do not have enough rights to ban this user' => 'Бул колдонуучуну тыюу салууга жетиштүү укуктарыңыз жок',
       'Full block' => 'Толук кулпуланды',
       'Private messages' => 'Жеке билдирүү',
       'Comments' => 'Пикирлер',

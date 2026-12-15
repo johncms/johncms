@@ -97,7 +97,7 @@
       'The password confirmation you entered is wrong' => 'Подтверждение нового пароля введено неверно',
       'The password must contain at least 6 characters' => 'Пароль должен содержать не менее 6 символов',
       'Guestbook entry' => 'Запись в гостевой',
-      'You do not have enought rights to ban this user' => 'У Вас не хватает прав, чтобы забанить данного пользователя',
+      'You do not have enough rights to ban this user' => 'У Вас не хватает прав, чтобы забанить данного пользователя',
       'Full block' => 'Полная блокировка',
       'Private messages' => 'Личные сообщения',
       'Comments' => 'Комментарии',

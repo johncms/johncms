@@ -17,44 +17,44 @@ msgstr ""
 #: config/places.global.php:19
 #: system/src/Users/Bans/BanKind.php:34
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: config/notifications.global.php:37
 msgid "New reply on the forum"
-msgstr ""
+msgstr "Neue Antwort im Forum"
 
 #: config/notifications.global.php:46
 #, php-format
 msgid "<a href=\"%s\">User <b>%s</b> responded to your message in the topic %s</a>"
-msgstr ""
+msgstr "<a href=\"%s\">Benutzer <b>%s</b> hat auf deine Nachricht im Thema %s geantwortet</a>"
 
 #: config/notifications.global.php:54
 #: system/src/Comments/CommentWordingDTO.php:57
 #: system/src/Users/Bans/BanKind.php:33
 msgid "Comments"
-msgstr ""
+msgstr "Kommentare"
 
 #: config/notifications.global.php:57
 msgid "An answer to your comment"
-msgstr ""
+msgstr "Antwort auf deinen Kommentar"
 
 #: config/notifications.global.php:62
 #, php-format
 msgid "<b>%s</b> answered your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> hat auf deinen Kommentar geantwortet: %s"
 
 #: config/notifications.global.php:71
 msgid "Mentions"
-msgstr ""
+msgstr "Erwähnungen"
 
 #: config/notifications.global.php:75
 msgid "You were mentioned"
-msgstr ""
+msgstr "Du wurdest erwähnt"
 
 #: config/notifications.global.php:80
 #, php-format
 msgid "<b>%s</b> mentioned you: %s"
-msgstr ""
+msgstr "<b>%s</b> hat dich erwähnt: %s"
 
 #: config/notifications.global.php:89
 #: config/places.global.php:13
@@ -63,131 +63,131 @@ msgstr ""
 #: system/src/Users/Bans/BanKind.php:35
 #: modules/johncms/guestbook/src/Application/Services/GuestbookVisitorPlaceFormatter.php:22
 msgid "Guestbook"
-msgstr ""
+msgstr "Gästebuch"
 
 #: config/notifications.global.php:92
 msgid "An answer to your message in the guestbook"
-msgstr ""
+msgstr "Antwort auf deinen Gästebucheintrag"
 
 #: config/notifications.global.php:96
 #, php-format
 msgid "<b>%s</b> answered your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> hat auf deinen Gästebucheintrag geantwortet"
 
 #: config/notifications.global.php:97
 #, php-format
 msgid "<b>%s</b> answered your message in the admin club"
-msgstr ""
+msgstr "<b>%s</b> hat auf deinen Eintrag im Admin-Club geantwortet"
 
 #: config/notifications.global.php:109
 #: themes/default/templates/components/reactions/bar.twig:20
 msgid "Reactions"
-msgstr ""
+msgstr "Reaktionen"
 
 #: config/notifications.global.php:112
 msgid "Reactions to your posts"
-msgstr ""
+msgstr "Reaktionen auf deine Beiträge"
 
 #: config/notifications.global.php:115
 #, php-format
 msgid "<b>%s</b> reacted to your post in the topic %s"
-msgstr ""
+msgstr "<b>%s</b> hat auf deinen Beitrag im Thema %s reagiert"
 
 #: config/notifications.global.php:116
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your post in the topic %s"
-msgstr ""
+msgstr "<b>%s</b> und <b>%s</b> haben auf deinen Beitrag im Thema %s reagiert"
 
 #: config/notifications.global.php:117
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> und %1$d weitere hat auf deinen Beitrag im Thema %3$s reagiert"
+msgstr[1] "<b>%2$s</b> und %1$d weitere haben auf deinen Beitrag im Thema %3$s reagiert"
 
 #: config/notifications.global.php:129
 msgid "Reactions to your comments"
-msgstr ""
+msgstr "Reaktionen auf deine Kommentare"
 
 #: config/notifications.global.php:132
 #, php-format
 msgid "<b>%s</b> reacted to your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> hat auf deinen Kommentar reagiert: %s"
 
 #: config/notifications.global.php:133
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> und <b>%s</b> haben auf deinen Kommentar reagiert: %s"
 
 #: config/notifications.global.php:134
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> und %1$d weitere hat auf deinen Kommentar reagiert: %3$s"
+msgstr[1] "<b>%2$s</b> und %1$d weitere haben auf deinen Kommentar reagiert: %3$s"
 
 #: config/notifications.global.php:146
 msgid "Reactions to your messages in the guestbook"
-msgstr ""
+msgstr "Reaktionen auf deine Gästebucheinträge"
 
 #: config/notifications.global.php:149
 #, php-format
 msgid "<b>%s</b> reacted to your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> hat auf deinen Gästebucheintrag reagiert"
 
 #: config/notifications.global.php:150
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> und <b>%s</b> haben auf deinen Gästebucheintrag reagiert"
 
 #: config/notifications.global.php:151
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> und %1$d weitere hat auf deinen Gästebucheintrag reagiert"
+msgstr[1] "<b>%2$s</b> und %1$d weitere haben auf deinen Gästebucheintrag reagiert"
 
 #: config/notifications.global.php:164
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: config/notifications.global.php:167
 msgid "New vote in karma"
-msgstr ""
+msgstr "Neue Bewertung im Karma"
 
 #: config/notifications.global.php:168
 msgid "User <b>#user_name#</b> voted in <a href=\"#karma_url#\">your karma</a>."
-msgstr ""
+msgstr "Benutzer <b>#user_name#</b> hat dein <a href=\"#karma_url#\">Karma</a> bewertet."
 
 #: config/places.global.php:12
 msgid "On the Homepage"
-msgstr ""
+msgstr "Auf der Startseite"
 
 #: config/places.global.php:15
 msgid "Watching the photo album"
-msgstr ""
+msgstr "Das Fotoalbum ansehen"
 
 #: config/places.global.php:16
 #: system/src/Auth/Authorization/CorePermissions.php:103
 msgid "Users"
-msgstr ""
+msgstr "Benutzer"
 
 #: config/places.global.php:17
 msgid "Users List"
-msgstr ""
+msgstr "Benutzerliste"
 
 #: config/places.global.php:18
 msgid "Downloads"
-msgstr ""
+msgstr "Downloads"
 
 #: config/places.global.php:21
 msgid "Reading the FAQ"
-msgstr ""
+msgstr "Die FAQ lesen"
 
 #: config/places.global.php:22
 #: system/src/Users/Bans/BanKind.php:36
 msgid "Library"
-msgstr ""
+msgstr "Bibliothek"
 
 #: config/places.global.php:23
 #: system/src/Http/Controller/ExternalAuthController.php:215
@@ -196,32 +196,32 @@ msgstr ""
 #: system/src/Http/Controller/ExternalAuthController.php:353
 #: themes/default/templates/pages/errors/403.twig:17
 msgid "Login"
-msgstr ""
+msgstr "Anmelden"
 
 #: config/places.global.php:24
 msgid "Personal correspondence"
-msgstr ""
+msgstr "Private Nachrichten"
 
 #: config/places.global.php:25
 msgid "Reading the news"
-msgstr ""
+msgstr "Die Neuigkeiten lesen"
 
 #: config/places.global.php:26
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:14
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: config/places.global.php:27
 msgid "Redirect on external link to another site"
-msgstr ""
+msgstr "Weiterleitung auf eine externe Website"
 
 #: config/places.global.php:28
 msgid "Registered on the site"
-msgstr ""
+msgstr "Auf der Website registriert"
 
 #: config/places.global.php:29
 msgid "List of users"
-msgstr ""
+msgstr "Benutzerliste"
 
 #: config/places.global.php:30
 #: config/places.global.php:31
@@ -229,250 +229,250 @@ msgstr ""
 #: config/places.global.php:33
 #: modules/johncms/community/templates/public/index.twig:22
 msgid "Who is online?"
-msgstr ""
+msgstr "Wer ist online?"
 
 #: modules/johncms/notifications/templates/public/panel.twig:17
 #: themes/default/templates/components/toasts.twig:7
 #: modules/johncms/online/templates/public/layout.twig:32
 msgid "Close"
-msgstr ""
+msgstr "Schließen"
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
 msgid "Redirect to an external link"
-msgstr ""
+msgstr "Zu einem externen Link weiterleiten"
 
 #: modules/johncms/redirect/templates/public/index.twig:13
 msgid "External Link"
-msgstr ""
+msgstr "Externer Link"
 
 #: modules/johncms/redirect/templates/public/index.twig:14
 msgid "ATTENTION!"
-msgstr ""
+msgstr "ACHTUNG!"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"
-msgstr ""
+msgstr "Du verlässt unsere Website und wirst zu einem externen Link weitergeleitet"
 
 #: modules/johncms/redirect/templates/public/index.twig:20
 msgid "Administration of our site is not responsible for the content of external sites"
-msgstr ""
+msgstr "Die Administration unserer Website ist nicht für die Inhalte externer Websites verantwortlich"
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr ""
+msgstr "Gib auf Websites Dritter nach Möglichkeit keine Daten zu %s (Benutzername, Passwort) an"
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"
-msgstr ""
+msgstr "Zum Link"
 
 #: modules/johncms/redirect/templates/public/index.twig:31
 #: themes/default/templates/admin/pages/result.twig:21
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
-msgstr ""
+msgstr "Zurück"
 
 #: system/src/Auth/Authorization/CorePermissions.php:101
 msgid "Admin panel"
-msgstr ""
+msgstr "Adminbereich"
 
 #: system/src/Auth/Authorization/CorePermissions.php:102
 #: system/src/Users/Bans/BanManager.php:84
 msgid "System"
-msgstr ""
+msgstr "System"
 
 #: system/src/Auth/Authorization/CorePermissions.php:119
 msgid "Access the admin panel"
-msgstr ""
+msgstr "Zugriff auf den Adminbereich"
 
 #: system/src/Auth/Authorization/CorePermissions.php:126
 msgid "Change system settings"
-msgstr ""
+msgstr "Systemeinstellungen ändern"
 
 #: system/src/Auth/Authorization/CorePermissions.php:132
 msgid "Manage roles and permissions"
-msgstr ""
+msgstr "Rollen und Berechtigungen verwalten"
 
 #: system/src/Auth/Authorization/CorePermissions.php:139
 msgid "See error details and the developer panel"
-msgstr ""
+msgstr "Fehlerdetails und Entwicklerbereich anzeigen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:146
 msgid "Post without waiting out the full antiflood delay"
-msgstr ""
+msgstr "Beitrag veröffentlichen, ohne die vollständige Flood-Sperre abzuwarten"
 
 #: system/src/Auth/Authorization/CorePermissions.php:153
 msgid "Use the smilies kept for the staff"
-msgstr ""
+msgstr "Für Mitarbeiter reservierte Smileys verwenden"
 
 #: system/src/Auth/Authorization/CorePermissions.php:160
 msgid "Moderate the comments of the modules"
-msgstr ""
+msgstr "Kommentare der Module moderieren"
 
 #: system/src/Auth/Authorization/CorePermissions.php:167
 msgid "Mention people without the hourly limit and the account age limit"
-msgstr ""
+msgstr "Benutzer ohne Stundenlimit und Mindestkontodauer erwähnen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:175
 msgid "Install and remove modules"
-msgstr ""
+msgstr "Module installieren und entfernen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:181
 msgid "See where a visitor is on the site and where they came from"
-msgstr ""
+msgstr "Anzeigen, wo sich ein Besucher auf der Website befindet und von wo er gekommen ist"
 
 #: system/src/Auth/Authorization/CorePermissions.php:188
 msgid "Browse the site as another user"
-msgstr ""
+msgstr "Die Website als ein anderer Benutzer ansehen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:195
 msgid "Open an account awaiting confirmation"
-msgstr ""
+msgstr "Auf ein Konto zugreifen, das noch auf Bestätigung wartet"
 
 #: system/src/Auth/Authorization/CorePermissions.php:202
 msgid "Edit the profile of another account"
-msgstr ""
+msgstr "Das Profil eines anderen Kontos bearbeiten"
 
 #: system/src/Auth/Authorization/CorePermissions.php:209
 msgid "Change the password of another account"
-msgstr ""
+msgstr "Das Passwort eines anderen Kontos ändern"
 
 #: system/src/Auth/Authorization/CorePermissions.php:216
 msgid "Reset the settings of another account"
-msgstr ""
+msgstr "Die Einstellungen eines anderen Kontos zurücksetzen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:223
 msgid "Read the notes the staff keep about an account"
-msgstr ""
+msgstr "Interne Notizen der Mitarbeiter zu einem Konto lesen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:230
 msgid "Read the e-mail address of an account that hides it"
-msgstr ""
+msgstr "Die E-Mail-Adresse eines Kontos lesen, wenn der Benutzer sie verbirgt"
 
 #: system/src/Auth/Authorization/CorePermissions.php:237
 msgid "Ban from the site, private messages, comments and the guestbook"
-msgstr ""
+msgstr "Sperren für die Website, private Nachrichten, Kommentare und das Gästebuch verhängen"
 
 #: system/src/Auth/Authorization/CorePermissions.php:244
 msgid "Ban from the forum"
-msgstr ""
+msgstr "Für das Forum sperren"
 
 #: system/src/Auth/Authorization/CorePermissions.php:251
 msgid "Ban from the library"
-msgstr ""
+msgstr "Für die Bibliothek sperren"
 
 #: system/src/Auth/Authorization/CorePermissions.php:258
 msgid "Ban without an end date and lift a ban"
-msgstr ""
+msgstr "Unbefristet sperren und eine Sperre aufheben"
 
 #: system/src/Auth/Authorization/CorePermissions.php:265
 msgid "Delete the record of a ban"
-msgstr ""
+msgstr "Sperreintrag löschen"
 
 #: system/src/Auth/Authorization/SystemRole.php:103
 msgid "Guest"
-msgstr ""
+msgstr "Gast"
 
 #: system/src/Auth/Authorization/SystemRole.php:104
 #: themes/default/templates/components/style-guide/examples/user-row.twig:3
 msgid "User"
-msgstr ""
+msgstr "Benutzer"
 
 #: system/src/Auth/Authorization/SystemRole.php:105
 msgid "Forum moderator"
-msgstr ""
+msgstr "Forummoderator"
 
 #: system/src/Auth/Authorization/SystemRole.php:106
 msgid "Download moderator"
-msgstr ""
+msgstr "Downloadmoderator"
 
 #: system/src/Auth/Authorization/SystemRole.php:107
 msgid "Library moderator"
-msgstr ""
+msgstr "Bibliotheksmoderator"
 
 #: system/src/Auth/Authorization/SystemRole.php:108
 msgid "Super moderator"
-msgstr ""
+msgstr "Supermoderator"
 
 #: system/src/Auth/Authorization/SystemRole.php:109
 #: themes/default/templates/components/style-guide/examples/user-row.twig:6
 msgid "Administrator"
-msgstr ""
+msgstr "Administrator"
 
 #: system/src/Auth/Authorization/SystemRole.php:110
 msgid "Supervisor"
-msgstr ""
+msgstr "Aufseher"
 
 #: system/src/Auth/Events/AuthEventType.php:56
 msgid "Signed in"
-msgstr ""
+msgstr "Angemeldet"
 
 #: system/src/Auth/Events/AuthEventType.php:57
 msgid "Sign-in failed"
-msgstr ""
+msgstr "Anmeldung fehlgeschlagen"
 
 #: system/src/Auth/Events/AuthEventType.php:58
 msgid "Signed out"
-msgstr ""
+msgstr "Abgemeldet"
 
 #: system/src/Auth/Events/AuthEventType.php:59
 msgid "Password changed"
-msgstr ""
+msgstr "Passwort geändert"
 
 #: system/src/Auth/Events/AuthEventType.php:60
 msgid "Password recovery requested"
-msgstr ""
+msgstr "Passwortwiederherstellung angefordert"
 
 #: system/src/Auth/Events/AuthEventType.php:61
 msgid "Password recovered"
-msgstr ""
+msgstr "Passwort wiederhergestellt"
 
 #: system/src/Auth/Events/AuthEventType.php:62
 msgid "Device signed out"
-msgstr ""
+msgstr "Gerät abgemeldet"
 
 #: system/src/Auth/Events/AuthEventType.php:63
 msgid "Role granted"
-msgstr ""
+msgstr "Rolle zugewiesen"
 
 #: system/src/Auth/Events/AuthEventType.php:64
 msgid "Role revoked"
-msgstr ""
+msgstr "Rolle entzogen"
 
 #: system/src/Auth/Events/AuthEventType.php:65
 msgid "Started browsing as the user"
-msgstr ""
+msgstr "Ansicht als Benutzer gestartet"
 
 #: system/src/Auth/Events/AuthEventType.php:66
 msgid "Stopped browsing as the user"
-msgstr ""
+msgstr "Ansicht als Benutzer beendet"
 
 #: system/src/Auth/Events/AuthEventType.php:67
 msgid "Action while browsing as the user"
-msgstr ""
+msgstr "Aktion während der Ansicht als Benutzer"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:87
 msgid "The sign-in was cancelled"
-msgstr ""
+msgstr "Die Anmeldung wurde abgebrochen"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:93
 msgid "The service did not return a sign-in code"
-msgstr ""
+msgstr "Der Dienst hat keinen Anmeldecode zurückgegeben"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:100
 msgid "The service did not return an access token"
-msgstr ""
+msgstr "Der Dienst hat kein Zugriffstoken zurückgegeben"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:202
 msgid "The service is not responding, please try again later"
-msgstr ""
+msgstr "Der Dienst antwortet nicht. Bitte versuche es später erneut"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:221
 msgid "The service refused the sign-in"
-msgstr ""
+msgstr "Der Dienst hat die Anmeldung abgelehnt"
 
 #: system/src/Auth/External/AuthenticateViaExternalProviderUseCase.php:72
 msgid "This email address is already registered. Sign in with your password to link the account."
-msgstr ""
+msgstr "Diese E-Mail-Adresse ist bereits registriert. Melde dich mit deinem Passwort an, um das Konto zu verknüpfen."
 
 #: system/src/Auth/External/OAuthStateStorage.php:96
 #: system/src/Auth/External/OAuthStateStorage.php:104
@@ -480,26 +480,26 @@ msgstr ""
 #: system/src/Http/Controller/ExternalAuthController.php:142
 #: system/src/Http/Controller/ExternalAuthController.php:239
 msgid "The sign-in attempt has expired, please try again"
-msgstr ""
+msgstr "Der Anmeldeversuch ist abgelaufen. Bitte versuche es erneut"
 
 #: system/src/Auth/External/OAuthStateStorage.php:100
 msgid "The sign-in attempt could not be verified, please try again"
-msgstr ""
+msgstr "Der Anmeldeversuch konnte nicht überprüft werden. Bitte versuche es erneut"
 
 #: system/src/Auth/External/Providers/VkProvider.php:79
 #: system/src/Http/Controller/ExternalAuthController.php:112
 msgid "The service did not return an account identifier"
-msgstr ""
+msgstr "Der Dienst hat keine Konto-ID zurückgegeben"
 
 #: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:124
 #: themes/default/templates/emails/registration.twig:10
 #: themes/default/templates/emails/registration.txt.twig:10
 msgid "Registration on the website"
-msgstr ""
+msgstr "Registrierung auf der Website"
 
 #: system/src/Auth/External/UnlinkExternalIdentityUseCase.php:47
 msgid "This is the only way to sign in to the account. Set a password first."
-msgstr ""
+msgstr "Dies ist die einzige Anmeldemöglichkeit für dieses Konto. Lege zuerst ein Passwort fest."
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:162
 #: system/src/Comments/Application/CommentAccess.php:105
@@ -511,152 +511,152 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/toasts.twig:6
 #: modules/johncms/online/templates/public/components/ip-details.twig:72
 msgid "Access denied"
-msgstr ""
+msgstr "Zugriff verweigert"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:166
 msgid "You are already signed in as yourself"
-msgstr ""
+msgstr "Du bist bereits mit deinem eigenen Konto angemeldet"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:172
 msgid "User does not exists"
-msgstr ""
+msgstr "Benutzer existiert nicht"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:179
 msgid "The account has not been approved yet, so nobody can sign in to it"
-msgstr ""
+msgstr "Das Konto wurde noch nicht freigegeben. Daher kann sich niemand damit anmelden"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:183
 msgid "The account has not confirmed its e-mail, so nobody can sign in to it"
-msgstr ""
+msgstr "Die E-Mail-Adresse des Kontos wurde noch nicht bestätigt. Daher kann sich niemand damit anmelden"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:191
 msgid "You cannot browse as somebody who outranks you"
-msgstr ""
+msgstr "Du kannst die Website nicht als Benutzer mit höherem Rang ansehen"
 
 #: system/src/Captcha/CaptchaFailure.php:49
 #: system/src/Validator/Rules/Captcha.php:33
 msgid "The security code is not correct"
-msgstr ""
+msgstr "Der Sicherheitscode ist falsch"
 
 #: system/src/Captcha/CaptchaFailure.php:50
 msgid "The verification has expired, please try again"
-msgstr ""
+msgstr "Die Überprüfung ist abgelaufen. Bitte versuche es erneut"
 
 #: system/src/Captcha/CaptchaFailure.php:51
 msgid "The verification did not pass, please try again"
-msgstr ""
+msgstr "Die Überprüfung ist fehlgeschlagen. Bitte versuche es erneut"
 
 #: system/src/Captcha/CaptchaFailure.php:53
 msgid "The verification service is unavailable, please try again later"
-msgstr ""
+msgstr "Der Überprüfungsdienst ist nicht verfügbar. Bitte versuche es später erneut"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:92
 msgid "The key of the widget. It is part of the page and is not a secret"
-msgstr ""
+msgstr "Der öffentliche Widget-Schlüssel. Er wird in die Seite eingebunden und ist kein Geheimnis"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:98
 msgid "Used to check the answer. Never leaves the server"
-msgstr ""
+msgstr "Dient zur Überprüfung der Antwort und verlässt niemals den Server"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:162
 msgid "Public key"
-msgstr ""
+msgstr "Öffentlicher Schlüssel"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:167
 msgid "Secret key"
-msgstr ""
+msgstr "Geheimer Schlüssel"
 
 #: system/src/Captcha/Providers/HCaptchaProvider.php:35
 msgid "hCaptcha"
-msgstr ""
+msgstr "hCaptcha"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:56
 msgid "Picture with a code"
-msgstr ""
+msgstr "Bild mit Code"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:74
 msgid "Picture width"
-msgstr ""
+msgstr "Bildbreite"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:76
 msgid "A narrow picture crowds the characters together and makes them hard to read"
-msgstr ""
+msgstr "Ein schmales Bild drängt die Zeichen zusammen und erschwert das Lesen"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:81
 msgid "Picture height"
-msgstr ""
+msgstr "Bildhöhe"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:87
 msgid "Picture format"
-msgstr ""
+msgstr "Bildformat"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:94
 msgid "Minimum code length"
-msgstr ""
+msgstr "Mindestlänge des Codes"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:100
 msgid "Maximum code length"
-msgstr ""
+msgstr "Höchstlänge des Codes"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:48
 msgid "Google reCAPTCHA v3"
-msgstr ""
+msgstr "Google reCAPTCHA v3"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:113
 msgid "Score threshold"
-msgstr ""
+msgstr "Schwellenwert"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:115
 msgid "Between 0 and 1. Submissions scored below it are refused; raising it stops more bots and more people"
-msgstr ""
+msgstr "Zwischen 0 und 1. Einsendungen mit einem niedrigeren Wert werden abgelehnt. Ein höherer Wert hält mehr Bots, aber auch mehr Menschen ab"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:38
 msgid "Yandex SmartCaptcha"
-msgstr ""
+msgstr "Yandex SmartCaptcha"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:48
 msgid "Client key"
-msgstr ""
+msgstr "Client-Schlüssel"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:53
 msgid "Server key"
-msgstr ""
+msgstr "Server-Schlüssel"
 
 #: system/src/Checker/Checks/CacheCheck.php:25
 msgid "Cache read and write"
-msgstr ""
+msgstr "Cache lesen und schreiben"
 
 #: system/src/Checker/Checks/CacheCheck.php:25
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Cache and storage"
-msgstr ""
+msgstr "Cache und Speicher"
 
 #: system/src/Checker/Checks/CacheCheck.php:37
 msgid "The application cache is disabled in configuration."
-msgstr ""
+msgstr "Der Anwendungscache ist in der Konfiguration deaktiviert."
 
 #: system/src/Checker/Checks/CacheCheck.php:49
 msgid "The array cache lasts for this request only. Use a persistent cache driver on a production site."
-msgstr ""
+msgstr "Der Array-Cache gilt nur für diese Anfrage. Verwende auf einer produktiven Website einen persistenten Cache-Treiber."
 
 #: system/src/Checker/Checks/CacheCheck.php:50
 msgid "A temporary cache entry was written, read back and removed. If the check fails, inspect the configured cache driver and its access permissions."
-msgstr ""
+msgstr "Ein temporärer Cache-Eintrag wurde geschrieben, zurückgelesen und entfernt. Schlägt die Prüfung fehl, überprüfe den konfigurierten Cache-Treiber und seine Zugriffsrechte."
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:22
 msgid "mysqlnd test"
-msgstr ""
+msgstr "mysqlnd-Test"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:22
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:23
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:22
 msgid "Database"
-msgstr ""
+msgstr "Datenbank"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:34
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:35
 msgid "This check applies to MySQL and MariaDB connections."
-msgstr ""
+msgstr "Diese Prüfung gilt für Verbindungen zu MySQL und MariaDB."
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:42
 #: system/src/Checker/Checks/OpcacheCheck.php:46
@@ -665,7 +665,7 @@ msgstr ""
 #: system/src/Checker/Checks/StorageCheck.php:54
 #: system/src/Checker/Checks/UploadLimitsCheck.php:40
 msgid "Yes"
-msgstr ""
+msgstr "Ja"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:42
 #: system/src/Checker/Checks/OpcacheCheck.php:46
@@ -674,297 +674,297 @@ msgstr ""
 #: system/src/Checker/Checks/StorageCheck.php:55
 #: system/src/Checker/Checks/UploadLimitsCheck.php:40
 msgid "No"
-msgstr ""
+msgstr "Nein"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:45
 msgid "Database integers must be returned as integers. Enable MySQL Native Driver (mysqlnd) and check the PDO connection settings."
-msgstr ""
+msgstr "Datenbank-Ganzzahlen müssen als Ganzzahlen zurückgegeben werden. Installiere den MySQL Native Driver (mysqlnd) und überprüfe die PDO-Verbindungseinstellungen."
 
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:23
 msgid "Version of the database server"
-msgstr ""
+msgstr "Datenbankserverversion"
 
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:46
 #, php-format
 msgid "The system requires a MySQL server version %s or higher or MariaDB %s or higher."
-msgstr ""
+msgstr "Das System benötigt MySQL-Serverversion %s oder höher oder MariaDB %s oder höher."
 
 #: system/src/Checker/Checks/DebugModeCheck.php:21
 msgid "Debug mode"
-msgstr ""
+msgstr "Debug-Modus"
 
 #: system/src/Checker/Checks/DebugModeCheck.php:21
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:30
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:22
 msgid "Security"
-msgstr ""
+msgstr "Sicherheit"
 
 #: system/src/Checker/Checks/DebugModeCheck.php:32
 msgid "Debug mode is useful during development. Disable DEBUG on a public production site; DEBUG_FOR_ALL exposes additional diagnostics to visitors."
-msgstr ""
+msgstr "Der Debug-Modus ist während der Entwicklung hilfreich. Deaktiviere DEBUG auf einer öffentlichen Produktivseite; DEBUG_FOR_ALL gibt Besuchern zusätzliche Diagnosedaten preis."
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:23
 msgid "Working directories"
-msgstr ""
+msgstr "Arbeitsverzeichnisse"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:23
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Filesystem"
-msgstr ""
+msgstr "Dateisystem"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:34
 msgid "Writable"
-msgstr ""
+msgstr "Beschreibbar"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:34
 msgid "Not writable"
-msgstr ""
+msgstr "Nicht beschreibbar"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:37
 msgid "The PHP process must be able to write here or create this directory. Check its owner and permissions; granting access to everyone is not required."
-msgstr ""
+msgstr "Der PHP-Prozess muss hier schreiben oder dieses Verzeichnis erstellen können. Überprüfe Eigentümer und Berechtigungen; Zugriff für alle ist nicht erforderlich."
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:29
 msgid "Installer directory"
-msgstr ""
+msgstr "Installer-Verzeichnis"
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:44
 msgid "Removed"
-msgstr ""
+msgstr "Entfernt"
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:47
 msgid "The site is already installed, so the installer is not needed. Delete the public/install/ directory; it comes back with every update unpacked over the site."
-msgstr ""
+msgstr "Die Website ist bereits installiert und benötigt den Installer nicht mehr. Lösche das Verzeichnis public/install/. Es wird bei jedem Update wiederhergestellt, wenn die Dateien über die Website entpackt werden."
 
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:22
 msgid "Accounts with an outdated password hash"
-msgstr ""
+msgstr "Konten mit veraltetem Passwort-Hash"
 
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:35
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr ""
+msgstr "Bei diesen Konten stammt der Passwort-Hash noch aus der Zeit vor dem aktuellen Verfahren; ihre Besitzer haben sich seitdem nicht mehr angemeldet.\nBeim nächsten Anmelden wird der Hash automatisch umgewandelt – niemand muss das Passwort zurücksetzen.\nDie Anzahl wird angezeigt, damit die Unterstützung für das alte Verfahren nicht entfernt wird, solange es noch verwendet wird."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
-msgstr ""
+msgstr "E-Mail-Warteschlange"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 msgid "Background tasks"
-msgstr ""
+msgstr "Hintergrundaufgaben"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:32
 msgid "Emails that could not be delivered"
-msgstr ""
+msgstr "Nicht zustellbare E-Mails"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:36
 msgid "These messages exhausted their delivery attempts. Check mail transport settings and the application log."
-msgstr ""
+msgstr "Bei diesen Nachrichten sind alle Zustellversuche fehlgeschlagen. Überprüfe die Mail-Einstellungen und das Anwendungsprotokoll."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:40
 msgid "Emails waiting for delivery for over an hour"
-msgstr ""
+msgstr "E-Mails, die seit über einer Stunde auf die Zustellung warten"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:44
 msgid "Check that cron runs and mail:send-pending completes successfully. Messages scheduled for a later attempt are excluded."
-msgstr ""
+msgstr "Überprüfe, ob Cron läuft und mail:send-pending erfolgreich abgeschlossen wird. Nachrichten, deren nächster Zustellversuch später geplant ist, sind ausgenommen."
 
 #: system/src/Checker/Checks/OpcacheCheck.php:26
 msgid "Recommended parameters"
-msgstr ""
+msgstr "Empfohlene Parameter"
 
 #: system/src/Checker/Checks/OpcacheCheck.php:45
 msgid "opcache extension"
-msgstr ""
+msgstr "opcache-Erweiterung"
 
 #: system/src/Checker/Checks/OpcacheCheck.php:49
 msgid "It is recommended to install the php opcache extension for better performance."
-msgstr ""
+msgstr "Für eine bessere Leistung wird die PHP-Erweiterung opcache empfohlen."
 
 #: system/src/Checker/Checks/OpcacheCheck.php:58
 msgid "This result describes PHP CLI. Open this page in a browser to check the web server OPcache settings."
-msgstr ""
+msgstr "Dieses Ergebnis bezieht sich auf PHP CLI. Öffne diese Seite im Browser, um die OPcache-Einstellungen des Webservers zu prüfen."
 
 #: system/src/Checker/Checks/OpcacheCheck.php:59
 msgid "It is recommended to enable the php opcache extension to improve performance."
-msgstr ""
+msgstr "Für eine bessere Leistung wird empfohlen, die PHP-Erweiterung opcache zu aktivieren."
 
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:22
 msgid "Pending database migrations"
-msgstr ""
+msgstr "Ausstehende Datenbankmigrationen"
 
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:35
 msgid "Apply pending migrations after updating the site: php system/bin/console migrate. Back up the database before updating it."
-msgstr ""
+msgstr "Wende nach der Aktualisierung der Website ausstehende Migrationen an: php system/bin/console migrate. Erstelle vorher eine Datenbanksicherung."
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:27
 msgid "PHP requirements"
-msgstr ""
+msgstr "PHP-Anforderungen"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:28
 msgid "Required parameters"
-msgstr ""
+msgstr "Erforderliche Parameter"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:40
 msgid "PHP version"
-msgstr ""
+msgstr "PHP-Version"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:44
 #, php-format
 msgid "PHP must satisfy the version requirement %s."
-msgstr ""
+msgstr "Die PHP-Version muss die Anforderung %s erfüllen."
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:55
 #, php-format
 msgid "The PHP extension %s must be installed and enabled for the web server."
-msgstr ""
+msgstr "Die PHP-Erweiterung %s muss für den Webserver installiert und aktiviert sein."
 
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Storage read and write"
-msgstr ""
+msgstr "Speicher lesen und schreiben"
 
 #: system/src/Checker/Checks/StorageCheck.php:52
 #, php-format
 msgid "Storage: %s"
-msgstr ""
+msgstr "Speicher: %s"
 
 #: system/src/Checker/Checks/StorageCheck.php:56
 #: system/src/Checker/SystemChecker.php:67
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:35
 msgid "Could not check"
-msgstr ""
+msgstr "Prüfung nicht möglich"
 
 #: system/src/Checker/Checks/StorageCheck.php:61
 msgid "The storage test could not finish. Check its configuration and application log, including any failure to remove the temporary test file."
-msgstr ""
+msgstr "Der Speichertest konnte nicht abgeschlossen werden. Überprüfe die Konfiguration und das Anwendungsprotokoll, einschließlich eines möglichen Fehlers beim Entfernen der temporären Testdatei."
 
 #: system/src/Checker/Checks/StorageCheck.php:62
 msgid "A temporary file was written, read back and removed. The contents must match what was written."
-msgstr ""
+msgstr "Eine temporäre Datei wurde geschrieben, zurückgelesen und entfernt. Der Inhalt muss mit den geschriebenen Daten übereinstimmen."
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:24
 msgid "Upload limits"
-msgstr ""
+msgstr "Upload-Limits"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:24
 msgid "Uploads"
-msgstr ""
+msgstr "Uploads"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:43
 msgid "Enable file_uploads in PHP to accept uploaded files."
-msgstr ""
+msgstr "Aktiviere file_uploads in PHP, um Datei-Uploads zu ermöglichen."
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:51
 msgid "post_max_size must allow the uploaded file and the rest of the form. Set it higher than upload_max_filesize, or use 0 for no POST size limit."
-msgstr ""
+msgstr "post_max_size muss groß genug für die hochgeladene Datei und die übrigen Formulardaten sein. Lege einen höheren Wert als upload_max_filesize fest oder verwende 0 für ein unbegrenztes POST-Limit."
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:56
 msgid "Editor image upload limit"
-msgstr ""
+msgstr "Upload-Limit für Editorbilder"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:60
 msgid "The image size allowed in editor settings must fit within the PHP upload limit, with room for the form in post_max_size."
-msgstr ""
+msgstr "Die in den Editoreinstellungen erlaubte Bildgröße muss innerhalb des PHP-Upload-Limits liegen. post_max_size muss zusätzlich Platz für die übrigen Formulardaten bieten."
 
 #: system/src/Checker/SystemChecker.php:70
 msgid "The check could not be completed. See the application log for details and run the check again."
-msgstr ""
+msgstr "Die Prüfung konnte nicht abgeschlossen werden. Weitere Informationen findest du im Anwendungsprotokoll. Führe die Prüfung erneut aus."
 
 #: system/src/Comments/Application/CommentAccess.php:58
 msgid "Sign in to write a comment."
-msgstr ""
+msgstr "Melde dich an, um einen Kommentar zu schreiben."
 
 #: system/src/Comments/Application/CommentAccess.php:61
 msgid "The comments are closed."
-msgstr ""
+msgstr "Kommentare sind geschlossen."
 
 #: system/src/Comments/Application/CommentAccess.php:64
 msgid "You are banned and cannot write comments here."
-msgstr ""
+msgstr "Du bist gesperrt und kannst hier keine Kommentare schreiben."
 
 #: system/src/Comments/Application/CommentAccess.php:67
 msgid "The owner has added you to the ignore list."
-msgstr ""
+msgstr "Der Besitzer hat dich zur Ignorierliste hinzugefügt."
 
 #: system/src/Comments/Application/CommentsService.php:286
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:138
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
-msgstr ""
+msgstr "Du kannst nicht so häufig schreiben. Warte %d Sekunden."
 
 #: system/src/Comments/Application/CommentsService.php:293
 msgid "Message already exists"
-msgstr ""
+msgstr "Diese Nachricht gibt es bereits"
 
 #: system/src/Comments/Application/CommentsService.php:463
 #, php-format
 msgid "The comment is too long: at most %d characters."
-msgstr ""
+msgstr "Der Kommentar ist zu lang: maximal %d Zeichen."
 
 #: system/src/Comments/CommentWordingDTO.php:58
 #, php-format
 msgid "Comments: %s"
-msgstr ""
+msgstr "Kommentare: %s"
 
 #: system/src/Comments/CommentWordingDTO.php:59
 #, php-format
 msgid "%d comment"
 msgid_plural "%d comments"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d Kommentar"
+msgstr[1] "%d Kommentare"
 
 #: system/src/Comments/CommentWordingDTO.php:60
 msgid "No comments yet. Be the first."
-msgstr ""
+msgstr "Noch keine Kommentare. Schreibe den ersten."
 
 #: system/src/Comments/CommentWordingDTO.php:61
 msgid "Write a comment"
-msgstr ""
+msgstr "Kommentar schreiben"
 
 #: system/src/Comments/CommentWordingDTO.php:62
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to comment."
-msgstr ""
+msgstr "Du bist nicht angemeldet. Um zu kommentieren, musst du dich <a href=\"/login/\">anmelden</a>."
 
 #: system/src/Comments/CommentWordingDTO.php:63
 msgid "The comment was added"
-msgstr ""
+msgstr "Der Kommentar wurde hinzugefügt"
 
 #: system/src/Comments/CommentWordingDTO.php:64
 msgid "The comment was saved"
-msgstr ""
+msgstr "Der Kommentar wurde gespeichert"
 
 #: system/src/Comments/CommentWordingDTO.php:65
 msgid "The comment was deleted"
-msgstr ""
+msgstr "Der Kommentar wurde gelöscht"
 
 #: system/src/Comments/CommentWordingDTO.php:66
 msgid "Delete this comment?"
-msgstr ""
+msgstr "Diesen Kommentar löschen?"
 
 #: system/src/Comments/CommentWordingDTO.php:68
 #, php-format
 msgid "Delete %d comment of %s here?"
 msgid_plural "Delete all %d comments of %s here?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Hier %d Kommentar von %s löschen?"
+msgstr[1] "Hier alle %d Kommentare von %s löschen?"
 
 #: system/src/Comments/CommentWordingDTO.php:72
 #, php-format
 msgid "%d comment was deleted"
 msgid_plural "%d comments were deleted"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d Kommentar wurde gelöscht"
+msgstr[1] "%d Kommentare wurden gelöscht"
 
 #: system/src/Comments/CommentWordingDTO.php:73
 msgid "Edit comment"
-msgstr ""
+msgstr "Kommentar bearbeiten"
 
 #: system/src/Comments/CommentWordingDTO.php:74
 msgid "Enter the comment text"
-msgstr ""
+msgstr "Kommentartext eingeben"
 
 #: system/src/Comments/Controllers/CommentsController.php:157
 #: themes/default/templates/components/comments/comment.twig:75
@@ -976,171 +976,171 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:12
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:52
 msgid "Edit"
-msgstr ""
+msgstr "Bearbeiten"
 
 #: system/src/Console/Commands/CacheClearCommand.php:20
 msgid "Clear cache"
-msgstr ""
+msgstr "Cache leeren"
 
 #: system/src/Console/Commands/CacheClearCommand.php:20
 msgid "Remove all application cache files"
-msgstr ""
+msgstr "Alle Anwendungscache-Dateien entfernen"
 
 #: system/src/Console/Commands/CachePoolClearCommand.php:31
 msgid "Clear the application cache"
-msgstr ""
+msgstr "Anwendungscache leeren"
 
 #: system/src/Console/Commands/CachePoolClearCommand.php:31
 msgid "Removes what the modules cached. The compiled container, routes and templates are left alone."
-msgstr ""
+msgstr "Entfernt die von den Modulen zwischengespeicherten Daten. Der kompilierte Container, die Routen und Vorlagen bleiben erhalten."
 
 #: system/src/Console/Commands/CachePoolPruneCommand.php:34
 msgid "Prune the application cache"
-msgstr ""
+msgstr "Anwendungscache bereinigen"
 
 #: system/src/Console/Commands/CachePoolPruneCommand.php:34
 msgid "Frees the space taken by cache entries that expired or were invalidated."
-msgstr ""
+msgstr "Gibt Speicherplatz frei, der von abgelaufenen oder ungültig gemachten Cache-Einträgen belegt wird."
 
 #: system/src/Console/Commands/CronCleanupAuthDataCommand.php:26
 msgid "Clean up sign-in data"
-msgstr ""
+msgstr "Anmeldedaten bereinigen"
 
 #: system/src/Console/Commands/CronCleanupAuthDataCommand.php:26
 msgid "Removes long-dead sessions, expired password recovery links and old audit entries."
-msgstr ""
+msgstr "Entfernt längst abgelaufene Sitzungen, ungültige Links zur Passwortwiederherstellung und alte Prüfprotokolle."
 
 #: system/src/Console/Commands/CronCleanupSentEmailsCommand.php:31
 msgid "Clean up the mail queue"
-msgstr ""
+msgstr "E-Mail-Warteschlange bereinigen"
 
 #: system/src/Console/Commands/CronCleanupSentEmailsCommand.php:31
 msgid "Removes messages that were delivered long ago. Messages that could not be delivered are kept."
-msgstr ""
+msgstr "Entfernt bereits vor längerer Zeit zugestellte Nachrichten. Nicht zustellbare Nachrichten bleiben erhalten."
 
 #: system/src/Console/Commands/CronGenerateSitemapCommand.php:24
 msgid "Generate sitemap"
-msgstr ""
+msgstr "Sitemap erstellen"
 
 #: system/src/Console/Commands/CronGenerateSitemapCommand.php:24
 msgid "Generate sitemap and update robots.txt"
-msgstr ""
+msgstr "Sitemap erstellen und robots.txt aktualisieren"
 
 #: system/src/Console/Commands/MigrateCommand.php:32
 msgid "Update the database"
-msgstr ""
+msgstr "Datenbank aktualisieren"
 
 #: system/src/Console/Commands/MigrateCommand.php:32
 msgid "Brings the database up to what the files of the site expect. Safe to run more than once: what has already been applied is skipped."
-msgstr ""
+msgstr "Bringt die Datenbank auf den Stand, den die Website-Dateien voraussetzen. Kann gefahrlos mehrfach ausgeführt werden: Bereits angewendete Änderungen werden übersprungen."
 
 #: system/src/Console/Commands/ModuleInstallCommand.php:33
 msgid "Install a module"
-msgstr ""
+msgstr "Modul installieren"
 
 #: system/src/Console/Commands/ModuleInstallCommand.php:33
 msgid "Runs the migrations of a module and its installer."
-msgstr ""
+msgstr "Führt die Migrationen und das Installationsskript eines Moduls aus."
 
 #: system/src/Console/Commands/ModulePublishAssetsCommand.php:36
 msgid "Publish the assets of the modules"
-msgstr ""
+msgstr "Modul-Assets veröffentlichen"
 
 #: system/src/Console/Commands/ModulePublishAssetsCommand.php:36
 msgid "Copies the styles, scripts and images of the installed modules into the document root."
-msgstr ""
+msgstr "Kopiert Styles, Skripte und Bilder der installierten Module in das Dokumentenstammverzeichnis."
 
 #: system/src/Console/Commands/ModuleSyncCommand.php:39
 msgid "Refresh the list of modules"
-msgstr ""
+msgstr "Modulliste aktualisieren"
 
 #: system/src/Console/Commands/ModuleSyncCommand.php:39
 msgid "Writes down the modules of this release and forgets the ones whose files are gone. Installs nothing."
-msgstr ""
+msgstr "Erfasst die Module dieser Version und entfernt Einträge zu Modulen, deren Dateien fehlen. Installiert nichts."
 
 #: system/src/Console/Commands/ModuleUninstallCommand.php:28
 msgid "Remove a module"
-msgstr ""
+msgstr "Modul entfernen"
 
 #: system/src/Console/Commands/ModuleUninstallCommand.php:28
 msgid "Takes a module off the site; its files stay where they are."
-msgstr ""
+msgstr "Entfernt ein Modul von der Website; seine Dateien bleiben erhalten."
 
 #: system/src/Console/Commands/ModuleUpdateCommand.php:27
 msgid "Update a module"
-msgstr ""
+msgstr "Modul aktualisieren"
 
 #: system/src/Console/Commands/ModuleUpdateCommand.php:27
 msgid "Runs the migrations of a module and its update hook."
-msgstr ""
+msgstr "Führt die Migrationen und den Aktualisierungsschritt eines Moduls aus."
 
 #: system/src/Console/Commands/SystemUpdateCommand.php:20
 msgid "Update the system"
-msgstr ""
+msgstr "System aktualisieren"
 
 #: system/src/Console/Commands/SystemUpdateCommand.php:20
 msgid "Applies migrations, synchronizes declarations and completes module updates."
-msgstr ""
+msgstr "Wendet Migrationen an, synchronisiert Deklarationen und schließt Modulaktualisierungen ab."
 
 #: system/src/EditorUploads/EditorUploads.php:71
 msgid "Too many uploaded pictures are waiting to be sent. Send the text you uploaded them for, or try again tomorrow."
-msgstr ""
+msgstr "Zu viele hochgeladene Bilder warten auf den Versand. Sende den Text, zu dem du sie hochgeladen hast, oder versuche es morgen erneut."
 
 #: system/src/EditorUploads/EditorUploads.php:130
 #, php-format
 msgid "A text can show at most %d uploaded pictures."
-msgstr ""
+msgstr "Ein Text darf höchstens %d hochgeladene Bilder enthalten."
 
 #: system/src/EditorUploads/EditorUploads.php:137
 msgid "One of the pictures is no longer available. Upload it again."
-msgstr ""
+msgstr "Eines der Bilder ist nicht mehr verfügbar. Lade es erneut hoch."
 
 #: system/src/Http/Controller/ExternalAuthController.php:74
 #: system/src/Http/Controller/ExternalAuthController.php:94
 msgid "This sign-in service is not available"
-msgstr ""
+msgstr "Dieser Anmeldedienst ist nicht verfügbar"
 
 #: system/src/Http/Controller/ExternalAuthController.php:185
 #: system/src/Http/Controller/ExternalAuthController.php:194
 #: themes/default/templates/components/sidebar-user-menu.twig:9
 #: modules/johncms/homepage/templates/public/index.twig:28
 msgid "Registration"
-msgstr ""
+msgstr "Registrierung"
 
 #: system/src/Http/Controller/ExternalAuthController.php:186
 msgid "Your account has been created. Follow the link we sent to your e-mail to activate it."
-msgstr ""
+msgstr "Dein Konto wurde erstellt. Folge dem Link, den wir dir per E-Mail zur Aktivierung geschickt haben."
 
 #: system/src/Http/Controller/ExternalAuthController.php:194
 msgid "Your account is awaiting approval"
-msgstr ""
+msgstr "Dein Konto wartet auf die Freigabe."
 
 #: system/src/Http/Controller/ExternalAuthController.php:212
 msgid "Registration is closed on this site"
-msgstr ""
+msgstr "Die Registrierung auf dieser Website ist geschlossen."
 
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "Du hast deine E-Mail-Adresse nicht bestätigt. Bitte überprüfe deine E-Mails und folge den Anweisungen."
 
 #: system/src/Http/Controller/ExternalAuthController.php:221
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
-msgstr ""
+msgstr "Dein Registrierungsantrag wurde noch nicht bearbeitet. Bitte habe etwas Geduld."
 
 #: system/src/Http/Controller/ExternalAuthController.php:302
 msgid "Finish signing up"
-msgstr ""
+msgstr "Registrierung abschließen"
 
 #: system/src/Http/Controller/StyleGuideController.php:18
 #: themes/default/templates/components/site-topbar.twig:59
 #: themes/default/templates/pages/style-guide.twig:9
 msgid "Style guide"
-msgstr ""
+msgstr "Styleguide"
 
 #: system/src/Http/EditorImageUploadResponder.php:73
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionUploadController.php:37
 msgid "The file is too large for the server to accept"
-msgstr ""
+msgstr "Die Datei ist zu groß und kann vom Server nicht angenommen werden"
 
 #: system/src/Http/EditorImageUploadResponder.php:74
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:42
@@ -1152,7 +1152,7 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionUploadController.php:37
 #: modules/johncms/mail/src/Application/Exceptions/ChangeMessageException.php:14
 msgid "Wrong data"
-msgstr ""
+msgstr "Ungültige Daten"
 
 #: system/src/Http/EditorImageUploadResponder.php:88
 #: system/src/Image/StoreEditorImageUseCase.php:118
@@ -1160,70 +1160,70 @@ msgstr ""
 #: system/src/Image/StoreEditorImageUseCase.php:191
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionUploadController.php:50
 msgid "Error uploading file"
-msgstr ""
+msgstr "Fehler beim Hochladen der Datei"
 
 #: system/src/Http/ExceptionResponseFactory.php:48
 msgid "Method Not Allowed"
-msgstr ""
+msgstr "Methode nicht erlaubt"
 
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
-msgstr ""
+msgstr "FEHLER: 404 Nicht gefunden"
 
 #: system/src/Http/ExceptionResponseFactory.php:69
 msgid "You are looking for something that doesn't exist or may have moved"
-msgstr ""
+msgstr "Du suchst etwas, das nicht existiert oder verschoben wurde"
 
 #: system/src/Http/ExceptionResponseFactory.php:97
 msgid "The session has expired"
-msgstr ""
+msgstr "Die Sitzung ist abgelaufen"
 
 #: system/src/Http/ExceptionResponseFactory.php:98
 msgid "Reload the page and submit the form again."
-msgstr ""
+msgstr "Lade die Seite neu und sende das Formular erneut."
 
 #: system/src/Http/ExceptionResponseFactory.php:129
 msgid "You are not allowed to open this page."
-msgstr ""
+msgstr "Du darfst diese Seite nicht öffnen."
 
 #: system/src/Http/ExceptionResponseFactory.php:155
 msgid "The action was not confirmed"
-msgstr ""
+msgstr "Die Aktion wurde nicht bestätigt"
 
 #: system/src/Http/ExceptionResponseFactory.php:156
 msgid "Nothing was changed. Reload the page and try again."
-msgstr ""
+msgstr "Es wurden keine Änderungen vorgenommen. Lade die Seite neu und versuche es erneut."
 
 #: system/src/Http/ExceptionResponseFactory.php:196
 msgid "Bad Request"
-msgstr ""
+msgstr "Ungültige Anfrage"
 
 #: system/src/Http/ExceptionResponseFactory.php:211
 msgid "The operation was committed, but follow-up actions failed. Check the logs and rebuild derived data; do not repeat the operation."
-msgstr ""
+msgstr "Der Vorgang wurde abgeschlossen, aber nachfolgende Aktionen sind fehlgeschlagen. Prüfe die Protokolle und baue die daraus erzeugten Daten neu auf; wiederhole den Vorgang nicht."
 
 #: system/src/Http/PageMeta.php:26
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:103
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:112
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:378
 msgid "Page"
-msgstr ""
+msgstr "Seite"
 
 #: system/src/Image/StoreEditorImageUseCase.php:161
 msgid "Only images are allowed"
-msgstr ""
+msgstr "Nur Bilder sind erlaubt"
 
 #: system/src/Image/StoreEditorImageUseCase.php:210
 #, php-format
 msgid "The file is larger than %d KB"
-msgstr ""
+msgstr "Die Datei ist größer als %d KB"
 
 #: system/src/Mentions/MentionGuard.php:32
 #, php-format
 msgid "You can mention at most %d user in one message."
 msgid_plural "You can mention at most %d users in one message."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Du kannst in einer Nachricht höchstens %d Person erwähnen."
+msgstr[1] "Du kannst in einer Nachricht höchstens %d Personen erwähnen."
 
 #: system/src/NavChain.php:76
 #: themes/default/templates/admin/pages/errors/403.twig:19
@@ -1231,249 +1231,249 @@ msgstr[1] ""
 #: themes/default/templates/pages/errors/403.twig:19
 #: themes/default/templates/pages/errors/409.twig:14
 msgid "Home"
-msgstr ""
+msgstr "Startseite"
 
 #: system/src/Reactions/Application/ReactionAccess.php:43
 msgid "Sign in to react."
-msgstr ""
+msgstr "Melde dich an, um zu reagieren."
 
 #: system/src/Reactions/Application/ReactionAccess.php:46
 msgid "No reactions are taken here."
-msgstr ""
+msgstr "Hier sind keine Reaktionen möglich."
 
 #: system/src/Reactions/Application/ReactionAccess.php:49
 msgid "You are banned and cannot react here."
-msgstr ""
+msgstr "Du bist gesperrt und kannst hier nicht reagieren."
 
 #: system/src/Reactions/Application/ReactionsService.php:106
 #: system/src/Reactions/Application/ReactionsService.php:148
 msgid "This reaction cannot be put."
-msgstr ""
+msgstr "Diese Reaktion kann nicht hinzugefügt werden."
 
 #: system/src/Reactions/Application/ReactionsService.php:110
 msgid "Too many reactions in a short time. Try again in a minute."
-msgstr ""
+msgstr "Zu viele Reaktionen in kurzer Zeit. Versuche es in einer Minute erneut."
 
 #: system/src/Reactions/Application/ReactionsService.php:222
 msgid "There are too many different reactions here already: join one of them."
-msgstr ""
+msgstr "Es gibt hier bereits zu viele verschiedene Reaktionen. Schließe dich einer bestehenden an."
 
 #: system/src/Smilies/SmileyCategories.php:16
 msgid "Animals"
-msgstr ""
+msgstr "Tiere"
 
 #: system/src/Smilies/SmileyCategories.php:17
 msgid "Brawl, Weapons"
-msgstr ""
+msgstr "Kampf, Waffen"
 
 #: system/src/Smilies/SmileyCategories.php:18
 msgid "Emotions"
-msgstr ""
+msgstr "Emotionen"
 
 #: system/src/Smilies/SmileyCategories.php:19
 msgid "Flowers"
-msgstr ""
+msgstr "Blumen"
 
 #: system/src/Smilies/SmileyCategories.php:20
 msgid "Food, Alcohol"
-msgstr ""
+msgstr "Essen, Alkohol"
 
 #: system/src/Smilies/SmileyCategories.php:21
 msgid "Gestures"
-msgstr ""
+msgstr "Gesten"
 
 #: system/src/Smilies/SmileyCategories.php:22
 msgid "Holidays"
-msgstr ""
+msgstr "Feiertage"
 
 #: system/src/Smilies/SmileyCategories.php:23
 msgid "Love"
-msgstr ""
+msgstr "Liebe"
 
 #: system/src/Smilies/SmileyCategories.php:24
 msgid "Miscellaneous"
-msgstr ""
+msgstr "Verschiedenes"
 
 #: system/src/Smilies/SmileyCategories.php:25
 msgid "Music, Dancing"
-msgstr ""
+msgstr "Musik, Tanz"
 
 #: system/src/Smilies/SmileyCategories.php:26
 msgid "Sports"
-msgstr ""
+msgstr "Sport"
 
 #: system/src/Smilies/SmileyCategories.php:27
 msgid "Technology"
-msgstr ""
+msgstr "Technik"
 
 #: system/src/Smilies/SmileyPicker.php:52
 msgid "My smilies"
-msgstr ""
+msgstr "Meine Smileys"
 
 #: system/src/Smilies/SmileyPicker.php:55
 msgid "Simple"
-msgstr ""
+msgstr "Einfach"
 
 #: system/src/Smilies/SmileyPicker.php:72
 msgid "For administration"
-msgstr ""
+msgstr "Für die Administration"
 
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
-msgstr ""
+msgstr "Minuten (max. 60)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:43
 msgid "Hours (24 max.)"
-msgstr ""
+msgstr "Stunden (max. 24)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:44
 msgid "Days (30 max.)"
-msgstr ""
+msgstr "Tage (max. 30)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:45
 msgid "Till cancel"
-msgstr ""
+msgstr "Unbefristet"
 
 #: system/src/Users/Bans/BanKind.php:31
 msgid "Full block"
-msgstr ""
+msgstr "Vollsperre"
 
 #: system/src/Users/Bans/BanKind.php:32
 msgid "Private messages"
-msgstr ""
+msgstr "Private Nachrichten"
 
 #: system/src/Users/Bans/BanManager.php:54
 msgid "Reason not specified"
-msgstr ""
+msgstr "Kein Grund angegeben"
 
 #: system/src/Users/Bans/BanManager.php:61
 msgid "There is no required data"
-msgstr ""
+msgstr "Erforderliche Daten fehlen"
 
 #: system/src/Users/Bans/BanManager.php:65
 msgid "You have no rights to ban in this section"
-msgstr ""
+msgstr "Du bist nicht berechtigt, in diesem Bereich eine Sperre zu verhängen"
 
 #: system/src/Users/Bans/BanManager.php:69
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:183
-msgid "You do not have enought rights to ban this user"
-msgstr ""
+msgid "You do not have enough rights to ban this user"
+msgstr "Du hast nicht genügend Rechte, um diesen Benutzer zu sperren"
 
 #: system/src/Users/Bans/BanManager.php:73
 msgid "Ban already active"
-msgstr ""
+msgstr "Sperre bereits aktiv"
 
 #: system/src/Users/Bans/BanManager.php:84
 msgid "Ban"
-msgstr ""
+msgstr "Sperren"
 
 #: system/src/Users/Bans/BanManager.php:107
 msgid "Ban not active"
-msgstr ""
+msgstr "Sperre nicht aktiv"
 
 #: system/src/Users/Gender.php:27
 msgid "Man"
-msgstr ""
+msgstr "Mann"
 
 #: system/src/Users/Gender.php:28
 msgid "Woman"
-msgstr ""
+msgstr "Frau"
 
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
-msgstr ""
+msgstr "Der Spitzname muss mindestens einen Buchstaben oder eine Ziffer enthalten"
 
 #: system/src/Users/UserPlaceFormatter.php:73
 msgid "Somewhere on the site"
-msgstr ""
+msgstr "Irgendwo auf der Website"
 
 #: system/src/Utils/DurationFormatter.php:27
 msgid "Day"
 msgid_plural "Days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Tag"
+msgstr[1] "Tage"
 
 #: system/src/Validator/RuleCompiler.php:76
 #: system/src/Validator/RuleFactories/NotEmptyRuleFactory.php:24
 msgid "Value is required and can't be empty"
-msgstr ""
+msgstr "Ein Wert ist erforderlich und darf nicht leer sein"
 
 #: system/src/Validator/RuleFactories/BetweenRuleFactory.php:29
 msgid "The input is not between '%min%' and '%max%', inclusively"
-msgstr ""
+msgstr "Die Eingabe liegt nicht zwischen '%min%' und '%max%' (einschließlich)"
 
 #: system/src/Validator/RuleFactories/EmailAddressRuleFactory.php:32
 msgid "The input is not a valid email address. Use the basic format local-part@hostname"
-msgstr ""
+msgstr "Die Eingabe ist keine gültige E-Mail-Adresse. Verwende das Grundformat local-part@hostname"
 
 #: system/src/Validator/RuleFactories/IdenticalRuleFactory.php:28
 msgid "The two given tokens do not match"
-msgstr ""
+msgstr "Die beiden angegebenen Tokens stimmen nicht überein"
 
 #: system/src/Validator/RuleFactories/PatternRuleFactory.php:31
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:33
 #: system/src/Validator/RuleFactories/WebAddressRuleFactory.php:31
 msgid "Invalid type given. String expected"
-msgstr ""
+msgstr "Ungültiger Typ. Zeichenfolge erwartet"
 
 #: system/src/Validator/RuleFactories/PatternRuleFactory.php:32
 msgid "The input does not match the expected format"
-msgstr ""
+msgstr "Die Eingabe entspricht nicht dem erwarteten Format"
 
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:37
 #, php-format
 msgid "The input is less than %min% characters long"
-msgstr ""
+msgstr "Die Eingabe umfasst weniger als %min% Zeichen"
 
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:38
 #, php-format
 msgid "The input is more than %max% characters long"
-msgstr ""
+msgstr "Die Eingabe umfasst mehr als %max% Zeichen"
 
 #: system/src/Validator/RuleFactories/WebAddressRuleFactory.php:33
 msgid "Enter a full address that starts with http:// or https://"
-msgstr ""
+msgstr "Gib eine vollständige Adresse ein, die mit http:// oder https:// beginnt"
 
 #: system/src/Validator/Rules/Ban.php:31
 msgid "You have a ban"
-msgstr ""
+msgstr "Du hast eine Sperre"
 
 #: system/src/Validator/Rules/Flood.php:28
 #, php-format
 msgid "You cannot add the message so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "Du kannst nicht so oft Nachrichten hinzufügen. Bitte warte %value% Sekunden."
 
 #: system/src/Validator/Rules/InArray.php:36
 msgid "The input was not found in the haystack"
-msgstr ""
+msgstr "Die Eingabe wurde im Suchtext nicht gefunden"
 
 #: system/src/Validator/Rules/ModelExists.php:34
 msgid "No record matching the input was found"
-msgstr ""
+msgstr "Es wurde kein passender Datensatz für die Eingabe gefunden"
 
 #: system/src/Validator/Rules/ModelNotExists.php:34
 msgid "A record matching the input was found"
-msgstr ""
+msgstr "Ein passender Datensatz für die Eingabe wurde gefunden"
 
 #: system/src/Validator/Rules/MxRecord.php:29
 #, php-format
 msgid "'%hostname%' does not appear to have any valid MX or A records for the email address"
-msgstr ""
+msgstr "Für '%hostname%' scheinen keine gültigen MX- oder A-Einträge für diese E-Mail-Adresse vorhanden zu sein"
 
 #: themes/default/templates/admin/components/topbar.twig:9
 #: themes/default/templates/admin/components/topbar.twig:54
 msgid "Set Light Theme"
-msgstr ""
+msgstr "Helles Design einstellen"
 
 #: themes/default/templates/admin/components/topbar.twig:9
 #: themes/default/templates/admin/components/topbar.twig:53
 msgid "Set Dark Theme"
-msgstr ""
+msgstr "Dunkles Design einstellen"
 
 #: themes/default/templates/admin/components/topbar.twig:24
 #: themes/default/templates/components/site-preferences.twig:5
 msgid "Select language"
-msgstr ""
+msgstr "Sprache auswählen"
 
 #: themes/default/templates/admin/components/topbar.twig:62
 #: themes/default/templates/admin/components/topbar.twig:63
@@ -1484,7 +1484,7 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:20
 #: themes/default/templates/components/toasts.twig:6
 msgid "Notifications"
-msgstr ""
+msgstr "Benachrichtigungen"
 
 #: themes/default/templates/admin/components/topbar.twig:98
 #: themes/default/templates/components/site-topbar.twig:67
@@ -1494,72 +1494,72 @@ msgstr ""
 #: modules/johncms/admin/templates/logout-dialog.twig:12
 #: modules/johncms/profile/templates/public/account.twig:93
 msgid "Exit"
-msgstr ""
+msgstr "Abmelden"
 
 #: themes/default/templates/admin/components/ui/editor.twig:16
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:18
 msgid "Please wait..."
-msgstr ""
+msgstr "Bitte warten …"
 
 #: themes/default/templates/admin/components/ui/editor.twig:17
 #: themes/default/templates/components/editor.twig:28
 msgid "Wait for the image upload to finish."
-msgstr ""
+msgstr "Warte, bis der Bild-Upload abgeschlossen ist."
 
 #: themes/default/templates/admin/components/ui/editor.twig:18
 #: themes/default/templates/components/editor.twig:29
 msgid "The uploaded image could not be attached. Remove it and upload it again."
-msgstr ""
+msgstr "Das hochgeladene Bild konnte nicht angehängt werden. Entferne es und lade es erneut hoch."
 
 #: themes/default/templates/admin/components/ui/editor.twig:19
 #: themes/default/templates/components/editor.twig:30
 msgid "Could not load the editor. You can edit the HTML below."
-msgstr ""
+msgstr "Der Editor konnte nicht geladen werden. Du kannst den HTML-Code unten bearbeiten."
 
 #: themes/default/templates/admin/components/ui/editor.twig:25
 #: themes/default/templates/components/editor.twig:36
 #: themes/default/templates/pages/comment-edit.twig:33
 msgid "Text"
-msgstr ""
+msgstr "Text"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:3
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
-msgstr ""
+msgstr "Der Code konnte nicht erstellt werden. Versuche es erneut oder deaktiviere die Verknüpfung mit dem Namen, um ihn manuell einzugeben."
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:8
 msgid "Disconnect from name"
-msgstr ""
+msgstr "Verknüpfung mit dem Namen trennen"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:8
 msgid "Link to name"
-msgstr ""
+msgstr "Mit Namen verknüpfen"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:15
 msgid "Generate code from name"
-msgstr ""
+msgstr "Code aus Namen erstellen"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:20
 msgid "Updating the code..."
-msgstr ""
+msgstr "Code wird aktualisiert …"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
 msgid "Verification code"
-msgstr ""
+msgstr "Bestätigungscode"
 
 #: themes/default/templates/components/captcha/image.twig:11
 msgid "Enter verification code"
-msgstr ""
+msgstr "Bestätigungscode eingeben"
 
 #: themes/default/templates/components/captcha/image.twig:23
 msgid "If you cannot see the image code, enable graphics in your browser and refresh this page"
-msgstr ""
+msgstr "Falls du den Bildcode nicht sehen kannst, aktiviere Grafiken in deinem Browser und lade diese Seite neu"
 
 #: themes/default/templates/components/comments/comment.twig:11
 #: themes/default/templates/components/comments/comment.twig:37
 #: themes/default/templates/components/comments/discussion.twig:49
 msgid "Unknown author"
-msgstr ""
+msgstr "Unbekannter Autor"
 
 #: themes/default/templates/components/comments/comment.twig:15
 #: themes/default/templates/components/user-row.twig:16
@@ -1567,15 +1567,15 @@ msgstr ""
 #: modules/johncms/album/templates/public/components/owner.twig:23
 #: modules/johncms/forum/templates/public/components/message.twig:16
 msgid "Online"
-msgstr ""
+msgstr "Online"
 
 #: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited by %s, %s"
-msgstr ""
+msgstr "Bearbeitet von %s, %s"
 
 #: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited"
-msgstr ""
+msgstr "Bearbeitet"
 
 #: themes/default/templates/components/comments/comment.twig:36
 #: themes/default/templates/components/comments/discussion.twig:48
@@ -1586,18 +1586,18 @@ msgstr ""
 #: modules/johncms/guestbook/templates/public/components/entry.twig:32
 #: modules/johncms/guestbook/templates/public/index.twig:37
 msgid "In answer to:"
-msgstr ""
+msgstr "Als Antwort auf:"
 
 #: themes/default/templates/components/comments/comment.twig:53
 #: themes/default/templates/components/style-guide/examples/button-states.twig:20
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:4
 msgid "Reply"
-msgstr ""
+msgstr "Antworten"
 
 #: themes/default/templates/components/comments/comment.twig:59
 #: modules/johncms/guestbook/templates/public/components/entry.twig:58
 msgid "Quote"
-msgstr ""
+msgstr "Zitieren"
 
 #: themes/default/templates/components/comments/comment.twig:80
 #: themes/default/templates/components/comments/comment.twig:85
@@ -1608,436 +1608,436 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/controls.twig:13
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:15
 msgid "Delete"
-msgstr ""
+msgstr "Löschen"
 
 #: themes/default/templates/components/comments/comment.twig:96
 msgid "All of the author"
-msgstr ""
+msgstr "Alle von diesem Autor"
 
 #: themes/default/templates/components/comments/discussion.twig:53
 msgid "Do not answer this comment"
-msgstr ""
+msgstr "Diesen Kommentar nicht beantworten"
 
 #: themes/default/templates/components/comments/discussion.twig:68
 msgid "Send"
-msgstr ""
+msgstr "Senden"
 
 #: themes/default/templates/components/confirm-dialog.twig:12
 #: themes/default/templates/emails/confirm-email-change.twig:22
 #: themes/default/templates/emails/registration.twig:27
 msgid "Confirm"
-msgstr ""
+msgstr "Bestätigen"
 
 #: themes/default/templates/components/confirm-dialog.twig:21
 #: themes/default/templates/pages/comment-edit.twig:41
 msgid "Cancel"
-msgstr ""
+msgstr "Abbrechen"
 
 #: themes/default/templates/components/debug.twig:18
 msgid "Sql query log"
-msgstr ""
+msgstr "SQL-Abfrageprotokoll"
 
 #: themes/default/templates/components/debug.twig:27
 msgid "Query"
-msgstr ""
+msgstr "Abfrage"
 
 #: themes/default/templates/components/debug.twig:28
 msgid "Bindings"
-msgstr ""
+msgstr "Parameterbindungen"
 
 #: themes/default/templates/components/debug.twig:29
 msgid "Time"
-msgstr ""
+msgstr "Zeit"
 
 #: themes/default/templates/components/editor.twig:24
 msgid "Smilies"
-msgstr ""
+msgstr "Smileys"
 
 #: themes/default/templates/components/editor.twig:25
 msgid "Loading the smilies…"
-msgstr ""
+msgstr "Smileys werden geladen …"
 
 #: themes/default/templates/components/editor.twig:26
 msgid "Could not load the smilies. Try again later."
-msgstr ""
+msgstr "Smileys konnten nicht geladen werden. Versuche es später erneut."
 
 #: themes/default/templates/components/editor.twig:27
 msgid "No smilies yet."
-msgstr ""
+msgstr "Noch keine Smileys."
 
 #: themes/default/templates/components/external-providers.twig:11
 msgid "Or sign in with"
-msgstr ""
+msgstr "Oder anmelden mit"
 
 #: themes/default/templates/components/impersonation-banner.twig:11
 msgid "You are browsing the site as %s."
-msgstr ""
+msgstr "Du siehst die Website als %s."
 
 #: themes/default/templates/components/impersonation-banner.twig:15
 msgid "Return to my account"
-msgstr ""
+msgstr "Zu meinem Konto zurückkehren"
 
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
-msgstr ""
+msgstr "Link kopieren"
 
 #: themes/default/templates/components/message-link.twig:12
 #: themes/default/templates/components/share.twig:21
 msgid "Link copied"
-msgstr ""
+msgstr "Link kopiert"
 
 #: themes/default/templates/components/message-link.twig:12
 #: themes/default/templates/components/share.twig:22
 msgid "Could not copy the link."
-msgstr ""
+msgstr "Der Link konnte nicht kopiert werden."
 
 #: themes/default/templates/components/moderator-meta-list.twig:19
 #: modules/johncms/profile/templates/public/view.twig:300
 msgid "Through a proxy"
-msgstr ""
+msgstr "Über einen Proxy"
 
 #: themes/default/templates/components/moderator-meta-list.twig:23
 msgid "Browser"
-msgstr ""
+msgstr "Browser"
 
 #: themes/default/templates/components/moderator-meta-list.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:20
 msgid "Search by IP"
-msgstr ""
+msgstr "Nach IP suchen"
 
 #: themes/default/templates/components/moderator-meta-list.twig:35
 #: modules/johncms/online/templates/public/components/ip-details.twig:31
 #: modules/johncms/profile/templates/public/view.twig:295
 #: modules/johncms/profile/templates/public/view.twig:303
 msgid "IP Whois"
-msgstr ""
+msgstr "IP-Whois"
 
 #: themes/default/templates/components/moderator-meta.twig:16
 #: modules/johncms/profile/templates/public/view.twig:283
 msgid "Technical data"
-msgstr ""
+msgstr "Technische Daten"
 
 #: themes/default/templates/components/pagination.twig:13
 msgid "Showing %1$s–%2$s of %3$s"
-msgstr ""
+msgstr "%1$s–%2$s von %3$s werden angezeigt"
 
 #: themes/default/templates/components/pagination.twig:23
 #: themes/default/templates/components/pagination.twig:26
 msgid "Previous page"
-msgstr ""
+msgstr "Vorherige Seite"
 
 #: themes/default/templates/components/pagination.twig:33
 #: themes/default/templates/components/pagination.twig:36
 msgid "Next page"
-msgstr ""
+msgstr "Nächste Seite"
 
 #: themes/default/templates/components/post-menu.twig:17
 msgid "More actions"
-msgstr ""
+msgstr "Weitere Aktionen"
 
 #: themes/default/templates/components/reactions/bar.twig:19
 msgid "The reaction was not saved. Try again."
-msgstr ""
+msgstr "Die Reaktion wurde nicht gespeichert. Versuche es erneut."
 
 #: themes/default/templates/components/reactions/bar.twig:43
 msgid "Show one more reaction"
 msgid_plural "Show %d more reactions"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eine weitere Reaktion anzeigen"
+msgstr[1] "%d weitere Reaktionen anzeigen"
 
 #: themes/default/templates/components/reactions/bar.twig:47
 msgid "Add a reaction"
-msgstr ""
+msgstr "Reaktion hinzufügen"
 
 #: themes/default/templates/components/reactions/reactors.twig:19
 msgid "Deleted account"
-msgstr ""
+msgstr "Gelöschtes Konto"
 
 #: themes/default/templates/components/reactions/reactors.twig:26
 msgid "Show more"
-msgstr ""
+msgstr "Mehr anzeigen"
 
 #: themes/default/templates/components/reactions/reactors.twig:30
 msgid "Nobody yet"
-msgstr ""
+msgstr "Noch niemand"
 
 #: themes/default/templates/components/share.twig:16
 msgid "Odnoklassniki"
-msgstr ""
+msgstr "Odnoklassniki"
 
 #: themes/default/templates/components/share.twig:23
 #: themes/default/templates/components/share.twig:25
 msgid "Share"
-msgstr ""
+msgstr "Teilen"
 
 #: themes/default/templates/components/sidebar-main-menu.twig:10
 #: themes/default/templates/components/site-topbar.twig:4
 #: themes/default/templates/layouts/default.twig:19
 msgid "Menu"
-msgstr ""
+msgstr "Menü"
 
 #: themes/default/templates/components/sidebar-user-menu.twig:6
 #: themes/default/templates/components/site-topbar.twig:73
 #: modules/johncms/forum/templates/public/topic.twig:329
 #: modules/johncms/homepage/templates/public/index.twig:31
 msgid "Log In"
-msgstr ""
+msgstr "Anmelden"
 
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
-msgstr ""
+msgstr "Wir verwenden Cookies, um die Website zu verbessern. Wenn du die Website weiter nutzt, stimmst du unserer %sDatenschutzerklärung%s zu."
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
-msgstr ""
+msgstr "Akzeptieren"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Datenschutzerklärung"
 
 #: themes/default/templates/components/site-footer.twig:4
 msgid "Terms of Use"
-msgstr ""
+msgstr "Nutzungsbedingungen"
 
 #: themes/default/templates/components/site-footer.twig:5
 msgid "Personal Data Processing Policy"
-msgstr ""
+msgstr "Richtlinie zur Verarbeitung personenbezogener Daten"
 
 #: themes/default/templates/components/site-footer.twig:6
 msgid "Cookie Policy"
-msgstr ""
+msgstr "Cookie-Richtlinie"
 
 #: themes/default/templates/components/site-footer.twig:22
 #: themes/default/templates/components/style-guide/examples/badges.twig:10
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
-msgstr ""
+msgstr "Informationen"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"
-msgstr ""
+msgstr "Bereitgestellt von %s"
 
 #: themes/default/templates/components/site-preferences.twig:32
 msgid "Theme"
-msgstr ""
+msgstr "Design"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "Light theme"
-msgstr ""
+msgstr "Helles Design"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "Dark theme"
-msgstr ""
+msgstr "Dunkles Design"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "System theme"
-msgstr ""
+msgstr "Systemdesign"
 
 #: themes/default/templates/components/style-guide/example.twig:8
 msgid "Markup"
-msgstr ""
+msgstr "Markup"
 
 #: themes/default/templates/components/style-guide/examples/album-tiles.twig:7
 msgid "Photo unavailable"
-msgstr ""
+msgstr "Foto nicht verfügbar"
 
 #: themes/default/templates/components/style-guide/examples/album-tiles.twig:15
 msgid "Password protected album"
-msgstr ""
+msgstr "Passwortgeschütztes Album"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:8
 #: themes/default/templates/components/style-guide/examples/forms.twig:15
 #: themes/default/templates/components/style-guide/examples/tables.twig:15
 msgid "Published"
-msgstr ""
+msgstr "Veröffentlicht"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:9
 #: themes/default/templates/components/style-guide/examples/forms.twig:16
 #: themes/default/templates/components/style-guide/examples/tables.twig:20
 msgid "Draft"
-msgstr ""
+msgstr "Entwurf"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
-msgstr ""
+msgstr "Warnung"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
 #: themes/default/templates/pages/style-guide.twig:17
 #: themes/default/templates/pages/style-guide.twig:55
 msgid "Cards"
-msgstr ""
+msgstr "Karten"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:4
 #: themes/default/templates/components/style-guide/examples/tables.twig:7
 msgid "Title"
-msgstr ""
+msgstr "Titel"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:5
 #: themes/default/templates/components/style-guide/examples/content-card.twig:7
 #: themes/default/templates/components/style-guide/examples/empty-state.twig:3
 #: themes/default/templates/components/style-guide/examples/typography.twig:7
 msgid "The text of a page: a description, a hint, a paragraph of help."
-msgstr ""
+msgstr "Der Text einer Seite: eine Beschreibung, ein Hinweis oder ein Hilfsabsatz."
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:6
 #: themes/default/templates/components/style-guide/examples/tables.twig:14
 #: themes/default/templates/pages/style-guide.twig:11
 #: themes/default/templates/pages/style-guide.twig:27
 msgid "Typography"
-msgstr ""
+msgstr "Typografie"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:8
 msgid "Additional information"
-msgstr ""
+msgstr "Zusätzliche Informationen"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:3
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "Möchtest du wirklich löschen?"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:8
 msgid "Which messages to clear?"
-msgstr ""
+msgstr "Welche Nachrichten sollen gelöscht werden?"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:8
 #: themes/default/templates/components/style-guide/examples/confirm.twig:9
 msgid "Clear"
-msgstr ""
+msgstr "Leeren"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:14
 msgid "Older than a week"
-msgstr ""
+msgstr "Älter als eine Woche"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:18
 msgid "All of them"
-msgstr ""
+msgstr "Alle"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:25
 #: themes/default/templates/pages/comment-edit.twig:42
 msgid "Save"
-msgstr ""
+msgstr "Speichern"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:27
 #: themes/default/templates/components/style-guide/examples/forms.twig:3
 msgid "Name"
-msgstr ""
+msgstr "Name"
 
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
 msgid "Content cards"
-msgstr ""
+msgstr "Inhaltskarten"
 
 #: themes/default/templates/components/style-guide/examples/content-card.twig:6
 #: themes/default/templates/components/style-guide/examples/empty-state.twig:2
 msgid "Nothing to display yet."
-msgstr ""
+msgstr "Noch nichts anzuzeigen."
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:4
 #: themes/default/templates/components/style-guide/examples/controls.twig:17
 #: themes/default/templates/components/style-guide/examples/controls.twig:18
 msgid "Search"
-msgstr ""
+msgstr "Suche"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:5
 msgid "Favorites"
-msgstr ""
+msgstr "Favoriten"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:7
 msgid "Sorting"
-msgstr ""
+msgstr "Sortierung"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:8
 msgid "by time"
-msgstr ""
+msgstr "nach Zeit"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:9
 msgid "by name"
-msgstr ""
+msgstr "nach Name"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:14
 msgid "Up"
-msgstr ""
+msgstr "Nach oben"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:5
 msgid "A short name displayed on the site."
-msgstr ""
+msgstr "Ein Kurzname, der auf der Website angezeigt wird."
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:8
 msgid "Email"
-msgstr ""
+msgstr "E-Mail"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:10
 msgid "Enter a valid email address."
-msgstr ""
+msgstr "Gib eine gültige E-Mail-Adresse ein."
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:13
 #: themes/default/templates/components/style-guide/examples/tables.twig:8
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:20
 msgid "Disabled field"
-msgstr ""
+msgstr "Deaktiviertes Feld"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:24
 msgid "Description"
-msgstr ""
+msgstr "Beschreibung"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:9
 msgid "Copy the include"
-msgstr ""
+msgstr "Include kopieren"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:10
 #: modules/johncms/online/templates/public/components/ip-details.twig:13
 msgid "Copied"
-msgstr ""
+msgstr "Kopiert"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:11
 msgid "Could not copy the icon markup."
-msgstr ""
+msgstr "Das Icon-Markup konnte nicht kopiert werden."
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:12
 msgid "Could not load the icons."
-msgstr ""
+msgstr "Die Icons konnten nicht geladen werden."
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:14
 msgid "Search icons"
-msgstr ""
+msgstr "Icons suchen"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:15
 msgid "Click an icon to copy its Twig markup."
-msgstr ""
+msgstr "Klicke auf ein Icon, um dessen Twig-Markup zu kopieren."
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:2
 #: themes/default/templates/components/style-guide/examples/toasts.twig:3
 msgid "Changes saved successfully."
-msgstr ""
+msgstr "Änderungen erfolgreich gespeichert."
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:5
 #: themes/default/templates/components/style-guide/examples/toasts.twig:4
 msgid "This is an informational message."
-msgstr ""
+msgstr "Dies ist eine Informationsmeldung."
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:8
 #: themes/default/templates/components/style-guide/examples/toasts.twig:5
 msgid "Check the entered data before continuing."
-msgstr ""
+msgstr "Überprüfe die eingegebenen Daten, bevor du fortfährst."
 
 #: themes/default/templates/components/style-guide/examples/tables.twig:3
 msgid "Example of a table with a highlighted row."
-msgstr ""
+msgstr "Beispiel für eine Tabelle mit hervorgehobener Zeile."
 
 #: themes/default/templates/components/style-guide/examples/tables.twig:19
 #: themes/default/templates/pages/style-guide.twig:12
 #: themes/default/templates/pages/style-guide.twig:31
 msgid "Buttons"
-msgstr ""
+msgstr "Schaltflächen"
 
 #: themes/default/templates/emails/changed-email-notification.twig:9
 #: themes/default/templates/emails/changed-email-notification.txt.twig:9
 msgid "Changing email address"
-msgstr ""
+msgstr "E-Mail-Adresse ändern"
 
 #: themes/default/templates/emails/changed-email-notification.twig:12
 #: themes/default/templates/emails/changed-email-notification.txt.twig:12
@@ -2050,232 +2050,232 @@ msgstr ""
 #: themes/default/templates/emails/restore-password.twig:12
 #: themes/default/templates/emails/restore-password.txt.twig:12
 msgid "Hello, %s!"
-msgstr ""
+msgstr "Hallo, %s!"
 
 #: themes/default/templates/emails/changed-email-notification.twig:14
 #: themes/default/templates/emails/changed-email-notification.txt.twig:14
 #: themes/default/templates/emails/confirm-email-change.twig:14
 #: themes/default/templates/emails/confirm-email-change.txt.twig:14
 msgid "You have started the process of changing the email address on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "Du hast auf der Website <a href=\"%s\">%s</a> die Änderung deiner E-Mail-Adresse gestartet."
 
 #: themes/default/templates/emails/changed-email-notification.twig:17
 #: themes/default/templates/emails/changed-email-notification.txt.twig:16
 msgid "The new email address is:"
-msgstr ""
+msgstr "Die neue E-Mail-Adresse lautet:"
 
 #: themes/default/templates/emails/changed-email-notification.twig:20
 #: themes/default/templates/emails/changed-email-notification.txt.twig:18
 msgid "If you have not started the procedure for changing email, please contact us in any way convenient for you."
-msgstr ""
+msgstr "Falls du die Änderung deiner E-Mail-Adresse nicht selbst gestartet hast, kontaktiere uns bitte auf einem für dich passenden Weg."
 
 #: themes/default/templates/emails/confirm-email-change.twig:9
 #: themes/default/templates/emails/confirm-email-change.txt.twig:9
 msgid "Confirm email change"
-msgstr ""
+msgstr "Änderung der E-Mail-Adresse bestätigen"
 
 #: themes/default/templates/emails/confirm-email-change.twig:17
 #: themes/default/templates/emails/confirm-email-change.txt.twig:16
 msgid "To continue please click the confirm button"
-msgstr ""
+msgstr "Klicke zum Fortfahren auf die Schaltfläche „Bestätigen“."
 
 #: themes/default/templates/emails/confirm-email-change.twig:26
 #: themes/default/templates/emails/confirm-email-change.txt.twig:20
 msgid "If you have not registered on our site, please ignore this email."
-msgstr ""
+msgstr "Falls du dich nicht auf unserer Website registriert hast, ignoriere diese E-Mail bitte."
 
 #: themes/default/templates/emails/contact-message.twig:11
 #: themes/default/templates/emails/contact-message.txt.twig:11
 msgid "New message from the contact form"
-msgstr ""
+msgstr "Neue Nachricht über das Kontaktformular"
 
 #: themes/default/templates/emails/contact-message.twig:15
 #: themes/default/templates/emails/contact-message.txt.twig:14
 msgid "A new message has been sent through the contact form on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "Über das Kontaktformular auf der Website <a href=\"%s\">%s</a> wurde eine neue Nachricht gesendet."
 
 #: themes/default/templates/emails/contact-message.twig:18
 #: themes/default/templates/emails/contact-message.txt.twig:16
 msgid "Sender:"
-msgstr ""
+msgstr "Absender:"
 
 #: themes/default/templates/emails/contact-message.twig:19
 #: themes/default/templates/emails/contact-message.txt.twig:17
 msgid "E-mail:"
-msgstr ""
+msgstr "E-Mail:"
 
 #: themes/default/templates/emails/contact-message.twig:31
 #: themes/default/templates/emails/contact-message.txt.twig:21
 msgid "Open in admin panel"
-msgstr ""
+msgstr "Im Adminbereich öffnen"
 
 #: themes/default/templates/emails/layout.twig:122
 #: themes/default/templates/emails/layout.txt.twig:18
 msgid "The email is generated automatically. Please don't answer it. <br> To contact us, use the contact information on our website."
-msgstr ""
+msgstr "Diese E-Mail wurde automatisch erstellt. Bitte antworte nicht darauf. <br> Unsere Kontaktdaten findest du auf der Website."
 
 #: themes/default/templates/emails/registration.twig:15
 #: themes/default/templates/emails/registration.txt.twig:15
 msgid "You have successfully registered on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "Du hast dich erfolgreich auf der Website <a href=\"%s\">%s</a> registriert."
 
 #: themes/default/templates/emails/registration.twig:18
 #: themes/default/templates/emails/registration.txt.twig:17
 #: themes/default/templates/emails/restore-password-complete.twig:18
 #: themes/default/templates/emails/restore-password-complete.txt.twig:17
 msgid "Your login:"
-msgstr ""
+msgstr "Dein Benutzername:"
 
 #: themes/default/templates/emails/registration.twig:19
 #: themes/default/templates/emails/registration.txt.twig:18
 #: themes/default/templates/emails/restore-password-complete.twig:19
 #: themes/default/templates/emails/restore-password-complete.txt.twig:18
 msgid "Your password:"
-msgstr ""
+msgstr "Dein Passwort:"
 
 #: themes/default/templates/emails/registration.twig:19
 #: themes/default/templates/emails/registration.txt.twig:18
 msgid "The one you specified when registering"
-msgstr ""
+msgstr "Das bei der Registrierung angegebene"
 
 #: themes/default/templates/emails/registration.twig:22
 #: themes/default/templates/emails/registration.txt.twig:20
 msgid "To activate your account, please confirm your registration on the %s website."
-msgstr ""
+msgstr "Um dein Konto zu aktivieren, bestätige bitte deine Registrierung auf der Website %s."
 
 #: themes/default/templates/emails/registration.twig:31
 #: themes/default/templates/emails/registration.txt.twig:24
 msgid "If you have not registered on our site, please ignore this email. In this case, the account will not be activated and will be automatically deleted."
-msgstr ""
+msgstr "Falls du dich nicht auf unserer Website registriert hast, ignoriere diese E-Mail bitte. In diesem Fall wird das Konto nicht aktiviert und automatisch gelöscht."
 
 #: themes/default/templates/emails/restore-password-complete.twig:10
 #: themes/default/templates/emails/restore-password-complete.txt.twig:10
 #: themes/default/templates/emails/restore-password.twig:9
 #: themes/default/templates/emails/restore-password.txt.twig:9
 msgid "Password recovery"
-msgstr ""
+msgstr "Passwortwiederherstellung"
 
 #: themes/default/templates/emails/restore-password-complete.twig:15
 #: themes/default/templates/emails/restore-password-complete.txt.twig:15
 msgid "You have changed your password on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "Du hast dein Passwort auf der Website <a href=\"%s\">%s</a> geändert."
 
 #: themes/default/templates/emails/restore-password-complete.twig:22
 #: themes/default/templates/emails/restore-password-complete.txt.twig:20
 msgid "After logging in, you can change your password to new one."
-msgstr ""
+msgstr "Nach der Anmeldung kannst du ein neues Passwort festlegen."
 
 #: themes/default/templates/emails/restore-password.twig:14
 #: themes/default/templates/emails/restore-password.txt.twig:14
 msgid "You start process of password recovery on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "Du hast auf der Website <a href=\"%s\">%s</a> die Passwortwiederherstellung gestartet."
 
 #: themes/default/templates/emails/restore-password.twig:17
 #: themes/default/templates/emails/restore-password.txt.twig:16
 msgid "In order to recover your password, you must click on the link:"
-msgstr ""
+msgstr "Um dein Passwort wiederherzustellen, klicke auf diesen Link:"
 
 #: themes/default/templates/emails/restore-password.twig:22
 msgid "Restore"
-msgstr ""
+msgstr "Wiederherstellen"
 
 #: themes/default/templates/emails/restore-password.twig:25
 #: themes/default/templates/emails/restore-password.txt.twig:20
 msgid "Link valid for 1 hour"
-msgstr ""
+msgstr "Der Link ist eine Stunde gültig."
 
 #: themes/default/templates/emails/restore-password.twig:27
 #: themes/default/templates/emails/restore-password.txt.twig:22
 msgid "If you receive this mail by mistake, just ignore this letter"
-msgstr ""
+msgstr "Falls du diese E-Mail versehentlich erhalten hast, ignoriere sie einfach."
 
 #: themes/default/templates/layouts/base.twig:83
 msgid "Download"
-msgstr ""
+msgstr "Herunterladen"
 
 #: themes/default/templates/layouts/base.twig:84
 msgid "Loading image…"
-msgstr ""
+msgstr "Bild wird geladen …"
 
 #: themes/default/templates/layouts/base.twig:85
 msgid "The image could not be loaded."
-msgstr ""
+msgstr "Das Bild konnte nicht geladen werden."
 
 #: themes/default/templates/layouts/default.twig:17
 msgid "Skip to content"
-msgstr ""
+msgstr "Zum Inhalt springen"
 
 #: themes/default/templates/layouts/default.twig:22
 #: themes/default/templates/layouts/default.twig:45
 msgid "Close menu"
-msgstr ""
+msgstr "Menü schließen"
 
 #: themes/default/templates/layouts/default.twig:80
 msgid "Scroll page"
-msgstr ""
+msgstr "Seite scrollen"
 
 #: themes/default/templates/layouts/default.twig:98
 #: modules/johncms/online/templates/public/layout.twig:41
 msgid "Loading"
-msgstr ""
+msgstr "Wird geladen"
 
 #: themes/default/templates/pages/external-auth-profile.twig:18
 msgid "Almost done. Choose a username to finish creating your account."
-msgstr ""
+msgstr "Fast fertig. Wähle einen Benutzernamen, um dein Konto einzurichten."
 
 #: themes/default/templates/pages/external-auth-profile.twig:23
 msgid "Username"
-msgstr ""
+msgstr "Benutzername"
 
 #: themes/default/templates/pages/external-auth-profile.twig:31
 msgid "E-mail"
-msgstr ""
+msgstr "E-Mail"
 
 #: themes/default/templates/pages/external-auth-profile.twig:39
 msgid "Continue"
-msgstr ""
+msgstr "Weiter"
 
 #: themes/default/templates/pages/style-guide.twig:8
 msgid "Basic components of the public theme, rendered with the same styles as the site."
-msgstr ""
+msgstr "Grundlegende Komponenten des öffentlichen Themes, dargestellt mit denselben Styles wie auf der Website."
 
 #: themes/default/templates/pages/style-guide.twig:10
 #: themes/default/templates/pages/style-guide.twig:23
 msgid "Colors"
-msgstr ""
+msgstr "Farben"
 
 #: themes/default/templates/pages/style-guide.twig:13
 #: themes/default/templates/pages/style-guide.twig:37
 msgid "Icons"
-msgstr ""
+msgstr "Icons"
 
 #: themes/default/templates/pages/style-guide.twig:14
 #: themes/default/templates/pages/style-guide.twig:41
 msgid "Forms"
-msgstr ""
+msgstr "Formulare"
 
 #: themes/default/templates/pages/style-guide.twig:15
 #: themes/default/templates/pages/style-guide.twig:45
 msgid "Messages"
-msgstr ""
+msgstr "Meldungen"
 
 #: themes/default/templates/pages/style-guide.twig:16
 #: themes/default/templates/pages/style-guide.twig:51
 msgid "Badges"
-msgstr ""
+msgstr "Abzeichen"
 
 #: themes/default/templates/pages/style-guide.twig:18
 #: themes/default/templates/pages/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "Tabellen"
 
 #: themes/default/templates/pages/style-guide.twig:19
 #: themes/default/templates/pages/style-guide.twig:67
 msgid "Pagination"
-msgstr ""
+msgstr "Seitennummerierung"
 
 #: themes/default/templates/pages/style-guide.twig:20
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
-msgstr ""
+msgstr "Dropdown-Menüs"
 

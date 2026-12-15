@@ -49,7 +49,7 @@
       'Old password entered incorrectly' => 'كلمة المرور القديمة دخلت بشكل غير صحيح',
       'The password confirmation you entered is wrong' => 'تأكيد كلمة المرور الذي أدخلته خاطئ',
       'The password must contain at least 6 characters' => 'كلمة المرور يجب أن تحتوي على الأقل 6 أحرف',
-      'You do not have enought rights to ban this user' => 'ليس لديك حقوق كافية لحظر هذا المستخدم',
+      'You do not have enough rights to ban this user' => 'ليس لديك حقوق كافية لحظر هذا المستخدم',
       'Full block' => 'حظر دائم',
       'Private messages' => 'الرسائل الخاصة',
       'Comments' => 'التعليقات',

@@ -108,7 +108,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Reason not specified' => 'Причина не вказана',
       'There is no required data' => 'Немає необхідних даних',
       'You have no rights to ban in this section' => 'Ви не маєте права банити у цьому розділі',
-      'You do not have enought rights to ban this user' => 'Ви не маєте достатньо прав, щоб забанити цього користувача',
+      'You do not have enough rights to ban this user' => 'Ви не маєте достатньо прав, щоб забанити цього користувача',
       'Ban already active' => 'Бан вже діє',
       'Ban' => 'Бан',
       'Ban not active' => 'Бан не активний',
