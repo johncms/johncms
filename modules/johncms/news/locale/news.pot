@@ -12,13 +12,13 @@ msgstr ""
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
-#: modules/johncms/news/src/Application/Collections/NewsViewMapper.php:129
+#: modules/johncms/news/src/Application/Collections/NewsViewMapper.php:130
 #: modules/johncms/news/src/Application/CommentFeed/NewsCommentFeedSource.php:50
-#: modules/johncms/news/src/Application/Comments/NewsCommentSubject.php:60
+#: modules/johncms/news/src/Application/Comments/NewsCommentSubject.php:62
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:78
-#: modules/johncms/news/src/Application/Controllers/ArticleController.php:62
-#: modules/johncms/news/src/Application/Controllers/SearchController.php:38
-#: modules/johncms/news/src/Application/Controllers/SectionController.php:28
+#: modules/johncms/news/src/Application/Controllers/ArticleController.php:69
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:41
+#: modules/johncms/news/src/Application/Controllers/SectionController.php:31
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:38
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:31
 #: modules/johncms/news/templates/homepage/latest.twig:3
@@ -83,14 +83,14 @@ msgid "Choose an upvote or a downvote."
 msgstr ""
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:50
-#: modules/johncms/news/src/Application/Collections/NewsReadService.php:315
+#: modules/johncms/news/src/Application/Collections/NewsReadService.php:325
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
 msgid "The requested article or section is not available."
 msgstr ""
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
-#: modules/johncms/news/src/Application/Collections/NewsReadService.php:234
+#: modules/johncms/news/src/Application/Collections/NewsReadService.php:244
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:32
 msgid "The news collection is missing. Run system:update."
 msgstr ""
@@ -111,20 +111,20 @@ msgstr ""
 msgid "News settings"
 msgstr ""
 
-#: modules/johncms/news/src/Application/Controllers/SearchController.php:39
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 msgid "Search by tags"
 msgstr ""
 
-#: modules/johncms/news/src/Application/Controllers/SearchController.php:39
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/news/templates/public/components/search-form.twig:4
 msgid "Search"
 msgstr ""
 
-#: modules/johncms/news/src/Application/Controllers/SearchController.php:63
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Enter a tag"
 msgstr ""
 
-#: modules/johncms/news/src/Application/Controllers/SearchController.php:63
+#: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Search query"
 msgstr ""
 
@@ -327,12 +327,12 @@ msgstr ""
 
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/index.twig:61
-#: modules/johncms/news/templates/public/search.twig:29
+#: modules/johncms/news/templates/public/search.twig:32
 msgid "All news"
 msgstr ""
 
 #: modules/johncms/news/templates/homepage/latest.twig:13
-#: modules/johncms/news/templates/public/components/article-row.twig:22
+#: modules/johncms/news/templates/public/components/article-row.twig:24
 #: modules/johncms/news/templates/public/components/comments-stat.twig:7
 msgid "Comments"
 msgstr ""
@@ -341,8 +341,8 @@ msgstr ""
 #: modules/johncms/news/templates/homepage/latest.twig:20
 #: modules/johncms/news/templates/public/article.twig:61
 #: modules/johncms/news/templates/public/article.twig:63
-#: modules/johncms/news/templates/public/components/article-row.twig:18
 #: modules/johncms/news/templates/public/components/article-row.twig:20
+#: modules/johncms/news/templates/public/components/article-row.twig:22
 #: modules/johncms/news/templates/public/components/side-list.twig:16
 #: modules/johncms/news/templates/public/components/side-list.twig:18
 msgid "Views"
@@ -351,8 +351,8 @@ msgstr ""
 #: modules/johncms/news/templates/homepage/latest.twig:22
 #: modules/johncms/news/templates/homepage/latest.twig:25
 #: modules/johncms/news/templates/public/article.twig:58
-#: modules/johncms/news/templates/public/components/article-row.twig:14
 #: modules/johncms/news/templates/public/components/article-row.twig:16
+#: modules/johncms/news/templates/public/components/article-row.twig:18
 msgid "Rating"
 msgstr ""
 
@@ -425,7 +425,7 @@ msgid_plural "%d sections"
 msgstr[0] ""
 
 #: modules/johncms/news/templates/public/index.twig:22
-#: modules/johncms/news/templates/public/search.twig:19
+#: modules/johncms/news/templates/public/search.twig:22
 msgid "%d publication"
 msgid_plural "%d publications"
 msgstr[0] ""
@@ -450,6 +450,6 @@ msgstr ""
 msgid "Section news"
 msgstr ""
 
-#: modules/johncms/news/templates/public/search.twig:45
+#: modules/johncms/news/templates/public/search.twig:48
 msgid "The search didn't yield any results."
 msgstr ""

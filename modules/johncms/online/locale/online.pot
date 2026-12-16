@@ -10,10 +10,10 @@ msgstr ""
 
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:30
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:41
-#: modules/johncms/online/src/Application/Controllers/HistoryController.php:30
-#: modules/johncms/online/src/Application/Controllers/HistoryController.php:41
-#: modules/johncms/online/src/Application/Controllers/IndexController.php:30
-#: modules/johncms/online/src/Application/Controllers/IndexController.php:41
+#: modules/johncms/online/src/Application/Controllers/HistoryController.php:33
+#: modules/johncms/online/src/Application/Controllers/HistoryController.php:44
+#: modules/johncms/online/src/Application/Controllers/IndexController.php:33
+#: modules/johncms/online/src/Application/Controllers/IndexController.php:44
 #: modules/johncms/online/src/Application/Controllers/IpController.php:31
 #: modules/johncms/online/src/Application/Controllers/IpController.php:42
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
@@ -21,12 +21,12 @@ msgstr ""
 msgid "Online"
 msgstr ""
 
-#: modules/johncms/online/src/Application/Controllers/HistoryController.php:28
+#: modules/johncms/online/src/Application/Controllers/HistoryController.php:31
 #: modules/johncms/online/src/Application/FiltersBuilder.php:21
 msgid "History"
 msgstr ""
 
-#: modules/johncms/online/src/Application/Controllers/IndexController.php:28
+#: modules/johncms/online/src/Application/Controllers/IndexController.php:31
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Who is online?"
 msgstr ""

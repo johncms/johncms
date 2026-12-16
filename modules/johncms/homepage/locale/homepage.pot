@@ -2,6 +2,6 @@ msgid ""
 msgstr ""
 "X-Domain: homepage\n"
 
-#: modules/johncms/homepage/templates/public/index.twig:37
+#: modules/johncms/homepage/templates/public/index.twig:47
 msgid "Site sections"
 msgstr ""
