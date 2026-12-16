@@ -48,6 +48,7 @@ Do not translate into English. If a requested locale is not listed, ask which re
 - Keep terminology consistent across the project. Read `references/<locale>.md` next to this file before translating, when it exists, and check existing translations in the target locale before introducing a term. Add a recurring term to the glossary once it is settled, with its context when the translation depends on it. Its "Corrections" win over the existing translations; its "Proposed terms" are a starting point, not a rule.
 - Correct grammar, spelling, meaning, and literal calques. Do not rewrite correct translations solely for personal stylistic preference.
 - Check every plural form against the meaning and context of the string and the locale's PO `Plural-Forms` header. Preserve the existing plural structure and fill each `msgstr[n]` appropriately; never assume German or English plural rules apply to another locale. A form that covers more than one number must keep `%d`: the first Russian form also serves 21 and 31, the first French one 0 and 1.
+- `msgstr[0]` sets the form of the counted noun, not of every word in the sentence. The verb agrees with its whole subject: in `<b>%2$s</b> and %1$d more reacted` the subject is the named person and the others, so a language that marks number keeps the verb in the plural in `msgstr[0]` too.
 - Translate independently. Do not use Google Translate, DeepL, or other third-party machine translation services.
 
 ## Preserve the PO file
@@ -63,6 +64,7 @@ Do not translate into English. If a requested locale is not listed, ask which re
 
 - Work through complete PO entries in sequential batches and account for every entry in scope; never split an entry across batches.
 - After each batch, compare translations with the English source and Russian context; check terminology, grammar, placeholders, markup, and plural forms.
+- When the file is translated, make a separate pass over the short strings, those of up to five words. List each with its English text, its Russian text, its translation and its role in the code, and read the list row by row: a row where the Russian names another action, state or part of speech than the translation is an error until the code proves otherwise. `Registered on the site`, for one, is what a visitor is doing now, and `Do not answer this comment` is a button that cancels a reply. Check the strings that were translated before as well.
 - Use scripts only to process files and check deterministic invariants. Formulate translations yourself.
 - Check the result with the script below. It takes locales or `.po` files and exits with an error on missing or empty strings, a wrong number of plural forms, and placeholders, tags or line breaks that differ from the source. Fix the errors in the scope of the task and report the rest.
 
