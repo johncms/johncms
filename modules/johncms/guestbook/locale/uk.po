@@ -110,11 +110,11 @@ msgid "Enter the admin club"
 msgstr ""
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
-msgid "Welcome to the Admin Club!\r\n"
-"Only Moderators and Administrators have access here.\r\n"
+msgid "Welcome to the Admin Club!\n"
+"Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr "Ласкаво просимо до Клубу адміністраторів!\r\n"
-"Сюди мають доступ лише модератори та адміністратори.\r\n"
+msgstr "Ласкаво просимо до Клубу адміністраторів!\n"
+"Сюди мають доступ лише модератори та адміністратори.\n"
 "Звичайним користувачам вхід заборонено."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36

@@ -29,8 +29,8 @@ class Installer extends \Johncms\Modules\Installer
         $now = time();
         $ua = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36';
 
-        $adminClubText = d__('guestbook', "Welcome to the Admin Club!\r\n"
-            . "Only Moderators and Administrators have access here.\r\n"
+        $adminClubText = d__('guestbook', "Welcome to the Admin Club!\n"
+            . "Only Moderators and Administrators have access here.\n"
             . 'Regular users are not allowed in.');
 
         $formattingText = d__('guestbook', 'The guestbook supports full text formatting in the visual editor:<br>' . "\n"
