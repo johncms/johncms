@@ -31,6 +31,8 @@ automatically; `CLAUDE.md` is a symlink to it for Claude Code.
 | `system-checks.md` | adding system diagnostics, selecting profiles and testing probes |
 | `review/` | self-review protocol and checklists, run on demand (see below) |
 | `scripts/verify.sh` | the deterministic gate: the lint, types and tests of the scripts on the host, then `composer check` (coding standard, phpstan, tests, Twig lint, `ide-twig.json`) in the container — the list CI runs |
+| `scripts/check-po.php` | checks of the translations: missing and empty strings, plural forms, placeholders, tags |
+| `skills/johncms-translation/` | translating and reviewing `.po` files: language profiles, quality rules, workflow |
 
 **`.claude/`** contains only thin wrappers that declare the reviewers and the
 `/review-self` command in Claude Code's format and then point at `.agents/`. No rule is
