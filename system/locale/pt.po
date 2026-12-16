@@ -102,7 +102,7 @@ msgstr "<b>%s</b> e <b>%s</b> reagiram à sua publicação no tópico %s"
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
-msgstr[0] "<b>%2$s</b> e mais %1$d pessoa reagiu à sua publicação no tópico %3$s"
+msgstr[0] "<b>%2$s</b> e mais %1$d pessoa reagiram à sua publicação no tópico %3$s"
 msgstr[1] "<b>%2$s</b> e mais %1$d pessoas reagiram à sua publicação no tópico %3$s"
 
 #: config/notifications.global.php:129
@@ -123,7 +123,7 @@ msgstr "<b>%s</b> e <b>%s</b> reagiram ao seu comentário: %s"
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
-msgstr[0] "<b>%2$s</b> e mais %1$d pessoa reagiu ao seu comentário: %3$s"
+msgstr[0] "<b>%2$s</b> e mais %1$d pessoa reagiram ao seu comentário: %3$s"
 msgstr[1] "<b>%2$s</b> e mais %1$d pessoas reagiram ao seu comentário: %3$s"
 
 #: config/notifications.global.php:146
@@ -144,7 +144,7 @@ msgstr "<b>%s</b> e <b>%s</b> reagiram ao seu recado no livro de visitas"
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
-msgstr[0] "<b>%2$s</b> e mais %1$d pessoa reagiu ao seu recado no livro de visitas"
+msgstr[0] "<b>%2$s</b> e mais %1$d pessoa reagiram ao seu recado no livro de visitas"
 msgstr[1] "<b>%2$s</b> e mais %1$d pessoas reagiram ao seu recado no livro de visitas"
 
 #: config/notifications.global.php:164
@@ -217,7 +217,7 @@ msgstr "Redirecionamento para um link externo de outro site"
 
 #: config/places.global.php:28
 msgid "Registered on the site"
-msgstr "Cadastrado no site"
+msgstr "Cadastrando-se no site"
 
 #: config/places.global.php:29
 msgid "List of users"
@@ -1296,7 +1296,7 @@ msgstr "Gestos"
 
 #: system/src/Smilies/SmileyCategories.php:22
 msgid "Holidays"
-msgstr "Feriados"
+msgstr "Datas comemorativas"
 
 #: system/src/Smilies/SmileyCategories.php:23
 msgid "Love"
@@ -1628,7 +1628,7 @@ msgstr "Excluir todos os comentários do autor"
 
 #: themes/default/templates/components/comments/discussion.twig:53
 msgid "Do not answer this comment"
-msgstr "Não responda a este comentário"
+msgstr "Não responder a este comentário"
 
 #: themes/default/templates/components/comments/discussion.twig:68
 msgid "Send"

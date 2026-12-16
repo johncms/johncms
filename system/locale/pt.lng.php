@@ -24,7 +24,7 @@
       '<b>%s</b> and <b>%s</b> reacted to your post in the topic %s' => '<b>%s</b> e <b>%s</b> reagiram à sua publicação no tópico %s',
       '<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s' => 
       array (
-        0 => '<b>%2$s</b> e mais %1$d pessoa reagiu à sua publicação no tópico %3$s',
+        0 => '<b>%2$s</b> e mais %1$d pessoa reagiram à sua publicação no tópico %3$s',
         1 => '<b>%2$s</b> e mais %1$d pessoas reagiram à sua publicação no tópico %3$s',
       ),
       'Reactions to your comments' => 'Reações aos seus comentários',
@@ -32,7 +32,7 @@
       '<b>%s</b> and <b>%s</b> reacted to your comment: %s' => '<b>%s</b> e <b>%s</b> reagiram ao seu comentário: %s',
       '<b>%2$s</b> and %1$d more reacted to your comment: %3$s' => 
       array (
-        0 => '<b>%2$s</b> e mais %1$d pessoa reagiu ao seu comentário: %3$s',
+        0 => '<b>%2$s</b> e mais %1$d pessoa reagiram ao seu comentário: %3$s',
         1 => '<b>%2$s</b> e mais %1$d pessoas reagiram ao seu comentário: %3$s',
       ),
       'Reactions to your messages in the guestbook' => 'Reações aos seus recados no livro de visitas',
@@ -40,7 +40,7 @@
       '<b>%s</b> and <b>%s</b> reacted to your message in the guestbook' => '<b>%s</b> e <b>%s</b> reagiram ao seu recado no livro de visitas',
       '<b>%2$s</b> and %1$d more reacted to your message in the guestbook' => 
       array (
-        0 => '<b>%2$s</b> e mais %1$d pessoa reagiu ao seu recado no livro de visitas',
+        0 => '<b>%2$s</b> e mais %1$d pessoa reagiram ao seu recado no livro de visitas',
         1 => '<b>%2$s</b> e mais %1$d pessoas reagiram ao seu recado no livro de visitas',
       ),
       'Karma' => 'Carma',
@@ -58,7 +58,7 @@
       'Reading the news' => 'Lendo as notícias',
       'Profile' => 'Perfil',
       'Redirect on external link to another site' => 'Redirecionamento para um link externo de outro site',
-      'Registered on the site' => 'Cadastrado no site',
+      'Registered on the site' => 'Cadastrando-se no site',
       'List of users' => 'Lista de usuários',
       'Who is online?' => 'Quem está online?',
       'Close' => 'Fechar',
@@ -321,7 +321,7 @@ O número é exibido para que o suporte ao método antigo não seja removido enq
       'Flowers' => 'Flores',
       'Food, Alcohol' => 'Comida, bebidas alcoólicas',
       'Gestures' => 'Gestos',
-      'Holidays' => 'Feriados',
+      'Holidays' => 'Datas comemorativas',
       'Love' => 'Amor',
       'Miscellaneous' => 'Diversos',
       'Music, Dancing' => 'Música, dança',
@@ -394,7 +394,7 @@ O número é exibido para que o suporte ao método antigo não seja removido enq
       'Quote' => 'Citar',
       'Delete' => 'Excluir',
       'All of the author' => 'Excluir todos os comentários do autor',
-      'Do not answer this comment' => 'Não responda a este comentário',
+      'Do not answer this comment' => 'Não responder a este comentário',
       'Send' => 'Enviar',
       'Confirm' => 'Confirmar',
       'Cancel' => 'Cancelar',
