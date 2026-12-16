@@ -324,6 +324,18 @@ msgstr "Anzeigen, wo sich ein Besucher auf der Website befindet und von wo er ge
 msgid "Browse the site as another user"
 msgstr "Die Website als anderer Benutzer nutzen"
 
+#: system/src/Auth/Authorization/CorePermissions.php:210
+msgid "Open the list and the cards of the accounts in the panel"
+msgstr "Die Benutzerliste und Benutzerprofile im Adminbereich öffnen"
+
+#: system/src/Auth/Authorization/CorePermissions.php:217
+msgid "Approve and remove the registrations waiting for a moderator"
+msgstr "Ausstehende Registrierungen freigeben und löschen"
+
+#: system/src/Auth/Authorization/CorePermissions.php:224
+msgid "Open the list of the bans of the whole site"
+msgstr "Die Sperrliste der gesamten Website öffnen"
+
 #: system/src/Auth/Authorization/CorePermissions.php:195
 msgid "Open an account awaiting confirmation"
 msgstr "Auf noch nicht freigeschaltete Konten zugreifen"
