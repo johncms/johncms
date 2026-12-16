@@ -15,47 +15,47 @@ msgstr ""
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
-msgstr ""
+msgstr "Todas as mensagens com mais de 1 semana foram excluídas"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:31
 msgid "All messages older than 1 day were deleted"
-msgstr ""
+msgstr "Todas as mensagens com mais de 1 dia foram excluídas"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
-msgstr ""
+msgstr "A limpeza completa foi concluída"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
 msgid "Delete message"
-msgstr ""
+msgstr "Excluir recado"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:39
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:50
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:54
 msgid "Wrong data"
-msgstr ""
+msgstr "Dados inválidos"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
-msgstr ""
+msgstr "O recado foi excluído"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:96
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:97
 msgid "Edit message"
-msgstr ""
+msgstr "Editar recado"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
-msgstr ""
+msgstr "O recado foi salvo"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
-msgstr ""
+msgstr "Clube da Administração"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
@@ -63,57 +63,59 @@ msgstr ""
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
 msgid "Guestbook"
-msgstr ""
+msgstr "Livro de visitas"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:58
 msgid "Guestbook is closed"
-msgstr ""
+msgstr "O livro de visitas está fechado"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:89
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "Seu recado foi enviado com sucesso"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:125
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "Chat da equipe do projeto. Converse aqui sobre assuntos relacionados ao trabalho."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:126
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "Chat público do projeto. Trate todos com respeito e evite enviar mensagens em excesso."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "recados no livro de visitas hoje"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
-msgstr ""
+msgstr "Chat da Administração"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "Ler o livro de visitas"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "Deixar um recado no livro de visitas"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "Editar e excluir os recados de outras pessoas"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "Esvaziar o livro de visitas"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "Acessar o Clube da Administração"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "Boas-vindas ao Clube da Administração!\n"
+"Somente moderadores e administradores têm acesso aqui.\n"
+"Usuários comuns não podem entrar."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,54 +126,61 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "O livro de visitas permite formatar o texto no editor visual:<br>\n"
+"<span style=\"font-weight: bold\">negrito</span><br>\n"
+"<span style=\"font-style:italic\">itálico</span><br>\n"
+"<span style=\"text-decoration:underline\">sublinhado</span><br>\n"
+"<span style=\"color:red\">vermelho</span><br>\n"
+"<span style=\"color:green\">verde</span><br>\n"
+"<span style=\"color:blue\">azul</span><br>\n"
+"Inserir links: <a href=\"https://johncms.com\">https://johncms.com</a>, imagens, tabelas, vídeos e muito mais"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "Boas-vindas ao livro de visitas!"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "Uma resposta de exemplo da Administração"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
-msgstr ""
+msgstr "Visitante"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
-msgstr ""
+msgstr "Editado:"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
-msgstr ""
+msgstr "Editado"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:52
 msgid "Reply"
-msgstr ""
+msgstr "Responder"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:70
 msgid "Edit"
-msgstr ""
+msgstr "Editar"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "Excluir este recado?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
 msgid "Delete"
-msgstr ""
+msgstr "Excluir"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr ""
+msgstr "O livro de visitas está vazio.<br><strong>Seja o primeiro! :)</strong>"
 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d recado"
+msgstr[1] "%d recados"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -179,51 +188,51 @@ msgstr[1] ""
 #: modules/johncms/guestbook/templates/public/index.twig:64
 #: modules/johncms/guestbook/templates/public/index.twig:66
 msgid "Message"
-msgstr ""
+msgstr "Recado"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:36
 msgid "Back"
-msgstr ""
+msgstr "Voltar"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:40
 msgid "Save"
-msgstr ""
+msgstr "Salvar"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "Não responder a este recado"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #: modules/johncms/guestbook/templates/public/index.twig:74
 msgid "Write"
-msgstr ""
+msgstr "Escrever"
 
 #: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"
-msgstr ""
+msgstr "Somente para usuários cadastrados"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
-msgstr ""
+msgstr "Limpar o livro de visitas"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 #: modules/johncms/guestbook/templates/public/index.twig:89
 msgid "Clear"
-msgstr ""
+msgstr "Limpar"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
-msgstr ""
+msgstr "Há mais de 1 semana"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 day"
-msgstr ""
+msgstr "Há mais de 1 dia"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
-msgstr ""
+msgstr "Limpar tudo"
 
