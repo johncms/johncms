@@ -17,11 +17,11 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:46
 msgid "For administration"
-msgstr ""
+msgstr "Per l’amministrazione"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:44
 msgid "Access forbidden"
-msgstr ""
+msgstr "Accesso vietato"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:52
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:31
@@ -34,7 +34,7 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:53
 #: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
-msgstr ""
+msgstr "Informazioni e FAQ"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:53
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
@@ -44,25 +44,25 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:54
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:64
 msgid "Smiles"
-msgstr ""
+msgstr "Emoticon"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:29
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:51
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:60
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
-msgstr ""
+msgstr "Avatar"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:38
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:41
 msgid "Wrong data"
-msgstr ""
+msgstr "Dati non validi"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:40
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:43
 msgid "The directory does not exist"
-msgstr ""
+msgstr "La directory non esiste"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:42
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
@@ -72,21 +72,21 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:44
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:45
 msgid "Back"
-msgstr ""
+msgstr "Indietro"
 
 #: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:27
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:52
 msgid "Forum rules"
-msgstr ""
+msgstr "Regolamento del forum"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:53
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
-msgstr ""
+msgstr "Cosa è consentito e cosa non è consentito pubblicare nel forum"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:61
 msgid "Ready-made pictures for the photo of your profile"
-msgstr ""
+msgstr "Immagini pronte da usare come foto del profilo"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:62
 #: modules/johncms/help/templates/public/avatar-list.twig:17
@@ -94,16 +94,16 @@ msgstr ""
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s avatar"
+msgstr[1] "%s avatar"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:68
 msgid "Smilies"
-msgstr ""
+msgstr "Emoticon"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:69
 msgid "Smilies for messages and your own set of favourites"
-msgstr ""
+msgstr "Emoticon per i messaggi e raccolta dei preferiti"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:70
 #: modules/johncms/help/templates/public/catalog.twig:22
@@ -111,195 +111,195 @@ msgstr ""
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s emoticon"
+msgstr[1] "%s emoticon"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:40
 msgid "Access denied"
-msgstr ""
+msgstr "Accesso negato"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:43
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
 msgid "You are not logged in"
-msgstr ""
+msgstr "Non hai effettuato l’accesso"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
 #: modules/johncms/help/templates/public/catalog.twig:38
 #: modules/johncms/help/templates/public/smilies-list.twig:39
 msgid "My smilies"
-msgstr ""
+msgstr "Le mie emoticon"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:53
 msgid "File does not exist"
-msgstr ""
+msgstr "Il file non esiste"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
 #: modules/johncms/help/templates/public/avatar-list.twig:35
 #: modules/johncms/help/templates/public/avatar-list.twig:36
 msgid "Set to Profile"
-msgstr ""
+msgstr "Imposta nel profilo"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
 msgid "Avatar has been successfully applied"
-msgstr ""
+msgstr "Avatar impostato correttamente"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
 msgid "Continue"
-msgstr ""
+msgstr "Continua"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:87
 msgid "An error occurred"
-msgstr ""
+msgstr "Si è verificato un errore"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
 msgid "Are you sure you want to set yourself this avatar?"
-msgstr ""
+msgstr "Vuoi davvero impostare questo avatar?"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
 msgid "Save"
-msgstr ""
+msgstr "Salva"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:26
 #: modules/johncms/help/templates/public/catalog.twig:54
 #: modules/johncms/help/templates/public/smilies-list.twig:29
 msgid "The list is empty"
-msgstr ""
+msgstr "L’elenco è vuoto"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:29
 msgid "Choose an avatar to put it on your profile"
-msgstr ""
+msgstr "Scegli un avatar da usare nel tuo profilo"
 
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s raccolta"
+msgstr[1] "%s raccolte"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
-msgstr ""
+msgstr "Totale:"
 
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
-msgstr ""
+msgstr "Annulla"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"
-msgstr ""
+msgstr "VIETATO"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:19
 msgid "Advertising messages"
-msgstr ""
+msgstr "Messaggi pubblicitari"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:20
 msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr ""
+msgstr "Messaggi che incitano direttamente all’odio razziale, nazionale o religioso"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:21
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr ""
+msgstr "Messaggi offensivi, osceni, volgari, diffamatori, d’odio, minacciosi o a sfondo sessuale, e qualsiasi altro contenuto che violi la legge"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:22
 msgid "The messages obviously offending someone, espcially forum users"
-msgstr ""
+msgstr "Messaggi che offendono palesemente qualcuno, in particolare gli utenti del forum"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:23
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr ""
+msgstr "Alterare intenzionalmente i nickname di altri utenti per dare al messaggio un tono offensivo"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:24
 msgid "Publishing deleted by moderator messages repeatedly"
-msgstr ""
+msgstr "Ripubblicare ripetutamente messaggi eliminati da un moderatore"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:25
 msgid "Post messages not related to the topic"
-msgstr ""
+msgstr "Pubblicare messaggi non pertinenti all’argomento"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:26
 msgid "Continuing topics that have been closed by moderator"
-msgstr ""
+msgstr "Continuare discussioni chiuse da un moderatore"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:32
 msgid "ABSOLUTELY FORBIDDEN"
-msgstr ""
+msgstr "ASSOLUTAMENTE VIETATO"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:34
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr ""
+msgstr "Esprimere nelle discussioni pubbliche il proprio dissenso per il comportamento di altri utenti o discutere l’operato dei moderatori. Usa i messaggi privati."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:35
 msgid "Register the nicknames having offensive tone for other users"
-msgstr ""
+msgstr "Registrare nickname offensivi per gli altri utenti"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:41
 msgid "UNACCEPTABLE"
-msgstr ""
+msgstr "INACCETTABILE"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr ""
+msgstr "Citare per intero i messaggi dell’utente precedente o citare messaggi che contengono già altre citazioni"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"
-msgstr ""
+msgstr "Pubblicare messaggi che contengono solo link esterni"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:45
 msgid "Post messages written in translite"
-msgstr ""
+msgstr "Pubblicare messaggi scritti in traslitterazione"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr ""
+msgstr "Pubblicare messaggi senza contenuto: composti solo da emoticon o del tipo «Ok», «Cosa?», «Chi c’è?» e simili."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr ""
+msgstr "I messaggi pubblicati nonostante gli avvisi qui sopra verranno modificati o eliminati."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:74
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr ""
+msgstr "Questa regola vale per tutti, utenti e moderatori. Le violazioni ripetute possono comportare un blocco o persino la perdita dell’account."
 
 #: modules/johncms/help/templates/public/index.twig:11
 msgid "The rules of the site and the pictures for your profile and messages"
-msgstr ""
+msgstr "Regolamento del sito e immagini per il profilo e i messaggi"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:14
 msgid "The smilies you keep at hand in the editor"
-msgstr ""
+msgstr "Le emoticon che tieni a portata di mano nell’editor"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:22
 msgid "Your set is empty"
-msgstr ""
+msgstr "La tua raccolta è vuota"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:23
 msgid "Pick smilies in the catalogue to keep them here"
-msgstr ""
+msgstr "Scegli le emoticon dal catalogo per aggiungerle qui"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:27
 #: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
-msgstr ""
+msgstr "Aggiungi emoticon"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:34
 msgid "Tick the smilies to take them out of your set"
-msgstr ""
+msgstr "Seleziona le emoticon da rimuovere dalla raccolta"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:60
 msgid "Remove from my smilies"
-msgstr ""
+msgstr "Rimuovi dalle mie emoticon"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:37
 msgid "Tick the smilies to add them to your set"
-msgstr ""
+msgstr "Seleziona le emoticon da aggiungere alla raccolta"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:57
 msgid "In your set"
-msgstr ""
+msgstr "Nella tua raccolta"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:66
 msgid "Add to my smilies"
-msgstr ""
+msgstr "Aggiungi alle mie emoticon"
 

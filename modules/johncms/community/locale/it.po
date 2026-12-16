@@ -20,17 +20,17 @@ msgstr ""
 #: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:28
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:28
 msgid "Community"
-msgstr ""
+msgstr "Community"
 
 #: modules/johncms/community/src/Application/Controllers/AdministrationController.php:32
 #: modules/johncms/community/templates/public/index.twig:15
 msgid "Administration"
-msgstr ""
+msgstr "Amministrazione"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:32
 #: modules/johncms/community/templates/public/index.twig:19
 msgid "Birthdays"
-msgstr ""
+msgstr "Compleanni"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityIndexController.php:23
 #: modules/johncms/community/src/Application/Menu/CommunityMenuItemProvider.php:25
@@ -38,111 +38,111 @@ msgstr ""
 #: modules/johncms/community/templates/public/index.twig:14
 #: modules/johncms/community/templates/public/index.twig:24
 msgid "Users"
-msgstr ""
+msgstr "Utenti"
 
 #: modules/johncms/community/src/Application/Controllers/CommunitySearchController.php:33
 #: modules/johncms/community/templates/public/components/back-links.twig:3
 #: modules/johncms/community/templates/public/index.twig:7
 msgid "User Search"
-msgstr ""
+msgstr "Ricerca utenti"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:32
 msgid "List of users"
-msgstr ""
+msgstr "Elenco degli utenti"
 
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
 msgid "Open the lists of the community"
-msgstr ""
+msgstr "Apri gli elenchi della community"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 #: modules/johncms/community/templates/public/components/search-form.twig:3
 #: modules/johncms/community/templates/public/components/search-form.twig:6
 msgid "Nickname"
-msgstr ""
+msgstr "Nickname"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 msgid "Invalid length"
-msgstr ""
+msgstr "Lunghezza non valida"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:22
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:27
 msgid "Guestbook"
-msgstr ""
+msgstr "Guestbook"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:32
 msgid "Comments"
-msgstr ""
+msgstr "Commenti"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:41
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:54
 msgid "Most active in Guestbook"
-msgstr ""
+msgstr "Più attivi nel guestbook"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
 msgid "Most commentators"
-msgstr ""
+msgstr "Più commenti"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
 msgid "Best Karma"
-msgstr ""
+msgstr "Karma più alta"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:72
 msgid "Most active in Forum"
-msgstr ""
+msgstr "Più attivi nel forum"
 
 #: modules/johncms/community/templates/public/components/back-links.twig:2
 #: modules/johncms/community/templates/public/search.twig:28
 #: modules/johncms/community/templates/public/top.twig:24
 msgid "Back"
-msgstr ""
+msgstr "Indietro"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:8
 msgid "Search"
-msgstr ""
+msgstr "Cerca"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:11
 msgid "The search is performed by Nickname and are case-insensitive."
-msgstr ""
+msgstr "La ricerca viene eseguita per nickname e non distingue tra maiuscole e minuscole."
 
 #: modules/johncms/community/templates/public/components/user-list.twig:8
 msgid "Total"
-msgstr ""
+msgstr "Totale"
 
 #: modules/johncms/community/templates/public/components/user-list.twig:12
 msgid "List is empty"
-msgstr ""
+msgstr "L’elenco è vuoto"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:4
 #: modules/johncms/community/templates/public/components/user-row.twig:11
 msgid "post"
 msgid_plural "posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "post"
+msgstr[1] "post"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:6
 msgid "comment"
 msgid_plural "comments"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "commento"
+msgstr[1] "commenti"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:9
 msgid "point"
 msgid_plural "points"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "punto"
+msgstr[1] "punti"
 
 #: modules/johncms/community/templates/public/index.twig:16
 #: modules/johncms/community/templates/public/top.twig:14
 msgid "Top Activity"
-msgstr ""
+msgstr "Attività più alta"
 
 #: modules/johncms/community/templates/public/search.twig:25
 msgid "No users found"
-msgstr ""
+msgstr "Nessun utente trovato"
 
