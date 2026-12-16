@@ -20,6 +20,17 @@ The conventions of each target locale are:
 | `pt` | Brazilian Portuguese (`pt-BR`); use `você` consistently. |
 | `nl` | Dutch; use standard Netherlands Dutch and `je`. |
 | `pl` | Polish; use standard contemporary Polish and informal second-person address where the UI addresses the user directly. |
+| `uk` | Ukrainian; use `ви` in lower case. |
+| `ro` | Romanian; use the polite plural and write the diacritics. |
+| `tr` | Turkish; use `siz`. |
+| `id` | Indonesian; use `Anda`. |
+| `vi` | Vietnamese; use `bạn`. |
+| `zh` | Traditional Chinese (`zh-TW`); use `您` and the vocabulary of Taiwan. |
+| `lt` | Lithuanian; use `jūs`. |
+| `ar` | Modern Standard Arabic; prefer neutral wording over gendered address. |
+| `fa` | Persian; use `شما`. |
+| `et` | Estonian; use `sina`. |
+| `sr` | Serbian in Latin script, ekavian; use `vi`. |
 
 A profile does not mean the language is installed: `es` and `nl` have no files in the repository yet. When `system/locale/<locale>.ini` does not exist, do not create the files yourself: say so and point to "Languages of the CMS" in the localization guide.
 
@@ -29,36 +40,38 @@ Do not translate into English. If a requested locale is not listed, ask which re
 
 - Treat the English `msgid` as the primary source of meaning; the project has no `en.po`.
 - The files carry no `msgctxt`, so a short string (`Close`, `Read`, `Time`) is ambiguous on its own. Open the code its `#:` reference points to before translating it, and all of the references when there are several.
+- Decide what a short string is before translating it: a button or action, a heading, a status, a reason in a log; a noun or a verb; a duration or a time of day. Compare the result with the Russian translation: when the two differ in meaning, check the code again.
+- Read and translate complete PO entries, not physical lines. A `msgid` may continue across several quoted lines; join all of them before translating, include every sentence, and preserve intentional `\n` paragraph breaks in `msgstr`. Never treat the first physical segment as the whole message.
 - Use Russian translations as additional context for ambiguous wording and technical terms; do not let them override clear English meaning.
 - Treat existing target-language translations as a draft: correct inaccurate, awkward, or contextually wrong text, while preserving correct, natural wording.
 - Write natural, professional product-interface language for JohnCMS: a CMS with forums, user profiles, an administration panel, and web development features.
-- Keep terminology consistent across the project. Check existing translations in the target locale before introducing a term.
+- Keep terminology consistent across the project. Read `references/<locale>.md` next to this file before translating, when it exists, and check existing translations in the target locale before introducing a term. Add a recurring term to the glossary once it is settled, with its context when the translation depends on it. Its "Corrections" win over the existing translations; its "Proposed terms" are a starting point, not a rule.
 - Correct grammar, spelling, meaning, and literal calques. Do not rewrite correct translations solely for personal stylistic preference.
-- Check every plural form against the meaning and context of the string and the locale's PO `Plural-Forms` header. Preserve the existing plural structure and fill each `msgstr[n]` appropriately; never assume German or English plural rules apply to another locale.
+- Check every plural form against the meaning and context of the string and the locale's PO `Plural-Forms` header. Preserve the existing plural structure and fill each `msgstr[n]` appropriately; never assume German or English plural rules apply to another locale. A form that covers more than one number must keep `%d`: the first Russian form also serves 21 and 31, the first French one 0 and 1.
 - Translate independently. Do not use Google Translate, DeepL, or other third-party machine translation services.
 
 ## Preserve the PO file
 
 - Do not change English `msgid` values, contexts, comments, technical identifiers, or entry order.
-- Do not delete entries or change PO structure. Add missing entries only when explicitly requested, but always compare the `.po` with its `.pot` and report the strings it lacks: they stay in English on the site.
+- Do not delete entries or change PO structure. Always compare the `.po` with its `.pot`: the strings it lacks stay in English on the site. When asked to translate a whole file or locale, add them: copy each entry from the `.pot` with its comments, next to the same neighbours, and translate it. Otherwise only report them.
 - Do not remove or alter HTML tags, placeholders (`%s`, `%d`, `%1$s`, `%min%`, and similar), or technical syntax. The one exception is word order: when the sentence needs the `sprintf` values in another order, number all of them by their position in the `msgid`. `%s of %d` becomes `%2$d … %1$s`; never swap plain placeholders and never mix plain and numbered ones.
 - Preserve the exact spelling of commands, parameter names, paths, APIs, and code examples.
-- Change only the `msgstr` values being translated. Do not reformat, rewrap, or reorder the file.
+- In existing entries change only the `msgstr` values being translated. Do not reformat, rewrap, or reorder the file.
 - Handle every `msgstr[n]` separately and preserve its correspondence with the `Plural-Forms` header.
 
 ## Workflow
 
-- Work through entries in sequential batches and account for every entry in scope.
+- Work through complete PO entries in sequential batches and account for every entry in scope; never split an entry across batches.
 - After each batch, compare translations with the English source and Russian context; check terminology, grammar, placeholders, markup, and plural forms.
 - Use scripts only to process files and check deterministic invariants. Formulate translations yourself.
-- Check the result with the script below. It takes locales or `.po` files and exits with an error on missing or empty strings, a wrong number of plural forms, and placeholders or tags that differ from the source. Fix the errors in the scope of the task and report the rest.
+- Check the result with the script below. It takes locales or `.po` files and exits with an error on missing or empty strings, a wrong number of plural forms, and placeholders, tags or line breaks that differ from the source. Fix the errors in the scope of the task and report the rest.
 
   ```bash
   docker exec $(docker ps -q -f name=johncms.php-fpm) php .agents/scripts/check-po.php modules/johncms/forum/locale/de.po --terms
   ```
 
 - `--terms` lists the strings translated differently across the modules. Read it as a list of questions: unify the accidental differences in the files in scope, keep those the context explains (`Message` is a post in the forum and a letter in the mail), and report those in other files.
-- Review `git diff` of the `.po`: only `msgstr` lines may change.
+- Review `git diff` of the `.po`: only `msgstr` lines may change, apart from the missing entries you added.
 - After editing a `.po`, follow `.agents/localization.md` to regenerate the corresponding `.lng.php` in the php-fpm container. Never edit generated `.lng.php` files by hand.
 - Do not run Crowdin commands unless explicitly asked.
 - Run `sh .agents/scripts/verify.sh` before reporting a completed implementation task, as required by the repository instructions.

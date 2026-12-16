@@ -1,0 +1,72 @@
+# Traditional Chinese glossary
+
+Terms of the `zh` locale. Nouns stand in the singular unless the term is plural, verbs in the dictionary form. Use the characters and the vocabulary of Taiwan, and full-width punctuation.
+
+A translation may depart from the tables when the context requires it.
+
+## Settled terms
+
+Already in the translations of the project.
+
+| English | Translation | Context |
+| --- | --- | --- |
+| account | 帳號 | |
+| admin panel | 管理面板 | |
+| article | 文章 | the library |
+| ban (noun) | 封鎖 | the record, its reason or its term |
+| ban (verb) | 封鎖 | |
+| clear | 清除 | empty a list, a cache or a form |
+| comment | 評論 | |
+| consent | 同意 | |
+| delete | 刪除 | for good |
+| remove | 移除 | take out of a list or off the site |
+| download (verb) | 下載 | |
+| Downloads | 下載 | the section of the site |
+| field | 欄位 | |
+| file | 檔案 | |
+| folder | 資料夾 | |
+| guest | 訪客 | |
+| guestbook | 留言板 | |
+| ignore list | 忽略列表 | |
+| karma | 聲望 | |
+| keywords | 關鍵字 | |
+| library | 圖書館 | |
+| message | 訊息 | private messages, the guestbook |
+| nickname | 暱稱 | |
+| permission | 權限 | |
+| poll | 投票 | the forum |
+| registration | 註冊 | |
+| search | 搜尋 | |
+| section | 版區 | |
+| settings | 設定 | |
+| sign out | 登出 | |
+| smilies | 表情符號 | |
+| topic | 主題 | the forum |
+| upload | 上傳 | |
+| user | 使用者 | |
+| username | 使用者名稱 | |
+| vote (verb) | 投票 | |
+
+## Corrections
+
+Use these instead of what a file may still say.
+
+| English | Translation | Not |
+| --- | --- | --- |
+| `Login` (a title or a button) | 登入 | `帳號`, which is an account |
+| collection | 合集 | `收藏`, which is a list of favorites |
+| `Registered on the site` (what a visitor is doing now) | 正在網站註冊 | `已在網站註冊` |
+
+## Proposed terms
+
+The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use, then move them to the settled ones.
+
+| English | Translation | Context |
+| --- | --- | --- |
+| post (noun) | 文章 | the forum, where the source also says `message` |
+| reaction | 表情回應 | |
+| role | 角色 | |
+| sign in | 登入 | |
+| staff | 管理團隊 | |
+| theme | 佈景主題 | the look of the site |
+| time | 耗時 | how long something took, not a time of day |

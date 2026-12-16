@@ -6,7 +6,8 @@
  *     php .agents/scripts/check-po.php <locale|file.po>... [--terms]
  *
  * Errors (exit code 1): a .po missing next to its .pot, a string of the .pot the .po lacks, an
- * empty translation, a wrong number of plural forms, placeholders or tags that differ from the source.
+ * empty translation, a wrong number of plural forms, placeholders, tags or line breaks that differ
+ * from the source.
  * Notices: fuzzy entries, strings the .pot no longer has and, with --terms, the same msgid
  * translated differently in several files. A different translation may be right in its context.
  */
@@ -113,6 +114,10 @@ function checkTranslation(Translation $entry, int $pluralForms): array
         }
         if (! in_array(tags($form), array_map(tags(...), $sources), true)) {
             $problems[] = "$name has other tags than the source";
+        }
+        // A text cut after its first line has fewer line breaks than the source.
+        if (! in_array(substr_count($form, "\n"), array_map(static fn(string $source): int => substr_count($source, "\n"), $sources), true)) {
+            $problems[] = "$name has another number of line breaks than the source, the text may be cut";
         }
     }
 
