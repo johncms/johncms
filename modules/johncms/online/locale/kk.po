@@ -52,12 +52,12 @@ msgstr "Белсенді IP"
 #: modules/johncms/online/templates/public/ip.twig:28
 #: modules/johncms/online/templates/public/layout.twig:31
 msgid "IP details"
-msgstr ""
+msgstr "IP мәліметтері"
 
 #: modules/johncms/online/src/Application/FiltersBuilder.php:20
 #: modules/johncms/online/templates/homepage/users.twig:8
 msgid "Users"
-msgstr "Қолданушылар"
+msgstr "Пайдаланушылар"
 
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:29
 msgid "Access denied"
@@ -69,61 +69,61 @@ msgstr "Қонақ"
 
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Full list"
-msgstr ""
+msgstr "Толық тізім"
 
 #: modules/johncms/online/templates/homepage/users.twig:22
 msgid "No members online"
-msgstr ""
+msgstr "Қазір желіде пайдаланушылар жоқ"
 
 #: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
-msgstr ""
+msgstr "Қазір сайтты қарап отырған пайдаланушылар осында көрсетіледі."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:15
 msgid "Copy IP"
-msgstr ""
+msgstr "IP мекенжайын көшіру"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:70
 msgid "Whois lookup is unavailable. Try again later."
-msgstr ""
+msgstr "Whois сұрауы қолжетімсіз. Кейінірек қайталап көріңіз."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:82
 msgid "User-Agents for this IP in the last 5 minutes"
-msgstr ""
+msgstr "Соңғы 5 минуттағы осы IP мекенжайының User-Agent мәндері"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:96
 msgid "No User-Agents recorded in the last 5 minutes."
-msgstr ""
+msgstr "Соңғы 5 минутта User-Agent мәндері тіркелмеген."
 
 #: modules/johncms/online/templates/public/components/user-row.twig:3
 msgid "Last visit"
-msgstr ""
+msgstr "Соңғы кіру"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
-msgstr ""
+msgstr "Бет өзгерістері"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"
-msgstr ""
+msgstr "Соңғы белсенділігі: %s секунд бұрын"
 
 #: modules/johncms/online/templates/public/ip.twig:10
 msgid "Page requests and distinct User-Agents over the last 5 minutes."
-msgstr ""
+msgstr "Соңғы 5 минуттағы бет сұраулары мен бірегей User-Agent мәндері."
 
 #: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s сұрау / 5 мин"
+msgstr[1] "%s сұрау / 5 мин"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
-msgstr ""
+msgstr "5 минуттағы әртүрлі сұрау UA саны: %s"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "%s UA / 5 min"
-msgstr ""
+msgstr "%s UA / 5 мин"
 
 #: modules/johncms/online/templates/public/ip.twig:36
 #: modules/johncms/online/templates/public/users.twig:28
@@ -136,21 +136,21 @@ msgstr "Барлығы"
 
 #: modules/johncms/online/templates/public/layout.twig:46
 msgid "Could not load IP details."
-msgstr ""
+msgstr "IP мәліметтерін жүктеу мүмкін болмады."
 
 #: modules/johncms/online/templates/public/layout.twig:47
 msgid "Open IP details page"
-msgstr ""
+msgstr "IP мәліметтері бетін ашу"
 
 #: modules/johncms/online/templates/public/users.twig:11
 msgid "Users who visited in the last two days and are no longer online."
-msgstr ""
+msgstr "Соңғы екі күнде кірген, бірақ қазір желіде жоқ пайдаланушылар."
 
 #: modules/johncms/online/templates/public/users.twig:13
 msgid "Guest sessions active in the last 5 minutes."
-msgstr ""
+msgstr "Соңғы 5 минутта белсенді болған қонақ сеанстары."
 
 #: modules/johncms/online/templates/public/users.twig:15
 msgid "Registered users active in the last 5 minutes."
-msgstr ""
+msgstr "Соңғы 5 минутта белсенді болған тіркелген пайдаланушылар."
 

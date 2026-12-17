@@ -11,7 +11,6 @@ Already in the translations of the project.
 | English | Translation | Context |
 | --- | --- | --- |
 | article | мақала | the library |
-| ban (verb) | тыйым салу | |
 | clear | тазалау | empty a list, a cache or a form |
 | comment | пікір | |
 | delete | жою | for good |
@@ -41,6 +40,8 @@ The rows for `donate`, `folder`, `user` and `username` are the likeliest choice,
 
 | English | Translation | Not |
 | --- | --- | --- |
+| ban | бұғаттау | `тыйым салу`, which is to forbid, and `бан`; noun and verb alike |
+| counter | санауыш | `санағыш`, `есептегіш` |
 | download (verb) | жүктеп алу | `жүктеу`, which is an upload |
 | donate | жобаны қолдау | `қайырымдылық жасау`, which is charity |
 | folder | қалта | `қапшық`, which is a bag, and `бума` |
@@ -58,8 +59,8 @@ The project does not use these yet, or uses them rarely. They have not been revi
 | --- | --- | --- |
 | account | тіркелгі | |
 | admin panel | басқару панелі | |
-| ban (noun) | тыйым | the record, its reason or its term |
 | collection | жинақ | |
+| click (noun) | өту | the hits of an ad link, not `қаралым`, which is a view |
 | community | қауымдастық | |
 | consent | келісім | |
 | documentation | құжаттама | |

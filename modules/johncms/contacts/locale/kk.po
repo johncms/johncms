@@ -15,7 +15,7 @@ msgstr ""
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:35
 msgid "Record deleted"
-msgstr ""
+msgstr "Жазба жойылды"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:39
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:9
@@ -30,14 +30,14 @@ msgstr "Хабарламаны жою"
 #: modules/johncms/contacts/src/Application/Menu/ContactsMenuItemProvider.php:15
 #: modules/johncms/contacts/templates/admin/settings.twig:66
 msgid "Contacts"
-msgstr "Менің контактілерім"
+msgstr "Байланыс"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:51
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:41
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:42
 #: modules/johncms/contacts/templates/admin/settings.twig:21
 msgid "Contact messages"
-msgstr ""
+msgstr "Байланыс хабарламалары"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:75
 msgid "All"
@@ -45,58 +45,62 @@ msgstr "Барлығы"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:82
 msgid "New"
-msgstr ""
+msgstr "Жаңа"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:89
 msgid "Processed"
-msgstr ""
+msgstr "Өңделген"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:36
 msgid "The message is marked as processed"
-msgstr ""
+msgstr "Хабарлама өңделді деп белгіленді"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:40
 #, php-format
 msgid "Message from %s"
-msgstr ""
+msgstr "%s жіберген хабарлама"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:45
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "ҚАТЕ: `system.local.php` файлына жазу мүмкін емес"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:50
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "Өзгерістер сәтті сақталды"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:150
 #: modules/johncms/contacts/templates/public/index.twig:66
 msgid "Address"
-msgstr ""
+msgstr "Мекенжай"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:151
 #: modules/johncms/contacts/templates/public/index.twig:72
 msgid "Working hours"
-msgstr ""
+msgstr "Жұмыс уақыты"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:152
 msgid "Text above the contact information"
-msgstr ""
+msgstr "Байланыс ақпаратының үстіндегі мәтін"
 
 #: modules/johncms/contacts/src/Application/Controllers/ContactsController.php:64
 msgid "You must accept the consent to continue"
-msgstr ""
+msgstr "Жалғастыру үшін келісіміңізді беруіңіз керек"
 
 #: modules/johncms/contacts/src/Application/Controllers/ContactsController.php:98
 msgid "Your message has been sent. We will reply as soon as possible."
-msgstr ""
+msgstr "Хабарламаңыз жіберілді. Мүмкіндігінше тезірек жауап береміз."
+
+#: modules/johncms/contacts/src/Application/Services/ContactsPermissions.php:28
+msgid "Change the contacts and read the messages of visitors"
+msgstr "Байланыс ақпаратын өзгерту және келушілердің хабарламаларын оқу"
 
 #: modules/johncms/contacts/src/Application/UseCases/SubmitContactMessageUseCase.php:71
 msgid "New message from the contact form"
-msgstr ""
+msgstr "Кері байланыс пішінінен жаңа хабарлама"
 
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:16
 msgid "Are you sure you want to delete this message?"
-msgstr ""
+msgstr "Бұл хабарламаны жойғыңыз келе ме?"
 
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:22
 msgid "Cancel"
@@ -113,32 +117,32 @@ msgstr "Жою"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:44
 #: modules/johncms/contacts/templates/admin/message.twig:74
 msgid "Contact message"
-msgstr ""
+msgstr "Байланыс хабарламасы"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:21
 #: modules/johncms/contacts/templates/admin/message.twig:37
 #: modules/johncms/contacts/templates/admin/results.twig:41
 msgid "Processed message"
-msgstr ""
+msgstr "Өңделген хабарлама"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:23
 #: modules/johncms/contacts/templates/admin/message.twig:39
 #: modules/johncms/contacts/templates/admin/results.twig:39
 msgid "New message"
-msgstr ""
+msgstr "Жаңа хабарлама"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:31
 #: modules/johncms/contacts/templates/admin/message.twig:51
 #: modules/johncms/contacts/templates/admin/results.twig:23
 #: modules/johncms/contacts/templates/public/index.twig:132
 msgid "Message"
-msgstr ""
+msgstr "Хабарлама"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:36
 #: modules/johncms/contacts/templates/admin/message.twig:61
 #: modules/johncms/contacts/templates/admin/results.twig:22
 msgid "Sender"
-msgstr ""
+msgstr "Жіберуші"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:38
 #: modules/johncms/contacts/templates/admin/message.twig:65
@@ -149,7 +153,7 @@ msgstr "Аты"
 #: modules/johncms/contacts/templates/admin/message.twig:66
 #: modules/johncms/contacts/templates/public/index.twig:54
 msgid "E-mail"
-msgstr ""
+msgstr "Электрондық пошта"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:46
 #: modules/johncms/contacts/templates/admin/message.twig:78
@@ -165,17 +169,17 @@ msgstr "Алынған"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:48
 #: modules/johncms/contacts/templates/admin/message.twig:80
 msgid "Processed on"
-msgstr ""
+msgstr "Өңделген күні"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:49
 #: modules/johncms/contacts/templates/admin/message.twig:81
 msgid "IP address"
-msgstr "IP мекен-жай"
+msgstr "IP мекенжайы"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:50
 #: modules/johncms/contacts/templates/admin/message.twig:82
 msgid "Browser"
-msgstr ""
+msgstr "Браузер"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:61
 #: modules/johncms/contacts/templates/admin/message.twig:21
@@ -185,11 +189,11 @@ msgstr "Жауап беру"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:68
 #: modules/johncms/contacts/templates/admin/message.twig:28
 msgid "Mark as processed"
-msgstr ""
+msgstr "Өңделді деп белгілеу"
 
 #: modules/johncms/contacts/templates/admin/message.twig:92
 msgid "Back to messages"
-msgstr ""
+msgstr "Хабарламаларға оралу"
 
 #: modules/johncms/contacts/templates/admin/results.twig:13
 msgid "The list is empty"
@@ -205,69 +209,69 @@ msgstr "Іс-әрекеттер"
 
 #: modules/johncms/contacts/templates/admin/results.twig:46
 msgid "View"
-msgstr "Қараулар"
+msgstr "Қарау"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:37
 msgid "Page texts"
-msgstr ""
+msgstr "Бет мәтіндері"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:70
 msgid "Public e-mail"
-msgstr ""
+msgstr "Жария e-mail"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:75
 #: modules/johncms/contacts/templates/public/index.twig:60
 msgid "Phone"
-msgstr ""
+msgstr "Телефон"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:85
 msgid "Feedback form"
-msgstr ""
+msgstr "Кері байланыс формасы"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:92
 msgid "Enable feedback form"
-msgstr ""
+msgstr "Кері байланыс формасын қосу"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:94
 msgid "E-mail for notifications"
-msgstr ""
+msgstr "Хабарландыруларға арналған e-mail"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:97
 msgid "Leave empty to use the site e-mail from the system settings."
-msgstr ""
+msgstr "Жүйе баптауларындағы сайт e-mail мекенжайын пайдалану үшін бос қалдырыңыз."
 
 #: modules/johncms/contacts/templates/admin/settings.twig:104
 #: modules/johncms/contacts/templates/admin/settings.twig:107
 msgid "Social networks and messengers"
-msgstr ""
+msgstr "Әлеуметтік желілер мен мессенджерлер"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:109
 msgid "One link per line in the format: Title|https://example.com"
-msgstr ""
+msgstr "Әр жолға бір сілтеме мына пішімде енгізіледі: Атауы|https://example.com"
 
 #: modules/johncms/contacts/templates/public/index.twig:40
 msgid "No contacts yet"
-msgstr ""
+msgstr "Әзірге байланыс ақпараты жоқ"
 
 #: modules/johncms/contacts/templates/public/index.twig:41
 msgid "The ways to reach the site will appear here."
-msgstr ""
+msgstr "Сайтпен байланысу жолдары осында көрсетіледі."
 
 #: modules/johncms/contacts/templates/public/index.twig:48
 msgid "How to reach us"
-msgstr ""
+msgstr "Бізбен қалай байланысуға болады"
 
 #: modules/johncms/contacts/templates/public/index.twig:79
 msgid "We are on the web"
-msgstr ""
+msgstr "Біз интернеттеміз"
 
 #: modules/johncms/contacts/templates/public/index.twig:96
 msgid "Write to us"
-msgstr ""
+msgstr "Бізге жазыңыз"
 
 #: modules/johncms/contacts/templates/public/index.twig:97
 msgid "We reply to the e-mail you give."
-msgstr ""
+msgstr "Көрсеткен e-mail мекенжайыңызға жауап береміз."
 
 #: modules/johncms/contacts/templates/public/index.twig:103
 msgid "Wrong data"
@@ -279,19 +283,19 @@ msgstr "Сіздің атыңыз"
 
 #: modules/johncms/contacts/templates/public/index.twig:114
 msgid "The name of your account."
-msgstr ""
+msgstr "Тіркелгіңіздің атауы."
 
 #: modules/johncms/contacts/templates/public/index.twig:123
 msgid "E-mail for reply"
-msgstr ""
+msgstr "Жауапқа арналған e-mail"
 
 #: modules/johncms/contacts/templates/public/index.twig:135
 msgid "From 10 to 5000 characters."
-msgstr ""
+msgstr "10-нан 5000 таңбаға дейін."
 
 #: modules/johncms/contacts/templates/public/index.twig:141
 msgid "Leave this field empty"
-msgstr ""
+msgstr "Бұл өрісті бос қалдырыңыз"
 
 #: modules/johncms/contacts/templates/public/index.twig:167
 msgid "Send"

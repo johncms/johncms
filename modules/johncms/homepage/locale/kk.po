@@ -15,5 +15,5 @@ msgstr ""
 
 #: modules/johncms/homepage/templates/public/index.twig:37
 msgid "Site sections"
-msgstr ""
+msgstr "Сайт бөлімдері"
 

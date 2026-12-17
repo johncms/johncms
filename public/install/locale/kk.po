@@ -16,12 +16,12 @@ msgstr ""
 #: public/install/index.php:91
 #: public/install/steps/step_1.php:21
 msgid "Preparing for installation"
-msgstr ""
+msgstr "Орнатуға дайындық"
 
 #: public/install/index.php:96
 #: public/install/steps/step_2.php:21
 msgid "Checking parameters"
-msgstr ""
+msgstr "Параметрлерді тексеру"
 
 #: public/install/index.php:101
 #: public/install/steps/step_3.php:24
@@ -39,64 +39,64 @@ msgstr "Аяқтау"
 
 #: public/install/steps/step_1.php:21
 msgid "Welcome to JohnCMS installation wizard"
-msgstr ""
+msgstr "JohnCMS орнату шеберіне қош келдіңіз"
 
 #: public/install/steps/step_3.php:129
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
-msgstr ""
+msgstr "mysql серверінің осы нұсқасында JohnCMS жұмысына кепілдік берілмейді.<br>Бұл ескертуді өз тәуекеліңізбен елемеуіңізге болады."
 
 #: public/install/steps/step_3.php:131
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
-msgstr ""
+msgstr "Сервер атауы: <b>%s</b>. <br>mysql серверінің нұсқасы: <b>%s</b>. Қажетті нұсқа: <b>%s</b>."
 
 #: public/install/steps/step_3.php:142
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
-msgstr ""
+msgstr "Жүйе дұрыс бапталған <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a> драйверін қажет етеді."
 
 #: public/install/steps/step_3.php:143
 msgid "Please contact your hosting provider's technical support to resolve this issue."
-msgstr ""
+msgstr "Бұл мәселені шешу үшін хостинг провайдерінің техникалық қолдау қызметіне хабарласыңыз."
 
 #: public/install/steps/step_3.php:147
 msgid "ERROR: Can't write database.local.php"
-msgstr ""
+msgstr "ҚАТЕ: database.local.php файлына жазу мүмкін емес"
 
 #: public/install/steps/step_3.php:153
 msgid "Invalid database host name"
-msgstr ""
+msgstr "Дерекқор хостының атауы қате"
 
 #: public/install/steps/step_3.php:155
 msgid "Invalid database user or password"
-msgstr ""
+msgstr "Дерекқор пайдаланушысының аты немесе құпиясөзі қате"
 
 #: public/install/steps/step_3.php:157
 msgid "Database does not exist"
-msgstr ""
+msgstr "Дерекқор жоқ"
 
 #: public/install/steps/step_4.php:65
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "Логинде кемінде бір әріп немесе сан болуы керек"
 
 #: public/install/steps/step_4.php:201
 msgid "ERROR: Can't write system.local.php"
-msgstr ""
+msgstr "ҚАТЕ: system.local.php файлына жазу мүмкін емес"
 
 #: public/install/steps/step_5.php:14
 msgid "Complete the installation"
-msgstr ""
+msgstr "Орнатуды аяқтау"
 
 #: public/install/templates/step-1.twig:11
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
-msgstr ""
+msgstr "Орнату кезінде хостингтің CMS талаптарына сәйкестігі негізгі деңгейде тексеріледі."
 
 #: public/install/templates/step-1.twig:12
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
-msgstr ""
+msgstr "Орнату кезінде қате шығып, оны қалай түзету керегін білмесеңіз, <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">форумымыздан</a> көмек сұраңыз."
 
 #: public/install/templates/step-1.twig:16
 msgid "Choose language"
-msgstr ""
+msgstr "Тілді таңдау"
 
 #: public/install/templates/step-1.twig:29
 #: public/install/templates/step-2.twig:46
@@ -108,27 +108,27 @@ msgstr "Жалғастыру"
 
 #: public/install/templates/step-2.twig:10
 msgid "Checking extensions"
-msgstr ""
+msgstr "Кеңейтімдерді тексеру"
 
 #: public/install/templates/step-2.twig:29
 msgid "Permissions check (chmod)"
-msgstr ""
+msgstr "Рұқсаттарды тексеру (chmod)"
 
 #: public/install/templates/step-2.twig:31
 msgid "Everything is good"
-msgstr ""
+msgstr "Барлығы дұрыс"
 
 #: public/install/templates/step-2.twig:34
 msgid "For the specified directories, you must set the permissions to allow writing (777)."
-msgstr ""
+msgstr "Көрсетілген каталогтарға жазуға рұқсат беру үшін құқықтарды (777) орнатуыңыз керек."
 
 #: public/install/templates/step-3.twig:9
 msgid "Database connection settings"
-msgstr ""
+msgstr "Дерекқорға қосылу баптаулары"
 
 #: public/install/templates/step-3.twig:24
 msgid "DB Host"
-msgstr ""
+msgstr "Дерекқор хосты"
 
 #: public/install/templates/step-3.twig:30
 msgid "Port"
@@ -136,73 +136,73 @@ msgstr "Порт"
 
 #: public/install/templates/step-3.twig:38
 msgid "DB Name"
-msgstr ""
+msgstr "Дерекқор атауы"
 
 #: public/install/templates/step-3.twig:44
 msgid "DB User"
-msgstr ""
+msgstr "Дерекқор пайдаланушысы"
 
 #: public/install/templates/step-3.twig:50
 msgid "DB Password"
-msgstr ""
+msgstr "Дерекқор құпиясөзі"
 
 #: public/install/templates/step-3.twig:59
 msgid "Continue anyway"
-msgstr ""
+msgstr "Сонда да жалғастыру"
 
 #: public/install/templates/step-4.twig:16
 msgid "Website settings"
-msgstr ""
+msgstr "Сайт баптаулары"
 
 #: public/install/templates/step-4.twig:19
 msgid "Site address"
-msgstr ""
+msgstr "Сайт мекенжайы"
 
 #: public/install/templates/step-4.twig:25
 msgid "E-mail"
-msgstr ""
+msgstr "Электрондық пошта"
 
 #: public/install/templates/step-4.twig:33
 msgid "Administrator data"
-msgstr ""
+msgstr "Әкімші деректері"
 
 #: public/install/templates/step-4.twig:36
 msgid "Admin login"
-msgstr ""
+msgstr "Әкімшінің логині"
 
 #: public/install/templates/step-4.twig:42
 msgid "Admin password"
-msgstr ""
+msgstr "Әкімшінің құпиясөзі"
 
 #: public/install/templates/step-4.twig:51
 msgid "Additionally"
-msgstr ""
+msgstr "Қосымша"
 
 #: public/install/templates/step-4.twig:54
 msgid "Install demo data"
-msgstr ""
+msgstr "Демонстрациялық деректерді орнату"
 
 #: public/install/templates/step-5.twig:13
 msgid "Congratulations!"
-msgstr ""
+msgstr "Құттықтаймыз!"
 
 #: public/install/templates/step-5.twig:14
 msgid "JohnCMS %s installation completed successfully."
-msgstr ""
+msgstr "JohnCMS %s сәтті орнатылды."
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "Орнатқыш енді қажет емес: <b>public/install/</b> қалтасын жоюды ұсынамыз. Қалта бар кезде басқару панелі бұл туралы ескертіп тұрады."
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
-msgstr ""
+msgstr "Көмек қажет болса, <a href=\"https://johncms.com/forum/\" class=\"text-underline\">форумымызға</a> кіріңіз."
 
 #: public/install/templates/step-5.twig:23
 msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
-msgstr ""
+msgstr "Қажет болса, %sқұжаттамамен%s де таныса аласыз."
 
 #: public/install/templates/step-5.twig:26
 msgid "Go to website"
-msgstr ""
+msgstr "Сайтқа өту"
 

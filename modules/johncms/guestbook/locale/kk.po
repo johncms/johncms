@@ -38,7 +38,7 @@ msgstr "Мәліметтер дұрыс емес"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
-msgstr ""
+msgstr "Хабарлама жойылды"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
@@ -49,7 +49,7 @@ msgstr "Хабарларды өзгерту"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
-msgstr ""
+msgstr "Хабарлама сақталды"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
@@ -63,7 +63,7 @@ msgstr "Админ Чат"
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
 msgid "Guestbook"
-msgstr "Қонақ кітәпшасы"
+msgstr "Қонақ кітабы"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:58
 msgid "Guestbook is closed"
@@ -71,19 +71,19 @@ msgstr "Қонақ бөлмесі жабық"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:89
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "Хабарламаңыз сәтті қосылды"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:125
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "Жоба тобының чаты. Мұнда жұмысқа қатысты мәселелерді талқылаңыз."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:126
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "Жобаның ашық чаты. Бір-біріңізге сыпайы болып, хабарламаларды шамадан тыс жібермеңіз."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "бүгінгі қонақ кітабы жазбалары"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
@@ -91,29 +91,31 @@ msgstr "Админ Чат"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "Қонақ кітабын оқу"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "Қонақ кітабына жазба қалдыру"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "Басқа адамдардың жазбаларын өңдеу және жою"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "Қонақ кітабын тазалау"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "Әкімшілер клубына кіру"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "Әкімшілер клубына қош келдіңіз!\n"
+"Мұнда тек модераторлар мен әкімшілер кіре алады.\n"
+"Қарапайым пайдаланушыларға кіруге рұқсат жоқ."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,15 +126,22 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "Қонақ кітабында визуалды редактор арқылы мәтінді толық пішімдеуге болады:<br>\n"
+"<span style=\"font-weight: bold\">қалың</span><br>\n"
+"<span style=\"font-style:italic\">курсив</span><br>\n"
+"<span style=\"text-decoration:underline\">асты сызылған</span><br>\n"
+"<span style=\"color:red\">қызыл</span><br>\n"
+"<span style=\"color:green\">жасыл</span><br>\n"
+"<span style=\"color:blue\">көк</span><br>\n"
+"Сілтемелерді, суреттерді, кестелерді, бейнелерді және тағы басқасын енгізуге болады: <a href=\"https://johncms.com\">https://johncms.com</a>"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "Қонақ кітабына қош келдіңіз!"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "Әкімшіден үлгі жауап"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
@@ -156,12 +165,12 @@ msgstr "Өзгерту"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "Бұл хабарламаны жоясыз ба?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
 msgid "Delete"
-msgstr "Өшіру"
+msgstr "Жою"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
@@ -170,8 +179,8 @@ msgstr "Қонақ кітабы ештеңе жоқ<br><strong>бірінші б
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d хабарлама"
+msgstr[1] "%d хабарлама"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -191,7 +200,7 @@ msgstr "Сақтау"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "Бұл жазбаға жауап бермеу"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
@@ -204,7 +213,7 @@ msgstr "Жазу"
 
 #: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"
-msgstr "Тек қана тіркелген қолданушылар үшін"
+msgstr "Тек тіркелген пайдаланушылар үшін"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
@@ -213,7 +222,7 @@ msgstr "Қонақ бөлмесін тазалау"
 #: modules/johncms/guestbook/templates/public/index.twig:87
 #: modules/johncms/guestbook/templates/public/index.twig:89
 msgid "Clear"
-msgstr "Тазарту"
+msgstr "Тазалау"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
