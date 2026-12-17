@@ -36,7 +36,7 @@ final class RolePermissionPurgerTest extends TestCase
     {
         $this->bootDatabase();
         TranslatorFunctions::register(new Translator());
-        $this->migrate('system', 'initial_auth_schema');
+        $this->migrate('system', 'initial_auth_schema', 'create_role_default_grants_table');
 
         $this->roles = new EloquentRoleRepository();
         $this->backupPath = sys_get_temp_dir() . DS . 'johncms-purge-' . uniqid();
@@ -88,6 +88,19 @@ final class RolePermissionPurgerTest extends TestCase
             ['admin' => ['blog.manage']],
             json_decode((string) file_get_contents((string) $files[0]), true)
         );
+    }
+
+    /**
+     * A module installed again gets its defaults back, like one installed for the first time.
+     */
+    public function testTheDefaultsOfTheModuleAreForgotten(): void
+    {
+        $role = $this->roles->create('admin', 'Admin', 70, time());
+        $this->roles->rememberGrantedDefaults($role->id, ['blog.manage', 'admin.settings.manage']);
+
+        $this->purger()->purge($this->manifest());
+
+        self::assertSame(['admin.settings.manage'], $this->roles->grantedDefaults($role->id));
     }
 
     public function testAModuleThatDeclaredNothingChangesNothing(): void

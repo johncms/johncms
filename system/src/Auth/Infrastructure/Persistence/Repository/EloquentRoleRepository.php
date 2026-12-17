@@ -15,6 +15,7 @@ namespace Johncms\Auth\Infrastructure\Persistence\Repository;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Collection;
 use Johncms\Auth\Authorization\Role;
+use Johncms\Auth\Authorization\RoleDefaultGrant;
 use Johncms\Auth\Authorization\RolePermission;
 use Johncms\Auth\Authorization\RoleRepositoryInterface;
 use Johncms\Auth\Authorization\UserRole;
@@ -210,6 +211,35 @@ final class EloquentRoleRepository implements RoleRepositoryInterface
         if ($rows !== []) {
             RolePermission::query()->insert($rows);
         }
+    }
+
+    public function grantedDefaults(int $roleId): array
+    {
+        return RoleDefaultGrant::query()
+            ->where('role_id', '=', $roleId)
+            ->pluck('permission')
+            ->all();
+    }
+
+    public function rememberGrantedDefaults(int $roleId, array $permissions): void
+    {
+        $rows = array_map(
+            static fn (string $permission): array => ['role_id' => $roleId, 'permission' => $permission],
+            array_values(array_unique($permissions))
+        );
+
+        if ($rows !== []) {
+            RoleDefaultGrant::query()->insertOrIgnore($rows);
+        }
+    }
+
+    public function forgetGrantedDefaults(array $permissions): void
+    {
+        if ($permissions === []) {
+            return;
+        }
+
+        RoleDefaultGrant::query()->whereIn('permission', $permissions)->delete();
     }
 
     public function grantsFor(int $userId): array

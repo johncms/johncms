@@ -35,7 +35,7 @@ final class RoleSeederTest extends TestCase
         // The seeder names the roles through the gettext helpers, which nothing has registered
         // in an isolated unit test.
         TranslatorFunctions::register(new Translator());
-        $this->migrate('system', 'initial_auth_schema');
+        $this->migrate('system', 'initial_auth_schema', 'create_role_default_grants_table');
 
         $this->roles = new EloquentRoleRepository();
         $this->seeder = new RoleSeeder($this->roles, $this->defaults());

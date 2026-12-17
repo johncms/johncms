@@ -385,7 +385,7 @@ final readonly class ModuleInstallService
     }
 
     /**
-     * Gives the built-in roles the permissions this version declares and they do not have yet.
+     * Gives the built-in roles the default permissions they have never been given.
      *
      * Only adds, and only what the container knows about: the services of a module installed a
      * moment ago were not there when it was compiled, so its own permissions arrive on the next

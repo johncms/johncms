@@ -15,10 +15,9 @@ namespace Johncms\Auth\Authorization;
 /**
  * Brings the roles of an existing installation up to the default matrix.
  *
- * Additive on purpose: it grants what a built-in role is missing and never takes anything away.
- * A site that arranged its own matrix keeps every decision it made, and the worst a second run
- * can do is hand back a permission that was revoked — which is why the command around this is
- * guarded and asks for --force.
+ * Each default is given to a role once, and the role remembers it. A permission that arrives with
+ * an update is granted; one the site took away stays taken away, because the role already had it
+ * once. Nothing is ever revoked here.
  *
  * A role the site added itself is not touched at all: the defaults say nothing about it.
  */
@@ -41,19 +40,25 @@ final readonly class DefaultPermissionsApplier
         foreach ($this->defaults->all() as $slug => $defaults) {
             $role = $this->roles->findBySlug($slug);
 
-            if ($role === null || $defaults === []) {
+            if ($role === null) {
+                continue;
+            }
+
+            $new = array_values(array_diff($defaults, $this->roles->grantedDefaults($role->id)));
+
+            if ($new === []) {
                 continue;
             }
 
             $current = $this->roles->permissionsFor([$role->id]);
-            $missing = array_values(array_diff($defaults, $current));
+            $missing = array_values(array_diff($new, $current));
 
-            if ($missing === []) {
-                continue;
+            if ($missing !== []) {
+                $this->roles->setPermissions($role->id, [...$current, ...$missing]);
+                $granted[$slug] = $missing;
             }
 
-            $this->roles->setPermissions($role->id, [...$current, ...$missing]);
-            $granted[$slug] = $missing;
+            $this->roles->rememberGrantedDefaults($role->id, $new);
         }
 
         return $granted;

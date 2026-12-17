@@ -86,6 +86,27 @@ interface RoleRepositoryInterface
     public function setPermissions(int $roleId, array $permissions): void;
 
     /**
+     * The default permissions the role was already given, including those it no longer holds.
+     *
+     * @return list<string>
+     */
+    public function grantedDefaults(int $roleId): array;
+
+    /**
+     * Records that the role was given these default permissions, so they are not given again.
+     *
+     * @param list<string> $permissions
+     */
+    public function rememberGrantedDefaults(int $roleId, array $permissions): void;
+
+    /**
+     * Forgets that these permissions were given by default to any role, so they are given again.
+     *
+     * @param list<string> $permissions
+     */
+    public function forgetGrantedDefaults(array $permissions): void;
+
+    /**
      * The explicit grants of one account: role id => when the grant runs out, null when it never
      * does. Expired rows are included, because the screen listing them is the one that clears them.
      *

@@ -35,7 +35,7 @@ final class DefaultPermissionsApplierTest extends TestCase
         // The built-in roles are named through the gettext helpers, which nothing has registered
         // in an isolated unit test.
         TranslatorFunctions::register(new Translator());
-        $this->migrate('system', 'initial_auth_schema');
+        $this->migrate('system', 'initial_auth_schema', 'create_role_default_grants_table');
 
         $this->roles = new EloquentRoleRepository();
         $this->applier = new DefaultPermissionsApplier($this->roles, $this->defaults());
@@ -52,10 +52,7 @@ final class DefaultPermissionsApplierTest extends TestCase
      */
     public function testARoleWithoutPermissionsGetsTheDefaults(): void
     {
-        (new RoleSeeder($this->roles, $this->defaults()))->seed();
-        $admin = $this->roles->findBySlug(SystemRole::Admin->value);
-        self::assertNotNull($admin);
-        $this->roles->setPermissions($admin->id, []);
+        $admin = $this->roles->create(SystemRole::Admin->value, 'Admin', 70, time());
 
         $granted = $this->applier->apply();
 
@@ -72,15 +69,44 @@ final class DefaultPermissionsApplierTest extends TestCase
      */
     public function testWhatTheSiteGrantedItselfSurvives(): void
     {
-        (new RoleSeeder($this->roles, $this->defaults()))->seed();
-        $moderator = $this->roles->findBySlug(SystemRole::ForumModerator->value);
-        self::assertNotNull($moderator);
+        $moderator = $this->roles->create(SystemRole::ForumModerator->value, 'Moderator', 50, time());
         $this->roles->setPermissions($moderator->id, ['forum.topic.delete']);
 
         $this->applier->apply();
 
         self::assertContains('forum.topic.delete', $this->roles->permissionsFor([$moderator->id]));
         self::assertContains(CorePermissions::ANTIFLOOD_RELAXED, $this->roles->permissionsFor([$moderator->id]));
+    }
+
+    /**
+     * What this table is for: a default the site took away is not handed back by the next update.
+     */
+    public function testARevokedDefaultStaysRevoked(): void
+    {
+        (new RoleSeeder($this->roles, $this->defaults()))->seed();
+        $admin = $this->roles->findBySlug(SystemRole::Admin->value);
+        self::assertNotNull($admin);
+        $defaults = $this->defaults()->forRole(SystemRole::Admin->value);
+        $this->roles->setPermissions($admin->id, array_slice($defaults, 1));
+
+        self::assertSame([], $this->applier->apply());
+        self::assertNotContains($defaults[0], $this->roles->permissionsFor([$admin->id]));
+    }
+
+    /**
+     * A default the role was never given, such as one an update brought, is granted.
+     */
+    public function testADefaultNeverGivenIsGranted(): void
+    {
+        (new RoleSeeder($this->roles, $this->defaults()))->seed();
+        $admin = $this->roles->findBySlug(SystemRole::Admin->value);
+        self::assertNotNull($admin);
+        $defaults = $this->defaults()->forRole(SystemRole::Admin->value);
+        $this->roles->setPermissions($admin->id, array_slice($defaults, 1));
+        $this->roles->forgetGrantedDefaults([$defaults[0]]);
+
+        self::assertSame([SystemRole::Admin->value => [$defaults[0]]], $this->applier->apply());
+        self::assertContains($defaults[0], $this->roles->permissionsFor([$admin->id]));
     }
 
     public function testRunningAgainGrantsNothing(): void

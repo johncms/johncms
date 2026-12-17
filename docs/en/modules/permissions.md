@@ -96,7 +96,7 @@ After an update that declares new permissions, grant them to built-in roles:
 php system/bin/console system:update
 ```
 
-The command runs the full update stage: migrations, declaration synchronization, module hooks, declaration checks and cache clearing. Role synchronization in this stage creates missing built-in roles and adds default permissions while preserving manual settings.
+The command runs the full update stage: migrations, declaration synchronization, module hooks, declaration checks and cache clearing. Role synchronization in this stage creates missing built-in roles and grants them the default permissions while preserving manual settings. Each default permission is given to a role once: a role gets a permission that arrives with an update, but an update does not bring back a permission that was taken away by hand. Uninstalling a module with `--purge` clears that record, and installing it again grants its default permissions anew.
 
 ## Role hierarchy
 

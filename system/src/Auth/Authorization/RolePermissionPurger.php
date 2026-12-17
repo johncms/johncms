@@ -78,6 +78,10 @@ final readonly class RolePermissionPurger
             return 0;
         }
 
+        // A module installed again starts from its defaults, like a module installed for the
+        // first time.
+        $this->roles->forgetGrantedDefaults($keys);
+
         $removed = [];
         foreach ($this->roles->all() as $role) {
             $held = $this->roles->permissionsFor([$role->id]);

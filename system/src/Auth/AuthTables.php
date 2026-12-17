@@ -28,6 +28,8 @@ final class AuthTables
 
     public const string ROLE_PERMISSIONS = 'role_permissions';
 
+    public const string ROLE_DEFAULT_GRANTS = 'role_default_grants';
+
     public const string USER_ROLES = 'user_roles';
 
     public const string AUTH_EVENTS = 'auth_events';

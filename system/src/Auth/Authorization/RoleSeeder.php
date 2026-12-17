@@ -59,7 +59,9 @@ final readonly class RoleSeeder
                 ]
             );
 
-            $this->roles->setPermissions($role->id, $this->defaults->forRole($systemRole->value));
+            $permissions = $this->defaults->forRole($systemRole->value);
+            $this->roles->setPermissions($role->id, $permissions);
+            $this->roles->rememberGrantedDefaults($role->id, $permissions);
             $created[] = $systemRole->value;
         }
 

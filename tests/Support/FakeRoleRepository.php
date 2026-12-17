@@ -22,6 +22,9 @@ final class FakeRoleRepository implements RoleRepositoryInterface
     /** @var array<int, list<string>> Permissions per role id. */
     private array $permissions = [];
 
+    /** @var array<int, list<string>> Default permissions already given, per role id. */
+    private array $grantedDefaults = [];
+
     /** @var array<int, list<string>> Role slugs granted to a user id. */
     private array $granted = [];
 
@@ -210,6 +213,25 @@ final class FakeRoleRepository implements RoleRepositoryInterface
     public function setPermissions(int $roleId, array $permissions): void
     {
         $this->permissions[$roleId] = array_values(array_unique($permissions));
+    }
+
+    public function grantedDefaults(int $roleId): array
+    {
+        return $this->grantedDefaults[$roleId] ?? [];
+    }
+
+    public function rememberGrantedDefaults(int $roleId, array $permissions): void
+    {
+        $this->grantedDefaults[$roleId] = array_values(
+            array_unique([...$this->grantedDefaults[$roleId] ?? [], ...$permissions])
+        );
+    }
+
+    public function forgetGrantedDefaults(array $permissions): void
+    {
+        foreach ($this->grantedDefaults as $roleId => $held) {
+            $this->grantedDefaults[$roleId] = array_values(array_diff($held, $permissions));
+        }
     }
 
     public function grantsFor(int $userId): array

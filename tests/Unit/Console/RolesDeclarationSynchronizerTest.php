@@ -35,7 +35,7 @@ final class RolesDeclarationSynchronizerTest extends TestCase
     protected function setUp(): void
     {
         $this->bootDatabase();
-        $this->migrate('system', 'initial_auth_schema');
+        $this->migrate('system', 'initial_auth_schema', 'create_role_default_grants_table');
 
         // The seeder names the roles through the gettext helpers, which nothing has registered
         // in an isolated unit test.
@@ -80,22 +80,21 @@ final class RolesDeclarationSynchronizerTest extends TestCase
     }
 
     /**
-     * A permission a release adds reaches the role it belongs to, without the site being
-     * reinstalled.
+     * A permission the site took away from a built-in role survives the next update.
      */
-    public function testAPermissionMissingFromABuiltInRoleIsGranted(): void
+    public function testARevokedPermissionIsNotGrantedAgain(): void
     {
         $this->sync();
 
         $admin = $this->roles->findBySlug(SystemRole::Admin->value);
         self::assertNotNull($admin);
 
-        $expected = $this->defaults()->forRole(SystemRole::Admin->value);
-        $this->roles->setPermissions($admin->id, array_slice($expected, 1));
+        $kept = array_slice($this->defaults()->forRole(SystemRole::Admin->value), 1);
+        $this->roles->setPermissions($admin->id, $kept);
 
         $this->sync();
 
-        self::assertEqualsCanonicalizing($expected, $this->roles->permissionsFor([$admin->id]));
+        self::assertEqualsCanonicalizing($kept, $this->roles->permissionsFor([$admin->id]));
     }
 
     public function testRunningItAgainChangesNothing(): void
