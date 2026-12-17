@@ -51,7 +51,7 @@ export default [
         },
     },
     {
-        files: ['*.config.js', 'themes/*/src/admin/icons/*.js'],
+        files: ['*.config.js', 'themes/*/src/admin/icons/*.js', '.agents/scripts/*.mjs'],
         languageOptions: {
             globals: globals.node,
         },

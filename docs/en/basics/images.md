@@ -1,5 +1,5 @@
 ---
-source: 90c92a4b5
+source: 9fa97ac95e
 description: How to resize, crop, and cache previews of uploaded images
 ---
 

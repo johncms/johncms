@@ -1,5 +1,5 @@
 ---
-source: 90c92a4b5
+source: 7bd40fde05
 description: How a module contributes attention items, metrics and quick actions to the admin dashboard
 ---
 

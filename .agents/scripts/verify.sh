@@ -26,6 +26,8 @@
 # The scripts of the themes are checked first, on the host, since the php-fpm image has no Node:
 # `npm run lint` (ESLint, eslint.config.js), `npm run typecheck` (TypeScript: the .ts files
 # strict, tsconfig.json) and `npm test` (Vitest, tests/js). See .agents/testing.md.
+# `npm run docs:check` checks the `source:` of the English pages of docs/ (see AGENTS.md,
+# Documentation).
 
 set -e
 
@@ -62,6 +64,8 @@ echo "==> scripts: types"
 (cd "$ROOT" && npm run --silent typecheck)
 echo "==> scripts: tests"
 (cd "$ROOT" && npm run --silent test)
+echo "==> docs: sources of the translations"
+(cd "$ROOT" && npm run --silent docs:check)
 
 # -v prints the name of every step before it runs, so a failure says which one it was.
 docker exec "$CONTAINER" composer -v check

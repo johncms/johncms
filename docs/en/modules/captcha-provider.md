@@ -1,5 +1,5 @@
 ---
-source: 90c92a4b5
+source: b49ea25eec
 description: How to add another captcha without changing the core
 ---
 

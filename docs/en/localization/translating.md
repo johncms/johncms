@@ -1,5 +1,5 @@
 ---
-source: 90c92a4b5
+source: d31e7adf42
 ---
 
 # Translating JohnCMS into other languages

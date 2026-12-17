@@ -181,7 +181,7 @@ docker compose exec -T php-fpm composer cs-fix
 * When adding or removing pages, always update `docs/SUMMARY.md` to reflect the change.
 * The documentation is built with VitePress: use its containers (`::: info`, `::: tip`, `::: warning`, `::: danger`) for notes and `::: code-group` with ```` ```php [path/to/file.php] ```` for a titled code block. GitBook tags (`{% hint %}`, `{% code %}`) are not supported.
 * Russian is the source language, at the root of `docs/`. The English translation lives in `docs/en/` with the same file names and its own `docs/en/SUMMARY.md`, which lists only translated pages; the site pairs a page with its translation by path.
-* Every English page starts with front matter naming the commit of the Russian page it was translated from: `source: <hash>` (`git log -1 --format=%h -- docs/<page>.md`). When you update a translation, bring it in line with the Russian page and update `source`. A Russian page changed after `source` gets a "may lag behind" banner on its translation.
+* Every English page starts with front matter naming the text of the Russian page it was translated from: `source: <hash>`, the git hash of that page's content. When you update a translation, bring it in line with the Russian page and set `source` with `npm run docs:source -- docs/en/<page>.md`, in the same commit. A Russian page whose text no longer matches `source` gets a "may lag behind" banner on its translation. `npm run docs:check` (part of the verification gate) fails on a missing or unknown `source`.
 * An English page links an untranslated page at its Russian path (`../../basics/caching.md`) and says "(in Russian)" after the link.
 
 ## Docker Command Policy

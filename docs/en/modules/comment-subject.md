@@ -1,5 +1,5 @@
 ---
-source: 90c92a4b5
+source: e12449d43b
 description: How a module connects core comments to its objects and tells the system who can read a discussion
 ---
 

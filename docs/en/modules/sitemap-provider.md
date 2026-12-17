@@ -1,5 +1,5 @@
 ---
-source: 90c92a4b5
+source: c51fe6c85b
 description: How to add a module's URLs to the automatically generated sitemap
 ---
 

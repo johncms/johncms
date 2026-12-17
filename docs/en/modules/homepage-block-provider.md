@@ -1,5 +1,5 @@
 ---
-source: 90c92a4b5
+source: 6591ac5ab1
 description: How a module displays its block on the homepage
 ---
 

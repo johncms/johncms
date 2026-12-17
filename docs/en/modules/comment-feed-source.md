@@ -1,5 +1,5 @@
 ---
-source: 90c92a4b5
+source: 42603dd685
 description: How a module provides its visitors' comments to the administration dashboard feed
 ---
 

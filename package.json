@@ -21,6 +21,8 @@
     },
     "scripts": {
         "dev": "vite",
+        "docs:check": "node .agents/scripts/docs-source.mjs",
+        "docs:source": "node .agents/scripts/docs-source.mjs",
         "build": "vite build",
         "icons": "node themes/default/src/admin/icons/build-sprite.js",
         "lint": "eslint .",
