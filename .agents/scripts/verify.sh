@@ -9,10 +9,10 @@
 # What `composer check` runs, and what to do when a step fails:
 #
 # * cs-check — the coding standard. Fix with:
-#     docker exec $(docker ps -q -f name=johncms.php-fpm) composer cs-fix
+#     docker compose exec -T php-fpm composer cs-fix
 # * phpstan — level 5 with a baseline (phpstan-baseline.neon) that accepts the existing legacy
 #   debt; only NEW findings fail. When a change legitimately shifts baselined code, regenerate with:
-#     docker exec $(docker ps -q -f name=johncms.php-fpm) composer phpstan-baseline
+#     docker compose exec -T php-fpm composer phpstan-baseline
 #   and review the diff — a shrinking baseline is good, a growing one needs a reason.
 # * test — both PHPUnit suites. The functional one renders real pages and needs the built
 #   assets (`npm run build`).
@@ -21,7 +21,7 @@
 # * twig-ide-check — ide-twig.json tells the IDE which directory a @namespace template name
 #   resolves to. It is generated from the same registry the loader uses, and a module added to
 #   the configuration leaves it stale, with template navigation quietly broken. Regenerate with:
-#     docker exec $(docker ps -q -f name=johncms.php-fpm) php system/bin/console twig:ide-config
+#     docker compose exec -T php-fpm php system/bin/console twig:ide-config
 #
 # The scripts of the themes are checked first, on the host, since the php-fpm image has no Node:
 # `npm run lint` (ESLint, eslint.config.js), `npm run typecheck` (TypeScript: the .ts files

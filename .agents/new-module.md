@@ -229,7 +229,7 @@ optimised classmap:
 ```
 
 ```bash
-docker exec $(docker ps -q -f name=johncms.php-fpm) composer dump-autoload
+docker compose exec -T php-fpm composer dump-autoload
 ```
 
 A module installed into a site cannot go there — the root `composer.json` belongs to the release,
@@ -372,8 +372,8 @@ A new module gets its own gettext domain, named after the module. Register it in
 Then generate the template and the runtime dictionaries:
 
 ```bash
-docker exec $(docker ps -q -f name=johncms.php-fpm) composer translate-scan
-docker exec $(docker ps -q -f name=johncms.php-fpm) composer translate
+docker compose exec -T php-fpm composer translate-scan
+docker compose exec -T php-fpm composer translate
 ```
 
 Add a `<lang>.po` in `modules/johncms/<module>/locale/` for each language you were asked to translate. For the full pipeline and Crowdin commands, read `.agents/localization.md`.
@@ -386,7 +386,7 @@ recorded in the generated `modules.local.php`. The IDE cannot infer that convent
 reads after adding the module:
 
 ```bash
-docker exec $(docker ps -q -f name=johncms.php-fpm) php system/bin/console twig:ide-config
+docker compose exec -T php-fpm php system/bin/console twig:ide-config
 ```
 
 Commit the resulting `ide-twig.json`. The verification gate runs the command with `--check` and

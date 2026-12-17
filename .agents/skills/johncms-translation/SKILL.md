@@ -76,7 +76,7 @@ Do not translate into English. If a requested locale is not listed, ask which re
 - Check the result with the script below. It takes locales or `.po` files and exits with an error on missing or empty strings, a wrong number of plural forms, and placeholders, tags or line breaks that differ from the source. Fix the errors in the scope of the task and report the rest.
 
   ```bash
-  docker exec $(docker ps -q -f name=johncms.php-fpm) php .agents/scripts/check-po.php modules/johncms/forum/locale/de.po --terms
+  docker compose exec -T php-fpm php .agents/scripts/check-po.php modules/johncms/forum/locale/de.po --terms
   ```
 
 - `--terms` lists the strings translated differently across the modules. Read it as a list of questions: unify the accidental differences in the files in scope, keep those the context explains (`Message` is a post in the forum and a letter in the mail), and report those in other files.

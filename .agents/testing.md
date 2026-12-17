@@ -4,9 +4,9 @@ Two suites of the PHP code, run by the same command (the scripts of the themes h
 see [Scripts](#scripts)):
 
 ```bash
-docker exec $(docker ps -q -f name=johncms.php-fpm) composer test            # both
-docker exec $(docker ps -q -f name=johncms.php-fpm) composer test:unit       # tests/Unit
-docker exec $(docker ps -q -f name=johncms.php-fpm) composer test:functional # tests/Functional
+docker compose exec -T php-fpm composer test            # both
+docker compose exec -T php-fpm composer test:unit       # tests/Unit
+docker compose exec -T php-fpm composer test:functional # tests/Functional
 ```
 
 Neither needs a server or an installed site: both run against SQLite in memory, which is why
@@ -22,7 +22,7 @@ checks (`test*`, `cs-check`, `cs-fix`, `check`) switch it off with `XDEBUG_MODE=
 directly with the mode you need:
 
 ```bash
-docker exec -e XDEBUG_MODE=debug $(docker ps -q -f name=johncms.php-fpm) vendor/bin/phpunit --filter <test>
+docker compose exec -T -e XDEBUG_MODE=debug php-fpm vendor/bin/phpunit --filter <test>
 ```
 
 ### In parallel
@@ -74,14 +74,14 @@ CI measures line coverage on every push and lists it by area in the summary of t
 covered first. It is a map of where tests are missing, not a threshold. The same table locally:
 
 ```bash
-docker exec $(docker ps -q -f name=johncms.php-fpm) composer test:coverage
+docker compose exec -T php-fpm composer test:coverage
 ```
 
 The report stays in `data/cache/coverage.xml`. To see which lines a test misses, open the HTML
 report in a browser:
 
 ```bash
-docker exec -e XDEBUG_MODE=coverage $(docker ps -q -f name=johncms.php-fpm) \
+docker compose exec -T -e XDEBUG_MODE=coverage php-fpm \
     vendor/bin/phpunit --coverage-html=data/cache/coverage-html
 ```
 
@@ -91,8 +91,8 @@ CI runs the functional suite once more against MySQL 5.7 and 8.4 and MariaDB 10.
 it at the MariaDB of the stack to do the same locally:
 
 ```bash
-docker exec -e TEST_DATABASE_URL=mysql://root:password@mariadb:3306/johncms_test \
-    $(docker ps -q -f name=johncms.php-fpm) composer test:functional
+docker compose exec -T -e TEST_DATABASE_URL=mysql://root:password@mariadb:3306/johncms_test \
+    php-fpm composer test:functional
 ```
 
 The password of root is `DB_PASSWORD` from `.env`. The suite drops the database it is given and

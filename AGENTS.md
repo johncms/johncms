@@ -167,7 +167,7 @@ sh .agents/scripts/verify.sh
 Fix style violations with:
 
 ```bash
-docker exec $(docker ps -q -f name=johncms.php-fpm) composer cs-fix
+docker compose exec -T php-fpm composer cs-fix
 ```
 
 * If the user asked for a self-review, its findings were addressed (see `.agents/review/README.md`).
@@ -187,5 +187,5 @@ docker exec $(docker ps -q -f name=johncms.php-fpm) composer cs-fix
 ## Docker Command Policy
 
 * Run all `php` and `composer` commands inside the `php-fpm` Docker container.
-* Use `docker exec $(docker ps -q -f name=johncms.php-fpm) <command>` to target the container.
+* Use `docker compose exec -T php-fpm <command>` from the repository root to target the container: Compose finds it by the service name, whatever `COMPOSE_PROJECT_NAME` is.
 * Do not rely on host PHP/Composer versions for checks, tests, or dependency operations.
