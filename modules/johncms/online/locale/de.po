@@ -57,7 +57,7 @@ msgstr "IP-Details"
 #: modules/johncms/online/src/Application/FiltersBuilder.php:20
 #: modules/johncms/online/templates/homepage/users.twig:8
 msgid "Users"
-msgstr "Nutzer"
+msgstr "Benutzer"
 
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:29
 msgid "Access denied"
@@ -77,7 +77,7 @@ msgstr "Zurzeit ist niemand online."
 
 #: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
-msgstr "Hier erscheinen Nutzer, die gerade auf der Website unterwegs sind."
+msgstr "Hier erscheinen Benutzer, die gerade auf der Website unterwegs sind."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:15
 msgid "Copy IP"
@@ -144,7 +144,7 @@ msgstr "IP-Details öffnen"
 
 #: modules/johncms/online/templates/public/users.twig:11
 msgid "Users who visited in the last two days and are no longer online."
-msgstr "Nutzer, die in den letzten zwei Tagen die Website besucht haben und jetzt nicht mehr online sind."
+msgstr "Benutzer, die in den letzten zwei Tagen die Website besucht haben und jetzt nicht mehr online sind."
 
 #: modules/johncms/online/templates/public/users.twig:13
 msgid "Guest sessions active in the last 5 minutes."
@@ -152,4 +152,4 @@ msgstr "Gastsitzungen, die in den letzten 5 Minuten aktiv waren."
 
 #: modules/johncms/online/templates/public/users.twig:15
 msgid "Registered users active in the last 5 minutes."
-msgstr "Registrierte Nutzer, die in den letzten 5 Minuten aktiv waren."
+msgstr "Registrierte Benutzer, die in den letzten 5 Minuten aktiv waren."

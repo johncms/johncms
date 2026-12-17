@@ -100,11 +100,11 @@ msgstr "Du kannst nicht so häufig Nachrichten senden. Bitte warte %d Sekunden."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:77
 msgid "The user at your ignore list. Sending the message is impossible."
-msgstr "Der Nutzer steht auf deiner Blockierliste. Du kannst ihm keine Nachricht senden."
+msgstr "Der Benutzer steht auf deiner Blockierliste. Du kannst ihm keine Nachricht senden."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:80
 msgid "The user added you in the ignore list. Sending the message isn't possible."
-msgstr "Du stehst auf der Blockierliste dieses Nutzers. Du kannst ihm keine Nachricht senden."
+msgstr "Du stehst auf der Blockierliste dieses Benutzers. Du kannst ihm keine Nachricht senden."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:97
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:107
@@ -117,7 +117,7 @@ msgstr "Die Datei überschreitet die maximal zulässige Uploadgröße."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:139
 msgid "This user only accepts messages from people they already have a conversation with."
-msgstr "Dieser Nutzer nimmt nur Nachrichten von Personen an, mit denen er bereits einen Chat hat."
+msgstr "Dieser Benutzer nimmt nur Nachrichten von Personen an, mit denen er bereits einen Chat hat."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:149
 msgid "It is forbidden to upload files without a name"
@@ -142,7 +142,7 @@ msgstr "Du hast niemanden blockiert."
 
 #: modules/johncms/mail/templates/public/blocklist.twig:42
 msgid "A blocked user cannot write to you. Block someone from the menu of your conversation with them."
-msgstr "Blockierte Nutzer können dir nicht schreiben. Du kannst jemanden über das Menü im jeweiligen Chat blockieren."
+msgstr "Blockierte Benutzer können dir nicht schreiben. Du kannst jemanden über das Menü im jeweiligen Chat blockieren."
 
 #: modules/johncms/mail/templates/public/blocklist.twig:32
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
@@ -422,7 +422,7 @@ msgstr "Niemand hat einen Namen, der mit „%s“ beginnt."
 
 #: modules/johncms/mail/templates/public/components/recipients.twig:25
 msgid "Type the first letters of a name to find the user."
-msgstr "Gib die ersten Buchstaben eines Namens ein, um den Nutzer zu finden."
+msgstr "Gib die ersten Buchstaben eines Namens ein, um den Benutzer zu finden."
 
 #: modules/johncms/mail/templates/public/files.twig:24
 msgid "Downloads: %d"

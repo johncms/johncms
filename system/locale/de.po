@@ -898,7 +898,7 @@ msgstr "Du bist gesperrt und kannst hier keine Kommentare schreiben."
 
 #: system/src/Comments/Application/CommentAccess.php:67
 msgid "The owner has added you to the ignore list."
-msgstr "Der Besitzer hat dich zur Ignorierliste hinzugefügt."
+msgstr "Der Besitzer hat dich zur Blockierliste hinzugefügt."
 
 #: system/src/Comments/Application/CommentsService.php:286
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:138
@@ -1659,7 +1659,7 @@ msgstr "Parameterbindungen"
 
 #: themes/default/templates/components/debug.twig:29
 msgid "Time"
-msgstr "Zeit"
+msgstr "Dauer"
 
 #: themes/default/templates/components/editor.twig:24
 msgid "Smilies"
@@ -2015,7 +2015,7 @@ msgstr "Die Icons konnten nicht geladen werden."
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:14
 msgid "Search icons"
-msgstr "Icons suchen"
+msgstr "Symbole suchen"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:15
 msgid "Click an icon to copy its Twig markup."
@@ -2249,7 +2249,7 @@ msgstr "Weiter"
 
 #: themes/default/templates/pages/style-guide.twig:8
 msgid "Basic components of the public theme, rendered with the same styles as the site."
-msgstr "Grundlegende Komponenten des öffentlichen Themes, dargestellt mit denselben Styles wie auf der Website."
+msgstr "Grundlegende Komponenten des öffentlichen Designs, dargestellt mit denselben Styles wie auf der Website."
 
 #: themes/default/templates/pages/style-guide.twig:10
 #: themes/default/templates/pages/style-guide.twig:23
@@ -2259,7 +2259,7 @@ msgstr "Farben"
 #: themes/default/templates/pages/style-guide.twig:13
 #: themes/default/templates/pages/style-guide.twig:37
 msgid "Icons"
-msgstr "Icons"
+msgstr "Symbole"
 
 #: themes/default/templates/pages/style-guide.twig:14
 #: themes/default/templates/pages/style-guide.twig:41

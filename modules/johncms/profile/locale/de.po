@@ -332,7 +332,7 @@ msgstr "Forum"
 
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
 msgid "For registered users only"
-msgstr "Nur für registrierte Nutzer"
+msgstr "Nur für registrierte Benutzer"
 
 #: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:227
@@ -457,7 +457,7 @@ msgstr "Löschen"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
-msgstr "Du darfst nicht für Nutzer abstimmen."
+msgstr "Du darfst nicht für Benutzer abstimmen."
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:52
 msgid "It is forbidden to vote for administration"
@@ -470,7 +470,7 @@ msgstr "Das Manipulieren des Karmas ist verboten."
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:62
 #, php-format
 msgid "Users can take part in voting if they have stayed on a site not less %s and their score on the forum %d posts."
-msgstr "Nutzer können an Abstimmungen teilnehmen, wenn sie seit mindestens %s auf der Website registriert sind und mindestens %d Forenbeiträge verfasst haben."
+msgstr "Benutzer können an Abstimmungen teilnehmen, wenn sie seit mindestens %s auf der Website registriert sind und mindestens %d Forenbeiträge verfasst haben."
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:63
 msgid "days"
@@ -478,7 +478,7 @@ msgstr "Tage"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:70
 msgid "You can vote for single user just one time for 24 hours"
-msgstr "Du kannst innerhalb von 24 Stunden nur einmal für denselben Nutzer abstimmen."
+msgstr "Du kannst innerhalb von 24 Stunden nur einmal für denselben Benutzer abstimmen."
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:76
 #, php-format
@@ -531,7 +531,7 @@ msgstr "Die Liste ist leer."
 
 #: modules/johncms/profile/templates/public/ban-history.twig:20
 msgid "User:"
-msgstr "Nutzer:"
+msgstr "Benutzer:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:31
 msgid "Active"
@@ -555,7 +555,7 @@ msgstr "Die Liste ist leer."
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Are you sure want to clean entire history of user violations?"
-msgstr "Möchtest du wirklich den gesamten Verstoßverlauf dieses Nutzers löschen?"
+msgstr "Möchtest du wirklich den gesamten Verstoßverlauf dieses Benutzers löschen?"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Clear"
@@ -599,7 +599,7 @@ msgstr "Grund"
 
 #: modules/johncms/profile/templates/public/ban.twig:83
 msgid "Apply Ban"
-msgstr "Sperre erteilen"
+msgstr "Sperre verhängen"
 
 #: modules/johncms/profile/templates/public/ban.twig:84
 #: modules/johncms/profile/templates/public/edit.twig:273
@@ -839,7 +839,7 @@ msgstr "Möchtest du diesen Kommentar wirklich löschen?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 msgid "Do you really want to delete all reviews about user?"
-msgstr "Möchtest du wirklich alle Bewertungen dieses Nutzers löschen?"
+msgstr "Möchtest du wirklich alle Bewertungen dieses Benutzers löschen?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 #: modules/johncms/profile/templates/public/karma.twig:67
@@ -1021,7 +1021,7 @@ msgstr "Letzter Besuch"
 
 #: modules/johncms/profile/templates/public/view.twig:57
 msgid "User is banned"
-msgstr "Nutzer ist gesperrt"
+msgstr "Benutzer ist gesperrt"
 
 #: modules/johncms/profile/templates/public/view.twig:58
 msgid "Reason:"
@@ -1124,7 +1124,7 @@ msgstr[1] "Negative Bewertungen"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."
-msgstr "Noch niemand hat diesen Nutzer bewertet."
+msgstr "Noch niemand hat diesen Benutzer bewertet."
 
 #: modules/johncms/profile/templates/public/view.twig:208
 msgid "vote in the last 24 hours"

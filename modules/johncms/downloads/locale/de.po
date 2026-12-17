@@ -1027,7 +1027,7 @@ msgstr "Benutzer"
 
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "Users who upload files appear here."
-msgstr "Hier erscheinen Nutzer, die Dateien hochladen."
+msgstr "Hier erscheinen Benutzer, die Dateien hochladen."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:21
 msgid "File “%s” is uploaded"
@@ -1095,7 +1095,7 @@ msgstr "Noch keine Dateien"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "Files this user uploads appear here."
-msgstr "Hier erscheinen die Dateien, die dieser Nutzer hochlädt."
+msgstr "Hier erscheinen die Dateien, die dieser Benutzer hochlädt."
 
 #: modules/johncms/downloads/templates/public/view.twig:24
 msgid "published %s"
@@ -1485,7 +1485,7 @@ msgstr "Kommentare in den Downloads"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:31
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
-msgstr "Wenn die Kommentare deaktiviert sind, können sie nur Nutzer sehen, deren Rolle den Zugriff darauf ohnehin erlaubt."
+msgstr "Wenn die Kommentare deaktiviert sind, können sie nur Benutzer sehen, deren Rolle den Zugriff darauf ohnehin erlaubt."
 
 #: modules/johncms/downloads/templates/public/index.twig:32
 #: modules/johncms/downloads/templates/public/view.twig:215

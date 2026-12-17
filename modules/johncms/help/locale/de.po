@@ -228,11 +228,11 @@ msgstr "STRIKT VERBOTEN"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:34
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr "In öffentlichen Themen Unmut über das unangemessene Verhalten anderer Nutzer äußern oder die Arbeit der Moderatoren diskutieren. Nutze dafür private Nachrichten."
+msgstr "In öffentlichen Themen Unmut über das unangemessene Verhalten anderer Benutzer äußern oder die Arbeit der Moderatoren diskutieren. Nutze dafür private Nachrichten."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:35
 msgid "Register the nicknames having offensive tone for other users"
-msgstr "Benutzernamen registrieren, die andere Nutzer beleidigen könnten"
+msgstr "Benutzernamen registrieren, die andere Benutzer beleidigen könnten"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:41
 msgid "UNACCEPTABLE"
@@ -240,7 +240,7 @@ msgstr "NICHT ERWÜNSCHT"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr "Vollständige Beiträge des vorherigen Nutzers oder Beiträge zitieren, die bereits Zitate enthalten"
+msgstr "Vollständige Beiträge des vorherigen Benutzers oder Beiträge zitieren, die bereits Zitate enthalten"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"

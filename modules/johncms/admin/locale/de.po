@@ -53,7 +53,7 @@ msgstr "Schließen"
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:29
 #: modules/johncms/admin/templates/style-guide/examples/breadcrumbs.twig:5
 msgid "Admin Panel"
-msgstr "Admin-Panel"
+msgstr "Adminbereich"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The system update is not complete"
@@ -71,7 +71,7 @@ msgstr "Führe das Systemupdate aus, um die Moduldeklarationen abzugleichen und 
 
 #: themes/default/templates/admin/components/pending-migrations.twig:21
 msgid "Update the system"
-msgstr "Aktualisiere das System"
+msgstr "System aktualisieren"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:8
 #: modules/johncms/admin/templates/reaction-settings.twig:38
@@ -329,7 +329,7 @@ msgstr "Zurück zur Website"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
-msgstr "Entferne den Filter"
+msgstr "Filter entfernen"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:18
 msgid "Reset filters"
@@ -562,7 +562,7 @@ msgstr "Problemfälle"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:247
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:281
 msgid "Wrong data"
-msgstr "Falsche Daten"
+msgstr "Ungültige Daten"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:206
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:51
@@ -571,7 +571,7 @@ msgstr "Die Aufgabe wurde in die Warteschlange gestellt und startet innerhalb ei
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:223
 msgid "Install the module"
-msgstr "Installiere das Modul"
+msgstr "Modul installieren"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:224
 msgid "Switch the module on"
@@ -1038,7 +1038,7 @@ msgstr "Karma zurücksetzen"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:86
 msgid "Karma is cleared"
-msgstr "Karma wird gelöscht"
+msgstr "Karma zurückgesetzt"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:50
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:69
@@ -1055,7 +1055,7 @@ msgstr "Das Konto wartet nicht mehr auf Freischaltung."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:83
 msgid "Delete the registration"
-msgstr "Lösche die Registrierung"
+msgstr "Registrierung löschen"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:84
 msgid "The account is removed for good. Nobody has let it in yet, so it leaves nothing behind."
@@ -1142,7 +1142,7 @@ msgstr "Sperre gelöscht"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:157
 #: modules/johncms/admin/templates/user/bans.twig:21
 msgid "Clear the history"
-msgstr "Lösche den Verlauf"
+msgstr "Verlauf leeren"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:158
 msgid "Every ban that has run out or was lifted goes, with the karma it cost. The bans in force stay."
@@ -1187,7 +1187,7 @@ msgstr "Sperren"
 #: modules/johncms/admin/templates/users-cleanup.twig:74
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:10
 msgid "Delete inactive accounts"
-msgstr "Lösche inaktive Konten"
+msgstr "Inaktive Konten löschen"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:74
 #, php-format
@@ -1247,7 +1247,7 @@ msgstr "Passwort"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
-msgstr "Der Sicherheitscode ist nicht korrekt"
+msgstr "Der Sicherheitscode ist falsch"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:72
 #, php-format
@@ -1256,7 +1256,7 @@ msgstr "Zu viele Versuche. Versuche es in %s erneut."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:80
 msgid "Authorization failed"
-msgstr "Die Autorisierung ist fehlgeschlagen"
+msgstr "Anmeldung fehlgeschlagen"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:92
 msgid "You have not entered login"
@@ -1331,15 +1331,15 @@ msgstr "Benutzer haben sich heute registriert"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:29
 msgid "Find a user"
-msgstr "Finde einen Benutzer"
+msgstr "Benutzer finden"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:30
 msgid "Search by IP"
-msgstr "Suche nach IP"
+msgstr "Nach IP suchen"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:31
 msgid "Add an advertisement"
-msgstr "Füge eine Anzeige hinzu"
+msgstr "Anzeige hinzufügen"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:32
 msgid "Site settings"
@@ -1710,11 +1710,11 @@ msgstr "Farbe"
 
 #: modules/johncms/admin/templates/ad-form.twig:65
 msgid "Pick a color"
-msgstr "Wähle eine Farbe"
+msgstr "Farbe wählen"
 
 #: modules/johncms/admin/templates/ad-form.twig:70
 msgid "Six hexadecimal digits. Leave it empty to keep the color of the theme."
-msgstr "Sechs Hexadezimalziffern. Lass das Feld leer, damit der Link die Theme-Farbe erhält."
+msgstr "Sechs Hexadezimalziffern. Lass das Feld leer, damit der Link die Farbe des Designs erhält."
 
 #: modules/johncms/admin/templates/ad-form.twig:76
 #: modules/johncms/admin/templates/ads.twig:56
@@ -1759,7 +1759,7 @@ msgstr "Titel des Links"
 
 #: modules/johncms/admin/templates/ad-form.twig:108
 msgid "This is how the link looks on the site; the colors of the theme may differ."
-msgstr "So sieht der Link auf der Website aus; die Farben des Themes können abweichen."
+msgstr "So sieht der Link auf der Website aus; die Farben des Designs können abweichen."
 
 #: modules/johncms/admin/templates/ad-form.twig:115
 msgid "Who sees it"
@@ -1787,7 +1787,7 @@ msgstr "Kursiv"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Underline"
-msgstr "Unterstreichen"
+msgstr "Unterstrichen"
 
 #: modules/johncms/admin/templates/ads.twig:40
 #: modules/johncms/admin/templates/external-providers.twig:22
@@ -1934,7 +1934,7 @@ msgstr "Von %d:00 bis %d:00"
 
 #: modules/johncms/admin/templates/auth-log.twig:22
 msgid "Search the log"
-msgstr "Durchsuche das Protokoll"
+msgstr "Protokoll durchsuchen"
 
 #: modules/johncms/admin/templates/auth-log.twig:23
 msgid "Nickname, ID or IP"
@@ -1987,7 +1987,7 @@ msgstr "Spitzname oder ID"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
 msgid "Unban all"
-msgstr "Alle entbannen"
+msgstr "Alle Sperren aufheben"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
 msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
@@ -2007,7 +2007,7 @@ msgstr "Amnestie gewähren"
 
 #: modules/johncms/admin/templates/bans/results.twig:16
 msgid "Nobody is banned"
-msgstr "Keine Benutzer gesperrt."
+msgstr "Niemand ist gesperrt"
 
 #: modules/johncms/admin/templates/bans/results.twig:26
 #: modules/johncms/admin/templates/user/ban-dialog.twig:59
@@ -2077,15 +2077,15 @@ msgstr "Noch keine Kommentare"
 #: modules/johncms/admin/templates/comments.twig:24
 #: modules/johncms/admin/templates/index.twig:88
 msgid "Only the comments of the sections you moderate are shown here."
-msgstr "Hier werden nur die Kommentare der von dir moderierten Abschnitte angezeigt."
+msgstr "Hier werden nur die Kommentare der von dir moderierten Bereiche angezeigt."
 
 #: modules/johncms/admin/templates/comments/item.twig:14
 msgid "Deleted account"
-msgstr "Konto gelöscht"
+msgstr "Gelöschtes Konto"
 
 #: modules/johncms/admin/templates/comments/item.twig:22
 msgid "Open the comments"
-msgstr "Öffne die Kommentare"
+msgstr "Kommentare öffnen"
 
 #: modules/johncms/admin/templates/components/settings-field.twig:27
 #: modules/johncms/admin/templates/external-providers.twig:69
@@ -2113,7 +2113,7 @@ msgstr "Yandex Metrica"
 
 #: modules/johncms/admin/templates/counter-form.twig:41
 msgid "Seen only in the panel."
-msgstr "Nur im Admin-Panel sichtbar."
+msgstr "Nur im Adminbereich sichtbar."
 
 #: modules/johncms/admin/templates/counter-form.twig:44
 #: modules/johncms/admin/templates/counter-form.twig:65
@@ -2135,7 +2135,7 @@ msgstr "Nur nötig, wenn die Startseite einen eigenen Code hat: Der erste Code w
 
 #: modules/johncms/admin/templates/counter-form.twig:72
 msgid "The saved code, run apart from the panel. A counter that only sends statistics shows nothing here."
-msgstr "Vorschau des gespeicherten Codes außerhalb des Admin-Panels. Ein Zähler, der nur Statistiken übermittelt, zeigt hier nichts an."
+msgstr "Vorschau des gespeicherten Codes außerhalb des Adminbereichs. Ein Zähler, der nur Statistiken übermittelt, zeigt hier nichts an."
 
 #: modules/johncms/admin/templates/counter-form.twig:80
 msgid "Showing"
@@ -2279,7 +2279,7 @@ msgstr "noch nie"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:30
 msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:"
-msgstr "Mailversand, Bereinigungen und Aufgaben des Admin-Panels sind davon abhängig. Füge diese Zeile in die Crontab des Servers ein:"
+msgstr "Mailversand, Bereinigungen und Aufgaben des Adminbereichs sind davon abhängig. Füge diese Zeile in die Crontab des Servers ein:"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:32
 msgid "How to set up the scheduler"
@@ -2955,11 +2955,11 @@ msgstr "Es sind keine Reaktionen ausgewählt. Mitglieder können dann nicht reag
 
 #: modules/johncms/admin/templates/reaction-settings.twig:80
 msgid "Add a smiley"
-msgstr "Füge einen Smiley hinzu"
+msgstr "Smiley hinzufügen"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:81
 msgid "Search by code"
-msgstr "Suche nach Code"
+msgstr "Nach Code suchen"
 
 #: modules/johncms/admin/templates/role-form.twig:27
 msgid "Back"
@@ -2984,7 +2984,7 @@ msgstr "Kennung"
 #: modules/johncms/admin/templates/roles.twig:30
 #: modules/johncms/admin/templates/user-roles.twig:36
 msgid "Level"
-msgstr "Ebene"
+msgstr "Stufe"
 
 #: modules/johncms/admin/templates/role-form.twig:46
 msgid "This is a built-in role: its name and its level are fixed, because the code refers to them. What it may do is yours to change."
@@ -3006,7 +3006,7 @@ msgstr "Berechtigungen"
 
 #: modules/johncms/admin/templates/role-form.twig:90
 msgid "A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel."
-msgstr "Eine Rolle dieser Stufe hat unabhängig von den ausgewählten Berechtigungen Vollzugriff. Deshalb werden hier keine Berechtigungen angezeigt. So wird verhindert, dass du dich selbst aus dem Admin-Panel aussperrst."
+msgstr "Eine Rolle dieser Stufe hat unabhängig von den ausgewählten Berechtigungen Vollzugriff. Deshalb werden hier keine Berechtigungen angezeigt. So wird verhindert, dass du dich selbst aus dem Adminbereich aussperrst."
 
 #: modules/johncms/admin/templates/role-form.twig:125
 msgid "The role also carries permissions no installed module declares. They are kept as they are:"
@@ -3055,7 +3055,7 @@ msgstr "Ohne den Schrägstrich am Ende."
 
 #: modules/johncms/admin/templates/settings.twig:54
 msgid "Theme"
-msgstr "Theme"
+msgstr "Design"
 
 #: modules/johncms/admin/templates/settings.twig:62
 msgid "Site Email"
@@ -3079,7 +3079,7 @@ msgstr "Wird im Seitenkopf anstelle des Anfangsbuchstabens des Website-Namens an
 
 #: modules/johncms/admin/templates/settings.twig:84
 msgid "Remove the logo"
-msgstr "Entferne das Logo"
+msgstr "Logo entfernen"
 
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
@@ -3251,7 +3251,7 @@ msgstr "Jede Farbe ist als CSS-Variable definiert. Das helle und das dunkle Farb
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr "Schriften"
+msgstr "Typografie"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
@@ -3263,7 +3263,7 @@ msgstr "Symbole"
 
 #: modules/johncms/admin/templates/style-guide.twig:28
 msgid "Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include."
-msgstr "Lucide-Symbole aus dem Sprite des Admin-Panels. Ein Symbol übernimmt die Textfarbe seiner Umgebung. Klicke auf ein Symbol, um seinen Include-Code zu kopieren."
+msgstr "Lucide-Symbole aus dem Sprite des Adminbereichs. Ein Symbol übernimmt die Textfarbe seiner Umgebung. Klicke auf ein Symbol, um seinen Include-Code zu kopieren."
 
 #: modules/johncms/admin/templates/style-guide.twig:33
 msgid "Buttons"
@@ -3335,7 +3335,7 @@ msgstr "Listen von Datensätzen"
 
 #: modules/johncms/admin/templates/style-guide.twig:82
 msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
-msgstr "So ist eine Listenansicht im Admin-Panel aufgebaut. Kennzeichne ihre Bereiche mit data-live-list, damit Suche und Filter ohne Neuladen der Seite funktionieren. Siehe src/admin/js/live-list.ts."
+msgstr "So ist eine Listenansicht im Adminbereich aufgebaut. Kennzeichne ihre Bereiche mit data-live-list, damit Suche und Filter ohne Neuladen der Seite funktionieren. Siehe src/admin/js/live-list.ts."
 
 #: modules/johncms/admin/templates/style-guide.twig:87
 msgid "Lists and progress"
@@ -3574,7 +3574,7 @@ msgstr "Übersprungen"
 
 #: modules/johncms/admin/templates/system-check.twig:18
 msgid "Could not check"
-msgstr "Konnte nicht überprüft werden"
+msgstr "Prüfung nicht möglich"
 
 #: modules/johncms/admin/templates/system-check.twig:40
 msgid "Documentation"
@@ -3872,5 +3872,5 @@ msgstr[1] "%d Nachrichten"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"
-msgstr "Alles bestätigen"
+msgstr "Alle bestätigen"
 

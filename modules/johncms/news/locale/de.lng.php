@@ -114,7 +114,7 @@
       'Subsections' => 'Unterbereiche',
       'Sections' => 'Bereiche',
       'Search news…' => 'News durchsuchen …',
-      'Admin panel' => 'Administrationsbereich',
+      'Admin panel' => 'Adminbereich',
       'Section news' => 'News im Bereich',
       'The search didn\'t yield any results.' => 'Die Suche ergab keine Treffer.',
     ),

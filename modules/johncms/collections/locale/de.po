@@ -61,7 +61,7 @@ msgstr "Beziehungen oder Standardwerte von Feldern verhindern das Löschen. Entf
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:87
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:73
 msgid "Choose a section of this collection."
-msgstr "Wähle einen Abschnitt dieser Sammlung aus."
+msgstr "Wähle einen Bereich dieser Sammlung aus."
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:129
 msgid "Every selected item must still belong to this collection. Nothing was changed."
@@ -376,32 +376,32 @@ msgstr "Der Inhalt hat sich während des Löschens geändert. Prüfe die Anzahl 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:54
 #: modules/johncms/collections/templates/admin/collections.twig:44
 msgid "Sections"
-msgstr "Abschnitte"
+msgstr "Bereiche"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:126
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:94
 msgid "Use a JSON object of at most 1 MiB for section metadata."
-msgstr "Verwende für die Metadaten des Abschnitts ein JSON-Objekt mit maximal 1 MiB."
+msgstr "Verwende für die Metadaten des Bereichs ein JSON-Objekt mit maximal 1 MiB."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:128
 msgid "A section with this code already exists"
-msgstr "Ein Abschnitt mit diesem Code existiert bereits"
+msgstr "Ein Bereich mit diesem Code existiert bereits"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:160
 msgid "Delete section"
-msgstr "Abschnitt löschen"
+msgstr "Bereich löschen"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:161
 msgid "Are you sure you want to delete the section?"
-msgstr "Möchtest du den Abschnitt wirklich löschen?"
+msgstr "Möchtest du den Bereich wirklich löschen?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:162
 msgid "Nested sections will be deleted too."
-msgstr "Verschachtelte Abschnitte werden ebenfalls gelöscht."
+msgstr "Verschachtelte Bereiche werden ebenfalls gelöscht."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:165
 msgid "Subsections"
-msgstr "Unterabschnitte"
+msgstr "Unterbereiche"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:166
 msgid "Items in the subtree"
@@ -413,7 +413,7 @@ msgstr "Wähle, ob du die Einträge löschen oder verschieben möchtest."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:258
 msgid "Items of the section"
-msgstr "Einträge des Abschnitts"
+msgstr "Einträge des Bereichs"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:259
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:71
@@ -422,17 +422,17 @@ msgstr "Neuer Eintrag"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:260
 msgid "New subsection"
-msgstr "Neuer Unterabschnitt"
+msgstr "Neuer Unterbereich"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 msgid "Edit section"
-msgstr "Abschnitt bearbeiten"
+msgstr "Bereich bearbeiten"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 #: modules/johncms/collections/templates/admin/sections.twig:16
 #: modules/johncms/collections/templates/admin/sections.twig:31
 msgid "New section"
-msgstr "Neuer Abschnitt"
+msgstr "Neuer Bereich"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:121
 msgid "A collection with this code already exists"
@@ -455,7 +455,7 @@ msgstr "Sammlung löschen"
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:157
 #: modules/johncms/collections/templates/admin/collection/settings.twig:23
 msgid "The collection is deleted with all its items, sections and fields. This cannot be undone."
-msgstr "Die Sammlung wird mit allen Einträgen, Abschnitten und Feldern gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden."
+msgstr "Die Sammlung wird mit allen Einträgen, Bereichen und Feldern gelöscht. Dieser Vorgang kann nicht rückgängig gemacht werden."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:210
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:312
@@ -502,7 +502,7 @@ msgstr "Das Feld %s in %s fehlt. Führe system:update aus und löse Konflikte be
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:156
 #, php-format
 msgid "Field %s in %s belongs to the administrator. Rename this custom field before updating."
-msgstr "Das Feld %s in %s gehört zum Administrationsbereich. Benenne dieses benutzerdefinierte Feld vor dem Update um."
+msgstr "Das Feld %s in %s wurde vom Administrator angelegt. Benenne dieses benutzerdefinierte Feld vor dem Update um."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:158
 #, php-format
@@ -522,11 +522,11 @@ msgstr "Das Feld %s in %s entspricht nicht seiner Deklaration. Führe system:upd
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:39
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:64
 msgid "The section does not belong to this collection or no longer exists."
-msgstr "Der Abschnitt gehört nicht zu dieser Sammlung oder existiert nicht mehr."
+msgstr "Der Bereich gehört nicht zu dieser Sammlung oder existiert nicht mehr."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:47
 msgid "Sections are referenced by another collection. Fix these links before deleting."
-msgstr "Andere Sammlungen verweisen auf diese Abschnitte. Behebe diese Verknüpfungen, bevor du sie löschst."
+msgstr "Andere Sammlungen verweisen auf diese Bereiche. Behebe diese Verknüpfungen, bevor du sie löschst."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:78
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:52
@@ -774,7 +774,7 @@ msgstr "Aufrufe"
 #: modules/johncms/collections/templates/admin/section-form.twig:27
 #: modules/johncms/collections/templates/admin/sections.twig:39
 msgid "Section"
-msgstr "Abschnitt"
+msgstr "Bereich"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 msgid "Author ID"
@@ -875,7 +875,7 @@ msgstr "Einträge veröffentlichen"
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:35
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:42
 msgid "Manage sections"
-msgstr "Abschnitte verwalten"
+msgstr "Bereiche verwalten"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:45
 msgid "Manage the collections"
@@ -985,7 +985,7 @@ msgstr "Sortierung"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:260
 msgid "All sections"
-msgstr "Alle Abschnitte"
+msgstr "Alle Bereiche"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:261
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
@@ -993,7 +993,7 @@ msgstr "Alle Abschnitte"
 #: modules/johncms/collections/templates/admin/items-results.twig:37
 #: modules/johncms/collections/templates/admin/items.twig:64
 msgid "Without a section"
-msgstr "Ohne Abschnitt"
+msgstr "Ohne Bereich"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:287
 #: modules/johncms/collections/templates/admin/collections.twig:46
@@ -1026,15 +1026,15 @@ msgstr "Eintrag nicht gefunden."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:38
 msgid "Choose a destination section of this collection outside the deleted subtree."
-msgstr "Wähle einen Zielabschnitt dieser Sammlung außerhalb des zu löschenden Teilbaums aus."
+msgstr "Wähle einen Zielbereich dieser Sammlung außerhalb des zu löschenden Teilbaums aus."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:46
 msgid "Item codes conflict in the destination. Rename the conflicting items or choose another section."
-msgstr "Die Eintragscodes sind im Zielabschnitt nicht eindeutig. Benenne die betroffenen Einträge um oder wähle einen anderen Abschnitt aus."
+msgstr "Die Eintragscodes sind im Zielbereich nicht eindeutig. Benenne die betroffenen Einträge um oder wähle einen anderen Bereich aus."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:60
 msgid "A destination is only allowed when moving items."
-msgstr "Ein Zielabschnitt ist nur beim Verschieben von Einträgen zulässig."
+msgstr "Ein Zielbereich ist nur beim Verschieben von Einträgen zulässig."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionUseCase.php:39
 msgid "Other collections have relation fields targeting this collection. Remove or retarget those fields before deleting it."
@@ -1102,7 +1102,7 @@ msgstr "Wähle einen vorhandenen Eintrag der Zielsammlung aus."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:75
 msgid "A section cannot be moved into itself or its descendants."
-msgstr "Ein Abschnitt kann nicht in sich selbst oder einen seiner Unterabschnitte verschoben werden."
+msgstr "Ein Bereich kann nicht in sich selbst oder einen seiner Unterbereiche verschoben werden."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:83
 #, php-format
@@ -1111,7 +1111,7 @@ msgstr "Die Kurzbeschreibung darf höchstens %d Zeichen umfassen."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:86
 msgid "The section description must not exceed 65535 bytes."
-msgstr "Die Abschnittsbeschreibung darf höchstens 65535 Byte umfassen."
+msgstr "Die Bereichsbeschreibung darf höchstens 65535 Byte umfassen."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:47
 msgid "The identity of a module-owned collection cannot be changed here."
@@ -1180,7 +1180,7 @@ msgstr "Die Einträge werden deaktiviert. Ihre Veröffentlichungsdaten bleiben e
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
 msgid "Destination section: %s"
-msgstr "Zielabschnitt: %s"
+msgstr "Zielbereich: %s"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:37
 msgid "Selected records and their associated data will be deleted permanently."
@@ -1336,11 +1336,11 @@ msgstr "Struktur"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:183
 msgid "Use sections"
-msgstr "Abschnitte verwenden"
+msgstr "Bereiche verwenden"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:184
 msgid "Items are grouped into a tree of sections, and the sections become a part of their address."
-msgstr "Einträge werden in einer Abschnittsstruktur gruppiert, und die Abschnitte werden Teil ihrer Adresse."
+msgstr "Einträge werden in einer Bereichsstruktur gruppiert, und die Bereiche werden Teil ihrer Adresse."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:188
 msgid "Items per page"
@@ -1682,7 +1682,7 @@ msgstr "Beziehungen werden beim Löschen von Einträgen bereinigt. Beim Verschie
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:57
 msgid "Items of this section and its subsections"
-msgstr "Einträge dieses Abschnitts und seiner Unterabschnitte"
+msgstr "Einträge dieses Bereichs und seiner Unterbereiche"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:59
 msgid "Choose an action"
@@ -1694,19 +1694,19 @@ msgstr "Alle Einträge im Teilbaum unwiderruflich löschen"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:61
 msgid "Move all items to another section"
-msgstr "Alle Einträge in einen anderen Abschnitt verschieben"
+msgstr "Alle Einträge in einen anderen Bereich verschieben"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:65
 msgid "Destination section (when moving items)"
-msgstr "Zielabschnitt (beim Verschieben von Einträgen)"
+msgstr "Zielbereich (beim Verschieben von Einträgen)"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:67
 msgid "Choose a section"
-msgstr "Abschnitt auswählen"
+msgstr "Bereich auswählen"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:72
 msgid "All nested sections will be deleted. Moved items keep their codes, publication settings and values; visibility follows the destination section."
-msgstr "Alle verschachtelten Abschnitte werden gelöscht. Verschobene Einträge behalten ihre Codes, Veröffentlichungseinstellungen und Werte; ihre Sichtbarkeit richtet sich nach dem Zielabschnitt."
+msgstr "Alle verschachtelten Bereiche werden gelöscht. Verschobene Einträge behalten ihre Codes, Veröffentlichungseinstellungen und Werte; ihre Sichtbarkeit richtet sich nach dem Zielbereich."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:19
 msgid "This field is managed by its module. Change its declaration in code."
@@ -2010,7 +2010,7 @@ msgstr "Ändere den Suchbegriff oder setze die Filter zurück."
 
 #: modules/johncms/collections/templates/admin/items-results.twig:37
 msgid "Destination section for moving"
-msgstr "Zielabschnitt für das Verschieben"
+msgstr "Zielbereich für das Verschieben"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:38
 msgid "Continue"
@@ -2082,7 +2082,7 @@ msgstr "Kurzbeschreibung"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:44
 msgid "Plain text of a sentence or two, under the heading of the section and on its card in the list."
-msgstr "Ein oder zwei Sätze als Fließtext, die unter der Abschnittsüberschrift und auf der zugehörigen Karte in der Liste erscheinen."
+msgstr "Ein oder zwei Sätze als Fließtext, die unter der Bereichsüberschrift und auf der zugehörigen Karte in der Liste erscheinen."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta title"
@@ -2090,15 +2090,15 @@ msgstr "Meta-Titel"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:55
 msgid "Section metadata (JSON)"
-msgstr "Abschnittsmetadaten (JSON)"
+msgstr "Bereichsmetadaten (JSON)"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:57
 msgid "A JSON object with custom section settings. Use {} to clear it."
-msgstr "Ein JSON-Objekt mit benutzerdefinierten Abschnittseinstellungen. Verwende {}, um es zu leeren."
+msgstr "Ein JSON-Objekt mit benutzerdefinierten Bereichseinstellungen. Verwende {}, um es zu leeren."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:72
 msgid "Inside"
-msgstr "Übergeordneter Abschnitt"
+msgstr "Übergeordneter Bereich"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:75
 msgid "The top of the collection"
@@ -2106,23 +2106,23 @@ msgstr "Oberste Ebene der Sammlung"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:84
 msgid "The smaller the number, the higher the section among its neighbours."
-msgstr "Je kleiner die Zahl, desto weiter oben steht der Abschnitt in der Liste auf derselben Ebene."
+msgstr "Je kleiner die Zahl, desto weiter oben steht der Bereich in der Liste auf derselben Ebene."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:90
 msgid "A turned off section and what stands in it are not shown on the site."
-msgstr "Ein deaktivierter Abschnitt und alles darin werden auf der Website nicht angezeigt."
+msgstr "Ein deaktivierter Bereich und alles darin werden auf der Website nicht angezeigt."
 
 #: modules/johncms/collections/templates/admin/sections.twig:25
 msgid "There are no sections yet"
-msgstr "Es gibt noch keine Abschnitte"
+msgstr "Es gibt noch keine Bereiche"
 
 #: modules/johncms/collections/templates/admin/sections.twig:26
 msgid "Sections group the items into a tree and become a part of their address on the site."
-msgstr "Abschnitte gruppieren Einträge in einer Baumstruktur und werden Teil ihrer Adresse auf der Website."
+msgstr "Bereiche gruppieren Einträge in einer Baumstruktur und werden Teil ihrer Adresse auf der Website."
 
 #: modules/johncms/collections/templates/admin/sections.twig:65
 msgid "Own: %s"
-msgstr "Einträge im Abschnitt: %s"
+msgstr "Einträge im Bereich: %s"
 
 #: modules/johncms/collections/templates/admin/sections.twig:70
 msgid "Shown"

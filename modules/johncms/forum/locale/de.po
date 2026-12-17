@@ -699,7 +699,7 @@ msgstr "Hier in der Liste"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:101
 msgid "Looking forum files"
-msgstr "Durchsucht die Forumdateien"
+msgstr "Sieht sich die Forumdateien an"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:102
 msgid "In the unreads"
@@ -1766,7 +1766,7 @@ msgstr "Leeren"
 
 #: modules/johncms/forum/templates/public/search.twig:105
 msgid "Clear history"
-msgstr "Verlauf löschen"
+msgstr "Verlauf leeren"
 
 #: modules/johncms/forum/templates/public/section.twig:26
 msgid "Section Files"

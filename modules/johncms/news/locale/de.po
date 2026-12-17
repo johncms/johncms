@@ -458,7 +458,7 @@ msgstr "News durchsuchen …"
 
 #: modules/johncms/news/templates/public/index.twig:52
 msgid "Admin panel"
-msgstr "Administrationsbereich"
+msgstr "Adminbereich"
 
 #: modules/johncms/news/templates/public/index.twig:61
 msgid "Section news"

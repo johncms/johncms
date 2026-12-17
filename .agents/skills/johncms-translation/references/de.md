@@ -41,7 +41,7 @@ Already in the translations of the project.
 | registration | Registrierung | |
 | role | Rolle | |
 | search | suchen | |
-| section | Bereich | |
+| section | Bereich | the forum, downloads, library, collections |
 | settings | Einstellungen | |
 | sign in | anmelden | |
 | sign out | abmelden | |
@@ -63,7 +63,10 @@ Use these instead of what a file may still say.
 | admin panel | Adminbereich | `Administrationsbereich`, `Admin-Panel` |
 | user | Benutzer | `Nutzer` |
 | ignore list | Blockierliste | `Ignorierliste`: the interface speaks of blocked users |
-| theme | Design | `Theme` |
+| theme | Design | `Theme`, `Theme-Farbe` |
+| section | Bereich | `Abschnitt` |
+| clear (a history, a list) | leeren | `löschen` |
+| a button or a heading of an action | infinitive: `Filter entfernen` | the `du` imperative: `Entferne den Filter` |
 | `Registered on the site` (what a visitor is doing now) | Registriert sich auf der Website | `Auf der Website registriert` |
 
 ## Proposed terms
