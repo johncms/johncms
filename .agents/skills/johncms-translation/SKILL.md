@@ -31,6 +31,13 @@ The conventions of each target locale are:
 | `fa` | Persian; use `شما`. |
 | `et` | Estonian; use `sina`. |
 | `sr` | Serbian in Latin script, ekavian; use `vi`. |
+| `kk` | Kazakh in Cyrillic script; use `сіз`. |
+| `uz` | Uzbek in Latin script; use `siz` and write `oʻ`, `gʻ` with `ʻ` (U+02BB). |
+| `ky` | Kyrgyz in Cyrillic script; use `сиз`. |
+| `az` | Azerbaijani in Latin script; use `siz`. |
+| `tk` | Turkmen in Latin script; use `siz`. |
+| `ka` | Georgian; use `თქვენ`. |
+| `bn` | Bengali as written in Bangladesh; use `আপনি`. |
 
 A profile does not mean the language is installed: `es` and `nl` have no files in the repository yet. When `system/locale/<locale>.ini` does not exist, do not create the files yourself: say so and point to "Languages of the CMS" in the localization guide.
 
