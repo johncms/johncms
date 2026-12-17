@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Tests\Unit\Users;
 
-use Gettext\Translator;
 use Gettext\TranslatorFunctions;
 use Johncms\Auth\Authorization\CorePermissions;
+use Johncms\System\i18n\Translator;
 use Johncms\Users\UserPlaceFormatter;
 use Johncms\Users\VisitorPlaceProviderInterface;
 use PHPUnit\Framework\TestCase;
@@ -15,15 +15,18 @@ use Twig\Markup;
 
 final class UserPlaceFormatterTest extends TestCase
 {
+    private Translator $translator;
+
     protected function setUp(): void
     {
         // The dictionary of places is written with d__().
-        TranslatorFunctions::register(new Translator());
+        $this->translator = new Translator();
+        TranslatorFunctions::register($this->translator);
     }
 
     public function testAModuleNamesThePlacesOfItsOwnBeforeTheDictionaryIsAsked(): void
     {
-        $formatter = new UserPlaceFormatter(new FakeAccessChecker(), [
+        $formatter = new UserPlaceFormatter(new FakeAccessChecker(), $this->translator, [
             $this->provider('/forum', 'In the topic of the forum'),
         ]);
 
@@ -32,7 +35,7 @@ final class UserPlaceFormatterTest extends TestCase
 
     public function testAPlaceNoModuleClaimsIsLookedUpInTheDictionary(): void
     {
-        $formatter = new UserPlaceFormatter(new FakeAccessChecker(), [
+        $formatter = new UserPlaceFormatter(new FakeAccessChecker(), $this->translator, [
             $this->provider('/forum', 'In the topic of the forum'),
         ]);
 
@@ -42,13 +45,27 @@ final class UserPlaceFormatterTest extends TestCase
     public function testClubPlacesAreDisplayedAsThePublicGuestbook(): void
     {
         foreach ([[], [CorePermissions::USERS_ORIGIN_VIEW]] as $permissions) {
-            $formatter = new UserPlaceFormatter(new FakeAccessChecker($permissions), []);
+            $formatter = new UserPlaceFormatter(new FakeAccessChecker($permissions), $this->translator, []);
 
             $guestbook = (string) $formatter->format('/guestbook/');
             self::assertStringContainsString('/guestbook/"', $guestbook);
             self::assertSame($guestbook, (string) $formatter->format('/admin-club/'));
             self::assertSame($guestbook, (string) $formatter->format('/admin-club/edit?id=10'));
         }
+    }
+
+    public function testTheDictionaryFollowsAChangeOfTheLocale(): void
+    {
+        $this->translator->addTranslationDomain(Translator::SYSTEM_DOMAIN, ROOT_PATH . 'system/locale');
+        $formatter = new UserPlaceFormatter(new FakeAccessChecker(), $this->translator, []);
+
+        $this->translator->setLocale('ru');
+        $russian = (string) $formatter->format('/guestbook/');
+        $this->translator->setLocale('en');
+        $english = (string) $formatter->format('/guestbook/');
+
+        self::assertStringContainsString('>Гостевая<', $russian);
+        self::assertStringContainsString('>Guestbook<', $english);
     }
 
     private function provider(string $prefix, string $name): VisitorPlaceProviderInterface

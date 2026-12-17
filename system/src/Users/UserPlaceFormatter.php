@@ -14,6 +14,7 @@ namespace Johncms\Users;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
+use Johncms\System\i18n\Translator;
 use Johncms\Utils\PlainTextFormatter;
 use Twig\Markup;
 
@@ -25,14 +26,20 @@ use Twig\Markup;
  */
 final class UserPlaceFormatter implements UserPlaceFormatterInterface
 {
-    /** @var array<string, string>|null */
-    private ?array $places = null;
+    /**
+     * The dictionary per locale: its labels are translated when the file is read, and a shared
+     * service outlives the locale of one request.
+     *
+     * @var array<string, array<string, string>>
+     */
+    private array $places = [];
 
     /**
      * @param iterable<VisitorPlaceProviderInterface> $providers
      */
     public function __construct(
         private readonly AccessCheckerInterface $accessChecker,
+        private readonly Translator $translator,
         private readonly iterable $providers,
     ) {
     }
@@ -85,8 +92,9 @@ final class UserPlaceFormatter implements UserPlaceFormatterInterface
      */
     private function getPlaces(): array
     {
-        if ($this->places !== null) {
-            return $this->places;
+        $locale = $this->translator->getLocale();
+        if (isset($this->places[$locale])) {
+            return $this->places[$locale];
         }
 
         $places = require CONFIG_PATH . 'places.global.php';
@@ -96,8 +104,8 @@ final class UserPlaceFormatter implements UserPlaceFormatterInterface
             $places = array_merge($places, require $localFile);
         }
 
-        $this->places = $places;
+        $this->places[$locale] = $places;
 
-        return $this->places;
+        return $places;
     }
 }
