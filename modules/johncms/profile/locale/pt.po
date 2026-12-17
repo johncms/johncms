@@ -543,7 +543,7 @@ msgstr "Bloqueado por:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:47
 msgid "Time:"
-msgstr "Data:"
+msgstr "Duração:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:51
 msgid "Remains:"
@@ -625,7 +625,7 @@ msgstr "Total:"
 #: modules/johncms/profile/templates/public/components/message-row.twig:13
 #: modules/johncms/profile/templates/public/components/topic-row.twig:13
 msgid "To message"
-msgstr "Enviar mensagem"
+msgstr "Ir para a publicação"
 
 #: modules/johncms/profile/templates/public/edit.twig:29
 msgid "Delete the avatar?"

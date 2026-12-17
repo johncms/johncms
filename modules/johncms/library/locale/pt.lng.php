@@ -78,7 +78,7 @@
       'JavaScript basics' => 'Noções básicas de JavaScript',
       'Variables and functions' => 'Variáveis e funções',
       '<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>' => '<p>JavaScript é executado no navegador e torna as páginas interativas. Vamos começar com variáveis e funções.</p>',
-      'An autumn evening' => 'Uma tarde de outono',
+      'An autumn evening' => 'Uma noite de outono',
       'A short story' => 'Um conto',
       '<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>' => '<p>Uma chuva morna de outono caía do lado de fora da janela, e a cidade mergulhava lentamente no crepúsculo.</p>',
       'My first article' => 'Meu primeiro artigo',
@@ -131,7 +131,7 @@
         0 => '%s voto',
         1 => '%s votos',
       ),
-      'Read' => 'Ler',
+      'Read' => 'Leituras',
       'Comments' => 'Comentários',
       '%s article' => 
       array (

@@ -1117,7 +1117,7 @@ msgstr "Usuário banido"
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:50
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:46
 msgid "Lift the ban"
-msgstr "Suspender o banimento"
+msgstr "Remover o banimento"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:122
 msgid "The ban ends now. Its record stays in the history."
@@ -1295,7 +1295,7 @@ msgstr "Endereços que podem estar tentando adivinhar senhas"
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
 msgid "Users on registration"
-msgstr "Usuários em cadastro"
+msgstr "Cadastros pendentes"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
@@ -1987,7 +1987,7 @@ msgstr "Apelido ou ID"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
 msgid "Unban all"
-msgstr "Suspender todos os banimentos"
+msgstr "Remover todos os banimentos"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
 msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
@@ -2553,7 +2553,7 @@ msgstr "Contato para denúncias"
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:40
 msgid "Registered"
-msgstr "Registrado"
+msgstr "Cadastrado"
 
 #: modules/johncms/admin/templates/ip-whois.twig:57
 #: modules/johncms/online/templates/public/components/ip-details.twig:41
@@ -3251,7 +3251,7 @@ msgstr "Cada cor é uma propriedade personalizada. Os temas claro e escuro difer
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr "Tipo"
+msgstr "Tipografia"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."

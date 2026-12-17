@@ -101,7 +101,7 @@ msgstr "Última visita"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
-msgstr "Mudanças de página"
+msgstr "Páginas visitadas"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"

@@ -409,7 +409,7 @@ msgstr "<p>JavaScript é executado no navegador e torna as páginas interativas.
 
 #: modules/johncms/library/src/Install/Installer.php:84
 msgid "An autumn evening"
-msgstr "Uma tarde de outono"
+msgstr "Uma noite de outono"
 
 #: modules/johncms/library/src/Install/Installer.php:85
 msgid "A short story"
@@ -605,7 +605,7 @@ msgstr[1] "%s votos"
 
 #: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
-msgstr "Ler"
+msgstr "Leituras"
 
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30

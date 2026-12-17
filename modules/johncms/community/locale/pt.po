@@ -86,7 +86,7 @@ msgstr "Mais ativos no livro de visitas"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
 msgid "Most commentators"
-msgstr "Mais comentaristas"
+msgstr "Quem mais comentou"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
 msgid "Best Karma"

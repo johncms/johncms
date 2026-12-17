@@ -527,7 +527,7 @@ msgstr "Não há novidades neste fórum no período selecionado"
 #: modules/johncms/forum/templates/homepage/latest.twig:10
 #: modules/johncms/forum/templates/public/components/header.twig:19
 msgid "Unread"
-msgstr "Não lido"
+msgstr "Não lidos"
 
 #: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:50
 #: modules/johncms/forum/templates/public/index.twig:47
@@ -699,7 +699,7 @@ msgstr "Aqui, na lista"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:101
 msgid "Looking forum files"
-msgstr "Pesquisar arquivos do fórum"
+msgstr "Vendo os arquivos do fórum"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:102
 msgid "In the unreads"

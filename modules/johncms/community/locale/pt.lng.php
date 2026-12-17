@@ -19,7 +19,7 @@
       'Comments' => 'Comentários',
       'Karma' => 'Carma',
       'Most active in Guestbook' => 'Mais ativos no livro de visitas',
-      'Most commentators' => 'Mais comentaristas',
+      'Most commentators' => 'Quem mais comentou',
       'Best Karma' => 'Melhor carma',
       'Most active in Forum' => 'Mais ativos no fórum',
       'Back' => 'Voltar',
