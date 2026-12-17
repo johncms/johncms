@@ -30,7 +30,7 @@ msgstr "Pengunjung"
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
 #: modules/johncms/online/templates/public/components/filters.twig:2
 msgid "Online"
-msgstr "Aktif"
+msgstr "Online"
 
 #: modules/johncms/online/src/Application/Controllers/HistoryController.php:28
 #: modules/johncms/online/src/Application/FiltersBuilder.php:21
@@ -40,7 +40,7 @@ msgstr "Riwayat"
 #: modules/johncms/online/src/Application/Controllers/IndexController.php:28
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Who is online?"
-msgstr "Siapa yang Aktif?"
+msgstr "Siapa yang sedang online?"
 
 #: modules/johncms/online/src/Application/Controllers/IpController.php:29
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:36
@@ -52,7 +52,7 @@ msgstr "Aktivitas IP"
 #: modules/johncms/online/templates/public/ip.twig:28
 #: modules/johncms/online/templates/public/layout.twig:31
 msgid "IP details"
-msgstr ""
+msgstr "Rincian IP"
 
 #: modules/johncms/online/src/Application/FiltersBuilder.php:20
 #: modules/johncms/online/templates/homepage/users.twig:8
@@ -69,31 +69,31 @@ msgstr "Pengunjung"
 
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Full list"
-msgstr ""
+msgstr "Daftar lengkap"
 
 #: modules/johncms/online/templates/homepage/users.twig:22
 msgid "No members online"
-msgstr ""
+msgstr "Tidak ada pengguna yang sedang online"
 
 #: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
-msgstr ""
+msgstr "Pengguna yang sedang menjelajahi situs akan muncul di sini."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:15
 msgid "Copy IP"
-msgstr ""
+msgstr "Salin IP"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:70
 msgid "Whois lookup is unavailable. Try again later."
-msgstr ""
+msgstr "Pencarian Whois tidak tersedia. Coba lagi nanti."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:82
 msgid "User-Agents for this IP in the last 5 minutes"
-msgstr ""
+msgstr "User-Agent untuk alamat IP ini dalam 5 menit terakhir"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:96
 msgid "No User-Agents recorded in the last 5 minutes."
-msgstr ""
+msgstr "Tidak ada User-Agent yang tercatat dalam 5 menit terakhir."
 
 #: modules/johncms/online/templates/public/components/user-row.twig:3
 msgid "Last visit"
@@ -101,28 +101,28 @@ msgstr "Kunjungan terakhir"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
-msgstr ""
+msgstr "Peralihan halaman"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"
-msgstr ""
+msgstr "Terakhir aktif %s detik yang lalu"
 
 #: modules/johncms/online/templates/public/ip.twig:10
 msgid "Page requests and distinct User-Agents over the last 5 minutes."
-msgstr ""
+msgstr "Permintaan halaman dan User-Agent unik dalam 5 menit terakhir."
 
 #: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
-msgstr[0] ""
+msgstr[0] "%s permintaan / 5 menit"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
-msgstr ""
+msgstr "Jumlah User-Agent berbeda dari permintaan 5 menit terakhir: %s"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "%s UA / 5 min"
-msgstr ""
+msgstr "%s User-Agent / 5 menit"
 
 #: modules/johncms/online/templates/public/ip.twig:36
 #: modules/johncms/online/templates/public/users.twig:28
@@ -131,25 +131,25 @@ msgstr "Daftar kosong"
 
 #: modules/johncms/online/templates/public/layout.twig:15
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #: modules/johncms/online/templates/public/layout.twig:46
 msgid "Could not load IP details."
-msgstr ""
+msgstr "Tidak dapat memuat rincian IP."
 
 #: modules/johncms/online/templates/public/layout.twig:47
 msgid "Open IP details page"
-msgstr ""
+msgstr "Buka halaman rincian IP"
 
 #: modules/johncms/online/templates/public/users.twig:11
 msgid "Users who visited in the last two days and are no longer online."
-msgstr ""
+msgstr "Pengguna yang berkunjung dalam dua hari terakhir dan sudah tidak online."
 
 #: modules/johncms/online/templates/public/users.twig:13
 msgid "Guest sessions active in the last 5 minutes."
-msgstr ""
+msgstr "Sesi pengunjung yang aktif dalam 5 menit terakhir."
 
 #: modules/johncms/online/templates/public/users.twig:15
 msgid "Registered users active in the last 5 minutes."
-msgstr ""
+msgstr "Pengguna terdaftar yang aktif dalam 5 menit terakhir."
 
