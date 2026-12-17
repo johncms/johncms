@@ -86,11 +86,11 @@ msgstr "Più attivi nel guestbook"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
 msgid "Most commentators"
-msgstr "Più commenti"
+msgstr "Chi ha commentato di più"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
 msgid "Best Karma"
-msgstr "Karma più alta"
+msgstr "Karma più alto"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:72
 msgid "Most active in Forum"
@@ -140,7 +140,7 @@ msgstr[1] "punti"
 #: modules/johncms/community/templates/public/index.twig:16
 #: modules/johncms/community/templates/public/top.twig:14
 msgid "Top Activity"
-msgstr "Attività più alta"
+msgstr "I più attivi"
 
 #: modules/johncms/community/templates/public/search.twig:25
 msgid "No users found"

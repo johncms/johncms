@@ -26,7 +26,7 @@ msgstr "Nuova risposta nel forum"
 #: config/notifications.global.php:46
 #, php-format
 msgid "<a href=\"%s\">User <b>%s</b> responded to your message in the topic %s</a>"
-msgstr "<a href=\"%s\">L’utente <b>%s</b> ha risposto al tuo messaggio nell’argomento %s</a>"
+msgstr "<a href=\"%s\">L’utente <b>%s</b> ha risposto al tuo messaggio nella discussione %s</a>"
 
 #: config/notifications.global.php:54
 #: system/src/Comments/CommentWordingDTO.php:57
@@ -91,19 +91,19 @@ msgstr "Reazioni ai tuoi post"
 #: config/notifications.global.php:115
 #, php-format
 msgid "<b>%s</b> reacted to your post in the topic %s"
-msgstr "<b>%s</b> ha reagito al tuo post nell’argomento %s"
+msgstr "<b>%s</b> ha reagito al tuo post nella discussione %s"
 
 #: config/notifications.global.php:116
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your post in the topic %s"
-msgstr "<b>%s</b> e <b>%s</b> hanno reagito al tuo post nell’argomento %s"
+msgstr "<b>%s</b> e <b>%s</b> hanno reagito al tuo post nella discussione %s"
 
 #: config/notifications.global.php:117
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
-msgstr[0] "<b>%2$s</b> e %1$d altra persona ha reagito al tuo post nell’argomento %3$s"
-msgstr[1] "<b>%2$s</b> e altre %1$d persone hanno reagito al tuo post nell’argomento %3$s"
+msgstr[0] "<b>%2$s</b> e %1$d altra persona ha reagito al tuo post nella discussione %3$s"
+msgstr[1] "<b>%2$s</b> e altre %1$d persone hanno reagito al tuo post nella discussione %3$s"
 
 #: config/notifications.global.php:129
 msgid "Reactions to your comments"
@@ -153,11 +153,11 @@ msgstr "Karma"
 
 #: config/notifications.global.php:167
 msgid "New vote in karma"
-msgstr "Nuovo voto nella karma"
+msgstr "Nuovo voto al karma"
 
 #: config/notifications.global.php:168
 msgid "User <b>#user_name#</b> voted in <a href=\"#karma_url#\">your karma</a>."
-msgstr "L’utente <b>#user_name#</b> ha votato nella <a href=\"#karma_url#\">tua karma</a>."
+msgstr "L’utente <b>#user_name#</b> ha votato il <a href=\"#karma_url#\">tuo karma</a>."
 
 #: config/places.global.php:12
 msgid "On the Homepage"
@@ -1661,7 +1661,7 @@ msgstr "Parametri"
 
 #: themes/default/templates/components/debug.twig:29
 msgid "Time"
-msgstr "Ora"
+msgstr "Durata"
 
 #: themes/default/templates/components/editor.twig:24
 msgid "Smilies"

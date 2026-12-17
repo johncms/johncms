@@ -131,7 +131,7 @@
         0 => '%s voto',
         1 => '%s voti',
       ),
-      'Read' => 'Leggi',
+      'Read' => 'Letture',
       'Comments' => 'Commenti',
       '%s article' => 
       array (

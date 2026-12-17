@@ -465,7 +465,7 @@ msgstr "Non è consentito votare gli amministratori"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:56
 msgid "Cheating karma is forbidden"
-msgstr "È vietato manipolare la karma"
+msgstr "È vietato manipolare il karma"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:62
 #, php-format
@@ -625,7 +625,7 @@ msgstr "Totale:"
 #: modules/johncms/profile/templates/public/components/message-row.twig:13
 #: modules/johncms/profile/templates/public/components/topic-row.twig:13
 msgid "To message"
-msgstr "Vai ai messaggi"
+msgstr "Vai al messaggio"
 
 #: modules/johncms/profile/templates/public/edit.twig:29
 msgid "Delete the avatar?"
@@ -768,7 +768,7 @@ msgstr "Note dell’amministratore"
 
 #: modules/johncms/profile/templates/public/edit.twig:246
 msgid "Prohibit Karma"
-msgstr "Disattiva la karma"
+msgstr "Disattiva il karma"
 
 #: modules/johncms/profile/templates/public/edit.twig:250
 msgid "Reset User options to default"
@@ -844,7 +844,7 @@ msgstr "Vuoi davvero eliminare tutti i commenti su questo utente?"
 #: modules/johncms/profile/templates/public/karma.twig:65
 #: modules/johncms/profile/templates/public/karma.twig:67
 msgid "Reset Karma"
-msgstr "Reimposta la karma"
+msgstr "Reimposta il karma"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:26
 msgid "Unavailable"
@@ -944,7 +944,7 @@ msgstr "Impostazioni dell’ora"
 #: modules/johncms/profile/templates/public/settings.twig:27
 #: modules/johncms/profile/templates/public/settings.twig:35
 msgid "Shift of time"
-msgstr "Fuso orario"
+msgstr "Differenza oraria"
 
 #: modules/johncms/profile/templates/public/settings.twig:38
 msgid "System time"

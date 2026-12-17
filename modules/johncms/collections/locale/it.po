@@ -2122,7 +2122,7 @@ msgstr "Le sezioni organizzano gli elementi in un albero e diventano parte del l
 
 #: modules/johncms/collections/templates/admin/sections.twig:65
 msgid "Own: %s"
-msgstr "Proprietari: %s"
+msgstr "Propri: %s"
 
 #: modules/johncms/collections/templates/admin/sections.twig:70
 msgid "Shown"

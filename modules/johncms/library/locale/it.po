@@ -605,7 +605,7 @@ msgstr[1] "%s voti"
 
 #: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
-msgstr "Leggi"
+msgstr "Letture"
 
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30

@@ -120,7 +120,7 @@
       'The root: a category' => 'Livello principale: categoria',
       'In the forum Main' => 'Nella pagina principale del forum',
       'Here, in the List' => 'Qui, nell’elenco',
-      'Looking forum files' => 'Ricerca nei file del forum',
+      'Looking forum files' => 'Nei file del forum',
       'In the unreads' => 'Nelle discussioni non lette',
       'In the Category' => 'Nella categoria',
       'In the Section' => 'Nella sezione',

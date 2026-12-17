@@ -13,8 +13,8 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | account | account | |
 | admin panel | pannello di amministrazione | |
 | article | articolo | the library |
-| ban (noun) | ban | the record, its reason or its term |
-| ban (verb) | bannare | |
+| ban (noun) | blocco | the record, its reason or its term |
+| ban (verb) | bloccare | |
 | clear | svuotare | empty a list, a cache or a form |
 | collection | raccolta | |
 | comment | commento | |
@@ -27,9 +27,9 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | file | file | |
 | folder | cartella | |
 | guest | ospite | |
-| guestbook | libro degli ospiti | |
+| guestbook | guestbook | the word Italian sites use |
 | ignore list | elenco degli ignorati | |
-| karma | karma | |
+| karma | karma | masculine: `il karma`, `azzerato` |
 | keywords | parole chiave | |
 | library | biblioteca | |
 | message | messaggio | private messages, the guestbook |
@@ -49,7 +49,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | staff | staff | |
 | theme | tema | the look of the site |
 | time | durata | how long something took, not a time of day |
-| topic | discussione | the forum |
+| topic | discussione | the forum, notifications included; not `argomento` |
 | upload | caricare | |
 | user | utente | |
 | username | nome utente | |

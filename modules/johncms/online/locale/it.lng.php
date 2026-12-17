@@ -22,7 +22,7 @@
       'User-Agents for this IP in the last 5 minutes' => 'User agent associati a questo IP negli ultimi 5 minuti',
       'No User-Agents recorded in the last 5 minutes.' => 'Nessun user agent registrato negli ultimi 5 minuti.',
       'Last visit' => 'Ultima visita',
-      'Page changes' => 'Cambio pagina',
+      'Page changes' => 'Pagine visitate',
       'Last active %s s ago' => 'Attivo l’ultima volta %s s fa',
       'Page requests and distinct User-Agents over the last 5 minutes.' => 'Richieste di pagina e user agent distinti negli ultimi 5 minuti.',
       '%s request / 5 min' => 

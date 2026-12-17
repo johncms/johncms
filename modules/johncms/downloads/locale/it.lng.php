@@ -163,7 +163,7 @@
       'Save' => 'Salva',
       'Separated by commas, from these: %s' => 'Separati da virgole, tra questi: %s',
       'Place in the tree' => 'Posizione nell’albero',
-      'Parent section' => 'Sezione genitore',
+      'Parent section' => 'Sezione superiore',
       'Folder name' => 'Nome della cartella',
       'Only latin characters and numbers' => 'Solo lettere latine e numeri',
       'Accept all' => 'Approva tutti',

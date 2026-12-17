@@ -699,7 +699,7 @@ msgstr "Qui, nell’elenco"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:101
 msgid "Looking forum files"
-msgstr "Ricerca nei file del forum"
+msgstr "Nei file del forum"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:102
 msgid "In the unreads"

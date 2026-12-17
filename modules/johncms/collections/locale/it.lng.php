@@ -473,7 +473,7 @@
       'A turned off section and what stands in it are not shown on the site.' => 'Una sezione disattivata e i suoi contenuti non vengono mostrati sul sito.',
       'There are no sections yet' => 'Non ci sono ancora sezioni',
       'Sections group the items into a tree and become a part of their address on the site.' => 'Le sezioni organizzano gli elementi in un albero e diventano parte del loro indirizzo sul sito.',
-      'Own: %s' => 'Proprietari: %s',
+      'Own: %s' => 'Propri: %s',
       'Shown' => 'Visibile',
       'The list is empty' => 'L’elenco è vuoto',
     ),

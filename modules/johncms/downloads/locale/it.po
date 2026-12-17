@@ -862,7 +862,7 @@ msgstr "Posizione nell’albero"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:89
 msgid "Parent section"
-msgstr "Sezione genitore"
+msgstr "Sezione superiore"
 
 #: modules/johncms/downloads/templates/public/category-form.twig:21
 #: modules/johncms/downloads/templates/public/category-form.twig:22

@@ -45,11 +45,11 @@ msgstr "Tutti"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:82
 msgid "New"
-msgstr "Nuovo"
+msgstr "Nuovi"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:89
 msgid "Processed"
-msgstr "Elaborato"
+msgstr "Elaborati"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:36
 msgid "The message is marked as processed"

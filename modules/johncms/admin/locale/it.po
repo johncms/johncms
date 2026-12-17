@@ -1034,11 +1034,11 @@ msgstr "Non puoi eliminare un amministratore con un ruolo superiore al tuo"
 #: modules/johncms/admin/templates/karma.twig:87
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:10
 msgid "Clear Karma"
-msgstr "Azzera la karma"
+msgstr "Azzera il karma"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:86
 msgid "Karma is cleared"
-msgstr "Karma azzerata"
+msgstr "Karma azzerato"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:50
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:69
@@ -1133,7 +1133,7 @@ msgstr "Elimina il record del blocco"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:140
 msgid "The ban goes with its record in the history, and the karma it cost comes back."
-msgstr "Il blocco e il relativo record nella cronologia verranno eliminati; la karma spesa verrà restituita."
+msgstr "Il blocco e il relativo record nella cronologia verranno eliminati; il karma speso verrà restituito."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:150
 msgid "Ban deleted"
@@ -1146,7 +1146,7 @@ msgstr "Cancella la cronologia"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:158
 msgid "Every ban that has run out or was lifted goes, with the karma it cost. The bans in force stay."
-msgstr "Verranno eliminati i blocchi scaduti o revocati e la karma spesa. I blocchi attivi resteranno."
+msgstr "Verranno eliminati i blocchi scaduti o revocati e il karma speso. I blocchi attivi resteranno."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:160
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:23
@@ -1295,7 +1295,7 @@ msgstr "Indirizzi che potrebbero tentare di indovinare le password"
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
 msgid "Users on registration"
-msgstr "Utenti in fase di registrazione"
+msgstr "Registrazioni in attesa"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
@@ -1999,7 +1999,7 @@ msgstr "Svuota il database dei blocchi"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:26
 msgid "Every ban ends and the history of violations is deleted for good. The karma the bans cost comes back."
-msgstr "Tutti i blocchi verranno revocati e la cronologia delle violazioni eliminata definitivamente. La karma spesa per i blocchi verrà restituita."
+msgstr "Tutti i blocchi verranno revocati e la cronologia delle violazioni eliminata definitivamente. Il karma speso per i blocchi verrà restituito."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:34
 msgid "Grant the amnesty"
@@ -2475,7 +2475,7 @@ msgstr "Browser"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 msgid "Came from it"
-msgstr "Provenienza"
+msgstr "Accesso da questo IP"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 #: modules/johncms/admin/templates/user/view.twig:43
@@ -2572,7 +2572,7 @@ msgstr "Risposta completa del registro"
 
 #: modules/johncms/admin/templates/karma.twig:21
 msgid "The karma is what the users think of each other: a vote gives an account plus or minus points and may say why."
-msgstr "La karma esprime il giudizio degli utenti: ogni voto assegna punti positivi o negativi e può includere una motivazione."
+msgstr "Il karma esprime il giudizio degli utenti: ogni voto assegna punti positivi o negativi e può includere una motivazione."
 
 #: modules/johncms/admin/templates/karma.twig:31
 msgid "General Settings"
@@ -2584,7 +2584,7 @@ msgstr "Attiva il modulo"
 
 #: modules/johncms/admin/templates/karma.twig:38
 msgid "Switched off, the karma is neither shown in the profiles nor voted for."
-msgstr "Se disattivata, la karma non viene mostrata nei profili e non può ricevere voti."
+msgstr "Se disattivato, il karma non viene mostrato nei profili e non può ricevere voti."
 
 #: modules/johncms/admin/templates/karma.twig:44
 msgid "Let the staff be voted for"
@@ -2608,7 +2608,7 @@ msgstr "punti"
 
 #: modules/johncms/admin/templates/karma.twig:63
 msgid "How many points a user may give out in a day, one vote or several. A ban takes twice as many from the karma of the banned."
-msgstr "Quanti punti può assegnare un utente al giorno, con uno o più voti. Un blocco sottrae il doppio dei punti dalla karma dell’utente bloccato."
+msgstr "Quanti punti può assegnare un utente al giorno, con uno o più voti. Un blocco sottrae il doppio dei punti dal karma dell’utente bloccato."
 
 #: modules/johncms/admin/templates/karma.twig:66
 msgid "Forum posts"
@@ -2624,13 +2624,13 @@ msgstr "Numero minimo di post nel forum necessario per votare. È inoltre richie
 
 #: modules/johncms/admin/templates/karma.twig:83
 msgid "Every vote is deleted and the karma of every account goes back to zero."
-msgstr "Tutti i voti verranno eliminati e la karma di ogni account verrà azzerata."
+msgstr "Tutti i voti verranno eliminati e il karma di ogni account verrà azzerato."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:16
 msgid "%d vote is deleted, and the karma of every account goes back to zero."
 msgid_plural "%d votes are deleted, and the karma of every account goes back to zero."
-msgstr[0] "%d voto verrà eliminato e la karma di tutti gli account verrà azzerata."
-msgstr[1] "%d voti verranno eliminati e la karma di tutti gli account verrà azzerata."
+msgstr[0] "%d voto verrà eliminato e il karma di tutti gli account verrà azzerato."
+msgstr[1] "%d voti verranno eliminati e il karma di tutti gli account verrà azzerato."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:17
 msgid "This cannot be undone."
@@ -3251,7 +3251,7 @@ msgstr "Ogni colore è una proprietà personalizzata. I temi chiaro e scuro camb
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr "Tipo"
+msgstr "Tipografia"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
@@ -3669,7 +3669,7 @@ msgstr "Numero di telefono"
 
 #: modules/johncms/admin/templates/user/edit.twig:91
 msgid "Nobody may vote for the karma of the account"
-msgstr "Nessuno può votare la karma dell’account"
+msgstr "Nessuno può votare il karma dell’account"
 
 #: modules/johncms/admin/templates/user/edit.twig:96
 #: modules/johncms/admin/templates/user/view.twig:165
