@@ -1,8 +1,8 @@
 {#
-    A file of the downloads in the panel. The main form keeps its title, link and description, and
-    its screenshots go under it; beside them is what is known of the file and its additional files.
-    The screenshots and the additional files are added and removed by forms of their own, each
-    returning here. A file waiting for a moderator says so at the top, with the button to accept it.
+    A file of the downloads in the panel. The main form keeps its title, link and description and
+    brings new screenshots; beside it is what is known of the file and its additional files. A
+    screenshot is deleted and an additional file added, renamed or deleted by a form of its own,
+    each returning here. A file waiting for a moderator says so at the top, with the button to accept it.
 
     @var array        file            name, section, section_url, author (id, name, url, or null),
                                       thumb, icon, size, date, downloads, rating (plus, minus),
@@ -14,7 +14,6 @@
     @var list         attachments     title, name, size, rename_url, delete_url.
     @var string       extensions      What an additional file may be, joined into one line.
     @var string       action_url
-    @var string       screenshot_url
     @var string       attachment_url
     @var string       site_url
     @var string       move_url        Empty unless the visitor may move files.
@@ -84,7 +83,7 @@
 
     <div class="row g-3">
         <div class="col-xl-8">
-            <form method="post" action="{{ action_url }}">
+            <form method="post" action="{{ action_url }}" enctype="multipart/form-data">
                 <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
 
                 <div class="card">
@@ -106,10 +105,37 @@
                     </div>
                 </div>
 
+                <div class="card mt-3">
+                    <div class="card-header">{{ __('Screenshots') }}{% if screenshots is not empty %} <span class="text-body-secondary">{{ screenshots|length }}</span>{% endif %}</div>
+                    <div class="card-body d-flex flex-column gap-3">
+                        {% if screenshots is not empty %}
+                            <div class="admin-downloads-shots">
+                                {% for screenshot in screenshots %}
+                                    <div class="admin-downloads-shots__item">
+                                        <a href="{{ screenshot.url }}" target="_blank" rel="noopener">
+                                            <img src="{{ screenshot.preview }}" alt="{{ screenshot.name }}" loading="lazy">
+                                        </a>
+                                        <a class="btn btn-sm btn-light admin-downloads-shots__delete" href="{{ screenshot.delete_url }}" data-admin-modal aria-label="{{ __('Delete screenshot') }}: {{ screenshot.name }}">
+                                            {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 13} only %}
+                                        </a>
+                                    </div>
+                                {% endfor %}
+                            </div>
+                        {% endif %}
+                        {% include '@admin/components/ui/file-drop.twig' with {
+                            id: 'file-screenshots',
+                            name: 'screenshots[]',
+                            label: __('Add screenshots'),
+                            accept: 'image/*',
+                            multiple: true,
+                            drop_title: __('Drop the pictures here'),
+                            hint: __('They are attached when the file is saved.'),
+                        } only %}
+                    </div>
+                </div>
+
                 {% include '@admin/components/ui/form-footer.twig' with {cancel_url: list_url} only %}
             </form>
-
-            {{ block('screenshots') }}
         </div>
 
         <div class="col-xl-4 d-flex flex-column gap-3">
@@ -176,36 +202,4 @@
             </div>
         </div>
     </div>
-{% endblock %}
-
-{% block screenshots %}
-            <div class="card mt-3">
-                <div class="card-header">{{ __('Screenshots') }}{% if screenshots is not empty %} <span class="text-body-secondary">{{ screenshots|length }}</span>{% endif %}</div>
-                <div class="card-body d-flex flex-column gap-3">
-                    {% if screenshots is not empty %}
-                        <div class="admin-downloads-shots">
-                            {% for screenshot in screenshots %}
-                                <div class="admin-downloads-shots__item">
-                                    <a href="{{ screenshot.url }}" target="_blank" rel="noopener">
-                                        <img src="{{ screenshot.preview }}" alt="{{ screenshot.name }}" loading="lazy">
-                                    </a>
-                                    <a class="btn btn-sm btn-light admin-downloads-shots__delete" href="{{ screenshot.delete_url }}" data-admin-modal aria-label="{{ __('Delete screenshot') }}: {{ screenshot.name }}">
-                                        {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 13} only %}
-                                    </a>
-                                </div>
-                            {% endfor %}
-                        </div>
-                    {% endif %}
-                    <form method="post" action="{{ screenshot_url }}" enctype="multipart/form-data" class="d-flex flex-column gap-2">
-                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                        <label class="form-label mb-0" for="file-screenshot">{{ __('Upload screenshots') }}</label>
-                        <input type="file" class="form-control" id="file-screenshot" name="screenshots[]" accept="image/*" multiple required aria-describedby="file-screenshot-hint">
-                        <div class="form-text" id="file-screenshot-hint">{{ __('Several pictures can be chosen at once.') }}</div>
-                        <button type="submit" class="btn btn-secondary align-self-start">
-                            {% include '@admin/components/ui/icon.twig' with {name: 'upload', size: 14} only %}
-                            {{ __('Upload') }}
-                        </button>
-                    </form>
-                </div>
-            </div>
 {% endblock %}

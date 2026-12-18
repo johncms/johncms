@@ -13,6 +13,7 @@ use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Modules\Downloads\Domain\Models\DownloadMoreFile;
 use Johncms\Users\User;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
+use Symfony\Component\HttpFoundation\Response;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
@@ -359,35 +360,50 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         self::assertSame('file' . $id . '_manual.pdf', $more->name);
     }
 
-    public function testSeveralScreenshotsAreUploadedAtOnce(): void
+    public function testScreenshotsComeWithTheFormOfThePageSeveralAtOnce(): void
     {
         $id = $this->file();
         $screens = \UPLOAD_PATH . 'downloads' . \DS . 'screen' . \DS . $id;
-        $files = [];
-        // More than two: the names given by the time alone would meet within one second.
-        foreach (['one', 'two', 'three', 'four'] as $name) {
-            $path = $this->directory . '/' . $name . '.png';
-            $image = imagecreatetruecolor(40, 30);
-            imagepng($image, $path);
-            $files[] = new UploadedFile($path, $name . '.png', 'image/png', UPLOAD_ERR_OK, true);
-        }
+        $moderator = FunctionalUserFactory::createSupervisor();
 
         try {
-            $response = $this->handleRequest(
-                '/admin/downloads/files/' . $id . '/screenshots',
-                'POST',
-                $this->withCsrfToken([]),
-                cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()),
-                files: ['screenshots' => $files],
-            );
-
+            // More than two: the names given by the time alone would meet within one second.
+            $response = $this->saveWithPictures($id, ['title' => 'Renamed', 'link_text' => 'Get it'], ['one', 'two', 'three', 'four'], $moderator);
             self::assertSame(302, $response->getStatusCode());
             self::assertCount(4, glob($screens . '/*.png') ?: [], 'None of them overwrites another.');
+            self::assertSame('Renamed', DownloadFile::query()->whereKey($id)->value('rus_name'));
+
+            $refused = $this->saveWithPictures($id, ['title' => '', 'link_text' => 'Get it'], ['five'], $moderator);
+            self::assertSame(200, $refused->getStatusCode(), 'The form comes back with the error.');
+            self::assertCount(5, glob($screens . '/*.png') ?: [], 'The browser cannot give the pictures back, so they are kept.');
+            self::assertStringContainsString('1 скриншот прикреплён.', (string) $refused->getContent());
         } finally {
             if (is_dir($screens)) {
                 $this->removeDirectory($screens);
             }
         }
+    }
+
+    /**
+     * @param array<string, string> $fields
+     * @param list<string>          $names
+     */
+    private function saveWithPictures(int $id, array $fields, array $names, User $user): Response
+    {
+        $files = [];
+        foreach ($names as $name) {
+            $path = $this->directory . '/' . $name . '.png';
+            imagepng(imagecreatetruecolor(40, 30), $path);
+            $files[] = new UploadedFile($path, $name . '.png', 'image/png', UPLOAD_ERR_OK, true);
+        }
+
+        return $this->handleRequest(
+            '/admin/downloads/files/' . $id,
+            'POST',
+            $this->withCsrfToken($fields),
+            cookies: $this->actingAs($user),
+            files: ['screenshots' => $files],
+        );
     }
 
     private function file(string $title = 'A file'): int

@@ -405,8 +405,9 @@
       ),
       'The file is waiting for moderation: the visitors do not see it yet.' => 'Файл ждёт модерации: посетители его пока не видят.',
       'The name of the file if left empty.' => 'Если оставить пустым — имя файла.',
-      'Upload screenshots' => 'Загрузить скриншоты',
-      'Several pictures can be chosen at once.' => 'Можно выбрать сразу несколько картинок.',
+      'Add screenshots' => 'Добавить скриншоты',
+      'Drop the pictures here' => 'Перетащите картинки сюда',
+      'They are attached when the file is saved.' => 'Они прикрепятся при сохранении файла.',
     ),
     'column' => 
     array (

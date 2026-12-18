@@ -80,7 +80,6 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/downloads/files/{id:number}', [FileController::class, 'update'])->name('downloads.admin.files.update');
         $r->get('/admin/downloads/files/{id:number}/delete', [FileController::class, 'deleteDialog'])->name('downloads.admin.files.delete');
         $r->post('/admin/downloads/files/{id:number}/delete', [FileController::class, 'delete'])->name('downloads.admin.files.delete.run');
-        $r->post('/admin/downloads/files/{id:number}/screenshots', [FileAttachmentsController::class, 'uploadScreenshot'])->name('downloads.admin.files.screenshots');
         $r->get('/admin/downloads/files/{id:number}/screenshots/{name}/delete', [FileAttachmentsController::class, 'deleteScreenshotDialog'])
             ->name('downloads.admin.files.screenshots.delete')
             ->requirements(['name' => '[A-Za-z0-9_.\-]+']);

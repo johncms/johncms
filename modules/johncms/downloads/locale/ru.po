@@ -1547,10 +1547,14 @@ msgstr "Файл ждёт модерации: посетители его пок
 msgid "The name of the file if left empty."
 msgstr "Если оставить пустым — имя файла."
 
-#: modules/johncms/downloads/templates/admin/file.twig:201
-msgid "Upload screenshots"
-msgstr "Загрузить скриншоты"
+#: modules/johncms/downloads/templates/admin/file.twig:128
+msgid "Add screenshots"
+msgstr "Добавить скриншоты"
 
-#: modules/johncms/downloads/templates/admin/file.twig:203
-msgid "Several pictures can be chosen at once."
-msgstr "Можно выбрать сразу несколько картинок."
+#: modules/johncms/downloads/templates/admin/file.twig:131
+msgid "Drop the pictures here"
+msgstr "Перетащите картинки сюда"
+
+#: modules/johncms/downloads/templates/admin/file.twig:132
+msgid "They are attached when the file is saved."
+msgstr "Они прикрепятся при сохранении файла."

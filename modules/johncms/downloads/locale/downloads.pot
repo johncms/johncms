@@ -8,7 +8,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:141
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:86
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:52
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:118
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:153
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileListController.php:106
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:69
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:77
@@ -105,47 +105,34 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:51
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:59
-#: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
-#: modules/johncms/downloads/templates/public/upload-result.twig:31
-msgid "Screenshot not attached"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:64
-#, php-format
-msgid "%d screenshot is attached."
-msgid_plural "%d screenshots are attached."
-msgstr[0] ""
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:74
-#: modules/johncms/downloads/templates/admin/file.twig:192
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:45
+#: modules/johncms/downloads/templates/admin/file.twig:118
 msgid "Delete screenshot"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:88
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:59
 msgid "The screenshot was deleted"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:108
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:79
 msgid "File attached"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:117
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:88
 msgid "Rename the additional file"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:136
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:79
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:107
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:86
 msgid "The file is saved"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:145
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:116
 msgid "Delete the additional file"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:161
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:103
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:132
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:113
 msgid "The file was deleted"
 msgstr ""
 
@@ -209,8 +196,20 @@ msgid "%d file is left as it was."
 msgid_plural "%d files are left as they were."
 msgstr[0] ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:88
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:78
+#, php-format
+msgid "%d screenshot is attached."
+msgid_plural "%d screenshots are attached."
+msgstr[0] ""
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:98
 msgid "Delete file"
+msgstr ""
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:130
+#: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
+#: modules/johncms/downloads/templates/public/upload-result.twig:31
+msgid "Screenshot not attached"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
@@ -228,7 +227,7 @@ msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:54
-#: modules/johncms/downloads/templates/admin/file.twig:46
+#: modules/johncms/downloads/templates/admin/file.twig:45
 msgid "Move File"
 msgstr ""
 
@@ -468,8 +467,8 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:45
 #: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:19
 #: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:19
-#: modules/johncms/downloads/templates/admin/file.twig:51
-#: modules/johncms/downloads/templates/admin/file.twig:151
+#: modules/johncms/downloads/templates/admin/file.twig:50
+#: modules/johncms/downloads/templates/admin/file.twig:177
 #: modules/johncms/downloads/templates/admin/files.twig:77
 #: modules/johncms/downloads/templates/admin/files/results.twig:63
 msgid "Delete"
@@ -509,7 +508,7 @@ msgid "Read the comments of the files while they are switched off"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:126
-#: modules/johncms/downloads/templates/admin/file.twig:128
+#: modules/johncms/downloads/templates/admin/file.twig:154
 #: modules/johncms/downloads/templates/admin/files/results.twig:86
 msgid "Author"
 msgstr ""
@@ -520,32 +519,32 @@ msgid "Any"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:213
-#: modules/johncms/downloads/templates/admin/file.twig:127
+#: modules/johncms/downloads/templates/admin/file.twig:153
 #: modules/johncms/downloads/templates/admin/files/results.twig:85
 #: modules/johncms/downloads/templates/admin/sections.twig:34
 msgid "Section"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:226
-#: modules/johncms/downloads/templates/admin/file.twig:130
+#: modules/johncms/downloads/templates/admin/file.twig:156
 msgid "Published"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:227
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:49
-#: modules/johncms/downloads/templates/admin/file.twig:130
+#: modules/johncms/downloads/templates/admin/file.twig:156
 #: modules/johncms/downloads/templates/admin/files/results.twig:111
 msgid "Waiting for moderation"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:236
-#: modules/johncms/downloads/templates/admin/file.twig:130
+#: modules/johncms/downloads/templates/admin/file.twig:156
 msgid "Status"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:74
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
-#: modules/johncms/downloads/templates/admin/file.twig:80
+#: modules/johncms/downloads/templates/admin/file.twig:79
 #: modules/johncms/downloads/templates/admin/files.twig:63
 #: modules/johncms/downloads/templates/admin/files/results.twig:61
 msgid "Accept"
@@ -831,7 +830,7 @@ msgid "Left empty, the section is shown under the name of its folder."
 msgstr ""
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:51
-#: modules/johncms/downloads/templates/admin/file.twig:101
+#: modules/johncms/downloads/templates/admin/file.twig:100
 #: modules/johncms/downloads/templates/public/upload.twig:71
 #: modules/johncms/downloads/templates/public/view.twig:71
 msgid "Description"
@@ -846,7 +845,7 @@ msgid "Allow users to upload files"
 msgstr ""
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:70
-#: modules/johncms/downloads/templates/admin/file.twig:163
+#: modules/johncms/downloads/templates/admin/file.twig:189
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Allowed extensions"
 msgstr ""
@@ -936,63 +935,80 @@ msgstr ""
 msgid "Choose the section"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:68
+#: modules/johncms/downloads/templates/admin/file.twig:67
 msgid "The file is missing on the disk: the visitors cannot download it."
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:77
+#: modules/johncms/downloads/templates/admin/file.twig:76
 msgid "The file is waiting for moderation: the visitors do not see it yet."
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:93
+#: modules/johncms/downloads/templates/admin/file.twig:92
 msgid "Name for display"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:97
-#: modules/johncms/downloads/templates/admin/file.twig:166
+#: modules/johncms/downloads/templates/admin/file.twig:96
+#: modules/johncms/downloads/templates/admin/file.twig:192
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "Link to download file"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:126
+#: modules/johncms/downloads/templates/admin/file.twig:109
+#: modules/johncms/downloads/templates/public/view.twig:79
+msgid "Screenshots"
+msgstr ""
+
+#: modules/johncms/downloads/templates/admin/file.twig:128
+msgid "Add screenshots"
+msgstr ""
+
+#: modules/johncms/downloads/templates/admin/file.twig:131
+msgid "Drop the pictures here"
+msgstr ""
+
+#: modules/johncms/downloads/templates/admin/file.twig:132
+msgid "They are attached when the file is saved."
+msgstr ""
+
+#: modules/johncms/downloads/templates/admin/file.twig:152
 msgid "Name on disk"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:129
+#: modules/johncms/downloads/templates/admin/file.twig:155
 #: modules/johncms/downloads/templates/admin/files/results.twig:87
 msgid "Size"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:131
+#: modules/johncms/downloads/templates/admin/file.twig:157
 #: modules/johncms/downloads/templates/admin/maintenance.twig:37
 msgid "Added"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:132
+#: modules/johncms/downloads/templates/admin/file.twig:158
 #: modules/johncms/downloads/templates/admin/files/results.twig:88
 msgctxt "column"
 msgid "Downloads"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:133
+#: modules/johncms/downloads/templates/admin/file.twig:159
 #: modules/johncms/downloads/templates/public/view.twig:177
 msgid "Rating"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:134
+#: modules/johncms/downloads/templates/admin/file.twig:160
 #: modules/johncms/downloads/templates/admin/settings.twig:25
 #: modules/johncms/downloads/templates/public/components/file-row.twig:22
 #: modules/johncms/downloads/templates/public/view.twig:168
 msgid "Comments"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:140
+#: modules/johncms/downloads/templates/admin/file.twig:166
 #: modules/johncms/downloads/templates/public/view.twig:131
 msgid "Additional files"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:149
+#: modules/johncms/downloads/templates/admin/file.twig:175
 #: modules/johncms/downloads/templates/admin/files/results.twig:90
 #: modules/johncms/downloads/templates/admin/files/results.twig:162
 #: modules/johncms/downloads/templates/admin/sections.twig:37
@@ -1000,38 +1016,20 @@ msgstr ""
 msgid "Actions"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:150
+#: modules/johncms/downloads/templates/admin/file.twig:176
 msgid "Rename"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:161
+#: modules/johncms/downloads/templates/admin/file.twig:187
 msgid "Select File"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:168
+#: modules/johncms/downloads/templates/admin/file.twig:194
 msgid "The name of the file if left empty."
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/file.twig:172
+#: modules/johncms/downloads/templates/admin/file.twig:198
 msgid "Attach"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/file.twig:183
-#: modules/johncms/downloads/templates/public/view.twig:79
-msgid "Screenshots"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/file.twig:201
-msgid "Upload screenshots"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/file.twig:203
-msgid "Several pictures can be chosen at once."
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/file.twig:206
-#: modules/johncms/downloads/templates/public/upload.twig:83
-msgid "Upload"
 msgstr ""
 
 #: modules/johncms/downloads/templates/admin/files.twig:39
@@ -1418,6 +1416,10 @@ msgstr ""
 
 #: modules/johncms/downloads/templates/public/upload.twig:68
 msgid "Optional. More screenshots can be added on the page of the file."
+msgstr ""
+
+#: modules/johncms/downloads/templates/public/upload.twig:83
+msgid "Upload"
 msgstr ""
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21

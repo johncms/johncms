@@ -19,6 +19,7 @@ use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\Services\FileListRowMapper;
+use Johncms\Modules\Downloads\Application\UseCases\AttachScreenshotUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\DeleteFileUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\UpdateDownloadFileUseCase;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
@@ -27,11 +28,12 @@ use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterf
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Services\ScreenService;
 use Johncms\NavChain;
+use Symfony\Component\HttpFoundation\File\UploadedFile;
 
 /**
  * The page of a file in the panel: its title, link and description, its screenshots and its
  * additional files, with what is known of it beside them; accepting it while it waits for a
- * moderator, and its deletion.
+ * moderator, and its deletion. The form of the page brings the new screenshots too.
  */
 final readonly class FileController
 {
@@ -43,6 +45,7 @@ final readonly class FileController
         private FileListControlsMapper $listControls,
         private FileListRowMapper $rows,
         private UpdateDownloadFileUseCase $updateFile,
+        private AttachScreenshotUseCase $attachScreenshot,
         private DeleteFileUseCase $deleteFile,
         private AdminDialogResponder $dialogs,
         private AccessCheckerInterface $access,
@@ -70,13 +73,20 @@ final readonly class FileController
             description: $request->body('description'),
         );
 
+        // The browser cannot give the pictures back to a refused form, so they are kept anyway.
+        [$attached, $refused] = $this->attachScreenshots($file, $request->files->get('screenshots'));
+        $screenshots = $attached > 0 ? sprintf(n__('%d screenshot is attached.', '%d screenshots are attached.', $attached), $attached) : '';
+
         try {
             $this->updateFile->execute($file, $form);
         } catch (FileFormException $e) {
-            return $this->render($file, $form, $e->errors);
+            return $this->render($file, $form, [...$e->errors, ...$refused], $screenshots);
         }
 
-        $this->session->flash('success_message', __('The file is saved'));
+        $this->session->flash('success_message', trim(__('The file is saved') . ' ' . $screenshots));
+        if ($refused !== []) {
+            $this->session->flash('error_message', implode(' ', $refused));
+        }
         redirect(FileListControlsMapper::FILE_PATH . '/' . $file->id);
     }
 
@@ -104,6 +114,30 @@ final readonly class FileController
         redirect(FileListControlsMapper::PATH);
     }
 
+    /**
+     * Each picture is attached or refused on its own.
+     *
+     * @return array{int, list<string>} How many were attached, and why the others were not.
+     */
+    private function attachScreenshots(DownloadFile $file, mixed $pictures): array
+    {
+        $attached = 0;
+        $refused = [];
+        foreach (is_array($pictures) ? $pictures : [] as $picture) {
+            if (! $picture instanceof UploadedFile) {
+                continue;
+            }
+            $error = $picture->isValid() ? $this->attachScreenshot->execute($file->id, $picture->getPathname()) : __('Screenshot not attached');
+            if ($error === null) {
+                $attached++;
+            } else {
+                $refused[] = $picture->getClientOriginalName() . ': ' . $error;
+            }
+        }
+
+        return [$attached, $refused];
+    }
+
     private function file(int $id): DownloadFile
     {
         return $this->files->findFileWithCategory($id) ?? pageNotFound('@admin/pages/errors/404.twig');
@@ -111,8 +145,9 @@ final readonly class FileController
 
     /**
      * @param list<string> $errors
+     * @param string       $notice What was done all the same, for a refused form.
      */
-    private function render(DownloadFile $file, FileEditDTO $form, array $errors): ViewResponse
+    private function render(DownloadFile $file, FileEditDTO $form, array $errors, string $notice = ''): ViewResponse
     {
         $baseUrl = FileListControlsMapper::FILE_PATH . '/' . $file->id;
         $this->navChain->add(__('Downloads'), '/admin/downloads');
@@ -167,13 +202,12 @@ final readonly class FileController
             'attachments'     => $attachments,
             'extensions'      => CategoryUploadRules::format(CategoryUploadRules::EXTENSIONS),
             'action_url'      => $baseUrl,
-            'screenshot_url'  => $baseUrl . '/screenshots',
             'attachment_url'  => $baseUrl . '/attachments',
             'site_url'        => $this->paths->getFileUrl($file),
             'move_url'        => $this->access->allows(DownloadsPermissions::FILE_MOVE) ? $baseUrl . '/move' : '',
             'delete_url'      => $baseUrl . '/delete',
             'list_url'        => FileListControlsMapper::PATH,
-            'success_message' => (string) $this->session->getFlash('success_message'),
+            'success_message' => $notice !== '' ? $notice : (string) $this->session->getFlash('success_message'),
             'error_message'   => (string) $this->session->getFlash('error_message'),
         ]);
     }

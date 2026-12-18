@@ -13,7 +13,6 @@ use Johncms\Modules\Downloads\Application\Exceptions\FileNotFoundException;
 use Johncms\Modules\Downloads\Application\Services\AdminDialogResponder;
 use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\UseCases\AttachAdditionalFileUseCase;
-use Johncms\Modules\Downloads\Application\UseCases\AttachScreenshotUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\DeleteScreenshotUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\ManageAdditionalFileUseCase;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
@@ -22,48 +21,20 @@ use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 
 /**
- * The screenshots and the additional files of a file, managed from its page in the panel. Every
- * form returns to that page, with what happened in a flash message.
+ * The additional files of a file and the deletion of its screenshots, managed from its page in the
+ * panel; the screenshots are added by the form of the page itself. Every form returns to that
+ * page, with what happened in a flash message.
  */
 final readonly class FileAttachmentsController
 {
     public function __construct(
         private DownloadFileRepositoryInterface $files,
-        private AttachScreenshotUseCase $attachScreenshot,
         private DeleteScreenshotUseCase $deleteScreenshot,
         private AttachAdditionalFileUseCase $attachFile,
         private ManageAdditionalFileUseCase $attachments,
         private AdminDialogResponder $dialogs,
         private Session $session,
     ) {
-    }
-
-    /** Several pictures may come at once; each is attached or refused on its own. */
-    public function uploadScreenshot(Request $request, int $id): ViewResponse
-    {
-        $file = $this->file($id);
-        $pictures = $request->files->get('screenshots');
-        $pictures = is_array($pictures) ? array_values(array_filter($pictures, static fn (mixed $picture): bool => $picture instanceof UploadedFile)) : [];
-
-        $attached = 0;
-        $errors = [];
-        foreach ($pictures as $picture) {
-            $error = $picture->isValid() ? $this->attachScreenshot->execute($file->id, $picture->getPathname()) : __('Screenshot not attached');
-            if ($error === null) {
-                $attached++;
-            } else {
-                $errors[] = $picture->getClientOriginalName() . ': ' . $error;
-            }
-        }
-        if ($pictures === []) {
-            $errors[] = __('Screenshot not attached');
-        }
-
-        $this->back(
-            $file,
-            $attached > 0 ? sprintf(n__('%d screenshot is attached.', '%d screenshots are attached.', $attached), $attached) : null,
-            $errors !== [] ? implode(' ', array_unique($errors)) : null,
-        );
     }
 
     public function deleteScreenshotDialog(Request $request, int $id, string $name): ViewResponse
