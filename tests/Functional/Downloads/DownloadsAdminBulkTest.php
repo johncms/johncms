@@ -115,6 +115,8 @@ final class DownloadsAdminBulkTest extends FunctionalTestCase
 
         self::assertFalse(DownloadFile::query()->whereKey([$first, $second])->exists());
         self::assertFileDoesNotExist($this->directory . '/first.zip');
+        // The files were never counted: the unsigned counter stays at zero instead of failing.
+        self::assertSame(0, (int) DownloadCategory::query()->whereKey($this->section)->value('total'));
     }
 
     public function testFilesAreMovedOnlyByWhoeverMayMoveFiles(): void

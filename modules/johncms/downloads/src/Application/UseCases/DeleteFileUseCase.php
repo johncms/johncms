@@ -70,7 +70,9 @@ final readonly class DeleteFileUseCase
         }
 
         if ($ids) {
-            DownloadCategory::query()->whereIn('id', $ids)->decrement('total');
+            // The counter is unsigned, and one that has drifted to zero must not stop the deletion:
+            // MySQL refuses to take it below zero.
+            DownloadCategory::query()->whereIn('id', $ids)->where('total', '>', 0)->decrement('total');
         }
     }
 }
