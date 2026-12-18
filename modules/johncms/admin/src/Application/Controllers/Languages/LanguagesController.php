@@ -11,6 +11,8 @@ use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
+use Johncms\System\i18n\LanguageName;
+use Johncms\System\i18n\Translator;
 
 final readonly class LanguagesController
 {
@@ -21,6 +23,7 @@ final readonly class LanguagesController
         private SaveLanguageSettingsUseCase $saveLanguageSettings,
         private LanguageFilesManagerInterface $filesManager,
         private Session $session,
+        private Translator $translator,
     ) {
     }
 
@@ -62,9 +65,10 @@ final readonly class LanguagesController
 
     /**
      * Every language whose files are on the disk, read afresh: one that came with an update of
-     * the site shows up here, turned off until it is turned on.
+     * the site shows up here, turned off until it is turned on. Beside its own name a language
+     * carries its name in the language of the panel, when that is another one.
      *
-     * @return list<array{code: string, name: string, default: bool, enabled: bool}>
+     * @return list<array{code: string, name: string, localized: string|null, default: bool, enabled: bool}>
      */
     private function languages(): array
     {
@@ -75,10 +79,11 @@ final readonly class LanguagesController
         foreach ($this->filesManager->getInstalled() as $code => $language) {
             $code = (string) $code;
             $languages[] = [
-                'code'    => $code,
-                'name'    => $language['name'],
-                'default' => $code === $default,
-                'enabled' => $code === $default || isset($enabled[$code]),
+                'code'      => $code,
+                'name'      => $language['name'],
+                'localized' => LanguageName::inInterface($code, $language['name'], $this->translator->getLocale()),
+                'default'   => $code === $default,
+                'enabled'   => $code === $default || isset($enabled[$code]),
             ];
         }
 

@@ -1,7 +1,8 @@
 {#
     The languages of the site: which of them are on offer and which is the default.
 
-    @var array  languages       Every language whose files are on the disk: code, name, default, enabled.
+    @var array  languages       Every language whose files are on the disk: code, name, localized (its name
+                                in the language of the panel, or null), default, enabled.
     @var string form_action
     @var string error_message   Empty unless the last save failed.
     @var string success_message Empty unless a save has just succeeded.
@@ -38,8 +39,13 @@
                                         {% if asset_exists('images/flags/' ~ language.code|lower ~ '.svg') %}
                                             <img class="admin-flag" src="{{ asset('images/flags/' ~ language.code|lower ~ '.svg') }}" alt="">
                                         {% endif %}
-                                        <span>{{ language.name }}</span>
-                                        <code class="text-body-secondary small">{{ language.code }}</code>
+                                        <span class="d-flex flex-column lh-sm">
+                                            <span lang="{{ language.code }}">{{ language.name }}</span>
+                                            {% if language.localized %}
+                                                <span class="text-body-secondary small">{{ language.localized }}</span>
+                                            {% endif %}
+                                        </span>
+                                        <code class="text-body-secondary small text-nowrap ms-auto">{{ language.code }}</code>
                                     </div>
                                 </td>
                                 <td class="text-center">

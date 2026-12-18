@@ -73,6 +73,7 @@
         "symfony/var-dumper": "^7.4"
     },
     "suggest": {
+        "ext-intl": "Names each language of the site in the language of the panel, beside its own name, where the administrator picks languages",
         "league/flysystem-aws-s3-v3": "Lets the CMS store uploads in an S3-compatible object store (the s3 storage driver)"
     },
     "autoload": {

@@ -1289,6 +1289,14 @@ msgstr ""
 msgid "For administration"
 msgstr ""
 
+#: system/src/System/i18n/LanguageName.php:71
+msgid "Simplified Chinese"
+msgstr ""
+
+#: system/src/System/i18n/LanguageName.php:72
+msgid "Traditional Chinese"
+msgstr ""
+
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
 msgstr ""

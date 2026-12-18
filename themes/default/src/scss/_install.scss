@@ -210,6 +210,20 @@
   pointer-events: none;
 }
 
+.install-language__names {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  line-height: 1.25;
+}
+
+// The name in the language of the installer: a hint under the own name, never as bold as it.
+.install-language__localized {
+  font-size: .8125rem;
+  font-weight: 400;
+  color: var(--fg-muted);
+}
+
 .install-language__flag {
   flex-shrink: 0;
   inline-size: 1.25rem;

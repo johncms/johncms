@@ -1330,6 +1330,14 @@ msgstr ""
 msgid "Traditional Chinese"
 msgstr ""
 
+#: system/src/System/i18n/LanguageName.php:71
+msgid "Simplified Chinese"
+msgstr "Китайский упрощённый"
+
+#: system/src/System/i18n/LanguageName.php:72
+msgid "Traditional Chinese"
+msgstr "Китайский традиционный"
+
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
 msgstr "Минут (60 макс.)"

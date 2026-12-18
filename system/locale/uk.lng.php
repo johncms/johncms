@@ -91,6 +91,8 @@ The number is shown so that support for the old scheme is not removed while it i
       'Technology' => 'Технології',
       'My smilies' => 'Мої смайли',
       'For administration' => 'Для адміністрації',
+      'Simplified Chinese' => 'Китайська спрощена',
+      'Traditional Chinese' => 'Китайська традиційна',
       'Minutes (60 max.)' => 'Хвилин (макс. 60)',
       'Hours (24 max.)' => 'Годин (макс. 24)',
       'Days (30 max.)' => 'Днів (макс. 30)',

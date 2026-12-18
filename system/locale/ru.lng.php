@@ -339,6 +339,8 @@ The number is shown so that support for the old scheme is not removed while it i
       'My smilies' => 'Мои смайлы',
       'Simple' => 'Простые',
       'For administration' => 'Для администрации',
+      'Simplified Chinese' => 'Китайский упрощённый',
+      'Traditional Chinese' => 'Китайский традиционный',
       'Minutes (60 max.)' => 'Минут (60 макс.)',
       'Hours (24 max.)' => 'Часов (24 макс.)',
       'Days (30 max.)' => 'Дней (30 макс.)',

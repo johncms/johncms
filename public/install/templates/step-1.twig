@@ -1,7 +1,8 @@
 {#
     Step one: the language of the installation.
 
-    @var array  data   lng_list, keyed by language code.
+    @var array  data   lng_list, keyed by language code: name, localized (its name in the language of
+                       the installer, or null).
     @var string locale
 #}
 {% extends '@install/layout.twig' %}
@@ -19,7 +20,12 @@
                 <label class="install-language">
                     <input type="radio" name="lang" class="install-language__input" value="{{ key }}"{% if key == locale %} checked{% endif %}>
                     <img src="{{ asset('images/flags/' ~ key|lower ~ '.svg') }}" class="install-language__flag" alt="">
-                    <span>{{ language.name }}</span>
+                    <span class="install-language__names">
+                        <span lang="{{ key }}">{{ language.name }}</span>
+                        {% if language.localized %}
+                            <span class="install-language__localized">{{ language.localized }}</span>
+                        {% endif %}
+                    </span>
                 </label>
             {% endfor %}
         </div>
