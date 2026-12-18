@@ -4039,3 +4039,22 @@ msgstr[3] "%d сообщений"
 msgid "Confirm all"
 msgstr "Подтвердить всех"
 
+#: themes/default/templates/admin/components/ui/file-drop.twig:16
+msgid "Remove: %s"
+msgstr "Убрать: %s"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:24
+msgid "Drop the files here"
+msgstr "Перетащите файлы сюда"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:25
+msgid "Choose files"
+msgstr "Выбрать файлы"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:33
+msgid "Add more"
+msgstr "Добавить ещё"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:33
+msgid "Replace"
+msgstr "Заменить"

@@ -1,0 +1,44 @@
+{#
+    A field of files for a form sent as it is (multipart/form-data). The field is a zone: files are
+    dropped on it or chosen by a click, any number of times, and shown inside it as tiles, a
+    preview for a picture, the icon of a file for anything else, with the name and the size; a
+    tile is taken back by its button before the form is sent. Nothing is uploaded before that.
+    Script: src/admin/js/file-drop.ts; the plain field of files stays hidden as the carrier.
+
+    @param string id
+    @param string name       The name of the field; ends with [] for several files.
+    @param string label
+    @param string accept     What the field takes, as the attribute of the same name.
+    @param bool   multiple   Whether several files are taken.
+    @param string hint       A note under the zone, optional.
+    @param string drop_title What the empty zone says; "Drop the files here" by default.
+#}
+{% set hint_id = id ~ '-hint' %}
+<div class="admin-file-drop" data-file-drop data-remove-label="{{ d__('admin', 'Remove: %s') }}">
+    <label class="form-label" for="{{ id }}">{{ label }}</label>
+    <input type="file" id="{{ id }}" name="{{ name }}" hidden
+           {%- if accept|default('') %} accept="{{ accept }}"{% endif %}
+           {%- if multiple|default(false) %} multiple{% endif %} data-file-drop-input>
+    <div class="admin-file-drop__zone" data-file-drop-zone
+         {%- if hint|default('') %} aria-describedby="{{ hint_id }}"{% endif %}>
+        <div class="admin-file-drop__empty" data-file-drop-empty>
+            {% include '@admin/components/ui/icon.twig' with {name: 'upload', size: 22} only %}
+            <span>{{ drop_title|default(d__('admin', 'Drop the files here')) }}</span>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-file-drop-browse>{{ d__('admin', 'Choose files') }}</button>
+        </div>
+        <ul class="admin-file-drop__list" data-file-drop-list hidden>
+            <li class="admin-file-drop__more" data-file-drop-more>
+                <button type="button" class="admin-file-drop__add" data-file-drop-browse>
+                    {% include '@admin/components/ui/icon.twig' with {name: 'plus', size: 20} only %}
+                    <span>{{ multiple|default(false) ? d__('admin', 'Add more') : d__('admin', 'Replace') }}</span>
+                </button>
+            </li>
+        </ul>
+    </div>
+    {% if hint|default('') %}
+        <div class="form-text" id="{{ hint_id }}">{{ hint }}</div>
+    {% endif %}
+    {# What the script puts into a tile. #}
+    <template data-file-drop-icon-remove>{% include '@admin/components/ui/icon.twig' with {name: 'x', size: 14} only %}</template>
+    <template data-file-drop-icon-file>{% include '@admin/components/ui/icon.twig' with {name: 'file', size: 28} only %}</template>
+</div>

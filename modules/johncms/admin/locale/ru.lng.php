@@ -935,6 +935,11 @@
         3 => '%d сообщений',
       ),
       'Confirm all' => 'Подтвердить всех',
+      'Remove: %s' => 'Убрать: %s',
+      'Drop the files here' => 'Перетащите файлы сюда',
+      'Choose files' => 'Выбрать файлы',
+      'Add more' => 'Добавить ещё',
+      'Replace' => 'Заменить',
     ),
     'session' => 
     array (

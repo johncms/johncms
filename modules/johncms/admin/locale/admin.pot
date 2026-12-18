@@ -297,6 +297,26 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
+#: themes/default/templates/admin/components/ui/file-drop.twig:17
+msgid "Remove: %s"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:26
+msgid "Drop the files here"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:27
+msgid "Choose files"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:33
+msgid "Add more"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:33
+msgid "Replace"
+msgstr ""
+
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
 msgstr ""
@@ -1543,7 +1563,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:51
 #: modules/johncms/downloads/templates/admin/category-form.twig:24
-#: modules/johncms/downloads/templates/admin/file.twig:41
+#: modules/johncms/downloads/templates/admin/file.twig:40
 #: modules/johncms/downloads/templates/admin/files.twig:25
 msgid "Open on the site"
 msgstr ""

@@ -41,4 +41,5 @@ import './collection-field-settings';
 import './collection-relations';
 import './collection-files';
 import './bulk-selection';
+import './file-drop';
 import './reaction-settings';
