@@ -1,9 +1,9 @@
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
 
 /** The field as @admin/components/ui/file-drop.twig draws it. */
-const field = (id, attributes) => `
+const field = (id, attributes, data = '') => `
     <form>
-        <div class="admin-file-drop" data-file-drop data-remove-label="Remove: %s">
+        <div class="admin-file-drop" data-file-drop data-remove-label="Remove: %s" ${data}>
             <label class="form-label" for="${id}">Screenshots</label>
             <input type="file" id="${id}" name="${id}[]" hidden ${attributes} data-file-drop-input>
             <div class="admin-file-drop__zone" data-file-drop-zone>
@@ -15,6 +15,7 @@ const field = (id, attributes) => `
                     <li data-file-drop-more><button type="button" data-file-drop-browse>Add more</button></li>
                 </ul>
             </div>
+            <div data-file-drop-status></div>
             <template data-file-drop-icon-remove><svg class="remove-icon"></svg></template>
             <template data-file-drop-icon-file><svg class="file-icon"></svg></template>
         </div>
@@ -49,13 +50,14 @@ function drop(id, ...files) {
 beforeAll(async () => {
     URL.createObjectURL = file => `blob:${file.name}`;
     URL.revokeObjectURL = () => {};
-    document.body.innerHTML = field('shots', 'accept="image/*" multiple') + field('single', '');
+    document.body.innerHTML = field('shots', 'accept="image/*" multiple') + field('single', '')
+        + field('limited', 'multiple', 'data-max-size="10" data-too-large-label="%s is larger than 10 B."');
     await import('../../themes/default/src/admin/js/file-drop.ts');
 });
 
 beforeEach(() => {
     // Every test starts from an empty field: what is listed is taken back.
-    for (const id of ['shots', 'single']) {
+    for (const id of ['shots', 'single', 'limited']) {
         root(id).querySelectorAll('.admin-file-drop__remove').forEach(button => button.click());
     }
 });
@@ -127,6 +129,18 @@ describe('a field of files with a drop zone', () => {
         expect(sent('single')).toEqual(['second.txt']);
         expect(root('single').querySelector('img')).toBeNull();
         expect(root('single').querySelector('.admin-file-drop__thumb svg.file-icon')).not.toBeNull();
+    });
+
+    it('turns away a file larger than the server takes, and says so', () => {
+        const status = root('limited').querySelector('[data-file-drop-status]');
+
+        pick('limited', new File(['small'], 'small.txt'), new File(['far too large'], 'large.txt'));
+
+        expect(sent('limited')).toEqual(['small.txt']);
+        expect(status.textContent).toBe('large.txt is larger than 10 B.');
+
+        pick('limited', new File(['tiny'], 'tiny.txt'));
+        expect(status.textContent).toBe('', 'The next choice clears what was said.');
     });
 
     it('opens the picker from its buttons and from the empty space of the zone, not from a tile', () => {

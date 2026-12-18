@@ -15,6 +15,7 @@
     @var list         attachments     title, name, size, rename_url, delete_url.
     @var string       extensions      What an additional file may be, joined into one line.
     @var string       accept          The same, as the attribute of a field of files.
+    @var array        upload_limit    bytes, label — the largest file PHP takes; 0 and empty for none.
     @var string       action_url
     @var string       attachment_url
     @var string       site_url
@@ -35,6 +36,9 @@
         </dd>
     </div>
 {% endmacro %}
+
+{# How large a file may be, as a sentence with a space after it; nothing when there is no limit. #}
+{% macro limit(label) %}{% if label %}{{ __('Up to %s per file.')|format(label) }} {% endif %}{% endmacro %}
 
 {% block page_actions %}
     <a class="btn btn-secondary" href="{{ site_url }}">
@@ -121,8 +125,10 @@
                             name: 'file',
                             label: __('Replace the file'),
                             accept: accept,
+                            max_size: upload_limit.bytes,
+                            max_label: upload_limit.label,
                             drop_title: __('Drop the new version here'),
-                            hint: __('The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk.') ~ ' ' ~ __('Allowed extensions') ~ ': ' ~ extensions,
+                            hint: __('The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk.') ~ ' ' ~ page.limit(upload_limit.label) ~ __('Allowed extensions') ~ ': ' ~ extensions,
                         } only %}
                     </div>
                 </div>
@@ -150,8 +156,10 @@
                             label: __('Add screenshots'),
                             accept: 'image/*',
                             multiple: true,
+                            max_size: upload_limit.bytes,
+                            max_label: upload_limit.label,
                             drop_title: __('Drop the pictures here'),
-                            hint: __('They are attached when the file is saved.'),
+                            hint: __('They are attached when the file is saved.') ~ ' ' ~ page.limit(upload_limit.label),
                         } only %}
                     </div>
                 </div>
@@ -208,7 +216,7 @@
                         <div>
                             <label class="form-label" for="attachment-file">{{ __('Select File') }}</label>
                             <input type="file" class="form-control" id="attachment-file" name="attachment" accept="{{ accept }}" required aria-describedby="attachment-file-hint">
-                            <div class="form-text" id="attachment-file-hint">{{ __('Allowed extensions') }}: {{ extensions }}</div>
+                            <div class="form-text" id="attachment-file-hint">{{ page.limit(upload_limit.label) }}{{ __('Allowed extensions') }}: {{ extensions }}</div>
                         </div>
                         <div>
                             <label class="form-label" for="attachment-title">{{ __('Link text') }}</label>

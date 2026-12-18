@@ -940,6 +940,8 @@
       'Choose files' => 'Выбрать файлы',
       'Add more' => 'Добавить ещё',
       'Replace' => 'Заменить',
+      '%s is larger than %s: the server does not take it.' => '%s больше %s: сервер его не примет.',
+      'Choose a file' => 'Выбрать файл',
     ),
     'session' => 
     array (

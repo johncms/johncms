@@ -16,7 +16,6 @@ final readonly class AdditionalFileDTO
         public string $title,
         public ?string $uploadPath = null,
         public string $uploadName = '',
-        public int $uploadSize = 0,
     ) {
     }
 }

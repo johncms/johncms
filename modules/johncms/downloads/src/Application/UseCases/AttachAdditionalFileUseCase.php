@@ -35,16 +35,9 @@ final readonly class AttachAdditionalFileUseCase
             $title = $form->uploadName;
         }
 
-        $errors = [];
+        // The panel sets no limit of its own on the size: PHP has refused a larger upload already.
         if (! in_array($extension, CategoryUploadRules::EXTENSIONS, true)) {
-            $errors[] = __('You can write only the following extensions') . ': ' . CategoryUploadRules::format(CategoryUploadRules::EXTENSIONS);
-        }
-        $limit = (int) config('johncms.flsz');
-        if ($form->uploadSize > 1024 * $limit) {
-            $errors[] = __('The weight of the file exceeds') . ' ' . $limit . 'kb.';
-        }
-        if ($errors !== []) {
-            throw new FileFormException($errors);
+            throw new FileFormException([__('You can write only the following extensions') . ': ' . CategoryUploadRules::format(CategoryUploadRules::EXTENSIONS)]);
         }
 
         $stored = 'file' . $file->id . '_' . $name;

@@ -12,6 +12,7 @@ use Johncms\Modules\Downloads\Application\Exceptions\FileFormException;
 use Johncms\Modules\Downloads\Application\Exceptions\FileNotFoundException;
 use Johncms\Modules\Downloads\Application\Services\AdminDialogResponder;
 use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
+use Johncms\Modules\Downloads\Application\Services\PanelUploadLimit;
 use Johncms\Modules\Downloads\Application\UseCases\AttachAdditionalFileUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\DeleteScreenshotUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\ManageAdditionalFileUseCase;
@@ -33,6 +34,7 @@ final readonly class FileAttachmentsController
         private AttachAdditionalFileUseCase $attachFile,
         private ManageAdditionalFileUseCase $attachments,
         private AdminDialogResponder $dialogs,
+        private PanelUploadLimit $uploadLimit,
         private Session $session,
     ) {
     }
@@ -64,13 +66,16 @@ final readonly class FileAttachmentsController
         $file = $this->file($id);
         $upload = $request->files->get('attachment');
 
+        if ($upload instanceof UploadedFile && ! $upload->isValid()) {
+            $this->back($file, null, $upload->getClientOriginalName() . ': ' . $this->uploadLimit->refusal($upload->getError()));
+        }
+
         try {
-            $uploaded = $upload instanceof UploadedFile && $upload->isValid();
+            $uploaded = $upload instanceof UploadedFile;
             $this->attachFile->execute($file, new AdditionalFileDTO(
                 title: $request->body('title'),
                 uploadPath: $uploaded ? $upload->getPathname() : null,
                 uploadName: $uploaded ? $upload->getClientOriginalName() : '',
-                uploadSize: $uploaded ? (int) $upload->getSize() : 0,
             ));
         } catch (FileFormException $e) {
             $this->back($file, null, implode(' ', $e->errors));

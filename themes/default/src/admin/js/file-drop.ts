@@ -49,6 +49,8 @@ function setUpField(root: HTMLElement): void {
   const removeIcon = required(root, 'template[data-file-drop-icon-remove]', HTMLTemplateElement);
   const fileIcon = required(root, 'template[data-file-drop-icon-file]', HTMLTemplateElement);
   const removeLabel = root.dataset.removeLabel ?? '%s';
+  const maxSize = Number(root.dataset.maxSize ?? 0);
+  const status = required(root, '[data-file-drop-status]', HTMLElement);
   const previews = new Map<File, string>();
   let files: File[] = [];
 
@@ -108,7 +110,11 @@ function setUpField(root: HTMLElement): void {
   };
 
   const add = (chosen: Iterable<File>) => {
-    const fitting = [...chosen].filter(file => accepted(file, input.accept));
+    const kind = [...chosen].filter(file => accepted(file, input.accept));
+    // A file larger than the server takes is turned away now, not after the form is sent.
+    const tooLarge = maxSize > 0 ? kind.filter(file => file.size > maxSize) : [];
+    status.textContent = tooLarge.map(file => (root.dataset.tooLargeLabel ?? '%s').replace('%s', file.name)).join(' ');
+    const fitting = kind.filter(file => !tooLarge.includes(file));
     if (fitting.length === 0) return;
     if (!input.multiple) files.forEach(forget);
     files = input.multiple ? [...files, ...fitting] : fitting.slice(0, 1);

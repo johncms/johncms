@@ -12,9 +12,13 @@
     @param bool   multiple   Whether several files are taken.
     @param string hint       A note under the zone, optional.
     @param string drop_title What the empty zone says; "Drop the files here" by default.
+    @param int    max_size   The largest file in bytes the server takes, 0 for none: a larger
+                             one is turned away at once instead of after the form is sent.
+    @param string max_label  The same, written for a person.
 #}
 {% set hint_id = id ~ '-hint' %}
-<div class="admin-file-drop" data-file-drop data-remove-label="{{ d__('admin', 'Remove: %s') }}">
+<div class="admin-file-drop" data-file-drop data-remove-label="{{ d__('admin', 'Remove: %s') }}"
+     {%- if max_size|default(0) > 0 %} data-max-size="{{ max_size }}" data-too-large-label="{{ d__('admin', '%s is larger than %s: the server does not take it.')|format('%s', max_label|default('')) }}"{% endif %}>
     <label class="form-label" for="{{ id }}">{{ label }}</label>
     <input type="file" id="{{ id }}" name="{{ name }}" hidden
            {%- if accept|default('') %} accept="{{ accept }}"{% endif %}
@@ -24,7 +28,7 @@
         <div class="admin-file-drop__empty" data-file-drop-empty>
             {% include '@admin/components/ui/icon.twig' with {name: 'upload', size: 22} only %}
             <span>{{ drop_title|default(d__('admin', 'Drop the files here')) }}</span>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-file-drop-browse>{{ d__('admin', 'Choose files') }}</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-file-drop-browse>{{ multiple|default(false) ? d__('admin', 'Choose files') : d__('admin', 'Choose a file') }}</button>
         </div>
         <ul class="admin-file-drop__list" data-file-drop-list hidden>
             <li class="admin-file-drop__more" data-file-drop-more>
@@ -35,6 +39,7 @@
             </li>
         </ul>
     </div>
+    <div class="invalid-feedback d-block" role="status" data-file-drop-status></div>
     {% if hint|default('') %}
         <div class="form-text" id="{{ hint_id }}">{{ hint }}</div>
     {% endif %}

@@ -4058,3 +4058,11 @@ msgstr "Добавить ещё"
 #: themes/default/templates/admin/components/ui/file-drop.twig:33
 msgid "Replace"
 msgstr "Заменить"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:21
+msgid "%s is larger than %s: the server does not take it."
+msgstr "%s больше %s: сервер его не примет."
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:31
+msgid "Choose a file"
+msgstr "Выбрать файл"

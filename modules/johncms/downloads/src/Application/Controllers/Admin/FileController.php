@@ -19,6 +19,7 @@ use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\Services\FileListRowMapper;
+use Johncms\Modules\Downloads\Application\Services\PanelUploadLimit;
 use Johncms\Modules\Downloads\Application\UseCases\AttachScreenshotUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\DeleteFileUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\ReplaceMainFileUseCase;
@@ -49,6 +50,7 @@ final readonly class FileController
         private UpdateDownloadFileUseCase $updateFile,
         private AttachScreenshotUseCase $attachScreenshot,
         private ReplaceMainFileUseCase $replaceFile,
+        private PanelUploadLimit $uploadLimit,
         private DeleteFileUseCase $deleteFile,
         private AdminDialogResponder $dialogs,
         private AccessCheckerInterface $access,
@@ -134,7 +136,7 @@ final readonly class FileController
         }
         $name = $upload->getClientOriginalName();
         if (! $upload->isValid()) {
-            return [false, [$name . ': ' . __('The file could not be replaced.')]];
+            return [false, [$name . ': ' . $this->uploadLimit->refusal($upload->getError())]];
         }
 
         try {
@@ -159,7 +161,9 @@ final readonly class FileController
             if (! $picture instanceof UploadedFile) {
                 continue;
             }
-            $error = $picture->isValid() ? $this->attachScreenshot->execute($file->id, $picture->getPathname()) : __('Screenshot not attached');
+            $error = $picture->isValid()
+                ? $this->attachScreenshot->execute($file->id, $picture->getPathname())
+                : $this->uploadLimit->refusal($picture->getError());
             if ($error === null) {
                 $attached++;
             } else {
@@ -234,6 +238,7 @@ final readonly class FileController
             'attachments'     => $attachments,
             'extensions'      => CategoryUploadRules::format(CategoryUploadRules::EXTENSIONS),
             'accept'          => '.' . implode(',.', CategoryUploadRules::EXTENSIONS),
+            'upload_limit'    => ['bytes' => $this->uploadLimit->bytes(), 'label' => $this->uploadLimit->label()],
             'action_url'      => $baseUrl,
             'attachment_url'  => $baseUrl . '/attachments',
             'site_url'        => $this->paths->getFileUrl($file),

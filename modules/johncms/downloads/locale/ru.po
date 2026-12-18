@@ -578,10 +578,6 @@ msgstr "Не заполнены обязательные поля"
 msgid "You can write only the following extensions"
 msgstr "Вы можете вписать только следующие расширения"
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:56
-msgid "The weight of the file exceeds"
-msgstr "Вес файла превышает"
-
 #: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php:35
 msgid "Before removing, delete subdirectories"
 msgstr "Сначала удалите все подразделы"
@@ -1543,27 +1539,6 @@ msgstr "Перетащите картинки сюда"
 msgid "They are attached when the file is saved."
 msgstr "Они прикрепятся при сохранении файла."
 
-#: modules/johncms/downloads/templates/admin/file.twig:221
-#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
-msgid "Link text"
-msgstr "Текст ссылки"
-
-#: modules/johncms/downloads/templates/admin/file.twig:223
-msgid "What the link to this file says on the page of the file; its name if left empty."
-msgstr "Так ссылка на этот файл называется на странице файла; если оставить пустым — имя файла."
-
-#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
-msgid "What the link to this file says on the page of the file."
-msgstr "Так ссылка на этот файл называется на странице файла."
-
-#: modules/johncms/downloads/templates/admin/file.twig:109
-msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
-msgstr "Надпись на кнопке скачивания, например «WinAMP v1.10.233»; если оставить пустым — «Скачать»."
-
-#: modules/johncms/downloads/templates/public/upload.twig:60
-msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
-msgstr "Надпись на кнопке скачивания, например «WinAMP v1.10.233»; если оставить пустым — «Скачать». До 200 символов."
-
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:84
 msgid "The file is replaced."
 msgstr "Файл заменён."
@@ -1588,3 +1563,36 @@ msgstr "Скачивания, рейтинг, комментарии и скри
 #: modules/johncms/downloads/templates/admin/file.twig:69
 msgid "Saved all the same:"
 msgstr "При этом сохранено:"
+
+#: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:43
+msgid "The file is larger than the server accepts (%s)."
+msgstr "Файл больше, чем принимает сервер (%s)."
+
+#: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:46
+msgid "The file did not arrive whole. Try again."
+msgstr "Файл пришёл не полностью. Попробуйте ещё раз."
+
+#: modules/johncms/downloads/templates/admin/file.twig:41
+msgid "Up to %s per file."
+msgstr "До %s на файл."
+
+#: modules/johncms/downloads/templates/admin/file.twig:221
+#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
+msgid "Link text"
+msgstr "Текст ссылки"
+
+#: modules/johncms/downloads/templates/admin/file.twig:223
+msgid "What the link to this file says on the page of the file; its name if left empty."
+msgstr "Так ссылка на этот файл называется на странице файла; если оставить пустым — имя файла."
+
+#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
+msgid "What the link to this file says on the page of the file."
+msgstr "Так ссылка на этот файл называется на странице файла."
+
+#: modules/johncms/downloads/templates/admin/file.twig:109
+msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
+msgstr "Надпись на кнопке скачивания, например «WinAMP v1.10.233»; если оставить пустым — «Скачать»."
+
+#: modules/johncms/downloads/templates/public/upload.twig:60
+msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
+msgstr "Надпись на кнопке скачивания, например «WinAMP v1.10.233»; если оставить пустым — «Скачать». До 200 символов."

@@ -297,23 +297,31 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:17
+#: themes/default/templates/admin/components/ui/file-drop.twig:20
 msgid "Remove: %s"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:26
+#: themes/default/templates/admin/components/ui/file-drop.twig:21
+msgid "%s is larger than %s: the server does not take it."
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:30
 msgid "Drop the files here"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:27
+#: themes/default/templates/admin/components/ui/file-drop.twig:31
 msgid "Choose files"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:33
+#: themes/default/templates/admin/components/ui/file-drop.twig:31
+msgid "Choose a file"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:37
 msgid "Add more"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:33
+#: themes/default/templates/admin/components/ui/file-drop.twig:37
 msgid "Replace"
 msgstr ""
 
@@ -1563,7 +1571,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:51
 #: modules/johncms/downloads/templates/admin/category-form.twig:24
-#: modules/johncms/downloads/templates/admin/file.twig:42
+#: modules/johncms/downloads/templates/admin/file.twig:46
 #: modules/johncms/downloads/templates/admin/files.twig:25
 msgid "Open on the site"
 msgstr ""
