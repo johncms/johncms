@@ -15,13 +15,13 @@ msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:27
 msgid "User blocked successfully"
-msgstr ""
+msgstr "Se bloqueó al usuario"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:23
 #: modules/johncms/mail/src/Application/Controllers/ChatController.php:200
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:32
 msgid "My Account"
-msgstr ""
+msgstr "Mi cuenta"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:24
 #: modules/johncms/mail/src/Application/Controllers/ChatController.php:201
@@ -32,140 +32,140 @@ msgstr ""
 #: modules/johncms/mail/templates/public/components/nav.twig:13
 #: modules/johncms/mail/templates/public/components/nav.twig:14
 msgid "Messages"
-msgstr ""
+msgstr "Mensajes"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:25
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:28
 #: modules/johncms/mail/templates/public/components/nav.twig:10
 msgid "Blacklist"
-msgstr ""
+msgstr "Lista de bloqueo"
 
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:34
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:35
 #: modules/johncms/mail/templates/public/components/nav.twig:9
 msgid "Files"
-msgstr ""
+msgstr "Archivos"
 
 #: modules/johncms/mail/src/Application/Controllers/UnblockUserController.php:25
 msgid "User unblocked successfully"
-msgstr ""
+msgstr "Se desbloqueó al usuario"
 
 #: modules/johncms/mail/src/Application/Exceptions/ChangeMessageException.php:19
 msgid "A message can be changed only within a day after it was sent."
-msgstr ""
+msgstr "Puedes editar un mensaje hasta 24 horas después de enviarlo."
 
 #: modules/johncms/mail/src/Application/Middlewares/MailAvailabilityMiddleware.php:34
 msgid "Messages are unavailable until the site update completes."
-msgstr ""
+msgstr "Los mensajes estarán disponibles cuando termine la actualización del sitio."
 
 #: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:135
 msgid "Today"
-msgstr ""
+msgstr "Hoy"
 
 #: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:136
 msgid "Yesterday"
-msgstr ""
+msgstr "Ayer"
 
 #: modules/johncms/mail/src/Application/UseCases/BlockUserUseCase.php:27
 msgid "You cannot block yourself"
-msgstr ""
+msgstr "No puedes bloquearte a ti mismo"
 
 #: modules/johncms/mail/src/Application/UseCases/ChangeChatUseCase.php:70
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:56
 msgid "Message cannot be empty"
-msgstr ""
+msgstr "El mensaje no puede estar vacío"
 
 #: modules/johncms/mail/src/Application/UseCases/ChangeChatUseCase.php:75
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:60
 #, php-format
 msgid "The message is too long: at most %d characters."
-msgstr ""
+msgstr "El mensaje es demasiado largo. El límite es de %d caracteres."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:46
 msgid "Access forbidden"
-msgstr ""
+msgstr "Acceso denegado"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:51
 msgid "User does not exists"
-msgstr ""
+msgstr "El usuario no existe"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:64
 msgid "You cannot send messages to yourself"
-msgstr ""
+msgstr "No puedes enviarte mensajes a ti mismo"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:70
 #, php-format
 msgid "You cannot add the message so often. Please, wait %d sec."
-msgstr ""
+msgstr "Estás enviando mensajes demasiado rápido. Espera %d segundos."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:77
 msgid "The user at your ignore list. Sending the message is impossible."
-msgstr ""
+msgstr "No puedes enviar el mensaje porque bloqueaste a este usuario."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:80
 msgid "The user added you in the ignore list. Sending the message isn't possible."
-msgstr ""
+msgstr "No puedes enviar el mensaje porque este usuario te bloqueó."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:97
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:107
 msgid "Error uploading file"
-msgstr ""
+msgstr "No se pudo subir el archivo"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:101
 msgid "The size of the file exceeds the maximum allowable upload"
-msgstr ""
+msgstr "El archivo supera el tamaño máximo permitido"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:139
 msgid "This user only accepts messages from people they already have a conversation with."
-msgstr ""
+msgstr "Este usuario solo acepta mensajes de personas con las que ya tiene una conversación."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:149
 msgid "It is forbidden to upload files without a name"
-msgstr ""
+msgstr "No puedes subir archivos sin nombre"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:153
 msgid "It is forbidden to upload files without extension"
-msgstr ""
+msgstr "No puedes subir archivos sin extensión"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:158
 #, php-format
 msgid "Files of this type cannot be attached. Allowed: %s."
-msgstr ""
+msgstr "No puedes adjuntar archivos de este tipo. Tipos permitidos: %s."
 
 #: modules/johncms/mail/templates/public/blocklist.twig:23
 msgid "Blocked since %s"
-msgstr ""
+msgstr "En la lista de bloqueo desde %s"
 
 #: modules/johncms/mail/templates/public/blocklist.twig:41
 msgid "Nobody is blocked"
-msgstr ""
+msgstr "No hay usuarios bloqueados"
 
 #: modules/johncms/mail/templates/public/blocklist.twig:42
 msgid "A blocked user cannot write to you. Block someone from the menu of your conversation with them."
-msgstr ""
+msgstr "Los usuarios bloqueados no pueden escribirte. Puedes bloquear a alguien desde el menú de su conversación."
 
 #: modules/johncms/mail/templates/public/blocklist.twig:32
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:99
 msgid "Unblock"
-msgstr ""
+msgstr "Desbloquear"
 
 #: modules/johncms/mail/templates/public/chat.twig:29
 msgid "Error sending message"
-msgstr ""
+msgstr "No se pudo enviar el mensaje"
 
 #: modules/johncms/mail/templates/public/chat.twig:30
 msgid "The change was not saved. Try again."
-msgstr ""
+msgstr "No se guardó el cambio. Inténtalo de nuevo."
 
 #: modules/johncms/mail/templates/public/chat.twig:31
 msgid "Conversations"
-msgstr ""
+msgstr "Conversaciones"
 
 #: modules/johncms/mail/templates/public/chat.twig:35
 #: modules/johncms/mail/templates/public/chat.twig:36
 msgid "Find a conversation"
-msgstr ""
+msgstr "Buscar una conversación"
 
 #: modules/johncms/mail/templates/public/chat.twig:38
 #: modules/johncms/mail/templates/public/chat.twig:40
@@ -173,270 +173,270 @@ msgstr ""
 #: modules/johncms/mail/templates/public/chat.twig:66
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:13
 msgid "New message"
-msgstr ""
+msgstr "Nuevo mensaje"
 
 #: modules/johncms/mail/templates/public/chat.twig:63
 msgid "Select a conversation"
-msgstr ""
+msgstr "Selecciona una conversación"
 
 #: modules/johncms/mail/templates/public/chat.twig:64
 msgid "Pick someone on the left or start a new conversation."
-msgstr ""
+msgstr "Elige a alguien de la lista de la izquierda o inicia una conversación."
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:14
 msgid "Remove from blacklist"
-msgstr ""
+msgstr "Quitar de la lista de bloqueo"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:14
 msgid "Add to blacklist"
-msgstr ""
+msgstr "Agregar a la lista de bloqueo"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:17
 msgid "Remove %s from the blacklist?"
-msgstr ""
+msgstr "¿Quitar a %s de la lista de bloqueo?"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:17
 msgid "Add %s to the blacklist?"
-msgstr ""
+msgstr "¿Agregar a %s a la lista de bloqueo?"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:18
 msgid "They will be able to write to you again."
-msgstr ""
+msgstr "Podrá volver a escribirte."
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:18
 msgid "They will not be able to write to you, and you will not be able to write to them until you unblock them."
-msgstr ""
+msgstr "No podrán enviarse mensajes hasta que desbloquees a este usuario."
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
 msgid "Block"
-msgstr ""
+msgstr "Bloquear"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:10
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:13
 msgid "All conversations"
-msgstr ""
+msgstr "Todas las conversaciones"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:17
 msgid "To whom"
-msgstr ""
+msgstr "Para"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:21
 msgid "Start typing a name"
-msgstr ""
+msgstr "Empieza a escribir un nombre"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:22
 msgid "Search"
-msgstr ""
+msgstr "Buscar"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:23
 msgid "You:"
-msgstr ""
+msgstr "Tú:"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:25
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:21
 msgid "Message deleted"
-msgstr ""
+msgstr "Mensaje eliminado"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:29
 msgid "File"
-msgstr ""
+msgstr "Archivo"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:34
 msgid "unread"
-msgstr ""
+msgstr "sin leer"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:37
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:38
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:38
 msgid "Read"
-msgstr ""
+msgstr "Leído"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:37
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:38
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:38
 msgid "Sent"
-msgstr ""
+msgstr "Enviado"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "No se encontraron resultados"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:52
 msgid "No conversations yet"
-msgstr ""
+msgstr "Aún no hay conversaciones"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:53
 msgid "Messages you send and receive will appear here."
-msgstr ""
+msgstr "Aquí aparecerán los mensajes que envíes y recibas."
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:58
 msgid "Pages of conversations"
-msgstr ""
+msgstr "Páginas de conversaciones"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:61
 msgid "Newer"
-msgstr ""
+msgstr "Más recientes"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:66
 msgid "Older"
-msgstr ""
+msgstr "Más antiguas"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:12
 msgid "New messages"
-msgstr ""
+msgstr "Mensajes nuevos"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:34
 msgid "edited"
-msgstr ""
+msgstr "editado"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:44
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:32
 msgid "Actions"
-msgstr ""
+msgstr "Acciones"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:57
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:118
 msgid "Message"
-msgstr ""
+msgstr "Mensaje"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:59
 msgid "Save"
-msgstr ""
+msgstr "Guardar"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:63
 msgid "Delete the message?"
-msgstr ""
+msgstr "¿Eliminar el mensaje?"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:66
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:72
 msgid "Delete"
-msgstr ""
+msgstr "Eliminar"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:71
 msgid "Who should the message and its attachments be deleted for?"
-msgstr ""
+msgstr "¿Para quién quieres eliminar el mensaje y los archivos adjuntos?"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:71
 msgid "The message and its attachments will be removed from your chat."
-msgstr ""
+msgstr "El mensaje y los archivos adjuntos desaparecerán solo de tu conversación."
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:72
 msgid "Just me"
-msgstr ""
+msgstr "Solo para mí"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:74
 msgid "Both participants"
-msgstr ""
+msgstr "Para ambos"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:24
 msgid "Online"
-msgstr ""
+msgstr "En línea"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:26
 msgid "Last visit: %s"
-msgstr ""
+msgstr "Última visita: %s"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:38
 msgid "Profile"
-msgstr ""
+msgstr "Perfil"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:47
 msgid "Clear the conversation?"
-msgstr ""
+msgstr "¿Vaciar la conversación?"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:50
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:55
 msgid "Clear messages"
-msgstr ""
+msgstr "Eliminar mensajes"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:54
 msgid "The messages will disappear only for you; %s keeps them."
-msgstr ""
+msgstr "Los mensajes desaparecerán solo para ti. %s seguirá teniéndolos."
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:65
 msgid "Earlier messages"
-msgstr ""
+msgstr "Mensajes anteriores"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:71
 msgid "No messages yet. Say hello!"
-msgstr ""
+msgstr "Aún no hay mensajes. ¡Saluda!"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:74
 msgid "Later messages"
-msgstr ""
+msgstr "Mensajes posteriores"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:78
 msgid "Go to the latest message"
-msgstr ""
+msgstr "Ir al último mensaje"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:89
 msgid "%s is in your blacklist. Remove them from it to write again."
-msgstr ""
+msgstr "%s está en tu lista de bloqueo. Desbloquea a este usuario para volver a escribirle."
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:90
 msgid "%s has added you to their blacklist. You cannot write to them."
-msgstr ""
+msgstr "%s te bloqueó. No puedes escribirle."
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:109
 msgid "Editing the message"
-msgstr ""
+msgstr "Editando el mensaje"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:110
 msgid "Cancel editing"
-msgstr ""
+msgstr "Cancelar edición"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:121
 msgid "Write a message…"
-msgstr ""
+msgstr "Escribe un mensaje…"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:128
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:130
 msgid "Attach a file"
-msgstr ""
+msgstr "Adjuntar archivo"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:137
 msgid "Remove the file"
-msgstr ""
+msgstr "Quitar el archivo"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:139
 msgid "Up to %s"
-msgstr ""
+msgstr "Hasta %s"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:142
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:143
 msgid "Send"
-msgstr ""
+msgstr "Enviar"
 
 #: modules/johncms/mail/templates/public/components/nav.twig:8
 msgid "Dialogs"
-msgstr ""
+msgstr "Conversaciones"
 
 #: modules/johncms/mail/templates/public/components/nav.twig:22
 #: modules/johncms/mail/templates/public/components/nav.twig:24
 msgid "Who can write to me"
-msgstr ""
+msgstr "Quién puede escribirme"
 
 #: modules/johncms/mail/templates/public/components/recipients.twig:23
 msgid "Nobody has a name starting with “%s”."
-msgstr ""
+msgstr "No hay nombres que empiecen por «%s»."
 
 #: modules/johncms/mail/templates/public/components/recipients.twig:25
 msgid "Type the first letters of a name to find the user."
-msgstr ""
+msgstr "Escribe las primeras letras del nombre para encontrar al usuario."
 
 #: modules/johncms/mail/templates/public/files.twig:24
 msgid "Downloads: %d"
-msgstr ""
+msgstr "Descargas: %d"
 
 #: modules/johncms/mail/templates/public/files.twig:30
 msgid "Conversation with %s"
-msgstr ""
+msgstr "Conversación con %s"
 
 #: modules/johncms/mail/templates/public/files.twig:40
 msgid "No files yet"
-msgstr ""
+msgstr "Aún no hay archivos"
 
 #: modules/johncms/mail/templates/public/files.twig:41
 msgid "Files sent in your conversations will be collected here."
-msgstr ""
+msgstr "Aquí aparecerán los archivos enviados en tus conversaciones."
 

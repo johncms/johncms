@@ -22,18 +22,18 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:40
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:164
 msgid "My Account"
-msgstr ""
+msgstr "Mi cuenta"
 
 #: themes/default/templates/components/site-topbar.twig:31
 #: modules/johncms/profile/templates/public/account.twig:49
 msgid "Public profile"
-msgstr ""
+msgstr "Perfil público"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:63
 #: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:29
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:111
 msgid "My Profile"
-msgstr ""
+msgstr "Mi perfil"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:73
 #: modules/johncms/profile/src/Application/Notifications/GuestbookNotificationProvider.php:34
@@ -43,70 +43,70 @@ msgstr ""
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:25
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:29
 msgid "Guestbook"
-msgstr ""
+msgstr "Libro de visitas"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:74
 #, php-format
 msgid "Guestbook: %s"
-msgstr ""
+msgstr "Libro de visitas: %s"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:75
 #, php-format
 msgid "%d entry"
 msgid_plural "%d entries"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d entrada"
+msgstr[1] "%d entradas"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:76
 msgid "No entries yet. Be the first."
-msgstr ""
+msgstr "Aún no hay entradas. ¡Anímate a escribir!"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:77
 msgid "Write an entry"
-msgstr ""
+msgstr "Escribir una entrada"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:78
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to write in the guestbook."
-msgstr ""
+msgstr "No has iniciado sesión. Debes <a href=\"/login/\">iniciar sesión</a> para escribir en el libro de visitas."
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:79
 msgid "The entry was added"
-msgstr ""
+msgstr "Se agregó la entrada"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:80
 msgid "The entry was saved"
-msgstr ""
+msgstr "Se guardó la entrada"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:81
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:145
 msgid "The entry was deleted"
-msgstr ""
+msgstr "Se eliminó la entrada"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:82
 msgid "Delete this entry?"
-msgstr ""
+msgstr "¿Eliminar esta entrada?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:84
 #, php-format
 msgid "Delete %d entry of %s here?"
 msgid_plural "Delete all %d entries of %s here?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "¿Eliminar %d entrada de %s en este libro de visitas?"
+msgstr[1] "¿Eliminar las %d entradas de %s en este libro de visitas?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format
 msgid "%d entry was deleted"
 msgid_plural "%d entries were deleted"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Se eliminó %d entrada"
+msgstr[1] "Se eliminaron %d entradas"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:89
 msgid "Edit entry"
-msgstr ""
+msgstr "Editar entrada"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:90
 msgid "Enter the text of the entry"
-msgstr ""
+msgstr "Ingresa el texto de la entrada"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:64
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:75
@@ -116,44 +116,44 @@ msgstr ""
 #: modules/johncms/profile/templates/public/view.twig:247
 #: modules/johncms/profile/templates/public/view.twig:250
 msgid "Activity"
-msgstr ""
+msgstr "Actividad"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:72
 #, php-format
 msgid "Activity: %s"
-msgstr ""
+msgstr "Actividad: %s"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
 #: modules/johncms/profile/templates/public/account.twig:23
 msgid "Messages"
-msgstr ""
+msgstr "Mensajes"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
 msgid "Themes"
-msgstr ""
+msgstr "Temas"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
 msgid "Guestbook entries"
-msgstr ""
+msgstr "Entradas del libro de visitas"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:55
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:55
 msgid "An error occurred"
-msgstr ""
+msgstr "Ocurrió un error"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:62
 msgid "The avatar is successfully uploaded"
-msgstr ""
+msgstr "Se subió el avatar"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:104
 msgid "Upload Avatar"
-msgstr ""
+msgstr "Subir avatar"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:97
 msgid "User banned"
-msgstr ""
+msgstr "Se bloqueó al usuario"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:111
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:132
@@ -161,62 +161,62 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:236
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:141
 msgid "Wrong data"
-msgstr ""
+msgstr "Datos no válidos"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:118
 msgid "Ban terminated"
-msgstr ""
+msgstr "Se levantó el bloqueo"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:137
 msgid "Ban deleted"
-msgstr ""
+msgstr "Se eliminó el bloqueo"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:150
 msgid "Violations history cleared"
-msgstr ""
+msgstr "Se limpió el historial de infracciones"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:156
 msgid "Violations History"
-msgstr ""
+msgstr "Historial de infracciones"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:179
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:203
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:216
 msgid "Ban the User"
-msgstr ""
+msgstr "Bloquear al usuario"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:59
 msgid "Password successfully changed"
-msgstr ""
+msgstr "Se cambió la contraseña"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:66
 #: modules/johncms/profile/templates/public/account.twig:37
 msgid "Change Password"
-msgstr ""
+msgstr "Cambiar contraseña"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:69
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:159
 msgid "Data saved"
-msgstr ""
+msgstr "Se guardaron los datos"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:81
 msgid "Avatar is successfully removed"
-msgstr ""
+msgstr "Se eliminó el avatar"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:93
 msgid "Photo is successfully removed"
-msgstr ""
+msgstr "Se eliminó la foto"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:167
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:202
 #: modules/johncms/profile/templates/public/account.twig:61
 msgid "Edit Profile"
-msgstr ""
+msgstr "Editar perfil"
 
 #: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:31
 #: modules/johncms/profile/templates/public/view.twig:309
 msgid "IP History"
-msgstr ""
+msgstr "Historial de IP"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:69
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:167
@@ -228,98 +228,98 @@ msgstr ""
 #: modules/johncms/profile/templates/public/view.twig:190
 #: modules/johncms/profile/templates/public/view.twig:194
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:77
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:237
 msgid "Access forbidden"
-msgstr ""
+msgstr "Acceso denegado"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
 msgid "New responses"
-msgstr ""
+msgstr "Nuevas valoraciones"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"
-msgstr ""
+msgstr "Se registró tu voto"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:199
 msgid "Vote for"
-msgstr ""
+msgstr "Votar a favor"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:216
 #: modules/johncms/profile/templates/public/components/list-footer.twig:9
 msgid "Back"
-msgstr ""
+msgstr "Volver"
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:34
 #: modules/johncms/profile/templates/public/account.twig:39
 msgid "Linked accounts"
-msgstr ""
+msgstr "Cuentas vinculadas"
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:58
 msgid "The service has been detached"
-msgstr ""
+msgstr "Se desvinculó el servicio"
 
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:62
 msgid "The photo is successfully uploaded"
-msgstr ""
+msgstr "Se subió la foto"
 
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:68
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:104
 msgid "Upload Photo"
-msgstr ""
+msgstr "Subir foto"
 
 #: modules/johncms/profile/src/Application/Controllers/ProfileController.php:30
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:111
 msgid "User Profile"
-msgstr ""
+msgstr "Perfil del usuario"
 
 #: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:26
 msgid "Reset user settings"
-msgstr ""
+msgstr "Restablecer la configuración del usuario"
 
 #: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:38
 #, php-format
 msgid "For user %s default settings were set."
-msgstr ""
+msgstr "Se restableció la configuración predeterminada de %s."
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
 #: modules/johncms/profile/templates/public/account.twig:38
 msgid "My Devices"
-msgstr ""
+msgstr "Mis dispositivos"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:79
 msgid "The device has been signed out"
-msgstr ""
+msgstr "Se cerró la sesión en el dispositivo"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:94
 #, php-format
 msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Se cerró la sesión en %d dispositivo"
+msgstr[1] "Se cerró la sesión en %d dispositivos"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:96
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:119
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:203
 msgid "Settings saved successfully"
-msgstr ""
+msgstr "Se guardó la configuración"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:103
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:207
 msgid "Default settings are set"
-msgstr ""
+msgstr "Se restableció la configuración predeterminada"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:163
 #: modules/johncms/profile/templates/public/account.twig:36
 #: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
 msgid "Settings"
-msgstr ""
+msgstr "Configuración"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:184
 msgid "General"
-msgstr ""
+msgstr "General"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:189
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
@@ -328,122 +328,122 @@ msgstr ""
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:11
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:15
 msgid "Forum"
-msgstr ""
+msgstr "Foro"
 
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
 msgid "For registered users only"
-msgstr ""
+msgstr "Solo para usuarios registrados"
 
 #: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:227
 msgid "Ban"
-msgstr ""
+msgstr "Bloqueo"
 
 #: modules/johncms/profile/src/Application/Services/ProfilePermissions.php:29
 msgid "Delete a karma entry"
-msgstr ""
+msgstr "Eliminar una entrada de karma"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
-msgstr ""
+msgstr "Completa todos los campos"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:43
 msgid "Old password entered incorrectly"
-msgstr ""
+msgstr "La contraseña anterior es incorrecta"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:47
 msgid "The password confirmation you entered is wrong"
-msgstr ""
+msgstr "La confirmación de la contraseña es incorrecta"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:52
 msgid "The password must contain at least 6 characters"
-msgstr ""
+msgstr "La contraseña debe tener al menos 6 caracteres"
 
 #: modules/johncms/profile/src/Application/UseCases/GetActivityUseCase.php:135
 msgid "Guestbook entry"
-msgstr ""
+msgstr "Entrada del libro de visitas"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanFormContextUseCase.php:34
 msgid "You do not have enough rights to ban this user"
-msgstr ""
+msgstr "No tienes permisos suficientes para bloquear a este usuario"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42
 #: modules/johncms/profile/templates/public/ban.twig:23
 msgid "Full block"
-msgstr ""
+msgstr "Bloqueo total"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:43
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:44
 #: modules/johncms/profile/templates/public/ban.twig:27
 msgid "Private messages"
-msgstr ""
+msgstr "Mensajes privados"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:45
 #: modules/johncms/profile/templates/public/ban.twig:31
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:37
 msgid "Comments"
-msgstr ""
+msgstr "Comentarios"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:48
 #: modules/johncms/profile/templates/public/ban.twig:47
 msgid "Library"
-msgstr ""
+msgstr "Biblioteca"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:70
 msgid "Cancel Ban"
-msgstr ""
+msgstr "Levantar bloqueo"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:71
 msgid "Ban time is going to the end. Infrigement will be saved in the bans history"
-msgstr ""
+msgstr "Se levantará el bloqueo activo y la infracción quedará en el historial"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:78
 msgid "Delete Ban"
-msgstr ""
+msgstr "Eliminar bloqueo"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:79
 msgid "Removing ban along with a record in the bans history"
-msgstr ""
+msgstr "Se eliminarán el bloqueo y su registro del historial de infracciones"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:91
 #: modules/johncms/profile/templates/public/ban.twig:73
 msgid "Till cancel"
-msgstr ""
+msgstr "Hasta que se cancele"
 
 #: modules/johncms/profile/src/Application/UseCases/GetEditContextUseCase.php:45
 msgid "You cannot edit profile of higher administration"
-msgstr ""
+msgstr "No puedes editar el perfil de alguien con un cargo administrativo superior al tuyo"
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:72
 msgid "All"
-msgstr ""
+msgstr "Todos"
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:73
 #: modules/johncms/profile/templates/public/karma-vote.twig:17
 msgid "Positive"
-msgstr ""
+msgstr "Positivos"
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:74
 #: modules/johncms/profile/templates/public/karma-vote.twig:21
 msgid "Negative"
-msgstr ""
+msgstr "Negativos"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileSectionsUseCase.php:42
 msgid "Statistic"
-msgstr ""
+msgstr "Estadísticas"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:194
 #: modules/johncms/profile/templates/public/view.twig:138
 msgid "Pending confirmation"
-msgstr ""
+msgstr "Pendiente de confirmación"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:201
 msgid "E-mail address is not confirmed"
-msgstr ""
+msgstr "La dirección de correo electrónico está pendiente de confirmación"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:221
 msgid "Edit"
-msgstr ""
+msgstr "Editar"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:224
 #: modules/johncms/profile/templates/public/edit.twig:29
@@ -453,162 +453,162 @@ msgstr ""
 #: modules/johncms/profile/templates/public/karma.twig:52
 #: modules/johncms/profile/templates/public/karma.twig:54
 msgid "Delete"
-msgstr ""
+msgstr "Eliminar"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:75
 msgid "Signed in with a password"
-msgstr ""
+msgstr "Sesión iniciada con contraseña"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:80
 #, php-format
 msgid "Signed in through %s"
-msgstr ""
+msgstr "Sesión iniciada mediante %s"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
-msgstr ""
+msgstr "No tienes permiso para votar por otros usuarios"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:52
 msgid "It is forbidden to vote for administration"
-msgstr ""
+msgstr "No puedes votar por miembros de la administración"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:56
 msgid "Cheating karma is forbidden"
-msgstr ""
+msgstr "Está prohibido manipular el karma"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:62
 #, php-format
 msgid "Users can take part in voting if they have stayed on a site not less %s and their score on the forum %d posts."
-msgstr ""
+msgstr "Para votar, debes haber pasado al menos %s en el sitio y haber escrito %d publicaciones en el foro."
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:63
 msgid "days"
-msgstr ""
+msgstr "días"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:70
 msgid "You can vote for single user just one time for 24 hours"
-msgstr ""
+msgstr "Puedes votar por la misma persona una vez cada 24 horas"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:76
 #, php-format
 msgid "You have exceeded the limit of votes. New voices will be added %s"
-msgstr ""
+msgstr "Alcanzaste el límite de votos. Recibirás nuevos votos %s"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:123
 msgid "Confirm email change"
-msgstr ""
+msgstr "Confirmar el cambio de correo"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:140
 msgid "The procedure for changing the email address was started"
-msgstr ""
+msgstr "Se inició el cambio de dirección de correo electrónico"
 
 #: modules/johncms/profile/src/Application/UseCases/UploadAvatarUseCase.php:29
 #: modules/johncms/profile/src/Application/UseCases/UploadPhotoUseCase.php:31
 msgid "The weight of the file exceeds"
-msgstr ""
+msgstr "El tamaño del archivo supera"
 
 #: modules/johncms/profile/templates/public/account.twig:21
 msgid "Communication"
-msgstr ""
+msgstr "Comunicación"
 
 #: modules/johncms/profile/templates/public/account.twig:24
 msgid "My guestbook"
-msgstr ""
+msgstr "Mi libro de visitas"
 
 #: modules/johncms/profile/templates/public/account.twig:29
 msgid "Sections"
-msgstr ""
+msgstr "Secciones"
 
 #: modules/johncms/profile/templates/public/account.twig:34
 msgid "Account and security"
-msgstr ""
+msgstr "Cuenta y seguridad"
 
 #: modules/johncms/profile/templates/public/account.twig:58
 #: modules/johncms/profile/templates/public/view.twig:135
 msgid "Registered"
-msgstr ""
+msgstr "Fecha de registro"
 
 #: modules/johncms/profile/templates/public/account.twig:79
 msgid "Unread messages"
-msgstr ""
+msgstr "Mensajes sin leer"
 
 #: modules/johncms/profile/templates/public/activity.twig:22
 #: modules/johncms/profile/templates/public/ip-history.twig:25
 #: modules/johncms/profile/templates/public/karma.twig:29
 msgid "The list is empty"
-msgstr ""
+msgstr "La lista está vacía"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:20
 msgid "User:"
-msgstr ""
+msgstr "Usuario:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:31
 msgid "Active"
-msgstr ""
+msgstr "Activa"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:43
 msgid "Blocked by:"
-msgstr ""
+msgstr "Bloqueado por:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:47
 msgid "Time:"
-msgstr ""
+msgstr "Duración:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:51
 msgid "Remains:"
-msgstr ""
+msgstr "Tiempo restante:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:70
 msgid "List is empty"
-msgstr ""
+msgstr "La lista está vacía"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Are you sure want to clean entire history of user violations?"
-msgstr ""
+msgstr "¿Quieres borrar todo el historial de infracciones de este usuario?"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Clear"
-msgstr ""
+msgstr "Borrar"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:78
 msgid "Clear history"
-msgstr ""
+msgstr "Borrar historial"
 
 #: modules/johncms/profile/templates/public/ban.twig:17
 msgid "Ban:"
-msgstr ""
+msgstr "Bloqueo:"
 
 #: modules/johncms/profile/templates/public/ban.twig:19
 msgid "Ban type"
-msgstr ""
+msgstr "Tipo de bloqueo"
 
 #: modules/johncms/profile/templates/public/ban.twig:51
 msgid "Ban time"
-msgstr ""
+msgstr "Duración del bloqueo"
 
 #: modules/johncms/profile/templates/public/ban.twig:53
 msgid "Time"
-msgstr ""
+msgstr "Tiempo"
 
 #: modules/johncms/profile/templates/public/ban.twig:58
 msgid "Minutes (60 max.)"
-msgstr ""
+msgstr "Minutos (máx. 60)"
 
 #: modules/johncms/profile/templates/public/ban.twig:62
 msgid "Hours (24 max.)"
-msgstr ""
+msgstr "Horas (máx. 24)"
 
 #: modules/johncms/profile/templates/public/ban.twig:67
 msgid "Days (30 max.)"
-msgstr ""
+msgstr "Días (máx. 30)"
 
 #: modules/johncms/profile/templates/public/ban.twig:78
 msgid "Reason"
-msgstr ""
+msgstr "Motivo"
 
 #: modules/johncms/profile/templates/public/ban.twig:83
 msgid "Apply Ban"
-msgstr ""
+msgstr "Aplicar bloqueo"
 
 #: modules/johncms/profile/templates/public/ban.twig:84
 #: modules/johncms/profile/templates/public/edit.twig:273
@@ -619,181 +619,181 @@ msgstr ""
 #: modules/johncms/profile/templates/public/password.twig:53
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
 #: modules/johncms/profile/templates/public/components/topic-row.twig:6
 msgid "Hidden"
-msgstr ""
+msgstr "Oculto"
 
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
-msgstr ""
+msgstr "Total:"
 
 #: modules/johncms/profile/templates/public/components/message-row.twig:13
 #: modules/johncms/profile/templates/public/components/topic-row.twig:13
 msgid "To message"
-msgstr ""
+msgstr "Ir al mensaje"
 
 #: modules/johncms/profile/templates/public/edit.twig:29
 msgid "Delete the avatar?"
-msgstr ""
+msgstr "¿Eliminar el avatar?"
 
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
-msgstr ""
+msgstr "¿Eliminar la foto?"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
-msgstr ""
+msgstr "Nombre de usuario"
 
 #: modules/johncms/profile/templates/public/edit.twig:50
 #: modules/johncms/profile/templates/public/edit.twig:57
 #: modules/johncms/profile/templates/public/edit.twig:66
 msgid "Nickname"
-msgstr ""
+msgstr "Apodo"
 
 #: modules/johncms/profile/templates/public/edit.twig:62
 msgid "Min.2, Max. 20"
-msgstr ""
+msgstr "Mín. 2, máx. 20"
 
 #: modules/johncms/profile/templates/public/edit.twig:70
 #: modules/johncms/profile/templates/public/edit.twig:76
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
-msgstr ""
+msgstr "Máx. 50"
 
 #: modules/johncms/profile/templates/public/edit.twig:84
 msgid "Avatar"
-msgstr ""
+msgstr "Avatar"
 
 #: modules/johncms/profile/templates/public/edit.twig:92
 #: modules/johncms/profile/templates/public/edit.twig:115
 msgid "Upload"
-msgstr ""
+msgstr "Subir"
 
 #: modules/johncms/profile/templates/public/edit.twig:94
 msgid "Select in Catalog"
-msgstr ""
+msgstr "Seleccionar en el catálogo"
 
 #: modules/johncms/profile/templates/public/edit.twig:104
 #: modules/johncms/profile/templates/public/edit.twig:108
 msgid "Photo"
-msgstr ""
+msgstr "Foto"
 
 #: modules/johncms/profile/templates/public/edit.twig:122
 msgid "Personal info"
-msgstr ""
+msgstr "Información personal"
 
 #: modules/johncms/profile/templates/public/edit.twig:125
 #: modules/johncms/profile/templates/public/edit.twig:131
 msgid "Your name"
-msgstr ""
+msgstr "Tu nombre"
 
 #: modules/johncms/profile/templates/public/edit.twig:137
 msgid "Date of birth (d.m.y)"
-msgstr ""
+msgstr "Fecha de nacimiento (d.m.a.)"
 
 #: modules/johncms/profile/templates/public/edit.twig:140
 msgid "Day"
-msgstr ""
+msgstr "Día"
 
 #: modules/johncms/profile/templates/public/edit.twig:146
 msgid "Month"
-msgstr ""
+msgstr "Mes"
 
 #: modules/johncms/profile/templates/public/edit.twig:152
 msgid "Year"
-msgstr ""
+msgstr "Año"
 
 #: modules/johncms/profile/templates/public/edit.twig:160
 #: modules/johncms/profile/templates/public/edit.twig:166
 #: modules/johncms/profile/templates/public/view.twig:154
 msgid "City, Country"
-msgstr ""
+msgstr "Ciudad, país"
 
 #: modules/johncms/profile/templates/public/edit.twig:171
 #: modules/johncms/profile/templates/public/view.twig:179
 msgid "About myself"
-msgstr ""
+msgstr "Acerca de mí"
 
 #: modules/johncms/profile/templates/public/edit.twig:175
 #: modules/johncms/profile/templates/public/view.twig:159
 msgid "Contacts"
-msgstr ""
+msgstr "Contacto"
 
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:162
 msgid "Phone number"
-msgstr ""
+msgstr "Número de teléfono"
 
 #: modules/johncms/profile/templates/public/edit.twig:188
 #: modules/johncms/profile/templates/public/edit.twig:194
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "E-mail"
-msgstr ""
+msgstr "Correo electrónico"
 
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
-msgstr ""
+msgstr "La nueva dirección de correo electrónico es:"
 
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
-msgstr ""
+msgstr "Revisa tu correo electrónico y confirma la dirección."
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
-msgstr ""
+msgstr "Mostrar en el perfil"
 
 #: modules/johncms/profile/templates/public/edit.twig:209
 msgid "Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account."
-msgstr ""
+msgstr "Ingresa bien tu dirección de correo electrónico. Enviaremos tu contraseña a la dirección registrada en esta cuenta."
 
 #: modules/johncms/profile/templates/public/edit.twig:212
 #: modules/johncms/profile/templates/public/edit.twig:218
 #: modules/johncms/profile/templates/public/view.twig:170
 msgid "Skype"
-msgstr ""
+msgstr "Skype"
 
 #: modules/johncms/profile/templates/public/edit.twig:224
 #: modules/johncms/profile/templates/public/edit.twig:230
 #: modules/johncms/profile/templates/public/view.twig:173
 msgid "Site"
-msgstr ""
+msgstr "Sitio web"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
-msgstr ""
+msgstr "Funciones administrativas"
 
 #: modules/johncms/profile/templates/public/edit.twig:239
 msgid "Admin notes"
-msgstr ""
+msgstr "Notas de administración"
 
 #: modules/johncms/profile/templates/public/edit.twig:246
 msgid "Prohibit Karma"
-msgstr ""
+msgstr "Desactivar el karma"
 
 #: modules/johncms/profile/templates/public/edit.twig:250
 msgid "Reset User options to default"
-msgstr ""
+msgstr "Restablecer la configuración del usuario"
 
 #: modules/johncms/profile/templates/public/edit.twig:254
 msgid "Select gender"
-msgstr ""
+msgstr "Selecciona tu género"
 
 #: modules/johncms/profile/templates/public/edit.twig:264
 msgid "Position on the Site"
-msgstr ""
+msgstr "Cargo en el sitio"
 
 #: modules/johncms/profile/templates/public/edit.twig:266
 msgid "Roles of the account"
-msgstr ""
+msgstr "Roles de la cuenta"
 
 #: modules/johncms/profile/templates/public/edit.twig:272
 #: modules/johncms/profile/templates/public/forum-settings.twig:29
@@ -802,388 +802,388 @@ msgstr ""
 #: modules/johncms/profile/templates/public/password.twig:52
 #: modules/johncms/profile/templates/public/settings.twig:98
 msgid "Save"
-msgstr ""
+msgstr "Guardar"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:21
 msgid "Basic settings"
-msgstr ""
+msgstr "Configuración básica"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:25
 msgid "Inverse sorting"
-msgstr ""
+msgstr "Orden inverso"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:31
 #: modules/johncms/profile/templates/public/settings.twig:102
 msgid "Reset Settings"
-msgstr ""
+msgstr "Restablecer configuración"
 
 #: modules/johncms/profile/templates/public/images.twig:15
 msgid "Choose file"
-msgstr ""
+msgstr "Elegir archivo"
 
 #: modules/johncms/profile/templates/public/images.twig:21
 msgid "Allowed image formats: JPG, PNG, GIF. File size should not exceed %d kb.<br>The new image will replace old (if was)."
-msgstr ""
+msgstr "Formatos de imagen permitidos: JPG, PNG y GIF. El archivo debe pesar como máximo %d KB.<br>La nueva imagen reemplazará a la anterior, si la hay."
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:14
 msgid "Type of vote"
-msgstr ""
+msgstr "Tipo de voto"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:25
 msgid "Votes quantity"
-msgstr ""
+msgstr "Cantidad de votos"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:31
 msgid "Comment"
-msgstr ""
+msgstr "Comentario"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:35
 #: modules/johncms/profile/templates/public/view.twig:213
 msgid "Vote"
-msgstr ""
+msgstr "Votar"
 
 #: modules/johncms/profile/templates/public/karma.twig:52
 msgid "Do you really want to delete comment?"
-msgstr ""
+msgstr "¿Quieres eliminar el comentario?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 msgid "Do you really want to delete all reviews about user?"
-msgstr ""
+msgstr "¿Quieres eliminar todas las valoraciones de este usuario?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 #: modules/johncms/profile/templates/public/karma.twig:67
 msgid "Reset Karma"
-msgstr ""
+msgstr "Restablecer karma"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:26
 msgid "Unavailable"
-msgstr ""
+msgstr "No disponible"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:31
 msgid "Linked"
-msgstr ""
+msgstr "Vinculado"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:37
 msgid "Detach"
-msgstr ""
+msgstr "Desvincular"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:41
 msgid "No services are linked to your account"
-msgstr ""
+msgstr "Tu cuenta no tiene servicios vinculados"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:46
 msgid "Link another service"
-msgstr ""
+msgstr "Vincular otro servicio"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:21
 msgid "Who can write you?"
-msgstr ""
+msgstr "¿Quién puede escribirme?"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:25
 msgid "All can write"
-msgstr ""
+msgstr "Cualquiera puede escribirme"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:29
 msgid "Only people I already have a conversation with"
-msgstr ""
+msgstr "Solo las personas con quienes ya tengo una conversación"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:31
 msgid "Those in your blacklist cannot write to you either way."
-msgstr ""
+msgstr "Los usuarios de tu lista de bloqueo no pueden escribirte en ningún caso."
 
 #: modules/johncms/profile/templates/public/password.twig:18
 #: modules/johncms/profile/templates/public/password.twig:24
 msgid "Enter old password"
-msgstr ""
+msgstr "Ingresa la contraseña anterior"
 
 #: modules/johncms/profile/templates/public/password.twig:30
 #: modules/johncms/profile/templates/public/password.twig:36
 msgid "Enter new password"
-msgstr ""
+msgstr "Ingresa la contraseña nueva"
 
 #: modules/johncms/profile/templates/public/password.twig:41
 #: modules/johncms/profile/templates/public/password.twig:47
 msgid "Repeat password"
-msgstr ""
+msgstr "Repite la contraseña"
 
 #: modules/johncms/profile/templates/public/sessions.twig:51
 msgid "Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it."
-msgstr ""
+msgstr "Aquí puedes ver los dispositivos con una sesión abierta en tu cuenta. Cierra la sesión en los que no reconozcas."
 
 #: modules/johncms/profile/templates/public/sessions.twig:56
 msgid "This device"
-msgstr ""
+msgstr "Este dispositivo"
 
 #: modules/johncms/profile/templates/public/sessions.twig:64
 msgid "Other devices"
-msgstr ""
+msgstr "Otros dispositivos"
 
 #: modules/johncms/profile/templates/public/sessions.twig:70
 msgid "Sign out on all other devices"
-msgstr ""
+msgstr "Cerrar sesión en todos los demás dispositivos"
 
 #: modules/johncms/profile/templates/public/sessions.twig:77
 msgid "No other devices"
-msgstr ""
+msgstr "No hay otros dispositivos"
 
 #: modules/johncms/profile/templates/public/sessions.twig:78
 msgid "Your account is not signed in anywhere else."
-msgstr ""
+msgstr "Tu cuenta no tiene sesiones abiertas en otros dispositivos."
 
 #: modules/johncms/profile/templates/public/sessions.twig:21
 msgid "Unknown device"
-msgstr ""
+msgstr "Dispositivo desconocido"
 
 #: modules/johncms/profile/templates/public/sessions.twig:32
 msgid "Active now"
-msgstr ""
+msgstr "Activo ahora"
 
 #: modules/johncms/profile/templates/public/sessions.twig:35
 msgid "Signed in"
-msgstr ""
+msgstr "Sesión iniciada"
 
 #: modules/johncms/profile/templates/public/sessions.twig:40
 msgctxt "device"
 msgid "Sign out"
-msgstr ""
+msgstr "Cerrar sesión"
 
 #: modules/johncms/profile/templates/public/settings.twig:25
 msgid "Time settings"
-msgstr ""
+msgstr "Configuración de la hora"
 
 #: modules/johncms/profile/templates/public/settings.twig:27
 #: modules/johncms/profile/templates/public/settings.twig:35
 msgid "Shift of time"
-msgstr ""
+msgstr "Desfase horario"
 
 #: modules/johncms/profile/templates/public/settings.twig:38
 msgid "System time"
-msgstr ""
+msgstr "Hora del sistema"
 
 #: modules/johncms/profile/templates/public/settings.twig:42
 msgid "System Functions"
-msgstr ""
+msgstr "Funciones del sistema"
 
 #: modules/johncms/profile/templates/public/settings.twig:45
 msgid "Direct URL"
-msgstr ""
+msgstr "Enlaces directos"
 
 #: modules/johncms/profile/templates/public/settings.twig:49
 msgid "Youtube Player"
-msgstr ""
+msgstr "Reproductor de YouTube"
 
 #: modules/johncms/profile/templates/public/settings.twig:52
 msgid "Mentions"
-msgstr ""
+msgstr "Menciones"
 
 #: modules/johncms/profile/templates/public/settings.twig:55
 msgid "Others can mention me"
-msgstr ""
+msgstr "Permitir que otros me mencionen"
 
 #: modules/johncms/profile/templates/public/settings.twig:57
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
-msgstr ""
+msgstr "Si alguien escribe @%s en una publicación o comentario, recibirás una notificación. Si desactivas esta opción, tu nombre de usuario dejará de aparecer entre las sugerencias y no recibirás notificaciones de menciones."
 
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
-msgstr ""
+msgstr "Entrada de texto"
 
 #: modules/johncms/profile/templates/public/settings.twig:61
 #: modules/johncms/profile/templates/public/settings.twig:68
 msgid "Height of field"
-msgstr ""
+msgstr "Altura del campo"
 
 #: modules/johncms/profile/templates/public/settings.twig:72
 msgid "Appearance"
-msgstr ""
+msgstr "Apariencia"
 
 #: modules/johncms/profile/templates/public/settings.twig:74
 #: modules/johncms/profile/templates/public/settings.twig:81
 msgid "Size of Lists"
-msgstr ""
+msgstr "Tamaño de las listas"
 
 #: modules/johncms/profile/templates/public/settings.twig:86
 #: modules/johncms/profile/templates/public/settings.twig:88
 msgid "Select Language"
-msgstr ""
+msgstr "Seleccionar idioma"
 
 #: modules/johncms/profile/templates/public/settings.twig:91
 msgid "Site Default"
-msgstr ""
+msgstr "Predeterminado del sitio"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "online"
-msgstr ""
+msgstr "en línea"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "offline"
-msgstr ""
+msgstr "sin conexión"
 
 #: modules/johncms/profile/templates/public/view.twig:50
 #: modules/johncms/profile/templates/public/view.twig:288
 msgid "Online now"
-msgstr ""
+msgstr "Ahora en línea"
 
 #: modules/johncms/profile/templates/public/view.twig:52
 #: modules/johncms/profile/templates/public/view.twig:287
 msgid "Last visit"
-msgstr ""
+msgstr "Última visita"
 
 #: modules/johncms/profile/templates/public/view.twig:57
 msgid "User is banned"
-msgstr ""
+msgstr "Usuario bloqueado"
 
 #: modules/johncms/profile/templates/public/view.twig:58
 msgid "Reason:"
-msgstr ""
+msgstr "Motivo:"
 
 #: modules/johncms/profile/templates/public/view.twig:61
 msgid "Violations"
-msgstr ""
+msgstr "Infracciones"
 
 #: modules/johncms/profile/templates/public/view.twig:66
 msgid "year on the site"
 msgid_plural "years on the site"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "año en el sitio"
+msgstr[1] "años en el sitio"
 
 #: modules/johncms/profile/templates/public/view.twig:69
 msgid "day on the site"
 msgid_plural "days on the site"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "día en el sitio"
+msgstr[1] "días en el sitio"
 
 #: modules/johncms/profile/templates/public/view.twig:75
 msgid "forum post"
 msgid_plural "forum posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "publicación en el foro"
+msgstr[1] "publicaciones en el foro"
 
 #: modules/johncms/profile/templates/public/view.twig:81
 msgid "reaction received"
 msgid_plural "reactions received"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "reacción recibida"
+msgstr[1] "reacciones recibidas"
 
 #: modules/johncms/profile/templates/public/view.twig:89
 msgid "Edit profile"
-msgstr ""
+msgstr "Editar perfil"
 
 #: modules/johncms/profile/templates/public/view.twig:94
 msgid "Write"
-msgstr ""
+msgstr "Escribir"
 
 #: modules/johncms/profile/templates/public/view.twig:99
 msgid "Actions"
-msgstr ""
+msgstr "Acciones"
 
 #: modules/johncms/profile/templates/public/view.twig:119
 #: modules/johncms/profile/templates/public/view.twig:133
 msgid "Information"
-msgstr ""
+msgstr "Información"
 
 #: modules/johncms/profile/templates/public/view.twig:140
 msgid "Registration confirmed"
-msgstr ""
+msgstr "Registro confirmado por"
 
 #: modules/johncms/profile/templates/public/view.twig:142
 msgid "Free registration"
-msgstr ""
+msgstr "Registro libre"
 
 #: modules/johncms/profile/templates/public/view.twig:148
 msgid "Birthday"
-msgstr ""
+msgstr "Cumpleaños"
 
 #: modules/johncms/profile/templates/public/view.twig:149
 msgid "%d year old"
 msgid_plural "%d years old"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d año"
+msgstr[1] "%d años"
 
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Gender"
-msgstr ""
+msgstr "Género"
 
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Not specified"
-msgstr ""
+msgstr "Sin especificar"
 
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "hidden"
-msgstr ""
+msgstr "oculto"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Expand"
-msgstr ""
+msgstr "Expandir"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Collapse"
-msgstr ""
+msgstr "Contraer"
 
 #: modules/johncms/profile/templates/public/view.twig:200
 msgid "positive rating"
 msgid_plural "positive ratings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "valoración positiva"
+msgstr[1] "valoraciones positivas"
 
 #: modules/johncms/profile/templates/public/view.twig:201
 msgid "negative rating"
 msgid_plural "negative ratings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "valoración negativa"
+msgstr[1] "valoraciones negativas"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."
-msgstr ""
+msgstr "Aún nadie ha valorado a este miembro."
 
 #: modules/johncms/profile/templates/public/view.twig:208
 msgid "vote in the last 24 hours"
 msgid_plural "votes in the last 24 hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "voto en las últimas 24 horas"
+msgstr[1] "votos en las últimas 24 horas"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s message"
 msgid_plural "%s messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s mensaje"
+msgstr[1] "%s mensajes"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s tema"
+msgstr[1] "%s temas"
 
 #: modules/johncms/profile/templates/public/view.twig:234
 msgid "%s guestbook entry"
 msgid_plural "%s guestbook entries"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s entrada del libro de visitas"
+msgstr[1] "%s entradas del libro de visitas"
 
 #: modules/johncms/profile/templates/public/view.twig:239
 msgid "View all"
-msgstr ""
+msgstr "Ver todo"
 
 #: modules/johncms/profile/templates/public/view.twig:252
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "Open"
-msgstr ""
+msgstr "Abrir"
 
 #: modules/johncms/profile/templates/public/view.twig:256
 msgid "No messages or guestbook entries yet."
-msgstr ""
+msgstr "Aún no hay mensajes ni entradas en el libro de visitas."
 
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "all %s"
-msgstr ""
+msgstr "ver todo (%s)"
 
 #: modules/johncms/profile/templates/public/view.twig:310
 msgid "%s address"
 msgid_plural "%s addresses"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s dirección"
+msgstr[1] "%s direcciones"
 
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
-msgstr ""
+msgstr "Notas de administración"
 

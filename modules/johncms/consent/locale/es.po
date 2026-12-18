@@ -15,12 +15,12 @@ msgstr ""
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:35
 msgid "Record deleted"
-msgstr ""
+msgstr "Se eliminó el registro"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:39
 #: modules/johncms/consent/templates/admin/delete-dialog.twig:9
 msgid "Delete consent"
-msgstr ""
+msgstr "Eliminar consentimiento"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:54
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:108
@@ -28,252 +28,252 @@ msgstr ""
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentLogController.php:33
 #: modules/johncms/consent/src/Application/Services/ConsentPermissions.php:29
 msgid "Consents"
-msgstr ""
+msgstr "Consentimientos"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:98
 #: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:46
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "Se guardaron los cambios"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:106
 msgid "Edit consent"
-msgstr ""
+msgstr "Editar consentimiento"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:106
 #: modules/johncms/consent/templates/admin/list.twig:21
 msgid "Add consent"
-msgstr ""
+msgstr "Agregar consentimiento"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:138
 msgid "Registration form"
-msgstr ""
+msgstr "Formulario de registro"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:139
 msgid "Contacts form"
-msgstr ""
+msgstr "Formulario de contacto"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentLogController.php:32
 #: modules/johncms/consent/templates/admin/list.twig:17
 msgid "Consent log"
-msgstr ""
+msgstr "Registro de consentimientos"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:41
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "ERROR: No se pudo escribir en el archivo `system.local.php`"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:45
 msgid "Changes saved. The banner is shown to every visitor again."
-msgstr ""
+msgstr "Se guardaron los cambios. El aviso volverá a mostrarse a todos los visitantes."
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:67
 msgid "Cookie banner"
-msgstr ""
+msgstr "Aviso de cookies"
 
 #: modules/johncms/consent/src/Application/Services/ConsentPermissions.php:28
 msgid "Manage the consents and the cookie banner"
-msgstr ""
+msgstr "Administrar los consentimientos y el aviso de cookies"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:31
 msgid "Banner text"
-msgstr ""
+msgstr "Texto del aviso"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:39
 #: modules/johncms/consent/templates/admin/form.twig:56
 msgid "Text"
-msgstr ""
+msgstr "Texto"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:43
 msgid "Leave empty to use the default text with a link to the Privacy Policy."
-msgstr ""
+msgstr "Deja el campo vacío para usar el texto predeterminado con un enlace a la Política de privacidad."
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:44
 msgid "You can use simple HTML tags in the text, for example links:"
-msgstr ""
+msgstr "Puedes usar etiquetas HTML sencillas, como las de los enlaces:"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:49
 msgid "Visitors with this language see now"
-msgstr ""
+msgstr "Texto que ven los visitantes que usan este idioma"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:55
 msgid "The default text of the site with a link to the Privacy Policy."
-msgstr ""
+msgstr "El texto predeterminado del sitio con un enlace a la Política de privacidad."
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:60
 msgid "The preview shows the saved text."
-msgstr ""
+msgstr "La vista previa muestra el texto guardado."
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:71
 msgid "Showing"
-msgstr ""
+msgstr "Visibilidad"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:76
 msgid "Enable banner"
-msgstr ""
+msgstr "Activar el aviso"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:77
 msgid "The banner asks a visitor once and remembers the answer in the browser."
-msgstr ""
+msgstr "El aviso se muestra una sola vez a cada visitante y la respuesta se guarda en el navegador."
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
-msgstr ""
+msgstr "Volver a preguntar a todos los visitantes"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:82
 msgid "Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more."
-msgstr ""
+msgstr "Activa esta opción si cambia el texto o las cookies del sitio. Quienes ya aceptaron el aviso lo verán de nuevo."
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:84
 msgid "Version of the consent: %d"
-msgstr ""
+msgstr "Versión del consentimiento: %d"
 
 #: modules/johncms/consent/templates/admin/delete-dialog.twig:16
 msgid "Are you sure you want to delete this consent?"
-msgstr ""
+msgstr "¿Quieres eliminar este consentimiento?"
 
 #: modules/johncms/consent/templates/admin/delete-dialog.twig:17
 #: modules/johncms/consent/templates/admin/form.twig:68
 #: modules/johncms/consent/templates/admin/list.twig:43
 #: modules/johncms/consent/templates/admin/log.twig:37
 msgid "Version"
-msgstr ""
+msgstr "Versión"
 
 #: modules/johncms/consent/templates/admin/delete-dialog.twig:21
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #: modules/johncms/consent/templates/admin/delete-dialog.twig:22
 #: modules/johncms/consent/templates/admin/list.twig:66
 msgid "Delete"
-msgstr ""
+msgstr "Eliminar"
 
 #: modules/johncms/consent/templates/admin/form.twig:21
 msgid "Consent details"
-msgstr ""
+msgstr "Detalles del consentimiento"
 
 #: modules/johncms/consent/templates/admin/form.twig:26
 #: modules/johncms/consent/templates/admin/list.twig:40
 msgid "Context"
-msgstr ""
+msgstr "Contexto"
 
 #: modules/johncms/consent/templates/admin/form.twig:30
 msgid "The form where the consent is shown. Pick a suggestion or enter your own context."
-msgstr ""
+msgstr "Formulario en el que aparece el consentimiento. Elige una sugerencia o ingresa tu propio contexto."
 
 #: modules/johncms/consent/templates/admin/form.twig:33
 #: modules/johncms/consent/templates/admin/list.twig:41
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #: modules/johncms/consent/templates/admin/form.twig:38
 msgid "Visitors see the consent text in this language."
-msgstr ""
+msgstr "Los visitantes verán el texto del consentimiento en este idioma."
 
 #: modules/johncms/consent/templates/admin/form.twig:42
 #: modules/johncms/consent/templates/admin/list.twig:42
 msgid "Title"
-msgstr ""
+msgstr "Título"
 
 #: modules/johncms/consent/templates/admin/form.twig:45
 msgid "Shown next to the checkbox. Simple HTML is allowed, for example links:"
-msgstr ""
+msgstr "Aparece junto a la casilla. Puedes usar etiquetas HTML sencillas, como las de los enlaces:"
 
 #: modules/johncms/consent/templates/admin/form.twig:53
 msgid "Consent text"
-msgstr ""
+msgstr "Texto del consentimiento"
 
 #: modules/johncms/consent/templates/admin/form.twig:57
 msgid "Full text shown on a separate page. Leave empty if the checkbox should contain no link to a separate text page."
-msgstr ""
+msgstr "El texto completo se muestra en una página aparte. Deja el campo vacío si no quieres incluir un enlace a esa página junto a la casilla."
 
 #: modules/johncms/consent/templates/admin/form.twig:64
 msgid "Behavior"
-msgstr ""
+msgstr "Comportamiento"
 
 #: modules/johncms/consent/templates/admin/form.twig:71
 msgid "Change the version when the consent text or terms change."
-msgstr ""
+msgstr "Cambia la versión cuando se modifique el texto o las condiciones del consentimiento."
 
 #: modules/johncms/consent/templates/admin/form.twig:75
 msgid "Required consent"
-msgstr ""
+msgstr "Consentimiento obligatorio"
 
 #: modules/johncms/consent/templates/admin/form.twig:76
 msgid "When enabled, the form cannot be submitted until the visitor accepts this consent."
-msgstr ""
+msgstr "Si activas esta opción, el visitante debe dar su consentimiento para enviar el formulario."
 
 #: modules/johncms/consent/templates/admin/form.twig:80
 #: modules/johncms/consent/templates/admin/list.twig:62
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #: modules/johncms/consent/templates/admin/form.twig:81
 msgid "Inactive consents are not shown in forms."
-msgstr ""
+msgstr "Los consentimientos inactivos no aparecen en los formularios."
 
 #: modules/johncms/consent/templates/admin/list.twig:32
 #: modules/johncms/consent/templates/admin/log.twig:26
 msgid "The list is empty"
-msgstr ""
+msgstr "La lista está vacía"
 
 #: modules/johncms/consent/templates/admin/list.twig:33
 msgid "Add a consent to request and record user approval."
-msgstr ""
+msgstr "Agrega un consentimiento para solicitar la aprobación de los usuarios y registrar sus respuestas."
 
 #: modules/johncms/consent/templates/admin/list.twig:44
 #: modules/johncms/consent/templates/admin/list.twig:59
 msgid "Required"
-msgstr ""
+msgstr "Obligatorio"
 
 #: modules/johncms/consent/templates/admin/list.twig:45
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #: modules/johncms/consent/templates/admin/list.twig:46
 msgid "Actions"
-msgstr ""
+msgstr "Acciones"
 
 #: modules/johncms/consent/templates/admin/list.twig:59
 msgid "Optional"
-msgstr ""
+msgstr "Opcional"
 
 #: modules/johncms/consent/templates/admin/list.twig:62
 msgid "Inactive"
-msgstr ""
+msgstr "Inactivo"
 
 #: modules/johncms/consent/templates/admin/list.twig:65
 msgid "Edit"
-msgstr ""
+msgstr "Editar"
 
 #: modules/johncms/consent/templates/admin/list.twig:73
 #: modules/johncms/consent/templates/admin/log.twig:75
 msgid "Total:"
-msgstr ""
+msgstr "Total:"
 
 #: modules/johncms/consent/templates/admin/log.twig:17
 msgid "Back to consents"
-msgstr ""
+msgstr "Volver a los consentimientos"
 
 #: modules/johncms/consent/templates/admin/log.twig:27
 msgid "Consent acceptance records will appear here."
-msgstr ""
+msgstr "Aquí aparecerán los registros de los consentimientos otorgados."
 
 #: modules/johncms/consent/templates/admin/log.twig:35
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #: modules/johncms/consent/templates/admin/log.twig:36
 msgid "Consent"
-msgstr ""
+msgstr "Consentimiento"
 
 #: modules/johncms/consent/templates/admin/log.twig:38
 msgid "IP address"
-msgstr ""
+msgstr "Dirección IP"
 
 #: modules/johncms/consent/templates/admin/log.twig:39
 msgid "Date"
-msgstr ""
+msgstr "Fecha"
 
 #: modules/johncms/consent/templates/admin/log.twig:59
 msgid "Guest"
-msgstr ""
+msgstr "Visitante"
 
