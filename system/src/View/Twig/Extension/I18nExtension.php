@@ -27,6 +27,10 @@ final class I18nExtension extends AbstractExtension
             new TwigFunction('n__', $this->ngettext(...)),
             new TwigFunction('d__', $this->dgettext(...)),
             new TwigFunction('dn__', $this->dngettext(...)),
+            new TwigFunction('p__', $this->pgettext(...)),
+            new TwigFunction('np__', $this->npgettext(...)),
+            new TwigFunction('dp__', $this->dpgettext(...)),
+            new TwigFunction('dnp__', $this->dnpgettext(...)),
         ];
     }
 
@@ -49,6 +53,43 @@ final class I18nExtension extends AbstractExtension
     {
         return $this->format(
             TranslatorFunctions::getTranslator()->dngettext($domain, $original, $plural, $value),
+            $args
+        );
+    }
+
+    /**
+     * The same message under a context of its own: a short word that reads differently in
+     * different places, such as the button that signs a device out and the one that closes a
+     * dialog.
+     */
+    public function pgettext(string $context, string $original, mixed ...$args): string
+    {
+        return $this->format(TranslatorFunctions::getTranslator()->pgettext($context, $original), $args);
+    }
+
+    public function npgettext(string $context, string $original, string $plural, int $value, mixed ...$args): string
+    {
+        return $this->format(
+            TranslatorFunctions::getTranslator()->npgettext($context, $original, $plural, $value),
+            $args
+        );
+    }
+
+    public function dpgettext(string $domain, string $context, string $original, mixed ...$args): string
+    {
+        return $this->format(TranslatorFunctions::getTranslator()->dpgettext($domain, $context, $original), $args);
+    }
+
+    public function dnpgettext(
+        string $domain,
+        string $context,
+        string $original,
+        string $plural,
+        int $value,
+        mixed ...$args,
+    ): string {
+        return $this->format(
+            TranslatorFunctions::getTranslator()->dnpgettext($domain, $context, $original, $plural, $value),
             $args
         );
     }

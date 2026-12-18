@@ -73,6 +73,10 @@ final class I18nScanCommand extends Command
                 'translatableLabel' => 'dgettext',
                 'n__' => 'ngettext',
                 'dn__' => 'dngettext',
+                'p__' => 'pgettext',
+                'dp__' => 'dpgettext',
+                'np__' => 'npgettext',
+                'dnp__' => 'dnpgettext',
             ]
         );
 

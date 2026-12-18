@@ -6,7 +6,9 @@ protocol in `.agents/review/README.md`.
 ## Strings in Code
 
 * No hardcoded user-facing text. Every visible string goes through `__()`, `d__('domain', …)`,
-  `n__()`, or `dn__()`.
+  `n__()`, or `dn__()`, or their forms with a context (`p__()`, `dp__()`, `np__()`, `dnp__()`).
+* A short text that reads differently in different places (a button, a column, a status) has a
+  context instead of a longer "neutral" English msgid. A context is a literal.
 * Msgids are written in English — they are both the key and the fallback.
 * A msgid is a complete phrase, not a fragment glued to another fragment.
 * Placeholders use `sprintf` style (`%s`, `%d`) instead of string concatenation, so

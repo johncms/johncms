@@ -25,15 +25,20 @@ use Twig\Source;
 final class TwigScanner
 {
     /**
-     * Number of leading arguments before the message, and whether a plural form follows it.
+     * The arguments before the message — a domain, then a context — and whether a plural form
+     * follows it. The order is that of gettext: dnpgettext(domain, context, singular, plural).
      *
-     * @var array<string, array{domain: bool, plural: bool}>
+     * @var array<string, array{domain: bool, context: bool, plural: bool}>
      */
     private const FUNCTIONS = [
-        '__'   => ['domain' => false, 'plural' => false],
-        'n__'  => ['domain' => false, 'plural' => true],
-        'd__'  => ['domain' => true, 'plural' => false],
-        'dn__' => ['domain' => true, 'plural' => true],
+        '__'    => ['domain' => false, 'context' => false, 'plural' => false],
+        'n__'   => ['domain' => false, 'context' => false, 'plural' => true],
+        'd__'   => ['domain' => true, 'context' => false, 'plural' => false],
+        'dn__'  => ['domain' => true, 'context' => false, 'plural' => true],
+        'p__'   => ['domain' => false, 'context' => true, 'plural' => false],
+        'np__'  => ['domain' => false, 'context' => true, 'plural' => true],
+        'dp__'  => ['domain' => true, 'context' => true, 'plural' => false],
+        'dnp__' => ['domain' => true, 'context' => true, 'plural' => true],
     ];
 
     private string $defaultDomain = '';
@@ -106,10 +111,17 @@ final class TwigScanner
         }
 
         $domain = $signature['domain'] ? array_shift($arguments) : $this->defaultDomain;
+        $context = $signature['context'] ? array_shift($arguments) : null;
         $original = array_shift($arguments);
         $plural = $signature['plural'] ? array_shift($arguments) : null;
 
         if (! is_string($domain) || ! is_string($original) || $original === '') {
+            return;
+        }
+
+        // A context built at runtime cannot be told apart from none, and a string filed without
+        // the context it is asked for under is a string nobody can translate.
+        if ($signature['context'] && (! is_string($context) || $context === '')) {
             return;
         }
 
@@ -118,7 +130,7 @@ final class TwigScanner
             return;
         }
 
-        $translation = $translations->find(null, $original) ?? Translation::create(null, $original);
+        $translation = $translations->find($context, $original) ?? Translation::create($context, $original);
 
         if (is_string($plural) && $plural !== '') {
             $translation->setPlural($plural);

@@ -65,12 +65,40 @@ The scanner (and runtime) recognizes:
 * `d__('domain', 'Text')` — explicit domain, e.g. `d__('system', 'Page')`.
 * `n__('One item', '%d items', $count)` — plural forms.
 * `dn__('domain', 'One item', '%d items', $count)` — plural with explicit domain.
+* `p__('context', 'Text')`, `dp__('domain', 'context', 'Text')`, `np__('context', 'One item', '%d items', $count)`,
+  `dnp__('domain', 'context', 'One item', '%d items', $count)` — the same, under a context.
+
+All eight work in PHP and in Twig alike, and both scanners collect them.
 
 Rules:
 
 * Write msgids in **English** — they are both the key and the fallback text.
 * Use `sprintf`-style placeholders (`%s`, `%d`) instead of string concatenation, so translators can reorder words.
 * Do not build sentences from fragments; a msgid should be a complete phrase.
+
+## Contexts
+
+A short msgid is one key for every place that uses it: `Close` on a dialog and `Close` on a
+device in the list of sessions get the same translation, though most languages word them
+differently. Do not work around it with a longer, "neutral" English phrase — give the string a
+context:
+
+```twig
+<button>{{ p__('device', 'Sign out') }}</button>
+<button>{{ p__('session', 'End') }}</button>
+```
+
+The `.po` then carries `msgctxt "device"` beside the msgid, and Crowdin shows the two as separate
+strings. Rules:
+
+* Use a context when the same short text (a button, a column, a status) means different things
+  in different places. Leave the plain function for a phrase that is unambiguous on its own.
+* The context names the thing the text is about, in English and lower case: `device`, `session`,
+  `ban`. Translators see it, so it has to help them.
+* The context must be a literal, like the msgid: a string under a context built at runtime is
+  skipped by the scanner and can never be translated.
+* A string with a context and the same string without one are two strings: changing a call from
+  `__()` to `p__()` drops its existing translations, which have to be carried over in the `.po`.
 
 ## Markup inside a string
 

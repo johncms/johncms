@@ -56,6 +56,41 @@ final class TwigScannerTest extends TestCase
     }
 
     /**
+     * The same word under two contexts is two strings for a translator: a button that signs a
+     * device out and one that closes a dialog are worded differently in most languages.
+     */
+    public function testAContextKeepsTheSameWordApart(): void
+    {
+        $translations = $this->scan("{{ __('Close') }}\n{{ p__('device', 'Close') }}");
+
+        self::assertNotNull($translations['system']->find(null, 'Close'));
+        self::assertNotNull($translations['system']->find('device', 'Close'));
+        self::assertCount(2, $translations['system']);
+    }
+
+    public function testAContextComesAfterTheDomainAndBeforeThePlural(): void
+    {
+        $translations = $this->scan(
+            "{{ dp__('admin', 'session', 'End') }}\n{{ np__('device', 'One device', '%d devices', n) }}\n"
+            . "{{ dnp__('admin', 'session', 'One session', '%d sessions', n) }}"
+        );
+
+        self::assertNotNull($translations['admin']->find('session', 'End'));
+        self::assertSame('%d devices', $translations['system']->find('device', 'One device')?->getPlural());
+        self::assertSame('%d sessions', $translations['admin']->find('session', 'One session')?->getPlural());
+    }
+
+    /**
+     * Filed without the context it is asked for under, the string could never be translated.
+     */
+    public function testACallWithoutALiteralContextIsSkipped(): void
+    {
+        $translations = $this->scan("{{ p__(place, 'Close') }}");
+
+        self::assertCount(0, $translations['system']);
+    }
+
+    /**
      * Twig keeps the body of an embed as a template of its own, outside the tree of the file.
      */
     public function testTheBlocksOfAnEmbedAreCollected(): void
@@ -98,7 +133,7 @@ final class TwigScannerTest extends TestCase
     private function environment(): Environment
     {
         $twig = new Environment(new ArrayLoader());
-        foreach (['__', 'n__', 'd__', 'dn__'] as $name) {
+        foreach (['__', 'n__', 'd__', 'dn__', 'p__', 'np__', 'dp__', 'dnp__'] as $name) {
             $twig->addFunction(new \Twig\TwigFunction($name, static fn (): string => ''));
         }
 

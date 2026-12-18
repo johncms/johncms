@@ -43,7 +43,7 @@ code are not findings — mention them at most as a one-line note.
 | Architecture | `.agents/review/architecture.md` | any PHP under `modules/`, `system/src/` |
 | Security | `.agents/review/security.md` | any PHP or `.twig` file |
 | PHP quality | `.agents/review/php-quality.md` | any PHP file |
-| Localization | `.agents/review/localization.md` | `*.po`, `*.pot`, `*.lng.php`, `translate.xml*`, `crowdin.yml`, or new/changed `__()` / `d__()` / `n__()` / `dn__()` strings |
+| Localization | `.agents/review/localization.md` | `*.po`, `*.pot`, `*.lng.php`, `translate.xml*`, `crowdin.yml`, or new/changed `__()` / `d__()` / `n__()` / `dn__()` strings or their `p__()` forms |
 
 Skip a reviewer whose trigger does not match the diff. Do not run all four out of habit —
 an irrelevant reviewer produces noise, not signal.
