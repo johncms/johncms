@@ -1467,3 +1467,7 @@ msgstr[0] "%s скачивание"
 msgstr[1] "%s скачивания"
 msgstr[2] "%s скачиваний"
 msgstr[3] "%s скачивания"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:44
+msgid "Author"
+msgstr "Автор"

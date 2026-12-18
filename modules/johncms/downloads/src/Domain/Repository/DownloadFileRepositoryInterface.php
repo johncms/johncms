@@ -97,8 +97,9 @@ interface DownloadFileRepositoryInterface
      *
      * @param string      $search    Part of the title or of the name on disk, or the id.
      * @param string|null $directory The folder of a section: its files and those of its subsections.
+     * @param int         $authorId  The member who uploaded them; 0 for anybody.
      */
-    public function countForPanel(string $search, ?string $directory, DownloadFileListStatus $status): int;
+    public function countForPanel(string $search, ?string $directory, DownloadFileListStatus $status, int $authorId): int;
 
     /**
      * @return Collection<int, DownloadFile> In the order asked; files equal by it, the newest first.
@@ -107,6 +108,7 @@ interface DownloadFileRepositoryInterface
         string $search,
         ?string $directory,
         DownloadFileListStatus $status,
+        int $authorId,
         DownloadFileListSort $sort,
         SortDirection $direction,
         int $limit,

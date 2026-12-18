@@ -269,15 +269,16 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
         DownloadFile::query()->where('type', 3)->update(['type' => 2]);
     }
 
-    public function countForPanel(string $search, ?string $directory, DownloadFileListStatus $status): int
+    public function countForPanel(string $search, ?string $directory, DownloadFileListStatus $status, int $authorId): int
     {
-        return $this->panelQuery($search, $directory, $status)->count();
+        return $this->panelQuery($search, $directory, $status, $authorId)->count();
     }
 
     public function getForPanel(
         string $search,
         ?string $directory,
         DownloadFileListStatus $status,
+        int $authorId,
         DownloadFileListSort $sort,
         SortDirection $direction,
         int $limit,
@@ -290,7 +291,7 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
         };
 
         /** @var Collection<int, DownloadFile> $files */
-        $files = $this->panelQuery($search, $directory, $status)
+        $files = $this->panelQuery($search, $directory, $status, $authorId)
             ->with('category')
             ->orderBy($column, $direction->value)
             ->orderByDesc('time')
@@ -305,7 +306,7 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
     /**
      * @return Builder<DownloadFile>
      */
-    private function panelQuery(string $search, ?string $directory, DownloadFileListStatus $status): Builder
+    private function panelQuery(string $search, ?string $directory, DownloadFileListStatus $status, int $authorId): Builder
     {
         $query = DownloadFile::query();
         $query->whereIn('type', match ($status) {
@@ -313,6 +314,10 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
             DownloadFileListStatus::PUBLISHED => [2],
             DownloadFileListStatus::AWAITING  => [3],
         });
+
+        if ($authorId > 0) {
+            $query->where('user_id', $authorId);
+        }
 
         if ($directory !== null) {
             // The folder itself and the folders inside it, not a neighbour whose name begins the same.

@@ -110,6 +110,35 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         self::assertSame('/admin/downloads?sort=title&dir=asc', $page->querySelector('a.admin-chips__clear')?->getAttribute('href'), 'Resetting the filters keeps the order.');
     }
 
+    public function testTheAuthorOfAFileLeadsToWhatTheyUploaded(): void
+    {
+        $author = FunctionalUserFactory::create(['name' => 'Uploader']);
+        Fixture::insert('download__files', ['type' => 2, 'user_id' => $author->id, 'name' => 'a.zip', 'dir' => $this->directory, 'rus_name' => 'Theirs']);
+        Fixture::insert('download__files', ['type' => 2, 'user_id' => 0, 'name' => 'b.zip', 'dir' => $this->directory, 'rus_name' => 'From the disk']);
+        $supervisor = FunctionalUserFactory::createSupervisor();
+
+        $page = $this->document('/admin/downloads', $supervisor);
+        $link = $page->querySelector('a.admin-downloads-files__author');
+        self::assertSame('Uploader', trim((string) $link?->textContent));
+        self::assertSame('/admin/downloads?author=' . $author->id, $link?->getAttribute('href'));
+        self::assertCount(1, $page->querySelectorAll('a.admin-downloads-files__author'), 'A file with no author names none.');
+
+        $theirs = $this->document('/admin/downloads?author=' . $author->id, $supervisor);
+        self::assertSame(['Theirs'], $this->titles('/admin/downloads?author=' . $author->id, $supervisor));
+        self::assertStringContainsString('Uploader', (string) $theirs->querySelector('.admin-chips')?->textContent, 'The chip names the author.');
+    }
+
+    public function testARowShowsThePictureOfAFileOrTheIconOfItsType(): void
+    {
+        $picture = Fixture::insert('download__files', ['type' => 2, 'name' => 'photo.jpg', 'dir' => $this->directory, 'rus_name' => 'Photo']);
+        Fixture::insert('download__files', ['type' => 2, 'name' => 'song.mp3', 'dir' => $this->directory, 'rus_name' => 'Song']);
+
+        $page = $this->document('/admin/downloads', FunctionalUserFactory::createSupervisor());
+
+        self::assertNotNull($page->querySelector('.admin-downloads-files__thumb img[src="/downloads/preview/' . $picture . '"]'));
+        self::assertNotNull($page->querySelector('.admin-downloads-files__thumb use[href$="#file-music"]'));
+    }
+
     public function testTheFilesAreForTheModeratorsOfTheDownloads(): void
     {
         $member = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);

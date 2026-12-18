@@ -16,6 +16,7 @@ use Johncms\Modules\Downloads\Application\Services\FileListRowMapper;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\NavChain;
+use Johncms\Users\Repository\UserRepositoryInterface;
 
 /**
  * Every file of the downloads, searched and narrowed to a section or a status: the screen the
@@ -37,6 +38,7 @@ final readonly class FileListController
         private PaginationGuard $paginationGuard,
         private Session $session,
         private DownloadsAdminTabs $tabs,
+        private UserRepositoryInterface $users,
     ) {
     }
 
@@ -48,20 +50,21 @@ final readonly class FileListController
         // A section that is gone narrows to nothing rather than to everything.
         $directory = $filter->sectionId > 0 ? ($section->dir ?? "\0") : null;
 
-        $pagination = $this->paginationFactory->create($this->files->countForPanel($filter->search, $directory, $filter->status));
+        $pagination = $this->paginationFactory->create($this->files->countForPanel($filter->search, $directory, $filter->status, $filter->authorId));
         $redirect = $this->paginationGuard->redirect($pagination);
         if ($redirect !== null) {
             redirect($redirect->url, $redirect->status);
         }
 
         $data = [
-            'controls'   => $this->controls->map($filter, $tree),
+            'controls'   => $this->controls->map($filter, $tree, $this->authorName($filter->authorId)),
             'search'     => $filter->search,
             'rows'       => $this->rows->map(
                 $this->files->getForPanel(
                     $filter->search,
                     $directory,
                     $filter->status,
+                    $filter->authorId,
                     $filter->sort,
                     $filter->direction,
                     $pagination->getPerPage(),
@@ -90,5 +93,15 @@ final readonly class FileListController
             'catalog_url'     => '/downloads/',
             'success_message' => (string) $this->session->getFlash('success_message'),
         ]);
+    }
+
+    /** The name on the chip of the author; an account that is gone is named by its number. */
+    private function authorName(int $authorId): string
+    {
+        if ($authorId === 0) {
+            return '';
+        }
+
+        return $this->users->find($authorId)->name ?? '#' . $authorId;
     }
 }

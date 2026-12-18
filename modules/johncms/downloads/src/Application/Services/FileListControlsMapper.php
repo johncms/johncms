@@ -41,11 +41,13 @@ final readonly class FileListControlsMapper
         $status = is_string($query['status'] ?? null) ? DownloadFileListStatus::tryFrom($query['status']) : null;
         $sort = (is_string($query['sort'] ?? null) ? DownloadFileListSort::tryFrom($query['sort']) : null) ?? DownloadFileListSort::DATE;
         $direction = is_string($query['dir'] ?? null) ? SortDirection::tryFrom($query['dir']) : null;
+        $author = is_string($query['author'] ?? null) && ctype_digit($query['author']) ? (int) $query['author'] : 0;
 
         return new FileListFilter(
             search: $search,
             sectionId: $section,
             status: $status ?? DownloadFileListStatus::ANY,
+            authorId: $author,
             sort: $sort,
             direction: $direction ?? $sort->defaultDirection(),
         );
@@ -60,6 +62,7 @@ final readonly class FileListControlsMapper
             'q'       => $filter->search,
             'section' => $filter->sectionId > 0 ? (string) $filter->sectionId : '',
             'status'  => $filter->status->value,
+            'author'  => $filter->authorId > 0 ? (string) $filter->authorId : '',
             // The order the list takes when nothing is asked stays out of the address.
             'sort'    => $filter->hasDefaultOrder() ? '' : $filter->sort->value,
             'dir'     => $filter->hasDefaultOrder() ? '' : $filter->direction->value,
@@ -95,9 +98,10 @@ final readonly class FileListControlsMapper
 
     /**
      * @param Collection<int, DownloadCategory> $categories Every category, in the order of sort.
+     * @param string                            $authorName Who the list is narrowed to; empty for anybody.
      * @return array<string, mixed>
      */
-    public function map(FileListFilter $filter, Collection $categories): array
+    public function map(FileListFilter $filter, Collection $categories, string $authorName = ''): array
     {
         $sections = $this->sections($categories);
         $filters = [
@@ -113,6 +117,10 @@ final readonly class FileListControlsMapper
             if ($control['chip'] !== null) {
                 $chips[] = $control['chip'];
             }
+        }
+        // The author has no dropdown: the list is narrowed to one by the name in a row.
+        if ($filter->authorId > 0) {
+            $chips[] = ['label' => __('Author'), 'value' => $authorName, 'url' => $this->url($filter->withAuthor(0))];
         }
 
         return [

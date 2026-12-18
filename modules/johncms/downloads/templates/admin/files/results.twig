@@ -41,6 +41,7 @@
                         <tr>
                             {% include '@admin/components/ui/sort-header.twig' with {title: __('File'), link: controls.sort.title} only %}
                             <th scope="col" class="d-none d-md-table-cell">{{ __('Section') }}</th>
+                            <th scope="col" class="d-none d-lg-table-cell">{{ __('Author') }}</th>
                             <th scope="col" class="d-none d-md-table-cell text-end">{{ __('Size') }}</th>
                             {% include '@admin/components/ui/sort-header.twig' with {title: p__('column', 'Downloads'), link: controls.sort.downloads, class: 'd-none d-md-table-cell text-end'} only %}
                             {% include '@admin/components/ui/sort-header.twig' with {title: __('Date'), link: controls.sort.date, class: 'd-none d-md-table-cell'} only %}
@@ -51,17 +52,33 @@
                         {% for row in rows %}
                             <tr>
                                 <td>
-                                    <a class="admin-downloads-files__title" href="{{ row.edit_url }}">{{ row.title }}</a>
-                                    {% if row.awaiting %}
-                                        <span class="badge rounded-pill badge-dot bg-warning-subtle text-warning-emphasis">{{ __('Waiting for moderation') }}</span>
-                                    {% endif %}
-                                    <div class="admin-downloads-files__name">{{ row.name }}</div>
-                                    {# On a narrow screen the columns are gone: what they say goes under the name. #}
-                                    <div class="admin-downloads-files__meta d-md-none">
-                                        {% if row.section %}<span>{{ row.section }}</span>{% endif %}
-                                        <span>{{ row.size }}</span>
-                                        <span>{{ n__('%s download', '%s downloads', row.downloads)|format(row.downloads|format_number) }}</span>
-                                        <span>{{ row.date }}</span>
+                                    <div class="admin-downloads-files__file">
+                                        <span class="admin-downloads-files__thumb" aria-hidden="true">
+                                            {% if row.thumb %}
+                                                <img src="{{ row.thumb }}" width="40" height="40" alt="" loading="lazy">
+                                            {% else %}
+                                                {% include '@admin/components/ui/icon.twig' with {name: row.icon, size: 18} only %}
+                                            {% endif %}
+                                        </span>
+                                        <div class="admin-downloads-files__text">
+                                            <a class="admin-downloads-files__title" href="{{ row.edit_url }}">{{ row.title }}</a>
+                                            {% if row.awaiting %}
+                                                <span class="badge rounded-pill badge-dot bg-warning-subtle text-warning-emphasis">{{ __('Waiting for moderation') }}</span>
+                                            {% endif %}
+                                            <div class="admin-downloads-files__name">{{ row.name }}</div>
+                                            {# On a narrow screen the columns are gone: what they say goes under the name. #}
+                                            <div class="admin-downloads-files__meta d-md-none">
+                                                {% if row.section %}<span>{{ row.section }}</span>{% endif %}
+                                                <span>{{ row.size }}</span>
+                                                <span>{{ n__('%s download', '%s downloads', row.downloads)|format(row.downloads|format_number) }}</span>
+                                                <span>{{ row.date }}</span>
+                                            </div>
+                                            {% if row.author %}
+                                                <div class="admin-downloads-files__meta d-lg-none">
+                                                    <a href="{{ row.author.url }}">{{ row.author.name }}</a>
+                                                </div>
+                                            {% endif %}
+                                        </div>
                                     </div>
                                 </td>
                                 <td class="d-none d-md-table-cell">
@@ -69,6 +86,16 @@
                                         <a class="admin-downloads-files__section" href="{{ row.section_url }}">{{ row.section }}</a>
                                     {% else %}
                                         {{ row.section }}
+                                    {% endif %}
+                                </td>
+                                <td class="d-none d-lg-table-cell">
+                                    {% if row.author %}
+                                        <a class="admin-downloads-files__author" href="{{ row.author.url }}">
+                                            <img src="{{ avatar(row.author.id) }}" width="20" height="20" alt="" loading="lazy">
+                                            {{ row.author.name }}
+                                        </a>
+                                    {% else %}
+                                        <span class="text-body-tertiary">—</span>
                                     {% endif %}
                                 </td>
                                 <td class="d-none d-md-table-cell text-end admin-downloads-files__number">{{ row.size }}</td>

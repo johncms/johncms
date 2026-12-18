@@ -8,16 +8,21 @@ use Illuminate\Database\Eloquent\Collection;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
+use Johncms\Modules\Downloads\Domain\Services\ScreenService;
+use Johncms\Users\Repository\UserRepositoryInterface;
+use Johncms\Users\User;
 
 /**
  * The rows of the list of the files in the panel, each with the menu of what can be done with it,
- * and a file waiting for a moderator with a button to accept it at once.
+ * and a file waiting for a moderator with a button to accept it at once. A row is recognised by
+ * its picture: the file itself when it is one, else its first screenshot, else the icon of its type.
  */
 final readonly class FileListRowMapper
 {
     public function __construct(
         private FilePresenter $presenter,
         private AccessCheckerInterface $access,
+        private UserRepositoryInterface $users,
     ) {
     }
 
@@ -31,6 +36,9 @@ final readonly class FileListRowMapper
     public function map(Collection $files, array $sectionPaths, string $backUrl): array
     {
         $canMove = $this->access->allows(DownloadsPermissions::FILE_MOVE);
+        $authors = $this->users->findMany(array_values(array_unique(array_filter(
+            $files->map(static fn (DownloadFile $file): int => (int) $file->user_id)->all()
+        ))));
         $rows = [];
 
         foreach ($files as $file) {
@@ -58,6 +66,9 @@ final readonly class FileListRowMapper
                 'size'        => $presented['display_size'],
                 'date'        => $presented['display_date'],
                 'downloads'   => (int) $file->field,
+                'thumb'       => $this->thumb($file, $presented['type_icon']),
+                'icon'        => $presented['type_icon'],
+                'author'      => $this->author($authors[(int) $file->user_id] ?? null),
                 'awaiting'    => $awaiting,
                 'accept'      => $awaiting
                     ? $this->action('post', DownloadsAdminTabs::MODERATION_URL . '/' . $file->id . '/accept', __('Accept'), 'check', fields: ['back' => $backUrl])
@@ -68,6 +79,35 @@ final readonly class FileListRowMapper
         }
 
         return $rows;
+    }
+
+    /** The address of the preview of the file; empty when it has no picture to show. */
+    private function thumb(DownloadFile $file, string $typeIcon): string
+    {
+        if ($typeIcon === 'file-image') {
+            return '/downloads/preview/' . $file->id;
+        }
+
+        return ScreenService::getScreens($file->id)[0]['preview'] ?? '';
+    }
+
+    /**
+     * Who uploaded the file, leading to the list of what they uploaded; null for an account that is
+     * gone or a file added from the disk without one.
+     *
+     * @return array{id: int, name: string, url: string}|null
+     */
+    private function author(?User $user): ?array
+    {
+        if ($user === null) {
+            return null;
+        }
+
+        return [
+            'id'   => (int) $user->id,
+            'name' => (string) $user->name,
+            'url'  => FileListControlsMapper::PATH . '?author=' . $user->id,
+        ];
     }
 
     /**
