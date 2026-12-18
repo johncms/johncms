@@ -2017,7 +2017,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
-#: modules/johncms/downloads/templates/admin/files/results.twig:96
+#: modules/johncms/downloads/templates/admin/files/results.twig:99
 msgid "Found: %s"
 msgstr ""
 
