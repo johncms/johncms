@@ -42,7 +42,7 @@ final class DownloadsAdminSettingsTest extends FunctionalTestCase
         self::assertStringNotContainsString(
             'href="/admin/downloads/settings"',
             (string) $this->handleRequest('/admin/downloads', cookies: $this->actingAs($moderator))->getContent(),
-            'The tree offers no way there.'
+            'The tabs offer no way there.'
         );
     }
 

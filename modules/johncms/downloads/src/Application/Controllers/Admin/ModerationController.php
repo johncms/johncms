@@ -11,6 +11,7 @@ use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\Exceptions\FileNotFoundException;
 use Johncms\Modules\Downloads\Application\FilePresenter;
+use Johncms\Modules\Downloads\Application\Services\DownloadsAdminTabs;
 use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\UseCases\ApproveAllDownloadFilesUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\ApproveDownloadFileUseCase;
@@ -26,7 +27,7 @@ use Johncms\NavChain;
  */
 final readonly class ModerationController
 {
-    private const string URL = '/admin/downloads/moderation';
+    private const string URL = DownloadsAdminTabs::MODERATION_URL;
 
     public function __construct(
         private NavChain $navChain,
@@ -38,13 +39,15 @@ final readonly class ModerationController
         private ApproveAllDownloadFilesUseCase $approveAllFiles,
         private DeleteFileUseCase $deleteFile,
         private Session $session,
+        private DownloadsAdminTabs $tabs,
     ) {
     }
 
     public function index(): ViewResponse
     {
-        $title = __('Files awaiting moderation');
-        $this->navChain->add(__('Downloads'), '/admin/downloads');
+        $heading = __('Downloads');
+        $title = __('Moderation');
+        $this->navChain->add($heading, '/admin/downloads');
         $this->navChain->add($title);
 
         $total = $this->files->countAwaitingModeration();
@@ -60,9 +63,10 @@ final readonly class ModerationController
         }
 
         return new ViewResponse('@downloads/admin/moderation.twig', [
-            'title'          => $title,
-            'page_title'     => $title,
+            'title'          => $title . ' — ' . $heading,
+            'page_title'     => $heading,
             'module_menu'    => ['/admin/downloads' => true],
+            'tabs'           => $this->tabs->build(DownloadsAdminTabs::MODERATION),
             'rows'           => $rows,
             'total'          => $total,
             'pagination'     => $pagination->hasPages() ? $pagination->render() : null,
@@ -132,7 +136,7 @@ final readonly class ModerationController
     private function row(DownloadFile $file): array
     {
         $row = $this->filePresenter->present($file);
-        $row['edit_url'] = FileListControlsMapper::PATH . '/' . $file->id;
+        $row['edit_url'] = FileListControlsMapper::FILE_PATH . '/' . $file->id;
         $row['actions'] = [
             [
                 'method' => 'post',
@@ -166,7 +170,7 @@ final readonly class ModerationController
         }
 
         $this->navChain->add(__('Downloads'), '/admin/downloads');
-        $this->navChain->add(__('Files awaiting moderation'), self::URL);
+        $this->navChain->add(__('Moderation'), self::URL);
         $this->navChain->add($data['title']);
 
         return new ViewResponse('@downloads/admin/dialog-page.twig', [

@@ -1,5 +1,6 @@
 {#
-    The files the filter lets through: the chips of what is applied, the table and the pages.
+    The files the filter lets through: the chips of what is applied, the section the list is
+    narrowed to with what can be done to it, the table and the pages.
 
     @param array        controls
     @param array        rows       Built by FileListRowMapper.
@@ -8,6 +9,23 @@
 #}
 <div class="admin-list-results" data-live-list-region="results">
     {% include '@admin/components/ui/filter-chips.twig' with {chips: controls.chips, clear_url: controls.clear_url} only %}
+
+    {% if controls.section %}
+        <div class="admin-downloads-section">
+            {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 16, class: 'admin-downloads-section__icon'} only %}
+            <span class="admin-downloads-section__title">{{ controls.section.title }}</span>
+            <div class="admin-downloads-section__actions">
+                <a class="btn btn-sm btn-outline-secondary" href="{{ controls.section.edit_url }}">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'pencil', size: 14} only %}
+                    {{ __('Edit') }}
+                </a>
+                <a class="btn btn-sm btn-outline-secondary" href="{{ controls.section.import_url }}">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'download', size: 14} only %}
+                    {{ __('Import a file here') }}
+                </a>
+            </div>
+        </div>
+    {% endif %}
 
     <div class="card">
         {% if rows is empty %}

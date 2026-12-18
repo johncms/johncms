@@ -13,6 +13,7 @@ use Johncms\Modules\Downloads\Application\Exceptions\CategoryFormException;
 use Johncms\Modules\Downloads\Application\Services\CategoryTreeRowMapper;
 use Johncms\Modules\Downloads\Application\Services\CategoryUploadRules;
 use Johncms\Modules\Downloads\Application\Services\DownloadCategoryPathService;
+use Johncms\Modules\Downloads\Application\Services\DownloadsAdminTabs;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\UseCases\SaveDownloadCategoryUseCase;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
@@ -25,7 +26,7 @@ use Johncms\NavChain;
  */
 final readonly class CategoryFormController
 {
-    private const string LIST_URL = '/admin/downloads';
+    private const string LIST_URL = DownloadsAdminTabs::SECTIONS_URL;
 
     public function __construct(
         private NavChain $navChain,
@@ -119,7 +120,8 @@ final readonly class CategoryFormController
     private function renderCreate(CategoryFormDTO $form, array $errors): ViewResponse
     {
         $title = __('Create Folder');
-        $this->navChain->add(__('Downloads'), self::LIST_URL);
+        $this->navChain->add(__('Downloads'), '/admin/downloads');
+        $this->navChain->add(__('Sections'), self::LIST_URL);
         $this->navChain->add($title);
 
         return $this->render($title, $form, $errors, [
@@ -136,7 +138,8 @@ final readonly class CategoryFormController
      */
     private function renderEdit(DownloadCategory $category, CategoryFormDTO $form, array $errors): ViewResponse
     {
-        $this->navChain->add(__('Downloads'), self::LIST_URL);
+        $this->navChain->add(__('Downloads'), '/admin/downloads');
+        $this->navChain->add(__('Sections'), self::LIST_URL);
         $this->navChain->add($category->rus_name);
 
         return $this->render(__('Edit Folder'), $form, $errors, [

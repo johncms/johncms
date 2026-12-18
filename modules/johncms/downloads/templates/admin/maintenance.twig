@@ -11,8 +11,9 @@
     @var string     import_url      Empty without a category.
     @var string     whole_url       The page for the whole downloads.
     @var string     success_message Empty unless an action has just been performed.
+    @var array      tabs            Built by DownloadsAdminTabs.
 #}
-{% extends '@admin/layouts/default.twig' %}
+{% extends '@downloads/admin/layout.twig' %}
 
 {% macro scan_button(scan_url, section_id, extras, label, primary) %}
     <form method="post" action="{{ scan_url }}">

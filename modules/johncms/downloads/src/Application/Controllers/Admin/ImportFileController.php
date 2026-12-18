@@ -10,6 +10,7 @@ use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\DTO\ImportFileDTO;
 use Johncms\Modules\Downloads\Application\Exceptions\ImportFileException;
 use Johncms\Modules\Downloads\Application\Services\CategoryUploadRules;
+use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\UseCases\ImportDownloadFileUseCase;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
@@ -60,7 +61,7 @@ final readonly class ImportFileController
             'success_message',
             $screenshotError === null ? __('File attached') : sprintf(__('File attached. Screenshot not attached: %s'), $screenshotError)
         );
-        redirect('/admin/downloads/maintenance?section=' . $category->id);
+        redirect(FileListControlsMapper::PATH . '?section=' . $category->id);
     }
 
     private function category(int $id): DownloadCategory
@@ -81,7 +82,7 @@ final readonly class ImportFileController
     {
         $title = __('File import');
         $this->navChain->add(__('Downloads'), '/admin/downloads');
-        $this->navChain->add($category->rus_name, '/admin/downloads/maintenance?section=' . $category->id);
+        $this->navChain->add($category->rus_name, FileListControlsMapper::PATH . '?section=' . $category->id);
         $this->navChain->add($title);
 
         return new ViewResponse('@downloads/admin/import.twig', [
@@ -90,7 +91,7 @@ final readonly class ImportFileController
             'module_menu' => ['/admin/downloads' => true],
             'category'    => $category->rus_name,
             'action_url'  => '/admin/downloads/maintenance/' . $category->id . '/import',
-            'cancel_url'  => '/admin/downloads/maintenance?section=' . $category->id,
+            'cancel_url'  => FileListControlsMapper::PATH . '?section=' . $category->id,
             'extensions'  => CategoryUploadRules::format($this->importFile->allowedExtensions($category)),
             'fields'      => [
                 'url'         => $form->url,

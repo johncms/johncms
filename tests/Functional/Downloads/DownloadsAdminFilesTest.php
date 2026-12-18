@@ -49,16 +49,16 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         Fixture::insert('download__files', ['type' => 2, 'name' => 'c.mp3', 'dir' => $this->directory . '/music2', 'rus_name' => 'Song next door']);
         $cookies = $this->actingAs(FunctionalUserFactory::createSupervisor());
 
-        $section = (string) $this->handleRequest('/admin/downloads/files?section=' . $music, cookies: $cookies)->getContent();
+        $section = (string) $this->handleRequest('/admin/downloads?section=' . $music, cookies: $cookies)->getContent();
         self::assertStringContainsString('Song in music', $section);
         self::assertStringContainsString('Song in rock', $section, 'A subsection belongs to its section.');
         self::assertStringNotContainsString('Song next door', $section, 'A folder whose name begins the same is another section.');
 
-        $awaiting = (string) $this->handleRequest('/admin/downloads/files?status=awaiting&q=Song', cookies: $cookies)->getContent();
+        $awaiting = (string) $this->handleRequest('/admin/downloads?status=awaiting&q=Song', cookies: $cookies)->getContent();
         self::assertStringContainsString('Song in rock', $awaiting);
         self::assertStringNotContainsString('Song in music', $awaiting);
 
-        $fragment = $this->handleRequest('/admin/downloads/files?q=next+door', server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'], cookies: $cookies);
+        $fragment = $this->handleRequest('/admin/downloads?q=next+door', server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'], cookies: $cookies);
         self::assertStringContainsString('data-live-list-region="results"', (string) $fragment->getContent());
         self::assertStringContainsString('Song next door', (string) $fragment->getContent());
         self::assertStringNotContainsString('<html', (string) $fragment->getContent(), 'The script gets the regions alone.');
@@ -69,7 +69,7 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         $member = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
         $id = $this->file();
 
-        self::assertSame(403, $this->handleRequest('/admin/downloads/files', cookies: $this->actingAs($member))->getStatusCode());
+        self::assertSame(403, $this->handleRequest('/admin/downloads', cookies: $this->actingAs($member))->getStatusCode());
         self::assertSame(403, $this->postForm('/admin/downloads/files/' . $id . '/delete', [], $member)->getStatusCode());
         self::assertTrue(DownloadFile::query()->whereKey($id)->exists());
     }

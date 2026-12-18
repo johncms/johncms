@@ -16,7 +16,11 @@ use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
  */
 final readonly class FileListControlsMapper
 {
-    public const string PATH = '/admin/downloads/files';
+    /** The list of the files: the screen the downloads open on in the panel. */
+    public const string PATH = '/admin/downloads';
+
+    /** Where the page of one file lives, by its id. */
+    public const string FILE_PATH = '/admin/downloads/files';
 
     public function __construct(
         private CategoryTreeRowMapper $tree,
@@ -61,8 +65,10 @@ final readonly class FileListControlsMapper
      */
     public function map(FileListFilter $filter, Collection $categories): array
     {
+        // The first option of the tree is its top level, which is no section of its own.
+        $sections = array_slice($this->tree->parentOptions($categories), 1);
         $filters = [
-            $this->sectionFilter($filter, $categories),
+            $this->sectionFilter($filter, $sections),
             $this->statusFilter($filter),
         ];
 
@@ -84,19 +90,40 @@ final readonly class FileListControlsMapper
             // The search field submits these along with what is typed, so the rest of the filter
             // stays as it is; the field itself carries the search.
             'state'     => $this->toQuery($filter->withSearch('')),
+            'section'   => $this->section($filter, $sections),
         ];
     }
 
     /**
-     * @param Collection<int, DownloadCategory> $categories
+     * The section the list is narrowed to, by its whole path, with what can be done to it from here.
+     *
+     * @param list<array{id: int, title: string}> $sections
+     * @return array{title: string, edit_url: string, import_url: string}|null
+     */
+    private function section(FileListFilter $filter, array $sections): ?array
+    {
+        foreach ($sections as $section) {
+            if ($section['id'] === $filter->sectionId) {
+                return [
+                    'title'      => $section['title'],
+                    'edit_url'   => '/admin/downloads/categories/' . $section['id'] . '/edit',
+                    'import_url' => DownloadsAdminTabs::MAINTENANCE_URL . '/' . $section['id'] . '/import',
+                ];
+            }
+        }
+
+        return null;
+    }
+
+    /**
+     * @param list<array{id: int, title: string}> $sections Every section, by its path.
      * @return array<string, mixed>
      */
-    private function sectionFilter(FileListFilter $filter, Collection $categories): array
+    private function sectionFilter(FileListFilter $filter, array $sections): array
     {
         $options = [['title' => __('Any'), 'url' => $this->url($filter->withSection(0)), 'active' => $filter->sectionId === 0]];
 
-        // The first option of the tree is its top level, which is no section of its own.
-        foreach (array_slice($this->tree->parentOptions($categories), 1) as $section) {
+        foreach ($sections as $section) {
             $options[] = [
                 'title'  => $section['title'],
                 'url'    => $this->url($filter->withSection($section['id'])),

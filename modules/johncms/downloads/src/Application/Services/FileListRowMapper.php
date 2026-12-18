@@ -29,7 +29,7 @@ final readonly class FileListRowMapper
 
         foreach ($files as $file) {
             $presented = $this->presenter->present($file);
-            $baseUrl = FileListControlsMapper::PATH . '/' . $file->id;
+            $baseUrl = FileListControlsMapper::FILE_PATH . '/' . $file->id;
 
             $actions = [
                 $this->action('get', $baseUrl, __('Edit'), 'pencil'),

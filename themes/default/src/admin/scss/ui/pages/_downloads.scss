@@ -1,4 +1,4 @@
-// The tree of the downloads (downloads::admin/index): every category under its parent, indented by
+// The tree of the downloads (downloads::admin/sections): every category under its parent, indented by
 // how deep it stands; a top-level one reads as the head of what follows it.
 
 .admin-downloads-tree {
@@ -60,6 +60,29 @@
 .admin-downloads-tree__actions {
   display: flex;
   justify-content: flex-end;
+}
+
+// The section the list of the files is narrowed to (downloads::admin/files/results): its path,
+// and what can be done to it without going back to the tree.
+.admin-downloads-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.625rem;
+  margin-bottom: 0.75rem;
+}
+.admin-downloads-section__icon {
+  flex: none;
+  color: var(--fg-dim);
+}
+.admin-downloads-section__title {
+  font-weight: 600;
+}
+.admin-downloads-section__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin-left: auto;
 }
 
 // The screenshots of a file (downloads::admin/file): small previews, each with its delete button.

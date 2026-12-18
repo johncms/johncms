@@ -7,6 +7,7 @@ namespace Johncms\Modules\Downloads\Application\Controllers\Admin;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Downloads\Application\Services\DownloadsAdminTabs;
 use Johncms\Modules\Downloads\Application\UseCases\CleanMissingDownloadsUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\RecountCategoriesUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\ScanDownloadsDirectoryUseCase;
@@ -23,7 +24,7 @@ use Johncms\NavChain;
  */
 final readonly class MaintenanceController
 {
-    private const string URL = '/admin/downloads/maintenance';
+    private const string URL = DownloadsAdminTabs::MAINTENANCE_URL;
 
     public function __construct(
         private NavChain $navChain,
@@ -32,6 +33,7 @@ final readonly class MaintenanceController
         private CleanMissingDownloadsUseCase $cleanMissing,
         private RecountCategoriesUseCase $recount,
         private Session $session,
+        private DownloadsAdminTabs $tabs,
     ) {
     }
 
@@ -73,7 +75,7 @@ final readonly class MaintenanceController
         }
 
         $this->navChain->add(__('Downloads'), '/admin/downloads');
-        $this->navChain->add(__('Downloads maintenance'), $data['close_url']);
+        $this->navChain->add(__('Maintenance'), $data['close_url']);
         $this->navChain->add($data['title']);
 
         return new ViewResponse('@downloads/admin/dialog-page.twig', [
@@ -127,14 +129,16 @@ final readonly class MaintenanceController
      */
     private function render(?DownloadCategory $category, ?array $added): ViewResponse
     {
-        $title = __('Downloads maintenance');
-        $this->navChain->add(__('Downloads'), '/admin/downloads');
+        $heading = __('Downloads');
+        $title = __('Maintenance');
+        $this->navChain->add($heading, '/admin/downloads');
         $this->navChain->add($title);
 
         return new ViewResponse('@downloads/admin/maintenance.twig', [
-            'title'           => $title,
-            'page_title'      => $title,
+            'title'           => $title . ' — ' . $heading,
+            'page_title'      => $heading,
             'module_menu'     => ['/admin/downloads' => true],
+            'tabs'            => $this->tabs->build(DownloadsAdminTabs::MAINTENANCE),
             'section'         => $category !== null ? ['id' => $category->id, 'title' => $category->rus_name] : null,
             'added'           => $added,
             'scan_url'        => self::URL,

@@ -163,7 +163,7 @@ final readonly class FileAttachmentsController
 
     private function url(DownloadFile $file): string
     {
-        return FileListControlsMapper::PATH . '/' . $file->id;
+        return FileListControlsMapper::FILE_PATH . '/' . $file->id;
     }
 
     /**
@@ -171,10 +171,7 @@ final readonly class FileAttachmentsController
      */
     private function dialog(Request $request, DownloadFile $file, string $template, array $data): ViewResponse
     {
-        return $this->dialogs->respond($request->isXmlHttpRequest(), $template, $data + ['close_url' => $this->url($file)], [
-            __('Files')              => FileListControlsMapper::PATH,
-            (string) $file->rus_name => $this->url($file),
-        ]);
+        return $this->dialogs->respond($request->isXmlHttpRequest(), $template, $data + ['close_url' => $this->url($file)], [(string) $file->rus_name => $this->url($file)]);
     }
 
     private function back(DownloadFile $file, ?string $success, ?string $error = null): never

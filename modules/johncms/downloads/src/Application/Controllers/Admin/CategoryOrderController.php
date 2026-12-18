@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Downloads\Application\Controllers\Admin;
 
 use Johncms\Http\Request;
+use Johncms\Modules\Downloads\Application\Services\DownloadsAdminTabs;
 use Johncms\Modules\Downloads\Application\UseCases\ReorderDownloadCategoryUseCase;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Symfony\Component\HttpFoundation\RedirectResponse;
@@ -27,6 +28,6 @@ final readonly class CategoryOrderController
 
         $this->reorder->execute($category, $request->body('direction') === 'up');
 
-        return new RedirectResponse('/admin/downloads');
+        return new RedirectResponse(DownloadsAdminTabs::SECTIONS_URL);
     }
 }

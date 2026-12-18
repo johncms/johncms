@@ -346,6 +346,8 @@
       'No votes yet' => 'Голосов пока нет',
       'Remove from Favorites' => 'Удалить из избранного',
       'Add to Favorites' => 'В избранное',
+      'Moderation' => 'Модерация',
+      'Maintenance' => 'Обслуживание',
     ),
   ),
 );

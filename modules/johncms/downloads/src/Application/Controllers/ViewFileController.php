@@ -243,7 +243,7 @@ final readonly class ViewFileController
                         ? $this->categoryPathService->getCategoryUrl($file->category)
                         : '/downloads/',
                 ],
-                'manage_url'       => $this->manageAccess->allows() ? FileListControlsMapper::PATH . '/' . $id : '',
+                'manage_url'       => $this->manageAccess->allows() ? FileListControlsMapper::FILE_PATH . '/' . $id : '',
                 'discussion'       => $discussion,
             ]
         );

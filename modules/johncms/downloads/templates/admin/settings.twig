@@ -3,11 +3,12 @@
 
     @var bool   comments        Whether the members read and write comments on the files.
     @var string form_action
-    @var string list_url        The tree of the downloads.
+    @var string list_url        The list of the files, where the downloads open.
     @var string error_message   Empty unless the configuration could not be written.
     @var string success_message Empty unless a save has just succeeded.
+    @var array  tabs            Built by DownloadsAdminTabs.
 #}
-{% extends '@admin/layouts/default.twig' %}
+{% extends '@downloads/admin/layout.twig' %}
 
 {% block content %}
     <div class="row">

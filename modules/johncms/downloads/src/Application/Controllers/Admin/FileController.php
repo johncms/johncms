@@ -78,7 +78,7 @@ final readonly class FileController
         }
 
         $this->session->flash('success_message', __('The file is saved'));
-        redirect(FileListControlsMapper::PATH . '/' . $file->id);
+        redirect(FileListControlsMapper::FILE_PATH . '/' . $file->id);
     }
 
     public function deleteDialog(Request $request, int $id): ViewResponse
@@ -88,9 +88,9 @@ final readonly class FileController
         return $this->dialogs->respond($request->isXmlHttpRequest(), '@downloads/admin/delete-file-dialog.twig', [
             'title'     => __('Delete file'),
             'name'      => $file->rus_name,
-            'action'    => FileListControlsMapper::PATH . '/' . $file->id . '/delete',
-            'close_url' => FileListControlsMapper::PATH . '/' . $file->id,
-        ], [__('Files') => FileListControlsMapper::PATH, (string) $file->rus_name => FileListControlsMapper::PATH . '/' . $file->id]);
+            'action'    => FileListControlsMapper::FILE_PATH . '/' . $file->id . '/delete',
+            'close_url' => FileListControlsMapper::FILE_PATH . '/' . $file->id,
+        ], [(string) $file->rus_name => FileListControlsMapper::FILE_PATH . '/' . $file->id]);
     }
 
     public function delete(int $id): ViewResponse
@@ -115,9 +115,8 @@ final readonly class FileController
      */
     private function render(DownloadFile $file, FileEditDTO $form, array $errors): ViewResponse
     {
-        $baseUrl = FileListControlsMapper::PATH . '/' . $file->id;
+        $baseUrl = FileListControlsMapper::FILE_PATH . '/' . $file->id;
         $this->navChain->add(__('Downloads'), '/admin/downloads');
-        $this->navChain->add(__('Files'), FileListControlsMapper::PATH);
         $this->navChain->add((string) $file->rus_name);
 
         $screenshots = array_map(static fn (array $screen): array => [

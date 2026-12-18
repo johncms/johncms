@@ -49,6 +49,8 @@ final readonly class DownloadsMenuItemProvider implements MenuItemProviderInterf
             icon: 'download',
             permission: DownloadsPermissions::MODERATE,
             weight: 40,
+            // The files waiting for a moderator: the staff see there is work without opening the module.
+            counter: fn (): int => $this->files->countAwaitingModeration(),
         );
     }
 }

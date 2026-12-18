@@ -5,7 +5,6 @@ declare(strict_types=1);
 use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryFormController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryOrderController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DeleteCategoryController;
-use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsDashboardController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsSettingsController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\FileAttachmentsController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\FileController;
@@ -14,6 +13,7 @@ use Johncms\Modules\Downloads\Application\Controllers\Admin\FileMoveController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\ImportFileController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\MaintenanceController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\ModerationController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\SectionListController;
 use Johncms\Modules\Downloads\Application\Controllers\DownloadPathController;
 use Johncms\Modules\Downloads\Application\Controllers\IndexController;
 use Johncms\Modules\Downloads\Application\Controllers\CommentsReviewController;
@@ -62,7 +62,9 @@ return static function (RouteCollection $router): void {
     // The downloads in the panel: admin.access lets the visitor into the panel, the permission of the
     // module opens this section of it.
     $admin = $router->group('', function (RouteCollection $r): void {
-        $r->get('/admin/downloads', DownloadsDashboardController::class)->name('downloads.admin.index');
+        // The downloads open on the list of the files: it is what the staff look for most.
+        $r->get('/admin/downloads', FileListController::class)->name('downloads.admin.index');
+        $r->get('/admin/downloads/sections', SectionListController::class)->name('downloads.admin.sections');
         $r->get('/admin/downloads/maintenance', [MaintenanceController::class, 'index'])->name('downloads.admin.maintenance');
         $r->post('/admin/downloads/maintenance', [MaintenanceController::class, 'scan'])->name('downloads.admin.maintenance.scan');
         $r->get('/admin/downloads/maintenance/clean', [MaintenanceController::class, 'cleanDialog'])->name('downloads.admin.maintenance.clean');
@@ -76,7 +78,6 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/downloads/moderation/{id:number}/delete', [ModerationController::class, 'delete'])->name('downloads.admin.moderation.delete.run');
         $r->get('/admin/downloads/moderation/accept-all', [ModerationController::class, 'acceptAllDialog'])->name('downloads.admin.moderation.accept_all.dialog');
         $r->post('/admin/downloads/moderation/accept-all', [ModerationController::class, 'acceptAll'])->name('downloads.admin.moderation.accept_all');
-        $r->get('/admin/downloads/files', FileListController::class)->name('downloads.admin.files');
         $r->get('/admin/downloads/files/{id:number}', [FileController::class, 'edit'])->name('downloads.admin.files.edit');
         $r->post('/admin/downloads/files/{id:number}', [FileController::class, 'update'])->name('downloads.admin.files.update');
         $r->get('/admin/downloads/files/{id:number}/delete', [FileController::class, 'deleteDialog'])->name('downloads.admin.files.delete');

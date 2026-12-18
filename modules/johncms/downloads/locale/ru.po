@@ -1446,3 +1446,11 @@ msgstr "Удалить из избранного"
 msgid "Add to Favorites"
 msgstr "В избранное"
 
+
+#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:44
+msgid "Moderation"
+msgstr "Модерация"
+
+#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:45
+msgid "Maintenance"
+msgstr "Обслуживание"

@@ -54,7 +54,7 @@ final readonly class FileMoveController
         $this->recount->execute();
 
         $this->session->flash('success_message', sprintf(__('The file is moved to "%s".'), $target->rus_name));
-        redirect(FileListControlsMapper::PATH . '/' . $file->id);
+        redirect(FileListControlsMapper::FILE_PATH . '/' . $file->id);
     }
 
     private function file(int $id): DownloadFile
@@ -65,9 +65,8 @@ final readonly class FileMoveController
     private function render(DownloadFile $file, string $error): ViewResponse
     {
         $title = __('Move File');
-        $fileUrl = FileListControlsMapper::PATH . '/' . $file->id;
+        $fileUrl = FileListControlsMapper::FILE_PATH . '/' . $file->id;
         $this->navChain->add(__('Downloads'), '/admin/downloads');
-        $this->navChain->add(__('Files'), FileListControlsMapper::PATH);
         $this->navChain->add((string) $file->rus_name, $fileUrl);
         $this->navChain->add($title);
 

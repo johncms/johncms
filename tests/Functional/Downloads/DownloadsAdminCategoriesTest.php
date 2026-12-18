@@ -49,7 +49,7 @@ final class DownloadsAdminCategoriesTest extends FunctionalTestCase
         $parent = $this->category('Programs', 'programs', 0, $this->directory);
         $this->category('Archivers', 'archivers', $parent, $this->directory . '/programs');
 
-        $response = $this->handleRequest('/admin/downloads', cookies: $this->actingAs($this->moderator));
+        $response = $this->handleRequest('/admin/downloads/sections', cookies: $this->actingAs($this->moderator));
         $body = (string) $response->getContent();
 
         self::assertSame(Response::HTTP_OK, $response->getStatusCode());
@@ -151,7 +151,7 @@ final class DownloadsAdminCategoriesTest extends FunctionalTestCase
         self::assertTrue(DownloadCategory::query()->whereKey($parent)->exists());
 
         $response = $this->postForm('/admin/downloads/categories/' . $child . '/delete', [], $this->moderator);
-        self::assertSame('/admin/downloads', $response->headers->get('Location'));
+        self::assertSame('/admin/downloads/sections', $response->headers->get('Location'));
         self::assertFalse(DownloadCategory::query()->whereKey($child)->exists());
         self::assertFalse(DownloadFile::query()->where('refid', $child)->exists(), 'Its files go with it.');
         self::assertDirectoryDoesNotExist($this->directory . '/parent/child');

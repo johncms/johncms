@@ -61,7 +61,7 @@ final class DownloadsCatalogTest extends FunctionalTestCase
         self::assertNull($main->querySelector('.site-dl-card a[href^="/admin/"]'), 'The cards carry no buttons of a moderator.');
 
         $section = $this->page('/downloads/docs/', $supervisor);
-        self::assertNotNull($section->querySelector('a[href="/admin/downloads/files?section=' . $docs . '"]'));
+        self::assertNotNull($section->querySelector('a[href="/admin/downloads?section=' . $docs . '"]'));
         self::assertNotNull($section->querySelector('a[href="/downloads/upload/' . $docs . '/"]'), 'A moderator uploads where the members may not.');
 
         foreach ([null, FunctionalUserFactory::create(), FunctionalUserFactory::createWithPermissions([DownloadsPermissions::VIEW, DownloadsPermissions::MODERATE])] as $visitor) {

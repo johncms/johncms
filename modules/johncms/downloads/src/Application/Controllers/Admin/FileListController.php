@@ -10,6 +10,7 @@ use Johncms\Http\Pagination\PaginationGuard;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
+use Johncms\Modules\Downloads\Application\Services\DownloadsAdminTabs;
 use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\Services\FileListRowMapper;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
@@ -17,7 +18,8 @@ use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\NavChain;
 
 /**
- * Every file of the downloads, searched and narrowed to a section or a status.
+ * Every file of the downloads, searched and narrowed to a section or a status: the screen the
+ * downloads open on in the panel.
  *
  * The page is a live list: as a search is typed or a filter is picked, its script asks the same
  * address again and puts the parts that changed in place (downloads::admin/files/live). Without the
@@ -34,6 +36,7 @@ final readonly class FileListController
         private PaginationFactory $paginationFactory,
         private PaginationGuard $paginationGuard,
         private Session $session,
+        private DownloadsAdminTabs $tabs,
     ) {
     }
 
@@ -65,14 +68,15 @@ final readonly class FileListController
             return new ViewResponse('@downloads/admin/files/live.twig', $data);
         }
 
-        $title = __('Files');
-        $this->navChain->add(__('Downloads'), '/admin/downloads');
+        $title = __('Downloads');
         $this->navChain->add($title);
 
         return new ViewResponse('@downloads/admin/files.twig', $data + [
             'title'           => new PageMeta($title, $pagination->getCurrentPage())->title,
             'page_title'      => $title,
             'module_menu'     => ['/admin/downloads' => true],
+            'tabs'            => $this->tabs->build(DownloadsAdminTabs::FILES),
+            'catalog_url'     => '/downloads/',
             'success_message' => (string) $this->session->getFlash('success_message'),
         ]);
     }

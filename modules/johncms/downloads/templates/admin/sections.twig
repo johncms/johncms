@@ -1,40 +1,15 @@
 {#
-    The downloads in the panel: what waits for the staff, and the whole tree of the categories,
-    each under its parent and indented by how deep it stands.
+    The tree of the sections of the downloads, each under its parent and indented by how deep it
+    stands. The name of a section opens its files.
 
-    @var int    new_files        Files added over the last days.
-    @var int    awaiting         Files waiting for a moderator.
-    @var string catalog_url
-    @var string new_files_url
-    @var string moderation_url
-    @var string maintenance_url
-    @var string files_url
-    @var string settings_url     Empty unless the visitor may change the settings.
+    @var array  tabs             Built by DownloadsAdminTabs.
     @var array  rows             Built by CategoryTreeRowMapper.
     @var string add_category_url
     @var string success_message  Empty unless an action has just been performed.
 #}
-{% extends '@admin/layouts/default.twig' %}
+{% extends '@downloads/admin/layout.twig' %}
 
 {% block page_actions %}
-    {% if settings_url %}
-        <a class="btn btn-secondary" href="{{ settings_url }}">
-            {% include '@admin/components/ui/icon.twig' with {name: 'settings', size: 14} only %}
-            {{ __('Settings') }}
-        </a>
-    {% endif %}
-    <a class="btn btn-secondary" href="{{ files_url }}">
-        {% include '@admin/components/ui/icon.twig' with {name: 'file', size: 14} only %}
-        {{ __('Files') }}
-    </a>
-    <a class="btn btn-secondary" href="{{ maintenance_url }}">
-        {% include '@admin/components/ui/icon.twig' with {name: 'wrench', size: 14} only %}
-        {{ __('Downloads maintenance') }}
-    </a>
-    <a class="btn btn-secondary" href="{{ catalog_url }}">
-        {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
-        {{ d__('admin', 'Open on the site') }}
-    </a>
     <a class="btn btn-primary" href="{{ add_category_url }}">
         {% include '@admin/components/ui/icon.twig' with {name: 'plus', size: 14} only %}
         {{ __('Create Folder') }}
@@ -43,11 +18,6 @@
 
 {% block content %}
     {% include '@theme/components/alert.twig' with {alert_type: 'alert-success', alert: success_message} only %}
-
-    <div class="admin-stats">
-        {% include '@admin/components/ui/stat-card.twig' with {label: __('New Files'), value: new_files, url: new_files_url} only %}
-        {% include '@admin/components/ui/stat-card.twig' with {label: __('Waiting for moderation'), value: awaiting, url: moderation_url, tone: awaiting ? 'danger' : ''} only %}
-    </div>
 
     <div class="card">
         {% if rows is empty %}
@@ -74,7 +44,7 @@
                                     <div class="admin-downloads-tree__section" style="--depth: {{ row.depth }}">
                                         {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 15, class: 'admin-downloads-tree__icon'} only %}
                                         <div class="admin-downloads-tree__text">
-                                            <a class="admin-downloads-tree__name" href="{{ row.edit_url }}">{{ row.title }}</a>
+                                            <a class="admin-downloads-tree__name" href="{{ row.files_url }}">{{ row.title }}</a>
                                             {% if row.description %}
                                                 <div class="admin-downloads-tree__description">{{ row.description }}</div>
                                             {% endif %}

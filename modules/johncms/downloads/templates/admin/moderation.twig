@@ -7,8 +7,9 @@
     @var \Twig\Markup|null pagination
     @var string message        Empty unless an action has just been performed.
     @var string accept_all_url
+    @var array  tabs           Built by DownloadsAdminTabs.
 #}
-{% extends '@admin/layouts/default.twig' %}
+{% extends '@downloads/admin/layout.twig' %}
 
 {% block page_actions %}
     {% if total > 0 %}

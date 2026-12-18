@@ -8,6 +8,7 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\Exceptions\CategoryDeletionException;
+use Johncms\Modules\Downloads\Application\Services\DownloadsAdminTabs;
 use Johncms\Modules\Downloads\Application\UseCases\DeleteCategoryUseCase;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
@@ -20,7 +21,7 @@ use Johncms\NavChain;
  */
 final readonly class DeleteCategoryController
 {
-    private const string LIST_URL = '/admin/downloads';
+    private const string LIST_URL = DownloadsAdminTabs::SECTIONS_URL;
 
     public function __construct(
         private NavChain $navChain,
@@ -82,7 +83,8 @@ final readonly class DeleteCategoryController
      */
     private function page(array $data): ViewResponse
     {
-        $this->navChain->add(__('Downloads'), self::LIST_URL);
+        $this->navChain->add(__('Downloads'), '/admin/downloads');
+        $this->navChain->add(__('Sections'), self::LIST_URL);
         $this->navChain->add(__('Delete Folder'));
 
         return new ViewResponse('@downloads/admin/delete-category.twig', [

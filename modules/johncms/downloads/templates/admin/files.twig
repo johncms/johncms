@@ -1,5 +1,6 @@
 {#
-    Every file of the downloads: searched, narrowed to a section or a status, newest first.
+    Every file of the downloads: searched, narrowed to a section or a status, newest first. The
+    screen the downloads open on in the panel.
 
     The page is a live list (src/admin/js/live-list.ts): the regions below are drawn by templates
     of their own, and as a search is typed or a filter is picked the same address is asked again
@@ -10,9 +11,18 @@
     @var array        rows            Built by FileListRowMapper.
     @var int          total
     @var \Twig\Markup pagination
+    @var array        tabs            Built by DownloadsAdminTabs.
+    @var string       catalog_url
     @var string       success_message Empty unless an action has just been performed.
 #}
-{% extends '@admin/layouts/default.twig' %}
+{% extends '@downloads/admin/layout.twig' %}
+
+{% block page_actions %}
+    <a class="btn btn-secondary" href="{{ catalog_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
+        {{ d__('admin', 'Open on the site') }}
+    </a>
+{% endblock %}
 
 {% block content %}
     {% if success_message %}
