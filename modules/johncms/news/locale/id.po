@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:51
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:61
 msgid "News is unavailable until system:update completes."
-msgstr ""
+msgstr "Berita tidak tersedia sampai system:update selesai."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
@@ -39,24 +39,24 @@ msgstr "Berita"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:35
 msgid "Page title"
-msgstr ""
+msgstr "Judul halaman"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:39
 msgid "Left empty, the title is made of the template in the settings of the news."
-msgstr ""
+msgstr "Jika kosong, judul dibuat dari templat di pengaturan berita."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:43
 msgid "Meta description"
-msgstr ""
+msgstr "Deskripsi meta"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:47
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:55
 msgid "Left empty, they are made of the template in the settings of the news."
-msgstr ""
+msgstr "Jika kosong, nilainya dibuat dari templat di pengaturan berita."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:51
 msgid "Meta keywords"
-msgstr ""
+msgstr "Kata kunci meta"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:59
 msgid "Tags"
@@ -64,55 +64,55 @@ msgstr "Tag"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:73
 msgid "News item"
-msgstr ""
+msgstr "Berita"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:75
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:76
 msgid "Add news"
-msgstr ""
+msgstr "Tambah berita"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:77
 msgid "Edit news"
-msgstr ""
+msgstr "Sunting berita"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:78
 msgid "Delete news"
-msgstr ""
+msgstr "Hapus berita"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:82
 msgid "Content"
-msgstr ""
+msgstr "Isi"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:83
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:84
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:85
 msgid "SEO"
-msgstr ""
+msgstr "SEO"
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:34
 msgid "Choose an upvote or a downvote."
-msgstr ""
+msgstr "Pilih suara positif atau negatif."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:50
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:325
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
 msgid "The requested article or section is not available."
-msgstr ""
+msgstr "Artikel atau bagian yang diminta tidak tersedia."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:244
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:32
 msgid "The news collection is missing. Run system:update."
-msgstr ""
+msgstr "Koleksi berita tidak ditemukan. Jalankan system:update."
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:63
 msgid "ERROR: Can not write file `news.local.php`"
-msgstr ""
+msgstr "GALAT: Tidak dapat menulis berkas `news.local.php`"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:66
 msgid "Settings saved!"
-msgstr ""
+msgstr "Pengaturan berhasil disimpan!"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:75
 msgid "Settings"
@@ -120,11 +120,11 @@ msgstr "Pengaturan"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:83
 msgid "News settings"
-msgstr ""
+msgstr "Pengaturan berita"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 msgid "Search by tags"
-msgstr ""
+msgstr "Cari berdasarkan tag"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/news/templates/public/components/search-form.twig:4
@@ -133,7 +133,7 @@ msgstr "Cari"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Enter a tag"
-msgstr ""
+msgstr "Masukkan tag"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Search query"
@@ -141,7 +141,7 @@ msgstr "Pencarian query"
 
 #: modules/johncms/news/src/Application/Controllers/VoteController.php:26
 msgid "Your vote is accepted"
-msgstr ""
+msgstr "Suara Anda telah diterima"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:24
 msgid "News archive"
@@ -149,127 +149,127 @@ msgstr "Arsip berita"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:39
 msgid "Write the news"
-msgstr ""
+msgstr "Tulis berita"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:37
 msgid "Delete the comments of other people"
-msgstr ""
+msgstr "Hapus komentar pengguna lain"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:44
 msgid "Comment on the news"
-msgstr ""
+msgstr "Beri komentar pada berita"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:48
 msgid "Vote on the news"
-msgstr ""
+msgstr "Beri suara pada berita"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:54
 msgid "Manage the news"
-msgstr ""
+msgstr "Kelola berita"
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:44
 msgid "You are not allowed to comment on the news."
-msgstr ""
+msgstr "Anda tidak diizinkan mengomentari berita."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:54
 msgid "You are not allowed to vote on the news."
-msgstr ""
+msgstr "Anda tidak diizinkan memberi suara pada berita."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:64
 msgid "You are not allowed to delete this comment."
-msgstr ""
+msgstr "Anda tidak diizinkan menghapus komentar ini."
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Site news"
-msgstr ""
+msgstr "Berita situs"
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Announcements"
-msgstr ""
+msgstr "Pengumuman"
 
 #: modules/johncms/news/src/Install/Installer.php:59
 msgid "Welcome to the site!"
-msgstr ""
+msgstr "Selamat datang di situs ini!"
 
 #: modules/johncms/news/src/Install/Installer.php:60
 msgid "<p>We are glad to welcome you to our site.</p>"
-msgstr ""
+msgstr "<p>Kami senang menyambut Anda di situs kami.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:61
 msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
-msgstr ""
+msgstr "<p>Kami senang menyambut Anda di situs kami. Di sini Anda akan menemukan berita terbaru, informasi bermanfaat, dan diskusi yang aktif.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:66
 msgid "The site is launched"
-msgstr ""
+msgstr "Situs resmi dibuka"
 
 #: modules/johncms/news/src/Install/Installer.php:67
 msgid "<p>Our site is officially open to visitors.</p>"
-msgstr ""
+msgstr "<p>Situs kami resmi dibuka untuk pengunjung.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:68
 msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
-msgstr ""
+msgstr "<p>Situs kami resmi dibuka untuk pengunjung. Nantikan kabar terbaru — banyak hal menarik akan hadir!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:73
 msgid "Site rules"
-msgstr ""
+msgstr "Aturan situs"
 
 #: modules/johncms/news/src/Install/Installer.php:74
 msgid "<p>We ask all members to read the rules.</p>"
-msgstr ""
+msgstr "<p>Kami meminta semua anggota membaca aturan.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:75
 msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
-msgstr ""
+msgstr "<p>Kami meminta semua anggota membaca aturan situs. Salinglah menghormati, hindari perilaku kasar dan spam. Pengelola berhak menghapus materi yang melanggar aturan.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:80
 msgid "Maintenance"
-msgstr ""
+msgstr "Pemeliharaan"
 
 #: modules/johncms/news/src/Install/Installer.php:81
 msgid "<p>The scheduled maintenance is complete.</p>"
-msgstr ""
+msgstr "<p>Pemeliharaan terjadwal telah selesai.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:82
 msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
-msgstr ""
+msgstr "<p>Pemeliharaan terjadwal berhasil diselesaikan. Semua fitur situs berfungsi normal. Terima kasih atas kesabaran Anda!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:103
 msgid "<p>Great news! Glad to see the site up and running.</p>"
-msgstr ""
+msgstr "<p>Kabar bagus! Senang melihat situs berfungsi kembali.</p>"
 
 #: modules/johncms/news/templates/admin/settings.twig:41
 msgid "The settings are not saved: check the fields marked below."
-msgstr ""
+msgstr "Pengaturan belum disimpan. Periksa kolom yang ditandai di bawah ini."
 
 #: modules/johncms/news/templates/admin/settings.twig:50
 msgid "Home page settings"
-msgstr ""
+msgstr "Pengaturan beranda"
 
 #: modules/johncms/news/templates/admin/settings.twig:57
 msgid "Show on home page"
-msgstr ""
+msgstr "Tampilkan di beranda"
 
 #: modules/johncms/news/templates/admin/settings.twig:58
 msgid "The latest articles in a block of the home page."
-msgstr ""
+msgstr "Tampilkan artikel terbaru dalam satu blok di beranda."
 
 #: modules/johncms/news/templates/admin/settings.twig:63
 msgid "Quantity of news"
-msgstr ""
+msgstr "Jumlah berita"
 
 #: modules/johncms/news/templates/admin/settings.twig:66
 msgid "articles"
-msgstr ""
+msgstr "artikel"
 
 #: modules/johncms/news/templates/admin/settings.twig:69
 msgid "From %d to %d"
-msgstr ""
+msgstr "Dari %d hingga %d"
 
 #: modules/johncms/news/templates/admin/settings.twig:72
 msgid "How many days to show?"
-msgstr ""
+msgstr "Berapa hari berita ditampilkan?"
 
 #: modules/johncms/news/templates/admin/settings.twig:75
 msgid "days"
@@ -277,23 +277,23 @@ msgstr "hari"
 
 #: modules/johncms/news/templates/admin/settings.twig:78
 msgid "An article older than this leaves the block. 0 - always display."
-msgstr ""
+msgstr "Artikel yang lebih lama dari batas ini tidak lagi tampil di blok. 0 berarti selalu ditampilkan."
 
 #: modules/johncms/news/templates/admin/settings.twig:86
 msgid "The main page of the news"
-msgstr ""
+msgstr "Halaman utama berita"
 
 #: modules/johncms/news/templates/admin/settings.twig:89
 msgid "Module name"
-msgstr ""
+msgstr "Nama modul"
 
 #: modules/johncms/news/templates/admin/settings.twig:91
 msgid "Short description"
-msgstr ""
+msgstr "Deskripsi singkat"
 
 #: modules/johncms/news/templates/admin/settings.twig:94
 msgid "Plain text of a sentence or two under the heading of the news on their main page."
-msgstr ""
+msgstr "Satu atau dua kalimat teks biasa di bawah judul halaman utama berita."
 
 #: modules/johncms/news/templates/admin/settings.twig:96
 #: modules/johncms/news/templates/admin/settings.twig:110
@@ -309,15 +309,15 @@ msgstr "Deskripsi"
 
 #: modules/johncms/news/templates/admin/settings.twig:104
 msgid "Meta tag templates for sections"
-msgstr ""
+msgstr "Templat tag meta untuk bagian"
 
 #: modules/johncms/news/templates/admin/settings.twig:105
 msgid "%s is replaced with the name of the section"
-msgstr ""
+msgstr "%s diganti dengan nama bagian"
 
 #: modules/johncms/news/templates/admin/settings.twig:108
 msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
-msgstr ""
+msgstr "Judul selalu dibuat dari templat. Kata kunci dan deskripsi juga dibuat dari templat jika bagian belum memiliki nilainya sendiri."
 
 #: modules/johncms/news/templates/admin/settings.twig:109
 #: modules/johncms/news/templates/admin/settings.twig:123
@@ -326,21 +326,21 @@ msgstr "Judul"
 
 #: modules/johncms/news/templates/admin/settings.twig:118
 msgid "Meta tag templates for articles"
-msgstr ""
+msgstr "Templat tag meta untuk artikel"
 
 #: modules/johncms/news/templates/admin/settings.twig:119
 msgid "%s is replaced with the name of the article"
-msgstr ""
+msgstr "%s diganti dengan judul artikel"
 
 #: modules/johncms/news/templates/admin/settings.twig:122
 msgid "Used where the article has no title, keywords or description of its own."
-msgstr ""
+msgstr "Digunakan jika artikel tidak memiliki judul, kata kunci, atau deskripsi sendiri."
 
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/index.twig:61
 #: modules/johncms/news/templates/public/search.twig:32
 msgid "All news"
-msgstr ""
+msgstr "Semua berita"
 
 #: modules/johncms/news/templates/homepage/latest.twig:13
 #: modules/johncms/news/templates/public/components/article-row.twig:24
@@ -370,25 +370,25 @@ msgstr "Peringkat"
 #: modules/johncms/news/templates/homepage/latest.twig:32
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "No news yet"
-msgstr ""
+msgstr "Belum ada berita"
 
 #: modules/johncms/news/templates/homepage/latest.twig:33
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "Published news will appear here."
-msgstr ""
+msgstr "Berita yang diterbitkan akan muncul di sini."
 
 #: modules/johncms/news/templates/public/article.twig:18
 msgid "published %s"
-msgstr ""
+msgstr "diterbitkan %s"
 
 #: modules/johncms/news/templates/public/article.twig:19
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
+msgstr[0] "%s kali dilihat"
 
 #: modules/johncms/news/templates/public/article.twig:36
 msgid "Tags:"
-msgstr ""
+msgstr "Tag:"
 
 #: modules/johncms/news/templates/public/article.twig:41
 msgid "Edit"
@@ -396,15 +396,15 @@ msgstr "Sunting"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Like"
-msgstr ""
+msgstr "Suka"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Dislike"
-msgstr ""
+msgstr "Tidak suka"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Loading..."
-msgstr ""
+msgstr "Memuat..."
 
 #: modules/johncms/news/templates/public/article.twig:78
 msgid "Author"
@@ -412,38 +412,38 @@ msgstr "Oleh"
 
 #: modules/johncms/news/templates/public/article.twig:97
 msgid "On the site since"
-msgstr ""
+msgstr "Bergabung sejak"
 
 #: modules/johncms/news/templates/public/article.twig:109
 msgid "Read also"
-msgstr ""
+msgstr "Baca juga"
 
 #: modules/johncms/news/templates/public/article.twig:115
 msgid "Popular"
-msgstr ""
+msgstr "Populer"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:8
 msgid "Publications"
-msgstr ""
+msgstr "Publikasi"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:13
 msgid "updated %s"
-msgstr ""
+msgstr "diperbarui %s"
 
 #: modules/johncms/news/templates/public/index.twig:20
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
+msgstr[0] "%d bagian"
 
 #: modules/johncms/news/templates/public/index.twig:22
 #: modules/johncms/news/templates/public/search.twig:22
 msgid "%d publication"
 msgid_plural "%d publications"
-msgstr[0] ""
+msgstr[0] "%d publikasi"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Subsections"
-msgstr ""
+msgstr "Subbagian"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Sections"
@@ -451,17 +451,17 @@ msgstr "Bagian"
 
 #: modules/johncms/news/templates/public/index.twig:47
 msgid "Search news…"
-msgstr ""
+msgstr "Cari berita…"
 
 #: modules/johncms/news/templates/public/index.twig:52
 msgid "Admin panel"
-msgstr ""
+msgstr "Panel admin"
 
 #: modules/johncms/news/templates/public/index.twig:61
 msgid "Section news"
-msgstr ""
+msgstr "Berita di bagian ini"
 
 #: modules/johncms/news/templates/public/search.twig:48
 msgid "The search didn't yield any results."
-msgstr ""
+msgstr "Pencarian tidak menemukan hasil."
 

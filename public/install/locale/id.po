@@ -16,87 +16,87 @@ msgstr ""
 #: public/install/index.php:95
 #: public/install/steps/step_1.php:21
 msgid "Preparing for installation"
-msgstr ""
+msgstr "Persiapan instalasi"
 
 #: public/install/index.php:100
 #: public/install/steps/step_2.php:21
 msgid "Checking parameters"
-msgstr ""
+msgstr "Pemeriksaan parameter"
 
 #: public/install/index.php:105
 #: public/install/steps/step_3.php:24
 msgid "Database"
-msgstr ""
+msgstr "Basis data"
 
 #: public/install/index.php:110
 #: public/install/steps/step_4.php:40
 msgid "Setting"
-msgstr ""
+msgstr "Pengaturan"
 
 #: public/install/index.php:115
 msgid "Completion"
-msgstr ""
+msgstr "Penyelesaian"
 
 #: public/install/steps/step_1.php:21
 msgid "Welcome to JohnCMS installation wizard"
-msgstr ""
+msgstr "Selamat datang di panduan instalasi JohnCMS"
 
 #: public/install/steps/step_3.php:129
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
-msgstr ""
+msgstr "JohnCMS mungkin tidak berfungsi dengan baik pada versi server MySQL Anda.<br>Anda dapat mengabaikan peringatan ini dengan menanggung risikonya sendiri."
 
 #: public/install/steps/step_3.php:131
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
-msgstr ""
+msgstr "Nama server: <b>%s</b>. <br>Versi server MySQL Anda: <b>%s</b>. Versi yang diperlukan: <b>%s</b>."
 
 #: public/install/steps/step_3.php:142
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
-msgstr ""
+msgstr "Sistem memerlukan <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a> yang dikonfigurasi dengan benar."
 
 #: public/install/steps/step_3.php:143
 msgid "Please contact your hosting provider's technical support to resolve this issue."
-msgstr ""
+msgstr "Hubungi dukungan teknis penyedia hosting Anda untuk mengatasi masalah ini."
 
 #: public/install/steps/step_3.php:147
 msgid "ERROR: Can't write database.local.php"
-msgstr ""
+msgstr "GALAT: Tidak dapat menulis ke database.local.php"
 
 #: public/install/steps/step_3.php:153
 msgid "Invalid database host name"
-msgstr ""
+msgstr "Nama host basis data tidak valid"
 
 #: public/install/steps/step_3.php:155
 msgid "Invalid database user or password"
-msgstr ""
+msgstr "Nama pengguna atau kata sandi basis data tidak valid"
 
 #: public/install/steps/step_3.php:157
 msgid "Database does not exist"
-msgstr ""
+msgstr "Basis data tidak ada"
 
 #: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "Nama pengguna harus memuat setidaknya satu huruf atau angka"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
-msgstr ""
+msgstr "GALAT: Tidak dapat menulis ke system.local.php"
 
 #: public/install/steps/step_5.php:14
 msgid "Complete the installation"
-msgstr ""
+msgstr "Selesaikan instalasi"
 
 #: public/install/templates/step-1.twig:11
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
-msgstr ""
+msgstr "Selama instalasi, sistem akan memeriksa apakah layanan hosting memenuhi persyaratan dasar CMS."
 
 #: public/install/templates/step-1.twig:12
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
-msgstr ""
+msgstr "Jika terjadi kesalahan saat instalasi dan Anda tidak tahu cara mengatasinya, mintalah bantuan di <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">forum kami.</a>"
 
 #: public/install/templates/step-1.twig:16
 msgid "Choose language"
-msgstr ""
+msgstr "Pilih bahasa"
 
 #: public/install/templates/step-1.twig:29
 #: public/install/templates/step-2.twig:46
@@ -108,55 +108,55 @@ msgstr "Lanjutkan"
 
 #: public/install/templates/step-2.twig:10
 msgid "Checking extensions"
-msgstr ""
+msgstr "Pemeriksaan ekstensi"
 
 #: public/install/templates/step-2.twig:29
 msgid "Permissions check (chmod)"
-msgstr ""
+msgstr "Pemeriksaan izin akses (chmod)"
 
 #: public/install/templates/step-2.twig:31
 msgid "Everything is good"
-msgstr ""
+msgstr "Semua pemeriksaan berhasil"
 
 #: public/install/templates/step-2.twig:34
 msgid "For the specified directories, you must set the permissions to allow writing (777)."
-msgstr ""
+msgstr "Anda harus memberikan izin tulis (777) pada folder yang ditentukan."
 
 #: public/install/templates/step-3.twig:9
 msgid "Database connection settings"
-msgstr ""
+msgstr "Pengaturan koneksi basis data"
 
 #: public/install/templates/step-3.twig:24
 msgid "DB Host"
-msgstr ""
+msgstr "Host basis data"
 
 #: public/install/templates/step-3.twig:30
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: public/install/templates/step-3.twig:38
 msgid "DB Name"
-msgstr ""
+msgstr "Nama basis data"
 
 #: public/install/templates/step-3.twig:44
 msgid "DB User"
-msgstr ""
+msgstr "Nama pengguna basis data"
 
 #: public/install/templates/step-3.twig:50
 msgid "DB Password"
-msgstr ""
+msgstr "Kata sandi basis data"
 
 #: public/install/templates/step-3.twig:59
 msgid "Continue anyway"
-msgstr ""
+msgstr "Tetap lanjutkan"
 
 #: public/install/templates/step-4.twig:16
 msgid "Website settings"
-msgstr ""
+msgstr "Pengaturan situs"
 
 #: public/install/templates/step-4.twig:19
 msgid "Site address"
-msgstr ""
+msgstr "Alamat situs"
 
 #: public/install/templates/step-4.twig:25
 msgid "E-mail"
@@ -164,45 +164,45 @@ msgstr "Email"
 
 #: public/install/templates/step-4.twig:33
 msgid "Administrator data"
-msgstr ""
+msgstr "Data administrator"
 
 #: public/install/templates/step-4.twig:36
 msgid "Admin login"
-msgstr ""
+msgstr "Nama pengguna admin"
 
 #: public/install/templates/step-4.twig:42
 msgid "Admin password"
-msgstr ""
+msgstr "Kata sandi admin"
 
 #: public/install/templates/step-4.twig:51
 msgid "Additionally"
-msgstr ""
+msgstr "Opsi tambahan"
 
 #: public/install/templates/step-4.twig:54
 msgid "Install demo data"
-msgstr ""
+msgstr "Pasang data demo"
 
 #: public/install/templates/step-5.twig:13
 msgid "Congratulations!"
-msgstr ""
+msgstr "Selamat!"
 
 #: public/install/templates/step-5.twig:14
 msgid "JohnCMS %s installation completed successfully."
-msgstr ""
+msgstr "Instalasi JohnCMS %s berhasil diselesaikan."
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "Penginstal sudah tidak diperlukan. Sebaiknya hapus folder <b>public/install/</b>. Panel admin akan terus mengingatkan Anda selama folder itu masih ada."
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
-msgstr ""
+msgstr "Jika memerlukan bantuan, kunjungi <a href=\"https://johncms.com/forum/\" class=\"text-underline\">forum kami</a>."
 
 #: public/install/templates/step-5.twig:23
 msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
-msgstr ""
+msgstr "Jika perlu, Anda juga dapat membaca %1$sdokumentasi%2$s."
 
 #: public/install/templates/step-5.twig:26
 msgid "Go to website"
-msgstr ""
+msgstr "Buka situs"
 

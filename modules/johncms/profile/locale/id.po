@@ -27,7 +27,7 @@ msgstr "Akun Saya"
 #: themes/default/templates/components/site-topbar.twig:31
 #: modules/johncms/profile/templates/public/account.twig:49
 msgid "Public profile"
-msgstr ""
+msgstr "Profil publik"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:63
 #: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:29
@@ -48,62 +48,62 @@ msgstr "Buku Tamu"
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:74
 #, php-format
 msgid "Guestbook: %s"
-msgstr ""
+msgstr "Buku tamu: %s"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:75
 #, php-format
 msgid "%d entry"
 msgid_plural "%d entries"
-msgstr[0] ""
+msgstr[0] "%d entri"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:76
 msgid "No entries yet. Be the first."
-msgstr ""
+msgstr "Belum ada entri. Jadilah yang pertama."
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:77
 msgid "Write an entry"
-msgstr ""
+msgstr "Tulis entri"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:78
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to write in the guestbook."
-msgstr ""
+msgstr "Anda belum masuk. Anda harus <a href=\"/login/\">masuk</a> untuk menulis di buku tamu."
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:79
 msgid "The entry was added"
-msgstr ""
+msgstr "Entri telah ditambahkan"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:80
 msgid "The entry was saved"
-msgstr ""
+msgstr "Entri telah disimpan"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:81
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:145
 msgid "The entry was deleted"
-msgstr ""
+msgstr "Entri telah dihapus"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:82
 msgid "Delete this entry?"
-msgstr ""
+msgstr "Hapus entri ini?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:84
 #, php-format
 msgid "Delete %d entry of %s here?"
 msgid_plural "Delete all %d entries of %s here?"
-msgstr[0] ""
+msgstr[0] "Hapus %d entri dari %s di sini?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format
 msgid "%d entry was deleted"
 msgid_plural "%d entries were deleted"
-msgstr[0] ""
+msgstr[0] "%d entri telah dihapus"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:89
 msgid "Edit entry"
-msgstr ""
+msgstr "Sunting entri"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:90
 msgid "Enter the text of the entry"
-msgstr ""
+msgstr "Masukkan isi entri"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:64
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:75
@@ -118,7 +118,7 @@ msgstr "Aktivitas"
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:72
 #, php-format
 msgid "Activity: %s"
-msgstr ""
+msgstr "Aktivitas: %s"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
@@ -132,7 +132,7 @@ msgstr "Tema"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
 msgid "Guestbook entries"
-msgstr ""
+msgstr "Entri buku tamu"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:55
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:55
@@ -225,7 +225,7 @@ msgstr "Riwayat IP"
 #: modules/johncms/profile/templates/public/view.twig:190
 #: modules/johncms/profile/templates/public/view.twig:194
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:77
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:237
@@ -252,11 +252,11 @@ msgstr "Kembali"
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:34
 #: modules/johncms/profile/templates/public/account.twig:39
 msgid "Linked accounts"
-msgstr ""
+msgstr "Akun tertaut"
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:58
 msgid "The service has been detached"
-msgstr ""
+msgstr "Tautan ke layanan telah dilepas"
 
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:62
 msgid "The photo is successfully uploaded"
@@ -284,17 +284,17 @@ msgstr "Untuk pengguna %s pengaturan berhasil diatur ulang."
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
 #: modules/johncms/profile/templates/public/account.twig:38
 msgid "My Devices"
-msgstr ""
+msgstr "Perangkat saya"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:79
 msgid "The device has been signed out"
-msgstr ""
+msgstr "Sesi di perangkat telah diakhiri"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:94
 #, php-format
 msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
-msgstr[0] ""
+msgstr[0] "Sesi di %d perangkat telah diakhiri"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:96
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:119
@@ -315,7 +315,7 @@ msgstr "Pengaturan"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:184
 msgid "General"
-msgstr ""
+msgstr "Umum"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:189
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
@@ -324,7 +324,7 @@ msgstr ""
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:11
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:15
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
 msgid "For registered users only"
@@ -337,7 +337,7 @@ msgstr "Blokir"
 
 #: modules/johncms/profile/src/Application/Services/ProfilePermissions.php:29
 msgid "Delete a karma entry"
-msgstr ""
+msgstr "Hapus entri karma"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
@@ -357,7 +357,7 @@ msgstr "Kata sandi harus berisi minimal 6 karakter"
 
 #: modules/johncms/profile/src/Application/UseCases/GetActivityUseCase.php:135
 msgid "Guestbook entry"
-msgstr ""
+msgstr "Entri buku tamu"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanFormContextUseCase.php:34
 msgid "You do not have enough rights to ban this user"
@@ -435,7 +435,7 @@ msgstr "Konfirmasi tertunda"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:201
 msgid "E-mail address is not confirmed"
-msgstr ""
+msgstr "Alamat email belum dikonfirmasi"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:221
 msgid "Edit"
@@ -453,12 +453,12 @@ msgstr "Hapus"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:75
 msgid "Signed in with a password"
-msgstr ""
+msgstr "Masuk dengan kata sandi"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:80
 #, php-format
 msgid "Signed in through %s"
-msgstr ""
+msgstr "Masuk melalui %s"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
@@ -492,11 +492,11 @@ msgstr "Anda telah melebihi batas memberi voting. Voting baru akan ditambahkan d
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:123
 msgid "Confirm email change"
-msgstr ""
+msgstr "Konfirmasi perubahan alamat email"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:140
 msgid "The procedure for changing the email address was started"
-msgstr ""
+msgstr "Proses perubahan alamat email telah dimulai"
 
 #: modules/johncms/profile/src/Application/UseCases/UploadAvatarUseCase.php:29
 #: modules/johncms/profile/src/Application/UseCases/UploadPhotoUseCase.php:31
@@ -505,11 +505,11 @@ msgstr "Ukuran berkas melebihi batas"
 
 #: modules/johncms/profile/templates/public/account.twig:21
 msgid "Communication"
-msgstr ""
+msgstr "Komunikasi"
 
 #: modules/johncms/profile/templates/public/account.twig:24
 msgid "My guestbook"
-msgstr ""
+msgstr "Buku tamu saya"
 
 #: modules/johncms/profile/templates/public/account.twig:29
 msgid "Sections"
@@ -517,7 +517,7 @@ msgstr "Bagian"
 
 #: modules/johncms/profile/templates/public/account.twig:34
 msgid "Account and security"
-msgstr ""
+msgstr "Akun dan keamanan"
 
 #: modules/johncms/profile/templates/public/account.twig:58
 #: modules/johncms/profile/templates/public/view.twig:135
@@ -526,7 +526,7 @@ msgstr "Terdaftar"
 
 #: modules/johncms/profile/templates/public/account.twig:79
 msgid "Unread messages"
-msgstr ""
+msgstr "Pesan belum dibaca"
 
 #: modules/johncms/profile/templates/public/activity.twig:22
 #: modules/johncms/profile/templates/public/ip-history.twig:25
@@ -572,7 +572,7 @@ msgstr "Hapus riwayat"
 
 #: modules/johncms/profile/templates/public/ban.twig:17
 msgid "Ban:"
-msgstr ""
+msgstr "Pemblokiran:"
 
 #: modules/johncms/profile/templates/public/ban.twig:19
 msgid "Ban type"
@@ -621,7 +621,7 @@ msgstr "Batal"
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
 #: modules/johncms/profile/templates/public/components/topic-row.twig:6
 msgid "Hidden"
-msgstr ""
+msgstr "Disembunyikan"
 
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
@@ -634,11 +634,11 @@ msgstr "Untuk pesan"
 
 #: modules/johncms/profile/templates/public/edit.twig:29
 msgid "Delete the avatar?"
-msgstr ""
+msgstr "Hapus avatar?"
 
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
-msgstr ""
+msgstr "Hapus foto?"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
@@ -658,7 +658,7 @@ msgstr "Min. 2, maks. 20"
 #: modules/johncms/profile/templates/public/edit.twig:76
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
@@ -666,7 +666,7 @@ msgstr "Maks. 50"
 
 #: modules/johncms/profile/templates/public/edit.twig:84
 msgid "Avatar"
-msgstr ""
+msgstr "Avatar"
 
 #: modules/johncms/profile/templates/public/edit.twig:92
 #: modules/johncms/profile/templates/public/edit.twig:115
@@ -737,11 +737,11 @@ msgstr "Email"
 
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
-msgstr ""
+msgstr "Alamat email baru:"
 
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
-msgstr ""
+msgstr "Periksa email Anda dan konfirmasikan alamat tersebut."
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
@@ -755,7 +755,7 @@ msgstr "Peringatan! Harap mengisi alamat Email Anda, hal ini berguna jika Anda l
 #: modules/johncms/profile/templates/public/edit.twig:218
 #: modules/johncms/profile/templates/public/view.twig:170
 msgid "Skype"
-msgstr ""
+msgstr "Skype"
 
 #: modules/johncms/profile/templates/public/edit.twig:224
 #: modules/johncms/profile/templates/public/edit.twig:230
@@ -769,7 +769,7 @@ msgstr "Fungsi Pengurus"
 
 #: modules/johncms/profile/templates/public/edit.twig:239
 msgid "Admin notes"
-msgstr ""
+msgstr "Catatan admin"
 
 #: modules/johncms/profile/templates/public/edit.twig:246
 msgid "Prohibit Karma"
@@ -789,7 +789,7 @@ msgstr "Posisi di Situs"
 
 #: modules/johncms/profile/templates/public/edit.twig:266
 msgid "Roles of the account"
-msgstr ""
+msgstr "Peran akun"
 
 #: modules/johncms/profile/templates/public/edit.twig:272
 #: modules/johncms/profile/templates/public/forum-settings.twig:29
@@ -853,23 +853,23 @@ msgstr "Atur ulang karma"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:26
 msgid "Unavailable"
-msgstr ""
+msgstr "Tidak tersedia"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:31
 msgid "Linked"
-msgstr ""
+msgstr "Tertaut"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:37
 msgid "Detach"
-msgstr ""
+msgstr "Lepas tautan"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:41
 msgid "No services are linked to your account"
-msgstr ""
+msgstr "Belum ada layanan yang tertaut ke akun Anda"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:46
 msgid "Link another service"
-msgstr ""
+msgstr "Tautkan layanan lain"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:21
 msgid "Who can write you?"
@@ -881,11 +881,11 @@ msgstr "Semua dapat menulis"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:29
 msgid "Only people I already have a conversation with"
-msgstr ""
+msgstr "Hanya pengguna yang sudah pernah bercakap dengan saya"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:31
 msgid "Those in your blacklist cannot write to you either way."
-msgstr ""
+msgstr "Pengguna dalam daftar blokir Anda tetap tidak dapat mengirimi Anda pesan."
 
 #: modules/johncms/profile/templates/public/password.twig:18
 #: modules/johncms/profile/templates/public/password.twig:24
@@ -904,44 +904,44 @@ msgstr "Konfirmasi kata sandi"
 
 #: modules/johncms/profile/templates/public/sessions.twig:51
 msgid "Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it."
-msgstr ""
+msgstr "Berikut perangkat yang sedang menggunakan akun Anda. Akhiri sesi di perangkat yang tidak Anda kenali."
 
 #: modules/johncms/profile/templates/public/sessions.twig:56
 msgid "This device"
-msgstr ""
+msgstr "Perangkat ini"
 
 #: modules/johncms/profile/templates/public/sessions.twig:64
 msgid "Other devices"
-msgstr ""
+msgstr "Perangkat lain"
 
 #: modules/johncms/profile/templates/public/sessions.twig:70
 msgid "Sign out on all other devices"
-msgstr ""
+msgstr "Akhiri sesi di semua perangkat lain"
 
 #: modules/johncms/profile/templates/public/sessions.twig:77
 msgid "No other devices"
-msgstr ""
+msgstr "Tidak ada perangkat lain"
 
 #: modules/johncms/profile/templates/public/sessions.twig:78
 msgid "Your account is not signed in anywhere else."
-msgstr ""
+msgstr "Akun Anda tidak sedang digunakan di perangkat lain."
 
 #: modules/johncms/profile/templates/public/sessions.twig:21
 msgid "Unknown device"
-msgstr ""
+msgstr "Perangkat tidak dikenal"
 
 #: modules/johncms/profile/templates/public/sessions.twig:32
 msgid "Active now"
-msgstr ""
+msgstr "Aktif sekarang"
 
 #: modules/johncms/profile/templates/public/sessions.twig:35
 msgid "Signed in"
-msgstr ""
+msgstr "Masuk"
 
 #: modules/johncms/profile/templates/public/sessions.twig:40
 msgctxt "device"
 msgid "Sign out"
-msgstr ""
+msgstr "Keluar"
 
 #: modules/johncms/profile/templates/public/settings.twig:25
 msgid "Time settings"
@@ -970,15 +970,15 @@ msgstr "Pemutar YouTube"
 
 #: modules/johncms/profile/templates/public/settings.twig:52
 msgid "Mentions"
-msgstr ""
+msgstr "Sebutan"
 
 #: modules/johncms/profile/templates/public/settings.twig:55
 msgid "Others can mention me"
-msgstr ""
+msgstr "Pengguna lain dapat menyebut saya"
 
 #: modules/johncms/profile/templates/public/settings.twig:57
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
-msgstr ""
+msgstr "Saat seseorang menulis @%s di kiriman atau komentar, Anda akan menerima pemberitahuan. Jika fitur ini dinonaktifkan, nama pengguna Anda tidak akan disarankan dan Anda tidak akan menerima pemberitahuan saat disebut."
 
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
@@ -1009,16 +1009,16 @@ msgstr "Situs default"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "online"
-msgstr ""
+msgstr "online"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "offline"
-msgstr ""
+msgstr "offline"
 
 #: modules/johncms/profile/templates/public/view.twig:50
 #: modules/johncms/profile/templates/public/view.twig:288
 msgid "Online now"
-msgstr ""
+msgstr "Sedang online"
 
 #: modules/johncms/profile/templates/public/view.twig:52
 #: modules/johncms/profile/templates/public/view.twig:287
@@ -1040,22 +1040,22 @@ msgstr "Pelanggaran"
 #: modules/johncms/profile/templates/public/view.twig:66
 msgid "year on the site"
 msgid_plural "years on the site"
-msgstr[0] ""
+msgstr[0] "tahun di situs"
 
 #: modules/johncms/profile/templates/public/view.twig:69
 msgid "day on the site"
 msgid_plural "days on the site"
-msgstr[0] ""
+msgstr[0] "hari di situs"
 
 #: modules/johncms/profile/templates/public/view.twig:75
 msgid "forum post"
 msgid_plural "forum posts"
-msgstr[0] ""
+msgstr[0] "kiriman forum"
 
 #: modules/johncms/profile/templates/public/view.twig:81
 msgid "reaction received"
 msgid_plural "reactions received"
-msgstr[0] ""
+msgstr[0] "reaksi diterima"
 
 #: modules/johncms/profile/templates/public/view.twig:89
 msgid "Edit profile"
@@ -1089,7 +1089,7 @@ msgstr "Ulang Tahun"
 #: modules/johncms/profile/templates/public/view.twig:149
 msgid "%d year old"
 msgid_plural "%d years old"
-msgstr[0] ""
+msgstr[0] "berusia %d tahun"
 
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Gender"
@@ -1105,69 +1105,69 @@ msgstr "tersembunyi"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Expand"
-msgstr ""
+msgstr "Perluas"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Collapse"
-msgstr ""
+msgstr "Ciutkan"
 
 #: modules/johncms/profile/templates/public/view.twig:200
 msgid "positive rating"
 msgid_plural "positive ratings"
-msgstr[0] ""
+msgstr[0] "penilaian positif"
 
 #: modules/johncms/profile/templates/public/view.twig:201
 msgid "negative rating"
 msgid_plural "negative ratings"
-msgstr[0] ""
+msgstr[0] "penilaian negatif"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."
-msgstr ""
+msgstr "Belum ada yang menilai anggota ini."
 
 #: modules/johncms/profile/templates/public/view.twig:208
 msgid "vote in the last 24 hours"
 msgid_plural "votes in the last 24 hours"
-msgstr[0] ""
+msgstr[0] "suara dalam 24 jam terakhir"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s message"
 msgid_plural "%s messages"
-msgstr[0] ""
+msgstr[0] "%s pesan"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
+msgstr[0] "%s topik"
 
 #: modules/johncms/profile/templates/public/view.twig:234
 msgid "%s guestbook entry"
 msgid_plural "%s guestbook entries"
-msgstr[0] ""
+msgstr[0] "%s entri buku tamu"
 
 #: modules/johncms/profile/templates/public/view.twig:239
 msgid "View all"
-msgstr ""
+msgstr "Lihat semua"
 
 #: modules/johncms/profile/templates/public/view.twig:252
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "Open"
-msgstr ""
+msgstr "Buka"
 
 #: modules/johncms/profile/templates/public/view.twig:256
 msgid "No messages or guestbook entries yet."
-msgstr ""
+msgstr "Belum ada pesan atau entri buku tamu."
 
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "all %s"
-msgstr ""
+msgstr "semua %s"
 
 #: modules/johncms/profile/templates/public/view.twig:310
 msgid "%s address"
 msgid_plural "%s addresses"
-msgstr[0] ""
+msgstr[0] "%s alamat"
 
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
-msgstr ""
+msgstr "Catatan admin"
 

@@ -27,25 +27,25 @@ msgstr "Panel Pengurus"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The system update is not complete"
-msgstr ""
+msgstr "Pembaruan sistem belum selesai"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:15
 msgid "The files of the site expect one change the database has not been through yet."
 msgid_plural "The files of the site expect %d changes the database has not been through yet."
-msgstr[0] ""
+msgstr[0] "Berkas situs memerlukan perubahan yang belum diterapkan pada basis data."
 
 #: themes/default/templates/admin/components/pending-migrations.twig:17
 msgid "Run the system update to synchronize declarations and complete module updates."
-msgstr ""
+msgstr "Jalankan pembaruan sistem untuk menyelaraskan deklarasi dan menyelesaikan pembaruan modul."
 
 #: themes/default/templates/admin/components/pending-migrations.twig:21
 msgid "Update the system"
-msgstr ""
+msgstr "Perbarui sistem"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:8
 #: modules/johncms/admin/templates/reaction-settings.twig:38
 msgid "General"
-msgstr ""
+msgstr "Umum"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:9
 msgid "Mail"
@@ -54,27 +54,27 @@ msgstr "Pesan"
 #: themes/default/templates/admin/components/settings-tabs.twig:10
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:61
 msgid "Images in the editor"
-msgstr ""
+msgstr "Gambar dalam editor"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:11
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:62
 msgid "Captcha"
-msgstr ""
+msgstr "Captcha"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:12
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:54
 msgid "Mentions"
-msgstr ""
+msgstr "Sebutan"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:13
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:57
 msgid "Reactions"
-msgstr ""
+msgstr "Reaksi"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
-msgstr ""
+msgstr "Layanan masuk"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
@@ -118,7 +118,7 @@ msgstr "Cari"
 #: modules/johncms/admin/templates/dashboard/security.twig:39
 #: modules/johncms/admin/templates/dashboard/security.twig:40
 msgid "IP Whois"
-msgstr ""
+msgstr "Whois IP"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:43
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:71
@@ -138,14 +138,14 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/tabs.twig:8
 #: modules/johncms/admin/templates/user-roles.twig:23
 msgid "Roles"
-msgstr ""
+msgstr "Peran"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:44
 #: modules/johncms/admin/src/Application/Controllers/Access/AuthLogController.php:64
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:66
 #: modules/johncms/admin/templates/dashboard/security.twig:14
 msgid "Sign-in log"
-msgstr ""
+msgstr "Log masuk"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:45
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:41
@@ -170,7 +170,7 @@ msgstr "Pembersihan basis data"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:48
 msgid "Antiflood"
-msgstr ""
+msgstr "Pembatasan kiriman"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:49
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:72
@@ -178,7 +178,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:61
 #: modules/johncms/admin/templates/users/results.twig:28
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:53
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:46
@@ -193,11 +193,11 @@ msgstr "Modul"
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 #: modules/johncms/admin/templates/users/delete-dialog.twig:47
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:57
 msgid "Collections"
-msgstr ""
+msgstr "Koleksi"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:58
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:56
@@ -210,7 +210,7 @@ msgstr "Iklan"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:59
 msgid "Consents"
-msgstr ""
+msgstr "Persetujuan"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:60
 #: modules/johncms/admin/templates/user/edit.twig:75
@@ -220,7 +220,7 @@ msgstr "Kontak"
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:61
 #: modules/johncms/admin/templates/counter-form.twig:94
 msgid "Cookie banner"
-msgstr ""
+msgstr "Banner kuki"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:41
@@ -232,7 +232,7 @@ msgstr "Penghitung"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:63
 msgid "Manage modules"
-msgstr ""
+msgstr "Kelola modul"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
 #: modules/johncms/admin/templates/dashboard/system.twig:10
@@ -262,7 +262,7 @@ msgstr "Pengaturan"
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:71
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:58
 msgid "Smilies"
-msgstr "Smile"
+msgstr "Emotikon"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
@@ -272,32 +272,32 @@ msgstr "Pengaturan bahasa"
 #: modules/johncms/admin/src/Application/Controllers/System/SystemCheckController.php:24
 #: modules/johncms/admin/templates/dashboard/system.twig:11
 msgid "System check"
-msgstr ""
+msgstr "Pemeriksaan sistem"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:74
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:69
 msgid "Maintenance"
-msgstr ""
+msgstr "Pemeliharaan"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
 #: modules/johncms/admin/src/Application/Controllers/System/StyleGuideController.php:23
 msgid "Style guide"
-msgstr ""
+msgstr "Panduan gaya"
 
 #: themes/default/templates/admin/components/topbar.twig:12
 msgid "Menu"
-msgstr ""
+msgstr "Menu"
 
 #: themes/default/templates/admin/components/topbar.twig:85
 msgid "My profile"
-msgstr ""
+msgstr "Profil saya"
 
 #: themes/default/templates/admin/components/topbar.twig:91
 #: themes/default/templates/admin/layouts/default.twig:49
 #: themes/default/templates/admin/layouts/default.twig:51
 #: themes/default/templates/admin/layouts/guest.twig:34
 msgid "Back to the site"
-msgstr ""
+msgstr "Kembali ke situs"
 
 #: themes/default/templates/admin/components/ui/dialog.twig:25
 #: themes/default/templates/admin/components/ui/toasts.twig:8
@@ -306,15 +306,15 @@ msgstr ""
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:17
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:17
 msgid "Close"
-msgstr ""
+msgstr "Tutup"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
-msgstr ""
+msgstr "Hapus filter"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:18
 msgid "Reset filters"
-msgstr ""
+msgstr "Setel ulang filter"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:19
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
@@ -345,36 +345,36 @@ msgstr "Simpan"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:32
 msgid "More ways to save"
-msgstr ""
+msgstr "Opsi penyimpanan lain"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:38
 msgid "Save and close"
-msgstr ""
+msgstr "Simpan dan tutup"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:9
 msgid "Visitors see this text in the language of their interface. When it is empty for that language, the text in the default language of the site — %s — is shown instead."
-msgstr ""
+msgstr "Pengunjung melihat teks ini dalam bahasa antarmuka mereka. Jika teks untuk bahasa tersebut kosong, situs menampilkan teks dalam bahasa bawaannya, yaitu %s."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:11
 msgid "When the default language is empty too, the English text is shown."
-msgstr ""
+msgstr "Jika teks dalam bahasa bawaan juga kosong, teks bahasa Inggris akan ditampilkan."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:14
 msgid "It is enough to fill in the default language. Fill in another language only where its text has to differ."
-msgstr ""
+msgstr "Cukup isi teks dalam bahasa bawaan. Isi bahasa lain hanya jika teksnya perlu berbeda."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
-msgstr ""
+msgstr "Ubah bahasa bawaan"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:49
 msgid "Languages"
-msgstr ""
+msgstr "Bahasa"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:44
 msgid "default"
-msgstr ""
+msgstr "bawaan"
 
 #: themes/default/templates/admin/components/ui/user-cell.twig:17
 #: themes/default/templates/admin/layouts/default.twig:45
@@ -389,36 +389,36 @@ msgstr "Aktif"
 
 #: themes/default/templates/admin/layouts/default.twig:54
 msgid "Expand the menu"
-msgstr ""
+msgstr "Luaskan menu"
 
 #: themes/default/templates/admin/layouts/default.twig:57
 msgid "Collapse the menu"
-msgstr ""
+msgstr "Ciutkan menu"
 
 #: themes/default/templates/admin/layouts/default.twig:101
 #: themes/default/templates/admin/layouts/default.twig:115
 #: modules/johncms/contacts/templates/admin/messages.twig:24
 msgid "Loading"
-msgstr ""
+msgstr "Memuat"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:124
 msgid "Delete role"
-msgstr ""
+msgstr "Hapus peran"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:138
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:188
 msgid "A built-in role cannot be deleted"
-msgstr ""
+msgstr "Peran bawaan tidak dapat dihapus"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:142
 #, php-format
 msgid "The role \"%s\" is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Peran \"%s\" akan dihapus secara permanen. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
 msgid "It is held by one account, which loses everything the role granted it."
 msgid_plural "It is held by %d accounts, which lose everything the role granted them."
-msgstr[0] ""
+msgstr[0] "Peran ini diberikan kepada satu akun. Akun tersebut akan kehilangan semua izin dari peran ini."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88
@@ -443,7 +443,7 @@ msgstr "Hapus"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:193
 msgid "The role is deleted"
-msgstr ""
+msgstr "Peran telah dihapus"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:226
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:98
@@ -451,36 +451,36 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:1
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:3
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "Perubahan berhasil disimpan"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:229
 msgid "A role with this identifier already exists"
-msgstr ""
+msgstr "Peran dengan pengenal ini sudah ada"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:260
 msgid "The identifier may hold lower case letters, digits and hyphens, and starts with a letter"
-msgstr ""
+msgstr "Pengenal harus diawali huruf dan hanya boleh berisi huruf kecil, angka, dan tanda hubung"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 #: modules/johncms/admin/templates/roles.twig:13
 msgid "New role"
-msgstr ""
+msgstr "Peran baru"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 msgid "Role:"
-msgstr ""
+msgstr "Peran:"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:75
 msgid "The expiry date is not a date"
-msgstr ""
+msgstr "Tanggal kedaluwarsa tidak valid"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:158
 msgid "Roles of the user"
-msgstr ""
+msgstr "Peran pengguna"
 
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
 msgid "Dashboard"
-msgstr ""
+msgstr "Dasbor"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:71
 #: modules/johncms/admin/templates/ip-search.twig:31
@@ -503,7 +503,7 @@ msgstr "Riwayat IP"
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:54
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:52
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "GALAT: Tidak dapat menulis berkas `system.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
@@ -520,16 +520,16 @@ msgstr "Pengaturan berhasil disimpan"
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:45
 #: modules/johncms/admin/templates/modules.twig:19
 msgid "Install a module from a file"
-msgstr ""
+msgstr "Pasang modul dari berkas"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:65
 msgid "Choose a zip file with the module"
-msgstr ""
+msgstr "Pilih berkas ZIP yang berisi modul"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:95
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:162
 msgid "Done"
-msgstr ""
+msgstr "Selesai"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:102
 #: modules/johncms/online/templates/public/components/ip-details.twig:14
@@ -538,15 +538,15 @@ msgstr "Terjadi kesalahan"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:52
 msgid "Installed modules"
-msgstr ""
+msgstr "Modul terpasang"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:53
 msgid "New modules"
-msgstr ""
+msgstr "Modul baru"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:54
 msgid "Need attention"
-msgstr ""
+msgstr "Perlu perhatian"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:103
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:153
@@ -568,27 +568,27 @@ msgstr "Data salah"
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:206
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:51
 msgid "The task has been queued and will start within a minute"
-msgstr ""
+msgstr "Tugas telah masuk antrean dan akan dimulai dalam satu menit"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:223
 msgid "Install the module"
-msgstr ""
+msgstr "Pasang modul"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:224
 msgid "Switch the module on"
-msgstr ""
+msgstr "Aktifkan modul"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:225
 msgid "Switch the module off"
-msgstr ""
+msgstr "Nonaktifkan modul"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:226
 msgid "Update the module"
-msgstr ""
+msgstr "Perbarui modul"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:227
 msgid "Remove the module"
-msgstr ""
+msgstr "Copot modul"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully changed"
@@ -600,28 +600,28 @@ msgstr "Tautan berhasil ditambahkan"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is shown"
-msgstr ""
+msgstr "Tautan ditampilkan"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is hidden"
-msgstr ""
+msgstr "Tautan disembunyikan"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:129
 msgid "The link has used up its hits or days. Raise the limit in its settings or start it over to show it again."
-msgstr ""
+msgstr "Tautan telah mencapai batas klik atau hari tayang. Naikkan batas di pengaturan atau mulai ulang agar tautan tampil kembali."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:143
 msgid "The link starts over: its hits and days are counted anew, and it is shown."
-msgstr ""
+msgstr "Tautan dimulai ulang. Jumlah klik dan hari tayang dihitung dari awal, dan tautan kembali ditampilkan."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:168
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:12
 msgid "Delete link"
-msgstr ""
+msgstr "Hapus tautan"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:185
 msgid "The link is deleted"
-msgstr ""
+msgstr "Tautan telah dihapus"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:192
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:10
@@ -635,15 +635,15 @@ msgstr "Apakah Anda yakin menghapus semua tautan tidak aktif?"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:214
 msgid "Inactive links deleted"
-msgstr ""
+msgstr "Tautan yang tidak aktif telah dihapus"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:250
 msgid "Enter the title of the link"
-msgstr ""
+msgstr "Masukkan judul tautan"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:255
 msgid "Enter the color as six hexadecimal digits, for example FF0000"
-msgstr ""
+msgstr "Masukkan warna sebagai enam digit heksadesimal, misalnya FF0000"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
 msgid "Edit link"
@@ -662,21 +662,21 @@ msgstr "Publik"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 msgid "Visitors who are signed in and guests can see this link."
-msgstr ""
+msgstr "Pengguna yang sudah masuk dan pengunjung tanpa akun dapat melihat tautan ini."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:57
 msgid "Guests"
-msgstr "Tamu"
+msgstr "Pengunjung"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 msgid "Show this link only to visitors who are not signed in."
-msgstr ""
+msgstr "Tampilkan tautan ini hanya kepada pengunjung yang belum masuk."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:375
 msgid "Show this link only to signed-in users."
-msgstr ""
+msgstr "Tampilkan tautan ini hanya kepada pengguna yang sudah masuk."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Before the menu"
@@ -684,7 +684,7 @@ msgstr "Sebelum menu"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Above the site menu."
-msgstr ""
+msgstr "Di atas menu situs."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "After the menu"
@@ -692,7 +692,7 @@ msgstr "Setelah menu"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "Below the site menu."
-msgstr ""
+msgstr "Di bawah menu situs."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the top of the page"
@@ -700,7 +700,7 @@ msgstr "Di bagian atas halaman"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the start of the page content."
-msgstr ""
+msgstr "Di awal isi halaman."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "At the bottom of the page"
@@ -708,7 +708,7 @@ msgstr "Di bagian bawah halaman"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "After the page content."
-msgstr ""
+msgstr "Setelah isi halaman."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
@@ -717,7 +717,7 @@ msgstr "Semua halaman"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 msgid "Show on the homepage and every other page."
-msgstr ""
+msgstr "Tampilkan di beranda dan semua halaman lain."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
@@ -726,7 +726,7 @@ msgstr "Hanya di Beranda"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 msgid "Show on the homepage only."
-msgstr ""
+msgstr "Tampilkan hanya di beranda."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
@@ -735,7 +735,7 @@ msgstr "Semua halaman, kecuali Beranda"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 msgid "Show on every page except the homepage."
-msgstr ""
+msgstr "Tampilkan di semua halaman kecuali beranda."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:56
 msgid "Antiflood Settings"
@@ -749,7 +749,7 @@ msgstr "Siang"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 msgid "The day delay applies all the time."
-msgstr ""
+msgstr "Jeda siang berlaku setiap saat."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 #: modules/johncms/admin/templates/antiflood.twig:54
@@ -758,7 +758,7 @@ msgstr "Malam"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 msgid "The night delay applies all the time."
-msgstr ""
+msgstr "Jeda malam berlaku setiap saat."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:84
 msgid "Day / Night"
@@ -766,7 +766,7 @@ msgstr "Hari / Malam"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:85
 msgid "The day delay applies in the hours of the day set below, the night one the rest of the time."
-msgstr ""
+msgstr "Jeda siang berlaku pada jam yang diatur di bawah ini. Jeda malam berlaku pada jam lainnya."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:89
 msgid "Adaptive"
@@ -774,83 +774,83 @@ msgstr "Adaptif"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:90
 msgid "The day delay applies while somebody of the staff is on the site, the night one when nobody is."
-msgstr ""
+msgstr "Jeda siang berlaku saat ada anggota tim yang sedang berada di situs. Jika tidak ada, jeda malam berlaku."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:52
 msgid "ERROR: Can not write file `captcha.local.php`"
-msgstr ""
+msgstr "GALAT: Tidak dapat menulis berkas `captcha.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:85
 msgid "Enter the name of the counter"
-msgstr ""
+msgstr "Masukkan nama penghitung"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:88
 msgid "Paste the code of the counter"
-msgstr ""
+msgstr "Tempel kode penghitung"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is saved"
-msgstr ""
+msgstr "Penghitung telah disimpan"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is added"
-msgstr ""
+msgstr "Penghitung telah ditambahkan"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned on"
-msgstr ""
+msgstr "Penghitung telah diaktifkan"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned off"
-msgstr ""
+msgstr "Penghitung telah dinonaktifkan"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:141
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:10
 msgid "Delete counter"
-msgstr ""
+msgstr "Hapus penghitung"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:154
 msgid "The counter is deleted"
-msgstr ""
+msgstr "Penghitung telah dihapus"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 msgid "Edit counter"
-msgstr ""
+msgstr "Sunting penghitung"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 #: modules/johncms/admin/templates/counters.twig:13
 #: modules/johncms/admin/templates/counters.twig:30
 msgid "Add counter"
-msgstr ""
+msgstr "Tambah penghitung"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:108
 msgid "Keep the original format"
-msgstr ""
+msgstr "Pertahankan format asli"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:109
 msgid "A picture within the bounds is stored exactly as it was uploaded."
-msgstr ""
+msgstr "Gambar yang memenuhi batas disimpan persis seperti saat diunggah."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:114
 msgid "The lightest of the three. Every upload is re-encoded."
-msgstr ""
+msgstr "Format dengan ukuran paling kecil di antara ketiganya. Setiap unggahan dikodekan ulang."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:119
 msgid "Every upload is re-encoded. A transparent background turns into a solid one."
-msgstr ""
+msgstr "Setiap unggahan dikodekan ulang. Latar transparan diganti dengan warna solid."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:41
 msgid "ERROR: Can not write file `mail.local.php`"
-msgstr ""
+msgstr "GALAT: Tidak dapat menulis berkas `mail.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:61
 #: modules/johncms/admin/templates/mail-settings.twig:126
 msgid "Test message"
-msgstr ""
+msgstr "Pesan uji"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:62
 msgid "If you are reading this, the mail settings of your website are working."
-msgstr ""
+msgstr "Jika Anda membaca pesan ini, pengaturan email situs Anda berfungsi."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:65
 msgid "Invalid Email address"
@@ -858,69 +858,69 @@ msgstr "Alamat email tidak valid"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:69
 msgid "The test message could not be sent."
-msgstr ""
+msgstr "Pesan uji tidak dapat dikirim."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:73
 #, php-format
 msgid "The test message was sent to %s."
-msgstr ""
+msgstr "Pesan uji telah dikirim ke %s."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:94
 msgid "Mail Settings"
-msgstr ""
+msgstr "Pengaturan email"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:68
 msgid "Mentions in one message"
-msgstr ""
+msgstr "Sebutan dalam satu pesan"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:69
 msgid "users"
-msgstr ""
+msgstr "pengguna"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:72
 msgid "A message naming more people is not sent: the form asks to remove some."
-msgstr ""
+msgstr "Pesan yang menyebut lebih banyak pengguna tidak dikirim. Formulir akan meminta Anda mengurangi jumlah sebutan."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:76
 msgid "Notifications per hour"
-msgstr ""
+msgstr "Pemberitahuan per jam"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:77
 msgid "per hour"
-msgstr ""
+msgstr "per jam"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:80
 msgid "How many members one author may notify by mentions in an hour. The message is posted anyway; those over the limit are not notified."
-msgstr ""
+msgstr "Jumlah pengguna yang dapat menerima pemberitahuan dari sebutan satu penulis dalam satu jam. Pesan tetap diterbitkan, tetapi pengguna yang melebihi batas tidak menerima pemberitahuan."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:84
 msgid "Age of the account"
-msgstr ""
+msgstr "Usia akun"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:85
 msgid "hours"
-msgstr ""
+msgstr "jam"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:88
 msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
-msgstr ""
+msgstr "Sebutan dari akun yang lebih baru tidak mengirim pemberitahuan. Bot yang baru mendaftar tidak dapat mengirim pemberitahuan kepada anggota melalui sebutan."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:86
 msgid "The settings are saved, but the logo did not arrive. Choose the file again."
-msgstr ""
+msgstr "Pengaturan telah disimpan, tetapi logo tidak diterima. Pilih berkas lagi."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:87
 #, php-format
 msgid "The settings are saved, but the logo is larger than %d MB."
-msgstr ""
+msgstr "Pengaturan telah disimpan, tetapi ukuran logo melebihi %d MB."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:88
 msgid "The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture."
-msgstr ""
+msgstr "Pengaturan telah disimpan, tetapi logo harus berupa gambar PNG, JPEG, WebP, atau GIF."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
-msgstr ""
+msgstr "Pengaturan telah disimpan, tetapi gambar logo tidak dapat diproses."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -934,56 +934,56 @@ msgstr "Kesalahan dalam memperbaharui cache smile"
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:40
 #, php-format
 msgid "The folders have changed, so the list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "Folder telah berubah sehingga daftar emotikon dibuat ulang. Jumlah gambar: %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:52
 #, php-format
 msgid "The list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "Daftar emotikon telah dibuat ulang. Jumlah gambar: %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:55
 msgid "The task has been completed"
-msgstr ""
+msgstr "Tugas telah selesai"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:56
 msgid "The task has failed"
-msgstr ""
+msgstr "Tugas gagal"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:61
 msgid "The task is already running"
-msgstr ""
+msgstr "Tugas sudah berjalan"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Routine"
-msgstr ""
+msgstr "Pemeliharaan rutin"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Cleaning up and the caches. Safe to run at any time."
-msgstr ""
+msgstr "Pembersihan dan pemeliharaan cache. Aman dijalankan kapan saja."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "After an update"
-msgstr ""
+msgstr "Setelah pembaruan"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "Run them in this order once the files of the site have been updated."
-msgstr ""
+msgstr "Jalankan sesuai urutan ini setelah berkas situs diperbarui."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:118
 msgid "Queued"
-msgstr ""
+msgstr "Dalam antrean"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:119
 msgid "Running"
-msgstr ""
+msgstr "Berjalan"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:120
 msgid "Completed"
-msgstr ""
+msgstr "Selesai"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:121
 msgid "Failed"
-msgstr ""
+msgstr "Gagal"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:40
 #: modules/johncms/admin/src/Application/UseCases/ApplyAmnestyUseCase.php:30
@@ -998,7 +998,7 @@ msgstr "Pengampunan berhasil"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:59
 msgid "Every ban in force was lifted, except those given until lifted"
-msgstr ""
+msgstr "Semua pemblokiran berjangka yang masih berlaku telah dicabut. Pemblokiran tanpa batas waktu tetap berlaku."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:80
@@ -1049,33 +1049,33 @@ msgstr "Pendaftaran dikonfirmasi"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:60
 msgid "The e-mail is confirmed"
-msgstr ""
+msgstr "Alamat email telah dikonfirmasi"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:79
 msgid "The account is not waiting for approval any more"
-msgstr ""
+msgstr "Akun sudah tidak menunggu persetujuan"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:83
 msgid "Delete the registration"
-msgstr ""
+msgstr "Hapus pendaftaran"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:84
 msgid "The account is removed for good. Nobody has let it in yet, so it leaves nothing behind."
-msgstr ""
+msgstr "Akun akan dihapus secara permanen. Karena belum pernah disetujui, akun ini tidak meninggalkan data."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:107
 msgid "Nobody is waiting for approval"
-msgstr ""
+msgstr "Tidak ada akun yang menunggu persetujuan"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:111
 msgid "Delete all registrations"
-msgstr ""
+msgstr "Hapus semua pendaftaran"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:112
 #, php-format
 msgid "%d account waiting for approval is removed for good."
 msgid_plural "%d accounts waiting for approval are removed for good."
-msgstr[0] ""
+msgstr[0] "%d akun yang menunggu persetujuan akan dihapus secara permanen."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:116
 #: modules/johncms/admin/templates/users/tabs.twig:22
@@ -1088,17 +1088,17 @@ msgstr "Semua pendaftaran dalam konfirmasi dihapus"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:134
 msgid "Nobody from this address is waiting for approval"
-msgstr ""
+msgstr "Tidak ada akun dari alamat ini yang menunggu persetujuan"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:138
 msgid "Delete the registrations from an address"
-msgstr ""
+msgstr "Hapus pendaftaran dari satu alamat"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:140
 #, php-format
 msgid "%1$d account waiting for approval registered from %2$s is removed for good."
 msgid_plural "%1$d accounts waiting for approval registered from %2$s are removed for good."
-msgstr[0] ""
+msgstr[0] "%1$d akun yang mendaftar dari %2$s dan masih menunggu persetujuan akan dihapus secara permanen."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
 msgid "All unconfirmed registrations with selected IP were deleted"
@@ -1106,7 +1106,7 @@ msgstr "Hapus semua pendaftaran yang belum dikonfirmasi dengan alamat IP"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:188
 msgid "Nothing to delete"
-msgstr ""
+msgstr "Tidak ada yang dapat dihapus"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:114
 msgid "User banned"
@@ -1117,11 +1117,11 @@ msgstr "Pengguna diblokir"
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:50
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:46
 msgid "Lift the ban"
-msgstr ""
+msgstr "Cabut pemblokiran"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:122
 msgid "The ban ends now. Its record stays in the history."
-msgstr ""
+msgstr "Pemblokiran berakhir sekarang. Catatannya tetap ada dalam riwayat."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:132
 msgid "Ban terminated"
@@ -1129,11 +1129,11 @@ msgstr "Blokir dihentikan"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:139
 msgid "Delete the record of the ban"
-msgstr ""
+msgstr "Hapus catatan pemblokiran"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:140
 msgid "The ban goes with its record in the history, and the karma it cost comes back."
-msgstr ""
+msgstr "Pemblokiran beserta catatannya akan dihapus dari riwayat, dan karma yang dikurangi akan dikembalikan."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:150
 msgid "Ban deleted"
@@ -1142,17 +1142,17 @@ msgstr "Blokir dihapus"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:157
 #: modules/johncms/admin/templates/user/bans.twig:21
 msgid "Clear the history"
-msgstr ""
+msgstr "Kosongkan riwayat"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:158
 msgid "Every ban that has run out or was lifted goes, with the karma it cost. The bans in force stay."
-msgstr ""
+msgstr "Semua pemblokiran yang kedaluwarsa atau sudah dicabut akan dihapus, dan karma yang dikurangi akan dikembalikan. Pemblokiran yang masih aktif tetap berlaku."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:160
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:23
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 msgid "Clear"
-msgstr "Hapus"
+msgstr "Kosongkan"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:168
 msgid "Violations history cleared"
@@ -1173,7 +1173,7 @@ msgstr "Blokir"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "You cannot change this account"
-msgstr ""
+msgstr "Anda tidak dapat mengubah akun ini"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:322
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:325
@@ -1182,44 +1182,44 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:122
 #: modules/johncms/admin/templates/user/view.twig:69
 msgid "Bans"
-msgstr ""
+msgstr "Pemblokiran"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:59
 #: modules/johncms/admin/templates/users-cleanup.twig:74
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:10
 msgid "Delete inactive accounts"
-msgstr ""
+msgstr "Hapus akun tidak aktif"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:74
 #, php-format
 msgid "%d account deleted"
 msgid_plural "%d accounts deleted"
-msgstr[0] ""
+msgstr[0] "%d akun dihapus"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:69
 msgid "The profile is saved"
-msgstr ""
+msgstr "Profil telah disimpan"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:103
 msgid "The password is changed"
-msgstr ""
+msgstr "Kata sandi telah diubah"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:116
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:76
 msgid "Reset settings"
-msgstr ""
+msgstr "Setel ulang pengaturan"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:117
 msgid "The settings of the account and of its forum go back to the defaults."
-msgstr ""
+msgstr "Pengaturan akun dan forumnya akan dikembalikan ke pengaturan bawaan."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:121
 msgid "Reset"
-msgstr ""
+msgstr "Setel ulang"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:145
 msgid "The settings are reset"
-msgstr ""
+msgstr "Pengaturan telah disetel ulang"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:155
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
@@ -1244,50 +1244,50 @@ msgstr "Sunting"
 #: modules/johncms/admin/templates/login.twig:34
 #: modules/johncms/admin/templates/mail-settings.twig:76
 msgid "Password"
-msgstr ""
+msgstr "Kata sandi"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:48
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:125
 msgid "Sessions"
-msgstr ""
+msgstr "Sesi"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:67
 msgid "The session is closed"
-msgstr ""
+msgstr "Sesi telah diakhiri"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:84
 #, php-format
 msgid "%d session is closed"
 msgid_plural "%d sessions are closed"
-msgstr[0] ""
+msgstr[0] "%d sesi telah diakhiri"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
-msgstr ""
+msgstr "Kode verifikasi salah"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:72
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "Terlalu banyak percobaan. Coba lagi dalam %s."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:80
 msgid "Authorization failed"
-msgstr ""
+msgstr "Gagal masuk"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:92
 msgid "You have not entered login"
-msgstr ""
+msgstr "Anda belum memasukkan nama pengguna"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:96
 msgid "You have not entered password"
-msgstr ""
+msgstr "Anda belum memasukkan kata sandi"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:110
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
+msgstr[0] "%d menit"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:121
 #: modules/johncms/admin/src/Application/Middlewares/SuperAdminAccessMiddleware.php:55
@@ -1301,11 +1301,11 @@ msgstr "Akses ditolak"
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:176
 #: modules/johncms/admin/templates/login.twig:51
 msgid "Login"
-msgstr ""
+msgstr "Nama pengguna"
 
 #: modules/johncms/admin/src/Application/Dashboard/PasswordGuessingAttentionProvider.php:41
 msgid "Addresses that may be guessing passwords"
-msgstr ""
+msgstr "Alamat IP yang mungkin mencoba menebak kata sandi"
 
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
@@ -1314,27 +1314,27 @@ msgstr "Pengguna pada saat pendaftaran"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
-msgstr ""
+msgstr "Penjadwal tugas (cron) belum pernah berjalan"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:45
 msgid "The task scheduler (cron) has stopped"
-msgstr ""
+msgstr "Penjadwal tugas (cron) telah berhenti"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:53
 msgid "The disk is running out of space"
-msgstr ""
+msgstr "Ruang disk hampir habis"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:36
 msgid "Critical system checks failed"
-msgstr ""
+msgstr "Pemeriksaan sistem penting gagal"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:40
 msgid "System check recommendations"
-msgstr ""
+msgstr "Saran dari pemeriksaan sistem"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:44
 msgid "Some system checks could not be completed"
-msgstr ""
+msgstr "Beberapa pemeriksaan sistem tidak dapat diselesaikan"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:29
 msgid "registered visitors today"
@@ -1346,39 +1346,39 @@ msgstr "pengguna terdaftar hari ini"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:30
 msgid "Find a user"
-msgstr ""
+msgstr "Cari pengguna"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:31
 msgid "Search by IP"
-msgstr ""
+msgstr "Cari berdasarkan IP"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:32
 msgid "Add an advertisement"
-msgstr ""
+msgstr "Tambah iklan"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:33
 msgid "Site settings"
-msgstr ""
+msgstr "Pengaturan situs"
 
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:64
 msgid "Browsing as the user"
-msgstr ""
+msgstr "Menjelajah sebagai pengguna"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:41
 msgid "Open the report on the state of the installation"
-msgstr ""
+msgstr "Buka laporan status instalasi"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:48
 msgid "Read the sign-in log"
-msgstr ""
+msgstr "Baca log masuk"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
-msgstr ""
+msgstr "Kelola iklan"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
-msgstr ""
+msgstr "Buat ulang katalog emotikon"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:38
 #: modules/johncms/admin/templates/auth-log/results.twig:32
@@ -1399,34 +1399,34 @@ msgstr "Pengguna"
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:21
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:24
 msgid "Any"
-msgstr ""
+msgstr "Semua"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:78
 #: modules/johncms/admin/templates/auth-log/results.twig:31
 msgid "Event"
-msgstr ""
+msgstr "Peristiwa"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:87
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:200
 msgid "Any time"
-msgstr ""
+msgstr "Kapan saja"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:88
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:188
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:201
 msgid "In the last 24 hours"
-msgstr ""
+msgstr "Dalam 24 jam terakhir"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:89
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:189
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:202
 msgid "In the last 7 days"
-msgstr ""
+msgstr "Dalam 7 hari terakhir"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:90
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:203
 msgid "In the last 30 days"
-msgstr ""
+msgstr "Dalam 30 hari terakhir"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:99
 msgid "Period"
@@ -1434,15 +1434,15 @@ msgstr "Periode"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:74
 msgid "Banned now"
-msgstr ""
+msgstr "Sedang diblokir"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:75
 msgid "Every offender"
-msgstr ""
+msgstr "Semua pelanggar"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:103
 msgid "Kind"
-msgstr ""
+msgstr "Jenis"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:53
 msgid "Violations history"
@@ -1460,33 +1460,33 @@ msgstr "Profil"
 #: modules/johncms/admin/templates/ads.twig:107
 #: modules/johncms/admin/templates/reaction-row.twig:14
 msgid "Move up"
-msgstr ""
+msgstr "Geser ke atas"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:36
 #: modules/johncms/admin/templates/ads.twig:110
 #: modules/johncms/admin/templates/reaction-row.twig:17
 msgid "Move down"
-msgstr ""
+msgstr "Geser ke bawah"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn off"
-msgstr ""
+msgstr "Nonaktifkan"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn on"
-msgstr ""
+msgstr "Aktifkan"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:61
 msgid "On every page"
-msgstr ""
+msgstr "Di setiap halaman"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:63
 msgid "Only on the homepage"
-msgstr ""
+msgstr "Hanya di beranda"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:64
 msgid "On every page, its own code on the homepage"
-msgstr ""
+msgstr "Di setiap halaman, dengan kode tersendiri di beranda"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:32
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:79
@@ -1504,51 +1504,51 @@ msgstr "IP kedua yang dimasukkan salah"
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:31
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch on"
-msgstr ""
+msgstr "Aktifkan"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:34
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch off"
-msgstr ""
+msgstr "Nonaktifkan"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:37
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Update"
-msgstr ""
+msgstr "Perbarui"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:40
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/reaction-row.twig:20
 msgid "Remove"
-msgstr ""
+msgstr "Hapus"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:61
 msgid "Switched on"
-msgstr ""
+msgstr "Aktif"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:62
 msgid "Switched off"
-msgstr ""
+msgstr "Nonaktif"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:63
 msgid "Not installed"
-msgstr ""
+msgstr "Belum terpasang"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:64
 msgid "Broken"
-msgstr ""
+msgstr "Bermasalah"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:65
 msgid "Incompatible"
-msgstr ""
+msgstr "Tidak kompatibel"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:66
 msgid "Installation unfinished"
-msgstr ""
+msgstr "Instalasi belum selesai"
 
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:58
 msgid "Everybody signed in"
-msgstr ""
+msgstr "Semua pengguna yang sudah masuk"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
@@ -1557,11 +1557,11 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:28
 #: modules/johncms/downloads/templates/admin/index.twig:36
 msgid "Open on the site"
-msgstr ""
+msgstr "Buka di situs"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:83
 msgid "Browse as this user"
-msgstr ""
+msgstr "Jelajahi sebagai pengguna ini"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:94
 msgid "Remove IP"
@@ -1573,29 +1573,29 @@ msgstr "Terima"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:121
 msgid "Confirm the e-mail"
-msgstr ""
+msgstr "Konfirmasi alamat email"
 
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:50
 msgid "Delete the record"
-msgstr ""
+msgstr "Hapus catatan"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:112
 msgid "Overview"
-msgstr ""
+msgstr "Ringkasan"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:187
 msgid "Unknown"
-msgstr ""
+msgstr "Tidak diketahui"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:195
 #, php-format
 msgid "Through %s"
-msgstr ""
+msgstr "Melalui %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:196
 #, php-format
 msgid "API: %s"
-msgstr ""
+msgstr "API: %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:197
 msgid "Registration form"
@@ -1603,11 +1603,11 @@ msgstr "Formulir pendaftaran"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
 msgid "Installer"
-msgstr ""
+msgstr "Penginstal"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:43
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:20
@@ -1621,7 +1621,7 @@ msgstr "Aktivitas"
 #: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:6
 #: modules/johncms/admin/templates/users/results.twig:29
 msgid "Registration"
-msgstr "Registrasi"
+msgstr "Pendaftaran"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:116
 #: modules/johncms/admin/templates/style-guide/examples/pills.twig:3
@@ -1634,13 +1634,13 @@ msgstr "Semua"
 #: modules/johncms/admin/templates/users.twig:29
 #: modules/johncms/admin/templates/users/results.twig:62
 msgid "Awaiting approval"
-msgstr ""
+msgstr "Menunggu persetujuan"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:124
 #: modules/johncms/admin/templates/user/view.twig:29
 #: modules/johncms/admin/templates/users/results.twig:64
 msgid "E-mail not confirmed"
-msgstr ""
+msgstr "Alamat email belum dikonfirmasi"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:127
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:10
@@ -1653,14 +1653,14 @@ msgstr ""
 #: modules/johncms/admin/templates/users.twig:30
 #: modules/johncms/admin/templates/users/results.twig:66
 msgid "Banned"
-msgstr ""
+msgstr "Diblokir"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:149
 #: modules/johncms/admin/templates/style-guide/examples/filter-chips.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:16
 msgid "Staff"
-msgstr ""
+msgstr "Tim"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:156
 #: modules/johncms/admin/templates/roles.twig:29
@@ -1668,7 +1668,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:11
 #: modules/johncms/admin/templates/user-roles.twig:35
 msgid "Role"
-msgstr ""
+msgstr "Peran"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:187
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:3
@@ -1676,43 +1676,43 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:41
 #: modules/johncms/admin/templates/users.twig:27
 msgid "Online now"
-msgstr ""
+msgstr "Sedang online"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:190
 msgid "Not seen for half a year"
-msgstr ""
+msgstr "Tidak terlihat selama setengah tahun"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:204
 msgid "In the last year"
-msgstr ""
+msgstr "Dalam setahun terakhir"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Free disk space"
-msgstr ""
+msgstr "Ruang disk kosong"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:34
 #, php-format
 msgid "Free space: %s"
-msgstr ""
+msgstr "Ruang kosong: %s"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:38
 #, php-format
 msgid "Keep at least %d%% of the filesystem free for uploads, cache and logs."
-msgstr ""
+msgstr "Sisakan minimal %d%% ruang kosong pada sistem berkas untuk unggahan, cache, dan log."
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 #: modules/johncms/admin/templates/dashboard/system.twig:17
 msgid "Task scheduler (cron)"
-msgstr ""
+msgstr "Penjadwal tugas (cron)"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:35
 msgid "Never run"
-msgstr ""
+msgstr "Belum pernah berjalan"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:38
 #, php-format
 msgid "Cron should run php system/bin/console schedule:run every minute. A heartbeat older than %d minutes means background tasks may have stopped."
-msgstr ""
+msgstr "Cron harus menjalankan php system/bin/console schedule:run setiap menit. Jika sinyal terakhir lebih dari %d menit yang lalu, tugas latar belakang mungkin telah berhenti."
 
 #: modules/johncms/admin/src/Application/UseCases/ChangeUserPasswordUseCase.php:45
 msgid "The password confirmation you entered is wrong"
@@ -1720,20 +1720,20 @@ msgstr "Konfirmasi kata sandi salah"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:43
 msgid "You cannot manage a role that outranks your own"
-msgstr ""
+msgstr "Anda tidak dapat mengelola peran yang tingkatnya lebih tinggi dari peran Anda"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:47
 msgid "You cannot place a role above your own"
-msgstr ""
+msgstr "Anda tidak dapat menempatkan peran di atas tingkat peran Anda sendiri"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureUserRoleAccessUseCase.php:30
 msgid "You cannot change the roles of somebody who outranks you"
-msgstr ""
+msgstr "Anda tidak dapat mengubah peran pengguna yang tingkatnya lebih tinggi dari Anda"
 
 #: modules/johncms/admin/src/Application/UseCases/GetAuthLogUseCase.php:101
 #, php-format
 msgid "Service: %s"
-msgstr ""
+msgstr "Layanan: %s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
@@ -1746,7 +1746,7 @@ msgstr "Tautan"
 
 #: modules/johncms/admin/templates/ad-form.twig:51
 msgid "Address"
-msgstr ""
+msgstr "Alamat"
 
 #: modules/johncms/admin/templates/ad-form.twig:56
 #: modules/johncms/admin/templates/settings.twig:103
@@ -1757,7 +1757,7 @@ msgstr "Judul"
 
 #: modules/johncms/admin/templates/ad-form.twig:59
 msgid "Several titles separated by | are shown in turn, one per page view."
-msgstr ""
+msgstr "Beberapa judul yang dipisahkan dengan | ditampilkan bergantian, satu judul per tayangan halaman."
 
 #: modules/johncms/admin/templates/ad-form.twig:62
 msgid "Color"
@@ -1765,18 +1765,18 @@ msgstr "Warna"
 
 #: modules/johncms/admin/templates/ad-form.twig:65
 msgid "Pick a color"
-msgstr ""
+msgstr "Pilih warna"
 
 #: modules/johncms/admin/templates/ad-form.twig:70
 msgid "Six hexadecimal digits. Leave it empty to keep the color of the theme."
-msgstr ""
+msgstr "Enam digit heksadesimal. Kosongkan untuk menggunakan warna tema."
 
 #: modules/johncms/admin/templates/ad-form.twig:76
 #: modules/johncms/admin/templates/ads.twig:56
 #: modules/johncms/admin/templates/ads.twig:78
 #: modules/johncms/admin/templates/mention-settings.twig:32
 msgid "Limits"
-msgstr ""
+msgstr "Batas"
 
 #: modules/johncms/admin/templates/ad-form.twig:80
 msgid "Hits"
@@ -1784,7 +1784,7 @@ msgstr "Rumah"
 
 #: modules/johncms/admin/templates/ad-form.twig:82
 msgid "The link is hidden after this many clicks. 0 means no limit."
-msgstr ""
+msgstr "Tautan disembunyikan setelah mencapai jumlah klik ini. 0 berarti tanpa batas."
 
 #: modules/johncms/admin/templates/ad-form.twig:85
 msgid "Days"
@@ -1792,7 +1792,7 @@ msgstr "Hari"
 
 #: modules/johncms/admin/templates/ad-form.twig:87
 msgid "The link is hidden this many days after it was added. 0 means no limit."
-msgstr ""
+msgstr "Tautan disembunyikan setelah jumlah hari ini terhitung sejak ditambahkan. 0 berarti tanpa batas."
 
 #: modules/johncms/admin/templates/ad-form.twig:92
 msgid "Direct Link"
@@ -1800,7 +1800,7 @@ msgstr "Tautan Langsung"
 
 #: modules/johncms/admin/templates/ad-form.twig:93
 msgid "The link leads straight to the address: its clicks are not counted and the hit limit does not apply."
-msgstr ""
+msgstr "Tautan langsung menuju alamat tujuan. Klik tidak dihitung dan batas klik tidak berlaku."
 
 #: modules/johncms/admin/templates/ad-form.twig:101
 #: modules/johncms/admin/templates/counter-form.twig:59
@@ -1810,23 +1810,23 @@ msgstr "Tinjauan"
 
 #: modules/johncms/admin/templates/ad-form.twig:106
 msgid "Title of the link"
-msgstr ""
+msgstr "Judul tautan"
 
 #: modules/johncms/admin/templates/ad-form.twig:108
 msgid "This is how the link looks on the site; the colors of the theme may differ."
-msgstr ""
+msgstr "Ini tampilan tautan di situs. Warnanya dapat berbeda tergantung tema."
 
 #: modules/johncms/admin/templates/ad-form.twig:115
 msgid "Who sees it"
-msgstr ""
+msgstr "Siapa yang dapat melihat"
 
 #: modules/johncms/admin/templates/ad-form.twig:122
 msgid "Place on the page"
-msgstr ""
+msgstr "Posisi di halaman"
 
 #: modules/johncms/admin/templates/ad-form.twig:129
 msgid "Pages"
-msgstr ""
+msgstr "Halaman"
 
 #: modules/johncms/admin/templates/ad-form.twig:136
 msgid "Styling links"
@@ -1851,12 +1851,12 @@ msgstr "Daftar ini kosong"
 
 #: modules/johncms/admin/templates/ads.twig:41
 msgid "There are no links in this place yet."
-msgstr ""
+msgstr "Belum ada tautan di posisi ini."
 
 #: modules/johncms/admin/templates/ads.twig:55
 #: modules/johncms/admin/templates/ads.twig:74
 msgid "Shown to"
-msgstr ""
+msgstr "Ditampilkan kepada"
 
 #: modules/johncms/admin/templates/ads.twig:57
 #: modules/johncms/admin/templates/ads.twig:92
@@ -1867,7 +1867,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/edit.twig:65
 #: modules/johncms/admin/templates/users/results.twig:27
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: modules/johncms/admin/templates/ads.twig:58
 #: modules/johncms/admin/templates/ads.twig:121
@@ -1892,37 +1892,37 @@ msgstr "Tindakan"
 
 #: modules/johncms/admin/templates/ads.twig:81
 msgid "Hits are not counted"
-msgstr ""
+msgstr "Klik tidak dihitung"
 
 #: modules/johncms/admin/templates/ads.twig:83
 msgid "%1$s of %2$s hit"
 msgid_plural "%1$s of %2$s hits"
-msgstr[0] ""
+msgstr[0] "%1$s dari %2$s klik"
 
 #: modules/johncms/admin/templates/ads.twig:85
 msgid "%s hit"
 msgid_plural "%s hits"
-msgstr[0] ""
+msgstr[0] "%s klik"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Ends: %s"
-msgstr ""
+msgstr "Berakhir: %s"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Started: %s"
-msgstr ""
+msgstr "Dimulai: %s"
 
 #: modules/johncms/admin/templates/ads.twig:94
 msgid "Shown"
-msgstr ""
+msgstr "Ditampilkan"
 
 #: modules/johncms/admin/templates/ads.twig:96
 msgid "Limit reached"
-msgstr ""
+msgstr "Batas tercapai"
 
 #: modules/johncms/admin/templates/ads.twig:98
 msgid "Hidden"
-msgstr ""
+msgstr "Disembunyikan"
 
 #: modules/johncms/admin/templates/ads.twig:113
 msgid "Hide"
@@ -1934,17 +1934,17 @@ msgstr "Tampilkan"
 
 #: modules/johncms/admin/templates/ads.twig:118
 msgid "Start over"
-msgstr ""
+msgstr "Mulai ulang"
 
 #: modules/johncms/admin/templates/ads.twig:129
 #: modules/johncms/admin/templates/counters.twig:73
 #: modules/johncms/admin/templates/modules.twig:122
 msgid "Total:"
-msgstr "Total"
+msgstr "Total:"
 
 #: modules/johncms/admin/templates/antiflood.twig:20
 msgid "The antiflood makes a visitor wait between two posts. The delay is different by day and by night, and the mode decides which of them applies."
-msgstr ""
+msgstr "Pembatasan kiriman mengharuskan pengunjung menunggu sebelum mengirim lagi. Jeda siang dan malam berbeda. Mode menentukan jeda yang berlaku."
 
 #: modules/johncms/admin/templates/antiflood.twig:29
 msgid "Operation mode"
@@ -1960,11 +1960,11 @@ msgstr "detik"
 
 #: modules/johncms/admin/templates/antiflood.twig:62
 msgid "From %d to %d seconds"
-msgstr ""
+msgstr "Dari %d hingga %d detik"
 
 #: modules/johncms/admin/templates/antiflood.twig:68
 msgid "The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here."
-msgstr ""
+msgstr "Anggota tim yang dikecualikan dari jeda penuh tetap harus menunggu beberapa detik, apa pun pengaturan di sini."
 
 #: modules/johncms/admin/templates/antiflood.twig:75
 msgid "Day mode"
@@ -1972,7 +1972,7 @@ msgstr "Mode Siang"
 
 #: modules/johncms/admin/templates/antiflood.twig:76
 msgid "For the \"Day / Night\" mode"
-msgstr ""
+msgstr "Untuk mode \"Siang / Malam\""
 
 #: modules/johncms/admin/templates/antiflood.twig:80
 msgid "Beginning of day"
@@ -1984,26 +1984,26 @@ msgstr "Akhir hari"
 
 #: modules/johncms/admin/templates/antiflood.twig:89
 msgid "From %d:00 to %d:00"
-msgstr ""
+msgstr "Dari pukul %d.00 hingga %d.00"
 
 #: modules/johncms/admin/templates/auth-log.twig:22
 msgid "Search the log"
-msgstr ""
+msgstr "Cari dalam log"
 
 #: modules/johncms/admin/templates/auth-log.twig:23
 msgid "Nickname, ID or IP"
-msgstr ""
+msgstr "Nama panggilan, ID, atau IP"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:22
 msgid "Nothing in the log"
-msgstr ""
+msgstr "Log kosong"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:23
 #: modules/johncms/admin/templates/bans/results.twig:17
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:5
 #: modules/johncms/admin/templates/users/results.twig:18
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Ubah kata pencarian atau setel ulang filter."
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
 #: modules/johncms/admin/templates/settings.twig:160
@@ -2012,15 +2012,15 @@ msgstr "Lama"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:33
 msgid "Performed by"
-msgstr ""
+msgstr "Dilakukan oleh"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:35
 msgid "Details"
-msgstr ""
+msgstr "Rincian"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:58
 msgid "Everything from this address"
-msgstr ""
+msgstr "Semua aktivitas dari alamat ini"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
@@ -2029,15 +2029,15 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
 msgid "Found: %s"
-msgstr ""
+msgstr "Ditemukan: %s"
 
 #: modules/johncms/admin/templates/bans.twig:37
 msgid "Search the banned"
-msgstr ""
+msgstr "Cari akun yang diblokir"
 
 #: modules/johncms/admin/templates/bans.twig:38
 msgid "Nickname or ID"
-msgstr ""
+msgstr "Nama panggilan atau ID"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
 msgid "Unban all"
@@ -2045,7 +2045,7 @@ msgstr "Batal blokir semua"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
 msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
-msgstr ""
+msgstr "Semua pemblokiran berjangka yang masih berlaku akan berakhir sekarang. Pemblokiran tanpa batas waktu dan riwayat pelanggaran tetap tersimpan."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:25
 msgid "Clear Ban database"
@@ -2053,15 +2053,15 @@ msgstr "Hapus basis data pemblokiran"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:26
 msgid "Every ban ends and the history of violations is deleted for good. The karma the bans cost comes back."
-msgstr ""
+msgstr "Semua pemblokiran berakhir dan riwayat pelanggaran dihapus secara permanen. Karma yang dikurangi akibat pemblokiran akan dikembalikan."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:34
 msgid "Grant the amnesty"
-msgstr ""
+msgstr "Berikan amnesti"
 
 #: modules/johncms/admin/templates/bans/results.twig:16
 msgid "Nobody is banned"
-msgstr ""
+msgstr "Tidak ada akun yang diblokir"
 
 #: modules/johncms/admin/templates/bans/results.twig:26
 #: modules/johncms/admin/templates/user/ban-dialog.twig:59
@@ -2072,7 +2072,7 @@ msgstr "Alasan"
 #: modules/johncms/admin/templates/bans/results.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:43
 msgid "Given"
-msgstr ""
+msgstr "Diberlakukan"
 
 #: modules/johncms/admin/templates/bans/results.twig:28
 msgid "Violations"
@@ -2081,79 +2081,79 @@ msgstr "Pelanggaran"
 #: modules/johncms/admin/templates/bans/results.twig:48
 #: modules/johncms/admin/templates/user/bans.twig:54
 msgid "%s left"
-msgstr ""
+msgstr "Tersisa %s"
 
 #: modules/johncms/admin/templates/bans/results.twig:51
 #: modules/johncms/admin/templates/user/bans.twig:57
 #: modules/johncms/admin/templates/user/view.twig:82
 #: modules/johncms/admin/templates/users/results.twig:67
 msgid "until %s"
-msgstr ""
+msgstr "hingga %s"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:61
 msgid "Pick the captcha the forms of the site ask for; fill in the keys of a service before picking it."
-msgstr ""
+msgstr "Pilih CAPTCHA untuk formulir situs. Isi kunci layanan sebelum memilihnya."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:79
 msgid "Captcha services"
-msgstr ""
+msgstr "Layanan CAPTCHA"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:80
 msgid "Each needs the keys it gives in its own panel."
-msgstr ""
+msgstr "Setiap layanan memerlukan kunci yang disediakan di panelnya masing-masing."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:26
 msgid "In use"
-msgstr ""
+msgstr "Sedang digunakan"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:28
 #: modules/johncms/admin/templates/external-providers.twig:40
 msgid "Not configured"
-msgstr ""
+msgstr "Belum dikonfigurasi"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:37
 msgid "This provider is not configured yet. Until it is, the forms fall back to the picture with a code."
-msgstr ""
+msgstr "Penyedia ini belum dikonfigurasi. Untuk sementara, formulir menggunakan gambar berisi kode."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:50
 msgid "Nothing to set up."
-msgstr ""
+msgstr "Tidak ada yang perlu disiapkan."
 
 #: modules/johncms/admin/templates/comments.twig:11
 msgid "Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed."
-msgstr ""
+msgstr "Komentar pada berkas, artikel, foto, dan berita, dengan yang terbaru terlebih dahulu. Buka komentar di situs untuk membalas atau menghapusnya."
 
 #: modules/johncms/admin/templates/comments.twig:23
 #: modules/johncms/admin/templates/index.twig:87
 msgid "No comments yet"
-msgstr ""
+msgstr "Belum ada komentar"
 
 #: modules/johncms/admin/templates/comments.twig:24
 #: modules/johncms/admin/templates/index.twig:88
 msgid "Only the comments of the sections you moderate are shown here."
-msgstr ""
+msgstr "Hanya komentar pada bagian yang Anda moderasi yang tampil di sini."
 
 #: modules/johncms/admin/templates/comments/item.twig:14
 msgid "Deleted account"
-msgstr ""
+msgstr "Akun telah dihapus"
 
 #: modules/johncms/admin/templates/comments/item.twig:22
 msgid "Open the comments"
-msgstr ""
+msgstr "Buka komentar"
 
 #: modules/johncms/admin/templates/components/settings-field.twig:27
 #: modules/johncms/admin/templates/external-providers.twig:69
 msgid "Saved. Fill in to replace."
-msgstr ""
+msgstr "Tersimpan. Isi untuk menggantinya."
 
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:16
 msgid "The code of the counter is removed from every page of the site."
-msgstr ""
+msgstr "Kode penghitung akan dihapus dari semua halaman situs."
 
 #: modules/johncms/admin/templates/counter-form.twig:35
 #: modules/johncms/admin/templates/counters.twig:38
 msgid "Counter"
-msgstr ""
+msgstr "Penghitung"
 
 #: modules/johncms/admin/templates/counter-form.twig:38
 #: modules/johncms/admin/templates/user/edit.twig:52
@@ -2163,37 +2163,37 @@ msgstr "Nama"
 
 #: modules/johncms/admin/templates/counter-form.twig:39
 msgid "Yandex Metrica"
-msgstr ""
+msgstr "Yandex Metrica"
 
 #: modules/johncms/admin/templates/counter-form.twig:41
 msgid "Seen only in the panel."
-msgstr ""
+msgstr "Hanya terlihat di panel admin."
 
 #: modules/johncms/admin/templates/counter-form.twig:44
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Code"
-msgstr ""
+msgstr "Kode"
 
 #: modules/johncms/admin/templates/counter-form.twig:47
 msgid "Paste the code as the analytics service gives it. It is printed at the bottom of the page as it is."
-msgstr ""
+msgstr "Tempel kode persis seperti yang diberikan oleh layanan analitik. Kode ditambahkan apa adanya di bagian bawah halaman."
 
 #: modules/johncms/admin/templates/counter-form.twig:50
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Second code"
-msgstr ""
+msgstr "Kode kedua"
 
 #: modules/johncms/admin/templates/counter-form.twig:52
 msgid "Needed only when the homepage has its own code: the first code goes there, this one on the other pages."
-msgstr ""
+msgstr "Hanya diperlukan jika beranda memiliki kode tersendiri. Kode pertama digunakan di beranda dan kode ini di halaman lain."
 
 #: modules/johncms/admin/templates/counter-form.twig:72
 msgid "The saved code, run apart from the panel. A counter that only sends statistics shows nothing here."
-msgstr ""
+msgstr "Kode tersimpan dijalankan secara terpisah dari panel. Penghitung yang hanya mengirim statistik tidak menampilkan apa pun di sini."
 
 #: modules/johncms/admin/templates/counter-form.twig:80
 msgid "Showing"
-msgstr ""
+msgstr "Penayangan"
 
 #: modules/johncms/admin/templates/counter-form.twig:84
 #: modules/johncms/admin/templates/dashboard/system.twig:73
@@ -2202,52 +2202,52 @@ msgstr "Diaktifkan"
 
 #: modules/johncms/admin/templates/counter-form.twig:88
 msgid "Load only after cookie consent"
-msgstr ""
+msgstr "Muat hanya setelah persetujuan kuki"
 
 #: modules/johncms/admin/templates/counter-form.twig:89
 msgid "The code runs only after the visitor accepts the cookie banner."
-msgstr ""
+msgstr "Kode hanya berjalan setelah pengunjung memberikan persetujuan melalui banner kuki."
 
 #: modules/johncms/admin/templates/counter-form.twig:93
 msgid "The cookie banner is turned off: nobody can accept it, so a counter waiting for the consent never loads."
-msgstr ""
+msgstr "Banner kuki dinonaktifkan sehingga pengunjung tidak dapat memberikan persetujuan. Penghitung yang menunggu persetujuan tidak akan dimuat."
 
 #: modules/johncms/admin/templates/counter-form.twig:101
 #: modules/johncms/admin/templates/counters.twig:39
 msgid "Where"
-msgstr ""
+msgstr "Lokasi"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The code on every page"
-msgstr ""
+msgstr "Kode di setiap halaman"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The usual choice for an analytics service."
-msgstr ""
+msgstr "Pilihan yang lazim untuk layanan analitik."
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "Its own code on the homepage"
-msgstr ""
+msgstr "Kode tersendiri di beranda"
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "The first code on the homepage, the second on the other pages. Without the second code the counter is only on the homepage."
-msgstr ""
+msgstr "Kode pertama digunakan di beranda dan kode kedua di halaman lain. Tanpa kode kedua, penghitung hanya ada di beranda."
 
 #: modules/johncms/admin/templates/counter-form.twig:108
 msgid "The second code on every page"
-msgstr ""
+msgstr "Kode kedua di setiap halaman"
 
 #: modules/johncms/admin/templates/counters.twig:24
 msgid "There are no counters yet"
-msgstr ""
+msgstr "Belum ada penghitung"
 
 #: modules/johncms/admin/templates/counters.twig:25
 msgid "A counter is the code of an analytics service, such as Yandex Metrica or Google Analytics, printed at the bottom of every page."
-msgstr ""
+msgstr "Penghitung adalah kode layanan analitik seperti Yandex Metrica atau Google Analytics yang ditambahkan di bagian bawah setiap halaman."
 
 #: modules/johncms/admin/templates/counters.twig:52
 msgid "After the cookie consent"
-msgstr ""
+msgstr "Setelah persetujuan kuki"
 
 #: modules/johncms/admin/templates/counters.twig:59
 msgid "On"
@@ -2255,24 +2255,24 @@ msgstr "Pada"
 
 #: modules/johncms/admin/templates/counters.twig:61
 msgid "Off"
-msgstr ""
+msgstr "Nonaktif"
 
 #: modules/johncms/admin/templates/counters.twig:74
 msgid "The site prints the counters in this order."
-msgstr ""
+msgstr "Situs menambahkan kode penghitung dalam urutan ini."
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:18
 #: modules/johncms/admin/templates/dashboard/metric.twig:29
 msgid "The day before: %d"
-msgstr ""
+msgstr "Kemarin: %d"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:23
 msgid "as the day before"
-msgstr ""
+msgstr "sama seperti kemarin"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:41
 msgid "Over %d days: from %d to %d a day"
-msgstr ""
+msgstr "Dalam %d hari: %d hingga %d per hari"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:12
 msgid "Security"
@@ -2280,101 +2280,101 @@ msgstr "Keamanan"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:21
 msgid "Failed sign-ins today"
-msgstr ""
+msgstr "Percobaan masuk yang gagal hari ini"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:27
 msgid "Active bans"
-msgstr ""
+msgstr "Pemblokiran aktif"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:28
 msgid "Bans issued today"
-msgstr ""
+msgstr "Pemblokiran yang diberlakukan hari ini"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:32
 msgid "Refused most often today"
-msgstr ""
+msgstr "Paling sering ditolak hari ini"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:38
 msgid "Refused attempts"
-msgstr ""
+msgstr "Percobaan yang ditolak"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:46
 msgid "No sign-in was refused."
-msgstr ""
+msgstr "Tidak ada percobaan masuk yang ditolak."
 
 #: modules/johncms/admin/templates/dashboard/security.twig:49
 msgid "Staff sign-ins"
-msgstr ""
+msgstr "Aktivitas masuk tim"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:62
 msgid "Nobody of the staff has signed in yet."
-msgstr ""
+msgstr "Belum ada anggota tim yang masuk."
 
 #: modules/johncms/admin/templates/dashboard/system.twig:20
 msgid "Runs"
-msgstr ""
+msgstr "Berjalan"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:22
 msgid "Has never run"
-msgstr ""
+msgstr "Belum pernah berjalan"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:24
 msgid "Stopped"
-msgstr ""
+msgstr "Berhenti"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 #: modules/johncms/admin/templates/maintenance.twig:50
 msgid "Last run"
-msgstr ""
+msgstr "Terakhir berjalan"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 msgid "never"
-msgstr ""
+msgstr "belum pernah"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:30
 msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:"
-msgstr ""
+msgstr "Email, pembersihan, dan tugas panel bergantung pada penjadwal. Tambahkan baris berikut ke crontab server:"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:32
 msgid "How to set up the scheduler"
-msgstr ""
+msgstr "Cara menyiapkan penjadwal"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:39
 msgid "Versions"
-msgstr ""
+msgstr "Versi"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:44
 msgid "Database"
-msgstr ""
+msgstr "Basis data"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:51
 #: modules/johncms/admin/templates/dashboard/system.twig:56
 msgid "Disk"
-msgstr ""
+msgstr "Disk"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:59
 msgid "%s free of %s"
-msgstr ""
+msgstr "%s kosong dari %s"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:61
 msgid "The host does not tell."
-msgstr ""
+msgstr "Host tidak menyediakan informasi ini."
 
 #: modules/johncms/admin/templates/dashboard/system.twig:68
 msgid "Cache and logs"
-msgstr ""
+msgstr "Cache dan log"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:71
 msgid "Cache"
-msgstr ""
+msgstr "Cache"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:72
 msgid "Logs"
-msgstr ""
+msgstr "Log"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Debug mode"
-msgstr ""
+msgstr "Mode debug"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Disabled"
@@ -2382,28 +2382,28 @@ msgstr "Keluarga"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:80
 msgid "Clear cache"
-msgstr ""
+msgstr "Kosongkan cache"
 
 #: modules/johncms/admin/templates/editor-images.twig:36
 msgid "Upload limit"
-msgstr ""
+msgstr "Batas unggahan"
 
 #: modules/johncms/admin/templates/editor-images.twig:38
 msgid "Max. picture size"
-msgstr ""
+msgstr "Ukuran gambar maksimum"
 
 #: modules/johncms/admin/templates/editor-images.twig:41
 #: modules/johncms/admin/templates/settings.twig:179
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/admin/templates/editor-images.twig:44
 msgid "The server accepts up to %s."
-msgstr ""
+msgstr "Server menerima hingga %s."
 
 #: modules/johncms/admin/templates/editor-images.twig:48
 msgid "The limit is above what the server accepts, so an upload larger than the server limit fails before the site sees it. Raise upload_max_filesize and post_max_size in php.ini, or lower this value."
-msgstr ""
+msgstr "Batas ini melebihi batas server. Unggahan yang melampaui batas server akan gagal sebelum diterima situs. Naikkan upload_max_filesize dan post_max_size di php.ini atau kurangi nilai ini."
 
 #: modules/johncms/admin/templates/editor-images.twig:55
 msgid "Resolution"
@@ -2411,79 +2411,79 @@ msgstr "Resolusi"
 
 #: modules/johncms/admin/templates/editor-images.twig:59
 msgid "Max. width"
-msgstr ""
+msgstr "Lebar maksimum"
 
 #: modules/johncms/admin/templates/editor-images.twig:66
 msgid "Max. height"
-msgstr ""
+msgstr "Tinggi maksimum"
 
 #: modules/johncms/admin/templates/editor-images.twig:72
 msgid "A larger picture is scaled down to fit these bounds, keeping its proportions. A smaller one is left alone. Zero leaves the side unconstrained."
-msgstr ""
+msgstr "Gambar yang lebih besar diperkecil agar sesuai dengan batas ini dan tetap proporsional. Gambar yang lebih kecil tidak diubah. Nilai nol berarti tanpa batas untuk sisi tersebut."
 
 #: modules/johncms/admin/templates/editor-images.twig:80
 msgid "Storage format"
-msgstr ""
+msgstr "Format penyimpanan"
 
 #: modules/johncms/admin/templates/editor-images.twig:94
 msgid "Quality"
-msgstr ""
+msgstr "Kualitas"
 
 #: modules/johncms/admin/templates/editor-images.twig:99
 msgid "Applied when a picture is scaled down or re-encoded."
-msgstr ""
+msgstr "Berlaku saat gambar diperkecil atau dikodekan ulang."
 
 #: modules/johncms/admin/templates/external-providers.twig:19
 msgid "Members can sign in with an account of a service turned on here. Register an application in the panel of the service, give it the callback address and fill in the keys it gives."
-msgstr ""
+msgstr "Anggota dapat masuk dengan akun layanan yang diaktifkan di sini. Daftarkan aplikasi di panel layanan, berikan alamat callback, lalu isi kunci dari layanan tersebut."
 
 #: modules/johncms/admin/templates/external-providers.twig:38
 msgid "Turned on"
-msgstr ""
+msgstr "Aktif"
 
 #: modules/johncms/admin/templates/external-providers.twig:46
 msgid "The service is turned on, but its button is not shown on the site until both keys are filled in."
-msgstr ""
+msgstr "Layanan sudah aktif. Tombolnya baru tampil di situs setelah kedua kunci diisi."
 
 #: modules/johncms/admin/templates/external-providers.twig:52
 msgid "Members who sign in through it: %d. Without another way in: %d — turning the service off locks them out."
-msgstr ""
+msgstr "Anggota yang masuk melalui layanan ini: %d. Anggota tanpa cara masuk lain: %d. Jika layanan dinonaktifkan, mereka tidak dapat masuk."
 
 #: modules/johncms/admin/templates/external-providers.twig:57
 msgid "Members who sign in through it: %d."
-msgstr ""
+msgstr "Anggota yang masuk melalui layanan ini: %d."
 
 #: modules/johncms/admin/templates/external-providers.twig:63
 msgid "Client ID"
-msgstr ""
+msgstr "ID klien"
 
 #: modules/johncms/admin/templates/external-providers.twig:67
 msgid "Client secret"
-msgstr ""
+msgstr "Rahasia klien"
 
 #: modules/johncms/admin/templates/external-providers.twig:74
 msgid "Callback URL"
-msgstr ""
+msgstr "URL callback"
 
 #: modules/johncms/admin/templates/external-providers.twig:77
 msgid "Copy"
-msgstr ""
+msgstr "Salin"
 
 #: modules/johncms/admin/templates/external-providers.twig:81
 msgid "Give this address to the service when registering the application."
-msgstr ""
+msgstr "Berikan alamat ini kepada layanan saat mendaftarkan aplikasi."
 
 #: modules/johncms/admin/templates/index.twig:16
 msgid "Quick actions"
-msgstr ""
+msgstr "Tindakan cepat"
 
 #: modules/johncms/admin/templates/index.twig:33
 msgid "Needs attention"
-msgstr ""
+msgstr "Perlu perhatian"
 
 #: modules/johncms/admin/templates/index.twig:55
 msgid "Nothing needs attention: the queues are empty and the server is fine."
-msgstr ""
+msgstr "Antrean kosong dan server berfungsi normal."
 
 #: modules/johncms/admin/templates/index.twig:73
 msgid "Latest comments"
@@ -2491,11 +2491,11 @@ msgstr "Komentar terbaru"
 
 #: modules/johncms/admin/templates/index.twig:75
 msgid "All comments"
-msgstr ""
+msgstr "Semua komentar"
 
 #: modules/johncms/admin/templates/ip-search.twig:32
 msgid "Address, range or mask"
-msgstr ""
+msgstr "Alamat, rentang, atau mask"
 
 #: modules/johncms/admin/templates/ip-search.twig:37
 msgid "or"
@@ -2503,33 +2503,33 @@ msgstr "atau"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:18
 msgid "Not an address yet"
-msgstr ""
+msgstr "Alamat belum lengkap"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:24
 msgid "Who came from an address"
-msgstr ""
+msgstr "Pengguna dari suatu alamat"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:25
 msgid "Type an address, a range of them or a mask with * in place of a number."
-msgstr ""
+msgstr "Masukkan alamat, rentang alamat, atau mask dengan * sebagai pengganti angka."
 
 #: modules/johncms/admin/templates/ip-search/results.twig:30
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:4
 #: modules/johncms/admin/templates/users/results.twig:17
 msgid "Nobody found"
-msgstr ""
+msgstr "Tidak ada pengguna yang ditemukan"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:31
 msgid "Look in the history of the addresses: the accounts may have moved on."
-msgstr ""
+msgstr "Periksa riwayat alamat. Akun mungkin sudah menggunakan alamat lain."
 
 #: modules/johncms/admin/templates/ip-search/results.twig:41
 msgid "Browser"
-msgstr ""
+msgstr "Peramban"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 msgid "Came from it"
-msgstr ""
+msgstr "Berasal dari alamat ini"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 #: modules/johncms/admin/templates/user/view.twig:43
@@ -2539,7 +2539,7 @@ msgstr "Kunjungan terakhir"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:65
 msgid "via"
-msgstr ""
+msgstr "melalui"
 
 #: modules/johncms/admin/templates/ip-whois.twig:15
 msgid "IP Address"
@@ -2547,59 +2547,59 @@ msgstr "Alamat IP"
 
 #: modules/johncms/admin/templates/ip-whois.twig:20
 msgid "Look up"
-msgstr ""
+msgstr "Telusuri"
 
 #: modules/johncms/admin/templates/ip-whois.twig:23
 msgid "IPv4 or IPv6. The answer comes from the regional internet registry the address belongs to."
-msgstr ""
+msgstr "IPv4 atau IPv6. Hasil berasal dari registri internet regional yang menangani alamat tersebut."
 
 #: modules/johncms/admin/templates/ip-whois.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:64
 msgid "This is not an IP address."
-msgstr ""
+msgstr "Ini bukan alamat IP."
 
 #: modules/johncms/admin/templates/ip-whois.twig:29
 #: modules/johncms/online/templates/public/components/ip-details.twig:66
 msgid "This is a local or reserved address: it belongs to no network of the registries."
-msgstr ""
+msgstr "Ini alamat lokal atau cadangan yang tidak termasuk jaringan yang tercatat di registri."
 
 #: modules/johncms/admin/templates/ip-whois.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:68
 msgid "The registries know nothing about this address."
-msgstr ""
+msgstr "Tidak ada informasi tentang alamat ini di registri."
 
 #: modules/johncms/admin/templates/ip-whois.twig:33
 msgid "The registry did not answer. Try again later; if it never answers, the hosting may be blocking requests to other sites."
-msgstr ""
+msgstr "Registri tidak merespons. Coba lagi nanti. Jika tetap gagal, penyedia hosting mungkin memblokir permintaan ke situs lain."
 
 #: modules/johncms/admin/templates/ip-whois.twig:45
 msgid "Members with this address"
-msgstr ""
+msgstr "Anggota dengan alamat ini"
 
 #: modules/johncms/admin/templates/ip-whois.twig:51
 #: modules/johncms/online/templates/public/components/ip-details.twig:35
 msgid "Network"
-msgstr ""
+msgstr "Jaringan"
 
 #: modules/johncms/admin/templates/ip-whois.twig:52
 #: modules/johncms/online/templates/public/components/ip-details.twig:36
 msgid "Range"
-msgstr ""
+msgstr "Rentang"
 
 #: modules/johncms/admin/templates/ip-whois.twig:53
 #: modules/johncms/online/templates/public/components/ip-details.twig:37
 msgid "Holder"
-msgstr ""
+msgstr "Pemegang"
 
 #: modules/johncms/admin/templates/ip-whois.twig:54
 #: modules/johncms/online/templates/public/components/ip-details.twig:38
 msgid "Country"
-msgstr ""
+msgstr "Negara"
 
 #: modules/johncms/admin/templates/ip-whois.twig:55
 #: modules/johncms/online/templates/public/components/ip-details.twig:39
 msgid "Abuse contact"
-msgstr ""
+msgstr "Kontak penyalahgunaan"
 
 #: modules/johncms/admin/templates/ip-whois.twig:56
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:8
@@ -2612,21 +2612,21 @@ msgstr "Terdaftar"
 #: modules/johncms/admin/templates/ip-whois.twig:57
 #: modules/johncms/online/templates/public/components/ip-details.twig:41
 msgid "Updated"
-msgstr ""
+msgstr "Diperbarui"
 
 #: modules/johncms/admin/templates/ip-whois.twig:61
 #: modules/johncms/online/templates/public/components/ip-details.twig:54
 msgid "Source"
-msgstr ""
+msgstr "Sumber"
 
 #: modules/johncms/admin/templates/ip-whois.twig:63
 #: modules/johncms/online/templates/public/components/ip-details.twig:58
 msgid "Full answer of the registry"
-msgstr ""
+msgstr "Tanggapan lengkap dari registri"
 
 #: modules/johncms/admin/templates/karma.twig:21
 msgid "The karma is what the users think of each other: a vote gives an account plus or minus points and may say why."
-msgstr ""
+msgstr "Karma menunjukkan penilaian antar pengguna. Suara dapat menambah atau mengurangi poin akun dan dapat disertai alasan."
 
 #: modules/johncms/admin/templates/karma.twig:31
 msgid "General Settings"
@@ -2638,31 +2638,31 @@ msgstr "Beralih modul ON"
 
 #: modules/johncms/admin/templates/karma.twig:38
 msgid "Switched off, the karma is neither shown in the profiles nor voted for."
-msgstr ""
+msgstr "Jika dinonaktifkan, karma tidak ditampilkan di profil dan tidak dapat dinilai."
 
 #: modules/johncms/admin/templates/karma.twig:44
 msgid "Let the staff be voted for"
-msgstr ""
+msgstr "Izinkan penilaian karma anggota tim"
 
 #: modules/johncms/admin/templates/karma.twig:45
 msgid "Switched off, nobody may vote for an account holding a role."
-msgstr ""
+msgstr "Jika opsi ini dinonaktifkan, pengguna tidak dapat memberi suara pada akun yang memiliki peran."
 
 #: modules/johncms/admin/templates/karma.twig:54
 msgid "Voting"
-msgstr ""
+msgstr "Pemberian suara"
 
 #: modules/johncms/admin/templates/karma.twig:58
 msgid "Points per day"
-msgstr ""
+msgstr "Poin per hari"
 
 #: modules/johncms/admin/templates/karma.twig:61
 msgid "points"
-msgstr ""
+msgstr "poin"
 
 #: modules/johncms/admin/templates/karma.twig:63
 msgid "How many points a user may give out in a day, one vote or several. A ban takes twice as many from the karma of the banned."
-msgstr ""
+msgstr "Jumlah poin yang dapat diberikan pengguna dalam sehari, melalui satu atau beberapa suara. Pemblokiran mengurangi karma akun yang diblokir sebesar dua kali jumlah tersebut."
 
 #: modules/johncms/admin/templates/karma.twig:66
 msgid "Forum posts"
@@ -2670,63 +2670,63 @@ msgstr "Posting di forum"
 
 #: modules/johncms/admin/templates/karma.twig:69
 msgid "posts"
-msgstr ""
+msgstr "kiriman"
 
 #: modules/johncms/admin/templates/karma.twig:71
 msgid "How many posts a user needs on the forum to vote. A week on the site is needed besides."
-msgstr ""
+msgstr "Jumlah kiriman forum yang diperlukan untuk memberi suara. Pengguna juga harus sudah terdaftar di situs setidaknya satu minggu."
 
 #: modules/johncms/admin/templates/karma.twig:83
 msgid "Every vote is deleted and the karma of every account goes back to zero."
-msgstr ""
+msgstr "Semua suara akan dihapus dan karma setiap akun kembali ke nol."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:16
 msgid "%d vote is deleted, and the karma of every account goes back to zero."
 msgid_plural "%d votes are deleted, and the karma of every account goes back to zero."
-msgstr[0] ""
+msgstr[0] "%d suara akan dihapus dan karma setiap akun kembali ke nol."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:17
 msgid "This cannot be undone."
-msgstr ""
+msgstr "Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/admin/templates/languages.twig:22
 msgid "Languages of the site"
-msgstr ""
+msgstr "Bahasa situs"
 
 #: modules/johncms/admin/templates/languages.twig:28
 msgid "Language"
-msgstr ""
+msgstr "Bahasa"
 
 #: modules/johncms/admin/templates/languages.twig:29
 #: modules/johncms/admin/templates/languages.twig:46
 msgid "Default"
-msgstr ""
+msgstr "Bawaan"
 
 #: modules/johncms/admin/templates/languages.twig:30
 #: modules/johncms/admin/templates/languages.twig:50
 msgid "On the site"
-msgstr ""
+msgstr "Di situs"
 
 #: modules/johncms/admin/templates/languages.twig:68
 msgid "How it works"
-msgstr ""
+msgstr "Cara kerja"
 
 #: modules/johncms/admin/templates/languages.twig:71
 msgid "The default language is the one a guest sees first. It is always on the site."
-msgstr ""
+msgstr "Bahasa bawaan adalah bahasa pertama yang dilihat pengunjung. Bahasa ini selalu tersedia di situs."
 
 #: modules/johncms/admin/templates/languages.twig:72
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
-msgstr ""
+msgstr "Bahasa yang dinonaktifkan tidak tersedia di pemilih bahasa, profil, dan formulir panel. Berkasnya tetap tersimpan sehingga bahasa dapat diaktifkan kembali kapan saja."
 
 #: modules/johncms/admin/templates/languages.twig:73
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
-msgstr ""
+msgstr "Jika bahasa pilihan anggota dinonaktifkan, situs ditampilkan dalam bahasa bawaan."
 
 #: modules/johncms/admin/templates/login-captcha.twig:12
 #: modules/johncms/admin/templates/login.twig:12
 msgid "Authorization"
-msgstr ""
+msgstr "Autentikasi"
 
 #: modules/johncms/admin/templates/login-captcha.twig:20
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:64
@@ -2735,103 +2735,103 @@ msgstr "Lanjutkan"
 
 #: modules/johncms/admin/templates/login.twig:19
 msgid "Username"
-msgstr ""
+msgstr "Nama pengguna"
 
 #: modules/johncms/admin/templates/mail-settings.twig:32
 msgid "Through a mail server: your hosting, Yandex, Gmail or another service. The most reliable way."
-msgstr ""
+msgstr "Melalui server email, misalnya dari hosting Anda, Yandex, Gmail, atau layanan lain. Ini cara yang paling andal."
 
 #: modules/johncms/admin/templates/mail-settings.twig:33
 msgid "Through the sendmail program of the server the site runs on."
-msgstr ""
+msgstr "Melalui program sendmail pada server yang menjalankan situs."
 
 #: modules/johncms/admin/templates/mail-settings.twig:34
 msgid "Through the mail() function of PHP, as php.ini sets it up."
-msgstr ""
+msgstr "Melalui fungsi mail() PHP sesuai pengaturan php.ini."
 
 #: modules/johncms/admin/templates/mail-settings.twig:35
 msgid "Letters are not sent at all. For a copy of the site where mail must not go out."
-msgstr ""
+msgstr "Email tidak dikirim. Gunakan untuk salinan situs yang tidak boleh mengirim email."
 
 #: modules/johncms/admin/templates/mail-settings.twig:37
 msgid "Do not send"
-msgstr ""
+msgstr "Jangan kirim"
 
 #: modules/johncms/admin/templates/mail-settings.twig:45
 msgid "Sending method"
-msgstr ""
+msgstr "Metode pengiriman"
 
 #: modules/johncms/admin/templates/mail-settings.twig:60
 msgid "SMTP"
-msgstr ""
+msgstr "SMTP"
 
 #: modules/johncms/admin/templates/mail-settings.twig:64
 msgid "Server"
-msgstr ""
+msgstr "Server"
 
 #: modules/johncms/admin/templates/mail-settings.twig:68
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: modules/johncms/admin/templates/mail-settings.twig:72
 msgid "User name"
-msgstr ""
+msgstr "Nama pengguna"
 
 #: modules/johncms/admin/templates/mail-settings.twig:80
 msgid "Encryption"
-msgstr ""
+msgstr "Enkripsi"
 
 #: modules/johncms/admin/templates/mail-settings.twig:83
 msgid "None"
-msgstr ""
+msgstr "Tanpa enkripsi"
 
 #: modules/johncms/admin/templates/mail-settings.twig:88
 msgid "ssl - encryption from the first byte, usually port 465. tls - STARTTLS, usually port 587."
-msgstr ""
+msgstr "ssl - enkripsi sejak byte pertama, biasanya menggunakan port 465. tls - STARTTLS, biasanya menggunakan port 587."
 
 #: modules/johncms/admin/templates/mail-settings.twig:95
 msgid "Sendmail"
-msgstr ""
+msgstr "Sendmail"
 
 #: modules/johncms/admin/templates/mail-settings.twig:97
 msgid "Command"
-msgstr ""
+msgstr "Perintah"
 
 #: modules/johncms/admin/templates/mail-settings.twig:99
 msgid "Leave empty to use the setting of php.ini."
-msgstr ""
+msgstr "Kosongkan untuk menggunakan pengaturan php.ini."
 
 #: modules/johncms/admin/templates/mail-settings.twig:104
 msgid "Connection string"
-msgstr ""
+msgstr "String koneksi"
 
 #: modules/johncms/admin/templates/mail-settings.twig:106
 msgid "DSN"
-msgstr ""
+msgstr "DSN"
 
 #: modules/johncms/admin/templates/mail-settings.twig:108
 msgid "When it is filled in, the method of sending above is ignored. This is the only way to use a provider with its own API (Mailgun, Postmark, SES and others)."
-msgstr ""
+msgstr "Jika diisi, metode pengiriman di atas diabaikan. Ini satu-satunya cara menggunakan penyedia dengan API sendiri, seperti Mailgun, Postmark, atau SES."
 
 #: modules/johncms/admin/templates/mail-settings.twig:113
 msgid "Development"
-msgstr ""
+msgstr "Pengembangan"
 
 #: modules/johncms/admin/templates/mail-settings.twig:115
 msgid "Send all mail to this address"
-msgstr ""
+msgstr "Kirim semua email ke alamat ini"
 
 #: modules/johncms/admin/templates/mail-settings.twig:117
 msgid "Every message goes to this address instead of its real recipients. For a test copy of the site; leave empty on a live one. Several addresses are separated by commas."
-msgstr ""
+msgstr "Semua pesan dikirim ke alamat ini sebagai ganti alamat penerima sebenarnya. Gunakan untuk salinan uji situs dan kosongkan pada situs produksi. Pisahkan beberapa alamat dengan koma."
 
 #: modules/johncms/admin/templates/mail-settings.twig:128
 msgid "Send a test message to"
-msgstr ""
+msgstr "Kirim pesan uji ke"
 
 #: modules/johncms/admin/templates/mail-settings.twig:130
 msgid "The message is sent immediately, bypassing the queue, so that the answer of the mail server is shown right here. Save the settings first."
-msgstr ""
+msgstr "Pesan langsung dikirim tanpa antrean sehingga tanggapan server email muncul di sini. Simpan pengaturan terlebih dahulu."
 
 #: modules/johncms/admin/templates/mail-settings.twig:133
 msgid "Send"
@@ -2839,180 +2839,180 @@ msgstr "Kirim"
 
 #: modules/johncms/admin/templates/maintenance.twig:19
 msgid "There are no available tasks"
-msgstr ""
+msgstr "Tidak ada tugas yang tersedia"
 
 #: modules/johncms/admin/templates/maintenance.twig:35
 #: modules/johncms/admin/templates/maintenance.twig:77
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
-msgstr ""
+msgstr "Penjadwal memulai tugas latar belakang dalam satu menit. Cron untuk \"schedule:run\" harus sudah dikonfigurasi. Muat ulang halaman untuk memperbarui status."
 
 #: modules/johncms/admin/templates/maintenance.twig:37
 msgid "Background"
-msgstr ""
+msgstr "Latar belakang"
 
 #: modules/johncms/admin/templates/maintenance.twig:59
 msgid "Queue the task"
-msgstr ""
+msgstr "Antrekan tugas"
 
 #: modules/johncms/admin/templates/maintenance.twig:59
 msgid "Run"
-msgstr ""
+msgstr "Jalankan"
 
 #: modules/johncms/admin/templates/maintenance.twig:65
 msgid "Last output"
-msgstr ""
+msgstr "Keluaran terakhir"
 
 #: modules/johncms/admin/templates/mention-settings.twig:23
 msgid "A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members."
-msgstr ""
+msgstr "Saat anggota menulis @login dalam kiriman atau komentar, pengguna yang disebut menerima pemberitahuan. Batas ini mencegah penyalahgunaan sebutan untuk spam."
 
 #: modules/johncms/admin/templates/mention-settings.twig:48
 msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
-msgstr ""
+msgstr "Nilai 0 menonaktifkan batas. Batas per jam dan batas usia akun tidak berlaku bagi anggota tim."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:26
 msgid "The module will be taken off the site. Its files stay where they are, and its tables are kept unless you ask for them to be removed."
-msgstr ""
+msgstr "Modul akan dilepas dari situs. Berkasnya tetap di tempat dan tabelnya dipertahankan kecuali Anda memilih untuk menghapusnya."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:28
 msgid "The module stops working: no pages, no menu items. Its tables and data are untouched."
-msgstr ""
+msgstr "Modul berhenti berfungsi. Halaman dan item menunya dinonaktifkan. Tabel dan data tetap tersimpan."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:30
 msgid "The pages and the menu items of the module come back."
-msgstr ""
+msgstr "Halaman dan item menu modul akan tampil kembali."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:32
 msgid "The migrations of the module will be applied and its installer run."
-msgstr ""
+msgstr "Migrasi modul akan diterapkan dan penginstalnya akan dijalankan."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:34
 msgid "The new migrations of the module will be applied."
-msgstr ""
+msgstr "Migrasi baru modul akan diterapkan."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:41
 msgid "Also install the demo data"
-msgstr ""
+msgstr "Pasang juga data demo"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:48
 msgid "Also delete its tables, data and permissions. This cannot be undone."
-msgstr ""
+msgstr "Hapus juga tabel, data, dan izinnya. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:55
 msgid "Run in the background"
-msgstr ""
+msgstr "Jalankan di latar belakang"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:56
 msgid "For a module with heavy migrations: the scheduler starts it within a minute."
-msgstr ""
+msgstr "Untuk modul dengan migrasi berat, penjadwal akan memulainya dalam satu menit."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/modules-upload.twig:43
 #: modules/johncms/admin/templates/modules.twig:108
 msgid "Install"
-msgstr ""
+msgstr "Pasang"
 
 #: modules/johncms/admin/templates/modules-upload.twig:21
 #: modules/johncms/admin/templates/modules-upload.twig:24
 msgid "Zip archive with the module"
-msgstr ""
+msgstr "Arsip ZIP yang berisi modul"
 
 #: modules/johncms/admin/templates/modules-upload.twig:26
 msgid "The archive holds one directory with a module.php inside it. A module that is already installed is updated."
-msgstr ""
+msgstr "Arsip memuat satu direktori yang berisi module.php. Jika modul sudah terpasang, modul akan diperbarui."
 
 #: modules/johncms/admin/templates/modules-upload.twig:28
 msgid "The largest archive the server accepts: %s."
-msgstr ""
+msgstr "Ukuran arsip maksimum yang diterima server: %s."
 
 #: modules/johncms/admin/templates/modules-upload.twig:38
 msgid "A module is code that runs on your site with the rights of your site. Install only what you trust."
-msgstr ""
+msgstr "Modul adalah kode yang berjalan dengan izin situs Anda. Pasang hanya modul yang Anda percayai."
 
 #: modules/johncms/admin/templates/modules.twig:31
 msgid "What was done"
-msgstr ""
+msgstr "Tindakan yang telah dilakukan"
 
 #: modules/johncms/admin/templates/modules.twig:49
 msgid "New modules were found in the modules directory. They are not running until they are installed."
-msgstr ""
+msgstr "Modul baru ditemukan dalam direktori modul. Modul baru berjalan setelah dipasang."
 
 #: modules/johncms/admin/templates/modules.twig:50
 msgid "Show new modules"
-msgstr ""
+msgstr "Tampilkan modul baru"
 
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
-msgstr ""
+msgstr "Belum ada modul yang terpasang."
 
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
-msgstr ""
+msgstr "Modul"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"
-msgstr ""
+msgstr "Versi"
 
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "A system module cannot be switched off or removed."
-msgstr ""
+msgstr "Modul sistem tidak dapat dinonaktifkan atau dihapus."
 
 #: modules/johncms/admin/templates/reaction-row.twig:12
 msgid "Quick"
-msgstr ""
+msgstr "Cepat"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:29
 msgid "Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it."
-msgstr ""
+msgstr "Anggota dapat bereaksi terhadap kiriman dengan emotikon, seperti di aplikasi pesan. Setiap anggota dapat memberi satu reaksi. Memilih reaksi lain akan menggantinya."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:44
 msgid "Reactions are on"
-msgstr ""
+msgstr "Reaksi diaktifkan"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:46
 msgid "Switched off, they are not shown and cannot be put; those already put are kept."
-msgstr ""
+msgstr "Saat fitur dinonaktifkan, reaksi yang ada tetap tersimpan. Reaksi tidak ditampilkan dan reaksi baru tidak dapat ditambahkan."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:49
 msgid "Different reactions on a post"
-msgstr ""
+msgstr "Jenis reaksi per kiriman"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:51
 msgid "Once a post holds as many, members can only join one of them."
-msgstr ""
+msgstr "Setelah batas jenis reaksi tercapai, anggota hanya dapat memilih salah satu reaksi yang sudah ada."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:54
 msgid "Shown before \"+N\""
-msgstr ""
+msgstr "Ditampilkan sebelum \"+N\""
 
 #: modules/johncms/admin/templates/reaction-settings.twig:56
 msgid "The rarer reactions of a post fold into a button that shows them."
-msgstr ""
+msgstr "Reaksi yang lebih jarang muncul dapat dilihat melalui tombol."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:64
 #: modules/johncms/admin/templates/reaction-settings.twig:71
 msgid "The set of reactions"
-msgstr ""
+msgstr "Pilihan reaksi"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:68
 msgid "The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it."
-msgstr ""
+msgstr "Reaksi ditawarkan dalam urutan ini. Yang pertama adalah reaksi cepat, yang diberikan dengan mengetuk kiriman dua kali."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:69
 msgid "At most %d."
-msgstr ""
+msgstr "Maksimal %d."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:76
 msgid "No reactions are chosen: members cannot react."
-msgstr ""
+msgstr "Belum ada reaksi yang dipilih sehingga anggota tidak dapat memberi reaksi."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:80
 msgid "Add a smiley"
-msgstr ""
+msgstr "Tambah emotikon"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:81
 msgid "Search by code"
-msgstr ""
+msgstr "Cari berdasarkan kode"
 
 #: modules/johncms/admin/templates/role-form.twig:27
 msgid "Back"
@@ -3020,37 +3020,37 @@ msgstr "Kembali"
 
 #: modules/johncms/admin/templates/role-form.twig:36
 msgid "Main"
-msgstr ""
+msgstr "Utama"
 
 #: modules/johncms/admin/templates/role-form.twig:40
 #: modules/johncms/admin/templates/role-form.twig:63
 msgid "Role name"
-msgstr ""
+msgstr "Nama peran"
 
 #: modules/johncms/admin/templates/role-form.twig:41
 #: modules/johncms/admin/templates/role-form.twig:52
 msgid "Identifier"
-msgstr ""
+msgstr "Pengenal"
 
 #: modules/johncms/admin/templates/role-form.twig:42
 #: modules/johncms/admin/templates/role-form.twig:68
 #: modules/johncms/admin/templates/roles.twig:30
 #: modules/johncms/admin/templates/user-roles.twig:36
 msgid "Level"
-msgstr ""
+msgstr "Tingkat"
 
 #: modules/johncms/admin/templates/role-form.twig:46
 msgid "This is a built-in role: its name and its level are fixed, because the code refers to them. What it may do is yours to change."
-msgstr ""
+msgstr "Ini peran bawaan. Nama dan tingkatnya tetap karena dirujuk oleh kode. Anda dapat mengubah izinnya."
 
 #: modules/johncms/admin/templates/role-form.twig:56
 #: modules/johncms/admin/templates/role-form.twig:59
 msgid "Used in code and cannot be changed later, for example: news-editor"
-msgstr ""
+msgstr "Digunakan dalam kode dan tidak dapat diubah setelah dibuat, misalnya: news-editor"
 
 #: modules/johncms/admin/templates/role-form.twig:71
 msgid "Who outranks whom. A role cannot be placed above your own."
-msgstr ""
+msgstr "Menentukan tingkat kewenangan. Peran tidak dapat ditempatkan di atas tingkat peran Anda sendiri."
 
 #: modules/johncms/admin/templates/role-form.twig:82
 #: modules/johncms/admin/templates/roles.twig:31
@@ -3059,38 +3059,38 @@ msgstr "Perizinan"
 
 #: modules/johncms/admin/templates/role-form.twig:90
 msgid "A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel."
-msgstr ""
+msgstr "Peran pada tingkat ini memiliki semua izin, terlepas dari pilihan yang dicentang. Daftar izin tidak ditampilkan untuk peran ini agar situs tidak kehilangan akses ke panel adminnya."
 
 #: modules/johncms/admin/templates/role-form.twig:125
 msgid "The role also carries permissions no installed module declares. They are kept as they are:"
-msgstr ""
+msgstr "Peran ini juga memiliki izin yang tidak dideklarasikan oleh modul terpasang. Izin tersebut tetap disimpan:"
 
 #: modules/johncms/admin/templates/roles.twig:21
 msgid "A role carries the permissions the code checks. The \"Guest\" role decides what the site shows without signing in, and \"User\" applies to everybody who is signed in."
-msgstr ""
+msgstr "Peran memuat izin yang diperiksa oleh kode. Peran \"Guest\" menentukan apa yang ditampilkan kepada pengunjung yang belum masuk. Peran \"User\" berlaku bagi semua pengguna yang sudah masuk."
 
 #: modules/johncms/admin/templates/roles.twig:32
 msgid "Accounts"
-msgstr ""
+msgstr "Akun"
 
 #: modules/johncms/admin/templates/roles.twig:47
 msgid "Full access"
-msgstr ""
+msgstr "Akses penuh"
 
 #: modules/johncms/admin/templates/roles.twig:50
 msgid "Built-in"
-msgstr ""
+msgstr "Bawaan"
 
 #: modules/johncms/admin/templates/roles.twig:58
 msgid "all"
-msgstr ""
+msgstr "semua"
 
 #: modules/johncms/admin/templates/roles.twig:79
 #: modules/johncms/admin/templates/roles.twig:81
 #: modules/johncms/admin/templates/user-roles.twig:65
 #: modules/johncms/admin/templates/user-roles.twig:67
 msgid "This role stands above your own"
-msgstr ""
+msgstr "Tingkat peran ini lebih tinggi dari peran Anda"
 
 #: modules/johncms/admin/templates/settings.twig:45
 #: modules/johncms/admin/templates/user/edit.twig:78
@@ -3100,15 +3100,15 @@ msgstr "Situs"
 
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
-msgstr ""
+msgstr "Alamat situs"
 
 #: modules/johncms/admin/templates/settings.twig:51
 msgid "Without the slash at the end."
-msgstr ""
+msgstr "Tanpa garis miring di akhir."
 
 #: modules/johncms/admin/templates/settings.twig:54
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 #: modules/johncms/admin/templates/settings.twig:62
 msgid "Site Email"
@@ -3116,7 +3116,7 @@ msgstr "E-mail situs"
 
 #: modules/johncms/admin/templates/settings.twig:64
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
-msgstr ""
+msgstr "Email situs dikirim dari alamat ini. Pesan dari formulir umpan balik juga diterima di sini, kecuali pengaturan kontak menentukan alamat lain."
 
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
@@ -3124,27 +3124,27 @@ msgstr "Copyright situs"
 
 #: modules/johncms/admin/templates/settings.twig:71
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 #: modules/johncms/admin/templates/settings.twig:82
 msgid "Shown in the header instead of the first letter of the site name. A square picture: PNG, JPEG, WebP or GIF, up to %d MB."
-msgstr ""
+msgstr "Ditampilkan di bagian atas situs sebagai pengganti huruf pertama nama situs. Gunakan gambar persegi berformat PNG, JPEG, WebP, atau GIF dengan ukuran maksimal %d MB."
 
 #: modules/johncms/admin/templates/settings.twig:84
 msgid "Remove the logo"
-msgstr ""
+msgstr "Hapus logo"
 
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
-msgstr ""
+msgstr "Teks sambutan di beranda"
 
 #: modules/johncms/admin/templates/settings.twig:92
 msgid "Optional plain text below the site name on the homepage. Independent of the search engine description."
-msgstr ""
+msgstr "Teks biasa opsional di bawah nama situs pada beranda. Pengaturan ini terpisah dari deskripsi mesin pencari."
 
 #: modules/johncms/admin/templates/settings.twig:99
 msgid "Search engines"
-msgstr ""
+msgstr "Mesin pencari"
 
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
@@ -3157,69 +3157,69 @@ msgstr "Deskripsi"
 
 #: modules/johncms/admin/templates/settings.twig:114
 msgid "The title, keywords and description of the homepage."
-msgstr ""
+msgstr "Judul, kata kunci, dan deskripsi beranda."
 
 #: modules/johncms/admin/templates/settings.twig:120
 msgid "Legal documents"
-msgstr ""
+msgstr "Dokumen hukum"
 
 #: modules/johncms/admin/templates/settings.twig:124
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Kebijakan Privasi"
 
 #: modules/johncms/admin/templates/settings.twig:125
 msgid "Terms of Use"
-msgstr ""
+msgstr "Ketentuan Penggunaan"
 
 #: modules/johncms/admin/templates/settings.twig:126
 msgid "Personal Data Processing Policy"
-msgstr ""
+msgstr "Kebijakan Pemrosesan Data Pribadi"
 
 #: modules/johncms/admin/templates/settings.twig:127
 msgid "Cookie Policy"
-msgstr ""
+msgstr "Kebijakan Kuki"
 
 #: modules/johncms/admin/templates/settings.twig:134
 msgid "If the link is filled in, it will be displayed in the site footer."
-msgstr ""
+msgstr "Jika tautan diisi, tautan akan ditampilkan di bagian bawah situs."
 
 #: modules/johncms/admin/templates/settings.twig:144
 msgid "E-mail is required for registration"
-msgstr ""
+msgstr "Alamat email wajib untuk pendaftaran"
 
 #: modules/johncms/admin/templates/settings.twig:145
 msgid "Request a confirmation email to activate the user's account."
-msgstr ""
+msgstr "Kirim email konfirmasi untuk mengaktifkan akun pengguna."
 
 #: modules/johncms/admin/templates/settings.twig:146
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:2
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:4
 msgid "New accounts wait for confirmation"
-msgstr ""
+msgstr "Akun baru menunggu persetujuan"
 
 #: modules/johncms/admin/templates/settings.twig:146
 msgid "An administrator lets every new account in by hand."
-msgstr ""
+msgstr "Admin menyetujui setiap akun baru secara manual."
 
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
-msgstr ""
+msgstr "Komentar di perpustakaan"
 
 #: modules/johncms/admin/templates/settings.twig:154
 msgid "Comments in the albums"
-msgstr ""
+msgstr "Komentar di album"
 
 #: modules/johncms/admin/templates/settings.twig:155
 msgid "Who may open a module and write in it is set by the permissions of the roles."
-msgstr ""
+msgstr "Izin peran menentukan siapa yang dapat membuka modul dan menulis di dalamnya."
 
 #: modules/johncms/admin/templates/settings.twig:162
 msgid "Time of the site"
-msgstr ""
+msgstr "Waktu situs"
 
 #: modules/johncms/admin/templates/settings.twig:168
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
-msgstr ""
+msgstr "Pilih waktu yang seharusnya ditampilkan situs sekarang. Anggota dapat mengatur selisih waktu sendiri di profil."
 
 #: modules/johncms/admin/templates/settings.twig:173
 msgid "Files"
@@ -3231,184 +3231,184 @@ msgstr "Max. Ukuran file"
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
-msgstr ""
+msgstr "Berlaku untuk unggahan anggota: berkas di Unduhan, foto di album, dan lampiran di forum."
 
 #: modules/johncms/admin/templates/settings.twig:184
 msgid "The server accepts files up to %s: a larger limit here does not help."
-msgstr ""
+msgstr "Server menerima berkas hingga %s. Nilai yang lebih tinggi di sini tidak mengubah batas server."
 
 #: modules/johncms/admin/templates/smilies.twig:17
 msgid "Catalogue on the site"
-msgstr ""
+msgstr "Katalog di situs"
 
 #: modules/johncms/admin/templates/smilies.twig:21
 msgid "The list is built again when this page is opened; build it now if a picture does not show up."
-msgstr ""
+msgstr "Daftar dibuat ulang saat halaman ini dibuka. Buat ulang sekarang jika ada gambar yang tidak terlihat."
 
 #: modules/johncms/admin/templates/smilies.twig:23
 msgid "Build the list again"
-msgstr ""
+msgstr "Buat ulang daftar"
 
 #: modules/johncms/admin/templates/smilies.twig:62
 msgid "How to add a smiley"
-msgstr ""
+msgstr "Cara menambahkan emotikon"
 
 #: modules/johncms/admin/templates/smilies.twig:65
 msgid "Put a picture (GIF, PNG or JPG) in one of the folders of %s. Its file name becomes the code. The site picks the new picture up when this page is opened."
-msgstr ""
+msgstr "Simpan gambar (GIF, PNG, atau JPG) ke salah satu folder di %s. Nama berkas menjadi kode emotikon. Situs akan mengenali gambar baru saat halaman ini dibuka."
 
 #: modules/johncms/admin/templates/smilies.twig:67
 msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
-msgstr ""
+msgstr "kode paling sederhana tanpa titik dua penutup: smile.gif ditulis :smile."
 
 #: modules/johncms/admin/templates/smilies.twig:68
 msgid "only the staff may use them."
-msgstr ""
+msgstr "hanya anggota tim yang dapat menggunakannya."
 
 #: modules/johncms/admin/templates/smilies.twig:69
 msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
-msgstr ""
+msgstr "kategori katalog. Kode dapat ditulis dalam huruf Latin atau ejaan Kiril: kot.gif ditulis :kot: atau :кот:."
 
 #: modules/johncms/admin/templates/smilies.twig:77
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
-msgstr ""
+msgstr "Untuk tim"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
-msgstr ""
+msgstr "Sederhana"
 
 #: modules/johncms/admin/templates/smilies.twig:83
 msgid "Categories of the catalogue"
-msgstr ""
+msgstr "Kategori katalog"
 
 #: modules/johncms/admin/templates/smilies.twig:38
 msgid "The folder is empty."
-msgstr ""
+msgstr "Folder kosong."
 
 #: modules/johncms/admin/templates/smilies.twig:48
 msgid "Written as"
-msgstr ""
+msgstr "Ditulis sebagai"
 
 #: modules/johncms/admin/templates/style-guide.twig:15
 msgid "Colors"
-msgstr ""
+msgstr "Warna"
 
 #: modules/johncms/admin/templates/style-guide.twig:16
 msgid "Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one."
-msgstr ""
+msgstr "Setiap warna adalah properti kustom CSS. Skema terang dan gelap memakai properti yang sama dengan nilai berbeda, sehingga halaman yang menggunakannya otomatis mendukung kedua skema."
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr ""
+msgstr "Tipografi"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
-msgstr ""
+msgstr "Font sistem perangkat, serta font monospace untuk kode, pengenal, dan informasi meta."
 
 #: modules/johncms/admin/templates/style-guide.twig:27
 msgid "Icons"
-msgstr ""
+msgstr "Ikon"
 
 #: modules/johncms/admin/templates/style-guide.twig:28
 msgid "Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include."
-msgstr ""
+msgstr "Ikon Lucide dari sprite panel. Warna ikon mengikuti warna teks di sekitarnya. Klik ikon untuk menyalin kode include."
 
 #: modules/johncms/admin/templates/style-guide.twig:33
 msgid "Buttons"
-msgstr ""
+msgstr "Tombol"
 
 #: modules/johncms/admin/templates/style-guide.twig:34
 msgid "One primary action per screen, secondary buttons for the rest, a danger button for what cannot be undone."
-msgstr ""
+msgstr "Satu tindakan utama per layar, tombol sekunder untuk tindakan lain, dan tombol bahaya untuk tindakan yang tidak dapat dibatalkan."
 
 #: modules/johncms/admin/templates/style-guide.twig:39
 msgid "Badges"
-msgstr ""
+msgstr "Lencana"
 
 #: modules/johncms/admin/templates/style-guide.twig:40
 msgid "A solid badge counts something, a soft one tells a state."
-msgstr ""
+msgstr "Lencana berwarna penuh menampilkan jumlah. Lencana berwarna lembut menunjukkan status."
 
 #: modules/johncms/admin/templates/style-guide.twig:45
 msgid "Alerts"
-msgstr ""
+msgstr "Peringatan"
 
 #: modules/johncms/admin/templates/style-guide.twig:46
 msgid "A message about the page or the result of an action."
-msgstr ""
+msgstr "Pesan tentang halaman atau hasil suatu tindakan."
 
 #: modules/johncms/admin/templates/style-guide.twig:51
 msgid "Cards"
-msgstr ""
+msgstr "Kartu"
 
 #: modules/johncms/admin/templates/style-guide.twig:52
 msgid "A raised surface for a group of content. A table or a list put straight into a card runs to its edges."
-msgstr ""
+msgstr "Permukaan timbul untuk mengelompokkan konten. Tabel atau daftar yang langsung ditempatkan dalam kartu membentang hingga ke tepinya."
 
 #: modules/johncms/admin/templates/style-guide.twig:57
 msgid "Forms"
-msgstr ""
+msgstr "Formulir"
 
 #: modules/johncms/admin/templates/style-guide.twig:58
 msgid "A label above every field, the help and the errors below it."
-msgstr ""
+msgstr "Label di atas setiap kolom, dengan petunjuk dan pesan kesalahan di bawahnya."
 
 #: modules/johncms/admin/templates/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "Tabel"
 
 #: modules/johncms/admin/templates/style-guide.twig:64
 msgid "Records are listed in a table inside a card, with the pagination in its footer."
-msgstr ""
+msgstr "Entri ditampilkan dalam tabel di dalam kartu. Navigasi halaman berada di bagian bawah kartu."
 
 #: modules/johncms/admin/templates/style-guide.twig:69
 msgid "Navigation"
-msgstr ""
+msgstr "Navigasi"
 
 #: modules/johncms/admin/templates/style-guide.twig:70
 msgid "Tabs switch between the views of one page, pills filter a list."
-msgstr ""
+msgstr "Tab berpindah antar tampilan dalam satu halaman. Pil digunakan untuk memfilter daftar."
 
 #: modules/johncms/admin/templates/style-guide.twig:75
 msgid "Menus and dialogs"
-msgstr ""
+msgstr "Menu dan dialog"
 
 #: modules/johncms/admin/templates/style-guide.twig:76
 msgid "Both open above the page and are Bootstrap components, driven by its data attributes. A dialog with content from the server opens from a link with data-admin-modal and is a page of its own without the script."
-msgstr ""
+msgstr "Keduanya tampil di atas halaman dan merupakan komponen Bootstrap yang dikendalikan oleh atribut data. Dialog dengan konten dari server dibuka melalui tautan dengan data-admin-modal. Tanpa skrip, tautan membuka halaman tersendiri."
 
 #: modules/johncms/admin/templates/style-guide.twig:81
 msgid "Lists of records"
-msgstr ""
+msgstr "Daftar entri"
 
 #: modules/johncms/admin/templates/style-guide.twig:82
 msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
-msgstr ""
+msgstr "Komponen penyusun daftar di panel. Tempatkan bagian daftar di dalam data-live-list agar pencarian dan filter memperbarui daftar tanpa memuat ulang halaman. Lihat src/admin/js/live-list.ts."
 
 #: modules/johncms/admin/templates/style-guide.twig:87
 msgid "Lists and progress"
-msgstr ""
+msgstr "Daftar dan progres"
 
 #: modules/johncms/admin/templates/style-guide.twig:88
 msgid "A list of links or settings, and how far a long task has gone."
-msgstr ""
+msgstr "Daftar tautan atau pengaturan serta progres tugas yang berlangsung lama."
 
 #: modules/johncms/admin/templates/style-guide.twig:93
 msgid "The page"
-msgstr ""
+msgstr "Halaman"
 
 #: modules/johncms/admin/templates/style-guide.twig:94
 msgid "Cards, panels, menus"
-msgstr ""
+msgstr "Kartu, panel, menu"
 
 #: modules/johncms/admin/templates/style-guide.twig:95
 msgid "A raised surface under the pointer"
-msgstr ""
+msgstr "Permukaan timbul saat kursor berada di atasnya"
 
 #: modules/johncms/admin/templates/style-guide.twig:96
 msgid "Fields, code, sunken blocks"
-msgstr ""
+msgstr "Kolom, kode, dan blok cekung"
 
 #: modules/johncms/admin/templates/style-guide.twig:97
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:3
@@ -3418,55 +3418,55 @@ msgstr "Isi"
 
 #: modules/johncms/admin/templates/style-guide.twig:98
 msgid "Secondary text"
-msgstr ""
+msgstr "Teks sekunder"
 
 #: modules/johncms/admin/templates/style-guide.twig:99
 msgid "Labels, meta information, placeholders"
-msgstr ""
+msgstr "Label, informasi meta, dan teks contoh"
 
 #: modules/johncms/admin/templates/style-guide.twig:100
 msgid "Hairlines and frames"
-msgstr ""
+msgstr "Garis tipis dan bingkai"
 
 #: modules/johncms/admin/templates/style-guide.twig:101
 msgid "A frame under the pointer, a menu"
-msgstr ""
+msgstr "Bingkai saat kursor berada di atasnya, dan menu"
 
 #: modules/johncms/admin/templates/style-guide.twig:102
 msgid "Main actions, links, focus"
-msgstr ""
+msgstr "Tindakan utama, tautan, dan fokus"
 
 #: modules/johncms/admin/templates/style-guide.twig:103
 msgid "A tint of the accent"
-msgstr ""
+msgstr "Warna aksen muda"
 
 #: modules/johncms/admin/templates/style-guide.twig:104
 msgid "Text on the accent"
-msgstr ""
+msgstr "Teks di atas warna aksen"
 
 #: modules/johncms/admin/templates/style-guide.twig:105
 msgid "Errors and deletion"
-msgstr ""
+msgstr "Kesalahan dan penghapusan"
 
 #: modules/johncms/admin/templates/style-guide.twig:106
 msgid "Warnings, what is waiting"
-msgstr ""
+msgstr "Peringatan dan status menunggu"
 
 #: modules/johncms/admin/templates/style-guide.twig:107
 msgid "Neutral notices"
-msgstr ""
+msgstr "Pemberitahuan netral"
 
 #: modules/johncms/admin/templates/style-guide.twig:111
 msgid "Contents"
-msgstr ""
+msgstr "Isi"
 
 #: modules/johncms/admin/templates/style-guide.twig:147
 msgid "Copy the include"
-msgstr ""
+msgstr "Salin kode include"
 
 #: modules/johncms/admin/templates/style-guide.twig:148
 msgid "Copied"
-msgstr ""
+msgstr "Disalin"
 
 #: modules/johncms/admin/templates/style-guide.twig:149
 msgid "Error"
@@ -3474,31 +3474,31 @@ msgstr "Kesalahan"
 
 #: modules/johncms/admin/templates/style-guide/example.twig:13
 msgid "Markup"
-msgstr ""
+msgstr "Markah"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/icon.twig:5
 #: modules/johncms/admin/templates/system-check.twig:15
 msgid "Warning"
-msgstr ""
+msgstr "Peringatan"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:5
 msgid "The cache has not been cleared for a long time."
-msgstr ""
+msgstr "Cache sudah lama tidak dikosongkan."
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:8
 msgid "Published"
-msgstr ""
+msgstr "Diterbitkan"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:9
 msgid "Scheduled"
-msgstr ""
+msgstr "Terjadwal"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:44
 msgid "Draft"
-msgstr ""
+msgstr "Draf"
 
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:10
 msgid "Add"
@@ -3507,19 +3507,19 @@ msgstr "Tambahkan"
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/type.twig:6
 msgid "The text of a page: a description, a hint, a paragraph of help. 14px, the system font of the device."
-msgstr ""
+msgstr "Teks halaman, seperti deskripsi, petunjuk, atau paragraf bantuan. Ukuran 14px, menggunakan font sistem perangkat."
 
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:10
 #: modules/johncms/admin/templates/users/delete-dialog.twig:35
 msgid "The account is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Akun akan dihapus secara permanen. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:39
 #: modules/johncms/admin/templates/user/view.twig:97
 msgid "Email"
-msgstr ""
+msgstr "Email"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:9
@@ -3538,80 +3538,80 @@ msgstr "Kota, Negara"
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:11
 #: modules/johncms/admin/templates/user/edit.twig:27
 msgid "Nickname"
-msgstr "Nama pengguna"
+msgstr "Nama panggilan"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:9
 msgid "Nobody but the administration sees it."
-msgstr ""
+msgstr "Hanya pengelola situs yang dapat melihatnya."
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:15
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:7
 msgid "Moderator"
-msgstr ""
+msgstr "Moderator"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:22
 msgid "Fill in the title"
-msgstr ""
+msgstr "Isi judul"
 
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:13
 #: modules/johncms/admin/templates/style-guide/examples/progress.twig:1
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:13
 msgid "The account and everything it wrote will be removed. This cannot be undone."
-msgstr ""
+msgstr "Akun beserta seluruh tulisannya akan dihapus. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:2
 #: modules/johncms/admin/templates/users.twig:26
 msgid "All accounts"
-msgstr ""
+msgstr "Semua akun"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:6
 #: modules/johncms/admin/templates/users.twig:39
 msgid "Search users"
-msgstr ""
+msgstr "Cari pengguna"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:7
 #: modules/johncms/admin/templates/users.twig:40
 msgid "Nickname, e-mail, ID or IP"
-msgstr ""
+msgstr "Nama panggilan, email, ID, atau IP"
 
 #: modules/johncms/admin/templates/system-check.twig:52
 msgid "Checked at %s · PHP %s"
-msgstr ""
+msgstr "Diperiksa pada %s · PHP %s"
 
 #: modules/johncms/admin/templates/system-check.twig:57
 msgid "Check cache and storage"
-msgstr ""
+msgstr "Periksa cache dan penyimpanan"
 
 #: modules/johncms/admin/templates/system-check.twig:58
 msgid "Test reading and writing with temporary data, then remove it. This may take a few seconds."
-msgstr ""
+msgstr "Uji baca dan tulis dengan data sementara, lalu hapus data tersebut. Ini mungkin memerlukan beberapa detik."
 
 #: modules/johncms/admin/templates/system-check.twig:64
 msgid "Some required checks failed: the site may not work correctly until they are fixed."
-msgstr ""
+msgstr "Beberapa pemeriksaan wajib gagal. Situs mungkin tidak berfungsi dengan benar hingga masalahnya diperbaiki."
 
 #: modules/johncms/admin/templates/system-check.twig:69
 msgid "No critical problems were found. Review the recommendations below."
-msgstr ""
+msgstr "Tidak ditemukan masalah kritis. Tinjau saran di bawah ini."
 
 #: modules/johncms/admin/templates/system-check.twig:74
 msgid "The completed checks found no critical problems or warnings."
-msgstr ""
+msgstr "Pemeriksaan yang selesai tidak menemukan masalah kritis atau peringatan."
 
 #: modules/johncms/admin/templates/system-check.twig:80
 msgid "The diagnosis is incomplete: some checks could not run. Review their results and check the application log."
-msgstr ""
+msgstr "Diagnosis belum lengkap karena beberapa pemeriksaan tidak dapat dijalankan. Tinjau hasilnya dan periksa log aplikasi."
 
 #: modules/johncms/admin/templates/system-check.twig:13
 msgid "Passed"
-msgstr ""
+msgstr "Lulus"
 
 #: modules/johncms/admin/templates/system-check.twig:14
 msgid "Critical"
-msgstr ""
+msgstr "Kritis"
 
 #: modules/johncms/admin/templates/system-check.twig:16
 msgid "Information"
@@ -3619,11 +3619,11 @@ msgstr "Informasi"
 
 #: modules/johncms/admin/templates/system-check.twig:17
 msgid "Skipped"
-msgstr ""
+msgstr "Dilewati"
 
 #: modules/johncms/admin/templates/system-check.twig:18
 msgid "Could not check"
-msgstr ""
+msgstr "Tidak dapat diperiksa"
 
 #: modules/johncms/admin/templates/system-check.twig:40
 msgid "Documentation"
@@ -3631,50 +3631,50 @@ msgstr "Dokumentasi"
 
 #: modules/johncms/admin/templates/user-roles.twig:24
 msgid "What each role may do"
-msgstr ""
+msgstr "Izin setiap peran"
 
 #: modules/johncms/admin/templates/user-roles.twig:28
 msgid "Everybody signed in holds the \"%s\" role; it is not given out."
-msgstr ""
+msgstr "Semua pengguna yang sudah masuk otomatis memiliki peran \"%s\". Peran ini tidak diberikan secara manual."
 
 #: modules/johncms/admin/templates/user-roles.twig:37
 #: modules/johncms/admin/templates/user-roles.twig:63
 msgid "Valid until"
-msgstr ""
+msgstr "Berlaku hingga"
 
 #: modules/johncms/admin/templates/user-roles.twig:52
 msgid "Expired"
-msgstr ""
+msgstr "Kedaluwarsa"
 
 #: modules/johncms/admin/templates/user-roles.twig:77
 msgid "Leave the date empty to grant the role without an end date."
-msgstr ""
+msgstr "Kosongkan tanggal untuk memberikan peran tanpa batas waktu."
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:33
 msgid "What it takes away"
-msgstr ""
+msgstr "Akses yang dibatasi"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:44
 #: modules/johncms/admin/templates/user/ban-dialog.twig:47
 msgid "How long"
-msgstr ""
+msgstr "Durasi"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:50
 msgid "Counted in"
-msgstr ""
+msgstr "Satuan durasi"
 
 #: modules/johncms/admin/templates/user/bans.twig:35
 msgid "No bans yet"
-msgstr ""
+msgstr "Belum ada pemblokiran"
 
 #: modules/johncms/admin/templates/user/bans.twig:44
 msgid "Length"
-msgstr ""
+msgstr "Durasi"
 
 #: modules/johncms/admin/templates/user/edit.twig:24
 #: modules/johncms/admin/templates/user/view.twig:93
 msgid "Account"
-msgstr ""
+msgstr "Akun"
 
 #: modules/johncms/admin/templates/user/edit.twig:29
 #: modules/johncms/admin/templates/user/view.twig:110
@@ -3687,7 +3687,7 @@ msgstr "Tidak ditentukan"
 
 #: modules/johncms/admin/templates/user/edit.twig:43
 msgid "Show the e-mail to everyone"
-msgstr ""
+msgstr "Tampilkan alamat email kepada semua orang"
 
 #: modules/johncms/admin/templates/user/edit.twig:55
 #: modules/johncms/admin/templates/user/view.twig:111
@@ -3704,12 +3704,12 @@ msgstr "Tahun"
 
 #: modules/johncms/admin/templates/user/edit.twig:62
 msgid "A birthday needs the day, the month and the year"
-msgstr ""
+msgstr "Tanggal lahir harus mencantumkan hari, bulan, dan tahun"
 
 #: modules/johncms/admin/templates/user/edit.twig:67
 #: modules/johncms/admin/templates/user/view.twig:117
 msgid "About"
-msgstr ""
+msgstr "Tentang"
 
 #: modules/johncms/admin/templates/user/edit.twig:77
 #: modules/johncms/admin/templates/user/view.twig:113
@@ -3718,65 +3718,65 @@ msgstr "Nomor telepon"
 
 #: modules/johncms/admin/templates/user/edit.twig:91
 msgid "Nobody may vote for the karma of the account"
-msgstr ""
+msgstr "Karma akun ini tidak dapat dinilai oleh siapa pun"
 
 #: modules/johncms/admin/templates/user/edit.twig:96
 #: modules/johncms/admin/templates/user/view.twig:199
 msgid "Admin Notes"
-msgstr ""
+msgstr "Catatan admin"
 
 #: modules/johncms/admin/templates/user/edit.twig:98
 msgid "Seen only by the staff who may read the notes."
-msgstr ""
+msgstr "Hanya terlihat oleh anggota tim yang memiliki izin untuk membaca catatan."
 
 #: modules/johncms/admin/templates/user/password.twig:14
 #: modules/johncms/admin/templates/user/password.twig:17
 msgid "New password"
-msgstr ""
+msgstr "Kata sandi baru"
 
 #: modules/johncms/admin/templates/user/password.twig:20
 msgid "At least 6 characters."
-msgstr ""
+msgstr "Minimal 6 karakter."
 
 #: modules/johncms/admin/templates/user/password.twig:23
 msgid "Repeat the password"
-msgstr ""
+msgstr "Ulangi kata sandi"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign out on my other devices"
-msgstr ""
+msgstr "Akhiri sesi di perangkat saya yang lain"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign the account out on every device"
-msgstr ""
+msgstr "Akhiri sesi akun di semua perangkat"
 
 #: modules/johncms/admin/templates/user/password.twig:34
 msgid "Change the password"
-msgstr ""
+msgstr "Ubah kata sandi"
 
 #: modules/johncms/admin/templates/user/sessions.twig:14
 msgid "Active sessions"
-msgstr ""
+msgstr "Sesi aktif"
 
 #: modules/johncms/admin/templates/user/sessions.twig:18
 msgid "Close all sessions"
-msgstr ""
+msgstr "Akhiri semua sesi"
 
 #: modules/johncms/admin/templates/user/sessions.twig:23
 msgid "The account is not signed in anywhere"
-msgstr ""
+msgstr "Akun ini tidak sedang masuk di perangkat mana pun"
 
 #: modules/johncms/admin/templates/user/sessions.twig:29
 msgid "Device"
-msgstr ""
+msgstr "Perangkat"
 
 #: modules/johncms/admin/templates/user/sessions.twig:30
 msgid "Sign-in method"
-msgstr ""
+msgstr "Metode masuk"
 
 #: modules/johncms/admin/templates/user/sessions.twig:31
 msgid "Signed in"
-msgstr ""
+msgstr "Masuk"
 
 #: modules/johncms/admin/templates/user/sessions.twig:32
 msgid "Last activity"
@@ -3784,29 +3784,29 @@ msgstr "Aktivitas Terakhir"
 
 #: modules/johncms/admin/templates/user/sessions.twig:33
 msgid "Expires"
-msgstr ""
+msgstr "Kedaluwarsa"
 
 #: modules/johncms/admin/templates/user/sessions.twig:41
 msgid "Unknown device"
-msgstr ""
+msgstr "Perangkat tidak dikenal"
 
 #: modules/johncms/admin/templates/user/sessions.twig:43
 msgid "This device"
-msgstr ""
+msgstr "Perangkat ini"
 
 #: modules/johncms/admin/templates/user/sessions.twig:54
 #: modules/johncms/admin/templates/user/sessions.twig:56
 msgid "opened by %s"
-msgstr ""
+msgstr "dibuka oleh %s"
 
 #: modules/johncms/admin/templates/user/sessions.twig:66
 msgid "remembered"
-msgstr ""
+msgstr "diingat"
 
 #: modules/johncms/admin/templates/user/sessions.twig:73
 msgctxt "session"
 msgid "End"
-msgstr ""
+msgstr "Akhiri"
 
 #: modules/johncms/admin/templates/user/view.twig:33
 #: modules/johncms/admin/templates/users/results.twig:69
@@ -3816,15 +3816,15 @@ msgstr "Aktif"
 #: modules/johncms/admin/templates/user/view.twig:54
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "Guestbook"
-msgstr "Buku Tamu"
+msgstr "Buku tamu"
 
 #: modules/johncms/admin/templates/user/view.twig:61
 msgid "off"
-msgstr ""
+msgstr "nonaktif"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History: %s"
-msgstr ""
+msgstr "Riwayat: %s"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History"
@@ -3832,64 +3832,64 @@ msgstr "Riwayat"
 
 #: modules/johncms/admin/templates/user/view.twig:76
 msgid "No bans in force"
-msgstr ""
+msgstr "Tidak ada pemblokiran aktif"
 
 #: modules/johncms/admin/templates/user/view.twig:98
 msgid "approved by %s"
-msgstr ""
+msgstr "disetujui oleh %s"
 
 #: modules/johncms/admin/templates/user/view.twig:99
 msgid "Registered via"
-msgstr ""
+msgstr "Mendaftar melalui"
 
 #: modules/johncms/admin/templates/user/view.twig:100
 msgid "Time on the site"
-msgstr ""
+msgstr "Waktu di situs"
 
 #: modules/johncms/admin/templates/user/view.twig:118
 msgid "The user has not told anything about themselves"
-msgstr ""
+msgstr "Pengguna belum menulis apa pun tentang dirinya"
 
 #: modules/johncms/admin/templates/user/view.twig:123
 msgid "Linked accounts"
-msgstr ""
+msgstr "Akun tertaut"
 
 #: modules/johncms/admin/templates/user/view.twig:125
 msgid "No services are linked"
-msgstr ""
+msgstr "Belum ada layanan yang tertaut"
 
 #: modules/johncms/admin/templates/user/view.twig:130
 msgid "Service"
-msgstr ""
+msgstr "Layanan"
 
 #: modules/johncms/admin/templates/user/view.twig:131
 msgid "Account in the service"
-msgstr ""
+msgstr "Akun pada layanan"
 
 #: modules/johncms/admin/templates/user/view.twig:132
 msgid "Linked"
-msgstr ""
+msgstr "Tertaut"
 
 #: modules/johncms/admin/templates/user/view.twig:133
 msgid "Last sign-in"
-msgstr ""
+msgstr "Terakhir masuk"
 
 #: modules/johncms/admin/templates/user/view.twig:157
 msgid "Where from"
-msgstr ""
+msgstr "Asal"
 
 #: modules/johncms/admin/templates/user/view.twig:161
 #: modules/johncms/admin/templates/user/view.twig:176
 msgid "Through a proxy"
-msgstr ""
+msgstr "Melalui proksi"
 
 #: modules/johncms/admin/templates/user/view.twig:167
 msgid "Others from this address"
-msgstr ""
+msgstr "Pengguna lain dari alamat ini"
 
 #: modules/johncms/admin/templates/user/view.twig:175
 msgid "Earlier addresses"
-msgstr ""
+msgstr "Alamat sebelumnya"
 
 #: modules/johncms/admin/templates/user/view.twig:177
 msgid "Date"
@@ -3897,98 +3897,98 @@ msgstr "Tanggal"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:15
 msgid "The cleanup removes the accounts that were registered long ago, have not been seen for months and left next to nothing on the site."
-msgstr ""
+msgstr "Pembersihan menghapus akun yang sudah lama terdaftar, tidak aktif selama berbulan-bulan, dan hampir tidak meninggalkan aktivitas di situs."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:23
 msgid "Who is removed"
-msgstr ""
+msgstr "Akun yang akan dihapus"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 msgid "more than 6 months ago"
-msgstr ""
+msgstr "lebih dari 6 bulan lalu"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "more than 5 months ago"
-msgstr ""
+msgstr "lebih dari 5 bulan lalu"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 msgid "no posts"
-msgstr ""
+msgstr "tidak ada kiriman"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "fewer than 10 posts"
-msgstr ""
+msgstr "kurang dari 10 kiriman"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 msgid "fewer than 10"
-msgstr ""
+msgstr "kurang dari 10"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:36
 msgid "An account holding a role is staff and is never removed, however quiet."
-msgstr ""
+msgstr "Akun yang memiliki peran termasuk anggota tim dan tidak akan dihapus, meskipun tidak aktif."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:43
 msgid "What goes with them"
-msgstr ""
+msgstr "Data yang ikut dihapus"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:48
 msgid "The account, its bans and the history of its addresses"
-msgstr ""
+msgstr "Akun, pemblokirannya, dan riwayat alamatnya"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:49
 msgid "The photo album with its files"
-msgstr ""
+msgstr "Album foto beserta berkasnya"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:50
 msgid "The guestbook of the account"
-msgstr ""
+msgstr "Buku tamu akun"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:51
 msgid "Personal messages and contacts"
-msgstr ""
+msgstr "Pesan pribadi dan kontak"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:52
 msgid "The karma votes about the account"
-msgstr ""
+msgstr "Suara karma untuk akun tersebut"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:53
 msgid "Its comments and guestbook posts"
-msgstr ""
+msgstr "Komentar dan entri buku tamu yang ditulisnya"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:54
 msgid "The marks of what it has read in the forum"
-msgstr ""
+msgstr "Penanda kiriman forum yang sudah dibaca"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:67
 msgid "To be removed"
-msgstr ""
+msgstr "Akan dihapus"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:71
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:18
 msgid "The accounts are deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Akun akan dihapus secara permanen. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:80
 msgid "Nothing to clean up"
-msgstr ""
+msgstr "Tidak ada yang perlu dibersihkan"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:81
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:20
 msgid "No account meets the conditions now."
-msgstr ""
+msgstr "Saat ini tidak ada akun yang memenuhi kriteria."
 
 #: modules/johncms/admin/templates/users.twig:28
 msgid "Registered today"
-msgstr ""
+msgstr "Mendaftar hari ini"
 
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:17
 msgid "%d account is removed together with everything it left on the site."
 msgid_plural "%d accounts are removed together with everything they left on the site."
-msgstr[0] ""
+msgstr[0] "%d akun akan dihapus beserta semua data yang ditinggalkannya di situs."
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:37
 msgid "Also hide what the user wrote"
-msgstr ""
+msgstr "Sembunyikan juga tulisan pengguna"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:50
 msgid "All threads and posts created by the user go in the hidden state"
@@ -3997,7 +3997,7 @@ msgstr "Semua thread dan posting yang dibuat oleh pengguna pergi dalam keadaan t
 #: modules/johncms/admin/templates/users/results.twig:58
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
+msgstr[0] "%d pesan"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"

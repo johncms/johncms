@@ -76,7 +76,7 @@ msgstr "Folder berhasil dibuat"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:85
 msgid "The section was saved"
-msgstr ""
+msgstr "Bagian telah disimpan"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:121
 #: modules/johncms/downloads/templates/admin/index.twig:40
@@ -89,7 +89,7 @@ msgstr "Mengedit Folder"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:55
 msgid "The section was deleted"
-msgstr ""
+msgstr "Bagian telah dihapus"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:70
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:86
@@ -99,7 +99,7 @@ msgstr "Hapus Folder"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:41
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "GALAT: Tidak dapat menulis berkas `system.local.php`"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:44
 msgid "Settings are saved successfully"
@@ -107,7 +107,7 @@ msgstr "Pengaturan berhasil disimpan"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:50
 msgid "Downloads settings"
-msgstr ""
+msgstr "Pengaturan unduhan"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:48
 #: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
@@ -123,11 +123,11 @@ msgstr "Cuplikan dilampirkan"
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:58
 #: modules/johncms/downloads/templates/admin/file.twig:119
 msgid "Delete screenshot"
-msgstr ""
+msgstr "Hapus tangkapan layar"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:72
 msgid "The screenshot was deleted"
-msgstr ""
+msgstr "Tangkapan layar telah dihapus"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:94
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:61
@@ -136,22 +136,22 @@ msgstr "Berkas dilampirkan"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:103
 msgid "Rename the additional file"
-msgstr ""
+msgstr "Ubah nama berkas tambahan"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:122
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:80
 msgid "The file is saved"
-msgstr ""
+msgstr "Berkas telah disimpan"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:131
 msgid "Delete the additional file"
-msgstr ""
+msgstr "Hapus berkas tambahan"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:147
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:125
 msgid "The file was deleted"
-msgstr ""
+msgstr "Berkas telah dihapus"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:175
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:93
@@ -174,11 +174,11 @@ msgstr "Berkas"
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:108
 msgid "Delete file"
-msgstr ""
+msgstr "Hapus berkas"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:44
 msgid "Choose the section to move the file to."
-msgstr ""
+msgstr "Pilih bagian tujuan pemindahan berkas."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
 msgid "This is the current directory"
@@ -186,12 +186,12 @@ msgstr "Ini adalah direktori saat ini"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:50
 msgid "The file is missing on the disk, so it cannot be moved."
-msgstr ""
+msgstr "Berkas tidak ditemukan di disk sehingga tidak dapat dipindahkan."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:56
 #, php-format
 msgid "The file is moved to \"%s\"."
-msgstr ""
+msgstr "Berkas telah dipindahkan ke \"%s\"."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:39
@@ -212,7 +212,7 @@ msgstr "Unduh"
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:61
 #, php-format
 msgid "File attached. Screenshot not attached: %s"
-msgstr ""
+msgstr "Berkas telah dilampirkan. Tangkapan layar gagal dilampirkan: %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:82
 msgid "File import"
@@ -228,7 +228,7 @@ msgstr "Hapus berkas hilang"
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:130
 #: modules/johncms/downloads/templates/admin/index.twig:32
 msgid "Downloads maintenance"
-msgstr ""
+msgstr "Pemeliharaan unduhan"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:96
 msgid "Database successfully updated"
@@ -236,25 +236,25 @@ msgstr "Basis data berhasil diperbarui"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:105
 msgid "Counters updated"
-msgstr ""
+msgstr "Penghitung telah diperbarui"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:46
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:169
 msgid "Files awaiting moderation"
-msgstr ""
+msgstr "Berkas yang menunggu moderasi"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:79
 #, php-format
 msgid "The file \"%s\" is approved."
-msgstr ""
+msgstr "Berkas \"%s\" telah disetujui."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:88
 msgid "Accept all files"
-msgstr ""
+msgstr "Setujui semua berkas"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:100
 msgid "All files approved"
-msgstr ""
+msgstr "Semua berkas telah disetujui"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:140
 msgid "Accept"
@@ -313,20 +313,20 @@ msgstr "Unggah berkas"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:151
 msgid "Choose the file to upload."
-msgstr ""
+msgstr "Pilih berkas yang akan diunggah."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:157
 #, php-format
 msgid "The file is larger than %d KB."
-msgstr ""
+msgstr "Ukuran berkas melebihi %d KB."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:161
 msgid "Files of this type cannot be uploaded here."
-msgstr ""
+msgstr "Berkas jenis ini tidak dapat diunggah di sini."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:182
 msgid "The file could not be saved. Try again."
-msgstr ""
+msgstr "Berkas tidak dapat disimpan. Coba lagi."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:269
 msgid "Upload file"
@@ -361,12 +361,12 @@ msgstr "Cari"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:58
 msgid "The query has to be from 2 to 64 characters long."
-msgstr ""
+msgstr "Kata pencarian harus terdiri dari 2 hingga 64 karakter."
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:72
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Hasil pencarian untuk: %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
@@ -399,7 +399,7 @@ msgstr "Berkas pengguna"
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:110
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:112
 msgid "The file is awaiting moderation"
-msgstr ""
+msgstr "Berkas sedang menunggu moderasi"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:296
 msgid "Vote accepted"
@@ -407,15 +407,15 @@ msgstr "Tanggapan diterima"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:310
 msgid "The file is added to the favorites"
-msgstr ""
+msgstr "Berkas telah ditambahkan ke favorit"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:310
 msgid "The file is removed from the favorites"
-msgstr ""
+msgstr "Berkas telah dikeluarkan dari favorit"
 
 #: modules/johncms/downloads/src/Application/Dashboard/DownloadsMetricsProvider.php:25
 msgid "files added today"
-msgstr ""
+msgstr "berkas ditambahkan hari ini"
 
 #: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:34
 #: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:33
@@ -436,7 +436,7 @@ msgstr "berdasarkan nama"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:48
 msgid "Top level"
-msgstr ""
+msgstr "Tingkat teratas"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:94
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:35
@@ -445,7 +445,7 @@ msgstr "Sunting"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
 msgid "Add subsection"
-msgstr ""
+msgstr "Tambah subbagian"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:98
 msgid "Up"
@@ -457,64 +457,64 @@ msgstr "Turun"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
 msgid "Files of the section"
-msgstr ""
+msgstr "Berkas dalam bagian ini"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:105
 msgid "Scan section"
-msgstr ""
+msgstr "Pindai bagian"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
 msgid "Import a file here"
-msgstr ""
+msgstr "Impor berkas ke sini"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:51
 msgid "Open the downloads"
-msgstr ""
+msgstr "Buka bagian unduhan"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:58
 msgid "Manage folders and files"
-msgstr ""
+msgstr "Kelola folder dan berkas"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:65
 msgid "Move a file to another folder"
-msgstr ""
+msgstr "Pindahkan berkas ke folder lain"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:72
 msgid "Decide who may upload into a folder and in which formats"
-msgstr ""
+msgstr "Tentukan siapa yang boleh mengunggah ke folder dan format yang diizinkan"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:78
 msgid "Read the comments of the files while they are switched off"
-msgstr ""
+msgstr "Baca komentar pada berkas saat komentar dinonaktifkan"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:96
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:119
 msgid "Any"
-msgstr ""
+msgstr "Semua"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:107
 #: modules/johncms/downloads/templates/admin/file.twig:103
 #: modules/johncms/downloads/templates/admin/files/results.twig:25
 #: modules/johncms/downloads/templates/admin/index.twig:64
 msgid "Section"
-msgstr ""
+msgstr "Bagian"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:120
 #: modules/johncms/downloads/templates/admin/file.twig:104
 msgid "Published"
-msgstr ""
+msgstr "Diterbitkan"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:121
 #: modules/johncms/downloads/templates/admin/file.twig:104
 #: modules/johncms/downloads/templates/admin/files/results.twig:37
 #: modules/johncms/downloads/templates/admin/index.twig:49
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Menunggu moderasi"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:130
 #: modules/johncms/downloads/templates/admin/file.twig:104
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
@@ -527,7 +527,7 @@ msgstr "Laju sampel"
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:40
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:71
 msgid "Bitrate"
-msgstr ""
+msgstr "Laju bit"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:41
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:74
@@ -547,7 +547,7 @@ msgstr "Judul"
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Album"
-msgstr ""
+msgstr "Album"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 #: modules/johncms/downloads/templates/admin/file.twig:84
@@ -561,11 +561,11 @@ msgstr "Tahun"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:65
 msgid "Codec"
-msgstr ""
+msgstr "Kodek"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:68
 msgid "Frame rate"
-msgstr ""
+msgstr "Laju bingkai"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:77
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:92
@@ -619,148 +619,148 @@ msgstr "Hanya karakter latin dan angka"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:62
 msgid "A folder with this name already exists or cannot be created"
-msgstr ""
+msgstr "Folder dengan nama ini sudah ada atau tidak dapat dibuat"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:119
 msgid "List the extensions the members may upload"
-msgstr ""
+msgstr "Cantumkan ekstensi berkas yang boleh diunggah oleh anggota"
 
 #: modules/johncms/downloads/src/Install/Installer.php:58
 msgid "Music"
-msgstr ""
+msgstr "Musik"
 
 #: modules/johncms/downloads/src/Install/Installer.php:59
 msgid "Demo royalty-free audio tracks"
-msgstr ""
+msgstr "Contoh trek audio bebas royalti"
 
 #: modules/johncms/downloads/src/Install/Installer.php:65
 msgid "Atmospheric instrumental track for videos and podcasts."
-msgstr ""
+msgstr "Trek instrumental bernuansa atmosfer untuk video dan siniar."
 
 #: modules/johncms/downloads/src/Install/Installer.php:73
 msgid "Energetic chiptune track, a great fit for game projects."
-msgstr ""
+msgstr "Trek chiptune yang enerjik, cocok untuk proyek gim."
 
 #: modules/johncms/downloads/src/Install/Installer.php:81
 msgid "Calm background music for streams and videos."
-msgstr ""
+msgstr "Musik latar yang tenang untuk siaran dan video."
 
 #: modules/johncms/downloads/src/Install/Installer.php:91
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: modules/johncms/downloads/src/Install/Installer.php:92
 msgid "Demo video clips"
-msgstr ""
+msgstr "Contoh klip video"
 
 #: modules/johncms/downloads/src/Install/Installer.php:97
 msgid "Hornbill in the jungle"
-msgstr ""
+msgstr "Rangkong di hutan"
 
 #: modules/johncms/downloads/src/Install/Installer.php:98
 msgid "A short clip of a great hornbill against a tropical forest."
-msgstr ""
+msgstr "Klip pendek rangkong badak dengan latar hutan tropis."
 
 #: modules/johncms/downloads/src/Install/Installer.php:105
 msgid "Mountain under storm clouds"
-msgstr ""
+msgstr "Gunung di bawah awan badai"
 
 #: modules/johncms/downloads/src/Install/Installer.php:106
 msgid "A lone mountain on a green plain under heavy storm clouds."
-msgstr ""
+msgstr "Gunung yang berdiri sendiri di dataran hijau di bawah awan badai yang tebal."
 
 #: modules/johncms/downloads/src/Install/Installer.php:113
 msgid "Snowstorm in the mountains"
-msgstr ""
+msgstr "Badai salju di pegunungan"
 
 #: modules/johncms/downloads/src/Install/Installer.php:114
 msgid "Snow-covered mountain slopes swept by a strong wind."
-msgstr ""
+msgstr "Lereng pegunungan berselimut salju yang diterpa angin kencang."
 
 #: modules/johncms/downloads/src/Install/Installer.php:124
 msgid "Images"
-msgstr ""
+msgstr "Gambar"
 
 #: modules/johncms/downloads/src/Install/Installer.php:125
 msgid "Demo photos"
-msgstr ""
+msgstr "Contoh foto"
 
 #: modules/johncms/downloads/src/Install/Installer.php:130
 msgid "Mountain lake"
-msgstr ""
+msgstr "Danau pegunungan"
 
 #: modules/johncms/downloads/src/Install/Installer.php:131
 msgid "A calm lake surrounded by mountains."
-msgstr ""
+msgstr "Danau yang tenang dikelilingi pegunungan."
 
 #: modules/johncms/downloads/src/Install/Installer.php:138
 msgid "Grasshopper"
-msgstr ""
+msgstr "Belalang"
 
 #: modules/johncms/downloads/src/Install/Installer.php:139
 msgid "A macro photo of a grasshopper on a plant."
-msgstr ""
+msgstr "Foto makro belalang di atas tanaman."
 
 #: modules/johncms/downloads/src/Install/Installer.php:146
 msgid "Rooster"
-msgstr ""
+msgstr "Ayam jantan"
 
 #: modules/johncms/downloads/src/Install/Installer.php:147
 msgid "A bright rooster in close-up."
-msgstr ""
+msgstr "Foto jarak dekat ayam jantan berwarna cerah."
 
 #: modules/johncms/downloads/src/Install/Installer.php:154
 msgid "Green-veined white butterfly"
-msgstr ""
+msgstr "Kupu-kupu putih berurat hijau"
 
 #: modules/johncms/downloads/src/Install/Installer.php:155
 msgid "A green-veined white butterfly on a flower."
-msgstr ""
+msgstr "Kupu-kupu putih berurat hijau di atas bunga."
 
 #: modules/johncms/downloads/src/Install/Installer.php:162
 msgid "Bird chick"
-msgstr ""
+msgstr "Anak burung"
 
 #: modules/johncms/downloads/src/Install/Installer.php:163
 msgid "A tiny bird chick in the grass."
-msgstr ""
+msgstr "Anak burung mungil di rerumputan."
 
 #: modules/johncms/downloads/src/Install/Installer.php:170
 msgid "Squirrel"
-msgstr ""
+msgstr "Tupai"
 
 #: modules/johncms/downloads/src/Install/Installer.php:171
 msgid "A red squirrel on a tree branch."
-msgstr ""
+msgstr "Tupai merah di dahan pohon."
 
 #: modules/johncms/downloads/src/Install/Installer.php:181
 msgid "Documents"
-msgstr ""
+msgstr "Dokumen"
 
 #: modules/johncms/downloads/src/Install/Installer.php:182
 msgid "Demo documents and archives"
-msgstr ""
+msgstr "Contoh dokumen dan arsip"
 
 #: modules/johncms/downloads/src/Install/Installer.php:187
 msgid "Text document"
-msgstr ""
+msgstr "Dokumen teks"
 
 #: modules/johncms/downloads/src/Install/Installer.php:188
 msgid "An example of a plain text file."
-msgstr ""
+msgstr "Contoh berkas teks biasa."
 
 #: modules/johncms/downloads/src/Install/Installer.php:195
 msgid "File archive"
-msgstr ""
+msgstr "Arsip berkas"
 
 #: modules/johncms/downloads/src/Install/Installer.php:196
 msgid "An example ZIP archive with nested files."
-msgstr ""
+msgstr "Contoh arsip ZIP dengan berkas di dalam subfolder."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:12
 msgid "%d file waiting for a moderator is published at once."
 msgid_plural "%d files waiting for a moderator are published at once."
-msgstr[0] ""
+msgstr[0] "%d berkas yang menunggu moderasi langsung diterbitkan sekaligus."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:15
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:16
@@ -776,11 +776,11 @@ msgstr "Batal"
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:18
 #: modules/johncms/downloads/templates/admin/moderation.twig:17
 msgid "Accept all"
-msgstr ""
+msgstr "Setujui semua"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:32
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "Bagian belum disimpan. Periksa kolom yang ditandai di bawah ini."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:43
 msgid "Title to display"
@@ -788,7 +788,7 @@ msgstr "Judul untuk ditampilkan"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:47
 msgid "Left empty, the section is shown under the name of its folder."
-msgstr ""
+msgstr "Jika kosong, bagian ini ditampilkan dengan nama foldernya."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:51
 #: modules/johncms/downloads/templates/admin/file.twig:72
@@ -800,7 +800,7 @@ msgstr "Deskripsi"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:62
 msgid "Uploads of the members"
-msgstr ""
+msgstr "Unggahan anggota"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:67
 msgid "Allow users to upload files"
@@ -815,15 +815,15 @@ msgstr "Ekstensi diizinkan"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:73
 msgid "Separated by commas, from these: %s"
-msgstr ""
+msgstr "Pisahkan dengan koma. Pilih dari: %s"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:85
 msgid "Place in the tree"
-msgstr ""
+msgstr "Posisi dalam struktur bagian"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:89
 msgid "Parent section"
-msgstr ""
+msgstr "Bagian induk"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:98
 msgid "Folder name"
@@ -831,70 +831,70 @@ msgstr "Nama Folder"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:101
 msgid "The folder and the parent cannot be changed later."
-msgstr ""
+msgstr "Folder dan bagian induk tidak dapat diubah nanti."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:111
 msgid "About the section"
-msgstr ""
+msgstr "Tentang bagian"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:116
 msgid "Folder"
-msgstr ""
+msgstr "Folder"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "Address"
-msgstr ""
+msgstr "Alamat"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:118
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Subsections"
-msgstr ""
+msgstr "Subbagian"
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:13
 msgid "The records of all files and folders missing on disk are deleted throughout Downloads, together with their comments and bookmarks. This cannot be undone."
-msgstr ""
+msgstr "Entri untuk semua berkas dan folder yang tidak ditemukan di disk akan dihapus dari seluruh bagian Unduhan, beserta komentar dan markahnya. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:19
 msgid "Remove"
-msgstr ""
+msgstr "Hapus"
 
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:13
 msgid "The additional file will be deleted from the disk. This cannot be undone."
-msgstr ""
+msgstr "Berkas tambahan akan dihapus dari disk. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:31
 msgid "It holds %d subsection: delete it first."
 msgid_plural "It holds %d subsections: delete them first."
-msgstr[0] ""
+msgstr[0] "Bagian ini berisi %d subbagian. Hapus subbagian terlebih dahulu."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:35
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
 msgid_plural "Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone."
-msgstr[0] ""
+msgstr[0] "Sebanyak %d berkas di dalamnya akan ikut dihapus, beserta komentar dan tangkapan layar. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:38
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Bagian ini kosong. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:13
 msgid "The file, its additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Berkas ini akan dihapus beserta berkas tambahan, tangkapan layar, komentar, dan markahnya. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:13
 msgid "The screenshot will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Tangkapan layar akan dihapus. Tindakan ini tidak dapat dibatalkan."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:24
 msgid "The file “%s” is in the section “%s”."
-msgstr ""
+msgstr "Berkas “%s” berada di bagian “%s”."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:26
 msgid "Move to"
-msgstr ""
+msgstr "Pindahkan ke"
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:28
 msgid "Choose the section"
-msgstr ""
+msgstr "Pilih bagian"
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:37
 msgid "Move"
@@ -902,7 +902,7 @@ msgstr "Pindah"
 
 #: modules/johncms/downloads/templates/admin/file.twig:53
 msgid "The file is missing on the disk: the visitors cannot download it."
-msgstr ""
+msgstr "Berkas tidak ditemukan di disk sehingga pengunjung tidak dapat mengunduhnya."
 
 #: modules/johncms/downloads/templates/admin/file.twig:64
 msgid "Name for display"
@@ -922,12 +922,12 @@ msgstr "Sunting tag MP3"
 
 #: modules/johncms/downloads/templates/admin/file.twig:102
 msgid "Name on disk"
-msgstr ""
+msgstr "Nama di disk"
 
 #: modules/johncms/downloads/templates/admin/file.twig:110
 #: modules/johncms/downloads/templates/public/view.twig:79
 msgid "Screenshots"
-msgstr ""
+msgstr "Tangkapan layar"
 
 #: modules/johncms/downloads/templates/admin/file.twig:128
 msgid "Upload screenshot"
@@ -955,15 +955,15 @@ msgstr "Tindakan"
 
 #: modules/johncms/downloads/templates/admin/file.twig:149
 msgid "Rename"
-msgstr ""
+msgstr "Ubah nama"
 
 #: modules/johncms/downloads/templates/admin/file.twig:160
 msgid "Select File"
-msgstr ""
+msgstr "Pilih berkas"
 
 #: modules/johncms/downloads/templates/admin/file.twig:164
 msgid "Or a link to it"
-msgstr ""
+msgstr "Atau masukkan tautan ke berkas"
 
 #: modules/johncms/downloads/templates/admin/file.twig:169
 #: modules/johncms/downloads/templates/admin/import.twig:54
@@ -973,33 +973,33 @@ msgstr "Simpan sebagai"
 
 #: modules/johncms/downloads/templates/admin/file.twig:178
 msgid "Attach"
-msgstr ""
+msgstr "Lampirkan"
 
 #: modules/johncms/downloads/templates/admin/files.twig:27
 msgid "Search files"
-msgstr ""
+msgstr "Cari berkas"
 
 #: modules/johncms/downloads/templates/admin/files.twig:28
 msgid "Title, name on disk or ID"
-msgstr ""
+msgstr "Judul, nama di disk, atau ID"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:16
 msgid "No files found"
-msgstr ""
+msgstr "Tidak ada berkas yang ditemukan"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:17
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Ubah kata pencarian atau setel ulang filter."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:24
 #: modules/johncms/downloads/templates/admin/moderation.twig:35
 #: modules/johncms/downloads/templates/public/upload.twig:39
 msgid "File"
-msgstr ""
+msgstr "Berkas"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:26
 msgid "Size"
-msgstr ""
+msgstr "Ukuran"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:27
 #: modules/johncms/downloads/templates/admin/moderation.twig:36
@@ -1034,19 +1034,19 @@ msgstr "Pengaturan"
 
 #: modules/johncms/downloads/templates/admin/index.twig:56
 msgid "The downloads have no sections yet"
-msgstr ""
+msgstr "Bagian Unduhan belum memiliki bagian"
 
 #: modules/johncms/downloads/templates/admin/index.twig:57
 msgid "Create a folder: the files of the downloads go into it."
-msgstr ""
+msgstr "Buat folder untuk menyimpan berkas unduhan."
 
 #: modules/johncms/downloads/templates/admin/index.twig:66
 msgid "Uploads"
-msgstr ""
+msgstr "Unggahan"
 
 #: modules/johncms/downloads/templates/admin/index.twig:87
 msgid "Members upload"
-msgstr ""
+msgstr "Anggota dapat mengunggah"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:30
 msgid "Import File"
@@ -1066,19 +1066,19 @@ msgstr "Berkas tambahan"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:63
 msgid "Scan the downloads directory"
-msgstr ""
+msgstr "Pindai direktori unduhan"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:66
 msgid "New files and folders found on disk are added to the downloads. Every option goes into the subfolders too."
-msgstr ""
+msgstr "Berkas dan folder baru yang ditemukan di disk akan ditambahkan ke Unduhan. Semua opsi juga memindai subfolder."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:70
 msgid "This folder"
-msgstr ""
+msgstr "Folder ini"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:71
 msgid "This folder, with the screenshots and descriptions lying next to the files"
-msgstr ""
+msgstr "Folder ini beserta tangkapan layar dan deskripsi yang berada di lokasi yang sama dengan berkas"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:73
 #: modules/johncms/downloads/templates/admin/maintenance.twig:76
@@ -1087,7 +1087,7 @@ msgstr "Seluruh Unduhan"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:78
 msgid "To scan one section, open it from its menu in the tree of the downloads."
-msgstr ""
+msgstr "Untuk memindai satu bagian, buka menu bagian tersebut dalam struktur Unduhan."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:88
 #: modules/johncms/downloads/templates/admin/maintenance.twig:95
@@ -1096,15 +1096,15 @@ msgstr "Perbarui konter"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:91
 msgid "The numbers of files shown beside the sections are counted again."
-msgstr ""
+msgstr "Jumlah berkas yang ditampilkan di samping setiap bagian akan dihitung ulang."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:106
 msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
-msgstr ""
+msgstr "Entri untuk berkas dan folder yang telah dihapus dari disk akan dihapus dari seluruh bagian Unduhan."
 
 #: modules/johncms/downloads/templates/admin/moderation.twig:29
 msgid "There are no files awaiting moderation"
-msgstr ""
+msgstr "Tidak ada berkas yang menunggu moderasi"
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:21
 msgid "Save"
@@ -1118,27 +1118,27 @@ msgstr "Komentar"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:30
 msgid "Comments in the downloads"
-msgstr ""
+msgstr "Komentar di Unduhan"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:31
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
-msgstr ""
+msgstr "Jika dinonaktifkan, komentar pada berkas hanya ditampilkan kepada pengguna yang perannya memberi izin untuk melihatnya."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"
-msgstr ""
+msgstr "Belum ada komentar"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:17
 msgid "The comments on the files will appear here."
-msgstr ""
+msgstr "Komentar pada berkas akan tampil di sini."
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:15
 msgid "updated %s"
-msgstr ""
+msgstr "diperbarui %s"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:17
 msgid "Collections"
-msgstr ""
+msgstr "Koleksi"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:20
 #: modules/johncms/downloads/templates/public/top-files.twig:19
@@ -1151,15 +1151,15 @@ msgstr "Baru"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
-msgstr ""
+msgstr "Pindahkan berkas ini?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the section “%s”."
-msgstr ""
+msgstr "Berkas “%s” telah dipindahkan ke bagian “%s”."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the opened section."
-msgstr ""
+msgstr "Berkas “%s” telah dipindahkan ke bagian yang sedang dibuka."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"
@@ -1173,34 +1173,34 @@ msgstr "Aktif"
 #: modules/johncms/downloads/templates/public/index.twig:49
 msgid "%d file"
 msgid_plural "%d files"
-msgstr[0] ""
+msgstr[0] "%d berkas"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
-msgstr ""
+msgstr "Belum ada berkas favorit"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "Add a file from its page to find it here."
-msgstr ""
+msgstr "Tambahkan berkas ke favorit dari halaman berkas agar muncul di sini."
 
 #: modules/johncms/downloads/templates/public/index.twig:32
 #: modules/johncms/downloads/templates/public/view.twig:215
 msgid "Manage in the panel"
-msgstr ""
+msgstr "Kelola di panel admin"
 
 #: modules/johncms/downloads/templates/public/index.twig:40
 msgid "Browse the catalogue and download the files you need."
-msgstr ""
+msgstr "Jelajahi katalog dan unduh berkas yang Anda perlukan."
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d subsection"
 msgid_plural "%d subsections"
-msgstr[0] ""
+msgstr[0] "%d subbagian"
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
+msgstr[0] "%d bagian"
 
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Sections"
@@ -1220,33 +1220,33 @@ msgstr "menurun"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in descending order"
-msgstr ""
+msgstr "Urutkan secara menurun"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in ascending order"
-msgstr ""
+msgstr "Urutkan secara menaik"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "The section is empty"
-msgstr ""
+msgstr "Bagian ini kosong"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "Files of the section will appear here."
-msgstr ""
+msgstr "Berkas dari bagian ini akan tampil di sini."
 
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
 #: modules/johncms/downloads/templates/public/view.twig:27
 msgid "In the section"
-msgstr ""
+msgstr "Di bagian"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "No new files"
-msgstr ""
+msgstr "Belum ada berkas baru"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "Files added in the last three days appear here."
-msgstr ""
+msgstr "Berkas yang ditambahkan dalam tiga hari terakhir akan tampil di sini."
 
 #: modules/johncms/downloads/templates/public/search.twig:27
 msgid "Search query"
@@ -1258,15 +1258,15 @@ msgstr "Cari berdasarkan deskripsi"
 
 #: modules/johncms/downloads/templates/public/search.twig:44
 msgid "Found"
-msgstr ""
+msgstr "Ditemukan"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Nothing found"
-msgstr ""
+msgstr "Tidak ada hasil"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Try another word or search in the descriptions too."
-msgstr ""
+msgstr "Coba kata lain atau cari juga dalam deskripsi."
 
 #: modules/johncms/downloads/templates/public/search.twig:47
 msgid "New Search"
@@ -1274,11 +1274,11 @@ msgstr "Cari lagi"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "Search the files"
-msgstr ""
+msgstr "Cari berkas"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "By the name of a file, without regard to case; from 2 to 64 characters."
-msgstr ""
+msgstr "Cari berdasarkan nama berkas tanpa membedakan huruf besar dan kecil. Masukkan 2 hingga 64 karakter."
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 #: modules/johncms/downloads/templates/public/top-users.twig:23
@@ -1287,7 +1287,7 @@ msgstr "Daftar kosong"
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 msgid "The top fills up as files are downloaded."
-msgstr ""
+msgstr "Daftar teratas terisi seiring berkas diunduh."
 
 #: modules/johncms/downloads/templates/public/top-users.twig:18
 msgid "Users"
@@ -1295,19 +1295,19 @@ msgstr "Pengguna"
 
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "Users who upload files appear here."
-msgstr ""
+msgstr "Pengguna yang mengunggah berkas akan tampil di sini."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:21
 msgid "File “%s” is uploaded"
-msgstr ""
+msgstr "Berkas “%s” telah diunggah"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:24
 msgid "It appears in the downloads once a moderator accepts it."
-msgstr ""
+msgstr "Berkas akan tampil di Unduhan setelah disetujui moderator."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:26
 msgid "It is already in the section “%s”."
-msgstr ""
+msgstr "Berkas sudah ada di bagian “%s”."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:42
 msgid "Upload more"
@@ -1315,11 +1315,11 @@ msgstr "Upload lagi"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:44
 msgid "Open the file"
-msgstr ""
+msgstr "Buka berkas"
 
 #: modules/johncms/downloads/templates/public/upload.twig:33
 msgid "Choose the file again: the browser does not keep it after an error."
-msgstr ""
+msgstr "Pilih kembali berkas. Peramban tidak menyimpan pilihan berkas setelah terjadi kesalahan."
 
 #: modules/johncms/downloads/templates/public/upload.twig:42
 msgid "Choose file"
@@ -1327,73 +1327,73 @@ msgstr "Pilih file"
 
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Up to %d KB."
-msgstr ""
+msgstr "Maksimal %d KB."
 
 #: modules/johncms/downloads/templates/public/upload.twig:52
 msgid "A moderator checks the file before it appears in the downloads."
-msgstr ""
+msgstr "Moderator akan memeriksa berkas sebelum ditampilkan di Unduhan."
 
 #: modules/johncms/downloads/templates/public/upload.twig:57
 msgid "Names"
-msgstr ""
+msgstr "Penamaan"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "The title on the site; the name of the file if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Judul yang ditampilkan di situs. Jika kosong, nama berkas akan digunakan. Maksimal 200 karakter."
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
-msgstr ""
+msgstr "Nama berkas di disk tanpa ekstensi. Jika kosong, nama asli akan digunakan. Maksimal 100 karakter."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "The text of the download link. Up to 200 characters."
-msgstr ""
+msgstr "Teks tautan unduhan. Maksimal 200 karakter."
 
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
-msgstr ""
+msgstr "Tangkapan layar dan deskripsi"
 
 #: modules/johncms/downloads/templates/public/upload.twig:68
 msgid "Optional. More screenshots can be added on the page of the file."
-msgstr ""
+msgstr "Opsional. Anda dapat menambahkan tangkapan layar lain di halaman berkas."
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "No files yet"
-msgstr ""
+msgstr "Belum ada berkas"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "Files this user uploads appear here."
-msgstr ""
+msgstr "Berkas yang diunggah pengguna ini akan tampil di sini."
 
 #: modules/johncms/downloads/templates/public/view.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "diterbitkan %s"
 
 #: modules/johncms/downloads/templates/public/view.twig:37
 msgid "Awaiting moderation"
-msgstr ""
+msgstr "Menunggu moderasi"
 
 #: modules/johncms/downloads/templates/public/view.twig:81
 msgid "Manage"
-msgstr ""
+msgstr "Kelola"
 
 #: modules/johncms/downloads/templates/public/view.twig:86
 #: modules/johncms/downloads/templates/public/view.twig:87
 msgid "Screenshot:"
-msgstr ""
+msgstr "Tangkapan layar:"
 
 #: modules/johncms/downloads/templates/public/view.twig:97
 msgid "File properties"
-msgstr ""
+msgstr "Properti berkas"
 
 #: modules/johncms/downloads/templates/public/view.twig:140
 msgid "One more file"
 msgid_plural "%d more files"
-msgstr[0] ""
+msgstr[0] "Satu berkas lagi"
 
 #: modules/johncms/downloads/templates/public/view.twig:161
 msgid "Uploaded by"
-msgstr ""
+msgstr "Diunggah oleh"
 
 #: modules/johncms/downloads/templates/public/view.twig:177
 msgid "Rating"
@@ -1402,20 +1402,20 @@ msgstr "Peringkat"
 #: modules/johncms/downloads/templates/public/view.twig:181
 #: modules/johncms/downloads/templates/public/view.twig:190
 msgid "Like"
-msgstr ""
+msgstr "Suka"
 
 #: modules/johncms/downloads/templates/public/view.twig:184
 #: modules/johncms/downloads/templates/public/view.twig:191
 msgid "Dislike"
-msgstr ""
+msgstr "Tidak suka"
 
 #: modules/johncms/downloads/templates/public/view.twig:197
 msgid "%d%% approve"
-msgstr ""
+msgstr "%d%% menyukai"
 
 #: modules/johncms/downloads/templates/public/view.twig:199
 msgid "No votes yet"
-msgstr ""
+msgstr "Belum ada suara"
 
 #: modules/johncms/downloads/templates/public/view.twig:208
 msgid "Remove from Favorites"

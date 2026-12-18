@@ -3,5 +3,9 @@
   'plural-forms' => 'nplurals=1; plural=0;',
   'messages' => 
   array (
+    '' => 
+    array (
+      'Site sections' => 'Bagian situs',
+    ),
   ),
 );
