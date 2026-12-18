@@ -211,6 +211,38 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         self::assertSame('', DownloadFile::query()->whereKey($id)->value('text'));
     }
 
+    public function testARenamedFileKeepsItsAddressUnlessAnotherIsTyped(): void
+    {
+        $id = $this->file();
+        $category = (int) DownloadFile::query()->whereKey($id)->value('refid');
+        DownloadFile::query()->whereKey($id)->update(['slug' => 'a-file']);
+        Fixture::insert('download__files', ['type' => 2, 'refid' => $category, 'name' => 'other.zip', 'dir' => $this->directory, 'rus_name' => 'Other', 'slug' => 'other']);
+        $moderator = FunctionalUserFactory::createSupervisor();
+        $url = '/admin/downloads/files/' . $id;
+
+        $this->postForm($url, ['title' => 'Renamed', 'slug' => 'a-file'], $moderator);
+        self::assertSame('a-file', DownloadFile::query()->whereKey($id)->value('slug'), 'A rename keeps the address.');
+
+        $this->postForm($url, ['title' => 'Renamed', 'slug' => 'WinAMP 1.10'], $moderator);
+        self::assertSame('winamp-110', DownloadFile::query()->whereKey($id)->value('slug'));
+
+        $refused = $this->postForm($url, ['title' => 'Renamed', 'slug' => 'other'], $moderator);
+        self::assertSame(200, $refused->getStatusCode());
+        self::assertStringContainsString('Такой адрес уже есть у другого файла этого раздела.', (string) $refused->getContent());
+        self::assertSame('winamp-110', DownloadFile::query()->whereKey($id)->value('slug'));
+
+        $this->postForm($url, ['title' => 'Renamed', 'slug' => 'x', 'slug_linked' => '1'], $moderator);
+        self::assertSame('renamed', DownloadFile::query()->whereKey($id)->value('slug'), 'Linked to the title, it follows the title.');
+    }
+
+    public function testTheFormsMakeAnAddressOfATitle(): void
+    {
+        $response = $this->postForm('/admin/downloads/slug', ['name' => 'Белка и стрелка'], FunctionalUserFactory::createSupervisor());
+
+        self::assertSame(200, $response->getStatusCode());
+        self::assertSame(['slug' => 'belka-i-strelka'], json_decode((string) $response->getContent(), true));
+    }
+
     public function testAFileIsDeletedOnlyByTheFormOfTheDialog(): void
     {
         $id = $this->file();

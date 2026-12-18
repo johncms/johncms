@@ -22,6 +22,9 @@ use Johncms\Validator\ValidatorInterface;
  *
  * Who may upload into it and what is set only by whoever may decide it; for anybody else the
  * rules of the category stay as they are.
+ *
+ * The address is made from the title while it is linked to it or left empty. A typed one is kept
+ * as it is: when it is taken, the form says so instead of adding a number to it.
  */
 final readonly class SaveDownloadCategoryUseCase
 {
@@ -55,6 +58,9 @@ final readonly class SaveDownloadCategoryUseCase
             $result = $result->withError('parent', __('The directory does not exist'));
         }
 
+        $slug = $this->typedSlug($form);
+        $result = $this->checkSlug($slug, $form->parentId, null, $result);
+
         $fields = $this->validated($form, $maySetRules, null, $result);
         $directory = $baseDirectory . \DS . $folder;
 
@@ -68,7 +74,7 @@ final readonly class SaveDownloadCategoryUseCase
             'dir'   => $directory,
             'name'  => $folder,
             'sort'  => time(),
-            'slug'  => $this->slugs->generateUniqueCategorySlug($fields['rus_name'], $form->parentId),
+            'slug'  => $slug !== '' ? $slug : $this->slugs->generateUniqueCategorySlug($fields['rus_name'], $form->parentId),
             'field' => $fields['field'] ?? 0,
             'text'  => $fields['text'] ?? '',
         ]);
@@ -79,10 +85,36 @@ final readonly class SaveDownloadCategoryUseCase
      */
     public function update(DownloadCategory $category, CategoryFormDTO $form, bool $maySetRules): void
     {
-        $fields = $this->validated($form, $maySetRules, $category, new ValidationResult());
-        $fields['slug'] = $this->slugs->generateUniqueCategorySlug($fields['rus_name'], (int) $category->refid, $category->id);
+        $slug = $this->typedSlug($form);
+        $result = $this->checkSlug($slug, (int) $category->refid, $category, new ValidationResult());
+
+        $fields = $this->validated($form, $maySetRules, $category, $result);
+        $fields['slug'] = $slug !== '' ? $slug : $this->slugs->generateUniqueCategorySlug($fields['rus_name'], (int) $category->refid, $category->id);
 
         $this->categories->update($category, $fields);
+    }
+
+    /** The address as it was typed; empty when it is to be made from the title. */
+    private function typedSlug(CategoryFormDTO $form): string
+    {
+        return $form->slugLinked ? '' : $this->slugs->normalize($form->slug);
+    }
+
+    private function checkSlug(string $slug, int $parentId, ?DownloadCategory $category, ValidationResult $result): ValidationResult
+    {
+        if ($slug === '' || ($category !== null && $slug === $category->slug)) {
+            return $result;
+        }
+
+        if ($this->slugs->isReservedCategorySlug($slug)) {
+            return $result->withError('slug', __('This address belongs to a page of the downloads: choose another one.'));
+        }
+
+        if ($this->slugs->isCategorySlugTaken($slug, $parentId, $category?->id)) {
+            return $result->withError('slug', __('Another section in the same place already has this address.'));
+        }
+
+        return $result;
     }
 
     /**

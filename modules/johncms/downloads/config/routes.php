@@ -6,6 +6,7 @@ use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryFormControll
 use Johncms\Modules\Downloads\Application\Controllers\Admin\CategoryOrderController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DeleteCategoryController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsSettingsController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\DownloadsSlugController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\FileAttachmentsController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\FileBulkController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\FileController;
@@ -99,6 +100,8 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/downloads/categories/new', [CategoryFormController::class, 'store'])->name('downloads.admin.categories.store');
         $r->get('/admin/downloads/categories/{id:number}/edit', [CategoryFormController::class, 'edit'])->name('downloads.admin.categories.edit');
         $r->post('/admin/downloads/categories/{id:number}/edit', [CategoryFormController::class, 'update'])->name('downloads.admin.categories.update');
+        // The address the forms make of a title while it is typed.
+        $r->post('/admin/downloads/slug', DownloadsSlugController::class)->name('downloads.admin.slug');
         $r->post('/admin/downloads/categories/{id:number}/order', CategoryOrderController::class)->name('downloads.admin.categories.order');
         $r->get('/admin/downloads/categories/{id:number}/delete', [DeleteCategoryController::class, 'index'])->name('downloads.admin.categories.delete');
         $r->post('/admin/downloads/categories/{id:number}/delete', [DeleteCategoryController::class, 'delete'])->name('downloads.admin.categories.delete.run');

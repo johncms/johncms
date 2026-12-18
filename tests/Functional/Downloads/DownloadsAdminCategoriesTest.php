@@ -147,6 +147,44 @@ final class DownloadsAdminCategoriesTest extends FunctionalTestCase
         self::assertSame('mp3, aac', $saved->text);
     }
 
+    public function testARenamedSectionKeepsItsAddressUnlessAnotherIsTyped(): void
+    {
+        $category = $this->category('Music', 'music', 0, $this->directory);
+        $url = '/admin/downloads/categories/' . $category . '/edit';
+        $manual = ['slug_binding_present' => '1'];
+
+        $this->postForm($url, ['title' => 'Songs', 'slug' => 'music'] + $manual, $this->moderator);
+        self::assertSame('music', DownloadCategory::query()->whereKey($category)->value('slug'), 'A rename keeps the address.');
+
+        $this->postForm($url, ['title' => 'Songs', 'slug' => 'Best Songs'] + $manual, $this->moderator);
+        self::assertSame('best-songs', DownloadCategory::query()->whereKey($category)->value('slug'), 'A typed address is written the way an address is.');
+
+        $this->postForm($url, ['title' => 'Songs', 'slug' => 'whatever', 'slug_linked' => '1'] + $manual, $this->moderator);
+        self::assertSame('songs', DownloadCategory::query()->whereKey($category)->value('slug'), 'Linked to the title, it follows the title.');
+
+        $this->postForm($url, ['title' => 'Melodies', 'slug' => ''] + $manual, $this->moderator);
+        self::assertSame('melodies', DownloadCategory::query()->whereKey($category)->value('slug'), 'Left empty, it is made from the title.');
+    }
+
+    public function testATakenOrReservedAddressIsRefusedInsteadOfNumbered(): void
+    {
+        $this->category('Games', 'games', 0, $this->directory);
+        $category = $this->category('Music', 'music', 0, $this->directory);
+        DownloadCategory::query()->where('name', 'games')->update(['slug' => 'games']);
+        DownloadCategory::query()->whereKey($category)->update(['slug' => 'music']);
+        $url = '/admin/downloads/categories/' . $category . '/edit';
+
+        foreach (['games' => 'Такой адрес уже есть у другого раздела', 'top' => 'Этот адрес занят страницей загрузок'] as $slug => $message) {
+            $response = $this->postForm($url, ['title' => 'Music', 'slug' => $slug, 'slug_binding_present' => '1'], $this->moderator);
+
+            self::assertSame(Response::HTTP_OK, $response->getStatusCode());
+            $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+            self::assertNotNull($page->querySelector('#category-slug.is-invalid'));
+            self::assertStringContainsString($message, (string) $page->querySelector('#category-slug')?->parentElement?->parentElement?->textContent);
+            self::assertSame('music', DownloadCategory::query()->whereKey($category)->value('slug'));
+        }
+    }
+
     public function testCategoriesAreReorderedOnTheirLevel(): void
     {
         $upper = $this->category('Upper', 'upper', 0, $this->directory, 1);

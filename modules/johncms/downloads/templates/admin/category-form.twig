@@ -5,14 +5,15 @@
 
     @var string form_action
     @var bool   is_new
-    @var array  fields          parent, title, folder, description, uploads_allowed, extensions.
+    @var array  fields          parent, title, folder, description, uploads_allowed, extensions, slug, slug_linked.
     @var array  errors          Field => messages, from the last attempt.
     @var list   parents         id, title — the top level and every category; empty for a saved one.
     @var bool   can_set_rules   The visitor may decide who uploads into the category and what.
     @var string extensions      Every extension a category may allow, joined into one line.
-    @var array  facts           id, directory, slug, subcategories, files; null for a new one.
+    @var array  facts           id, directory, subcategories, files; null for a new one.
     @var string site_url        The category on the site; empty for a new one.
     @var string list_url        The tree of the downloads.
+    @var string slug_url        Makes the address of a title while it is typed.
     @var string success_message Empty unless a save has just succeeded.
 #}
 {% extends '@admin/layouts/default.twig' %}
@@ -47,6 +48,21 @@
                                 <div class="form-text">{{ __('Left empty, the section is shown under the name of its folder.') }}</div>
                             {% endif %}
                         </div>
+                        {% include '@admin/components/ui/slug-field.twig' with {
+                            label: __('Address'),
+                            source: 'title',
+                            field_name: 'slug',
+                            id: 'category-slug',
+                            value: fields.slug,
+                            linked: fields.slug_linked,
+                            slug_url: slug_url,
+                            maxlength: 200,
+                            pattern: '[A-Za-z0-9\\-]*',
+                            errors: errors.slug|default([]),
+                            hint: is_new
+                                ? __('Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it.')
+                                : __('Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working.'),
+                        } only %}
                         <div>
                             <label class="form-label" for="category-description">{{ __('Description') }}</label>
                             <textarea class="form-control{{ errors.description is defined ? ' is-invalid' }}" id="category-description" name="description" rows="4" maxlength="500">{{ fields.description }}</textarea>
@@ -114,7 +130,6 @@
                             {% include '@admin/components/ui/facts.twig' with {items: [
                                 {label: 'ID', value: '#' ~ facts.id},
                                 {label: __('Folder'), value: facts.directory},
-                                {label: __('Address'), value: facts.slug},
                                 {label: __('Subsections'), value: facts.subcategories|format_number},
                                 {label: __('Files'), value: facts.files|format_number},
                             ]} only %}

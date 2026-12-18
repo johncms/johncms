@@ -423,6 +423,12 @@
         2 => '%s файлов',
         3 => '%s файла',
       ),
+      'This address belongs to a page of the downloads: choose another one.' => 'Этот адрес занят страницей загрузок: выберите другой.',
+      'Another section in the same place already has this address.' => 'Такой адрес уже есть у другого раздела на этом же уровне.',
+      'Another file of this section already has this address.' => 'Такой адрес уже есть у другого файла этого раздела.',
+      'Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it.' => 'Его часть адреса на сайте: латинские буквы, цифры и дефисы. Пока поле связано с заголовком, адрес строится из него.',
+      'Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working.' => 'Его часть адреса на сайте: латинские буквы, цифры и дефисы. Вместе с ним меняются адреса подразделов и файлов, а старые ссылки перестают работать.',
+      'Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working.' => 'Его часть адреса на сайте перед номером файла: латинские буквы, цифры и дефисы. Если его изменить, старые ссылки перестанут работать.',
       'Only latin letters, digits, hyphens and underscores' => 'Только латинские буквы, цифры, дефисы и подчёркивания',
     ),
     'column' => 

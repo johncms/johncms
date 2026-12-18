@@ -66,6 +66,7 @@ final readonly class FileController
             title: (string) $file->rus_name,
             linkText: (string) $file->text,
             description: (string) $file->about,
+            slug: (string) $file->slug,
         ), []);
     }
 
@@ -76,6 +77,8 @@ final readonly class FileController
             title: $request->body('title'),
             linkText: $request->body('link_text'),
             description: $request->body('description'),
+            slug: $request->body('slug'),
+            slugLinked: $request->hasBody('slug_linked'),
         );
 
         // The browser cannot give the files back to a refused form, so they are kept anyway.
@@ -232,7 +235,10 @@ final readonly class FileController
                 'title'       => $form->title,
                 'link_text'   => $form->linkText,
                 'description' => $form->description,
+                'slug'        => $form->slug,
+                'slug_linked' => $form->slugLinked,
             ],
+            'slug_url'        => '/admin/downloads/slug',
             'errors'          => $errors,
             'screenshots'     => $screenshots,
             'attachments'     => $attachments,

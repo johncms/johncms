@@ -1,16 +1,22 @@
-{# Shared name/code binding; without JavaScript the ordinary code input stays editable. #}
-<div class="admin-slug-field" data-slug-field data-source="name" data-url="{{ slug_url }}"
+{#
+    Shared name/code binding; without JavaScript the ordinary code input stays editable.
+    @var string source     The name of the input the code is made from; name by default.
+    @var string field_name The name of the code input; code by default.
+    @var string id         The id of the code input; code by default.
+#}
+{% set id = id|default('code') %}
+<div class="admin-slug-field" data-slug-field data-source="{{ source|default('name') }}" data-url="{{ slug_url }}"
      data-error="{{ d__('system', 'Could not generate the code. Try again or turn off the link to the name to enter it manually.') }}">
-    <label class="form-label" for="code">{{ label }}</label>
+    <label class="form-label" for="{{ id }}">{{ label }}</label>
     <input type="hidden" name="slug_binding_present" value="1">
     <input type="checkbox" name="slug_linked" value="1"{% if linked is not defined or linked %} checked{% endif %} data-slug-linked hidden>
-    <button class="btn admin-slug-action admin-slug-link" type="button" data-slug-toggle data-slug-control hidden aria-controls="code"
+    <button class="btn admin-slug-action admin-slug-link" type="button" data-slug-toggle data-slug-control hidden aria-controls="{{ id }}"
             data-linked-title="{{ d__('system', 'Disconnect from name') }}" data-manual-title="{{ d__('system', 'Link to name') }}">
         <span data-slug-linked-icon>{% include '@admin/components/ui/icon.twig' with {name: 'link', size: 16} only %}</span>
         <span data-slug-manual-icon hidden>{% include '@admin/components/ui/icon.twig' with {name: 'unlink', size: 16} only %}</span>
     </button>
     <div class="admin-slug-input position-relative">
-        <input type="text" name="code" class="form-control font-monospace pe-5{{ errors|default([]) ? ' is-invalid' : '' }}" id="code" value="{{ value }}" maxlength="255" pattern="{{ pattern|default('[\\w.+\\-]*') }}"{% if required|default(false) %} required{% endif %} data-slug-input aria-describedby="code-help code-status">
+        <input type="text" name="{{ field_name|default('code') }}" class="form-control font-monospace pe-5{{ errors|default([]) ? ' is-invalid' : '' }}" id="{{ id }}" value="{{ value }}" maxlength="{{ maxlength|default(255) }}" pattern="{{ pattern|default('[\\w.+\\-]*') }}"{% if required|default(false) %} required{% endif %} data-slug-input aria-describedby="{{ id }}-help {{ id }}-status">
         <button class="btn admin-slug-action admin-slug-refresh" type="button" data-slug-refresh data-slug-control hidden
                 title="{{ d__('system', 'Generate code from name') }}" aria-label="{{ d__('system', 'Generate code from name') }}">
             {% include '@admin/components/ui/icon.twig' with {name: 'refresh-cw', size: 16} only %}
@@ -21,6 +27,6 @@
         </span>
     </div>
     {% include '@theme/components/field-errors.twig' with {errors: errors|default([])} only %}
-    <div class="form-text" id="code-help">{{ hint }}</div>
-    <div class="form-text" id="code-status" role="status" data-slug-status hidden></div>
+    <div class="form-text" id="{{ id }}-help">{{ hint }}</div>
+    <div class="form-text" id="{{ id }}-status" role="status" data-slug-status hidden></div>
 </div>

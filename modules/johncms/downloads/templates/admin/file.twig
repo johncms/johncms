@@ -8,7 +8,7 @@
                                       thumb, icon, size, date, downloads, rating (plus, minus),
                                       comments, awaiting, accept (the action of the button, or null),
                                       missing.
-    @var array        fields          title, link_text, description.
+    @var array        fields          title, slug, slug_linked, link_text, description.
     @var list         errors          Why the last save was refused, in full or in part.
     @var list         done            What that save did all the same.
     @var list         screenshots     name, url, preview, delete_url.
@@ -16,6 +16,7 @@
     @var string       extensions      What an additional file may be, joined into one line.
     @var string       accept          The same, as the attribute of a field of files.
     @var array        upload_limit    bytes, label — the largest file PHP takes; 0 and empty for none.
+    @var string       slug_url        Makes the address of a title while it is typed.
     @var string       action_url
     @var string       attachment_url
     @var string       site_url
@@ -103,6 +104,18 @@
                             <label class="form-label" for="file-title">{{ __('Name for display') }}</label>
                             <input type="text" class="form-control form-control-lg" id="file-title" name="title" value="{{ fields.title }}" maxlength="200" required>
                         </div>
+                        {% include '@admin/components/ui/slug-field.twig' with {
+                            label: __('Address'),
+                            source: 'title',
+                            field_name: 'slug',
+                            id: 'file-slug',
+                            value: fields.slug,
+                            linked: fields.slug_linked,
+                            slug_url: slug_url,
+                            maxlength: 200,
+                            pattern: '[A-Za-z0-9\\-]*',
+                            hint: __('Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working.'),
+                        } only %}
                         <div>
                             <label class="form-label" for="file-link-text">{{ __('Link text') }}</label>
                             <input type="text" class="form-control" id="file-link-text" name="link_text" value="{{ fields.link_text }}" maxlength="200" aria-describedby="file-link-text-hint">

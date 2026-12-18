@@ -10,6 +10,9 @@ use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 
 final readonly class DownloadSlugService
 {
+    /** Room is left in the column for the suffix of a taken address. */
+    public const int MAX_LENGTH = 200;
+
     // The addresses of the public pages of the downloads: a section named so would be hidden by them.
     private const RESERVED_CATEGORY_SLUGS = [
         'new',
@@ -31,9 +34,33 @@ final readonly class DownloadSlugService
     ) {
     }
 
+    /** What a typed address becomes in the address: latin letters, digits and hyphens. */
+    public function normalize(string $slug): string
+    {
+        return rtrim(mb_substr(Str::slug($slug), 0, self::MAX_LENGTH), '-');
+    }
+
+    /** A section under this address would be hidden by a page of the downloads. */
+    public function isReservedCategorySlug(string $slug): bool
+    {
+        return in_array($slug, self::RESERVED_CATEGORY_SLUGS, true);
+    }
+
+    public function isCategorySlugTaken(string $slug, int $parentId, ?int $excludeId = null): bool
+    {
+        $category = $this->categoryRepository->findByParentAndSlug($parentId, $slug);
+
+        return $category !== null && $category->id !== $excludeId;
+    }
+
+    public function isFileSlugTaken(string $slug, int $categoryId, ?int $excludeId = null): bool
+    {
+        return $this->fileRepository->existsByCategoryAndSlug($categoryId, $slug, $excludeId);
+    }
+
     public function generateUniqueCategorySlug(string $name, int $parentId, ?int $excludeId = null): string
     {
-        $baseSlug = Str::slug($name);
+        $baseSlug = $this->normalize($name);
         if ($baseSlug === '') {
             $baseSlug = 'section';
         }
@@ -57,7 +84,7 @@ final readonly class DownloadSlugService
 
     public function generateUniqueFileSlug(string $name, int $categoryId, ?int $excludeId = null): string
     {
-        $baseSlug = Str::slug($name);
+        $baseSlug = $this->normalize($name);
         if ($baseSlug === '') {
             $baseSlug = 'file';
         }

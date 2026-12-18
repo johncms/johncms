@@ -1596,6 +1596,31 @@ msgstr[1] "%s файла"
 msgstr[2] "%s файлов"
 msgstr[3] "%s файла"
 
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:110
+msgid "This address belongs to a page of the downloads: choose another one."
+msgstr "Этот адрес занят страницей загрузок: выберите другой."
+
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:114
+msgid "Another section in the same place already has this address."
+msgstr "Такой адрес уже есть у другого раздела на этом же уровне."
+
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:38
+msgid "Another file of this section already has this address."
+msgstr "Такой адрес уже есть у другого файла этого раздела."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Его часть адреса на сайте: латинские буквы, цифры и дефисы. Пока поле связано с заголовком, адрес строится из него."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:64
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working."
+msgstr "Его часть адреса на сайте: латинские буквы, цифры и дефисы. Вместе с ним меняются адреса подразделов и файлов, а старые ссылки перестают работать."
+
+#: modules/johncms/downloads/templates/admin/file.twig:117
+msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
+msgstr "Его часть адреса на сайте перед номером файла: латинские буквы, цифры и дефисы. Если его изменить, старые ссылки перестанут работать."
+
+
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:53
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "Only latin letters, digits, hyphens and underscores"

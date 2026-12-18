@@ -28,6 +28,8 @@ final readonly class CategoryFormController
 {
     private const string LIST_URL = DownloadsAdminTabs::SECTIONS_URL;
 
+    private const string SLUG_URL = '/admin/downloads/slug';
+
     public function __construct(
         private NavChain $navChain,
         private AccessCheckerInterface $accessChecker,
@@ -46,7 +48,7 @@ final readonly class CategoryFormController
 
     public function store(Request $request): ViewResponse
     {
-        $form = $this->fromRequest($request, $request->bodyInt('parent'));
+        $form = $this->fromRequest($request, $request->bodyInt('parent'), linkedByDefault: true);
 
         try {
             $category = $this->saveCategory->create($form, $this->maySetRules());
@@ -69,13 +71,16 @@ final readonly class CategoryFormController
             description: (string) $category->desc,
             uploadsAllowed: (bool) $category->field,
             extensions: (string) $category->text,
+            slug: (string) $category->slug,
+            // A saved section keeps its address when it is renamed.
+            slugLinked: false,
         ), []);
     }
 
     public function update(Request $request, int $id): ViewResponse
     {
         $category = $this->category($id);
-        $form = $this->fromRequest($request, (int) $category->refid);
+        $form = $this->fromRequest($request, (int) $category->refid, linkedByDefault: false);
 
         try {
             $this->saveCategory->update($category, $form, $this->maySetRules());
@@ -97,7 +102,7 @@ final readonly class CategoryFormController
         return $this->accessChecker->allows(DownloadsPermissions::UPLOAD_RULES_MANAGE);
     }
 
-    private function fromRequest(Request $request, int $parentId): CategoryFormDTO
+    private function fromRequest(Request $request, int $parentId, bool $linkedByDefault): CategoryFormDTO
     {
         return new CategoryFormDTO(
             parentId: $parentId,
@@ -106,6 +111,8 @@ final readonly class CategoryFormController
             description: $request->body('description'),
             uploadsAllowed: $request->hasBody('uploads_allowed'),
             extensions: $request->body('extensions'),
+            slug: $request->body('slug'),
+            slugLinked: $request->hasBody('slug_binding_present') ? $request->hasBody('slug_linked') : $linkedByDefault,
         );
     }
 
@@ -150,7 +157,6 @@ final readonly class CategoryFormController
             'facts'       => [
                 'id'            => $category->id,
                 'directory'     => $category->dir,
-                'slug'          => (string) $category->slug,
                 'subcategories' => $this->categories->countChildren($category->id),
                 'files'         => $this->categories->countFiles($category->id),
             ],
@@ -174,11 +180,14 @@ final readonly class CategoryFormController
                 'description'     => $form->description,
                 'uploads_allowed' => $form->uploadsAllowed,
                 'extensions'      => $form->extensions,
+                'slug'            => $form->slug,
+                'slug_linked'     => $form->slugLinked,
             ],
             'errors'          => $errors,
             'can_set_rules'   => $this->maySetRules(),
             'extensions'      => CategoryUploadRules::format(CategoryUploadRules::EXTENSIONS),
             'list_url'        => self::LIST_URL,
+            'slug_url'        => self::SLUG_URL,
             'success_message' => (string) $this->session->getFlash('success_message'),
         ]);
     }
