@@ -6,6 +6,7 @@ namespace Johncms\Modules\Downloads\Application\Notifications;
 
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
+use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\Notifications\SystemNotification;
 use Johncms\Notifications\SystemNotificationProviderInterface;
@@ -30,7 +31,7 @@ final readonly class ModerationNotificationProvider implements SystemNotificatio
         $count = $this->files->countAwaitingModeration();
 
         if ($count > 0) {
-            yield new SystemNotification('downloads_mod', d__('downloads', 'Downloads on moderation'), '/admin/downloads/moderation', $count, icon: 'download');
+            yield new SystemNotification('downloads_mod', d__('downloads', 'Downloads on moderation'), FileListControlsMapper::AWAITING_URL, $count, icon: 'download');
         }
     }
 }

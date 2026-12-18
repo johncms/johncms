@@ -25,6 +25,9 @@ final readonly class FileListControlsMapper
     /** Where the page of one file lives, by its id. */
     public const string FILE_PATH = '/admin/downloads/files';
 
+    /** The queue of the moderators: the list narrowed to the files waiting for one. */
+    public const string AWAITING_URL = self::PATH . '?status=awaiting';
+
     public function __construct(
         private CategoryTreeRowMapper $tree,
         private ListFilterControl $control,

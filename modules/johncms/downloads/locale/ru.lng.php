@@ -245,7 +245,6 @@
       'Update counters' => 'Обновление счетчиков',
       'The numbers of files shown beside the sections are counted again.' => 'Числа файлов рядом с разделами будут пересчитаны.',
       'The records of the files and folders deleted from the disk are removed from the whole downloads.' => 'Записи о файлах и папках, удалённых с диска, будут убраны из всех загрузок.',
-      'There are no files awaiting moderation' => 'Нет файлов, ожидающих модерации',
       'Save' => 'Сохранить',
       'Comments' => 'Комментарии',
       'Comments in the downloads' => 'Комментарии в загрузках',
@@ -346,7 +345,6 @@
       'No votes yet' => 'Голосов пока нет',
       'Remove from Favorites' => 'Удалить из избранного',
       'Add to Favorites' => 'В избранное',
-      'Moderation' => 'Модерация',
       'Maintenance' => 'Обслуживание',
       '%s download' => 
       array (
@@ -403,6 +401,14 @@
       'Select all files on this page' => 'Выбрать все файлы на странице',
       'Select files' => 'Выбор файлов',
       'Select file: %s' => 'Выбрать файл: %s',
+      '%s file is waiting for moderation.' => 
+      array (
+        0 => '%s файл ждёт модерации.',
+        1 => '%s файла ждут модерации.',
+        2 => '%s файлов ждут модерации.',
+        3 => '%s файла ждут модерации.',
+      ),
+      'Show them' => 'Показать',
     ),
     'column' => 
     array (

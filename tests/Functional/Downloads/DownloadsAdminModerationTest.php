@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Downloads;
 
+use Dom\HTMLDocument;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
@@ -14,9 +15,9 @@ use Tests\Support\Fixture;
 use Tests\Support\FunctionalUserFactory;
 
 /**
- * The queue of the moderators in the panel: it asks for the entrance and the permission of the
- * module, a file is accepted by a form, and deleting one or accepting them all goes through a
- * dialog of the panel.
+ * The queue of the moderators is the list of the files narrowed to those waiting: the list tells
+ * how many wait and leads there, a file is accepted from its row and the whole queue after a
+ * dialog of the panel. The page of its own is gone.
  */
 final class DownloadsAdminModerationTest extends FunctionalTestCase
 {
@@ -41,55 +42,73 @@ final class DownloadsAdminModerationTest extends FunctionalTestCase
         parent::tearDown();
     }
 
-    public function testThePanelRequiresBothPermissions(): void
+    public function testThePageOfTheQueueIsGone(): void
     {
-        $response = $this->handleRequest('/admin/downloads/moderation', cookies: $this->actingAs($this->moderator));
-        self::assertSame(Response::HTTP_OK, $response->getStatusCode());
-        self::assertSame(Response::HTTP_NOT_FOUND, $this->handleRequest('/admin/downloads/moderation/999999/delete', cookies: $this->actingAs($this->moderator))->getStatusCode());
-
-        $downloadsModerator = FunctionalUserFactory::createWithPermissions([DownloadsPermissions::MODERATE]);
-        self::assertSame(Response::HTTP_FORBIDDEN, $this->handleRequest('/admin/downloads/moderation', cookies: $this->actingAs($downloadsModerator))->getStatusCode());
+        self::assertSame(Response::HTTP_NOT_FOUND, $this->handleRequest('/admin/downloads/moderation', cookies: $this->actingAs($this->moderator))->getStatusCode());
     }
 
-    public function testTheQueueListsFilesAndAcceptsOneByPost(): void
+    public function testTheListTellsHowManyWaitAndLeadsToThem(): void
+    {
+        $this->pendingFile('waiting.zip', 'Waiting');
+        $this->pendingFile('another.zip', 'Another');
+
+        $list = $this->document('/admin/downloads');
+        $queue = $list->querySelector('.admin-downloads-queue');
+        self::assertNotNull($queue);
+        self::assertStringContainsString('2', (string) $queue->textContent);
+        self::assertNotNull($queue->querySelector('a[href="/admin/downloads?status=awaiting"]'));
+
+        $shown = $this->document('/admin/downloads?status=awaiting')->querySelector('.admin-downloads-queue');
+        self::assertNotNull($shown);
+        self::assertNotNull($shown->querySelector('a[href="/admin/downloads/files/accept-all"][data-admin-modal]'), 'Shown, the queue is accepted at once.');
+        self::assertNull($shown->querySelector('a[href="/admin/downloads?status=awaiting"]'));
+    }
+
+    public function testNothingIsSaidWhenNothingWaits(): void
+    {
+        Fixture::insert('download__files', ['type' => 2, 'name' => 'done.zip', 'dir' => $this->directory, 'rus_name' => 'Done']);
+
+        self::assertNull($this->document('/admin/downloads')->querySelector('.admin-downloads-queue'));
+    }
+
+    public function testAFileIsAcceptedFromItsRow(): void
     {
         $id = $this->pendingFile('waiting.zip', 'Waiting');
-        $body = (string) $this->handleRequest('/admin/downloads/moderation', cookies: $this->actingAs($this->moderator))->getContent();
-        self::assertStringContainsString('Waiting', $body);
 
-        $response = $this->postForm('/admin/downloads/moderation/' . $id . '/accept', [], $this->moderator);
-        self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
+        $response = $this->postForm('/admin/downloads/files/' . $id . '/accept', [], $this->moderator);
+
+        self::assertSame('/admin/downloads?status=awaiting', $response->headers->get('Location'), 'Without a list to return to, the queue.');
         self::assertSame(2, DownloadFile::query()->whereKey($id)->value('type'));
-    }
-
-    public function testDeletingAFileGoesThroughTheDialogOfThePanel(): void
-    {
-        file_put_contents($this->directory . '/remove.zip', 'file');
-        $id = $this->pendingFile('remove.zip', 'Remove');
-        $dialog = $this->handleRequest('/admin/downloads/moderation/' . $id . '/delete', cookies: $this->actingAs($this->moderator));
-        self::assertSame(Response::HTTP_OK, $dialog->getStatusCode());
-        self::assertStringContainsString('Remove', (string) $dialog->getContent(), 'The dialog names the file.');
-        self::assertTrue(DownloadFile::query()->whereKey($id)->exists(), 'Opening the dialog deletes nothing.');
-
-        $response = $this->postForm('/admin/downloads/moderation/' . $id . '/delete', [], $this->moderator);
-        self::assertSame(Response::HTTP_FOUND, $response->getStatusCode());
-        self::assertFalse(DownloadFile::query()->whereKey($id)->exists());
-        self::assertFileDoesNotExist($this->directory . '/remove.zip');
     }
 
     public function testTheWholeQueueIsAcceptedAfterADialog(): void
     {
         $first = $this->pendingFile('first.zip', 'First');
         $second = $this->pendingFile('second.zip', 'Second');
-        $body = (string) $this->handleRequest('/admin/downloads/moderation', cookies: $this->actingAs($this->moderator))->getContent();
-        self::assertStringContainsString('href="/admin/downloads/moderation/accept-all" data-admin-modal', $body);
 
-        $this->handleRequest('/admin/downloads/moderation/accept-all', cookies: $this->actingAs($this->moderator));
+        $dialog = $this->handleRequest('/admin/downloads/files/accept-all', server: ['HTTP_X_REQUESTED_WITH' => 'XMLHttpRequest'], cookies: $this->actingAs($this->moderator));
+        self::assertStringContainsString('action="/admin/downloads/files/accept-all"', (string) $dialog->getContent());
         self::assertSame(3, DownloadFile::query()->whereKey($first)->value('type'), 'Opening the dialog accepts nothing.');
 
-        $this->postForm('/admin/downloads/moderation/accept-all', [], $this->moderator);
+        $response = $this->postForm('/admin/downloads/files/accept-all', [], $this->moderator);
+        self::assertSame('/admin/downloads', $response->headers->get('Location'));
         self::assertSame(2, DownloadFile::query()->whereKey($first)->value('type'));
         self::assertSame(2, DownloadFile::query()->whereKey($second)->value('type'));
+    }
+
+    public function testAcceptingAsksThePermissionOfTheModule(): void
+    {
+        $id = $this->pendingFile('waiting.zip', 'Waiting');
+        $staff = FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS]);
+
+        self::assertSame(Response::HTTP_FORBIDDEN, $this->postForm('/admin/downloads/files/' . $id . '/accept', [], $staff)->getStatusCode());
+        self::assertSame(Response::HTTP_FORBIDDEN, $this->postForm('/admin/downloads/files/accept-all', [], $staff)->getStatusCode());
+        self::assertSame(3, DownloadFile::query()->whereKey($id)->value('type'));
+    }
+
+    private function document(string $uri): HTMLDocument
+    {
+        return HTMLDocument::createFromString((string) $this->handleRequest($uri, cookies: $this->actingAs($this->moderator))->getContent(), LIBXML_NOERROR);
     }
 
     private function pendingFile(string $filename, string $title): int

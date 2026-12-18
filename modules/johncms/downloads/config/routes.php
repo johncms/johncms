@@ -73,12 +73,10 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/downloads/maintenance/recount', [MaintenanceController::class, 'recount'])->name('downloads.admin.maintenance.recount');
         $r->get('/admin/downloads/maintenance/{id:number}/import', [ImportFileController::class, 'form'])->name('downloads.admin.maintenance.import');
         $r->post('/admin/downloads/maintenance/{id:number}/import', [ImportFileController::class, 'store'])->name('downloads.admin.maintenance.import.run');
-        $r->get('/admin/downloads/moderation', [ModerationController::class, 'index'])->name('downloads.admin.moderation');
-        $r->post('/admin/downloads/moderation/{id:number}/accept', [ModerationController::class, 'accept'])->name('downloads.admin.moderation.accept');
-        $r->get('/admin/downloads/moderation/{id:number}/delete', [ModerationController::class, 'deleteDialog'])->name('downloads.admin.moderation.delete');
-        $r->post('/admin/downloads/moderation/{id:number}/delete', [ModerationController::class, 'delete'])->name('downloads.admin.moderation.delete.run');
-        $r->get('/admin/downloads/moderation/accept-all', [ModerationController::class, 'acceptAllDialog'])->name('downloads.admin.moderation.accept_all.dialog');
-        $r->post('/admin/downloads/moderation/accept-all', [ModerationController::class, 'acceptAll'])->name('downloads.admin.moderation.accept_all');
+        // The queue of the moderators is the list of the files narrowed to it (?status=awaiting).
+        $r->post('/admin/downloads/files/{id:number}/accept', [ModerationController::class, 'accept'])->name('downloads.admin.files.accept');
+        $r->get('/admin/downloads/files/accept-all', [ModerationController::class, 'acceptAllDialog'])->name('downloads.admin.files.accept_all.dialog');
+        $r->post('/admin/downloads/files/accept-all', [ModerationController::class, 'acceptAll'])->name('downloads.admin.files.accept_all');
         // Moving files asks its own permission inside: the choice of the action is in the form.
         $r->post('/admin/downloads/bulk', FileBulkController::class)->name('downloads.admin.files.bulk');
         $r->get('/admin/downloads/files/{id:number}', [FileController::class, 'edit'])->name('downloads.admin.files.edit');

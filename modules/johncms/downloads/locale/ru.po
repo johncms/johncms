@@ -1111,10 +1111,6 @@ msgstr "Числа файлов рядом с разделами будут пе
 msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
 msgstr "Записи о файлах и папках, удалённых с диска, будут убраны из всех загрузок."
 
-#: modules/johncms/downloads/templates/admin/moderation.twig:29
-msgid "There are no files awaiting moderation"
-msgstr "Нет файлов, ожидающих модерации"
-
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:21
 msgid "Save"
 msgstr "Сохранить"
@@ -1446,11 +1442,6 @@ msgstr "Удалить из избранного"
 msgid "Add to Favorites"
 msgstr "В избранное"
 
-
-#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:44
-msgid "Moderation"
-msgstr "Модерация"
-
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:45
 msgid "Maintenance"
 msgstr "Обслуживание"
@@ -1581,3 +1572,15 @@ msgstr "Выбор файлов"
 #: modules/johncms/downloads/templates/admin/files/results.twig:85
 msgid "Select file: %s"
 msgstr "Выбрать файл: %s"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:20
+msgid "%s file is waiting for moderation."
+msgid_plural "%s files are waiting for moderation."
+msgstr[0] "%s файл ждёт модерации."
+msgstr[1] "%s файла ждут модерации."
+msgstr[2] "%s файлов ждут модерации."
+msgstr[3] "%s файла ждут модерации."
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:27
+msgid "Show them"
+msgstr "Показать"

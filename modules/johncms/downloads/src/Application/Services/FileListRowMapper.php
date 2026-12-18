@@ -71,7 +71,7 @@ final readonly class FileListRowMapper
                 'author'      => $this->author($authors[(int) $file->user_id] ?? null),
                 'awaiting'    => $awaiting,
                 'accept'      => $awaiting
-                    ? $this->action('post', DownloadsAdminTabs::MODERATION_URL . '/' . $file->id . '/accept', __('Accept'), 'check', fields: ['back' => $backUrl])
+                    ? $this->action('post', $baseUrl . '/accept', __('Accept'), 'check', fields: ['back' => $backUrl])
                     : null,
                 'edit_url'    => $baseUrl,
                 'actions'     => $actions,

@@ -17,6 +17,7 @@ use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\Services\FileListRowMapper;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
+use Johncms\Modules\Downloads\Domain\Enums\DownloadFileListStatus;
 use Johncms\NavChain;
 use Johncms\Users\Repository\UserRepositoryInterface;
 
@@ -82,6 +83,13 @@ final readonly class FileListController
             ),
             'total'      => $pagination->getTotal(),
             'pagination' => $pagination->render(),
+            // The queue of the moderators: offered over the list, accepted at once when it is shown.
+            'queue'      => [
+                'count'          => $this->files->countAwaitingModeration(),
+                'shown'          => $filter->status === DownloadFileListStatus::AWAITING,
+                'url'            => FileListControlsMapper::AWAITING_URL,
+                'accept_all_url' => ModerationController::ACCEPT_ALL_URL,
+            ],
             'bulk'       => [
                 'action'   => FileBulkController::URL,
                 'back'     => $back,

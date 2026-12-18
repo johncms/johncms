@@ -163,6 +163,19 @@
   }
 }
 
+// The files waiting for a moderator, over the list (downloads::admin/files/results): how many, and
+// the way to them, or, when they are shown, to accept them all.
+.admin-downloads-queue {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.admin-downloads-queue__text {
+  margin-inline-end: auto;
+}
+
 // The section the list of the files is narrowed to (downloads::admin/files/results): its path,
 // and what can be done to it without going back to the tree.
 .admin-downloads-section {

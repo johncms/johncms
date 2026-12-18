@@ -21,7 +21,6 @@ final class DownloadsAdminNavigationTest extends FunctionalTestCase
     private const array TABS = [
         '/admin/downloads',
         '/admin/downloads/sections',
-        '/admin/downloads/moderation',
         '/admin/downloads/maintenance',
     ];
 
@@ -57,14 +56,14 @@ final class DownloadsAdminNavigationTest extends FunctionalTestCase
         self::assertSame([...self::TABS, '/admin/downloads/settings'], $this->tabs($this->page('/admin/downloads', $owner)));
     }
 
-    public function testTheFilesWaitingForAModeratorAreCountedOnTheTabAndInTheMenu(): void
+    public function testTheFilesWaitingForAModeratorAreCountedOnTheFilesAndInTheMenu(): void
     {
         Fixture::insert('download__files', ['type' => 3, 'name' => 'a.zip', 'dir' => 'files/downloads/a', 'rus_name' => 'Pending']);
         Fixture::insert('download__files', ['type' => 2, 'name' => 'b.zip', 'dir' => 'files/downloads/a', 'rus_name' => 'Published']);
 
         $page = $this->page('/admin/downloads/sections', $this->moderator());
 
-        self::assertSame('1', trim((string) $page->querySelector('.nav-tabs a[href="/admin/downloads/moderation"] .badge')?->textContent));
+        self::assertSame('1', trim((string) $page->querySelector('.nav-tabs a[href="/admin/downloads"] .badge')?->textContent));
         self::assertSame('1', trim((string) $page->querySelector('.admin-nav__item[href="/admin/downloads"] .admin-nav__count')?->textContent));
     }
 

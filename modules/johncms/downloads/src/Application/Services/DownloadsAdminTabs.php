@@ -10,19 +10,18 @@ use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 
 /**
  * The tabs of the downloads in the panel, under the name of the module on each of its screens:
- * the files, the sections, the queue of the moderation, the maintenance and the settings. A tab
- * is shown only to whoever may open its screen.
+ * the files, the sections, the maintenance and the settings. A tab is shown only to whoever may
+ * open its screen. The queue of the moderators is the list of the files narrowed to it, so the
+ * files carry the number of those waiting.
  */
 final readonly class DownloadsAdminTabs
 {
     public const string FILES = 'files';
     public const string SECTIONS = 'sections';
-    public const string MODERATION = 'moderation';
     public const string MAINTENANCE = 'maintenance';
     public const string SETTINGS = 'settings';
 
     public const string SECTIONS_URL = '/admin/downloads/sections';
-    public const string MODERATION_URL = '/admin/downloads/moderation';
     public const string MAINTENANCE_URL = '/admin/downloads/maintenance';
     public const string SETTINGS_URL = '/admin/downloads/settings';
 
@@ -39,9 +38,8 @@ final readonly class DownloadsAdminTabs
     public function build(string $active): array
     {
         $tabs = [
-            self::FILES       => [__('Files'), FileListControlsMapper::PATH, 0],
+            self::FILES       => [__('Files'), FileListControlsMapper::PATH, $this->files->countAwaitingModeration()],
             self::SECTIONS    => [__('Sections'), self::SECTIONS_URL, 0],
-            self::MODERATION  => [__('Moderation'), self::MODERATION_URL, $this->files->countAwaitingModeration()],
             self::MAINTENANCE => [__('Maintenance'), self::MAINTENANCE_URL, 0],
         ];
         // The settings change the site as a whole, so they are for the site owner only.
@@ -56,7 +54,7 @@ final readonly class DownloadsAdminTabs
                 'url'    => $url,
                 'active' => $key === $active,
                 'count'  => $count,
-                'tone'   => $key === self::MODERATION ? 'danger' : '',
+                'tone'   => $key === self::FILES ? 'danger' : '',
             ];
         }
 

@@ -75,7 +75,7 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         $list = '/admin/downloads?section=' . $music . '&status=awaiting';
 
         $page = HTMLDocument::createFromString((string) $this->handleRequest($list, cookies: $this->actingAs($supervisor))->getContent(), LIBXML_NOERROR);
-        $accept = $page->querySelector('form[action="/admin/downloads/moderation/' . $id . '/accept"]');
+        $accept = $page->querySelector('form[action="/admin/downloads/files/' . $id . '/accept"]');
         self::assertNotNull($accept, 'The row offers to accept the file at once.');
         self::assertSame($list, $accept->querySelector('input[name="back"]')?->getAttribute('value'));
         $section = $page->querySelector('a.admin-downloads-files__section');
@@ -83,12 +83,12 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         self::assertSame('/admin/downloads?section=' . $rock, $section?->getAttribute('href'));
         self::assertStringEndsWith(': 1', trim((string) $page->querySelector('.admin-list-footer__total')?->textContent));
 
-        $response = $this->postForm('/admin/downloads/moderation/' . $id . '/accept', ['back' => $list], $supervisor);
+        $response = $this->postForm('/admin/downloads/files/' . $id . '/accept', ['back' => $list], $supervisor);
         self::assertSame($list, $response->headers->get('Location'));
         self::assertSame(2, DownloadFile::query()->whereKey($id)->value('type'));
 
-        $elsewhere = $this->postForm('/admin/downloads/moderation/' . $id . '/accept', ['back' => 'https://example.com/'], $supervisor);
-        self::assertSame('/admin/downloads/moderation', $elsewhere->headers->get('Location'), 'Nothing but the list is led back to.');
+        $elsewhere = $this->postForm('/admin/downloads/files/' . $id . '/accept', ['back' => 'https://example.com/'], $supervisor);
+        self::assertSame('/admin/downloads?status=awaiting', $elsewhere->headers->get('Location'), 'Nothing but the list is led back to.');
     }
 
     public function testTheListIsOrderedByAColumnAndTheOrderOutlivesTheFilters(): void

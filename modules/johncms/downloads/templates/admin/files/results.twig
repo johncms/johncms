@@ -11,8 +11,24 @@
     @param int          total
     @param \Twig\Markup pagination
     @param array        bulk       action, back, limit, sections (by id, empty without the right to move).
+    @param array        queue      count, shown, url, accept_all_url — the files waiting for a moderator.
 #}
 <div class="admin-list-results" data-live-list-region="results">
+    {% if queue.count %}
+        <div class="alert alert-warning admin-downloads-queue">
+            {% include '@admin/components/ui/icon.twig' with {name: 'clock', size: 16} only %}
+            <span class="admin-downloads-queue__text">{{ n__('%s file is waiting for moderation.', '%s files are waiting for moderation.', queue.count)|format(queue.count|format_number) }}</span>
+            {% if queue.shown %}
+                <a class="btn btn-sm btn-primary" href="{{ queue.accept_all_url }}" data-admin-modal>
+                    {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 14} only %}
+                    {{ __('Accept all') }}
+                </a>
+            {% else %}
+                <a class="btn btn-sm btn-outline-secondary" href="{{ queue.url }}">{{ __('Show them') }}</a>
+            {% endif %}
+        </div>
+    {% endif %}
+
     {% include '@admin/components/ui/filter-chips.twig' with {chips: controls.chips, clear_url: controls.clear_url} only %}
 
     {% if controls.section %}

@@ -12,6 +12,7 @@
     @var int          total
     @var \Twig\Markup pagination
     @var array        bulk            action, back, limit, sections — see files/results.twig.
+    @var array        queue           count, shown, url, accept_all_url — see files/results.twig.
     @var array        tabs            Built by DownloadsAdminTabs.
     @var string       catalog_url
     @var string       success_message Empty unless an action has just been performed.
@@ -48,6 +49,7 @@
             total: total,
             pagination: pagination,
             bulk: bulk,
+            queue: queue,
         } only %}
 
         {# Outside the regions, so the choice and the bar outlive a search and another page. #}
