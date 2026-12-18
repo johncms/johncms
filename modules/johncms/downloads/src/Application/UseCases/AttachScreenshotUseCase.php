@@ -28,10 +28,7 @@ final readonly class AttachScreenshotUseCase
             return __('Screenshot not attached');
         }
 
-        $target = $directory . \DS . $fileId . '.png';
-        if (file_exists($target)) {
-            $target = $directory . \DS . time() . '_' . $fileId . '.png';
-        }
+        $target = $this->freeName($directory, $fileId);
 
         try {
             $this->imageProcessor->saveScaledDown($picturePath, $target, self::WIDTH, self::HEIGHT);
@@ -40,5 +37,26 @@ final readonly class AttachScreenshotUseCase
         }
 
         return null;
+    }
+
+    /**
+     * The first screenshot is named by the file, the next ones by the time they came. Several
+     * pictures come in the same second, so a number follows the time then; the screenshots are
+     * listed by name, and the number keeps them in the order they were sent.
+     */
+    private function freeName(string $directory, int $fileId): string
+    {
+        $target = $directory . \DS . $fileId . '.png';
+        if (! file_exists($target)) {
+            return $target;
+        }
+
+        $stem = $directory . \DS . time() . '_' . $fileId;
+        $target = $stem . '.png';
+        for ($number = 2; file_exists($target); $number++) {
+            $target = sprintf('%s_%02d.png', $stem, $number);
+        }
+
+        return $target;
     }
 }
