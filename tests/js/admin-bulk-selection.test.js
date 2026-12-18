@@ -30,7 +30,7 @@ const markup = (ids, limit = 100) => `
 async function load(ids = [1, 2, 3], limit = 100) {
     vi.resetModules();
     document.body.innerHTML = markup(ids, limit);
-    await import('../../themes/default/src/admin/js/collection-bulk.ts');
+    await import('../../themes/default/src/admin/js/bulk-selection.ts');
 }
 
 const bar = () => document.querySelector('[data-bulk-bar]');
@@ -221,9 +221,65 @@ describe('a list without the bar', () => {
         vi.resetModules();
         document.body.innerHTML = '<div data-live-list><input type="checkbox" name="ids[]" value="1" form="collection-bulk-form"></div>';
 
-        await import('../../themes/default/src/admin/js/collection-bulk.ts');
+        await import('../../themes/default/src/admin/js/bulk-selection.ts');
         tick(box(1));
 
         expect(box(1).closest('tr')).toBeNull();
+    });
+});
+
+describe('a list whose form has another name', () => {
+    it('takes the boxes that belong to that form', async () => {
+        vi.resetModules();
+        document.body.innerHTML = markup([1, 2]).replaceAll('collection-bulk-form', 'downloads-bulk-form');
+        await import('../../themes/default/src/admin/js/bulk-selection.ts');
+
+        tick(all(), true);
+
+        expect(count()).toBe('Selected: 2');
+        expect(box(1).checked).toBe(true);
+        expect(box(2).closest('tr').classList.contains('table-active')).toBe(true);
+    });
+});
+
+describe('a click on a row', () => {
+    const cell = id => box(id).closest('tr').querySelectorAll('td')[1];
+
+    it('ticks its box and unticks it on the next click', async () => {
+        await load();
+
+        cell(2).click();
+        expect(box(2).checked).toBe(true);
+        expect(count()).toBe('Selected: 1');
+        expect(bar().hidden).toBe(false);
+
+        cell(2).click();
+        expect(box(2).checked).toBe(false);
+        expect(bar().hidden).toBe(true);
+    });
+
+    it('leaves a link, a button and the box itself to themselves', async () => {
+        await load();
+        cell(1).innerHTML = '<a href="#open">Item 1</a> <button type="button">Menu</button>';
+
+        cell(1).querySelector('a').click();
+        cell(1).querySelector('button').click();
+        expect(box(1).checked).toBe(false);
+
+        box(1).click();
+        expect(box(1).checked).toBe(true);
+        expect(count()).toBe('Selected: 1');
+    });
+
+    it('is not a choice while text is picked out of the row', async () => {
+        await load();
+        const range = document.createRange();
+        range.selectNodeContents(cell(3));
+        window.getSelection().addRange(range);
+
+        cell(3).click();
+        window.getSelection().removeAllRanges();
+
+        expect(box(3).checked).toBe(false);
     });
 });

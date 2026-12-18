@@ -1,12 +1,18 @@
 /**
- * The selection of the list of the items: a box in the head selects the page, a bar at the foot of
- * the list says how many are chosen and offers what can be done to them. The choice survives a
- * search, a filter and another page of the live list, and is sent with the records that are not
- * shown at the moment.
+ * The selection of a live list of the panel (the items of a collection, the files of the
+ * downloads): a box in the head selects the page, a bar at the foot of the list says how many are
+ * chosen and offers what can be done to them. The choice survives a search, a filter and another
+ * page of the live list, and is sent with the records that are not shown at the moment.
  *
- * Without the script the form above the table does the same for one page.
+ * The boxes of a row belong to the form of the bulk actions (form="<its id>"), whatever the id of
+ * that form is. A click on a row outside its links, buttons and fields ticks its box as well, as a
+ * file manager does; the title of a row is a link of its own for opening it. Without the script the
+ * form above the table does the same for one page.
  */
 import { required } from './dom';
+
+/** What a click on a row leaves to itself instead of ticking the box of the row. */
+const INTERACTIVE = 'a, button, input, select, textarea, label, summary, [role="button"], .dropdown, .dropdown-menu';
 
 document.querySelectorAll('[data-live-list]').forEach(root => {
   const bar = root.querySelector<HTMLElement>('[data-bulk-bar]');
@@ -20,7 +26,10 @@ function setUpSelection(root: Element, bar: HTMLElement): void {
   const count = required(bar, '[data-bulk-count]', HTMLElement);
   const limitMessage = required(bar, '[data-bulk-limit]', HTMLElement);
   const form = () => root.querySelector<HTMLFormElement>('form[data-bulk-form]');
-  const boxes = () => [...root.querySelectorAll<HTMLInputElement>('input[name="ids[]"][form="collection-bulk-form"]')];
+  const boxes = () => {
+    const id = form()?.id;
+    return id ? [...root.querySelectorAll<HTMLInputElement>(`input[name="ids[]"][form="${CSS.escape(id)}"]`)] : [];
+  };
   const label = (template: string | undefined, value: number) => (template ?? '').replace('%d', String(value));
 
   const refresh = () => {
@@ -86,6 +95,18 @@ function setUpSelection(root: Element, bar: HTMLElement): void {
     }
     target.setAttribute('data-admin-modal', '');
     target.requestSubmit();
+  });
+
+  root.classList.add('admin-bulk-rows');
+  root.addEventListener('click', event => {
+    if (!(event.target instanceof Element) || event.target.closest(INTERACTIVE)) return;
+    // Text picked out with the mouse is a reason to click too, and not a choice.
+    if (String(window.getSelection() ?? '') !== '') return;
+    const id = form()?.id;
+    const box = id ? event.target.closest('tr')?.querySelector<HTMLInputElement>(`input[name="ids[]"][form="${CSS.escape(id)}"]`) : null;
+    if (!box) return;
+    box.checked = !box.checked;
+    box.dispatchEvent(new Event('change', { bubbles: true }));
   });
 
   root.addEventListener('live-list:update', refresh);
