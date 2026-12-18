@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Indonesian\n"
 "Language: id_ID\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: system/src/Http/AdminAreaContext.php:32
 #: themes/default/templates/admin/layouts/default.twig:30
@@ -308,6 +308,34 @@ msgstr "Kembali ke situs"
 msgid "Close"
 msgstr "Tutup"
 
+#: themes/default/templates/admin/components/ui/file-drop.twig:21
+msgid "Remove: %s"
+msgstr "Hapus dari pilihan: %s"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:22
+msgid "%s is larger than %s: the server does not take it."
+msgstr "Ukuran %s melebihi batas %s yang diizinkan server."
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:31
+msgid "Drop the files here"
+msgstr "Seret berkas ke sini"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose files"
+msgstr "Pilih berkas"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose a file"
+msgstr "Pilih berkas"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Add more"
+msgstr "Tambah lagi"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Replace"
+msgstr "Ganti"
+
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
 msgstr "Hapus filter"
@@ -316,7 +344,7 @@ msgstr "Hapus filter"
 msgid "Reset filters"
 msgstr "Setel ulang filter"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:19
+#: themes/default/templates/admin/components/ui/form-footer.twig:21
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:19
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:28
@@ -337,17 +365,21 @@ msgstr "Setel ulang filter"
 msgid "Cancel"
 msgstr "Batal"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:26
-#: themes/default/templates/admin/components/ui/form-footer.twig:46
+#: themes/default/templates/admin/components/ui/form-footer.twig:28
+#: themes/default/templates/admin/components/ui/form-footer.twig:58
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:16
 msgid "Save"
 msgstr "Simpan"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:32
+#: themes/default/templates/admin/components/ui/form-footer.twig:34
 msgid "More ways to save"
 msgstr "Opsi penyimpanan lain"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:38
+#: themes/default/templates/admin/components/ui/form-footer.twig:41
+msgid "Save and add another"
+msgstr "Simpan dan tambah lagi"
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:49
 msgid "Save and close"
 msgstr "Simpan dan tutup"
 
@@ -368,7 +400,7 @@ msgid "Change the default language"
 msgstr "Ubah bahasa bawaan"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:49
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
 msgid "Languages"
 msgstr "Bahasa"
 
@@ -495,7 +527,7 @@ msgstr "IP sebenarnya"
 msgid "IP history"
 msgstr "Riwayat IP"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:40
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
@@ -505,7 +537,7 @@ msgstr "Riwayat IP"
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "GALAT: Tidak dapat menulis berkas `system.local.php`"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
@@ -1552,10 +1584,10 @@ msgstr "Semua pengguna yang sudah masuk"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:36
-#: modules/johncms/downloads/templates/admin/category-form.twig:24
-#: modules/johncms/downloads/templates/admin/file.twig:28
-#: modules/johncms/downloads/templates/admin/index.twig:36
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:51
+#: modules/johncms/downloads/templates/admin/category-form.twig:25
+#: modules/johncms/downloads/templates/admin/file.twig:47
+#: modules/johncms/downloads/templates/admin/files.twig:27
 msgid "Open on the site"
 msgstr "Buka di situs"
 
@@ -2028,6 +2060,7 @@ msgstr "Semua aktivitas dari alamat ini"
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
+#: modules/johncms/downloads/templates/admin/files/results.twig:182
 msgid "Found: %s"
 msgstr "Ditemukan: %s"
 
@@ -2689,37 +2722,37 @@ msgstr[0] "%d suara akan dihapus dan karma setiap akun kembali ke nol."
 msgid "This cannot be undone."
 msgstr "Tindakan ini tidak dapat dibatalkan."
 
-#: modules/johncms/admin/templates/languages.twig:22
+#: modules/johncms/admin/templates/languages.twig:23
 msgid "Languages of the site"
 msgstr "Bahasa situs"
 
-#: modules/johncms/admin/templates/languages.twig:28
+#: modules/johncms/admin/templates/languages.twig:29
 msgid "Language"
 msgstr "Bahasa"
 
-#: modules/johncms/admin/templates/languages.twig:29
-#: modules/johncms/admin/templates/languages.twig:46
+#: modules/johncms/admin/templates/languages.twig:30
+#: modules/johncms/admin/templates/languages.twig:52
 msgid "Default"
 msgstr "Bawaan"
 
-#: modules/johncms/admin/templates/languages.twig:30
-#: modules/johncms/admin/templates/languages.twig:50
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:56
 msgid "On the site"
 msgstr "Di situs"
 
-#: modules/johncms/admin/templates/languages.twig:68
+#: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "Cara kerja"
 
-#: modules/johncms/admin/templates/languages.twig:71
+#: modules/johncms/admin/templates/languages.twig:77
 msgid "The default language is the one a guest sees first. It is always on the site."
 msgstr "Bahasa bawaan adalah bahasa pertama yang dilihat pengunjung. Bahasa ini selalu tersedia di situs."
 
-#: modules/johncms/admin/templates/languages.twig:72
+#: modules/johncms/admin/templates/languages.twig:78
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
 msgstr "Bahasa yang dinonaktifkan tidak tersedia di pemilih bahasa, profil, dan formulir panel. Berkasnya tetap tersimpan sehingga bahasa dapat diaktifkan kembali kapan saja."
 
-#: modules/johncms/admin/templates/languages.twig:73
+#: modules/johncms/admin/templates/languages.twig:79
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
 msgstr "Jika bahasa pilihan anggota dinonaktifkan, situs ditampilkan dalam bahasa bawaan."
 
