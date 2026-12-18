@@ -66,6 +66,7 @@
 
 * [Translating JohnCMS into other languages](localization/translating.md)
 * [Fixing translation errors](localization/fixing-translations.md)
+* [Localizing a module](localization/module-strings.md)
 
 ## Database
 

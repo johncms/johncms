@@ -66,6 +66,7 @@
 
 * [Перевод JohnCMS на другие языки](localization/translating.md)
 * [Исправление ошибок в переводе](localization/fixing-translations.md)
+* [Локализация модуля](localization/module-strings.md)
 
 ## База данных
 

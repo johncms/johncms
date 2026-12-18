@@ -1,5 +1,5 @@
 ---
-source: a285e3987f
+source: 86432e1b92
 ---
 
 # Creating a module
@@ -118,7 +118,7 @@ Let's go through this code:
 * Dependencies are passed through the constructor (constructor injection) and resolved automatically by the dependency injection container. We need:
   * `NavChain` — a service for working with the navigation chain (breadcrumbs).
 * The `__invoke()` method makes the controller callable: it is executed when the route is requested. It returns a `ViewResponse` — the template name and its data. The controller does not render the page itself; the core does that.
-* There is no need to load the module's localization: routes declared in `modules/mysite/partners/config/routes.php` are marked as belonging to this module, and the core loads its translation domain for every request. As soon as the module has a **locale** folder, `__()` in the controller and its templates will read strings from it.
+* There is no need to load the module's localization: routes declared in `modules/mysite/partners/config/routes.php` are marked as belonging to this module, and the core loads its translation domain for every request. As soon as the module has a **locale** folder, `__()` in the controller and its templates will read strings from it. How to write strings and update translations is covered in [Localizing a module](../localization/module-strings.md).
 
 Now let's complete the `__invoke()` method.
 
