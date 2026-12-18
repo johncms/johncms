@@ -414,6 +414,14 @@ $admin-topbar-height: 3.75rem;
   display: flex;
   align-items: center;
   gap: 0.375rem;
+
+  // A menu opens under the sticky bar and never moves with the page: on a low screen a long one
+  // (the languages) scrolls inside itself, or its last items cannot be reached.
+  .dropdown-menu {
+    max-height: calc(100dvh - #{$admin-topbar-height} - 1rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
 }
 
 .admin-topbar__btn {
