@@ -15,7 +15,7 @@ The conventions of each target locale are:
 | --- | --- |
 | `de` | German; address the user with `du`. |
 | `fr` | French; use the standard polite `vous` form. |
-| `es` | Spanish; use neutral international Spanish and `tú`. |
+| `es` | Latin American Spanish (`es-419` in Crowdin); use neutral wording understood across the region, `tú` and `ustedes`, never `vos` or `vosotros`. |
 | `it` | Italian; use standard contemporary Italian and `tu`. |
 | `pt` | Brazilian Portuguese (`pt-BR`); use `você` consistently. |
 | `nl` | Dutch; use standard Netherlands Dutch and `je`. |
@@ -39,8 +39,11 @@ The conventions of each target locale are:
 | `tk` | Turkmen in Latin script; use `siz`. |
 | `ka` | Georgian; use `თქვენ`. |
 | `bn` | Bengali as written in Bangladesh; use `আপনি`. |
+| `hi` | Hindi in Devanagari; use `आप`, and the English term where it is what Indian users read in software. |
+| `ur` | Urdu as written in Pakistan, in Arabic script; use `آپ` and Western digits. |
+| `th` | Thai; use `คุณ` and neutral wording without the gendered polite particles `ครับ` and `ค่ะ`. |
 
-A profile does not mean the language is installed: `es` and `nl` have no files in the repository yet. When `system/locale/<locale>.ini` does not exist, do not create the files yourself: say so and point to "Languages of the CMS" in the localization guide.
+A profile does not mean the language is installed: `nl` has no files in the repository yet. When `system/locale/<locale>.ini` does not exist, do not create the files yourself: say so and point to "Languages of the CMS" in the localization guide.
 
 Do not translate into English. If a requested locale is not listed, ask which regional variety and form of address to use before translating. Follow any more specific project terminology already established in that locale's files.
 

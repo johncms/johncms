@@ -17,6 +17,7 @@ final class TextDirectionTest extends TestCase
     {
         yield 'Arabic' => ['ar', true];
         yield 'Persian' => ['fa', true];
+        yield 'Urdu' => ['ur', true];
         yield 'Russian' => ['ru', false];
         yield 'English' => ['en', false];
     }

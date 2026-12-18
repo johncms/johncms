@@ -11,7 +11,7 @@ namespace Johncms\System\i18n;
 final class TextDirection
 {
     /** The languages of the interface written from right to left. */
-    private const array RIGHT_TO_LEFT = ['ar', 'fa'];
+    private const array RIGHT_TO_LEFT = ['ar', 'fa', 'ur'];
 
     public static function isRightToLeft(string $locale): bool
     {

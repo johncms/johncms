@@ -45,9 +45,12 @@ prepare-dev:
 
 CROWDIN_BRANCH ?= 10.x
 
+# Both scripts of Chinese have the two-letter code zh, and a download of every language at once
+# keeps only one of them before languages_mapping renames it: simplified Chinese goes on its own.
 crowdin-download:
 	@echo "Downloading translations from Crowdin (branch ${CROWDIN_BRANCH})"
-	@crowdin download --branch ${CROWDIN_BRANCH}
+	@crowdin download --branch ${CROWDIN_BRANCH} --exclude-language zh-CN
+	@crowdin download --branch ${CROWDIN_BRANCH} --language zh-CN
 
 crowdin-upload:
 	@echo "Uploading sources to Crowdin (branch ${CROWDIN_BRANCH})"

@@ -49,7 +49,7 @@ Rules:
 
 ## Languages of the CMS
 
-The languages of the CMS are those of the Crowdin project, one code each: Crowdin's `%two_letters_code%` (`pt` is pt-BR, `sr` is sr-CS), except Chinese, written in two scripts — `zh-Hans` (zh-CN, simplified) and `zh-Hant` (zh-TW, traditional). Crowdin gives both `zh`, so `languages_mapping` in `crowdin.yml` names them apart, and every `files` entry carries it (`languages_mapping: *languages_mapping`). A language is installed by its `system/locale/<code>.ini` (`name` is the endonym in short form, `version`); the administrator enables the ones on offer in the panel, and the installer offers all installed. A language added to Crowdin also needs:
+The languages of the CMS are those of the Crowdin project, one code each: Crowdin's `%two_letters_code%` (`pt` is pt-BR, `es` is es-419, `sr` is sr-CS), except Chinese, written in two scripts — `zh-Hans` (zh-CN, simplified) and `zh-Hant` (zh-TW, traditional). Crowdin gives both `zh`, so `languages_mapping` in `crowdin.yml` names them apart, and every `files` entry carries it (`languages_mapping: *languages_mapping`). A language is installed by its `system/locale/<code>.ini` (`name` is the endonym in short form, `version`); the administrator enables the ones on offer in the panel, and the installer offers all installed. A language added to Crowdin also needs:
 
 * the `.ini` above;
 * its Open Graph locale in `SeoRuntime::LOCALES`;
