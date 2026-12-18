@@ -58,6 +58,8 @@ files:
     translation: /modules/johncms/online/locale/%two_letters_code%.po
   - source: /modules/johncms/profile/locale/profile.pot
     translation: /modules/johncms/profile/locale/%two_letters_code%.po
+  - source: /modules/johncms/redirect/locale/redirect.pot
+    translation: /modules/johncms/redirect/locale/%two_letters_code%.po
   - source: /system/locale/system.pot
     translation: /system/locale/%two_letters_code%.po
   - source: /public/install/locale/install.pot

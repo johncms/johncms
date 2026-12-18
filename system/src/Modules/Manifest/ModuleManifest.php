@@ -44,6 +44,7 @@ final readonly class ModuleManifest
         public ModuleAutoload $autoload = new ModuleAutoload(),
         public ModuleRequirements $requires = new ModuleRequirements(),
         public ModuleAssets $assets = new ModuleAssets(),
+        public ModuleTranslations $translations = new ModuleTranslations(),
     ) {
     }
 

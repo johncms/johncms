@@ -308,6 +308,7 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/Modules/Manifest/ModuleAutoload.php',
                 ROOT_PATH . 'system/src/Modules/Manifest/ModuleRequirements.php',
                 ROOT_PATH . 'system/src/Modules/Manifest/ModuleManifest.php',
+                ROOT_PATH . 'system/src/Modules/Manifest/ModuleTranslations.php',
                 ROOT_PATH . 'system/src/Router/Route.php',
                 ROOT_PATH . 'system/src/Router/RouteCollection.php',
                 ROOT_PATH . 'system/src/Router/RouteRequirements.php',
@@ -408,6 +409,7 @@ return static function (ContainerConfigurator $container): void {
                 ROOT_PATH . 'system/src/View/Theme/ThemeDTO.php',
                 // Built by the scan command with the translation set it fills, not by the container.
                 ROOT_PATH . 'system/src/System/i18n/TwigScanner.php',
+                ROOT_PATH . 'system/src/System/i18n/ScanDomain.php',
                 ROOT_PATH . 'system/src/System/i18n/AdminTaskScanner.php',
             ]
         )

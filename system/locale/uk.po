@@ -243,35 +243,6 @@ msgstr "Хто в мережі?"
 msgid "Close"
 msgstr ""
 
-#: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
-msgid "Redirect to an external link"
-msgstr "Перенаправлення на зовнішнє посилання"
-
-#: modules/johncms/redirect/templates/public/index.twig:13
-msgid "External Link"
-msgstr "Зовнішнє посилання"
-
-#: modules/johncms/redirect/templates/public/index.twig:14
-msgid "ATTENTION!"
-msgstr "Увага!"
-
-#: modules/johncms/redirect/templates/public/index.twig:16
-msgid "You are going to leave our site and go to an external link"
-msgstr "Ви плануєте покинути наш сайт і перейти за зовнішнім посиланням"
-
-#: modules/johncms/redirect/templates/public/index.twig:20
-msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "Адміністрація нашого сайту не несе відповідальності за вміст зовнішніх сайтів"
-
-#: modules/johncms/redirect/templates/public/index.twig:22
-msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Не рекомендуємо вказувати ваші дані, що стосуються %s (логін, гасло), на інших сайтах"
-
-#: modules/johncms/redirect/templates/public/index.twig:27
-msgid "Go to Link"
-msgstr "Перейти за посиланням"
-
-#: modules/johncms/redirect/templates/public/index.twig:31
 #: themes/default/templates/admin/pages/result.twig:21
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"

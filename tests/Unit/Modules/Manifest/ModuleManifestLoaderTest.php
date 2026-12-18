@@ -194,6 +194,53 @@ final class ModuleManifestLoaderTest extends TestCase
         (new ModuleManifestLoader())->load($directory);
     }
 
+    public function testAModuleWithoutTranslationsIsScannedWhereCodeLivesByConvention(): void
+    {
+        $directory = $this->module('vasya', 'blog', ['key' => 'vasya/blog']);
+
+        self::assertSame(['src', 'templates', 'config'], (new ModuleManifestLoader())->load($directory)->translations->sources);
+    }
+
+    public function testAModuleMayListWhereItsStringsAre(): void
+    {
+        $directory = $this->module('vasya', 'blog', [
+            'key'          => 'vasya/blog',
+            'translations' => ['sources' => ['src/', '/lib/Widgets.php', 'views\\admin']],
+        ]);
+
+        self::assertSame(
+            ['src', 'lib/Widgets.php', 'views/admin'],
+            (new ModuleManifestLoader())->load($directory)->translations->sources
+        );
+    }
+
+    /**
+     * The scanner writes what it finds into the template of this module, so a path out of it
+     * would fill that template with the strings of another module.
+     */
+    public function testASourceOutsideTheModuleIsRefused(): void
+    {
+        $directory = $this->module('vasya', 'blog', [
+            'key'          => 'vasya/blog',
+            'translations' => ['sources' => ['src', '../../johncms/forum']],
+        ]);
+
+        $this->expectException(InvalidModuleManifestException::class);
+        $this->expectExceptionMessage('lies inside the module');
+
+        (new ModuleManifestLoader())->load($directory);
+    }
+
+    public function testAnEmptyListOfSourcesIsRefused(): void
+    {
+        $directory = $this->module('vasya', 'blog', ['key' => 'vasya/blog', 'translations' => ['sources' => []]]);
+
+        $this->expectException(InvalidModuleManifestException::class);
+        $this->expectExceptionMessage('must list at least one path');
+
+        (new ModuleManifestLoader())->load($directory);
+    }
+
     public function testAManifestThatReturnsSomethingElseIsRefused(): void
     {
         $directory = $this->root . 'vasya' . DS . 'blog';

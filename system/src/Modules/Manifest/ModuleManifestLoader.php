@@ -103,6 +103,7 @@ final readonly class ModuleManifestLoader
             autoload: $this->autoload($manifest, $file),
             requires: $this->requirements($manifest, $file),
             assets: $this->assets($manifest, $file),
+            translations: $this->translations($manifest, $file),
         );
     }
 
@@ -202,6 +203,53 @@ final readonly class ModuleManifestLoader
             source: trim($this->string($assets, 'source', $file) ?? 'public', '/'),
             entries: $entries,
         );
+    }
+
+    /**
+     * The paths a module scans for its strings instead of the default ones. Each stays inside the
+     * module: the scanner writes what it finds into the module's own template, and a path leading
+     * out of it would fill that template with somebody else's strings.
+     *
+     * @param array<mixed> $manifest
+     */
+    private function translations(array $manifest, string $file): ModuleTranslations
+    {
+        $translations = $manifest['translations'] ?? null;
+
+        if ($translations === null) {
+            return new ModuleTranslations();
+        }
+
+        if (! is_array($translations)) {
+            throw new InvalidModuleManifestException(sprintf('"%s": the "translations" field must be an array.', $file));
+        }
+
+        $sources = $translations['sources'] ?? null;
+
+        if ($sources === null) {
+            return new ModuleTranslations();
+        }
+
+        if (! is_array($sources) || $sources === []) {
+            throw new InvalidModuleManifestException(
+                sprintf('"%s": "translations.sources" must list at least one path.', $file)
+            );
+        }
+
+        $paths = [];
+        foreach ($sources as $source) {
+            $path = is_string($source) ? trim(str_replace('\\', '/', $source), '/') : '';
+
+            if ($path === '' || in_array('..', explode('/', $path), true) || preg_match('~^[a-z]:~i', $path) === 1) {
+                throw new InvalidModuleManifestException(
+                    sprintf('"%s": every path of "translations.sources" lies inside the module, relative to it.', $file)
+                );
+            }
+
+            $paths[] = $path;
+        }
+
+        return new ModuleTranslations($paths);
     }
 
     /**

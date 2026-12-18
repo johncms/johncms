@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"X-Domain: redirect\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: johncms\n"
+"X-Crowdin-Project-ID: 383801\n"
+"X-Crowdin-Language: ky\n"
+"X-Crowdin-File: /10.x/modules/johncms/redirect/locale/redirect.pot\n"
+"Project-Id-Version: johncms\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Kyrgyz\n"
+"Language: ky_KG\n"
+"PO-Revision-Date: 2026-12-13 13:46\n"
+
+#: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
+msgid "Redirect to an external link"
+msgstr "Тышкы шилтемеге өтүү"
+
+#: modules/johncms/redirect/templates/public/index.twig:13
+msgid "External Link"
+msgstr "Тышкы шилтеме"
+
+#: modules/johncms/redirect/templates/public/index.twig:14
+msgid "ATTENTION!"
+msgstr "Көңүл бургула!"
+
+#: modules/johncms/redirect/templates/public/index.twig:16
+msgid "You are going to leave our site and go to an external link"
+msgstr "Сиз биздин сайттан чыгып, тышкы шилтеме боюнча башка сайтка өткөнү жатасыз"
+
+#: modules/johncms/redirect/templates/public/index.twig:20
+msgid "Administration of our site is not responsible for the content of external sites"
+msgstr "Биздин сайттын жетекчилиги тышкы сайттардын мазмуну үчүн жооптуу эмес"
+
+#: modules/johncms/redirect/templates/public/index.twig:22
+msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
+msgstr "Сунуштайбыз, өзүңүз жөнүндө маалыматтарды бербеңиз, %s (Логин, Сыр сөз), тышкы сайттарга"
+
+#: modules/johncms/redirect/templates/public/index.twig:27
+msgid "Go to Link"
+msgstr "Шилтемеден өтүү"
+
+#: modules/johncms/redirect/templates/public/index.twig:31
+msgid "Back"
+msgstr "Артка"

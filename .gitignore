@@ -13,7 +13,6 @@
 /distributive
 /node_modules
 /phpcs.xml
-/translate.xml
 /vendor
 .env
 docker-compose.override.yml

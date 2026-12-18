@@ -237,35 +237,6 @@ msgstr "Chi è online?"
 msgid "Close"
 msgstr "Chiudi"
 
-#: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
-msgid "Redirect to an external link"
-msgstr "Reindirizzamento a un link esterno"
-
-#: modules/johncms/redirect/templates/public/index.twig:13
-msgid "External Link"
-msgstr "Link esterno"
-
-#: modules/johncms/redirect/templates/public/index.twig:14
-msgid "ATTENTION!"
-msgstr "ATTENZIONE!"
-
-#: modules/johncms/redirect/templates/public/index.twig:16
-msgid "You are going to leave our site and go to an external link"
-msgstr "Stai per lasciare il nostro sito e aprire un link esterno"
-
-#: modules/johncms/redirect/templates/public/index.twig:20
-msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "L’amministrazione del sito non è responsabile dei contenuti dei siti esterni"
-
-#: modules/johncms/redirect/templates/public/index.twig:22
-msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Ti consigliamo di non inserire su siti di terze parti i dati relativi a %s (nome utente, password)"
-
-#: modules/johncms/redirect/templates/public/index.twig:27
-msgid "Go to Link"
-msgstr "Apri il link"
-
-#: modules/johncms/redirect/templates/public/index.twig:31
 #: themes/default/templates/admin/pages/result.twig:21
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"

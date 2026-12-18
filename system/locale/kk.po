@@ -237,35 +237,6 @@ msgstr "Кім желіде?"
 msgid "Close"
 msgstr "Жабу"
 
-#: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
-msgid "Redirect to an external link"
-msgstr "Сыртқы сілтемеге қайта бағыттау"
-
-#: modules/johncms/redirect/templates/public/index.twig:13
-msgid "External Link"
-msgstr "Сыртқы Сілтеме"
-
-#: modules/johncms/redirect/templates/public/index.twig:14
-msgid "ATTENTION!"
-msgstr "Назар аударыңыз!"
-
-#: modules/johncms/redirect/templates/public/index.twig:16
-msgid "You are going to leave our site and go to an external link"
-msgstr "Сіз біздің сайтымыздан шығып, сыртқы сілтемені ұстанғыңыз келеді"
-
-#: modules/johncms/redirect/templates/public/index.twig:20
-msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "Біздің сайттың әкімшілігі сыртқы сайттардың мазмұнына жауап бермейді"
-
-#: modules/johncms/redirect/templates/public/index.twig:22
-msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Үшінші тарап сайттарында, %s (логин, құпиясөз), қатысты деректеріңізді көрсетпеу ұсынылады"
-
-#: modules/johncms/redirect/templates/public/index.twig:27
-msgid "Go to Link"
-msgstr "Сілтемеге өту"
-
-#: modules/johncms/redirect/templates/public/index.twig:31
 #: themes/default/templates/admin/pages/result.twig:21
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"

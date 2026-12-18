@@ -240,35 +240,6 @@ msgstr "Cine este online?"
 msgid "Close"
 msgstr ""
 
-#: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
-msgid "Redirect to an external link"
-msgstr "Redirecționare către un link extern"
-
-#: modules/johncms/redirect/templates/public/index.twig:13
-msgid "External Link"
-msgstr "Link extern"
-
-#: modules/johncms/redirect/templates/public/index.twig:14
-msgid "ATTENTION!"
-msgstr "ATENŢIE!"
-
-#: modules/johncms/redirect/templates/public/index.twig:16
-msgid "You are going to leave our site and go to an external link"
-msgstr "Veți părăsi site-ul nostru și veți merge la un link extern"
-
-#: modules/johncms/redirect/templates/public/index.twig:20
-msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "Administrarea site-ului nostru nu este responsabilă pentru conținutul site-urilor externe"
-
-#: modules/johncms/redirect/templates/public/index.twig:22
-msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Este recomandat să nu specificați datele dvs., referitoare la %s (Login, Parolă), pe site-uri terțe părți"
-
-#: modules/johncms/redirect/templates/public/index.twig:27
-msgid "Go to Link"
-msgstr "Du-te la link"
-
-#: modules/johncms/redirect/templates/public/index.twig:31
 #: themes/default/templates/admin/pages/result.twig:21
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"

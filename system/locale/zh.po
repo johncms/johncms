@@ -234,35 +234,6 @@ msgstr "誰在線上？"
 msgid "Close"
 msgstr ""
 
-#: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
-msgid "Redirect to an external link"
-msgstr "重新導向至外部連結"
-
-#: modules/johncms/redirect/templates/public/index.twig:13
-msgid "External Link"
-msgstr "外部連結"
-
-#: modules/johncms/redirect/templates/public/index.twig:14
-msgid "ATTENTION!"
-msgstr "注意！"
-
-#: modules/johncms/redirect/templates/public/index.twig:16
-msgid "You are going to leave our site and go to an external link"
-msgstr "您即將離開本站並前往外部連結"
-
-#: modules/johncms/redirect/templates/public/index.twig:20
-msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "本站管理團隊不對外部網站的內容負責"
-
-#: modules/johncms/redirect/templates/public/index.twig:22
-msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "建議不要在第三方網站上輸入與 %s 相關的資料（帳號、密碼）"
-
-#: modules/johncms/redirect/templates/public/index.twig:27
-msgid "Go to Link"
-msgstr "前往連結"
-
-#: modules/johncms/redirect/templates/public/index.twig:31
 #: themes/default/templates/admin/pages/result.twig:21
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"

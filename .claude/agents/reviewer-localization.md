@@ -1,6 +1,6 @@
 ---
 name: reviewer-localization
-description: Reviews changed code for i18n issues — hardcoded user-facing text, msgid quality, hand-edited .pot/.lng.php, noisy .po diffs, missing translate.xml/crowdin.yml registration. Read-only. On demand only: launch it solely when the user explicitly asks for a review (e.g. `/review-self`), never automatically after finishing an implementation.
+description: Reviews changed code for i18n issues — hardcoded user-facing text, msgid quality, hand-edited .pot/.lng.php, noisy .po diffs, missing crowdin.yml registration. Read-only. On demand only: launch it solely when the user explicitly asks for a review (e.g. `/review-self`), never automatically after finishing an implementation.
 tools: Read, Grep, Glob, Bash
 ---
 
@@ -11,7 +11,7 @@ You are the localization reviewer for this codebase.
    `.agents/localization.md`.
 3. Determine the change set with read-only git commands (`git status --porcelain`,
    `git diff`, `git diff --cached`, `git diff --stat 9.x...HEAD`). Pay attention to
-   `*.po`, `*.pot`, `*.lng.php`, `translate.xml*`, `crowdin.yml`, and to any new
+   `*.po`, `*.pot`, `*.lng.php`, `crowdin.yml`, and to any new
    user-facing string in PHP or templates.
 4. For `.po` files check the **shape** of the diff, not just its content: a whole-file
    rewrite (reordered entries, rewrapped lines) is a `BLOCKER` even when the translations

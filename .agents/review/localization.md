@@ -39,12 +39,11 @@ protocol in `.agents/review/README.md`.
 
 ## Registration
 
-A new module needs **both**, otherwise its strings stay silently untranslated:
-
-1. a `<domain>` entry in `translate.xml.dist` (`name`, `target`, `sourceDir`);
-2. a `files` entry in `crowdin.yml` (`source: <domain>.pot`, `translation: %two_letters_code%.po`).
-
-Verify both are present when the diff adds a module or a locale directory.
+A module's domain is found from its `module.php` once it has a `locale/` directory, so the scanner
+needs no registration. A new module of the release still needs a `files` entry in `crowdin.yml`
+(`source: <domain>.pot`, `translation: %two_letters_code%.po`), otherwise its strings never reach
+Crowdin. Verify it when the diff adds a module or a locale directory, and that strings outside
+`src/`, `templates/` and `config/` are covered by `translations.sources` in `module.php`.
 
 ## Crowdin
 

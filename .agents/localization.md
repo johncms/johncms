@@ -10,7 +10,7 @@ PHP/twig sources → composer translate-scan → <domain>.pot → <lang>.po → 
 
 Crowdin is synced **manually, via CLI commands only**. There is no automatic sync: nothing is pushed or pulled in the background, and no CI job updates the repo. The repository is the source of truth — a `.po` edited and committed here stays as-is until someone explicitly runs a Crowdin command.
 
-* `composer translate-scan` (`i18n:scan`) — scans sources per domain from `translate.xml` / `translate.xml.dist` and regenerates `<domain>.pot` templates.
+* `composer translate-scan` (`i18n:scan`) — regenerates `<domain>.pot` templates. Module domains come from the modules themselves (see Domains); `system` and `install` are described in `ScanDomainResolver`. `--module=<alias|key>` or `--domain=<name>` writes just that template (every domain is still scanned, so cross-domain `d__()` strings are not lost).
 * `composer translate` (`i18n:translate`) — converts every `.po` file (`system/locale/*.po`, `modules/*/*/locale/*.po`, `public/install/locale/*.po`) into `.lng.php` dictionaries used at runtime.
 
 Run both via the php-fpm container:
@@ -113,10 +113,9 @@ strings. Rules:
 ## Domains
 
 * Each module has its own domain named after the module — the name alone, without the vendor (`forum`, `mail`, …) — with files in `modules/<vendor>/<module>/locale/`.
-* The `system` domain (`system/locale/`) covers `system/src`, shared templates, and a few small modules (language, notifications, redirect) — see `translate.xml.dist`.
-* A new module needs **two** registrations, otherwise its strings silently stay untranslated:
-  1. a `<domain>` entry in `translate.xml.dist` (`name`, `target` locale dir, `sourceDir`) — without it `translate-scan` produces no `.pot`;
-  2. a `files` entry in `crowdin.yml` (`source: <domain>.pot`, `translation: %two_letters_code%.po`) — without it the domain never reaches Crowdin.
+* The `system` domain (`system/locale/`) covers `system/src`, the templates of the default theme, `system/helpers.php`, `system/bootstrap.php` and the shared config files — see `ScanDomainResolver::coreDomains()`. Modules never write into it implicitly; a module string meant for `system` uses `d__('system', …)`.
+* A module is scanned on its own once it has a `locale/` directory: the domain is its `alias` from `module.php`, the `.pot` goes to `<module>/locale/<alias>.pot`, and the sources are `src/`, `templates/` and `config/`. Anything else in the module (tests, vendor, demo, migrations) is not scanned. A module laid out otherwise lists its paths in `module.php` — `'translations' => ['sources' => ['src', 'lib/Widgets.php']]` — and the list replaces the default; a path leaving the module is refused. Modules installed through Composer (`vendor/`) are scanned only with `--module=`.
+* A new module of the release therefore needs one registration besides its `locale/` directory: a `files` entry in `crowdin.yml` (`source: <domain>.pot`, `translation: %two_letters_code%.po`) — without it the domain never reaches Crowdin.
 * A module with a `.pot` but no `<lang>.po` falls back to English for that language. Adding a language means creating `<lang>.po` in the module's `locale/` directory.
 
 ## Adding / Changing Strings — Checklist

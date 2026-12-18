@@ -8,13 +8,15 @@ use Gettext\Generator\PoGenerator;
 use Gettext\Scanner\PhpScanner;
 use Gettext\Translations;
 use Johncms\System\i18n\AdminTaskScanner;
+use Johncms\System\i18n\ScanDomain;
+use Johncms\System\i18n\ScanDomainResolver;
 use Johncms\System\i18n\TwigScanner;
 use RecursiveDirectoryIterator;
 use RecursiveIteratorIterator;
-use SimpleXMLElement;
 use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
+use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 use Twig\Environment;
@@ -29,43 +31,55 @@ final class I18nScanCommand extends Command
     public function __construct(
         private readonly Environment $twig,
         private readonly Environment $mailTwig,
+        private readonly ScanDomainResolver $domains,
     ) {
         parent::__construct();
+    }
+
+    protected function configure(): void
+    {
+        $this->addOption(
+            'module',
+            null,
+            InputOption::VALUE_REQUIRED | InputOption::VALUE_IS_ARRAY,
+            'Write the template of this module only: its alias or key. A module installed through Composer is scanned only when named here.'
+        );
+        $this->addOption(
+            'domain',
+            null,
+            InputOption::VALUE_REQUIRED | InputOption::VALUE_IS_ARRAY,
+            'Write the template of this domain only, such as system.'
+        );
     }
 
     protected function execute(InputInterface $input, OutputInterface $output): int
     {
         $io = new SymfonyStyle($input, $output);
-        $xml = $this->loadConfig();
-        if ($xml === null) {
-            $io->error('Configuration file translate.xml or translate.xml.dist not found, or contains errors.');
+
+        /** @var list<string> $modules */
+        $modules = $input->getOption('module');
+        /** @var list<string> $requestedDomains */
+        $requestedDomains = $input->getOption('domain');
+        $domains = $this->domains->resolve($modules);
+
+        $written = $this->written($domains, $modules, $requestedDomains);
+
+        if ($written === []) {
+            $io->error('No such domain or module with a locale directory: ' . implode(', ', [...$modules, ...$requestedDomains]) . '.');
             return self::FAILURE;
         }
 
-        $domains = [];
-        $translations = [];
+        // Every domain is scanned even when one template is asked for: a module writes into
+        // other domains as well (d__('system', …)), and a template written from part of the
+        // sources would lose those strings.
         $translationsByDomain = [];
-
-        foreach ($xml->domain as $domain) {
-            $domainName = trim((string) $domain->name);
-            if ($domainName === '') {
-                continue;
-            }
-
-            $domains[] = $domain;
-            $domainTranslations = Translations::create($domainName);
-            $translations[] = $domainTranslations;
-            $translationsByDomain[$domainName] = $domainTranslations;
-        }
-
-        if ($translations === []) {
-            $io->error('No valid domains found in translation config.');
-            return self::FAILURE;
+        foreach ($domains as $domain) {
+            $translationsByDomain[$domain->name] = Translations::create($domain->name);
         }
 
         $twigScanner = new TwigScanner($this->twig, $translationsByDomain, $this->mailTwig);
         $adminTaskScanner = new AdminTaskScanner($translationsByDomain);
-        $scanner = new PhpScanner(...$translations);
+        $scanner = new PhpScanner(...array_values($translationsByDomain));
         $scanner->setFunctions(
             [
                 '__'  => 'gettext',
@@ -81,20 +95,19 @@ final class I18nScanCommand extends Command
         );
 
         foreach ($domains as $domain) {
-            $domainName = trim((string) $domain->name);
             $files = [];
 
-            foreach ($domain->sourceDir as $directory) {
-                $files = [...$files, ...$this->recursiveScan((string) $directory)];
+            foreach ($domain->directories as $directory) {
+                $files = [...$files, ...$this->recursiveScan($directory)];
             }
 
-            foreach ($domain->sourceFile as $fileToScan) {
-                $files[] = str_replace('\\', '/', (string) $fileToScan);
+            foreach ($domain->files as $fileToScan) {
+                $files[] = str_replace('\\', '/', $fileToScan);
             }
 
             sort($files, SORT_STRING);
-            $scanner->setDefaultDomain($domainName);
-            $twigScanner->setDefaultDomain($domainName);
+            $scanner->setDefaultDomain($domain->name);
+            $twigScanner->setDefaultDomain($domain->name);
 
             foreach ($files as $file) {
                 if (str_ends_with($file, '.twig')) {
@@ -112,40 +125,51 @@ final class I18nScanCommand extends Command
         // passes end up in one .pot per domain.
         $scannedTranslations = $scanner->getTranslations();
 
-        foreach ($domains as $domain) {
-            $domainName = trim((string) $domain->name);
-            $targetPath = rtrim((string) $domain->target, '/\\');
-            $targetFile = $targetPath . '/' . $domainName . '.pot';
-            $domainTranslations = $scannedTranslations[$domainName] ?? Translations::create($domainName);
-
-            $generator->generateFile($domainTranslations, $targetFile);
+        foreach ($written as $domain) {
+            $domainTranslations = $scannedTranslations[$domain->name] ?? Translations::create($domain->name);
+            $generator->generateFile($domainTranslations, $domain->target . '/' . $domain->name . '.pot');
+            $io->text(sprintf('%s → %s/%s.pot', $domain->name, $domain->target, $domain->name));
         }
 
         $io->success('Language templates have been created successfully.');
         return self::SUCCESS;
     }
 
-    private function loadConfig(): ?SimpleXMLElement
+    /**
+     * The domains whose templates are written: every one, or those asked for by name.
+     *
+     * @param list<ScanDomain> $domains
+     * @param list<string>     $modules Keys or aliases.
+     * @param list<string>     $names
+     *
+     * @return list<ScanDomain>
+     */
+    private function written(array $domains, array $modules, array $names): array
     {
-        $configPath = null;
-        if (is_file(ROOT_PATH . 'translate.xml')) {
-            $configPath = ROOT_PATH . 'translate.xml';
-        } elseif (is_file(ROOT_PATH . 'translate.xml.dist')) {
-            $configPath = ROOT_PATH . 'translate.xml.dist';
+        if ($modules === [] && $names === []) {
+            return $domains;
         }
 
-        if ($configPath === null) {
-            return null;
-        }
+        // A key names the module by its directory, and the domain is the alias: vendor/name is
+        // matched against the end of the path of its locale directory.
+        return array_values(
+            array_filter(
+                $domains,
+                static function (ScanDomain $domain) use ($modules, $names): bool {
+                    if (in_array($domain->name, $names, true) || in_array($domain->name, $modules, true)) {
+                        return true;
+                    }
 
-        $configContents = file_get_contents($configPath);
-        if ($configContents === false) {
-            return null;
-        }
+                    foreach ($modules as $module) {
+                        if (str_contains($module, '/') && str_ends_with($domain->target, '/' . $module . '/locale')) {
+                            return true;
+                        }
+                    }
 
-        $xml = simplexml_load_string($configContents);
-
-        return $xml instanceof SimpleXMLElement ? $xml : null;
+                    return false;
+                }
+            )
+        );
     }
 
     /**

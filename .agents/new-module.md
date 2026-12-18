@@ -350,19 +350,9 @@ Plain "must be signed in" needs no middleware of the module: the core ships
 
 ## Localization
 
-A new module gets its own gettext domain, named after the module. Register it in **both** places, or its strings silently stay untranslated:
+A new module gets its own gettext domain, named after its alias. Create the `locale/` directory: from then on `translate-scan` finds the module through its `module.php` and writes `locale/<alias>.pot` from `src/`, `templates/` and `config/` (other paths: `'translations' => ['sources' => [...]]` in `module.php`).
 
-1. `translate.xml.dist` — a `<domain>` entry, otherwise `translate-scan` never produces a `.pot`:
-
-   ```xml
-   <domain>
-       <name><module></name>
-       <target>modules/johncms/<module>/locale</target>
-       <sourceDir>modules/johncms/<module></sourceDir>
-   </domain>
-   ```
-
-2. `crowdin.yml` — a `files` entry, otherwise the domain never reaches Crowdin:
+A module of the release also needs a `crowdin.yml` `files` entry, otherwise the domain never reaches Crowdin:
 
    ```yaml
    - source: /modules/johncms/<module>/locale/<module>.pot

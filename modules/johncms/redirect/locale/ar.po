@@ -1,0 +1,45 @@
+msgid ""
+msgstr ""
+"X-Domain: redirect\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
+"X-Crowdin-Project: johncms\n"
+"X-Crowdin-Project-ID: 383801\n"
+"X-Crowdin-Language: ar\n"
+"X-Crowdin-File: /10.x/modules/johncms/redirect/locale/redirect.pot\n"
+"Project-Id-Version: johncms\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Arabic\n"
+"Language: ar_SA\n"
+"PO-Revision-Date: 2026-12-13 13:47\n"
+
+#: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
+msgid "Redirect to an external link"
+msgstr "إعادة التوجيه إلى رابط خارجي"
+
+#: modules/johncms/redirect/templates/public/index.twig:13
+msgid "External Link"
+msgstr "رابط خارجي"
+
+#: modules/johncms/redirect/templates/public/index.twig:14
+msgid "ATTENTION!"
+msgstr "تنبيه!"
+
+#: modules/johncms/redirect/templates/public/index.twig:16
+msgid "You are going to leave our site and go to an external link"
+msgstr "أنت ذاهب لمغادرة موقعنا والذهاب إلى رابط خارجي"
+
+#: modules/johncms/redirect/templates/public/index.twig:20
+msgid "Administration of our site is not responsible for the content of external sites"
+msgstr "إدارة موقعنا غير مسؤولة عن محتوى المواقع الخارجية"
+
+#: modules/johncms/redirect/templates/public/index.twig:22
+msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
+msgstr "من المستحسن عدم تحديد بياناتك المتعلقة بـ %s (تسجيل الدخول، كلمة المرور) في مواقع طرف ثالث"
+
+#: modules/johncms/redirect/templates/public/index.twig:27
+msgid "Go to Link"
+msgstr "الذهاب إلى الرابط"
+
+#: modules/johncms/redirect/templates/public/index.twig:31
+msgid "Back"
+msgstr "رجوع"

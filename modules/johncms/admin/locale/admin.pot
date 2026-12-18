@@ -2,36 +2,6 @@ msgid ""
 msgstr ""
 "X-Domain: admin\n"
 
-#: modules/johncms/notifications/templates/admin/actions.twig:20
-#: themes/default/templates/admin/components/ui/form-footer.twig:19
-#: themes/default/templates/admin/pages/confirm-dialog.twig:44
-#: modules/johncms/admin/templates/ad-clear-dialog.twig:19
-#: modules/johncms/admin/templates/ad-delete-dialog.twig:28
-#: modules/johncms/admin/templates/bans/amnesty-dialog.twig:31
-#: modules/johncms/admin/templates/counter-delete-dialog.twig:20
-#: modules/johncms/admin/templates/karma/clear-dialog.twig:20
-#: modules/johncms/admin/templates/logout-dialog.twig:11
-#: modules/johncms/admin/templates/modules-confirm-dialog.twig:62
-#: modules/johncms/admin/templates/style-guide/examples/card.twig:15
-#: modules/johncms/admin/templates/style-guide/examples/dialog.twig:13
-#: modules/johncms/admin/templates/style-guide/examples/modal.twig:10
-#: modules/johncms/admin/templates/style-guide/examples/modal.twig:16
-#: modules/johncms/admin/templates/user/ban-dialog.twig:64
-#: modules/johncms/admin/templates/user/password.twig:33
-#: modules/johncms/admin/templates/users/cleanup-dialog.twig:24
-#: modules/johncms/admin/templates/users/delete-dialog.twig:54
-msgid "Cancel"
-msgstr ""
-
-#: modules/johncms/notifications/templates/admin/offcanvas.twig:17
-#: themes/default/templates/admin/components/ui/dialog.twig:25
-#: themes/default/templates/admin/components/ui/toasts.twig:8
-#: themes/default/templates/admin/pages/result-dialog.twig:15
-#: modules/johncms/admin/templates/users/cleanup-dialog.twig:24
-#: modules/johncms/contacts/templates/admin/message-offcanvas.twig:17
-msgid "Close"
-msgstr ""
-
 #: system/src/Http/AdminAreaContext.php:32
 #: themes/default/templates/admin/layouts/default.twig:30
 #: themes/default/templates/admin/layouts/default.twig:34
@@ -318,12 +288,42 @@ msgstr ""
 msgid "Back to the site"
 msgstr ""
 
+#: themes/default/templates/admin/components/ui/dialog.twig:25
+#: themes/default/templates/admin/components/ui/toasts.twig:8
+#: themes/default/templates/admin/pages/result-dialog.twig:15
+#: modules/johncms/admin/templates/users/cleanup-dialog.twig:24
+#: modules/johncms/contacts/templates/admin/message-offcanvas.twig:17
+#: modules/johncms/notifications/templates/admin/offcanvas.twig:17
+msgid "Close"
+msgstr ""
+
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:18
 msgid "Reset filters"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:19
+#: themes/default/templates/admin/pages/confirm-dialog.twig:44
+#: modules/johncms/admin/templates/ad-clear-dialog.twig:19
+#: modules/johncms/admin/templates/ad-delete-dialog.twig:28
+#: modules/johncms/admin/templates/bans/amnesty-dialog.twig:31
+#: modules/johncms/admin/templates/counter-delete-dialog.twig:20
+#: modules/johncms/admin/templates/karma/clear-dialog.twig:20
+#: modules/johncms/admin/templates/logout-dialog.twig:11
+#: modules/johncms/admin/templates/modules-confirm-dialog.twig:62
+#: modules/johncms/admin/templates/style-guide/examples/card.twig:15
+#: modules/johncms/admin/templates/style-guide/examples/dialog.twig:13
+#: modules/johncms/admin/templates/style-guide/examples/modal.twig:10
+#: modules/johncms/admin/templates/style-guide/examples/modal.twig:16
+#: modules/johncms/admin/templates/user/ban-dialog.twig:64
+#: modules/johncms/admin/templates/user/password.twig:33
+#: modules/johncms/admin/templates/users/cleanup-dialog.twig:24
+#: modules/johncms/admin/templates/users/delete-dialog.twig:54
+#: modules/johncms/notifications/templates/admin/actions.twig:20
+msgid "Cancel"
 msgstr ""
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:26
