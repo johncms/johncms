@@ -1,6 +1,6 @@
 {#
     The files the filter lets through: the chips of what is applied, the section the list is
-    narrowed to with what can be done to it, the table and the pages.
+    narrowed to with what can be done to it, the table with its sortable columns and the pages.
 
     @param array        controls
     @param array        rows       Built by FileListRowMapper.
@@ -39,10 +39,11 @@
                 <table class="table table-hover admin-downloads-files">
                     <thead>
                         <tr>
-                            <th scope="col">{{ __('File') }}</th>
+                            {% include '@admin/components/ui/sort-header.twig' with {title: __('File'), link: controls.sort.title} only %}
                             <th scope="col" class="d-none d-md-table-cell">{{ __('Section') }}</th>
                             <th scope="col" class="d-none d-md-table-cell text-end">{{ __('Size') }}</th>
-                            <th scope="col" class="d-none d-md-table-cell">{{ __('Date') }}</th>
+                            {% include '@admin/components/ui/sort-header.twig' with {title: p__('column', 'Downloads'), link: controls.sort.downloads, class: 'd-none d-md-table-cell text-end'} only %}
+                            {% include '@admin/components/ui/sort-header.twig' with {title: __('Date'), link: controls.sort.date, class: 'd-none d-md-table-cell'} only %}
                             <th scope="col"><span class="visually-hidden">{{ __('Actions') }}</span></th>
                         </tr>
                     </thead>
@@ -59,6 +60,7 @@
                                     <div class="admin-downloads-files__meta d-md-none">
                                         {% if row.section %}<span>{{ row.section }}</span>{% endif %}
                                         <span>{{ row.size }}</span>
+                                        <span>{{ n__('%s download', '%s downloads', row.downloads)|format(row.downloads|format_number) }}</span>
                                         <span>{{ row.date }}</span>
                                     </div>
                                 </td>
@@ -70,6 +72,7 @@
                                     {% endif %}
                                 </td>
                                 <td class="d-none d-md-table-cell text-end admin-downloads-files__number">{{ row.size }}</td>
+                                <td class="d-none d-md-table-cell text-end admin-downloads-files__number">{{ row.downloads|format_number }}</td>
                                 <td class="d-none d-md-table-cell admin-downloads-files__date">{{ row.date }}</td>
                                 <td>
                                     <div class="admin-downloads-files__actions">

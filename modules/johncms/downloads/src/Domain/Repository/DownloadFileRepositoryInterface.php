@@ -4,8 +4,10 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Domain\Repository;
 
+use Johncms\Modules\Admin\Domain\Enums\SortDirection;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Collection as SupportCollection;
+use Johncms\Modules\Downloads\Domain\Enums\DownloadFileListSort;
 use Johncms\Modules\Downloads\Domain\Enums\DownloadFileListStatus;
 use Johncms\Modules\Downloads\Domain\Enums\DownloadTopSort;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
@@ -99,7 +101,15 @@ interface DownloadFileRepositoryInterface
     public function countForPanel(string $search, ?string $directory, DownloadFileListStatus $status): int;
 
     /**
-     * @return Collection<int, DownloadFile> The newest first.
+     * @return Collection<int, DownloadFile> In the order asked; files equal by it, the newest first.
      */
-    public function getForPanel(string $search, ?string $directory, DownloadFileListStatus $status, int $limit, int $offset): Collection;
+    public function getForPanel(
+        string $search,
+        ?string $directory,
+        DownloadFileListStatus $status,
+        DownloadFileListSort $sort,
+        SortDirection $direction,
+        int $limit,
+        int $offset,
+    ): Collection;
 }

@@ -4,10 +4,12 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Infrastructure\Persistence\Repository;
 
+use Johncms\Modules\Admin\Domain\Enums\SortDirection;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Collection as SupportCollection;
 use Johncms\Database\Query\DailyCounts;
+use Johncms\Modules\Downloads\Domain\Enums\DownloadFileListSort;
 use Johncms\Modules\Downloads\Domain\Enums\DownloadFileListStatus;
 use Johncms\Modules\Downloads\Domain\Enums\DownloadTopSort;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
@@ -272,11 +274,25 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
         return $this->panelQuery($search, $directory, $status)->count();
     }
 
-    public function getForPanel(string $search, ?string $directory, DownloadFileListStatus $status, int $limit, int $offset): Collection
-    {
+    public function getForPanel(
+        string $search,
+        ?string $directory,
+        DownloadFileListStatus $status,
+        DownloadFileListSort $sort,
+        SortDirection $direction,
+        int $limit,
+        int $offset,
+    ): Collection {
+        $column = match ($sort) {
+            DownloadFileListSort::DATE      => 'time',
+            DownloadFileListSort::TITLE     => 'rus_name',
+            DownloadFileListSort::DOWNLOADS => 'field',
+        };
+
         /** @var Collection<int, DownloadFile> $files */
         $files = $this->panelQuery($search, $directory, $status)
             ->with('category')
+            ->orderBy($column, $direction->value)
             ->orderByDesc('time')
             ->orderByDesc('id')
             ->offset($offset)

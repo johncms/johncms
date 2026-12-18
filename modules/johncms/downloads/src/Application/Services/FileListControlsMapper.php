@@ -6,13 +6,16 @@ namespace Johncms\Modules\Downloads\Application\Services;
 
 use Illuminate\Database\Eloquent\Collection;
 use Johncms\Modules\Admin\Application\Services\ListFilterControl;
+use Johncms\Modules\Admin\Domain\Enums\SortDirection;
 use Johncms\Modules\Downloads\Application\DTO\FileListFilter;
+use Johncms\Modules\Downloads\Domain\Enums\DownloadFileListSort;
 use Johncms\Modules\Downloads\Domain\Enums\DownloadFileListStatus;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 
 /**
- * The filter of the list of the files in the panel: read from the query string, and turned into
- * the links of its dropdowns and chips, so that the list works the same without its script.
+ * The filter of the list of the files in the panel and its order: read from the query string, and
+ * turned into the links of its dropdowns, chips and sortable columns, so that the list works the
+ * same without its script.
  */
 final readonly class FileListControlsMapper
 {
@@ -36,8 +39,16 @@ final readonly class FileListControlsMapper
         $search = is_string($query['q'] ?? null) ? mb_substr(trim($query['q']), 0, 100) : '';
         $section = is_string($query['section'] ?? null) && ctype_digit($query['section']) ? (int) $query['section'] : 0;
         $status = is_string($query['status'] ?? null) ? DownloadFileListStatus::tryFrom($query['status']) : null;
+        $sort = (is_string($query['sort'] ?? null) ? DownloadFileListSort::tryFrom($query['sort']) : null) ?? DownloadFileListSort::DATE;
+        $direction = is_string($query['dir'] ?? null) ? SortDirection::tryFrom($query['dir']) : null;
 
-        return new FileListFilter(search: $search, sectionId: $section, status: $status ?? DownloadFileListStatus::ANY);
+        return new FileListFilter(
+            search: $search,
+            sectionId: $section,
+            status: $status ?? DownloadFileListStatus::ANY,
+            sort: $sort,
+            direction: $direction ?? $sort->defaultDirection(),
+        );
     }
 
     /**
@@ -49,6 +60,9 @@ final readonly class FileListControlsMapper
             'q'       => $filter->search,
             'section' => $filter->sectionId > 0 ? (string) $filter->sectionId : '',
             'status'  => $filter->status->value,
+            // The order the list takes when nothing is asked stays out of the address.
+            'sort'    => $filter->hasDefaultOrder() ? '' : $filter->sort->value,
+            'dir'     => $filter->hasDefaultOrder() ? '' : $filter->direction->value,
         ], static fn (string $value): bool => $value !== '');
     }
 
@@ -105,12 +119,38 @@ final readonly class FileListControlsMapper
             'action'    => self::PATH,
             'filters'   => $filters,
             'chips'     => $chips,
-            'clear_url' => $chips === [] ? '' : self::PATH,
+            // Resetting the filters keeps the order the list is seen in.
+            'clear_url' => $chips === [] ? '' : $this->url(new FileListFilter(sort: $filter->sort, direction: $filter->direction)),
             // The search field submits these along with what is typed, so the rest of the filter
             // stays as it is; the field itself carries the search.
             'state'     => $this->toQuery($filter->withSearch('')),
             'section'   => $this->section($filter, $sections),
+            'sort'      => $this->sortLinks($filter),
         ];
+    }
+
+    /**
+     * A sortable column links to the list ordered by it; the column the list is ordered by links
+     * to the reverse order.
+     *
+     * @return array<string, array{url: string, active: bool, direction: string}>
+     */
+    private function sortLinks(FileListFilter $filter): array
+    {
+        $links = [];
+
+        foreach (DownloadFileListSort::cases() as $sort) {
+            $active = $filter->sort === $sort;
+            $direction = $active ? $filter->direction->reverse() : $sort->defaultDirection();
+
+            $links[$sort->value] = [
+                'url'       => $this->url($filter->withSort($sort, $direction)),
+                'active'    => $active,
+                'direction' => $active ? $filter->direction->value : '',
+            ];
+        }
+
+        return $links;
     }
 
     /**

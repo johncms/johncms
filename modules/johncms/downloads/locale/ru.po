@@ -1454,3 +1454,16 @@ msgstr "Модерация"
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:45
 msgid "Maintenance"
 msgstr "Обслуживание"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:45
+msgctxt "column"
+msgid "Downloads"
+msgstr "Скачивания"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:63
+msgid "%s download"
+msgid_plural "%s downloads"
+msgstr[0] "%s скачивание"
+msgstr[1] "%s скачивания"
+msgstr[2] "%s скачиваний"
+msgstr[3] "%s скачивания"

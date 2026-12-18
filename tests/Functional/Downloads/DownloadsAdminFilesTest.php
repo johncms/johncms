@@ -11,6 +11,7 @@ use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Modules\Downloads\Domain\Models\DownloadMoreFile;
+use Johncms\Users\User;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Tests\Functional\FunctionalTestCase;
 use Tests\Support\Fixture;
@@ -88,6 +89,25 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
 
         $elsewhere = $this->postForm('/admin/downloads/moderation/' . $id . '/accept', ['back' => 'https://example.com/'], $supervisor);
         self::assertSame('/admin/downloads/moderation', $elsewhere->headers->get('Location'), 'Nothing but the list is led back to.');
+    }
+
+    public function testTheListIsOrderedByAColumnAndTheOrderOutlivesTheFilters(): void
+    {
+        Fixture::insert('download__files', ['type' => 2, 'name' => 'a.zip', 'dir' => $this->directory, 'rus_name' => 'Beta', 'field' => 5, 'time' => 300]);
+        Fixture::insert('download__files', ['type' => 2, 'name' => 'b.zip', 'dir' => $this->directory, 'rus_name' => 'Alpha', 'field' => 50, 'time' => 100]);
+        Fixture::insert('download__files', ['type' => 3, 'name' => 'c.zip', 'dir' => $this->directory, 'rus_name' => 'Gamma', 'field' => 0, 'time' => 200]);
+        $supervisor = FunctionalUserFactory::createSupervisor();
+
+        self::assertSame(['Beta', 'Gamma', 'Alpha'], $this->titles('/admin/downloads', $supervisor), 'The newest first.');
+        self::assertSame(['Alpha', 'Beta', 'Gamma'], $this->titles('/admin/downloads?sort=title', $supervisor), 'Titles from A.');
+        self::assertSame(['Alpha', 'Beta', 'Gamma'], $this->titles('/admin/downloads?sort=downloads', $supervisor), 'The most downloaded first.');
+        self::assertSame(['Gamma', 'Beta', 'Alpha'], $this->titles('/admin/downloads?sort=downloads&dir=asc', $supervisor));
+        self::assertSame(['Beta', 'Gamma', 'Alpha'], $this->titles('/admin/downloads?sort=nonsense&dir=sideways', $supervisor), 'An unknown order is the usual one.');
+
+        $page = $this->document('/admin/downloads?status=awaiting&sort=title', $supervisor);
+        self::assertSame('ascending', $page->querySelector('th[aria-sort] a[href*="sort=title"]')?->parentElement?->getAttribute('aria-sort'));
+        self::assertSame('/admin/downloads?status=awaiting&sort=title&dir=desc', $page->querySelector('th[aria-sort="ascending"] a')?->getAttribute('href'), 'Clicked again, the column turns the order over.');
+        self::assertSame('/admin/downloads?sort=title&dir=asc', $page->querySelector('a.admin-chips__clear')?->getAttribute('href'), 'Resetting the filters keeps the order.');
     }
 
     public function testTheFilesAreForTheModeratorsOfTheDownloads(): void
@@ -259,5 +279,21 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
             is_dir($entry) ? $this->removeDirectory($entry) : unlink($entry);
         }
         rmdir($directory);
+    }
+
+    /** @return list<string> */
+    private function titles(string $uri, User $user): array
+    {
+        $titles = [];
+        foreach ($this->document($uri, $user)->querySelectorAll('.admin-downloads-files__title') as $link) {
+            $titles[] = trim($link->textContent);
+        }
+
+        return $titles;
+    }
+
+    private function document(string $uri, User $user): HTMLDocument
+    {
+        return HTMLDocument::createFromString((string) $this->handleRequest($uri, cookies: $this->actingAs($user))->getContent(), LIBXML_NOERROR);
     }
 }

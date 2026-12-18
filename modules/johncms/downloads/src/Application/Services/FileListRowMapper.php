@@ -57,6 +57,7 @@ final readonly class FileListRowMapper
                 'section_url' => isset($sectionPaths[$section]) ? FileListControlsMapper::PATH . '?section=' . $section : '',
                 'size'        => $presented['display_size'],
                 'date'        => $presented['display_date'],
+                'downloads'   => (int) $file->field,
                 'awaiting'    => $awaiting,
                 'accept'      => $awaiting
                     ? $this->action('post', DownloadsAdminTabs::MODERATION_URL . '/' . $file->id . '/accept', __('Accept'), 'check', fields: ['back' => $backUrl])
