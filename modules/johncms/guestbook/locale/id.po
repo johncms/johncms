@@ -15,15 +15,15 @@ msgstr ""
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
-msgstr "Semua pesan lebih dari 1 minggu berhasil dihapus"
+msgstr "Semua pesan yang lebih lama dari 1 minggu telah dihapus"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:31
 msgid "All messages older than 1 day were deleted"
-msgstr "Semua pesan lebih dari 1 hari berhasil dihapus"
+msgstr "Semua pesan yang lebih lama dari 1 hari telah dihapus"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
-msgstr "Semua pesan berhasil dihapus"
+msgstr "Buku tamu telah dikosongkan"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
@@ -38,18 +38,18 @@ msgstr "Data salah"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
-msgstr ""
+msgstr "Pesan berhasil dihapus"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:96
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:97
 msgid "Edit message"
-msgstr "Mengedit pesan"
+msgstr "Sunting pesan"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
-msgstr ""
+msgstr "Pesan berhasil disimpan"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
@@ -71,49 +71,49 @@ msgstr "Buku tamu ditutup"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:89
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "Pesan Anda berhasil ditambahkan"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:125
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "Obrolan tim proyek. Bahas hal-hal terkait pekerjaan di sini."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:126
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "Obrolan publik proyek. Bersikaplah ramah dan jangan mengirim pesan berulang-ulang."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "entri buku tamu hari ini"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
-msgstr "Admin obrolan"
+msgstr "Obrolan Admin"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "Membaca buku tamu"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "Menulis entri di buku tamu"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "Mengedit dan menghapus entri orang lain"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "Mengosongkan buku tamu"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "Masuk ke Klub Admin"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "Selamat datang di Klub Admin!\nHanya Moderator dan Administrator yang dapat mengakses bagian ini.\nPengguna biasa tidak diizinkan masuk."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,15 +124,15 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "Buku tamu mendukung pemformatan teks lengkap di editor visual:<br>\n<span style=\"font-weight: bold\">tebal</span><br>\n<span style=\"font-style:italic\">miring</span><br>\n<span style=\"text-decoration:underline\">bergaris bawah</span><br>\n<span style=\"color:red\">merah</span><br>\n<span style=\"color:green\">hijau</span><br>\n<span style=\"color:blue\">biru</span><br>\nAnda juga dapat menyisipkan tautan: <a href=\"https://johncms.com\">https://johncms.com</a>, gambar, tabel, video, dan banyak lagi"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "Selamat datang di Buku Tamu!"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "Contoh balasan dari Administrator"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
@@ -156,7 +156,7 @@ msgstr "Sunting"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "Hapus pesan ini?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
@@ -170,7 +170,7 @@ msgstr "Buku tamu kosong<br><strong>Jadilah orang pertama :)</strong>"
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
+msgstr "%d pesan"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -190,7 +190,7 @@ msgstr "Simpan"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "Batalkan balasan ke entri ini"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
@@ -207,22 +207,22 @@ msgstr "Hanya untuk pengguna terdaftar"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
-msgstr "Yang jelas buku tamu"
+msgstr "Kosongkan buku tamu"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 #: modules/johncms/guestbook/templates/public/index.twig:89
 msgid "Clear"
-msgstr "Hapus"
+msgstr "Kosongkan"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
-msgstr "Lebih dari 1 minggu"
+msgstr "Lebih lama dari 1 minggu"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 day"
-msgstr "Lebih dari 1 hari"
+msgstr "Lebih lama dari 1 hari"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
-msgstr "Hapus semua"
+msgstr "Kosongkan semua"
 

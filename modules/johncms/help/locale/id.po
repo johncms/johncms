@@ -44,7 +44,7 @@ msgstr "Informasi, FAQ"
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:54
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:64
 msgid "Smiles"
-msgstr "Senyum"
+msgstr "Emotikon"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:29
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:51
@@ -77,16 +77,16 @@ msgstr "Kembali"
 #: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:27
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:52
 msgid "Forum rules"
-msgstr "Ketentuan Forum"
+msgstr "Aturan forum"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:53
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
-msgstr ""
+msgstr "Hal yang boleh dan tidak boleh diposting di forum"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:61
 msgid "Ready-made pictures for the photo of your profile"
-msgstr ""
+msgstr "Gambar siap pakai untuk foto profil Anda"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:62
 #: modules/johncms/help/templates/public/avatar-list.twig:17
@@ -94,15 +94,15 @@ msgstr ""
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] ""
+msgstr "%s avatar"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:68
 msgid "Smilies"
-msgstr "Smile"
+msgstr "Emotikon"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:69
 msgid "Smilies for messages and your own set of favourites"
-msgstr ""
+msgstr "Emotikon untuk pesan dan koleksi favorit Anda"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:70
 #: modules/johncms/help/templates/public/catalog.twig:22
@@ -110,7 +110,7 @@ msgstr ""
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] ""
+msgstr "%s emotikon"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
@@ -122,13 +122,13 @@ msgstr "Akses ditolak"
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
 msgid "You are not logged in"
-msgstr ""
+msgstr "Anda belum masuk"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
 #: modules/johncms/help/templates/public/catalog.twig:38
 #: modules/johncms/help/templates/public/smilies-list.twig:39
 msgid "My smilies"
-msgstr "Smile saya"
+msgstr "Emotikon saya"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:53
 msgid "File does not exist"
@@ -138,7 +138,7 @@ msgstr "Berkas tidak ada"
 #: modules/johncms/help/templates/public/avatar-list.twig:35
 #: modules/johncms/help/templates/public/avatar-list.twig:36
 msgid "Set to Profile"
-msgstr "Setel dalam profil"
+msgstr "Pasang di profil"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
 msgid "Avatar has been successfully applied"
@@ -154,7 +154,7 @@ msgstr "Terjadi kesalahan"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
 msgid "Are you sure you want to set yourself this avatar?"
-msgstr "Apakah Anda yakin mengatur avatar sendiri?"
+msgstr "Apakah Anda yakin ingin memasang avatar ini di profil Anda?"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
 msgid "Save"
@@ -168,16 +168,16 @@ msgstr "Daftar ini kosong"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:29
 msgid "Choose an avatar to put it on your profile"
-msgstr ""
+msgstr "Pilih avatar untuk dipasang di profil Anda"
 
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] ""
+msgstr "%s koleksi"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
-msgstr "Total"
+msgstr "Total:"
 
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
@@ -189,114 +189,114 @@ msgstr "DILARANG"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:19
 msgid "Advertising messages"
-msgstr "Pesan Iklan"
+msgstr "Pesan iklan"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:20
 msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr "Pesan yang berisi langsung penyebaran kebencian rasial, nasional dan keagamaan"
+msgstr "Pesan yang secara langsung menyebarkan kebencian rasial, nasional, atau agama"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:21
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr "Segala sesuatu yang kasar, cabul, vulgar, memfitnah, kebencian, mengancam dan berorientasi seksual pesan atau materi lainnya yang melanggar undang-undang yang berlaku"
+msgstr "Pesan yang kasar, cabul, vulgar, memfitnah, penuh kebencian, mengancam, atau bermuatan seksual, serta materi lain yang melanggar hukum yang berlaku"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:22
 msgid "The messages obviously offending someone, espcially forum users"
-msgstr "Pesan jelas menyinggung seseorang, terutama pengguna forum"
+msgstr "Pesan yang jelas-jelas menyinggung seseorang, terutama pengguna forum"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:23
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr "Sengaja untuk merusak penulisan nama panggilan pengguna lain untuk memberikan pesan naungan ofensif"
+msgstr "Sengaja mengubah ejaan nama panggilan pengguna lain agar pesan terkesan menghina"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:24
 msgid "Publishing deleted by moderator messages repeatedly"
-msgstr "Penerbitan dihapus oleh moderator pesan berulang kali"
+msgstr "Berulang kali memposting kembali pesan yang telah dihapus moderator"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:25
 msgid "Post messages not related to the topic"
-msgstr "Pos pesan tidak terkait dengan topik"
+msgstr "Memposting pesan yang tidak terkait dengan topik"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:26
 msgid "Continuing topics that have been closed by moderator"
-msgstr "Melanjutkan topik telah ditutup oleh Moderator"
+msgstr "Melanjutkan topik yang telah ditutup moderator"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:32
 msgid "ABSOLUTELY FORBIDDEN"
-msgstr "SANGAT DILARANG"
+msgstr "DILARANG KERAS"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:34
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr "Menulis di topik umum yang tidak puas dengan tindakan yang tidak pantas dari pengguna lain dan membahas tentang moderator bekerja. Menggunakan pesan pribadi untuk tujuan ini"
+msgstr "Menyampaikan ketidakpuasan atas tindakan pengguna lain yang dianggap tidak pantas di topik umum, atau membahas kinerja moderator. Gunakan pesan pribadi untuk tujuan ini"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:35
 msgid "Register the nicknames having offensive tone for other users"
-msgstr "Daftar julukan yang memiliki nada ofensif untuk pengguna lain"
+msgstr "Mendaftarkan nama panggilan yang bernada menghina pengguna lain"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:41
 msgid "UNACCEPTABLE"
-msgstr "TIDAK DAPAT DITERIMA"
+msgstr "TIDAK DIANJURKAN"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr "Mengutip penuh pesan pengguna sebelumnya dan mengutip pesan yang sudah yang berisi kutipan lain"
+msgstr "Mengutip seluruh pesan pengguna sebelumnya atau mengutip pesan yang sudah berisi kutipan lain"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"
-msgstr "Pos yang hanya berisi tautan eksternal"
+msgstr "Memposting pesan yang hanya berisi tautan eksternal"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:45
 msgid "Post messages written in translite"
-msgstr "Mengirim pesan yang diterjemahkan"
+msgstr "Memposting pesan yang ditulis dalam transliterasi"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr "Posting pesan yang memiliki tujuan: terdiri hanya dari Smiley atau posting seperti \"Ok\", \"Apa?\", \"Siapa disana?\", dll."
+msgstr "Memposting pesan tanpa tujuan: hanya berisi emotikon atau tulisan seperti \"Ok\", \"Apa?\", \"Siapa di sana?\", dan sebagainya"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr "Pesan dikirim meskipun peringatan di atas akan diubah atau dihapus."
+msgstr "Pesan yang dikirim tanpa mengindahkan peringatan di atas akan diubah atau dihapus."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:74
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr "Ketentuan ini berlaku untuk semua pengguna dan moderator, melanggar ketentuan Anda akan diblokir atau kehilangan akun."
+msgstr "Aturan ini berlaku untuk semua pengguna dan moderator. Pelanggaran berulang dapat membuat Anda diblokir atau bahkan kehilangan akun."
 
 #: modules/johncms/help/templates/public/index.twig:11
 msgid "The rules of the site and the pictures for your profile and messages"
-msgstr ""
+msgstr "Aturan situs serta gambar untuk profil dan pesan Anda"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:14
 msgid "The smilies you keep at hand in the editor"
-msgstr ""
+msgstr "Emotikon yang selalu tersedia di editor"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:22
 msgid "Your set is empty"
-msgstr ""
+msgstr "Koleksi Anda kosong"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:23
 msgid "Pick smilies in the catalogue to keep them here"
-msgstr ""
+msgstr "Pilih emotikon dari katalog untuk menyimpannya di sini"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:27
 #: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
-msgstr "Tambahkan Smile"
+msgstr "Tambahkan emotikon"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:34
 msgid "Tick the smilies to take them out of your set"
-msgstr ""
+msgstr "Pilih emotikon yang ingin dikeluarkan dari koleksi Anda"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:60
 msgid "Remove from my smilies"
-msgstr ""
+msgstr "Keluarkan dari emotikon saya"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:37
 msgid "Tick the smilies to add them to your set"
-msgstr ""
+msgstr "Pilih emotikon yang ingin ditambahkan ke koleksi Anda"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:57
 msgid "In your set"
-msgstr ""
+msgstr "Sudah ada di koleksi Anda"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:66
 msgid "Add to my smilies"
-msgstr ""
+msgstr "Tambahkan ke emotikon saya"
 

@@ -46,6 +46,11 @@ Use these instead of what a file may still say.
 | nickname | nama panggilan | `nama pengguna`, which is the username |
 | admin panel | panel admin | `Panel Pengurus` |
 | `Registered on the site` (what a visitor is doing now) | Sedang mendaftar di situs | `Terdaftar di situs` |
+| blacklist (private messages) | daftar blokir | `daftar diabaikan` |
+| edit (a button, the title of a form) | Sunting | `Edit` |
+| `Total:` | Total: | `Total` — the number follows the colon |
+| `ERROR:` | GALAT: | `GAGAL:`, which is a failure |
+| forum rules | aturan forum | `ketentuan forum` |
 
 ## Proposed terms
 
