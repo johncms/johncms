@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: system/src/Http/AdminAreaContext.php:32
 #: themes/default/templates/admin/layouts/default.twig:30
@@ -309,6 +309,34 @@ msgstr "Zurück zur Website"
 msgid "Close"
 msgstr "Schließen"
 
+#: themes/default/templates/admin/components/ui/file-drop.twig:21
+msgid "Remove: %s"
+msgstr "Entfernen: %s"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:22
+msgid "%s is larger than %s: the server does not take it."
+msgstr "%s überschreitet die vom Server erlaubte Dateigröße von %s."
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:31
+msgid "Drop the files here"
+msgstr "Dateien hierher ziehen"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose files"
+msgstr "Dateien auswählen"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose a file"
+msgstr "Datei auswählen"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Add more"
+msgstr "Weitere hinzufügen"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Replace"
+msgstr "Ersetzen"
+
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
 msgstr "Filter entfernen"
@@ -317,7 +345,7 @@ msgstr "Filter entfernen"
 msgid "Reset filters"
 msgstr "Filter zurücksetzen"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:19
+#: themes/default/templates/admin/components/ui/form-footer.twig:21
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:19
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:28
@@ -338,17 +366,21 @@ msgstr "Filter zurücksetzen"
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:26
-#: themes/default/templates/admin/components/ui/form-footer.twig:46
+#: themes/default/templates/admin/components/ui/form-footer.twig:28
+#: themes/default/templates/admin/components/ui/form-footer.twig:58
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:16
 msgid "Save"
 msgstr "Speichern"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:32
+#: themes/default/templates/admin/components/ui/form-footer.twig:34
 msgid "More ways to save"
 msgstr "Weitere Speicheroptionen"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:38
+#: themes/default/templates/admin/components/ui/form-footer.twig:41
+msgid "Save and add another"
+msgstr "Speichern und einen weiteren Eintrag hinzufügen"
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:49
 msgid "Save and close"
 msgstr "Speichern und schließen"
 
@@ -369,7 +401,7 @@ msgid "Change the default language"
 msgstr "Ändere die Standardsprache"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:49
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
 msgid "Languages"
 msgstr "Sprachen"
 
@@ -497,7 +529,7 @@ msgstr "Aktuelle IP"
 msgid "IP history"
 msgstr "IP-Verlauf"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:40
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
@@ -507,7 +539,7 @@ msgstr "IP-Verlauf"
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "FEHLER: Die Datei „system.local.php“ kann nicht geschrieben werden"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
@@ -1255,18 +1287,18 @@ msgstr "Passwort"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:48
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:125
 msgid "Sessions"
-msgstr ""
+msgstr "Sitzungen"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:67
 msgid "The session is closed"
-msgstr ""
+msgstr "Die Sitzung wurde beendet"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:84
 #, php-format
 msgid "%d session is closed"
 msgid_plural "%d sessions are closed"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d Sitzung wurde beendet"
+msgstr[1] "%d Sitzungen wurden beendet"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
@@ -1369,7 +1401,7 @@ msgstr "Website-Einstellungen"
 
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:64
 msgid "Browsing as the user"
-msgstr ""
+msgstr "Als dieser Benutzer angemeldet"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:41
 msgid "Open the report on the state of the installation"
@@ -1559,10 +1591,10 @@ msgstr "Alle angemeldeten Benutzer"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:36
-#: modules/johncms/downloads/templates/admin/category-form.twig:24
-#: modules/johncms/downloads/templates/admin/file.twig:28
-#: modules/johncms/downloads/templates/admin/index.twig:36
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:51
+#: modules/johncms/downloads/templates/admin/category-form.twig:25
+#: modules/johncms/downloads/templates/admin/file.twig:47
+#: modules/johncms/downloads/templates/admin/files.twig:27
 msgid "Open on the site"
 msgstr "Auf der Website öffnen"
 
@@ -1592,17 +1624,17 @@ msgstr "Übersicht"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:187
 msgid "Unknown"
-msgstr ""
+msgstr "Unbekannt"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:195
 #, php-format
 msgid "Through %s"
-msgstr ""
+msgstr "Über %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:196
 #, php-format
 msgid "API: %s"
-msgstr ""
+msgstr "API: %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:197
 msgid "Registration form"
@@ -1610,11 +1642,11 @@ msgstr "Registrierungsformular"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
 msgid "Installer"
-msgstr ""
+msgstr "Installationsassistent"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:43
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:20
@@ -1740,7 +1772,7 @@ msgstr "Du kannst die Rollen von jemandem, der dir überlegen ist, nicht ändern
 #: modules/johncms/admin/src/Application/UseCases/GetAuthLogUseCase.php:101
 #, php-format
 msgid "Service: %s"
-msgstr ""
+msgstr "Dienst: %s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
@@ -2037,6 +2069,7 @@ msgstr "Alles von dieser Adresse"
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
+#: modules/johncms/downloads/templates/admin/files/results.twig:182
 msgid "Found: %s"
 msgstr "Gefunden: %s"
 
@@ -2699,37 +2732,37 @@ msgstr[1] "%d Stimmen werden gelöscht und das Karma jedes Kontos geht auf Null 
 msgid "This cannot be undone."
 msgstr "Dieser Vorgang kann nicht rückgängig gemacht werden."
 
-#: modules/johncms/admin/templates/languages.twig:22
+#: modules/johncms/admin/templates/languages.twig:23
 msgid "Languages of the site"
 msgstr "Sprachen der Website"
 
-#: modules/johncms/admin/templates/languages.twig:28
+#: modules/johncms/admin/templates/languages.twig:29
 msgid "Language"
 msgstr "Sprache"
 
-#: modules/johncms/admin/templates/languages.twig:29
-#: modules/johncms/admin/templates/languages.twig:46
+#: modules/johncms/admin/templates/languages.twig:30
+#: modules/johncms/admin/templates/languages.twig:52
 msgid "Default"
 msgstr "Standard"
 
-#: modules/johncms/admin/templates/languages.twig:30
-#: modules/johncms/admin/templates/languages.twig:50
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:56
 msgid "On the site"
 msgstr "Auf der Website"
 
-#: modules/johncms/admin/templates/languages.twig:68
+#: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "Wie es funktioniert"
 
-#: modules/johncms/admin/templates/languages.twig:71
+#: modules/johncms/admin/templates/languages.twig:77
 msgid "The default language is the one a guest sees first. It is always on the site."
 msgstr "Gäste sehen die Standardsprache zuerst; sie bleibt auf der Website immer aktiviert."
 
-#: modules/johncms/admin/templates/languages.twig:72
+#: modules/johncms/admin/templates/languages.twig:78
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
 msgstr "Eine deaktivierte Sprache wird weder in der Sprachauswahl noch im Profil oder in den Admin-Formularen angeboten. Die Sprachdateien bleiben erhalten, sodass du die Sprache jederzeit wieder aktivieren kannst."
 
-#: modules/johncms/admin/templates/languages.twig:73
+#: modules/johncms/admin/templates/languages.twig:79
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
 msgstr "Wenn ein Benutzer eine deaktivierte Sprache ausgewählt hat, wird die Website in der Standardsprache angezeigt."
 
@@ -3766,23 +3799,23 @@ msgstr "Passwort ändern"
 
 #: modules/johncms/admin/templates/user/sessions.twig:14
 msgid "Active sessions"
-msgstr ""
+msgstr "Aktive Sitzungen"
 
 #: modules/johncms/admin/templates/user/sessions.twig:18
 msgid "Close all sessions"
-msgstr ""
+msgstr "Alle Sitzungen beenden"
 
 #: modules/johncms/admin/templates/user/sessions.twig:23
 msgid "The account is not signed in anywhere"
-msgstr ""
+msgstr "Für dieses Konto gibt es keine aktiven Sitzungen"
 
 #: modules/johncms/admin/templates/user/sessions.twig:29
 msgid "Device"
-msgstr ""
+msgstr "Gerät"
 
 #: modules/johncms/admin/templates/user/sessions.twig:30
 msgid "Sign-in method"
-msgstr ""
+msgstr "Anmeldemethode"
 
 #: modules/johncms/admin/templates/user/sessions.twig:31
 msgid "Signed in"
@@ -3794,7 +3827,7 @@ msgstr "Letzte Aktivität"
 
 #: modules/johncms/admin/templates/user/sessions.twig:33
 msgid "Expires"
-msgstr ""
+msgstr "Läuft ab"
 
 #: modules/johncms/admin/templates/user/sessions.twig:41
 msgid "Unknown device"
@@ -3807,16 +3840,16 @@ msgstr "Dieses Gerät"
 #: modules/johncms/admin/templates/user/sessions.twig:54
 #: modules/johncms/admin/templates/user/sessions.twig:56
 msgid "opened by %s"
-msgstr ""
+msgstr "gestartet von %s"
 
 #: modules/johncms/admin/templates/user/sessions.twig:66
 msgid "remembered"
-msgstr ""
+msgstr "dauerhaft angemeldet"
 
 #: modules/johncms/admin/templates/user/sessions.twig:73
 msgctxt "session"
 msgid "End"
-msgstr ""
+msgstr "Beenden"
 
 #: modules/johncms/admin/templates/user/view.twig:33
 #: modules/johncms/admin/templates/users/results.twig:69
@@ -3850,7 +3883,7 @@ msgstr "freigeschaltet von %s"
 
 #: modules/johncms/admin/templates/user/view.twig:99
 msgid "Registered via"
-msgstr ""
+msgstr "Registrierungsmethode"
 
 #: modules/johncms/admin/templates/user/view.twig:100
 msgid "Time on the site"
@@ -3866,15 +3899,15 @@ msgstr "Verknüpfte Konten"
 
 #: modules/johncms/admin/templates/user/view.twig:125
 msgid "No services are linked"
-msgstr ""
+msgstr "Keine Dienste verknüpft"
 
 #: modules/johncms/admin/templates/user/view.twig:130
 msgid "Service"
-msgstr ""
+msgstr "Dienst"
 
 #: modules/johncms/admin/templates/user/view.twig:131
 msgid "Account in the service"
-msgstr ""
+msgstr "Konto beim Dienst"
 
 #: modules/johncms/admin/templates/user/view.twig:132
 msgid "Linked"
@@ -3882,7 +3915,7 @@ msgstr "Verknüpft"
 
 #: modules/johncms/admin/templates/user/view.twig:133
 msgid "Last sign-in"
-msgstr ""
+msgstr "Letzte Anmeldung"
 
 #: modules/johncms/admin/templates/user/view.twig:157
 msgid "Where from"

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: themes/default/templates/components/site-topbar.twig:20
 #: themes/default/templates/components/site-topbar.twig:39
@@ -457,12 +457,12 @@ msgstr "Löschen"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:75
 msgid "Signed in with a password"
-msgstr ""
+msgstr "Mit Passwort angemeldet"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:80
 #, php-format
 msgid "Signed in through %s"
-msgstr ""
+msgstr "Über %s angemeldet"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
@@ -916,7 +916,7 @@ msgstr "Dieses Gerät"
 
 #: modules/johncms/profile/templates/public/sessions.twig:64
 msgid "Other devices"
-msgstr ""
+msgstr "Andere Geräte"
 
 #: modules/johncms/profile/templates/public/sessions.twig:70
 msgid "Sign out on all other devices"
@@ -924,11 +924,11 @@ msgstr "Auf allen anderen Geräten abmelden"
 
 #: modules/johncms/profile/templates/public/sessions.twig:77
 msgid "No other devices"
-msgstr ""
+msgstr "Keine anderen Geräte"
 
 #: modules/johncms/profile/templates/public/sessions.twig:78
 msgid "Your account is not signed in anywhere else."
-msgstr ""
+msgstr "Du bist auf keinem anderen Gerät angemeldet."
 
 #: modules/johncms/profile/templates/public/sessions.twig:21
 msgid "Unknown device"
@@ -936,7 +936,7 @@ msgstr "Unbekanntes Gerät"
 
 #: modules/johncms/profile/templates/public/sessions.twig:32
 msgid "Active now"
-msgstr ""
+msgstr "Jetzt aktiv"
 
 #: modules/johncms/profile/templates/public/sessions.twig:35
 msgid "Signed in"
@@ -945,7 +945,7 @@ msgstr "Angemeldet"
 #: modules/johncms/profile/templates/public/sessions.twig:40
 msgctxt "device"
 msgid "Sign out"
-msgstr ""
+msgstr "Abmelden"
 
 #: modules/johncms/profile/templates/public/settings.twig:25
 msgid "Time settings"

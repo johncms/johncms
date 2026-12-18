@@ -108,6 +108,8 @@
       'E-mail address is not confirmed' => 'Die E-Mail-Adresse ist nicht bestätigt.',
       'Edit' => 'Bearbeiten',
       'Delete' => 'Löschen',
+      'Signed in with a password' => 'Mit Passwort angemeldet',
+      'Signed in through %s' => 'Über %s angemeldet',
       'You are not allowed to vote for users' => 'Du darfst nicht für Benutzer abstimmen.',
       'It is forbidden to vote for administration' => 'Für Administratoren darf nicht abgestimmt werden.',
       'Cheating karma is forbidden' => 'Das Manipulieren des Karmas ist verboten.',
@@ -209,8 +211,12 @@
       'Repeat password' => 'Passwort wiederholen',
       'Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it.' => 'Hier siehst du die Geräte, auf denen du derzeit angemeldet bist. Melde alle Geräte ab, die du nicht kennst.',
       'This device' => 'Dieses Gerät',
+      'Other devices' => 'Andere Geräte',
       'Sign out on all other devices' => 'Auf allen anderen Geräten abmelden',
+      'No other devices' => 'Keine anderen Geräte',
+      'Your account is not signed in anywhere else.' => 'Du bist auf keinem anderen Gerät angemeldet.',
       'Unknown device' => 'Unbekanntes Gerät',
+      'Active now' => 'Jetzt aktiv',
       'Signed in' => 'Angemeldet',
       'Time settings' => 'Zeiteinstellungen',
       'Shift of time' => 'Zeitverschiebung',
@@ -312,6 +318,10 @@
         1 => '%s Adressen',
       ),
       'Admin Notes' => 'Admin-Notizen',
+    ),
+    'device' => 
+    array (
+      'Sign out' => 'Abmelden',
     ),
   ),
 );
