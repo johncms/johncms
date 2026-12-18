@@ -119,7 +119,7 @@ final readonly class CategoryFormController
      */
     private function renderCreate(CategoryFormDTO $form, array $errors): ViewResponse
     {
-        $title = __('Create Folder');
+        $title = __('Add section');
         $this->navChain->add(__('Downloads'), '/admin/downloads');
         $this->navChain->add(__('Sections'), self::LIST_URL);
         $this->navChain->add($title);

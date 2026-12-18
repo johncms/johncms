@@ -1,6 +1,8 @@
 {#
     The tree of the sections of the downloads, each under its parent and indented by how deep it
-    stands. The name of a section opens its files.
+    stands. A click anywhere on a row opens the files of its section: the link of the name covers the
+    row, and the number of the files and the menu stay above it. A section the members upload into
+    says so beside its name.
 
     @var array  tabs             Built by DownloadsAdminTabs.
     @var array  rows             Built by CategoryTreeRowMapper.
@@ -12,7 +14,7 @@
 {% block page_actions %}
     <a class="btn btn-primary" href="{{ add_category_url }}">
         {% include '@admin/components/ui/icon.twig' with {name: 'plus', size: 14} only %}
-        {{ __('Create Folder') }}
+        {{ __('Add section') }}
     </a>
 {% endblock %}
 
@@ -24,7 +26,7 @@
             {% include '@admin/components/ui/empty-state.twig' with {
                 icon: 'folder',
                 title: __('The downloads have no sections yet'),
-                description: __('Create a folder: the files of the downloads go into it.'),
+                description: __('Add a section: the files of the downloads go into it.'),
             } only %}
         {% else %}
             <div class="table-responsive">
@@ -32,8 +34,7 @@
                     <thead>
                         <tr>
                             <th scope="col">{{ __('Section') }}</th>
-                            <th scope="col">{{ __('Files') }}</th>
-                            <th scope="col">{{ __('Uploads') }}</th>
+                            <th scope="col" class="text-end">{{ __('Files') }}</th>
                             <th scope="col"><span class="visually-hidden">{{ __('Actions') }}</span></th>
                         </tr>
                     </thead>
@@ -45,17 +46,17 @@
                                         {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 15, class: 'admin-downloads-tree__icon'} only %}
                                         <div class="admin-downloads-tree__text">
                                             <a class="admin-downloads-tree__name" href="{{ row.files_url }}">{{ row.title }}</a>
+                                            {% if row.uploads %}
+                                                <span class="badge rounded-pill badge-dot text-bg-light admin-downloads-tree__uploads">{{ __('Members upload') }}</span>
+                                            {% endif %}
                                             {% if row.description %}
                                                 <div class="admin-downloads-tree__description">{{ row.description }}</div>
                                             {% endif %}
                                         </div>
                                     </div>
                                 </td>
-                                <td class="admin-downloads-tree__count">{{ row.files|format_number }}</td>
-                                <td>
-                                    {% if row.uploads %}
-                                        <span class="badge rounded-pill badge-dot text-bg-light">{{ __('Members upload') }}</span>
-                                    {% endif %}
+                                <td class="admin-downloads-tree__count">
+                                    <a href="{{ row.files_url }}" aria-label="{{ n__('%s file', '%s files', row.files)|format(row.files|format_number) }}: {{ row.title }}">{{ row.files|format_number }}</a>
                                 </td>
                                 <td>
                                     <div class="admin-downloads-tree__actions">

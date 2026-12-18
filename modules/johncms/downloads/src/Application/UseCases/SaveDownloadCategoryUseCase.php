@@ -47,7 +47,7 @@ final readonly class SaveDownloadCategoryUseCase
         $result = $this->validator->validate(['folder' => $folder], [
             'folder' => [
                 new StringLength(min: 1, max: 100),
-                new Pattern(pattern: '/^[0-9a-zA-Z]+$/', message: __('Only latin characters and numbers')),
+                new Pattern(pattern: '/^[0-9a-zA-Z_-]+$/', message: __('Only latin letters, digits, hyphens and underscores')),
             ],
         ]);
 

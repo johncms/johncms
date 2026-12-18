@@ -78,11 +78,6 @@ msgstr "Папка создана"
 msgid "The section was saved"
 msgstr "Раздел сохранён"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:121
-#: modules/johncms/downloads/templates/admin/index.twig:40
-msgid "Create Folder"
-msgstr "Создать папку"
-
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:142
 msgid "Edit Folder"
 msgstr "Изменить раздел"
@@ -582,11 +577,6 @@ msgstr "Вы можете вписать только следующие рас�
 msgid "Before removing, delete subdirectories"
 msgstr "Сначала удалите все подразделы"
 
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:50
-#: modules/johncms/downloads/templates/admin/category-form.twig:101
-msgid "Only latin characters and numbers"
-msgstr "Только символы латинского алфавита и цифры"
-
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:62
 msgid "A folder with this name already exists or cannot be created"
 msgstr "Папка с таким именем уже есть или не может быть создана"
@@ -800,7 +790,7 @@ msgstr "Родительский раздел"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:98
 msgid "Folder name"
-msgstr "Название раздела"
+msgstr "Имя папки"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:101
 msgid "The folder and the parent cannot be changed later."
@@ -982,14 +972,6 @@ msgstr "Настройки"
 #: modules/johncms/downloads/templates/admin/index.twig:56
 msgid "The downloads have no sections yet"
 msgstr "В загрузках пока нет разделов"
-
-#: modules/johncms/downloads/templates/admin/index.twig:57
-msgid "Create a folder: the files of the downloads go into it."
-msgstr "Создайте папку: в неё попадут файлы загрузок."
-
-#: modules/johncms/downloads/templates/admin/index.twig:66
-msgid "Uploads"
-msgstr "Загрузки"
 
 #: modules/johncms/downloads/templates/admin/index.twig:87
 msgid "Members upload"
@@ -1596,3 +1578,25 @@ msgstr "Надпись на кнопке скачивания, например 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
 msgstr "Надпись на кнопке скачивания, например «WinAMP v1.10.233»; если оставить пустым — «Скачать». До 200 символов."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:122
+#: modules/johncms/downloads/templates/admin/sections.twig:16
+msgid "Add section"
+msgstr "Добавить раздел"
+
+#: modules/johncms/downloads/templates/admin/sections.twig:28
+msgid "Add a section: the files of the downloads go into it."
+msgstr "Добавьте раздел: в него попадают файлы загрузок."
+
+#: modules/johncms/downloads/templates/admin/sections.twig:58
+msgid "%s file"
+msgid_plural "%s files"
+msgstr[0] "%s файл"
+msgstr[1] "%s файла"
+msgstr[2] "%s файлов"
+msgstr[3] "%s файла"
+
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:53
+#: modules/johncms/downloads/templates/admin/category-form.twig:117
+msgid "Only latin letters, digits, hyphens and underscores"
+msgstr "Только латинские буквы, цифры, дефисы и подчёркивания"

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Downloads;
 
+use Dom\HTMLDocument;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
@@ -59,6 +60,23 @@ final class DownloadsAdminCategoriesTest extends FunctionalTestCase
         self::assertStringContainsString('href="/admin/downloads/categories/new"', $body);
     }
 
+    public function testARowLeadsToTheFilesOfItsSectionAndTellsWhoUploads(): void
+    {
+        $open = $this->category('Programs', 'programs', 0, $this->directory);
+        $closed = $this->category('Archivers', 'archivers', $open, $this->directory . '/programs');
+        DownloadCategory::query()->whereKey($open)->update(['field' => 1, 'total' => 7]);
+
+        $response = $this->handleRequest('/admin/downloads/sections', cookies: $this->actingAs($this->moderator));
+        $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+
+        $count = $page->querySelector('.admin-downloads-tree__count a[href="/admin/downloads?section=' . $open . '"]');
+        self::assertNotNull($count, 'The number of the files opens them.');
+        self::assertSame('7', trim($count->textContent));
+        self::assertCount(1, $page->querySelectorAll('.admin-downloads-tree__uploads'), 'Only the section the members upload into says so.');
+        self::assertNotNull($page->querySelector('.admin-downloads-tree__text .admin-downloads-tree__uploads'), 'The badge stands beside the name.');
+        self::assertNotNull($page->querySelector('.admin-downloads-tree__count a[href="/admin/downloads?section=' . $closed . '"]'));
+    }
+
     public function testANewCategoryIsAFolderInTheFolderOfItsParent(): void
     {
         $parent = $this->category('Programs', 'programs', 0, $this->directory);
@@ -82,12 +100,19 @@ final class DownloadsAdminCategoriesTest extends FunctionalTestCase
         self::assertSame(0, (int) $category->field, 'The upload rules are not for this moderator.');
     }
 
-    public function testAFolderWithAnythingButLatinLettersAndDigitsIsRefused(): void
+    public function testAFolderWithAnythingButLatinLettersDigitsHyphensAndUnderscoresIsRefused(): void
     {
         $response = $this->postForm('/admin/downloads/categories/new', ['parent' => '0', 'folder' => 'my games', 'title' => 'Games'], $this->moderator);
 
         self::assertSame(Response::HTTP_OK, $response->getStatusCode(), 'The form comes back with the error.');
         self::assertFalse(DownloadCategory::query()->where('rus_name', 'Games')->exists());
+
+        $parent = $this->category('Programs', 'programs', 0, $this->directory);
+        mkdir($this->directory . '/programs');
+        $this->postForm('/admin/downloads/categories/new', ['parent' => (string) $parent, 'folder' => 'old_games-2', 'title' => 'Games'], $this->moderator);
+
+        self::assertDirectoryExists($this->directory . '/programs/old_games-2', 'A hyphen and an underscore are allowed.');
+        self::assertTrue(DownloadCategory::query()->where('name', 'old_games-2')->exists());
     }
 
     public function testTheUploadRulesAreSetByWhoeverMayDecideThem(): void

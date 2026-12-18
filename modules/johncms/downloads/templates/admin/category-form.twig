@@ -96,9 +96,9 @@
                             </div>
                             <div>
                                 <label class="form-label" for="category-folder">{{ __('Folder name') }}</label>
-                                <input type="text" class="form-control font-monospace{{ errors.folder is defined ? ' is-invalid' }}" id="category-folder" name="folder" value="{{ fields.folder }}" maxlength="100" pattern="[0-9a-zA-Z]+" required aria-describedby="category-folder-help">
+                                <input type="text" class="form-control font-monospace{{ errors.folder is defined ? ' is-invalid' }}" id="category-folder" name="folder" value="{{ fields.folder }}" maxlength="100" pattern="[0-9a-zA-Z_\-]+" required aria-describedby="category-folder-help">
                                 {% include '@theme/components/field-errors.twig' with {errors: errors.folder|default([])} only %}
-                                <div class="form-text" id="category-folder-help">{{ __('Only latin characters and numbers') }}. {{ __('The folder and the parent cannot be changed later.') }}</div>
+                                <div class="form-text" id="category-folder-help">{{ __('Only latin letters, digits, hyphens and underscores') }}. {{ __('The folder and the parent cannot be changed later.') }}</div>
                             </div>
                         </div>
                     </div>

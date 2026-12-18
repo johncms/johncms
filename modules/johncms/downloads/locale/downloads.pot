@@ -65,8 +65,8 @@ msgid "The section was saved"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:122
-#: modules/johncms/downloads/templates/admin/sections.twig:15
-msgid "Create Folder"
+#: modules/johncms/downloads/templates/admin/sections.twig:17
+msgid "Add section"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:124
@@ -475,7 +475,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:41
 #: modules/johncms/downloads/templates/admin/category-form.twig:119
 #: modules/johncms/downloads/templates/admin/maintenance.twig:42
-#: modules/johncms/downloads/templates/admin/sections.twig:35
+#: modules/johncms/downloads/templates/admin/sections.twig:37
 #: modules/johncms/downloads/templates/public/components/category-card.twig:12
 #: modules/johncms/downloads/templates/public/favorites.twig:18
 #: modules/johncms/downloads/templates/public/index.twig:80
@@ -519,7 +519,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:213
 #: modules/johncms/downloads/templates/admin/file.twig:183
 #: modules/johncms/downloads/templates/admin/files/results.twig:85
-#: modules/johncms/downloads/templates/admin/sections.twig:34
+#: modules/johncms/downloads/templates/admin/sections.twig:36
 msgid "Section"
 msgstr ""
 
@@ -639,7 +639,7 @@ msgstr ""
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:50
 #: modules/johncms/downloads/templates/admin/category-form.twig:101
-msgid "Only latin characters and numbers"
+msgid "Only latin letters, digits, hyphens and underscores"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:62
@@ -1051,8 +1051,8 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:205
 #: modules/johncms/downloads/templates/admin/files/results.twig:90
 #: modules/johncms/downloads/templates/admin/files/results.twig:162
-#: modules/johncms/downloads/templates/admin/sections.twig:37
-#: modules/johncms/downloads/templates/admin/sections.twig:62
+#: modules/johncms/downloads/templates/admin/sections.twig:38
+#: modules/johncms/downloads/templates/admin/sections.twig:63
 msgid "Actions"
 msgstr ""
 
@@ -1192,21 +1192,22 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/sections.twig:26
+#: modules/johncms/downloads/templates/admin/sections.twig:28
 msgid "The downloads have no sections yet"
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/sections.twig:27
-msgid "Create a folder: the files of the downloads go into it."
+#: modules/johncms/downloads/templates/admin/sections.twig:29
+msgid "Add a section: the files of the downloads go into it."
 msgstr ""
 
-#: modules/johncms/downloads/templates/admin/sections.twig:36
-msgid "Uploads"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/sections.twig:57
+#: modules/johncms/downloads/templates/admin/sections.twig:50
 msgid "Members upload"
 msgstr ""
+
+#: modules/johncms/downloads/templates/admin/sections.twig:59
+msgid "%s file"
+msgid_plural "%s files"
+msgstr[0] ""
 
 #: modules/johncms/downloads/templates/admin/settings.twig:31
 msgid "Comments in the downloads"
