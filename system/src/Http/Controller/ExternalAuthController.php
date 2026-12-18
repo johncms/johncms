@@ -194,7 +194,7 @@ final readonly class ExternalAuthController
             return $this->result(__('Registration'), __('Your account is awaiting approval'), 'alert-info');
         }
 
-        $this->signInManager->signIn($user->id, true, $request);
+        $this->signInManager->signIn(userId: $user->id, remember: true, request: $request, authProvider: $pending['provider']);
 
         redirect('/');
     }
@@ -208,7 +208,7 @@ final readonly class ExternalAuthController
         }
 
         return match ($result->status) {
-            ExternalAuthStatus::SignedIn => $this->signIn($request, (int) $result->userId),
+            ExternalAuthStatus::SignedIn => $this->signIn($request, (int) $result->userId, $provider),
             ExternalAuthStatus::RegistrationClosed => $this->failure(__('Registration is closed on this site')),
             ExternalAuthStatus::NeedsProfile => $this->askForProfile($provider, $identity),
             ExternalAuthStatus::EmailNotConfirmed => $this->result(
@@ -224,9 +224,9 @@ final readonly class ExternalAuthController
         };
     }
 
-    private function signIn(Request $request, int $userId): ViewResponse
+    private function signIn(Request $request, int $userId, string $provider): ViewResponse
     {
-        $this->signInManager->signIn($userId, true, $request);
+        $this->signInManager->signIn(userId: $userId, remember: true, request: $request, authProvider: $provider);
 
         redirect('/');
     }

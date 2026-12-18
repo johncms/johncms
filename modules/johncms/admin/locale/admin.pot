@@ -109,6 +109,9 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:197
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:207
 #: modules/johncms/admin/src/Application/Controllers/Users/UserListController.php:67
+#: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:100
+#: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:101
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
 #: modules/johncms/admin/templates/style-guide/examples/breadcrumbs.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/list-group.twig:6
@@ -146,7 +149,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:136
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:139
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:62
-#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:114
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:119
 #: modules/johncms/admin/templates/style-guide/examples/dropdown.twig:16
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/list-group.twig:10
@@ -1009,6 +1012,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:279
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCardController.php:39
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
+#: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "User does not exists"
 msgstr ""
 
@@ -1156,6 +1160,7 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:312
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
+#: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "You cannot change this account"
 msgstr ""
 
@@ -1163,7 +1168,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:325
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:337
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:347
-#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:117
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:122
 #: modules/johncms/admin/templates/user/view.twig:69
 msgid "Bans"
 msgstr ""
@@ -1208,7 +1213,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:155
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:53
-#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:110
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:115
 #: modules/johncms/admin/templates/ads.twig:102
 #: modules/johncms/admin/templates/roles.twig:75
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:14
@@ -1223,11 +1228,28 @@ msgid "Edit"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
-#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:120
+#: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:129
 #: modules/johncms/admin/templates/login.twig:34
 #: modules/johncms/admin/templates/mail-settings.twig:76
 msgid "Password"
 msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:45
+#: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:48
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:125
+msgid "Sessions"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:67
+msgid "The session is closed"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:84
+#, php-format
+msgid "%d session is closed"
+msgid_plural "%d sessions are closed"
+msgstr[0] ""
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
@@ -1327,6 +1349,10 @@ msgstr ""
 msgid "Site settings"
 msgstr ""
 
+#: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:64
+msgid "Browsing as the user"
+msgstr ""
+
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:41
 msgid "Open the report on the state of the installation"
 msgstr ""
@@ -1415,7 +1441,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:50
 #: modules/johncms/admin/templates/style-guide/examples/row-actions.twig:5
 #: modules/johncms/admin/templates/user/edit.twig:50
-#: modules/johncms/admin/templates/user/view.twig:105
+#: modules/johncms/admin/templates/user/view.twig:106
 msgid "Profile"
 msgstr ""
 
@@ -1542,8 +1568,34 @@ msgstr ""
 msgid "Delete the record"
 msgstr ""
 
-#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:107
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:112
 msgid "Overview"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:187
+msgid "Unknown"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:195
+#, php-format
+msgid "Through %s"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:196
+#, php-format
+msgid "API: %s"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:197
+msgid "Registration form"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
+msgid "Installer"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
+msgid "API"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:43
@@ -1665,6 +1717,11 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureUserRoleAccessUseCase.php:30
 msgid "You cannot change the roles of somebody who outranks you"
+msgstr ""
+
+#: modules/johncms/admin/src/Application/UseCases/GetAuthLogUseCase.php:101
+#, php-format
+msgid "Service: %s"
 msgstr ""
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
@@ -1816,6 +1873,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/bans.twig:45
 #: modules/johncms/admin/templates/user/bans.twig:76
 #: modules/johncms/admin/templates/user/layout.twig:28
+#: modules/johncms/admin/templates/user/sessions.twig:34
 #: modules/johncms/admin/templates/users/results.twig:33
 #: modules/johncms/admin/templates/users/results.twig:94
 msgid "Actions"
@@ -1957,7 +2015,7 @@ msgstr ""
 #: modules/johncms/admin/templates/bans/results.twig:75
 #: modules/johncms/admin/templates/ip-search/results.twig:85
 #: modules/johncms/admin/templates/user/bans.twig:15
-#: modules/johncms/admin/templates/user/view.twig:157
+#: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
 msgid "Found: %s"
 msgstr ""
@@ -2088,7 +2146,7 @@ msgstr ""
 
 #: modules/johncms/admin/templates/counter-form.twig:38
 #: modules/johncms/admin/templates/user/edit.twig:52
-#: modules/johncms/admin/templates/user/view.twig:108
+#: modules/johncms/admin/templates/user/view.twig:109
 msgid "Name"
 msgstr ""
 
@@ -3025,7 +3083,7 @@ msgstr ""
 
 #: modules/johncms/admin/templates/settings.twig:45
 #: modules/johncms/admin/templates/user/edit.twig:78
-#: modules/johncms/admin/templates/user/view.twig:115
+#: modules/johncms/admin/templates/user/view.twig:116
 msgid "Site"
 msgstr ""
 
@@ -3461,7 +3519,7 @@ msgstr ""
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:53
-#: modules/johncms/admin/templates/user/view.twig:111
+#: modules/johncms/admin/templates/user/view.twig:112
 msgid "City, Country"
 msgstr ""
 
@@ -3608,7 +3666,7 @@ msgid "Account"
 msgstr ""
 
 #: modules/johncms/admin/templates/user/edit.twig:29
-#: modules/johncms/admin/templates/user/view.twig:109
+#: modules/johncms/admin/templates/user/view.twig:110
 msgid "Gender"
 msgstr ""
 
@@ -3621,7 +3679,7 @@ msgid "Show the e-mail to everyone"
 msgstr ""
 
 #: modules/johncms/admin/templates/user/edit.twig:55
-#: modules/johncms/admin/templates/user/view.twig:110
+#: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
 msgstr ""
 
@@ -3638,12 +3696,12 @@ msgid "A birthday needs the day, the month and the year"
 msgstr ""
 
 #: modules/johncms/admin/templates/user/edit.twig:67
-#: modules/johncms/admin/templates/user/view.twig:116
+#: modules/johncms/admin/templates/user/view.twig:117
 msgid "About"
 msgstr ""
 
 #: modules/johncms/admin/templates/user/edit.twig:77
-#: modules/johncms/admin/templates/user/view.twig:112
+#: modules/johncms/admin/templates/user/view.twig:113
 msgid "Phone number"
 msgstr ""
 
@@ -3652,7 +3710,7 @@ msgid "Nobody may vote for the karma of the account"
 msgstr ""
 
 #: modules/johncms/admin/templates/user/edit.twig:96
-#: modules/johncms/admin/templates/user/view.twig:165
+#: modules/johncms/admin/templates/user/view.twig:199
 msgid "Admin Notes"
 msgstr ""
 
@@ -3683,6 +3741,60 @@ msgstr ""
 
 #: modules/johncms/admin/templates/user/password.twig:34
 msgid "Change the password"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:14
+msgid "Active sessions"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:18
+msgid "Close all sessions"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:23
+msgid "The account is not signed in anywhere"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:29
+msgid "Device"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:30
+msgid "Sign-in method"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:31
+msgid "Signed in"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:32
+msgid "Last activity"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:33
+msgid "Expires"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:41
+msgid "Unknown device"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:43
+msgid "This device"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:54
+#: modules/johncms/admin/templates/user/sessions.twig:56
+msgid "opened by %s"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:66
+msgid "remembered"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/sessions.twig:73
+msgctxt "session"
+msgid "End"
 msgstr ""
 
 #: modules/johncms/admin/templates/user/view.twig:33
@@ -3716,31 +3828,59 @@ msgid "approved by %s"
 msgstr ""
 
 #: modules/johncms/admin/templates/user/view.twig:99
+msgid "Registered via"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:100
 msgid "Time on the site"
 msgstr ""
 
-#: modules/johncms/admin/templates/user/view.twig:117
+#: modules/johncms/admin/templates/user/view.twig:118
 msgid "The user has not told anything about themselves"
 msgstr ""
 
 #: modules/johncms/admin/templates/user/view.twig:123
-msgid "Where from"
+msgid "Linked accounts"
 msgstr ""
 
-#: modules/johncms/admin/templates/user/view.twig:127
-#: modules/johncms/admin/templates/user/view.twig:142
-msgid "Through a proxy"
+#: modules/johncms/admin/templates/user/view.twig:125
+msgid "No services are linked"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:130
+msgid "Service"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:131
+msgid "Account in the service"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:132
+msgid "Linked"
 msgstr ""
 
 #: modules/johncms/admin/templates/user/view.twig:133
+msgid "Last sign-in"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:157
+msgid "Where from"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:161
+#: modules/johncms/admin/templates/user/view.twig:176
+msgid "Through a proxy"
+msgstr ""
+
+#: modules/johncms/admin/templates/user/view.twig:167
 msgid "Others from this address"
 msgstr ""
 
-#: modules/johncms/admin/templates/user/view.twig:141
+#: modules/johncms/admin/templates/user/view.twig:175
 msgid "Earlier addresses"
 msgstr ""
 
-#: modules/johncms/admin/templates/user/view.twig:143
+#: modules/johncms/admin/templates/user/view.twig:177
 msgid "Date"
 msgstr ""
 

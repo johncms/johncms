@@ -73,7 +73,7 @@ final class ImpersonationManagerTest extends TestCase
     {
         $this->bootDatabase();
         TranslatorFunctions::register(new Translator());
-        $this->migrate('system', 'initial_auth_schema');
+        $this->migrate('system', 'initial_auth_schema', 'add_auth_provider_to_auth_sessions');
         $this->createUsersTable();
 
         $this->sessions = new AuthSessionManager(new EloquentAuthSessionRepository(), new SessionSettings());

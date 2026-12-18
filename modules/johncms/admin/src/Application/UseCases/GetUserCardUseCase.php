@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Admin\Application\UseCases;
 
 use Johncms\Auth\Authorization\RoleRepositoryInterface;
+use Johncms\Auth\External\UserIdentityRepositoryInterface;
 use Johncms\Modules\Admin\Application\DTO\UserCardDTO;
 use Johncms\Modules\Admin\Application\Exceptions\UserNotFoundException;
 use Johncms\Modules\Admin\Domain\Repository\UserCardRepositoryInterface;
@@ -21,6 +22,7 @@ final readonly class GetUserCardUseCase
     public function __construct(
         private UserCardRepositoryInterface $users,
         private RoleRepositoryInterface $roles,
+        private UserIdentityRepositoryInterface $identities,
     ) {
     }
 
@@ -36,6 +38,7 @@ final readonly class GetUserCardUseCase
             banCount: $this->users->countBans($user->id),
             recentIps: $this->users->getRecentIps($user->id, self::RECENT_IPS),
             ipCount: $this->users->countIps($user->id),
+            identities: array_values($this->identities->allForUser($user->id)->all()),
         );
     }
 }

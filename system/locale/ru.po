@@ -2308,3 +2308,15 @@ msgstr "Одобрять и удалять регистрации, ожидаю�
 
 msgid "Open the list of the bans of the whole site"
 msgstr "Открывать список банов всего сайта"
+
+msgid "Signed in through a service"
+msgstr "Вход через сервис"
+
+msgid "Registered through a service"
+msgstr "Регистрация через сервис"
+
+msgid "Service linked"
+msgstr "Сервис привязан"
+
+msgid "Service unlinked"
+msgstr "Сервис отвязан"

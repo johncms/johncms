@@ -1,0 +1,84 @@
+{#
+    The devices an account is signed in on, and signing it out of them.
+
+    @var array sessions Built by AccountSessionMapper: device, user_agent, ip, ip_url, method,
+                        created_at, last_used_at, expires_at, remember, current, impersonator,
+                        revoke_url. The address and the User-Agent are empty for whoever may not
+                        see where accounts come from.
+#}
+{% extends '@admin/user/layout.twig' %}
+
+{% block user_content %}
+    <div class="card">
+        <div class="card-header">
+            <span class="flex-grow-1">{{ __('Active sessions') }}</span>
+            {% if sessions|filter(session => session.revoke_url)|length > 0 %}
+                <form method="post" action="/admin/users/{{ user.id }}/sessions/revoke-all">
+                    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                    <button type="submit" class="btn btn-sm btn-outline-danger">{{ __('Close all sessions') }}</button>
+                </form>
+            {% endif %}
+        </div>
+        {% if sessions is empty %}
+            <div class="card-body text-body-secondary">{{ __('The account is not signed in anywhere') }}</div>
+        {% else %}
+            <div class="table-responsive">
+                <table class="table mb-0 align-middle">
+                    <thead>
+                        <tr>
+                            <th scope="col">{{ __('Device') }}</th>
+                            <th scope="col">{{ __('Sign-in method') }}</th>
+                            <th scope="col">{{ __('Signed in') }}</th>
+                            <th scope="col">{{ __('Last activity') }}</th>
+                            <th scope="col">{{ __('Expires') }}</th>
+                            <th scope="col"><span class="visually-hidden">{{ __('Actions') }}</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for session in sessions %}
+                            <tr>
+                                <td>
+                                    <span{% if session.user_agent %} title="{{ session.user_agent }}"{% endif %}>{{ session.device ?: __('Unknown device') }}</span>
+                                    {% if session.current %}
+                                        <span class="badge rounded-pill bg-success-subtle text-success-emphasis">{{ __('This device') }}</span>
+                                    {% endif %}
+                                    {% if session.ip %}
+                                        <div class="admin-users-table__sub"><a class="font-monospace" href="{{ session.ip_url }}">{{ session.ip }}</a></div>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    {{ session.method }}
+                                    {% if session.impersonator %}
+                                        <div class="admin-users-table__sub">
+                                            {% if session.impersonator.url %}
+                                                <a href="{{ session.impersonator.url }}">{{ __('opened by %s')|format(session.impersonator.name) }}</a>
+                                            {% else %}
+                                                {{ __('opened by %s')|format(session.impersonator.name) }}
+                                            {% endif %}
+                                        </div>
+                                    {% endif %}
+                                </td>
+                                <td class="admin-users-table__date">{{ session.created_at|display_date }}</td>
+                                <td class="admin-users-table__date">{{ session.last_used_at|display_date }}</td>
+                                <td class="admin-users-table__date">
+                                    {{ session.expires_at|display_date }}
+                                    {% if session.remember %}
+                                        <div class="admin-users-table__sub">{{ __('remembered') }}</div>
+                                    {% endif %}
+                                </td>
+                                <td class="text-end">
+                                    {% if session.revoke_url %}
+                                        <form method="post" action="{{ session.revoke_url }}">
+                                            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                                            <button type="submit" class="btn btn-sm btn-outline-danger">{{ p__('session', 'End') }}</button>
+                                        </form>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% endif %}
+    </div>
+{% endblock %}

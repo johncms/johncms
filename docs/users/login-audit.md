@@ -22,7 +22,9 @@
 
 Ключи событий ядра: `login.success`, `login.failed`, `logout`, `password.changed`,
 `password.reset.requested`, `password.reset.completed`, `session.revoked`, `role.granted`,
-`role.revoked`.
+`role.revoked`, а для [внешних сервисов](external-login.md) — `oauth.login`, `oauth.register`,
+`oauth.linked`, `oauth.unlinked`. У событий сервисов в подробностях записи показывается название
+сервиса («Сервис: GitHub»), а не его ключ.
 
 Попытки, отклонённые троттлингом, не записываются: они следствие уже записанных неудач, и
 иначе таблицу можно было бы заполнить простым перебором.

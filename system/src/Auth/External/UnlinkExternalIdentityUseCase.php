@@ -13,6 +13,7 @@ declare(strict_types=1);
 namespace Johncms\Auth\External;
 
 use Johncms\Auth\Events\AuthEventLoggerInterface;
+use Johncms\Auth\Events\AuthEventType;
 use Johncms\Users\Repository\UserRepositoryInterface;
 
 /**
@@ -49,7 +50,7 @@ final readonly class UnlinkExternalIdentityUseCase
         }
 
         $this->identities->delete($link->id);
-        $this->eventLogger->log('oauth.unlinked', $userId, ['provider' => $provider]);
+        $this->eventLogger->log(AuthEventType::ExternalUnlinked, $userId, ['provider' => $provider]);
     }
 
     private function hasAnotherWayIn(int $userId, string $provider): bool

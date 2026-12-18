@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Johncms\Modules\Admin\Application\UseCases;
 
 use Johncms\Auth\Events\AuthEvent;
+use Johncms\Auth\External\ExternalIdentityProviderRegistry;
 use Johncms\Modules\Admin\Application\DTO\AuthLogRowDTO;
 use Johncms\Modules\Admin\Domain\Repository\AuthLogRepositoryInterface;
 use Johncms\Modules\Admin\Domain\ValueObjects\AuthLogFilter;
@@ -14,8 +15,10 @@ use Johncms\Modules\Admin\Domain\ValueObjects\AuthLogFilter;
  */
 final readonly class GetAuthLogUseCase
 {
-    public function __construct(private AuthLogRepositoryInterface $repository)
-    {
+    public function __construct(
+        private AuthLogRepositoryInterface $repository,
+        private ExternalIdentityProviderRegistry $providers,
+    ) {
     }
 
     public function count(AuthLogFilter $filter, ?int $now = null): int
@@ -32,7 +35,7 @@ final readonly class GetAuthLogUseCase
         $names = $this->repository->namesOf($this->idsOf($entries->all()));
 
         return array_map(
-            static fn (AuthEvent $entry): AuthLogRowDTO => new AuthLogRowDTO(
+            fn (AuthEvent $entry): AuthLogRowDTO => new AuthLogRowDTO(
                 id: $entry->id,
                 createdAt: $entry->created_at,
                 event: $entry->event,
@@ -45,7 +48,7 @@ final readonly class GetAuthLogUseCase
                 actorName: $entry->actor_id === null ? null : ($names[$entry->actor_id] ?? null),
                 ip: $entry->ip,
                 userAgent: $entry->user_agent,
-                details: self::flatten($entry->context ?? []),
+                details: $this->flatten($entry->context ?? []),
             ),
             $entries->all()
         );
@@ -81,17 +84,25 @@ final readonly class GetAuthLogUseCase
     }
 
     /**
-     * The context is free-form, so it is shown as it was written rather than being interpreted.
+     * The context is free-form, so it is shown as it was written rather than being interpreted —
+     * save for the service of a sign-in, which is named the way the visitor saw it.
      *
      * @param array<string, mixed> $context
      *
      * @return list<string>
      */
-    private static function flatten(array $context): array
+    private function flatten(array $context): array
     {
         $lines = [];
 
         foreach ($context as $key => $value) {
+            if ($key === 'provider' && is_string($value)) {
+                // A service whose module is gone keeps its key.
+                $lines[] = sprintf(__('Service: %s'), $this->providers->get($value)?->label() ?? $value);
+
+                continue;
+            }
+
             $lines[] = $key . ': ' . (is_scalar($value) ? (string) $value : json_encode($value));
         }
 

@@ -40,12 +40,24 @@ final readonly class SessionsController
         $this->navChain->add(__('My Account'), '/profile/account');
         $this->navChain->add($title);
 
+        $current = null;
+        $others = [];
+
+        foreach ($this->getUserSessions->execute() as $session) {
+            if ($session->isCurrent) {
+                $current = $session;
+            } else {
+                $others[] = $session;
+            }
+        }
+
         return new ViewResponse(
             '@profile/public/sessions.twig',
             [
                 'title'           => $title,
                 'page_title'      => $title,
-                'sessions'        => $this->getUserSessions->execute(),
+                'current'         => $current,
+                'others'          => $others,
                 'form_action'     => self::URL,
                 'success_message' => (string) $this->session->getFlash('success_message'),
             ]

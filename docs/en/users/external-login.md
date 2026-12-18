@@ -1,5 +1,5 @@
 ---
-source: cdb0c75098
+source: 1160febeea
 ---
 
 # Login through external services
@@ -44,6 +44,15 @@ A service whose module was removed appears in the list as “Unavailable.” It 
 ## Audit log
 
 The [login audit](login-audit.md) records `oauth.login`, `oauth.register`, `oauth.linked`, and `oauth.unlinked`, with the provider key in the context.
+
+## What the administrator sees
+
+The log is pruned, and the user may unlink a service, so neither answers the question "how did this account come about". The answer is kept in the account itself and in its sessions:
+
+* **`users.registered_via`** — where the account came from: `oauth:github`, `form`, `install`, `api`. Written once when the account is created and never changed. The user card in the panel shows it as "Registered via". A module that creates accounts itself builds the value with `Johncms\Users\RegistrationSource` (`RegistrationSource::api('mobile')->value`) or records a source of its own with `RegistrationSource::of()`.
+* **`auth_sessions.auth_provider`** — the service a session was opened through; empty for a password. Passed as the last argument of `SignInManager::signIn()`.
+* **The "Linked accounts" block** of the card: the service, the nickname there, when it was linked and last used. The address at the service is shown only to holders of `users.email.view`.
+* **The "Sessions" tab** (`/admin/users/{id}/sessions`) — the active sessions with the way each was opened; they can be closed one by one or all at once. Access follows the rule for editing the profile: the `users.profile.edit` permission and not standing below the owner. The address and the full User-Agent are shown to holders of `users.origin.view`, everybody else sees "browser · OS". "Browse as the user" sessions are shown only to holders of `users.impersonate`. The user still does not see them in "My devices", and does see the way each session was opened.
 
 ## Round-trip security
 

@@ -46,6 +46,17 @@ final class EloquentAuthSessionRepository implements AuthSessionRepositoryInterf
         return $sessions;
     }
 
+    public function allActiveForUser(int $userId, int $now): Collection
+    {
+        /** @var Collection<int, AuthSession> $sessions Static analysis loses the model type through whereNull(). */
+        $sessions = $this->usable($now)
+            ->where('user_id', '=', $userId)
+            ->orderByDesc('last_used_at')
+            ->get();
+
+        return $sessions;
+    }
+
     public function extend(int $id, int $lastUsedAt, int $expiresAt): void
     {
         AuthSession::query()->where('id', '=', $id)->update(

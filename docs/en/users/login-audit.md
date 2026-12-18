@@ -1,5 +1,5 @@
 ---
-source: dfdd16462a
+source: 62b93a0bff
 ---
 
 # Login log (audit)
@@ -21,7 +21,9 @@ View the log in the administration area at `/admin/auth-log`. The screen require
 
 Core event keys: `login.success`, `login.failed`, `logout`, `password.changed`,
 `password.reset.requested`, `password.reset.completed`, `session.revoked`, `role.granted`,
-`role.revoked`.
+`role.revoked`, and for [external services](external-login.md) `oauth.login`, `oauth.register`,
+`oauth.linked`, `oauth.unlinked`. The details of a service event show the name of the service
+("Service: GitHub") rather than its key.
 
 Attempts rejected by throttling are not recorded. They result from failures that are already recorded; otherwise, the table could be filled by a simple brute-force attempt.
 

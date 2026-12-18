@@ -8,11 +8,14 @@ use Carbon\CarbonInterval;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Auth\Authorization\Role;
+use Johncms\Auth\External\ExternalIdentityProviderRegistry;
+use Johncms\Auth\External\UserIdentity;
 use Johncms\Modules\Admin\Application\Access\UserEditAccess;
 use Johncms\Modules\Admin\Application\DTO\UserCardDTO;
 use Johncms\System\i18n\Translator;
 use Johncms\Users\Bans\BanKind;
 use Johncms\Users\IpHistory;
+use Johncms\Users\RegistrationSource;
 use Johncms\Users\User;
 
 /**
@@ -26,6 +29,7 @@ final readonly class UserCardMapper
         private UserActionsMapper $actions,
         private UserEditAccess $access,
         private Translator $translator,
+        private ExternalIdentityProviderRegistry $providers,
     ) {
     }
 
@@ -73,6 +77,7 @@ final readonly class UserCardMapper
                 'karma_minus' => (int) $user->karma_minus,
                 'karma_off'   => (bool) $user->karma_off,
             ],
+            'identities'    => array_map($this->identity(...), $card->identities),
             'origin'        => $this->accessChecker->allows(CorePermissions::USERS_ORIGIN_VIEW) ? $this->origin($card) : null,
             'bans'          => [
                 'active' => array_map(
@@ -116,6 +121,10 @@ final readonly class UserCardMapper
 
         $tabs['bans'] = [__('Bans'), $url . '/bans'];
 
+        if ($this->access->mayEdit($user)) {
+            $tabs['sessions'] = [__('Sessions'), $url . '/sessions'];
+        }
+
         if ($this->access->mayChangePassword($user)) {
             $tabs['password'] = [__('Password'), $url . '/password'];
         }
@@ -136,13 +145,14 @@ final readonly class UserCardMapper
         $mayReadEmail = $user->mailvis || $this->accessChecker->allows(CorePermissions::USERS_EMAIL_VIEW);
 
         return [
-            'email'        => $mayReadEmail ? (string) $user->mail : '',
-            'email_hidden' => ! $user->mailvis,
-            'registered'   => (int) $user->datereg,
-            'approved_by'  => (string) $user->regadm,
-            'last_visit'   => $user->last_visit,
-            'place'        => $user->is_online ? $user->display_place : null,
-            'time_on_site' => $this->duration((int) $user->total_on_site),
+            'email'          => $mayReadEmail ? (string) $user->mail : '',
+            'email_hidden'   => ! $user->mailvis,
+            'registered'     => (int) $user->datereg,
+            'registered_via' => $this->registrationSource($user->registered_via),
+            'approved_by'    => (string) $user->regadm,
+            'last_visit'     => $user->last_visit,
+            'place'          => $user->is_online ? $user->display_place : null,
+            'time_on_site'   => $this->duration((int) $user->total_on_site),
         ];
     }
 
@@ -164,6 +174,45 @@ final readonly class UserCardMapper
             'phone'     => $this->text($user->mibile),
             'skype'     => $this->text($user->skype),
             'jabber'    => $this->text($user->jabber),
+        ];
+    }
+
+    /**
+     * Where the account came from, as the staff read it. A source of a module's own, or of a
+     * service whose module is gone, is shown as it was stored.
+     */
+    private function registrationSource(?string $value): string
+    {
+        if ($value === null || $value === '') {
+            return __('Unknown');
+        }
+
+        $source = RegistrationSource::of($value);
+        $provider = $source->providerKey();
+        $client = $source->apiClient();
+
+        return match (true) {
+            $provider !== null => sprintf(__('Through %s'), $this->providers->get($provider)?->label() ?? $provider),
+            $client !== null => sprintf(__('API: %s'), $client),
+            $value === RegistrationSource::FORM => __('Registration form'),
+            $value === RegistrationSource::INSTALL => __('Installer'),
+            $value === RegistrationSource::API => __('API'),
+            default => $value,
+        };
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    private function identity(UserIdentity $identity): array
+    {
+        return [
+            // A service whose module is gone keeps its key.
+            'service'    => $this->providers->get($identity->provider)?->label() ?? $identity->provider,
+            'nickname'   => (string) $identity->nickname,
+            'email'      => $this->accessChecker->allows(CorePermissions::USERS_EMAIL_VIEW) ? (string) $identity->email : '',
+            'linked_at'  => $identity->linked_at,
+            'last_login' => $identity->last_login_at,
         ];
     }
 

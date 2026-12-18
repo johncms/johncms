@@ -1,5 +1,5 @@
 ---
-source: 4c54bdc215
+source: 69d6f60c97
 ---
 
 # User fields (properties)
@@ -25,6 +25,7 @@ The main user properties in the `users` table:
 | `postguest` | Number of guestbook posts |
 | `yearofbirth` | Year of birth |
 | `datereg` | Registration date (timestamp) |
+| `registered_via` | Where the account came from: `form` - the registration form, `oauth:<service>` - an external service (`oauth:github`), `install` - the installer, `api` or `api:<client>` - an API; a module may record a source of its own. `null` - unknown. Built with `Johncms\Users\RegistrationSource` |
 | `lastdate` | Date of last visit (timestamp) |
 | `mail` | Email address |
 | `icq` | ICQ (obsolete) |

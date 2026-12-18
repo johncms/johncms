@@ -136,7 +136,7 @@ msgstr ""
 msgid "User does not exists"
 msgstr ""
 
-#: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:69
+#: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:72
 msgid "Registration on the website"
 msgstr ""
 

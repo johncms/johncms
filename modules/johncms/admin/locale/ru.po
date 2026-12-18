@@ -3893,3 +3893,101 @@ msgstr "Пересобирать каталог смайлов"
 
 msgid "Comments in the albums"
 msgstr "Комментарии в альбомах"
+
+msgid "Sessions"
+msgstr "Сессии"
+
+msgid "The session is closed"
+msgstr "Сессия завершена"
+
+msgid "%d session is closed"
+msgid_plural "%d sessions are closed"
+msgstr[0] "%d сессия завершена"
+msgstr[1] "%d сессии завершены"
+msgstr[2] "%d сессий завершено"
+msgstr[3] "%d сессий завершено"
+
+msgid "Browsing as the user"
+msgstr "Вход под пользователем"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Through %s"
+msgstr "Через %s"
+
+msgid "API: %s"
+msgstr "API: %s"
+
+msgid "Registration form"
+msgstr "Форма регистрации"
+
+msgid "Installer"
+msgstr "Установщик"
+
+msgid "API"
+msgstr "API"
+
+msgid "Service: %s"
+msgstr "Сервис: %s"
+
+msgid "Active sessions"
+msgstr "Активные сессии"
+
+msgid "Close all sessions"
+msgstr "Завершить все сессии"
+
+msgid "The account is not signed in anywhere"
+msgstr "Пользователь нигде не авторизован"
+
+msgid "Device"
+msgstr "Устройство"
+
+msgid "Sign-in method"
+msgstr "Способ входа"
+
+msgid "Signed in"
+msgstr "Вход"
+
+msgid "Last activity"
+msgstr "Последняя активность"
+
+msgid "Expires"
+msgstr "Истекает"
+
+msgid "Unknown device"
+msgstr "Неизвестное устройство"
+
+msgid "This device"
+msgstr "Это устройство"
+
+msgid "opened by %s"
+msgstr "открыта: %s"
+
+msgid "remembered"
+msgstr "запомнено"
+
+msgid "Registered via"
+msgstr "Способ регистрации"
+
+msgid "Linked accounts"
+msgstr "Привязанные аккаунты"
+
+msgid "No services are linked"
+msgstr "Нет привязанных сервисов"
+
+msgid "Service"
+msgstr "Сервис"
+
+msgid "Account in the service"
+msgstr "Аккаунт в сервисе"
+
+msgid "Linked"
+msgstr "Привязан"
+
+msgid "Last sign-in"
+msgstr "Последний вход"
+
+msgctxt "session"
+msgid "End"
+msgstr "Завершить"

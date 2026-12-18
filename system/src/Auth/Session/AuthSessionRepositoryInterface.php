@@ -33,6 +33,14 @@ interface AuthSessionRepositoryInterface
      */
     public function activeForUser(int $userId, int $now): Collection;
 
+    /**
+     * Every usable session of the user, newest activity first, the ones an administrator opened
+     * by browsing as the user included. For the staff: never show it to the user.
+     *
+     * @return Collection<int, AuthSession>
+     */
+    public function allActiveForUser(int $userId, int $now): Collection;
+
     public function extend(int $id, int $lastUsedAt, int $expiresAt): void;
 
     public function replaceToken(int $id, string $tokenHash): void;

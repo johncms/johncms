@@ -13,6 +13,7 @@ declare(strict_types=1);
 namespace Johncms\Auth\External;
 
 use Johncms\Auth\Events\AuthEventLoggerInterface;
+use Johncms\Auth\Events\AuthEventType;
 use Johncms\Auth\RegistrationSettings;
 use Johncms\Auth\SecureToken;
 use Johncms\Mail\Queue\MailQueueInterface;
@@ -20,6 +21,7 @@ use Johncms\Mail\Queue\QueuedEmailDTO;
 use Johncms\Security\ClientInfoDTO;
 use Johncms\System\i18n\Translator;
 use Johncms\Users\LoginName;
+use Johncms\Users\RegistrationSource;
 use Johncms\Users\User;
 
 /**
@@ -83,6 +85,7 @@ final readonly class RegisterViaExternalProviderUseCase
                 'confirmation_code' => $confirmed ? null : SecureToken::generate(),
             ]
         );
+        $user->registered_via = RegistrationSource::provider($provider)->value;
         $user->save();
 
         if (! $confirmed) {
@@ -90,7 +93,7 @@ final readonly class RegisterViaExternalProviderUseCase
         }
 
         $this->identities->link($user->id, $provider, $identity, $now);
-        $this->eventLogger->log('oauth.register', $user->id, ['provider' => $provider]);
+        $this->eventLogger->log(AuthEventType::ExternalRegistration, $user->id, ['provider' => $provider]);
 
         return $user;
     }

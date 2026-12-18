@@ -36,6 +36,7 @@ use Johncms\Modules\Admin\Application\Controllers\Users\UserCardController;
 use Johncms\Modules\Admin\Application\Controllers\Users\UserCleanupController;
 use Johncms\Modules\Admin\Application\Controllers\Users\UserEditController;
 use Johncms\Modules\Admin\Application\Controllers\Users\UserListController;
+use Johncms\Modules\Admin\Application\Controllers\Users\UserSessionsController;
 use Johncms\Modules\Admin\Application\Controllers\Users\UsersController;
 use Johncms\Modules\Admin\Application\Controllers\Modules\ModulesController;
 use Johncms\Modules\Admin\Application\Controllers\Modules\ModuleUploadController;
@@ -105,6 +106,9 @@ return static function (RouteCollection $router): void {
             $g->post('/admin/users/{id:number}/bans/{banId:number}/lift', [UserBansController::class, 'lift'])->name('admin.users.bans.lift.run');
             $g->get('/admin/users/{id:number}/bans/{banId:number}/delete', [UserBansController::class, 'deleteConfirm'])->name('admin.users.bans.delete');
             $g->post('/admin/users/{id:number}/bans/{banId:number}/delete', [UserBansController::class, 'delete'])->name('admin.users.bans.delete.run');
+            $g->get('/admin/users/{id:number}/sessions', [UserSessionsController::class, 'index'])->name('admin.users.sessions');
+            $g->post('/admin/users/{id:number}/sessions/revoke-all', [UserSessionsController::class, 'revokeAll'])->name('admin.users.sessions.revoke_all');
+            $g->post('/admin/users/{id:number}/sessions/{sessionId:number}/revoke', [UserSessionsController::class, 'revoke'])->name('admin.users.sessions.revoke');
             $g->get('/admin/users/{id:number}/roles', [UserRolesController::class, 'form'])->name('admin.users.roles');
             $g->post('/admin/users/{id:number}/roles', [UserRolesController::class, 'save'])->name('admin.users.roles.save');
         })->permission(CorePermissions::USERS_VIEW)->adminArea();

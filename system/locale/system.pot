@@ -400,52 +400,68 @@ msgstr ""
 msgid "Supervisor"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:56
+#: system/src/Auth/Events/AuthEventType.php:62
 msgid "Signed in"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:57
+#: system/src/Auth/Events/AuthEventType.php:63
 msgid "Sign-in failed"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:58
+#: system/src/Auth/Events/AuthEventType.php:64
 msgid "Signed out"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:59
+#: system/src/Auth/Events/AuthEventType.php:65
 msgid "Password changed"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:60
+#: system/src/Auth/Events/AuthEventType.php:66
 msgid "Password recovery requested"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:61
+#: system/src/Auth/Events/AuthEventType.php:67
 msgid "Password recovered"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:62
+#: system/src/Auth/Events/AuthEventType.php:68
 msgid "Device signed out"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:63
+#: system/src/Auth/Events/AuthEventType.php:69
 msgid "Role granted"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:64
+#: system/src/Auth/Events/AuthEventType.php:70
 msgid "Role revoked"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:65
+#: system/src/Auth/Events/AuthEventType.php:71
 msgid "Started browsing as the user"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:66
+#: system/src/Auth/Events/AuthEventType.php:72
 msgid "Stopped browsing as the user"
 msgstr ""
 
-#: system/src/Auth/Events/AuthEventType.php:67
+#: system/src/Auth/Events/AuthEventType.php:73
 msgid "Action while browsing as the user"
+msgstr ""
+
+#: system/src/Auth/Events/AuthEventType.php:74
+msgid "Signed in through a service"
+msgstr ""
+
+#: system/src/Auth/Events/AuthEventType.php:75
+msgid "Registered through a service"
+msgstr ""
+
+#: system/src/Auth/Events/AuthEventType.php:76
+msgid "Service linked"
+msgstr ""
+
+#: system/src/Auth/Events/AuthEventType.php:77
+msgid "Service unlinked"
 msgstr ""
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:87
@@ -468,7 +484,7 @@ msgstr ""
 msgid "The service refused the sign-in"
 msgstr ""
 
-#: system/src/Auth/External/AuthenticateViaExternalProviderUseCase.php:72
+#: system/src/Auth/External/AuthenticateViaExternalProviderUseCase.php:73
 msgid "This email address is already registered. Sign in with your password to link the account."
 msgstr ""
 
@@ -489,13 +505,13 @@ msgstr ""
 msgid "The service did not return an account identifier"
 msgstr ""
 
-#: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:124
+#: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:127
 #: themes/default/templates/emails/registration.twig:10
 #: themes/default/templates/emails/registration.txt.twig:10
 msgid "Registration on the website"
 msgstr ""
 
-#: system/src/Auth/External/UnlinkExternalIdentityUseCase.php:47
+#: system/src/Auth/External/UnlinkExternalIdentityUseCase.php:48
 msgid "This is the only way to sign in to the account. Set a password first."
 msgstr ""
 
@@ -1378,7 +1394,7 @@ msgstr ""
 msgid "The nickname needs at least one letter or digit"
 msgstr ""
 
-#: system/src/Users/UserPlaceFormatter.php:73
+#: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
 msgstr ""
 

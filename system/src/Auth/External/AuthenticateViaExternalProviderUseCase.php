@@ -15,6 +15,7 @@ namespace Johncms\Auth\External;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Auth\Authorization\PermissionResolver;
 use Johncms\Auth\Events\AuthEventLoggerInterface;
+use Johncms\Auth\Events\AuthEventType;
 use Johncms\Auth\Identity;
 use Johncms\Auth\RegistrationSettings;
 use Johncms\Users\User;
@@ -55,7 +56,7 @@ final readonly class AuthenticateViaExternalProviderUseCase
             }
 
             $this->identities->touchLogin($linked->id, $now);
-            $this->eventLogger->log('oauth.login', $linked->user_id, ['provider' => $provider]);
+            $this->eventLogger->log(AuthEventType::ExternalLogin, $linked->user_id, ['provider' => $provider]);
 
             return new ExternalAuthResultDTO(ExternalAuthStatus::SignedIn, $linked->user_id);
         }
@@ -81,7 +82,7 @@ final readonly class AuthenticateViaExternalProviderUseCase
                 return new ExternalAuthResultDTO($refusal, $existing->id);
             }
 
-            $this->eventLogger->log('oauth.login', $existing->id, ['provider' => $provider]);
+            $this->eventLogger->log(AuthEventType::ExternalLogin, $existing->id, ['provider' => $provider]);
 
             return new ExternalAuthResultDTO(ExternalAuthStatus::SignedIn, $existing->id);
         }
@@ -123,7 +124,7 @@ final readonly class AuthenticateViaExternalProviderUseCase
             ]
         );
 
-        $this->eventLogger->log('oauth.linked', $userId, ['provider' => $provider]);
+        $this->eventLogger->log(AuthEventType::ExternalLinked, $userId, ['provider' => $provider]);
 
         return $link;
     }

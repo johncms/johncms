@@ -12,6 +12,7 @@ use Johncms\Mail\Queue\QueuedEmailDTO;
 use Johncms\Modules\Auth\Application\DTO\RegistrationFormDTO;
 use Johncms\Security\ClientInfoDTO;
 use Johncms\System\i18n\Translator;
+use Johncms\Users\RegistrationSource;
 use Johncms\Users\User;
 
 final readonly class RegisterUserUseCase
@@ -55,6 +56,8 @@ final readonly class RegisterUserUseCase
         // Assigned rather than filled: the password is not a mass-assignable attribute, so that
         // no form handler can ever set it by accident.
         $newUser->password = $this->hasher->hash($dto->password);
+        // Assigned for the same reason: where an account came from is the code's to say.
+        $newUser->registered_via = RegistrationSource::form()->value;
         $newUser->save();
 
         if ($config['user_email_confirmation']) {

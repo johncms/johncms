@@ -68,12 +68,16 @@ final readonly class AuthLogRowMapper
     private function tone(?AuthEventType $type): string
     {
         return match ($type) {
-            AuthEventType::LoginSuccess => 'success',
+            AuthEventType::LoginSuccess,
+            AuthEventType::ExternalLogin => 'success',
             AuthEventType::LoginFailed => 'danger',
             AuthEventType::RoleGranted,
             AuthEventType::RoleRevoked,
             AuthEventType::PasswordChanged,
-            AuthEventType::PasswordResetCompleted => 'info',
+            AuthEventType::PasswordResetCompleted,
+            AuthEventType::ExternalRegistration,
+            AuthEventType::ExternalLinked,
+            AuthEventType::ExternalUnlinked => 'info',
             AuthEventType::ImpersonationStart,
             AuthEventType::ImpersonationStop,
             AuthEventType::ImpersonatedAction => 'warning',

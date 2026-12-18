@@ -37,6 +37,8 @@ final readonly class AuthSessionManager
 
     /**
      * Opens a session and returns the secret for it — the only moment that secret exists.
+     *
+     * @param string|null $authProvider The service the visitor came through, null for any other way in.
      */
     public function start(
         int $userId,
@@ -45,6 +47,7 @@ final readonly class AuthSessionManager
         ?int $impersonatorId = null,
         ?int $parentSessionId = null,
         ?int $lifetimeOverride = null,
+        ?string $authProvider = null,
         ?int $now = null,
     ): IssuedSession {
         $now ??= time();
@@ -64,6 +67,7 @@ final readonly class AuthSessionManager
                 'user_agent'          => mb_substr($client->userAgent, 0, 255),
                 'impersonator_id'     => $impersonatorId,
                 'parent_session_id'   => $parentSessionId,
+                'auth_provider'       => $authProvider,
             ]
         );
 
@@ -176,6 +180,17 @@ final readonly class AuthSessionManager
     public function activeFor(int $userId, ?int $now = null): Collection
     {
         return $this->repository->activeForUser($userId, $now ?? time());
+    }
+
+    /**
+     * Every session of the user that still works, including an administrator browsing as the
+     * user. For the panel only: the user's own list is activeFor().
+     *
+     * @return Collection<int, AuthSession>
+     */
+    public function allActiveFor(int $userId, ?int $now = null): Collection
+    {
+        return $this->repository->allActiveForUser($userId, $now ?? time());
     }
 
     private function absoluteExpiry(int $now): ?int

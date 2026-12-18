@@ -1209,3 +1209,24 @@ msgstr[3] "%s адреса"
 msgid "Admin Notes"
 msgstr "Заметки Администратора"
 
+msgid "Signed in with a password"
+msgstr "Вход по паролю"
+
+msgid "Signed in through %s"
+msgstr "Вход через %s"
+
+msgctxt "device"
+msgid "Sign out"
+msgstr "Выйти"
+
+msgid "Active now"
+msgstr "Активен сейчас"
+
+msgid "Other devices"
+msgstr "Другие устройства"
+
+msgid "No other devices"
+msgstr "Других устройств нет"
+
+msgid "Your account is not signed in anywhere else."
+msgstr "Ваш аккаунт больше нигде не авторизован."

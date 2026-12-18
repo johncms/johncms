@@ -243,6 +243,8 @@ return static function (ContainerConfigurator $container): void {
                 // service here is registered by hand below.
                 ROOT_PATH . 'system/src/Database/Migrations',
                 ROOT_PATH . 'system/src/Image/ImageProcessingException.php',
+                // Where an account came from: a value object, built by its named constructors.
+                ROOT_PATH . 'system/src/Users/RegistrationSource.php',
                 // The settings of the editor uploads are a service; the format they name, the
                 // facts read off a picture and the refusal of an upload are value objects.
                 ROOT_PATH . 'system/src/Image/EditorImageFormat.php',

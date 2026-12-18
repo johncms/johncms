@@ -1,13 +1,46 @@
 {#
-    The devices the account is signed in on.
+    The devices the account is signed in on: the one the page is open in, then the others.
 
-    @var sessions        UserSessionDTO[]
+    @var current         \Johncms\Modules\Profile\Application\DTO\UserSessionDTO|null
+    @var others          \Johncms\Modules\Profile\Application\DTO\UserSessionDTO[]
     @var form_action     string
     @var success_message string
 #}
 {% extends '@theme/layouts/default.twig' %}
 
 {% block content_class %}site-content--contained{% endblock %}
+
+{% macro device(item, form_action) %}
+    <div class="list-group-item site-device">
+        <span class="site-device__icon{{ item.deviceTone ? ' site-device__icon--' ~ item.deviceTone }}">
+            {% include '@theme/components/icon.twig' with {name: item.deviceIcon, size: 20} only %}
+        </span>
+        <div class="site-device__body">
+            {# The browser and the system read at a glance; the whole User-Agent is a tap away. #}
+            <details class="site-device__details">
+                <summary class="site-device__name">{{ item.device ?: __('Unknown device') }}</summary>
+                <code class="site-device__agent">{{ item.userAgent ?: '—' }}</code>
+            </details>
+            <div class="site-device__meta">
+                <span class="site-device__ip">{{ item.ip }}</span>
+                <span>
+                    {% include '@theme/components/icon.twig' with {name: item.viaService ? 'log-in' : 'key-round', size: 13} only %}
+                    {{ item.signedInWith }}
+                </span>
+                <span>
+                    {% include '@theme/components/icon.twig' with {name: 'clock', size: 13} only %}
+                    {{ item.isCurrent ? __('Active now') : item.lastUsedAt|display_date }}
+                </span>
+            </div>
+            <div class="site-device__since">{{ __('Signed in') }}: {{ item.createdAt|display_date }}</div>
+        </div>
+        <form method="post" action="{{ form_action }}" class="site-device__action">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+            <input type="hidden" name="session_id" value="{{ item.id }}">
+            <button type="submit" class="btn btn-sm btn-outline-danger">{{ p__('device', 'Sign out') }}</button>
+        </form>
+    </div>
+{% endmacro %}
 
 {% block content %}
     {% if success_message %}
@@ -18,43 +51,38 @@
         {{ __('Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it.') }}
     </p>
 
-    <div class="list-group">
-        {% for item in sessions %}
-            <div class="list-group-item">
-                <div class="d-flex flex-wrap gap-2 justify-content-between align-items-start">
-                    <div class="me-3">
-                        <div>
-                            {{ item.userAgent ?: __('Unknown device') }}
-                            {% if item.isCurrent %}
-                                <span class="badge text-bg-success">{{ __('This device') }}</span>
-                            {% endif %}
-                        </div>
-                        <div class="text-muted small">
-                            {{ __('IP address') }}: {{ item.ip }}<br>
-                            {{ __('Last activity') }}: {{ item.lastUsedAt|display_date }}<br>
-                            {{ __('Signed in') }}: {{ item.createdAt|display_date }}
-                        </div>
-                    </div>
-                    <form method="post" action="{{ form_action }}">
-                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                        <input type="hidden" name="session_id" value="{{ item.id }}">
-                        <button type="submit" class="btn btn-sm btn-outline-danger">
-                            {{ item.isCurrent ? __('Sign out') : __('Close') }}
-                        </button>
-                    </form>
-                </div>
-            </div>
-        {% else %}
-            <div class="list-group-item">{{ __('No active devices') }}</div>
-        {% endfor %}
-    </div>
-
-    {% if sessions|length > 1 %}
-        <form method="post" action="{{ form_action }}/close-others" class="mt-3">
-            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-            <button type="submit" class="btn btn-outline-danger">
-                {{ __('Sign out on all other devices') }}
-            </button>
-        </form>
+    {% if current %}
+        <section class="site-devices">
+            <h2 class="site-devices__caption">{{ __('This device') }}</h2>
+            <div class="list-group">{{ _self.device(current, form_action) }}</div>
+        </section>
     {% endif %}
+
+    <section class="site-devices">
+        <div class="site-devices__head">
+            <h2 class="site-devices__caption">
+                {{ __('Other devices') }}
+                {% if others is not empty %}<span class="site-devices__count">{{ others|length }}</span>{% endif %}
+            </h2>
+            {% if others is not empty %}
+                <form method="post" action="{{ form_action }}/close-others">
+                    <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                    <button type="submit" class="btn btn-sm btn-outline-danger">{{ __('Sign out on all other devices') }}</button>
+                </form>
+            {% endif %}
+        </div>
+        {% if others is empty %}
+            {% include '@theme/components/empty-state.twig' with {
+                icon: 'shield',
+                title: __('No other devices'),
+                description: __('Your account is not signed in anywhere else.'),
+            } only %}
+        {% else %}
+            <div class="list-group">
+                {% for item in others %}
+                    {{ _self.device(item, form_action) }}
+                {% endfor %}
+            </div>
+        {% endif %}
+    </section>
 {% endblock %}

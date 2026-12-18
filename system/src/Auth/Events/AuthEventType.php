@@ -46,6 +46,12 @@ enum AuthEventType: string
 
     /** A request that changed something while an administrator was browsing as somebody else. */
     case ImpersonatedAction = 'impersonation.action';
+    /** Signed in through a service such as GitHub; the context names the service. */
+    case ExternalLogin = 'oauth.login';
+    /** An account made through a service; the context names the service. */
+    case ExternalRegistration = 'oauth.register';
+    case ExternalLinked = 'oauth.linked';
+    case ExternalUnlinked = 'oauth.unlinked';
 
     /**
      * A human-readable label for the admin log, translated at call time rather than stored.
@@ -65,6 +71,10 @@ enum AuthEventType: string
             self::ImpersonationStart => d__('system', 'Started browsing as the user'),
             self::ImpersonationStop => d__('system', 'Stopped browsing as the user'),
             self::ImpersonatedAction => d__('system', 'Action while browsing as the user'),
+            self::ExternalLogin => d__('system', 'Signed in through a service'),
+            self::ExternalRegistration => d__('system', 'Registered through a service'),
+            self::ExternalLinked => d__('system', 'Service linked'),
+            self::ExternalUnlinked => d__('system', 'Service unlinked'),
         };
     }
 }

@@ -27,7 +27,7 @@ final class AuthSessionManagerTest extends TestCase
     protected function setUp(): void
     {
         $this->bootDatabase();
-        $this->migrate('system', 'initial_auth_schema');
+        $this->migrate('system', 'initial_auth_schema', 'add_auth_provider_to_auth_sessions');
     }
 
     protected function tearDown(): void
@@ -214,6 +214,32 @@ final class AuthSessionManagerTest extends TestCase
 
         self::assertCount(1, $active);
         self::assertNull($active->first()?->impersonator_id);
+    }
+
+    /**
+     * The staff are shown every way into the account, an administrator browsing as the user
+     * included; the user is not.
+     */
+    public function testTheListOfTheStaffIncludesImpersonationSessions(): void
+    {
+        $manager = $this->manager();
+        $now = time();
+        $manager->start(7, true, $this->client(), now: $now);
+        $manager->start(7, true, $this->client(), impersonatorId: 9, now: $now);
+        $manager->start(8, true, $this->client(), now: $now);
+
+        self::assertCount(2, $manager->allActiveFor(7, $now));
+    }
+
+    public function testASessionRemembersTheServiceItWasOpenedThrough(): void
+    {
+        $manager = $this->manager();
+
+        $viaService = $manager->start(7, true, $this->client(), authProvider: 'github');
+        $withPassword = $manager->start(7, true, $this->client());
+
+        self::assertSame('github', AuthSession::query()->findOrFail($viaService->session->id)->auth_provider);
+        self::assertNull(AuthSession::query()->findOrFail($withPassword->session->id)->auth_provider);
     }
 
     public function testImpersonationSessionsCanBeGivenTheirOwnShortLifetime(): void

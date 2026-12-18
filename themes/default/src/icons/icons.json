@@ -81,7 +81,13 @@
         "paperclip",
         "check-check",
         "arrow-down",
-        "square-pen"
+        "square-pen",
+        "smartphone",
+        "monitor",
+        "circle-help",
+        "tablet",
+        "laptop",
+        "terminal"
     ],
     "aliases": {
         "bar-chart": "chart-column",

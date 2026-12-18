@@ -35,6 +35,17 @@ final readonly class GetUserEditUseCase
         return $this->access->mayChangePassword($user) ? $user : throw new UserEditForbiddenException();
     }
 
+    /**
+     * The devices of an account are the staff's to see and to sign out by the same rule as its
+     * profile: holding the permission, and not standing below the owner.
+     */
+    public function forSessions(int $id): User
+    {
+        $user = $this->find($id);
+
+        return $this->access->mayEdit($user) ? $user : throw new UserEditForbiddenException();
+    }
+
     public function forSettingsReset(int $id): User
     {
         $user = $this->find($id);

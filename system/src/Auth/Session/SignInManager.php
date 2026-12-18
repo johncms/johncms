@@ -49,14 +49,21 @@ final readonly class SignInManager
 
     /**
      * Opens a session for the user and hands the browser the cookie for it.
+     *
+     * @param string|null $authProvider The service the visitor came through, null for any other way in.
      */
-    public function signIn(int $userId, bool $remember, Request $request): AuthSession
+    public function signIn(int $userId, bool $remember, Request $request, ?string $authProvider = null): AuthSession
     {
         // A new identifier for the PHP session as well: whatever value somebody may have planted
         // in the visitor's browser before they signed in must not survive the sign-in.
         $this->phpSession->migrate();
 
-        $issued = $this->sessions->start($userId, $remember, $this->environment->getClientInfo());
+        $issued = $this->sessions->start(
+            userId: $userId,
+            remember: $remember,
+            client: $this->environment->getClientInfo(),
+            authProvider: $authProvider,
+        );
 
         $this->cookieQueue->add(
             $this->cookies->create(

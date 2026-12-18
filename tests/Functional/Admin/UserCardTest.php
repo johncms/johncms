@@ -75,6 +75,44 @@ final class UserCardTest extends FunctionalTestCase
         self::assertStringContainsString('href="/profile/' . $member->id . '"', $this->pageOf($member->id, $supervisor));
     }
 
+    /**
+     * How the account came and which services it signs in through, read off the account and its
+     * links rather than off the log, which is pruned.
+     */
+    public function testThePageSaysHowTheAccountCameAndWhatIsLinkedToIt(): void
+    {
+        $member = FunctionalUserFactory::create();
+        User::query()->whereKey($member->id)->update(['registered_via' => 'oauth:github']);
+        Fixture::insert('user_identities', [
+            'user_id'          => $member->id,
+            'provider'         => 'github',
+            'provider_user_id' => '42',
+            'email'            => 'octocat@example.com',
+            'nickname'         => 'octocat',
+            'linked_at'        => time(),
+            'last_login_at'    => time(),
+        ]);
+
+        $forModerator = $this->pageOf($member->id, FunctionalUserFactory::createWithPermissions([CorePermissions::ADMIN_ACCESS, CorePermissions::USERS_VIEW]));
+
+        self::assertStringContainsString(sprintf(d__('admin', 'Through %s'), 'GitHub'), $forModerator);
+        self::assertStringContainsString('octocat', $forModerator);
+        // The address at the service is as private as the address of the account.
+        self::assertStringNotContainsString('octocat@example.com', $forModerator);
+
+        self::assertStringContainsString('octocat@example.com', $this->pageOf($member->id, FunctionalUserFactory::createSupervisor()));
+    }
+
+    public function testAnAccountMadeBeforeTheSourceWasRecordedSaysSo(): void
+    {
+        $member = FunctionalUserFactory::create();
+
+        $body = $this->pageOf($member->id, FunctionalUserFactory::createSupervisor());
+
+        self::assertStringContainsString(d__('admin', 'Unknown'), $body);
+        self::assertStringContainsString(d__('admin', 'No services are linked'), $body);
+    }
+
     private function pageOf(int $id, User $visitor): string
     {
         $response = $this->handleRequest('/admin/users/' . $id, cookies: $this->actingAs($visitor));

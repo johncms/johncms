@@ -9,6 +9,8 @@ use Gettext\TranslatorFunctions;
 use Illuminate\Database\Capsule\Manager as Capsule;
 use Illuminate\Database\Schema\Blueprint;
 use Johncms\Auth\Events\AuthEventType;
+use Johncms\Auth\External\ExternalIdentityProviderInterface;
+use Johncms\Auth\External\ExternalIdentityProviderRegistry;
 use Johncms\Auth\Infrastructure\Persistence\Repository\EloquentAuthEventRepository;
 use Johncms\Auth\AuthTables;
 use Johncms\Modules\Admin\Application\UseCases\GetAuthLogUseCase;
@@ -39,7 +41,10 @@ final class GetAuthLogUseCaseTest extends TestCase
         $this->createUsersTable();
 
         $this->events = new EloquentAuthEventRepository();
-        $this->useCase = new GetAuthLogUseCase(new EloquentAuthLogRepository());
+        $github = self::createStub(ExternalIdentityProviderInterface::class);
+        $github->method('key')->willReturn('github');
+        $github->method('label')->willReturn('GitHub');
+        $this->useCase = new GetAuthLogUseCase(new EloquentAuthLogRepository(), new ExternalIdentityProviderRegistry([$github]));
     }
 
     protected function tearDown(): void
@@ -55,6 +60,22 @@ final class GetAuthLogUseCaseTest extends TestCase
         $rows = $this->useCase->getPage(new AuthLogFilter(), 10, 0);
 
         self::assertSame(['logout', 'login.success'], array_column($rows, 'event'));
+    }
+
+    /**
+     * A sign-in through a service reads as the service the visitor saw, and one whose module is
+     * gone still reads as its key.
+     */
+    public function testTheServiceOfASignInIsNamed(): void
+    {
+        $this->store(AuthEventType::ExternalLogin->value, 7, context: ['provider' => 'github'], createdAt: 200);
+        $this->store(AuthEventType::ExternalLogin->value, 7, context: ['provider' => 'telegram'], createdAt: 100);
+
+        $rows = $this->useCase->getPage(new AuthLogFilter(), 10, 0);
+
+        self::assertSame('Signed in through a service', $rows[0]->label);
+        self::assertSame(['Service: GitHub'], $rows[0]->details);
+        self::assertSame(['Service: telegram'], $rows[1]->details);
     }
 
     public function testTheNamesBehindTheIdsAreFilledIn(): void

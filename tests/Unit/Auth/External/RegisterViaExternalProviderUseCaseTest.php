@@ -59,6 +59,16 @@ final class RegisterViaExternalProviderUseCaseTest extends TestCase
         $this->shutdownDatabase();
     }
 
+    /**
+     * Recorded on the account, which outlives both the log of events and the link to the service.
+     */
+    public function testTheAccountRemembersTheServiceItCameThrough(): void
+    {
+        $user = $this->register(new ExternalIdentityDTO('42', 'owner@example.com', true), 'owner@example.com');
+
+        self::assertSame('oauth:vk', User::query()->findOrFail($user->id)->registered_via);
+    }
+
     public function testAnAddressTheProviderVouchesForIsConfirmed(): void
     {
         $user = $this->register(new ExternalIdentityDTO('42', 'owner@example.com', true), 'owner@example.com');
@@ -168,6 +178,7 @@ final class RegisterViaExternalProviderUseCaseTest extends TestCase
                 $table->text('smileys')->nullable();
                 $table->boolean('email_confirmed')->nullable();
                 $table->string('confirmation_code')->nullable();
+                $table->string('registered_via', 64)->nullable();
             }
         );
     }

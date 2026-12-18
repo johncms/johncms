@@ -25,6 +25,7 @@ use Johncms\Modules\ModuleRegistryFactory;
 use Johncms\Http\Request;
 use Johncms\Users\Gender;
 use Johncms\Users\LoginName;
+use Johncms\Users\RegistrationSource;
 use Johncms\Users\User;
 use Johncms\Validator\Rules\EmailAddress;
 use Johncms\Validator\Rules\NotEmpty;
@@ -114,6 +115,7 @@ if ($request->getMethod() === 'POST') {
                 ]
             );
             $user->password = $hasher->hash($fields['admin_password']);
+            $user->registered_via = RegistrationSource::install()->value;
             $user->save();
 
             // Whoever installs the site runs it: the role that stands above every other, which the
@@ -171,6 +173,7 @@ if ($request->getMethod() === 'POST') {
                         ]
                     );
                     $demoModel->password = $hasher->hash('demo');
+                    $demoModel->registered_via = RegistrationSource::install()->value;
                     $demoModel->save();
                 }
 

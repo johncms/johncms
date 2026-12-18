@@ -38,7 +38,7 @@ final class SessionCookieAuthenticatorTest extends TestCase
     protected function setUp(): void
     {
         $this->bootDatabase();
-        $this->migrate('system', 'initial_auth_schema');
+        $this->migrate('system', 'initial_auth_schema', 'add_auth_provider_to_auth_sessions');
 
         $settings = new SessionSettings();
         $this->sessions = new AuthSessionManager(new EloquentAuthSessionRepository(), $settings);

@@ -38,6 +38,7 @@ use Johncms\Auth\AuthTables;
  * @property string|null $revoked_reason
  * @property int|null    $impersonator_id
  * @property int|null    $parent_session_id
+ * @property string|null $auth_provider
  *
  * @property bool $is_impersonation
  */
@@ -65,6 +66,7 @@ class AuthSession extends Model
         'revoked_reason',
         'impersonator_id',
         'parent_session_id',
+        'auth_provider',
     ];
 
     public function getIsImpersonationAttribute(): bool

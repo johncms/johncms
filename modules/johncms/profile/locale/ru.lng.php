@@ -349,6 +349,16 @@
         3 => '%s адреса',
       ),
       'Admin Notes' => 'Заметки Администратора',
+      'Signed in with a password' => 'Вход по паролю',
+      'Signed in through %s' => 'Вход через %s',
+      'Active now' => 'Активен сейчас',
+      'Other devices' => 'Другие устройства',
+      'No other devices' => 'Других устройств нет',
+      'Your account is not signed in anywhere else.' => 'Ваш аккаунт больше нигде не авторизован.',
+    ),
+    'device' => 
+    array (
+      'Sign out' => 'Выйти',
     ),
   ),
 );

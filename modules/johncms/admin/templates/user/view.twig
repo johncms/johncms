@@ -96,6 +96,7 @@
                         {label: 'ID', value: '#' ~ user.id},
                         {label: __('Email'), value: user.account.email, hint: user.account.email and user.account.email_hidden ? __('hidden') : ''},
                         {label: __('Registered'), value: user.account.registered|display_date, hint: user.account.approved_by ? __('approved by %s')|format(user.account.approved_by) : ''},
+                        {label: __('Registered via'), value: user.account.registered_via},
                         {label: __('Time on the site'), value: user.account.time_on_site},
                     ]} only %}
                 </div>
@@ -116,6 +117,39 @@
                         {label: __('About'), value: user.profile.about},
                     ], empty: __('The user has not told anything about themselves')} only %}
                 </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">{{ __('Linked accounts') }}</div>
+                {% if user.identities is empty %}
+                    <div class="card-body text-body-secondary">{{ __('No services are linked') }}</div>
+                {% else %}
+                    <table class="table mb-0">
+                        <thead>
+                            <tr>
+                                <th scope="col">{{ __('Service') }}</th>
+                                <th scope="col">{{ __('Account in the service') }}</th>
+                                <th scope="col">{{ __('Linked') }}</th>
+                                <th scope="col">{{ __('Last sign-in') }}</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for identity in user.identities %}
+                                <tr>
+                                    <td>{{ identity.service }}</td>
+                                    <td>
+                                        {{ identity.nickname ?: '—' }}
+                                        {% if identity.email %}
+                                            <div class="admin-users-table__sub">{{ identity.email }}</div>
+                                        {% endif %}
+                                    </td>
+                                    <td class="admin-users-table__date">{{ identity.linked_at|display_date }}</td>
+                                    <td class="admin-users-table__date">{{ identity.last_login ? identity.last_login|display_date : '—' }}</td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                {% endif %}
             </div>
 
             {% if user.origin %}

@@ -50,6 +50,7 @@ use Johncms\System\Users\UserConfig;
  * @property string $browser
  * @property bool $preg
  * @property string $regadm
+ * @property string|null $registered_via Where the account came from, see RegistrationSource.
  * @property bool $mailvis
  * @property int $dayb
  * @property int $monthb

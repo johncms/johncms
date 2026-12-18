@@ -41,7 +41,7 @@ final class ExpiredAuthDataCleanerTest extends TestCase
     protected function setUp(): void
     {
         $this->bootDatabase();
-        $this->migrate('system', 'initial_auth_schema');
+        $this->migrate('system', 'initial_auth_schema', 'add_auth_provider_to_auth_sessions');
 
         $sessionRepository = new EloquentAuthSessionRepository();
         $tokenRepository = new EloquentPasswordResetTokenRepository();
