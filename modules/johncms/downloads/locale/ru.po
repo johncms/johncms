@@ -1625,3 +1625,45 @@ msgstr "Его часть адреса на сайте перед номером
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "Only latin letters, digits, hyphens and underscores"
 msgstr "Только латинские буквы, цифры, дефисы и подчёркивания"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:70
+msgid "The file is added."
+msgstr "Файл добавлен."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
+#: modules/johncms/downloads/templates/admin/file-new.twig:122
+#: modules/johncms/downloads/templates/admin/files.twig:31
+#: modules/johncms/downloads/templates/admin/files/results.twig:42
+#: modules/johncms/downloads/templates/admin/files/results.twig:62
+msgid "Add file"
+msgstr "Добавить файл"
+
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:52
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:69
+msgid "Choose the section of the file."
+msgstr "Выберите раздел файла."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:23
+msgid "The file is not added: check the fields marked below."
+msgstr "Файл не добавлен: проверьте отмеченные ниже поля."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:40
+msgid "Drop the file here"
+msgstr "Перетащите файл сюда"
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:53
+msgid "Left empty, it is the name of the file without its extension."
+msgstr "Если оставить пустым — имя файла без расширения."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:66
+msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Его часть адреса на сайте перед номером файла: латинские буквы, цифры и дефисы. Пока поле связано с названием, адрес строится из него."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:95
+msgid "Optional. They are attached when the file is added."
+msgstr "Необязательно. Прикрепляются при добавлении файла."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:116
+msgid "The file is published at once: the upload rules of the section are for the members."
+msgstr "Файл публикуется сразу: правила загрузки раздела действуют только для участников."

@@ -430,6 +430,15 @@
       'Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working.' => 'Его часть адреса на сайте: латинские буквы, цифры и дефисы. Вместе с ним меняются адреса подразделов и файлов, а старые ссылки перестают работать.',
       'Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working.' => 'Его часть адреса на сайте перед номером файла: латинские буквы, цифры и дефисы. Если его изменить, старые ссылки перестанут работать.',
       'Only latin letters, digits, hyphens and underscores' => 'Только латинские буквы, цифры, дефисы и подчёркивания',
+      'The file is added.' => 'Файл добавлен.',
+      'Add file' => 'Добавить файл',
+      'Choose the section of the file.' => 'Выберите раздел файла.',
+      'The file is not added: check the fields marked below.' => 'Файл не добавлен: проверьте отмеченные ниже поля.',
+      'Drop the file here' => 'Перетащите файл сюда',
+      'Left empty, it is the name of the file without its extension.' => 'Если оставить пустым — имя файла без расширения.',
+      'Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it.' => 'Его часть адреса на сайте перед номером файла: латинские буквы, цифры и дефисы. Пока поле связано с названием, адрес строится из него.',
+      'Optional. They are attached when the file is added.' => 'Необязательно. Прикрепляются при добавлении файла.',
+      'The file is published at once: the upload rules of the section are for the members.' => 'Файл публикуется сразу: правила загрузки раздела действуют только для участников.',
     ),
     'column' => 
     array (

@@ -15,6 +15,8 @@
     @var array        queue           count, shown, url, accept_all_url — see files/results.twig.
     @var array        tabs            Built by DownloadsAdminTabs.
     @var string       catalog_url
+    @var string       add_file_url    The form of a new file, for the head of the page.
+    @var string       new_file_url    The same opened on the section of the list — see files/results.twig.
     @var string       success_message Empty unless an action has just been performed.
 #}
 {% extends '@downloads/admin/layout.twig' %}
@@ -23,6 +25,10 @@
     <a class="btn btn-secondary" href="{{ catalog_url }}">
         {% include '@admin/components/ui/icon.twig' with {name: 'external-link', size: 14} only %}
         {{ d__('admin', 'Open on the site') }}
+    </a>
+    <a class="btn btn-primary" href="{{ add_file_url }}">
+        {% include '@admin/components/ui/icon.twig' with {name: 'plus', size: 14} only %}
+        {{ __('Add file') }}
     </a>
 {% endblock %}
 
@@ -50,6 +56,7 @@
             pagination: pagination,
             bulk: bulk,
             queue: queue,
+            new_file_url: new_file_url,
         } only %}
 
         {# Outside the regions, so the choice and the bar outlive a search and another page. #}

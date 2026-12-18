@@ -90,6 +90,8 @@ final readonly class FileListController
                 'url'            => FileListControlsMapper::AWAITING_URL,
                 'accept_all_url' => ModerationController::ACCEPT_ALL_URL,
             ],
+            // A file added from the results goes into the section the list is narrowed to.
+            'new_file_url' => FileListControlsMapper::NEW_FILE_PATH . ($section !== null ? '?section=' . $section->id : ''),
             'bulk'       => [
                 'action'   => FileBulkController::URL,
                 'back'     => $back,
@@ -112,6 +114,8 @@ final readonly class FileListController
             'module_menu'     => ['/admin/downloads' => true],
             'tabs'            => $this->tabs->build(DownloadsAdminTabs::FILES),
             'catalog_url'     => '/downloads/',
+            // The head of the page is not redrawn with the list, so it names no section.
+            'add_file_url'    => FileListControlsMapper::NEW_FILE_PATH,
             'success_message' => (string) $this->session->getFlash('success_message'),
         ]);
     }

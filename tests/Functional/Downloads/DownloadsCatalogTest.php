@@ -62,7 +62,7 @@ final class DownloadsCatalogTest extends FunctionalTestCase
 
         $section = $this->page('/downloads/docs/', $supervisor);
         self::assertNotNull($section->querySelector('a[href="/admin/downloads?section=' . $docs . '"]'));
-        self::assertNotNull($section->querySelector('a[href="/downloads/upload/' . $docs . '/"]'), 'A moderator uploads where the members may not.');
+        self::assertNotNull($section->querySelector('a[href="/admin/downloads/files/new?section=' . $docs . '"]'), 'A moderator adds a file from the panel, where the members may not upload.');
 
         foreach ([null, FunctionalUserFactory::create(), FunctionalUserFactory::createWithPermissions([DownloadsPermissions::VIEW, DownloadsPermissions::MODERATE])] as $visitor) {
             $page = $this->page('/downloads/docs/', $visitor);

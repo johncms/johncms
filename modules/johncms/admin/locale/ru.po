@@ -4066,3 +4066,7 @@ msgstr "%s больше %s: сервер его не примет."
 #: themes/default/templates/admin/components/ui/file-drop.twig:31
 msgid "Choose a file"
 msgstr "Выбрать файл"
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:41
+msgid "Save and add another"
+msgstr "Сохранить и добавить ещё"

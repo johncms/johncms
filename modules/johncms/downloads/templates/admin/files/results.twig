@@ -12,6 +12,7 @@
     @param \Twig\Markup pagination
     @param array        bulk       action, back, limit, sections (by id, empty without the right to move).
     @param array        queue      count, shown, url, accept_all_url — the files waiting for a moderator.
+    @param string       new_file_url The form of a new file, opened on the section of the list.
 #}
 <div class="admin-list-results" data-live-list-region="results">
     {% if queue.count %}
@@ -36,6 +37,10 @@
             {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 16, class: 'admin-downloads-section__icon'} only %}
             <span class="admin-downloads-section__title">{{ controls.section.title }}</span>
             <div class="admin-downloads-section__actions">
+                <a class="btn btn-sm btn-outline-primary" href="{{ new_file_url }}">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'file-plus', size: 14} only %}
+                    {{ __('Add file') }}
+                </a>
                 <a class="btn btn-sm btn-outline-secondary" href="{{ controls.section.edit_url }}">
                     {% include '@admin/components/ui/icon.twig' with {name: 'pencil', size: 14} only %}
                     {{ __('Edit') }}
@@ -51,6 +56,12 @@
                 title: __('No files found'),
                 description: controls.chips is empty ? '' : __('Change the search or reset the filters.'),
             } only %}
+            <div class="text-center pb-4">
+                <a class="btn btn-outline-primary" href="{{ new_file_url }}">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'plus', size: 14} only %}
+                    {{ __('Add file') }}
+                </a>
+            </div>
         {% else %}
             <form method="post" action="{{ bulk.action }}" id="downloads-bulk-form" class="card-header d-flex flex-wrap gap-2 align-items-end" data-bulk-form>
                 <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">

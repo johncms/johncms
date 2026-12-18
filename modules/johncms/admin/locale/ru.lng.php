@@ -942,6 +942,7 @@
       'Replace' => 'Заменить',
       '%s is larger than %s: the server does not take it.' => '%s больше %s: сервер его не примет.',
       'Choose a file' => 'Выбрать файл',
+      'Save and add another' => 'Сохранить и добавить ещё',
     ),
     'session' => 
     array (

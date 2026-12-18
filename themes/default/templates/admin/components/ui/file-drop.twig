@@ -15,6 +15,7 @@
     @param int    max_size   The largest file in bytes the server takes, 0 for none: a larger
                              one is turned away at once instead of after the form is sent.
     @param string max_label  The same, written for a person.
+    @param list   errors     Why the server refused the field, optional.
 #}
 {% set hint_id = id ~ '-hint' %}
 <div class="admin-file-drop" data-file-drop data-remove-label="{{ d__('admin', 'Remove: %s') }}"
@@ -39,6 +40,9 @@
             </li>
         </ul>
     </div>
+    {% if errors|default([]) is not empty %}
+        <div class="invalid-feedback d-block">{{ errors|join(' ') }}</div>
+    {% endif %}
     <div class="invalid-feedback d-block" role="status" data-file-drop-status></div>
     {% if hint|default('') %}
         <div class="form-text" id="{{ hint_id }}">{{ hint }}</div>

@@ -12,17 +12,17 @@ use Johncms\FileInfo;
 use Johncms\Image\ImageProcessingException;
 use Johncms\Image\ImageProcessorInterface;
 use Johncms\Modules\Downloads\Application\Services\DownloadCategoryPathService;
+use Johncms\Modules\Downloads\Application\DTO\NewDownloadFileDTO;
+use Johncms\Modules\Downloads\Application\Exceptions\FileFormException;
 use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
-use Johncms\Modules\Downloads\Application\Services\DownloadSlugService;
+use Johncms\Modules\Downloads\Application\UseCases\CreateDownloadFileUseCase;
 use Johncms\Modules\Downloads\Domain\Models\DownloadCategory;
-use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\NavChain;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Validator\Rules\StringLength;
 use Johncms\Validator\ValidatorInterface;
-use Symfony\Component\HttpFoundation\File\Exception\FileException;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -46,7 +46,7 @@ final readonly class FilesUploadController
         private NavChain $navChain,
         private CurrentUser $currentUser,
         private ImageProcessorInterface $imageProcessor,
-        private DownloadSlugService $slugService,
+        private CreateDownloadFileUseCase $createFile,
         private DownloadFilePathService $filePathService,
         private DownloadCategoryPathService $categoryPathService,
         private DownloadsAccess $downloadsAccess,
@@ -171,39 +171,25 @@ final readonly class FilesUploadController
             : new FileInfo($uploadedFile->getClientOriginalName());
         $fname = $fileInfo->getCleanName();
         $displayName = $values['text'] !== '' ? $values['text'] : $fname;
-
-        if (file_exists($categoryDir . '/' . $fname)) {
-            $fname = time() . $fname;
-        }
+        $moderation = ! $isAdmin;
 
         try {
-            $uploadedFile->move($categoryDir, $fname);
-        } catch (FileException) {
+            $file = $this->createFile->execute(new NewDownloadFileDTO(
+                categoryId: $id,
+                directory: $categoryDir,
+                uploadPath: $uploadedFile->getPathname(),
+                fileName: $fname,
+                title: $displayName,
+                linkText: $values['name_link'],
+                description: $values['opis'],
+                authorId: $this->currentUser->id(),
+                published: ! $moderation,
+            ));
+        } catch (FileFormException) {
             return $this->form($id, $form, $values, ['fail' => [__('The file could not be saved. Try again.')]]);
         }
 
-        $moderation = ! $isAdmin;
-        $slug = $this->slugService->generateUniqueFileSlug($displayName, $id);
-
-        $file = DownloadFile::query()->create([
-            'refid'    => $id,
-            'dir'      => $categoryDir,
-            'time'     => time(),
-            'name'     => $fname,
-            'slug'     => $slug,
-            'text'     => $values['name_link'],
-            'rus_name' => $displayName,
-            'type'     => $moderation ? 3 : 2,
-            'user_id'  => $this->currentUser->id(),
-            'about'    => $values['opis'],
-            'desc'     => '',
-        ]);
-
         [$screenAttached, $screenError] = $this->attachScreenshot($request->files->get('screen'), $file->id);
-
-        if (! $moderation) {
-            $this->incrementCategoryCounters($id);
-        }
 
         $this->session->flash(self::RESULT, [
             'file_name'       => $displayName,
@@ -243,24 +229,6 @@ final readonly class FilesUploadController
         }
 
         return [true, ''];
-    }
-
-    private function incrementCategoryCounters(int $categoryId): void
-    {
-        $ids = [];
-        $dirid = $categoryId;
-        while ($dirid !== 0 && $dirid !== '') {
-            $ids[] = $dirid;
-            $cat = DownloadCategory::query()->select('refid')->find($dirid);
-            if ($cat === null) {
-                break;
-            }
-            $dirid = (int) $cat->refid;
-        }
-
-        if ($ids) {
-            DownloadCategory::query()->whereIn('id', $ids)->increment('total');
-        }
     }
 
     private function error(string $message, string $backUrl, int $status): ViewResponse

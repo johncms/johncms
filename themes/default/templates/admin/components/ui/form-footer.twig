@@ -12,6 +12,8 @@
                                the form returns to its list after saving instead of staying open.
                                A menu rather than a third button keeps the row on one line on a
                                phone and in the languages with long words.
+    @param bool   add_more     Offer "Save and add another" in the same menu, posted with more=1:
+                               the form opens empty again after saving, for one more record.
     @param bool   sticky       Keep the footer in view while the form scrolls.
 #}
 <div class="admin-form-footer{{ sticky|default(false) ? ' admin-form-footer--sticky' }}">
@@ -19,7 +21,7 @@
         <a class="btn btn-outline-secondary" href="{{ cancel_url }}">{{ cancel_title|default(d__('admin', 'Cancel')) }}</a>
     {% endif %}
     {% set form_attribute = form|default('') ? ' form="' ~ form|e('html_attr') ~ '"' : '' %}
-    {% if close|default(false) %}
+    {% if close|default(false) or add_more|default(false) %}
         <div class="btn-group admin-form-footer__save">
             <button type="submit" class="btn btn-primary"{{ form_attribute|raw }}>
                 {% include '@admin/components/ui/icon.twig' with {name: 'save', size: 14} only %}
@@ -32,12 +34,22 @@
                 <span class="visually-hidden">{{ d__('admin', 'More ways to save') }}</span>
             </button>
             <ul class="dropdown-menu dropdown-menu-end">
-                <li>
-                    <button type="submit" class="dropdown-item"{{ form_attribute|raw }} name="close" value="1">
-                        {% include '@admin/components/ui/icon.twig' with {name: 'save', size: 14} only %}
-                        {{ d__('admin', 'Save and close') }}
-                    </button>
-                </li>
+                {% if add_more|default(false) %}
+                    <li>
+                        <button type="submit" class="dropdown-item"{{ form_attribute|raw }} name="more" value="1">
+                            {% include '@admin/components/ui/icon.twig' with {name: 'plus', size: 14} only %}
+                            {{ d__('admin', 'Save and add another') }}
+                        </button>
+                    </li>
+                {% endif %}
+                {% if close|default(false) %}
+                    <li>
+                        <button type="submit" class="dropdown-item"{{ form_attribute|raw }} name="close" value="1">
+                            {% include '@admin/components/ui/icon.twig' with {name: 'save', size: 14} only %}
+                            {{ d__('admin', 'Save and close') }}
+                        </button>
+                    </li>
+                {% endif %}
             </ul>
         </div>
     {% else %}

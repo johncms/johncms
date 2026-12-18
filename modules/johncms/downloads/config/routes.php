@@ -14,6 +14,7 @@ use Johncms\Modules\Downloads\Application\Controllers\Admin\FileListController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\FileMoveController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\MaintenanceController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\ModerationController;
+use Johncms\Modules\Downloads\Application\Controllers\Admin\NewFileController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\SectionListController;
 use Johncms\Modules\Downloads\Application\Controllers\DownloadPathController;
 use Johncms\Modules\Downloads\Application\Controllers\IndexController;
@@ -77,6 +78,8 @@ return static function (RouteCollection $router): void {
         $r->post('/admin/downloads/files/accept-all', [ModerationController::class, 'acceptAll'])->name('downloads.admin.files.accept_all');
         // Moving files asks its own permission inside: the choice of the action is in the form.
         $r->post('/admin/downloads/bulk', FileBulkController::class)->name('downloads.admin.files.bulk');
+        $r->get('/admin/downloads/files/new', [NewFileController::class, 'form'])->name('downloads.admin.files.new');
+        $r->post('/admin/downloads/files/new', [NewFileController::class, 'store'])->name('downloads.admin.files.store');
         $r->get('/admin/downloads/files/{id:number}', [FileController::class, 'edit'])->name('downloads.admin.files.edit');
         $r->post('/admin/downloads/files/{id:number}', [FileController::class, 'update'])->name('downloads.admin.files.update');
         $r->get('/admin/downloads/files/{id:number}/delete', [FileController::class, 'deleteDialog'])->name('downloads.admin.files.delete');

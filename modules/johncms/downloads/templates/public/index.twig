@@ -12,7 +12,7 @@
     @var total_files int          Files of this very level.
     @var sort        array|null   Links of the sorting, null when there is nothing to sort.
     @var pagination  \Twig\Markup|null
-    @var can_upload  bool         The visitor may upload into this category.
+    @var upload_url  string       Where the visitor adds a file to this category; empty when they may not.
     @var manage_url  string       The downloads in the panel; empty unless the visitor may manage them there.
     @var can_review  bool         The visitor may open the review of comments.
 #}
@@ -22,8 +22,8 @@
 
 {# What the visitor may do with the section stands beside its title, not after the row of chips. #}
 {% block page_actions %}
-    {% if can_upload and id %}
-        <a class="btn btn-primary btn-sm" href="/downloads/upload/{{ id }}/">
+    {% if upload_url %}
+        <a class="btn btn-primary btn-sm" href="{{ upload_url }}">
             {% include '@theme/components/icon.twig' with {name: 'upload', size: 14} only %} {{ __('Upload File') }}
         </a>
     {% endif %}

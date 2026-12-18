@@ -25,6 +25,9 @@ final readonly class FileListControlsMapper
     /** Where the page of one file lives, by its id. */
     public const string FILE_PATH = '/admin/downloads/files';
 
+    /** The form of a new file; ?section= opens it on that section. */
+    public const string NEW_FILE_PATH = self::FILE_PATH . '/new';
+
     /** The queue of the moderators: the list narrowed to the files waiting for one. */
     public const string AWAITING_URL = self::PATH . '?status=awaiting';
 

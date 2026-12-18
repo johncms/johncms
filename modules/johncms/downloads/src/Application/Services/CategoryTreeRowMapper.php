@@ -92,6 +92,7 @@ final readonly class CategoryTreeRowMapper
 
         $actions = [
             $this->action('get', $baseUrl . '/edit', __('Edit'), 'pencil'),
+            $this->action('get', FileListControlsMapper::NEW_FILE_PATH . '?section=' . $category->id, __('Add file'), 'file-plus'),
             $this->action('get', '/admin/downloads/categories/new?parent=' . $category->id, __('Add subsection'), 'folder-plus'),
         ];
         if (! $first) {

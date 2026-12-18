@@ -41,6 +41,8 @@ final readonly class ReplaceMainFileUseCase
         if (! @rename($uploadPath, $target)) {
             throw new FileFormException([__('The file could not be replaced.')]);
         }
+        // An upload waits readable by its owner alone; a file of the downloads is read by the server.
+        @chmod($target, 0666 & ~umask());
         if ($target !== $old && is_file($old)) {
             unlink($old);
         }

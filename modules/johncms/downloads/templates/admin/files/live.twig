@@ -8,6 +8,7 @@
     @var \Twig\Markup pagination
     @var array        bulk
     @var array        queue
+    @var string       new_file_url
 #}
 {% include '@admin/components/list-state.twig' with {controls: controls} only %}
 {% include '@admin/components/list-filters.twig' with {controls: controls} only %}
@@ -18,4 +19,5 @@
     pagination: pagination,
     bulk: bulk,
     queue: queue,
+    new_file_url: new_file_url,
 } only %}

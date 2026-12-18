@@ -20,7 +20,6 @@ use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\Services\FileListRowMapper;
 use Johncms\Modules\Downloads\Application\Services\PanelUploadLimit;
-use Johncms\Modules\Downloads\Application\UseCases\AttachScreenshotUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\DeleteFileUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\ReplaceMainFileUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\UpdateDownloadFileUseCase;
@@ -48,7 +47,7 @@ final readonly class FileController
         private FileListControlsMapper $listControls,
         private FileListRowMapper $rows,
         private UpdateDownloadFileUseCase $updateFile,
-        private AttachScreenshotUseCase $attachScreenshot,
+        private PanelScreenshotUploads $screenshots,
         private ReplaceMainFileUseCase $replaceFile,
         private PanelUploadLimit $uploadLimit,
         private DeleteFileUseCase $deleteFile,
@@ -83,7 +82,7 @@ final readonly class FileController
 
         // The browser cannot give the files back to a refused form, so they are kept anyway.
         [$replaced, $notReplaced] = $this->replaceFile($file, $request->files->get('file'));
-        [$attached, $notAttached] = $this->attachScreenshots($file, $request->files->get('screenshots'));
+        [$attached, $notAttached] = $this->screenshots->attach($file->id, $request->files->get('screenshots'));
         $refused = [...$notReplaced, ...$notAttached];
         $done = array_values(array_filter([
             $replaced ? __('The file is replaced.') : '',
@@ -149,32 +148,6 @@ final readonly class FileController
         }
 
         return [true, []];
-    }
-
-    /**
-     * Each picture is attached or refused on its own.
-     *
-     * @return array{int, list<string>} How many were attached, and why the others were not.
-     */
-    private function attachScreenshots(DownloadFile $file, mixed $pictures): array
-    {
-        $attached = 0;
-        $refused = [];
-        foreach (is_array($pictures) ? $pictures : [] as $picture) {
-            if (! $picture instanceof UploadedFile) {
-                continue;
-            }
-            $error = $picture->isValid()
-                ? $this->attachScreenshot->execute($file->id, $picture->getPathname())
-                : $this->uploadLimit->refusal($picture->getError());
-            if ($error === null) {
-                $attached++;
-            } else {
-                $refused[] = $picture->getClientOriginalName() . ': ' . $error;
-            }
-        }
-
-        return [$attached, $refused];
     }
 
     private function file(int $id): DownloadFile

@@ -297,31 +297,31 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:20
+#: themes/default/templates/admin/components/ui/file-drop.twig:21
 msgid "Remove: %s"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:21
+#: themes/default/templates/admin/components/ui/file-drop.twig:22
 msgid "%s is larger than %s: the server does not take it."
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:30
+#: themes/default/templates/admin/components/ui/file-drop.twig:31
 msgid "Drop the files here"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:31
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
 msgid "Choose files"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:31
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
 msgid "Choose a file"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:37
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
 msgid "Add more"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:37
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
 msgid "Replace"
 msgstr ""
 
@@ -333,7 +333,7 @@ msgstr ""
 msgid "Reset filters"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:19
+#: themes/default/templates/admin/components/ui/form-footer.twig:21
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:19
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:28
@@ -354,17 +354,21 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:26
-#: themes/default/templates/admin/components/ui/form-footer.twig:46
+#: themes/default/templates/admin/components/ui/form-footer.twig:28
+#: themes/default/templates/admin/components/ui/form-footer.twig:58
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:16
 msgid "Save"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:32
+#: themes/default/templates/admin/components/ui/form-footer.twig:34
 msgid "More ways to save"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:38
+#: themes/default/templates/admin/components/ui/form-footer.twig:41
+msgid "Save and add another"
+msgstr ""
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:49
 msgid "Save and close"
 msgstr ""
 
@@ -1568,11 +1572,11 @@ msgid "Everybody signed in"
 msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:51
 #: modules/johncms/downloads/templates/admin/category-form.twig:25
 #: modules/johncms/downloads/templates/admin/file.twig:47
-#: modules/johncms/downloads/templates/admin/files.twig:25
+#: modules/johncms/downloads/templates/admin/files.twig:27
 msgid "Open on the site"
 msgstr ""
 
@@ -2045,7 +2049,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
-#: modules/johncms/downloads/templates/admin/files/results.twig:171
+#: modules/johncms/downloads/templates/admin/files/results.twig:182
 msgid "Found: %s"
 msgstr ""
 

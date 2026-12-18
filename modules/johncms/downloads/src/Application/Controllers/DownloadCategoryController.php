@@ -89,7 +89,7 @@ final readonly class DownloadCategoryController
             'sort'         => $totalFiles > 1 ? $this->catalog->sortLinks($categoryUrl, $sort) : null,
             'pagination'   => $pagination->hasPages() ? $pagination->render(withRange: true) : null,
             // A moderator uploads anywhere, the members where the section lets them.
-            'can_upload'   => $this->downloadsAccess->mayUpload($category) || $this->accessChecker->allows(DownloadsPermissions::MODERATE),
+            'upload_url'   => $this->uploadUrl($category),
             'manage_url'   => $this->manageAccess->allows() ? FileListControlsMapper::PATH . '?section=' . $category->id : '',
             'can_review'   => ! empty($config['mod_down_comm']) || $this->accessChecker->allows(DownloadsPermissions::COMMENTS_ALWAYS_VIEW),
         ]);
@@ -111,5 +111,20 @@ final readonly class DownloadCategoryController
             $this->navChain->add($ancestor->rus_name, $this->categoryPathService->getCategoryUrl($ancestor));
         }
         $this->navChain->add($category->rus_name);
+    }
+
+    /**
+     * Whoever the panel lets in adds a file there, in its full form; a moderator kept out of the
+     * panel and a member the section takes uploads from use the form of the site.
+     */
+    private function uploadUrl(DownloadCategory $category): string
+    {
+        if ($this->manageAccess->allows()) {
+            return FileListControlsMapper::NEW_FILE_PATH . '?section=' . $category->id;
+        }
+
+        $mayUpload = $this->downloadsAccess->mayUpload($category) || $this->accessChecker->allows(DownloadsPermissions::MODERATE);
+
+        return $mayUpload ? '/downloads/upload/' . $category->id . '/' : '';
     }
 }

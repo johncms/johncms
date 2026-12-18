@@ -1,0 +1,125 @@
+{#
+    A new file added from the panel: the section, the file itself, what the page of the file says
+    of it and its screenshots. It is published at once; a title left empty is the name of the file.
+    @var array  fields       section, title, slug, slug_linked, link_text, description.
+    @var array  errors       Field => messages, from the last attempt.
+    @var list   sections     id, title — every section, with the path to it.
+    @var string extensions   What the file may be, joined into one line.
+    @var string accept       The same, as the attribute of a field of files.
+    @var array  upload_limit bytes, label — the largest file PHP takes; 0 and empty for none.
+    @var string action_url
+    @var string slug_url     Makes the address of a title while it is typed.
+    @var string list_url     The list of the files, of the section when one is chosen.
+#}
+{% extends '@admin/layouts/default.twig' %}
+
+{# How large a file may be, as a sentence with a space after it; nothing when there is no limit. #}
+{% macro limit(label) %}{% if label %}{{ __('Up to %s per file.')|format(label) }} {% endif %}{% endmacro %}
+
+{% block content %}
+    {% import _self as page %}
+
+    {% if errors is not empty %}
+        {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: __('The file is not added: check the fields marked below.')} only %}
+    {% endif %}
+
+    <form method="post" action="{{ action_url }}" enctype="multipart/form-data" id="new-file-form">
+        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+
+        <div class="row g-3">
+            <div class="col-xl-8 d-flex flex-column gap-3">
+                <div class="card">
+                    <div class="card-body">
+                        {% include '@admin/components/ui/file-drop.twig' with {
+                            id: 'new-file',
+                            name: 'file',
+                            label: __('File'),
+                            accept: accept,
+                            max_size: upload_limit.bytes,
+                            max_label: upload_limit.label,
+                            drop_title: __('Drop the file here'),
+                            errors: errors.file|default([]),
+                            hint: page.limit(upload_limit.label) ~ __('Allowed extensions') ~ ': ' ~ extensions,
+                        } only %}
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body d-flex flex-column gap-3">
+                        <div>
+                            <label class="form-label" for="file-title">{{ __('Name for display') }}</label>
+                            <input type="text" class="form-control form-control-lg{{ errors.title is defined ? ' is-invalid' }}" id="file-title" name="title" value="{{ fields.title }}" maxlength="200" aria-describedby="file-title-hint">
+                            {% include '@theme/components/field-errors.twig' with {errors: errors.title|default([])} only %}
+                            <div class="form-text" id="file-title-hint">{{ __('Left empty, it is the name of the file without its extension.') }}</div>
+                        </div>
+                        {% include '@admin/components/ui/slug-field.twig' with {
+                            label: __('Address'),
+                            source: 'title',
+                            field_name: 'slug',
+                            id: 'file-slug',
+                            value: fields.slug,
+                            linked: fields.slug_linked,
+                            slug_url: slug_url,
+                            maxlength: 200,
+                            pattern: '[A-Za-z0-9\\-]*',
+                            errors: errors.slug|default([]),
+                            hint: __('Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it.'),
+                        } only %}
+                        <div>
+                            <label class="form-label" for="file-link-text">{{ __('Link text') }}</label>
+                            <input type="text" class="form-control{{ errors.link_text is defined ? ' is-invalid' }}" id="file-link-text" name="link_text" value="{{ fields.link_text }}" maxlength="200" aria-describedby="file-link-text-hint">
+                            {% include '@theme/components/field-errors.twig' with {errors: errors.link_text|default([])} only %}
+                            <div class="form-text" id="file-link-text-hint">{{ __('What the download button says, for example "WinAMP v1.10.233"; "Download" if left empty.') }}</div>
+                        </div>
+                        {% include '@admin/components/ui/editor.twig' with {
+                            label: __('Description'),
+                            name: 'description',
+                            id: 'file-description',
+                            value: fields.description,
+                        } only %}
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">{{ __('Screenshots') }}</div>
+                    <div class="card-body">
+                        {% include '@admin/components/ui/file-drop.twig' with {
+                            id: 'file-screenshots',
+                            name: 'screenshots[]',
+                            label: __('Add screenshots'),
+                            accept: 'image/*',
+                            multiple: true,
+                            max_size: upload_limit.bytes,
+                            max_label: upload_limit.label,
+                            drop_title: __('Drop the pictures here'),
+                            hint: __('Optional. They are attached when the file is added.') ~ ' ' ~ page.limit(upload_limit.label),
+                        } only %}
+                    </div>
+                </div>
+            </div>
+
+            {# On a narrow screen the section comes first: it is what the file is added into. #}
+            <div class="col-xl-4 order-first order-xl-last">
+                <div class="card">
+                    <div class="card-header">
+                        {% include '@admin/components/ui/icon.twig' with {name: 'folder', size: 15, class: 'text-body-tertiary'} only %}
+                        {{ __('Section') }}
+                    </div>
+                    <div class="card-body">
+                        <label class="form-label visually-hidden" for="file-section">{{ __('Section') }}</label>
+                        <select class="form-select{{ errors.section is defined ? ' is-invalid' }}" id="file-section" name="section" required aria-describedby="file-section-hint">
+                            <option value=""{% if not fields.section %} selected{% endif %} disabled>{{ __('Choose the section') }}</option>
+                            {% for section in sections %}
+                                <option value="{{ section.id }}"{% if section.id == fields.section %} selected{% endif %}>{{ section.title }}</option>
+                            {% endfor %}
+                        </select>
+                        {% include '@theme/components/field-errors.twig' with {errors: errors.section|default([])} only %}
+                        <div class="form-text" id="file-section-hint">{{ __('The file is published at once: the upload rules of the section are for the members.') }}</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        {% include '@admin/components/ui/form-footer.twig' with {cancel_url: list_url, add_more: true, sticky: true} only %}
+    </form>
+{% endblock %}

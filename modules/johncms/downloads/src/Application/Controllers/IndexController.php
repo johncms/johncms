@@ -75,7 +75,7 @@ final readonly class IndexController
             'total_files'  => $totalFiles,
             'sort'         => $totalFiles > 1 ? $this->catalog->sortLinks('/downloads/', $sort) : null,
             'pagination'   => $pagination->hasPages() ? $pagination->render(withRange: true) : null,
-            'can_upload'   => false,
+            'upload_url'   => '',
             'manage_url'   => $this->manageAccess->allows() ? '/admin/downloads' : '',
             'can_review'   => ! empty($config['mod_down_comm']) || $this->accessChecker->allows(DownloadsPermissions::COMMENTS_ALWAYS_VIEW),
         ]);
