@@ -45,7 +45,7 @@ msgstr "Kosongkan notifikasi"
 #: modules/johncms/notifications/templates/admin/actions.twig:16
 #: modules/johncms/notifications/templates/public/actions.twig:7
 msgid "Clear all personal notifications? They cannot be restored."
-msgstr "Kosongkan semua notifikasi pribadi? Tindakan ini tidak dapat dibatalkan."
+msgstr "Kosongkan semua notifikasi pribadi? Notifikasi tidak dapat dipulihkan."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:18
 #: modules/johncms/notifications/templates/public/actions.twig:14
@@ -92,12 +92,12 @@ msgstr "Pengaturan"
 #: modules/johncms/notifications/templates/admin/settings.twig:22
 #: modules/johncms/notifications/templates/public/settings.twig:24
 msgid "Display the number of unread messages in the forum"
-msgstr "Menampilkan jumlah pesan yang belum dibaca di forum"
+msgstr "Menampilkan jumlah kiriman yang belum dibaca di forum"
 
 #: modules/johncms/notifications/templates/admin/settings.twig:28
 #: modules/johncms/notifications/templates/public/settings.twig:30
 msgid "Tell me when members react to my posts"
-msgstr "Beri tahu saya saat anggota memberi reaksi pada kiriman saya."
+msgstr "Beri tahu saya saat pengguna memberi reaksi pada kiriman saya"
 
 #: modules/johncms/notifications/templates/public/settings.twig:34
 msgid "Save"

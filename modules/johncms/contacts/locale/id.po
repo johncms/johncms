@@ -49,11 +49,11 @@ msgstr "Baru"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:89
 msgid "Processed"
-msgstr "Diproses"
+msgstr "Sudah diproses"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:36
 msgid "The message is marked as processed"
-msgstr "Pesan ditandai sebagai diproses"
+msgstr "Pesan ditandai sebagai sudah diproses"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:40
 #, php-format
@@ -123,7 +123,7 @@ msgstr "Pesan kontak"
 #: modules/johncms/contacts/templates/admin/message.twig:37
 #: modules/johncms/contacts/templates/admin/results.twig:41
 msgid "Processed message"
-msgstr "Pesan diproses"
+msgstr "Sudah diproses"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:23
 #: modules/johncms/contacts/templates/admin/message.twig:39
@@ -189,7 +189,7 @@ msgstr "Balas"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:68
 #: modules/johncms/contacts/templates/admin/message.twig:28
 msgid "Mark as processed"
-msgstr "Tandai sebagai diproses"
+msgstr "Tandai sudah diproses"
 
 #: modules/johncms/contacts/templates/admin/message.twig:92
 msgid "Back to messages"

@@ -101,7 +101,7 @@ msgstr "Kunjungan terakhir"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
-msgstr "Peralihan halaman"
+msgstr "Perpindahan halaman"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"

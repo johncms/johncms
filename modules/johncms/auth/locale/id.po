@@ -108,7 +108,7 @@ msgstr "Pemulihan kata sandi"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:62
 msgid "Incorrect code"
-msgstr "Kode konfirmasi salah"
+msgstr "Kode keamanan salah"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:84
 msgid "Check your e-mail for further information"
@@ -153,7 +153,7 @@ msgstr "Pendaftaran di situs"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:34
 msgid "The required fields are not filled"
-msgstr "Semua kolom wajib harus diisi"
+msgstr "Kolom wajib belum diisi"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:44
 msgid "Invalid Email address"
@@ -302,7 +302,7 @@ msgstr "Email"
 
 #: modules/johncms/auth/templates/public/registration.twig:87
 msgid "To restore access to the account. Other members do not see it."
-msgstr "Untuk memulihkan akses ke akun. Anggota lain tidak dapat melihatnya."
+msgstr "Untuk memulihkan akses ke akun. Pengguna lain tidak dapat melihatnya."
 
 #: modules/johncms/auth/templates/public/registration.twig:93
 msgid "About you"
@@ -327,7 +327,7 @@ msgstr "Nama Anda"
 
 #: modules/johncms/auth/templates/public/registration.twig:124
 msgid "Tell us a little about yourself"
-msgstr "Ceritakan sedikit tentang diri Anda."
+msgstr "Ceritakan sedikit tentang diri Anda"
 
 #: modules/johncms/auth/templates/public/registration.twig:148
 msgid "Create an account"

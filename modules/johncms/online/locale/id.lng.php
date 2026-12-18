@@ -22,7 +22,7 @@
       'User-Agents for this IP in the last 5 minutes' => 'User-Agent untuk alamat IP ini dalam 5 menit terakhir',
       'No User-Agents recorded in the last 5 minutes.' => 'Tidak ada User-Agent yang tercatat dalam 5 menit terakhir.',
       'Last visit' => 'Kunjungan terakhir',
-      'Page changes' => 'Peralihan halaman',
+      'Page changes' => 'Perpindahan halaman',
       'Last active %s s ago' => 'Terakhir aktif %s detik yang lalu',
       'Page requests and distinct User-Agents over the last 5 minutes.' => 'Permintaan halaman dan User-Agent unik dalam 5 menit terakhir.',
       '%s request / 5 min' => '%s permintaan / 5 menit',

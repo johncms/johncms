@@ -51,6 +51,7 @@ Use these instead of what a file may still say.
 | `Total:` | Total: | `Total` — the number follows the colon |
 | `ERROR:` | GALAT: | `GAGAL:`, which is a failure |
 | forum rules | aturan forum | `ketentuan forum` |
+| processed (a status) | sudah diproses | `diproses`, which reads as being processed |
 
 ## Proposed terms
 
