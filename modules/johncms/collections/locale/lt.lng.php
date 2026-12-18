@@ -31,6 +31,7 @@
       'Technology' => 'Technologijos',
       'Cancel' => 'Atšaukti',
       'Description' => 'Aprašymas',
+      'Active' => 'Aktyvus',
       'Actions' => 'Veiksmai',
       'Total:' => 'Viso:',
       'Yes' => 'Taip',

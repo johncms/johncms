@@ -17,6 +17,7 @@
       'ERROR: Can not write file `system.local.php`' => 'ОШИБКА: Не удаётся записать файл `system.local.php`',
       'Changes saved. The banner is shown to every visitor again.' => 'Изменения сохранены. Баннер снова покажется всем посетителям.',
       'Cookie banner' => 'Cookie-баннер',
+      'Manage the consents and the cookie banner' => 'Управлять согласиями и cookie-баннером',
       'Banner text' => 'Текст баннера',
       'Text' => 'Текст',
       'Leave empty to use the default text with a link to the Privacy Policy.' => 'Оставьте пустым, чтобы использовать текст по умолчанию со ссылкой на Политику конфиденциальности.',
@@ -65,7 +66,6 @@
       'IP address' => 'IP-адрес',
       'Date' => 'Дата',
       'Guest' => 'Гость',
-      'Manage the consents and the cookie banner' => 'Управлять согласиями и cookie-баннером',
     ),
   ),
 );

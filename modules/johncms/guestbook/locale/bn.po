@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Bengali\n"
 "Language: bn_BD\n"
-"PO-Revision-Date: 2026-12-13 13:40\n"
+"PO-Revision-Date: 2026-12-18 13:40\n"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
@@ -52,32 +52,32 @@ msgid "The message was saved"
 msgstr ""
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
 msgstr ""
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:30
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
 msgid "Guestbook"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:58
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:60
 msgid "Guestbook is closed"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:89
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:91
 msgid "Your message was added successfully"
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:125
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
 msgid "Project team chat. Discuss work-related matters here."
 msgstr ""
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:126
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
 msgid "Public project chat. Be kind to each other and avoid flooding."
 msgstr ""
 

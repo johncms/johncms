@@ -30,6 +30,7 @@
       'Technology' => 'Technologia',
       'Cancel' => 'Anuluj',
       'Description' => 'Opis',
+      'Active' => 'Aktywne',
       'Actions' => 'Akcje',
       'Total:' => 'Wszystkich:',
       'Yes' => 'Jo',

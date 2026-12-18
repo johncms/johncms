@@ -1,0 +1,19 @@
+msgid ""
+msgstr ""
+"X-Domain: homepage\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: johncms\n"
+"X-Crowdin-Project-ID: 383801\n"
+"X-Crowdin-Language: hi\n"
+"X-Crowdin-File: /10.x/modules/johncms/homepage/locale/homepage.pot\n"
+"X-Crowdin-File-ID: 601\n"
+"Project-Id-Version: johncms\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Hindi\n"
+"Language: hi_IN\n"
+"PO-Revision-Date: 2026-12-18 13:41\n"
+
+#: modules/johncms/homepage/templates/public/index.twig:47
+msgid "Site sections"
+msgstr ""
+

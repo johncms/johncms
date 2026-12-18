@@ -151,8 +151,6 @@
       'Enter old password' => 'أدخل كلمة المرور القديمة',
       'Enter new password' => 'أدخل كلمة مرور جديدة',
       'Repeat password' => 'تكرار كلمة المرور',
-      'IP address' => 'عنوان IP',
-      'Last activity' => 'آخر نشاط',
       'Time settings' => 'استعادة الخيارات الإفتراضية',
       'Shift of time' => 'تحول في الوقت',
       'System time' => 'وقت النظام',

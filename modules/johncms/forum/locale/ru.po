@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:46
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:57
@@ -121,13 +121,12 @@ msgstr "Раздел удалён"
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:136
 #: modules/johncms/forum/src/Application/Controllers/FilterByAuthorController.php:57
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:59
-#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:36
-#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:44
-#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:45
+#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:42
+#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:50
+#: modules/johncms/forum/src/Application/Controllers/ForumIndexController.php:51
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:36
 #: modules/johncms/forum/src/Application/Controllers/ForumSectionController.php:47
-#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:85
-#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:91
+#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:92
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:24
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:186
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:179
@@ -141,7 +140,7 @@ msgstr "Раздел удалён"
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:74
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:36
 #: modules/johncms/forum/src/Application/Menu/ForumMenuItemProvider.php:27
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:60
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:63
 #: modules/johncms/forum/src/Application/Services/ForumTopicBreadcrumbs.php:23
 msgid "Forum"
 msgstr "Форум"
@@ -263,7 +262,7 @@ msgstr "Кураторы"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:46
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:57
-#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:86
+#: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:88
 msgid "Topic has been deleted or does not exists"
 msgstr "Тема удалена, или не существует"
 
@@ -576,51 +575,55 @@ msgstr "Гости"
 msgid "New forum posts"
 msgstr "Новые сообщения на форуме"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:76
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:79
 msgid "Read the forum"
 msgstr "Читать форум"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:85
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:88
 msgid "Write in the forum"
 msgstr "Писать на форуме"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:92
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:95
 msgid "Moderate topics: close, pin, move, edit, restore"
 msgstr "Модерировать темы: закрывать, закреплять, переносить, править, восстанавливать"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:99
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:102
 msgid "Manage the poll of a topic"
 msgstr "Управлять опросом темы"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:106
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:109
 msgid "See deleted topics and posts"
 msgstr "Видеть удалённые темы и сообщения"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:113
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:116
 msgid "Appoint the curators of a topic"
 msgstr "Назначать кураторов темы"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:120
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:123
 msgid "See who voted in a poll"
 msgstr "Видеть, кто как проголосовал"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:127
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:130
 msgid "Delete a topic for good"
 msgstr "Удалять тему безвозвратно"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:133
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:136
 msgid "Delete a post for good"
 msgstr "Удалять сообщение безвозвратно"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:139
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:142
 msgid "Fill in the keywords and the description of a topic"
 msgstr "Заполнять ключевые слова и описание темы"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:146
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:149
+msgid "Manage the sections of the forum in the panel"
+msgstr "Управлять разделами форума в панели"
+
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:156
 msgid "Delete a forum section with everything in it"
 msgstr "Удалять раздел форума вместе со всем содержимым"
 
-#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:152
+#: modules/johncms/forum/src/Application/Services/ForumPermissions.php:162
 msgid "Empty the lists of hidden topics and posts"
 msgstr "Очищать списки скрытых тем и сообщений"
 
@@ -1890,6 +1893,3 @@ msgstr "Пользователи"
 msgid "Guests"
 msgstr "Гости"
 
-
-msgid "Manage the sections of the forum in the panel"
-msgstr "Управлять разделами форума в панели"

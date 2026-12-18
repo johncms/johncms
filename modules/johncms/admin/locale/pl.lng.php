@@ -5,7 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => 'Anuluj',
       'Admin Panel' => 'Panel Admina',
       'Mail' => 'Wiadomości',
       'Users' => 'Użytkownicy',
@@ -20,6 +19,7 @@
       'Settings' => 'Ustawienia',
       'Smilies' => 'Emotikonki',
       'Language Settings' => 'Ustawienia języków',
+      'Cancel' => 'Anuluj',
       'Save' => 'Zapisz',
       'Delete' => 'Usuń',
       'Dashboard' => 'Desce rozdzielczej',
@@ -157,6 +157,7 @@
       'Month' => 'Miesiąc',
       'Year' => 'Rok',
       'Phone number' => 'Numer telefonu',
+      'Last activity' => 'Ostatnia aktywność',
       'Active' => 'Aktywne',
       'Guestbook' => 'Księga gości',
       'History' => 'Historia',

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -168,7 +168,7 @@ msgid "Watching the photo album"
 msgstr "Sta guardando l’album fotografico"
 
 #: config/places.global.php:16
-#: system/src/Auth/Authorization/CorePermissions.php:103
+#: system/src/Auth/Authorization/CorePermissions.php:116
 msgid "Users"
 msgstr "Utenti"
 
@@ -231,67 +231,56 @@ msgstr "Elenco degli utenti"
 msgid "Who is online?"
 msgstr "Chi è online?"
 
-#: modules/johncms/notifications/templates/public/panel.twig:17
-#: themes/default/templates/components/toasts.twig:7
-#: modules/johncms/online/templates/public/layout.twig:32
-msgid "Close"
-msgstr "Chiudi"
-
-#: themes/default/templates/admin/pages/result.twig:21
-#: themes/default/templates/pages/result.twig:19
-msgid "Back"
-msgstr "Indietro"
-
-#: system/src/Auth/Authorization/CorePermissions.php:101
+#: system/src/Auth/Authorization/CorePermissions.php:114
 msgid "Admin panel"
 msgstr "Pannello di amministrazione"
 
-#: system/src/Auth/Authorization/CorePermissions.php:102
+#: system/src/Auth/Authorization/CorePermissions.php:115
 #: system/src/Users/Bans/BanManager.php:84
 msgid "System"
 msgstr "Sistema"
 
-#: system/src/Auth/Authorization/CorePermissions.php:119
+#: system/src/Auth/Authorization/CorePermissions.php:132
 msgid "Access the admin panel"
 msgstr "Accedere al pannello di amministrazione"
 
-#: system/src/Auth/Authorization/CorePermissions.php:126
+#: system/src/Auth/Authorization/CorePermissions.php:141
 msgid "Change system settings"
 msgstr "Modificare le impostazioni di sistema"
 
-#: system/src/Auth/Authorization/CorePermissions.php:132
+#: system/src/Auth/Authorization/CorePermissions.php:147
 msgid "Manage roles and permissions"
 msgstr "Gestire ruoli e autorizzazioni"
 
-#: system/src/Auth/Authorization/CorePermissions.php:139
+#: system/src/Auth/Authorization/CorePermissions.php:154
 msgid "See error details and the developer panel"
 msgstr "Visualizzare i dettagli degli errori e il pannello per sviluppatori"
 
-#: system/src/Auth/Authorization/CorePermissions.php:146
+#: system/src/Auth/Authorization/CorePermissions.php:161
 msgid "Post without waiting out the full antiflood delay"
 msgstr "Pubblicare senza attendere la fine dell’intervallo antispam"
 
-#: system/src/Auth/Authorization/CorePermissions.php:153
+#: system/src/Auth/Authorization/CorePermissions.php:168
 msgid "Use the smilies kept for the staff"
 msgstr "Usare le emoticon riservate allo staff"
 
-#: system/src/Auth/Authorization/CorePermissions.php:160
+#: system/src/Auth/Authorization/CorePermissions.php:175
 msgid "Moderate the comments of the modules"
 msgstr "Moderare i commenti dei moduli"
 
-#: system/src/Auth/Authorization/CorePermissions.php:167
+#: system/src/Auth/Authorization/CorePermissions.php:182
 msgid "Mention people without the hourly limit and the account age limit"
 msgstr "Menzionare gli utenti senza limiti orari e di anzianità dell’account"
 
-#: system/src/Auth/Authorization/CorePermissions.php:175
+#: system/src/Auth/Authorization/CorePermissions.php:190
 msgid "Install and remove modules"
 msgstr "Installare e rimuovere moduli"
 
-#: system/src/Auth/Authorization/CorePermissions.php:181
+#: system/src/Auth/Authorization/CorePermissions.php:196
 msgid "See where a visitor is on the site and where they came from"
 msgstr "Vedere dove si trova un visitatore sul sito e da dove proviene"
 
-#: system/src/Auth/Authorization/CorePermissions.php:188
+#: system/src/Auth/Authorization/CorePermissions.php:203
 msgid "Browse the site as another user"
 msgstr "Navigare sul sito come un altro utente"
 
@@ -307,47 +296,47 @@ msgstr "Approvare e rimuovere le registrazioni in attesa di un moderatore"
 msgid "Open the list of the bans of the whole site"
 msgstr "Aprire l’elenco dei blocchi dell’intero sito"
 
-#: system/src/Auth/Authorization/CorePermissions.php:195
+#: system/src/Auth/Authorization/CorePermissions.php:231
 msgid "Open an account awaiting confirmation"
 msgstr "Aprire un account in attesa di conferma"
 
-#: system/src/Auth/Authorization/CorePermissions.php:202
+#: system/src/Auth/Authorization/CorePermissions.php:238
 msgid "Edit the profile of another account"
 msgstr "Modificare il profilo di un altro account"
 
-#: system/src/Auth/Authorization/CorePermissions.php:209
+#: system/src/Auth/Authorization/CorePermissions.php:245
 msgid "Change the password of another account"
 msgstr "Cambiare la password di un altro account"
 
-#: system/src/Auth/Authorization/CorePermissions.php:216
+#: system/src/Auth/Authorization/CorePermissions.php:252
 msgid "Reset the settings of another account"
 msgstr "Reimpostare le impostazioni di un altro account"
 
-#: system/src/Auth/Authorization/CorePermissions.php:223
+#: system/src/Auth/Authorization/CorePermissions.php:259
 msgid "Read the notes the staff keep about an account"
 msgstr "Leggere le note dello staff su un account"
 
-#: system/src/Auth/Authorization/CorePermissions.php:230
+#: system/src/Auth/Authorization/CorePermissions.php:266
 msgid "Read the e-mail address of an account that hides it"
 msgstr "Leggere l’indirizzo e-mail di un account che lo nasconde"
 
-#: system/src/Auth/Authorization/CorePermissions.php:237
+#: system/src/Auth/Authorization/CorePermissions.php:273
 msgid "Ban from the site, private messages, comments and the guestbook"
 msgstr "Bloccare l’accesso al sito, ai messaggi privati, ai commenti e al guestbook"
 
-#: system/src/Auth/Authorization/CorePermissions.php:244
+#: system/src/Auth/Authorization/CorePermissions.php:280
 msgid "Ban from the forum"
 msgstr "Bloccare l’accesso al forum"
 
-#: system/src/Auth/Authorization/CorePermissions.php:251
+#: system/src/Auth/Authorization/CorePermissions.php:287
 msgid "Ban from the library"
 msgstr "Bloccare l’accesso alla biblioteca"
 
-#: system/src/Auth/Authorization/CorePermissions.php:258
+#: system/src/Auth/Authorization/CorePermissions.php:294
 msgid "Ban without an end date and lift a ban"
 msgstr "Impostare un blocco senza scadenza e revocare un blocco"
 
-#: system/src/Auth/Authorization/CorePermissions.php:265
+#: system/src/Auth/Authorization/CorePermissions.php:301
 msgid "Delete the record of a ban"
 msgstr "Eliminare il record di un blocco"
 
@@ -385,53 +374,69 @@ msgstr "Amministratore"
 msgid "Supervisor"
 msgstr "Supervisore"
 
-#: system/src/Auth/Events/AuthEventType.php:56
+#: system/src/Auth/Events/AuthEventType.php:62
 msgid "Signed in"
 msgstr "Accesso effettuato"
 
-#: system/src/Auth/Events/AuthEventType.php:57
+#: system/src/Auth/Events/AuthEventType.php:63
 msgid "Sign-in failed"
 msgstr "Accesso non riuscito"
 
-#: system/src/Auth/Events/AuthEventType.php:58
+#: system/src/Auth/Events/AuthEventType.php:64
 msgid "Signed out"
 msgstr "Disconnessione effettuata"
 
-#: system/src/Auth/Events/AuthEventType.php:59
+#: system/src/Auth/Events/AuthEventType.php:65
 msgid "Password changed"
 msgstr "Password modificata"
 
-#: system/src/Auth/Events/AuthEventType.php:60
+#: system/src/Auth/Events/AuthEventType.php:66
 msgid "Password recovery requested"
 msgstr "Richiesto il recupero della password"
 
-#: system/src/Auth/Events/AuthEventType.php:61
+#: system/src/Auth/Events/AuthEventType.php:67
 msgid "Password recovered"
 msgstr "Password recuperata"
 
-#: system/src/Auth/Events/AuthEventType.php:62
+#: system/src/Auth/Events/AuthEventType.php:68
 msgid "Device signed out"
 msgstr "Disconnessione dal dispositivo effettuata"
 
-#: system/src/Auth/Events/AuthEventType.php:63
+#: system/src/Auth/Events/AuthEventType.php:69
 msgid "Role granted"
 msgstr "Ruolo assegnato"
 
-#: system/src/Auth/Events/AuthEventType.php:64
+#: system/src/Auth/Events/AuthEventType.php:70
 msgid "Role revoked"
 msgstr "Ruolo revocato"
 
-#: system/src/Auth/Events/AuthEventType.php:65
+#: system/src/Auth/Events/AuthEventType.php:71
 msgid "Started browsing as the user"
 msgstr "Ha iniziato a navigare come l’utente"
 
-#: system/src/Auth/Events/AuthEventType.php:66
+#: system/src/Auth/Events/AuthEventType.php:72
 msgid "Stopped browsing as the user"
 msgstr "Ha smesso di navigare come l’utente"
 
-#: system/src/Auth/Events/AuthEventType.php:67
+#: system/src/Auth/Events/AuthEventType.php:73
 msgid "Action while browsing as the user"
 msgstr "Azione durante la navigazione come utente"
+
+#: system/src/Auth/Events/AuthEventType.php:74
+msgid "Signed in through a service"
+msgstr ""
+
+#: system/src/Auth/Events/AuthEventType.php:75
+msgid "Registered through a service"
+msgstr ""
+
+#: system/src/Auth/Events/AuthEventType.php:76
+msgid "Service linked"
+msgstr ""
+
+#: system/src/Auth/Events/AuthEventType.php:77
+msgid "Service unlinked"
+msgstr ""
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:87
 msgid "The sign-in was cancelled"
@@ -453,7 +458,7 @@ msgstr "Il servizio non risponde. Riprova più tardi"
 msgid "The service refused the sign-in"
 msgstr "Il servizio ha rifiutato l’accesso"
 
-#: system/src/Auth/External/AuthenticateViaExternalProviderUseCase.php:72
+#: system/src/Auth/External/AuthenticateViaExternalProviderUseCase.php:73
 msgid "This email address is already registered. Sign in with your password to link the account."
 msgstr "Questo indirizzo e-mail è già registrato. Accedi con la tua password per collegare l’account."
 
@@ -474,13 +479,13 @@ msgstr "Non è stato possibile verificare il tentativo di accesso. Riprova"
 msgid "The service did not return an account identifier"
 msgstr "Il servizio non ha restituito un identificativo dell’account"
 
-#: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:124
+#: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:127
 #: themes/default/templates/emails/registration.twig:10
 #: themes/default/templates/emails/registration.txt.twig:10
 msgid "Registration on the website"
 msgstr "Registrazione sul sito"
 
-#: system/src/Auth/External/UnlinkExternalIdentityUseCase.php:47
+#: system/src/Auth/External/UnlinkExternalIdentityUseCase.php:48
 msgid "This is the only way to sign in to the account. Set a password first."
 msgstr "Questo è l’unico modo per accedere all’account. Imposta prima una password."
 
@@ -489,7 +494,7 @@ msgstr "Questo è l’unico modo per accedere all’account. Imposta prima una p
 #: system/src/Comments/Application/CommentAccess.php:137
 #: system/src/Comments/Application/CommentAccess.php:147
 #: system/src/Http/EditorImageUploadResponder.php:103
-#: system/src/Http/ExceptionResponseFactory.php:128
+#: system/src/Http/ExceptionResponseFactory.php:129
 #: themes/default/templates/components/style-guide/examples/messages.twig:11
 #: themes/default/templates/components/style-guide/examples/toasts.twig:6
 #: modules/johncms/online/templates/public/components/ip-details.twig:72
@@ -1167,23 +1172,23 @@ msgstr "La sessione è scaduta"
 msgid "Reload the page and submit the form again."
 msgstr "Ricarica la pagina e invia di nuovo il modulo."
 
-#: system/src/Http/ExceptionResponseFactory.php:129
+#: system/src/Http/ExceptionResponseFactory.php:130
 msgid "You are not allowed to open this page."
 msgstr "Non hai i permessi per aprire questa pagina."
 
-#: system/src/Http/ExceptionResponseFactory.php:155
+#: system/src/Http/ExceptionResponseFactory.php:156
 msgid "The action was not confirmed"
 msgstr "L’azione non è stata confermata"
 
-#: system/src/Http/ExceptionResponseFactory.php:156
+#: system/src/Http/ExceptionResponseFactory.php:157
 msgid "Nothing was changed. Reload the page and try again."
 msgstr "Non è stata apportata alcuna modifica. Ricarica la pagina e riprova."
 
-#: system/src/Http/ExceptionResponseFactory.php:196
+#: system/src/Http/ExceptionResponseFactory.php:197
 msgid "Bad Request"
 msgstr "Richiesta non valida"
 
-#: system/src/Http/ExceptionResponseFactory.php:211
+#: system/src/Http/ExceptionResponseFactory.php:212
 msgid "The operation was committed, but follow-up actions failed. Check the logs and rebuild derived data; do not repeat the operation."
 msgstr "L’operazione è stata completata, ma alcune azioni successive non sono riuscite. Controlla i log e rigenera i dati derivati; non ripetere l’operazione."
 
@@ -1303,6 +1308,14 @@ msgstr "Semplice"
 msgid "For administration"
 msgstr "Per l’amministrazione"
 
+#: system/src/System/i18n/LanguageName.php:71
+msgid "Simplified Chinese"
+msgstr ""
+
+#: system/src/System/i18n/LanguageName.php:72
+msgid "Traditional Chinese"
+msgstr ""
+
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
 msgstr "Minuti (max. 60)"
@@ -1368,7 +1381,7 @@ msgstr "Donna"
 msgid "The nickname needs at least one letter or digit"
 msgstr "Il nickname deve contenere almeno una lettera o una cifra"
 
-#: system/src/Users/UserPlaceFormatter.php:73
+#: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
 msgstr "In una pagina del sito"
 
@@ -1526,6 +1539,11 @@ msgstr "Genera il codice dal nome"
 #: themes/default/templates/admin/components/ui/slug-field.twig:20
 msgid "Updating the code..."
 msgstr "Aggiornamento del codice..."
+
+#: themes/default/templates/admin/pages/result.twig:21
+#: themes/default/templates/pages/result.twig:19
+msgid "Back"
+msgstr "Indietro"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -2018,6 +2036,12 @@ msgstr "Esempio di tabella con una riga evidenziata."
 #: themes/default/templates/pages/style-guide.twig:31
 msgid "Buttons"
 msgstr "Pulsanti"
+
+#: themes/default/templates/components/toasts.twig:7
+#: modules/johncms/notifications/templates/public/panel.twig:17
+#: modules/johncms/online/templates/public/layout.twig:32
+msgid "Close"
+msgstr "Chiudi"
 
 #: themes/default/templates/emails/changed-email-notification.twig:9
 #: themes/default/templates/emails/changed-email-notification.txt.twig:9

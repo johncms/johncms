@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Georgian\n"
 "Language: ka_GE\n"
-"PO-Revision-Date: 2026-12-13 13:40\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/notifications/src/Application/Controllers/ClearController.php:32
 msgid "Notifications are cleared!"

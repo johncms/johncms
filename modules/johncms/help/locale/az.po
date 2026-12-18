@@ -11,11 +11,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Azerbaijani\n"
 "Language: az_AZ\n"
-"PO-Revision-Date: 2026-12-13 13:40\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:42
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:46
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:49
 msgid "For administration"
 msgstr "Adminstrasiya üçün"
 
@@ -24,14 +24,14 @@ msgid "Access forbidden"
 msgstr "Giriş qadağandır"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:52
-#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:31
-#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:50
-#: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:29
-#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:36
+#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:34
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:53
+#: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:32
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:38
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:53
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:63
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:38
-#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:53
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:41
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:56
 #: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
 msgstr "Məlumat, suallar və cavablar"
@@ -40,55 +40,55 @@ msgstr "Məlumat, suallar və cavablar"
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:54
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:64
-#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:36
-#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:54
-#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:64
+#: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:39
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:57
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:67
 msgid "Smiles"
 msgstr "Smayllar"
 
-#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:29
-#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:51
-#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:60
+#: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:32
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:54
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:63
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
 msgstr "Avatar"
 
-#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:38
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
-#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:41
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:44
 msgid "Wrong data"
 msgstr "Səhv məlumatlar"
 
-#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:40
-#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:43
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:43
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:46
 msgid "The directory does not exist"
 msgstr "Kataloq mövcud deyil"
 
-#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:42
+#: modules/johncms/help/src/Application/Controllers/AvatarListController.php:45
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:39
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:55
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:89
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:44
-#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:45
+#: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:48
 msgid "Back"
 msgstr "Geri"
 
-#: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:27
-#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:52
+#: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:30
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:55
 msgid "Forum rules"
 msgstr "Forumun qaydaları"
 
-#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:53
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:56
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:61
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:64
 msgid "Ready-made pictures for the photo of your profile"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:62
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:65
 #: modules/johncms/help/templates/public/avatar-list.twig:17
 #: modules/johncms/help/templates/public/catalog.twig:20
 #, php-format
@@ -97,15 +97,15 @@ msgid_plural "%s avatars"
 msgstr[0] ""
 msgstr[1] ""
 
-#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:68
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:71
 msgid "Smilies"
 msgstr "Smayllar"
 
-#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:69
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:72
 msgid "Smilies for messages and your own set of favourites"
 msgstr ""
 
-#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:70
+#: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:73
 #: modules/johncms/help/templates/public/catalog.twig:22
 #: modules/johncms/help/templates/public/smilies-list.twig:20
 #, php-format

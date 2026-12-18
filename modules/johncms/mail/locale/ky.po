@@ -11,21 +11,21 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-12-13 13:46\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:27
 msgid "User blocked successfully"
 msgstr "Колдонуучу ийгиликтүү бөгөттөлдү"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:23
-#: modules/johncms/mail/src/Application/Controllers/ChatController.php:194
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:200
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:32
 msgid "My Account"
 msgstr "Жеке кабинет"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:24
-#: modules/johncms/mail/src/Application/Controllers/ChatController.php:195
 #: modules/johncms/mail/src/Application/Controllers/ChatController.php:201
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:207
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:33
 #: modules/johncms/mail/src/Application/Notifications/NewMailNotificationProvider.php:28
 #: modules/johncms/mail/templates/public/chat.twig:48
@@ -239,7 +239,7 @@ msgstr "Билдирүү жок кылынды"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:29
 msgid "File"
-msgstr ""
+msgstr "Файл"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:34
 msgid "unread"

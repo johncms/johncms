@@ -150,8 +150,6 @@
       'Enter old password' => 'Nhập vào mật khẩu cũ',
       'Enter new password' => 'Nhập vào mật khẩu mới',
       'Repeat password' => 'Nhập lại mật khẩu',
-      'IP address' => 'Địa chỉ IP',
-      'Last activity' => 'Lần hoạt động cuối',
       'Time settings' => 'Đặt thời gian',
       'Shift of time' => 'Sự thay đổi của thời gian',
       'System time' => 'Hệ thống thời gian',

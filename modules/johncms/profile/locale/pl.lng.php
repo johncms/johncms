@@ -140,8 +140,6 @@
       'Enter old password' => 'Wpisz stare hasło',
       'Enter new password' => 'Wprowadź nowe hasło',
       'Repeat password' => 'Powtórz hasło',
-      'IP address' => 'Adres IP',
-      'Last activity' => 'Ostatnia aktywność',
       'Time settings' => 'Ustawienia czasu',
       'Shift of time' => 'Cofanie czasu',
       'System time' => 'Czas systemu',

@@ -6,6 +6,7 @@
     '' => 
     array (
       'Continue' => 'Lanjutkan',
+      'E-mail' => 'Email',
     ),
   ),
 );

@@ -9,6 +9,7 @@
       'Cancel' => 'Atšaukti',
       'Delete' => 'Ištrinti',
       'Title' => 'Tema',
+      'Active' => 'Aktyvus',
       'The list is empty' => 'Sąrašas tuščias',
       'Status' => 'Būsena',
       'Actions' => 'Veiksmai',

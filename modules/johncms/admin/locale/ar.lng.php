@@ -5,7 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => 'الغاء',
       'Admin Panel' => 'لوحة الادارة',
       'Mail' => 'البريـــد',
       'Users' => 'الاعضاء',
@@ -24,6 +23,7 @@
       'Settings' => 'الإعدادات',
       'Smilies' => 'الابتسامات',
       'Language Settings' => 'إعدادات اللغة',
+      'Cancel' => 'الغاء',
       'Save' => 'حفظ',
       'Languages' => 'اللغات',
       'Online' => 'متصل',
@@ -171,6 +171,7 @@
       'Year' => 'سنة',
       'Phone number' => 'رقم الهاتف',
       'Admin Notes' => 'ملاحظات المشرف',
+      'Last activity' => 'آخر نشاط',
       'Active' => 'نشط',
       'Guestbook' => 'سجل الزوار',
       'History' => 'السّجل',

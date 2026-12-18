@@ -11,9 +11,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
-#: modules/johncms/homepage/templates/public/index.twig:37
+#: modules/johncms/homepage/templates/public/index.twig:47
 msgid "Site sections"
 msgstr ""
 

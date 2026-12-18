@@ -5,7 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => '取消',
       'Admin Panel' => '管理面板',
       'Mail' => '郵件',
       'Users' => '使用者',
@@ -29,6 +28,7 @@
       'Language Settings' => '語言設定',
       'System check' => '系統檢查',
       'Maintenance' => '維護',
+      'Cancel' => '取消',
       'Save' => '儲存',
       'Languages' => '語言',
       'Online' => '線上',
@@ -214,6 +214,7 @@
       'Year' => '年份',
       'Phone number' => '電話號碼',
       'Admin Notes' => '管理員備註',
+      'Last activity' => '最後活動',
       'Active' => '啟用',
       'Guestbook' => '留言板',
       'History' => '歷史紀錄',

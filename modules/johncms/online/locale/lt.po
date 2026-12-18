@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Lithuanian\n"
 "Language: lt_LT\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:28
 #: modules/johncms/online/src/Application/FiltersBuilder.php:25
@@ -21,10 +21,10 @@ msgstr "Svečiai"
 
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:30
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:41
-#: modules/johncms/online/src/Application/Controllers/HistoryController.php:30
-#: modules/johncms/online/src/Application/Controllers/HistoryController.php:41
-#: modules/johncms/online/src/Application/Controllers/IndexController.php:30
-#: modules/johncms/online/src/Application/Controllers/IndexController.php:41
+#: modules/johncms/online/src/Application/Controllers/HistoryController.php:33
+#: modules/johncms/online/src/Application/Controllers/HistoryController.php:44
+#: modules/johncms/online/src/Application/Controllers/IndexController.php:33
+#: modules/johncms/online/src/Application/Controllers/IndexController.php:44
 #: modules/johncms/online/src/Application/Controllers/IpController.php:31
 #: modules/johncms/online/src/Application/Controllers/IpController.php:42
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
@@ -32,12 +32,12 @@ msgstr "Svečiai"
 msgid "Online"
 msgstr "Prisijungę"
 
-#: modules/johncms/online/src/Application/Controllers/HistoryController.php:28
+#: modules/johncms/online/src/Application/Controllers/HistoryController.php:31
 #: modules/johncms/online/src/Application/FiltersBuilder.php:21
 msgid "History"
 msgstr "Istorija"
 
-#: modules/johncms/online/src/Application/Controllers/IndexController.php:28
+#: modules/johncms/online/src/Application/Controllers/IndexController.php:31
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Who is online?"
 msgstr "Kas Prisijungę?"

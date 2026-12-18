@@ -105,6 +105,7 @@
       'Delete a topic for good' => 'Удалять тему безвозвратно',
       'Delete a post for good' => 'Удалять сообщение безвозвратно',
       'Fill in the keywords and the description of a topic' => 'Заполнять ключевые слова и описание темы',
+      'Manage the sections of the forum in the panel' => 'Управлять разделами форума в панели',
       'Delete a forum section with everything in it' => 'Удалять раздел форума вместе со всем содержимым',
       'Empty the lists of hidden topics and posts' => 'Очищать списки скрытых тем и сообщений',
       'Text is too short' => 'Слишком короткий текст',
@@ -439,7 +440,6 @@
       'Start the first one.' => 'Начните первую.',
       'Users' => 'Пользователи',
       'Guests' => 'Гости',
-      'Manage the sections of the forum in the panel' => 'Управлять разделами форума в панели',
     ),
   ),
 );

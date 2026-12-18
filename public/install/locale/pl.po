@@ -11,29 +11,29 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Polish\n"
 "Language: pl_PL\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
-#: public/install/index.php:91
+#: public/install/index.php:95
 #: public/install/steps/step_1.php:21
 msgid "Preparing for installation"
 msgstr "Przygotowywanie do instalacji"
 
-#: public/install/index.php:96
+#: public/install/index.php:100
 #: public/install/steps/step_2.php:21
 msgid "Checking parameters"
 msgstr "Sprawdzanie parametrów"
 
-#: public/install/index.php:101
+#: public/install/index.php:105
 #: public/install/steps/step_3.php:24
 msgid "Database"
 msgstr "Baza danych"
 
-#: public/install/index.php:106
-#: public/install/steps/step_4.php:39
+#: public/install/index.php:110
+#: public/install/steps/step_4.php:40
 msgid "Setting"
 msgstr "Ustawienie"
 
-#: public/install/index.php:111
+#: public/install/index.php:115
 msgid "Completion"
 msgstr "Ukończenie"
 
@@ -74,11 +74,11 @@ msgstr "Nieprawidłowy użytkownik bazy danych lub hasło"
 msgid "Database does not exist"
 msgstr "Baza danych nie istnieje"
 
-#: public/install/steps/step_4.php:65
+#: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
 msgstr ""
 
-#: public/install/steps/step_4.php:201
+#: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
 msgstr "BŁĄD: Nie można zapisać system.local.php"
 

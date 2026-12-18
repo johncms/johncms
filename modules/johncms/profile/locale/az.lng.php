@@ -148,8 +148,6 @@
       'Enter old password' => 'Yazın köhnə parol',
       'Enter new password' => 'Yeni şifrəni daxil edin',
       'Repeat password' => 'Şifrəni təkrarla',
-      'IP address' => 'IP-ünvan',
-      'Last activity' => 'Son Aktivlik',
       'Time settings' => 'Stil variantları',
       'Shift of time' => 'Shift vaxt',
       'System time' => 'Sistemli Vaxt',

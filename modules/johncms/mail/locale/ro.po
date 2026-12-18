@@ -11,21 +11,21 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Romanian\n"
 "Language: ro_RO\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:27
 msgid "User blocked successfully"
 msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:23
-#: modules/johncms/mail/src/Application/Controllers/ChatController.php:194
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:200
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:32
 msgid "My Account"
 msgstr "Contul meu"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:24
-#: modules/johncms/mail/src/Application/Controllers/ChatController.php:195
 #: modules/johncms/mail/src/Application/Controllers/ChatController.php:201
+#: modules/johncms/mail/src/Application/Controllers/ChatController.php:207
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:33
 #: modules/johncms/mail/src/Application/Notifications/NewMailNotificationProvider.php:28
 #: modules/johncms/mail/templates/public/chat.twig:48

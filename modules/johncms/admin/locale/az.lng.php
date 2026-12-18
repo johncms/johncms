@@ -5,7 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => 'Ləğv Et',
       'Admin Panel' => 'Admin Paneli',
       'Mail' => 'Mesaj',
       'Users' => 'İstifadəçilər',
@@ -22,6 +21,7 @@
       'Settings' => 'Parametrlər',
       'Smilies' => 'Smayllar',
       'Language Settings' => 'Dil Ayarları',
+      'Cancel' => 'Ləğv Et',
       'Save' => 'Saxla',
       'Languages' => 'Dil',
       'Online' => 'Xətdə',
@@ -167,6 +167,7 @@
       'Year' => 'İl',
       'Phone number' => 'Telefon nömrəsi ( Yazmayada bilərsiniz) ',
       'Admin Notes' => 'Admin Qeydi',
+      'Last activity' => 'Son Aktivlik',
       'Active' => 'Aktiv',
       'Guestbook' => 'Qonaq kitabı',
       'History' => 'Tarix',

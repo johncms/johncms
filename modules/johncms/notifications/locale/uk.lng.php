@@ -10,6 +10,7 @@
       'Settings saved!' => 'Налаштування збережено!',
       'Clear notifications' => 'Очистити сповіщення',
       'Clear all' => 'Очистити все',
+      'New' => 'Нові',
       'Settings' => 'Налаштування',
       'Display the number of unread messages in the forum' => 'Показувати кількість непрочитаних повідомлень на форумі',
       'Save' => 'Зберегти',

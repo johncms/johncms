@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-12-13 13:40\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: themes/default/templates/components/site-topbar.twig:20
 #: themes/default/templates/components/site-topbar.twig:39
@@ -289,11 +289,11 @@ msgstr ""
 msgid "My Devices"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:67
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:79
 msgid "The device has been signed out"
 msgstr ""
 
-#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:82
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:94
 #, php-format
 msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
@@ -453,6 +453,15 @@ msgstr ""
 #: modules/johncms/profile/templates/public/karma.twig:52
 #: modules/johncms/profile/templates/public/karma.twig:54
 msgid "Delete"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:75
+msgid "Signed in with a password"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:80
+#, php-format
+msgid "Signed in through %s"
 msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
@@ -897,44 +906,45 @@ msgstr ""
 msgid "Repeat password"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/sessions.twig:18
+#: modules/johncms/profile/templates/public/sessions.twig:51
 msgid "Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it."
 msgstr ""
 
-#: modules/johncms/profile/templates/public/sessions.twig:27
-msgid "Unknown device"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/sessions.twig:29
+#: modules/johncms/profile/templates/public/sessions.twig:56
 msgid "This device"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/sessions.twig:33
-msgid "IP address"
+#: modules/johncms/profile/templates/public/sessions.twig:64
+msgid "Other devices"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/sessions.twig:34
-msgid "Last activity"
+#: modules/johncms/profile/templates/public/sessions.twig:70
+msgid "Sign out on all other devices"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:77
+msgid "No other devices"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:78
+msgid "Your account is not signed in anywhere else."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:21
+msgid "Unknown device"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:32
+msgid "Active now"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/sessions.twig:35
 msgid "Signed in"
 msgstr ""
 
-#: modules/johncms/profile/templates/public/sessions.twig:42
+#: modules/johncms/profile/templates/public/sessions.twig:40
+msgctxt "device"
 msgid "Sign out"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/sessions.twig:42
-msgid "Close"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/sessions.twig:48
-msgid "No active devices"
-msgstr ""
-
-#: modules/johncms/profile/templates/public/sessions.twig:56
-msgid "Sign out on all other devices"
 msgstr ""
 
 #: modules/johncms/profile/templates/public/settings.twig:25

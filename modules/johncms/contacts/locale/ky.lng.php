@@ -14,6 +14,8 @@
       'Processed' => 'Иштетилген',
       'The message is marked as processed' => 'Билдирүү иштетилди деп белгиленди',
       'Message from %s' => '%sден келген билдирүү',
+      'ERROR: Can not write file `system.local.php`' => 'КАТА: `system.local.php` файлын жазуу мүмкүн эмес',
+      'You must accept the consent to continue' => 'Улантуу үчүн макулдукту кабыл алышыңыз керек',
       'Are you sure you want to delete this message?' => 'Бул билдирүүнү чын эле өчүрөсүзбү?',
       'Cancel' => 'Жокко чыгаруу',
       'Delete' => 'Өчүрүү',

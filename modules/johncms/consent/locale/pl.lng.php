@@ -9,6 +9,7 @@
       'Cancel' => 'Anuluj',
       'Delete' => 'Usuń',
       'Title' => 'Tytuł',
+      'Active' => 'Aktywne',
       'The list is empty' => 'Lista jest pusta',
       'Actions' => 'Akcje',
       'Edit' => 'Edytuj',

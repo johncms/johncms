@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: themes/default/templates/components/site-topbar.twig:20
 #: themes/default/templates/components/site-topbar.twig:39
@@ -295,11 +295,11 @@ msgstr "Для пользователя %s были установлены на�
 msgid "My Devices"
 msgstr "Мои устройства"
 
-#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:67
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:79
 msgid "The device has been signed out"
 msgstr "Устройство отключено"
 
-#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:82
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:94
 #, php-format
 msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
@@ -462,6 +462,15 @@ msgstr "Изменить"
 #: modules/johncms/profile/templates/public/karma.twig:54
 msgid "Delete"
 msgstr "Удалить"
+
+#: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:75
+msgid "Signed in with a password"
+msgstr "Вход по паролю"
+
+#: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:80
+#, php-format
+msgid "Signed in through %s"
+msgstr "Вход через %s"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
@@ -905,45 +914,46 @@ msgstr "Введите новый пароль"
 msgid "Repeat password"
 msgstr "Повторите пароль"
 
-#: modules/johncms/profile/templates/public/sessions.twig:18
+#: modules/johncms/profile/templates/public/sessions.twig:51
 msgid "Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it."
 msgstr "Здесь показаны устройства, на которых сейчас выполнен вход в ваш аккаунт. Если какое-то из них вам незнакомо, отключите его."
 
-#: modules/johncms/profile/templates/public/sessions.twig:27
-msgid "Unknown device"
-msgstr "Неизвестное устройство"
-
-#: modules/johncms/profile/templates/public/sessions.twig:29
+#: modules/johncms/profile/templates/public/sessions.twig:56
 msgid "This device"
 msgstr "Это устройство"
 
-#: modules/johncms/profile/templates/public/sessions.twig:33
-msgid "IP address"
-msgstr "IP-адрес"
+#: modules/johncms/profile/templates/public/sessions.twig:64
+msgid "Other devices"
+msgstr "Другие устройства"
 
-#: modules/johncms/profile/templates/public/sessions.twig:34
-msgid "Last activity"
-msgstr "Последняя активность"
+#: modules/johncms/profile/templates/public/sessions.twig:70
+msgid "Sign out on all other devices"
+msgstr "Выйти на всех других устройствах"
+
+#: modules/johncms/profile/templates/public/sessions.twig:77
+msgid "No other devices"
+msgstr "Других устройств нет"
+
+#: modules/johncms/profile/templates/public/sessions.twig:78
+msgid "Your account is not signed in anywhere else."
+msgstr "Ваш аккаунт больше нигде не авторизован."
+
+#: modules/johncms/profile/templates/public/sessions.twig:21
+msgid "Unknown device"
+msgstr "Неизвестное устройство"
+
+#: modules/johncms/profile/templates/public/sessions.twig:32
+msgid "Active now"
+msgstr "Активен сейчас"
 
 #: modules/johncms/profile/templates/public/sessions.twig:35
 msgid "Signed in"
 msgstr "Вход выполнен"
 
-#: modules/johncms/profile/templates/public/sessions.twig:42
+#: modules/johncms/profile/templates/public/sessions.twig:40
+msgctxt "device"
 msgid "Sign out"
 msgstr "Выйти"
-
-#: modules/johncms/profile/templates/public/sessions.twig:42
-msgid "Close"
-msgstr "Отключить"
-
-#: modules/johncms/profile/templates/public/sessions.twig:48
-msgid "No active devices"
-msgstr "Активных устройств нет"
-
-#: modules/johncms/profile/templates/public/sessions.twig:56
-msgid "Sign out on all other devices"
-msgstr "Выйти на всех других устройствах"
 
 #: modules/johncms/profile/templates/public/settings.twig:25
 msgid "Time settings"
@@ -1209,24 +1219,3 @@ msgstr[3] "%s адреса"
 msgid "Admin Notes"
 msgstr "Заметки Администратора"
 
-msgid "Signed in with a password"
-msgstr "Вход по паролю"
-
-msgid "Signed in through %s"
-msgstr "Вход через %s"
-
-msgctxt "device"
-msgid "Sign out"
-msgstr "Выйти"
-
-msgid "Active now"
-msgstr "Активен сейчас"
-
-msgid "Other devices"
-msgstr "Другие устройства"
-
-msgid "No other devices"
-msgstr "Других устройств нет"
-
-msgid "Your account is not signed in anywhere else."
-msgstr "Ваш аккаунт больше нигде не авторизован."

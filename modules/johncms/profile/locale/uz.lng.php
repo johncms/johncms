@@ -141,8 +141,6 @@
       'Enter old password' => 'Eski parolni kiriting',
       'Enter new password' => 'Yangi parol kiriting',
       'Repeat password' => 'Parolni qaytaring',
-      'IP address' => 'IP manzil:',
-      'Last activity' => 'Oxirgi faollik',
       'Time settings' => 'Soatni sozlash',
       'Shift of time' => 'Vaqt O\'zgarishi',
       'System time' => 'Tizim vaqti',

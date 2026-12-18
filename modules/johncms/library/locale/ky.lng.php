@@ -93,6 +93,7 @@
       'Articles' => 'Макалалар',
       'Up' => 'Жогору',
       'Down' => 'Төмөн',
+      'Collections' => 'Жыйнактар',
       'Approve all' => 'Баарын бекитүү',
       'No articles pending moderation.' => 'Модерацияны күтүп жаткан макалалар жок.',
       'Approve' => 'Ырастоо',

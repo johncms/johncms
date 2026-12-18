@@ -9,6 +9,7 @@
       'Cancel' => 'Ləğv Et',
       'Delete' => 'Sil',
       'Title' => 'Başlıq',
+      'Active' => 'Aktiv',
       'The list is empty' => 'Siyahı boşdur',
       'Status' => 'Vəziyyət',
       'Actions' => 'Fəaliyyət',

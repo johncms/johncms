@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-12-13 13:46\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentDeleteController.php:35
 msgid "Record deleted"
@@ -26,6 +26,7 @@ msgstr "Макулдукту өчүрүү"
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:108
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentListController.php:32
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentLogController.php:33
+#: modules/johncms/consent/src/Application/Services/ConsentPermissions.php:29
 msgid "Consents"
 msgstr "Макулдуктар"
 
@@ -67,6 +68,10 @@ msgstr ""
 #: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:67
 msgid "Cookie banner"
 msgstr "Куки-баннер"
+
+#: modules/johncms/consent/src/Application/Services/ConsentPermissions.php:28
+msgid "Manage the consents and the cookie banner"
+msgstr ""
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:31
 msgid "Banner text"

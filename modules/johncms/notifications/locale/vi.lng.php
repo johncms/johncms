@@ -10,6 +10,7 @@
       'Settings saved!' => 'Cài đặt đã được lưu!',
       'Clear notifications' => 'Xóa thông báo',
       'Clear all' => 'Xoá tất cả các bài viết',
+      'New' => 'Mới',
       'Settings' => 'Cài đặt',
       'Display the number of unread messages in the forum' => 'Hiển thị số tin chưa đọc trong diễn đàn',
       'Save' => 'Lưu',

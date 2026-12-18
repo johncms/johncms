@@ -10,6 +10,7 @@
       'Settings saved!' => 'Орнотуулар сакталды!',
       'Clear notifications' => 'Эскертмелерди тазалоо',
       'Clear all' => 'Баарын тазалоо',
+      'New' => 'Жаңы',
       'Settings' => 'Орнотуулар',
       'Display the number of unread messages in the forum' => 'Форумда окула элек билдирүүлөрдүн санын көрсөтүү',
       'Save' => 'Сактоо',

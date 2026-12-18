@@ -29,6 +29,7 @@
       'Technology' => '"Texnologiya"',
       'Cancel' => 'Ləğv Et',
       'Description' => 'Açıqlama',
+      'Active' => 'Aktiv',
       'Actions' => 'Fəaliyyət',
       'Total:' => 'Ümumi',
       'Yes' => 'Bəli',

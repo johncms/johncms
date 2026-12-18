@@ -152,8 +152,6 @@
       'Enter old password' => '請輸入舊密碼',
       'Enter new password' => '請輸入新密碼',
       'Repeat password' => '再次輸入密碼',
-      'IP address' => 'IP 位址',
-      'Last activity' => '最後活動',
       'Time settings' => '時間設定',
       'Shift of time' => '時差',
       'System time' => '系統時間',

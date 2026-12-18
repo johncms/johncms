@@ -10,6 +10,7 @@
       'Settings saved!' => 'Setări salvate!',
       'Clear notifications' => 'Ștergeți notificările',
       'Clear all' => 'Sterge tot',
+      'New' => 'Noi',
       'Settings' => 'Setari',
       'Display the number of unread messages in the forum' => 'Afișează numărul de mesaje necitite în forum',
       'Save' => 'Salveaza',

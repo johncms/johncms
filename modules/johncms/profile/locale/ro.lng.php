@@ -143,8 +143,6 @@
       'Enter old password' => 'Introdu parola veche',
       'Enter new password' => 'Introdu parola noua',
       'Repeat password' => 'Repeta parola',
-      'IP address' => 'Adresa IP',
-      'Last activity' => 'Ultima activitate',
       'Time settings' => 'Setari de timp',
       'Shift of time' => 'Schimbari ale timpului',
       'System time' => 'Timpul Sistemului',

@@ -31,6 +31,7 @@
       'Technology' => 'Texnologiya',
       'Cancel' => 'Bekor qilish',
       'Description' => 'Tavsif',
+      'Active' => 'Faol',
       'Actions' => 'Harakatlar',
       'Total:' => 'Umumiy',
       'Yes' => 'Ha',

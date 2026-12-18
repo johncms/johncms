@@ -5,9 +5,11 @@
   array (
     '' => 
     array (
+      'ERROR: Can not write file `system.local.php`' => 'GREŠKA: Nije moguće upisati datoteku `system.local.php`',
+      'Settings are saved successfully' => 'Podešavanja su uspešno sačuvana',
+      'Delete' => 'Obriši',
       'Search' => 'Pretraga',
       'Title' => 'Naslov',
-      'Delete' => 'Obriši',
     ),
   ),
 );

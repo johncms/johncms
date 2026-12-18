@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-12-13 13:46\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/album/src/Application/CommentFeed/AlbumCommentFeedSource.php:51
 #: modules/johncms/album/src/Application/Controllers/AlbumIndexController.php:36
@@ -21,8 +21,8 @@ msgstr ""
 msgid "Photo albums"
 msgstr ""
 
-#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:72
-#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:86
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:75
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:89
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:65
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:62
 #: modules/johncms/album/templates/public/edit-photo.twig:6
@@ -30,7 +30,7 @@ msgstr ""
 msgid "Photo"
 msgstr "Фото"
 
-#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:80
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:83
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:32
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:62
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:162
@@ -50,7 +50,7 @@ msgstr "Фото"
 msgid "Albums"
 msgstr "Альбомдор"
 
-#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:82
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:85
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:163
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:62
@@ -63,7 +63,7 @@ msgstr "Альбомдор"
 msgid "Your albums"
 msgstr "Альбомдоруңуз"
 
-#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:82
+#: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:85
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:163
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:62

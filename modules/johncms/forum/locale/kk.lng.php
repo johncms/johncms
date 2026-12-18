@@ -105,6 +105,7 @@
       'Delete a topic for good' => 'Тақырыпты біржола жою',
       'Delete a post for good' => 'Жазбаны біржола жою',
       'Fill in the keywords and the description of a topic' => 'Тақырыптың түйін сөздері мен сипаттамасын толтыру',
+      'Manage the sections of the forum in the panel' => 'Форум бөлімдерін панельде басқару',
       'Delete a forum section with everything in it' => 'Форум бөлімін ішіндегінің бәрімен бірге жою',
       'Empty the lists of hidden topics and posts' => 'Жасырын тақырыптар мен жазбалар тізімдерін тазарту',
       'Text is too short' => 'Мәтін тым қысқа',
@@ -421,7 +422,6 @@
       'Start the first one.' => 'Алғашқы тақырыпты бастаңыз.',
       'Users' => 'Пайдаланушылар',
       'Guests' => 'Қонақтар',
-      'Manage the sections of the forum in the panel' => 'Форум бөлімдерін панельде басқару',
     ),
   ),
 );

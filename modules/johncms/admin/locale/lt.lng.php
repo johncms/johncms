@@ -5,7 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => 'Atšaukti',
       'Admin Panel' => 'Administratoriaus panele',
       'Mail' => 'Paštas',
       'Users' => 'Vartotojai',
@@ -22,6 +21,7 @@
       'Settings' => 'Nustatymai',
       'Smilies' => 'Šypsenėlės',
       'Language Settings' => 'Kalbos Parametrai',
+      'Cancel' => 'Atšaukti',
       'Save' => 'Išsaugoti',
       'Online' => 'Prisijungę',
       'Delete' => 'Ištrinti',
@@ -162,6 +162,7 @@
       'Month' => 'Mėnuo',
       'Year' => 'Metai',
       'Phone number' => 'Telefono numeris',
+      'Last activity' => 'Paskutinis aktyvumas',
       'Active' => 'Aktyvus',
       'Guestbook' => 'Svečių Knyga',
       'History' => 'Istorija',

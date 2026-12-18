@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kazakh\n"
 "Language: kk_KZ\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -168,7 +168,7 @@ msgid "Watching the photo album"
 msgstr "Фотоальбомды қарау"
 
 #: config/places.global.php:16
-#: system/src/Auth/Authorization/CorePermissions.php:103
+#: system/src/Auth/Authorization/CorePermissions.php:116
 msgid "Users"
 msgstr "Пайдаланушылар"
 
@@ -231,111 +231,112 @@ msgstr "Пайдаланушылар тізімі"
 msgid "Who is online?"
 msgstr "Кім желіде?"
 
-#: modules/johncms/notifications/templates/public/panel.twig:17
-#: themes/default/templates/components/toasts.twig:7
-#: modules/johncms/online/templates/public/layout.twig:32
-msgid "Close"
-msgstr "Жабу"
-
-#: themes/default/templates/admin/pages/result.twig:21
-#: themes/default/templates/pages/result.twig:19
-msgid "Back"
-msgstr "Артқа"
-
-#: system/src/Auth/Authorization/CorePermissions.php:101
+#: system/src/Auth/Authorization/CorePermissions.php:114
 msgid "Admin panel"
 msgstr "Басқару панелі"
 
-#: system/src/Auth/Authorization/CorePermissions.php:102
+#: system/src/Auth/Authorization/CorePermissions.php:115
 #: system/src/Users/Bans/BanManager.php:84
 msgid "System"
 msgstr "Жүйе"
 
-#: system/src/Auth/Authorization/CorePermissions.php:119
+#: system/src/Auth/Authorization/CorePermissions.php:132
 msgid "Access the admin panel"
 msgstr "Әкімші панеліне кіру"
 
-#: system/src/Auth/Authorization/CorePermissions.php:126
+#: system/src/Auth/Authorization/CorePermissions.php:141
 msgid "Change system settings"
 msgstr "Жүйе баптауларын өзгерту"
 
-#: system/src/Auth/Authorization/CorePermissions.php:132
+#: system/src/Auth/Authorization/CorePermissions.php:147
 msgid "Manage roles and permissions"
 msgstr "Рөлдер мен рұқсаттарды басқару"
 
-#: system/src/Auth/Authorization/CorePermissions.php:139
+#: system/src/Auth/Authorization/CorePermissions.php:154
 msgid "See error details and the developer panel"
 msgstr "Қате мәліметтері мен әзірлеуші панелін көру"
 
-#: system/src/Auth/Authorization/CorePermissions.php:146
+#: system/src/Auth/Authorization/CorePermissions.php:161
 msgid "Post without waiting out the full antiflood delay"
 msgstr "Антифлуд кідірісін толық күтпей жазу"
 
-#: system/src/Auth/Authorization/CorePermissions.php:153
+#: system/src/Auth/Authorization/CorePermissions.php:168
 msgid "Use the smilies kept for the staff"
 msgstr "Қызметкерлерге арналған смайлдарді пайдалану"
 
-#: system/src/Auth/Authorization/CorePermissions.php:160
+#: system/src/Auth/Authorization/CorePermissions.php:175
 msgid "Moderate the comments of the modules"
 msgstr "Модульдердегі пікірлерді басқару"
 
-#: system/src/Auth/Authorization/CorePermissions.php:167
+#: system/src/Auth/Authorization/CorePermissions.php:182
 msgid "Mention people without the hourly limit and the account age limit"
 msgstr "Адамдарды сағаттық және тіркелгі жасына қатысты лимиттерсіз атап өту"
 
-#: system/src/Auth/Authorization/CorePermissions.php:175
+#: system/src/Auth/Authorization/CorePermissions.php:190
 msgid "Install and remove modules"
 msgstr "Модульдерді орнату және алып тастау"
 
-#: system/src/Auth/Authorization/CorePermissions.php:181
+#: system/src/Auth/Authorization/CorePermissions.php:196
 msgid "See where a visitor is on the site and where they came from"
 msgstr "Келушінің сайттың қай жерінде екенін және қайдан келгенін көру"
 
-#: system/src/Auth/Authorization/CorePermissions.php:188
+#: system/src/Auth/Authorization/CorePermissions.php:203
 msgid "Browse the site as another user"
 msgstr "Сайтты басқа пайдаланушы ретінде қарау"
 
-#: system/src/Auth/Authorization/CorePermissions.php:195
+#: system/src/Auth/Authorization/CorePermissions.php:210
+msgid "Open the list and the cards of the accounts in the panel"
+msgstr "Панельдегі тіркелгілер тізімі мен карточкаларын ашу"
+
+#: system/src/Auth/Authorization/CorePermissions.php:217
+msgid "Approve and remove the registrations waiting for a moderator"
+msgstr "Модератор мақұлдауын күтіп тұрған тіркелулерді мақұлдау және жою"
+
+#: system/src/Auth/Authorization/CorePermissions.php:224
+msgid "Open the list of the bans of the whole site"
+msgstr "Бүкіл сайт бұғаттауларының тізімін ашу"
+
+#: system/src/Auth/Authorization/CorePermissions.php:231
 msgid "Open an account awaiting confirmation"
 msgstr "Растауды күтіп тұрған тіркелгіні ашу"
 
-#: system/src/Auth/Authorization/CorePermissions.php:202
+#: system/src/Auth/Authorization/CorePermissions.php:238
 msgid "Edit the profile of another account"
 msgstr "Басқа тіркелгінің профилін өңдеу"
 
-#: system/src/Auth/Authorization/CorePermissions.php:209
+#: system/src/Auth/Authorization/CorePermissions.php:245
 msgid "Change the password of another account"
 msgstr "Басқа тіркелгінің құпиясөзін өзгерту"
 
-#: system/src/Auth/Authorization/CorePermissions.php:216
+#: system/src/Auth/Authorization/CorePermissions.php:252
 msgid "Reset the settings of another account"
 msgstr "Басқа тіркелгінің баптауларын қалпына келтіру"
 
-#: system/src/Auth/Authorization/CorePermissions.php:223
+#: system/src/Auth/Authorization/CorePermissions.php:259
 msgid "Read the notes the staff keep about an account"
 msgstr "Қызметкерлердің тіркелгі туралы жазбаларын оқу"
 
-#: system/src/Auth/Authorization/CorePermissions.php:230
+#: system/src/Auth/Authorization/CorePermissions.php:266
 msgid "Read the e-mail address of an account that hides it"
 msgstr "Электрондық поштасын жасырған тіркелгінің мекенжайын көру"
 
-#: system/src/Auth/Authorization/CorePermissions.php:237
+#: system/src/Auth/Authorization/CorePermissions.php:273
 msgid "Ban from the site, private messages, comments and the guestbook"
 msgstr "Сайттан, жеке хабарламалардан, пікірлерден және қонақ кітабынан бұғаттау"
 
-#: system/src/Auth/Authorization/CorePermissions.php:244
+#: system/src/Auth/Authorization/CorePermissions.php:280
 msgid "Ban from the forum"
 msgstr "Форумнан бұғаттау"
 
-#: system/src/Auth/Authorization/CorePermissions.php:251
+#: system/src/Auth/Authorization/CorePermissions.php:287
 msgid "Ban from the library"
 msgstr "Кітапханадан бұғаттау"
 
-#: system/src/Auth/Authorization/CorePermissions.php:258
+#: system/src/Auth/Authorization/CorePermissions.php:294
 msgid "Ban without an end date and lift a ban"
 msgstr "Мерзімсіз бұғаттау және бұғаттауды алу"
 
-#: system/src/Auth/Authorization/CorePermissions.php:265
+#: system/src/Auth/Authorization/CorePermissions.php:301
 msgid "Delete the record of a ban"
 msgstr "Бұғаттау жазбасын жою"
 
@@ -373,53 +374,69 @@ msgstr "Әкімшілер"
 msgid "Supervisor"
 msgstr "Супервайзер"
 
-#: system/src/Auth/Events/AuthEventType.php:56
+#: system/src/Auth/Events/AuthEventType.php:62
 msgid "Signed in"
 msgstr "Жүйеге кірді"
 
-#: system/src/Auth/Events/AuthEventType.php:57
+#: system/src/Auth/Events/AuthEventType.php:63
 msgid "Sign-in failed"
 msgstr "Кіру сәтсіз аяқталды"
 
-#: system/src/Auth/Events/AuthEventType.php:58
+#: system/src/Auth/Events/AuthEventType.php:64
 msgid "Signed out"
 msgstr "Жүйеден шықты"
 
-#: system/src/Auth/Events/AuthEventType.php:59
+#: system/src/Auth/Events/AuthEventType.php:65
 msgid "Password changed"
 msgstr "Құпиясөз өзгертілді"
 
-#: system/src/Auth/Events/AuthEventType.php:60
+#: system/src/Auth/Events/AuthEventType.php:66
 msgid "Password recovery requested"
 msgstr "Құпиясөзді қалпына келтіру сұралды"
 
-#: system/src/Auth/Events/AuthEventType.php:61
+#: system/src/Auth/Events/AuthEventType.php:67
 msgid "Password recovered"
 msgstr "Құпиясөз қалпына келтірілді"
 
-#: system/src/Auth/Events/AuthEventType.php:62
+#: system/src/Auth/Events/AuthEventType.php:68
 msgid "Device signed out"
 msgstr "Құрылғыдан шықты"
 
-#: system/src/Auth/Events/AuthEventType.php:63
+#: system/src/Auth/Events/AuthEventType.php:69
 msgid "Role granted"
 msgstr "Рөл берілді"
 
-#: system/src/Auth/Events/AuthEventType.php:64
+#: system/src/Auth/Events/AuthEventType.php:70
 msgid "Role revoked"
 msgstr "Рөл алынды"
 
-#: system/src/Auth/Events/AuthEventType.php:65
+#: system/src/Auth/Events/AuthEventType.php:71
 msgid "Started browsing as the user"
 msgstr "Пайдаланушы ретінде қарау басталды"
 
-#: system/src/Auth/Events/AuthEventType.php:66
+#: system/src/Auth/Events/AuthEventType.php:72
 msgid "Stopped browsing as the user"
 msgstr "Пайдаланушы ретінде қарау тоқтатылды"
 
-#: system/src/Auth/Events/AuthEventType.php:67
+#: system/src/Auth/Events/AuthEventType.php:73
 msgid "Action while browsing as the user"
 msgstr "Пайдаланушы ретінде қарау кезіндегі әрекет"
+
+#: system/src/Auth/Events/AuthEventType.php:74
+msgid "Signed in through a service"
+msgstr ""
+
+#: system/src/Auth/Events/AuthEventType.php:75
+msgid "Registered through a service"
+msgstr ""
+
+#: system/src/Auth/Events/AuthEventType.php:76
+msgid "Service linked"
+msgstr ""
+
+#: system/src/Auth/Events/AuthEventType.php:77
+msgid "Service unlinked"
+msgstr ""
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:87
 msgid "The sign-in was cancelled"
@@ -441,7 +458,7 @@ msgstr "Қызмет жауап бермейді, кейінірек қайта�
 msgid "The service refused the sign-in"
 msgstr "Қызмет кіруге рұқсат бермеді"
 
-#: system/src/Auth/External/AuthenticateViaExternalProviderUseCase.php:72
+#: system/src/Auth/External/AuthenticateViaExternalProviderUseCase.php:73
 msgid "This email address is already registered. Sign in with your password to link the account."
 msgstr "Бұл электрондық пошта мекенжайы тіркелген. Тіркелгіні байланыстыру үшін құпиясөзіңізбен кіріңіз."
 
@@ -462,13 +479,13 @@ msgstr "Кіру әрекетін растау мүмкін болмады, қа
 msgid "The service did not return an account identifier"
 msgstr "Қызмет тіркелгі идентификаторын қайтармады"
 
-#: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:124
+#: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:127
 #: themes/default/templates/emails/registration.twig:10
 #: themes/default/templates/emails/registration.txt.twig:10
 msgid "Registration on the website"
 msgstr "Сайтқа тіркелу"
 
-#: system/src/Auth/External/UnlinkExternalIdentityUseCase.php:47
+#: system/src/Auth/External/UnlinkExternalIdentityUseCase.php:48
 msgid "This is the only way to sign in to the account. Set a password first."
 msgstr "Бұл — тіркелгіге кірудің жалғыз жолы. Алдымен құпиясөз орнатыңыз."
 
@@ -477,7 +494,7 @@ msgstr "Бұл — тіркелгіге кірудің жалғыз жолы. А
 #: system/src/Comments/Application/CommentAccess.php:137
 #: system/src/Comments/Application/CommentAccess.php:147
 #: system/src/Http/EditorImageUploadResponder.php:103
-#: system/src/Http/ExceptionResponseFactory.php:128
+#: system/src/Http/ExceptionResponseFactory.php:129
 #: themes/default/templates/components/style-guide/examples/messages.twig:11
 #: themes/default/templates/components/style-guide/examples/toasts.twig:6
 #: modules/johncms/online/templates/public/components/ip-details.twig:72
@@ -1155,23 +1172,23 @@ msgstr "Сессияның мерзімі аяқталды"
 msgid "Reload the page and submit the form again."
 msgstr "Бетті қайта жүктеп, пішінді қайта жіберіңіз."
 
-#: system/src/Http/ExceptionResponseFactory.php:129
+#: system/src/Http/ExceptionResponseFactory.php:130
 msgid "You are not allowed to open this page."
 msgstr "Бұл бетті ашуға рұқсатыңыз жоқ."
 
-#: system/src/Http/ExceptionResponseFactory.php:155
+#: system/src/Http/ExceptionResponseFactory.php:156
 msgid "The action was not confirmed"
 msgstr "Әрекет расталмады"
 
-#: system/src/Http/ExceptionResponseFactory.php:156
+#: system/src/Http/ExceptionResponseFactory.php:157
 msgid "Nothing was changed. Reload the page and try again."
 msgstr "Ештеңе өзгертілмеді. Бетті қайта жүктеп, қайталап көріңіз."
 
-#: system/src/Http/ExceptionResponseFactory.php:196
+#: system/src/Http/ExceptionResponseFactory.php:197
 msgid "Bad Request"
 msgstr "Қате сұрау"
 
-#: system/src/Http/ExceptionResponseFactory.php:211
+#: system/src/Http/ExceptionResponseFactory.php:212
 msgid "The operation was committed, but follow-up actions failed. Check the logs and rebuild derived data; do not repeat the operation."
 msgstr "Әрекет орындалды, бірақ кейінгі әрекеттер сәтсіз аяқталды. Журналдарды тексеріп, туынды деректерді қайта құрыңыз; әрекетті қайталамаңыз."
 
@@ -1291,6 +1308,14 @@ msgstr "Қарапайым"
 msgid "For administration"
 msgstr "Әкімшілік"
 
+#: system/src/System/i18n/LanguageName.php:71
+msgid "Simplified Chinese"
+msgstr ""
+
+#: system/src/System/i18n/LanguageName.php:72
+msgid "Traditional Chinese"
+msgstr ""
+
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
 msgstr "Минут (ең көбі 60)"
@@ -1356,7 +1381,7 @@ msgstr "Әйел адам"
 msgid "The nickname needs at least one letter or digit"
 msgstr "Лақап атта кемінде бір әріп немесе сан болуы керек"
 
-#: system/src/Users/UserPlaceFormatter.php:73
+#: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
 msgstr "Сайттың бір жерінде"
 
@@ -1514,6 +1539,11 @@ msgstr "Атаудан код жасау"
 #: themes/default/templates/admin/components/ui/slug-field.twig:20
 msgid "Updating the code..."
 msgstr "Код жаңартылуда..."
+
+#: themes/default/templates/admin/pages/result.twig:21
+#: themes/default/templates/pages/result.twig:19
+msgid "Back"
+msgstr "Артқа"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
@@ -2007,6 +2037,12 @@ msgstr "Бөлектелген жолы бар кесте мысалы."
 msgid "Buttons"
 msgstr "Батырмалар"
 
+#: themes/default/templates/components/toasts.twig:7
+#: modules/johncms/notifications/templates/public/panel.twig:17
+#: modules/johncms/online/templates/public/layout.twig:32
+msgid "Close"
+msgstr "Жабу"
+
 #: themes/default/templates/emails/changed-email-notification.twig:9
 #: themes/default/templates/emails/changed-email-notification.txt.twig:9
 msgid "Changing email address"
@@ -2251,16 +2287,4 @@ msgstr "Беттерге бөлу"
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
 msgstr "Ашылмалы мәзірлер"
-
-#: system/src/Auth/Authorization/CorePermissions.php:210
-msgid "Open the list and the cards of the accounts in the panel"
-msgstr "Панельдегі тіркелгілер тізімі мен карточкаларын ашу"
-
-#: system/src/Auth/Authorization/CorePermissions.php:217
-msgid "Approve and remove the registrations waiting for a moderator"
-msgstr "Модератор мақұлдауын күтіп тұрған тіркелулерді мақұлдау және жою"
-
-#: system/src/Auth/Authorization/CorePermissions.php:224
-msgid "Open the list of the bans of the whole site"
-msgstr "Бүкіл сайт бұғаттауларының тізімін ашу"
 

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-12-13 13:40\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/admin/templates/login.twig:47
 #: modules/johncms/auth/templates/public/login.twig:55
@@ -152,7 +152,7 @@ msgstr "كلمة المرور الجديدة"
 msgid "User does not exists"
 msgstr "المستخدم غير موجود"
 
-#: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:69
+#: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:72
 msgid "Registration on the website"
 msgstr "التسجيل في الموقع"
 

@@ -21,6 +21,7 @@
       'Text above the contact information' => 'Текст над контактной информацией',
       'You must accept the consent to continue' => 'Необходимо принять согласие для продолжения',
       'Your message has been sent. We will reply as soon as possible.' => 'Ваше сообщение отправлено. Мы ответим вам в ближайшее время.',
+      'Change the contacts and read the messages of visitors' => 'Изменять контакты и читать сообщения посетителей',
       'New message from the contact form' => 'Новое сообщение из формы обратной связи',
       'Are you sure you want to delete this message?' => 'Вы действительно хотите удалить это сообщение?',
       'Cancel' => 'Отмена',
@@ -66,7 +67,6 @@
       'From 10 to 5000 characters.' => 'От 10 до 5000 символов.',
       'Leave this field empty' => 'Оставьте это поле пустым',
       'Send' => 'Отправить',
-      'Change the contacts and read the messages of visitors' => 'Изменять контакты и читать сообщения посетителей',
     ),
   ),
 );

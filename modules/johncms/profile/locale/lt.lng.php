@@ -144,8 +144,6 @@
       'Enter old password' => 'Įveskite seną slaptažodį',
       'Enter new password' => 'Įveskite naują slaptažodį',
       'Repeat password' => 'Pakartokite slaptažodį',
-      'IP address' => 'Blokuoti IP adresą',
-      'Last activity' => 'Paskutinis aktyvumas',
       'Time settings' => 'Laiko nustatymai',
       'Shift of time' => 'Laiko juosta',
       'System time' => 'Sistemos laikas',

@@ -5,7 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => 'Hủy bỏ',
       'Admin Panel' => 'Trang quản trị',
       'Mail' => 'Thư',
       'Users' => 'Thành viên',
@@ -23,6 +22,7 @@
       'Smilies' => 'Mặt cười',
       'Language Settings' => 'Thiết Lập Ngôn Ngữ',
       'System check' => 'Kiểm tra hệ thống',
+      'Cancel' => 'Hủy bỏ',
       'Save' => 'Lưu',
       'Languages' => 'Ngôn ngữ',
       'Online' => 'Trực tuyến',
@@ -174,6 +174,7 @@
       'Year' => 'Năm',
       'Phone number' => 'Điện thọai',
       'Admin Notes' => 'Quản Trị Ghi Chú',
+      'Last activity' => 'Lần hoạt động cuối',
       'Active' => 'Hoạt động',
       'Guestbook' => 'Phòng trò truyện',
       'History' => 'Lịch sử',

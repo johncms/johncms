@@ -5,8 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => 'Бас тарту',
-      'Close' => 'Жабу',
       'Admin Panel' => 'Әкімшілік панелі',
       'The system update is not complete' => 'Жүйе жаңартуы аяқталмады',
       'The files of the site expect one change the database has not been through yet.' => 
@@ -52,8 +50,10 @@
       'Menu' => 'Мәзір',
       'My profile' => 'Менің профилім',
       'Back to the site' => 'Сайтқа оралу',
+      'Close' => 'Жабу',
       'Remove the filter' => 'Сүзгіні алып тастау',
       'Reset filters' => 'Сүзгілерді қалпына келтіру',
+      'Cancel' => 'Бас тарту',
       'Save' => 'Сақтау',
       'More ways to save' => 'Сақтаудың басқа жолдары',
       'Save and close' => 'Сақтап, жабу',
@@ -328,6 +328,7 @@
       'Confirm the e-mail' => 'Электрондық поштаны растау',
       'Delete the record' => 'Жазбаны жою',
       'Overview' => 'Шолу',
+      'Registration form' => 'Тіркелу формасы',
       'Activity' => 'Белсенділік',
       'Registration' => 'Тіркелу',
       'All' => 'Барлығы',
@@ -829,6 +830,10 @@
       'Sign out on my other devices' => 'Басқа құрылғыларымнан шығу',
       'Sign the account out on every device' => 'Тіркелгіден барлық құрылғыда шығу',
       'Change the password' => 'Құпиясөзді өзгерту',
+      'Signed in' => 'Жүйеге кірген',
+      'Last activity' => 'Соңғы белсенділік',
+      'Unknown device' => 'Белгісіз құрылғы',
+      'This device' => 'Осы құрылғы',
       'Active' => 'Белсенді',
       'Guestbook' => 'Қонақ кітабы',
       'off' => 'өшірулі',
@@ -838,6 +843,8 @@
       'approved by %s' => '%s мақұлдады',
       'Time on the site' => 'Сайттағы уақыты',
       'The user has not told anything about themselves' => 'Пайдаланушы өзі туралы ештеңе жазбаған',
+      'Linked accounts' => 'Байланыстырылған тіркелгілер',
+      'Linked' => 'Байланыстырылған',
       'Where from' => 'Қайдан',
       'Through a proxy' => 'Прокси арқылы',
       'Others from this address' => 'Осы мекенжайдан тағы',

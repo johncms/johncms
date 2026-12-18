@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt_BR\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: themes/default/templates/components/site-topbar.twig:20
 #: themes/default/templates/components/site-topbar.twig:39
@@ -89,14 +89,14 @@ msgstr "Excluir este recado?"
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:84
 #, php-format
 msgid "Delete %d entry of %s here?"
-msgid_plural "Delete %d entry of %s here?"
+msgid_plural "Delete all %d entries of %s here?"
 msgstr[0] "Excluir %d registro de %s aqui?"
 msgstr[1] "Excluir todos os %d registros de %s aqui?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format
 msgid "%d entry was deleted"
-msgid_plural "%d entry was deleted"
+msgid_plural "%d entries were deleted"
 msgstr[0] "%d registro foi excluído"
 msgstr[1] "%d registros foram excluídos"
 
@@ -289,14 +289,14 @@ msgstr "As configurações padrão foram aplicadas ao usuário %s."
 msgid "My Devices"
 msgstr "Meus dispositivos"
 
-#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:67
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:79
 msgid "The device has been signed out"
 msgstr "A sessão do dispositivo foi encerrada"
 
-#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:82
+#: modules/johncms/profile/src/Application/Controllers/SessionsController.php:94
 #, php-format
 msgid "%d device has been signed out"
-msgid_plural "%d device has been signed out"
+msgid_plural "%d devices have been signed out"
 msgstr[0] "A sessão foi encerrada em %d dispositivo"
 msgstr[1] "A sessão foi encerrada em %d dispositivos"
 
@@ -454,6 +454,15 @@ msgstr "Editar"
 #: modules/johncms/profile/templates/public/karma.twig:54
 msgid "Delete"
 msgstr "Excluir"
+
+#: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:75
+msgid "Signed in with a password"
+msgstr ""
+
+#: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:80
+#, php-format
+msgid "Signed in through %s"
+msgstr ""
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
@@ -897,45 +906,46 @@ msgstr "Digite a nova senha"
 msgid "Repeat password"
 msgstr "Repita a senha"
 
-#: modules/johncms/profile/templates/public/sessions.twig:18
+#: modules/johncms/profile/templates/public/sessions.twig:51
 msgid "Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it."
 msgstr "Estes são os dispositivos nos quais sua conta está conectada. Encerre a sessão em qualquer dispositivo que não reconhecer."
 
-#: modules/johncms/profile/templates/public/sessions.twig:27
-msgid "Unknown device"
-msgstr "Dispositivo desconhecido"
-
-#: modules/johncms/profile/templates/public/sessions.twig:29
+#: modules/johncms/profile/templates/public/sessions.twig:56
 msgid "This device"
 msgstr "Este dispositivo"
 
-#: modules/johncms/profile/templates/public/sessions.twig:33
-msgid "IP address"
-msgstr "Endereço IP"
+#: modules/johncms/profile/templates/public/sessions.twig:64
+msgid "Other devices"
+msgstr ""
 
-#: modules/johncms/profile/templates/public/sessions.twig:34
-msgid "Last activity"
-msgstr "Última atividade"
+#: modules/johncms/profile/templates/public/sessions.twig:70
+msgid "Sign out on all other devices"
+msgstr "Encerrar sessão em todos os outros dispositivos"
+
+#: modules/johncms/profile/templates/public/sessions.twig:77
+msgid "No other devices"
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:78
+msgid "Your account is not signed in anywhere else."
+msgstr ""
+
+#: modules/johncms/profile/templates/public/sessions.twig:21
+msgid "Unknown device"
+msgstr "Dispositivo desconhecido"
+
+#: modules/johncms/profile/templates/public/sessions.twig:32
+msgid "Active now"
+msgstr ""
 
 #: modules/johncms/profile/templates/public/sessions.twig:35
 msgid "Signed in"
 msgstr "Conectado"
 
-#: modules/johncms/profile/templates/public/sessions.twig:42
+#: modules/johncms/profile/templates/public/sessions.twig:40
+msgctxt "device"
 msgid "Sign out"
-msgstr "Sair"
-
-#: modules/johncms/profile/templates/public/sessions.twig:42
-msgid "Close"
-msgstr "Fechar"
-
-#: modules/johncms/profile/templates/public/sessions.twig:48
-msgid "No active devices"
-msgstr "Não há dispositivos ativos"
-
-#: modules/johncms/profile/templates/public/sessions.twig:56
-msgid "Sign out on all other devices"
-msgstr "Encerrar sessão em todos os outros dispositivos"
+msgstr ""
 
 #: modules/johncms/profile/templates/public/settings.twig:25
 msgid "Time settings"
@@ -1033,25 +1043,25 @@ msgstr "Infrações"
 
 #: modules/johncms/profile/templates/public/view.twig:66
 msgid "year on the site"
-msgid_plural "year on the site"
+msgid_plural "years on the site"
 msgstr[0] "ano no site"
 msgstr[1] "anos no site"
 
 #: modules/johncms/profile/templates/public/view.twig:69
 msgid "day on the site"
-msgid_plural "day on the site"
+msgid_plural "days on the site"
 msgstr[0] "dia no site"
 msgstr[1] "dias no site"
 
 #: modules/johncms/profile/templates/public/view.twig:75
 msgid "forum post"
-msgid_plural "forum post"
+msgid_plural "forum posts"
 msgstr[0] "publicação no fórum"
 msgstr[1] "publicações no fórum"
 
 #: modules/johncms/profile/templates/public/view.twig:81
 msgid "reaction received"
-msgid_plural "reaction received"
+msgid_plural "reactions received"
 msgstr[0] "reação recebida"
 msgstr[1] "reações recebidas"
 
@@ -1112,13 +1122,13 @@ msgstr "Recolher"
 
 #: modules/johncms/profile/templates/public/view.twig:200
 msgid "positive rating"
-msgid_plural "positive rating"
+msgid_plural "positive ratings"
 msgstr[0] "avaliação positiva"
 msgstr[1] "avaliações positivas"
 
 #: modules/johncms/profile/templates/public/view.twig:201
 msgid "negative rating"
-msgid_plural "negative rating"
+msgid_plural "negative ratings"
 msgstr[0] "avaliação negativa"
 msgstr[1] "avaliações negativas"
 
@@ -1128,7 +1138,7 @@ msgstr "Este usuário ainda não recebeu avaliações."
 
 #: modules/johncms/profile/templates/public/view.twig:208
 msgid "vote in the last 24 hours"
-msgid_plural "vote in the last 24 hours"
+msgid_plural "votes in the last 24 hours"
 msgstr[0] "voto nas últimas 24 horas"
 msgstr[1] "votos nas últimas 24 horas"
 

@@ -29,6 +29,7 @@
       'Technology' => 'Teknologi',
       'Cancel' => 'Batal',
       'Description' => 'Deskripsi',
+      'Active' => 'Aktif',
       'Actions' => 'Tindakan',
       'Total:' => 'Total',
       'Yes' => 'Ya',

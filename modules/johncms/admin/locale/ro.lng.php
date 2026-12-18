@@ -5,7 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => 'Anuleaza',
       'Admin Panel' => 'Panou Administrator',
       'Mail' => 'Mesagerie',
       'Users' => 'Utilizatori',
@@ -23,6 +22,7 @@
       'Smilies' => 'Emoticoane',
       'Language Settings' => 'Setari Limba',
       'System check' => 'Verificare sistem',
+      'Cancel' => 'Anuleaza',
       'Save' => 'Salveaza',
       'Languages' => 'Limba',
       'Delete' => 'Sterge',
@@ -169,6 +169,7 @@
       'Year' => 'Anul',
       'Phone number' => 'Numar de telefon',
       'Admin Notes' => 'Note administrative',
+      'Last activity' => 'Ultima activitate',
       'Active' => 'Activ',
       'History' => 'Istoric',
       'Date' => 'Data',

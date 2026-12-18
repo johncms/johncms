@@ -9,6 +9,7 @@
       'Cancel' => 'Bekor qilish',
       'Delete' => 'O\'chirish',
       'Title' => 'Sarlavha',
+      'Active' => 'Faol',
       'The list is empty' => 'Ro‘yxat bo‘sh',
       'Status' => 'Holati',
       'Actions' => 'Harakatlar',

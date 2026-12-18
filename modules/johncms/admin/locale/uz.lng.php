@@ -5,7 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => 'Bekor qilish',
       'Admin Panel' => 'Boshqaruv Paneli',
       'Mail' => 'Xat',
       'Users' => 'Foydalanuvchilar',
@@ -23,6 +22,7 @@
       'Settings' => 'Sozlovlar',
       'Smilies' => 'Kulgichlar',
       'Language Settings' => 'Til sozlamalari',
+      'Cancel' => 'Bekor qilish',
       'Save' => 'Saqlash',
       'Languages' => 'Tillar',
       'Online' => 'Hozir saytda',
@@ -169,6 +169,7 @@
       'Month' => 'Oy',
       'Year' => 'Yil',
       'Phone number' => 'Telefon raqami',
+      'Last activity' => 'Oxirgi faollik',
       'Active' => 'Faol',
       'Guestbook' => 'Mehmonlar kitobi',
       'History' => 'Tarix',

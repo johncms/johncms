@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-12-13 13:46\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 msgid "Publish now"
@@ -1244,7 +1244,7 @@ msgid "The name, preview and text are always searched. Select additional text fi
 msgstr ""
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:67
-#: modules/johncms/collections/templates/admin/section-form.twig:47
+#: modules/johncms/collections/templates/admin/section-form.twig:48
 msgid "Description"
 msgstr "Сүрөттөмө"
 

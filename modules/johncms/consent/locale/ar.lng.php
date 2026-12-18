@@ -9,6 +9,7 @@
       'Cancel' => 'الغاء',
       'Delete' => 'حذف',
       'Title' => 'عنوان',
+      'Active' => 'نشط',
       'The list is empty' => 'فارغة',
       'Status' => 'الحالة',
       'Actions' => 'الإجراءات',

@@ -6,11 +6,12 @@ msgstr ""
 "X-Crowdin-Project-ID: 383801\n"
 "X-Crowdin-Language: pl\n"
 "X-Crowdin-File: /10.x/modules/johncms/redirect/locale/redirect.pot\n"
+"X-Crowdin-File-ID: 657\n"
 "Project-Id-Version: johncms\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Polish\n"
 "Language: pl_PL\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
 msgid "Redirect to an external link"
@@ -43,3 +44,4 @@ msgstr "Przejdź do linku"
 #: modules/johncms/redirect/templates/public/index.twig:31
 msgid "Back"
 msgstr "Powrót"
+

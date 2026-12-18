@@ -11,36 +11,35 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-12-13 13:40\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/library/src/Application/CommentFeed/LibraryCommentFeedSource.php:48
-#: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:69
-#: modules/johncms/library/src/Application/Controllers/ArticleController.php:74
-#: modules/johncms/library/src/Application/Controllers/ArticleController.php:102
-#: modules/johncms/library/src/Application/Controllers/ArticleController.php:124
+#: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:71
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:110
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:135
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:67
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:74
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:46
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:60
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:71
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:55
-#: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:29
-#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:35
-#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:42
-#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:43
-#: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:41
-#: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:43
+#: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:32
+#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:37
+#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:44
+#: modules/johncms/library/src/Application/Controllers/LibraryIndexController.php:46
+#: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:44
+#: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:46
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:42
-#: modules/johncms/library/src/Application/Controllers/SearchController.php:39
-#: modules/johncms/library/src/Application/Controllers/SearchController.php:59
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:49
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:59
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:85
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:116
-#: modules/johncms/library/src/Application/Controllers/TagsController.php:34
-#: modules/johncms/library/src/Application/Controllers/TagsController.php:62
-#: modules/johncms/library/src/Application/Controllers/TopController.php:38
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:41
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:75
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:52
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:62
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:88
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:121
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:36
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:64
 #: modules/johncms/library/src/Application/Controllers/TopController.php:40
+#: modules/johncms/library/src/Application/Controllers/TopController.php:43
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:44
 #: modules/johncms/library/src/Application/Menu/LibraryMenuItemProvider.php:30
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:37
@@ -49,7 +48,7 @@ msgstr ""
 msgid "Library"
 msgstr "مَكتبَة"
 
-#: modules/johncms/library/src/Application/Controllers/ArticleController.php:76
+#: modules/johncms/library/src/Application/Controllers/ArticleController.php:78
 msgid "Articles do not exist"
 msgstr "لا توجد مواد"
 
@@ -58,7 +57,7 @@ msgstr "لا توجد مواد"
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:102
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:103
 #: modules/johncms/library/templates/public/articles.twig:58
-#: modules/johncms/library/templates/public/components/section-card.twig:53
+#: modules/johncms/library/templates/public/components/section-card.twig:29
 msgid "Write Article"
 msgstr "كتابة المقالة"
 
@@ -126,7 +125,7 @@ msgstr ""
 #: modules/johncms/library/templates/public/article.twig:72
 #: modules/johncms/library/templates/public/article.twig:73
 #: modules/johncms/library/templates/public/articles.twig:70
-#: modules/johncms/library/templates/public/components/section-card.twig:46
+#: modules/johncms/library/templates/public/components/section-card.twig:48
 #: modules/johncms/library/templates/public/components/section-delete.twig:37
 #: modules/johncms/library/templates/public/premod.twig:57
 #: modules/johncms/library/templates/public/premod.twig:58
@@ -225,14 +224,14 @@ msgstr ""
 msgid "The top of the library"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:30
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
-#: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:34
+#: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
+#: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:38
 #: modules/johncms/library/templates/public/components/toolbar.twig:17
 msgid "Latest comments"
 msgstr "أحدث التعليقات"
 
-#: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:40
+#: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:43
 #: modules/johncms/library/templates/public/components/toolbar.twig:14
 msgid "New Articles"
 msgstr "مقالات جديدة"
@@ -254,58 +253,58 @@ msgstr ""
 msgid "All Articles added in database"
 msgstr "جميع المواد المضافة في قاعدة البيانات"
 
-#: modules/johncms/library/src/Application/Controllers/SearchController.php:40
-#: modules/johncms/library/src/Application/Controllers/SearchController.php:58
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:42
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #: modules/johncms/library/templates/public/components/toolbar.twig:15
-#: modules/johncms/library/templates/public/search.twig:28
+#: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
 msgstr "ابـحث"
 
-#: modules/johncms/library/src/Application/Controllers/SearchController.php:47
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
 msgid "The query takes from %d to %d characters."
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/SearchController.php:58
+#: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #, php-format
 msgid "Search results for: %s"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/SectionController.php:51
+#: modules/johncms/library/src/Application/Controllers/SectionController.php:54
 msgid "Section does not exist"
 msgstr "المقطع غير موجود"
 
-#: modules/johncms/library/src/Application/Controllers/TagsController.php:35
-#: modules/johncms/library/src/Application/Controllers/TagsController.php:43
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:37
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:45
 #: modules/johncms/library/templates/public/article-form.twig:68
 #: modules/johncms/library/templates/public/article.twig:108
 msgid "Tags"
 msgstr "وسوم"
 
-#: modules/johncms/library/src/Application/Controllers/TagsController.php:45
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:47
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The list is empty"
 msgstr "فارغة"
 
-#: modules/johncms/library/src/Application/Controllers/TagsController.php:61
+#: modules/johncms/library/src/Application/Controllers/TagsController.php:63
 #, php-format
 msgid "Articles tagged: %s"
 msgstr ""
 
-#: modules/johncms/library/src/Application/Controllers/TopController.php:37
+#: modules/johncms/library/src/Application/Controllers/TopController.php:39
 #: modules/johncms/library/templates/public/components/toolbar.twig:16
 msgid "Rating articles"
 msgstr "تصنيف المواد"
 
-#: modules/johncms/library/src/Application/Controllers/TopController.php:54
+#: modules/johncms/library/src/Application/Controllers/TopController.php:58
 msgid "Most readings"
 msgstr "معظم القراءات"
 
-#: modules/johncms/library/src/Application/Controllers/TopController.php:55
+#: modules/johncms/library/src/Application/Controllers/TopController.php:59
 msgid "By rating"
 msgstr "بحسب التقييم"
 
-#: modules/johncms/library/src/Application/Controllers/TopController.php:56
+#: modules/johncms/library/src/Application/Controllers/TopController.php:60
 msgid "By comments"
 msgstr "من خلال التعليقات"
 
@@ -572,7 +571,7 @@ msgstr "تنزيل الملف"
 
 #: modules/johncms/library/templates/public/article.twig:64
 #: modules/johncms/library/templates/public/articles.twig:63
-#: modules/johncms/library/templates/public/components/section-card.twig:42
+#: modules/johncms/library/templates/public/components/section-card.twig:43
 #: modules/johncms/library/templates/public/premod.twig:51
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
@@ -687,20 +686,20 @@ msgstr ""
 msgid "click a star from 1 to 5"
 msgstr ""
 
-#: modules/johncms/library/templates/public/components/section-card.twig:15
+#: modules/johncms/library/templates/public/components/section-card.twig:16
 #: modules/johncms/library/templates/public/section-form.twig:55
 msgid "Articles"
 msgstr "مقالات"
 
-#: modules/johncms/library/templates/public/components/section-card.twig:18
+#: modules/johncms/library/templates/public/components/section-card.twig:19
 msgid "open for writing"
 msgstr ""
 
-#: modules/johncms/library/templates/public/components/section-card.twig:36
+#: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Up"
 msgstr "فوق"
 
-#: modules/johncms/library/templates/public/components/section-card.twig:36
+#: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Down"
 msgstr "تحت"
 
@@ -799,31 +798,31 @@ msgstr ""
 msgid "Approve"
 msgstr "الموافقة على"
 
-#: modules/johncms/library/templates/public/search.twig:26
+#: modules/johncms/library/templates/public/search.twig:28
 msgid "Search query"
 msgstr "استعلام البحث"
 
-#: modules/johncms/library/templates/public/search.twig:34
+#: modules/johncms/library/templates/public/search.twig:36
 msgid "Search in titles Articles"
 msgstr "البحث في عناوين المقالات"
 
-#: modules/johncms/library/templates/public/search.twig:41
+#: modules/johncms/library/templates/public/search.twig:43
 msgid "Found"
 msgstr ""
 
-#: modules/johncms/library/templates/public/search.twig:45
+#: modules/johncms/library/templates/public/search.twig:47
 msgid "Nothing found"
 msgstr ""
 
-#: modules/johncms/library/templates/public/search.twig:45
+#: modules/johncms/library/templates/public/search.twig:47
 msgid "Try another word or search in the titles only."
 msgstr ""
 
-#: modules/johncms/library/templates/public/search.twig:50
+#: modules/johncms/library/templates/public/search.twig:52
 msgid "Search the library"
 msgstr ""
 
-#: modules/johncms/library/templates/public/search.twig:51
+#: modules/johncms/library/templates/public/search.twig:53
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
 msgstr ""
 

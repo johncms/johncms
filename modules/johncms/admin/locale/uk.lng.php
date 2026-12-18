@@ -5,7 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => 'Скасувати',
       'Admin Panel' => 'Адмін-панель',
       'Mail' => 'Пошта',
       'Users' => 'Користувачі',
@@ -29,6 +28,7 @@
       'Language Settings' => 'Налаштування мови',
       'System check' => 'Перевірка системи',
       'Maintenance' => 'Технічні роботи',
+      'Cancel' => 'Скасувати',
       'Save' => 'Зберегти',
       'Languages' => 'Мови',
       'Online' => 'В мережі',
@@ -233,6 +233,10 @@
       'Year' => 'Рік',
       'Phone number' => 'Номер телефону',
       'Admin Notes' => 'Примітки адміністратора',
+      'Signed in' => 'Вхід виконано',
+      'Last activity' => 'Остання активність',
+      'Unknown device' => 'Невідомий пристрій',
+      'This device' => 'Цей пристрій',
       'Active' => 'Активний',
       'Guestbook' => 'Гостьова книга',
       'History' => 'Історія',

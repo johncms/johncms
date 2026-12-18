@@ -5,7 +5,6 @@
   array (
     '' => 
     array (
-      'Cancel' => 'Batal',
       'Admin Panel' => 'Panel Pengurus',
       'Mail' => 'Pesan',
       'Users' => 'Pengguna',
@@ -21,6 +20,7 @@
       'Settings' => 'Pengaturan',
       'Smilies' => 'Smile',
       'Language Settings' => 'Pengaturan bahasa',
+      'Cancel' => 'Batal',
       'Save' => 'Simpan',
       'Online' => 'Aktif',
       'Delete' => 'Hapus',
@@ -85,6 +85,7 @@
       'Second IP is entered incorrectly' => 'IP kedua yang dimasukkan salah',
       'Remove IP' => 'Hapus IP',
       'Approve' => 'Terima',
+      'Registration form' => 'Formulir pendaftaran',
       'Activity' => 'Aktivitas',
       'Registration' => 'Registrasi',
       'All' => 'Semua',
@@ -156,6 +157,7 @@
       'Month' => 'Bulan',
       'Year' => 'Tahun',
       'Phone number' => 'Nomor telepon',
+      'Last activity' => 'Aktivitas Terakhir',
       'Active' => 'Aktif',
       'Guestbook' => 'Buku Tamu',
       'History' => 'Riwayat',

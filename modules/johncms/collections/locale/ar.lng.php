@@ -31,6 +31,7 @@
       'Technology' => 'تكنولوجيا',
       'Cancel' => 'الغاء',
       'Description' => 'الوصف',
+      'Active' => 'نشط',
       'Actions' => 'الإجراءات',
       'Total:' => 'المجموع:',
       'Yes' => 'نعم',

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt_BR\n"
-"PO-Revision-Date: 2026-12-13 13:41\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/admin/templates/login.twig:47
 #: modules/johncms/auth/templates/public/login.twig:55
@@ -148,7 +148,7 @@ msgstr "Sua nova senha"
 msgid "User does not exists"
 msgstr "O usuário não existe"
 
-#: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:69
+#: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:72
 msgid "Registration on the website"
 msgstr "Cadastro no site"
 

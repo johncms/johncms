@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Indonesian\n"
 "Language: id_ID\n"
-"PO-Revision-Date: 2026-12-13 13:40\n"
+"PO-Revision-Date: 2026-12-18 14:38\n"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
@@ -52,32 +52,32 @@ msgid "The message was saved"
 msgstr "Pesan berhasil disimpan"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
 msgstr "Klub Admin"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:49
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:30
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
 msgid "Guestbook"
 msgstr "Buku tamu"
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:58
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:60
 msgid "Guestbook is closed"
 msgstr "Buku tamu ditutup"
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:89
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:91
 msgid "Your message was added successfully"
 msgstr "Pesan Anda berhasil ditambahkan"
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:125
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
 msgid "Project team chat. Discuss work-related matters here."
 msgstr "Obrolan tim proyek. Bahas hal-hal terkait pekerjaan di sini."
 
-#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:126
+#: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
 msgid "Public project chat. Be kind to each other and avoid flooding."
 msgstr "Obrolan publik proyek. Bersikaplah ramah dan jangan mengirim pesan berulang-ulang."
 
@@ -113,7 +113,9 @@ msgstr "Masuk ke Klub Admin"
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr "Selamat datang di Klub Admin!\nHanya Moderator dan Administrator yang dapat mengakses bagian ini.\nPengguna biasa tidak diizinkan masuk."
+msgstr "Selamat datang di Klub Admin!\n"
+"Hanya Moderator dan Administrator yang dapat mengakses bagian ini.\n"
+"Pengguna biasa tidak diizinkan masuk."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,7 +126,14 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr "Buku tamu mendukung pemformatan teks lengkap di editor visual:<br>\n<span style=\"font-weight: bold\">tebal</span><br>\n<span style=\"font-style:italic\">miring</span><br>\n<span style=\"text-decoration:underline\">bergaris bawah</span><br>\n<span style=\"color:red\">merah</span><br>\n<span style=\"color:green\">hijau</span><br>\n<span style=\"color:blue\">biru</span><br>\nAnda juga dapat menyisipkan tautan: <a href=\"https://johncms.com\">https://johncms.com</a>, gambar, tabel, video, dan banyak lagi"
+msgstr "Buku tamu mendukung pemformatan teks lengkap di editor visual:<br>\n"
+"<span style=\"font-weight: bold\">tebal</span><br>\n"
+"<span style=\"font-style:italic\">miring</span><br>\n"
+"<span style=\"text-decoration:underline\">bergaris bawah</span><br>\n"
+"<span style=\"color:red\">merah</span><br>\n"
+"<span style=\"color:green\">hijau</span><br>\n"
+"<span style=\"color:blue\">biru</span><br>\n"
+"Anda juga dapat menyisipkan tautan: <a href=\"https://johncms.com\">https://johncms.com</a>, gambar, tabel, video, dan banyak lagi"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
