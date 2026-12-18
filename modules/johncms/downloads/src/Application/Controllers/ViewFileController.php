@@ -205,7 +205,8 @@ final readonly class ViewFileController
                 : ['id' => 0, 'name' => ''],
             'can_vote'         => ! $this->session->has($sessionIndex) && $this->currentUser->isValid(),
             'rate'             => [$vote->plus, $vote->minus],
-            'main_file'        => $this->buildDownloadLink($file->dir, $file->name, $file->rus_name, $file->size, $id),
+            // The text of the link tells what is downloaded ("WinAMP v1.10.233"); Download when there is none.
+            'main_file'        => $this->buildDownloadLink($file->dir, $file->name, trim($file->text) !== '' ? trim($file->text) : __('Download'), $file->size, $id),
             'additional_files' => [],
         ]);
 

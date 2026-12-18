@@ -181,6 +181,36 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         self::assertSame('<p>About</p>', $file->about, 'The description is kept as it was written; it is escaped when shown.');
     }
 
+    public function testTheDownloadButtonSaysTheTextOfTheLinkOrDownload(): void
+    {
+        $id = $this->file();
+        file_put_contents($this->directory . '/file.zip', 'a file');
+        $paths = $this->container()->get(DownloadFilePathService::class);
+        $label = function () use ($id, $paths): string {
+            $url = $paths->getFileUrl(DownloadFile::query()->findOrFail($id));
+            $page = HTMLDocument::createFromString((string) $this->handleRequest($url)->getContent(), LIBXML_NOERROR);
+
+            return trim((string) $page->querySelector('.site-dlf__download-label')?->textContent);
+        };
+
+        DownloadFile::query()->whereKey($id)->update(['text' => 'WinAMP v1.10.233']);
+        self::assertSame('WinAMP v1.10.233', $label());
+
+        DownloadFile::query()->whereKey($id)->update(['text' => '']);
+        self::assertSame('Скачать', $label(), 'An empty text is the word Download.');
+    }
+
+    public function testTheTextOfTheLinkMayBeLeftEmpty(): void
+    {
+        $id = $this->file();
+        DownloadFile::query()->whereKey($id)->update(['text' => 'Old text']);
+
+        $response = $this->postForm('/admin/downloads/files/' . $id, ['title' => 'A file', 'link_text' => '', 'description' => ''], FunctionalUserFactory::createSupervisor());
+
+        self::assertSame(302, $response->getStatusCode());
+        self::assertSame('', DownloadFile::query()->whereKey($id)->value('text'));
+    }
+
     public function testAFileIsDeletedOnlyByTheFormOfTheDialog(): void
     {
         $id = $this->file();

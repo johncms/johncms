@@ -891,14 +891,6 @@ msgstr "Файла нет на диске: посетители не могут 
 msgid "Name for display"
 msgstr "Имя для отображения"
 
-#: modules/johncms/downloads/templates/admin/file.twig:68
-#: modules/johncms/downloads/templates/admin/file.twig:173
-#: modules/johncms/downloads/templates/admin/import.twig:59
-#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
-#: modules/johncms/downloads/templates/public/upload.twig:60
-msgid "Link to download file"
-msgstr "Ссылка для скачивания файла"
-
 #: modules/johncms/downloads/templates/admin/file.twig:102
 msgid "Name on disk"
 msgstr "Имя на диске"
@@ -1305,10 +1297,6 @@ msgstr "Название на сайте; если не заполнено — �
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
 msgstr "Имя файла на диске без расширения; если не заполнено — исходное имя. До 100 символов."
 
-#: modules/johncms/downloads/templates/public/upload.twig:60
-msgid "The text of the download link. Up to 200 characters."
-msgstr "Текст ссылки для скачивания. До 200 символов."
-
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
 msgstr "Скриншот и описание"
@@ -1543,10 +1531,6 @@ msgstr[3] "%d скриншота прикреплено."
 msgid "The file is waiting for moderation: the visitors do not see it yet."
 msgstr "Файл ждёт модерации: посетители его пока не видят."
 
-#: modules/johncms/downloads/templates/admin/file.twig:168
-msgid "The name of the file if left empty."
-msgstr "Если оставить пустым — имя файла."
-
 #: modules/johncms/downloads/templates/admin/file.twig:128
 msgid "Add screenshots"
 msgstr "Добавить скриншоты"
@@ -1558,3 +1542,24 @@ msgstr "Перетащите картинки сюда"
 #: modules/johncms/downloads/templates/admin/file.twig:132
 msgid "They are attached when the file is saved."
 msgstr "Они прикрепятся при сохранении файла."
+
+#: modules/johncms/downloads/templates/admin/file.twig:221
+#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
+msgid "Link text"
+msgstr "Текст ссылки"
+
+#: modules/johncms/downloads/templates/admin/file.twig:223
+msgid "What the link to this file says on the page of the file; its name if left empty."
+msgstr "Так ссылка на этот файл называется на странице файла; если оставить пустым — имя файла."
+
+#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
+msgid "What the link to this file says on the page of the file."
+msgstr "Так ссылка на этот файл называется на странице файла."
+
+#: modules/johncms/downloads/templates/admin/file.twig:109
+msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
+msgstr "Надпись на кнопке скачивания, например «WinAMP v1.10.233»; если оставить пустым — «Скачать»."
+
+#: modules/johncms/downloads/templates/public/upload.twig:60
+msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
+msgstr "Надпись на кнопке скачивания, например «WinAMP v1.10.233»; если оставить пустым — «Скачать». До 200 символов."

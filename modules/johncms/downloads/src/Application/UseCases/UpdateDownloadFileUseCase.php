@@ -25,7 +25,7 @@ final readonly class UpdateDownloadFileUseCase
         $title = mb_substr(trim($form->title), 0, 200);
         $linkText = mb_substr(trim($form->linkText), 0, 200);
 
-        if ($title === '' || $linkText === '') {
+        if ($title === '') {
             throw new FileFormException([__('The required fields are not filled')]);
         }
 

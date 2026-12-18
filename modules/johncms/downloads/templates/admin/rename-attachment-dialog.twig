@@ -10,9 +10,9 @@
 #}
 {% embed '@admin/components/ui/dialog.twig' with {title: title, action: action, close_url: close_url, name: name, value: value} only %}
     {% block body %}
-        <label class="form-label" for="attachment-rename">{{ __('Link to download file') }}</label>
-        <input type="text" class="form-control" id="attachment-rename" name="title" value="{{ value }}" maxlength="200" required>
-        <div class="form-text font-monospace">{{ name }}</div>
+        <label class="form-label" for="attachment-rename">{{ __('Link text') }}</label>
+        <input type="text" class="form-control" id="attachment-rename" name="title" value="{{ value }}" maxlength="200" required aria-describedby="attachment-rename-hint">
+        <div class="form-text" id="attachment-rename-hint">{{ __('What the link to this file says on the page of the file.') }} <span class="font-monospace">{{ name }}</span></div>
     {% endblock %}
     {% block footer %}
         <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ __('Cancel') }}</a>

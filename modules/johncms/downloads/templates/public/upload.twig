@@ -57,7 +57,7 @@
             <h2 class="site-dlf__h2 site-dl-form__title">{{ __('Names') }}</h2>
             {{ upload.field('text', __('File Name'), __('The title on the site; the name of the file if left empty. Up to 200 characters.'), values, errors, 'maxlength="200"') }}
             {{ upload.field('new_file', __('Save as'), __('The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters.'), values, errors, 'maxlength="100"') }}
-            {{ upload.field('name_link', __('Link to download file'), __('The text of the download link. Up to 200 characters.'), values, errors, 'maxlength="200" required') }}
+            {{ upload.field('name_link', __('Link text'), __('What the download button says, for example "WinAMP v1.10.233"; "Download" if left empty. Up to 200 characters.'), values, errors, 'maxlength="200"') }}
         </section>
 
         <section class="site-dlf__section">

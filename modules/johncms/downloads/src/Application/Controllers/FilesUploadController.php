@@ -104,7 +104,7 @@ final readonly class FilesUploadController
             ]);
         }
 
-        return $this->form($id, $form, ['name_link' => __('Download')], []);
+        return $this->form($id, $form, [], []);
     }
 
     /**
@@ -140,7 +140,7 @@ final readonly class FilesUploadController
         $result = $this->validator->validate($values, [
             'new_file'  => [new StringLength(max: 100, allowEmpty: true)],
             'text'      => [new StringLength(max: 200, allowEmpty: true)],
-            'name_link' => [new StringLength(max: 200)],
+            'name_link' => [new StringLength(max: 200, allowEmpty: true)],
         ]);
 
         /** @var UploadedFile|null $uploadedFile */

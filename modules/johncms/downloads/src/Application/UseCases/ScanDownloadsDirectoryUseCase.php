@@ -151,7 +151,7 @@ final readonly class ScanDownloadsDirectoryUseCase
                         'dir'      => $dir,
                         'time'     => time(),
                         'name'     => $name,
-                        'text'     => 'Download',
+                        'text'     => '',
                         'rus_name' => $origName,
                         'type'     => 2,
                         'user_id'  => $this->currentUser->id(),

@@ -121,7 +121,8 @@
                         <a class="site-dlf__download" href="{{ file.main_file.url }}">
                             {% include '@theme/components/icon.twig' with {name: 'download', size: 18} only %}
                             <span class="site-dlf__download-text">
-                                <span class="site-dlf__download-label">{{ __('Download') }}</span>
+                                {# The text of the link as it was typed keeps its case; the word Download is set in capitals. #}
+                                <span class="site-dlf__download-label{{ file.text|default('')|trim is not empty ? ' site-dlf__download-label--typed' }}">{{ file.main_file.name }}</span>
                                 <span class="site-dlf__download-file">{{ file.name }}</span>
                             </span>
                             <span class="site-dlf__download-size">{{ file.main_file.size }}</span>

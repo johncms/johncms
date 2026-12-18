@@ -93,8 +93,9 @@
                             <input type="text" class="form-control form-control-lg" id="file-title" name="title" value="{{ fields.title }}" maxlength="200" required>
                         </div>
                         <div>
-                            <label class="form-label" for="file-link-text">{{ __('Link to download file') }}</label>
-                            <input type="text" class="form-control" id="file-link-text" name="link_text" value="{{ fields.link_text }}" maxlength="200" required>
+                            <label class="form-label" for="file-link-text">{{ __('Link text') }}</label>
+                            <input type="text" class="form-control" id="file-link-text" name="link_text" value="{{ fields.link_text }}" maxlength="200" aria-describedby="file-link-text-hint">
+                            <div class="form-text" id="file-link-text-hint">{{ __('What the download button says, for example "WinAMP v1.10.233"; "Download" if left empty.') }}</div>
                         </div>
                         {% include '@admin/components/ui/editor.twig' with {
                             label: __('Description'),
@@ -189,9 +190,9 @@
                             <div class="form-text" id="attachment-file-hint">{{ __('Allowed extensions') }}: {{ extensions }}</div>
                         </div>
                         <div>
-                            <label class="form-label" for="attachment-title">{{ __('Link to download file') }}</label>
+                            <label class="form-label" for="attachment-title">{{ __('Link text') }}</label>
                             <input type="text" class="form-control" id="attachment-title" name="title" maxlength="200" aria-describedby="attachment-title-hint">
-                            <div class="form-text" id="attachment-title-hint">{{ __('The name of the file if left empty.') }}</div>
+                            <div class="form-text" id="attachment-title-hint">{{ __('What the link to this file says on the page of the file; its name if left empty.') }}</div>
                         </div>
                         <button type="submit" class="btn btn-secondary align-self-start">
                             {% include '@admin/components/ui/icon.twig' with {name: 'upload', size: 14} only %}
