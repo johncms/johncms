@@ -269,6 +269,23 @@ final class DownloadFileRepository implements DownloadFileRepositoryInterface
         DownloadFile::query()->where('type', 3)->update(['type' => 2]);
     }
 
+    public function findManyForPanel(array $ids): Collection
+    {
+        if ($ids === []) {
+            return new Collection();
+        }
+
+        /** @var Collection<int, DownloadFile> $files */
+        $files = DownloadFile::query()
+            ->with('category')
+            ->whereIn('id', $ids)
+            ->whereIn('type', [2, 3])
+            ->orderBy('rus_name')
+            ->get();
+
+        return $files;
+    }
+
     public function countForPanel(string $search, ?string $directory, DownloadFileListStatus $status, int $authorId): int
     {
         return $this->panelQuery($search, $directory, $status, $authorId)->count();

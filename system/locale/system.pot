@@ -1155,6 +1155,7 @@ msgid "Reload the page and submit the form again."
 msgstr ""
 
 #: system/src/Http/ExceptionResponseFactory.php:130
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:65
 msgid "You are not allowed to open this page."
 msgstr ""
 

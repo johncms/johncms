@@ -93,6 +93,14 @@ interface DownloadFileRepositoryInterface
     public function approveAllAwaitingFiles(): void;
 
     /**
+     * The files of the list of the panel among these ids, by title; ids of no such file are skipped.
+     *
+     * @param list<int> $ids
+     * @return Collection<int, DownloadFile>
+     */
+    public function findManyForPanel(array $ids): Collection;
+
+    /**
      * The files of the list of the panel.
      *
      * @param string      $search    Part of the title or of the name on disk, or the id.

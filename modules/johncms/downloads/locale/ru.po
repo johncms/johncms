@@ -1471,3 +1471,113 @@ msgstr[3] "%s скачивания"
 #: modules/johncms/downloads/templates/admin/files/results.twig:44
 msgid "Author"
 msgstr "Автор"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:55
+msgid "Choose the files and what to do with them."
+msgstr "Выберите файлы и что с ними сделать."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:58
+#: modules/johncms/downloads/templates/admin/files.twig:56
+msgid "Select at most %d files."
+msgstr "Выберите не больше %d файлов."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:75
+msgid "The chosen files are gone: somebody has deleted them."
+msgstr "Выбранных файлов уже нет: их кто-то удалил."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
+msgid "Accept the files"
+msgstr "Принять файлы"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
+msgid "Move the files"
+msgstr "Перенести файлы"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:121
+msgid "Delete the files"
+msgstr "Удалить файлы"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:138
+#: modules/johncms/downloads/templates/admin/files/results.twig:47
+msgid "Bulk actions"
+msgstr "Массовые действия"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
+msgid "%d file is accepted."
+msgid_plural "%d files are accepted."
+msgstr[0] "%d файл принят."
+msgstr[1] "%d файла принято."
+msgstr[2] "%d файлов принято."
+msgstr[3] "%d файла принято."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:164
+msgid "%d file is moved."
+msgid_plural "%d files are moved."
+msgstr[0] "%d файл перенесён."
+msgstr[1] "%d файла перенесено."
+msgstr[2] "%d файлов перенесено."
+msgstr[3] "%d файла перенесено."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
+msgid "%d file is deleted."
+msgid_plural "%d files are deleted."
+msgstr[0] "%d файл удалён."
+msgstr[1] "%d файла удалено."
+msgstr[2] "%d файлов удалено."
+msgstr[3] "%d файла удалено."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:170
+msgid "%d file is left as it was."
+msgid_plural "%d files are left as they were."
+msgstr[0] "%d файл оставлен как был."
+msgstr[1] "%d файла оставлено как было."
+msgstr[2] "%d файлов оставлено как было."
+msgstr[3] "%d файла оставлено как было."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:36
+msgid "The files will be published. Those already published are left as they are."
+msgstr "Файлы будут опубликованы. Уже опубликованные останутся как есть."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
+msgid "The files will be moved to the section \"%s\" together with their additional files."
+msgstr "Файлы будут перенесены в раздел «%s» вместе с дополнительными файлами."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:40
+msgid "The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
+msgstr "Файлы, их дополнительные файлы, скриншоты, комментарии и закладки будут удалены. Отменить это нельзя."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
+msgid "Chosen files: %d"
+msgstr "Выбрано файлов: %d"
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
+msgid "Close"
+msgstr "Закрыть"
+
+#: modules/johncms/downloads/templates/admin/files.twig:55
+msgid "Selected: %d"
+msgstr "Выбрано: %d"
+
+#: modules/johncms/downloads/templates/admin/files.twig:55
+msgid "%d not shown"
+msgstr "%d не на этой странице"
+
+#: modules/johncms/downloads/templates/admin/files.twig:78
+msgid "Clear selection"
+msgstr "Снять выделение"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:62
+msgid "Continue"
+msgstr "Продолжить"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:69
+msgid "Select all files on this page"
+msgstr "Выбрать все файлы на странице"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:70
+msgid "Select files"
+msgstr "Выбор файлов"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:85
+msgid "Select file: %s"
+msgstr "Выбрать файл: %s"

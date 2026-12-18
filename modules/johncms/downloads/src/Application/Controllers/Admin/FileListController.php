@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Application\Controllers\Admin;
 
+use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Http\PageMeta;
 use Johncms\Http\Pagination\PaginationFactory;
 use Johncms\Http\Pagination\PaginationGuard;
@@ -11,6 +12,7 @@ use Johncms\Http\Request;
 use Johncms\Http\Session;
 use Johncms\Http\View\ViewResponse;
 use Johncms\Modules\Downloads\Application\Services\DownloadsAdminTabs;
+use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\Services\FileListRowMapper;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
@@ -39,6 +41,7 @@ final readonly class FileListController
         private Session $session,
         private DownloadsAdminTabs $tabs,
         private UserRepositoryInterface $users,
+        private AccessCheckerInterface $access,
     ) {
     }
 
@@ -56,6 +59,10 @@ final readonly class FileListController
             redirect($redirect->url, $redirect->status);
         }
 
+        $sectionPaths = $this->controls->sectionPaths($tree);
+        // The script asks the same address as the page, so it is the list as it is seen.
+        $back = $this->controls->returnUrl($request->getRequestUri(), FileListControlsMapper::PATH);
+
         $data = [
             'controls'   => $this->controls->map($filter, $tree, $this->authorName($filter->authorId)),
             'search'     => $filter->search,
@@ -70,12 +77,18 @@ final readonly class FileListController
                     $pagination->getPerPage(),
                     $pagination->getOffset(),
                 ),
-                $this->controls->sectionPaths($tree),
-                // The script asks the same address as the page, so it is the list as it is seen.
-                $this->controls->returnUrl($request->getRequestUri(), FileListControlsMapper::PATH),
+                $sectionPaths,
+                $back,
             ),
             'total'      => $pagination->getTotal(),
             'pagination' => $pagination->render(),
+            'bulk'       => [
+                'action'   => FileBulkController::URL,
+                'back'     => $back,
+                'limit'    => FileBulkController::LIMIT,
+                // Moving is a permission of its own: without it the sections are not offered.
+                'sections' => $this->access->allows(DownloadsPermissions::FILE_MOVE) ? $sectionPaths : [],
+            ],
         ];
 
         if ($request->isXmlHttpRequest()) {

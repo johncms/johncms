@@ -6,6 +6,7 @@
     @var array        rows
     @var int          total
     @var \Twig\Markup pagination
+    @var array        bulk
 #}
 {% include '@admin/components/list-state.twig' with {controls: controls} only %}
 {% include '@admin/components/list-filters.twig' with {controls: controls} only %}
@@ -14,4 +15,5 @@
     rows: rows,
     total: total,
     pagination: pagination,
+    bulk: bulk,
 } only %}

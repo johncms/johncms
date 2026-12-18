@@ -2,10 +2,15 @@
     The files the filter lets through: the chips of what is applied, the section the list is
     narrowed to with what can be done to it, the table with its sortable columns and the pages.
 
+    A box on each row chooses the file for a bulk action. The boxes belong to the form above the
+    table, which the script of the selection (src/admin/js/bulk-selection.ts) hides for the bar at
+    the foot of the page; without the script the form does the same for one page.
+
     @param array        controls
     @param array        rows       Built by FileListRowMapper.
     @param int          total
     @param \Twig\Markup pagination
+    @param array        bulk       action, back, limit, sections (by id, empty without the right to move).
 #}
 <div class="admin-list-results" data-live-list-region="results">
     {% include '@admin/components/ui/filter-chips.twig' with {chips: controls.chips, clear_url: controls.clear_url} only %}
@@ -35,10 +40,35 @@
                 description: controls.chips is empty ? '' : __('Change the search or reset the filters.'),
             } only %}
         {% else %}
+            <form method="post" action="{{ bulk.action }}" id="downloads-bulk-form" class="card-header d-flex flex-wrap gap-2 align-items-end" data-bulk-form>
+                <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                <input type="hidden" name="back" value="{{ bulk.back }}">
+                <div>
+                    <label class="form-label" for="downloads-bulk-action">{{ __('Bulk actions') }}</label>
+                    <select class="form-select" name="bulk_action" id="downloads-bulk-action">
+                        <option value="accept">{{ __('Accept') }}</option>
+                        {% if bulk.sections %}<option value="move">{{ __('Move') }}</option>{% endif %}
+                        <option value="delete">{{ __('Delete') }}</option>
+                    </select>
+                </div>
+                {% if bulk.sections %}
+                    <div>
+                        <label class="form-label" for="downloads-bulk-section">{{ __('Move to') }}</label>
+                        <select class="form-select" name="target_section" id="downloads-bulk-section">
+                            {% for id, title in bulk.sections %}<option value="{{ id }}">{{ title }}</option>{% endfor %}
+                        </select>
+                    </div>
+                {% endif %}
+                <button class="btn btn-outline-primary" type="submit">{{ __('Continue') }}</button>
+            </form>
             <div class="table-responsive">
                 <table class="table table-hover admin-downloads-files">
                     <thead>
                         <tr>
+                            <th scope="col" class="admin-downloads-files__select">
+                                <input class="form-check-input" type="checkbox" data-bulk-all hidden aria-label="{{ __('Select all files on this page') }}">
+                                <span class="visually-hidden" data-bulk-all-label>{{ __('Select files') }}</span>
+                            </th>
                             {% include '@admin/components/ui/sort-header.twig' with {title: __('File'), link: controls.sort.title} only %}
                             <th scope="col" class="d-none d-md-table-cell">{{ __('Section') }}</th>
                             <th scope="col" class="d-none d-lg-table-cell">{{ __('Author') }}</th>
@@ -51,7 +81,10 @@
                     <tbody>
                         {% for row in rows %}
                             <tr>
-                                <td>
+                                <td class="admin-downloads-files__select">
+                                    <input class="form-check-input" type="checkbox" name="ids[]" value="{{ row.id }}" form="downloads-bulk-form" aria-label="{{ __('Select file: %s')|format(row.title) }}">
+                                </td>
+                                <td class="admin-downloads-files__main">
                                     <div class="admin-downloads-files__file">
                                         <span class="admin-downloads-files__thumb" aria-hidden="true">
                                             {% if row.thumb %}

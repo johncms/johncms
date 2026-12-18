@@ -1,0 +1,69 @@
+{#
+    Confirming what is done at once to the files chosen in the list. Answered to the modal of the
+    panel as it is, and put into a page (dialog-page.twig) for a plain visit. A refusal comes with
+    the error alone and no form.
+
+    @var string     title
+    @var string     action      Empty for a refusal.
+    @var string     bulk_action accept | move | delete; empty for a refusal.
+    @var array|null target      id, title — the section the files are moved to.
+    @var list       files       id, title, awaiting.
+    @var string     error       Empty unless the choice cannot be carried out.
+    @var string     close_url
+    @var string     back        The list as it was, where the action leads back.
+#}
+{% embed '@admin/components/ui/dialog.twig' with {
+    title: title,
+    action: action,
+    close_url: close_url,
+    bulk_action: bulk_action,
+    target: target,
+    files: files,
+    error: error,
+    back: back,
+} only %}
+    {% block body %}
+        {% if error %}
+            <div class="alert alert-danger mb-0">{{ error }}</div>
+        {% else %}
+            <input type="hidden" name="bulk_action" value="{{ bulk_action }}">
+            <input type="hidden" name="target_section" value="{{ target ? target.id : 0 }}">
+            <input type="hidden" name="back" value="{{ back }}">
+            <input type="hidden" name="confirmed" value="1">
+            {% for file in files %}<input type="hidden" name="ids[]" value="{{ file.id }}">{% endfor %}
+
+            {% if bulk_action == 'accept' %}
+                <p>{{ __('The files will be published. Those already published are left as they are.') }}</p>
+            {% elseif bulk_action == 'move' %}
+                <p>{{ __('The files will be moved to the section "%s" together with their additional files.')|format(target.title) }}</p>
+            {% else %}
+                <div class="alert alert-danger">{{ __('The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone.') }}</div>
+            {% endif %}
+
+            <div class="fw-semibold mb-1">{{ __('Chosen files: %d')|format(files|length) }}</div>
+            <ul class="admin-downloads-bulk-names">
+                {% for file in files %}
+                    <li>
+                        {{ file.title }}
+                        {% if file.awaiting %}
+                            <span class="badge rounded-pill badge-dot bg-warning-subtle text-warning-emphasis">{{ __('Waiting for moderation') }}</span>
+                        {% endif %}
+                    </li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    {% endblock %}
+    {% block footer %}
+        <a href="{{ close_url }}" class="btn btn-secondary" data-bs-dismiss="modal">{{ error ? __('Close') : __('Cancel') }}</a>
+        {% if not error %}
+            {% if bulk_action == 'delete' %}
+                <button type="submit" class="btn btn-danger">
+                    {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 14} only %}
+                    {{ __('Delete') }}
+                </button>
+            {% else %}
+                <button type="submit" class="btn btn-primary">{{ bulk_action == 'accept' ? __('Accept') : __('Move') }}</button>
+            {% endif %}
+        {% endif %}
+    {% endblock %}
+{% endembed %}

@@ -356,6 +356,53 @@
         3 => '%s скачивания',
       ),
       'Author' => 'Автор',
+      'Choose the files and what to do with them.' => 'Выберите файлы и что с ними сделать.',
+      'Select at most %d files.' => 'Выберите не больше %d файлов.',
+      'The chosen files are gone: somebody has deleted them.' => 'Выбранных файлов уже нет: их кто-то удалил.',
+      'Accept the files' => 'Принять файлы',
+      'Move the files' => 'Перенести файлы',
+      'Delete the files' => 'Удалить файлы',
+      'Bulk actions' => 'Массовые действия',
+      '%d file is accepted.' => 
+      array (
+        0 => '%d файл принят.',
+        1 => '%d файла принято.',
+        2 => '%d файлов принято.',
+        3 => '%d файла принято.',
+      ),
+      '%d file is moved.' => 
+      array (
+        0 => '%d файл перенесён.',
+        1 => '%d файла перенесено.',
+        2 => '%d файлов перенесено.',
+        3 => '%d файла перенесено.',
+      ),
+      '%d file is deleted.' => 
+      array (
+        0 => '%d файл удалён.',
+        1 => '%d файла удалено.',
+        2 => '%d файлов удалено.',
+        3 => '%d файла удалено.',
+      ),
+      '%d file is left as it was.' => 
+      array (
+        0 => '%d файл оставлен как был.',
+        1 => '%d файла оставлено как было.',
+        2 => '%d файлов оставлено как было.',
+        3 => '%d файла оставлено как было.',
+      ),
+      'The files will be published. Those already published are left as they are.' => 'Файлы будут опубликованы. Уже опубликованные останутся как есть.',
+      'The files will be moved to the section "%s" together with their additional files.' => 'Файлы будут перенесены в раздел «%s» вместе с дополнительными файлами.',
+      'The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone.' => 'Файлы, их дополнительные файлы, скриншоты, комментарии и закладки будут удалены. Отменить это нельзя.',
+      'Chosen files: %d' => 'Выбрано файлов: %d',
+      'Close' => 'Закрыть',
+      'Selected: %d' => 'Выбрано: %d',
+      '%d not shown' => '%d не на этой странице',
+      'Clear selection' => 'Снять выделение',
+      'Continue' => 'Продолжить',
+      'Select all files on this page' => 'Выбрать все файлы на странице',
+      'Select files' => 'Выбор файлов',
+      'Select file: %s' => 'Выбрать файл: %s',
     ),
     'column' => 
     array (
