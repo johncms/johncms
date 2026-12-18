@@ -127,7 +127,7 @@
       '%d photo' => '%d foto',
       'This will create a separate copy visible according to your profile settings.' => 'Salinan terpisah akan dibuat dan ditampilkan sesuai pengaturan profil Anda.',
       'Move' => 'Pindah',
-      'Are you sure you want to delete this image?' => 'Apakah Anda yakin menghapus gambar ini?',
+      'Are you sure you want to delete this image?' => 'Apakah Anda yakin ingin menghapus gambar ini?',
       '%d more photo' => '%d foto lainnya',
       'Like' => 'Suka',
       'Dislike' => 'Tidak suka',

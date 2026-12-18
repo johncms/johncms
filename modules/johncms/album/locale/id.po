@@ -602,7 +602,7 @@ msgstr "Pindah"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:21
 msgid "Are you sure you want to delete this image?"
-msgstr "Apakah Anda yakin menghapus gambar ini?"
+msgstr "Apakah Anda yakin ingin menghapus gambar ini?"
 
 #: modules/johncms/album/templates/public/components/profile-preview.twig:16
 msgid "%d more photo"

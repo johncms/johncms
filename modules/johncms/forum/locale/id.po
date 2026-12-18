@@ -1508,7 +1508,7 @@ msgstr "Hapus pos terakhir"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:78
 msgid "Do you really want to delete the answer?"
-msgstr "Apakah Anda yakin menghapus jawaban ini?"
+msgstr "Apakah Anda yakin ingin menghapus jawaban ini?"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:26
 #: modules/johncms/forum/templates/public/components/poll.twig:52
@@ -1748,7 +1748,7 @@ msgstr "Riwayat Pencarian"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Do you really want to clear the search history?"
-msgstr "Apakah Anda yakin menghapus riwayat pencarian?"
+msgstr "Apakah Anda yakin ingin mengosongkan riwayat pencarian?"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Clear"
@@ -1835,7 +1835,7 @@ msgstr "Hapus topik ini?"
 
 #: modules/johncms/forum/templates/public/topic.twig:273
 msgid "Do you really want to delete a poll?"
-msgstr "Anda yakin menghapus tanggapan?"
+msgstr "Apakah Anda yakin ingin menghapus jajak pendapat?"
 
 #: modules/johncms/forum/templates/public/topic.twig:299
 msgid "Do not answer this post"

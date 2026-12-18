@@ -196,7 +196,7 @@ msgstr "Hapus bidang"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:181
 msgid "Are you sure you want to delete the field?"
-msgstr "Hapus bidang ini?"
+msgstr "Apakah Anda yakin ingin menghapus bidang ini?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:211
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:281
@@ -358,7 +358,7 @@ msgstr "Entri dengan kode ini sudah ada"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:244
 msgid "Are you sure you want to delete the item?"
-msgstr "Hapus entri ini?"
+msgstr "Apakah Anda yakin ingin menghapus entri ini?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:279
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:210
@@ -393,7 +393,7 @@ msgstr "Hapus bagian"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:161
 msgid "Are you sure you want to delete the section?"
-msgstr "Hapus bagian ini?"
+msgstr "Apakah Anda yakin ingin menghapus bagian ini?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:162
 msgid "Nested sections will be deleted too."

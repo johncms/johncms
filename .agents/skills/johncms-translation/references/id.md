@@ -55,6 +55,8 @@ Use these instead of what a file may still say.
 | `ERROR:` | GALAT: | `GAGAL:`, which is a failure |
 | forum rules | aturan forum | `ketentuan forum` |
 | processed (a status) | sudah diproses | `diproses`, which reads as being processed |
+| `Are you sure you want to …?`, `Do you really want to …?` | Apakah Anda yakin ingin …? | `Anda yakin …?`, `Apakah Anda yakin menghapus …?` without `ingin`, a bare `Hapus … ini?` |
+| poll (the forum) | jajak pendapat | `tanggapan`, which is a response |
 
 ## Proposed terms
 

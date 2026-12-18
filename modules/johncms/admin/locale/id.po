@@ -631,7 +631,7 @@ msgstr "Hapus tautan tidak aktif"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:194
 msgid "Are you sure you want to delete all inactive links?"
-msgstr "Apakah Anda yakin menghapus semua tautan tidak aktif?"
+msgstr "Apakah Anda yakin ingin menghapus semua tautan yang tidak aktif?"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:214
 msgid "Inactive links deleted"
@@ -1737,7 +1737,7 @@ msgstr "Layanan: %s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
-msgstr "Apakah Anda yakin menghapus tautan?"
+msgstr "Apakah Anda yakin ingin menghapus tautan ini?"
 
 #: modules/johncms/admin/templates/ad-form.twig:48
 #: modules/johncms/admin/templates/ads.twig:54
@@ -2193,7 +2193,7 @@ msgstr "Kode tersimpan dijalankan secara terpisah dari panel. Penghitung yang ha
 
 #: modules/johncms/admin/templates/counter-form.twig:80
 msgid "Showing"
-msgstr "Pengaturan tampilan"
+msgstr "Aktivasi"
 
 #: modules/johncms/admin/templates/counter-form.twig:84
 #: modules/johncms/admin/templates/dashboard/system.twig:73
