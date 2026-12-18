@@ -25,7 +25,8 @@ The conventions of each target locale are:
 | `tr` | Turkish; use `siz`. |
 | `id` | Indonesian; use `Anda`. |
 | `vi` | Vietnamese; use `bạn`. |
-| `zh` | Traditional Chinese (`zh-TW`); use `您` and the vocabulary of Taiwan. |
+| `zh-Hans` | Simplified Chinese (`zh-CN`); use `您` and the vocabulary of mainland China. |
+| `zh-Hant` | Traditional Chinese (`zh-TW`); use `您` and the vocabulary of Taiwan. |
 | `lt` | Lithuanian; use `jūs`. |
 | `ar` | Modern Standard Arabic; prefer neutral wording over gendered address. |
 | `fa` | Persian; use `شما`. |
@@ -46,7 +47,7 @@ Do not translate into English. If a requested locale is not listed, ask which re
 ## Sources and translation quality
 
 - Treat the English `msgid` as the primary source of meaning; the project has no `en.po`.
-- The files carry no `msgctxt`, so a short string (`Close`, `Read`, `Time`) is ambiguous on its own. Open the code its `#:` reference points to before translating it, and all of the references when there are several.
+- Most entries carry no `msgctxt`, so a short string (`Close`, `Read`, `Time`) is ambiguous on its own. Open the code its `#:` reference points to before translating it, and all of the references when there are several.
 - Decide what a short string is before translating it: a button or action, a heading, a status, a reason in a log; a noun or a verb; a duration or a time of day. Compare the result with the Russian translation: when the two differ in meaning, check the code again.
 - Read and translate complete PO entries, not physical lines. A `msgid` may continue across several quoted lines; join all of them before translating, include every sentence, and preserve intentional `\n` paragraph breaks in `msgstr`. Never treat the first physical segment as the whole message.
 - Use Russian translations as additional context for ambiguous wording and technical terms; do not let them override clear English meaning.

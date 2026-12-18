@@ -1,0 +1,22 @@
+{#
+    The translation of the date picker for the language of the page. flatpickr names a few
+    languages otherwise than the site does, or ships the script the site does not use by default:
+    the site writes Uzbek in Latin letters and Chinese in two scripts. The name of the
+    translation in flatpickr.l10ns is the name of its file with an underscore for the hyphen.
+#}
+{% set file = {
+    'kk': 'kz',
+    'uz': 'uz_latn',
+    'vi': 'vn',
+    'zh-Hans': 'zh',
+    'zh-Hant': 'zh-tw',
+}[app.locale] ?? app.locale %}
+{% if app.locale != 'en' and asset_exists('js/flatpickr/' ~ file ~ '.js') %}
+    {# The bundle is a deferred module, so the locale has to wait for it to define flatpickr. #}
+    <script src="{{ asset('js/flatpickr/' ~ file ~ '.js') }}" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            flatpickr.localize(flatpickr.l10ns['{{ file|replace({'-': '_'})|e('js') }}']);
+        });
+    </script>
+{% endif %}

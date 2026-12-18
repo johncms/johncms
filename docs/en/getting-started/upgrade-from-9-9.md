@@ -1,5 +1,5 @@
 ---
-source: b39e1f1b4b
+source: ace50c5d96
 ---
 
 # Upgrading from version 9.9
@@ -369,3 +369,9 @@ The old public URLs have been removed without redirects: they were forms, not pa
 The admin section opens to users who have both `admin.access` and `downloads.moderate`; the “Download moderator” role gets `admin.access` by default. Moving a file also requires `downloads.file.move`.
 
 The downloads comments switch has moved from the system settings to `/admin/downloads/settings`; the value is stored under the same `mod_down_comm` key. That key used to switch the album comments as well; albums now have their own `mod_album_comm` key, enabled by default. If the downloads comments were switched off on your site, the album comments will be switched on after the upgrade: switch them off in the system settings if needed.
+
+## Chinese: two codes instead of `zh`
+
+Chinese is now two languages, one per script: `zh-Hans` is simplified, `zh-Hant` is traditional. The former `zh` was traditional and became `zh-Hant`; its translations are kept.
+
+If the site already ran an early 10.0 build with Chinese enabled, `system:update` carries over the choice of the users. The migration does not touch the settings of the site itself: in `config/autoload/system.local.php` replace the `'zh'` key in `lng_list` with `'zh-Hant'`, and the `'lng' => 'zh'` value too if Chinese was the default language. The same can be done in the admin panel by selecting Traditional Chinese again under "Languages".

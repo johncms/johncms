@@ -1,6 +1,6 @@
 # Traditional Chinese glossary
 
-Terms of the `zh` locale. Nouns stand in the singular unless the term is plural, verbs in the dictionary form. Use the characters and the vocabulary of Taiwan, and full-width punctuation.
+Terms of the `zh-Hant` locale. Nouns stand in the singular unless the term is plural, verbs in the dictionary form. Use the characters and the vocabulary of Taiwan, and full-width punctuation.
 
 A translation may depart from the tables when the context requires it.
 

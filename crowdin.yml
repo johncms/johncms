@@ -24,43 +24,68 @@
 files:
   - source: /modules/johncms/admin/locale/admin.pot
     translation: /modules/johncms/admin/locale/%two_letters_code%.po
+    # Crowdin gives both scripts of Chinese the same two-letter code, zh: the site names them apart.
+    languages_mapping: &languages_mapping
+      two_letters_code:
+        zh-CN: zh-Hans
+        zh-TW: zh-Hant
   - source: /modules/johncms/album/locale/album.pot
     translation: /modules/johncms/album/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/auth/locale/auth.pot
     translation: /modules/johncms/auth/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/collections/locale/collections.pot
     translation: /modules/johncms/collections/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/community/locale/community.pot
     translation: /modules/johncms/community/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/consent/locale/consent.pot
     translation: /modules/johncms/consent/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/contacts/locale/contacts.pot
     translation: /modules/johncms/contacts/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/downloads/locale/downloads.pot
     translation: /modules/johncms/downloads/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/forum/locale/forum.pot
     translation: /modules/johncms/forum/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/guestbook/locale/guestbook.pot
     translation: /modules/johncms/guestbook/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/help/locale/help.pot
     translation: /modules/johncms/help/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/homepage/locale/homepage.pot
     translation: /modules/johncms/homepage/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/library/locale/library.pot
     translation: /modules/johncms/library/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/mail/locale/mail.pot
     translation: /modules/johncms/mail/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/news/locale/news.pot
     translation: /modules/johncms/news/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/notifications/locale/notifications.pot
     translation: /modules/johncms/notifications/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/online/locale/online.pot
     translation: /modules/johncms/online/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/profile/locale/profile.pot
     translation: /modules/johncms/profile/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /modules/johncms/redirect/locale/redirect.pot
     translation: /modules/johncms/redirect/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /system/locale/system.pot
     translation: /system/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping
   - source: /public/install/locale/install.pot
     translation: /public/install/locale/%two_letters_code%.po
+    languages_mapping: *languages_mapping

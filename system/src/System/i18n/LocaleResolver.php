@@ -101,16 +101,17 @@ final readonly class LocaleResolver
 
     /**
      * The first language of the Accept-Language header, in the order of preference the browser
-     * gives, that the site offers. Only the language counts, not the region: zh-CN and zh-TW both
-     * open the Chinese of the site. Nothing is stored, so a visitor who changes the language of
-     * their system sees the site follow it.
+     * gives, that the site offers. The region counts only where it tells the script: zh-TW and
+     * zh-CN are read in different scripts, so they open different languages of the site, while
+     * pt-PT opens the Portuguese the site has. Nothing is stored, so a visitor who changes the
+     * language of their system sees the site follow it.
      *
      * @param array<string, mixed> $localeList
      */
     private function browserLocale(array $localeList): ?string
     {
         foreach ($this->request()->getLanguages() as $language) {
-            $code = strtolower(explode('_', $language)[0]);
+            $code = BrowserLanguage::toLocale($language);
 
             if (array_key_exists($code, $localeList)) {
                 return $code;

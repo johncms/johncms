@@ -49,11 +49,14 @@ Rules:
 
 ## Languages of the CMS
 
-The languages of the CMS are those of the Crowdin project, one code each (`%two_letters_code%`: `pt` is pt-BR, `zh` is zh-TW, `sr` is sr-CS). A language is installed by its `system/locale/<code>.ini` (`name` is the endonym in short form, `version`); the administrator enables the ones on offer in the panel, and the installer offers all installed. A language added to Crowdin also needs:
+The languages of the CMS are those of the Crowdin project, one code each: Crowdin's `%two_letters_code%` (`pt` is pt-BR, `sr` is sr-CS), except Chinese, written in two scripts — `zh-Hans` (zh-CN, simplified) and `zh-Hant` (zh-TW, traditional). Crowdin gives both `zh`, so `languages_mapping` in `crowdin.yml` names them apart, and every `files` entry carries it (`languages_mapping: *languages_mapping`). A language is installed by its `system/locale/<code>.ini` (`name` is the endonym in short form, `version`); the administrator enables the ones on offer in the panel, and the installer offers all installed. A language added to Crowdin also needs:
 
 * the `.ini` above;
 * its Open Graph locale in `SeoRuntime::LOCALES`;
-* its code in `TextDirection::RIGHT_TO_LEFT` when it is written from right to left (the layouts read `app.is_rtl`, the installer `is_rtl`).
+* its code in `TextDirection::RIGHT_TO_LEFT` when it is written from right to left (the layouts read `app.is_rtl`, the installer `is_rtl`);
+* its flag, `public/themes/default/assets/images/flags/<code in lower case>.svg` (from flag-icons);
+* when flatpickr or CKEditor name it otherwise, or ship another script by default: the map in `themes/default/templates/components/date-picker-locale.twig` and in `themes/default/src/js/editor/translation.ts`;
+* when a browser names it by a region or a script rather than the code: `BrowserLanguage`.
 
 Its `.po` files arrive with `make crowdin-download`.
 
@@ -115,7 +118,7 @@ strings. Rules:
 * Each module has its own domain named after the module — the name alone, without the vendor (`forum`, `mail`, …) — with files in `modules/<vendor>/<module>/locale/`.
 * The `system` domain (`system/locale/`) covers `system/src`, the templates of the default theme, `system/helpers.php`, `system/bootstrap.php` and the shared config files — see `ScanDomainResolver::coreDomains()`. Modules never write into it implicitly; a module string meant for `system` uses `d__('system', …)`.
 * A module is scanned on its own once it has a `locale/` directory: the domain is its `alias` from `module.php`, the `.pot` goes to `<module>/locale/<alias>.pot`, and the sources are `src/`, `templates/` and `config/`. Anything else in the module (tests, vendor, demo, migrations) is not scanned. A module laid out otherwise lists its paths in `module.php` — `'translations' => ['sources' => ['src', 'lib/Widgets.php']]` — and the list replaces the default; a path leaving the module is refused. Modules installed through Composer (`vendor/`) are scanned only with `--module=`.
-* A new module of the release therefore needs one registration besides its `locale/` directory: a `files` entry in `crowdin.yml` (`source: <domain>.pot`, `translation: %two_letters_code%.po`) — without it the domain never reaches Crowdin.
+* A new module of the release therefore needs one registration besides its `locale/` directory: a `files` entry in `crowdin.yml` (`source: <domain>.pot`, `translation: %two_letters_code%.po`, `languages_mapping: *languages_mapping`) — without it the domain never reaches Crowdin.
 * A module with a `.pot` but no `<lang>.po` falls back to English for that language. Adding a language means creating `<lang>.po` in the module's `locale/` directory.
 
 ## Adding / Changing Strings — Checklist

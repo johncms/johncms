@@ -74,6 +74,24 @@ final class LocaleResolverTest extends TestCase
         self::assertSame('ru', $this->resolve('/', new User(), 'de;q=1, en;q=0.5, ru;q=0.8'));
     }
 
+    /**
+     * Chinese is two languages of the site, one per script: the region of the browser picks it.
+     */
+    public function testTheRegionOfAChineseBrowserPicksTheScript(): void
+    {
+        ConfigRepository::init(
+            [
+                'johncms' => [
+                    'lng'      => 'en',
+                    'lng_list' => ['en' => 'English', 'zh-Hans' => '简体中文', 'zh-Hant' => '繁體中文'],
+                ],
+            ]
+        );
+
+        self::assertSame('zh-Hant', $this->resolve('/', new User(), 'zh-TW,zh;q=0.9'));
+        self::assertSame('zh-Hans', $this->resolve('/', new User(), 'zh-CN,zh;q=0.9'));
+    }
+
     public function testABrowserWithoutAnOfferedLanguageGetsTheSystemLocale(): void
     {
         ConfigRepository::init(

@@ -44,7 +44,8 @@ final readonly class SeoRuntime implements RuntimeExtensionInterface
         'uk' => 'uk_UA',
         'uz' => 'uz_UZ',
         'vi' => 'vi_VN',
-        'zh' => 'zh_TW',
+        'zh-Hans' => 'zh_CN',
+        'zh-Hant' => 'zh_TW',
     ];
 
     /**

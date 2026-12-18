@@ -104,6 +104,18 @@ describe('the language', () => {
         expect(editor.locale.contentLanguage).toBe('pt-br');
     });
 
+    it('takes the translation CKEditor names otherwise for the script of Chinese', async () => {
+        await create({language: 'zh-Hans'});
+        expect(editor.locale.uiLanguage).toBe('zh-cn');
+        expect(editor.locale.contentLanguage).toBe('zh-hans');
+        await editor.destroy();
+
+        document.body.innerHTML = '<textarea></textarea>';
+        await create({language: 'zh-Hant'});
+        expect(editor.locale.uiLanguage).toBe('zh');
+        expect(editor.locale.contentLanguage).toBe('zh-hant');
+    });
+
     it('falls back to the translation of the language, then to English', async () => {
         await create({language: 'uk_UA'});
         expect(editor.locale.uiLanguage).toBe('uk');

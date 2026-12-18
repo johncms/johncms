@@ -10,6 +10,7 @@ import type { EditorConfig, HeadingOption, Translations } from 'ckeditor5';
 import 'ckeditor5/ckeditor5.css';
 import '../../scss/editor.scss';
 import { csrfHeaders } from '../csrf';
+import { translationNames } from '../../../js/editor/translation';
 
 const translations = import.meta.glob([
   '/node_modules/ckeditor5/dist/translations/*.js',
@@ -20,8 +21,9 @@ const translations = import.meta.glob([
 export async function createEditor(textarea: HTMLTextAreaElement, dataset: DOMStringMap): Promise<ClassicEditor> {
   const { language = 'en', uploadUrl } = dataset;
   const locale = language.replaceAll('_', '-').toLowerCase();
-  const translation = translations[`/node_modules/ckeditor5/dist/translations/${locale}.js`]
-    ?? translations[`/node_modules/ckeditor5/dist/translations/${locale.split('-')[0]}.js`];
+  const translation = translationNames(locale)
+    .map((name) => translations[`/node_modules/ckeditor5/dist/translations/${name}.js`])
+    .find((load) => load !== undefined);
   const dictionary = translation ? (await translation() as { default: Translations }).default : null;
   const uiLanguage = dictionary ? Object.keys(dictionary)[0] : 'en';
 

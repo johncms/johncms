@@ -89,4 +89,13 @@ describe('the editor of the panel', () => {
         await create({language: 'xx'});
         expect(editor.config.get('language')).toEqual({ui: 'en', content: 'xx'});
     });
+
+    it('speaks the script of Chinese the page is written in', async () => {
+        await create({language: 'zh-Hans'});
+        expect(editor.config.get('language')).toEqual({ui: 'zh-cn', content: 'zh-hans'});
+        await editor.destroy();
+
+        await create({language: 'zh-Hant'});
+        expect(editor.config.get('language')).toEqual({ui: 'zh', content: 'zh-hant'});
+    });
 });

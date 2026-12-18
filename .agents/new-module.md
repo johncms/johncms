@@ -357,6 +357,7 @@ A module of the release also needs a `crowdin.yml` `files` entry, otherwise the 
    ```yaml
    - source: /modules/johncms/<module>/locale/<module>.pot
      translation: /modules/johncms/<module>/locale/%two_letters_code%.po
+     languages_mapping: *languages_mapping
    ```
 
 Then generate the template and the runtime dictionaries:
