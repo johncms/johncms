@@ -1563,3 +1563,28 @@ msgstr "Надпись на кнопке скачивания, например 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
 msgstr "Надпись на кнопке скачивания, например «WinAMP v1.10.233»; если оставить пустым — «Скачать». До 200 символов."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:84
+msgid "The file is replaced."
+msgstr "Файл заменён."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:134
+#: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:49
+msgid "The file could not be replaced."
+msgstr "Не удалось заменить файл."
+
+#: modules/johncms/downloads/templates/admin/file.twig:114
+msgid "Replace the file"
+msgstr "Заменить файл"
+
+#: modules/johncms/downloads/templates/admin/file.twig:115
+msgid "Drop the new version here"
+msgstr "Перетащите сюда новую версию"
+
+#: modules/johncms/downloads/templates/admin/file.twig:116
+msgid "The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk."
+msgstr "Скачивания, рейтинг, комментарии и скриншоты сохранятся, а старый файл удалится с диска."
+
+#: modules/johncms/downloads/templates/admin/file.twig:69
+msgid "Saved all the same:"
+msgstr "При этом сохранено:"

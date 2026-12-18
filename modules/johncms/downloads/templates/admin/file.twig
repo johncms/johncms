@@ -9,10 +9,12 @@
                                       comments, awaiting, accept (the action of the button, or null),
                                       missing.
     @var array        fields          title, link_text, description.
-    @var list         errors          Why the last save was refused.
+    @var list         errors          Why the last save was refused, in full or in part.
+    @var list         done            What that save did all the same.
     @var list         screenshots     name, url, preview, delete_url.
     @var list         attachments     title, name, size, rename_url, delete_url.
     @var string       extensions      What an additional file may be, joined into one line.
+    @var string       accept          The same, as the attribute of a field of files.
     @var string       action_url
     @var string       attachment_url
     @var string       site_url
@@ -61,7 +63,12 @@
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: error_message} only %}
     {% endif %}
     {% if errors is not empty %}
-        {% include '@theme/components/alert.twig' with {alert_type: 'alert-danger', alert: errors} only %}
+        <div class="alert alert-danger" role="alert">
+            {% for error in errors %}{{ error }}{% if not loop.last %}<br>{% endif %}{% endfor %}
+            {% if done is not empty %}
+                <div class="mt-2 pt-2 border-top border-danger-subtle">{{ __('Saved all the same:') }} {{ done|join(' ') }}</div>
+            {% endif %}
+        </div>
     {% endif %}
     {% if file.missing %}
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-warning', alert: __('The file is missing on the disk: the visitors cannot download it.')} only %}
@@ -102,6 +109,20 @@
                             name: 'description',
                             id: 'file-description',
                             value: fields.description,
+                        } only %}
+                    </div>
+                </div>
+
+                <div class="card mt-3">
+                    <div class="card-header">{{ __('File') }}</div>
+                    <div class="card-body">
+                        {% include '@admin/components/ui/file-drop.twig' with {
+                            id: 'file-replacement',
+                            name: 'file',
+                            label: __('Replace the file'),
+                            accept: accept,
+                            drop_title: __('Drop the new version here'),
+                            hint: __('The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk.') ~ ' ' ~ __('Allowed extensions') ~ ': ' ~ extensions,
                         } only %}
                     </div>
                 </div>
@@ -186,7 +207,7 @@
                         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
                         <div>
                             <label class="form-label" for="attachment-file">{{ __('Select File') }}</label>
-                            <input type="file" class="form-control" id="attachment-file" name="attachment" required aria-describedby="attachment-file-hint">
+                            <input type="file" class="form-control" id="attachment-file" name="attachment" accept="{{ accept }}" required aria-describedby="attachment-file-hint">
                             <div class="form-text" id="attachment-file-hint">{{ __('Allowed extensions') }}: {{ extensions }}</div>
                         </div>
                         <div>

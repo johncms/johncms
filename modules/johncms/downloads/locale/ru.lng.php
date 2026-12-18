@@ -410,6 +410,12 @@
       'What the link to this file says on the page of the file.' => 'Так ссылка на этот файл называется на странице файла.',
       'What the download button says, for example "WinAMP v1.10.233"; "Download" if left empty.' => 'Надпись на кнопке скачивания, например «WinAMP v1.10.233»; если оставить пустым — «Скачать».',
       'What the download button says, for example "WinAMP v1.10.233"; "Download" if left empty. Up to 200 characters.' => 'Надпись на кнопке скачивания, например «WinAMP v1.10.233»; если оставить пустым — «Скачать». До 200 символов.',
+      'The file is replaced.' => 'Файл заменён.',
+      'The file could not be replaced.' => 'Не удалось заменить файл.',
+      'Replace the file' => 'Заменить файл',
+      'Drop the new version here' => 'Перетащите сюда новую версию',
+      'The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk.' => 'Скачивания, рейтинг, комментарии и скриншоты сохранятся, а старый файл удалится с диска.',
+      'Saved all the same:' => 'При этом сохранено:',
     ),
     'column' => 
     array (

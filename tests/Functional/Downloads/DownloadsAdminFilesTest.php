@@ -136,7 +136,7 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
 
         $page = $this->document('/admin/downloads', FunctionalUserFactory::createSupervisor());
 
-        self::assertNotNull($page->querySelector('.admin-downloads-files__thumb img[src="/downloads/preview/' . $picture . '"]'));
+        self::assertNotNull($page->querySelector('.admin-downloads-files__thumb img[src^="/downloads/preview/' . $picture . '?v="]'), 'The time of the file keeps a new version out of the cache.');
         self::assertNotNull($page->querySelector('.admin-downloads-files__thumb use[href$="#file-music"]'));
     }
 
@@ -406,12 +406,71 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
             $refused = $this->saveWithPictures($id, ['title' => '', 'link_text' => 'Get it'], ['five'], $moderator);
             self::assertSame(200, $refused->getStatusCode(), 'The form comes back with the error.');
             self::assertCount(5, glob($screens . '/*.png') ?: [], 'The browser cannot give the pictures back, so they are kept.');
-            self::assertStringContainsString('1 скриншот прикреплён.', (string) $refused->getContent());
+            $alert = (string) HTMLDocument::createFromString((string) $refused->getContent(), LIBXML_NOERROR)->querySelector('.alert-danger')?->textContent;
+            self::assertStringContainsString('1 скриншот прикреплён.', $alert, 'Told as what was done all the same.');
         } finally {
             if (is_dir($screens)) {
                 $this->removeDirectory($screens);
             }
         }
+    }
+
+    public function testTheFileIsReplacedByANewVersionThatKeepsEverythingElse(): void
+    {
+        $id = $this->file();
+        file_put_contents($this->directory . '/file.zip', 'old version');
+        DownloadFile::query()->whereKey($id)->update(['field' => 42, 'comm_count' => 2]);
+        $moderator = FunctionalUserFactory::createSupervisor();
+
+        // Larger than the limit of the uploads of the members: the panel has none of its own.
+        $version = str_repeat('v', 1024 * ((int) config('johncms.flsz') + 1));
+        $response = $this->saveWithFile($id, 'file-v2.zip', $version, $moderator);
+
+        self::assertSame(302, $response->getStatusCode());
+        $file = DownloadFile::query()->findOrFail($id);
+        self::assertSame('file-v2.zip', $file->name);
+        self::assertSame($version, file_get_contents($this->directory . '/file-v2.zip'));
+        self::assertFileDoesNotExist($this->directory . '/file.zip', 'The old version is deleted from the disk.');
+        self::assertSame(42, (int) $file->field);
+        self::assertSame(2, (int) $file->comm_count);
+
+        // The same name is the old version, overwritten in place.
+        $this->saveWithFile($id, 'file-v2.zip', 'third version', $moderator);
+        self::assertSame('file-v2.zip', DownloadFile::query()->whereKey($id)->value('name'));
+        self::assertSame('third version', file_get_contents($this->directory . '/file-v2.zip'));
+    }
+
+    public function testAReplacementOfAForbiddenTypeLeavesTheFileAsItWas(): void
+    {
+        $id = $this->file();
+        file_put_contents($this->directory . '/file.zip', 'old version');
+
+        $response = $this->saveWithFile($id, 'shell.php', '<?php echo 1;', FunctionalUserFactory::createSupervisor(), 'Renamed');
+
+        self::assertSame(200, $response->getStatusCode(), 'The page says what was refused instead of leaving it.');
+        $page = HTMLDocument::createFromString((string) $response->getContent(), LIBXML_NOERROR);
+        $alert = (string) $page->querySelector('.alert-danger')?->textContent;
+        self::assertStringContainsString('php', $alert, 'Why the file was refused.');
+        self::assertStringContainsString('Файл сохранён', $alert, 'And what was saved all the same.');
+        self::assertNull($page->querySelector('[data-admin-toast], .toast'), 'No success is told.');
+        self::assertSame('Renamed', DownloadFile::query()->whereKey($id)->value('rus_name'));
+        self::assertSame('file.zip', DownloadFile::query()->whereKey($id)->value('name'));
+        self::assertSame('old version', file_get_contents($this->directory . '/file.zip'));
+        self::assertFileDoesNotExist($this->directory . '/shell.php');
+    }
+
+    private function saveWithFile(int $id, string $name, string $content, User $user, string $title = 'A file'): Response
+    {
+        $upload = $this->directory . '/upload-' . bin2hex(random_bytes(3)) . '.tmp';
+        file_put_contents($upload, $content);
+
+        return $this->handleRequest(
+            '/admin/downloads/files/' . $id,
+            'POST',
+            $this->withCsrfToken(['title' => $title, 'link_text' => 'Get it']),
+            cookies: $this->actingAs($user),
+            files: ['file' => new UploadedFile($upload, $name, 'application/octet-stream', UPLOAD_ERR_OK, true)],
+        );
     }
 
     /**

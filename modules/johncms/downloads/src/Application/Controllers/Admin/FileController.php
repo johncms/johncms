@@ -21,6 +21,7 @@ use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
 use Johncms\Modules\Downloads\Application\Services\FileListRowMapper;
 use Johncms\Modules\Downloads\Application\UseCases\AttachScreenshotUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\DeleteFileUseCase;
+use Johncms\Modules\Downloads\Application\UseCases\ReplaceMainFileUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\UpdateDownloadFileUseCase;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Modules\Downloads\Domain\Models\DownloadMoreFile;
@@ -33,7 +34,8 @@ use Symfony\Component\HttpFoundation\File\UploadedFile;
 /**
  * The page of a file in the panel: its title, link and description, its screenshots and its
  * additional files, with what is known of it beside them; accepting it while it waits for a
- * moderator, and its deletion. The form of the page brings the new screenshots too.
+ * moderator, and its deletion. The form of the page brings the new screenshots and a new version
+ * of the file too.
  */
 final readonly class FileController
 {
@@ -46,6 +48,7 @@ final readonly class FileController
         private FileListRowMapper $rows,
         private UpdateDownloadFileUseCase $updateFile,
         private AttachScreenshotUseCase $attachScreenshot,
+        private ReplaceMainFileUseCase $replaceFile,
         private DeleteFileUseCase $deleteFile,
         private AdminDialogResponder $dialogs,
         private AccessCheckerInterface $access,
@@ -73,20 +76,27 @@ final readonly class FileController
             description: $request->body('description'),
         );
 
-        // The browser cannot give the pictures back to a refused form, so they are kept anyway.
-        [$attached, $refused] = $this->attachScreenshots($file, $request->files->get('screenshots'));
-        $screenshots = $attached > 0 ? sprintf(n__('%d screenshot is attached.', '%d screenshots are attached.', $attached), $attached) : '';
+        // The browser cannot give the files back to a refused form, so they are kept anyway.
+        [$replaced, $notReplaced] = $this->replaceFile($file, $request->files->get('file'));
+        [$attached, $notAttached] = $this->attachScreenshots($file, $request->files->get('screenshots'));
+        $refused = [...$notReplaced, ...$notAttached];
+        $done = array_values(array_filter([
+            $replaced ? __('The file is replaced.') : '',
+            $attached > 0 ? sprintf(n__('%d screenshot is attached.', '%d screenshots are attached.', $attached), $attached) : '',
+        ]));
 
         try {
             $this->updateFile->execute($file, $form);
         } catch (FileFormException $e) {
-            return $this->render($file, $form, [...$e->errors, ...$refused], $screenshots);
+            return $this->render($file, $form, [...$e->errors, ...$refused], $done);
         }
 
-        $this->session->flash('success_message', trim(__('The file is saved') . ' ' . $screenshots));
+        // Not everything was taken: the page says what was refused and what was saved, no success.
         if ($refused !== []) {
-            $this->session->flash('error_message', implode(' ', $refused));
+            return $this->render($file, $form, $refused, [__('The file is saved'), ...$done]);
         }
+
+        $this->session->flash('success_message', implode(' ', [__('The file is saved'), ...$done]));
         redirect(FileListControlsMapper::FILE_PATH . '/' . $file->id);
     }
 
@@ -112,6 +122,28 @@ final readonly class FileController
 
         $this->session->flash('success_message', __('The file was deleted'));
         redirect(FileListControlsMapper::PATH);
+    }
+
+    /**
+     * @return array{bool, list<string>} Whether the file was replaced, and why it was not.
+     */
+    private function replaceFile(DownloadFile $file, mixed $upload): array
+    {
+        if (! $upload instanceof UploadedFile) {
+            return [false, []];
+        }
+        $name = $upload->getClientOriginalName();
+        if (! $upload->isValid()) {
+            return [false, [$name . ': ' . __('The file could not be replaced.')]];
+        }
+
+        try {
+            $this->replaceFile->execute($file, $upload->getPathname(), $name);
+        } catch (FileFormException $e) {
+            return [false, array_map(static fn (string $error): string => $name . ': ' . $error, $e->errors)];
+        }
+
+        return [true, []];
     }
 
     /**
@@ -145,9 +177,9 @@ final readonly class FileController
 
     /**
      * @param list<string> $errors
-     * @param string       $notice What was done all the same, for a refused form.
+     * @param list<string> $done   What was done all the same, for a form refused in full or in part.
      */
-    private function render(DownloadFile $file, FileEditDTO $form, array $errors, string $notice = ''): ViewResponse
+    private function render(DownloadFile $file, FileEditDTO $form, array $errors, array $done = []): ViewResponse
     {
         $baseUrl = FileListControlsMapper::FILE_PATH . '/' . $file->id;
         $this->navChain->add(__('Downloads'), '/admin/downloads');
@@ -201,13 +233,15 @@ final readonly class FileController
             'screenshots'     => $screenshots,
             'attachments'     => $attachments,
             'extensions'      => CategoryUploadRules::format(CategoryUploadRules::EXTENSIONS),
+            'accept'          => '.' . implode(',.', CategoryUploadRules::EXTENSIONS),
             'action_url'      => $baseUrl,
             'attachment_url'  => $baseUrl . '/attachments',
             'site_url'        => $this->paths->getFileUrl($file),
             'move_url'        => $this->access->allows(DownloadsPermissions::FILE_MOVE) ? $baseUrl . '/move' : '',
             'delete_url'      => $baseUrl . '/delete',
             'list_url'        => FileListControlsMapper::PATH,
-            'success_message' => $notice !== '' ? $notice : (string) $this->session->getFlash('success_message'),
+            'done'            => $done,
+            'success_message' => (string) $this->session->getFlash('success_message'),
             'error_message'   => (string) $this->session->getFlash('error_message'),
         ]);
     }

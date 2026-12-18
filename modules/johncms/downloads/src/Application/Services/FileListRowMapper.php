@@ -85,7 +85,8 @@ final readonly class FileListRowMapper
     private function thumb(DownloadFile $file, string $typeIcon): string
     {
         if ($typeIcon === 'file-image') {
-            return '/downloads/preview/' . $file->id;
+            // The time of the file in the address: a new version is not hidden by the cache of the browser.
+            return '/downloads/preview/' . $file->id . '?v=' . (int) @filemtime($file->dir . '/' . $file->name);
         }
 
         return ScreenService::getScreens($file->id)[0]['preview'] ?? '';
