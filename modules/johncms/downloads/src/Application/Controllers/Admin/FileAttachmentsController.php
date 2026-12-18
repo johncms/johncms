@@ -38,16 +38,32 @@ final readonly class FileAttachmentsController
     ) {
     }
 
+    /** Several pictures may come at once; each is attached or refused on its own. */
     public function uploadScreenshot(Request $request, int $id): ViewResponse
     {
         $file = $this->file($id);
-        $picture = $request->files->get('screenshot');
+        $pictures = $request->files->get('screenshots');
+        $pictures = is_array($pictures) ? array_values(array_filter($pictures, static fn (mixed $picture): bool => $picture instanceof UploadedFile)) : [];
 
-        $error = $picture instanceof UploadedFile && $picture->isValid()
-            ? $this->attachScreenshot->execute($file->id, $picture->getPathname())
-            : __('Screenshot not attached');
+        $attached = 0;
+        $errors = [];
+        foreach ($pictures as $picture) {
+            $error = $picture->isValid() ? $this->attachScreenshot->execute($file->id, $picture->getPathname()) : __('Screenshot not attached');
+            if ($error === null) {
+                $attached++;
+            } else {
+                $errors[] = $picture->getClientOriginalName() . ': ' . $error;
+            }
+        }
+        if ($pictures === []) {
+            $errors[] = __('Screenshot not attached');
+        }
 
-        $this->back($file, $error === null ? __('Screenshot is attached') : null, $error);
+        $this->back(
+            $file,
+            $attached > 0 ? sprintf(n__('%d screenshot is attached.', '%d screenshots are attached.', $attached), $attached) : null,
+            $errors !== [] ? implode(' ', array_unique($errors)) : null,
+        );
     }
 
     public function deleteScreenshotDialog(Request $request, int $id, string $name): ViewResponse
@@ -84,8 +100,6 @@ final readonly class FileAttachmentsController
                 uploadPath: $uploaded ? $upload->getPathname() : null,
                 uploadName: $uploaded ? $upload->getClientOriginalName() : '',
                 uploadSize: $uploaded ? (int) $upload->getSize() : 0,
-                url: $request->body('url'),
-                filename: $request->body('filename'),
             ));
         } catch (FileFormException $e) {
             $this->back($file, null, implode(' ', $e->errors));

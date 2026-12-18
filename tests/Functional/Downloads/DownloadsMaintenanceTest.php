@@ -102,16 +102,4 @@ final class DownloadsMaintenanceTest extends FunctionalTestCase
         $denied = $this->handleRequest('/admin/downloads/maintenance', cookies: $this->actingAs($downloadsOnly));
         self::assertSame(403, $denied->getStatusCode());
     }
-
-    public function testImportValidatesTheUrlInThePanel(): void
-    {
-        $moderator = FunctionalUserFactory::createSupervisor();
-        $category = Fixture::insert('download__category', ['name' => 'category', 'dir' => $this->directory, 'rus_name' => 'Category']);
-        $response = $this->postForm('/admin/downloads/maintenance/' . $category . '/import', ['url' => 'file:///etc/passwd'], $moderator);
-
-        self::assertSame(200, $response->getStatusCode(), 'The form comes back with the error.');
-        self::assertStringContainsString('Неверная ссылка', (string) $response->getContent());
-        self::assertStringContainsString('value="file:///etc/passwd"', (string) $response->getContent(), 'What was typed stays in the form.');
-        self::assertFalse(DownloadFile::query()->where('refid', $category)->exists());
-    }
 }

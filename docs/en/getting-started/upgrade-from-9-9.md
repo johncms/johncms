@@ -1,5 +1,5 @@
 ---
-source: ace50c5d96
+source: 14646b5012
 ---
 
 # Upgrading from version 9.9
@@ -362,7 +362,9 @@ The “News” menu item now opens the collection workspace. The old CRUD URLs u
 
 ## Downloads are managed in the admin panel
 
-All management of the downloads has moved to the `/admin/downloads` section of the admin panel: the section tree, the file list with search and filters, the file page with screenshots and additional files, moving and deleting files, the moderation queue, scanning, recounting and import. The public part keeps browsing, downloading and uploading files; a moderator only sees a “Manage in the panel” link there.
+All management of the downloads has moved to the `/admin/downloads` section of the admin panel: the section tree, the file list with search and filters, the file page with screenshots and additional files, moving, deleting and accepting files, several at once included, scanning and recounting. The public part keeps browsing, downloading and uploading files; a moderator only sees a “Manage in the panel” link there.
+
+Importing files by a link is gone, both a new file into a section and an additional file. Files are uploaded from the computer, or put into the folder of a section and found by a scan. Editing the ID3 tags of MP3 files in the admin panel is gone as well: the site still shows the tags, reading them from the file itself.
 
 The old public URLs have been removed without redirects: they were forms, not pages for search engines. Among them are `/downloads/edit-file/{id}`, `/downloads/edit-screen/{id}`, `/downloads/additional-files/{id}`, `/downloads/move-file/{id}` and `/downloads/delete-file/{id}`.
 

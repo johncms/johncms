@@ -178,16 +178,15 @@ final readonly class FileListControlsMapper
      * The section the list is narrowed to, by its whole path, with what can be done to it from here.
      *
      * @param list<array{id: int, title: string}> $sections
-     * @return array{title: string, edit_url: string, import_url: string}|null
+     * @return array{title: string, edit_url: string}|null
      */
     private function section(FileListFilter $filter, array $sections): ?array
     {
         foreach ($sections as $section) {
             if ($section['id'] === $filter->sectionId) {
                 return [
-                    'title'      => $section['title'],
-                    'edit_url'   => '/admin/downloads/categories/' . $section['id'] . '/edit',
-                    'import_url' => DownloadsAdminTabs::MAINTENANCE_URL . '/' . $section['id'] . '/import',
+                    'title'    => $section['title'],
+                    'edit_url' => '/admin/downloads/categories/' . $section['id'] . '/edit',
                 ];
             }
         }

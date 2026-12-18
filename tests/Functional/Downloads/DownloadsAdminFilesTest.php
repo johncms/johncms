@@ -295,6 +295,101 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         self::assertSame(1, DownloadCategory::query()->whereKey($to)->value('total'), 'The counters follow the move.');
     }
 
+    public function testThePageTellsWhatIsKnownOfTheFileAndLeadsToTheList(): void
+    {
+        $author = FunctionalUserFactory::create();
+        $id = $this->file();
+        DownloadFile::query()->whereKey($id)->update(['user_id' => $author->id, 'field' => 1234, 'rate' => '5|2', 'comm_count' => 3]);
+        $section = (int) DownloadFile::query()->whereKey($id)->value('refid');
+
+        $page = $this->document('/admin/downloads/files/' . $id, FunctionalUserFactory::createSupervisor());
+
+        $facts = [];
+        foreach ($page->querySelectorAll('.admin-downloads-file .admin-facts__row') as $row) {
+            $facts[trim((string) $row->querySelector('dt')?->textContent)] = trim((string) $row->querySelector('dd')?->textContent);
+        }
+        self::assertSame('Files', $facts['Раздел'] ?? null);
+        self::assertSame((string) $author->name, $facts['Автор'] ?? null);
+        self::assertSame('+5 / −2', $facts['Рейтинг'] ?? null);
+        self::assertSame('3', $facts['Комментарии'] ?? null);
+        self::assertNotNull($page->querySelector('.admin-downloads-file a[href="/admin/downloads?section=' . $section . '"]'));
+        self::assertNotNull($page->querySelector('.admin-downloads-file a[href="/admin/downloads?author=' . $author->id . '"]'));
+        self::assertNull($page->querySelector('form.admin-downloads-queue'), 'A published file has nothing to accept.');
+    }
+
+    public function testAWaitingFileIsAcceptedFromItsPageAndStaysThere(): void
+    {
+        $id = $this->file();
+        DownloadFile::query()->whereKey($id)->update(['type' => 3]);
+        $moderator = FunctionalUserFactory::createSupervisor();
+
+        $form = $this->document('/admin/downloads/files/' . $id, $moderator)->querySelector('form.admin-downloads-queue');
+        self::assertNotNull($form);
+        self::assertSame('/admin/downloads/files/' . $id . '/accept', $form->getAttribute('action'));
+        self::assertSame('/admin/downloads/files/' . $id, $form->querySelector('input[name="back"]')?->getAttribute('value'));
+
+        $response = $this->postForm('/admin/downloads/files/' . $id . '/accept', ['back' => '/admin/downloads/files/' . $id], $moderator);
+        self::assertSame('/admin/downloads/files/' . $id, $response->headers->get('Location'));
+        self::assertSame(2, DownloadFile::query()->whereKey($id)->value('type'));
+    }
+
+    public function testAnAdditionalFileIsOnlyUploadedAndNamedByItsFileWhenItsLinkIsLeftEmpty(): void
+    {
+        $id = $this->file();
+        $moderator = FunctionalUserFactory::createSupervisor();
+        $page = $this->document('/admin/downloads/files/' . $id, $moderator);
+        $form = $page->querySelector('form[action="/admin/downloads/files/' . $id . '/attachments"]');
+        self::assertNotNull($form);
+        self::assertNull($form->querySelector('[name="url"]'), 'Nothing is fetched by a link any more.');
+        self::assertNull($form->querySelector('[name="filename"]'));
+        self::assertNull($page->querySelector('[name^="audio"]'), 'The ID3 tags are not written into the file any more.');
+
+        $upload = $this->directory . '/upload.tmp';
+        file_put_contents($upload, 'an attachment');
+        $this->handleRequest(
+            '/admin/downloads/files/' . $id . '/attachments',
+            'POST',
+            $this->withCsrfToken(['title' => '', 'url' => 'https://example.com/other.zip']),
+            cookies: $this->actingAs($moderator),
+            files: ['attachment' => new UploadedFile($upload, 'manual.pdf', 'application/pdf', UPLOAD_ERR_OK, true)],
+        );
+
+        $more = DownloadMoreFile::query()->where('refid', $id)->firstOrFail();
+        self::assertSame('manual.pdf', $more->rus_name);
+        self::assertSame('file' . $id . '_manual.pdf', $more->name);
+    }
+
+    public function testSeveralScreenshotsAreUploadedAtOnce(): void
+    {
+        $id = $this->file();
+        $screens = \UPLOAD_PATH . 'downloads' . \DS . 'screen' . \DS . $id;
+        $files = [];
+        // More than two: the names given by the time alone would meet within one second.
+        foreach (['one', 'two', 'three', 'four'] as $name) {
+            $path = $this->directory . '/' . $name . '.png';
+            $image = imagecreatetruecolor(40, 30);
+            imagepng($image, $path);
+            $files[] = new UploadedFile($path, $name . '.png', 'image/png', UPLOAD_ERR_OK, true);
+        }
+
+        try {
+            $response = $this->handleRequest(
+                '/admin/downloads/files/' . $id . '/screenshots',
+                'POST',
+                $this->withCsrfToken([]),
+                cookies: $this->actingAs(FunctionalUserFactory::createSupervisor()),
+                files: ['screenshots' => $files],
+            );
+
+            self::assertSame(302, $response->getStatusCode());
+            self::assertCount(4, glob($screens . '/*.png') ?: [], 'None of them overwrites another.');
+        } finally {
+            if (is_dir($screens)) {
+                $this->removeDirectory($screens);
+            }
+        }
+    }
+
     private function file(string $title = 'A file'): int
     {
         $category = Fixture::insert('download__category', ['name' => 'files', 'dir' => $this->directory, 'rus_name' => 'Files', 'total' => 1]);

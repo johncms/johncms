@@ -85,7 +85,6 @@ final class DownloadsAdminNavigationTest extends FunctionalTestCase
         self::assertNotNull($section);
         self::assertSame('Music / Rock', trim((string) $section->querySelector('.admin-downloads-section__title')?->textContent), 'The whole path of the section.');
         self::assertNotNull($section->querySelector('a[href="/admin/downloads/categories/' . $rock . '/edit"]'));
-        self::assertNotNull($section->querySelector('a[href="/admin/downloads/maintenance/' . $rock . '/import"]'));
 
         self::assertNull($this->page('/admin/downloads', $moderator)->querySelector('.admin-downloads-section'), 'Not narrowed to a section.');
     }

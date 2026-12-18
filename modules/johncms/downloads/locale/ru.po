@@ -209,15 +209,6 @@ msgstr "Переместить файл"
 msgid "Download"
 msgstr "Скачать"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:61
-#, php-format
-msgid "File attached. Screenshot not attached: %s"
-msgstr "Файл добавлен. Скриншот не прикреплён: %s"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:82
-msgid "File import"
-msgstr "Импорт файла"
-
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:65
 #: modules/johncms/downloads/templates/admin/maintenance.twig:103
 #: modules/johncms/downloads/templates/admin/maintenance.twig:107
@@ -463,10 +454,6 @@ msgstr "Файлы раздела"
 msgid "Scan section"
 msgstr "Сканировать раздел"
 
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
-msgid "Import a file here"
-msgstr "Импортировать файл сюда"
-
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:51
 msgid "Open the downloads"
 msgstr "Открывать загрузки"
@@ -578,11 +565,6 @@ msgstr "Разрешение"
 msgid "File not attached"
 msgstr "Файл не прикреплен"
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:38
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:47
-msgid "Invalid Link"
-msgstr "Неверная ссылка"
-
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:49
 #: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:60
 #: modules/johncms/downloads/src/Application/UseCases/ManageAdditionalFileUseCase.php:36
@@ -603,14 +585,6 @@ msgstr "Вес файла превышает"
 #: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php:35
 msgid "Before removing, delete subdirectories"
 msgstr "Сначала удалите все подразделы"
-
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:67
-msgid "The file name length must not exceed 100 characters"
-msgstr "Длина имени файла не должна превышать 30 символов"
-
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:70
-msgid "The file name contains invalid characters"
-msgstr "В названии файла присутствуют недопустимые символы"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:50
 #: modules/johncms/downloads/templates/admin/category-form.twig:101
@@ -925,10 +899,6 @@ msgstr "Имя для отображения"
 msgid "Link to download file"
 msgstr "Ссылка для скачивания файла"
 
-#: modules/johncms/downloads/templates/admin/file.twig:82
-msgid "Edit MP3 Tags"
-msgstr "Редактирование mp3 тегов"
-
 #: modules/johncms/downloads/templates/admin/file.twig:102
 msgid "Name on disk"
 msgstr "Имя на диске"
@@ -937,10 +907,6 @@ msgstr "Имя на диске"
 #: modules/johncms/downloads/templates/public/view.twig:79
 msgid "Screenshots"
 msgstr "Скриншоты"
-
-#: modules/johncms/downloads/templates/admin/file.twig:128
-msgid "Upload screenshot"
-msgstr "Выгрузить скриншот"
 
 #: modules/johncms/downloads/templates/admin/file.twig:132
 #: modules/johncms/downloads/templates/public/upload.twig:83
@@ -969,10 +935,6 @@ msgstr "Переименовать"
 #: modules/johncms/downloads/templates/admin/file.twig:160
 msgid "Select File"
 msgstr "Выберите файл"
-
-#: modules/johncms/downloads/templates/admin/file.twig:164
-msgid "Or a link to it"
-msgstr "Или ссылка на него"
 
 #: modules/johncms/downloads/templates/admin/file.twig:169
 #: modules/johncms/downloads/templates/admin/import.twig:54
@@ -1015,22 +977,10 @@ msgstr "Размер"
 msgid "Date"
 msgstr "Дата"
 
-#: modules/johncms/downloads/templates/admin/import.twig:27
-msgid "Link to file"
-msgstr "Ссылка на файл"
-
 #: modules/johncms/downloads/templates/admin/import.twig:32
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "File Name"
 msgstr "Имя файла"
-
-#: modules/johncms/downloads/templates/admin/import.twig:34
-msgid "max. 200 characters"
-msgstr "макс. 200 символов"
-
-#: modules/johncms/downloads/templates/admin/import.twig:56
-msgid "max. 100 characters"
-msgstr "макс. 100 символов"
 
 #: modules/johncms/downloads/templates/admin/import.twig:63
 #: modules/johncms/downloads/templates/public/upload.twig:66
@@ -1057,13 +1007,9 @@ msgstr "Загрузки"
 msgid "Members upload"
 msgstr "Загружают участники"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:30
-msgid "Import File"
-msgstr "Импорт файла"
-
 #: modules/johncms/downloads/templates/admin/maintenance.twig:46
 msgid "Added"
-msgstr "Добавил"
+msgstr "Добавлено"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:50
 msgid "Categories"
@@ -1584,3 +1530,27 @@ msgstr[3] "%s файла ждут модерации."
 #: modules/johncms/downloads/templates/admin/files/results.twig:27
 msgid "Show them"
 msgstr "Показать"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:64
+msgid "%d screenshot is attached."
+msgid_plural "%d screenshots are attached."
+msgstr[0] "%d скриншот прикреплён."
+msgstr[1] "%d скриншота прикреплено."
+msgstr[2] "%d скриншотов прикреплено."
+msgstr[3] "%d скриншота прикреплено."
+
+#: modules/johncms/downloads/templates/admin/file.twig:77
+msgid "The file is waiting for moderation: the visitors do not see it yet."
+msgstr "Файл ждёт модерации: посетители его пока не видят."
+
+#: modules/johncms/downloads/templates/admin/file.twig:168
+msgid "The name of the file if left empty."
+msgstr "Если оставить пустым — имя файла."
+
+#: modules/johncms/downloads/templates/admin/file.twig:201
+msgid "Upload screenshots"
+msgstr "Загрузить скриншоты"
+
+#: modules/johncms/downloads/templates/admin/file.twig:203
+msgid "Several pictures can be chosen at once."
+msgstr "Можно выбрать сразу несколько картинок."

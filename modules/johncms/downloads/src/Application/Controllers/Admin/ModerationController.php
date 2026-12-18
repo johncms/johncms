@@ -35,9 +35,11 @@ final readonly class ModerationController
     ) {
     }
 
-    /** The file leads back to the list as it was. */
+    /** The file leads back to the list as it was, or to its own page it was accepted from. */
     public function accept(Request $request, int $id): ViewResponse
     {
+        $page = FileListControlsMapper::FILE_PATH . '/' . $id;
+        $back = $request->body('back');
         $name = $this->approveFile->execute($id);
         // Accepted by somebody else a moment ago: there is nothing to report.
         if ($name !== null) {
@@ -45,7 +47,7 @@ final readonly class ModerationController
             $this->session->flash('success_message', sprintf(__('The file "%s" is approved.'), $name));
         }
 
-        redirect($this->listControls->returnUrl($request->body('back'), FileListControlsMapper::AWAITING_URL));
+        redirect($back === $page ? $page : $this->listControls->returnUrl($back, FileListControlsMapper::AWAITING_URL));
     }
 
     public function acceptAllDialog(Request $request): ViewResponse

@@ -11,7 +11,6 @@ use Johncms\Modules\Downloads\Application\Controllers\Admin\FileBulkController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\FileController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\FileListController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\FileMoveController;
-use Johncms\Modules\Downloads\Application\Controllers\Admin\ImportFileController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\MaintenanceController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\ModerationController;
 use Johncms\Modules\Downloads\Application\Controllers\Admin\SectionListController;
@@ -71,8 +70,6 @@ return static function (RouteCollection $router): void {
         $r->get('/admin/downloads/maintenance/clean', [MaintenanceController::class, 'cleanDialog'])->name('downloads.admin.maintenance.clean');
         $r->post('/admin/downloads/maintenance/clean', [MaintenanceController::class, 'clean'])->name('downloads.admin.maintenance.clean.run');
         $r->post('/admin/downloads/maintenance/recount', [MaintenanceController::class, 'recount'])->name('downloads.admin.maintenance.recount');
-        $r->get('/admin/downloads/maintenance/{id:number}/import', [ImportFileController::class, 'form'])->name('downloads.admin.maintenance.import');
-        $r->post('/admin/downloads/maintenance/{id:number}/import', [ImportFileController::class, 'store'])->name('downloads.admin.maintenance.import.run');
         // The queue of the moderators is the list of the files narrowed to it (?status=awaiting).
         $r->post('/admin/downloads/files/{id:number}/accept', [ModerationController::class, 'accept'])->name('downloads.admin.files.accept');
         $r->get('/admin/downloads/files/accept-all', [ModerationController::class, 'acceptAllDialog'])->name('downloads.admin.files.accept_all.dialog');

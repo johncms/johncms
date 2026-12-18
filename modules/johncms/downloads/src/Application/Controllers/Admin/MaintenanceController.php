@@ -144,7 +144,6 @@ final readonly class MaintenanceController
             'scan_url'        => self::URL,
             'clean_url'       => self::URL . '/clean' . ($category !== null ? '?section=' . $category->id : ''),
             'recount_url'     => self::URL . '/recount',
-            'import_url'      => $category !== null ? self::URL . '/' . $category->id . '/import' : '',
             'whole_url'       => self::URL,
             'success_message' => (string) $this->session->getFlash('success_message'),
         ]);

@@ -1,14 +1,13 @@
 {#
     Keeping the downloads in step with its folders: scanning for what was put on disk by hand,
     counting the files of the categories again and deleting the records of what is gone. Opened for
-    one category, the page offers to scan that category and to import a file into it.
+    one category, the page offers to scan that category.
 
     @var array|null section         id, title — the category the page was opened for.
     @var array|null added           categories, files, additional_files — what a scan has just added.
     @var string     scan_url
     @var string     clean_url       The dialog of the cleaning.
     @var string     recount_url
-    @var string     import_url      Empty without a category.
     @var string     whole_url       The page for the whole downloads.
     @var string     success_message Empty unless an action has just been performed.
     @var array      tabs            Built by DownloadsAdminTabs.
@@ -23,15 +22,6 @@
         <button type="submit" class="btn {{ primary ? 'btn-primary' : 'btn-outline-secondary' }}">{{ label }}</button>
     </form>
 {% endmacro %}
-
-{% block page_actions %}
-    {% if import_url %}
-        <a class="btn btn-primary" href="{{ import_url }}">
-            {% include '@admin/components/ui/icon.twig' with {name: 'download', size: 14} only %}
-            {{ __('Import File') }}
-        </a>
-    {% endif %}
-{% endblock %}
 
 {% block content %}
     {% import _self as maintenance %}

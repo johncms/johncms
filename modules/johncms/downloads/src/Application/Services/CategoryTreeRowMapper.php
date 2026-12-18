@@ -102,7 +102,6 @@ final readonly class CategoryTreeRowMapper
         }
         $actions[] = $this->action('get', $this->paths->getCategoryUrl($category), d__('admin', 'Open on the site'), 'external-link');
         $actions[] = $this->action('get', '/admin/downloads/maintenance?section=' . $category->id, __('Scan section'), 'folder');
-        $actions[] = $this->action('get', '/admin/downloads/maintenance/' . $category->id . '/import', __('Import a file here'), 'download');
         $actions[] = $this->action('get', $baseUrl . '/delete', __('Delete'), 'trash-2', danger: true, dialog: true);
 
         return [

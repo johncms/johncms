@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Johncms\Modules\Downloads\Application\Controllers\Admin;
 
+use Illuminate\Database\Eloquent\Collection;
 use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Http\Request;
 use Johncms\Http\Session;
@@ -13,30 +14,34 @@ use Johncms\Modules\Downloads\Application\Exceptions\FileFormException;
 use Johncms\Modules\Downloads\Application\Exceptions\FileNotFoundException;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Application\Services\AdminDialogResponder;
-use Johncms\Modules\Downloads\Application\Services\AudioTagsService;
 use Johncms\Modules\Downloads\Application\Services\CategoryUploadRules;
 use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
 use Johncms\Modules\Downloads\Application\Services\FileListControlsMapper;
+use Johncms\Modules\Downloads\Application\Services\FileListRowMapper;
 use Johncms\Modules\Downloads\Application\UseCases\DeleteFileUseCase;
 use Johncms\Modules\Downloads\Application\UseCases\UpdateDownloadFileUseCase;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 use Johncms\Modules\Downloads\Domain\Models\DownloadMoreFile;
+use Johncms\Modules\Downloads\Domain\Repository\DownloadCategoryRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Repository\DownloadFileRepositoryInterface;
 use Johncms\Modules\Downloads\Domain\Services\ScreenService;
 use Johncms\NavChain;
 
 /**
- * The page of a file in the panel: its title, link and description, its ID3 tags, its screenshots
- * and its additional files; and its deletion.
+ * The page of a file in the panel: its title, link and description, its screenshots and its
+ * additional files, with what is known of it beside them; accepting it while it waits for a
+ * moderator, and its deletion.
  */
 final readonly class FileController
 {
     public function __construct(
         private NavChain $navChain,
         private DownloadFileRepositoryInterface $files,
+        private DownloadCategoryRepositoryInterface $categories,
         private DownloadFilePathService $paths,
-        private AudioTagsService $audioTags,
+        private FileListControlsMapper $listControls,
+        private FileListRowMapper $rows,
         private UpdateDownloadFileUseCase $updateFile,
         private DeleteFileUseCase $deleteFile,
         private AdminDialogResponder $dialogs,
@@ -48,27 +53,21 @@ final readonly class FileController
     public function edit(int $id): ViewResponse
     {
         $file = $this->file($id);
-        $path = $file->dir . '/' . $file->name;
 
         return $this->render($file, new FileEditDTO(
             title: (string) $file->rus_name,
             linkText: (string) $file->text,
             description: (string) $file->about,
-            audioTags: $this->audioTags->supports($path) ? $this->audioTags->read($path) : null,
         ), []);
     }
 
     public function update(Request $request, int $id): ViewResponse
     {
         $file = $this->file($id);
-        $tags = $request->request->all()['audio'] ?? null;
         $form = new FileEditDTO(
             title: $request->body('title'),
             linkText: $request->body('link_text'),
             description: $request->body('description'),
-            audioTags: is_array($tags) && $this->audioTags->supports($file->dir . '/' . $file->name)
-                ? array_map(static fn (mixed $value): string => is_string($value) ? trim($value) : '', $tags)
-                : null,
         );
 
         try {
@@ -134,22 +133,35 @@ final readonly class FileController
             'delete_url' => $baseUrl . '/attachments/' . $more->id . '/delete',
         ])->all();
 
+        // The row of the list knows the picture, the author and the path of the section already.
+        $row = $this->rows->map(new Collection([$file]), $this->listControls->sectionPaths($this->categories->tree()), $baseUrl)[0];
+        [$plus, $minus] = array_map('intval', explode('|', $file->rate . '|'));
+
         return new ViewResponse('@downloads/admin/file.twig', [
             'title'           => (string) $file->rus_name,
             'page_title'      => (string) $file->rus_name,
             'module_menu'     => ['/admin/downloads' => true],
             'file'            => [
-                'name'     => $file->name,
-                'section'  => (string) $file->category?->rus_name,
-                'awaiting' => (int) $file->type === 3,
-                'missing'  => ! is_file($file->dir . '/' . $file->name),
+                'name'        => $file->name,
+                'section'     => $row['section'],
+                'section_url' => $row['section_url'],
+                'author'      => $row['author'],
+                'thumb'       => $row['thumb'],
+                'icon'        => $row['icon'],
+                'size'        => $row['size'],
+                'date'        => $row['date'],
+                'downloads'   => $row['downloads'],
+                'rating'      => ['plus' => $plus, 'minus' => $minus],
+                'comments'    => (int) $file->comm_count,
+                'awaiting'    => $row['awaiting'],
+                'accept'      => $row['accept'],
+                'missing'     => ! is_file($file->dir . '/' . $file->name),
             ],
             'fields'          => [
                 'title'       => $form->title,
                 'link_text'   => $form->linkText,
                 'description' => $form->description,
             ],
-            'audio_tags'      => $form->audioTags,
             'errors'          => $errors,
             'screenshots'     => $screenshots,
             'attachments'     => $attachments,

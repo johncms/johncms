@@ -6,16 +6,14 @@ namespace Johncms\Modules\Downloads\Application\UseCases;
 
 use Johncms\Modules\Downloads\Application\DTO\FileEditDTO;
 use Johncms\Modules\Downloads\Application\Exceptions\FileFormException;
-use Johncms\Modules\Downloads\Application\Services\AudioTagsService;
 use Johncms\Modules\Downloads\Application\Services\DownloadSlugService;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 
-/** Saves the title, the text of the link, the description and the ID3 tags of a file. */
+/** Saves the title, the text of the link and the description of a file. */
 final readonly class UpdateDownloadFileUseCase
 {
     public function __construct(
         private DownloadSlugService $slugs,
-        private AudioTagsService $audioTags,
     ) {
     }
 
@@ -37,9 +35,5 @@ final readonly class UpdateDownloadFileUseCase
             'text'     => $linkText,
             'about'    => trim($form->description),
         ]);
-
-        if ($form->audioTags !== null) {
-            $this->audioTags->write($file->dir . '/' . $file->name, $form->audioTags);
-        }
     }
 }

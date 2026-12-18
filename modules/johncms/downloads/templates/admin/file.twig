@@ -1,11 +1,14 @@
 {#
-    A file of the downloads in the panel. The main form keeps its title, link, description and ID3
-    tags; beside it its screenshots and additional files are added and removed by forms of their
-    own, each returning here.
+    A file of the downloads in the panel. The main form keeps its title, link and description, and
+    its screenshots go under it; beside them is what is known of the file and its additional files.
+    The screenshots and the additional files are added and removed by forms of their own, each
+    returning here. A file waiting for a moderator says so at the top, with the button to accept it.
 
-    @var array        file            name, section, awaiting, missing.
+    @var array        file            name, section, section_url, author (id, name, url, or null),
+                                      thumb, icon, size, date, downloads, rating (plus, minus),
+                                      comments, awaiting, accept (the action of the button, or null),
+                                      missing.
     @var array        fields          title, link_text, description.
-    @var array|null   audio_tags      artist, title, album, genre, year; null for a file that is not audio.
     @var list         errors          Why the last save was refused.
     @var list         screenshots     name, url, preview, delete_url.
     @var list         attachments     title, name, size, rename_url, delete_url.
@@ -21,6 +24,16 @@
     @var string       error_message
 #}
 {% extends '@admin/layouts/default.twig' %}
+
+{# One fact of the file: its value, a link when it leads somewhere. #}
+{% macro fact(label, value, url) %}
+    <div class="admin-facts__row">
+        <dt class="admin-facts__label">{{ label }}</dt>
+        <dd class="admin-facts__value text-break">
+            {%- if url|default('') %}<a href="{{ url }}">{{ value }}</a>{% else %}{{ value }}{% endif -%}
+        </dd>
+    </div>
+{% endmacro %}
 
 {% block page_actions %}
     <a class="btn btn-secondary" href="{{ site_url }}">
@@ -40,6 +53,8 @@
 {% endblock %}
 
 {% block content %}
+    {% import _self as page %}
+
     {% if success_message %}
         {% include '@admin/components/ui/toast.twig' with {message: success_message} only %}
     {% endif %}
@@ -51,6 +66,20 @@
     {% endif %}
     {% if file.missing %}
         {% include '@theme/components/alert.twig' with {alert_type: 'alert-warning', alert: __('The file is missing on the disk: the visitors cannot download it.')} only %}
+    {% endif %}
+    {% if file.accept %}
+        <form method="post" action="{{ file.accept.url }}" class="alert alert-warning admin-downloads-queue">
+            <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+            {% for name, value in file.accept.fields %}
+                <input type="hidden" name="{{ name }}" value="{{ value }}">
+            {% endfor %}
+            {% include '@admin/components/ui/icon.twig' with {name: 'clock', size: 16} only %}
+            <span class="admin-downloads-queue__text">{{ __('The file is waiting for moderation: the visitors do not see it yet.') }}</span>
+            <button type="submit" class="btn btn-sm btn-primary">
+                {% include '@admin/components/ui/icon.twig' with {name: 'check', size: 14} only %}
+                {{ __('Accept') }}
+            </button>
+        </form>
     {% endif %}
 
     <div class="row g-3">
@@ -77,61 +106,33 @@
                     </div>
                 </div>
 
-                {% if audio_tags is not null %}
-                    <div class="card mt-3">
-                        <div class="card-header">{{ __('Edit MP3 Tags') }}</div>
-                        <div class="card-body row g-3">
-                            {% for key, label in {artist: __('Artist'), title: __('Title'), album: __('Album'), genre: __('Genre'), year: __('Year')} %}
-                                <div class="col-md-6">
-                                    <label class="form-label" for="audio-{{ key }}">{{ label }}</label>
-                                    <input type="text" class="form-control" id="audio-{{ key }}" name="audio[{{ key }}]" value="{{ audio_tags[key]|default('') }}">
-                                </div>
-                            {% endfor %}
-                        </div>
-                    </div>
-                {% endif %}
-
                 {% include '@admin/components/ui/form-footer.twig' with {cancel_url: list_url} only %}
             </form>
+
+            {{ block('screenshots') }}
         </div>
 
         <div class="col-xl-4 d-flex flex-column gap-3">
-            <div class="card">
-                <div class="card-body">
-                    {% include '@admin/components/ui/facts.twig' with {items: [
-                        {label: __('Name on disk'), value: file.name},
-                        {label: __('Section'), value: file.section},
-                        {label: __('Status'), value: file.awaiting ? __('Waiting for moderation') : __('Published')},
-                    ]} only %}
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-header">{{ __('Screenshots') }}</div>
-                <div class="card-body d-flex flex-column gap-3">
-                    {% if screenshots is not empty %}
-                        <div class="admin-downloads-shots">
-                            {% for screenshot in screenshots %}
-                                <div class="admin-downloads-shots__item">
-                                    <a href="{{ screenshot.url }}" target="_blank" rel="noopener">
-                                        <img src="{{ screenshot.preview }}" alt="{{ screenshot.name }}" loading="lazy">
-                                    </a>
-                                    <a class="btn btn-sm btn-light admin-downloads-shots__delete" href="{{ screenshot.delete_url }}" data-admin-modal aria-label="{{ __('Delete screenshot') }}: {{ screenshot.name }}">
-                                        {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 13} only %}
-                                    </a>
-                                </div>
-                            {% endfor %}
-                        </div>
+            <div class="card admin-downloads-file">
+                <div class="admin-downloads-file__preview">
+                    {% if file.thumb %}
+                        <img src="{{ file.thumb }}" alt="" loading="lazy">
+                    {% else %}
+                        {% include '@admin/components/ui/icon.twig' with {name: file.icon, size: 40} only %}
                     {% endif %}
-                    <form method="post" action="{{ screenshot_url }}" enctype="multipart/form-data" class="d-flex flex-column gap-2">
-                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
-                        <label class="form-label mb-0" for="file-screenshot">{{ __('Upload screenshot') }}</label>
-                        <input type="file" class="form-control" id="file-screenshot" name="screenshot" accept="image/*" required>
-                        <button type="submit" class="btn btn-secondary align-self-start">
-                            {% include '@admin/components/ui/icon.twig' with {name: 'upload', size: 14} only %}
-                            {{ __('Upload') }}
-                        </button>
-                    </form>
+                </div>
+                <div class="card-body">
+                    <dl class="admin-facts">
+                        {{ page.fact(__('Name on disk'), file.name) }}
+                        {{ page.fact(__('Section'), file.section, file.section_url) }}
+                        {{ page.fact(__('Author'), file.author.name ?? '—', file.author.url ?? '') }}
+                        {{ page.fact(__('Size'), file.size) }}
+                        {{ page.fact(__('Status'), file.awaiting ? __('Waiting for moderation') : __('Published')) }}
+                        {{ page.fact(__('Added'), file.date) }}
+                        {{ page.fact(p__('column', 'Downloads'), file.downloads|format_number) }}
+                        {{ page.fact(__('Rating'), '+' ~ file.rating.plus|format_number ~ ' / −' ~ file.rating.minus|format_number) }}
+                        {{ page.fact(__('Comments'), file.comments|format_number) }}
+                    </dl>
                 </div>
             </div>
 
@@ -158,20 +159,13 @@
                         <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
                         <div>
                             <label class="form-label" for="attachment-file">{{ __('Select File') }}</label>
-                            <input type="file" class="form-control" id="attachment-file" name="attachment">
-                        </div>
-                        <div>
-                            <label class="form-label" for="attachment-url">{{ __('Or a link to it') }}</label>
-                            <input type="url" class="form-control" id="attachment-url" name="url" placeholder="https://">
-                            <div class="form-text">{{ __('Allowed extensions') }}: {{ extensions }}</div>
-                        </div>
-                        <div>
-                            <label class="form-label" for="attachment-filename">{{ __('Save as') }}</label>
-                            <input type="text" class="form-control font-monospace" id="attachment-filename" name="filename" maxlength="100">
+                            <input type="file" class="form-control" id="attachment-file" name="attachment" required aria-describedby="attachment-file-hint">
+                            <div class="form-text" id="attachment-file-hint">{{ __('Allowed extensions') }}: {{ extensions }}</div>
                         </div>
                         <div>
                             <label class="form-label" for="attachment-title">{{ __('Link to download file') }}</label>
-                            <input type="text" class="form-control" id="attachment-title" name="title" maxlength="200" required>
+                            <input type="text" class="form-control" id="attachment-title" name="title" maxlength="200" aria-describedby="attachment-title-hint">
+                            <div class="form-text" id="attachment-title-hint">{{ __('The name of the file if left empty.') }}</div>
                         </div>
                         <button type="submit" class="btn btn-secondary align-self-start">
                             {% include '@admin/components/ui/icon.twig' with {name: 'upload', size: 14} only %}
@@ -182,4 +176,36 @@
             </div>
         </div>
     </div>
+{% endblock %}
+
+{% block screenshots %}
+            <div class="card mt-3">
+                <div class="card-header">{{ __('Screenshots') }}{% if screenshots is not empty %} <span class="text-body-secondary">{{ screenshots|length }}</span>{% endif %}</div>
+                <div class="card-body d-flex flex-column gap-3">
+                    {% if screenshots is not empty %}
+                        <div class="admin-downloads-shots">
+                            {% for screenshot in screenshots %}
+                                <div class="admin-downloads-shots__item">
+                                    <a href="{{ screenshot.url }}" target="_blank" rel="noopener">
+                                        <img src="{{ screenshot.preview }}" alt="{{ screenshot.name }}" loading="lazy">
+                                    </a>
+                                    <a class="btn btn-sm btn-light admin-downloads-shots__delete" href="{{ screenshot.delete_url }}" data-admin-modal aria-label="{{ __('Delete screenshot') }}: {{ screenshot.name }}">
+                                        {% include '@admin/components/ui/icon.twig' with {name: 'trash-2', size: 13} only %}
+                                    </a>
+                                </div>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                    <form method="post" action="{{ screenshot_url }}" enctype="multipart/form-data" class="d-flex flex-column gap-2">
+                        <input type="hidden" name="csrf_token" value="{{ app.csrf_token }}">
+                        <label class="form-label mb-0" for="file-screenshot">{{ __('Upload screenshots') }}</label>
+                        <input type="file" class="form-control" id="file-screenshot" name="screenshots[]" accept="image/*" multiple required aria-describedby="file-screenshot-hint">
+                        <div class="form-text" id="file-screenshot-hint">{{ __('Several pictures can be chosen at once.') }}</div>
+                        <button type="submit" class="btn btn-secondary align-self-start">
+                            {% include '@admin/components/ui/icon.twig' with {name: 'upload', size: 14} only %}
+                            {{ __('Upload') }}
+                        </button>
+                    </form>
+                </div>
+            </div>
 {% endblock %}
