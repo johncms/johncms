@@ -1570,8 +1570,8 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:51
-#: modules/johncms/downloads/templates/admin/category-form.twig:24
-#: modules/johncms/downloads/templates/admin/file.twig:46
+#: modules/johncms/downloads/templates/admin/category-form.twig:25
+#: modules/johncms/downloads/templates/admin/file.twig:47
 #: modules/johncms/downloads/templates/admin/files.twig:25
 msgid "Open on the site"
 msgstr ""

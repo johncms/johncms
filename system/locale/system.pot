@@ -1501,23 +1501,23 @@ msgstr ""
 msgid "Text"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:3
+#: themes/default/templates/admin/components/ui/slug-field.twig:9
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Disconnect from name"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Link to name"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:15
+#: themes/default/templates/admin/components/ui/slug-field.twig:21
 msgid "Generate code from name"
 msgstr ""
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:20
+#: themes/default/templates/admin/components/ui/slug-field.twig:26
 msgid "Updating the code..."
 msgstr ""
 
