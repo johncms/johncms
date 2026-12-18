@@ -434,7 +434,7 @@
       'Second code' => 'Kode kedua',
       'Needed only when the homepage has its own code: the first code goes there, this one on the other pages.' => 'Hanya diperlukan jika beranda memiliki kode tersendiri. Kode pertama digunakan di beranda dan kode ini di halaman lain.',
       'The saved code, run apart from the panel. A counter that only sends statistics shows nothing here.' => 'Kode tersimpan dijalankan secara terpisah dari panel. Penghitung yang hanya mengirim statistik tidak menampilkan apa pun di sini.',
-      'Showing' => 'Penayangan',
+      'Showing' => 'Pengaturan tampilan',
       'Enabled' => 'Diaktifkan',
       'Load only after cookie consent' => 'Muat hanya setelah persetujuan kuki',
       'The code runs only after the visitor accepts the cookie banner.' => 'Kode hanya berjalan setelah pengunjung memberikan persetujuan melalui banner kuki.',

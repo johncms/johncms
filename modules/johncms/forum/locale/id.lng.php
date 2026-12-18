@@ -118,7 +118,7 @@
       'Authors edit the first post' => 'Penulis dapat menyunting kiriman pertama',
       'Only for reading' => 'Hanya untuk dibaca',
       'The root: a category' => 'Tingkat teratas: kategori',
-      'In the forum Main' => 'Di Forum Utama',
+      'In the forum Main' => 'Di forum utama',
       'Here, in the List' => 'Disini, di daftar aktif',
       'Looking forum files' => 'Melihat berkas forum',
       'In the unreads' => 'Di belum dibaca',

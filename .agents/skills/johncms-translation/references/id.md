@@ -15,6 +15,8 @@ Already in the translations of the project.
 | comment | komentar | |
 | delete | menghapus | for good |
 | Downloads | Unduhan | the section of the site |
+| field | bidang | a field defined in a collection schema |
+| field | kolom | an input the user fills in on a form |
 | file | berkas | |
 | folder | folder | |
 | guest | pengunjung | |
@@ -22,6 +24,7 @@ Already in the translations of the project.
 | ignore list | daftar abaikan | |
 | karma | karma | |
 | keywords | kata kunci | |
+| item, record | entri | an entry in a collection |
 | library | perpustakaan | |
 | message | pesan | private messages, the guestbook |
 | permission | izin | |
@@ -65,7 +68,6 @@ The project does not use these yet, or uses them rarely. They have not been revi
 | consent | persetujuan | |
 | remove | mengeluarkan | take out of a list or off the site |
 | download (verb) | mengunduh | |
-| field | bidang | |
 | post (noun) | kiriman | the forum, where the source also says `message` |
 | reaction | reaksi | |
 | role | peran | |

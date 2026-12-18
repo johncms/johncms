@@ -1146,7 +1146,7 @@ msgstr "Gagal mengunggah berkas"
 
 #: system/src/Http/ExceptionResponseFactory.php:48
 msgid "Method Not Allowed"
-msgstr "Metode Tidak Diizinkan"
+msgstr "Metode tidak diizinkan"
 
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
@@ -1178,7 +1178,7 @@ msgstr "Tidak ada perubahan yang diterapkan. Muat ulang halaman dan coba lagi."
 
 #: system/src/Http/ExceptionResponseFactory.php:197
 msgid "Bad Request"
-msgstr "Permintaan Tidak Valid"
+msgstr "Permintaan tidak valid"
 
 #: system/src/Http/ExceptionResponseFactory.php:212
 msgid "The operation was committed, but follow-up actions failed. Check the logs and rebuild derived data; do not repeat the operation."

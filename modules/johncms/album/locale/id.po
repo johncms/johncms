@@ -117,7 +117,7 @@ msgstr "Terlalu banyak percobaan. Coba lagi nanti."
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:47
 msgid "Incorrect Password"
-msgstr "Kata Sandi Salah"
+msgstr "Kata sandi salah"
 
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:38
 msgid "Album deleted"

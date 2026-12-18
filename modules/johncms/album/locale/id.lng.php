@@ -20,7 +20,7 @@
       'Move album photos to private storage' => 'Pindahkan foto album ke penyimpanan privat',
       'Moves the photos and removes old public copies that are no longer referenced.' => 'Memindahkan foto dan menghapus salinan publik lama yang sudah tidak dirujuk.',
       'Too many attempts. Try again later.' => 'Terlalu banyak percobaan. Coba lagi nanti.',
-      'Incorrect Password' => 'Kata Sandi Salah',
+      'Incorrect Password' => 'Kata sandi salah',
       'Album deleted' => 'Album berhasil dihapus',
       'Image successfully deleted' => 'Gambar berhasil dihapus',
       'Delete image' => 'Hapus gambar',

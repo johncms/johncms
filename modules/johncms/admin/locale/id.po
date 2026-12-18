@@ -2193,7 +2193,7 @@ msgstr "Kode tersimpan dijalankan secara terpisah dari panel. Penghitung yang ha
 
 #: modules/johncms/admin/templates/counter-form.twig:80
 msgid "Showing"
-msgstr "Penayangan"
+msgstr "Pengaturan tampilan"
 
 #: modules/johncms/admin/templates/counter-form.twig:84
 #: modules/johncms/admin/templates/dashboard/system.twig:73
