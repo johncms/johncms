@@ -170,7 +170,7 @@ msgstr "Buku tamu kosong<br><strong>Jadilah orang pertama :)</strong>"
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr "%d pesan"
+msgstr[0] "%d pesan"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25

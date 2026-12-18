@@ -94,7 +94,7 @@ msgstr "Gambar siap pakai untuk foto profil Anda"
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr "%s avatar"
+msgstr[0] "%s avatar"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:68
 msgid "Smilies"
@@ -110,7 +110,7 @@ msgstr "Emotikon untuk pesan dan koleksi favorit Anda"
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr "%s emotikon"
+msgstr[0] "%s emotikon"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
@@ -173,7 +173,7 @@ msgstr "Pilih avatar untuk dipasang di profil Anda"
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr "%s koleksi"
+msgstr[0] "%s koleksi"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"

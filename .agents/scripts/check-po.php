@@ -140,6 +140,32 @@ function entries(string $file): array
 }
 
 /**
+ * The plural entries written with a bare msgstr. The loader of the site reads them, but they are not
+ * PO: Crowdin refuses the whole file on upload.
+ *
+ * @return list<string> the msgid of each such entry
+ */
+function barePluralStrings(string $file): array
+{
+    $found = [];
+    $msgid = '';
+    $plural = false;
+    foreach (file($file, FILE_IGNORE_NEW_LINES) ?: [] as $line) {
+        if (preg_match('/^msgid "(.*)"$/', $line, $match) === 1) {
+            $msgid = $match[1];
+            $plural = false;
+        } elseif (str_starts_with($line, 'msgid_plural ')) {
+            $plural = true;
+        } elseif ($plural && str_starts_with($line, 'msgstr ')) {
+            $found[] = stripcslashes($msgid);
+            $plural = false;
+        }
+    }
+
+    return $found;
+}
+
+/**
  * One line of the report per finding, however long the text is.
  */
 function excerpt(string $text): string
@@ -204,6 +230,11 @@ foreach ($files as $file => $template) {
     $entries = entries($file);
     $header = (string) (new PoLoader())->loadFile($file)->getHeaders()->get('Plural-Forms');
     $pluralForms = preg_match('/nplurals\s*=\s*(\d+)/', $header, $match) === 1 ? (int) $match[1] : 0;
+
+    foreach (barePluralStrings($file) as $msgid) {
+        echo "ERROR $path: a plural entry needs msgstr[0], not msgstr: " . excerpt($msgid) . "\n";
+        $errors++;
+    }
 
     foreach (array_diff_key($source, $entries) as $entry) {
         echo "ERROR $path: missing from the file: " . excerpt($entry->getOriginal()) . "\n";
