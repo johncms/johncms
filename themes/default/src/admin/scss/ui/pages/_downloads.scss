@@ -62,6 +62,57 @@
   justify-content: flex-end;
 }
 
+// The list of the files (downloads::admin/files/results). On a narrow screen the section, the size
+// and the date leave their columns for a line under the name.
+.admin-downloads-files {
+  td {
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+  td:first-child {
+    width: 100%;
+    min-width: 12rem;
+    white-space: normal;
+  }
+}
+.admin-downloads-files__name {
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: var(--fg-dim);
+  overflow-wrap: anywhere;
+}
+.admin-downloads-files__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--fg-muted);
+}
+.admin-downloads-files__section {
+  color: var(--fg);
+
+  &:hover {
+    color: var(--accent);
+  }
+}
+.admin-downloads-files__number {
+  font-variant-numeric: tabular-nums;
+}
+.admin-downloads-files__date {
+  color: var(--fg-muted);
+}
+.admin-downloads-files__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.25rem;
+
+  form {
+    margin: 0;
+  }
+}
+
 // The section the list of the files is narrowed to (downloads::admin/files/results): its path,
 // and what can be done to it without going back to the tree.
 .admin-downloads-section {

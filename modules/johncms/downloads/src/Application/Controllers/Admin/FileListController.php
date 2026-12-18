@@ -58,7 +58,10 @@ final readonly class FileListController
             'controls'   => $this->controls->map($filter, $tree),
             'search'     => $filter->search,
             'rows'       => $this->rows->map(
-                $this->files->getForPanel($filter->search, $directory, $filter->status, $pagination->getPerPage(), $pagination->getOffset())
+                $this->files->getForPanel($filter->search, $directory, $filter->status, $pagination->getPerPage(), $pagination->getOffset()),
+                $this->controls->sectionPaths($tree),
+                // The script asks the same address as the page, so it is the list as it is seen.
+                $this->controls->returnUrl($request->getRequestUri(), FileListControlsMapper::PATH),
             ),
             'total'      => $pagination->getTotal(),
             'pagination' => $pagination->render(),

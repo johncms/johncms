@@ -40,6 +40,7 @@ final readonly class ModerationController
         private DeleteFileUseCase $deleteFile,
         private Session $session,
         private DownloadsAdminTabs $tabs,
+        private FileListControlsMapper $listControls,
     ) {
     }
 
@@ -75,7 +76,8 @@ final readonly class ModerationController
         ]);
     }
 
-    public function accept(int $id): ViewResponse
+    /** Accepted from the list of the files, the file leads back to the list as it was. */
+    public function accept(Request $request, int $id): ViewResponse
     {
         $name = $this->approveFile->execute($id);
         // Accepted by somebody else a moment ago: there is nothing to report.
@@ -83,7 +85,7 @@ final readonly class ModerationController
             $this->session->flash('success_message', sprintf(__('The file "%s" is approved.'), $name));
         }
 
-        redirect(self::URL);
+        redirect($this->listControls->returnUrl($request->body('back'), self::URL));
     }
 
     public function acceptAllDialog(Request $request): ViewResponse

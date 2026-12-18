@@ -9,7 +9,10 @@ use Johncms\Auth\Authorization\AccessCheckerInterface;
 use Johncms\Modules\Downloads\Application\FilePresenter;
 use Johncms\Modules\Downloads\Domain\Models\DownloadFile;
 
-/** The rows of the list of the files in the panel, each with the menu of what can be done with it. */
+/**
+ * The rows of the list of the files in the panel, each with the menu of what can be done with it,
+ * and a file waiting for a moderator with a button to accept it at once.
+ */
 final readonly class FileListRowMapper
 {
     public function __construct(
@@ -20,9 +23,12 @@ final readonly class FileListRowMapper
 
     /**
      * @param Collection<int, DownloadFile> $files
+     * @param array<int, string>            $sectionPaths Every section by its id, named by its path.
+     * @param string                        $backUrl      The list as it is, where accepting a file
+     *                                                    leads back.
      * @return list<array<string, mixed>>
      */
-    public function map(Collection $files): array
+    public function map(Collection $files, array $sectionPaths, string $backUrl): array
     {
         $canMove = $this->access->allows(DownloadsPermissions::FILE_MOVE);
         $rows = [];
@@ -30,6 +36,7 @@ final readonly class FileListRowMapper
         foreach ($files as $file) {
             $presented = $this->presenter->present($file);
             $baseUrl = FileListControlsMapper::FILE_PATH . '/' . $file->id;
+            $awaiting = (int) $file->type === 3;
 
             $actions = [
                 $this->action('get', $baseUrl, __('Edit'), 'pencil'),
@@ -40,16 +47,22 @@ final readonly class FileListRowMapper
             }
             $actions[] = $this->action('get', $baseUrl . '/delete', __('Delete'), 'trash-2', danger: true, dialog: true);
 
+            $section = (int) $file->refid;
+
             $rows[] = [
-                'id'        => $file->id,
-                'title'     => $file->rus_name,
-                'name'      => $file->name,
-                'section'   => (string) $file->category?->rus_name,
-                'size'      => $presented['display_size'],
-                'date'      => $presented['display_date'],
-                'awaiting'  => (int) $file->type === 3,
-                'edit_url'  => $baseUrl,
-                'actions'   => $actions,
+                'id'          => $file->id,
+                'title'       => $file->rus_name,
+                'name'        => $file->name,
+                'section'     => $sectionPaths[$section] ?? (string) $file->category?->rus_name,
+                'section_url' => isset($sectionPaths[$section]) ? FileListControlsMapper::PATH . '?section=' . $section : '',
+                'size'        => $presented['display_size'],
+                'date'        => $presented['display_date'],
+                'awaiting'    => $awaiting,
+                'accept'      => $awaiting
+                    ? $this->action('post', DownloadsAdminTabs::MODERATION_URL . '/' . $file->id . '/accept', __('Accept'), 'check', fields: ['back' => $backUrl])
+                    : null,
+                'edit_url'    => $baseUrl,
+                'actions'     => $actions,
             ];
         }
 
@@ -57,10 +70,18 @@ final readonly class FileListRowMapper
     }
 
     /**
+     * @param array<string, string> $fields
      * @return array<string, mixed>
      */
-    private function action(string $method, string $url, string $title, string $icon, bool $danger = false, bool $dialog = false): array
-    {
+    private function action(
+        string $method,
+        string $url,
+        string $title,
+        string $icon,
+        bool $danger = false,
+        bool $dialog = false,
+        array $fields = [],
+    ): array {
         return [
             'method' => $method,
             'url'    => $url,
@@ -68,7 +89,7 @@ final readonly class FileListRowMapper
             'icon'   => $icon,
             'danger' => $danger,
             'dialog' => $dialog,
-            'fields' => [],
+            'fields' => $fields,
         ];
     }
 }

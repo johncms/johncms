@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tests\Functional\Downloads;
 
+use Dom\HTMLDocument;
 use Johncms\Auth\Authorization\CorePermissions;
 use Johncms\Modules\Downloads\Application\Services\DownloadFilePathService;
 use Johncms\Modules\Downloads\Application\Services\DownloadsPermissions;
@@ -62,6 +63,31 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         self::assertStringContainsString('data-live-list-region="results"', (string) $fragment->getContent());
         self::assertStringContainsString('Song next door', (string) $fragment->getContent());
         self::assertStringNotContainsString('<html', (string) $fragment->getContent(), 'The script gets the regions alone.');
+    }
+
+    public function testAFileWaitingForAModeratorIsAcceptedFromTheListAndTheListStaysAsItWas(): void
+    {
+        $music = Fixture::insert('download__category', ['refid' => 0, 'name' => 'music', 'dir' => $this->directory . '/music', 'rus_name' => 'Music']);
+        $rock = Fixture::insert('download__category', ['refid' => $music, 'name' => 'rock', 'dir' => $this->directory . '/music/rock', 'rus_name' => 'Rock']);
+        $id = Fixture::insert('download__files', ['type' => 3, 'refid' => $rock, 'name' => 'b.mp3', 'dir' => $this->directory . '/music/rock', 'rus_name' => 'Song in rock']);
+        $supervisor = FunctionalUserFactory::createSupervisor();
+        $list = '/admin/downloads?section=' . $music . '&status=awaiting';
+
+        $page = HTMLDocument::createFromString((string) $this->handleRequest($list, cookies: $this->actingAs($supervisor))->getContent(), LIBXML_NOERROR);
+        $accept = $page->querySelector('form[action="/admin/downloads/moderation/' . $id . '/accept"]');
+        self::assertNotNull($accept, 'The row offers to accept the file at once.');
+        self::assertSame($list, $accept->querySelector('input[name="back"]')?->getAttribute('value'));
+        $section = $page->querySelector('a.admin-downloads-files__section');
+        self::assertSame('Music / Rock', trim((string) $section?->textContent), 'The section by its whole path.');
+        self::assertSame('/admin/downloads?section=' . $rock, $section?->getAttribute('href'));
+        self::assertStringEndsWith(': 1', trim((string) $page->querySelector('.admin-list-footer__total')?->textContent));
+
+        $response = $this->postForm('/admin/downloads/moderation/' . $id . '/accept', ['back' => $list], $supervisor);
+        self::assertSame($list, $response->headers->get('Location'));
+        self::assertSame(2, DownloadFile::query()->whereKey($id)->value('type'));
+
+        $elsewhere = $this->postForm('/admin/downloads/moderation/' . $id . '/accept', ['back' => 'https://example.com/'], $supervisor);
+        self::assertSame('/admin/downloads/moderation', $elsewhere->headers->get('Location'), 'Nothing but the list is led back to.');
     }
 
     public function testTheFilesAreForTheModeratorsOfTheDownloads(): void

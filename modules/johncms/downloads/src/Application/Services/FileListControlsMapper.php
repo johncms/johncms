@@ -60,13 +60,32 @@ final readonly class FileListControlsMapper
     }
 
     /**
+     * Where an action taken from the list leads back: the list as it was, or the fallback for
+     * anything else, so a posted address never sends the moderator off the panel.
+     */
+    public function returnUrl(string $back, string $fallback): string
+    {
+        return $back === self::PATH || str_starts_with($back, self::PATH . '?') ? $back : $fallback;
+    }
+
+    /**
+     * Every section by its id, named by its whole path ("Music / Rock").
+     *
+     * @param Collection<int, DownloadCategory> $categories Every category, in the order of sort.
+     * @return array<int, string>
+     */
+    public function sectionPaths(Collection $categories): array
+    {
+        return array_column($this->sections($categories), 'title', 'id');
+    }
+
+    /**
      * @param Collection<int, DownloadCategory> $categories Every category, in the order of sort.
      * @return array<string, mixed>
      */
     public function map(FileListFilter $filter, Collection $categories): array
     {
-        // The first option of the tree is its top level, which is no section of its own.
-        $sections = array_slice($this->tree->parentOptions($categories), 1);
+        $sections = $this->sections($categories);
         $filters = [
             $this->sectionFilter($filter, $sections),
             $this->statusFilter($filter),
@@ -92,6 +111,16 @@ final readonly class FileListControlsMapper
             'state'     => $this->toQuery($filter->withSearch('')),
             'section'   => $this->section($filter, $sections),
         ];
+    }
+
+    /**
+     * @param Collection<int, DownloadCategory> $categories
+     * @return list<array{id: int, title: string}>
+     */
+    private function sections(Collection $categories): array
+    {
+        // The first option of the tree is its top level, which is no section of its own.
+        return array_slice($this->tree->parentOptions($categories), 1);
     }
 
     /**

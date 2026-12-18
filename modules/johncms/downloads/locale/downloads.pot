@@ -9,13 +9,13 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:86
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:52
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:119
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileListController.php:71
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileListController.php:74
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:69
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:84
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:77
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:132
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:48
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:172
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:49
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:174
 #: modules/johncms/downloads/src/Application/Controllers/Admin/SectionListController.php:31
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:47
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:60
@@ -148,12 +148,12 @@ msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:147
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:129
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:131
 msgid "The file was deleted"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:112
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:114
 msgid "Delete file"
 msgstr ""
 
@@ -175,7 +175,7 @@ msgid "The file is moved to \"%s\"."
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:39
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:46
 #: modules/johncms/downloads/templates/admin/file.twig:33
 msgid "Move File"
 msgstr ""
@@ -219,32 +219,33 @@ msgstr ""
 msgid "Counters updated"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:49
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:173
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:50
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:175
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:44
 msgid "Moderation"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:83
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:85
 #, php-format
 msgid "The file \"%s\" is approved."
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:92
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:94
 msgid "Accept all files"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:104
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:106
 msgid "All files approved"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:144
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:146
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:62
 msgid "Accept"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:152
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:154
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:41
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:48
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:19
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:45
 #: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:19
@@ -334,7 +335,7 @@ msgstr ""
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:35
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:42
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:77
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:96
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:19
 #: modules/johncms/downloads/templates/public/search.twig:29
 msgid "Search"
@@ -420,7 +421,7 @@ msgid "Top level"
 msgstr ""
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:94
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:35
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:42
 #: modules/johncms/downloads/templates/admin/files/results.twig:20
 msgid "Edit"
 msgstr ""
@@ -479,30 +480,30 @@ msgstr ""
 msgid "Read the comments of the files while they are switched off"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:124
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:146
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:153
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:175
 msgid "Any"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:134
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:163
 #: modules/johncms/downloads/templates/admin/file.twig:103
 #: modules/johncms/downloads/templates/admin/files/results.twig:43
 #: modules/johncms/downloads/templates/admin/sections.twig:34
 msgid "Section"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:147
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:176
 #: modules/johncms/downloads/templates/admin/file.twig:104
 msgid "Published"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:148
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:177
 #: modules/johncms/downloads/templates/admin/file.twig:104
 #: modules/johncms/downloads/templates/admin/files/results.twig:55
 msgid "Waiting for moderation"
 msgstr ""
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:157
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:186
 #: modules/johncms/downloads/templates/admin/file.twig:104
 msgid "Status"
 msgstr ""
@@ -936,7 +937,7 @@ msgstr ""
 
 #: modules/johncms/downloads/templates/admin/file.twig:148
 #: modules/johncms/downloads/templates/admin/files/results.twig:46
-#: modules/johncms/downloads/templates/admin/files/results.twig:63
+#: modules/johncms/downloads/templates/admin/files/results.twig:87
 #: modules/johncms/downloads/templates/admin/moderation.twig:38
 #: modules/johncms/downloads/templates/admin/moderation.twig:52
 #: modules/johncms/downloads/templates/admin/sections.twig:37
