@@ -1541,7 +1541,7 @@ msgstr ""
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:36
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:43
 #: modules/johncms/downloads/templates/admin/category-form.twig:24
 #: modules/johncms/downloads/templates/admin/file.twig:28
 #: modules/johncms/downloads/templates/admin/files.twig:23
@@ -2017,6 +2017,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
+#: modules/johncms/downloads/templates/admin/files/results.twig:96
 msgid "Found: %s"
 msgstr ""
 
