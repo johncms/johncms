@@ -59,7 +59,7 @@ Use these instead of what a file may still say.
 
 ## Proposed terms
 
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use, then move them to the settled ones.
+The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |

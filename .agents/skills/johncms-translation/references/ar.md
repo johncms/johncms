@@ -1,6 +1,10 @@
 # Arabic glossary
 
-Terms of the `ar` locale. Nouns stand in the singular unless the term is plural, verbs in the dictionary form. Buttons take the verbal noun: `حذف`, `حفظ`. No tatweel (`ـ`) and no decorative vowel marks.
+Terms of the `ar` locale. Nouns stand in the singular unless the term is plural, verbs in the dictionary form. Buttons take the verbal noun: `حذف`, `حفظ`. A status takes the participle and agrees with its noun: `محذوف`. A message about a finished action takes `تم` with the verbal noun: `تم حذف الملف`. No tatweel (`ـ`) and no decorative vowel marks.
+
+Write the Arabic punctuation `،`, `؛` and `؟`; the full stop stays `.`. Numbers are Western digits, as the translations already write them and as placeholders print them: never `٠`–`٩`. Latin text, paths, file names, placeholders and tags stay as in the source, and the browser orders them in the line: do not insert direction marks (U+200E, U+200F, U+202A–U+202E, U+2066–U+2069).
+
+The six plural forms follow the number: `msgstr[0]` is 0, `[1]` is 1, `[2]` is 2, `[3]` 3–10 with the plural (`%d ملفات`), `[4]` 11–99 with the singular in the accusative (`%d ملفًا`), `[5]` 100 and above with the singular (`%d ملف`). Forms 0, 1 and 2 keep `%d` as well: use the singular after the digit (`%d ملف`), not the dual or `واحد`, which would repeat the number. These forms have not been reviewed by a native speaker yet.
 
 A translation may depart from the tables when the context requires it.
 
@@ -56,7 +60,7 @@ Use these instead of what a file may still say.
 
 ## Proposed terms
 
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use, then move them to the settled ones.
+The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |

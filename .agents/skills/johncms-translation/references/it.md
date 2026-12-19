@@ -4,18 +4,18 @@ Terms of the `it` locale. Nouns stand in the singular unless the term is plural,
 
 A translation may depart from the tables when the context requires it.
 
-## Proposed terms
+## Settled terms
 
-The locale has no translations yet. They have not been reviewed by a native speaker: check them against the code on first use, then move them to the settled ones.
+Already in the translations of the project.
 
 | English | Translation | Context |
+| --- | --- | --- |
 | --- | --- | --- |
 | account | account | |
 | admin panel | pannello di amministrazione | |
 | article | articolo | the library |
 | ban (noun) | blocco | the record, its reason or its term |
 | ban (verb) | bloccare | |
-| clear | svuotare | empty a list, a cache or a form |
 | collection | raccolta | |
 | comment | commento | |
 | consent | consenso | |
@@ -34,9 +34,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | library | biblioteca | |
 | message | messaggio | private messages, the guestbook |
 | nickname | nickname | |
-| permission | autorizzazione | |
 | poll | sondaggio | the forum |
-| post (noun) | messaggio | the forum, where the source also says `message` |
 | reaction | reazione | |
 | registration | registrazione | |
 | role | ruolo | |
@@ -54,3 +52,13 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | user | utente | |
 | username | nome utente | |
 | vote (verb) | votare | |
+
+## Proposed terms
+
+The translations use another word for these: unify them once the user picks one. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
+
+| English | Translation | Context |
+| --- | --- | --- |
+| clear | svuotare | empty a list, a cache or a form; the files say `Cancella` |
+| permission | autorizzazione | the files say `permessi` |
+| post (noun) | messaggio | the forum, where the source also says `message`; the files say `post` |

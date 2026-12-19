@@ -6,7 +6,7 @@ A translation may depart from the tables when the context requires it.
 
 ## Proposed terms
 
-The locale has no translations yet. They have not been reviewed by a native speaker: check them against the code on first use, then move them to the settled ones.
+The locale has no translations yet. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
