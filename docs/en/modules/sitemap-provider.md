@@ -1,5 +1,5 @@
 ---
-source: c51fe6c85b
+source: e6331803d3
 description: How to add a module's URLs to the automatically generated sitemap
 ---
 
@@ -56,12 +56,29 @@ final class MyModuleUrlsProvider implements SitemapUrlProviderInterface
 
 ### SitemapUrlEntry
 
-The constructor accepts two parameters:
+The constructor accepts three parameters:
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | `loc` | `string` | Full page URL, including the domain |
 | `lastmod` | `string\|null` | Last modified date in ISO 8601 format (optional) |
+| `alternates` | `array<string, string>` | Page translations by `hreflang`: `['uk' => '…/uk/', 'x-default' => '…/']` |
+
+### Page translations
+
+If a page has translations with their own addresses (see [language in the address](routing.md#language-in-the-address)), pass them in `alternates`: the generator will add `<xhtml:link rel="alternate" hreflang>` to the entry. Each translation is a separate entry with the same set of `alternates`, including the page itself:
+
+```php
+$alternates = [
+    'en'        => $homeUrl . '/en/about/',
+    'ru'        => $homeUrl . '/ru/about/',
+    'x-default' => $homeUrl . '/about/',
+];
+
+foreach (['en', 'ru'] as $language) {
+    yield new SitemapUrlEntry(loc: $homeUrl . '/' . $language . '/about/', alternates: $alternates);
+}
+```
 
 ## Registering the provider
 

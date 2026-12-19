@@ -1,5 +1,5 @@
 ---
-source: 6591ac5ab1
+source: 7b2bfcf681
 description: How a module displays its block on the homepage
 ---
 
@@ -54,6 +54,36 @@ Important points:
 * **Do not create a block when there is nothing to show.** An empty heading without homepage content is not needed.
 * **Template strings belong to the module's domain**, for example `d__('blog', …)`. The page belongs to the homepage module, and the regular `__()` would look for a translation in its domain. The module dictionary is loaded automatically.
 * **The block is built every time the homepage is opened.** Cache the query if it is expensive.
+
+## Homepage title and description
+
+The homepage title and description come from the site settings; they are the same text in every language. A module that takes over the entire homepage (a landing page instead of the welcome message) and translates it can set the page metadata itself, in the language in which it is shown. To do this, it implements `Johncms\View\Homepage\HomepageMetaProviderInterface`:
+
+```php
+<?php
+
+declare(strict_types=1);
+
+namespace Mysite\Landing\Application\Homepage;
+
+use Johncms\View\Homepage\HomepageMeta;
+use Johncms\View\Homepage\HomepageMetaProviderInterface;
+
+final readonly class LandingMetaProvider implements HomepageMetaProviderInterface
+{
+    public function homepageMeta(): ?HomepageMeta
+    {
+        return new HomepageMeta(
+            title:       d__('landing', 'A free CMS for a site with a forum'),
+            description: d__('landing', 'Forum, news, downloads and a library in one installation.'),
+        );
+    }
+}
+```
+
+Returning `null` instead of an object, or for one of its fields, keeps the value from the settings. If several modules respond, the first one in module order wins. The `johncms.homepage_meta_provider` tag is added automatically, just as it is for block providers.
+
+The canonical address of the homepage is the address at which it was opened: `/`, or `/uk/` if the module serves it through a route with [language in the address](routing.md#language-in-the-address).
 
 ## Registration
 

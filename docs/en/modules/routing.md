@@ -1,5 +1,5 @@
 ---
-source: 33859cea67
+source: f063cb67b6
 ---
 
 # Routing
@@ -136,6 +136,40 @@ Path presets are also supported:
 * `{category:path}`
 
 See `modules/*/*/config/routes.php` for examples.
+
+## Language in the address
+
+Usually, visitors choose the page language with the `?setlng=` link, in their profile, or through their browser settings. The page has one address for all languages. If the page text is translated and each translation needs its own address so search engines can index every language, you can specify the language in the path with the `{_locale}` parameter (the `Route::LOCALE_PARAMETER` constant):
+
+```php
+use Johncms\Router\Route;
+
+$router->get('/{_locale}/about', AboutController::class)
+    ->requirements([Route::LOCALE_PARAMETER => 'en|ru|uk'])
+    ->name('about.localized');
+```
+
+A page at this address opens in the language from the path, regardless of the visitor's previous choice, and that language is remembered for subsequent pages, just as after `?setlng=`. A language that is not enabled on the site returns 404. `requirements()` limits the address to languages the page has been translated into; without it, the route will match any one-segment path.
+
+To let search engines associate translations and make the language menu link to them, the page lists them through `Johncms\Seo\AlternateLinks`: the template outputs `<link rel="alternate" hreflang>`, and the language menu links to the translation instead of switching the language of the current address:
+
+```php
+use Johncms\Seo\AlternateLinks;
+
+// In the constructor: AlternateLinks $alternateLinks, CanonicalUrlBuilder $canonicalUrls
+
+foreach (['en', 'ru', 'uk'] as $language) {
+    $this->alternateLinks->add($language, $this->canonicalUrls->build($request, '/' . $language . '/about/'));
+}
+// The page for visitors whose language is not among the translations.
+$this->alternateLinks->add(AlternateLinks::DEFAULT, $this->canonicalUrls->build($request, '/about/'));
+```
+
+For a language the page is not translated into, the menu links to the `AlternateLinks::DEFAULT` page with `?setlng=`: on a translated address, the language in the path would override the visitor's choice. Therefore, `DEFAULT` is always needed; without it, the menu switches the language of the current address.
+
+::: warning
+Each translation lists the same set of addresses, including its own: a search engine considers the association only when both pages confirm it. Do not create separate addresses for pages where only the interface is translated and the text is the same in all languages; search engines will consider them duplicates.
+:::
 
 ## Middleware on routes
 
