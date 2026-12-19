@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:51
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:61
 msgid "News is unavailable until system:update completes."
-msgstr ""
+msgstr "Новини недоступні до завершення system:update."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
@@ -43,7 +43,7 @@ msgstr "Заголовок сторінки"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:39
 msgid "Left empty, the title is made of the template in the settings of the news."
-msgstr ""
+msgstr "Якщо залишити порожнім, заголовок складеться за шаблоном із налаштувань новин."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:43
 msgid "Meta description"
@@ -52,7 +52,7 @@ msgstr "Мета-опис"
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:47
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:55
 msgid "Left empty, they are made of the template in the settings of the news."
-msgstr ""
+msgstr "Якщо залишити порожніми, вони складуться за шаблоном із налаштувань новин."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:51
 msgid "Meta keywords"
@@ -64,51 +64,51 @@ msgstr "Теги"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:73
 msgid "News item"
-msgstr ""
+msgstr "Новина"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:75
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:76
 msgid "Add news"
-msgstr ""
+msgstr "Додати новину"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:77
 msgid "Edit news"
-msgstr ""
+msgstr "Редагувати новину"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:78
 msgid "Delete news"
-msgstr ""
+msgstr "Видалити новину"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:82
 msgid "Content"
-msgstr ""
+msgstr "Вміст"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:83
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:84
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:85
 msgid "SEO"
-msgstr ""
+msgstr "SEO"
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:34
 msgid "Choose an upvote or a downvote."
-msgstr ""
+msgstr "Виберіть позитивну або негативну оцінку."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:50
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:325
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
 msgid "The requested article or section is not available."
-msgstr ""
+msgstr "Запитана стаття або розділ недоступні."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:244
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:32
 msgid "The news collection is missing. Run system:update."
-msgstr ""
+msgstr "Колекція новин відсутня. Виконайте system:update."
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:63
 msgid "ERROR: Can not write file `news.local.php`"
-msgstr ""
+msgstr "ПОМИЛКА: не вдалося записати файл `news.local.php`"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:66
 msgid "Settings saved!"
@@ -120,7 +120,7 @@ msgstr "Налаштування"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:83
 msgid "News settings"
-msgstr ""
+msgstr "Налаштування новин"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 msgid "Search by tags"
@@ -149,35 +149,35 @@ msgstr "Архів новин"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:39
 msgid "Write the news"
-msgstr ""
+msgstr "Писати новини"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:37
 msgid "Delete the comments of other people"
-msgstr ""
+msgstr "Видаляти коментарі інших людей"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:44
 msgid "Comment on the news"
-msgstr ""
+msgstr "Коментувати новини"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:48
 msgid "Vote on the news"
-msgstr ""
+msgstr "Оцінювати новини"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:54
 msgid "Manage the news"
-msgstr ""
+msgstr "Керувати новинами"
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:44
 msgid "You are not allowed to comment on the news."
-msgstr ""
+msgstr "Ви не маєте права коментувати новини."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:54
 msgid "You are not allowed to vote on the news."
-msgstr ""
+msgstr "Ви не маєте права оцінювати новини."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:64
 msgid "You are not allowed to delete this comment."
-msgstr ""
+msgstr "Ви не маєте права видаляти цей коментар."
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Site news"
@@ -241,7 +241,7 @@ msgstr "<p>Чудові новини! Радий бачити, що сайт п�
 
 #: modules/johncms/news/templates/admin/settings.twig:41
 msgid "The settings are not saved: check the fields marked below."
-msgstr ""
+msgstr "Налаштування не збережено: перевірте позначені нижче поля."
 
 #: modules/johncms/news/templates/admin/settings.twig:50
 msgid "Home page settings"
@@ -253,7 +253,7 @@ msgstr "Показувати на головній сторінці"
 
 #: modules/johncms/news/templates/admin/settings.twig:58
 msgid "The latest articles in a block of the home page."
-msgstr ""
+msgstr "Останні статті в блоці на головній сторінці."
 
 #: modules/johncms/news/templates/admin/settings.twig:63
 msgid "Quantity of news"
@@ -261,11 +261,11 @@ msgstr "Кількість новин"
 
 #: modules/johncms/news/templates/admin/settings.twig:66
 msgid "articles"
-msgstr ""
+msgstr "статей"
 
 #: modules/johncms/news/templates/admin/settings.twig:69
 msgid "From %d to %d"
-msgstr ""
+msgstr "Від %d до %d"
 
 #: modules/johncms/news/templates/admin/settings.twig:72
 msgid "How many days to show?"
@@ -277,11 +277,11 @@ msgstr "днів"
 
 #: modules/johncms/news/templates/admin/settings.twig:78
 msgid "An article older than this leaves the block. 0 - always display."
-msgstr ""
+msgstr "Стаття, старша за цей термін, зникає з блоку. 0 — показувати завжди."
 
 #: modules/johncms/news/templates/admin/settings.twig:86
 msgid "The main page of the news"
-msgstr ""
+msgstr "Головна сторінка новин"
 
 #: modules/johncms/news/templates/admin/settings.twig:89
 msgid "Module name"
@@ -289,11 +289,11 @@ msgstr "Назва модулю"
 
 #: modules/johncms/news/templates/admin/settings.twig:91
 msgid "Short description"
-msgstr ""
+msgstr "Короткий опис"
 
 #: modules/johncms/news/templates/admin/settings.twig:94
 msgid "Plain text of a sentence or two under the heading of the news on their main page."
-msgstr ""
+msgstr "Простий текст в одне-два речення під заголовком на головній сторінці новин."
 
 #: modules/johncms/news/templates/admin/settings.twig:96
 #: modules/johncms/news/templates/admin/settings.twig:110
@@ -313,11 +313,11 @@ msgstr "Шаблони мета-тегів для секцій"
 
 #: modules/johncms/news/templates/admin/settings.twig:105
 msgid "%s is replaced with the name of the section"
-msgstr ""
+msgstr "%s замінюється назвою розділу"
 
 #: modules/johncms/news/templates/admin/settings.twig:108
 msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
-msgstr ""
+msgstr "Заголовок завжди складається за шаблоном, а ключові слова й опис — якщо в розділу немає власних."
 
 #: modules/johncms/news/templates/admin/settings.twig:109
 #: modules/johncms/news/templates/admin/settings.twig:123
@@ -330,17 +330,17 @@ msgstr "Шаблони мета-тегів для новин"
 
 #: modules/johncms/news/templates/admin/settings.twig:119
 msgid "%s is replaced with the name of the article"
-msgstr ""
+msgstr "%s замінюється назвою статті"
 
 #: modules/johncms/news/templates/admin/settings.twig:122
 msgid "Used where the article has no title, keywords or description of its own."
-msgstr ""
+msgstr "Використовуються, якщо стаття не має власного заголовка, ключових слів чи опису."
 
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/index.twig:61
 #: modules/johncms/news/templates/public/search.twig:32
 msgid "All news"
-msgstr ""
+msgstr "Усі новини"
 
 #: modules/johncms/news/templates/homepage/latest.twig:13
 #: modules/johncms/news/templates/public/components/article-row.twig:24
@@ -370,24 +370,24 @@ msgstr "Рейтинг"
 #: modules/johncms/news/templates/homepage/latest.twig:32
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "No news yet"
-msgstr ""
+msgstr "Новин поки немає"
 
 #: modules/johncms/news/templates/homepage/latest.twig:33
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "Published news will appear here."
-msgstr ""
+msgstr "Тут з'являться опубліковані новини."
 
 #: modules/johncms/news/templates/public/article.twig:18
 msgid "published %s"
-msgstr ""
+msgstr "опубліковано %s"
 
 #: modules/johncms/news/templates/public/article.twig:19
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%s перегляд"
+msgstr[1] "%s перегляди"
+msgstr[2] "%s переглядів"
+msgstr[3] "%s перегляду"
 
 #: modules/johncms/news/templates/public/article.twig:36
 msgid "Tags:"
@@ -399,15 +399,15 @@ msgstr "Редагувати"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Like"
-msgstr ""
+msgstr "Подобається"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Dislike"
-msgstr ""
+msgstr "Не подобається"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Loading..."
-msgstr ""
+msgstr "Завантаження…"
 
 #: modules/johncms/news/templates/public/article.twig:78
 msgid "Author"
@@ -415,44 +415,44 @@ msgstr "Автор"
 
 #: modules/johncms/news/templates/public/article.twig:97
 msgid "On the site since"
-msgstr ""
+msgstr "На сайті з"
 
 #: modules/johncms/news/templates/public/article.twig:109
 msgid "Read also"
-msgstr ""
+msgstr "Читайте також"
 
 #: modules/johncms/news/templates/public/article.twig:115
 msgid "Popular"
-msgstr ""
+msgstr "Популярне"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:8
 msgid "Publications"
-msgstr ""
+msgstr "Публікації"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:13
 msgid "updated %s"
-msgstr ""
+msgstr "оновлено %s"
 
 #: modules/johncms/news/templates/public/index.twig:20
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d розділ"
+msgstr[1] "%d розділи"
+msgstr[2] "%d розділів"
+msgstr[3] "%d розділу"
 
 #: modules/johncms/news/templates/public/index.twig:22
 #: modules/johncms/news/templates/public/search.twig:22
 msgid "%d publication"
 msgid_plural "%d publications"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d публікація"
+msgstr[1] "%d публікації"
+msgstr[2] "%d публікацій"
+msgstr[3] "%d публікації"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Subsections"
-msgstr ""
+msgstr "Підрозділи"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Sections"
@@ -460,7 +460,7 @@ msgstr "Розділи"
 
 #: modules/johncms/news/templates/public/index.twig:47
 msgid "Search news…"
-msgstr ""
+msgstr "Пошук у новинах…"
 
 #: modules/johncms/news/templates/public/index.twig:52
 msgid "Admin panel"
@@ -468,7 +468,7 @@ msgstr "Панель адміністратора"
 
 #: modules/johncms/news/templates/public/index.twig:61
 msgid "Section news"
-msgstr ""
+msgstr "Новини розділу"
 
 #: modules/johncms/news/templates/public/search.twig:48
 msgid "The search didn't yield any results."

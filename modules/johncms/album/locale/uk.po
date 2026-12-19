@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:39
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:26
 msgid "Photo albums"
-msgstr ""
+msgstr "Фотоальбоми"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:75
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:89
@@ -77,47 +77,47 @@ msgstr "Альбоми користувачів"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
 msgid "Photos moved"
-msgstr ""
+msgstr "Фотографій перенесено"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:44
 msgid "Previews used in place of originals"
-msgstr ""
+msgstr "Мініатюр перенесено замість оригіналів"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:45
 msgid "Photos without files"
-msgstr ""
+msgstr "Фотографій без файлів"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:46
 msgid "File operations failed"
-msgstr ""
+msgstr "Помилок під час роботи з файлами"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:47
 msgid "Old copies removed"
-msgstr ""
+msgstr "Попередніх копій видалено"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
 msgid "Unreferenced files deleted"
-msgstr ""
+msgstr "Видалено файли без посилань у базі"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
 msgid "Unreferenced files found"
-msgstr ""
+msgstr "Знайдено файли без посилань у базі"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
 msgid "Move album photos to private storage"
-msgstr ""
+msgstr "Перенести фотографії альбомів до приватного сховища"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
 msgid "Moves the photos and removes old public copies that are no longer referenced."
-msgstr ""
+msgstr "Переносить фотографії й видаляє попередні публічні копії, на які більше немає посилань у базі."
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
-msgstr ""
+msgstr "Забагато спроб. Спробуйте пізніше."
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:47
 msgid "Incorrect Password"
-msgstr "Невірний пароль"
+msgstr "Неправильний пароль"
 
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:38
 msgid "Album deleted"
@@ -177,7 +177,7 @@ msgstr "Зображення успішно перенесено в обрани
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:52
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:63
 msgid "Wrong data"
-msgstr "Невірні дані"
+msgstr "Неправильні дані"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:37
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:59
@@ -187,7 +187,7 @@ msgstr "Доступ заборонено"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:41
 msgid "The photo could not be copied to the profile."
-msgstr ""
+msgstr "Не вдалося скопіювати фото в профіль."
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:44
 msgid "Photo added to the profile"
@@ -231,7 +231,7 @@ msgstr "Альбоми користувачів:"
 #: modules/johncms/album/templates/public/index.twig:45
 #: modules/johncms/album/templates/public/users.twig:6
 msgid "Album owners"
-msgstr ""
+msgstr "Власники альбомів"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:56
 msgid "All"
@@ -247,11 +247,11 @@ msgstr "Дівчата"
 
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:38
 msgid "You cannot vote for this photo."
-msgstr ""
+msgstr "Ви не можете голосувати за це фото."
 
 #: modules/johncms/album/src/Application/Dashboard/AlbumMetricsProvider.php:25
 msgid "photos added today"
-msgstr ""
+msgstr "фото додано сьогодні"
 
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
@@ -263,45 +263,45 @@ msgstr "Коментарі"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:35
 msgid "Manage the albums and the photos of another account"
-msgstr ""
+msgstr "Керувати альбомами й фотографіями іншого облікового запису"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:42
 msgid "Read the comments of the photos while they are switched off"
-msgstr ""
+msgstr "Читати коментарі до фотографій, коли їх вимкнено"
 
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:43
 #: modules/johncms/album/templates/public/index.twig:16
 #, php-format
 msgid "%d photo in public albums"
 msgid_plural "%d photos in public albums"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d фото у відкритих альбомах"
+msgstr[1] "%d фото у відкритих альбомах"
+msgstr[2] "%d фото у відкритих альбомах"
+msgstr[3] "%d фото у відкритих альбомах"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:25
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:37
 msgid "Album photo storage"
-msgstr ""
+msgstr "Сховище фотографій альбомів"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:38
 #, php-format
 msgid "%d legacy photos, %d pending cleanups"
-msgstr ""
+msgstr "Фотографій у старому сховищі: %d. Копій очікують видалення: %d."
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:42
 msgid "All existing files referenced by albums have left the public directory."
-msgstr ""
+msgstr "Усі наявні файли альбомів перенесено з публічної теки."
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:43
 msgid "Run the album file migration. Existing public photo URLs can still be opened."
-msgstr ""
+msgstr "Запустіть перенесення файлів альбомів. Старі публічні посилання на фотографії ще працюють."
 
 #: modules/johncms/album/src/Application/Services/PhotoPresenter.php:129
 #: modules/johncms/album/templates/public/components/photo-tile.twig:6
 #, php-format
 msgid "Photo from %s"
-msgstr ""
+msgstr "Фото з альбому «%s»"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/templates/public/album-form.twig:12
@@ -311,7 +311,7 @@ msgstr "Назва"
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 msgid "Invalid length"
-msgstr "Невірна довжина"
+msgstr "Неправильна довжина"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:45
 msgid "You have not entered password"
@@ -328,7 +328,7 @@ msgstr "Пароль"
 #: modules/johncms/album/templates/public/list.twig:12
 #, php-format
 msgid "You can have up to %d albums."
-msgstr ""
+msgstr "Можна створити не більше %d альбомів."
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:85
 msgid "The album already exists"
@@ -340,7 +340,7 @@ msgstr "Розмір файлу перевищує"
 
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:87
 msgid "The photo could not be uploaded."
-msgstr ""
+msgstr "Не вдалося завантажити фотографію."
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:43
 msgid "New photos"
@@ -468,11 +468,11 @@ msgstr "Виберіть файл"
 
 #: modules/johncms/album/templates/public/add-photo.twig:16
 msgid "Drop a photo here or choose a file"
-msgstr ""
+msgstr "Перетягніть фото сюди або виберіть файл"
 
 #: modules/johncms/album/templates/public/add-photo.twig:20
 msgid "JPG, PNG or GIF. Maximum file size: %d KB."
-msgstr ""
+msgstr "JPG, PNG або GIF. Максимальний розмір файлу — %d КБ."
 
 #: modules/johncms/album/templates/public/add-photo.twig:26
 #: modules/johncms/album/templates/public/album-form.twig:16
@@ -483,7 +483,7 @@ msgstr "Опис"
 #: modules/johncms/album/templates/public/add-photo.twig:29
 #: modules/johncms/album/templates/public/edit-photo.twig:11
 msgid "Up to %d characters."
-msgstr ""
+msgstr "До %d символів."
 
 #: modules/johncms/album/templates/public/add-photo.twig:32
 #: modules/johncms/album/templates/public/show.twig:8
@@ -508,7 +508,7 @@ msgstr "Усі"
 
 #: modules/johncms/album/templates/public/album-form.twig:23
 msgid "Every visitor of the site sees the photos."
-msgstr ""
+msgstr "Фотографії бачать усі відвідувачі сайту."
 
 #: modules/johncms/album/templates/public/album-form.twig:24
 #: modules/johncms/album/templates/public/components/access-label.twig:4
@@ -517,7 +517,7 @@ msgstr "По паролю"
 
 #: modules/johncms/album/templates/public/album-form.twig:24
 msgid "Only those you tell the password to."
-msgstr ""
+msgstr "Лише ті, кому ви повідомите пароль."
 
 #: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only for me"
@@ -525,15 +525,15 @@ msgstr "Тільки для мене"
 
 #: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only you and the moderators."
-msgstr ""
+msgstr "Лише ви та модератори."
 
 #: modules/johncms/album/templates/public/album-form.twig:42
 msgid "Leave blank to keep the current password."
-msgstr ""
+msgstr "Залиште поле порожнім, щоб зберегти поточний пароль."
 
 #: modules/johncms/album/templates/public/album-form.twig:44
 msgid "Enter a password for a password-protected album."
-msgstr ""
+msgstr "Пароль потрібен лише для альбому з паролем."
 
 #: modules/johncms/album/templates/public/album-form.twig:49
 #: modules/johncms/album/templates/public/edit-photo.twig:14
@@ -542,7 +542,7 @@ msgstr "Зберегти"
 
 #: modules/johncms/album/templates/public/components/access-label.twig:8
 msgid "Private"
-msgstr ""
+msgstr "Закритий"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:4
 #: modules/johncms/album/templates/public/components/photo-actions.twig:15
@@ -551,15 +551,15 @@ msgstr "Редагувати"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:6
 msgid "Earlier"
-msgstr ""
+msgstr "Раніше"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:6
 msgid "Later"
-msgstr ""
+msgstr "Пізніше"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:17
 msgid "Delete this album and its %d photos, including votes and comments?"
-msgstr ""
+msgstr "Видалити альбом разом із фотографіями (%d), голосами й коментарями?"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:18
 #: modules/johncms/album/templates/public/components/album-actions.twig:21
@@ -570,24 +570,24 @@ msgstr "Видалити"
 
 #: modules/johncms/album/templates/public/components/filters.twig:2
 msgid "Photo collections"
-msgstr ""
+msgstr "Добірки фотографій"
 
 #: modules/johncms/album/templates/public/components/filters.twig:8
 msgid "+%d over 3 days"
-msgstr ""
+msgstr "+%d за 3 дні"
 
 #: modules/johncms/album/templates/public/components/owner.twig:17
 msgid "No public photos"
-msgstr ""
+msgstr "Немає відкритих фото"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:20
 msgid "%d album"
 msgid_plural "%d albums"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d альбом"
+msgstr[1] "%d альбоми"
+msgstr[2] "%d альбомів"
+msgstr[3] "%d альбому"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:22
@@ -595,14 +595,14 @@ msgstr[3] ""
 #: modules/johncms/album/templates/public/show.twig:30
 msgid "%d photo"
 msgid_plural "%d photos"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d фото"
+msgstr[1] "%d фото"
+msgstr[2] "%d фото"
+msgstr[3] "%d фото"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:5
 msgid "This will create a separate copy visible according to your profile settings."
-msgstr ""
+msgstr "Буде створено окрему копію, видиму за правилами вашого профілю."
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:18
 #: modules/johncms/album/templates/public/move-photo.twig:20
@@ -616,58 +616,58 @@ msgstr "Ви дійсно хочете видалити це зображенн�
 #: modules/johncms/album/templates/public/components/profile-preview.twig:16
 msgid "%d more photo"
 msgid_plural "%d more photos"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "Ще %d фото"
+msgstr[1] "Ще %d фото"
+msgstr[2] "Ще %d фото"
+msgstr[3] "Ще %d фото"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:9
 msgid "Like"
-msgstr ""
+msgstr "Подобається"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:10
 msgid "Dislike"
-msgstr ""
+msgstr "Не подобається"
 
 #: modules/johncms/album/templates/public/enter-password.twig:18
 msgid "Albums of %s"
-msgstr ""
+msgstr "Альбоми учасника %s"
 
 #: modules/johncms/album/templates/public/enter-password.twig:20
 msgid "The owner has protected this album with a password. Enter it to see the photos."
-msgstr ""
+msgstr "Власник закрив альбом паролем. Введіть його, щоб побачити фотографії."
 
 #: modules/johncms/album/templates/public/enter-password.twig:32
 msgid "Open the album"
-msgstr ""
+msgstr "Відкрити альбом"
 
 #: modules/johncms/album/templates/public/index.twig:7
 msgid "My Albums"
-msgstr ""
+msgstr "Мої альбоми"
 
 #: modules/johncms/album/templates/public/index.twig:14
 msgid "%d public album"
 msgid_plural "%d public albums"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%d відкритий альбом"
+msgstr[1] "%d відкриті альбоми"
+msgstr[2] "%d відкритих альбомів"
+msgstr[3] "%d відкритого альбому"
 
 #: modules/johncms/album/templates/public/index.twig:24
 msgid "Latest photos"
-msgstr ""
+msgstr "Останні фото"
 
 #: modules/johncms/album/templates/public/index.twig:26
 msgid "All photos"
-msgstr ""
+msgstr "Усі фото"
 
 #: modules/johncms/album/templates/public/index.twig:33
 msgid "There are no public photos yet."
-msgstr ""
+msgstr "Відкритих фотографій поки немає."
 
 #: modules/johncms/album/templates/public/index.twig:46
 msgid "All owners"
-msgstr ""
+msgstr "Усі власники"
 
 #: modules/johncms/album/templates/public/list.twig:51
 #: modules/johncms/album/templates/public/show-one.twig:45
@@ -677,7 +677,7 @@ msgstr "Дії"
 
 #: modules/johncms/album/templates/public/list.twig:61
 msgid "No albums yet."
-msgstr ""
+msgstr "Альбомів поки немає."
 
 #: modules/johncms/album/templates/public/move-photo.twig:12
 msgid "Select Album"
@@ -685,19 +685,19 @@ msgstr "Виберіть альбом"
 
 #: modules/johncms/album/templates/public/move-photo.twig:26
 msgid "There is no other album to move this photo to."
-msgstr ""
+msgstr "Створіть ще один альбом, щоб перенести в нього фото."
 
 #: modules/johncms/album/templates/public/show-one.twig:21
 msgid "Previous"
-msgstr ""
+msgstr "Попереднє"
 
 #: modules/johncms/album/templates/public/show-one.twig:27
 msgid "Next"
-msgstr ""
+msgstr "Наступне"
 
 #: modules/johncms/album/templates/public/show-one.twig:31
 msgid "%d of %d"
-msgstr ""
+msgstr "%d з %d"
 
 #: modules/johncms/album/templates/public/show-one.twig:54
 msgid "Views"
@@ -713,19 +713,19 @@ msgstr "Рейтинг"
 
 #: modules/johncms/album/templates/public/show-one.twig:69
 msgid "Download original"
-msgstr ""
+msgstr "Завантажити оригінал"
 
 #: modules/johncms/album/templates/public/show.twig:21
 msgid "Close access"
-msgstr ""
+msgstr "Закрити доступ"
 
 #: modules/johncms/album/templates/public/show.twig:41
 msgid "There are no photos in this album yet."
-msgstr ""
+msgstr "У цьому альбомі поки немає фотографій."
 
 #: modules/johncms/album/templates/public/top.twig:12
 msgid "%d–%d of %d"
-msgstr ""
+msgstr "%d–%d з %d"
 
 #: modules/johncms/album/templates/public/top.twig:15
 #: modules/johncms/album/templates/public/users.twig:22

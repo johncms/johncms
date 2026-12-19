@@ -52,7 +52,7 @@ msgstr "Список користувачів"
 
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
 msgid "Open the lists of the community"
-msgstr ""
+msgstr "Відкривати списки спільноти"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 #: modules/johncms/community/templates/public/components/search-form.twig:3
@@ -150,5 +150,5 @@ msgstr "Топ активності"
 
 #: modules/johncms/community/templates/public/search.twig:25
 msgid "No users found"
-msgstr ""
+msgstr "Користувачів не знайдено"
 

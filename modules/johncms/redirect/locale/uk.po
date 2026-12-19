@@ -35,7 +35,7 @@ msgstr "Адміністрація нашого сайту не несе від�
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Не рекомендуємо вказувати ваші дані, що стосуються %s (логін, гасло), на інших сайтах"
+msgstr "Не рекомендуємо вказувати ваші дані, що стосуються %s (логін, пароль), на інших сайтах"
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"

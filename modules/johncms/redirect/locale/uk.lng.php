@@ -10,7 +10,7 @@
       'ATTENTION!' => 'Увага!',
       'You are going to leave our site and go to an external link' => 'Ви плануєте покинути наш сайт і перейти за зовнішнім посиланням',
       'Administration of our site is not responsible for the content of external sites' => 'Адміністрація нашого сайту не несе відповідальності за вміст зовнішніх сайтів',
-      'It is recommended not to specify your data, relating to %s (Login, Password), on third party sites' => 'Не рекомендуємо вказувати ваші дані, що стосуються %s (логін, гасло), на інших сайтах',
+      'It is recommended not to specify your data, relating to %s (Login, Password), on third party sites' => 'Не рекомендуємо вказувати ваші дані, що стосуються %s (логін, пароль), на інших сайтах',
       'Go to Link' => 'Перейти за посиланням',
       'Back' => 'Повернутись',
     ),

@@ -31,7 +31,7 @@ msgstr "Сповіщення"
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:14
 #: modules/johncms/notifications/templates/public/panel.twig:14
 msgid "Notification settings"
-msgstr ""
+msgstr "Налаштування сповіщень"
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:79
 msgid "Settings saved!"
@@ -45,12 +45,12 @@ msgstr "Очистити сповіщення"
 #: modules/johncms/notifications/templates/admin/actions.twig:16
 #: modules/johncms/notifications/templates/public/actions.twig:7
 msgid "Clear all personal notifications? They cannot be restored."
-msgstr ""
+msgstr "Видалити всі особисті сповіщення? Відновити їх не вдасться."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:18
 #: modules/johncms/notifications/templates/public/actions.twig:14
 msgid "Could not clear notifications. Please try again."
-msgstr ""
+msgstr "Не вдалося очистити сповіщення. Спробуйте ще раз."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:24
 #: modules/johncms/notifications/templates/public/actions.twig:8
@@ -61,23 +61,23 @@ msgstr "Очистити все"
 #: modules/johncms/notifications/templates/admin/content.twig:18
 #: modules/johncms/notifications/templates/public/content.twig:18
 msgid "Needs attention"
-msgstr ""
+msgstr "Потребують уваги"
 
 #: modules/johncms/notifications/templates/admin/content.twig:35
 #: modules/johncms/notifications/templates/admin/content.twig:37
 #: modules/johncms/notifications/templates/public/content.twig:37
 msgid "Personal notifications"
-msgstr ""
+msgstr "Особисті сповіщення"
 
 #: modules/johncms/notifications/templates/admin/content.twig:43
 #: modules/johncms/notifications/templates/public/content.twig:43
 msgid "No personal notifications."
-msgstr ""
+msgstr "Особистих сповіщень немає."
 
 #: modules/johncms/notifications/templates/admin/content.twig:44
 #: modules/johncms/notifications/templates/public/content.twig:44
 msgid "New events will appear here."
-msgstr ""
+msgstr "Тут з'являтимуться нові події."
 
 #: modules/johncms/notifications/templates/admin/content.twig:56
 #: modules/johncms/notifications/templates/public/content.twig:57
@@ -97,7 +97,7 @@ msgstr "Показувати кількість непрочитаних пов�
 #: modules/johncms/notifications/templates/admin/settings.twig:28
 #: modules/johncms/notifications/templates/public/settings.twig:30
 msgid "Tell me when members react to my posts"
-msgstr ""
+msgstr "Повідомляти, коли на мої дописи реагують"
 
 #: modules/johncms/notifications/templates/public/settings.twig:34
 msgid "Save"

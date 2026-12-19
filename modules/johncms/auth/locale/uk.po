@@ -111,7 +111,7 @@ msgstr "Відновити пароль"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:62
 msgid "Incorrect code"
-msgstr "Невірний код"
+msgstr "Неправильний код"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:84
 msgid "Check your e-mail for further information"
@@ -126,15 +126,15 @@ msgstr "Пароль успішно змінено.<br>Новий пароль �
 #: modules/johncms/auth/templates/public/registration.twig:154
 #: modules/johncms/auth/templates/public/restore-password.twig:59
 msgid "Sign in"
-msgstr ""
+msgstr "Увійти"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:145
 msgid "Try again"
-msgstr ""
+msgstr "Спробувати ще раз"
 
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:30
 msgid "Register an account"
-msgstr ""
+msgstr "Реєструвати обліковий запис"
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:42
 #: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:29
@@ -160,7 +160,7 @@ msgstr "Обов'язкові поля не заповнені"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:44
 msgid "Invalid Email address"
-msgstr "Невірна E-mail адреса"
+msgstr "Неправильна адреса E-mail"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:48
 msgid "Password can be recovered 1 time per day"
@@ -173,11 +173,11 @@ msgstr "Відновлення пароля"
 #: modules/johncms/auth/templates/public/components/password-input.twig:33
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Show password"
-msgstr ""
+msgstr "Показати пароль"
 
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Hide password"
-msgstr ""
+msgstr "Приховати пароль"
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:16
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:22
@@ -187,11 +187,11 @@ msgstr "Дякую! Ваш електронний лист підтвердже�
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:22
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:30
 msgid "Error when confirming e-mail. Invalid confirmation code."
-msgstr "Помилка під час підтвердження електронної пошти. Невірний код підтвердження."
+msgstr "Помилка під час підтвердження електронної пошти. Неправильний код підтвердження."
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:14
 msgid "There were several failed attempts: confirm that you are not a robot."
-msgstr ""
+msgstr "Було кілька невдалих спроб: підтвердіть, що ви не робот."
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:28
 msgid "Continue"
@@ -207,7 +207,7 @@ msgstr "Вибачте, але ваша заявка на реєстрацію �
 
 #: modules/johncms/auth/templates/public/login.twig:13
 msgid "Sign in to take part in the discussions and manage your profile."
-msgstr ""
+msgstr "Увійдіть, щоб брати участь в обговореннях і керувати своїм профілем."
 
 #: modules/johncms/auth/templates/public/login.twig:24
 #: modules/johncms/auth/templates/public/login.twig:35
@@ -220,19 +220,19 @@ msgstr "Ім'я користувача"
 #: modules/johncms/auth/templates/public/login.twig:41
 #: modules/johncms/auth/templates/public/login.twig:48
 msgid "Password"
-msgstr "Гасло"
+msgstr "Пароль"
 
 #: modules/johncms/auth/templates/public/login.twig:42
 msgid "Forgot password?"
-msgstr "Забули гасло?"
+msgstr "Забули пароль?"
 
 #: modules/johncms/auth/templates/public/login.twig:66
 msgid "No account yet?"
-msgstr ""
+msgstr "Ще немає облікового запису?"
 
 #: modules/johncms/auth/templates/public/login.twig:67
 msgid "Sign up"
-msgstr ""
+msgstr "Зареєструватися"
 
 #: modules/johncms/auth/templates/public/logout.twig:18
 msgid "Cancel"
@@ -276,7 +276,7 @@ msgstr "Вхід"
 
 #: modules/johncms/auth/templates/public/registration.twig:17
 msgid "A new profile on the site: it is free and takes a minute."
-msgstr ""
+msgstr "Новий профіль на сайті: це безкоштовно й займе хвилину."
 
 #: modules/johncms/auth/templates/public/registration.twig:25
 msgid "You can get authorized on the site after confirmation of your registration."
@@ -305,15 +305,15 @@ msgstr "Електронна пошта"
 
 #: modules/johncms/auth/templates/public/registration.twig:87
 msgid "To restore access to the account. Other members do not see it."
-msgstr ""
+msgstr "Потрібен для відновлення доступу. Інші учасники його не бачать."
 
 #: modules/johncms/auth/templates/public/registration.twig:93
 msgid "About you"
-msgstr ""
+msgstr "Про себе"
 
 #: modules/johncms/auth/templates/public/registration.twig:94
 msgid "optional"
-msgstr ""
+msgstr "необов'язково"
 
 #: modules/johncms/auth/templates/public/registration.twig:98
 msgid "Select Gender"
@@ -334,11 +334,11 @@ msgstr "Розкажіть нам трохи про себе"
 
 #: modules/johncms/auth/templates/public/registration.twig:148
 msgid "Create an account"
-msgstr ""
+msgstr "Створити обліковий запис"
 
 #: modules/johncms/auth/templates/public/registration.twig:153
 msgid "Already have an account?"
-msgstr ""
+msgstr "Уже маєте обліковий запис?"
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:15
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
@@ -346,11 +346,11 @@ msgstr "Новий пароль буде згенеровано та надіс�
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:16
 msgid "Get a new password"
-msgstr ""
+msgstr "Отримати новий пароль"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:11
 msgid "Enter your nickname and the e-mail address of your profile: we will send you a link to set a new password."
-msgstr ""
+msgstr "Вкажіть нік і e-mail свого профілю: ми надішлемо посилання для встановлення нового пароля."
 
 #: modules/johncms/auth/templates/public/restore-password.twig:33
 msgid "Your E-mail"
@@ -358,13 +358,13 @@ msgstr "Ваш E-mail"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:50
 msgid "If no e-mail address is specified in your profile, the password cannot be restored this way."
-msgstr ""
+msgstr "Якщо в профілі не вказано e-mail, відновити пароль у такий спосіб не вийде."
 
 #: modules/johncms/auth/templates/public/restore-password.twig:53
 msgid "Send the link"
-msgstr ""
+msgstr "Надіслати посилання"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:58
 msgid "Remembered the password?"
-msgstr ""
+msgstr "Згадали пароль?"
 

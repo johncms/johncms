@@ -76,7 +76,7 @@ msgstr "База даних не існує"
 
 #: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "Логін має містити хоча б одну літеру або цифру"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
@@ -116,7 +116,7 @@ msgstr "Перевірка дозволів (chmod)"
 
 #: public/install/templates/step-2.twig:31
 msgid "Everything is good"
-msgstr "Все в порядку "
+msgstr "Усе гаразд"
 
 #: public/install/templates/step-2.twig:34
 msgid "For the specified directories, you must set the permissions to allow writing (777)."
@@ -192,7 +192,7 @@ msgstr "JohnCMS %s успішно встановлено."
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "Інсталятор більше не потрібен: радимо видалити теку <b>public/install/</b>. Поки вона на місці, панель керування нагадуватиме про це."
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
