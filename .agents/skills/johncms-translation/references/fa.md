@@ -61,6 +61,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | tag | برچسب | content taxonomy |
 | theme | پوسته | the look of the site |
 | time | مدت | how long something took, not a time of day |
+| time (of day) | زمان | when an event happened, the time zone of the site |
 | topic | موضوع | the forum |
 | upload | بارگذاری | |
 | user | کاربر | |

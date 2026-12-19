@@ -2049,7 +2049,7 @@ msgstr "جستجو را تغییر دهید یا فیلترها را بازنش�
 #: modules/johncms/admin/templates/auth-log/results.twig:30
 #: modules/johncms/admin/templates/settings.twig:160
 msgid "Time"
-msgstr "مدت"
+msgstr "زمان"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:33
 msgid "Performed by"
@@ -3342,7 +3342,7 @@ msgstr "هر رنگ یک ویژگی سفارشی است. پوسته‌های ر�
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr "نوع"
+msgstr "قلم‌ها"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
