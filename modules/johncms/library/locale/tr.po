@@ -604,7 +604,7 @@ msgstr[1] "%s oy"
 
 #: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
-msgstr "Oku"
+msgstr "Okunma sayısı"
 
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30

@@ -53,7 +53,7 @@
       'Downloads' => 'İndirmeler',
       'Reading the FAQ' => 'Sıkça sorulan soruları okuyor',
       'Library' => 'Kütüphane',
-      'Login' => 'Giriş yapıyor',
+      'Login' => 'Giriş',
       'Personal correspondence' => 'Özel mesajlaşıyor',
       'Reading the news' => 'Haberleri okuyor',
       'Profile' => 'Profil',

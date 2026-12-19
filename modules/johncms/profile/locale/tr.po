@@ -341,7 +341,7 @@ msgstr "Yasak"
 
 #: modules/johncms/profile/src/Application/Services/ProfilePermissions.php:29
 msgid "Delete a karma entry"
-msgstr "Karma kaydını sil"
+msgstr "Karma kaydını silme"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
@@ -789,7 +789,7 @@ msgstr "Cinsiyet seçin"
 
 #: modules/johncms/profile/templates/public/edit.twig:264
 msgid "Position on the Site"
-msgstr "Sitedeki konum"
+msgstr "Sitedeki görevi"
 
 #: modules/johncms/profile/templates/public/edit.twig:266
 msgid "Roles of the account"
@@ -1084,7 +1084,7 @@ msgstr "Bilgi"
 
 #: modules/johncms/profile/templates/public/view.twig:140
 msgid "Registration confirmed"
-msgstr "Kayıt onaylandı"
+msgstr "Kaydı onaylayan"
 
 #: modules/johncms/profile/templates/public/view.twig:142
 msgid "Free registration"

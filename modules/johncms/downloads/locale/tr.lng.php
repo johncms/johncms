@@ -153,7 +153,7 @@
       'Choose the section of the file.' => 'Dosyanın bölümünü seçin.',
       'You can write only the following extensions' => 'Yalnızca aşağıdaki uzantıları girebilirsiniz',
       'The weight of the file exceeds' => 'Dosya boyutu sınırı aşıyor',
-      'Before removing, delete subdirectories' => 'Kaldırmadan önce alt dizinleri silin',
+      'Before removing, delete subdirectories' => 'Kaldırmadan önce alt bölümleri silin',
       'The file name length must not exceed 100 characters' => 'Dosya adı 100 karakteri aşmamalıdır',
       'The file name contains invalid characters' => 'Dosya adı geçersiz karakterler içeriyor',
       'Only latin characters and numbers' => 'Yalnızca Latin harfleri ve rakamlar',

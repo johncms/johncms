@@ -131,7 +131,7 @@
         0 => '%s oy',
         1 => '%s oy',
       ),
-      'Read' => 'Oku',
+      'Read' => 'Okunma sayısı',
       'Comments' => 'Yorumlar',
       '%s article' => 
       array (

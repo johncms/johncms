@@ -196,7 +196,7 @@ msgstr "Kütüphane"
 #: system/src/Http/Controller/ExternalAuthController.php:353
 #: themes/default/templates/pages/errors/403.twig:17
 msgid "Login"
-msgstr "Giriş yapıyor"
+msgstr "Giriş"
 
 #: config/places.global.php:24
 msgid "Personal correspondence"

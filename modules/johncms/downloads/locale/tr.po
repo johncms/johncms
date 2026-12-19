@@ -716,7 +716,7 @@ msgstr "Dosya boyutu sınırı aşıyor"
 
 #: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php:35
 msgid "Before removing, delete subdirectories"
-msgstr "Kaldırmadan önce alt dizinleri silin"
+msgstr "Kaldırmadan önce alt bölümleri silin"
 
 #: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:67
 msgid "The file name length must not exceed 100 characters"

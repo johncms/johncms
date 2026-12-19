@@ -922,7 +922,7 @@
     ),
     'session' => 
     array (
-      'End' => 'Bitiş',
+      'End' => 'Sonlandır',
     ),
   ),
 );
