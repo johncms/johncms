@@ -4,32 +4,57 @@ Terms of the `kk` locale, in Cyrillic script. Nouns stand in the singular unless
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
+| account | тіркелгі | |
+| admin panel | басқару панелі | |
 | article | мақала | the library |
+| branch | тармақ | git |
 | clear | тазалау | empty a list, a cache or a form |
+| click (noun) | өту | the hits of an ad link, not `қаралым`, which is a view |
+| collection | жинақ | |
 | comment | пікір | |
+| community | қауымдастық | |
+| consent | келісім | |
 | delete | жою | for good |
+| documentation | құжаттама | |
 | Downloads | Жүктеулер | the section of the site |
+| e-mail address | e-mail мекенжайы | |
+| extension | кеңейтім | PHP |
+| field | өріс | |
 | file | файл | |
 | guest | қонақ | |
+| ignore list | елемеу тізімі | |
+| installer | орнатқыш | |
 | karma | карма | |
 | keywords | түйін сөздер | |
 | library | кітапхана | |
+| light, dark theme | ашық, қараңғы режим | not `күңгірт`, which is dim |
 | message | хабарлама | private messages, the guestbook |
 | nickname | лақап ат | |
 | permission | рұқсат | |
+| poll | сауалнама | the forum |
+| post (noun) | хабарлама | the forum, where the source also says `message` |
+| reaction | реакция | |
 | registration | тіркелу | |
+| release | шығарылым | |
+| remove | алып тастау | take out of a list or off the site |
+| role | рөл | |
 | search | іздеу | |
 | section | бөлім | |
 | settings | баптаулар | |
 | sign in | кіру | |
 | sign out | шығу | |
 | smilies | смайлдар | |
+| staff | ұжым | |
+| theme | безендіру тақырыбы | the look of the site; plain `тақырып` is a topic |
+| time | ұзақтық | how long something took, not a time of day |
+| topic | тақырып | the forum |
+| unpack | архивтен шығару | an archive into a folder |
 | upload | жүктеу | |
 
 ## Corrections
@@ -50,35 +75,3 @@ The rows for `donate`, `folder`, `user` and `username` are the likeliest choice,
 | user | пайдаланушы | `қолданушы`, which is colloquial |
 | username | пайдаланушы аты | `қолданушы аты` |
 | vote (verb) | дауыс беру | `Day'ys bery'`, a transliteration into Latin |
-
-## Proposed terms
-
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| account | тіркелгі | |
-| admin panel | басқару панелі | |
-| collection | жинақ | |
-| click (noun) | өту | the hits of an ad link, not `қаралым`, which is a view |
-| community | қауымдастық | |
-| consent | келісім | |
-| documentation | құжаттама | |
-| e-mail address | e-mail мекенжайы | |
-| extension | кеңейтім | PHP |
-| branch | тармақ | git |
-| remove | алып тастау | take out of a list or off the site |
-| field | өріс | |
-| ignore list | елемеу тізімі | |
-| installer | орнатқыш | |
-| poll | сауалнама | the forum |
-| post (noun) | хабарлама | the forum, where the source also says `message` |
-| reaction | реакция | |
-| release | шығарылым | |
-| role | рөл | |
-| staff | ұжым | |
-| theme | безендіру тақырыбы | the look of the site; plain `тақырып` is a topic |
-| light, dark theme | ашық, қараңғы режим | not `күңгірт`, which is dim |
-| time | ұзақтық | how long something took, not a time of day |
-| topic | тақырып | the forum |
-| unpack | архивтен шығару | an archive into a folder |

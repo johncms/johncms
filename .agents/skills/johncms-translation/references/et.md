@@ -4,33 +4,9 @@ Terms of the `et` locale. Nouns stand in the singular unless the term is plural,
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
-
-Already in the translations of the project.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| clear | tühjendama | empty a list, a cache or a form |
-| delete | kustutama | for good |
-| Downloads | Allalaadimised | the section of the site |
-| guestbook | külalisteraamat | |
-| permission | õigus | |
-| registration | registreerimine | |
-| settings | seaded | |
-| sign in | sisse logima | |
-| username | kasutajanimi | |
-
-## Corrections
-
-Use these instead of what a file may still say.
-
-| English | Translation | Not |
-| --- | --- | --- |
-| library | raamatukogu | `kogumik`, which is a collection |
-
 ## Proposed terms
 
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
@@ -39,26 +15,34 @@ The project does not use these yet, or uses them rarely. They have not been revi
 | article | artikkel | the library |
 | ban (noun) | bänn | the record, its reason or its term |
 | ban (verb) | bännima | |
+| clear | tühjendama | empty a list, a cache or a form |
 | collection | kogumik | |
 | comment | kommentaar | |
 | consent | nõusolek | |
-| remove | eemaldama | take out of a list or off the site |
+| delete | kustutama | for good |
 | download (verb) | alla laadima | |
+| Downloads | Allalaadimised | the section of the site |
 | field | väli | |
 | file | fail | |
 | folder | kaust | |
 | guest | külaline | |
+| guestbook | külalisteraamat | |
 | ignore list | eiratavate nimekiri | |
 | karma | karma | |
 | keywords | märksõnad | |
 | message | sõnum | private messages, the guestbook |
 | nickname | hüüdnimi | |
+| permission | õigus | |
 | poll | küsitlus | the forum |
 | post (noun) | postitus | the forum, where the source also says `message` |
 | reaction | reaktsioon | |
+| registration | registreerimine | |
+| remove | eemaldama | take out of a list or off the site |
 | role | roll | |
 | search | otsima | |
 | section | jaotis | |
+| settings | seaded | |
+| sign in | sisse logima | |
 | sign out | välja logima | |
 | smilies | emotikonid | |
 | staff | meeskond | |
@@ -67,4 +51,13 @@ The project does not use these yet, or uses them rarely. They have not been revi
 | topic | teema | the forum |
 | upload | üles laadima | |
 | user | kasutaja | |
+| username | kasutajanimi | |
 | vote (verb) | hääletama | |
+
+## Corrections
+
+Use these instead of what a file may still say.
+
+| English | Translation | Not |
+| --- | --- | --- |
+| library | raamatukogu | `kogumik`, which is a collection |

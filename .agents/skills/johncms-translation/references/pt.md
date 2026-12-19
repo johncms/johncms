@@ -2,11 +2,11 @@
 
 Terms of the `pt` locale (`pt-BR`, `você`). A translation may depart from the table when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Taken from `system/locale/pt.po`.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
-| English | Portuguese | Context |
+| English | Translation | Context |
 | --- | --- | --- |
 | account | conta | |
 | admin panel | painel administrativo | |
@@ -15,12 +15,11 @@ Taken from `system/locale/pt.po`.
 | ban (noun) | banimento | the record, its reason or its term |
 | ban (verb) | banir | |
 | check (verb) | conferir; verificar | look something over; run a system check |
+| clear | limpar | cache, queue, messages |
 | collection | coleção | |
 | consent | consentimento | |
 | counter | contador | |
-| clear | limpar | cache, queue, messages |
 | delete | excluir | never `apagar` or `deletar` |
-| remove | remover | detach, or take off the site |
 | download (verb) | baixar | the section is `Downloads` |
 | e-mail | e-mail | the letter and the address; always with a hyphen |
 | field | campo | |
@@ -28,8 +27,8 @@ Taken from `system/locale/pt.po`.
 | guest | visitante | |
 | guestbook | livro de visitas | |
 | ignore list | lista de ignorados | |
-| keywords | palavras-chave | |
 | karma | carma | |
+| keywords | palavras-chave | |
 | library | biblioteca | |
 | message | mensagem | private messages, the forum, system messages |
 | message | recado | the guestbook and the admin club |
@@ -41,8 +40,9 @@ Taken from `system/locale/pt.po`.
 | post (noun) | publicação | the forum |
 | private messages | mensagens privadas | |
 | reaction | reação | |
-| registration, register | cadastro, cadastrar-se | not `registro`, which is a record |
 | record | registro | |
+| registration, register | cadastro, cadastrar-se | not `registro`, which is a record |
+| remove | remover | detach, or take off the site |
 | role | função | |
 | search | pesquisar | |
 | section | seção | |
@@ -67,7 +67,3 @@ Use these instead of what a file may still say.
 | --- | --- | --- |
 | antiflood | antiflood | `antispam`: spam is another thing |
 | time (how long something took) | tempo | `horário`, which is a time of day |
-
-## Proposed terms
-
-No additional terms are proposed.

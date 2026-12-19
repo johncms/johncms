@@ -4,9 +4,9 @@ Terms of the `de` locale. Nouns stand in the singular unless the term is plural,
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
@@ -20,7 +20,6 @@ Already in the translations of the project.
 | comment | Kommentar | |
 | consent | Einwilligung | |
 | delete | löschen | for good |
-| remove | entfernen | take out of a list or off the site |
 | download (verb) | herunterladen | |
 | Downloads | Downloads | the section of the site |
 | field | Feld | |
@@ -39,6 +38,7 @@ Already in the translations of the project.
 | post (noun) | Beitrag | the forum, where the source also says `message` |
 | reaction | Reaktion | |
 | registration | Registrierung | |
+| remove | entfernen | take out of a list or off the site |
 | role | Rolle | |
 | search | suchen | |
 | section | Bereich | the forum, downloads, library, collections |
@@ -48,6 +48,7 @@ Already in the translations of the project.
 | smilies | Smileys | |
 | staff | Team | |
 | theme | Design | the look of the site |
+| time | Dauer | how long something took, not a time of day |
 | topic | Thema | the forum |
 | upload | hochladen | |
 | user | Benutzer | |
@@ -68,11 +69,3 @@ Use these instead of what a file may still say.
 | clear (a history, a list) | leeren | `löschen` |
 | a button or a heading of an action | infinitive: `Filter entfernen` | the `du` imperative: `Entferne den Filter` |
 | `Registered on the site` (what a visitor is doing now) | Registriert sich auf der Website | `Auf der Website registriert` |
-
-## Proposed terms
-
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| time | Dauer | how long something took, not a time of day |

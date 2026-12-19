@@ -4,27 +4,29 @@ Terms of the `uk` locale. Nouns stand in the singular unless the term is plural,
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
 | admin panel | панель адміністратора | |
 | article | стаття | the library |
 | ban (noun) | бан | the record, its reason or its term |
+| ban (verb) | забанити | |
 | clear | очистити | empty a list, a cache or a form |
 | collection | колекція | |
 | comment | коментар | |
 | consent | згода | |
 | delete | видалити | for good |
-| remove | видалити | take out of a list or off the site |
 | download (verb) | завантажити | |
 | Downloads | Завантаження | the section of the site |
+| field | поле | |
 | file | файл | |
 | folder | папка | |
 | guest | гість | |
 | guestbook | гостьова книга | |
+| ignore list | список ігнорованих | |
 | karma | карма | |
 | keywords | ключові слова | |
 | library | бібліотека | |
@@ -33,13 +35,19 @@ Already in the translations of the project.
 | permission | дозвіл | |
 | poll | опитування | the forum |
 | post (noun) | повідомлення | the forum, where the source also says `message` |
+| reaction | реакція | |
 | registration | реєстрація | |
+| remove | видалити | take out of a list or off the site |
+| role | роль | |
 | search | пошук | |
 | section | розділ | |
 | settings | налаштування | |
 | sign in | увійти | |
 | sign out | вийти | |
 | smilies | смайли | |
+| staff | команда | |
+| theme | тема | the look of the site |
+| time | тривалість | how long something took, not a time of day |
 | topic | тема | the forum |
 | upload | завантажити | |
 | user | користувач | |
@@ -57,18 +65,3 @@ Use these instead of what a file may still say.
 | password | пароль | `гасло`, which is a slogan |
 | sign in | увійти | `авторизуватись` |
 | wrong | неправильний | `невірний` |
-
-## Proposed terms
-
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| ban (verb) | забанити | |
-| field | поле | |
-| ignore list | список ігнорованих | |
-| reaction | реакція | |
-| role | роль | |
-| staff | команда | |
-| theme | тема | the look of the site |
-| time | тривалість | how long something took, not a time of day |

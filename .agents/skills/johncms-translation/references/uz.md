@@ -6,32 +6,48 @@ Write `oʻ` and `gʻ` with the turned comma `ʻ` (U+02BB) and the glottal stop w
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
+| account | hisob | |
+| admin panel | boshqaruv paneli | |
 | article | maqola | the library |
+| ban (noun) | taqiq | the record, its reason or its term |
 | ban (verb) | toʻsib qoʻyish | |
 | clear | tozalash | empty a list, a cache or a form |
+| collection | toʻplam | |
+| consent | rozilik | |
 | delete | oʻchirish | for good |
 | download (verb) | yuklab olish | |
 | Downloads | Yuklamalar | the section of the site |
+| field | maydon | |
 | file | fayl | |
+| folder | jild | |
 | guest | mehmon | |
+| ignore list | eʼtiborsizlar roʻyxati | |
 | keywords | kalit soʻzlar | |
 | library | kutubxona | |
 | message | xabar | private messages, the guestbook; a letter of the mail is `xat` |
 | nickname | taxallus | |
 | password | parol | |
+| permission | ruxsat | |
 | poll | soʻrovnoma | the forum |
+| post (noun) | xabar | the forum, where the source also says `message` |
+| reaction | reaksiya | |
 | registration | roʻyxatdan oʻtish | |
+| remove | olib tashlash | take out of a list or off the site |
+| role | rol | |
 | search | izlash | |
 | section | boʻlim | |
 | sign in | kirish | |
 | sign out | chiqish | |
 | smilies | kulgichlar | |
+| staff | jamoa | |
+| theme | dizayn | the look of the site; `mavzu` is a topic |
+| time | davomiylik | how long something took, not a time of day |
 | topic | mavzu | the forum |
 | upload | yuklash | |
 | user | foydalanuvchi | |
@@ -49,26 +65,3 @@ Use these instead of what a file may still say.
 | nickname | taxallus | `tahallus`, which is misspelt |
 | settings | sozlamalar | `sozlovlar` |
 | username | foydalanuvchi nomi | `Login`, `Ismingiz` (your first name) |
-
-## Proposed terms
-
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| account | hisob | |
-| admin panel | boshqaruv paneli | |
-| ban (noun) | taqiq | the record, its reason or its term |
-| collection | toʻplam | |
-| consent | rozilik | |
-| remove | olib tashlash | take out of a list or off the site |
-| field | maydon | |
-| folder | jild | |
-| ignore list | eʼtiborsizlar roʻyxati | |
-| permission | ruxsat | |
-| post (noun) | xabar | the forum, where the source also says `message` |
-| reaction | reaksiya | |
-| role | rol | |
-| staff | jamoa | |
-| theme | dizayn | the look of the site; `mavzu` is a topic |
-| time | davomiylik | how long something took, not a time of day |

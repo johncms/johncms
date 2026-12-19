@@ -4,14 +4,16 @@ Terms of the `ky` locale, in Cyrillic script. Nouns stand in the singular unless
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
+| account | аккаунт | |
 | admin panel | админ панели | |
 | article | макала | the library |
+| ban (noun) | тыюу | the record, its reason or its term |
 | ban (verb) | тыюу салуу | |
 | clear | тазалоо | empty a list, a cache or a form |
 | collection | жыйнак | |
@@ -19,21 +21,32 @@ Already in the translations of the project.
 | consent | макулдук | |
 | delete | өчүрүү | for good |
 | Downloads | Жүктөөлөр | the section of the site |
+| field | талаа | |
 | file | файл | |
+| folder | папка | |
 | guest | конок | |
 | guestbook | конок китеби | |
+| ignore list | четке кагылгандар тизмеси | |
 | karma | карма | |
 | keywords | ачкыч сөздөр | |
 | library | китепкана | |
 | message | билдирүү | private messages, the guestbook |
 | nickname | ник | |
+| permission | уруксат | |
 | poll | сурамжылоо | the forum |
+| post (noun) | билдирүү | the forum, where the source also says `message` |
+| reaction | реакция | |
 | registration | катталуу | |
+| remove | алып салуу | take out of a list or off the site |
+| role | роль | |
 | search | издөө | |
 | settings | орнотуулар | |
 | sign in | кирүү | |
 | sign out | чыгуу | |
 | smilies | смайлдар | |
+| staff | команда | |
+| theme | жасалга | the look of the site |
+| time | узактык | how long something took, not a time of day |
 | topic | тема | the forum |
 | upload | жүктөө | |
 | user | колдонуучу | |
@@ -50,23 +63,3 @@ Use these instead of what a file may still say.
 | password | сырсөз | `сыр сөзүңүз`, which is "your password" |
 | section | бөлүм | `бөлүк`, which is a part of a whole |
 | username | колдонуучу аты | `Сиздин ысымыңыз`, which is "your name" |
-
-## Proposed terms
-
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| account | аккаунт | |
-| ban (noun) | тыюу | the record, its reason or its term |
-| remove | алып салуу | take out of a list or off the site |
-| field | талаа | |
-| folder | папка | |
-| ignore list | четке кагылгандар тизмеси | |
-| permission | уруксат | |
-| post (noun) | билдирүү | the forum, where the source also says `message` |
-| reaction | реакция | |
-| role | роль | |
-| staff | команда | |
-| theme | жасалга | the look of the site |
-| time | узактык | how long something took, not a time of day |

@@ -4,35 +4,9 @@ Terms of the `tk` locale, in Latin script. Nouns stand in the singular unless th
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
-
-Already in the translations of the project.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| cancel | ýatyr | |
-| Downloads | Ýüklemeler | the section of the site |
-| edit | üýtget | |
-| guestbook | myhmanlar kitaby | |
-| home | baş sahypa | |
-| message | habar | private messages, the guestbook |
-| notifications | bildirişler | |
-| save | sakla | |
-
-## Corrections
-
-Use these instead of what a file may still say.
-
-| English | Translation | Not |
-| --- | --- | --- |
-| apply | ulan | `Arza bermek`, which is to file an application |
-| delete | poz | `Pozmak` on a button |
-| extension | giňeltme | `düzüm`, which is a composition |
-| version | wersiýa | `görnüş`, which is a type or a view |
-
 ## Proposed terms
 
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
@@ -41,29 +15,37 @@ The project does not use these yet, or uses them rarely. They have not been revi
 | article | makala | the library |
 | ban (noun) | gadaganlyk | the record, its reason or its term |
 | ban (verb) | gadagan etmek | |
+| cancel | ýatyr | |
 | clear | arassalamak | empty a list, a cache or a form |
 | collection | ýygyndy | |
 | comment | teswir | |
 | consent | razylyk | |
 | delete | pozmak | for good |
-| remove | aýyrmak | take out of a list or off the site |
 | download (verb) | ýükläp almak | |
+| Downloads | Ýüklemeler | the section of the site |
+| edit | üýtget | |
 | field | meýdan | |
 | file | faýl | |
 | folder | bukja | |
 | guest | myhman | |
+| guestbook | myhmanlar kitaby | |
+| home | baş sahypa | |
 | ignore list | äsgerilmeýänleriň sanawy | |
 | karma | karma | |
 | keywords | açar sözler | |
 | library | kitaphana | |
+| message | habar | private messages, the guestbook |
 | nickname | lakam | |
+| notifications | bildirişler | |
 | password | parol | |
 | permission | rugsat | |
 | poll | ses beriş | the forum |
 | post (noun) | habar | the forum, where the source also says `message` |
 | reaction | reaksiýa | |
 | registration | hasaba alyş | |
+| remove | aýyrmak | take out of a list or off the site |
 | role | rol | |
+| save | sakla | |
 | search | gözlemek | |
 | section | bölüm | |
 | settings | sazlamalar | |
@@ -78,3 +60,14 @@ The project does not use these yet, or uses them rarely. They have not been revi
 | user | ulanyjy | |
 | username | ulanyjy ady | |
 | vote (verb) | ses bermek | |
+
+## Corrections
+
+Use these instead of what a file may still say.
+
+| English | Translation | Not |
+| --- | --- | --- |
+| apply | ulan | `Arza bermek`, which is to file an application |
+| delete | poz | `Pozmak` on a button |
+| extension | giňeltme | `düzüm`, which is a composition |
+| version | wersiýa | `görnüş`, which is a type or a view |

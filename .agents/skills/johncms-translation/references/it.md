@@ -4,23 +4,22 @@ Terms of the `it` locale. Nouns stand in the singular unless the term is plural,
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them. Where the context names another word the files use, unify them once the user picks one.
 
 | English | Translation | Context |
-| --- | --- | --- |
 | --- | --- | --- |
 | account | account | |
 | admin panel | pannello di amministrazione | |
 | article | articolo | the library |
 | ban (noun) | blocco | the record, its reason or its term |
 | ban (verb) | bloccare | |
+| clear | svuotare | empty a list, a cache or a form; the files say `Cancella` |
 | collection | raccolta | |
 | comment | commento | |
 | consent | consenso | |
 | delete | eliminare | for good |
-| remove | rimuovere | take out of a list or off the site |
 | download (verb) | scaricare | |
 | Downloads | Download | the section of the site |
 | field | campo | |
@@ -34,9 +33,12 @@ Already in the translations of the project.
 | library | biblioteca | |
 | message | messaggio | private messages, the guestbook |
 | nickname | nickname | |
+| permission | autorizzazione | the files say `permessi` |
 | poll | sondaggio | the forum |
+| post (noun) | messaggio | the forum, where the source also says `message`; the files say `post` |
 | reaction | reazione | |
 | registration | registrazione | |
+| remove | rimuovere | take out of a list or off the site |
 | role | ruolo | |
 | search | cercare | |
 | section | sezione | |
@@ -52,13 +54,3 @@ Already in the translations of the project.
 | user | utente | |
 | username | nome utente | |
 | vote (verb) | votare | |
-
-## Proposed terms
-
-The translations use another word for these: unify them once the user picks one. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| clear | svuotare | empty a list, a cache or a form; the files say `Cancella` |
-| permission | autorizzazione | the files say `permessi` |
-| post (noun) | messaggio | the forum, where the source also says `message`; the files say `post` |

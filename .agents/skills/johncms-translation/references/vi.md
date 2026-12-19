@@ -4,19 +4,24 @@ Terms of the `vi` locale. Nouns stand in the singular unless the term is plural,
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
 | account | tài khoản | |
 | admin panel | bảng quản trị | |
 | article | bài viết | the library |
+| ban (noun) | lệnh cấm | the record, its reason or its term |
 | ban (verb) | cấm | |
+| collection | bộ sưu tập | |
 | comment | bình luận | |
+| consent | sự đồng ý | |
 | delete | xóa | for good |
+| download (verb) | tải xuống | |
 | Downloads | Tải xuống | the section of the site |
+| field | trường | |
 | file | tập tin | |
 | folder | thư mục | |
 | guest | khách | |
@@ -26,11 +31,19 @@ Already in the translations of the project.
 | message | tin nhắn | private messages, the guestbook |
 | permission | quyền | |
 | poll | thăm dò ý kiến | the forum |
+| post (noun) | bài đăng | the forum, where the source also says `message` |
+| reaction | cảm xúc | |
 | registration | đăng ký | |
+| remove | gỡ bỏ | take out of a list or off the site |
+| role | vai trò | |
 | search | tìm kiếm | |
 | settings | cài đặt | |
 | sign in | đăng nhập | |
+| sign out | đăng xuất | |
 | smilies | biểu tượng mặt cười | |
+| staff | ban quản trị | |
+| theme | giao diện | the look of the site |
+| time | thời lượng | how long something took, not a time of day |
 | topic | chủ đề | the forum |
 | upload | tải lên | |
 | user | thành viên | |
@@ -52,23 +65,3 @@ Use these instead of what a file may still say.
 | clear | xóa sạch | `xóa`, which is to delete |
 | nickname | biệt danh | `Tên Bạn` |
 | `Registered on the site` (what a visitor is doing now) | Đang đăng ký trên trang web | `Đã đăng ký trên trang web` |
-
-## Proposed terms
-
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| ban (noun) | lệnh cấm | the record, its reason or its term |
-| collection | bộ sưu tập | |
-| consent | sự đồng ý | |
-| remove | gỡ bỏ | take out of a list or off the site |
-| download (verb) | tải xuống | |
-| field | trường | |
-| post (noun) | bài đăng | the forum, where the source also says `message` |
-| reaction | cảm xúc | |
-| role | vai trò | |
-| sign out | đăng xuất | |
-| staff | ban quản trị | |
-| theme | giao diện | the look of the site |
-| time | thời lượng | how long something took, not a time of day |

@@ -4,32 +4,49 @@ Terms of the `az` locale. Nouns stand in the singular unless the term is plural,
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
+| account | hesab | |
+| admin panel | idarəetmə paneli | |
 | article | məqalə | the library |
+| ban (noun) | qadağa | the record, its reason or its term |
+| ban (verb) | qadağan etmək | |
 | clear | təmizləmək | empty a list, a cache or a form |
+| collection | kolleksiya | |
 | comment | şərh | |
+| consent | razılıq | |
 | delete | silmək | for good |
 | download (verb) | yükləmək | |
 | Downloads | Yükləmələr | the section of the site |
+| field | sahə | |
 | file | fayl | |
+| folder | qovluq | |
 | guest | qonaq | |
+| ignore list | nəzərə alınmayanlar siyahısı | |
 | keywords | açar sözlər | |
 | message | mesaj | private messages, the guestbook |
 | nickname | nik | |
 | permission | icazə | |
+| post (noun) | mesaj | the forum, where the source also says `message` |
+| reaction | reaksiya | |
 | registration | qeydiyyat | |
+| remove | çıxarmaq | take out of a list or off the site |
+| role | rol | |
 | search | axtarmaq | |
 | section | bölmə | |
 | settings | parametrlər | |
 | sign in | daxil olmaq | |
 | sign out | çıxmaq | |
 | smilies | smayllar | |
+| staff | komanda | |
+| theme | dizayn | the look of the site; `mövzu` is a topic |
+| time | müddət | how long something took, not a time of day |
 | topic | mövzu | the forum |
+| upload | yükləmək | put a file on the site |
 | user | istifadəçi | |
 | username | istifadəçi adı | |
 | vote (verb) | səs vermək | |
@@ -47,27 +64,3 @@ Use these instead of what a file may still say.
 | karma | karma | `ses verme`, which is voting |
 | library | kitabxana | `Kitabxana Hekayeler` |
 | poll | sorğu | `anket`, which is a questionnaire |
-
-## Proposed terms
-
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| account | hesab | |
-| admin panel | idarəetmə paneli | |
-| ban (noun) | qadağa | the record, its reason or its term |
-| ban (verb) | qadağan etmək | |
-| collection | kolleksiya | |
-| consent | razılıq | |
-| remove | çıxarmaq | take out of a list or off the site |
-| field | sahə | |
-| folder | qovluq | |
-| ignore list | nəzərə alınmayanlar siyahısı | |
-| post (noun) | mesaj | the forum, where the source also says `message` |
-| reaction | reaksiya | |
-| role | rol | |
-| staff | komanda | |
-| theme | dizayn | the look of the site; `mövzu` is a topic |
-| time | müddət | how long something took, not a time of day |
-| upload | yükləmək | put a file on the site |

@@ -8,37 +8,48 @@ The six plural forms follow the number: `msgstr[0]` is 0, `[1]` is 1, `[2]` is 2
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
 | account | حساب | |
+| admin panel | لوحة الإدارة | |
 | article | مقالة | the library |
 | ban (noun) | حظر | the record, its reason or its term |
 | ban (verb) | حظر | |
 | clear | مسح | empty a list, a cache or a form |
+| collection | مجموعة | |
 | comment | تعليق | |
+| consent | موافقة | |
 | delete | حذف | for good |
-| remove | إزالة | take out of a list or off the site |
 | download (verb) | تنزيل | |
 | Downloads | التنزيلات | the section of the site |
+| field | حقل | |
 | file | ملف | |
 | folder | مجلد | |
 | guest | زائر | |
 | guestbook | سجل الزوار | |
 | ignore list | قائمة التجاهل | |
 | keywords | الكلمات الرئيسية | |
+| library | المكتبة | |
 | message | رسالة | private messages, the guestbook |
 | nickname | الكنية | |
 | poll | استطلاع | the forum |
+| post (noun) | مشاركة | the forum, where the source also says `message` |
+| reaction | تفاعل | |
 | registration | تسجيل | |
+| remove | إزالة | take out of a list or off the site |
+| role | دور | |
 | search | بحث | |
 | section | قسم | |
 | settings | الإعدادات | |
 | sign in | تسجيل الدخول | |
 | smilies | الابتسامات | |
+| staff | الفريق | |
+| theme | المظهر | the look of the site |
+| time | المدة | how long something took, not a time of day |
 | topic | موضوع | the forum |
 | upload | رفع | |
 | user | مستخدم | |
@@ -57,21 +68,3 @@ Use these instead of what a file may still say.
 | clear | مسح | `تنظيف` |
 | permission | صلاحية | `التراخيص`, which are licences |
 | `Registered on the site` (what a visitor is doing now) | يسجّل في الموقع | `مسجل في الموقع` |
-
-## Proposed terms
-
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| admin panel | لوحة الإدارة | |
-| collection | مجموعة | |
-| consent | موافقة | |
-| field | حقل | |
-| library | المكتبة | |
-| post (noun) | مشاركة | the forum, where the source also says `message` |
-| reaction | تفاعل | |
-| role | دور | |
-| staff | الفريق | |
-| theme | المظهر | the look of the site |
-| time | المدة | how long something took, not a time of day |

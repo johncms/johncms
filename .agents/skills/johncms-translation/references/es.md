@@ -4,9 +4,9 @@ Terms of the `es` locale, Latin American Spanish (`es-419`). Nouns stand in the 
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them. Where the context names another word the files use, unify them once the user picks one.
 
 | English | Translation | Context |
 | --- | --- | --- |
@@ -15,6 +15,7 @@ Already in the translations of the project.
 | article | artículo | the library |
 | ban (noun) | bloqueo | the record, its reason or its term |
 | ban (verb) | bloquear | |
+| clear | limpiar | empty a list, a cache or a form; the files also say `Borrar` |
 | collection | colección | |
 | comment | comentario | |
 | consent | consentimiento | |
@@ -37,6 +38,7 @@ Already in the translations of the project.
 | post (noun) | publicación | the forum, where the source also says `message` |
 | reaction | reacción | |
 | registration | registro | |
+| remove | quitar | take out of a list or off the site; the files also say `Eliminar`, which is delete |
 | role | rol | |
 | search | buscar | |
 | section | sección | |
@@ -45,19 +47,10 @@ Already in the translations of the project.
 | sign out | cerrar sesión | |
 | smilies | emoticonos | |
 | staff | equipo | |
+| theme | tema | the look of the site; clashes with the forum's topic |
+| time | duración | how long something took, not a time of day; the files say `Tiempo` |
 | topic | tema | the forum |
 | upload | subir | |
 | user | usuario | |
 | username | nombre de usuario | |
 | vote (verb) | votar | |
-
-## Proposed terms
-
-The translations use several words for these, or one that clashes with another term: unify them once the user picks one. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| clear | limpiar | empty a list, a cache or a form; the files also say `Borrar` |
-| remove | quitar | take out of a list or off the site; the files also say `Eliminar`, which is delete |
-| theme | tema | the look of the site; clashes with the forum's topic |
-| time | duración | how long something took, not a time of day; the files say `Tiempo` |

@@ -4,29 +4,52 @@ Terms of the `ro` locale. Nouns stand in the singular unless the term is plural,
 
 A translation may depart from the tables when the context requires it.
 
-## Settled terms
+## Proposed terms
 
-Already in the translations of the project.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
 | account | cont | |
+| admin panel | panou de administrare | |
 | article | articol | the library |
 | ban (noun) | ban | the record, its reason or its term |
 | ban (verb) | a bana | |
+| collection | colecție | |
 | comment | comentariu | |
+| consent | consimțământ | |
 | delete | a șterge | for good |
+| download (verb) | a descărca | |
+| Downloads | Descărcări | the section of the site |
+| field | câmp | |
+| file | fișier | |
+| folder | dosar | |
 | guest | oaspete | |
+| guestbook | carte de oaspeți | |
+| ignore list | lista celor ignorați | |
 | karma | karma | |
 | keywords | cuvinte cheie | |
 | message | mesaj | private messages, the guestbook |
 | permission | permisiune | |
 | poll | sondaj | the forum |
 | post (noun) | mesaj | the forum, where the source also says `message` |
+| reaction | reacție | |
+| registration | înregistrare | |
+| remove | a elimina | take out of a list or off the site |
+| role | rol | |
+| search | căutare | |
+| section | secțiune | |
+| settings | setări | |
 | sign in | autentificare | |
+| sign out | deconectare | |
 | smilies | emoticoane | |
+| staff | echipă | |
+| theme | temă | the look of the site |
+| time | durată | how long something took, not a time of day |
 | topic | subiect | the forum |
+| upload | a încărca | |
 | user | utilizator | |
+| vote (verb) | a vota | |
 
 ## Corrections
 
@@ -40,33 +63,3 @@ Use these instead of what a file may still say.
 | nickname | poreclă | `nume utilizator`, which is the username |
 | username | nume de utilizator | `nume` |
 | letters without diacritics | Șterge, Setări, Secțiuni | `Sterge`, `Setari`, `Sectiuni` |
-
-## Proposed terms
-
-The project does not use these yet, or uses them rarely. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
-
-| English | Translation | Context |
-| --- | --- | --- |
-| admin panel | panou de administrare | |
-| collection | colecție | |
-| consent | consimțământ | |
-| remove | a elimina | take out of a list or off the site |
-| download (verb) | a descărca | |
-| Downloads | Descărcări | the section of the site |
-| field | câmp | |
-| file | fișier | |
-| folder | dosar | |
-| guestbook | carte de oaspeți | |
-| ignore list | lista celor ignorați | |
-| reaction | reacție | |
-| registration | înregistrare | |
-| role | rol | |
-| search | căutare | |
-| section | secțiune | |
-| settings | setări | |
-| sign out | deconectare | |
-| staff | echipă | |
-| theme | temă | the look of the site |
-| time | durată | how long something took, not a time of day |
-| upload | a încărca | |
-| vote (verb) | a vota | |
