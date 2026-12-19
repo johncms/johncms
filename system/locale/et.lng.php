@@ -7,7 +7,6 @@
     array (
       'Guestbook' => 'Külalisteraamat',
       'Downloads' => 'Allalaadimised',
-      'Login' => 'Logi sisse',
       'Forum moderator' => 'Foorumi moderaator',
       'Download moderator' => 'Allalaadimiste moderaator',
       'Library moderator' => 'Kogumiku moderaator',
@@ -20,6 +19,7 @@
       'Message already exists' => 'Sõnum on juba olemas',
       'Edit' => 'Muuda',
       'Registration' => 'Registreerimine',
+      'Login' => 'Logi sisse',
       'Wrong data' => 'Valed andmed',
       'Home' => 'Avaleht',
       'Value is required and can\'t be empty' => 'Väärtus on nõutud ja see ei saa olla tühi',

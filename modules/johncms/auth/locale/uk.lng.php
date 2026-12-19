@@ -60,7 +60,7 @@
       'Your ID' => 'Ваш ID',
       'Your Username' => 'Ваш логін',
       'Your Password' => 'Ваш пароль',
-      'Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it.' => 'Тепер вам потрібно лише підтвердити свою електронну адресу.',
+      'Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it.' => 'Тепер вам потрібно лише підтвердити свою електронну адресу.<br> Будь ласка, перевірте свою пошту та виконайте інструкції з листа.',
       'Please, wait until a moderator approves your registration' => 'Будь ласка, зачекайте підтвердження Вашої реєстрації адміністратором',
       'Enter' => 'Вхід',
       'A new profile on the site: it is free and takes a minute.' => 'Новий профіль на сайті: це безкоштовно й займе хвилину.',

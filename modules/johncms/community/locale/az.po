@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Azerbaijani\n"
 "Language: az_AZ\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/community/src/Application/Controllers/AdministrationController.php:31
 #: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:31

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: system/src/Http/AdminAreaContext.php:32
 #: themes/default/templates/admin/layouts/default.twig:30
@@ -344,7 +344,7 @@ msgstr "移除篩選條件"
 msgid "Reset filters"
 msgstr "重設篩選"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:19
+#: themes/default/templates/admin/components/ui/form-footer.twig:21
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:19
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:28
@@ -365,13 +365,13 @@ msgstr "重設篩選"
 msgid "Cancel"
 msgstr "取消"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:26
-#: themes/default/templates/admin/components/ui/form-footer.twig:46
+#: themes/default/templates/admin/components/ui/form-footer.twig:28
+#: themes/default/templates/admin/components/ui/form-footer.twig:58
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:16
 msgid "Save"
 msgstr "儲存"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:32
+#: themes/default/templates/admin/components/ui/form-footer.twig:34
 msgid "More ways to save"
 msgstr "更多儲存方式"
 
@@ -379,7 +379,7 @@ msgstr "更多儲存方式"
 msgid "Save and add another"
 msgstr "儲存並新增另一筆"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:38
+#: themes/default/templates/admin/components/ui/form-footer.twig:49
 msgid "Save and close"
 msgstr "儲存並關閉"
 
@@ -400,7 +400,7 @@ msgid "Change the default language"
 msgstr "變更預設語言"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:49
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
 msgid "Languages"
 msgstr "語言"
 
@@ -527,7 +527,7 @@ msgstr "目前的 IP"
 msgid "IP history"
 msgstr "IP 歷史記錄"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:40
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
@@ -537,7 +537,7 @@ msgstr "IP 歷史記錄"
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "錯誤：無法寫入檔案 `system.local.php`"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
@@ -1584,10 +1584,10 @@ msgstr "所有已登入者"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:36
-#: modules/johncms/downloads/templates/admin/category-form.twig:24
-#: modules/johncms/downloads/templates/admin/file.twig:28
-#: modules/johncms/downloads/templates/admin/index.twig:36
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:51
+#: modules/johncms/downloads/templates/admin/category-form.twig:25
+#: modules/johncms/downloads/templates/admin/file.twig:47
+#: modules/johncms/downloads/templates/admin/files.twig:27
 msgid "Open on the site"
 msgstr "在網站上開啟"
 
@@ -2060,6 +2060,7 @@ msgstr "來自此位址的所有紀錄"
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
+#: modules/johncms/downloads/templates/admin/files/results.twig:182
 msgid "Found: %s"
 msgstr "找到：%s"
 
@@ -2721,37 +2722,37 @@ msgstr[0] "將刪除 %d 票，並將所有帳號的聲望歸零。"
 msgid "This cannot be undone."
 msgstr "此操作無法復原。"
 
-#: modules/johncms/admin/templates/languages.twig:22
+#: modules/johncms/admin/templates/languages.twig:23
 msgid "Languages of the site"
 msgstr "網站語言"
 
-#: modules/johncms/admin/templates/languages.twig:28
+#: modules/johncms/admin/templates/languages.twig:29
 msgid "Language"
 msgstr "語言"
 
-#: modules/johncms/admin/templates/languages.twig:29
-#: modules/johncms/admin/templates/languages.twig:46
+#: modules/johncms/admin/templates/languages.twig:30
+#: modules/johncms/admin/templates/languages.twig:52
 msgid "Default"
 msgstr "預設"
 
-#: modules/johncms/admin/templates/languages.twig:30
-#: modules/johncms/admin/templates/languages.twig:50
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:56
 msgid "On the site"
 msgstr "網站啟用"
 
-#: modules/johncms/admin/templates/languages.twig:68
+#: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "運作方式"
 
-#: modules/johncms/admin/templates/languages.twig:71
+#: modules/johncms/admin/templates/languages.twig:77
 msgid "The default language is the one a guest sees first. It is always on the site."
 msgstr "預設語言是訪客最先看到的語言，且永遠在網站上啟用。"
 
-#: modules/johncms/admin/templates/languages.twig:72
+#: modules/johncms/admin/templates/languages.twig:78
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
 msgstr "關閉的語言不會出現在語言切換、個人檔案及管理面板的表單中。其檔案會保留，因此可隨時重新啟用。"
 
-#: modules/johncms/admin/templates/languages.twig:73
+#: modules/johncms/admin/templates/languages.twig:79
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
 msgstr "選擇了已關閉語言的會員會以預設語言瀏覽網站。"
 

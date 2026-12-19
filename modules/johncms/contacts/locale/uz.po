@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Uzbek\n"
 "Language: uz_UZ\n"
-"PO-Revision-Date: 2026-12-18 23:35\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:35
 msgid "Record deleted"

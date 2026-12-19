@@ -11,23 +11,21 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: modules/johncms/downloads/src/Application/CommentFeed/DownloadsCommentFeedSource.php:48
 #: modules/johncms/downloads/src/Application/Comments/DownloadsCommentSubject.php:78
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:122
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:139
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:85
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsDashboardController.php:35
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:51
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:119
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileListController.php:69
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:130
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:148
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:86
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:52
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:166
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileListController.php:108
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:69
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:83
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:75
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:131
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:168
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:77
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:132
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:86
+#: modules/johncms/downloads/src/Application/Controllers/Admin/SectionListController.php:31
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:47
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:60
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:62
@@ -58,7 +56,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:114
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:140
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:156
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:261
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:262
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:19
 #: modules/johncms/downloads/src/Application/Menu/DownloadsMenuItemProvider.php:32
 #: modules/johncms/downloads/src/Application/Menu/DownloadsMenuItemProvider.php:47
@@ -66,53 +64,90 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:39
 #: modules/johncms/downloads/templates/public/components/file-row.twig:17
 #: modules/johncms/downloads/templates/public/components/file-row.twig:19
-#: modules/johncms/downloads/templates/public/view.twig:155
+#: modules/johncms/downloads/templates/public/view.twig:156
 msgid "Downloads"
 msgstr "التنزيلات"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:56
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:59
 msgid "The Folder is created"
 msgstr "تم إنشاء مجلد"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:85
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:91
 msgid "The section was saved"
 msgstr "تم حفظ القسم"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:121
-#: modules/johncms/downloads/templates/admin/index.twig:40
-msgid "Create Folder"
-msgstr "إنشاء مجلد"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:129
 #: modules/johncms/downloads/templates/admin/sections.twig:17
 msgid "Add section"
 msgstr "إضافة قسم"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:142
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:131
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:149
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:87
+#: modules/johncms/downloads/src/Application/Controllers/Admin/SectionListController.php:32
+#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:42
+#: modules/johncms/downloads/templates/public/index.twig:65
+msgid "Sections"
+msgstr "الأقسام"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:152
 msgid "Edit Folder"
 msgstr "تعديل المجلد"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:55
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:56
 msgid "The section was deleted"
 msgstr "تم حذف القسم"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:70
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:86
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:90
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:71
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:88
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:92
 msgid "Delete Folder"
 msgstr "حذف مجلد"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:41
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:43
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "خطأ: تعذرت الكتابة في الملف `system.local.php`"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:44
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:46
 msgid "Settings are saved successfully"
 msgstr "تم حفظ الإعدادات بنجاح"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:50
-msgid "Downloads settings"
-msgstr "إعدادات التنزيلات"
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:53
+#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:47
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:47
+#: modules/johncms/downloads/templates/admin/file.twig:159
+msgid "Delete screenshot"
+msgstr "حذف لقطة الشاشة"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:61
+msgid "The screenshot was deleted"
+msgstr "تم حذف لقطة الشاشة"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:84
+msgid "File attached"
+msgstr "تم إرفاق الملف"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:93
+msgid "Rename the additional file"
+msgstr "إعادة تسمية الملف الإضافي"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:112
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:101
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
+msgid "The file is saved"
+msgstr "تم حفظ الملف"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:121
+msgid "Delete the additional file"
+msgstr "حذف الملف الإضافي"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:137
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:128
+msgid "The file was deleted"
+msgstr "تم حذف الملف"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:55
 msgid "Choose the files and what to do with them."
@@ -123,6 +158,11 @@ msgstr "يرجى تحديد الملفات والإجراء المطلوب."
 #, php-format
 msgid "Select at most %d files."
 msgstr "يمكن تحديد %d ملف كحد أقصى."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:69
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:44
+msgid "Choose the section to move the file to."
+msgstr "يرجى اختيار القسم الذي سيُنقل إليه الملف."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:75
 msgid "The chosen files are gone: somebody has deleted them."
@@ -204,325 +244,9 @@ msgstr[3] "تم إرفاق %d لقطات شاشة."
 msgstr[4] "تم إرفاق %d لقطة شاشة."
 msgstr[5] "تم إرفاق %d لقطة شاشة."
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:78
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:133
-#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:43
-msgid "Maintenance"
-msgstr "الصيانة"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:70
-msgid "The file is added."
-msgstr "تم إضافة الملف."
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:48
-#: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
-#: modules/johncms/downloads/templates/public/upload-result.twig:31
-msgid "Screenshot not attached"
-msgstr "لم يتم إرفاق لقطة الشاشة"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
-#: modules/johncms/downloads/templates/admin/file-new.twig:122
-#: modules/johncms/downloads/templates/admin/files.twig:31
-#: modules/johncms/downloads/templates/admin/files/results.twig:42
-#: modules/johncms/downloads/templates/admin/files/results.twig:62
-msgid "Add file"
-msgstr "إضافة ملف"
-
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:129
-#: modules/johncms/downloads/templates/admin/file.twig:197
-#: modules/johncms/downloads/templates/admin/files/results.twig:97
-msgid "Author"
-msgstr "الكاتب"
-
-#: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:43
-#, php-format
-msgid "The file is larger than the server accepts (%s)."
-msgstr "يتجاوز حجم الملف الحد الذي يقبله الخادم (%s)."
-
-#: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:46
-msgid "The file did not arrive whole. Try again."
-msgstr "لم يكتمل رفع الملف. يرجى المحاولة مجددًا."
-
-#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:52
-#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:69
-msgid "Choose the section of the file."
-msgstr "يرجى اختيار قسم الملف."
-
-#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:64
-#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:38
-msgid "Another file of this section already has this address."
-msgstr "يوجد ملف آخر في هذا القسم يستخدم هذا العنوان."
-
-#: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:42
-msgid "The file could not be replaced."
-msgstr "تعذر استبدال الملف."
-
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:53
-#: modules/johncms/downloads/templates/admin/category-form.twig:117
-msgid "Only latin letters, digits, hyphens and underscores"
-msgstr "يُسمح فقط بالأحرف اللاتينية والأرقام والشرطات والشرطات السفلية"
-
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:110
-msgid "This address belongs to a page of the downloads: choose another one."
-msgstr "هذا العنوان مستخدم لإحدى صفحات التنزيلات. يرجى اختيار عنوان آخر."
-
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:114
-msgid "Another section in the same place already has this address."
-msgstr "يستخدم قسم آخر في الموضع نفسه هذا العنوان."
-
-#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:36
-msgid "The files will be published. Those already published are left as they are."
-msgstr "ستُنشر الملفات التي لم تُنشر بعد، وتبقى الملفات المنشورة على حالها."
-
-#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
-msgid "The files will be moved to the section \"%s\" together with their additional files."
-msgstr "ستُنقل الملفات إلى القسم \"%s\" مع ملفاتها الإضافية."
-
-#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:40
-msgid "The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr "ستُحذف الملفات وملفاتها الإضافية ولقطات الشاشة والتعليقات والإشارات المرجعية المرتبطة بها. لا يمكن التراجع عن ذلك."
-
-#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
-msgid "Chosen files: %d"
-msgstr "عدد الملفات المحددة: %d"
-
-#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
-msgid "Close"
-msgstr "إغلاق"
-
-#: modules/johncms/downloads/templates/admin/category-form.twig:63
-msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr "جزء عنوان القسم على الموقع. يُسمح بالأحرف اللاتينية والأرقام والشرطات. يُشتق من اسم القسم ما دام مرتبطًا به."
-
-#: modules/johncms/downloads/templates/admin/category-form.twig:64
-msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working."
-msgstr "جزء عنوان القسم على الموقع. يُسمح بالأحرف اللاتينية والأرقام والشرطات. يؤدي تغييره إلى تحديث عناوين الأقسام الفرعية والملفات وتعطيل الروابط القديمة."
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:23
-msgid "The file is not added: check the fields marked below."
-msgstr "تعذر إضافة الملف. يرجى مراجعة الحقول المحددة أدناه."
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:40
-msgid "Drop the file here"
-msgstr "أفلت الملف هنا"
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:53
-msgid "Left empty, it is the name of the file without its extension."
-msgstr "عند ترك الحقل فارغًا، يُستخدم اسم الملف دون امتداده."
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:66
-msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr "جزء عنوان الملف على الموقع قبل رقمه. يُسمح بالأحرف اللاتينية والأرقام والشرطات. يُشتق من العنوان ما دام مرتبطًا به."
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:69
-#: modules/johncms/downloads/templates/admin/file.twig:120
-#: modules/johncms/downloads/templates/admin/file.twig:235
-#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
-#: modules/johncms/downloads/templates/public/upload.twig:60
-msgid "Link text"
-msgstr "نص الرابط"
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:72
-#: modules/johncms/downloads/templates/admin/file.twig:122
-msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
-msgstr "النص الظاهر على زر التنزيل، مثل \"WinAMP v1.10.233\". عند تركه فارغًا، يظهر «تنزيل»."
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:89
-#: modules/johncms/downloads/templates/admin/file.twig:169
-msgid "Add screenshots"
-msgstr "إضافة لقطات شاشة"
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:94
-#: modules/johncms/downloads/templates/admin/file.twig:174
-msgid "Drop the pictures here"
-msgstr "أفلت الصور هنا"
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:95
-msgid "Optional. They are attached when the file is added."
-msgstr "إضافة الصور اختيارية. تُرفق عند إضافة الملف."
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:116
-msgid "The file is published at once: the upload rules of the section are for the members."
-msgstr "سيُنشر الملف فورًا، فقواعد الرفع الخاصة بالقسم تنطبق على الأعضاء."
-
-#: modules/johncms/downloads/templates/admin/file-new.twig:17
-#: modules/johncms/downloads/templates/admin/file.twig:42
-msgid "Up to %s per file."
-msgstr "حتى %s لكل ملف."
-
-#: modules/johncms/downloads/templates/admin/file.twig:74
-msgid "Saved all the same:"
-msgstr "تم الحفظ رغم ذلك:"
-
-#: modules/johncms/downloads/templates/admin/file.twig:88
-msgid "The file is waiting for moderation: the visitors do not see it yet."
-msgstr "الملف بانتظار المراجعة ولا يظهر للزوار بعد."
-
-#: modules/johncms/downloads/templates/admin/file.twig:117
-msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
-msgstr "جزء عنوان الملف على الموقع قبل رقمه. يُسمح بالأحرف اللاتينية والأرقام والشرطات. يؤدي تغييره إلى تعطيل الروابط القديمة."
-
-#: modules/johncms/downloads/templates/admin/file.twig:139
-msgid "Replace the file"
-msgstr "استبدال الملف"
-
-#: modules/johncms/downloads/templates/admin/file.twig:143
-msgid "Drop the new version here"
-msgstr "أفلت النسخة الجديدة هنا"
-
-#: modules/johncms/downloads/templates/admin/file.twig:144
-msgid "The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk."
-msgstr "تبقى التنزيلات والتقييم والتعليقات ولقطات الشاشة. يُحذف الملف القديم من القرص."
-
-#: modules/johncms/downloads/templates/admin/file.twig:175
-msgid "They are attached when the file is saved."
-msgstr "تُرفق عند حفظ الملف."
-
-#: modules/johncms/downloads/templates/admin/file.twig:201
-#: modules/johncms/downloads/templates/admin/files/results.twig:99
-msgctxt "column"
-msgid "Downloads"
-msgstr "التنزيلات"
-
-#: modules/johncms/downloads/templates/admin/file.twig:237
-msgid "What the link to this file says on the page of the file; its name if left empty."
-msgstr "النص الظاهر لرابط الملف في صفحته. عند ترك الحقل فارغًا، يظهر اسم الملف."
-
-#: modules/johncms/downloads/templates/admin/files.twig:64
-msgid "Selected: %d"
-msgstr "المحدد: %d"
-
-#: modules/johncms/downloads/templates/admin/files.twig:64
-msgid "%d not shown"
-msgstr "عدد العناصر غير المعروضة: %d"
-
-#: modules/johncms/downloads/templates/admin/files.twig:87
-msgid "Clear selection"
-msgstr "مسح التحديد"
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:21
-msgid "%s file is waiting for moderation."
-msgid_plural "%s files are waiting for moderation."
-msgstr[0] "%s ملف بانتظار المراجعة."
-msgstr[1] "%s ملف بانتظار المراجعة."
-msgstr[2] "%s ملف بانتظار المراجعة."
-msgstr[3] "%s ملفات بانتظار المراجعة."
-msgstr[4] "%s ملفًا بانتظار المراجعة."
-msgstr[5] "%s ملف بانتظار المراجعة."
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:28
-msgid "Show them"
-msgstr "عرض الملفات"
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:85
-msgid "Continue"
-msgstr "متابعة"
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:92
-msgid "Select all files on this page"
-msgstr "تحديد كل الملفات في هذه الصفحة"
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:93
-msgid "Select files"
-msgstr "تحديد الملفات"
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:108
-msgid "Select file: %s"
-msgstr "تحديد ملف: %s"
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:129
-msgid "%s download"
-msgid_plural "%s downloads"
-msgstr[0] "%s تنزيل"
-msgstr[1] "%s تنزيل"
-msgstr[2] "%s تنزيل"
-msgstr[3] "%s تنزيلات"
-msgstr[4] "%s تنزيلًا"
-msgstr[5] "%s تنزيل"
-
-#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
-msgid "What the link to this file says on the page of the file."
-msgstr "النص الظاهر لرابط الملف في صفحته."
-
-#: modules/johncms/downloads/templates/admin/sections.twig:29
-msgid "Add a section: the files of the downloads go into it."
-msgstr "أضف قسمًا لوضع ملفات التنزيلات فيه."
-
-#: modules/johncms/downloads/templates/admin/sections.twig:59
-msgid "%s file"
-msgid_plural "%s files"
-msgstr[0] "%s ملف"
-msgstr[1] "%s ملف"
-msgstr[2] "%s ملف"
-msgstr[3] "%s ملفات"
-msgstr[4] "%s ملفًا"
-msgstr[5] "%s ملف"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:50
-#: modules/johncms/downloads/templates/public/upload-result.twig:29
-msgid "Screenshot is attached"
-msgstr "تم إرفاق لقطة الشاشة"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:58
-#: modules/johncms/downloads/templates/admin/file.twig:119
-msgid "Delete screenshot"
-msgstr "حذف لقطة الشاشة"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:72
-msgid "The screenshot was deleted"
-msgstr "تم حذف لقطة الشاشة"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:94
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:61
-msgid "File attached"
-msgstr "تم إرفاق الملف"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:103
-msgid "Rename the additional file"
-msgstr "إعادة تسمية الملف الإضافي"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:122
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:80
-msgid "The file is saved"
-msgstr "تم حفظ الملف"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:131
-msgid "Delete the additional file"
-msgstr "حذف الملف الإضافي"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:147
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:125
-msgid "The file was deleted"
-msgstr "تم حذف الملف"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:175
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:93
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:120
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileListController.php:68
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:70
-#: modules/johncms/downloads/templates/admin/category-form.twig:119
-#: modules/johncms/downloads/templates/admin/index.twig:28
-#: modules/johncms/downloads/templates/admin/index.twig:65
-#: modules/johncms/downloads/templates/admin/maintenance.twig:51
-#: modules/johncms/downloads/templates/public/components/category-card.twig:12
-#: modules/johncms/downloads/templates/public/favorites.twig:18
-#: modules/johncms/downloads/templates/public/index.twig:80
-#: modules/johncms/downloads/templates/public/new-files.twig:25
-#: modules/johncms/downloads/templates/public/top-files.twig:18
-#: modules/johncms/downloads/templates/public/user-files.twig:20
-msgid "Files"
-msgstr "الملفات"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:108
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:113
 msgid "Delete file"
 msgstr "حذف الملف"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:44
-msgid "Choose the section to move the file to."
-msgstr "يرجى اختيار القسم الذي سيُنقل إليه الملف."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
 msgid "This is the current directory"
@@ -538,83 +262,62 @@ msgid "The file is moved to \"%s\"."
 msgstr "تم نقل الملف إلى \"%s\"."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:39
-#: modules/johncms/downloads/templates/admin/file.twig:33
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:54
+#: modules/johncms/downloads/templates/admin/file.twig:52
 msgid "Move File"
 msgstr "نقل الملف"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:37
-#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:107
-#: modules/johncms/downloads/src/Application/UseCases/ScanDownloadsDirectoryUseCase.php:130
-#: modules/johncms/downloads/templates/public/components/file-row.twig:30
-#: modules/johncms/downloads/templates/public/components/file-row.twig:31
-#: modules/johncms/downloads/templates/public/view.twig:117
-#: modules/johncms/downloads/templates/public/view.twig:124
-msgid "Download"
-msgstr "تنزيل"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:61
-#, php-format
-msgid "File attached. Screenshot not attached: %s"
-msgstr "تم إرفاق الملف، لكن تعذر إرفاق لقطة الشاشة: %s"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:82
-msgid "File import"
-msgstr "استيراد ملف"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:65
-#: modules/johncms/downloads/templates/admin/maintenance.twig:103
-#: modules/johncms/downloads/templates/admin/maintenance.twig:107
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:67
+#: modules/johncms/downloads/templates/admin/maintenance.twig:94
+#: modules/johncms/downloads/templates/admin/maintenance.twig:98
 msgid "Remove missing files"
 msgstr "إزالة الملفات المفقودة"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:76
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:130
-#: modules/johncms/downloads/templates/admin/index.twig:32
-msgid "Downloads maintenance"
-msgstr "صيانة التنزيلات"
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:78
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:133
+#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:43
+msgid "Maintenance"
+msgstr "الصيانة"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:96
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:98
 msgid "Database successfully updated"
 msgstr "تم تحديث قاعدة البيانات بنجاح"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:105
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:107
 msgid "Counters updated"
 msgstr "تم تحديث العدادات"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:46
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:169
-msgid "Files awaiting moderation"
-msgstr "الملفات بانتظار المراجعة"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:79
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
 msgstr "تمت الموافقة على الملف \"%s\"."
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:88
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
 msgstr "قبول جميع الملفات"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:100
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:67
 msgid "All files approved"
 msgstr "تمت الموافقة على جميع الملفات"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:140
-msgid "Accept"
-msgstr "قبول"
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:70
+msgid "The file is added."
+msgstr "تم إضافة الملف."
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:148
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:107
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:41
-#: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:19
-#: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:45
-#: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:19
-#: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:19
-#: modules/johncms/downloads/templates/admin/file.twig:38
-#: modules/johncms/downloads/templates/admin/file.twig:150
-msgid "Delete"
-msgstr "حذف"
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:72
+#: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
+#: modules/johncms/downloads/templates/public/upload-result.twig:31
+msgid "Screenshot not attached"
+msgstr "لم يتم إرفاق لقطة الشاشة"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
+#: modules/johncms/downloads/templates/admin/file-new.twig:122
+#: modules/johncms/downloads/templates/admin/files.twig:31
+#: modules/johncms/downloads/templates/admin/files/results.twig:42
+#: modules/johncms/downloads/templates/admin/files/results.twig:62
+msgid "Add file"
+msgstr "إضافة ملف"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:43
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:45
@@ -638,7 +341,7 @@ msgstr "المفضلة"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:63
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:53
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:55
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:58
 msgid "The directory does not exist"
 msgstr "المجلد غير موجود"
 
@@ -656,6 +359,7 @@ msgid "Upload File"
 msgstr "رفع ملف"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:151
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:57
 msgid "Choose the file to upload."
 msgstr "يرجى اختيار الملف المطلوب رفعه."
 
@@ -668,36 +372,36 @@ msgstr "يتجاوز حجم الملف الحد البالغ %d كيلوبايت
 msgid "Files of this type cannot be uploaded here."
 msgstr "لا يمكن رفع ملفات من هذا النوع هنا."
 
-#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:182
+#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:189
+#: modules/johncms/downloads/src/Application/UseCases/CreateDownloadFileUseCase.php:37
 msgid "The file could not be saved. Try again."
 msgstr "تعذر حفظ الملف. يرجى المحاولة مجددًا."
 
-#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:269
+#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:237
 msgid "Upload file"
 msgstr "رفع ملف"
 
-#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:273
+#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:241
 msgid "Back"
 msgstr "رجوع"
 
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:70
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:72
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:257
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:259
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:258
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:260
 msgid "File not found"
 msgstr "لم يتم العثور على الملف"
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:69
-#: modules/johncms/downloads/templates/admin/index.twig:48
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
 msgstr "ملفات جديدة"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:35
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:42
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:71
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:120
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:19
 #: modules/johncms/downloads/templates/public/search.twig:29
 msgid "Search"
@@ -745,15 +449,23 @@ msgstr "ملفات المستخدم"
 msgid "The file is awaiting moderation"
 msgstr "الملف بانتظار المراجعة"
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:296
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:209
+#: modules/johncms/downloads/src/Application/UseCases/ScanDownloadsDirectoryUseCase.php:130
+#: modules/johncms/downloads/templates/public/components/file-row.twig:30
+#: modules/johncms/downloads/templates/public/components/file-row.twig:31
+#: modules/johncms/downloads/templates/public/view.twig:117
+msgid "Download"
+msgstr "تنزيل"
+
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:297
 msgid "Vote accepted"
 msgstr "تم قبول صوتك"
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:310
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is added to the favorites"
 msgstr "تم إضافة الملف إلى المفضلة"
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:310
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is removed from the favorites"
 msgstr "تمت إزالة الملف من المفضلة"
 
@@ -761,8 +473,8 @@ msgstr "تمت إزالة الملف من المفضلة"
 msgid "files added today"
 msgstr "الملفات المضافة اليوم"
 
-#: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:34
-#: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:33
+#: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:35
+#: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:34
 msgid "Downloads on moderation"
 msgstr "التنزيلات بانتظار المراجعة"
 
@@ -783,33 +495,53 @@ msgid "Top level"
 msgstr "المستوى الرئيسي"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:94
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:35
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
+#: modules/johncms/downloads/templates/admin/files/results.twig:46
 msgid "Edit"
 msgstr "تعديل"
 
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:96
 msgid "Add subsection"
 msgstr "إضافة قسم فرعي"
 
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:98
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:99
 msgid "Up"
 msgstr "لأعلى"
 
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:101
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:102
 msgid "Down"
 msgstr "لأسفل"
-
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
-msgid "Files of the section"
-msgstr "ملفات القسم"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:105
 msgid "Scan section"
 msgstr "فحص القسم"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
-msgid "Import a file here"
-msgstr "استيراد ملف إلى هنا"
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:56
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:62
+#: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:19
+#: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:45
+#: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:19
+#: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:19
+#: modules/johncms/downloads/templates/admin/file.twig:57
+#: modules/johncms/downloads/templates/admin/file.twig:220
+#: modules/johncms/downloads/templates/admin/files.twig:84
+#: modules/johncms/downloads/templates/admin/files/results.twig:74
+msgid "Delete"
+msgstr "حذف"
+
+#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:41
+#: modules/johncms/downloads/templates/admin/category-form.twig:134
+#: modules/johncms/downloads/templates/admin/maintenance.twig:42
+#: modules/johncms/downloads/templates/admin/sections.twig:37
+#: modules/johncms/downloads/templates/public/components/category-card.twig:12
+#: modules/johncms/downloads/templates/public/favorites.twig:18
+#: modules/johncms/downloads/templates/public/index.twig:80
+#: modules/johncms/downloads/templates/public/new-files.twig:25
+#: modules/johncms/downloads/templates/public/top-files.twig:18
+#: modules/johncms/downloads/templates/public/user-files.twig:20
+msgid "Files"
+msgstr "الملفات"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:51
 msgid "Open the downloads"
@@ -831,34 +563,50 @@ msgstr "تحديد من يمكنه الرفع إلى مجلد والتنسيقا
 msgid "Read the comments of the files while they are switched off"
 msgstr "قراءة تعليقات الملفات عندما تكون معطّلة"
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:96
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:119
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:129
+#: modules/johncms/downloads/templates/admin/file.twig:197
+#: modules/johncms/downloads/templates/admin/files/results.twig:97
+msgid "Author"
+msgstr "الكاتب"
+
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:206
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:228
 msgid "Any"
 msgstr "الكل"
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:107
-#: modules/johncms/downloads/templates/admin/file.twig:103
-#: modules/johncms/downloads/templates/admin/files/results.twig:25
-#: modules/johncms/downloads/templates/admin/index.twig:64
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:216
+#: modules/johncms/downloads/templates/admin/file-new.twig:105
+#: modules/johncms/downloads/templates/admin/file-new.twig:108
+#: modules/johncms/downloads/templates/admin/file.twig:196
+#: modules/johncms/downloads/templates/admin/files/results.twig:96
+#: modules/johncms/downloads/templates/admin/sections.twig:36
 msgid "Section"
 msgstr "القسم"
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:120
-#: modules/johncms/downloads/templates/admin/file.twig:104
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:229
+#: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Published"
 msgstr "منشور"
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:121
-#: modules/johncms/downloads/templates/admin/file.twig:104
-#: modules/johncms/downloads/templates/admin/files/results.twig:37
-#: modules/johncms/downloads/templates/admin/index.twig:49
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:230
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:49
+#: modules/johncms/downloads/templates/admin/file.twig:199
+#: modules/johncms/downloads/templates/admin/files/results.twig:122
 msgid "Waiting for moderation"
 msgstr "بانتظار المراجعة"
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:130
-#: modules/johncms/downloads/templates/admin/file.twig:104
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
+#: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
 msgstr "الحالة"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:74
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
+#: modules/johncms/downloads/templates/admin/file.twig:91
+#: modules/johncms/downloads/templates/admin/files.twig:70
+#: modules/johncms/downloads/templates/admin/files/results.twig:72
+msgid "Accept"
+msgstr "قبول"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
@@ -879,27 +627,22 @@ msgid "Duration"
 msgstr "المدة"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
-#: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Artist"
 msgstr "الفنان"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
-#: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Title"
 msgstr "عنوان"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
-#: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Album"
 msgstr "الألبوم"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
-#: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Genre"
 msgstr "النوع"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
-#: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Year"
 msgstr "سنة"
 
@@ -916,56 +659,68 @@ msgstr "معدل الإطارات"
 msgid "Resolution"
 msgstr "الدقة"
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:35
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:68
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:80
-msgid "File not attached"
-msgstr "لم يتم إرفاق الملف"
+#: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:43
+#, php-format
+msgid "The file is larger than the server accepts (%s)."
+msgstr "يتجاوز حجم الملف الحد الذي يقبله الخادم (%s)."
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:38
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:47
-msgid "Invalid Link"
-msgstr "الرابط غير صالح"
+#: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:46
+msgid "The file did not arrive whole. Try again."
+msgstr "لم يكتمل رفع الملف. يرجى المحاولة مجددًا."
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:49
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:60
-#: modules/johncms/downloads/src/Application/UseCases/ManageAdditionalFileUseCase.php:36
-#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:31
-msgid "The required fields are not filled"
-msgstr "يرجى ملء الحقول المطلوبة"
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:52
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:69
+msgid "Choose the section of the file."
+msgstr "يرجى اختيار قسم الملف."
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:52
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:64
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:117
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:59
+#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:40
+#: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:31
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:149
 msgid "You can write only the following extensions"
 msgstr "يمكنك إدخال الامتدادات التالية فقط"
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:56
-msgid "The weight of the file exceeds"
-msgstr "يتجاوز وزن الملف"
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:64
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:38
+msgid "Another file of this section already has this address."
+msgstr "يوجد ملف آخر في هذا القسم يستخدم هذا العنوان."
+
+#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:28
+#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:49
+msgid "File not attached"
+msgstr "لم يتم إرفاق الملف"
 
 #: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php:35
 msgid "Before removing, delete subdirectories"
 msgstr "يرجى حذف جميع الأقسام الفرعية أولًا"
 
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:67
-msgid "The file name length must not exceed 100 characters"
-msgstr "يجب ألا يتجاوز عدد الأحرف المدخله عن 100 حرف"
+#: modules/johncms/downloads/src/Application/UseCases/ManageAdditionalFileUseCase.php:36
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:33
+msgid "The required fields are not filled"
+msgstr "يرجى ملء الحقول المطلوبة"
 
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:70
-msgid "The file name contains invalid characters"
-msgstr "يحتوي اسم الملف على أحرف غير صالحة"
+#: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:42
+msgid "The file could not be replaced."
+msgstr "تعذر استبدال الملف."
 
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:50
-#: modules/johncms/downloads/templates/admin/category-form.twig:101
-msgid "Only latin characters and numbers"
-msgstr "الأحرف اللاتينية والأرقام فقط"
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:53
+#: modules/johncms/downloads/templates/admin/category-form.twig:117
+msgid "Only latin letters, digits, hyphens and underscores"
+msgstr "يُسمح فقط بالأحرف اللاتينية والأرقام والشرطات والشرطات السفلية"
 
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:62
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:68
 msgid "A folder with this name already exists or cannot be created"
 msgstr "يوجد مجلد بهذا الاسم بالفعل أو يتعذر إنشاؤه"
 
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:119
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:110
+msgid "This address belongs to a page of the downloads: choose another one."
+msgstr "هذا العنوان مستخدم لإحدى صفحات التنزيلات. يرجى اختيار عنوان آخر."
+
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:114
+msgid "Another section in the same place already has this address."
+msgstr "يستخدم قسم آخر في الموضع نفسه هذا العنوان."
+
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:151
 msgid "List the extensions the members may upload"
 msgstr "يرجى تحديد امتدادات الملفات التي يجوز للأعضاء رفعها"
 
@@ -1112,6 +867,7 @@ msgstr[4] "سيُنشر فورًا %d ملفًا ينتظر المراجعة."
 msgstr[5] "سيُنشر فورًا %d ملف ينتظر المراجعة."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:15
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:16
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:16
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:42
@@ -1123,78 +879,115 @@ msgid "Cancel"
 msgstr "إلغاء"
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:18
-#: modules/johncms/downloads/templates/admin/moderation.twig:17
+#: modules/johncms/downloads/templates/admin/files/results.twig:25
 msgid "Accept all"
 msgstr "قبول الكل"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:32
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:36
+msgid "The files will be published. Those already published are left as they are."
+msgstr "ستُنشر الملفات التي لم تُنشر بعد، وتبقى الملفات المنشورة على حالها."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
+msgid "The files will be moved to the section \"%s\" together with their additional files."
+msgstr "ستُنقل الملفات إلى القسم \"%s\" مع ملفاتها الإضافية."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:40
+msgid "The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
+msgstr "ستُحذف الملفات وملفاتها الإضافية ولقطات الشاشة والتعليقات والإشارات المرجعية المرتبطة بها. لا يمكن التراجع عن ذلك."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
+msgid "Chosen files: %d"
+msgstr "عدد الملفات المحددة: %d"
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
+msgid "Close"
+msgstr "إغلاق"
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
+#: modules/johncms/downloads/templates/admin/file-move.twig:37
+#: modules/johncms/downloads/templates/admin/files/results.twig:73
+msgid "Move"
+msgstr "نقل"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:33
 msgid "The section is not saved: check the fields marked below."
 msgstr "تعذر حفظ القسم. يرجى مراجعة الحقول المحددة أدناه."
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:43
+#: modules/johncms/downloads/templates/admin/category-form.twig:44
 msgid "Title to display"
 msgstr "عنوان العرض"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:47
+#: modules/johncms/downloads/templates/admin/category-form.twig:48
 msgid "Left empty, the section is shown under the name of its folder."
 msgstr "عند ترك الحقل فارغًا، يظهر القسم باسم مجلده."
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:51
-#: modules/johncms/downloads/templates/admin/file.twig:72
-#: modules/johncms/downloads/templates/admin/import.twig:37
+#: modules/johncms/downloads/templates/admin/category-form.twig:52
+#: modules/johncms/downloads/templates/admin/file-new.twig:56
+#: modules/johncms/downloads/templates/admin/file.twig:108
+msgid "Address"
+msgstr "العنوان"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "جزء عنوان القسم على الموقع. يُسمح بالأحرف اللاتينية والأرقام والشرطات. يُشتق من اسم القسم ما دام مرتبطًا به."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:64
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working."
+msgstr "جزء عنوان القسم على الموقع. يُسمح بالأحرف اللاتينية والأرقام والشرطات. يؤدي تغييره إلى تحديث عناوين الأقسام الفرعية والملفات وتعطيل الروابط القديمة."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:67
+#: modules/johncms/downloads/templates/admin/file-new.twig:75
+#: modules/johncms/downloads/templates/admin/file.twig:125
 #: modules/johncms/downloads/templates/public/upload.twig:71
 #: modules/johncms/downloads/templates/public/view.twig:71
 msgid "Description"
 msgstr "الوصف"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:62
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
 msgstr "الملفات التي يرفعها الأعضاء"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:67
+#: modules/johncms/downloads/templates/admin/category-form.twig:83
 msgid "Allow users to upload files"
 msgstr "السماح للمستخدمين برفع الملفات"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:70
-#: modules/johncms/downloads/templates/admin/file.twig:166
-#: modules/johncms/downloads/templates/admin/import.twig:29
+#: modules/johncms/downloads/templates/admin/category-form.twig:86
+#: modules/johncms/downloads/templates/admin/file-new.twig:42
+#: modules/johncms/downloads/templates/admin/file.twig:144
+#: modules/johncms/downloads/templates/admin/file.twig:232
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Allowed extensions"
 msgstr "الامتدادات المسموح بها"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:73
+#: modules/johncms/downloads/templates/admin/category-form.twig:89
 msgid "Separated by commas, from these: %s"
 msgstr "اختر من هذه القائمة وافصل العناصر بفواصل: %s"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:85
+#: modules/johncms/downloads/templates/admin/category-form.twig:101
 msgid "Place in the tree"
 msgstr "الموقع في شجرة الأقسام"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:89
+#: modules/johncms/downloads/templates/admin/category-form.twig:105
 msgid "Parent section"
 msgstr "القسم الرئيسي"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:98
+#: modules/johncms/downloads/templates/admin/category-form.twig:114
 msgid "Folder name"
 msgstr "اسم المجلد"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:101
+#: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "The folder and the parent cannot be changed later."
 msgstr "لا يمكن تغيير المجلد أو القسم الرئيسي لاحقًا."
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:111
+#: modules/johncms/downloads/templates/admin/category-form.twig:127
 msgid "About the section"
 msgstr "نبذة عن القسم"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:116
+#: modules/johncms/downloads/templates/admin/category-form.twig:132
 msgid "Folder"
 msgstr "المجلد"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:117
-msgid "Address"
-msgstr "العنوان"
-
-#: modules/johncms/downloads/templates/admin/category-form.twig:118
+#: modules/johncms/downloads/templates/admin/category-form.twig:133
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Subsections"
 msgstr "الأقسام الفرعية"
@@ -1248,242 +1041,332 @@ msgid "The file “%s” is in the section “%s”."
 msgstr "الملف «%s» موجود في قسم «%s»."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:26
+#: modules/johncms/downloads/templates/admin/files.twig:74
+#: modules/johncms/downloads/templates/admin/files/results.twig:79
 msgid "Move to"
 msgstr "النقل إلى"
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:28
+#: modules/johncms/downloads/templates/admin/file-new.twig:110
 msgid "Choose the section"
 msgstr "اختيار القسم"
 
-#: modules/johncms/downloads/templates/admin/file-move.twig:37
-msgid "Move"
-msgstr "نقل"
+#: modules/johncms/downloads/templates/admin/file-new.twig:23
+msgid "The file is not added: check the fields marked below."
+msgstr "تعذر إضافة الملف. يرجى مراجعة الحقول المحددة أدناه."
 
-#: modules/johncms/downloads/templates/admin/file.twig:53
-msgid "The file is missing on the disk: the visitors cannot download it."
-msgstr "الملف غير موجود على القرص، لذا لا يمكن للزوار تنزيله."
-
-#: modules/johncms/downloads/templates/admin/file.twig:64
-msgid "Name for display"
-msgstr "اسم العرض"
-
-#: modules/johncms/downloads/templates/admin/file.twig:68
-#: modules/johncms/downloads/templates/admin/file.twig:173
-#: modules/johncms/downloads/templates/admin/import.twig:59
-#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
-#: modules/johncms/downloads/templates/public/upload.twig:60
-msgid "Link to download file"
-msgstr "رابط لتحميل الملف"
-
-#: modules/johncms/downloads/templates/admin/file.twig:82
-msgid "Edit MP3 Tags"
-msgstr "تحرير العلامات MP3"
-
-#: modules/johncms/downloads/templates/admin/file.twig:102
-msgid "Name on disk"
-msgstr "الاسم على القرص"
-
-#: modules/johncms/downloads/templates/admin/file.twig:110
-#: modules/johncms/downloads/templates/public/view.twig:79
-msgid "Screenshots"
-msgstr "لقطات الشاشة"
-
-#: modules/johncms/downloads/templates/admin/file.twig:128
-msgid "Upload screenshot"
-msgstr "تحميل لقطة الشاشة"
-
-#: modules/johncms/downloads/templates/public/upload.twig:60
-msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
-msgstr "النص الظاهر على زر التنزيل، مثل \"WinAMP v1.10.233\"، حتى 200 حرف. عند تركه فارغًا يظهر «تنزيل»."
-
-#: modules/johncms/downloads/templates/admin/file.twig:132
-#: modules/johncms/downloads/templates/public/upload.twig:83
-msgid "Upload"
-msgstr "رفع"
-
-#: modules/johncms/downloads/templates/admin/file.twig:139
-#: modules/johncms/downloads/templates/public/view.twig:131
-msgid "Additional files"
-msgstr "ملفات إضافية"
-
-#: modules/johncms/downloads/templates/admin/file.twig:148
-#: modules/johncms/downloads/templates/admin/files/results.twig:28
-#: modules/johncms/downloads/templates/admin/files/results.twig:45
-#: modules/johncms/downloads/templates/admin/index.twig:67
-#: modules/johncms/downloads/templates/admin/index.twig:92
-#: modules/johncms/downloads/templates/admin/moderation.twig:37
-#: modules/johncms/downloads/templates/admin/moderation.twig:51
-msgid "Actions"
-msgstr "الإجراءات"
-
-#: modules/johncms/downloads/templates/admin/file.twig:149
-msgid "Rename"
-msgstr "إعادة التسمية"
-
-#: modules/johncms/downloads/templates/admin/file.twig:160
-msgid "Select File"
-msgstr "اختيار ملف"
-
-#: modules/johncms/downloads/templates/admin/file.twig:164
-msgid "Or a link to it"
-msgstr "أو رابط إليه"
-
-#: modules/johncms/downloads/templates/admin/file.twig:169
-#: modules/johncms/downloads/templates/admin/import.twig:54
-#: modules/johncms/downloads/templates/public/upload.twig:59
-msgid "Save as"
-msgstr "حفظ باسم"
-
-#: modules/johncms/downloads/templates/admin/file.twig:178
-msgid "Attach"
-msgstr "إرفاق"
-
-#: modules/johncms/downloads/templates/admin/files.twig:27
-msgid "Search files"
-msgstr "البحث عن ملفات"
-
-#: modules/johncms/downloads/templates/admin/files.twig:28
-msgid "Title, name on disk or ID"
-msgstr "العنوان أو الاسم على القرص أو المعرّف"
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:16
-msgid "No files found"
-msgstr "لم يُعثر على ملفات"
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:17
-msgid "Change the search or reset the filters."
-msgstr "يمكن تغيير عبارة البحث أو إعادة ضبط عوامل التصفية."
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:24
-#: modules/johncms/downloads/templates/admin/moderation.twig:35
+#: modules/johncms/downloads/templates/admin/file-new.twig:36
+#: modules/johncms/downloads/templates/admin/file.twig:134
+#: modules/johncms/downloads/templates/admin/files/results.twig:95
 #: modules/johncms/downloads/templates/public/upload.twig:39
 msgid "File"
 msgstr "الملف"
 
-#: modules/johncms/downloads/templates/admin/files/results.twig:26
+#: modules/johncms/downloads/templates/admin/file-new.twig:40
+msgid "Drop the file here"
+msgstr "أفلت الملف هنا"
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:50
+#: modules/johncms/downloads/templates/admin/file.twig:104
+msgid "Name for display"
+msgstr "اسم العرض"
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:53
+msgid "Left empty, it is the name of the file without its extension."
+msgstr "عند ترك الحقل فارغًا، يُستخدم اسم الملف دون امتداده."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:66
+msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "جزء عنوان الملف على الموقع قبل رقمه. يُسمح بالأحرف اللاتينية والأرقام والشرطات. يُشتق من العنوان ما دام مرتبطًا به."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:69
+#: modules/johncms/downloads/templates/admin/file.twig:120
+#: modules/johncms/downloads/templates/admin/file.twig:235
+#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
+#: modules/johncms/downloads/templates/public/upload.twig:60
+msgid "Link text"
+msgstr "نص الرابط"
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:72
+#: modules/johncms/downloads/templates/admin/file.twig:122
+msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
+msgstr "النص الظاهر على زر التنزيل، مثل \"WinAMP v1.10.233\". عند تركه فارغًا، يظهر «تنزيل»."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:84
+#: modules/johncms/downloads/templates/admin/file.twig:150
+#: modules/johncms/downloads/templates/public/view.twig:79
+msgid "Screenshots"
+msgstr "لقطات الشاشة"
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:89
+#: modules/johncms/downloads/templates/admin/file.twig:169
+msgid "Add screenshots"
+msgstr "إضافة لقطات شاشة"
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:94
+#: modules/johncms/downloads/templates/admin/file.twig:174
+msgid "Drop the pictures here"
+msgstr "أفلت الصور هنا"
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:95
+msgid "Optional. They are attached when the file is added."
+msgstr "إضافة الصور اختيارية. تُرفق عند إضافة الملف."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:116
+msgid "The file is published at once: the upload rules of the section are for the members."
+msgstr "سيُنشر الملف فورًا، فقواعد الرفع الخاصة بالقسم تنطبق على الأعضاء."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:17
+#: modules/johncms/downloads/templates/admin/file.twig:42
+msgid "Up to %s per file."
+msgstr "حتى %s لكل ملف."
+
+#: modules/johncms/downloads/templates/admin/file.twig:74
+msgid "Saved all the same:"
+msgstr "تم الحفظ رغم ذلك:"
+
+#: modules/johncms/downloads/templates/admin/file.twig:79
+msgid "The file is missing on the disk: the visitors cannot download it."
+msgstr "الملف غير موجود على القرص، لذا لا يمكن للزوار تنزيله."
+
+#: modules/johncms/downloads/templates/admin/file.twig:88
+msgid "The file is waiting for moderation: the visitors do not see it yet."
+msgstr "الملف بانتظار المراجعة ولا يظهر للزوار بعد."
+
+#: modules/johncms/downloads/templates/admin/file.twig:117
+msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
+msgstr "جزء عنوان الملف على الموقع قبل رقمه. يُسمح بالأحرف اللاتينية والأرقام والشرطات. يؤدي تغييره إلى تعطيل الروابط القديمة."
+
+#: modules/johncms/downloads/templates/admin/file.twig:139
+msgid "Replace the file"
+msgstr "استبدال الملف"
+
+#: modules/johncms/downloads/templates/admin/file.twig:143
+msgid "Drop the new version here"
+msgstr "أفلت النسخة الجديدة هنا"
+
+#: modules/johncms/downloads/templates/admin/file.twig:144
+msgid "The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk."
+msgstr "تبقى التنزيلات والتقييم والتعليقات ولقطات الشاشة. يُحذف الملف القديم من القرص."
+
+#: modules/johncms/downloads/templates/admin/file.twig:175
+msgid "They are attached when the file is saved."
+msgstr "تُرفق عند حفظ الملف."
+
+#: modules/johncms/downloads/templates/admin/file.twig:195
+msgid "Name on disk"
+msgstr "الاسم على القرص"
+
+#: modules/johncms/downloads/templates/admin/file.twig:198
+#: modules/johncms/downloads/templates/admin/files/results.twig:98
 msgid "Size"
 msgstr "الحجم"
 
-#: modules/johncms/downloads/templates/admin/files/results.twig:27
-#: modules/johncms/downloads/templates/admin/moderation.twig:36
-msgid "Date"
-msgstr "تاريخ"
-
-#: modules/johncms/downloads/templates/admin/import.twig:27
-msgid "Link to file"
-msgstr "رابط الملف"
-
-#: modules/johncms/downloads/templates/admin/import.twig:32
-#: modules/johncms/downloads/templates/public/upload.twig:58
-msgid "File Name"
-msgstr "اسم الملف"
-
-#: modules/johncms/downloads/templates/admin/import.twig:34
-msgid "max. 200 characters"
-msgstr "حد اقصى. 200 حرف"
-
-#: modules/johncms/downloads/templates/admin/import.twig:56
-msgid "max. 100 characters"
-msgstr "الحد الأقصى. 100 حرف"
-
-#: modules/johncms/downloads/templates/admin/import.twig:63
-#: modules/johncms/downloads/templates/public/upload.twig:66
-msgid "Choose screenshot"
-msgstr "اختر لقطة الشاشة"
-
-#: modules/johncms/downloads/templates/admin/index.twig:23
-msgid "Settings"
-msgstr "الإعدادات"
-
-#: modules/johncms/downloads/templates/admin/index.twig:56
-msgid "The downloads have no sections yet"
-msgstr "لا توجد أقسام للتنزيلات بعد"
-
-#: modules/johncms/downloads/templates/admin/index.twig:57
-msgid "Create a folder: the files of the downloads go into it."
-msgstr "أنشئ مجلدًا لوضع ملفات التنزيلات فيه."
-
-#: modules/johncms/downloads/templates/admin/index.twig:66
-msgid "Uploads"
-msgstr "رفع الملفات"
-
-#: modules/johncms/downloads/templates/admin/index.twig:87
-msgid "Members upload"
-msgstr "يمكن للأعضاء رفع الملفات"
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:30
-msgid "Import File"
-msgstr "استيراد ملفّ"
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:46
+#: modules/johncms/downloads/templates/admin/file.twig:200
+#: modules/johncms/downloads/templates/admin/maintenance.twig:37
 msgid "Added"
 msgstr "تمت الإضافة"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:50
+#: modules/johncms/downloads/templates/admin/file.twig:201
+#: modules/johncms/downloads/templates/admin/files/results.twig:99
+msgctxt "column"
+msgid "Downloads"
+msgstr "التنزيلات"
+
+#: modules/johncms/downloads/templates/admin/file.twig:202
+#: modules/johncms/downloads/templates/public/view.twig:178
+msgid "Rating"
+msgstr "التقييم"
+
+#: modules/johncms/downloads/templates/admin/file.twig:203
+#: modules/johncms/downloads/templates/admin/settings.twig:25
+#: modules/johncms/downloads/templates/public/components/file-row.twig:22
+#: modules/johncms/downloads/templates/public/view.twig:169
+msgid "Comments"
+msgstr "التعليقات"
+
+#: modules/johncms/downloads/templates/admin/file.twig:209
+#: modules/johncms/downloads/templates/public/view.twig:132
+msgid "Additional files"
+msgstr "ملفات إضافية"
+
+#: modules/johncms/downloads/templates/admin/file.twig:218
+#: modules/johncms/downloads/templates/admin/files/results.twig:101
+#: modules/johncms/downloads/templates/admin/files/results.twig:173
+#: modules/johncms/downloads/templates/admin/sections.twig:38
+#: modules/johncms/downloads/templates/admin/sections.twig:63
+msgid "Actions"
+msgstr "الإجراءات"
+
+#: modules/johncms/downloads/templates/admin/file.twig:219
+msgid "Rename"
+msgstr "إعادة التسمية"
+
+#: modules/johncms/downloads/templates/admin/file.twig:230
+msgid "Select File"
+msgstr "اختيار ملف"
+
+#: modules/johncms/downloads/templates/admin/file.twig:237
+msgid "What the link to this file says on the page of the file; its name if left empty."
+msgstr "النص الظاهر لرابط الملف في صفحته. عند ترك الحقل فارغًا، يظهر اسم الملف."
+
+#: modules/johncms/downloads/templates/admin/file.twig:241
+msgid "Attach"
+msgstr "إرفاق"
+
+#: modules/johncms/downloads/templates/admin/files.twig:45
+msgid "Search files"
+msgstr "البحث عن ملفات"
+
+#: modules/johncms/downloads/templates/admin/files.twig:46
+msgid "Title, name on disk or ID"
+msgstr "العنوان أو الاسم على القرص أو المعرّف"
+
+#: modules/johncms/downloads/templates/admin/files.twig:64
+msgid "Selected: %d"
+msgstr "المحدد: %d"
+
+#: modules/johncms/downloads/templates/admin/files.twig:64
+msgid "%d not shown"
+msgstr "عدد العناصر غير المعروضة: %d"
+
+#: modules/johncms/downloads/templates/admin/files.twig:87
+msgid "Clear selection"
+msgstr "مسح التحديد"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:21
+msgid "%s file is waiting for moderation."
+msgid_plural "%s files are waiting for moderation."
+msgstr[0] "%s ملف بانتظار المراجعة."
+msgstr[1] "%s ملف بانتظار المراجعة."
+msgstr[2] "%s ملف بانتظار المراجعة."
+msgstr[3] "%s ملفات بانتظار المراجعة."
+msgstr[4] "%s ملفًا بانتظار المراجعة."
+msgstr[5] "%s ملف بانتظار المراجعة."
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:28
+msgid "Show them"
+msgstr "عرض الملفات"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:56
+msgid "No files found"
+msgstr "لم يُعثر على ملفات"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:57
+msgid "Change the search or reset the filters."
+msgstr "يمكن تغيير عبارة البحث أو إعادة ضبط عوامل التصفية."
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:85
+msgid "Continue"
+msgstr "متابعة"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:92
+msgid "Select all files on this page"
+msgstr "تحديد كل الملفات في هذه الصفحة"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:93
+msgid "Select files"
+msgstr "تحديد الملفات"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:100
+msgid "Date"
+msgstr "تاريخ"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:108
+msgid "Select file: %s"
+msgstr "تحديد ملف: %s"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:129
+msgid "%s download"
+msgid_plural "%s downloads"
+msgstr[0] "%s تنزيل"
+msgstr[1] "%s تنزيل"
+msgstr[2] "%s تنزيل"
+msgstr[3] "%s تنزيلات"
+msgstr[4] "%s تنزيلًا"
+msgstr[5] "%s تنزيل"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:41
 msgid "Categories"
 msgstr "الفئات"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:52
+#: modules/johncms/downloads/templates/admin/maintenance.twig:43
 msgid "Additional Files"
 msgstr "ملفات إضافية"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:63
+#: modules/johncms/downloads/templates/admin/maintenance.twig:54
 msgid "Scan the downloads directory"
 msgstr "فحص مجلد التنزيلات"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:66
+#: modules/johncms/downloads/templates/admin/maintenance.twig:57
 msgid "New files and folders found on disk are added to the downloads. Every option goes into the subfolders too."
 msgstr "تُضاف إلى التنزيلات الملفات والمجلدات الجديدة الموجودة على القرص. تشمل جميع الخيارات المجلدات الفرعية."
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:70
+#: modules/johncms/downloads/templates/admin/maintenance.twig:61
 msgid "This folder"
 msgstr "هذا المجلد"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:71
+#: modules/johncms/downloads/templates/admin/maintenance.twig:62
 msgid "This folder, with the screenshots and descriptions lying next to the files"
 msgstr "هذا المجلد مع لقطات الشاشة والأوصاف الموجودة بجوار الملفات"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:73
-#: modules/johncms/downloads/templates/admin/maintenance.twig:76
+#: modules/johncms/downloads/templates/admin/maintenance.twig:64
+#: modules/johncms/downloads/templates/admin/maintenance.twig:67
 msgid "Entire Downloads"
 msgstr "جميع التنزيلات"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:78
+#: modules/johncms/downloads/templates/admin/maintenance.twig:69
 msgid "To scan one section, open it from its menu in the tree of the downloads."
 msgstr "لفحص قسم واحد، افتحه من قائمته في شجرة التنزيلات."
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:88
-#: modules/johncms/downloads/templates/admin/maintenance.twig:95
+#: modules/johncms/downloads/templates/admin/maintenance.twig:79
+#: modules/johncms/downloads/templates/admin/maintenance.twig:86
 msgid "Update counters"
 msgstr "تحديث العدادات"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:91
+#: modules/johncms/downloads/templates/admin/maintenance.twig:82
 msgid "The numbers of files shown beside the sections are counted again."
 msgstr "يُعاد حساب عدد الملفات المعروض بجوار كل قسم."
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:106
+#: modules/johncms/downloads/templates/admin/maintenance.twig:97
 msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
 msgstr "تُزال سجلات الملفات والمجلدات المحذوفة من القرص من جميع أقسام التنزيلات."
 
-#: modules/johncms/downloads/templates/admin/moderation.twig:29
-msgid "There are no files awaiting moderation"
-msgstr "لا توجد ملفات بانتظار المراجعة"
+#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
+msgid "What the link to this file says on the page of the file."
+msgstr "النص الظاهر لرابط الملف في صفحته."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:21
 msgid "Save"
 msgstr "حفظ"
 
-#: modules/johncms/downloads/templates/admin/settings.twig:24
-#: modules/johncms/downloads/templates/public/components/file-row.twig:22
-#: modules/johncms/downloads/templates/public/view.twig:168
-msgid "Comments"
-msgstr "التعليقات"
+#: modules/johncms/downloads/templates/admin/sections.twig:28
+msgid "The downloads have no sections yet"
+msgstr "لا توجد أقسام للتنزيلات بعد"
 
-#: modules/johncms/downloads/templates/admin/settings.twig:30
+#: modules/johncms/downloads/templates/admin/sections.twig:29
+msgid "Add a section: the files of the downloads go into it."
+msgstr "أضف قسمًا لوضع ملفات التنزيلات فيه."
+
+#: modules/johncms/downloads/templates/admin/sections.twig:50
+msgid "Members upload"
+msgstr "يمكن للأعضاء رفع الملفات"
+
+#: modules/johncms/downloads/templates/admin/sections.twig:59
+msgid "%s file"
+msgid_plural "%s files"
+msgstr[0] "%s ملف"
+msgstr[1] "%s ملف"
+msgstr[2] "%s ملف"
+msgstr[3] "%s ملفات"
+msgstr[4] "%s ملفًا"
+msgstr[5] "%s ملف"
+
+#: modules/johncms/downloads/templates/admin/settings.twig:31
 msgid "Comments in the downloads"
 msgstr "التعليقات في التنزيلات"
 
-#: modules/johncms/downloads/templates/admin/settings.twig:31
+#: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
 msgstr "عند تعطيل التعليقات، لا تظهر تعليقات الملفات إلا لمن يمنحهم دورهم صلاحية الاطلاع عليها رغم التعطيل."
 
@@ -1552,7 +1435,7 @@ msgid "Add a file from its page to find it here."
 msgstr "أضف ملفًا إلى المفضلة من صفحته ليظهر هنا."
 
 #: modules/johncms/downloads/templates/public/index.twig:32
-#: modules/johncms/downloads/templates/public/view.twig:215
+#: modules/johncms/downloads/templates/public/view.twig:216
 msgid "Manage in the panel"
 msgstr "الإدارة من لوحة الإدارة"
 
@@ -1579,10 +1462,6 @@ msgstr[2] "%d قسم"
 msgstr[3] "%d أقسام"
 msgstr[4] "%d قسمًا"
 msgstr[5] "%d قسم"
-
-#: modules/johncms/downloads/templates/public/index.twig:65
-msgid "Sections"
-msgstr "الأقسام"
 
 #: modules/johncms/downloads/templates/public/index.twig:85
 msgid "Sorting"
@@ -1687,6 +1566,10 @@ msgstr "سيظهر في التنزيلات بعد موافقة أحد المشر
 msgid "It is already in the section “%s”."
 msgstr "الملف موجود بالفعل في قسم «%s»."
 
+#: modules/johncms/downloads/templates/public/upload-result.twig:29
+msgid "Screenshot is attached"
+msgstr "تم إرفاق لقطة الشاشة"
+
 #: modules/johncms/downloads/templates/public/upload-result.twig:42
 msgid "Upload more"
 msgstr "رفع المزيد"
@@ -1716,24 +1599,40 @@ msgid "Names"
 msgstr "الأسماء"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
+msgid "File Name"
+msgstr "اسم الملف"
+
+#: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "The title on the site; the name of the file if left empty. Up to 200 characters."
 msgstr "العنوان الظاهر على الموقع، حتى 200 حرف. عند تركه فارغًا يُستخدم اسم الملف."
+
+#: modules/johncms/downloads/templates/public/upload.twig:59
+msgid "Save as"
+msgstr "حفظ باسم"
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
 msgstr "اسم الملف على القرص دون الامتداد، حتى 100 حرف. عند تركه فارغًا يُستخدم الاسم الأصلي."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
-msgid "The text of the download link. Up to 200 characters."
-msgstr "نص رابط التنزيل، حتى 200 حرف."
+msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
+msgstr "النص الظاهر على زر التنزيل، مثل \"WinAMP v1.10.233\"، حتى 200 حرف. عند تركه فارغًا يظهر «تنزيل»."
 
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
 msgstr "لقطة الشاشة والوصف"
 
+#: modules/johncms/downloads/templates/public/upload.twig:66
+msgid "Choose screenshot"
+msgstr "اختر لقطة الشاشة"
+
 #: modules/johncms/downloads/templates/public/upload.twig:68
 msgid "Optional. More screenshots can be added on the page of the file."
 msgstr "اختياري. يمكن إضافة المزيد من لقطات الشاشة من صفحة الملف."
+
+#: modules/johncms/downloads/templates/public/upload.twig:83
+msgid "Upload"
+msgstr "رفع"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "No files yet"
@@ -1764,7 +1663,7 @@ msgstr "لقطة الشاشة:"
 msgid "File properties"
 msgstr "خصائص الملف"
 
-#: modules/johncms/downloads/templates/public/view.twig:140
+#: modules/johncms/downloads/templates/public/view.twig:141
 msgid "One more file"
 msgid_plural "%d more files"
 msgstr[0] "%d ملف إضافي"
@@ -1774,37 +1673,33 @@ msgstr[3] "%d ملفات إضافية"
 msgstr[4] "%d ملفًا إضافيًا"
 msgstr[5] "%d ملف إضافي"
 
-#: modules/johncms/downloads/templates/public/view.twig:161
+#: modules/johncms/downloads/templates/public/view.twig:162
 msgid "Uploaded by"
 msgstr "رفعه"
 
-#: modules/johncms/downloads/templates/public/view.twig:177
-msgid "Rating"
-msgstr "التقييم"
-
-#: modules/johncms/downloads/templates/public/view.twig:181
-#: modules/johncms/downloads/templates/public/view.twig:190
+#: modules/johncms/downloads/templates/public/view.twig:182
+#: modules/johncms/downloads/templates/public/view.twig:191
 msgid "Like"
 msgstr "أعجبني"
 
-#: modules/johncms/downloads/templates/public/view.twig:184
-#: modules/johncms/downloads/templates/public/view.twig:191
+#: modules/johncms/downloads/templates/public/view.twig:185
+#: modules/johncms/downloads/templates/public/view.twig:192
 msgid "Dislike"
 msgstr "لم يعجبني"
 
-#: modules/johncms/downloads/templates/public/view.twig:197
+#: modules/johncms/downloads/templates/public/view.twig:198
 msgid "%d%% approve"
 msgstr "%d%% مؤيدون"
 
-#: modules/johncms/downloads/templates/public/view.twig:199
+#: modules/johncms/downloads/templates/public/view.twig:200
 msgid "No votes yet"
 msgstr "لا توجد أصوات بعد"
 
-#: modules/johncms/downloads/templates/public/view.twig:208
+#: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Remove from Favorites"
 msgstr "إزالة من المفضلة"
 
-#: modules/johncms/downloads/templates/public/view.twig:208
+#: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
 msgstr "إضافة إلى المفضلة"
 

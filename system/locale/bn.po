@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Bengali\n"
 "Language: bn_BD\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -193,15 +193,6 @@ msgstr "লাইব্রেরি"
 msgctxt "place"
 msgid "Login"
 msgstr "সাইন ইন করছেন"
-
-#: config/places.global.php:23
-#: system/src/Http/Controller/ExternalAuthController.php:215
-#: system/src/Http/Controller/ExternalAuthController.php:220
-#: system/src/Http/Controller/ExternalAuthController.php:340
-#: system/src/Http/Controller/ExternalAuthController.php:353
-#: themes/default/templates/pages/errors/403.twig:17
-msgid "Login"
-msgstr "সাইন ইন"
 
 #: config/places.global.php:24
 msgid "Personal correspondence"
@@ -737,8 +728,7 @@ msgstr "পুরোনো পাসওয়ার্ড হ্যাশযু�
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr ""
-"বর্তমান পদ্ধতিতে পাসওয়ার্ড হ্যাশ করা শুরুর আগে এসব অ্যাকাউন্ট তৈরি হয়েছিল এবং তাদের মালিকেরা এরপর আর সাইন ইন করেননি।\n"
+msgstr "বর্তমান পদ্ধতিতে পাসওয়ার্ড হ্যাশ করা শুরুর আগে এসব অ্যাকাউন্ট তৈরি হয়েছিল এবং তাদের মালিকেরা এরপর আর সাইন ইন করেননি।\n"
 "মালিক পরের বার সাইন ইন করলেই অ্যাকাউন্টের হ্যাশ স্বয়ংক্রিয়ভাবে নতুন পদ্ধতিতে বদলে যাবে। কাউকে কিছু রিসেট করতে হবে না।\n"
 "পুরোনো পদ্ধতিটি ব্যবহারে থাকা অবস্থায় যেন এর সমর্থন সরিয়ে ফেলা না হয়, সে জন্য সংখ্যাটি দেখানো হচ্ছে।"
 
@@ -1115,6 +1105,14 @@ msgstr "আপনার অ্যাকাউন্ট অনুমোদনে�
 msgid "Registration is closed on this site"
 msgstr "এই সাইটে নিবন্ধন বন্ধ আছে"
 
+#: system/src/Http/Controller/ExternalAuthController.php:215
+#: system/src/Http/Controller/ExternalAuthController.php:220
+#: system/src/Http/Controller/ExternalAuthController.php:340
+#: system/src/Http/Controller/ExternalAuthController.php:353
+#: themes/default/templates/pages/errors/403.twig:17
+msgid "Login"
+msgstr "সাইন ইন"
+
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
 msgstr "আপনি এখনো আপনার ইমেইল ঠিকানা যাচাই করেননি। ইমেইলটি খুলে তার নির্দেশনা অনুসরণ করুন।"
@@ -1179,6 +1177,7 @@ msgid "Reload the page and submit the form again."
 msgstr "পৃষ্ঠাটি আবার লোড করে ফর্মটি পুনরায় জমা দিন।"
 
 #: system/src/Http/ExceptionResponseFactory.php:130
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:65
 msgid "You are not allowed to open this page."
 msgstr "এই পৃষ্ঠাটি খোলার অনুমতি আপনার নেই।"
 
@@ -1526,23 +1525,23 @@ msgstr "এডিটর লোড করা যায়নি। নিচে H
 msgid "Text"
 msgstr "লেখা"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:3
+#: themes/default/templates/admin/components/ui/slug-field.twig:9
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
 msgstr "কোড তৈরি করা যায়নি। আবার চেষ্টা করুন, অথবা নামের সঙ্গে সংযোগ বন্ধ করে নিজে কোড লিখুন।"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Disconnect from name"
 msgstr "নামের সঙ্গে সংযোগ বিচ্ছিন্ন করুন"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Link to name"
 msgstr "নামের সঙ্গে সংযুক্ত করুন"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:15
+#: themes/default/templates/admin/components/ui/slug-field.twig:21
 msgid "Generate code from name"
 msgstr "নাম থেকে কোড তৈরি করুন"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:20
+#: themes/default/templates/admin/components/ui/slug-field.twig:26
 msgid "Updating the code..."
 msgstr "কোড হালনাগাদ হচ্ছে…"
 

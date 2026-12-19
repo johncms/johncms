@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: system/src/Http/AdminAreaContext.php:32
 #: themes/default/templates/admin/layouts/default.twig:30
@@ -311,6 +311,34 @@ msgstr "Вернуться на сайт"
 msgid "Close"
 msgstr "Закрыть"
 
+#: themes/default/templates/admin/components/ui/file-drop.twig:21
+msgid "Remove: %s"
+msgstr "Убрать: %s"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:22
+msgid "%s is larger than %s: the server does not take it."
+msgstr "%s больше %s: сервер его не примет."
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:31
+msgid "Drop the files here"
+msgstr "Перетащите файлы сюда"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose files"
+msgstr "Выбрать файлы"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose a file"
+msgstr "Выбрать файл"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Add more"
+msgstr "Добавить ещё"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Replace"
+msgstr "Заменить"
+
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
 msgstr "Убрать фильтр"
@@ -319,7 +347,7 @@ msgstr "Убрать фильтр"
 msgid "Reset filters"
 msgstr "Сбросить фильтры"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:19
+#: themes/default/templates/admin/components/ui/form-footer.twig:21
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:19
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:28
@@ -340,17 +368,21 @@ msgstr "Сбросить фильтры"
 msgid "Cancel"
 msgstr "Отмена"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:26
-#: themes/default/templates/admin/components/ui/form-footer.twig:46
+#: themes/default/templates/admin/components/ui/form-footer.twig:28
+#: themes/default/templates/admin/components/ui/form-footer.twig:58
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:16
 msgid "Save"
 msgstr "Сохранить"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:32
+#: themes/default/templates/admin/components/ui/form-footer.twig:34
 msgid "More ways to save"
 msgstr "Другие варианты сохранения"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:38
+#: themes/default/templates/admin/components/ui/form-footer.twig:41
+msgid "Save and add another"
+msgstr "Сохранить и добавить ещё"
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:49
 msgid "Save and close"
 msgstr "Сохранить и закрыть"
 
@@ -371,7 +403,7 @@ msgid "Change the default language"
 msgstr "Сменить язык по умолчанию"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:49
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
 msgid "Languages"
 msgstr "Языки"
 
@@ -501,7 +533,7 @@ msgstr "Реальный IP"
 msgid "IP history"
 msgstr "История IP"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:40
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
@@ -511,7 +543,7 @@ msgstr "История IP"
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "ОШИБКА: Невозможно записать system.local.php"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
@@ -1573,10 +1605,10 @@ msgstr "Все авторизованные"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:36
-#: modules/johncms/downloads/templates/admin/category-form.twig:24
-#: modules/johncms/downloads/templates/admin/file.twig:28
-#: modules/johncms/downloads/templates/admin/index.twig:36
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:51
+#: modules/johncms/downloads/templates/admin/category-form.twig:25
+#: modules/johncms/downloads/templates/admin/file.twig:47
+#: modules/johncms/downloads/templates/admin/files.twig:27
 msgid "Open on the site"
 msgstr "Открыть на сайте"
 
@@ -2055,6 +2087,7 @@ msgstr "Всё с этого адреса"
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
+#: modules/johncms/downloads/templates/admin/files/results.twig:182
 msgid "Found: %s"
 msgstr "Найдено: %s"
 
@@ -2719,37 +2752,37 @@ msgstr[3] "Будет удалено %d голосов, а карма каждо
 msgid "This cannot be undone."
 msgstr "Это нельзя отменить."
 
-#: modules/johncms/admin/templates/languages.twig:22
+#: modules/johncms/admin/templates/languages.twig:23
 msgid "Languages of the site"
 msgstr "Языки сайта"
 
-#: modules/johncms/admin/templates/languages.twig:28
+#: modules/johncms/admin/templates/languages.twig:29
 msgid "Language"
 msgstr "Язык"
 
-#: modules/johncms/admin/templates/languages.twig:29
-#: modules/johncms/admin/templates/languages.twig:46
+#: modules/johncms/admin/templates/languages.twig:30
+#: modules/johncms/admin/templates/languages.twig:52
 msgid "Default"
 msgstr "По умолчанию"
 
-#: modules/johncms/admin/templates/languages.twig:30
-#: modules/johncms/admin/templates/languages.twig:50
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:56
 msgid "On the site"
 msgstr "На сайте"
 
-#: modules/johncms/admin/templates/languages.twig:68
+#: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "Как это работает"
 
-#: modules/johncms/admin/templates/languages.twig:71
+#: modules/johncms/admin/templates/languages.twig:77
 msgid "The default language is the one a guest sees first. It is always on the site."
 msgstr "Язык по умолчанию гость видит первым. Он всегда включён на сайте."
 
-#: modules/johncms/admin/templates/languages.twig:72
+#: modules/johncms/admin/templates/languages.twig:78
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
 msgstr "Выключенный язык не предлагается в переключателе, в профиле и в формах панели. Его файлы остаются на месте, поэтому язык можно включить снова в любой момент."
 
-#: modules/johncms/admin/templates/languages.twig:73
+#: modules/johncms/admin/templates/languages.twig:79
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
 msgstr "Пользователь, выбравший выключенный язык, видит сайт на языке по умолчанию."
 
@@ -4039,34 +4072,3 @@ msgstr[3] "%d сообщений"
 msgid "Confirm all"
 msgstr "Подтвердить всех"
 
-#: themes/default/templates/admin/components/ui/file-drop.twig:16
-msgid "Remove: %s"
-msgstr "Убрать: %s"
-
-#: themes/default/templates/admin/components/ui/file-drop.twig:24
-msgid "Drop the files here"
-msgstr "Перетащите файлы сюда"
-
-#: themes/default/templates/admin/components/ui/file-drop.twig:25
-msgid "Choose files"
-msgstr "Выбрать файлы"
-
-#: themes/default/templates/admin/components/ui/file-drop.twig:33
-msgid "Add more"
-msgstr "Добавить ещё"
-
-#: themes/default/templates/admin/components/ui/file-drop.twig:33
-msgid "Replace"
-msgstr "Заменить"
-
-#: themes/default/templates/admin/components/ui/file-drop.twig:21
-msgid "%s is larger than %s: the server does not take it."
-msgstr "%s больше %s: сервер его не примет."
-
-#: themes/default/templates/admin/components/ui/file-drop.twig:31
-msgid "Choose a file"
-msgstr "Выбрать файл"
-
-#: themes/default/templates/admin/components/ui/form-footer.twig:41
-msgid "Save and add another"
-msgstr "Сохранить и добавить ещё"

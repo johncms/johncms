@@ -11,10 +11,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Azerbaijani\n"
 "Language: az_AZ\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: public/install/index.php:95
-#: public/install/steps/step_1.php:21
+#: public/install/steps/step_1.php:24
 msgid "Preparing for installation"
 msgstr "Hazırlıq quraşdırılması"
 
@@ -37,7 +37,7 @@ msgstr "Parametrlər"
 msgid "Completion"
 msgstr "Tamamlama"
 
-#: public/install/steps/step_1.php:21
+#: public/install/steps/step_1.php:24
 msgid "Welcome to JohnCMS installation wizard"
 msgstr "Xoş gəlmisiniz JohnCMS setup wizard"
 
@@ -86,19 +86,19 @@ msgstr "Səhv: system.local.php yazılmır"
 msgid "Complete the installation"
 msgstr "Quraşdırılması başa"
 
-#: public/install/templates/step-1.twig:11
+#: public/install/templates/step-1.twig:12
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
 msgstr "Quraşdırma prosesi zamanı əsas yoxlamaq hosting keçiriləcəkdir tələblərinə uyğunluğu eksperiment CMS."
 
-#: public/install/templates/step-1.twig:12
+#: public/install/templates/step-1.twig:13
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
 msgstr "Əgər baş səhv quraşdırma mərhələsində, və siz heç bilirsiniz necə, onları həll etmək üçün müraciət edə bilər köməyi azn <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">bizim forumda.</a>"
 
-#: public/install/templates/step-1.twig:16
+#: public/install/templates/step-1.twig:17
 msgid "Choose language"
 msgstr "Dil seçin"
 
-#: public/install/templates/step-1.twig:29
+#: public/install/templates/step-1.twig:35
 #: public/install/templates/step-2.twig:46
 #: public/install/templates/step-2.twig:49
 #: public/install/templates/step-3.twig:59

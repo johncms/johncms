@@ -7,7 +7,6 @@
     array (
       'Guestbook' => 'სტუმრის წიგნაკი',
       'Downloads' => 'ჩამოტვირთვები',
-      'Login' => 'შესვლა',
       'Forum moderator' => 'ფორუმის მოდერატორი',
       'Download moderator' => 'ჩამოტვირთვების მოდერატორი',
       'Library moderator' => 'ბიბლიოთეკის მოდერატორი',
@@ -21,6 +20,7 @@
       'Message already exists' => 'მესიჯი უკვე არსებობს',
       'Edit' => 'შეცვლა',
       'Registration' => 'რეგისტრაცია',
+      'Login' => 'შესვლა',
       'Wrong data' => 'არასწორი მონაცემები',
       'You are looking for something that doesn\'t exist or may have moved' => 'რასაც თქვენ ეძებთ არ არსებობს, ან შეცვლილი აქვს მდებარეობა',
       'Home' => 'საწყისი',

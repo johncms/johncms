@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Kyrgyz\n"
 "Language: ky_KG\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -728,7 +728,9 @@ msgstr "Сырсөзүнүн хэши эскирген аккаунттар"
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr "Бул аккаунттар сырсөздөрдү хэштөөнүн учурдагы ыкмасына чейин түзүлгөн жана алардын ээлери ошондон бери кире элек.\nЭэси кийинки жолу киргенде сырсөздүн хэши автоматтык түрдө жаңыртылат. Эч нерсени баштапкы абалга келтирүүнүн кереги жок.\nЭски ыкма колдонулуп турганда аны колдоо алынып салынбашы үчүн аккаунттардын саны көрсөтүлөт."
+msgstr "Бул аккаунттар сырсөздөрдү хэштөөнүн учурдагы ыкмасына чейин түзүлгөн жана алардын ээлери ошондон бери кире элек.\n"
+"Ээси кийинки жолу киргенде сырсөздүн хэши автоматтык түрдө жаңыртылат. Эч нерсени баштапкы абалга келтирүүнүн кереги жок.\n"
+"Эски ыкма колдонулуп турганда аны колдоо алынып салынбашы үчүн аккаунттардын саны көрсөтүлөт."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
@@ -1175,6 +1177,7 @@ msgid "Reload the page and submit the form again."
 msgstr "Баракты кайра жүктөп, форманы кайра жөнөтүңүз."
 
 #: system/src/Http/ExceptionResponseFactory.php:130
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:65
 msgid "You are not allowed to open this page."
 msgstr "Бул баракты ачууга уруксатыңыз жок."
 
@@ -1522,23 +1525,23 @@ msgstr "Редакторду жүктөө мүмкүн болгон жок. Тө
 msgid "Text"
 msgstr "Текст"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:3
+#: themes/default/templates/admin/components/ui/slug-field.twig:9
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
 msgstr "Код түзүлгөн жок. Кайра аракет кылыңыз же кодду кол менен киргизүү үчүн аталыш менен байланышын өчүрүңүз."
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Disconnect from name"
 msgstr "Аталыштан ажыратуу"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Link to name"
 msgstr "Аталышка байланыштыруу"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:15
+#: themes/default/templates/admin/components/ui/slug-field.twig:21
 msgid "Generate code from name"
 msgstr "Аталыштан код түзүү"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:20
+#: themes/default/templates/admin/components/ui/slug-field.twig:26
 msgid "Updating the code..."
 msgstr "Код жаңыртылып жатат..."
 

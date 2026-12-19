@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Arabic\n"
 "Language: ar_SA\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -740,7 +740,9 @@ msgstr "حسابات تستخدم تجزئة قديمة لكلمات المرو�
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr "أُنشئت هذه الحسابات قبل اعتماد طريقة تجزئة كلمات المرور الحالية، ولم يسجّل أصحابها الدخول منذ ذلك الحين.\nتُحدّث التجزئة تلقائيًا عند تسجيل الدخول في المرة المقبلة، دون الحاجة إلى إعادة ضبط كلمة المرور.\nيظهر هذا العدد حتى يستمر دعم الطريقة القديمة ما دامت قيد الاستخدام."
+msgstr "أُنشئت هذه الحسابات قبل اعتماد طريقة تجزئة كلمات المرور الحالية، ولم يسجّل أصحابها الدخول منذ ذلك الحين.\n"
+"تُحدّث التجزئة تلقائيًا عند تسجيل الدخول في المرة المقبلة، دون الحاجة إلى إعادة ضبط كلمة المرور.\n"
+"يظهر هذا العدد حتى يستمر دعم الطريقة القديمة ما دامت قيد الاستخدام."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
@@ -1199,6 +1201,7 @@ msgid "Reload the page and submit the form again."
 msgstr "يرجى إعادة تحميل الصفحة وإرسال النموذج مجددًا."
 
 #: system/src/Http/ExceptionResponseFactory.php:130
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:65
 msgid "You are not allowed to open this page."
 msgstr "لا توجد صلاحية لفتح هذه الصفحة."
 
@@ -1554,23 +1557,23 @@ msgstr "تعذر تحميل المحرر. يمكن تعديل HTML أدناه."
 msgid "Text"
 msgstr "نص"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:3
+#: themes/default/templates/admin/components/ui/slug-field.twig:9
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
 msgstr "تعذر إنشاء الرمز. يرجى المحاولة مجددًا أو إلغاء ربطه بالاسم لإدخاله يدويًا."
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Disconnect from name"
 msgstr "إلغاء الربط بالاسم"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Link to name"
 msgstr "الربط بالاسم"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:15
+#: themes/default/templates/admin/components/ui/slug-field.twig:21
 msgid "Generate code from name"
 msgstr "إنشاء رمز من الاسم"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:20
+#: themes/default/templates/admin/components/ui/slug-field.twig:26
 msgid "Updating the code..."
 msgstr "جارٍ تحديث الرمز..."
 

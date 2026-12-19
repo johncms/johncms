@@ -11,10 +11,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:23\n"
 
 #: public/install/index.php:95
-#: public/install/steps/step_1.php:21
+#: public/install/steps/step_1.php:24
 msgid "Preparing for installation"
 msgstr "Préparation de l’installation"
 
@@ -37,7 +37,7 @@ msgstr "Configuration"
 msgid "Completion"
 msgstr "Fin de l’installation"
 
-#: public/install/steps/step_1.php:21
+#: public/install/steps/step_1.php:24
 msgid "Welcome to JohnCMS installation wizard"
 msgstr "Bienvenue dans l’assistant d’installation de JohnCMS"
 
@@ -86,19 +86,19 @@ msgstr "ERREUR : impossible d’écrire dans system.local.php"
 msgid "Complete the installation"
 msgstr "Terminer l’installation"
 
-#: public/install/templates/step-1.twig:11
+#: public/install/templates/step-1.twig:12
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
 msgstr "Pendant l’installation, l’assistant vérifiera que votre hébergement répond aux principales exigences du CMS."
 
-#: public/install/templates/step-1.twig:12
+#: public/install/templates/step-1.twig:13
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
 msgstr "Si vous rencontrez des erreurs pendant l’installation et que vous ne savez pas comment les résoudre, demandez de l’aide sur <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">notre forum.</a>"
 
-#: public/install/templates/step-1.twig:16
+#: public/install/templates/step-1.twig:17
 msgid "Choose language"
 msgstr "Choisir la langue"
 
-#: public/install/templates/step-1.twig:29
+#: public/install/templates/step-1.twig:35
 #: public/install/templates/step-2.twig:46
 #: public/install/templates/step-2.twig:49
 #: public/install/templates/step-3.twig:59

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Ukrainian\n"
 "Language: uk_UA\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -1189,6 +1189,7 @@ msgid "Reload the page and submit the form again."
 msgstr "Оновіть сторінку й надішліть форму знову."
 
 #: system/src/Http/ExceptionResponseFactory.php:130
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:65
 msgid "You are not allowed to open this page."
 msgstr "У вас немає доступу до цієї сторінки."
 
@@ -1540,23 +1541,23 @@ msgstr "Не вдалося завантажити редактор. HTML мож
 msgid "Text"
 msgstr "Текст"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:3
+#: themes/default/templates/admin/components/ui/slug-field.twig:9
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
 msgstr "Не вдалося сформувати код. Спробуйте ще раз або вимкніть зв'язок із назвою, щоб ввести його вручну."
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Disconnect from name"
 msgstr "Вимкнути зв'язок із назвою"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Link to name"
 msgstr "Пов'язати з назвою"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:15
+#: themes/default/templates/admin/components/ui/slug-field.twig:21
 msgid "Generate code from name"
 msgstr "Сформувати код із назви"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:20
+#: themes/default/templates/admin/components/ui/slug-field.twig:26
 msgid "Updating the code..."
 msgstr "Оновлення коду…"
 

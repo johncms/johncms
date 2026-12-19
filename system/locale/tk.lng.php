@@ -7,7 +7,6 @@
     array (
       'Guestbook' => 'Myhmanlar kitaby',
       'Downloads' => 'Ýüklemeler',
-      'Login' => 'Içeri girmek',
       'Forum moderator' => 'Forum moderatory',
       'Download moderator' => 'Ýüklemeler moderatory',
       'Library moderator' => 'Kitaphana moderatory',
@@ -25,6 +24,7 @@
       'Message already exists' => 'Habar eýýäm bar',
       'Edit' => 'Üýtget',
       'Registration' => 'Agza bolmak',
+      'Login' => 'Içeri girmek',
       'Wrong data' => 'Nädogry maglumatlar',
       'You are looking for something that doesn\'t exist or may have moved' => 'Bar bolmadyk ýa-da göçürilen bir zady gözleýärsiňiz',
       'Home' => 'Baş sahypa',

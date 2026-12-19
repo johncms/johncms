@@ -11,10 +11,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: public/install/index.php:95
-#: public/install/steps/step_1.php:21
+#: public/install/steps/step_1.php:24
 msgid "Preparing for installation"
 msgstr "Kuruluma hazırlık"
 
@@ -37,7 +37,7 @@ msgstr "Yapılandırma"
 msgid "Completion"
 msgstr "Tamamlama"
 
-#: public/install/steps/step_1.php:21
+#: public/install/steps/step_1.php:24
 msgid "Welcome to JohnCMS installation wizard"
 msgstr "JohnCMS kurulum sihirbazına hoş geldiniz"
 
@@ -86,19 +86,19 @@ msgstr "HATA: system.local.php dosyasına yazılamıyor"
 msgid "Complete the installation"
 msgstr "Kurulumu tamamla"
 
-#: public/install/templates/step-1.twig:11
+#: public/install/templates/step-1.twig:12
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
 msgstr "Kurulum sırasında barındırma ortamının CMS gereksinimlerini karşılayıp karşılamadığı denetlenir."
 
-#: public/install/templates/step-1.twig:12
+#: public/install/templates/step-1.twig:13
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
 msgstr "Kurulum sırasında karşılaştığınız hataları nasıl gidereceğinizi bilmiyorsanız <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">forumumuzdan yardım isteyebilirsiniz.</a>"
 
-#: public/install/templates/step-1.twig:16
+#: public/install/templates/step-1.twig:17
 msgid "Choose language"
 msgstr "Dil seçin"
 
-#: public/install/templates/step-1.twig:29
+#: public/install/templates/step-1.twig:35
 #: public/install/templates/step-2.twig:46
 #: public/install/templates/step-2.twig:49
 #: public/install/templates/step-3.twig:59

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Persian\n"
 "Language: fa_IR\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -188,15 +188,6 @@ msgstr "در حال خواندن پرسش‌های متداول"
 #: system/src/Users/Bans/BanKind.php:36
 msgid "Library"
 msgstr "کتابخانه"
-
-#: config/places.global.php:23
-#: system/src/Http/Controller/ExternalAuthController.php:215
-#: system/src/Http/Controller/ExternalAuthController.php:220
-#: system/src/Http/Controller/ExternalAuthController.php:340
-#: system/src/Http/Controller/ExternalAuthController.php:353
-#: themes/default/templates/pages/errors/403.twig:17
-msgid "Login"
-msgstr "ورود"
 
 #: config/places.global.php:23
 msgctxt "place"
@@ -737,7 +728,9 @@ msgstr "حساب‌های دارای هش گذرواژهٔ قدیمی"
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr "این حساب‌ها پیش از روش فعلی هش گذرواژه ساخته شده‌اند و صاحبانشان از آن زمان وارد نشده‌اند.\nبا ورود بعدی صاحب حساب، تبدیل خودکار انجام می‌شود و نیازی به بازنشانی نیست.\nاین تعداد نشان می‌دهد که آیا روش قدیمی هنوز استفاده می‌شود تا پشتیبانی از آن زودتر از موعد حذف نشود."
+msgstr "این حساب‌ها پیش از روش فعلی هش گذرواژه ساخته شده‌اند و صاحبانشان از آن زمان وارد نشده‌اند.\n"
+"با ورود بعدی صاحب حساب، تبدیل خودکار انجام می‌شود و نیازی به بازنشانی نیست.\n"
+"این تعداد نشان می‌دهد که آیا روش قدیمی هنوز استفاده می‌شود تا پشتیبانی از آن زودتر از موعد حذف نشود."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
@@ -1112,6 +1105,14 @@ msgstr "حساب شما در انتظار تأیید است"
 msgid "Registration is closed on this site"
 msgstr "ثبت‌نام در این سایت بسته است"
 
+#: system/src/Http/Controller/ExternalAuthController.php:215
+#: system/src/Http/Controller/ExternalAuthController.php:220
+#: system/src/Http/Controller/ExternalAuthController.php:340
+#: system/src/Http/Controller/ExternalAuthController.php:353
+#: themes/default/templates/pages/errors/403.twig:17
+msgid "Login"
+msgstr "ورود"
+
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
 msgstr "هنوز نشانی ایمیل خود را تأیید نکرده‌اید. ایمیل خود را بررسی کنید و دستورالعمل‌های پیام را دنبال کنید."
@@ -1176,6 +1177,7 @@ msgid "Reload the page and submit the form again."
 msgstr "صفحه را دوباره بارگیری و فرم را دوباره ارسال کنید."
 
 #: system/src/Http/ExceptionResponseFactory.php:130
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:65
 msgid "You are not allowed to open this page."
 msgstr "اجازهٔ باز کردن این صفحه را ندارید."
 
@@ -1523,23 +1525,23 @@ msgstr "بارگیری ویرایشگر ممکن نشد. می‌توانید HTM
 msgid "Text"
 msgstr "متن"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:3
+#: themes/default/templates/admin/components/ui/slug-field.twig:9
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
 msgstr "ساخت کد ممکن نشد. دوباره تلاش کنید یا پیوند کد با نام را قطع کنید و آن را دستی وارد کنید."
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Disconnect from name"
 msgstr "قطع پیوند با نام"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Link to name"
 msgstr "پیوند به نام"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:15
+#: themes/default/templates/admin/components/ui/slug-field.twig:21
 msgid "Generate code from name"
 msgstr "ساخت کد از نام"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:20
+#: themes/default/templates/admin/components/ui/slug-field.twig:26
 msgid "Updating the code..."
 msgstr "در حال به‌روزرسانی کد…"
 

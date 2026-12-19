@@ -11,10 +11,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt_BR\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: public/install/index.php:95
-#: public/install/steps/step_1.php:21
+#: public/install/steps/step_1.php:24
 msgid "Preparing for installation"
 msgstr "Preparando a instalação"
 
@@ -37,7 +37,7 @@ msgstr "Configuração"
 msgid "Completion"
 msgstr "Conclusão"
 
-#: public/install/steps/step_1.php:21
+#: public/install/steps/step_1.php:24
 msgid "Welcome to JohnCMS installation wizard"
 msgstr "Bem-vindo ao assistente de instalação do JohnCMS"
 
@@ -86,19 +86,19 @@ msgstr "ERRO: Não foi possível gravar system.local.php"
 msgid "Complete the installation"
 msgstr "Concluir a instalação"
 
-#: public/install/templates/step-1.twig:11
+#: public/install/templates/step-1.twig:12
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
 msgstr "Durante a instalação, será feita uma verificação básica da hospedagem para conferir se ela atende aos requisitos do CMS."
 
-#: public/install/templates/step-1.twig:12
+#: public/install/templates/step-1.twig:13
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
 msgstr "Se ocorrerem erros durante a instalação e você não souber como resolvê-los, peça ajuda em <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">nosso fórum.</a>"
 
-#: public/install/templates/step-1.twig:16
+#: public/install/templates/step-1.twig:17
 msgid "Choose language"
 msgstr "Escolha o idioma"
 
-#: public/install/templates/step-1.twig:29
+#: public/install/templates/step-1.twig:35
 #: public/install/templates/step-2.twig:46
 #: public/install/templates/step-2.twig:49
 #: public/install/templates/step-3.twig:59

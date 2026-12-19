@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: config/notifications.global.php:34
 #: config/places.global.php:19
@@ -728,7 +728,9 @@ msgstr "Eski parola özeti kullanan hesaplar"
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr "Bu hesaplar geçerli parola özetleme yöntemi uygulanmadan önce oluşturuldu ve sahipleri o tarihten beri giriş yapmadı.\nHesap sahibi bir sonraki girişinde özet otomatik olarak dönüştürülür. Herhangi bir şeyi sıfırlamasına gerek yoktur.\nBu sayı, eski yöntem hâlâ kullanımdayken desteğinin kaldırılmasını önlemek için gösterilir."
+msgstr "Bu hesaplar geçerli parola özetleme yöntemi uygulanmadan önce oluşturuldu ve sahipleri o tarihten beri giriş yapmadı.\n"
+"Hesap sahibi bir sonraki girişinde özet otomatik olarak dönüştürülür. Herhangi bir şeyi sıfırlamasına gerek yoktur.\n"
+"Bu sayı, eski yöntem hâlâ kullanımdayken desteğinin kaldırılmasını önlemek için gösterilir."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
@@ -1175,6 +1177,7 @@ msgid "Reload the page and submit the form again."
 msgstr "Sayfayı yenileyip formu yeniden gönderin."
 
 #: system/src/Http/ExceptionResponseFactory.php:130
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:65
 msgid "You are not allowed to open this page."
 msgstr "Bu sayfayı açma izniniz yok."
 
@@ -1522,23 +1525,23 @@ msgstr "Düzenleyici yüklenemedi. HTML kodunu aşağıda düzenleyebilirsiniz."
 msgid "Text"
 msgstr "Metin"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:3
+#: themes/default/templates/admin/components/ui/slug-field.twig:9
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
 msgstr "Kod oluşturulamadı. Tekrar deneyin veya kodu elle girmek için adla olan bağlantıyı kaldırın."
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Disconnect from name"
 msgstr "Adla bağlantıyı kaldır"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:8
+#: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Link to name"
 msgstr "Ada bağla"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:15
+#: themes/default/templates/admin/components/ui/slug-field.twig:21
 msgid "Generate code from name"
 msgstr "Addan kod oluştur"
 
-#: themes/default/templates/admin/components/ui/slug-field.twig:20
+#: themes/default/templates/admin/components/ui/slug-field.twig:26
 msgid "Updating the code..."
 msgstr "Kod güncelleniyor..."
 

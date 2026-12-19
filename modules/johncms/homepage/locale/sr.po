@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Serbian (Latin)\n"
 "Language: sr_CS\n"
-"PO-Revision-Date: 2026-12-18 13:41\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/homepage/templates/public/index.twig:47
 msgid "Site sections"

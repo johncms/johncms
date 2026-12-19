@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Persian\n"
 "Language: fa_IR\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-19 17:24\n"
 
 #: system/src/Http/AdminAreaContext.php:32
 #: themes/default/templates/admin/layouts/default.twig:30
@@ -345,7 +345,7 @@ msgstr "برداشتن فیلتر"
 msgid "Reset filters"
 msgstr "بازنشانی فیلترها"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:19
+#: themes/default/templates/admin/components/ui/form-footer.twig:21
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:19
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:28
@@ -366,13 +366,13 @@ msgstr "بازنشانی فیلترها"
 msgid "Cancel"
 msgstr "لغو"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:26
-#: themes/default/templates/admin/components/ui/form-footer.twig:46
+#: themes/default/templates/admin/components/ui/form-footer.twig:28
+#: themes/default/templates/admin/components/ui/form-footer.twig:58
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:16
 msgid "Save"
 msgstr "ذخیره"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:32
+#: themes/default/templates/admin/components/ui/form-footer.twig:34
 msgid "More ways to save"
 msgstr "گزینه‌های بیشتر ذخیره"
 
@@ -380,7 +380,7 @@ msgstr "گزینه‌های بیشتر ذخیره"
 msgid "Save and add another"
 msgstr "ذخیره و افزودن مورد دیگر"
 
-#: themes/default/templates/admin/components/ui/form-footer.twig:38
+#: themes/default/templates/admin/components/ui/form-footer.twig:49
 msgid "Save and close"
 msgstr "ذخیره و بستن"
 
@@ -401,7 +401,7 @@ msgid "Change the default language"
 msgstr "تغییر زبان پیش‌فرض"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:49
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
 msgid "Languages"
 msgstr "زبان‌ها"
 
@@ -529,7 +529,7 @@ msgstr "نشانی IP واقعی"
 msgid "IP history"
 msgstr "سابقهٔ نشانی IP"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:40
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:45
@@ -539,7 +539,7 @@ msgstr "سابقهٔ نشانی IP"
 msgid "ERROR: Can not write file `system.local.php`"
 msgstr "خطا: نوشتن در فایل `system.local.php` ممکن نیست"
 
-#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
+#: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:55
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:44
@@ -1591,10 +1591,10 @@ msgstr "همهٔ کاربران واردشده"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:36
-#: modules/johncms/downloads/templates/admin/category-form.twig:24
-#: modules/johncms/downloads/templates/admin/file.twig:28
-#: modules/johncms/downloads/templates/admin/index.twig:36
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:51
+#: modules/johncms/downloads/templates/admin/category-form.twig:25
+#: modules/johncms/downloads/templates/admin/file.twig:47
+#: modules/johncms/downloads/templates/admin/files.twig:27
 msgid "Open on the site"
 msgstr "باز کردن در سایت"
 
@@ -2069,6 +2069,7 @@ msgstr "همهٔ فعالیت‌ها از این نشانی"
 #: modules/johncms/admin/templates/user/bans.twig:15
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
+#: modules/johncms/downloads/templates/admin/files/results.twig:182
 msgid "Found: %s"
 msgstr "پیدا شد: %s"
 
@@ -2731,37 +2732,37 @@ msgstr[1] "%d رأی حذف و کارمای همهٔ حساب‌ها صفر می
 msgid "This cannot be undone."
 msgstr "این کار بازگشت‌پذیر نیست."
 
-#: modules/johncms/admin/templates/languages.twig:22
+#: modules/johncms/admin/templates/languages.twig:23
 msgid "Languages of the site"
 msgstr "زبان‌های سایت"
 
-#: modules/johncms/admin/templates/languages.twig:28
+#: modules/johncms/admin/templates/languages.twig:29
 msgid "Language"
 msgstr "زبان"
 
-#: modules/johncms/admin/templates/languages.twig:29
-#: modules/johncms/admin/templates/languages.twig:46
+#: modules/johncms/admin/templates/languages.twig:30
+#: modules/johncms/admin/templates/languages.twig:52
 msgid "Default"
 msgstr "پیش‌فرض"
 
-#: modules/johncms/admin/templates/languages.twig:30
-#: modules/johncms/admin/templates/languages.twig:50
+#: modules/johncms/admin/templates/languages.twig:31
+#: modules/johncms/admin/templates/languages.twig:56
 msgid "On the site"
 msgstr "در سایت"
 
-#: modules/johncms/admin/templates/languages.twig:68
+#: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
 msgstr "شیوهٔ کار"
 
-#: modules/johncms/admin/templates/languages.twig:71
+#: modules/johncms/admin/templates/languages.twig:77
 msgid "The default language is the one a guest sees first. It is always on the site."
 msgstr "مهمان ابتدا سایت را به زبان پیش‌فرض می‌بیند. این زبان همیشه در سایت فعال است."
 
-#: modules/johncms/admin/templates/languages.twig:72
+#: modules/johncms/admin/templates/languages.twig:78
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
 msgstr "زبان غیرفعال در انتخابگر، نمایه و فرم‌های پنل ارائه نمی‌شود. فایل‌هایش باقی می‌مانند و هر زمان می‌توانید دوباره آن را فعال کنید."
 
-#: modules/johncms/admin/templates/languages.twig:73
+#: modules/johncms/admin/templates/languages.twig:79
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
 msgstr "عضوی که زبان غیرفعال‌شده‌ای را انتخاب کرده است، سایت را به زبان پیش‌فرض می‌بیند."
 
