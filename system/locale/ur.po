@@ -17,44 +17,44 @@ msgstr ""
 #: config/places.global.php:19
 #: system/src/Users/Bans/BanKind.php:34
 msgid "Forum"
-msgstr ""
+msgstr "فورم"
 
 #: config/notifications.global.php:37
 msgid "New reply on the forum"
-msgstr ""
+msgstr "فورم میں نیا جواب"
 
 #: config/notifications.global.php:46
 #, php-format
 msgid "<a href=\"%s\">User <b>%s</b> responded to your message in the topic %s</a>"
-msgstr ""
+msgstr "<a href=\"%s\">صارف <b>%s</b> نے %s موضوع میں آپ کی پوسٹ کا جواب دیا</a>"
 
 #: config/notifications.global.php:54
 #: system/src/Comments/CommentWordingDTO.php:57
 #: system/src/Users/Bans/BanKind.php:33
 msgid "Comments"
-msgstr ""
+msgstr "تبصرے"
 
 #: config/notifications.global.php:57
 msgid "An answer to your comment"
-msgstr ""
+msgstr "آپ کے تبصرے کا جواب"
 
 #: config/notifications.global.php:62
 #, php-format
 msgid "<b>%s</b> answered your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> نے آپ کے تبصرے کا جواب دیا: %s"
 
 #: config/notifications.global.php:71
 msgid "Mentions"
-msgstr ""
+msgstr "تذکرے"
 
 #: config/notifications.global.php:75
 msgid "You were mentioned"
-msgstr ""
+msgstr "آپ کا تذکرہ کیا گیا"
 
 #: config/notifications.global.php:80
 #, php-format
 msgid "<b>%s</b> mentioned you: %s"
-msgstr ""
+msgstr "<b>%s</b> نے آپ کا تذکرہ کیا: %s"
 
 #: config/notifications.global.php:89
 #: config/places.global.php:13
@@ -63,161 +63,161 @@ msgstr ""
 #: system/src/Users/Bans/BanKind.php:35
 #: modules/johncms/guestbook/src/Application/Services/GuestbookVisitorPlaceFormatter.php:22
 msgid "Guestbook"
-msgstr ""
+msgstr "مہمان کتاب"
 
 #: config/notifications.global.php:92
 msgid "An answer to your message in the guestbook"
-msgstr ""
+msgstr "مہمان کتاب میں آپ کے پیغام کا جواب"
 
 #: config/notifications.global.php:96
 #, php-format
 msgid "<b>%s</b> answered your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> نے مہمان کتاب میں آپ کے پیغام کا جواب دیا"
 
 #: config/notifications.global.php:97
 #, php-format
 msgid "<b>%s</b> answered your message in the admin club"
-msgstr ""
+msgstr "<b>%s</b> نے ایڈمن کلب میں آپ کے پیغام کا جواب دیا"
 
 #: config/notifications.global.php:109
 #: themes/default/templates/components/reactions/bar.twig:20
 msgid "Reactions"
-msgstr ""
+msgstr "ردعمل"
 
 #: config/notifications.global.php:112
 msgid "Reactions to your posts"
-msgstr ""
+msgstr "آپ کی پوسٹس پر ردعمل"
 
 #: config/notifications.global.php:115
 #, php-format
 msgid "<b>%s</b> reacted to your post in the topic %s"
-msgstr ""
+msgstr "<b>%1$s</b> نے %2$s موضوع میں آپ کی پوسٹ پر ردعمل دیا"
 
 #: config/notifications.global.php:116
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your post in the topic %s"
-msgstr ""
+msgstr "<b>%1$s</b> اور <b>%2$s</b> نے %3$s موضوع میں آپ کی پوسٹ پر ردعمل دیا"
 
 #: config/notifications.global.php:117
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> اور %1$d دوسرے شخص نے %3$s موضوع میں آپ کی پوسٹ پر ردعمل دیا"
+msgstr[1] "<b>%2$s</b> اور %1$d دوسرے لوگوں نے %3$s موضوع میں آپ کی پوسٹ پر ردعمل دیا"
 
 #: config/notifications.global.php:129
 msgid "Reactions to your comments"
-msgstr ""
+msgstr "آپ کے تبصروں پر ردعمل"
 
 #: config/notifications.global.php:132
 #, php-format
 msgid "<b>%s</b> reacted to your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> نے آپ کے تبصرے پر ردعمل دیا: %s"
 
 #: config/notifications.global.php:133
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> اور <b>%s</b> نے آپ کے تبصرے پر ردعمل دیا: %s"
 
 #: config/notifications.global.php:134
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> اور %1$d دوسرے شخص نے آپ کے تبصرے پر ردعمل دیا: %3$s"
+msgstr[1] "<b>%2$s</b> اور %1$d دوسرے لوگوں نے آپ کے تبصرے پر ردعمل دیا: %3$s"
 
 #: config/notifications.global.php:146
 msgid "Reactions to your messages in the guestbook"
-msgstr ""
+msgstr "مہمان کتاب میں آپ کے پیغامات پر ردعمل"
 
 #: config/notifications.global.php:149
 #, php-format
 msgid "<b>%s</b> reacted to your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> نے مہمان کتاب میں آپ کے پیغام پر ردعمل دیا"
 
 #: config/notifications.global.php:150
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> اور <b>%s</b> نے مہمان کتاب میں آپ کے پیغام پر ردعمل دیا"
 
 #: config/notifications.global.php:151
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> اور %1$d دوسرے شخص نے مہمان کتاب میں آپ کے پیغام پر ردعمل دیا"
+msgstr[1] "<b>%2$s</b> اور %1$d دوسرے لوگوں نے مہمان کتاب میں آپ کے پیغام پر ردعمل دیا"
 
 #: config/notifications.global.php:164
 msgid "Karma"
-msgstr ""
+msgstr "کرما"
 
 #: config/notifications.global.php:167
 msgid "New vote in karma"
-msgstr ""
+msgstr "کرما میں نیا ووٹ"
 
 #: config/notifications.global.php:168
 msgid "User <b>#user_name#</b> voted in <a href=\"#karma_url#\">your karma</a>."
-msgstr ""
+msgstr "صارف <b>#user_name#</b> نے <a href=\"#karma_url#\">آپ کے کرما</a> میں ووٹ دیا۔"
 
 #: config/places.global.php:12
 msgid "On the Homepage"
-msgstr ""
+msgstr "صفحۂ اول پر"
 
 #: config/places.global.php:15
 msgid "Watching the photo album"
-msgstr ""
+msgstr "فوٹو البم دیکھ رہے ہیں"
 
 #: config/places.global.php:16
 #: system/src/Auth/Authorization/CorePermissions.php:116
 msgid "Users"
-msgstr ""
+msgstr "صارفین"
 
 #: config/places.global.php:17
 msgid "Users List"
-msgstr ""
+msgstr "صارفین کی فہرست"
 
 #: config/places.global.php:18
 msgid "Downloads"
-msgstr ""
+msgstr "ڈاؤن لوڈز"
 
 #: config/places.global.php:21
 msgid "Reading the FAQ"
-msgstr ""
+msgstr "اکثر پوچھے جانے والے سوالات پڑھ رہے ہیں"
 
 #: config/places.global.php:22
 #: system/src/Users/Bans/BanKind.php:36
 msgid "Library"
-msgstr ""
+msgstr "لائبریری"
 
 #: config/places.global.php:23
 msgctxt "place"
 msgid "Login"
-msgstr ""
+msgstr "سائن ان کر رہے ہیں"
 
 #: config/places.global.php:24
 msgid "Personal correspondence"
-msgstr ""
+msgstr "ذاتی پیغامات"
 
 #: config/places.global.php:25
 msgid "Reading the news"
-msgstr ""
+msgstr "خبریں پڑھ رہے ہیں"
 
 #: config/places.global.php:26
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:14
 msgid "Profile"
-msgstr ""
+msgstr "پروفائل"
 
 #: config/places.global.php:27
 msgid "Redirect on external link to another site"
-msgstr ""
+msgstr "بیرونی لنک سے دوسری سائٹ پر جا رہے ہیں"
 
 #: config/places.global.php:28
 msgid "Registered on the site"
-msgstr ""
+msgstr "سائٹ پر رجسٹر ہو رہے ہیں"
 
 #: config/places.global.php:29
 msgid "List of users"
-msgstr ""
+msgstr "صارفین کی فہرست"
 
 #: config/places.global.php:30
 #: config/places.global.php:31
@@ -225,238 +225,238 @@ msgstr ""
 #: config/places.global.php:33
 #: modules/johncms/community/templates/public/index.twig:22
 msgid "Who is online?"
-msgstr ""
+msgstr "کون آن لائن ہے؟"
 
 #: system/src/Auth/Authorization/CorePermissions.php:114
 msgid "Admin panel"
-msgstr ""
+msgstr "ایڈمن پینل"
 
 #: system/src/Auth/Authorization/CorePermissions.php:115
 #: system/src/Users/Bans/BanManager.php:84
 msgid "System"
-msgstr ""
+msgstr "سسٹم"
 
 #: system/src/Auth/Authorization/CorePermissions.php:132
 msgid "Access the admin panel"
-msgstr ""
+msgstr "ایڈمن پینل کھولیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:141
 msgid "Change system settings"
-msgstr ""
+msgstr "سسٹم کی ترتیبات بدلیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:147
 msgid "Manage roles and permissions"
-msgstr ""
+msgstr "کرداروں اور اجازتوں کا نظم کریں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:154
 msgid "See error details and the developer panel"
-msgstr ""
+msgstr "خرابیوں کی تفصیلات اور ڈیولپر پینل دیکھیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:161
 msgid "Post without waiting out the full antiflood delay"
-msgstr ""
+msgstr "اسپیم سے بچاؤ کے لیے مقررہ پورا وقت گزارے بغیر پوسٹ کریں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:168
 msgid "Use the smilies kept for the staff"
-msgstr ""
+msgstr "ٹیم کے لیے مخصوص اسمائلیز استعمال کریں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:175
 msgid "Moderate the comments of the modules"
-msgstr ""
+msgstr "ماڈیولز کے تبصروں کی نگرانی کریں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:182
 msgid "Mention people without the hourly limit and the account age limit"
-msgstr ""
+msgstr "فی گھنٹہ حد اور اکاؤنٹ کی کم از کم عمر کی شرط کے بغیر لوگوں کا تذکرہ کریں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:190
 msgid "Install and remove modules"
-msgstr ""
+msgstr "ماڈیول انسٹال کریں اور ہٹائیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:196
 msgid "See where a visitor is on the site and where they came from"
-msgstr ""
+msgstr "دیکھیں کہ وزیٹر سائٹ پر کہاں ہے اور کہاں سے آیا ہے"
 
 #: system/src/Auth/Authorization/CorePermissions.php:203
 msgid "Browse the site as another user"
-msgstr ""
+msgstr "دوسرے صارف کے طور پر سائٹ دیکھیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:210
 msgid "Open the list and the cards of the accounts in the panel"
-msgstr ""
+msgstr "پینل میں اکاؤنٹس کی فہرست اور کارڈ کھولیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:217
 msgid "Approve and remove the registrations waiting for a moderator"
-msgstr ""
+msgstr "ماڈریٹر کے جائزے کی منتظر رجسٹریشنز منظور کریں یا ہٹائیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:224
 msgid "Open the list of the bans of the whole site"
-msgstr ""
+msgstr "پوری سائٹ کی پابندیوں کی فہرست کھولیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:231
 msgid "Open an account awaiting confirmation"
-msgstr ""
+msgstr "تصدیق کے منتظر اکاؤنٹ کو کھولیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:238
 msgid "Edit the profile of another account"
-msgstr ""
+msgstr "دوسرے اکاؤنٹ کے پروفائل میں ترمیم کریں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:245
 msgid "Change the password of another account"
-msgstr ""
+msgstr "دوسرے اکاؤنٹ کا پاس ورڈ بدلیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:252
 msgid "Reset the settings of another account"
-msgstr ""
+msgstr "دوسرے اکاؤنٹ کی ترتیبات ری سیٹ کریں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:259
 msgid "Read the notes the staff keep about an account"
-msgstr ""
+msgstr "اکاؤنٹ کے بارے میں ٹیم کے نوٹس پڑھیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:266
 msgid "Read the e-mail address of an account that hides it"
-msgstr ""
+msgstr "کسی اکاؤنٹ کا پوشیدہ ای میل پتہ پڑھیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:273
 msgid "Ban from the site, private messages, comments and the guestbook"
-msgstr ""
+msgstr "سائٹ، ذاتی پیغامات، تبصروں اور مہمان کتاب پر پابندی لگائیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:280
 msgid "Ban from the forum"
-msgstr ""
+msgstr "فورم پر پابندی لگائیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:287
 msgid "Ban from the library"
-msgstr ""
+msgstr "لائبریری پر پابندی لگائیں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:294
 msgid "Ban without an end date and lift a ban"
-msgstr ""
+msgstr "بغیر آخری تاریخ کے پابندی لگائیں اور پابندی ختم کریں"
 
 #: system/src/Auth/Authorization/CorePermissions.php:301
 msgid "Delete the record of a ban"
-msgstr ""
+msgstr "پابندی کا اندراج حذف کریں"
 
 #: system/src/Auth/Authorization/SystemRole.php:103
 msgid "Guest"
-msgstr ""
+msgstr "مہمان"
 
 #: system/src/Auth/Authorization/SystemRole.php:104
 #: themes/default/templates/components/style-guide/examples/user-row.twig:3
 msgid "User"
-msgstr ""
+msgstr "صارف"
 
 #: system/src/Auth/Authorization/SystemRole.php:105
 msgid "Forum moderator"
-msgstr ""
+msgstr "فورم ماڈریٹر"
 
 #: system/src/Auth/Authorization/SystemRole.php:106
 msgid "Download moderator"
-msgstr ""
+msgstr "ڈاؤن لوڈز ماڈریٹر"
 
 #: system/src/Auth/Authorization/SystemRole.php:107
 msgid "Library moderator"
-msgstr ""
+msgstr "لائبریری ماڈریٹر"
 
 #: system/src/Auth/Authorization/SystemRole.php:108
 msgid "Super moderator"
-msgstr ""
+msgstr "سپر ماڈریٹر"
 
 #: system/src/Auth/Authorization/SystemRole.php:109
 #: themes/default/templates/components/style-guide/examples/user-row.twig:6
 msgid "Administrator"
-msgstr ""
+msgstr "ایڈمن"
 
 #: system/src/Auth/Authorization/SystemRole.php:110
 msgid "Supervisor"
-msgstr ""
+msgstr "سپروائزر"
 
 #: system/src/Auth/Events/AuthEventType.php:62
 msgid "Signed in"
-msgstr ""
+msgstr "سائن ان کیا"
 
 #: system/src/Auth/Events/AuthEventType.php:63
 msgid "Sign-in failed"
-msgstr ""
+msgstr "سائن ان ناکام رہا"
 
 #: system/src/Auth/Events/AuthEventType.php:64
 msgid "Signed out"
-msgstr ""
+msgstr "سائن آؤٹ کیا"
 
 #: system/src/Auth/Events/AuthEventType.php:65
 msgid "Password changed"
-msgstr ""
+msgstr "پاس ورڈ بدل دیا گیا"
 
 #: system/src/Auth/Events/AuthEventType.php:66
 msgid "Password recovery requested"
-msgstr ""
+msgstr "پاس ورڈ کی بحالی کی درخواست کی گئی"
 
 #: system/src/Auth/Events/AuthEventType.php:67
 msgid "Password recovered"
-msgstr ""
+msgstr "پاس ورڈ بحال ہو گیا"
 
 #: system/src/Auth/Events/AuthEventType.php:68
 msgid "Device signed out"
-msgstr ""
+msgstr "آلے سے سائن آؤٹ کر دیا گیا"
 
 #: system/src/Auth/Events/AuthEventType.php:69
 msgid "Role granted"
-msgstr ""
+msgstr "کردار دے دیا گیا"
 
 #: system/src/Auth/Events/AuthEventType.php:70
 msgid "Role revoked"
-msgstr ""
+msgstr "کردار واپس لے لیا گیا"
 
 #: system/src/Auth/Events/AuthEventType.php:71
 msgid "Started browsing as the user"
-msgstr ""
+msgstr "صارف کے طور پر سائٹ دیکھنا شروع کیا"
 
 #: system/src/Auth/Events/AuthEventType.php:72
 msgid "Stopped browsing as the user"
-msgstr ""
+msgstr "صارف کے طور پر سائٹ دیکھنا بند کیا"
 
 #: system/src/Auth/Events/AuthEventType.php:73
 msgid "Action while browsing as the user"
-msgstr ""
+msgstr "صارف کے طور پر سائٹ دیکھتے وقت کی گئی کارروائی"
 
 #: system/src/Auth/Events/AuthEventType.php:74
 msgid "Signed in through a service"
-msgstr ""
+msgstr "سروس کے ذریعے سائن ان کیا"
 
 #: system/src/Auth/Events/AuthEventType.php:75
 msgid "Registered through a service"
-msgstr ""
+msgstr "سروس کے ذریعے رجسٹر کیا"
 
 #: system/src/Auth/Events/AuthEventType.php:76
 msgid "Service linked"
-msgstr ""
+msgstr "سروس منسلک ہو گئی"
 
 #: system/src/Auth/Events/AuthEventType.php:77
 msgid "Service unlinked"
-msgstr ""
+msgstr "سروس کا ربط ختم ہو گیا"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:87
 msgid "The sign-in was cancelled"
-msgstr ""
+msgstr "سائن ان منسوخ ہو گیا"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:93
 msgid "The service did not return a sign-in code"
-msgstr ""
+msgstr "سروس نے سائن ان کوڈ واپس نہیں بھیجا"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:100
 msgid "The service did not return an access token"
-msgstr ""
+msgstr "سروس نے رسائی کا ٹوکن واپس نہیں بھیجا"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:202
 msgid "The service is not responding, please try again later"
-msgstr ""
+msgstr "سروس جواب نہیں دے رہی۔ بعد میں دوبارہ کوشش کریں۔"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:221
 msgid "The service refused the sign-in"
-msgstr ""
+msgstr "سروس نے سائن ان مسترد کر دیا"
 
 #: system/src/Auth/External/AuthenticateViaExternalProviderUseCase.php:73
 msgid "This email address is already registered. Sign in with your password to link the account."
-msgstr ""
+msgstr "یہ ای میل پتہ پہلے سے رجسٹرڈ ہے۔ اکاؤنٹ منسلک کرنے کے لیے اپنے پاس ورڈ سے سائن ان کریں۔"
 
 #: system/src/Auth/External/OAuthStateStorage.php:96
 #: system/src/Auth/External/OAuthStateStorage.php:104
@@ -464,26 +464,26 @@ msgstr ""
 #: system/src/Http/Controller/ExternalAuthController.php:142
 #: system/src/Http/Controller/ExternalAuthController.php:239
 msgid "The sign-in attempt has expired, please try again"
-msgstr ""
+msgstr "سائن ان کی کوشش کی مدت ختم ہو گئی۔ دوبارہ کوشش کریں۔"
 
 #: system/src/Auth/External/OAuthStateStorage.php:100
 msgid "The sign-in attempt could not be verified, please try again"
-msgstr ""
+msgstr "سائن ان کی کوشش کی تصدیق نہیں ہو سکی۔ دوبارہ کوشش کریں۔"
 
 #: system/src/Auth/External/Providers/VkProvider.php:79
 #: system/src/Http/Controller/ExternalAuthController.php:112
 msgid "The service did not return an account identifier"
-msgstr ""
+msgstr "سروس نے اکاؤنٹ کا شناختی کوڈ نہیں بھیجا"
 
 #: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:127
 #: themes/default/templates/emails/registration.twig:10
 #: themes/default/templates/emails/registration.txt.twig:10
 msgid "Registration on the website"
-msgstr ""
+msgstr "ویب سائٹ پر رجسٹریشن"
 
 #: system/src/Auth/External/UnlinkExternalIdentityUseCase.php:48
 msgid "This is the only way to sign in to the account. Set a password first."
-msgstr ""
+msgstr "اکاؤنٹ میں سائن ان کرنے کا یہی واحد طریقہ ہے۔ پہلے پاس ورڈ مقرر کریں۔"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:162
 #: system/src/Comments/Application/CommentAccess.php:105
@@ -495,152 +495,152 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/toasts.twig:6
 #: modules/johncms/online/templates/public/components/ip-details.twig:72
 msgid "Access denied"
-msgstr ""
+msgstr "رسائی کی اجازت نہیں ہے"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:166
 msgid "You are already signed in as yourself"
-msgstr ""
+msgstr "آپ پہلے ہی اپنے اکاؤنٹ سے سائن ان ہیں"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:172
 msgid "User does not exists"
-msgstr ""
+msgstr "یہ صارف موجود نہیں ہے"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:179
 msgid "The account has not been approved yet, so nobody can sign in to it"
-msgstr ""
+msgstr "اکاؤنٹ ابھی منظور نہیں ہوا، اس لیے کوئی اس میں سائن ان نہیں کر سکتا"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:183
 msgid "The account has not confirmed its e-mail, so nobody can sign in to it"
-msgstr ""
+msgstr "اکاؤنٹ کے ای میل پتے کی تصدیق نہیں ہوئی، اس لیے کوئی اس میں سائن ان نہیں کر سکتا"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:191
 msgid "You cannot browse as somebody who outranks you"
-msgstr ""
+msgstr "آپ اپنے سے اعلیٰ عہدے والے شخص کے طور پر سائٹ نہیں دیکھ سکتے"
 
 #: system/src/Captcha/CaptchaFailure.php:49
 #: system/src/Validator/Rules/Captcha.php:33
 msgid "The security code is not correct"
-msgstr ""
+msgstr "سیکیورٹی کوڈ غلط ہے"
 
 #: system/src/Captcha/CaptchaFailure.php:50
 msgid "The verification has expired, please try again"
-msgstr ""
+msgstr "تصدیق کا وقت ختم ہو گیا۔ دوبارہ کوشش کریں۔"
 
 #: system/src/Captcha/CaptchaFailure.php:51
 msgid "The verification did not pass, please try again"
-msgstr ""
+msgstr "تصدیق کامیاب نہیں ہوئی۔ دوبارہ کوشش کریں۔"
 
 #: system/src/Captcha/CaptchaFailure.php:53
 msgid "The verification service is unavailable, please try again later"
-msgstr ""
+msgstr "تصدیقی سروس دستیاب نہیں ہے۔ بعد میں دوبارہ کوشش کریں۔"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:92
 msgid "The key of the widget. It is part of the page and is not a secret"
-msgstr ""
+msgstr "ویجٹ کی کلید۔ یہ صفحے کا حصہ ہے اور خفیہ نہیں ہے"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:98
 msgid "Used to check the answer. Never leaves the server"
-msgstr ""
+msgstr "جواب کی جانچ کے لیے استعمال ہوتی ہے۔ یہ سرور سے باہر نہیں جاتی"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:162
 msgid "Public key"
-msgstr ""
+msgstr "عوامی کلید"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:167
 msgid "Secret key"
-msgstr ""
+msgstr "خفیہ کلید"
 
 #: system/src/Captcha/Providers/HCaptchaProvider.php:35
 msgid "hCaptcha"
-msgstr ""
+msgstr "hCaptcha"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:56
 msgid "Picture with a code"
-msgstr ""
+msgstr "کوڈ والی تصویر"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:74
 msgid "Picture width"
-msgstr ""
+msgstr "تصویر کی چوڑائی"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:76
 msgid "A narrow picture crowds the characters together and makes them hard to read"
-msgstr ""
+msgstr "تنگ تصویر میں حروف ایک دوسرے کے بہت قریب ہو جاتے ہیں اور انہیں پڑھنا مشکل ہوتا ہے"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:81
 msgid "Picture height"
-msgstr ""
+msgstr "تصویر کی اونچائی"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:87
 msgid "Picture format"
-msgstr ""
+msgstr "تصویر کا فارمیٹ"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:94
 msgid "Minimum code length"
-msgstr ""
+msgstr "کوڈ کی کم از کم لمبائی"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:100
 msgid "Maximum code length"
-msgstr ""
+msgstr "کوڈ کی زیادہ سے زیادہ لمبائی"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:48
 msgid "Google reCAPTCHA v3"
-msgstr ""
+msgstr "Google reCAPTCHA v3"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:113
 msgid "Score threshold"
-msgstr ""
+msgstr "اسکور کی حد"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:115
 msgid "Between 0 and 1. Submissions scored below it are refused; raising it stops more bots and more people"
-msgstr ""
+msgstr "0 اور 1 کے درمیان۔ اس سے کم اسکور کی درخواستیں مسترد ہو جاتی ہیں۔ حد بڑھانے سے زیادہ بوٹس اور زیادہ لوگ رک جائیں گے"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:38
 msgid "Yandex SmartCaptcha"
-msgstr ""
+msgstr "Yandex SmartCaptcha"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:48
 msgid "Client key"
-msgstr ""
+msgstr "کلائنٹ کلید"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:53
 msgid "Server key"
-msgstr ""
+msgstr "سرور کلید"
 
 #: system/src/Checker/Checks/CacheCheck.php:25
 msgid "Cache read and write"
-msgstr ""
+msgstr "کیش پڑھنا اور لکھنا"
 
 #: system/src/Checker/Checks/CacheCheck.php:25
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Cache and storage"
-msgstr ""
+msgstr "کیش اور اسٹوریج"
 
 #: system/src/Checker/Checks/CacheCheck.php:37
 msgid "The application cache is disabled in configuration."
-msgstr ""
+msgstr "کنفیگریشن میں ایپلیکیشن کیش بند ہے۔"
 
 #: system/src/Checker/Checks/CacheCheck.php:49
 msgid "The array cache lasts for this request only. Use a persistent cache driver on a production site."
-msgstr ""
+msgstr "اَرے کیش صرف اس درخواست تک رہتا ہے۔ فعال سائٹ پر مستقل کیش ڈرائیور استعمال کریں۔"
 
 #: system/src/Checker/Checks/CacheCheck.php:50
 msgid "A temporary cache entry was written, read back and removed. If the check fails, inspect the configured cache driver and its access permissions."
-msgstr ""
+msgstr "کیش کا عارضی اندراج لکھا گیا، واپس پڑھا گیا اور ہٹا دیا گیا۔ اگر جانچ ناکام ہو تو مقررہ کیش ڈرائیور اور اس کی رسائی کی اجازتیں دیکھیں۔"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:22
 msgid "mysqlnd test"
-msgstr ""
+msgstr "mysqlnd کی جانچ"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:22
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:23
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:22
 msgid "Database"
-msgstr ""
+msgstr "ڈیٹابیس"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:34
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:35
 msgid "This check applies to MySQL and MariaDB connections."
-msgstr ""
+msgstr "یہ جانچ MySQL اور MariaDB کنکشنز پر لاگو ہوتی ہے۔"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:42
 #: system/src/Checker/Checks/OpcacheCheck.php:46
@@ -649,7 +649,7 @@ msgstr ""
 #: system/src/Checker/Checks/StorageCheck.php:54
 #: system/src/Checker/Checks/UploadLimitsCheck.php:40
 msgid "Yes"
-msgstr ""
+msgstr "ہاں"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:42
 #: system/src/Checker/Checks/OpcacheCheck.php:46
@@ -658,297 +658,297 @@ msgstr ""
 #: system/src/Checker/Checks/StorageCheck.php:55
 #: system/src/Checker/Checks/UploadLimitsCheck.php:40
 msgid "No"
-msgstr ""
+msgstr "نہیں"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:45
 msgid "Database integers must be returned as integers. Enable MySQL Native Driver (mysqlnd) and check the PDO connection settings."
-msgstr ""
+msgstr "ڈیٹابیس کے صحیح اعداد صحیح اعداد کی صورت میں واپس آنے چاہییں۔ MySQL Native Driver (mysqlnd) فعال کریں اور PDO کنکشن کی ترتیبات دیکھیں۔"
 
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:23
 msgid "Version of the database server"
-msgstr ""
+msgstr "ڈیٹابیس سرور کا ورژن"
 
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:46
 #, php-format
 msgid "The system requires a MySQL server version %s or higher or MariaDB %s or higher."
-msgstr ""
+msgstr "سسٹم کو MySQL سرور کا ورژن %s یا اس سے نیا، یا MariaDB کا ورژن %s یا اس سے نیا درکار ہے۔"
 
 #: system/src/Checker/Checks/DebugModeCheck.php:21
 msgid "Debug mode"
-msgstr ""
+msgstr "ڈی بگ موڈ"
 
 #: system/src/Checker/Checks/DebugModeCheck.php:21
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:30
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:22
 msgid "Security"
-msgstr ""
+msgstr "سیکیورٹی"
 
 #: system/src/Checker/Checks/DebugModeCheck.php:32
 msgid "Debug mode is useful during development. Disable DEBUG on a public production site; DEBUG_FOR_ALL exposes additional diagnostics to visitors."
-msgstr ""
+msgstr "ڈی بگ موڈ ڈیولپمنٹ میں کارآمد ہے۔ عوامی فعال سائٹ پر DEBUG بند رکھیں۔ DEBUG_FOR_ALL وزیٹرز کو اضافی تشخیصی معلومات دکھاتا ہے۔"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:23
 msgid "Working directories"
-msgstr ""
+msgstr "کام کی ڈائریکٹریاں"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:23
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Filesystem"
-msgstr ""
+msgstr "فائل سسٹم"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:34
 msgid "Writable"
-msgstr ""
+msgstr "لکھنے کی اجازت ہے"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:34
 msgid "Not writable"
-msgstr ""
+msgstr "لکھنے کی اجازت نہیں ہے"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:37
 msgid "The PHP process must be able to write here or create this directory. Check its owner and permissions; granting access to everyone is not required."
-msgstr ""
+msgstr "PHP پراسیس کو یہاں لکھنے یا یہ ڈائریکٹری بنانے کی اجازت ہونی چاہیے۔ مالک اور اجازتیں دیکھیں۔ سب کو رسائی دینا ضروری نہیں ہے۔"
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:29
 msgid "Installer directory"
-msgstr ""
+msgstr "انسٹالر کی ڈائریکٹری"
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:44
 msgid "Removed"
-msgstr ""
+msgstr "ہٹا دی گئی"
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:47
 msgid "The site is already installed, so the installer is not needed. Delete the public/install/ directory; it comes back with every update unpacked over the site."
-msgstr ""
+msgstr "سائٹ پہلے سے انسٹال ہے، اس لیے انسٹالر کی ضرورت نہیں ہے۔ public/install/ ڈائریکٹری حذف کریں۔ سائٹ پر ہر اپ ڈیٹ کی فائلیں نکالنے پر یہ دوبارہ آ جاتی ہے۔"
 
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:22
 msgid "Accounts with an outdated password hash"
-msgstr ""
+msgstr "پرانے پاس ورڈ ہیش والے اکاؤنٹس"
 
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:35
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr ""
+msgstr "یہ اکاؤنٹس موجودہ پاس ورڈ ہیشنگ سے پہلے بنے تھے اور ان کے مالکان نے اس کے بعد سائن ان نہیں کیا۔\nہر اکاؤنٹ کا مالک اگلی بار سائن ان کرے گا تو ہیش خود بخود تبدیل ہو جائے گا۔ کسی کو کچھ ری سیٹ نہیں کرنا پڑے گا۔\nیہ تعداد اس لیے دکھائی جاتی ہے تاکہ پرانا طریقہ استعمال میں رہتے ہوئے اس کی معاونت ختم نہ ہو۔"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
-msgstr ""
+msgstr "ای میل کی قطار"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 msgid "Background tasks"
-msgstr ""
+msgstr "پس منظر کے کام"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:32
 msgid "Emails that could not be delivered"
-msgstr ""
+msgstr "ای میلز جو بھیجی نہیں جا سکیں"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:36
 msgid "These messages exhausted their delivery attempts. Check mail transport settings and the application log."
-msgstr ""
+msgstr "ان پیغامات کو بھیجنے کی تمام کوششیں پوری ہو گئیں۔ ای میل بھیجنے کی ترتیبات اور ایپلیکیشن لاگ دیکھیں۔"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:40
 msgid "Emails waiting for delivery for over an hour"
-msgstr ""
+msgstr "ایک گھنٹے سے زیادہ وقت سے بھیجے جانے کی منتظر ای میلز"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:44
 msgid "Check that cron runs and mail:send-pending completes successfully. Messages scheduled for a later attempt are excluded."
-msgstr ""
+msgstr "دیکھیں کہ cron چل رہا ہے اور mail:send-pending کامیابی سے مکمل ہوتا ہے۔ بعد میں دوبارہ بھیجنے کے لیے مقررہ پیغامات شمار نہیں ہوتے۔"
 
 #: system/src/Checker/Checks/OpcacheCheck.php:26
 msgid "Recommended parameters"
-msgstr ""
+msgstr "تجویز کردہ پیرامیٹرز"
 
 #: system/src/Checker/Checks/OpcacheCheck.php:45
 msgid "opcache extension"
-msgstr ""
+msgstr "opcache ایکسٹینشن"
 
 #: system/src/Checker/Checks/OpcacheCheck.php:49
 msgid "It is recommended to install the php opcache extension for better performance."
-msgstr ""
+msgstr "بہتر کارکردگی کے لیے PHP کی opcache ایکسٹینشن انسٹال کرنے کی تجویز ہے۔"
 
 #: system/src/Checker/Checks/OpcacheCheck.php:58
 msgid "This result describes PHP CLI. Open this page in a browser to check the web server OPcache settings."
-msgstr ""
+msgstr "یہ نتیجہ PHP CLI کے لیے ہے۔ ویب سرور کی OPcache ترتیبات جانچنے کے لیے یہ صفحہ براؤزر میں کھولیں۔"
 
 #: system/src/Checker/Checks/OpcacheCheck.php:59
 msgid "It is recommended to enable the php opcache extension to improve performance."
-msgstr ""
+msgstr "بہتر کارکردگی کے لیے PHP کی opcache ایکسٹینشن فعال کرنے کی تجویز ہے۔"
 
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:22
 msgid "Pending database migrations"
-msgstr ""
+msgstr "باقی ڈیٹابیس مائیگریشنز"
 
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:35
 msgid "Apply pending migrations after updating the site: php system/bin/console migrate. Back up the database before updating it."
-msgstr ""
+msgstr "سائٹ اپ ڈیٹ کرنے کے بعد باقی مائیگریشنز چلائیں: php system/bin/console migrate۔ ڈیٹابیس کو اپ ڈیٹ کرنے سے پہلے بیک اپ لیں۔"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:27
 msgid "PHP requirements"
-msgstr ""
+msgstr "PHP کی ضروریات"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:28
 msgid "Required parameters"
-msgstr ""
+msgstr "ضروری پیرامیٹرز"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:40
 msgid "PHP version"
-msgstr ""
+msgstr "PHP ورژن"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:44
 #, php-format
 msgid "PHP must satisfy the version requirement %s."
-msgstr ""
+msgstr "PHP کو ورژن کی یہ شرط پوری کرنی چاہیے: %s۔"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:55
 #, php-format
 msgid "The PHP extension %s must be installed and enabled for the web server."
-msgstr ""
+msgstr "ویب سرور کے لیے PHP کی %s ایکسٹینشن انسٹال اور فعال ہونی چاہیے۔"
 
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Storage read and write"
-msgstr ""
+msgstr "اسٹوریج پڑھنا اور لکھنا"
 
 #: system/src/Checker/Checks/StorageCheck.php:52
 #, php-format
 msgid "Storage: %s"
-msgstr ""
+msgstr "اسٹوریج: %s"
 
 #: system/src/Checker/Checks/StorageCheck.php:56
 #: system/src/Checker/SystemChecker.php:67
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:35
 msgid "Could not check"
-msgstr ""
+msgstr "جانچ نہیں ہو سکی"
 
 #: system/src/Checker/Checks/StorageCheck.php:61
 msgid "The storage test could not finish. Check its configuration and application log, including any failure to remove the temporary test file."
-msgstr ""
+msgstr "اسٹوریج کی جانچ مکمل نہیں ہوئی۔ کنفیگریشن اور ایپلیکیشن لاگ دیکھیں، خصوصاً عارضی جانچ فائل ہٹانے کی کوئی خرابی۔"
 
 #: system/src/Checker/Checks/StorageCheck.php:62
 msgid "A temporary file was written, read back and removed. The contents must match what was written."
-msgstr ""
+msgstr "عارضی فائل لکھی گئی، واپس پڑھی گئی اور ہٹا دی گئی۔ پڑھا گیا مواد لکھے گئے مواد سے ملنا چاہیے۔"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:24
 msgid "Upload limits"
-msgstr ""
+msgstr "اپ لوڈ کی حدیں"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:24
 msgid "Uploads"
-msgstr ""
+msgstr "اپ لوڈز"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:43
 msgid "Enable file_uploads in PHP to accept uploaded files."
-msgstr ""
+msgstr "فائل اپ لوڈ قبول کرنے کے لیے PHP میں file_uploads فعال کریں۔"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:51
 msgid "post_max_size must allow the uploaded file and the rest of the form. Set it higher than upload_max_filesize, or use 0 for no POST size limit."
-msgstr ""
+msgstr "post_max_size کی حد میں اپ لوڈ کی گئی فائل اور باقی فارم دونوں آنے چاہییں۔ اسے upload_max_filesize سے زیادہ رکھیں یا POST کے سائز کی حد ختم کرنے کے لیے 0 رکھیں۔"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:56
 msgid "Editor image upload limit"
-msgstr ""
+msgstr "ایڈیٹر میں تصویر اپ لوڈ کرنے کی حد"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:60
 msgid "The image size allowed in editor settings must fit within the PHP upload limit, with room for the form in post_max_size."
-msgstr ""
+msgstr "ایڈیٹر کی ترتیبات میں تصویر کا مجاز سائز PHP کی اپ لوڈ حد کے اندر ہو اور post_max_size میں باقی فارم کے لیے بھی گنجائش ہو۔"
 
 #: system/src/Checker/SystemChecker.php:70
 msgid "The check could not be completed. See the application log for details and run the check again."
-msgstr ""
+msgstr "جانچ مکمل نہیں ہو سکی۔ تفصیلات کے لیے ایپلیکیشن لاگ دیکھیں اور جانچ دوبارہ چلائیں۔"
 
 #: system/src/Comments/Application/CommentAccess.php:58
 msgid "Sign in to write a comment."
-msgstr ""
+msgstr "تبصرہ لکھنے کے لیے سائن ان کریں۔"
 
 #: system/src/Comments/Application/CommentAccess.php:61
 msgid "The comments are closed."
-msgstr ""
+msgstr "تبصرے بند ہیں۔"
 
 #: system/src/Comments/Application/CommentAccess.php:64
 msgid "You are banned and cannot write comments here."
-msgstr ""
+msgstr "آپ پر پابندی ہے اور آپ یہاں تبصرہ نہیں لکھ سکتے۔"
 
 #: system/src/Comments/Application/CommentAccess.php:67
 msgid "The owner has added you to the ignore list."
-msgstr ""
+msgstr "مالک نے آپ کو بلاک فہرست میں شامل کیا ہے۔"
 
 #: system/src/Comments/Application/CommentsService.php:286
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:138
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
-msgstr ""
+msgstr "آپ بہت تیزی سے لکھ رہے ہیں۔ %d سیکنڈ انتظار کریں۔"
 
 #: system/src/Comments/Application/CommentsService.php:293
 msgid "Message already exists"
-msgstr ""
+msgstr "پیغام پہلے سے موجود ہے"
 
 #: system/src/Comments/Application/CommentsService.php:463
 #, php-format
 msgid "The comment is too long: at most %d characters."
-msgstr ""
+msgstr "تبصرہ بہت طویل ہے۔ زیادہ سے زیادہ %d حروف لکھیں۔"
 
 #: system/src/Comments/CommentWordingDTO.php:58
 #, php-format
 msgid "Comments: %s"
-msgstr ""
+msgstr "تبصرے: %s"
 
 #: system/src/Comments/CommentWordingDTO.php:59
 #, php-format
 msgid "%d comment"
 msgid_plural "%d comments"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d تبصرہ"
+msgstr[1] "%d تبصرے"
 
 #: system/src/Comments/CommentWordingDTO.php:60
 msgid "No comments yet. Be the first."
-msgstr ""
+msgstr "ابھی کوئی تبصرہ نہیں ہے۔ پہلا تبصرہ آپ لکھیں۔"
 
 #: system/src/Comments/CommentWordingDTO.php:61
 msgid "Write a comment"
-msgstr ""
+msgstr "تبصرہ لکھیں"
 
 #: system/src/Comments/CommentWordingDTO.php:62
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to comment."
-msgstr ""
+msgstr "آپ نے سائن ان نہیں کیا۔ تبصرہ کرنے کے لیے <a href=\"/login/\">سائن ان کریں</a>۔"
 
 #: system/src/Comments/CommentWordingDTO.php:63
 msgid "The comment was added"
-msgstr ""
+msgstr "تبصرہ شامل ہو گیا"
 
 #: system/src/Comments/CommentWordingDTO.php:64
 msgid "The comment was saved"
-msgstr ""
+msgstr "تبصرہ محفوظ ہو گیا"
 
 #: system/src/Comments/CommentWordingDTO.php:65
 msgid "The comment was deleted"
-msgstr ""
+msgstr "تبصرہ حذف کر دیا گیا"
 
 #: system/src/Comments/CommentWordingDTO.php:66
 msgid "Delete this comment?"
-msgstr ""
+msgstr "کیا یہ تبصرہ حذف کر دیں؟"
 
 #: system/src/Comments/CommentWordingDTO.php:68
 #, php-format
 msgid "Delete %d comment of %s here?"
 msgid_plural "Delete all %d comments of %s here?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "کیا یہاں %2$s کا %1$d تبصرہ حذف کر دیں؟"
+msgstr[1] "کیا یہاں %2$s کے تمام %1$d تبصرے حذف کر دیں؟"
 
 #: system/src/Comments/CommentWordingDTO.php:72
 #, php-format
 msgid "%d comment was deleted"
 msgid_plural "%d comments were deleted"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d تبصرہ حذف کر دیا گیا"
+msgstr[1] "%d تبصرے حذف کر دیے گئے"
 
 #: system/src/Comments/CommentWordingDTO.php:73
 msgid "Edit comment"
-msgstr ""
+msgstr "تبصرے میں ترمیم کریں"
 
 #: system/src/Comments/CommentWordingDTO.php:74
 msgid "Enter the comment text"
-msgstr ""
+msgstr "تبصرے کا متن درج کریں"
 
 #: system/src/Comments/Controllers/CommentsController.php:157
 #: themes/default/templates/components/comments/comment.twig:75
@@ -960,148 +960,148 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:12
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:52
 msgid "Edit"
-msgstr ""
+msgstr "ترمیم کریں"
 
 #: system/src/Console/Commands/CacheClearCommand.php:20
 msgid "Clear cache"
-msgstr ""
+msgstr "کیش صاف کریں"
 
 #: system/src/Console/Commands/CacheClearCommand.php:20
 msgid "Remove all application cache files"
-msgstr ""
+msgstr "ایپلیکیشن کیش کی تمام فائلیں ہٹائیں"
 
 #: system/src/Console/Commands/CachePoolClearCommand.php:31
 msgid "Clear the application cache"
-msgstr ""
+msgstr "ایپلیکیشن کیش صاف کریں"
 
 #: system/src/Console/Commands/CachePoolClearCommand.php:31
 msgid "Removes what the modules cached. The compiled container, routes and templates are left alone."
-msgstr ""
+msgstr "ماڈیولز کا کیش ہٹاتا ہے۔ کمپائل شدہ کنٹینر، روٹس اور ٹیمپلیٹس برقرار رہتے ہیں۔"
 
 #: system/src/Console/Commands/CachePoolPruneCommand.php:34
 msgid "Prune the application cache"
-msgstr ""
+msgstr "ایپلیکیشن کیش کے پرانے اندراجات صاف کریں"
 
 #: system/src/Console/Commands/CachePoolPruneCommand.php:34
 msgid "Frees the space taken by cache entries that expired or were invalidated."
-msgstr ""
+msgstr "کیش کے ان اندراجات کی جگہ خالی کرتا ہے جن کی مدت ختم ہو گئی ہے یا جو غیر معتبر ہو گئے ہیں۔"
 
 #: system/src/Console/Commands/CronCleanupAuthDataCommand.php:26
 msgid "Clean up sign-in data"
-msgstr ""
+msgstr "سائن ان کا پرانا ڈیٹا صاف کریں"
 
 #: system/src/Console/Commands/CronCleanupAuthDataCommand.php:26
 msgid "Removes long-dead sessions, expired password recovery links and old audit entries."
-msgstr ""
+msgstr "مدت سے غیر فعال سیشن، زائد المیعاد پاس ورڈ بحالی لنکس اور پرانے آڈٹ ریکارڈ ہٹاتا ہے۔"
 
 #: system/src/Console/Commands/CronCleanupSentEmailsCommand.php:31
 msgid "Clean up the mail queue"
-msgstr ""
+msgstr "ای میل کی قطار صاف کریں"
 
 #: system/src/Console/Commands/CronCleanupSentEmailsCommand.php:31
 msgid "Removes messages that were delivered long ago. Messages that could not be delivered are kept."
-msgstr ""
+msgstr "بہت پہلے بھیجے گئے پیغامات ہٹاتا ہے۔ جو پیغامات بھیجے نہیں جا سکے، وہ محفوظ رہتے ہیں۔"
 
 #: system/src/Console/Commands/CronGenerateSitemapCommand.php:24
 msgid "Generate sitemap"
-msgstr ""
+msgstr "سائٹ میپ بنائیں"
 
 #: system/src/Console/Commands/CronGenerateSitemapCommand.php:24
 msgid "Generate sitemap and update robots.txt"
-msgstr ""
+msgstr "سائٹ میپ بنائیں اور robots.txt اپ ڈیٹ کریں"
 
 #: system/src/Console/Commands/MigrateCommand.php:32
 msgid "Update the database"
-msgstr ""
+msgstr "ڈیٹابیس اپ ڈیٹ کریں"
 
 #: system/src/Console/Commands/MigrateCommand.php:32
 msgid "Brings the database up to what the files of the site expect. Safe to run more than once: what has already been applied is skipped."
-msgstr ""
+msgstr "ڈیٹابیس کو سائٹ کی فائلوں کے مطابق اپ ڈیٹ کرتا ہے۔ اسے دوبارہ چلانا محفوظ ہے، پہلے لاگو کی گئی تبدیلیاں چھوڑ دی جاتی ہیں۔"
 
 #: system/src/Console/Commands/ModuleInstallCommand.php:33
 msgid "Install a module"
-msgstr ""
+msgstr "ماڈیول انسٹال کریں"
 
 #: system/src/Console/Commands/ModuleInstallCommand.php:33
 msgid "Runs the migrations of a module and its installer."
-msgstr ""
+msgstr "ماڈیول کی مائیگریشنز اور انسٹالر چلاتا ہے۔"
 
 #: system/src/Console/Commands/ModulePublishAssetsCommand.php:36
 msgid "Publish the assets of the modules"
-msgstr ""
+msgstr "ماڈیولز کے اثاثے شائع کریں"
 
 #: system/src/Console/Commands/ModulePublishAssetsCommand.php:36
 msgid "Copies the styles, scripts and images of the installed modules into the document root."
-msgstr ""
+msgstr "انسٹال شدہ ماڈیولز کی اسٹائلز، اسکرپٹس اور تصاویر کو ڈاکیومنٹ روٹ میں کاپی کرتا ہے۔"
 
 #: system/src/Console/Commands/ModuleSyncCommand.php:39
 msgid "Refresh the list of modules"
-msgstr ""
+msgstr "ماڈیولز کی فہرست تازہ کریں"
 
 #: system/src/Console/Commands/ModuleSyncCommand.php:39
 msgid "Writes down the modules of this release and forgets the ones whose files are gone. Installs nothing."
-msgstr ""
+msgstr "اس ریلیز کے ماڈیول درج کرتا ہے اور جن کی فائلیں موجود نہیں، انہیں فہرست سے ہٹاتا ہے۔ کچھ انسٹال نہیں کرتا۔"
 
 #: system/src/Console/Commands/ModuleUninstallCommand.php:28
 msgid "Remove a module"
-msgstr ""
+msgstr "ماڈیول ہٹائیں"
 
 #: system/src/Console/Commands/ModuleUninstallCommand.php:28
 msgid "Takes a module off the site; its files stay where they are."
-msgstr ""
+msgstr "ماڈیول کو سائٹ سے ہٹاتا ہے۔ اس کی فائلیں اپنی جگہ رہتی ہیں۔"
 
 #: system/src/Console/Commands/ModuleUpdateCommand.php:27
 msgid "Update a module"
-msgstr ""
+msgstr "ماڈیول اپ ڈیٹ کریں"
 
 #: system/src/Console/Commands/ModuleUpdateCommand.php:27
 msgid "Runs the migrations of a module and its update hook."
-msgstr ""
+msgstr "ماڈیول کی مائیگریشنز اور اپ ڈیٹ ہک چلاتا ہے۔"
 
 #: system/src/Console/Commands/SystemUpdateCommand.php:20
 msgid "Update the system"
-msgstr ""
+msgstr "سسٹم اپ ڈیٹ کریں"
 
 #: system/src/Console/Commands/SystemUpdateCommand.php:20
 msgid "Applies migrations, synchronizes declarations and completes module updates."
-msgstr ""
+msgstr "مائیگریشنز لاگو کرتا ہے، اعلانات کی مطابقت کرتا ہے اور ماڈیولز کی اپ ڈیٹس مکمل کرتا ہے۔"
 
 #: system/src/EditorUploads/EditorUploads.php:71
 msgid "Too many uploaded pictures are waiting to be sent. Send the text you uploaded them for, or try again tomorrow."
-msgstr ""
+msgstr "بہت زیادہ اپ لوڈ شدہ تصاویر بھیجے جانے کی منتظر ہیں۔ وہ متن بھیجیں جس کے لیے تصاویر اپ لوڈ کی تھیں یا کل دوبارہ کوشش کریں۔"
 
 #: system/src/EditorUploads/EditorUploads.php:130
 #, php-format
 msgid "A text can show at most %d uploaded pictures."
-msgstr ""
+msgstr "ایک متن میں زیادہ سے زیادہ %d اپ لوڈ شدہ تصاویر دکھائی جا سکتی ہیں۔"
 
 #: system/src/EditorUploads/EditorUploads.php:137
 msgid "One of the pictures is no longer available. Upload it again."
-msgstr ""
+msgstr "ایک تصویر اب دستیاب نہیں ہے۔ اسے دوبارہ اپ لوڈ کریں۔"
 
 #: system/src/Http/Controller/ExternalAuthController.php:74
 #: system/src/Http/Controller/ExternalAuthController.php:94
 msgid "This sign-in service is not available"
-msgstr ""
+msgstr "یہ سائن ان سروس دستیاب نہیں ہے"
 
 #: system/src/Http/Controller/ExternalAuthController.php:185
 #: system/src/Http/Controller/ExternalAuthController.php:194
 #: themes/default/templates/components/sidebar-user-menu.twig:9
 #: modules/johncms/homepage/templates/public/index.twig:28
 msgid "Registration"
-msgstr ""
+msgstr "رجسٹریشن"
 
 #: system/src/Http/Controller/ExternalAuthController.php:186
 msgid "Your account has been created. Follow the link we sent to your e-mail to activate it."
-msgstr ""
+msgstr "آپ کا اکاؤنٹ بن گیا ہے۔ اسے فعال کرنے کے لیے ای میل میں بھیجا گیا لنک کھولیں۔"
 
 #: system/src/Http/Controller/ExternalAuthController.php:194
 msgid "Your account is awaiting approval"
-msgstr ""
+msgstr "آپ کا اکاؤنٹ منظوری کا منتظر ہے"
 
 #: system/src/Http/Controller/ExternalAuthController.php:212
 msgid "Registration is closed on this site"
-msgstr ""
+msgstr "اس سائٹ پر رجسٹریشن بند ہے"
 
 #: system/src/Http/Controller/ExternalAuthController.php:215
 #: system/src/Http/Controller/ExternalAuthController.php:220
@@ -1109,30 +1109,30 @@ msgstr ""
 #: system/src/Http/Controller/ExternalAuthController.php:353
 #: themes/default/templates/pages/errors/403.twig:17
 msgid "Login"
-msgstr ""
+msgstr "سائن ان کریں"
 
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "آپ نے اپنے ای میل پتے کی تصدیق نہیں کی۔ اپنی ای میل دیکھیں اور اس میں دی گئی ہدایات پر عمل کریں۔"
 
 #: system/src/Http/Controller/ExternalAuthController.php:221
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
-msgstr ""
+msgstr "آپ کی رجسٹریشن کی درخواست کا ابھی جائزہ نہیں لیا گیا۔ براہ کرم انتظار کریں۔"
 
 #: system/src/Http/Controller/ExternalAuthController.php:302
 msgid "Finish signing up"
-msgstr ""
+msgstr "رجسٹریشن مکمل کریں"
 
 #: system/src/Http/Controller/StyleGuideController.php:18
 #: themes/default/templates/components/site-topbar.twig:59
 #: themes/default/templates/pages/style-guide.twig:9
 msgid "Style guide"
-msgstr ""
+msgstr "اسٹائل گائیڈ"
 
 #: system/src/Http/EditorImageUploadResponder.php:73
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionUploadController.php:37
 msgid "The file is too large for the server to accept"
-msgstr ""
+msgstr "فائل سرور کی مجاز حد سے بڑی ہے"
 
 #: system/src/Http/EditorImageUploadResponder.php:74
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:42
@@ -1144,7 +1144,7 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionUploadController.php:37
 #: modules/johncms/mail/src/Application/Exceptions/ChangeMessageException.php:14
 msgid "Wrong data"
-msgstr ""
+msgstr "غلط ڈیٹا"
 
 #: system/src/Http/EditorImageUploadResponder.php:88
 #: system/src/Image/StoreEditorImageUseCase.php:118
@@ -1152,71 +1152,71 @@ msgstr ""
 #: system/src/Image/StoreEditorImageUseCase.php:191
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionUploadController.php:50
 msgid "Error uploading file"
-msgstr ""
+msgstr "فائل اپ لوڈ نہیں ہو سکی"
 
 #: system/src/Http/ExceptionResponseFactory.php:48
 msgid "Method Not Allowed"
-msgstr ""
+msgstr "اس میتھڈ کی اجازت نہیں ہے"
 
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
-msgstr ""
+msgstr "خرابی 404: صفحہ نہیں ملا"
 
 #: system/src/Http/ExceptionResponseFactory.php:69
 msgid "You are looking for something that doesn't exist or may have moved"
-msgstr ""
+msgstr "آپ جس چیز کو تلاش کر رہے ہیں وہ موجود نہیں ہے یا شاید منتقل ہو گئی ہے"
 
 #: system/src/Http/ExceptionResponseFactory.php:97
 msgid "The session has expired"
-msgstr ""
+msgstr "سیشن کی مدت ختم ہو گئی ہے"
 
 #: system/src/Http/ExceptionResponseFactory.php:98
 msgid "Reload the page and submit the form again."
-msgstr ""
+msgstr "صفحہ دوبارہ لوڈ کر کے فارم پھر بھیجیں۔"
 
 #: system/src/Http/ExceptionResponseFactory.php:130
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:65
 msgid "You are not allowed to open this page."
-msgstr ""
+msgstr "آپ کو یہ صفحہ کھولنے کی اجازت نہیں ہے۔"
 
 #: system/src/Http/ExceptionResponseFactory.php:156
 msgid "The action was not confirmed"
-msgstr ""
+msgstr "کارروائی کی تصدیق نہیں ہوئی"
 
 #: system/src/Http/ExceptionResponseFactory.php:157
 msgid "Nothing was changed. Reload the page and try again."
-msgstr ""
+msgstr "کوئی تبدیلی نہیں ہوئی۔ صفحہ دوبارہ لوڈ کریں اور پھر کوشش کریں۔"
 
 #: system/src/Http/ExceptionResponseFactory.php:197
 msgid "Bad Request"
-msgstr ""
+msgstr "غلط درخواست"
 
 #: system/src/Http/ExceptionResponseFactory.php:212
 msgid "The operation was committed, but follow-up actions failed. Check the logs and rebuild derived data; do not repeat the operation."
-msgstr ""
+msgstr "کارروائی محفوظ ہو گئی، لیکن اس کے بعد کے کام ناکام رہے۔ لاگز دیکھیں اور اخذ شدہ ڈیٹا دوبارہ بنائیں۔ کارروائی نہ دہرائیں۔"
 
 #: system/src/Http/PageMeta.php:26
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:103
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:112
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:378
 msgid "Page"
-msgstr ""
+msgstr "صفحہ"
 
 #: system/src/Image/StoreEditorImageUseCase.php:161
 msgid "Only images are allowed"
-msgstr ""
+msgstr "صرف تصاویر کی اجازت ہے"
 
 #: system/src/Image/StoreEditorImageUseCase.php:210
 #, php-format
 msgid "The file is larger than %d KB"
-msgstr ""
+msgstr "فائل %d KB سے بڑی ہے"
 
 #: system/src/Mentions/MentionGuard.php:32
 #, php-format
 msgid "You can mention at most %d user in one message."
 msgid_plural "You can mention at most %d users in one message."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ایک پیغام میں زیادہ سے زیادہ %d صارف کا تذکرہ کر سکتے ہیں۔"
+msgstr[1] "ایک پیغام میں زیادہ سے زیادہ %d صارفین کا تذکرہ کر سکتے ہیں۔"
 
 #: system/src/NavChain.php:76
 #: themes/default/templates/admin/pages/errors/403.twig:19
@@ -1224,257 +1224,257 @@ msgstr[1] ""
 #: themes/default/templates/pages/errors/403.twig:19
 #: themes/default/templates/pages/errors/409.twig:14
 msgid "Home"
-msgstr ""
+msgstr "صفحۂ اول"
 
 #: system/src/Reactions/Application/ReactionAccess.php:43
 msgid "Sign in to react."
-msgstr ""
+msgstr "ردعمل دینے کے لیے سائن ان کریں۔"
 
 #: system/src/Reactions/Application/ReactionAccess.php:46
 msgid "No reactions are taken here."
-msgstr ""
+msgstr "یہاں ردعمل نہیں دیا جا سکتا۔"
 
 #: system/src/Reactions/Application/ReactionAccess.php:49
 msgid "You are banned and cannot react here."
-msgstr ""
+msgstr "آپ پر پابندی ہے اور یہاں ردعمل نہیں دے سکتے۔"
 
 #: system/src/Reactions/Application/ReactionsService.php:106
 #: system/src/Reactions/Application/ReactionsService.php:148
 msgid "This reaction cannot be put."
-msgstr ""
+msgstr "یہ ردعمل نہیں دیا جا سکتا۔"
 
 #: system/src/Reactions/Application/ReactionsService.php:110
 msgid "Too many reactions in a short time. Try again in a minute."
-msgstr ""
+msgstr "کم وقت میں بہت زیادہ ردعمل دیے گئے۔ ایک منٹ بعد دوبارہ کوشش کریں۔"
 
 #: system/src/Reactions/Application/ReactionsService.php:222
 msgid "There are too many different reactions here already: join one of them."
-msgstr ""
+msgstr "یہاں پہلے ہی بہت سے مختلف ردعمل ہیں۔ ان میں سے کوئی ایک منتخب کریں۔"
 
 #: system/src/Smilies/SmileyCategories.php:16
 msgid "Animals"
-msgstr ""
+msgstr "جانور"
 
 #: system/src/Smilies/SmileyCategories.php:17
 msgid "Brawl, Weapons"
-msgstr ""
+msgstr "لڑائی اور ہتھیار"
 
 #: system/src/Smilies/SmileyCategories.php:18
 msgid "Emotions"
-msgstr ""
+msgstr "جذبات"
 
 #: system/src/Smilies/SmileyCategories.php:19
 msgid "Flowers"
-msgstr ""
+msgstr "پھول"
 
 #: system/src/Smilies/SmileyCategories.php:20
 msgid "Food, Alcohol"
-msgstr ""
+msgstr "کھانا اور الکحل"
 
 #: system/src/Smilies/SmileyCategories.php:21
 msgid "Gestures"
-msgstr ""
+msgstr "اشارے"
 
 #: system/src/Smilies/SmileyCategories.php:22
 msgid "Holidays"
-msgstr ""
+msgstr "تہوار"
 
 #: system/src/Smilies/SmileyCategories.php:23
 msgid "Love"
-msgstr ""
+msgstr "محبت"
 
 #: system/src/Smilies/SmileyCategories.php:24
 msgid "Miscellaneous"
-msgstr ""
+msgstr "متفرق"
 
 #: system/src/Smilies/SmileyCategories.php:25
 msgid "Music, Dancing"
-msgstr ""
+msgstr "موسیقی اور رقص"
 
 #: system/src/Smilies/SmileyCategories.php:26
 msgid "Sports"
-msgstr ""
+msgstr "کھیل"
 
 #: system/src/Smilies/SmileyCategories.php:27
 msgid "Technology"
-msgstr ""
+msgstr "ٹیکنالوجی"
 
 #: system/src/Smilies/SmileyPicker.php:52
 msgid "My smilies"
-msgstr ""
+msgstr "میری اسمائلیز"
 
 #: system/src/Smilies/SmileyPicker.php:55
 msgid "Simple"
-msgstr ""
+msgstr "سادہ"
 
 #: system/src/Smilies/SmileyPicker.php:72
 msgid "For administration"
-msgstr ""
+msgstr "انتظامیہ کے لیے"
 
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
-msgstr ""
+msgstr "آسان چینی"
 
 #: system/src/System/i18n/LanguageName.php:72
 msgid "Traditional Chinese"
-msgstr ""
+msgstr "روایتی چینی"
 
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
-msgstr ""
+msgstr "منٹ (زیادہ سے زیادہ 60)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:43
 msgid "Hours (24 max.)"
-msgstr ""
+msgstr "گھنٹے (زیادہ سے زیادہ 24)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:44
 msgid "Days (30 max.)"
-msgstr ""
+msgstr "دن (زیادہ سے زیادہ 30)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:45
 msgid "Till cancel"
-msgstr ""
+msgstr "ختم کیے جانے تک"
 
 #: system/src/Users/Bans/BanKind.php:31
 msgid "Full block"
-msgstr ""
+msgstr "مکمل پابندی"
 
 #: system/src/Users/Bans/BanKind.php:32
 msgid "Private messages"
-msgstr ""
+msgstr "ذاتی پیغامات"
 
 #: system/src/Users/Bans/BanManager.php:54
 msgid "Reason not specified"
-msgstr ""
+msgstr "وجہ درج نہیں ہے"
 
 #: system/src/Users/Bans/BanManager.php:61
 msgid "There is no required data"
-msgstr ""
+msgstr "ضروری ڈیٹا موجود نہیں ہے"
 
 #: system/src/Users/Bans/BanManager.php:65
 msgid "You have no rights to ban in this section"
-msgstr ""
+msgstr "آپ کو اس سیکشن میں پابندی لگانے کی اجازت نہیں ہے"
 
 #: system/src/Users/Bans/BanManager.php:69
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:183
 msgid "You do not have enough rights to ban this user"
-msgstr ""
+msgstr "آپ کو اس صارف پر پابندی لگانے کی اجازت نہیں ہے"
 
 #: system/src/Users/Bans/BanManager.php:73
 msgid "Ban already active"
-msgstr ""
+msgstr "پابندی پہلے سے فعال ہے"
 
 #: system/src/Users/Bans/BanManager.php:84
 msgid "Ban"
-msgstr ""
+msgstr "پابندی"
 
 #: system/src/Users/Bans/BanManager.php:107
 msgid "Ban not active"
-msgstr ""
+msgstr "پابندی فعال نہیں ہے"
 
 #: system/src/Users/Gender.php:27
 msgid "Man"
-msgstr ""
+msgstr "مرد"
 
 #: system/src/Users/Gender.php:28
 msgid "Woman"
-msgstr ""
+msgstr "عورت"
 
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
-msgstr ""
+msgstr "عرفی نام میں کم از کم ایک حرف یا ہندسہ ہونا چاہیے"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
-msgstr ""
+msgstr "سائٹ پر کہیں"
 
 #: system/src/Utils/DurationFormatter.php:27
 msgid "Day"
 msgid_plural "Days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "دن"
+msgstr[1] "دن"
 
 #: system/src/Validator/RuleCompiler.php:76
 #: system/src/Validator/RuleFactories/NotEmptyRuleFactory.php:24
 msgid "Value is required and can't be empty"
-msgstr ""
+msgstr "قدر درج کرنا ضروری ہے، اسے خالی نہیں چھوڑ سکتے"
 
 #: system/src/Validator/RuleFactories/BetweenRuleFactory.php:29
 msgid "The input is not between '%min%' and '%max%', inclusively"
-msgstr ""
+msgstr "قدر '%min%' اور '%max%' کے درمیان ہونی چاہیے، دونوں حدیں شامل ہیں"
 
 #: system/src/Validator/RuleFactories/EmailAddressRuleFactory.php:32
 msgid "The input is not a valid email address. Use the basic format local-part@hostname"
-msgstr ""
+msgstr "ای میل پتہ درست نہیں ہے۔ بنیادی فارمیٹ local-part@hostname استعمال کریں"
 
 #: system/src/Validator/RuleFactories/IdenticalRuleFactory.php:28
 msgid "The two given tokens do not match"
-msgstr ""
+msgstr "دونوں دیے گئے ٹوکن ایک دوسرے سے نہیں ملتے"
 
 #: system/src/Validator/RuleFactories/PatternRuleFactory.php:31
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:33
 #: system/src/Validator/RuleFactories/WebAddressRuleFactory.php:31
 msgid "Invalid type given. String expected"
-msgstr ""
+msgstr "غلط قسم دی گئی ہے۔ اسٹرنگ درکار ہے"
 
 #: system/src/Validator/RuleFactories/PatternRuleFactory.php:32
 msgid "The input does not match the expected format"
-msgstr ""
+msgstr "درج کردہ قدر مطلوبہ فارمیٹ سے نہیں ملتی"
 
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:37
 #, php-format
 msgid "The input is less than %min% characters long"
-msgstr ""
+msgstr "درج کردہ قدر %min% حروف سے چھوٹی ہے"
 
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:38
 #, php-format
 msgid "The input is more than %max% characters long"
-msgstr ""
+msgstr "درج کردہ قدر %max% حروف سے بڑی ہے"
 
 #: system/src/Validator/RuleFactories/WebAddressRuleFactory.php:33
 msgid "Enter a full address that starts with http:// or https://"
-msgstr ""
+msgstr "http:// یا https:// سے شروع ہونے والا مکمل پتہ درج کریں"
 
 #: system/src/Validator/Rules/Ban.php:31
 msgid "You have a ban"
-msgstr ""
+msgstr "آپ پر پابندی ہے"
 
 #: system/src/Validator/Rules/Flood.php:28
 #, php-format
 msgid "You cannot add the message so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "آپ بہت تیزی سے پیغامات بھیج رہے ہیں۔ %value% سیکنڈ انتظار کریں۔"
 
 #: system/src/Validator/Rules/InArray.php:36
 msgid "The input was not found in the haystack"
-msgstr ""
+msgstr "درج کردہ قدر فہرست میں نہیں ملی"
 
 #: system/src/Validator/Rules/ModelExists.php:34
 msgid "No record matching the input was found"
-msgstr ""
+msgstr "درج کردہ قدر سے ملتا ہوا کوئی ریکارڈ نہیں ملا"
 
 #: system/src/Validator/Rules/ModelNotExists.php:34
 msgid "A record matching the input was found"
-msgstr ""
+msgstr "درج کردہ قدر سے ملتا ہوا ریکارڈ موجود ہے"
 
 #: system/src/Validator/Rules/MxRecord.php:29
 #, php-format
 msgid "'%hostname%' does not appear to have any valid MX or A records for the email address"
-msgstr ""
+msgstr "ای میل پتے کے لیے '%hostname%' کا کوئی درست MX یا A ریکارڈ نہیں ملا"
 
 #: themes/default/templates/admin/components/topbar.twig:9
 #: themes/default/templates/admin/components/topbar.twig:54
 msgid "Set Light Theme"
-msgstr ""
+msgstr "روشن تھیم لگائیں"
 
 #: themes/default/templates/admin/components/topbar.twig:9
 #: themes/default/templates/admin/components/topbar.twig:53
 msgid "Set Dark Theme"
-msgstr ""
+msgstr "گہری تھیم لگائیں"
 
 #: themes/default/templates/admin/components/topbar.twig:24
 #: themes/default/templates/components/site-preferences.twig:5
 msgid "Select language"
-msgstr ""
+msgstr "زبان منتخب کریں"
 
 #: themes/default/templates/admin/components/topbar.twig:62
 #: themes/default/templates/admin/components/topbar.twig:63
@@ -1485,7 +1485,7 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:20
 #: themes/default/templates/components/toasts.twig:6
 msgid "Notifications"
-msgstr ""
+msgstr "اطلاعات"
 
 #: themes/default/templates/admin/components/topbar.twig:98
 #: themes/default/templates/components/site-topbar.twig:67
@@ -1495,77 +1495,77 @@ msgstr ""
 #: modules/johncms/admin/templates/logout-dialog.twig:12
 #: modules/johncms/profile/templates/public/account.twig:93
 msgid "Exit"
-msgstr ""
+msgstr "سائن آؤٹ کریں"
 
 #: themes/default/templates/admin/components/ui/editor.twig:16
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:18
 msgid "Please wait..."
-msgstr ""
+msgstr "براہ کرم انتظار کریں…"
 
 #: themes/default/templates/admin/components/ui/editor.twig:17
 #: themes/default/templates/components/editor.twig:28
 msgid "Wait for the image upload to finish."
-msgstr ""
+msgstr "تصویر کا اپ لوڈ مکمل ہونے کا انتظار کریں۔"
 
 #: themes/default/templates/admin/components/ui/editor.twig:18
 #: themes/default/templates/components/editor.twig:29
 msgid "The uploaded image could not be attached. Remove it and upload it again."
-msgstr ""
+msgstr "اپ لوڈ کردہ تصویر منسلک نہیں ہو سکی۔ اسے ہٹا کر دوبارہ اپ لوڈ کریں۔"
 
 #: themes/default/templates/admin/components/ui/editor.twig:19
 #: themes/default/templates/components/editor.twig:30
 msgid "Could not load the editor. You can edit the HTML below."
-msgstr ""
+msgstr "ایڈیٹر لوڈ نہیں ہو سکا۔ آپ نیچے HTML میں ترمیم کر سکتے ہیں۔"
 
 #: themes/default/templates/admin/components/ui/editor.twig:25
 #: themes/default/templates/components/editor.twig:36
 #: themes/default/templates/pages/comment-edit.twig:33
 msgid "Text"
-msgstr ""
+msgstr "متن"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:9
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
-msgstr ""
+msgstr "کوڈ نہیں بن سکا۔ دوبارہ کوشش کریں یا نام سے ربط ختم کر کے کوڈ خود درج کریں۔"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Disconnect from name"
-msgstr ""
+msgstr "نام سے ربط ختم کریں"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:14
 msgid "Link to name"
-msgstr ""
+msgstr "نام سے منسلک کریں"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:21
 msgid "Generate code from name"
-msgstr ""
+msgstr "نام سے کوڈ بنائیں"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:26
 msgid "Updating the code..."
-msgstr ""
+msgstr "کوڈ اپ ڈیٹ ہو رہا ہے…"
 
 #: themes/default/templates/admin/pages/result.twig:21
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
-msgstr ""
+msgstr "واپس"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
 msgid "Verification code"
-msgstr ""
+msgstr "تصدیقی کوڈ"
 
 #: themes/default/templates/components/captcha/image.twig:11
 msgid "Enter verification code"
-msgstr ""
+msgstr "تصدیقی کوڈ درج کریں"
 
 #: themes/default/templates/components/captcha/image.twig:23
 msgid "If you cannot see the image code, enable graphics in your browser and refresh this page"
-msgstr ""
+msgstr "اگر تصویر کا کوڈ دکھائی نہیں دے رہا تو براؤزر میں تصاویر دکھانا فعال کریں اور صفحہ دوبارہ لوڈ کریں"
 
 #: themes/default/templates/components/comments/comment.twig:11
 #: themes/default/templates/components/comments/comment.twig:37
 #: themes/default/templates/components/comments/discussion.twig:49
 msgid "Unknown author"
-msgstr ""
+msgstr "نامعلوم مصنف"
 
 #: themes/default/templates/components/comments/comment.twig:15
 #: themes/default/templates/components/user-row.twig:16
@@ -1573,15 +1573,15 @@ msgstr ""
 #: modules/johncms/album/templates/public/components/owner.twig:23
 #: modules/johncms/forum/templates/public/components/message.twig:16
 msgid "Online"
-msgstr ""
+msgstr "آن لائن"
 
 #: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited by %s, %s"
-msgstr ""
+msgstr "%s نے %s کو ترمیم کی"
 
 #: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited"
-msgstr ""
+msgstr "ترمیم شدہ"
 
 #: themes/default/templates/components/comments/comment.twig:36
 #: themes/default/templates/components/comments/discussion.twig:48
@@ -1592,18 +1592,18 @@ msgstr ""
 #: modules/johncms/guestbook/templates/public/components/entry.twig:32
 #: modules/johncms/guestbook/templates/public/index.twig:37
 msgid "In answer to:"
-msgstr ""
+msgstr "اس کے جواب میں:"
 
 #: themes/default/templates/components/comments/comment.twig:53
 #: themes/default/templates/components/style-guide/examples/button-states.twig:20
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:4
 msgid "Reply"
-msgstr ""
+msgstr "جواب دیں"
 
 #: themes/default/templates/components/comments/comment.twig:59
 #: modules/johncms/guestbook/templates/public/components/entry.twig:58
 msgid "Quote"
-msgstr ""
+msgstr "اقتباس دیں"
 
 #: themes/default/templates/components/comments/comment.twig:80
 #: themes/default/templates/components/comments/comment.twig:85
@@ -1614,442 +1614,442 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/controls.twig:13
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:15
 msgid "Delete"
-msgstr ""
+msgstr "حذف کریں"
 
 #: themes/default/templates/components/comments/comment.twig:96
 msgid "All of the author"
-msgstr ""
+msgstr "مصنف کے تمام تبصرے"
 
 #: themes/default/templates/components/comments/discussion.twig:53
 msgid "Do not answer this comment"
-msgstr ""
+msgstr "جواب منسوخ کریں"
 
 #: themes/default/templates/components/comments/discussion.twig:68
 msgid "Send"
-msgstr ""
+msgstr "بھیجیں"
 
 #: themes/default/templates/components/confirm-dialog.twig:12
 #: themes/default/templates/emails/confirm-email-change.twig:22
 #: themes/default/templates/emails/registration.twig:27
 msgid "Confirm"
-msgstr ""
+msgstr "تصدیق کریں"
 
 #: themes/default/templates/components/confirm-dialog.twig:21
 #: themes/default/templates/pages/comment-edit.twig:41
 msgid "Cancel"
-msgstr ""
+msgstr "منسوخ کریں"
 
 #: themes/default/templates/components/debug.twig:18
 msgid "Sql query log"
-msgstr ""
+msgstr "SQL کوئری لاگ"
 
 #: themes/default/templates/components/debug.twig:27
 msgid "Query"
-msgstr ""
+msgstr "کوئری"
 
 #: themes/default/templates/components/debug.twig:28
 msgid "Bindings"
-msgstr ""
+msgstr "بائنڈنگز"
 
 #: themes/default/templates/components/debug.twig:29
 msgid "Time"
-msgstr ""
+msgstr "دورانیہ"
 
 #: themes/default/templates/components/editor.twig:24
 msgid "Smilies"
-msgstr ""
+msgstr "اسمائلیز"
 
 #: themes/default/templates/components/editor.twig:25
 msgid "Loading the smilies…"
-msgstr ""
+msgstr "اسمائلیز لوڈ ہو رہی ہیں…"
 
 #: themes/default/templates/components/editor.twig:26
 msgid "Could not load the smilies. Try again later."
-msgstr ""
+msgstr "اسمائلیز لوڈ نہیں ہو سکیں۔ بعد میں دوبارہ کوشش کریں۔"
 
 #: themes/default/templates/components/editor.twig:27
 msgid "No smilies yet."
-msgstr ""
+msgstr "ابھی کوئی اسمائلی نہیں ہے۔"
 
 #: themes/default/templates/components/external-providers.twig:11
 msgid "Or sign in with"
-msgstr ""
+msgstr "یا اس سے سائن ان کریں"
 
 #: themes/default/templates/components/impersonation-banner.twig:11
 msgid "You are browsing the site as %s."
-msgstr ""
+msgstr "آپ %s کے طور پر سائٹ دیکھ رہے ہیں۔"
 
 #: themes/default/templates/components/impersonation-banner.twig:15
 msgid "Return to my account"
-msgstr ""
+msgstr "میرے اکاؤنٹ پر واپس جائیں"
 
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
-msgstr ""
+msgstr "لنک کاپی کریں"
 
 #: themes/default/templates/components/message-link.twig:12
 #: themes/default/templates/components/share.twig:21
 msgid "Link copied"
-msgstr ""
+msgstr "لنک کاپی ہو گیا"
 
 #: themes/default/templates/components/message-link.twig:12
 #: themes/default/templates/components/share.twig:22
 msgid "Could not copy the link."
-msgstr ""
+msgstr "لنک کاپی نہیں ہو سکا۔"
 
 #: themes/default/templates/components/moderator-meta-list.twig:19
 #: modules/johncms/profile/templates/public/view.twig:300
 msgid "Through a proxy"
-msgstr ""
+msgstr "پراکسی کے ذریعے"
 
 #: themes/default/templates/components/moderator-meta-list.twig:23
 msgid "Browser"
-msgstr ""
+msgstr "براؤزر"
 
 #: themes/default/templates/components/moderator-meta-list.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:20
 msgid "Search by IP"
-msgstr ""
+msgstr "IP سے تلاش کریں"
 
 #: themes/default/templates/components/moderator-meta-list.twig:35
 #: modules/johncms/online/templates/public/components/ip-details.twig:31
 #: modules/johncms/profile/templates/public/view.twig:295
 #: modules/johncms/profile/templates/public/view.twig:303
 msgid "IP Whois"
-msgstr ""
+msgstr "IP Whois"
 
 #: themes/default/templates/components/moderator-meta.twig:16
 #: modules/johncms/profile/templates/public/view.twig:283
 msgid "Technical data"
-msgstr ""
+msgstr "تکنیکی معلومات"
 
 #: themes/default/templates/components/pagination.twig:13
 msgid "Showing %1$s–%2$s of %3$s"
-msgstr ""
+msgstr "%3$s میں سے %1$s–%2$s دکھائے جا رہے ہیں"
 
 #: themes/default/templates/components/pagination.twig:23
 #: themes/default/templates/components/pagination.twig:26
 msgid "Previous page"
-msgstr ""
+msgstr "پچھلا صفحہ"
 
 #: themes/default/templates/components/pagination.twig:33
 #: themes/default/templates/components/pagination.twig:36
 msgid "Next page"
-msgstr ""
+msgstr "اگلا صفحہ"
 
 #: themes/default/templates/components/post-menu.twig:17
 msgid "More actions"
-msgstr ""
+msgstr "مزید کارروائیاں"
 
 #: themes/default/templates/components/reactions/bar.twig:19
 msgid "The reaction was not saved. Try again."
-msgstr ""
+msgstr "ردعمل محفوظ نہیں ہو سکا۔ دوبارہ کوشش کریں۔"
 
 #: themes/default/templates/components/reactions/bar.twig:43
 msgid "Show one more reaction"
 msgid_plural "Show %d more reactions"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ایک اور ردعمل دکھائیں"
+msgstr[1] "%d مزید ردعمل دکھائیں"
 
 #: themes/default/templates/components/reactions/bar.twig:47
 msgid "Add a reaction"
-msgstr ""
+msgstr "ردعمل شامل کریں"
 
 #: themes/default/templates/components/reactions/reactors.twig:19
 msgid "Deleted account"
-msgstr ""
+msgstr "حذف شدہ اکاؤنٹ"
 
 #: themes/default/templates/components/reactions/reactors.twig:26
 msgid "Show more"
-msgstr ""
+msgstr "مزید دکھائیں"
 
 #: themes/default/templates/components/reactions/reactors.twig:30
 msgid "Nobody yet"
-msgstr ""
+msgstr "ابھی کوئی نہیں"
 
 #: themes/default/templates/components/share.twig:16
 msgid "Odnoklassniki"
-msgstr ""
+msgstr "Odnoklassniki"
 
 #: themes/default/templates/components/share.twig:23
 #: themes/default/templates/components/share.twig:25
 msgid "Share"
-msgstr ""
+msgstr "شیئر کریں"
 
 #: themes/default/templates/components/sidebar-main-menu.twig:10
 #: themes/default/templates/components/site-topbar.twig:4
 #: themes/default/templates/layouts/default.twig:19
 msgid "Menu"
-msgstr ""
+msgstr "مینو"
 
 #: themes/default/templates/components/sidebar-user-menu.twig:6
 #: themes/default/templates/components/site-topbar.twig:73
 #: modules/johncms/forum/templates/public/topic.twig:329
 #: modules/johncms/homepage/templates/public/index.twig:31
 msgid "Log In"
-msgstr ""
+msgstr "سائن ان کریں"
 
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
-msgstr ""
+msgstr "ہم سائٹ بہتر بنانے کے لیے کوکیز استعمال کرتے ہیں۔ سائٹ کا استعمال جاری رکھ کر آپ ہماری %sرازداری کی پالیسی%s سے اتفاق کرتے ہیں۔"
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
-msgstr ""
+msgstr "قبول کریں"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
-msgstr ""
+msgstr "رازداری کی پالیسی"
 
 #: themes/default/templates/components/site-footer.twig:4
 msgid "Terms of Use"
-msgstr ""
+msgstr "استعمال کی شرائط"
 
 #: themes/default/templates/components/site-footer.twig:5
 msgid "Personal Data Processing Policy"
-msgstr ""
+msgstr "ذاتی ڈیٹا کی پروسیسنگ کی پالیسی"
 
 #: themes/default/templates/components/site-footer.twig:6
 msgid "Cookie Policy"
-msgstr ""
+msgstr "کوکی پالیسی"
 
 #: themes/default/templates/components/site-footer.twig:22
 #: themes/default/templates/components/style-guide/examples/badges.twig:10
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
-msgstr ""
+msgstr "معلومات"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"
-msgstr ""
+msgstr "%s سے چلنے والی سائٹ"
 
 #: themes/default/templates/components/site-preferences.twig:32
 msgid "Theme"
-msgstr ""
+msgstr "تھیم"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "Light theme"
-msgstr ""
+msgstr "روشن تھیم"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "Dark theme"
-msgstr ""
+msgstr "گہری تھیم"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "System theme"
-msgstr ""
+msgstr "سسٹم تھیم"
 
 #: themes/default/templates/components/style-guide/example.twig:8
 msgid "Markup"
-msgstr ""
+msgstr "مارک اپ"
 
 #: themes/default/templates/components/style-guide/examples/album-tiles.twig:7
 msgid "Photo unavailable"
-msgstr ""
+msgstr "تصویر دستیاب نہیں ہے"
 
 #: themes/default/templates/components/style-guide/examples/album-tiles.twig:15
 msgid "Password protected album"
-msgstr ""
+msgstr "پاس ورڈ سے محفوظ البم"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:8
 #: themes/default/templates/components/style-guide/examples/forms.twig:15
 #: themes/default/templates/components/style-guide/examples/tables.twig:15
 msgid "Published"
-msgstr ""
+msgstr "شائع شدہ"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:9
 #: themes/default/templates/components/style-guide/examples/forms.twig:16
 #: themes/default/templates/components/style-guide/examples/tables.twig:20
 msgid "Draft"
-msgstr ""
+msgstr "مسودہ"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
-msgstr ""
+msgstr "تنبیہ"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
 #: themes/default/templates/pages/style-guide.twig:17
 #: themes/default/templates/pages/style-guide.twig:55
 msgid "Cards"
-msgstr ""
+msgstr "کارڈز"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:4
 #: themes/default/templates/components/style-guide/examples/tables.twig:7
 msgid "Title"
-msgstr ""
+msgstr "عنوان"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:5
 #: themes/default/templates/components/style-guide/examples/content-card.twig:7
 #: themes/default/templates/components/style-guide/examples/empty-state.twig:3
 #: themes/default/templates/components/style-guide/examples/typography.twig:7
 msgid "The text of a page: a description, a hint, a paragraph of help."
-msgstr ""
+msgstr "صفحے کا متن، جیسے وضاحت، اشارہ یا مدد کا پیراگراف۔"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:6
 #: themes/default/templates/components/style-guide/examples/tables.twig:14
 #: themes/default/templates/pages/style-guide.twig:11
 #: themes/default/templates/pages/style-guide.twig:27
 msgid "Typography"
-msgstr ""
+msgstr "ٹائپوگرافی"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:8
 msgid "Additional information"
-msgstr ""
+msgstr "اضافی معلومات"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:3
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "کیا آپ واقعی حذف کرنا چاہتے ہیں؟"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:8
 msgid "Which messages to clear?"
-msgstr ""
+msgstr "کون سے پیغامات صاف کریں؟"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:8
 #: themes/default/templates/components/style-guide/examples/confirm.twig:9
 msgid "Clear"
-msgstr ""
+msgstr "صاف کریں"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:14
 msgid "Older than a week"
-msgstr ""
+msgstr "ایک ہفتے سے پرانے"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:18
 msgid "All of them"
-msgstr ""
+msgstr "سب"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:25
 #: themes/default/templates/pages/comment-edit.twig:42
 msgid "Save"
-msgstr ""
+msgstr "محفوظ کریں"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:27
 #: themes/default/templates/components/style-guide/examples/forms.twig:3
 msgid "Name"
-msgstr ""
+msgstr "نام"
 
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
 msgid "Content cards"
-msgstr ""
+msgstr "مواد کے کارڈز"
 
 #: themes/default/templates/components/style-guide/examples/content-card.twig:6
 #: themes/default/templates/components/style-guide/examples/empty-state.twig:2
 msgid "Nothing to display yet."
-msgstr ""
+msgstr "ابھی دکھانے کے لیے کچھ نہیں ہے۔"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:4
 #: themes/default/templates/components/style-guide/examples/controls.twig:17
 #: themes/default/templates/components/style-guide/examples/controls.twig:18
 msgid "Search"
-msgstr ""
+msgstr "تلاش کریں"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:5
 msgid "Favorites"
-msgstr ""
+msgstr "پسندیدہ"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:7
 msgid "Sorting"
-msgstr ""
+msgstr "ترتیب"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:8
 msgid "by time"
-msgstr ""
+msgstr "وقت کے لحاظ سے"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:9
 msgid "by name"
-msgstr ""
+msgstr "نام کے لحاظ سے"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:14
 msgid "Up"
-msgstr ""
+msgstr "اوپر"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:5
 msgid "A short name displayed on the site."
-msgstr ""
+msgstr "مختصر نام جو سائٹ پر دکھائی دیتا ہے۔"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:8
 msgid "Email"
-msgstr ""
+msgstr "ای میل"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:10
 msgid "Enter a valid email address."
-msgstr ""
+msgstr "درست ای میل پتہ درج کریں۔"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:13
 #: themes/default/templates/components/style-guide/examples/tables.twig:8
 msgid "Status"
-msgstr ""
+msgstr "حالت"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:20
 msgid "Disabled field"
-msgstr ""
+msgstr "غیر فعال خانہ"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:24
 msgid "Description"
-msgstr ""
+msgstr "وضاحت"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:9
 msgid "Copy the include"
-msgstr ""
+msgstr "include کاپی کریں"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:10
 #: modules/johncms/online/templates/public/components/ip-details.twig:13
 msgid "Copied"
-msgstr ""
+msgstr "کاپی ہو گیا"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:11
 msgid "Could not copy the icon markup."
-msgstr ""
+msgstr "آئیکن کا مارک اپ کاپی نہیں ہو سکا۔"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:12
 msgid "Could not load the icons."
-msgstr ""
+msgstr "آئیکنز لوڈ نہیں ہو سکے۔"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:14
 msgid "Search icons"
-msgstr ""
+msgstr "آئیکنز تلاش کریں"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:15
 msgid "Click an icon to copy its Twig markup."
-msgstr ""
+msgstr "آئیکن کے Twig مارک اپ کو کاپی کرنے کے لیے اس پر کلک کریں۔"
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:2
 #: themes/default/templates/components/style-guide/examples/toasts.twig:3
 msgid "Changes saved successfully."
-msgstr ""
+msgstr "تبدیلیاں محفوظ ہو گئیں۔"
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:5
 #: themes/default/templates/components/style-guide/examples/toasts.twig:4
 msgid "This is an informational message."
-msgstr ""
+msgstr "یہ معلوماتی پیغام ہے۔"
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:8
 #: themes/default/templates/components/style-guide/examples/toasts.twig:5
 msgid "Check the entered data before continuing."
-msgstr ""
+msgstr "جاری رکھنے سے پہلے درج کردہ ڈیٹا دیکھیں۔"
 
 #: themes/default/templates/components/style-guide/examples/tables.twig:3
 msgid "Example of a table with a highlighted row."
-msgstr ""
+msgstr "نمایاں سطر والے جدول کی مثال۔"
 
 #: themes/default/templates/components/style-guide/examples/tables.twig:19
 #: themes/default/templates/pages/style-guide.twig:12
 #: themes/default/templates/pages/style-guide.twig:31
 msgid "Buttons"
-msgstr ""
+msgstr "بٹن"
 
 #: themes/default/templates/components/toasts.twig:7
 #: modules/johncms/notifications/templates/public/panel.twig:17
 #: modules/johncms/online/templates/public/layout.twig:32
 msgid "Close"
-msgstr ""
+msgstr "بند کریں"
 
 #: themes/default/templates/emails/changed-email-notification.twig:9
 #: themes/default/templates/emails/changed-email-notification.txt.twig:9
 msgid "Changing email address"
-msgstr ""
+msgstr "ای میل پتہ بدلنا"
 
 #: themes/default/templates/emails/changed-email-notification.twig:12
 #: themes/default/templates/emails/changed-email-notification.txt.twig:12
@@ -2062,232 +2062,232 @@ msgstr ""
 #: themes/default/templates/emails/restore-password.twig:12
 #: themes/default/templates/emails/restore-password.txt.twig:12
 msgid "Hello, %s!"
-msgstr ""
+msgstr "سلام، %s!"
 
 #: themes/default/templates/emails/changed-email-notification.twig:14
 #: themes/default/templates/emails/changed-email-notification.txt.twig:14
 #: themes/default/templates/emails/confirm-email-change.twig:14
 #: themes/default/templates/emails/confirm-email-change.txt.twig:14
 msgid "You have started the process of changing the email address on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "آپ نے <a href=\"%s\">%s</a> ویب سائٹ پر ای میل پتہ بدلنے کا عمل شروع کیا ہے"
 
 #: themes/default/templates/emails/changed-email-notification.twig:17
 #: themes/default/templates/emails/changed-email-notification.txt.twig:16
 msgid "The new email address is:"
-msgstr ""
+msgstr "نیا ای میل پتہ:"
 
 #: themes/default/templates/emails/changed-email-notification.twig:20
 #: themes/default/templates/emails/changed-email-notification.txt.twig:18
 msgid "If you have not started the procedure for changing email, please contact us in any way convenient for you."
-msgstr ""
+msgstr "اگر آپ نے ای میل بدلنے کا عمل شروع نہیں کیا تو کسی بھی آسان طریقے سے ہم سے رابطہ کریں۔"
 
 #: themes/default/templates/emails/confirm-email-change.twig:9
 #: themes/default/templates/emails/confirm-email-change.txt.twig:9
 msgid "Confirm email change"
-msgstr ""
+msgstr "ای میل کی تبدیلی کی تصدیق کریں"
 
 #: themes/default/templates/emails/confirm-email-change.twig:17
 #: themes/default/templates/emails/confirm-email-change.txt.twig:16
 msgid "To continue please click the confirm button"
-msgstr ""
+msgstr "جاری رکھنے کے لیے تصدیق کے بٹن پر کلک کریں"
 
 #: themes/default/templates/emails/confirm-email-change.twig:26
 #: themes/default/templates/emails/confirm-email-change.txt.twig:20
 msgid "If you have not registered on our site, please ignore this email."
-msgstr ""
+msgstr "اگر آپ نے ہماری سائٹ پر رجسٹریشن نہیں کی تو اس ای میل کو نظر انداز کریں۔"
 
 #: themes/default/templates/emails/contact-message.twig:11
 #: themes/default/templates/emails/contact-message.txt.twig:11
 msgid "New message from the contact form"
-msgstr ""
+msgstr "رابطہ فارم سے نیا پیغام"
 
 #: themes/default/templates/emails/contact-message.twig:15
 #: themes/default/templates/emails/contact-message.txt.twig:14
 msgid "A new message has been sent through the contact form on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "<a href=\"%s\">%s</a> ویب سائٹ کے رابطہ فارم سے نیا پیغام بھیجا گیا ہے"
 
 #: themes/default/templates/emails/contact-message.twig:18
 #: themes/default/templates/emails/contact-message.txt.twig:16
 msgid "Sender:"
-msgstr ""
+msgstr "بھیجنے والا:"
 
 #: themes/default/templates/emails/contact-message.twig:19
 #: themes/default/templates/emails/contact-message.txt.twig:17
 msgid "E-mail:"
-msgstr ""
+msgstr "ای میل:"
 
 #: themes/default/templates/emails/contact-message.twig:31
 #: themes/default/templates/emails/contact-message.txt.twig:21
 msgid "Open in admin panel"
-msgstr ""
+msgstr "ایڈمن پینل میں کھولیں"
 
 #: themes/default/templates/emails/layout.twig:122
 #: themes/default/templates/emails/layout.txt.twig:18
 msgid "The email is generated automatically. Please don't answer it. <br> To contact us, use the contact information on our website."
-msgstr ""
+msgstr "یہ ای میل خود بخود بھیجی گئی ہے۔ اس کا جواب نہ دیں۔ <br> ہم سے رابطے کے لیے ہماری ویب سائٹ پر دی گئی معلومات استعمال کریں۔"
 
 #: themes/default/templates/emails/registration.twig:15
 #: themes/default/templates/emails/registration.txt.twig:15
 msgid "You have successfully registered on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "آپ نے <a href=\"%s\">%s</a> ویب سائٹ پر کامیابی سے رجسٹریشن کر لی ہے"
 
 #: themes/default/templates/emails/registration.twig:18
 #: themes/default/templates/emails/registration.txt.twig:17
 #: themes/default/templates/emails/restore-password-complete.twig:18
 #: themes/default/templates/emails/restore-password-complete.txt.twig:17
 msgid "Your login:"
-msgstr ""
+msgstr "آپ کا صارف نام:"
 
 #: themes/default/templates/emails/registration.twig:19
 #: themes/default/templates/emails/registration.txt.twig:18
 #: themes/default/templates/emails/restore-password-complete.twig:19
 #: themes/default/templates/emails/restore-password-complete.txt.twig:18
 msgid "Your password:"
-msgstr ""
+msgstr "آپ کا پاس ورڈ:"
 
 #: themes/default/templates/emails/registration.twig:19
 #: themes/default/templates/emails/registration.txt.twig:18
 msgid "The one you specified when registering"
-msgstr ""
+msgstr "وہی جو آپ نے رجسٹریشن کے وقت درج کیا تھا"
 
 #: themes/default/templates/emails/registration.twig:22
 #: themes/default/templates/emails/registration.txt.twig:20
 msgid "To activate your account, please confirm your registration on the %s website."
-msgstr ""
+msgstr "اپنا اکاؤنٹ فعال کرنے کے لیے %s ویب سائٹ پر رجسٹریشن کی تصدیق کریں۔"
 
 #: themes/default/templates/emails/registration.twig:31
 #: themes/default/templates/emails/registration.txt.twig:24
 msgid "If you have not registered on our site, please ignore this email. In this case, the account will not be activated and will be automatically deleted."
-msgstr ""
+msgstr "اگر آپ نے ہماری سائٹ پر رجسٹریشن نہیں کی تو اس ای میل کو نظر انداز کریں۔ اس صورت میں اکاؤنٹ فعال نہیں ہو گا اور خود بخود حذف ہو جائے گا۔"
 
 #: themes/default/templates/emails/restore-password-complete.twig:10
 #: themes/default/templates/emails/restore-password-complete.txt.twig:10
 #: themes/default/templates/emails/restore-password.twig:9
 #: themes/default/templates/emails/restore-password.txt.twig:9
 msgid "Password recovery"
-msgstr ""
+msgstr "پاس ورڈ کی بحالی"
 
 #: themes/default/templates/emails/restore-password-complete.twig:15
 #: themes/default/templates/emails/restore-password-complete.txt.twig:15
 msgid "You have changed your password on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "آپ نے <a href=\"%s\">%s</a> ویب سائٹ پر اپنا پاس ورڈ بدل دیا ہے"
 
 #: themes/default/templates/emails/restore-password-complete.twig:22
 #: themes/default/templates/emails/restore-password-complete.txt.twig:20
 msgid "After logging in, you can change your password to new one."
-msgstr ""
+msgstr "سائن ان کرنے کے بعد آپ نیا پاس ورڈ مقرر کر سکتے ہیں۔"
 
 #: themes/default/templates/emails/restore-password.twig:14
 #: themes/default/templates/emails/restore-password.txt.twig:14
 msgid "You start process of password recovery on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "آپ نے <a href=\"%s\">%s</a> ویب سائٹ پر پاس ورڈ بحال کرنے کا عمل شروع کیا ہے"
 
 #: themes/default/templates/emails/restore-password.twig:17
 #: themes/default/templates/emails/restore-password.txt.twig:16
 msgid "In order to recover your password, you must click on the link:"
-msgstr ""
+msgstr "پاس ورڈ بحال کرنے کے لیے اس لنک پر کلک کریں:"
 
 #: themes/default/templates/emails/restore-password.twig:22
 msgid "Restore"
-msgstr ""
+msgstr "پاس ورڈ بحال کریں"
 
 #: themes/default/templates/emails/restore-password.twig:25
 #: themes/default/templates/emails/restore-password.txt.twig:20
 msgid "Link valid for 1 hour"
-msgstr ""
+msgstr "لنک 1 گھنٹے تک کارآمد ہے"
 
 #: themes/default/templates/emails/restore-password.twig:27
 #: themes/default/templates/emails/restore-password.txt.twig:22
 msgid "If you receive this mail by mistake, just ignore this letter"
-msgstr ""
+msgstr "اگر یہ ای میل آپ کو غلطی سے ملی ہے تو اسے نظر انداز کریں"
 
 #: themes/default/templates/layouts/base.twig:83
 msgid "Download"
-msgstr ""
+msgstr "ڈاؤن لوڈ کریں"
 
 #: themes/default/templates/layouts/base.twig:84
 msgid "Loading image…"
-msgstr ""
+msgstr "تصویر لوڈ ہو رہی ہے…"
 
 #: themes/default/templates/layouts/base.twig:85
 msgid "The image could not be loaded."
-msgstr ""
+msgstr "تصویر لوڈ نہیں ہو سکی۔"
 
 #: themes/default/templates/layouts/default.twig:17
 msgid "Skip to content"
-msgstr ""
+msgstr "مواد پر جائیں"
 
 #: themes/default/templates/layouts/default.twig:22
 #: themes/default/templates/layouts/default.twig:45
 msgid "Close menu"
-msgstr ""
+msgstr "مینو بند کریں"
 
 #: themes/default/templates/layouts/default.twig:80
 msgid "Scroll page"
-msgstr ""
+msgstr "صفحہ اسکرول کریں"
 
 #: themes/default/templates/layouts/default.twig:98
 #: modules/johncms/online/templates/public/layout.twig:41
 msgid "Loading"
-msgstr ""
+msgstr "لوڈ ہو رہا ہے"
 
 #: themes/default/templates/pages/external-auth-profile.twig:18
 msgid "Almost done. Choose a username to finish creating your account."
-msgstr ""
+msgstr "تقریباً مکمل ہے۔ اکاؤنٹ بنانا مکمل کرنے کے لیے صارف نام منتخب کریں۔"
 
 #: themes/default/templates/pages/external-auth-profile.twig:23
 msgid "Username"
-msgstr ""
+msgstr "صارف نام"
 
 #: themes/default/templates/pages/external-auth-profile.twig:31
 msgid "E-mail"
-msgstr ""
+msgstr "ای میل"
 
 #: themes/default/templates/pages/external-auth-profile.twig:39
 msgid "Continue"
-msgstr ""
+msgstr "جاری رکھیں"
 
 #: themes/default/templates/pages/style-guide.twig:8
 msgid "Basic components of the public theme, rendered with the same styles as the site."
-msgstr ""
+msgstr "عوامی تھیم کے بنیادی اجزا، سائٹ کی اسٹائلز کے ساتھ دکھائے گئے ہیں۔"
 
 #: themes/default/templates/pages/style-guide.twig:10
 #: themes/default/templates/pages/style-guide.twig:23
 msgid "Colors"
-msgstr ""
+msgstr "رنگ"
 
 #: themes/default/templates/pages/style-guide.twig:13
 #: themes/default/templates/pages/style-guide.twig:37
 msgid "Icons"
-msgstr ""
+msgstr "آئیکنز"
 
 #: themes/default/templates/pages/style-guide.twig:14
 #: themes/default/templates/pages/style-guide.twig:41
 msgid "Forms"
-msgstr ""
+msgstr "فارم"
 
 #: themes/default/templates/pages/style-guide.twig:15
 #: themes/default/templates/pages/style-guide.twig:45
 msgid "Messages"
-msgstr ""
+msgstr "پیغامات"
 
 #: themes/default/templates/pages/style-guide.twig:16
 #: themes/default/templates/pages/style-guide.twig:51
 msgid "Badges"
-msgstr ""
+msgstr "بیجز"
 
 #: themes/default/templates/pages/style-guide.twig:18
 #: themes/default/templates/pages/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "جدول"
 
 #: themes/default/templates/pages/style-guide.twig:19
 #: themes/default/templates/pages/style-guide.twig:67
 msgid "Pagination"
-msgstr ""
+msgstr "صفحہ بندی"
 
 #: themes/default/templates/pages/style-guide.twig:20
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
-msgstr ""
+msgstr "ڈراپ ڈاؤن مینو"
 

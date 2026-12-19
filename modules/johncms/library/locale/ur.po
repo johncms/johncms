@@ -46,11 +46,11 @@ msgstr ""
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:34
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:41
 msgid "Library"
-msgstr ""
+msgstr "لائبریری"
 
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:78
 msgid "Articles do not exist"
-msgstr ""
+msgstr "مضامین موجود نہیں ہیں"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:63
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:78
@@ -59,50 +59,50 @@ msgstr ""
 #: modules/johncms/library/templates/public/articles.twig:58
 #: modules/johncms/library/templates/public/components/section-card.twig:29
 msgid "Write Article"
-msgstr ""
+msgstr "مضمون لکھیں"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:65
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:44
 msgid "Access denied"
-msgstr ""
+msgstr "رسائی کی اجازت نہیں ہے"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:123
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:76
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:93
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:84
 msgid "You have not entered the name"
-msgstr ""
+msgstr "آپ نے نام درج نہیں کیا"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "آپ بہت تیزی سے مضامین شامل کر رہے ہیں۔ %value% سیکنڈ انتظار کریں۔"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:95
 msgid "You have not entered text"
-msgstr ""
+msgstr "آپ نے متن درج نہیں کیا"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:142
 msgid "Invalid file format allowed * .txt"
-msgstr ""
+msgstr "فائل کا فارمیٹ درست نہیں ہے۔ صرف *.txt کی اجازت ہے۔"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:149
 msgid "The file is invalid encoding, preferably UTF-8"
-msgstr ""
+msgstr "فائل کی انکوڈنگ درست نہیں ہے۔ ترجیحاً UTF-8 استعمال کریں۔"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
 msgid "The article is saved, but its cover could not be uploaded."
-msgstr ""
+msgstr "مضمون محفوظ ہو گیا، لیکن اس کی سرورق کی تصویر اپ لوڈ نہیں ہو سکی۔"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:205
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
-msgstr ""
+msgstr "مضمون لکھنے کا شکریہ۔ ماڈریٹر کے جائزے کے بعد آپ کا مضمون لائبریری میں شائع ہو گا۔"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:210
 msgid "Article added"
-msgstr ""
+msgstr "مضمون شامل ہو گیا"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:42
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:64
@@ -111,12 +111,12 @@ msgstr ""
 #: modules/johncms/library/templates/public/index.twig:51
 #: modules/johncms/library/templates/public/sections.twig:52
 msgid "Create Section"
-msgstr ""
+msgstr "سیکشن بنائیں"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
 #, php-format
 msgid "Section \"%s\" has been created."
-msgstr ""
+msgstr "«%s» سیکشن بنا دیا گیا۔"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
@@ -131,7 +131,7 @@ msgstr ""
 #: modules/johncms/library/templates/public/premod.twig:58
 #: modules/johncms/library/templates/public/sections.twig:60
 msgid "Delete"
-msgstr ""
+msgstr "حذف کریں"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:41
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:34
@@ -142,99 +142,99 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:46
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Access forbidden"
-msgstr ""
+msgstr "رسائی کی اجازت نہیں ہے"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:55
 #, php-format
 msgid "Article \"%s\" has been deleted."
-msgstr ""
+msgstr "«%s» مضمون حذف کر دیا گیا۔"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:43
 #, php-format
 msgid "Cover image for article \"%s\" has been deleted."
-msgstr ""
+msgstr "«%s» مضمون کی سرورق کی تصویر حذف کر دی گئی۔"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
-msgstr ""
+msgstr "«%s» سیکشن حذف کر دیا گیا۔"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted with all its contents."
-msgstr ""
+msgstr "«%s» سیکشن اس کے تمام مواد سمیت حذف کر دیا گیا۔"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:63
 #, php-format
 msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
-msgstr ""
+msgstr "«%s» سیکشن حذف کر دیا گیا اور اس کا مواد «%s» میں منتقل ہو گیا۔"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:65
 msgid "Choose where the contents of the section go."
-msgstr ""
+msgstr "سیکشن کے مواد کی منزل منتخب کریں۔"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
-msgstr ""
+msgstr "مصنف کا نام"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author last name"
-msgstr ""
+msgstr "مصنف کا خاندانی نام"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:91
 msgid "Date"
-msgstr ""
+msgstr "تاریخ"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:62
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:76
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:127
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
 msgid "Edit Article"
-msgstr ""
+msgstr "مضمون میں ترمیم کریں"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:98
 msgid "Choose a section of articles"
-msgstr ""
+msgstr "مضامین والا سیکشن منتخب کریں"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
-msgstr ""
+msgstr "تبدیلیاں محفوظ ہو گئیں، لیکن سرورق کی تصویر اپ لوڈ نہیں ہو سکی۔"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
 msgid "Changes saved successfully."
-msgstr ""
+msgstr "تبدیلیاں محفوظ ہو گئیں۔"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 msgid "Changes saved. The article is shown once a moderator publishes it."
-msgstr ""
+msgstr "تبدیلیاں محفوظ ہو گئیں۔ ماڈریٹر کی طرف سے شائع ہونے کے بعد مضمون دکھائی دے گا۔"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:43
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:57
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:98
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:99
 msgid "Edit Section"
-msgstr ""
+msgstr "سیکشن میں ترمیم کریں"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:85
 msgid "Choose a section of sections"
-msgstr ""
+msgstr "ذیلی سیکشنز والا سیکشن منتخب کریں"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "The top of the library"
-msgstr ""
+msgstr "لائبریری کے مقبول ترین مضامین"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:38
 #: modules/johncms/library/templates/public/components/toolbar.twig:17
 msgid "Latest comments"
-msgstr ""
+msgstr "تازہ ترین تبصرے"
 
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:43
 #: modules/johncms/library/templates/public/components/toolbar.twig:14
 msgid "New Articles"
-msgstr ""
+msgstr "نئے مضامین"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:43
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:62
@@ -242,328 +242,328 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:103
 #: modules/johncms/library/templates/public/components/toolbar.twig:19
 msgid "Moderation Articles"
-msgstr ""
+msgstr "مضامین کا جائزہ"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
 msgid "The article \"%s\" is published."
-msgstr ""
+msgstr "«%s» مضمون شائع ہو گیا۔"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
-msgstr ""
+msgstr "ڈیٹابیس میں شامل تمام مضامین"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #: modules/johncms/library/templates/public/components/toolbar.twig:15
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
-msgstr ""
+msgstr "تلاش کریں"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
 msgid "The query takes from %d to %d characters."
-msgstr ""
+msgstr "تلاش کی عبارت %d سے %d حروف تک ہونی چاہیے۔"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "اس کے لیے تلاش کے نتائج: %s"
 
 #: modules/johncms/library/src/Application/Controllers/SectionController.php:54
 msgid "Section does not exist"
-msgstr ""
+msgstr "سیکشن موجود نہیں ہے"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:37
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:45
 #: modules/johncms/library/templates/public/article-form.twig:68
 #: modules/johncms/library/templates/public/article.twig:108
 msgid "Tags"
-msgstr ""
+msgstr "ٹیگز"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:47
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The list is empty"
-msgstr ""
+msgstr "فہرست خالی ہے"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:63
 #, php-format
 msgid "Articles tagged: %s"
-msgstr ""
+msgstr "اس ٹیگ والے مضامین: %s"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:39
 #: modules/johncms/library/templates/public/components/toolbar.twig:16
 msgid "Rating articles"
-msgstr ""
+msgstr "مضامین کی درجہ بندی"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:58
 msgid "Most readings"
-msgstr ""
+msgstr "سب سے زیادہ پڑھے گئے"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:59
 msgid "By rating"
-msgstr ""
+msgstr "درجہ بندی کے لحاظ سے"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:60
 msgid "By comments"
-msgstr ""
+msgstr "تبصروں کے لحاظ سے"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
 msgid "Thank you! Your score: %d of 5"
-msgstr ""
+msgstr "شکریہ! آپ کا اسکور: 5 میں سے %d"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:60
 msgid "Choose a score from one to five stars."
-msgstr ""
+msgstr "ایک سے پانچ ستاروں میں سے اسکور منتخب کریں۔"
 
 #: modules/johncms/library/src/Application/Dashboard/LibraryMetricsProvider.php:25
 msgid "articles added today"
-msgstr ""
+msgstr "آج شامل کیے گئے مضامین"
 
 #: modules/johncms/library/src/Application/Dashboard/ModerationAttentionProvider.php:34
 #: modules/johncms/library/src/Application/Notifications/ModerationNotificationProvider.php:33
 msgid "Articles on moderation"
-msgstr ""
+msgstr "جائزے کے منتظر مضامین"
 
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
-msgstr ""
+msgstr "لائبریری بند ہے"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
-msgstr ""
+msgstr "لائبریری پڑھیں"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:40
 msgid "Manage the sections and the articles"
-msgstr ""
+msgstr "سیکشنز اور مضامین کا نظم کریں"
 
 #: modules/johncms/library/src/Install/Installer.php:35
 msgid "Programming"
-msgstr ""
+msgstr "پروگرامنگ"
 
 #: modules/johncms/library/src/Install/Installer.php:36
 msgid "Articles and guides on development"
-msgstr ""
+msgstr "ڈیولپمنٹ پر مضامین اور رہنما"
 
 #: modules/johncms/library/src/Install/Installer.php:38
 msgid "Materials on the PHP language"
-msgstr ""
+msgstr "PHP زبان سے متعلق مواد"
 
 #: modules/johncms/library/src/Install/Installer.php:40
 msgid "Materials on JavaScript"
-msgstr ""
+msgstr "JavaScript سے متعلق مواد"
 
 #: modules/johncms/library/src/Install/Installer.php:41
 msgid "Prose"
-msgstr ""
+msgstr "نثر"
 
 #: modules/johncms/library/src/Install/Installer.php:42
 msgid "Short stories and essays"
-msgstr ""
+msgstr "مختصر کہانیاں اور مضامین"
 
 #: modules/johncms/library/src/Install/Installer.php:43
 msgid "User articles"
-msgstr ""
+msgstr "صارفین کے مضامین"
 
 #: modules/johncms/library/src/Install/Installer.php:44
 msgid "A section where visitors can publish their own articles"
-msgstr ""
+msgstr "ایک سیکشن جہاں وزیٹرز اپنے مضامین شائع کر سکتے ہیں"
 
 #: modules/johncms/library/src/Install/Installer.php:72
 msgid "Getting started with PHP"
-msgstr ""
+msgstr "PHP کا آغاز"
 
 #: modules/johncms/library/src/Install/Installer.php:73
 msgid "Installing PHP and your first script"
-msgstr ""
+msgstr "PHP کی انسٹالیشن اور آپ کی پہلی اسکرپٹ"
 
 #: modules/johncms/library/src/Install/Installer.php:74
 msgid "<p>PHP is a popular language for web development. In this article we cover installing the interpreter and running your first script.</p>"
-msgstr ""
+msgstr "<p>PHP ویب ڈیولپمنٹ کی ایک مقبول زبان ہے۔ اس مضمون میں ہم انٹرپریٹر انسٹال کرنا اور پہلی اسکرپٹ چلانا سیکھیں گے۔</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:76
 msgid "Arrays in PHP"
-msgstr ""
+msgstr "PHP میں اَرے"
 
 #: modules/johncms/library/src/Install/Installer.php:77
 msgid "Indexed and associative arrays"
-msgstr ""
+msgstr "انڈیکس شدہ اور ایسوسی ایٹیو اَرے"
 
 #: modules/johncms/library/src/Install/Installer.php:78
 msgid "<p>Arrays in PHP can be indexed or associative. Let us look at the main functions for working with them.</p>"
-msgstr ""
+msgstr "<p>PHP میں اَرے انڈیکس شدہ یا ایسوسی ایٹیو ہو سکتے ہیں۔ آئیں ان کے ساتھ کام کرنے کے اہم فنکشن دیکھیں۔</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:80
 msgid "JavaScript basics"
-msgstr ""
+msgstr "JavaScript کی بنیادی باتیں"
 
 #: modules/johncms/library/src/Install/Installer.php:81
 msgid "Variables and functions"
-msgstr ""
+msgstr "ویری ایبلز اور فنکشنز"
 
 #: modules/johncms/library/src/Install/Installer.php:82
 msgid "<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>"
-msgstr ""
+msgstr "<p>JavaScript براؤزر میں چلتی ہے اور صفحات کو انٹرایکٹو بناتی ہے۔ آئیں ویری ایبلز اور فنکشنز سے آغاز کریں۔</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:84
 msgid "An autumn evening"
-msgstr ""
+msgstr "خزاں کی ایک شام"
 
 #: modules/johncms/library/src/Install/Installer.php:85
 msgid "A short story"
-msgstr ""
+msgstr "ایک مختصر کہانی"
 
 #: modules/johncms/library/src/Install/Installer.php:86
 msgid "<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>"
-msgstr ""
+msgstr "<p>کھڑکی کے باہر خزاں کی نیم گرم بارش ہو رہی تھی اور شہر آہستہ آہستہ شام کی دھندلی روشنی میں ڈوب رہا تھا۔</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:89
 msgid "My first article"
-msgstr ""
+msgstr "میرا پہلا مضمون"
 
 #: modules/johncms/library/src/Install/Installer.php:90
 msgid "An example of a user publication"
-msgstr ""
+msgstr "صارف کی اشاعت کی مثال"
 
 #: modules/johncms/library/src/Install/Installer.php:91
 msgid "<p>This is an example of an article added by a user. In this section anyone can publish their own material.</p>"
-msgstr ""
+msgstr "<p>یہ کسی صارف کے شامل کیے ہوئے مضمون کی مثال ہے۔ اس سیکشن میں کوئی بھی اپنا مواد شائع کر سکتا ہے۔</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:116
 msgid "<p>Great introduction, straight to the point!</p>"
-msgstr ""
+msgstr "<p>بہت اچھا تعارف، سیدھی بات!</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:117
 msgid "<p>Thanks, I bookmarked the article.</p>"
-msgstr ""
+msgstr "<p>شکریہ، میں نے مضمون بُک مارک کر لیا۔</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:118
 msgid "<p>It is great that you can publish your own materials.</p>"
-msgstr ""
+msgstr "<p>خوشی ہوئی کہ یہاں اپنا مواد شائع کیا جا سکتا ہے۔</p>"
 
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
-msgstr ""
+msgstr "اس سیکشن میں"
 
 #: modules/johncms/library/templates/public/article-form.twig:39
 msgid "Article"
-msgstr ""
+msgstr "مضمون"
 
 #: modules/johncms/library/templates/public/article-form.twig:41
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
-msgstr ""
+msgstr "عنوان"
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
-msgstr ""
+msgstr "خلاصہ"
 
 #: modules/johncms/library/templates/public/article-form.twig:46
 msgid "Two lines under the title in the listings; up to 500 characters."
-msgstr ""
+msgstr "فہرست میں عنوان کے نیچے دو سطریں۔ زیادہ سے زیادہ 500 حروف۔"
 
 #: modules/johncms/library/templates/public/article-form.twig:51
 msgid "Text"
-msgstr ""
+msgstr "متن"
 
 #: modules/johncms/library/templates/public/article-form.twig:54
 msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr ""
+msgstr "مضمون کا متن بہت طویل ہے، اس لیے اس میں ترمیم نہیں کی جا سکتی۔"
 
 #: modules/johncms/library/templates/public/article-form.twig:60
 msgid "Select the text file"
-msgstr ""
+msgstr "متن کی فائل منتخب کریں"
 
 #: modules/johncms/library/templates/public/article-form.twig:63
 msgid "A .txt file takes the place of the text above."
-msgstr ""
+msgstr ".txt فائل اوپر کے متن کی جگہ لے گی۔"
 
 #: modules/johncms/library/templates/public/article-form.twig:68
 msgid "Separated by commas."
-msgstr ""
+msgstr "کوموں سے الگ کریں۔"
 
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
-msgstr ""
+msgstr "سرورق"
 
 #: modules/johncms/library/templates/public/article-form.twig:79
 msgid "Delete Cover Image"
-msgstr ""
+msgstr "سرورق کی تصویر حذف کریں"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "Replace the cover"
-msgstr ""
+msgstr "سرورق بدلیں"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "To upload a photo"
-msgstr ""
+msgstr "تصویر اپ لوڈ کریں"
 
 #: modules/johncms/library/templates/public/article-form.twig:91
 msgid "Settings"
-msgstr ""
+msgstr "ترتیبات"
 
 #: modules/johncms/library/templates/public/article-form.twig:95
 #: modules/johncms/library/templates/public/components/section-delete.twig:20
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
-msgstr ""
+msgstr "سیکشن"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
-msgstr ""
+msgstr "مضمون پر تبصرے"
 
 #: modules/johncms/library/templates/public/article-form.twig:113
 msgid "Verified"
-msgstr ""
+msgstr "تصدیق شدہ"
 
 #: modules/johncms/library/templates/public/article-form.twig:116
 msgid "Number of readings"
-msgstr ""
+msgstr "پڑھے جانے کی تعداد"
 
 #: modules/johncms/library/templates/public/article-form.twig:120
 msgid "The section, the publication and the comments of the article are set by the moderators."
-msgstr ""
+msgstr "ماڈریٹرز مضمون کا سیکشن، اشاعت اور تبصروں کی ترتیبات مقرر کرتے ہیں۔"
 
 #: modules/johncms/library/templates/public/article-form.twig:126
 #: modules/johncms/library/templates/public/section-form.twig:74
 msgid "Cancel"
-msgstr ""
+msgstr "منسوخ کریں"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 msgid "Publish"
-msgstr ""
+msgstr "شائع کریں"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 #: modules/johncms/library/templates/public/section-form.twig:77
 msgid "Save"
-msgstr ""
+msgstr "محفوظ کریں"
 
 #: modules/johncms/library/templates/public/article-form.twig:136
 msgid "Delete the cover image?"
-msgstr ""
+msgstr "کیا سرورق کی تصویر حذف کر دیں؟"
 
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
-msgstr ""
+msgstr "«%s» سیکشن سے"
 
 #: modules/johncms/library/templates/public/article.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "%s کو شائع ہوا"
 
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s بار پڑھا گیا"
+msgstr[1] "%s بار پڑھا گیا"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
-msgstr ""
+msgstr "مضمون جائزے کا منتظر ہے۔ فی الحال صرف ماڈریٹرز اسے دیکھ سکتے ہیں۔"
 
 #: modules/johncms/library/templates/public/article.twig:51
 msgid "Download file"
-msgstr ""
+msgstr "فائل ڈاؤن لوڈ کریں"
 
 #: modules/johncms/library/templates/public/article.twig:64
 #: modules/johncms/library/templates/public/articles.twig:63
@@ -571,304 +571,304 @@ msgstr ""
 #: modules/johncms/library/templates/public/premod.twig:51
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
-msgstr ""
+msgstr "ترمیم کریں"
 
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
-msgstr ""
+msgstr "کیا مضمون حذف کر دیں؟"
 
 #: modules/johncms/library/templates/public/article.twig:71
 #: modules/johncms/library/templates/public/premod.twig:56
 msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
-msgstr ""
+msgstr "اس کے ساتھ تبصرے، ٹیگز اور درجہ بندی بھی حذف ہو جائیں گے۔ یہ کارروائی واپس نہیں لی جا سکتی۔"
 
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
-msgstr ""
+msgstr "مضمون کے بارے میں"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
-msgstr ""
+msgstr "شامل کرنے والا"
 
 #: modules/johncms/library/templates/public/article.twig:95
 msgid "Rating"
-msgstr ""
+msgstr "درجہ بندی"
 
 #: modules/johncms/library/templates/public/article.twig:98
 #: modules/johncms/library/templates/public/components/article-card.twig:34
 msgid "%s vote"
 msgid_plural "%s votes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ووٹ"
+msgstr[1] "%s ووٹ"
 
 #: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
-msgstr ""
+msgstr "پڑھیں"
 
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30
 msgid "Comments"
-msgstr ""
+msgstr "تبصرے"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
 msgid "%s article"
 msgid_plural "%s articles"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s مضمون"
+msgstr[1] "%s مضامین"
 
 #: modules/johncms/library/templates/public/articles.twig:41
 msgid "Total"
-msgstr ""
+msgstr "کل"
 
 #: modules/johncms/library/templates/public/articles.twig:48
 #: modules/johncms/library/templates/public/sections.twig:43
 msgid "The section is empty"
-msgstr ""
+msgstr "سیکشن خالی ہے"
 
 #: modules/johncms/library/templates/public/articles.twig:49
 msgid "Its articles will appear here."
-msgstr ""
+msgstr "اس کے مضامین یہاں دکھائی دیں گے۔"
 
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
-msgstr ""
+msgstr "اس سیکشن میں صرف ماڈریٹرز مضمون لکھ سکتے ہیں۔"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:21
 msgid "Author:"
-msgstr ""
+msgstr "مصنف:"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
-msgstr ""
+msgstr "پڑھے جانے کی تعداد"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
-msgstr ""
+msgstr "گفتگو پر جائیں"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Your score: %d of 5"
-msgstr ""
+msgstr "آپ کا اسکور: 5 میں سے %d"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Rate the article"
-msgstr ""
+msgstr "مضمون کو اسکور دیں"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:18
 msgid "%d star"
 msgid_plural "%d stars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ستارہ"
+msgstr[1] "%d ستارے"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star to change the score"
-msgstr ""
+msgstr "اسکور بدلنے کے لیے کسی ستارے پر کلک کریں"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star from 1 to 5"
-msgstr ""
+msgstr "1 سے 5 تک کسی ستارے پر کلک کریں"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:16
 #: modules/johncms/library/templates/public/section-form.twig:55
 msgid "Articles"
-msgstr ""
+msgstr "مضامین"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:19
 msgid "open for writing"
-msgstr ""
+msgstr "لکھنے کے لیے کھلا ہے"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Up"
-msgstr ""
+msgstr "اوپر"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Down"
-msgstr ""
+msgstr "نیچے"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:18
 msgid "Move the contents to another section"
-msgstr ""
+msgstr "مواد دوسرے سیکشن میں منتقل کریں"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:28
 msgid "Delete together with all the contents"
-msgstr ""
+msgstr "تمام مواد کے ساتھ حذف کریں"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
-msgstr ""
+msgstr "کیا «%s» سیکشن حذف کر دیں؟"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "سیکشن خالی ہے۔ یہ کارروائی واپس نہیں لی جا سکتی۔"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section holds sections or articles. Deleting them cannot be undone."
-msgstr ""
+msgstr "سیکشن میں ذیلی سیکشن یا مضامین ہیں۔ حذف ہونے کے بعد انہیں واپس نہیں لایا جا سکے گا۔"
 
 #: modules/johncms/library/templates/public/components/stars.twig:8
 msgid "Rating %s of 5"
-msgstr ""
+msgstr "درجہ بندی: 5 میں سے %s"
 
 #: modules/johncms/library/templates/public/components/toolbar.twig:13
 msgid "Collections"
-msgstr ""
+msgstr "مجموعے"
 
 #: modules/johncms/library/templates/public/index.twig:16
 msgid "Sections with the articles of the community"
-msgstr ""
+msgstr "کمیونٹی کے مضامین والے سیکشن"
 
 #: modules/johncms/library/templates/public/index.twig:19
 msgid "%s section"
 msgid_plural "%s sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s سیکشن"
+msgstr[1] "%s سیکشن"
 
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
-msgstr ""
+msgstr "لائبریری میں ابھی کوئی سیکشن نہیں ہے"
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
-msgstr ""
+msgstr "لائبریری کا نیا سیکشن"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:19
 msgid "No comments yet"
-msgstr ""
+msgstr "ابھی کوئی تبصرہ نہیں ہے"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:20
 msgid "The comments on the articles will appear here."
-msgstr ""
+msgstr "مضامین پر کیے گئے تبصرے یہاں دکھائی دیں گے۔"
 
 #: modules/johncms/library/templates/public/new.twig:19
 msgid "Over the last three days"
-msgstr ""
+msgstr "گزشتہ تین دن میں"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "No new articles"
-msgstr ""
+msgstr "کوئی نیا مضمون نہیں ہے"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "The articles published over the last three days will appear here."
-msgstr ""
+msgstr "گزشتہ تین دن میں شائع ہونے والے مضامین یہاں دکھائی دیں گے۔"
 
 #: modules/johncms/library/templates/public/premod.twig:24
 msgid "Publish all the articles waiting for moderation?"
-msgstr ""
+msgstr "کیا جائزے کے منتظر تمام مضامین شائع کر دیں؟"
 
 #: modules/johncms/library/templates/public/premod.twig:26
 #: modules/johncms/library/templates/public/premod.twig:28
 msgid "Approve all"
-msgstr ""
+msgstr "سب منظور کریں"
 
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "جائزے کا منتظر"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
-msgstr ""
+msgstr "کوئی مضمون جائزے کا منتظر نہیں ہے۔"
 
 #: modules/johncms/library/templates/public/premod.twig:71
 msgid "The articles the members write appear here before they are published."
-msgstr ""
+msgstr "اراکین کے لکھے ہوئے مضامین اشاعت سے پہلے یہاں دکھائی دیتے ہیں۔"
 
 #: modules/johncms/library/templates/public/premod.twig:47
 msgid "Approve"
-msgstr ""
+msgstr "منظور کریں"
 
 #: modules/johncms/library/templates/public/search.twig:28
 msgid "Search query"
-msgstr ""
+msgstr "تلاش کی عبارت"
 
 #: modules/johncms/library/templates/public/search.twig:36
 msgid "Search in titles Articles"
-msgstr ""
+msgstr "مضامین کے عنوانات میں تلاش کریں"
 
 #: modules/johncms/library/templates/public/search.twig:43
 msgid "Found"
-msgstr ""
+msgstr "ملے"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "کچھ نہیں ملا"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Try another word or search in the titles only."
-msgstr ""
+msgstr "کوئی اور لفظ آزمائیں یا صرف عنوانات میں تلاش کریں۔"
 
 #: modules/johncms/library/templates/public/search.twig:52
 msgid "Search the library"
-msgstr ""
+msgstr "لائبریری میں تلاش کریں"
 
 #: modules/johncms/library/templates/public/search.twig:53
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "مضامین کے متن یا عنوانات میں تلاش کریں۔ بڑے اور چھوٹے حروف میں فرق نہیں کیا جاتا۔ 4 سے 64 حروف درج کریں۔ سب سے زیادہ متعلقہ نتائج پہلے دکھائے جائیں گے۔"
 
 #: modules/johncms/library/templates/public/section-form.twig:27
 msgid "Section description"
-msgstr ""
+msgstr "سیکشن کی وضاحت"
 
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
-msgstr ""
+msgstr "فہرست میں سیکشن کے نام کے نیچے اور سیکشن کے صفحے پر سرخی کے نیچے دکھائی دیتی ہے۔"
 
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
-msgstr ""
+msgstr "سیکشن میں منتقل کریں"
 
 #: modules/johncms/library/templates/public/section-form.twig:45
 msgid "Section type"
-msgstr ""
+msgstr "سیکشن کی قسم"
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds sections."
-msgstr ""
+msgstr "اس سیکشن میں ذیلی سیکشن ہوتے ہیں۔"
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds articles."
-msgstr ""
+msgstr "اس سیکشن میں مضامین ہوتے ہیں۔"
 
 #: modules/johncms/library/templates/public/section-form.twig:49
 msgid "What a section holds is chosen while it is empty."
-msgstr ""
+msgstr "سیکشن خالی ہونے کے دوران منتخب کریں کہ اس میں کیا رکھا جائے گا۔"
 
 #: modules/johncms/library/templates/public/section-form.twig:59
 msgid "Sections"
-msgstr ""
+msgstr "سیکشن"
 
 #: modules/johncms/library/templates/public/section-form.twig:66
 msgid "Members write articles here"
-msgstr ""
+msgstr "اراکین یہاں مضامین لکھ سکتے ہیں"
 
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
-msgstr ""
+msgstr "مضامین والے سیکشن کے لیے۔ اراکین کی تحریریں ماڈریٹر شائع کرتا ہے۔"
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"
 msgid_plural "%s subsections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ذیلی سیکشن"
+msgstr[1] "%s ذیلی سیکشن"
 
 #: modules/johncms/library/templates/public/sections.twig:44
 msgid "Its subsections will appear here."
-msgstr ""
+msgstr "اس کے ذیلی سیکشن یہاں دکھائی دیں گے۔"
 
 #: modules/johncms/library/templates/public/tags.twig:25
 msgid "No articles carry this tag"
-msgstr ""
+msgstr "کسی مضمون پر یہ ٹیگ نہیں ہے"
 
 #: modules/johncms/library/templates/public/top.twig:17
 msgid "Sort"
-msgstr ""
+msgstr "ترتیب دیں"
 
 #: modules/johncms/library/templates/public/top.twig:26
 msgid "Top articles"
-msgstr ""
+msgstr "مقبول ترین مضامین"
 
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
-msgstr ""
+msgstr "پڑھے گئے، اسکور پانے والے اور زیر بحث مضامین یہاں دکھائی دیں گے۔"
 
