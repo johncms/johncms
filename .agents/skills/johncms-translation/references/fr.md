@@ -6,7 +6,7 @@ A translation may depart from the tables when the context requires it.
 
 ## Proposed terms
 
-The locale has no translations yet. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
@@ -19,6 +19,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | collection | collection | |
 | comment | commentaire | |
 | consent | consentement | |
+| dashboard | tableau de bord | the admin panel |
 | delete | supprimer | for good |
 | remove | retirer | take out of a list or off the site |
 | download (verb) | télécharger | |
@@ -29,6 +30,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | guest | invité | |
 | guestbook | livre d'or | |
 | ignore list | liste des ignorés | |
+| item | élément | a collection item |
 | karma | karma | |
 | keywords | mots-clés | |
 | library | bibliothèque | |
@@ -38,6 +40,7 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | poll | sondage | the forum |
 | post (noun) | message | the forum, where the source also says `message` |
 | reaction | réaction | |
+| record | enregistrement | in collection lists and bulk actions |
 | registration | inscription | |
 | role | rôle | |
 | search | rechercher | |
@@ -45,8 +48,10 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | settings | paramètres | |
 | sign in | se connecter | |
 | sign out | se déconnecter | |
+| sign out (another device) | fermer la session | device and session management |
 | smilies | émoticônes | |
 | staff | équipe | |
+| tag | étiquette | content taxonomy |
 | theme | thème | the look of the site |
 | time | durée | how long something took, not a time of day |
 | topic | sujet | the forum |

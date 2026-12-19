@@ -46,11 +46,11 @@ msgstr ""
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:34
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:41
 msgid "Library"
-msgstr ""
+msgstr "Bibliothèque"
 
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:78
 msgid "Articles do not exist"
-msgstr ""
+msgstr "Aucun article"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:63
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:78
@@ -59,50 +59,50 @@ msgstr ""
 #: modules/johncms/library/templates/public/articles.twig:58
 #: modules/johncms/library/templates/public/components/section-card.twig:29
 msgid "Write Article"
-msgstr ""
+msgstr "Rédiger un article"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:65
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:44
 msgid "Access denied"
-msgstr ""
+msgstr "Accès refusé"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:123
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:76
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:93
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:84
 msgid "You have not entered the name"
-msgstr ""
+msgstr "Saisissez un nom"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "Vous publiez des articles trop rapidement. Attendez %value% secondes."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:95
 msgid "You have not entered text"
-msgstr ""
+msgstr "Saisissez un texte"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:142
 msgid "Invalid file format allowed * .txt"
-msgstr ""
+msgstr "Format de fichier non valide. Seuls les fichiers *.txt sont acceptés"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:149
 msgid "The file is invalid encoding, preferably UTF-8"
-msgstr ""
+msgstr "L’encodage du fichier n’est pas valide. Utilisez de préférence UTF-8"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
 msgid "The article is saved, but its cover could not be uploaded."
-msgstr ""
+msgstr "L’article a été enregistré, mais sa couverture n’a pas pu être téléversée."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:205
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
-msgstr ""
+msgstr "Merci pour votre contribution. Votre article sera publié dans la bibliothèque après validation par l’équipe de modération."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:210
 msgid "Article added"
-msgstr ""
+msgstr "Article ajouté"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:42
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:64
@@ -111,12 +111,12 @@ msgstr ""
 #: modules/johncms/library/templates/public/index.twig:51
 #: modules/johncms/library/templates/public/sections.twig:52
 msgid "Create Section"
-msgstr ""
+msgstr "Créer une section"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
 #, php-format
 msgid "Section \"%s\" has been created."
-msgstr ""
+msgstr "La section « %s » a été créée."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
@@ -131,7 +131,7 @@ msgstr ""
 #: modules/johncms/library/templates/public/premod.twig:58
 #: modules/johncms/library/templates/public/sections.twig:60
 msgid "Delete"
-msgstr ""
+msgstr "Supprimer"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:41
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:34
@@ -142,99 +142,99 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:46
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Access forbidden"
-msgstr ""
+msgstr "Accès refusé"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:55
 #, php-format
 msgid "Article \"%s\" has been deleted."
-msgstr ""
+msgstr "L’article « %s » a été supprimé."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:43
 #, php-format
 msgid "Cover image for article \"%s\" has been deleted."
-msgstr ""
+msgstr "L’image de couverture de l’article « %s » a été supprimée."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
-msgstr ""
+msgstr "La section « %s » a été supprimée."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted with all its contents."
-msgstr ""
+msgstr "La section « %s » et tout son contenu ont été supprimés."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:63
 #, php-format
 msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
-msgstr ""
+msgstr "La section « %s » a été supprimée et son contenu a été déplacé vers « %s »."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:65
 msgid "Choose where the contents of the section go."
-msgstr ""
+msgstr "Choisissez la destination du contenu de la section."
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
-msgstr ""
+msgstr "Prénom de l’auteur"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author last name"
-msgstr ""
+msgstr "Nom de famille de l’auteur"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:91
 msgid "Date"
-msgstr ""
+msgstr "Date"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:62
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:76
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:127
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
 msgid "Edit Article"
-msgstr ""
+msgstr "Modifier l’article"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:98
 msgid "Choose a section of articles"
-msgstr ""
+msgstr "Choisissez une section qui contient des articles"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
-msgstr ""
+msgstr "Les modifications ont été enregistrées, mais la couverture n’a pas pu être téléversée."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
 msgid "Changes saved successfully."
-msgstr ""
+msgstr "Modifications enregistrées."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 msgid "Changes saved. The article is shown once a moderator publishes it."
-msgstr ""
+msgstr "Modifications enregistrées. L’article sera visible après sa publication par l’équipe de modération."
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:43
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:57
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:98
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:99
 msgid "Edit Section"
-msgstr ""
+msgstr "Modifier la section"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:85
 msgid "Choose a section of sections"
-msgstr ""
+msgstr "Choisissez une section qui contient des sous-sections"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "The top of the library"
-msgstr ""
+msgstr "Racine de la bibliothèque"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:38
 #: modules/johncms/library/templates/public/components/toolbar.twig:17
 msgid "Latest comments"
-msgstr ""
+msgstr "Derniers commentaires"
 
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:43
 #: modules/johncms/library/templates/public/components/toolbar.twig:14
 msgid "New Articles"
-msgstr ""
+msgstr "Nouveaux articles"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:43
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:62
@@ -242,328 +242,328 @@ msgstr ""
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:103
 #: modules/johncms/library/templates/public/components/toolbar.twig:19
 msgid "Moderation Articles"
-msgstr ""
+msgstr "Modération des articles"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
 msgid "The article \"%s\" is published."
-msgstr ""
+msgstr "L’article « %s » est publié."
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
-msgstr ""
+msgstr "Tous les articles enregistrés"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #: modules/johncms/library/templates/public/components/toolbar.twig:15
 #: modules/johncms/library/templates/public/search.twig:30
 msgid "Search"
-msgstr ""
+msgstr "Rechercher"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
 msgid "The query takes from %d to %d characters."
-msgstr ""
+msgstr "La recherche doit contenir de %d à %d caractères."
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Résultats de recherche pour : %s"
 
 #: modules/johncms/library/src/Application/Controllers/SectionController.php:54
 msgid "Section does not exist"
-msgstr ""
+msgstr "La section n’existe pas"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:37
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:45
 #: modules/johncms/library/templates/public/article-form.twig:68
 #: modules/johncms/library/templates/public/article.twig:108
 msgid "Tags"
-msgstr ""
+msgstr "Étiquettes"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:47
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The list is empty"
-msgstr ""
+msgstr "La liste est vide"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:63
 #, php-format
 msgid "Articles tagged: %s"
-msgstr ""
+msgstr "Articles avec l’étiquette : %s"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:39
 #: modules/johncms/library/templates/public/components/toolbar.twig:16
 msgid "Rating articles"
-msgstr ""
+msgstr "Classement des articles"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:58
 msgid "Most readings"
-msgstr ""
+msgstr "Les plus lus"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:59
 msgid "By rating"
-msgstr ""
+msgstr "Par note"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:60
 msgid "By comments"
-msgstr ""
+msgstr "Par nombre de commentaires"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
 msgid "Thank you! Your score: %d of 5"
-msgstr ""
+msgstr "Merci ! Votre note : %d sur 5"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:60
 msgid "Choose a score from one to five stars."
-msgstr ""
+msgstr "Choisissez une note d’une à cinq étoiles."
 
 #: modules/johncms/library/src/Application/Dashboard/LibraryMetricsProvider.php:25
 msgid "articles added today"
-msgstr ""
+msgstr "articles ajoutés aujourd’hui"
 
 #: modules/johncms/library/src/Application/Dashboard/ModerationAttentionProvider.php:34
 #: modules/johncms/library/src/Application/Notifications/ModerationNotificationProvider.php:33
 msgid "Articles on moderation"
-msgstr ""
+msgstr "Articles en attente de modération"
 
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
-msgstr ""
+msgstr "La bibliothèque est fermée"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
-msgstr ""
+msgstr "Consulter la bibliothèque"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:40
 msgid "Manage the sections and the articles"
-msgstr ""
+msgstr "Gérer les sections et les articles"
 
 #: modules/johncms/library/src/Install/Installer.php:35
 msgid "Programming"
-msgstr ""
+msgstr "Programmation"
 
 #: modules/johncms/library/src/Install/Installer.php:36
 msgid "Articles and guides on development"
-msgstr ""
+msgstr "Articles et guides sur le développement"
 
 #: modules/johncms/library/src/Install/Installer.php:38
 msgid "Materials on the PHP language"
-msgstr ""
+msgstr "Ressources sur le langage PHP"
 
 #: modules/johncms/library/src/Install/Installer.php:40
 msgid "Materials on JavaScript"
-msgstr ""
+msgstr "Ressources sur JavaScript"
 
 #: modules/johncms/library/src/Install/Installer.php:41
 msgid "Prose"
-msgstr ""
+msgstr "Prose"
 
 #: modules/johncms/library/src/Install/Installer.php:42
 msgid "Short stories and essays"
-msgstr ""
+msgstr "Nouvelles et essais"
 
 #: modules/johncms/library/src/Install/Installer.php:43
 msgid "User articles"
-msgstr ""
+msgstr "Articles des utilisateurs"
 
 #: modules/johncms/library/src/Install/Installer.php:44
 msgid "A section where visitors can publish their own articles"
-msgstr ""
+msgstr "Une section où les visiteurs peuvent publier leurs articles"
 
 #: modules/johncms/library/src/Install/Installer.php:72
 msgid "Getting started with PHP"
-msgstr ""
+msgstr "Premiers pas en PHP"
 
 #: modules/johncms/library/src/Install/Installer.php:73
 msgid "Installing PHP and your first script"
-msgstr ""
+msgstr "Installer PHP et écrire votre premier script"
 
 #: modules/johncms/library/src/Install/Installer.php:74
 msgid "<p>PHP is a popular language for web development. In this article we cover installing the interpreter and running your first script.</p>"
-msgstr ""
+msgstr "<p>PHP est un langage couramment utilisé pour le développement web. Découvrez comment installer l’interpréteur et exécuter votre premier script.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:76
 msgid "Arrays in PHP"
-msgstr ""
+msgstr "Les tableaux en PHP"
 
 #: modules/johncms/library/src/Install/Installer.php:77
 msgid "Indexed and associative arrays"
-msgstr ""
+msgstr "Tableaux indexés et associatifs"
 
 #: modules/johncms/library/src/Install/Installer.php:78
 msgid "<p>Arrays in PHP can be indexed or associative. Let us look at the main functions for working with them.</p>"
-msgstr ""
+msgstr "<p>En PHP, les tableaux peuvent être indexés ou associatifs. Découvrons les principales fonctions pour les manipuler.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:80
 msgid "JavaScript basics"
-msgstr ""
+msgstr "Les bases de JavaScript"
 
 #: modules/johncms/library/src/Install/Installer.php:81
 msgid "Variables and functions"
-msgstr ""
+msgstr "Variables et fonctions"
 
 #: modules/johncms/library/src/Install/Installer.php:82
 msgid "<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>"
-msgstr ""
+msgstr "<p>JavaScript s’exécute dans le navigateur et rend les pages interactives. Commençons par les variables et les fonctions.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:84
 msgid "An autumn evening"
-msgstr ""
+msgstr "Un soir d’automne"
 
 #: modules/johncms/library/src/Install/Installer.php:85
 msgid "A short story"
-msgstr ""
+msgstr "Une nouvelle"
 
 #: modules/johncms/library/src/Install/Installer.php:86
 msgid "<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>"
-msgstr ""
+msgstr "<p>Une douce pluie d’automne tombait derrière la fenêtre, et la ville sombrait lentement dans le crépuscule.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:89
 msgid "My first article"
-msgstr ""
+msgstr "Mon premier article"
 
 #: modules/johncms/library/src/Install/Installer.php:90
 msgid "An example of a user publication"
-msgstr ""
+msgstr "Exemple de publication d’un utilisateur"
 
 #: modules/johncms/library/src/Install/Installer.php:91
 msgid "<p>This is an example of an article added by a user. In this section anyone can publish their own material.</p>"
-msgstr ""
+msgstr "<p>Voici un exemple d’article ajouté par un utilisateur. Dans cette section, chacun peut publier ses propres textes.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:116
 msgid "<p>Great introduction, straight to the point!</p>"
-msgstr ""
+msgstr "<p>Excellente introduction, claire et directe !</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:117
 msgid "<p>Thanks, I bookmarked the article.</p>"
-msgstr ""
+msgstr "<p>Merci, j’ai ajouté l’article à mes favoris.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:118
 msgid "<p>It is great that you can publish your own materials.</p>"
-msgstr ""
+msgstr "<p>C’est super de pouvoir publier ses propres textes.</p>"
 
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
-msgstr ""
+msgstr "Dans la section"
 
 #: modules/johncms/library/templates/public/article-form.twig:39
 msgid "Article"
-msgstr ""
+msgstr "Article"
 
 #: modules/johncms/library/templates/public/article-form.twig:41
 #: modules/johncms/library/templates/public/section-form.twig:23
 msgid "Title"
-msgstr ""
+msgstr "Titre"
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
-msgstr ""
+msgstr "Résumé"
 
 #: modules/johncms/library/templates/public/article-form.twig:46
 msgid "Two lines under the title in the listings; up to 500 characters."
-msgstr ""
+msgstr "Deux lignes sous le titre dans les listes, jusqu’à 500 caractères."
 
 #: modules/johncms/library/templates/public/article-form.twig:51
 msgid "Text"
-msgstr ""
+msgstr "Texte"
 
 #: modules/johncms/library/templates/public/article-form.twig:54
 msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr ""
+msgstr "Le texte est trop long pour être modifié ici !"
 
 #: modules/johncms/library/templates/public/article-form.twig:60
 msgid "Select the text file"
-msgstr ""
+msgstr "Sélectionner le fichier texte"
 
 #: modules/johncms/library/templates/public/article-form.twig:63
 msgid "A .txt file takes the place of the text above."
-msgstr ""
+msgstr "Le contenu du fichier .txt remplace le texte ci-dessus."
 
 #: modules/johncms/library/templates/public/article-form.twig:68
 msgid "Separated by commas."
-msgstr ""
+msgstr "Séparez les valeurs par des virgules."
 
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
-msgstr ""
+msgstr "Couverture"
 
 #: modules/johncms/library/templates/public/article-form.twig:79
 msgid "Delete Cover Image"
-msgstr ""
+msgstr "Supprimer l’image de couverture"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "Replace the cover"
-msgstr ""
+msgstr "Remplacer la couverture"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "To upload a photo"
-msgstr ""
+msgstr "Téléverser une photo"
 
 #: modules/johncms/library/templates/public/article-form.twig:91
 msgid "Settings"
-msgstr ""
+msgstr "Paramètres"
 
 #: modules/johncms/library/templates/public/article-form.twig:95
 #: modules/johncms/library/templates/public/components/section-delete.twig:20
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
-msgstr ""
+msgstr "Section"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
-msgstr ""
+msgstr "Commentaires de l’article"
 
 #: modules/johncms/library/templates/public/article-form.twig:113
 msgid "Verified"
-msgstr ""
+msgstr "Vérifié"
 
 #: modules/johncms/library/templates/public/article-form.twig:116
 msgid "Number of readings"
-msgstr ""
+msgstr "Nombre de lectures"
 
 #: modules/johncms/library/templates/public/article-form.twig:120
 msgid "The section, the publication and the comments of the article are set by the moderators."
-msgstr ""
+msgstr "L’équipe de modération choisit la section, décide de la publication et règle les commentaires de l’article."
 
 #: modules/johncms/library/templates/public/article-form.twig:126
 #: modules/johncms/library/templates/public/section-form.twig:74
 msgid "Cancel"
-msgstr ""
+msgstr "Annuler"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 msgid "Publish"
-msgstr ""
+msgstr "Publier"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 #: modules/johncms/library/templates/public/section-form.twig:77
 msgid "Save"
-msgstr ""
+msgstr "Enregistrer"
 
 #: modules/johncms/library/templates/public/article-form.twig:136
 msgid "Delete the cover image?"
-msgstr ""
+msgstr "Supprimer l’image de couverture ?"
 
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
-msgstr ""
+msgstr "Dans la section « %s »"
 
 #: modules/johncms/library/templates/public/article.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "publié le %s"
 
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s lecture"
+msgstr[1] "%s lectures"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
-msgstr ""
+msgstr "L’article est en attente de modération. Seule l’équipe de modération peut le consulter."
 
 #: modules/johncms/library/templates/public/article.twig:51
 msgid "Download file"
-msgstr ""
+msgstr "Télécharger le fichier"
 
 #: modules/johncms/library/templates/public/article.twig:64
 #: modules/johncms/library/templates/public/articles.twig:63
@@ -571,304 +571,304 @@ msgstr ""
 #: modules/johncms/library/templates/public/premod.twig:51
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
-msgstr ""
+msgstr "Modifier"
 
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
-msgstr ""
+msgstr "Supprimer l’article ?"
 
 #: modules/johncms/library/templates/public/article.twig:71
 #: modules/johncms/library/templates/public/premod.twig:56
 msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
-msgstr ""
+msgstr "Ses commentaires, ses étiquettes et sa note seront également supprimés. Cette action est irréversible."
 
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
-msgstr ""
+msgstr "À propos de l’article"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
-msgstr ""
+msgstr "Ajouté par"
 
 #: modules/johncms/library/templates/public/article.twig:95
 msgid "Rating"
-msgstr ""
+msgstr "Note"
 
 #: modules/johncms/library/templates/public/article.twig:98
 #: modules/johncms/library/templates/public/components/article-card.twig:34
 msgid "%s vote"
 msgid_plural "%s votes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s vote"
+msgstr[1] "%s votes"
 
 #: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
-msgstr ""
+msgstr "Lectures"
 
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30
 msgid "Comments"
-msgstr ""
+msgstr "Commentaires"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
 msgid "%s article"
 msgid_plural "%s articles"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s article"
+msgstr[1] "%s articles"
 
 #: modules/johncms/library/templates/public/articles.twig:41
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #: modules/johncms/library/templates/public/articles.twig:48
 #: modules/johncms/library/templates/public/sections.twig:43
 msgid "The section is empty"
-msgstr ""
+msgstr "La section est vide"
 
 #: modules/johncms/library/templates/public/articles.twig:49
 msgid "Its articles will appear here."
-msgstr ""
+msgstr "Ses articles s’afficheront ici."
 
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
-msgstr ""
+msgstr "Seule l’équipe de modération peut rédiger des articles dans cette section."
 
 #: modules/johncms/library/templates/public/components/article-card.twig:21
 msgid "Author:"
-msgstr ""
+msgstr "Auteur :"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
-msgstr ""
+msgstr "Lectures"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
-msgstr ""
+msgstr "accéder à la discussion"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Your score: %d of 5"
-msgstr ""
+msgstr "Votre note : %d sur 5"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Rate the article"
-msgstr ""
+msgstr "Noter l’article"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:18
 msgid "%d star"
 msgid_plural "%d stars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d étoile"
+msgstr[1] "%d étoiles"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star to change the score"
-msgstr ""
+msgstr "Cliquez sur une étoile pour modifier votre note"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star from 1 to 5"
-msgstr ""
+msgstr "Cliquez sur une étoile pour donner une note de 1 à 5"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:16
 #: modules/johncms/library/templates/public/section-form.twig:55
 msgid "Articles"
-msgstr ""
+msgstr "Articles"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:19
 msgid "open for writing"
-msgstr ""
+msgstr "contributions autorisées"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Up"
-msgstr ""
+msgstr "Monter"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Down"
-msgstr ""
+msgstr "Descendre"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:18
 msgid "Move the contents to another section"
-msgstr ""
+msgstr "Déplacer le contenu vers une autre section"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:28
 msgid "Delete together with all the contents"
-msgstr ""
+msgstr "Supprimer avec tout le contenu"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
-msgstr ""
+msgstr "Supprimer la section « %s » ?"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "La section est vide. Sa suppression est irréversible."
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section holds sections or articles. Deleting them cannot be undone."
-msgstr ""
+msgstr "La section contient des sous-sections ou des articles. Leur suppression est irréversible."
 
 #: modules/johncms/library/templates/public/components/stars.twig:8
 msgid "Rating %s of 5"
-msgstr ""
+msgstr "Note de %s sur 5"
 
 #: modules/johncms/library/templates/public/components/toolbar.twig:13
 msgid "Collections"
-msgstr ""
+msgstr "Collections"
 
 #: modules/johncms/library/templates/public/index.twig:16
 msgid "Sections with the articles of the community"
-msgstr ""
+msgstr "Sections regroupant les articles de la communauté"
 
 #: modules/johncms/library/templates/public/index.twig:19
 msgid "%s section"
 msgid_plural "%s sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s section"
+msgstr[1] "%s sections"
 
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
-msgstr ""
+msgstr "La bibliothèque ne contient encore aucune section"
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
-msgstr ""
+msgstr "une nouvelle section de la bibliothèque"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:19
 msgid "No comments yet"
-msgstr ""
+msgstr "Aucun commentaire pour le moment"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:20
 msgid "The comments on the articles will appear here."
-msgstr ""
+msgstr "Les commentaires sur les articles s’afficheront ici."
 
 #: modules/johncms/library/templates/public/new.twig:19
 msgid "Over the last three days"
-msgstr ""
+msgstr "Au cours des trois derniers jours"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "No new articles"
-msgstr ""
+msgstr "Aucun nouvel article"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "The articles published over the last three days will appear here."
-msgstr ""
+msgstr "Les articles publiés au cours des trois derniers jours s’afficheront ici."
 
 #: modules/johncms/library/templates/public/premod.twig:24
 msgid "Publish all the articles waiting for moderation?"
-msgstr ""
+msgstr "Publier tous les articles en attente de modération ?"
 
 #: modules/johncms/library/templates/public/premod.twig:26
 #: modules/johncms/library/templates/public/premod.twig:28
 msgid "Approve all"
-msgstr ""
+msgstr "Approuver tous les articles"
 
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "En attente de modération"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
-msgstr ""
+msgstr "Aucun article en attente de modération."
 
 #: modules/johncms/library/templates/public/premod.twig:71
 msgid "The articles the members write appear here before they are published."
-msgstr ""
+msgstr "Les articles rédigés par les membres s’affichent ici avant leur publication."
 
 #: modules/johncms/library/templates/public/premod.twig:47
 msgid "Approve"
-msgstr ""
+msgstr "Approuver"
 
 #: modules/johncms/library/templates/public/search.twig:28
 msgid "Search query"
-msgstr ""
+msgstr "Terme recherché"
 
 #: modules/johncms/library/templates/public/search.twig:36
 msgid "Search in titles Articles"
-msgstr ""
+msgstr "Rechercher dans les titres des articles"
 
 #: modules/johncms/library/templates/public/search.twig:43
 msgid "Found"
-msgstr ""
+msgstr "Résultats"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "Aucun résultat"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Try another word or search in the titles only."
-msgstr ""
+msgstr "Essayez un autre mot ou limitez la recherche aux titres."
 
 #: modules/johncms/library/templates/public/search.twig:52
 msgid "Search the library"
-msgstr ""
+msgstr "Rechercher dans la bibliothèque"
 
 #: modules/johncms/library/templates/public/search.twig:53
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "Recherche dans le texte ou le titre des articles, sans distinction entre majuscules et minuscules. Saisissez de 4 à 64 caractères. Les résultats les plus pertinents s’affichent en premier."
 
 #: modules/johncms/library/templates/public/section-form.twig:27
 msgid "Section description"
-msgstr ""
+msgstr "Description de la section"
 
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
-msgstr ""
+msgstr "S’affiche sous le nom dans les listes et sous le titre de la section."
 
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
-msgstr ""
+msgstr "Déplacer vers la section"
 
 #: modules/johncms/library/templates/public/section-form.twig:45
 msgid "Section type"
-msgstr ""
+msgstr "Type de section"
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds sections."
-msgstr ""
+msgstr "La section contient des sous-sections."
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds articles."
-msgstr ""
+msgstr "La section contient des articles."
 
 #: modules/johncms/library/templates/public/section-form.twig:49
 msgid "What a section holds is chosen while it is empty."
-msgstr ""
+msgstr "Le type de contenu se choisit tant que la section est vide."
 
 #: modules/johncms/library/templates/public/section-form.twig:59
 msgid "Sections"
-msgstr ""
+msgstr "Sections"
 
 #: modules/johncms/library/templates/public/section-form.twig:66
 msgid "Members write articles here"
-msgstr ""
+msgstr "Autoriser les membres à rédiger des articles"
 
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
-msgstr ""
+msgstr "S’applique aux sections d’articles. L’équipe de modération publie les contributions."
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"
 msgid_plural "%s subsections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s sous-section"
+msgstr[1] "%s sous-sections"
 
 #: modules/johncms/library/templates/public/sections.twig:44
 msgid "Its subsections will appear here."
-msgstr ""
+msgstr "Ses sous-sections s’afficheront ici."
 
 #: modules/johncms/library/templates/public/tags.twig:25
 msgid "No articles carry this tag"
-msgstr ""
+msgstr "Aucun article ne porte cette étiquette"
 
 #: modules/johncms/library/templates/public/top.twig:17
 msgid "Sort"
-msgstr ""
+msgstr "Trier"
 
 #: modules/johncms/library/templates/public/top.twig:26
 msgid "Top articles"
-msgstr ""
+msgstr "Meilleurs articles"
 
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
-msgstr ""
+msgstr "Les articles lus, notés et commentés s’afficheront ici."
 

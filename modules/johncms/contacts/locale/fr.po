@@ -15,12 +15,12 @@ msgstr ""
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:35
 msgid "Record deleted"
-msgstr ""
+msgstr "Entrée supprimée"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:39
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:9
 msgid "Delete message"
-msgstr ""
+msgstr "Supprimer le message"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:50
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:42
@@ -31,274 +31,274 @@ msgstr ""
 #: modules/johncms/contacts/src/Application/Services/ContactsPermissions.php:29
 #: modules/johncms/contacts/templates/admin/settings.twig:66
 msgid "Contacts"
-msgstr ""
+msgstr "Contacts"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:51
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:41
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:42
 #: modules/johncms/contacts/templates/admin/settings.twig:21
 msgid "Contact messages"
-msgstr ""
+msgstr "Messages du formulaire de contact"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:75
 msgid "All"
-msgstr ""
+msgstr "Tous"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:82
 msgid "New"
-msgstr ""
+msgstr "Nouveaux"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:89
 msgid "Processed"
-msgstr ""
+msgstr "Traités"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:36
 msgid "The message is marked as processed"
-msgstr ""
+msgstr "Le message a été marqué comme traité"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:40
 #, php-format
 msgid "Message from %s"
-msgstr ""
+msgstr "Message de %s"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:45
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "ERREUR : impossible d’écrire dans le fichier `system.local.php`"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:50
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "Modifications enregistrées"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:150
 #: modules/johncms/contacts/templates/public/index.twig:67
 msgid "Address"
-msgstr ""
+msgstr "Adresse"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:151
 #: modules/johncms/contacts/templates/public/index.twig:73
 msgid "Working hours"
-msgstr ""
+msgstr "Horaires"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:152
 msgid "Text above the contact information"
-msgstr ""
+msgstr "Texte au-dessus des coordonnées"
 
 #: modules/johncms/contacts/src/Application/Controllers/ContactsController.php:66
 msgid "You must accept the consent to continue"
-msgstr ""
+msgstr "Vous devez donner votre consentement pour continuer"
 
 #: modules/johncms/contacts/src/Application/Controllers/ContactsController.php:100
 msgid "Your message has been sent. We will reply as soon as possible."
-msgstr ""
+msgstr "Votre message a été envoyé. Nous vous répondrons dès que possible."
 
 #: modules/johncms/contacts/src/Application/Services/ContactsPermissions.php:28
 msgid "Change the contacts and read the messages of visitors"
-msgstr ""
+msgstr "Modifier les coordonnées et lire les messages des visiteurs"
 
 #: modules/johncms/contacts/src/Application/UseCases/SubmitContactMessageUseCase.php:71
 msgid "New message from the contact form"
-msgstr ""
+msgstr "Nouveau message du formulaire de contact"
 
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:16
 msgid "Are you sure you want to delete this message?"
-msgstr ""
+msgstr "Voulez-vous vraiment supprimer ce message ?"
 
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:22
 msgid "Cancel"
-msgstr ""
+msgstr "Annuler"
 
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:25
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:57
 #: modules/johncms/contacts/templates/admin/message.twig:17
 #: modules/johncms/contacts/templates/admin/results.twig:49
 msgid "Delete"
-msgstr ""
+msgstr "Supprimer"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:14
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:44
 #: modules/johncms/contacts/templates/admin/message.twig:74
 msgid "Contact message"
-msgstr ""
+msgstr "Message du formulaire de contact"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:21
 #: modules/johncms/contacts/templates/admin/message.twig:37
 #: modules/johncms/contacts/templates/admin/results.twig:41
 msgid "Processed message"
-msgstr ""
+msgstr "Message traité"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:23
 #: modules/johncms/contacts/templates/admin/message.twig:39
 #: modules/johncms/contacts/templates/admin/results.twig:39
 msgid "New message"
-msgstr ""
+msgstr "Nouveau message"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:31
 #: modules/johncms/contacts/templates/admin/message.twig:51
 #: modules/johncms/contacts/templates/admin/results.twig:23
 #: modules/johncms/contacts/templates/public/index.twig:133
 msgid "Message"
-msgstr ""
+msgstr "Message"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:36
 #: modules/johncms/contacts/templates/admin/message.twig:61
 #: modules/johncms/contacts/templates/admin/results.twig:22
 msgid "Sender"
-msgstr ""
+msgstr "Expéditeur"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:38
 #: modules/johncms/contacts/templates/admin/message.twig:65
 msgid "Name"
-msgstr ""
+msgstr "Nom"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:39
 #: modules/johncms/contacts/templates/admin/message.twig:66
 #: modules/johncms/contacts/templates/public/index.twig:55
 msgid "E-mail"
-msgstr ""
+msgstr "Adresse e-mail"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:46
 #: modules/johncms/contacts/templates/admin/message.twig:78
 #: modules/johncms/contacts/templates/admin/results.twig:24
 msgid "Status"
-msgstr ""
+msgstr "Statut"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:47
 #: modules/johncms/contacts/templates/admin/message.twig:79
 msgid "Received"
-msgstr ""
+msgstr "Reçu le"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:48
 #: modules/johncms/contacts/templates/admin/message.twig:80
 msgid "Processed on"
-msgstr ""
+msgstr "Traité le"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:49
 #: modules/johncms/contacts/templates/admin/message.twig:81
 msgid "IP address"
-msgstr ""
+msgstr "Adresse IP"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:50
 #: modules/johncms/contacts/templates/admin/message.twig:82
 msgid "Browser"
-msgstr ""
+msgstr "Navigateur"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:61
 #: modules/johncms/contacts/templates/admin/message.twig:21
 msgid "Reply"
-msgstr ""
+msgstr "Répondre"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:68
 #: modules/johncms/contacts/templates/admin/message.twig:28
 msgid "Mark as processed"
-msgstr ""
+msgstr "Marquer comme traité"
 
 #: modules/johncms/contacts/templates/admin/message.twig:92
 msgid "Back to messages"
-msgstr ""
+msgstr "Revenir aux messages"
 
 #: modules/johncms/contacts/templates/admin/results.twig:13
 msgid "The list is empty"
-msgstr ""
+msgstr "La liste est vide"
 
 #: modules/johncms/contacts/templates/admin/results.twig:21
 msgid "Date"
-msgstr ""
+msgstr "Date"
 
 #: modules/johncms/contacts/templates/admin/results.twig:25
 msgid "Actions"
-msgstr ""
+msgstr "Actions"
 
 #: modules/johncms/contacts/templates/admin/results.twig:46
 msgid "View"
-msgstr ""
+msgstr "Consulter"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:37
 msgid "Page texts"
-msgstr ""
+msgstr "Textes de la page"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:70
 msgid "Public e-mail"
-msgstr ""
+msgstr "Adresse e-mail publique"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:75
 #: modules/johncms/contacts/templates/public/index.twig:61
 msgid "Phone"
-msgstr ""
+msgstr "Téléphone"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:85
 msgid "Feedback form"
-msgstr ""
+msgstr "Formulaire de contact"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:92
 msgid "Enable feedback form"
-msgstr ""
+msgstr "Activer le formulaire de contact"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:94
 msgid "E-mail for notifications"
-msgstr ""
+msgstr "Adresse e-mail pour les notifications"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:97
 msgid "Leave empty to use the site e-mail from the system settings."
-msgstr ""
+msgstr "Laissez ce champ vide pour utiliser l’adresse e-mail du site définie dans les paramètres système."
 
 #: modules/johncms/contacts/templates/admin/settings.twig:104
 #: modules/johncms/contacts/templates/admin/settings.twig:107
 msgid "Social networks and messengers"
-msgstr ""
+msgstr "Réseaux sociaux et messageries"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:109
 msgid "One link per line in the format: Title|https://example.com"
-msgstr ""
+msgstr "Un lien par ligne, au format : Titre|https://example.com"
 
 #: modules/johncms/contacts/templates/public/index.twig:40
 msgid "No contacts yet"
-msgstr ""
+msgstr "Aucune coordonnée pour le moment"
 
 #: modules/johncms/contacts/templates/public/index.twig:41
 msgid "The ways to reach the site will appear here."
-msgstr ""
+msgstr "Les moyens de contacter l’équipe du site s’afficheront ici."
 
 #: modules/johncms/contacts/templates/public/index.twig:49
 msgid "How to reach us"
-msgstr ""
+msgstr "Comment nous joindre"
 
 #: modules/johncms/contacts/templates/public/index.twig:80
 msgid "We are on the web"
-msgstr ""
+msgstr "Retrouvez-nous en ligne"
 
 #: modules/johncms/contacts/templates/public/index.twig:97
 msgid "Write to us"
-msgstr ""
+msgstr "Écrivez-nous"
 
 #: modules/johncms/contacts/templates/public/index.twig:98
 msgid "We reply to the e-mail you give."
-msgstr ""
+msgstr "Nous vous répondrons à l’adresse e-mail indiquée."
 
 #: modules/johncms/contacts/templates/public/index.twig:104
 msgid "Wrong data"
-msgstr ""
+msgstr "Données non valides"
 
 #: modules/johncms/contacts/templates/public/index.twig:112
 msgid "Your name"
-msgstr ""
+msgstr "Votre nom"
 
 #: modules/johncms/contacts/templates/public/index.twig:115
 msgid "The name of your account."
-msgstr ""
+msgstr "Le nom associé à votre compte."
 
 #: modules/johncms/contacts/templates/public/index.twig:124
 msgid "E-mail for reply"
-msgstr ""
+msgstr "Adresse e-mail pour la réponse"
 
 #: modules/johncms/contacts/templates/public/index.twig:136
 msgid "From 10 to 5000 characters."
-msgstr ""
+msgstr "De 10 à 5 000 caractères."
 
 #: modules/johncms/contacts/templates/public/index.twig:142
 msgid "Leave this field empty"
-msgstr ""
+msgstr "Laissez ce champ vide"
 
 #: modules/johncms/contacts/templates/public/index.twig:168
 msgid "Send"
-msgstr ""
+msgstr "Envoyer"
 
