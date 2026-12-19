@@ -4,7 +4,7 @@ Terms of the `ar` locale. Nouns stand in the singular unless the term is plural,
 
 Write the Arabic punctuation `،`, `؛` and `؟`; the full stop stays `.`. Numbers are Western digits, as the translations already write them and as placeholders print them: never `٠`–`٩`. Latin text, paths, file names, placeholders and tags stay as in the source, and the browser orders them in the line: do not insert direction marks (U+200E, U+200F, U+202A–U+202E, U+2066–U+2069).
 
-The six plural forms follow the number: `msgstr[0]` is 0, `[1]` is 1, `[2]` is 2, `[3]` 3–10 with the plural (`%d ملفات`), `[4]` 11–99 with the singular in the accusative (`%d ملفًا`), `[5]` 100 and above with the singular (`%d ملف`). Forms 0, 1 and 2 keep `%d` as well: use the singular after the digit (`%d ملف`), not the dual or `واحد`, which would repeat the number. These forms have not been reviewed by a native speaker yet.
+The six plural forms follow the number: `msgstr[0]` is 0, `[1]` is 1, `[2]` is 2, `[3]` a number whose last two digits are 03–10 (3, 10, 103) with the plural (`%d ملفات`), `[4]` a number whose last two digits are 11–99 (11, 99, 111) with the singular in the accusative (`%d ملفًا`), `[5]` every other number (100, 101, 102, 200) with the singular (`%d ملف`). When the source carries `%d` in both forms, forms 0, 1 and 2 keep it as well: use the singular after the digit (`%d ملف`), not the dual or `واحد`, which would repeat the number. These forms have not been reviewed by a native speaker yet.
 
 A translation may depart from the tables when the context requires it.
 
