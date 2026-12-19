@@ -27,26 +27,26 @@ msgstr "Админ панели"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The system update is not complete"
-msgstr ""
+msgstr "Системаны жаңыртуу аяктай элек"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:15
 msgid "The files of the site expect one change the database has not been through yet."
 msgid_plural "The files of the site expect %d changes the database has not been through yet."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Сайттын файлдары талап кылган бир өзгөртүү маалымат базасына али колдонулган жок."
+msgstr[1] "Сайттын файлдары талап кылган бир өзгөртүү маалымат базасына али колдонулган жок."
 
 #: themes/default/templates/admin/components/pending-migrations.twig:17
 msgid "Run the system update to synchronize declarations and complete module updates."
-msgstr ""
+msgstr "Декларацияларды шайкеш келтирип, модулдардын жаңыртууларын аяктоо үчүн системаны жаңыртыңыз."
 
 #: themes/default/templates/admin/components/pending-migrations.twig:21
 msgid "Update the system"
-msgstr ""
+msgstr "Системаны жаңыртуу"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:8
 #: modules/johncms/admin/templates/reaction-settings.twig:38
 msgid "General"
-msgstr ""
+msgstr "Жалпы"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:9
 msgid "Mail"
@@ -55,27 +55,27 @@ msgstr "Электрондук дарек"
 #: themes/default/templates/admin/components/settings-tabs.twig:10
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:61
 msgid "Images in the editor"
-msgstr ""
+msgstr "Редактордогу сүрөттөр"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:11
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:62
 msgid "Captcha"
-msgstr ""
+msgstr "CAPTCHA"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:12
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:54
 msgid "Mentions"
-msgstr ""
+msgstr "Эскерүүлөр"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:13
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:57
 msgid "Reactions"
-msgstr ""
+msgstr "Реакциялар"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
-msgstr ""
+msgstr "Кирүү сервистери"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
@@ -119,7 +119,7 @@ msgstr "Издөө"
 #: modules/johncms/admin/templates/dashboard/security.twig:39
 #: modules/johncms/admin/templates/dashboard/security.twig:40
 msgid "IP Whois"
-msgstr ""
+msgstr "IP дареги боюнча Whois"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:43
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:71
@@ -139,14 +139,14 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/tabs.twig:8
 #: modules/johncms/admin/templates/user-roles.twig:23
 msgid "Roles"
-msgstr ""
+msgstr "Ролдор"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:44
 #: modules/johncms/admin/src/Application/Controllers/Access/AuthLogController.php:64
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:66
 #: modules/johncms/admin/templates/dashboard/security.twig:14
 msgid "Sign-in log"
-msgstr ""
+msgstr "Кирүү журналы"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:45
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:41
@@ -233,7 +233,7 @@ msgstr "Эсептегичтер"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:63
 msgid "Manage modules"
-msgstr ""
+msgstr "Модулдарды башкаруу"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
 #: modules/johncms/admin/templates/dashboard/system.twig:10
@@ -283,22 +283,22 @@ msgstr "Техникалык тейлөө"
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
 #: modules/johncms/admin/src/Application/Controllers/System/StyleGuideController.php:23
 msgid "Style guide"
-msgstr ""
+msgstr "Стиль колдонмосу"
 
 #: themes/default/templates/admin/components/topbar.twig:12
 msgid "Menu"
-msgstr ""
+msgstr "Меню"
 
 #: themes/default/templates/admin/components/topbar.twig:85
 msgid "My profile"
-msgstr ""
+msgstr "Менин профилим"
 
 #: themes/default/templates/admin/components/topbar.twig:91
 #: themes/default/templates/admin/layouts/default.twig:49
 #: themes/default/templates/admin/layouts/default.twig:51
 #: themes/default/templates/admin/layouts/guest.twig:34
 msgid "Back to the site"
-msgstr ""
+msgstr "Сайтка кайтуу"
 
 #: themes/default/templates/admin/components/ui/dialog.twig:25
 #: themes/default/templates/admin/components/ui/toasts.twig:8
@@ -307,15 +307,43 @@ msgstr ""
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:17
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:17
 msgid "Close"
-msgstr ""
+msgstr "Жабуу"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:21
+msgid "Remove: %s"
+msgstr "Алып салуу: %s"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:22
+msgid "%s is larger than %s: the server does not take it."
+msgstr "«%s» файлы %s өлчөмүнөн чоң. Сервер аны кабыл албайт."
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:31
+msgid "Drop the files here"
+msgstr "Файлдарды бул жерге сүйрөп таштаңыз"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose files"
+msgstr "Файлдарды тандоо"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose a file"
+msgstr "Файл тандоо"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Add more"
+msgstr "Дагы кошуу"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Replace"
+msgstr "Алмаштыруу"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
-msgstr ""
+msgstr "Чыпканы алып салуу"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:18
 msgid "Reset filters"
-msgstr ""
+msgstr "Чыпкаларды баштапкы абалга келтирүү"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:19
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
@@ -336,7 +364,7 @@ msgstr ""
 #: modules/johncms/admin/templates/users/delete-dialog.twig:54
 #: modules/johncms/notifications/templates/admin/actions.twig:20
 msgid "Cancel"
-msgstr "Токтотуу"
+msgstr "Жокко чыгаруу"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:26
 #: themes/default/templates/admin/components/ui/form-footer.twig:46
@@ -346,27 +374,31 @@ msgstr "Сактоо"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:32
 msgid "More ways to save"
-msgstr ""
+msgstr "Сактоонун башка жолдору"
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:41
+msgid "Save and add another"
+msgstr "Сактап, дагы кошуу"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:38
 msgid "Save and close"
-msgstr ""
+msgstr "Сактоо жана жабуу"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:9
 msgid "Visitors see this text in the language of their interface. When it is empty for that language, the text in the default language of the site — %s — is shown instead."
-msgstr ""
+msgstr "Коноктор бул текстти өз интерфейсинин тилинде көрүшөт. Ал тилдеги талаа бош болсо, сайттын демейки тилиндеги (%s) текст көрсөтүлөт."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:11
 msgid "When the default language is empty too, the English text is shown."
-msgstr ""
+msgstr "Демейки тилдеги талаа да бош болсо, англисче текст көрсөтүлөт."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:14
 msgid "It is enough to fill in the default language. Fill in another language only where its text has to differ."
-msgstr ""
+msgstr "Демейки тилдеги талааны толтуруу жетиштүү. Башка тилдеги текст айырмаланышы керек болгондо гана тиешелүү талааны толтуруңуз."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
-msgstr ""
+msgstr "Демейки тилди өзгөртүү"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:49
@@ -375,7 +407,7 @@ msgstr "Тилдер"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:44
 msgid "default"
-msgstr ""
+msgstr "демейки"
 
 #: themes/default/templates/admin/components/ui/user-cell.twig:17
 #: themes/default/templates/admin/layouts/default.twig:45
@@ -390,37 +422,37 @@ msgstr "Онлайн"
 
 #: themes/default/templates/admin/layouts/default.twig:54
 msgid "Expand the menu"
-msgstr ""
+msgstr "Менюну жайуу"
 
 #: themes/default/templates/admin/layouts/default.twig:57
 msgid "Collapse the menu"
-msgstr ""
+msgstr "Менюну жыйноо"
 
 #: themes/default/templates/admin/layouts/default.twig:101
 #: themes/default/templates/admin/layouts/default.twig:115
 #: modules/johncms/contacts/templates/admin/messages.twig:24
 msgid "Loading"
-msgstr ""
+msgstr "Жүктөлүүдө"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:124
 msgid "Delete role"
-msgstr ""
+msgstr "Ролду өчүрүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:138
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:188
 msgid "A built-in role cannot be deleted"
-msgstr ""
+msgstr "Камтылган ролду өчүрүүгө болбойт"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:142
 #, php-format
 msgid "The role \"%s\" is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "«%s» ролу биротоло өчүрүлөт. Бул аракетти артка кайтаруу мүмкүн эмес."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
 msgid "It is held by one account, which loses everything the role granted it."
 msgid_plural "It is held by %d accounts, which lose everything the role granted them."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Бул роль бир аккаунтка берилген. Ал аккаунт роль берген бардык укуктардан ажырайт."
+msgstr[1] "Бул роль бир аккаунтка берилген. Ал аккаунт роль берген бардык укуктардан ажырайт."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88
@@ -445,7 +477,7 @@ msgstr "Өчүрүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:193
 msgid "The role is deleted"
-msgstr ""
+msgstr "Роль өчүрүлдү"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:226
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:98
@@ -453,32 +485,32 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:1
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:3
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "Өзгөртүүлөр ийгиликтүү сакталды"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:229
 msgid "A role with this identifier already exists"
-msgstr ""
+msgstr "Мындай идентификатору бар роль мурунтан эле бар"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:260
 msgid "The identifier may hold lower case letters, digits and hyphens, and starts with a letter"
-msgstr ""
+msgstr "Идентификатор тамга менен башталып, кичине тамгалардан, цифралардан жана дефистерден турушу мүмкүн"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 #: modules/johncms/admin/templates/roles.twig:13
 msgid "New role"
-msgstr ""
+msgstr "Жаңы роль"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 msgid "Role:"
-msgstr ""
+msgstr "Роль:"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:75
 msgid "The expiry date is not a date"
-msgstr ""
+msgstr "Аяктоо күнү жараксыз"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:158
 msgid "Roles of the user"
-msgstr ""
+msgstr "Колдонуучунун ролдору"
 
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
 msgid "Dashboard"
@@ -522,16 +554,16 @@ msgstr "Орнотуулар ийгиликтүү сакталды"
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:45
 #: modules/johncms/admin/templates/modules.twig:19
 msgid "Install a module from a file"
-msgstr ""
+msgstr "Модулду файлдан орнотуу"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:65
 msgid "Choose a zip file with the module"
-msgstr ""
+msgstr "Модуль камтылган ZIP файлды тандаңыз"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:95
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:162
 msgid "Done"
-msgstr ""
+msgstr "Даяр"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:102
 #: modules/johncms/online/templates/public/components/ip-details.twig:14
@@ -540,15 +572,15 @@ msgstr "Ката кетти"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:52
 msgid "Installed modules"
-msgstr ""
+msgstr "Орнотулган модулдар"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:53
 msgid "New modules"
-msgstr ""
+msgstr "Жаңы модулдар"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:54
 msgid "Need attention"
-msgstr ""
+msgstr "Көңүл бурууну талап кылат"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:103
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:153
@@ -574,23 +606,23 @@ msgstr "Тапшырма кезекке коюлду жана бир мүнөт�
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:223
 msgid "Install the module"
-msgstr ""
+msgstr "Модулду орнотуу"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:224
 msgid "Switch the module on"
-msgstr ""
+msgstr "Модулду күйгүзүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:225
 msgid "Switch the module off"
-msgstr ""
+msgstr "Модулду өчүрүп коюу"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:226
 msgid "Update the module"
-msgstr ""
+msgstr "Модулду жаңыртуу"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:227
 msgid "Remove the module"
-msgstr ""
+msgstr "Модулду алып салуу"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully changed"
@@ -602,28 +634,28 @@ msgstr "Шилтеме ийгиликтүү кошулду"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is shown"
-msgstr ""
+msgstr "Шилтеме көрсөтүлүүдө"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is hidden"
-msgstr ""
+msgstr "Шилтеме жашырылган"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:129
 msgid "The link has used up its hits or days. Raise the limit in its settings or start it over to show it again."
-msgstr ""
+msgstr "Шилтеменин өтүүлөр же күндөр боюнча чеги бүттү. Аны кайра көрсөтүү үчүн орнотууларынан чегин көбөйтүңүз же эсептөөнү кайра баштаңыз."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:143
 msgid "The link starts over: its hits and days are counted anew, and it is shown."
-msgstr ""
+msgstr "Шилтеме кайра көрсөтүлөт. Өтүүлөр жана күндөр кайра башынан эсептелет."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:168
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:12
 msgid "Delete link"
-msgstr ""
+msgstr "Шилтемени өчүрүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:185
 msgid "The link is deleted"
-msgstr ""
+msgstr "Шилтеме өчүрүлдү"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:192
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:10
@@ -641,11 +673,11 @@ msgstr "Активдүү эмес шилтемелер өчүрүлдү"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:250
 msgid "Enter the title of the link"
-msgstr ""
+msgstr "Шилтеменин аталышын киргизиңиз"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:255
 msgid "Enter the color as six hexadecimal digits, for example FF0000"
-msgstr ""
+msgstr "Түстү алты он алтылык белги менен киргизиңиз, мисалы, FF0000"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
 msgid "Edit link"
@@ -751,7 +783,7 @@ msgstr "Күн"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 msgid "The day delay applies all the time."
-msgstr ""
+msgstr "Күндүзгү күтүү мөөнөтү дайыма колдонулат."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 #: modules/johncms/admin/templates/antiflood.twig:54
@@ -760,7 +792,7 @@ msgstr "Түн"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 msgid "The night delay applies all the time."
-msgstr ""
+msgstr "Түнкү күтүү мөөнөтү дайыма колдонулат."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:84
 msgid "Day / Night"
@@ -768,7 +800,7 @@ msgstr "Күн / Түн"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:85
 msgid "The day delay applies in the hours of the day set below, the night one the rest of the time."
-msgstr ""
+msgstr "Күндүзгү күтүү мөөнөтү төмөндө коюлган сааттарда, түнкүсү калган убакта колдонулат."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:89
 msgid "Adaptive"
@@ -776,83 +808,83 @@ msgstr "Адаптивдүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:90
 msgid "The day delay applies while somebody of the staff is on the site, the night one when nobody is."
-msgstr ""
+msgstr "Команданын бир мүчөсү сайтта болсо, күндүзгү күтүү мөөнөтү колдонулат. Эч ким жок болсо, түнкүсү колдонулат."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:52
 msgid "ERROR: Can not write file `captcha.local.php`"
-msgstr ""
+msgstr "КАТА: `captcha.local.php` файлын жазуу мүмкүн эмес"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:85
 msgid "Enter the name of the counter"
-msgstr ""
+msgstr "Эсептегичтин аталышын киргизиңиз"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:88
 msgid "Paste the code of the counter"
-msgstr ""
+msgstr "Эсептегичтин кодун чаптаңыз"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is saved"
-msgstr ""
+msgstr "Эсептегич сакталды"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is added"
-msgstr ""
+msgstr "Эсептегич кошулду"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned on"
-msgstr ""
+msgstr "Эсептегич күйгүзүлдү"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned off"
-msgstr ""
+msgstr "Эсептегич өчүрүлдү"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:141
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:10
 msgid "Delete counter"
-msgstr ""
+msgstr "Эсептегичти өчүрүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:154
 msgid "The counter is deleted"
-msgstr ""
+msgstr "Эсептегич алынып салынды"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 msgid "Edit counter"
-msgstr ""
+msgstr "Эсептегичти оңдоо"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 #: modules/johncms/admin/templates/counters.twig:13
 #: modules/johncms/admin/templates/counters.twig:30
 msgid "Add counter"
-msgstr ""
+msgstr "Эсептегич кошуу"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:108
 msgid "Keep the original format"
-msgstr ""
+msgstr "Түпнуска форматты сактоо"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:109
 msgid "A picture within the bounds is stored exactly as it was uploaded."
-msgstr ""
+msgstr "Чектен ашпаган сүрөт кандай жүктөлсө, ошол бойдон сакталат."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:114
 msgid "The lightest of the three. Every upload is re-encoded."
-msgstr ""
+msgstr "Үч форматтын ичинен эң аз орун ээлейт. Ар бир жүктөлгөн сүрөт кайра коддолот."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:119
 msgid "Every upload is re-encoded. A transparent background turns into a solid one."
-msgstr ""
+msgstr "Ар бир жүктөлгөн сүрөт кайра коддолот. Тунук фон бир түстүү фонго айланат."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:41
 msgid "ERROR: Can not write file `mail.local.php`"
-msgstr ""
+msgstr "КАТА: `mail.local.php` файлын жазуу мүмкүн эмес"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:61
 #: modules/johncms/admin/templates/mail-settings.twig:126
 msgid "Test message"
-msgstr ""
+msgstr "Сыноо каты"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:62
 msgid "If you are reading this, the mail settings of your website are working."
-msgstr ""
+msgstr "Бул катты окуп жатсаңыз, сайтыңыздын почта орнотуулары иштеп жатат."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:65
 msgid "Invalid Email address"
@@ -860,69 +892,69 @@ msgstr "Электрондук почта дареги жараксыз"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:69
 msgid "The test message could not be sent."
-msgstr ""
+msgstr "Сыноо катын жөнөтүү мүмкүн болгон жок."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:73
 #, php-format
 msgid "The test message was sent to %s."
-msgstr ""
+msgstr "Сыноо каты %s дарегине жөнөтүлдү."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:94
 msgid "Mail Settings"
-msgstr ""
+msgstr "Почта орнотуулары"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:68
 msgid "Mentions in one message"
-msgstr ""
+msgstr "Бир билдирүүдөгү эскерүүлөр"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:69
 msgid "users"
-msgstr ""
+msgstr "колдонуучу"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:72
 msgid "A message naming more people is not sent: the form asks to remove some."
-msgstr ""
+msgstr "Көбүрөөк колдонуучу эскерилген билдирүү жөнөтүлбөйт. Форма алардын айрымдарын алып салууну суранат."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:76
 msgid "Notifications per hour"
-msgstr ""
+msgstr "Бир сааттагы эскертмелер"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:77
 msgid "per hour"
-msgstr ""
+msgstr "саатына"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:80
 msgid "How many members one author may notify by mentions in an hour. The message is posted anyway; those over the limit are not notified."
-msgstr ""
+msgstr "Бир автор бир саатта эскерүү аркылуу канча катышуучуга эскертме жөнөтө аларын аныктайт. Билдирүү баары бир жарыяланат, бирок чектен ашкан эскерүүлөр боюнча эскертме жөнөтүлбөйт."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:84
 msgid "Age of the account"
-msgstr ""
+msgstr "Аккаунт катталгандан берки убакыт"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:85
 msgid "hours"
-msgstr ""
+msgstr "саат"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:88
 msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
-msgstr ""
+msgstr "Көрсөтүлгөн мөөнөттөн жаңы аккаунттун эскерүүлөрү эч кимге эскертме жөнөтпөйт. Жаңы катталган бот катышуучуларга кабарлай албайт."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:86
 msgid "The settings are saved, but the logo did not arrive. Choose the file again."
-msgstr ""
+msgstr "Орнотуулар сакталды, бирок логотип жүктөлгөн жок. Файлды кайра тандаңыз."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:87
 #, php-format
 msgid "The settings are saved, but the logo is larger than %d MB."
-msgstr ""
+msgstr "Орнотуулар сакталды, бирок логотип %d МБдан чоң."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:88
 msgid "The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture."
-msgstr ""
+msgstr "Орнотуулар сакталды, бирок логотип PNG, JPEG, WebP же GIF форматындагы сүрөт болушу керек."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
-msgstr ""
+msgstr "Орнотуулар сакталды, бирок логотиптин сүрөтүн иштетүү мүмкүн болгон жок."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -936,12 +968,12 @@ msgstr "Кэшти жаңылоодо ката"
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:40
 #, php-format
 msgid "The folders have changed, so the list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "Папкалар өзгөргөндүктөн, смайлдардын тизмеси кайра түзүлдү. Сүрөттөр: %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:52
 #, php-format
 msgid "The list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "Смайлдардын тизмеси кайра түзүлдү. Сүрөттөр: %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:55
 msgid "The task has been completed"
@@ -957,19 +989,19 @@ msgstr "Тапшырма мурунтан эле аткарылып жатат"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Routine"
-msgstr ""
+msgstr "Күнүмдүк тейлөө"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Cleaning up and the caches. Safe to run at any time."
-msgstr ""
+msgstr "Тазалоо жана кэш менен иштөө. Каалаган убакта иштетсе болот."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "After an update"
-msgstr ""
+msgstr "Жаңыртуудан кийин"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "Run them in this order once the files of the site have been updated."
-msgstr ""
+msgstr "Сайттын файлдары жаңыртылгандан кийин бул аракеттерди көрсөтүлгөн иретте аткарыңыз."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:118
 msgid "Queued"
@@ -1000,7 +1032,7 @@ msgstr "Мунапыс берүү ийгиликтүү болду"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:59
 msgid "Every ban in force was lifted, except those given until lifted"
-msgstr ""
+msgstr "Мөөнөтсүз тыюулардан башка бардык күчүндөгү тыюулар алынды"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:80
@@ -1051,34 +1083,34 @@ msgstr "Катталганы ырасталды"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:60
 msgid "The e-mail is confirmed"
-msgstr ""
+msgstr "Электрондук почта дареги ырасталды"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:79
 msgid "The account is not waiting for approval any more"
-msgstr ""
+msgstr "Аккаунт эми жактырууну күтпөйт"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:83
 msgid "Delete the registration"
-msgstr ""
+msgstr "Катталуу өтүнүчүн өчүрүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:84
 msgid "The account is removed for good. Nobody has let it in yet, so it leaves nothing behind."
-msgstr ""
+msgstr "Аккаунт биротоло өчүрүлөт. Ал али жактырыла элек болгондуктан, ага байланыштуу маалымат калбайт."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:107
 msgid "Nobody is waiting for approval"
-msgstr ""
+msgstr "Жактырууну күтүп жаткан аккаунттар жок"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:111
 msgid "Delete all registrations"
-msgstr ""
+msgstr "Бардык катталуу өтүнүчтөрүн өчүрүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:112
 #, php-format
 msgid "%d account waiting for approval is removed for good."
 msgid_plural "%d accounts waiting for approval are removed for good."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Жактырууну күтүп жаткан %d аккаунт биротоло өчүрүлөт."
+msgstr[1] "Жактырууну күтүп жаткан %d аккаунт биротоло өчүрүлөт."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:116
 #: modules/johncms/admin/templates/users/tabs.twig:22
@@ -1091,18 +1123,18 @@ msgstr "Бардык текшерилбеген каттоолор өчүрүл�
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:134
 msgid "Nobody from this address is waiting for approval"
-msgstr ""
+msgstr "Бул даректен катталган, жактырууну күтүп жаткан аккаунттар жок"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:138
 msgid "Delete the registrations from an address"
-msgstr ""
+msgstr "Дарек боюнча катталуу өтүнүчтөрүн өчүрүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:140
 #, php-format
 msgid "%1$d account waiting for approval registered from %2$s is removed for good."
 msgid_plural "%1$d accounts waiting for approval registered from %2$s are removed for good."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s дарегинен катталган, жактырууну күтүп жаткан %1$d аккаунт биротоло өчүрүлөт."
+msgstr[1] "%2$s дарегинен катталган, жактырууну күтүп жаткан %1$d аккаунт биротоло өчүрүлөт."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
 msgid "All unconfirmed registrations with selected IP were deleted"
@@ -1110,7 +1142,7 @@ msgstr "Бардык тастыкталбаган IP  каттоолор өчү�
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:188
 msgid "Nothing to delete"
-msgstr ""
+msgstr "Өчүрө турган эч нерсе жок"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:114
 msgid "User banned"
@@ -1121,11 +1153,11 @@ msgstr "Колдонуучуга тыюу салынган"
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:50
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:46
 msgid "Lift the ban"
-msgstr ""
+msgstr "Тыюуну алып салуу"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:122
 msgid "The ban ends now. Its record stays in the history."
-msgstr ""
+msgstr "Тыюу азыр аяктайт. Ал тууралуу жазуу таржымалда калат."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:132
 msgid "Ban terminated"
@@ -1133,11 +1165,11 @@ msgstr "Колдонуучуга тыюу салуу жок кылынды"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:139
 msgid "Delete the record of the ban"
-msgstr ""
+msgstr "Тыюу тууралуу жазууну өчүрүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:140
 msgid "The ban goes with its record in the history, and the karma it cost comes back."
-msgstr ""
+msgstr "Тыюу жана анын таржымалдагы жазуусу өчүрүлөт, ал эми тыюудан улам кемитилген карма кайтарылат."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:150
 msgid "Ban deleted"
@@ -1146,11 +1178,11 @@ msgstr "Тыюу салуу жок кылынды"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:157
 #: modules/johncms/admin/templates/user/bans.twig:21
 msgid "Clear the history"
-msgstr ""
+msgstr "Таржымалды тазалоо"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:158
 msgid "Every ban that has run out or was lifted goes, with the karma it cost. The bans in force stay."
-msgstr ""
+msgstr "Мөөнөтү бүткөн же алынып салынган тыюулар таржымалдан өчүрүлүп, алар үчүн кемитилген карма кайтарылат. Күчүндөгү тыюулар сакталат."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:160
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:23
@@ -1177,7 +1209,7 @@ msgstr "Тыюу салуу"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "You cannot change this account"
-msgstr ""
+msgstr "Бул аккаунтту өзгөртө албайсыз"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:322
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:325
@@ -1186,45 +1218,45 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:122
 #: modules/johncms/admin/templates/user/view.twig:69
 msgid "Bans"
-msgstr ""
+msgstr "Тыюулар"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:59
 #: modules/johncms/admin/templates/users-cleanup.twig:74
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:10
 msgid "Delete inactive accounts"
-msgstr ""
+msgstr "Активдүү эмес аккаунттарды өчүрүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:74
 #, php-format
 msgid "%d account deleted"
 msgid_plural "%d accounts deleted"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d аккаунт өчүрүлдү"
+msgstr[1] "%d аккаунт өчүрүлдү"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:69
 msgid "The profile is saved"
-msgstr ""
+msgstr "Профиль сакталды"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:103
 msgid "The password is changed"
-msgstr ""
+msgstr "Сырсөз өзгөртүлдү"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:116
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:76
 msgid "Reset settings"
-msgstr ""
+msgstr "Орнотууларды баштапкы абалга келтирүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:117
 msgid "The settings of the account and of its forum go back to the defaults."
-msgstr ""
+msgstr "Аккаунттун жана анын форумунун орнотуулары демейки маанилерине кайтарылат."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:121
 msgid "Reset"
-msgstr ""
+msgstr "Баштапкы абалга келтирүү"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:145
 msgid "The settings are reset"
-msgstr ""
+msgstr "Орнотуулар баштапкы абалга келтирилди"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:155
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
@@ -1255,18 +1287,18 @@ msgstr "Сырсөз"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:48
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:125
 msgid "Sessions"
-msgstr ""
+msgstr "Сеанстар"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:67
 msgid "The session is closed"
-msgstr ""
+msgstr "Сеанс аяктады"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:84
 #, php-format
 msgid "%d session is closed"
 msgid_plural "%d sessions are closed"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d сеанс аяктады"
+msgstr[1] "%d сеанс аяктады"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
@@ -1275,7 +1307,7 @@ msgstr "Коопсуздук коду туура эмес"
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:72
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "Аракеттер өтө көп болду. %s өткөндөн кийин кайра аракет кылыңыз."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:80
 msgid "Authorization failed"
@@ -1293,8 +1325,8 @@ msgstr "Сиз сыр сөздү жазган жоксуз"
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d мүнөт"
+msgstr[1] "%d мүнөт"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:121
 #: modules/johncms/admin/src/Application/Middlewares/SuperAdminAccessMiddleware.php:55
@@ -1312,7 +1344,7 @@ msgstr "Кирүү"
 
 #: modules/johncms/admin/src/Application/Dashboard/PasswordGuessingAttentionProvider.php:41
 msgid "Addresses that may be guessing passwords"
-msgstr ""
+msgstr "Сырсөздөрдү болжоп жаткан болушу мүмкүн болгон даректер"
 
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
@@ -1321,27 +1353,27 @@ msgstr "Катталган колдонуучулар"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
-msgstr ""
+msgstr "Тапшырмаларды пландоочу (cron) бир да жолу иштеген эмес"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:45
 msgid "The task scheduler (cron) has stopped"
-msgstr ""
+msgstr "Тапшырмаларды пландоочу (cron) токтоп калды"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:53
 msgid "The disk is running out of space"
-msgstr ""
+msgstr "Дисктеги бош орун түгөнүп баратат"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:36
 msgid "Critical system checks failed"
-msgstr ""
+msgstr "Маанилүү системалык текшерүүлөрдөн өтпөй калды"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:40
 msgid "System check recommendations"
-msgstr ""
+msgstr "Системалык текшерүүлөрдүн сунуштары"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:44
 msgid "Some system checks could not be completed"
-msgstr ""
+msgstr "Айрым системалык текшерүүлөрдү аяктоо мүмкүн болгон жок"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:29
 msgid "registered visitors today"
@@ -1353,39 +1385,39 @@ msgstr "бүгүн катталды"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:30
 msgid "Find a user"
-msgstr ""
+msgstr "Колдонуучуну издөө"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:31
 msgid "Search by IP"
-msgstr ""
+msgstr "IP дареги боюнча издөө"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:32
 msgid "Add an advertisement"
-msgstr ""
+msgstr "Жарнама кошуу"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:33
 msgid "Site settings"
-msgstr ""
+msgstr "Сайттын орнотуулары"
 
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:64
 msgid "Browsing as the user"
-msgstr ""
+msgstr "Колдонуучунун атынан карап чыгуу"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:41
 msgid "Open the report on the state of the installation"
-msgstr ""
+msgstr "Орнотуунун абалы тууралуу отчётту ачуу"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:48
 msgid "Read the sign-in log"
-msgstr ""
+msgstr "Кирүү журналын окуу"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
-msgstr ""
+msgstr "Жарнаманы башкаруу"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
-msgstr ""
+msgstr "Смайлдардын каталогун кайра түзүү"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:38
 #: modules/johncms/admin/templates/auth-log/results.twig:32
@@ -1406,34 +1438,34 @@ msgstr "Колдонуучу"
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:21
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:24
 msgid "Any"
-msgstr ""
+msgstr "Баары"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:78
 #: modules/johncms/admin/templates/auth-log/results.twig:31
 msgid "Event"
-msgstr ""
+msgstr "Окуя"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:87
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:200
 msgid "Any time"
-msgstr ""
+msgstr "Каалаган убакыт"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:88
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:188
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:201
 msgid "In the last 24 hours"
-msgstr ""
+msgstr "Акыркы 24 саатта"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:89
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:189
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:202
 msgid "In the last 7 days"
-msgstr ""
+msgstr "Акыркы 7 күндө"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:90
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:203
 msgid "In the last 30 days"
-msgstr ""
+msgstr "Акыркы 30 күндө"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:99
 msgid "Period"
@@ -1441,15 +1473,15 @@ msgstr "Мезгил"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:74
 msgid "Banned now"
-msgstr ""
+msgstr "Учурда тыюу салынгандар"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:75
 msgid "Every offender"
-msgstr ""
+msgstr "Эреже бузгандардын баары"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:103
 msgid "Kind"
-msgstr ""
+msgstr "Түрү"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:53
 msgid "Violations history"
@@ -1467,33 +1499,33 @@ msgstr "Колдонуучунун профили"
 #: modules/johncms/admin/templates/ads.twig:107
 #: modules/johncms/admin/templates/reaction-row.twig:14
 msgid "Move up"
-msgstr ""
+msgstr "Жогору жылдыруу"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:36
 #: modules/johncms/admin/templates/ads.twig:110
 #: modules/johncms/admin/templates/reaction-row.twig:17
 msgid "Move down"
-msgstr ""
+msgstr "Төмөн жылдыруу"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn off"
-msgstr ""
+msgstr "Өчүрүп коюу"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn on"
-msgstr ""
+msgstr "Күйгүзүү"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:61
 msgid "On every page"
-msgstr ""
+msgstr "Ар бир баракта"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:63
 msgid "Only on the homepage"
-msgstr ""
+msgstr "Башкы баракта гана"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:64
 msgid "On every page, its own code on the homepage"
-msgstr ""
+msgstr "Ар бир баракта, башкы барак үчүн өзүнчө код"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:32
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:79
@@ -1511,12 +1543,12 @@ msgstr "Экинчи IP туура эмес жазылган"
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:31
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch on"
-msgstr ""
+msgstr "Күйгүзүү"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:34
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch off"
-msgstr ""
+msgstr "Өчүрүп коюу"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:37
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
@@ -1527,15 +1559,15 @@ msgstr "Жаңыртуу"
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/reaction-row.twig:20
 msgid "Remove"
-msgstr ""
+msgstr "Алып салуу"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:61
 msgid "Switched on"
-msgstr ""
+msgstr "Күйгүзүлгөн"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:62
 msgid "Switched off"
-msgstr ""
+msgstr "Өчүрүлгөн"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:63
 msgid "Not installed"
@@ -1543,19 +1575,19 @@ msgstr "Орнотулган жок"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:64
 msgid "Broken"
-msgstr ""
+msgstr "Бузулган"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:65
 msgid "Incompatible"
-msgstr ""
+msgstr "Шайкеш эмес"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:66
 msgid "Installation unfinished"
-msgstr ""
+msgstr "Орнотуу аяктаган жок"
 
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:58
 msgid "Everybody signed in"
-msgstr ""
+msgstr "Киргендердин баары"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
@@ -1564,11 +1596,11 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:28
 #: modules/johncms/downloads/templates/admin/index.twig:36
 msgid "Open on the site"
-msgstr ""
+msgstr "Сайттан ачуу"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:83
 msgid "Browse as this user"
-msgstr ""
+msgstr "Бул колдонуучунун атынан карап чыгуу"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:94
 msgid "Remove IP"
@@ -1580,41 +1612,41 @@ msgstr "Ырастоо"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:121
 msgid "Confirm the e-mail"
-msgstr ""
+msgstr "Электрондук почта дарегин ырастоо"
 
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:50
 msgid "Delete the record"
-msgstr ""
+msgstr "Жазууну өчүрүү"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:112
 msgid "Overview"
-msgstr ""
+msgstr "Жалпы маалымат"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:187
 msgid "Unknown"
-msgstr ""
+msgstr "Белгисиз"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:195
 #, php-format
 msgid "Through %s"
-msgstr ""
+msgstr "%s аркылуу"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:196
 #, php-format
 msgid "API: %s"
-msgstr ""
+msgstr "API: %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:197
 msgid "Registration form"
-msgstr ""
+msgstr "Катталуу формасы"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
 msgid "Installer"
-msgstr ""
+msgstr "Орнотуу программасы"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:43
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:20
@@ -1641,13 +1673,13 @@ msgstr "Бардык"
 #: modules/johncms/admin/templates/users.twig:29
 #: modules/johncms/admin/templates/users/results.twig:62
 msgid "Awaiting approval"
-msgstr ""
+msgstr "Жактырууну күтүп жатат"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:124
 #: modules/johncms/admin/templates/user/view.twig:29
 #: modules/johncms/admin/templates/users/results.twig:64
 msgid "E-mail not confirmed"
-msgstr ""
+msgstr "Электрондук почта дареги ырасталган эмес"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:127
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:10
@@ -1660,14 +1692,14 @@ msgstr ""
 #: modules/johncms/admin/templates/users.twig:30
 #: modules/johncms/admin/templates/users/results.twig:66
 msgid "Banned"
-msgstr ""
+msgstr "Тыюу салынган"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:149
 #: modules/johncms/admin/templates/style-guide/examples/filter-chips.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:16
 msgid "Staff"
-msgstr ""
+msgstr "Команда"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:156
 #: modules/johncms/admin/templates/roles.twig:29
@@ -1675,7 +1707,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:11
 #: modules/johncms/admin/templates/user-roles.twig:35
 msgid "Role"
-msgstr ""
+msgstr "Роль"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:187
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:3
@@ -1683,43 +1715,43 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:41
 #: modules/johncms/admin/templates/users.twig:27
 msgid "Online now"
-msgstr ""
+msgstr "Азыр онлайн"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:190
 msgid "Not seen for half a year"
-msgstr ""
+msgstr "Жарым жылдан бери кире элек"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:204
 msgid "In the last year"
-msgstr ""
+msgstr "Акыркы бир жылда"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Free disk space"
-msgstr ""
+msgstr "Дисктеги бош орун"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:34
 #, php-format
 msgid "Free space: %s"
-msgstr ""
+msgstr "Бош орун: %s"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:38
 #, php-format
 msgid "Keep at least %d%% of the filesystem free for uploads, cache and logs."
-msgstr ""
+msgstr "Жүктөөлөр, кэш жана журналдар үчүн файл системасынын кеминде %d%% бөлүгүн бош кармаңыз."
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 #: modules/johncms/admin/templates/dashboard/system.twig:17
 msgid "Task scheduler (cron)"
-msgstr ""
+msgstr "Тапшырмаларды пландоочу (cron)"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:35
 msgid "Never run"
-msgstr ""
+msgstr "Эч качан иштеген эмес"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:38
 #, php-format
 msgid "Cron should run php system/bin/console schedule:run every minute. A heartbeat older than %d minutes means background tasks may have stopped."
-msgstr ""
+msgstr "Cron ар мүнөт сайын php system/bin/console schedule:run буйругун иштетиши керек. Акыркы иштегени тууралуу белги %d мүнөттөн эски болсо, фондогу тапшырмалар токтоп калган болушу мүмкүн."
 
 #: modules/johncms/admin/src/Application/UseCases/ChangeUserPasswordUseCase.php:45
 msgid "The password confirmation you entered is wrong"
@@ -1727,20 +1759,20 @@ msgstr "Жаңы сырсөздү ырастоо туура эмес кирги�
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:43
 msgid "You cannot manage a role that outranks your own"
-msgstr ""
+msgstr "Өз ролуңуздан жогору турган ролду башкара албайсыз"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:47
 msgid "You cannot place a role above your own"
-msgstr ""
+msgstr "Ролду өз ролуңуздан жогору коё албайсыз"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureUserRoleAccessUseCase.php:30
 msgid "You cannot change the roles of somebody who outranks you"
-msgstr ""
+msgstr "Сизден жогору укугу бар колдонуучунун ролдорун өзгөртө албайсыз"
 
 #: modules/johncms/admin/src/Application/UseCases/GetAuthLogUseCase.php:101
 #, php-format
 msgid "Service: %s"
-msgstr ""
+msgstr "Сервис: %s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
@@ -1753,7 +1785,7 @@ msgstr "Шилтеме"
 
 #: modules/johncms/admin/templates/ad-form.twig:51
 msgid "Address"
-msgstr ""
+msgstr "Дарек"
 
 #: modules/johncms/admin/templates/ad-form.twig:56
 #: modules/johncms/admin/templates/settings.twig:103
@@ -1764,7 +1796,7 @@ msgstr "Аталышы"
 
 #: modules/johncms/admin/templates/ad-form.twig:59
 msgid "Several titles separated by | are shown in turn, one per page view."
-msgstr ""
+msgstr "| белгиси менен бөлүнгөн аталыштар кезеги менен көрсөтүлөт. Барак ар бир ачылганда бир аталыш чыгат."
 
 #: modules/johncms/admin/templates/ad-form.twig:62
 msgid "Color"
@@ -1772,18 +1804,18 @@ msgstr "Түсү"
 
 #: modules/johncms/admin/templates/ad-form.twig:65
 msgid "Pick a color"
-msgstr ""
+msgstr "Түс тандоо"
 
 #: modules/johncms/admin/templates/ad-form.twig:70
 msgid "Six hexadecimal digits. Leave it empty to keep the color of the theme."
-msgstr ""
+msgstr "Алты он алтылык белги. Жасалганын түсүн сактоо үчүн талааны бош калтырыңыз."
 
 #: modules/johncms/admin/templates/ad-form.twig:76
 #: modules/johncms/admin/templates/ads.twig:56
 #: modules/johncms/admin/templates/ads.twig:78
 #: modules/johncms/admin/templates/mention-settings.twig:32
 msgid "Limits"
-msgstr ""
+msgstr "Чектер"
 
 #: modules/johncms/admin/templates/ad-form.twig:80
 msgid "Hits"
@@ -1791,7 +1823,7 @@ msgstr "Өтүүлөр"
 
 #: modules/johncms/admin/templates/ad-form.twig:82
 msgid "The link is hidden after this many clicks. 0 means no limit."
-msgstr ""
+msgstr "Шилтеме көрсөтүлгөн санда басылгандан кийин жашырылат. 0 болсо, чек коюлбайт."
 
 #: modules/johncms/admin/templates/ad-form.twig:85
 msgid "Days"
@@ -1799,7 +1831,7 @@ msgstr "Күндөрү"
 
 #: modules/johncms/admin/templates/ad-form.twig:87
 msgid "The link is hidden this many days after it was added. 0 means no limit."
-msgstr ""
+msgstr "Шилтеме кошулгандан кийин ушул сандагы күн өткөндө жашырылат. 0 болсо, чек коюлбайт."
 
 #: modules/johncms/admin/templates/ad-form.twig:92
 msgid "Direct Link"
@@ -1807,7 +1839,7 @@ msgstr "Түз шилтеме"
 
 #: modules/johncms/admin/templates/ad-form.twig:93
 msgid "The link leads straight to the address: its clicks are not counted and the hit limit does not apply."
-msgstr ""
+msgstr "Шилтеме түз эле дарекке алып барат. Өтүүлөр эсептелбейт жана өтүүлөрдүн чеги колдонулбайт."
 
 #: modules/johncms/admin/templates/ad-form.twig:101
 #: modules/johncms/admin/templates/counter-form.twig:59
@@ -1817,23 +1849,23 @@ msgstr "Алдын ала көрүү"
 
 #: modules/johncms/admin/templates/ad-form.twig:106
 msgid "Title of the link"
-msgstr ""
+msgstr "Шилтеменин аталышы"
 
 #: modules/johncms/admin/templates/ad-form.twig:108
 msgid "This is how the link looks on the site; the colors of the theme may differ."
-msgstr ""
+msgstr "Шилтеме сайтта ушундай көрүнөт. Жасалганын түстөрү айырмаланышы мүмкүн."
 
 #: modules/johncms/admin/templates/ad-form.twig:115
 msgid "Who sees it"
-msgstr ""
+msgstr "Ким көрө алат"
 
 #: modules/johncms/admin/templates/ad-form.twig:122
 msgid "Place on the page"
-msgstr ""
+msgstr "Барактагы орду"
 
 #: modules/johncms/admin/templates/ad-form.twig:129
 msgid "Pages"
-msgstr ""
+msgstr "Барактар"
 
 #: modules/johncms/admin/templates/ad-form.twig:136
 msgid "Styling links"
@@ -1854,16 +1886,16 @@ msgstr "Асты сызылган"
 #: modules/johncms/admin/templates/ads.twig:40
 #: modules/johncms/admin/templates/external-providers.twig:22
 msgid "The list is empty"
-msgstr "Тизмеси бош"
+msgstr "Тизме бош"
 
 #: modules/johncms/admin/templates/ads.twig:41
 msgid "There are no links in this place yet."
-msgstr ""
+msgstr "Бул жерде азырынча шилтемелер жок."
 
 #: modules/johncms/admin/templates/ads.twig:55
 #: modules/johncms/admin/templates/ads.twig:74
 msgid "Shown to"
-msgstr ""
+msgstr "Кимге көрсөтүлөт"
 
 #: modules/johncms/admin/templates/ads.twig:57
 #: modules/johncms/admin/templates/ads.twig:92
@@ -1899,39 +1931,39 @@ msgstr "Иш-аракеттер"
 
 #: modules/johncms/admin/templates/ads.twig:81
 msgid "Hits are not counted"
-msgstr ""
+msgstr "Өтүүлөр эсептелбейт"
 
 #: modules/johncms/admin/templates/ads.twig:83
 msgid "%1$s of %2$s hit"
 msgid_plural "%1$s of %2$s hits"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s ичинен %1$s өтүү"
+msgstr[1] "%2$s ичинен %1$s өтүү"
 
 #: modules/johncms/admin/templates/ads.twig:85
 msgid "%s hit"
 msgid_plural "%s hits"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s өтүү"
+msgstr[1] "%s өтүү"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Ends: %s"
-msgstr ""
+msgstr "Аяктайт: %s"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Started: %s"
-msgstr ""
+msgstr "Башталды: %s"
 
 #: modules/johncms/admin/templates/ads.twig:94
 msgid "Shown"
-msgstr ""
+msgstr "Көрсөтүлөт"
 
 #: modules/johncms/admin/templates/ads.twig:96
 msgid "Limit reached"
-msgstr ""
+msgstr "Чекке жетти"
 
 #: modules/johncms/admin/templates/ads.twig:98
 msgid "Hidden"
-msgstr ""
+msgstr "Жашырылган"
 
 #: modules/johncms/admin/templates/ads.twig:113
 msgid "Hide"
@@ -1943,7 +1975,7 @@ msgstr "Көрсөтүү"
 
 #: modules/johncms/admin/templates/ads.twig:118
 msgid "Start over"
-msgstr ""
+msgstr "Кайра баштоо"
 
 #: modules/johncms/admin/templates/ads.twig:129
 #: modules/johncms/admin/templates/counters.twig:73
@@ -1953,7 +1985,7 @@ msgstr "Баары:"
 
 #: modules/johncms/admin/templates/antiflood.twig:20
 msgid "The antiflood makes a visitor wait between two posts. The delay is different by day and by night, and the mode decides which of them applies."
-msgstr ""
+msgstr "Антифлуд коноктун эки билдирүүсүнүн ортосунда күтүү убактысын коёт. Күндүзгү жана түнкү күтүү мөөнөттөрү айырмаланат. Кайсынысы колдонуларын режим аныктайт."
 
 #: modules/johncms/admin/templates/antiflood.twig:29
 msgid "Operation mode"
@@ -1969,11 +2001,11 @@ msgstr "секунд"
 
 #: modules/johncms/admin/templates/antiflood.twig:62
 msgid "From %d to %d seconds"
-msgstr ""
+msgstr "%1$d менен %2$d секунддун аралыгында"
 
 #: modules/johncms/admin/templates/antiflood.twig:68
 msgid "The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here."
-msgstr ""
+msgstr "Толук күтүү мөөнөтүн өткөрбөй жазууга уруксаты бар команда мүчөлөрү бул жөндөөгө карабастан бир нече секунд күтүшөт."
 
 #: modules/johncms/admin/templates/antiflood.twig:75
 msgid "Day mode"
@@ -1981,7 +2013,7 @@ msgstr "Күндүзгү режим"
 
 #: modules/johncms/admin/templates/antiflood.twig:76
 msgid "For the \"Day / Night\" mode"
-msgstr ""
+msgstr "«Күндүз / Түнкүсүн» режими үчүн"
 
 #: modules/johncms/admin/templates/antiflood.twig:80
 msgid "Beginning of day"
@@ -1993,26 +2025,26 @@ msgstr "Күндүн аягы"
 
 #: modules/johncms/admin/templates/antiflood.twig:89
 msgid "From %d:00 to %d:00"
-msgstr ""
+msgstr "%1$d:00дөн %2$d:00гө чейин"
 
 #: modules/johncms/admin/templates/auth-log.twig:22
 msgid "Search the log"
-msgstr ""
+msgstr "Журналдан издөө"
 
 #: modules/johncms/admin/templates/auth-log.twig:23
 msgid "Nickname, ID or IP"
-msgstr ""
+msgstr "Ник, ID же IP дареги"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:22
 msgid "Nothing in the log"
-msgstr ""
+msgstr "Журналда жазуулар жок"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:23
 #: modules/johncms/admin/templates/bans/results.twig:17
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:5
 #: modules/johncms/admin/templates/users/results.twig:18
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Издөө сурамын өзгөртүңүз же чыпкаларды баштапкы абалга келтириңиз."
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
 #: modules/johncms/admin/templates/settings.twig:160
@@ -2021,15 +2053,15 @@ msgstr "Убактысы"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:33
 msgid "Performed by"
-msgstr ""
+msgstr "Аткарган"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:35
 msgid "Details"
-msgstr ""
+msgstr "Чоо-жайы"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:58
 msgid "Everything from this address"
-msgstr ""
+msgstr "Бул дарек боюнча баары"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
@@ -2038,15 +2070,15 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
 msgid "Found: %s"
-msgstr ""
+msgstr "Табылды: %s"
 
 #: modules/johncms/admin/templates/bans.twig:37
 msgid "Search the banned"
-msgstr ""
+msgstr "Тыюу салынгандарды издөө"
 
 #: modules/johncms/admin/templates/bans.twig:38
 msgid "Nickname or ID"
-msgstr ""
+msgstr "Ник же ID"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
 msgid "Unban all"
@@ -2054,7 +2086,7 @@ msgstr "Бардык тыюу салынгандарды бошотуу"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
 msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
-msgstr ""
+msgstr "Мөөнөтсүз тыюулардан башка бардык күчүндөгү тыюулар азыр аяктайт. Эреже бузуулардын таржымалы сакталат."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:25
 msgid "Clear Ban database"
@@ -2062,15 +2094,15 @@ msgstr "Бардык тыюуларды тазалоо"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:26
 msgid "Every ban ends and the history of violations is deleted for good. The karma the bans cost comes back."
-msgstr ""
+msgstr "Бардык тыюулар аяктап, эреже бузуулардын таржымалы биротоло өчүрүлөт. Тыюулар үчүн кемитилген карма кайтарылат."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:34
 msgid "Grant the amnesty"
-msgstr ""
+msgstr "Мунапыс берүү"
 
 #: modules/johncms/admin/templates/bans/results.twig:16
 msgid "Nobody is banned"
-msgstr ""
+msgstr "Эч кимге тыюу салынган эмес"
 
 #: modules/johncms/admin/templates/bans/results.twig:26
 #: modules/johncms/admin/templates/user/ban-dialog.twig:59
@@ -2081,7 +2113,7 @@ msgstr "Себеби"
 #: modules/johncms/admin/templates/bans/results.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:43
 msgid "Given"
-msgstr ""
+msgstr "Салынган күнү"
 
 #: modules/johncms/admin/templates/bans/results.twig:28
 msgid "Violations"
@@ -2090,79 +2122,79 @@ msgstr "Тартип бузуу"
 #: modules/johncms/admin/templates/bans/results.twig:48
 #: modules/johncms/admin/templates/user/bans.twig:54
 msgid "%s left"
-msgstr ""
+msgstr "%s калды"
 
 #: modules/johncms/admin/templates/bans/results.twig:51
 #: modules/johncms/admin/templates/user/bans.twig:57
 #: modules/johncms/admin/templates/user/view.twig:82
 #: modules/johncms/admin/templates/users/results.twig:67
 msgid "until %s"
-msgstr ""
+msgstr "%s чейин"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:61
 msgid "Pick the captcha the forms of the site ask for; fill in the keys of a service before picking it."
-msgstr ""
+msgstr "Сайттын формаларында колдонула турган CAPTCHA'ны тандаңыз. Сервисти тандаардан мурун анын ачкычтарын киргизиңиз."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:79
 msgid "Captcha services"
-msgstr ""
+msgstr "CAPTCHA сервистери"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:80
 msgid "Each needs the keys it gives in its own panel."
-msgstr ""
+msgstr "Ар бир сервис үчүн анын өз панелинен берилген ачкычтар керек."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:26
 msgid "In use"
-msgstr ""
+msgstr "Колдонулууда"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:28
 #: modules/johncms/admin/templates/external-providers.twig:40
 msgid "Not configured"
-msgstr ""
+msgstr "Жөндөлгөн эмес"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:37
 msgid "This provider is not configured yet. Until it is, the forms fall back to the picture with a code."
-msgstr ""
+msgstr "Бул сервис азырынча жөндөлө элек. Ал жөндөлгөнгө чейин формалар код камтылган сүрөттү колдонот."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:50
 msgid "Nothing to set up."
-msgstr ""
+msgstr "Жөндөөнүн кереги жок."
 
 #: modules/johncms/admin/templates/comments.twig:11
 msgid "Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed."
-msgstr ""
+msgstr "Файлдарга, макалаларга, сүрөттөргө жана жаңылыктарга жазылган пикирлер жаңысынан баштап көрсөтүлөт. Пикирдин шилтемеси сайттагы тиешелүү жерге алып барат. Ал жерден пикирге жооп берип же аны өчүрө аласыз."
 
 #: modules/johncms/admin/templates/comments.twig:23
 #: modules/johncms/admin/templates/index.twig:87
 msgid "No comments yet"
-msgstr ""
+msgstr "Азырынча пикирлер жок"
 
 #: modules/johncms/admin/templates/comments.twig:24
 #: modules/johncms/admin/templates/index.twig:88
 msgid "Only the comments of the sections you moderate are shown here."
-msgstr ""
+msgstr "Бул жерде сиз модерациялаган бөлүмдөрдүн пикирлери гана көрсөтүлөт."
 
 #: modules/johncms/admin/templates/comments/item.twig:14
 msgid "Deleted account"
-msgstr ""
+msgstr "Өчүрүлгөн аккаунт"
 
 #: modules/johncms/admin/templates/comments/item.twig:22
 msgid "Open the comments"
-msgstr ""
+msgstr "Пикирлерди ачуу"
 
 #: modules/johncms/admin/templates/components/settings-field.twig:27
 #: modules/johncms/admin/templates/external-providers.twig:69
 msgid "Saved. Fill in to replace."
-msgstr ""
+msgstr "Сакталган. Алмаштыруу үчүн талааны толтуруңуз."
 
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:16
 msgid "The code of the counter is removed from every page of the site."
-msgstr ""
+msgstr "Эсептегичтин коду сайттын бардык барактарынан алынып салынат."
 
 #: modules/johncms/admin/templates/counter-form.twig:35
 #: modules/johncms/admin/templates/counters.twig:38
 msgid "Counter"
-msgstr ""
+msgstr "Эсептегич"
 
 #: modules/johncms/admin/templates/counter-form.twig:38
 #: modules/johncms/admin/templates/user/edit.twig:52
@@ -2172,11 +2204,11 @@ msgstr "Аты"
 
 #: modules/johncms/admin/templates/counter-form.twig:39
 msgid "Yandex Metrica"
-msgstr ""
+msgstr "Яндекс Метрика"
 
 #: modules/johncms/admin/templates/counter-form.twig:41
 msgid "Seen only in the panel."
-msgstr ""
+msgstr "Панелде гана көрүнөт."
 
 #: modules/johncms/admin/templates/counter-form.twig:44
 #: modules/johncms/admin/templates/counter-form.twig:65
@@ -2185,24 +2217,24 @@ msgstr "Код"
 
 #: modules/johncms/admin/templates/counter-form.twig:47
 msgid "Paste the code as the analytics service gives it. It is printed at the bottom of the page as it is."
-msgstr ""
+msgstr "Аналитика сервиси берген кодду ошол бойдон чаптаңыз. Ал барактын аягында өзгөртүүсүз чыгарылат."
 
 #: modules/johncms/admin/templates/counter-form.twig:50
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Second code"
-msgstr ""
+msgstr "Экинчи код"
 
 #: modules/johncms/admin/templates/counter-form.twig:52
 msgid "Needed only when the homepage has its own code: the first code goes there, this one on the other pages."
-msgstr ""
+msgstr "Башкы барак үчүн өзүнчө код болгондо гана керек. Биринчи код башкы баракка, экинчиси башка барактарга кошулат."
 
 #: modules/johncms/admin/templates/counter-form.twig:72
 msgid "The saved code, run apart from the panel. A counter that only sends statistics shows nothing here."
-msgstr ""
+msgstr "Сакталган код панелден өзүнчө иштетилет. Статистика гана жөнөткөн эсептегич бул жерде эч нерсе көрсөтпөйт."
 
 #: modules/johncms/admin/templates/counter-form.twig:80
 msgid "Showing"
-msgstr ""
+msgstr "Көрсөтүү"
 
 #: modules/johncms/admin/templates/counter-form.twig:84
 #: modules/johncms/admin/templates/dashboard/system.twig:73
@@ -2215,48 +2247,48 @@ msgstr "Куки-файлдарга макулдук берилгенден ки
 
 #: modules/johncms/admin/templates/counter-form.twig:89
 msgid "The code runs only after the visitor accepts the cookie banner."
-msgstr ""
+msgstr "Конок куки баннерине макулдук бергенден кийин гана код иштейт."
 
 #: modules/johncms/admin/templates/counter-form.twig:93
 msgid "The cookie banner is turned off: nobody can accept it, so a counter waiting for the consent never loads."
-msgstr ""
+msgstr "Куки баннери өчүрүлгөн. Коноктор макулдук бере албагандыктан, макулдукту күткөн эсептегич жүктөлбөйт."
 
 #: modules/johncms/admin/templates/counter-form.twig:101
 #: modules/johncms/admin/templates/counters.twig:39
 msgid "Where"
-msgstr ""
+msgstr "Кайсы жерде"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The code on every page"
-msgstr ""
+msgstr "Ар бир барактагы код"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The usual choice for an analytics service."
-msgstr ""
+msgstr "Аналитика сервиси үчүн кадимки тандоо."
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "Its own code on the homepage"
-msgstr ""
+msgstr "Башкы баракта өзүнчө код"
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "The first code on the homepage, the second on the other pages. Without the second code the counter is only on the homepage."
-msgstr ""
+msgstr "Биринчи код башкы баракта, экинчиси башка барактарда иштейт. Экинчи код жок болсо, эсептегич башкы баракта гана иштейт."
 
 #: modules/johncms/admin/templates/counter-form.twig:108
 msgid "The second code on every page"
-msgstr ""
+msgstr "Экинчи код ар бир баракта"
 
 #: modules/johncms/admin/templates/counters.twig:24
 msgid "There are no counters yet"
-msgstr ""
+msgstr "Азырынча эсептегичтер жок"
 
 #: modules/johncms/admin/templates/counters.twig:25
 msgid "A counter is the code of an analytics service, such as Yandex Metrica or Google Analytics, printed at the bottom of every page."
-msgstr ""
+msgstr "Эсептегич — Яндекс Метрика же Google Analytics сыяктуу аналитика сервисинин ар бир барактын аягында чыгарыла турган коду."
 
 #: modules/johncms/admin/templates/counters.twig:52
 msgid "After the cookie consent"
-msgstr ""
+msgstr "Кукиге макулдук берилгенден кийин"
 
 #: modules/johncms/admin/templates/counters.twig:59
 msgid "On"
@@ -2268,20 +2300,20 @@ msgstr "Өчүрүү"
 
 #: modules/johncms/admin/templates/counters.twig:74
 msgid "The site prints the counters in this order."
-msgstr ""
+msgstr "Сайт эсептегичтерди ушул иретте чыгарат."
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:18
 #: modules/johncms/admin/templates/dashboard/metric.twig:29
 msgid "The day before: %d"
-msgstr ""
+msgstr "Мурунку күнү: %d"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:23
 msgid "as the day before"
-msgstr ""
+msgstr "мурунку күндөгүдөй"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:41
 msgid "Over %d days: from %d to %d a day"
-msgstr ""
+msgstr "%1$d күндө: күнүнө %2$d менен %3$d аралыгында"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:12
 msgid "Security"
@@ -2289,47 +2321,47 @@ msgstr "Коопсуздук"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:21
 msgid "Failed sign-ins today"
-msgstr ""
+msgstr "Бүгүнкү ишке ашпаган кирүү аракеттери"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:27
 msgid "Active bans"
-msgstr ""
+msgstr "Күчүндөгү тыюулар"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:28
 msgid "Bans issued today"
-msgstr ""
+msgstr "Бүгүн салынган тыюулар"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:32
 msgid "Refused most often today"
-msgstr ""
+msgstr "Бүгүн кирүү аракеттери эң көп четке кагылган даректер"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:38
 msgid "Refused attempts"
-msgstr ""
+msgstr "Четке кагылган аракеттер"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:46
 msgid "No sign-in was refused."
-msgstr ""
+msgstr "Четке кагылган кирүү аракети болгон жок."
 
 #: modules/johncms/admin/templates/dashboard/security.twig:49
 msgid "Staff sign-ins"
-msgstr ""
+msgstr "Команда мүчөлөрүнүн кирүүлөрү"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:62
 msgid "Nobody of the staff has signed in yet."
-msgstr ""
+msgstr "Команданын бир да мүчөсү кире элек."
 
 #: modules/johncms/admin/templates/dashboard/system.twig:20
 msgid "Runs"
-msgstr ""
+msgstr "Иштеп жатат"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:22
 msgid "Has never run"
-msgstr ""
+msgstr "Эч качан иштеген эмес"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:24
 msgid "Stopped"
-msgstr ""
+msgstr "Токтогон"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 #: modules/johncms/admin/templates/maintenance.twig:50
@@ -2338,19 +2370,19 @@ msgstr "Акыркы жолу аткарылганы"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 msgid "never"
-msgstr ""
+msgstr "эч качан"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:30
 msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:"
-msgstr ""
+msgstr "Почта, тазалоо жана панелдин тапшырмалары аны күтүп жатат. Сервердин crontab файлына бул сапты кошуңуз:"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:32
 msgid "How to set up the scheduler"
-msgstr ""
+msgstr "Тапшырмаларды пландоочуну кантип жөндөө керек"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:39
 msgid "Versions"
-msgstr ""
+msgstr "Версиялар"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:44
 msgid "Database"
@@ -2359,31 +2391,31 @@ msgstr "Маалымат базасы"
 #: modules/johncms/admin/templates/dashboard/system.twig:51
 #: modules/johncms/admin/templates/dashboard/system.twig:56
 msgid "Disk"
-msgstr ""
+msgstr "Диск"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:59
 msgid "%s free of %s"
-msgstr ""
+msgstr "Жалпысы %2$s, бошу %1$s"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:61
 msgid "The host does not tell."
-msgstr ""
+msgstr "Хостинг бул маалыматты бербейт."
 
 #: modules/johncms/admin/templates/dashboard/system.twig:68
 msgid "Cache and logs"
-msgstr ""
+msgstr "Кэш жана журналдар"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:71
 msgid "Cache"
-msgstr ""
+msgstr "Кэш"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:72
 msgid "Logs"
-msgstr ""
+msgstr "Журналдар"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Debug mode"
-msgstr ""
+msgstr "Мүчүлүштүктөрдү оңдоо режими"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Disabled"
@@ -2391,28 +2423,28 @@ msgstr "Өчүрүлгөн"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:80
 msgid "Clear cache"
-msgstr ""
+msgstr "Кэшти тазалоо"
 
 #: modules/johncms/admin/templates/editor-images.twig:36
 msgid "Upload limit"
-msgstr ""
+msgstr "Жүктөө чеги"
 
 #: modules/johncms/admin/templates/editor-images.twig:38
 msgid "Max. picture size"
-msgstr ""
+msgstr "Сүрөттүн эң чоң өлчөмү"
 
 #: modules/johncms/admin/templates/editor-images.twig:41
 #: modules/johncms/admin/templates/settings.twig:179
 msgid "KB"
-msgstr ""
+msgstr "КБ"
 
 #: modules/johncms/admin/templates/editor-images.twig:44
 msgid "The server accepts up to %s."
-msgstr ""
+msgstr "Сервер эң көп дегенде %s кабыл алат."
 
 #: modules/johncms/admin/templates/editor-images.twig:48
 msgid "The limit is above what the server accepts, so an upload larger than the server limit fails before the site sees it. Raise upload_max_filesize and post_max_size in php.ini, or lower this value."
-msgstr ""
+msgstr "Бул чек сервер кабыл алган өлчөмдөн жогору. Сервер чегинен чоң файл сайтка жетпей калат. php.ini файлындагы upload_max_filesize жана post_max_size маанилерин көбөйтүңүз же бул чекти азайтыңыз."
 
 #: modules/johncms/admin/templates/editor-images.twig:55
 msgid "Resolution"
@@ -2420,79 +2452,79 @@ msgstr "Уруксат"
 
 #: modules/johncms/admin/templates/editor-images.twig:59
 msgid "Max. width"
-msgstr ""
+msgstr "Эң чоң туурасы"
 
 #: modules/johncms/admin/templates/editor-images.twig:66
 msgid "Max. height"
-msgstr ""
+msgstr "Эң чоң бийиктиги"
 
 #: modules/johncms/admin/templates/editor-images.twig:72
 msgid "A larger picture is scaled down to fit these bounds, keeping its proportions. A smaller one is left alone. Zero leaves the side unconstrained."
-msgstr ""
+msgstr "Чоң сүрөт бул чектерге баткыдай, пропорциясы сакталган бойдон кичирейтилет. Кичине сүрөт өзгөртүлбөйт. 0 болсо, тиешелүү тарапка чек коюлбайт."
 
 #: modules/johncms/admin/templates/editor-images.twig:80
 msgid "Storage format"
-msgstr ""
+msgstr "Сактоо форматы"
 
 #: modules/johncms/admin/templates/editor-images.twig:94
 msgid "Quality"
-msgstr ""
+msgstr "Сапат"
 
 #: modules/johncms/admin/templates/editor-images.twig:99
 msgid "Applied when a picture is scaled down or re-encoded."
-msgstr ""
+msgstr "Сүрөт кичирейтилгенде же кайра коддолгондо колдонулат."
 
 #: modules/johncms/admin/templates/external-providers.twig:19
 msgid "Members can sign in with an account of a service turned on here. Register an application in the panel of the service, give it the callback address and fill in the keys it gives."
-msgstr ""
+msgstr "Катышуучулар бул жерде күйгүзүлгөн сервистин аккаунту аркылуу кире алышат. Сервистин панелинен колдонмо каттап, кайтарым чакыруу дарегин көрсөтүңүз жана сервис берген ачкычтарды киргизиңиз."
 
 #: modules/johncms/admin/templates/external-providers.twig:38
 msgid "Turned on"
-msgstr ""
+msgstr "Күйгүзүлгөн"
 
 #: modules/johncms/admin/templates/external-providers.twig:46
 msgid "The service is turned on, but its button is not shown on the site until both keys are filled in."
-msgstr ""
+msgstr "Сервис күйгүзүлгөн, бирок эки ачкыч тең киргизилмейинче анын баскычы сайтта көрүнбөйт."
 
 #: modules/johncms/admin/templates/external-providers.twig:52
 msgid "Members who sign in through it: %d. Without another way in: %d — turning the service off locks them out."
-msgstr ""
+msgstr "Бул сервис аркылуу кирген катышуучулар: %d. Башка кирүү жолу жоктор: %d. Сервис өчүрүлсө, алар кире албай калышат."
 
 #: modules/johncms/admin/templates/external-providers.twig:57
 msgid "Members who sign in through it: %d."
-msgstr ""
+msgstr "Бул сервис аркылуу кирген катышуучулар: %d."
 
 #: modules/johncms/admin/templates/external-providers.twig:63
 msgid "Client ID"
-msgstr ""
+msgstr "Кардардын ID'си"
 
 #: modules/johncms/admin/templates/external-providers.twig:67
 msgid "Client secret"
-msgstr ""
+msgstr "Кардардын жашыруун ачкычы"
 
 #: modules/johncms/admin/templates/external-providers.twig:74
 msgid "Callback URL"
-msgstr ""
+msgstr "Кайтарым чакыруу URL дареги"
 
 #: modules/johncms/admin/templates/external-providers.twig:77
 msgid "Copy"
-msgstr ""
+msgstr "Көчүрүү"
 
 #: modules/johncms/admin/templates/external-providers.twig:81
 msgid "Give this address to the service when registering the application."
-msgstr ""
+msgstr "Колдонмону каттоодо бул даректи сервиске бериңиз."
 
 #: modules/johncms/admin/templates/index.twig:16
 msgid "Quick actions"
-msgstr ""
+msgstr "Ыкчам аракеттер"
 
 #: modules/johncms/admin/templates/index.twig:33
 msgid "Needs attention"
-msgstr ""
+msgstr "Көңүл бурууну талап кылат"
 
 #: modules/johncms/admin/templates/index.twig:55
 msgid "Nothing needs attention: the queues are empty and the server is fine."
-msgstr ""
+msgstr "Көңүл бурууну талап кылган нерсе жок. Кезектер бош, сервер кадимкидей иштеп жатат."
 
 #: modules/johncms/admin/templates/index.twig:73
 msgid "Latest comments"
@@ -2500,11 +2532,11 @@ msgstr "Акыркы ой-пикирлер"
 
 #: modules/johncms/admin/templates/index.twig:75
 msgid "All comments"
-msgstr ""
+msgstr "Бардык пикирлер"
 
 #: modules/johncms/admin/templates/ip-search.twig:32
 msgid "Address, range or mask"
-msgstr ""
+msgstr "Дарек, диапазон же маска"
 
 #: modules/johncms/admin/templates/ip-search.twig:37
 msgid "or"
@@ -2512,33 +2544,33 @@ msgstr "же"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:18
 msgid "Not an address yet"
-msgstr ""
+msgstr "Азырынча жарактуу дарек эмес"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:24
 msgid "Who came from an address"
-msgstr ""
+msgstr "Бул даректен ким кирген"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:25
 msgid "Type an address, a range of them or a mask with * in place of a number."
-msgstr ""
+msgstr "Даректи, даректердин диапазонун же сандын ордуна * белгиси коюлган масканы киргизиңиз."
 
 #: modules/johncms/admin/templates/ip-search/results.twig:30
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:4
 #: modules/johncms/admin/templates/users/results.twig:17
 msgid "Nobody found"
-msgstr ""
+msgstr "Эч ким табылган жок"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:31
 msgid "Look in the history of the addresses: the accounts may have moved on."
-msgstr ""
+msgstr "Даректердин таржымалын караңыз. Колдонуучулар башка дарекке өтүп кетиши мүмкүн."
 
 #: modules/johncms/admin/templates/ip-search/results.twig:41
 msgid "Browser"
-msgstr ""
+msgstr "Браузер"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 msgid "Came from it"
-msgstr ""
+msgstr "Бул даректен кирген"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 #: modules/johncms/admin/templates/user/view.twig:43
@@ -2548,7 +2580,7 @@ msgstr "Акыркы көрүү"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:65
 msgid "via"
-msgstr ""
+msgstr "аркылуу"
 
 #: modules/johncms/admin/templates/ip-whois.twig:15
 msgid "IP Address"
@@ -2556,59 +2588,59 @@ msgstr "IP дарек"
 
 #: modules/johncms/admin/templates/ip-whois.twig:20
 msgid "Look up"
-msgstr ""
+msgstr "Издөө"
 
 #: modules/johncms/admin/templates/ip-whois.twig:23
 msgid "IPv4 or IPv6. The answer comes from the regional internet registry the address belongs to."
-msgstr ""
+msgstr "IPv4 же IPv6. Жоопту дарек таандык болгон аймактык интернет реестри берет."
 
 #: modules/johncms/admin/templates/ip-whois.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:64
 msgid "This is not an IP address."
-msgstr ""
+msgstr "Бул IP дареги эмес."
 
 #: modules/johncms/admin/templates/ip-whois.twig:29
 #: modules/johncms/online/templates/public/components/ip-details.twig:66
 msgid "This is a local or reserved address: it belongs to no network of the registries."
-msgstr ""
+msgstr "Бул жергиликтүү же резервге алынган дарек. Ал реестрлердеги тармактардын бирине да таандык эмес."
 
 #: modules/johncms/admin/templates/ip-whois.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:68
 msgid "The registries know nothing about this address."
-msgstr ""
+msgstr "Реестрлерде бул дарек тууралуу маалымат жок."
 
 #: modules/johncms/admin/templates/ip-whois.twig:33
 msgid "The registry did not answer. Try again later; if it never answers, the hosting may be blocking requests to other sites."
-msgstr ""
+msgstr "Реестр жооп берген жок. Кийинчерээк кайра аракет кылыңыз. Дайыма жооп келбесе, хостинг башка сайттарга сурам жөнөтүүгө бөгөт коюшу мүмкүн."
 
 #: modules/johncms/admin/templates/ip-whois.twig:45
 msgid "Members with this address"
-msgstr ""
+msgstr "Бул даректи колдонгон катышуучулар"
 
 #: modules/johncms/admin/templates/ip-whois.twig:51
 #: modules/johncms/online/templates/public/components/ip-details.twig:35
 msgid "Network"
-msgstr ""
+msgstr "Тармак"
 
 #: modules/johncms/admin/templates/ip-whois.twig:52
 #: modules/johncms/online/templates/public/components/ip-details.twig:36
 msgid "Range"
-msgstr ""
+msgstr "Диапазон"
 
 #: modules/johncms/admin/templates/ip-whois.twig:53
 #: modules/johncms/online/templates/public/components/ip-details.twig:37
 msgid "Holder"
-msgstr ""
+msgstr "Ээси"
 
 #: modules/johncms/admin/templates/ip-whois.twig:54
 #: modules/johncms/online/templates/public/components/ip-details.twig:38
 msgid "Country"
-msgstr ""
+msgstr "Өлкө"
 
 #: modules/johncms/admin/templates/ip-whois.twig:55
 #: modules/johncms/online/templates/public/components/ip-details.twig:39
 msgid "Abuse contact"
-msgstr ""
+msgstr "Даттануулар үчүн байланыш"
 
 #: modules/johncms/admin/templates/ip-whois.twig:56
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:8
@@ -2621,21 +2653,21 @@ msgstr "Катталган датасы"
 #: modules/johncms/admin/templates/ip-whois.twig:57
 #: modules/johncms/online/templates/public/components/ip-details.twig:41
 msgid "Updated"
-msgstr ""
+msgstr "Жаңыртылган"
 
 #: modules/johncms/admin/templates/ip-whois.twig:61
 #: modules/johncms/online/templates/public/components/ip-details.twig:54
 msgid "Source"
-msgstr ""
+msgstr "Булак"
 
 #: modules/johncms/admin/templates/ip-whois.twig:63
 #: modules/johncms/online/templates/public/components/ip-details.twig:58
 msgid "Full answer of the registry"
-msgstr ""
+msgstr "Реестрдин толук жообу"
 
 #: modules/johncms/admin/templates/karma.twig:21
 msgid "The karma is what the users think of each other: a vote gives an account plus or minus points and may say why."
-msgstr ""
+msgstr "Карма колдонуучулардын бири-бири тууралуу пикирин көрсөтөт. Добуш аккаунтка упай кошот же кемитет. Добуш берген адам себебин да жаза алат."
 
 #: modules/johncms/admin/templates/karma.twig:31
 msgid "General Settings"
@@ -2647,31 +2679,31 @@ msgstr "Модулду иштетүү"
 
 #: modules/johncms/admin/templates/karma.twig:38
 msgid "Switched off, the karma is neither shown in the profiles nor voted for."
-msgstr ""
+msgstr "Карма өчүрүлсө, ал профилдерде көрсөтүлбөйт жана ага добуш берүүгө болбойт."
 
 #: modules/johncms/admin/templates/karma.twig:44
 msgid "Let the staff be voted for"
-msgstr ""
+msgstr "Команда мүчөлөрүнө добуш берүүгө уруксат берүү"
 
 #: modules/johncms/admin/templates/karma.twig:45
 msgid "Switched off, nobody may vote for an account holding a role."
-msgstr ""
+msgstr "Бул жөндөө өчүрүлсө, ролу бар аккаунтка эч ким добуш бере албайт."
 
 #: modules/johncms/admin/templates/karma.twig:54
 msgid "Voting"
-msgstr ""
+msgstr "Добуш берүү"
 
 #: modules/johncms/admin/templates/karma.twig:58
 msgid "Points per day"
-msgstr ""
+msgstr "Күнүнө берилүүчү упай"
 
 #: modules/johncms/admin/templates/karma.twig:61
 msgid "points"
-msgstr ""
+msgstr "упай"
 
 #: modules/johncms/admin/templates/karma.twig:63
 msgid "How many points a user may give out in a day, one vote or several. A ban takes twice as many from the karma of the banned."
-msgstr ""
+msgstr "Колдонуучу бир күндө бир же бир нече добуш менен канча упай бере аларын аныктайт. Тыюу салынганда аккаунттун кармасынан мындан эки эсе көп упай кемитилет."
 
 #: modules/johncms/admin/templates/karma.twig:66
 msgid "Forum posts"
@@ -2679,33 +2711,33 @@ msgstr "Форумдагы билдирүүлөр"
 
 #: modules/johncms/admin/templates/karma.twig:69
 msgid "posts"
-msgstr ""
+msgstr "билдирүү"
 
 #: modules/johncms/admin/templates/karma.twig:71
 msgid "How many posts a user needs on the forum to vote. A week on the site is needed besides."
-msgstr ""
+msgstr "Добуш берүү үчүн колдонуучу форумда канча билдирүү жазышы керектигин аныктайт. Мындан тышкары, сайтка катталганына кеминде бир апта болушу керек."
 
 #: modules/johncms/admin/templates/karma.twig:83
 msgid "Every vote is deleted and the karma of every account goes back to zero."
-msgstr ""
+msgstr "Бардык добуштар өчүрүлүп, бардык аккаунттардын кармасы нөлгө түшүрүлөт."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:16
 msgid "%d vote is deleted, and the karma of every account goes back to zero."
 msgid_plural "%d votes are deleted, and the karma of every account goes back to zero."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d добуш өчүрүлүп, бардык аккаунттардын кармасы нөлгө түшүрүлөт."
+msgstr[1] "%d добуш өчүрүлүп, бардык аккаунттардын кармасы нөлгө түшүрүлөт."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:17
 msgid "This cannot be undone."
-msgstr ""
+msgstr "Бул аракетти артка кайтаруу мүмкүн эмес."
 
 #: modules/johncms/admin/templates/languages.twig:22
 msgid "Languages of the site"
-msgstr ""
+msgstr "Сайттын тилдери"
 
 #: modules/johncms/admin/templates/languages.twig:28
 msgid "Language"
-msgstr ""
+msgstr "Тил"
 
 #: modules/johncms/admin/templates/languages.twig:29
 #: modules/johncms/admin/templates/languages.twig:46
@@ -2715,23 +2747,23 @@ msgstr "Баштапкы абалда"
 #: modules/johncms/admin/templates/languages.twig:30
 #: modules/johncms/admin/templates/languages.twig:50
 msgid "On the site"
-msgstr ""
+msgstr "Сайтта"
 
 #: modules/johncms/admin/templates/languages.twig:68
 msgid "How it works"
-msgstr ""
+msgstr "Кантип иштейт"
 
 #: modules/johncms/admin/templates/languages.twig:71
 msgid "The default language is the one a guest sees first. It is always on the site."
-msgstr ""
+msgstr "Конок алгач демейки тилди көрөт. Ал сайтта дайыма жеткиликтүү."
 
 #: modules/johncms/admin/templates/languages.twig:72
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
-msgstr ""
+msgstr "Өчүрүлгөн тил тил тандоо менюсунда, профилде жана панелдин формаларында сунушталбайт. Файлдары ордунда калат, ошондуктан тилди каалаган убакта кайра күйгүзсө болот."
 
 #: modules/johncms/admin/templates/languages.twig:73
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
-msgstr ""
+msgstr "Өчүрүлгөн тилди тандаган катышуучу сайтты демейки тилде көрөт."
 
 #: modules/johncms/admin/templates/login-captcha.twig:12
 #: modules/johncms/admin/templates/login.twig:12
@@ -2749,99 +2781,99 @@ msgstr "Колдонуучу аты"
 
 #: modules/johncms/admin/templates/mail-settings.twig:32
 msgid "Through a mail server: your hosting, Yandex, Gmail or another service. The most reliable way."
-msgstr ""
+msgstr "Хостингдин, Яндекстин, Gmail'дин же башка сервистин почта сервери аркылуу. Бул эң ишенимдүү ыкма."
 
 #: modules/johncms/admin/templates/mail-settings.twig:33
 msgid "Through the sendmail program of the server the site runs on."
-msgstr ""
+msgstr "Сайт иштеген сервердин sendmail программасы аркылуу."
 
 #: modules/johncms/admin/templates/mail-settings.twig:34
 msgid "Through the mail() function of PHP, as php.ini sets it up."
-msgstr ""
+msgstr "PHP'нин mail() функциясы аркылуу, php.ini файлындагы орнотууларга ылайык."
 
 #: modules/johncms/admin/templates/mail-settings.twig:35
 msgid "Letters are not sent at all. For a copy of the site where mail must not go out."
-msgstr ""
+msgstr "Каттар такыр жөнөтүлбөйт. Кат жөнөтүлбөшү керек болгон сайттын көчүрмөсү үчүн."
 
 #: modules/johncms/admin/templates/mail-settings.twig:37
 msgid "Do not send"
-msgstr ""
+msgstr "Жөнөтпөө"
 
 #: modules/johncms/admin/templates/mail-settings.twig:45
 msgid "Sending method"
-msgstr ""
+msgstr "Жөнөтүү ыкмасы"
 
 #: modules/johncms/admin/templates/mail-settings.twig:60
 msgid "SMTP"
-msgstr ""
+msgstr "SMTP"
 
 #: modules/johncms/admin/templates/mail-settings.twig:64
 msgid "Server"
-msgstr ""
+msgstr "Сервер"
 
 #: modules/johncms/admin/templates/mail-settings.twig:68
 msgid "Port"
-msgstr "Порту"
+msgstr "Порт"
 
 #: modules/johncms/admin/templates/mail-settings.twig:72
 msgid "User name"
-msgstr ""
+msgstr "Колдонуучу аты"
 
 #: modules/johncms/admin/templates/mail-settings.twig:80
 msgid "Encryption"
-msgstr ""
+msgstr "Шифрлөө"
 
 #: modules/johncms/admin/templates/mail-settings.twig:83
 msgid "None"
-msgstr ""
+msgstr "Жок"
 
 #: modules/johncms/admin/templates/mail-settings.twig:88
 msgid "ssl - encryption from the first byte, usually port 465. tls - STARTTLS, usually port 587."
-msgstr ""
+msgstr "ssl — биринчи байттан баштап шифрлөө, адатта 465-порт. tls — STARTTLS, адатта 587-порт."
 
 #: modules/johncms/admin/templates/mail-settings.twig:95
 msgid "Sendmail"
-msgstr ""
+msgstr "Sendmail"
 
 #: modules/johncms/admin/templates/mail-settings.twig:97
 msgid "Command"
-msgstr ""
+msgstr "Буйрук"
 
 #: modules/johncms/admin/templates/mail-settings.twig:99
 msgid "Leave empty to use the setting of php.ini."
-msgstr ""
+msgstr "php.ini файлындагы орнотууну колдонуу үчүн бош калтырыңыз."
 
 #: modules/johncms/admin/templates/mail-settings.twig:104
 msgid "Connection string"
-msgstr ""
+msgstr "Туташуу сабы"
 
 #: modules/johncms/admin/templates/mail-settings.twig:106
 msgid "DSN"
-msgstr ""
+msgstr "DSN"
 
 #: modules/johncms/admin/templates/mail-settings.twig:108
 msgid "When it is filled in, the method of sending above is ignored. This is the only way to use a provider with its own API (Mailgun, Postmark, SES and others)."
-msgstr ""
+msgstr "Бул талаа толтурулса, жогорудагы жөнөтүү ыкмасы колдонулбайт. Өз API'си бар провайдерди (Mailgun, Postmark, SES жана башкаларды) ушундай жол менен гана колдонсо болот."
 
 #: modules/johncms/admin/templates/mail-settings.twig:113
 msgid "Development"
-msgstr ""
+msgstr "Иштеп чыгуу"
 
 #: modules/johncms/admin/templates/mail-settings.twig:115
 msgid "Send all mail to this address"
-msgstr ""
+msgstr "Бардык каттарды ушул дарекке жөнөтүү"
 
 #: modules/johncms/admin/templates/mail-settings.twig:117
 msgid "Every message goes to this address instead of its real recipients. For a test copy of the site; leave empty on a live one. Several addresses are separated by commas."
-msgstr ""
+msgstr "Бардык каттар чыныгы алуучулардын ордуна ушул дарекке жөнөтүлөт. Бул сайттын сыноо көчүрмөсү үчүн. Иштеп жаткан сайтта бош калтырыңыз. Бир нече даректи үтүр менен бөлүңүз."
 
 #: modules/johncms/admin/templates/mail-settings.twig:128
 msgid "Send a test message to"
-msgstr ""
+msgstr "Сыноо каты жөнөтүлүүчү дарек"
 
 #: modules/johncms/admin/templates/mail-settings.twig:130
 msgid "The message is sent immediately, bypassing the queue, so that the answer of the mail server is shown right here. Save the settings first."
-msgstr ""
+msgstr "Почта серверинин жообу ушул жерден көрүнүшү үчүн кат кезекке турбай дароо жөнөтүлөт. Алгач орнотууларды сактаңыз."
 
 #: modules/johncms/admin/templates/mail-settings.twig:133
 msgid "Send"
@@ -2874,47 +2906,47 @@ msgstr "Акыркы жыйынтык"
 
 #: modules/johncms/admin/templates/mention-settings.twig:23
 msgid "A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members."
-msgstr ""
+msgstr "Катышуучу билдирүүдө же пикирде @login деп жазса, тиешелүү колдонуучу эскертме алат. Чектөөлөр эскерүүлөр аркылуу спам жөнөтүүгө бөгөт коёт."
 
 #: modules/johncms/admin/templates/mention-settings.twig:48
 msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
-msgstr ""
+msgstr "0 чектөөнү өчүрөт. Команда мүчөлөрүнө сааттык чек жана аккаунттун катталган мөөнөтү боюнча чек колдонулбайт."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:26
 msgid "The module will be taken off the site. Its files stay where they are, and its tables are kept unless you ask for them to be removed."
-msgstr ""
+msgstr "Модуль сайттан алынып салынат. Файлдары ордунда калат. Жадыбалдарын өчүрүүнү тандабасаңыз, алар да сакталат."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:28
 msgid "The module stops working: no pages, no menu items. Its tables and data are untouched."
-msgstr ""
+msgstr "Модуль иштебей калат. Анын барактары жана меню пункттары жеткиликсиз болот. Жадыбалдары жана маалыматтары өзгөрбөйт."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:30
 msgid "The pages and the menu items of the module come back."
-msgstr ""
+msgstr "Модулдун барактары жана меню пункттары кайра жеткиликтүү болот."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:32
 msgid "The migrations of the module will be applied and its installer run."
-msgstr ""
+msgstr "Модулдун миграциялары аткарылып, орнотуу программасы иштетилет."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:34
 msgid "The new migrations of the module will be applied."
-msgstr ""
+msgstr "Модулдун жаңы миграциялары аткарылат."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:41
 msgid "Also install the demo data"
-msgstr ""
+msgstr "Демо дайындарды да орнотуу"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:48
 msgid "Also delete its tables, data and permissions. This cannot be undone."
-msgstr ""
+msgstr "Модулдун жадыбалдарын, маалыматтарын жана уруксаттарын да өчүрүү. Бул аракетти артка кайтаруу мүмкүн эмес."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:55
 msgid "Run in the background"
-msgstr ""
+msgstr "Фондо иштетүү"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:56
 msgid "For a module with heavy migrations: the scheduler starts it within a minute."
-msgstr ""
+msgstr "Көп ресурсту талап кылган миграциялары бар модулдар үчүн. Тапшырмаларды пландоочу аны бир мүнөт ичинде баштайт."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/modules-upload.twig:43
@@ -2925,104 +2957,104 @@ msgstr "Орнотуу"
 #: modules/johncms/admin/templates/modules-upload.twig:21
 #: modules/johncms/admin/templates/modules-upload.twig:24
 msgid "Zip archive with the module"
-msgstr ""
+msgstr "Модуль камтылган ZIP архиви"
 
 #: modules/johncms/admin/templates/modules-upload.twig:26
 msgid "The archive holds one directory with a module.php inside it. A module that is already installed is updated."
-msgstr ""
+msgstr "Архивде ичинде module.php файлы бар бир каталог болушу керек. Модуль мурда орнотулган болсо, ал жаңыртылат."
 
 #: modules/johncms/admin/templates/modules-upload.twig:28
 msgid "The largest archive the server accepts: %s."
-msgstr ""
+msgstr "Сервер кабыл ала турган архивдин эң чоң өлчөмү: %s."
 
 #: modules/johncms/admin/templates/modules-upload.twig:38
 msgid "A module is code that runs on your site with the rights of your site. Install only what you trust."
-msgstr ""
+msgstr "Модулдун коду сайтыңыздын укуктары менен иштейт. Ишенген модулдарды гана орнотуңуз."
 
 #: modules/johncms/admin/templates/modules.twig:31
 msgid "What was done"
-msgstr ""
+msgstr "Аткарылган иштер"
 
 #: modules/johncms/admin/templates/modules.twig:49
 msgid "New modules were found in the modules directory. They are not running until they are installed."
-msgstr ""
+msgstr "Модулдар каталогунан жаңы модулдар табылды. Алар орнотулмайынча иштебейт."
 
 #: modules/johncms/admin/templates/modules.twig:50
 msgid "Show new modules"
-msgstr ""
+msgstr "Жаңы модулдарды көрсөтүү"
 
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
-msgstr ""
+msgstr "Орнотулган модулдар жок."
 
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
-msgstr ""
+msgstr "Модуль"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"
-msgstr ""
+msgstr "Версия"
 
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "A system module cannot be switched off or removed."
-msgstr ""
+msgstr "Системалык модулду өчүрүп коюуга же алып салууга болбойт."
 
 #: modules/johncms/admin/templates/reaction-row.twig:12
 msgid "Quick"
-msgstr ""
+msgstr "Ыкчам реакция"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:29
 msgid "Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it."
-msgstr ""
+msgstr "Мессенжердегидей, катышуучулар билдирүүлөргө смайл менен реакция калтырышат. Ар бири бир реакция калтыра алат, башкасын басса, мурункусу алмашат."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:44
 msgid "Reactions are on"
-msgstr ""
+msgstr "Реакциялар күйгүзүлгөн"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:46
 msgid "Switched off, they are not shown and cannot be put; those already put are kept."
-msgstr ""
+msgstr "Реакциялар өчүрүлгөндө алар көрүнбөйт жана жаңысын калтырууга болбойт. Мурда калтырылгандары сакталат."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:49
 msgid "Different reactions on a post"
-msgstr ""
+msgstr "Бир билдирүүдөгү ар түрдүү реакциялар"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:51
 msgid "Once a post holds as many, members can only join one of them."
-msgstr ""
+msgstr "Билдирүүдө реакциялардын саны ушул чекке жетсе, катышуучулар калтырылган реакциялардын бирин гана тандай алышат."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:54
 msgid "Shown before \"+N\""
-msgstr ""
+msgstr "«+N» баскычынын алдында көрсөтүлөт"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:56
 msgid "The rarer reactions of a post fold into a button that shows them."
-msgstr ""
+msgstr "Сейрек колдонулган реакциялар баскычтын астына жыйналат. Аларды көрүү үчүн баскычты басыңыз."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:64
 #: modules/johncms/admin/templates/reaction-settings.twig:71
 msgid "The set of reactions"
-msgstr ""
+msgstr "Реакциялардын жыйнагы"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:68
 msgid "The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it."
-msgstr ""
+msgstr "Тандоо терезесинде реакциялар ушул иретте көрсөтүлөт. Биринчиси — билдирүүнү эки жолу басканда калтырылуучу ыкчам реакция."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:69
 msgid "At most %d."
-msgstr ""
+msgstr "Эң көп дегенде %d."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:76
 msgid "No reactions are chosen: members cannot react."
-msgstr ""
+msgstr "Реакциялар тандалган жок. Катышуучулар реакция калтыра алышпайт."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:80
 msgid "Add a smiley"
-msgstr ""
+msgstr "Смайл кошуу"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:81
 msgid "Search by code"
-msgstr ""
+msgstr "Код боюнча издөө"
 
 #: modules/johncms/admin/templates/role-form.twig:27
 msgid "Back"
@@ -3030,37 +3062,37 @@ msgstr "Артка"
 
 #: modules/johncms/admin/templates/role-form.twig:36
 msgid "Main"
-msgstr ""
+msgstr "Негизги"
 
 #: modules/johncms/admin/templates/role-form.twig:40
 #: modules/johncms/admin/templates/role-form.twig:63
 msgid "Role name"
-msgstr ""
+msgstr "Ролдун аталышы"
 
 #: modules/johncms/admin/templates/role-form.twig:41
 #: modules/johncms/admin/templates/role-form.twig:52
 msgid "Identifier"
-msgstr ""
+msgstr "Идентификатор"
 
 #: modules/johncms/admin/templates/role-form.twig:42
 #: modules/johncms/admin/templates/role-form.twig:68
 #: modules/johncms/admin/templates/roles.twig:30
 #: modules/johncms/admin/templates/user-roles.twig:36
 msgid "Level"
-msgstr ""
+msgstr "Деңгээл"
 
 #: modules/johncms/admin/templates/role-form.twig:46
 msgid "This is a built-in role: its name and its level are fixed, because the code refers to them. What it may do is yours to change."
-msgstr ""
+msgstr "Бул камтылган роль. Код анын аталышына жана деңгээлине таянгандыктан, алар өзгөрбөйт. Ролдун уруксаттарын өзгөртө аласыз."
 
 #: modules/johncms/admin/templates/role-form.twig:56
 #: modules/johncms/admin/templates/role-form.twig:59
 msgid "Used in code and cannot be changed later, for example: news-editor"
-msgstr ""
+msgstr "Коддо колдонулат жана кийин өзгөртүлбөйт. Мисалы: news-editor"
 
 #: modules/johncms/admin/templates/role-form.twig:71
 msgid "Who outranks whom. A role cannot be placed above your own."
-msgstr ""
+msgstr "Ролдордун даражасын аныктайт. Ролду өзүңүздүн ролуңуздан жогору коё албайсыз."
 
 #: modules/johncms/admin/templates/role-form.twig:82
 #: modules/johncms/admin/templates/roles.twig:31
@@ -3069,38 +3101,38 @@ msgstr "Кирүү укугу"
 
 #: modules/johncms/admin/templates/role-form.twig:90
 msgid "A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel."
-msgstr ""
+msgstr "Бул деңгээлдеги ролго кайсы желекчелер коюлганына карабастан баарына уруксат берилет. Ошондуктан анын уруксаттары көрсөтүлбөйт. Бул сайттын админ панелине кирүү мүмкүнчүлүгүн жоготуп алышына жол бербейт."
 
 #: modules/johncms/admin/templates/role-form.twig:125
 msgid "The role also carries permissions no installed module declares. They are kept as they are:"
-msgstr ""
+msgstr "Ролдо орнотулган модулдардын бири да жарыялабаган уруксаттар бар. Алар ошол бойдон сакталат:"
 
 #: modules/johncms/admin/templates/roles.twig:21
 msgid "A role carries the permissions the code checks. The \"Guest\" role decides what the site shows without signing in, and \"User\" applies to everybody who is signed in."
-msgstr ""
+msgstr "Роль код текшере турган уруксаттарды камтыйт. «Конок» ролу аккаунтка кирбей туруп эмнени көрүүгө болорун аныктайт. «Колдонуучу» ролу аккаунтуна киргендердин баарына колдонулат."
 
 #: modules/johncms/admin/templates/roles.twig:32
 msgid "Accounts"
-msgstr ""
+msgstr "Аккаунттар"
 
 #: modules/johncms/admin/templates/roles.twig:47
 msgid "Full access"
-msgstr ""
+msgstr "Толук кирүү укугу"
 
 #: modules/johncms/admin/templates/roles.twig:50
 msgid "Built-in"
-msgstr ""
+msgstr "Камтылган"
 
 #: modules/johncms/admin/templates/roles.twig:58
 msgid "all"
-msgstr ""
+msgstr "баары"
 
 #: modules/johncms/admin/templates/roles.twig:79
 #: modules/johncms/admin/templates/roles.twig:81
 #: modules/johncms/admin/templates/user-roles.twig:65
 #: modules/johncms/admin/templates/user-roles.twig:67
 msgid "This role stands above your own"
-msgstr ""
+msgstr "Бул роль сиздин ролуңуздан жогору турат"
 
 #: modules/johncms/admin/templates/settings.twig:45
 #: modules/johncms/admin/templates/user/edit.twig:78
@@ -3110,15 +3142,15 @@ msgstr "Сайт"
 
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
-msgstr ""
+msgstr "Сайттын дареги"
 
 #: modules/johncms/admin/templates/settings.twig:51
 msgid "Without the slash at the end."
-msgstr ""
+msgstr "Аягына кыйгач сызык койбоңуз."
 
 #: modules/johncms/admin/templates/settings.twig:54
 msgid "Theme"
-msgstr ""
+msgstr "Жасалга"
 
 #: modules/johncms/admin/templates/settings.twig:62
 msgid "Site Email"
@@ -3126,7 +3158,7 @@ msgstr "Сайттын еmail дареги"
 
 #: modules/johncms/admin/templates/settings.twig:64
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
-msgstr ""
+msgstr "Бул даректен сайттын каттары жөнөтүлөт. Байланыш жөндөөлөрүндө башка дарек көрсөтүлбөсө, байланыш формасынын билдирүүлөрү да ушул дарекке келет."
 
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
@@ -3134,27 +3166,27 @@ msgstr "Сайттын автордук укугу"
 
 #: modules/johncms/admin/templates/settings.twig:71
 msgid "Logo"
-msgstr ""
+msgstr "Логотип"
 
 #: modules/johncms/admin/templates/settings.twig:82
 msgid "Shown in the header instead of the first letter of the site name. A square picture: PNG, JPEG, WebP or GIF, up to %d MB."
-msgstr ""
+msgstr "Башкы тилкеде сайттын аталышынын биринчи тамгасынын ордуна көрсөтүлөт. Чарчы сүрөт: PNG, JPEG, WebP же GIF, эң көп дегенде %d МБ."
 
 #: modules/johncms/admin/templates/settings.twig:84
 msgid "Remove the logo"
-msgstr ""
+msgstr "Логотипти алып салуу"
 
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
-msgstr ""
+msgstr "Башкы барактагы саламдашуу тексти"
 
 #: modules/johncms/admin/templates/settings.twig:92
 msgid "Optional plain text below the site name on the homepage. Independent of the search engine description."
-msgstr ""
+msgstr "Башкы баракта сайттын атынын астында көрсөтүлүүчү жөнөкөй текст. Толтуруу милдеттүү эмес. Ал издөө системалары үчүн сүрөттөмөдөн көз каранды эмес."
 
 #: modules/johncms/admin/templates/settings.twig:99
 msgid "Search engines"
-msgstr ""
+msgstr "Издөө системалары"
 
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
@@ -3167,7 +3199,7 @@ msgstr "Сүрөттөмө"
 
 #: modules/johncms/admin/templates/settings.twig:114
 msgid "The title, keywords and description of the homepage."
-msgstr ""
+msgstr "Башкы барактын аталышы, ачкыч сөздөрү жана сүрөттөмөсү."
 
 #: modules/johncms/admin/templates/settings.twig:120
 msgid "Legal documents"
@@ -3205,31 +3237,31 @@ msgstr "Колдонуучунун катталганын ырастоо үчү�
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:2
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:4
 msgid "New accounts wait for confirmation"
-msgstr ""
+msgstr "Жаңы аккаунттар ырастоону күтөт"
 
 #: modules/johncms/admin/templates/settings.twig:146
 msgid "An administrator lets every new account in by hand."
-msgstr ""
+msgstr "Ар бир жаңы аккаунтка администратор өзү уруксат берет."
 
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
-msgstr ""
+msgstr "Китепканадагы пикирлер"
 
 #: modules/johncms/admin/templates/settings.twig:154
 msgid "Comments in the albums"
-msgstr ""
+msgstr "Альбомдордогу пикирлер"
 
 #: modules/johncms/admin/templates/settings.twig:155
 msgid "Who may open a module and write in it is set by the permissions of the roles."
-msgstr ""
+msgstr "Модулду ким ачып, ага ким жаза аларын ролдордун уруксаттары аныктайт."
 
 #: modules/johncms/admin/templates/settings.twig:162
 msgid "Time of the site"
-msgstr ""
+msgstr "Сайттын убактысы"
 
 #: modules/johncms/admin/templates/settings.twig:168
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
-msgstr ""
+msgstr "Сайт азыр көрсөтүшү керек болгон убакытты тандаңыз. Катышуучу профилинен өзүнүн убакыт айырмасын коё алат."
 
 #: modules/johncms/admin/templates/settings.twig:173
 msgid "Files"
@@ -3241,72 +3273,72 @@ msgstr "Макс. файлдын өлчөмү"
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
-msgstr ""
+msgstr "Катышуучулар жүктөгөн мазмунга тиешелүү: жүктөөлөрдөгү файлдар, альбомдордогу сүрөттөр жана форумдагы тиркемелер."
 
 #: modules/johncms/admin/templates/settings.twig:184
 msgid "The server accepts files up to %s: a larger limit here does not help."
-msgstr ""
+msgstr "Сервер %s чейинки файлдарды кабыл алат. Бул жердеги чекти андан жогору коюу жардам бербейт."
 
 #: modules/johncms/admin/templates/smilies.twig:17
 msgid "Catalogue on the site"
-msgstr ""
+msgstr "Сайттагы каталог"
 
 #: modules/johncms/admin/templates/smilies.twig:21
 msgid "The list is built again when this page is opened; build it now if a picture does not show up."
-msgstr ""
+msgstr "Бул барак ачылганда тизме кайра түзүлөт. Сүрөт көрүнбөй калса, тизмени азыр кайра түзүңүз."
 
 #: modules/johncms/admin/templates/smilies.twig:23
 msgid "Build the list again"
-msgstr ""
+msgstr "Тизмени кайра түзүү"
 
 #: modules/johncms/admin/templates/smilies.twig:62
 msgid "How to add a smiley"
-msgstr ""
+msgstr "Смайлды кантип кошуу керек"
 
 #: modules/johncms/admin/templates/smilies.twig:65
 msgid "Put a picture (GIF, PNG or JPG) in one of the folders of %s. Its file name becomes the code. The site picks the new picture up when this page is opened."
-msgstr ""
+msgstr "Сүрөттү (GIF, PNG же JPG) %s ичиндеги папкалардын бирине салыңыз. Файлдын аты код болуп калат. Бул барак ачылганда сайт жаңы сүрөттү табат."
 
 #: modules/johncms/admin/templates/smilies.twig:67
 msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
-msgstr ""
+msgstr "эң жөнөкөй коддор аягында кош чекитсиз жазылат: smile.gif файлы :smile түрүндө жазылат."
 
 #: modules/johncms/admin/templates/smilies.twig:68
 msgid "only the staff may use them."
-msgstr ""
+msgstr "аларды команданын мүчөлөрү гана колдоно алышат."
 
 #: modules/johncms/admin/templates/smilies.twig:69
 msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
-msgstr ""
+msgstr "каталогдун категориялары. Код латын тамгалары менен же кириллче жазылат: kot.gif файлы :kot: жана :кот: түрүндө жазылат."
 
 #: modules/johncms/admin/templates/smilies.twig:77
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
-msgstr ""
+msgstr "Команда үчүн"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
-msgstr ""
+msgstr "Жөнөкөй"
 
 #: modules/johncms/admin/templates/smilies.twig:83
 msgid "Categories of the catalogue"
-msgstr ""
+msgstr "Каталогдун категориялары"
 
 #: modules/johncms/admin/templates/smilies.twig:38
 msgid "The folder is empty."
-msgstr ""
+msgstr "Папка бош."
 
 #: modules/johncms/admin/templates/smilies.twig:48
 msgid "Written as"
-msgstr ""
+msgstr "Мындай жазылат"
 
 #: modules/johncms/admin/templates/style-guide.twig:15
 msgid "Colors"
-msgstr ""
+msgstr "Түстөр"
 
 #: modules/johncms/admin/templates/style-guide.twig:16
 msgid "Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one."
-msgstr ""
+msgstr "Ар бир түс — CSS'тин ыңгайлаштырылган касиети. Жарык жана караңгы схемалар ошол касиеттердин маанилери менен гана айырмаланат. Бул түстөрдү колдонгон баракка караңгы схема үчүн кошумча стиль керек эмес."
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
@@ -3314,111 +3346,111 @@ msgstr "Түрү"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
-msgstr ""
+msgstr "Түзмөктүн системалык арибин, ал эми код, идентификаторлор жана метадайындар үчүн бирдей тууралыктагы арипти колдонуңуз."
 
 #: modules/johncms/admin/templates/style-guide.twig:27
 msgid "Icons"
-msgstr ""
+msgstr "Сөлөкөттөр"
 
 #: modules/johncms/admin/templates/style-guide.twig:28
 msgid "Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include."
-msgstr ""
+msgstr "Панелдин спрайтындагы Lucide сөлөкөттөрү. Сөлөкөт жанындагы тексттин түсүн алат. Кошуу кодун көчүрүү үчүн сөлөкөттү басыңыз."
 
 #: modules/johncms/admin/templates/style-guide.twig:33
 msgid "Buttons"
-msgstr ""
+msgstr "Баскычтар"
 
 #: modules/johncms/admin/templates/style-guide.twig:34
 msgid "One primary action per screen, secondary buttons for the rest, a danger button for what cannot be undone."
-msgstr ""
+msgstr "Бир экранда бир негизги аракет, калган аракеттер үчүн кошумча баскычтар жана артка кайтарылгыс аракеттер үчүн кооптуу аракет баскычы колдонулат."
 
 #: modules/johncms/admin/templates/style-guide.twig:39
 msgid "Badges"
-msgstr ""
+msgstr "Белгилер"
 
 #: modules/johncms/admin/templates/style-guide.twig:40
 msgid "A solid badge counts something, a soft one tells a state."
-msgstr ""
+msgstr "Түсү толук белги санды, ачык түстөгү белги абалды көрсөтөт."
 
 #: modules/johncms/admin/templates/style-guide.twig:45
 msgid "Alerts"
-msgstr ""
+msgstr "Эскертмелер"
 
 #: modules/johncms/admin/templates/style-guide.twig:46
 msgid "A message about the page or the result of an action."
-msgstr ""
+msgstr "Барак же аракеттин жыйынтыгы тууралуу билдирүү."
 
 #: modules/johncms/admin/templates/style-guide.twig:51
 msgid "Cards"
-msgstr ""
+msgstr "Карточкалар"
 
 #: modules/johncms/admin/templates/style-guide.twig:52
 msgid "A raised surface for a group of content. A table or a list put straight into a card runs to its edges."
-msgstr ""
+msgstr "Байланыштуу мазмунду топтогон көтөрүңкү блок. Карточкага түз жайгаштырылган жадыбал же тизме анын четтерине чейин созулат."
 
 #: modules/johncms/admin/templates/style-guide.twig:57
 msgid "Forms"
-msgstr ""
+msgstr "Формалар"
 
 #: modules/johncms/admin/templates/style-guide.twig:58
 msgid "A label above every field, the help and the errors below it."
-msgstr ""
+msgstr "Ар бир талаанын аталышы үстүндө, ал эми кеңештер менен каталар астында көрсөтүлөт."
 
 #: modules/johncms/admin/templates/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "Жадыбалдар"
 
 #: modules/johncms/admin/templates/style-guide.twig:64
 msgid "Records are listed in a table inside a card, with the pagination in its footer."
-msgstr ""
+msgstr "Жазуулар карточканын ичиндеги жадыбалда көрсөтүлөт. Барактарды тандоо карточканын аягында жайгашат."
 
 #: modules/johncms/admin/templates/style-guide.twig:69
 msgid "Navigation"
-msgstr ""
+msgstr "Багыттоо"
 
 #: modules/johncms/admin/templates/style-guide.twig:70
 msgid "Tabs switch between the views of one page, pills filter a list."
-msgstr ""
+msgstr "Өтмөктөр бир барактын көрүнүштөрүн алмаштырат. Тегеректелген баскычтар тизмени чыпкалайт."
 
 #: modules/johncms/admin/templates/style-guide.twig:75
 msgid "Menus and dialogs"
-msgstr ""
+msgstr "Менюлар жана диалогдор"
 
 #: modules/johncms/admin/templates/style-guide.twig:76
 msgid "Both open above the page and are Bootstrap components, driven by its data attributes. A dialog with content from the server opens from a link with data-admin-modal and is a page of its own without the script."
-msgstr ""
+msgstr "Экөө тең барактын үстүнөн ачылат жана Bootstrap'тын data атрибуттары аркылуу башкарылат. Серверден мазмун алган диалог data-admin-modal атрибуту бар шилтемеден ачылат. Скрипт жок болсо, шилтеме өзүнчө баракка алып барат."
 
 #: modules/johncms/admin/templates/style-guide.twig:81
 msgid "Lists of records"
-msgstr ""
+msgstr "Жазуулардын тизмелери"
 
 #: modules/johncms/admin/templates/style-guide.twig:82
 msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
-msgstr ""
+msgstr "Панелдеги тизме ушул бөлүктөрдөн түзүлөт. Тизменин аймактарын data-live-list ичине жайгаштырсаңыз, издөө жана чыпкалар баракты кайра жүктөбөй колдонулат. src/admin/js/live-list.ts файлын караңыз."
 
 #: modules/johncms/admin/templates/style-guide.twig:87
 msgid "Lists and progress"
-msgstr ""
+msgstr "Тизмелер жана аткарылышы"
 
 #: modules/johncms/admin/templates/style-guide.twig:88
 msgid "A list of links or settings, and how far a long task has gone."
-msgstr ""
+msgstr "Шилтемелердин же жөндөөлөрдүн тизмеси жана узак тапшырманын аткарылышы."
 
 #: modules/johncms/admin/templates/style-guide.twig:93
 msgid "The page"
-msgstr ""
+msgstr "Барак"
 
 #: modules/johncms/admin/templates/style-guide.twig:94
 msgid "Cards, panels, menus"
-msgstr ""
+msgstr "Карточкалар, панелдер, менюлар"
 
 #: modules/johncms/admin/templates/style-guide.twig:95
 msgid "A raised surface under the pointer"
-msgstr ""
+msgstr "Көрсөткүч астындагы көтөрүңкү бет"
 
 #: modules/johncms/admin/templates/style-guide.twig:96
 msgid "Fields, code, sunken blocks"
-msgstr ""
+msgstr "Талаалар, код, ичкери кирген блоктор"
 
 #: modules/johncms/admin/templates/style-guide.twig:97
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:3
@@ -3428,55 +3460,55 @@ msgstr "Текст"
 
 #: modules/johncms/admin/templates/style-guide.twig:98
 msgid "Secondary text"
-msgstr ""
+msgstr "Кошумча текст"
 
 #: modules/johncms/admin/templates/style-guide.twig:99
 msgid "Labels, meta information, placeholders"
-msgstr ""
+msgstr "Жазуулар, метадайындар, толтургучтар"
 
 #: modules/johncms/admin/templates/style-guide.twig:100
 msgid "Hairlines and frames"
-msgstr ""
+msgstr "Ичке сызыктар жана алкактар"
 
 #: modules/johncms/admin/templates/style-guide.twig:101
 msgid "A frame under the pointer, a menu"
-msgstr ""
+msgstr "Көрсөткүч астындагы алкак, меню"
 
 #: modules/johncms/admin/templates/style-guide.twig:102
 msgid "Main actions, links, focus"
-msgstr ""
+msgstr "Негизги аракеттер, шилтемелер, фокус"
 
 #: modules/johncms/admin/templates/style-guide.twig:103
 msgid "A tint of the accent"
-msgstr ""
+msgstr "Басым түсүнүн ачык өңү"
 
 #: modules/johncms/admin/templates/style-guide.twig:104
 msgid "Text on the accent"
-msgstr ""
+msgstr "Басым түсүндөгү фондун үстүндөгү текст"
 
 #: modules/johncms/admin/templates/style-guide.twig:105
 msgid "Errors and deletion"
-msgstr ""
+msgstr "Каталар жана өчүрүү"
 
 #: modules/johncms/admin/templates/style-guide.twig:106
 msgid "Warnings, what is waiting"
-msgstr ""
+msgstr "Эскертүүлөр жана күтүп жаткан иштер"
 
 #: modules/johncms/admin/templates/style-guide.twig:107
 msgid "Neutral notices"
-msgstr ""
+msgstr "Бейтарап билдирүүлөр"
 
 #: modules/johncms/admin/templates/style-guide.twig:111
 msgid "Contents"
-msgstr ""
+msgstr "Мазмуну"
 
 #: modules/johncms/admin/templates/style-guide.twig:147
 msgid "Copy the include"
-msgstr ""
+msgstr "Кошуу кодун көчүрүү"
 
 #: modules/johncms/admin/templates/style-guide.twig:148
 msgid "Copied"
-msgstr ""
+msgstr "Көчүрүлдү"
 
 #: modules/johncms/admin/templates/style-guide.twig:149
 msgid "Error"
@@ -3484,31 +3516,31 @@ msgstr "Ката"
 
 #: modules/johncms/admin/templates/style-guide/example.twig:13
 msgid "Markup"
-msgstr ""
+msgstr "Белгилөө коду"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/icon.twig:5
 #: modules/johncms/admin/templates/system-check.twig:15
 msgid "Warning"
-msgstr ""
+msgstr "Эскертүү"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:5
 msgid "The cache has not been cleared for a long time."
-msgstr ""
+msgstr "Кэш көптөн бери тазалана элек."
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:8
 msgid "Published"
-msgstr ""
+msgstr "Жарыяланган"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:9
 msgid "Scheduled"
-msgstr ""
+msgstr "Пландалган"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:44
 msgid "Draft"
-msgstr ""
+msgstr "Каралама"
 
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:10
 msgid "Add"
@@ -3517,19 +3549,19 @@ msgstr "Кошуу"
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/type.twig:6
 msgid "The text of a page: a description, a hint, a paragraph of help. 14px, the system font of the device."
-msgstr ""
+msgstr "Барактын тексти: сүрөттөмө, кеңеш же жардам берүүчү абзац. 14px, түзмөктүн системалык ариби."
 
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:10
 #: modules/johncms/admin/templates/users/delete-dialog.twig:35
 msgid "The account is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Аккаунт биротоло өчүрүлөт. Бул аракетти артка кайтаруу мүмкүн эмес."
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:39
 #: modules/johncms/admin/templates/user/view.twig:97
 msgid "Email"
-msgstr ""
+msgstr "Электрондук почта"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:9
@@ -3552,16 +3584,16 @@ msgstr "Ник"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:9
 msgid "Nobody but the administration sees it."
-msgstr ""
+msgstr "Муну администрация гана көрөт."
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:15
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:7
 msgid "Moderator"
-msgstr ""
+msgstr "Модератор"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:22
 msgid "Fill in the title"
-msgstr ""
+msgstr "Аталышын киргизиңиз"
 
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:13
 #: modules/johncms/admin/templates/style-guide/examples/progress.twig:1
@@ -3570,58 +3602,58 @@ msgstr "Баары"
 
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:13
 msgid "The account and everything it wrote will be removed. This cannot be undone."
-msgstr ""
+msgstr "Аккаунт жана ал жазгандардын баары өчүрүлөт. Бул аракетти артка кайтаруу мүмкүн эмес."
 
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:2
 #: modules/johncms/admin/templates/users.twig:26
 msgid "All accounts"
-msgstr ""
+msgstr "Бардык аккаунттар"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:6
 #: modules/johncms/admin/templates/users.twig:39
 msgid "Search users"
-msgstr ""
+msgstr "Колдонуучуларды издөө"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:7
 #: modules/johncms/admin/templates/users.twig:40
 msgid "Nickname, e-mail, ID or IP"
-msgstr ""
+msgstr "Ник, электрондук почта, ID же IP дареги"
 
 #: modules/johncms/admin/templates/system-check.twig:52
 msgid "Checked at %s · PHP %s"
-msgstr ""
+msgstr "Текшерилди: %s · PHP %s"
 
 #: modules/johncms/admin/templates/system-check.twig:57
 msgid "Check cache and storage"
-msgstr ""
+msgstr "Кэшти жана сактагычты текшерүү"
 
 #: modules/johncms/admin/templates/system-check.twig:58
 msgid "Test reading and writing with temporary data, then remove it. This may take a few seconds."
-msgstr ""
+msgstr "Убактылуу маалыматты жазып, кайра окуп текшериңиз, андан соң аны алып салыңыз. Бул бир нече секундга созулушу мүмкүн."
 
 #: modules/johncms/admin/templates/system-check.twig:64
 msgid "Some required checks failed: the site may not work correctly until they are fixed."
-msgstr ""
+msgstr "Айрым милдеттүү текшерүүлөрдөн өтпөй калды. Көйгөйлөр оңдолмоюнча сайт туура иштебей калышы мүмкүн."
 
 #: modules/johncms/admin/templates/system-check.twig:69
 msgid "No critical problems were found. Review the recommendations below."
-msgstr ""
+msgstr "Олуттуу көйгөйлөр табылган жок. Төмөндөгү сунуштарды караңыз."
 
 #: modules/johncms/admin/templates/system-check.twig:74
 msgid "The completed checks found no critical problems or warnings."
-msgstr ""
+msgstr "Аяктаган текшерүүлөр олуттуу көйгөй же эскертүү тапкан жок."
 
 #: modules/johncms/admin/templates/system-check.twig:80
 msgid "The diagnosis is incomplete: some checks could not run. Review their results and check the application log."
-msgstr ""
+msgstr "Диагностика толук аяктаган жок. Айрым текшерүүлөр иштеген жок. Алардын натыйжаларын жана колдонмонун журналын караңыз."
 
 #: modules/johncms/admin/templates/system-check.twig:13
 msgid "Passed"
-msgstr ""
+msgstr "Өттү"
 
 #: modules/johncms/admin/templates/system-check.twig:14
 msgid "Critical"
-msgstr ""
+msgstr "Олуттуу"
 
 #: modules/johncms/admin/templates/system-check.twig:16
 msgid "Information"
@@ -3629,11 +3661,11 @@ msgstr "Маалымат"
 
 #: modules/johncms/admin/templates/system-check.twig:17
 msgid "Skipped"
-msgstr ""
+msgstr "Өткөрүлүп жиберилди"
 
 #: modules/johncms/admin/templates/system-check.twig:18
 msgid "Could not check"
-msgstr ""
+msgstr "Текшерүү мүмкүн болгон жок"
 
 #: modules/johncms/admin/templates/system-check.twig:40
 msgid "Documentation"
@@ -3641,50 +3673,50 @@ msgstr "Документация"
 
 #: modules/johncms/admin/templates/user-roles.twig:24
 msgid "What each role may do"
-msgstr ""
+msgstr "Ар бир ролго эмне уруксат берилет"
 
 #: modules/johncms/admin/templates/user-roles.twig:28
 msgid "Everybody signed in holds the \"%s\" role; it is not given out."
-msgstr ""
+msgstr "Аккаунтуна киргендердин баарына «%s» ролу автоматтык түрдө тиешелүү. Аны өзүнчө берүүнүн кереги жок."
 
 #: modules/johncms/admin/templates/user-roles.twig:37
 #: modules/johncms/admin/templates/user-roles.twig:63
 msgid "Valid until"
-msgstr ""
+msgstr "Жарактуу мөөнөтү"
 
 #: modules/johncms/admin/templates/user-roles.twig:52
 msgid "Expired"
-msgstr ""
+msgstr "Мөөнөтү бүткөн"
 
 #: modules/johncms/admin/templates/user-roles.twig:77
 msgid "Leave the date empty to grant the role without an end date."
-msgstr ""
+msgstr "Ролду мөөнөтсүз берүү үчүн күн талаасын бош калтырыңыз."
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:33
 msgid "What it takes away"
-msgstr ""
+msgstr "Кайсы укуктар чектелет"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:44
 #: modules/johncms/admin/templates/user/ban-dialog.twig:47
 msgid "How long"
-msgstr ""
+msgstr "Канча убакытка"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:50
 msgid "Counted in"
-msgstr ""
+msgstr "Эсептөө бирдиги"
 
 #: modules/johncms/admin/templates/user/bans.twig:35
 msgid "No bans yet"
-msgstr ""
+msgstr "Азырынча тыюулар жок"
 
 #: modules/johncms/admin/templates/user/bans.twig:44
 msgid "Length"
-msgstr ""
+msgstr "Узактыгы"
 
 #: modules/johncms/admin/templates/user/edit.twig:24
 #: modules/johncms/admin/templates/user/view.twig:93
 msgid "Account"
-msgstr ""
+msgstr "Аккаунт"
 
 #: modules/johncms/admin/templates/user/edit.twig:29
 #: modules/johncms/admin/templates/user/view.twig:110
@@ -3697,7 +3729,7 @@ msgstr "Көрсөтүлгөн эмес"
 
 #: modules/johncms/admin/templates/user/edit.twig:43
 msgid "Show the e-mail to everyone"
-msgstr ""
+msgstr "Электрондук почта дарегин баарына көрсөтүү"
 
 #: modules/johncms/admin/templates/user/edit.twig:55
 #: modules/johncms/admin/templates/user/view.twig:111
@@ -3714,12 +3746,12 @@ msgstr "Жыл"
 
 #: modules/johncms/admin/templates/user/edit.twig:62
 msgid "A birthday needs the day, the month and the year"
-msgstr ""
+msgstr "Туулган күн үчүн күнүн, айын жана жылын көрсөтүү керек"
 
 #: modules/johncms/admin/templates/user/edit.twig:67
 #: modules/johncms/admin/templates/user/view.twig:117
 msgid "About"
-msgstr ""
+msgstr "Өзү тууралуу"
 
 #: modules/johncms/admin/templates/user/edit.twig:77
 #: modules/johncms/admin/templates/user/view.twig:113
@@ -3728,7 +3760,7 @@ msgstr "Телефон номери"
 
 #: modules/johncms/admin/templates/user/edit.twig:91
 msgid "Nobody may vote for the karma of the account"
-msgstr ""
+msgstr "Бул аккаунттун кармасына эч ким добуш бере албайт"
 
 #: modules/johncms/admin/templates/user/edit.twig:96
 #: modules/johncms/admin/templates/user/view.twig:199
@@ -3737,56 +3769,56 @@ msgstr "Администраторго эскертмелер"
 
 #: modules/johncms/admin/templates/user/edit.twig:98
 msgid "Seen only by the staff who may read the notes."
-msgstr ""
+msgstr "Жазууларды окууга укугу бар команда мүчөлөрүнө гана көрүнөт."
 
 #: modules/johncms/admin/templates/user/password.twig:14
 #: modules/johncms/admin/templates/user/password.twig:17
 msgid "New password"
-msgstr ""
+msgstr "Жаңы сырсөз"
 
 #: modules/johncms/admin/templates/user/password.twig:20
 msgid "At least 6 characters."
-msgstr ""
+msgstr "Кеминде 6 белги."
 
 #: modules/johncms/admin/templates/user/password.twig:23
 msgid "Repeat the password"
-msgstr ""
+msgstr "Сырсөздү кайталаңыз"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign out on my other devices"
-msgstr ""
+msgstr "Башка түзмөктөрүмдөгү сеанстарды аяктоо"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign the account out on every device"
-msgstr ""
+msgstr "Аккаунттун бардык түзмөктөрдөгү сеанстарын аяктоо"
 
 #: modules/johncms/admin/templates/user/password.twig:34
 msgid "Change the password"
-msgstr ""
+msgstr "Сырсөздү өзгөртүү"
 
 #: modules/johncms/admin/templates/user/sessions.twig:14
 msgid "Active sessions"
-msgstr ""
+msgstr "Активдүү сеанстар"
 
 #: modules/johncms/admin/templates/user/sessions.twig:18
 msgid "Close all sessions"
-msgstr ""
+msgstr "Бардык сеанстарды аяктоо"
 
 #: modules/johncms/admin/templates/user/sessions.twig:23
 msgid "The account is not signed in anywhere"
-msgstr ""
+msgstr "Аккаунт эч бир түзмөктө ачык эмес"
 
 #: modules/johncms/admin/templates/user/sessions.twig:29
 msgid "Device"
-msgstr ""
+msgstr "Түзмөк"
 
 #: modules/johncms/admin/templates/user/sessions.twig:30
 msgid "Sign-in method"
-msgstr ""
+msgstr "Кирүү ыкмасы"
 
 #: modules/johncms/admin/templates/user/sessions.twig:31
 msgid "Signed in"
-msgstr ""
+msgstr "Кирген убактысы"
 
 #: modules/johncms/admin/templates/user/sessions.twig:32
 msgid "Last activity"
@@ -3794,29 +3826,29 @@ msgstr "Акыркы аракет"
 
 #: modules/johncms/admin/templates/user/sessions.twig:33
 msgid "Expires"
-msgstr ""
+msgstr "Мөөнөтү бүтөт"
 
 #: modules/johncms/admin/templates/user/sessions.twig:41
 msgid "Unknown device"
-msgstr ""
+msgstr "Белгисиз түзмөк"
 
 #: modules/johncms/admin/templates/user/sessions.twig:43
 msgid "This device"
-msgstr ""
+msgstr "Бул түзмөк"
 
 #: modules/johncms/admin/templates/user/sessions.twig:54
 #: modules/johncms/admin/templates/user/sessions.twig:56
 msgid "opened by %s"
-msgstr ""
+msgstr "ачкан: %s"
 
 #: modules/johncms/admin/templates/user/sessions.twig:66
 msgid "remembered"
-msgstr ""
+msgstr "эстеп калынган"
 
 #: modules/johncms/admin/templates/user/sessions.twig:73
 msgctxt "session"
 msgid "End"
-msgstr ""
+msgstr "Аяктоо"
 
 #: modules/johncms/admin/templates/user/view.twig:33
 #: modules/johncms/admin/templates/users/results.twig:69
@@ -3830,11 +3862,11 @@ msgstr "Конок китеби"
 
 #: modules/johncms/admin/templates/user/view.twig:61
 msgid "off"
-msgstr ""
+msgstr "өчүрүлгөн"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History: %s"
-msgstr ""
+msgstr "Таржымал: %s"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History"
@@ -3842,64 +3874,64 @@ msgstr "Тарыхы"
 
 #: modules/johncms/admin/templates/user/view.twig:76
 msgid "No bans in force"
-msgstr ""
+msgstr "Күчүндөгү тыюулар жок"
 
 #: modules/johncms/admin/templates/user/view.twig:98
 msgid "approved by %s"
-msgstr ""
+msgstr "жактырган: %s"
 
 #: modules/johncms/admin/templates/user/view.twig:99
 msgid "Registered via"
-msgstr ""
+msgstr "Катталуу ыкмасы"
 
 #: modules/johncms/admin/templates/user/view.twig:100
 msgid "Time on the site"
-msgstr ""
+msgstr "Сайттагы убактысы"
 
 #: modules/johncms/admin/templates/user/view.twig:118
 msgid "The user has not told anything about themselves"
-msgstr ""
+msgstr "Колдонуучу өзү тууралуу маалымат берген эмес"
 
 #: modules/johncms/admin/templates/user/view.twig:123
 msgid "Linked accounts"
-msgstr ""
+msgstr "Байланыштырылган аккаунттар"
 
 #: modules/johncms/admin/templates/user/view.twig:125
 msgid "No services are linked"
-msgstr ""
+msgstr "Байланыштырылган сервистер жок"
 
 #: modules/johncms/admin/templates/user/view.twig:130
 msgid "Service"
-msgstr ""
+msgstr "Сервис"
 
 #: modules/johncms/admin/templates/user/view.twig:131
 msgid "Account in the service"
-msgstr ""
+msgstr "Сервистеги аккаунт"
 
 #: modules/johncms/admin/templates/user/view.twig:132
 msgid "Linked"
-msgstr ""
+msgstr "Байланыштырылган"
 
 #: modules/johncms/admin/templates/user/view.twig:133
 msgid "Last sign-in"
-msgstr ""
+msgstr "Акыркы кирүү"
 
 #: modules/johncms/admin/templates/user/view.twig:157
 msgid "Where from"
-msgstr ""
+msgstr "Кайдан кирген"
 
 #: modules/johncms/admin/templates/user/view.twig:161
 #: modules/johncms/admin/templates/user/view.twig:176
 msgid "Through a proxy"
-msgstr ""
+msgstr "Прокси аркылуу"
 
 #: modules/johncms/admin/templates/user/view.twig:167
 msgid "Others from this address"
-msgstr ""
+msgstr "Бул даректеги башка колдонуучулар"
 
 #: modules/johncms/admin/templates/user/view.twig:175
 msgid "Earlier addresses"
-msgstr ""
+msgstr "Мурунку даректер"
 
 #: modules/johncms/admin/templates/user/view.twig:177
 msgid "Date"
@@ -3907,99 +3939,99 @@ msgstr "Датасы"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:15
 msgid "The cleanup removes the accounts that were registered long ago, have not been seen for months and left next to nothing on the site."
-msgstr ""
+msgstr "Тазалоо учурунда көптөн мурда катталган, бир нече айдан бери кире элек жана сайтка дээрлик эч нерсе калтырбаган аккаунттар өчүрүлөт."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:23
 msgid "Who is removed"
-msgstr ""
+msgstr "Кимдер өчүрүлөт"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 msgid "more than 6 months ago"
-msgstr ""
+msgstr "6 айдан ашык убакыт мурун"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "more than 5 months ago"
-msgstr ""
+msgstr "5 айдан ашык убакыт мурун"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 msgid "no posts"
-msgstr ""
+msgstr "билдирүү жок"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "fewer than 10 posts"
-msgstr ""
+msgstr "10дон аз билдирүү"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 msgid "fewer than 10"
-msgstr ""
+msgstr "10дон аз"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:36
 msgid "An account holding a role is staff and is never removed, however quiet."
-msgstr ""
+msgstr "Ролу бар аккаунт командага кирет жана канчалык активдүү болбосун, өчүрүлбөйт."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:43
 msgid "What goes with them"
-msgstr ""
+msgstr "Аккаунттар менен кошо эмнелер өчүрүлөт"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:48
 msgid "The account, its bans and the history of its addresses"
-msgstr ""
+msgstr "Аккаунт, анын тыюулары жана даректеринин таржымалы"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:49
 msgid "The photo album with its files"
-msgstr ""
+msgstr "Сүрөт альбому жана анын файлдары"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:50
 msgid "The guestbook of the account"
-msgstr ""
+msgstr "Аккаунттун конок китеби"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:51
 msgid "Personal messages and contacts"
-msgstr ""
+msgstr "Жеке билдирүүлөр жана байланыштар"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:52
 msgid "The karma votes about the account"
-msgstr ""
+msgstr "Аккаунттун кармасы боюнча добуштар"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:53
 msgid "Its comments and guestbook posts"
-msgstr ""
+msgstr "Пикирлери жана конок китебиндеги билдирүүлөрү"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:54
 msgid "The marks of what it has read in the forum"
-msgstr ""
+msgstr "Форумдагы окулган темалардын белгилери"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:67
 msgid "To be removed"
-msgstr ""
+msgstr "Өчүрүлө турган аккаунттар"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:71
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:18
 msgid "The accounts are deleted for good. This cannot be undone."
-msgstr ""
+msgstr "Аккаунттар биротоло өчүрүлөт. Бул аракетти артка кайтаруу мүмкүн эмес."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:80
 msgid "Nothing to clean up"
-msgstr ""
+msgstr "Тазалай турган эч нерсе жок"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:81
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:20
 msgid "No account meets the conditions now."
-msgstr ""
+msgstr "Азыр шарттарга туура келген аккаунт жок."
 
 #: modules/johncms/admin/templates/users.twig:28
 msgid "Registered today"
-msgstr ""
+msgstr "Бүгүн катталган"
 
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:17
 msgid "%d account is removed together with everything it left on the site."
 msgid_plural "%d accounts are removed together with everything they left on the site."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d аккаунт сайтта калтырган бардык мазмуну менен кошо өчүрүлөт."
+msgstr[1] "%d аккаунт сайтта калтырган бардык мазмуну менен кошо өчүрүлөт."
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:37
 msgid "Also hide what the user wrote"
-msgstr ""
+msgstr "Колдонуучу жазгандарды да жашыруу"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:50
 msgid "All threads and posts created by the user go in the hidden state"
@@ -4008,10 +4040,9 @@ msgstr "Колдонуучу түзгөн бардык темалар жана �
 #: modules/johncms/admin/templates/users/results.twig:58
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d билдирүү"
+msgstr[1] "%d билдирүү"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"
 msgstr "Баарын тастыктаңыз"
-

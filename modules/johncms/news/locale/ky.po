@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:51
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:61
 msgid "News is unavailable until system:update completes."
-msgstr ""
+msgstr "system:update буйругу аяктаганга чейин жаңылыктар жеткиликсиз."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
@@ -43,7 +43,7 @@ msgstr "Барактын аталышы"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:39
 msgid "Left empty, the title is made of the template in the settings of the news."
-msgstr ""
+msgstr "Талаа бош калса, аталыш жаңылыктардын орнотууларындагы калып боюнча түзүлөт."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:43
 msgid "Meta description"
@@ -52,7 +52,7 @@ msgstr "Сүрөттөмө (Мета)"
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:47
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:55
 msgid "Left empty, they are made of the template in the settings of the news."
-msgstr ""
+msgstr "Бул талаалар бош калса, жаңылыктардын орнотууларындагы калып боюнча толтурулат."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:51
 msgid "Meta keywords"
@@ -64,51 +64,51 @@ msgstr "Белгилер"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:73
 msgid "News item"
-msgstr ""
+msgstr "Жаңылык"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:75
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:76
 msgid "Add news"
-msgstr ""
+msgstr "Жаңылык кошуу"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:77
 msgid "Edit news"
-msgstr ""
+msgstr "Жаңылыкты оңдоо"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:78
 msgid "Delete news"
-msgstr ""
+msgstr "Жаңылыкты өчүрүү"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:82
 msgid "Content"
-msgstr ""
+msgstr "Мазмун"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:83
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:84
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:85
 msgid "SEO"
-msgstr ""
+msgstr "SEO"
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:34
 msgid "Choose an upvote or a downvote."
-msgstr ""
+msgstr "Оң же терс добушту тандаңыз."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:50
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:325
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
 msgid "The requested article or section is not available."
-msgstr ""
+msgstr "Суралган макала же бөлүм жеткиликсиз."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:244
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:32
 msgid "The news collection is missing. Run system:update."
-msgstr ""
+msgstr "Жаңылыктар жыйнагы жок. system:update буйругун иштетиңиз."
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:63
 msgid "ERROR: Can not write file `news.local.php`"
-msgstr ""
+msgstr "КАТА: `news.local.php` файлын жазуу мүмкүн эмес"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:66
 msgid "Settings saved!"
@@ -120,7 +120,7 @@ msgstr "Орнотуулар"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:83
 msgid "News settings"
-msgstr ""
+msgstr "Жаңылыктардын орнотуулары"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 msgid "Search by tags"
@@ -149,35 +149,35 @@ msgstr "Жаңылыктардын архиви"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:39
 msgid "Write the news"
-msgstr ""
+msgstr "Жаңылык жазуу"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:37
 msgid "Delete the comments of other people"
-msgstr ""
+msgstr "Башкалардын пикирлерин өчүрүү"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:44
 msgid "Comment on the news"
-msgstr ""
+msgstr "Жаңылыктарга пикир жазуу"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:48
 msgid "Vote on the news"
-msgstr ""
+msgstr "Жаңылыктарга добуш берүү"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:54
 msgid "Manage the news"
-msgstr ""
+msgstr "Жаңылыктарды башкаруу"
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:44
 msgid "You are not allowed to comment on the news."
-msgstr ""
+msgstr "Жаңылыктарга пикир жазууга уруксатыңыз жок."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:54
 msgid "You are not allowed to vote on the news."
-msgstr ""
+msgstr "Жаңылыктарга добуш берүүгө уруксатыңыз жок."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:64
 msgid "You are not allowed to delete this comment."
-msgstr ""
+msgstr "Бул пикирди өчүрүүгө уруксатыңыз жок."
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Site news"
@@ -241,7 +241,7 @@ msgstr "<p>Сонун жаңылык! Сайттын иштеп жатканын
 
 #: modules/johncms/news/templates/admin/settings.twig:41
 msgid "The settings are not saved: check the fields marked below."
-msgstr ""
+msgstr "Орнотуулар сакталган жок. Төмөндө белгиленген талааларды текшериңиз."
 
 #: modules/johncms/news/templates/admin/settings.twig:50
 msgid "Home page settings"
@@ -253,7 +253,7 @@ msgstr "Башкы бетте көрсөтүү"
 
 #: modules/johncms/news/templates/admin/settings.twig:58
 msgid "The latest articles in a block of the home page."
-msgstr ""
+msgstr "Башкы барактагы блокто акыркы макалалар көрсөтүлөт."
 
 #: modules/johncms/news/templates/admin/settings.twig:63
 msgid "Quantity of news"
@@ -261,11 +261,11 @@ msgstr "Жаңылыктардын саны"
 
 #: modules/johncms/news/templates/admin/settings.twig:66
 msgid "articles"
-msgstr ""
+msgstr "макала"
 
 #: modules/johncms/news/templates/admin/settings.twig:69
 msgid "From %d to %d"
-msgstr ""
+msgstr "%1$d менен %2$d аралыгында"
 
 #: modules/johncms/news/templates/admin/settings.twig:72
 msgid "How many days to show?"
@@ -277,11 +277,11 @@ msgstr "күндөр"
 
 #: modules/johncms/news/templates/admin/settings.twig:78
 msgid "An article older than this leaves the block. 0 - always display."
-msgstr ""
+msgstr "Бул мөөнөттөн эски макалалар блоктон алынат. Дайыма көрсөтүү үчүн 0 киргизиңиз."
 
 #: modules/johncms/news/templates/admin/settings.twig:86
 msgid "The main page of the news"
-msgstr ""
+msgstr "Жаңылыктардын башкы барагы"
 
 #: modules/johncms/news/templates/admin/settings.twig:89
 msgid "Module name"
@@ -289,11 +289,11 @@ msgstr "Модулдун аталышы"
 
 #: modules/johncms/news/templates/admin/settings.twig:91
 msgid "Short description"
-msgstr ""
+msgstr "Кыскача сүрөттөмө"
 
 #: modules/johncms/news/templates/admin/settings.twig:94
 msgid "Plain text of a sentence or two under the heading of the news on their main page."
-msgstr ""
+msgstr "Жаңылыктардын башкы барагында аталыштын астына чыга турган бир же эки сүйлөмдөн турган жөнөкөй текст."
 
 #: modules/johncms/news/templates/admin/settings.twig:96
 #: modules/johncms/news/templates/admin/settings.twig:110
@@ -313,11 +313,11 @@ msgstr "Бөлүктөр үчүн мета белги шаблондору"
 
 #: modules/johncms/news/templates/admin/settings.twig:105
 msgid "%s is replaced with the name of the section"
-msgstr ""
+msgstr "%s ордуна бөлүмдүн аталышы коюлат"
 
 #: modules/johncms/news/templates/admin/settings.twig:108
 msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
-msgstr ""
+msgstr "Аталыш дайыма калып боюнча түзүлөт. Бөлүмдүн өзүнүн ачкыч сөздөрү же сүрөттөмөсү жок болсо, алар да калып боюнча түзүлөт."
 
 #: modules/johncms/news/templates/admin/settings.twig:109
 #: modules/johncms/news/templates/admin/settings.twig:123
@@ -330,17 +330,17 @@ msgstr "Макалалар үчүн мета белги шаблондору"
 
 #: modules/johncms/news/templates/admin/settings.twig:119
 msgid "%s is replaced with the name of the article"
-msgstr ""
+msgstr "%s ордуна макаланын аталышы коюлат"
 
 #: modules/johncms/news/templates/admin/settings.twig:122
 msgid "Used where the article has no title, keywords or description of its own."
-msgstr ""
+msgstr "Макаланын өз аталышы, ачкыч сөздөрү же сүрөттөмөсү жок болсо колдонулат."
 
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/index.twig:61
 #: modules/johncms/news/templates/public/search.twig:32
 msgid "All news"
-msgstr ""
+msgstr "Бардык жаңылыктар"
 
 #: modules/johncms/news/templates/homepage/latest.twig:13
 #: modules/johncms/news/templates/public/components/article-row.twig:24
@@ -370,22 +370,22 @@ msgstr "Рейтинги"
 #: modules/johncms/news/templates/homepage/latest.twig:32
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "No news yet"
-msgstr ""
+msgstr "Азырынча жаңылыктар жок"
 
 #: modules/johncms/news/templates/homepage/latest.twig:33
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "Published news will appear here."
-msgstr ""
+msgstr "Жарыяланган жаңылыктар бул жерде көрсөтүлөт."
 
 #: modules/johncms/news/templates/public/article.twig:18
 msgid "published %s"
-msgstr ""
+msgstr "жарыяланган күнү: %s"
 
 #: modules/johncms/news/templates/public/article.twig:19
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s көрүү"
+msgstr[1] "%s көрүү"
 
 #: modules/johncms/news/templates/public/article.twig:36
 msgid "Tags:"
@@ -397,15 +397,15 @@ msgstr "Оңдоо"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Like"
-msgstr ""
+msgstr "Жакты"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Dislike"
-msgstr ""
+msgstr "Жаккан жок"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Loading..."
-msgstr ""
+msgstr "Жүктөлүүдө..."
 
 #: modules/johncms/news/templates/public/article.twig:78
 msgid "Author"
@@ -413,48 +413,48 @@ msgstr "Автору"
 
 #: modules/johncms/news/templates/public/article.twig:97
 msgid "On the site since"
-msgstr ""
+msgstr "Катталган жылы"
 
 #: modules/johncms/news/templates/public/article.twig:109
 msgid "Read also"
-msgstr ""
+msgstr "Дагы окуңуз"
 
 #: modules/johncms/news/templates/public/article.twig:115
 msgid "Popular"
-msgstr ""
+msgstr "Популярдуу"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:8
 msgid "Publications"
-msgstr ""
+msgstr "Жарыялар"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:13
 msgid "updated %s"
-msgstr ""
+msgstr "жаңыртылган күнү: %s"
 
 #: modules/johncms/news/templates/public/index.twig:20
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d бөлүм"
+msgstr[1] "%d бөлүм"
 
 #: modules/johncms/news/templates/public/index.twig:22
 #: modules/johncms/news/templates/public/search.twig:22
 msgid "%d publication"
 msgid_plural "%d publications"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d жарыя"
+msgstr[1] "%d жарыя"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Subsections"
-msgstr ""
+msgstr "Ички бөлүмдөр"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Sections"
-msgstr "Бөлүктөр"
+msgstr "Бөлүмдөр"
 
 #: modules/johncms/news/templates/public/index.twig:47
 msgid "Search news…"
-msgstr ""
+msgstr "Жаңылыктарды издөө…"
 
 #: modules/johncms/news/templates/public/index.twig:52
 msgid "Admin panel"
@@ -462,7 +462,7 @@ msgstr "Админ панели"
 
 #: modules/johncms/news/templates/public/index.twig:61
 msgid "Section news"
-msgstr ""
+msgstr "Бөлүмдүн жаңылыктары"
 
 #: modules/johncms/news/templates/public/search.twig:48
 msgid "The search didn't yield any results."

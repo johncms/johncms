@@ -76,7 +76,7 @@ msgstr "Сиз аталышын жазган жоксуз"
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "Макалаларды мынчалык көп кошууга болбойт. %value% секунд күтө туруңуз."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164
@@ -94,7 +94,7 @@ msgstr "Мүмкүн эмес кодировканын файлы,  мисалы
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
 msgid "The article is saved, but its cover could not be uploaded."
-msgstr ""
+msgstr "Макала сакталды, бирок мукабасын жүктөө мүмкүн болгон жок."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:205
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
@@ -116,7 +116,7 @@ msgstr "Бөлүм түзүү "
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
 #, php-format
 msgid "Section \"%s\" has been created."
-msgstr ""
+msgstr "«%s» бөлүмү түзүлдү."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
@@ -162,16 +162,16 @@ msgstr "\"%s\" бөлүгү өчүрүлдү."
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted with all its contents."
-msgstr ""
+msgstr "«%s» бөлүмү ичиндегилердин баары менен кошо өчүрүлдү."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:63
 #, php-format
 msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
-msgstr ""
+msgstr "«%s» бөлүмү өчүрүлүп, ичиндегилери «%s» бөлүмүнө көчүрүлдү."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:65
 msgid "Choose where the contents of the section go."
-msgstr ""
+msgstr "Бөлүмдүн ичиндегилерин кайда көчүрүүнү тандаңыз."
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
@@ -194,11 +194,11 @@ msgstr "Макаланы оңдоо"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:98
 msgid "Choose a section of articles"
-msgstr ""
+msgstr "Макалалар жайгашкан бөлүмдү тандаңыз"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
-msgstr ""
+msgstr "Өзгөртүүлөр сакталды, бирок мукабаны жүктөө мүмкүн болгон жок."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
@@ -207,7 +207,7 @@ msgstr "Өзгөрүүлөр ийгиликтүү сакталды."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 msgid "Changes saved. The article is shown once a moderator publishes it."
-msgstr ""
+msgstr "Өзгөртүүлөр сакталды. Макала модератор жарыялагандан кийин көрсөтүлөт."
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:43
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:57
@@ -218,11 +218,11 @@ msgstr "Бөлүмдү оңдоо"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:85
 msgid "Choose a section of sections"
-msgstr ""
+msgstr "Ички бөлүмдөр жайгашкан бөлүмдү тандаңыз"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "The top of the library"
-msgstr ""
+msgstr "Китепкананын башкы деңгээли"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -247,7 +247,7 @@ msgstr "Макалалардын ченемдүүлүгү"
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
 msgid "The article \"%s\" is published."
-msgstr ""
+msgstr "«%s» макаласы жарыяланды."
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
@@ -263,7 +263,7 @@ msgstr "Издөө"
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
 msgid "The query takes from %d to %d characters."
-msgstr ""
+msgstr "Издөө сурамы %1$d менен %2$d белгинин аралыгында болушу керек."
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #, php-format
@@ -284,7 +284,7 @@ msgstr "Белгилер"
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:47
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The list is empty"
-msgstr "Тизмеси бош"
+msgstr "Тизме бош"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:63
 #, php-format
@@ -311,15 +311,15 @@ msgstr "Билдирүүлөр боюнча"
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
 msgid "Thank you! Your score: %d of 5"
-msgstr ""
+msgstr "Рахмат! Бааңыз: 5тен %d"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:60
 msgid "Choose a score from one to five stars."
-msgstr ""
+msgstr "Бирден бешке чейинки жылдыз менен баалаңыз."
 
 #: modules/johncms/library/src/Application/Dashboard/LibraryMetricsProvider.php:25
 msgid "articles added today"
-msgstr ""
+msgstr "бүгүн кошулган макала"
 
 #: modules/johncms/library/src/Application/Dashboard/ModerationAttentionProvider.php:34
 #: modules/johncms/library/src/Application/Notifications/ModerationNotificationProvider.php:33
@@ -332,11 +332,11 @@ msgstr "Китепкана жабык"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
-msgstr ""
+msgstr "Китепканадагы макалаларды окуу"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:40
 msgid "Manage the sections and the articles"
-msgstr ""
+msgstr "Бөлүмдөрдү жана макалаларды башкаруу"
 
 #: modules/johncms/library/src/Install/Installer.php:35
 msgid "Programming"
@@ -444,7 +444,7 @@ msgstr "<p>Өз материалдарыңды жарыялай алганың �
 
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
-msgstr ""
+msgstr "Бөлүмдө"
 
 #: modules/johncms/library/templates/public/article-form.twig:39
 msgid "Article"
@@ -461,7 +461,7 @@ msgstr "Анонс"
 
 #: modules/johncms/library/templates/public/article-form.twig:46
 msgid "Two lines under the title in the listings; up to 500 characters."
-msgstr ""
+msgstr "Тизмеде аталыштын астына эки сап болуп чыгат. Эң көп дегенде 500 белги."
 
 #: modules/johncms/library/templates/public/article-form.twig:51
 msgid "Text"
@@ -477,15 +477,15 @@ msgstr "Текст файлын тандаңыз"
 
 #: modules/johncms/library/templates/public/article-form.twig:63
 msgid "A .txt file takes the place of the text above."
-msgstr ""
+msgstr ".txt файлы жогорудагы тексттин ордуна колдонулат."
 
 #: modules/johncms/library/templates/public/article-form.twig:68
 msgid "Separated by commas."
-msgstr ""
+msgstr "Үтүр менен бөлүп жазыңыз."
 
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
-msgstr ""
+msgstr "Мукаба"
 
 #: modules/johncms/library/templates/public/article-form.twig:79
 msgid "Delete Cover Image"
@@ -493,7 +493,7 @@ msgstr "Мукабанын сүрөтүн өчүрүү"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "Replace the cover"
-msgstr ""
+msgstr "Мукабаны алмаштыруу"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "To upload a photo"
@@ -507,7 +507,7 @@ msgstr "Орнотуулар"
 #: modules/johncms/library/templates/public/components/section-delete.twig:20
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
-msgstr "Бөлүк"
+msgstr "Бөлүм"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
@@ -523,16 +523,16 @@ msgstr "Окулган"
 
 #: modules/johncms/library/templates/public/article-form.twig:120
 msgid "The section, the publication and the comments of the article are set by the moderators."
-msgstr ""
+msgstr "Макаланын бөлүмүн, жарыялоо жана пикир калтыруу жөндөөлөрүн модераторлор аныктайт."
 
 #: modules/johncms/library/templates/public/article-form.twig:126
 #: modules/johncms/library/templates/public/section-form.twig:74
 msgid "Cancel"
-msgstr "Токтотуу"
+msgstr "Жокко чыгаруу"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 msgid "Publish"
-msgstr ""
+msgstr "Жарыялоо"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 #: modules/johncms/library/templates/public/section-form.twig:77
@@ -541,25 +541,25 @@ msgstr "Сактоо"
 
 #: modules/johncms/library/templates/public/article-form.twig:136
 msgid "Delete the cover image?"
-msgstr ""
+msgstr "Мукабанын сүрөтүн өчүрөсүзбү?"
 
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
-msgstr ""
+msgstr "«%s» бөлүмүнөн"
 
 #: modules/johncms/library/templates/public/article.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "жарыяланган күнү: %s"
 
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s жолу окулган"
+msgstr[1] "%s жолу окулган"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
-msgstr ""
+msgstr "Макала модерацияны күтүп турат. Аны модераторлор гана көрө алат."
 
 #: modules/johncms/library/templates/public/article.twig:51
 msgid "Download file"
@@ -576,20 +576,20 @@ msgstr "Оңдоо"
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
-msgstr ""
+msgstr "Макаланы өчүрөсүзбү?"
 
 #: modules/johncms/library/templates/public/article.twig:71
 #: modules/johncms/library/templates/public/premod.twig:56
 msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
-msgstr ""
+msgstr "Макала менен кошо пикирлери, тегдери жана рейтинги өчүрүлөт. Бул аракетти артка кайтаруу мүмкүн эмес."
 
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
-msgstr ""
+msgstr "Макала тууралуу"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
-msgstr ""
+msgstr "Ким кошкон"
 
 #: modules/johncms/library/templates/public/article.twig:95
 msgid "Rating"
@@ -599,12 +599,12 @@ msgstr "Рейтинги"
 #: modules/johncms/library/templates/public/components/article-card.twig:34
 msgid "%s vote"
 msgid_plural "%s votes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s добуш"
+msgstr[1] "%s добуш"
 
 #: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
-msgstr ""
+msgstr "Окуу"
 
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30
@@ -616,8 +616,8 @@ msgstr "Билдирүүлөр"
 #: modules/johncms/library/templates/public/sections.twig:23
 msgid "%s article"
 msgid_plural "%s articles"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s макала"
+msgstr[1] "%s макала"
 
 #: modules/johncms/library/templates/public/articles.twig:41
 msgid "Total"
@@ -626,15 +626,15 @@ msgstr "Баары"
 #: modules/johncms/library/templates/public/articles.twig:48
 #: modules/johncms/library/templates/public/sections.twig:43
 msgid "The section is empty"
-msgstr ""
+msgstr "Бөлүм бош"
 
 #: modules/johncms/library/templates/public/articles.twig:49
 msgid "Its articles will appear here."
-msgstr ""
+msgstr "Бөлүмдүн макалалары бул жерде көрсөтүлөт."
 
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
-msgstr ""
+msgstr "Бул бөлүмгө модераторлор гана макала жаза алат."
 
 #: modules/johncms/library/templates/public/components/article-card.twig:21
 msgid "Author:"
@@ -642,33 +642,33 @@ msgstr "Автору"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
-msgstr ""
+msgstr "Окулганы"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
-msgstr ""
+msgstr "талкууга өтүү"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Your score: %d of 5"
-msgstr ""
+msgstr "Бааңыз: 5тен %d"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Rate the article"
-msgstr ""
+msgstr "Макаланы баалоо"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:18
 msgid "%d star"
 msgid_plural "%d stars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d жылдыз"
+msgstr[1] "%d жылдыз"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star to change the score"
-msgstr ""
+msgstr "бааны өзгөртүү үчүн жылдызды басыңыз"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star from 1 to 5"
-msgstr ""
+msgstr "1ден 5ке чейинки жылдыздын бирин басыңыз"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:16
 #: modules/johncms/library/templates/public/section-form.twig:55
@@ -677,7 +677,7 @@ msgstr "Макалалар"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:19
 msgid "open for writing"
-msgstr ""
+msgstr "макала жазууга ачык"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Up"
@@ -689,27 +689,27 @@ msgstr "Төмөн"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:18
 msgid "Move the contents to another section"
-msgstr ""
+msgstr "Ичиндегилерин башка бөлүмгө көчүрүү"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:28
 msgid "Delete together with all the contents"
-msgstr ""
+msgstr "Ичиндегилердин баары менен кошо өчүрүү"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
-msgstr ""
+msgstr "«%s» бөлүмүн өчүрөсүзбү?"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Бөлүм бош. Бул аракетти артка кайтаруу мүмкүн эмес."
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section holds sections or articles. Deleting them cannot be undone."
-msgstr ""
+msgstr "Бул бөлүмдүн ичинде бөлүмдөр же макалалар бар. Аларды өчүргөндөн кийин калыбына келтирүү мүмкүн эмес."
 
 #: modules/johncms/library/templates/public/components/stars.twig:8
 msgid "Rating %s of 5"
-msgstr ""
+msgstr "Рейтинг: 5тен %s"
 
 #: modules/johncms/library/templates/public/components/toolbar.twig:13
 msgid "Collections"
@@ -717,45 +717,45 @@ msgstr "Жыйнактар"
 
 #: modules/johncms/library/templates/public/index.twig:16
 msgid "Sections with the articles of the community"
-msgstr ""
+msgstr "Коомчулуктун макалалары бар бөлүмдөр"
 
 #: modules/johncms/library/templates/public/index.twig:19
 msgid "%s section"
 msgid_plural "%s sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s бөлүм"
+msgstr[1] "%s бөлүм"
 
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
-msgstr ""
+msgstr "Китепканада азырынча бөлүмдөр жок"
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
-msgstr ""
+msgstr "китепкананын жаңы бөлүмү"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:19
 msgid "No comments yet"
-msgstr ""
+msgstr "Азырынча пикирлер жок"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:20
 msgid "The comments on the articles will appear here."
-msgstr ""
+msgstr "Макалаларга жазылган пикирлер бул жерде көрсөтүлөт."
 
 #: modules/johncms/library/templates/public/new.twig:19
 msgid "Over the last three days"
-msgstr ""
+msgstr "Акыркы үч күндө"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "No new articles"
-msgstr ""
+msgstr "Жаңы макалалар жок"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "The articles published over the last three days will appear here."
-msgstr ""
+msgstr "Акыркы үч күндө жарыяланган макалалар бул жерде көрсөтүлөт."
 
 #: modules/johncms/library/templates/public/premod.twig:24
 msgid "Publish all the articles waiting for moderation?"
-msgstr ""
+msgstr "Модерацияны күтүп жаткан макалалардын баарын жарыялайсызбы?"
 
 #: modules/johncms/library/templates/public/premod.twig:26
 #: modules/johncms/library/templates/public/premod.twig:28
@@ -764,7 +764,7 @@ msgstr "Баарын бекитүү"
 
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Модерацияны күтүп жатат"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
@@ -772,7 +772,7 @@ msgstr "Модерацияны күтүп жаткан макалалар жок
 
 #: modules/johncms/library/templates/public/premod.twig:71
 msgid "The articles the members write appear here before they are published."
-msgstr ""
+msgstr "Катышуучулар жазган макалалар жарыяланганга чейин бул жерде көрсөтүлөт."
 
 #: modules/johncms/library/templates/public/premod.twig:47
 msgid "Approve"
@@ -788,23 +788,23 @@ msgstr "Макалалардын аталыштарынан издөө"
 
 #: modules/johncms/library/templates/public/search.twig:43
 msgid "Found"
-msgstr ""
+msgstr "Табылды"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "Эч нерсе табылган жок"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Try another word or search in the titles only."
-msgstr ""
+msgstr "Башка сөздү колдонуп көрүңүз же аталыштардан гана издеңиз."
 
 #: modules/johncms/library/templates/public/search.twig:52
 msgid "Search the library"
-msgstr ""
+msgstr "Китепканадан издөө"
 
 #: modules/johncms/library/templates/public/search.twig:53
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "Макалалардын текстинен же аталышынан изделет. Баш жана кичине тамгалар бирдей эсептелет. 4төн 64кө чейин белги киргизиңиз. Эң ылайыктуу жыйынтыктар биринчи көрсөтүлөт."
 
 #: modules/johncms/library/templates/public/section-form.twig:27
 msgid "Section description"
@@ -812,7 +812,7 @@ msgstr "Бөлүмдүн сүрөттөлүшү"
 
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
-msgstr ""
+msgstr "Тизмеде бөлүмдүн аталышынын астында жана бөлүмдүн өз барагында көрсөтүлөт."
 
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
@@ -824,15 +824,15 @@ msgstr "Бөлүмдүн түрү"
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds sections."
-msgstr ""
+msgstr "Бөлүмдүн ичинде ички бөлүмдөр жайгашат."
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds articles."
-msgstr ""
+msgstr "Бөлүмдүн ичинде макалалар жайгашат."
 
 #: modules/johncms/library/templates/public/section-form.twig:49
 msgid "What a section holds is chosen while it is empty."
-msgstr ""
+msgstr "Бөлүмдүн ичине эмне жайгашарын ал бош турганда тандайсыз."
 
 #: modules/johncms/library/templates/public/section-form.twig:59
 msgid "Sections"
@@ -840,25 +840,25 @@ msgstr "Бөлүмдөр"
 
 #: modules/johncms/library/templates/public/section-form.twig:66
 msgid "Members write articles here"
-msgstr ""
+msgstr "Бул бөлүмгө катышуучулар макала жаза алышат"
 
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
-msgstr ""
+msgstr "Макалалар жайгашкан бөлүм үчүн. Катышуучулар жазган макалаларды модератор жарыялайт."
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"
 msgid_plural "%s subsections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ички бөлүм"
+msgstr[1] "%s ички бөлүм"
 
 #: modules/johncms/library/templates/public/sections.twig:44
 msgid "Its subsections will appear here."
-msgstr ""
+msgstr "Бул жерде ички бөлүмдөр көрсөтүлөт."
 
 #: modules/johncms/library/templates/public/tags.twig:25
 msgid "No articles carry this tag"
-msgstr ""
+msgstr "Бул тег коюлган макалалар жок"
 
 #: modules/johncms/library/templates/public/top.twig:17
 msgid "Sort"
@@ -866,9 +866,9 @@ msgstr "Сорттоо"
 
 #: modules/johncms/library/templates/public/top.twig:26
 msgid "Top articles"
-msgstr ""
+msgstr "Эң популярдуу макалалар"
 
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
-msgstr ""
+msgstr "Окулган, бааланган жана талкууланган макалалар бул жерде көрсөтүлөт."
 

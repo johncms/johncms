@@ -52,7 +52,7 @@ msgstr "Колдонуучулардын тизмеси"
 
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
 msgid "Open the lists of the community"
-msgstr ""
+msgstr "Коомчулуктун тизмелерин ачуу"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 #: modules/johncms/community/templates/public/components/search-form.twig:3
@@ -74,7 +74,7 @@ msgstr "Конок китеби"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:32
 msgid "Comments"
-msgstr "Билдирүүлөр"
+msgstr "Пикирлер"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:41
 msgid "Karma"
@@ -82,19 +82,19 @@ msgstr "Карма"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:54
 msgid "Most active in Guestbook"
-msgstr "Эң аракетчил  Конок китебинде"
+msgstr "Конок китебиндеги эң активдүү колдонуучулар"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
 msgid "Most commentators"
-msgstr "Эң көп комментарийлер"
+msgstr "Эң көп пикир жазгандар"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
 msgid "Best Karma"
-msgstr "Эң жакшы Карма"
+msgstr "Карма көрсөткүчү эң жогору колдонуучулар"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:72
 msgid "Most active in Forum"
-msgstr "Эң аракетчил форумда"
+msgstr "Форумдагы эң активдүү колдонуучулар"
 
 #: modules/johncms/community/templates/public/components/back-links.twig:2
 #: modules/johncms/community/templates/public/search.twig:28
@@ -108,7 +108,7 @@ msgstr "Издөө"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:11
 msgid "The search is performed by Nickname and are case-insensitive."
-msgstr "Издөө Ник менен ишке ашырылат жана регистрди эске албайт."
+msgstr "Издөө ник боюнча жүргүзүлөт. Баш жана кичине тамгалар бирдей эсептелет."
 
 #: modules/johncms/community/templates/public/components/user-list.twig:8
 msgid "Total"
@@ -122,14 +122,14 @@ msgstr "Тизмеси бош"
 #: modules/johncms/community/templates/public/components/user-row.twig:11
 msgid "post"
 msgid_plural "posts"
-msgstr[0] "пост"
-msgstr[1] "посттор"
+msgstr[0] "билдирүү"
+msgstr[1] "билдирүү"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:6
 msgid "comment"
 msgid_plural "comments"
-msgstr[0] "билдирүү"
-msgstr[1] "билдирүүлөр"
+msgstr[0] "пикир"
+msgstr[1] "пикир"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:9
 msgid "point"
@@ -140,9 +140,9 @@ msgstr[1] "балл"
 #: modules/johncms/community/templates/public/index.twig:16
 #: modules/johncms/community/templates/public/top.twig:14
 msgid "Top Activity"
-msgstr "Сайт эң аракетчилдер"
+msgstr "Эң активдүү колдонуучулар"
 
 #: modules/johncms/community/templates/public/search.twig:25
 msgid "No users found"
-msgstr ""
+msgstr "Колдонуучулар табылган жок"
 

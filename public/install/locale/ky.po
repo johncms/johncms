@@ -21,7 +21,7 @@ msgstr "Орнотууга даярдануу"
 #: public/install/index.php:100
 #: public/install/steps/step_2.php:21
 msgid "Checking parameters"
-msgstr "Параметрлерин текшерүү"
+msgstr "Параметрлерди текшерүү"
 
 #: public/install/index.php:105
 #: public/install/steps/step_3.php:24
@@ -39,20 +39,20 @@ msgstr "Аяктоо"
 
 #: public/install/steps/step_1.php:21
 msgid "Welcome to JohnCMS installation wizard"
-msgstr "JohnCMS орнотуу устасына кош келиңиз"
+msgstr "JohnCMS орнотуу программасына кош келиңиз"
 
 #: public/install/steps/step_3.php:129
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
-msgstr "JohnCMS'тин туура иштеши сиз орноткон MySQL серверинин нускасы менен кепилдикке алынбайт.<br>Сиз бул эскертүүгө көңүл бурбай койсоңуз болот."
+msgstr "Сиз колдонгон MySQL серверинин версиясында JohnCMS туура иштей турганына кепилдик жок.<br>Бул эскертүүгө карабай улантсаңыз, жоопкерчилик өзүңүздө болот."
 
 #: public/install/steps/step_3.php:131
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
-msgstr "Сервердин аты: <b>%s</b>. <br>Сиздин MySQL сервер нускаңыз <b>%s</b>. Төмөнкүлөрдү талап кылат: <b>%s</b>"
+msgstr "Сервердин аты: <b>%s</b>. <br>MySQL сервериңиздин версиясы: <b>%s</b>. Талап кылынган версия: <b>%s</b>."
 
 #: public/install/steps/step_3.php:142
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
-msgstr "Системанын иштеши үчүн <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a> талап кылат."
+msgstr "Системанын иштеши үчүн туура жөндөлгөн <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a> керек."
 
 #: public/install/steps/step_3.php:143
 msgid "Please contact your hosting provider's technical support to resolve this issue."
@@ -60,27 +60,27 @@ msgstr "Сураныч, бул маселени чечүү үчүн хостин
 
 #: public/install/steps/step_3.php:147
 msgid "ERROR: Can't write database.local.php"
-msgstr "КАТА: Жазууга мүмкүн эмес database.local.php"
+msgstr "КАТА: database.local.php файлын жазуу мүмкүн эмес"
 
 #: public/install/steps/step_3.php:153
 msgid "Invalid database host name"
-msgstr "Хосттун маалыматтар базасынын аты туура эмес"
+msgstr "Маалымат базасынын серверинин аты туура эмес"
 
 #: public/install/steps/step_3.php:155
 msgid "Invalid database user or password"
-msgstr "Маалымат базасынын колдонуучусу же сырсөзү туура эмес"
+msgstr "Маалымат базасынын колдонуучу аты же сырсөзү туура эмес"
 
 #: public/install/steps/step_3.php:157
 msgid "Database does not exist"
-msgstr "Мындай маалыматтар базасы жок"
+msgstr "Маалымат базасы жок"
 
 #: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "Логинде жок дегенде бир тамга же цифра болушу керек"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
-msgstr "КАТА: Жазууга мүмкүн эмес system.local.php"
+msgstr "КАТА: system.local.php файлын жазуу мүмкүн эмес"
 
 #: public/install/steps/step_5.php:14
 msgid "Complete the installation"
@@ -92,7 +92,7 @@ msgstr "Орнотуу учурунда хостинг CMS талаптарын�
 
 #: public/install/templates/step-1.twig:12
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
-msgstr "Орнотуу баскычында каталарга туш болуп жатсаңыз жана аларды кантип чечүү керектигин билбесеңиз, анда <a href=\"https://kyrgyz.kg/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">кыргыз форум</a> же<a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">биздин форум</a> дареги боюнча жардам сурасаңыз болот."
+msgstr "Орнотуу учурунда ката чыгып, аны кантип оңдоону билбесеңиз, <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">форумубуздан</a> жардам сурасаңыз болот."
 
 #: public/install/templates/step-1.twig:16
 msgid "Choose language"
@@ -124,27 +124,27 @@ msgstr "Көрсөтүлгөн каталогдор үчүн жазууга ур
 
 #: public/install/templates/step-3.twig:9
 msgid "Database connection settings"
-msgstr "Маалыматтар базасына туташуу орнотуулары"
+msgstr "Маалымат базасына туташуу орнотуулары"
 
 #: public/install/templates/step-3.twig:24
 msgid "DB Host"
-msgstr "Маалыматтар базасынын сервери"
+msgstr "Маалымат базасынын сервери"
 
 #: public/install/templates/step-3.twig:30
 msgid "Port"
-msgstr "Порту"
+msgstr "Порт"
 
 #: public/install/templates/step-3.twig:38
 msgid "DB Name"
-msgstr "Маалыматтар базасынын аты"
+msgstr "Маалымат базасынын аты"
 
 #: public/install/templates/step-3.twig:44
 msgid "DB User"
-msgstr "Маалыматтар базасынын колдонуучусу"
+msgstr "Маалымат базасынын колдонуучусу"
 
 #: public/install/templates/step-3.twig:50
 msgid "DB Password"
-msgstr "Маалыматтар базасынын сырсөзү"
+msgstr "Маалымат базасынын сырсөзү"
 
 #: public/install/templates/step-3.twig:59
 msgid "Continue anyway"
@@ -180,7 +180,7 @@ msgstr "Кошумча"
 
 #: public/install/templates/step-4.twig:54
 msgid "Install demo data"
-msgstr "Демо дайындарын орнотуңуз"
+msgstr "Демо дайындарды орнотуу"
 
 #: public/install/templates/step-5.twig:13
 msgid "Congratulations!"
@@ -188,15 +188,15 @@ msgstr "Куттуктайбыз!"
 
 #: public/install/templates/step-5.twig:14
 msgid "JohnCMS %s installation completed successfully."
-msgstr "JohnCMS %s орнотуу ийгиликтүү аяктады."
+msgstr "JohnCMS %s ийгиликтүү орнотулду."
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "Орнотуу программасы эми кереги жок. <b>public/install/</b> папкасын өчүрүүнү сунуштайбыз. Папка өчүрүлгөнгө чейин башкаруу панели эскертип турат."
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
-msgstr "Эгер сизге жардам керек болсо, анда <a href=\"https://forum.kg/\" class=\"text-underline\">кыргыз форумга</a> же <a href=\"https://johncms.com/forum/\" class=\"text-underline\">биздин форумга</a> кириңиз."
+msgstr "Жардам керек болсо, <a href=\"https://johncms.com/forum/\" class=\"text-underline\">форумубузга</a> кириңиз."
 
 #: public/install/templates/step-5.twig:23
 msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"

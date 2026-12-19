@@ -36,25 +36,25 @@ msgstr "Пикирлер"
 
 #: config/notifications.global.php:57
 msgid "An answer to your comment"
-msgstr ""
+msgstr "Пикириңизге жооп"
 
 #: config/notifications.global.php:62
 #, php-format
 msgid "<b>%s</b> answered your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> пикириңизге жооп берди: %s"
 
 #: config/notifications.global.php:71
 msgid "Mentions"
-msgstr ""
+msgstr "Эскерүүлөр"
 
 #: config/notifications.global.php:75
 msgid "You were mentioned"
-msgstr ""
+msgstr "Сизди эскеришти"
 
 #: config/notifications.global.php:80
 #, php-format
 msgid "<b>%s</b> mentioned you: %s"
-msgstr ""
+msgstr "<b>%s</b> сизди эскерди: %s"
 
 #: config/notifications.global.php:89
 #: config/places.global.php:13
@@ -67,85 +67,85 @@ msgstr "Конок китеби"
 
 #: config/notifications.global.php:92
 msgid "An answer to your message in the guestbook"
-msgstr ""
+msgstr "Конок китебиндеги билдирүүңүзгө жооп"
 
 #: config/notifications.global.php:96
 #, php-format
 msgid "<b>%s</b> answered your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> конок китебиндеги билдирүүңүзгө жооп берди"
 
 #: config/notifications.global.php:97
 #, php-format
 msgid "<b>%s</b> answered your message in the admin club"
-msgstr ""
+msgstr "<b>%s</b> админ клубундагы билдирүүңүзгө жооп берди"
 
 #: config/notifications.global.php:109
 #: themes/default/templates/components/reactions/bar.twig:20
 msgid "Reactions"
-msgstr ""
+msgstr "Реакциялар"
 
 #: config/notifications.global.php:112
 msgid "Reactions to your posts"
-msgstr ""
+msgstr "Билдирүүлөрүңүзгө калтырылган реакциялар"
 
 #: config/notifications.global.php:115
 #, php-format
 msgid "<b>%s</b> reacted to your post in the topic %s"
-msgstr ""
+msgstr "<b>%1$s</b> «%2$s» темасындагы билдирүүңүзгө реакция калтырды"
 
 #: config/notifications.global.php:116
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your post in the topic %s"
-msgstr ""
+msgstr "<b>%1$s</b> жана <b>%2$s</b> «%3$s» темасындагы билдирүүңүзгө реакция калтырышты"
 
 #: config/notifications.global.php:117
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> жана дагы %1$d катышуучу «%3$s» темасындагы билдирүүңүзгө реакция калтырышты"
+msgstr[1] "<b>%2$s</b> жана дагы %1$d катышуучу «%3$s» темасындагы билдирүүңүзгө реакция калтырышты"
 
 #: config/notifications.global.php:129
 msgid "Reactions to your comments"
-msgstr ""
+msgstr "Пикирлериңизге калтырылган реакциялар"
 
 #: config/notifications.global.php:132
 #, php-format
 msgid "<b>%s</b> reacted to your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> пикириңизге реакция калтырды: %s"
 
 #: config/notifications.global.php:133
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> жана <b>%s</b> пикириңизге реакция калтырышты: %s"
 
 #: config/notifications.global.php:134
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> жана дагы %1$d катышуучу пикириңизге реакция калтырышты: %3$s"
+msgstr[1] "<b>%2$s</b> жана дагы %1$d катышуучу пикириңизге реакция калтырышты: %3$s"
 
 #: config/notifications.global.php:146
 msgid "Reactions to your messages in the guestbook"
-msgstr ""
+msgstr "Конок китебиндеги билдирүүлөрүңүзгө калтырылган реакциялар"
 
 #: config/notifications.global.php:149
 #, php-format
 msgid "<b>%s</b> reacted to your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> конок китебиндеги билдирүүңүзгө реакция калтырды"
 
 #: config/notifications.global.php:150
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> жана <b>%s</b> конок китебиндеги билдирүүңүзгө реакция калтырышты"
 
 #: config/notifications.global.php:151
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> жана дагы %1$d катышуучу конок китебиндеги билдирүүңүзгө реакция калтырышты"
+msgstr[1] "<b>%2$s</b> жана дагы %1$d катышуучу конок китебиндеги билдирүүңүзгө реакция калтырышты"
 
 #: config/notifications.global.php:164
 msgid "Karma"
@@ -242,103 +242,103 @@ msgstr "Системасы"
 
 #: system/src/Auth/Authorization/CorePermissions.php:132
 msgid "Access the admin panel"
-msgstr ""
+msgstr "Админ панелине кирүү"
 
 #: system/src/Auth/Authorization/CorePermissions.php:141
 msgid "Change system settings"
-msgstr ""
+msgstr "Системанын орнотууларын өзгөртүү"
 
 #: system/src/Auth/Authorization/CorePermissions.php:147
 msgid "Manage roles and permissions"
-msgstr ""
+msgstr "Ролдорду жана уруксаттарды башкаруу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:154
 msgid "See error details and the developer panel"
-msgstr ""
+msgstr "Каталардын чоо-жайын жана иштеп чыгуучунун панелин көрүү"
 
 #: system/src/Auth/Authorization/CorePermissions.php:161
 msgid "Post without waiting out the full antiflood delay"
-msgstr ""
+msgstr "Билдирүүлөрдүн ортосундагы күтүү мөөнөтү бүтө электе жазуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:168
 msgid "Use the smilies kept for the staff"
-msgstr ""
+msgstr "Командага арналган смайлдарды колдонуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:175
 msgid "Moderate the comments of the modules"
-msgstr ""
+msgstr "Модулдардагы пикирлерди модерациялоо"
 
 #: system/src/Auth/Authorization/CorePermissions.php:182
 msgid "Mention people without the hourly limit and the account age limit"
-msgstr ""
+msgstr "Сааттык чектөөгө жана аккаунттун катталган мөөнөтүнө карабай колдонуучуларды эскерүү"
 
 #: system/src/Auth/Authorization/CorePermissions.php:190
 msgid "Install and remove modules"
-msgstr ""
+msgstr "Модулдарды орнотуу жана алып салуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:196
 msgid "See where a visitor is on the site and where they came from"
-msgstr ""
+msgstr "Конок сайттын кайсы барагында экенин жана кайдан келгенин көрүү"
 
 #: system/src/Auth/Authorization/CorePermissions.php:203
 msgid "Browse the site as another user"
-msgstr ""
+msgstr "Сайтты башка колдонуучунун атынан карап чыгуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:210
 msgid "Open the list and the cards of the accounts in the panel"
-msgstr ""
+msgstr "Панелден аккаунттардын тизмесин жана карточкаларын ачуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:217
 msgid "Approve and remove the registrations waiting for a moderator"
-msgstr ""
+msgstr "Модерацияны күтүп жаткан катталуу өтүнүчтөрүн жактыруу жана алып салуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:224
 msgid "Open the list of the bans of the whole site"
-msgstr ""
+msgstr "Сайт боюнча бардык тыюулардын тизмесин ачуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:231
 msgid "Open an account awaiting confirmation"
-msgstr ""
+msgstr "Ырастоону күтүп жаткан аккаунтту ачуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:238
 msgid "Edit the profile of another account"
-msgstr ""
+msgstr "Башка аккаунттун профилин оңдоо"
 
 #: system/src/Auth/Authorization/CorePermissions.php:245
 msgid "Change the password of another account"
-msgstr ""
+msgstr "Башка аккаунттун сырсөзүн өзгөртүү"
 
 #: system/src/Auth/Authorization/CorePermissions.php:252
 msgid "Reset the settings of another account"
-msgstr ""
+msgstr "Башка аккаунттун орнотууларын баштапкы абалга келтирүү"
 
 #: system/src/Auth/Authorization/CorePermissions.php:259
 msgid "Read the notes the staff keep about an account"
-msgstr ""
+msgstr "Аккаунт тууралуу команда калтырган жазууларды окуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:266
 msgid "Read the e-mail address of an account that hides it"
-msgstr ""
+msgstr "Жашырылган электрондук почта дарегин көрүү"
 
 #: system/src/Auth/Authorization/CorePermissions.php:273
 msgid "Ban from the site, private messages, comments and the guestbook"
-msgstr ""
+msgstr "Сайтка кирүүгө, жеке билдирүү жөнөтүүгө, пикир жазууга жана конок китебине жазууга тыюу салуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:280
 msgid "Ban from the forum"
-msgstr ""
+msgstr "Форумду колдонууга тыюу салуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:287
 msgid "Ban from the library"
-msgstr ""
+msgstr "Китепкананы колдонууга тыюу салуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:294
 msgid "Ban without an end date and lift a ban"
-msgstr ""
+msgstr "Мөөнөтсүз тыюу салуу жана тыюуну алып салуу"
 
 #: system/src/Auth/Authorization/CorePermissions.php:301
 msgid "Delete the record of a ban"
-msgstr ""
+msgstr "Тыюу тууралуу жазууну өчүрүү"
 
 #: system/src/Auth/Authorization/SystemRole.php:103
 msgid "Guest"
@@ -376,91 +376,91 @@ msgstr "Супервайзер"
 
 #: system/src/Auth/Events/AuthEventType.php:62
 msgid "Signed in"
-msgstr ""
+msgstr "Кирди"
 
 #: system/src/Auth/Events/AuthEventType.php:63
 msgid "Sign-in failed"
-msgstr ""
+msgstr "Кирүү аракети ишке ашкан жок"
 
 #: system/src/Auth/Events/AuthEventType.php:64
 msgid "Signed out"
-msgstr ""
+msgstr "Чыкты"
 
 #: system/src/Auth/Events/AuthEventType.php:65
 msgid "Password changed"
-msgstr ""
+msgstr "Сырсөз өзгөртүлдү"
 
 #: system/src/Auth/Events/AuthEventType.php:66
 msgid "Password recovery requested"
-msgstr ""
+msgstr "Сырсөздү калыбына келтирүү суралды"
 
 #: system/src/Auth/Events/AuthEventType.php:67
 msgid "Password recovered"
-msgstr ""
+msgstr "Сырсөз калыбына келтирилди"
 
 #: system/src/Auth/Events/AuthEventType.php:68
 msgid "Device signed out"
-msgstr ""
+msgstr "Түзмөктөгү сеанс аяктады"
 
 #: system/src/Auth/Events/AuthEventType.php:69
 msgid "Role granted"
-msgstr ""
+msgstr "Роль берилди"
 
 #: system/src/Auth/Events/AuthEventType.php:70
 msgid "Role revoked"
-msgstr ""
+msgstr "Роль алып салынды"
 
 #: system/src/Auth/Events/AuthEventType.php:71
 msgid "Started browsing as the user"
-msgstr ""
+msgstr "Колдонуучунун атынан сайтты карап чыгуу башталды"
 
 #: system/src/Auth/Events/AuthEventType.php:72
 msgid "Stopped browsing as the user"
-msgstr ""
+msgstr "Колдонуучунун атынан сайтты карап чыгуу аяктады"
 
 #: system/src/Auth/Events/AuthEventType.php:73
 msgid "Action while browsing as the user"
-msgstr ""
+msgstr "Колдонуучунун атынан аткарылган аракет"
 
 #: system/src/Auth/Events/AuthEventType.php:74
 msgid "Signed in through a service"
-msgstr ""
+msgstr "Сервис аркылуу кирди"
 
 #: system/src/Auth/Events/AuthEventType.php:75
 msgid "Registered through a service"
-msgstr ""
+msgstr "Сервис аркылуу катталды"
 
 #: system/src/Auth/Events/AuthEventType.php:76
 msgid "Service linked"
-msgstr ""
+msgstr "Сервис байланыштырылды"
 
 #: system/src/Auth/Events/AuthEventType.php:77
 msgid "Service unlinked"
-msgstr ""
+msgstr "Сервис ажыратылды"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:87
 msgid "The sign-in was cancelled"
-msgstr ""
+msgstr "Кирүү жокко чыгарылды"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:93
 msgid "The service did not return a sign-in code"
-msgstr ""
+msgstr "Сервис кирүү кодун кайтарган жок"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:100
 msgid "The service did not return an access token"
-msgstr ""
+msgstr "Сервис кирүү токенин кайтарган жок"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:202
 msgid "The service is not responding, please try again later"
-msgstr ""
+msgstr "Сервис жооп бербей жатат. Кийинчерээк кайра аракет кылыңыз"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:221
 msgid "The service refused the sign-in"
-msgstr ""
+msgstr "Сервис кирүүгө уруксат берген жок"
 
 #: system/src/Auth/External/AuthenticateViaExternalProviderUseCase.php:73
 msgid "This email address is already registered. Sign in with your password to link the account."
-msgstr ""
+msgstr "Бул электрондук почта дареги мурун катталган. Аккаунтту байланыштыруу үчүн сырсөзүңүз менен кириңиз."
 
 #: system/src/Auth/External/OAuthStateStorage.php:96
 #: system/src/Auth/External/OAuthStateStorage.php:104
@@ -468,16 +468,16 @@ msgstr ""
 #: system/src/Http/Controller/ExternalAuthController.php:142
 #: system/src/Http/Controller/ExternalAuthController.php:239
 msgid "The sign-in attempt has expired, please try again"
-msgstr ""
+msgstr "Кирүү аракетинин мөөнөтү бүттү. Кайра аракет кылыңыз"
 
 #: system/src/Auth/External/OAuthStateStorage.php:100
 msgid "The sign-in attempt could not be verified, please try again"
-msgstr ""
+msgstr "Кирүү аракетин ырастоо мүмкүн болгон жок. Кайра аракет кылыңыз"
 
 #: system/src/Auth/External/Providers/VkProvider.php:79
 #: system/src/Http/Controller/ExternalAuthController.php:112
 msgid "The service did not return an account identifier"
-msgstr ""
+msgstr "Сервис аккаунттун идентификаторун кайтарган жок"
 
 #: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:127
 #: themes/default/templates/emails/registration.twig:10
@@ -487,7 +487,7 @@ msgstr "Сайтка катталуу"
 
 #: system/src/Auth/External/UnlinkExternalIdentityUseCase.php:48
 msgid "This is the only way to sign in to the account. Set a password first."
-msgstr ""
+msgstr "Бул аккаунтка кирүүнүн жалгыз жолу. Адегенде сырсөз коюңуз."
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:162
 #: system/src/Comments/Application/CommentAccess.php:105
@@ -503,7 +503,7 @@ msgstr "Кирүүгө тыюу салынган"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:166
 msgid "You are already signed in as yourself"
-msgstr ""
+msgstr "Сиз өз аккаунтуңузга кирип турасыз"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:172
 msgid "User does not exists"
@@ -511,15 +511,15 @@ msgstr "Мындай колдонуучу жок"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:179
 msgid "The account has not been approved yet, so nobody can sign in to it"
-msgstr ""
+msgstr "Аккаунт жактырыла элек, ошондуктан ага эч ким кире албайт"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:183
 msgid "The account has not confirmed its e-mail, so nobody can sign in to it"
-msgstr ""
+msgstr "Аккаунттун электрондук почта дареги ырастала элек, ошондуктан ага эч ким кире албайт"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:191
 msgid "You cannot browse as somebody who outranks you"
-msgstr ""
+msgstr "Сизден жогору укугу бар колдонуучунун атынан сайтты карай албайсыз"
 
 #: system/src/Captcha/CaptchaFailure.php:49
 #: system/src/Validator/Rules/Captcha.php:33
@@ -528,108 +528,108 @@ msgstr "Коопсуздук коду туура эмес"
 
 #: system/src/Captcha/CaptchaFailure.php:50
 msgid "The verification has expired, please try again"
-msgstr ""
+msgstr "Текшерүүнүн мөөнөтү бүттү. Кайра аракет кылыңыз"
 
 #: system/src/Captcha/CaptchaFailure.php:51
 msgid "The verification did not pass, please try again"
-msgstr ""
+msgstr "Текшерүүдөн өтпөй калдыңыз. Кайра аракет кылыңыз"
 
 #: system/src/Captcha/CaptchaFailure.php:53
 msgid "The verification service is unavailable, please try again later"
-msgstr ""
+msgstr "Текшерүү сервиси жеткиликсиз. Кийинчерээк кайра аракет кылыңыз"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:92
 msgid "The key of the widget. It is part of the page and is not a secret"
-msgstr ""
+msgstr "Виджеттин ачкычы. Ал баракка кошулат жана жашыруун эмес"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:98
 msgid "Used to check the answer. Never leaves the server"
-msgstr ""
+msgstr "Жоопту текшерүү үчүн колдонулат. Серверден тышкары жөнөтүлбөйт"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:162
 msgid "Public key"
-msgstr ""
+msgstr "Ачык ачкыч"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:167
 msgid "Secret key"
-msgstr ""
+msgstr "Жашыруун ачкыч"
 
 #: system/src/Captcha/Providers/HCaptchaProvider.php:35
 msgid "hCaptcha"
-msgstr ""
+msgstr "hCaptcha"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:56
 msgid "Picture with a code"
-msgstr ""
+msgstr "Код камтылган сүрөт"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:74
 msgid "Picture width"
-msgstr ""
+msgstr "Сүрөттүн туурасы"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:76
 msgid "A narrow picture crowds the characters together and makes them hard to read"
-msgstr ""
+msgstr "Сүрөт өтө кууш болсо, белгилер бири-бирине жакын жайгашып, окуу кыйындайт"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:81
 msgid "Picture height"
-msgstr ""
+msgstr "Сүрөттүн бийиктиги"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:87
 msgid "Picture format"
-msgstr ""
+msgstr "Сүрөттүн форматы"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:94
 msgid "Minimum code length"
-msgstr ""
+msgstr "Коддун эң аз узундугу"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:100
 msgid "Maximum code length"
-msgstr ""
+msgstr "Коддун эң көп узундугу"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:48
 msgid "Google reCAPTCHA v3"
-msgstr ""
+msgstr "Google reCAPTCHA v3"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:113
 msgid "Score threshold"
-msgstr ""
+msgstr "Баанын босогосу"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:115
 msgid "Between 0 and 1. Submissions scored below it are refused; raising it stops more bots and more people"
-msgstr ""
+msgstr "0 менен 1дин ортосундагы сан. Баасы босогодон төмөн болгон сурамдар кабыл алынбайт. Босого жогоруласа, көбүрөөк боттор жана адамдар өткөрүлбөй калат"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:38
 msgid "Yandex SmartCaptcha"
-msgstr ""
+msgstr "Yandex SmartCaptcha"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:48
 msgid "Client key"
-msgstr ""
+msgstr "Кардар ачкычы"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:53
 msgid "Server key"
-msgstr ""
+msgstr "Сервер ачкычы"
 
 #: system/src/Checker/Checks/CacheCheck.php:25
 msgid "Cache read and write"
-msgstr ""
+msgstr "Кэшти окуу жана жазуу"
 
 #: system/src/Checker/Checks/CacheCheck.php:25
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Cache and storage"
-msgstr ""
+msgstr "Кэш жана сактагыч"
 
 #: system/src/Checker/Checks/CacheCheck.php:37
 msgid "The application cache is disabled in configuration."
-msgstr ""
+msgstr "Колдонмонун кэши конфигурацияда өчүрүлгөн."
 
 #: system/src/Checker/Checks/CacheCheck.php:49
 msgid "The array cache lasts for this request only. Use a persistent cache driver on a production site."
-msgstr ""
+msgstr "Массивдеги кэш ушул сурам бүткөнгө чейин гана сакталат. Иштеп жаткан сайтта кэшти туруктуу сактаган драйверди колдонуңуз."
 
 #: system/src/Checker/Checks/CacheCheck.php:50
 msgid "A temporary cache entry was written, read back and removed. If the check fails, inspect the configured cache driver and its access permissions."
-msgstr ""
+msgstr "Кэшке убактылуу жазуу кошулуп, кайра окулуп, өчүрүлдү. Текшерүү ишке ашпаса, кэш драйверин жана анын уруксаттарын караңыз."
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:22
 msgid "mysqlnd test"
@@ -644,7 +644,7 @@ msgstr "Маалымат базасы"
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:34
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:35
 msgid "This check applies to MySQL and MariaDB connections."
-msgstr ""
+msgstr "Бул текшерүү MySQL жана MariaDB туташууларына тиешелүү."
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:42
 #: system/src/Checker/Checks/OpcacheCheck.php:46
@@ -666,7 +666,7 @@ msgstr "Жок"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:45
 msgid "Database integers must be returned as integers. Enable MySQL Native Driver (mysqlnd) and check the PDO connection settings."
-msgstr ""
+msgstr "Маалымат базасындагы бүтүн сандар бүтүн сан түрүндө кайтарылышы керек. MySQL Native Driver (mysqlnd) кеңейтүүсүн күйгүзүп, PDO туташуу орнотууларын текшериңиз."
 
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:23
 msgid "Version of the database server"
@@ -679,7 +679,7 @@ msgstr "Тутумга MySQL сервери %s же андан жогору же
 
 #: system/src/Checker/Checks/DebugModeCheck.php:21
 msgid "Debug mode"
-msgstr ""
+msgstr "Мүчүлүштүктөрдү оңдоо режими"
 
 #: system/src/Checker/Checks/DebugModeCheck.php:21
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:30
@@ -689,75 +689,75 @@ msgstr "Коопсуздук"
 
 #: system/src/Checker/Checks/DebugModeCheck.php:32
 msgid "Debug mode is useful during development. Disable DEBUG on a public production site; DEBUG_FOR_ALL exposes additional diagnostics to visitors."
-msgstr ""
+msgstr "Мүчүлүштүктөрдү оңдоо режими иштеп чыгууда керектүү. Жалпыга ачык иштеп жаткан сайтта DEBUG параметрин өчүрүңүз. DEBUG_FOR_ALL конокторго кошумча диагностикалык маалыматты көрсөтөт."
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:23
 msgid "Working directories"
-msgstr ""
+msgstr "Жумушчу каталогдор"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:23
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Filesystem"
-msgstr ""
+msgstr "Файл системасы"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:34
 msgid "Writable"
-msgstr ""
+msgstr "Жазууга болот"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:34
 msgid "Not writable"
-msgstr ""
+msgstr "Жазууга болбойт"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:37
 msgid "The PHP process must be able to write here or create this directory. Check its owner and permissions; granting access to everyone is not required."
-msgstr ""
+msgstr "PHP процесси бул жерге жаза же бул каталогду түзө алышы керек. Каталогдун ээсин жана уруксаттарын текшериңиз. Баарына уруксат берүүнүн кереги жок."
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:29
 msgid "Installer directory"
-msgstr ""
+msgstr "Орнотуу программасынын каталогу"
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:44
 msgid "Removed"
-msgstr ""
+msgstr "Алып салынды"
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:47
 msgid "The site is already installed, so the installer is not needed. Delete the public/install/ directory; it comes back with every update unpacked over the site."
-msgstr ""
+msgstr "Сайт орнотулуп бүткөндүктөн, орнотуу программасынын кереги жок. public/install/ каталогун өчүрүңүз. Жаңыртууну сайттын файлдарынын үстүнө ачкан сайын ал кайра пайда болот."
 
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:22
 msgid "Accounts with an outdated password hash"
-msgstr ""
+msgstr "Сырсөзүнүн хэши эскирген аккаунттар"
 
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:35
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr ""
+msgstr "Бул аккаунттар сырсөздөрдү хэштөөнүн учурдагы ыкмасына чейин түзүлгөн жана алардын ээлери ошондон бери кире элек.\nЭэси кийинки жолу киргенде сырсөздүн хэши автоматтык түрдө жаңыртылат. Эч нерсени баштапкы абалга келтирүүнүн кереги жок.\nЭски ыкма колдонулуп турганда аны колдоо алынып салынбашы үчүн аккаунттардын саны көрсөтүлөт."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
-msgstr ""
+msgstr "Почта кезеги"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 msgid "Background tasks"
-msgstr ""
+msgstr "Фондо аткарылуучу тапшырмалар"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:32
 msgid "Emails that could not be delivered"
-msgstr ""
+msgstr "Жеткирилбей калган каттар"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:36
 msgid "These messages exhausted their delivery attempts. Check mail transport settings and the application log."
-msgstr ""
+msgstr "Бул каттарды жеткирүүгө берилген аракеттердин баары колдонулду. Почта жөнөтүү орнотууларын жана колдонмонун журналын текшериңиз."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:40
 msgid "Emails waiting for delivery for over an hour"
-msgstr ""
+msgstr "Жеткирүүнү бир сааттан ашык күтүп жаткан каттар"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:44
 msgid "Check that cron runs and mail:send-pending completes successfully. Messages scheduled for a later attempt are excluded."
-msgstr ""
+msgstr "cron иштеп жатканын жана mail:send-pending буйругу ийгиликтүү аяктаганын текшериңиз. Кийинчерээк кайра жөнөтүүгө пландалган каттар эсептелбейт."
 
 #: system/src/Checker/Checks/OpcacheCheck.php:26
 msgid "Recommended parameters"
@@ -773,7 +773,7 @@ msgstr "Иштин натыйжалуулугун жогорулатуу үчү�
 
 #: system/src/Checker/Checks/OpcacheCheck.php:58
 msgid "This result describes PHP CLI. Open this page in a browser to check the web server OPcache settings."
-msgstr ""
+msgstr "Бул натыйжа PHP CLI үчүн. Веб-сервердин OPcache орнотууларын текшерүү үчүн бул баракты браузерден ачыңыз."
 
 #: system/src/Checker/Checks/OpcacheCheck.php:59
 msgid "It is recommended to enable the php opcache extension to improve performance."
@@ -781,15 +781,15 @@ msgstr "Иштин натыйжалуулугун жогорулатуу үчү�
 
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:22
 msgid "Pending database migrations"
-msgstr ""
+msgstr "Маалымат базасынын аткарыла элек миграциялары"
 
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:35
 msgid "Apply pending migrations after updating the site: php system/bin/console migrate. Back up the database before updating it."
-msgstr ""
+msgstr "Сайтты жаңырткандан кийин күтүп турган миграцияларды аткарыңыз: php system/bin/console migrate. Маалымат базасын жаңыртуудан мурда анын камдык көчүрмөсүн түзүңүз."
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:27
 msgid "PHP requirements"
-msgstr ""
+msgstr "PHP талаптары"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:28
 msgid "Required parameters"
@@ -802,86 +802,86 @@ msgstr "PHP нускасы"
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:44
 #, php-format
 msgid "PHP must satisfy the version requirement %s."
-msgstr ""
+msgstr "PHP версиясы %s талабына жооп бериши керек."
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:55
 #, php-format
 msgid "The PHP extension %s must be installed and enabled for the web server."
-msgstr ""
+msgstr "Веб-сервер үчүн PHP кеңейтүүсү %s орнотулуп, күйгүзүлүшү керек."
 
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Storage read and write"
-msgstr ""
+msgstr "Сактагычты окуу жана жазуу"
 
 #: system/src/Checker/Checks/StorageCheck.php:52
 #, php-format
 msgid "Storage: %s"
-msgstr ""
+msgstr "Сактагыч: %s"
 
 #: system/src/Checker/Checks/StorageCheck.php:56
 #: system/src/Checker/SystemChecker.php:67
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:35
 msgid "Could not check"
-msgstr ""
+msgstr "Текшерүү мүмкүн болгон жок"
 
 #: system/src/Checker/Checks/StorageCheck.php:61
 msgid "The storage test could not finish. Check its configuration and application log, including any failure to remove the temporary test file."
-msgstr ""
+msgstr "Сактагычты текшерүү аягына чыккан жок. Анын конфигурациясын жана колдонмонун журналын текшериңиз. Убактылуу текшерүү файлын өчүрүүдө ката чыккан-чыкпаганын да караңыз."
 
 #: system/src/Checker/Checks/StorageCheck.php:62
 msgid "A temporary file was written, read back and removed. The contents must match what was written."
-msgstr ""
+msgstr "Убактылуу файл жазылды, кайра окулду жана өчүрүлдү. Окулган мазмун жазылган мазмунга дал келиши керек."
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:24
 msgid "Upload limits"
-msgstr ""
+msgstr "Жүктөө чектөөлөрү"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:24
 msgid "Uploads"
-msgstr ""
+msgstr "Жүктөөлөр"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:43
 msgid "Enable file_uploads in PHP to accept uploaded files."
-msgstr ""
+msgstr "Жүктөлгөн файлдарды кабыл алуу үчүн PHP'де file_uploads параметрин күйгүзүңүз."
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:51
 msgid "post_max_size must allow the uploaded file and the rest of the form. Set it higher than upload_max_filesize, or use 0 for no POST size limit."
-msgstr ""
+msgstr "post_max_size жүктөлгөн файл менен форманын калган бөлүгүн батырышы керек. Аны upload_max_filesize маанисинен жогору коюңуз же POST сурамынын өлчөмүн чектебөө үчүн 0 коюңуз."
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:56
 msgid "Editor image upload limit"
-msgstr ""
+msgstr "Редакторго сүрөт жүктөө чеги"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:60
 msgid "The image size allowed in editor settings must fit within the PHP upload limit, with room for the form in post_max_size."
-msgstr ""
+msgstr "Редактордун орнотууларында уруксат берилген сүрөттүн өлчөмү PHP жүктөө чегинен ашпашы керек. post_max_size форманын калган бөлүгүнө да жетиши керек."
 
 #: system/src/Checker/SystemChecker.php:70
 msgid "The check could not be completed. See the application log for details and run the check again."
-msgstr ""
+msgstr "Текшерүүнү аяктоо мүмкүн болгон жок. Чоо-жайын колдонмонун журналынан карап, текшерүүнү кайра иштетиңиз."
 
 #: system/src/Comments/Application/CommentAccess.php:58
 msgid "Sign in to write a comment."
-msgstr ""
+msgstr "Пикир жазуу үчүн аккаунтуңузга кириңиз."
 
 #: system/src/Comments/Application/CommentAccess.php:61
 msgid "The comments are closed."
-msgstr ""
+msgstr "Пикир жазуу жабык."
 
 #: system/src/Comments/Application/CommentAccess.php:64
 msgid "You are banned and cannot write comments here."
-msgstr ""
+msgstr "Сизге тыюу салынгандыктан, бул жерге пикир жаза албайсыз."
 
 #: system/src/Comments/Application/CommentAccess.php:67
 msgid "The owner has added you to the ignore list."
-msgstr ""
+msgstr "Ээси сизди кара тизмесине кошкон."
 
 #: system/src/Comments/Application/CommentsService.php:286
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:138
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
-msgstr ""
+msgstr "Мынчалык тез-тез жаза албайсыз. %d секунд күтө туруңуз."
 
 #: system/src/Comments/Application/CommentsService.php:293
 msgid "Message already exists"
@@ -890,23 +890,23 @@ msgstr "Мындай билдирүү мурда болгон"
 #: system/src/Comments/Application/CommentsService.php:463
 #, php-format
 msgid "The comment is too long: at most %d characters."
-msgstr ""
+msgstr "Пикир өтө узун. Эң көп дегенде %d белги киргизүүгө болот."
 
 #: system/src/Comments/CommentWordingDTO.php:58
 #, php-format
 msgid "Comments: %s"
-msgstr ""
+msgstr "Пикирлер: %s"
 
 #: system/src/Comments/CommentWordingDTO.php:59
 #, php-format
 msgid "%d comment"
 msgid_plural "%d comments"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d пикир"
+msgstr[1] "%d пикир"
 
 #: system/src/Comments/CommentWordingDTO.php:60
 msgid "No comments yet. Be the first."
-msgstr ""
+msgstr "Азырынча пикирлер жок. Биринчи болуп пикир калтырыңыз."
 
 #: system/src/Comments/CommentWordingDTO.php:61
 msgid "Write a comment"
@@ -918,37 +918,37 @@ msgstr "Сиз тутумга кирген жоксуз. Пикир жазуу �
 
 #: system/src/Comments/CommentWordingDTO.php:63
 msgid "The comment was added"
-msgstr ""
+msgstr "Пикир кошулду"
 
 #: system/src/Comments/CommentWordingDTO.php:64
 msgid "The comment was saved"
-msgstr ""
+msgstr "Пикир сакталды"
 
 #: system/src/Comments/CommentWordingDTO.php:65
 msgid "The comment was deleted"
-msgstr ""
+msgstr "Пикир өчүрүлдү"
 
 #: system/src/Comments/CommentWordingDTO.php:66
 msgid "Delete this comment?"
-msgstr ""
+msgstr "Бул пикирди өчүрөсүзбү?"
 
 #: system/src/Comments/CommentWordingDTO.php:68
 #, php-format
 msgid "Delete %d comment of %s here?"
 msgid_plural "Delete all %d comments of %s here?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Бул жерден «%2$s» колдонуучусунун %1$d пикирин өчүрөсүзбү?"
+msgstr[1] "Бул жерден «%2$s» колдонуучусунун %1$d пикирин тең өчүрөсүзбү?"
 
 #: system/src/Comments/CommentWordingDTO.php:72
 #, php-format
 msgid "%d comment was deleted"
 msgid_plural "%d comments were deleted"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d пикир өчүрүлдү"
+msgstr[1] "%d пикир өчүрүлдү"
 
 #: system/src/Comments/CommentWordingDTO.php:73
 msgid "Edit comment"
-msgstr ""
+msgstr "Пикирди оңдоо"
 
 #: system/src/Comments/CommentWordingDTO.php:74
 msgid "Enter the comment text"
@@ -968,125 +968,125 @@ msgstr "Оңдоо"
 
 #: system/src/Console/Commands/CacheClearCommand.php:20
 msgid "Clear cache"
-msgstr ""
+msgstr "Кэшти тазалоо"
 
 #: system/src/Console/Commands/CacheClearCommand.php:20
 msgid "Remove all application cache files"
-msgstr ""
+msgstr "Колдонмонун бардык кэш файлдарын алып салуу"
 
 #: system/src/Console/Commands/CachePoolClearCommand.php:31
 msgid "Clear the application cache"
-msgstr ""
+msgstr "Колдонмонун кэшин тазалоо"
 
 #: system/src/Console/Commands/CachePoolClearCommand.php:31
 msgid "Removes what the modules cached. The compiled container, routes and templates are left alone."
-msgstr ""
+msgstr "Модулдар кэштеген маалыматтарды алып салат. Компиляцияланган контейнер, маршруттар жана калыптар сакталат."
 
 #: system/src/Console/Commands/CachePoolPruneCommand.php:34
 msgid "Prune the application cache"
-msgstr ""
+msgstr "Колдонмонун жараксыз кэшин тазалоо"
 
 #: system/src/Console/Commands/CachePoolPruneCommand.php:34
 msgid "Frees the space taken by cache entries that expired or were invalidated."
-msgstr ""
+msgstr "Мөөнөтү бүткөн же жараксыз деп белгиленген кэш жазуулары ээлеген орунду бошотот."
 
 #: system/src/Console/Commands/CronCleanupAuthDataCommand.php:26
 msgid "Clean up sign-in data"
-msgstr ""
+msgstr "Кирүү маалыматтарын тазалоо"
 
 #: system/src/Console/Commands/CronCleanupAuthDataCommand.php:26
 msgid "Removes long-dead sessions, expired password recovery links and old audit entries."
-msgstr ""
+msgstr "Мөөнөтү эбак бүткөн сеанстарды, сырсөздү калыбына келтирүүчү жараксыз шилтемелерди жана аудиттин эски жазууларын өчүрөт."
 
 #: system/src/Console/Commands/CronCleanupSentEmailsCommand.php:31
 msgid "Clean up the mail queue"
-msgstr ""
+msgstr "Почта кезегин тазалоо"
 
 #: system/src/Console/Commands/CronCleanupSentEmailsCommand.php:31
 msgid "Removes messages that were delivered long ago. Messages that could not be delivered are kept."
-msgstr ""
+msgstr "Мурда жеткирилген эски каттарды өчүрөт. Жеткирилбей калган каттар сакталат."
 
 #: system/src/Console/Commands/CronGenerateSitemapCommand.php:24
 msgid "Generate sitemap"
-msgstr ""
+msgstr "Сайт картасын түзүү"
 
 #: system/src/Console/Commands/CronGenerateSitemapCommand.php:24
 msgid "Generate sitemap and update robots.txt"
-msgstr ""
+msgstr "Сайт картасын түзүү жана robots.txt файлын жаңыртуу"
 
 #: system/src/Console/Commands/MigrateCommand.php:32
 msgid "Update the database"
-msgstr ""
+msgstr "Маалымат базасын жаңыртуу"
 
 #: system/src/Console/Commands/MigrateCommand.php:32
 msgid "Brings the database up to what the files of the site expect. Safe to run more than once: what has already been applied is skipped."
-msgstr ""
+msgstr "Маалымат базасын сайттын файлдарына шайкеш келтирет. Кайра иштетсе болот: мурда колдонулган өзгөртүүлөр өткөрүлүп жиберилет."
 
 #: system/src/Console/Commands/ModuleInstallCommand.php:33
 msgid "Install a module"
-msgstr ""
+msgstr "Модулду орнотуу"
 
 #: system/src/Console/Commands/ModuleInstallCommand.php:33
 msgid "Runs the migrations of a module and its installer."
-msgstr ""
+msgstr "Модулдун миграцияларын жана орнотуу программасын иштетет."
 
 #: system/src/Console/Commands/ModulePublishAssetsCommand.php:36
 msgid "Publish the assets of the modules"
-msgstr ""
+msgstr "Модулдардын ресурстарын жарыялоо"
 
 #: system/src/Console/Commands/ModulePublishAssetsCommand.php:36
 msgid "Copies the styles, scripts and images of the installed modules into the document root."
-msgstr ""
+msgstr "Орнотулган модулдардын стилдерин, скрипттерин жана сүрөттөрүн веб-сервердин башкы каталогуна көчүрөт."
 
 #: system/src/Console/Commands/ModuleSyncCommand.php:39
 msgid "Refresh the list of modules"
-msgstr ""
+msgstr "Модулдардын тизмесин жаңыртуу"
 
 #: system/src/Console/Commands/ModuleSyncCommand.php:39
 msgid "Writes down the modules of this release and forgets the ones whose files are gone. Installs nothing."
-msgstr ""
+msgstr "Ушул чыгарылыштагы модулдарды тизмеге кошуп, файлдары жок модулдарды тизмеден чыгарат. Эч нерсе орнотулбайт."
 
 #: system/src/Console/Commands/ModuleUninstallCommand.php:28
 msgid "Remove a module"
-msgstr ""
+msgstr "Модулду алып салуу"
 
 #: system/src/Console/Commands/ModuleUninstallCommand.php:28
 msgid "Takes a module off the site; its files stay where they are."
-msgstr ""
+msgstr "Модулду сайттан алып салат. Файлдары ордунда калат."
 
 #: system/src/Console/Commands/ModuleUpdateCommand.php:27
 msgid "Update a module"
-msgstr ""
+msgstr "Модулду жаңыртуу"
 
 #: system/src/Console/Commands/ModuleUpdateCommand.php:27
 msgid "Runs the migrations of a module and its update hook."
-msgstr ""
+msgstr "Модулдун миграцияларын жана жаңыртуу функциясын иштетет."
 
 #: system/src/Console/Commands/SystemUpdateCommand.php:20
 msgid "Update the system"
-msgstr ""
+msgstr "Системаны жаңыртуу"
 
 #: system/src/Console/Commands/SystemUpdateCommand.php:20
 msgid "Applies migrations, synchronizes declarations and completes module updates."
-msgstr ""
+msgstr "Миграцияларды аткарат, декларацияларды шайкеш келтирет жана модулдарды жаңыртууну аяктайт."
 
 #: system/src/EditorUploads/EditorUploads.php:71
 msgid "Too many uploaded pictures are waiting to be sent. Send the text you uploaded them for, or try again tomorrow."
-msgstr ""
+msgstr "Жөнөтүлө элек сүрөттөр өтө көп. Алар үчүн даярдаган текстиңизди жөнөтүңүз же эртең кайра аракет кылыңыз."
 
 #: system/src/EditorUploads/EditorUploads.php:130
 #, php-format
 msgid "A text can show at most %d uploaded pictures."
-msgstr ""
+msgstr "Бир текстте эң көп дегенде %d жүктөлгөн сүрөт көрсөтүлөт."
 
 #: system/src/EditorUploads/EditorUploads.php:137
 msgid "One of the pictures is no longer available. Upload it again."
-msgstr ""
+msgstr "Сүрөттөрдүн бири мындан ары жеткиликсиз. Аны кайра жүктөңүз."
 
 #: system/src/Http/Controller/ExternalAuthController.php:74
 #: system/src/Http/Controller/ExternalAuthController.php:94
 msgid "This sign-in service is not available"
-msgstr ""
+msgstr "Бул кирүү сервиси жеткиликсиз"
 
 #: system/src/Http/Controller/ExternalAuthController.php:185
 #: system/src/Http/Controller/ExternalAuthController.php:194
@@ -1097,20 +1097,19 @@ msgstr "Катталуу"
 
 #: system/src/Http/Controller/ExternalAuthController.php:186
 msgid "Your account has been created. Follow the link we sent to your e-mail to activate it."
-msgstr ""
+msgstr "Аккаунтуңуз түзүлдү. Аны иштетүү үчүн электрондук почтаңызга жөнөтүлгөн шилтеме аркылуу өтүңүз."
 
 #: system/src/Http/Controller/ExternalAuthController.php:194
 msgid "Your account is awaiting approval"
-msgstr ""
+msgstr "Аккаунтуңуз жактырууну күтүп жатат"
 
 #: system/src/Http/Controller/ExternalAuthController.php:212
 msgid "Registration is closed on this site"
-msgstr ""
+msgstr "Бул сайтта катталуу жабык"
 
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
-msgstr "Эми сиз электрондук почта дарегиңизди ырасташыңыз керек. Сураныч, электрондук почтаңызды текшерип, алынган каттагы көрсөтмөлөрдү аткарыңыз.\n"
-"Вы не подтвердили ваш адрес электронной почты."
+msgstr "Электрондук почта дарегиңизди ырастай элексиз. Почтаңызды текшерип, каттагы көрсөтмөлөрдү аткарыңыз."
 
 #: system/src/Http/Controller/ExternalAuthController.php:221
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
@@ -1118,18 +1117,18 @@ msgstr "Кечиресиз, сиздин каттоодон өткөнүңүз �
 
 #: system/src/Http/Controller/ExternalAuthController.php:302
 msgid "Finish signing up"
-msgstr ""
+msgstr "Катталууну аяктоо"
 
 #: system/src/Http/Controller/StyleGuideController.php:18
 #: themes/default/templates/components/site-topbar.twig:59
 #: themes/default/templates/pages/style-guide.twig:9
 msgid "Style guide"
-msgstr ""
+msgstr "Стиль колдонмосу"
 
 #: system/src/Http/EditorImageUploadResponder.php:73
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionUploadController.php:37
 msgid "The file is too large for the server to accept"
-msgstr ""
+msgstr "Файл өтө чоң болгондуктан, сервер аны кабыл албайт"
 
 #: system/src/Http/EditorImageUploadResponder.php:74
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:42
@@ -1153,11 +1152,11 @@ msgstr "Жүктөөдө катачылык"
 
 #: system/src/Http/ExceptionResponseFactory.php:48
 msgid "Method Not Allowed"
-msgstr ""
+msgstr "Сурам ыкмасына уруксат берилген эмес"
 
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
-msgstr ""
+msgstr "КАТА: 404 Табылган жок"
 
 #: system/src/Http/ExceptionResponseFactory.php:69
 msgid "You are looking for something that doesn't exist or may have moved"
@@ -1165,31 +1164,31 @@ msgstr "Сиз издеп жаткан баракча жок, которулду
 
 #: system/src/Http/ExceptionResponseFactory.php:97
 msgid "The session has expired"
-msgstr ""
+msgstr "Сеанстын мөөнөтү бүттү"
 
 #: system/src/Http/ExceptionResponseFactory.php:98
 msgid "Reload the page and submit the form again."
-msgstr ""
+msgstr "Баракты кайра жүктөп, форманы кайра жөнөтүңүз."
 
 #: system/src/Http/ExceptionResponseFactory.php:130
 msgid "You are not allowed to open this page."
-msgstr ""
+msgstr "Бул баракты ачууга уруксатыңыз жок."
 
 #: system/src/Http/ExceptionResponseFactory.php:156
 msgid "The action was not confirmed"
-msgstr ""
+msgstr "Аракет ырасталган жок"
 
 #: system/src/Http/ExceptionResponseFactory.php:157
 msgid "Nothing was changed. Reload the page and try again."
-msgstr ""
+msgstr "Эч нерсе өзгөргөн жок. Баракты кайра жүктөп, дагы бир жолу аракет кылыңыз."
 
 #: system/src/Http/ExceptionResponseFactory.php:197
 msgid "Bad Request"
-msgstr ""
+msgstr "Жараксыз сурам"
 
 #: system/src/Http/ExceptionResponseFactory.php:212
 msgid "The operation was committed, but follow-up actions failed. Check the logs and rebuild derived data; do not repeat the operation."
-msgstr ""
+msgstr "Операция сакталды, бирок андан кийинки аракеттер ишке ашкан жок. Журналдарды текшерип, туунду маалыматтарды кайра түзүңүз. Баштапкы операцияны кайталабаңыз."
 
 #: system/src/Http/PageMeta.php:26
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:103
@@ -1205,14 +1204,14 @@ msgstr "Сүрөттөргө гана уруксат берилет"
 #: system/src/Image/StoreEditorImageUseCase.php:210
 #, php-format
 msgid "The file is larger than %d KB"
-msgstr ""
+msgstr "Файл %d КБдан чоң"
 
 #: system/src/Mentions/MentionGuard.php:32
 #, php-format
 msgid "You can mention at most %d user in one message."
 msgid_plural "You can mention at most %d users in one message."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Бир билдирүүдө эң көп дегенде %d колдонуучуну эскере аласыз."
+msgstr[1] "Бир билдирүүдө эң көп дегенде %d колдонуучуну эскере аласыз."
 
 #: system/src/NavChain.php:76
 #: themes/default/templates/admin/pages/errors/403.twig:19
@@ -1224,28 +1223,28 @@ msgstr "Башкы бет"
 
 #: system/src/Reactions/Application/ReactionAccess.php:43
 msgid "Sign in to react."
-msgstr ""
+msgstr "Реакция калтыруу үчүн аккаунтуңузга кириңиз."
 
 #: system/src/Reactions/Application/ReactionAccess.php:46
 msgid "No reactions are taken here."
-msgstr ""
+msgstr "Бул жерге реакция калтырууга болбойт."
 
 #: system/src/Reactions/Application/ReactionAccess.php:49
 msgid "You are banned and cannot react here."
-msgstr ""
+msgstr "Сизге тыюу салынгандыктан, бул жерге реакция калтыра албайсыз."
 
 #: system/src/Reactions/Application/ReactionsService.php:106
 #: system/src/Reactions/Application/ReactionsService.php:148
 msgid "This reaction cannot be put."
-msgstr ""
+msgstr "Бул реакцияны калтырууга болбойт."
 
 #: system/src/Reactions/Application/ReactionsService.php:110
 msgid "Too many reactions in a short time. Try again in a minute."
-msgstr ""
+msgstr "Кыска убакытта өтө көп реакция калтырылды. Бир мүнөттөн кийин кайра аракет кылыңыз."
 
 #: system/src/Reactions/Application/ReactionsService.php:222
 msgid "There are too many different reactions here already: join one of them."
-msgstr ""
+msgstr "Бул жерде ар түрдүү реакциялар өтө көп. Учурдагы реакциялардын бирин тандаңыз."
 
 #: system/src/Smilies/SmileyCategories.php:16
 msgid "Animals"
@@ -1301,7 +1300,7 @@ msgstr "Менин смайлдарым"
 
 #: system/src/Smilies/SmileyPicker.php:55
 msgid "Simple"
-msgstr ""
+msgstr "Жөнөкөй"
 
 #: system/src/Smilies/SmileyPicker.php:72
 msgid "For administration"
@@ -1309,11 +1308,11 @@ msgstr "Администратор үчүн"
 
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
-msgstr ""
+msgstr "Жөнөкөйлөтүлгөн кытай тили"
 
 #: system/src/System/i18n/LanguageName.php:72
 msgid "Traditional Chinese"
-msgstr ""
+msgstr "Салттуу кытай тили"
 
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
@@ -1378,7 +1377,7 @@ msgstr "Аял"
 
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
-msgstr ""
+msgstr "Никте жок дегенде бир тамга же цифра болушу керек"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
@@ -1397,7 +1396,7 @@ msgstr "Талаа милдеттүү жана бош болбошу керек"
 
 #: system/src/Validator/RuleFactories/BetweenRuleFactory.php:29
 msgid "The input is not between '%min%' and '%max%', inclusively"
-msgstr ""
+msgstr "Маани '%min%' менен '%max%' аралыгында болушу керек. Чектик маанилер да жарактуу"
 
 #: system/src/Validator/RuleFactories/EmailAddressRuleFactory.php:32
 msgid "The input is not a valid email address. Use the basic format local-part@hostname"
@@ -1405,7 +1404,7 @@ msgstr "Сиз киргизген электрондук почтасынын д
 
 #: system/src/Validator/RuleFactories/IdenticalRuleFactory.php:28
 msgid "The two given tokens do not match"
-msgstr ""
+msgstr "Берилген эки токен дал келбейт"
 
 #: system/src/Validator/RuleFactories/PatternRuleFactory.php:31
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:33
@@ -1415,7 +1414,7 @@ msgstr "Жараксыз түр көрсөтүлгөн. Сап күтүлүүд�
 
 #: system/src/Validator/RuleFactories/PatternRuleFactory.php:32
 msgid "The input does not match the expected format"
-msgstr ""
+msgstr "Киргизилген маани талап кылынган форматка туура келбейт"
 
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:37
 #, php-format
@@ -1429,7 +1428,7 @@ msgstr "Киргизүү узундугу %max% белгилер киргизи�
 
 #: system/src/Validator/RuleFactories/WebAddressRuleFactory.php:33
 msgid "Enter a full address that starts with http:// or https://"
-msgstr ""
+msgstr "http:// же https:// менен башталган толук даректи киргизиңиз"
 
 #: system/src/Validator/Rules/Ban.php:31
 msgid "You have a ban"
@@ -1481,7 +1480,7 @@ msgstr "Тилди тандаңыз"
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:20
 #: themes/default/templates/components/toasts.twig:6
 msgid "Notifications"
-msgstr "Эскертме"
+msgstr "Эскертмелер"
 
 #: themes/default/templates/admin/components/topbar.twig:98
 #: themes/default/templates/components/site-topbar.twig:67
@@ -1496,22 +1495,22 @@ msgstr "Чыгуу"
 #: themes/default/templates/admin/components/ui/editor.twig:16
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:18
 msgid "Please wait..."
-msgstr ""
+msgstr "Күтө туруңуз..."
 
 #: themes/default/templates/admin/components/ui/editor.twig:17
 #: themes/default/templates/components/editor.twig:28
 msgid "Wait for the image upload to finish."
-msgstr ""
+msgstr "Сүрөт жүктөлүп бүткөнгө чейин күтө туруңуз."
 
 #: themes/default/templates/admin/components/ui/editor.twig:18
 #: themes/default/templates/components/editor.twig:29
 msgid "The uploaded image could not be attached. Remove it and upload it again."
-msgstr ""
+msgstr "Жүктөлгөн сүрөттү тиркөө мүмкүн болгон жок. Аны алып салып, кайра жүктөңүз."
 
 #: themes/default/templates/admin/components/ui/editor.twig:19
 #: themes/default/templates/components/editor.twig:30
 msgid "Could not load the editor. You can edit the HTML below."
-msgstr ""
+msgstr "Редакторду жүктөө мүмкүн болгон жок. Төмөндөгү HTML кодун оңдосоңуз болот."
 
 #: themes/default/templates/admin/components/ui/editor.twig:25
 #: themes/default/templates/components/editor.twig:36
@@ -1521,23 +1520,23 @@ msgstr "Текст"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:3
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
-msgstr ""
+msgstr "Код түзүлгөн жок. Кайра аракет кылыңыз же кодду кол менен киргизүү үчүн аталыш менен байланышын өчүрүңүз."
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:8
 msgid "Disconnect from name"
-msgstr ""
+msgstr "Аталыштан ажыратуу"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:8
 msgid "Link to name"
-msgstr ""
+msgstr "Аталышка байланыштыруу"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:15
 msgid "Generate code from name"
-msgstr ""
+msgstr "Аталыштан код түзүү"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:20
 msgid "Updating the code..."
-msgstr ""
+msgstr "Код жаңыртылып жатат..."
 
 #: themes/default/templates/admin/pages/result.twig:21
 #: themes/default/templates/pages/result.twig:19
@@ -1561,7 +1560,7 @@ msgstr "Эгер сиз код менен сүрөттү көрбөсөңүз, �
 #: themes/default/templates/components/comments/comment.twig:37
 #: themes/default/templates/components/comments/discussion.twig:49
 msgid "Unknown author"
-msgstr ""
+msgstr "Белгисиз автор"
 
 #: themes/default/templates/components/comments/comment.twig:15
 #: themes/default/templates/components/user-row.twig:16
@@ -1573,11 +1572,11 @@ msgstr "Онлайн"
 
 #: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited by %s, %s"
-msgstr ""
+msgstr "Оңдогон: %s, %s"
 
 #: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited"
-msgstr "Өзгөртүүлөр"
+msgstr "Оңдолгон"
 
 #: themes/default/templates/components/comments/comment.twig:36
 #: themes/default/templates/components/comments/discussion.twig:48
@@ -1588,7 +1587,7 @@ msgstr "Өзгөртүүлөр"
 #: modules/johncms/guestbook/templates/public/components/entry.twig:32
 #: modules/johncms/guestbook/templates/public/index.twig:37
 msgid "In answer to:"
-msgstr ""
+msgstr "Жооп берилген билдирүү:"
 
 #: themes/default/templates/components/comments/comment.twig:53
 #: themes/default/templates/components/style-guide/examples/button-states.twig:20
@@ -1614,11 +1613,11 @@ msgstr "Өчүрүү"
 
 #: themes/default/templates/components/comments/comment.twig:96
 msgid "All of the author"
-msgstr ""
+msgstr "Автордун бардык жазуулары"
 
 #: themes/default/templates/components/comments/discussion.twig:53
 msgid "Do not answer this comment"
-msgstr ""
+msgstr "Жооп берүүнү жокко чыгаруу"
 
 #: themes/default/templates/components/comments/discussion.twig:68
 msgid "Send"
@@ -1633,7 +1632,7 @@ msgstr "Ырастоо"
 #: themes/default/templates/components/confirm-dialog.twig:21
 #: themes/default/templates/pages/comment-edit.twig:41
 msgid "Cancel"
-msgstr "Токтотуу"
+msgstr "Жокко чыгаруу"
 
 #: themes/default/templates/components/debug.twig:18
 msgid "Sql query log"
@@ -1657,127 +1656,127 @@ msgstr "Смайлдар"
 
 #: themes/default/templates/components/editor.twig:25
 msgid "Loading the smilies…"
-msgstr ""
+msgstr "Смайлдар жүктөлүүдө…"
 
 #: themes/default/templates/components/editor.twig:26
 msgid "Could not load the smilies. Try again later."
-msgstr ""
+msgstr "Смайлдарды жүктөө мүмкүн болгон жок. Кийинчерээк кайра аракет кылыңыз."
 
 #: themes/default/templates/components/editor.twig:27
 msgid "No smilies yet."
-msgstr ""
+msgstr "Азырынча смайлдар жок."
 
 #: themes/default/templates/components/external-providers.twig:11
 msgid "Or sign in with"
-msgstr ""
+msgstr "Же бул аркылуу кириңиз"
 
 #: themes/default/templates/components/impersonation-banner.twig:11
 msgid "You are browsing the site as %s."
-msgstr ""
+msgstr "Сиз сайтты «%s» колдонуучусунун атынан карап жатасыз."
 
 #: themes/default/templates/components/impersonation-banner.twig:15
 msgid "Return to my account"
-msgstr ""
+msgstr "Өз аккаунтума кайтуу"
 
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
-msgstr ""
+msgstr "Шилтемени көчүрүү"
 
 #: themes/default/templates/components/message-link.twig:12
 #: themes/default/templates/components/share.twig:21
 msgid "Link copied"
-msgstr ""
+msgstr "Шилтеме көчүрүлдү"
 
 #: themes/default/templates/components/message-link.twig:12
 #: themes/default/templates/components/share.twig:22
 msgid "Could not copy the link."
-msgstr ""
+msgstr "Шилтемени көчүрүү мүмкүн болгон жок."
 
 #: themes/default/templates/components/moderator-meta-list.twig:19
 #: modules/johncms/profile/templates/public/view.twig:300
 msgid "Through a proxy"
-msgstr ""
+msgstr "Прокси аркылуу"
 
 #: themes/default/templates/components/moderator-meta-list.twig:23
 msgid "Browser"
-msgstr ""
+msgstr "Браузер"
 
 #: themes/default/templates/components/moderator-meta-list.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:20
 msgid "Search by IP"
-msgstr ""
+msgstr "IP дареги боюнча издөө"
 
 #: themes/default/templates/components/moderator-meta-list.twig:35
 #: modules/johncms/online/templates/public/components/ip-details.twig:31
 #: modules/johncms/profile/templates/public/view.twig:295
 #: modules/johncms/profile/templates/public/view.twig:303
 msgid "IP Whois"
-msgstr ""
+msgstr "IP дареги боюнча Whois"
 
 #: themes/default/templates/components/moderator-meta.twig:16
 #: modules/johncms/profile/templates/public/view.twig:283
 msgid "Technical data"
-msgstr ""
+msgstr "Техникалык маалыматтар"
 
 #: themes/default/templates/components/pagination.twig:13
 msgid "Showing %1$s–%2$s of %3$s"
-msgstr ""
+msgstr "%3$s ичинен %1$s–%2$s көрсөтүлүүдө"
 
 #: themes/default/templates/components/pagination.twig:23
 #: themes/default/templates/components/pagination.twig:26
 msgid "Previous page"
-msgstr ""
+msgstr "Мурунку барак"
 
 #: themes/default/templates/components/pagination.twig:33
 #: themes/default/templates/components/pagination.twig:36
 msgid "Next page"
-msgstr ""
+msgstr "Кийинки барак"
 
 #: themes/default/templates/components/post-menu.twig:17
 msgid "More actions"
-msgstr ""
+msgstr "Башка аракеттер"
 
 #: themes/default/templates/components/reactions/bar.twig:19
 msgid "The reaction was not saved. Try again."
-msgstr ""
+msgstr "Реакция сакталган жок. Кайра аракет кылыңыз."
 
 #: themes/default/templates/components/reactions/bar.twig:43
 msgid "Show one more reaction"
 msgid_plural "Show %d more reactions"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Дагы бир реакцияны көрсөтүү"
+msgstr[1] "Дагы %d реакцияны көрсөтүү"
 
 #: themes/default/templates/components/reactions/bar.twig:47
 msgid "Add a reaction"
-msgstr ""
+msgstr "Реакция кошуу"
 
 #: themes/default/templates/components/reactions/reactors.twig:19
 msgid "Deleted account"
-msgstr ""
+msgstr "Өчүрүлгөн аккаунт"
 
 #: themes/default/templates/components/reactions/reactors.twig:26
 msgid "Show more"
-msgstr ""
+msgstr "Дагы көрсөтүү"
 
 #: themes/default/templates/components/reactions/reactors.twig:30
 msgid "Nobody yet"
-msgstr ""
+msgstr "Азырынча эч ким жок"
 
 #: themes/default/templates/components/share.twig:16
 msgid "Odnoklassniki"
-msgstr ""
+msgstr "Одноклассники"
 
 #: themes/default/templates/components/share.twig:23
 #: themes/default/templates/components/share.twig:25
 msgid "Share"
-msgstr ""
+msgstr "Бөлүшүү"
 
 #: themes/default/templates/components/sidebar-main-menu.twig:10
 #: themes/default/templates/components/site-topbar.twig:4
 #: themes/default/templates/layouts/default.twig:19
 msgid "Menu"
-msgstr ""
+msgstr "Меню"
 
 #: themes/default/templates/components/sidebar-user-menu.twig:6
 #: themes/default/templates/components/site-topbar.twig:73
@@ -1819,58 +1818,58 @@ msgstr "Маалымат"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"
-msgstr ""
+msgstr "%s негизинде иштейт"
 
 #: themes/default/templates/components/site-preferences.twig:32
 msgid "Theme"
-msgstr ""
+msgstr "Жасалга"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "Light theme"
-msgstr ""
+msgstr "Жарык жасалга"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "Dark theme"
-msgstr ""
+msgstr "Караңгы жасалга"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "System theme"
-msgstr ""
+msgstr "Системалык жасалга"
 
 #: themes/default/templates/components/style-guide/example.twig:8
 msgid "Markup"
-msgstr ""
+msgstr "Белгилөө коду"
 
 #: themes/default/templates/components/style-guide/examples/album-tiles.twig:7
 msgid "Photo unavailable"
-msgstr ""
+msgstr "Сүрөт жеткиликсиз"
 
 #: themes/default/templates/components/style-guide/examples/album-tiles.twig:15
 msgid "Password protected album"
-msgstr ""
+msgstr "Сырсөз менен корголгон альбом"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:8
 #: themes/default/templates/components/style-guide/examples/forms.twig:15
 #: themes/default/templates/components/style-guide/examples/tables.twig:15
 msgid "Published"
-msgstr ""
+msgstr "Жарыяланган"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:9
 #: themes/default/templates/components/style-guide/examples/forms.twig:16
 #: themes/default/templates/components/style-guide/examples/tables.twig:20
 msgid "Draft"
-msgstr ""
+msgstr "Каралама"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
-msgstr ""
+msgstr "Эскертүү"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
 #: themes/default/templates/pages/style-guide.twig:17
 #: themes/default/templates/pages/style-guide.twig:55
 msgid "Cards"
-msgstr ""
+msgstr "Карточкалар"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:4
 #: themes/default/templates/components/style-guide/examples/tables.twig:7
@@ -1882,18 +1881,18 @@ msgstr "Аталышы"
 #: themes/default/templates/components/style-guide/examples/empty-state.twig:3
 #: themes/default/templates/components/style-guide/examples/typography.twig:7
 msgid "The text of a page: a description, a hint, a paragraph of help."
-msgstr ""
+msgstr "Барактын тексти: сүрөттөмө, кеңеш же жардам берүүчү абзац."
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:6
 #: themes/default/templates/components/style-guide/examples/tables.twig:14
 #: themes/default/templates/pages/style-guide.twig:11
 #: themes/default/templates/pages/style-guide.twig:27
 msgid "Typography"
-msgstr ""
+msgstr "Типография"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:8
 msgid "Additional information"
-msgstr ""
+msgstr "Кошумча маалымат"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:3
 msgid "Do you really want to delete?"
@@ -1901,7 +1900,7 @@ msgstr "Сиз чын эле өчүрүп таштайсызбы?"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:8
 msgid "Which messages to clear?"
-msgstr ""
+msgstr "Кайсы билдирүүлөрдү тазалайсыз?"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:8
 #: themes/default/templates/components/style-guide/examples/confirm.twig:9
@@ -1910,11 +1909,11 @@ msgstr "Тазалоо"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:14
 msgid "Older than a week"
-msgstr ""
+msgstr "Бир жумадан ашкандар"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:18
 msgid "All of them"
-msgstr ""
+msgstr "Баары"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:25
 #: themes/default/templates/pages/comment-edit.twig:42
@@ -1928,12 +1927,12 @@ msgstr "Аты"
 
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
 msgid "Content cards"
-msgstr ""
+msgstr "Мазмун карточкалары"
 
 #: themes/default/templates/components/style-guide/examples/content-card.twig:6
 #: themes/default/templates/components/style-guide/examples/empty-state.twig:2
 msgid "Nothing to display yet."
-msgstr ""
+msgstr "Азырынча көрсөтө турган эч нерсе жок."
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:4
 #: themes/default/templates/components/style-guide/examples/controls.twig:17
@@ -1963,15 +1962,15 @@ msgstr "Жогору"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:5
 msgid "A short name displayed on the site."
-msgstr ""
+msgstr "Сайтта көрсөтүлүүчү кыска ат."
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:8
 msgid "Email"
-msgstr ""
+msgstr "Электрондук почта"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:10
 msgid "Enter a valid email address."
-msgstr ""
+msgstr "Жарактуу электрондук почта дарегин киргизиңиз."
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:13
 #: themes/default/templates/components/style-guide/examples/tables.twig:8
@@ -1980,7 +1979,7 @@ msgstr "Статус"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:20
 msgid "Disabled field"
-msgstr ""
+msgstr "Өчүрүлгөн талаа"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:24
 msgid "Description"
@@ -1988,28 +1987,28 @@ msgstr "Сүрөттөмө"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:9
 msgid "Copy the include"
-msgstr ""
+msgstr "Кошуу кодун көчүрүү"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:10
 #: modules/johncms/online/templates/public/components/ip-details.twig:13
 msgid "Copied"
-msgstr ""
+msgstr "Көчүрүлдү"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:11
 msgid "Could not copy the icon markup."
-msgstr ""
+msgstr "Сөлөкөттүн кодун көчүрүү мүмкүн болгон жок."
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:12
 msgid "Could not load the icons."
-msgstr ""
+msgstr "Сөлөкөттөрдү жүктөө мүмкүн болгон жок."
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:14
 msgid "Search icons"
-msgstr ""
+msgstr "Сөлөкөттөрдү издөө"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:15
 msgid "Click an icon to copy its Twig markup."
-msgstr ""
+msgstr "Twig кодун көчүрүү үчүн сөлөкөттү басыңыз."
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:2
 #: themes/default/templates/components/style-guide/examples/toasts.twig:3
@@ -2019,28 +2018,28 @@ msgstr "Өзгөрүүлөр ийгиликтүү сакталды."
 #: themes/default/templates/components/style-guide/examples/messages.twig:5
 #: themes/default/templates/components/style-guide/examples/toasts.twig:4
 msgid "This is an informational message."
-msgstr ""
+msgstr "Бул маалыматтык билдирүү."
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:8
 #: themes/default/templates/components/style-guide/examples/toasts.twig:5
 msgid "Check the entered data before continuing."
-msgstr ""
+msgstr "Улантуудан мурун киргизилген маалыматтарды текшериңиз."
 
 #: themes/default/templates/components/style-guide/examples/tables.twig:3
 msgid "Example of a table with a highlighted row."
-msgstr ""
+msgstr "Бир сабы бөлүп көрсөтүлгөн жадыбалдын үлгүсү."
 
 #: themes/default/templates/components/style-guide/examples/tables.twig:19
 #: themes/default/templates/pages/style-guide.twig:12
 #: themes/default/templates/pages/style-guide.twig:31
 msgid "Buttons"
-msgstr ""
+msgstr "Баскычтар"
 
 #: themes/default/templates/components/toasts.twig:7
 #: modules/johncms/notifications/templates/public/panel.twig:17
 #: modules/johncms/online/templates/public/layout.twig:32
 msgid "Close"
-msgstr ""
+msgstr "Жабуу"
 
 #: themes/default/templates/emails/changed-email-notification.twig:9
 #: themes/default/templates/emails/changed-email-notification.txt.twig:9
@@ -2095,32 +2094,32 @@ msgstr "Эгерде сиз биздин сайтта каттала элек б
 #: themes/default/templates/emails/contact-message.twig:11
 #: themes/default/templates/emails/contact-message.txt.twig:11
 msgid "New message from the contact form"
-msgstr ""
+msgstr "Байланыш формасынан жаңы билдирүү"
 
 #: themes/default/templates/emails/contact-message.twig:15
 #: themes/default/templates/emails/contact-message.txt.twig:14
 msgid "A new message has been sent through the contact form on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "<a href=\"%s\">%s</a> сайтындагы байланыш формасы аркылуу жаңы билдирүү жөнөтүлдү"
 
 #: themes/default/templates/emails/contact-message.twig:18
 #: themes/default/templates/emails/contact-message.txt.twig:16
 msgid "Sender:"
-msgstr ""
+msgstr "Жөнөткөн:"
 
 #: themes/default/templates/emails/contact-message.twig:19
 #: themes/default/templates/emails/contact-message.txt.twig:17
 msgid "E-mail:"
-msgstr ""
+msgstr "Электрондук почта:"
 
 #: themes/default/templates/emails/contact-message.twig:31
 #: themes/default/templates/emails/contact-message.txt.twig:21
 msgid "Open in admin panel"
-msgstr ""
+msgstr "Админ панелинен ачуу"
 
 #: themes/default/templates/emails/layout.twig:122
 #: themes/default/templates/emails/layout.txt.twig:18
 msgid "The email is generated automatically. Please don't answer it. <br> To contact us, use the contact information on our website."
-msgstr "SQL сурамдар журналы"
+msgstr "Бул кат автоматтык түрдө жөнөтүлдү. Ага жооп бербеңиз. <br> Биз менен байланышуу үчүн сайттагы байланыш маалыматтарын колдонуңуз."
 
 #: themes/default/templates/emails/registration.twig:15
 #: themes/default/templates/emails/registration.txt.twig:15
@@ -2161,7 +2160,7 @@ msgstr "Эгерде сиз биздин сайтка каттала элек б
 #: themes/default/templates/emails/restore-password.twig:9
 #: themes/default/templates/emails/restore-password.txt.twig:9
 msgid "Password recovery"
-msgstr "Сыр сөздү калыбына келтирүү"
+msgstr "Сырсөздү калыбына келтирүү"
 
 #: themes/default/templates/emails/restore-password-complete.twig:15
 #: themes/default/templates/emails/restore-password-complete.txt.twig:15
@@ -2203,37 +2202,37 @@ msgstr "Жүктөө"
 
 #: themes/default/templates/layouts/base.twig:84
 msgid "Loading image…"
-msgstr ""
+msgstr "Сүрөт жүктөлүүдө…"
 
 #: themes/default/templates/layouts/base.twig:85
 msgid "The image could not be loaded."
-msgstr ""
+msgstr "Сүрөттү жүктөө мүмкүн болгон жок."
 
 #: themes/default/templates/layouts/default.twig:17
 msgid "Skip to content"
-msgstr ""
+msgstr "Мазмунга өтүү"
 
 #: themes/default/templates/layouts/default.twig:22
 #: themes/default/templates/layouts/default.twig:45
 msgid "Close menu"
-msgstr ""
+msgstr "Менюну жабуу"
 
 #: themes/default/templates/layouts/default.twig:80
 msgid "Scroll page"
-msgstr ""
+msgstr "Баракты жылдыруу"
 
 #: themes/default/templates/layouts/default.twig:98
 #: modules/johncms/online/templates/public/layout.twig:41
 msgid "Loading"
-msgstr ""
+msgstr "Жүктөлүүдө"
 
 #: themes/default/templates/pages/external-auth-profile.twig:18
 msgid "Almost done. Choose a username to finish creating your account."
-msgstr ""
+msgstr "Дээрлик бүттү. Аккаунт түзүүнү аяктоо үчүн колдонуучу атын тандаңыз."
 
 #: themes/default/templates/pages/external-auth-profile.twig:23
 msgid "Username"
-msgstr "Сиздин ысымыңыз"
+msgstr "Колдонуучу аты"
 
 #: themes/default/templates/pages/external-auth-profile.twig:31
 msgid "E-mail"
@@ -2245,22 +2244,22 @@ msgstr "Улантуу"
 
 #: themes/default/templates/pages/style-guide.twig:8
 msgid "Basic components of the public theme, rendered with the same styles as the site."
-msgstr ""
+msgstr "Сайттагы стилдер менен көрсөтүлгөн жалпыга ачык жасалганын негизги компоненттери."
 
 #: themes/default/templates/pages/style-guide.twig:10
 #: themes/default/templates/pages/style-guide.twig:23
 msgid "Colors"
-msgstr ""
+msgstr "Түстөр"
 
 #: themes/default/templates/pages/style-guide.twig:13
 #: themes/default/templates/pages/style-guide.twig:37
 msgid "Icons"
-msgstr ""
+msgstr "Сөлөкөттөр"
 
 #: themes/default/templates/pages/style-guide.twig:14
 #: themes/default/templates/pages/style-guide.twig:41
 msgid "Forms"
-msgstr ""
+msgstr "Формалар"
 
 #: themes/default/templates/pages/style-guide.twig:15
 #: themes/default/templates/pages/style-guide.twig:45
@@ -2270,20 +2269,20 @@ msgstr "Билдирүүлөр"
 #: themes/default/templates/pages/style-guide.twig:16
 #: themes/default/templates/pages/style-guide.twig:51
 msgid "Badges"
-msgstr ""
+msgstr "Белгилер"
 
 #: themes/default/templates/pages/style-guide.twig:18
 #: themes/default/templates/pages/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "Жадыбалдар"
 
 #: themes/default/templates/pages/style-guide.twig:19
 #: themes/default/templates/pages/style-guide.twig:67
 msgid "Pagination"
-msgstr ""
+msgstr "Барактарга бөлүү"
 
 #: themes/default/templates/pages/style-guide.twig:20
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
-msgstr ""
+msgstr "Ачылма менюлар"
 

@@ -15,11 +15,11 @@ msgstr ""
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
-msgstr "Бардык билдирүүлөр, 1 жумадан ашканы өчүрүлдү"
+msgstr "Бир жумадан ашкан билдирүүлөрдүн баары өчүрүлдү"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:31
 msgid "All messages older than 1 day were deleted"
-msgstr "Бардык билдирүүлөр, 1 күндөн ашканы өчүрүлдү"
+msgstr "Бир күндөн ашкан билдирүүлөрдүн баары өчүрүлдү"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
@@ -45,7 +45,7 @@ msgstr "Билдирүү өчүрүлдү"
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:96
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:97
 msgid "Edit message"
-msgstr "Билдирүү оңдоо"
+msgstr "Билдирүүнү оңдоо"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
@@ -75,15 +75,15 @@ msgstr "Билдирүү ийгиликтүү жөнөтүлдү"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "Долбоордун командасынын чаты. Жумушка байланыштуу маселелерди ушул жерде талкуулаңыз."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "Долбоордун жалпы чаты. Бири-бириңиздерге сылык мамиле кылып, ашыкча билдирүү жөнөтпөңүздөр."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "бүгүн конок китебине жазылган билдирүү"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
@@ -91,23 +91,23 @@ msgstr "Админ Чат"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "Конок китебин окуу"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "Конок китебине билдирүү жазуу"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "Башкалардын билдирүүлөрүн оңдоо жана өчүрүү"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "Конок китебин толугу менен тазалоо"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "Админ клубуна кирүү"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
@@ -149,11 +149,11 @@ msgstr "Конок"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
-msgstr "Өзгөртүлгөн"
+msgstr "Оңдолгон:"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
-msgstr "Өзгөртүүлөр"
+msgstr "Оңдолгон"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:52
 msgid "Reply"
@@ -165,7 +165,7 @@ msgstr "Оңдоо"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "Бул билдирүүнү өчүрөсүзбү?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
@@ -174,13 +174,13 @@ msgstr "Өчүрүү"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr "Конок китеби бош<br><strong>Биринчи болуп жазуу калтыр</strong>"
+msgstr "Конок китеби бош.<br><strong>Биринчи болуп билдирүү калтырыңыз! :)</strong>"
 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d билдирүү"
+msgstr[1] "%d билдирүү"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -200,7 +200,7 @@ msgstr "Сактоо"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "Жооп берүүнү жокко чыгаруу"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
@@ -226,11 +226,11 @@ msgstr "Тазалоо"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
-msgstr "1 жумадан жогору"
+msgstr "Бир жумадан ашкан"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 day"
-msgstr "1 күндөн жогору"
+msgstr "Бир күндөн ашкан"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
