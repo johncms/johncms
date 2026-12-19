@@ -50,7 +50,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:52
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:40
 msgid "Back"
-msgstr ""
+msgstr "ย้อนกลับ"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:53
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:54
@@ -60,7 +60,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/add-poll.twig:30
 #: modules/johncms/forum/templates/public/topic.twig:84
 msgid "Add Poll"
-msgstr ""
+msgstr "เพิ่มโพล"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:55
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:42
@@ -82,30 +82,30 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:52
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:53
 msgid "Wrong data"
-msgstr ""
+msgstr "ข้อมูลไม่ถูกต้อง"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:80
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:83
 msgid "Enter the question of the poll."
-msgstr ""
+msgstr "ระบุคำถามของโพล"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:83
 msgid "A poll needs two answers at least."
-msgstr ""
+msgstr "โพลต้องมีตัวเลือกคำตอบอย่างน้อยสองข้อ"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:88
 msgid "Poll added"
-msgstr ""
+msgstr "เพิ่มโพลแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:103
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:101
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:110
 msgid "Answer"
-msgstr ""
+msgstr "คำตอบ"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:70
 msgid "The section was deleted"
-msgstr ""
+msgstr "ลบหมวดแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:107
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumDashboardController.php:34
@@ -143,88 +143,88 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:63
 #: modules/johncms/forum/src/Application/Services/ForumTopicBreadcrumbs.php:23
 msgid "Forum"
-msgstr ""
+msgstr "เว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete category"
-msgstr ""
+msgstr "ลบหมวดหมู่"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete section"
-msgstr ""
+msgstr "ลบหมวด"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:51
 msgid "ERROR: Can not write file `forum.local.php`"
-msgstr ""
+msgstr "ข้อผิดพลาด: เขียนไฟล์ `forum.local.php` ไม่ได้"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:54
 msgid "Settings are saved successfully"
-msgstr ""
+msgstr "บันทึกการตั้งค่าแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:60
 msgid "Forum Settings"
-msgstr ""
+msgstr "การตั้งค่าเว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/HiddenListController.php:77
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:55
 msgid "Hidden"
-msgstr ""
+msgstr "ซ่อนอยู่"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden posts"
-msgstr ""
+msgstr "ลบโพสต์ที่ซ่อน"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden topics"
-msgstr ""
+msgstr "ลบกระทู้ที่ซ่อน"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden posts were deleted"
-msgstr ""
+msgstr "ลบโพสต์ที่ซ่อนแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden topics were deleted"
-msgstr ""
+msgstr "ลบกระทู้ที่ซ่อนแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:54
 msgid "The section was created"
-msgstr ""
+msgstr "สร้างหมวดแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:76
 msgid "The section was saved"
-msgstr ""
+msgstr "บันทึกหมวดแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 msgid "Add Section"
-msgstr ""
+msgstr "เพิ่มหมวด"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 #: modules/johncms/forum/templates/admin/index.twig:25
 msgid "Add Category"
-msgstr ""
+msgstr "เพิ่มหมวดหมู่"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:130
 msgid "Edit Section"
-msgstr ""
+msgstr "แก้ไขหมวด"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:44
 msgid "You did not choose something to delete"
-msgstr ""
+msgstr "คุณยังไม่ได้เลือกรายการที่จะลบ"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:49
 msgid "Every post of the topic was chosen, so the whole topic is deleted"
-msgstr ""
+msgstr "เลือกทุกโพสต์ในกระทู้ จึงลบทั้งกระทู้แล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:52
 msgid "Marked posts are deleted"
-msgstr ""
+msgstr "ลบโพสต์ที่เลือกแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:61
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:62
 msgid "Delete posts"
-msgstr ""
+msgstr "ลบโพสต์"
 
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:40
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:41
@@ -234,7 +234,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/topic.twig:56
 #: modules/johncms/forum/templates/public/topic.twig:227
 msgid "Change the topic"
-msgstr ""
+msgstr "แก้ไขกระทู้"
 
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:33
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:34
@@ -249,7 +249,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:48
 #: modules/johncms/forum/templates/public/topic.twig:183
 msgid "Filter by author"
-msgstr ""
+msgstr "กรองตามผู้เขียน"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:44
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:45
@@ -258,17 +258,17 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:94
 #: modules/johncms/forum/templates/public/topic.twig:169
 msgid "Curators"
-msgstr ""
+msgstr "ผู้ดูแลกระทู้"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:46
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:57
 #: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:88
 msgid "Topic has been deleted or does not exists"
-msgstr ""
+msgstr "กระทู้ถูกลบหรือไม่มีอยู่"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:84
 msgid "Curators saved"
-msgstr ""
+msgstr "บันทึกผู้ดูแลกระทู้แล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:42
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:52
@@ -279,94 +279,94 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:36
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:46
 msgid "Error"
-msgstr ""
+msgstr "ข้อผิดพลาด"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:43
 #: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:40
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:64
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:37
 msgid "Message does not exists or has been deleted"
-msgstr ""
+msgstr "โพสต์ไม่มีอยู่หรือถูกลบแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:65
 msgid "The post is hidden"
-msgstr ""
+msgstr "ซ่อนโพสต์แล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:66
 msgid "The post is deleted"
-msgstr ""
+msgstr "ลบโพสต์แล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:67
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:70
 msgid "The topic is hidden"
-msgstr ""
+msgstr "ซ่อนกระทู้แล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:68
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:67
 msgid "The topic is deleted"
-msgstr ""
+msgstr "ลบกระทู้แล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:58
 msgid "The file is deleted"
-msgstr ""
+msgstr "ลบไฟล์แล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:55
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:56
 #: modules/johncms/forum/templates/public/topic.twig:96
 msgid "Delete Topic"
-msgstr ""
+msgstr "ลบกระทู้"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:44
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:45
 #: modules/johncms/forum/templates/public/components/poll-form.twig:44
 msgid "Delete Answer"
-msgstr ""
+msgstr "ลบคำตอบ"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:44
 #: modules/johncms/forum/templates/public/topic.twig:80
 msgid "Delete Poll"
-msgstr ""
+msgstr "ลบโพล"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:53
 msgid "Poll deleted"
-msgstr ""
+msgstr "ลบโพลแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:42
 msgid "Download file"
-msgstr ""
+msgstr "ดาวน์โหลดไฟล์"
 
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:44
 msgid "File does not exist"
-msgstr ""
+msgstr "ไม่มีไฟล์นี้"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:88
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:43
 msgid "You have not entered the message"
-msgstr ""
+msgstr "ยังไม่ได้กรอกข้อความโพสต์"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:104
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:114
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:142
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:120
 msgid "The form was already sent or is out of date. Send it again if needed."
-msgstr ""
+msgstr "แบบฟอร์มถูกส่งแล้วหรือหมดอายุ หากจำเป็นให้ส่งอีกครั้ง"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:117
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:150
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:169
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:147
 msgid "The files could not be saved. Try again."
-msgstr ""
+msgstr "บันทึกไฟล์ไม่สำเร็จ โปรดลองอีกครั้ง"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:120
 msgid "Changes saved"
-msgstr ""
+msgstr "บันทึกการเปลี่ยนแปลงแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:138
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:144
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:145
 msgid "Edit Message"
-msgstr ""
+msgstr "แก้ไขโพสต์"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:52
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:53
@@ -375,15 +375,15 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:126
 #: modules/johncms/forum/templates/public/topic.twig:77
 msgid "Edit Poll"
-msgstr ""
+msgstr "แก้ไขโพล"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:86
 msgid "A saved answer cannot be left empty: delete it with its button."
-msgstr ""
+msgstr "เว้นคำตอบที่บันทึกแล้วให้ว่างไม่ได้ ให้ใช้ปุ่มลบคำตอบนั้น"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:91
 msgid "Poll changed"
-msgstr ""
+msgstr "แก้ไขโพลแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:50
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:51
@@ -391,7 +391,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/files-list.twig:33
 #: modules/johncms/forum/templates/public/files-sections.twig:34
 msgid "Forum Files"
-msgstr ""
+msgstr "ไฟล์ในเว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:37
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:52
@@ -399,20 +399,20 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:70
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:103
 msgid "Forum search"
-msgstr ""
+msgstr "ค้นหาในเว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:57
 msgid "The query takes from 4 to 64 characters."
-msgstr ""
+msgstr "คำค้นหาต้องมีความยาว 4 ถึง 64 อักขระ"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:69
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "ผลการค้นหาสำหรับ: %s"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:23
 msgid "Last 10"
-msgstr ""
+msgstr "10 รายการล่าสุด"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:33
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:69
@@ -423,18 +423,18 @@ msgstr ""
 #: modules/johncms/forum/templates/public/files-sections.twig:59
 #: modules/johncms/forum/templates/public/filter-by-author.twig:28
 msgid "The list is empty"
-msgstr ""
+msgstr "ไม่มีรายการ"
 
 #: modules/johncms/forum/src/Application/Controllers/MarkAllTopicsReadController.php:33
 msgid "All topics marked as read"
-msgstr ""
+msgstr "ทำเครื่องหมายว่าอ่านกระทู้ทั้งหมดแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:77
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:82
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:83
 #: modules/johncms/forum/templates/public/topic.twig:240
 msgid "Move topic"
-msgstr ""
+msgstr "ย้ายกระทู้"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:74
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:91
@@ -444,211 +444,211 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:72
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:98
 msgid "New message"
-msgstr ""
+msgstr "โพสต์ใหม่"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:75
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:73
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:37
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:51
 msgid "Access forbidden"
-msgstr ""
+msgstr "ไม่มีสิทธิ์เข้าถึง"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:93
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:90
 msgid "You cannot write in a closed topic"
-msgstr ""
+msgstr "เขียนโพสต์ในกระทู้ที่ปิดแล้วไม่ได้"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:155
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:152
 msgid "Your message is published"
-msgstr ""
+msgstr "เผยแพร่โพสต์ของคุณแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:77
 msgid "Go to Section"
-msgstr ""
+msgstr "ไปยังหมวด"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:164
 msgid "The topic is created"
-msgstr ""
+msgstr "สร้างกระทู้แล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:181
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:186
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:187
 #: modules/johncms/forum/templates/public/topics.twig:24
 msgid "New Topic"
-msgstr ""
+msgstr "กระทู้ใหม่"
 
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:59
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:67
 msgid "Who voted in the poll"
-msgstr ""
+msgstr "ผู้ที่โหวตในโพล"
 
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:85
 msgid "No one has voted in this poll yet"
-msgstr ""
+msgstr "ยังไม่มีใครโหวตในโพลนี้"
 
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:92
 msgid "You can not reply to your own message"
-msgstr ""
+msgstr "คุณตอบกลับโพสต์ของตัวเองไม่ได้"
 
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:178
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:186
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:187
 msgid "Reply to message"
-msgstr ""
+msgstr "ตอบกลับโพสต์"
 
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:55
 msgid "The post is restored"
-msgstr ""
+msgstr "กู้คืนโพสต์แล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:44
 msgid "The topic is restored"
-msgstr ""
+msgstr "กู้คืนกระทู้แล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:50
 msgid "You have not selected any author"
-msgstr ""
+msgstr "คุณยังไม่ได้เลือกผู้เขียน"
 
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:47
 msgid "Vote accepted"
-msgstr ""
+msgstr "บันทึกการโหวตแล้ว"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
-msgstr ""
+msgstr "กิจกรรมทั้งหมดในช่วง %d ชั่วโมง"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"
-msgstr ""
+msgstr "ไม่มีกิจกรรมใหม่ในเว็บบอร์ดช่วงเวลาที่เลือก"
 
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:53
 #: modules/johncms/forum/templates/homepage/latest.twig:10
 #: modules/johncms/forum/templates/public/components/header.twig:19
 msgid "Unread"
-msgstr ""
+msgstr "ยังไม่ได้อ่าน"
 
 #: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:50
 #: modules/johncms/forum/templates/public/index.twig:47
 #: modules/johncms/forum/templates/public/section.twig:46
 #: modules/johncms/forum/templates/public/topics.twig:64
 msgid "Who in Forum"
-msgstr ""
+msgstr "ใครอยู่ในเว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:45
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:70
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:80
 msgid "Who in Topic"
-msgstr ""
+msgstr "ใครอยู่ในกระทู้"
 
 #: modules/johncms/forum/src/Application/Dashboard/ForumMetricsProvider.php:25
 msgid "posts on the forum today"
-msgstr ""
+msgstr "โพสต์ในเว็บบอร์ดวันนี้"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:49
 msgid "For registered users only"
-msgstr ""
+msgstr "สำหรับผู้ใช้ที่ลงทะเบียนแล้วเท่านั้น"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:50
 msgid "Forum is closed"
-msgstr ""
+msgstr "เว็บบอร์ดปิดอยู่"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:54
 msgid "Search query must be between 2 and 64 characters"
-msgstr ""
+msgstr "คำค้นหาต้องมีความยาว 2 ถึง 64 อักขระ"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:55
 msgid "Error uploading file"
-msgstr ""
+msgstr "อัปโหลดไฟล์ไม่สำเร็จ"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:56
 msgid "The time allotted for the file upload has expired"
-msgstr ""
+msgstr "หมดเวลาสำหรับการอัปโหลดไฟล์แล้ว"
 
 #: modules/johncms/forum/src/Application/Homepage/LatestTopicsBlockProvider.php:66
 #: modules/johncms/forum/src/Application/Services/ForumVisitorRowMapper.php:51
 #: modules/johncms/forum/src/Application/Services/ForumVisitorRowMapper.php:76
 msgid "Guest"
-msgstr ""
+msgstr "ผู้เยี่ยมชม"
 
 #: modules/johncms/forum/src/Application/Notifications/UnreadTopicsNotificationProvider.php:35
 msgid "New forum posts"
-msgstr ""
+msgstr "โพสต์ใหม่ในเว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:79
 msgid "Read the forum"
-msgstr ""
+msgstr "อ่านเว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:88
 msgid "Write in the forum"
-msgstr ""
+msgstr "เขียนในเว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:95
 msgid "Moderate topics: close, pin, move, edit, restore"
-msgstr ""
+msgstr "ดูแลกระทู้: ปิด ปักหมุด ย้าย แก้ไข และกู้คืน"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:102
 msgid "Manage the poll of a topic"
-msgstr ""
+msgstr "จัดการโพลของกระทู้"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:109
 msgid "See deleted topics and posts"
-msgstr ""
+msgstr "ดูกระทู้และโพสต์ที่ลบแล้ว"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:116
 msgid "Appoint the curators of a topic"
-msgstr ""
+msgstr "แต่งตั้งผู้ดูแลกระทู้"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:123
 msgid "See who voted in a poll"
-msgstr ""
+msgstr "ดูว่าใครโหวตในโพล"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:130
 msgid "Delete a topic for good"
-msgstr ""
+msgstr "ลบกระทู้อย่างถาวร"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:136
 msgid "Delete a post for good"
-msgstr ""
+msgstr "ลบโพสต์อย่างถาวร"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:142
 msgid "Fill in the keywords and the description of a topic"
-msgstr ""
+msgstr "กรอกคำสำคัญและคำอธิบายของกระทู้"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:149
 msgid "Manage the sections of the forum in the panel"
-msgstr ""
+msgstr "จัดการหมวดเว็บบอร์ดในแผงผู้ดูแลระบบ"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:156
 msgid "Delete a forum section with everything in it"
-msgstr ""
+msgstr "ลบหมวดเว็บบอร์ดพร้อมเนื้อหาทั้งหมด"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:162
 msgid "Empty the lists of hidden topics and posts"
-msgstr ""
+msgstr "ล้างรายการกระทู้และโพสต์ที่ซ่อนไว้"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:47
 msgid "Text is too short"
-msgstr ""
+msgstr "ข้อความสั้นเกินไป"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:52
 msgid "Message already exists"
-msgstr ""
+msgstr "มีโพสต์นี้อยู่แล้ว"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"
-msgstr ""
+msgstr "แก้ไข"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:58
 msgid "Add subsection"
-msgstr ""
+msgstr "เพิ่มหมวดย่อย"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:60
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:88
 #: modules/johncms/forum/templates/admin/section-form.twig:39
 msgid "Open on the site"
-msgstr ""
+msgstr "เปิดบนเว็บไซต์"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:61
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:86
@@ -662,26 +662,26 @@ msgstr ""
 #: modules/johncms/forum/templates/public/topic.twig:252
 #: modules/johncms/forum/templates/public/topic.twig:274
 msgid "Delete"
-msgstr ""
+msgstr "ลบ"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:72
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "Authors are curators"
-msgstr ""
+msgstr "ผู้เขียนเป็นผู้ดูแลกระทู้"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:73
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "Authors edit the first post"
-msgstr ""
+msgstr "ผู้เขียนแก้ไขโพสต์แรกได้"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:74
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Only for reading"
-msgstr ""
+msgstr "อ่านได้อย่างเดียว"
 
 #: modules/johncms/forum/src/Application/Services/ForumTreeOptions.php:29
 msgid "The root: a category"
-msgstr ""
+msgstr "ระดับบนสุด: หมวดหมู่"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:99
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:108
@@ -690,74 +690,74 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:148
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:168
 msgid "In the forum Main"
-msgstr ""
+msgstr "อยู่ที่หน้าหลักของเว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:100
 msgid "Here, in the List"
-msgstr ""
+msgstr "อยู่ในรายการนี้"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:101
 msgid "Looking forum files"
-msgstr ""
+msgstr "กำลังดูไฟล์ในเว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:102
 msgid "In the unreads"
-msgstr ""
+msgstr "อยู่ในรายการที่ยังไม่ได้อ่าน"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:119
 msgid "In the Category"
-msgstr ""
+msgstr "อยู่ในหมวดหมู่"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:129
 msgid "In the Section"
-msgstr ""
+msgstr "อยู่ในหมวด"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:154
 msgid "Answers in the Topic"
-msgstr ""
+msgstr "กำลังตอบในกระทู้"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:158
 msgid "Writes in the Topic"
-msgstr ""
+msgstr "กำลังเขียนในกระทู้"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:161
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:171
 msgid "In the Topic"
-msgstr ""
+msgstr "อยู่ในกระทู้"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:59
 #: modules/johncms/forum/templates/public/components/header.twig:37
 #: modules/johncms/forum/templates/public/search.twig:43
 msgid "Search"
-msgstr ""
+msgstr "ค้นหา"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:62
 #: modules/johncms/forum/templates/admin/hidden-results.twig:69
 msgid "Author"
-msgstr ""
+msgstr "ผู้เขียน"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:65
 #: modules/johncms/forum/templates/admin/hidden-results.twig:68
 #: modules/johncms/forum/templates/public/new-topic.twig:46
 msgid "Topic"
-msgstr ""
+msgstr "กระทู้"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:68
 #: modules/johncms/forum/templates/admin/index.twig:54
 msgid "Section"
-msgstr ""
+msgstr "หมวด"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:71
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:120
 #: modules/johncms/forum/templates/admin/hidden-results.twig:72
 msgid "Hidden by"
-msgstr ""
+msgstr "ซ่อนโดย"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:84
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:21
 #: modules/johncms/forum/templates/public/filter-by-author.twig:44
 msgid "Posts"
-msgstr ""
+msgstr "โพสต์"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:85
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
@@ -767,277 +767,277 @@ msgstr ""
 #: modules/johncms/forum/templates/public/components/section-row.twig:17
 #: modules/johncms/forum/templates/public/components/section-row.twig:49
 msgid "Topics"
-msgstr ""
+msgstr "กระทู้"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:115
 msgid "Anybody"
-msgstr ""
+msgstr "ทุกคน"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:57
 msgid "Open in the topic"
-msgstr ""
+msgstr "เปิดในกระทู้"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:58
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:89
 msgid "Only this author"
-msgstr ""
+msgstr "เฉพาะผู้เขียนรายนี้"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:59
 msgid "Only this topic"
-msgstr ""
+msgstr "เฉพาะกระทู้นี้"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:90
 msgid "Only this section"
-msgstr ""
+msgstr "เฉพาะหมวดนี้"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 #: modules/johncms/forum/templates/admin/section-form.twig:149
 msgid "Sections"
-msgstr ""
+msgstr "หมวด"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 msgid "A folder for other sections; no topics are started in it."
-msgstr ""
+msgstr "ใช้เก็บหมวดอื่น ไม่สามารถสร้างกระทู้ในนี้ได้"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
 msgid "Members start topics in it."
-msgstr ""
+msgstr "สมาชิกตั้งกระทู้ในหมวดนี้ได้"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Common access"
-msgstr ""
+msgstr "สิทธิ์ทั่วไป"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Members write as everywhere on the forum."
-msgstr ""
+msgstr "สมาชิกเขียนได้เช่นเดียวกับหมวดอื่นในเว็บบอร์ด"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "The author of a new topic becomes its curator."
-msgstr ""
+msgstr "ผู้ตั้งกระทู้ใหม่จะเป็นผู้ดูแลกระทู้นั้น"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "The author of a topic can edit its first post at any time, not only while it is the last."
-msgstr ""
+msgstr "ผู้ตั้งกระทู้แก้ไขโพสต์แรกได้ทุกเมื่อ แม้จะไม่ได้เป็นโพสต์ล่าสุด"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Nobody but the moderators writes in it."
-msgstr ""
+msgstr "เฉพาะผู้ดูแลเนื้อหาเท่านั้นที่เขียนในหมวดนี้ได้"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:92
 #, php-format
 msgid "A post may hold %d files at most, and this one holds %d already."
-msgstr ""
+msgstr "โพสต์หนึ่งแนบได้ไม่เกิน %d ไฟล์ และโพสต์นี้มีอยู่แล้ว %d ไฟล์"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:93
 #, php-format
 msgid "A post may hold %d files at most."
-msgstr ""
+msgstr "โพสต์หนึ่งแนบได้ไม่เกิน %d ไฟล์"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:158
 #, php-format
 msgid "The file %s is larger than %d KB."
-msgstr ""
+msgstr "ไฟล์ %s มีขนาดใหญ่กว่า %d KB"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:162
 #, php-format
 msgid "The file %s was not uploaded completely. Choose it again."
-msgstr ""
+msgstr "อัปโหลดไฟล์ %s ไม่ครบ โปรดเลือกไฟล์อีกครั้ง"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:166
 #, php-format
 msgid "The file %s could not be uploaded. Choose it again."
-msgstr ""
+msgstr "อัปโหลดไฟล์ %s ไม่สำเร็จ โปรดเลือกไฟล์อีกครั้ง"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:171
 #, php-format
 msgid "Files of this type cannot be attached: %s."
-msgstr ""
+msgstr "แนบไฟล์ประเภทต่อไปนี้ไม่ได้: %s"
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:72
 msgid "Only the owner of the structure deletes topics with their section"
-msgstr ""
+msgstr "เฉพาะเจ้าของโครงสร้างเท่านั้นที่ลบกระทู้พร้อมหมวดได้"
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:86
 msgid "Choose where what the section holds goes"
-msgstr ""
+msgstr "เลือกตำแหน่งปลายทางสำหรับเนื้อหาของหมวด"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:35
 msgid "You cannot edit posts of higher administration"
-msgstr ""
+msgstr "แก้ไขโพสต์ของผู้ดูแลระบบที่มีลำดับสูงกว่าไม่ได้"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:43
 msgid "You are trying to change another's post"
-msgstr ""
+msgstr "คุณกำลังพยายามแก้ไขโพสต์ของผู้อื่น"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:60
 msgid "Your message not already latest, you cannot change it"
-msgstr ""
+msgstr "โพสต์ของคุณไม่ใช่โพสต์ล่าสุดแล้ว จึงแก้ไขไม่ได้"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:64
 msgid "You cannot edit your posts after 5 minutes"
-msgstr ""
+msgstr "แก้ไขโพสต์ของคุณไม่ได้เมื่อผ่านไป 5 นาที"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:90
 msgid "Choose what the section holds"
-msgstr ""
+msgstr "เลือกประเภทเนื้อหาในหมวด"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:94
 msgid "Choose who writes in the section"
-msgstr ""
+msgstr "เลือกว่าใครเขียนในหมวดได้"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:118
 msgid "Choose a section that holds sections, not this one or a section under it"
-msgstr ""
+msgstr "เลือกหมวดสำหรับเก็บหมวดย่อย โดยต้องไม่ใช่หมวดนี้หรือหมวดที่อยู่ข้างใต้"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:131
 msgid "The section holds sections: move them out before it can hold topics"
-msgstr ""
+msgstr "หมวดนี้มีหมวดย่อยอยู่ ต้องย้ายออกก่อนจึงจะใช้เก็บกระทู้ได้"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:135
 msgid "The section holds topics: move them out before it can hold sections"
-msgstr ""
+msgstr "หมวดนี้มีกระทู้อยู่ ต้องย้ายออกก่อนจึงจะใช้เก็บหมวดย่อยได้"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:79
 #: modules/johncms/forum/templates/public/topics.twig:39
 msgid "Category Files"
-msgstr ""
+msgstr "ไฟล์ในหมวดหมู่"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:97
 msgid "Section files"
-msgstr ""
+msgstr "ไฟล์ในหมวด"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:115
 #: modules/johncms/forum/templates/public/topic.twig:124
 msgid "Topic Files"
-msgstr ""
+msgstr "ไฟล์ในกระทู้"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:160
 #: modules/johncms/forum/templates/public/files-list.twig:41
 #: modules/johncms/forum/templates/public/files-sections.twig:36
 msgid "New Files"
-msgstr ""
+msgstr "ไฟล์ใหม่"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:186
 msgid "List of sections"
-msgstr ""
+msgstr "รายการหมวด"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:295
 msgid "Windows applications"
-msgstr ""
+msgstr "แอปพลิเคชัน Windows"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:296
 msgid "Java applications"
-msgstr ""
+msgstr "แอปพลิเคชัน Java"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:297
 msgid "SIS"
-msgstr ""
+msgstr "SIS"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
 msgid "txt"
-msgstr ""
+msgstr "txt"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
 msgid "Pictures"
-msgstr ""
+msgstr "รูปภาพ"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:300
 msgid "Archive"
-msgstr ""
+msgstr "ไฟล์บีบอัด"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:301
 msgid "Videos"
-msgstr ""
+msgstr "วิดีโอ"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:302
 msgid "MP3"
-msgstr ""
+msgstr "MP3"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:303
 msgid "Other"
-msgstr ""
+msgstr "อื่น ๆ"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Communication"
-msgstr ""
+msgstr "พูดคุย"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Free discussion on any topic"
-msgstr ""
+msgstr "พูดคุยได้ทุกเรื่อง"
 
 #: modules/johncms/forum/src/Install/Installer.php:38
 msgid "Off-topic"
-msgstr ""
+msgstr "นอกเรื่อง"
 
 #: modules/johncms/forum/src/Install/Installer.php:39
 msgid "Dating"
-msgstr ""
+msgstr "หาคู่"
 
 #: modules/johncms/forum/src/Install/Installer.php:40
 msgid "Site life"
-msgstr ""
+msgstr "กิจกรรมของเว็บไซต์"
 
 #: modules/johncms/forum/src/Install/Installer.php:41
 msgid "News"
-msgstr ""
+msgstr "ข่าว"
 
 #: modules/johncms/forum/src/Install/Installer.php:42
 msgid "Suggestions and wishes"
-msgstr ""
+msgstr "ข้อเสนอแนะและคำขอ"
 
 #: modules/johncms/forum/src/Install/Installer.php:43
 msgid "Miscellaneous"
-msgstr ""
+msgstr "เบ็ดเตล็ด"
 
 #: modules/johncms/forum/src/Install/Installer.php:64
 msgid "Hello everyone!"
-msgstr ""
+msgstr "สวัสดีทุกคน!"
 
 #: modules/johncms/forum/src/Install/Installer.php:100
 msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
-msgstr ""
+msgstr "<p>เรายินดีต้อนรับคุณสู่เว็บไซต์ของเรา :)</p><p>มาทำความรู้จักกันเถอะ!</p>"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:39
 msgid "The section is empty and is deleted for good."
-msgstr ""
+msgstr "หมวดนี้ว่างอยู่และจะถูกลบอย่างถาวร"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:43
 msgid "It holds %d topic."
 msgid_plural "It holds %d topics."
-msgstr[0] ""
+msgstr[0] "มี %d กระทู้"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:45
 msgid "It holds %d section."
 msgid_plural "It holds %d sections."
-msgstr[0] ""
+msgstr[0] "มี %d หมวด"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the topics to"
-msgstr ""
+msgstr "ย้ายกระทู้ไปยัง"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the sections to"
-msgstr ""
+msgstr "ย้ายหมวดไปยัง"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "The topics keep their posts and files."
-msgstr ""
+msgstr "โพสต์และไฟล์จะย้ายไปพร้อมกระทู้"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "They go to the end of the chosen section, with everything in them."
-msgstr ""
+msgstr "ระบบจะนำรายการไปต่อท้ายหมวดที่เลือกพร้อมเนื้อหาทั้งหมด"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:68
 msgid "There is no other section of topics to move them to: add one first."
-msgstr ""
+msgstr "ไม่มีหมวดกระทู้อื่นให้ย้ายไป โปรดเพิ่มหมวดก่อน"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:75
 msgid "Delete the topics with the section"
-msgstr ""
+msgstr "ลบกระทู้พร้อมหมวด"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:76
 msgid "Their posts, polls and files go too. This cannot be undone."
-msgstr ""
+msgstr "โพสต์ โพล และไฟล์จะถูกลบไปด้วย การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:83
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:41
@@ -1050,19 +1050,19 @@ msgstr ""
 #: modules/johncms/forum/templates/public/new-topic.twig:92
 #: modules/johncms/forum/templates/public/reply-message.twig:65
 msgid "Cancel"
-msgstr ""
+msgstr "ยกเลิก"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden posts"
-msgstr ""
+msgstr "ไม่มีโพสต์ที่ซ่อน"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden topics"
-msgstr ""
+msgstr "ไม่มีกระทู้ที่ซ่อน"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:23
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "เปลี่ยนคำค้นหาหรือรีเซ็ตตัวกรอง"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:37
 #: modules/johncms/forum/templates/admin/hidden-results.twig:73
@@ -1070,298 +1070,298 @@ msgstr ""
 #: modules/johncms/forum/templates/admin/index.twig:58
 #: modules/johncms/forum/templates/admin/index.twig:94
 msgid "Actions"
-msgstr ""
+msgstr "การดำเนินการ"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:48
 msgid "Hidden by %s"
-msgstr ""
+msgstr "ซ่อนโดย %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:70
 #: modules/johncms/forum/templates/admin/index.twig:34
 msgid "Messages"
-msgstr ""
+msgstr "โพสต์"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:71
 msgid "Last post"
-msgstr ""
+msgstr "โพสต์ล่าสุด"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:109
 msgid "Found: %s"
-msgstr ""
+msgstr "พบ: %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:114
 msgid "Delete what is found"
-msgstr ""
+msgstr "ลบรายการที่พบ"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:30
 msgid "Search the hidden"
-msgstr ""
+msgstr "ค้นหาในรายการที่ซ่อน"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:31
 msgid "Author or topic"
-msgstr ""
+msgstr "ผู้เขียนหรือกระทู้"
 
 #: modules/johncms/forum/templates/admin/index.twig:20
 msgid "Settings"
-msgstr ""
+msgstr "การตั้งค่า"
 
 #: modules/johncms/forum/templates/admin/index.twig:35
 #: modules/johncms/forum/templates/public/index.twig:27
 msgid "Files"
-msgstr ""
+msgstr "ไฟล์"
 
 #: modules/johncms/forum/templates/admin/index.twig:37
 msgid "Hidden posts"
-msgstr ""
+msgstr "โพสต์ที่ซ่อน"
 
 #: modules/johncms/forum/templates/admin/index.twig:38
 msgid "Hidden topics"
-msgstr ""
+msgstr "กระทู้ที่ซ่อน"
 
 #: modules/johncms/forum/templates/admin/index.twig:46
 #: modules/johncms/forum/templates/public/index.twig:39
 msgid "The forum has no sections yet"
-msgstr ""
+msgstr "เว็บบอร์ดยังไม่มีหมวด"
 
 #: modules/johncms/forum/templates/admin/index.twig:47
 msgid "Start with a category: the sections of the forum go into it."
-msgstr ""
+msgstr "เริ่มจากสร้างหมวดหมู่เพื่อใช้จัดเก็บหมวดต่าง ๆ ของเว็บบอร์ด"
 
 #: modules/johncms/forum/templates/admin/index.twig:55
 msgid "Contents"
-msgstr ""
+msgstr "เนื้อหา"
 
 #: modules/johncms/forum/templates/admin/index.twig:56
 msgid "Access"
-msgstr ""
+msgstr "สิทธิ์เข้าถึง"
 
 #: modules/johncms/forum/templates/admin/index.twig:57
 #: modules/johncms/forum/templates/admin/section-form.twig:112
 msgid "Order"
-msgstr ""
+msgstr "ลำดับ"
 
 #: modules/johncms/forum/templates/admin/index.twig:81
 msgid "%d topic"
 msgid_plural "%d topics"
-msgstr[0] ""
+msgstr[0] "%d กระทู้"
 
 #: modules/johncms/forum/templates/admin/index.twig:83
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
+msgstr[0] "%d หมวด"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:22
 msgid "%d hidden post"
 msgid_plural "%d hidden posts"
-msgstr[0] ""
+msgstr[0] "โพสต์ที่ซ่อน %d โพสต์"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:24
 msgid "%d hidden topic"
 msgid_plural "%d hidden topics"
-msgstr[0] ""
+msgstr[0] "กระทู้ที่ซ่อน %d กระทู้"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:36
 msgid "They are deleted for good with their files. This cannot be undone."
-msgstr ""
+msgstr "รายการจะถูกลบอย่างถาวรพร้อมไฟล์ การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:37
 msgid "They are deleted for good with their posts and files. This cannot be undone."
-msgstr ""
+msgstr "รายการจะถูกลบอย่างถาวรพร้อมโพสต์และไฟล์ การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:49
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "บันทึกหมวดไม่สำเร็จ โปรดตรวจสอบช่องที่ทำเครื่องหมายด้านล่าง"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:60
 #: modules/johncms/forum/templates/public/new-topic.twig:49
 msgid "Title"
-msgstr ""
+msgstr "ชื่อเรื่อง"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:65
 msgid "Description"
-msgstr ""
+msgstr "คำอธิบาย"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:68
 msgid "Shown under the name of the section on the forum. Optional."
-msgstr ""
+msgstr "แสดงใต้ชื่อหมวดในเว็บบอร์ด ไม่บังคับ"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:76
 msgid "What the section holds"
-msgstr ""
+msgstr "ประเภทเนื้อหาในหมวด"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:86
 msgid "Who writes in it"
-msgstr ""
+msgstr "ใครเขียนในหมวดได้"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:98
 msgid "Place in the tree"
-msgstr ""
+msgstr "ตำแหน่งในโครงสร้างหมวด"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:102
 msgid "Parent section"
-msgstr ""
+msgstr "หมวดหลัก"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:109
 msgid "The section moves with everything in it and goes to the end of its new parent."
-msgstr ""
+msgstr "หมวดจะย้ายพร้อมเนื้อหาทั้งหมดและไปต่อท้ายหมวดหลักใหม่"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:114
 msgid "Smaller goes higher. Left empty, the section goes to the end."
-msgstr ""
+msgstr "ตัวเลขยิ่งน้อยยิ่งอยู่บน หากเว้นว่าง หมวดจะอยู่ท้ายรายการ"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:122
 #: modules/johncms/forum/templates/public/new-topic.twig:77
 msgid "Search engines"
-msgstr ""
+msgstr "เครื่องมือค้นหา"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:126
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:17
 #: modules/johncms/forum/templates/public/new-topic.twig:84
 msgid "Meta keywords"
-msgstr ""
+msgstr "คำสำคัญเมตา"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:131
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:24
 #: modules/johncms/forum/templates/public/new-topic.twig:80
 msgid "Meta description"
-msgstr ""
+msgstr "คำอธิบายเมตา"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:134
 msgid "Left empty, they are made of the templates in the settings of the forum."
-msgstr ""
+msgstr "หากเว้นว่าง ระบบจะใช้เทมเพลตในการตั้งค่าเว็บบอร์ด"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:143
 msgid "About the section"
-msgstr ""
+msgstr "เกี่ยวกับหมวด"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:148
 msgid "Address"
-msgstr ""
+msgstr "ที่อยู่"
 
 #: modules/johncms/forum/templates/admin/settings.twig:34
 msgid "Common settings"
-msgstr ""
+msgstr "การตั้งค่าทั่วไป"
 
 #: modules/johncms/forum/templates/admin/settings.twig:40
 msgid "Show file counters"
-msgstr ""
+msgstr "แสดงจำนวนไฟล์"
 
 #: modules/johncms/forum/templates/admin/settings.twig:41
 msgid "The number of attached files on the main page of the forum, in its sections and topics."
-msgstr ""
+msgstr "จำนวนไฟล์แนบในหน้าหลักของเว็บบอร์ด ในหมวด และในกระทู้"
 
 #: modules/johncms/forum/templates/admin/settings.twig:45
 msgid "Files in one post"
-msgstr ""
+msgstr "ไฟล์ต่อโพสต์"
 
 #: modules/johncms/forum/templates/admin/settings.twig:48
 msgid "How many files may be attached to a post, those already attached counted in."
-msgstr ""
+msgstr "จำนวนไฟล์ที่แนบในโพสต์ได้ โดยนับรวมไฟล์ที่แนบแล้ว"
 
 #: modules/johncms/forum/templates/admin/settings.twig:53
 msgid "Show on home page"
-msgstr ""
+msgstr "แสดงบนหน้าแรก"
 
 #: modules/johncms/forum/templates/admin/settings.twig:54
 msgid "The latest forum topics in a block of the home page."
-msgstr ""
+msgstr "แสดงกระทู้ล่าสุดของเว็บบอร์ดในส่วนหนึ่งของหน้าแรก"
 
 #: modules/johncms/forum/templates/admin/settings.twig:58
 msgid "Number of topics"
-msgstr ""
+msgstr "จำนวนกระทู้"
 
 #: modules/johncms/forum/templates/admin/settings.twig:68
 msgid "Meta tags for the main page"
-msgstr ""
+msgstr "แท็กเมตาสำหรับหน้าหลัก"
 
 #: modules/johncms/forum/templates/admin/settings.twig:71
 msgid "Forum keywords"
-msgstr ""
+msgstr "คำสำคัญของเว็บบอร์ด"
 
 #: modules/johncms/forum/templates/admin/settings.twig:72
 msgid "Forum description"
-msgstr ""
+msgstr "คำอธิบายเว็บบอร์ด"
 
 #: modules/johncms/forum/templates/admin/settings.twig:79
 msgid "Meta tag templates for sections"
-msgstr ""
+msgstr "เทมเพลตแท็กเมตาสำหรับหมวด"
 
 #: modules/johncms/forum/templates/admin/settings.twig:80
 msgid "Macros available: #name#, #description#"
-msgstr ""
+msgstr "มาโครที่ใช้ได้: #name#, #description#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:83
 msgid "Used where the section has no keywords or description of its own."
-msgstr ""
+msgstr "ใช้เมื่อหมวดไม่ได้กำหนดคำสำคัญหรือคำอธิบายของตัวเอง"
 
 #: modules/johncms/forum/templates/admin/settings.twig:84
 msgid "Section keywords"
-msgstr ""
+msgstr "คำสำคัญของหมวด"
 
 #: modules/johncms/forum/templates/admin/settings.twig:85
 msgid "Section description"
-msgstr ""
+msgstr "คำอธิบายหมวด"
 
 #: modules/johncms/forum/templates/admin/settings.twig:92
 msgid "Meta tag templates for topics"
-msgstr ""
+msgstr "เทมเพลตแท็กเมตาสำหรับกระทู้"
 
 #: modules/johncms/forum/templates/admin/settings.twig:93
 msgid "Macros available: #name#"
-msgstr ""
+msgstr "มาโครที่ใช้ได้: #name#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:96
 msgid "Used where the topic has no keywords or description of its own."
-msgstr ""
+msgstr "ใช้เมื่อกระทู้ไม่ได้กำหนดคำสำคัญหรือคำอธิบายของตัวเอง"
 
 #: modules/johncms/forum/templates/admin/settings.twig:97
 msgid "Topic keywords"
-msgstr ""
+msgstr "คำสำคัญของกระทู้"
 
 #: modules/johncms/forum/templates/admin/settings.twig:99
 msgid "Topic description"
-msgstr ""
+msgstr "คำอธิบายกระทู้"
 
 #: modules/johncms/forum/templates/admin/settings.twig:100
 msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
-msgstr ""
+msgstr "คำอธิบายใช้ #text# ได้ด้วย ซึ่งจะนำข้อความช่วงต้นของโพสต์แรกมาใช้โดยตัดโค้ด ข้อความอ้างอิง วิดีโอ และลิงก์ออก หากไม่มีข้อความเหลือจะใช้ชื่อกระทู้"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "Latest discussions"
-msgstr ""
+msgstr "การสนทนาล่าสุด"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "All topics"
-msgstr ""
+msgstr "กระทู้ทั้งหมด"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:14
 msgid "Pinned topic"
-msgstr ""
+msgstr "กระทู้ปักหมุด"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:15
 msgid "Closed topic"
-msgstr ""
+msgstr "กระทู้ปิดแล้ว"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:16
 #: modules/johncms/forum/templates/public/components/topic-row.twig:17
 msgid "Poll"
-msgstr ""
+msgstr "โพล"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:23
 msgid "Last reply"
-msgstr ""
+msgstr "คำตอบล่าสุด"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:29
 msgid "Replies"
-msgstr ""
+msgstr "คำตอบ"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:37
 msgid "No discussions yet"
-msgstr ""
+msgstr "ยังไม่มีการสนทนา"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:38
 msgid "New forum topics will appear here."
-msgstr ""
+msgstr "กระทู้ใหม่ในเว็บบอร์ดจะแสดงที่นี่"
 
 #: modules/johncms/forum/templates/public/change-topic.twig:28
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:57
@@ -1369,159 +1369,159 @@ msgstr ""
 #: modules/johncms/forum/templates/public/edit-poll.twig:32
 #: modules/johncms/forum/templates/public/topic.twig:228
 msgid "Save"
-msgstr ""
+msgstr "บันทึก"
 
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:9
 msgid "Topic name"
-msgstr ""
+msgstr "ชื่อกระทู้"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:12
 msgid "Attach files"
-msgstr ""
+msgstr "แนบไฟล์"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:16
 msgid "Up to %d files of %d KB each."
-msgstr ""
+msgstr "ไม่เกิน %d ไฟล์ ไฟล์ละไม่เกิน %d KB"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:18
 msgid "The post holds as many files as it may. Delete one to attach another."
-msgstr ""
+msgstr "โพสต์นี้แนบไฟล์ครบตามจำนวนที่อนุญาตแล้ว ลบไฟล์หนึ่งก่อนแนบไฟล์อื่น"
 
 #: modules/johncms/forum/templates/public/components/footer.twig:17
 msgid "Users / guests"
-msgstr ""
+msgstr "ผู้ใช้ / ผู้เยี่ยมชม"
 
 #: modules/johncms/forum/templates/public/components/footer.twig:22
 msgid "Forum rules"
-msgstr ""
+msgstr "กฎของเว็บบอร์ด"
 
 #: modules/johncms/forum/templates/public/components/header.twig:12
 msgid "Read only"
-msgstr ""
+msgstr "อ่านได้อย่างเดียว"
 
 #: modules/johncms/forum/templates/public/components/header.twig:23
 msgid "Show for Period"
-msgstr ""
+msgstr "แสดงตามช่วงเวลา"
 
 #: modules/johncms/forum/templates/public/components/header.twig:27
 msgid "Last activity"
-msgstr ""
+msgstr "กิจกรรมล่าสุด"
 
 #: modules/johncms/forum/templates/public/components/header.twig:36
 #: modules/johncms/forum/templates/public/search.twig:41
 #: modules/johncms/forum/templates/public/search.twig:90
 msgid "Search the forum"
-msgstr ""
+msgstr "ค้นหาในเว็บบอร์ด"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited:"
-msgstr ""
+msgstr "แก้ไขเมื่อ:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited"
-msgstr ""
+msgstr "แก้ไขแล้ว"
 
 #: modules/johncms/forum/templates/public/components/message.twig:33
 #: modules/johncms/forum/templates/public/components/topic-row.twig:19
 #: modules/johncms/forum/templates/public/topic.twig:109
 msgid "Deleted"
-msgstr ""
+msgstr "ลบแล้ว"
 
 #: modules/johncms/forum/templates/public/components/message.twig:34
 msgid "Post deleted:"
-msgstr ""
+msgstr "ลบโพสต์เมื่อ:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:36
 msgid "Post restored by:"
-msgstr ""
+msgstr "กู้คืนโพสต์โดย:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:39
 #: modules/johncms/forum/templates/public/components/message.twig:41
 msgid "Select for deleting"
-msgstr ""
+msgstr "เลือกเพื่อลบ"
 
 #: modules/johncms/forum/templates/public/components/message.twig:53
 msgid "A deleted post"
-msgstr ""
+msgstr "โพสต์ที่ถูกลบ"
 
 #: modules/johncms/forum/templates/public/components/message.twig:68
 msgid "Attached files"
-msgstr ""
+msgstr "ไฟล์แนบ"
 
 #: modules/johncms/forum/templates/public/components/message.twig:85
 #: modules/johncms/forum/templates/public/files-list.twig:65
 msgid "Downloads"
-msgstr ""
+msgstr "ยอดดาวน์โหลด"
 
 #: modules/johncms/forum/templates/public/components/message.twig:90
 msgid "Delete the file?"
-msgstr ""
+msgstr "ต้องการลบไฟล์หรือไม่"
 
 #: modules/johncms/forum/templates/public/components/message.twig:116
 #: modules/johncms/forum/templates/public/topic.twig:42
 msgid "Reply"
-msgstr ""
+msgstr "ตอบกลับ"
 
 #: modules/johncms/forum/templates/public/components/message.twig:119
 msgid "Quote"
-msgstr ""
+msgstr "อ้างอิง"
 
 #: modules/johncms/forum/templates/public/components/message.twig:141
 msgid "Restore"
-msgstr ""
+msgstr "กู้คืน"
 
 #: modules/johncms/forum/templates/public/components/message.twig:148
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "ต้องการลบจริงหรือไม่"
 
 #: modules/johncms/forum/templates/public/components/message.twig:149
 msgid "This is the last post of the topic: the topic is deleted with it."
-msgstr ""
+msgstr "นี่คือโพสต์สุดท้ายที่เหลือในกระทู้ เมื่อลบโพสต์นี้ กระทู้จะถูกลบไปด้วย"
 
 #: modules/johncms/forum/templates/public/components/move-topic-fields.twig:9
 msgid "New section"
-msgstr ""
+msgstr "หมวดใหม่"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:23
 msgid "Question"
-msgstr ""
+msgstr "คำถาม"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:26
 msgid "Up to 200 characters."
-msgstr ""
+msgstr "ไม่เกิน 200 อักขระ"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:32
 msgid "Answers"
-msgstr ""
+msgstr "คำตอบ"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:33
 msgid "Two at least, up to 150 characters each. Empty fields are left out."
-msgstr ""
+msgstr "อย่างน้อยสองคำตอบ ข้อละไม่เกิน 150 อักขระ ระบบจะข้ามช่องที่เว้นว่าง"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:55
 msgid "Add Answer"
-msgstr ""
+msgstr "เพิ่มคำตอบ"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:60
 msgid "Delete last"
-msgstr ""
+msgstr "ลบคำตอบสุดท้าย"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:78
 msgid "Do you really want to delete the answer?"
-msgstr ""
+msgstr "ต้องการลบคำตอบจริงหรือไม่"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:26
 #: modules/johncms/forum/templates/public/components/poll.twig:52
 msgid "Vote"
-msgstr ""
+msgstr "โหวต"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:27
 msgid "Results"
-msgstr ""
+msgstr "ผลโหวต"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:44
 msgid "Total votes"
-msgstr ""
+msgstr "จำนวนโหวตทั้งหมด"
 
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:29
 #: modules/johncms/forum/templates/public/new-topic.twig:59
@@ -1529,340 +1529,340 @@ msgstr ""
 #: modules/johncms/forum/templates/public/topic.twig:304
 #: modules/johncms/forum/templates/public/topic.twig:306
 msgid "Message"
-msgstr ""
+msgstr "โพสต์"
 
 #: modules/johncms/forum/templates/public/components/post-preview.twig:9
 #: modules/johncms/forum/templates/public/components/post-preview.twig:11
 #: modules/johncms/forum/templates/public/new-topic.twig:97
 msgid "Preview"
-msgstr ""
+msgstr "ตัวอย่าง"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:30
 msgid "No topics yet"
-msgstr ""
+msgstr "ยังไม่มีกระทู้"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:35
 msgid "Subsections of %s"
-msgstr ""
+msgstr "หมวดย่อยของ %s"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:56
 #: modules/johncms/forum/templates/public/components/stat.twig:11
 #: modules/johncms/forum/templates/public/topic-list.twig:35
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
+msgstr[0] "%s กระทู้"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:57
 #: modules/johncms/forum/templates/public/components/stat.twig:12
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:10
 msgid "%s post"
 msgid_plural "%s posts"
-msgstr[0] ""
+msgstr[0] "%s โพสต์"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:59
 msgid "Open the section"
-msgstr ""
+msgstr "เปิดหมวด"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:39
 msgid "No posts here"
-msgstr ""
+msgstr "ไม่มีโพสต์ที่นี่"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:40
 msgid "The filter by author leaves none of them."
-msgstr ""
+msgstr "ไม่มีโพสต์ที่ตรงกับตัวกรองผู้เขียน"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:48
 msgid "Delete the chosen posts?"
-msgstr ""
+msgstr "ต้องการลบโพสต์ที่เลือกหรือไม่"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:51
 msgid "Delete selected"
-msgstr ""
+msgstr "ลบรายการที่เลือก"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "New posts — to the last page"
-msgstr ""
+msgstr "ไปหน้าสุดท้ายเพื่อดูโพสต์ใหม่"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "To the last page"
-msgstr ""
+msgstr "ไปหน้าสุดท้าย"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:16
 #: modules/johncms/forum/templates/public/topic.twig:106
 msgid "Pinned"
-msgstr ""
+msgstr "ปักหมุดแล้ว"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:18
 #: modules/johncms/forum/templates/public/topic.twig:107
 msgid "Closed"
-msgstr ""
+msgstr "ปิดแล้ว"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:27
 msgid "last:"
-msgstr ""
+msgstr "ล่าสุด:"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:33
 #: modules/johncms/forum/templates/public/topic.twig:110
 msgid "deleted by %s"
-msgstr ""
+msgstr "ลบโดย %s"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:48
 #: modules/johncms/forum/templates/public/topic.twig:92
 msgid "Restore Topic"
-msgstr ""
+msgstr "กู้คืนกระทู้"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 msgid "Delete the topic for good?"
-msgstr ""
+msgstr "ต้องการลบกระทู้อย่างถาวรหรือไม่"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 #: modules/johncms/forum/templates/public/topic.twig:265
 msgid "Its posts, poll and files go too. This cannot be undone."
-msgstr ""
+msgstr "โพสต์ โพล และไฟล์ของกระทู้จะถูกลบไปด้วย การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:56
 #: modules/johncms/forum/templates/public/components/topic-row.twig:59
 #: modules/johncms/forum/templates/public/topic.twig:204
 #: modules/johncms/forum/templates/public/topic.twig:264
 msgid "Delete for good"
-msgstr ""
+msgstr "ลบอย่างถาวร"
 
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:11
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
+msgstr[0] "เข้าชม %s ครั้ง"
 
 #: modules/johncms/forum/templates/public/curators.twig:23
 msgid "Curators are chosen among those who write in the topic."
-msgstr ""
+msgstr "เลือกผู้ดูแลกระทู้จากผู้ที่เขียนในกระทู้"
 
 #: modules/johncms/forum/templates/public/curators.twig:26
 #: modules/johncms/forum/templates/public/filter-by-author.twig:31
 #: modules/johncms/forum/templates/public/filter-by-author.twig:50
 #: modules/johncms/forum/templates/public/move-topic.twig:32
 msgid "Back to topic"
-msgstr ""
+msgstr "กลับไปยังกระทู้"
 
 #: modules/johncms/forum/templates/public/curators.twig:32
 msgid "A curator moderates this topic only."
-msgstr ""
+msgstr "ผู้ดูแลกระทู้มีสิทธิ์ดูแลเฉพาะกระทู้นี้"
 
 #: modules/johncms/forum/templates/public/files-list.twig:26
 #: modules/johncms/forum/templates/public/files-sections.twig:24
 #: modules/johncms/forum/templates/public/poll-voters.twig:23
 #: modules/johncms/forum/templates/public/visitors.twig:35
 msgid "Total"
-msgstr ""
+msgstr "ทั้งหมด"
 
 #: modules/johncms/forum/templates/public/files-list.twig:63
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/forum/templates/public/files-list.twig:72
 msgid "To topic"
-msgstr ""
+msgstr "ไปยังกระทู้"
 
 #: modules/johncms/forum/templates/public/files-sections.twig:60
 msgid "The files attached to the posts appear here."
-msgstr ""
+msgstr "ไฟล์ที่แนบกับโพสต์จะแสดงที่นี่"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:37
 msgid "Filter will be display posts from selected authors only"
-msgstr ""
+msgstr "ตัวกรองจะแสดงเฉพาะโพสต์จากผู้เขียนที่เลือก"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:52
 #: modules/johncms/forum/templates/public/topic.twig:132
 #: modules/johncms/forum/templates/public/topic.twig:180
 msgid "Cancel Filter"
-msgstr ""
+msgstr "ยกเลิกตัวกรอง"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:54
 msgid "Filter"
-msgstr ""
+msgstr "กรอง"
 
 #: modules/johncms/forum/templates/public/index.twig:17
 msgid "Ask questions, share your experience, and join the discussions."
-msgstr ""
+msgstr "ถามคำถาม แบ่งปันประสบการณ์ และร่วมสนทนา"
 
 #: modules/johncms/forum/templates/public/move-topic.twig:26
 #: modules/johncms/forum/templates/public/topic.twig:241
 msgid "Move"
-msgstr ""
+msgstr "ย้าย"
 
 #: modules/johncms/forum/templates/public/move-topic.twig:30
 msgid "There is no other section of topics to move it to."
-msgstr ""
+msgstr "ไม่มีหมวดกระทู้อื่นให้ย้ายไป"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:24
 msgid "In the section"
-msgstr ""
+msgstr "ในหมวด"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:52
 msgid "From 3 to 200 characters, not repeating a topic of this section."
-msgstr ""
+msgstr "ความยาว 3 ถึง 200 อักขระ และต้องไม่ซ้ำกับชื่อกระทู้ในหมวดนี้"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:78
 msgid "Left empty, the templates of the forum settings are used."
-msgstr ""
+msgstr "หากเว้นว่าง ระบบจะใช้เทมเพลตจากการตั้งค่าเว็บบอร์ด"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:100
 msgid "Create topic"
-msgstr ""
+msgstr "สร้างกระทู้"
 
 #: modules/johncms/forum/templates/public/reply-message.twig:68
 #: modules/johncms/forum/templates/public/topic.twig:317
 msgid "Write"
-msgstr ""
+msgstr "เขียน"
 
 #: modules/johncms/forum/templates/public/search.twig:30
 msgid "Found"
-msgstr ""
+msgstr "พบ"
 
 #: modules/johncms/forum/templates/public/search.twig:49
 msgid "Search in the topic names"
-msgstr ""
+msgstr "ค้นหาในชื่อกระทู้"
 
 #: modules/johncms/forum/templates/public/search.twig:70
 msgid "Go to Topic"
-msgstr ""
+msgstr "ไปยังกระทู้"
 
 #: modules/johncms/forum/templates/public/search.twig:83
 msgid "Your search did not match any results"
-msgstr ""
+msgstr "ไม่พบผลลัพธ์ที่ตรงกับคำค้นหา"
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the posts."
-msgstr ""
+msgstr "ลองใช้คำอื่นหรือค้นหาในโพสต์"
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the topic names."
-msgstr ""
+msgstr "ลองใช้คำอื่นหรือค้นหาในชื่อกระทู้"
 
 #: modules/johncms/forum/templates/public/search.twig:91
 msgid "Over the posts or the names of the topics, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "ค้นหาในโพสต์หรือชื่อกระทู้โดยไม่แยกตัวพิมพ์เล็กและตัวพิมพ์ใหญ่ ใช้ 4 ถึง 64 อักขระ ผลที่ตรงที่สุดจะแสดงก่อน"
 
 #: modules/johncms/forum/templates/public/search.twig:97
 msgid "Search History"
-msgstr ""
+msgstr "ประวัติการค้นหา"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Do you really want to clear the search history?"
-msgstr ""
+msgstr "ต้องการล้างประวัติการค้นหาจริงหรือไม่"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Clear"
-msgstr ""
+msgstr "ล้าง"
 
 #: modules/johncms/forum/templates/public/search.twig:105
 msgid "Clear history"
-msgstr ""
+msgstr "ล้างประวัติ"
 
 #: modules/johncms/forum/templates/public/section.twig:26
 msgid "Section Files"
-msgstr ""
+msgstr "ไฟล์ในหมวด"
 
 #: modules/johncms/forum/templates/public/section.twig:38
 msgid "There are no sections in this category"
-msgstr ""
+msgstr "ไม่มีหมวดในหมวดหมู่นี้"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 msgid "Mark every topic as read?"
-msgstr ""
+msgstr "ต้องการทำเครื่องหมายว่าอ่านทุกกระทู้แล้วหรือไม่"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 #: modules/johncms/forum/templates/public/topic-list.twig:26
 msgid "Mark as read"
-msgstr ""
+msgstr "ทำเครื่องหมายว่าอ่านแล้ว"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:45
 msgid "Hours"
-msgstr ""
+msgstr "ชั่วโมง"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:47
 msgid "Show period"
-msgstr ""
+msgstr "แสดงช่วงเวลา"
 
 #: modules/johncms/forum/templates/public/topic.twig:50
 msgid "Actions with topic"
-msgstr ""
+msgstr "การดำเนินการกับกระทู้"
 
 #: modules/johncms/forum/templates/public/topic.twig:59
 msgid "Move Topic"
-msgstr ""
+msgstr "ย้ายกระทู้"
 
 #: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Unfix Topic"
-msgstr ""
+msgstr "เลิกปักหมุดกระทู้"
 
 #: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Pin Topic"
-msgstr ""
+msgstr "ปักหมุดกระทู้"
 
 #: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Open Topic"
-msgstr ""
+msgstr "เปิดกระทู้"
 
 #: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Close Topic"
-msgstr ""
+msgstr "ปิดกระทู้"
 
 #: modules/johncms/forum/templates/public/topic.twig:70
 msgid "Curators of the Topic"
-msgstr ""
+msgstr "ผู้ดูแลกระทู้"
 
 #: modules/johncms/forum/templates/public/topic.twig:129
 msgid "Filter by author is activated"
-msgstr ""
+msgstr "กำลังกรองตามผู้เขียน"
 
 #: modules/johncms/forum/templates/public/topic.twig:191
 #: modules/johncms/forum/templates/public/visitors.twig:28
 msgid "Who is here"
-msgstr ""
+msgstr "ใครอยู่ที่นี่"
 
 #: modules/johncms/forum/templates/public/topic.twig:199
 #: modules/johncms/forum/templates/public/topic.twig:259
 msgid "Hide"
-msgstr ""
+msgstr "ซ่อน"
 
 #: modules/johncms/forum/templates/public/topic.twig:205
 msgid "Its files go too. This cannot be undone."
-msgstr ""
+msgstr "ไฟล์ของรายการนี้จะถูกลบไปด้วย การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/forum/templates/public/topic.twig:250
 msgid "Delete the topic?"
-msgstr ""
+msgstr "ต้องการลบกระทู้หรือไม่"
 
 #: modules/johncms/forum/templates/public/topic.twig:273
 msgid "Do you really want to delete a poll?"
-msgstr ""
+msgstr "ต้องการลบโพลจริงหรือไม่"
 
 #: modules/johncms/forum/templates/public/topic.twig:299
 msgid "Do not answer this post"
-msgstr ""
+msgstr "ยกเลิกการตอบกลับ"
 
 #: modules/johncms/forum/templates/public/topic.twig:324
 msgid "The topic is closed: no new posts."
-msgstr ""
+msgstr "กระทู้ปิดแล้ว จึงเพิ่มโพสต์ใหม่ไม่ได้"
 
 #: modules/johncms/forum/templates/public/topic.twig:328
 msgid "Sign in to answer in the topic."
-msgstr ""
+msgstr "เข้าสู่ระบบเพื่อตอบในกระทู้"
 
 #: modules/johncms/forum/templates/public/topics.twig:56
 msgid "No topics in this section"
-msgstr ""
+msgstr "ไม่มีกระทู้ในหมวดนี้"
 
 #: modules/johncms/forum/templates/public/topics.twig:57
 msgid "Start the first one."
-msgstr ""
+msgstr "เริ่มตั้งกระทู้แรก"
 
 #: modules/johncms/forum/templates/public/visitors.twig:29
 #: modules/johncms/forum/templates/public/visitors.twig:33
 msgid "Users"
-msgstr ""
+msgstr "ผู้ใช้"
 
 #: modules/johncms/forum/templates/public/visitors.twig:30
 msgid "Guests"
-msgstr ""
+msgstr "ผู้เยี่ยมชม"
 

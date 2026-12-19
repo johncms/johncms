@@ -23,58 +23,58 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:35
 #: modules/johncms/admin/templates/style-guide/examples/breadcrumbs.twig:5
 msgid "Admin Panel"
-msgstr ""
+msgstr "แผงผู้ดูแลระบบ"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The system update is not complete"
-msgstr ""
+msgstr "การอัปเดตระบบยังไม่เสร็จ"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:15
 msgid "The files of the site expect one change the database has not been through yet."
 msgid_plural "The files of the site expect %d changes the database has not been through yet."
-msgstr[0] ""
+msgstr[0] "ไฟล์เว็บไซต์ต้องใช้การเปลี่ยนแปลงฐานข้อมูลอีก %d รายการที่ยังไม่ได้ดำเนินการ"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:17
 msgid "Run the system update to synchronize declarations and complete module updates."
-msgstr ""
+msgstr "เรียกใช้การอัปเดตระบบเพื่อซิงค์การประกาศและอัปเดตโมดูลให้เสร็จ"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:21
 msgid "Update the system"
-msgstr ""
+msgstr "อัปเดตระบบ"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:8
 #: modules/johncms/admin/templates/reaction-settings.twig:38
 msgid "General"
-msgstr ""
+msgstr "ทั่วไป"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:9
 msgid "Mail"
-msgstr ""
+msgstr "อีเมล"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:10
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:61
 msgid "Images in the editor"
-msgstr ""
+msgstr "รูปภาพในตัวแก้ไข"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:11
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:62
 msgid "Captcha"
-msgstr ""
+msgstr "แคปต์ชา"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:12
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:54
 msgid "Mentions"
-msgstr ""
+msgstr "การกล่าวถึง"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:13
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:57
 msgid "Reactions"
-msgstr ""
+msgstr "การแสดงความรู้สึก"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
-msgstr ""
+msgstr "บริการเข้าสู่ระบบ"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
@@ -99,7 +99,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/tabs.twig:4
 msgid "Users"
-msgstr ""
+msgstr "ผู้ใช้"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:40
 #: themes/default/templates/admin/components/ui/filter-dropdown.twig:22
@@ -111,14 +111,14 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:7
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:8
 msgid "Search"
-msgstr ""
+msgstr "ค้นหา"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:41
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpWhoisController.php:26
 #: modules/johncms/admin/templates/dashboard/security.twig:39
 #: modules/johncms/admin/templates/dashboard/security.twig:40
 msgid "IP Whois"
-msgstr ""
+msgstr "IP Whois"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:43
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:71
@@ -138,20 +138,20 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/tabs.twig:8
 #: modules/johncms/admin/templates/user-roles.twig:23
 msgid "Roles"
-msgstr ""
+msgstr "บทบาท"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:44
 #: modules/johncms/admin/src/Application/Controllers/Access/AuthLogController.php:64
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:66
 #: modules/johncms/admin/templates/dashboard/security.twig:14
 msgid "Sign-in log"
-msgstr ""
+msgstr "บันทึกการเข้าสู่ระบบ"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:45
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/BanListController.php:66
 msgid "Ban Panel"
-msgstr ""
+msgstr "จัดการการแบน"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:46
 #: modules/johncms/admin/src/Application/Controllers/Content/CommentFeedController.php:38
@@ -160,17 +160,17 @@ msgstr ""
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 #: modules/johncms/admin/templates/users/delete-dialog.twig:41
 msgid "Comments"
-msgstr ""
+msgstr "ความคิดเห็น"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:47
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:34
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:60
 msgid "Database cleanup"
-msgstr ""
+msgstr "ล้างฐานข้อมูล"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:48
 msgid "Antiflood"
-msgstr ""
+msgstr "การป้องกันสแปม"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:49
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:72
@@ -178,7 +178,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:61
 #: modules/johncms/admin/templates/users/results.twig:28
 msgid "Karma"
-msgstr ""
+msgstr "คาร์มา"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:53
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:46
@@ -186,18 +186,18 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:120
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:228
 msgid "Modules"
-msgstr ""
+msgstr "โมดูล"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:56
 #: modules/johncms/admin/templates/user/view.twig:53
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 #: modules/johncms/admin/templates/users/delete-dialog.twig:47
 msgid "Forum"
-msgstr ""
+msgstr "เว็บบอร์ด"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:57
 msgid "Collections"
-msgstr ""
+msgstr "คอลเลกชัน"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:58
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:56
@@ -206,21 +206,21 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:352
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:431
 msgid "Advertisement"
-msgstr ""
+msgstr "โฆษณา"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:59
 msgid "Consents"
-msgstr ""
+msgstr "ความยินยอม"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:60
 #: modules/johncms/admin/templates/user/edit.twig:75
 msgid "Contacts"
-msgstr ""
+msgstr "ข้อมูลติดต่อ"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:61
 #: modules/johncms/admin/templates/counter-form.twig:94
 msgid "Cookie banner"
-msgstr ""
+msgstr "แบนเนอร์คุกกี้"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:41
@@ -228,17 +228,17 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:166
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:208
 msgid "Counters"
-msgstr ""
+msgstr "ตัวนับ"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:63
 msgid "Manage modules"
-msgstr ""
+msgstr "จัดการโมดูล"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
 #: modules/johncms/admin/templates/dashboard/system.twig:10
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "System"
-msgstr ""
+msgstr "ระบบ"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:70
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:63
@@ -257,47 +257,47 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:131
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:6
 msgid "Settings"
-msgstr ""
+msgstr "การตั้งค่า"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:71
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:58
 msgid "Smilies"
-msgstr ""
+msgstr "อีโมติคอน"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
-msgstr ""
+msgstr "การตั้งค่าภาษา"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
 #: modules/johncms/admin/src/Application/Controllers/System/SystemCheckController.php:24
 #: modules/johncms/admin/templates/dashboard/system.twig:11
 msgid "System check"
-msgstr ""
+msgstr "ตรวจสอบระบบ"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:74
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:69
 msgid "Maintenance"
-msgstr ""
+msgstr "การบำรุงรักษา"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
 #: modules/johncms/admin/src/Application/Controllers/System/StyleGuideController.php:23
 msgid "Style guide"
-msgstr ""
+msgstr "คู่มือรูปแบบ"
 
 #: themes/default/templates/admin/components/topbar.twig:12
 msgid "Menu"
-msgstr ""
+msgstr "เมนู"
 
 #: themes/default/templates/admin/components/topbar.twig:85
 msgid "My profile"
-msgstr ""
+msgstr "โปรไฟล์ของฉัน"
 
 #: themes/default/templates/admin/components/topbar.twig:91
 #: themes/default/templates/admin/layouts/default.twig:49
 #: themes/default/templates/admin/layouts/default.twig:51
 #: themes/default/templates/admin/layouts/guest.twig:34
 msgid "Back to the site"
-msgstr ""
+msgstr "กลับไปยังเว็บไซต์"
 
 #: themes/default/templates/admin/components/ui/dialog.twig:25
 #: themes/default/templates/admin/components/ui/toasts.twig:8
@@ -306,43 +306,43 @@ msgstr ""
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:17
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:17
 msgid "Close"
-msgstr ""
+msgstr "ปิด"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:21
 msgid "Remove: %s"
-msgstr ""
+msgstr "นำออก: %s"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:22
 msgid "%s is larger than %s: the server does not take it."
-msgstr ""
+msgstr "%s มีขนาดใหญ่กว่า %s เซิร์ฟเวอร์จึงไม่รับไฟล์"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:31
 msgid "Drop the files here"
-msgstr ""
+msgstr "ลากไฟล์มาวางที่นี่"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:32
 msgid "Choose files"
-msgstr ""
+msgstr "เลือกไฟล์"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:32
 msgid "Choose a file"
-msgstr ""
+msgstr "เลือกไฟล์"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:38
 msgid "Add more"
-msgstr ""
+msgstr "เพิ่มอีก"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:38
 msgid "Replace"
-msgstr ""
+msgstr "แทนที่"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
-msgstr ""
+msgstr "นำตัวกรองออก"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:18
 msgid "Reset filters"
-msgstr ""
+msgstr "รีเซ็ตตัวกรอง"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:21
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
@@ -363,50 +363,50 @@ msgstr ""
 #: modules/johncms/admin/templates/users/delete-dialog.twig:54
 #: modules/johncms/notifications/templates/admin/actions.twig:20
 msgid "Cancel"
-msgstr ""
+msgstr "ยกเลิก"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:28
 #: themes/default/templates/admin/components/ui/form-footer.twig:58
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:16
 msgid "Save"
-msgstr ""
+msgstr "บันทึก"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:34
 msgid "More ways to save"
-msgstr ""
+msgstr "ตัวเลือกการบันทึกเพิ่มเติม"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:41
 msgid "Save and add another"
-msgstr ""
+msgstr "บันทึกและเพิ่มอีก"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:49
 msgid "Save and close"
-msgstr ""
+msgstr "บันทึกและปิด"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:9
 msgid "Visitors see this text in the language of their interface. When it is empty for that language, the text in the default language of the site — %s — is shown instead."
-msgstr ""
+msgstr "ผู้เยี่ยมชมจะเห็นข้อความนี้ในภาษาของอินเทอร์เฟซ หากภาษานั้นไม่มีข้อความ ระบบจะแสดงข้อความในภาษาเริ่มต้นของเว็บไซต์ (%s)"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:11
 msgid "When the default language is empty too, the English text is shown."
-msgstr ""
+msgstr "หากไม่ได้กรอกข้อความในภาษาเริ่มต้นด้วย ระบบจะแสดงข้อความภาษาอังกฤษ"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:14
 msgid "It is enough to fill in the default language. Fill in another language only where its text has to differ."
-msgstr ""
+msgstr "กรอกข้อความในภาษาเริ่มต้นก็เพียงพอ กรอกภาษาอื่นเฉพาะเมื่อข้อความต้องแตกต่างกัน"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
-msgstr ""
+msgstr "เปลี่ยนภาษาเริ่มต้น"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:52
 msgid "Languages"
-msgstr ""
+msgstr "ภาษา"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:44
 msgid "default"
-msgstr ""
+msgstr "ค่าเริ่มต้น"
 
 #: themes/default/templates/admin/components/ui/user-cell.twig:17
 #: themes/default/templates/admin/layouts/default.twig:45
@@ -417,40 +417,40 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:18
 #: modules/johncms/admin/templates/users/results.twig:53
 msgid "Online"
-msgstr ""
+msgstr "ออนไลน์"
 
 #: themes/default/templates/admin/layouts/default.twig:54
 msgid "Expand the menu"
-msgstr ""
+msgstr "ขยายเมนู"
 
 #: themes/default/templates/admin/layouts/default.twig:57
 msgid "Collapse the menu"
-msgstr ""
+msgstr "ย่อเมนู"
 
 #: themes/default/templates/admin/layouts/default.twig:101
 #: themes/default/templates/admin/layouts/default.twig:115
 #: modules/johncms/contacts/templates/admin/messages.twig:24
 msgid "Loading"
-msgstr ""
+msgstr "กำลังโหลด"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:124
 msgid "Delete role"
-msgstr ""
+msgstr "ลบบทบาท"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:138
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:188
 msgid "A built-in role cannot be deleted"
-msgstr ""
+msgstr "ลบบทบาทที่มีมาในระบบไม่ได้"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:142
 #, php-format
 msgid "The role \"%s\" is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "บทบาท “%s” จะถูกลบอย่างถาวร การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
 msgid "It is held by one account, which loses everything the role granted it."
 msgid_plural "It is held by %d accounts, which lose everything the role granted them."
-msgstr[0] ""
+msgstr[0] "มี %d บัญชีที่ใช้บทบาทนี้อยู่ บัญชีเหล่านี้จะเสียสิทธิ์ทั้งหมดที่ได้รับจากบทบาท"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88
@@ -471,11 +471,11 @@ msgstr[0] ""
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:28
 #: modules/johncms/admin/templates/users/delete-dialog.twig:57
 msgid "Delete"
-msgstr ""
+msgstr "ลบ"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:193
 msgid "The role is deleted"
-msgstr ""
+msgstr "ลบบทบาทแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:226
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:98
@@ -483,49 +483,49 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:1
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:3
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "บันทึกการเปลี่ยนแปลงแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:229
 msgid "A role with this identifier already exists"
-msgstr ""
+msgstr "มีบทบาทที่ใช้ตัวระบุนี้อยู่แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:260
 msgid "The identifier may hold lower case letters, digits and hyphens, and starts with a letter"
-msgstr ""
+msgstr "ตัวระบุใช้ตัวอักษรพิมพ์เล็ก ตัวเลข และขีดกลางได้ และต้องขึ้นต้นด้วยตัวอักษร"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 #: modules/johncms/admin/templates/roles.twig:13
 msgid "New role"
-msgstr ""
+msgstr "บทบาทใหม่"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 msgid "Role:"
-msgstr ""
+msgstr "บทบาท:"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:75
 msgid "The expiry date is not a date"
-msgstr ""
+msgstr "วันที่หมดอายุไม่ถูกต้อง"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:158
 msgid "Roles of the user"
-msgstr ""
+msgstr "บทบาทของผู้ใช้"
 
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
 msgid "Dashboard"
-msgstr ""
+msgstr "แดชบอร์ด"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:71
 #: modules/johncms/admin/templates/ip-search.twig:31
 msgid "Search IP"
-msgstr ""
+msgstr "ค้นหาตาม IP"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:93
 msgid "Actual IP"
-msgstr ""
+msgstr "IP จริง"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:94
 msgid "IP history"
-msgstr ""
+msgstr "ประวัติ IP"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
@@ -535,7 +535,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:54
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:52
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "ข้อผิดพลาด: เขียนไฟล์ `system.local.php` ไม่ได้"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:46
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
@@ -547,38 +547,38 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:61
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:55
 msgid "Settings are saved successfully"
-msgstr ""
+msgstr "บันทึกการตั้งค่าแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:45
 #: modules/johncms/admin/templates/modules.twig:19
 msgid "Install a module from a file"
-msgstr ""
+msgstr "ติดตั้งโมดูลจากไฟล์"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:65
 msgid "Choose a zip file with the module"
-msgstr ""
+msgstr "เลือกไฟล์ ZIP ของโมดูล"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:95
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:162
 msgid "Done"
-msgstr ""
+msgstr "เสร็จสิ้น"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:102
 #: modules/johncms/online/templates/public/components/ip-details.twig:14
 msgid "An error occurred"
-msgstr ""
+msgstr "เกิดข้อผิดพลาด"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:52
 msgid "Installed modules"
-msgstr ""
+msgstr "โมดูลที่ติดตั้งแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:53
 msgid "New modules"
-msgstr ""
+msgstr "โมดูลใหม่"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:54
 msgid "Need attention"
-msgstr ""
+msgstr "ต้องดำเนินการ"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:103
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:153
@@ -595,442 +595,442 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:247
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:281
 msgid "Wrong data"
-msgstr ""
+msgstr "ข้อมูลไม่ถูกต้อง"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:206
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:51
 msgid "The task has been queued and will start within a minute"
-msgstr ""
+msgstr "เพิ่มงานเข้าคิวแล้วและจะเริ่มภายในหนึ่งนาที"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:223
 msgid "Install the module"
-msgstr ""
+msgstr "ติดตั้งโมดูล"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:224
 msgid "Switch the module on"
-msgstr ""
+msgstr "เปิดใช้โมดูล"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:225
 msgid "Switch the module off"
-msgstr ""
+msgstr "ปิดใช้โมดูล"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:226
 msgid "Update the module"
-msgstr ""
+msgstr "อัปเดตโมดูล"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:227
 msgid "Remove the module"
-msgstr ""
+msgstr "นำโมดูลออก"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully changed"
-msgstr ""
+msgstr "แก้ไขลิงก์แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully added"
-msgstr ""
+msgstr "เพิ่มลิงก์แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is shown"
-msgstr ""
+msgstr "กำลังแสดงลิงก์"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is hidden"
-msgstr ""
+msgstr "ซ่อนลิงก์แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:129
 msgid "The link has used up its hits or days. Raise the limit in its settings or start it over to show it again."
-msgstr ""
+msgstr "ลิงก์ถึงขีดจำกัดจำนวนคลิกหรือจำนวนวันแล้ว เพิ่มขีดจำกัดในการตั้งค่าหรือเริ่มนับใหม่เพื่อแสดงลิงก์อีกครั้ง"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:143
 msgid "The link starts over: its hits and days are counted anew, and it is shown."
-msgstr ""
+msgstr "เริ่มนับจำนวนคลิกและวันของลิงก์ใหม่แล้ว และกำลังแสดงลิงก์"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:168
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:12
 msgid "Delete link"
-msgstr ""
+msgstr "ลบลิงก์"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:185
 msgid "The link is deleted"
-msgstr ""
+msgstr "ลบลิงก์แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:192
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:10
 #: modules/johncms/admin/templates/ads.twig:22
 msgid "Delete inactive links"
-msgstr ""
+msgstr "ลบลิงก์ที่ไม่ใช้งาน"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:194
 msgid "Are you sure you want to delete all inactive links?"
-msgstr ""
+msgstr "ต้องการลบลิงก์ที่ไม่ใช้งานทั้งหมดจริงหรือไม่"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:214
 msgid "Inactive links deleted"
-msgstr ""
+msgstr "ลบลิงก์ที่ไม่ใช้งานแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:250
 msgid "Enter the title of the link"
-msgstr ""
+msgstr "กรอกชื่อของลิงก์"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:255
 msgid "Enter the color as six hexadecimal digits, for example FF0000"
-msgstr ""
+msgstr "กรอกสีเป็นเลขฐานสิบหกหกหลัก เช่น FF0000"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
 msgid "Edit link"
-msgstr ""
+msgstr "แก้ไขลิงก์"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
 #: modules/johncms/admin/templates/ads.twig:26
 #: modules/johncms/admin/templates/ads.twig:46
 msgid "Add link"
-msgstr ""
+msgstr "เพิ่มลิงก์"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
 msgid "Everyone"
-msgstr ""
+msgstr "ทุกคน"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 msgid "Visitors who are signed in and guests can see this link."
-msgstr ""
+msgstr "ทั้งผู้ที่เข้าสู่ระบบและผู้เยี่ยมชมเห็นลิงก์นี้ได้"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:57
 msgid "Guests"
-msgstr ""
+msgstr "ผู้เยี่ยมชม"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 msgid "Show this link only to visitors who are not signed in."
-msgstr ""
+msgstr "แสดงลิงก์นี้เฉพาะผู้เยี่ยมชมที่ไม่ได้เข้าสู่ระบบ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:375
 msgid "Show this link only to signed-in users."
-msgstr ""
+msgstr "แสดงลิงก์นี้เฉพาะผู้ใช้ที่เข้าสู่ระบบแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Before the menu"
-msgstr ""
+msgstr "ก่อนเมนู"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Above the site menu."
-msgstr ""
+msgstr "เหนือเมนูของเว็บไซต์"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "After the menu"
-msgstr ""
+msgstr "หลังเมนู"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "Below the site menu."
-msgstr ""
+msgstr "ใต้เมนูของเว็บไซต์"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the top of the page"
-msgstr ""
+msgstr "ด้านบนของหน้า"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the start of the page content."
-msgstr ""
+msgstr "ก่อนเนื้อหาของหน้า"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "At the bottom of the page"
-msgstr ""
+msgstr "ด้านล่างของหน้า"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "After the page content."
-msgstr ""
+msgstr "หลังเนื้อหาของหน้า"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "All pages"
-msgstr ""
+msgstr "ทุกหน้า"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 msgid "Show on the homepage and every other page."
-msgstr ""
+msgstr "แสดงทั้งบนหน้าแรกและหน้าอื่นทุกหน้า"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "Only on Homepage"
-msgstr ""
+msgstr "เฉพาะหน้าแรก"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 msgid "Show on the homepage only."
-msgstr ""
+msgstr "แสดงเฉพาะบนหน้าแรก"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "On all, except Homepage"
-msgstr ""
+msgstr "ทุกหน้ายกเว้นหน้าแรก"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 msgid "Show on every page except the homepage."
-msgstr ""
+msgstr "แสดงทุกหน้ายกเว้นหน้าแรก"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:56
 msgid "Antiflood Settings"
-msgstr ""
+msgstr "การตั้งค่าป้องกันสแปม"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
 #: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
-msgstr ""
+msgstr "กลางวัน"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 msgid "The day delay applies all the time."
-msgstr ""
+msgstr "ใช้เวลาหน่วงกลางวันตลอดเวลา"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 #: modules/johncms/admin/templates/antiflood.twig:54
 msgid "Night"
-msgstr ""
+msgstr "กลางคืน"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 msgid "The night delay applies all the time."
-msgstr ""
+msgstr "ใช้เวลาหน่วงกลางคืนตลอดเวลา"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:84
 msgid "Day / Night"
-msgstr ""
+msgstr "กลางวัน / กลางคืน"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:85
 msgid "The day delay applies in the hours of the day set below, the night one the rest of the time."
-msgstr ""
+msgstr "ใช้เวลาหน่วงกลางวันตามช่วงเวลาที่กำหนดด้านล่าง นอกช่วงนั้นใช้เวลาหน่วงกลางคืน"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:89
 msgid "Adaptive"
-msgstr ""
+msgstr "ปรับตามสถานการณ์"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:90
 msgid "The day delay applies while somebody of the staff is on the site, the night one when nobody is."
-msgstr ""
+msgstr "ใช้เวลาหน่วงกลางวันเมื่อมีทีมงานอยู่บนเว็บไซต์ หากไม่มีให้ใช้เวลาหน่วงกลางคืน"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:52
 msgid "ERROR: Can not write file `captcha.local.php`"
-msgstr ""
+msgstr "ข้อผิดพลาด: เขียนไฟล์ `captcha.local.php` ไม่ได้"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:85
 msgid "Enter the name of the counter"
-msgstr ""
+msgstr "ระบุชื่อตัวนับ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:88
 msgid "Paste the code of the counter"
-msgstr ""
+msgstr "วางโค้ดของตัวนับ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is saved"
-msgstr ""
+msgstr "บันทึกตัวนับแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is added"
-msgstr ""
+msgstr "เพิ่มตัวนับแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned on"
-msgstr ""
+msgstr "เปิดใช้ตัวนับแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned off"
-msgstr ""
+msgstr "ปิดใช้ตัวนับแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:141
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:10
 msgid "Delete counter"
-msgstr ""
+msgstr "ลบตัวนับ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:154
 msgid "The counter is deleted"
-msgstr ""
+msgstr "ลบตัวนับแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 msgid "Edit counter"
-msgstr ""
+msgstr "แก้ไขตัวนับ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 #: modules/johncms/admin/templates/counters.twig:13
 #: modules/johncms/admin/templates/counters.twig:30
 msgid "Add counter"
-msgstr ""
+msgstr "เพิ่มตัวนับ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:108
 msgid "Keep the original format"
-msgstr ""
+msgstr "เก็บรูปแบบเดิม"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:109
 msgid "A picture within the bounds is stored exactly as it was uploaded."
-msgstr ""
+msgstr "ภาพที่อยู่ในขอบเขตจะเก็บตามไฟล์ที่อัปโหลดมา"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:114
 msgid "The lightest of the three. Every upload is re-encoded."
-msgstr ""
+msgstr "ขนาดไฟล์เล็กที่สุดในสามตัวเลือก ระบบจะเข้ารหัสไฟล์ใหม่ทุกครั้งที่อัปโหลด"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:119
 msgid "Every upload is re-encoded. A transparent background turns into a solid one."
-msgstr ""
+msgstr "ระบบจะเข้ารหัสไฟล์ใหม่ทุกครั้งที่อัปโหลด พื้นหลังโปร่งใสจะเปลี่ยนเป็นสีทึบ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:41
 msgid "ERROR: Can not write file `mail.local.php`"
-msgstr ""
+msgstr "ข้อผิดพลาด: เขียนไฟล์ `mail.local.php` ไม่ได้"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:61
 #: modules/johncms/admin/templates/mail-settings.twig:126
 msgid "Test message"
-msgstr ""
+msgstr "ข้อความทดสอบ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:62
 msgid "If you are reading this, the mail settings of your website are working."
-msgstr ""
+msgstr "หากคุณอ่านข้อความนี้ได้ แสดงว่าการตั้งค่าอีเมลของเว็บไซต์ทำงานได้"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:65
 msgid "Invalid Email address"
-msgstr ""
+msgstr "ที่อยู่อีเมลไม่ถูกต้อง"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:69
 msgid "The test message could not be sent."
-msgstr ""
+msgstr "ส่งข้อความทดสอบไม่สำเร็จ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:73
 #, php-format
 msgid "The test message was sent to %s."
-msgstr ""
+msgstr "ส่งข้อความทดสอบไปยัง %s แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:94
 msgid "Mail Settings"
-msgstr ""
+msgstr "การตั้งค่าอีเมล"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:68
 msgid "Mentions in one message"
-msgstr ""
+msgstr "การกล่าวถึงต่อข้อความ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:69
 msgid "users"
-msgstr ""
+msgstr "ผู้ใช้"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:72
 msgid "A message naming more people is not sent: the form asks to remove some."
-msgstr ""
+msgstr "ระบบจะไม่ส่งข้อความที่กล่าวถึงคนเกินจำนวนนี้ และจะแจ้งให้ลดจำนวนลงในแบบฟอร์ม"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:76
 msgid "Notifications per hour"
-msgstr ""
+msgstr "การแจ้งเตือนต่อชั่วโมง"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:77
 msgid "per hour"
-msgstr ""
+msgstr "ต่อชั่วโมง"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:80
 msgid "How many members one author may notify by mentions in an hour. The message is posted anyway; those over the limit are not notified."
-msgstr ""
+msgstr "จำนวนสมาชิกที่ผู้เขียนหนึ่งคนแจ้งเตือนผ่านการกล่าวถึงได้ในหนึ่งชั่วโมง ข้อความจะยังเผยแพร่ แต่ผู้ที่เกินขีดจำกัดจะไม่ได้รับการแจ้งเตือน"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:84
 msgid "Age of the account"
-msgstr ""
+msgstr "อายุบัญชี"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:85
 msgid "hours"
-msgstr ""
+msgstr "ชั่วโมง"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:88
 msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
-msgstr ""
+msgstr "การกล่าวถึงจากบัญชีที่มีอายุน้อยกว่านี้จะไม่ส่งการแจ้งเตือน จึงป้องกันบอตที่เพิ่งลงทะเบียนไม่ให้รบกวนสมาชิก"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:86
 msgid "The settings are saved, but the logo did not arrive. Choose the file again."
-msgstr ""
+msgstr "บันทึกการตั้งค่าแล้ว แต่ไม่ได้รับไฟล์โลโก้ โปรดเลือกไฟล์อีกครั้ง"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:87
 #, php-format
 msgid "The settings are saved, but the logo is larger than %d MB."
-msgstr ""
+msgstr "บันทึกการตั้งค่าแล้ว แต่โลโก้มีขนาดใหญ่กว่า %d MB"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:88
 msgid "The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture."
-msgstr ""
+msgstr "บันทึกการตั้งค่าแล้ว แต่โลโก้ต้องเป็นรูป PNG, JPEG, WebP หรือ GIF"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
-msgstr ""
+msgstr "บันทึกการตั้งค่าแล้ว แต่ประมวลผลรูปโลโก้ไม่สำเร็จ"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
-msgstr ""
+msgstr "การตั้งค่าระบบ"
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
 msgid "Error updating cache"
-msgstr ""
+msgstr "อัปเดตแคชไม่สำเร็จ"
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:40
 #, php-format
 msgid "The folders have changed, so the list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "โฟลเดอร์เปลี่ยนไป จึงสร้างรายการอีโมติคอนใหม่ จำนวนรูป: %d"
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:52
 #, php-format
 msgid "The list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "สร้างรายการอีโมติคอนใหม่แล้ว จำนวนรูป: %d"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:55
 msgid "The task has been completed"
-msgstr ""
+msgstr "งานเสร็จแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:56
 msgid "The task has failed"
-msgstr ""
+msgstr "งานไม่สำเร็จ"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:61
 msgid "The task is already running"
-msgstr ""
+msgstr "งานนี้กำลังทำงานอยู่แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Routine"
-msgstr ""
+msgstr "งานประจำ"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Cleaning up and the caches. Safe to run at any time."
-msgstr ""
+msgstr "การล้างข้อมูลและจัดการแคช เรียกใช้ได้อย่างปลอดภัยทุกเวลา"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "After an update"
-msgstr ""
+msgstr "หลังการอัปเดต"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "Run them in this order once the files of the site have been updated."
-msgstr ""
+msgstr "ทำตามลำดับนี้หลังอัปเดตไฟล์ของเว็บไซต์แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:118
 msgid "Queued"
-msgstr ""
+msgstr "อยู่ในคิว"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:119
 msgid "Running"
-msgstr ""
+msgstr "กำลังทำงาน"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:120
 msgid "Completed"
-msgstr ""
+msgstr "เสร็จแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:121
 msgid "Failed"
-msgstr ""
+msgstr "ไม่สำเร็จ"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:40
 #: modules/johncms/admin/src/Application/UseCases/ApplyAmnestyUseCase.php:30
 #: modules/johncms/admin/templates/bans.twig:22
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:10
 msgid "Amnesty"
-msgstr ""
+msgstr "ยกเว้นโทษแบน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:58
 msgid "Amnesty has been successful"
-msgstr ""
+msgstr "ยกเว้นโทษแบนแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:59
 msgid "Every ban in force was lifted, except those given until lifted"
-msgstr ""
+msgstr "ยกเลิกการแบนที่มีผลทั้งหมด ยกเว้นการแบนที่กำหนดให้มีผลจนกว่าจะถูกยกเลิก"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:80
@@ -1040,12 +1040,12 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:9
 #: modules/johncms/admin/templates/users/delete-dialog.twig:14
 msgid "Delete user"
-msgstr ""
+msgstr "ลบผู้ใช้"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:94
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:96
 msgid "User deleted"
-msgstr ""
+msgstr "ลบผู้ใช้แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:102
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:57
@@ -1057,138 +1057,138 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "User does not exists"
-msgstr ""
+msgstr "ไม่มีผู้ใช้นี้"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:103
 msgid "You cannot delete higher administration"
-msgstr ""
+msgstr "ลบผู้ดูแลระบบที่มีลำดับสูงกว่าไม่ได้"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:71
 #: modules/johncms/admin/templates/karma.twig:82
 #: modules/johncms/admin/templates/karma.twig:87
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:10
 msgid "Clear Karma"
-msgstr ""
+msgstr "ล้างคาร์มา"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:86
 msgid "Karma is cleared"
-msgstr ""
+msgstr "ล้างคาร์มาแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:50
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:69
 msgid "Registration is confirmed"
-msgstr ""
+msgstr "ยืนยันการลงทะเบียนแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:60
 msgid "The e-mail is confirmed"
-msgstr ""
+msgstr "ยืนยันอีเมลแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:79
 msgid "The account is not waiting for approval any more"
-msgstr ""
+msgstr "บัญชีไม่อยู่ในสถานะรออนุมัติแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:83
 msgid "Delete the registration"
-msgstr ""
+msgstr "ลบการลงทะเบียน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:84
 msgid "The account is removed for good. Nobody has let it in yet, so it leaves nothing behind."
-msgstr ""
+msgstr "บัญชีจะถูกลบอย่างถาวร บัญชีนี้ยังไม่ได้รับอนุมัติ จึงไม่มีข้อมูลที่บัญชีสร้างไว้ให้เก็บ"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:107
 msgid "Nobody is waiting for approval"
-msgstr ""
+msgstr "ไม่มีบัญชีที่รออนุมัติ"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:111
 msgid "Delete all registrations"
-msgstr ""
+msgstr "ลบการลงทะเบียนทั้งหมด"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:112
 #, php-format
 msgid "%d account waiting for approval is removed for good."
 msgid_plural "%d accounts waiting for approval are removed for good."
-msgstr[0] ""
+msgstr[0] "บัญชีที่รออนุมัติ %d บัญชีจะถูกลบอย่างถาวร"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:116
 #: modules/johncms/admin/templates/users/tabs.twig:22
 msgid "Delete all"
-msgstr ""
+msgstr "ลบทั้งหมด"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:123
 msgid "All unconfirmed registrations were removed"
-msgstr ""
+msgstr "นำการลงทะเบียนที่ยังไม่ได้ยืนยันออกทั้งหมดแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:134
 msgid "Nobody from this address is waiting for approval"
-msgstr ""
+msgstr "ไม่มีบัญชีจากที่อยู่นี้รออนุมัติ"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:138
 msgid "Delete the registrations from an address"
-msgstr ""
+msgstr "ลบการลงทะเบียนจากที่อยู่"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:140
 #, php-format
 msgid "%1$d account waiting for approval registered from %2$s is removed for good."
 msgid_plural "%1$d accounts waiting for approval registered from %2$s are removed for good."
-msgstr[0] ""
+msgstr[0] "บัญชีที่รออนุมัติ %1$d บัญชีซึ่งลงทะเบียนจาก %2$s จะถูกลบอย่างถาวร"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
 msgid "All unconfirmed registrations with selected IP were deleted"
-msgstr ""
+msgstr "ลบการลงทะเบียนที่ยังไม่ได้ยืนยันทั้งหมดจาก IP ที่เลือกแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:188
 msgid "Nothing to delete"
-msgstr ""
+msgstr "ไม่มีรายการให้ลบ"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:114
 msgid "User banned"
-msgstr ""
+msgstr "แบนผู้ใช้แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:121
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:124
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:50
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:46
 msgid "Lift the ban"
-msgstr ""
+msgstr "ยกเลิกการแบน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:122
 msgid "The ban ends now. Its record stays in the history."
-msgstr ""
+msgstr "การแบนจะสิ้นสุดทันที แต่รายการจะยังอยู่ในประวัติ"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:132
 msgid "Ban terminated"
-msgstr ""
+msgstr "ยกเลิกการแบนแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:139
 msgid "Delete the record of the ban"
-msgstr ""
+msgstr "ลบประวัติรายการแบน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:140
 msgid "The ban goes with its record in the history, and the karma it cost comes back."
-msgstr ""
+msgstr "ระบบจะลบการแบนพร้อมประวัติรายการนั้น และคืนคะแนนคาร์มาที่ถูกหัก"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:150
 msgid "Ban deleted"
-msgstr ""
+msgstr "ลบการแบนแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:157
 #: modules/johncms/admin/templates/user/bans.twig:21
 msgid "Clear the history"
-msgstr ""
+msgstr "ล้างประวัติ"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:158
 msgid "Every ban that has run out or was lifted goes, with the karma it cost. The bans in force stay."
-msgstr ""
+msgstr "ระบบจะลบการแบนที่หมดอายุหรือถูกยกเลิก พร้อมคืนคะแนนคาร์มาที่ถูกหัก การแบนที่ยังมีผลจะยังอยู่"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:160
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:23
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 msgid "Clear"
-msgstr ""
+msgstr "ล้าง"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:168
 msgid "Violations history cleared"
-msgstr ""
+msgstr "ล้างประวัติการละเมิดแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:223
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:225
@@ -1199,13 +1199,13 @@ msgstr ""
 #: modules/johncms/admin/templates/user/bans.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:41
 msgid "Ban"
-msgstr ""
+msgstr "การแบน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:312
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "You cannot change this account"
-msgstr ""
+msgstr "คุณเปลี่ยนแปลงบัญชีนี้ไม่ได้"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:322
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:325
@@ -1214,44 +1214,44 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:122
 #: modules/johncms/admin/templates/user/view.twig:69
 msgid "Bans"
-msgstr ""
+msgstr "การแบน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:59
 #: modules/johncms/admin/templates/users-cleanup.twig:74
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:10
 msgid "Delete inactive accounts"
-msgstr ""
+msgstr "ลบบัญชีที่ไม่ใช้งาน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:74
 #, php-format
 msgid "%d account deleted"
 msgid_plural "%d accounts deleted"
-msgstr[0] ""
+msgstr[0] "ลบแล้ว %d บัญชี"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:69
 msgid "The profile is saved"
-msgstr ""
+msgstr "บันทึกโปรไฟล์แล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:103
 msgid "The password is changed"
-msgstr ""
+msgstr "เปลี่ยนรหัสผ่านแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:116
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:76
 msgid "Reset settings"
-msgstr ""
+msgstr "รีเซ็ตการตั้งค่า"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:117
 msgid "The settings of the account and of its forum go back to the defaults."
-msgstr ""
+msgstr "การตั้งค่าบัญชีและเว็บบอร์ดของบัญชีจะกลับเป็นค่าเริ่มต้น"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:121
 msgid "Reset"
-msgstr ""
+msgstr "รีเซ็ต"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:145
 msgid "The settings are reset"
-msgstr ""
+msgstr "รีเซ็ตการตั้งค่าแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:155
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
@@ -1268,7 +1268,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:36
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:47
 msgid "Edit"
-msgstr ""
+msgstr "แก้ไข"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
@@ -1276,50 +1276,50 @@ msgstr ""
 #: modules/johncms/admin/templates/login.twig:34
 #: modules/johncms/admin/templates/mail-settings.twig:76
 msgid "Password"
-msgstr ""
+msgstr "รหัสผ่าน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:48
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:125
 msgid "Sessions"
-msgstr ""
+msgstr "เซสชัน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:67
 msgid "The session is closed"
-msgstr ""
+msgstr "ปิดเซสชันแล้ว"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:84
 #, php-format
 msgid "%d session is closed"
 msgid_plural "%d sessions are closed"
-msgstr[0] ""
+msgstr[0] "ปิดแล้ว %d เซสชัน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
-msgstr ""
+msgstr "รหัสความปลอดภัยไม่ถูกต้อง"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:72
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "ลองหลายครั้งเกินไป โปรดลองอีกครั้งในอีก %s"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:80
 msgid "Authorization failed"
-msgstr ""
+msgstr "เข้าสู่ระบบไม่สำเร็จ"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:92
 msgid "You have not entered login"
-msgstr ""
+msgstr "ยังไม่ได้กรอกชื่อผู้ใช้"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:96
 msgid "You have not entered password"
-msgstr ""
+msgstr "ยังไม่ได้กรอกรหัสผ่าน"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:110
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
+msgstr[0] "%d นาที"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:121
 #: modules/johncms/admin/src/Application/Middlewares/SuperAdminAccessMiddleware.php:55
@@ -1327,90 +1327,90 @@ msgstr[0] ""
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:7
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:6
 msgid "Access denied"
-msgstr ""
+msgstr "ไม่มีสิทธิ์เข้าถึง"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:175
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:176
 #: modules/johncms/admin/templates/login.twig:51
 msgid "Login"
-msgstr ""
+msgstr "เข้าสู่ระบบ"
 
 #: modules/johncms/admin/src/Application/Dashboard/PasswordGuessingAttentionProvider.php:41
 msgid "Addresses that may be guessing passwords"
-msgstr ""
+msgstr "ที่อยู่ที่อาจกำลังเดารหัสผ่าน"
 
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
 msgid "Users on registration"
-msgstr ""
+msgstr "ผู้ใช้ที่รออนุมัติการลงทะเบียน"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
-msgstr ""
+msgstr "ตัวจัดตารางงาน (cron) ยังไม่เคยทำงาน"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:45
 msgid "The task scheduler (cron) has stopped"
-msgstr ""
+msgstr "ตัวจัดตารางงาน (cron) หยุดทำงานแล้ว"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:53
 msgid "The disk is running out of space"
-msgstr ""
+msgstr "พื้นที่ดิสก์ใกล้เต็ม"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:36
 msgid "Critical system checks failed"
-msgstr ""
+msgstr "การตรวจสอบระบบที่สำคัญไม่ผ่าน"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:40
 msgid "System check recommendations"
-msgstr ""
+msgstr "คำแนะนำจากการตรวจสอบระบบ"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:44
 msgid "Some system checks could not be completed"
-msgstr ""
+msgstr "ตรวจสอบระบบบางรายการไม่เสร็จ"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:29
 msgid "registered visitors today"
-msgstr ""
+msgstr "ผู้เยี่ยมชมที่ลงทะเบียนแล้วในวันนี้"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:31
 msgid "users registered today"
-msgstr ""
+msgstr "ผู้ใช้ที่ลงทะเบียนวันนี้"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:30
 msgid "Find a user"
-msgstr ""
+msgstr "ค้นหาผู้ใช้"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:31
 msgid "Search by IP"
-msgstr ""
+msgstr "ค้นหาตาม IP"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:32
 msgid "Add an advertisement"
-msgstr ""
+msgstr "เพิ่มโฆษณา"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:33
 msgid "Site settings"
-msgstr ""
+msgstr "การตั้งค่าเว็บไซต์"
 
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:64
 msgid "Browsing as the user"
-msgstr ""
+msgstr "กำลังเรียกดูในฐานะผู้ใช้"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:41
 msgid "Open the report on the state of the installation"
-msgstr ""
+msgstr "เปิดรายงานสถานะการติดตั้ง"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:48
 msgid "Read the sign-in log"
-msgstr ""
+msgstr "อ่านบันทึกการเข้าสู่ระบบ"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
-msgstr ""
+msgstr "จัดการโฆษณา"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
-msgstr ""
+msgstr "สร้างแค็ตตาล็อกอีโมติคอนใหม่"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:38
 #: modules/johncms/admin/templates/auth-log/results.twig:32
@@ -1421,7 +1421,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:5
 #: modules/johncms/admin/templates/users/results.twig:25
 msgid "User"
-msgstr ""
+msgstr "ผู้ใช้"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:72
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:97
@@ -1431,54 +1431,54 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:21
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:24
 msgid "Any"
-msgstr ""
+msgstr "ทั้งหมด"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:78
 #: modules/johncms/admin/templates/auth-log/results.twig:31
 msgid "Event"
-msgstr ""
+msgstr "เหตุการณ์"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:87
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:200
 msgid "Any time"
-msgstr ""
+msgstr "ทุกช่วงเวลา"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:88
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:188
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:201
 msgid "In the last 24 hours"
-msgstr ""
+msgstr "ในช่วง 24 ชั่วโมงที่ผ่านมา"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:89
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:189
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:202
 msgid "In the last 7 days"
-msgstr ""
+msgstr "ในช่วง 7 วันที่ผ่านมา"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:90
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:203
 msgid "In the last 30 days"
-msgstr ""
+msgstr "ในช่วง 30 วันที่ผ่านมา"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:99
 msgid "Period"
-msgstr ""
+msgstr "ช่วงเวลา"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:74
 msgid "Banned now"
-msgstr ""
+msgstr "กำลังถูกแบน"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:75
 msgid "Every offender"
-msgstr ""
+msgstr "ผู้ละเมิดทั้งหมด"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:103
 msgid "Kind"
-msgstr ""
+msgstr "ประเภท"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:53
 msgid "Violations history"
-msgstr ""
+msgstr "ประวัติการละเมิด"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:54
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:50
@@ -1486,101 +1486,101 @@ msgstr ""
 #: modules/johncms/admin/templates/user/edit.twig:50
 #: modules/johncms/admin/templates/user/view.twig:106
 msgid "Profile"
-msgstr ""
+msgstr "โปรไฟล์"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:33
 #: modules/johncms/admin/templates/ads.twig:107
 #: modules/johncms/admin/templates/reaction-row.twig:14
 msgid "Move up"
-msgstr ""
+msgstr "เลื่อนขึ้น"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:36
 #: modules/johncms/admin/templates/ads.twig:110
 #: modules/johncms/admin/templates/reaction-row.twig:17
 msgid "Move down"
-msgstr ""
+msgstr "เลื่อนลง"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn off"
-msgstr ""
+msgstr "ปิดใช้งาน"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn on"
-msgstr ""
+msgstr "เปิดใช้งาน"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:61
 msgid "On every page"
-msgstr ""
+msgstr "ทุกหน้า"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:63
 msgid "Only on the homepage"
-msgstr ""
+msgstr "เฉพาะหน้าแรก"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:64
 msgid "On every page, its own code on the homepage"
-msgstr ""
+msgstr "ทุกหน้า โดยใช้โค้ดเฉพาะสำหรับหน้าแรก"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:32
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:79
 msgid "Invalid IP"
-msgstr ""
+msgstr "IP ไม่ถูกต้อง"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:48
 msgid "First IP is entered incorrectly"
-msgstr ""
+msgstr "กรอก IP แรกไม่ถูกต้อง"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:56
 msgid "Second IP is entered incorrectly"
-msgstr ""
+msgstr "กรอก IP ที่สองไม่ถูกต้อง"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:31
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch on"
-msgstr ""
+msgstr "เปิดใช้งาน"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:34
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch off"
-msgstr ""
+msgstr "ปิดใช้งาน"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:37
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Update"
-msgstr ""
+msgstr "อัปเดต"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:40
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/reaction-row.twig:20
 msgid "Remove"
-msgstr ""
+msgstr "นำออก"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:61
 msgid "Switched on"
-msgstr ""
+msgstr "เปิดใช้งานแล้ว"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:62
 msgid "Switched off"
-msgstr ""
+msgstr "ปิดใช้งานแล้ว"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:63
 msgid "Not installed"
-msgstr ""
+msgstr "ยังไม่ได้ติดตั้ง"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:64
 msgid "Broken"
-msgstr ""
+msgstr "ทำงานไม่ได้"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:65
 msgid "Incompatible"
-msgstr ""
+msgstr "เข้ากันไม่ได้"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:66
 msgid "Installation unfinished"
-msgstr ""
+msgstr "การติดตั้งยังไม่เสร็จ"
 
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:58
 msgid "Everybody signed in"
-msgstr ""
+msgstr "ทุกคนที่เข้าสู่ระบบ"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
@@ -1589,76 +1589,76 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:47
 #: modules/johncms/downloads/templates/admin/files.twig:27
 msgid "Open on the site"
-msgstr ""
+msgstr "เปิดบนเว็บไซต์"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:83
 msgid "Browse as this user"
-msgstr ""
+msgstr "เรียกดูในฐานะผู้ใช้นี้"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:94
 msgid "Remove IP"
-msgstr ""
+msgstr "นำ IP ออก"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:109
 msgid "Approve"
-msgstr ""
+msgstr "อนุมัติ"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:121
 msgid "Confirm the e-mail"
-msgstr ""
+msgstr "ยืนยันอีเมล"
 
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:50
 msgid "Delete the record"
-msgstr ""
+msgstr "ลบรายการ"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:112
 msgid "Overview"
-msgstr ""
+msgstr "ภาพรวม"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:187
 msgid "Unknown"
-msgstr ""
+msgstr "ไม่ทราบ"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:195
 #, php-format
 msgid "Through %s"
-msgstr ""
+msgstr "ผ่าน %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:196
 #, php-format
 msgid "API: %s"
-msgstr ""
+msgstr "API: %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:197
 msgid "Registration form"
-msgstr ""
+msgstr "แบบฟอร์มลงทะเบียน"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
 msgid "Installer"
-msgstr ""
+msgstr "ตัวติดตั้ง"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:43
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:20
 #: modules/johncms/admin/templates/user/view.twig:50
 #: modules/johncms/admin/templates/users/results.twig:26
 msgid "Activity"
-msgstr ""
+msgstr "กิจกรรม"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:44
 #: modules/johncms/admin/templates/settings.twig:142
 #: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:6
 #: modules/johncms/admin/templates/users/results.twig:29
 msgid "Registration"
-msgstr ""
+msgstr "การลงทะเบียน"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:116
 #: modules/johncms/admin/templates/style-guide/examples/pills.twig:3
 msgid "All"
-msgstr ""
+msgstr "ทั้งหมด"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:117
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:4
@@ -1666,13 +1666,13 @@ msgstr ""
 #: modules/johncms/admin/templates/users.twig:29
 #: modules/johncms/admin/templates/users/results.twig:62
 msgid "Awaiting approval"
-msgstr ""
+msgstr "รออนุมัติ"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:124
 #: modules/johncms/admin/templates/user/view.twig:29
 #: modules/johncms/admin/templates/users/results.twig:64
 msgid "E-mail not confirmed"
-msgstr ""
+msgstr "ยังไม่ได้ยืนยันอีเมล"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:127
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:10
@@ -1685,14 +1685,14 @@ msgstr ""
 #: modules/johncms/admin/templates/users.twig:30
 #: modules/johncms/admin/templates/users/results.twig:66
 msgid "Banned"
-msgstr ""
+msgstr "ถูกแบน"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:149
 #: modules/johncms/admin/templates/style-guide/examples/filter-chips.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:16
 msgid "Staff"
-msgstr ""
+msgstr "ทีมงาน"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:156
 #: modules/johncms/admin/templates/roles.twig:29
@@ -1700,7 +1700,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:11
 #: modules/johncms/admin/templates/user-roles.twig:35
 msgid "Role"
-msgstr ""
+msgstr "บทบาท"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:187
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:3
@@ -1708,187 +1708,187 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:41
 #: modules/johncms/admin/templates/users.twig:27
 msgid "Online now"
-msgstr ""
+msgstr "กำลังออนไลน์"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:190
 msgid "Not seen for half a year"
-msgstr ""
+msgstr "ไม่ได้เข้ามาครึ่งปีแล้ว"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:204
 msgid "In the last year"
-msgstr ""
+msgstr "ในช่วงหนึ่งปีที่ผ่านมา"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Free disk space"
-msgstr ""
+msgstr "พื้นที่ดิสก์ว่าง"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:34
 #, php-format
 msgid "Free space: %s"
-msgstr ""
+msgstr "พื้นที่ว่าง: %s"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:38
 #, php-format
 msgid "Keep at least %d%% of the filesystem free for uploads, cache and logs."
-msgstr ""
+msgstr "เว้นพื้นที่ว่างอย่างน้อย %d%% ของระบบไฟล์สำหรับไฟล์อัปโหลด แคช และบันทึก"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 #: modules/johncms/admin/templates/dashboard/system.twig:17
 msgid "Task scheduler (cron)"
-msgstr ""
+msgstr "ตัวจัดตารางงาน (cron)"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:35
 msgid "Never run"
-msgstr ""
+msgstr "ยังไม่เคยทำงาน"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:38
 #, php-format
 msgid "Cron should run php system/bin/console schedule:run every minute. A heartbeat older than %d minutes means background tasks may have stopped."
-msgstr ""
+msgstr "Cron ควรเรียกใช้ php system/bin/console schedule:run ทุกนาที หากสัญญาณการทำงานล่าสุดเก่ากว่า %d นาที งานเบื้องหลังอาจหยุดทำงานแล้ว"
 
 #: modules/johncms/admin/src/Application/UseCases/ChangeUserPasswordUseCase.php:45
 msgid "The password confirmation you entered is wrong"
-msgstr ""
+msgstr "รหัสผ่านที่กรอกเพื่อยืนยันไม่ตรงกัน"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:43
 msgid "You cannot manage a role that outranks your own"
-msgstr ""
+msgstr "จัดการบทบาทที่อยู่สูงกว่าบทบาทของคุณไม่ได้"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:47
 msgid "You cannot place a role above your own"
-msgstr ""
+msgstr "กำหนดบทบาทให้อยู่สูงกว่าบทบาทของคุณไม่ได้"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureUserRoleAccessUseCase.php:30
 msgid "You cannot change the roles of somebody who outranks you"
-msgstr ""
+msgstr "เปลี่ยนบทบาทของผู้ที่มีลำดับสูงกว่าคุณไม่ได้"
 
 #: modules/johncms/admin/src/Application/UseCases/GetAuthLogUseCase.php:101
 #, php-format
 msgid "Service: %s"
-msgstr ""
+msgstr "บริการ: %s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
-msgstr ""
+msgstr "ต้องการลบลิงก์จริงหรือไม่"
 
 #: modules/johncms/admin/templates/ad-form.twig:48
 #: modules/johncms/admin/templates/ads.twig:54
 msgid "Link"
-msgstr ""
+msgstr "ลิงก์"
 
 #: modules/johncms/admin/templates/ad-form.twig:51
 msgid "Address"
-msgstr ""
+msgstr "ที่อยู่"
 
 #: modules/johncms/admin/templates/ad-form.twig:56
 #: modules/johncms/admin/templates/settings.twig:103
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:10
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:20
 msgid "Title"
-msgstr ""
+msgstr "ชื่อเรื่อง"
 
 #: modules/johncms/admin/templates/ad-form.twig:59
 msgid "Several titles separated by | are shown in turn, one per page view."
-msgstr ""
+msgstr "หากมีหลายชื่อคั่นด้วย | ระบบจะสลับแสดงทีละชื่อต่อการเปิดดูหน้า"
 
 #: modules/johncms/admin/templates/ad-form.twig:62
 msgid "Color"
-msgstr ""
+msgstr "สี"
 
 #: modules/johncms/admin/templates/ad-form.twig:65
 msgid "Pick a color"
-msgstr ""
+msgstr "เลือกสี"
 
 #: modules/johncms/admin/templates/ad-form.twig:70
 msgid "Six hexadecimal digits. Leave it empty to keep the color of the theme."
-msgstr ""
+msgstr "เลขฐานสิบหกหกหลัก เว้นว่างเพื่อใช้สีของธีม"
 
 #: modules/johncms/admin/templates/ad-form.twig:76
 #: modules/johncms/admin/templates/ads.twig:56
 #: modules/johncms/admin/templates/ads.twig:78
 #: modules/johncms/admin/templates/mention-settings.twig:32
 msgid "Limits"
-msgstr ""
+msgstr "ขีดจำกัด"
 
 #: modules/johncms/admin/templates/ad-form.twig:80
 msgid "Hits"
-msgstr ""
+msgstr "จำนวนคลิก"
 
 #: modules/johncms/admin/templates/ad-form.twig:82
 msgid "The link is hidden after this many clicks. 0 means no limit."
-msgstr ""
+msgstr "ลิงก์จะถูกซ่อนเมื่อมีคนคลิกครบตามจำนวนนี้ ค่า 0 หมายถึงไม่จำกัด"
 
 #: modules/johncms/admin/templates/ad-form.twig:85
 msgid "Days"
-msgstr ""
+msgstr "วัน"
 
 #: modules/johncms/admin/templates/ad-form.twig:87
 msgid "The link is hidden this many days after it was added. 0 means no limit."
-msgstr ""
+msgstr "ลิงก์จะถูกซ่อนเมื่อครบจำนวนวันนี้หลังจากเพิ่ม ค่า 0 หมายถึงไม่จำกัด"
 
 #: modules/johncms/admin/templates/ad-form.twig:92
 msgid "Direct Link"
-msgstr ""
+msgstr "ลิงก์โดยตรง"
 
 #: modules/johncms/admin/templates/ad-form.twig:93
 msgid "The link leads straight to the address: its clicks are not counted and the hit limit does not apply."
-msgstr ""
+msgstr "ลิงก์จะเปิดที่อยู่ปลายทางโดยตรง ระบบจะไม่นับคลิกและไม่ใช้ขีดจำกัดจำนวนคลิก"
 
 #: modules/johncms/admin/templates/ad-form.twig:101
 #: modules/johncms/admin/templates/counter-form.twig:59
 #: modules/johncms/admin/templates/counter-form.twig:67
 msgid "Preview"
-msgstr ""
+msgstr "ตัวอย่าง"
 
 #: modules/johncms/admin/templates/ad-form.twig:106
 msgid "Title of the link"
-msgstr ""
+msgstr "ชื่อของลิงก์"
 
 #: modules/johncms/admin/templates/ad-form.twig:108
 msgid "This is how the link looks on the site; the colors of the theme may differ."
-msgstr ""
+msgstr "นี่คือตัวอย่างลิงก์บนเว็บไซต์ สีอาจแตกต่างไปตามธีม"
 
 #: modules/johncms/admin/templates/ad-form.twig:115
 msgid "Who sees it"
-msgstr ""
+msgstr "ผู้ที่มองเห็น"
 
 #: modules/johncms/admin/templates/ad-form.twig:122
 msgid "Place on the page"
-msgstr ""
+msgstr "ตำแหน่งบนหน้า"
 
 #: modules/johncms/admin/templates/ad-form.twig:129
 msgid "Pages"
-msgstr ""
+msgstr "หน้า"
 
 #: modules/johncms/admin/templates/ad-form.twig:136
 msgid "Styling links"
-msgstr ""
+msgstr "รูปแบบลิงก์"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Bold"
-msgstr ""
+msgstr "ตัวหนา"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Italic"
-msgstr ""
+msgstr "ตัวเอียง"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Underline"
-msgstr ""
+msgstr "ขีดเส้นใต้"
 
 #: modules/johncms/admin/templates/ads.twig:40
 #: modules/johncms/admin/templates/external-providers.twig:22
 msgid "The list is empty"
-msgstr ""
+msgstr "ไม่มีรายการ"
 
 #: modules/johncms/admin/templates/ads.twig:41
 msgid "There are no links in this place yet."
-msgstr ""
+msgstr "ยังไม่มีลิงก์ในตำแหน่งนี้"
 
 #: modules/johncms/admin/templates/ads.twig:55
 #: modules/johncms/admin/templates/ads.twig:74
 msgid "Shown to"
-msgstr ""
+msgstr "แสดงแก่"
 
 #: modules/johncms/admin/templates/ads.twig:57
 #: modules/johncms/admin/templates/ads.twig:92
@@ -1899,7 +1899,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/edit.twig:65
 #: modules/johncms/admin/templates/users/results.twig:27
 msgid "Status"
-msgstr ""
+msgstr "สถานะ"
 
 #: modules/johncms/admin/templates/ads.twig:58
 #: modules/johncms/admin/templates/ads.twig:121
@@ -1920,139 +1920,139 @@ msgstr ""
 #: modules/johncms/admin/templates/users/results.twig:33
 #: modules/johncms/admin/templates/users/results.twig:94
 msgid "Actions"
-msgstr ""
+msgstr "การดำเนินการ"
 
 #: modules/johncms/admin/templates/ads.twig:81
 msgid "Hits are not counted"
-msgstr ""
+msgstr "ไม่นับจำนวนคลิก"
 
 #: modules/johncms/admin/templates/ads.twig:83
 msgid "%1$s of %2$s hit"
 msgid_plural "%1$s of %2$s hits"
-msgstr[0] ""
+msgstr[0] "%1$s จาก %2$s คลิก"
 
 #: modules/johncms/admin/templates/ads.twig:85
 msgid "%s hit"
 msgid_plural "%s hits"
-msgstr[0] ""
+msgstr[0] "%s คลิก"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Ends: %s"
-msgstr ""
+msgstr "สิ้นสุด: %s"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Started: %s"
-msgstr ""
+msgstr "เริ่ม: %s"
 
 #: modules/johncms/admin/templates/ads.twig:94
 msgid "Shown"
-msgstr ""
+msgstr "แสดงอยู่"
 
 #: modules/johncms/admin/templates/ads.twig:96
 msgid "Limit reached"
-msgstr ""
+msgstr "ถึงขีดจำกัดแล้ว"
 
 #: modules/johncms/admin/templates/ads.twig:98
 msgid "Hidden"
-msgstr ""
+msgstr "ซ่อนอยู่"
 
 #: modules/johncms/admin/templates/ads.twig:113
 msgid "Hide"
-msgstr ""
+msgstr "ซ่อน"
 
 #: modules/johncms/admin/templates/ads.twig:115
 msgid "Show"
-msgstr ""
+msgstr "แสดง"
 
 #: modules/johncms/admin/templates/ads.twig:118
 msgid "Start over"
-msgstr ""
+msgstr "เริ่มนับใหม่"
 
 #: modules/johncms/admin/templates/ads.twig:129
 #: modules/johncms/admin/templates/counters.twig:73
 #: modules/johncms/admin/templates/modules.twig:122
 msgid "Total:"
-msgstr ""
+msgstr "ทั้งหมด:"
 
 #: modules/johncms/admin/templates/antiflood.twig:20
 msgid "The antiflood makes a visitor wait between two posts. The delay is different by day and by night, and the mode decides which of them applies."
-msgstr ""
+msgstr "การป้องกันสแปมกำหนดให้ผู้เยี่ยมชมรอก่อนโพสต์ครั้งถัดไป เวลาหน่วงกลางวันและกลางคืนแตกต่างกัน และโหมดจะกำหนดว่าจะใช้ค่าใด"
 
 #: modules/johncms/admin/templates/antiflood.twig:29
 msgid "Operation mode"
-msgstr ""
+msgstr "โหมดการทำงาน"
 
 #: modules/johncms/admin/templates/antiflood.twig:49
 msgid "Time limit"
-msgstr ""
+msgstr "ขีดจำกัดเวลา"
 
 #: modules/johncms/admin/templates/antiflood.twig:60
 msgid "seconds"
-msgstr ""
+msgstr "วินาที"
 
 #: modules/johncms/admin/templates/antiflood.twig:62
 msgid "From %d to %d seconds"
-msgstr ""
+msgstr "ตั้งแต่ %d ถึง %d วินาที"
 
 #: modules/johncms/admin/templates/antiflood.twig:68
 msgid "The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here."
-msgstr ""
+msgstr "ทีมงานที่มีสิทธิ์โพสต์ได้โดยไม่ต้องรอจนครบเวลาจะรอเพียงไม่กี่วินาที ไม่ว่าจะตั้งค่าอะไรไว้ที่นี่"
 
 #: modules/johncms/admin/templates/antiflood.twig:75
 msgid "Day mode"
-msgstr ""
+msgstr "โหมดกลางวัน"
 
 #: modules/johncms/admin/templates/antiflood.twig:76
 msgid "For the \"Day / Night\" mode"
-msgstr ""
+msgstr "สำหรับโหมด “กลางวัน / กลางคืน”"
 
 #: modules/johncms/admin/templates/antiflood.twig:80
 msgid "Beginning of day"
-msgstr ""
+msgstr "เริ่มช่วงกลางวัน"
 
 #: modules/johncms/admin/templates/antiflood.twig:81
 msgid "End of day"
-msgstr ""
+msgstr "สิ้นสุดช่วงกลางวัน"
 
 #: modules/johncms/admin/templates/antiflood.twig:89
 msgid "From %d:00 to %d:00"
-msgstr ""
+msgstr "จาก %d:00 ถึง %d:00"
 
 #: modules/johncms/admin/templates/auth-log.twig:22
 msgid "Search the log"
-msgstr ""
+msgstr "ค้นหาในบันทึก"
 
 #: modules/johncms/admin/templates/auth-log.twig:23
 msgid "Nickname, ID or IP"
-msgstr ""
+msgstr "ชื่อเล่น, ID หรือ IP"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:22
 msgid "Nothing in the log"
-msgstr ""
+msgstr "ไม่มีรายการในบันทึก"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:23
 #: modules/johncms/admin/templates/bans/results.twig:17
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:5
 #: modules/johncms/admin/templates/users/results.twig:18
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "เปลี่ยนคำค้นหาหรือรีเซ็ตตัวกรอง"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
 #: modules/johncms/admin/templates/settings.twig:160
 msgid "Time"
-msgstr ""
+msgstr "เวลา"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:33
 msgid "Performed by"
-msgstr ""
+msgstr "ดำเนินการโดย"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:35
 msgid "Details"
-msgstr ""
+msgstr "รายละเอียด"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:58
 msgid "Everything from this address"
-msgstr ""
+msgstr "กิจกรรมทั้งหมดจากที่อยู่นี้"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
@@ -2062,577 +2062,577 @@ msgstr ""
 #: modules/johncms/admin/templates/users/results.twig:103
 #: modules/johncms/downloads/templates/admin/files/results.twig:182
 msgid "Found: %s"
-msgstr ""
+msgstr "พบ: %s"
 
 #: modules/johncms/admin/templates/bans.twig:37
 msgid "Search the banned"
-msgstr ""
+msgstr "ค้นหาผู้ที่ถูกแบน"
 
 #: modules/johncms/admin/templates/bans.twig:38
 msgid "Nickname or ID"
-msgstr ""
+msgstr "ชื่อเล่นหรือ ID"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
 msgid "Unban all"
-msgstr ""
+msgstr "ยกเลิกการแบนทั้งหมด"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
 msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
-msgstr ""
+msgstr "การแบนที่มีผลจะสิ้นสุดทันที ยกเว้นการแบนที่มีผลจนกว่าจะถูกยกเลิก ประวัติการละเมิดจะยังอยู่"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:25
 msgid "Clear Ban database"
-msgstr ""
+msgstr "ล้างฐานข้อมูลการแบน"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:26
 msgid "Every ban ends and the history of violations is deleted for good. The karma the bans cost comes back."
-msgstr ""
+msgstr "การแบนทั้งหมดจะสิ้นสุดและประวัติการละเมิดจะถูกลบอย่างถาวร ระบบจะคืนคะแนนคาร์มาที่ถูกหักจากการแบน"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:34
 msgid "Grant the amnesty"
-msgstr ""
+msgstr "ยกเว้นโทษแบน"
 
 #: modules/johncms/admin/templates/bans/results.twig:16
 msgid "Nobody is banned"
-msgstr ""
+msgstr "ไม่มีใครถูกแบน"
 
 #: modules/johncms/admin/templates/bans/results.twig:26
 #: modules/johncms/admin/templates/user/ban-dialog.twig:59
 #: modules/johncms/admin/templates/user/bans.twig:42
 msgid "Reason"
-msgstr ""
+msgstr "เหตุผล"
 
 #: modules/johncms/admin/templates/bans/results.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:43
 msgid "Given"
-msgstr ""
+msgstr "เริ่มแบนเมื่อ"
 
 #: modules/johncms/admin/templates/bans/results.twig:28
 msgid "Violations"
-msgstr ""
+msgstr "การละเมิด"
 
 #: modules/johncms/admin/templates/bans/results.twig:48
 #: modules/johncms/admin/templates/user/bans.twig:54
 msgid "%s left"
-msgstr ""
+msgstr "เหลือ %s"
 
 #: modules/johncms/admin/templates/bans/results.twig:51
 #: modules/johncms/admin/templates/user/bans.twig:57
 #: modules/johncms/admin/templates/user/view.twig:82
 #: modules/johncms/admin/templates/users/results.twig:67
 msgid "until %s"
-msgstr ""
+msgstr "ถึง %s"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:61
 msgid "Pick the captcha the forms of the site ask for; fill in the keys of a service before picking it."
-msgstr ""
+msgstr "เลือกแคปต์ชาที่จะใช้กับแบบฟอร์มของเว็บไซต์ กรอกคีย์บริการก่อนเลือกใช้บริการนั้น"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:79
 msgid "Captcha services"
-msgstr ""
+msgstr "บริการแคปต์ชา"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:80
 msgid "Each needs the keys it gives in its own panel."
-msgstr ""
+msgstr "แต่ละบริการต้องใช้คีย์ที่ได้รับจากแผงของบริการนั้น"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:26
 msgid "In use"
-msgstr ""
+msgstr "กำลังใช้งาน"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:28
 #: modules/johncms/admin/templates/external-providers.twig:40
 msgid "Not configured"
-msgstr ""
+msgstr "ยังไม่ได้ตั้งค่า"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:37
 msgid "This provider is not configured yet. Until it is, the forms fall back to the picture with a code."
-msgstr ""
+msgstr "ยังไม่ได้ตั้งค่าผู้ให้บริการรายนี้ แบบฟอร์มจะใช้รูปภาพพร้อมรหัสไปก่อน"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:50
 msgid "Nothing to set up."
-msgstr ""
+msgstr "ไม่มีสิ่งที่ต้องตั้งค่า"
 
 #: modules/johncms/admin/templates/comments.twig:11
 msgid "Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed."
-msgstr ""
+msgstr "แสดงความคิดเห็นต่อไฟล์ บทความ รูปภาพ และข่าว โดยเรียงจากใหม่ไปเก่า เปิดความคิดเห็นเพื่อไปยังตำแหน่งบนเว็บไซต์ที่ตอบกลับหรือนำออกได้"
 
 #: modules/johncms/admin/templates/comments.twig:23
 #: modules/johncms/admin/templates/index.twig:87
 msgid "No comments yet"
-msgstr ""
+msgstr "ยังไม่มีความคิดเห็น"
 
 #: modules/johncms/admin/templates/comments.twig:24
 #: modules/johncms/admin/templates/index.twig:88
 msgid "Only the comments of the sections you moderate are shown here."
-msgstr ""
+msgstr "ที่นี่แสดงเฉพาะความคิดเห็นจากหมวดที่คุณดูแล"
 
 #: modules/johncms/admin/templates/comments/item.twig:14
 msgid "Deleted account"
-msgstr ""
+msgstr "บัญชีที่ถูกลบ"
 
 #: modules/johncms/admin/templates/comments/item.twig:22
 msgid "Open the comments"
-msgstr ""
+msgstr "เปิดความคิดเห็น"
 
 #: modules/johncms/admin/templates/components/settings-field.twig:27
 #: modules/johncms/admin/templates/external-providers.twig:69
 msgid "Saved. Fill in to replace."
-msgstr ""
+msgstr "บันทึกแล้ว กรอกค่าใหม่เพื่อแทนที่"
 
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:16
 msgid "The code of the counter is removed from every page of the site."
-msgstr ""
+msgstr "ระบบจะนำโค้ดตัวนับออกจากทุกหน้าของเว็บไซต์"
 
 #: modules/johncms/admin/templates/counter-form.twig:35
 #: modules/johncms/admin/templates/counters.twig:38
 msgid "Counter"
-msgstr ""
+msgstr "ตัวนับ"
 
 #: modules/johncms/admin/templates/counter-form.twig:38
 #: modules/johncms/admin/templates/user/edit.twig:52
 #: modules/johncms/admin/templates/user/view.twig:109
 msgid "Name"
-msgstr ""
+msgstr "ชื่อ"
 
 #: modules/johncms/admin/templates/counter-form.twig:39
 msgid "Yandex Metrica"
-msgstr ""
+msgstr "Yandex Metrica"
 
 #: modules/johncms/admin/templates/counter-form.twig:41
 msgid "Seen only in the panel."
-msgstr ""
+msgstr "แสดงเฉพาะในแผงผู้ดูแลระบบ"
 
 #: modules/johncms/admin/templates/counter-form.twig:44
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Code"
-msgstr ""
+msgstr "โค้ด"
 
 #: modules/johncms/admin/templates/counter-form.twig:47
 msgid "Paste the code as the analytics service gives it. It is printed at the bottom of the page as it is."
-msgstr ""
+msgstr "วางโค้ดตามที่ได้รับจากบริการวิเคราะห์ ระบบจะใส่โค้ดไว้ท้ายหน้าตามที่กรอก"
 
 #: modules/johncms/admin/templates/counter-form.twig:50
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Second code"
-msgstr ""
+msgstr "โค้ดชุดที่สอง"
 
 #: modules/johncms/admin/templates/counter-form.twig:52
 msgid "Needed only when the homepage has its own code: the first code goes there, this one on the other pages."
-msgstr ""
+msgstr "จำเป็นเฉพาะเมื่อหน้าแรกมีโค้ดแยกต่างหาก โค้ดชุดแรกใช้บนหน้าแรก โค้ดชุดนี้ใช้บนหน้าอื่น"
 
 #: modules/johncms/admin/templates/counter-form.twig:72
 msgid "The saved code, run apart from the panel. A counter that only sends statistics shows nothing here."
-msgstr ""
+msgstr "โค้ดที่บันทึกไว้จะทำงานแยกจากแผงผู้ดูแลระบบ ตัวนับที่ส่งแต่ข้อมูลสถิติจะไม่แสดงอะไรที่นี่"
 
 #: modules/johncms/admin/templates/counter-form.twig:80
 msgid "Showing"
-msgstr ""
+msgstr "กำลังแสดง"
 
 #: modules/johncms/admin/templates/counter-form.twig:84
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Enabled"
-msgstr ""
+msgstr "เปิดใช้งาน"
 
 #: modules/johncms/admin/templates/counter-form.twig:88
 msgid "Load only after cookie consent"
-msgstr ""
+msgstr "โหลดหลังได้รับความยินยอมเกี่ยวกับคุกกี้เท่านั้น"
 
 #: modules/johncms/admin/templates/counter-form.twig:89
 msgid "The code runs only after the visitor accepts the cookie banner."
-msgstr ""
+msgstr "โค้ดจะทำงานหลังจากผู้เยี่ยมชมยอมรับแบนเนอร์คุกกี้แล้ว"
 
 #: modules/johncms/admin/templates/counter-form.twig:93
 msgid "The cookie banner is turned off: nobody can accept it, so a counter waiting for the consent never loads."
-msgstr ""
+msgstr "แบนเนอร์คุกกี้ปิดอยู่ ผู้เยี่ยมชมจึงให้ความยินยอมไม่ได้ และตัวนับที่รอความยินยอมจะไม่โหลด"
 
 #: modules/johncms/admin/templates/counter-form.twig:101
 #: modules/johncms/admin/templates/counters.twig:39
 msgid "Where"
-msgstr ""
+msgstr "ตำแหน่ง"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The code on every page"
-msgstr ""
+msgstr "ใช้โค้ดเดียวทุกหน้า"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The usual choice for an analytics service."
-msgstr ""
+msgstr "ตัวเลือกทั่วไปสำหรับบริการวิเคราะห์"
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "Its own code on the homepage"
-msgstr ""
+msgstr "ใช้โค้ดแยกสำหรับหน้าแรก"
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "The first code on the homepage, the second on the other pages. Without the second code the counter is only on the homepage."
-msgstr ""
+msgstr "โค้ดชุดแรกใช้บนหน้าแรก โค้ดชุดที่สองใช้บนหน้าอื่น หากไม่มีโค้ดชุดที่สอง ตัวนับจะอยู่เฉพาะหน้าแรก"
 
 #: modules/johncms/admin/templates/counter-form.twig:108
 msgid "The second code on every page"
-msgstr ""
+msgstr "ใช้โค้ดชุดที่สองทุกหน้า"
 
 #: modules/johncms/admin/templates/counters.twig:24
 msgid "There are no counters yet"
-msgstr ""
+msgstr "ยังไม่มีตัวนับ"
 
 #: modules/johncms/admin/templates/counters.twig:25
 msgid "A counter is the code of an analytics service, such as Yandex Metrica or Google Analytics, printed at the bottom of every page."
-msgstr ""
+msgstr "ตัวนับคือโค้ดจากบริการวิเคราะห์ เช่น Yandex Metrica หรือ Google Analytics ซึ่งใส่ไว้ที่ด้านล่างของทุกหน้า"
 
 #: modules/johncms/admin/templates/counters.twig:52
 msgid "After the cookie consent"
-msgstr ""
+msgstr "หลังได้รับความยินยอมเกี่ยวกับคุกกี้"
 
 #: modules/johncms/admin/templates/counters.twig:59
 msgid "On"
-msgstr ""
+msgstr "เปิด"
 
 #: modules/johncms/admin/templates/counters.twig:61
 msgid "Off"
-msgstr ""
+msgstr "ปิด"
 
 #: modules/johncms/admin/templates/counters.twig:74
 msgid "The site prints the counters in this order."
-msgstr ""
+msgstr "เว็บไซต์จะใส่ตัวนับตามลำดับนี้"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:18
 #: modules/johncms/admin/templates/dashboard/metric.twig:29
 msgid "The day before: %d"
-msgstr ""
+msgstr "วันก่อน: %d"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:23
 msgid "as the day before"
-msgstr ""
+msgstr "เท่ากับวันก่อน"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:41
 msgid "Over %d days: from %d to %d a day"
-msgstr ""
+msgstr "ในช่วง %d วัน: วันละ %d ถึง %d"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:12
 msgid "Security"
-msgstr ""
+msgstr "ความปลอดภัย"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:21
 msgid "Failed sign-ins today"
-msgstr ""
+msgstr "การเข้าสู่ระบบที่ไม่สำเร็จวันนี้"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:27
 msgid "Active bans"
-msgstr ""
+msgstr "การแบนที่มีผลอยู่"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:28
 msgid "Bans issued today"
-msgstr ""
+msgstr "การแบนที่ออกวันนี้"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:32
 msgid "Refused most often today"
-msgstr ""
+msgstr "ถูกปฏิเสธบ่อยที่สุดวันนี้"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:38
 msgid "Refused attempts"
-msgstr ""
+msgstr "ครั้งที่ถูกปฏิเสธ"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:46
 msgid "No sign-in was refused."
-msgstr ""
+msgstr "ไม่มีการเข้าสู่ระบบที่ถูกปฏิเสธ"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:49
 msgid "Staff sign-ins"
-msgstr ""
+msgstr "การเข้าสู่ระบบของทีมงาน"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:62
 msgid "Nobody of the staff has signed in yet."
-msgstr ""
+msgstr "ยังไม่มีทีมงานเข้าสู่ระบบ"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:20
 msgid "Runs"
-msgstr ""
+msgstr "กำลังทำงาน"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:22
 msgid "Has never run"
-msgstr ""
+msgstr "ยังไม่เคยทำงาน"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:24
 msgid "Stopped"
-msgstr ""
+msgstr "หยุดทำงานแล้ว"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 #: modules/johncms/admin/templates/maintenance.twig:50
 msgid "Last run"
-msgstr ""
+msgstr "ทำงานล่าสุด"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 msgid "never"
-msgstr ""
+msgstr "ไม่เคย"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:30
 msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:"
-msgstr ""
+msgstr "การส่งอีเมล การล้างข้อมูล และงานในแผงผู้ดูแลระบบกำลังรอตัวจัดตารางงาน เพิ่มบรรทัดนี้ใน crontab ของเซิร์ฟเวอร์:"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:32
 msgid "How to set up the scheduler"
-msgstr ""
+msgstr "วิธีตั้งค่าตัวจัดตารางงาน"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:39
 msgid "Versions"
-msgstr ""
+msgstr "เวอร์ชัน"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:44
 msgid "Database"
-msgstr ""
+msgstr "ฐานข้อมูล"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:51
 #: modules/johncms/admin/templates/dashboard/system.twig:56
 msgid "Disk"
-msgstr ""
+msgstr "ดิสก์"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:59
 msgid "%s free of %s"
-msgstr ""
+msgstr "ว่าง %s จาก %s"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:61
 msgid "The host does not tell."
-msgstr ""
+msgstr "โฮสต์ไม่ได้ระบุข้อมูล"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:68
 msgid "Cache and logs"
-msgstr ""
+msgstr "แคชและบันทึก"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:71
 msgid "Cache"
-msgstr ""
+msgstr "แคช"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:72
 msgid "Logs"
-msgstr ""
+msgstr "บันทึก"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Debug mode"
-msgstr ""
+msgstr "โหมดดีบัก"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Disabled"
-msgstr ""
+msgstr "ปิดใช้งาน"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:80
 msgid "Clear cache"
-msgstr ""
+msgstr "ล้างแคช"
 
 #: modules/johncms/admin/templates/editor-images.twig:36
 msgid "Upload limit"
-msgstr ""
+msgstr "ขีดจำกัดการอัปโหลด"
 
 #: modules/johncms/admin/templates/editor-images.twig:38
 msgid "Max. picture size"
-msgstr ""
+msgstr "ขนาดรูปภาพสูงสุด"
 
 #: modules/johncms/admin/templates/editor-images.twig:41
 #: modules/johncms/admin/templates/settings.twig:179
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/admin/templates/editor-images.twig:44
 msgid "The server accepts up to %s."
-msgstr ""
+msgstr "เซิร์ฟเวอร์รับได้ไม่เกิน %s"
 
 #: modules/johncms/admin/templates/editor-images.twig:48
 msgid "The limit is above what the server accepts, so an upload larger than the server limit fails before the site sees it. Raise upload_max_filesize and post_max_size in php.ini, or lower this value."
-msgstr ""
+msgstr "ค่านี้สูงกว่าขีดจำกัดของเซิร์ฟเวอร์ การอัปโหลดที่เกินขีดจำกัดของเซิร์ฟเวอร์จะล้มเหลวก่อนถึงเว็บไซต์ เพิ่ม upload_max_filesize และ post_max_size ใน php.ini หรือลดค่านี้ลง"
 
 #: modules/johncms/admin/templates/editor-images.twig:55
 msgid "Resolution"
-msgstr ""
+msgstr "ความละเอียด"
 
 #: modules/johncms/admin/templates/editor-images.twig:59
 msgid "Max. width"
-msgstr ""
+msgstr "ความกว้างสูงสุด"
 
 #: modules/johncms/admin/templates/editor-images.twig:66
 msgid "Max. height"
-msgstr ""
+msgstr "ความสูงสูงสุด"
 
 #: modules/johncms/admin/templates/editor-images.twig:72
 msgid "A larger picture is scaled down to fit these bounds, keeping its proportions. A smaller one is left alone. Zero leaves the side unconstrained."
-msgstr ""
+msgstr "ระบบจะย่อภาพขนาดใหญ่ให้พอดีกับขอบเขตนี้โดยรักษาสัดส่วนเดิม ภาพที่เล็กกว่าจะไม่เปลี่ยน ค่า 0 หมายถึงไม่จำกัดด้านนั้น"
 
 #: modules/johncms/admin/templates/editor-images.twig:80
 msgid "Storage format"
-msgstr ""
+msgstr "รูปแบบการจัดเก็บ"
 
 #: modules/johncms/admin/templates/editor-images.twig:94
 msgid "Quality"
-msgstr ""
+msgstr "คุณภาพ"
 
 #: modules/johncms/admin/templates/editor-images.twig:99
 msgid "Applied when a picture is scaled down or re-encoded."
-msgstr ""
+msgstr "ใช้เมื่อย่อภาพหรือเข้ารหัสใหม่"
 
 #: modules/johncms/admin/templates/external-providers.twig:19
 msgid "Members can sign in with an account of a service turned on here. Register an application in the panel of the service, give it the callback address and fill in the keys it gives."
-msgstr ""
+msgstr "สมาชิกเข้าสู่ระบบด้วยบัญชีของบริการที่เปิดใช้ที่นี่ได้ ลงทะเบียนแอปพลิเคชันในแผงของบริการ ระบุที่อยู่เรียกกลับ และกรอกคีย์ที่ได้รับ"
 
 #: modules/johncms/admin/templates/external-providers.twig:38
 msgid "Turned on"
-msgstr ""
+msgstr "เปิดใช้งานแล้ว"
 
 #: modules/johncms/admin/templates/external-providers.twig:46
 msgid "The service is turned on, but its button is not shown on the site until both keys are filled in."
-msgstr ""
+msgstr "เปิดบริการแล้ว แต่ปุ่มจะไม่แสดงบนเว็บไซต์จนกว่าจะกรอกคีย์ทั้งสอง"
 
 #: modules/johncms/admin/templates/external-providers.twig:52
 msgid "Members who sign in through it: %d. Without another way in: %d — turning the service off locks them out."
-msgstr ""
+msgstr "สมาชิกที่เข้าสู่ระบบผ่านบริการนี้: %d คน ผู้ที่ไม่มีวิธีอื่นในการเข้าสู่ระบบ: %d คน หากปิดบริการ พวกเขาจะเข้าสู่ระบบไม่ได้"
 
 #: modules/johncms/admin/templates/external-providers.twig:57
 msgid "Members who sign in through it: %d."
-msgstr ""
+msgstr "สมาชิกที่เข้าสู่ระบบผ่านบริการนี้: %d คน"
 
 #: modules/johncms/admin/templates/external-providers.twig:63
 msgid "Client ID"
-msgstr ""
+msgstr "ID ไคลเอนต์"
 
 #: modules/johncms/admin/templates/external-providers.twig:67
 msgid "Client secret"
-msgstr ""
+msgstr "รหัสลับไคลเอนต์"
 
 #: modules/johncms/admin/templates/external-providers.twig:74
 msgid "Callback URL"
-msgstr ""
+msgstr "URL เรียกกลับ"
 
 #: modules/johncms/admin/templates/external-providers.twig:77
 msgid "Copy"
-msgstr ""
+msgstr "คัดลอก"
 
 #: modules/johncms/admin/templates/external-providers.twig:81
 msgid "Give this address to the service when registering the application."
-msgstr ""
+msgstr "ระบุที่อยู่นี้กับบริการขณะลงทะเบียนแอปพลิเคชัน"
 
 #: modules/johncms/admin/templates/index.twig:16
 msgid "Quick actions"
-msgstr ""
+msgstr "ทางลัด"
 
 #: modules/johncms/admin/templates/index.twig:33
 msgid "Needs attention"
-msgstr ""
+msgstr "ต้องดำเนินการ"
 
 #: modules/johncms/admin/templates/index.twig:55
 msgid "Nothing needs attention: the queues are empty and the server is fine."
-msgstr ""
+msgstr "ไม่มีเรื่องที่ต้องดำเนินการ คิวว่างและเซิร์ฟเวอร์ทำงานตามปกติ"
 
 #: modules/johncms/admin/templates/index.twig:73
 msgid "Latest comments"
-msgstr ""
+msgstr "ความคิดเห็นล่าสุด"
 
 #: modules/johncms/admin/templates/index.twig:75
 msgid "All comments"
-msgstr ""
+msgstr "ความคิดเห็นทั้งหมด"
 
 #: modules/johncms/admin/templates/ip-search.twig:32
 msgid "Address, range or mask"
-msgstr ""
+msgstr "ที่อยู่ ช่วงที่อยู่ หรือมาสก์"
 
 #: modules/johncms/admin/templates/ip-search.twig:37
 msgid "or"
-msgstr ""
+msgstr "หรือ"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:18
 msgid "Not an address yet"
-msgstr ""
+msgstr "ยังไม่ใช่ที่อยู่ที่สมบูรณ์"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:24
 msgid "Who came from an address"
-msgstr ""
+msgstr "ผู้ที่มาจากที่อยู่"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:25
 msgid "Type an address, a range of them or a mask with * in place of a number."
-msgstr ""
+msgstr "พิมพ์ที่อยู่ ช่วงที่อยู่ หรือมาสก์ที่ใช้ * แทนตัวเลข"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:30
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:4
 #: modules/johncms/admin/templates/users/results.twig:17
 msgid "Nobody found"
-msgstr ""
+msgstr "ไม่พบผู้ใช้"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:31
 msgid "Look in the history of the addresses: the accounts may have moved on."
-msgstr ""
+msgstr "ลองตรวจสอบประวัติที่อยู่ บัญชีเหล่านี้อาจใช้ที่อยู่อื่นแล้ว"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:41
 msgid "Browser"
-msgstr ""
+msgstr "เบราว์เซอร์"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 msgid "Came from it"
-msgstr ""
+msgstr "ผู้ที่มาจากที่อยู่นี้"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 #: modules/johncms/admin/templates/user/view.twig:43
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "Last visit"
-msgstr ""
+msgstr "เข้าชมล่าสุด"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:65
 msgid "via"
-msgstr ""
+msgstr "ผ่าน"
 
 #: modules/johncms/admin/templates/ip-whois.twig:15
 msgid "IP Address"
-msgstr ""
+msgstr "ที่อยู่ IP"
 
 #: modules/johncms/admin/templates/ip-whois.twig:20
 msgid "Look up"
-msgstr ""
+msgstr "ค้นหา"
 
 #: modules/johncms/admin/templates/ip-whois.twig:23
 msgid "IPv4 or IPv6. The answer comes from the regional internet registry the address belongs to."
-msgstr ""
+msgstr "IPv4 หรือ IPv6 ผลลัพธ์มาจากหน่วยทะเบียนอินเทอร์เน็ตระดับภูมิภาคที่รับผิดชอบที่อยู่นี้"
 
 #: modules/johncms/admin/templates/ip-whois.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:64
 msgid "This is not an IP address."
-msgstr ""
+msgstr "ข้อมูลนี้ไม่ใช่ที่อยู่ IP"
 
 #: modules/johncms/admin/templates/ip-whois.twig:29
 #: modules/johncms/online/templates/public/components/ip-details.twig:66
 msgid "This is a local or reserved address: it belongs to no network of the registries."
-msgstr ""
+msgstr "นี่เป็นที่อยู่ภายในหรือที่อยู่สงวน จึงไม่อยู่ในเครือข่ายของหน่วยทะเบียน"
 
 #: modules/johncms/admin/templates/ip-whois.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:68
 msgid "The registries know nothing about this address."
-msgstr ""
+msgstr "หน่วยทะเบียนไม่มีข้อมูลเกี่ยวกับที่อยู่นี้"
 
 #: modules/johncms/admin/templates/ip-whois.twig:33
 msgid "The registry did not answer. Try again later; if it never answers, the hosting may be blocking requests to other sites."
-msgstr ""
+msgstr "หน่วยทะเบียนไม่ตอบกลับ โปรดลองอีกครั้งในภายหลัง หากไม่มีการตอบกลับเลย โฮสติ้งอาจบล็อกคำขอไปยังเว็บไซต์อื่น"
 
 #: modules/johncms/admin/templates/ip-whois.twig:45
 msgid "Members with this address"
-msgstr ""
+msgstr "สมาชิกที่ใช้ที่อยู่นี้"
 
 #: modules/johncms/admin/templates/ip-whois.twig:51
 #: modules/johncms/online/templates/public/components/ip-details.twig:35
 msgid "Network"
-msgstr ""
+msgstr "เครือข่าย"
 
 #: modules/johncms/admin/templates/ip-whois.twig:52
 #: modules/johncms/online/templates/public/components/ip-details.twig:36
 msgid "Range"
-msgstr ""
+msgstr "ช่วงที่อยู่"
 
 #: modules/johncms/admin/templates/ip-whois.twig:53
 #: modules/johncms/online/templates/public/components/ip-details.twig:37
 msgid "Holder"
-msgstr ""
+msgstr "ผู้ถือครอง"
 
 #: modules/johncms/admin/templates/ip-whois.twig:54
 #: modules/johncms/online/templates/public/components/ip-details.twig:38
 msgid "Country"
-msgstr ""
+msgstr "ประเทศ"
 
 #: modules/johncms/admin/templates/ip-whois.twig:55
 #: modules/johncms/online/templates/public/components/ip-details.twig:39
 msgid "Abuse contact"
-msgstr ""
+msgstr "ช่องทางแจ้งการใช้งานในทางที่ผิด"
 
 #: modules/johncms/admin/templates/ip-whois.twig:56
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:8
@@ -2640,1399 +2640,1399 @@ msgstr ""
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:40
 msgid "Registered"
-msgstr ""
+msgstr "วันที่ลงทะเบียน"
 
 #: modules/johncms/admin/templates/ip-whois.twig:57
 #: modules/johncms/online/templates/public/components/ip-details.twig:41
 msgid "Updated"
-msgstr ""
+msgstr "อัปเดตเมื่อ"
 
 #: modules/johncms/admin/templates/ip-whois.twig:61
 #: modules/johncms/online/templates/public/components/ip-details.twig:54
 msgid "Source"
-msgstr ""
+msgstr "แหล่งที่มา"
 
 #: modules/johncms/admin/templates/ip-whois.twig:63
 #: modules/johncms/online/templates/public/components/ip-details.twig:58
 msgid "Full answer of the registry"
-msgstr ""
+msgstr "ผลตอบกลับฉบับเต็มจากหน่วยทะเบียน"
 
 #: modules/johncms/admin/templates/karma.twig:21
 msgid "The karma is what the users think of each other: a vote gives an account plus or minus points and may say why."
-msgstr ""
+msgstr "คาร์มาสะท้อนความคิดเห็นที่ผู้ใช้มีต่อกัน ผู้ใช้โหวตเพิ่มหรือลดคะแนนและระบุเหตุผลได้"
 
 #: modules/johncms/admin/templates/karma.twig:31
 msgid "General Settings"
-msgstr ""
+msgstr "การตั้งค่าทั่วไป"
 
 #: modules/johncms/admin/templates/karma.twig:37
 msgid "Switch module ON"
-msgstr ""
+msgstr "เปิดใช้โมดูล"
 
 #: modules/johncms/admin/templates/karma.twig:38
 msgid "Switched off, the karma is neither shown in the profiles nor voted for."
-msgstr ""
+msgstr "เมื่อปิด จะไม่แสดงคาร์มาในโปรไฟล์และจะโหวตไม่ได้"
 
 #: modules/johncms/admin/templates/karma.twig:44
 msgid "Let the staff be voted for"
-msgstr ""
+msgstr "อนุญาตให้โหวตให้ทีมงาน"
 
 #: modules/johncms/admin/templates/karma.twig:45
 msgid "Switched off, nobody may vote for an account holding a role."
-msgstr ""
+msgstr "เมื่อปิด จะไม่มีใครโหวตให้บัญชีที่มีบทบาทได้"
 
 #: modules/johncms/admin/templates/karma.twig:54
 msgid "Voting"
-msgstr ""
+msgstr "การโหวต"
 
 #: modules/johncms/admin/templates/karma.twig:58
 msgid "Points per day"
-msgstr ""
+msgstr "คะแนนต่อวัน"
 
 #: modules/johncms/admin/templates/karma.twig:61
 msgid "points"
-msgstr ""
+msgstr "คะแนน"
 
 #: modules/johncms/admin/templates/karma.twig:63
 msgid "How many points a user may give out in a day, one vote or several. A ban takes twice as many from the karma of the banned."
-msgstr ""
+msgstr "จำนวนคะแนนที่ผู้ใช้ให้ได้ต่อวัน ไม่ว่าจะโหวตครั้งเดียวหรือหลายครั้ง การแบนจะหักคาร์มาของผู้ถูกแบนเป็นสองเท่าของจำนวนนี้"
 
 #: modules/johncms/admin/templates/karma.twig:66
 msgid "Forum posts"
-msgstr ""
+msgstr "โพสต์ในเว็บบอร์ด"
 
 #: modules/johncms/admin/templates/karma.twig:69
 msgid "posts"
-msgstr ""
+msgstr "โพสต์"
 
 #: modules/johncms/admin/templates/karma.twig:71
 msgid "How many posts a user needs on the forum to vote. A week on the site is needed besides."
-msgstr ""
+msgstr "จำนวนโพสต์ในเว็บบอร์ดที่ผู้ใช้ต้องมีก่อนโหวตได้ และต้องเป็นสมาชิกเว็บไซต์มาอย่างน้อยหนึ่งสัปดาห์"
 
 #: modules/johncms/admin/templates/karma.twig:83
 msgid "Every vote is deleted and the karma of every account goes back to zero."
-msgstr ""
+msgstr "ระบบจะลบโหวตทั้งหมดและคืนค่าคาร์มาของทุกบัญชีเป็นศูนย์"
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:16
 msgid "%d vote is deleted, and the karma of every account goes back to zero."
 msgid_plural "%d votes are deleted, and the karma of every account goes back to zero."
-msgstr[0] ""
+msgstr[0] "ระบบจะลบ %d โหวตและคืนค่าคาร์มาของทุกบัญชีเป็นศูนย์"
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:17
 msgid "This cannot be undone."
-msgstr ""
+msgstr "การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/admin/templates/languages.twig:23
 msgid "Languages of the site"
-msgstr ""
+msgstr "ภาษาของเว็บไซต์"
 
 #: modules/johncms/admin/templates/languages.twig:29
 msgid "Language"
-msgstr ""
+msgstr "ภาษา"
 
 #: modules/johncms/admin/templates/languages.twig:30
 #: modules/johncms/admin/templates/languages.twig:52
 msgid "Default"
-msgstr ""
+msgstr "ค่าเริ่มต้น"
 
 #: modules/johncms/admin/templates/languages.twig:31
 #: modules/johncms/admin/templates/languages.twig:56
 msgid "On the site"
-msgstr ""
+msgstr "บนเว็บไซต์"
 
 #: modules/johncms/admin/templates/languages.twig:74
 msgid "How it works"
-msgstr ""
+msgstr "วิธีทำงาน"
 
 #: modules/johncms/admin/templates/languages.twig:77
 msgid "The default language is the one a guest sees first. It is always on the site."
-msgstr ""
+msgstr "ภาษาเริ่มต้นคือภาษาที่ผู้เยี่ยมชมเห็นครั้งแรกและมีให้ใช้บนเว็บไซต์เสมอ"
 
 #: modules/johncms/admin/templates/languages.twig:78
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
-msgstr ""
+msgstr "ภาษาที่ปิดใช้งานจะไม่ปรากฏในตัวเลือกภาษา โปรไฟล์ หรือแบบฟอร์มบนแผงผู้ดูแลระบบ ระบบจะเก็บไฟล์ภาษาไว้จึงเปิดใช้งานใหม่ได้ทุกเมื่อ"
 
 #: modules/johncms/admin/templates/languages.twig:79
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
-msgstr ""
+msgstr "สมาชิกที่เลือกภาษาซึ่งถูกปิดใช้งานจะเห็นเว็บไซต์ในภาษาเริ่มต้น"
 
 #: modules/johncms/admin/templates/login-captcha.twig:12
 #: modules/johncms/admin/templates/login.twig:12
 msgid "Authorization"
-msgstr ""
+msgstr "การเข้าสู่ระบบ"
 
 #: modules/johncms/admin/templates/login-captcha.twig:20
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:64
 msgid "Continue"
-msgstr ""
+msgstr "ดำเนินการต่อ"
 
 #: modules/johncms/admin/templates/login.twig:19
 msgid "Username"
-msgstr ""
+msgstr "ชื่อผู้ใช้"
 
 #: modules/johncms/admin/templates/mail-settings.twig:32
 msgid "Through a mail server: your hosting, Yandex, Gmail or another service. The most reliable way."
-msgstr ""
+msgstr "ผ่านเซิร์ฟเวอร์อีเมล เช่น โฮสติ้งของคุณ, Yandex, Gmail หรือบริการอื่น เป็นวิธีที่เชื่อถือได้ที่สุด"
 
 #: modules/johncms/admin/templates/mail-settings.twig:33
 msgid "Through the sendmail program of the server the site runs on."
-msgstr ""
+msgstr "ผ่านโปรแกรม sendmail บนเซิร์ฟเวอร์ที่ใช้รันเว็บไซต์"
 
 #: modules/johncms/admin/templates/mail-settings.twig:34
 msgid "Through the mail() function of PHP, as php.ini sets it up."
-msgstr ""
+msgstr "ผ่านฟังก์ชัน mail() ของ PHP ตามการตั้งค่าใน php.ini"
 
 #: modules/johncms/admin/templates/mail-settings.twig:35
 msgid "Letters are not sent at all. For a copy of the site where mail must not go out."
-msgstr ""
+msgstr "ระบบจะไม่ส่งอีเมล ใช้กับสำเนาเว็บไซต์ที่ไม่ควรส่งอีเมลออกไป"
 
 #: modules/johncms/admin/templates/mail-settings.twig:37
 msgid "Do not send"
-msgstr ""
+msgstr "ไม่ส่ง"
 
 #: modules/johncms/admin/templates/mail-settings.twig:45
 msgid "Sending method"
-msgstr ""
+msgstr "วิธีการส่ง"
 
 #: modules/johncms/admin/templates/mail-settings.twig:60
 msgid "SMTP"
-msgstr ""
+msgstr "SMTP"
 
 #: modules/johncms/admin/templates/mail-settings.twig:64
 msgid "Server"
-msgstr ""
+msgstr "เซิร์ฟเวอร์"
 
 #: modules/johncms/admin/templates/mail-settings.twig:68
 msgid "Port"
-msgstr ""
+msgstr "พอร์ต"
 
 #: modules/johncms/admin/templates/mail-settings.twig:72
 msgid "User name"
-msgstr ""
+msgstr "ชื่อผู้ใช้"
 
 #: modules/johncms/admin/templates/mail-settings.twig:80
 msgid "Encryption"
-msgstr ""
+msgstr "การเข้ารหัส"
 
 #: modules/johncms/admin/templates/mail-settings.twig:83
 msgid "None"
-msgstr ""
+msgstr "ไม่มี"
 
 #: modules/johncms/admin/templates/mail-settings.twig:88
 msgid "ssl - encryption from the first byte, usually port 465. tls - STARTTLS, usually port 587."
-msgstr ""
+msgstr "ssl: เข้ารหัสตั้งแต่ไบต์แรก โดยทั่วไปใช้พอร์ต 465 ส่วน tls ใช้ STARTTLS โดยทั่วไปใช้พอร์ต 587"
 
 #: modules/johncms/admin/templates/mail-settings.twig:95
 msgid "Sendmail"
-msgstr ""
+msgstr "Sendmail"
 
 #: modules/johncms/admin/templates/mail-settings.twig:97
 msgid "Command"
-msgstr ""
+msgstr "คำสั่ง"
 
 #: modules/johncms/admin/templates/mail-settings.twig:99
 msgid "Leave empty to use the setting of php.ini."
-msgstr ""
+msgstr "เว้นว่างเพื่อใช้การตั้งค่าจาก php.ini"
 
 #: modules/johncms/admin/templates/mail-settings.twig:104
 msgid "Connection string"
-msgstr ""
+msgstr "สตริงการเชื่อมต่อ"
 
 #: modules/johncms/admin/templates/mail-settings.twig:106
 msgid "DSN"
-msgstr ""
+msgstr "DSN"
 
 #: modules/johncms/admin/templates/mail-settings.twig:108
 msgid "When it is filled in, the method of sending above is ignored. This is the only way to use a provider with its own API (Mailgun, Postmark, SES and others)."
-msgstr ""
+msgstr "เมื่อกรอกค่านี้ ระบบจะข้ามวิธีการส่งด้านบน นี่เป็นวิธีเดียวสำหรับผู้ให้บริการที่มี API ของตนเอง เช่น Mailgun, Postmark และ SES"
 
 #: modules/johncms/admin/templates/mail-settings.twig:113
 msgid "Development"
-msgstr ""
+msgstr "การพัฒนา"
 
 #: modules/johncms/admin/templates/mail-settings.twig:115
 msgid "Send all mail to this address"
-msgstr ""
+msgstr "ส่งอีเมลทั้งหมดไปยังที่อยู่นี้"
 
 #: modules/johncms/admin/templates/mail-settings.twig:117
 msgid "Every message goes to this address instead of its real recipients. For a test copy of the site; leave empty on a live one. Several addresses are separated by commas."
-msgstr ""
+msgstr "ระบบจะส่งทุกข้อความไปยังที่อยู่นี้แทนผู้รับจริง ใช้สำหรับสำเนาทดสอบของเว็บไซต์ และเว้นว่างบนเว็บไซต์จริง คั่นหลายที่อยู่ด้วยเครื่องหมายจุลภาค"
 
 #: modules/johncms/admin/templates/mail-settings.twig:128
 msgid "Send a test message to"
-msgstr ""
+msgstr "ส่งข้อความทดสอบไปที่"
 
 #: modules/johncms/admin/templates/mail-settings.twig:130
 msgid "The message is sent immediately, bypassing the queue, so that the answer of the mail server is shown right here. Save the settings first."
-msgstr ""
+msgstr "ระบบจะส่งข้อความทันทีโดยไม่เข้าคิว เพื่อให้เห็นผลตอบกลับจากเซิร์ฟเวอร์อีเมลที่นี่ บันทึกการตั้งค่าก่อน"
 
 #: modules/johncms/admin/templates/mail-settings.twig:133
 msgid "Send"
-msgstr ""
+msgstr "ส่ง"
 
 #: modules/johncms/admin/templates/maintenance.twig:19
 msgid "There are no available tasks"
-msgstr ""
+msgstr "ไม่มีงานที่สามารถเรียกใช้ได้"
 
 #: modules/johncms/admin/templates/maintenance.twig:35
 #: modules/johncms/admin/templates/maintenance.twig:77
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
-msgstr ""
+msgstr "ตัวจัดตารางงานเริ่มงานเบื้องหลังภายในหนึ่งนาที โดยต้องตั้งค่า cron สำหรับ “schedule:run” โหลดหน้าใหม่เพื่ออัปเดตสถานะ"
 
 #: modules/johncms/admin/templates/maintenance.twig:37
 msgid "Background"
-msgstr ""
+msgstr "เบื้องหลัง"
 
 #: modules/johncms/admin/templates/maintenance.twig:59
 msgid "Queue the task"
-msgstr ""
+msgstr "เพิ่มงานเข้าคิว"
 
 #: modules/johncms/admin/templates/maintenance.twig:59
 msgid "Run"
-msgstr ""
+msgstr "เรียกใช้"
 
 #: modules/johncms/admin/templates/maintenance.twig:65
 msgid "Last output"
-msgstr ""
+msgstr "ผลลัพธ์ล่าสุด"
 
 #: modules/johncms/admin/templates/mention-settings.twig:23
 msgid "A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members."
-msgstr ""
+msgstr "เมื่อสมาชิกพิมพ์ @login ในโพสต์หรือความคิดเห็น ผู้ใช้นั้นจะได้รับการแจ้งเตือน ขีดจำกัดนี้ช่วยป้องกันการส่งสแปมถึงสมาชิก"
 
 #: modules/johncms/admin/templates/mention-settings.twig:48
 msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
-msgstr ""
+msgstr "ค่า 0 ใช้ปิดขีดจำกัด ทีมงานไม่ถูกจำกัดจำนวนต่อชั่วโมงหรืออายุบัญชี"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:26
 msgid "The module will be taken off the site. Its files stay where they are, and its tables are kept unless you ask for them to be removed."
-msgstr ""
+msgstr "ระบบจะนำโมดูลออกจากเว็บไซต์ ไฟล์จะอยู่ที่เดิม และตารางจะยังอยู่หากไม่ได้เลือกให้นำออก"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:28
 msgid "The module stops working: no pages, no menu items. Its tables and data are untouched."
-msgstr ""
+msgstr "โมดูลจะหยุดทำงานและหน้าและรายการเมนูจะไม่พร้อมใช้งาน ตารางและข้อมูลจะยังอยู่"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:30
 msgid "The pages and the menu items of the module come back."
-msgstr ""
+msgstr "หน้าและรายการเมนูของโมดูลจะกลับมา"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:32
 msgid "The migrations of the module will be applied and its installer run."
-msgstr ""
+msgstr "ระบบจะดำเนินการย้ายฐานข้อมูลของโมดูลและเรียกใช้ตัวติดตั้ง"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:34
 msgid "The new migrations of the module will be applied."
-msgstr ""
+msgstr "ระบบจะดำเนินการย้ายฐานข้อมูลใหม่ของโมดูล"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:41
 msgid "Also install the demo data"
-msgstr ""
+msgstr "ติดตั้งข้อมูลตัวอย่างด้วย"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:48
 msgid "Also delete its tables, data and permissions. This cannot be undone."
-msgstr ""
+msgstr "ลบตาราง ข้อมูล และสิทธิ์ของโมดูลด้วย การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:55
 msgid "Run in the background"
-msgstr ""
+msgstr "ทำงานเบื้องหลัง"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:56
 msgid "For a module with heavy migrations: the scheduler starts it within a minute."
-msgstr ""
+msgstr "สำหรับโมดูลที่ย้ายฐานข้อมูลเป็นงานใหญ่ ตัวจัดตารางงานจะเริ่มงานภายในหนึ่งนาที"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/modules-upload.twig:43
 #: modules/johncms/admin/templates/modules.twig:108
 msgid "Install"
-msgstr ""
+msgstr "ติดตั้ง"
 
 #: modules/johncms/admin/templates/modules-upload.twig:21
 #: modules/johncms/admin/templates/modules-upload.twig:24
 msgid "Zip archive with the module"
-msgstr ""
+msgstr "ไฟล์ ZIP ของโมดูล"
 
 #: modules/johncms/admin/templates/modules-upload.twig:26
 msgid "The archive holds one directory with a module.php inside it. A module that is already installed is updated."
-msgstr ""
+msgstr "ไฟล์บีบอัดต้องมีหนึ่งไดเรกทอรีที่มี module.php อยู่ภายใน หากติดตั้งโมดูลอยู่แล้ว ระบบจะอัปเดตโมดูล"
 
 #: modules/johncms/admin/templates/modules-upload.twig:28
 msgid "The largest archive the server accepts: %s."
-msgstr ""
+msgstr "ขนาดไฟล์บีบอัดสูงสุดที่เซิร์ฟเวอร์รับได้: %s"
 
 #: modules/johncms/admin/templates/modules-upload.twig:38
 msgid "A module is code that runs on your site with the rights of your site. Install only what you trust."
-msgstr ""
+msgstr "โมดูลคือโค้ดที่ทำงานบนเว็บไซต์โดยใช้สิทธิ์ของเว็บไซต์ ติดตั้งเฉพาะโมดูลที่เชื่อถือได้"
 
 #: modules/johncms/admin/templates/modules.twig:31
 msgid "What was done"
-msgstr ""
+msgstr "การดำเนินการที่เสร็จแล้ว"
 
 #: modules/johncms/admin/templates/modules.twig:49
 msgid "New modules were found in the modules directory. They are not running until they are installed."
-msgstr ""
+msgstr "พบโมดูลใหม่ในไดเรกทอรีโมดูล โมดูลจะเริ่มทำงานหลังจากติดตั้งแล้ว"
 
 #: modules/johncms/admin/templates/modules.twig:50
 msgid "Show new modules"
-msgstr ""
+msgstr "แสดงโมดูลใหม่"
 
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
-msgstr ""
+msgstr "ยังไม่มีโมดูลที่ติดตั้ง"
 
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
-msgstr ""
+msgstr "โมดูล"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"
-msgstr ""
+msgstr "เวอร์ชัน"
 
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "A system module cannot be switched off or removed."
-msgstr ""
+msgstr "ไม่สามารถปิดใช้งานหรือนำโมดูลระบบออกได้"
 
 #: modules/johncms/admin/templates/reaction-row.twig:12
 msgid "Quick"
-msgstr ""
+msgstr "แบบด่วน"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:29
 msgid "Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it."
-msgstr ""
+msgstr "สมาชิกใช้อีโมติคอนแสดงความรู้สึกต่อโพสต์ได้เหมือนในแอปส่งข้อความ แต่ละคนแสดงได้หนึ่งแบบ เมื่อคลิกแบบอื่นจะแทนที่แบบเดิม"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:44
 msgid "Reactions are on"
-msgstr ""
+msgstr "เปิดการแสดงความรู้สึกแล้ว"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:46
 msgid "Switched off, they are not shown and cannot be put; those already put are kept."
-msgstr ""
+msgstr "เมื่อปิด จะไม่แสดงหรือเพิ่มการแสดงความรู้สึกได้ แต่รายการที่มีอยู่แล้วจะยังเก็บไว้"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:49
 msgid "Different reactions on a post"
-msgstr ""
+msgstr "จำนวนรูปแบบการแสดงความรู้สึกต่อโพสต์"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:51
 msgid "Once a post holds as many, members can only join one of them."
-msgstr ""
+msgstr "เมื่อโพสต์มีการแสดงความรู้สึกครบตามจำนวนนี้ สมาชิกจะเลือกได้เฉพาะแบบที่มีอยู่แล้ว"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:54
 msgid "Shown before \"+N\""
-msgstr ""
+msgstr "แสดงก่อน “+N”"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:56
 msgid "The rarer reactions of a post fold into a button that shows them."
-msgstr ""
+msgstr "การแสดงความรู้สึกที่ใช้น้อยกว่าจะซ่อนไว้ในปุ่มที่กดเพื่อแสดงเพิ่มเติมได้"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:64
 #: modules/johncms/admin/templates/reaction-settings.twig:71
 msgid "The set of reactions"
-msgstr ""
+msgstr "ชุดการแสดงความรู้สึก"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:68
 msgid "The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it."
-msgstr ""
+msgstr "ตัวเลือกจะแสดงตามลำดับนี้ ตัวเลือกแรกใช้แสดงความรู้สึกแบบด่วนโดยแตะโพสต์สองครั้ง"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:69
 msgid "At most %d."
-msgstr ""
+msgstr "ไม่เกิน %d"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:76
 msgid "No reactions are chosen: members cannot react."
-msgstr ""
+msgstr "ยังไม่ได้เลือกการแสดงความรู้สึก สมาชิกจึงยังใช้ไม่ได้"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:80
 msgid "Add a smiley"
-msgstr ""
+msgstr "เพิ่มอีโมติคอน"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:81
 msgid "Search by code"
-msgstr ""
+msgstr "ค้นหาตามรหัส"
 
 #: modules/johncms/admin/templates/role-form.twig:27
 msgid "Back"
-msgstr ""
+msgstr "ย้อนกลับ"
 
 #: modules/johncms/admin/templates/role-form.twig:36
 msgid "Main"
-msgstr ""
+msgstr "หลัก"
 
 #: modules/johncms/admin/templates/role-form.twig:40
 #: modules/johncms/admin/templates/role-form.twig:63
 msgid "Role name"
-msgstr ""
+msgstr "ชื่อบทบาท"
 
 #: modules/johncms/admin/templates/role-form.twig:41
 #: modules/johncms/admin/templates/role-form.twig:52
 msgid "Identifier"
-msgstr ""
+msgstr "ตัวระบุ"
 
 #: modules/johncms/admin/templates/role-form.twig:42
 #: modules/johncms/admin/templates/role-form.twig:68
 #: modules/johncms/admin/templates/roles.twig:30
 #: modules/johncms/admin/templates/user-roles.twig:36
 msgid "Level"
-msgstr ""
+msgstr "ระดับ"
 
 #: modules/johncms/admin/templates/role-form.twig:46
 msgid "This is a built-in role: its name and its level are fixed, because the code refers to them. What it may do is yours to change."
-msgstr ""
+msgstr "บทบาทนี้มีมาในระบบ ชื่อและระดับเปลี่ยนไม่ได้เพราะโค้ดอ้างอิงค่าเหล่านี้ คุณเปลี่ยนสิทธิ์ของบทบาทได้"
 
 #: modules/johncms/admin/templates/role-form.twig:56
 #: modules/johncms/admin/templates/role-form.twig:59
 msgid "Used in code and cannot be changed later, for example: news-editor"
-msgstr ""
+msgstr "ใช้ในโค้ดและเปลี่ยนภายหลังไม่ได้ เช่น news-editor"
 
 #: modules/johncms/admin/templates/role-form.twig:71
 msgid "Who outranks whom. A role cannot be placed above your own."
-msgstr ""
+msgstr "ระบุลำดับของบทบาท ไม่สามารถวางบทบาทไว้สูงกว่าบทบาทของคุณ"
 
 #: modules/johncms/admin/templates/role-form.twig:82
 #: modules/johncms/admin/templates/roles.twig:31
 msgid "Permissions"
-msgstr ""
+msgstr "สิทธิ์"
 
 #: modules/johncms/admin/templates/role-form.twig:90
 msgid "A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel."
-msgstr ""
+msgstr "บทบาทระดับนี้ได้รับสิทธิ์ทั้งหมดไม่ว่าจะทำเครื่องหมายรายการใด ระบบจึงไม่แสดงรายการสิทธิ์ วิธีนี้ช่วยให้เว็บไซต์ไม่สูญเสียสิทธิ์เข้าถึงแผงผู้ดูแลระบบของตนเอง"
 
 #: modules/johncms/admin/templates/role-form.twig:125
 msgid "The role also carries permissions no installed module declares. They are kept as they are:"
-msgstr ""
+msgstr "บทบาทนี้ยังมีสิทธิ์ที่ไม่มีโมดูลที่ติดตั้งไว้ประกาศ ระบบจะเก็บสิทธิ์เหล่านี้ตามเดิม:"
 
 #: modules/johncms/admin/templates/roles.twig:21
 msgid "A role carries the permissions the code checks. The \"Guest\" role decides what the site shows without signing in, and \"User\" applies to everybody who is signed in."
-msgstr ""
+msgstr "บทบาทกำหนดสิทธิ์ที่โค้ดใช้ตรวจสอบ บทบาท “ผู้เยี่ยมชม” กำหนดสิ่งที่เว็บไซต์แสดงโดยไม่ต้องเข้าสู่ระบบ ส่วนบทบาท “ผู้ใช้” ใช้กับทุกคนที่เข้าสู่ระบบแล้ว"
 
 #: modules/johncms/admin/templates/roles.twig:32
 msgid "Accounts"
-msgstr ""
+msgstr "บัญชี"
 
 #: modules/johncms/admin/templates/roles.twig:47
 msgid "Full access"
-msgstr ""
+msgstr "สิทธิ์เต็มรูปแบบ"
 
 #: modules/johncms/admin/templates/roles.twig:50
 msgid "Built-in"
-msgstr ""
+msgstr "มีมาในระบบ"
 
 #: modules/johncms/admin/templates/roles.twig:58
 msgid "all"
-msgstr ""
+msgstr "ทั้งหมด"
 
 #: modules/johncms/admin/templates/roles.twig:79
 #: modules/johncms/admin/templates/roles.twig:81
 #: modules/johncms/admin/templates/user-roles.twig:65
 #: modules/johncms/admin/templates/user-roles.twig:67
 msgid "This role stands above your own"
-msgstr ""
+msgstr "บทบาทนี้อยู่สูงกว่าบทบาทของคุณ"
 
 #: modules/johncms/admin/templates/settings.twig:45
 #: modules/johncms/admin/templates/user/edit.twig:78
 #: modules/johncms/admin/templates/user/view.twig:116
 msgid "Site"
-msgstr ""
+msgstr "เว็บไซต์"
 
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
-msgstr ""
+msgstr "ที่อยู่เว็บไซต์"
 
 #: modules/johncms/admin/templates/settings.twig:51
 msgid "Without the slash at the end."
-msgstr ""
+msgstr "ไม่ต้องใส่เครื่องหมายทับท้ายที่อยู่"
 
 #: modules/johncms/admin/templates/settings.twig:54
 msgid "Theme"
-msgstr ""
+msgstr "ธีม"
 
 #: modules/johncms/admin/templates/settings.twig:62
 msgid "Site Email"
-msgstr ""
+msgstr "อีเมลของเว็บไซต์"
 
 #: modules/johncms/admin/templates/settings.twig:64
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
-msgstr ""
+msgstr "ระบบใช้อีเมลนี้ส่งข้อความจากเว็บไซต์ และรับข้อความจากแบบฟอร์มติดต่อหากไม่ได้กำหนดอีเมลอื่นไว้ในข้อมูลติดต่อ"
 
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
-msgstr ""
+msgstr "ลิขสิทธิ์เว็บไซต์"
 
 #: modules/johncms/admin/templates/settings.twig:71
 msgid "Logo"
-msgstr ""
+msgstr "โลโก้"
 
 #: modules/johncms/admin/templates/settings.twig:82
 msgid "Shown in the header instead of the first letter of the site name. A square picture: PNG, JPEG, WebP or GIF, up to %d MB."
-msgstr ""
+msgstr "แสดงในส่วนหัวแทนตัวอักษรแรกของชื่อเว็บไซต์ ใช้ภาพสี่เหลี่ยมจัตุรัสรูปแบบ PNG, JPEG, WebP หรือ GIF ขนาดไม่เกิน %d MB"
 
 #: modules/johncms/admin/templates/settings.twig:84
 msgid "Remove the logo"
-msgstr ""
+msgstr "นำโลโก้ออก"
 
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
-msgstr ""
+msgstr "ข้อความต้อนรับบนหน้าแรก"
 
 #: modules/johncms/admin/templates/settings.twig:92
 msgid "Optional plain text below the site name on the homepage. Independent of the search engine description."
-msgstr ""
+msgstr "ข้อความธรรมดาที่แสดงใต้ชื่อเว็บไซต์บนหน้าแรก ไม่บังคับและแยกจากคำอธิบายสำหรับเครื่องมือค้นหา"
 
 #: modules/johncms/admin/templates/settings.twig:99
 msgid "Search engines"
-msgstr ""
+msgstr "เครื่องมือค้นหา"
 
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
-msgstr ""
+msgstr "คำสำคัญ"
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
 msgid "Description"
-msgstr ""
+msgstr "คำอธิบาย"
 
 #: modules/johncms/admin/templates/settings.twig:114
 msgid "The title, keywords and description of the homepage."
-msgstr ""
+msgstr "ชื่อหน้า คำสำคัญ และคำอธิบายของหน้าแรก"
 
 #: modules/johncms/admin/templates/settings.twig:120
 msgid "Legal documents"
-msgstr ""
+msgstr "เอกสารทางกฎหมาย"
 
 #: modules/johncms/admin/templates/settings.twig:124
 msgid "Privacy Policy"
-msgstr ""
+msgstr "นโยบายความเป็นส่วนตัว"
 
 #: modules/johncms/admin/templates/settings.twig:125
 msgid "Terms of Use"
-msgstr ""
+msgstr "ข้อกำหนดการใช้งาน"
 
 #: modules/johncms/admin/templates/settings.twig:126
 msgid "Personal Data Processing Policy"
-msgstr ""
+msgstr "นโยบายการประมวลผลข้อมูลส่วนบุคคล"
 
 #: modules/johncms/admin/templates/settings.twig:127
 msgid "Cookie Policy"
-msgstr ""
+msgstr "นโยบายคุกกี้"
 
 #: modules/johncms/admin/templates/settings.twig:134
 msgid "If the link is filled in, it will be displayed in the site footer."
-msgstr ""
+msgstr "หากกรอกลิงก์ ระบบจะแสดงไว้ที่ส่วนท้ายเว็บไซต์"
 
 #: modules/johncms/admin/templates/settings.twig:144
 msgid "E-mail is required for registration"
-msgstr ""
+msgstr "ต้องใช้อีเมลในการลงทะเบียน"
 
 #: modules/johncms/admin/templates/settings.twig:145
 msgid "Request a confirmation email to activate the user's account."
-msgstr ""
+msgstr "ส่งอีเมลยืนยันเพื่อเปิดใช้งานบัญชีผู้ใช้"
 
 #: modules/johncms/admin/templates/settings.twig:146
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:2
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:4
 msgid "New accounts wait for confirmation"
-msgstr ""
+msgstr "บัญชีใหม่ต้องรอการยืนยัน"
 
 #: modules/johncms/admin/templates/settings.twig:146
 msgid "An administrator lets every new account in by hand."
-msgstr ""
+msgstr "ผู้ดูแลระบบต้องอนุมัติบัญชีใหม่ทีละบัญชี"
 
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
-msgstr ""
+msgstr "ความคิดเห็นในห้องสมุด"
 
 #: modules/johncms/admin/templates/settings.twig:154
 msgid "Comments in the albums"
-msgstr ""
+msgstr "ความคิดเห็นในอัลบั้ม"
 
 #: modules/johncms/admin/templates/settings.twig:155
 msgid "Who may open a module and write in it is set by the permissions of the roles."
-msgstr ""
+msgstr "สิทธิ์ของบทบาทกำหนดว่าใครเปิดโมดูลและเขียนเนื้อหาในโมดูลได้"
 
 #: modules/johncms/admin/templates/settings.twig:162
 msgid "Time of the site"
-msgstr ""
+msgstr "เวลาของเว็บไซต์"
 
 #: modules/johncms/admin/templates/settings.twig:168
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
-msgstr ""
+msgstr "เลือกเวลาปัจจุบันที่เว็บไซต์ควรแสดง สมาชิกตั้งค่าชดเชยเวลาของตนเองได้ในโปรไฟล์"
 
 #: modules/johncms/admin/templates/settings.twig:173
 msgid "Files"
-msgstr ""
+msgstr "ไฟล์"
 
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
-msgstr ""
+msgstr "ขนาดไฟล์สูงสุด"
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
-msgstr ""
+msgstr "สำหรับสิ่งที่สมาชิกอัปโหลด ได้แก่ ไฟล์ในส่วนดาวน์โหลด รูปในอัลบั้ม และไฟล์แนบในเว็บบอร์ด"
 
 #: modules/johncms/admin/templates/settings.twig:184
 msgid "The server accepts files up to %s: a larger limit here does not help."
-msgstr ""
+msgstr "เซิร์ฟเวอร์รับไฟล์ได้ไม่เกิน %s การตั้งค่าที่สูงกว่าในช่องนี้จะไม่เพิ่มขีดจำกัดจริง"
 
 #: modules/johncms/admin/templates/smilies.twig:17
 msgid "Catalogue on the site"
-msgstr ""
+msgstr "แค็ตตาล็อกบนเว็บไซต์"
 
 #: modules/johncms/admin/templates/smilies.twig:21
 msgid "The list is built again when this page is opened; build it now if a picture does not show up."
-msgstr ""
+msgstr "ระบบจะสร้างรายการใหม่เมื่อเปิดหน้านี้ หากรูปภาพไม่แสดง สามารถสั่งสร้างรายการใหม่ได้ทันที"
 
 #: modules/johncms/admin/templates/smilies.twig:23
 msgid "Build the list again"
-msgstr ""
+msgstr "สร้างรายการใหม่"
 
 #: modules/johncms/admin/templates/smilies.twig:62
 msgid "How to add a smiley"
-msgstr ""
+msgstr "วิธีเพิ่มอีโมติคอน"
 
 #: modules/johncms/admin/templates/smilies.twig:65
 msgid "Put a picture (GIF, PNG or JPG) in one of the folders of %s. Its file name becomes the code. The site picks the new picture up when this page is opened."
-msgstr ""
+msgstr "วางรูป GIF, PNG หรือ JPG ไว้ในโฟลเดอร์ใดโฟลเดอร์หนึ่งของ %s ชื่อไฟล์จะกลายเป็นรหัส ระบบจะตรวจพบรูปใหม่เมื่อเปิดหน้านี้"
 
 #: modules/johncms/admin/templates/smilies.twig:67
 msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
-msgstr ""
+msgstr "รหัสแบบง่ายไม่มีเครื่องหมายโคลอนปิดท้าย เช่น smile.gif ใช้รหัส :smile"
 
 #: modules/johncms/admin/templates/smilies.twig:68
 msgid "only the staff may use them."
-msgstr ""
+msgstr "เฉพาะทีมงานเท่านั้นที่ใช้ได้"
 
 #: modules/johncms/admin/templates/smilies.twig:69
 msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
-msgstr ""
+msgstr "หมวดหมู่ของแค็ตตาล็อก เขียนรหัสด้วยอักษรละตินหรืออักษรซีริลลิกที่เทียบกันได้ เช่น kot.gif ใช้ :kot: และ :кот:"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
-msgstr ""
+msgstr "สำหรับทีมงาน"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
-msgstr ""
+msgstr "แบบง่าย"
 
 #: modules/johncms/admin/templates/smilies.twig:83
 msgid "Categories of the catalogue"
-msgstr ""
+msgstr "หมวดหมู่ในแค็ตตาล็อก"
 
 #: modules/johncms/admin/templates/smilies.twig:38
 msgid "The folder is empty."
-msgstr ""
+msgstr "โฟลเดอร์ว่างอยู่"
 
 #: modules/johncms/admin/templates/smilies.twig:48
 msgid "Written as"
-msgstr ""
+msgstr "เขียนเป็น"
 
 #: modules/johncms/admin/templates/style-guide.twig:15
 msgid "Colors"
-msgstr ""
+msgstr "สี"
 
 #: modules/johncms/admin/templates/style-guide.twig:16
 msgid "Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one."
-msgstr ""
+msgstr "แต่ละสีเป็นพร็อพเพอร์ตีแบบกำหนดเอง ธีมสว่างและมืดต่างกันที่ค่าเท่านั้น หน้าที่ใช้พร็อพเพอร์ตีเหล่านี้จึงรองรับธีมมืดได้โดยไม่ต้องเพิ่มสไตล์"
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr ""
+msgstr "ตัวอักษร"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
-msgstr ""
+msgstr "ใช้แบบอักษรระบบของอุปกรณ์ และใช้แบบอักษรความกว้างคงที่สำหรับโค้ด ตัวระบุ และข้อมูลเมตา"
 
 #: modules/johncms/admin/templates/style-guide.twig:27
 msgid "Icons"
-msgstr ""
+msgstr "ไอคอน"
 
 #: modules/johncms/admin/templates/style-guide.twig:28
 msgid "Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include."
-msgstr ""
+msgstr "ไอคอน Lucide จากสไปรต์ของแผงผู้ดูแลระบบ ไอคอนใช้สีของข้อความรอบข้าง คลิกไอคอนเพื่อคัดลอกคำสั่ง include"
 
 #: modules/johncms/admin/templates/style-guide.twig:33
 msgid "Buttons"
-msgstr ""
+msgstr "ปุ่ม"
 
 #: modules/johncms/admin/templates/style-guide.twig:34
 msgid "One primary action per screen, secondary buttons for the rest, a danger button for what cannot be undone."
-msgstr ""
+msgstr "ใช้ปุ่มหลักหนึ่งปุ่มต่อหน้าจอ ใช้ปุ่มรองสำหรับการดำเนินการอื่น และใช้ปุ่มเตือนอันตรายสำหรับการดำเนินการที่ย้อนกลับไม่ได้"
 
 #: modules/johncms/admin/templates/style-guide.twig:39
 msgid "Badges"
-msgstr ""
+msgstr "ป้าย"
 
 #: modules/johncms/admin/templates/style-guide.twig:40
 msgid "A solid badge counts something, a soft one tells a state."
-msgstr ""
+msgstr "ป้ายสีทึบแสดงจำนวน ส่วนป้ายสีอ่อนแสดงสถานะ"
 
 #: modules/johncms/admin/templates/style-guide.twig:45
 msgid "Alerts"
-msgstr ""
+msgstr "การแจ้งเตือน"
 
 #: modules/johncms/admin/templates/style-guide.twig:46
 msgid "A message about the page or the result of an action."
-msgstr ""
+msgstr "ข้อความเกี่ยวกับหน้าหรือผลของการดำเนินการ"
 
 #: modules/johncms/admin/templates/style-guide.twig:51
 msgid "Cards"
-msgstr ""
+msgstr "การ์ด"
 
 #: modules/johncms/admin/templates/style-guide.twig:52
 msgid "A raised surface for a group of content. A table or a list put straight into a card runs to its edges."
-msgstr ""
+msgstr "พื้นผิวยกขึ้นสำหรับจัดกลุ่มเนื้อหา ตารางหรือรายการที่วางในตัวการ์ดโดยตรงจะขยายถึงขอบการ์ด"
 
 #: modules/johncms/admin/templates/style-guide.twig:57
 msgid "Forms"
-msgstr ""
+msgstr "แบบฟอร์ม"
 
 #: modules/johncms/admin/templates/style-guide.twig:58
 msgid "A label above every field, the help and the errors below it."
-msgstr ""
+msgstr "แต่ละช่องมีป้ายกำกับด้านบน และมีคำแนะนำกับข้อผิดพลาดด้านล่าง"
 
 #: modules/johncms/admin/templates/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "ตาราง"
 
 #: modules/johncms/admin/templates/style-guide.twig:64
 msgid "Records are listed in a table inside a card, with the pagination in its footer."
-msgstr ""
+msgstr "ข้อมูลจะแสดงเป็นตารางในตัวการ์ด โดยตัวแบ่งหน้าอยู่ในส่วนท้าย"
 
 #: modules/johncms/admin/templates/style-guide.twig:69
 msgid "Navigation"
-msgstr ""
+msgstr "การนำทาง"
 
 #: modules/johncms/admin/templates/style-guide.twig:70
 msgid "Tabs switch between the views of one page, pills filter a list."
-msgstr ""
+msgstr "แท็บใช้สลับมุมมองภายในหน้าเดียว ส่วนปุ่มทรงแคปซูลใช้กรองรายการ"
 
 #: modules/johncms/admin/templates/style-guide.twig:75
 msgid "Menus and dialogs"
-msgstr ""
+msgstr "เมนูและกล่องโต้ตอบ"
 
 #: modules/johncms/admin/templates/style-guide.twig:76
 msgid "Both open above the page and are Bootstrap components, driven by its data attributes. A dialog with content from the server opens from a link with data-admin-modal and is a page of its own without the script."
-msgstr ""
+msgstr "ทั้งสองเปิดซ้อนบนหน้าเว็บและเป็นคอมโพเนนต์ Bootstrap ที่ควบคุมด้วยแอตทริบิวต์ข้อมูล กล่องโต้ตอบที่ใช้เนื้อหาจากเซิร์ฟเวอร์เปิดผ่านลิงก์ที่มี data-admin-modal หากไม่มีสคริปต์ ลิงก์จะเปิดเป็นหน้าแยก"
 
 #: modules/johncms/admin/templates/style-guide.twig:81
 msgid "Lists of records"
-msgstr ""
+msgstr "รายการข้อมูล"
 
 #: modules/johncms/admin/templates/style-guide.twig:82
 msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
-msgstr ""
+msgstr "ส่วนประกอบของรายการในแผงผู้ดูแลระบบ วางส่วนต่าง ๆ ของรายการไว้ใน data-live-list เพื่อให้ผลการค้นหาและตัวกรองอัปเดตได้โดยไม่โหลดหน้าใหม่ ดู src/admin/js/live-list.ts"
 
 #: modules/johncms/admin/templates/style-guide.twig:87
 msgid "Lists and progress"
-msgstr ""
+msgstr "รายการและความคืบหน้า"
 
 #: modules/johncms/admin/templates/style-guide.twig:88
 msgid "A list of links or settings, and how far a long task has gone."
-msgstr ""
+msgstr "รายการลิงก์หรือการตั้งค่า รวมถึงความคืบหน้าของงานที่ใช้เวลานาน"
 
 #: modules/johncms/admin/templates/style-guide.twig:93
 msgid "The page"
-msgstr ""
+msgstr "หน้า"
 
 #: modules/johncms/admin/templates/style-guide.twig:94
 msgid "Cards, panels, menus"
-msgstr ""
+msgstr "การ์ด แผง และเมนู"
 
 #: modules/johncms/admin/templates/style-guide.twig:95
 msgid "A raised surface under the pointer"
-msgstr ""
+msgstr "พื้นผิวยกขึ้นเมื่อชี้เมาส์"
 
 #: modules/johncms/admin/templates/style-guide.twig:96
 msgid "Fields, code, sunken blocks"
-msgstr ""
+msgstr "ช่อง โค้ด และบล็อกแบบยุบลึก"
 
 #: modules/johncms/admin/templates/style-guide.twig:97
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:8
 msgid "Text"
-msgstr ""
+msgstr "ข้อความ"
 
 #: modules/johncms/admin/templates/style-guide.twig:98
 msgid "Secondary text"
-msgstr ""
+msgstr "ข้อความรอง"
 
 #: modules/johncms/admin/templates/style-guide.twig:99
 msgid "Labels, meta information, placeholders"
-msgstr ""
+msgstr "ป้ายกำกับ ข้อมูลเมตา และข้อความตัวอย่างในช่อง"
 
 #: modules/johncms/admin/templates/style-guide.twig:100
 msgid "Hairlines and frames"
-msgstr ""
+msgstr "เส้นบางและกรอบ"
 
 #: modules/johncms/admin/templates/style-guide.twig:101
 msgid "A frame under the pointer, a menu"
-msgstr ""
+msgstr "กรอบเมื่อชี้เมาส์หรือกรอบเมนู"
 
 #: modules/johncms/admin/templates/style-guide.twig:102
 msgid "Main actions, links, focus"
-msgstr ""
+msgstr "การดำเนินการหลัก ลิงก์ และจุดโฟกัส"
 
 #: modules/johncms/admin/templates/style-guide.twig:103
 msgid "A tint of the accent"
-msgstr ""
+msgstr "เฉดอ่อนของสีเน้น"
 
 #: modules/johncms/admin/templates/style-guide.twig:104
 msgid "Text on the accent"
-msgstr ""
+msgstr "ข้อความบนสีเน้น"
 
 #: modules/johncms/admin/templates/style-guide.twig:105
 msgid "Errors and deletion"
-msgstr ""
+msgstr "ข้อผิดพลาดและการลบ"
 
 #: modules/johncms/admin/templates/style-guide.twig:106
 msgid "Warnings, what is waiting"
-msgstr ""
+msgstr "คำเตือนและรายการที่รอดำเนินการ"
 
 #: modules/johncms/admin/templates/style-guide.twig:107
 msgid "Neutral notices"
-msgstr ""
+msgstr "ข้อความแจ้งข้อมูลทั่วไป"
 
 #: modules/johncms/admin/templates/style-guide.twig:111
 msgid "Contents"
-msgstr ""
+msgstr "เนื้อหา"
 
 #: modules/johncms/admin/templates/style-guide.twig:147
 msgid "Copy the include"
-msgstr ""
+msgstr "คัดลอกคำสั่ง include"
 
 #: modules/johncms/admin/templates/style-guide.twig:148
 msgid "Copied"
-msgstr ""
+msgstr "คัดลอกแล้ว"
 
 #: modules/johncms/admin/templates/style-guide.twig:149
 msgid "Error"
-msgstr ""
+msgstr "ข้อผิดพลาด"
 
 #: modules/johncms/admin/templates/style-guide/example.twig:13
 msgid "Markup"
-msgstr ""
+msgstr "มาร์กอัป"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/icon.twig:5
 #: modules/johncms/admin/templates/system-check.twig:15
 msgid "Warning"
-msgstr ""
+msgstr "คำเตือน"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:5
 msgid "The cache has not been cleared for a long time."
-msgstr ""
+msgstr "ไม่ได้ล้างแคชมานานแล้ว"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:8
 msgid "Published"
-msgstr ""
+msgstr "เผยแพร่แล้ว"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:9
 msgid "Scheduled"
-msgstr ""
+msgstr "ตั้งเวลาแล้ว"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:44
 msgid "Draft"
-msgstr ""
+msgstr "ฉบับร่าง"
 
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:10
 msgid "Add"
-msgstr ""
+msgstr "เพิ่ม"
 
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/type.twig:6
 msgid "The text of a page: a description, a hint, a paragraph of help. 14px, the system font of the device."
-msgstr ""
+msgstr "ข้อความบนหน้า เช่น คำอธิบาย คำแนะนำ หรือย่อหน้าช่วยเหลือ ใช้แบบอักษรระบบของอุปกรณ์ขนาด 14px"
 
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:10
 #: modules/johncms/admin/templates/users/delete-dialog.twig:35
 msgid "The account is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "บัญชีจะถูกลบอย่างถาวร การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:39
 #: modules/johncms/admin/templates/user/view.twig:97
 msgid "Email"
-msgstr ""
+msgstr "อีเมล"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:9
 #: modules/johncms/admin/templates/user/view.twig:97
 #: modules/johncms/admin/templates/users/results.twig:47
 msgid "hidden"
-msgstr ""
+msgstr "ซ่อนอยู่"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:53
 #: modules/johncms/admin/templates/user/view.twig:112
 msgid "City, Country"
-msgstr ""
+msgstr "เมือง ประเทศ"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:11
 #: modules/johncms/admin/templates/user/edit.twig:27
 msgid "Nickname"
-msgstr ""
+msgstr "ชื่อเล่น"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:9
 msgid "Nobody but the administration sees it."
-msgstr ""
+msgstr "มีเพียงผู้ดูแลระบบเท่านั้นที่เห็น"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:15
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:7
 msgid "Moderator"
-msgstr ""
+msgstr "ผู้ดูแลเนื้อหา"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:22
 msgid "Fill in the title"
-msgstr ""
+msgstr "กรอกชื่อเรื่อง"
 
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:13
 #: modules/johncms/admin/templates/style-guide/examples/progress.twig:1
 msgid "Total"
-msgstr ""
+msgstr "ทั้งหมด"
 
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:13
 msgid "The account and everything it wrote will be removed. This cannot be undone."
-msgstr ""
+msgstr "ระบบจะนำบัญชีและเนื้อหาทั้งหมดที่บัญชีเขียนออก การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:2
 #: modules/johncms/admin/templates/users.twig:26
 msgid "All accounts"
-msgstr ""
+msgstr "บัญชีทั้งหมด"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:6
 #: modules/johncms/admin/templates/users.twig:39
 msgid "Search users"
-msgstr ""
+msgstr "ค้นหาผู้ใช้"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:7
 #: modules/johncms/admin/templates/users.twig:40
 msgid "Nickname, e-mail, ID or IP"
-msgstr ""
+msgstr "ชื่อเล่น อีเมล, ID หรือ IP"
 
 #: modules/johncms/admin/templates/system-check.twig:52
 msgid "Checked at %s · PHP %s"
-msgstr ""
+msgstr "ตรวจสอบเมื่อ %s · PHP %s"
 
 #: modules/johncms/admin/templates/system-check.twig:57
 msgid "Check cache and storage"
-msgstr ""
+msgstr "ตรวจสอบแคชและพื้นที่จัดเก็บ"
 
 #: modules/johncms/admin/templates/system-check.twig:58
 msgid "Test reading and writing with temporary data, then remove it. This may take a few seconds."
-msgstr ""
+msgstr "ทดสอบการอ่านและเขียนด้วยข้อมูลชั่วคราวแล้วนำข้อมูลออก อาจใช้เวลาสองสามวินาที"
 
 #: modules/johncms/admin/templates/system-check.twig:64
 msgid "Some required checks failed: the site may not work correctly until they are fixed."
-msgstr ""
+msgstr "การตรวจสอบที่จำเป็นบางรายการไม่ผ่าน เว็บไซต์อาจทำงานไม่ถูกต้องจนกว่าจะแก้ไข"
 
 #: modules/johncms/admin/templates/system-check.twig:69
 msgid "No critical problems were found. Review the recommendations below."
-msgstr ""
+msgstr "ไม่พบปัญหาร้ายแรง ดูคำแนะนำด้านล่าง"
 
 #: modules/johncms/admin/templates/system-check.twig:74
 msgid "The completed checks found no critical problems or warnings."
-msgstr ""
+msgstr "การตรวจสอบที่เสร็จแล้วไม่พบปัญหาร้ายแรงหรือคำเตือน"
 
 #: modules/johncms/admin/templates/system-check.twig:80
 msgid "The diagnosis is incomplete: some checks could not run. Review their results and check the application log."
-msgstr ""
+msgstr "การวินิจฉัยไม่สมบูรณ์ เนื่องจากบางรายการทำงานไม่ได้ ตรวจสอบผลลัพธ์และบันทึกของแอปพลิเคชัน"
 
 #: modules/johncms/admin/templates/system-check.twig:13
 msgid "Passed"
-msgstr ""
+msgstr "ผ่าน"
 
 #: modules/johncms/admin/templates/system-check.twig:14
 msgid "Critical"
-msgstr ""
+msgstr "ร้ายแรง"
 
 #: modules/johncms/admin/templates/system-check.twig:16
 msgid "Information"
-msgstr ""
+msgstr "ข้อมูล"
 
 #: modules/johncms/admin/templates/system-check.twig:17
 msgid "Skipped"
-msgstr ""
+msgstr "ข้าม"
 
 #: modules/johncms/admin/templates/system-check.twig:18
 msgid "Could not check"
-msgstr ""
+msgstr "ตรวจสอบไม่ได้"
 
 #: modules/johncms/admin/templates/system-check.twig:40
 msgid "Documentation"
-msgstr ""
+msgstr "เอกสารประกอบ"
 
 #: modules/johncms/admin/templates/user-roles.twig:24
 msgid "What each role may do"
-msgstr ""
+msgstr "สิทธิ์ของแต่ละบทบาท"
 
 #: modules/johncms/admin/templates/user-roles.twig:28
 msgid "Everybody signed in holds the \"%s\" role; it is not given out."
-msgstr ""
+msgstr "ทุกคนที่เข้าสู่ระบบได้รับบทบาท “%s” โดยอัตโนมัติ โดยไม่ต้องมอบให้แยกต่างหาก"
 
 #: modules/johncms/admin/templates/user-roles.twig:37
 #: modules/johncms/admin/templates/user-roles.twig:63
 msgid "Valid until"
-msgstr ""
+msgstr "ใช้ได้ถึง"
 
 #: modules/johncms/admin/templates/user-roles.twig:52
 msgid "Expired"
-msgstr ""
+msgstr "หมดอายุ"
 
 #: modules/johncms/admin/templates/user-roles.twig:77
 msgid "Leave the date empty to grant the role without an end date."
-msgstr ""
+msgstr "เว้นวันที่ว่างไว้เพื่อมอบบทบาทโดยไม่กำหนดวันสิ้นสุด"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:33
 msgid "What it takes away"
-msgstr ""
+msgstr "สิทธิ์ที่ถูกระงับ"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:44
 #: modules/johncms/admin/templates/user/ban-dialog.twig:47
 msgid "How long"
-msgstr ""
+msgstr "นานเท่าใด"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:50
 msgid "Counted in"
-msgstr ""
+msgstr "หน่วยเวลา"
 
 #: modules/johncms/admin/templates/user/bans.twig:35
 msgid "No bans yet"
-msgstr ""
+msgstr "ยังไม่มีการแบน"
 
 #: modules/johncms/admin/templates/user/bans.twig:44
 msgid "Length"
-msgstr ""
+msgstr "ระยะเวลา"
 
 #: modules/johncms/admin/templates/user/edit.twig:24
 #: modules/johncms/admin/templates/user/view.twig:93
 msgid "Account"
-msgstr ""
+msgstr "บัญชี"
 
 #: modules/johncms/admin/templates/user/edit.twig:29
 #: modules/johncms/admin/templates/user/view.twig:110
 msgid "Gender"
-msgstr ""
+msgstr "เพศ"
 
 #: modules/johncms/admin/templates/user/edit.twig:31
 msgid "Not specified"
-msgstr ""
+msgstr "ไม่ระบุ"
 
 #: modules/johncms/admin/templates/user/edit.twig:43
 msgid "Show the e-mail to everyone"
-msgstr ""
+msgstr "แสดงอีเมลให้ทุกคนเห็น"
 
 #: modules/johncms/admin/templates/user/edit.twig:55
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
-msgstr ""
+msgstr "วันเกิด"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"
-msgstr ""
+msgstr "เดือน"
 
 #: modules/johncms/admin/templates/user/edit.twig:59
 msgid "Year"
-msgstr ""
+msgstr "ปี"
 
 #: modules/johncms/admin/templates/user/edit.twig:62
 msgid "A birthday needs the day, the month and the year"
-msgstr ""
+msgstr "วันเกิดต้องระบุทั้งวัน เดือน และปี"
 
 #: modules/johncms/admin/templates/user/edit.twig:67
 #: modules/johncms/admin/templates/user/view.twig:117
 msgid "About"
-msgstr ""
+msgstr "เกี่ยวกับ"
 
 #: modules/johncms/admin/templates/user/edit.twig:77
 #: modules/johncms/admin/templates/user/view.twig:113
 msgid "Phone number"
-msgstr ""
+msgstr "หมายเลขโทรศัพท์"
 
 #: modules/johncms/admin/templates/user/edit.twig:91
 msgid "Nobody may vote for the karma of the account"
-msgstr ""
+msgstr "ไม่มีใครโหวตคาร์มาให้บัญชีนี้ได้"
 
 #: modules/johncms/admin/templates/user/edit.twig:96
 #: modules/johncms/admin/templates/user/view.twig:199
 msgid "Admin Notes"
-msgstr ""
+msgstr "บันทึกของผู้ดูแลระบบ"
 
 #: modules/johncms/admin/templates/user/edit.twig:98
 msgid "Seen only by the staff who may read the notes."
-msgstr ""
+msgstr "เฉพาะทีมงานที่มีสิทธิ์อ่านบันทึกเท่านั้นที่เห็น"
 
 #: modules/johncms/admin/templates/user/password.twig:14
 #: modules/johncms/admin/templates/user/password.twig:17
 msgid "New password"
-msgstr ""
+msgstr "รหัสผ่านใหม่"
 
 #: modules/johncms/admin/templates/user/password.twig:20
 msgid "At least 6 characters."
-msgstr ""
+msgstr "อย่างน้อย 6 อักขระ"
 
 #: modules/johncms/admin/templates/user/password.twig:23
 msgid "Repeat the password"
-msgstr ""
+msgstr "กรอกรหัสผ่านอีกครั้ง"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign out on my other devices"
-msgstr ""
+msgstr "ออกจากระบบบนอุปกรณ์อื่นของฉัน"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign the account out on every device"
-msgstr ""
+msgstr "ออกจากระบบบัญชีนี้บนทุกอุปกรณ์"
 
 #: modules/johncms/admin/templates/user/password.twig:34
 msgid "Change the password"
-msgstr ""
+msgstr "เปลี่ยนรหัสผ่าน"
 
 #: modules/johncms/admin/templates/user/sessions.twig:14
 msgid "Active sessions"
-msgstr ""
+msgstr "เซสชันที่ใช้งานอยู่"
 
 #: modules/johncms/admin/templates/user/sessions.twig:18
 msgid "Close all sessions"
-msgstr ""
+msgstr "ปิดทุกเซสชัน"
 
 #: modules/johncms/admin/templates/user/sessions.twig:23
 msgid "The account is not signed in anywhere"
-msgstr ""
+msgstr "บัญชีไม่ได้เข้าสู่ระบบอยู่ที่ใด"
 
 #: modules/johncms/admin/templates/user/sessions.twig:29
 msgid "Device"
-msgstr ""
+msgstr "อุปกรณ์"
 
 #: modules/johncms/admin/templates/user/sessions.twig:30
 msgid "Sign-in method"
-msgstr ""
+msgstr "วิธีเข้าสู่ระบบ"
 
 #: modules/johncms/admin/templates/user/sessions.twig:31
 msgid "Signed in"
-msgstr ""
+msgstr "เข้าสู่ระบบแล้ว"
 
 #: modules/johncms/admin/templates/user/sessions.twig:32
 msgid "Last activity"
-msgstr ""
+msgstr "กิจกรรมล่าสุด"
 
 #: modules/johncms/admin/templates/user/sessions.twig:33
 msgid "Expires"
-msgstr ""
+msgstr "หมดอายุเมื่อ"
 
 #: modules/johncms/admin/templates/user/sessions.twig:41
 msgid "Unknown device"
-msgstr ""
+msgstr "ไม่ทราบอุปกรณ์"
 
 #: modules/johncms/admin/templates/user/sessions.twig:43
 msgid "This device"
-msgstr ""
+msgstr "อุปกรณ์นี้"
 
 #: modules/johncms/admin/templates/user/sessions.twig:54
 #: modules/johncms/admin/templates/user/sessions.twig:56
 msgid "opened by %s"
-msgstr ""
+msgstr "เปิดโดย %s"
 
 #: modules/johncms/admin/templates/user/sessions.twig:66
 msgid "remembered"
-msgstr ""
+msgstr "จดจำการเข้าสู่ระบบ"
 
 #: modules/johncms/admin/templates/user/sessions.twig:73
 msgctxt "session"
 msgid "End"
-msgstr ""
+msgstr "สิ้นสุด"
 
 #: modules/johncms/admin/templates/user/view.twig:33
 #: modules/johncms/admin/templates/users/results.twig:69
 msgid "Active"
-msgstr ""
+msgstr "ใช้งานอยู่"
 
 #: modules/johncms/admin/templates/user/view.twig:54
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "Guestbook"
-msgstr ""
+msgstr "สมุดเยี่ยม"
 
 #: modules/johncms/admin/templates/user/view.twig:61
 msgid "off"
-msgstr ""
+msgstr "ปิด"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History: %s"
-msgstr ""
+msgstr "ประวัติ: %s"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History"
-msgstr ""
+msgstr "ประวัติ"
 
 #: modules/johncms/admin/templates/user/view.twig:76
 msgid "No bans in force"
-msgstr ""
+msgstr "ไม่มีการแบนที่มีผล"
 
 #: modules/johncms/admin/templates/user/view.twig:98
 msgid "approved by %s"
-msgstr ""
+msgstr "อนุมัติโดย %s"
 
 #: modules/johncms/admin/templates/user/view.twig:99
 msgid "Registered via"
-msgstr ""
+msgstr "ลงทะเบียนผ่าน"
 
 #: modules/johncms/admin/templates/user/view.twig:100
 msgid "Time on the site"
-msgstr ""
+msgstr "เวลาบนเว็บไซต์"
 
 #: modules/johncms/admin/templates/user/view.twig:118
 msgid "The user has not told anything about themselves"
-msgstr ""
+msgstr "ผู้ใช้ยังไม่ได้เขียนข้อมูลเกี่ยวกับตนเอง"
 
 #: modules/johncms/admin/templates/user/view.twig:123
 msgid "Linked accounts"
-msgstr ""
+msgstr "บัญชีที่เชื่อมโยง"
 
 #: modules/johncms/admin/templates/user/view.twig:125
 msgid "No services are linked"
-msgstr ""
+msgstr "ไม่มีบริการที่เชื่อมโยง"
 
 #: modules/johncms/admin/templates/user/view.twig:130
 msgid "Service"
-msgstr ""
+msgstr "บริการ"
 
 #: modules/johncms/admin/templates/user/view.twig:131
 msgid "Account in the service"
-msgstr ""
+msgstr "บัญชีในบริการ"
 
 #: modules/johncms/admin/templates/user/view.twig:132
 msgid "Linked"
-msgstr ""
+msgstr "เชื่อมโยงแล้ว"
 
 #: modules/johncms/admin/templates/user/view.twig:133
 msgid "Last sign-in"
-msgstr ""
+msgstr "เข้าสู่ระบบล่าสุด"
 
 #: modules/johncms/admin/templates/user/view.twig:157
 msgid "Where from"
-msgstr ""
+msgstr "เข้าจาก"
 
 #: modules/johncms/admin/templates/user/view.twig:161
 #: modules/johncms/admin/templates/user/view.twig:176
 msgid "Through a proxy"
-msgstr ""
+msgstr "ผ่านพร็อกซี"
 
 #: modules/johncms/admin/templates/user/view.twig:167
 msgid "Others from this address"
-msgstr ""
+msgstr "บัญชีอื่นจากที่อยู่นี้"
 
 #: modules/johncms/admin/templates/user/view.twig:175
 msgid "Earlier addresses"
-msgstr ""
+msgstr "ที่อยู่ก่อนหน้า"
 
 #: modules/johncms/admin/templates/user/view.twig:177
 msgid "Date"
-msgstr ""
+msgstr "วันที่"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:15
 msgid "The cleanup removes the accounts that were registered long ago, have not been seen for months and left next to nothing on the site."
-msgstr ""
+msgstr "การล้างข้อมูลจะนำบัญชีที่ลงทะเบียนมานาน ไม่ได้เข้าชมมาหลายเดือน และแทบไม่ได้ฝากเนื้อหาไว้บนเว็บไซต์ออก"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:23
 msgid "Who is removed"
-msgstr ""
+msgstr "บัญชีที่จะถูกนำออก"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 msgid "more than 6 months ago"
-msgstr ""
+msgstr "มากกว่า 6 เดือนที่ผ่านมา"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "more than 5 months ago"
-msgstr ""
+msgstr "มากกว่า 5 เดือนที่ผ่านมา"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 msgid "no posts"
-msgstr ""
+msgstr "ไม่มีโพสต์"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "fewer than 10 posts"
-msgstr ""
+msgstr "น้อยกว่า 10 โพสต์"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 msgid "fewer than 10"
-msgstr ""
+msgstr "น้อยกว่า 10"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:36
 msgid "An account holding a role is staff and is never removed, however quiet."
-msgstr ""
+msgstr "บัญชีที่มีบทบาทถือเป็นทีมงานและจะไม่ถูกนำออก แม้จะไม่ได้ใช้งาน"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:43
 msgid "What goes with them"
-msgstr ""
+msgstr "ข้อมูลที่จะถูกนำออกด้วย"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:48
 msgid "The account, its bans and the history of its addresses"
-msgstr ""
+msgstr "บัญชี การแบน และประวัติที่อยู่ของบัญชี"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:49
 msgid "The photo album with its files"
-msgstr ""
+msgstr "อัลบั้มรูปพร้อมไฟล์"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:50
 msgid "The guestbook of the account"
-msgstr ""
+msgstr "สมุดเยี่ยมของบัญชี"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:51
 msgid "Personal messages and contacts"
-msgstr ""
+msgstr "ข้อความส่วนตัวและรายชื่อติดต่อ"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:52
 msgid "The karma votes about the account"
-msgstr ""
+msgstr "คะแนนโหวตคาร์มาของบัญชี"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:53
 msgid "Its comments and guestbook posts"
-msgstr ""
+msgstr "ความคิดเห็นและข้อความในสมุดเยี่ยมของบัญชี"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:54
 msgid "The marks of what it has read in the forum"
-msgstr ""
+msgstr "เครื่องหมายกระทู้ที่อ่านแล้วในเว็บบอร์ด"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:67
 msgid "To be removed"
-msgstr ""
+msgstr "จะถูกนำออก"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:71
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:18
 msgid "The accounts are deleted for good. This cannot be undone."
-msgstr ""
+msgstr "บัญชีจะถูกลบอย่างถาวร การดำเนินการนี้ย้อนกลับไม่ได้"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:80
 msgid "Nothing to clean up"
-msgstr ""
+msgstr "ไม่มีข้อมูลให้ล้าง"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:81
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:20
 msgid "No account meets the conditions now."
-msgstr ""
+msgstr "ขณะนี้ไม่มีบัญชีที่ตรงตามเงื่อนไข"
 
 #: modules/johncms/admin/templates/users.twig:28
 msgid "Registered today"
-msgstr ""
+msgstr "ลงทะเบียนวันนี้"
 
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:17
 msgid "%d account is removed together with everything it left on the site."
 msgid_plural "%d accounts are removed together with everything they left on the site."
-msgstr[0] ""
+msgstr[0] "ระบบจะนำ %d บัญชีออกพร้อมข้อมูลทั้งหมดที่บัญชีฝากไว้บนเว็บไซต์"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:37
 msgid "Also hide what the user wrote"
-msgstr ""
+msgstr "ซ่อนเนื้อหาที่ผู้ใช้เขียนด้วย"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:50
 msgid "All threads and posts created by the user go in the hidden state"
-msgstr ""
+msgstr "ระบบจะซ่อนกระทู้และโพสต์ทั้งหมดที่ผู้ใช้สร้าง"
 
 #: modules/johncms/admin/templates/users/results.twig:58
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
+msgstr[0] "%d ข้อความ"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"
-msgstr ""
+msgstr "ยืนยันทั้งหมด"
 

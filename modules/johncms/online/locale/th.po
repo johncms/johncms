@@ -17,7 +17,7 @@ msgstr ""
 #: modules/johncms/online/src/Application/FiltersBuilder.php:25
 #: modules/johncms/online/templates/homepage/users.twig:9
 msgid "Guests"
-msgstr ""
+msgstr "ผู้เยี่ยมชม"
 
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:30
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:41
@@ -30,126 +30,126 @@ msgstr ""
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
 #: modules/johncms/online/templates/public/components/filters.twig:2
 msgid "Online"
-msgstr ""
+msgstr "ออนไลน์"
 
 #: modules/johncms/online/src/Application/Controllers/HistoryController.php:31
 #: modules/johncms/online/src/Application/FiltersBuilder.php:21
 msgid "History"
-msgstr ""
+msgstr "ประวัติ"
 
 #: modules/johncms/online/src/Application/Controllers/IndexController.php:31
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Who is online?"
-msgstr ""
+msgstr "ใครกำลังออนไลน์"
 
 #: modules/johncms/online/src/Application/Controllers/IpController.php:29
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:36
 #: modules/johncms/online/src/Application/FiltersBuilder.php:26
 msgid "IP Activity"
-msgstr ""
+msgstr "กิจกรรมของ IP"
 
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:35
 #: modules/johncms/online/templates/public/ip.twig:28
 #: modules/johncms/online/templates/public/layout.twig:31
 msgid "IP details"
-msgstr ""
+msgstr "รายละเอียด IP"
 
 #: modules/johncms/online/src/Application/FiltersBuilder.php:20
 #: modules/johncms/online/templates/homepage/users.twig:8
 msgid "Users"
-msgstr ""
+msgstr "ผู้ใช้"
 
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:29
 msgid "Access denied"
-msgstr ""
+msgstr "ไม่มีสิทธิ์เข้าถึง"
 
 #: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:36
 msgid "Guest"
-msgstr ""
+msgstr "ผู้เยี่ยมชม"
 
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Full list"
-msgstr ""
+msgstr "รายการทั้งหมด"
 
 #: modules/johncms/online/templates/homepage/users.twig:22
 msgid "No members online"
-msgstr ""
+msgstr "ไม่มีสมาชิกออนไลน์"
 
 #: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
-msgstr ""
+msgstr "สมาชิกที่กำลังเปิดดูเว็บไซต์จะแสดงที่นี่"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:15
 msgid "Copy IP"
-msgstr ""
+msgstr "คัดลอก IP"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:70
 msgid "Whois lookup is unavailable. Try again later."
-msgstr ""
+msgstr "ไม่สามารถค้นหาข้อมูล Whois ได้ โปรดลองอีกครั้งในภายหลัง"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:82
 msgid "User-Agents for this IP in the last 5 minutes"
-msgstr ""
+msgstr "User-Agent ของ IP นี้ในช่วง 5 นาทีที่ผ่านมา"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:96
 msgid "No User-Agents recorded in the last 5 minutes."
-msgstr ""
+msgstr "ไม่พบข้อมูล User-Agent ในช่วง 5 นาทีที่ผ่านมา"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:3
 msgid "Last visit"
-msgstr ""
+msgstr "เข้าชมล่าสุด"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
-msgstr ""
+msgstr "จำนวนครั้งที่เปลี่ยนหน้า"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"
-msgstr ""
+msgstr "ใช้งานล่าสุดเมื่อ %s วินาทีที่แล้ว"
 
 #: modules/johncms/online/templates/public/ip.twig:10
 msgid "Page requests and distinct User-Agents over the last 5 minutes."
-msgstr ""
+msgstr "จำนวนคำขอเปิดหน้าและ User-Agent ที่แตกต่างกันในช่วง 5 นาทีที่ผ่านมา"
 
 #: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
-msgstr[0] ""
+msgstr[0] "%s คำขอ / 5 นาที"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
-msgstr ""
+msgstr "จำนวน UA ที่แตกต่างกันในคำขอช่วง 5 นาที: %s"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "%s UA / 5 min"
-msgstr ""
+msgstr "%s UA / 5 นาที"
 
 #: modules/johncms/online/templates/public/ip.twig:36
 #: modules/johncms/online/templates/public/users.twig:28
 msgid "List is empty"
-msgstr ""
+msgstr "ไม่มีรายการ"
 
 #: modules/johncms/online/templates/public/layout.twig:15
 msgid "Total"
-msgstr ""
+msgstr "ทั้งหมด"
 
 #: modules/johncms/online/templates/public/layout.twig:46
 msgid "Could not load IP details."
-msgstr ""
+msgstr "โหลดรายละเอียด IP ไม่สำเร็จ"
 
 #: modules/johncms/online/templates/public/layout.twig:47
 msgid "Open IP details page"
-msgstr ""
+msgstr "เปิดหน้ารายละเอียด IP"
 
 #: modules/johncms/online/templates/public/users.twig:11
 msgid "Users who visited in the last two days and are no longer online."
-msgstr ""
+msgstr "ผู้ใช้ที่เข้าชมเว็บไซต์ในช่วงสองวันที่ผ่านมาและไม่ได้ออนไลน์แล้ว"
 
 #: modules/johncms/online/templates/public/users.twig:13
 msgid "Guest sessions active in the last 5 minutes."
-msgstr ""
+msgstr "เซสชันของผู้เยี่ยมชมที่มีการใช้งานในช่วง 5 นาทีที่ผ่านมา"
 
 #: modules/johncms/online/templates/public/users.twig:15
 msgid "Registered users active in the last 5 minutes."
-msgstr ""
+msgstr "ผู้ใช้ที่ลงทะเบียนแล้วและมีการใช้งานในช่วง 5 นาทีที่ผ่านมา"
 

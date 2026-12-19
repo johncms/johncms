@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:39
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:26
 msgid "Photo albums"
-msgstr ""
+msgstr "อัลบั้มรูป"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:75
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:89
@@ -28,7 +28,7 @@ msgstr ""
 #: modules/johncms/album/templates/public/edit-photo.twig:6
 #: modules/johncms/album/templates/public/move-photo.twig:10
 msgid "Photo"
-msgstr ""
+msgstr "รูปภาพ"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:83
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:32
@@ -48,7 +48,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:34
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:52
 msgid "Albums"
-msgstr ""
+msgstr "อัลบั้ม"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:85
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
@@ -61,7 +61,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "Your albums"
-msgstr ""
+msgstr "อัลบั้มของคุณ"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:85
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
@@ -73,100 +73,100 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "User albums"
-msgstr ""
+msgstr "อัลบั้มของผู้ใช้"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
 msgid "Photos moved"
-msgstr ""
+msgstr "รูปภาพที่ย้ายแล้ว"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:44
 msgid "Previews used in place of originals"
-msgstr ""
+msgstr "รูปตัวอย่างที่ใช้แทนต้นฉบับ"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:45
 msgid "Photos without files"
-msgstr ""
+msgstr "รูปภาพที่ไม่มีไฟล์"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:46
 msgid "File operations failed"
-msgstr ""
+msgstr "ดำเนินการกับไฟล์ไม่สำเร็จ"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:47
 msgid "Old copies removed"
-msgstr ""
+msgstr "นำสำเนาเก่าออกแล้ว"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
 msgid "Unreferenced files deleted"
-msgstr ""
+msgstr "ลบไฟล์ที่ไม่มีการอ้างอิงแล้ว"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
 msgid "Unreferenced files found"
-msgstr ""
+msgstr "พบไฟล์ที่ไม่มีการอ้างอิง"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
 msgid "Move album photos to private storage"
-msgstr ""
+msgstr "ย้ายรูปในอัลบั้มไปยังพื้นที่จัดเก็บส่วนตัว"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
 msgid "Moves the photos and removes old public copies that are no longer referenced."
-msgstr ""
+msgstr "ย้ายรูปภาพและนำสำเนาสาธารณะเก่าที่ไม่มีการอ้างอิงออก"
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
-msgstr ""
+msgstr "ลองหลายครั้งเกินไป โปรดลองอีกครั้งในภายหลัง"
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:47
 msgid "Incorrect Password"
-msgstr ""
+msgstr "รหัสผ่านไม่ถูกต้อง"
 
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:38
 msgid "Album deleted"
-msgstr ""
+msgstr "ลบอัลบั้มแล้ว"
 
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:37
 msgid "Image successfully deleted"
-msgstr ""
+msgstr "ลบรูปภาพแล้ว"
 
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:61
 msgid "Delete image"
-msgstr ""
+msgstr "ลบรูปภาพ"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
 msgid "Album successfully changed"
-msgstr ""
+msgstr "บันทึกการเปลี่ยนแปลงอัลบั้มแล้ว"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
 msgid "Album successfully created"
-msgstr ""
+msgstr "สร้างอัลบั้มแล้ว"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 msgid "Edit Album"
-msgstr ""
+msgstr "แก้ไขอัลบั้ม"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 #: modules/johncms/album/templates/public/index.twig:36
 #: modules/johncms/album/templates/public/list.twig:8
 #: modules/johncms/album/templates/public/list.twig:11
 msgid "Create Album"
-msgstr ""
+msgstr "สร้างอัลบั้ม"
 
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:52
 msgid "Image successfully changed"
-msgstr ""
+msgstr "บันทึกการเปลี่ยนแปลงรูปภาพแล้ว"
 
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:59
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:101
 msgid "Edit image"
-msgstr ""
+msgstr "แก้ไขรูปภาพ"
 
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:57
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:119
 msgid "Move image"
-msgstr ""
+msgstr "ย้ายรูปภาพ"
 
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:95
 msgid "Image successfully moved to the selected album"
-msgstr ""
+msgstr "ย้ายรูปภาพไปยังอัลบั้มที่เลือกแล้ว"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:35
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:56
@@ -177,315 +177,315 @@ msgstr ""
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:52
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:63
 msgid "Wrong data"
-msgstr ""
+msgstr "ข้อมูลไม่ถูกต้อง"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:37
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:59
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:69
 msgid "Access denied"
-msgstr ""
+msgstr "ไม่มีสิทธิ์เข้าถึง"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:41
 msgid "The photo could not be copied to the profile."
-msgstr ""
+msgstr "คัดลอกรูปภาพไปยังโปรไฟล์ไม่สำเร็จ"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:44
 msgid "Photo added to the profile"
-msgstr ""
+msgstr "เพิ่มรูปภาพในโปรไฟล์แล้ว"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:52
 #: modules/johncms/album/templates/public/components/photo-actions.twig:6
 #: modules/johncms/album/templates/public/components/photo-actions.twig:9
 msgid "Add to Profile"
-msgstr ""
+msgstr "เพิ่มในโปรไฟล์"
 
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:62
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:72
 msgid "Album List"
-msgstr ""
+msgstr "รายการอัลบั้ม"
 
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:133
 #: modules/johncms/album/templates/public/components/profile-preview.twig:11
 msgid "View photo"
-msgstr ""
+msgstr "ดูรูปภาพ"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:57
 msgid "An error occurred"
-msgstr ""
+msgstr "เกิดข้อผิดพลาด"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:64
 msgid "Image uploaded"
-msgstr ""
+msgstr "อัปโหลดรูปภาพแล้ว"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:74
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:117
 msgid "Upload image"
-msgstr ""
+msgstr "อัปโหลดรูปภาพ"
 
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 msgid "User albums:"
-msgstr ""
+msgstr "อัลบั้มของผู้ใช้:"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:33
 #: modules/johncms/album/src/Application/Services/AlbumFeedNavigation.php:34
 #: modules/johncms/album/templates/public/index.twig:45
 #: modules/johncms/album/templates/public/users.twig:6
 msgid "Album owners"
-msgstr ""
+msgstr "เจ้าของอัลบั้ม"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:56
 msgid "All"
-msgstr ""
+msgstr "ทั้งหมด"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:57
 msgid "Guys"
-msgstr ""
+msgstr "ผู้ชาย"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:58
 msgid "Girls"
-msgstr ""
+msgstr "ผู้หญิง"
 
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:38
 msgid "You cannot vote for this photo."
-msgstr ""
+msgstr "คุณไม่สามารถโหวตให้รูปนี้ได้"
 
 #: modules/johncms/album/src/Application/Dashboard/AlbumMetricsProvider.php:25
 msgid "photos added today"
-msgstr ""
+msgstr "รูปภาพที่เพิ่มวันนี้"
 
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
-msgstr ""
+msgstr "อัลบั้มรูป"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
-msgstr ""
+msgstr "ความคิดเห็น"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:35
 msgid "Manage the albums and the photos of another account"
-msgstr ""
+msgstr "จัดการอัลบั้มและรูปภาพของบัญชีอื่น"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:42
 msgid "Read the comments of the photos while they are switched off"
-msgstr ""
+msgstr "อ่านความคิดเห็นเกี่ยวกับรูปภาพได้แม้ปิดการแสดงความคิดเห็น"
 
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:43
 #: modules/johncms/album/templates/public/index.twig:16
 #, php-format
 msgid "%d photo in public albums"
 msgid_plural "%d photos in public albums"
-msgstr[0] ""
+msgstr[0] "รูปภาพ %d รูปในอัลบั้มสาธารณะ"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:25
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:37
 msgid "Album photo storage"
-msgstr ""
+msgstr "พื้นที่จัดเก็บรูปในอัลบั้ม"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:38
 #, php-format
 msgid "%d legacy photos, %d pending cleanups"
-msgstr ""
+msgstr "รูปภาพในระบบเดิม %d รูป งานล้างข้อมูลที่รออยู่ %d รายการ"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:42
 msgid "All existing files referenced by albums have left the public directory."
-msgstr ""
+msgstr "ย้ายไฟล์ที่อัลบั้มอ้างอิงทั้งหมดออกจากไดเรกทอรีสาธารณะแล้ว"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:43
 msgid "Run the album file migration. Existing public photo URLs can still be opened."
-msgstr ""
+msgstr "เรียกใช้การย้ายไฟล์อัลบั้ม URL สาธารณะเดิมของรูปภาพยังเปิดได้"
 
 #: modules/johncms/album/src/Application/Services/PhotoPresenter.php:129
 #: modules/johncms/album/templates/public/components/photo-tile.twig:6
 #, php-format
 msgid "Photo from %s"
-msgstr ""
+msgstr "รูปภาพจาก %s"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/templates/public/album-form.twig:12
 msgid "Title"
-msgstr ""
+msgstr "ชื่อเรื่อง"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 msgid "Invalid length"
-msgstr ""
+msgstr "ความยาวไม่ถูกต้อง"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:45
 msgid "You have not entered password"
-msgstr ""
+msgstr "ยังไม่ได้กรอกรหัสผ่าน"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 #: modules/johncms/album/templates/public/album-form.twig:37
 #: modules/johncms/album/templates/public/enter-password.twig:24
 #: modules/johncms/album/templates/public/enter-password.twig:26
 msgid "Password"
-msgstr ""
+msgstr "รหัสผ่าน"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:81
 #: modules/johncms/album/templates/public/list.twig:12
 #, php-format
 msgid "You can have up to %d albums."
-msgstr ""
+msgstr "คุณมีอัลบั้มได้ไม่เกิน %d อัลบั้ม"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:85
 msgid "The album already exists"
-msgstr ""
+msgstr "มีอัลบั้มนี้อยู่แล้ว"
 
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:43
 msgid "The weight of the file exceeds"
-msgstr ""
+msgstr "ไฟล์มีขนาดใหญ่เกินขีดจำกัด"
 
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:87
 msgid "The photo could not be uploaded."
-msgstr ""
+msgstr "อัปโหลดรูปภาพไม่สำเร็จ"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:43
 msgid "New photos"
-msgstr ""
+msgstr "รูปภาพใหม่"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:44
 msgid "Recent comments"
-msgstr ""
+msgstr "ความคิดเห็นล่าสุด"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:45
 msgid "Top Views"
-msgstr ""
+msgstr "ยอดเข้าชมสูงสุด"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:46
 msgid "Top Downloads"
-msgstr ""
+msgstr "ยอดดาวน์โหลดสูงสุด"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:47
 msgid "Top Comments"
-msgstr ""
+msgstr "ความคิดเห็นมากที่สุด"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:48
 msgid "Top Votes"
-msgstr ""
+msgstr "ยอดโหวตสูงสุด"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:49
 msgid "Top Worst"
-msgstr ""
+msgstr "คะแนนต่ำสุด"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:50
 msgid "Unread Comments"
-msgstr ""
+msgstr "ความคิดเห็นที่ยังไม่ได้อ่าน"
 
 #: modules/johncms/album/src/Install/Installer.php:57
 msgid "Nature"
-msgstr ""
+msgstr "ธรรมชาติ"
 
 #: modules/johncms/album/src/Install/Installer.php:58
 msgid "Landscapes and nature views"
-msgstr ""
+msgstr "ภูมิทัศน์และวิวธรรมชาติ"
 
 #: modules/johncms/album/src/Install/Installer.php:62
 msgid "A mountain lake surrounded by peaks"
-msgstr ""
+msgstr "ทะเลสาบกลางภูเขาที่ล้อมรอบด้วยยอดเขา"
 
 #: modules/johncms/album/src/Install/Installer.php:63
 msgid "A tiny bird chick in the grass"
-msgstr ""
+msgstr "ลูกนกตัวจิ๋วในพงหญ้า"
 
 #: modules/johncms/album/src/Install/Installer.php:69
 msgid "Animals"
-msgstr ""
+msgstr "สัตว์"
 
 #: modules/johncms/album/src/Install/Installer.php:70
 msgid "Photos of animals and insects"
-msgstr ""
+msgstr "ภาพถ่ายสัตว์และแมลง"
 
 #: modules/johncms/album/src/Install/Installer.php:74
 msgid "A bright rooster in close-up"
-msgstr ""
+msgstr "ภาพระยะใกล้ของไก่ตัวผู้สีสด"
 
 #: modules/johncms/album/src/Install/Installer.php:75
 msgid "A red squirrel on a tree branch"
-msgstr ""
+msgstr "กระรอกแดงบนกิ่งไม้"
 
 #: modules/johncms/album/src/Install/Installer.php:81
 msgid "My photos"
-msgstr ""
+msgstr "รูปภาพของฉัน"
 
 #: modules/johncms/album/src/Install/Installer.php:82
 msgid "A personal collection of favorite shots"
-msgstr ""
+msgstr "คอลเลกชันส่วนตัวของภาพโปรด"
 
 #: modules/johncms/album/src/Install/Installer.php:86
 msgid "A butterfly on a flower"
-msgstr ""
+msgstr "ผีเสื้อบนดอกไม้"
 
 #: modules/johncms/album/src/Install/Installer.php:87
 msgid "A grasshopper on a plant"
-msgstr ""
+msgstr "ตั๊กแตนบนต้นไม้"
 
 #: modules/johncms/album/src/Install/Installer.php:93
 msgid "Private album"
-msgstr ""
+msgstr "อัลบั้มส่วนตัว"
 
 #: modules/johncms/album/src/Install/Installer.php:94
 msgid "A private album visible to its owner only"
-msgstr ""
+msgstr "อัลบั้มส่วนตัวที่มีเพียงเจ้าของเท่านั้นที่มองเห็น"
 
 #: modules/johncms/album/src/Install/Installer.php:98
 msgid "A shot from a private album"
-msgstr ""
+msgstr "ภาพจากอัลบั้มส่วนตัว"
 
 #: modules/johncms/album/src/Install/Installer.php:104
 msgid "Password-protected album"
-msgstr ""
+msgstr "อัลบั้มที่ป้องกันด้วยรหัสผ่าน"
 
 #: modules/johncms/album/src/Install/Installer.php:105
 msgid "An album protected by a password (password: demo)"
-msgstr ""
+msgstr "อัลบั้มที่ป้องกันด้วยรหัสผ่าน (รหัสผ่าน: demo)"
 
 #: modules/johncms/album/src/Install/Installer.php:109
 msgid "A password-protected photo"
-msgstr ""
+msgstr "รูปภาพที่ป้องกันด้วยรหัสผ่าน"
 
 #: modules/johncms/album/src/Install/Installer.php:203
 msgid "A beautiful lake, such an atmospheric shot!"
-msgstr ""
+msgstr "ทะเลสาบสวยมาก ภาพนี้ถ่ายทอดบรรยากาศได้ดีจริง ๆ!"
 
 #: modules/johncms/album/src/Install/Installer.php:204
 msgid "I would love to visit this place."
-msgstr ""
+msgstr "อยากไปเที่ยวที่นี่จัง"
 
 #: modules/johncms/album/src/Install/Installer.php:205
 msgid "Great shot of the squirrel!"
-msgstr ""
+msgstr "ภาพกระรอกสวยมาก!"
 
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
-msgstr ""
+msgstr "ผีเสื้อน่ารัก"
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"
-msgstr ""
+msgstr "เลือกไฟล์"
 
 #: modules/johncms/album/templates/public/add-photo.twig:16
 msgid "Drop a photo here or choose a file"
-msgstr ""
+msgstr "ลากรูปภาพมาวางที่นี่หรือเลือกไฟล์"
 
 #: modules/johncms/album/templates/public/add-photo.twig:20
 msgid "JPG, PNG or GIF. Maximum file size: %d KB."
-msgstr ""
+msgstr "JPG, PNG หรือ GIF ขนาดไฟล์ไม่เกิน %d KB"
 
 #: modules/johncms/album/templates/public/add-photo.twig:26
 #: modules/johncms/album/templates/public/album-form.twig:16
 #: modules/johncms/album/templates/public/edit-photo.twig:8
 msgid "Description"
-msgstr ""
+msgstr "คำอธิบาย"
 
 #: modules/johncms/album/templates/public/add-photo.twig:29
 #: modules/johncms/album/templates/public/edit-photo.twig:11
 msgid "Up to %d characters."
-msgstr ""
+msgstr "ไม่เกิน %d อักขระ"
 
 #: modules/johncms/album/templates/public/add-photo.twig:32
 #: modules/johncms/album/templates/public/show.twig:8
 msgid "Add image"
-msgstr ""
+msgstr "เพิ่มรูปภาพ"
 
 #: modules/johncms/album/templates/public/add-photo.twig:33
 #: modules/johncms/album/templates/public/album-form.twig:50
@@ -493,95 +493,95 @@ msgstr ""
 #: modules/johncms/album/templates/public/move-photo.twig:21
 #: modules/johncms/album/templates/public/move-photo.twig:27
 msgid "Cancel"
-msgstr ""
+msgstr "ยกเลิก"
 
 #: modules/johncms/album/templates/public/album-form.twig:20
 msgid "Access"
-msgstr ""
+msgstr "สิทธิ์เข้าถึง"
 
 #: modules/johncms/album/templates/public/album-form.twig:23
 msgid "Everyone"
-msgstr ""
+msgstr "ทุกคน"
 
 #: modules/johncms/album/templates/public/album-form.twig:23
 msgid "Every visitor of the site sees the photos."
-msgstr ""
+msgstr "ผู้เยี่ยมชมเว็บไซต์ทุกคนเห็นรูปภาพได้"
 
 #: modules/johncms/album/templates/public/album-form.twig:24
 #: modules/johncms/album/templates/public/components/access-label.twig:4
 msgid "With Password"
-msgstr ""
+msgstr "ใช้รหัสผ่าน"
 
 #: modules/johncms/album/templates/public/album-form.twig:24
 msgid "Only those you tell the password to."
-msgstr ""
+msgstr "เฉพาะคนที่คุณบอกรหัสผ่าน"
 
 #: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only for me"
-msgstr ""
+msgstr "เฉพาะฉัน"
 
 #: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only you and the moderators."
-msgstr ""
+msgstr "เฉพาะคุณและผู้ดูแลเนื้อหา"
 
 #: modules/johncms/album/templates/public/album-form.twig:42
 msgid "Leave blank to keep the current password."
-msgstr ""
+msgstr "เว้นว่างเพื่อใช้รหัสผ่านเดิม"
 
 #: modules/johncms/album/templates/public/album-form.twig:44
 msgid "Enter a password for a password-protected album."
-msgstr ""
+msgstr "ระบุรหัสผ่านเพื่อป้องกันอัลบั้ม"
 
 #: modules/johncms/album/templates/public/album-form.twig:49
 #: modules/johncms/album/templates/public/edit-photo.twig:14
 msgid "Save"
-msgstr ""
+msgstr "บันทึก"
 
 #: modules/johncms/album/templates/public/components/access-label.twig:8
 msgid "Private"
-msgstr ""
+msgstr "ส่วนตัว"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:4
 #: modules/johncms/album/templates/public/components/photo-actions.twig:15
 msgid "Edit"
-msgstr ""
+msgstr "แก้ไข"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:6
 msgid "Earlier"
-msgstr ""
+msgstr "ก่อนหน้า"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:6
 msgid "Later"
-msgstr ""
+msgstr "ถัดไป"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:17
 msgid "Delete this album and its %d photos, including votes and comments?"
-msgstr ""
+msgstr "ต้องการลบอัลบั้มนี้พร้อมรูปภาพ %d รูป รวมถึงคะแนนโหวตและความคิดเห็นหรือไม่"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:18
 #: modules/johncms/album/templates/public/components/album-actions.twig:21
 #: modules/johncms/album/templates/public/components/photo-actions.twig:22
 #: modules/johncms/album/templates/public/components/photo-actions.twig:25
 msgid "Delete"
-msgstr ""
+msgstr "ลบ"
 
 #: modules/johncms/album/templates/public/components/filters.twig:2
 msgid "Photo collections"
-msgstr ""
+msgstr "คอลเลกชันรูปภาพ"
 
 #: modules/johncms/album/templates/public/components/filters.twig:8
 msgid "+%d over 3 days"
-msgstr ""
+msgstr "เพิ่ม %d ใน 3 วัน"
 
 #: modules/johncms/album/templates/public/components/owner.twig:17
 msgid "No public photos"
-msgstr ""
+msgstr "ไม่มีรูปภาพสาธารณะ"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:20
 msgid "%d album"
 msgid_plural "%d albums"
-msgstr[0] ""
+msgstr[0] "%d อัลบั้ม"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:22
@@ -589,135 +589,135 @@ msgstr[0] ""
 #: modules/johncms/album/templates/public/show.twig:30
 msgid "%d photo"
 msgid_plural "%d photos"
-msgstr[0] ""
+msgstr[0] "%d รูป"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:5
 msgid "This will create a separate copy visible according to your profile settings."
-msgstr ""
+msgstr "ระบบจะสร้างสำเนาแยกต่างหาก ซึ่งจะแสดงตามการตั้งค่าโปรไฟล์ของคุณ"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:18
 #: modules/johncms/album/templates/public/move-photo.twig:20
 msgid "Move"
-msgstr ""
+msgstr "ย้าย"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:21
 msgid "Are you sure you want to delete this image?"
-msgstr ""
+msgstr "ต้องการลบรูปภาพนี้จริงหรือไม่"
 
 #: modules/johncms/album/templates/public/components/profile-preview.twig:16
 msgid "%d more photo"
 msgid_plural "%d more photos"
-msgstr[0] ""
+msgstr[0] "อีก %d รูป"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:9
 msgid "Like"
-msgstr ""
+msgstr "ถูกใจ"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:10
 msgid "Dislike"
-msgstr ""
+msgstr "ไม่ถูกใจ"
 
 #: modules/johncms/album/templates/public/enter-password.twig:18
 msgid "Albums of %s"
-msgstr ""
+msgstr "อัลบั้มของ %s"
 
 #: modules/johncms/album/templates/public/enter-password.twig:20
 msgid "The owner has protected this album with a password. Enter it to see the photos."
-msgstr ""
+msgstr "เจ้าของป้องกันอัลบั้มนี้ด้วยรหัสผ่าน โปรดกรอกรหัสผ่านเพื่อดูรูปภาพ"
 
 #: modules/johncms/album/templates/public/enter-password.twig:32
 msgid "Open the album"
-msgstr ""
+msgstr "เปิดอัลบั้ม"
 
 #: modules/johncms/album/templates/public/index.twig:7
 msgid "My Albums"
-msgstr ""
+msgstr "อัลบั้มของฉัน"
 
 #: modules/johncms/album/templates/public/index.twig:14
 msgid "%d public album"
 msgid_plural "%d public albums"
-msgstr[0] ""
+msgstr[0] "อัลบั้มสาธารณะ %d อัลบั้ม"
 
 #: modules/johncms/album/templates/public/index.twig:24
 msgid "Latest photos"
-msgstr ""
+msgstr "รูปภาพล่าสุด"
 
 #: modules/johncms/album/templates/public/index.twig:26
 msgid "All photos"
-msgstr ""
+msgstr "รูปภาพทั้งหมด"
 
 #: modules/johncms/album/templates/public/index.twig:33
 msgid "There are no public photos yet."
-msgstr ""
+msgstr "ยังไม่มีรูปภาพสาธารณะ"
 
 #: modules/johncms/album/templates/public/index.twig:46
 msgid "All owners"
-msgstr ""
+msgstr "เจ้าของทั้งหมด"
 
 #: modules/johncms/album/templates/public/list.twig:51
 #: modules/johncms/album/templates/public/show-one.twig:45
 #: modules/johncms/album/templates/public/show.twig:11
 msgid "Actions"
-msgstr ""
+msgstr "การดำเนินการ"
 
 #: modules/johncms/album/templates/public/list.twig:61
 msgid "No albums yet."
-msgstr ""
+msgstr "ยังไม่มีอัลบั้ม"
 
 #: modules/johncms/album/templates/public/move-photo.twig:12
 msgid "Select Album"
-msgstr ""
+msgstr "เลือกอัลบั้ม"
 
 #: modules/johncms/album/templates/public/move-photo.twig:26
 msgid "There is no other album to move this photo to."
-msgstr ""
+msgstr "ไม่มีอัลบั้มอื่นให้ย้ายรูปนี้ไป"
 
 #: modules/johncms/album/templates/public/show-one.twig:21
 msgid "Previous"
-msgstr ""
+msgstr "ก่อนหน้า"
 
 #: modules/johncms/album/templates/public/show-one.twig:27
 msgid "Next"
-msgstr ""
+msgstr "ถัดไป"
 
 #: modules/johncms/album/templates/public/show-one.twig:31
 msgid "%d of %d"
-msgstr ""
+msgstr "%d จาก %d"
 
 #: modules/johncms/album/templates/public/show-one.twig:54
 msgid "Views"
-msgstr ""
+msgstr "ยอดเข้าชม"
 
 #: modules/johncms/album/templates/public/show-one.twig:55
 msgid "Downloads"
-msgstr ""
+msgstr "ยอดดาวน์โหลด"
 
 #: modules/johncms/album/templates/public/show-one.twig:60
 msgid "Rating"
-msgstr ""
+msgstr "คะแนน"
 
 #: modules/johncms/album/templates/public/show-one.twig:69
 msgid "Download original"
-msgstr ""
+msgstr "ดาวน์โหลดต้นฉบับ"
 
 #: modules/johncms/album/templates/public/show.twig:21
 msgid "Close access"
-msgstr ""
+msgstr "ปิดการเข้าถึง"
 
 #: modules/johncms/album/templates/public/show.twig:41
 msgid "There are no photos in this album yet."
-msgstr ""
+msgstr "ยังไม่มีรูปภาพในอัลบั้มนี้"
 
 #: modules/johncms/album/templates/public/top.twig:12
 msgid "%d–%d of %d"
-msgstr ""
+msgstr "%d–%d จาก %d"
 
 #: modules/johncms/album/templates/public/top.twig:15
 #: modules/johncms/album/templates/public/users.twig:22
 msgid "The list is empty"
-msgstr ""
+msgstr "ไม่มีรายการ"
 
 #: modules/johncms/album/templates/public/users.twig:19
 msgid "Total:"
-msgstr ""
+msgstr "ทั้งหมด:"
 

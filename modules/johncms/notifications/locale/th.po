@@ -15,7 +15,7 @@ msgstr ""
 
 #: modules/johncms/notifications/src/Application/Controllers/ClearController.php:32
 msgid "Notifications are cleared!"
-msgstr ""
+msgstr "ล้างการแจ้งเตือนแล้ว"
 
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:43
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:54
@@ -24,86 +24,86 @@ msgstr ""
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:12
 #: modules/johncms/notifications/templates/public/panel.twig:12
 msgid "Notifications"
-msgstr ""
+msgstr "การแจ้งเตือน"
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:29
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:53
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:14
 #: modules/johncms/notifications/templates/public/panel.twig:14
 msgid "Notification settings"
-msgstr ""
+msgstr "การตั้งค่าการแจ้งเตือน"
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:79
 msgid "Settings saved!"
-msgstr ""
+msgstr "บันทึกการตั้งค่าแล้ว"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:10
 #: modules/johncms/notifications/templates/public/actions.twig:12
 msgid "Clear notifications"
-msgstr ""
+msgstr "ล้างการแจ้งเตือน"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:16
 #: modules/johncms/notifications/templates/public/actions.twig:7
 msgid "Clear all personal notifications? They cannot be restored."
-msgstr ""
+msgstr "ต้องการล้างการแจ้งเตือนส่วนตัวทั้งหมดหรือไม่ เมื่อแล้วเสร็จจะกู้คืนไม่ได้"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:18
 #: modules/johncms/notifications/templates/public/actions.twig:14
 msgid "Could not clear notifications. Please try again."
-msgstr ""
+msgstr "ล้างการแจ้งเตือนไม่สำเร็จ โปรดลองอีกครั้ง"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:24
 #: modules/johncms/notifications/templates/public/actions.twig:8
 msgid "Clear all"
-msgstr ""
+msgstr "ล้างทั้งหมด"
 
 #: modules/johncms/notifications/templates/admin/content.twig:17
 #: modules/johncms/notifications/templates/admin/content.twig:18
 #: modules/johncms/notifications/templates/public/content.twig:18
 msgid "Needs attention"
-msgstr ""
+msgstr "ต้องดำเนินการ"
 
 #: modules/johncms/notifications/templates/admin/content.twig:35
 #: modules/johncms/notifications/templates/admin/content.twig:37
 #: modules/johncms/notifications/templates/public/content.twig:37
 msgid "Personal notifications"
-msgstr ""
+msgstr "การแจ้งเตือนส่วนตัว"
 
 #: modules/johncms/notifications/templates/admin/content.twig:43
 #: modules/johncms/notifications/templates/public/content.twig:43
 msgid "No personal notifications."
-msgstr ""
+msgstr "ไม่มีการแจ้งเตือนส่วนตัว"
 
 #: modules/johncms/notifications/templates/admin/content.twig:44
 #: modules/johncms/notifications/templates/public/content.twig:44
 msgid "New events will appear here."
-msgstr ""
+msgstr "กิจกรรมใหม่จะแสดงที่นี่"
 
 #: modules/johncms/notifications/templates/admin/content.twig:56
 #: modules/johncms/notifications/templates/public/content.twig:57
 msgid "New"
-msgstr ""
+msgstr "ใหม่"
 
 #: modules/johncms/notifications/templates/admin/index.twig:15
 #: modules/johncms/notifications/templates/public/index.twig:18
 msgid "Settings"
-msgstr ""
+msgstr "การตั้งค่า"
 
 #: modules/johncms/notifications/templates/admin/settings.twig:22
 #: modules/johncms/notifications/templates/public/settings.twig:24
 msgid "Display the number of unread messages in the forum"
-msgstr ""
+msgstr "แสดงจำนวนโพสต์ที่ยังไม่ได้อ่านในเว็บบอร์ด"
 
 #: modules/johncms/notifications/templates/admin/settings.twig:28
 #: modules/johncms/notifications/templates/public/settings.twig:30
 msgid "Tell me when members react to my posts"
-msgstr ""
+msgstr "แจ้งเตือนเมื่อมีสมาชิกแสดงความรู้สึกต่อโพสต์ของฉัน"
 
 #: modules/johncms/notifications/templates/public/settings.twig:34
 msgid "Save"
-msgstr ""
+msgstr "บันทึก"
 
 #: modules/johncms/notifications/templates/public/settings.twig:35
 msgid "Cancel"
-msgstr ""
+msgstr "ยกเลิก"
 
