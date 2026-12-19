@@ -57,7 +57,7 @@
       'Edit Profile' => 'প্রোফাইল সম্পাদনা করুন',
       'IP History' => 'আইপি ঠিকানার ইতিহাস',
       'Karma' => 'কার্মা',
-      'Access forbidden' => 'প্রবেশ নিষিদ্ধ',
+      'Access forbidden' => 'প্রবেশের অনুমতি নেই',
       'New responses' => 'নতুন মতামত',
       'You have successfully voted' => 'আপনার ভোট গৃহীত হয়েছে',
       'Vote for' => 'যাঁকে ভোট দেবেন',
@@ -264,7 +264,7 @@
       'Write' => 'বার্তা লিখুন',
       'Actions' => 'করণীয়',
       'Information' => 'তথ্য',
-      'Registration confirmed' => 'নিবন্ধন নিশ্চিত করেছেন',
+      'Registration confirmed' => 'নিবন্ধন নিশ্চিতকারী',
       'Free registration' => 'উন্মুক্ত নিবন্ধন',
       'Birthday' => 'জন্মদিন',
       '%d year old' => 

@@ -175,7 +175,7 @@ msgstr "ফাইলগুলো বেছে নিন এবং সেগু�
 #: modules/johncms/downloads/templates/admin/files.twig:65
 #, php-format
 msgid "Select at most %d files."
-msgstr "সর্বোচ্চ %d টি ফাইল বেছে নিন।"
+msgstr "সর্বোচ্চ %dটি ফাইল বেছে নিন।"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:175
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:93
@@ -229,29 +229,29 @@ msgstr "একসঙ্গে একাধিক ফাইলে কাজ"
 #, php-format
 msgid "%d file is accepted."
 msgid_plural "%d files are accepted."
-msgstr[0] "%d টি ফাইল অনুমোদন করা হয়েছে।"
-msgstr[1] "%d টি ফাইল অনুমোদন করা হয়েছে।"
+msgstr[0] "%dটি ফাইল অনুমোদন করা হয়েছে।"
+msgstr[1] "%dটি ফাইল অনুমোদন করা হয়েছে।"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:164
 #, php-format
 msgid "%d file is moved."
 msgid_plural "%d files are moved."
-msgstr[0] "%d টি ফাইল সরানো হয়েছে।"
-msgstr[1] "%d টি ফাইল সরানো হয়েছে।"
+msgstr[0] "%dটি ফাইল সরানো হয়েছে।"
+msgstr[1] "%dটি ফাইল সরানো হয়েছে।"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
 #, php-format
 msgid "%d file is deleted."
 msgid_plural "%d files are deleted."
-msgstr[0] "%d টি ফাইল মুছে ফেলা হয়েছে।"
-msgstr[1] "%d টি ফাইল মুছে ফেলা হয়েছে।"
+msgstr[0] "%dটি ফাইল মুছে ফেলা হয়েছে।"
+msgstr[1] "%dটি ফাইল মুছে ফেলা হয়েছে।"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:170
 #, php-format
 msgid "%d file is left as it was."
 msgid_plural "%d files are left as they were."
-msgstr[0] "%d টি ফাইল আগের মতোই রাখা হয়েছে।"
-msgstr[1] "%d টি ফাইল আগের মতোই রাখা হয়েছে।"
+msgstr[0] "%dটি ফাইল আগের মতোই রাখা হয়েছে।"
+msgstr[1] "%dটি ফাইল আগের মতোই রাখা হয়েছে।"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
 msgid "The file is replaced."
@@ -261,8 +261,8 @@ msgstr "ফাইলটি প্রতিস্থাপন করা হয়
 #, php-format
 msgid "%d screenshot is attached."
 msgid_plural "%d screenshots are attached."
-msgstr[0] "%d টি স্ক্রিনশট সংযুক্ত হয়েছে।"
-msgstr[1] "%d টি স্ক্রিনশট সংযুক্ত হয়েছে।"
+msgstr[0] "%dটি স্ক্রিনশট সংযুক্ত হয়েছে।"
+msgstr[1] "%dটি স্ক্রিনশট সংযুক্ত হয়েছে।"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
 msgid "This is the current directory"
@@ -543,11 +543,11 @@ msgstr "উপবিভাগ যোগ করুন"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:98
 msgid "Up"
-msgstr "ওপরে নিন"
+msgstr "ওপরে সরান"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:101
 msgid "Down"
-msgstr "নিচে নিন"
+msgstr "নিচে সরান"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
 msgid "Files of the section"
@@ -896,8 +896,8 @@ msgstr "ভেতরে ফাইল রাখা আছে এমন একট�
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:12
 msgid "%d file waiting for a moderator is published at once."
 msgid_plural "%d files waiting for a moderator are published at once."
-msgstr[0] "পর্যালোচনার অপেক্ষায় থাকা %d টি ফাইল সঙ্গে সঙ্গেই প্রকাশিত হবে।"
-msgstr[1] "পর্যালোচনার অপেক্ষায় থাকা %d টি ফাইল সঙ্গে সঙ্গেই প্রকাশিত হবে।"
+msgstr[0] "পর্যালোচনার অপেক্ষায় থাকা %dটি ফাইল সঙ্গে সঙ্গেই প্রকাশিত হবে।"
+msgstr[1] "পর্যালোচনার অপেক্ষায় থাকা %dটি ফাইল সঙ্গে সঙ্গেই প্রকাশিত হবে।"
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:15
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:16
@@ -929,7 +929,7 @@ msgstr "ফাইলগুলো এবং সেগুলোর অতিরি
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
 msgid "Chosen files: %d"
-msgstr "বেছে নেওয়া ফাইল: %d টি"
+msgstr "বেছে নেওয়া ফাইল: %dটি"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
 msgid "Close"
@@ -1030,14 +1030,14 @@ msgstr "অতিরিক্ত ফাইলটি ডিস্ক থেকে
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:31
 msgid "It holds %d subsection: delete it first."
 msgid_plural "It holds %d subsections: delete them first."
-msgstr[0] "এতে %d টি উপবিভাগ আছে। আগে সেগুলো মুছুন।"
-msgstr[1] "এতে %d টি উপবিভাগ আছে। আগে সেগুলো মুছুন।"
+msgstr[0] "এতে %dটি উপবিভাগ আছে। আগে সেগুলো মুছুন।"
+msgstr[1] "এতে %dটি উপবিভাগ আছে। আগে সেগুলো মুছুন।"
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:35
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
 msgid_plural "Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone."
-msgstr[0] "এর সঙ্গে %d টি ফাইল এবং সেগুলোর মন্তব্য ও স্ক্রিনশট মুছে ফেলা হবে। এটি পূর্বাবস্থায় ফেরানো যাবে না।"
-msgstr[1] "এর সঙ্গে %d টি ফাইল এবং সেগুলোর মন্তব্য ও স্ক্রিনশট মুছে ফেলা হবে। এটি পূর্বাবস্থায় ফেরানো যাবে না।"
+msgstr[0] "এর সঙ্গে %dটি ফাইল এবং সেগুলোর মন্তব্য ও স্ক্রিনশট মুছে ফেলা হবে। এটি পূর্বাবস্থায় ফেরানো যাবে না।"
+msgstr[1] "এর সঙ্গে %dটি ফাইল এবং সেগুলোর মন্তব্য ও স্ক্রিনশট মুছে ফেলা হবে। এটি পূর্বাবস্থায় ফেরানো যাবে না।"
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:38
 msgid "The section is empty. This cannot be undone."
@@ -1232,11 +1232,11 @@ msgstr "শিরোনাম, ডিস্কে থাকা নাম বা 
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "Selected: %d"
-msgstr "বেছে নেওয়া হয়েছে: %d টি"
+msgstr "বেছে নেওয়া হয়েছে: %dটি"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "%d not shown"
-msgstr "%d টি এই পৃষ্ঠায় নেই"
+msgstr "%dটি এই পৃষ্ঠায় নেই"
 
 #: modules/johncms/downloads/templates/admin/files.twig:87
 msgid "Clear selection"
@@ -1245,8 +1245,8 @@ msgstr "নির্বাচন বাতিল করুন"
 #: modules/johncms/downloads/templates/admin/files/results.twig:21
 msgid "%s file is waiting for moderation."
 msgid_plural "%s files are waiting for moderation."
-msgstr[0] "%s টি ফাইল পর্যালোচনার অপেক্ষায় আছে।"
-msgstr[1] "%s টি ফাইল পর্যালোচনার অপেক্ষায় আছে।"
+msgstr[0] "%sটি ফাইল পর্যালোচনার অপেক্ষায় আছে।"
+msgstr[1] "%sটি ফাইল পর্যালোচনার অপেক্ষায় আছে।"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:28
 msgid "Show them"
@@ -1350,8 +1350,8 @@ msgstr "সদস্যরা আপলোড করতে পারেন"
 #: modules/johncms/downloads/templates/admin/sections.twig:59
 msgid "%s file"
 msgid_plural "%s files"
-msgstr[0] "%s টি ফাইল"
-msgstr[1] "%s টি ফাইল"
+msgstr[0] "%sটি ফাইল"
+msgstr[1] "%sটি ফাইল"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:30
 msgid "Import File"
@@ -1488,8 +1488,8 @@ msgstr "অনলাইনে"
 #: modules/johncms/downloads/templates/public/index.twig:49
 msgid "%d file"
 msgid_plural "%d files"
-msgstr[0] "%d টি ফাইল"
-msgstr[1] "%d টি ফাইল"
+msgstr[0] "%dটি ফাইল"
+msgstr[1] "%dটি ফাইল"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
@@ -1511,14 +1511,14 @@ msgstr "ক্যাটালগ দেখুন এবং প্রয়োজ
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d subsection"
 msgid_plural "%d subsections"
-msgstr[0] "%d টি উপবিভাগ"
-msgstr[1] "%d টি উপবিভাগ"
+msgstr[0] "%dটি উপবিভাগ"
+msgstr[1] "%dটি উপবিভাগ"
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] "%d টি বিভাগ"
-msgstr[1] "%d টি বিভাগ"
+msgstr[0] "%dটি বিভাগ"
+msgstr[1] "%dটি বিভাগ"
 
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Sections"
@@ -1712,7 +1712,7 @@ msgstr "ফাইলের বৈশিষ্ট্য"
 msgid "One more file"
 msgid_plural "%d more files"
 msgstr[0] "আরও একটি ফাইল"
-msgstr[1] "আরও %d টি ফাইল"
+msgstr[1] "আরও %dটি ফাইল"
 
 #: modules/johncms/downloads/templates/public/view.twig:161
 msgid "Uploaded by"

@@ -179,8 +179,8 @@ msgstr "অতিথি খাতা খালি।<br><strong>প্রথম 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] "%d টি বার্তা"
-msgstr[1] "%d টি বার্তা"
+msgstr[0] "%dটি বার্তা"
+msgstr[1] "%dটি বার্তা"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25

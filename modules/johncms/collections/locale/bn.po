@@ -1438,7 +1438,7 @@ msgstr "ফাইলটির আকার এই ক্ষেত্রের �
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:8
 msgid "Loading files..."
-msgstr "ফাইলের তালিকা লোড হচ্ছে..."
+msgstr "ফাইলের তালিকা লোড হচ্ছে…"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:8
 msgid "No matching files were found. Change your search or upload a new file."

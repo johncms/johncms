@@ -308,7 +308,7 @@
       'Choose from uploaded' => 'আপলোড করা ফাইল থেকে বেছে নিন',
       'Could not load related items.' => 'সম্পর্কিত রেকর্ড লোড করা যায়নি।',
       'The file is larger than the limit of this field.' => 'ফাইলটির আকার এই ক্ষেত্রের সীমার চেয়ে বেশি।',
-      'Loading files...' => 'ফাইলের তালিকা লোড হচ্ছে...',
+      'Loading files...' => 'ফাইলের তালিকা লোড হচ্ছে…',
       'No matching files were found. Change your search or upload a new file.' => 'মিলে যায় এমন ফাইল পাওয়া যায়নি। অনুসন্ধান বদলান অথবা নতুন ফাইল আপলোড করুন।',
       'Could not load files. Try again.' => 'ফাইলের তালিকা লোড করা যায়নি। আবার চেষ্টা করুন।',
       'Up to 30 matching files. Refine your search to find another file.' => 'মিলে যাওয়া সর্বোচ্চ ৩০টি ফাইল দেখানো হচ্ছে। অন্য ফাইল খুঁজতে অনুসন্ধান আরও নির্দিষ্ট করুন।',

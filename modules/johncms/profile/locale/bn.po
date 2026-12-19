@@ -233,7 +233,7 @@ msgstr "কার্মা"
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:77
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:237
 msgid "Access forbidden"
-msgstr "প্রবেশ নিষিদ্ধ"
+msgstr "প্রবেশের অনুমতি নেই"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
 msgid "New responses"
@@ -1084,7 +1084,7 @@ msgstr "তথ্য"
 
 #: modules/johncms/profile/templates/public/view.twig:140
 msgid "Registration confirmed"
-msgstr "নিবন্ধন নিশ্চিত করেছেন"
+msgstr "নিবন্ধন নিশ্চিতকারী"
 
 #: modules/johncms/profile/templates/public/view.twig:142
 msgid "Free registration"

@@ -20,7 +20,7 @@
       'Create Section' => 'বিভাগ তৈরি করুন',
       'Section "%s" has been created.' => '“%s” বিভাগটি তৈরি করা হয়েছে।',
       'Delete' => 'মুছুন',
-      'Access forbidden' => 'প্রবেশ নিষিদ্ধ',
+      'Access forbidden' => 'প্রবেশের অনুমতি নেই',
       'Article "%s" has been deleted.' => '“%s” নিবন্ধটি মুছে ফেলা হয়েছে।',
       'Cover image for article "%s" has been deleted.' => '“%s” নিবন্ধের প্রচ্ছদের ছবি মুছে ফেলা হয়েছে।',
       'Section "%s" has been deleted.' => '“%s” বিভাগটি মুছে ফেলা হয়েছে।',
@@ -54,7 +54,7 @@
       'Most readings' => 'সবচেয়ে বেশি পড়া হয়েছে',
       'By rating' => 'রেটিং অনুযায়ী',
       'By comments' => 'মন্তব্যের সংখ্যা অনুযায়ী',
-      'Thank you! Your score: %d of 5' => 'ধন্যবাদ! আপনার রেটিং: ৫-এর মধ্যে %d',
+      'Thank you! Your score: %d of 5' => 'ধন্যবাদ! আপনার রেটিং: 5-এর মধ্যে %d',
       'Choose a score from one to five stars.' => 'এক থেকে পাঁচটি তারার মধ্যে একটি রেটিং বেছে নিন।',
       'articles added today' => 'আজ যোগ করা নিবন্ধ',
       'Articles on moderation' => 'পর্যালোচনার অপেক্ষায় থাকা নিবন্ধ',
@@ -145,7 +145,7 @@
       'Author:' => 'লেখক:',
       'Readings' => 'পঠনের সংখ্যা',
       'go to the discussion' => 'আলোচনায় যান',
-      'Your score: %d of 5' => 'আপনার রেটিং: ৫-এর মধ্যে %d',
+      'Your score: %d of 5' => 'আপনার রেটিং: 5-এর মধ্যে %d',
       'Rate the article' => 'নিবন্ধটিকে রেটিং দিন',
       '%d star' => 
       array (
@@ -163,7 +163,7 @@
       'Delete the section “%s”?' => '“%s” বিভাগটি মুছে ফেলবেন?',
       'The section is empty. This cannot be undone.' => 'বিভাগটি খালি। এটি পূর্বাবস্থায় ফেরানো যাবে না।',
       'The section holds sections or articles. Deleting them cannot be undone.' => 'বিভাগটিতে উপবিভাগ বা নিবন্ধ আছে। সেগুলো মুছে ফেললে আর ফেরানো যাবে না।',
-      'Rating %s of 5' => 'রেটিং: ৫-এর মধ্যে %s',
+      'Rating %s of 5' => 'রেটিং: 5-এর মধ্যে %s',
       'Collections' => 'সংগ্রহ',
       'Sections with the articles of the community' => 'কমিউনিটির নিবন্ধ নিয়ে বিষয়ভিত্তিক বিভাগ',
       '%s section' => 

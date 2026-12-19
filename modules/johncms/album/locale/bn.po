@@ -274,8 +274,8 @@ msgstr "মন্তব্য বন্ধ থাকলেও ছবির ম�
 #, php-format
 msgid "%d photo in public albums"
 msgid_plural "%d photos in public albums"
-msgstr[0] "প্রকাশ্য অ্যালবামে %d টি ছবি"
-msgstr[1] "প্রকাশ্য অ্যালবামে %d টি ছবি"
+msgstr[0] "প্রকাশ্য অ্যালবামে %dটি ছবি"
+msgstr[1] "প্রকাশ্য অ্যালবামে %dটি ছবি"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:25
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:37
@@ -326,7 +326,7 @@ msgstr "পাসওয়ার্ড"
 #: modules/johncms/album/templates/public/list.twig:12
 #, php-format
 msgid "You can have up to %d albums."
-msgstr "আপনি সর্বোচ্চ %d টি অ্যালবাম রাখতে পারবেন।"
+msgstr "আপনি সর্বোচ্চ %dটি অ্যালবাম রাখতে পারবেন।"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:85
 msgid "The album already exists"
@@ -557,7 +557,7 @@ msgstr "পরে নিন"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:17
 msgid "Delete this album and its %d photos, including votes and comments?"
-msgstr "এই অ্যালবাম ও এর %d টি ছবি ভোট ও মন্তব্যসহ মুছে ফেলবেন?"
+msgstr "এই অ্যালবাম ও এর %dটি ছবি ভোট ও মন্তব্যসহ মুছে ফেলবেন?"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:18
 #: modules/johncms/album/templates/public/components/album-actions.twig:21
@@ -572,7 +572,7 @@ msgstr "ছবির সংগ্রহ"
 
 #: modules/johncms/album/templates/public/components/filters.twig:8
 msgid "+%d over 3 days"
-msgstr "গত ৩ দিনে +%d"
+msgstr "গত 3 দিনে +%d"
 
 #: modules/johncms/album/templates/public/components/owner.twig:17
 msgid "No public photos"
@@ -582,8 +582,8 @@ msgstr "প্রকাশ্য ছবি নেই"
 #: modules/johncms/album/templates/public/list.twig:20
 msgid "%d album"
 msgid_plural "%d albums"
-msgstr[0] "%d টি অ্যালবাম"
-msgstr[1] "%d টি অ্যালবাম"
+msgstr[0] "%dটি অ্যালবাম"
+msgstr[1] "%dটি অ্যালবাম"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:22
@@ -591,8 +591,8 @@ msgstr[1] "%d টি অ্যালবাম"
 #: modules/johncms/album/templates/public/show.twig:30
 msgid "%d photo"
 msgid_plural "%d photos"
-msgstr[0] "%d টি ছবি"
-msgstr[1] "%d টি ছবি"
+msgstr[0] "%dটি ছবি"
+msgstr[1] "%dটি ছবি"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:5
 msgid "This will create a separate copy visible according to your profile settings."
@@ -610,8 +610,8 @@ msgstr "আপনি কি এই ছবিটি মুছে ফেলতে 
 #: modules/johncms/album/templates/public/components/profile-preview.twig:16
 msgid "%d more photo"
 msgid_plural "%d more photos"
-msgstr[0] "আরও %d টি ছবি"
-msgstr[1] "আরও %d টি ছবি"
+msgstr[0] "আরও %dটি ছবি"
+msgstr[1] "আরও %dটি ছবি"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:9
 msgid "Like"
@@ -640,8 +640,8 @@ msgstr "আমার অ্যালবাম"
 #: modules/johncms/album/templates/public/index.twig:14
 msgid "%d public album"
 msgid_plural "%d public albums"
-msgstr[0] "%d টি প্রকাশ্য অ্যালবাম"
-msgstr[1] "%d টি প্রকাশ্য অ্যালবাম"
+msgstr[0] "%dটি প্রকাশ্য অ্যালবাম"
+msgstr[1] "%dটি প্রকাশ্য অ্যালবাম"
 
 #: modules/johncms/album/templates/public/index.twig:24
 msgid "Latest photos"
@@ -687,7 +687,7 @@ msgstr "পরেরটি"
 
 #: modules/johncms/album/templates/public/show-one.twig:31
 msgid "%d of %d"
-msgstr "%2$d টির মধ্যে %1$d"
+msgstr "%2$dটির মধ্যে %1$d"
 
 #: modules/johncms/album/templates/public/show-one.twig:54
 msgid "Views"
@@ -715,7 +715,7 @@ msgstr "এই অ্যালবামে এখনো কোনো ছবি �
 
 #: modules/johncms/album/templates/public/top.twig:12
 msgid "%d–%d of %d"
-msgstr "%3$d টির মধ্যে %1$d–%2$d"
+msgstr "%3$dটির মধ্যে %1$d–%2$d"
 
 #: modules/johncms/album/templates/public/top.twig:15
 #: modules/johncms/album/templates/public/users.twig:22

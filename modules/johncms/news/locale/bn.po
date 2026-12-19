@@ -405,7 +405,7 @@ msgstr "অপছন্দ"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Loading..."
-msgstr "লোড হচ্ছে..."
+msgstr "লোড হচ্ছে…"
 
 #: modules/johncms/news/templates/public/article.twig:78
 msgid "Author"
@@ -434,15 +434,15 @@ msgstr "সর্বশেষ আপডেট: %s"
 #: modules/johncms/news/templates/public/index.twig:20
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] "%d টি বিভাগ"
-msgstr[1] "%d টি বিভাগ"
+msgstr[0] "%dটি বিভাগ"
+msgstr[1] "%dটি বিভাগ"
 
 #: modules/johncms/news/templates/public/index.twig:22
 #: modules/johncms/news/templates/public/search.twig:22
 msgid "%d publication"
 msgid_plural "%d publications"
-msgstr[0] "%d টি প্রকাশনা"
-msgstr[1] "%d টি প্রকাশনা"
+msgstr[0] "%dটি প্রকাশনা"
+msgstr[1] "%dটি প্রকাশনা"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Subsections"

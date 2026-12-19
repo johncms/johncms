@@ -1966,7 +1966,7 @@ msgstr "নাম অনুযায়ী"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:14
 msgid "Up"
-msgstr "ওপরে যান"
+msgstr "ওপরে সরান"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:5
 msgid "A short name displayed on the site."

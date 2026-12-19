@@ -27,11 +27,11 @@
       'Page requests and distinct User-Agents over the last 5 minutes.' => 'গত ৫ মিনিটে পৃষ্ঠার অনুরোধ ও স্বতন্ত্র User-Agent-এর সংখ্যা।',
       '%s request / 5 min' => 
       array (
-        0 => '৫ মিনিটে %s টি অনুরোধ',
-        1 => '৫ মিনিটে %s টি অনুরোধ',
+        0 => '5 মিনিটে %sটি অনুরোধ',
+        1 => '5 মিনিটে %sটি অনুরোধ',
       ),
-      'Different request UA in 5 min: %s' => '৫ মিনিটে স্বতন্ত্র User-Agent: %s',
-      '%s UA / 5 min' => '৫ মিনিটে %s টি UA',
+      'Different request UA in 5 min: %s' => '5 মিনিটে স্বতন্ত্র User-Agent: %s',
+      '%s UA / 5 min' => '5 মিনিটে %sটি UA',
       'List is empty' => 'তালিকা খালি',
       'Total' => 'মোট',
       'Could not load IP details.' => 'IP-এর বিস্তারিত তথ্য লোড করা যায়নি।',

@@ -10,7 +10,7 @@
       'The files of the site expect one change the database has not been through yet.' => 
       array (
         0 => 'সাইটের ফাইলগুলোর জন্য ডেটাবেসে একটি পরিবর্তন প্রয়োজন, যা এখনো প্রয়োগ করা হয়নি।',
-        1 => 'সাইটের ফাইলগুলোর জন্য ডেটাবেসে %d টি পরিবর্তন প্রয়োজন, যা এখনো প্রয়োগ করা হয়নি।',
+        1 => 'সাইটের ফাইলগুলোর জন্য ডেটাবেসে %dটি পরিবর্তন প্রয়োজন, যা এখনো প্রয়োগ করা হয়নি।',
       ),
       'Run the system update to synchronize declarations and complete module updates.' => 'ঘোষণাগুলো সমন্বয় করতে ও মডিউলগুলোর আপডেট সম্পন্ন করতে সিস্টেম আপডেট চালান।',
       'Update the system' => 'সিস্টেম আপডেট করুন',
@@ -77,11 +77,11 @@
       'Loading' => 'লোড হচ্ছে',
       'Delete role' => 'ভূমিকা মুছুন',
       'A built-in role cannot be deleted' => 'অন্তর্নির্মিত ভূমিকা মুছে ফেলা যায় না',
-      'The role "%s" is deleted for good. This cannot be undone.' => '"%s" ভূমিকাটি স্থায়ীভাবে মুছে ফেলা হবে। এই কাজ ফেরানো যাবে না।',
+      'The role "%s" is deleted for good. This cannot be undone.' => '“%s” ভূমিকাটি স্থায়ীভাবে মুছে ফেলা হবে। এই কাজ ফেরানো যাবে না।',
       'It is held by one account, which loses everything the role granted it.' => 
       array (
         0 => 'একটি অ্যাকাউন্টের এই ভূমিকা আছে। ভূমিকাটি মুছে ফেললে অ্যাকাউন্টটি এর সব সুবিধা হারাবে।',
-        1 => '%d টি অ্যাকাউন্টের এই ভূমিকা আছে। ভূমিকাটি মুছে ফেললে অ্যাকাউন্টগুলো এর সব সুবিধা হারাবে।',
+        1 => '%dটি অ্যাকাউন্টের এই ভূমিকা আছে। ভূমিকাটি মুছে ফেললে অ্যাকাউন্টগুলো এর সব সুবিধা হারাবে।',
       ),
       'Delete' => 'মুছুন',
       'The role is deleted' => 'ভূমিকা মুছে ফেলা হয়েছে',
@@ -223,8 +223,8 @@
       'Delete all registrations' => 'সব নিবন্ধন মুছুন',
       '%d account waiting for approval is removed for good.' => 
       array (
-        0 => 'অনুমোদনের অপেক্ষায় থাকা %d টি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।',
-        1 => 'অনুমোদনের অপেক্ষায় থাকা %d টি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।',
+        0 => 'অনুমোদনের অপেক্ষায় থাকা %dটি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।',
+        1 => 'অনুমোদনের অপেক্ষায় থাকা %dটি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।',
       ),
       'Delete all' => 'সব মুছুন',
       'All unconfirmed registrations were removed' => 'অননুমোদিত সব নিবন্ধন মুছে ফেলা হয়েছে',
@@ -232,8 +232,8 @@
       'Delete the registrations from an address' => 'একটি ঠিকানা থেকে করা নিবন্ধনগুলো মুছুন',
       '%1$d account waiting for approval registered from %2$s is removed for good.' => 
       array (
-        0 => '%2$s ঠিকানা থেকে নিবন্ধিত ও অনুমোদনের অপেক্ষায় থাকা %1$d টি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।',
-        1 => '%2$s ঠিকানা থেকে নিবন্ধিত ও অনুমোদনের অপেক্ষায় থাকা %1$d টি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।',
+        0 => '%2$s ঠিকানা থেকে নিবন্ধিত ও অনুমোদনের অপেক্ষায় থাকা %1$dটি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।',
+        1 => '%2$s ঠিকানা থেকে নিবন্ধিত ও অনুমোদনের অপেক্ষায় থাকা %1$dটি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।',
       ),
       'All unconfirmed registrations with selected IP were deleted' => 'নির্বাচিত IP থেকে করা অননুমোদিত সব নিবন্ধন মুছে ফেলা হয়েছে',
       'Nothing to delete' => 'মুছে ফেলার মতো কিছু নেই',
@@ -254,8 +254,8 @@
       'Delete inactive accounts' => 'নিষ্ক্রিয় অ্যাকাউন্ট মুছুন',
       '%d account deleted' => 
       array (
-        0 => '%d টি অ্যাকাউন্ট মুছে ফেলা হয়েছে',
-        1 => '%d টি অ্যাকাউন্ট মুছে ফেলা হয়েছে',
+        0 => '%dটি অ্যাকাউন্ট মুছে ফেলা হয়েছে',
+        1 => '%dটি অ্যাকাউন্ট মুছে ফেলা হয়েছে',
       ),
       'The profile is saved' => 'প্রোফাইল সংরক্ষণ করা হয়েছে',
       'The password is changed' => 'পাসওয়ার্ড বদলানো হয়েছে',
@@ -269,8 +269,8 @@
       'The session is closed' => 'সেশন শেষ করা হয়েছে',
       '%d session is closed' => 
       array (
-        0 => '%d টি সেশন শেষ করা হয়েছে',
-        1 => '%d টি সেশন শেষ করা হয়েছে',
+        0 => '%dটি সেশন শেষ করা হয়েছে',
+        1 => '%dটি সেশন শেষ করা হয়েছে',
       ),
       'The security code is not correct' => 'নিরাপত্তা কোডটি সঠিক নয়',
       'Too many attempts. Try again in %s.' => 'অনেকবার চেষ্টা করা হয়েছে। %s পরে আবার চেষ্টা করুন।',
@@ -410,8 +410,8 @@
       ),
       '%s hit' => 
       array (
-        0 => '%s টি ক্লিক',
-        1 => '%s টি ক্লিক',
+        0 => '%sটি ক্লিক',
+        1 => '%sটি ক্লিক',
       ),
       'Ends: %s' => 'শেষ: %s',
       'Started: %s' => 'শুরু: %s',
@@ -429,7 +429,7 @@
       'From %d to %d seconds' => '%d থেকে %d সেকেন্ড',
       'The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here.' => 'পুরো বিরতি না মেনেই পোস্ট করার অনুমতি আছে এমন টিম সদস্যদেরও কয়েক সেকেন্ড অপেক্ষা করতে হয়, এখানে যা-ই নির্ধারণ করা হোক।',
       'Day mode' => 'দিনের মোড',
-      'For the "Day / Night" mode' => '"দিন / রাত" মোডের জন্য',
+      'For the "Day / Night" mode' => '“দিন / রাত” মোডের জন্য',
       'Beginning of day' => 'দিনের শুরু',
       'End of day' => 'দিনের শেষ',
       'From %d:00 to %d:00' => '%d:00 থেকে %d:00',
@@ -596,8 +596,8 @@
       'Every vote is deleted and the karma of every account goes back to zero.' => 'সব ভোট মুছে যাবে এবং প্রতিটি অ্যাকাউন্টের কার্মা শূন্যে ফিরে যাবে।',
       '%d vote is deleted, and the karma of every account goes back to zero.' => 
       array (
-        0 => '%d টি ভোট মুছে যাবে এবং প্রতিটি অ্যাকাউন্টের কার্মা শূন্যে ফিরে যাবে।',
-        1 => '%d টি ভোট মুছে যাবে এবং প্রতিটি অ্যাকাউন্টের কার্মা শূন্যে ফিরে যাবে।',
+        0 => '%dটি ভোট মুছে যাবে এবং প্রতিটি অ্যাকাউন্টের কার্মা শূন্যে ফিরে যাবে।',
+        1 => '%dটি ভোট মুছে যাবে এবং প্রতিটি অ্যাকাউন্টের কার্মা শূন্যে ফিরে যাবে।',
       ),
       'This cannot be undone.' => 'এই কাজ ফেরানো যাবে না।',
       'Languages of the site' => 'সাইটের ভাষা',
@@ -637,7 +637,7 @@
       'The message is sent immediately, bypassing the queue, so that the answer of the mail server is shown right here. Save the settings first.' => 'বার্তাটি সারির অপেক্ষা ছাড়াই সঙ্গে সঙ্গে পাঠানো হয়, যাতে মেইল সার্ভারের উত্তর এখানেই দেখা যায়। আগে সেটিংস সংরক্ষণ করুন।',
       'Send' => 'পাঠান',
       'There are no available tasks' => 'চালানোর মতো কোনো কাজ নেই',
-      'Background tasks are started by the scheduler within a minute (a configured cron for "schedule:run" is required). Refresh the page to update the status.' => 'সময়সূচি চালক এক মিনিটের মধ্যে পটভূমির কাজ শুরু করে (এর জন্য "schedule:run" চালাতে cron কনফিগার করতে হবে)। হালনাগাদ অবস্থা দেখতে পৃষ্ঠা রিফ্রেশ করুন।',
+      'Background tasks are started by the scheduler within a minute (a configured cron for "schedule:run" is required). Refresh the page to update the status.' => 'সময়সূচি চালক এক মিনিটের মধ্যে পটভূমির কাজ শুরু করে (এর জন্য “schedule:run” চালাতে cron কনফিগার করতে হবে)। হালনাগাদ অবস্থা দেখতে পৃষ্ঠা রিফ্রেশ করুন।',
       'Background' => 'পটভূমিতে',
       'Queue the task' => 'কাজটি সারিতে রাখুন',
       'Run' => 'চালান',
@@ -671,11 +671,11 @@
       'Switched off, they are not shown and cannot be put; those already put are kept.' => 'বন্ধ থাকলে প্রতিক্রিয়া দেখা বা দেওয়া যায় না। আগের প্রতিক্রিয়াগুলো সংরক্ষিত থাকে।',
       'Different reactions on a post' => 'একটি পোস্টে ভিন্ন প্রতিক্রিয়ার সীমা',
       'Once a post holds as many, members can only join one of them.' => 'পোস্টে এই সীমা পূর্ণ হলে সদস্যরা শুধু আগে দেওয়া প্রতিক্রিয়াগুলোর কোনো একটি বেছে নিতে পারবেন।',
-      'Shown before "+N"' => '"+N" বোতামের আগে দেখানো হবে',
+      'Shown before "+N"' => '“+N” বোতামের আগে দেখানো হবে',
       'The rarer reactions of a post fold into a button that shows them.' => 'পোস্টে তুলনামূলক কম দেওয়া প্রতিক্রিয়াগুলো একটি বোতামের আড়ালে থাকে। বোতাম চাপলে সেগুলো দেখা যায়।',
       'The set of reactions' => 'প্রতিক্রিয়ার তালিকা',
       'The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it.' => 'বাছাইয়ের মেনুতে প্রতিক্রিয়াগুলো এই ক্রমে থাকে। প্রথমটি দ্রুত প্রতিক্রিয়া: পোস্টে দুবার ট্যাপ করলে এটি দেওয়া হয়।',
-      'At most %d.' => 'সর্বোচ্চ %d টি।',
+      'At most %d.' => 'সর্বোচ্চ %dটি।',
       'No reactions are chosen: members cannot react.' => 'কোনো প্রতিক্রিয়া বেছে নেওয়া হয়নি। সদস্যরা প্রতিক্রিয়া জানাতে পারবেন না।',
       'Add a smiley' => 'একটি ইমোটিকন যোগ করুন',
       'Search by code' => 'কোড দিয়ে অনুসন্ধান করুন',
@@ -690,7 +690,7 @@
       'Permissions' => 'অনুমতি',
       'A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel.' => 'যা-ই বেছে নেওয়া হোক, এই স্তরের ভূমিকার সব অনুমতি থাকে। তাই সেগুলো আলাদা করে দেখানো হয় না। এতে সাইটের নিজস্ব অ্যাডমিন প্যানেলে প্রবেশাধিকার হারানোর ঝুঁকি থাকে না।',
       'The role also carries permissions no installed module declares. They are kept as they are:' => 'এই ভূমিকার কিছু অনুমতি ইনস্টল করা কোনো মডিউলের ঘোষণায় নেই। সেগুলো অপরিবর্তিত রাখা হয়:',
-      'A role carries the permissions the code checks. The "Guest" role decides what the site shows without signing in, and "User" applies to everybody who is signed in.' => 'কোড যে অনুমতিগুলো যাচাই করে, সেগুলো ভূমিকার মাধ্যমে দেওয়া হয়। সাইন ইন না করলে সাইটে কী দেখা যাবে তা "অতিথি" ভূমিকা ঠিক করে। সাইন ইন করা সবার ক্ষেত্রে "ব্যবহারকারী" ভূমিকা প্রযোজ্য।',
+      'A role carries the permissions the code checks. The "Guest" role decides what the site shows without signing in, and "User" applies to everybody who is signed in.' => 'কোড যে অনুমতিগুলো যাচাই করে, সেগুলো ভূমিকার মাধ্যমে দেওয়া হয়। সাইন ইন না করলে সাইটে কী দেখা যাবে তা “অতিথি” ভূমিকা ঠিক করে। সাইন ইন করা সবার ক্ষেত্রে “ব্যবহারকারী” ভূমিকা প্রযোজ্য।',
       'Accounts' => 'অ্যাকাউন্ট',
       'Full access' => 'পূর্ণ প্রবেশাধিকার',
       'Built-in' => 'অন্তর্নির্মিত',
@@ -746,7 +746,7 @@
       'Written as' => 'যেভাবে লিখবেন',
       'Colors' => 'রং',
       'Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one.' => 'প্রতিটি রং একটি কাস্টম প্রপার্টি। হালকা ও গাঢ় রঙের স্কিমে শুধু মানগুলো বদলায়। তাই এসব প্রপার্টি ব্যবহার করলে গাঢ় স্কিমের জন্য পৃষ্ঠায় আলাদা কিছু করতে হয় না।',
-      'Type' => 'টাইপোগ্রাফি',
+      'Type' => 'ফন্ট',
       'The system font of the device, and a monospaced one for code, identifiers and meta information.' => 'ডিভাইসের সিস্টেম ফন্ট। কোড, শনাক্তকারী ও মেটা তথ্যের জন্য মনোস্পেস ফন্ট।',
       'Icons' => 'আইকন',
       'Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include.' => 'প্যানেলের স্প্রাইট থেকে Lucide আইকন। আইকন আশপাশের লেখার রং নেয়। কোনো আইকনে ক্লিক করে তার include কোড কপি করুন।',
@@ -824,7 +824,7 @@
       'Could not check' => 'পরীক্ষা করা যায়নি',
       'Documentation' => 'ডকুমেন্টেশন',
       'What each role may do' => 'প্রতিটি ভূমিকার অনুমতি',
-      'Everybody signed in holds the "%s" role; it is not given out.' => 'সাইন ইন করা সবারই "%s" ভূমিকা থাকে। আলাদাভাবে এই ভূমিকা দিতে হয় না।',
+      'Everybody signed in holds the "%s" role; it is not given out.' => 'সাইন ইন করা সবারই “%s” ভূমিকা থাকে। আলাদাভাবে এই ভূমিকা দিতে হয় না।',
       'Valid until' => 'মেয়াদ শেষ হবে',
       'Expired' => 'মেয়াদ শেষ',
       'Leave the date empty to grant the role without an end date.' => 'মেয়াদ ছাড়া ভূমিকা দিতে তারিখ খালি রাখুন।',
@@ -908,15 +908,15 @@
       'Registered today' => 'আজ নিবন্ধন করেছেন',
       '%d account is removed together with everything it left on the site.' => 
       array (
-        0 => '%d টি অ্যাকাউন্ট ও সাইটে রেখে যাওয়া তার সব তথ্য মুছে ফেলা হবে।',
-        1 => '%d টি অ্যাকাউন্ট ও সাইটে রেখে যাওয়া সেগুলোর সব তথ্য মুছে ফেলা হবে।',
+        0 => '%dটি অ্যাকাউন্ট ও সাইটে রেখে যাওয়া তার সব তথ্য মুছে ফেলা হবে।',
+        1 => '%dটি অ্যাকাউন্ট ও সাইটে রেখে যাওয়া সেগুলোর সব তথ্য মুছে ফেলা হবে।',
       ),
       'Also hide what the user wrote' => 'ব্যবহারকারীর লেখাগুলোও লুকান',
       'All threads and posts created by the user go in the hidden state' => 'ব্যবহারকারীর তৈরি সব বিষয় ও পোস্ট লুকানো হবে',
       '%d message' => 
       array (
-        0 => '%d টি পোস্ট',
-        1 => '%d টি পোস্ট',
+        0 => '%dটি পোস্ট',
+        1 => '%dটি পোস্ট',
       ),
       'Confirm all' => 'সব নিবন্ধন অনুমোদন করুন',
     ),

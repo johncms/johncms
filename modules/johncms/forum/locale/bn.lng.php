@@ -68,7 +68,7 @@
       'All topics marked as read' => 'সব বিষয় পড়া হয়েছে বলে চিহ্নিত করা হয়েছে',
       'Move topic' => 'বিষয় সরান',
       'New message' => 'নতুন পোস্ট',
-      'Access forbidden' => 'প্রবেশ নিষিদ্ধ',
+      'Access forbidden' => 'প্রবেশের অনুমতি নেই',
       'You cannot write in a closed topic' => 'বন্ধ বিষয়ে আপনি পোস্ট করতে পারবেন না',
       'Your message is published' => 'আপনার পোস্ট প্রকাশিত হয়েছে',
       'Go to Section' => 'বিভাগে যান',
@@ -234,8 +234,8 @@
       ),
       '%d section' => 
       array (
-        0 => '%d টি বিভাগ',
-        1 => '%d টি বিভাগ',
+        0 => '%dটি বিভাগ',
+        1 => '%dটি বিভাগ',
       ),
       '%d hidden post' => 
       array (

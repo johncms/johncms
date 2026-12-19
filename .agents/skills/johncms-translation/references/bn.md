@@ -1,6 +1,6 @@
 # Bengali glossary
 
-Terms of the `bn` locale, in standard Bengali as written in Bangladesh. Nouns stand in the singular unless the term is plural, verbs in the dictionary form. Buttons take the polite imperative: `মুছুন`, `সংরক্ষণ করুন`. A noun after a number stays in the singular, often with the classifier `টি` (`%d টি ফাইল`), so both plural forms usually read the same: keep `%d` in each. End a sentence with the danda `।`, not a full stop. Placeholders print Latin digits: do not write Bengali digits next to them.
+Terms of the `bn` locale, in standard Bengali as written in Bangladesh. Nouns stand in the singular unless the term is plural, verbs in the dictionary form. Buttons take the polite imperative: `মুছুন`, `সংরক্ষণ করুন`. A noun after a number stays in the singular, often with the classifier `টি` written together with the number (`%dটি ফাইল`), so both plural forms usually read the same: keep `%d` in each. End a sentence with the danda `।`, not a full stop. Placeholders print Latin digits: a string with a placeholder writes its other numbers in Latin digits too (`5-এর মধ্যে %d`). Use the curly quotes `“”` and the ellipsis `…`.
 
 A translation may depart from the tables when the context requires it.
 

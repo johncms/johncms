@@ -58,8 +58,8 @@ Inserting links: <a href="https://johncms.com">https://johncms.com</a>, images, 
       'The guestbook is empty.<br><strong>Be the first! :)</strong>' => 'অতিথি খাতা খালি।<br><strong>প্রথম বার্তাটি আপনিই লিখুন! :)</strong>',
       '%d message' => 
       array (
-        0 => '%d টি বার্তা',
-        1 => '%d টি বার্তা',
+        0 => '%dটি বার্তা',
+        1 => '%dটি বার্তা',
       ),
       'Message' => 'বার্তা',
       'Back' => 'ফিরে যান',

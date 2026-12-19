@@ -33,7 +33,7 @@ msgstr "সিস্টেম আপডেট অসম্পূর্ণ"
 msgid "The files of the site expect one change the database has not been through yet."
 msgid_plural "The files of the site expect %d changes the database has not been through yet."
 msgstr[0] "সাইটের ফাইলগুলোর জন্য ডেটাবেসে একটি পরিবর্তন প্রয়োজন, যা এখনো প্রয়োগ করা হয়নি।"
-msgstr[1] "সাইটের ফাইলগুলোর জন্য ডেটাবেসে %d টি পরিবর্তন প্রয়োজন, যা এখনো প্রয়োগ করা হয়নি।"
+msgstr[1] "সাইটের ফাইলগুলোর জন্য ডেটাবেসে %dটি পরিবর্তন প্রয়োজন, যা এখনো প্রয়োগ করা হয়নি।"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:17
 msgid "Run the system update to synchronize declarations and complete module updates."
@@ -446,13 +446,13 @@ msgstr "অন্তর্নির্মিত ভূমিকা মুছে 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:142
 #, php-format
 msgid "The role \"%s\" is deleted for good. This cannot be undone."
-msgstr "\"%s\" ভূমিকাটি স্থায়ীভাবে মুছে ফেলা হবে। এই কাজ ফেরানো যাবে না।"
+msgstr "“%s” ভূমিকাটি স্থায়ীভাবে মুছে ফেলা হবে। এই কাজ ফেরানো যাবে না।"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
 msgid "It is held by one account, which loses everything the role granted it."
 msgid_plural "It is held by %d accounts, which lose everything the role granted them."
 msgstr[0] "একটি অ্যাকাউন্টের এই ভূমিকা আছে। ভূমিকাটি মুছে ফেললে অ্যাকাউন্টটি এর সব সুবিধা হারাবে।"
-msgstr[1] "%d টি অ্যাকাউন্টের এই ভূমিকা আছে। ভূমিকাটি মুছে ফেললে অ্যাকাউন্টগুলো এর সব সুবিধা হারাবে।"
+msgstr[1] "%dটি অ্যাকাউন্টের এই ভূমিকা আছে। ভূমিকাটি মুছে ফেললে অ্যাকাউন্টগুলো এর সব সুবিধা হারাবে।"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88
@@ -1109,8 +1109,8 @@ msgstr "সব নিবন্ধন মুছুন"
 #, php-format
 msgid "%d account waiting for approval is removed for good."
 msgid_plural "%d accounts waiting for approval are removed for good."
-msgstr[0] "অনুমোদনের অপেক্ষায় থাকা %d টি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।"
-msgstr[1] "অনুমোদনের অপেক্ষায় থাকা %d টি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।"
+msgstr[0] "অনুমোদনের অপেক্ষায় থাকা %dটি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।"
+msgstr[1] "অনুমোদনের অপেক্ষায় থাকা %dটি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:116
 #: modules/johncms/admin/templates/users/tabs.twig:22
@@ -1133,8 +1133,8 @@ msgstr "একটি ঠিকানা থেকে করা নিবন্�
 #, php-format
 msgid "%1$d account waiting for approval registered from %2$s is removed for good."
 msgid_plural "%1$d accounts waiting for approval registered from %2$s are removed for good."
-msgstr[0] "%2$s ঠিকানা থেকে নিবন্ধিত ও অনুমোদনের অপেক্ষায় থাকা %1$d টি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।"
-msgstr[1] "%2$s ঠিকানা থেকে নিবন্ধিত ও অনুমোদনের অপেক্ষায় থাকা %1$d টি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।"
+msgstr[0] "%2$s ঠিকানা থেকে নিবন্ধিত ও অনুমোদনের অপেক্ষায় থাকা %1$dটি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।"
+msgstr[1] "%2$s ঠিকানা থেকে নিবন্ধিত ও অনুমোদনের অপেক্ষায় থাকা %1$dটি অ্যাকাউন্ট স্থায়ীভাবে মুছে ফেলা হবে।"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
 msgid "All unconfirmed registrations with selected IP were deleted"
@@ -1230,8 +1230,8 @@ msgstr "নিষ্ক্রিয় অ্যাকাউন্ট মুছ�
 #, php-format
 msgid "%d account deleted"
 msgid_plural "%d accounts deleted"
-msgstr[0] "%d টি অ্যাকাউন্ট মুছে ফেলা হয়েছে"
-msgstr[1] "%d টি অ্যাকাউন্ট মুছে ফেলা হয়েছে"
+msgstr[0] "%dটি অ্যাকাউন্ট মুছে ফেলা হয়েছে"
+msgstr[1] "%dটি অ্যাকাউন্ট মুছে ফেলা হয়েছে"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:69
 msgid "The profile is saved"
@@ -1297,8 +1297,8 @@ msgstr "সেশন শেষ করা হয়েছে"
 #, php-format
 msgid "%d session is closed"
 msgid_plural "%d sessions are closed"
-msgstr[0] "%d টি সেশন শেষ করা হয়েছে"
-msgstr[1] "%d টি সেশন শেষ করা হয়েছে"
+msgstr[0] "%dটি সেশন শেষ করা হয়েছে"
+msgstr[1] "%dটি সেশন শেষ করা হয়েছে"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
@@ -1942,8 +1942,8 @@ msgstr[1] "%2$s ক্লিকের মধ্যে %1$s"
 #: modules/johncms/admin/templates/ads.twig:85
 msgid "%s hit"
 msgid_plural "%s hits"
-msgstr[0] "%s টি ক্লিক"
-msgstr[1] "%s টি ক্লিক"
+msgstr[0] "%sটি ক্লিক"
+msgstr[1] "%sটি ক্লিক"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Ends: %s"
@@ -2013,7 +2013,7 @@ msgstr "দিনের মোড"
 
 #: modules/johncms/admin/templates/antiflood.twig:76
 msgid "For the \"Day / Night\" mode"
-msgstr "\"দিন / রাত\" মোডের জন্য"
+msgstr "“দিন / রাত” মোডের জন্য"
 
 #: modules/johncms/admin/templates/antiflood.twig:80
 msgid "Beginning of day"
@@ -2724,8 +2724,8 @@ msgstr "সব ভোট মুছে যাবে এবং প্রতিট�
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:16
 msgid "%d vote is deleted, and the karma of every account goes back to zero."
 msgid_plural "%d votes are deleted, and the karma of every account goes back to zero."
-msgstr[0] "%d টি ভোট মুছে যাবে এবং প্রতিটি অ্যাকাউন্টের কার্মা শূন্যে ফিরে যাবে।"
-msgstr[1] "%d টি ভোট মুছে যাবে এবং প্রতিটি অ্যাকাউন্টের কার্মা শূন্যে ফিরে যাবে।"
+msgstr[0] "%dটি ভোট মুছে যাবে এবং প্রতিটি অ্যাকাউন্টের কার্মা শূন্যে ফিরে যাবে।"
+msgstr[1] "%dটি ভোট মুছে যাবে এবং প্রতিটি অ্যাকাউন্টের কার্মা শূন্যে ফিরে যাবে।"
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:17
 msgid "This cannot be undone."
@@ -2886,7 +2886,7 @@ msgstr "চালানোর মতো কোনো কাজ নেই"
 #: modules/johncms/admin/templates/maintenance.twig:35
 #: modules/johncms/admin/templates/maintenance.twig:77
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
-msgstr "সময়সূচি চালক এক মিনিটের মধ্যে পটভূমির কাজ শুরু করে (এর জন্য \"schedule:run\" চালাতে cron কনফিগার করতে হবে)। হালনাগাদ অবস্থা দেখতে পৃষ্ঠা রিফ্রেশ করুন।"
+msgstr "সময়সূচি চালক এক মিনিটের মধ্যে পটভূমির কাজ শুরু করে (এর জন্য “schedule:run” চালাতে cron কনফিগার করতে হবে)। হালনাগাদ অবস্থা দেখতে পৃষ্ঠা রিফ্রেশ করুন।"
 
 #: modules/johncms/admin/templates/maintenance.twig:37
 msgid "Background"
@@ -3025,7 +3025,7 @@ msgstr "পোস্টে এই সীমা পূর্ণ হলে সদ�
 
 #: modules/johncms/admin/templates/reaction-settings.twig:54
 msgid "Shown before \"+N\""
-msgstr "\"+N\" বোতামের আগে দেখানো হবে"
+msgstr "“+N” বোতামের আগে দেখানো হবে"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:56
 msgid "The rarer reactions of a post fold into a button that shows them."
@@ -3042,7 +3042,7 @@ msgstr "বাছাইয়ের মেনুতে প্রতিক্র�
 
 #: modules/johncms/admin/templates/reaction-settings.twig:69
 msgid "At most %d."
-msgstr "সর্বোচ্চ %d টি।"
+msgstr "সর্বোচ্চ %dটি।"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:76
 msgid "No reactions are chosen: members cannot react."
@@ -3109,7 +3109,7 @@ msgstr "এই ভূমিকার কিছু অনুমতি ইনস�
 
 #: modules/johncms/admin/templates/roles.twig:21
 msgid "A role carries the permissions the code checks. The \"Guest\" role decides what the site shows without signing in, and \"User\" applies to everybody who is signed in."
-msgstr "কোড যে অনুমতিগুলো যাচাই করে, সেগুলো ভূমিকার মাধ্যমে দেওয়া হয়। সাইন ইন না করলে সাইটে কী দেখা যাবে তা \"অতিথি\" ভূমিকা ঠিক করে। সাইন ইন করা সবার ক্ষেত্রে \"ব্যবহারকারী\" ভূমিকা প্রযোজ্য।"
+msgstr "কোড যে অনুমতিগুলো যাচাই করে, সেগুলো ভূমিকার মাধ্যমে দেওয়া হয়। সাইন ইন না করলে সাইটে কী দেখা যাবে তা “অতিথি” ভূমিকা ঠিক করে। সাইন ইন করা সবার ক্ষেত্রে “ব্যবহারকারী” ভূমিকা প্রযোজ্য।"
 
 #: modules/johncms/admin/templates/roles.twig:32
 msgid "Accounts"
@@ -3342,7 +3342,7 @@ msgstr "প্রতিটি রং একটি কাস্টম প্র�
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr "টাইপোগ্রাফি"
+msgstr "ফন্ট"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
@@ -3677,7 +3677,7 @@ msgstr "প্রতিটি ভূমিকার অনুমতি"
 
 #: modules/johncms/admin/templates/user-roles.twig:28
 msgid "Everybody signed in holds the \"%s\" role; it is not given out."
-msgstr "সাইন ইন করা সবারই \"%s\" ভূমিকা থাকে। আলাদাভাবে এই ভূমিকা দিতে হয় না।"
+msgstr "সাইন ইন করা সবারই “%s” ভূমিকা থাকে। আলাদাভাবে এই ভূমিকা দিতে হয় না।"
 
 #: modules/johncms/admin/templates/user-roles.twig:37
 #: modules/johncms/admin/templates/user-roles.twig:63
@@ -4026,8 +4026,8 @@ msgstr "আজ নিবন্ধন করেছেন"
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:17
 msgid "%d account is removed together with everything it left on the site."
 msgid_plural "%d accounts are removed together with everything they left on the site."
-msgstr[0] "%d টি অ্যাকাউন্ট ও সাইটে রেখে যাওয়া তার সব তথ্য মুছে ফেলা হবে।"
-msgstr[1] "%d টি অ্যাকাউন্ট ও সাইটে রেখে যাওয়া সেগুলোর সব তথ্য মুছে ফেলা হবে।"
+msgstr[0] "%dটি অ্যাকাউন্ট ও সাইটে রেখে যাওয়া তার সব তথ্য মুছে ফেলা হবে।"
+msgstr[1] "%dটি অ্যাকাউন্ট ও সাইটে রেখে যাওয়া সেগুলোর সব তথ্য মুছে ফেলা হবে।"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:37
 msgid "Also hide what the user wrote"
@@ -4040,8 +4040,8 @@ msgstr "ব্যবহারকারীর তৈরি সব বিষয়
 #: modules/johncms/admin/templates/users/results.twig:58
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] "%d টি পোস্ট"
-msgstr[1] "%d টি পোস্ট"
+msgstr[0] "%dটি পোস্ট"
+msgstr[1] "%dটি পোস্ট"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"

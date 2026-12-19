@@ -114,16 +114,16 @@ msgstr "গত ৫ মিনিটে পৃষ্ঠার অনুরোধ �
 #: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
-msgstr[0] "৫ মিনিটে %s টি অনুরোধ"
-msgstr[1] "৫ মিনিটে %s টি অনুরোধ"
+msgstr[0] "5 মিনিটে %sটি অনুরোধ"
+msgstr[1] "5 মিনিটে %sটি অনুরোধ"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
-msgstr "৫ মিনিটে স্বতন্ত্র User-Agent: %s"
+msgstr "5 মিনিটে স্বতন্ত্র User-Agent: %s"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "%s UA / 5 min"
-msgstr "৫ মিনিটে %s টি UA"
+msgstr "5 মিনিটে %sটি UA"
 
 #: modules/johncms/online/templates/public/ip.twig:36
 #: modules/johncms/online/templates/public/users.twig:28

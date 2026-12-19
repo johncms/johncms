@@ -142,7 +142,7 @@ msgstr "মুছুন"
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:46
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Access forbidden"
-msgstr "প্রবেশ নিষিদ্ধ"
+msgstr "প্রবেশের অনুমতি নেই"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:55
 #, php-format
@@ -311,7 +311,7 @@ msgstr "মন্তব্যের সংখ্যা অনুযায়ী"
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
 msgid "Thank you! Your score: %d of 5"
-msgstr "ধন্যবাদ! আপনার রেটিং: ৫-এর মধ্যে %d"
+msgstr "ধন্যবাদ! আপনার রেটিং: 5-এর মধ্যে %d"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:60
 msgid "Choose a score from one to five stars."
@@ -650,7 +650,7 @@ msgstr "আলোচনায় যান"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Your score: %d of 5"
-msgstr "আপনার রেটিং: ৫-এর মধ্যে %d"
+msgstr "আপনার রেটিং: 5-এর মধ্যে %d"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Rate the article"
@@ -709,7 +709,7 @@ msgstr "বিভাগটিতে উপবিভাগ বা নিবন্
 
 #: modules/johncms/library/templates/public/components/stars.twig:8
 msgid "Rating %s of 5"
-msgstr "রেটিং: ৫-এর মধ্যে %s"
+msgstr "রেটিং: 5-এর মধ্যে %s"
 
 #: modules/johncms/library/templates/public/components/toolbar.twig:13
 msgid "Collections"

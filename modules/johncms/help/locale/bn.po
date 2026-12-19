@@ -94,8 +94,8 @@ msgstr "আপনার প্রোফাইল ছবি হিসেবে �
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] "%s টি অ্যাভাটার"
-msgstr[1] "%s টি অ্যাভাটার"
+msgstr[0] "%sটি অ্যাভাটার"
+msgstr[1] "%sটি অ্যাভাটার"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:71
 msgid "Smilies"
@@ -111,8 +111,8 @@ msgstr "বার্তায় ব্যবহারের ইমোটিক�
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] "%s টি ইমোটিকন"
-msgstr[1] "%s টি ইমোটিকন"
+msgstr[0] "%sটি ইমোটিকন"
+msgstr[1] "%sটি ইমোটিকন"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
@@ -175,8 +175,8 @@ msgstr "প্রোফাইলে ব্যবহারের জন্য এ
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] "%s টি সেট"
-msgstr[1] "%s টি সেট"
+msgstr[0] "%sটি সেট"
+msgstr[1] "%sটি সেট"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"

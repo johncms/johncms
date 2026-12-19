@@ -470,7 +470,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Sorting' => 'সাজানোর ক্রম',
       'by time' => 'সময় অনুযায়ী',
       'by name' => 'নাম অনুযায়ী',
-      'Up' => 'ওপরে যান',
+      'Up' => 'ওপরে সরান',
       'A short name displayed on the site.' => 'সাইটে দেখানোর জন্য একটি সংক্ষিপ্ত নাম।',
       'Email' => 'ইমেইল',
       'Enter a valid email address.' => 'একটি বৈধ ইমেইল ঠিকানা লিখুন।',

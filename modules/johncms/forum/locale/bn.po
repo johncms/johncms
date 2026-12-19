@@ -451,7 +451,7 @@ msgstr "নতুন পোস্ট"
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:37
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:51
 msgid "Access forbidden"
-msgstr "প্রবেশ নিষিদ্ধ"
+msgstr "প্রবেশের অনুমতি নেই"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:93
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:90
@@ -1151,8 +1151,8 @@ msgstr[1] "%dটি বিষয়"
 #: modules/johncms/forum/templates/admin/index.twig:83
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] "%d টি বিভাগ"
-msgstr[1] "%d টি বিভাগ"
+msgstr[0] "%dটি বিভাগ"
+msgstr[1] "%dটি বিভাগ"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:22
 msgid "%d hidden post"
