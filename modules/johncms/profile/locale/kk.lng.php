@@ -108,6 +108,8 @@
       'E-mail address is not confirmed' => 'E-mail мекенжайы расталмаған',
       'Edit' => 'Өзгерту',
       'Delete' => 'Жою',
+      'Signed in with a password' => 'Құпиясөз арқылы кірген',
+      'Signed in through %s' => '%s арқылы кірген',
       'You are not allowed to vote for users' => 'Пайдаланушыларға дауыс беруге рұқсатыңыз жоқ',
       'It is forbidden to vote for administration' => 'Әкімшілікке дауыс беруге тыйым салынған',
       'Cheating karma is forbidden' => 'Карма көрсеткішін қолдан жасауға тыйым салынған',
@@ -209,8 +211,12 @@
       'Repeat password' => 'Құпиясөзді қайталаңыз',
       'Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it.' => 'Мұнда тіркелгіңіз ашық тұрған құрылғылар көрсетілген. Танымайтын құрылғыдан шығыңыз.',
       'This device' => 'Осы құрылғы',
+      'Other devices' => 'Басқа құрылғылар',
       'Sign out on all other devices' => 'Басқа құрылғылардың бәрінен шығу',
+      'No other devices' => 'Басқа құрылғылар жоқ',
+      'Your account is not signed in anywhere else.' => 'Тіркелгіңізге басқа құрылғыдан кірілмеген.',
       'Unknown device' => 'Белгісіз құрылғы',
+      'Active now' => 'Қазір белсенді',
       'Signed in' => 'Жүйеге кірген',
       'Time settings' => 'Сағат баптаулары',
       'Shift of time' => 'Уақыт белдеуінің ығысуы',
@@ -312,6 +318,10 @@
         1 => '%s мекенжай',
       ),
       'Admin Notes' => 'Әкімші ескертпелері',
+    ),
+    'device' => 
+    array (
+      'Sign out' => 'Шығу',
     ),
   ),
 );
