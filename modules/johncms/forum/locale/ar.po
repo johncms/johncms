@@ -50,7 +50,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:52
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:40
 msgid "Back"
-msgstr "الرجوع"
+msgstr "رجوع"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:53
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:54
@@ -87,11 +87,11 @@ msgstr "بيانات خاطئة"
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:80
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:83
 msgid "Enter the question of the poll."
-msgstr ""
+msgstr "يرجى إدخال سؤال الاستطلاع."
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:83
 msgid "A poll needs two answers at least."
-msgstr ""
+msgstr "يتطلب الاستطلاع إجابتين على الأقل."
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:88
 msgid "Poll added"
@@ -105,7 +105,7 @@ msgstr "إجابة"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:70
 msgid "The section was deleted"
-msgstr ""
+msgstr "تم حذف القسم"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:107
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumDashboardController.php:34
@@ -155,7 +155,7 @@ msgstr "حذف القسم"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:51
 msgid "ERROR: Can not write file `forum.local.php`"
-msgstr ""
+msgstr "خطأ: تعذرت الكتابة في الملف `forum.local.php`"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:54
 msgid "Settings are saved successfully"
@@ -163,38 +163,38 @@ msgstr "تم حفظ الاعدادات بنجاح"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:60
 msgid "Forum Settings"
-msgstr ""
+msgstr "إعدادات المنتدى"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/HiddenListController.php:77
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:55
 msgid "Hidden"
-msgstr ""
+msgstr "مخفي"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden posts"
-msgstr ""
+msgstr "حذف المشاركات المخفية"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden topics"
-msgstr ""
+msgstr "حذف المواضيع المخفية"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden posts were deleted"
-msgstr ""
+msgstr "تم حذف المشاركات المخفية"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden topics were deleted"
-msgstr ""
+msgstr "تم حذف المواضيع المخفية"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:54
 msgid "The section was created"
-msgstr ""
+msgstr "تم إنشاء القسم"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:76
 msgid "The section was saved"
-msgstr ""
+msgstr "تم حفظ القسم"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 msgid "Add Section"
@@ -215,7 +215,7 @@ msgstr "لا تختار شيئا لحذف"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:49
 msgid "Every post of the topic was chosen, so the whole topic is deleted"
-msgstr ""
+msgstr "تم تحديد جميع مشاركات الموضوع، لذا حُذف الموضوع بالكامل"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:52
 msgid "Marked posts are deleted"
@@ -268,7 +268,7 @@ msgstr "تم حذف الموضوع أو غير موجود"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:84
 msgid "Curators saved"
-msgstr ""
+msgstr "تم حفظ قائمة مشرفي الموضوع"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:42
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:52
@@ -290,25 +290,25 @@ msgstr "الرسالة غير موجود أو تم حذفه"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:65
 msgid "The post is hidden"
-msgstr ""
+msgstr "المشاركة مخفية"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:66
 msgid "The post is deleted"
-msgstr ""
+msgstr "تم حذف المشاركة"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:67
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:70
 msgid "The topic is hidden"
-msgstr ""
+msgstr "الموضوع مخفي"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:68
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:67
 msgid "The topic is deleted"
-msgstr ""
+msgstr "تم حذف الموضوع"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:58
 msgid "The file is deleted"
-msgstr ""
+msgstr "تم حذف الملف"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:55
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:56
@@ -349,14 +349,14 @@ msgstr "لم تقم بإدخال الرسالة"
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:142
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:120
 msgid "The form was already sent or is out of date. Send it again if needed."
-msgstr ""
+msgstr "سبق إرسال النموذج أو انتهت صلاحيته. يرجى إرساله مجددًا عند الحاجة."
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:117
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:150
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:169
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:147
 msgid "The files could not be saved. Try again."
-msgstr ""
+msgstr "تعذر حفظ الملفات. يرجى المحاولة مجددًا."
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:120
 msgid "Changes saved"
@@ -379,7 +379,7 @@ msgstr "تعديل الاستطلاع"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:86
 msgid "A saved answer cannot be left empty: delete it with its button."
-msgstr ""
+msgstr "لا يمكن ترك إجابة محفوظة فارغة. يمكن حذفها بالزر المخصص لها."
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:91
 msgid "Poll changed"
@@ -403,12 +403,12 @@ msgstr "البحث في المنتدى"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:57
 msgid "The query takes from 4 to 64 characters."
-msgstr ""
+msgstr "يجب أن يتراوح طول عبارة البحث بين 4 و64 حرفًا."
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:69
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "نتائج البحث عن: %s"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:23
 msgid "Last 10"
@@ -451,7 +451,7 @@ msgstr "رسالة جديدة"
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:37
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:51
 msgid "Access forbidden"
-msgstr "ممنوع الوصول"
+msgstr "الوصول محظور"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:93
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:90
@@ -461,7 +461,7 @@ msgstr "لا يمكنك الكتابة في موضوع مغلق"
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:155
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:152
 msgid "Your message is published"
-msgstr ""
+msgstr "تم نشر مشاركتك"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:77
 msgid "Go to Section"
@@ -469,7 +469,7 @@ msgstr "الانتقال إلى مقطع"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:164
 msgid "The topic is created"
-msgstr ""
+msgstr "تم إنشاء الموضوع"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:181
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:186
@@ -499,11 +499,11 @@ msgstr "رد على رسالة"
 
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:55
 msgid "The post is restored"
-msgstr ""
+msgstr "تم استعادة المشاركة"
 
 #: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:44
 msgid "The topic is restored"
-msgstr ""
+msgstr "تم استعادة الموضوع"
 
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:50
 msgid "You have not selected any author"
@@ -555,11 +555,11 @@ msgstr "المنتدى مُـقفل"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:54
 msgid "Search query must be between 2 and 64 characters"
-msgstr ""
+msgstr "يجب أن يتراوح طول عبارة البحث بين حرفين و64 حرفًا"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:55
 msgid "Error uploading file"
-msgstr "خطأ في تحميل الملف"
+msgstr "خطأ في رفع الملف"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:56
 msgid "The time allotted for the file upload has expired"
@@ -577,55 +577,55 @@ msgstr "مشاركات منتدى جديدة"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:79
 msgid "Read the forum"
-msgstr ""
+msgstr "تصفح المنتدى"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:88
 msgid "Write in the forum"
-msgstr ""
+msgstr "الكتابة في المنتدى"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:95
 msgid "Moderate topics: close, pin, move, edit, restore"
-msgstr ""
+msgstr "الإشراف على المواضيع: إغلاقها وتثبيتها ونقلها وتعديلها واستعادتها"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:102
 msgid "Manage the poll of a topic"
-msgstr ""
+msgstr "إدارة استطلاع الموضوع"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:109
 msgid "See deleted topics and posts"
-msgstr ""
+msgstr "عرض المواضيع والمشاركات المحذوفة"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:116
 msgid "Appoint the curators of a topic"
-msgstr ""
+msgstr "تعيين مشرفي الموضوع"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:123
 msgid "See who voted in a poll"
-msgstr ""
+msgstr "عرض المشاركين في الاستطلاع"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:130
 msgid "Delete a topic for good"
-msgstr ""
+msgstr "حذف موضوع نهائيًا"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:136
 msgid "Delete a post for good"
-msgstr ""
+msgstr "حذف مشاركة نهائيًا"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:142
 msgid "Fill in the keywords and the description of a topic"
-msgstr ""
+msgstr "إدخال الكلمات الرئيسية ووصف الموضوع"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:149
 msgid "Manage the sections of the forum in the panel"
-msgstr ""
+msgstr "إدارة أقسام المنتدى في لوحة الإدارة"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:156
 msgid "Delete a forum section with everything in it"
-msgstr ""
+msgstr "حذف قسم في المنتدى بكل محتوياته"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:162
 msgid "Empty the lists of hidden topics and posts"
-msgstr ""
+msgstr "إفراغ قائمتي المواضيع والمشاركات المخفية"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:47
 msgid "Text is too short"
@@ -638,17 +638,17 @@ msgstr "الرسالة موجوده بالفعل"
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"
-msgstr "تحرير"
+msgstr "تعديل"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:58
 msgid "Add subsection"
-msgstr ""
+msgstr "إضافة قسم فرعي"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:60
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:88
 #: modules/johncms/forum/templates/admin/section-form.twig:39
 msgid "Open on the site"
-msgstr ""
+msgstr "عرض في الموقع"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:61
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:86
@@ -667,12 +667,12 @@ msgstr "حذف"
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:72
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "Authors are curators"
-msgstr ""
+msgstr "الكتّاب يشرفون على مواضيعهم"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:73
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "Authors edit the first post"
-msgstr ""
+msgstr "الكتّاب يعدّلون المشاركة الأولى"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:74
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
@@ -681,7 +681,7 @@ msgstr "للقراءة فقط"
 
 #: modules/johncms/forum/src/Application/Services/ForumTreeOptions.php:29
 msgid "The root: a category"
-msgstr ""
+msgstr "المستوى الرئيسي: فئة"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:99
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:108
@@ -729,7 +729,7 @@ msgstr "في هذا الموضوع"
 #: modules/johncms/forum/templates/public/components/header.twig:37
 #: modules/johncms/forum/templates/public/search.twig:43
 msgid "Search"
-msgstr "ابـحث"
+msgstr "بحث"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:62
 #: modules/johncms/forum/templates/admin/hidden-results.twig:69
@@ -745,19 +745,19 @@ msgstr "مواضيع"
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:68
 #: modules/johncms/forum/templates/admin/index.twig:54
 msgid "Section"
-msgstr ""
+msgstr "القسم"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:71
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:120
 #: modules/johncms/forum/templates/admin/hidden-results.twig:72
 msgid "Hidden by"
-msgstr ""
+msgstr "أخفاه"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:84
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:21
 #: modules/johncms/forum/templates/public/filter-by-author.twig:44
 msgid "Posts"
-msgstr ""
+msgstr "المشاركات"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:85
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
@@ -771,24 +771,24 @@ msgstr "مواضيع"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:115
 msgid "Anybody"
-msgstr ""
+msgstr "الجميع"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:57
 msgid "Open in the topic"
-msgstr ""
+msgstr "عرض في الموضوع"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:58
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:89
 msgid "Only this author"
-msgstr ""
+msgstr "هذا الكاتب فقط"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:59
 msgid "Only this topic"
-msgstr ""
+msgstr "هذا الموضوع فقط"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:90
 msgid "Only this section"
-msgstr ""
+msgstr "هذا القسم فقط"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 #: modules/johncms/forum/templates/admin/section-form.twig:149
@@ -797,11 +797,11 @@ msgstr "الأقسام"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 msgid "A folder for other sections; no topics are started in it."
-msgstr ""
+msgstr "يضم أقسامًا أخرى، ولا يمكن إنشاء مواضيع فيه."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
 msgid "Members start topics in it."
-msgstr ""
+msgstr "يمكن للأعضاء إنشاء مواضيع فيه."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Common access"
@@ -809,57 +809,57 @@ msgstr "الوصول المشترك"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Members write as everywhere on the forum."
-msgstr ""
+msgstr "يمكن للأعضاء الكتابة كما في سائر أقسام المنتدى."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "The author of a new topic becomes its curator."
-msgstr ""
+msgstr "يصبح كاتب الموضوع الجديد مشرفًا عليه."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "The author of a topic can edit its first post at any time, not only while it is the last."
-msgstr ""
+msgstr "يمكن لكاتب الموضوع تعديل مشاركته الأولى في أي وقت، حتى بعد إضافة مشاركات أخرى."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Nobody but the moderators writes in it."
-msgstr ""
+msgstr "الكتابة في هذا القسم متاحة للمشرفين فقط."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:92
 #, php-format
 msgid "A post may hold %d files at most, and this one holds %d already."
-msgstr ""
+msgstr "الحد الأقصى للمرفقات في المشاركة %d ملف، وهي تحتوي بالفعل على %d ملف."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:93
 #, php-format
 msgid "A post may hold %d files at most."
-msgstr ""
+msgstr "الحد الأقصى للمرفقات في المشاركة %d ملف."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:158
 #, php-format
 msgid "The file %s is larger than %d KB."
-msgstr ""
+msgstr "يتجاوز حجم الملف %s الحد البالغ %d كيلوبايت."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:162
 #, php-format
 msgid "The file %s was not uploaded completely. Choose it again."
-msgstr ""
+msgstr "لم يكتمل رفع الملف %s. يرجى اختياره مجددًا."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:166
 #, php-format
 msgid "The file %s could not be uploaded. Choose it again."
-msgstr ""
+msgstr "تعذر رفع الملف %s. يرجى اختياره مجددًا."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:171
 #, php-format
 msgid "Files of this type cannot be attached: %s."
-msgstr ""
+msgstr "لا يمكن إرفاق ملفات من هذا النوع: %s."
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:72
 msgid "Only the owner of the structure deletes topics with their section"
-msgstr ""
+msgstr "يحق لمالك بنية المنتدى وحده حذف المواضيع مع قسمها"
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:86
 msgid "Choose where what the section holds goes"
-msgstr ""
+msgstr "يرجى اختيار وجهة نقل محتويات القسم"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:35
 msgid "You cannot edit posts of higher administration"
@@ -879,23 +879,23 @@ msgstr "لا يمكنك تحرير مشاركاتك بعد 5 دقائق"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:90
 msgid "Choose what the section holds"
-msgstr ""
+msgstr "يرجى تحديد نوع محتويات القسم"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:94
 msgid "Choose who writes in the section"
-msgstr ""
+msgstr "يرجى تحديد من يمكنه الكتابة في القسم"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:118
 msgid "Choose a section that holds sections, not this one or a section under it"
-msgstr ""
+msgstr "يرجى اختيار قسم يضم أقسامًا أخرى، خارج هذا القسم وأقسامه الفرعية"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:131
 msgid "The section holds sections: move them out before it can hold topics"
-msgstr ""
+msgstr "يضم القسم أقسامًا فرعية. يرجى نقلها قبل تخصيصه للمواضيع"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:135
 msgid "The section holds topics: move them out before it can hold sections"
-msgstr ""
+msgstr "يضم القسم مواضيع. يرجى نقلها قبل تخصيصه للأقسام الفرعية"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:79
 #: modules/johncms/forum/templates/public/topics.twig:39
@@ -959,23 +959,23 @@ msgstr "اخرى"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Communication"
-msgstr ""
+msgstr "التواصل"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Free discussion on any topic"
-msgstr ""
+msgstr "نقاش مفتوح في أي موضوع"
 
 #: modules/johncms/forum/src/Install/Installer.php:38
 msgid "Off-topic"
-msgstr ""
+msgstr "مواضيع متنوعة"
 
 #: modules/johncms/forum/src/Install/Installer.php:39
 msgid "Dating"
-msgstr ""
+msgstr "التعارف"
 
 #: modules/johncms/forum/src/Install/Installer.php:40
 msgid "Site life"
-msgstr ""
+msgstr "أخبار الموقع"
 
 #: modules/johncms/forum/src/Install/Installer.php:41
 msgid "News"
@@ -983,7 +983,7 @@ msgstr "اخبار الموقع"
 
 #: modules/johncms/forum/src/Install/Installer.php:42
 msgid "Suggestions and wishes"
-msgstr ""
+msgstr "اقتراحات وأمنيات"
 
 #: modules/johncms/forum/src/Install/Installer.php:43
 msgid "Miscellaneous"
@@ -991,63 +991,63 @@ msgstr "منوعات"
 
 #: modules/johncms/forum/src/Install/Installer.php:64
 msgid "Hello everyone!"
-msgstr ""
+msgstr "مرحبًا بالجميع!"
 
 #: modules/johncms/forum/src/Install/Installer.php:100
 msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
-msgstr ""
+msgstr "<p>يسعدنا الترحيب بكم في موقعنا :)</p><p>لنتعارف!</p>"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:39
 msgid "The section is empty and is deleted for good."
-msgstr ""
+msgstr "القسم فارغ وسيُحذف نهائيًا."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:43
 msgid "It holds %d topic."
 msgid_plural "It holds %d topics."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "يضم %d موضوع"
+msgstr[1] "يضم %d موضوع"
+msgstr[2] "يضم %d موضوع"
+msgstr[3] "يضم %d مواضيع"
+msgstr[4] "يضم %d موضوعًا"
+msgstr[5] "يضم %d موضوع"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:45
 msgid "It holds %d section."
 msgid_plural "It holds %d sections."
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "يضم %d قسم"
+msgstr[1] "يضم %d قسم"
+msgstr[2] "يضم %d قسم"
+msgstr[3] "يضم %d أقسام"
+msgstr[4] "يضم %d قسمًا"
+msgstr[5] "يضم %d قسم"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the topics to"
-msgstr ""
+msgstr "نقل المواضيع إلى"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the sections to"
-msgstr ""
+msgstr "نقل الأقسام إلى"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "The topics keep their posts and files."
-msgstr ""
+msgstr "تبقى المشاركات والملفات مرتبطة بمواضيعها."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "They go to the end of the chosen section, with everything in them."
-msgstr ""
+msgstr "ستُنقل مع جميع محتوياتها إلى نهاية القسم المختار."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:68
 msgid "There is no other section of topics to move them to: add one first."
-msgstr ""
+msgstr "يلزم إضافة قسم آخر للمواضيع قبل نقلها."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:75
 msgid "Delete the topics with the section"
-msgstr ""
+msgstr "حذف المواضيع مع القسم"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:76
 msgid "Their posts, polls and files go too. This cannot be undone."
-msgstr ""
+msgstr "ستُحذف أيضًا مشاركاتها واستطلاعاتها وملفاتها. لا يمكن التراجع عن ذلك."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:83
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:41
@@ -1060,19 +1060,19 @@ msgstr ""
 #: modules/johncms/forum/templates/public/new-topic.twig:92
 #: modules/johncms/forum/templates/public/reply-message.twig:65
 msgid "Cancel"
-msgstr "إلغاء الأمر"
+msgstr "إلغاء"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden posts"
-msgstr ""
+msgstr "لا توجد مشاركات مخفية"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden topics"
-msgstr ""
+msgstr "لا توجد مواضيع مخفية"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:23
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "يمكن تغيير عبارة البحث أو إعادة ضبط عوامل التصفية."
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:37
 #: modules/johncms/forum/templates/admin/hidden-results.twig:73
@@ -1084,7 +1084,7 @@ msgstr "الإجراءات"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:48
 msgid "Hidden by %s"
-msgstr ""
+msgstr "أخفاه %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:70
 #: modules/johncms/forum/templates/admin/index.twig:34
@@ -1097,19 +1097,19 @@ msgstr "آخر منشور"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:109
 msgid "Found: %s"
-msgstr ""
+msgstr "النتائج: %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:114
 msgid "Delete what is found"
-msgstr ""
+msgstr "حذف النتائج"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:30
 msgid "Search the hidden"
-msgstr ""
+msgstr "البحث في المحتوى المخفي"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:31
 msgid "Author or topic"
-msgstr ""
+msgstr "الكاتب أو الموضوع"
 
 #: modules/johncms/forum/templates/admin/index.twig:20
 msgid "Settings"
@@ -1118,7 +1118,7 @@ msgstr "الإعدادات"
 #: modules/johncms/forum/templates/admin/index.twig:35
 #: modules/johncms/forum/templates/public/index.twig:27
 msgid "Files"
-msgstr "الملفّات"
+msgstr "الملفات"
 
 #: modules/johncms/forum/templates/admin/index.twig:37
 msgid "Hidden posts"
@@ -1131,15 +1131,15 @@ msgstr "المواضيع المخفية"
 #: modules/johncms/forum/templates/admin/index.twig:46
 #: modules/johncms/forum/templates/public/index.twig:39
 msgid "The forum has no sections yet"
-msgstr ""
+msgstr "لا توجد أقسام في المنتدى بعد"
 
 #: modules/johncms/forum/templates/admin/index.twig:47
 msgid "Start with a category: the sections of the forum go into it."
-msgstr ""
+msgstr "ابدأ بإنشاء فئة لتضم أقسام المنتدى."
 
 #: modules/johncms/forum/templates/admin/index.twig:55
 msgid "Contents"
-msgstr ""
+msgstr "المحتويات"
 
 #: modules/johncms/forum/templates/admin/index.twig:56
 msgid "Access"
@@ -1153,54 +1153,54 @@ msgstr "طلب"
 #: modules/johncms/forum/templates/admin/index.twig:81
 msgid "%d topic"
 msgid_plural "%d topics"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d موضوع"
+msgstr[1] "%d موضوع"
+msgstr[2] "%d موضوع"
+msgstr[3] "%d مواضيع"
+msgstr[4] "%d موضوعًا"
+msgstr[5] "%d موضوع"
 
 #: modules/johncms/forum/templates/admin/index.twig:83
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d قسم"
+msgstr[1] "%d قسم"
+msgstr[2] "%d قسم"
+msgstr[3] "%d أقسام"
+msgstr[4] "%d قسمًا"
+msgstr[5] "%d قسم"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:22
 msgid "%d hidden post"
 msgid_plural "%d hidden posts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d مشاركة مخفية"
+msgstr[1] "%d مشاركة مخفية"
+msgstr[2] "%d مشاركة مخفية"
+msgstr[3] "%d مشاركات مخفية"
+msgstr[4] "%d مشاركةً مخفيةً"
+msgstr[5] "%d مشاركة مخفية"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:24
 msgid "%d hidden topic"
 msgid_plural "%d hidden topics"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d موضوع مخفي"
+msgstr[1] "%d موضوع مخفي"
+msgstr[2] "%d موضوع مخفي"
+msgstr[3] "%d مواضيع مخفية"
+msgstr[4] "%d موضوعًا مخفيًا"
+msgstr[5] "%d موضوع مخفي"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:36
 msgid "They are deleted for good with their files. This cannot be undone."
-msgstr ""
+msgstr "ستُحذف نهائيًا مع ملفاتها. لا يمكن التراجع عن ذلك."
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:37
 msgid "They are deleted for good with their posts and files. This cannot be undone."
-msgstr ""
+msgstr "ستُحذف نهائيًا مع مشاركاتها وملفاتها. لا يمكن التراجع عن ذلك."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:49
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "تعذر حفظ القسم. يرجى مراجعة الحقول المحددة أدناه."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:60
 #: modules/johncms/forum/templates/public/new-topic.twig:49
@@ -1213,156 +1213,156 @@ msgstr "الوصف"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:68
 msgid "Shown under the name of the section on the forum. Optional."
-msgstr ""
+msgstr "يظهر تحت اسم القسم في المنتدى. هذا الحقل اختياري."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:76
 msgid "What the section holds"
-msgstr ""
+msgstr "نوع محتويات القسم"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:86
 msgid "Who writes in it"
-msgstr ""
+msgstr "من يمكنه الكتابة فيه"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:98
 msgid "Place in the tree"
-msgstr ""
+msgstr "الموقع في شجرة الأقسام"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:102
 msgid "Parent section"
-msgstr ""
+msgstr "القسم الرئيسي"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:109
 msgid "The section moves with everything in it and goes to the end of its new parent."
-msgstr ""
+msgstr "سيُنقل القسم بكل محتوياته إلى نهاية القسم الرئيسي الجديد."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:114
 msgid "Smaller goes higher. Left empty, the section goes to the end."
-msgstr ""
+msgstr "تظهر القيم الأصغر أولًا. عند ترك الحقل فارغًا، يظهر القسم في النهاية."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:122
 #: modules/johncms/forum/templates/public/new-topic.twig:77
 msgid "Search engines"
-msgstr ""
+msgstr "محركات البحث"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:126
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:17
 #: modules/johncms/forum/templates/public/new-topic.twig:84
 msgid "Meta keywords"
-msgstr ""
+msgstr "الكلمات الرئيسية"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:131
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:24
 #: modules/johncms/forum/templates/public/new-topic.twig:80
 msgid "Meta description"
-msgstr ""
+msgstr "الوصف التعريفي"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:134
 msgid "Left empty, they are made of the templates in the settings of the forum."
-msgstr ""
+msgstr "عند ترك الحقول فارغة، تُستخدم القوالب المحددة في إعدادات المنتدى."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:143
 msgid "About the section"
-msgstr ""
+msgstr "نبذة عن القسم"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:148
 msgid "Address"
-msgstr ""
+msgstr "العنوان"
 
 #: modules/johncms/forum/templates/admin/settings.twig:34
 msgid "Common settings"
-msgstr ""
+msgstr "الإعدادات العامة"
 
 #: modules/johncms/forum/templates/admin/settings.twig:40
 msgid "Show file counters"
-msgstr ""
+msgstr "عرض عدادات الملفات"
 
 #: modules/johncms/forum/templates/admin/settings.twig:41
 msgid "The number of attached files on the main page of the forum, in its sections and topics."
-msgstr ""
+msgstr "عدد الملفات المرفقة في الصفحة الرئيسية للمنتدى وأقسامه ومواضيعه."
 
 #: modules/johncms/forum/templates/admin/settings.twig:45
 msgid "Files in one post"
-msgstr ""
+msgstr "الملفات في المشاركة الواحدة"
 
 #: modules/johncms/forum/templates/admin/settings.twig:48
 msgid "How many files may be attached to a post, those already attached counted in."
-msgstr ""
+msgstr "الحد الأقصى للملفات التي يمكن إرفاقها بالمشاركة، بما فيها الملفات المرفقة سابقًا."
 
 #: modules/johncms/forum/templates/admin/settings.twig:53
 msgid "Show on home page"
-msgstr ""
+msgstr "العرض في الصفحة الرئيسية"
 
 #: modules/johncms/forum/templates/admin/settings.twig:54
 msgid "The latest forum topics in a block of the home page."
-msgstr ""
+msgstr "عرض أحدث مواضيع المنتدى في جزء من الصفحة الرئيسية."
 
 #: modules/johncms/forum/templates/admin/settings.twig:58
 msgid "Number of topics"
-msgstr ""
+msgstr "عدد المواضيع"
 
 #: modules/johncms/forum/templates/admin/settings.twig:68
 msgid "Meta tags for the main page"
-msgstr ""
+msgstr "الوسوم التعريفية للصفحة الرئيسية"
 
 #: modules/johncms/forum/templates/admin/settings.twig:71
 msgid "Forum keywords"
-msgstr ""
+msgstr "الكلمات الرئيسية للمنتدى"
 
 #: modules/johncms/forum/templates/admin/settings.twig:72
 msgid "Forum description"
-msgstr ""
+msgstr "وصف المنتدى"
 
 #: modules/johncms/forum/templates/admin/settings.twig:79
 msgid "Meta tag templates for sections"
-msgstr ""
+msgstr "قوالب الوسوم التعريفية للأقسام"
 
 #: modules/johncms/forum/templates/admin/settings.twig:80
 msgid "Macros available: #name#, #description#"
-msgstr ""
+msgstr "المتغيرات المتاحة: #name#، #description#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:83
 msgid "Used where the section has no keywords or description of its own."
-msgstr ""
+msgstr "تُستخدم عندما لا تكون للقسم كلمات رئيسية أو وصف خاص به."
 
 #: modules/johncms/forum/templates/admin/settings.twig:84
 msgid "Section keywords"
-msgstr ""
+msgstr "الكلمات الرئيسية للقسم"
 
 #: modules/johncms/forum/templates/admin/settings.twig:85
 msgid "Section description"
-msgstr ""
+msgstr "وصف القسم"
 
 #: modules/johncms/forum/templates/admin/settings.twig:92
 msgid "Meta tag templates for topics"
-msgstr ""
+msgstr "قوالب الوسوم التعريفية للمواضيع"
 
 #: modules/johncms/forum/templates/admin/settings.twig:93
 msgid "Macros available: #name#"
-msgstr ""
+msgstr "المتغيرات المتاحة: #name#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:96
 msgid "Used where the topic has no keywords or description of its own."
-msgstr ""
+msgstr "تُستخدم عندما لا تكون للموضوع كلمات رئيسية أو وصف خاص به."
 
 #: modules/johncms/forum/templates/admin/settings.twig:97
 msgid "Topic keywords"
-msgstr ""
+msgstr "الكلمات الرئيسية للموضوع"
 
 #: modules/johncms/forum/templates/admin/settings.twig:99
 msgid "Topic description"
-msgstr ""
+msgstr "وصف الموضوع"
 
 #: modules/johncms/forum/templates/admin/settings.twig:100
 msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
-msgstr ""
+msgstr "يقبل الوصف أيضًا المتغير #text#، وهو بداية المشاركة الأولى في الموضوع بعد استبعاد الشيفرة والاقتباسات والفيديو والروابط، أو اسم الموضوع إذا لم يتبق نص."
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "Latest discussions"
-msgstr ""
+msgstr "أحدث النقاشات"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "All topics"
-msgstr ""
+msgstr "جميع المواضيع"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:14
 msgid "Pinned topic"
@@ -1379,19 +1379,19 @@ msgstr "الإقتراع"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:23
 msgid "Last reply"
-msgstr ""
+msgstr "آخر رد"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:29
 msgid "Replies"
-msgstr ""
+msgstr "الردود"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:37
 msgid "No discussions yet"
-msgstr ""
+msgstr "لا توجد نقاشات بعد"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:38
 msgid "New forum topics will appear here."
-msgstr ""
+msgstr "ستظهر مواضيع المنتدى الجديدة هنا."
 
 #: modules/johncms/forum/templates/public/change-topic.twig:28
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:57
@@ -1407,19 +1407,19 @@ msgstr "اسم الموضوع"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:12
 msgid "Attach files"
-msgstr ""
+msgstr "إرفاق ملفات"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:16
 msgid "Up to %d files of %d KB each."
-msgstr ""
+msgstr "حتى %d ملف، بحجم %d كيلوبايت لكل ملف."
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:18
 msgid "The post holds as many files as it may. Delete one to attach another."
-msgstr ""
+msgstr "بلغت المشاركة الحد الأقصى لعدد الملفات. يمكن حذف ملف لإرفاق آخر."
 
 #: modules/johncms/forum/templates/public/components/footer.twig:17
 msgid "Users / guests"
-msgstr ""
+msgstr "المستخدمون / الزوار"
 
 #: modules/johncms/forum/templates/public/components/footer.twig:22
 msgid "Forum rules"
@@ -1441,11 +1441,11 @@ msgstr "آخر نشاط"
 #: modules/johncms/forum/templates/public/search.twig:41
 #: modules/johncms/forum/templates/public/search.twig:90
 msgid "Search the forum"
-msgstr ""
+msgstr "البحث في المنتدى"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited:"
-msgstr "تحرير:"
+msgstr "تم التعديل:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited"
@@ -1468,11 +1468,11 @@ msgstr "استعاد المنشور بواسطة:"
 #: modules/johncms/forum/templates/public/components/message.twig:39
 #: modules/johncms/forum/templates/public/components/message.twig:41
 msgid "Select for deleting"
-msgstr ""
+msgstr "تحديد للحذف"
 
 #: modules/johncms/forum/templates/public/components/message.twig:53
 msgid "A deleted post"
-msgstr ""
+msgstr "مشاركة محذوفة"
 
 #: modules/johncms/forum/templates/public/components/message.twig:68
 msgid "Attached files"
@@ -1485,12 +1485,12 @@ msgstr "التنزيلات"
 
 #: modules/johncms/forum/templates/public/components/message.twig:90
 msgid "Delete the file?"
-msgstr ""
+msgstr "هل تريد حذف الملف؟"
 
 #: modules/johncms/forum/templates/public/components/message.twig:116
 #: modules/johncms/forum/templates/public/topic.twig:42
 msgid "Reply"
-msgstr "رد "
+msgstr "رد"
 
 #: modules/johncms/forum/templates/public/components/message.twig:119
 msgid "Quote"
@@ -1506,7 +1506,7 @@ msgstr "هل ترغب بالحذف ؟"
 
 #: modules/johncms/forum/templates/public/components/message.twig:149
 msgid "This is the last post of the topic: the topic is deleted with it."
-msgstr ""
+msgstr "هذه آخر مشاركة متبقية في الموضوع. سيُحذف الموضوع معها."
 
 #: modules/johncms/forum/templates/public/components/move-topic-fields.twig:9
 msgid "New section"
@@ -1514,11 +1514,11 @@ msgstr "قسم جديد"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:23
 msgid "Question"
-msgstr ""
+msgstr "السؤال"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:26
 msgid "Up to 200 characters."
-msgstr ""
+msgstr "حتى 200 حرف."
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:32
 msgid "Answers"
@@ -1526,7 +1526,7 @@ msgstr "الإجابات"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:33
 msgid "Two at least, up to 150 characters each. Empty fields are left out."
-msgstr ""
+msgstr "يلزم إدخال إجابتين على الأقل، حتى 150 حرفًا لكل إجابة. تُتجاهل الحقول الفارغة."
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:55
 msgid "Add Answer"
@@ -1569,51 +1569,51 @@ msgstr "معاينة"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:30
 msgid "No topics yet"
-msgstr ""
+msgstr "لا توجد مواضيع بعد"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:35
 msgid "Subsections of %s"
-msgstr ""
+msgstr "الأقسام الفرعية لقسم %s"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:56
 #: modules/johncms/forum/templates/public/components/stat.twig:11
 #: modules/johncms/forum/templates/public/topic-list.twig:35
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%s موضوع"
+msgstr[1] "%s موضوع"
+msgstr[2] "%s موضوع"
+msgstr[3] "%s مواضيع"
+msgstr[4] "%s موضوعًا"
+msgstr[5] "%s موضوع"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:57
 #: modules/johncms/forum/templates/public/components/stat.twig:12
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:10
 msgid "%s post"
 msgid_plural "%s posts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%s مشاركة"
+msgstr[1] "%s مشاركة"
+msgstr[2] "%s مشاركة"
+msgstr[3] "%s مشاركات"
+msgstr[4] "%s مشاركةً"
+msgstr[5] "%s مشاركة"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:59
 msgid "Open the section"
-msgstr ""
+msgstr "فتح القسم"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:39
 msgid "No posts here"
-msgstr ""
+msgstr "لا توجد مشاركات هنا"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:40
 msgid "The filter by author leaves none of them."
-msgstr ""
+msgstr "لا توجد مشاركات للكاتب المحدد."
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:48
 msgid "Delete the chosen posts?"
-msgstr ""
+msgstr "هل تريد حذف المشاركات المحددة؟"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:51
 msgid "Delete selected"
@@ -1621,30 +1621,30 @@ msgstr "احذف المختار"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "New posts — to the last page"
-msgstr ""
+msgstr "المشاركات الجديدة في الصفحة الأخيرة"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "To the last page"
-msgstr ""
+msgstr "الانتقال إلى الصفحة الأخيرة"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:16
 #: modules/johncms/forum/templates/public/topic.twig:106
 msgid "Pinned"
-msgstr ""
+msgstr "مثبّت"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:18
 #: modules/johncms/forum/templates/public/topic.twig:107
 msgid "Closed"
-msgstr ""
+msgstr "مغلق"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:27
 msgid "last:"
-msgstr ""
+msgstr "الأحدث:"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:33
 #: modules/johncms/forum/templates/public/topic.twig:110
 msgid "deleted by %s"
-msgstr ""
+msgstr "حذفه %s"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:48
 #: modules/johncms/forum/templates/public/topic.twig:92
@@ -1653,33 +1653,33 @@ msgstr "استعادة الموضوع"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 msgid "Delete the topic for good?"
-msgstr ""
+msgstr "هل تريد حذف الموضوع نهائيًا؟"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 #: modules/johncms/forum/templates/public/topic.twig:265
 msgid "Its posts, poll and files go too. This cannot be undone."
-msgstr ""
+msgstr "ستُحذف أيضًا مشاركاته واستطلاعه وملفاته. لا يمكن التراجع عن ذلك."
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:56
 #: modules/johncms/forum/templates/public/components/topic-row.twig:59
 #: modules/johncms/forum/templates/public/topic.twig:204
 #: modules/johncms/forum/templates/public/topic.twig:264
 msgid "Delete for good"
-msgstr ""
+msgstr "حذف نهائي"
 
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:11
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%s مشاهدة"
+msgstr[1] "%s مشاهدة"
+msgstr[2] "%s مشاهدة"
+msgstr[3] "%s مشاهدات"
+msgstr[4] "%s مشاهدةً"
+msgstr[5] "%s مشاهدة"
 
 #: modules/johncms/forum/templates/public/curators.twig:23
 msgid "Curators are chosen among those who write in the topic."
-msgstr ""
+msgstr "يُختار المشرفون من المشاركين في الموضوع."
 
 #: modules/johncms/forum/templates/public/curators.twig:26
 #: modules/johncms/forum/templates/public/filter-by-author.twig:31
@@ -1690,7 +1690,7 @@ msgstr "عودة إلى الموضوع"
 
 #: modules/johncms/forum/templates/public/curators.twig:32
 msgid "A curator moderates this topic only."
-msgstr ""
+msgstr "يقتصر دور المشرف على هذا الموضوع."
 
 #: modules/johncms/forum/templates/public/files-list.twig:26
 #: modules/johncms/forum/templates/public/files-sections.twig:24
@@ -1701,7 +1701,7 @@ msgstr "مجموع"
 
 #: modules/johncms/forum/templates/public/files-list.twig:63
 msgid "KB"
-msgstr ""
+msgstr "كيلوبايت"
 
 #: modules/johncms/forum/templates/public/files-list.twig:72
 msgid "To topic"
@@ -1709,7 +1709,7 @@ msgstr "إلى الموضوع"
 
 #: modules/johncms/forum/templates/public/files-sections.twig:60
 msgid "The files attached to the posts appear here."
-msgstr ""
+msgstr "تظهر هنا الملفات المرفقة بالمشاركات."
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:37
 msgid "Filter will be display posts from selected authors only"
@@ -1727,7 +1727,7 @@ msgstr "عامل التصفية"
 
 #: modules/johncms/forum/templates/public/index.twig:17
 msgid "Ask questions, share your experience, and join the discussions."
-msgstr ""
+msgstr "يمكنك طرح الأسئلة ومشاركة خبراتك والانضمام إلى النقاشات."
 
 #: modules/johncms/forum/templates/public/move-topic.twig:26
 #: modules/johncms/forum/templates/public/topic.twig:241
@@ -1736,23 +1736,23 @@ msgstr "نقل"
 
 #: modules/johncms/forum/templates/public/move-topic.twig:30
 msgid "There is no other section of topics to move it to."
-msgstr ""
+msgstr "لا يوجد قسم آخر للمواضيع يمكن نقله إليه."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:24
 msgid "In the section"
-msgstr ""
+msgstr "في القسم"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:52
 msgid "From 3 to 200 characters, not repeating a topic of this section."
-msgstr ""
+msgstr "من 3 إلى 200 حرف. يجب أن يختلف العنوان عن عناوين المواضيع في القسم."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:78
 msgid "Left empty, the templates of the forum settings are used."
-msgstr ""
+msgstr "عند ترك الحقل فارغًا، تُستخدم القوالب المحددة في إعدادات المنتدى."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:100
 msgid "Create topic"
-msgstr ""
+msgstr "إنشاء موضوع"
 
 #: modules/johncms/forum/templates/public/reply-message.twig:68
 #: modules/johncms/forum/templates/public/topic.twig:317
@@ -1761,7 +1761,7 @@ msgstr "اكتب"
 
 #: modules/johncms/forum/templates/public/search.twig:30
 msgid "Found"
-msgstr ""
+msgstr "النتائج"
 
 #: modules/johncms/forum/templates/public/search.twig:49
 msgid "Search in the topic names"
@@ -1777,15 +1777,15 @@ msgstr "البحث الخاص بك لا يتطابق مع أي نتائج"
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the posts."
-msgstr ""
+msgstr "جرّب كلمات أخرى أو ابحث في المشاركات."
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the topic names."
-msgstr ""
+msgstr "جرّب كلمات أخرى أو ابحث في عناوين المواضيع."
 
 #: modules/johncms/forum/templates/public/search.twig:91
 msgid "Over the posts or the names of the topics, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "يمكن البحث في المشاركات أو عناوين المواضيع دون تمييز بين الحروف الكبيرة والصغيرة. يجب أن يتراوح طول عبارة البحث بين 4 و64 حرفًا. تظهر النتائج الأكثر تطابقًا أولًا."
 
 #: modules/johncms/forum/templates/public/search.twig:97
 msgid "Search History"
@@ -1813,7 +1813,7 @@ msgstr ". لا توجد قوائم في هذه الفئة"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 msgid "Mark every topic as read?"
-msgstr ""
+msgstr "هل تريد وضع علامة «مقروء» على كل المواضيع؟"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 #: modules/johncms/forum/templates/public/topic-list.twig:26
@@ -1822,7 +1822,7 @@ msgstr "وضع علامة مقروء"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:45
 msgid "Hours"
-msgstr ""
+msgstr "الساعات"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:47
 msgid "Show period"
@@ -1872,11 +1872,11 @@ msgstr "اخفي"
 
 #: modules/johncms/forum/templates/public/topic.twig:205
 msgid "Its files go too. This cannot be undone."
-msgstr ""
+msgstr "ستُحذف ملفاتها أيضًا. لا يمكن التراجع عن ذلك."
 
 #: modules/johncms/forum/templates/public/topic.twig:250
 msgid "Delete the topic?"
-msgstr ""
+msgstr "هل تريد حذف الموضوع؟"
 
 #: modules/johncms/forum/templates/public/topic.twig:273
 msgid "Do you really want to delete a poll?"
@@ -1884,15 +1884,15 @@ msgstr "هل تريد حذف الحساب؟"
 
 #: modules/johncms/forum/templates/public/topic.twig:299
 msgid "Do not answer this post"
-msgstr ""
+msgstr "إلغاء الرد على هذه المشاركة"
 
 #: modules/johncms/forum/templates/public/topic.twig:324
 msgid "The topic is closed: no new posts."
-msgstr ""
+msgstr "الموضوع مغلق ولا يقبل مشاركات جديدة."
 
 #: modules/johncms/forum/templates/public/topic.twig:328
 msgid "Sign in to answer in the topic."
-msgstr ""
+msgstr "يرجى تسجيل الدخول للرد في الموضوع."
 
 #: modules/johncms/forum/templates/public/topics.twig:56
 msgid "No topics in this section"
@@ -1900,14 +1900,14 @@ msgstr "لا توجد مواضيع في هذا القسم"
 
 #: modules/johncms/forum/templates/public/topics.twig:57
 msgid "Start the first one."
-msgstr ""
+msgstr "يمكنك إنشاء أول موضوع."
 
 #: modules/johncms/forum/templates/public/visitors.twig:29
 #: modules/johncms/forum/templates/public/visitors.twig:33
 msgid "Users"
-msgstr "الاعضاء"
+msgstr "المستخدمون"
 
 #: modules/johncms/forum/templates/public/visitors.twig:30
 msgid "Guests"
-msgstr "الضيوف"
+msgstr "الزوار"
 

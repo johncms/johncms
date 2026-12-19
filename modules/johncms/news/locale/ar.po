@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:51
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:61
 msgid "News is unavailable until system:update completes."
-msgstr ""
+msgstr "الأخبار غير متاحة حتى يكتمل تنفيذ system:update."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
@@ -35,28 +35,28 @@ msgstr ""
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/article.twig:92
 msgid "News"
-msgstr "اخبار الموقع"
+msgstr "الأخبار"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:35
 msgid "Page title"
-msgstr ""
+msgstr "عنوان الصفحة"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:39
 msgid "Left empty, the title is made of the template in the settings of the news."
-msgstr ""
+msgstr "إذا ترك الحقل فارغا، سيولد العنوان من القالب المحدد في إعدادات الأخبار."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:43
 msgid "Meta description"
-msgstr ""
+msgstr "الوصف التعريفي"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:47
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:55
 msgid "Left empty, they are made of the template in the settings of the news."
-msgstr ""
+msgstr "إذا تركت الحقول فارغة، ستولد القيم من القوالب المحددة في إعدادات الأخبار."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:51
 msgid "Meta keywords"
-msgstr ""
+msgstr "الكلمات الرئيسية"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:59
 msgid "Tags"
@@ -64,55 +64,55 @@ msgstr "وسوم"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:73
 msgid "News item"
-msgstr ""
+msgstr "خبر"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:75
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:76
 msgid "Add news"
-msgstr ""
+msgstr "إضافة خبر"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:77
 msgid "Edit news"
-msgstr ""
+msgstr "تحرير الخبر"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:78
 msgid "Delete news"
-msgstr ""
+msgstr "حذف الخبر"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:82
 msgid "Content"
-msgstr ""
+msgstr "المحتوى"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:83
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:84
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:85
 msgid "SEO"
-msgstr ""
+msgstr "تحسين محركات البحث"
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:34
 msgid "Choose an upvote or a downvote."
-msgstr ""
+msgstr "يرجى اختيار تصويت إيجابي أو سلبي."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:50
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:325
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
 msgid "The requested article or section is not available."
-msgstr ""
+msgstr "المقالة أو القسم المطلوب غير متاح."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:244
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:32
 msgid "The news collection is missing. Run system:update."
-msgstr ""
+msgstr "مجموعة الأخبار غير موجودة. يرجى تشغيل system:update."
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:63
 msgid "ERROR: Can not write file `news.local.php`"
-msgstr ""
+msgstr "خطأ: تعذرت الكتابة في الملف `news.local.php`"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:66
 msgid "Settings saved!"
-msgstr ""
+msgstr "تم حفظ الإعدادات!"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:75
 msgid "Settings"
@@ -120,20 +120,20 @@ msgstr "الإعدادات"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:83
 msgid "News settings"
-msgstr ""
+msgstr "إعدادات الأخبار"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 msgid "Search by tags"
-msgstr ""
+msgstr "البحث بالوسوم"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/news/templates/public/components/search-form.twig:4
 msgid "Search"
-msgstr "البحث عن"
+msgstr "بحث"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Enter a tag"
-msgstr ""
+msgstr "إدخال وسم"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Search query"
@@ -141,7 +141,7 @@ msgstr "استعلام البحث"
 
 #: modules/johncms/news/src/Application/Controllers/VoteController.php:26
 msgid "Your vote is accepted"
-msgstr ""
+msgstr "تم قبول التصويت"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:24
 msgid "News archive"
@@ -149,127 +149,127 @@ msgstr "أرشيف الأخبار"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:39
 msgid "Write the news"
-msgstr ""
+msgstr "كتابة خبر"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:37
 msgid "Delete the comments of other people"
-msgstr ""
+msgstr "حذف تعليقات الآخرين"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:44
 msgid "Comment on the news"
-msgstr ""
+msgstr "التعليق على الأخبار"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:48
 msgid "Vote on the news"
-msgstr ""
+msgstr "التصويت على الأخبار"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:54
 msgid "Manage the news"
-msgstr ""
+msgstr "إدارة الأخبار"
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:44
 msgid "You are not allowed to comment on the news."
-msgstr ""
+msgstr "لا تتوفر صلاحية التعليق على الأخبار."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:54
 msgid "You are not allowed to vote on the news."
-msgstr ""
+msgstr "لا تتوفر صلاحية التصويت على الأخبار."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:64
 msgid "You are not allowed to delete this comment."
-msgstr ""
+msgstr "لا تتوفر صلاحية حذف هذا التعليق."
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Site news"
-msgstr ""
+msgstr "أخبار الموقع"
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Announcements"
-msgstr ""
+msgstr "الإعلانات"
 
 #: modules/johncms/news/src/Install/Installer.php:59
 msgid "Welcome to the site!"
-msgstr ""
+msgstr "أهلا بكم في الموقع!"
 
 #: modules/johncms/news/src/Install/Installer.php:60
 msgid "<p>We are glad to welcome you to our site.</p>"
-msgstr ""
+msgstr "<p>يسعدنا الترحيب بكم في موقعنا.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:61
 msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
-msgstr ""
+msgstr "<p>يسعدنا الترحيب بكم في موقعنا. ستجدون هنا آخر الأخبار ومواد مفيدة ونقاشات حيوية.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:66
 msgid "The site is launched"
-msgstr ""
+msgstr "إطلاق الموقع"
 
 #: modules/johncms/news/src/Install/Installer.php:67
 msgid "<p>Our site is officially open to visitors.</p>"
-msgstr ""
+msgstr "<p>افتتح موقعنا رسميا للزوار.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:68
 msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
-msgstr ""
+msgstr "<p>افتتح موقعنا رسميا للزوار. تابعوا التحديثات، فهناك الكثير مما يستحق الاهتمام قريبا!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:73
 msgid "Site rules"
-msgstr ""
+msgstr "قواعد الموقع"
 
 #: modules/johncms/news/src/Install/Installer.php:74
 msgid "<p>We ask all members to read the rules.</p>"
-msgstr ""
+msgstr "<p>نرجو من جميع الأعضاء قراءة القواعد.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:75
 msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
-msgstr ""
+msgstr "<p>نرجو من جميع الأعضاء قراءة قواعد الموقع واحترام الآخرين وتجنب الإساءة والرسائل المزعجة. تحتفظ الإدارة بحق إزالة المواد المخالفة للقواعد.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:80
 msgid "Maintenance"
-msgstr ""
+msgstr "الصيانة"
 
 #: modules/johncms/news/src/Install/Installer.php:81
 msgid "<p>The scheduled maintenance is complete.</p>"
-msgstr ""
+msgstr "<p>انتهت الصيانة المجدولة.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:82
 msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
-msgstr ""
+msgstr "<p>انتهت الصيانة المجدولة بنجاح. تعمل جميع ميزات الموقع بصورة طبيعية. شكرا على صبركم!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:103
 msgid "<p>Great news! Glad to see the site up and running.</p>"
-msgstr ""
+msgstr "<p>خبر رائع! يسعدني أن أرى الموقع يعمل.</p>"
 
 #: modules/johncms/news/templates/admin/settings.twig:41
 msgid "The settings are not saved: check the fields marked below."
-msgstr ""
+msgstr "تعذر حفظ الإعدادات. يرجى مراجعة الحقول المحددة أدناه."
 
 #: modules/johncms/news/templates/admin/settings.twig:50
 msgid "Home page settings"
-msgstr ""
+msgstr "إعدادات الصفحة الرئيسية"
 
 #: modules/johncms/news/templates/admin/settings.twig:57
 msgid "Show on home page"
-msgstr ""
+msgstr "العرض في الصفحة الرئيسية"
 
 #: modules/johncms/news/templates/admin/settings.twig:58
 msgid "The latest articles in a block of the home page."
-msgstr ""
+msgstr "عرض أحدث المقالات في قسم مخصص من الصفحة الرئيسية."
 
 #: modules/johncms/news/templates/admin/settings.twig:63
 msgid "Quantity of news"
-msgstr ""
+msgstr "عدد المقالات"
 
 #: modules/johncms/news/templates/admin/settings.twig:66
 msgid "articles"
-msgstr ""
+msgstr "مقالات"
 
 #: modules/johncms/news/templates/admin/settings.twig:69
 msgid "From %d to %d"
-msgstr ""
+msgstr "من %d إلى %d"
 
 #: modules/johncms/news/templates/admin/settings.twig:72
 msgid "How many days to show?"
-msgstr ""
+msgstr "مدة العرض بالأيام"
 
 #: modules/johncms/news/templates/admin/settings.twig:75
 msgid "days"
@@ -277,23 +277,23 @@ msgstr "أيام"
 
 #: modules/johncms/news/templates/admin/settings.twig:78
 msgid "An article older than this leaves the block. 0 - always display."
-msgstr ""
+msgstr "تزال المقالة من القسم بعد انقضاء هذه المدة. القيمة 0 تعني العرض دائما."
 
 #: modules/johncms/news/templates/admin/settings.twig:86
 msgid "The main page of the news"
-msgstr ""
+msgstr "الصفحة الرئيسية للأخبار"
 
 #: modules/johncms/news/templates/admin/settings.twig:89
 msgid "Module name"
-msgstr ""
+msgstr "اسم الوحدة"
 
 #: modules/johncms/news/templates/admin/settings.twig:91
 msgid "Short description"
-msgstr ""
+msgstr "وصف مختصر"
 
 #: modules/johncms/news/templates/admin/settings.twig:94
 msgid "Plain text of a sentence or two under the heading of the news on their main page."
-msgstr ""
+msgstr "نص عادي من جملة أو جملتين يظهر أسفل عنوان الأخبار في صفحتها الرئيسية."
 
 #: modules/johncms/news/templates/admin/settings.twig:96
 #: modules/johncms/news/templates/admin/settings.twig:110
@@ -309,15 +309,15 @@ msgstr "الوصف"
 
 #: modules/johncms/news/templates/admin/settings.twig:104
 msgid "Meta tag templates for sections"
-msgstr ""
+msgstr "قوالب الوسوم التعريفية للأقسام"
 
 #: modules/johncms/news/templates/admin/settings.twig:105
 msgid "%s is replaced with the name of the section"
-msgstr ""
+msgstr "يستبدل اسم القسم بالرمز %s"
 
 #: modules/johncms/news/templates/admin/settings.twig:108
 msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
-msgstr ""
+msgstr "يولد العنوان دائما من القالب، وتولد الكلمات الرئيسية والوصف منه إذا لم تكن للقسم قيم خاصة به."
 
 #: modules/johncms/news/templates/admin/settings.twig:109
 #: modules/johncms/news/templates/admin/settings.twig:123
@@ -326,21 +326,21 @@ msgstr "عنوان"
 
 #: modules/johncms/news/templates/admin/settings.twig:118
 msgid "Meta tag templates for articles"
-msgstr ""
+msgstr "قوالب الوسوم التعريفية للمقالات"
 
 #: modules/johncms/news/templates/admin/settings.twig:119
 msgid "%s is replaced with the name of the article"
-msgstr ""
+msgstr "يستبدل اسم المقالة بالرمز %s"
 
 #: modules/johncms/news/templates/admin/settings.twig:122
 msgid "Used where the article has no title, keywords or description of its own."
-msgstr ""
+msgstr "تستخدم القوالب عند عدم تحديد عنوان أو كلمات رئيسية أو وصف للمقالة."
 
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/index.twig:61
 #: modules/johncms/news/templates/public/search.twig:32
 msgid "All news"
-msgstr ""
+msgstr "جميع الأخبار"
 
 #: modules/johncms/news/templates/homepage/latest.twig:13
 #: modules/johncms/news/templates/public/components/article-row.twig:24
@@ -357,7 +357,7 @@ msgstr "التعليقات"
 #: modules/johncms/news/templates/public/components/side-list.twig:16
 #: modules/johncms/news/templates/public/components/side-list.twig:18
 msgid "Views"
-msgstr "مشاهده"
+msgstr "المشاهدات"
 
 #: modules/johncms/news/templates/homepage/latest.twig:22
 #: modules/johncms/news/templates/homepage/latest.twig:25
@@ -365,51 +365,51 @@ msgstr "مشاهده"
 #: modules/johncms/news/templates/public/components/article-row.twig:16
 #: modules/johncms/news/templates/public/components/article-row.twig:18
 msgid "Rating"
-msgstr "تصنيف"
+msgstr "التقييم"
 
 #: modules/johncms/news/templates/homepage/latest.twig:32
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "No news yet"
-msgstr ""
+msgstr "لا توجد أخبار بعد"
 
 #: modules/johncms/news/templates/homepage/latest.twig:33
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "Published news will appear here."
-msgstr ""
+msgstr "ستظهر الأخبار المنشورة هنا."
 
 #: modules/johncms/news/templates/public/article.twig:18
 msgid "published %s"
-msgstr ""
+msgstr "تاريخ النشر: %s"
 
 #: modules/johncms/news/templates/public/article.twig:19
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%s مشاهدة"
+msgstr[1] "%s مشاهدة"
+msgstr[2] "%s مشاهدة"
+msgstr[3] "%s مشاهدات"
+msgstr[4] "%s مشاهدةً"
+msgstr[5] "%s مشاهدة"
 
 #: modules/johncms/news/templates/public/article.twig:36
 msgid "Tags:"
-msgstr ""
+msgstr "الوسوم:"
 
 #: modules/johncms/news/templates/public/article.twig:41
 msgid "Edit"
-msgstr "تحرير"
+msgstr "تعديل"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Like"
-msgstr ""
+msgstr "إعجاب"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Dislike"
-msgstr ""
+msgstr "عدم إعجاب"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Loading..."
-msgstr ""
+msgstr "جار التحميل..."
 
 #: modules/johncms/news/templates/public/article.twig:78
 msgid "Author"
@@ -417,48 +417,48 @@ msgstr "الكاتب"
 
 #: modules/johncms/news/templates/public/article.twig:97
 msgid "On the site since"
-msgstr ""
+msgstr "عضو في الموقع منذ"
 
 #: modules/johncms/news/templates/public/article.twig:109
 msgid "Read also"
-msgstr ""
+msgstr "اقرأ أيضا"
 
 #: modules/johncms/news/templates/public/article.twig:115
 msgid "Popular"
-msgstr ""
+msgstr "الأكثر شعبية"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:8
 msgid "Publications"
-msgstr ""
+msgstr "المنشورات"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:13
 msgid "updated %s"
-msgstr ""
+msgstr "تاريخ التحديث: %s"
 
 #: modules/johncms/news/templates/public/index.twig:20
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d قسم"
+msgstr[1] "%d قسم"
+msgstr[2] "%d قسم"
+msgstr[3] "%d أقسام"
+msgstr[4] "%d قسمًا"
+msgstr[5] "%d قسم"
 
 #: modules/johncms/news/templates/public/index.twig:22
 #: modules/johncms/news/templates/public/search.twig:22
 msgid "%d publication"
 msgid_plural "%d publications"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d منشور"
+msgstr[1] "%d منشور"
+msgstr[2] "%d منشور"
+msgstr[3] "%d منشورات"
+msgstr[4] "%d منشورًا"
+msgstr[5] "%d منشور"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Subsections"
-msgstr ""
+msgstr "الأقسام الفرعية"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Sections"
@@ -466,17 +466,17 @@ msgstr "الأقسام"
 
 #: modules/johncms/news/templates/public/index.twig:47
 msgid "Search news…"
-msgstr ""
+msgstr "البحث في الأخبار…"
 
 #: modules/johncms/news/templates/public/index.twig:52
 msgid "Admin panel"
-msgstr ""
+msgstr "لوحة الإدارة"
 
 #: modules/johncms/news/templates/public/index.twig:61
 msgid "Section news"
-msgstr ""
+msgstr "أخبار القسم"
 
 #: modules/johncms/news/templates/public/search.twig:48
 msgid "The search didn't yield any results."
-msgstr ""
+msgstr "لم يسفر البحث عن أي نتائج."
 

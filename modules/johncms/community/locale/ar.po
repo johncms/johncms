@@ -38,7 +38,7 @@ msgstr "أعياد الميلاد"
 #: modules/johncms/community/templates/public/index.twig:14
 #: modules/johncms/community/templates/public/index.twig:24
 msgid "Users"
-msgstr "الاعضاء"
+msgstr "المستخدمون"
 
 #: modules/johncms/community/src/Application/Controllers/CommunitySearchController.php:35
 #: modules/johncms/community/templates/public/components/back-links.twig:3
@@ -52,17 +52,17 @@ msgstr "قائمة المستخدمين"
 
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
 msgid "Open the lists of the community"
-msgstr ""
+msgstr "عرض قوائم المجتمع"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 #: modules/johncms/community/templates/public/components/search-form.twig:3
 #: modules/johncms/community/templates/public/components/search-form.twig:6
 msgid "Nickname"
-msgstr "اسم الشهرة"
+msgstr "الكنية"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 msgid "Invalid length"
-msgstr "طويل جدا"
+msgstr "الطول غير صالح"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:22
 msgid "Forum"
@@ -78,7 +78,7 @@ msgstr "التعليقات"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:41
 msgid "Karma"
-msgstr "الاعجاب"
+msgstr "كارما"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:54
 msgid "Most active in Guestbook"
@@ -86,11 +86,11 @@ msgstr "الأكثر نشاطا في سجل الزوار"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
 msgid "Most commentators"
-msgstr "الأكثر تعليقًا عليها"
+msgstr "الأكثر تعليقا"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
 msgid "Best Karma"
-msgstr "افضل المعجبين"
+msgstr "أعلى رصيد كارما"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:72
 msgid "Most active in Forum"
@@ -104,15 +104,15 @@ msgstr "رجوع"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:8
 msgid "Search"
-msgstr "ابـحث"
+msgstr "بحث"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:11
 msgid "The search is performed by Nickname and are case-insensitive."
-msgstr "البحث بالاسم المستعار وهي حساسة لحالة الأحرف."
+msgstr "يتم البحث بالكنية دون تمييز بين الأحرف الكبيرة والصغيرة."
 
 #: modules/johncms/community/templates/public/components/user-list.twig:8
 msgid "Total"
-msgstr "مجموع"
+msgstr "المجموع"
 
 #: modules/johncms/community/templates/public/components/user-list.twig:12
 msgid "List is empty"
@@ -122,39 +122,39 @@ msgstr "القائمة فارغة"
 #: modules/johncms/community/templates/public/components/user-row.twig:11
 msgid "post"
 msgid_plural "posts"
-msgstr[0] "المشاركات"
-msgstr[1] "منشور"
-msgstr[2] "المشاركات"
-msgstr[3] "المشاركات"
-msgstr[4] "المشاركات"
-msgstr[5] "المشاركات"
+msgstr[0] "مشاركات"
+msgstr[1] "مشاركة"
+msgstr[2] "مشاركتان"
+msgstr[3] "مشاركات"
+msgstr[4] "مشاركة"
+msgstr[5] "مشاركة"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:6
 msgid "comment"
 msgid_plural "comments"
-msgstr[0] "التعليقات"
-msgstr[1] "أضف تعليق"
-msgstr[2] "التعليقات"
-msgstr[3] "التعليقات"
-msgstr[4] "التعليقات"
-msgstr[5] "التعليقات"
+msgstr[0] "تعليقات"
+msgstr[1] "تعليق"
+msgstr[2] "تعليقان"
+msgstr[3] "تعليقات"
+msgstr[4] "تعليقا"
+msgstr[5] "تعليق"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:9
 msgid "point"
 msgid_plural "points"
 msgstr[0] "نقاط"
 msgstr[1] "نقطة"
-msgstr[2] "نقاط"
+msgstr[2] "نقطتان"
 msgstr[3] "نقاط"
-msgstr[4] "نقاط"
-msgstr[5] "نقاط"
+msgstr[4] "نقطة"
+msgstr[5] "نقطة"
 
 #: modules/johncms/community/templates/public/index.twig:16
 #: modules/johncms/community/templates/public/top.twig:14
 msgid "Top Activity"
-msgstr "الاكثر نشاطآ"
+msgstr "الأكثر نشاطا"
 
 #: modules/johncms/community/templates/public/search.twig:25
 msgid "No users found"
-msgstr ""
+msgstr "لم يعثر على أي مستخدمين"
 

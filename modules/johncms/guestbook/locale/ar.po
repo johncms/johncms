@@ -15,15 +15,15 @@ msgstr ""
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
-msgstr "جميع رسائل أقدم من 1 أسبوع تم حذفها"
+msgstr "حذفت جميع الرسائل الأقدم من أسبوع"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:31
 msgid "All messages older than 1 day were deleted"
-msgstr "تم حذف جميع الرسائل الأقدم من يوم 1"
+msgstr "حذفت جميع الرسائل الأقدم من يوم واحد"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
-msgstr "الانتهاء من تطهير كامل"
+msgstr "تم مسح جميع الرسائل"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
@@ -38,7 +38,7 @@ msgstr "بيانات خاطئة"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
-msgstr ""
+msgstr "تم حذف الرسالة"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
@@ -49,7 +49,7 @@ msgstr "تحرير الرسالة"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
-msgstr ""
+msgstr "تم حفظ الرسالة"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
@@ -71,49 +71,49 @@ msgstr "سجل الزوار مغلق"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:91
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "تمت إضافة رسالتك بنجاح"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "دردشة فريق المشروع لمناقشة شؤون العمل."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "دردشة عامة للمشروع. يرجى التعامل باحترام وتجنب إغراق الدردشة بالرسائل."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "رسائل سجل الزوار اليوم"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
-msgstr "الدردشة الاداريه"
+msgstr "دردشة الإدارة"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "قراءة سجل الزوار"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "إضافة رسالة إلى سجل الزوار"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "تحرير رسائل الآخرين وحذفها"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "مسح سجل الزوار"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "دخول نادي المشرفين"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "أهلا بكم في نادي المشرفين!\nيقتصر الدخول هنا على المشرفين والإداريين.\nلا يسمح لبقية المستخدمين بالدخول."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,15 +124,15 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "يدعم سجل الزوار تنسيق النص في المحرر المرئي:<br>\n<span style=\"font-weight: bold\">عريض</span><br>\n<span style=\"font-style:italic\">مائل</span><br>\n<span style=\"text-decoration:underline\">تحته خط</span><br>\n<span style=\"color:red\">أحمر</span><br>\n<span style=\"color:green\">أخضر</span><br>\n<span style=\"color:blue\">أزرق</span><br>\nيمكن إدراج الروابط مثل <a href=\"https://johncms.com\">https://johncms.com</a> والصور والجداول ومقاطع الفيديو وغير ذلك"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "أهلا بكم في سجل الزوار!"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "مثال على رد من الإدارة"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
@@ -140,23 +140,23 @@ msgstr "زائر"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
-msgstr "تحرير:"
+msgstr "تم التعديل:"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
-msgstr "تحرير:"
+msgstr "تم التحرير"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:52
 msgid "Reply"
-msgstr "رد "
+msgstr "رد"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:70
 msgid "Edit"
-msgstr "تحرير"
+msgstr "تعديل"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "هل تريد حذف هذه الرسالة؟"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
@@ -165,17 +165,17 @@ msgstr "حذف"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr "سجل الزوار فارغ. <br><strong>أن تكون الأول!:)</strong>"
+msgstr "سجل الزوار فارغ.<br><strong>يمكنك إضافة أول رسالة! :)</strong>"
 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d رسالة"
+msgstr[1] "%d رسالة"
+msgstr[2] "%d رسالة"
+msgstr[3] "%d رسائل"
+msgstr[4] "%d رسالةً"
+msgstr[5] "%d رسالة"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -187,7 +187,7 @@ msgstr "الرسالة"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:36
 msgid "Back"
-msgstr "الرجوع"
+msgstr "رجوع"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:40
 msgid "Save"
@@ -195,7 +195,7 @@ msgstr "حفظ"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "إلغاء الرد"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
@@ -212,7 +212,7 @@ msgstr "للمستخدمين المسجلين فقط"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
-msgstr "پاک کردن کتاب مهمان"
+msgstr "مسح سجل الزوار"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 #: modules/johncms/guestbook/templates/public/index.twig:89
@@ -221,13 +221,13 @@ msgstr "مسح"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
-msgstr "اقدم من اسبوع"
+msgstr "أقدم من أسبوع"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 day"
-msgstr "اقدم من اسبوع"
+msgstr "أقدم من يوم واحد"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
-msgstr "تنظيف الكل"
+msgstr "مسح الكل"
 

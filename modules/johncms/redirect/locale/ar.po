@@ -27,7 +27,7 @@ msgstr "تنبيه!"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"
-msgstr "أنت ذاهب لمغادرة موقعنا والذهاب إلى رابط خارجي"
+msgstr "ستغادر موقعنا إلى الرابط الخارجي التالي"
 
 #: modules/johncms/redirect/templates/public/index.twig:20
 msgid "Administration of our site is not responsible for the content of external sites"
@@ -35,11 +35,11 @@ msgstr "إدارة موقعنا غير مسؤولة عن محتوى المواق
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "من المستحسن عدم تحديد بياناتك المتعلقة بـ %s (تسجيل الدخول، كلمة المرور) في مواقع طرف ثالث"
+msgstr "يوصى بعدم إدخال اسم المستخدم أو كلمة المرور الخاصة بـ %s في مواقع أخرى"
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"
-msgstr "الذهاب إلى الرابط"
+msgstr "فتح الرابط"
 
 #: modules/johncms/redirect/templates/public/index.twig:31
 msgid "Back"

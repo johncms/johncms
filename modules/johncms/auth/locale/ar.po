@@ -16,7 +16,7 @@ msgstr ""
 #: modules/johncms/admin/templates/login.twig:47
 #: modules/johncms/auth/templates/public/login.twig:55
 msgid "Remember me"
-msgstr ""
+msgstr "تذكرني"
 
 #: modules/johncms/admin/templates/logout-dialog.twig:8
 #: modules/johncms/auth/templates/public/logout.twig:15
@@ -38,7 +38,7 @@ msgstr "تأكيد البريد الإلكتروني"
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:141
 #: modules/johncms/auth/templates/public/login.twig:58
 msgid "Login"
-msgstr "تسجيل دخول"
+msgstr "تسجيل الدخول"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:52
 msgid "The security code is not correct"
@@ -47,30 +47,30 @@ msgstr "رمز الأمان غير صحيح"
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:57
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "محاولات كثيرة جدا. يرجى المحاولة بعد %s."
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:63
 msgid "Authorization failed"
-msgstr "فشل التفويض"
+msgstr "تعذر تسجيل الدخول"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:75
 msgid "You have not entered login"
-msgstr "لم تقم بإدخال تسجيل الدخول"
+msgstr "لم يتم إدخال اسم المستخدم"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:79
 msgid "You have not entered password"
-msgstr "لم تقم بإدخال العنوان"
+msgstr "لم يتم إدخال كلمة المرور"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:93
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%d دقيقة"
+msgstr[1] "%d دقيقة"
+msgstr[2] "%d دقيقة"
+msgstr[3] "%d دقائق"
+msgstr[4] "%d دقيقةً"
+msgstr[5] "%d دقيقة"
 
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:40
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:45
@@ -88,11 +88,11 @@ msgstr "تسجيل الخروج"
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:159
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:31
 msgid "Registration"
-msgstr "تسجيل اشتراك جديد"
+msgstr "التسجيل"
 
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:105
 msgid "You must accept the consent to continue"
-msgstr ""
+msgstr "يلزم قبول الموافقة للمتابعة"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:36
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:41
@@ -117,7 +117,7 @@ msgstr "رمز غير صحيح!"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:84
 msgid "Check your e-mail for further information"
-msgstr "التحقق من البريد الإلكتروني الخاص بك للحصول على مزيد من المعلومات"
+msgstr "يرجى مراجعة البريد الإلكتروني للاطلاع على التفاصيل."
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:127
 msgid "Password successfully changed.<br>New password sent to your E-mail address."
@@ -128,15 +128,15 @@ msgstr "تغيير كلمة المرور بنجاح. <br>كلمة المرور �
 #: modules/johncms/auth/templates/public/registration.twig:154
 #: modules/johncms/auth/templates/public/restore-password.twig:59
 msgid "Sign in"
-msgstr ""
+msgstr "تسجيل الدخول"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:145
 msgid "Try again"
-msgstr ""
+msgstr "إعادة المحاولة"
 
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:30
 msgid "Register an account"
-msgstr ""
+msgstr "إنشاء حساب"
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:42
 #: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:29
@@ -158,7 +158,7 @@ msgstr "التسجيل في الموقع"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:34
 msgid "The required fields are not filled"
-msgstr "لا يتم ملء الحقول المطلوبة"
+msgstr "يرجى ملء الحقول المطلوبة"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:44
 msgid "Invalid Email address"
@@ -166,50 +166,50 @@ msgstr "عنوان البريد الإلكتروني غير صالح"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:48
 msgid "Password can be recovered 1 time per day"
-msgstr "كلمة المرور يمكن استردادها 1 مره في اليوم الواحد"
+msgstr "يمكن استعادة كلمة المرور مرة واحدة يوميا"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:61
 msgid "Password recovery"
-msgstr "استعادة كلمة السر"
+msgstr "استعادة كلمة المرور"
 
 #: modules/johncms/auth/templates/public/components/password-input.twig:33
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Show password"
-msgstr ""
+msgstr "إظهار كلمة المرور"
 
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Hide password"
-msgstr ""
+msgstr "إخفاء كلمة المرور"
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:16
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:22
 msgid "Thanks! Your e-mail has been successfully confirmed."
-msgstr "وذلك بفضل! البريد الإلكتروني الخاص بك بنجاح تأكيد."
+msgstr "شكرا! تم تأكيد عنوان البريد الإلكتروني بنجاح."
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:22
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:30
 msgid "Error when confirming e-mail. Invalid confirmation code."
-msgstr "خطأ عند تأكيد البريد الإلكتروني. صالح رمز التأكيد."
+msgstr "تعذر تأكيد عنوان البريد الإلكتروني. رمز التأكيد غير صالح."
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:14
 msgid "There were several failed attempts: confirm that you are not a robot."
-msgstr ""
+msgstr "بعد عدة محاولات فاشلة، يرجى اجتياز التحقق للمتابعة."
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:28
 msgid "Continue"
-msgstr "متابعه"
+msgstr "متابعة"
 
 #: modules/johncms/auth/templates/public/login-confirmation-required.twig:16
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
-msgstr "الآن تحتاج فقط إلى تأكيد عنوان البريد الإلكتروني الخاص بك. يرجى التحقق من البريد الإلكتروني الخاص بك واتبع التعليمات في ذلك."
+msgstr "لم يؤكد عنوان البريد الإلكتروني بعد. يرجى مراجعة البريد واتباع التعليمات الواردة فيه."
 
 #: modules/johncms/auth/templates/public/login-confirmation-required.twig:22
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
-msgstr "عذراً، لكن طلبك للتسجيل لم ينظر فيه بعد. يرجى التحلي بالصبر."
+msgstr "طلب التسجيل قيد المراجعة. يرجى الانتظار."
 
 #: modules/johncms/auth/templates/public/login.twig:13
 msgid "Sign in to take part in the discussions and manage your profile."
-msgstr ""
+msgstr "يمكن تسجيل الدخول للمشاركة في النقاشات وإدارة الملف الشخصي."
 
 #: modules/johncms/auth/templates/public/login.twig:24
 #: modules/johncms/auth/templates/public/login.twig:35
@@ -222,7 +222,7 @@ msgstr "اسم المستخدم"
 #: modules/johncms/auth/templates/public/login.twig:41
 #: modules/johncms/auth/templates/public/login.twig:48
 msgid "Password"
-msgstr "كلمة المرور:"
+msgstr "كلمة المرور"
 
 #: modules/johncms/auth/templates/public/login.twig:42
 msgid "Forgot password?"
@@ -230,15 +230,15 @@ msgstr "نسيت كلمة المرور؟"
 
 #: modules/johncms/auth/templates/public/login.twig:66
 msgid "No account yet?"
-msgstr ""
+msgstr "لا يوجد حساب بعد؟"
 
 #: modules/johncms/auth/templates/public/login.twig:67
 msgid "Sign up"
-msgstr ""
+msgstr "التسجيل"
 
 #: modules/johncms/auth/templates/public/logout.twig:18
 msgid "Cancel"
-msgstr "إلغاء الأمر"
+msgstr "إلغاء"
 
 #: modules/johncms/auth/templates/public/registration-closed.twig:11
 msgid "Registration is temporarily closed"
@@ -250,19 +250,19 @@ msgstr "المستخدم غير موجود"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:18
 msgid "Congratulations! You have successfully registered on the site."
-msgstr "تهانينا! لقد أتقنت الرخ بنجاح."
+msgstr "تهانينا! تم التسجيل في الموقع بنجاح."
 
 #: modules/johncms/auth/templates/public/registration-result.twig:20
 msgid "Your ID"
-msgstr "المعرف"
+msgstr "معرف الحساب"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:22
 msgid "Your Username"
-msgstr "اسم العضوية"
+msgstr "اسم المستخدم"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:24
 msgid "Your Password"
-msgstr "كلمة المرور الخاصه بك"
+msgstr "كلمة المرور"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:30
 msgid "Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it."
@@ -270,31 +270,31 @@ msgstr "الآن تحتاج فقط إلى تأكيد عنوان البريد ا�
 
 #: modules/johncms/auth/templates/public/registration-result.twig:35
 msgid "Please, wait until a moderator approves your registration"
-msgstr "من فضلگ انتظر حتى يقوم المشرف بتفعيل عضويتگ"
+msgstr "يرجى انتظار موافقة أحد المشرفين على طلب التسجيل"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:38
 msgid "Enter"
-msgstr "ادخل"
+msgstr "دخول"
 
 #: modules/johncms/auth/templates/public/registration.twig:17
 msgid "A new profile on the site: it is free and takes a minute."
-msgstr ""
+msgstr "إنشاء ملف شخصي جديد في الموقع مجاني ويستغرق دقيقة واحدة."
 
 #: modules/johncms/auth/templates/public/registration.twig:25
 msgid "You can get authorized on the site after confirmation of your registration."
-msgstr "ويمكن الحصول على إذن على الموقع بعد تأكيد التسجيل الخاص بك."
+msgstr "يمكن تسجيل الدخول إلى الموقع بعد تأكيد التسجيل."
 
 #: modules/johncms/auth/templates/public/registration.twig:30
 msgid "Please, do not register names like 111, shhhh, uuuu, etc. They will be deleted. <br /> Also all the profiles registered via proxy servers will be deleted"
-msgstr "من فضلك، لم تقم بتسجيل أسماء مثل 111، shhhh، أووو، إلخ. أنها ستحذف. < br/> ستحذف أيضا كافة التشكيلات الجانبية المسجلة عبر ملقمات الوكيل"
+msgstr "يرجى تجنب التسجيل بأسماء مثل 111 وshhhh وuuuu، إذ ستحذف هذه الحسابات. <br /> كما ستحذف جميع الملفات الشخصية المسجلة عبر خوادم وسيطة."
 
 #: modules/johncms/auth/templates/public/registration.twig:37
 msgid "Choose Nickname"
-msgstr "اختر اسمگ المستعار"
+msgstr "اختيار الكنية"
 
 #: modules/johncms/auth/templates/public/registration.twig:54
 msgid "Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)"
-msgstr "دقيقة. 2, Max. 20 حرفا.<br />Allowed الحروف الروسية واللاتينية الحروف الهجائية والأرقام والرموز - = @ ! ? ~ _ ( ) [ ] . * (ما عدا الصفر)"
+msgstr "الحد الأدنى حرفان والحد الأقصى 20 حرفا.<br />يسمح بالحروف الروسية واللاتينية والأرقام (باستثناء الصفر) والرموز - = @ ! ? ~ _ ( ) [ ] . *"
 
 #: modules/johncms/auth/templates/public/registration.twig:59
 #: modules/johncms/auth/templates/public/registration.twig:64
@@ -307,15 +307,15 @@ msgstr "البريد الإلكتروني"
 
 #: modules/johncms/auth/templates/public/registration.twig:87
 msgid "To restore access to the account. Other members do not see it."
-msgstr ""
+msgstr "يستخدم لاستعادة الوصول إلى الحساب ولا يظهر للأعضاء الآخرين."
 
 #: modules/johncms/auth/templates/public/registration.twig:93
 msgid "About you"
-msgstr ""
+msgstr "نبذة عنك"
 
 #: modules/johncms/auth/templates/public/registration.twig:94
 msgid "optional"
-msgstr ""
+msgstr "اختياري"
 
 #: modules/johncms/auth/templates/public/registration.twig:98
 msgid "Select Gender"
@@ -336,23 +336,23 @@ msgstr "أخبرنا قليلاً عن نفسك"
 
 #: modules/johncms/auth/templates/public/registration.twig:148
 msgid "Create an account"
-msgstr ""
+msgstr "إنشاء حساب"
 
 #: modules/johncms/auth/templates/public/registration.twig:153
 msgid "Already have an account?"
-msgstr ""
+msgstr "هل لديك حساب بالفعل؟"
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:15
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
-msgstr ""
+msgstr "ستولد كلمة مرور جديدة وترسل إلى عنوان البريد الإلكتروني المحدد في ملفك الشخصي."
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:16
 msgid "Get a new password"
-msgstr ""
+msgstr "الحصول على كلمة مرور جديدة"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:11
 msgid "Enter your nickname and the e-mail address of your profile: we will send you a link to set a new password."
-msgstr ""
+msgstr "يرجى إدخال الكنية وعنوان البريد الإلكتروني المسجل في الملف الشخصي لإرسال رابط لتعيين كلمة مرور جديدة."
 
 #: modules/johncms/auth/templates/public/restore-password.twig:33
 msgid "Your E-mail"
@@ -360,13 +360,13 @@ msgstr "البريد الإلكتروني الخاص بك"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:50
 msgid "If no e-mail address is specified in your profile, the password cannot be restored this way."
-msgstr ""
+msgstr "إذا لم يحدد عنوان بريد إلكتروني في الملف الشخصي، فلن يمكن استعادة كلمة المرور بهذه الطريقة."
 
 #: modules/johncms/auth/templates/public/restore-password.twig:53
 msgid "Send the link"
-msgstr ""
+msgstr "إرسال الرابط"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:58
 msgid "Remembered the password?"
-msgstr ""
+msgstr "هل تذكرت كلمة المرور؟"
 
