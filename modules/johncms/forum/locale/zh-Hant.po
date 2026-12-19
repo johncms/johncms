@@ -511,7 +511,7 @@ msgstr "您沒有選擇任何作者"
 
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:47
 msgid "Vote accepted"
-msgstr "投票已接受"
+msgstr "投票已記錄"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
@@ -1170,7 +1170,7 @@ msgstr "它們將連同文章和檔案一併永久刪除。此操作無法復原
 
 #: modules/johncms/forum/templates/admin/section-form.twig:49
 msgid "The section is not saved: check the fields marked below."
-msgstr "版區未儲存：請檢查下方標記的欄位。"
+msgstr "版區未儲存：請檢查下方標示的欄位。"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:60
 #: modules/johncms/forum/templates/public/new-topic.twig:49

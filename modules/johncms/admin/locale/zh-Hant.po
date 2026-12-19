@@ -2035,7 +2035,7 @@ msgstr "紀錄中沒有內容"
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:5
 #: modules/johncms/admin/templates/users/results.twig:18
 msgid "Change the search or reset the filters."
-msgstr "變更搜尋條件或重設篩選。"
+msgstr "請變更搜尋條件或重設篩選條件。"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
 #: modules/johncms/admin/templates/settings.twig:160
@@ -2876,7 +2876,7 @@ msgstr "沒有可用的任務"
 #: modules/johncms/admin/templates/maintenance.twig:35
 #: modules/johncms/admin/templates/maintenance.twig:77
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
-msgstr "背景任務會在一分鐘內由排程器啟動（需要為 \"schedule:run\" 設定 cron）。請重新整理頁面以更新狀態。"
+msgstr "背景任務會在一分鐘內由排程器啟動（需要為「schedule:run」設定 cron）。請重新整理頁面以更新狀態。"
 
 #: modules/johncms/admin/templates/maintenance.twig:37
 msgid "Background"

@@ -1438,7 +1438,7 @@ msgstr "檔案大於此欄位的限制。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:8
 msgid "Loading files..."
-msgstr "正在載入檔案..."
+msgstr "正在載入檔案…"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:8
 msgid "No matching files were found. Change your search or upload a new file."
@@ -2058,15 +2058,15 @@ msgstr "清除選取"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:11
 msgid "«%1$s» is the default value of the field «%2$s»."
-msgstr "«%1$s» 是欄位 «%2$s» 的預設值。"
+msgstr "「%1$s」 是欄位 「%2$s」 的預設值。"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:12
 msgid "«%1$s» is linked from «%2$s» through the field «%3$s»."
-msgstr "«%1$s» 透過欄位 «%3$s» 連結自 «%2$s»。"
+msgstr "「%1$s」 透過欄位 「%3$s」 連結自 「%2$s」。"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:15
 msgid "The field «%1$s» of the collection «%2$s» links to this collection."
-msgstr "合集 «%2$s» 的欄位 «%1$s» 連結到此合集。"
+msgstr "合集 「%2$s」 的欄位 「%1$s」 連結到此合集。"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:24
 msgid "And %d more."
