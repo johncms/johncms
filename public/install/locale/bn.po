@@ -16,87 +16,87 @@ msgstr ""
 #: public/install/index.php:95
 #: public/install/steps/step_1.php:21
 msgid "Preparing for installation"
-msgstr ""
+msgstr "ইনস্টলেশনের প্রস্তুতি"
 
 #: public/install/index.php:100
 #: public/install/steps/step_2.php:21
 msgid "Checking parameters"
-msgstr ""
+msgstr "সার্ভারের পরিবেশ যাচাই"
 
 #: public/install/index.php:105
 #: public/install/steps/step_3.php:24
 msgid "Database"
-msgstr ""
+msgstr "ডেটাবেস"
 
 #: public/install/index.php:110
 #: public/install/steps/step_4.php:40
 msgid "Setting"
-msgstr ""
+msgstr "সেটিংস"
 
 #: public/install/index.php:115
 msgid "Completion"
-msgstr ""
+msgstr "সমাপ্তি"
 
 #: public/install/steps/step_1.php:21
 msgid "Welcome to JohnCMS installation wizard"
-msgstr ""
+msgstr "JohnCMS ইনস্টলেশন সহায়কে আপনাকে স্বাগতম"
 
 #: public/install/steps/step_3.php:129
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
-msgstr ""
+msgstr "আপনার MySQL সার্ভারের সংস্করণে JohnCMS ঠিকমতো কাজ করবে কি না, তা নিশ্চিত নয়।<br>আপনি নিজের ঝুঁকিতে এই সতর্কতা উপেক্ষা করতে পারেন।"
 
 #: public/install/steps/step_3.php:131
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
-msgstr ""
+msgstr "সার্ভারের নাম: <b>%s</b>। <br>আপনার MySQL সার্ভারের সংস্করণ <b>%s</b>, তবে প্রয়োজন <b>%s</b>।"
 
 #: public/install/steps/step_3.php:142
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
-msgstr ""
+msgstr "সিস্টেমটি চালাতে <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a> সঠিকভাবে কনফিগার করতে হবে।"
 
 #: public/install/steps/step_3.php:143
 msgid "Please contact your hosting provider's technical support to resolve this issue."
-msgstr ""
+msgstr "এই সমস্যা সমাধানের জন্য আপনার হোস্টিং প্রদানকারীর কারিগরি সহায়তা দলের সঙ্গে যোগাযোগ করুন।"
 
 #: public/install/steps/step_3.php:147
 msgid "ERROR: Can't write database.local.php"
-msgstr ""
+msgstr "ত্রুটি: database.local.php ফাইলে লেখা যাচ্ছে না"
 
 #: public/install/steps/step_3.php:153
 msgid "Invalid database host name"
-msgstr ""
+msgstr "ডেটাবেস হোস্টের নাম সঠিক নয়"
 
 #: public/install/steps/step_3.php:155
 msgid "Invalid database user or password"
-msgstr ""
+msgstr "ডেটাবেসের ব্যবহারকারীর নাম অথবা পাসওয়ার্ড সঠিক নয়"
 
 #: public/install/steps/step_3.php:157
 msgid "Database does not exist"
-msgstr ""
+msgstr "ডেটাবেসটি নেই"
 
 #: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "ব্যবহারকারীর নামে অন্তত একটি বর্ণ বা অঙ্ক থাকতে হবে"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
-msgstr ""
+msgstr "ত্রুটি: system.local.php ফাইলে লেখা যাচ্ছে না"
 
 #: public/install/steps/step_5.php:14
 msgid "Complete the installation"
-msgstr ""
+msgstr "ইনস্টলেশন সম্পন্ন করুন"
 
 #: public/install/templates/step-1.twig:11
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
-msgstr ""
+msgstr "ইনস্টলেশনের সময় আপনার হোস্টিং CMS-এর মৌলিক প্রয়োজনীয়তা পূরণ করে কি না, তা যাচাই করা হবে।"
 
 #: public/install/templates/step-1.twig:12
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
-msgstr ""
+msgstr "ইনস্টলেশনের সময় কোনো ত্রুটি দেখা দিলে এবং কীভাবে সমাধান করবেন তা বুঝতে না পারলে, সাহায্য চাইতে পারেন <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">আমাদের ফোরামে।</a>"
 
 #: public/install/templates/step-1.twig:16
 msgid "Choose language"
-msgstr ""
+msgstr "ভাষা বেছে নিন"
 
 #: public/install/templates/step-1.twig:29
 #: public/install/templates/step-2.twig:46
@@ -104,105 +104,105 @@ msgstr ""
 #: public/install/templates/step-3.twig:59
 #: public/install/templates/step-4.twig:60
 msgid "Continue"
-msgstr ""
+msgstr "পরের ধাপে যান"
 
 #: public/install/templates/step-2.twig:10
 msgid "Checking extensions"
-msgstr ""
+msgstr "এক্সটেনশন যাচাই"
 
 #: public/install/templates/step-2.twig:29
 msgid "Permissions check (chmod)"
-msgstr ""
+msgstr "অনুমতি যাচাই (chmod)"
 
 #: public/install/templates/step-2.twig:31
 msgid "Everything is good"
-msgstr ""
+msgstr "সব অনুমতি ঠিক আছে"
 
 #: public/install/templates/step-2.twig:34
 msgid "For the specified directories, you must set the permissions to allow writing (777)."
-msgstr ""
+msgstr "নিচের ফোল্ডারগুলোতে লেখার অনুমতি (777) দিতে হবে।"
 
 #: public/install/templates/step-3.twig:9
 msgid "Database connection settings"
-msgstr ""
+msgstr "ডেটাবেস সংযোগের সেটিংস"
 
 #: public/install/templates/step-3.twig:24
 msgid "DB Host"
-msgstr ""
+msgstr "ডেটাবেস হোস্ট"
 
 #: public/install/templates/step-3.twig:30
 msgid "Port"
-msgstr ""
+msgstr "পোর্ট"
 
 #: public/install/templates/step-3.twig:38
 msgid "DB Name"
-msgstr ""
+msgstr "ডেটাবেসের নাম"
 
 #: public/install/templates/step-3.twig:44
 msgid "DB User"
-msgstr ""
+msgstr "ডেটাবেসের ব্যবহারকারীর নাম"
 
 #: public/install/templates/step-3.twig:50
 msgid "DB Password"
-msgstr ""
+msgstr "ডেটাবেসের পাসওয়ার্ড"
 
 #: public/install/templates/step-3.twig:59
 msgid "Continue anyway"
-msgstr ""
+msgstr "তবু পরের ধাপে যান"
 
 #: public/install/templates/step-4.twig:16
 msgid "Website settings"
-msgstr ""
+msgstr "ওয়েবসাইটের সেটিংস"
 
 #: public/install/templates/step-4.twig:19
 msgid "Site address"
-msgstr ""
+msgstr "সাইটের ঠিকানা"
 
 #: public/install/templates/step-4.twig:25
 msgid "E-mail"
-msgstr ""
+msgstr "ইমেইল"
 
 #: public/install/templates/step-4.twig:33
 msgid "Administrator data"
-msgstr ""
+msgstr "অ্যাডমিন অ্যাকাউন্টের তথ্য"
 
 #: public/install/templates/step-4.twig:36
 msgid "Admin login"
-msgstr ""
+msgstr "অ্যাডমিনের ব্যবহারকারীর নাম"
 
 #: public/install/templates/step-4.twig:42
 msgid "Admin password"
-msgstr ""
+msgstr "অ্যাডমিনের পাসওয়ার্ড"
 
 #: public/install/templates/step-4.twig:51
 msgid "Additionally"
-msgstr ""
+msgstr "অতিরিক্ত সেটিংস"
 
 #: public/install/templates/step-4.twig:54
 msgid "Install demo data"
-msgstr ""
+msgstr "নমুনা ডেটা যোগ করুন"
 
 #: public/install/templates/step-5.twig:13
 msgid "Congratulations!"
-msgstr ""
+msgstr "অভিনন্দন!"
 
 #: public/install/templates/step-5.twig:14
 msgid "JohnCMS %s installation completed successfully."
-msgstr ""
+msgstr "JohnCMS %s সফলভাবে ইনস্টল হয়েছে।"
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "ইনস্টলারটির আর প্রয়োজন নেই। <b>public/install/</b> ফোল্ডারটি মুছে ফেলার পরামর্শ দিচ্ছি। ফোল্ডারটি যতক্ষণ থাকবে, অ্যাডমিন প্যানেলে এই স্মরণবার্তা দেখাবে।"
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
-msgstr ""
+msgstr "সাহায্যের প্রয়োজন হলে <a href=\"https://johncms.com/forum/\" class=\"text-underline\">আমাদের ফোরামে</a> যেতে পারেন।"
 
 #: public/install/templates/step-5.twig:23
 msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
-msgstr ""
+msgstr "প্রয়োজনে %sব্যবহার নির্দেশিকাও%s পড়ে দেখতে পারেন।"
 
 #: public/install/templates/step-5.twig:26
 msgid "Go to website"
-msgstr ""
+msgstr "ওয়েবসাইটে যান"
 

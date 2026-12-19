@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:51
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:61
 msgid "News is unavailable until system:update completes."
-msgstr ""
+msgstr "system:update শেষ না হওয়া পর্যন্ত সংবাদ বিভাগ দেখা যাবে না।"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
@@ -35,318 +35,318 @@ msgstr ""
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/article.twig:92
 msgid "News"
-msgstr ""
+msgstr "সংবাদ"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:35
 msgid "Page title"
-msgstr ""
+msgstr "পৃষ্ঠার শিরোনাম"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:39
 msgid "Left empty, the title is made of the template in the settings of the news."
-msgstr ""
+msgstr "খালি রাখলে সংবাদ বিভাগের সেটিংসে থাকা টেমপ্লেট থেকে শিরোনাম তৈরি হবে।"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:43
 msgid "Meta description"
-msgstr ""
+msgstr "মেটা বিবরণ"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:47
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:55
 msgid "Left empty, they are made of the template in the settings of the news."
-msgstr ""
+msgstr "খালি রাখলে সংবাদ বিভাগের সেটিংসে থাকা টেমপ্লেট থেকে মান তৈরি হবে।"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:51
 msgid "Meta keywords"
-msgstr ""
+msgstr "মেটা কীওয়ার্ড"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:59
 msgid "Tags"
-msgstr ""
+msgstr "ট্যাগ"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:73
 msgid "News item"
-msgstr ""
+msgstr "সংবাদ প্রকাশনা"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:75
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:76
 msgid "Add news"
-msgstr ""
+msgstr "সংবাদ যোগ করুন"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:77
 msgid "Edit news"
-msgstr ""
+msgstr "সংবাদ সম্পাদনা করুন"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:78
 msgid "Delete news"
-msgstr ""
+msgstr "সংবাদ মুছুন"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:82
 msgid "Content"
-msgstr ""
+msgstr "বিষয়বস্তু"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:83
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:84
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:85
 msgid "SEO"
-msgstr ""
+msgstr "SEO"
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:34
 msgid "Choose an upvote or a downvote."
-msgstr ""
+msgstr "পক্ষে বা বিপক্ষে ভোট দিন।"
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:50
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:325
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
 msgid "The requested article or section is not available."
-msgstr ""
+msgstr "নিবন্ধ বা বিভাগটি পাওয়া যাচ্ছে না।"
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:244
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:32
 msgid "The news collection is missing. Run system:update."
-msgstr ""
+msgstr "সংবাদ সংগ্রহটি পাওয়া যায়নি। system:update চালান।"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:63
 msgid "ERROR: Can not write file `news.local.php`"
-msgstr ""
+msgstr "ত্রুটি: `news.local.php` ফাইলে লেখা যায়নি"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:66
 msgid "Settings saved!"
-msgstr ""
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে!"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:75
 msgid "Settings"
-msgstr ""
+msgstr "সেটিংস"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:83
 msgid "News settings"
-msgstr ""
+msgstr "সংবাদ বিভাগের সেটিংস"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 msgid "Search by tags"
-msgstr ""
+msgstr "ট্যাগ দিয়ে অনুসন্ধান"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/news/templates/public/components/search-form.twig:4
 msgid "Search"
-msgstr ""
+msgstr "অনুসন্ধান"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Enter a tag"
-msgstr ""
+msgstr "একটি ট্যাগ লিখুন"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Search query"
-msgstr ""
+msgstr "যা খুঁজতে চান তা লিখুন"
 
 #: modules/johncms/news/src/Application/Controllers/VoteController.php:26
 msgid "Your vote is accepted"
-msgstr ""
+msgstr "আপনার ভোট গ্রহণ করা হয়েছে"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:24
 msgid "News archive"
-msgstr ""
+msgstr "সংবাদ আর্কাইভ"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:39
 msgid "Write the news"
-msgstr ""
+msgstr "সংবাদ লিখুন"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:37
 msgid "Delete the comments of other people"
-msgstr ""
+msgstr "অন্যদের মন্তব্য মুছে ফেলা"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:44
 msgid "Comment on the news"
-msgstr ""
+msgstr "সংবাদে মন্তব্য করা"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:48
 msgid "Vote on the news"
-msgstr ""
+msgstr "সংবাদে ভোট দেওয়া"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:54
 msgid "Manage the news"
-msgstr ""
+msgstr "সংবাদ পরিচালনা করা"
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:44
 msgid "You are not allowed to comment on the news."
-msgstr ""
+msgstr "সংবাদে মন্তব্য করার অনুমতি আপনার নেই।"
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:54
 msgid "You are not allowed to vote on the news."
-msgstr ""
+msgstr "সংবাদে ভোট দেওয়ার অনুমতি আপনার নেই।"
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:64
 msgid "You are not allowed to delete this comment."
-msgstr ""
+msgstr "এই মন্তব্যটি মুছে ফেলার অনুমতি আপনার নেই।"
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Site news"
-msgstr ""
+msgstr "সাইটের সংবাদ"
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Announcements"
-msgstr ""
+msgstr "ঘোষণা"
 
 #: modules/johncms/news/src/Install/Installer.php:59
 msgid "Welcome to the site!"
-msgstr ""
+msgstr "সাইটে স্বাগতম!"
 
 #: modules/johncms/news/src/Install/Installer.php:60
 msgid "<p>We are glad to welcome you to our site.</p>"
-msgstr ""
+msgstr "<p>আমাদের সাইটে আপনাকে স্বাগত জানাতে পেরে আমরা আনন্দিত।</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:61
 msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
-msgstr ""
+msgstr "<p>আমাদের সাইটে আপনাকে স্বাগত জানাতে পেরে আমরা আনন্দিত। এখানে পাবেন সর্বশেষ সংবাদ, দরকারি তথ্যসামগ্রী ও প্রাণবন্ত আলোচনা।</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:66
 msgid "The site is launched"
-msgstr ""
+msgstr "সাইট চালু হয়েছে"
 
 #: modules/johncms/news/src/Install/Installer.php:67
 msgid "<p>Our site is officially open to visitors.</p>"
-msgstr ""
+msgstr "<p>আমাদের সাইট আনুষ্ঠানিকভাবে দর্শনার্থীদের জন্য খুলে দেওয়া হয়েছে।</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:68
 msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
-msgstr ""
+msgstr "<p>আমাদের সাইট আনুষ্ঠানিকভাবে দর্শনার্থীদের জন্য খুলে দেওয়া হয়েছে। নতুন খবরের জন্য চোখ রাখুন—সামনে অনেক আকর্ষণীয় কিছু আসছে!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:73
 msgid "Site rules"
-msgstr ""
+msgstr "সাইটের নিয়মাবলি"
 
 #: modules/johncms/news/src/Install/Installer.php:74
 msgid "<p>We ask all members to read the rules.</p>"
-msgstr ""
+msgstr "<p>সব সদস্যকে নিয়মাবলি পড়ার অনুরোধ করছি।</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:75
 msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
-msgstr ""
+msgstr "<p>সব সদস্যকে সাইটের নিয়মাবলি পড়ার অনুরোধ করছি। একে অপরকে সম্মান করুন, অসৌজন্যমূলক আচরণ ও স্প্যাম এড়িয়ে চলুন। নিয়ম লঙ্ঘন করে এমন বিষয়বস্তু সরিয়ে দেওয়ার অধিকার সাইট কর্তৃপক্ষের রয়েছে।</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:80
 msgid "Maintenance"
-msgstr ""
+msgstr "রক্ষণাবেক্ষণ"
 
 #: modules/johncms/news/src/Install/Installer.php:81
 msgid "<p>The scheduled maintenance is complete.</p>"
-msgstr ""
+msgstr "<p>নির্ধারিত রক্ষণাবেক্ষণ শেষ হয়েছে।</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:82
 msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
-msgstr ""
+msgstr "<p>নির্ধারিত রক্ষণাবেক্ষণ সফলভাবে শেষ হয়েছে। সাইটের সব সুবিধা স্বাভাবিকভাবে কাজ করছে। ধৈর্য ধরার জন্য ধন্যবাদ!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:103
 msgid "<p>Great news! Glad to see the site up and running.</p>"
-msgstr ""
+msgstr "<p>দারুণ খবর! সাইটটি চালু হয়েছে দেখে ভালো লাগছে।</p>"
 
 #: modules/johncms/news/templates/admin/settings.twig:41
 msgid "The settings are not saved: check the fields marked below."
-msgstr ""
+msgstr "সেটিংস সংরক্ষণ করা যায়নি। নিচে চিহ্নিত ক্ষেত্রগুলো পরীক্ষা করুন।"
 
 #: modules/johncms/news/templates/admin/settings.twig:50
 msgid "Home page settings"
-msgstr ""
+msgstr "হোমপেজের সেটিংস"
 
 #: modules/johncms/news/templates/admin/settings.twig:57
 msgid "Show on home page"
-msgstr ""
+msgstr "হোমপেজে দেখান"
 
 #: modules/johncms/news/templates/admin/settings.twig:58
 msgid "The latest articles in a block of the home page."
-msgstr ""
+msgstr "হোমপেজের একটি অংশে সর্বশেষ নিবন্ধগুলো দেখানো হবে।"
 
 #: modules/johncms/news/templates/admin/settings.twig:63
 msgid "Quantity of news"
-msgstr ""
+msgstr "সংবাদের সংখ্যা"
 
 #: modules/johncms/news/templates/admin/settings.twig:66
 msgid "articles"
-msgstr ""
+msgstr "নিবন্ধ"
 
 #: modules/johncms/news/templates/admin/settings.twig:69
 msgid "From %d to %d"
-msgstr ""
+msgstr "%d থেকে %d"
 
 #: modules/johncms/news/templates/admin/settings.twig:72
 msgid "How many days to show?"
-msgstr ""
+msgstr "কত দিন দেখানো হবে?"
 
 #: modules/johncms/news/templates/admin/settings.twig:75
 msgid "days"
-msgstr ""
+msgstr "দিন"
 
 #: modules/johncms/news/templates/admin/settings.twig:78
 msgid "An article older than this leaves the block. 0 - always display."
-msgstr ""
+msgstr "এর চেয়ে পুরোনো নিবন্ধ আর এই অংশে দেখানো হবে না। সব সময় দেখাতে 0 লিখুন।"
 
 #: modules/johncms/news/templates/admin/settings.twig:86
 msgid "The main page of the news"
-msgstr ""
+msgstr "সংবাদ বিভাগের মূল পৃষ্ঠা"
 
 #: modules/johncms/news/templates/admin/settings.twig:89
 msgid "Module name"
-msgstr ""
+msgstr "মডিউলের নাম"
 
 #: modules/johncms/news/templates/admin/settings.twig:91
 msgid "Short description"
-msgstr ""
+msgstr "সংক্ষিপ্ত বিবরণ"
 
 #: modules/johncms/news/templates/admin/settings.twig:94
 msgid "Plain text of a sentence or two under the heading of the news on their main page."
-msgstr ""
+msgstr "সংবাদের মূল পৃষ্ঠায় শিরোনামের নিচে দেখানোর জন্য বিন্যাসহীন এক বা দুই বাক্যের লেখা।"
 
 #: modules/johncms/news/templates/admin/settings.twig:96
 #: modules/johncms/news/templates/admin/settings.twig:110
 #: modules/johncms/news/templates/admin/settings.twig:124
 msgid "Keywords"
-msgstr ""
+msgstr "কীওয়ার্ড"
 
 #: modules/johncms/news/templates/admin/settings.twig:97
 #: modules/johncms/news/templates/admin/settings.twig:111
 #: modules/johncms/news/templates/admin/settings.twig:125
 msgid "Description"
-msgstr ""
+msgstr "বিবরণ"
 
 #: modules/johncms/news/templates/admin/settings.twig:104
 msgid "Meta tag templates for sections"
-msgstr ""
+msgstr "বিভাগের মেটা ট্যাগের টেমপ্লেট"
 
 #: modules/johncms/news/templates/admin/settings.twig:105
 msgid "%s is replaced with the name of the section"
-msgstr ""
+msgstr "টেমপ্লেটে %s থাকলে সেখানে বিভাগের নাম বসবে"
 
 #: modules/johncms/news/templates/admin/settings.twig:108
 msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
-msgstr ""
+msgstr "শিরোনাম সব সময় টেমপ্লেট থেকে তৈরি হয়। বিভাগের নিজস্ব কীওয়ার্ড বা বিবরণ না থাকলে সেগুলোও টেমপ্লেট থেকে তৈরি হয়।"
 
 #: modules/johncms/news/templates/admin/settings.twig:109
 #: modules/johncms/news/templates/admin/settings.twig:123
 msgid "Title"
-msgstr ""
+msgstr "শিরোনাম"
 
 #: modules/johncms/news/templates/admin/settings.twig:118
 msgid "Meta tag templates for articles"
-msgstr ""
+msgstr "নিবন্ধের মেটা ট্যাগের টেমপ্লেট"
 
 #: modules/johncms/news/templates/admin/settings.twig:119
 msgid "%s is replaced with the name of the article"
-msgstr ""
+msgstr "টেমপ্লেটে %s থাকলে সেখানে নিবন্ধের নাম বসবে"
 
 #: modules/johncms/news/templates/admin/settings.twig:122
 msgid "Used where the article has no title, keywords or description of its own."
-msgstr ""
+msgstr "নিবন্ধের নিজস্ব শিরোনাম, কীওয়ার্ড বা বিবরণ না থাকলে টেমপ্লেট ব্যবহার করা হয়।"
 
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/index.twig:61
 #: modules/johncms/news/templates/public/search.twig:32
 msgid "All news"
-msgstr ""
+msgstr "সব সংবাদ"
 
 #: modules/johncms/news/templates/homepage/latest.twig:13
 #: modules/johncms/news/templates/public/components/article-row.twig:24
 #: modules/johncms/news/templates/public/components/comments-stat.twig:7
 msgid "Comments"
-msgstr ""
+msgstr "মন্তব্য"
 
 #: modules/johncms/news/templates/homepage/latest.twig:17
 #: modules/johncms/news/templates/homepage/latest.twig:20
@@ -357,7 +357,7 @@ msgstr ""
 #: modules/johncms/news/templates/public/components/side-list.twig:16
 #: modules/johncms/news/templates/public/components/side-list.twig:18
 msgid "Views"
-msgstr ""
+msgstr "দেখা হয়েছে"
 
 #: modules/johncms/news/templates/homepage/latest.twig:22
 #: modules/johncms/news/templates/homepage/latest.twig:25
@@ -365,106 +365,106 @@ msgstr ""
 #: modules/johncms/news/templates/public/components/article-row.twig:16
 #: modules/johncms/news/templates/public/components/article-row.twig:18
 msgid "Rating"
-msgstr ""
+msgstr "রেটিং"
 
 #: modules/johncms/news/templates/homepage/latest.twig:32
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "No news yet"
-msgstr ""
+msgstr "এখনো কোনো সংবাদ নেই"
 
 #: modules/johncms/news/templates/homepage/latest.twig:33
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "Published news will appear here."
-msgstr ""
+msgstr "প্রকাশিত সংবাদ এখানে দেখা যাবে।"
 
 #: modules/johncms/news/templates/public/article.twig:18
 msgid "published %s"
-msgstr ""
+msgstr "প্রকাশের তারিখ: %s"
 
 #: modules/johncms/news/templates/public/article.twig:19
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s বার দেখা হয়েছে"
+msgstr[1] "%s বার দেখা হয়েছে"
 
 #: modules/johncms/news/templates/public/article.twig:36
 msgid "Tags:"
-msgstr ""
+msgstr "ট্যাগ:"
 
 #: modules/johncms/news/templates/public/article.twig:41
 msgid "Edit"
-msgstr ""
+msgstr "সম্পাদনা করুন"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Like"
-msgstr ""
+msgstr "পছন্দ"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Dislike"
-msgstr ""
+msgstr "অপছন্দ"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Loading..."
-msgstr ""
+msgstr "লোড হচ্ছে..."
 
 #: modules/johncms/news/templates/public/article.twig:78
 msgid "Author"
-msgstr ""
+msgstr "লেখক"
 
 #: modules/johncms/news/templates/public/article.twig:97
 msgid "On the site since"
-msgstr ""
+msgstr "সদস্য হওয়ার বছর"
 
 #: modules/johncms/news/templates/public/article.twig:109
 msgid "Read also"
-msgstr ""
+msgstr "আরও পড়ুন"
 
 #: modules/johncms/news/templates/public/article.twig:115
 msgid "Popular"
-msgstr ""
+msgstr "জনপ্রিয়"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:8
 msgid "Publications"
-msgstr ""
+msgstr "প্রকাশনা"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:13
 msgid "updated %s"
-msgstr ""
+msgstr "সর্বশেষ আপডেট: %s"
 
 #: modules/johncms/news/templates/public/index.twig:20
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d টি বিভাগ"
+msgstr[1] "%d টি বিভাগ"
 
 #: modules/johncms/news/templates/public/index.twig:22
 #: modules/johncms/news/templates/public/search.twig:22
 msgid "%d publication"
 msgid_plural "%d publications"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d টি প্রকাশনা"
+msgstr[1] "%d টি প্রকাশনা"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Subsections"
-msgstr ""
+msgstr "উপবিভাগ"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Sections"
-msgstr ""
+msgstr "বিভাগ"
 
 #: modules/johncms/news/templates/public/index.twig:47
 msgid "Search news…"
-msgstr ""
+msgstr "সংবাদ খুঁজুন…"
 
 #: modules/johncms/news/templates/public/index.twig:52
 msgid "Admin panel"
-msgstr ""
+msgstr "অ্যাডমিন প্যানেল"
 
 #: modules/johncms/news/templates/public/index.twig:61
 msgid "Section news"
-msgstr ""
+msgstr "এই বিভাগের সংবাদ"
 
 #: modules/johncms/news/templates/public/search.twig:48
 msgid "The search didn't yield any results."
-msgstr ""
+msgstr "অনুসন্ধানে কোনো ফলাফল পাওয়া যায়নি।"
 

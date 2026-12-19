@@ -6,7 +6,7 @@ A translation may depart from the tables when the context requires it.
 
 ## Proposed terms
 
-The locale has no translations yet. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
+These terms have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
@@ -15,10 +15,16 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | article | নিবন্ধ | the library; `নিবন্ধন` is a registration |
 | ban (noun) | নিষেধাজ্ঞা | the record, its reason or its term |
 | ban (verb) | নিষিদ্ধ করা | |
+| blacklist | ব্লক তালিকা | blocked people in private messages |
 | clear | খালি করা | empty a list, a cache or a form |
 | collection | সংগ্রহ | |
 | comment | মন্তব্য | |
+| community | কমিউনিটি | |
 | consent | সম্মতি | |
+| consent request | সম্মতির অনুরোধ | a configurable consent shown on a form |
+| conversation | কথোপকথন | private messages |
+| cookie banner | কুকি ব্যানার | |
+| database | ডেটাবেস | |
 | delete | মুছে ফেলা | for good |
 | remove | সরানো | take out of a list or off the site |
 | download (verb) | ডাউনলোড করা | |
@@ -33,8 +39,11 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | keywords | কীওয়ার্ড | |
 | library | লাইব্রেরি | |
 | message | বার্তা | private messages, the guestbook |
+| news | সংবাদ | the news module |
 | nickname | ডাকনাম | |
+| notification | নোটিফিকেশন | |
 | password | পাসওয়ার্ড | |
+| password recovery | পাসওয়ার্ড পুনরুদ্ধার | |
 | permission | অনুমতি | |
 | poll | পোল | the forum |
 | post (noun) | পোস্ট | the forum, where the source also says `message` |

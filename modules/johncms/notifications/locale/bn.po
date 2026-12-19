@@ -15,7 +15,7 @@ msgstr ""
 
 #: modules/johncms/notifications/src/Application/Controllers/ClearController.php:32
 msgid "Notifications are cleared!"
-msgstr ""
+msgstr "নোটিফিকেশনগুলো মুছে ফেলা হয়েছে!"
 
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:43
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:54
@@ -24,86 +24,86 @@ msgstr ""
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:12
 #: modules/johncms/notifications/templates/public/panel.twig:12
 msgid "Notifications"
-msgstr ""
+msgstr "নোটিফিকেশন"
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:29
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:53
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:14
 #: modules/johncms/notifications/templates/public/panel.twig:14
 msgid "Notification settings"
-msgstr ""
+msgstr "নোটিফিকেশন সেটিংস"
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:79
 msgid "Settings saved!"
-msgstr ""
+msgstr "সেটিংস সংরক্ষণ করা হয়েছে!"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:10
 #: modules/johncms/notifications/templates/public/actions.twig:12
 msgid "Clear notifications"
-msgstr ""
+msgstr "নোটিফিকেশন মুছুন"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:16
 #: modules/johncms/notifications/templates/public/actions.twig:7
 msgid "Clear all personal notifications? They cannot be restored."
-msgstr ""
+msgstr "সব ব্যক্তিগত নোটিফিকেশন মুছে ফেলবেন? মুছে ফেললে সেগুলো আর ফেরত আনা যাবে না।"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:18
 #: modules/johncms/notifications/templates/public/actions.twig:14
 msgid "Could not clear notifications. Please try again."
-msgstr ""
+msgstr "নোটিফিকেশনগুলো মোছা যায়নি। আবার চেষ্টা করুন।"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:24
 #: modules/johncms/notifications/templates/public/actions.twig:8
 msgid "Clear all"
-msgstr ""
+msgstr "সব মুছুন"
 
 #: modules/johncms/notifications/templates/admin/content.twig:17
 #: modules/johncms/notifications/templates/admin/content.twig:18
 #: modules/johncms/notifications/templates/public/content.twig:18
 msgid "Needs attention"
-msgstr ""
+msgstr "নজর দেওয়া দরকার"
 
 #: modules/johncms/notifications/templates/admin/content.twig:35
 #: modules/johncms/notifications/templates/admin/content.twig:37
 #: modules/johncms/notifications/templates/public/content.twig:37
 msgid "Personal notifications"
-msgstr ""
+msgstr "ব্যক্তিগত নোটিফিকেশন"
 
 #: modules/johncms/notifications/templates/admin/content.twig:43
 #: modules/johncms/notifications/templates/public/content.twig:43
 msgid "No personal notifications."
-msgstr ""
+msgstr "কোনো ব্যক্তিগত নোটিফিকেশন নেই।"
 
 #: modules/johncms/notifications/templates/admin/content.twig:44
 #: modules/johncms/notifications/templates/public/content.twig:44
 msgid "New events will appear here."
-msgstr ""
+msgstr "নতুন আপডেট এখানে দেখা যাবে।"
 
 #: modules/johncms/notifications/templates/admin/content.twig:56
 #: modules/johncms/notifications/templates/public/content.twig:57
 msgid "New"
-msgstr ""
+msgstr "নতুন"
 
 #: modules/johncms/notifications/templates/admin/index.twig:15
 #: modules/johncms/notifications/templates/public/index.twig:18
 msgid "Settings"
-msgstr ""
+msgstr "সেটিংস"
 
 #: modules/johncms/notifications/templates/admin/settings.twig:22
 #: modules/johncms/notifications/templates/public/settings.twig:24
 msgid "Display the number of unread messages in the forum"
-msgstr ""
+msgstr "ফোরামে না-পড়া পোস্টের সংখ্যা দেখান"
 
 #: modules/johncms/notifications/templates/admin/settings.twig:28
 #: modules/johncms/notifications/templates/public/settings.twig:30
 msgid "Tell me when members react to my posts"
-msgstr ""
+msgstr "কোনো সদস্য আমার পোস্টে প্রতিক্রিয়া জানালে আমাকে জানান"
 
 #: modules/johncms/notifications/templates/public/settings.twig:34
 msgid "Save"
-msgstr ""
+msgstr "সংরক্ষণ করুন"
 
 #: modules/johncms/notifications/templates/public/settings.twig:35
 msgid "Cancel"
-msgstr ""
+msgstr "বাতিল করুন"
 

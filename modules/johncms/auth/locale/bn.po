@@ -16,18 +16,18 @@ msgstr ""
 #: modules/johncms/admin/templates/login.twig:47
 #: modules/johncms/auth/templates/public/login.twig:55
 msgid "Remember me"
-msgstr ""
+msgstr "সাইন ইন করা থাকুন"
 
 #: modules/johncms/admin/templates/logout-dialog.twig:8
 #: modules/johncms/auth/templates/public/logout.twig:15
 msgid "Are you sure you want to leave the site?"
-msgstr ""
+msgstr "আপনি কি সাইন আউট করতে চান?"
 
 #: modules/johncms/auth/src/Application/Controllers/ConfirmEmailChangeController.php:23
 #: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:31
 #: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:32
 msgid "Email confirmation"
-msgstr ""
+msgstr "ইমেইল যাচাই"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:29
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:111
@@ -38,42 +38,42 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:141
 #: modules/johncms/auth/templates/public/login.twig:58
 msgid "Login"
-msgstr ""
+msgstr "সাইন ইন"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:52
 msgid "The security code is not correct"
-msgstr ""
+msgstr "নিরাপত্তা কোডটি সঠিক নয়"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:57
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "অনেকবার চেষ্টা করা হয়েছে। %s পরে আবার চেষ্টা করুন।"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:63
 msgid "Authorization failed"
-msgstr ""
+msgstr "সাইন ইন করা যায়নি"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:75
 msgid "You have not entered login"
-msgstr ""
+msgstr "আপনি ব্যবহারকারীর নাম দেননি"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:79
 msgid "You have not entered password"
-msgstr ""
+msgstr "আপনি পাসওয়ার্ড দেননি"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:93
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d মিনিট"
+msgstr[1] "%d মিনিট"
 
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:40
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:45
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:46
 #: modules/johncms/auth/templates/public/logout.twig:17
 msgid "Logout"
-msgstr ""
+msgstr "সাইন আউট"
 
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:57
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:58
@@ -84,11 +84,11 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:159
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:31
 msgid "Registration"
-msgstr ""
+msgstr "নিবন্ধন"
 
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:105
 msgid "You must accept the consent to continue"
-msgstr ""
+msgstr "এগিয়ে যেতে আপনাকে সম্মতি দিতে হবে"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:36
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:41
@@ -105,107 +105,107 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:139
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:140
 msgid "Restore password"
-msgstr ""
+msgstr "পাসওয়ার্ড পুনরুদ্ধার"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:62
 msgid "Incorrect code"
-msgstr ""
+msgstr "কোডটি সঠিক নয়"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:84
 msgid "Check your e-mail for further information"
-msgstr ""
+msgstr "পরবর্তী নির্দেশনার জন্য আপনার ইমেইল দেখুন"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:127
 msgid "Password successfully changed.<br>New password sent to your E-mail address."
-msgstr ""
+msgstr "পাসওয়ার্ড বদলানো হয়েছে।<br>আপনার ইমেইল ঠিকানায় নতুন পাসওয়ার্ড পাঠানো হয়েছে।"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:129
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:24
 #: modules/johncms/auth/templates/public/registration.twig:154
 #: modules/johncms/auth/templates/public/restore-password.twig:59
 msgid "Sign in"
-msgstr ""
+msgstr "সাইন ইন করুন"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:145
 msgid "Try again"
-msgstr ""
+msgstr "আবার চেষ্টা করুন"
 
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:30
 msgid "Register an account"
-msgstr ""
+msgstr "অ্যাকাউন্ট নিবন্ধন করা"
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:42
 #: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:29
 msgid "Time allotted for the password recovery has been exceeded"
-msgstr ""
+msgstr "পাসওয়ার্ড পুনরুদ্ধারের সময়সীমা পেরিয়ে গেছে"
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:55
 msgid "Your new password"
-msgstr ""
+msgstr "আপনার নতুন পাসওয়ার্ড"
 
 #: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:35
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:40
 msgid "User does not exists"
-msgstr ""
+msgstr "ব্যবহারকারীকে পাওয়া যায়নি"
 
 #: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:72
 msgid "Registration on the website"
-msgstr ""
+msgstr "ওয়েবসাইটে নিবন্ধন"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:34
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "আবশ্যিক ক্ষেত্রগুলো পূরণ করা হয়নি"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:44
 msgid "Invalid Email address"
-msgstr ""
+msgstr "ইমেইল ঠিকানাটি সঠিক নয়"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:48
 msgid "Password can be recovered 1 time per day"
-msgstr ""
+msgstr "দিনে একবার পাসওয়ার্ড পুনরুদ্ধার করা যায়"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:61
 msgid "Password recovery"
-msgstr ""
+msgstr "পাসওয়ার্ড পুনরুদ্ধার"
 
 #: modules/johncms/auth/templates/public/components/password-input.twig:33
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Show password"
-msgstr ""
+msgstr "পাসওয়ার্ড দেখান"
 
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Hide password"
-msgstr ""
+msgstr "পাসওয়ার্ড লুকান"
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:16
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:22
 msgid "Thanks! Your e-mail has been successfully confirmed."
-msgstr ""
+msgstr "ধন্যবাদ! আপনার ইমেইল ঠিকানা যাচাই করা হয়েছে।"
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:22
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:30
 msgid "Error when confirming e-mail. Invalid confirmation code."
-msgstr ""
+msgstr "ইমেইল যাচাই করা যায়নি। যাচাই কোডটি সঠিক নয়।"
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:14
 msgid "There were several failed attempts: confirm that you are not a robot."
-msgstr ""
+msgstr "কয়েকবার চেষ্টা করেও সাইন ইন করা যায়নি। আপনি যে রোবট নন, তা যাচাই করুন।"
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:28
 msgid "Continue"
-msgstr ""
+msgstr "এগিয়ে যান"
 
 #: modules/johncms/auth/templates/public/login-confirmation-required.twig:16
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "আপনি এখনো আপনার ইমেইল ঠিকানা যাচাই করেননি। ইমেইলটি খুলে তার নির্দেশনা অনুসরণ করুন।"
 
 #: modules/johncms/auth/templates/public/login-confirmation-required.twig:22
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
-msgstr ""
+msgstr "আপনার নিবন্ধনের আবেদন এখনো পর্যালোচনা করা হয়নি। অনুগ্রহ করে অপেক্ষা করুন।"
 
 #: modules/johncms/auth/templates/public/login.twig:13
 msgid "Sign in to take part in the discussions and manage your profile."
-msgstr ""
+msgstr "আলোচনায় যোগ দিতে ও নিজের প্রোফাইল পরিচালনা করতে সাইন ইন করুন।"
 
 #: modules/johncms/auth/templates/public/login.twig:24
 #: modules/johncms/auth/templates/public/login.twig:35
@@ -213,156 +213,156 @@ msgstr ""
 #: modules/johncms/auth/templates/public/restore-password.twig:19
 #: modules/johncms/auth/templates/public/restore-password.twig:29
 msgid "Username"
-msgstr ""
+msgstr "ব্যবহারকারীর নাম"
 
 #: modules/johncms/auth/templates/public/login.twig:41
 #: modules/johncms/auth/templates/public/login.twig:48
 msgid "Password"
-msgstr ""
+msgstr "পাসওয়ার্ড"
 
 #: modules/johncms/auth/templates/public/login.twig:42
 msgid "Forgot password?"
-msgstr ""
+msgstr "পাসওয়ার্ড ভুলে গেছেন?"
 
 #: modules/johncms/auth/templates/public/login.twig:66
 msgid "No account yet?"
-msgstr ""
+msgstr "এখনো অ্যাকাউন্ট নেই?"
 
 #: modules/johncms/auth/templates/public/login.twig:67
 msgid "Sign up"
-msgstr ""
+msgstr "নিবন্ধন করুন"
 
 #: modules/johncms/auth/templates/public/logout.twig:18
 msgid "Cancel"
-msgstr ""
+msgstr "বাতিল করুন"
 
 #: modules/johncms/auth/templates/public/registration-closed.twig:11
 msgid "Registration is temporarily closed"
-msgstr ""
+msgstr "নিবন্ধন সাময়িকভাবে বন্ধ"
 
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:16
 msgid "User is not found"
-msgstr ""
+msgstr "ব্যবহারকারীকে পাওয়া যায়নি"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:18
 msgid "Congratulations! You have successfully registered on the site."
-msgstr ""
+msgstr "অভিনন্দন! সাইটে আপনার নিবন্ধন সম্পন্ন হয়েছে।"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:20
 msgid "Your ID"
-msgstr ""
+msgstr "আপনার আইডি"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:22
 msgid "Your Username"
-msgstr ""
+msgstr "আপনার ব্যবহারকারীর নাম"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:24
 msgid "Your Password"
-msgstr ""
+msgstr "আপনার পাসওয়ার্ড"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:30
 msgid "Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "এখন শুধু আপনার ইমেইল ঠিকানা যাচাই করতে হবে।<br> ইমেইলটি খুলে তার নির্দেশনা অনুসরণ করুন।"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:35
 msgid "Please, wait until a moderator approves your registration"
-msgstr ""
+msgstr "একজন মডারেটর আপনার নিবন্ধন অনুমোদন করা পর্যন্ত অপেক্ষা করুন"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:38
 msgid "Enter"
-msgstr ""
+msgstr "সাইটে যান"
 
 #: modules/johncms/auth/templates/public/registration.twig:17
 msgid "A new profile on the site: it is free and takes a minute."
-msgstr ""
+msgstr "সাইটে নতুন প্রোফাইল খুলতে কোনো খরচ নেই, আর সময় লাগে মাত্র এক মিনিট।"
 
 #: modules/johncms/auth/templates/public/registration.twig:25
 msgid "You can get authorized on the site after confirmation of your registration."
-msgstr ""
+msgstr "নিবন্ধন নিশ্চিত হওয়ার পর আপনি সাইটে সাইন ইন করতে পারবেন।"
 
 #: modules/johncms/auth/templates/public/registration.twig:30
 msgid "Please, do not register names like 111, shhhh, uuuu, etc. They will be deleted. <br /> Also all the profiles registered via proxy servers will be deleted"
-msgstr ""
+msgstr "111, shhhh, uuuu বা এ ধরনের নাম দিয়ে নিবন্ধন করবেন না। এসব নাম মুছে ফেলা হবে। <br /> প্রক্সি সার্ভার দিয়ে নিবন্ধিত সব প্রোফাইলও মুছে ফেলা হবে।"
 
 #: modules/johncms/auth/templates/public/registration.twig:37
 msgid "Choose Nickname"
-msgstr ""
+msgstr "ডাকনাম বেছে নিন"
 
 #: modules/johncms/auth/templates/public/registration.twig:54
 msgid "Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)"
-msgstr ""
+msgstr "সর্বনিম্ন ২টি, সর্বোচ্চ ২০টি অক্ষর।<br />রুশ ও লাতিন বর্ণ, শূন্য ছাড়া অন্যান্য অঙ্ক এবং এই চিহ্নগুলো ব্যবহার করা যাবে: - = @ ! ? ~ _ ( ) [ ] . *"
 
 #: modules/johncms/auth/templates/public/registration.twig:59
 #: modules/johncms/auth/templates/public/registration.twig:64
 msgid "Assign a password"
-msgstr ""
+msgstr "পাসওয়ার্ড ঠিক করুন"
 
 #: modules/johncms/auth/templates/public/registration.twig:73
 msgid "E-mail"
-msgstr ""
+msgstr "ইমেইল"
 
 #: modules/johncms/auth/templates/public/registration.twig:87
 msgid "To restore access to the account. Other members do not see it."
-msgstr ""
+msgstr "অ্যাকাউন্টে আবার প্রবেশের জন্য এই ঠিকানাটি কাজে লাগবে। অন্য সদস্যরা এটি দেখতে পাবেন না।"
 
 #: modules/johncms/auth/templates/public/registration.twig:93
 msgid "About you"
-msgstr ""
+msgstr "আপনার পরিচয়"
 
 #: modules/johncms/auth/templates/public/registration.twig:94
 msgid "optional"
-msgstr ""
+msgstr "ঐচ্ছিক"
 
 #: modules/johncms/auth/templates/public/registration.twig:98
 msgid "Select Gender"
-msgstr ""
+msgstr "লিঙ্গ বেছে নিন"
 
 #: modules/johncms/auth/templates/public/registration.twig:101
 msgid "Not specified"
-msgstr ""
+msgstr "উল্লেখ করা হয়নি"
 
 #: modules/johncms/auth/templates/public/registration.twig:111
 #: modules/johncms/auth/templates/public/registration.twig:119
 msgid "Your name"
-msgstr ""
+msgstr "আপনার নাম"
 
 #: modules/johncms/auth/templates/public/registration.twig:124
 msgid "Tell us a little about yourself"
-msgstr ""
+msgstr "নিজের সম্পর্কে কিছু লিখুন"
 
 #: modules/johncms/auth/templates/public/registration.twig:148
 msgid "Create an account"
-msgstr ""
+msgstr "অ্যাকাউন্ট খুলুন"
 
 #: modules/johncms/auth/templates/public/registration.twig:153
 msgid "Already have an account?"
-msgstr ""
+msgstr "আগেই অ্যাকাউন্ট খুলেছেন?"
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:15
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
-msgstr ""
+msgstr "একটি নতুন পাসওয়ার্ড তৈরি করে আপনার প্রোফাইলে দেওয়া ইমেইল ঠিকানায় পাঠানো হবে।"
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:16
 msgid "Get a new password"
-msgstr ""
+msgstr "নতুন পাসওয়ার্ড নিন"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:11
 msgid "Enter your nickname and the e-mail address of your profile: we will send you a link to set a new password."
-msgstr ""
+msgstr "আপনার ডাকনাম ও প্রোফাইলে দেওয়া ইমেইল ঠিকানা লিখুন। নতুন পাসওয়ার্ড সেট করার জন্য আমরা একটি লিংক পাঠাব।"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:33
 msgid "Your E-mail"
-msgstr ""
+msgstr "আপনার ইমেইল"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:50
 msgid "If no e-mail address is specified in your profile, the password cannot be restored this way."
-msgstr ""
+msgstr "আপনার প্রোফাইলে ইমেইল ঠিকানা দেওয়া না থাকলে এভাবে পাসওয়ার্ড পুনরুদ্ধার করা যাবে না।"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:53
 msgid "Send the link"
-msgstr ""
+msgstr "লিংক পাঠান"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:58
 msgid "Remembered the password?"
-msgstr ""
+msgstr "পাসওয়ার্ড মনে পড়েছে?"
 
