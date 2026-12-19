@@ -149,7 +149,7 @@ msgstr "Аватар ийгиликтүү жүктөлдү "
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:104
 msgid "Upload Avatar"
-msgstr "Аватарды жүктөө "
+msgstr "Аватарды жүктөө"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:97
 msgid "User banned"
@@ -187,12 +187,12 @@ msgstr "Колдонуучуга тыюу салуу"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:59
 msgid "Password successfully changed"
-msgstr "Эсептегич ийгиликтүү өзгөрүлдү"
+msgstr "Сырсөз ийгиликтүү өзгөртүлдү"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:66
 #: modules/johncms/profile/templates/public/account.twig:37
 msgid "Change Password"
-msgstr "Сырсөздү өзгөртүңүз"
+msgstr "Сырсөздү өзгөртүү"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:69
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:159
@@ -332,7 +332,7 @@ msgstr "Форум"
 
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
 msgid "For registered users only"
-msgstr "Сайтта катталган колдонуучулар үчүн"
+msgstr "Сайтта катталган колдонуучулар үчүн гана"
 
 #: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:227
@@ -345,7 +345,7 @@ msgstr "Карма добушун өчүрүү"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
-msgstr "Анкетанын бардык тармактарын толтуруу керек"
+msgstr "Бардык талааларды толтуруу керек"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:43
 msgid "Old password entered incorrectly"
@@ -370,7 +370,7 @@ msgstr "Бул колдонуучуну тыюу салууга жетиштүү
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42
 #: modules/johncms/profile/templates/public/ban.twig:23
 msgid "Full block"
-msgstr "Толук кулпуланды"
+msgstr "Толук бөгөттөө"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:43
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:44
@@ -395,7 +395,7 @@ msgstr "Тыюу салууну жокко чыгаруу"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:71
 msgid "Ban time is going to the end. Infrigement will be saved in the bans history"
-msgstr "Эреже бузганга тыюу салынган убактысы бүтүп,  тарыхында тартипсиздиги жазылган бойдон калат сакталып калат."
+msgstr "Тыюу салуунун мөөнөтү аяктайт. Тартип бузуу тыюулардын тарыхында сакталып калат."
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:78
 msgid "Delete Ban"
@@ -435,7 +435,7 @@ msgstr "Статистика"
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:194
 #: modules/johncms/profile/templates/public/view.twig:138
 msgid "Pending confirmation"
-msgstr "Каттоону тастыктоону күтөбүз"
+msgstr "Тастыктоону күтүүдө"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:201
 msgid "E-mail address is not confirmed"
@@ -474,7 +474,7 @@ msgstr "Администрацияга добуш берүүгө тыюу сал
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:56
 msgid "Cheating karma is forbidden"
-msgstr "Карманы бурмлоого тыюу салынат"
+msgstr "Карманы жасалма көбөйтүүгө тыюу салынат"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:62
 #, php-format
@@ -487,12 +487,12 @@ msgstr "күндөр"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:70
 msgid "You can vote for single user just one time for 24 hours"
-msgstr "Бир колдонуучуга 24 саатта бир жолу добуш бере аласыз \""
+msgstr "Бир колдонуучуга 24 саатта бир жолу добуш бере аласыз"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:76
 #, php-format
 msgid "You have exceeded the limit of votes. New voices will be added %s"
-msgstr "Сиз добуштардын чектен аштыңыз. Жаңы добуштар %s кошулат"
+msgstr "Сиз добуштардын чегинен аштыңыз. Жаңы добуштар %s кошулат"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:123
 msgid "Confirm email change"
@@ -652,7 +652,7 @@ msgstr "Колдонуучу аты"
 #: modules/johncms/profile/templates/public/edit.twig:57
 #: modules/johncms/profile/templates/public/edit.twig:66
 msgid "Nickname"
-msgstr "Ник ысымы"
+msgstr "Ник"
 
 #: modules/johncms/profile/templates/public/edit.twig:62
 msgid "Min.2, Max. 20"
@@ -679,7 +679,7 @@ msgstr "Жүктөө"
 
 #: modules/johncms/profile/templates/public/edit.twig:94
 msgid "Select in Catalog"
-msgstr "Каталогдон тандаңыз"
+msgstr "Каталогдон тандоо"
 
 #: modules/johncms/profile/templates/public/edit.twig:104
 #: modules/johncms/profile/templates/public/edit.twig:108
@@ -753,7 +753,7 @@ msgstr "Анкетада көрсөтүү"
 
 #: modules/johncms/profile/templates/public/edit.twig:209
 msgid "Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account."
-msgstr "Көнүл бургула! Электрондук почта дарегиңизди туура киргизиңиз! Ага паролуңуз жөнөтүлөт."
+msgstr "Көңүл буруңуз! Электрондук почта дарегиңизди туура киргизиңиз. Сырсөзүңүз бул аккаунтта катталган электрондук почта дарегине жөнөтүлөт."
 
 #: modules/johncms/profile/templates/public/edit.twig:212
 #: modules/johncms/profile/templates/public/edit.twig:218
@@ -773,7 +773,7 @@ msgstr "Административдик функциялар"
 
 #: modules/johncms/profile/templates/public/edit.twig:239
 msgid "Admin notes"
-msgstr "Администраторго эскертмелер"
+msgstr "Администрациянын эскертмелери"
 
 #: modules/johncms/profile/templates/public/edit.twig:246
 msgid "Prohibit Karma"
@@ -789,7 +789,7 @@ msgstr "Жынысыңызды белгилеңиз"
 
 #: modules/johncms/profile/templates/public/edit.twig:264
 msgid "Position on the Site"
-msgstr "Сайттын кызмат орду"
+msgstr "Сайттагы кызматы"
 
 #: modules/johncms/profile/templates/public/edit.twig:266
 msgid "Roles of the account"
@@ -810,7 +810,7 @@ msgstr "Негизги орнотуулар"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:25
 msgid "Inverse sorting"
-msgstr "Кайра тектөө"
+msgstr "Тескери иреттөө"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:31
 #: modules/johncms/profile/templates/public/settings.twig:102
@@ -835,7 +835,7 @@ msgstr "Добуштардын саны"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:31
 msgid "Comment"
-msgstr "Пикирлер"
+msgstr "Пикир"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:35
 #: modules/johncms/profile/templates/public/view.twig:213
@@ -853,7 +853,7 @@ msgstr "Колдонуучунун баардык сын-пикирлерин ч
 #: modules/johncms/profile/templates/public/karma.twig:65
 #: modules/johncms/profile/templates/public/karma.twig:67
 msgid "Reset Karma"
-msgstr "Кармыны бошотуу"
+msgstr "Карманы нөлдөө"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:26
 msgid "Unavailable"
@@ -877,11 +877,11 @@ msgstr "Башка сервисти байланыштыруу"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:21
 msgid "Who can write you?"
-msgstr "Сага ким жаза алат?"
+msgstr "Сизге ким жаза алат?"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:25
 msgid "All can write"
-msgstr "Алар бардыгы жаза алышат"
+msgstr "Баары жаза алат"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:29
 msgid "Only people I already have a conversation with"
@@ -949,12 +949,12 @@ msgstr "Чыгуу"
 
 #: modules/johncms/profile/templates/public/settings.twig:25
 msgid "Time settings"
-msgstr "Түзөтүүнүн убакыты"
+msgstr "Убакыт орнотуулары"
 
 #: modules/johncms/profile/templates/public/settings.twig:27
 #: modules/johncms/profile/templates/public/settings.twig:35
 msgid "Shift of time"
-msgstr "Убакыт аралыгы"
+msgstr "Убакыт жылышы"
 
 #: modules/johncms/profile/templates/public/settings.twig:38
 msgid "System time"

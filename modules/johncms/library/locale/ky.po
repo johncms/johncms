@@ -86,11 +86,11 @@ msgstr "Сиз тексти жазган жоксуз"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:142
 msgid "Invalid file format allowed * .txt"
-msgstr "Туура эмес файл форматында, мисалы *.txt "
+msgstr "Файлдын форматы туура эмес, *.txt гана уруксат берилет"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:149
 msgid "The file is invalid encoding, preferably UTF-8"
-msgstr "Мүмкүн эмес кодировканын файлы,  мисалы UTF-8 "
+msgstr "Файлдын коддоосу туура эмес, UTF-8 колдонуңуз"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
 msgid "The article is saved, but its cover could not be uploaded."
@@ -111,7 +111,7 @@ msgstr "Макала кошулду"
 #: modules/johncms/library/templates/public/index.twig:51
 #: modules/johncms/library/templates/public/sections.twig:52
 msgid "Create Section"
-msgstr "Бөлүм түзүү "
+msgstr "Бөлүм түзүү"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
 #, php-format
@@ -157,7 +157,7 @@ msgstr "\"%s\" макаласынын мукаба сүрөтү өчүрүлдү
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
-msgstr "\"%s\" бөлүгү өчүрүлдү."
+msgstr "\"%s\" бөлүмү өчүрүлдү."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
@@ -203,7 +203,7 @@ msgstr "Өзгөртүүлөр сакталды, бирок мукабаны ж�
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
 msgid "Changes saved successfully."
-msgstr "Өзгөрүүлөр ийгиликтүү сакталды."
+msgstr "Өзгөртүүлөр ийгиликтүү сакталды."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 msgid "Changes saved. The article is shown once a moderator publishes it."
@@ -229,7 +229,7 @@ msgstr "Китепкананын башкы деңгээли"
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:38
 #: modules/johncms/library/templates/public/components/toolbar.twig:17
 msgid "Latest comments"
-msgstr "Акыркы ой-пикирлер"
+msgstr "Акыркы пикирлер"
 
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:43
 #: modules/johncms/library/templates/public/components/toolbar.twig:14
@@ -242,7 +242,7 @@ msgstr "Жаңы макалалар"
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:103
 #: modules/johncms/library/templates/public/components/toolbar.twig:19
 msgid "Moderation Articles"
-msgstr "Макалалардын ченемдүүлүгү"
+msgstr "Макалаларды модерациялоо"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
@@ -306,7 +306,7 @@ msgstr "Рейтинги боюнча"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:60
 msgid "By comments"
-msgstr "Билдирүүлөр боюнча"
+msgstr "Пикирлер боюнча"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
@@ -368,7 +368,7 @@ msgstr "Колдонуучулардын макалалары"
 
 #: modules/johncms/library/src/Install/Installer.php:44
 msgid "A section where visitors can publish their own articles"
-msgstr "Конокторго өз макалаларын жарыялоого мүмкүндүк берген бөлүк"
+msgstr "Конокторго өз макалаларын жарыялоого мүмкүндүк берген бөлүм"
 
 #: modules/johncms/library/src/Install/Installer.php:72
 msgid "Getting started with PHP"
@@ -469,7 +469,7 @@ msgstr "Текст"
 
 #: modules/johncms/library/templates/public/article-form.twig:54
 msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr "Макаланын текстин өзгөртүү мүмкүн эмес, маалыматтардын көлөмү чоң !!!"
+msgstr "Макаланын тексти өтө чоң болгондуктан, аны оңдоо мүмкүн эмес."
 
 #: modules/johncms/library/templates/public/article-form.twig:60
 msgid "Select the text file"
@@ -511,7 +511,7 @@ msgstr "Бөлүм"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
-msgstr "Макалага комментарий беребиз"
+msgstr "Макалага пикир жазуу"
 
 #: modules/johncms/library/templates/public/article-form.twig:113
 msgid "Verified"
@@ -519,7 +519,7 @@ msgstr "Текшерилди"
 
 #: modules/johncms/library/templates/public/article-form.twig:116
 msgid "Number of readings"
-msgstr "Окулган"
+msgstr "Окулган саны"
 
 #: modules/johncms/library/templates/public/article-form.twig:120
 msgid "The section, the publication and the comments of the article are set by the moderators."
@@ -563,7 +563,7 @@ msgstr "Макала модерацияны күтүп турат. Аны мод
 
 #: modules/johncms/library/templates/public/article.twig:51
 msgid "Download file"
-msgstr "Файлды жүктөө"
+msgstr "Файлды жүктөп алуу"
 
 #: modules/johncms/library/templates/public/article.twig:64
 #: modules/johncms/library/templates/public/articles.twig:63
@@ -609,7 +609,7 @@ msgstr "Окуу"
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30
 msgid "Comments"
-msgstr "Билдирүүлөр"
+msgstr "Пикирлер"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
@@ -638,7 +638,7 @@ msgstr "Бул бөлүмгө модераторлор гана макала ж�
 
 #: modules/johncms/library/templates/public/components/article-card.twig:21
 msgid "Author:"
-msgstr "Автору"
+msgstr "Автору:"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
@@ -808,7 +808,7 @@ msgstr "Макалалардын текстинен же аталышынан и
 
 #: modules/johncms/library/templates/public/section-form.twig:27
 msgid "Section description"
-msgstr "Бөлүмдүн сүрөттөлүшү"
+msgstr "Бөлүмдүн сүрөттөмөсү"
 
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."

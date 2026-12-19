@@ -147,11 +147,11 @@ msgstr "Форум"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete category"
-msgstr "Бөлүмдү өчүрүү"
+msgstr "Категорияны өчүрүү"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete section"
-msgstr "Бөлүктү өчүрүү"
+msgstr "Бөлүмдү өчүрүү"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:51
 msgid "ERROR: Can not write file `forum.local.php`"
@@ -198,12 +198,12 @@ msgstr "Бөлүм сакталды"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 msgid "Add Section"
-msgstr "Бөлүктү кошуу"
+msgstr "Бөлүм кошуу"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 #: modules/johncms/forum/templates/admin/index.twig:25
 msgid "Add Category"
-msgstr "Бөлүмдү кошуу"
+msgstr "Категория кошуу"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:130
 msgid "Edit Section"
@@ -249,7 +249,7 @@ msgstr "Теманы өзгөртүү"
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:48
 #: modules/johncms/forum/templates/public/topic.twig:183
 msgid "Filter by author"
-msgstr "Автору боюнча иреттөө"
+msgstr "Автор боюнча чыпкалоо"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:44
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:45
@@ -264,7 +264,7 @@ msgstr "Кураторлор"
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:57
 #: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:88
 msgid "Topic has been deleted or does not exists"
-msgstr "Тема өчрүлгөн же болгон эмес"
+msgstr "Тема өчүрүлгөн же жок"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:84
 msgid "Curators saved"
@@ -286,7 +286,7 @@ msgstr "Ката"
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:64
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:37
 msgid "Message does not exists or has been deleted"
-msgstr "Билдирүү жок же үчүрүлгөн"
+msgstr "Билдирүү жок же өчүрүлгөн"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:65
 msgid "The post is hidden"
@@ -333,7 +333,7 @@ msgstr "Сурамжылоо өчүрүлдү"
 
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:42
 msgid "Download file"
-msgstr "Файлды жүктөө"
+msgstr "Файлды жүктөп алуу"
 
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:44
 msgid "File does not exist"
@@ -516,11 +516,11 @@ msgstr "Сиздин добушуңуз кабыл алынды"
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
-msgstr "Бардык мезгилде %d саат"
+msgstr "Акыркы %d саат ичиндегилердин баары"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"
-msgstr "Тандалган мезгил үчүн жаңы форум жок"
+msgstr "Тандалган мезгилде форумда жаңы эч нерсе жок"
 
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:53
 #: modules/johncms/forum/templates/homepage/latest.twig:10
@@ -690,7 +690,7 @@ msgstr "Башкы деңгээл: категория"
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:148
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:168
 msgid "In the forum Main"
-msgstr "Негизги форум жөнүндө"
+msgstr "Форумдун башкы бетинде"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:100
 msgid "Here, in the List"
@@ -698,32 +698,32 @@ msgstr "Бул жерде, тизмеде"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:101
 msgid "Looking forum files"
-msgstr "Форумдун файлдарын көрүү"
+msgstr "Форумдун файлдарын карап жатат"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:102
 msgid "In the unreads"
-msgstr "Окула электер"
+msgstr "Окула электерди карап жатат"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:119
 msgid "In the Category"
-msgstr "Категориясында"
+msgstr "Категорияда"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:129
 msgid "In the Section"
-msgstr "- Бөлүмүндө"
+msgstr "Бөлүмдө"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:154
 msgid "Answers in the Topic"
-msgstr "Тема боюнча жооп берүү"
+msgstr "Темада жооп берип жатат"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:158
 msgid "Writes in the Topic"
-msgstr "Темага жазуу"
+msgstr "Темага жазып жатат"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:161
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:171
 msgid "In the Topic"
-msgstr "Тема боюнча"
+msgstr "Темада"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:59
 #: modules/johncms/forum/templates/public/components/header.twig:37
@@ -863,7 +863,7 @@ msgstr "Бөлүмдүн ичиндегилерин кайда көчүрүүн�
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:35
 msgid "You cannot edit posts of higher administration"
-msgstr "Сизден жогорку даражалуу колдонуучунун анкетасын сиз өзгөрүшүңүз мүмкүн эмес"
+msgstr "Жогорку даражадагы администрациянын билдирүүлөрүн оңдой албайсыз"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:43
 msgid "You are trying to change another's post"
@@ -900,7 +900,7 @@ msgstr "Бул бөлүмгө ички бөлүмдөрдү жайгаштыру
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:79
 #: modules/johncms/forum/templates/public/topics.twig:39
 msgid "Category Files"
-msgstr "Файлдар бөлүмдөрү"
+msgstr "Категориянын файлдары"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:97
 msgid "Section files"
@@ -935,7 +935,7 @@ msgstr "SIS тиркемелери"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
 msgid "txt"
-msgstr "тхт"
+msgstr "Текст файлдары"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
 msgid "Pictures"
@@ -1290,7 +1290,7 @@ msgstr "Форумдун сүрөттөлүшү"
 
 #: modules/johncms/forum/templates/admin/settings.twig:79
 msgid "Meta tag templates for sections"
-msgstr "Бөлүктөр үчүн мета белги шаблондору"
+msgstr "Бөлүмдөр үчүн мета белги шаблондору"
 
 #: modules/johncms/forum/templates/admin/settings.twig:80
 msgid "Macros available: #name#, #description#"
@@ -1302,7 +1302,7 @@ msgstr "Бөлүмдүн өзүнүн ачкыч сөздөрү же сүрөт�
 
 #: modules/johncms/forum/templates/admin/settings.twig:84
 msgid "Section keywords"
-msgstr "Бөлүктүн ачкыч сөздөрү"
+msgstr "Бөлүмдүн ачкыч сөздөрү"
 
 #: modules/johncms/forum/templates/admin/settings.twig:85
 msgid "Section description"
@@ -1342,11 +1342,11 @@ msgstr "Бардык темалар"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:14
 msgid "Pinned topic"
-msgstr "Темасы бекитилген"
+msgstr "Тема бекитилген"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:15
 msgid "Closed topic"
-msgstr "Теманы жабуу"
+msgstr "Тема жабык"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:16
 #: modules/johncms/forum/templates/public/components/topic-row.twig:17
@@ -1478,7 +1478,7 @@ msgstr "Калыбына келтирүү"
 
 #: modules/johncms/forum/templates/public/components/message.twig:148
 msgid "Do you really want to delete?"
-msgstr "Чын эле жок кылгыңыз келеби?"
+msgstr "Чын эле өчүрөсүзбү?"
 
 #: modules/johncms/forum/templates/public/components/message.twig:149
 msgid "This is the last post of the topic: the topic is deleted with it."
@@ -1506,7 +1506,7 @@ msgstr "Кеминде эки жооп жазыңыз. Ар биринде 150г
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:55
 msgid "Add Answer"
-msgstr "Жооп жазыңыз"
+msgstr "Жооп кошуу"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:60
 msgid "Delete last"
@@ -1683,7 +1683,7 @@ msgstr "Чыпкалоо тандалган авторлордун билдир�
 #: modules/johncms/forum/templates/public/topic.twig:132
 #: modules/johncms/forum/templates/public/topic.twig:180
 msgid "Cancel Filter"
-msgstr "Иреттөөнү жокко чыгаруу"
+msgstr "Чыпкалоону жокко чыгаруу"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:54
 msgid "Filter"
@@ -1822,7 +1822,7 @@ msgstr "Теманын кураторлору"
 
 #: modules/johncms/forum/templates/public/topic.twig:129
 msgid "Filter by author is activated"
-msgstr "Автор боюнча иреттөө күйгүзүлдү"
+msgstr "Автор боюнча чыпкалоо күйгүзүлдү"
 
 #: modules/johncms/forum/templates/public/topic.twig:191
 #: modules/johncms/forum/templates/public/visitors.twig:28

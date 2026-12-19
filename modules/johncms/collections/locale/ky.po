@@ -385,19 +385,19 @@ msgstr "Бөлүмдүн метадайындары үчүн өлчөмү 1 Ми
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:128
 msgid "A section with this code already exists"
-msgstr "Бул кодду камтыган бөлүк эчак эле бар"
+msgstr "Бул коду бар бөлүм мурунтан эле бар"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:160
 msgid "Delete section"
-msgstr "Бөлүктү өчүрүү"
+msgstr "Бөлүмдү өчүрүү"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:161
 msgid "Are you sure you want to delete the section?"
-msgstr "Бөлүктү өчүрүүнү чын эле каалайсызбы?"
+msgstr "Бөлүмдү чын эле өчүрөсүзбү?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:162
 msgid "Nested sections will be deleted too."
-msgstr "Ички бөлүктөр да өчүрүлөт."
+msgstr "Ички бөлүмдөр да өчүрүлөт."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:165
 msgid "Subsections"
@@ -426,7 +426,7 @@ msgstr "Жаңы ички бөлүм"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 msgid "Edit section"
-msgstr "Бөлүктү түзөтүү"
+msgstr "Бөлүмдү оңдоо"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 #: modules/johncms/collections/templates/admin/sections.twig:16
@@ -1336,7 +1336,7 @@ msgstr "Түзүм"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:183
 msgid "Use sections"
-msgstr "Бөлүктөрдү колдонуу"
+msgstr "Бөлүмдөрдү колдонуу"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:184
 msgid "Items are grouped into a tree of sections, and the sections become a part of their address."

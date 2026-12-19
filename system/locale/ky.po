@@ -161,11 +161,11 @@ msgstr "Колдонуучу <b>#user_name#</b> сиздин кармаңызг�
 
 #: config/places.global.php:12
 msgid "On the Homepage"
-msgstr "Сайттын башкы бетине"
+msgstr "Башкы бетте"
 
 #: config/places.global.php:15
 msgid "Watching the photo album"
-msgstr "Фотоальбомду карагыла"
+msgstr "Фотоальбомду карап жатат"
 
 #: config/places.global.php:16
 #: system/src/Auth/Authorization/CorePermissions.php:116
@@ -178,7 +178,7 @@ msgstr "Колдонуучулардын тизмеси"
 
 #: config/places.global.php:18
 msgid "Downloads"
-msgstr "Жүктөө"
+msgstr "Жүктөөлөр"
 
 #: config/places.global.php:21
 msgid "Reading the FAQ"
@@ -209,11 +209,11 @@ msgstr "Колдонуучунун профили"
 
 #: config/places.global.php:27
 msgid "Redirect on external link to another site"
-msgstr "Тышкы шилтеме боюнча башка сайтка өтөсүз"
+msgstr "Тышкы шилтеме аркылуу башка сайтка өтүп жатат"
 
 #: config/places.global.php:28
 msgid "Registered on the site"
-msgstr "Сайтта катталууда"
+msgstr "Сайтта катталып жатат"
 
 #: config/places.global.php:29
 msgid "List of users"
@@ -234,7 +234,7 @@ msgstr "Админ панели"
 #: system/src/Auth/Authorization/CorePermissions.php:115
 #: system/src/Users/Bans/BanManager.php:84
 msgid "System"
-msgstr "Системасы"
+msgstr "Тутум"
 
 #: system/src/Auth/Authorization/CorePermissions.php:132
 msgid "Access the admin panel"
@@ -347,11 +347,11 @@ msgstr "Колдонуучу"
 
 #: system/src/Auth/Authorization/SystemRole.php:105
 msgid "Forum moderator"
-msgstr "Форумдун Модератору"
+msgstr "Форум модератору"
 
 #: system/src/Auth/Authorization/SystemRole.php:106
 msgid "Download moderator"
-msgstr "Жүктөө Модератору"
+msgstr "Жүктөөлөр модератору"
 
 #: system/src/Auth/Authorization/SystemRole.php:107
 msgid "Library moderator"
@@ -1117,7 +1117,7 @@ msgstr "Электрондук почта дарегиңизди ырастай 
 
 #: system/src/Http/Controller/ExternalAuthController.php:221
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
-msgstr "Кечиресиз, сиздин каттоодон өткөнүңүз дагы да каралбай жатканы үчүн. Кичипейилдикке, күтө туруңуз."
+msgstr "Катталуу өтүнүчүңүз азырынча карала элек. Күтө туруңуз."
 
 #: system/src/Http/Controller/ExternalAuthController.php:302
 msgid "Finish signing up"
@@ -1164,7 +1164,7 @@ msgstr "КАТА: 404 Табылган жок"
 
 #: system/src/Http/ExceptionResponseFactory.php:69
 msgid "You are looking for something that doesn't exist or may have moved"
-msgstr "Сиз издеп жаткан баракча жок, которулду же өчүрүлгөн"
+msgstr "Сиз издеп жаткан барак жок же башка жерге көчүрүлгөн"
 
 #: system/src/Http/ExceptionResponseFactory.php:97
 msgid "The session has expired"
@@ -1336,7 +1336,7 @@ msgstr "Жок кылынганга чейин"
 
 #: system/src/Users/Bans/BanKind.php:31
 msgid "Full block"
-msgstr "Толук кулпуланды"
+msgstr "Толук бөгөттөө"
 
 #: system/src/Users/Bans/BanKind.php:32
 msgid "Private messages"
@@ -1369,7 +1369,7 @@ msgstr "Тыюу салуу"
 
 #: system/src/Users/Bans/BanManager.php:107
 msgid "Ban not active"
-msgstr "Мындан ары тыйуу салуу жок"
+msgstr "Тыюу салуу мындан ары активдүү эмес"
 
 #: system/src/Users/Gender.php:27
 msgid "Man"
@@ -1428,7 +1428,7 @@ msgstr "Киргизүү узундугу %min% белгиден азыраак"
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:38
 #, php-format
 msgid "The input is more than %max% characters long"
-msgstr "Киргизүү узундугу %max% белгилер киргизилүүдө"
+msgstr "Киргизүү узундугу %max% белгиден ашык"
 
 #: system/src/Validator/RuleFactories/WebAddressRuleFactory.php:33
 msgid "Enter a full address that starts with http:// or https://"
@@ -1441,11 +1441,11 @@ msgstr "Сизде тыюу бар"
 #: system/src/Validator/Rules/Flood.php:28
 #, php-format
 msgid "You cannot add the message so often. Please, wait %value% seconds."
-msgstr "Сиз билдирүүлөрдү мынчалык көп кошууга мүмкүн эмес. Кичипейилдикке, күтө туруңуз %value% секунд."
+msgstr "Билдирүүлөрдү мынчалык тез-тез кошууга болбойт. Сураныч, %value% секунд күтө туруңуз."
 
 #: system/src/Validator/Rules/InArray.php:36
 msgid "The input was not found in the haystack"
-msgstr "Тизмеде объект абылбады"
+msgstr "Тизмеден объект табылган жок"
 
 #: system/src/Validator/Rules/ModelExists.php:34
 msgid "No record matching the input was found"
@@ -1652,7 +1652,7 @@ msgstr "Байланыштыруу"
 
 #: themes/default/templates/components/debug.twig:29
 msgid "Time"
-msgstr "Убакыты"
+msgstr "Убактысы"
 
 #: themes/default/templates/components/editor.twig:24
 msgid "Smilies"
@@ -1900,7 +1900,7 @@ msgstr "Кошумча маалымат"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:3
 msgid "Do you really want to delete?"
-msgstr "Сиз чын эле өчүрүп таштайсызбы?"
+msgstr "Чын эле өчүрөсүзбү?"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:8
 msgid "Which messages to clear?"
@@ -2142,7 +2142,7 @@ msgstr "Сиздин логин:"
 #: themes/default/templates/emails/restore-password-complete.twig:19
 #: themes/default/templates/emails/restore-password-complete.txt.twig:18
 msgid "Your password:"
-msgstr "Сиздин сыр сөзүңүз"
+msgstr "Сиздин сырсөзүңүз:"
 
 #: themes/default/templates/emails/registration.twig:19
 #: themes/default/templates/emails/registration.txt.twig:18
@@ -2202,7 +2202,7 @@ msgstr "Эгер сиз бул электрондук катты катачыл�
 
 #: themes/default/templates/layouts/base.twig:83
 msgid "Download"
-msgstr "Жүктөө"
+msgstr "Жүктөп алуу"
 
 #: themes/default/templates/layouts/base.twig:84
 msgid "Loading image…"

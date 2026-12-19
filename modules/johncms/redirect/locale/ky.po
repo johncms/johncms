@@ -35,7 +35,7 @@ msgstr "Биздин сайттын жетекчилиги тышкы сайтт
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Сунуштайбыз, өзүңүз жөнүндө маалыматтарды бербеңиз, %s (Логин, Сыр сөз), тышкы сайттарга"
+msgstr "Сунуштайбыз, өзүңүз жөнүндө маалыматтарды бербеңиз, %s (Логин, Сырсөз), тышкы сайттарга"
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"

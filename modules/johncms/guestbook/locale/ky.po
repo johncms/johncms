@@ -213,7 +213,7 @@ msgstr "Жазуу"
 
 #: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"
-msgstr "Сайтта катталган колдонуучулар үчүн"
+msgstr "Сайтта катталган колдонуучулар үчүн гана"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"

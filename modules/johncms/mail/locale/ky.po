@@ -96,15 +96,15 @@ msgstr "Сиз өзүңүзгө өзүңүз билдирүүлөрдү жөнө
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:70
 #, php-format
 msgid "You cannot add the message so often. Please, wait %d sec."
-msgstr "Сиз билдирүүлөрдү мынчалык көп кошууга мүмкүн эмес. Кичипейилдикке, күтө туруңуз %d секунд."
+msgstr "Билдирүүлөрдү мынчалык тез-тез кошууга болбойт. Сураныч, %d секунд күтө туруңуз."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:77
 msgid "The user at your ignore list. Sending the message is impossible."
-msgstr "Сиз көңүл бурбай турган колдонуучу. Билдирүү жөнөтүү мүмкүн эмес."
+msgstr "Бул колдонуучу сиздин кара тизмеңизде. Билдирүү жөнөтүү мүмкүн эмес."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:80
 msgid "The user added you in the ignore list. Sending the message isn't possible."
-msgstr "Колдонуучу сизге көңүл бурбоо үчүн кошту. Билдирүү жөнөтүү мүмкүн эмес."
+msgstr "Колдонуучу сизди кара тизмесине кошкон. Билдирүү жөнөтүү мүмкүн эмес."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:97
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:107
@@ -148,7 +148,7 @@ msgstr "Бөгөттөлгөн колдонуучу сизге жаза алба
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:99
 msgid "Unblock"
-msgstr "Тосмалоону ачуу"
+msgstr "Бөгөттөн чыгаруу"
 
 #: modules/johncms/mail/templates/public/chat.twig:29
 msgid "Error sending message"
@@ -209,7 +209,7 @@ msgstr "Бөгөттү алып салганга чейин бири-бириң�
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
 msgid "Block"
-msgstr "Тосмолоо"
+msgstr "Бөгөттөө"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:10
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:13

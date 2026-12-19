@@ -33,7 +33,7 @@ msgstr "Макулдуктар"
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:98
 #: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:46
 msgid "Changes saved successfully"
-msgstr "Өзгөрүүлөр ийгиликтүү сакталды"
+msgstr "Өзгөртүүлөр ийгиликтүү сакталды"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:106
 msgid "Edit consent"
@@ -226,11 +226,11 @@ msgstr "Милдеттүү"
 
 #: modules/johncms/consent/templates/admin/list.twig:45
 msgid "Status"
-msgstr "Абалы"
+msgstr "Статус"
 
 #: modules/johncms/consent/templates/admin/list.twig:46
 msgid "Actions"
-msgstr "Аракеттер"
+msgstr "Иш-аракеттер"
 
 #: modules/johncms/consent/templates/admin/list.twig:59
 msgid "Optional"

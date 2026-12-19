@@ -65,7 +65,7 @@ msgstr "Кирүүгө тыюу салынган"
 
 #: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:36
 msgid "Guest"
-msgstr "Коноктор"
+msgstr "Конок"
 
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Full list"

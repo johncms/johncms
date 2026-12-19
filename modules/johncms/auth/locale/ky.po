@@ -55,11 +55,11 @@ msgstr "Кирүүдө катачылык"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:75
 msgid "You have not entered login"
-msgstr "Сиз ысымды жазган жоксуз"
+msgstr "Сиз логинди жазган жоксуз"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:79
 msgid "You have not entered password"
-msgstr "Сиз сыр сөздү жазган жоксуз"
+msgstr "Сиз сырсөздү жазган жоксуз"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:93
 #, php-format
@@ -141,7 +141,7 @@ msgstr "Сырсөздү калыбына келтирүү убакыты өтт
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:55
 msgid "Your new password"
-msgstr "Сиздин жаңы сыр сөзүңүз"
+msgstr "Сиздин жаңы сырсөзүңүз"
 
 #: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:35
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:40
@@ -270,7 +270,7 @@ msgstr "Сураныч, модератор сиздин каттоону ыра�
 
 #: modules/johncms/auth/templates/public/registration-result.twig:38
 msgid "Enter"
-msgstr "Кириңиз"
+msgstr "Кирүү"
 
 #: modules/johncms/auth/templates/public/registration.twig:17
 msgid "A new profile on the site: it is free and takes a minute."
@@ -324,7 +324,7 @@ msgstr "Көрсөтүлгөн эмес"
 #: modules/johncms/auth/templates/public/registration.twig:111
 #: modules/johncms/auth/templates/public/registration.twig:119
 msgid "Your name"
-msgstr "Сиздин аты-жөнүңүз"
+msgstr "Сиздин атыңыз"
 
 #: modules/johncms/auth/templates/public/registration.twig:124
 msgid "Tell us a little about yourself"
@@ -340,7 +340,7 @@ msgstr "Аккаунтуңуз барбы?"
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:15
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
-msgstr "Жаңы сыр сөз түзүлүп, профилиңизде көрсөтүлгөн E-mail дарегине жөнөтүлөт."
+msgstr "Жаңы сырсөз түзүлүп, профилиңизде көрсөтүлгөн E-mail дарегине жөнөтүлөт."
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:16
 msgid "Get a new password"

@@ -50,7 +50,7 @@ msgstr "Жалпы"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:9
 msgid "Mail"
-msgstr "Электрондук дарек"
+msgstr "Почта"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:10
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:61
@@ -1138,7 +1138,7 @@ msgstr[1] "%2$s дарегинен катталган, жактырууну кү
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
 msgid "All unconfirmed registrations with selected IP were deleted"
-msgstr "Бардык тастыкталбаган IP  каттоолор өчүрүлдү"
+msgstr "Тандалган IP даректен катталган бардык тастыкталбаган каттоолор өчүрүлдү"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:188
 msgid "Nothing to delete"
@@ -1315,11 +1315,11 @@ msgstr "Кирүүдө катачылык"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:92
 msgid "You have not entered login"
-msgstr "Сиз ысымды жазган жоксуз"
+msgstr "Сиз логинди жазган жоксуз"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:96
 msgid "You have not entered password"
-msgstr "Сиз сыр сөздү жазган жоксуз"
+msgstr "Сиз сырсөздү жазган жоксуз"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:110
 #, php-format
@@ -1349,7 +1349,7 @@ msgstr "Сырсөздөрдү болжоп жаткан болушу мүмкү
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
 msgid "Users on registration"
-msgstr "Катталган колдонуучулар"
+msgstr "Каттоону күтүп жаткан колдонуучулар"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
@@ -1653,7 +1653,7 @@ msgstr "API"
 #: modules/johncms/admin/templates/user/view.twig:50
 #: modules/johncms/admin/templates/users/results.twig:26
 msgid "Activity"
-msgstr "Аракетчилдик"
+msgstr "Активдүүлүк"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:44
 #: modules/johncms/admin/templates/settings.twig:142
@@ -1827,7 +1827,7 @@ msgstr "Шилтеме көрсөтүлгөн санда басылгандан 
 
 #: modules/johncms/admin/templates/ad-form.twig:85
 msgid "Days"
-msgstr "Күндөрү"
+msgstr "Күндөр"
 
 #: modules/johncms/admin/templates/ad-form.twig:87
 msgid "The link is hidden this many days after it was added. 0 means no limit."
@@ -1869,7 +1869,7 @@ msgstr "Барактар"
 
 #: modules/johncms/admin/templates/ad-form.twig:136
 msgid "Styling links"
-msgstr "Тандоо (белгилөө)"
+msgstr "Шилтемелердин көрүнүшү"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Bold"
@@ -1989,11 +1989,11 @@ msgstr "Антифлуд коноктун эки билдирүүсүнүн ор
 
 #: modules/johncms/admin/templates/antiflood.twig:29
 msgid "Operation mode"
-msgstr "Иштөө убактысы"
+msgstr "Иштөө режими"
 
 #: modules/johncms/admin/templates/antiflood.twig:49
 msgid "Time limit"
-msgstr "Убакыт чектелген"
+msgstr "Убакыт чеги"
 
 #: modules/johncms/admin/templates/antiflood.twig:60
 msgid "seconds"
@@ -2292,11 +2292,11 @@ msgstr "Кукиге макулдук берилгенден кийин"
 
 #: modules/johncms/admin/templates/counters.twig:59
 msgid "On"
-msgstr "Жандыруу"
+msgstr "Күйгүзүлгөн"
 
 #: modules/johncms/admin/templates/counters.twig:61
 msgid "Off"
-msgstr "Өчүрүү"
+msgstr "Өчүрүлгөн"
 
 #: modules/johncms/admin/templates/counters.twig:74
 msgid "The site prints the counters in this order."
@@ -2448,7 +2448,7 @@ msgstr "Бул чек сервер кабыл алган өлчөмдөн жог
 
 #: modules/johncms/admin/templates/editor-images.twig:55
 msgid "Resolution"
-msgstr "Уруксат"
+msgstr "Чечилиши"
 
 #: modules/johncms/admin/templates/editor-images.twig:59
 msgid "Max. width"
@@ -2528,7 +2528,7 @@ msgstr "Көңүл бурууну талап кылган нерсе жок. К�
 
 #: modules/johncms/admin/templates/index.twig:73
 msgid "Latest comments"
-msgstr "Акыркы ой-пикирлер"
+msgstr "Акыркы пикирлер"
 
 #: modules/johncms/admin/templates/index.twig:75
 msgid "All comments"
@@ -2576,7 +2576,7 @@ msgstr "Бул даректен кирген"
 #: modules/johncms/admin/templates/user/view.twig:43
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "Last visit"
-msgstr "Акыркы көрүү"
+msgstr "Акыркы кирүү"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:65
 msgid "via"
@@ -3154,7 +3154,7 @@ msgstr "Жасалга"
 
 #: modules/johncms/admin/templates/settings.twig:62
 msgid "Site Email"
-msgstr "Сайттын еmail дареги"
+msgstr "Сайттын электрондук почтасы"
 
 #: modules/johncms/admin/templates/settings.twig:64
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
@@ -3342,7 +3342,7 @@ msgstr "Ар бир түс — CSS'тин ыңгайлаштырылган ка�
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr "Түрү"
+msgstr "Шрифттер"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
@@ -3765,7 +3765,7 @@ msgstr "Бул аккаунттун кармасына эч ким добуш б
 #: modules/johncms/admin/templates/user/edit.twig:96
 #: modules/johncms/admin/templates/user/view.twig:199
 msgid "Admin Notes"
-msgstr "Администраторго эскертмелер"
+msgstr "Администрациянын эскертмелери"
 
 #: modules/johncms/admin/templates/user/edit.twig:98
 msgid "Seen only by the staff who may read the notes."
@@ -4045,4 +4045,4 @@ msgstr[1] "%d билдирүү"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"
-msgstr "Баарын тастыктаңыз"
+msgstr "Баарын тастыктоо"

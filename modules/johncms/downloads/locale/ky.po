@@ -90,7 +90,7 @@ msgstr "Папканы түзүү"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:142
 msgid "Edit Folder"
-msgstr "Бөлүмдү өзгөртүү"
+msgstr "Папканы оңдоо"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:55
 msgid "The section was deleted"
@@ -266,7 +266,7 @@ msgstr[1] "%d скриншот тиркелди."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
 msgid "This is the current directory"
-msgstr "Бул учурдагы каталогу"
+msgstr "Бул учурдагы каталог"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:50
 msgid "The file is missing on the disk, so it cannot be moved."
@@ -291,7 +291,7 @@ msgstr "Файлды жылдыруу"
 #: modules/johncms/downloads/templates/public/view.twig:117
 #: modules/johncms/downloads/templates/public/view.twig:124
 msgid "Download"
-msgstr "Жүктөө"
+msgstr "Жүктөп алуу"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:61
 #, php-format
@@ -306,7 +306,7 @@ msgstr "Файлды импорттоо"
 #: modules/johncms/downloads/templates/admin/maintenance.twig:103
 #: modules/johncms/downloads/templates/admin/maintenance.twig:107
 msgid "Remove missing files"
-msgstr "Жетишпеген файлдарды жок кылыңыз"
+msgstr "Жок файлдарды өчүрүү"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:78
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:133
@@ -369,12 +369,12 @@ msgstr "Өчүрүү"
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:43
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:45
 msgid "Comments are disabled"
-msgstr "Ой-пикирлер жабык"
+msgstr "Пикирлер жабык"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:59
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:26
 msgid "Review comments"
-msgstr "Комментарийлерди көрүү"
+msgstr "Пикирлерди көрүү"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:37
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:26
@@ -390,7 +390,7 @@ msgstr "Тандалма"
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:53
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:55
 msgid "The directory does not exist"
-msgstr "Каталогу жок"
+msgstr "Каталог жок"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:70
 msgid "Access forbidden"
@@ -403,7 +403,7 @@ msgstr "Кирүүгө тыюу салынган"
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:119
 #: modules/johncms/downloads/templates/public/index.twig:27
 msgid "Upload File"
-msgstr "Файл Жүктөө"
+msgstr "Файл жүктөө"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:151
 msgid "Choose the file to upload."
@@ -465,7 +465,7 @@ msgstr "%s боюнча издөөнүн жыйынтыктары"
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
 msgid "Most Commented"
-msgstr "Эң көп ой-пикирлер "
+msgstr "Эң көп талкууланган"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:44
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:31
@@ -480,7 +480,7 @@ msgstr "Эң таанымал файлдар"
 #: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:21
 msgid "Top Users"
-msgstr "ТОП Колдонуучулар"
+msgstr "Мыкты колдонуучулар"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:50
 msgid "User does not exists"
@@ -622,7 +622,7 @@ msgstr "Каналдар"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:39
 msgid "Sample rate"
-msgstr "Тандоо жыштыгы"
+msgstr "Дискреттөө жыштыгы"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:40
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:71
@@ -665,12 +665,12 @@ msgstr "Кодек"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:68
 msgid "Frame rate"
-msgstr "Тандоо жыштыгы"
+msgstr "Кадр жыштыгы"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:77
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:92
 msgid "Resolution"
-msgstr "Уруксат"
+msgstr "Чечилиши"
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:43
 #, php-format
@@ -953,7 +953,7 @@ msgstr "Талаа бош калса, бөлүм папканын аты мен�
 #: modules/johncms/downloads/templates/public/upload.twig:71
 #: modules/johncms/downloads/templates/public/view.twig:71
 msgid "Description"
-msgstr "Баяндама"
+msgstr "Сүрөттөмө"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:62
 msgid "Uploads of the members"
@@ -984,7 +984,7 @@ msgstr "Жогорку бөлүм"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:98
 msgid "Folder name"
-msgstr "Бөлүмдүн аталышы"
+msgstr "Папканын аталышы"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:101
 msgid "The folder and the parent cannot be changed later."
@@ -1216,7 +1216,7 @@ msgstr "Же ага шилтеме"
 #: modules/johncms/downloads/templates/admin/import.twig:54
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "Save as"
-msgstr "Кандай сактоо"
+msgstr "Төмөнкү ат менен сактоо"
 
 #: modules/johncms/downloads/templates/admin/file.twig:178
 msgid "Attach"
@@ -1394,7 +1394,7 @@ msgstr "Бул папка, файлдардын жанындагы скринш�
 #: modules/johncms/downloads/templates/admin/maintenance.twig:73
 #: modules/johncms/downloads/templates/admin/maintenance.twig:76
 msgid "Entire Downloads"
-msgstr "Бүтүндөй Жүктөө Борбору"
+msgstr "Бардык жүктөөлөр"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:78
 msgid "To scan one section, open it from its menu in the tree of the downloads."
@@ -1403,7 +1403,7 @@ msgstr "Бир бөлүмдү сканерлөө үчүн аны жүктөөл�
 #: modules/johncms/downloads/templates/admin/maintenance.twig:88
 #: modules/johncms/downloads/templates/admin/maintenance.twig:95
 msgid "Update counters"
-msgstr "Эсептегичтердин жаңыртуу"
+msgstr "Эсептегичтерди жаңыртуу"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:91
 msgid "The numbers of files shown beside the sections are counted again."

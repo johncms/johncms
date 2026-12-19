@@ -28,7 +28,7 @@ msgstr "Сүрөт альбомдору"
 #: modules/johncms/album/templates/public/edit-photo.twig:6
 #: modules/johncms/album/templates/public/move-photo.twig:10
 msgid "Photo"
-msgstr "Фото"
+msgstr "Сүрөт"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:83
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:32
@@ -73,7 +73,7 @@ msgstr "Альбомдоруңуз"
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "User albums"
-msgstr "Колдонуучунун альбомдору:"
+msgstr "Колдонуучунун альбомдору"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
 msgid "Photos moved"
@@ -117,7 +117,7 @@ msgstr "Аракеттер өтө көп болду. Кийинчерээк ка
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:47
 msgid "Incorrect Password"
-msgstr "Сыр сөз туура эмес"
+msgstr "Сырсөз туура эмес"
 
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:38
 msgid "Album deleted"
@@ -157,7 +157,7 @@ msgstr "Сүрөт өзгөртүлдү"
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:59
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:101
 msgid "Edit image"
-msgstr "Сүрөттү түзөө"
+msgstr "Сүрөттү оңдоо"
 
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:57
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:119
@@ -259,7 +259,7 @@ msgstr "Сүрөт альбомдору"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
-msgstr "Билдирүүлөр"
+msgstr "Пикирлер"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:35
 msgid "Manage the albums and the photos of another account"
@@ -313,7 +313,7 @@ msgstr "Узундугу туура эмес"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:45
 msgid "You have not entered password"
-msgstr "Сиз сыр сөздү жазган жоксуз"
+msgstr "Сиз сырсөздү жазган жоксуз"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 #: modules/johncms/album/templates/public/album-form.twig:37
@@ -346,23 +346,23 @@ msgstr "Жаңы сүрөттөр"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:44
 msgid "Recent comments"
-msgstr "Акыркы ой-пикирлер"
+msgstr "Акыркы пикирлер"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:45
 msgid "Top Views"
-msgstr "Эң көп көрүүлөр"
+msgstr "Эң көп көрүлгөндөр"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:46
 msgid "Top Downloads"
-msgstr "Эң көп жүктөмөлөр"
+msgstr "Эң көп жүктөлүп алынгандар"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:47
 msgid "Top Comments"
-msgstr "ТОП пикирлер"
+msgstr "Эң көп пикир жазылгандар"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:48
 msgid "Top Votes"
-msgstr "TOП добуштар"
+msgstr "Эң көп добуш алгандар"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:49
 msgid "Top Worst"
@@ -370,7 +370,7 @@ msgstr "Эң начар"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:50
 msgid "Unread Comments"
-msgstr "Окулбаган комментарийлер"
+msgstr "Окула элек пикирлер"
 
 #: modules/johncms/album/src/Install/Installer.php:57
 msgid "Nature"
@@ -434,15 +434,15 @@ msgstr "Жеке альбомдон алынган сүрөт"
 
 #: modules/johncms/album/src/Install/Installer.php:104
 msgid "Password-protected album"
-msgstr "Сыр сөз менен корголгон альбом"
+msgstr "Сырсөз менен корголгон альбом"
 
 #: modules/johncms/album/src/Install/Installer.php:105
 msgid "An album protected by a password (password: demo)"
-msgstr "Сыр сөз менен корголгон альбом (сыр сөз: demo)"
+msgstr "Сырсөз менен корголгон альбом (сырсөз: demo)"
 
 #: modules/johncms/album/src/Install/Installer.php:109
 msgid "A password-protected photo"
-msgstr "Сыр сөз менен корголгон сүрөт"
+msgstr "Сырсөз менен корголгон сүрөт"
 
 #: modules/johncms/album/src/Install/Installer.php:203
 msgid "A beautiful lake, such an atmospheric shot!"
@@ -476,7 +476,7 @@ msgstr "JPG, PNG же GIF. Файлдын эң чоң өлчөмү: %d КБ."
 #: modules/johncms/album/templates/public/album-form.twig:16
 #: modules/johncms/album/templates/public/edit-photo.twig:8
 msgid "Description"
-msgstr "Баяндама"
+msgstr "Сүрөттөмө"
 
 #: modules/johncms/album/templates/public/add-photo.twig:29
 #: modules/johncms/album/templates/public/edit-photo.twig:11
@@ -695,7 +695,7 @@ msgstr "Кароолор"
 
 #: modules/johncms/album/templates/public/show-one.twig:55
 msgid "Downloads"
-msgstr "Жүктөө"
+msgstr "Жүктөп алуулар"
 
 #: modules/johncms/album/templates/public/show-one.twig:60
 msgid "Rating"
@@ -724,5 +724,5 @@ msgstr "Тизме бош"
 
 #: modules/johncms/album/templates/public/users.twig:19
 msgid "Total:"
-msgstr "Баары"
+msgstr "Баары:"
 

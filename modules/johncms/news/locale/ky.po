@@ -273,7 +273,7 @@ msgstr "Канча күн көрсөтүш керек?"
 
 #: modules/johncms/news/templates/admin/settings.twig:75
 msgid "days"
-msgstr "күндөр"
+msgstr "күн"
 
 #: modules/johncms/news/templates/admin/settings.twig:78
 msgid "An article older than this leaves the block. 0 - always display."
@@ -309,7 +309,7 @@ msgstr "Сүрөттөмө"
 
 #: modules/johncms/news/templates/admin/settings.twig:104
 msgid "Meta tag templates for sections"
-msgstr "Бөлүктөр үчүн мета белги шаблондору"
+msgstr "Бөлүмдөр үчүн мета белги шаблондору"
 
 #: modules/johncms/news/templates/admin/settings.twig:105
 msgid "%s is replaced with the name of the section"
@@ -466,5 +466,5 @@ msgstr "Бөлүмдүн жаңылыктары"
 
 #: modules/johncms/news/templates/public/search.twig:48
 msgid "The search didn't yield any results."
-msgstr "Издөө эч кандай жыйынтык бере элек."
+msgstr "Издөө эч кандай натыйжа берген жок."
 

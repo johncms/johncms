@@ -160,7 +160,7 @@ msgstr "Сайттын дареги"
 
 #: public/install/templates/step-4.twig:25
 msgid "E-mail"
-msgstr "Электрондук почта дареги"
+msgstr "Электрондук почта"
 
 #: public/install/templates/step-4.twig:33
 msgid "Administrator data"

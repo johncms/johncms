@@ -59,7 +59,7 @@ msgstr "Билдирүү иштетилди деп белгиленди"
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:40
 #, php-format
 msgid "Message from %s"
-msgstr "%sден келген билдирүү"
+msgstr "%s жөнөткөн билдирүү"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:45
 msgid "ERROR: Can not write file `system.local.php`"
@@ -130,7 +130,7 @@ msgstr "Каралган билдирүү"
 #: modules/johncms/contacts/templates/admin/message.twig:39
 #: modules/johncms/contacts/templates/admin/results.twig:39
 msgid "New message"
-msgstr "Жаңы билдирүү кошуу"
+msgstr "Жаңы"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:31
 #: modules/johncms/contacts/templates/admin/message.twig:51
@@ -154,18 +154,18 @@ msgstr "Аты"
 #: modules/johncms/contacts/templates/admin/message.twig:66
 #: modules/johncms/contacts/templates/public/index.twig:55
 msgid "E-mail"
-msgstr "E-mail"
+msgstr "Электрондук почта"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:46
 #: modules/johncms/contacts/templates/admin/message.twig:78
 #: modules/johncms/contacts/templates/admin/results.twig:24
 msgid "Status"
-msgstr "Абалы"
+msgstr "Статус"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:47
 #: modules/johncms/contacts/templates/admin/message.twig:79
 msgid "Received"
-msgstr "Кирүү кутусу"
+msgstr "Алынды"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:48
 #: modules/johncms/contacts/templates/admin/message.twig:80
@@ -175,7 +175,7 @@ msgstr "Каралган күнү"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:49
 #: modules/johncms/contacts/templates/admin/message.twig:81
 msgid "IP address"
-msgstr "IP-дарек"
+msgstr "IP дарек"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:50
 #: modules/johncms/contacts/templates/admin/message.twig:82
@@ -202,11 +202,11 @@ msgstr "Тизме бош"
 
 #: modules/johncms/contacts/templates/admin/results.twig:21
 msgid "Date"
-msgstr "Дата"
+msgstr "Датасы"
 
 #: modules/johncms/contacts/templates/admin/results.twig:25
 msgid "Actions"
-msgstr "Аракеттер"
+msgstr "Иш-аракеттер"
 
 #: modules/johncms/contacts/templates/admin/results.twig:46
 msgid "View"

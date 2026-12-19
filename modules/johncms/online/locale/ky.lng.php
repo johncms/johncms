@@ -13,7 +13,7 @@
       'IP details' => 'IP дареги тууралуу маалымат',
       'Users' => 'Колдонуучулар',
       'Access denied' => 'Кирүүгө тыюу салынган',
-      'Guest' => 'Коноктор',
+      'Guest' => 'Конок',
       'Full list' => 'Толук тизме',
       'No members online' => 'Азыр онлайн катышуучулар жок',
       'Members currently browsing the site will appear here.' => 'Азыр сайтты карап жаткан катышуучулар бул жерде көрүнөт.',
