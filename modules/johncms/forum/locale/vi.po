@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:46
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:57
@@ -60,7 +60,7 @@ msgstr "Quay lại"
 #: modules/johncms/forum/templates/public/add-poll.twig:30
 #: modules/johncms/forum/templates/public/topic.twig:84
 msgid "Add Poll"
-msgstr "Thêm Thăm dò"
+msgstr "Thêm cuộc thăm dò ý kiến"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:55
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:42
@@ -82,20 +82,20 @@ msgstr "Thêm Thăm dò"
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:52
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:53
 msgid "Wrong data"
-msgstr "Lỗi dữ liệu"
+msgstr "Dữ liệu không hợp lệ"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:80
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:83
 msgid "Enter the question of the poll."
-msgstr ""
+msgstr "Nhập câu hỏi cho cuộc thăm dò ý kiến."
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:83
 msgid "A poll needs two answers at least."
-msgstr ""
+msgstr "Cuộc thăm dò ý kiến cần ít nhất hai phương án trả lời."
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:88
 msgid "Poll added"
-msgstr "Thêm bỏ phiếu"
+msgstr "Đã thêm cuộc thăm dò ý kiến"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:103
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:101
@@ -105,7 +105,7 @@ msgstr "Trả lời"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:70
 msgid "The section was deleted"
-msgstr ""
+msgstr "Đã xóa chuyên mục"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:107
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumDashboardController.php:34
@@ -147,19 +147,19 @@ msgstr "Diễn đàn"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete category"
-msgstr "Xoá danh mục"
+msgstr "Xóa danh mục"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete section"
-msgstr "Xoá mục"
+msgstr "Xóa chuyên mục"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:51
 msgid "ERROR: Can not write file `forum.local.php`"
-msgstr ""
+msgstr "LỖI: Không thể ghi tập tin `forum.local.php`"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:54
 msgid "Settings are saved successfully"
-msgstr "Lưu Cài Đặt Thành Công"
+msgstr "Đã lưu cài đặt"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:60
 msgid "Forum Settings"
@@ -168,63 +168,63 @@ msgstr "Cài đặt diễn đàn"
 #: modules/johncms/forum/src/Application/Controllers/Admin/HiddenListController.php:77
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:55
 msgid "Hidden"
-msgstr ""
+msgstr "Đã ẩn"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden posts"
-msgstr ""
+msgstr "Xóa bài đăng đã ẩn"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden topics"
-msgstr ""
+msgstr "Xóa chủ đề đã ẩn"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden posts were deleted"
-msgstr ""
+msgstr "Đã xóa các bài đăng bị ẩn"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden topics were deleted"
-msgstr ""
+msgstr "Đã xóa các chủ đề bị ẩn"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:54
 msgid "The section was created"
-msgstr ""
+msgstr "Đã tạo chuyên mục"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:76
 msgid "The section was saved"
-msgstr ""
+msgstr "Đã lưu chuyên mục"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 msgid "Add Section"
-msgstr "Thêm phần"
+msgstr "Thêm chuyên mục"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 #: modules/johncms/forum/templates/admin/index.twig:25
 msgid "Add Category"
-msgstr "Thêm hạng mục"
+msgstr "Thêm danh mục"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:130
 msgid "Edit Section"
-msgstr "Chỉnh sửa mục"
+msgstr "Sửa chuyên mục"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:44
 msgid "You did not choose something to delete"
-msgstr "Bạn chưa chọn thứ bạn muốn loại bỏ"
+msgstr "Bạn chưa chọn nội dung cần xóa"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:49
 msgid "Every post of the topic was chosen, so the whole topic is deleted"
-msgstr ""
+msgstr "Vì tất cả bài đăng trong chủ đề đều được chọn nên toàn bộ chủ đề đã bị xóa"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:52
 msgid "Marked posts are deleted"
-msgstr "Báo cáo loại bỏ bài viết này"
+msgstr "Đã xóa các bài đăng đã chọn"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:61
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:62
 msgid "Delete posts"
-msgstr "Xóa bài viết"
+msgstr "Xóa bài đăng"
 
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:40
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:41
@@ -258,17 +258,17 @@ msgstr "Lọc theo tác giả"
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:94
 #: modules/johncms/forum/templates/public/topic.twig:169
 msgid "Curators"
-msgstr "Giám Tuyển"
+msgstr "Người phụ trách"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:46
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:57
 #: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:88
 msgid "Topic has been deleted or does not exists"
-msgstr "Chủ đề đã được loại bỏ, hoặc không tồn tại"
+msgstr "Chủ đề đã bị xóa hoặc không tồn tại"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:84
 msgid "Curators saved"
-msgstr ""
+msgstr "Đã lưu danh sách người phụ trách"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:42
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:52
@@ -286,29 +286,29 @@ msgstr "Lỗi"
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:64
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:37
 msgid "Message does not exists or has been deleted"
-msgstr "Bài viết không tồn tại hoặc đã bị xóa"
+msgstr "Bài đăng không tồn tại hoặc đã bị xóa"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:65
 msgid "The post is hidden"
-msgstr ""
+msgstr "Đã ẩn bài đăng"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:66
 msgid "The post is deleted"
-msgstr ""
+msgstr "Đã xóa bài đăng"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:67
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:70
 msgid "The topic is hidden"
-msgstr ""
+msgstr "Đã ẩn chủ đề"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:68
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:67
 msgid "The topic is deleted"
-msgstr ""
+msgstr "Đã xóa chủ đề"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:58
 msgid "The file is deleted"
-msgstr ""
+msgstr "Đã xóa tập tin"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:55
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:56
@@ -325,15 +325,15 @@ msgstr "Xóa câu trả lời"
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:44
 #: modules/johncms/forum/templates/public/topic.twig:80
 msgid "Delete Poll"
-msgstr "Xóa bình chọn"
+msgstr "Xóa cuộc thăm dò ý kiến"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:53
 msgid "Poll deleted"
-msgstr "Thăm dò đã được xóa"
+msgstr "Đã xóa cuộc thăm dò ý kiến"
 
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:42
 msgid "Download file"
-msgstr "Tải tập tin"
+msgstr "Tải xuống tập tin"
 
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:44
 msgid "File does not exist"
@@ -342,21 +342,21 @@ msgstr "Tập tin không tồn tại"
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:88
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:43
 msgid "You have not entered the message"
-msgstr "Bạn chưa nhập thông điệp"
+msgstr "Bạn chưa nhập nội dung bài đăng"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:104
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:114
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:142
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:120
 msgid "The form was already sent or is out of date. Send it again if needed."
-msgstr ""
+msgstr "Biểu mẫu đã được gửi hoặc đã hết hạn. Gửi lại nếu cần."
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:117
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:150
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:169
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:147
 msgid "The files could not be saved. Try again."
-msgstr ""
+msgstr "Không thể lưu tập tin. Hãy thử lại."
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:120
 msgid "Changes saved"
@@ -366,7 +366,7 @@ msgstr "Đã lưu thay đổi"
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:144
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:145
 msgid "Edit Message"
-msgstr "Chỉnh sửa Tin nhắn"
+msgstr "Sửa bài đăng"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:52
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:53
@@ -375,15 +375,15 @@ msgstr "Chỉnh sửa Tin nhắn"
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:126
 #: modules/johncms/forum/templates/public/topic.twig:77
 msgid "Edit Poll"
-msgstr "Sửa Thăm dò"
+msgstr "Sửa cuộc thăm dò ý kiến"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:86
 msgid "A saved answer cannot be left empty: delete it with its button."
-msgstr ""
+msgstr "Không thể để trống phương án đã lưu. Hãy dùng nút xóa bên cạnh."
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:91
 msgid "Poll changed"
-msgstr "Thay đổi bỏ phiếu"
+msgstr "Đã cập nhật cuộc thăm dò ý kiến"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:50
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:51
@@ -391,7 +391,7 @@ msgstr "Thay đổi bỏ phiếu"
 #: modules/johncms/forum/templates/public/files-list.twig:33
 #: modules/johncms/forum/templates/public/files-sections.twig:34
 msgid "Forum Files"
-msgstr "Diễn Tập Tin"
+msgstr "Tập tin trên diễn đàn"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:37
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:52
@@ -399,16 +399,16 @@ msgstr "Diễn Tập Tin"
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:70
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:103
 msgid "Forum search"
-msgstr "Về tìm kiếm"
+msgstr "Tìm trong diễn đàn"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:57
 msgid "The query takes from 4 to 64 characters."
-msgstr ""
+msgstr "Từ khóa tìm kiếm phải dài từ 4 đến 64 ký tự."
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:69
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Kết quả tìm kiếm cho: %s"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:23
 msgid "Last 10"
@@ -423,7 +423,7 @@ msgstr "10 bài mới nhất chưa đọc"
 #: modules/johncms/forum/templates/public/files-sections.twig:59
 #: modules/johncms/forum/templates/public/filter-by-author.twig:28
 msgid "The list is empty"
-msgstr "Danh sách này là trống rỗng"
+msgstr "Danh sách trống"
 
 #: modules/johncms/forum/src/Application/Controllers/MarkAllTopicsReadController.php:33
 msgid "All topics marked as read"
@@ -444,14 +444,14 @@ msgstr "Di chuyển chủ đề"
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:72
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:98
 msgid "New message"
-msgstr "Tin nhắn mới"
+msgstr "Bài đăng mới"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:75
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:73
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:37
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:51
 msgid "Access forbidden"
-msgstr "Truy cập bị từ chối"
+msgstr "Không có quyền truy cập"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:93
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:90
@@ -461,22 +461,22 @@ msgstr "Bạn không thể gửi bài viết trong một chủ đề đã đóng
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:155
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:152
 msgid "Your message is published"
-msgstr ""
+msgstr "Bài đăng của bạn đã được đăng"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:77
 msgid "Go to Section"
-msgstr "Tới phần"
+msgstr "Đến chuyên mục"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:164
 msgid "The topic is created"
-msgstr ""
+msgstr "Đã tạo chủ đề"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:181
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:186
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:187
 #: modules/johncms/forum/templates/public/topics.twig:24
 msgid "New Topic"
-msgstr "Viết bài mới"
+msgstr "Chủ đề mới"
 
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:59
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:67
@@ -489,21 +489,21 @@ msgstr "Không một ai đã tham gia bỏ phiếu cho thăm dò này"
 
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:92
 msgid "You can not reply to your own message"
-msgstr "Bạn không thể trả lời tin nhắn của bạn"
+msgstr "Bạn không thể tự trả lời bài đăng của mình"
 
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:178
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:186
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:187
 msgid "Reply to message"
-msgstr "Trả lời tin nhắn"
+msgstr "Trả lời bài đăng"
 
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:55
 msgid "The post is restored"
-msgstr ""
+msgstr "Đã khôi phục bài đăng"
 
 #: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:44
 msgid "The topic is restored"
-msgstr ""
+msgstr "Đã khôi phục chủ đề"
 
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:50
 msgid "You have not selected any author"
@@ -511,12 +511,12 @@ msgstr "Bạn chưa chọn tác giả muốn xem"
 
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:47
 msgid "Vote accepted"
-msgstr "Bình chọn chấp nhận"
+msgstr "Đã ghi nhận lượt bình chọn"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
-msgstr "Tất cả cho thời gian %d giờ"
+msgstr "Tất cả trong %d giờ qua"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"
@@ -547,7 +547,7 @@ msgstr "bài viết trên diễn đàn hôm nay"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:49
 msgid "For registered users only"
-msgstr "Cho người dùng đăng ký"
+msgstr "Chỉ dành cho thành viên đã đăng ký"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:50
 msgid "Forum is closed"
@@ -555,7 +555,7 @@ msgstr "Diễn đàn tạm thời đóng cửa"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:54
 msgid "Search query must be between 2 and 64 characters"
-msgstr ""
+msgstr "Từ khóa tìm kiếm phải dài từ 2 đến 64 ký tự"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:55
 msgid "Error uploading file"
@@ -577,78 +577,78 @@ msgstr "Bài đăng mới"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:79
 msgid "Read the forum"
-msgstr ""
+msgstr "Đọc diễn đàn"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:88
 msgid "Write in the forum"
-msgstr ""
+msgstr "Đăng bài trên diễn đàn"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:95
 msgid "Moderate topics: close, pin, move, edit, restore"
-msgstr ""
+msgstr "Điều hành chủ đề: đóng, ghim, di chuyển, sửa và khôi phục"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:102
 msgid "Manage the poll of a topic"
-msgstr ""
+msgstr "Quản lý cuộc thăm dò ý kiến của chủ đề"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:109
 msgid "See deleted topics and posts"
-msgstr ""
+msgstr "Xem chủ đề và bài đăng đã xóa"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:116
 msgid "Appoint the curators of a topic"
-msgstr ""
+msgstr "Chỉ định người phụ trách chủ đề"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:123
 msgid "See who voted in a poll"
-msgstr ""
+msgstr "Xem lựa chọn của từng người trong cuộc thăm dò ý kiến"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:130
 msgid "Delete a topic for good"
-msgstr ""
+msgstr "Xóa vĩnh viễn chủ đề"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:136
 msgid "Delete a post for good"
-msgstr ""
+msgstr "Xóa vĩnh viễn bài đăng"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:142
 msgid "Fill in the keywords and the description of a topic"
-msgstr ""
+msgstr "Điền từ khóa và mô tả của chủ đề"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:149
 msgid "Manage the sections of the forum in the panel"
-msgstr ""
+msgstr "Quản lý chuyên mục diễn đàn trong bảng quản trị"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:156
 msgid "Delete a forum section with everything in it"
-msgstr ""
+msgstr "Xóa chuyên mục diễn đàn và toàn bộ nội dung"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:162
 msgid "Empty the lists of hidden topics and posts"
-msgstr ""
+msgstr "Xóa sạch danh sách chủ đề và bài đăng đã ẩn"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:47
 msgid "Text is too short"
-msgstr "Văn bản được quá ngắn"
+msgstr "Nội dung quá ngắn"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:52
 msgid "Message already exists"
-msgstr "Bài viết đã tồn tại"
+msgstr "Bài đăng đã tồn tại"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"
-msgstr "Chỉnh sửa"
+msgstr "Sửa"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:58
 msgid "Add subsection"
-msgstr ""
+msgstr "Thêm chuyên mục con"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:60
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:88
 #: modules/johncms/forum/templates/admin/section-form.twig:39
 msgid "Open on the site"
-msgstr ""
+msgstr "Mở trên trang web"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:61
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:86
@@ -667,21 +667,21 @@ msgstr "Xóa"
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:72
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "Authors are curators"
-msgstr ""
+msgstr "Tác giả phụ trách chủ đề"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:73
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "Authors edit the first post"
-msgstr ""
+msgstr "Tác giả được sửa bài đăng đầu tiên"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:74
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Only for reading"
-msgstr "Chỉ đọc sách"
+msgstr "Chỉ đọc"
 
 #: modules/johncms/forum/src/Application/Services/ForumTreeOptions.php:29
 msgid "The root: a category"
-msgstr ""
+msgstr "Cấp cao nhất: danh mục"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:99
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:108
@@ -690,7 +690,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:148
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:168
 msgid "In the forum Main"
-msgstr "Trong diễn đàn chính"
+msgstr "Ở trang chính của diễn đàn"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:100
 msgid "Here, in the List"
@@ -698,7 +698,7 @@ msgstr "Ở đây, trong danh sách"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:101
 msgid "Looking forum files"
-msgstr "Hãy tìm các tập tin diễn đàn"
+msgstr "Đang xem tập tin trên diễn đàn"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:102
 msgid "In the unreads"
@@ -706,24 +706,24 @@ msgstr "Chủ đề chưa đọc"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:119
 msgid "In the Category"
-msgstr "Trong các thể loại"
+msgstr "Trong danh mục"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:129
 msgid "In the Section"
-msgstr "Về phần"
+msgstr "Trong chuyên mục"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:154
 msgid "Answers in the Topic"
-msgstr "Gặp gỡ trong chủ đề"
+msgstr "Đang trả lời trong chủ đề"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:158
 msgid "Writes in the Topic"
-msgstr "Gửi bài viết cho chủ đề này"
+msgstr "Đang viết bài trong chủ đề"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:161
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:171
 msgid "In the Topic"
-msgstr "Về chủ đề"
+msgstr "Trong chủ đề"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:59
 #: modules/johncms/forum/templates/public/components/header.twig:37
@@ -745,19 +745,19 @@ msgstr "Chủ đề"
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:68
 #: modules/johncms/forum/templates/admin/index.twig:54
 msgid "Section"
-msgstr "Mục"
+msgstr "Chuyên mục"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:71
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:120
 #: modules/johncms/forum/templates/admin/hidden-results.twig:72
 msgid "Hidden by"
-msgstr ""
+msgstr "Người ẩn"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:84
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:21
 #: modules/johncms/forum/templates/public/filter-by-author.twig:44
 msgid "Posts"
-msgstr ""
+msgstr "Bài đăng"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:85
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
@@ -771,155 +771,155 @@ msgstr "Các chủ đề"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:115
 msgid "Anybody"
-msgstr ""
+msgstr "Bất kỳ ai"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:57
 msgid "Open in the topic"
-msgstr ""
+msgstr "Mở trong chủ đề"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:58
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:89
 msgid "Only this author"
-msgstr ""
+msgstr "Chỉ tác giả này"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:59
 msgid "Only this topic"
-msgstr ""
+msgstr "Chỉ chủ đề này"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:90
 msgid "Only this section"
-msgstr ""
+msgstr "Chỉ chuyên mục này"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 #: modules/johncms/forum/templates/admin/section-form.twig:149
 msgid "Sections"
-msgstr "Phòng"
+msgstr "Chuyên mục"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 msgid "A folder for other sections; no topics are started in it."
-msgstr ""
+msgstr "Thư mục chứa các chuyên mục khác, không thể tạo chủ đề ở đây."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
 msgid "Members start topics in it."
-msgstr ""
+msgstr "Thành viên có thể tạo chủ đề tại đây."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Common access"
-msgstr "Chung truy cập"
+msgstr "Quyền truy cập chung"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Members write as everywhere on the forum."
-msgstr ""
+msgstr "Thành viên đăng bài như ở những nơi khác trên diễn đàn."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "The author of a new topic becomes its curator."
-msgstr ""
+msgstr "Tác giả của chủ đề mới sẽ phụ trách chủ đề đó."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "The author of a topic can edit its first post at any time, not only while it is the last."
-msgstr ""
+msgstr "Tác giả có thể sửa bài đăng đầu tiên bất cứ lúc nào, kể cả khi bài đó không còn là bài cuối."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Nobody but the moderators writes in it."
-msgstr ""
+msgstr "Chỉ điều hành viên mới có thể đăng bài tại đây."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:92
 #, php-format
 msgid "A post may hold %d files at most, and this one holds %d already."
-msgstr ""
+msgstr "Mỗi bài đăng chứa tối đa %d tập tin. Bài này đã có %d tập tin."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:93
 #, php-format
 msgid "A post may hold %d files at most."
-msgstr ""
+msgstr "Mỗi bài đăng chứa tối đa %d tập tin."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:158
 #, php-format
 msgid "The file %s is larger than %d KB."
-msgstr ""
+msgstr "Tập tin %s vượt quá %d KB."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:162
 #, php-format
 msgid "The file %s was not uploaded completely. Choose it again."
-msgstr ""
+msgstr "Tập tin %s chưa được tải lên đầy đủ. Hãy chọn lại tập tin."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:166
 #, php-format
 msgid "The file %s could not be uploaded. Choose it again."
-msgstr ""
+msgstr "Không thể tải tập tin %s lên. Hãy chọn lại tập tin."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:171
 #, php-format
 msgid "Files of this type cannot be attached: %s."
-msgstr ""
+msgstr "Không thể đính kèm tập tin thuộc loại này: %s."
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:72
 msgid "Only the owner of the structure deletes topics with their section"
-msgstr ""
+msgstr "Chỉ chủ sở hữu cấu trúc diễn đàn mới có thể xóa cả chuyên mục lẫn các chủ đề bên trong"
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:86
 msgid "Choose where what the section holds goes"
-msgstr ""
+msgstr "Chọn nơi chuyển nội dung của chuyên mục đến"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:35
 msgid "You cannot edit posts of higher administration"
-msgstr "Bạn không thể chỉnh sửa bài viết của người sử dụng cấp trên"
+msgstr "Bạn không thể sửa bài đăng của quản trị viên cấp cao hơn"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:43
 msgid "You are trying to change another's post"
-msgstr "Bạn đang cố gắng để thay đổi bài viết của người khác"
+msgstr "Bạn đang cố sửa bài đăng của người khác"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:60
 msgid "Your message not already latest, you cannot change it"
-msgstr "Bài đăng của bạn sẽ chỉnh sửa được trong 1 khoảng thời gian và khi hết khoảng thời gian đó bạn không thể thay đổi nó"
+msgstr "Bạn không thể sửa vì đây không còn là bài đăng cuối cùng"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:64
 msgid "You cannot edit your posts after 5 minutes"
-msgstr "Từ khi bài viết được gửi trong khoảng 5 phút và nếu quá thời hạn bạn không thể chỉnh sửa nó"
+msgstr "Bạn không thể sửa bài đăng sau 5 phút kể từ khi đăng"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:90
 msgid "Choose what the section holds"
-msgstr ""
+msgstr "Chọn loại nội dung của chuyên mục"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:94
 msgid "Choose who writes in the section"
-msgstr ""
+msgstr "Chọn ai có thể đăng bài trong chuyên mục"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:118
 msgid "Choose a section that holds sections, not this one or a section under it"
-msgstr ""
+msgstr "Chọn nơi chứa các chuyên mục con. Không thể chọn chính chuyên mục này hoặc chuyên mục nằm bên dưới nó"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:131
 msgid "The section holds sections: move them out before it can hold topics"
-msgstr ""
+msgstr "Chuyên mục này đang chứa các chuyên mục con. Hãy chuyển chúng đi trước khi dùng chuyên mục này để chứa chủ đề"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:135
 msgid "The section holds topics: move them out before it can hold sections"
-msgstr ""
+msgstr "Chuyên mục này đang chứa các chủ đề. Hãy chuyển chúng đi trước khi dùng chuyên mục này để chứa các chuyên mục con"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:79
 #: modules/johncms/forum/templates/public/topics.twig:39
 msgid "Category Files"
-msgstr "Tập tin thể loại"
+msgstr "Tập tin trong danh mục"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:97
 msgid "Section files"
-msgstr "Tập tin phần"
+msgstr "Tập tin trong chuyên mục"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:115
 #: modules/johncms/forum/templates/public/topic.twig:124
 msgid "Topic Files"
-msgstr "Tập tin chủ đề"
+msgstr "Tập tin trong chủ đề"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:160
 #: modules/johncms/forum/templates/public/files-list.twig:41
 #: modules/johncms/forum/templates/public/files-sections.twig:36
 msgid "New Files"
-msgstr "Các Tập Tin Mới"
+msgstr "Tập tin mới"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:186
 msgid "List of sections"
-msgstr "Danh sách các phần"
+msgstr "Danh sách chuyên mục"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:295
 msgid "Windows applications"
@@ -931,11 +931,11 @@ msgstr "Ứng dụng Java"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:297
 msgid "SIS"
-msgstr ""
+msgstr "SIS"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
 msgid "txt"
-msgstr ""
+msgstr "txt"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
 msgid "Pictures"
@@ -951,7 +951,7 @@ msgstr "Video"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:302
 msgid "MP3"
-msgstr ""
+msgstr "MP3"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:303
 msgid "Other"
@@ -959,23 +959,23 @@ msgstr "Khác"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Communication"
-msgstr ""
+msgstr "Trò chuyện"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Free discussion on any topic"
-msgstr ""
+msgstr "Thảo luận tự do về mọi chủ đề"
 
 #: modules/johncms/forum/src/Install/Installer.php:38
 msgid "Off-topic"
-msgstr ""
+msgstr "Chuyện ngoài lề"
 
 #: modules/johncms/forum/src/Install/Installer.php:39
 msgid "Dating"
-msgstr ""
+msgstr "Làm quen"
 
 #: modules/johncms/forum/src/Install/Installer.php:40
 msgid "Site life"
-msgstr ""
+msgstr "Đời sống trang web"
 
 #: modules/johncms/forum/src/Install/Installer.php:41
 msgid "News"
@@ -983,7 +983,7 @@ msgstr "Tin tức"
 
 #: modules/johncms/forum/src/Install/Installer.php:42
 msgid "Suggestions and wishes"
-msgstr ""
+msgstr "Góp ý và đề xuất"
 
 #: modules/johncms/forum/src/Install/Installer.php:43
 msgid "Miscellaneous"
@@ -991,53 +991,53 @@ msgstr "Linh tinh"
 
 #: modules/johncms/forum/src/Install/Installer.php:64
 msgid "Hello everyone!"
-msgstr ""
+msgstr "Chào mọi người!"
 
 #: modules/johncms/forum/src/Install/Installer.php:100
 msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
-msgstr ""
+msgstr "<p>Chào mừng bạn đến với trang web của chúng tôi :)</p><p>Cùng làm quen nhé!</p>"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:39
 msgid "The section is empty and is deleted for good."
-msgstr ""
+msgstr "Chuyên mục trống và sẽ bị xóa vĩnh viễn."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:43
 msgid "It holds %d topic."
 msgid_plural "It holds %d topics."
-msgstr[0] ""
+msgstr[0] "Chuyên mục chứa %d chủ đề."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:45
 msgid "It holds %d section."
 msgid_plural "It holds %d sections."
-msgstr[0] ""
+msgstr[0] "Chuyên mục chứa %d chuyên mục con."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the topics to"
-msgstr ""
+msgstr "Chuyển chủ đề đến"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the sections to"
-msgstr ""
+msgstr "Chuyển chuyên mục con đến"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "The topics keep their posts and files."
-msgstr ""
+msgstr "Các chủ đề sẽ giữ nguyên bài đăng và tập tin đính kèm."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "They go to the end of the chosen section, with everything in them."
-msgstr ""
+msgstr "Các chuyên mục cùng toàn bộ nội dung sẽ được đưa xuống cuối chuyên mục đích."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:68
 msgid "There is no other section of topics to move them to: add one first."
-msgstr ""
+msgstr "Chưa có chuyên mục khác để chuyển các chủ đề đến. Hãy tạo một chuyên mục chứa chủ đề trước."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:75
 msgid "Delete the topics with the section"
-msgstr ""
+msgstr "Xóa các chủ đề cùng chuyên mục"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:76
 msgid "Their posts, polls and files go too. This cannot be undone."
-msgstr ""
+msgstr "Bài đăng, cuộc thăm dò ý kiến và tập tin cũng sẽ bị xóa. Không thể hoàn tác."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:83
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:41
@@ -1050,19 +1050,19 @@ msgstr ""
 #: modules/johncms/forum/templates/public/new-topic.twig:92
 #: modules/johncms/forum/templates/public/reply-message.twig:65
 msgid "Cancel"
-msgstr "Hủy bỏ"
+msgstr "Hủy"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden posts"
-msgstr ""
+msgstr "Không có bài đăng bị ẩn"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden topics"
-msgstr ""
+msgstr "Không có chủ đề bị ẩn"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:23
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Đổi từ khóa tìm kiếm hoặc đặt lại bộ lọc."
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:37
 #: modules/johncms/forum/templates/admin/hidden-results.twig:73
@@ -1070,40 +1070,40 @@ msgstr ""
 #: modules/johncms/forum/templates/admin/index.twig:58
 #: modules/johncms/forum/templates/admin/index.twig:94
 msgid "Actions"
-msgstr "Các hành động"
+msgstr "Thao tác"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:48
 msgid "Hidden by %s"
-msgstr ""
+msgstr "Người ẩn: %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:70
 #: modules/johncms/forum/templates/admin/index.twig:34
 msgid "Messages"
-msgstr "Tin nhắn"
+msgstr "Bài đăng"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:71
 msgid "Last post"
-msgstr "Bài gửi cuối"
+msgstr "Bài đăng cuối"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:109
 msgid "Found: %s"
-msgstr ""
+msgstr "Tìm thấy: %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:114
 msgid "Delete what is found"
-msgstr ""
+msgstr "Xóa kết quả tìm được"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:30
 msgid "Search the hidden"
-msgstr ""
+msgstr "Tìm trong nội dung đã ẩn"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:31
 msgid "Author or topic"
-msgstr ""
+msgstr "Tác giả hoặc chủ đề"
 
 #: modules/johncms/forum/templates/admin/index.twig:20
 msgid "Settings"
-msgstr "Tùy chọn Thiết lập"
+msgstr "Cài đặt"
 
 #: modules/johncms/forum/templates/admin/index.twig:35
 #: modules/johncms/forum/templates/public/index.twig:27
@@ -1112,24 +1112,24 @@ msgstr "Tập tin"
 
 #: modules/johncms/forum/templates/admin/index.twig:37
 msgid "Hidden posts"
-msgstr "Bài viết được ẩn"
+msgstr "Bài đăng đã ẩn"
 
 #: modules/johncms/forum/templates/admin/index.twig:38
 msgid "Hidden topics"
-msgstr "Chủ đề được ẩn"
+msgstr "Chủ đề đã ẩn"
 
 #: modules/johncms/forum/templates/admin/index.twig:46
 #: modules/johncms/forum/templates/public/index.twig:39
 msgid "The forum has no sections yet"
-msgstr ""
+msgstr "Diễn đàn chưa có chuyên mục"
 
 #: modules/johncms/forum/templates/admin/index.twig:47
 msgid "Start with a category: the sections of the forum go into it."
-msgstr ""
+msgstr "Hãy tạo một danh mục để chứa các chuyên mục của diễn đàn."
 
 #: modules/johncms/forum/templates/admin/index.twig:55
 msgid "Contents"
-msgstr ""
+msgstr "Nội dung"
 
 #: modules/johncms/forum/templates/admin/index.twig:56
 msgid "Access"
@@ -1138,39 +1138,39 @@ msgstr "Truy cập"
 #: modules/johncms/forum/templates/admin/index.twig:57
 #: modules/johncms/forum/templates/admin/section-form.twig:112
 msgid "Order"
-msgstr "Đặt hàng"
+msgstr "Thứ tự"
 
 #: modules/johncms/forum/templates/admin/index.twig:81
 msgid "%d topic"
 msgid_plural "%d topics"
-msgstr[0] ""
+msgstr[0] "%d chủ đề"
 
 #: modules/johncms/forum/templates/admin/index.twig:83
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
+msgstr[0] "%d chuyên mục"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:22
 msgid "%d hidden post"
 msgid_plural "%d hidden posts"
-msgstr[0] ""
+msgstr[0] "%d bài đăng đã ẩn"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:24
 msgid "%d hidden topic"
 msgid_plural "%d hidden topics"
-msgstr[0] ""
+msgstr[0] "%d chủ đề đã ẩn"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:36
 msgid "They are deleted for good with their files. This cannot be undone."
-msgstr ""
+msgstr "Các bài đăng và tập tin đi kèm sẽ bị xóa vĩnh viễn. Không thể hoàn tác."
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:37
 msgid "They are deleted for good with their posts and files. This cannot be undone."
-msgstr ""
+msgstr "Các chủ đề cùng bài đăng và tập tin đi kèm sẽ bị xóa vĩnh viễn. Không thể hoàn tác."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:49
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "Chưa lưu được chuyên mục. Hãy kiểm tra các trường được đánh dấu bên dưới."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:60
 #: modules/johncms/forum/templates/public/new-topic.twig:49
@@ -1183,60 +1183,60 @@ msgstr "Mô tả"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:68
 msgid "Shown under the name of the section on the forum. Optional."
-msgstr ""
+msgstr "Hiển thị dưới tên chuyên mục trên diễn đàn. Không bắt buộc."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:76
 msgid "What the section holds"
-msgstr ""
+msgstr "Nội dung của chuyên mục"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:86
 msgid "Who writes in it"
-msgstr ""
+msgstr "Ai có thể đăng bài"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:98
 msgid "Place in the tree"
-msgstr ""
+msgstr "Vị trí trong cây chuyên mục"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:102
 msgid "Parent section"
-msgstr ""
+msgstr "Chuyên mục cha"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:109
 msgid "The section moves with everything in it and goes to the end of its new parent."
-msgstr ""
+msgstr "Chuyên mục cùng toàn bộ nội dung sẽ được chuyển xuống cuối chuyên mục cha mới."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:114
 msgid "Smaller goes higher. Left empty, the section goes to the end."
-msgstr ""
+msgstr "Số càng nhỏ thì vị trí càng cao. Nếu để trống, chuyên mục sẽ nằm ở cuối."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:122
 #: modules/johncms/forum/templates/public/new-topic.twig:77
 msgid "Search engines"
-msgstr ""
+msgstr "Công cụ tìm kiếm"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:126
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:17
 #: modules/johncms/forum/templates/public/new-topic.twig:84
 msgid "Meta keywords"
-msgstr "Từ khóa mô tả"
+msgstr "Từ khóa meta"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:131
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:24
 #: modules/johncms/forum/templates/public/new-topic.twig:80
 msgid "Meta description"
-msgstr "Thông tin mô tả Meta"
+msgstr "Mô tả meta"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:134
 msgid "Left empty, they are made of the templates in the settings of the forum."
-msgstr ""
+msgstr "Nếu để trống, các giá trị sẽ được lấy từ mẫu trong cài đặt diễn đàn."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:143
 msgid "About the section"
-msgstr ""
+msgstr "Thông tin chuyên mục"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:148
 msgid "Address"
-msgstr ""
+msgstr "Địa chỉ"
 
 #: modules/johncms/forum/templates/admin/settings.twig:34
 msgid "Common settings"
@@ -1244,31 +1244,31 @@ msgstr "Cài đặt chung"
 
 #: modules/johncms/forum/templates/admin/settings.twig:40
 msgid "Show file counters"
-msgstr "Hiển thị số tệp"
+msgstr "Hiển thị số lượng tập tin"
 
 #: modules/johncms/forum/templates/admin/settings.twig:41
 msgid "The number of attached files on the main page of the forum, in its sections and topics."
-msgstr ""
+msgstr "Số tập tin đính kèm hiển thị trên trang chính, trong các chuyên mục và chủ đề của diễn đàn."
 
 #: modules/johncms/forum/templates/admin/settings.twig:45
 msgid "Files in one post"
-msgstr ""
+msgstr "Số tập tin trong mỗi bài đăng"
 
 #: modules/johncms/forum/templates/admin/settings.twig:48
 msgid "How many files may be attached to a post, those already attached counted in."
-msgstr ""
+msgstr "Số tập tin có thể đính kèm trong một bài đăng, kể cả tập tin đã đính kèm."
 
 #: modules/johncms/forum/templates/admin/settings.twig:53
 msgid "Show on home page"
-msgstr "Hiển thị trên trang nhất"
+msgstr "Hiển thị trên trang chủ"
 
 #: modules/johncms/forum/templates/admin/settings.twig:54
 msgid "The latest forum topics in a block of the home page."
-msgstr ""
+msgstr "Hiển thị các chủ đề mới nhất của diễn đàn trong một khối trên trang chủ."
 
 #: modules/johncms/forum/templates/admin/settings.twig:58
 msgid "Number of topics"
-msgstr ""
+msgstr "Số chủ đề"
 
 #: modules/johncms/forum/templates/admin/settings.twig:68
 msgid "Meta tags for the main page"
@@ -1284,7 +1284,7 @@ msgstr "Mô tả diễn đàn"
 
 #: modules/johncms/forum/templates/admin/settings.twig:79
 msgid "Meta tag templates for sections"
-msgstr "Thẻ meta cho lựa chọn"
+msgstr "Mẫu thẻ meta cho chuyên mục"
 
 #: modules/johncms/forum/templates/admin/settings.twig:80
 msgid "Macros available: #name#, #description#"
@@ -1292,19 +1292,19 @@ msgstr "Macro có sẵn: #name#, #description#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:83
 msgid "Used where the section has no keywords or description of its own."
-msgstr ""
+msgstr "Dùng khi chuyên mục chưa có từ khóa hoặc mô tả riêng."
 
 #: modules/johncms/forum/templates/admin/settings.twig:84
 msgid "Section keywords"
-msgstr "Phần từ khóa"
+msgstr "Từ khóa của chuyên mục"
 
 #: modules/johncms/forum/templates/admin/settings.twig:85
 msgid "Section description"
-msgstr "Phần mô tả"
+msgstr "Mô tả chuyên mục"
 
 #: modules/johncms/forum/templates/admin/settings.twig:92
 msgid "Meta tag templates for topics"
-msgstr ""
+msgstr "Mẫu thẻ meta cho chủ đề"
 
 #: modules/johncms/forum/templates/admin/settings.twig:93
 msgid "Macros available: #name#"
@@ -1312,7 +1312,7 @@ msgstr "Macro có sẵn: #name#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:96
 msgid "Used where the topic has no keywords or description of its own."
-msgstr ""
+msgstr "Dùng khi chủ đề chưa có từ khóa hoặc mô tả riêng."
 
 #: modules/johncms/forum/templates/admin/settings.twig:97
 msgid "Topic keywords"
@@ -1324,23 +1324,23 @@ msgstr "Mô tả chủ đề"
 
 #: modules/johncms/forum/templates/admin/settings.twig:100
 msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
-msgstr ""
+msgstr "Mô tả cũng có thể dùng #text#: phần đầu của bài đăng đầu tiên, sau khi bỏ mã, trích dẫn, video và liên kết. Nếu không còn nội dung, tên chủ đề sẽ được dùng."
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "Latest discussions"
-msgstr ""
+msgstr "Thảo luận mới nhất"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "All topics"
-msgstr ""
+msgstr "Tất cả chủ đề"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:14
 msgid "Pinned topic"
-msgstr "Chủ Đề Đã Ghim"
+msgstr "Chủ đề đã ghim"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:15
 msgid "Closed topic"
-msgstr "Chủ đề đã đóng cửa"
+msgstr "Chủ đề đã đóng"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:16
 #: modules/johncms/forum/templates/public/components/topic-row.twig:17
@@ -1349,19 +1349,19 @@ msgstr "Thăm dò ý kiến"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:23
 msgid "Last reply"
-msgstr ""
+msgstr "Phản hồi mới nhất"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:29
 msgid "Replies"
-msgstr ""
+msgstr "Phản hồi"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:37
 msgid "No discussions yet"
-msgstr ""
+msgstr "Chưa có thảo luận"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:38
 msgid "New forum topics will appear here."
-msgstr ""
+msgstr "Các chủ đề mới của diễn đàn sẽ xuất hiện ở đây."
 
 #: modules/johncms/forum/templates/public/change-topic.twig:28
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:57
@@ -1377,19 +1377,19 @@ msgstr "Tiêu đề"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:12
 msgid "Attach files"
-msgstr ""
+msgstr "Đính kèm tập tin"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:16
 msgid "Up to %d files of %d KB each."
-msgstr ""
+msgstr "Tối đa %d tập tin, mỗi tập tin không quá %d KB."
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:18
 msgid "The post holds as many files as it may. Delete one to attach another."
-msgstr ""
+msgstr "Bài đăng đã có số tập tin tối đa. Hãy xóa một tập tin để đính kèm tập tin khác."
 
 #: modules/johncms/forum/templates/public/components/footer.twig:17
 msgid "Users / guests"
-msgstr ""
+msgstr "Thành viên / khách"
 
 #: modules/johncms/forum/templates/public/components/footer.twig:22
 msgid "Forum rules"
@@ -1411,7 +1411,7 @@ msgstr "Lần hoạt động cuối"
 #: modules/johncms/forum/templates/public/search.twig:41
 #: modules/johncms/forum/templates/public/search.twig:90
 msgid "Search the forum"
-msgstr ""
+msgstr "Tìm trong diễn đàn"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited:"
@@ -1429,24 +1429,24 @@ msgstr "Đã xóa"
 
 #: modules/johncms/forum/templates/public/components/message.twig:34
 msgid "Post deleted:"
-msgstr "Bài viết đã xoá"
+msgstr "Bài đăng đã bị xóa:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:36
 msgid "Post restored by:"
-msgstr "Bài được phục hồi bởi:"
+msgstr "Người khôi phục bài đăng:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:39
 #: modules/johncms/forum/templates/public/components/message.twig:41
 msgid "Select for deleting"
-msgstr ""
+msgstr "Chọn để xóa"
 
 #: modules/johncms/forum/templates/public/components/message.twig:53
 msgid "A deleted post"
-msgstr ""
+msgstr "Bài đăng đã xóa"
 
 #: modules/johncms/forum/templates/public/components/message.twig:68
 msgid "Attached files"
-msgstr "Các tập tin đính kèm:"
+msgstr "Tập tin đính kèm"
 
 #: modules/johncms/forum/templates/public/components/message.twig:85
 #: modules/johncms/forum/templates/public/files-list.twig:65
@@ -1455,7 +1455,7 @@ msgstr "Tải xuống"
 
 #: modules/johncms/forum/templates/public/components/message.twig:90
 msgid "Delete the file?"
-msgstr ""
+msgstr "Xóa tập tin?"
 
 #: modules/johncms/forum/templates/public/components/message.twig:116
 #: modules/johncms/forum/templates/public/topic.twig:42
@@ -1472,23 +1472,23 @@ msgstr "Khôi phục"
 
 #: modules/johncms/forum/templates/public/components/message.twig:148
 msgid "Do you really want to delete?"
-msgstr "Bạn có thực sự muốn xóa?"
+msgstr "Bạn có thực sự muốn xóa không?"
 
 #: modules/johncms/forum/templates/public/components/message.twig:149
 msgid "This is the last post of the topic: the topic is deleted with it."
-msgstr ""
+msgstr "Đây là bài đăng cuối cùng còn lại. Xóa bài đăng này cũng sẽ xóa chủ đề."
 
 #: modules/johncms/forum/templates/public/components/move-topic-fields.twig:9
 msgid "New section"
-msgstr "Phần mới"
+msgstr "Chuyên mục mới"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:23
 msgid "Question"
-msgstr ""
+msgstr "Câu hỏi"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:26
 msgid "Up to 200 characters."
-msgstr ""
+msgstr "Tối đa 200 ký tự."
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:32
 msgid "Answers"
@@ -1496,15 +1496,15 @@ msgstr "Những câu trả lời"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:33
 msgid "Two at least, up to 150 characters each. Empty fields are left out."
-msgstr ""
+msgstr "Ít nhất hai phương án, mỗi phương án tối đa 150 ký tự. Các ô trống sẽ được bỏ qua."
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:55
 msgid "Add Answer"
-msgstr "Thêm trả lời"
+msgstr "Thêm phương án trả lời"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:60
 msgid "Delete last"
-msgstr "Xóa mới nhất"
+msgstr "Xóa phương án cuối"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:78
 msgid "Do you really want to delete the answer?"
@@ -1521,7 +1521,7 @@ msgstr "Kết quả"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:44
 msgid "Total votes"
-msgstr "Tổng số bình chọn"
+msgstr "Tổng lượt bình chọn"
 
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:29
 #: modules/johncms/forum/templates/public/new-topic.twig:59
@@ -1529,7 +1529,7 @@ msgstr "Tổng số bình chọn"
 #: modules/johncms/forum/templates/public/topic.twig:304
 #: modules/johncms/forum/templates/public/topic.twig:306
 msgid "Message"
-msgstr "Mặt cười"
+msgstr "Bài đăng"
 
 #: modules/johncms/forum/templates/public/components/post-preview.twig:9
 #: modules/johncms/forum/templates/public/components/post-preview.twig:11
@@ -1539,41 +1539,41 @@ msgstr "Xem trước"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:30
 msgid "No topics yet"
-msgstr ""
+msgstr "Chưa có chủ đề"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:35
 msgid "Subsections of %s"
-msgstr ""
+msgstr "Chuyên mục con của %s"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:56
 #: modules/johncms/forum/templates/public/components/stat.twig:11
 #: modules/johncms/forum/templates/public/topic-list.twig:35
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
+msgstr[0] "%s chủ đề"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:57
 #: modules/johncms/forum/templates/public/components/stat.twig:12
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:10
 msgid "%s post"
 msgid_plural "%s posts"
-msgstr[0] ""
+msgstr[0] "%s bài đăng"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:59
 msgid "Open the section"
-msgstr ""
+msgstr "Mở chuyên mục"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:39
 msgid "No posts here"
-msgstr ""
+msgstr "Không có bài đăng ở đây"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:40
 msgid "The filter by author leaves none of them."
-msgstr ""
+msgstr "Không có bài đăng nào khớp với bộ lọc tác giả."
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:48
 msgid "Delete the chosen posts?"
-msgstr ""
+msgstr "Xóa các bài đăng đã chọn?"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:51
 msgid "Delete selected"
@@ -1581,30 +1581,30 @@ msgstr "Xóa mục đã chọn"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "New posts — to the last page"
-msgstr ""
+msgstr "Đến trang cuối để xem bài đăng mới"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "To the last page"
-msgstr ""
+msgstr "Đến trang cuối"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:16
 #: modules/johncms/forum/templates/public/topic.twig:106
 msgid "Pinned"
-msgstr ""
+msgstr "Đã ghim"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:18
 #: modules/johncms/forum/templates/public/topic.twig:107
 msgid "Closed"
-msgstr ""
+msgstr "Đã đóng"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:27
 msgid "last:"
-msgstr ""
+msgstr "cuối cùng:"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:33
 #: modules/johncms/forum/templates/public/topic.twig:110
 msgid "deleted by %s"
-msgstr ""
+msgstr "đã bị %s xóa"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:48
 #: modules/johncms/forum/templates/public/topic.twig:92
@@ -1613,28 +1613,28 @@ msgstr "Khôi phục chủ đề"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 msgid "Delete the topic for good?"
-msgstr ""
+msgstr "Xóa vĩnh viễn chủ đề?"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 #: modules/johncms/forum/templates/public/topic.twig:265
 msgid "Its posts, poll and files go too. This cannot be undone."
-msgstr ""
+msgstr "Bài đăng, cuộc thăm dò ý kiến và tập tin của chủ đề cũng sẽ bị xóa. Không thể hoàn tác."
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:56
 #: modules/johncms/forum/templates/public/components/topic-row.twig:59
 #: modules/johncms/forum/templates/public/topic.twig:204
 #: modules/johncms/forum/templates/public/topic.twig:264
 msgid "Delete for good"
-msgstr ""
+msgstr "Xóa vĩnh viễn"
 
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:11
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
+msgstr[0] "%s lượt xem"
 
 #: modules/johncms/forum/templates/public/curators.twig:23
 msgid "Curators are chosen among those who write in the topic."
-msgstr ""
+msgstr "Người phụ trách được chọn trong số những thành viên đã đăng bài trong chủ đề."
 
 #: modules/johncms/forum/templates/public/curators.twig:26
 #: modules/johncms/forum/templates/public/filter-by-author.twig:31
@@ -1645,7 +1645,7 @@ msgstr "Quay lại chủ đề"
 
 #: modules/johncms/forum/templates/public/curators.twig:32
 msgid "A curator moderates this topic only."
-msgstr ""
+msgstr "Người phụ trách chỉ điều hành chủ đề này."
 
 #: modules/johncms/forum/templates/public/files-list.twig:26
 #: modules/johncms/forum/templates/public/files-sections.twig:24
@@ -1656,25 +1656,25 @@ msgstr "Tổng số"
 
 #: modules/johncms/forum/templates/public/files-list.twig:63
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/forum/templates/public/files-list.twig:72
 msgid "To topic"
-msgstr "Cho chủ đề"
+msgstr "Đến chủ đề"
 
 #: modules/johncms/forum/templates/public/files-sections.twig:60
 msgid "The files attached to the posts appear here."
-msgstr ""
+msgstr "Các tập tin đính kèm trong bài đăng sẽ xuất hiện ở đây."
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:37
 msgid "Filter will be display posts from selected authors only"
-msgstr "Bộ lọc sẽ được hiển thị chỉ những bài viết của các tác giả bạn chọn"
+msgstr "Bộ lọc chỉ hiển thị bài đăng của các tác giả đã chọn"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:52
 #: modules/johncms/forum/templates/public/topic.twig:132
 #: modules/johncms/forum/templates/public/topic.twig:180
 msgid "Cancel Filter"
-msgstr "Huỷ bộ lọc"
+msgstr "Bỏ bộ lọc"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:54
 msgid "Filter"
@@ -1682,7 +1682,7 @@ msgstr "Lọc"
 
 #: modules/johncms/forum/templates/public/index.twig:17
 msgid "Ask questions, share your experience, and join the discussions."
-msgstr ""
+msgstr "Hãy đặt câu hỏi, chia sẻ kinh nghiệm và tham gia thảo luận."
 
 #: modules/johncms/forum/templates/public/move-topic.twig:26
 #: modules/johncms/forum/templates/public/topic.twig:241
@@ -1691,36 +1691,36 @@ msgstr "Di chuyển"
 
 #: modules/johncms/forum/templates/public/move-topic.twig:30
 msgid "There is no other section of topics to move it to."
-msgstr ""
+msgstr "Không có chuyên mục chứa chủ đề nào khác để chuyển đến."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:24
 msgid "In the section"
-msgstr ""
+msgstr "Trong chuyên mục"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:52
 msgid "From 3 to 200 characters, not repeating a topic of this section."
-msgstr ""
+msgstr "Từ 3 đến 200 ký tự và không trùng tên chủ đề khác trong chuyên mục."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:78
 msgid "Left empty, the templates of the forum settings are used."
-msgstr ""
+msgstr "Nếu để trống, các mẫu trong cài đặt diễn đàn sẽ được dùng."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:100
 msgid "Create topic"
-msgstr ""
+msgstr "Tạo chủ đề"
 
 #: modules/johncms/forum/templates/public/reply-message.twig:68
 #: modules/johncms/forum/templates/public/topic.twig:317
 msgid "Write"
-msgstr "Soạn thảo"
+msgstr "Đăng bài"
 
 #: modules/johncms/forum/templates/public/search.twig:30
 msgid "Found"
-msgstr ""
+msgstr "Tìm thấy"
 
 #: modules/johncms/forum/templates/public/search.twig:49
 msgid "Search in the topic names"
-msgstr "Tìm kiếm trong chủ đề"
+msgstr "Tìm trong tên chủ đề"
 
 #: modules/johncms/forum/templates/public/search.twig:70
 msgid "Go to Topic"
@@ -1728,47 +1728,47 @@ msgstr "Tới chủ đề"
 
 #: modules/johncms/forum/templates/public/search.twig:83
 msgid "Your search did not match any results"
-msgstr "Tìm kiếm của bạn không phù hợp"
+msgstr "Không tìm thấy kết quả phù hợp"
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the posts."
-msgstr ""
+msgstr "Thử từ khóa khác hoặc tìm trong bài đăng."
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the topic names."
-msgstr ""
+msgstr "Thử từ khóa khác hoặc tìm trong tên chủ đề."
 
 #: modules/johncms/forum/templates/public/search.twig:91
 msgid "Over the posts or the names of the topics, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "Tìm trong bài đăng hoặc tên chủ đề, không phân biệt chữ hoa hay chữ thường. Nhập từ 4 đến 64 ký tự. Kết quả phù hợp nhất hiển thị trước."
 
 #: modules/johncms/forum/templates/public/search.twig:97
 msgid "Search History"
-msgstr "Tìm kiếm lịch sử"
+msgstr "Lịch sử tìm kiếm"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Do you really want to clear the search history?"
-msgstr "Bạn có thực sự muốn xóa lịch sử tìm kiếm?"
+msgstr "Bạn có muốn xóa sạch lịch sử tìm kiếm không?"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Clear"
-msgstr "Xoá"
+msgstr "Xóa sạch"
 
 #: modules/johncms/forum/templates/public/search.twig:105
 msgid "Clear history"
-msgstr "Xóa lịch sử"
+msgstr "Xóa sạch lịch sử"
 
 #: modules/johncms/forum/templates/public/section.twig:26
 msgid "Section Files"
-msgstr "Tập tin phần"
+msgstr "Tập tin trong chuyên mục"
 
 #: modules/johncms/forum/templates/public/section.twig:38
 msgid "There are no sections in this category"
-msgstr "Trong thể loại này không có phân vùng"
+msgstr "Danh mục này không có chuyên mục"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 msgid "Mark every topic as read?"
-msgstr ""
+msgstr "Đánh dấu tất cả chủ đề là đã đọc?"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 #: modules/johncms/forum/templates/public/topic-list.twig:26
@@ -1777,7 +1777,7 @@ msgstr "Đánh dấu là đã đọc"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:45
 msgid "Hours"
-msgstr ""
+msgstr "Giờ"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:47
 msgid "Show period"
@@ -1785,7 +1785,7 @@ msgstr "Hiển thị thời gian"
 
 #: modules/johncms/forum/templates/public/topic.twig:50
 msgid "Actions with topic"
-msgstr "Hành động với chủ đề"
+msgstr "Thao tác với chủ đề"
 
 #: modules/johncms/forum/templates/public/topic.twig:59
 msgid "Move Topic"
@@ -1793,27 +1793,27 @@ msgstr "Di chuyển chủ đề"
 
 #: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Unfix Topic"
-msgstr "Tháo chủ đề"
+msgstr "Bỏ ghim chủ đề"
 
 #: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Pin Topic"
-msgstr "Pin Chủ Đề"
+msgstr "Ghim chủ đề"
 
 #: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Open Topic"
-msgstr "Mở cửa chủ đề"
+msgstr "Mở lại chủ đề"
 
 #: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Close Topic"
-msgstr "Đóng cửa chủ đề"
+msgstr "Đóng chủ đề"
 
 #: modules/johncms/forum/templates/public/topic.twig:70
 msgid "Curators of the Topic"
-msgstr "Giám tuyển chủ đề"
+msgstr "Người phụ trách chủ đề"
 
 #: modules/johncms/forum/templates/public/topic.twig:129
 msgid "Filter by author is activated"
-msgstr "Bộ lọc của tác giả được kích hoạt"
+msgstr "Đã bật bộ lọc theo tác giả"
 
 #: modules/johncms/forum/templates/public/topic.twig:191
 #: modules/johncms/forum/templates/public/visitors.twig:28
@@ -1823,39 +1823,39 @@ msgstr "Ai đang ở đây"
 #: modules/johncms/forum/templates/public/topic.twig:199
 #: modules/johncms/forum/templates/public/topic.twig:259
 msgid "Hide"
-msgstr "Ẩn đi"
+msgstr "Ẩn"
 
 #: modules/johncms/forum/templates/public/topic.twig:205
 msgid "Its files go too. This cannot be undone."
-msgstr ""
+msgstr "Các tập tin đính kèm cũng sẽ bị xóa. Không thể hoàn tác."
 
 #: modules/johncms/forum/templates/public/topic.twig:250
 msgid "Delete the topic?"
-msgstr ""
+msgstr "Xóa chủ đề?"
 
 #: modules/johncms/forum/templates/public/topic.twig:273
 msgid "Do you really want to delete a poll?"
-msgstr "Bạn có thực sự muốn cuộc thăm dò này?"
+msgstr "Bạn có muốn xóa cuộc thăm dò ý kiến không?"
 
 #: modules/johncms/forum/templates/public/topic.twig:299
 msgid "Do not answer this post"
-msgstr ""
+msgstr "Hủy trả lời"
 
 #: modules/johncms/forum/templates/public/topic.twig:324
 msgid "The topic is closed: no new posts."
-msgstr ""
+msgstr "Chủ đề đã đóng và không nhận bài đăng mới."
 
 #: modules/johncms/forum/templates/public/topic.twig:328
 msgid "Sign in to answer in the topic."
-msgstr ""
+msgstr "Đăng nhập để trả lời trong chủ đề."
 
 #: modules/johncms/forum/templates/public/topics.twig:56
 msgid "No topics in this section"
-msgstr "Không có bài viết trong chuyên mục này!"
+msgstr "Chuyên mục này chưa có chủ đề"
 
 #: modules/johncms/forum/templates/public/topics.twig:57
 msgid "Start the first one."
-msgstr ""
+msgstr "Hãy tạo chủ đề đầu tiên."
 
 #: modules/johncms/forum/templates/public/visitors.twig:29
 #: modules/johncms/forum/templates/public/visitors.twig:33

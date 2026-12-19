@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionAvailability.php:44
 #: modules/johncms/news/src/Application/Middleware/NewsAvailabilityMiddleware.php:22
@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:51
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:61
 msgid "News is unavailable until system:update completes."
-msgstr ""
+msgstr "Chưa thể xem tin tức cho đến khi system:update hoàn tất."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
@@ -39,24 +39,24 @@ msgstr "Tin tức"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:35
 msgid "Page title"
-msgstr "Tiêu đề Trang"
+msgstr "Tiêu đề trang"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:39
 msgid "Left empty, the title is made of the template in the settings of the news."
-msgstr ""
+msgstr "Nếu để trống, tiêu đề sẽ được tạo theo mẫu trong cài đặt tin tức."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:43
 msgid "Meta description"
-msgstr "Thông tin mô tả Meta"
+msgstr "Mô tả meta"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:47
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:55
 msgid "Left empty, they are made of the template in the settings of the news."
-msgstr ""
+msgstr "Nếu để trống, các trường này sẽ được điền theo mẫu trong cài đặt tin tức."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:51
 msgid "Meta keywords"
-msgstr "Từ khóa mô tả"
+msgstr "Từ khóa meta"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:59
 msgid "Tags"
@@ -64,51 +64,51 @@ msgstr "Thẻ"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:73
 msgid "News item"
-msgstr ""
+msgstr "Bản tin"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:75
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:76
 msgid "Add news"
-msgstr ""
+msgstr "Thêm bản tin"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:77
 msgid "Edit news"
-msgstr ""
+msgstr "Chỉnh sửa bản tin"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:78
 msgid "Delete news"
-msgstr ""
+msgstr "Xóa bản tin"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:82
 msgid "Content"
-msgstr ""
+msgstr "Nội dung"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:83
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:84
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:85
 msgid "SEO"
-msgstr ""
+msgstr "SEO"
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:34
 msgid "Choose an upvote or a downvote."
-msgstr ""
+msgstr "Chọn thích hoặc không thích."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:50
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:325
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
 msgid "The requested article or section is not available."
-msgstr ""
+msgstr "Bài viết hoặc chuyên mục bạn yêu cầu không có sẵn."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:244
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:32
 msgid "The news collection is missing. Run system:update."
-msgstr ""
+msgstr "Không tìm thấy bộ sưu tập tin tức. Hãy chạy system:update."
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:63
 msgid "ERROR: Can not write file `news.local.php`"
-msgstr ""
+msgstr "LỖI: Không thể ghi tệp `news.local.php`"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:66
 msgid "Settings saved!"
@@ -120,7 +120,7 @@ msgstr "Cài đặt"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:83
 msgid "News settings"
-msgstr ""
+msgstr "Cài đặt tin tức"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 msgid "Search by tags"
@@ -133,7 +133,7 @@ msgstr "Tìm kiếm"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Enter a tag"
-msgstr " Nhập thẻ tags"
+msgstr "Nhập thẻ"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Search query"
@@ -141,131 +141,131 @@ msgstr "Truy vấn tìm kiếm"
 
 #: modules/johncms/news/src/Application/Controllers/VoteController.php:26
 msgid "Your vote is accepted"
-msgstr "Phiếu bầu của bạn được chấp nhận"
+msgstr "Đã ghi nhận lượt bình chọn của bạn"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:24
 msgid "News archive"
-msgstr "Tin tức lưu trữ"
+msgstr "Kho lưu trữ tin tức"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:39
 msgid "Write the news"
-msgstr ""
+msgstr "Viết bản tin"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:37
 msgid "Delete the comments of other people"
-msgstr ""
+msgstr "Xóa bình luận của người khác"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:44
 msgid "Comment on the news"
-msgstr ""
+msgstr "Bình luận về tin tức"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:48
 msgid "Vote on the news"
-msgstr ""
+msgstr "Bình chọn cho bản tin"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:54
 msgid "Manage the news"
-msgstr ""
+msgstr "Quản lý tin tức"
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:44
 msgid "You are not allowed to comment on the news."
-msgstr ""
+msgstr "Bạn không có quyền bình luận về tin tức."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:54
 msgid "You are not allowed to vote on the news."
-msgstr ""
+msgstr "Bạn không có quyền bình chọn cho bản tin."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:64
 msgid "You are not allowed to delete this comment."
-msgstr ""
+msgstr "Bạn không có quyền xóa bình luận này."
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Site news"
-msgstr ""
+msgstr "Tin tức trang web"
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Announcements"
-msgstr ""
+msgstr "Thông báo"
 
 #: modules/johncms/news/src/Install/Installer.php:59
 msgid "Welcome to the site!"
-msgstr ""
+msgstr "Chào mừng bạn đến với trang web!"
 
 #: modules/johncms/news/src/Install/Installer.php:60
 msgid "<p>We are glad to welcome you to our site.</p>"
-msgstr ""
+msgstr "<p>Rất vui được chào đón bạn đến với trang web của chúng tôi.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:61
 msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
-msgstr ""
+msgstr "<p>Rất vui được chào đón bạn đến với trang web của chúng tôi. Tại đây, bạn có thể đọc tin tức mới nhất, tìm tài liệu hữu ích và tham gia các cuộc thảo luận sôi nổi.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:66
 msgid "The site is launched"
-msgstr ""
+msgstr "Trang web đã ra mắt"
 
 #: modules/johncms/news/src/Install/Installer.php:67
 msgid "<p>Our site is officially open to visitors.</p>"
-msgstr ""
+msgstr "<p>Trang web của chúng tôi đã chính thức mở cửa đón khách truy cập.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:68
 msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
-msgstr ""
+msgstr "<p>Trang web của chúng tôi đã chính thức mở cửa đón khách truy cập. Hãy theo dõi các bản cập nhật, còn nhiều điều thú vị đang chờ bạn!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:73
 msgid "Site rules"
-msgstr ""
+msgstr "Nội quy trang web"
 
 #: modules/johncms/news/src/Install/Installer.php:74
 msgid "<p>We ask all members to read the rules.</p>"
-msgstr ""
+msgstr "<p>Vui lòng đọc nội quy trang web.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:75
 msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
-msgstr ""
+msgstr "<p>Vui lòng đọc nội quy trang web. Hãy tôn trọng nhau, tránh lời lẽ thô lỗ và không gửi nội dung rác. Ban quản trị có quyền gỡ nội dung vi phạm nội quy.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:80
 msgid "Maintenance"
-msgstr ""
+msgstr "Bảo trì"
 
 #: modules/johncms/news/src/Install/Installer.php:81
 msgid "<p>The scheduled maintenance is complete.</p>"
-msgstr ""
+msgstr "<p>Công việc bảo trì theo lịch đã hoàn tất.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:82
 msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
-msgstr ""
+msgstr "<p>Công việc bảo trì theo lịch đã hoàn tất. Mọi tính năng của trang web đều hoạt động bình thường. Cảm ơn bạn đã kiên nhẫn chờ đợi!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:103
 msgid "<p>Great news! Glad to see the site up and running.</p>"
-msgstr ""
+msgstr "<p>Tin vui quá! Thật vui khi thấy trang web đã hoạt động.</p>"
 
 #: modules/johncms/news/templates/admin/settings.twig:41
 msgid "The settings are not saved: check the fields marked below."
-msgstr ""
+msgstr "Chưa lưu được cài đặt. Hãy kiểm tra các trường được đánh dấu bên dưới."
 
 #: modules/johncms/news/templates/admin/settings.twig:50
 msgid "Home page settings"
-msgstr "Thiết lập trang chủ"
+msgstr "Cài đặt trang chủ"
 
 #: modules/johncms/news/templates/admin/settings.twig:57
 msgid "Show on home page"
-msgstr "Hiển thị trên trang nhất"
+msgstr "Hiển thị trên trang chủ"
 
 #: modules/johncms/news/templates/admin/settings.twig:58
 msgid "The latest articles in a block of the home page."
-msgstr ""
+msgstr "Hiển thị các bài viết mới nhất trong một khối trên trang chủ."
 
 #: modules/johncms/news/templates/admin/settings.twig:63
 msgid "Quantity of news"
-msgstr "Số tin tức"
+msgstr "Số bản tin"
 
 #: modules/johncms/news/templates/admin/settings.twig:66
 msgid "articles"
-msgstr ""
+msgstr "bài viết"
 
 #: modules/johncms/news/templates/admin/settings.twig:69
 msgid "From %d to %d"
-msgstr ""
+msgstr "Từ %d đến %d"
 
 #: modules/johncms/news/templates/admin/settings.twig:72
 msgid "How many days to show?"
@@ -277,11 +277,11 @@ msgstr "ngày"
 
 #: modules/johncms/news/templates/admin/settings.twig:78
 msgid "An article older than this leaves the block. 0 - always display."
-msgstr ""
+msgstr "Bài viết cũ hơn số ngày này sẽ không còn xuất hiện trong khối. Nhập 0 để luôn hiển thị."
 
 #: modules/johncms/news/templates/admin/settings.twig:86
 msgid "The main page of the news"
-msgstr ""
+msgstr "Trang chính của mục tin tức"
 
 #: modules/johncms/news/templates/admin/settings.twig:89
 msgid "Module name"
@@ -289,11 +289,11 @@ msgstr "Tên mô-đun"
 
 #: modules/johncms/news/templates/admin/settings.twig:91
 msgid "Short description"
-msgstr ""
+msgstr "Mô tả ngắn"
 
 #: modules/johncms/news/templates/admin/settings.twig:94
 msgid "Plain text of a sentence or two under the heading of the news on their main page."
-msgstr ""
+msgstr "Một hoặc hai câu văn bản đơn giản bên dưới tiêu đề trên trang chính của mục tin tức."
 
 #: modules/johncms/news/templates/admin/settings.twig:96
 #: modules/johncms/news/templates/admin/settings.twig:110
@@ -309,15 +309,15 @@ msgstr "Mô tả"
 
 #: modules/johncms/news/templates/admin/settings.twig:104
 msgid "Meta tag templates for sections"
-msgstr "Thẻ meta cho lựa chọn"
+msgstr "Mẫu thẻ meta cho chuyên mục"
 
 #: modules/johncms/news/templates/admin/settings.twig:105
 msgid "%s is replaced with the name of the section"
-msgstr ""
+msgstr "%s được thay bằng tên chuyên mục"
 
 #: modules/johncms/news/templates/admin/settings.twig:108
 msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
-msgstr ""
+msgstr "Tiêu đề luôn được tạo theo mẫu. Từ khóa và mô tả cũng lấy theo mẫu nếu chuyên mục chưa có từ khóa hoặc mô tả riêng."
 
 #: modules/johncms/news/templates/admin/settings.twig:109
 #: modules/johncms/news/templates/admin/settings.twig:123
@@ -326,21 +326,21 @@ msgstr "Tiêu đề"
 
 #: modules/johncms/news/templates/admin/settings.twig:118
 msgid "Meta tag templates for articles"
-msgstr "Thẻ meta cho bài viết"
+msgstr "Mẫu thẻ meta cho bài viết"
 
 #: modules/johncms/news/templates/admin/settings.twig:119
 msgid "%s is replaced with the name of the article"
-msgstr ""
+msgstr "%s được thay bằng tên bài viết"
 
 #: modules/johncms/news/templates/admin/settings.twig:122
 msgid "Used where the article has no title, keywords or description of its own."
-msgstr ""
+msgstr "Dùng khi bài viết không có tiêu đề, từ khóa hoặc mô tả riêng."
 
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/index.twig:61
 #: modules/johncms/news/templates/public/search.twig:32
 msgid "All news"
-msgstr ""
+msgstr "Tất cả tin tức"
 
 #: modules/johncms/news/templates/homepage/latest.twig:13
 #: modules/johncms/news/templates/public/components/article-row.twig:24
@@ -370,21 +370,21 @@ msgstr "Đánh giá"
 #: modules/johncms/news/templates/homepage/latest.twig:32
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "No news yet"
-msgstr ""
+msgstr "Chưa có tin tức"
 
 #: modules/johncms/news/templates/homepage/latest.twig:33
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "Published news will appear here."
-msgstr ""
+msgstr "Các bản tin đã xuất bản sẽ xuất hiện ở đây."
 
 #: modules/johncms/news/templates/public/article.twig:18
 msgid "published %s"
-msgstr ""
+msgstr "đăng ngày %s"
 
 #: modules/johncms/news/templates/public/article.twig:19
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
+msgstr[0] "%s lượt xem"
 
 #: modules/johncms/news/templates/public/article.twig:36
 msgid "Tags:"
@@ -396,15 +396,15 @@ msgstr "Chỉnh sửa"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Like"
-msgstr ""
+msgstr "Thích"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Dislike"
-msgstr ""
+msgstr "Không thích"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Loading..."
-msgstr ""
+msgstr "Đang tải…"
 
 #: modules/johncms/news/templates/public/article.twig:78
 msgid "Author"
@@ -412,54 +412,54 @@ msgstr "Tác giả"
 
 #: modules/johncms/news/templates/public/article.twig:97
 msgid "On the site since"
-msgstr ""
+msgstr "Tham gia từ"
 
 #: modules/johncms/news/templates/public/article.twig:109
 msgid "Read also"
-msgstr ""
+msgstr "Đọc thêm"
 
 #: modules/johncms/news/templates/public/article.twig:115
 msgid "Popular"
-msgstr ""
+msgstr "Phổ biến"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:8
 msgid "Publications"
-msgstr ""
+msgstr "Bài đăng"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:13
 msgid "updated %s"
-msgstr ""
+msgstr "cập nhật ngày %s"
 
 #: modules/johncms/news/templates/public/index.twig:20
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
+msgstr[0] "%d chuyên mục"
 
 #: modules/johncms/news/templates/public/index.twig:22
 #: modules/johncms/news/templates/public/search.twig:22
 msgid "%d publication"
 msgid_plural "%d publications"
-msgstr[0] ""
+msgstr[0] "%d bài đăng"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Subsections"
-msgstr ""
+msgstr "Chuyên mục con"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Sections"
-msgstr "Phòng"
+msgstr "Chuyên mục"
 
 #: modules/johncms/news/templates/public/index.twig:47
 msgid "Search news…"
-msgstr ""
+msgstr "Tìm tin tức…"
 
 #: modules/johncms/news/templates/public/index.twig:52
 msgid "Admin panel"
-msgstr "Bảng Quản Trị"
+msgstr "Bảng quản trị"
 
 #: modules/johncms/news/templates/public/index.twig:61
 msgid "Section news"
-msgstr ""
+msgstr "Tin tức trong chuyên mục"
 
 #: modules/johncms/news/templates/public/search.twig:48
 msgid "The search didn't yield any results."

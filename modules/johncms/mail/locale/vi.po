@@ -11,11 +11,11 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:27
 msgid "User blocked successfully"
-msgstr ""
+msgstr "Đã chặn thành viên"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:23
 #: modules/johncms/mail/src/Application/Controllers/ChatController.php:200
@@ -38,7 +38,7 @@ msgstr "Tin nhắn"
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:28
 #: modules/johncms/mail/templates/public/components/nav.twig:10
 msgid "Blacklist"
-msgstr "Danh sách đen"
+msgstr "Danh sách chặn"
 
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:34
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:35
@@ -48,27 +48,27 @@ msgstr "Tập tin"
 
 #: modules/johncms/mail/src/Application/Controllers/UnblockUserController.php:25
 msgid "User unblocked successfully"
-msgstr ""
+msgstr "Đã bỏ chặn thành viên"
 
 #: modules/johncms/mail/src/Application/Exceptions/ChangeMessageException.php:19
 msgid "A message can be changed only within a day after it was sent."
-msgstr ""
+msgstr "Bạn chỉ có thể chỉnh sửa tin nhắn trong vòng một ngày kể từ khi gửi."
 
 #: modules/johncms/mail/src/Application/Middlewares/MailAvailabilityMiddleware.php:34
 msgid "Messages are unavailable until the site update completes."
-msgstr ""
+msgstr "Tin nhắn sẽ khả dụng sau khi trang web cập nhật xong."
 
 #: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:135
 msgid "Today"
-msgstr ""
+msgstr "Hôm nay"
 
 #: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:136
 msgid "Yesterday"
-msgstr ""
+msgstr "Hôm qua"
 
 #: modules/johncms/mail/src/Application/UseCases/BlockUserUseCase.php:27
 msgid "You cannot block yourself"
-msgstr ""
+msgstr "Bạn không thể tự chặn mình"
 
 #: modules/johncms/mail/src/Application/UseCases/ChangeChatUseCase.php:70
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:56
@@ -79,7 +79,7 @@ msgstr "Tin nhắn không được để trống"
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:60
 #, php-format
 msgid "The message is too long: at most %d characters."
-msgstr ""
+msgstr "Tin nhắn quá dài. Tối đa %d ký tự."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:46
 msgid "Access forbidden"
@@ -87,7 +87,7 @@ msgstr "Truy cập bị từ chối"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:51
 msgid "User does not exists"
-msgstr "Người dùng không tồn tại"
+msgstr "Thành viên không tồn tại"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:64
 msgid "You cannot send messages to yourself"
@@ -96,15 +96,15 @@ msgstr "Bạn không thể gửi tin nhắn cho chính mình"
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:70
 #, php-format
 msgid "You cannot add the message so often. Please, wait %d sec."
-msgstr "Bạn không thể thêm những tin nhắn vì vậy thường. Xin vui lòng, chờ %d giây."
+msgstr "Bạn đang gửi tin nhắn quá nhanh. Hãy đợi %d giây."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:77
 msgid "The user at your ignore list. Sending the message is impossible."
-msgstr "Những người bạn danh sách bỏ qua. Gửi các tin nhắn là không thể."
+msgstr "Bạn không thể gửi tin nhắn vì đã chặn thành viên này."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:80
 msgid "The user added you in the ignore list. Sending the message isn't possible."
-msgstr "Các người dùng thêm bạn trong danh sách bỏ qua. Gửi các tin nhắn không thể."
+msgstr "Bạn không thể gửi tin nhắn vì thành viên này đã chặn bạn."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:97
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:107
@@ -113,59 +113,59 @@ msgstr "Lỗi tải lên tập tin"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:101
 msgid "The size of the file exceeds the maximum allowable upload"
-msgstr "Kích thước của các tập tin vượt quá tối đa cho phép lên"
+msgstr "Tập tin vượt quá dung lượng tải lên tối đa"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:139
 msgid "This user only accepts messages from people they already have a conversation with."
-msgstr ""
+msgstr "Thành viên này chỉ nhận tin nhắn từ những người đã trò chuyện với họ."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:149
 msgid "It is forbidden to upload files without a name"
-msgstr "Nó bị cấm để tải dữ liệu lên mà không có một cái tên"
+msgstr "Không thể tải lên tập tin không có tên"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:153
 msgid "It is forbidden to upload files without extension"
-msgstr "Nó bị cấm để tải dữ liệu lên mà không có mở rộng"
+msgstr "Không thể tải lên tập tin không có phần mở rộng"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:158
 #, php-format
 msgid "Files of this type cannot be attached. Allowed: %s."
-msgstr ""
+msgstr "Không thể đính kèm tập tin thuộc loại này. Các loại được phép: %s."
 
 #: modules/johncms/mail/templates/public/blocklist.twig:23
 msgid "Blocked since %s"
-msgstr ""
+msgstr "Đã chặn từ %s"
 
 #: modules/johncms/mail/templates/public/blocklist.twig:41
 msgid "Nobody is blocked"
-msgstr ""
+msgstr "Không có thành viên nào bị chặn"
 
 #: modules/johncms/mail/templates/public/blocklist.twig:42
 msgid "A blocked user cannot write to you. Block someone from the menu of your conversation with them."
-msgstr ""
+msgstr "Thành viên bị chặn không thể nhắn tin cho bạn. Bạn có thể chặn họ trong menu cuộc trò chuyện."
 
 #: modules/johncms/mail/templates/public/blocklist.twig:32
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:99
 msgid "Unblock"
-msgstr "Mở khóa"
+msgstr "Bỏ chặn"
 
 #: modules/johncms/mail/templates/public/chat.twig:29
 msgid "Error sending message"
-msgstr ""
+msgstr "Không thể gửi tin nhắn"
 
 #: modules/johncms/mail/templates/public/chat.twig:30
 msgid "The change was not saved. Try again."
-msgstr ""
+msgstr "Chưa lưu được thay đổi. Hãy thử lại."
 
 #: modules/johncms/mail/templates/public/chat.twig:31
 msgid "Conversations"
-msgstr ""
+msgstr "Cuộc trò chuyện"
 
 #: modules/johncms/mail/templates/public/chat.twig:35
 #: modules/johncms/mail/templates/public/chat.twig:36
 msgid "Find a conversation"
-msgstr ""
+msgstr "Tìm cuộc trò chuyện"
 
 #: modules/johncms/mail/templates/public/chat.twig:38
 #: modules/johncms/mail/templates/public/chat.twig:40
@@ -177,52 +177,52 @@ msgstr "Tin nhắn mới"
 
 #: modules/johncms/mail/templates/public/chat.twig:63
 msgid "Select a conversation"
-msgstr ""
+msgstr "Chọn cuộc trò chuyện"
 
 #: modules/johncms/mail/templates/public/chat.twig:64
 msgid "Pick someone on the left or start a new conversation."
-msgstr ""
+msgstr "Chọn một người trong danh sách bên trái hoặc bắt đầu cuộc trò chuyện mới."
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:14
 msgid "Remove from blacklist"
-msgstr ""
+msgstr "Xóa khỏi danh sách chặn"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:14
 msgid "Add to blacklist"
-msgstr ""
+msgstr "Thêm vào danh sách chặn"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:17
 msgid "Remove %s from the blacklist?"
-msgstr ""
+msgstr "Bỏ chặn %s?"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:17
 msgid "Add %s to the blacklist?"
-msgstr ""
+msgstr "Chặn %s?"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:18
 msgid "They will be able to write to you again."
-msgstr ""
+msgstr "Thành viên này sẽ có thể nhắn tin cho bạn trở lại."
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:18
 msgid "They will not be able to write to you, and you will not be able to write to them until you unblock them."
-msgstr ""
+msgstr "Hai bên sẽ không thể nhắn tin cho nhau cho đến khi bạn bỏ chặn thành viên này."
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
 msgid "Block"
-msgstr "Danh sách bỏ qua"
+msgstr "Chặn"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:10
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:13
 msgid "All conversations"
-msgstr ""
+msgstr "Tất cả cuộc trò chuyện"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:17
 msgid "To whom"
-msgstr ""
+msgstr "Người nhận"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:21
 msgid "Start typing a name"
-msgstr ""
+msgstr "Nhập tên để tìm"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:22
 msgid "Search"
@@ -230,74 +230,74 @@ msgstr "Tìm kiếm"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:23
 msgid "You:"
-msgstr ""
+msgstr "Bạn:"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:25
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:21
 msgid "Message deleted"
-msgstr "Đã xóa thư"
+msgstr "Đã xóa tin nhắn"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:29
 msgid "File"
-msgstr ""
+msgstr "Tập tin"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:34
 msgid "unread"
-msgstr ""
+msgstr "chưa đọc"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:37
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:38
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:38
 msgid "Read"
-msgstr ""
+msgstr "Đã đọc"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:37
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:38
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:38
 msgid "Sent"
-msgstr "Hộp thư đã gửi"
+msgstr "Đã gửi"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "Không tìm thấy kết quả"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:52
 msgid "No conversations yet"
-msgstr ""
+msgstr "Chưa có cuộc trò chuyện"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:53
 msgid "Messages you send and receive will appear here."
-msgstr ""
+msgstr "Tin nhắn bạn gửi và nhận sẽ xuất hiện ở đây."
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:58
 msgid "Pages of conversations"
-msgstr ""
+msgstr "Các trang danh sách cuộc trò chuyện"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:61
 msgid "Newer"
-msgstr ""
+msgstr "Mới hơn"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:66
 msgid "Older"
-msgstr ""
+msgstr "Cũ hơn"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:12
 msgid "New messages"
-msgstr ""
+msgstr "Tin nhắn mới"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:34
 msgid "edited"
-msgstr ""
+msgstr "đã chỉnh sửa"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:44
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:32
 msgid "Actions"
-msgstr "Các hành động"
+msgstr "Thao tác"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:57
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:118
 msgid "Message"
-msgstr "Mặt cười"
+msgstr "Tin nhắn"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:59
 msgid "Save"
@@ -305,7 +305,7 @@ msgstr "Lưu"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:63
 msgid "Delete the message?"
-msgstr ""
+msgstr "Xóa tin nhắn này?"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:66
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:72
@@ -314,19 +314,19 @@ msgstr "Xóa"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:71
 msgid "Who should the message and its attachments be deleted for?"
-msgstr ""
+msgstr "Bạn muốn xóa tin nhắn và tập tin đính kèm ở phía nào?"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:71
 msgid "The message and its attachments will be removed from your chat."
-msgstr ""
+msgstr "Tin nhắn và tập tin đính kèm sẽ biến mất khỏi cuộc trò chuyện của bạn."
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:72
 msgid "Just me"
-msgstr ""
+msgstr "Chỉ phía tôi"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:74
 msgid "Both participants"
-msgstr ""
+msgstr "Cả hai bên"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:24
 msgid "Online"
@@ -334,7 +334,7 @@ msgstr "Trực tuyến"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:26
 msgid "Last visit: %s"
-msgstr ""
+msgstr "Truy cập lần cuối: %s"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:38
 msgid "Profile"
@@ -342,65 +342,65 @@ msgstr "Hồ sơ"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:47
 msgid "Clear the conversation?"
-msgstr ""
+msgstr "Xóa sạch cuộc trò chuyện?"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:50
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:55
 msgid "Clear messages"
-msgstr "Rõ ràng tin nhắn"
+msgstr "Xóa sạch tin nhắn"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:54
 msgid "The messages will disappear only for you; %s keeps them."
-msgstr ""
+msgstr "Tin nhắn chỉ biến mất ở phía bạn. %s vẫn giữ được các tin nhắn này."
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:65
 msgid "Earlier messages"
-msgstr ""
+msgstr "Tin nhắn trước đó"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:71
 msgid "No messages yet. Say hello!"
-msgstr ""
+msgstr "Chưa có tin nhắn. Hãy gửi lời chào!"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:74
 msgid "Later messages"
-msgstr ""
+msgstr "Tin nhắn sau đó"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:78
 msgid "Go to the latest message"
-msgstr ""
+msgstr "Đến tin nhắn mới nhất"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:89
 msgid "%s is in your blacklist. Remove them from it to write again."
-msgstr ""
+msgstr "%s có trong danh sách chặn của bạn. Hãy bỏ chặn để nhắn tin trở lại."
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:90
 msgid "%s has added you to their blacklist. You cannot write to them."
-msgstr ""
+msgstr "%s đã chặn bạn. Bạn không thể nhắn tin cho người này."
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:109
 msgid "Editing the message"
-msgstr ""
+msgstr "Đang chỉnh sửa tin nhắn"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:110
 msgid "Cancel editing"
-msgstr ""
+msgstr "Hủy chỉnh sửa"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:121
 msgid "Write a message…"
-msgstr ""
+msgstr "Viết tin nhắn…"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:128
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:130
 msgid "Attach a file"
-msgstr ""
+msgstr "Đính kèm tập tin"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:137
 msgid "Remove the file"
-msgstr ""
+msgstr "Gỡ tập tin"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:139
 msgid "Up to %s"
-msgstr ""
+msgstr "Tối đa %s"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:142
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:143
@@ -409,34 +409,34 @@ msgstr "Gửi"
 
 #: modules/johncms/mail/templates/public/components/nav.twig:8
 msgid "Dialogs"
-msgstr ""
+msgstr "Cuộc trò chuyện"
 
 #: modules/johncms/mail/templates/public/components/nav.twig:22
 #: modules/johncms/mail/templates/public/components/nav.twig:24
 msgid "Who can write to me"
-msgstr ""
+msgstr "Ai có thể nhắn tin cho tôi"
 
 #: modules/johncms/mail/templates/public/components/recipients.twig:23
 msgid "Nobody has a name starting with “%s”."
-msgstr ""
+msgstr "Không có tên nào bắt đầu bằng “%s”."
 
 #: modules/johncms/mail/templates/public/components/recipients.twig:25
 msgid "Type the first letters of a name to find the user."
-msgstr ""
+msgstr "Nhập những chữ cái đầu của tên để tìm thành viên."
 
 #: modules/johncms/mail/templates/public/files.twig:24
 msgid "Downloads: %d"
-msgstr ""
+msgstr "Lượt tải xuống: %d"
 
 #: modules/johncms/mail/templates/public/files.twig:30
 msgid "Conversation with %s"
-msgstr ""
+msgstr "Cuộc trò chuyện với %s"
 
 #: modules/johncms/mail/templates/public/files.twig:40
 msgid "No files yet"
-msgstr ""
+msgstr "Chưa có tập tin"
 
 #: modules/johncms/mail/templates/public/files.twig:41
 msgid "Files sent in your conversations will be collected here."
-msgstr ""
+msgstr "Tập tin được gửi trong các cuộc trò chuyện của bạn sẽ xuất hiện ở đây."
 

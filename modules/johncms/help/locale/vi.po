@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:42
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
@@ -44,7 +44,7 @@ msgstr "Thông tin, câu hỏi thường gặp"
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:57
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:67
 msgid "Smiles"
-msgstr "Biểu tượng cảm xúc"
+msgstr "Biểu tượng mặt cười"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:32
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:54
@@ -57,7 +57,7 @@ msgstr "Avatar"
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:44
 msgid "Wrong data"
-msgstr "Sai dữ liệu"
+msgstr "Dữ liệu không hợp lệ"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:43
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:46
@@ -82,11 +82,11 @@ msgstr "Nội quy diễn đàn"
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:56
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
-msgstr ""
+msgstr "Nội dung được phép và không được phép đăng trên diễn đàn"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:64
 msgid "Ready-made pictures for the photo of your profile"
-msgstr ""
+msgstr "Ảnh có sẵn để dùng làm ảnh đại diện"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:65
 #: modules/johncms/help/templates/public/avatar-list.twig:17
@@ -94,7 +94,7 @@ msgstr ""
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] ""
+msgstr[0] "%s ảnh đại diện"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:71
 msgid "Smilies"
@@ -102,7 +102,7 @@ msgstr "Biểu tượng mặt cười"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:72
 msgid "Smilies for messages and your own set of favourites"
-msgstr ""
+msgstr "Biểu tượng mặt cười cho tin nhắn và bộ biểu tượng yêu thích của bạn"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:73
 #: modules/johncms/help/templates/public/catalog.twig:22
@@ -110,7 +110,7 @@ msgstr ""
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] ""
+msgstr[0] "%s biểu tượng mặt cười"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
@@ -138,11 +138,11 @@ msgstr "Tập tin không tồn tại"
 #: modules/johncms/help/templates/public/avatar-list.twig:35
 #: modules/johncms/help/templates/public/avatar-list.twig:36
 msgid "Set to Profile"
-msgstr "Thiết lập hồ sơ"
+msgstr "Dùng làm ảnh đại diện"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
 msgid "Avatar has been successfully applied"
-msgstr "Avatar đã được áp dụng thành công"
+msgstr "Đã cập nhật ảnh đại diện"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
 msgid "Continue"
@@ -154,7 +154,7 @@ msgstr "Đã xảy ra lỗi"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
 msgid "Are you sure you want to set yourself this avatar?"
-msgstr "Bạn có chắc chắn muốn đặt mình avatar này?"
+msgstr "Bạn có chắc muốn dùng ảnh đại diện này không?"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
 msgid "Save"
@@ -164,16 +164,16 @@ msgstr "Lưu"
 #: modules/johncms/help/templates/public/catalog.twig:54
 #: modules/johncms/help/templates/public/smilies-list.twig:29
 msgid "The list is empty"
-msgstr "Danh sách này là trống rỗng"
+msgstr "Danh sách trống"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:29
 msgid "Choose an avatar to put it on your profile"
-msgstr ""
+msgstr "Chọn ảnh đại diện cho hồ sơ của bạn"
 
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] ""
+msgstr[0] "%s bộ"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
@@ -181,7 +181,7 @@ msgstr "Tổng cộng:"
 
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
-msgstr "Hủy bỏ"
+msgstr "Hủy"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"
@@ -189,35 +189,35 @@ msgstr "BỊ CẤM"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:19
 msgid "Advertising messages"
-msgstr "Thông điệp quảng cáo"
+msgstr "Đăng bài quảng cáo"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:20
 msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr "Các tin nhắn chứa trực tiếp tuyên truyền phân biệt chủng tộc, quốc gia và tôn giáo thù oán"
+msgstr "Đăng bài trực tiếp kích động thù hằn về chủng tộc, dân tộc hoặc tôn giáo"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:21
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr "Bất kỳ lăng mạ, khiêu dâm thô tục, vu khống, hận thù, đe dọa và tình dục định hướng thư hoặc bất cứ tài liệu khác mà có thể vi phạm pháp luật"
+msgstr "Đăng nội dung lăng mạ, tục tĩu, thô tục, vu khống, thù ghét, đe dọa, mang tính tình dục hoặc có thể vi phạm pháp luật hiện hành"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:22
 msgid "The messages obviously offending someone, espcially forum users"
-msgstr "Thông điệp rõ ràng là vi phạm một ai đó, đánh người dùng diễn đàn"
+msgstr "Đăng bài có nội dung rõ ràng xúc phạm người khác, đặc biệt là thành viên diễn đàn"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:23
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr "Cố ý để làm biến dạng một viết của nickname của các người sử dụng cho các mục đích của cho các tin nhắn một cuộc tấn công bóng râm"
+msgstr "Cố tình viết sai biệt danh của thành viên khác để xúc phạm họ"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:24
 msgid "Publishing deleted by moderator messages repeatedly"
-msgstr "Xuất bản đã bị xóa bởi người điều hành thông điệp nhiều lần"
+msgstr "Đăng lại bài đã bị điều hành viên xóa"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:25
 msgid "Post messages not related to the topic"
-msgstr "Gửi tin nhắn không liên quan đến các chủ đề"
+msgstr "Đăng bài không liên quan đến chủ đề"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:26
 msgid "Continuing topics that have been closed by moderator"
-msgstr "Tiếp tục chủ đề đã được đóng cửa bởi người điều hành"
+msgstr "Tiếp tục thảo luận về chủ đề đã bị điều hành viên đóng"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:32
 msgid "ABSOLUTELY FORBIDDEN"
@@ -225,11 +225,11 @@ msgstr "HOÀN TOÀN BỊ CẤM"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:34
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr "Viết trong các chủ đề khu vực bất mãn với các hành động không phù hợp của người dùng khác và thảo luận về các điều phối viên làm việc. Sử dụng tin nhắn cá nhân cho mục đích này"
+msgstr "Công khai phàn nàn về hành vi không phù hợp của thành viên khác hoặc bàn về công việc của điều hành viên. Hãy dùng tin nhắn riêng cho những việc này."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:35
 msgid "Register the nicknames having offensive tone for other users"
-msgstr "Đăng ký các biệt danh có giai điệu gây khó chịu cho người dùng khác"
+msgstr "Đăng ký biệt danh có nội dung xúc phạm thành viên khác"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:41
 msgid "UNACCEPTABLE"
@@ -237,43 +237,43 @@ msgstr "KHÔNG THỂ CHẤP NHẬN"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr "Trích dẫn đầy đủ thông điệp của người sử dụng trước đây và báo tin nhắn đã có báo giá khác"
+msgstr "Trích dẫn nguyên văn bài ngay trước đó hoặc trích dẫn bài đã chứa trích dẫn khác"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"
-msgstr "Gửi tin nhắn chỉ chứa bên ngoài liên kết"
+msgstr "Đăng bài chỉ có một liên kết ngoài"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:45
 msgid "Post messages written in translite"
-msgstr "Đăng bài viết trong translite"
+msgstr "Đăng bài viết bằng hệ chữ chuyển tự"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr "Gửi tin nhắn purposeless: bao gồm các biểu tượng mặt cười chỉ hoặc bài viết như \"Ok\", \"Cái gì?\", \"Là ai không?\", vv."
+msgstr "Đăng bài không có nội dung hữu ích, chẳng hạn như bài chỉ có biểu tượng mặt cười hoặc những câu như “Ok”, “Gì vậy?”, “Có ai không?”."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr "Thông điệp được đăng mặc dù các cảnh báo trên sẽ được thay đổi hoặc xóa bỏ."
+msgstr "Bài đăng vi phạm các quy định trên sẽ bị chỉnh sửa hoặc xóa."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:74
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr "Quy tắc này áp dụng cho tất cả các thành viên và người kiểm duyệt, lặp đi lặp lại hành động sẽ làm cho bạn có được ban hay thậm chí mất tài khoản của bạn."
+msgstr "Quy định áp dụng cho cả thành viên và điều hành viên. Nếu tái phạm, bạn có thể bị cấm hoặc mất tài khoản."
 
 #: modules/johncms/help/templates/public/index.twig:11
 msgid "The rules of the site and the pictures for your profile and messages"
-msgstr ""
+msgstr "Nội quy trang web và hình ảnh dùng cho hồ sơ và tin nhắn"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:14
 msgid "The smilies you keep at hand in the editor"
-msgstr ""
+msgstr "Các biểu tượng mặt cười bạn lưu để dùng nhanh trong trình soạn thảo"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:22
 msgid "Your set is empty"
-msgstr ""
+msgstr "Bộ biểu tượng của bạn đang trống"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:23
 msgid "Pick smilies in the catalogue to keep them here"
-msgstr ""
+msgstr "Chọn biểu tượng mặt cười trong danh mục để lưu vào đây"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:27
 #: modules/johncms/help/templates/public/my-smilies-list.twig:36
@@ -282,21 +282,21 @@ msgstr "Thêm biểu tượng mặt cười"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:34
 msgid "Tick the smilies to take them out of your set"
-msgstr ""
+msgstr "Đánh dấu các biểu tượng mặt cười bạn muốn bỏ khỏi bộ"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:60
 msgid "Remove from my smilies"
-msgstr ""
+msgstr "Bỏ khỏi bộ biểu tượng của tôi"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:37
 msgid "Tick the smilies to add them to your set"
-msgstr ""
+msgstr "Đánh dấu các biểu tượng mặt cười bạn muốn thêm vào bộ"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:57
 msgid "In your set"
-msgstr ""
+msgstr "Có trong bộ của bạn"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:66
 msgid "Add to my smilies"
-msgstr ""
+msgstr "Thêm vào bộ biểu tượng của tôi"
 

@@ -11,23 +11,21 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/downloads/src/Application/CommentFeed/DownloadsCommentFeedSource.php:48
 #: modules/johncms/downloads/src/Application/Comments/DownloadsCommentSubject.php:78
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:122
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:139
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:85
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsDashboardController.php:35
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:51
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:119
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileListController.php:69
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:130
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:148
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:86
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:52
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:166
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileListController.php:108
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:69
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:83
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:75
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:131
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:168
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:77
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:132
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:86
+#: modules/johncms/downloads/src/Application/Controllers/Admin/SectionListController.php:31
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:47
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:60
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:62
@@ -58,7 +56,7 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:114
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:140
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:156
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:261
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:262
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:19
 #: modules/johncms/downloads/src/Application/Menu/DownloadsMenuItemProvider.php:32
 #: modules/johncms/downloads/src/Application/Menu/DownloadsMenuItemProvider.php:47
@@ -66,119 +64,164 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:39
 #: modules/johncms/downloads/templates/public/components/file-row.twig:17
 #: modules/johncms/downloads/templates/public/components/file-row.twig:19
-#: modules/johncms/downloads/templates/public/view.twig:155
+#: modules/johncms/downloads/templates/public/view.twig:156
 msgid "Downloads"
-msgstr "Tải về"
+msgstr "Tải xuống"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:56
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:59
 msgid "The Folder is created"
 msgstr "Thư mục đã được tạo"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:85
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:91
 msgid "The section was saved"
-msgstr ""
+msgstr "Đã lưu chuyên mục"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:121
-#: modules/johncms/downloads/templates/admin/index.twig:40
-msgid "Create Folder"
-msgstr "Tạo Thư mục"
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:129
+#: modules/johncms/downloads/templates/admin/sections.twig:17
+msgid "Add section"
+msgstr "Thêm chuyên mục"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:142
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:131
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:149
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:87
+#: modules/johncms/downloads/src/Application/Controllers/Admin/SectionListController.php:32
+#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:42
+#: modules/johncms/downloads/templates/public/index.twig:65
+msgid "Sections"
+msgstr "Chuyên mục"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:152
 msgid "Edit Folder"
-msgstr "Chỉnh sửa thư mục"
+msgstr "Sửa chuyên mục"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:55
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:56
 msgid "The section was deleted"
-msgstr ""
+msgstr "Đã xóa chuyên mục"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:70
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:86
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:90
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:71
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:88
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:92
 msgid "Delete Folder"
 msgstr "Xóa thư mục"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:41
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:43
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "LỖI: Không thể ghi tập tin `system.local.php`"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:44
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:46
 msgid "Settings are saved successfully"
-msgstr "Lưu Cài Đặt Thành Công"
+msgstr "Đã lưu cài đặt"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:50
-msgid "Downloads settings"
-msgstr ""
+#: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:53
+#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:47
+msgid "Settings"
+msgstr "Cài đặt"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:48
-#: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
-#: modules/johncms/downloads/templates/public/upload-result.twig:31
-msgid "Screenshot not attached"
-msgstr "Không đính kèm ảnh chụp màn hình"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:50
-#: modules/johncms/downloads/templates/public/upload-result.twig:29
-msgid "Screenshot is attached"
-msgstr "Ảnh chụp màn hình đính kèm"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:58
-#: modules/johncms/downloads/templates/admin/file.twig:119
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:47
+#: modules/johncms/downloads/templates/admin/file.twig:159
 msgid "Delete screenshot"
-msgstr ""
+msgstr "Xóa ảnh chụp màn hình"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:72
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:61
 msgid "The screenshot was deleted"
-msgstr ""
+msgstr "Đã xóa ảnh chụp màn hình"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:94
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:61
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:84
 msgid "File attached"
-msgstr "Thêm tệp đính kèm thành công"
+msgstr "Đã đính kèm tập tin"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:103
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:93
 msgid "Rename the additional file"
-msgstr ""
+msgstr "Đổi tên tập tin bổ sung"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:122
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:80
-msgid "The file is saved"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:131
-msgid "Delete the additional file"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:147
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:112
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:101
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:125
+msgid "The file is saved"
+msgstr "Đã lưu tập tin"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:121
+msgid "Delete the additional file"
+msgstr "Xóa tập tin bổ sung"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:137
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:128
 msgid "The file was deleted"
-msgstr ""
+msgstr "Đã xóa tập tin"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:175
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:93
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:120
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileListController.php:68
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:70
-#: modules/johncms/downloads/templates/admin/category-form.twig:119
-#: modules/johncms/downloads/templates/admin/index.twig:28
-#: modules/johncms/downloads/templates/admin/index.twig:65
-#: modules/johncms/downloads/templates/admin/maintenance.twig:51
-#: modules/johncms/downloads/templates/public/components/category-card.twig:12
-#: modules/johncms/downloads/templates/public/favorites.twig:18
-#: modules/johncms/downloads/templates/public/index.twig:80
-#: modules/johncms/downloads/templates/public/new-files.twig:25
-#: modules/johncms/downloads/templates/public/top-files.twig:18
-#: modules/johncms/downloads/templates/public/user-files.twig:20
-msgid "Files"
-msgstr "Tập tin"
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:55
+msgid "Choose the files and what to do with them."
+msgstr "Chọn các tập tin và thao tác cần thực hiện."
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:108
-msgid "Delete file"
-msgstr ""
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:58
+#: modules/johncms/downloads/templates/admin/files.twig:65
+#, php-format
+msgid "Select at most %d files."
+msgstr "Chọn tối đa %d tập tin."
 
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:69
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:44
 msgid "Choose the section to move the file to."
-msgstr ""
+msgstr "Chọn chuyên mục đích để chuyển tập tin đến."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:75
+msgid "The chosen files are gone: somebody has deleted them."
+msgstr "Các tập tin đã chọn không còn vì đã bị xóa."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
+msgid "Accept the files"
+msgstr "Duyệt tập tin"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
+msgid "Move the files"
+msgstr "Di chuyển tập tin"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:121
+msgid "Delete the files"
+msgstr "Xóa tập tin"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:138
+#: modules/johncms/downloads/templates/admin/files/results.twig:70
+msgid "Bulk actions"
+msgstr "Thao tác hàng loạt"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
+#, php-format
+msgid "%d file is accepted."
+msgid_plural "%d files are accepted."
+msgstr[0] "Đã duyệt %d tập tin."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:164
+#, php-format
+msgid "%d file is moved."
+msgid_plural "%d files are moved."
+msgstr[0] "Đã di chuyển %d tập tin."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
+#, php-format
+msgid "%d file is deleted."
+msgid_plural "%d files are deleted."
+msgstr[0] "Đã xóa %d tập tin."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:170
+#, php-format
+msgid "%d file is left as it was."
+msgid_plural "%d files are left as they were."
+msgstr[0] "Giữ nguyên %d tập tin."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
+msgid "The file is replaced."
+msgstr "Đã thay thế tập tin."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:90
+#, php-format
+msgid "%d screenshot is attached."
+msgid_plural "%d screenshots are attached."
+msgstr[0] "Đã đính kèm %d ảnh chụp màn hình."
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:113
+msgid "Delete file"
+msgstr "Xóa tập tin"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
 msgid "This is the current directory"
@@ -186,91 +229,70 @@ msgstr "Đây là thư mục hiện tại"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:50
 msgid "The file is missing on the disk, so it cannot be moved."
-msgstr ""
+msgstr "Tập tin không còn trên đĩa nên không thể di chuyển."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:56
 #, php-format
 msgid "The file is moved to \"%s\"."
-msgstr ""
+msgstr "Đã chuyển tập tin đến «%s»."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:39
-#: modules/johncms/downloads/templates/admin/file.twig:33
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:54
+#: modules/johncms/downloads/templates/admin/file.twig:52
 msgid "Move File"
-msgstr "Di Chuyển Tập Tin"
+msgstr "Di chuyển tập tin"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:37
-#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:107
-#: modules/johncms/downloads/src/Application/UseCases/ScanDownloadsDirectoryUseCase.php:130
-#: modules/johncms/downloads/templates/public/components/file-row.twig:30
-#: modules/johncms/downloads/templates/public/components/file-row.twig:31
-#: modules/johncms/downloads/templates/public/view.twig:117
-#: modules/johncms/downloads/templates/public/view.twig:124
-msgid "Download"
-msgstr "Tải về"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:61
-#, php-format
-msgid "File attached. Screenshot not attached: %s"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:82
-msgid "File import"
-msgstr "Tập tin tải lên từ xa (Import)"
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:65
-#: modules/johncms/downloads/templates/admin/maintenance.twig:103
-#: modules/johncms/downloads/templates/admin/maintenance.twig:107
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:67
+#: modules/johncms/downloads/templates/admin/maintenance.twig:94
+#: modules/johncms/downloads/templates/admin/maintenance.twig:98
 msgid "Remove missing files"
-msgstr "Loại bỏ tệp bị thiếu"
+msgstr "Xóa các tập tin không còn trên đĩa"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:76
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:130
-#: modules/johncms/downloads/templates/admin/index.twig:32
-msgid "Downloads maintenance"
-msgstr ""
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:78
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:133
+#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:43
+msgid "Maintenance"
+msgstr "Bảo trì"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:96
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:98
 msgid "Database successfully updated"
 msgstr "Cơ sở dữ liệu cập nhật thành công"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:105
+#: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:107
 msgid "Counters updated"
-msgstr ""
+msgstr "Đã cập nhật bộ đếm"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:46
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:169
-msgid "Files awaiting moderation"
-msgstr ""
-
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:79
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
-msgstr ""
+msgstr "Đã duyệt tập tin «%s»."
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:88
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
-msgstr ""
+msgstr "Duyệt tất cả tập tin"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:100
+#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:67
 msgid "All files approved"
-msgstr ""
+msgstr "Đã duyệt tất cả tập tin"
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:140
-msgid "Accept"
-msgstr "Chấp nhận"
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:70
+msgid "The file is added."
+msgstr "Đã thêm tập tin."
 
-#: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:148
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:107
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:41
-#: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:19
-#: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:45
-#: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:19
-#: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:19
-#: modules/johncms/downloads/templates/admin/file.twig:38
-#: modules/johncms/downloads/templates/admin/file.twig:150
-msgid "Delete"
-msgstr "Xóa"
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:72
+#: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
+#: modules/johncms/downloads/templates/public/upload-result.twig:31
+msgid "Screenshot not attached"
+msgstr "Không thể đính kèm ảnh chụp màn hình"
+
+#: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
+#: modules/johncms/downloads/templates/admin/file-new.twig:122
+#: modules/johncms/downloads/templates/admin/files.twig:31
+#: modules/johncms/downloads/templates/admin/files/results.twig:42
+#: modules/johncms/downloads/templates/admin/files/results.twig:62
+msgid "Add file"
+msgstr "Thêm tập tin"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:43
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:45
@@ -280,27 +302,27 @@ msgstr "Bình luận đã tắt"
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:59
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:26
 msgid "Review comments"
-msgstr "Ý kiến nhận xét"
+msgstr "Xem bình luận"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:37
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:26
 msgid "For registered users only"
-msgstr "Chỉ dành cho người dùng đã đăng nhập"
+msgstr "Chỉ dành cho thành viên đã đăng ký"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:23
 msgid "Favorites"
-msgstr "Ưa thích"
+msgstr "Yêu thích"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:63
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:53
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:55
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:58
 msgid "The directory does not exist"
 msgstr "Thư mục không tồn tại"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:70
 msgid "Access forbidden"
-msgstr "Truy cập bị từ chối"
+msgstr "Không có quyền truy cập"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:80
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:99
@@ -309,51 +331,52 @@ msgstr "Truy cập bị từ chối"
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:119
 #: modules/johncms/downloads/templates/public/index.twig:27
 msgid "Upload File"
-msgstr "Tải lên Tập tin"
+msgstr "Tải lên tập tin"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:151
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:57
 msgid "Choose the file to upload."
-msgstr ""
+msgstr "Chọn tập tin cần tải lên."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:157
 #, php-format
 msgid "The file is larger than %d KB."
-msgstr ""
+msgstr "Tập tin vượt quá %d KB."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:161
 msgid "Files of this type cannot be uploaded here."
-msgstr ""
+msgstr "Không thể tải loại tập tin này lên đây."
 
-#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:182
+#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:189
+#: modules/johncms/downloads/src/Application/UseCases/CreateDownloadFileUseCase.php:37
 msgid "The file could not be saved. Try again."
-msgstr ""
+msgstr "Không thể lưu tập tin. Hãy thử lại."
 
-#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:269
+#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:237
 msgid "Upload file"
 msgstr "Tải lên tập tin"
 
-#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:273
+#: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:241
 msgid "Back"
 msgstr "Quay lại"
 
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:70
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:72
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:257
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:259
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:258
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:260
 msgid "File not found"
 msgstr "Tập tin không tồn tại"
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:69
-#: modules/johncms/downloads/templates/admin/index.twig:48
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
-msgstr "Tệp mới"
+msgstr "Tập tin mới"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:35
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:42
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:71
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:120
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:19
 #: modules/johncms/downloads/templates/public/search.twig:29
 msgid "Search"
@@ -361,12 +384,12 @@ msgstr "Tìm kiếm"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:58
 msgid "The query has to be from 2 to 64 characters long."
-msgstr ""
+msgstr "Từ khóa tìm kiếm phải dài từ 2 đến 64 ký tự."
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:72
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Kết quả tìm kiếm cho: %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
@@ -376,7 +399,7 @@ msgstr "Được bình luận nhiều nhất"
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:44
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:31
 msgid "Most Downloaded"
-msgstr "Tải về nhiều nhất"
+msgstr "Tải xuống nhiều nhất"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:45
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:26
@@ -386,45 +409,53 @@ msgstr "Tập tin phổ biến"
 #: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:21
 msgid "Top Users"
-msgstr "Top người dùng"
+msgstr "Thành viên nổi bật"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:50
 msgid "User does not exists"
-msgstr "Người dùng không tồn tại"
+msgstr "Thành viên không tồn tại"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:77
 msgid "User Files"
-msgstr "Tập tin người dùng"
+msgstr "Tập tin của thành viên"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:110
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:112
 msgid "The file is awaiting moderation"
-msgstr ""
+msgstr "Tập tin đang chờ duyệt"
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:296
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:209
+#: modules/johncms/downloads/src/Application/UseCases/ScanDownloadsDirectoryUseCase.php:130
+#: modules/johncms/downloads/templates/public/components/file-row.twig:30
+#: modules/johncms/downloads/templates/public/components/file-row.twig:31
+#: modules/johncms/downloads/templates/public/view.twig:117
+msgid "Download"
+msgstr "Tải xuống"
+
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:297
 msgid "Vote accepted"
-msgstr "Bình chọn chấp nhận"
+msgstr "Đã ghi nhận lượt bình chọn"
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:310
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is added to the favorites"
-msgstr ""
+msgstr "Đã thêm tập tin vào mục yêu thích"
 
-#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:310
+#: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is removed from the favorites"
-msgstr ""
+msgstr "Đã bỏ tập tin khỏi mục yêu thích"
 
 #: modules/johncms/downloads/src/Application/Dashboard/DownloadsMetricsProvider.php:25
 msgid "files added today"
-msgstr ""
+msgstr "tập tin được thêm hôm nay"
 
-#: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:34
-#: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:33
+#: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:35
+#: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:34
 msgid "Downloads on moderation"
-msgstr "Tệp tin cần kiểm duyệt"
+msgstr "Tập tin chờ duyệt"
 
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:25
 msgid "Downloads are closed"
-msgstr "Tải về tạm thời đóng cửa"
+msgstr "Mục Tải xuống tạm đóng"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
@@ -432,89 +463,125 @@ msgstr "theo thời gian"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by name"
-msgstr "bởi tên"
+msgstr "theo tên"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:48
 msgid "Top level"
-msgstr ""
+msgstr "Cấp cao nhất"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:94
-#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:35
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
+#: modules/johncms/downloads/templates/admin/files/results.twig:46
 msgid "Edit"
-msgstr "Chỉnh sửa"
+msgstr "Sửa"
 
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:96
 msgid "Add subsection"
-msgstr ""
+msgstr "Thêm chuyên mục con"
 
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:98
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:99
 msgid "Up"
 msgstr "Lên"
 
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:101
+#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:102
 msgid "Down"
 msgstr "Xuống"
 
-#: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:103
-msgid "Files of the section"
-msgstr ""
-
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:105
 msgid "Scan section"
-msgstr ""
+msgstr "Quét chuyên mục"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
-msgid "Import a file here"
-msgstr ""
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:56
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:62
+#: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:19
+#: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:45
+#: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:19
+#: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:19
+#: modules/johncms/downloads/templates/admin/file.twig:57
+#: modules/johncms/downloads/templates/admin/file.twig:220
+#: modules/johncms/downloads/templates/admin/files.twig:84
+#: modules/johncms/downloads/templates/admin/files/results.twig:74
+msgid "Delete"
+msgstr "Xóa"
+
+#: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:41
+#: modules/johncms/downloads/templates/admin/category-form.twig:134
+#: modules/johncms/downloads/templates/admin/maintenance.twig:42
+#: modules/johncms/downloads/templates/admin/sections.twig:37
+#: modules/johncms/downloads/templates/public/components/category-card.twig:12
+#: modules/johncms/downloads/templates/public/favorites.twig:18
+#: modules/johncms/downloads/templates/public/index.twig:80
+#: modules/johncms/downloads/templates/public/new-files.twig:25
+#: modules/johncms/downloads/templates/public/top-files.twig:18
+#: modules/johncms/downloads/templates/public/user-files.twig:20
+msgid "Files"
+msgstr "Tập tin"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:51
 msgid "Open the downloads"
-msgstr ""
+msgstr "Truy cập mục Tải xuống"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:58
 msgid "Manage folders and files"
-msgstr ""
+msgstr "Quản lý thư mục và tập tin"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:65
 msgid "Move a file to another folder"
-msgstr ""
+msgstr "Chuyển tập tin sang thư mục khác"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:72
 msgid "Decide who may upload into a folder and in which formats"
-msgstr ""
+msgstr "Quy định ai được tải lên thư mục và những định dạng được phép"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:78
 msgid "Read the comments of the files while they are switched off"
-msgstr ""
+msgstr "Đọc bình luận về tập tin ngay cả khi tính năng bình luận bị tắt"
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:96
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:119
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:129
+#: modules/johncms/downloads/templates/admin/file.twig:197
+#: modules/johncms/downloads/templates/admin/files/results.twig:97
+msgid "Author"
+msgstr "Tác giả"
+
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:206
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:228
 msgid "Any"
-msgstr ""
+msgstr "Bất kỳ"
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:107
-#: modules/johncms/downloads/templates/admin/file.twig:103
-#: modules/johncms/downloads/templates/admin/files/results.twig:25
-#: modules/johncms/downloads/templates/admin/index.twig:64
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:216
+#: modules/johncms/downloads/templates/admin/file-new.twig:105
+#: modules/johncms/downloads/templates/admin/file-new.twig:108
+#: modules/johncms/downloads/templates/admin/file.twig:196
+#: modules/johncms/downloads/templates/admin/files/results.twig:96
+#: modules/johncms/downloads/templates/admin/sections.twig:36
 msgid "Section"
-msgstr "Mục"
+msgstr "Chuyên mục"
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:120
-#: modules/johncms/downloads/templates/admin/file.twig:104
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:229
+#: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Published"
-msgstr ""
+msgstr "Đã đăng"
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:121
-#: modules/johncms/downloads/templates/admin/file.twig:104
-#: modules/johncms/downloads/templates/admin/files/results.twig:37
-#: modules/johncms/downloads/templates/admin/index.twig:49
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:230
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:49
+#: modules/johncms/downloads/templates/admin/file.twig:199
+#: modules/johncms/downloads/templates/admin/files/results.twig:122
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Đang chờ duyệt"
 
-#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:130
-#: modules/johncms/downloads/templates/admin/file.twig:104
+#: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
+#: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
-msgstr "Tình trạng"
+msgstr "Trạng thái"
+
+#: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:74
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
+#: modules/johncms/downloads/templates/admin/file.twig:91
+#: modules/johncms/downloads/templates/admin/files.twig:70
+#: modules/johncms/downloads/templates/admin/files/results.twig:72
+msgid "Accept"
+msgstr "Duyệt"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
@@ -522,12 +589,12 @@ msgstr "Kênh"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:39
 msgid "Sample rate"
-msgstr "Tỷ lệ mẫu"
+msgstr "Tần số lấy mẫu"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:40
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:71
 msgid "Bitrate"
-msgstr "Tốc độ truyền tải"
+msgstr "Tốc độ bit"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:41
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:74
@@ -535,33 +602,28 @@ msgid "Duration"
 msgstr "Thời lượng"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
-#: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Artist"
 msgstr "Nghệ sĩ"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
-#: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Title"
 msgstr "Tiêu đề"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
-#: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Album"
-msgstr ""
+msgstr "Album"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
-#: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Genre"
 msgstr "Thể loại"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
-#: modules/johncms/downloads/templates/admin/file.twig:84
 msgid "Year"
 msgstr "Năm"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:65
 msgid "Codec"
-msgstr "Bộ mã"
+msgstr "Bộ mã hóa và giải mã"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:68
 msgid "Frame rate"
@@ -572,197 +634,210 @@ msgstr "Tốc độ khung hình"
 msgid "Resolution"
 msgstr "Độ phân giải"
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:35
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:68
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:80
-msgid "File not attached"
-msgstr "Không đính kèm tập tin"
+#: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:43
+#, php-format
+msgid "The file is larger than the server accepts (%s)."
+msgstr "Tập tin vượt quá kích thước máy chủ cho phép (%s)."
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:38
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:47
-msgid "Invalid Link"
-msgstr "Liên kết không hợp lệ"
+#: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:46
+msgid "The file did not arrive whole. Try again."
+msgstr "Tập tin chưa được tải lên đầy đủ. Hãy thử lại."
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:49
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:60
-#: modules/johncms/downloads/src/Application/UseCases/ManageAdditionalFileUseCase.php:36
-#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:31
-msgid "The required fields are not filled"
-msgstr "Chưa nhập nội dung"
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:52
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:69
+msgid "Choose the section of the file."
+msgstr "Chọn chuyên mục cho tập tin."
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:52
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:64
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:117
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:59
+#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:40
+#: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:31
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:149
 msgid "You can write only the following extensions"
-msgstr "Bạn chỉ có thể viết sau mở rộng sau"
+msgstr "Bạn chỉ có thể nhập các phần mở rộng sau"
 
-#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:56
-msgid "The weight of the file exceeds"
-msgstr "Dung lượng của tập tin vượt quá"
+#: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:64
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:38
+msgid "Another file of this section already has this address."
+msgstr "Một tập tin khác trong chuyên mục đã dùng địa chỉ này."
+
+#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:28
+#: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:49
+msgid "File not attached"
+msgstr "Không thể đính kèm tập tin"
 
 #: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php:35
 msgid "Before removing, delete subdirectories"
-msgstr "Trước khi xóa danh mục này, bạn cần xóa danh mục con"
+msgstr "Hãy xóa các thư mục con trước khi xóa thư mục này"
 
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:67
-msgid "The file name length must not exceed 100 characters"
-msgstr "Độ dài tên tập tin không vượt quá 100 ký tự"
+#: modules/johncms/downloads/src/Application/UseCases/ManageAdditionalFileUseCase.php:36
+#: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:33
+msgid "The required fields are not filled"
+msgstr "Bạn chưa điền các trường bắt buộc"
 
-#: modules/johncms/downloads/src/Application/UseCases/ImportDownloadFileUseCase.php:70
-msgid "The file name contains invalid characters"
-msgstr "Tên tệp chứa ký tự không hợp lệ"
+#: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:42
+msgid "The file could not be replaced."
+msgstr "Không thể thay thế tập tin."
 
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:50
-#: modules/johncms/downloads/templates/admin/category-form.twig:101
-msgid "Only latin characters and numbers"
-msgstr "Chỉ có ký tự và số"
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:53
+#: modules/johncms/downloads/templates/admin/category-form.twig:117
+msgid "Only latin letters, digits, hyphens and underscores"
+msgstr "Chỉ dùng chữ cái Latinh, chữ số, dấu gạch nối và dấu gạch dưới"
 
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:62
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:68
 msgid "A folder with this name already exists or cannot be created"
-msgstr ""
+msgstr "Thư mục có tên này đã tồn tại hoặc không thể tạo được"
 
-#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:119
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:110
+msgid "This address belongs to a page of the downloads: choose another one."
+msgstr "Một trang trong mục Tải xuống đã dùng địa chỉ này. Hãy chọn địa chỉ khác."
+
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:114
+msgid "Another section in the same place already has this address."
+msgstr "Một chuyên mục khác cùng cấp đã dùng địa chỉ này."
+
+#: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:151
 msgid "List the extensions the members may upload"
-msgstr ""
+msgstr "Liệt kê các phần mở rộng tập tin mà thành viên được phép tải lên"
 
 #: modules/johncms/downloads/src/Install/Installer.php:58
 msgid "Music"
-msgstr ""
+msgstr "Âm nhạc"
 
 #: modules/johncms/downloads/src/Install/Installer.php:59
 msgid "Demo royalty-free audio tracks"
-msgstr ""
+msgstr "Các bản nhạc mẫu không tính phí bản quyền"
 
 #: modules/johncms/downloads/src/Install/Installer.php:65
 msgid "Atmospheric instrumental track for videos and podcasts."
-msgstr ""
+msgstr "Bản nhạc không lời giàu cảm xúc dành cho video và podcast."
 
 #: modules/johncms/downloads/src/Install/Installer.php:73
 msgid "Energetic chiptune track, a great fit for game projects."
-msgstr ""
+msgstr "Bản nhạc chiptune sôi động, phù hợp với dự án trò chơi."
 
 #: modules/johncms/downloads/src/Install/Installer.php:81
 msgid "Calm background music for streams and videos."
-msgstr ""
+msgstr "Nhạc nền nhẹ nhàng dành cho video và buổi phát trực tiếp."
 
 #: modules/johncms/downloads/src/Install/Installer.php:91
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: modules/johncms/downloads/src/Install/Installer.php:92
 msgid "Demo video clips"
-msgstr ""
+msgstr "Video mẫu"
 
 #: modules/johncms/downloads/src/Install/Installer.php:97
 msgid "Hornbill in the jungle"
-msgstr ""
+msgstr "Chim mỏ sừng trong rừng"
 
 #: modules/johncms/downloads/src/Install/Installer.php:98
 msgid "A short clip of a great hornbill against a tropical forest."
-msgstr ""
+msgstr "Đoạn phim ngắn về chim hồng hoàng giữa rừng nhiệt đới."
 
 #: modules/johncms/downloads/src/Install/Installer.php:105
 msgid "Mountain under storm clouds"
-msgstr ""
+msgstr "Núi dưới mây giông"
 
 #: modules/johncms/downloads/src/Install/Installer.php:106
 msgid "A lone mountain on a green plain under heavy storm clouds."
-msgstr ""
+msgstr "Ngọn núi đơn độc trên đồng bằng xanh dưới mây giông dày đặc."
 
 #: modules/johncms/downloads/src/Install/Installer.php:113
 msgid "Snowstorm in the mountains"
-msgstr ""
+msgstr "Bão tuyết trên núi"
 
 #: modules/johncms/downloads/src/Install/Installer.php:114
 msgid "Snow-covered mountain slopes swept by a strong wind."
-msgstr ""
+msgstr "Gió mạnh thổi qua những sườn núi phủ tuyết."
 
 #: modules/johncms/downloads/src/Install/Installer.php:124
 msgid "Images"
-msgstr ""
+msgstr "Hình ảnh"
 
 #: modules/johncms/downloads/src/Install/Installer.php:125
 msgid "Demo photos"
-msgstr ""
+msgstr "Ảnh mẫu"
 
 #: modules/johncms/downloads/src/Install/Installer.php:130
 msgid "Mountain lake"
-msgstr ""
+msgstr "Hồ trên núi"
 
 #: modules/johncms/downloads/src/Install/Installer.php:131
 msgid "A calm lake surrounded by mountains."
-msgstr ""
+msgstr "Hồ nước yên ả giữa những ngọn núi."
 
 #: modules/johncms/downloads/src/Install/Installer.php:138
 msgid "Grasshopper"
-msgstr ""
+msgstr "Châu chấu"
 
 #: modules/johncms/downloads/src/Install/Installer.php:139
 msgid "A macro photo of a grasshopper on a plant."
-msgstr ""
+msgstr "Ảnh cận cảnh châu chấu trên cây."
 
 #: modules/johncms/downloads/src/Install/Installer.php:146
 msgid "Rooster"
-msgstr ""
+msgstr "Gà trống"
 
 #: modules/johncms/downloads/src/Install/Installer.php:147
 msgid "A bright rooster in close-up."
-msgstr ""
+msgstr "Ảnh cận cảnh gà trống có bộ lông sặc sỡ."
 
 #: modules/johncms/downloads/src/Install/Installer.php:154
 msgid "Green-veined white butterfly"
-msgstr ""
+msgstr "Bướm trắng gân xanh"
 
 #: modules/johncms/downloads/src/Install/Installer.php:155
 msgid "A green-veined white butterfly on a flower."
-msgstr ""
+msgstr "Bướm trắng gân xanh đậu trên hoa."
 
 #: modules/johncms/downloads/src/Install/Installer.php:162
 msgid "Bird chick"
-msgstr ""
+msgstr "Chim non"
 
 #: modules/johncms/downloads/src/Install/Installer.php:163
 msgid "A tiny bird chick in the grass."
-msgstr ""
+msgstr "Chim non bé xíu trong đám cỏ."
 
 #: modules/johncms/downloads/src/Install/Installer.php:170
 msgid "Squirrel"
-msgstr ""
+msgstr "Sóc"
 
 #: modules/johncms/downloads/src/Install/Installer.php:171
 msgid "A red squirrel on a tree branch."
-msgstr ""
+msgstr "Sóc đỏ trên cành cây."
 
 #: modules/johncms/downloads/src/Install/Installer.php:181
 msgid "Documents"
-msgstr ""
+msgstr "Tài liệu"
 
 #: modules/johncms/downloads/src/Install/Installer.php:182
 msgid "Demo documents and archives"
-msgstr ""
+msgstr "Tài liệu và tập tin nén mẫu"
 
 #: modules/johncms/downloads/src/Install/Installer.php:187
 msgid "Text document"
-msgstr ""
+msgstr "Tài liệu văn bản"
 
 #: modules/johncms/downloads/src/Install/Installer.php:188
 msgid "An example of a plain text file."
-msgstr ""
+msgstr "Ví dụ về tập tin văn bản thuần túy."
 
 #: modules/johncms/downloads/src/Install/Installer.php:195
 msgid "File archive"
-msgstr ""
+msgstr "Tập tin nén"
 
 #: modules/johncms/downloads/src/Install/Installer.php:196
 msgid "An example ZIP archive with nested files."
-msgstr ""
+msgstr "Tập tin ZIP mẫu chứa các tập tin bên trong."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:12
 msgid "%d file waiting for a moderator is published at once."
 msgid_plural "%d files waiting for a moderator are published at once."
-msgstr[0] ""
+msgstr[0] "%d tập tin đang chờ duyệt sẽ được đăng ngay."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:15
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:16
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:16
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:42
@@ -771,379 +846,495 @@ msgstr[0] ""
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:18
 #: modules/johncms/downloads/templates/public/upload.twig:80
 msgid "Cancel"
-msgstr "Hủy bỏ"
+msgstr "Hủy"
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:18
-#: modules/johncms/downloads/templates/admin/moderation.twig:17
+#: modules/johncms/downloads/templates/admin/files/results.twig:25
 msgid "Accept all"
-msgstr ""
+msgstr "Duyệt tất cả"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:32
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:36
+msgid "The files will be published. Those already published are left as they are."
+msgstr "Các tập tin sẽ được đăng. Những tập tin đã đăng sẽ được giữ nguyên."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
+msgid "The files will be moved to the section \"%s\" together with their additional files."
+msgstr "Các tập tin cùng tập tin bổ sung sẽ được chuyển đến chuyên mục «%s»."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:40
+msgid "The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
+msgstr "Các tập tin, tập tin bổ sung, ảnh chụp màn hình, bình luận và dấu trang sẽ bị xóa. Không thể hoàn tác."
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
+msgid "Chosen files: %d"
+msgstr "Tập tin đã chọn: %d"
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
+msgid "Close"
+msgstr "Đóng"
+
+#: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
+#: modules/johncms/downloads/templates/admin/file-move.twig:37
+#: modules/johncms/downloads/templates/admin/files/results.twig:73
+msgid "Move"
+msgstr "Di chuyển"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:33
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "Chưa lưu được chuyên mục. Hãy kiểm tra các trường được đánh dấu bên dưới."
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:43
+#: modules/johncms/downloads/templates/admin/category-form.twig:44
 msgid "Title to display"
 msgstr "Tiêu đề hiển thị"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:47
+#: modules/johncms/downloads/templates/admin/category-form.twig:48
 msgid "Left empty, the section is shown under the name of its folder."
-msgstr ""
+msgstr "Nếu để trống, tên thư mục sẽ được dùng làm tên chuyên mục."
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:51
-#: modules/johncms/downloads/templates/admin/file.twig:72
-#: modules/johncms/downloads/templates/admin/import.twig:37
+#: modules/johncms/downloads/templates/admin/category-form.twig:52
+#: modules/johncms/downloads/templates/admin/file-new.twig:56
+#: modules/johncms/downloads/templates/admin/file.twig:108
+msgid "Address"
+msgstr "Địa chỉ"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:63
+msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Phần địa chỉ trên trang web, gồm chữ cái Latinh, chữ số và dấu gạch nối. Địa chỉ được tạo từ tiêu đề khi hai trường còn liên kết."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:64
+msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working."
+msgstr "Phần địa chỉ trên trang web, gồm chữ cái Latinh, chữ số và dấu gạch nối. Khi đổi địa chỉ này, địa chỉ của các chuyên mục con và tập tin cũng đổi. Các liên kết cũ sẽ không còn hoạt động."
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:67
+#: modules/johncms/downloads/templates/admin/file-new.twig:75
+#: modules/johncms/downloads/templates/admin/file.twig:125
 #: modules/johncms/downloads/templates/public/upload.twig:71
 #: modules/johncms/downloads/templates/public/view.twig:71
 msgid "Description"
 msgstr "Mô tả"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:62
+#: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
-msgstr ""
+msgstr "Tập tin thành viên tải lên"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:67
+#: modules/johncms/downloads/templates/admin/category-form.twig:83
 msgid "Allow users to upload files"
 msgstr "Cho phép người dùng tải lên tập tin"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:70
-#: modules/johncms/downloads/templates/admin/file.twig:166
-#: modules/johncms/downloads/templates/admin/import.twig:29
+#: modules/johncms/downloads/templates/admin/category-form.twig:86
+#: modules/johncms/downloads/templates/admin/file-new.twig:42
+#: modules/johncms/downloads/templates/admin/file.twig:144
+#: modules/johncms/downloads/templates/admin/file.twig:232
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Allowed extensions"
-msgstr "Đuôi tập tin (phần mở rộng) được cho phép"
-
-#: modules/johncms/downloads/templates/admin/category-form.twig:73
-msgid "Separated by commas, from these: %s"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/category-form.twig:85
-msgid "Place in the tree"
-msgstr ""
+msgstr "Phần mở rộng được phép"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:89
-msgid "Parent section"
-msgstr ""
+msgid "Separated by commas, from these: %s"
+msgstr "Chọn trong số %s và phân cách bằng dấu phẩy"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:98
+#: modules/johncms/downloads/templates/admin/category-form.twig:101
+msgid "Place in the tree"
+msgstr "Vị trí trong cây chuyên mục"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:105
+msgid "Parent section"
+msgstr "Chuyên mục cha"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:114
 msgid "Folder name"
 msgstr "Tên thư mục"
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:101
-msgid "The folder and the parent cannot be changed later."
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/category-form.twig:111
-msgid "About the section"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/category-form.twig:116
-msgid "Folder"
-msgstr ""
-
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
-msgid "Address"
-msgstr ""
+msgid "The folder and the parent cannot be changed later."
+msgstr "Không thể đổi thư mục và chuyên mục cha sau này."
 
-#: modules/johncms/downloads/templates/admin/category-form.twig:118
+#: modules/johncms/downloads/templates/admin/category-form.twig:127
+msgid "About the section"
+msgstr "Thông tin chuyên mục"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:132
+msgid "Folder"
+msgstr "Thư mục"
+
+#: modules/johncms/downloads/templates/admin/category-form.twig:133
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Subsections"
-msgstr ""
+msgstr "Chuyên mục con"
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:13
 msgid "The records of all files and folders missing on disk are deleted throughout Downloads, together with their comments and bookmarks. This cannot be undone."
-msgstr ""
+msgstr "Bản ghi của tất cả tập tin và thư mục không còn trên đĩa sẽ bị xóa khỏi mục Tải xuống, cùng với bình luận và dấu trang. Không thể hoàn tác."
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:19
 msgid "Remove"
-msgstr ""
+msgstr "Xóa"
 
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:13
 msgid "The additional file will be deleted from the disk. This cannot be undone."
-msgstr ""
+msgstr "Tập tin bổ sung sẽ bị xóa khỏi đĩa. Không thể hoàn tác."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:31
 msgid "It holds %d subsection: delete it first."
 msgid_plural "It holds %d subsections: delete them first."
-msgstr[0] ""
+msgstr[0] "Chuyên mục này có %d chuyên mục con. Hãy xóa chúng trước."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:35
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
 msgid_plural "Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone."
-msgstr[0] ""
+msgstr[0] "%d tập tin trong chuyên mục sẽ bị xóa cùng bình luận và ảnh chụp màn hình. Không thể hoàn tác."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:38
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Chuyên mục trống. Không thể hoàn tác."
 
 #: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:13
 msgid "The file, its additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Tập tin cùng tập tin bổ sung, ảnh chụp màn hình, bình luận và dấu trang sẽ bị xóa. Không thể hoàn tác."
 
 #: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:13
 msgid "The screenshot will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Ảnh chụp màn hình sẽ bị xóa. Không thể hoàn tác."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:24
 msgid "The file “%s” is in the section “%s”."
-msgstr ""
+msgstr "Tập tin «%s» nằm trong chuyên mục «%s»."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:26
+#: modules/johncms/downloads/templates/admin/files.twig:74
+#: modules/johncms/downloads/templates/admin/files/results.twig:79
 msgid "Move to"
-msgstr ""
+msgstr "Di chuyển đến"
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:28
+#: modules/johncms/downloads/templates/admin/file-new.twig:110
 msgid "Choose the section"
-msgstr ""
+msgstr "Chọn chuyên mục"
 
-#: modules/johncms/downloads/templates/admin/file-move.twig:37
-msgid "Move"
-msgstr "Di chuyển"
+#: modules/johncms/downloads/templates/admin/file-new.twig:23
+msgid "The file is not added: check the fields marked below."
+msgstr "Chưa thêm được tập tin. Hãy kiểm tra các trường được đánh dấu bên dưới."
 
-#: modules/johncms/downloads/templates/admin/file.twig:53
-msgid "The file is missing on the disk: the visitors cannot download it."
-msgstr ""
+#: modules/johncms/downloads/templates/admin/file-new.twig:36
+#: modules/johncms/downloads/templates/admin/file.twig:134
+#: modules/johncms/downloads/templates/admin/files/results.twig:95
+#: modules/johncms/downloads/templates/public/upload.twig:39
+msgid "File"
+msgstr "Tập tin"
 
-#: modules/johncms/downloads/templates/admin/file.twig:64
+#: modules/johncms/downloads/templates/admin/file-new.twig:40
+msgid "Drop the file here"
+msgstr "Kéo tập tin vào đây"
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:50
+#: modules/johncms/downloads/templates/admin/file.twig:104
 msgid "Name for display"
 msgstr "Tên hiển thị"
 
-#: modules/johncms/downloads/templates/admin/file.twig:68
-#: modules/johncms/downloads/templates/admin/file.twig:173
-#: modules/johncms/downloads/templates/admin/import.twig:59
+#: modules/johncms/downloads/templates/admin/file-new.twig:53
+msgid "Left empty, it is the name of the file without its extension."
+msgstr "Nếu để trống, tên tập tin không có phần mở rộng sẽ được dùng."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:66
+msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it."
+msgstr "Phần địa chỉ trên trang web đứng trước số hiệu tập tin, gồm chữ cái Latinh, chữ số và dấu gạch nối. Địa chỉ được tạo từ tiêu đề khi hai trường còn liên kết."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:69
+#: modules/johncms/downloads/templates/admin/file.twig:120
+#: modules/johncms/downloads/templates/admin/file.twig:235
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
 #: modules/johncms/downloads/templates/public/upload.twig:60
-msgid "Link to download file"
-msgstr "Liên kết tải tập tin"
+msgid "Link text"
+msgstr "Văn bản liên kết"
 
-#: modules/johncms/downloads/templates/admin/file.twig:82
-msgid "Edit MP3 Tags"
-msgstr "Chỉnh sửa MP3 Tags"
+#: modules/johncms/downloads/templates/admin/file-new.twig:72
+#: modules/johncms/downloads/templates/admin/file.twig:122
+msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
+msgstr "Văn bản trên nút tải xuống, ví dụ «WinAMP v1.10.233». Nếu để trống, nút sẽ hiện «Tải xuống»."
 
-#: modules/johncms/downloads/templates/admin/file.twig:102
-msgid "Name on disk"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/file.twig:110
+#: modules/johncms/downloads/templates/admin/file-new.twig:84
+#: modules/johncms/downloads/templates/admin/file.twig:150
 #: modules/johncms/downloads/templates/public/view.twig:79
 msgid "Screenshots"
-msgstr ""
+msgstr "Ảnh chụp màn hình"
 
-#: modules/johncms/downloads/templates/admin/file.twig:128
-msgid "Upload screenshot"
-msgstr "Tải lên ảnh chụp màn hình"
+#: modules/johncms/downloads/templates/admin/file-new.twig:89
+#: modules/johncms/downloads/templates/admin/file.twig:169
+msgid "Add screenshots"
+msgstr "Thêm ảnh chụp màn hình"
 
-#: modules/johncms/downloads/templates/admin/file.twig:132
-#: modules/johncms/downloads/templates/public/upload.twig:83
-msgid "Upload"
-msgstr "Tải lên"
+#: modules/johncms/downloads/templates/admin/file-new.twig:94
+#: modules/johncms/downloads/templates/admin/file.twig:174
+msgid "Drop the pictures here"
+msgstr "Kéo ảnh vào đây"
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:95
+msgid "Optional. They are attached when the file is added."
+msgstr "Không bắt buộc. Ảnh sẽ được đính kèm khi thêm tập tin."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:116
+msgid "The file is published at once: the upload rules of the section are for the members."
+msgstr "Tập tin được đăng ngay. Quy định tải lên của chuyên mục áp dụng cho thành viên."
+
+#: modules/johncms/downloads/templates/admin/file-new.twig:17
+#: modules/johncms/downloads/templates/admin/file.twig:42
+msgid "Up to %s per file."
+msgstr "Tối đa %s mỗi tập tin."
+
+#: modules/johncms/downloads/templates/admin/file.twig:74
+msgid "Saved all the same:"
+msgstr "Các thay đổi đã lưu:"
+
+#: modules/johncms/downloads/templates/admin/file.twig:79
+msgid "The file is missing on the disk: the visitors cannot download it."
+msgstr "Tập tin không còn trên đĩa nên khách truy cập không thể tải xuống."
+
+#: modules/johncms/downloads/templates/admin/file.twig:88
+msgid "The file is waiting for moderation: the visitors do not see it yet."
+msgstr "Tập tin đang chờ duyệt và chưa hiển thị với khách truy cập."
+
+#: modules/johncms/downloads/templates/admin/file.twig:117
+msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
+msgstr "Phần địa chỉ trên trang web đứng trước số hiệu tập tin, gồm chữ cái Latinh, chữ số và dấu gạch nối. Nếu đổi địa chỉ này, các liên kết cũ sẽ không còn hoạt động."
 
 #: modules/johncms/downloads/templates/admin/file.twig:139
-#: modules/johncms/downloads/templates/public/view.twig:131
-msgid "Additional files"
-msgstr "Tệp bổ sung"
+msgid "Replace the file"
+msgstr "Thay thế tập tin"
 
-#: modules/johncms/downloads/templates/admin/file.twig:148
-#: modules/johncms/downloads/templates/admin/files/results.twig:28
-#: modules/johncms/downloads/templates/admin/files/results.twig:45
-#: modules/johncms/downloads/templates/admin/index.twig:67
-#: modules/johncms/downloads/templates/admin/index.twig:92
-#: modules/johncms/downloads/templates/admin/moderation.twig:37
-#: modules/johncms/downloads/templates/admin/moderation.twig:51
-msgid "Actions"
-msgstr "Các hành động"
+#: modules/johncms/downloads/templates/admin/file.twig:143
+msgid "Drop the new version here"
+msgstr "Kéo phiên bản mới vào đây"
 
-#: modules/johncms/downloads/templates/admin/file.twig:149
-msgid "Rename"
-msgstr ""
+#: modules/johncms/downloads/templates/admin/file.twig:144
+msgid "The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk."
+msgstr "Lượt tải xuống, điểm đánh giá, bình luận và ảnh chụp màn hình được giữ lại. Tập tin cũ sẽ bị xóa khỏi đĩa."
 
-#: modules/johncms/downloads/templates/admin/file.twig:160
-msgid "Select File"
-msgstr ""
+#: modules/johncms/downloads/templates/admin/file.twig:175
+msgid "They are attached when the file is saved."
+msgstr "Ảnh sẽ được đính kèm khi lưu tập tin."
 
-#: modules/johncms/downloads/templates/admin/file.twig:164
-msgid "Or a link to it"
-msgstr ""
+#: modules/johncms/downloads/templates/admin/file.twig:195
+msgid "Name on disk"
+msgstr "Tên trên đĩa"
 
-#: modules/johncms/downloads/templates/admin/file.twig:169
-#: modules/johncms/downloads/templates/admin/import.twig:54
-#: modules/johncms/downloads/templates/public/upload.twig:59
-msgid "Save as"
-msgstr "Lưu dưới dạng"
-
-#: modules/johncms/downloads/templates/admin/file.twig:178
-msgid "Attach"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/files.twig:27
-msgid "Search files"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/files.twig:28
-msgid "Title, name on disk or ID"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:16
-msgid "No files found"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:17
-msgid "Change the search or reset the filters."
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:24
-#: modules/johncms/downloads/templates/admin/moderation.twig:35
-#: modules/johncms/downloads/templates/public/upload.twig:39
-msgid "File"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/files/results.twig:26
+#: modules/johncms/downloads/templates/admin/file.twig:198
+#: modules/johncms/downloads/templates/admin/files/results.twig:98
 msgid "Size"
-msgstr ""
+msgstr "Kích thước"
 
-#: modules/johncms/downloads/templates/admin/files/results.twig:27
-#: modules/johncms/downloads/templates/admin/moderation.twig:36
-msgid "Date"
-msgstr "Ngày"
-
-#: modules/johncms/downloads/templates/admin/import.twig:27
-msgid "Link to file"
-msgstr "Liên kết đến tập tin"
-
-#: modules/johncms/downloads/templates/admin/import.twig:32
-#: modules/johncms/downloads/templates/public/upload.twig:58
-msgid "File Name"
-msgstr "Tên Tệp"
-
-#: modules/johncms/downloads/templates/admin/import.twig:34
-msgid "max. 200 characters"
-msgstr "tối đa 200 ký tự"
-
-#: modules/johncms/downloads/templates/admin/import.twig:56
-msgid "max. 100 characters"
-msgstr "tối đa 100 kí tự"
-
-#: modules/johncms/downloads/templates/admin/import.twig:63
-#: modules/johncms/downloads/templates/public/upload.twig:66
-msgid "Choose screenshot"
-msgstr "Tải lên ảnh chụp màn hình"
-
-#: modules/johncms/downloads/templates/admin/index.twig:23
-msgid "Settings"
-msgstr "Tùy chọn Thiết lập"
-
-#: modules/johncms/downloads/templates/admin/index.twig:56
-msgid "The downloads have no sections yet"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/index.twig:57
-msgid "Create a folder: the files of the downloads go into it."
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/index.twig:66
-msgid "Uploads"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/index.twig:87
-msgid "Members upload"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:30
-msgid "Import File"
-msgstr "Tải lên tệp từ xa (Import)"
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:46
+#: modules/johncms/downloads/templates/admin/file.twig:200
+#: modules/johncms/downloads/templates/admin/maintenance.twig:37
 msgid "Added"
-msgstr "Đã Thêm"
+msgstr "Đã thêm"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:50
-msgid "Categories"
-msgstr "Thể loại"
+#: modules/johncms/downloads/templates/admin/file.twig:201
+#: modules/johncms/downloads/templates/admin/files/results.twig:99
+msgctxt "column"
+msgid "Downloads"
+msgstr "Tải xuống"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:52
-msgid "Additional Files"
-msgstr "Tệp bổ sung"
+#: modules/johncms/downloads/templates/admin/file.twig:202
+#: modules/johncms/downloads/templates/public/view.twig:178
+msgid "Rating"
+msgstr "Đánh giá"
 
-#: modules/johncms/downloads/templates/admin/maintenance.twig:63
-msgid "Scan the downloads directory"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:66
-msgid "New files and folders found on disk are added to the downloads. Every option goes into the subfolders too."
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:70
-msgid "This folder"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:71
-msgid "This folder, with the screenshots and descriptions lying next to the files"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:73
-#: modules/johncms/downloads/templates/admin/maintenance.twig:76
-msgid "Entire Downloads"
-msgstr "Toàn bộ lượt tải"
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:78
-msgid "To scan one section, open it from its menu in the tree of the downloads."
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:88
-#: modules/johncms/downloads/templates/admin/maintenance.twig:95
-msgid "Update counters"
-msgstr "Cập nhật bộ đếm"
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:91
-msgid "The numbers of files shown beside the sections are counted again."
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/maintenance.twig:106
-msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/moderation.twig:29
-msgid "There are no files awaiting moderation"
-msgstr ""
-
-#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:21
-msgid "Save"
-msgstr "Lưu lại"
-
-#: modules/johncms/downloads/templates/admin/settings.twig:24
+#: modules/johncms/downloads/templates/admin/file.twig:203
+#: modules/johncms/downloads/templates/admin/settings.twig:25
 #: modules/johncms/downloads/templates/public/components/file-row.twig:22
-#: modules/johncms/downloads/templates/public/view.twig:168
+#: modules/johncms/downloads/templates/public/view.twig:169
 msgid "Comments"
 msgstr "Bình luận"
 
-#: modules/johncms/downloads/templates/admin/settings.twig:30
-msgid "Comments in the downloads"
-msgstr ""
+#: modules/johncms/downloads/templates/admin/file.twig:209
+#: modules/johncms/downloads/templates/public/view.twig:132
+msgid "Additional files"
+msgstr "Tập tin bổ sung"
+
+#: modules/johncms/downloads/templates/admin/file.twig:218
+#: modules/johncms/downloads/templates/admin/files/results.twig:101
+#: modules/johncms/downloads/templates/admin/files/results.twig:173
+#: modules/johncms/downloads/templates/admin/sections.twig:38
+#: modules/johncms/downloads/templates/admin/sections.twig:63
+msgid "Actions"
+msgstr "Thao tác"
+
+#: modules/johncms/downloads/templates/admin/file.twig:219
+msgid "Rename"
+msgstr "Đổi tên"
+
+#: modules/johncms/downloads/templates/admin/file.twig:230
+msgid "Select File"
+msgstr "Chọn tập tin"
+
+#: modules/johncms/downloads/templates/admin/file.twig:237
+msgid "What the link to this file says on the page of the file; its name if left empty."
+msgstr "Văn bản của liên kết trên trang tập tin. Nếu để trống, tên tập tin sẽ được dùng."
+
+#: modules/johncms/downloads/templates/admin/file.twig:241
+msgid "Attach"
+msgstr "Đính kèm"
+
+#: modules/johncms/downloads/templates/admin/files.twig:45
+msgid "Search files"
+msgstr "Tìm tập tin"
+
+#: modules/johncms/downloads/templates/admin/files.twig:46
+msgid "Title, name on disk or ID"
+msgstr "Tiêu đề, tên trên đĩa hoặc ID"
+
+#: modules/johncms/downloads/templates/admin/files.twig:64
+msgid "Selected: %d"
+msgstr "Đã chọn: %d"
+
+#: modules/johncms/downloads/templates/admin/files.twig:64
+msgid "%d not shown"
+msgstr "%d tập tin không hiển thị"
+
+#: modules/johncms/downloads/templates/admin/files.twig:87
+msgid "Clear selection"
+msgstr "Bỏ chọn tất cả"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:21
+msgid "%s file is waiting for moderation."
+msgid_plural "%s files are waiting for moderation."
+msgstr[0] "%s tập tin đang chờ duyệt."
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:28
+msgid "Show them"
+msgstr "Xem các tập tin"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:56
+msgid "No files found"
+msgstr "Không tìm thấy tập tin"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:57
+msgid "Change the search or reset the filters."
+msgstr "Đổi từ khóa tìm kiếm hoặc đặt lại bộ lọc."
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:85
+msgid "Continue"
+msgstr "Tiếp tục"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:92
+msgid "Select all files on this page"
+msgstr "Chọn tất cả tập tin trên trang này"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:93
+msgid "Select files"
+msgstr "Chọn tập tin"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:100
+msgid "Date"
+msgstr "Ngày"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:108
+msgid "Select file: %s"
+msgstr "Chọn tập tin: %s"
+
+#: modules/johncms/downloads/templates/admin/files/results.twig:129
+msgid "%s download"
+msgid_plural "%s downloads"
+msgstr[0] "%s lượt tải xuống"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:41
+msgid "Categories"
+msgstr "Thể loại"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:43
+msgid "Additional Files"
+msgstr "Tập tin bổ sung"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:54
+msgid "Scan the downloads directory"
+msgstr "Quét thư mục tải xuống"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:57
+msgid "New files and folders found on disk are added to the downloads. Every option goes into the subfolders too."
+msgstr "Các tập tin và thư mục mới tìm thấy trên đĩa sẽ được thêm vào mục Tải xuống. Tất cả tùy chọn đều quét cả thư mục con."
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:61
+msgid "This folder"
+msgstr "Thư mục này"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:62
+msgid "This folder, with the screenshots and descriptions lying next to the files"
+msgstr "Thư mục này, bao gồm ảnh chụp màn hình và mô tả đặt cạnh tập tin"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:64
+#: modules/johncms/downloads/templates/admin/maintenance.twig:67
+msgid "Entire Downloads"
+msgstr "Toàn bộ mục Tải xuống"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:69
+msgid "To scan one section, open it from its menu in the tree of the downloads."
+msgstr "Để quét một chuyên mục, hãy mở tùy chọn quét trong menu của chuyên mục ở cây Tải xuống."
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:79
+#: modules/johncms/downloads/templates/admin/maintenance.twig:86
+msgid "Update counters"
+msgstr "Cập nhật bộ đếm"
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:82
+msgid "The numbers of files shown beside the sections are counted again."
+msgstr "Số tập tin hiển thị cạnh các chuyên mục sẽ được tính lại."
+
+#: modules/johncms/downloads/templates/admin/maintenance.twig:97
+msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
+msgstr "Bản ghi của các tập tin và thư mục đã bị xóa khỏi đĩa sẽ được gỡ khỏi toàn bộ mục Tải xuống."
+
+#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
+msgid "What the link to this file says on the page of the file."
+msgstr "Văn bản liên kết đến tập tin này trên trang tập tin."
+
+#: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:21
+msgid "Save"
+msgstr "Lưu"
+
+#: modules/johncms/downloads/templates/admin/sections.twig:28
+msgid "The downloads have no sections yet"
+msgstr "Mục Tải xuống chưa có chuyên mục"
+
+#: modules/johncms/downloads/templates/admin/sections.twig:29
+msgid "Add a section: the files of the downloads go into it."
+msgstr "Thêm chuyên mục để chứa các tập tin tải xuống."
+
+#: modules/johncms/downloads/templates/admin/sections.twig:50
+msgid "Members upload"
+msgstr "Thành viên tải lên"
+
+#: modules/johncms/downloads/templates/admin/sections.twig:59
+msgid "%s file"
+msgid_plural "%s files"
+msgstr[0] "%s tập tin"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:31
+msgid "Comments in the downloads"
+msgstr "Bình luận trong mục Tải xuống"
+
+#: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
-msgstr ""
+msgstr "Khi tắt, bình luận về tập tin chỉ hiện với những người có vai trò được phép luôn xem bình luận."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"
-msgstr ""
+msgstr "Chưa có bình luận"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:17
 msgid "The comments on the files will appear here."
-msgstr ""
+msgstr "Bình luận về các tập tin sẽ xuất hiện ở đây."
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:15
 msgid "updated %s"
-msgstr ""
+msgstr "cập nhật %s"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:17
 msgid "Collections"
-msgstr ""
+msgstr "Bộ sưu tập"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:20
 #: modules/johncms/downloads/templates/public/top-files.twig:19
 msgid "Top Files"
-msgstr "Top tập tin"
+msgstr "Tập tin nổi bật"
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:13
 msgid "New"
@@ -1151,15 +1342,15 @@ msgstr "Mới"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
-msgstr ""
+msgstr "Di chuyển tập tin?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the section “%s”."
-msgstr ""
+msgstr "Tập tin «%s» sẽ được chuyển đến chuyên mục «%s»."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the opened section."
-msgstr ""
+msgstr "Tập tin «%s» sẽ được chuyển đến chuyên mục đang mở."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"
@@ -1173,38 +1364,34 @@ msgstr "Trực tuyến"
 #: modules/johncms/downloads/templates/public/index.twig:49
 msgid "%d file"
 msgid_plural "%d files"
-msgstr[0] ""
+msgstr[0] "%d tập tin"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
-msgstr ""
+msgstr "Chưa có tập tin yêu thích"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "Add a file from its page to find it here."
-msgstr ""
+msgstr "Thêm tập tin vào mục yêu thích từ trang tập tin để xem ở đây."
 
 #: modules/johncms/downloads/templates/public/index.twig:32
-#: modules/johncms/downloads/templates/public/view.twig:215
+#: modules/johncms/downloads/templates/public/view.twig:216
 msgid "Manage in the panel"
-msgstr ""
+msgstr "Quản lý trong bảng quản trị"
 
 #: modules/johncms/downloads/templates/public/index.twig:40
 msgid "Browse the catalogue and download the files you need."
-msgstr ""
+msgstr "Duyệt danh mục và tải xuống các tập tin bạn cần."
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d subsection"
 msgid_plural "%d subsections"
-msgstr[0] ""
+msgstr[0] "%d chuyên mục con"
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-
-#: modules/johncms/downloads/templates/public/index.twig:65
-msgid "Sections"
-msgstr "Phòng"
+msgstr[0] "%d chuyên mục"
 
 #: modules/johncms/downloads/templates/public/index.twig:85
 msgid "Sorting"
@@ -1220,33 +1407,33 @@ msgstr "giảm dần"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in descending order"
-msgstr ""
+msgstr "Sắp xếp giảm dần"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in ascending order"
-msgstr ""
+msgstr "Sắp xếp tăng dần"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "The section is empty"
-msgstr ""
+msgstr "Chuyên mục trống"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "Files of the section will appear here."
-msgstr ""
+msgstr "Các tập tin trong chuyên mục sẽ xuất hiện ở đây."
 
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
 #: modules/johncms/downloads/templates/public/view.twig:27
 msgid "In the section"
-msgstr ""
+msgstr "Trong chuyên mục"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "No new files"
-msgstr ""
+msgstr "Không có tập tin mới"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "Files added in the last three days appear here."
-msgstr ""
+msgstr "Các tập tin được thêm trong ba ngày qua sẽ xuất hiện ở đây."
 
 #: modules/johncms/downloads/templates/public/search.twig:27
 msgid "Search query"
@@ -1258,15 +1445,15 @@ msgstr "Tìm kiếm trong mô tả"
 
 #: modules/johncms/downloads/templates/public/search.twig:44
 msgid "Found"
-msgstr ""
+msgstr "Tìm thấy"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Nothing found"
-msgstr ""
+msgstr "Không tìm thấy kết quả"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Try another word or search in the descriptions too."
-msgstr ""
+msgstr "Thử từ khóa khác hoặc tìm cả trong phần mô tả."
 
 #: modules/johncms/downloads/templates/public/search.twig:47
 msgid "New Search"
@@ -1274,11 +1461,11 @@ msgstr "Tìm kiếm mới"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "Search the files"
-msgstr ""
+msgstr "Tìm tập tin"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "By the name of a file, without regard to case; from 2 to 64 characters."
-msgstr ""
+msgstr "Tìm theo tên tập tin, không phân biệt chữ hoa hay chữ thường. Nhập từ 2 đến 64 ký tự."
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 #: modules/johncms/downloads/templates/public/top-users.twig:23
@@ -1287,7 +1474,7 @@ msgstr "Danh sách trống"
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 msgid "The top fills up as files are downloaded."
-msgstr ""
+msgstr "Bảng xếp hạng sẽ có dữ liệu khi có lượt tải xuống."
 
 #: modules/johncms/downloads/templates/public/top-users.twig:18
 msgid "Users"
@@ -1295,19 +1482,23 @@ msgstr "Thành viên"
 
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "Users who upload files appear here."
-msgstr ""
+msgstr "Các thành viên tải tập tin lên sẽ xuất hiện ở đây."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:21
 msgid "File “%s” is uploaded"
-msgstr ""
+msgstr "Đã tải lên tập tin «%s»"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:24
 msgid "It appears in the downloads once a moderator accepts it."
-msgstr ""
+msgstr "Tập tin sẽ xuất hiện trong mục Tải xuống sau khi điều hành viên duyệt."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:26
 msgid "It is already in the section “%s”."
-msgstr ""
+msgstr "Tập tin đã có trong chuyên mục «%s»."
+
+#: modules/johncms/downloads/templates/public/upload-result.twig:29
+msgid "Screenshot is attached"
+msgstr "Đã đính kèm ảnh chụp màn hình"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:42
 msgid "Upload more"
@@ -1315,11 +1506,11 @@ msgstr "Tải lên thêm"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:44
 msgid "Open the file"
-msgstr ""
+msgstr "Mở tập tin"
 
 #: modules/johncms/downloads/templates/public/upload.twig:33
 msgid "Choose the file again: the browser does not keep it after an error."
-msgstr ""
+msgstr "Hãy chọn lại tập tin vì trình duyệt không giữ tập tin sau khi xảy ra lỗi."
 
 #: modules/johncms/downloads/templates/public/upload.twig:42
 msgid "Choose file"
@@ -1327,55 +1518,71 @@ msgstr "Chọn tập tin"
 
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Up to %d KB."
-msgstr ""
+msgstr "Tối đa %d KB."
 
 #: modules/johncms/downloads/templates/public/upload.twig:52
 msgid "A moderator checks the file before it appears in the downloads."
-msgstr ""
+msgstr "Điều hành viên sẽ kiểm tra tập tin trước khi đăng trong mục Tải xuống."
 
 #: modules/johncms/downloads/templates/public/upload.twig:57
 msgid "Names"
-msgstr ""
+msgstr "Tên"
+
+#: modules/johncms/downloads/templates/public/upload.twig:58
+msgid "File Name"
+msgstr "Tên tập tin"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "The title on the site; the name of the file if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Tiêu đề hiển thị trên trang web. Nếu để trống, tên tập tin sẽ được dùng. Tối đa 200 ký tự."
+
+#: modules/johncms/downloads/templates/public/upload.twig:59
+msgid "Save as"
+msgstr "Lưu dưới dạng"
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
-msgstr ""
+msgstr "Tên tập tin trên đĩa, không gồm phần mở rộng. Nếu để trống, tên gốc sẽ được dùng. Tối đa 100 ký tự."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
-msgid "The text of the download link. Up to 200 characters."
-msgstr ""
+msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
+msgstr "Văn bản trên nút tải xuống, ví dụ «WinAMP v1.10.233». Nếu để trống, nút sẽ hiện «Tải xuống». Tối đa 200 ký tự."
 
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
-msgstr ""
+msgstr "Ảnh chụp màn hình và mô tả"
+
+#: modules/johncms/downloads/templates/public/upload.twig:66
+msgid "Choose screenshot"
+msgstr "Chọn ảnh chụp màn hình"
 
 #: modules/johncms/downloads/templates/public/upload.twig:68
 msgid "Optional. More screenshots can be added on the page of the file."
-msgstr ""
+msgstr "Không bắt buộc. Có thể thêm ảnh chụp màn hình trên trang tập tin."
+
+#: modules/johncms/downloads/templates/public/upload.twig:83
+msgid "Upload"
+msgstr "Tải lên"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "No files yet"
-msgstr ""
+msgstr "Chưa có tập tin"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "Files this user uploads appear here."
-msgstr ""
+msgstr "Các tập tin do thành viên này tải lên sẽ xuất hiện ở đây."
 
 #: modules/johncms/downloads/templates/public/view.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "đăng %s"
 
 #: modules/johncms/downloads/templates/public/view.twig:37
 msgid "Awaiting moderation"
-msgstr ""
+msgstr "Đang chờ duyệt"
 
 #: modules/johncms/downloads/templates/public/view.twig:81
 msgid "Manage"
-msgstr ""
+msgstr "Quản lý"
 
 #: modules/johncms/downloads/templates/public/view.twig:86
 #: modules/johncms/downloads/templates/public/view.twig:87
@@ -1384,44 +1591,40 @@ msgstr "Ảnh chụp màn hình:"
 
 #: modules/johncms/downloads/templates/public/view.twig:97
 msgid "File properties"
-msgstr ""
+msgstr "Thuộc tính tập tin"
 
-#: modules/johncms/downloads/templates/public/view.twig:140
+#: modules/johncms/downloads/templates/public/view.twig:141
 msgid "One more file"
 msgid_plural "%d more files"
-msgstr[0] ""
+msgstr[0] "Thêm %d tập tin"
 
-#: modules/johncms/downloads/templates/public/view.twig:161
+#: modules/johncms/downloads/templates/public/view.twig:162
 msgid "Uploaded by"
-msgstr ""
+msgstr "Người tải lên"
 
-#: modules/johncms/downloads/templates/public/view.twig:177
-msgid "Rating"
-msgstr "Đánh giá"
-
-#: modules/johncms/downloads/templates/public/view.twig:181
-#: modules/johncms/downloads/templates/public/view.twig:190
-msgid "Like"
-msgstr ""
-
-#: modules/johncms/downloads/templates/public/view.twig:184
+#: modules/johncms/downloads/templates/public/view.twig:182
 #: modules/johncms/downloads/templates/public/view.twig:191
+msgid "Like"
+msgstr "Thích"
+
+#: modules/johncms/downloads/templates/public/view.twig:185
+#: modules/johncms/downloads/templates/public/view.twig:192
 msgid "Dislike"
-msgstr ""
+msgstr "Không thích"
 
-#: modules/johncms/downloads/templates/public/view.twig:197
+#: modules/johncms/downloads/templates/public/view.twig:198
 msgid "%d%% approve"
-msgstr ""
+msgstr "%d%% tán thành"
 
-#: modules/johncms/downloads/templates/public/view.twig:199
+#: modules/johncms/downloads/templates/public/view.twig:200
 msgid "No votes yet"
-msgstr ""
+msgstr "Chưa có lượt bình chọn"
 
-#: modules/johncms/downloads/templates/public/view.twig:208
+#: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Remove from Favorites"
-msgstr "Bỏ khỏi mục Ưa thích"
+msgstr "Bỏ khỏi mục yêu thích"
 
-#: modules/johncms/downloads/templates/public/view.twig:208
+#: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
-msgstr "Thêm vào mục Ưa thích"
+msgstr "Thêm vào mục yêu thích"
 

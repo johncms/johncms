@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/library/src/Application/CommentFeed/LibraryCommentFeedSource.php:48
 #: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:71
@@ -64,7 +64,7 @@ msgstr "Viết bài"
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:65
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:44
 msgid "Access denied"
-msgstr "Truy cập bị từ chối"
+msgstr "Không có quyền truy cập"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:123
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:76
@@ -76,7 +76,7 @@ msgstr "Bạn chưa nhập tên"
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "Bạn đang gửi bài viết quá nhanh. Hãy đợi %value% giây."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164
@@ -86,23 +86,23 @@ msgstr "Bạn chưa nhập văn bản"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:142
 msgid "Invalid file format allowed * .txt"
-msgstr "Định dạng tệp không hợp lệ được phép * .txt"
+msgstr "Định dạng tập tin không hợp lệ. Chỉ chấp nhận *.txt"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:149
 msgid "The file is invalid encoding, preferably UTF-8"
-msgstr "Tập tin là không hợp lệ mã hóa, tốt nhất là UTF-8"
+msgstr "Bảng mã của tập tin không hợp lệ. Nên dùng UTF-8"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
 msgid "The article is saved, but its cover could not be uploaded."
-msgstr ""
+msgstr "Đã lưu bài viết nhưng không tải được ảnh bìa lên."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:205
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
-msgstr "Cảm ơn bạn cho những gì chúng tôi đã viết. Sau khi kiểm tra kiểm duyệt, bài viết của bạn sẽ được công bố trong thư viện."
+msgstr "Cảm ơn bạn đã gửi bài. Bài viết sẽ được đăng trong thư viện sau khi điều hành viên duyệt."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:210
 msgid "Article added"
-msgstr "Bài viết mới nhất được gửi"
+msgstr "Đã thêm bài viết"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:42
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:64
@@ -111,12 +111,12 @@ msgstr "Bài viết mới nhất được gửi"
 #: modules/johncms/library/templates/public/index.twig:51
 #: modules/johncms/library/templates/public/sections.twig:52
 msgid "Create Section"
-msgstr "Tạo phần"
+msgstr "Tạo chuyên mục"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
 #, php-format
 msgid "Section \"%s\" has been created."
-msgstr ""
+msgstr "Đã tạo chuyên mục «%s»."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
@@ -142,36 +142,36 @@ msgstr "Xóa"
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:46
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Access forbidden"
-msgstr "Truy cập bị từ chối"
+msgstr "Không có quyền truy cập"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:55
 #, php-format
 msgid "Article \"%s\" has been deleted."
-msgstr ""
+msgstr "Đã xóa bài viết «%s»."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:43
 #, php-format
 msgid "Cover image for article \"%s\" has been deleted."
-msgstr ""
+msgstr "Đã xóa ảnh bìa của bài viết «%s»."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
-msgstr ""
+msgstr "Đã xóa chuyên mục «%s»."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted with all its contents."
-msgstr ""
+msgstr "Đã xóa chuyên mục «%s» cùng toàn bộ nội dung."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:63
 #, php-format
 msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
-msgstr ""
+msgstr "Đã xóa chuyên mục «%s» và chuyển nội dung sang «%s»."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:65
 msgid "Choose where the contents of the section go."
-msgstr ""
+msgstr "Chọn nơi chuyển nội dung của chuyên mục đến."
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
@@ -179,7 +179,7 @@ msgstr "Tên tác giả"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author last name"
-msgstr "Tác giả tên cuối cùng"
+msgstr "Họ của tác giả"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:91
 msgid "Date"
@@ -190,39 +190,39 @@ msgstr "Ngày"
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:127
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
 msgid "Edit Article"
-msgstr "Chỉnh sửa bài viết"
+msgstr "Sửa bài viết"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:98
 msgid "Choose a section of articles"
-msgstr ""
+msgstr "Chọn chuyên mục chứa bài viết"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
-msgstr ""
+msgstr "Đã lưu thay đổi nhưng không tải được ảnh bìa lên."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
 msgid "Changes saved successfully."
-msgstr ""
+msgstr "Đã lưu thay đổi."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 msgid "Changes saved. The article is shown once a moderator publishes it."
-msgstr ""
+msgstr "Đã lưu thay đổi. Bài viết sẽ hiển thị sau khi điều hành viên đăng."
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:43
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:57
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:98
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:99
 msgid "Edit Section"
-msgstr "Chỉnh sửa chuyên mục"
+msgstr "Sửa chuyên mục"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:85
 msgid "Choose a section of sections"
-msgstr ""
+msgstr "Chọn chuyên mục chứa các chuyên mục con"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "The top of the library"
-msgstr ""
+msgstr "Cấp cao nhất của thư viện"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
@@ -234,7 +234,7 @@ msgstr "Bình luận mới nhất"
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:43
 #: modules/johncms/library/templates/public/components/toolbar.twig:14
 msgid "New Articles"
-msgstr "Bài Viết Mới"
+msgstr "Bài viết mới"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:43
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:62
@@ -242,16 +242,16 @@ msgstr "Bài Viết Mới"
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:103
 #: modules/johncms/library/templates/public/components/toolbar.twig:19
 msgid "Moderation Articles"
-msgstr "Kiểm duyệt bài viết"
+msgstr "Duyệt bài viết"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
 msgid "The article \"%s\" is published."
-msgstr ""
+msgstr "Đã đăng bài viết «%s»."
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
-msgstr "Tất cả bài viết đã được thêm vào CSDL"
+msgstr "Đã thêm tất cả bài viết vào cơ sở dữ liệu"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
@@ -263,188 +263,188 @@ msgstr "Tìm kiếm"
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
 msgid "The query takes from %d to %d characters."
-msgstr ""
+msgstr "Từ khóa tìm kiếm phải dài từ %d đến %d ký tự."
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Kết quả tìm kiếm cho: %s"
 
 #: modules/johncms/library/src/Application/Controllers/SectionController.php:54
 msgid "Section does not exist"
-msgstr "Phần không tồn tại"
+msgstr "Chuyên mục không tồn tại"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:37
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:45
 #: modules/johncms/library/templates/public/article-form.twig:68
 #: modules/johncms/library/templates/public/article.twig:108
 msgid "Tags"
-msgstr "Nhãn"
+msgstr "Thẻ"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:47
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The list is empty"
-msgstr "Danh sách này trống"
+msgstr "Danh sách trống"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:63
 #, php-format
 msgid "Articles tagged: %s"
-msgstr ""
+msgstr "Bài viết có thẻ: %s"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:39
 #: modules/johncms/library/templates/public/components/toolbar.twig:16
 msgid "Rating articles"
-msgstr "Đánh giá bài viết"
+msgstr "Xếp hạng bài viết"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:58
 msgid "Most readings"
-msgstr "Đọc nhiều nhất"
+msgstr "Được đọc nhiều nhất"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:59
 msgid "By rating"
-msgstr "Bằng cách đánh giá"
+msgstr "Theo điểm đánh giá"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:60
 msgid "By comments"
-msgstr "Bởi bình luận"
+msgstr "Theo số bình luận"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
 msgid "Thank you! Your score: %d of 5"
-msgstr ""
+msgstr "Cảm ơn bạn! Điểm bạn đã chấm: %d trên 5"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:60
 msgid "Choose a score from one to five stars."
-msgstr ""
+msgstr "Chọn mức đánh giá từ một đến năm sao."
 
 #: modules/johncms/library/src/Application/Dashboard/LibraryMetricsProvider.php:25
 msgid "articles added today"
-msgstr ""
+msgstr "bài viết được thêm hôm nay"
 
 #: modules/johncms/library/src/Application/Dashboard/ModerationAttentionProvider.php:34
 #: modules/johncms/library/src/Application/Notifications/ModerationNotificationProvider.php:33
 msgid "Articles on moderation"
-msgstr "Bài viết cần kiểm duyệt"
+msgstr "Bài viết chờ duyệt"
 
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
-msgstr "Thư viện đã đóng cửa"
+msgstr "Thư viện đã đóng"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
-msgstr ""
+msgstr "Đọc bài trong thư viện"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:40
 msgid "Manage the sections and the articles"
-msgstr ""
+msgstr "Quản lý chuyên mục và bài viết"
 
 #: modules/johncms/library/src/Install/Installer.php:35
 msgid "Programming"
-msgstr ""
+msgstr "Lập trình"
 
 #: modules/johncms/library/src/Install/Installer.php:36
 msgid "Articles and guides on development"
-msgstr ""
+msgstr "Bài viết và hướng dẫn lập trình"
 
 #: modules/johncms/library/src/Install/Installer.php:38
 msgid "Materials on the PHP language"
-msgstr ""
+msgstr "Tài liệu về ngôn ngữ PHP"
 
 #: modules/johncms/library/src/Install/Installer.php:40
 msgid "Materials on JavaScript"
-msgstr ""
+msgstr "Tài liệu về JavaScript"
 
 #: modules/johncms/library/src/Install/Installer.php:41
 msgid "Prose"
-msgstr ""
+msgstr "Văn xuôi"
 
 #: modules/johncms/library/src/Install/Installer.php:42
 msgid "Short stories and essays"
-msgstr ""
+msgstr "Truyện ngắn và tiểu luận"
 
 #: modules/johncms/library/src/Install/Installer.php:43
 msgid "User articles"
-msgstr ""
+msgstr "Bài viết của thành viên"
 
 #: modules/johncms/library/src/Install/Installer.php:44
 msgid "A section where visitors can publish their own articles"
-msgstr ""
+msgstr "Chuyên mục để khách truy cập đăng bài viết của mình"
 
 #: modules/johncms/library/src/Install/Installer.php:72
 msgid "Getting started with PHP"
-msgstr ""
+msgstr "Bắt đầu với PHP"
 
 #: modules/johncms/library/src/Install/Installer.php:73
 msgid "Installing PHP and your first script"
-msgstr ""
+msgstr "Cài đặt PHP và chạy đoạn mã đầu tiên"
 
 #: modules/johncms/library/src/Install/Installer.php:74
 msgid "<p>PHP is a popular language for web development. In this article we cover installing the interpreter and running your first script.</p>"
-msgstr ""
+msgstr "<p>PHP là ngôn ngữ phổ biến để phát triển web. Bài viết này hướng dẫn cài đặt trình thông dịch và chạy đoạn mã đầu tiên.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:76
 msgid "Arrays in PHP"
-msgstr ""
+msgstr "Mảng trong PHP"
 
 #: modules/johncms/library/src/Install/Installer.php:77
 msgid "Indexed and associative arrays"
-msgstr ""
+msgstr "Mảng chỉ mục và mảng kết hợp"
 
 #: modules/johncms/library/src/Install/Installer.php:78
 msgid "<p>Arrays in PHP can be indexed or associative. Let us look at the main functions for working with them.</p>"
-msgstr ""
+msgstr "<p>Mảng trong PHP có thể dùng chỉ mục hoặc khóa liên kết. Hãy xem các hàm chính để làm việc với chúng.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:80
 msgid "JavaScript basics"
-msgstr ""
+msgstr "JavaScript cơ bản"
 
 #: modules/johncms/library/src/Install/Installer.php:81
 msgid "Variables and functions"
-msgstr ""
+msgstr "Biến và hàm"
 
 #: modules/johncms/library/src/Install/Installer.php:82
 msgid "<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>"
-msgstr ""
+msgstr "<p>JavaScript chạy trong trình duyệt và giúp trang web có khả năng tương tác. Hãy bắt đầu với biến và hàm.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:84
 msgid "An autumn evening"
-msgstr ""
+msgstr "Một buổi chiều thu"
 
 #: modules/johncms/library/src/Install/Installer.php:85
 msgid "A short story"
-msgstr ""
+msgstr "Truyện ngắn"
 
 #: modules/johncms/library/src/Install/Installer.php:86
 msgid "<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>"
-msgstr ""
+msgstr "<p>Ngoài cửa sổ, cơn mưa thu ấm áp rơi đều, và thành phố từ từ chìm vào ánh hoàng hôn.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:89
 msgid "My first article"
-msgstr ""
+msgstr "Bài viết đầu tiên của tôi"
 
 #: modules/johncms/library/src/Install/Installer.php:90
 msgid "An example of a user publication"
-msgstr ""
+msgstr "Ví dụ về bài do thành viên đăng"
 
 #: modules/johncms/library/src/Install/Installer.php:91
 msgid "<p>This is an example of an article added by a user. In this section anyone can publish their own material.</p>"
-msgstr ""
+msgstr "<p>Đây là ví dụ về bài viết do một thành viên thêm. Trong chuyên mục này, ai cũng có thể đăng nội dung của mình.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:116
 msgid "<p>Great introduction, straight to the point!</p>"
-msgstr ""
+msgstr "<p>Bài giới thiệu rất hay và đi thẳng vào vấn đề!</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:117
 msgid "<p>Thanks, I bookmarked the article.</p>"
-msgstr ""
+msgstr "<p>Cảm ơn, tôi đã đánh dấu bài viết.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:118
 msgid "<p>It is great that you can publish your own materials.</p>"
-msgstr ""
+msgstr "<p>Thật tuyệt khi có thể đăng nội dung của mình.</p>"
 
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
-msgstr ""
+msgstr "Trong chuyên mục"
 
 #: modules/johncms/library/templates/public/article-form.twig:39
 msgid "Article"
@@ -457,11 +457,11 @@ msgstr "Tiêu đề"
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
-msgstr "Thông báo"
+msgstr "Tóm tắt"
 
 #: modules/johncms/library/templates/public/article-form.twig:46
 msgid "Two lines under the title in the listings; up to 500 characters."
-msgstr ""
+msgstr "Hai dòng bên dưới tiêu đề trong danh sách, tối đa 500 ký tự."
 
 #: modules/johncms/library/templates/public/article-form.twig:51
 msgid "Text"
@@ -469,49 +469,49 @@ msgstr "Văn bản"
 
 #: modules/johncms/library/templates/public/article-form.twig:54
 msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr "Bài viết có thể không sửa được, dữ liệu quá lớn!!!"
+msgstr "Không thể sửa nội dung vì bài viết quá dài!"
 
 #: modules/johncms/library/templates/public/article-form.twig:60
 msgid "Select the text file"
-msgstr "Chọn các tập tin văn bản"
+msgstr "Chọn tập tin văn bản"
 
 #: modules/johncms/library/templates/public/article-form.twig:63
 msgid "A .txt file takes the place of the text above."
-msgstr ""
+msgstr "Nội dung của tập tin .txt sẽ thay cho phần văn bản bên trên."
 
 #: modules/johncms/library/templates/public/article-form.twig:68
 msgid "Separated by commas."
-msgstr ""
+msgstr "Phân cách bằng dấu phẩy."
 
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
-msgstr ""
+msgstr "Ảnh bìa"
 
 #: modules/johncms/library/templates/public/article-form.twig:79
 msgid "Delete Cover Image"
-msgstr ""
+msgstr "Xóa ảnh bìa"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "Replace the cover"
-msgstr ""
+msgstr "Thay ảnh bìa"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "To upload a photo"
-msgstr "Để tải lên một hình ảnh"
+msgstr "Tải ảnh lên"
 
 #: modules/johncms/library/templates/public/article-form.twig:91
 msgid "Settings"
-msgstr "Tùy chọn Thiết lập"
+msgstr "Cài đặt"
 
 #: modules/johncms/library/templates/public/article-form.twig:95
 #: modules/johncms/library/templates/public/components/section-delete.twig:20
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
-msgstr "Mục"
+msgstr "Chuyên mục"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
-msgstr "Bình luận về bài viết"
+msgstr "Cho phép bình luận bài viết"
 
 #: modules/johncms/library/templates/public/article-form.twig:113
 msgid "Verified"
@@ -519,20 +519,20 @@ msgstr "Đã xác nhận"
 
 #: modules/johncms/library/templates/public/article-form.twig:116
 msgid "Number of readings"
-msgstr "Số đọc"
+msgstr "Số lượt đọc"
 
 #: modules/johncms/library/templates/public/article-form.twig:120
 msgid "The section, the publication and the comments of the article are set by the moderators."
-msgstr ""
+msgstr "Điều hành viên quyết định chuyên mục, trạng thái đăng và quyền bình luận của bài viết."
 
 #: modules/johncms/library/templates/public/article-form.twig:126
 #: modules/johncms/library/templates/public/section-form.twig:74
 msgid "Cancel"
-msgstr "Hủy bỏ"
+msgstr "Hủy"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 msgid "Publish"
-msgstr ""
+msgstr "Đăng"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 #: modules/johncms/library/templates/public/section-form.twig:77
@@ -541,28 +541,28 @@ msgstr "Lưu"
 
 #: modules/johncms/library/templates/public/article-form.twig:136
 msgid "Delete the cover image?"
-msgstr ""
+msgstr "Xóa ảnh bìa?"
 
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
-msgstr ""
+msgstr "Từ chuyên mục «%s»"
 
 #: modules/johncms/library/templates/public/article.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "đăng %s"
 
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
-msgstr[0] ""
+msgstr[0] "%s lượt đọc"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
-msgstr ""
+msgstr "Bài viết đang chờ duyệt nên chỉ điều hành viên có thể xem."
 
 #: modules/johncms/library/templates/public/article.twig:51
 msgid "Download file"
-msgstr "Tải tập tin"
+msgstr "Tải xuống tập tin"
 
 #: modules/johncms/library/templates/public/article.twig:64
 #: modules/johncms/library/templates/public/articles.twig:63
@@ -570,25 +570,25 @@ msgstr "Tải tập tin"
 #: modules/johncms/library/templates/public/premod.twig:51
 #: modules/johncms/library/templates/public/sections.twig:55
 msgid "Edit"
-msgstr "Chỉnh sửa"
+msgstr "Sửa"
 
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
-msgstr ""
+msgstr "Xóa bài viết?"
 
 #: modules/johncms/library/templates/public/article.twig:71
 #: modules/johncms/library/templates/public/premod.twig:56
 msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
-msgstr ""
+msgstr "Bình luận, thẻ và điểm đánh giá của bài cũng sẽ bị xóa. Không thể hoàn tác."
 
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
-msgstr ""
+msgstr "Thông tin bài viết"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
-msgstr ""
+msgstr "Người thêm"
 
 #: modules/johncms/library/templates/public/article.twig:95
 msgid "Rating"
@@ -598,11 +598,11 @@ msgstr "Đánh giá"
 #: modules/johncms/library/templates/public/components/article-card.twig:34
 msgid "%s vote"
 msgid_plural "%s votes"
-msgstr[0] ""
+msgstr[0] "%s lượt bình chọn"
 
 #: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
-msgstr ""
+msgstr "Đã đọc"
 
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30
@@ -614,7 +614,7 @@ msgstr "Bình luận"
 #: modules/johncms/library/templates/public/sections.twig:23
 msgid "%s article"
 msgid_plural "%s articles"
-msgstr[0] ""
+msgstr[0] "%s bài viết"
 
 #: modules/johncms/library/templates/public/articles.twig:41
 msgid "Total"
@@ -623,15 +623,15 @@ msgstr "Tổng cộng"
 #: modules/johncms/library/templates/public/articles.twig:48
 #: modules/johncms/library/templates/public/sections.twig:43
 msgid "The section is empty"
-msgstr ""
+msgstr "Chuyên mục trống"
 
 #: modules/johncms/library/templates/public/articles.twig:49
 msgid "Its articles will appear here."
-msgstr ""
+msgstr "Bài viết của chuyên mục sẽ xuất hiện ở đây."
 
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
-msgstr ""
+msgstr "Chỉ điều hành viên mới có thể viết bài trong chuyên mục này."
 
 #: modules/johncms/library/templates/public/components/article-card.twig:21
 msgid "Author:"
@@ -639,32 +639,32 @@ msgstr "Tác giả:"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
-msgstr ""
+msgstr "Lượt đọc"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
-msgstr ""
+msgstr "đến phần thảo luận"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Your score: %d of 5"
-msgstr ""
+msgstr "Điểm bạn đã chấm: %d trên 5"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Rate the article"
-msgstr ""
+msgstr "Đánh giá bài viết"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:18
 msgid "%d star"
 msgid_plural "%d stars"
-msgstr[0] ""
+msgstr[0] "%d sao"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star to change the score"
-msgstr ""
+msgstr "chọn một sao để đổi điểm đánh giá"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star from 1 to 5"
-msgstr ""
+msgstr "chọn từ 1 đến 5 sao"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:16
 #: modules/johncms/library/templates/public/section-form.twig:55
@@ -673,7 +673,7 @@ msgstr "Bài viết"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:19
 msgid "open for writing"
-msgstr ""
+msgstr "cho phép viết bài"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Up"
@@ -685,89 +685,89 @@ msgstr "Xuống"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:18
 msgid "Move the contents to another section"
-msgstr ""
+msgstr "Chuyển nội dung sang chuyên mục khác"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:28
 msgid "Delete together with all the contents"
-msgstr ""
+msgstr "Xóa cùng toàn bộ nội dung"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
-msgstr ""
+msgstr "Xóa chuyên mục «%s»?"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Chuyên mục trống. Không thể hoàn tác."
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section holds sections or articles. Deleting them cannot be undone."
-msgstr ""
+msgstr "Chuyên mục có các chuyên mục con hoặc bài viết. Không thể hoàn tác việc xóa."
 
 #: modules/johncms/library/templates/public/components/stars.twig:8
 msgid "Rating %s of 5"
-msgstr ""
+msgstr "Điểm đánh giá %s trên 5"
 
 #: modules/johncms/library/templates/public/components/toolbar.twig:13
 msgid "Collections"
-msgstr ""
+msgstr "Bộ sưu tập"
 
 #: modules/johncms/library/templates/public/index.twig:16
 msgid "Sections with the articles of the community"
-msgstr ""
+msgstr "Các chuyên mục bài viết của cộng đồng"
 
 #: modules/johncms/library/templates/public/index.twig:19
 msgid "%s section"
 msgid_plural "%s sections"
-msgstr[0] ""
+msgstr[0] "%s chuyên mục"
 
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
-msgstr ""
+msgstr "Thư viện chưa có chuyên mục"
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
-msgstr ""
+msgstr "chuyên mục mới trong thư viện"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:19
 msgid "No comments yet"
-msgstr ""
+msgstr "Chưa có bình luận"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:20
 msgid "The comments on the articles will appear here."
-msgstr ""
+msgstr "Bình luận về các bài viết sẽ xuất hiện ở đây."
 
 #: modules/johncms/library/templates/public/new.twig:19
 msgid "Over the last three days"
-msgstr ""
+msgstr "Trong ba ngày qua"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "No new articles"
-msgstr ""
+msgstr "Không có bài viết mới"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "The articles published over the last three days will appear here."
-msgstr ""
+msgstr "Các bài viết đăng trong ba ngày qua sẽ xuất hiện ở đây."
 
 #: modules/johncms/library/templates/public/premod.twig:24
 msgid "Publish all the articles waiting for moderation?"
-msgstr ""
+msgstr "Đăng tất cả bài viết đang chờ duyệt?"
 
 #: modules/johncms/library/templates/public/premod.twig:26
 #: modules/johncms/library/templates/public/premod.twig:28
 msgid "Approve all"
-msgstr "Chấp nhận tất cả"
+msgstr "Duyệt tất cả"
 
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Đang chờ duyệt"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
-msgstr ""
+msgstr "Không có bài viết nào đang chờ duyệt."
 
 #: modules/johncms/library/templates/public/premod.twig:71
 msgid "The articles the members write appear here before they are published."
-msgstr ""
+msgstr "Các bài viết do thành viên soạn sẽ xuất hiện ở đây trước khi được đăng."
 
 #: modules/johncms/library/templates/public/premod.twig:47
 msgid "Approve"
@@ -783,86 +783,86 @@ msgstr "Tìm kiếm trong tiêu đề bài viết"
 
 #: modules/johncms/library/templates/public/search.twig:43
 msgid "Found"
-msgstr ""
+msgstr "Tìm thấy"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "Không tìm thấy kết quả"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Try another word or search in the titles only."
-msgstr ""
+msgstr "Thử từ khóa khác hoặc chỉ tìm trong tiêu đề."
 
 #: modules/johncms/library/templates/public/search.twig:52
 msgid "Search the library"
-msgstr ""
+msgstr "Tìm trong thư viện"
 
 #: modules/johncms/library/templates/public/search.twig:53
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "Tìm trong nội dung hoặc tiêu đề bài viết, không phân biệt chữ hoa hay chữ thường. Nhập từ 4 đến 64 ký tự. Kết quả phù hợp nhất hiển thị trước."
 
 #: modules/johncms/library/templates/public/section-form.twig:27
 msgid "Section description"
-msgstr "Phần mô tả"
+msgstr "Mô tả chuyên mục"
 
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
-msgstr ""
+msgstr "Hiển thị dưới tên trong danh sách và dưới tiêu đề của chuyên mục."
 
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
-msgstr "Di chuyển đến mục"
+msgstr "Chuyển đến chuyên mục"
 
 #: modules/johncms/library/templates/public/section-form.twig:45
 msgid "Section type"
-msgstr "Phần loại"
+msgstr "Loại chuyên mục"
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds sections."
-msgstr ""
+msgstr "Chuyên mục chứa các chuyên mục con."
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds articles."
-msgstr ""
+msgstr "Chuyên mục chứa bài viết."
 
 #: modules/johncms/library/templates/public/section-form.twig:49
 msgid "What a section holds is chosen while it is empty."
-msgstr ""
+msgstr "Có thể chọn loại nội dung khi chuyên mục còn trống."
 
 #: modules/johncms/library/templates/public/section-form.twig:59
 msgid "Sections"
-msgstr "Phần"
+msgstr "Chuyên mục"
 
 #: modules/johncms/library/templates/public/section-form.twig:66
 msgid "Members write articles here"
-msgstr ""
+msgstr "Thành viên có thể viết bài ở đây"
 
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
-msgstr ""
+msgstr "Áp dụng cho chuyên mục chứa bài viết. Điều hành viên sẽ đăng các bài do thành viên soạn."
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"
 msgid_plural "%s subsections"
-msgstr[0] ""
+msgstr[0] "%s chuyên mục con"
 
 #: modules/johncms/library/templates/public/sections.twig:44
 msgid "Its subsections will appear here."
-msgstr ""
+msgstr "Các chuyên mục con sẽ xuất hiện ở đây."
 
 #: modules/johncms/library/templates/public/tags.twig:25
 msgid "No articles carry this tag"
-msgstr ""
+msgstr "Không có bài viết nào mang thẻ này"
 
 #: modules/johncms/library/templates/public/top.twig:17
 msgid "Sort"
-msgstr "Săp xếp"
+msgstr "Sắp xếp"
 
 #: modules/johncms/library/templates/public/top.twig:26
 msgid "Top articles"
-msgstr ""
+msgstr "Bài viết nổi bật"
 
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
-msgstr ""
+msgstr "Các bài viết được đọc, đánh giá và thảo luận sẽ xuất hiện ở đây."
 

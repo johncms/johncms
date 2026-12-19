@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
@@ -23,22 +23,22 @@ msgstr "Tất cả các tin nhắn cũ hơn 1 ngày đã bị xóa"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
-msgstr "Toàn thanh toán bù trừ xong"
+msgstr "Đã xóa sạch sổ lưu bút"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
 msgid "Delete message"
-msgstr "Xóa bài viết"
+msgstr "Xóa tin nhắn"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:39
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:50
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:54
 msgid "Wrong data"
-msgstr "Sai dữ liệu"
+msgstr "Dữ liệu không hợp lệ"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
-msgstr ""
+msgstr "Đã xóa tin nhắn"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
@@ -49,13 +49,13 @@ msgstr "Chỉnh sửa tin nhắn"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
-msgstr ""
+msgstr "Đã lưu tin nhắn"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
-msgstr "Dành cho BQT"
+msgstr "Câu lạc bộ quản trị"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
@@ -63,57 +63,57 @@ msgstr "Dành cho BQT"
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
 msgid "Guestbook"
-msgstr "Lưu bút Của Bạn"
+msgstr "Sổ lưu bút"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:60
 msgid "Guestbook is closed"
-msgstr "Lưu bị đóng cửa"
+msgstr "Sổ lưu bút đã đóng"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:91
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "Đã đăng tin nhắn của bạn"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "Phòng trò chuyện của nhóm dự án. Hãy thảo luận công việc tại đây."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "Phòng trò chuyện công khai của dự án. Hãy tôn trọng nhau và đừng gửi tin nhắn dồn dập."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "lời nhắn trong sổ lưu bút hôm nay"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
-msgstr "Quản Trị Nói Chuyện"
+msgstr "Phòng trò chuyện của ban quản trị"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "Đọc sổ lưu bút"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "Viết lời nhắn trong sổ lưu bút"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "Chỉnh sửa và xóa lời nhắn của người khác"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "Xóa sạch sổ lưu bút"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "Vào câu lạc bộ quản trị"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "Chào mừng bạn đến với câu lạc bộ quản trị!\nChỉ điều hành viên và quản trị viên mới có quyền truy cập.\nThành viên thông thường không thể vào đây."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,15 +124,15 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "Sổ lưu bút hỗ trợ định dạng văn bản trong trình soạn thảo trực quan:<br>\n<span style=\"font-weight: bold\">in đậm</span><br>\n<span style=\"font-style:italic\">in nghiêng</span><br>\n<span style=\"text-decoration:underline\">gạch chân</span><br>\n<span style=\"color:red\">đỏ</span><br>\n<span style=\"color:green\">xanh lá</span><br>\n<span style=\"color:blue\">xanh dương</span><br>\nBạn có thể chèn liên kết như <a href=\"https://johncms.com\">https://johncms.com</a>, ảnh, bảng, video và nhiều nội dung khác"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "Chào mừng bạn đến với sổ lưu bút!"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "Phản hồi mẫu của quản trị viên"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
@@ -140,7 +140,7 @@ msgstr "Khách"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
-msgstr "Chỉnh sửa:"
+msgstr "Đã chỉnh sửa:"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
@@ -156,7 +156,7 @@ msgstr "Chỉnh sửa"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "Xóa tin nhắn này?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
@@ -165,12 +165,12 @@ msgstr "Xóa"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr "Các bút là trống rỗng.<br><strong>Be đầu tiên! :)</strong>"
+msgstr "Sổ lưu bút đang trống.<br><strong>Hãy là người đầu tiên để lại lời nhắn! :)</strong>"
 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
+msgstr[0] "%d tin nhắn"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -178,7 +178,7 @@ msgstr[0] ""
 #: modules/johncms/guestbook/templates/public/index.twig:64
 #: modules/johncms/guestbook/templates/public/index.twig:66
 msgid "Message"
-msgstr "Mặt cười"
+msgstr "Tin nhắn"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:36
 msgid "Back"
@@ -190,7 +190,7 @@ msgstr "Lưu"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "Hủy trả lời"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
@@ -203,16 +203,16 @@ msgstr "Viết"
 
 #: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"
-msgstr "Cho người dùng đăng ký"
+msgstr "Chỉ dành cho thành viên đã đăng ký"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
-msgstr "Dọn dẹp lưu bút"
+msgstr "Xóa sạch sổ lưu bút"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 #: modules/johncms/guestbook/templates/public/index.twig:89
 msgid "Clear"
-msgstr "Xoá"
+msgstr "Xóa sạch"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
@@ -224,5 +224,5 @@ msgstr "Cũ hơn 1 ngày"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
-msgstr "Xoá tất cả các bài viết"
+msgstr "Xóa tất cả tin nhắn"
 

@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: themes/default/templates/components/site-topbar.twig:20
 #: themes/default/templates/components/site-topbar.twig:39
@@ -27,7 +27,7 @@ msgstr "Tài khoản của tôi"
 #: themes/default/templates/components/site-topbar.twig:31
 #: modules/johncms/profile/templates/public/account.twig:49
 msgid "Public profile"
-msgstr ""
+msgstr "Hồ sơ công khai"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:63
 #: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:29
@@ -43,67 +43,67 @@ msgstr "Hồ sơ Cá nhân"
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:25
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:29
 msgid "Guestbook"
-msgstr "Lưu bút"
+msgstr "Sổ lưu bút"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:74
 #, php-format
 msgid "Guestbook: %s"
-msgstr ""
+msgstr "Sổ lưu bút: %s"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:75
 #, php-format
 msgid "%d entry"
 msgid_plural "%d entries"
-msgstr[0] ""
+msgstr[0] "%d lời nhắn"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:76
 msgid "No entries yet. Be the first."
-msgstr ""
+msgstr "Chưa có lời nhắn. Hãy là người đầu tiên để lại lời nhắn."
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:77
 msgid "Write an entry"
-msgstr ""
+msgstr "Viết lời nhắn"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:78
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to write in the guestbook."
-msgstr ""
+msgstr "Bạn chưa đăng nhập. Bạn cần <a href=\"/login/\">đăng nhập</a> để viết vào sổ lưu bút."
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:79
 msgid "The entry was added"
-msgstr ""
+msgstr "Đã thêm lời nhắn"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:80
 msgid "The entry was saved"
-msgstr ""
+msgstr "Đã lưu lời nhắn"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:81
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:145
 msgid "The entry was deleted"
-msgstr ""
+msgstr "Đã xóa lời nhắn"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:82
 msgid "Delete this entry?"
-msgstr ""
+msgstr "Xóa lời nhắn này?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:84
 #, php-format
 msgid "Delete %d entry of %s here?"
 msgid_plural "Delete all %d entries of %s here?"
-msgstr[0] ""
+msgstr[0] "Xóa %d lời nhắn của %s trong sổ lưu bút này?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format
 msgid "%d entry was deleted"
 msgid_plural "%d entries were deleted"
-msgstr[0] ""
+msgstr[0] "Đã xóa %d lời nhắn"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:89
 msgid "Edit entry"
-msgstr ""
+msgstr "Chỉnh sửa lời nhắn"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:90
 msgid "Enter the text of the entry"
-msgstr ""
+msgstr "Nhập nội dung lời nhắn"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:64
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:75
@@ -118,7 +118,7 @@ msgstr "Hoạt động"
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:72
 #, php-format
 msgid "Activity: %s"
-msgstr ""
+msgstr "Hoạt động: %s"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
@@ -132,7 +132,7 @@ msgstr "Chủ đề"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
 msgid "Guestbook entries"
-msgstr ""
+msgstr "Lời nhắn trong sổ lưu bút"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:55
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:55
@@ -158,11 +158,11 @@ msgstr "Thành viên đã bị cấm"
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:236
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:141
 msgid "Wrong data"
-msgstr "Dữ liệu bị lỗi"
+msgstr "Dữ liệu không hợp lệ"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:118
 msgid "Ban terminated"
-msgstr "Ban chấm dứt"
+msgstr "Đã gỡ lệnh cấm"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:137
 msgid "Ban deleted"
@@ -170,17 +170,17 @@ msgstr "Lệnh cấm đã được xóa"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:150
 msgid "Violations history cleared"
-msgstr "Hành vi vi phạm lịch sử xóa"
+msgstr "Đã xóa sạch lịch sử vi phạm"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:156
 msgid "Violations History"
-msgstr "Hành vi vi phạm lịch sử"
+msgstr "Lịch sử vi phạm"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:179
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:203
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:216
 msgid "Ban the User"
-msgstr "Cấm người dùng"
+msgstr "Cấm thành viên"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:59
 msgid "Password successfully changed"
@@ -225,7 +225,7 @@ msgstr "Lịch sử của IP"
 #: modules/johncms/profile/templates/public/view.twig:190
 #: modules/johncms/profile/templates/public/view.twig:194
 msgid "Karma"
-msgstr "Đã vi phạm"
+msgstr "Karma"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:77
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:237
@@ -234,7 +234,7 @@ msgstr "Truy cập bị từ chối"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
 msgid "New responses"
-msgstr "Mới trả lời"
+msgstr "Phản hồi mới"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"
@@ -252,20 +252,20 @@ msgstr "Quay lại"
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:34
 #: modules/johncms/profile/templates/public/account.twig:39
 msgid "Linked accounts"
-msgstr ""
+msgstr "Tài khoản đã liên kết"
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:58
 msgid "The service has been detached"
-msgstr ""
+msgstr "Đã hủy liên kết dịch vụ"
 
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:62
 msgid "The photo is successfully uploaded"
-msgstr "Ảnh là tải lên thành công"
+msgstr "Đã tải ảnh lên"
 
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:68
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:104
 msgid "Upload Photo"
-msgstr "Upload hình ảnh"
+msgstr "Tải ảnh lên"
 
 #: modules/johncms/profile/src/Application/Controllers/ProfileController.php:30
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:111
@@ -274,27 +274,27 @@ msgstr "Thông tin thành viên"
 
 #: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:26
 msgid "Reset user settings"
-msgstr "Khôi phục cài đặt gốc"
+msgstr "Đặt lại cài đặt của thành viên"
 
 #: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:38
 #, php-format
 msgid "For user %s default settings were set."
-msgstr "Đối với người sử dụng %s cài đặt mặc định đã được thiết lập."
+msgstr "Đã khôi phục cài đặt mặc định cho thành viên %s."
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
 #: modules/johncms/profile/templates/public/account.twig:38
 msgid "My Devices"
-msgstr ""
+msgstr "Thiết bị của tôi"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:79
 msgid "The device has been signed out"
-msgstr ""
+msgstr "Đã đăng xuất khỏi thiết bị"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:94
 #, php-format
 msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
-msgstr[0] ""
+msgstr[0] "Đã đăng xuất khỏi %d thiết bị"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:96
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:119
@@ -305,17 +305,17 @@ msgstr "Cài đặt đã lưu thành công"
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:103
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:207
 msgid "Default settings are set"
-msgstr "Mặc định được cài đặt"
+msgstr "Đã khôi phục cài đặt mặc định"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:163
 #: modules/johncms/profile/templates/public/account.twig:36
 #: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
 msgid "Settings"
-msgstr "Tùy chọn Thiết lập"
+msgstr "Cài đặt"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:184
 msgid "General"
-msgstr ""
+msgstr "Chung"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:189
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
@@ -333,15 +333,15 @@ msgstr "Chỉ dành cho thành viên đã đăng ký"
 #: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:227
 msgid "Ban"
-msgstr "Cấm"
+msgstr "Lệnh cấm"
 
 #: modules/johncms/profile/src/Application/Services/ProfilePermissions.php:29
 msgid "Delete a karma entry"
-msgstr ""
+msgstr "Xóa một mục trong lịch sử karma"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
-msgstr "Nó là cần thiết để điền vào tất cả các lĩnh vực"
+msgstr "Bạn cần điền tất cả các trường"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:43
 msgid "Old password entered incorrectly"
@@ -349,7 +349,7 @@ msgstr "Mật khẩu cũ đã nhập sai"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:47
 msgid "The password confirmation you entered is wrong"
-msgstr "Mật mã xác nhận bạn nhập là sai"
+msgstr "Mật khẩu xác nhận không khớp"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:52
 msgid "The password must contain at least 6 characters"
@@ -357,7 +357,7 @@ msgstr "Mật khẩu phải chứa ít nhất 6 ký tự"
 
 #: modules/johncms/profile/src/Application/UseCases/GetActivityUseCase.php:135
 msgid "Guestbook entry"
-msgstr ""
+msgstr "Lời nhắn trong sổ lưu bút"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanFormContextUseCase.php:34
 msgid "You do not have enough rights to ban this user"
@@ -366,7 +366,7 @@ msgstr "Bạn không có quyền để cấm người dùng này"
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42
 #: modules/johncms/profile/templates/public/ban.twig:23
 msgid "Full block"
-msgstr "Thành viên bị chặn"
+msgstr "Cấm toàn bộ"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:43
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:44
@@ -387,11 +387,11 @@ msgstr "Thư viện"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:70
 msgid "Cancel Ban"
-msgstr "Hủy bỏ Ban"
+msgstr "Hủy lệnh cấm"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:71
 msgid "Ban time is going to the end. Infrigement will be saved in the bans history"
-msgstr "Ban thời điểm sẽ kết thúc. Infrigement sẽ được lưu lại trong cấm lịch sử"
+msgstr "Lệnh cấm sẽ chấm dứt. Vi phạm vẫn được lưu trong lịch sử."
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:78
 msgid "Delete Ban"
@@ -399,7 +399,7 @@ msgstr "Xóa lệnh cấm"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:79
 msgid "Removing ban along with a record in the bans history"
-msgstr "Loại bỏ lệnh cấm cùng với ghi lại vào trong lịch sử của hành vi vi phạm"
+msgstr "Xóa cả lệnh cấm và bản ghi tương ứng trong lịch sử vi phạm"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:91
 #: modules/johncms/profile/templates/public/ban.twig:73
@@ -408,7 +408,7 @@ msgstr "Vô thời hạn (đến khi hủy lệnh cấm)"
 
 #: modules/johncms/profile/src/Application/UseCases/GetEditContextUseCase.php:45
 msgid "You cannot edit profile of higher administration"
-msgstr "Bạn không thể chỉnh sửa tiểu sử của hành chính cao hơn"
+msgstr "Bạn không thể chỉnh sửa hồ sơ của quản trị viên có cấp bậc cao hơn bạn"
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:72
 msgid "All"
@@ -435,7 +435,7 @@ msgstr "Đang chờ xác nhận"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:201
 msgid "E-mail address is not confirmed"
-msgstr "Địa chỉa email chưa được xác nhận"
+msgstr "Địa chỉ email chưa được xác nhận"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:221
 msgid "Edit"
@@ -453,12 +453,12 @@ msgstr "Xóa"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:75
 msgid "Signed in with a password"
-msgstr ""
+msgstr "Đăng nhập bằng mật khẩu"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:80
 #, php-format
 msgid "Signed in through %s"
-msgstr ""
+msgstr "Đăng nhập qua %s"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
@@ -470,12 +470,12 @@ msgstr "Cấm để bình chọn cho quản trị"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:56
 msgid "Cheating karma is forbidden"
-msgstr "Lừa dối nghiệp bị cấm"
+msgstr "Không được gian lận điểm karma"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:62
 #, php-format
 msgid "Users can take part in voting if they have stayed on a site not less %s and their score on the forum %d posts."
-msgstr "Người có thể lấy một phần trong bỏ phiếu nếu họ đã ở trên một trang web không ít %s và điểm của họ trên diễn đàn %d bài viết."
+msgstr "Thành viên có thể bình chọn nếu đã hoạt động trên trang web ít nhất %s và đã đăng ít nhất %d bài trên diễn đàn."
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:63
 msgid "days"
@@ -483,12 +483,12 @@ msgstr "ngày"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:70
 msgid "You can vote for single user just one time for 24 hours"
-msgstr "Bạn có thể bình chọn cho một người duy nhất mỗi 24 giờ"
+msgstr "Bạn chỉ có thể bình chọn cho cùng một thành viên một lần trong 24 giờ"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:76
 #, php-format
 msgid "You have exceeded the limit of votes. New voices will be added %s"
-msgstr "Bạn đã vượt quá giới hạn số phiếu. Voices mới sẽ được thêm vào %s"
+msgstr "Bạn đã hết lượt bình chọn. Lượt mới sẽ được bổ sung vào %s"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:123
 msgid "Confirm email change"
@@ -505,19 +505,19 @@ msgstr "Dung lượng của tập tin vượt quá quy định"
 
 #: modules/johncms/profile/templates/public/account.twig:21
 msgid "Communication"
-msgstr ""
+msgstr "Giao tiếp"
 
 #: modules/johncms/profile/templates/public/account.twig:24
 msgid "My guestbook"
-msgstr ""
+msgstr "Sổ lưu bút của tôi"
 
 #: modules/johncms/profile/templates/public/account.twig:29
 msgid "Sections"
-msgstr "Phòng"
+msgstr "Chuyên mục"
 
 #: modules/johncms/profile/templates/public/account.twig:34
 msgid "Account and security"
-msgstr ""
+msgstr "Tài khoản và bảo mật"
 
 #: modules/johncms/profile/templates/public/account.twig:58
 #: modules/johncms/profile/templates/public/view.twig:135
@@ -526,13 +526,13 @@ msgstr "Đã đăng ký"
 
 #: modules/johncms/profile/templates/public/account.twig:79
 msgid "Unread messages"
-msgstr ""
+msgstr "Tin nhắn chưa đọc"
 
 #: modules/johncms/profile/templates/public/activity.twig:22
 #: modules/johncms/profile/templates/public/ip-history.twig:25
 #: modules/johncms/profile/templates/public/karma.twig:29
 msgid "The list is empty"
-msgstr "Danh sách này là trống rỗng"
+msgstr "Danh sách trống"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:20
 msgid "User:"
@@ -540,7 +540,7 @@ msgstr "Thành viên:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:31
 msgid "Active"
-msgstr "Hoạt động"
+msgstr "Đang có hiệu lực"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:43
 msgid "Blocked by:"
@@ -552,7 +552,7 @@ msgstr "Thời gian:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:51
 msgid "Remains:"
-msgstr "Vẫn là:"
+msgstr "Còn lại:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:70
 msgid "List is empty"
@@ -560,19 +560,19 @@ msgstr "Danh sách trống"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Are you sure want to clean entire history of user violations?"
-msgstr "Có bạn có chắc chắn muốn xóa sạch toàn bộ lịch sử của người dùng vi phạm không?"
+msgstr "Bạn có chắc muốn xóa sạch toàn bộ lịch sử vi phạm của thành viên này không?"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Clear"
-msgstr "Xoá"
+msgstr "Xóa sạch"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:78
 msgid "Clear history"
-msgstr "Xoá lịch sử"
+msgstr "Xóa sạch lịch sử"
 
 #: modules/johncms/profile/templates/public/ban.twig:17
 msgid "Ban:"
-msgstr "Cấm"
+msgstr "Lệnh cấm:"
 
 #: modules/johncms/profile/templates/public/ban.twig:19
 msgid "Ban type"
@@ -604,7 +604,7 @@ msgstr "Lý do"
 
 #: modules/johncms/profile/templates/public/ban.twig:83
 msgid "Apply Ban"
-msgstr "Áp Dụng Lệnh Cấm"
+msgstr "Áp dụng lệnh cấm"
 
 #: modules/johncms/profile/templates/public/ban.twig:84
 #: modules/johncms/profile/templates/public/edit.twig:273
@@ -615,13 +615,13 @@ msgstr "Áp Dụng Lệnh Cấm"
 #: modules/johncms/profile/templates/public/password.twig:53
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
-msgstr "Hủy bỏ"
+msgstr "Hủy"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
 #: modules/johncms/profile/templates/public/components/topic-row.twig:6
 msgid "Hidden"
-msgstr ""
+msgstr "Đã ẩn"
 
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
@@ -630,15 +630,15 @@ msgstr "Tổng cộng:"
 #: modules/johncms/profile/templates/public/components/message-row.twig:13
 #: modules/johncms/profile/templates/public/components/topic-row.twig:13
 msgid "To message"
-msgstr "Tin nhắn"
+msgstr "Đến tin nhắn"
 
 #: modules/johncms/profile/templates/public/edit.twig:29
 msgid "Delete the avatar?"
-msgstr ""
+msgstr "Xóa ảnh đại diện?"
 
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
-msgstr ""
+msgstr "Xóa ảnh?"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
@@ -648,21 +648,21 @@ msgstr "Tên tài khoản"
 #: modules/johncms/profile/templates/public/edit.twig:57
 #: modules/johncms/profile/templates/public/edit.twig:66
 msgid "Nickname"
-msgstr "Tên Bạn"
+msgstr "Biệt danh"
 
 #: modules/johncms/profile/templates/public/edit.twig:62
 msgid "Min.2, Max. 20"
-msgstr "ít nhất.2, nhiều nhất. 20"
+msgstr "Tối thiểu 2, tối đa 20"
 
 #: modules/johncms/profile/templates/public/edit.twig:70
 #: modules/johncms/profile/templates/public/edit.twig:76
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
-msgstr "Tình trạng"
+msgstr "Trạng thái"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
-msgstr "Nhiều nhất. 50"
+msgstr "Tối đa 50"
 
 #: modules/johncms/profile/templates/public/edit.twig:84
 msgid "Avatar"
@@ -721,23 +721,23 @@ msgstr "Về bản thân mình"
 #: modules/johncms/profile/templates/public/edit.twig:175
 #: modules/johncms/profile/templates/public/view.twig:159
 msgid "Contacts"
-msgstr "Danh bạ"
+msgstr "Thông tin liên hệ"
 
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:162
 msgid "Phone number"
-msgstr "Điện thọai"
+msgstr "Số điện thoại"
 
 #: modules/johncms/profile/templates/public/edit.twig:188
 #: modules/johncms/profile/templates/public/edit.twig:194
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "E-mail"
-msgstr ""
+msgstr "Email"
 
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
-msgstr "Địa chỉ email mới : "
+msgstr "Địa chỉ email mới:"
 
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
@@ -755,7 +755,7 @@ msgstr "Cảnh báo! Viết e-mail của bạn một cách chính xác. Mật kh
 #: modules/johncms/profile/templates/public/edit.twig:218
 #: modules/johncms/profile/templates/public/view.twig:170
 msgid "Skype"
-msgstr ""
+msgstr "Skype"
 
 #: modules/johncms/profile/templates/public/edit.twig:224
 #: modules/johncms/profile/templates/public/edit.twig:230
@@ -765,11 +765,11 @@ msgstr "Website"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
-msgstr "Chức năng hành chính"
+msgstr "Chức năng quản trị"
 
 #: modules/johncms/profile/templates/public/edit.twig:239
 msgid "Admin notes"
-msgstr "Quản trị ghi chú"
+msgstr "Ghi chú quản trị"
 
 #: modules/johncms/profile/templates/public/edit.twig:246
 msgid "Prohibit Karma"
@@ -785,11 +785,11 @@ msgstr "Chọn giới tính"
 
 #: modules/johncms/profile/templates/public/edit.twig:264
 msgid "Position on the Site"
-msgstr "Vị trí trên các trang web"
+msgstr "Chức vụ trên trang web"
 
 #: modules/johncms/profile/templates/public/edit.twig:266
 msgid "Roles of the account"
-msgstr ""
+msgstr "Vai trò của tài khoản"
 
 #: modules/johncms/profile/templates/public/edit.twig:272
 #: modules/johncms/profile/templates/public/forum-settings.twig:29
@@ -806,12 +806,12 @@ msgstr "Cài đặt cơ bản"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:25
 msgid "Inverse sorting"
-msgstr "Phân loại ngược"
+msgstr "Sắp xếp theo thứ tự ngược lại"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:31
 #: modules/johncms/profile/templates/public/settings.twig:102
 msgid "Reset Settings"
-msgstr "Phục hồi cài đặt"
+msgstr "Đặt lại cài đặt"
 
 #: modules/johncms/profile/templates/public/images.twig:15
 msgid "Choose file"
@@ -819,15 +819,15 @@ msgstr "Chọn tập tin"
 
 #: modules/johncms/profile/templates/public/images.twig:21
 msgid "Allowed image formats: JPG, PNG, GIF. File size should not exceed %d kb.<br>The new image will replace old (if was)."
-msgstr "Cho phép dạng hình ảnh: thử hình ảnh. Kích thước không nên quá %d chắn.<br>The hình ảnh mới sẽ thay thế, già (nếu là)."
+msgstr "Định dạng ảnh được hỗ trợ: JPG, PNG và GIF. Dung lượng tập tin tối đa là %d KB.<br>Ảnh mới sẽ thay thế ảnh hiện tại, nếu có."
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:14
 msgid "Type of vote"
-msgstr "Loại bỏ phiếu"
+msgstr "Loại bình chọn"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:25
 msgid "Votes quantity"
-msgstr "Số lượng phiếu"
+msgstr "Số lượt bình chọn"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:31
 msgid "Comment"
@@ -840,36 +840,36 @@ msgstr "Bình chọn"
 
 #: modules/johncms/profile/templates/public/karma.twig:52
 msgid "Do you really want to delete comment?"
-msgstr "Bạn có thực sự muốn loại bỏ?"
+msgstr "Bạn có chắc muốn xóa bình luận này không?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 msgid "Do you really want to delete all reviews about user?"
-msgstr "Bạn có thực sự muốn xóa tất cả người dùng đánh giá?"
+msgstr "Bạn có chắc muốn xóa tất cả đánh giá về thành viên này không?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 #: modules/johncms/profile/templates/public/karma.twig:67
 msgid "Reset Karma"
-msgstr "Thiết Lập Lại Karma"
+msgstr "Đặt lại karma"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:26
 msgid "Unavailable"
-msgstr ""
+msgstr "Không khả dụng"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:31
 msgid "Linked"
-msgstr ""
+msgstr "Đã liên kết"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:37
 msgid "Detach"
-msgstr ""
+msgstr "Hủy liên kết"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:41
 msgid "No services are linked to your account"
-msgstr ""
+msgstr "Tài khoản của bạn chưa liên kết với dịch vụ nào"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:46
 msgid "Link another service"
-msgstr ""
+msgstr "Liên kết dịch vụ khác"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:21
 msgid "Who can write you?"
@@ -881,11 +881,11 @@ msgstr "Mọi người"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:29
 msgid "Only people I already have a conversation with"
-msgstr ""
+msgstr "Chỉ những người tôi đã trò chuyện"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:31
 msgid "Those in your blacklist cannot write to you either way."
-msgstr ""
+msgstr "Những người trong danh sách chặn vẫn không thể nhắn tin cho bạn."
 
 #: modules/johncms/profile/templates/public/password.twig:18
 #: modules/johncms/profile/templates/public/password.twig:24
@@ -904,44 +904,44 @@ msgstr "Nhập lại mật khẩu"
 
 #: modules/johncms/profile/templates/public/sessions.twig:51
 msgid "Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it."
-msgstr ""
+msgstr "Đây là các thiết bị đang đăng nhập vào tài khoản của bạn. Hãy đăng xuất khỏi thiết bị bạn không nhận ra."
 
 #: modules/johncms/profile/templates/public/sessions.twig:56
 msgid "This device"
-msgstr ""
+msgstr "Thiết bị này"
 
 #: modules/johncms/profile/templates/public/sessions.twig:64
 msgid "Other devices"
-msgstr ""
+msgstr "Thiết bị khác"
 
 #: modules/johncms/profile/templates/public/sessions.twig:70
 msgid "Sign out on all other devices"
-msgstr ""
+msgstr "Đăng xuất khỏi tất cả thiết bị khác"
 
 #: modules/johncms/profile/templates/public/sessions.twig:77
 msgid "No other devices"
-msgstr ""
+msgstr "Không có thiết bị khác"
 
 #: modules/johncms/profile/templates/public/sessions.twig:78
 msgid "Your account is not signed in anywhere else."
-msgstr ""
+msgstr "Tài khoản của bạn không đăng nhập ở nơi nào khác."
 
 #: modules/johncms/profile/templates/public/sessions.twig:21
 msgid "Unknown device"
-msgstr ""
+msgstr "Thiết bị không xác định"
 
 #: modules/johncms/profile/templates/public/sessions.twig:32
 msgid "Active now"
-msgstr ""
+msgstr "Đang hoạt động"
 
 #: modules/johncms/profile/templates/public/sessions.twig:35
 msgid "Signed in"
-msgstr ""
+msgstr "Đã đăng nhập"
 
 #: modules/johncms/profile/templates/public/sessions.twig:40
 msgctxt "device"
 msgid "Sign out"
-msgstr ""
+msgstr "Đăng xuất"
 
 #: modules/johncms/profile/templates/public/settings.twig:25
 msgid "Time settings"
@@ -950,11 +950,11 @@ msgstr "Đặt thời gian"
 #: modules/johncms/profile/templates/public/settings.twig:27
 #: modules/johncms/profile/templates/public/settings.twig:35
 msgid "Shift of time"
-msgstr "Sự thay đổi của thời gian"
+msgstr "Độ lệch giờ"
 
 #: modules/johncms/profile/templates/public/settings.twig:38
 msgid "System time"
-msgstr "Hệ thống thời gian"
+msgstr "Giờ hệ thống"
 
 #: modules/johncms/profile/templates/public/settings.twig:42
 msgid "System Functions"
@@ -966,19 +966,19 @@ msgstr "Liên kết trực tiếp"
 
 #: modules/johncms/profile/templates/public/settings.twig:49
 msgid "Youtube Player"
-msgstr "YouTube Player"
+msgstr "Trình phát YouTube"
 
 #: modules/johncms/profile/templates/public/settings.twig:52
 msgid "Mentions"
-msgstr ""
+msgstr "Lượt nhắc tên"
 
 #: modules/johncms/profile/templates/public/settings.twig:55
 msgid "Others can mention me"
-msgstr ""
+msgstr "Cho phép người khác nhắc tên tôi"
 
 #: modules/johncms/profile/templates/public/settings.twig:57
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
-msgstr ""
+msgstr "Khi ai đó viết @%s trong bài đăng hoặc bình luận, bạn sẽ nhận được thông báo. Nếu tắt tùy chọn này, tên tài khoản của bạn sẽ không xuất hiện trong gợi ý và bạn sẽ không nhận được thông báo khi được nhắc tên."
 
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
@@ -991,7 +991,7 @@ msgstr "Chiều cao của trường"
 
 #: modules/johncms/profile/templates/public/settings.twig:72
 msgid "Appearance"
-msgstr "Xuất hiện"
+msgstr "Giao diện"
 
 #: modules/johncms/profile/templates/public/settings.twig:74
 #: modules/johncms/profile/templates/public/settings.twig:81
@@ -1005,29 +1005,29 @@ msgstr "Chọn một ngôn ngữ"
 
 #: modules/johncms/profile/templates/public/settings.twig:91
 msgid "Site Default"
-msgstr "Trang web mặc định"
+msgstr "Mặc định của trang web"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "online"
-msgstr ""
+msgstr "trực tuyến"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "offline"
-msgstr ""
+msgstr "ngoại tuyến"
 
 #: modules/johncms/profile/templates/public/view.twig:50
 #: modules/johncms/profile/templates/public/view.twig:288
 msgid "Online now"
-msgstr ""
+msgstr "Đang trực tuyến"
 
 #: modules/johncms/profile/templates/public/view.twig:52
 #: modules/johncms/profile/templates/public/view.twig:287
 msgid "Last visit"
-msgstr "Truy cập cuối"
+msgstr "Lần truy cập gần nhất"
 
 #: modules/johncms/profile/templates/public/view.twig:57
 msgid "User is banned"
-msgstr "Dùng bị cấm"
+msgstr "Thành viên bị cấm"
 
 #: modules/johncms/profile/templates/public/view.twig:58
 msgid "Reason:"
@@ -1040,22 +1040,22 @@ msgstr "Hành vi vi phạm"
 #: modules/johncms/profile/templates/public/view.twig:66
 msgid "year on the site"
 msgid_plural "years on the site"
-msgstr[0] ""
+msgstr[0] "năm trên trang web"
 
 #: modules/johncms/profile/templates/public/view.twig:69
 msgid "day on the site"
 msgid_plural "days on the site"
-msgstr[0] ""
+msgstr[0] "ngày trên trang web"
 
 #: modules/johncms/profile/templates/public/view.twig:75
 msgid "forum post"
 msgid_plural "forum posts"
-msgstr[0] ""
+msgstr[0] "bài đăng trên diễn đàn"
 
 #: modules/johncms/profile/templates/public/view.twig:81
 msgid "reaction received"
 msgid_plural "reactions received"
-msgstr[0] ""
+msgstr[0] "lượt bày tỏ cảm xúc nhận được"
 
 #: modules/johncms/profile/templates/public/view.twig:89
 msgid "Edit profile"
@@ -1067,7 +1067,7 @@ msgstr "Gửi tin nhắn"
 
 #: modules/johncms/profile/templates/public/view.twig:99
 msgid "Actions"
-msgstr "Các hành động"
+msgstr "Thao tác"
 
 #: modules/johncms/profile/templates/public/view.twig:119
 #: modules/johncms/profile/templates/public/view.twig:133
@@ -1076,20 +1076,20 @@ msgstr "Thông tin"
 
 #: modules/johncms/profile/templates/public/view.twig:140
 msgid "Registration confirmed"
-msgstr "Đăng ký xác nhận"
+msgstr "Đăng ký được xác nhận bởi"
 
 #: modules/johncms/profile/templates/public/view.twig:142
 msgid "Free registration"
-msgstr "Miễn phí đăng ký"
+msgstr "Đăng ký tự do"
 
 #: modules/johncms/profile/templates/public/view.twig:148
 msgid "Birthday"
-msgstr "Sinh Nhật"
+msgstr "Ngày sinh"
 
 #: modules/johncms/profile/templates/public/view.twig:149
 msgid "%d year old"
 msgid_plural "%d years old"
-msgstr[0] ""
+msgstr[0] "%d tuổi"
 
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Gender"
@@ -1105,69 +1105,69 @@ msgstr "ẩn"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Expand"
-msgstr ""
+msgstr "Mở rộng"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Collapse"
-msgstr ""
+msgstr "Thu gọn"
 
 #: modules/johncms/profile/templates/public/view.twig:200
 msgid "positive rating"
 msgid_plural "positive ratings"
-msgstr[0] ""
+msgstr[0] "đánh giá tích cực"
 
 #: modules/johncms/profile/templates/public/view.twig:201
 msgid "negative rating"
 msgid_plural "negative ratings"
-msgstr[0] ""
+msgstr[0] "đánh giá tiêu cực"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."
-msgstr ""
+msgstr "Chưa có ai đánh giá thành viên này."
 
 #: modules/johncms/profile/templates/public/view.twig:208
 msgid "vote in the last 24 hours"
 msgid_plural "votes in the last 24 hours"
-msgstr[0] ""
+msgstr[0] "lượt bình chọn trong 24 giờ qua"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s message"
 msgid_plural "%s messages"
-msgstr[0] ""
+msgstr[0] "%s tin nhắn"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
+msgstr[0] "%s chủ đề"
 
 #: modules/johncms/profile/templates/public/view.twig:234
 msgid "%s guestbook entry"
 msgid_plural "%s guestbook entries"
-msgstr[0] ""
+msgstr[0] "%s lời nhắn trong sổ lưu bút"
 
 #: modules/johncms/profile/templates/public/view.twig:239
 msgid "View all"
-msgstr ""
+msgstr "Xem tất cả"
 
 #: modules/johncms/profile/templates/public/view.twig:252
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "Open"
-msgstr ""
+msgstr "Mở"
 
 #: modules/johncms/profile/templates/public/view.twig:256
 msgid "No messages or guestbook entries yet."
-msgstr ""
+msgstr "Chưa có tin nhắn hoặc lời nhắn trong sổ lưu bút."
 
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "all %s"
-msgstr ""
+msgstr "xem tất cả (%s)"
 
 #: modules/johncms/profile/templates/public/view.twig:310
 msgid "%s address"
 msgid_plural "%s addresses"
-msgstr[0] ""
+msgstr[0] "%s địa chỉ"
 
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
-msgstr "Quản Trị Ghi Chú"
+msgstr "Ghi chú quản trị"
 

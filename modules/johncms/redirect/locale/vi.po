@@ -11,35 +11,35 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
 msgid "Redirect to an external link"
-msgstr "Chuyển hướng sang một liên kết bên ngoài "
+msgstr "Chuyển hướng đến liên kết ngoài"
 
 #: modules/johncms/redirect/templates/public/index.twig:13
 msgid "External Link"
-msgstr "Liên kết Ngoài"
+msgstr "Liên kết ngoài"
 
 #: modules/johncms/redirect/templates/public/index.twig:14
 msgid "ATTENTION!"
-msgstr "Chú Ý!"
+msgstr "Chú ý!"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"
-msgstr "Bạn đang rời bỏ trang web của chúng tôi và đi đến một liên kết bên ngoài"
+msgstr "Bạn sắp rời trang web của chúng tôi để mở một liên kết ngoài"
 
 #: modules/johncms/redirect/templates/public/index.twig:20
 msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "Quản lý trang web của chúng tôi không chịu trách nhiệm về nội dung trang bên ngoài"
+msgstr "Ban quản trị không chịu trách nhiệm về nội dung của các trang web bên ngoài"
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Không nên nhập %s (Tài khoản, Mật khẩu), trên các trang thứ ba"
+msgstr "Không nên nhập thông tin đăng nhập %s (tên tài khoản và mật khẩu) trên trang web của bên thứ ba"
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"
-msgstr "Đi đến liên Kết"
+msgstr "Mở liên kết"
 
 #: modules/johncms/redirect/templates/public/index.twig:31
 msgid "Back"

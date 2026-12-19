@@ -11,10 +11,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Vietnamese\n"
 "Language: vi_VN\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: public/install/index.php:95
-#: public/install/steps/step_1.php:21
+#: public/install/steps/step_1.php:24
 msgid "Preparing for installation"
 msgstr "Chuẩn bị cho quá trình cài đặt"
 
@@ -37,7 +37,7 @@ msgstr "Cài đặt"
 msgid "Completion"
 msgstr "Hoàn tất"
 
-#: public/install/steps/step_1.php:21
+#: public/install/steps/step_1.php:24
 msgid "Welcome to JohnCMS installation wizard"
 msgstr "Chào mừng bạn đến với trình hướng dẫn cài đặt JohnCMS"
 
@@ -48,7 +48,7 @@ msgstr "Hoạt động chính xác của JohnCMS không được đảm bảo tr
 #: public/install/steps/step_3.php:131
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
-msgstr ""
+msgstr "Tên máy chủ: <b>%s</b>. <br>Phiên bản MySQL của máy chủ là <b>%s</b>. Phiên bản yêu cầu là <b>%s</b>."
 
 #: public/install/steps/step_3.php:142
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
@@ -64,11 +64,11 @@ msgstr "LỖI: không thể tạo tệp database.local.php"
 
 #: public/install/steps/step_3.php:153
 msgid "Invalid database host name"
-msgstr "Database host name không hợp lệ"
+msgstr "Tên máy chủ cơ sở dữ liệu không hợp lệ"
 
 #: public/install/steps/step_3.php:155
 msgid "Invalid database user or password"
-msgstr "Tài khoản hoặc mật khẩu database không hợp lệ"
+msgstr "Tên tài khoản hoặc mật khẩu cơ sở dữ liệu không hợp lệ"
 
 #: public/install/steps/step_3.php:157
 msgid "Database does not exist"
@@ -76,7 +76,7 @@ msgstr "Cơ sở dữ liệu không tồn tại"
 
 #: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "Tên tài khoản phải có ít nhất một chữ cái hoặc chữ số"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
@@ -86,19 +86,19 @@ msgstr "LỖI: Không thể tạo system.local.php"
 msgid "Complete the installation"
 msgstr "Hoàn thành việc cài đặt"
 
-#: public/install/templates/step-1.twig:11
+#: public/install/templates/step-1.twig:12
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
 msgstr "Trong suốt quá trình cài đặt, một bản kiểm thử hosting sẽ thực hiện kiểm tra cho phù hợp với yêu cầu của CMS."
 
-#: public/install/templates/step-1.twig:12
+#: public/install/templates/step-1.twig:13
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
 msgstr "Nếu có lỗi xảy ra trong quá trình cài đặt và bạn không biết làm thế nào để giải quyết chúng, bạn có thể yêu cầu giúp đỡ trên <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">diễn đàn của chúng tôi.</a>"
 
-#: public/install/templates/step-1.twig:16
+#: public/install/templates/step-1.twig:17
 msgid "Choose language"
 msgstr "Chọn ngôn ngữ"
 
-#: public/install/templates/step-1.twig:29
+#: public/install/templates/step-1.twig:35
 #: public/install/templates/step-2.twig:46
 #: public/install/templates/step-2.twig:49
 #: public/install/templates/step-3.twig:59
@@ -108,11 +108,11 @@ msgstr "Tiếp tục"
 
 #: public/install/templates/step-2.twig:10
 msgid "Checking extensions"
-msgstr "Kiểm tra tiện ích mở rộng extensions"
+msgstr "Kiểm tra các tiện ích mở rộng"
 
 #: public/install/templates/step-2.twig:29
 msgid "Permissions check (chmod)"
-msgstr "Kiểm tra truyền truy xuất dữ liệu (chmod)"
+msgstr "Kiểm tra quyền truy cập (chmod)"
 
 #: public/install/templates/step-2.twig:31
 msgid "Everything is good"
@@ -120,7 +120,7 @@ msgstr "Mọi thứ đều ổn"
 
 #: public/install/templates/step-2.twig:34
 msgid "For the specified directories, you must set the permissions to allow writing (777)."
-msgstr "Cho các thư mục đặc biệt, bạn phải thiết lập quyền để cho phép ghi (777)."
+msgstr "Bạn phải cấp quyền ghi (777) cho các thư mục được chỉ định."
 
 #: public/install/templates/step-3.twig:9
 msgid "Database connection settings"
@@ -128,7 +128,7 @@ msgstr "Cài đặt kết nối cơ sở dữ liệu"
 
 #: public/install/templates/step-3.twig:24
 msgid "DB Host"
-msgstr ""
+msgstr "Máy chủ cơ sở dữ liệu"
 
 #: public/install/templates/step-3.twig:30
 msgid "Port"
@@ -136,15 +136,15 @@ msgstr "Cổng"
 
 #: public/install/templates/step-3.twig:38
 msgid "DB Name"
-msgstr "Tên DB"
+msgstr "Tên cơ sở dữ liệu"
 
 #: public/install/templates/step-3.twig:44
 msgid "DB User"
-msgstr "Tài khoản DB"
+msgstr "Tài khoản cơ sở dữ liệu"
 
 #: public/install/templates/step-3.twig:50
 msgid "DB Password"
-msgstr "Mật khẩu DB"
+msgstr "Mật khẩu cơ sở dữ liệu"
 
 #: public/install/templates/step-3.twig:59
 msgid "Continue anyway"
@@ -164,15 +164,15 @@ msgstr "Email"
 
 #: public/install/templates/step-4.twig:33
 msgid "Administrator data"
-msgstr "Dữ liệu Admin"
+msgstr "Thông tin quản trị viên"
 
 #: public/install/templates/step-4.twig:36
 msgid "Admin login"
-msgstr "Đăng nhập Admin"
+msgstr "Tên tài khoản quản trị viên"
 
 #: public/install/templates/step-4.twig:42
 msgid "Admin password"
-msgstr "Mật khẩu Admin"
+msgstr "Mật khẩu quản trị viên"
 
 #: public/install/templates/step-4.twig:51
 msgid "Additionally"
@@ -188,19 +188,19 @@ msgstr "Xin chúc mừng!"
 
 #: public/install/templates/step-5.twig:14
 msgid "JohnCMS %s installation completed successfully."
-msgstr "JohnCMS %s đã được cài đặt hoàn thành công."
+msgstr "Đã cài đặt thành công JohnCMS %s."
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "Bạn không còn cần trình cài đặt. Nên xóa thư mục <b>public/install/</b>. Bảng quản trị sẽ nhắc bạn chừng nào thư mục này còn tồn tại."
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
-msgstr "Nếu bạn cần giúp đỡ, anh có thể truy cập <a href=\"https://johncms.com/forum/\" class=\"text-underline\">diễn đàn của chúng tôi</a>."
+msgstr "Nếu cần trợ giúp, bạn có thể truy cập <a href=\"https://johncms.com/forum/\" class=\"text-underline\">diễn đàn của chúng tôi</a>."
 
 #: public/install/templates/step-5.twig:23
 msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
-msgstr ""
+msgstr "Nếu cần, bạn cũng có thể tham khảo %stài liệu%s"
 
 #: public/install/templates/step-5.twig:26
 msgid "Go to website"
