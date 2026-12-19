@@ -1,6 +1,6 @@
 # French glossary
 
-Terms of the `fr` locale. Nouns stand in the singular unless the term is plural, verbs in the dictionary form. Buttons take the infinitive: `Supprimer`, `Enregistrer`. A space stands before `:`, `;`, `!` and `?`.
+Terms of the `fr` locale. Nouns stand in the singular unless the term is plural, verbs in the dictionary form. Buttons take the infinitive: `Supprimer`, `Enregistrer`. A no-break space (U+00A0) stands before `:`, `;`, `!` and `?` and inside `« »`, so the sign never wraps to a line of its own. A smiley code such as `:smile:` or `:)` keeps an ordinary space.
 
 A translation may depart from the tables when the context requires it.
 
@@ -54,6 +54,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | tag | étiquette | content taxonomy |
 | theme | thème | the look of the site |
 | time | durée | how long something took, not a time of day |
+| time (of day) | heure | when an event happened, the time zone of the site |
 | topic | sujet | the forum |
 | upload | téléverser | |
 | user | utilisateur | |

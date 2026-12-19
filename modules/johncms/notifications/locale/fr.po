@@ -15,7 +15,7 @@ msgstr ""
 
 #: modules/johncms/notifications/src/Application/Controllers/ClearController.php:32
 msgid "Notifications are cleared!"
-msgstr "Notifications effacées !"
+msgstr "Notifications effacées !"
 
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:43
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:54
@@ -35,7 +35,7 @@ msgstr "Paramètres des notifications"
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:79
 msgid "Settings saved!"
-msgstr "Paramètres enregistrés !"
+msgstr "Paramètres enregistrés !"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:10
 #: modules/johncms/notifications/templates/public/actions.twig:12
@@ -45,7 +45,7 @@ msgstr "Vider la liste des notifications"
 #: modules/johncms/notifications/templates/admin/actions.twig:16
 #: modules/johncms/notifications/templates/public/actions.twig:7
 msgid "Clear all personal notifications? They cannot be restored."
-msgstr "Effacer toutes les notifications personnelles ? Cette action est irréversible."
+msgstr "Effacer toutes les notifications personnelles ? Cette action est irréversible."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:18
 #: modules/johncms/notifications/templates/public/actions.twig:14

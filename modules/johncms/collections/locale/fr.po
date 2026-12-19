@@ -117,7 +117,7 @@ msgstr "Le formulaire a été tronqué. Rien n’a été enregistré. Réduisez 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:62
 #, php-format
 msgid "Processed records: %d."
-msgstr "Enregistrements traités : %d."
+msgstr "Enregistrements traités : %d."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:73
 msgid "Every selected record is kept by relations or field defaults."
@@ -196,7 +196,7 @@ msgstr "Supprimer le champ"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:181
 msgid "Are you sure you want to delete the field?"
-msgstr "Voulez-vous vraiment supprimer le champ ?"
+msgstr "Voulez-vous vraiment supprimer le champ ?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:211
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:281
@@ -358,7 +358,7 @@ msgstr "Un élément utilise déjà ce code"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:244
 msgid "Are you sure you want to delete the item?"
-msgstr "Voulez-vous vraiment supprimer l’élément ?"
+msgstr "Voulez-vous vraiment supprimer l’élément ?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:279
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:210
@@ -393,7 +393,7 @@ msgstr "Supprimer la section"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:161
 msgid "Are you sure you want to delete the section?"
-msgstr "Voulez-vous vraiment supprimer la section ?"
+msgstr "Voulez-vous vraiment supprimer la section ?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:162
 msgid "Nested sections will be deleted too."
@@ -744,7 +744,7 @@ msgstr "Le champ contient trop de valeurs."
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:109
 #, php-format
 msgid "Fill in the field \"%s\""
-msgstr "Renseignez le champ « %s »"
+msgstr "Renseignez le champ « %s »"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:17
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:118
@@ -1156,7 +1156,7 @@ msgstr "Technologie"
 
 #: modules/johncms/collections/src/Install/Installer.php:99
 msgid "Hello, world!"
-msgstr "Bonjour tout le monde !"
+msgstr "Bonjour tout le monde !"
 
 #: modules/johncms/collections/src/Install/Installer.php:109
 msgid "<p>The first item of the demo collection.</p>"
@@ -1180,7 +1180,7 @@ msgstr "Les enregistrements seront désactivés et conserveront leurs dates de p
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
 msgid "Destination section: %s"
-msgstr "Section de destination : %s"
+msgstr "Section de destination : %s"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:37
 msgid "Selected records and their associated data will be deleted permanently."
@@ -1188,16 +1188,16 @@ msgstr "Les enregistrements sélectionnés et leurs données associées seront d
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:39
 msgid "Selected records: %d."
-msgstr "Enregistrements sélectionnés : %d."
+msgstr "Enregistrements sélectionnés : %d."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:44
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:41
 msgid "Relation values to clear: %d."
-msgstr "Valeurs de relation à effacer : %d."
+msgstr "Valeurs de relation à effacer : %d."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:47
 msgid "Some records cannot be deleted:"
-msgstr "Certains enregistrements ne peuvent pas être supprimés :"
+msgstr "Certains enregistrements ne peuvent pas être supprimés :"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:53
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:77
@@ -1225,7 +1225,7 @@ msgstr "Collection"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:38
 msgid "The address of the collection on the site and its name in the API: lowercase latin letters, digits, hyphen and underscore."
-msgstr "Adresse de la collection sur le site et nom dans l’API : lettres latines minuscules, chiffres, traits d’union et tirets bas."
+msgstr "Adresse de la collection sur le site et nom dans l’API : lettres latines minuscules, chiffres, traits d’union et tirets bas."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:43
 msgid "Content permission"
@@ -1360,7 +1360,7 @@ msgstr "Aucune collection pour le moment"
 
 #: modules/johncms/collections/templates/admin/collections.twig:29
 msgid "A collection is a list of things of one kind: posts, products, cities. Start with one and describe the fields its items carry."
-msgstr "Une collection regroupe des éléments de même type : publications, produits ou villes. Créez une collection, puis définissez les champs de ses éléments."
+msgstr "Une collection regroupe des éléments de même type : publications, produits ou villes. Créez une collection, puis définissez les champs de ses éléments."
 
 #: modules/johncms/collections/templates/admin/collections.twig:47
 #: modules/johncms/collections/templates/admin/collections.twig:70
@@ -1388,7 +1388,7 @@ msgstr "API uniquement"
 
 #: modules/johncms/collections/templates/admin/collections.twig:78
 msgid "Total:"
-msgstr "Total :"
+msgstr "Total :"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:6
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:21
@@ -1526,7 +1526,7 @@ msgstr "Sélectionner les enregistrements"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:41
 msgid "Select record: %s"
-msgstr "Sélectionner l’enregistrement : %s"
+msgstr "Sélectionner l’enregistrement : %s"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:58
 #: modules/johncms/collections/templates/admin/components/option-row.twig:20
@@ -1590,7 +1590,7 @@ msgstr "Sélectionnez d’abord la collection cible."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:15
 msgid "Search in collection: %s"
-msgstr "Rechercher dans la collection : %s"
+msgstr "Rechercher dans la collection : %s"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:16
 msgid "This collection has no records yet."
@@ -1611,11 +1611,11 @@ msgstr "Enregistrement indisponible"
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:21
 #: modules/johncms/collections/templates/admin/items.twig:55
 msgid "Selected: %d"
-msgstr "Sélectionnés : %d"
+msgstr "Sélectionnés : %d"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:21
 msgid "Selected: %d of %d"
-msgstr "Sélectionnés : %d sur %d"
+msgstr "Sélectionnés : %d sur %d"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
 #: modules/johncms/collections/templates/admin/components/repeat-actions.twig:10
@@ -1670,11 +1670,11 @@ msgstr "Ancienne option"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:47
 msgid "These items cannot be deleted, only moved:"
-msgstr "Ces éléments peuvent uniquement être déplacés :"
+msgstr "Ces éléments peuvent uniquement être déplacés :"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:47
 msgid "Deletion is not possible:"
-msgstr "Suppression impossible :"
+msgstr "Suppression impossible :"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:52
 msgid "Relation cleanup applies when items are deleted. Moving items preserves their relations."
@@ -1719,7 +1719,7 @@ msgstr "Champ"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:52
 msgid "The name of the value in the API and the templates: lowercase latin letters, digits, hyphen and underscore."
-msgstr "Nom de la valeur dans l’API et les modèles : lettres latines minuscules, chiffres, traits d’union et tirets bas."
+msgstr "Nom de la valeur dans l’API et les modèles : lettres latines minuscules, chiffres, traits d’union et tirets bas."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:58
 #: modules/johncms/collections/templates/admin/fields.twig:40
@@ -2022,7 +2022,7 @@ msgstr "Sélectionnez de 1 à 100 enregistrements sur cette page, puis passez à
 
 #: modules/johncms/collections/templates/admin/items-results.twig:47
 msgid "Found: %s"
-msgstr "Résultats : %s"
+msgstr "Résultats : %s"
 
 #: modules/johncms/collections/templates/admin/items.twig:37
 msgid "Search the items"
@@ -2058,15 +2058,15 @@ msgstr "Effacer la sélection"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:11
 msgid "«%1$s» is the default value of the field «%2$s»."
-msgstr "« %1$s » est la valeur par défaut du champ « %2$s »."
+msgstr "« %1$s » est la valeur par défaut du champ « %2$s »."
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:12
 msgid "«%1$s» is linked from «%2$s» through the field «%3$s»."
-msgstr "« %2$s » fait référence à « %1$s » via le champ « %3$s »."
+msgstr "« %2$s » fait référence à « %1$s » via le champ « %3$s »."
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:15
 msgid "The field «%1$s» of the collection «%2$s» links to this collection."
-msgstr "Le champ « %1$s » de la collection « %2$s » fait référence à cette collection."
+msgstr "Le champ « %1$s » de la collection « %2$s » fait référence à cette collection."
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:24
 msgid "And %d more."
@@ -2074,7 +2074,7 @@ msgstr "Et %d de plus."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:38
 msgid "Its part of the address: letters, digits, dot, plus, hyphen or underscore."
-msgstr "Partie de l’adresse : lettres, chiffres, points, signes plus, traits d’union ou tirets bas."
+msgstr "Partie de l’adresse : lettres, chiffres, points, signes plus, traits d’union ou tirets bas."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:42
 msgid "Short description"
@@ -2122,7 +2122,7 @@ msgstr "Les sections regroupent les éléments dans une arborescence et font par
 
 #: modules/johncms/collections/templates/admin/sections.twig:65
 msgid "Own: %s"
-msgstr "Dans cette section : %s"
+msgstr "Dans cette section : %s"
 
 #: modules/johncms/collections/templates/admin/sections.twig:70
 msgid "Shown"

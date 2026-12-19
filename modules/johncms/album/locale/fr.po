@@ -224,7 +224,7 @@ msgstr "Téléverser une photo"
 
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 msgid "User albums:"
-msgstr "Albums des utilisateurs :"
+msgstr "Albums des utilisateurs :"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:33
 #: modules/johncms/album/src/Application/Services/AlbumFeedNavigation.php:34
@@ -438,7 +438,7 @@ msgstr "Album protégé par un mot de passe"
 
 #: modules/johncms/album/src/Install/Installer.php:105
 msgid "An album protected by a password (password: demo)"
-msgstr "Un album protégé par un mot de passe (mot de passe : demo)"
+msgstr "Un album protégé par un mot de passe (mot de passe : demo)"
 
 #: modules/johncms/album/src/Install/Installer.php:109
 msgid "A password-protected photo"
@@ -446,7 +446,7 @@ msgstr "Une photo protégée par un mot de passe"
 
 #: modules/johncms/album/src/Install/Installer.php:203
 msgid "A beautiful lake, such an atmospheric shot!"
-msgstr "Quel beau lac ! Cette photo a vraiment de l’ambiance."
+msgstr "Quel beau lac ! Cette photo a vraiment de l’ambiance."
 
 #: modules/johncms/album/src/Install/Installer.php:204
 msgid "I would love to visit this place."
@@ -454,7 +454,7 @@ msgstr "J’aimerais beaucoup visiter cet endroit."
 
 #: modules/johncms/album/src/Install/Installer.php:205
 msgid "Great shot of the squirrel!"
-msgstr "Superbe photo de l’écureuil !"
+msgstr "Superbe photo de l’écureuil !"
 
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
@@ -470,7 +470,7 @@ msgstr "Déposez une photo ici ou choisissez un fichier"
 
 #: modules/johncms/album/templates/public/add-photo.twig:20
 msgid "JPG, PNG or GIF. Maximum file size: %d KB."
-msgstr "JPG, PNG ou GIF. Taille maximale : %d Ko."
+msgstr "JPG, PNG ou GIF. Taille maximale : %d Ko."
 
 #: modules/johncms/album/templates/public/add-photo.twig:26
 #: modules/johncms/album/templates/public/album-form.twig:16
@@ -557,7 +557,7 @@ msgstr "Plus récentes"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:17
 msgid "Delete this album and its %d photos, including votes and comments?"
-msgstr "Supprimer cet album, ses %d photos, ainsi que les votes et les commentaires ?"
+msgstr "Supprimer cet album, ses %d photos, ainsi que les votes et les commentaires ?"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:18
 #: modules/johncms/album/templates/public/components/album-actions.twig:21
@@ -605,7 +605,7 @@ msgstr "Déplacer"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:21
 msgid "Are you sure you want to delete this image?"
-msgstr "Voulez-vous vraiment supprimer cette photo ?"
+msgstr "Voulez-vous vraiment supprimer cette photo ?"
 
 #: modules/johncms/album/templates/public/components/profile-preview.twig:16
 msgid "%d more photo"
@@ -724,5 +724,5 @@ msgstr "La liste est vide"
 
 #: modules/johncms/album/templates/public/users.twig:19
 msgid "Total:"
-msgstr "Total :"
+msgstr "Total :"
 

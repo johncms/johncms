@@ -5,12 +5,12 @@
   array (
     '' => 
     array (
-      'Notifications are cleared!' => 'Notifications effacées !',
+      'Notifications are cleared!' => 'Notifications effacées !',
       'Notifications' => 'Notifications',
       'Notification settings' => 'Paramètres des notifications',
-      'Settings saved!' => 'Paramètres enregistrés !',
+      'Settings saved!' => 'Paramètres enregistrés !',
       'Clear notifications' => 'Vider la liste des notifications',
-      'Clear all personal notifications? They cannot be restored.' => 'Effacer toutes les notifications personnelles ? Cette action est irréversible.',
+      'Clear all personal notifications? They cannot be restored.' => 'Effacer toutes les notifications personnelles ? Cette action est irréversible.',
       'Could not clear notifications. Please try again.' => 'Impossible d’effacer les notifications. Réessayez.',
       'Clear all' => 'Tout effacer',
       'Needs attention' => 'À traiter',

@@ -311,7 +311,7 @@ msgstr "Fermer"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:21
 msgid "Remove: %s"
-msgstr "Retirer : %s"
+msgstr "Retirer : %s"
 
 #: themes/default/templates/admin/components/ui/file-drop.twig:22
 msgid "%s is larger than %s: the server does not take it."
@@ -446,7 +446,7 @@ msgstr "Un rôle intégré ne peut pas être supprimé"
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:142
 #, php-format
 msgid "The role \"%s\" is deleted for good. This cannot be undone."
-msgstr "Le rôle « %s » sera définitivement supprimé. Cette action est irréversible."
+msgstr "Le rôle « %s » sera définitivement supprimé. Cette action est irréversible."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
 msgid "It is held by one account, which loses everything the role granted it."
@@ -502,7 +502,7 @@ msgstr "Nouveau rôle"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 msgid "Role:"
-msgstr "Rôle :"
+msgstr "Rôle :"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:75
 msgid "The expiry date is not a date"
@@ -537,7 +537,7 @@ msgstr "Historique des adresses IP"
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:54
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:52
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr "ERREUR : impossible d’écrire dans le fichier `system.local.php`"
+msgstr "ERREUR : impossible d’écrire dans le fichier `system.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
@@ -665,7 +665,7 @@ msgstr "Supprimer les liens inactifs"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:194
 msgid "Are you sure you want to delete all inactive links?"
-msgstr "Voulez-vous vraiment supprimer tous les liens inactifs ?"
+msgstr "Voulez-vous vraiment supprimer tous les liens inactifs ?"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:214
 msgid "Inactive links deleted"
@@ -812,7 +812,7 @@ msgstr "Le délai de jour s’applique lorsqu’un membre de l’équipe est pr�
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:52
 msgid "ERROR: Can not write file `captcha.local.php`"
-msgstr "ERREUR : impossible d’écrire dans le fichier `captcha.local.php`"
+msgstr "ERREUR : impossible d’écrire dans le fichier `captcha.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:85
 msgid "Enter the name of the counter"
@@ -875,7 +875,7 @@ msgstr "Chaque image téléversée est réencodée. Les fonds transparents devie
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:41
 msgid "ERROR: Can not write file `mail.local.php`"
-msgstr "ERREUR : impossible d’écrire dans le fichier `mail.local.php`"
+msgstr "ERREUR : impossible d’écrire dans le fichier `mail.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:61
 #: modules/johncms/admin/templates/mail-settings.twig:126
@@ -968,12 +968,12 @@ msgstr "Erreur lors de la mise à jour du cache"
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:40
 #, php-format
 msgid "The folders have changed, so the list of the smilies is built again. Pictures: %d."
-msgstr "Les dossiers ont changé et la liste des émoticônes a été recréée. Images : %d."
+msgstr "Les dossiers ont changé et la liste des émoticônes a été recréée. Images : %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:52
 #, php-format
 msgid "The list of the smilies is built again. Pictures: %d."
-msgstr "La liste des émoticônes a été recréée. Images : %d."
+msgstr "La liste des émoticônes a été recréée. Images : %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:55
 msgid "The task has been completed"
@@ -1634,7 +1634,7 @@ msgstr "Via %s"
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:196
 #, php-format
 msgid "API: %s"
-msgstr "API : %s"
+msgstr "API : %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:197
 msgid "Registration form"
@@ -1732,7 +1732,7 @@ msgstr "Espace disque disponible"
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:34
 #, php-format
 msgid "Free space: %s"
-msgstr "Espace libre : %s"
+msgstr "Espace libre : %s"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:38
 #, php-format
@@ -1772,11 +1772,11 @@ msgstr "Vous ne pouvez pas modifier les rôles d’une personne de rang supérie
 #: modules/johncms/admin/src/Application/UseCases/GetAuthLogUseCase.php:101
 #, php-format
 msgid "Service: %s"
-msgstr "Service : %s"
+msgstr "Service : %s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
-msgstr "Voulez-vous vraiment supprimer le lien ?"
+msgstr "Voulez-vous vraiment supprimer le lien ?"
 
 #: modules/johncms/admin/templates/ad-form.twig:48
 #: modules/johncms/admin/templates/ads.twig:54
@@ -1947,11 +1947,11 @@ msgstr[1] "%s clics"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Ends: %s"
-msgstr "Fin : %s"
+msgstr "Fin : %s"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Started: %s"
-msgstr "Début : %s"
+msgstr "Début : %s"
 
 #: modules/johncms/admin/templates/ads.twig:94
 msgid "Shown"
@@ -1981,7 +1981,7 @@ msgstr "Réinitialiser les compteurs"
 #: modules/johncms/admin/templates/counters.twig:73
 #: modules/johncms/admin/templates/modules.twig:122
 msgid "Total:"
-msgstr "Total :"
+msgstr "Total :"
 
 #: modules/johncms/admin/templates/antiflood.twig:20
 msgid "The antiflood makes a visitor wait between two posts. The delay is different by day and by night, and the mode decides which of them applies."
@@ -2013,7 +2013,7 @@ msgstr "Mode jour"
 
 #: modules/johncms/admin/templates/antiflood.twig:76
 msgid "For the \"Day / Night\" mode"
-msgstr "Pour le mode « Jour / Nuit »"
+msgstr "Pour le mode « Jour / Nuit »"
 
 #: modules/johncms/admin/templates/antiflood.twig:80
 msgid "Beginning of day"
@@ -2049,7 +2049,7 @@ msgstr "Modifiez votre recherche ou réinitialisez les filtres."
 #: modules/johncms/admin/templates/auth-log/results.twig:30
 #: modules/johncms/admin/templates/settings.twig:160
 msgid "Time"
-msgstr "Durée"
+msgstr "Heure"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:33
 msgid "Performed by"
@@ -2070,7 +2070,7 @@ msgstr "Toutes les activités depuis cette adresse"
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
 msgid "Found: %s"
-msgstr "Résultats : %s"
+msgstr "Résultats : %s"
 
 #: modules/johncms/admin/templates/bans.twig:37
 msgid "Search the banned"
@@ -2226,7 +2226,7 @@ msgstr "Deuxième code"
 
 #: modules/johncms/admin/templates/counter-form.twig:52
 msgid "Needed only when the homepage has its own code: the first code goes there, this one on the other pages."
-msgstr "Nécessaire uniquement lorsque la page d’accueil a son propre code : le premier y est utilisé et le deuxième figure sur les autres pages."
+msgstr "Nécessaire uniquement lorsque la page d’accueil a son propre code : le premier y est utilisé et le deuxième figure sur les autres pages."
 
 #: modules/johncms/admin/templates/counter-form.twig:72
 msgid "The saved code, run apart from the panel. A counter that only sends statistics shows nothing here."
@@ -2305,7 +2305,7 @@ msgstr "Le site insère les compteurs dans cet ordre."
 #: modules/johncms/admin/templates/dashboard/metric.twig:18
 #: modules/johncms/admin/templates/dashboard/metric.twig:29
 msgid "The day before: %d"
-msgstr "La veille : %d"
+msgstr "La veille : %d"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:23
 msgid "as the day before"
@@ -2313,7 +2313,7 @@ msgstr "comme la veille"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:41
 msgid "Over %d days: from %d to %d a day"
-msgstr "Sur %d jours : de %d à %d par jour"
+msgstr "Sur %d jours : de %d à %d par jour"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:12
 msgid "Security"
@@ -2374,7 +2374,7 @@ msgstr "jamais"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:30
 msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:"
-msgstr "L’envoi des e-mails, le nettoyage et les tâches du panneau d’administration attendent le planificateur. Ajoutez cette ligne à la crontab du serveur :"
+msgstr "L’envoi des e-mails, le nettoyage et les tâches du panneau d’administration attendent le planificateur. Ajoutez cette ligne à la crontab du serveur :"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:32
 msgid "How to set up the scheduler"
@@ -2488,11 +2488,11 @@ msgstr "Le service est activé. Son bouton apparaîtra sur le site une fois les 
 
 #: modules/johncms/admin/templates/external-providers.twig:52
 msgid "Members who sign in through it: %d. Without another way in: %d — turning the service off locks them out."
-msgstr "Membres se connectant via ce service : %d. Membres sans autre moyen de connexion : %d. Désactiver le service les empêchera d’accéder à leur compte."
+msgstr "Membres se connectant via ce service : %d. Membres sans autre moyen de connexion : %d. Désactiver le service les empêchera d’accéder à leur compte."
 
 #: modules/johncms/admin/templates/external-providers.twig:57
 msgid "Members who sign in through it: %d."
-msgstr "Membres se connectant via ce service : %d."
+msgstr "Membres se connectant via ce service : %d."
 
 #: modules/johncms/admin/templates/external-providers.twig:63
 msgid "Client ID"
@@ -2781,7 +2781,7 @@ msgstr "Nom d’utilisateur"
 
 #: modules/johncms/admin/templates/mail-settings.twig:32
 msgid "Through a mail server: your hosting, Yandex, Gmail or another service. The most reliable way."
-msgstr "Via un serveur de messagerie : votre hébergeur, Yandex, Gmail ou un autre service. C’est la méthode la plus fiable."
+msgstr "Via un serveur de messagerie : votre hébergeur, Yandex, Gmail ou un autre service. C’est la méthode la plus fiable."
 
 #: modules/johncms/admin/templates/mail-settings.twig:33
 msgid "Through the sendmail program of the server the site runs on."
@@ -2829,7 +2829,7 @@ msgstr "Aucun"
 
 #: modules/johncms/admin/templates/mail-settings.twig:88
 msgid "ssl - encryption from the first byte, usually port 465. tls - STARTTLS, usually port 587."
-msgstr "ssl : chiffrement dès le premier octet, généralement sur le port 465. tls : STARTTLS, généralement sur le port 587."
+msgstr "ssl : chiffrement dès le premier octet, généralement sur le port 465. tls : STARTTLS, généralement sur le port 587."
 
 #: modules/johncms/admin/templates/mail-settings.twig:95
 msgid "Sendmail"
@@ -2886,7 +2886,7 @@ msgstr "Aucune tâche disponible"
 #: modules/johncms/admin/templates/maintenance.twig:35
 #: modules/johncms/admin/templates/maintenance.twig:77
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
-msgstr "Le planificateur lance les tâches en arrière-plan dans la minute (une entrée cron pour « schedule:run » doit être configurée). Actualisez la page pour voir leur état."
+msgstr "Le planificateur lance les tâches en arrière-plan dans la minute (une entrée cron pour « schedule:run » doit être configurée). Actualisez la page pour voir leur état."
 
 #: modules/johncms/admin/templates/maintenance.twig:37
 msgid "Background"
@@ -2946,7 +2946,7 @@ msgstr "Exécuter en arrière-plan"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:56
 msgid "For a module with heavy migrations: the scheduler starts it within a minute."
-msgstr "Pour un module dont les migrations sont longues : le planificateur lance la tâche dans la minute."
+msgstr "Pour un module dont les migrations sont longues : le planificateur lance la tâche dans la minute."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/modules-upload.twig:43
@@ -2965,7 +2965,7 @@ msgstr "L’archive contient un seul dossier, avec un fichier module.php à l’
 
 #: modules/johncms/admin/templates/modules-upload.twig:28
 msgid "The largest archive the server accepts: %s."
-msgstr "Taille maximale d’archive acceptée par le serveur : %s."
+msgstr "Taille maximale d’archive acceptée par le serveur : %s."
 
 #: modules/johncms/admin/templates/modules-upload.twig:38
 msgid "A module is code that runs on your site with the rights of your site. Install only what you trust."
@@ -3025,7 +3025,7 @@ msgstr "Une fois cette limite atteinte, les membres peuvent uniquement choisir p
 
 #: modules/johncms/admin/templates/reaction-settings.twig:54
 msgid "Shown before \"+N\""
-msgstr "Affichées avant « +N »"
+msgstr "Affichées avant « +N »"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:56
 msgid "The rarer reactions of a post fold into a button that shows them."
@@ -3088,7 +3088,7 @@ msgstr "Ce rôle est intégré. Son nom et son niveau sont utilisés dans le cod
 #: modules/johncms/admin/templates/role-form.twig:56
 #: modules/johncms/admin/templates/role-form.twig:59
 msgid "Used in code and cannot be changed later, for example: news-editor"
-msgstr "Identifiant utilisé dans le code et définitif, par exemple : news-editor"
+msgstr "Identifiant utilisé dans le code et définitif, par exemple : news-editor"
 
 #: modules/johncms/admin/templates/role-form.twig:71
 msgid "Who outranks whom. A role cannot be placed above your own."
@@ -3105,11 +3105,11 @@ msgstr "Ce niveau de rôle donne accès à toutes les fonctions. La liste des au
 
 #: modules/johncms/admin/templates/role-form.twig:125
 msgid "The role also carries permissions no installed module declares. They are kept as they are:"
-msgstr "Ce rôle contient aussi des autorisations qui ne sont déclarées par aucun module installé. Elles sont conservées :"
+msgstr "Ce rôle contient aussi des autorisations qui ne sont déclarées par aucun module installé. Elles sont conservées :"
 
 #: modules/johncms/admin/templates/roles.twig:21
 msgid "A role carries the permissions the code checks. The \"Guest\" role decides what the site shows without signing in, and \"User\" applies to everybody who is signed in."
-msgstr "Un rôle regroupe les autorisations vérifiées par le code. Le rôle « Invité » détermine ce qui est visible sans connexion et le rôle « Utilisateur » s’applique à tous les membres connectés."
+msgstr "Un rôle regroupe les autorisations vérifiées par le code. Le rôle « Invité » détermine ce qui est visible sans connexion et le rôle « Utilisateur » s’applique à tous les membres connectés."
 
 #: modules/johncms/admin/templates/roles.twig:32
 msgid "Accounts"
@@ -3301,7 +3301,7 @@ msgstr "Placez une image (GIF, PNG ou JPG) dans l’un des dossiers de %s. Son n
 
 #: modules/johncms/admin/templates/smilies.twig:67
 msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
-msgstr "codes courts, sans deux-points final : smile.gif s’écrit :smile."
+msgstr "codes courts, sans deux-points final : smile.gif s’écrit :smile."
 
 #: modules/johncms/admin/templates/smilies.twig:68
 msgid "only the staff may use them."
@@ -3309,7 +3309,7 @@ msgstr "réservés aux membres de l’équipe."
 
 #: modules/johncms/admin/templates/smilies.twig:69
 msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
-msgstr "catégories du catalogue. Un code s’écrit en lettres latines ou en cyrillique : kot.gif s’écrit :kot: ou :кот:."
+msgstr "catégories du catalogue. Un code s’écrit en lettres latines ou en cyrillique : kot.gif s’écrit :kot: ou :кот:."
 
 #: modules/johncms/admin/templates/smilies.twig:77
 #: modules/johncms/admin/templates/user/edit.twig:86
@@ -3342,7 +3342,7 @@ msgstr "Chaque couleur est une propriété personnalisée. Les thèmes clair et 
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr "Type"
+msgstr "Polices"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
@@ -3549,7 +3549,7 @@ msgstr "Ajouter"
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/type.twig:6
 msgid "The text of a page: a description, a hint, a paragraph of help. 14px, the system font of the device."
-msgstr "Texte d’une page : description, conseil ou paragraphe d’aide. Police système de l’appareil, 14px."
+msgstr "Texte d’une page : description, conseil ou paragraphe d’aide. Police système de l’appareil, 14px."
 
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:10
 #: modules/johncms/admin/templates/users/delete-dialog.twig:35
@@ -3677,7 +3677,7 @@ msgstr "Autorisations de chaque rôle"
 
 #: modules/johncms/admin/templates/user-roles.twig:28
 msgid "Everybody signed in holds the \"%s\" role; it is not given out."
-msgstr "Toute personne connectée dispose du rôle « %s » automatiquement."
+msgstr "Toute personne connectée dispose du rôle « %s » automatiquement."
 
 #: modules/johncms/admin/templates/user-roles.twig:37
 #: modules/johncms/admin/templates/user-roles.twig:63
@@ -3866,7 +3866,7 @@ msgstr "désactivé"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History: %s"
-msgstr "Historique : %s"
+msgstr "Historique : %s"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History"

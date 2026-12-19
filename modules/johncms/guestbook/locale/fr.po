@@ -113,7 +113,7 @@ msgstr "Accéder au club des administrateurs"
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr "Bienvenue au club des administrateurs !\nCet espace est réservé aux modérateurs et aux administrateurs.\nLes autres utilisateurs n’y ont pas accès."
+msgstr "Bienvenue au club des administrateurs !\nCet espace est réservé aux modérateurs et aux administrateurs.\nLes autres utilisateurs n’y ont pas accès."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,11 +124,11 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr "L’éditeur visuel du livre d’or permet de mettre en forme le texte :<br>\n<span style=\"font-weight: bold\">gras</span><br>\n<span style=\"font-style:italic\">italique</span><br>\n<span style=\"text-decoration:underline\">souligné</span><br>\n<span style=\"color:red\">rouge</span><br>\n<span style=\"color:green\">vert</span><br>\n<span style=\"color:blue\">bleu</span><br>\nVous pouvez insérer des liens comme <a href=\"https://johncms.com\">https://johncms.com</a>, des images, des tableaux, des vidéos et bien plus encore"
+msgstr "L’éditeur visuel du livre d’or permet de mettre en forme le texte :<br>\n<span style=\"font-weight: bold\">gras</span><br>\n<span style=\"font-style:italic\">italique</span><br>\n<span style=\"text-decoration:underline\">souligné</span><br>\n<span style=\"color:red\">rouge</span><br>\n<span style=\"color:green\">vert</span><br>\n<span style=\"color:blue\">bleu</span><br>\nVous pouvez insérer des liens comme <a href=\"https://johncms.com\">https://johncms.com</a>, des images, des tableaux, des vidéos et bien plus encore"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr "Bienvenue dans le livre d’or !"
+msgstr "Bienvenue dans le livre d’or !"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
@@ -140,7 +140,7 @@ msgstr "Invité"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
-msgstr "Modifié :"
+msgstr "Modifié :"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
@@ -156,7 +156,7 @@ msgstr "Modifier"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr "Supprimer ce message ?"
+msgstr "Supprimer ce message ?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
@@ -165,7 +165,7 @@ msgstr "Supprimer"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr "Le livre d’or est vide.<br><strong>Publiez le premier message ! :)</strong>"
+msgstr "Le livre d’or est vide.<br><strong>Publiez le premier message ! :)</strong>"
 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"

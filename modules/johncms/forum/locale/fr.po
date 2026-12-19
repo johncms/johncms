@@ -155,7 +155,7 @@ msgstr "Supprimer la section"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:51
 msgid "ERROR: Can not write file `forum.local.php`"
-msgstr "ERREUR : impossible d’écrire dans le fichier `forum.local.php`"
+msgstr "ERREUR : impossible d’écrire dans le fichier `forum.local.php`"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:54
 msgid "Settings are saved successfully"
@@ -408,7 +408,7 @@ msgstr "La recherche doit contenir de 4 à 64 caractères."
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:69
 #, php-format
 msgid "Search results for: %s"
-msgstr "Résultats de recherche pour : %s"
+msgstr "Résultats de recherche pour : %s"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:23
 msgid "Last 10"
@@ -533,13 +533,13 @@ msgstr "Non lus"
 #: modules/johncms/forum/templates/public/section.twig:46
 #: modules/johncms/forum/templates/public/topics.twig:64
 msgid "Who in Forum"
-msgstr "Qui est sur le forum ?"
+msgstr "Qui est sur le forum ?"
 
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:45
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:70
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:80
 msgid "Who in Topic"
-msgstr "Qui consulte ce sujet ?"
+msgstr "Qui consulte ce sujet ?"
 
 #: modules/johncms/forum/src/Application/Dashboard/ForumMetricsProvider.php:25
 msgid "posts on the forum today"
@@ -585,7 +585,7 @@ msgstr "Écrire sur le forum"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:95
 msgid "Moderate topics: close, pin, move, edit, restore"
-msgstr "Modérer les sujets : fermer, épingler, déplacer, modifier et restaurer"
+msgstr "Modérer les sujets : fermer, épingler, déplacer, modifier et restaurer"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:102
 msgid "Manage the poll of a topic"
@@ -681,7 +681,7 @@ msgstr "En lecture seule"
 
 #: modules/johncms/forum/src/Application/Services/ForumTreeOptions.php:29
 msgid "The root: a category"
-msgstr "À la racine : une catégorie"
+msgstr "À la racine : une catégorie"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:99
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:108
@@ -851,7 +851,7 @@ msgstr "Impossible de téléverser le fichier %s. Sélectionnez-le de nouveau."
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:171
 #, php-format
 msgid "Files of this type cannot be attached: %s."
-msgstr "Impossible de joindre un fichier de ce type : %s."
+msgstr "Impossible de joindre un fichier de ce type : %s."
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:72
 msgid "Only the owner of the structure deletes topics with their section"
@@ -991,11 +991,11 @@ msgstr "Divers"
 
 #: modules/johncms/forum/src/Install/Installer.php:64
 msgid "Hello everyone!"
-msgstr "Bonjour à tous !"
+msgstr "Bonjour à tous !"
 
 #: modules/johncms/forum/src/Install/Installer.php:100
 msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
-msgstr "<p>Nous sommes ravis de vous accueillir sur notre site :)</p><p>Faisons connaissance !</p>"
+msgstr "<p>Nous sommes ravis de vous accueillir sur notre site :)</p><p>Faisons connaissance !</p>"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:39
 msgid "The section is empty and is deleted for good."
@@ -1089,7 +1089,7 @@ msgstr "Dernier message"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:109
 msgid "Found: %s"
-msgstr "Résultats : %s"
+msgstr "Résultats : %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:114
 msgid "Delete what is found"
@@ -1294,7 +1294,7 @@ msgstr "Modèles de balises méta pour les sections"
 
 #: modules/johncms/forum/templates/admin/settings.twig:80
 msgid "Macros available: #name#, #description#"
-msgstr "Macros disponibles : #name#, #description#"
+msgstr "Macros disponibles : #name#, #description#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:83
 msgid "Used where the section has no keywords or description of its own."
@@ -1314,7 +1314,7 @@ msgstr "Modèles de balises méta pour les sujets"
 
 #: modules/johncms/forum/templates/admin/settings.twig:93
 msgid "Macros available: #name#"
-msgstr "Macros disponibles : #name#"
+msgstr "Macros disponibles : #name#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:96
 msgid "Used where the topic has no keywords or description of its own."
@@ -1330,7 +1330,7 @@ msgstr "Description du sujet"
 
 #: modules/johncms/forum/templates/admin/settings.twig:100
 msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
-msgstr "La description peut aussi utiliser #text# : le début du premier message sans le code, les citations, les vidéos ni les liens, ou le titre du sujet s’il ne reste aucun texte."
+msgstr "La description peut aussi utiliser #text# : le début du premier message sans le code, les citations, les vidéos ni les liens, ou le titre du sujet s’il ne reste aucun texte."
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "Latest discussions"
@@ -1421,7 +1421,7 @@ msgstr "Rechercher sur le forum"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited:"
-msgstr "Modifié :"
+msgstr "Modifié :"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited"
@@ -1435,11 +1435,11 @@ msgstr "Supprimé"
 
 #: modules/johncms/forum/templates/public/components/message.twig:34
 msgid "Post deleted:"
-msgstr "Message supprimé :"
+msgstr "Message supprimé :"
 
 #: modules/johncms/forum/templates/public/components/message.twig:36
 msgid "Post restored by:"
-msgstr "Message restauré par :"
+msgstr "Message restauré par :"
 
 #: modules/johncms/forum/templates/public/components/message.twig:39
 #: modules/johncms/forum/templates/public/components/message.twig:41
@@ -1461,7 +1461,7 @@ msgstr "Téléchargements"
 
 #: modules/johncms/forum/templates/public/components/message.twig:90
 msgid "Delete the file?"
-msgstr "Supprimer le fichier ?"
+msgstr "Supprimer le fichier ?"
 
 #: modules/johncms/forum/templates/public/components/message.twig:116
 #: modules/johncms/forum/templates/public/topic.twig:42
@@ -1478,7 +1478,7 @@ msgstr "Restaurer"
 
 #: modules/johncms/forum/templates/public/components/message.twig:148
 msgid "Do you really want to delete?"
-msgstr "Voulez-vous vraiment supprimer cet élément ?"
+msgstr "Voulez-vous vraiment supprimer cet élément ?"
 
 #: modules/johncms/forum/templates/public/components/message.twig:149
 msgid "This is the last post of the topic: the topic is deleted with it."
@@ -1514,7 +1514,7 @@ msgstr "Supprimer la dernière réponse"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:78
 msgid "Do you really want to delete the answer?"
-msgstr "Voulez-vous vraiment supprimer cette réponse ?"
+msgstr "Voulez-vous vraiment supprimer cette réponse ?"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:26
 #: modules/johncms/forum/templates/public/components/poll.twig:52
@@ -1581,7 +1581,7 @@ msgstr "Aucun message ne correspond au filtre par auteur."
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:48
 msgid "Delete the chosen posts?"
-msgstr "Supprimer les messages sélectionnés ?"
+msgstr "Supprimer les messages sélectionnés ?"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:51
 msgid "Delete selected"
@@ -1607,7 +1607,7 @@ msgstr "Fermé"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:27
 msgid "last:"
-msgstr "dernier :"
+msgstr "dernier :"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:33
 #: modules/johncms/forum/templates/public/topic.twig:110
@@ -1621,7 +1621,7 @@ msgstr "Restaurer le sujet"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 msgid "Delete the topic for good?"
-msgstr "Supprimer définitivement le sujet ?"
+msgstr "Supprimer définitivement le sujet ?"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 #: modules/johncms/forum/templates/public/topic.twig:265
@@ -1757,7 +1757,7 @@ msgstr "Historique des recherches"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Do you really want to clear the search history?"
-msgstr "Voulez-vous vraiment effacer l’historique des recherches ?"
+msgstr "Voulez-vous vraiment effacer l’historique des recherches ?"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Clear"
@@ -1777,7 +1777,7 @@ msgstr "Cette catégorie ne contient aucune section"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 msgid "Mark every topic as read?"
-msgstr "Marquer tous les sujets comme lus ?"
+msgstr "Marquer tous les sujets comme lus ?"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 #: modules/johncms/forum/templates/public/topic-list.twig:26
@@ -1827,7 +1827,7 @@ msgstr "Le filtre par auteur est actif"
 #: modules/johncms/forum/templates/public/topic.twig:191
 #: modules/johncms/forum/templates/public/visitors.twig:28
 msgid "Who is here"
-msgstr "Qui est ici ?"
+msgstr "Qui est ici ?"
 
 #: modules/johncms/forum/templates/public/topic.twig:199
 #: modules/johncms/forum/templates/public/topic.twig:259
@@ -1840,11 +1840,11 @@ msgstr "Ses fichiers seront également supprimés. Cette action est irréversibl
 
 #: modules/johncms/forum/templates/public/topic.twig:250
 msgid "Delete the topic?"
-msgstr "Supprimer le sujet ?"
+msgstr "Supprimer le sujet ?"
 
 #: modules/johncms/forum/templates/public/topic.twig:273
 msgid "Do you really want to delete a poll?"
-msgstr "Voulez-vous vraiment supprimer ce sondage ?"
+msgstr "Voulez-vous vraiment supprimer ce sondage ?"
 
 #: modules/johncms/forum/templates/public/topic.twig:299
 msgid "Do not answer this post"

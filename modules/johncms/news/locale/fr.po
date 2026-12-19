@@ -108,11 +108,11 @@ msgstr "La collection d’actualités est introuvable. Exécutez system:update."
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:63
 msgid "ERROR: Can not write file `news.local.php`"
-msgstr "ERREUR : impossible d’écrire dans le fichier `news.local.php`"
+msgstr "ERREUR : impossible d’écrire dans le fichier `news.local.php`"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:66
 msgid "Settings saved!"
-msgstr "Paramètres enregistrés !"
+msgstr "Paramètres enregistrés !"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:75
 msgid "Settings"
@@ -189,7 +189,7 @@ msgstr "Annonces"
 
 #: modules/johncms/news/src/Install/Installer.php:59
 msgid "Welcome to the site!"
-msgstr "Bienvenue sur le site !"
+msgstr "Bienvenue sur le site !"
 
 #: modules/johncms/news/src/Install/Installer.php:60
 msgid "<p>We are glad to welcome you to our site.</p>"
@@ -209,7 +209,7 @@ msgstr "<p>Notre site est officiellement ouvert aux visiteurs.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:68
 msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
-msgstr "<p>Notre site est officiellement ouvert aux visiteurs. Suivez nos actualités : de nombreuses nouveautés vous attendent !</p>"
+msgstr "<p>Notre site est officiellement ouvert aux visiteurs. Suivez nos actualités : de nombreuses nouveautés vous attendent !</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:73
 msgid "Site rules"
@@ -233,11 +233,11 @@ msgstr "<p>La maintenance programmée est terminée.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:82
 msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
-msgstr "<p>La maintenance programmée s’est bien déroulée. Toutes les fonctionnalités du site sont de nouveau disponibles. Merci de votre patience !</p>"
+msgstr "<p>La maintenance programmée s’est bien déroulée. Toutes les fonctionnalités du site sont de nouveau disponibles. Merci de votre patience !</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:103
 msgid "<p>Great news! Glad to see the site up and running.</p>"
-msgstr "<p>Bonne nouvelle ! Ça fait plaisir de revoir le site en service.</p>"
+msgstr "<p>Bonne nouvelle ! Ça fait plaisir de revoir le site en service.</p>"
 
 #: modules/johncms/news/templates/admin/settings.twig:41
 msgid "The settings are not saved: check the fields marked below."
@@ -389,7 +389,7 @@ msgstr[1] "%s vues"
 
 #: modules/johncms/news/templates/public/article.twig:36
 msgid "Tags:"
-msgstr "Étiquettes :"
+msgstr "Étiquettes :"
 
 #: modules/johncms/news/templates/public/article.twig:41
 msgid "Edit"

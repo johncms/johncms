@@ -23,7 +23,7 @@ msgstr "Lien externe"
 
 #: modules/johncms/redirect/templates/public/index.twig:14
 msgid "ATTENTION!"
-msgstr "ATTENTION !"
+msgstr "ATTENTION !"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"

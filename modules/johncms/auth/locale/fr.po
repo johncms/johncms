@@ -21,7 +21,7 @@ msgstr "Se souvenir de moi"
 #: modules/johncms/admin/templates/logout-dialog.twig:8
 #: modules/johncms/auth/templates/public/logout.twig:15
 msgid "Are you sure you want to leave the site?"
-msgstr "Voulez-vous vraiment vous déconnecter ?"
+msgstr "Voulez-vous vraiment vous déconnecter ?"
 
 #: modules/johncms/auth/src/Application/Controllers/ConfirmEmailChangeController.php:23
 #: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:31
@@ -180,7 +180,7 @@ msgstr "Masquer le mot de passe"
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:16
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:22
 msgid "Thanks! Your e-mail has been successfully confirmed."
-msgstr "Merci ! Votre adresse e-mail a été confirmée."
+msgstr "Merci ! Votre adresse e-mail a été confirmée."
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:22
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:30
@@ -189,7 +189,7 @@ msgstr "Impossible de confirmer votre adresse e-mail. Le code de confirmation es
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:14
 msgid "There were several failed attempts: confirm that you are not a robot."
-msgstr "Plusieurs tentatives ont échoué : confirmez que vous n’êtes pas un robot."
+msgstr "Plusieurs tentatives ont échoué : confirmez que vous n’êtes pas un robot."
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:28
 msgid "Continue"
@@ -222,11 +222,11 @@ msgstr "Mot de passe"
 
 #: modules/johncms/auth/templates/public/login.twig:42
 msgid "Forgot password?"
-msgstr "Mot de passe oublié ?"
+msgstr "Mot de passe oublié ?"
 
 #: modules/johncms/auth/templates/public/login.twig:66
 msgid "No account yet?"
-msgstr "Vous n’avez pas encore de compte ?"
+msgstr "Vous n’avez pas encore de compte ?"
 
 #: modules/johncms/auth/templates/public/login.twig:67
 msgid "Sign up"
@@ -246,7 +246,7 @@ msgstr "Utilisateur introuvable"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:18
 msgid "Congratulations! You have successfully registered on the site."
-msgstr "Félicitations ! Votre inscription est terminée."
+msgstr "Félicitations ! Votre inscription est terminée."
 
 #: modules/johncms/auth/templates/public/registration-result.twig:20
 msgid "Your ID"
@@ -290,7 +290,7 @@ msgstr "Choisir un pseudo"
 
 #: modules/johncms/auth/templates/public/registration.twig:54
 msgid "Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)"
-msgstr "De 2 à 20 caractères.<br />Lettres des alphabets russe et latin, chiffres (sauf zéro) et symboles autorisés : - = @ ! ? ~ _ ( ) [ ] . *"
+msgstr "De 2 à 20 caractères.<br />Lettres des alphabets russe et latin, chiffres (sauf zéro) et symboles autorisés : - = @ ! ? ~ _ ( ) [ ] . *"
 
 #: modules/johncms/auth/templates/public/registration.twig:59
 #: modules/johncms/auth/templates/public/registration.twig:64
@@ -336,7 +336,7 @@ msgstr "Créer un compte"
 
 #: modules/johncms/auth/templates/public/registration.twig:153
 msgid "Already have an account?"
-msgstr "Vous avez déjà un compte ?"
+msgstr "Vous avez déjà un compte ?"
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:15
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
@@ -364,5 +364,5 @@ msgstr "Envoyer le lien"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:58
 msgid "Remembered the password?"
-msgstr "Vous avez retrouvé votre mot de passe ?"
+msgstr "Vous avez retrouvé votre mot de passe ?"
 

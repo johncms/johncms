@@ -40,7 +40,7 @@ msgstr "Historique"
 #: modules/johncms/online/src/Application/Controllers/IndexController.php:31
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Who is online?"
-msgstr "Qui est en ligne ?"
+msgstr "Qui est en ligne ?"
 
 #: modules/johncms/online/src/Application/Controllers/IpController.php:29
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:36
@@ -119,7 +119,7 @@ msgstr[1] "%s requêtes / 5 min"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
-msgstr "Agents utilisateurs distincts en 5 min : %s"
+msgstr "Agents utilisateurs distincts en 5 min : %s"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "%s UA / 5 min"

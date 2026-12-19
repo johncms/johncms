@@ -116,7 +116,7 @@ msgstr "Créer une section"
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
 #, php-format
 msgid "Section \"%s\" has been created."
-msgstr "La section « %s » a été créée."
+msgstr "La section « %s » a été créée."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
@@ -147,27 +147,27 @@ msgstr "Accès refusé"
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:55
 #, php-format
 msgid "Article \"%s\" has been deleted."
-msgstr "L’article « %s » a été supprimé."
+msgstr "L’article « %s » a été supprimé."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:43
 #, php-format
 msgid "Cover image for article \"%s\" has been deleted."
-msgstr "L’image de couverture de l’article « %s » a été supprimée."
+msgstr "L’image de couverture de l’article « %s » a été supprimée."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
-msgstr "La section « %s » a été supprimée."
+msgstr "La section « %s » a été supprimée."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted with all its contents."
-msgstr "La section « %s » et tout son contenu ont été supprimés."
+msgstr "La section « %s » et tout son contenu ont été supprimés."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:63
 #, php-format
 msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
-msgstr "La section « %s » a été supprimée et son contenu a été déplacé vers « %s »."
+msgstr "La section « %s » a été supprimée et son contenu a été déplacé vers « %s »."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:65
 msgid "Choose where the contents of the section go."
@@ -247,7 +247,7 @@ msgstr "Modération des articles"
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
 msgid "The article \"%s\" is published."
-msgstr "L’article « %s » est publié."
+msgstr "L’article « %s » est publié."
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
@@ -268,7 +268,7 @@ msgstr "La recherche doit contenir de %d à %d caractères."
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #, php-format
 msgid "Search results for: %s"
-msgstr "Résultats de recherche pour : %s"
+msgstr "Résultats de recherche pour : %s"
 
 #: modules/johncms/library/src/Application/Controllers/SectionController.php:54
 msgid "Section does not exist"
@@ -289,7 +289,7 @@ msgstr "La liste est vide"
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:63
 #, php-format
 msgid "Articles tagged: %s"
-msgstr "Articles avec l’étiquette : %s"
+msgstr "Articles avec l’étiquette : %s"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:39
 #: modules/johncms/library/templates/public/components/toolbar.twig:16
@@ -311,7 +311,7 @@ msgstr "Par nombre de commentaires"
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
 msgid "Thank you! Your score: %d of 5"
-msgstr "Merci ! Votre note : %d sur 5"
+msgstr "Merci ! Votre note : %d sur 5"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:60
 msgid "Choose a score from one to five stars."
@@ -432,7 +432,7 @@ msgstr "<p>Voici un exemple d’article ajouté par un utilisateur. Dans cette s
 
 #: modules/johncms/library/src/Install/Installer.php:116
 msgid "<p>Great introduction, straight to the point!</p>"
-msgstr "<p>Excellente introduction, claire et directe !</p>"
+msgstr "<p>Excellente introduction, claire et directe !</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:117
 msgid "<p>Thanks, I bookmarked the article.</p>"
@@ -469,7 +469,7 @@ msgstr "Texte"
 
 #: modules/johncms/library/templates/public/article-form.twig:54
 msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr "Le texte est trop long pour être modifié ici !"
+msgstr "Le texte est trop long pour être modifié ici !"
 
 #: modules/johncms/library/templates/public/article-form.twig:60
 msgid "Select the text file"
@@ -541,11 +541,11 @@ msgstr "Enregistrer"
 
 #: modules/johncms/library/templates/public/article-form.twig:136
 msgid "Delete the cover image?"
-msgstr "Supprimer l’image de couverture ?"
+msgstr "Supprimer l’image de couverture ?"
 
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
-msgstr "Dans la section « %s »"
+msgstr "Dans la section « %s »"
 
 #: modules/johncms/library/templates/public/article.twig:24
 msgid "published %s"
@@ -576,7 +576,7 @@ msgstr "Modifier"
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
-msgstr "Supprimer l’article ?"
+msgstr "Supprimer l’article ?"
 
 #: modules/johncms/library/templates/public/article.twig:71
 #: modules/johncms/library/templates/public/premod.twig:56
@@ -638,7 +638,7 @@ msgstr "Seule l’équipe de modération peut rédiger des articles dans cette s
 
 #: modules/johncms/library/templates/public/components/article-card.twig:21
 msgid "Author:"
-msgstr "Auteur :"
+msgstr "Auteur :"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
@@ -650,7 +650,7 @@ msgstr "accéder à la discussion"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Your score: %d of 5"
-msgstr "Votre note : %d sur 5"
+msgstr "Votre note : %d sur 5"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Rate the article"
@@ -697,7 +697,7 @@ msgstr "Supprimer avec tout le contenu"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
-msgstr "Supprimer la section « %s » ?"
+msgstr "Supprimer la section « %s » ?"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section is empty. This cannot be undone."
@@ -755,7 +755,7 @@ msgstr "Les articles publiés au cours des trois derniers jours s’afficheront 
 
 #: modules/johncms/library/templates/public/premod.twig:24
 msgid "Publish all the articles waiting for moderation?"
-msgstr "Publier tous les articles en attente de modération ?"
+msgstr "Publier tous les articles en attente de modération ?"
 
 #: modules/johncms/library/templates/public/premod.twig:26
 #: modules/johncms/library/templates/public/premod.twig:28

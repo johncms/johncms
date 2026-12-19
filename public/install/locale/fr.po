@@ -48,7 +48,7 @@ msgstr "Le bon fonctionnement de JohnCMS n’est pas garanti avec votre version 
 #: public/install/steps/step_3.php:131
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
-msgstr "Nom du serveur : <b>%s</b>. <br>Votre serveur MySQL utilise la version <b>%s</b>. La version <b>%s</b> est requise."
+msgstr "Nom du serveur : <b>%s</b>. <br>Votre serveur MySQL utilise la version <b>%s</b>. La version <b>%s</b> est requise."
 
 #: public/install/steps/step_3.php:142
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
@@ -60,7 +60,7 @@ msgstr "Contactez l’assistance technique de votre hébergeur pour résoudre ce
 
 #: public/install/steps/step_3.php:147
 msgid "ERROR: Can't write database.local.php"
-msgstr "ERREUR : impossible d’écrire dans database.local.php"
+msgstr "ERREUR : impossible d’écrire dans database.local.php"
 
 #: public/install/steps/step_3.php:153
 msgid "Invalid database host name"
@@ -80,7 +80,7 @@ msgstr "Le nom d’utilisateur doit contenir au moins une lettre ou un chiffre"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
-msgstr "ERREUR : impossible d’écrire dans system.local.php"
+msgstr "ERREUR : impossible d’écrire dans system.local.php"
 
 #: public/install/steps/step_5.php:14
 msgid "Complete the installation"
@@ -184,7 +184,7 @@ msgstr "Installer les données de démonstration"
 
 #: public/install/templates/step-5.twig:13
 msgid "Congratulations!"
-msgstr "Félicitations !"
+msgstr "Félicitations !"
 
 #: public/install/templates/step-5.twig:14
 msgid "JohnCMS %s installation completed successfully."

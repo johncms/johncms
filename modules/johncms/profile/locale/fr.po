@@ -48,7 +48,7 @@ msgstr "Livre d’or"
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:74
 #, php-format
 msgid "Guestbook: %s"
-msgstr "Livre d’or : %s"
+msgstr "Livre d’or : %s"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:75
 #, php-format
@@ -84,14 +84,14 @@ msgstr "Le message a été supprimé"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:82
 msgid "Delete this entry?"
-msgstr "Supprimer ce message ?"
+msgstr "Supprimer ce message ?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:84
 #, php-format
 msgid "Delete %d entry of %s here?"
 msgid_plural "Delete all %d entries of %s here?"
-msgstr[0] "Supprimer %d message de %s ici ?"
-msgstr[1] "Supprimer les %d messages de %s ici ?"
+msgstr[0] "Supprimer %d message de %s ici ?"
+msgstr[1] "Supprimer les %d messages de %s ici ?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format
@@ -121,7 +121,7 @@ msgstr "Activité"
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:72
 #, php-format
 msgid "Activity: %s"
-msgstr "Activité : %s"
+msgstr "Activité : %s"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
@@ -540,7 +540,7 @@ msgstr "La liste est vide"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:20
 msgid "User:"
-msgstr "Utilisateur :"
+msgstr "Utilisateur :"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:31
 msgid "Active"
@@ -548,15 +548,15 @@ msgstr "Actif"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:43
 msgid "Blocked by:"
-msgstr "Banni par :"
+msgstr "Banni par :"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:47
 msgid "Time:"
-msgstr "Durée :"
+msgstr "Durée :"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:51
 msgid "Remains:"
-msgstr "Temps restant :"
+msgstr "Temps restant :"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:70
 msgid "List is empty"
@@ -564,7 +564,7 @@ msgstr "La liste est vide"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Are you sure want to clean entire history of user violations?"
-msgstr "Voulez-vous vraiment vider tout l’historique des infractions de cet utilisateur ?"
+msgstr "Voulez-vous vraiment vider tout l’historique des infractions de cet utilisateur ?"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Clear"
@@ -576,7 +576,7 @@ msgstr "Vider l’historique"
 
 #: modules/johncms/profile/templates/public/ban.twig:17
 msgid "Ban:"
-msgstr "Bannissement :"
+msgstr "Bannissement :"
 
 #: modules/johncms/profile/templates/public/ban.twig:19
 msgid "Ban type"
@@ -629,7 +629,7 @@ msgstr "Masqué"
 
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
-msgstr "Total :"
+msgstr "Total :"
 
 #: modules/johncms/profile/templates/public/components/message-row.twig:13
 #: modules/johncms/profile/templates/public/components/topic-row.twig:13
@@ -638,11 +638,11 @@ msgstr "Voir le message"
 
 #: modules/johncms/profile/templates/public/edit.twig:29
 msgid "Delete the avatar?"
-msgstr "Supprimer l’avatar ?"
+msgstr "Supprimer l’avatar ?"
 
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
-msgstr "Supprimer la photo ?"
+msgstr "Supprimer la photo ?"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
@@ -741,7 +741,7 @@ msgstr "Adresse e-mail"
 
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
-msgstr "La nouvelle adresse e-mail est :"
+msgstr "La nouvelle adresse e-mail est :"
 
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
@@ -753,7 +753,7 @@ msgstr "Afficher sur le profil"
 
 #: modules/johncms/profile/templates/public/edit.twig:209
 msgid "Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account."
-msgstr "Attention ! Vérifiez votre adresse e-mail. Votre mot de passe sera envoyé à l’adresse associée à ce compte."
+msgstr "Attention ! Vérifiez votre adresse e-mail. Votre mot de passe sera envoyé à l’adresse associée à ce compte."
 
 #: modules/johncms/profile/templates/public/edit.twig:212
 #: modules/johncms/profile/templates/public/edit.twig:218
@@ -823,7 +823,7 @@ msgstr "Choisir un fichier"
 
 #: modules/johncms/profile/templates/public/images.twig:21
 msgid "Allowed image formats: JPG, PNG, GIF. File size should not exceed %d kb.<br>The new image will replace old (if was)."
-msgstr "Formats d’image acceptés : JPG, PNG et GIF. Taille maximale : %d Ko.<br>La nouvelle image remplacera l’ancienne, le cas échéant."
+msgstr "Formats d’image acceptés : JPG, PNG et GIF. Taille maximale : %d Ko.<br>La nouvelle image remplacera l’ancienne, le cas échéant."
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:14
 msgid "Type of vote"
@@ -844,11 +844,11 @@ msgstr "Voter"
 
 #: modules/johncms/profile/templates/public/karma.twig:52
 msgid "Do you really want to delete comment?"
-msgstr "Voulez-vous vraiment supprimer ce commentaire ?"
+msgstr "Voulez-vous vraiment supprimer ce commentaire ?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 msgid "Do you really want to delete all reviews about user?"
-msgstr "Voulez-vous vraiment supprimer tous les avis sur cet utilisateur ?"
+msgstr "Voulez-vous vraiment supprimer tous les avis sur cet utilisateur ?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 #: modules/johncms/profile/templates/public/karma.twig:67
@@ -877,7 +877,7 @@ msgstr "Associer un autre service"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:21
 msgid "Who can write you?"
-msgstr "Qui peut vous écrire ?"
+msgstr "Qui peut vous écrire ?"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:25
 msgid "All can write"
@@ -1035,7 +1035,7 @@ msgstr "Utilisateur banni"
 
 #: modules/johncms/profile/templates/public/view.twig:58
 msgid "Reason:"
-msgstr "Motif :"
+msgstr "Motif :"
 
 #: modules/johncms/profile/templates/public/view.twig:61
 msgid "Violations"

@@ -156,7 +156,7 @@ msgstr "Une erreur est survenue"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
 msgid "Are you sure you want to set yourself this avatar?"
-msgstr "Voulez-vous vraiment utiliser cet avatar ?"
+msgstr "Voulez-vous vraiment utiliser cet avatar ?"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
 msgid "Save"
@@ -180,7 +180,7 @@ msgstr[1] "%s ensembles"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
-msgstr "Total :"
+msgstr "Total :"
 
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
@@ -252,7 +252,7 @@ msgstr "Publier des messages écrits en translittération"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr "Publier des messages sans contenu utile, composés uniquement d’émoticônes ou de formules comme « OK », « Quoi ? », « Qui est là ? », etc."
+msgstr "Publier des messages sans contenu utile, composés uniquement d’émoticônes ou de formules comme « OK », « Quoi ? », « Qui est là ? », etc."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."

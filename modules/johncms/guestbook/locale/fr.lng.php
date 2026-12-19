@@ -28,7 +28,7 @@
       'Enter the admin club' => 'Accéder au club des administrateurs',
       'Welcome to the Admin Club!
 Only Moderators and Administrators have access here.
-Regular users are not allowed in.' => 'Bienvenue au club des administrateurs !
+Regular users are not allowed in.' => 'Bienvenue au club des administrateurs !
 Cet espace est réservé aux modérateurs et aux administrateurs.
 Les autres utilisateurs n’y ont pas accès.',
       'The guestbook supports full text formatting in the visual editor:<br>
@@ -38,7 +38,7 @@ Les autres utilisateurs n’y ont pas accès.',
 <span style="color:red">red</span><br>
 <span style="color:green">green</span><br>
 <span style="color:blue">blue</span><br>
-Inserting links: <a href="https://johncms.com">https://johncms.com</a>, images, tables, videos and much more' => 'L’éditeur visuel du livre d’or permet de mettre en forme le texte :<br>
+Inserting links: <a href="https://johncms.com">https://johncms.com</a>, images, tables, videos and much more' => 'L’éditeur visuel du livre d’or permet de mettre en forme le texte :<br>
 <span style="font-weight: bold">gras</span><br>
 <span style="font-style:italic">italique</span><br>
 <span style="text-decoration:underline">souligné</span><br>
@@ -46,16 +46,16 @@ Inserting links: <a href="https://johncms.com">https://johncms.com</a>, images, 
 <span style="color:green">vert</span><br>
 <span style="color:blue">bleu</span><br>
 Vous pouvez insérer des liens comme <a href="https://johncms.com">https://johncms.com</a>, des images, des tableaux, des vidéos et bien plus encore',
-      'Welcome to the Guestbook!' => 'Bienvenue dans le livre d’or !',
+      'Welcome to the Guestbook!' => 'Bienvenue dans le livre d’or !',
       'A sample reply from the Administrator' => 'Exemple de réponse de l’administrateur',
       'Guest' => 'Invité',
-      'Edited:' => 'Modifié :',
+      'Edited:' => 'Modifié :',
       'Edited' => 'Modifié',
       'Reply' => 'Répondre',
       'Edit' => 'Modifier',
-      'Delete this message?' => 'Supprimer ce message ?',
+      'Delete this message?' => 'Supprimer ce message ?',
       'Delete' => 'Supprimer',
-      'The guestbook is empty.<br><strong>Be the first! :)</strong>' => 'Le livre d’or est vide.<br><strong>Publiez le premier message ! :)</strong>',
+      'The guestbook is empty.<br><strong>Be the first! :)</strong>' => 'Le livre d’or est vide.<br><strong>Publiez le premier message ! :)</strong>',
       '%d message' => 
       array (
         0 => '%d message',

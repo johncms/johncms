@@ -99,7 +99,7 @@ msgstr "Supprimer le dossier"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:41
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr "ERREUR : impossible d’écrire dans le fichier `system.local.php`"
+msgstr "ERREUR : impossible d’écrire dans le fichier `system.local.php`"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:44
 msgid "Settings are saved successfully"
@@ -265,7 +265,7 @@ msgstr "Le fichier est introuvable sur le disque et ne peut pas être déplacé.
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:56
 #, php-format
 msgid "The file is moved to \"%s\"."
-msgstr "Le fichier a été déplacé vers « %s »."
+msgstr "Le fichier a été déplacé vers « %s »."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:39
@@ -286,7 +286,7 @@ msgstr "Télécharger"
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:61
 #, php-format
 msgid "File attached. Screenshot not attached: %s"
-msgstr "Fichier joint. Capture d’écran non jointe : %s"
+msgstr "Fichier joint. Capture d’écran non jointe : %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ImportFileController.php:82
 msgid "File import"
@@ -326,7 +326,7 @@ msgstr "Fichiers en attente de modération"
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:79
 #, php-format
 msgid "The file \"%s\" is approved."
-msgstr "Le fichier « %s » a été approuvé."
+msgstr "Le fichier « %s » a été approuvé."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:88
 msgid "Accept all files"
@@ -455,7 +455,7 @@ msgstr "La recherche doit contenir de 2 à 64 caractères."
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:72
 #, php-format
 msgid "Search results for: %s"
-msgstr "Résultats de recherche pour : %s"
+msgstr "Résultats de recherche pour : %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
@@ -924,11 +924,11 @@ msgstr "Si ce champ est vide, la section s’affiche sous le nom de son dossier.
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:63
 msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr "Partie de l’adresse sur le site : lettres latines, chiffres et traits d’union. Elle est générée à partir du titre tant que les deux champs restent liés."
+msgstr "Partie de l’adresse sur le site : lettres latines, chiffres et traits d’union. Elle est générée à partir du titre tant que les deux champs restent liés."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:64
 msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working."
-msgstr "Partie de l’adresse sur le site : lettres latines, chiffres et traits d’union. Les adresses des sous-sections et des fichiers changent en même temps et les anciens liens deviennent inactifs."
+msgstr "Partie de l’adresse sur le site : lettres latines, chiffres et traits d’union. Les adresses des sous-sections et des fichiers changent en même temps et les anciens liens deviennent inactifs."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:51
 #: modules/johncms/downloads/templates/admin/file.twig:72
@@ -955,7 +955,7 @@ msgstr "Extensions autorisées"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:73
 msgid "Separated by commas, from these: %s"
-msgstr "Séparez les extensions par des virgules. Valeurs possibles : %s"
+msgstr "Séparez les extensions par des virgules. Valeurs possibles : %s"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:85
 msgid "Place in the tree"
@@ -1028,7 +1028,7 @@ msgstr "La capture d’écran sera supprimée. Cette action est irréversible."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:24
 msgid "The file “%s” is in the section “%s”."
-msgstr "Le fichier « %s » se trouve dans la section « %s »."
+msgstr "Le fichier « %s » se trouve dans la section « %s »."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:26
 msgid "Move to"
@@ -1044,7 +1044,7 @@ msgstr "Les fichiers seront publiés. Ceux qui sont déjà en ligne resteront te
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
-msgstr "Les fichiers seront déplacés vers la section « %s » avec leurs fichiers supplémentaires."
+msgstr "Les fichiers seront déplacés vers la section « %s » avec leurs fichiers supplémentaires."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:40
 msgid "The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
@@ -1052,7 +1052,7 @@ msgstr "Les fichiers, leurs fichiers supplémentaires, leurs captures d’écran
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
 msgid "Chosen files: %d"
-msgstr "Fichiers sélectionnés : %d"
+msgstr "Fichiers sélectionnés : %d"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
 msgid "Close"
@@ -1087,7 +1087,7 @@ msgstr "Jusqu’à %s par fichier."
 
 #: modules/johncms/downloads/templates/admin/file.twig:74
 msgid "Saved all the same:"
-msgstr "Enregistré avec des avertissements :"
+msgstr "Enregistré avec des avertissements :"
 
 #: modules/johncms/downloads/templates/admin/file.twig:53
 msgid "The file is missing on the disk: the visitors cannot download it."
@@ -1119,7 +1119,7 @@ msgstr "Le fichier attend la validation de la modération. Il n’est pas encore
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
-msgstr "Partie de l’adresse sur le site, avant le numéro du fichier : lettres latines, chiffres et traits d’union. Si elle change, les anciens liens ne fonctionneront plus."
+msgstr "Partie de l’adresse sur le site, avant le numéro du fichier : lettres latines, chiffres et traits d’union. Si elle change, les anciens liens ne fonctionneront plus."
 
 #: modules/johncms/downloads/templates/admin/file.twig:139
 msgid "Replace the file"
@@ -1147,7 +1147,7 @@ msgstr "Si ce champ est vide, le nom du fichier est affiché sans son extension.
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:66
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr "Partie de l’adresse sur le site, avant le numéro du fichier : lettres latines, chiffres et traits d’union. Elle est générée à partir du titre tant que les deux champs restent liés."
+msgstr "Partie de l’adresse sur le site, avant le numéro du fichier : lettres latines, chiffres et traits d’union. Elle est générée à partir du titre tant que les deux champs restent liés."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:69
 #: modules/johncms/downloads/templates/admin/file.twig:120
@@ -1160,7 +1160,7 @@ msgstr "Texte du lien"
 #: modules/johncms/downloads/templates/admin/file-new.twig:72
 #: modules/johncms/downloads/templates/admin/file.twig:122
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
-msgstr "Libellé du bouton de téléchargement, par exemple « WinAMP v1.10.233 ». Par défaut : « Télécharger »."
+msgstr "Libellé du bouton de téléchargement, par exemple « WinAMP v1.10.233 ». Par défaut : « Télécharger »."
 
 #: modules/johncms/downloads/templates/admin/file.twig:110
 #: modules/johncms/downloads/templates/public/view.twig:79
@@ -1211,7 +1211,7 @@ msgstr "Enregistrer sous"
 
 #: modules/johncms/downloads/templates/admin/file.twig:237
 msgid "What the link to this file says on the page of the file; its name if left empty."
-msgstr "Texte du lien vers ce fichier sur la page du fichier principal. Par défaut : le nom du fichier."
+msgstr "Texte du lien vers ce fichier sur la page du fichier principal. Par défaut : le nom du fichier."
 
 #: modules/johncms/downloads/templates/admin/file.twig:178
 msgid "Attach"
@@ -1227,7 +1227,7 @@ msgstr "Titre, nom sur le disque ou identifiant"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "Selected: %d"
-msgstr "Sélectionnés : %d"
+msgstr "Sélectionnés : %d"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "%d not shown"
@@ -1342,7 +1342,7 @@ msgstr "Ajouté"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:108
 msgid "Select file: %s"
-msgstr "Sélectionner le fichier : %s"
+msgstr "Sélectionner le fichier : %s"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:129
 msgid "%s download"
@@ -1455,15 +1455,15 @@ msgstr "Nouveau"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
-msgstr "Déplacer le fichier ?"
+msgstr "Déplacer le fichier ?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the section “%s”."
-msgstr "Le fichier « %s » sera déplacé vers la section « %s »."
+msgstr "Le fichier « %s » sera déplacé vers la section « %s »."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the opened section."
-msgstr "Le fichier « %s » sera déplacé vers la section ouverte."
+msgstr "Le fichier « %s » sera déplacé vers la section ouverte."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"
@@ -1611,7 +1611,7 @@ msgstr "Les utilisateurs qui téléversent des fichiers s’affichent ici."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:21
 msgid "File “%s” is uploaded"
-msgstr "Le fichier « %s » a été téléversé"
+msgstr "Le fichier « %s » a été téléversé"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:24
 msgid "It appears in the downloads once a moderator accepts it."
@@ -1619,7 +1619,7 @@ msgstr "Il apparaîtra dans les téléchargements après validation par l’équ
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:26
 msgid "It is already in the section “%s”."
-msgstr "Il se trouve déjà dans la section « %s »."
+msgstr "Il se trouve déjà dans la section « %s »."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:42
 msgid "Upload more"
@@ -1651,11 +1651,11 @@ msgstr "Noms"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "The title on the site; the name of the file if left empty. Up to 200 characters."
-msgstr "Titre affiché sur le site. Par défaut : le nom du fichier. Jusqu’à 200 caractères."
+msgstr "Titre affiché sur le site. Par défaut : le nom du fichier. Jusqu’à 200 caractères."
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
-msgstr "Nom du fichier sur le disque, sans extension. Par défaut : le nom d’origine. Jusqu’à 100 caractères."
+msgstr "Nom du fichier sur le disque, sans extension. Par défaut : le nom d’origine. Jusqu’à 100 caractères."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "The text of the download link. Up to 200 characters."
@@ -1663,7 +1663,7 @@ msgstr "Texte du lien de téléchargement. Jusqu’à 200 caractères."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
-msgstr "Libellé du bouton de téléchargement, par exemple « WinAMP v1.10.233 ». Par défaut : « Télécharger ». Jusqu’à 200 caractères."
+msgstr "Libellé du bouton de téléchargement, par exemple « WinAMP v1.10.233 ». Par défaut : « Télécharger ». Jusqu’à 200 caractères."
 
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
@@ -1696,7 +1696,7 @@ msgstr "Gérer"
 #: modules/johncms/downloads/templates/public/view.twig:86
 #: modules/johncms/downloads/templates/public/view.twig:87
 msgid "Screenshot:"
-msgstr "Capture d’écran :"
+msgstr "Capture d’écran :"
 
 #: modules/johncms/downloads/templates/public/view.twig:97
 msgid "File properties"
