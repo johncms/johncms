@@ -7,19 +7,21 @@ namespace Tests\Unit\View\Twig\Runtime;
 use Johncms\Config\ConfigRepository;
 use Johncms\Http\SiteBaseUrl;
 use Johncms\NavChain;
+use Johncms\Seo\AlternateLinks;
 use Johncms\Seo\StructuredData;
 use Johncms\View\Twig\Runtime\SeoRuntime;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\RequestStack;
 
 /**
- * The head tags that services read: absolute addresses, the locale of Open Graph and a JSON-LD
- * graph that the text of a user cannot break out of.
+ * The head tags that services read: absolute addresses, the locale of Open Graph, the translations
+ * of the page and a JSON-LD graph that the text of a user cannot break out of.
  */
 final class SeoRuntimeTest extends TestCase
 {
     private StructuredData $structuredData;
     private NavChain $navChain;
+    private AlternateLinks $alternateLinks;
     private SeoRuntime $runtime;
 
     protected function setUp(): void
@@ -28,7 +30,8 @@ final class SeoRuntimeTest extends TestCase
         $this->structuredData = new StructuredData();
         $this->navChain = new NavChain();
         $this->navChain->showHomePage(false);
-        $this->runtime = new SeoRuntime($this->structuredData, new SiteBaseUrl(), new RequestStack(), $this->navChain);
+        $this->alternateLinks = new AlternateLinks();
+        $this->runtime = new SeoRuntime($this->structuredData, new SiteBaseUrl(), new RequestStack(), $this->navChain, $this->alternateLinks);
     }
 
     protected function tearDown(): void
@@ -49,6 +52,39 @@ final class SeoRuntimeTest extends TestCase
     {
         self::assertSame('ru_RU', $this->runtime->openGraphLocale('ru'));
         self::assertSame('', $this->runtime->openGraphLocale('xx'));
+    }
+
+    public function testAPageLeadsToItsTranslationsButNotToTheDefaultOne(): void
+    {
+        $this->alternateLinks->add('en', 'https://example.test/en/');
+        $this->alternateLinks->add('uk', 'https://example.test/uk/');
+        $this->alternateLinks->add(AlternateLinks::DEFAULT, 'https://example.test/');
+
+        self::assertSame(
+            [
+                'en'        => 'https://example.test/en/',
+                'uk'        => 'https://example.test/uk/',
+                'x-default' => 'https://example.test/',
+            ],
+            $this->runtime->alternateLinks(),
+        );
+        self::assertSame('https://example.test/uk/', $this->runtime->translationUrl('uk'));
+        self::assertNull($this->runtime->translationUrl('ru'), 'A language the page is not translated into.');
+        self::assertNull($this->runtime->translationUrl(AlternateLinks::DEFAULT), 'x-default is no language.');
+    }
+
+    public function testThePageWithoutTranslationsLeadsNowhere(): void
+    {
+        self::assertSame([], $this->runtime->alternateLinks());
+        self::assertNull($this->runtime->translationUrl('en'));
+    }
+
+    public function testTheTranslationsOfARequestDoNotOutliveIt(): void
+    {
+        $this->alternateLinks->add('en', 'https://example.test/en/');
+        $this->alternateLinks->reset();
+
+        self::assertSame([], $this->alternateLinks->all());
     }
 
     public function testAPageNobodyDescribedHasNoGraph(): void

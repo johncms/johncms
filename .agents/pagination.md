@@ -173,3 +173,21 @@ Repositories take explicit `limit`/`offset` and return `Collection`; never call 
   song. A module that knows what some files are implements
   `Johncms\Modules\Downloads\Application\StructuredData\FileSchemaExtensionInterface` and tags it
   `johncms.downloads.file_schema`.
+
+## Translations of a page
+
+* **One address per page is the rule.** The language a visitor picks (`?setlng=`, the profile,
+  the browser) changes the interface, not the address. A page whose interface alone is
+  translated never gets an address per language: a search engine takes those for copies.
+* **A page whose text is translated** may serve each translation at an address of its own: the
+  route names the language with `{_locale}` (`Route::LOCALE_PARAMETER`) and limits it in
+  `requirements()`. The kernel opens the page in that language, keeps it as the choice of the
+  visitor and answers 404 for a language the site does not offer.
+* **Such a page lists its translations through `Johncms\Seo\AlternateLinks`** (DI service, cleared
+  after each request): absolute addresses by language, plus `AlternateLinks::DEFAULT` for the page
+  of a visitor whose language none of them is. The layout prints `<link rel="alternate" hreflang>`
+  and `og:locale:alternate` on a page with a canonical, and the language menu leads to a
+  translation instead of `?setlng=`. Every translation lists the same set, itself included.
+* The sitemap names them too: `SitemapUrlEntry::$alternates`, the same set on every translation.
+* The home page takes its canonical from the address it is served at, and its title and
+  description from the first `HomepageMetaProviderInterface` that answers, before the settings.

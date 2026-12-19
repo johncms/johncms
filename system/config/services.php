@@ -706,6 +706,8 @@ return static function (ContainerConfigurator $container): void {
         ->arg('$providers', tagged_iterator('johncms.system_notification_provider'));
     $services->set(\Johncms\View\Homepage\HomepageBlocks::class)
         ->arg('$providers', tagged_iterator('johncms.homepage_block_provider'));
+    $services->set(\Johncms\View\Homepage\HomepageMetaResolver::class)
+        ->arg('$providers', tagged_iterator('johncms.homepage_meta_provider'));
     $services->set(\Johncms\View\Dashboard\DashboardAttention::class)
         ->arg('$providers', tagged_iterator('johncms.dashboard_attention_provider'));
     $services->set(\Johncms\View\Dashboard\DashboardMetrics::class)

@@ -50,6 +50,14 @@
         {% if layout_og_locale %}
             <meta property="og:locale" content="{{ layout_og_locale }}">
         {% endif %}
+        {# The translations of the page, each at an address of its own; a page names them through Johncms\Seo\AlternateLinks. #}
+        {% for layout_language, layout_url in alternate_links() %}
+            <link rel="alternate" hreflang="{{ layout_language }}" href="{{ layout_url }}">
+            {% set layout_alternate_locale = layout_language != app.locale ? og_locale(layout_language) : '' %}
+            {% if layout_alternate_locale %}
+                <meta property="og:locale:alternate" content="{{ layout_alternate_locale }}">
+            {% endif %}
+        {% endfor %}
         {# A picture of the page or one the site set for previews is wide; the logo and the icon are square. #}
         <meta name="twitter:card" content="{{ layout_og_image ? 'summary_large_image' : 'summary' }}">
         <meta property="og:image" content="{{ absolute_url(layout_og_image ?: config('johncms.site_logo_url', '') ?: asset('images/apple-touch-icon.png')) }}">

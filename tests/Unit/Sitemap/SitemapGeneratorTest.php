@@ -112,6 +112,44 @@ final class SitemapGeneratorTest extends TestCase
         );
     }
 
+    public function testTheTranslationsOfAPageAreListedWithIt(): void
+    {
+        $alternates = [
+            'en'        => 'https://example.com/en/',
+            'uk'        => 'https://example.com/uk/',
+            'x-default' => 'https://example.com/',
+        ];
+
+        $this->generator(
+            $this->provider('landing', static fn (string $homeUrl): array => [
+                new SitemapUrlEntry(loc: $homeUrl . '/en/', alternates: $alternates),
+                new SitemapUrlEntry(loc: $homeUrl . '/uk/', alternates: $alternates),
+            ]),
+        )->generate();
+
+        self::assertSame(
+            implode(PHP_EOL, [
+                '<?xml version="1.0" encoding="UTF-8"?>',
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+                '  <url>',
+                '    <loc>https://example.com/en/</loc>',
+                '    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>',
+                '    <xhtml:link rel="alternate" hreflang="uk" href="https://example.com/uk/"/>',
+                '    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>',
+                '  </url>',
+                '  <url>',
+                '    <loc>https://example.com/uk/</loc>',
+                '    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>',
+                '    <xhtml:link rel="alternate" hreflang="uk" href="https://example.com/uk/"/>',
+                '    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.com/"/>',
+                '  </url>',
+                '</urlset>',
+            ]) . PHP_EOL,
+            file_get_contents($this->publicPath . 'sitemap-landing-1.xml')
+        );
+        self::assertSame(['https://example.com/en/', 'https://example.com/uk/'], $this->locations('sitemap-landing-1.xml'));
+    }
+
     public function testTheAddressOfTheSiteIsGivenWithoutSpacesAndATrailingSlash(): void
     {
         ConfigRepository::init(['johncms' => ['homeurl' => ' https://example.com/ ']]);

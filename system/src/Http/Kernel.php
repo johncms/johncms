@@ -271,6 +271,18 @@ final readonly class Kernel implements HttpKernelInterface, TerminableInterface
 
         $request->attributes->add($match->params);
 
+        // A page whose address names its language (Route::LOCALE_PARAMETER) is served in it
+        // whatever the visitor chose before, and the choice is kept for the pages that follow.
+        // Before the module is entered, so that everything the cycle renders speaks it.
+        $routeLocale = $match->params[Route::LOCALE_PARAMETER] ?? null;
+        if (is_string($routeLocale)) {
+            if (! $this->localeResolver->remember($routeLocale)) {
+                pageNotFound();
+            }
+
+            $this->translator->setLocale($routeLocale);
+        }
+
         // The permission of the route travels to the middleware on the request: the middleware is
         // a singleton and cannot be told which permission to ask any other way.
         if ($match->permission !== null) {

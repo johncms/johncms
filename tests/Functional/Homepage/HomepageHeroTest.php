@@ -14,6 +14,7 @@ use Johncms\View\Homepage\HomepageBlock;
 use Johncms\View\Homepage\HomepageBlockPosition;
 use Johncms\View\Homepage\HomepageBlockProviderInterface;
 use Johncms\View\Homepage\HomepageBlocks;
+use Johncms\View\Homepage\HomepageMetaResolver;
 use Johncms\View\RendererInterface;
 use Tests\Functional\FunctionalTestCase;
 
@@ -70,6 +71,7 @@ final class HomepageHeroTest extends FunctionalTestCase
             blocks:         new HomepageBlocks([$provider]),
             canonicalUrls:  $container->get(CanonicalUrlBuilder::class),
             structuredData: $container->get(StructuredData::class),
+            meta:           new HomepageMetaResolver([]),
         );
         $view = $controller(Request::create('/'));
 

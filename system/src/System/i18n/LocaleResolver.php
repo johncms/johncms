@@ -21,7 +21,9 @@ use Symfony\Component\HttpFoundation\RequestStack;
 /**
  * The language of the request being served: the ?setlng parameter, then what the visitor picked
  * earlier in this session, then the language of their profile, then the first language of their
- * browser the site offers, then the system default.
+ * browser the site offers, then the system default. A page whose address names its language
+ * (Route::LOCALE_PARAMETER) overrides all of them: the kernel remembers it once the route is
+ * matched, after this resolver has run.
  *
  * A service of its own rather than a step of TranslatorServiceFactory: the translator is shared
  * and outlives the request, so the locale has to be recomputed for every request instead of being

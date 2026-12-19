@@ -26,6 +26,7 @@ use Johncms\Http\Session;
 use Johncms\Database\QueryLogReset;
 use Johncms\NavChain;
 use Johncms\Security\FileRequestRateLog;
+use Johncms\Seo\AlternateLinks;
 use Johncms\Seo\StructuredData;
 use Johncms\View\Menu\MenuRegistry;
 use PHPUnit\Framework\TestCase;
@@ -107,6 +108,8 @@ final class ContainerCompilationTest extends TestCase
                 NavChain::class,
                 // Shares the five-minute sample between the count and the list in one request.
                 FileRequestRateLog::class,
+                // Holds the translations of one page.
+                AlternateLinks::class,
                 // Holds the JSON-LD nodes the controller added to one page.
                 StructuredData::class,
                 // Holds the menu items this visitor may open, which is a fact about one request.

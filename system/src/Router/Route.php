@@ -17,6 +17,13 @@ final class Route
     public const PERMISSION_HIDDEN_ATTRIBUTE = '_permission_hidden';
     public const MEDIA_REQUEST_ATTRIBUTE = '_media_request';
 
+    /**
+     * The placeholder of a path that names the language of the page: `/{_locale}/about`. The
+     * kernel opens such a page in that language and keeps it as the choice of the visitor, the way
+     * ?setlng does; a language the site does not offer answers 404.
+     */
+    public const LOCALE_PARAMETER = '_locale';
+
     private ?string $name = null;
     private int $priority = 0;
 

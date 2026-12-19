@@ -57,10 +57,27 @@ final class MyModuleUrlsProvider implements SitemapUrlProviderInterface
 
 Конструктор принимает два параметра:
 
-| Параметр  | Тип            | Описание                                                     |
-| --------- | -------------- | ------------------------------------------------------------ |
-| `loc`     | `string`       | Полный URL страницы (включая домен)                          |
-| `lastmod` | `string\|null` | Дата последнего изменения в формате ISO 8601 (необязательно) |
+| Параметр     | Тип                     | Описание                                                                 |
+| ------------ | ----------------------- | ------------------------------------------------------------------------ |
+| `loc`        | `string`                | Полный URL страницы (включая домен)                                      |
+| `lastmod`    | `string\|null`          | Дата последнего изменения в формате ISO 8601 (необязательно)             |
+| `alternates` | `array<string, string>` | Переводы страницы по `hreflang`: `['uk' => '…/uk/', 'x-default' => '…/']` |
+
+### Переводы страницы
+
+Если у страницы есть переводы со своими адресами (см. [язык в адресе](routing.md#язык-в-адресе)), передайте их в `alternates`: генератор добавит к записи `<xhtml:link rel="alternate" hreflang>`. Каждый перевод — отдельная запись с одним и тем же набором `alternates`, включая саму страницу:
+
+```php
+$alternates = [
+    'en'        => $homeUrl . '/en/about/',
+    'ru'        => $homeUrl . '/ru/about/',
+    'x-default' => $homeUrl . '/about/',
+];
+
+foreach (['en', 'ru'] as $language) {
+    yield new SitemapUrlEntry(loc: $homeUrl . '/' . $language . '/about/', alternates: $alternates);
+}
+```
 
 ## Регистрация провайдера
 

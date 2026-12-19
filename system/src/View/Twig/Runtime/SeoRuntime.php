@@ -7,6 +7,7 @@ namespace Johncms\View\Twig\Runtime;
 use Johncms\Http\Request;
 use Johncms\Http\SiteBaseUrl;
 use Johncms\NavChain;
+use Johncms\Seo\AlternateLinks;
 use Johncms\Seo\StructuredData;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Twig\Extension\RuntimeExtensionInterface;
@@ -14,7 +15,8 @@ use Twig\Markup;
 
 /**
  * What the head of a page tells the services that read it rather than the visitor: the Open
- * Graph tags of a link preview and the JSON-LD graph of a search engine.
+ * Graph tags of a link preview, the translations of the page and the JSON-LD graph of a search
+ * engine.
  */
 final readonly class SeoRuntime implements RuntimeExtensionInterface
 {
@@ -64,6 +66,7 @@ final readonly class SeoRuntime implements RuntimeExtensionInterface
         private SiteBaseUrl $siteBaseUrl,
         private RequestStack $requestStack,
         private NavChain $navChain,
+        private AlternateLinks $alternateLinks,
     ) {
     }
 
@@ -87,6 +90,23 @@ final readonly class SeoRuntime implements RuntimeExtensionInterface
     public function openGraphLocale(string $language): string
     {
         return self::LOCALES[$language] ?? '';
+    }
+
+    /**
+     * The translations of the page, by language, x-default included; empty for a page that has
+     * none (see AlternateLinks).
+     *
+     * @return array<string, string>
+     */
+    public function alternateLinks(): array
+    {
+        return $this->alternateLinks->all();
+    }
+
+    /** The address of the page translated into this language; null when it has no such translation. */
+    public function translationUrl(string $language): ?string
+    {
+        return $this->alternateLinks->urlOf($language);
     }
 
     /**

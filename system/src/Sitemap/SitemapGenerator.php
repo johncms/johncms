@@ -118,9 +118,15 @@ final readonly class SitemapGenerator
      */
     private function buildUrlSetXml(array $entries): string
     {
+        // The namespace of the translations only in a file that has some, so a file without them
+        // stays the plain one of the protocol.
+        $hasAlternates = array_filter($entries, static fn (SitemapUrlEntry $entry): bool => $entry->alternates !== []) !== [];
+
         $xml = [
             '<?xml version="1.0" encoding="UTF-8"?>',
-            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+            $hasAlternates
+                ? '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
+                : '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
         ];
 
         foreach ($entries as $entry) {
@@ -128,6 +134,9 @@ final readonly class SitemapGenerator
             $xml[] = '    <loc>' . $this->escapeXml($entry->loc) . '</loc>';
             if ($entry->lastmod !== null) {
                 $xml[] = '    <lastmod>' . $this->escapeXml($entry->lastmod) . '</lastmod>';
+            }
+            foreach ($entry->alternates as $language => $url) {
+                $xml[] = '    <xhtml:link rel="alternate" hreflang="' . $this->escapeXml($language) . '" href="' . $this->escapeXml($url) . '"/>';
             }
             $xml[] = '  </url>';
         }
