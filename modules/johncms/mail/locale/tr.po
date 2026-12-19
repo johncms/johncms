@@ -15,13 +15,13 @@ msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:27
 msgid "User blocked successfully"
-msgstr ""
+msgstr "Kullanıcı engellendi"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:23
 #: modules/johncms/mail/src/Application/Controllers/ChatController.php:200
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:32
 msgid "My Account"
-msgstr ""
+msgstr "Hesabım"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:24
 #: modules/johncms/mail/src/Application/Controllers/ChatController.php:201
@@ -32,140 +32,140 @@ msgstr ""
 #: modules/johncms/mail/templates/public/components/nav.twig:13
 #: modules/johncms/mail/templates/public/components/nav.twig:14
 msgid "Messages"
-msgstr ""
+msgstr "Mesajlar"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:25
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:28
 #: modules/johncms/mail/templates/public/components/nav.twig:10
 msgid "Blacklist"
-msgstr ""
+msgstr "Engellenenler listesi"
 
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:34
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:35
 #: modules/johncms/mail/templates/public/components/nav.twig:9
 msgid "Files"
-msgstr ""
+msgstr "Dosyalar"
 
 #: modules/johncms/mail/src/Application/Controllers/UnblockUserController.php:25
 msgid "User unblocked successfully"
-msgstr ""
+msgstr "Kullanıcının engeli kaldırıldı"
 
 #: modules/johncms/mail/src/Application/Exceptions/ChangeMessageException.php:19
 msgid "A message can be changed only within a day after it was sent."
-msgstr ""
+msgstr "Bir mesajı yalnızca gönderildikten sonraki 24 saat içinde düzenleyebilirsiniz."
 
 #: modules/johncms/mail/src/Application/Middlewares/MailAvailabilityMiddleware.php:34
 msgid "Messages are unavailable until the site update completes."
-msgstr ""
+msgstr "Site güncellemesi tamamlanana kadar mesajlar kullanılamaz."
 
 #: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:135
 msgid "Today"
-msgstr ""
+msgstr "Bugün"
 
 #: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:136
 msgid "Yesterday"
-msgstr ""
+msgstr "Dün"
 
 #: modules/johncms/mail/src/Application/UseCases/BlockUserUseCase.php:27
 msgid "You cannot block yourself"
-msgstr ""
+msgstr "Kendinizi engelleyemezsiniz"
 
 #: modules/johncms/mail/src/Application/UseCases/ChangeChatUseCase.php:70
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:56
 msgid "Message cannot be empty"
-msgstr ""
+msgstr "Mesaj boş olamaz"
 
 #: modules/johncms/mail/src/Application/UseCases/ChangeChatUseCase.php:75
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:60
 #, php-format
 msgid "The message is too long: at most %d characters."
-msgstr ""
+msgstr "Mesaj çok uzun. En fazla %d karakter kullanabilirsiniz."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:46
 msgid "Access forbidden"
-msgstr ""
+msgstr "Erişim yasak"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:51
 msgid "User does not exists"
-msgstr ""
+msgstr "Kullanıcı mevcut değil"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:64
 msgid "You cannot send messages to yourself"
-msgstr ""
+msgstr "Kendinize mesaj gönderemezsiniz"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:70
 #, php-format
 msgid "You cannot add the message so often. Please, wait %d sec."
-msgstr ""
+msgstr "Bu kadar sık mesaj gönderemezsiniz. Lütfen %d saniye bekleyin."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:77
 msgid "The user at your ignore list. Sending the message is impossible."
-msgstr ""
+msgstr "Bu kullanıcı engellenenler listenizde. Mesaj gönderemezsiniz."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:80
 msgid "The user added you in the ignore list. Sending the message isn't possible."
-msgstr ""
+msgstr "Bu kullanıcı sizi engellenenler listesine ekledi. Mesaj gönderemezsiniz."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:97
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:107
 msgid "Error uploading file"
-msgstr ""
+msgstr "Dosya yüklenemedi"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:101
 msgid "The size of the file exceeds the maximum allowable upload"
-msgstr ""
+msgstr "Dosyanın boyutu, yükleme sınırını aşıyor"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:139
 msgid "This user only accepts messages from people they already have a conversation with."
-msgstr ""
+msgstr "Bu kullanıcı yalnızca daha önce sohbet ettiği kişilerden mesaj kabul ediyor."
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:149
 msgid "It is forbidden to upload files without a name"
-msgstr ""
+msgstr "Adsız dosyalar yüklenemez"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:153
 msgid "It is forbidden to upload files without extension"
-msgstr ""
+msgstr "Uzantısı olmayan dosyalar yüklenemez"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:158
 #, php-format
 msgid "Files of this type cannot be attached. Allowed: %s."
-msgstr ""
+msgstr "Bu tür dosyalar eklenemez. İzin verilen türler: %s."
 
 #: modules/johncms/mail/templates/public/blocklist.twig:23
 msgid "Blocked since %s"
-msgstr ""
+msgstr "Engellenme tarihi: %s"
 
 #: modules/johncms/mail/templates/public/blocklist.twig:41
 msgid "Nobody is blocked"
-msgstr ""
+msgstr "Engellenen kullanıcı yok"
 
 #: modules/johncms/mail/templates/public/blocklist.twig:42
 msgid "A blocked user cannot write to you. Block someone from the menu of your conversation with them."
-msgstr ""
+msgstr "Engellediğiniz kullanıcılar size yazamaz. Bir kullanıcıyı sohbet menüsünden engelleyebilirsiniz."
 
 #: modules/johncms/mail/templates/public/blocklist.twig:32
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:99
 msgid "Unblock"
-msgstr ""
+msgstr "Engeli kaldır"
 
 #: modules/johncms/mail/templates/public/chat.twig:29
 msgid "Error sending message"
-msgstr ""
+msgstr "Mesaj gönderilemedi"
 
 #: modules/johncms/mail/templates/public/chat.twig:30
 msgid "The change was not saved. Try again."
-msgstr ""
+msgstr "Değişiklik kaydedilemedi. Tekrar deneyin."
 
 #: modules/johncms/mail/templates/public/chat.twig:31
 msgid "Conversations"
-msgstr ""
+msgstr "Sohbetler"
 
 #: modules/johncms/mail/templates/public/chat.twig:35
 #: modules/johncms/mail/templates/public/chat.twig:36
 msgid "Find a conversation"
-msgstr ""
+msgstr "Sohbet bul"
 
 #: modules/johncms/mail/templates/public/chat.twig:38
 #: modules/johncms/mail/templates/public/chat.twig:40
@@ -173,270 +173,270 @@ msgstr ""
 #: modules/johncms/mail/templates/public/chat.twig:66
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:13
 msgid "New message"
-msgstr ""
+msgstr "Yeni mesaj"
 
 #: modules/johncms/mail/templates/public/chat.twig:63
 msgid "Select a conversation"
-msgstr ""
+msgstr "Bir sohbet seçin"
 
 #: modules/johncms/mail/templates/public/chat.twig:64
 msgid "Pick someone on the left or start a new conversation."
-msgstr ""
+msgstr "Soldan bir kişi seçin veya yeni bir sohbet başlatın."
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:14
 msgid "Remove from blacklist"
-msgstr ""
+msgstr "Engellenenler listesinden çıkar"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:14
 msgid "Add to blacklist"
-msgstr ""
+msgstr "Engellenenler listesine ekle"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:17
 msgid "Remove %s from the blacklist?"
-msgstr ""
+msgstr "%s adlı kullanıcı engellenenler listesinden çıkarılsın mı?"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:17
 msgid "Add %s to the blacklist?"
-msgstr ""
+msgstr "%s adlı kullanıcı engellenenler listesine eklensin mi?"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:18
 msgid "They will be able to write to you again."
-msgstr ""
+msgstr "Kullanıcı size tekrar mesaj yazabilir."
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:18
 msgid "They will not be able to write to you, and you will not be able to write to them until you unblock them."
-msgstr ""
+msgstr "Engeli kaldırana kadar bu kullanıcıyla birbirinize mesaj yazamazsınız."
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
 msgid "Block"
-msgstr ""
+msgstr "Engelle"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:10
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:13
 msgid "All conversations"
-msgstr ""
+msgstr "Tüm sohbetler"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:17
 msgid "To whom"
-msgstr ""
+msgstr "Alıcı"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:21
 msgid "Start typing a name"
-msgstr ""
+msgstr "Bir ad yazmaya başlayın"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:22
 msgid "Search"
-msgstr ""
+msgstr "Ara"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:23
 msgid "You:"
-msgstr ""
+msgstr "Siz:"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:25
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:21
 msgid "Message deleted"
-msgstr ""
+msgstr "Mesaj silindi"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:29
 msgid "File"
-msgstr ""
+msgstr "Dosya"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:34
 msgid "unread"
-msgstr ""
+msgstr "okunmamış"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:37
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:38
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:38
 msgid "Read"
-msgstr ""
+msgstr "Okundu"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:37
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:38
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:38
 msgid "Sent"
-msgstr ""
+msgstr "Gönderildi"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "Sonuç bulunamadı"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:52
 msgid "No conversations yet"
-msgstr ""
+msgstr "Henüz sohbet yok"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:53
 msgid "Messages you send and receive will appear here."
-msgstr ""
+msgstr "Gönderdiğiniz ve aldığınız mesajlar burada görünür."
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:58
 msgid "Pages of conversations"
-msgstr ""
+msgstr "Sohbet sayfaları"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:61
 msgid "Newer"
-msgstr ""
+msgstr "Daha yeni"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:66
 msgid "Older"
-msgstr ""
+msgstr "Daha eski"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:12
 msgid "New messages"
-msgstr ""
+msgstr "Yeni mesajlar"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:34
 msgid "edited"
-msgstr ""
+msgstr "düzenlendi"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:44
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:32
 msgid "Actions"
-msgstr ""
+msgstr "İşlemler"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:57
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:118
 msgid "Message"
-msgstr ""
+msgstr "Mesaj"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:59
 msgid "Save"
-msgstr ""
+msgstr "Kaydet"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:63
 msgid "Delete the message?"
-msgstr ""
+msgstr "Mesaj silinsin mi?"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:66
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:72
 msgid "Delete"
-msgstr ""
+msgstr "Sil"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:71
 msgid "Who should the message and its attachments be deleted for?"
-msgstr ""
+msgstr "Mesaj ve ekleri kimin sohbetinden silinsin?"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:71
 msgid "The message and its attachments will be removed from your chat."
-msgstr ""
+msgstr "Mesaj ve ekleri sizin sohbetinizden kaldırılacak."
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:72
 msgid "Just me"
-msgstr ""
+msgstr "Yalnızca benim için"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:74
 msgid "Both participants"
-msgstr ""
+msgstr "Her iki katılımcı için"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:24
 msgid "Online"
-msgstr ""
+msgstr "Çevrimiçi"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:26
 msgid "Last visit: %s"
-msgstr ""
+msgstr "Son ziyaret: %s"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:38
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:47
 msgid "Clear the conversation?"
-msgstr ""
+msgstr "Sohbet temizlensin mi?"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:50
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:55
 msgid "Clear messages"
-msgstr ""
+msgstr "Mesajları temizle"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:54
 msgid "The messages will disappear only for you; %s keeps them."
-msgstr ""
+msgstr "Mesajlar yalnızca sizin sohbetinizden silinir. %s adlı kullanıcı mesajları görmeye devam eder."
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:65
 msgid "Earlier messages"
-msgstr ""
+msgstr "Önceki mesajlar"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:71
 msgid "No messages yet. Say hello!"
-msgstr ""
+msgstr "Henüz mesaj yok. Bir merhaba deyin!"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:74
 msgid "Later messages"
-msgstr ""
+msgstr "Sonraki mesajlar"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:78
 msgid "Go to the latest message"
-msgstr ""
+msgstr "Son mesaja git"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:89
 msgid "%s is in your blacklist. Remove them from it to write again."
-msgstr ""
+msgstr "%s adlı kullanıcı engellenenler listenizde. Yeniden mesaj göndermek için engeli kaldırın."
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:90
 msgid "%s has added you to their blacklist. You cannot write to them."
-msgstr ""
+msgstr "%s adlı kullanıcı sizi engellenenler listesine ekledi. Bu kullanıcıya mesaj gönderemezsiniz."
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:109
 msgid "Editing the message"
-msgstr ""
+msgstr "Mesajı düzenleme"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:110
 msgid "Cancel editing"
-msgstr ""
+msgstr "Düzenlemeyi iptal et"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:121
 msgid "Write a message…"
-msgstr ""
+msgstr "Mesaj yazın…"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:128
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:130
 msgid "Attach a file"
-msgstr ""
+msgstr "Dosya ekle"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:137
 msgid "Remove the file"
-msgstr ""
+msgstr "Dosyayı kaldır"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:139
 msgid "Up to %s"
-msgstr ""
+msgstr "En fazla %s"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:142
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:143
 msgid "Send"
-msgstr ""
+msgstr "Gönder"
 
 #: modules/johncms/mail/templates/public/components/nav.twig:8
 msgid "Dialogs"
-msgstr ""
+msgstr "Sohbetler"
 
 #: modules/johncms/mail/templates/public/components/nav.twig:22
 #: modules/johncms/mail/templates/public/components/nav.twig:24
 msgid "Who can write to me"
-msgstr ""
+msgstr "Bana kimler yazabilir?"
 
 #: modules/johncms/mail/templates/public/components/recipients.twig:23
 msgid "Nobody has a name starting with “%s”."
-msgstr ""
+msgstr "Adı “%s” ile başlayan kullanıcı yok."
 
 #: modules/johncms/mail/templates/public/components/recipients.twig:25
 msgid "Type the first letters of a name to find the user."
-msgstr ""
+msgstr "Kullanıcıyı bulmak için adının ilk harflerini yazın."
 
 #: modules/johncms/mail/templates/public/files.twig:24
 msgid "Downloads: %d"
-msgstr ""
+msgstr "İndirme sayısı: %d"
 
 #: modules/johncms/mail/templates/public/files.twig:30
 msgid "Conversation with %s"
-msgstr ""
+msgstr "Sohbet: %s"
 
 #: modules/johncms/mail/templates/public/files.twig:40
 msgid "No files yet"
-msgstr ""
+msgstr "Henüz dosya yok"
 
 #: modules/johncms/mail/templates/public/files.twig:41
 msgid "Files sent in your conversations will be collected here."
-msgstr ""
+msgstr "Sohbetlerde gönderilen dosyalar burada görünür."
 

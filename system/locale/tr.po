@@ -17,44 +17,44 @@ msgstr ""
 #: config/places.global.php:19
 #: system/src/Users/Bans/BanKind.php:34
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: config/notifications.global.php:37
 msgid "New reply on the forum"
-msgstr ""
+msgstr "Forumda yeni yanıt"
 
 #: config/notifications.global.php:46
 #, php-format
 msgid "<a href=\"%s\">User <b>%s</b> responded to your message in the topic %s</a>"
-msgstr ""
+msgstr "<a href=\"%s\"><b>%s</b> adlı kullanıcı %s konusundaki mesajınızı yanıtladı</a>"
 
 #: config/notifications.global.php:54
 #: system/src/Comments/CommentWordingDTO.php:57
 #: system/src/Users/Bans/BanKind.php:33
 msgid "Comments"
-msgstr ""
+msgstr "Yorumlar"
 
 #: config/notifications.global.php:57
 msgid "An answer to your comment"
-msgstr ""
+msgstr "Yorumunuza yanıt"
 
 #: config/notifications.global.php:62
 #, php-format
 msgid "<b>%s</b> answered your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> yorumunuzu yanıtladı: %s"
 
 #: config/notifications.global.php:71
 msgid "Mentions"
-msgstr ""
+msgstr "Bahsetmeler"
 
 #: config/notifications.global.php:75
 msgid "You were mentioned"
-msgstr ""
+msgstr "Sizden bahsedildi"
 
 #: config/notifications.global.php:80
 #, php-format
 msgid "<b>%s</b> mentioned you: %s"
-msgstr ""
+msgstr "<b>%s</b> sizden bahsetti: %s"
 
 #: config/notifications.global.php:89
 #: config/places.global.php:13
@@ -63,131 +63,131 @@ msgstr ""
 #: system/src/Users/Bans/BanKind.php:35
 #: modules/johncms/guestbook/src/Application/Services/GuestbookVisitorPlaceFormatter.php:22
 msgid "Guestbook"
-msgstr ""
+msgstr "Ziyaretçi defteri"
 
 #: config/notifications.global.php:92
 msgid "An answer to your message in the guestbook"
-msgstr ""
+msgstr "Ziyaretçi defterindeki mesajınıza yanıt"
 
 #: config/notifications.global.php:96
 #, php-format
 msgid "<b>%s</b> answered your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> ziyaretçi defterindeki mesajınızı yanıtladı"
 
 #: config/notifications.global.php:97
 #, php-format
 msgid "<b>%s</b> answered your message in the admin club"
-msgstr ""
+msgstr "<b>%s</b> yönetici kulübündeki mesajınızı yanıtladı"
 
 #: config/notifications.global.php:109
 #: themes/default/templates/components/reactions/bar.twig:20
 msgid "Reactions"
-msgstr ""
+msgstr "Tepkiler"
 
 #: config/notifications.global.php:112
 msgid "Reactions to your posts"
-msgstr ""
+msgstr "Mesajlarınıza verilen tepkiler"
 
 #: config/notifications.global.php:115
 #, php-format
 msgid "<b>%s</b> reacted to your post in the topic %s"
-msgstr ""
+msgstr "<b>%s</b>, %s konusundaki mesajınıza tepki verdi"
 
 #: config/notifications.global.php:116
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your post in the topic %s"
-msgstr ""
+msgstr "<b>%s</b> ve <b>%s</b>, %s konusundaki mesajınıza tepki verdi"
 
 #: config/notifications.global.php:117
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your post in the topic %3$s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> ve %1$d kişi daha %3$s konusundaki mesajınıza tepki verdi"
+msgstr[1] "<b>%2$s</b> ve %1$d kişi daha %3$s konusundaki mesajınıza tepki verdi"
 
 #: config/notifications.global.php:129
 msgid "Reactions to your comments"
-msgstr ""
+msgstr "Yorumlarınıza verilen tepkiler"
 
 #: config/notifications.global.php:132
 #, php-format
 msgid "<b>%s</b> reacted to your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> yorumunuza tepki verdi: %s"
 
 #: config/notifications.global.php:133
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your comment: %s"
-msgstr ""
+msgstr "<b>%s</b> ve <b>%s</b> yorumunuza tepki verdi: %s"
 
 #: config/notifications.global.php:134
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your comment: %3$s"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> ve %1$d kişi daha yorumunuza tepki verdi: %3$s"
+msgstr[1] "<b>%2$s</b> ve %1$d kişi daha yorumunuza tepki verdi: %3$s"
 
 #: config/notifications.global.php:146
 msgid "Reactions to your messages in the guestbook"
-msgstr ""
+msgstr "Ziyaretçi defterindeki mesajlarınıza verilen tepkiler"
 
 #: config/notifications.global.php:149
 #, php-format
 msgid "<b>%s</b> reacted to your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> ziyaretçi defterindeki mesajınıza tepki verdi"
 
 #: config/notifications.global.php:150
 #, php-format
 msgid "<b>%s</b> and <b>%s</b> reacted to your message in the guestbook"
-msgstr ""
+msgstr "<b>%s</b> ve <b>%s</b> ziyaretçi defterindeki mesajınıza tepki verdi"
 
 #: config/notifications.global.php:151
 #, php-format
 msgid "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
 msgid_plural "<b>%2$s</b> and %1$d more reacted to your message in the guestbook"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<b>%2$s</b> ve %1$d kişi daha ziyaretçi defterindeki mesajınıza tepki verdi"
+msgstr[1] "<b>%2$s</b> ve %1$d kişi daha ziyaretçi defterindeki mesajınıza tepki verdi"
 
 #: config/notifications.global.php:164
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: config/notifications.global.php:167
 msgid "New vote in karma"
-msgstr ""
+msgstr "Yeni karma oyu"
 
 #: config/notifications.global.php:168
 msgid "User <b>#user_name#</b> voted in <a href=\"#karma_url#\">your karma</a>."
-msgstr ""
+msgstr "<b>#user_name#</b> adlı kullanıcı <a href=\"#karma_url#\">karmanız</a> için oy verdi."
 
 #: config/places.global.php:12
 msgid "On the Homepage"
-msgstr ""
+msgstr "Ana sayfada"
 
 #: config/places.global.php:15
 msgid "Watching the photo album"
-msgstr ""
+msgstr "Fotoğraf albümüne bakıyor"
 
 #: config/places.global.php:16
 #: system/src/Auth/Authorization/CorePermissions.php:116
 msgid "Users"
-msgstr ""
+msgstr "Kullanıcılar"
 
 #: config/places.global.php:17
 msgid "Users List"
-msgstr ""
+msgstr "Kullanıcı listesi"
 
 #: config/places.global.php:18
 msgid "Downloads"
-msgstr ""
+msgstr "İndirmeler"
 
 #: config/places.global.php:21
 msgid "Reading the FAQ"
-msgstr ""
+msgstr "Sıkça sorulan soruları okuyor"
 
 #: config/places.global.php:22
 #: system/src/Users/Bans/BanKind.php:36
 msgid "Library"
-msgstr ""
+msgstr "Kütüphane"
 
 #: config/places.global.php:23
 #: system/src/Http/Controller/ExternalAuthController.php:215
@@ -196,32 +196,32 @@ msgstr ""
 #: system/src/Http/Controller/ExternalAuthController.php:353
 #: themes/default/templates/pages/errors/403.twig:17
 msgid "Login"
-msgstr ""
+msgstr "Giriş yapıyor"
 
 #: config/places.global.php:24
 msgid "Personal correspondence"
-msgstr ""
+msgstr "Özel mesajlaşıyor"
 
 #: config/places.global.php:25
 msgid "Reading the news"
-msgstr ""
+msgstr "Haberleri okuyor"
 
 #: config/places.global.php:26
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:14
 msgid "Profile"
-msgstr ""
+msgstr "Profil"
 
 #: config/places.global.php:27
 msgid "Redirect on external link to another site"
-msgstr ""
+msgstr "Dış bağlantıyla başka bir siteye yönlendiriliyor"
 
 #: config/places.global.php:28
 msgid "Registered on the site"
-msgstr ""
+msgstr "Siteye kayıt oluyor"
 
 #: config/places.global.php:29
 msgid "List of users"
-msgstr ""
+msgstr "Kullanıcı listesi"
 
 #: config/places.global.php:30
 #: config/places.global.php:31
@@ -229,238 +229,238 @@ msgstr ""
 #: config/places.global.php:33
 #: modules/johncms/community/templates/public/index.twig:22
 msgid "Who is online?"
-msgstr ""
+msgstr "Kimler çevrimiçi?"
 
 #: system/src/Auth/Authorization/CorePermissions.php:114
 msgid "Admin panel"
-msgstr ""
+msgstr "Yönetim paneli"
 
 #: system/src/Auth/Authorization/CorePermissions.php:115
 #: system/src/Users/Bans/BanManager.php:84
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 #: system/src/Auth/Authorization/CorePermissions.php:132
 msgid "Access the admin panel"
-msgstr ""
+msgstr "Yönetim paneline erişme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:141
 msgid "Change system settings"
-msgstr ""
+msgstr "Sistem ayarlarını değiştirme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:147
 msgid "Manage roles and permissions"
-msgstr ""
+msgstr "Rolleri ve izinleri yönetme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:154
 msgid "See error details and the developer panel"
-msgstr ""
+msgstr "Hata ayrıntılarını ve geliştirici panelini görme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:161
 msgid "Post without waiting out the full antiflood delay"
-msgstr ""
+msgstr "Mesajlar arasındaki bekleme süresinin tamamı dolmadan yazma"
 
 #: system/src/Auth/Authorization/CorePermissions.php:168
 msgid "Use the smilies kept for the staff"
-msgstr ""
+msgstr "Ekibe ayrılmış ifadeleri kullanma"
 
 #: system/src/Auth/Authorization/CorePermissions.php:175
 msgid "Moderate the comments of the modules"
-msgstr ""
+msgstr "Modül yorumlarını yönetme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:182
 msgid "Mention people without the hourly limit and the account age limit"
-msgstr ""
+msgstr "Saatlik sınır ve hesap yaşı sınırı olmadan kullanıcılardan bahsetme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:190
 msgid "Install and remove modules"
-msgstr ""
+msgstr "Modülleri kurma ve kaldırma"
 
 #: system/src/Auth/Authorization/CorePermissions.php:196
 msgid "See where a visitor is on the site and where they came from"
-msgstr ""
+msgstr "Ziyaretçinin sitede nerede olduğunu ve nereden geldiğini görme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:203
 msgid "Browse the site as another user"
-msgstr ""
+msgstr "Siteyi başka bir kullanıcı olarak gezme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:210
 msgid "Open the list and the cards of the accounts in the panel"
-msgstr ""
+msgstr "Panelde hesap listesini ve hesap kartlarını açma"
 
 #: system/src/Auth/Authorization/CorePermissions.php:217
 msgid "Approve and remove the registrations waiting for a moderator"
-msgstr ""
+msgstr "Moderatör onayı bekleyen kayıtları onaylama ve kaldırma"
 
 #: system/src/Auth/Authorization/CorePermissions.php:224
 msgid "Open the list of the bans of the whole site"
-msgstr ""
+msgstr "Site genelindeki yasakların listesini açma"
 
 #: system/src/Auth/Authorization/CorePermissions.php:231
 msgid "Open an account awaiting confirmation"
-msgstr ""
+msgstr "Onay bekleyen bir hesabı açma"
 
 #: system/src/Auth/Authorization/CorePermissions.php:238
 msgid "Edit the profile of another account"
-msgstr ""
+msgstr "Başka bir hesabın profilini düzenleme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:245
 msgid "Change the password of another account"
-msgstr ""
+msgstr "Başka bir hesabın parolasını değiştirme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:252
 msgid "Reset the settings of another account"
-msgstr ""
+msgstr "Başka bir hesabın ayarlarını sıfırlama"
 
 #: system/src/Auth/Authorization/CorePermissions.php:259
 msgid "Read the notes the staff keep about an account"
-msgstr ""
+msgstr "Ekibin bir hesap hakkında tuttuğu notları okuma"
 
 #: system/src/Auth/Authorization/CorePermissions.php:266
 msgid "Read the e-mail address of an account that hides it"
-msgstr ""
+msgstr "E-posta adresini gizleyen bir hesabın adresini görme"
 
 #: system/src/Auth/Authorization/CorePermissions.php:273
 msgid "Ban from the site, private messages, comments and the guestbook"
-msgstr ""
+msgstr "Siteye, özel mesajlara, yorumlara ve ziyaretçi defterine erişimi yasaklama"
 
 #: system/src/Auth/Authorization/CorePermissions.php:280
 msgid "Ban from the forum"
-msgstr ""
+msgstr "Foruma erişimi yasaklama"
 
 #: system/src/Auth/Authorization/CorePermissions.php:287
 msgid "Ban from the library"
-msgstr ""
+msgstr "Kütüphaneye erişimi yasaklama"
 
 #: system/src/Auth/Authorization/CorePermissions.php:294
 msgid "Ban without an end date and lift a ban"
-msgstr ""
+msgstr "Süresiz yasak uygulama ve yasağı kaldırma"
 
 #: system/src/Auth/Authorization/CorePermissions.php:301
 msgid "Delete the record of a ban"
-msgstr ""
+msgstr "Yasak kaydını silme"
 
 #: system/src/Auth/Authorization/SystemRole.php:103
 msgid "Guest"
-msgstr ""
+msgstr "Misafir"
 
 #: system/src/Auth/Authorization/SystemRole.php:104
 #: themes/default/templates/components/style-guide/examples/user-row.twig:3
 msgid "User"
-msgstr ""
+msgstr "Kullanıcı"
 
 #: system/src/Auth/Authorization/SystemRole.php:105
 msgid "Forum moderator"
-msgstr ""
+msgstr "Forum moderatörü"
 
 #: system/src/Auth/Authorization/SystemRole.php:106
 msgid "Download moderator"
-msgstr ""
+msgstr "İndirmeler moderatörü"
 
 #: system/src/Auth/Authorization/SystemRole.php:107
 msgid "Library moderator"
-msgstr ""
+msgstr "Kütüphane moderatörü"
 
 #: system/src/Auth/Authorization/SystemRole.php:108
 msgid "Super moderator"
-msgstr ""
+msgstr "Üst moderatör"
 
 #: system/src/Auth/Authorization/SystemRole.php:109
 #: themes/default/templates/components/style-guide/examples/user-row.twig:6
 msgid "Administrator"
-msgstr ""
+msgstr "Yönetici"
 
 #: system/src/Auth/Authorization/SystemRole.php:110
 msgid "Supervisor"
-msgstr ""
+msgstr "Baş yönetici"
 
 #: system/src/Auth/Events/AuthEventType.php:62
 msgid "Signed in"
-msgstr ""
+msgstr "Oturum açıldı"
 
 #: system/src/Auth/Events/AuthEventType.php:63
 msgid "Sign-in failed"
-msgstr ""
+msgstr "Giriş başarısız oldu"
 
 #: system/src/Auth/Events/AuthEventType.php:64
 msgid "Signed out"
-msgstr ""
+msgstr "Oturum kapatıldı"
 
 #: system/src/Auth/Events/AuthEventType.php:65
 msgid "Password changed"
-msgstr ""
+msgstr "Parola değiştirildi"
 
 #: system/src/Auth/Events/AuthEventType.php:66
 msgid "Password recovery requested"
-msgstr ""
+msgstr "Parola kurtarma istendi"
 
 #: system/src/Auth/Events/AuthEventType.php:67
 msgid "Password recovered"
-msgstr ""
+msgstr "Parola kurtarıldı"
 
 #: system/src/Auth/Events/AuthEventType.php:68
 msgid "Device signed out"
-msgstr ""
+msgstr "Cihazın oturumu kapatıldı"
 
 #: system/src/Auth/Events/AuthEventType.php:69
 msgid "Role granted"
-msgstr ""
+msgstr "Rol verildi"
 
 #: system/src/Auth/Events/AuthEventType.php:70
 msgid "Role revoked"
-msgstr ""
+msgstr "Rol geri alındı"
 
 #: system/src/Auth/Events/AuthEventType.php:71
 msgid "Started browsing as the user"
-msgstr ""
+msgstr "Kullanıcı olarak gezinme başladı"
 
 #: system/src/Auth/Events/AuthEventType.php:72
 msgid "Stopped browsing as the user"
-msgstr ""
+msgstr "Kullanıcı olarak gezinme sona erdi"
 
 #: system/src/Auth/Events/AuthEventType.php:73
 msgid "Action while browsing as the user"
-msgstr ""
+msgstr "Kullanıcı olarak gezinirken yapılan işlem"
 
 #: system/src/Auth/Events/AuthEventType.php:74
 msgid "Signed in through a service"
-msgstr ""
+msgstr "Bir hizmet üzerinden giriş yapıldı"
 
 #: system/src/Auth/Events/AuthEventType.php:75
 msgid "Registered through a service"
-msgstr ""
+msgstr "Bir hizmet üzerinden kayıt olundu"
 
 #: system/src/Auth/Events/AuthEventType.php:76
 msgid "Service linked"
-msgstr ""
+msgstr "Hizmet bağlandı"
 
 #: system/src/Auth/Events/AuthEventType.php:77
 msgid "Service unlinked"
-msgstr ""
+msgstr "Hizmetin bağlantısı kaldırıldı"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:87
 msgid "The sign-in was cancelled"
-msgstr ""
+msgstr "Giriş işlemi iptal edildi"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:93
 msgid "The service did not return a sign-in code"
-msgstr ""
+msgstr "Hizmet giriş kodu döndürmedi"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:100
 msgid "The service did not return an access token"
-msgstr ""
+msgstr "Hizmet erişim belirteci döndürmedi"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:202
 msgid "The service is not responding, please try again later"
-msgstr ""
+msgstr "Hizmet yanıt vermiyor. Lütfen daha sonra tekrar deneyin"
 
 #: system/src/Auth/External/AbstractOAuth2Provider.php:221
 msgid "The service refused the sign-in"
-msgstr ""
+msgstr "Hizmet giriş isteğini reddetti"
 
 #: system/src/Auth/External/AuthenticateViaExternalProviderUseCase.php:73
 msgid "This email address is already registered. Sign in with your password to link the account."
-msgstr ""
+msgstr "Bu e-posta adresi zaten kayıtlı. Hesabı bağlamak için parolanızla giriş yapın."
 
 #: system/src/Auth/External/OAuthStateStorage.php:96
 #: system/src/Auth/External/OAuthStateStorage.php:104
@@ -468,26 +468,26 @@ msgstr ""
 #: system/src/Http/Controller/ExternalAuthController.php:142
 #: system/src/Http/Controller/ExternalAuthController.php:239
 msgid "The sign-in attempt has expired, please try again"
-msgstr ""
+msgstr "Giriş denemesinin süresi doldu. Lütfen tekrar deneyin"
 
 #: system/src/Auth/External/OAuthStateStorage.php:100
 msgid "The sign-in attempt could not be verified, please try again"
-msgstr ""
+msgstr "Giriş denemesi doğrulanamadı. Lütfen tekrar deneyin"
 
 #: system/src/Auth/External/Providers/VkProvider.php:79
 #: system/src/Http/Controller/ExternalAuthController.php:112
 msgid "The service did not return an account identifier"
-msgstr ""
+msgstr "Hizmet hesap kimliği döndürmedi"
 
 #: system/src/Auth/External/RegisterViaExternalProviderUseCase.php:127
 #: themes/default/templates/emails/registration.twig:10
 #: themes/default/templates/emails/registration.txt.twig:10
 msgid "Registration on the website"
-msgstr ""
+msgstr "Siteye kayıt"
 
 #: system/src/Auth/External/UnlinkExternalIdentityUseCase.php:48
 msgid "This is the only way to sign in to the account. Set a password first."
-msgstr ""
+msgstr "Hesaba giriş yapmanın tek yolu bu. Önce bir parola belirleyin."
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:162
 #: system/src/Comments/Application/CommentAccess.php:105
@@ -499,152 +499,152 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/toasts.twig:6
 #: modules/johncms/online/templates/public/components/ip-details.twig:72
 msgid "Access denied"
-msgstr ""
+msgstr "Erişim reddedildi"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:166
 msgid "You are already signed in as yourself"
-msgstr ""
+msgstr "Zaten kendi hesabınızla giriş yaptınız"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:172
 msgid "User does not exists"
-msgstr ""
+msgstr "Kullanıcı mevcut değil"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:179
 msgid "The account has not been approved yet, so nobody can sign in to it"
-msgstr ""
+msgstr "Hesap henüz onaylanmadığı için bu hesapla giriş yapılamıyor"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:183
 msgid "The account has not confirmed its e-mail, so nobody can sign in to it"
-msgstr ""
+msgstr "E-posta adresi doğrulanmadığı için bu hesapla giriş yapılamıyor"
 
 #: system/src/Auth/Impersonation/ImpersonationManager.php:191
 msgid "You cannot browse as somebody who outranks you"
-msgstr ""
+msgstr "Sizden daha yüksek yetkiye sahip bir kullanıcı olarak gezinemezsiniz"
 
 #: system/src/Captcha/CaptchaFailure.php:49
 #: system/src/Validator/Rules/Captcha.php:33
 msgid "The security code is not correct"
-msgstr ""
+msgstr "Güvenlik kodu yanlış"
 
 #: system/src/Captcha/CaptchaFailure.php:50
 msgid "The verification has expired, please try again"
-msgstr ""
+msgstr "Doğrulamanın süresi doldu. Lütfen tekrar deneyin"
 
 #: system/src/Captcha/CaptchaFailure.php:51
 msgid "The verification did not pass, please try again"
-msgstr ""
+msgstr "Doğrulama başarısız oldu. Lütfen tekrar deneyin"
 
 #: system/src/Captcha/CaptchaFailure.php:53
 msgid "The verification service is unavailable, please try again later"
-msgstr ""
+msgstr "Doğrulama hizmeti kullanılamıyor. Lütfen daha sonra tekrar deneyin"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:92
 msgid "The key of the widget. It is part of the page and is not a secret"
-msgstr ""
+msgstr "Bileşenin anahtarıdır. Sayfanın bir parçasıdır ve gizli değildir"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:98
 msgid "Used to check the answer. Never leaves the server"
-msgstr ""
+msgstr "Yanıtı denetlemek için kullanılır. Sunucudan dışarı çıkmaz"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:162
 msgid "Public key"
-msgstr ""
+msgstr "Açık anahtar"
 
 #: system/src/Captcha/Providers/AbstractRemoteCaptchaProvider.php:167
 msgid "Secret key"
-msgstr ""
+msgstr "Gizli anahtar"
 
 #: system/src/Captcha/Providers/HCaptchaProvider.php:35
 msgid "hCaptcha"
-msgstr ""
+msgstr "hCaptcha"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:56
 msgid "Picture with a code"
-msgstr ""
+msgstr "Kod görseli"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:74
 msgid "Picture width"
-msgstr ""
+msgstr "Görsel genişliği"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:76
 msgid "A narrow picture crowds the characters together and makes them hard to read"
-msgstr ""
+msgstr "Görsel çok dar olduğunda karakterler birbirine yaklaşır ve okunmaları zorlaşır"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:81
 msgid "Picture height"
-msgstr ""
+msgstr "Görsel yüksekliği"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:87
 msgid "Picture format"
-msgstr ""
+msgstr "Görsel biçimi"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:94
 msgid "Minimum code length"
-msgstr ""
+msgstr "En kısa kod uzunluğu"
 
 #: system/src/Captcha/Providers/ImageCaptchaProvider.php:100
 msgid "Maximum code length"
-msgstr ""
+msgstr "En uzun kod uzunluğu"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:48
 msgid "Google reCAPTCHA v3"
-msgstr ""
+msgstr "Google reCAPTCHA v3"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:113
 msgid "Score threshold"
-msgstr ""
+msgstr "Puan eşiği"
 
 #: system/src/Captcha/Providers/RecaptchaV3Provider.php:115
 msgid "Between 0 and 1. Submissions scored below it are refused; raising it stops more bots and more people"
-msgstr ""
+msgstr "0 ile 1 arasındadır. Eşiğin altında puan alan gönderimler reddedilir. Eşiği yükseltmek daha fazla botu ve kullanıcıyı engeller"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:38
 msgid "Yandex SmartCaptcha"
-msgstr ""
+msgstr "Yandex SmartCaptcha"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:48
 msgid "Client key"
-msgstr ""
+msgstr "İstemci anahtarı"
 
 #: system/src/Captcha/Providers/SmartCaptchaProvider.php:53
 msgid "Server key"
-msgstr ""
+msgstr "Sunucu anahtarı"
 
 #: system/src/Checker/Checks/CacheCheck.php:25
 msgid "Cache read and write"
-msgstr ""
+msgstr "Önbelleği okuma ve yazma"
 
 #: system/src/Checker/Checks/CacheCheck.php:25
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Cache and storage"
-msgstr ""
+msgstr "Önbellek ve depolama"
 
 #: system/src/Checker/Checks/CacheCheck.php:37
 msgid "The application cache is disabled in configuration."
-msgstr ""
+msgstr "Uygulama önbelleği yapılandırmada devre dışı."
 
 #: system/src/Checker/Checks/CacheCheck.php:49
 msgid "The array cache lasts for this request only. Use a persistent cache driver on a production site."
-msgstr ""
+msgstr "Dizi tabanlı önbellek yalnızca bu istek boyunca geçerlidir. Yayındaki sitelerde kalıcı bir önbellek sürücüsü kullanın."
 
 #: system/src/Checker/Checks/CacheCheck.php:50
 msgid "A temporary cache entry was written, read back and removed. If the check fails, inspect the configured cache driver and its access permissions."
-msgstr ""
+msgstr "Geçici bir önbellek kaydı yazıldı, okundu ve kaldırıldı. Denetim başarısız olursa yapılandırılan önbellek sürücüsünü ve erişim izinlerini inceleyin."
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:22
 msgid "mysqlnd test"
-msgstr ""
+msgstr "mysqlnd testi"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:22
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:23
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:22
 msgid "Database"
-msgstr ""
+msgstr "Veritabanı"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:34
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:35
 msgid "This check applies to MySQL and MariaDB connections."
-msgstr ""
+msgstr "Bu denetim MySQL ve MariaDB bağlantıları için geçerlidir."
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:42
 #: system/src/Checker/Checks/OpcacheCheck.php:46
@@ -653,7 +653,7 @@ msgstr ""
 #: system/src/Checker/Checks/StorageCheck.php:54
 #: system/src/Checker/Checks/UploadLimitsCheck.php:40
 msgid "Yes"
-msgstr ""
+msgstr "Evet"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:42
 #: system/src/Checker/Checks/OpcacheCheck.php:46
@@ -662,297 +662,297 @@ msgstr ""
 #: system/src/Checker/Checks/StorageCheck.php:55
 #: system/src/Checker/Checks/UploadLimitsCheck.php:40
 msgid "No"
-msgstr ""
+msgstr "Hayır"
 
 #: system/src/Checker/Checks/DatabaseTypesCheck.php:45
 msgid "Database integers must be returned as integers. Enable MySQL Native Driver (mysqlnd) and check the PDO connection settings."
-msgstr ""
+msgstr "Veritabanındaki tam sayılar tam sayı olarak dönmelidir. MySQL Native Driver (mysqlnd) sürücüsünü etkinleştirip PDO bağlantı ayarlarını kontrol edin."
 
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:23
 msgid "Version of the database server"
-msgstr ""
+msgstr "Veritabanı sunucusu sürümü"
 
 #: system/src/Checker/Checks/DatabaseVersionCheck.php:46
 #, php-format
 msgid "The system requires a MySQL server version %s or higher or MariaDB %s or higher."
-msgstr ""
+msgstr "Sistem için MySQL %s veya üzeri ya da MariaDB %s veya üzeri gerekir."
 
 #: system/src/Checker/Checks/DebugModeCheck.php:21
 msgid "Debug mode"
-msgstr ""
+msgstr "Hata ayıklama modu"
 
 #: system/src/Checker/Checks/DebugModeCheck.php:21
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:30
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:22
 msgid "Security"
-msgstr ""
+msgstr "Güvenlik"
 
 #: system/src/Checker/Checks/DebugModeCheck.php:32
 msgid "Debug mode is useful during development. Disable DEBUG on a public production site; DEBUG_FOR_ALL exposes additional diagnostics to visitors."
-msgstr ""
+msgstr "Hata ayıklama modu geliştirme sırasında yararlıdır. Herkese açık bir sitede DEBUG ayarını kapatın. DEBUG_FOR_ALL ziyaretçilere ek tanılama bilgisi gösterir."
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:23
 msgid "Working directories"
-msgstr ""
+msgstr "Çalışma dizinleri"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:23
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Filesystem"
-msgstr ""
+msgstr "Dosya sistemi"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:34
 msgid "Writable"
-msgstr ""
+msgstr "Yazılabilir"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:34
 msgid "Not writable"
-msgstr ""
+msgstr "Yazılamaz"
 
 #: system/src/Checker/Checks/DirectoriesCheck.php:37
 msgid "The PHP process must be able to write here or create this directory. Check its owner and permissions; granting access to everyone is not required."
-msgstr ""
+msgstr "PHP işleminin bu dizine yazabilmesi veya dizini oluşturabilmesi gerekir. Dizinin sahibini ve izinlerini kontrol edin. Herkese erişim vermeniz gerekmez."
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:29
 msgid "Installer directory"
-msgstr ""
+msgstr "Kurulum dizini"
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:44
 msgid "Removed"
-msgstr ""
+msgstr "Kaldırıldı"
 
 #: system/src/Checker/Checks/InstallerDirectoryCheck.php:47
 msgid "The site is already installed, so the installer is not needed. Delete the public/install/ directory; it comes back with every update unpacked over the site."
-msgstr ""
+msgstr "Site zaten kurulu olduğu için kurulum aracına gerek yok. public/install/ dizinini silin. Güncelleme arşivi sitenin üzerine her açıldığında dizin yeniden oluşur."
 
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:22
 msgid "Accounts with an outdated password hash"
-msgstr ""
+msgstr "Eski parola özeti kullanan hesaplar"
 
 #: system/src/Checker/Checks/LegacyPasswordsCheck.php:35
 msgid "These accounts predate the current password hashing and their owners have not signed in since.\n"
 "Each one is converted automatically the next time its owner signs in — nobody has to reset anything.\n"
 "The number is shown so that support for the old scheme is not removed while it is still in use."
-msgstr ""
+msgstr "Bu hesaplar geçerli parola özetleme yöntemi uygulanmadan önce oluşturuldu ve sahipleri o tarihten beri giriş yapmadı.\nHesap sahibi bir sonraki girişinde özet otomatik olarak dönüştürülür. Herhangi bir şeyi sıfırlamasına gerek yoktur.\nBu sayı, eski yöntem hâlâ kullanımdayken desteğinin kaldırılmasını önlemek için gösterilir."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 msgid "Mail queue"
-msgstr ""
+msgstr "E-posta kuyruğu"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:22
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 msgid "Background tasks"
-msgstr ""
+msgstr "Arka plan görevleri"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:32
 msgid "Emails that could not be delivered"
-msgstr ""
+msgstr "Teslim edilemeyen e-postalar"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:36
 msgid "These messages exhausted their delivery attempts. Check mail transport settings and the application log."
-msgstr ""
+msgstr "Bu iletiler için gönderim denemeleri tükendi. E-posta aktarım ayarlarını ve uygulama günlüğünü kontrol edin."
 
 #: system/src/Checker/Checks/MailQueueCheck.php:40
 msgid "Emails waiting for delivery for over an hour"
-msgstr ""
+msgstr "Bir saatten uzun süredir gönderilmeyi bekleyen e-postalar"
 
 #: system/src/Checker/Checks/MailQueueCheck.php:44
 msgid "Check that cron runs and mail:send-pending completes successfully. Messages scheduled for a later attempt are excluded."
-msgstr ""
+msgstr "cron görevinin çalıştığını ve mail:send-pending komutunun başarıyla tamamlandığını kontrol edin. Daha sonraki bir deneme için planlanan iletiler buna dâhil değildir."
 
 #: system/src/Checker/Checks/OpcacheCheck.php:26
 msgid "Recommended parameters"
-msgstr ""
+msgstr "Önerilen parametreler"
 
 #: system/src/Checker/Checks/OpcacheCheck.php:45
 msgid "opcache extension"
-msgstr ""
+msgstr "opcache uzantısı"
 
 #: system/src/Checker/Checks/OpcacheCheck.php:49
 msgid "It is recommended to install the php opcache extension for better performance."
-msgstr ""
+msgstr "Daha iyi performans için PHP opcache uzantısının kurulması önerilir."
 
 #: system/src/Checker/Checks/OpcacheCheck.php:58
 msgid "This result describes PHP CLI. Open this page in a browser to check the web server OPcache settings."
-msgstr ""
+msgstr "Bu sonuç PHP CLI için geçerlidir. Web sunucusunun OPcache ayarlarını denetlemek için bu sayfayı tarayıcıda açın."
 
 #: system/src/Checker/Checks/OpcacheCheck.php:59
 msgid "It is recommended to enable the php opcache extension to improve performance."
-msgstr ""
+msgstr "Daha iyi performans için PHP opcache uzantısının etkinleştirilmesi önerilir."
 
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:22
 msgid "Pending database migrations"
-msgstr ""
+msgstr "Bekleyen veritabanı geçişleri"
 
 #: system/src/Checker/Checks/PendingMigrationsCheck.php:35
 msgid "Apply pending migrations after updating the site: php system/bin/console migrate. Back up the database before updating it."
-msgstr ""
+msgstr "Siteyi güncelledikten sonra php system/bin/console migrate komutuyla bekleyen geçişleri uygulayın. Güncellemeden önce veritabanını yedekleyin."
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:27
 msgid "PHP requirements"
-msgstr ""
+msgstr "PHP gereksinimleri"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:28
 msgid "Required parameters"
-msgstr ""
+msgstr "Zorunlu parametreler"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:40
 msgid "PHP version"
-msgstr ""
+msgstr "PHP sürümü"
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:44
 #, php-format
 msgid "PHP must satisfy the version requirement %s."
-msgstr ""
+msgstr "PHP, %s sürüm gereksinimini karşılamalıdır."
 
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:55
 #, php-format
 msgid "The PHP extension %s must be installed and enabled for the web server."
-msgstr ""
+msgstr "Web sunucusu için %s PHP uzantısı kurulmuş ve etkin olmalıdır."
 
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Storage read and write"
-msgstr ""
+msgstr "Depolama alanını okuma ve yazma"
 
 #: system/src/Checker/Checks/StorageCheck.php:52
 #, php-format
 msgid "Storage: %s"
-msgstr ""
+msgstr "Depolama alanı: %s"
 
 #: system/src/Checker/Checks/StorageCheck.php:56
 #: system/src/Checker/SystemChecker.php:67
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:35
 msgid "Could not check"
-msgstr ""
+msgstr "Denetlenemedi"
 
 #: system/src/Checker/Checks/StorageCheck.php:61
 msgid "The storage test could not finish. Check its configuration and application log, including any failure to remove the temporary test file."
-msgstr ""
+msgstr "Depolama testi tamamlanamadı. Yapılandırmayı ve uygulama günlüğünü kontrol edin. Geçici test dosyası kaldırılamadıysa bunu da inceleyin."
 
 #: system/src/Checker/Checks/StorageCheck.php:62
 msgid "A temporary file was written, read back and removed. The contents must match what was written."
-msgstr ""
+msgstr "Geçici bir dosya yazıldı, okundu ve kaldırıldı. Okunan içerik yazılanla aynı olmalıdır."
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:24
 msgid "Upload limits"
-msgstr ""
+msgstr "Yükleme sınırları"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:24
 msgid "Uploads"
-msgstr ""
+msgstr "Yüklemeler"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:43
 msgid "Enable file_uploads in PHP to accept uploaded files."
-msgstr ""
+msgstr "Yüklenen dosyaları kabul etmek için PHP’de file_uploads ayarını etkinleştirin."
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:51
 msgid "post_max_size must allow the uploaded file and the rest of the form. Set it higher than upload_max_filesize, or use 0 for no POST size limit."
-msgstr ""
+msgstr "post_max_size değeri yüklenen dosyaya ve formun geri kalanına yer bırakmalıdır. upload_max_filesize değerinden yüksek bir değer girin veya POST boyut sınırını kaldırmak için 0 kullanın."
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:56
 msgid "Editor image upload limit"
-msgstr ""
+msgstr "Düzenleyicide görsel yükleme sınırı"
 
 #: system/src/Checker/Checks/UploadLimitsCheck.php:60
 msgid "The image size allowed in editor settings must fit within the PHP upload limit, with room for the form in post_max_size."
-msgstr ""
+msgstr "Düzenleyici ayarlarında izin verilen görsel boyutu PHP yükleme sınırını aşmamalı ve post_max_size değerinde form için yer kalmalıdır."
 
 #: system/src/Checker/SystemChecker.php:70
 msgid "The check could not be completed. See the application log for details and run the check again."
-msgstr ""
+msgstr "Denetim tamamlanamadı. Ayrıntılar için uygulama günlüğüne bakın ve denetimi yeniden çalıştırın."
 
 #: system/src/Comments/Application/CommentAccess.php:58
 msgid "Sign in to write a comment."
-msgstr ""
+msgstr "Yorum yazmak için giriş yapın."
 
 #: system/src/Comments/Application/CommentAccess.php:61
 msgid "The comments are closed."
-msgstr ""
+msgstr "Yorumlar kapalı."
 
 #: system/src/Comments/Application/CommentAccess.php:64
 msgid "You are banned and cannot write comments here."
-msgstr ""
+msgstr "Yasaklı olduğunuz için burada yorum yazamazsınız."
 
 #: system/src/Comments/Application/CommentAccess.php:67
 msgid "The owner has added you to the ignore list."
-msgstr ""
+msgstr "İçerik sahibi sizi engellenenler listesine ekledi."
 
 #: system/src/Comments/Application/CommentsService.php:286
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:138
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:39
 #, php-format
 msgid "You cannot write so often. Wait %d seconds."
-msgstr ""
+msgstr "Bu kadar sık yazamazsınız. %d saniye bekleyin."
 
 #: system/src/Comments/Application/CommentsService.php:293
 msgid "Message already exists"
-msgstr ""
+msgstr "Mesaj zaten mevcut"
 
 #: system/src/Comments/Application/CommentsService.php:463
 #, php-format
 msgid "The comment is too long: at most %d characters."
-msgstr ""
+msgstr "Yorum çok uzun. En fazla %d karakter kullanabilirsiniz."
 
 #: system/src/Comments/CommentWordingDTO.php:58
 #, php-format
 msgid "Comments: %s"
-msgstr ""
+msgstr "Yorumlar: %s"
 
 #: system/src/Comments/CommentWordingDTO.php:59
 #, php-format
 msgid "%d comment"
 msgid_plural "%d comments"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d yorum"
+msgstr[1] "%d yorum"
 
 #: system/src/Comments/CommentWordingDTO.php:60
 msgid "No comments yet. Be the first."
-msgstr ""
+msgstr "Henüz yorum yok. İlk yorumu siz yazın."
 
 #: system/src/Comments/CommentWordingDTO.php:61
 msgid "Write a comment"
-msgstr ""
+msgstr "Yorum yaz"
 
 #: system/src/Comments/CommentWordingDTO.php:62
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to comment."
-msgstr ""
+msgstr "Oturum açmadınız. Yorum yapmak için <a href=\"/login/\">giriş yapmanız</a> gerekir."
 
 #: system/src/Comments/CommentWordingDTO.php:63
 msgid "The comment was added"
-msgstr ""
+msgstr "Yorum eklendi"
 
 #: system/src/Comments/CommentWordingDTO.php:64
 msgid "The comment was saved"
-msgstr ""
+msgstr "Yorum kaydedildi"
 
 #: system/src/Comments/CommentWordingDTO.php:65
 msgid "The comment was deleted"
-msgstr ""
+msgstr "Yorum silindi"
 
 #: system/src/Comments/CommentWordingDTO.php:66
 msgid "Delete this comment?"
-msgstr ""
+msgstr "Bu yorum silinsin mi?"
 
 #: system/src/Comments/CommentWordingDTO.php:68
 #, php-format
 msgid "Delete %d comment of %s here?"
 msgid_plural "Delete all %d comments of %s here?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s adlı kullanıcının buradaki %1$d yorumu silinsin mi?"
+msgstr[1] "%2$s adlı kullanıcının buradaki %1$d yorumunun tümü silinsin mi?"
 
 #: system/src/Comments/CommentWordingDTO.php:72
 #, php-format
 msgid "%d comment was deleted"
 msgid_plural "%d comments were deleted"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d yorum silindi"
+msgstr[1] "%d yorum silindi"
 
 #: system/src/Comments/CommentWordingDTO.php:73
 msgid "Edit comment"
-msgstr ""
+msgstr "Yorumu düzenle"
 
 #: system/src/Comments/CommentWordingDTO.php:74
 msgid "Enter the comment text"
-msgstr ""
+msgstr "Yorum metnini girin"
 
 #: system/src/Comments/Controllers/CommentsController.php:157
 #: themes/default/templates/components/comments/comment.twig:75
@@ -964,171 +964,171 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:12
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:52
 msgid "Edit"
-msgstr ""
+msgstr "Düzenle"
 
 #: system/src/Console/Commands/CacheClearCommand.php:20
 msgid "Clear cache"
-msgstr ""
+msgstr "Önbelleği temizle"
 
 #: system/src/Console/Commands/CacheClearCommand.php:20
 msgid "Remove all application cache files"
-msgstr ""
+msgstr "Tüm uygulama önbelleği dosyalarını kaldır"
 
 #: system/src/Console/Commands/CachePoolClearCommand.php:31
 msgid "Clear the application cache"
-msgstr ""
+msgstr "Uygulama önbelleğini temizle"
 
 #: system/src/Console/Commands/CachePoolClearCommand.php:31
 msgid "Removes what the modules cached. The compiled container, routes and templates are left alone."
-msgstr ""
+msgstr "Modüllerin önbelleğe aldığı verileri kaldırır. Derlenmiş kapsayıcı, rotalar ve şablonlar korunur."
 
 #: system/src/Console/Commands/CachePoolPruneCommand.php:34
 msgid "Prune the application cache"
-msgstr ""
+msgstr "Eski önbellek kayıtlarını temizle"
 
 #: system/src/Console/Commands/CachePoolPruneCommand.php:34
 msgid "Frees the space taken by cache entries that expired or were invalidated."
-msgstr ""
+msgstr "Süresi dolan veya geçersiz kılınan önbellek kayıtlarının kapladığı alanı boşaltır."
 
 #: system/src/Console/Commands/CronCleanupAuthDataCommand.php:26
 msgid "Clean up sign-in data"
-msgstr ""
+msgstr "Oturum açma verilerini temizle"
 
 #: system/src/Console/Commands/CronCleanupAuthDataCommand.php:26
 msgid "Removes long-dead sessions, expired password recovery links and old audit entries."
-msgstr ""
+msgstr "Uzun süredir kullanılmayan oturumları, süresi dolmuş parola kurtarma bağlantılarını ve eski denetim kayıtlarını kaldırır."
 
 #: system/src/Console/Commands/CronCleanupSentEmailsCommand.php:31
 msgid "Clean up the mail queue"
-msgstr ""
+msgstr "E-posta kuyruğunu temizle"
 
 #: system/src/Console/Commands/CronCleanupSentEmailsCommand.php:31
 msgid "Removes messages that were delivered long ago. Messages that could not be delivered are kept."
-msgstr ""
+msgstr "Uzun süre önce teslim edilen iletileri kaldırır. Teslim edilemeyen iletiler saklanır."
 
 #: system/src/Console/Commands/CronGenerateSitemapCommand.php:24
 msgid "Generate sitemap"
-msgstr ""
+msgstr "Site haritası oluştur"
 
 #: system/src/Console/Commands/CronGenerateSitemapCommand.php:24
 msgid "Generate sitemap and update robots.txt"
-msgstr ""
+msgstr "Site haritası oluştur ve robots.txt dosyasını güncelle"
 
 #: system/src/Console/Commands/MigrateCommand.php:32
 msgid "Update the database"
-msgstr ""
+msgstr "Veritabanını güncelle"
 
 #: system/src/Console/Commands/MigrateCommand.php:32
 msgid "Brings the database up to what the files of the site expect. Safe to run more than once: what has already been applied is skipped."
-msgstr ""
+msgstr "Veritabanını site dosyalarının beklediği duruma getirir. Birden çok kez güvenle çalıştırılabilir. Daha önce uygulanan adımlar atlanır."
 
 #: system/src/Console/Commands/ModuleInstallCommand.php:33
 msgid "Install a module"
-msgstr ""
+msgstr "Modül kur"
 
 #: system/src/Console/Commands/ModuleInstallCommand.php:33
 msgid "Runs the migrations of a module and its installer."
-msgstr ""
+msgstr "Modülün veritabanı geçişlerini ve kurulum aracını çalıştırır."
 
 #: system/src/Console/Commands/ModulePublishAssetsCommand.php:36
 msgid "Publish the assets of the modules"
-msgstr ""
+msgstr "Modüllerin varlıklarını yayımla"
 
 #: system/src/Console/Commands/ModulePublishAssetsCommand.php:36
 msgid "Copies the styles, scripts and images of the installed modules into the document root."
-msgstr ""
+msgstr "Kurulu modüllerin stillerini, betiklerini ve görsellerini web kök dizinine kopyalar."
 
 #: system/src/Console/Commands/ModuleSyncCommand.php:39
 msgid "Refresh the list of modules"
-msgstr ""
+msgstr "Modül listesini yenile"
 
 #: system/src/Console/Commands/ModuleSyncCommand.php:39
 msgid "Writes down the modules of this release and forgets the ones whose files are gone. Installs nothing."
-msgstr ""
+msgstr "Bu sürümdeki modülleri kaydeder ve dosyaları artık bulunmayanları kayıttan kaldırır. Kurulum yapmaz."
 
 #: system/src/Console/Commands/ModuleUninstallCommand.php:28
 msgid "Remove a module"
-msgstr ""
+msgstr "Modülü kaldır"
 
 #: system/src/Console/Commands/ModuleUninstallCommand.php:28
 msgid "Takes a module off the site; its files stay where they are."
-msgstr ""
+msgstr "Modülü siteden kaldırır. Modülün dosyaları yerinde kalır."
 
 #: system/src/Console/Commands/ModuleUpdateCommand.php:27
 msgid "Update a module"
-msgstr ""
+msgstr "Modülü güncelle"
 
 #: system/src/Console/Commands/ModuleUpdateCommand.php:27
 msgid "Runs the migrations of a module and its update hook."
-msgstr ""
+msgstr "Modülün veritabanı geçişlerini ve güncelleme yordamını çalıştırır."
 
 #: system/src/Console/Commands/SystemUpdateCommand.php:20
 msgid "Update the system"
-msgstr ""
+msgstr "Sistemi güncelle"
 
 #: system/src/Console/Commands/SystemUpdateCommand.php:20
 msgid "Applies migrations, synchronizes declarations and completes module updates."
-msgstr ""
+msgstr "Veritabanı geçişlerini uygular, tanımları eşitler ve modül güncellemelerini tamamlar."
 
 #: system/src/EditorUploads/EditorUploads.php:71
 msgid "Too many uploaded pictures are waiting to be sent. Send the text you uploaded them for, or try again tomorrow."
-msgstr ""
+msgstr "Gönderilmeyi bekleyen çok fazla görsel var. Görselleri yüklediğiniz metni gönderin veya yarın tekrar deneyin."
 
 #: system/src/EditorUploads/EditorUploads.php:130
 #, php-format
 msgid "A text can show at most %d uploaded pictures."
-msgstr ""
+msgstr "Bir metinde en fazla %d yüklenmiş görsel gösterilebilir."
 
 #: system/src/EditorUploads/EditorUploads.php:137
 msgid "One of the pictures is no longer available. Upload it again."
-msgstr ""
+msgstr "Görsellerden biri artık kullanılamıyor. Görseli tekrar yükleyin."
 
 #: system/src/Http/Controller/ExternalAuthController.php:74
 #: system/src/Http/Controller/ExternalAuthController.php:94
 msgid "This sign-in service is not available"
-msgstr ""
+msgstr "Bu giriş hizmeti kullanılamıyor"
 
 #: system/src/Http/Controller/ExternalAuthController.php:185
 #: system/src/Http/Controller/ExternalAuthController.php:194
 #: themes/default/templates/components/sidebar-user-menu.twig:9
 #: modules/johncms/homepage/templates/public/index.twig:28
 msgid "Registration"
-msgstr ""
+msgstr "Kayıt"
 
 #: system/src/Http/Controller/ExternalAuthController.php:186
 msgid "Your account has been created. Follow the link we sent to your e-mail to activate it."
-msgstr ""
+msgstr "Hesabınız oluşturuldu. Etkinleştirmek için e-posta adresinize gönderdiğimiz bağlantıyı açın."
 
 #: system/src/Http/Controller/ExternalAuthController.php:194
 msgid "Your account is awaiting approval"
-msgstr ""
+msgstr "Hesabınız onay bekliyor"
 
 #: system/src/Http/Controller/ExternalAuthController.php:212
 msgid "Registration is closed on this site"
-msgstr ""
+msgstr "Bu sitede kayıt kapalı"
 
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "E-posta adresinizi doğrulamadınız. Lütfen e-postanızı kontrol edin ve iletideki talimatları izleyin."
 
 #: system/src/Http/Controller/ExternalAuthController.php:221
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
-msgstr ""
+msgstr "Kayıt başvurunuz henüz incelenmedi. Lütfen bekleyin."
 
 #: system/src/Http/Controller/ExternalAuthController.php:302
 msgid "Finish signing up"
-msgstr ""
+msgstr "Kaydı tamamla"
 
 #: system/src/Http/Controller/StyleGuideController.php:18
 #: themes/default/templates/components/site-topbar.twig:59
 #: themes/default/templates/pages/style-guide.twig:9
 msgid "Style guide"
-msgstr ""
+msgstr "Stil kılavuzu"
 
 #: system/src/Http/EditorImageUploadResponder.php:73
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionUploadController.php:37
 msgid "The file is too large for the server to accept"
-msgstr ""
+msgstr "Dosya, sunucunun kabul edebileceğinden daha büyük"
 
 #: system/src/Http/EditorImageUploadResponder.php:74
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:42
@@ -1140,7 +1140,7 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionUploadController.php:37
 #: modules/johncms/mail/src/Application/Exceptions/ChangeMessageException.php:14
 msgid "Wrong data"
-msgstr ""
+msgstr "Geçersiz veri"
 
 #: system/src/Http/EditorImageUploadResponder.php:88
 #: system/src/Image/StoreEditorImageUseCase.php:118
@@ -1148,70 +1148,70 @@ msgstr ""
 #: system/src/Image/StoreEditorImageUseCase.php:191
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionUploadController.php:50
 msgid "Error uploading file"
-msgstr ""
+msgstr "Dosya yüklenemedi"
 
 #: system/src/Http/ExceptionResponseFactory.php:48
 msgid "Method Not Allowed"
-msgstr ""
+msgstr "Yönteme izin verilmiyor"
 
 #: system/src/Http/ExceptionResponseFactory.php:66
 msgid "ERROR: 404 Not Found"
-msgstr ""
+msgstr "Hata 404: Sayfa bulunamadı"
 
 #: system/src/Http/ExceptionResponseFactory.php:69
 msgid "You are looking for something that doesn't exist or may have moved"
-msgstr ""
+msgstr "Aradığınız sayfa mevcut değil veya taşınmış olabilir"
 
 #: system/src/Http/ExceptionResponseFactory.php:97
 msgid "The session has expired"
-msgstr ""
+msgstr "Oturumun süresi doldu"
 
 #: system/src/Http/ExceptionResponseFactory.php:98
 msgid "Reload the page and submit the form again."
-msgstr ""
+msgstr "Sayfayı yenileyip formu yeniden gönderin."
 
 #: system/src/Http/ExceptionResponseFactory.php:130
 msgid "You are not allowed to open this page."
-msgstr ""
+msgstr "Bu sayfayı açma izniniz yok."
 
 #: system/src/Http/ExceptionResponseFactory.php:156
 msgid "The action was not confirmed"
-msgstr ""
+msgstr "İşlem onaylanmadı"
 
 #: system/src/Http/ExceptionResponseFactory.php:157
 msgid "Nothing was changed. Reload the page and try again."
-msgstr ""
+msgstr "Hiçbir değişiklik yapılmadı. Sayfayı yenileyip tekrar deneyin."
 
 #: system/src/Http/ExceptionResponseFactory.php:197
 msgid "Bad Request"
-msgstr ""
+msgstr "Geçersiz istek"
 
 #: system/src/Http/ExceptionResponseFactory.php:212
 msgid "The operation was committed, but follow-up actions failed. Check the logs and rebuild derived data; do not repeat the operation."
-msgstr ""
+msgstr "İşlem kaydedildi ancak sonraki adımlar başarısız oldu. Günlükleri inceleyip türetilen verileri yeniden oluşturun. İlk işlemi tekrarlamayın."
 
 #: system/src/Http/PageMeta.php:26
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:103
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:112
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:378
 msgid "Page"
-msgstr ""
+msgstr "Sayfa"
 
 #: system/src/Image/StoreEditorImageUseCase.php:161
 msgid "Only images are allowed"
-msgstr ""
+msgstr "Yalnızca görsellere izin verilir"
 
 #: system/src/Image/StoreEditorImageUseCase.php:210
 #, php-format
 msgid "The file is larger than %d KB"
-msgstr ""
+msgstr "Dosya %d KB sınırını aşıyor"
 
 #: system/src/Mentions/MentionGuard.php:32
 #, php-format
 msgid "You can mention at most %d user in one message."
 msgid_plural "You can mention at most %d users in one message."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Bir mesajda en fazla %d kullanıcıdan bahsedebilirsiniz."
+msgstr[1] "Bir mesajda en fazla %d kullanıcıdan bahsedebilirsiniz."
 
 #: system/src/NavChain.php:76
 #: themes/default/templates/admin/pages/errors/403.twig:19
@@ -1219,257 +1219,257 @@ msgstr[1] ""
 #: themes/default/templates/pages/errors/403.twig:19
 #: themes/default/templates/pages/errors/409.twig:14
 msgid "Home"
-msgstr ""
+msgstr "Ana sayfa"
 
 #: system/src/Reactions/Application/ReactionAccess.php:43
 msgid "Sign in to react."
-msgstr ""
+msgstr "Tepki vermek için giriş yapın."
 
 #: system/src/Reactions/Application/ReactionAccess.php:46
 msgid "No reactions are taken here."
-msgstr ""
+msgstr "Burada tepki verilemez."
 
 #: system/src/Reactions/Application/ReactionAccess.php:49
 msgid "You are banned and cannot react here."
-msgstr ""
+msgstr "Yasaklı olduğunuz için burada tepki veremezsiniz."
 
 #: system/src/Reactions/Application/ReactionsService.php:106
 #: system/src/Reactions/Application/ReactionsService.php:148
 msgid "This reaction cannot be put."
-msgstr ""
+msgstr "Bu tepki verilemez."
 
 #: system/src/Reactions/Application/ReactionsService.php:110
 msgid "Too many reactions in a short time. Try again in a minute."
-msgstr ""
+msgstr "Kısa sürede çok fazla tepki verdiniz. Bir dakika sonra tekrar deneyin."
 
 #: system/src/Reactions/Application/ReactionsService.php:222
 msgid "There are too many different reactions here already: join one of them."
-msgstr ""
+msgstr "Burada zaten çok fazla farklı tepki var. Mevcut tepkilerden birini seçin."
 
 #: system/src/Smilies/SmileyCategories.php:16
 msgid "Animals"
-msgstr ""
+msgstr "Hayvanlar"
 
 #: system/src/Smilies/SmileyCategories.php:17
 msgid "Brawl, Weapons"
-msgstr ""
+msgstr "Kavga ve silahlar"
 
 #: system/src/Smilies/SmileyCategories.php:18
 msgid "Emotions"
-msgstr ""
+msgstr "Duygular"
 
 #: system/src/Smilies/SmileyCategories.php:19
 msgid "Flowers"
-msgstr ""
+msgstr "Çiçekler"
 
 #: system/src/Smilies/SmileyCategories.php:20
 msgid "Food, Alcohol"
-msgstr ""
+msgstr "Yiyecek ve alkollü içecekler"
 
 #: system/src/Smilies/SmileyCategories.php:21
 msgid "Gestures"
-msgstr ""
+msgstr "El hareketleri"
 
 #: system/src/Smilies/SmileyCategories.php:22
 msgid "Holidays"
-msgstr ""
+msgstr "Bayramlar"
 
 #: system/src/Smilies/SmileyCategories.php:23
 msgid "Love"
-msgstr ""
+msgstr "Aşk"
 
 #: system/src/Smilies/SmileyCategories.php:24
 msgid "Miscellaneous"
-msgstr ""
+msgstr "Çeşitli"
 
 #: system/src/Smilies/SmileyCategories.php:25
 msgid "Music, Dancing"
-msgstr ""
+msgstr "Müzik ve dans"
 
 #: system/src/Smilies/SmileyCategories.php:26
 msgid "Sports"
-msgstr ""
+msgstr "Spor"
 
 #: system/src/Smilies/SmileyCategories.php:27
 msgid "Technology"
-msgstr ""
+msgstr "Teknoloji"
 
 #: system/src/Smilies/SmileyPicker.php:52
 msgid "My smilies"
-msgstr ""
+msgstr "İfadelerim"
 
 #: system/src/Smilies/SmileyPicker.php:55
 msgid "Simple"
-msgstr ""
+msgstr "Basit ifadeler"
 
 #: system/src/Smilies/SmileyPicker.php:72
 msgid "For administration"
-msgstr ""
+msgstr "Yöneticiler için"
 
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
-msgstr ""
+msgstr "Basitleştirilmiş Çince"
 
 #: system/src/System/i18n/LanguageName.php:72
 msgid "Traditional Chinese"
-msgstr ""
+msgstr "Geleneksel Çince"
 
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
-msgstr ""
+msgstr "Dakika (en fazla 60)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:43
 msgid "Hours (24 max.)"
-msgstr ""
+msgstr "Saat (en fazla 24)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:44
 msgid "Days (30 max.)"
-msgstr ""
+msgstr "Gün (en fazla 30)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:45
 msgid "Till cancel"
-msgstr ""
+msgstr "Kaldırılana kadar"
 
 #: system/src/Users/Bans/BanKind.php:31
 msgid "Full block"
-msgstr ""
+msgstr "Tam yasak"
 
 #: system/src/Users/Bans/BanKind.php:32
 msgid "Private messages"
-msgstr ""
+msgstr "Özel mesajlar"
 
 #: system/src/Users/Bans/BanManager.php:54
 msgid "Reason not specified"
-msgstr ""
+msgstr "Neden belirtilmedi"
 
 #: system/src/Users/Bans/BanManager.php:61
 msgid "There is no required data"
-msgstr ""
+msgstr "Gerekli veriler eksik"
 
 #: system/src/Users/Bans/BanManager.php:65
 msgid "You have no rights to ban in this section"
-msgstr ""
+msgstr "Bu bölümde yasak uygulama izniniz yok"
 
 #: system/src/Users/Bans/BanManager.php:69
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:183
 msgid "You do not have enough rights to ban this user"
-msgstr ""
+msgstr "Bu kullanıcıyı yasaklama izniniz yok"
 
 #: system/src/Users/Bans/BanManager.php:73
 msgid "Ban already active"
-msgstr ""
+msgstr "Yasak zaten etkin"
 
 #: system/src/Users/Bans/BanManager.php:84
 msgid "Ban"
-msgstr ""
+msgstr "Yasak"
 
 #: system/src/Users/Bans/BanManager.php:107
 msgid "Ban not active"
-msgstr ""
+msgstr "Yasak etkin değil"
 
 #: system/src/Users/Gender.php:27
 msgid "Man"
-msgstr ""
+msgstr "Erkek"
 
 #: system/src/Users/Gender.php:28
 msgid "Woman"
-msgstr ""
+msgstr "Kadın"
 
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
-msgstr ""
+msgstr "Takma ad en az bir harf veya rakam içermelidir"
 
 #: system/src/Users/UserPlaceFormatter.php:80
 msgid "Somewhere on the site"
-msgstr ""
+msgstr "Sitenin bir bölümünde"
 
 #: system/src/Utils/DurationFormatter.php:27
 msgid "Day"
 msgid_plural "Days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Gün"
+msgstr[1] "Gün"
 
 #: system/src/Validator/RuleCompiler.php:76
 #: system/src/Validator/RuleFactories/NotEmptyRuleFactory.php:24
 msgid "Value is required and can't be empty"
-msgstr ""
+msgstr "Bu alan zorunludur ve boş bırakılamaz"
 
 #: system/src/Validator/RuleFactories/BetweenRuleFactory.php:29
 msgid "The input is not between '%min%' and '%max%', inclusively"
-msgstr ""
+msgstr "Değer, uçlar dâhil '%min%' ile '%max%' arasında olmalıdır"
 
 #: system/src/Validator/RuleFactories/EmailAddressRuleFactory.php:32
 msgid "The input is not a valid email address. Use the basic format local-part@hostname"
-msgstr ""
+msgstr "Geçerli bir e-posta adresi girin. local-part@hostname biçimini kullanın"
 
 #: system/src/Validator/RuleFactories/IdenticalRuleFactory.php:28
 msgid "The two given tokens do not match"
-msgstr ""
+msgstr "Girilen iki değer eşleşmiyor"
 
 #: system/src/Validator/RuleFactories/PatternRuleFactory.php:31
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:33
 #: system/src/Validator/RuleFactories/WebAddressRuleFactory.php:31
 msgid "Invalid type given. String expected"
-msgstr ""
+msgstr "Geçersiz veri türü. Metin bekleniyor"
 
 #: system/src/Validator/RuleFactories/PatternRuleFactory.php:32
 msgid "The input does not match the expected format"
-msgstr ""
+msgstr "Girilen değer beklenen biçime uymuyor"
 
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:37
 #, php-format
 msgid "The input is less than %min% characters long"
-msgstr ""
+msgstr "Girilen değer %min% karakterden kısa"
 
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:38
 #, php-format
 msgid "The input is more than %max% characters long"
-msgstr ""
+msgstr "Girilen değer %max% karakterden uzun"
 
 #: system/src/Validator/RuleFactories/WebAddressRuleFactory.php:33
 msgid "Enter a full address that starts with http:// or https://"
-msgstr ""
+msgstr "http:// veya https:// ile başlayan tam bir adres girin"
 
 #: system/src/Validator/Rules/Ban.php:31
 msgid "You have a ban"
-msgstr ""
+msgstr "Hesabınıza yasak uygulanmış"
 
 #: system/src/Validator/Rules/Flood.php:28
 #, php-format
 msgid "You cannot add the message so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "Bu kadar sık mesaj gönderemezsiniz. Lütfen %value% saniye bekleyin."
 
 #: system/src/Validator/Rules/InArray.php:36
 msgid "The input was not found in the haystack"
-msgstr ""
+msgstr "Girilen değer listede bulunamadı"
 
 #: system/src/Validator/Rules/ModelExists.php:34
 msgid "No record matching the input was found"
-msgstr ""
+msgstr "Girilen değerle eşleşen kayıt bulunamadı"
 
 #: system/src/Validator/Rules/ModelNotExists.php:34
 msgid "A record matching the input was found"
-msgstr ""
+msgstr "Girilen değerle eşleşen bir kayıt bulundu"
 
 #: system/src/Validator/Rules/MxRecord.php:29
 #, php-format
 msgid "'%hostname%' does not appear to have any valid MX or A records for the email address"
-msgstr ""
+msgstr "'%hostname%' için e-posta adresini doğrulayacak geçerli bir MX veya A kaydı görünmüyor"
 
 #: themes/default/templates/admin/components/topbar.twig:9
 #: themes/default/templates/admin/components/topbar.twig:54
 msgid "Set Light Theme"
-msgstr ""
+msgstr "Açık temayı kullan"
 
 #: themes/default/templates/admin/components/topbar.twig:9
 #: themes/default/templates/admin/components/topbar.twig:53
 msgid "Set Dark Theme"
-msgstr ""
+msgstr "Koyu temayı kullan"
 
 #: themes/default/templates/admin/components/topbar.twig:24
 #: themes/default/templates/components/site-preferences.twig:5
 msgid "Select language"
-msgstr ""
+msgstr "Dil seçin"
 
 #: themes/default/templates/admin/components/topbar.twig:62
 #: themes/default/templates/admin/components/topbar.twig:63
@@ -1480,7 +1480,7 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:20
 #: themes/default/templates/components/toasts.twig:6
 msgid "Notifications"
-msgstr ""
+msgstr "Bildirimler"
 
 #: themes/default/templates/admin/components/topbar.twig:98
 #: themes/default/templates/components/site-topbar.twig:67
@@ -1490,77 +1490,77 @@ msgstr ""
 #: modules/johncms/admin/templates/logout-dialog.twig:12
 #: modules/johncms/profile/templates/public/account.twig:93
 msgid "Exit"
-msgstr ""
+msgstr "Çıkış yap"
 
 #: themes/default/templates/admin/components/ui/editor.twig:16
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:18
 msgid "Please wait..."
-msgstr ""
+msgstr "Lütfen bekleyin..."
 
 #: themes/default/templates/admin/components/ui/editor.twig:17
 #: themes/default/templates/components/editor.twig:28
 msgid "Wait for the image upload to finish."
-msgstr ""
+msgstr "Görselin yüklenmesini bekleyin."
 
 #: themes/default/templates/admin/components/ui/editor.twig:18
 #: themes/default/templates/components/editor.twig:29
 msgid "The uploaded image could not be attached. Remove it and upload it again."
-msgstr ""
+msgstr "Yüklenen görsel eklenemedi. Görseli kaldırıp tekrar yükleyin."
 
 #: themes/default/templates/admin/components/ui/editor.twig:19
 #: themes/default/templates/components/editor.twig:30
 msgid "Could not load the editor. You can edit the HTML below."
-msgstr ""
+msgstr "Düzenleyici yüklenemedi. HTML kodunu aşağıda düzenleyebilirsiniz."
 
 #: themes/default/templates/admin/components/ui/editor.twig:25
 #: themes/default/templates/components/editor.twig:36
 #: themes/default/templates/pages/comment-edit.twig:33
 msgid "Text"
-msgstr ""
+msgstr "Metin"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:3
 msgid "Could not generate the code. Try again or turn off the link to the name to enter it manually."
-msgstr ""
+msgstr "Kod oluşturulamadı. Tekrar deneyin veya kodu elle girmek için adla olan bağlantıyı kaldırın."
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:8
 msgid "Disconnect from name"
-msgstr ""
+msgstr "Adla bağlantıyı kaldır"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:8
 msgid "Link to name"
-msgstr ""
+msgstr "Ada bağla"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:15
 msgid "Generate code from name"
-msgstr ""
+msgstr "Addan kod oluştur"
 
 #: themes/default/templates/admin/components/ui/slug-field.twig:20
 msgid "Updating the code..."
-msgstr ""
+msgstr "Kod güncelleniyor..."
 
 #: themes/default/templates/admin/pages/result.twig:21
 #: themes/default/templates/pages/result.twig:19
 msgid "Back"
-msgstr ""
+msgstr "Geri"
 
 #: themes/default/templates/components/captcha/image.twig:9
 #: themes/default/templates/components/captcha/image.twig:19
 msgid "Verification code"
-msgstr ""
+msgstr "Doğrulama kodu"
 
 #: themes/default/templates/components/captcha/image.twig:11
 msgid "Enter verification code"
-msgstr ""
+msgstr "Doğrulama kodunu girin"
 
 #: themes/default/templates/components/captcha/image.twig:23
 msgid "If you cannot see the image code, enable graphics in your browser and refresh this page"
-msgstr ""
+msgstr "Görseldeki kodu göremiyorsanız tarayıcınızda görselleri etkinleştirip sayfayı yenileyin"
 
 #: themes/default/templates/components/comments/comment.twig:11
 #: themes/default/templates/components/comments/comment.twig:37
 #: themes/default/templates/components/comments/discussion.twig:49
 msgid "Unknown author"
-msgstr ""
+msgstr "Bilinmeyen yazar"
 
 #: themes/default/templates/components/comments/comment.twig:15
 #: themes/default/templates/components/user-row.twig:16
@@ -1568,15 +1568,15 @@ msgstr ""
 #: modules/johncms/album/templates/public/components/owner.twig:23
 #: modules/johncms/forum/templates/public/components/message.twig:16
 msgid "Online"
-msgstr ""
+msgstr "Çevrimiçi"
 
 #: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited by %s, %s"
-msgstr ""
+msgstr "Düzenleyen: %s, %s"
 
 #: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited"
-msgstr ""
+msgstr "Düzenlendi"
 
 #: themes/default/templates/components/comments/comment.twig:36
 #: themes/default/templates/components/comments/discussion.twig:48
@@ -1587,18 +1587,18 @@ msgstr ""
 #: modules/johncms/guestbook/templates/public/components/entry.twig:32
 #: modules/johncms/guestbook/templates/public/index.twig:37
 msgid "In answer to:"
-msgstr ""
+msgstr "Yanıtlanan mesaj:"
 
 #: themes/default/templates/components/comments/comment.twig:53
 #: themes/default/templates/components/style-guide/examples/button-states.twig:20
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:4
 msgid "Reply"
-msgstr ""
+msgstr "Yanıtla"
 
 #: themes/default/templates/components/comments/comment.twig:59
 #: modules/johncms/guestbook/templates/public/components/entry.twig:58
 msgid "Quote"
-msgstr ""
+msgstr "Alıntı"
 
 #: themes/default/templates/components/comments/comment.twig:80
 #: themes/default/templates/components/comments/comment.twig:85
@@ -1609,442 +1609,442 @@ msgstr ""
 #: themes/default/templates/components/style-guide/examples/controls.twig:13
 #: themes/default/templates/components/style-guide/examples/post-menu.twig:15
 msgid "Delete"
-msgstr ""
+msgstr "Sil"
 
 #: themes/default/templates/components/comments/comment.twig:96
 msgid "All of the author"
-msgstr ""
+msgstr "Yazarın tüm mesajları"
 
 #: themes/default/templates/components/comments/discussion.twig:53
 msgid "Do not answer this comment"
-msgstr ""
+msgstr "Yanıtı iptal et"
 
 #: themes/default/templates/components/comments/discussion.twig:68
 msgid "Send"
-msgstr ""
+msgstr "Gönder"
 
 #: themes/default/templates/components/confirm-dialog.twig:12
 #: themes/default/templates/emails/confirm-email-change.twig:22
 #: themes/default/templates/emails/registration.twig:27
 msgid "Confirm"
-msgstr ""
+msgstr "Onayla"
 
 #: themes/default/templates/components/confirm-dialog.twig:21
 #: themes/default/templates/pages/comment-edit.twig:41
 msgid "Cancel"
-msgstr ""
+msgstr "İptal"
 
 #: themes/default/templates/components/debug.twig:18
 msgid "Sql query log"
-msgstr ""
+msgstr "SQL sorgu günlüğü"
 
 #: themes/default/templates/components/debug.twig:27
 msgid "Query"
-msgstr ""
+msgstr "Sorgu"
 
 #: themes/default/templates/components/debug.twig:28
 msgid "Bindings"
-msgstr ""
+msgstr "Bağlanan değerler"
 
 #: themes/default/templates/components/debug.twig:29
 msgid "Time"
-msgstr ""
+msgstr "Süre"
 
 #: themes/default/templates/components/editor.twig:24
 msgid "Smilies"
-msgstr ""
+msgstr "İfadeler"
 
 #: themes/default/templates/components/editor.twig:25
 msgid "Loading the smilies…"
-msgstr ""
+msgstr "İfadeler yükleniyor…"
 
 #: themes/default/templates/components/editor.twig:26
 msgid "Could not load the smilies. Try again later."
-msgstr ""
+msgstr "İfadeler yüklenemedi. Daha sonra tekrar deneyin."
 
 #: themes/default/templates/components/editor.twig:27
 msgid "No smilies yet."
-msgstr ""
+msgstr "Henüz ifade yok."
 
 #: themes/default/templates/components/external-providers.twig:11
 msgid "Or sign in with"
-msgstr ""
+msgstr "Veya şu hizmetle giriş yapın"
 
 #: themes/default/templates/components/impersonation-banner.twig:11
 msgid "You are browsing the site as %s."
-msgstr ""
+msgstr "Siteyi %s adlı kullanıcı olarak geziyorsunuz."
 
 #: themes/default/templates/components/impersonation-banner.twig:15
 msgid "Return to my account"
-msgstr ""
+msgstr "Hesabıma dön"
 
 #: themes/default/templates/components/message-link.twig:11
 #: themes/default/templates/components/share.twig:31
 msgid "Copy link"
-msgstr ""
+msgstr "Bağlantıyı kopyala"
 
 #: themes/default/templates/components/message-link.twig:12
 #: themes/default/templates/components/share.twig:21
 msgid "Link copied"
-msgstr ""
+msgstr "Bağlantı kopyalandı"
 
 #: themes/default/templates/components/message-link.twig:12
 #: themes/default/templates/components/share.twig:22
 msgid "Could not copy the link."
-msgstr ""
+msgstr "Bağlantı kopyalanamadı."
 
 #: themes/default/templates/components/moderator-meta-list.twig:19
 #: modules/johncms/profile/templates/public/view.twig:300
 msgid "Through a proxy"
-msgstr ""
+msgstr "Proxy üzerinden"
 
 #: themes/default/templates/components/moderator-meta-list.twig:23
 msgid "Browser"
-msgstr ""
+msgstr "Tarayıcı"
 
 #: themes/default/templates/components/moderator-meta-list.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:20
 msgid "Search by IP"
-msgstr ""
+msgstr "IP adresine göre ara"
 
 #: themes/default/templates/components/moderator-meta-list.twig:35
 #: modules/johncms/online/templates/public/components/ip-details.twig:31
 #: modules/johncms/profile/templates/public/view.twig:295
 #: modules/johncms/profile/templates/public/view.twig:303
 msgid "IP Whois"
-msgstr ""
+msgstr "IP Whois sorgusu"
 
 #: themes/default/templates/components/moderator-meta.twig:16
 #: modules/johncms/profile/templates/public/view.twig:283
 msgid "Technical data"
-msgstr ""
+msgstr "Teknik veriler"
 
 #: themes/default/templates/components/pagination.twig:13
 msgid "Showing %1$s–%2$s of %3$s"
-msgstr ""
+msgstr "%3$s kayıttan %1$s–%2$s arası gösteriliyor"
 
 #: themes/default/templates/components/pagination.twig:23
 #: themes/default/templates/components/pagination.twig:26
 msgid "Previous page"
-msgstr ""
+msgstr "Önceki sayfa"
 
 #: themes/default/templates/components/pagination.twig:33
 #: themes/default/templates/components/pagination.twig:36
 msgid "Next page"
-msgstr ""
+msgstr "Sonraki sayfa"
 
 #: themes/default/templates/components/post-menu.twig:17
 msgid "More actions"
-msgstr ""
+msgstr "Diğer işlemler"
 
 #: themes/default/templates/components/reactions/bar.twig:19
 msgid "The reaction was not saved. Try again."
-msgstr ""
+msgstr "Tepki kaydedilemedi. Tekrar deneyin."
 
 #: themes/default/templates/components/reactions/bar.twig:43
 msgid "Show one more reaction"
 msgid_plural "Show %d more reactions"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Bir tepki daha göster"
+msgstr[1] "%d tepki daha göster"
 
 #: themes/default/templates/components/reactions/bar.twig:47
 msgid "Add a reaction"
-msgstr ""
+msgstr "Tepki ekle"
 
 #: themes/default/templates/components/reactions/reactors.twig:19
 msgid "Deleted account"
-msgstr ""
+msgstr "Silinmiş hesap"
 
 #: themes/default/templates/components/reactions/reactors.twig:26
 msgid "Show more"
-msgstr ""
+msgstr "Daha fazla göster"
 
 #: themes/default/templates/components/reactions/reactors.twig:30
 msgid "Nobody yet"
-msgstr ""
+msgstr "Henüz kimse yok"
 
 #: themes/default/templates/components/share.twig:16
 msgid "Odnoklassniki"
-msgstr ""
+msgstr "Odnoklassniki"
 
 #: themes/default/templates/components/share.twig:23
 #: themes/default/templates/components/share.twig:25
 msgid "Share"
-msgstr ""
+msgstr "Paylaş"
 
 #: themes/default/templates/components/sidebar-main-menu.twig:10
 #: themes/default/templates/components/site-topbar.twig:4
 #: themes/default/templates/layouts/default.twig:19
 msgid "Menu"
-msgstr ""
+msgstr "Menü"
 
 #: themes/default/templates/components/sidebar-user-menu.twig:6
 #: themes/default/templates/components/site-topbar.twig:73
 #: modules/johncms/forum/templates/public/topic.twig:329
 #: modules/johncms/homepage/templates/public/index.twig:31
 msgid "Log In"
-msgstr ""
+msgstr "Giriş yap"
 
 #: themes/default/templates/components/site-cookie-consent.twig:13
 msgid "We use cookies to improve the site. By continuing to use the site, you agree to our %sPrivacy Policy%s."
-msgstr ""
+msgstr "Siteyi iyileştirmek için çerezler kullanıyoruz. Siteyi kullanmaya devam ederek %sGizlilik Politikamızı%s kabul etmiş olursunuz."
 
 #: themes/default/templates/components/site-cookie-consent.twig:16
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:58
 msgid "Accept"
-msgstr ""
+msgstr "Kabul et"
 
 #: themes/default/templates/components/site-footer.twig:3
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Gizlilik Politikası"
 
 #: themes/default/templates/components/site-footer.twig:4
 msgid "Terms of Use"
-msgstr ""
+msgstr "Kullanım Koşulları"
 
 #: themes/default/templates/components/site-footer.twig:5
 msgid "Personal Data Processing Policy"
-msgstr ""
+msgstr "Kişisel Verilerin İşlenmesi Politikası"
 
 #: themes/default/templates/components/site-footer.twig:6
 msgid "Cookie Policy"
-msgstr ""
+msgstr "Çerez Politikası"
 
 #: themes/default/templates/components/site-footer.twig:22
 #: themes/default/templates/components/style-guide/examples/badges.twig:10
 #: themes/default/templates/components/style-guide/examples/icons.twig:5
 msgid "Information"
-msgstr ""
+msgstr "Bilgi"
 
 #: themes/default/templates/components/site-footer.twig:28
 msgid "Powered by %s"
-msgstr ""
+msgstr "%s altyapısıyla çalışır"
 
 #: themes/default/templates/components/site-preferences.twig:32
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "Light theme"
-msgstr ""
+msgstr "Açık tema"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "Dark theme"
-msgstr ""
+msgstr "Koyu tema"
 
 #: themes/default/templates/components/site-preferences.twig:36
 msgid "System theme"
-msgstr ""
+msgstr "Sistem teması"
 
 #: themes/default/templates/components/style-guide/example.twig:8
 msgid "Markup"
-msgstr ""
+msgstr "İşaretleme"
 
 #: themes/default/templates/components/style-guide/examples/album-tiles.twig:7
 msgid "Photo unavailable"
-msgstr ""
+msgstr "Fotoğraf kullanılamıyor"
 
 #: themes/default/templates/components/style-guide/examples/album-tiles.twig:15
 msgid "Password protected album"
-msgstr ""
+msgstr "Parola korumalı albüm"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:8
 #: themes/default/templates/components/style-guide/examples/forms.twig:15
 #: themes/default/templates/components/style-guide/examples/tables.twig:15
 msgid "Published"
-msgstr ""
+msgstr "Yayımlandı"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:9
 #: themes/default/templates/components/style-guide/examples/forms.twig:16
 #: themes/default/templates/components/style-guide/examples/tables.twig:20
 msgid "Draft"
-msgstr ""
+msgstr "Taslak"
 
 #: themes/default/templates/components/style-guide/examples/badges.twig:11
 msgid "Warning"
-msgstr ""
+msgstr "Uyarı"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:2
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
 #: themes/default/templates/pages/style-guide.twig:17
 #: themes/default/templates/pages/style-guide.twig:55
 msgid "Cards"
-msgstr ""
+msgstr "Kartlar"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:4
 #: themes/default/templates/components/style-guide/examples/tables.twig:7
 msgid "Title"
-msgstr ""
+msgstr "Başlık"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:5
 #: themes/default/templates/components/style-guide/examples/content-card.twig:7
 #: themes/default/templates/components/style-guide/examples/empty-state.twig:3
 #: themes/default/templates/components/style-guide/examples/typography.twig:7
 msgid "The text of a page: a description, a hint, a paragraph of help."
-msgstr ""
+msgstr "Sayfa metni: açıklama, ipucu veya yardım paragrafı."
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:6
 #: themes/default/templates/components/style-guide/examples/tables.twig:14
 #: themes/default/templates/pages/style-guide.twig:11
 #: themes/default/templates/pages/style-guide.twig:27
 msgid "Typography"
-msgstr ""
+msgstr "Tipografi"
 
 #: themes/default/templates/components/style-guide/examples/cards.twig:8
 msgid "Additional information"
-msgstr ""
+msgstr "Ek bilgiler"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:3
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "Silmek istediğinizden emin misiniz?"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:8
 msgid "Which messages to clear?"
-msgstr ""
+msgstr "Hangi mesajlar temizlensin?"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:8
 #: themes/default/templates/components/style-guide/examples/confirm.twig:9
 msgid "Clear"
-msgstr ""
+msgstr "Temizle"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:14
 msgid "Older than a week"
-msgstr ""
+msgstr "Bir haftadan eski"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:18
 msgid "All of them"
-msgstr ""
+msgstr "Tümü"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:25
 #: themes/default/templates/pages/comment-edit.twig:42
 msgid "Save"
-msgstr ""
+msgstr "Kaydet"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:27
 #: themes/default/templates/components/style-guide/examples/forms.twig:3
 msgid "Name"
-msgstr ""
+msgstr "Ad"
 
 #: themes/default/templates/components/style-guide/examples/content-card.twig:2
 msgid "Content cards"
-msgstr ""
+msgstr "İçerik kartları"
 
 #: themes/default/templates/components/style-guide/examples/content-card.twig:6
 #: themes/default/templates/components/style-guide/examples/empty-state.twig:2
 msgid "Nothing to display yet."
-msgstr ""
+msgstr "Henüz gösterilecek içerik yok."
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:4
 #: themes/default/templates/components/style-guide/examples/controls.twig:17
 #: themes/default/templates/components/style-guide/examples/controls.twig:18
 msgid "Search"
-msgstr ""
+msgstr "Ara"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:5
 msgid "Favorites"
-msgstr ""
+msgstr "Favoriler"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:7
 msgid "Sorting"
-msgstr ""
+msgstr "Sıralama"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:8
 msgid "by time"
-msgstr ""
+msgstr "zamana göre"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:9
 msgid "by name"
-msgstr ""
+msgstr "ada göre"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:14
 msgid "Up"
-msgstr ""
+msgstr "Yukarı"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:5
 msgid "A short name displayed on the site."
-msgstr ""
+msgstr "Sitede gösterilecek kısa bir ad."
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:8
 msgid "Email"
-msgstr ""
+msgstr "E-posta"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:10
 msgid "Enter a valid email address."
-msgstr ""
+msgstr "Geçerli bir e-posta adresi girin."
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:13
 #: themes/default/templates/components/style-guide/examples/tables.twig:8
 msgid "Status"
-msgstr ""
+msgstr "Durum"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:20
 msgid "Disabled field"
-msgstr ""
+msgstr "Devre dışı alan"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:24
 msgid "Description"
-msgstr ""
+msgstr "Açıklama"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:9
 msgid "Copy the include"
-msgstr ""
+msgstr "Ekleme kodunu kopyala"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:10
 #: modules/johncms/online/templates/public/components/ip-details.twig:13
 msgid "Copied"
-msgstr ""
+msgstr "Kopyalandı"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:11
 msgid "Could not copy the icon markup."
-msgstr ""
+msgstr "Simgenin işaretleme kodu kopyalanamadı."
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:12
 msgid "Could not load the icons."
-msgstr ""
+msgstr "Simgeler yüklenemedi."
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:14
 msgid "Search icons"
-msgstr ""
+msgstr "Simgelerde ara"
 
 #: themes/default/templates/components/style-guide/examples/icons.twig:15
 msgid "Click an icon to copy its Twig markup."
-msgstr ""
+msgstr "Twig işaretleme kodunu kopyalamak için bir simgeye tıklayın."
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:2
 #: themes/default/templates/components/style-guide/examples/toasts.twig:3
 msgid "Changes saved successfully."
-msgstr ""
+msgstr "Değişiklikler kaydedildi."
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:5
 #: themes/default/templates/components/style-guide/examples/toasts.twig:4
 msgid "This is an informational message."
-msgstr ""
+msgstr "Bu bir bilgilendirme mesajıdır."
 
 #: themes/default/templates/components/style-guide/examples/messages.twig:8
 #: themes/default/templates/components/style-guide/examples/toasts.twig:5
 msgid "Check the entered data before continuing."
-msgstr ""
+msgstr "Devam etmeden önce girdiğiniz verileri kontrol edin."
 
 #: themes/default/templates/components/style-guide/examples/tables.twig:3
 msgid "Example of a table with a highlighted row."
-msgstr ""
+msgstr "Vurgulanmış satır içeren bir tablo örneği."
 
 #: themes/default/templates/components/style-guide/examples/tables.twig:19
 #: themes/default/templates/pages/style-guide.twig:12
 #: themes/default/templates/pages/style-guide.twig:31
 msgid "Buttons"
-msgstr ""
+msgstr "Düğmeler"
 
 #: themes/default/templates/components/toasts.twig:7
 #: modules/johncms/notifications/templates/public/panel.twig:17
 #: modules/johncms/online/templates/public/layout.twig:32
 msgid "Close"
-msgstr ""
+msgstr "Kapat"
 
 #: themes/default/templates/emails/changed-email-notification.twig:9
 #: themes/default/templates/emails/changed-email-notification.txt.twig:9
 msgid "Changing email address"
-msgstr ""
+msgstr "E-posta adresini değiştirme"
 
 #: themes/default/templates/emails/changed-email-notification.twig:12
 #: themes/default/templates/emails/changed-email-notification.txt.twig:12
@@ -2057,232 +2057,232 @@ msgstr ""
 #: themes/default/templates/emails/restore-password.twig:12
 #: themes/default/templates/emails/restore-password.txt.twig:12
 msgid "Hello, %s!"
-msgstr ""
+msgstr "Merhaba, %s!"
 
 #: themes/default/templates/emails/changed-email-notification.twig:14
 #: themes/default/templates/emails/changed-email-notification.txt.twig:14
 #: themes/default/templates/emails/confirm-email-change.twig:14
 #: themes/default/templates/emails/confirm-email-change.txt.twig:14
 msgid "You have started the process of changing the email address on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "<a href=\"%s\">%s</a> sitesindeki e-posta adresinizi değiştirme işlemini başlattınız"
 
 #: themes/default/templates/emails/changed-email-notification.twig:17
 #: themes/default/templates/emails/changed-email-notification.txt.twig:16
 msgid "The new email address is:"
-msgstr ""
+msgstr "Yeni e-posta adresi:"
 
 #: themes/default/templates/emails/changed-email-notification.twig:20
 #: themes/default/templates/emails/changed-email-notification.txt.twig:18
 msgid "If you have not started the procedure for changing email, please contact us in any way convenient for you."
-msgstr ""
+msgstr "E-posta değişikliği işlemini siz başlatmadıysanız size uygun bir yolla bizimle iletişime geçin."
 
 #: themes/default/templates/emails/confirm-email-change.twig:9
 #: themes/default/templates/emails/confirm-email-change.txt.twig:9
 msgid "Confirm email change"
-msgstr ""
+msgstr "E-posta değişikliğini onayla"
 
 #: themes/default/templates/emails/confirm-email-change.twig:17
 #: themes/default/templates/emails/confirm-email-change.txt.twig:16
 msgid "To continue please click the confirm button"
-msgstr ""
+msgstr "Devam etmek için onay düğmesine tıklayın"
 
 #: themes/default/templates/emails/confirm-email-change.twig:26
 #: themes/default/templates/emails/confirm-email-change.txt.twig:20
 msgid "If you have not registered on our site, please ignore this email."
-msgstr ""
+msgstr "Sitemize kaydolmadıysanız lütfen bu e-postayı yok sayın."
 
 #: themes/default/templates/emails/contact-message.twig:11
 #: themes/default/templates/emails/contact-message.txt.twig:11
 msgid "New message from the contact form"
-msgstr ""
+msgstr "İletişim formundan yeni mesaj"
 
 #: themes/default/templates/emails/contact-message.twig:15
 #: themes/default/templates/emails/contact-message.txt.twig:14
 msgid "A new message has been sent through the contact form on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "<a href=\"%s\">%s</a> sitesindeki iletişim formundan yeni bir mesaj gönderildi"
 
 #: themes/default/templates/emails/contact-message.twig:18
 #: themes/default/templates/emails/contact-message.txt.twig:16
 msgid "Sender:"
-msgstr ""
+msgstr "Gönderen:"
 
 #: themes/default/templates/emails/contact-message.twig:19
 #: themes/default/templates/emails/contact-message.txt.twig:17
 msgid "E-mail:"
-msgstr ""
+msgstr "E-posta:"
 
 #: themes/default/templates/emails/contact-message.twig:31
 #: themes/default/templates/emails/contact-message.txt.twig:21
 msgid "Open in admin panel"
-msgstr ""
+msgstr "Yönetim panelinde aç"
 
 #: themes/default/templates/emails/layout.twig:122
 #: themes/default/templates/emails/layout.txt.twig:18
 msgid "The email is generated automatically. Please don't answer it. <br> To contact us, use the contact information on our website."
-msgstr ""
+msgstr "Bu e-posta otomatik olarak oluşturuldu. Lütfen yanıtlamayın. <br> Bizimle iletişime geçmek için sitemizdeki iletişim bilgilerini kullanın."
 
 #: themes/default/templates/emails/registration.twig:15
 #: themes/default/templates/emails/registration.txt.twig:15
 msgid "You have successfully registered on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "<a href=\"%s\">%s</a> sitesine başarıyla kaydoldunuz"
 
 #: themes/default/templates/emails/registration.twig:18
 #: themes/default/templates/emails/registration.txt.twig:17
 #: themes/default/templates/emails/restore-password-complete.twig:18
 #: themes/default/templates/emails/restore-password-complete.txt.twig:17
 msgid "Your login:"
-msgstr ""
+msgstr "Kullanıcı adınız:"
 
 #: themes/default/templates/emails/registration.twig:19
 #: themes/default/templates/emails/registration.txt.twig:18
 #: themes/default/templates/emails/restore-password-complete.twig:19
 #: themes/default/templates/emails/restore-password-complete.txt.twig:18
 msgid "Your password:"
-msgstr ""
+msgstr "Parolanız:"
 
 #: themes/default/templates/emails/registration.twig:19
 #: themes/default/templates/emails/registration.txt.twig:18
 msgid "The one you specified when registering"
-msgstr ""
+msgstr "Kayıt sırasında belirlediğiniz parola"
 
 #: themes/default/templates/emails/registration.twig:22
 #: themes/default/templates/emails/registration.txt.twig:20
 msgid "To activate your account, please confirm your registration on the %s website."
-msgstr ""
+msgstr "Hesabınızı etkinleştirmek için lütfen %s sitesindeki kaydınızı onaylayın."
 
 #: themes/default/templates/emails/registration.twig:31
 #: themes/default/templates/emails/registration.txt.twig:24
 msgid "If you have not registered on our site, please ignore this email. In this case, the account will not be activated and will be automatically deleted."
-msgstr ""
+msgstr "Sitemize kaydolmadıysanız lütfen bu e-postayı yok sayın. Hesap etkinleştirilmez ve otomatik olarak silinir."
 
 #: themes/default/templates/emails/restore-password-complete.twig:10
 #: themes/default/templates/emails/restore-password-complete.txt.twig:10
 #: themes/default/templates/emails/restore-password.twig:9
 #: themes/default/templates/emails/restore-password.txt.twig:9
 msgid "Password recovery"
-msgstr ""
+msgstr "Parola kurtarma"
 
 #: themes/default/templates/emails/restore-password-complete.twig:15
 #: themes/default/templates/emails/restore-password-complete.txt.twig:15
 msgid "You have changed your password on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "<a href=\"%s\">%s</a> sitesindeki parolanızı değiştirdiniz"
 
 #: themes/default/templates/emails/restore-password-complete.twig:22
 #: themes/default/templates/emails/restore-password-complete.txt.twig:20
 msgid "After logging in, you can change your password to new one."
-msgstr ""
+msgstr "Giriş yaptıktan sonra yeni bir parola belirleyebilirsiniz."
 
 #: themes/default/templates/emails/restore-password.twig:14
 #: themes/default/templates/emails/restore-password.txt.twig:14
 msgid "You start process of password recovery on the <a href=\"%s\">%s</a> website"
-msgstr ""
+msgstr "<a href=\"%s\">%s</a> sitesinde parola kurtarma işlemini başlattınız"
 
 #: themes/default/templates/emails/restore-password.twig:17
 #: themes/default/templates/emails/restore-password.txt.twig:16
 msgid "In order to recover your password, you must click on the link:"
-msgstr ""
+msgstr "Parolanızı kurtarmak için şu bağlantıya tıklayın:"
 
 #: themes/default/templates/emails/restore-password.twig:22
 msgid "Restore"
-msgstr ""
+msgstr "Parolayı kurtar"
 
 #: themes/default/templates/emails/restore-password.twig:25
 #: themes/default/templates/emails/restore-password.txt.twig:20
 msgid "Link valid for 1 hour"
-msgstr ""
+msgstr "Bağlantı 1 saat geçerlidir"
 
 #: themes/default/templates/emails/restore-password.twig:27
 #: themes/default/templates/emails/restore-password.txt.twig:22
 msgid "If you receive this mail by mistake, just ignore this letter"
-msgstr ""
+msgstr "Bu e-posta size yanlışlıkla geldiyse iletiyi yok sayın"
 
 #: themes/default/templates/layouts/base.twig:83
 msgid "Download"
-msgstr ""
+msgstr "İndir"
 
 #: themes/default/templates/layouts/base.twig:84
 msgid "Loading image…"
-msgstr ""
+msgstr "Görsel yükleniyor…"
 
 #: themes/default/templates/layouts/base.twig:85
 msgid "The image could not be loaded."
-msgstr ""
+msgstr "Görsel yüklenemedi."
 
 #: themes/default/templates/layouts/default.twig:17
 msgid "Skip to content"
-msgstr ""
+msgstr "İçeriğe geç"
 
 #: themes/default/templates/layouts/default.twig:22
 #: themes/default/templates/layouts/default.twig:45
 msgid "Close menu"
-msgstr ""
+msgstr "Menüyü kapat"
 
 #: themes/default/templates/layouts/default.twig:80
 msgid "Scroll page"
-msgstr ""
+msgstr "Sayfayı kaydır"
 
 #: themes/default/templates/layouts/default.twig:98
 #: modules/johncms/online/templates/public/layout.twig:41
 msgid "Loading"
-msgstr ""
+msgstr "Yükleniyor"
 
 #: themes/default/templates/pages/external-auth-profile.twig:18
 msgid "Almost done. Choose a username to finish creating your account."
-msgstr ""
+msgstr "Neredeyse tamamlandı. Hesabınızı oluşturmak için bir kullanıcı adı seçin."
 
 #: themes/default/templates/pages/external-auth-profile.twig:23
 msgid "Username"
-msgstr ""
+msgstr "Kullanıcı adı"
 
 #: themes/default/templates/pages/external-auth-profile.twig:31
 msgid "E-mail"
-msgstr ""
+msgstr "E-posta"
 
 #: themes/default/templates/pages/external-auth-profile.twig:39
 msgid "Continue"
-msgstr ""
+msgstr "Devam et"
 
 #: themes/default/templates/pages/style-guide.twig:8
 msgid "Basic components of the public theme, rendered with the same styles as the site."
-msgstr ""
+msgstr "Sitenin stilleriyle gösterilen, herkese açık temanın temel bileşenleri."
 
 #: themes/default/templates/pages/style-guide.twig:10
 #: themes/default/templates/pages/style-guide.twig:23
 msgid "Colors"
-msgstr ""
+msgstr "Renkler"
 
 #: themes/default/templates/pages/style-guide.twig:13
 #: themes/default/templates/pages/style-guide.twig:37
 msgid "Icons"
-msgstr ""
+msgstr "Simgeler"
 
 #: themes/default/templates/pages/style-guide.twig:14
 #: themes/default/templates/pages/style-guide.twig:41
 msgid "Forms"
-msgstr ""
+msgstr "Formlar"
 
 #: themes/default/templates/pages/style-guide.twig:15
 #: themes/default/templates/pages/style-guide.twig:45
 msgid "Messages"
-msgstr ""
+msgstr "Mesajlar"
 
 #: themes/default/templates/pages/style-guide.twig:16
 #: themes/default/templates/pages/style-guide.twig:51
 msgid "Badges"
-msgstr ""
+msgstr "Rozetler"
 
 #: themes/default/templates/pages/style-guide.twig:18
 #: themes/default/templates/pages/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "Tablolar"
 
 #: themes/default/templates/pages/style-guide.twig:19
 #: themes/default/templates/pages/style-guide.twig:67
 msgid "Pagination"
-msgstr ""
+msgstr "Sayfalama"
 
 #: themes/default/templates/pages/style-guide.twig:20
 #: themes/default/templates/pages/style-guide.twig:71
 msgid "Dropdown menus"
-msgstr ""
+msgstr "Açılır menüler"
 
