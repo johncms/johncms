@@ -17,11 +17,11 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:49
 msgid "For administration"
-msgstr ""
+msgstr "ადმინისტრაციისთვის"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:44
 msgid "Access forbidden"
-msgstr ""
+msgstr "წვდომა აკრძალულია"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:52
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:34
@@ -34,7 +34,7 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:56
 #: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
-msgstr ""
+msgstr "ინფორმაცია და ხშირად დასმული კითხვები"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:53
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
@@ -44,25 +44,25 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:57
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:67
 msgid "Smiles"
-msgstr ""
+msgstr "სმაილები"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:32
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:54
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:63
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
-msgstr ""
+msgstr "ავატარები"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:44
 msgid "Wrong data"
-msgstr ""
+msgstr "არასწორი მონაცემები"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:43
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:46
 msgid "The directory does not exist"
-msgstr ""
+msgstr "საქაღალდე არ არსებობს"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:45
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
@@ -72,21 +72,21 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:44
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:48
 msgid "Back"
-msgstr ""
+msgstr "უკან"
 
 #: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:30
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:55
 msgid "Forum rules"
-msgstr ""
+msgstr "ფორუმის წესები"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:56
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
-msgstr ""
+msgstr "რის გამოქვეყნება შეიძლება და არ შეიძლება ფორუმზე"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:64
 msgid "Ready-made pictures for the photo of your profile"
-msgstr ""
+msgstr "მზა სურათები პროფილისთვის"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:65
 #: modules/johncms/help/templates/public/avatar-list.twig:17
@@ -94,16 +94,16 @@ msgstr ""
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ავატარი"
+msgstr[1] "%s ავატარი"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:71
 msgid "Smilies"
-msgstr ""
+msgstr "სმაილები"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:72
 msgid "Smilies for messages and your own set of favourites"
-msgstr ""
+msgstr "სმაილები შეტყობინებებისთვის და თქვენი რჩეული ნაკრები"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:73
 #: modules/johncms/help/templates/public/catalog.twig:22
@@ -111,195 +111,195 @@ msgstr ""
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s სმაილი"
+msgstr[1] "%s სმაილი"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:40
 msgid "Access denied"
-msgstr ""
+msgstr "წვდომა აკრძალულია"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:43
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
 msgid "You are not logged in"
-msgstr ""
+msgstr "თქვენ არ ხართ შესული"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
 #: modules/johncms/help/templates/public/catalog.twig:38
 #: modules/johncms/help/templates/public/smilies-list.twig:39
 msgid "My smilies"
-msgstr ""
+msgstr "ჩემი სმაილები"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:53
 msgid "File does not exist"
-msgstr ""
+msgstr "ფაილი არ არსებობს"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
 #: modules/johncms/help/templates/public/avatar-list.twig:35
 #: modules/johncms/help/templates/public/avatar-list.twig:36
 msgid "Set to Profile"
-msgstr ""
+msgstr "პროფილზე დაყენება"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
 msgid "Avatar has been successfully applied"
-msgstr ""
+msgstr "ავატარი წარმატებით დაყენდა"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
 msgid "Continue"
-msgstr ""
+msgstr "გაგრძელება"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:87
 msgid "An error occurred"
-msgstr ""
+msgstr "შეცდომა მოხდა"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
 msgid "Are you sure you want to set yourself this avatar?"
-msgstr ""
+msgstr "ნამდვილად გსურთ ამ ავატარის დაყენება?"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
 msgid "Save"
-msgstr ""
+msgstr "შენახვა"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:26
 #: modules/johncms/help/templates/public/catalog.twig:54
 #: modules/johncms/help/templates/public/smilies-list.twig:29
 msgid "The list is empty"
-msgstr ""
+msgstr "სია ცარიელია"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:29
 msgid "Choose an avatar to put it on your profile"
-msgstr ""
+msgstr "აირჩიეთ ავატარი თქვენი პროფილისთვის"
 
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ნაკრები"
+msgstr[1] "%s ნაკრები"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
-msgstr ""
+msgstr "სულ:"
 
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
-msgstr ""
+msgstr "გაუქმება"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"
-msgstr ""
+msgstr "აკრძალულია"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:19
 msgid "Advertising messages"
-msgstr ""
+msgstr "სარეკლამო შეტყობინებები"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:20
 msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr ""
+msgstr "შეტყობინებები, რომლებიც პირდაპირ აღვივებს რასობრივ, ეროვნულ ან რელიგიურ მტრობას"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:21
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr ""
+msgstr "შეურაცხმყოფელი, უხამსი, ვულგარული, ცილისმწამებლური, სიძულვილის შემცველი, მუქარის ან სექსუალური ხასიათის შეტყობინებები და ნებისმიერი სხვა მასალა, რომელიც შეიძლება მოქმედ კანონებს არღვევდეს"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:22
 msgid "The messages obviously offending someone, espcially forum users"
-msgstr ""
+msgstr "შეტყობინებები, რომლებიც აშკარად შეურაცხყოფს ვინმეს, განსაკუთრებით ფორუმის მომხმარებლებს"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:23
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr ""
+msgstr "სხვა მომხმარებლების მეტსახელების განზრახ დამახინჯება შეტყობინებისთვის შეურაცხმყოფელი ელფერის მისაცემად"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:24
 msgid "Publishing deleted by moderator messages repeatedly"
-msgstr ""
+msgstr "მოდერატორის მიერ წაშლილი შეტყობინებების ხელახლა გამოქვეყნება"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:25
 msgid "Post messages not related to the topic"
-msgstr ""
+msgstr "თემასთან დაუკავშირებელი შეტყობინებების გამოქვეყნება"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:26
 msgid "Continuing topics that have been closed by moderator"
-msgstr ""
+msgstr "მოდერატორის მიერ დახურული თემების გაგრძელება"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:32
 msgid "ABSOLUTELY FORBIDDEN"
-msgstr ""
+msgstr "კატეგორიულად აკრძალულია"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:34
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr ""
+msgstr "საჯარო თემებში სხვა მომხმარებლების არასათანადო ქცევაზე უკმაყოფილების გამოხატვა და მოდერატორების მუშაობის განხილვა. ამისთვის გამოიყენეთ პირადი შეტყობინებები"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:35
 msgid "Register the nicknames having offensive tone for other users"
-msgstr ""
+msgstr "სხვა მომხმარებლებისთვის შეურაცხმყოფელი მეტსახელებით რეგისტრაცია"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:41
 msgid "UNACCEPTABLE"
-msgstr ""
+msgstr "დაუშვებელია"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr ""
+msgstr "წინა მომხმარებლის სრული შეტყობინების ან უკვე სხვა ციტატების შემცველი შეტყობინების ციტირება"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"
-msgstr ""
+msgstr "მხოლოდ გარე ბმულის შემცველი შეტყობინების გამოქვეყნება"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:45
 msgid "Post messages written in translite"
-msgstr ""
+msgstr "შეტყობინებების თავდაპირველი დამწერლობის ნაცვლად სხვა დამწერლობით გამოქვეყნება"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr ""
+msgstr "შინაარსის გარეშე შეტყობინებების გამოქვეყნება, მაგალითად, მხოლოდ სმაილების ან „კარგი“, „რა?“, „ვინ არის აქ?“ მსგავსი პასუხების"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr ""
+msgstr "ზემოთ მოცემული წესების დარღვევით გამოქვეყნებული შეტყობინება შეიცვლება ან წაიშლება."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:74
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr ""
+msgstr "წესი ვრცელდება ყველა წევრსა და მოდერატორზე. განმეორებითმა დარღვევამ შეიძლება გამოიწვიოს დაბლოკვა ან ანგარიშის დაკარგვაც კი."
 
 #: modules/johncms/help/templates/public/index.twig:11
 msgid "The rules of the site and the pictures for your profile and messages"
-msgstr ""
+msgstr "საიტის წესები და სურათები თქვენი პროფილისა და შეტყობინებებისთვის"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:14
 msgid "The smilies you keep at hand in the editor"
-msgstr ""
+msgstr "სმაილები, რომლებიც რედაქტორში სწრაფად გამოსაყენებლად გაქვთ შენახული"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:22
 msgid "Your set is empty"
-msgstr ""
+msgstr "თქვენი ნაკრები ცარიელია"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:23
 msgid "Pick smilies in the catalogue to keep them here"
-msgstr ""
+msgstr "აირჩიეთ სმაილები კატალოგიდან, რომ აქ შეინახოთ"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:27
 #: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
-msgstr ""
+msgstr "სმაილების დამატება"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:34
 msgid "Tick the smilies to take them out of your set"
-msgstr ""
+msgstr "მონიშნეთ ნაკრებიდან ამოსაშლელი სმაილები"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:60
 msgid "Remove from my smilies"
-msgstr ""
+msgstr "ჩემი სმაილებიდან ამოშლა"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:37
 msgid "Tick the smilies to add them to your set"
-msgstr ""
+msgstr "მონიშნეთ ნაკრებში დასამატებელი სმაილები"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:57
 msgid "In your set"
-msgstr ""
+msgstr "თქვენს ნაკრებშია"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:66
 msgid "Add to my smilies"
-msgstr ""
+msgstr "ჩემს სმაილებში დამატება"
 

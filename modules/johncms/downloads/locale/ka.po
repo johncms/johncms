@@ -66,20 +66,20 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/file-row.twig:19
 #: modules/johncms/downloads/templates/public/view.twig:156
 msgid "Downloads"
-msgstr ""
+msgstr "ჩამოტვირთვები"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:59
 msgid "The Folder is created"
-msgstr ""
+msgstr "საქაღალდე შეიქმნა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:91
 msgid "The section was saved"
-msgstr ""
+msgstr "განყოფილება შენახულია"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:129
 #: modules/johncms/downloads/templates/admin/sections.twig:17
 msgid "Add section"
-msgstr ""
+msgstr "განყოფილების დამატება"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:131
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:149
@@ -88,207 +88,207 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:42
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Sections"
-msgstr ""
+msgstr "განყოფილებები"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:152
 msgid "Edit Folder"
-msgstr ""
+msgstr "საქაღალდის შეცვლა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:56
 msgid "The section was deleted"
-msgstr ""
+msgstr "განყოფილება წაიშალა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:71
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:88
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:92
 msgid "Delete Folder"
-msgstr ""
+msgstr "საქაღალდის წაშლა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:43
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "შეცდომა: `system.local.php` ფაილში ჩაწერა ვერ მოხერხდა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:46
 msgid "Settings are saved successfully"
-msgstr ""
+msgstr "პარამეტრები შენახულია"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:53
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:47
 msgid "Settings"
-msgstr ""
+msgstr "პარამეტრები"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:47
 #: modules/johncms/downloads/templates/admin/file.twig:159
 msgid "Delete screenshot"
-msgstr ""
+msgstr "ეკრანის ანაბეჭდის წაშლა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:61
 msgid "The screenshot was deleted"
-msgstr ""
+msgstr "ეკრანის ანაბეჭდი წაიშალა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:84
 msgid "File attached"
-msgstr ""
+msgstr "ფაილი მიმაგრებულია"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:93
 msgid "Rename the additional file"
-msgstr ""
+msgstr "დამატებითი ფაილის სახელის შეცვლა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:112
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:101
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
 msgid "The file is saved"
-msgstr ""
+msgstr "ფაილი შენახულია"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:121
 msgid "Delete the additional file"
-msgstr ""
+msgstr "დამატებითი ფაილის წაშლა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:137
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:128
 msgid "The file was deleted"
-msgstr ""
+msgstr "ფაილი წაიშალა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:55
 msgid "Choose the files and what to do with them."
-msgstr ""
+msgstr "აირჩიეთ ფაილები და მოქმედება."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:58
 #: modules/johncms/downloads/templates/admin/files.twig:65
 #, php-format
 msgid "Select at most %d files."
-msgstr ""
+msgstr "აირჩიეთ მაქსიმუმ %d ფაილი."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:69
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:44
 msgid "Choose the section to move the file to."
-msgstr ""
+msgstr "აირჩიეთ განყოფილება, სადაც ფაილი უნდა გადავიდეს."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:75
 msgid "The chosen files are gone: somebody has deleted them."
-msgstr ""
+msgstr "არჩეული ფაილები აღარ არსებობს: ვიღაცამ ისინი წაშალა."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
 msgid "Accept the files"
-msgstr ""
+msgstr "ფაილების დამტკიცება"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
 msgid "Move the files"
-msgstr ""
+msgstr "ფაილების გადატანა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:121
 msgid "Delete the files"
-msgstr ""
+msgstr "ფაილების წაშლა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:138
 #: modules/johncms/downloads/templates/admin/files/results.twig:70
 msgid "Bulk actions"
-msgstr ""
+msgstr "ჯგუფური მოქმედებები"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
 #, php-format
 msgid "%d file is accepted."
 msgid_plural "%d files are accepted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "დამტკიცდა %d ფაილი."
+msgstr[1] "დამტკიცდა %d ფაილი."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:164
 #, php-format
 msgid "%d file is moved."
 msgid_plural "%d files are moved."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "გადატანილია %d ფაილი."
+msgstr[1] "გადატანილია %d ფაილი."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
 #, php-format
 msgid "%d file is deleted."
 msgid_plural "%d files are deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "წაიშალა %d ფაილი."
+msgstr[1] "წაიშალა %d ფაილი."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:170
 #, php-format
 msgid "%d file is left as it was."
 msgid_plural "%d files are left as they were."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "უცვლელად დარჩა %d ფაილი."
+msgstr[1] "უცვლელად დარჩა %d ფაილი."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
 msgid "The file is replaced."
-msgstr ""
+msgstr "ფაილი ჩანაცვლებულია."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:90
 #, php-format
 msgid "%d screenshot is attached."
 msgid_plural "%d screenshots are attached."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "დაერთო %d ეკრანის ანაბეჭდი."
+msgstr[1] "დაერთო %d ეკრანის ანაბეჭდი."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:113
 msgid "Delete file"
-msgstr ""
+msgstr "ფაილის წაშლა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
 msgid "This is the current directory"
-msgstr ""
+msgstr "ეს მიმდინარე საქაღალდეა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:50
 msgid "The file is missing on the disk, so it cannot be moved."
-msgstr ""
+msgstr "ფაილი დისკზე არ არის და მისი გადატანა შეუძლებელია."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:56
 #, php-format
 msgid "The file is moved to \"%s\"."
-msgstr ""
+msgstr "ფაილი გადავიდა განყოფილებაში „%s“."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:54
 #: modules/johncms/downloads/templates/admin/file.twig:52
 msgid "Move File"
-msgstr ""
+msgstr "ფაილის გადატანა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:67
 #: modules/johncms/downloads/templates/admin/maintenance.twig:94
 #: modules/johncms/downloads/templates/admin/maintenance.twig:98
 msgid "Remove missing files"
-msgstr ""
+msgstr "დაკარგული ფაილების ამოშლა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:78
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:133
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:43
 msgid "Maintenance"
-msgstr ""
+msgstr "ტექნიკური მომსახურება"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:98
 msgid "Database successfully updated"
-msgstr ""
+msgstr "მონაცემთა ბაზა განახლდა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:107
 msgid "Counters updated"
-msgstr ""
+msgstr "მრიცხველები განახლდა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
-msgstr ""
+msgstr "ფაილი „%s“ დამტკიცდა."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
-msgstr ""
+msgstr "ყველა ფაილის დამტკიცება"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:67
 msgid "All files approved"
-msgstr ""
+msgstr "ყველა ფაილი დამტკიცდა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:70
 msgid "The file is added."
-msgstr ""
+msgstr "ფაილი დაემატა."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:72
 #: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
 #: modules/johncms/downloads/templates/public/upload-result.twig:31
 msgid "Screenshot not attached"
-msgstr ""
+msgstr "ეკრანის ანაბეჭდი არ მიმაგრებულა"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
@@ -297,37 +297,37 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files/results.twig:42
 #: modules/johncms/downloads/templates/admin/files/results.twig:62
 msgid "Add file"
-msgstr ""
+msgstr "ფაილის დამატება"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:43
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:45
 msgid "Comments are disabled"
-msgstr ""
+msgstr "კომენტარები გამორთულია"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:59
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:26
 msgid "Review comments"
-msgstr ""
+msgstr "კომენტარების გადახედვა"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:37
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:26
 msgid "For registered users only"
-msgstr ""
+msgstr "მხოლოდ რეგისტრირებული მომხმარებლებისთვის"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:23
 msgid "Favorites"
-msgstr ""
+msgstr "რჩეულები"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:63
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:53
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:58
 msgid "The directory does not exist"
-msgstr ""
+msgstr "საქაღალდე არ არსებობს"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:70
 msgid "Access forbidden"
-msgstr ""
+msgstr "წვდომა აკრძალულია"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:80
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:99
@@ -336,48 +336,48 @@ msgstr ""
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:119
 #: modules/johncms/downloads/templates/public/index.twig:27
 msgid "Upload File"
-msgstr ""
+msgstr "ფაილის ატვირთვა"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:151
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:57
 msgid "Choose the file to upload."
-msgstr ""
+msgstr "აირჩიეთ ასატვირთი ფაილი."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:157
 #, php-format
 msgid "The file is larger than %d KB."
-msgstr ""
+msgstr "ფაილის ზომა აღემატება ზღვარს: %d KB."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:161
 msgid "Files of this type cannot be uploaded here."
-msgstr ""
+msgstr "აქ ამ ტიპის ფაილების ატვირთვა შეუძლებელია."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:189
 #: modules/johncms/downloads/src/Application/UseCases/CreateDownloadFileUseCase.php:37
 msgid "The file could not be saved. Try again."
-msgstr ""
+msgstr "ფაილი ვერ შეინახა. სცადეთ ხელახლა."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:237
 msgid "Upload file"
-msgstr ""
+msgstr "ფაილის ატვირთვა"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:241
 msgid "Back"
-msgstr ""
+msgstr "უკან"
 
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:70
 #: modules/johncms/downloads/src/Application/Controllers/LoadFileController.php:72
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:258
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:260
 msgid "File not found"
-msgstr ""
+msgstr "ფაილი ვერ მოიძებნა"
 
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:51
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:67
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:69
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
-msgstr ""
+msgstr "ახალი ფაილები"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:35
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:42
@@ -385,49 +385,49 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:19
 #: modules/johncms/downloads/templates/public/search.twig:29
 msgid "Search"
-msgstr ""
+msgstr "ძიება"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:58
 msgid "The query has to be from 2 to 64 characters long."
-msgstr ""
+msgstr "საძიებო ფრაზა 2-დან 64-მდე სიმბოლოს უნდა შეიცავდეს."
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:72
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "ძიების შედეგები: %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
 msgid "Most Commented"
-msgstr ""
+msgstr "ყველაზე მეტი კომენტარით"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:44
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:31
 msgid "Most Downloaded"
-msgstr ""
+msgstr "ყველაზე ხშირად ჩამოტვირთული"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:45
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:26
 msgid "Popular Files"
-msgstr ""
+msgstr "პოპულარული ფაილები"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:21
 msgid "Top Users"
-msgstr ""
+msgstr "წამყვანი მომხმარებლები"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:50
 msgid "User does not exists"
-msgstr ""
+msgstr "მომხმარებელი არ არსებობს"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:77
 msgid "User Files"
-msgstr ""
+msgstr "მომხმარებლის ფაილები"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:110
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:112
 msgid "The file is awaiting moderation"
-msgstr ""
+msgstr "ფაილი შემოწმებას ელოდება"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:209
 #: modules/johncms/downloads/src/Application/UseCases/ScanDownloadsDirectoryUseCase.php:130
@@ -435,66 +435,66 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/components/file-row.twig:31
 #: modules/johncms/downloads/templates/public/view.twig:117
 msgid "Download"
-msgstr ""
+msgstr "ჩამოტვირთვა"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:297
 msgid "Vote accepted"
-msgstr ""
+msgstr "ხმა მიღებულია"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is added to the favorites"
-msgstr ""
+msgstr "ფაილი რჩეულებში დაემატა"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is removed from the favorites"
-msgstr ""
+msgstr "ფაილი რჩეულებიდან ამოიშალა"
 
 #: modules/johncms/downloads/src/Application/Dashboard/DownloadsMetricsProvider.php:25
 msgid "files added today"
-msgstr ""
+msgstr "დღეს დამატებული ფაილები"
 
 #: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:35
 #: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:34
 msgid "Downloads on moderation"
-msgstr ""
+msgstr "შესამოწმებელი ჩამოტვირთვები"
 
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:25
 msgid "Downloads are closed"
-msgstr ""
+msgstr "ჩამოტვირთვები დახურულია"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
-msgstr ""
+msgstr "თარიღის მიხედვით"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by name"
-msgstr ""
+msgstr "სახელის მიხედვით"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:48
 msgid "Top level"
-msgstr ""
+msgstr "უმაღლესი დონე"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:94
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
 #: modules/johncms/downloads/templates/admin/files/results.twig:46
 msgid "Edit"
-msgstr ""
+msgstr "შეცვლა"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:96
 msgid "Add subsection"
-msgstr ""
+msgstr "ქვეგანყოფილების დამატება"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:99
 msgid "Up"
-msgstr ""
+msgstr "ზემოთ"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:102
 msgid "Down"
-msgstr ""
+msgstr "ქვემოთ"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:105
 msgid "Scan section"
-msgstr ""
+msgstr "განყოფილების სკანირება"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:56
@@ -508,7 +508,7 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files.twig:84
 #: modules/johncms/downloads/templates/admin/files/results.twig:74
 msgid "Delete"
-msgstr ""
+msgstr "წაშლა"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:41
 #: modules/johncms/downloads/templates/admin/category-form.twig:134
@@ -521,38 +521,38 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/top-files.twig:18
 #: modules/johncms/downloads/templates/public/user-files.twig:20
 msgid "Files"
-msgstr ""
+msgstr "ფაილები"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:51
 msgid "Open the downloads"
-msgstr ""
+msgstr "ჩამოტვირთვების გახსნა"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:58
 msgid "Manage folders and files"
-msgstr ""
+msgstr "საქაღალდეებისა და ფაილების მართვა"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:65
 msgid "Move a file to another folder"
-msgstr ""
+msgstr "ფაილის სხვა საქაღალდეში გადატანა"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:72
 msgid "Decide who may upload into a folder and in which formats"
-msgstr ""
+msgstr "განსაზღვრა, ვის შეუძლია საქაღალდეში ატვირთვა და რომელ ფორმატებში"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:78
 msgid "Read the comments of the files while they are switched off"
-msgstr ""
+msgstr "ფაილების კომენტარების კითხვა მათი გათიშვის დროსაც"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:129
 #: modules/johncms/downloads/templates/admin/file.twig:197
 #: modules/johncms/downloads/templates/admin/files/results.twig:97
 msgid "Author"
-msgstr ""
+msgstr "ავტორი"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:206
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:228
 msgid "Any"
-msgstr ""
+msgstr "ნებისმიერი"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:216
 #: modules/johncms/downloads/templates/admin/file-new.twig:105
@@ -561,24 +561,24 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files/results.twig:96
 #: modules/johncms/downloads/templates/admin/sections.twig:36
 msgid "Section"
-msgstr ""
+msgstr "განყოფილება"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:229
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Published"
-msgstr ""
+msgstr "გამოქვეყნებული"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:230
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:49
 #: modules/johncms/downloads/templates/admin/file.twig:199
 #: modules/johncms/downloads/templates/admin/files/results.twig:122
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "ელოდება შემოწმებას"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
-msgstr ""
+msgstr "სტატუსი"
 
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:74
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
@@ -586,261 +586,261 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files.twig:70
 #: modules/johncms/downloads/templates/admin/files/results.twig:72
 msgid "Accept"
-msgstr ""
+msgstr "დამტკიცება"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
-msgstr ""
+msgstr "არხები"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:39
 msgid "Sample rate"
-msgstr ""
+msgstr "დისკრეტიზაციის სიხშირე"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:40
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:71
 msgid "Bitrate"
-msgstr ""
+msgstr "ბიტური სიჩქარე"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:41
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:74
 msgid "Duration"
-msgstr ""
+msgstr "ხანგრძლივობა"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Artist"
-msgstr ""
+msgstr "შემსრულებელი"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Title"
-msgstr ""
+msgstr "სათაური"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Album"
-msgstr ""
+msgstr "ალბომი"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Genre"
-msgstr ""
+msgstr "ჟანრი"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Year"
-msgstr ""
+msgstr "წელი"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:65
 msgid "Codec"
-msgstr ""
+msgstr "კოდეკი"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:68
 msgid "Frame rate"
-msgstr ""
+msgstr "კადრების სიხშირე"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:77
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:92
 msgid "Resolution"
-msgstr ""
+msgstr "გარჩევადობა"
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:43
 #, php-format
 msgid "The file is larger than the server accepts (%s)."
-msgstr ""
+msgstr "ფაილი სერვერის მიერ დაშვებულ ზომაზე დიდია (%s)."
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:46
 msgid "The file did not arrive whole. Try again."
-msgstr ""
+msgstr "ფაილი სრულად არ მიღებულა. სცადეთ ხელახლა."
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:52
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:69
 msgid "Choose the section of the file."
-msgstr ""
+msgstr "აირჩიეთ ფაილის განყოფილება."
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:59
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:40
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:31
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:149
 msgid "You can write only the following extensions"
-msgstr ""
+msgstr "შეგიძლიათ მიუთითოთ მხოლოდ შემდეგი გაფართოებები"
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:64
 #: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:38
 msgid "Another file of this section already has this address."
-msgstr ""
+msgstr "ამ განყოფილების სხვა ფაილი უკვე იყენებს ამ მისამართს."
 
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:28
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:49
 msgid "File not attached"
-msgstr ""
+msgstr "ფაილი არ მიმაგრებულა"
 
 #: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php:35
 msgid "Before removing, delete subdirectories"
-msgstr ""
+msgstr "ამ საქაღალდის წაშლამდე წაშალეთ ქვესაქაღალდეები"
 
 #: modules/johncms/downloads/src/Application/UseCases/ManageAdditionalFileUseCase.php:36
 #: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:33
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "სავალდებულო ველები არ არის შევსებული"
 
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:42
 msgid "The file could not be replaced."
-msgstr ""
+msgstr "ფაილი ვერ ჩანაცვლდა."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:53
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "Only latin letters, digits, hyphens and underscores"
-msgstr ""
+msgstr "მხოლოდ ლათინური ასოები, ციფრები, დეფისები და ქვედა ტირეები"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:68
 msgid "A folder with this name already exists or cannot be created"
-msgstr ""
+msgstr "ამ სახელის საქაღალდე უკვე არსებობს ან მისი შექმნა შეუძლებელია"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:110
 msgid "This address belongs to a page of the downloads: choose another one."
-msgstr ""
+msgstr "ეს მისამართი ჩამოტვირთვების გვერდს ეკუთვნის. აირჩიეთ სხვა."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:114
 msgid "Another section in the same place already has this address."
-msgstr ""
+msgstr "ამავე ადგილას სხვა განყოფილება უკვე იყენებს ამ მისამართს."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:151
 msgid "List the extensions the members may upload"
-msgstr ""
+msgstr "ჩამოწერეთ გაფართოებები, რომელთა ატვირთვაც წევრებს შეუძლიათ"
 
 #: modules/johncms/downloads/src/Install/Installer.php:58
 msgid "Music"
-msgstr ""
+msgstr "მუსიკა"
 
 #: modules/johncms/downloads/src/Install/Installer.php:59
 msgid "Demo royalty-free audio tracks"
-msgstr ""
+msgstr "ჰონორარისგან თავისუფალი საჩვენებელი აუდიობილიკები"
 
 #: modules/johncms/downloads/src/Install/Installer.php:65
 msgid "Atmospheric instrumental track for videos and podcasts."
-msgstr ""
+msgstr "ატმოსფერული ინსტრუმენტული კომპოზიცია ვიდეოებისა და პოდკასტებისთვის."
 
 #: modules/johncms/downloads/src/Install/Installer.php:73
 msgid "Energetic chiptune track, a great fit for game projects."
-msgstr ""
+msgstr "ენერგიული ჩიპტიუნის კომპოზიცია, რომელიც კარგად ერგება თამაშის პროექტებს."
 
 #: modules/johncms/downloads/src/Install/Installer.php:81
 msgid "Calm background music for streams and videos."
-msgstr ""
+msgstr "მშვიდი ფონური მუსიკა პირდაპირი ეთერებისა და ვიდეოებისთვის."
 
 #: modules/johncms/downloads/src/Install/Installer.php:91
 msgid "Video"
-msgstr ""
+msgstr "ვიდეო"
 
 #: modules/johncms/downloads/src/Install/Installer.php:92
 msgid "Demo video clips"
-msgstr ""
+msgstr "საჩვენებელი ვიდეოკლიპები"
 
 #: modules/johncms/downloads/src/Install/Installer.php:97
 msgid "Hornbill in the jungle"
-msgstr ""
+msgstr "რქაცხვირა ჯუნგლებში"
 
 #: modules/johncms/downloads/src/Install/Installer.php:98
 msgid "A short clip of a great hornbill against a tropical forest."
-msgstr ""
+msgstr "დიდი რქაცხვირას მოკლე კლიპი ტროპიკული ტყის ფონზე."
 
 #: modules/johncms/downloads/src/Install/Installer.php:105
 msgid "Mountain under storm clouds"
-msgstr ""
+msgstr "მთა ავდრის ღრუბლების ქვეშ"
 
 #: modules/johncms/downloads/src/Install/Installer.php:106
 msgid "A lone mountain on a green plain under heavy storm clouds."
-msgstr ""
+msgstr "განმარტოებული მთა მწვანე ვაკეზე, მუქი ავდრის ღრუბლების ქვეშ."
 
 #: modules/johncms/downloads/src/Install/Installer.php:113
 msgid "Snowstorm in the mountains"
-msgstr ""
+msgstr "ქარბუქი მთებში"
 
 #: modules/johncms/downloads/src/Install/Installer.php:114
 msgid "Snow-covered mountain slopes swept by a strong wind."
-msgstr ""
+msgstr "ძლიერი ქარისგან გადაქროლილი თოვლიანი მთის ფერდობები."
 
 #: modules/johncms/downloads/src/Install/Installer.php:124
 msgid "Images"
-msgstr ""
+msgstr "სურათები"
 
 #: modules/johncms/downloads/src/Install/Installer.php:125
 msgid "Demo photos"
-msgstr ""
+msgstr "საჩვენებელი ფოტოები"
 
 #: modules/johncms/downloads/src/Install/Installer.php:130
 msgid "Mountain lake"
-msgstr ""
+msgstr "მთის ტბა"
 
 #: modules/johncms/downloads/src/Install/Installer.php:131
 msgid "A calm lake surrounded by mountains."
-msgstr ""
+msgstr "მთებით გარშემორტყმული მშვიდი ტბა."
 
 #: modules/johncms/downloads/src/Install/Installer.php:138
 msgid "Grasshopper"
-msgstr ""
+msgstr "კალია"
 
 #: modules/johncms/downloads/src/Install/Installer.php:139
 msgid "A macro photo of a grasshopper on a plant."
-msgstr ""
+msgstr "მცენარეზე მჯდომი კალიის მაკროფოტო."
 
 #: modules/johncms/downloads/src/Install/Installer.php:146
 msgid "Rooster"
-msgstr ""
+msgstr "მამალი"
 
 #: modules/johncms/downloads/src/Install/Installer.php:147
 msgid "A bright rooster in close-up."
-msgstr ""
+msgstr "ფერადი მამალი ახლო ხედით."
 
 #: modules/johncms/downloads/src/Install/Installer.php:154
 msgid "Green-veined white butterfly"
-msgstr ""
+msgstr "მწვანეძარღვიანი თეთრი პეპელა"
 
 #: modules/johncms/downloads/src/Install/Installer.php:155
 msgid "A green-veined white butterfly on a flower."
-msgstr ""
+msgstr "მწვანეძარღვიანი თეთრი პეპელა ყვავილზე."
 
 #: modules/johncms/downloads/src/Install/Installer.php:162
 msgid "Bird chick"
-msgstr ""
+msgstr "ბარტყი"
 
 #: modules/johncms/downloads/src/Install/Installer.php:163
 msgid "A tiny bird chick in the grass."
-msgstr ""
+msgstr "ციცქნა ბარტყი ბალახში."
 
 #: modules/johncms/downloads/src/Install/Installer.php:170
 msgid "Squirrel"
-msgstr ""
+msgstr "ციყვი"
 
 #: modules/johncms/downloads/src/Install/Installer.php:171
 msgid "A red squirrel on a tree branch."
-msgstr ""
+msgstr "წითური ციყვი ხის ტოტზე."
 
 #: modules/johncms/downloads/src/Install/Installer.php:181
 msgid "Documents"
-msgstr ""
+msgstr "დოკუმენტები"
 
 #: modules/johncms/downloads/src/Install/Installer.php:182
 msgid "Demo documents and archives"
-msgstr ""
+msgstr "საჩვენებელი დოკუმენტები და არქივები"
 
 #: modules/johncms/downloads/src/Install/Installer.php:187
 msgid "Text document"
-msgstr ""
+msgstr "ტექსტური დოკუმენტი"
 
 #: modules/johncms/downloads/src/Install/Installer.php:188
 msgid "An example of a plain text file."
-msgstr ""
+msgstr "ჩვეულებრივი ტექსტური ფაილის მაგალითი."
 
 #: modules/johncms/downloads/src/Install/Installer.php:195
 msgid "File archive"
-msgstr ""
+msgstr "ფაილების არქივი"
 
 #: modules/johncms/downloads/src/Install/Installer.php:196
 msgid "An example ZIP archive with nested files."
-msgstr ""
+msgstr "ZIP არქივის მაგალითი ჩადგმული ფაილებით."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:12
 msgid "%d file waiting for a moderator is published at once."
 msgid_plural "%d files waiting for a moderator are published at once."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "შემოწმების მომლოდინე %d ფაილი დაუყოვნებლივ გამოქვეყნდება."
+msgstr[1] "შემოწმების მომლოდინე %d ფაილი დაუყოვნებლივ გამოქვეყნდება."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:15
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
@@ -852,64 +852,64 @@ msgstr[1] ""
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:18
 #: modules/johncms/downloads/templates/public/upload.twig:80
 msgid "Cancel"
-msgstr ""
+msgstr "გაუქმება"
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:18
 #: modules/johncms/downloads/templates/admin/files/results.twig:25
 msgid "Accept all"
-msgstr ""
+msgstr "ყველას დამტკიცება"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:36
 msgid "The files will be published. Those already published are left as they are."
-msgstr ""
+msgstr "ფაილები გამოქვეყნდება. უკვე გამოქვეყნებული ფაილები უცვლელად დარჩება."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
-msgstr ""
+msgstr "ფაილები დამატებით ფაილებთან ერთად გადავა განყოფილებაში „%s“."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:40
 msgid "The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "ფაილები, მათი დამატებითი ფაილები, ეკრანის ანაბეჭდები, კომენტარები და სანიშნეები წაიშლება. ამ მოქმედების გაუქმება შეუძლებელია."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
 msgid "Chosen files: %d"
-msgstr ""
+msgstr "არჩეული ფაილები: %d"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
 msgid "Close"
-msgstr ""
+msgstr "დახურვა"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
 #: modules/johncms/downloads/templates/admin/file-move.twig:37
 #: modules/johncms/downloads/templates/admin/files/results.twig:73
 msgid "Move"
-msgstr ""
+msgstr "გადატანა"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:33
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "განყოფილება ვერ შეინახა. შეამოწმეთ ქვემოთ მონიშნული ველები."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:44
 msgid "Title to display"
-msgstr ""
+msgstr "საჩვენებელი სათაური"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:48
 msgid "Left empty, the section is shown under the name of its folder."
-msgstr ""
+msgstr "თუ ველი ცარიელია, განყოფილება საქაღალდის სახელით გამოჩნდება."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:52
 #: modules/johncms/downloads/templates/admin/file-new.twig:56
 #: modules/johncms/downloads/templates/admin/file.twig:108
 msgid "Address"
-msgstr ""
+msgstr "მისამართი"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:63
 msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr ""
+msgstr "განყოფილების მისამართის ნაწილი საიტზე: ლათინური ასოები, ციფრები და დეფისები. სათაურთან დაკავშირებისას სათაურიდან იქმნება."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:64
 msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working."
-msgstr ""
+msgstr "განყოფილების მისამართის ნაწილი საიტზე: ლათინური ასოები, ციფრები და დეფისები. მისი შეცვლისას ქვეგანყოფილებებისა და ფაილების მისამართებიც იცვლება და ძველი ბმულები აღარ იმუშავებს."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:67
 #: modules/johncms/downloads/templates/admin/file-new.twig:75
@@ -917,15 +917,15 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/upload.twig:71
 #: modules/johncms/downloads/templates/public/view.twig:71
 msgid "Description"
-msgstr ""
+msgstr "აღწერა"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
-msgstr ""
+msgstr "წევრების ატვირთვები"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:83
 msgid "Allow users to upload files"
-msgstr ""
+msgstr "მომხმარებლებისთვის ფაილების ატვირთვის უფლების მიცემა"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:86
 #: modules/johncms/downloads/templates/admin/file-new.twig:42
@@ -933,119 +933,119 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:232
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Allowed extensions"
-msgstr ""
+msgstr "დაშვებული გაფართოებები"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:89
 msgid "Separated by commas, from these: %s"
-msgstr ""
+msgstr "აირჩიეთ ამ სიიდან და გამოყავით მძიმეებით: %s"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:101
 msgid "Place in the tree"
-msgstr ""
+msgstr "ადგილი განყოფილებების სტრუქტურაში"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:105
 msgid "Parent section"
-msgstr ""
+msgstr "მშობელი განყოფილება"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:114
 msgid "Folder name"
-msgstr ""
+msgstr "საქაღალდის სახელი"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "The folder and the parent cannot be changed later."
-msgstr ""
+msgstr "საქაღალდისა და მშობელი განყოფილების მოგვიანებით შეცვლა შეუძლებელია."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:127
 msgid "About the section"
-msgstr ""
+msgstr "განყოფილების შესახებ"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:132
 msgid "Folder"
-msgstr ""
+msgstr "საქაღალდე"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:133
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Subsections"
-msgstr ""
+msgstr "ქვეგანყოფილებები"
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:13
 msgid "The records of all files and folders missing on disk are deleted throughout Downloads, together with their comments and bookmarks. This cannot be undone."
-msgstr ""
+msgstr "ჩამოტვირთვებიდან წაიშლება დისკზე დაკარგული ყველა ფაილისა და საქაღალდის ჩანაწერი, შესაბამის კომენტარებსა და სანიშნეებთან ერთად. ამ მოქმედების გაუქმება შეუძლებელია."
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:19
 msgid "Remove"
-msgstr ""
+msgstr "ამოშლა"
 
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:13
 msgid "The additional file will be deleted from the disk. This cannot be undone."
-msgstr ""
+msgstr "დამატებითი ფაილი დისკიდან წაიშლება. ამ მოქმედების გაუქმება შეუძლებელია."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:31
 msgid "It holds %d subsection: delete it first."
 msgid_plural "It holds %d subsections: delete them first."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "შეიცავს %d ქვეგანყოფილებას. ჯერ ქვეგანყოფილება წაშალეთ."
+msgstr[1] "შეიცავს %d ქვეგანყოფილებას. ჯერ ქვეგანყოფილებები წაშალეთ."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:35
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
 msgid_plural "Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "მასთან ერთად წაიშლება %d ფაილი, მისი კომენტარები და ეკრანის ანაბეჭდები. ამ მოქმედების გაუქმება შეუძლებელია."
+msgstr[1] "მასთან ერთად წაიშლება %d ფაილი, მათი კომენტარები და ეკრანის ანაბეჭდები. ამ მოქმედების გაუქმება შეუძლებელია."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:38
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "განყოფილება ცარიელია. ამ მოქმედების გაუქმება შეუძლებელია."
 
 #: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:13
 msgid "The file, its additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "ფაილი, მისი დამატებითი ფაილები, ეკრანის ანაბეჭდები, კომენტარები და სანიშნეები წაიშლება. ამ მოქმედების გაუქმება შეუძლებელია."
 
 #: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:13
 msgid "The screenshot will be deleted. This cannot be undone."
-msgstr ""
+msgstr "ეკრანის ანაბეჭდი წაიშლება. ამ მოქმედების გაუქმება შეუძლებელია."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:24
 msgid "The file “%s” is in the section “%s”."
-msgstr ""
+msgstr "ფაილი „%s“ განყოფილებაშია „%s“."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:26
 #: modules/johncms/downloads/templates/admin/files.twig:74
 #: modules/johncms/downloads/templates/admin/files/results.twig:79
 msgid "Move to"
-msgstr ""
+msgstr "გადატანა აქ"
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:28
 #: modules/johncms/downloads/templates/admin/file-new.twig:110
 msgid "Choose the section"
-msgstr ""
+msgstr "განყოფილების არჩევა"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:23
 msgid "The file is not added: check the fields marked below."
-msgstr ""
+msgstr "ფაილი ვერ დაემატა. შეამოწმეთ ქვემოთ მონიშნული ველები."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:36
 #: modules/johncms/downloads/templates/admin/file.twig:134
 #: modules/johncms/downloads/templates/admin/files/results.twig:95
 #: modules/johncms/downloads/templates/public/upload.twig:39
 msgid "File"
-msgstr ""
+msgstr "ფაილი"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:40
 msgid "Drop the file here"
-msgstr ""
+msgstr "ჩააგდეთ ფაილი აქ"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:50
 #: modules/johncms/downloads/templates/admin/file.twig:104
 msgid "Name for display"
-msgstr ""
+msgstr "საჩვენებელი სახელი"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:53
 msgid "Left empty, it is the name of the file without its extension."
-msgstr ""
+msgstr "თუ ველი ცარიელია, გამოჩნდება ფაილის სახელი გაფართოების გარეშე."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:66
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr ""
+msgstr "მისამართის ნაწილი საიტზე ფაილის ნომრის წინ: ლათინური ასოები, ციფრები და დეფისები. სათაურთან დაკავშირებისას სათაურიდან იქმნება."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:69
 #: modules/johncms/downloads/templates/admin/file.twig:120
@@ -1053,110 +1053,110 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "Link text"
-msgstr ""
+msgstr "ბმულის ტექსტი"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:72
 #: modules/johncms/downloads/templates/admin/file.twig:122
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
-msgstr ""
+msgstr "ჩამოტვირთვის ღილაკის ტექსტი, მაგალითად, „WinAMP v1.10.233“. ცარიელი ველის შემთხვევაში გამოჩნდება „ჩამოტვირთვა“."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:84
 #: modules/johncms/downloads/templates/admin/file.twig:150
 #: modules/johncms/downloads/templates/public/view.twig:79
 msgid "Screenshots"
-msgstr ""
+msgstr "ეკრანის ანაბეჭდები"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:89
 #: modules/johncms/downloads/templates/admin/file.twig:169
 msgid "Add screenshots"
-msgstr ""
+msgstr "ეკრანის ანაბეჭდების დამატება"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:94
 #: modules/johncms/downloads/templates/admin/file.twig:174
 msgid "Drop the pictures here"
-msgstr ""
+msgstr "ჩააგდეთ სურათები აქ"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:95
 msgid "Optional. They are attached when the file is added."
-msgstr ""
+msgstr "არასავალდებულოა. ფაილის დამატებისას სურათები მას დაერთვება."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:116
 msgid "The file is published at once: the upload rules of the section are for the members."
-msgstr ""
+msgstr "ფაილი დაუყოვნებლივ გამოქვეყნდება. განყოფილების ატვირთვის წესები წევრებს ეხებათ."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:17
 #: modules/johncms/downloads/templates/admin/file.twig:42
 msgid "Up to %s per file."
-msgstr ""
+msgstr "მაქსიმუმ %s თითო ფაილზე."
 
 #: modules/johncms/downloads/templates/admin/file.twig:74
 msgid "Saved all the same:"
-msgstr ""
+msgstr "მაინც შენახულია:"
 
 #: modules/johncms/downloads/templates/admin/file.twig:79
 msgid "The file is missing on the disk: the visitors cannot download it."
-msgstr ""
+msgstr "ფაილი დისკზე არ არის. ვიზიტორები მას ვერ ჩამოტვირთავენ."
 
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
-msgstr ""
+msgstr "ფაილი შემოწმებას ელოდება. ვიზიტორები მას ჯერ ვერ ხედავენ."
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
-msgstr ""
+msgstr "მისამართის ნაწილი საიტზე ფაილის ნომრის წინ: ლათინური ასოები, ციფრები და დეფისები. მისი შეცვლისას ძველი ბმულები აღარ იმუშავებს."
 
 #: modules/johncms/downloads/templates/admin/file.twig:139
 msgid "Replace the file"
-msgstr ""
+msgstr "ფაილის ჩანაცვლება"
 
 #: modules/johncms/downloads/templates/admin/file.twig:143
 msgid "Drop the new version here"
-msgstr ""
+msgstr "ჩააგდეთ ახალი ვერსია აქ"
 
 #: modules/johncms/downloads/templates/admin/file.twig:144
 msgid "The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk."
-msgstr ""
+msgstr "ჩამოტვირთვების რაოდენობა, რეიტინგი, კომენტარები და ეკრანის ანაბეჭდები დარჩება. ძველი ფაილი დისკიდან წაიშლება."
 
 #: modules/johncms/downloads/templates/admin/file.twig:175
 msgid "They are attached when the file is saved."
-msgstr ""
+msgstr "სურათები ფაილის შენახვისას დაერთვება."
 
 #: modules/johncms/downloads/templates/admin/file.twig:195
 msgid "Name on disk"
-msgstr ""
+msgstr "სახელი დისკზე"
 
 #: modules/johncms/downloads/templates/admin/file.twig:198
 #: modules/johncms/downloads/templates/admin/files/results.twig:98
 msgid "Size"
-msgstr ""
+msgstr "ზომა"
 
 #: modules/johncms/downloads/templates/admin/file.twig:200
 #: modules/johncms/downloads/templates/admin/maintenance.twig:37
 msgid "Added"
-msgstr ""
+msgstr "დამატებულია"
 
 #: modules/johncms/downloads/templates/admin/file.twig:201
 #: modules/johncms/downloads/templates/admin/files/results.twig:99
 msgctxt "column"
 msgid "Downloads"
-msgstr ""
+msgstr "ჩამოტვირთვები"
 
 #: modules/johncms/downloads/templates/admin/file.twig:202
 #: modules/johncms/downloads/templates/public/view.twig:178
 msgid "Rating"
-msgstr ""
+msgstr "რეიტინგი"
 
 #: modules/johncms/downloads/templates/admin/file.twig:203
 #: modules/johncms/downloads/templates/admin/settings.twig:25
 #: modules/johncms/downloads/templates/public/components/file-row.twig:22
 #: modules/johncms/downloads/templates/public/view.twig:169
 msgid "Comments"
-msgstr ""
+msgstr "კომენტარები"
 
 #: modules/johncms/downloads/templates/admin/file.twig:209
 #: modules/johncms/downloads/templates/public/view.twig:132
 msgid "Additional files"
-msgstr ""
+msgstr "დამატებითი ფაილები"
 
 #: modules/johncms/downloads/templates/admin/file.twig:218
 #: modules/johncms/downloads/templates/admin/files/results.twig:101
@@ -1164,482 +1164,482 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/sections.twig:38
 #: modules/johncms/downloads/templates/admin/sections.twig:63
 msgid "Actions"
-msgstr ""
+msgstr "მოქმედებები"
 
 #: modules/johncms/downloads/templates/admin/file.twig:219
 msgid "Rename"
-msgstr ""
+msgstr "სახელის შეცვლა"
 
 #: modules/johncms/downloads/templates/admin/file.twig:230
 msgid "Select File"
-msgstr ""
+msgstr "ფაილის არჩევა"
 
 #: modules/johncms/downloads/templates/admin/file.twig:237
 msgid "What the link to this file says on the page of the file; its name if left empty."
-msgstr ""
+msgstr "ამ დამატებითი ფაილის ბმულის ტექსტი ფაილის გვერდზე. ცარიელი ველის შემთხვევაში გამოჩნდება ფაილის სახელი."
 
 #: modules/johncms/downloads/templates/admin/file.twig:241
 msgid "Attach"
-msgstr ""
+msgstr "დართვა"
 
 #: modules/johncms/downloads/templates/admin/files.twig:45
 msgid "Search files"
-msgstr ""
+msgstr "ფაილების ძიება"
 
 #: modules/johncms/downloads/templates/admin/files.twig:46
 msgid "Title, name on disk or ID"
-msgstr ""
+msgstr "სათაური, სახელი დისკზე ან ID"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "Selected: %d"
-msgstr ""
+msgstr "არჩეულია: %d"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "%d not shown"
-msgstr ""
+msgstr "არ ჩანს %d"
 
 #: modules/johncms/downloads/templates/admin/files.twig:87
 msgid "Clear selection"
-msgstr ""
+msgstr "არჩევანის გასუფთავება"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:21
 msgid "%s file is waiting for moderation."
 msgid_plural "%s files are waiting for moderation."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "შემოწმებას ელოდება %s ფაილი."
+msgstr[1] "შემოწმებას ელოდება %s ფაილი."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:28
 msgid "Show them"
-msgstr ""
+msgstr "ჩვენება"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:56
 msgid "No files found"
-msgstr ""
+msgstr "ფაილები ვერ მოიძებნა"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:57
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "შეცვალეთ საძიებო ფრაზა ან გაასუფთავეთ ფილტრები."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:85
 msgid "Continue"
-msgstr ""
+msgstr "გაგრძელება"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:92
 msgid "Select all files on this page"
-msgstr ""
+msgstr "ამ გვერდზე ყველა ფაილის არჩევა"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:93
 msgid "Select files"
-msgstr ""
+msgstr "ფაილების არჩევა"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:100
 msgid "Date"
-msgstr ""
+msgstr "თარიღი"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:108
 msgid "Select file: %s"
-msgstr ""
+msgstr "ფაილის არჩევა: %s"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:129
 msgid "%s download"
 msgid_plural "%s downloads"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ჩამოტვირთვა"
+msgstr[1] "%s ჩამოტვირთვა"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:41
 msgid "Categories"
-msgstr ""
+msgstr "კატეგორიები"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:43
 msgid "Additional Files"
-msgstr ""
+msgstr "დამატებითი ფაილები"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:54
 msgid "Scan the downloads directory"
-msgstr ""
+msgstr "ჩამოტვირთვების საქაღალდის სკანირება"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:57
 msgid "New files and folders found on disk are added to the downloads. Every option goes into the subfolders too."
-msgstr ""
+msgstr "დისკზე აღმოჩენილი ახალი ფაილები და საქაღალდეები ჩამოტვირთვებს დაემატება. ყველა ვარიანტი ქვესაქაღალდეებსაც შეამოწმებს."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:61
 msgid "This folder"
-msgstr ""
+msgstr "ეს საქაღალდე"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:62
 msgid "This folder, with the screenshots and descriptions lying next to the files"
-msgstr ""
+msgstr "ეს საქაღალდე, ფაილების გვერდით შენახული ეკრანის ანაბეჭდებითა და აღწერებით"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:64
 #: modules/johncms/downloads/templates/admin/maintenance.twig:67
 msgid "Entire Downloads"
-msgstr ""
+msgstr "ყველა ჩამოტვირთვა"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:69
 msgid "To scan one section, open it from its menu in the tree of the downloads."
-msgstr ""
+msgstr "ერთი განყოფილების სკანირებისთვის გახსენით ის ჩამოტვირთვების სტრუქტურაში არსებული მენიუდან."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:79
 #: modules/johncms/downloads/templates/admin/maintenance.twig:86
 msgid "Update counters"
-msgstr ""
+msgstr "მრიცხველების განახლება"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:82
 msgid "The numbers of files shown beside the sections are counted again."
-msgstr ""
+msgstr "განყოფილებების გვერდით ნაჩვენები ფაილების რაოდენობა ხელახლა დაითვლება."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:97
 msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
-msgstr ""
+msgstr "დისკიდან წაშლილი ფაილებისა და საქაღალდეების ჩანაწერები მთელი ჩამოტვირთვების განყოფილებიდან ამოიშლება."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
 msgid "What the link to this file says on the page of the file."
-msgstr ""
+msgstr "ამ ფაილის ბმულის ტექსტი ფაილის გვერდზე."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:21
 msgid "Save"
-msgstr ""
+msgstr "შენახვა"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:28
 msgid "The downloads have no sections yet"
-msgstr ""
+msgstr "ჩამოტვირთვებში განყოფილებები ჯერ არ არის"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:29
 msgid "Add a section: the files of the downloads go into it."
-msgstr ""
+msgstr "დაამატეთ განყოფილება ჩამოსატვირთი ფაილების განსათავსებლად."
 
 #: modules/johncms/downloads/templates/admin/sections.twig:50
 msgid "Members upload"
-msgstr ""
+msgstr "წევრებს შეუძლიათ ატვირთვა"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:59
 msgid "%s file"
 msgid_plural "%s files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ფაილი"
+msgstr[1] "%s ფაილი"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:31
 msgid "Comments in the downloads"
-msgstr ""
+msgstr "ჩამოტვირთვების კომენტარები"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
-msgstr ""
+msgstr "გათიშვისას ფაილების კომენტარებს მხოლოდ ის მომხმარებლები დაინახავენ, რომელთა როლსაც გათიშული კომენტარების ნახვის უფლება აქვს."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"
-msgstr ""
+msgstr "კომენტარები ჯერ არ არის"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:17
 msgid "The comments on the files will appear here."
-msgstr ""
+msgstr "ფაილების კომენტარები აქ გამოჩნდება."
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:15
 msgid "updated %s"
-msgstr ""
+msgstr "განახლდა: %s"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:17
 msgid "Collections"
-msgstr ""
+msgstr "კოლექციები"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:20
 #: modules/johncms/downloads/templates/public/top-files.twig:19
 msgid "Top Files"
-msgstr ""
+msgstr "პოპულარული ფაილები"
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:13
 msgid "New"
-msgstr ""
+msgstr "ახალი"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
-msgstr ""
+msgstr "გადავიტანოთ ფაილი?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the section “%s”."
-msgstr ""
+msgstr "ფაილი „%s“ გადავიდა განყოფილებაში „%s“."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the opened section."
-msgstr ""
+msgstr "ფაილი „%s“ გახსნილ განყოფილებაში გადავიდა."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"
-msgstr ""
+msgstr "ფაილის გადატანა"
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:11
 msgid "Online"
-msgstr ""
+msgstr "ონლაინ"
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:20
 #: modules/johncms/downloads/templates/public/index.twig:49
 msgid "%d file"
 msgid_plural "%d files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ფაილი"
+msgstr[1] "%d ფაილი"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
-msgstr ""
+msgstr "რჩეულების სია ცარიელია"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "Add a file from its page to find it here."
-msgstr ""
+msgstr "დაამატეთ ფაილი რჩეულებში მისი გვერდიდან, რომ აქ იპოვოთ."
 
 #: modules/johncms/downloads/templates/public/index.twig:32
 #: modules/johncms/downloads/templates/public/view.twig:216
 msgid "Manage in the panel"
-msgstr ""
+msgstr "პანელში მართვა"
 
 #: modules/johncms/downloads/templates/public/index.twig:40
 msgid "Browse the catalogue and download the files you need."
-msgstr ""
+msgstr "დაათვალიერეთ კატალოგი და ჩამოტვირთეთ სასურველი ფაილები."
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d subsection"
 msgid_plural "%d subsections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ქვეგანყოფილება"
+msgstr[1] "%d ქვეგანყოფილება"
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d განყოფილება"
+msgstr[1] "%d განყოფილება"
 
 #: modules/johncms/downloads/templates/public/index.twig:85
 msgid "Sorting"
-msgstr ""
+msgstr "დალაგება"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "ascending"
-msgstr ""
+msgstr "ზრდადობით"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "descending"
-msgstr ""
+msgstr "კლებადობით"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in descending order"
-msgstr ""
+msgstr "კლებადობით დალაგება"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in ascending order"
-msgstr ""
+msgstr "ზრდადობით დალაგება"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "The section is empty"
-msgstr ""
+msgstr "განყოფილება ცარიელია"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "Files of the section will appear here."
-msgstr ""
+msgstr "განყოფილების ფაილები აქ გამოჩნდება."
 
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
 #: modules/johncms/downloads/templates/public/view.twig:27
 msgid "In the section"
-msgstr ""
+msgstr "განყოფილებაში"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "No new files"
-msgstr ""
+msgstr "ახალი ფაილები არ არის"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "Files added in the last three days appear here."
-msgstr ""
+msgstr "ბოლო სამ დღეში დამატებული ფაილები აქ ჩანს."
 
 #: modules/johncms/downloads/templates/public/search.twig:27
 msgid "Search query"
-msgstr ""
+msgstr "საძიებო ფრაზა"
 
 #: modules/johncms/downloads/templates/public/search.twig:35
 msgid "Search in description"
-msgstr ""
+msgstr "აღწერაში ძიება"
 
 #: modules/johncms/downloads/templates/public/search.twig:44
 msgid "Found"
-msgstr ""
+msgstr "მოიძებნა"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Nothing found"
-msgstr ""
+msgstr "ვერაფერი მოიძებნა"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Try another word or search in the descriptions too."
-msgstr ""
+msgstr "სცადეთ სხვა სიტყვა ან მოძებნეთ აღწერებშიც."
 
 #: modules/johncms/downloads/templates/public/search.twig:47
 msgid "New Search"
-msgstr ""
+msgstr "ახალი ძიება"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "Search the files"
-msgstr ""
+msgstr "ფაილების ძიება"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "By the name of a file, without regard to case; from 2 to 64 characters."
-msgstr ""
+msgstr "მოძებნეთ ფაილის სახელით, ასოთა რეგისტრის მიუხედავად. შეიყვანეთ 2-დან 64-მდე სიმბოლო."
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "List is empty"
-msgstr ""
+msgstr "სია ცარიელია"
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 msgid "The top fills up as files are downloaded."
-msgstr ""
+msgstr "პოპულარული ფაილების სია ჩამოტვირთვების მიხედვით შეივსება."
 
 #: modules/johncms/downloads/templates/public/top-users.twig:18
 msgid "Users"
-msgstr ""
+msgstr "მომხმარებლები"
 
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "Users who upload files appear here."
-msgstr ""
+msgstr "აქ ჩანს მომხმარებლები, რომლებიც ფაილებს ტვირთავენ."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:21
 msgid "File “%s” is uploaded"
-msgstr ""
+msgstr "ფაილი „%s“ აიტვირთა"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:24
 msgid "It appears in the downloads once a moderator accepts it."
-msgstr ""
+msgstr "ფაილი ჩამოტვირთვებში მოდერატორის დამტკიცების შემდეგ გამოჩნდება."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:26
 msgid "It is already in the section “%s”."
-msgstr ""
+msgstr "ის უკვე განყოფილებაშია „%s“."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:29
 msgid "Screenshot is attached"
-msgstr ""
+msgstr "ეკრანის ანაბეჭდი მიმაგრებულია"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:42
 msgid "Upload more"
-msgstr ""
+msgstr "მეტის ატვირთვა"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:44
 msgid "Open the file"
-msgstr ""
+msgstr "ფაილის გახსნა"
 
 #: modules/johncms/downloads/templates/public/upload.twig:33
 msgid "Choose the file again: the browser does not keep it after an error."
-msgstr ""
+msgstr "ხელახლა აირჩიეთ ფაილი: შეცდომის შემდეგ ბრაუზერი მას არ ინახავს."
 
 #: modules/johncms/downloads/templates/public/upload.twig:42
 msgid "Choose file"
-msgstr ""
+msgstr "ფაილის არჩევა"
 
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Up to %d KB."
-msgstr ""
+msgstr "მაქსიმუმ %d KB."
 
 #: modules/johncms/downloads/templates/public/upload.twig:52
 msgid "A moderator checks the file before it appears in the downloads."
-msgstr ""
+msgstr "ფაილი ჩამოტვირთვებში გამოჩენამდე მოდერატორმა უნდა შეამოწმოს."
 
 #: modules/johncms/downloads/templates/public/upload.twig:57
 msgid "Names"
-msgstr ""
+msgstr "სახელები"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "File Name"
-msgstr ""
+msgstr "ფაილის სახელი"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "The title on the site; the name of the file if left empty. Up to 200 characters."
-msgstr ""
+msgstr "საიტზე საჩვენებელი სათაური. ცარიელი ველის შემთხვევაში გამოიყენება ფაილის სახელი. მაქსიმუმ 200 სიმბოლო."
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "Save as"
-msgstr ""
+msgstr "შენახვა სახელით"
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
-msgstr ""
+msgstr "ფაილის სახელი დისკზე, გაფართოების გარეშე. ცარიელი ველის შემთხვევაში გამოიყენება ორიგინალური სახელი. მაქსიმუმ 100 სიმბოლო."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
-msgstr ""
+msgstr "ჩამოტვირთვის ღილაკის ტექსტი, მაგალითად, „WinAMP v1.10.233“. ცარიელი ველის შემთხვევაში გამოჩნდება „ჩამოტვირთვა“. მაქსიმუმ 200 სიმბოლო."
 
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
-msgstr ""
+msgstr "ეკრანის ანაბეჭდი და აღწერა"
 
 #: modules/johncms/downloads/templates/public/upload.twig:66
 msgid "Choose screenshot"
-msgstr ""
+msgstr "ეკრანის ანაბეჭდის არჩევა"
 
 #: modules/johncms/downloads/templates/public/upload.twig:68
 msgid "Optional. More screenshots can be added on the page of the file."
-msgstr ""
+msgstr "არასავალდებულოა. მეტი ეკრანის ანაბეჭდის დამატება ფაილის გვერდიდან შეგიძლიათ."
 
 #: modules/johncms/downloads/templates/public/upload.twig:83
 msgid "Upload"
-msgstr ""
+msgstr "ატვირთვა"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "No files yet"
-msgstr ""
+msgstr "ფაილები ჯერ არ არის"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "Files this user uploads appear here."
-msgstr ""
+msgstr "ამ მომხმარებლის ატვირთული ფაილები აქ გამოჩნდება."
 
 #: modules/johncms/downloads/templates/public/view.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "გამოქვეყნდა: %s"
 
 #: modules/johncms/downloads/templates/public/view.twig:37
 msgid "Awaiting moderation"
-msgstr ""
+msgstr "ელოდება შემოწმებას"
 
 #: modules/johncms/downloads/templates/public/view.twig:81
 msgid "Manage"
-msgstr ""
+msgstr "მართვა"
 
 #: modules/johncms/downloads/templates/public/view.twig:86
 #: modules/johncms/downloads/templates/public/view.twig:87
 msgid "Screenshot:"
-msgstr ""
+msgstr "ეკრანის ანაბეჭდი:"
 
 #: modules/johncms/downloads/templates/public/view.twig:97
 msgid "File properties"
-msgstr ""
+msgstr "ფაილის თვისებები"
 
 #: modules/johncms/downloads/templates/public/view.twig:141
 msgid "One more file"
 msgid_plural "%d more files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "კიდევ ერთი ფაილი"
+msgstr[1] "კიდევ %d ფაილი"
 
 #: modules/johncms/downloads/templates/public/view.twig:162
 msgid "Uploaded by"
-msgstr ""
+msgstr "ატვირთა"
 
 #: modules/johncms/downloads/templates/public/view.twig:182
 #: modules/johncms/downloads/templates/public/view.twig:191
 msgid "Like"
-msgstr ""
+msgstr "მომწონს"
 
 #: modules/johncms/downloads/templates/public/view.twig:185
 #: modules/johncms/downloads/templates/public/view.twig:192
 msgid "Dislike"
-msgstr ""
+msgstr "არ მომწონს"
 
 #: modules/johncms/downloads/templates/public/view.twig:198
 msgid "%d%% approve"
-msgstr ""
+msgstr "%d%% ემხრობა"
 
 #: modules/johncms/downloads/templates/public/view.twig:200
 msgid "No votes yet"
-msgstr ""
+msgstr "ხმები ჯერ არ არის"
 
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Remove from Favorites"
-msgstr ""
+msgstr "რჩეულებიდან ამოშლა"
 
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
-msgstr ""
+msgstr "რჩეულებში დამატება"
 

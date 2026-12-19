@@ -15,75 +15,75 @@ msgstr ""
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 msgid "Publish now"
-msgstr ""
+msgstr "ახლავე გამოქვეყნება"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 msgid "Hide items"
-msgstr ""
+msgstr "ელემენტების დამალვა"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 msgid "Move items"
-msgstr ""
+msgstr "ელემენტების გადატანა"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:34
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:41
 msgid "Delete items"
-msgstr ""
+msgstr "ელემენტების წაშლა"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:50
 msgid "Publish the items"
-msgstr ""
+msgstr "ელემენტების გამოქვეყნება"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:51
 msgid "Hide the items"
-msgstr ""
+msgstr "ელემენტების დამალვა"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:52
 msgid "Move the items"
-msgstr ""
+msgstr "ელემენტების გადატანა"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:53
 msgid "Delete the items"
-msgstr ""
+msgstr "ელემენტების წაშლა"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:67
 msgid "The selection changed after confirmation. Nothing was changed. Open a new confirmation."
-msgstr ""
+msgstr "დადასტურების შემდეგ არჩევანი შეიცვალა. არაფერი შეცვლილა. ხელახლა გახსენით დადასტურების ფანჯარა."
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:70
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:55
 msgid "Relations or field defaults prevent deletion. Remove the references or change their deletion policy first."
-msgstr ""
+msgstr "წაშლას ხელს უშლის კავშირები ან ველების ნაგულისხმევი მნიშვნელობები. ჯერ ამოშალეთ მითითებები ან შეცვალეთ მათი წაშლის წესი."
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:121
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:52
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:87
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:73
 msgid "Choose a section of this collection."
-msgstr ""
+msgstr "აირჩიეთ ამ კოლექციის განყოფილება."
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:129
 msgid "Every selected item must still belong to this collection. Nothing was changed."
-msgstr ""
+msgstr "ყველა არჩეული ელემენტი კვლავ ამ კოლექციას უნდა ეკუთვნოდეს. არაფერი შეცვლილა."
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:150
 msgid "Choose an available bulk action and between 1 and 100 distinct records."
-msgstr ""
+msgstr "აირჩიეთ ხელმისაწვდომი ჯგუფური მოქმედება და 1-დან 100-მდე განსხვავებული ჩანაწერი."
 
 #: modules/johncms/collections/src/Application/Api/CollectionItemRelationsApi.php:37
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionItemUseCase.php:44
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:78
 msgid "The item does not belong to this collection or no longer exists."
-msgstr ""
+msgstr "ელემენტი ამ კოლექციას არ ეკუთვნის ან აღარ არსებობს."
 
 #: modules/johncms/collections/src/Application/Api/CollectionsApi.php:96
 msgid "The item is missing or not published."
-msgstr ""
+msgstr "ელემენტი არ არსებობს ან არ გამოქვეყნებულა."
 
 #: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:22
 msgid "Collection declarations"
-msgstr ""
+msgstr "კოლექციების დეკლარაციები"
 
 #: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:22
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:104
@@ -101,35 +101,35 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:38
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:46
 msgid "Collections"
-msgstr ""
+msgstr "კოლექციები"
 
 #: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:34
 msgid "Collection declarations match the database."
-msgstr ""
+msgstr "კოლექციების დეკლარაციები მონაცემთა ბაზას ემთხვევა."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:37
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:104
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:189
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:106
 msgid "The form was truncated. Nothing was saved. Reduce the number of values or ask the administrator to raise the form input limit."
-msgstr ""
+msgstr "ფორმის ნაწილი მოიჭრა. არაფერი შენახულა. შეამცირეთ მნიშვნელობების რაოდენობა ან სთხოვეთ ადმინისტრატორს ფორმის შეყვანის ზღვრის გაზრდა."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:62
 #, php-format
 msgid "Processed records: %d."
-msgstr ""
+msgstr "დამუშავებული ჩანაწერები: %d."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:73
 msgid "Every selected record is kept by relations or field defaults."
-msgstr ""
+msgstr "ყველა არჩეული ჩანაწერი გამოიყენება კავშირებში ან ველების ნაგულისხმევ მნიშვნელობებში."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:81
 msgid "The destination contains conflicting record codes. Nothing was changed. Resolve the duplicates before moving."
-msgstr ""
+msgstr "დანიშნულების ადგილას ჩანაწერების კოდები ერთმანეთს ემთხვევა. არაფერი შეცვლილა. გადატანამდე მოაგვარეთ დუბლიკატები."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:83
 msgid "The selection changed during processing. Nothing was changed. Open a new confirmation."
-msgstr ""
+msgstr "დამუშავებისას არჩევანი შეიცვალა. არაფერი შეცვლილა. ხელახლა გახსენით დადასტურების ფანჯარა."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:106
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:694
@@ -140,13 +140,13 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/collections.twig:43
 #: modules/johncms/collections/templates/admin/sections.twig:40
 msgid "Items"
-msgstr ""
+msgstr "ელემენტები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:118
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:122
 #: modules/johncms/collections/templates/admin/items-results.twig:36
 msgid "Bulk actions"
-msgstr ""
+msgstr "ჯგუფური მოქმედებები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:57
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:645
@@ -156,24 +156,24 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:55
 #: modules/johncms/collections/templates/admin/collections.twig:45
 msgid "Fields"
-msgstr ""
+msgstr "ველები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:133
 msgid "A field with this code already exists"
-msgstr ""
+msgstr "ამ კოდის მქონე ველი უკვე არსებობს"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:217
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:131
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:127
 msgid "Changes saved"
-msgstr ""
+msgstr "ცვლილებები შენახულია"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:217
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:131
 msgid "Created successfully"
-msgstr ""
+msgstr "წარმატებით შეიქმნა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:143
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:35
@@ -182,33 +182,33 @@ msgstr ""
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:72
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:58
 msgid "Collection not found."
-msgstr ""
+msgstr "კოლექცია ვერ მოიძებნა."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:177
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionFieldUseCase.php:40
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:53
 msgid "This field is managed by its module. Change the declaration or use its trusted update hook."
-msgstr ""
+msgstr "ამ ველს თავისი მოდული მართავს. შეცვალეთ დეკლარაცია ან გამოიყენეთ მოდულის სანდო განახლების ჰუკი."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:180
 msgid "Delete field"
-msgstr ""
+msgstr "ველის წაშლა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:181
 msgid "Are you sure you want to delete the field?"
-msgstr ""
+msgstr "ნამდვილად გსურთ ველის წაშლა?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:211
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:281
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:212
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:192
 msgid "Deleted successfully"
-msgstr ""
+msgstr "წაიშალა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:245
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:257
 msgid "Edit"
-msgstr ""
+msgstr "შეცვლა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:246
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:261
@@ -217,124 +217,124 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:81
 #: modules/johncms/collections/templates/admin/items.twig:69
 msgid "Delete"
-msgstr ""
+msgstr "წაშლა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:265
 msgid "Edit field"
-msgstr ""
+msgstr "ველის შეცვლა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:265
 #: modules/johncms/collections/templates/admin/fields.twig:16
 #: modules/johncms/collections/templates/admin/fields.twig:31
 msgid "New field"
-msgstr ""
+msgstr "ახალი ველი"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:445
 msgid "Images"
-msgstr ""
+msgstr "სურათები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:446
 msgid "Documents"
-msgstr ""
+msgstr "დოკუმენტები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:447
 msgid "Spreadsheets"
-msgstr ""
+msgstr "ელექტრონული ცხრილები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:448
 msgid "Presentations"
-msgstr ""
+msgstr "პრეზენტაციები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:449
 msgid "Archives"
-msgstr ""
+msgstr "არქივები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:450
 msgid "Audio"
-msgstr ""
+msgstr "აუდიო"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:451
 msgid "Video"
-msgstr ""
+msgstr "ვიდეო"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:483
 msgid "Choose a valid initial date value."
-msgstr ""
+msgstr "აირჩიეთ საწყისი თარიღის მართებული მნიშვნელობა."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:550
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:498
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "სავალდებულო ველები არ არის შევსებული"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:555
 msgid "The code may contain only lowercase latin letters, digits, hyphen and underscore"
-msgstr ""
+msgstr "კოდი მხოლოდ პატარა ლათინურ ასოებს, ციფრებს, დეფისსა და ქვედა ტირეს შეიძლება შეიცავდეს"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:559
 msgid "Unknown field type"
-msgstr ""
+msgstr "ველის უცნობი ტიპი"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:583
 msgid "Page title"
-msgstr ""
+msgstr "გვერდის სათაური"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:584
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta description"
-msgstr ""
+msgstr "მეტააღწერა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:585
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta keywords"
-msgstr ""
+msgstr "მეტა საკვანძო სიტყვები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:586
 msgid "Tags"
-msgstr ""
+msgstr "ტეგები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:597
 msgid "String"
-msgstr ""
+msgstr "სტრიქონი"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:598
 msgid "Text"
-msgstr ""
+msgstr "ტექსტი"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:599
 msgid "HTML"
-msgstr ""
+msgstr "HTML"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:600
 msgid "Integer"
-msgstr ""
+msgstr "მთელი რიცხვი"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:601
 msgid "Number (fractional)"
-msgstr ""
+msgstr "რიცხვი (წილადი)"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:602
 msgid "Boolean"
-msgstr ""
+msgstr "ლოგიკური მნიშვნელობა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:603
 msgid "Date"
-msgstr ""
+msgstr "თარიღი"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:604
 msgid "Date and time"
-msgstr ""
+msgstr "თარიღი და დრო"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:605
 msgid "File"
-msgstr ""
+msgstr "ფაილი"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:606
 msgid "Select"
-msgstr ""
+msgstr "არჩევანი"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:607
 msgid "Relation"
-msgstr ""
+msgstr "კავშირი"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:638
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:648
@@ -346,19 +346,19 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:146
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:152
 msgid "Wrong data"
-msgstr ""
+msgstr "არასწორი მონაცემები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:211
 msgid "The data changed during saving. Please try again."
-msgstr ""
+msgstr "შენახვისას მონაცემები შეიცვალა. სცადეთ ხელახლა."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:213
 msgid "An item with this code already exists"
-msgstr ""
+msgstr "ამ კოდის მქონე ელემენტი უკვე არსებობს"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:244
 msgid "Are you sure you want to delete the item?"
-msgstr ""
+msgstr "ნამდვილად გსურთ ელემენტის წაშლა?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:279
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:210
@@ -366,7 +366,7 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:61
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:43
 msgid "The contents changed during deletion. Check the counts and try again."
-msgstr ""
+msgstr "წაშლისას შიგთავსი შეიცვალა. გადაამოწმეთ რაოდენობები და სცადეთ ხელახლა."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:60
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:442
@@ -376,287 +376,287 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:54
 #: modules/johncms/collections/templates/admin/collections.twig:44
 msgid "Sections"
-msgstr ""
+msgstr "განყოფილებები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:126
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:94
 msgid "Use a JSON object of at most 1 MiB for section metadata."
-msgstr ""
+msgstr "განყოფილების მეტადატისთვის გამოიყენეთ მაქსიმუმ 1 MiB ზომის JSON ობიექტი."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:128
 msgid "A section with this code already exists"
-msgstr ""
+msgstr "ამ კოდის მქონე განყოფილება უკვე არსებობს"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:160
 msgid "Delete section"
-msgstr ""
+msgstr "განყოფილების წაშლა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:161
 msgid "Are you sure you want to delete the section?"
-msgstr ""
+msgstr "ნამდვილად გსურთ განყოფილების წაშლა?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:162
 msgid "Nested sections will be deleted too."
-msgstr ""
+msgstr "ჩადგმული განყოფილებებიც წაიშლება."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:165
 msgid "Subsections"
-msgstr ""
+msgstr "ქვეგანყოფილებები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:166
 msgid "Items in the subtree"
-msgstr ""
+msgstr "ელემენტები ამ განშტოებაში"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:202
 msgid "Choose whether to delete or move the items."
-msgstr ""
+msgstr "აირჩიეთ, წაიშალოს თუ გადავიდეს ელემენტები."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:258
 msgid "Items of the section"
-msgstr ""
+msgstr "განყოფილების ელემენტები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:259
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:71
 msgid "New item"
-msgstr ""
+msgstr "ახალი ელემენტი"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:260
 msgid "New subsection"
-msgstr ""
+msgstr "ახალი ქვეგანყოფილება"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 msgid "Edit section"
-msgstr ""
+msgstr "განყოფილების შეცვლა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 #: modules/johncms/collections/templates/admin/sections.twig:16
 #: modules/johncms/collections/templates/admin/sections.twig:31
 msgid "New section"
-msgstr ""
+msgstr "ახალი განყოფილება"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:121
 msgid "A collection with this code already exists"
-msgstr ""
+msgstr "ამ კოდის მქონე კოლექცია უკვე არსებობს"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:123
 msgid "This code is reserved and cannot be used"
-msgstr ""
+msgstr "ეს კოდი რეზერვირებულია და მისი გამოყენება შეუძლებელია"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:132
 msgid "The collection is created. Add the fields its items carry."
-msgstr ""
+msgstr "კოლექცია შეიქმნა. დაამატეთ მისი ელემენტების ველები."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:154
 #: modules/johncms/collections/templates/admin/collection/settings.twig:22
 #: modules/johncms/collections/templates/admin/collection/settings.twig:27
 msgid "Delete collection"
-msgstr ""
+msgstr "კოლექციის წაშლა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:157
 #: modules/johncms/collections/templates/admin/collection/settings.twig:23
 msgid "The collection is deleted with all its items, sections and fields. This cannot be undone."
-msgstr ""
+msgstr "კოლექცია ყველა ელემენტთან, განყოფილებასა და ველთან ერთად წაიშლება. ამ მოქმედების გაუქმება შეუძლებელია."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:210
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:312
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:56
 msgid "Settings"
-msgstr ""
+msgstr "პარამეტრები"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:212
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:82
 #: modules/johncms/collections/templates/admin/collection/layout.twig:17
 msgid "Open on the site"
-msgstr ""
+msgstr "საიტზე გახსნა"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:257
 #: modules/johncms/collections/templates/admin/collections.twig:17
 #: modules/johncms/collections/templates/admin/collections.twig:34
 msgid "New collection"
-msgstr ""
+msgstr "ახალი კოლექცია"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:502
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:37
 msgid "Use letters, digits, dot, plus, hyphen or underscore in the code."
-msgstr ""
+msgstr "კოდში გამოიყენეთ ასოები, ციფრები, წერტილი, პლუსი, დეფისი ან ქვედა ტირე."
 
 #: modules/johncms/collections/src/Application/Services/CollectionChangeDispatcher.php:31
 msgid "Enable the owning module before deleting its content."
-msgstr ""
+msgstr "შიგთავსის წაშლამდე ჩართეთ მისი მფლობელი მოდული."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:140
 #, php-format
 msgid "Collection %s is missing. Run system:update; rename any custom collection using code %s."
-msgstr ""
+msgstr "კოლექცია %s არ არსებობს. გაუშვით system:update და შეუცვალეთ სახელი ნებისმიერ მორგებულ კოლექციას, რომელიც იყენებს კოდს %s."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:148
 #, php-format
 msgid "Collection %s differs from its declaration. Run system:update."
-msgstr ""
+msgstr "კოლექცია %s თავის დეკლარაციას არ ემთხვევა. გაუშვით system:update."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:154
 #, php-format
 msgid "Field %s in %s is missing. Run system:update and resolve any conflicting field role."
-msgstr ""
+msgstr "ველი %s არ არსებობს კოლექციაში %s. გაუშვით system:update და მოაგვარეთ ველის როლის შესაძლო კონფლიქტი."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:156
 #, php-format
 msgid "Field %s in %s belongs to the administrator. Rename this custom field before updating."
-msgstr ""
+msgstr "ველი %s კოლექციაში %s ადმინისტრატორს ეკუთვნის. განახლებამდე შეუცვალეთ სახელი ამ მორგებულ ველს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:158
 #, php-format
 msgid "Field %s in %s needs type or multiplicity conversion in the owner update hook."
-msgstr ""
+msgstr "ველი %s კოლექციაში %s საჭიროებს ტიპის ან მნიშვნელობების რაოდენობის გარდაქმნას მფლობელის განახლების ჰუკში."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:160
 #, php-format
 msgid "Field %s in %s needs option migration in the owner update hook."
-msgstr ""
+msgstr "ველი %s კოლექციაში %s საჭიროებს ვარიანტების მიგრაციას მფლობელის განახლების ჰუკში."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:162
 #, php-format
 msgid "Field %s in %s differs from its declaration. Run system:update."
-msgstr ""
+msgstr "ველი %s კოლექციაში %s თავის დეკლარაციას არ ემთხვევა. გაუშვით system:update."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:39
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:64
 msgid "The section does not belong to this collection or no longer exists."
-msgstr ""
+msgstr "განყოფილება ამ კოლექციას არ ეკუთვნის ან აღარ არსებობს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:47
 msgid "Sections are referenced by another collection. Fix these links before deleting."
-msgstr ""
+msgstr "განყოფილებებზე სხვა კოლექციიდან არის მითითებები. წაშლამდე გაასწორეთ ეს ბმულები."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:78
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:52
 msgid "The contents changed after confirmation was opened. Check the new counts and confirm again."
-msgstr ""
+msgstr "დადასტურების ფანჯრის გახსნის შემდეგ შიგთავსი შეიცვალა. შეამოწმეთ ახალი რაოდენობები და კვლავ დაადასტურეთ."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldFormChoices.php:42
 msgid "Use a search term of at most 255 characters."
-msgstr ""
+msgstr "საძიებო ფრაზა მაქსიმუმ 255 სიმბოლოს უნდა შეიცავდეს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldFormChoices.php:49
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:99
 msgid "Choose an existing target collection."
-msgstr ""
+msgstr "აირჩიეთ არსებული სამიზნე კოლექცია."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:25
 msgid "Field settings must be a JSON object of at most 65535 bytes."
-msgstr ""
+msgstr "ველის პარამეტრები მაქსიმუმ 65535 ბაიტის ზომის JSON ობიექტი უნდა იყოს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:28
 msgid "Use a hint of at most 2000 characters."
-msgstr ""
+msgstr "მინიშნებაში გამოიყენეთ მაქსიმუმ 2000 სიმბოლო."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:36
 msgid "Use valid integer limits for field length and number of values."
-msgstr ""
+msgstr "ველის სიგრძისა და მნიშვნელობების რაოდენობის ზღვრებისთვის გამოიყენეთ მართებული მთელი რიცხვები."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:48
 msgid "Numeric limits must be finite numbers on a numeric field."
-msgstr ""
+msgstr "რიცხვითი ველის ზღვრები სასრული რიცხვები უნდა იყოს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:53
 msgid "The minimum limit must not exceed the maximum."
-msgstr ""
+msgstr "მინიმალური ზღვარი მაქსიმალურს არ უნდა აღემატებოდეს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:60
 msgid "Choose a file size limit from 1 byte to 1 GiB and at least one supported content type."
-msgstr ""
+msgstr "აირჩიეთ ფაილის ზომის ზღვარი 1 ბაიტი – 1 GiB დიაპაზონში და შიგთავსის სულ მცირე ერთი მხარდაჭერილი ტიპი."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:64
 msgid "Choose supported file content types."
-msgstr ""
+msgstr "აირჩიეთ ფაილის შიგთავსის მხარდაჭერილი ტიპები."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:69
 msgid "Choose a target collection for this relation field."
-msgstr ""
+msgstr "კავშირის ამ ველისთვის აირჩიეთ სამიზნე კოლექცია."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:72
 msgid "Use restrict or clear for relation deletion. Required relations must use restrict."
-msgstr ""
+msgstr "კავშირის წაშლისთვის გამოიყენეთ restrict ან clear. სავალდებულო კავშირებისთვის გამოიყენეთ restrict."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:82
 msgid "Use the current date preset only on date fields without a fixed default."
-msgstr ""
+msgstr "მიმდინარე თარიღის წინასწარი არჩევანი გამოიყენეთ მხოლოდ თარიღის ველებზე, რომლებსაც ფიქსირებული ნაგულისხმევი მნიშვნელობა არ აქვს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:88
 msgid "A file field has no default value."
-msgstr ""
+msgstr "ფაილის ველს ნაგულისხმევი მნიშვნელობა არ აქვს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:92
 msgid "Use a string default for one value or a list of strings for multiple values."
-msgstr ""
+msgstr "ერთი მნიშვნელობისთვის გამოიყენეთ სტრიქონი, რამდენიმე მნიშვნელობისთვის კი — სტრიქონების სია."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:96
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "The default exceeds the configured number of values."
-msgstr ""
+msgstr "ნაგულისხმევი მნიშვნელობების რაოდენობა დაწესებულ ზღვარს აღემატება."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:100
 msgid "The default does not meet this field type and its limits."
-msgstr ""
+msgstr "ნაგულისხმევი მნიშვნელობა ველის ტიპსა და შეზღუდვებს არ შეესაბამება."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:108
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:2
 msgid "Use a list of at most 500 options with code, label and availability."
-msgstr ""
+msgstr "გამოიყენეთ მაქსიმუმ 500 ვარიანტის სია კოდით, წარწერით და ხელმისაწვდომობის ნიშნით."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:117
 msgid "Each option needs a stable code, a label of at most 255 characters and boolean availability."
-msgstr ""
+msgstr "თითოეულ ვარიანტს სჭირდება უცვლელი კოდი, მაქსიმუმ 255-სიმბოლოიანი წარწერა და ხელმისაწვდომობის ლოგიკური მნიშვნელობა."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:121
 msgid "Option codes must be unique regardless of letter case."
-msgstr ""
+msgstr "ვარიანტების კოდები უნიკალური უნდა იყოს ასოთა რეგისტრის მიუხედავად."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:47
 msgid "Choose a file that was uploaded successfully."
-msgstr ""
+msgstr "აირჩიეთ წარმატებით ატვირთული ფაილი."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:54
 msgid "This file content type is not supported."
-msgstr ""
+msgstr "ფაილის შიგთავსის ეს ტიპი მხარდაჭერილი არ არის."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:66
 msgid "The field changed during upload. Reopen the form and try again."
-msgstr ""
+msgstr "ატვირთვისას ველი შეიცვალა. ხელახლა გახსენით ფორმა და სცადეთ ისევ."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:85
 msgid "Choose a registered file field of this collection."
-msgstr ""
+msgstr "აირჩიეთ ამ კოლექციაში რეგისტრირებული ფაილის ველი."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:29
 msgid "Enter a valid value for this field type."
-msgstr ""
+msgstr "შეიყვანეთ ამ ტიპის ველისთვის მართებული მნიშვნელობა."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:35
 msgid "The value does not meet the configured length limits."
-msgstr ""
+msgstr "მნიშვნელობის სიგრძე დაწესებულ ზღვრებში არ ჯდება."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:41
 msgid "The value is outside the configured numeric range."
-msgstr ""
+msgstr "მნიშვნელობა დაწესებული რიცხვითი დიაპაზონის მიღმაა."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:50
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "Choose an available option for this field."
-msgstr ""
+msgstr "აირჩიეთ ამ ველის ხელმისაწვდომი ვარიანტი."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:137
 msgid "The file exceeds this field size limit or its content type is not allowed."
-msgstr ""
+msgstr "ფაილი ამ ველის ზომის ზღვარს აღემატება ან მისი შიგთავსის ტიპი დაუშვებელია."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:147
 #: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:150
 msgid "The registered file is unavailable. Restore it or upload another file."
-msgstr ""
+msgstr "რეგისტრირებული ფაილი მიუწვდომელია. აღადგინეთ ან ატვირთეთ სხვა ფაილი."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFileValues.php:129
 msgid "Choose a registered file of this collection or upload it in your current form."
-msgstr ""
+msgstr "აირჩიეთ ამ კოლექციაში რეგისტრირებული ფაილი ან ატვირთეთ იგი მიმდინარე ფორმაში."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:19
 #: modules/johncms/collections/templates/admin/collection/form.twig:33
@@ -666,107 +666,107 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/item-form.twig:51
 #: modules/johncms/collections/templates/admin/section-form.twig:37
 msgid "Code"
-msgstr ""
+msgstr "კოდი"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:19
 #: modules/johncms/collections/templates/admin/item-form.twig:59
 msgid "Preview text"
-msgstr ""
+msgstr "გადახედვის ტექსტი"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:20
 #: modules/johncms/collections/templates/admin/item-form.twig:64
 msgid "Detail text"
-msgstr ""
+msgstr "სრული ტექსტი"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:20
 #: modules/johncms/collections/templates/admin/item-form.twig:103
 msgid "Publication"
-msgstr ""
+msgstr "გამოქვეყნება"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:21
 #: modules/johncms/collections/templates/admin/item-form.twig:127
 #: modules/johncms/collections/templates/admin/section-form.twig:68
 msgid "Place"
-msgstr ""
+msgstr "ადგილი"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:100
 msgid "Fields of the collection"
-msgstr ""
+msgstr "კოლექციის ველები"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:108
 msgid "Choose valid field groups, numeric ordering and available blocks. The name is always visible."
-msgstr ""
+msgstr "აირჩიეთ მართებული ველთა ჯგუფები, რიცხვითი მიმდევრობა და ხელმისაწვდომი ბლოკები. სახელი ყოველთვის ჩანს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:139
 #: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:144
 msgid "A registered file no longer exists."
-msgstr ""
+msgstr "რეგისტრირებული ფაილი აღარ არსებობს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:273
 msgid "The upload context is missing, expired or belongs to another editor. Reopen the form."
-msgstr ""
+msgstr "ატვირთვის კონტექსტი არ არსებობს, ვადაგასულია ან სხვა რედაქტორს ეკუთვნის. ხელახლა გახსენით ფორმა."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:42
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:77
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:80
 msgid "Enter an integer between -2147483648 and 2147483647."
-msgstr ""
+msgstr "შეიყვანეთ მთელი რიცხვი -2147483648-დან 2147483647-მდე."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:45
 msgid "The preview text must not exceed 65535 bytes."
-msgstr ""
+msgstr "გადახედვის ტექსტი 65535 ბაიტს არ უნდა აღემატებოდეს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:51
 msgid "Enter a valid date and time."
-msgstr ""
+msgstr "შეიყვანეთ მართებული თარიღი და დრო."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:55
 msgid "The end date must not precede the start date."
-msgstr ""
+msgstr "დასრულების თარიღი დაწყების თარიღამდე არ შეიძლება იყოს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:60
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:96
 msgid "Unknown collection field."
-msgstr ""
+msgstr "კოლექციის უცნობი ველი."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:71
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:80
 msgid "Submit a single value or a list as defined by the field."
-msgstr ""
+msgstr "გაგზავნეთ ერთი მნიშვნელობა ან სია, ველის განსაზღვრების მიხედვით."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:106
 #: modules/johncms/collections/templates/admin/components/item-field.twig:5
 #: modules/johncms/collections/templates/admin/components/item-field.twig:11
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:3
 msgid "The field has too many values."
-msgstr ""
+msgstr "ველს მეტისმეტად ბევრი მნიშვნელობა აქვს."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:109
 #, php-format
 msgid "Fill in the field \"%s\""
-msgstr ""
+msgstr "შეავსეთ ველი „%s“"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:17
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:118
 msgid "Created by"
-msgstr ""
+msgstr "შექმნა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:18
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:36
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:147
 msgid "Created"
-msgstr ""
+msgstr "შექმნილია"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:19
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:36
 msgid "Updated"
-msgstr ""
+msgstr "განახლებულია"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:20
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:37
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:167
 msgid "Views"
-msgstr ""
+msgstr "ნახვები"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:21
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:272
@@ -774,26 +774,26 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/section-form.twig:27
 #: modules/johncms/collections/templates/admin/sections.twig:39
 msgid "Section"
-msgstr ""
+msgstr "განყოფილება"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 msgid "Author ID"
-msgstr ""
+msgstr "ავტორის ID"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 msgid "Creation date"
-msgstr ""
+msgstr "შექმნის თარიღი"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:168
 msgid "Minimum views"
-msgstr ""
+msgstr "ნახვების მინიმალური რაოდენობა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:35
 #: modules/johncms/collections/templates/admin/collection/form.twig:100
 #: modules/johncms/collections/templates/admin/item-form.twig:127
 msgid "Order"
-msgstr ""
+msgstr "მიმდევრობა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:35
 #: modules/johncms/collections/templates/admin/collection/form.twig:28
@@ -801,149 +801,149 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/item-form.twig:44
 #: modules/johncms/collections/templates/admin/section-form.twig:32
 msgid "Name"
-msgstr ""
+msgstr "სახელი"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:37
 #: modules/johncms/collections/templates/admin/item-form.twig:111
 msgid "Active from"
-msgstr ""
+msgstr "აქტიურია თარიღიდან"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:83
 msgid "Choose available list columns, filters and a valid sort direction."
-msgstr ""
+msgstr "აირჩიეთ სიის ხელმისაწვდომი სვეტები და ფილტრები და დალაგების მართებული მიმართულება."
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:74
 msgid "Module settings"
-msgstr ""
+msgstr "მოდულის პარამეტრები"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:70
 #: modules/johncms/collections/templates/admin/components/items-table.twig:27
 msgid "Item"
-msgstr ""
+msgstr "ელემენტი"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:72
 msgid "Edit item"
-msgstr ""
+msgstr "ელემენტის შეცვლა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:72
 msgid "Delete item"
-msgstr ""
+msgstr "ელემენტის წაშლა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:104
 msgid "Record name (singular)"
-msgstr ""
+msgstr "ჩანაწერის სახელი (მხოლობითი)"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:104
 msgid "Record list title"
-msgstr ""
+msgstr "ჩანაწერების სიის სათაური"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:105
 msgid "New record page title"
-msgstr ""
+msgstr "ახალი ჩანაწერის გვერდის სათაური"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:105
 msgid "Create action label"
-msgstr ""
+msgstr "შექმნის მოქმედების წარწერა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:106
 msgid "Edit action label"
-msgstr ""
+msgstr "შეცვლის მოქმედების წარწერა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:106
 msgid "Delete action label"
-msgstr ""
+msgstr "წაშლის მოქმედების წარწერა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:112
 msgid "Use known workspace labels with nonempty text of at most 120 characters."
-msgstr ""
+msgstr "გამოიყენეთ სამუშაო სივრცის ცნობილი წარწერები 1-დან 120-მდე სიმბოლოს შემცველი ტექსტით."
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:33
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:40
 msgid "Create items"
-msgstr ""
+msgstr "ელემენტების შექმნა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:33
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:40
 msgid "Edit items"
-msgstr ""
+msgstr "ელემენტების შეცვლა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:34
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:41
 msgid "Publish items"
-msgstr ""
+msgstr "ელემენტების გამოქვეყნება"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:35
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:42
 msgid "Manage sections"
-msgstr ""
+msgstr "განყოფილებების მართვა"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:45
 msgid "Manage the collections"
-msgstr ""
+msgstr "კოლექციების მართვა"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:65
 msgid "Search"
-msgstr ""
+msgstr "ძიება"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:90
 msgid "Published"
-msgstr ""
+msgstr "გამოქვეყნებული"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:91
 #: modules/johncms/collections/templates/admin/sections.twig:72
 msgid "Hidden"
-msgstr ""
+msgstr "დამალული"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:92
 msgid "Scheduled"
-msgstr ""
+msgstr "დაგეგმილი"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:93
 msgid "Expired"
-msgstr ""
+msgstr "ვადაგასული"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:113
 msgid "Anyone"
-msgstr ""
+msgstr "ნებისმიერი"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:130
 #: modules/johncms/collections/templates/admin/field-form.twig:189
 msgid "Today"
-msgstr ""
+msgstr "დღეს"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:131
 msgid "Last 7 days"
-msgstr ""
+msgstr "ბოლო 7 დღე"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:132
 msgid "Last 30 days"
-msgstr ""
+msgstr "ბოლო 30 დღე"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:133
 msgid "This year"
-msgstr ""
+msgstr "წელს"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:136
 msgid "Any date"
-msgstr ""
+msgstr "ნებისმიერი თარიღი"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:148
 msgid "Created from"
-msgstr ""
+msgstr "შექმნის საწყისი თარიღი"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:149
 msgid "Created to"
-msgstr ""
+msgstr "შექმნის საბოლოო თარიღი"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:162
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:281
 msgid "Any"
-msgstr ""
+msgstr "ნებისმიერი"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:164
 #, php-format
 msgid "From %s"
-msgstr ""
+msgstr "საწყისი: %s"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:185
 msgid "Apply"
@@ -952,27 +952,27 @@ msgstr "გამოყენება"
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:192
 #, php-format
 msgid "%1$s – %2$s"
-msgstr ""
+msgstr "%1$s – %2$s"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:193
 #, php-format
 msgid "Since %s"
-msgstr ""
+msgstr "ამ თარიღიდან: %s"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:194
 #, php-format
 msgid "Until %s"
-msgstr ""
+msgstr "ამ თარიღამდე: %s"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:211
 #: modules/johncms/collections/templates/admin/collection/form.twig:133
 msgid "Ascending"
-msgstr ""
+msgstr "ზრდადობით"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:211
 #: modules/johncms/collections/templates/admin/collection/form.twig:133
 msgid "Descending"
-msgstr ""
+msgstr "კლებადობით"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:222
 #: modules/johncms/collections/templates/admin/collection/form.twig:192
@@ -981,11 +981,11 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/item-form.twig:143
 #: modules/johncms/collections/templates/admin/section-form.twig:82
 msgid "Sorting"
-msgstr ""
+msgstr "დალაგება"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:260
 msgid "All sections"
-msgstr ""
+msgstr "ყველა განყოფილება"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:261
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
@@ -993,374 +993,374 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/items-results.twig:37
 #: modules/johncms/collections/templates/admin/items.twig:64
 msgid "Without a section"
-msgstr ""
+msgstr "განყოფილების გარეშე"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:287
 #: modules/johncms/collections/templates/admin/collections.twig:46
 #: modules/johncms/collections/templates/admin/components/items-table.twig:34
 #: modules/johncms/collections/templates/admin/sections.twig:41
 msgid "Status"
-msgstr ""
+msgstr "სტატუსი"
 
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:75
 msgid "Preview"
-msgstr ""
+msgstr "გადახედვა"
 
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:190
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:194
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:196
 #: modules/johncms/collections/templates/admin/components/file-value.twig:14
 msgid "Unavailable file"
-msgstr ""
+msgstr "მიუწვდომელი ფაილი"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionFieldUseCase.php:37
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:44
 msgid "The field does not belong to this collection or no longer exists."
-msgstr ""
+msgstr "ველი ამ კოლექციას არ ეკუთვნის ან აღარ არსებობს."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionItemUseCase.php:32
 #: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:38
 #: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:42
 msgid "Item not found."
-msgstr ""
+msgstr "ელემენტი ვერ მოიძებნა."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:38
 msgid "Choose a destination section of this collection outside the deleted subtree."
-msgstr ""
+msgstr "დანიშნულებისთვის აირჩიეთ ამ კოლექციის განყოფილება, რომელიც წასაშლელი განშტოების გარეთაა."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:46
 msgid "Item codes conflict in the destination. Rename the conflicting items or choose another section."
-msgstr ""
+msgstr "დანიშნულების ადგილას ელემენტების კოდები ერთმანეთს ემთხვევა. შეუცვალეთ სახელი კონფლიქტურ ელემენტებს ან აირჩიეთ სხვა განყოფილება."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:60
 msgid "A destination is only allowed when moving items."
-msgstr ""
+msgstr "დანიშნულების ადგილის მითითება მხოლოდ ელემენტების გადატანისას შეიძლება."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionUseCase.php:39
 msgid "Other collections have relation fields targeting this collection. Remove or retarget those fields before deleting it."
-msgstr ""
+msgstr "სხვა კოლექციების კავშირის ველები ამ კოლექციაზე მიუთითებს. წაშლამდე ამოშალეთ ეს ველები ან შეუცვალეთ სამიზნე."
 
 #: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:59
 msgid "Unknown patch property or invalid value type."
-msgstr ""
+msgstr "განახლების უცნობი თვისება ან მნიშვნელობის არასწორი ტიპი."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:47
 msgid "Owned fields can only be prepared by a trusted update hook of an owned collection."
-msgstr ""
+msgstr "მოდულის მფლობელობაში არსებული ველების მომზადება მხოლოდ მისი კოლექციის სანდო განახლების ჰუკს შეუძლია."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:50
 msgid "A custom field cannot be adopted as an owner field. Rename it before updating."
-msgstr ""
+msgstr "მორგებულ ველს მოდულის კუთვნილ ველად ვერ გადააქცევთ. განახლებამდე შეუცვალეთ სახელი."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:59
 msgid "Use a valid field code, label and role."
-msgstr ""
+msgstr "გამოიყენეთ ველის მართებული კოდი, წარწერა და როლი."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:63
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:64
 msgid "The tags role requires a multiple string field."
-msgstr ""
+msgstr "ტეგების როლს სჭირდება სტრიქონის ველი, რომელიც რამდენიმე მნიშვნელობას იტევს."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:72
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:73
 msgid "SEO roles require a text field."
-msgstr ""
+msgstr "SEO როლებს ტექსტის ველი სჭირდება."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:87
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:88
 msgid "Another field already uses this role."
-msgstr ""
+msgstr "ამ როლს უკვე იყენებს სხვა ველი."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:92
 #: modules/johncms/collections/templates/admin/field-form.twig:67
 msgid "Convert existing values explicitly before changing their type or multiplicity."
-msgstr ""
+msgstr "ტიპის ან მნიშვნელობების რაოდენობის შეცვლამდე აშკარად გარდაქმენით არსებული მნიშვნელობები."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:102
 msgid "Convert existing relations explicitly before changing their target collection."
-msgstr ""
+msgstr "სამიზნე კოლექციის შეცვლამდე აშკარად გარდაქმენით არსებული კავშირები."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:107
 msgid "Relation defaults must reference existing items of the target collection."
-msgstr ""
+msgstr "კავშირების ნაგულისხმევი მნიშვნელობები სამიზნე კოლექციის არსებულ ელემენტებზე უნდა მიუთითებდეს."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:115
 msgid "A used option cannot be removed. Disable it instead."
-msgstr ""
+msgstr "გამოყენებული ვარიანტის ამოშლა შეუძლებელია. გამორთეთ იგი."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:91
 msgid "Choose a valid author or use a system operation."
-msgstr ""
+msgstr "აირჩიეთ მართებული ავტორი ან გამოიყენეთ სისტემური მოქმედება."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:101
 msgid "This field cannot be cleared."
-msgstr ""
+msgstr "ამ ველის გასუფთავება შეუძლებელია."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:175
 msgid "Choose an existing item of the target collection."
-msgstr ""
+msgstr "აირჩიეთ სამიზნე კოლექციის არსებული ელემენტი."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:75
 msgid "A section cannot be moved into itself or its descendants."
-msgstr ""
+msgstr "განყოფილების საკუთარ თავში ან თავის ქვეგანყოფილებაში გადატანა შეუძლებელია."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:83
 #, php-format
 msgid "The short description must not exceed %d characters."
-msgstr ""
+msgstr "მოკლე აღწერა არ უნდა აღემატებოდეს %d სიმბოლოს."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:86
 msgid "The section description must not exceed 65535 bytes."
-msgstr ""
+msgstr "განყოფილების აღწერა 65535 ბაიტს არ უნდა აღემატებოდეს."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:47
 msgid "The identity of a module-owned collection cannot be changed here."
-msgstr ""
+msgstr "მოდულის კუთვნილი კოლექციის იდენტობის შეცვლა აქ შეუძლებელია."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:53
 msgid "Choose a valid content permission."
-msgstr ""
+msgstr "აირჩიეთ შიგთავსის მართებული ნებართვა."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:61
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:67
 msgid "Choose existing text fields for search."
-msgstr ""
+msgstr "ძიებისთვის აირჩიეთ არსებული ტექსტური ველები."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:77
 msgid "Choose existing fields for the form layout."
-msgstr ""
+msgstr "ფორმის განლაგებისთვის აირჩიეთ არსებული ველები."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:83
 msgid "Choose valid permissions for known content actions."
-msgstr ""
+msgstr "შიგთავსის ცნობილი მოქმედებებისთვის აირჩიეთ მართებული ნებართვები."
 
 #: modules/johncms/collections/src/Install/Installer.php:50
 msgid "Blog"
-msgstr ""
+msgstr "ბლოგი"
 
 #: modules/johncms/collections/src/Install/Installer.php:51
 msgid "Demo blog collection."
-msgstr ""
+msgstr "ბლოგის საჩვენებელი კოლექცია."
 
 #: modules/johncms/collections/src/Install/Installer.php:63
 msgid "Author"
-msgstr ""
+msgstr "ავტორი"
 
 #: modules/johncms/collections/src/Install/Installer.php:76
 msgid "Rating"
-msgstr ""
+msgstr "რეიტინგი"
 
 #: modules/johncms/collections/src/Install/Installer.php:86
 msgid "Technology"
-msgstr ""
+msgstr "ტექნოლოგია"
 
 #: modules/johncms/collections/src/Install/Installer.php:99
 msgid "Hello, world!"
-msgstr ""
+msgstr "გამარჯობა, მსოფლიო!"
 
 #: modules/johncms/collections/src/Install/Installer.php:109
 msgid "<p>The first item of the demo collection.</p>"
-msgstr ""
+msgstr "<p>საჩვენებელი კოლექციის პირველი ელემენტი.</p>"
 
 #: modules/johncms/collections/src/Install/Installer.php:110
 msgid "<p>The first item of the demo collection. Edit it in the admin panel.</p>"
-msgstr ""
+msgstr "<p>საჩვენებელი კოლექციის პირველი ელემენტი. მისი შეცვლა ადმინისტრატორის პანელიდან შეგიძლიათ.</p>"
 
 #: modules/johncms/collections/src/Install/Installer.php:122
 msgid "John"
-msgstr ""
+msgstr "ჯონი"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:34
 msgid "The records will be enabled immediately and their publication dates will be cleared."
-msgstr ""
+msgstr "ჩანაწერები დაუყოვნებლივ გააქტიურდება და გამოქვეყნების თარიღები გასუფთავდება."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:35
 msgid "The records will be disabled. Their publication dates will be preserved."
-msgstr ""
+msgstr "ჩანაწერები გაითიშება. მათი გამოქვეყნების თარიღები შენარჩუნდება."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
 msgid "Destination section: %s"
-msgstr ""
+msgstr "სამიზნე განყოფილება: %s"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:37
 msgid "Selected records and their associated data will be deleted permanently."
-msgstr ""
+msgstr "არჩეული ჩანაწერები და მათთან დაკავშირებული მონაცემები სამუდამოდ წაიშლება."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:39
 msgid "Selected records: %d."
-msgstr ""
+msgstr "არჩეული ჩანაწერები: %d."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:44
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:41
 msgid "Relation values to clear: %d."
-msgstr ""
+msgstr "გასასუფთავებელი კავშირის მნიშვნელობები: %d."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:47
 msgid "Some records cannot be deleted:"
-msgstr ""
+msgstr "ზოგი ჩანაწერი ვერ წაიშლება:"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:53
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:77
 #: modules/johncms/collections/templates/admin/field-form.twig:206
 msgid "Cancel"
-msgstr ""
+msgstr "გაუქმება"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:53
 #: modules/johncms/collections/templates/admin/components/item-field.twig:20
 msgid "Close"
-msgstr ""
+msgstr "დახურვა"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:55
 msgid "Confirm action"
-msgstr ""
+msgstr "მოქმედების დადასტურება"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:57
 msgid "Delete the other %d"
-msgstr ""
+msgstr "დანარჩენი %d ჩანაწერის წაშლა"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:23
 #: modules/johncms/collections/templates/admin/collections.twig:42
 msgid "Collection"
-msgstr ""
+msgstr "კოლექცია"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:38
 msgid "The address of the collection on the site and its name in the API: lowercase latin letters, digits, hyphen and underscore."
-msgstr ""
+msgstr "კოლექციის მისამართი საიტზე და სახელი API-ში: პატარა ლათინური ასოები, ციფრები, დეფისი და ქვედა ტირე."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:43
 msgid "Content permission"
-msgstr ""
+msgstr "შიგთავსის ნებართვა"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:52
 msgid "Grant this permission to editors of this collection. Structure management requires collections.manage."
-msgstr ""
+msgstr "მიეცით ეს ნებართვა კოლექციის რედაქტორებს. სტრუქტურის მართვას სჭირდება collections.manage."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:56
 msgid "Additional searchable fields"
-msgstr ""
+msgstr "დამატებითი საძიებო ველები"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:63
 msgid "The name, preview and text are always searched. Select additional text fields here."
-msgstr ""
+msgstr "ძიება ყოველთვის მოიცავს სახელს, გადახედვის ტექსტსა და სრულ ტექსტს. აქ აირჩიეთ დამატებითი ტექსტური ველები."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:67
 #: modules/johncms/collections/templates/admin/section-form.twig:48
 msgid "Description"
-msgstr ""
+msgstr "აღწერა"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:74
 msgid "Workspace labels"
-msgstr ""
+msgstr "სამუშაო სივრცის წარწერები"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:76
 msgid "Custom labels are shown as entered. Leave a label empty to use its translated default."
-msgstr ""
+msgstr "მორგებული წარწერები შეყვანილი სახით ჩანს. თარგმნილი ნაგულისხმევი წარწერის გამოსაყენებლად ველი ცარიელი დატოვეთ."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:88
 msgid "Record form layout"
-msgstr ""
+msgstr "ჩანაწერის ფორმის განლაგება"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:91
 msgid "Group and order fields without changing their schema. Empty values inherit the module defaults."
-msgstr ""
+msgstr "დააჯგუფეთ და დაალაგეთ ველები სქემის შეცვლის გარეშე. ცარიელი მნიშვნელობები მოდულის ნაგულისხმევ პარამეტრებს მიიღებს."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:96
 msgid "Group"
-msgstr ""
+msgstr "ჯგუფი"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:106
 msgid "Hidden blocks"
-msgstr ""
+msgstr "დამალული ბლოკები"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:107
 msgid "Hidden values are preserved when editing. The name is always visible and required."
-msgstr ""
+msgstr "შეცვლისას დამალული მნიშვნელობები ინახება. სახელი ყოველთვის ჩანს და სავალდებულოა."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:118
 msgid "Record list"
-msgstr ""
+msgstr "ჩანაწერების სია"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:122
 msgid "Columns"
-msgstr ""
+msgstr "სვეტები"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:127
 msgid "Additional filters"
-msgstr ""
+msgstr "დამატებითი ფილტრები"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:132
 msgid "Default sort"
-msgstr ""
+msgstr "ნაგულისხმევი დალაგება"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:133
 msgid "Direction"
-msgstr ""
+msgstr "მიმართულება"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:141
 msgid "Content action permissions"
-msgstr ""
+msgstr "შიგთავსზე მოქმედებების ნებართვები"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:144
 msgid "Each action also requires content access. Empty selections inherit the content permission; schema managers keep full access."
-msgstr ""
+msgstr "თითოეულ მოქმედებას შიგთავსზე წვდომაც სჭირდება. ცარიელ არჩევანს შიგთავსის ნებართვა გადაეცემა. სქემის მმართველებს სრული წვდომა უნარჩუნდებათ."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:149
 msgid "Use content permission"
-msgstr ""
+msgstr "შიგთავსის ნებართვის გამოყენება"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:159
 msgid "Visibility"
-msgstr ""
+msgstr "ხილვადობა"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:164
 #: modules/johncms/collections/templates/admin/item-form.twig:107
 #: modules/johncms/collections/templates/admin/section-form.twig:89
 msgid "Active"
-msgstr ""
+msgstr "აქტიური"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:165
 msgid "A turned off collection is not shown on the site and not given out by the API."
-msgstr ""
+msgstr "გამორთული კოლექცია საიტზე არ ჩანს და API-ით არ გაიცემა."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:169
 msgid "Public (accessible by URL)"
-msgstr ""
+msgstr "საჯარო (ხელმისაწვდომია URL მისამართით)"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:170
 msgid "A private collection has no public page and is available only through the API"
-msgstr ""
+msgstr "პირად კოლექციას საჯარო გვერდი არ აქვს და მხოლოდ API-ით არის ხელმისაწვდომი"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:178
 msgid "Structure"
-msgstr ""
+msgstr "სტრუქტურა"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:183
 msgid "Use sections"
-msgstr ""
+msgstr "განყოფილებების გამოყენება"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:184
 msgid "Items are grouped into a tree of sections, and the sections become a part of their address."
-msgstr ""
+msgstr "ელემენტები განყოფილებების ხეში ჯგუფდება და განყოფილებები მათი მისამართების ნაწილი ხდება."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:188
 msgid "Items per page"
-msgstr ""
+msgstr "ელემენტები თითო გვერდზე"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:196
 msgid "The sorting orders the collections in the list of the panel: the smaller the number, the higher."
-msgstr ""
+msgstr "კოლექციები პანელის სიაში რიცხვის მიხედვით ლაგდება: რაც უფრო პატარაა რიცხვი, მით უფრო ზემოთ ჩანს კოლექცია."
 
 #: modules/johncms/collections/templates/admin/collection/layout.twig:40
 msgid "The collection is turned off: the site does not show it."
-msgstr ""
+msgstr "კოლექცია გამორთულია და საიტზე არ ჩანს."
 
 #: modules/johncms/collections/templates/admin/collections.twig:28
 msgid "There are no collections yet"
-msgstr ""
+msgstr "კოლექციები ჯერ არ არის"
 
 #: modules/johncms/collections/templates/admin/collections.twig:29
 msgid "A collection is a list of things of one kind: posts, products, cities. Start with one and describe the fields its items carry."
-msgstr ""
+msgstr "კოლექცია ერთნაირი სახის ელემენტების სიაა, მაგალითად, შეტყობინებების, პროდუქტების ან ქალაქების. დაიწყეთ ერთი კოლექციით და განსაზღვრეთ მისი ელემენტების ველები."
 
 #: modules/johncms/collections/templates/admin/collections.twig:47
 #: modules/johncms/collections/templates/admin/collections.twig:70
@@ -1372,23 +1372,23 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/sections.twig:42
 #: modules/johncms/collections/templates/admin/sections.twig:76
 msgid "Actions"
-msgstr ""
+msgstr "მოქმედებები"
 
 #: modules/johncms/collections/templates/admin/collections.twig:62
 msgid "Turned off"
-msgstr ""
+msgstr "გამორთული"
 
 #: modules/johncms/collections/templates/admin/collections.twig:64
 msgid "Public"
-msgstr ""
+msgstr "საჯარო"
 
 #: modules/johncms/collections/templates/admin/collections.twig:66
 msgid "API only"
-msgstr ""
+msgstr "მხოლოდ API"
 
 #: modules/johncms/collections/templates/admin/collections.twig:78
 msgid "Total:"
-msgstr ""
+msgstr "სულ:"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:6
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:21
@@ -1396,93 +1396,93 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 #: modules/johncms/collections/templates/admin/field-form.twig:188
 msgid "No value"
-msgstr ""
+msgstr "მნიშვნელობა არ არის"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:25
 #: modules/johncms/collections/templates/admin/components/item-field.twig:10
 msgid "The selected file is unavailable or incompatible. Choose another file or clear the value."
-msgstr ""
+msgstr "არჩეული ფაილი მიუწვდომელია ან შეუთავსებელია. აირჩიეთ სხვა ფაილი ან გაასუფთავეთ მნიშვნელობა."
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:28
 msgid "Replace"
-msgstr ""
+msgstr "ჩანაცვლება"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:29
 msgid "Choose another"
-msgstr ""
+msgstr "სხვის არჩევა"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:30
 msgid "Remove"
-msgstr ""
+msgstr "ამოშლა"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:35
 msgid "Drop a file here"
-msgstr ""
+msgstr "ჩააგდეთ ფაილი აქ"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:37
 #: modules/johncms/collections/templates/admin/components/file-value.twig:41
 msgid "Upload a file"
-msgstr ""
+msgstr "ფაილის ატვირთვა"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:38
 msgid "Choose from uploaded"
-msgstr ""
+msgstr "ატვირთული ფაილებიდან არჩევა"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:3
 msgid "Could not load related items."
-msgstr ""
+msgstr "დაკავშირებული ელემენტები ვერ ჩაიტვირთა."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:7
 msgid "The file is larger than the limit of this field."
-msgstr ""
+msgstr "ფაილი ამ ველის ზღვარს აღემატება."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:8
 msgid "Loading files..."
-msgstr ""
+msgstr "ფაილები იტვირთება…"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:8
 msgid "No matching files were found. Change your search or upload a new file."
-msgstr ""
+msgstr "შესაბამისი ფაილები ვერ მოიძებნა. შეცვალეთ საძიებო ფრაზა ან ატვირთეთ ახალი ფაილი."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:9
 msgid "Could not load files. Try again."
-msgstr ""
+msgstr "ფაილები ვერ ჩაიტვირთა. სცადეთ ხელახლა."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:9
 msgid "Up to 30 matching files. Refine your search to find another file."
-msgstr ""
+msgstr "მაქსიმუმ 30 შესაბამისი ფაილი. სხვა ფაილის საპოვნელად დააზუსტეთ ძიება."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:12
 msgid "A file is still uploading. Wait before changing values or saving."
-msgstr ""
+msgstr "ფაილი ჯერ კიდევ იტვირთება. დაელოდეთ მნიშვნელობების შეცვლამდე ან შენახვამდე."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:12
 msgid "Could not upload the file. Try again."
-msgstr ""
+msgstr "ფაილი ვერ აიტვირთა. სცადეთ ხელახლა."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:13
 msgid "Files uploaded. Save the form to apply the selection."
-msgstr ""
+msgstr "ფაილები აიტვირთა. არჩევანის გამოსაყენებლად შეინახეთ ფორმა."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:13
 msgid "File chosen. Save the form to apply the selection."
-msgstr ""
+msgstr "ფაილი არჩეულია. არჩევანის გამოსაყენებლად შეინახეთ ფორმა."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:13
 msgid "File selection cleared. Save the form to apply the change."
-msgstr ""
+msgstr "ფაილის არჩევანი გასუფთავდა. ცვლილების გამოსაყენებლად შეინახეთ ფორმა."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:19
 msgid "Choose a file"
-msgstr ""
+msgstr "ფაილის არჩევა"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:22
 msgid "Search by file name"
-msgstr ""
+msgstr "ფაილის სახელით ძიება"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:31
 msgid "You need access to the target collection to choose related items."
-msgstr ""
+msgstr "დაკავშირებული ელემენტების ასარჩევად სამიზნე კოლექციაზე წვდომა გჭირდებათ."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:50
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:24
@@ -1490,645 +1490,645 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/field-form.twig:73
 #: modules/johncms/collections/templates/admin/fields.twig:56
 msgid "Required"
-msgstr ""
+msgstr "სავალდებულო"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:55
 msgid "Add tag"
-msgstr ""
+msgstr "ტეგის დამატება"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:55
 msgid "Remove tag"
-msgstr ""
+msgstr "ტეგის ამოშლა"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:56
 msgid "Enter a tag"
-msgstr ""
+msgstr "შეიყვანეთ ტეგი"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:56
 msgid "Could not load tag suggestions."
-msgstr ""
+msgstr "ტეგების შეთავაზებები ვერ ჩაიტვირთა."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:58
 msgid "One value per line"
-msgstr ""
+msgstr "თითო მნიშვნელობა ცალკე ხაზზე"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:90
 msgid "%1$s, up to %2$s"
-msgstr ""
+msgstr "%1$s, მაქსიმუმ %2$s"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:26
 msgid "Select all records on this page"
-msgstr ""
+msgstr "ამ გვერდზე ყველა ჩანაწერის არჩევა"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:26
 msgid "Select records"
-msgstr ""
+msgstr "ჩანაწერების არჩევა"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:41
 msgid "Select record: %s"
-msgstr ""
+msgstr "ჩანაწერის არჩევა: %s"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:58
 #: modules/johncms/collections/templates/admin/components/option-row.twig:20
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:22
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "Yes"
-msgstr ""
+msgstr "კი"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:58
 #: modules/johncms/collections/templates/admin/components/option-row.twig:21
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:23
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "No"
-msgstr ""
+msgstr "არა"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:3
 msgid "Option"
-msgstr ""
+msgstr "ვარიანტი"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:4
 msgid "Remove option"
-msgstr ""
+msgstr "ვარიანტის ამოშლა"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:8
 msgid "Option label"
-msgstr ""
+msgstr "ვარიანტის წარწერა"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:13
 msgid "Option code"
-msgstr ""
+msgstr "ვარიანტის კოდი"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:18
 msgid "Available for new selection"
-msgstr ""
+msgstr "ხელმისაწვდომია ახალი არჩევანისთვის"
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:3
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:4
 msgid "Could not change the value. Try again."
-msgstr ""
+msgstr "მნიშვნელობა ვერ შეიცვალა. სცადეთ ხელახლა."
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:4
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:5
 msgid "Values changed. Save the form to apply them."
-msgstr ""
+msgstr "მნიშვნელობები შეიცვალა. გამოსაყენებლად შეინახეთ ფორმა."
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:5
 msgid "Select options"
-msgstr ""
+msgstr "ვარიანტების არჩევა"
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:6
 msgid "Keep codes stable when changing labels. Disable a used option instead of removing it."
-msgstr ""
+msgstr "წარწერის შეცვლისას კოდი უცვლელი დატოვეთ. გამოყენებული ვარიანტი ამოშლის ნაცვლად გამორთეთ."
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:12
 msgid "Add option"
-msgstr ""
+msgstr "ვარიანტის დამატება"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:14
 msgid "Select the target collection first."
-msgstr ""
+msgstr "ჯერ სამიზნე კოლექცია აირჩიეთ."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:15
 msgid "Search in collection: %s"
-msgstr ""
+msgstr "ძიება კოლექციაში: %s"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:16
 msgid "This collection has no records yet."
-msgstr ""
+msgstr "ამ კოლექციაში ჩანაწერები ჯერ არ არის."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:17
 msgid "Up to 30 matching items. Refine your search to find another item."
-msgstr ""
+msgstr "მაქსიმუმ 30 შესაბამისი ელემენტი. სხვა ელემენტის საპოვნელად დააზუსტეთ ძიება."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:19
 msgid "The selected record is unavailable in this collection. Clear it or select another record."
-msgstr ""
+msgstr "არჩეული ჩანაწერი ამ კოლექციაში მიუწვდომელია. გაასუფთავეთ არჩევანი ან აირჩიეთ სხვა ჩანაწერი."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:20
 msgid "Unavailable record"
-msgstr ""
+msgstr "მიუწვდომელი ჩანაწერი"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:21
 #: modules/johncms/collections/templates/admin/items.twig:55
 msgid "Selected: %d"
-msgstr ""
+msgstr "არჩეულია: %d"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:21
 msgid "Selected: %d of %d"
-msgstr ""
+msgstr "არჩეულია: %d / %d"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
 #: modules/johncms/collections/templates/admin/components/repeat-actions.twig:10
 msgid "Move up"
-msgstr ""
+msgstr "ზემოთ გადატანა"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
 #: modules/johncms/collections/templates/admin/components/repeat-actions.twig:11
 msgid "Move down"
-msgstr ""
+msgstr "ქვემოთ გადატანა"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:31
 msgid "Remove value"
-msgstr ""
+msgstr "მნიშვნელობის ამოშლა"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:23
 msgid "No matching values were found. Refine your search."
-msgstr ""
+msgstr "შესაბამისი მნიშვნელობები ვერ მოიძებნა. დააზუსტეთ ძიება."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:31
 msgid "Clear"
-msgstr ""
+msgstr "გასუფთავება"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:34
 msgid "Search results"
-msgstr ""
+msgstr "ძიების შედეგები"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:37
 msgid "Done"
-msgstr ""
+msgstr "დასრულება"
 
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:5
 msgid "Value"
-msgstr ""
+msgstr "მნიშვნელობა"
 
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:17
 msgid "Selected options are stored once, in their first order."
-msgstr ""
+msgstr "არჩეული ვარიანტები ერთხელ ინახება, პირველი არჩევის მიმდევრობით."
 
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:18
 msgid "Add value"
-msgstr ""
+msgstr "მნიშვნელობის დამატება"
 
 #: modules/johncms/collections/templates/admin/components/select-options.twig:7
 msgid "Unavailable option"
-msgstr ""
+msgstr "მიუწვდომელი ვარიანტი"
 
 #: modules/johncms/collections/templates/admin/components/select-options.twig:9
 msgid "Legacy option"
-msgstr ""
+msgstr "ძველი ვარიანტი"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:47
 msgid "These items cannot be deleted, only moved:"
-msgstr ""
+msgstr "ამ ელემენტების წაშლა შეუძლებელია, გადატანა კი შეიძლება:"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:47
 msgid "Deletion is not possible:"
-msgstr ""
+msgstr "წაშლა შეუძლებელია:"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:52
 msgid "Relation cleanup applies when items are deleted. Moving items preserves their relations."
-msgstr ""
+msgstr "კავშირები ელემენტების წაშლისას სუფთავდება. გადატანისას კავშირები შენარჩუნდება."
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:57
 msgid "Items of this section and its subsections"
-msgstr ""
+msgstr "ამ განყოფილებისა და მისი ქვეგანყოფილებების ელემენტები"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:59
 msgid "Choose an action"
-msgstr ""
+msgstr "მოქმედების არჩევა"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:60
 msgid "Permanently delete all items in the subtree"
-msgstr ""
+msgstr "განშტოების ყველა ელემენტის სამუდამოდ წაშლა"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:61
 msgid "Move all items to another section"
-msgstr ""
+msgstr "ყველა ელემენტის სხვა განყოფილებაში გადატანა"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:65
 msgid "Destination section (when moving items)"
-msgstr ""
+msgstr "სამიზნე განყოფილება (ელემენტების გადატანისას)"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:67
 msgid "Choose a section"
-msgstr ""
+msgstr "განყოფილების არჩევა"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:72
 msgid "All nested sections will be deleted. Moved items keep their codes, publication settings and values; visibility follows the destination section."
-msgstr ""
+msgstr "ყველა ჩადგმული განყოფილება წაიშლება. გადატანილი ელემენტები ინარჩუნებს კოდებს, გამოქვეყნების პარამეტრებსა და მნიშვნელობებს. ხილვადობას სამიზნე განყოფილება განსაზღვრავს."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:19
 msgid "This field is managed by its module. Change its declaration in code."
-msgstr ""
+msgstr "ამ ველს თავისი მოდული მართავს. მისი დეკლარაცია კოდში შეცვალეთ."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:35
 #: modules/johncms/collections/templates/admin/fields.twig:39
 msgid "Field"
-msgstr ""
+msgstr "ველი"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:52
 msgid "The name of the value in the API and the templates: lowercase latin letters, digits, hyphen and underscore."
-msgstr ""
+msgstr "მნიშვნელობის სახელი API-სა და შაბლონებში: პატარა ლათინური ასოები, ციფრები, დეფისი და ქვედა ტირე."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:58
 #: modules/johncms/collections/templates/admin/fields.twig:40
 msgid "Type"
-msgstr ""
+msgstr "ტიპი"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:74
 msgid "An item is not saved without a value."
-msgstr ""
+msgstr "მნიშვნელობის გარეშე ელემენტი არ შეინახება."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:79
 msgid "Allow multiple values"
-msgstr ""
+msgstr "რამდენიმე მნიშვნელობის დაშვება"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:83
 msgid "Hint"
-msgstr ""
+msgstr "მინიშნება"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:92
 msgid "Input settings"
-msgstr ""
+msgstr "შეყვანის პარამეტრები"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:96
 msgid "Maximum file size"
-msgstr ""
+msgstr "ფაილის მაქსიმალური ზომა"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:99
 msgid "File size unit"
-msgstr ""
+msgstr "ფაილის ზომის ერთეული"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "Bytes"
-msgstr ""
+msgstr "ბაიტი"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "MB"
-msgstr ""
+msgstr "MB"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "GB"
-msgstr ""
+msgstr "GB"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:104
 msgid "The server accepts up to %s."
-msgstr ""
+msgstr "სერვერი იღებს მაქსიმუმ %s."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:106
 msgid "Allowed file types"
-msgstr ""
+msgstr "ფაილების დაშვებული ტიპები"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:128
 msgid "The actual file content is checked. Server upload and image limits also apply."
-msgstr ""
+msgstr "მოწმდება ფაილის ფაქტობრივი შიგთავსი. ასევე მოქმედებს სერვერის ატვირთვისა და სურათის შეზღუდვები."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:131
 msgid "Target collection"
-msgstr ""
+msgstr "სამიზნე კოლექცია"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:133
 msgid "Choose a collection"
-msgstr ""
+msgstr "კოლექციის არჩევა"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:137
 msgid "When a related item is deleted"
-msgstr ""
+msgstr "დაკავშირებული ელემენტის წაშლისას"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:139
 msgid "Prevent deletion"
-msgstr ""
+msgstr "წაშლის აკრძალვა"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:140
 msgid "Remove the link from the items"
-msgstr ""
+msgstr "ელემენტებიდან კავშირის ამოშლა"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:143
 msgid "A required relation always prevents deletion."
-msgstr ""
+msgstr "სავალდებულო კავშირი ყოველთვის კრძალავს წაშლას."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:144
 msgid "A record cannot be deleted while items link to it."
-msgstr ""
+msgstr "ჩანაწერი ვერ წაიშლება, სანამ მასთან ელემენტებია დაკავშირებული."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:145
 msgid "The link disappears from the items when the record is deleted."
-msgstr ""
+msgstr "ჩანაწერის წაშლისას ელემენტებიდან კავშირი გაქრება."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:146
 msgid "A record chosen as a default value cannot be deleted until the default changes."
-msgstr ""
+msgstr "ნაგულისხმევ მნიშვნელობად არჩეული ჩანაწერი ვერ წაიშლება, სანამ ნაგულისხმევ მნიშვნელობას არ შეცვლით."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:153
 msgid "Minimum text length"
-msgstr ""
+msgstr "ტექსტის მინიმალური სიგრძე"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:158
 msgid "Maximum text length"
-msgstr ""
+msgstr "ტექსტის მაქსიმალური სიგრძე"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:163
 msgid "Minimum numeric value"
-msgstr ""
+msgstr "მინიმალური რიცხვითი მნიშვნელობა"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:168
 msgid "Maximum numeric value"
-msgstr ""
+msgstr "მაქსიმალური რიცხვითი მნიშვნელობა"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:173
 msgid "Maximum number of values"
-msgstr ""
+msgstr "მნიშვნელობების მაქსიმალური რაოდენობა"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:176
 msgid "Leave empty to use the storage limit."
-msgstr ""
+msgstr "საცავის ზღვრის გამოსაყენებლად დატოვეთ ცარიელი."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:178
 msgid "HTML length includes markup. Limits apply to each value."
-msgstr ""
+msgstr "HTML-ის სიგრძე მონიშვნის კოდსაც მოიცავს. შეზღუდვები თითოეულ მნიშვნელობაზე ვრცელდება."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:179
 msgid "Strings are stored with a maximum of 255 characters. Limits apply to each value."
-msgstr ""
+msgstr "სტრიქონი მაქსიმუმ 255 სიმბოლოთი ინახება. შეზღუდვები თითოეულ მნიშვნელობაზე ვრცელდება."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:183
 msgid "Use a default value"
-msgstr ""
+msgstr "ნაგულისხმევი მნიშვნელობის გამოყენება"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:186
 msgid "Initial value"
-msgstr ""
+msgstr "საწყისი მნიშვნელობა"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:189
 msgid "Current date and time"
-msgstr ""
+msgstr "მიმდინარე თარიღი და დრო"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:190
 msgid "Specified date"
-msgstr ""
+msgstr "მითითებული თარიღი"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:193
 msgid "Filled when opening a new item form, using site time. You can edit the displayed value before saving."
-msgstr ""
+msgstr "ახალი ელემენტის ფორმის გახსნისას საიტის დროით შეივსება. ნაჩვენები მნიშვნელობა შენახვამდე შეგიძლიათ შეცვალოთ."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:196
 msgid "Could not load default choices. Try again."
-msgstr ""
+msgstr "ნაგულისხმევი ვარიანტები ვერ ჩაიტვირთა. სცადეთ ხელახლა."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:198
 #: modules/johncms/collections/templates/admin/field-form.twig:199
 #: modules/johncms/collections/templates/admin/field-form.twig:210
 #: modules/johncms/collections/templates/admin/field-form.twig:265
 msgid "Default value"
-msgstr ""
+msgstr "ნაგულისხმევი მნიშვნელობა"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:199
 #: modules/johncms/collections/templates/admin/field-form.twig:217
 msgid "Default values"
-msgstr ""
+msgstr "ნაგულისხმევი მნიშვნელობები"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:203
 msgid "Choose the default value to keep. Other values remain in the draft until you save."
-msgstr ""
+msgstr "აირჩიეთ შესანარჩუნებელი ნაგულისხმევი მნიშვნელობა. სხვა მნიშვნელობები შენახვამდე მონახაზში დარჩება."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:205
 msgid "Use this value"
-msgstr ""
+msgstr "ამ მნიშვნელობის გამოყენება"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:220
 msgid "Pre-filled for new items. Existing items are not changed."
-msgstr ""
+msgstr "ახალი ელემენტებისთვის წინასწარ ივსება. არსებული ელემენტები არ იცვლება."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:221
 msgid "Use 1 for Yes and 0 for No."
-msgstr ""
+msgstr "„კი“-სთვის გამოიყენეთ 1, „არა“-სთვის — 0."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:222
 msgid "Enter a date as YYYY-MM-DD, for example 2026-11-06."
-msgstr ""
+msgstr "შეიყვანეთ თარიღი YYYY-MM-DD ფორმატით, მაგალითად, 2026-11-06."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:223
 msgid "Enter date and time as YYYY-MM-DD HH:MM:SS, for example 2026-11-06 12:30:00."
-msgstr ""
+msgstr "შეიყვანეთ თარიღი და დრო YYYY-MM-DD HH:MM:SS ფორმატით, მაგალითად, 2026-11-06 12:30:00."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:233
 #: modules/johncms/collections/templates/admin/fields.twig:41
 msgid "Properties"
-msgstr ""
+msgstr "თვისებები"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:237
 msgid "Field role"
-msgstr ""
+msgstr "ველის როლი"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:239
 msgid "Ordinary field"
-msgstr ""
+msgstr "ჩვეულებრივი ველი"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:245
 msgid "A role gives the value a special meaning on the site."
-msgstr ""
+msgstr "როლი მნიშვნელობას საიტზე განსაკუთრებულ დანიშნულებას ანიჭებს."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:251
 msgid "The order of the fields in the form of an item and of the columns of the list."
-msgstr ""
+msgstr "ველების მიმდევრობა ელემენტის ფორმაში და სვეტების მიმდევრობა სიაში."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:251
 msgid "The form of an item orders this field by the layout of the collection."
-msgstr ""
+msgstr "ელემენტის ფორმა ამ ველს კოლექციის განლაგების მიხედვით ათავსებს."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:255
 msgid "Show in the list of items"
-msgstr ""
+msgstr "ელემენტების სიაში ჩვენება"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:256
 msgid "The value becomes a column of the list of the items in the panel."
-msgstr ""
+msgstr "მნიშვნელობა პანელში ელემენტების სიის სვეტი ხდება."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:268
 #: modules/johncms/collections/templates/admin/item-preview.twig:14
 msgid "Back"
-msgstr ""
+msgstr "უკან"
 
 #: modules/johncms/collections/templates/admin/fields.twig:25
 msgid "There are no fields yet"
-msgstr ""
+msgstr "ველები ჯერ არ არის"
 
 #: modules/johncms/collections/templates/admin/fields.twig:26
 msgid "Every item has a name, a code and two texts. Add a field for anything else it should carry: an author, a price, a date."
-msgstr ""
+msgstr "ყველა ელემენტს აქვს სახელი, კოდი და ორი ტექსტი. დაამატეთ ველი სხვა საჭირო ინფორმაციისთვის, მაგალითად, ავტორისთვის, ფასისთვის ან თარიღისთვის."
 
 #: modules/johncms/collections/templates/admin/fields.twig:57
 msgid "Multiple"
-msgstr ""
+msgstr "მრავალმნიშვნელობიანი"
 
 #: modules/johncms/collections/templates/admin/fields.twig:58
 msgid "In the list"
-msgstr ""
+msgstr "სიაში"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:53
 msgid "The last part of the address. Leave it empty to make it from the name."
-msgstr ""
+msgstr "მისამართის ბოლო ნაწილი. დატოვეთ ცარიელი, რომ სახელიდან შეიქმნას."
 
 #: modules/johncms/collections/templates/admin/item-form.twig:89
 msgid "Save and continue editing"
-msgstr ""
+msgstr "შენახვა და შეცვლის გაგრძელება"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:96
 msgid "Save changes before opening the preview or the published page."
-msgstr ""
+msgstr "გადახედვის ან გამოქვეყნებული გვერდის გახსნამდე შეინახეთ ცვლილებები."
 
 #: modules/johncms/collections/templates/admin/item-form.twig:100
 msgid "Publication settings require a separate permission."
-msgstr ""
+msgstr "გამოქვეყნების პარამეტრებს ცალკე ნებართვა სჭირდება."
 
 #: modules/johncms/collections/templates/admin/item-form.twig:108
 msgid "A turned off item is not shown on the site, whatever its dates."
-msgstr ""
+msgstr "გამორთული ელემენტი საიტზე არ გამოჩნდება, თარიღების მიუხედავად."
 
 #: modules/johncms/collections/templates/admin/item-form.twig:116
 msgid "Active to"
-msgstr ""
+msgstr "აქტიურია თარიღამდე"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:119
 msgid "Leave the dates empty to show the item from the moment it is saved and without an end."
-msgstr ""
+msgstr "დატოვეთ თარიღები ცარიელი, რომ ელემენტი შენახვისთანავე გამოჩნდეს და ვადა არ გაუვიდეს."
 
 #: modules/johncms/collections/templates/admin/item-form.twig:146
 msgid "The smaller the number, the higher the item in the lists."
-msgstr ""
+msgstr "რაც უფრო პატარაა რიცხვი, მით უფრო ზემოთ ჩანს ელემენტი სიებში."
 
 #: modules/johncms/collections/templates/admin/item-preview.twig:8
 msgid "Preview. This page does not publish the item or count a view."
-msgstr ""
+msgstr "გადახედვა. ეს გვერდი არ აქვეყნებს ელემენტს და ნახვად არ ითვლება."
 
 #: modules/johncms/collections/templates/admin/items-results.twig:19
 msgid "There are no items yet"
-msgstr ""
+msgstr "ელემენტები ჯერ არ არის"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:19
 msgid "Nothing found"
-msgstr ""
+msgstr "ვერაფერი მოიძებნა"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:20
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "შეცვალეთ საძიებო ფრაზა ან გაასუფთავეთ ფილტრები."
 
 #: modules/johncms/collections/templates/admin/items-results.twig:37
 msgid "Destination section for moving"
-msgstr ""
+msgstr "გადასატანი ელემენტების სამიზნე განყოფილება"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:38
 msgid "Continue"
-msgstr ""
+msgstr "გაგრძელება"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:39
 msgid "Select between 1 and 100 records on this page, then continue to confirmation."
-msgstr ""
+msgstr "აირჩიეთ 1-დან 100-მდე ჩანაწერი ამ გვერდზე, შემდეგ გადადით დადასტურებაზე."
 
 #: modules/johncms/collections/templates/admin/items-results.twig:47
 msgid "Found: %s"
-msgstr ""
+msgstr "მოიძებნა: %s"
 
 #: modules/johncms/collections/templates/admin/items.twig:37
 msgid "Search the items"
-msgstr ""
+msgstr "ელემენტების ძიება"
 
 #: modules/johncms/collections/templates/admin/items.twig:38
 msgid "Name, code or ID"
-msgstr ""
+msgstr "სახელი, კოდი ან ID"
 
 #: modules/johncms/collections/templates/admin/items.twig:55
 msgid "%d not shown"
-msgstr ""
+msgstr "არ ჩანს %d"
 
 #: modules/johncms/collections/templates/admin/items.twig:55
 msgid "Select at most %d records."
-msgstr ""
+msgstr "აირჩიეთ მაქსიმუმ %d ჩანაწერი."
 
 #: modules/johncms/collections/templates/admin/items.twig:58
 msgid "Publish"
-msgstr ""
+msgstr "გამოქვეყნება"
 
 #: modules/johncms/collections/templates/admin/items.twig:59
 msgid "Hide"
-msgstr ""
+msgstr "დამალვა"
 
 #: modules/johncms/collections/templates/admin/items.twig:62
 msgid "Move to"
-msgstr ""
+msgstr "გადატანა აქ"
 
 #: modules/johncms/collections/templates/admin/items.twig:71
 msgid "Clear selection"
-msgstr ""
+msgstr "არჩევანის გასუფთავება"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:11
 msgid "«%1$s» is the default value of the field «%2$s»."
-msgstr ""
+msgstr "„%1$s“ არის ველის „%2$s“ ნაგულისხმევი მნიშვნელობა."
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:12
 msgid "«%1$s» is linked from «%2$s» through the field «%3$s»."
-msgstr ""
+msgstr "„%2$s“ დაკავშირებულია ელემენტთან „%1$s“ ველის „%3$s“ მეშვეობით."
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:15
 msgid "The field «%1$s» of the collection «%2$s» links to this collection."
-msgstr ""
+msgstr "კოლექციის „%2$s“ ველი „%1$s“ ამ კოლექციაზე მიუთითებს."
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:24
 msgid "And %d more."
-msgstr ""
+msgstr "და კიდევ %d."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:38
 msgid "Its part of the address: letters, digits, dot, plus, hyphen or underscore."
-msgstr ""
+msgstr "მისამართის ეს ნაწილი შეიძლება შეიცავდეს ასოებს, ციფრებს, წერტილს, პლუსს, დეფისს ან ქვედა ტირეს."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:42
 msgid "Short description"
-msgstr ""
+msgstr "მოკლე აღწერა"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:44
 msgid "Plain text of a sentence or two, under the heading of the section and on its card in the list."
-msgstr ""
+msgstr "ერთი ან ორი წინადადება ჩვეულებრივი ტექსტით, განყოფილების სათაურის ქვეშ და სიაში მის ბარათზე."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta title"
-msgstr ""
+msgstr "მეტასათაური"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:55
 msgid "Section metadata (JSON)"
-msgstr ""
+msgstr "განყოფილების მეტადატა (JSON)"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:57
 msgid "A JSON object with custom section settings. Use {} to clear it."
-msgstr ""
+msgstr "JSON ობიექტი განყოფილების მორგებული პარამეტრებით. გასასუფთავებლად გამოიყენეთ {}."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:72
 msgid "Inside"
-msgstr ""
+msgstr "შიგნით"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:75
 msgid "The top of the collection"
-msgstr ""
+msgstr "კოლექციის უმაღლესი დონე"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:84
 msgid "The smaller the number, the higher the section among its neighbours."
-msgstr ""
+msgstr "რაც უფრო პატარაა რიცხვი, მით უფრო ზემოთ ჩანს განყოფილება იმავე დონის სხვა განყოფილებებთან შედარებით."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:90
 msgid "A turned off section and what stands in it are not shown on the site."
-msgstr ""
+msgstr "გამორთული განყოფილება და მისი შიგთავსი საიტზე არ ჩანს."
 
 #: modules/johncms/collections/templates/admin/sections.twig:25
 msgid "There are no sections yet"
-msgstr ""
+msgstr "განყოფილებები ჯერ არ არის"
 
 #: modules/johncms/collections/templates/admin/sections.twig:26
 msgid "Sections group the items into a tree and become a part of their address on the site."
-msgstr ""
+msgstr "განყოფილებები ელემენტებს ხის სტრუქტურაში აჯგუფებს და საიტზე მათი მისამართის ნაწილი ხდება."
 
 #: modules/johncms/collections/templates/admin/sections.twig:65
 msgid "Own: %s"
-msgstr ""
+msgstr "უშუალოდ ამ განყოფილებაში: %s"
 
 #: modules/johncms/collections/templates/admin/sections.twig:70
 msgid "Shown"
-msgstr ""
+msgstr "ნაჩვენებია"
 
 #: modules/johncms/collections/templates/public/listing.twig:20
 msgid "The list is empty"
-msgstr ""
+msgstr "სია ცარიელია"
 

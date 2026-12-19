@@ -20,17 +20,17 @@ msgstr ""
 #: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:31
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:28
 msgid "Community"
-msgstr ""
+msgstr "საზოგადოება"
 
 #: modules/johncms/community/src/Application/Controllers/AdministrationController.php:35
 #: modules/johncms/community/templates/public/index.twig:15
 msgid "Administration"
-msgstr ""
+msgstr "ადმინისტრაცია"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:35
 #: modules/johncms/community/templates/public/index.twig:19
 msgid "Birthdays"
-msgstr ""
+msgstr "დაბადების დღეები"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityIndexController.php:26
 #: modules/johncms/community/src/Application/Menu/CommunityMenuItemProvider.php:25
@@ -38,111 +38,111 @@ msgstr ""
 #: modules/johncms/community/templates/public/index.twig:14
 #: modules/johncms/community/templates/public/index.twig:24
 msgid "Users"
-msgstr ""
+msgstr "მომხმარებლები"
 
 #: modules/johncms/community/src/Application/Controllers/CommunitySearchController.php:35
 #: modules/johncms/community/templates/public/components/back-links.twig:3
 #: modules/johncms/community/templates/public/index.twig:7
 msgid "User Search"
-msgstr ""
+msgstr "მომხმარებლების ძიება"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:35
 msgid "List of users"
-msgstr ""
+msgstr "მომხმარებლების სია"
 
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
 msgid "Open the lists of the community"
-msgstr ""
+msgstr "საზოგადოების სიების გახსნა"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 #: modules/johncms/community/templates/public/components/search-form.twig:3
 #: modules/johncms/community/templates/public/components/search-form.twig:6
 msgid "Nickname"
-msgstr ""
+msgstr "მეტსახელი"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 msgid "Invalid length"
-msgstr ""
+msgstr "არასწორი სიგრძე"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:22
 msgid "Forum"
-msgstr ""
+msgstr "ფორუმი"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:27
 msgid "Guestbook"
-msgstr ""
+msgstr "სტუმრების წიგნი"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:32
 msgid "Comments"
-msgstr ""
+msgstr "კომენტარები"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:41
 msgid "Karma"
-msgstr ""
+msgstr "კარმა"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:54
 msgid "Most active in Guestbook"
-msgstr ""
+msgstr "ყველაზე აქტიური სტუმრების წიგნში"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
 msgid "Most commentators"
-msgstr ""
+msgstr "ყველაზე მეტი კომენტარის ავტორები"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
 msgid "Best Karma"
-msgstr ""
+msgstr "უმაღლესი კარმა"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:72
 msgid "Most active in Forum"
-msgstr ""
+msgstr "ყველაზე აქტიური ფორუმზე"
 
 #: modules/johncms/community/templates/public/components/back-links.twig:2
 #: modules/johncms/community/templates/public/search.twig:28
 #: modules/johncms/community/templates/public/top.twig:24
 msgid "Back"
-msgstr ""
+msgstr "უკან"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:8
 msgid "Search"
-msgstr ""
+msgstr "ძიება"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:11
 msgid "The search is performed by Nickname and are case-insensitive."
-msgstr ""
+msgstr "ძიება მეტსახელით ხდება და ასოთა რეგისტრს არ ითვალისწინებს."
 
 #: modules/johncms/community/templates/public/components/user-list.twig:8
 msgid "Total"
-msgstr ""
+msgstr "სულ"
 
 #: modules/johncms/community/templates/public/components/user-list.twig:12
 msgid "List is empty"
-msgstr ""
+msgstr "სია ცარიელია"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:4
 #: modules/johncms/community/templates/public/components/user-row.twig:11
 msgid "post"
 msgid_plural "posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "შეტყობინება"
+msgstr[1] "შეტყობინება"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:6
 msgid "comment"
 msgid_plural "comments"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "კომენტარი"
+msgstr[1] "კომენტარი"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:9
 msgid "point"
 msgid_plural "points"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ქულა"
+msgstr[1] "ქულა"
 
 #: modules/johncms/community/templates/public/index.twig:16
 #: modules/johncms/community/templates/public/top.twig:14
 msgid "Top Activity"
-msgstr ""
+msgstr "ყველაზე აქტიური წევრები"
 
 #: modules/johncms/community/templates/public/search.twig:25
 msgid "No users found"
-msgstr ""
+msgstr "მომხმარებლები ვერ მოიძებნა"
 

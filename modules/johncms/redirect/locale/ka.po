@@ -15,7 +15,7 @@ msgstr ""
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
 msgid "Redirect to an external link"
-msgstr "გადამისამართება გარე ბმულზე"
+msgstr "გარე ბმულზე გადამისამართება"
 
 #: modules/johncms/redirect/templates/public/index.twig:13
 msgid "External Link"
@@ -27,15 +27,15 @@ msgstr "ყურადღება!"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"
-msgstr "თქვენ აპირებთ დატოვოთ საიტი და გადახვიდეთ გარე ბმულზე"
+msgstr "თქვენ ტოვებთ ჩვენს საიტს და გარე ბმულზე გადადიხართ."
 
 #: modules/johncms/redirect/templates/public/index.twig:20
 msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "ჩვენი საიტის ადმინისტრაცია პასუხს არ აგებს გარე საიტის შემცველობაზე"
+msgstr "ჩვენი საიტის ადმინისტრაცია არ არის პასუხისმგებელი გარე საიტების შიგთავსზე."
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "მკაცრად რეკომენდებულია, რომ გარე საიტებზე არ მიუთითოთ პირადი მონაცემები (მეტსახელი, პაროლი), რომელიც მითითებული გაქვთ საიტზე %s"
+msgstr "გირჩევთ, მესამე მხარის საიტებზე არ შეიყვანოთ სერვისის (%s) ანგარიშის მონაცემები, მაგალითად, მომხმარებლის სახელი ან პაროლი."
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"

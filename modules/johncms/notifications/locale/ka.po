@@ -15,7 +15,7 @@ msgstr ""
 
 #: modules/johncms/notifications/src/Application/Controllers/ClearController.php:32
 msgid "Notifications are cleared!"
-msgstr ""
+msgstr "შეტყობინებები გასუფთავდა."
 
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:43
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:54
@@ -24,86 +24,86 @@ msgstr ""
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:12
 #: modules/johncms/notifications/templates/public/panel.twig:12
 msgid "Notifications"
-msgstr ""
+msgstr "შეტყობინებები"
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:29
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:53
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:14
 #: modules/johncms/notifications/templates/public/panel.twig:14
 msgid "Notification settings"
-msgstr ""
+msgstr "შეტყობინებების პარამეტრები"
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:79
 msgid "Settings saved!"
-msgstr ""
+msgstr "პარამეტრები შენახულია."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:10
 #: modules/johncms/notifications/templates/public/actions.twig:12
 msgid "Clear notifications"
-msgstr ""
+msgstr "შეტყობინებების გასუფთავება"
 
 #: modules/johncms/notifications/templates/admin/actions.twig:16
 #: modules/johncms/notifications/templates/public/actions.twig:7
 msgid "Clear all personal notifications? They cannot be restored."
-msgstr ""
+msgstr "გსურთ ყველა პირადი შეტყობინების გასუფთავება? მათი აღდგენა შეუძლებელი იქნება."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:18
 #: modules/johncms/notifications/templates/public/actions.twig:14
 msgid "Could not clear notifications. Please try again."
-msgstr ""
+msgstr "შეტყობინებები ვერ გასუფთავდა. სცადეთ ხელახლა."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:24
 #: modules/johncms/notifications/templates/public/actions.twig:8
 msgid "Clear all"
-msgstr ""
+msgstr "ყველას გასუფთავება"
 
 #: modules/johncms/notifications/templates/admin/content.twig:17
 #: modules/johncms/notifications/templates/admin/content.twig:18
 #: modules/johncms/notifications/templates/public/content.twig:18
 msgid "Needs attention"
-msgstr ""
+msgstr "საჭიროებს ყურადღებას"
 
 #: modules/johncms/notifications/templates/admin/content.twig:35
 #: modules/johncms/notifications/templates/admin/content.twig:37
 #: modules/johncms/notifications/templates/public/content.twig:37
 msgid "Personal notifications"
-msgstr ""
+msgstr "პირადი შეტყობინებები"
 
 #: modules/johncms/notifications/templates/admin/content.twig:43
 #: modules/johncms/notifications/templates/public/content.twig:43
 msgid "No personal notifications."
-msgstr ""
+msgstr "პირადი შეტყობინებები არ არის."
 
 #: modules/johncms/notifications/templates/admin/content.twig:44
 #: modules/johncms/notifications/templates/public/content.twig:44
 msgid "New events will appear here."
-msgstr ""
+msgstr "ახალი მოვლენები აქ გამოჩნდება."
 
 #: modules/johncms/notifications/templates/admin/content.twig:56
 #: modules/johncms/notifications/templates/public/content.twig:57
 msgid "New"
-msgstr ""
+msgstr "ახალი"
 
 #: modules/johncms/notifications/templates/admin/index.twig:15
 #: modules/johncms/notifications/templates/public/index.twig:18
 msgid "Settings"
-msgstr ""
+msgstr "პარამეტრები"
 
 #: modules/johncms/notifications/templates/admin/settings.twig:22
 #: modules/johncms/notifications/templates/public/settings.twig:24
 msgid "Display the number of unread messages in the forum"
-msgstr ""
+msgstr "ფორუმზე წაუკითხავი შეტყობინებების რაოდენობის ჩვენება"
 
 #: modules/johncms/notifications/templates/admin/settings.twig:28
 #: modules/johncms/notifications/templates/public/settings.twig:30
 msgid "Tell me when members react to my posts"
-msgstr ""
+msgstr "შემატყობინეთ, როდესაც წევრები ჩემს შეტყობინებებზე რეაქციას დატოვებენ"
 
 #: modules/johncms/notifications/templates/public/settings.twig:34
 msgid "Save"
-msgstr ""
+msgstr "შენახვა"
 
 #: modules/johncms/notifications/templates/public/settings.twig:35
 msgid "Cancel"
-msgstr ""
+msgstr "გაუქმება"
 
