@@ -27,25 +27,25 @@ msgstr "管理面板"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The system update is not complete"
-msgstr ""
+msgstr "系統更新尚未完成"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:15
 msgid "The files of the site expect one change the database has not been through yet."
 msgid_plural "The files of the site expect %d changes the database has not been through yet."
-msgstr[0] ""
+msgstr[0] "網站檔案需要 %d 項資料庫尚未執行的變更。"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:17
 msgid "Run the system update to synchronize declarations and complete module updates."
-msgstr ""
+msgstr "執行系統更新以同步宣告並完成模組更新。"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:21
 msgid "Update the system"
-msgstr ""
+msgstr "更新系統"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:8
 #: modules/johncms/admin/templates/reaction-settings.twig:38
 msgid "General"
-msgstr ""
+msgstr "一般"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:9
 msgid "Mail"
@@ -54,27 +54,27 @@ msgstr "郵件"
 #: themes/default/templates/admin/components/settings-tabs.twig:10
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:61
 msgid "Images in the editor"
-msgstr ""
+msgstr "編輯器中的圖片"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:11
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:62
 msgid "Captcha"
-msgstr ""
+msgstr "驗證碼"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:12
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:54
 msgid "Mentions"
-msgstr ""
+msgstr "提及"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:13
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:57
 msgid "Reactions"
-msgstr ""
+msgstr "表情回應"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
-msgstr ""
+msgstr "登入服務"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
@@ -118,7 +118,7 @@ msgstr "搜尋"
 #: modules/johncms/admin/templates/dashboard/security.twig:39
 #: modules/johncms/admin/templates/dashboard/security.twig:40
 msgid "IP Whois"
-msgstr ""
+msgstr "IP Whois 查詢"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:43
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:71
@@ -138,14 +138,14 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/tabs.twig:8
 #: modules/johncms/admin/templates/user-roles.twig:23
 msgid "Roles"
-msgstr ""
+msgstr "角色"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:44
 #: modules/johncms/admin/src/Application/Controllers/Access/AuthLogController.php:64
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:66
 #: modules/johncms/admin/templates/dashboard/security.twig:14
 msgid "Sign-in log"
-msgstr ""
+msgstr "登入紀錄"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:45
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:41
@@ -170,7 +170,7 @@ msgstr "資料庫清理"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:48
 msgid "Antiflood"
-msgstr "防洪"
+msgstr "防灌水"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:49
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:72
@@ -197,7 +197,7 @@ msgstr "論壇"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:57
 msgid "Collections"
-msgstr "收藏"
+msgstr "合集"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:58
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:56
@@ -210,12 +210,12 @@ msgstr "廣告"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:59
 msgid "Consents"
-msgstr "同意"
+msgstr "同意項目"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:60
 #: modules/johncms/admin/templates/user/edit.twig:75
 msgid "Contacts"
-msgstr "聯絡人"
+msgstr "聯絡方式"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:61
 #: modules/johncms/admin/templates/counter-form.twig:94
@@ -232,7 +232,7 @@ msgstr "計數器"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:63
 msgid "Manage modules"
-msgstr ""
+msgstr "管理模組"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
 #: modules/johncms/admin/templates/dashboard/system.twig:10
@@ -282,22 +282,22 @@ msgstr "維護"
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
 #: modules/johncms/admin/src/Application/Controllers/System/StyleGuideController.php:23
 msgid "Style guide"
-msgstr ""
+msgstr "樣式指南"
 
 #: themes/default/templates/admin/components/topbar.twig:12
 msgid "Menu"
-msgstr ""
+msgstr "選單"
 
 #: themes/default/templates/admin/components/topbar.twig:85
 msgid "My profile"
-msgstr ""
+msgstr "我的個人檔案"
 
 #: themes/default/templates/admin/components/topbar.twig:91
 #: themes/default/templates/admin/layouts/default.twig:49
 #: themes/default/templates/admin/layouts/default.twig:51
 #: themes/default/templates/admin/layouts/guest.twig:34
 msgid "Back to the site"
-msgstr ""
+msgstr "返回網站"
 
 #: themes/default/templates/admin/components/ui/dialog.twig:25
 #: themes/default/templates/admin/components/ui/toasts.twig:8
@@ -306,15 +306,43 @@ msgstr ""
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:17
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:17
 msgid "Close"
-msgstr ""
+msgstr "關閉"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:21
+msgid "Remove: %s"
+msgstr "移除：%s"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:22
+msgid "%s is larger than %s: the server does not take it."
+msgstr "%s 超過 %s：伺服器無法接收。"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:31
+msgid "Drop the files here"
+msgstr "將檔案拖放到這裡"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose files"
+msgstr "選擇檔案"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose a file"
+msgstr "選擇檔案"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Add more"
+msgstr "新增更多"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Replace"
+msgstr "取代"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
-msgstr ""
+msgstr "移除篩選條件"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:18
 msgid "Reset filters"
-msgstr ""
+msgstr "重設篩選"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:19
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
@@ -345,27 +373,31 @@ msgstr "儲存"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:32
 msgid "More ways to save"
-msgstr ""
+msgstr "更多儲存方式"
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:41
+msgid "Save and add another"
+msgstr "儲存並新增另一筆"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:38
 msgid "Save and close"
-msgstr ""
+msgstr "儲存並關閉"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:9
 msgid "Visitors see this text in the language of their interface. When it is empty for that language, the text in the default language of the site — %s — is shown instead."
-msgstr ""
+msgstr "訪客會以介面語言看到此文字。若該語言未填寫，則改為顯示網站的預設語言（%s）文字。"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:11
 msgid "When the default language is empty too, the English text is shown."
-msgstr ""
+msgstr "若預設語言也未填寫，則顯示英文文字。"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:14
 msgid "It is enough to fill in the default language. Fill in another language only where its text has to differ."
-msgstr ""
+msgstr "只需填寫預設語言。僅在文字需要不同時，才需填寫其他語言。"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
-msgstr ""
+msgstr "變更預設語言"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:49
@@ -374,7 +406,7 @@ msgstr "語言"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:44
 msgid "default"
-msgstr ""
+msgstr "預設"
 
 #: themes/default/templates/admin/components/ui/user-cell.twig:17
 #: themes/default/templates/admin/layouts/default.twig:45
@@ -389,36 +421,36 @@ msgstr "線上"
 
 #: themes/default/templates/admin/layouts/default.twig:54
 msgid "Expand the menu"
-msgstr ""
+msgstr "展開選單"
 
 #: themes/default/templates/admin/layouts/default.twig:57
 msgid "Collapse the menu"
-msgstr ""
+msgstr "收合選單"
 
 #: themes/default/templates/admin/layouts/default.twig:101
 #: themes/default/templates/admin/layouts/default.twig:115
 #: modules/johncms/contacts/templates/admin/messages.twig:24
 msgid "Loading"
-msgstr ""
+msgstr "載入中"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:124
 msgid "Delete role"
-msgstr ""
+msgstr "刪除角色"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:138
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:188
 msgid "A built-in role cannot be deleted"
-msgstr ""
+msgstr "內建角色無法刪除"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:142
 #, php-format
 msgid "The role \"%s\" is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "角色「%s」將被永久刪除。此操作無法復原。"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
 msgid "It is held by one account, which loses everything the role granted it."
 msgid_plural "It is held by %d accounts, which lose everything the role granted them."
-msgstr[0] ""
+msgstr[0] "有 %d 個帳號持有此角色，這些帳號將失去此角色賦予的所有權限。"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88
@@ -443,7 +475,7 @@ msgstr "刪除"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:193
 msgid "The role is deleted"
-msgstr ""
+msgstr "角色已刪除"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:226
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:98
@@ -455,28 +487,28 @@ msgstr "變更已成功儲存"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:229
 msgid "A role with this identifier already exists"
-msgstr ""
+msgstr "已有使用此識別碼的角色"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:260
 msgid "The identifier may hold lower case letters, digits and hyphens, and starts with a letter"
-msgstr ""
+msgstr "識別碼可包含小寫字母、數字和連字號，且必須以字母開頭"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 #: modules/johncms/admin/templates/roles.twig:13
 msgid "New role"
-msgstr ""
+msgstr "新增角色"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 msgid "Role:"
-msgstr ""
+msgstr "角色："
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:75
 msgid "The expiry date is not a date"
-msgstr ""
+msgstr "到期日不是有效日期"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:158
 msgid "Roles of the user"
-msgstr ""
+msgstr "使用者的角色"
 
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
 msgid "Dashboard"
@@ -520,16 +552,16 @@ msgstr "設定已成功儲存"
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:45
 #: modules/johncms/admin/templates/modules.twig:19
 msgid "Install a module from a file"
-msgstr ""
+msgstr "從檔案安裝模組"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:65
 msgid "Choose a zip file with the module"
-msgstr ""
+msgstr "選擇包含模組的 zip 檔案"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:95
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:162
 msgid "Done"
-msgstr ""
+msgstr "完成"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:102
 #: modules/johncms/online/templates/public/components/ip-details.twig:14
@@ -538,15 +570,15 @@ msgstr "發生錯誤"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:52
 msgid "Installed modules"
-msgstr ""
+msgstr "已安裝的模組"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:53
 msgid "New modules"
-msgstr ""
+msgstr "新模組"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:54
 msgid "Need attention"
-msgstr ""
+msgstr "需要處理"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:103
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:153
@@ -572,23 +604,23 @@ msgstr "任務已加入佇列，將於一分鐘內開始執行"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:223
 msgid "Install the module"
-msgstr ""
+msgstr "安裝模組"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:224
 msgid "Switch the module on"
-msgstr ""
+msgstr "啟用模組"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:225
 msgid "Switch the module off"
-msgstr ""
+msgstr "停用模組"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:226
 msgid "Update the module"
-msgstr ""
+msgstr "更新模組"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:227
 msgid "Remove the module"
-msgstr ""
+msgstr "移除模組"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully changed"
@@ -600,28 +632,28 @@ msgstr "連結已成功新增"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is shown"
-msgstr ""
+msgstr "連結已顯示"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is hidden"
-msgstr ""
+msgstr "連結已隱藏"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:129
 msgid "The link has used up its hits or days. Raise the limit in its settings or start it over to show it again."
-msgstr ""
+msgstr "連結已用完點擊次數或天數。請在設定中提高上限，或重新開始以再次顯示。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:143
 msgid "The link starts over: its hits and days are counted anew, and it is shown."
-msgstr ""
+msgstr "連結已重新開始：點擊次數和天數重新計算，並再次顯示。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:168
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:12
 msgid "Delete link"
-msgstr ""
+msgstr "刪除連結"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:185
 msgid "The link is deleted"
-msgstr ""
+msgstr "連結已刪除"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:192
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:10
@@ -635,15 +667,15 @@ msgstr "確定要刪除所有未啟用的連結嗎？"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:214
 msgid "Inactive links deleted"
-msgstr ""
+msgstr "未啟用的連結已刪除"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:250
 msgid "Enter the title of the link"
-msgstr ""
+msgstr "請輸入連結的標題"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:255
 msgid "Enter the color as six hexadecimal digits, for example FF0000"
-msgstr ""
+msgstr "請輸入六位十六進位數字的顏色，例如 FF0000"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
 msgid "Edit link"
@@ -662,7 +694,7 @@ msgstr "所有人"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 msgid "Visitors who are signed in and guests can see this link."
-msgstr ""
+msgstr "已登入的使用者和訪客都能看到此連結。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
@@ -672,11 +704,11 @@ msgstr "訪客"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 msgid "Show this link only to visitors who are not signed in."
-msgstr ""
+msgstr "僅向未登入的訪客顯示此連結。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:375
 msgid "Show this link only to signed-in users."
-msgstr ""
+msgstr "僅向已登入的使用者顯示此連結。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Before the menu"
@@ -684,7 +716,7 @@ msgstr "選單之前"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Above the site menu."
-msgstr ""
+msgstr "網站選單上方。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "After the menu"
@@ -692,7 +724,7 @@ msgstr "選單之後"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "Below the site menu."
-msgstr ""
+msgstr "網站選單下方。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the top of the page"
@@ -700,7 +732,7 @@ msgstr "頁面頂部"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the start of the page content."
-msgstr ""
+msgstr "頁面內容開頭。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "At the bottom of the page"
@@ -708,7 +740,7 @@ msgstr "頁面底部"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "After the page content."
-msgstr ""
+msgstr "頁面內容之後。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
@@ -717,7 +749,7 @@ msgstr "所有頁面"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 msgid "Show on the homepage and every other page."
-msgstr ""
+msgstr "在首頁及其他所有頁面顯示。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
@@ -726,7 +758,7 @@ msgstr "僅限首頁"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 msgid "Show on the homepage only."
-msgstr ""
+msgstr "僅在首頁顯示。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
@@ -735,21 +767,21 @@ msgstr "除首頁外的所有頁面"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 msgid "Show on every page except the homepage."
-msgstr ""
+msgstr "在除首頁外的所有頁面顯示。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:56
 msgid "Antiflood Settings"
-msgstr "防洪設定"
+msgstr "防灌水設定"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
 #: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
-msgstr "白天"
+msgstr "日"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 msgid "The day delay applies all the time."
-msgstr ""
+msgstr "白天延遲全天適用。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 #: modules/johncms/admin/templates/antiflood.twig:54
@@ -758,7 +790,7 @@ msgstr "夜間"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 msgid "The night delay applies all the time."
-msgstr ""
+msgstr "夜間延遲全天適用。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:84
 msgid "Day / Night"
@@ -766,7 +798,7 @@ msgstr "白天 / 夜間"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:85
 msgid "The day delay applies in the hours of the day set below, the night one the rest of the time."
-msgstr ""
+msgstr "白天延遲適用於下方設定的白天時段，夜間延遲則適用於其餘時間。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:89
 msgid "Adaptive"
@@ -774,83 +806,83 @@ msgstr "自適應"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:90
 msgid "The day delay applies while somebody of the staff is on the site, the night one when nobody is."
-msgstr ""
+msgstr "有管理團隊成員在線上時適用白天延遲；沒有管理團隊成員在線上時則適用夜間延遲。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:52
 msgid "ERROR: Can not write file `captcha.local.php`"
-msgstr ""
+msgstr "錯誤：無法寫入檔案 `captcha.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:85
 msgid "Enter the name of the counter"
-msgstr ""
+msgstr "請輸入計數器的名稱"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:88
 msgid "Paste the code of the counter"
-msgstr ""
+msgstr "請貼上計數器的程式碼"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is saved"
-msgstr ""
+msgstr "計數器已儲存"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is added"
-msgstr ""
+msgstr "計數器已新增"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned on"
-msgstr ""
+msgstr "計數器已開啟"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned off"
-msgstr ""
+msgstr "計數器已關閉"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:141
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:10
 msgid "Delete counter"
-msgstr ""
+msgstr "刪除計數器"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:154
 msgid "The counter is deleted"
-msgstr ""
+msgstr "計數器已刪除"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 msgid "Edit counter"
-msgstr ""
+msgstr "編輯計數器"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 #: modules/johncms/admin/templates/counters.twig:13
 #: modules/johncms/admin/templates/counters.twig:30
 msgid "Add counter"
-msgstr ""
+msgstr "新增計數器"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:108
 msgid "Keep the original format"
-msgstr ""
+msgstr "保留原始格式"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:109
 msgid "A picture within the bounds is stored exactly as it was uploaded."
-msgstr ""
+msgstr "在範圍內的圖片會依上傳時的原始內容儲存。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:114
 msgid "The lightest of the three. Every upload is re-encoded."
-msgstr ""
+msgstr "三者中最輕量。每次上傳都會重新編碼。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:119
 msgid "Every upload is re-encoded. A transparent background turns into a solid one."
-msgstr ""
+msgstr "每次上傳都會重新編碼。透明背景會變成純色背景。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:41
 msgid "ERROR: Can not write file `mail.local.php`"
-msgstr ""
+msgstr "錯誤：無法寫入檔案 `mail.local.php`"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:61
 #: modules/johncms/admin/templates/mail-settings.twig:126
 msgid "Test message"
-msgstr ""
+msgstr "測試訊息"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:62
 msgid "If you are reading this, the mail settings of your website are working."
-msgstr ""
+msgstr "如果您看到此訊息，表示您網站的郵件設定可正常運作。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:65
 msgid "Invalid Email address"
@@ -858,69 +890,69 @@ msgstr "電子郵件地址無效"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:69
 msgid "The test message could not be sent."
-msgstr ""
+msgstr "無法傳送測試訊息。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:73
 #, php-format
 msgid "The test message was sent to %s."
-msgstr ""
+msgstr "測試訊息已傳送至 %s。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:94
 msgid "Mail Settings"
-msgstr ""
+msgstr "郵件設定"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:68
 msgid "Mentions in one message"
-msgstr ""
+msgstr "每則訊息可提及的人數"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:69
 msgid "users"
-msgstr ""
+msgstr "位使用者"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:72
 msgid "A message naming more people is not sent: the form asks to remove some."
-msgstr ""
+msgstr "若一則訊息提及超過上限的人數，將不會傳送：表單會要求移除部分對象。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:76
 msgid "Notifications per hour"
-msgstr ""
+msgstr "每小時通知數"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:77
 msgid "per hour"
-msgstr ""
+msgstr "每小時"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:80
 msgid "How many members one author may notify by mentions in an hour. The message is posted anyway; those over the limit are not notified."
-msgstr ""
+msgstr "一位作者一小時內可透過提及通知的會員人數。訊息仍會發布，但超過上限的對象不會收到通知。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:84
 msgid "Age of the account"
-msgstr ""
+msgstr "帳號註冊滿多久"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:85
 msgid "hours"
-msgstr ""
+msgstr "小時"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:88
 msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
-msgstr ""
+msgstr "帳號註冊未滿此時數時，提及其他使用者不會發出通知，可避免剛註冊的機器人打擾會員。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:86
 msgid "The settings are saved, but the logo did not arrive. Choose the file again."
-msgstr ""
+msgstr "設定已儲存，但未收到標誌檔案。請重新選擇檔案。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:87
 #, php-format
 msgid "The settings are saved, but the logo is larger than %d MB."
-msgstr ""
+msgstr "設定已儲存，但標誌大於 %d MB。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:88
 msgid "The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture."
-msgstr ""
+msgstr "設定已儲存，但標誌必須是 PNG、JPEG、WebP 或 GIF 圖片。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
-msgstr ""
+msgstr "設定已儲存，但無法處理標誌圖片。"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
@@ -934,12 +966,12 @@ msgstr "更新快取時發生錯誤"
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:40
 #, php-format
 msgid "The folders have changed, so the list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "資料夾已變更，因此重新建立表情符號列表。圖片：%d。"
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:52
 #, php-format
 msgid "The list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "表情符號列表已重新建立。圖片：%d。"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:55
 msgid "The task has been completed"
@@ -955,19 +987,19 @@ msgstr "任務已在執行中"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Routine"
-msgstr ""
+msgstr "例行"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Cleaning up and the caches. Safe to run at any time."
-msgstr ""
+msgstr "清理與快取。隨時執行皆安全。"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "After an update"
-msgstr ""
+msgstr "更新後"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "Run them in this order once the files of the site have been updated."
-msgstr ""
+msgstr "網站檔案更新後，請依此順序執行。"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:118
 msgid "Queued"
@@ -998,7 +1030,7 @@ msgstr "特赦已成功執行"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:59
 msgid "Every ban in force was lifted, except those given until lifted"
-msgstr ""
+msgstr "除設定為直到解除的封鎖外，所有生效中的封鎖均已解除"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:80
@@ -1049,38 +1081,38 @@ msgstr "註冊已確認"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:60
 msgid "The e-mail is confirmed"
-msgstr ""
+msgstr "電子郵件已確認"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:79
 msgid "The account is not waiting for approval any more"
-msgstr ""
+msgstr "帳號不再等待審核"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:83
 msgid "Delete the registration"
-msgstr ""
+msgstr "刪除註冊"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:84
 msgid "The account is removed for good. Nobody has let it in yet, so it leaves nothing behind."
-msgstr ""
+msgstr "帳號將被永久刪除。由於帳號尚未獲得核准，因此不會留下任何資料。"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:107
 msgid "Nobody is waiting for approval"
-msgstr ""
+msgstr "沒有等待審核的帳號"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:111
 msgid "Delete all registrations"
-msgstr ""
+msgstr "刪除所有註冊"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:112
 #, php-format
 msgid "%d account waiting for approval is removed for good."
 msgid_plural "%d accounts waiting for approval are removed for good."
-msgstr[0] ""
+msgstr[0] "%d 個等待審核的帳號已永久移除。"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:116
 #: modules/johncms/admin/templates/users/tabs.twig:22
 msgid "Delete all"
-msgstr ""
+msgstr "全部刪除"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:123
 msgid "All unconfirmed registrations were removed"
@@ -1088,17 +1120,17 @@ msgstr "所有未確認的註冊已移除"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:134
 msgid "Nobody from this address is waiting for approval"
-msgstr ""
+msgstr "沒有來自此位址的帳號在等待審核"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:138
 msgid "Delete the registrations from an address"
-msgstr ""
+msgstr "刪除來自某位址的註冊"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:140
 #, php-format
 msgid "%1$d account waiting for approval registered from %2$s is removed for good."
 msgid_plural "%1$d accounts waiting for approval registered from %2$s are removed for good."
-msgstr[0] ""
+msgstr[0] "有 %1$d 個從 %2$s 註冊的等待審核帳號已永久移除。"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
 msgid "All unconfirmed registrations with selected IP were deleted"
@@ -1106,7 +1138,7 @@ msgstr "所選 IP 的所有未確認註冊已刪除"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:188
 msgid "Nothing to delete"
-msgstr ""
+msgstr "沒有可刪除的項目"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:114
 msgid "User banned"
@@ -1117,11 +1149,11 @@ msgstr "使用者已被封鎖"
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:50
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:46
 msgid "Lift the ban"
-msgstr ""
+msgstr "解除封鎖"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:122
 msgid "The ban ends now. Its record stays in the history."
-msgstr ""
+msgstr "封鎖立即結束。其紀錄保留在歷史中。"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:132
 msgid "Ban terminated"
@@ -1129,11 +1161,11 @@ msgstr "封鎖已終止"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:139
 msgid "Delete the record of the ban"
-msgstr ""
+msgstr "刪除封鎖紀錄"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:140
 msgid "The ban goes with its record in the history, and the karma it cost comes back."
-msgstr ""
+msgstr "封鎖及其歷史紀錄將被刪除，扣除的聲望也會歸還。"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:150
 msgid "Ban deleted"
@@ -1142,11 +1174,11 @@ msgstr "封鎖已刪除"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:157
 #: modules/johncms/admin/templates/user/bans.twig:21
 msgid "Clear the history"
-msgstr ""
+msgstr "清除歷史紀錄"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:158
 msgid "Every ban that has run out or was lifted goes, with the karma it cost. The bans in force stay."
-msgstr ""
+msgstr "所有已到期或已解除的封鎖都會被刪除，並歸還扣除的聲望。生效中的封鎖會保留。"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:160
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:23
@@ -1173,7 +1205,7 @@ msgstr "封鎖"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "You cannot change this account"
-msgstr ""
+msgstr "您無法變更此帳號"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:322
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:325
@@ -1182,44 +1214,44 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:122
 #: modules/johncms/admin/templates/user/view.twig:69
 msgid "Bans"
-msgstr ""
+msgstr "封鎖"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:59
 #: modules/johncms/admin/templates/users-cleanup.twig:74
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:10
 msgid "Delete inactive accounts"
-msgstr ""
+msgstr "刪除長期未活動的帳號"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:74
 #, php-format
 msgid "%d account deleted"
 msgid_plural "%d accounts deleted"
-msgstr[0] ""
+msgstr[0] "已刪除 %d 個帳號"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:69
 msgid "The profile is saved"
-msgstr ""
+msgstr "個人檔案已儲存"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:103
 msgid "The password is changed"
-msgstr ""
+msgstr "密碼已變更"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:116
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:76
 msgid "Reset settings"
-msgstr ""
+msgstr "重設設定"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:117
 msgid "The settings of the account and of its forum go back to the defaults."
-msgstr ""
+msgstr "此帳號及其論壇的設定將重設為預設值。"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:121
 msgid "Reset"
-msgstr ""
+msgstr "重設"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:145
 msgid "The settings are reset"
-msgstr ""
+msgstr "設定已重設"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:155
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
@@ -1250,34 +1282,34 @@ msgstr "密碼"
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:48
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:125
 msgid "Sessions"
-msgstr ""
+msgstr "工作階段"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:67
 msgid "The session is closed"
-msgstr ""
+msgstr "工作階段已關閉"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:84
 #, php-format
 msgid "%d session is closed"
 msgid_plural "%d sessions are closed"
-msgstr[0] ""
+msgstr[0] "已關閉 %d 個工作階段"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
-msgstr "安全碼不正確"
+msgstr "驗證碼不正確"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:72
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "嘗試次數過多。請在 %s 後再試一次。"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:80
 msgid "Authorization failed"
-msgstr "授權失敗"
+msgstr "登入失敗"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:92
 msgid "You have not entered login"
-msgstr "您尚未輸入帳號"
+msgstr "您尚未輸入使用者名稱"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:96
 msgid "You have not entered password"
@@ -1287,7 +1319,7 @@ msgstr "您尚未輸入密碼"
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
+msgstr[0] "%d 分鐘"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:121
 #: modules/johncms/admin/src/Application/Middlewares/SuperAdminAccessMiddleware.php:55
@@ -1301,11 +1333,11 @@ msgstr "拒絕存取"
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:176
 #: modules/johncms/admin/templates/login.twig:51
 msgid "Login"
-msgstr "帳號"
+msgstr "登入"
 
 #: modules/johncms/admin/src/Application/Dashboard/PasswordGuessingAttentionProvider.php:41
 msgid "Addresses that may be guessing passwords"
-msgstr ""
+msgstr "可能正在猜測密碼的位址"
 
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
@@ -1314,31 +1346,31 @@ msgstr "等待註冊審核的使用者"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
-msgstr ""
+msgstr "工作排程器（cron）從未執行"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:45
 msgid "The task scheduler (cron) has stopped"
-msgstr ""
+msgstr "工作排程器（cron）已停止"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:53
 msgid "The disk is running out of space"
-msgstr ""
+msgstr "磁碟空間即將用盡"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:36
 msgid "Critical system checks failed"
-msgstr ""
+msgstr "嚴重的系統檢查失敗"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:40
 msgid "System check recommendations"
-msgstr ""
+msgstr "系統檢查建議"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:44
 msgid "Some system checks could not be completed"
-msgstr ""
+msgstr "部分系統檢查無法完成"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:29
 msgid "registered visitors today"
-msgstr "今日已註冊的訪客"
+msgstr "今日造訪的註冊使用者"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:31
 msgid "users registered today"
@@ -1346,39 +1378,39 @@ msgstr "今日註冊的使用者"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:30
 msgid "Find a user"
-msgstr ""
+msgstr "尋找使用者"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:31
 msgid "Search by IP"
-msgstr ""
+msgstr "依 IP 位址搜尋"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:32
 msgid "Add an advertisement"
-msgstr ""
+msgstr "新增廣告"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:33
 msgid "Site settings"
-msgstr ""
+msgstr "網站設定"
 
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:64
 msgid "Browsing as the user"
-msgstr ""
+msgstr "以使用者身分瀏覽"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:41
 msgid "Open the report on the state of the installation"
-msgstr ""
+msgstr "開啟安裝狀態報告"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:48
 msgid "Read the sign-in log"
-msgstr ""
+msgstr "查看登入紀錄"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
-msgstr ""
+msgstr "管理廣告"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
-msgstr ""
+msgstr "重建表情符號目錄"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:38
 #: modules/johncms/admin/templates/auth-log/results.twig:32
@@ -1399,34 +1431,34 @@ msgstr "使用者"
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:21
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:24
 msgid "Any"
-msgstr ""
+msgstr "不限"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:78
 #: modules/johncms/admin/templates/auth-log/results.twig:31
 msgid "Event"
-msgstr ""
+msgstr "事件"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:87
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:200
 msgid "Any time"
-msgstr ""
+msgstr "不限時間"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:88
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:188
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:201
 msgid "In the last 24 hours"
-msgstr ""
+msgstr "過去 24 小時內"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:89
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:189
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:202
 msgid "In the last 7 days"
-msgstr ""
+msgstr "過去 7 天內"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:90
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:203
 msgid "In the last 30 days"
-msgstr ""
+msgstr "過去 30 天內"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:99
 msgid "Period"
@@ -1434,15 +1466,15 @@ msgstr "期間"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:74
 msgid "Banned now"
-msgstr ""
+msgstr "目前遭封鎖"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:75
 msgid "Every offender"
-msgstr ""
+msgstr "所有違規者"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:103
 msgid "Kind"
-msgstr ""
+msgstr "類型"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:53
 msgid "Violations history"
@@ -1460,33 +1492,33 @@ msgstr "個人檔案"
 #: modules/johncms/admin/templates/ads.twig:107
 #: modules/johncms/admin/templates/reaction-row.twig:14
 msgid "Move up"
-msgstr ""
+msgstr "上移"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:36
 #: modules/johncms/admin/templates/ads.twig:110
 #: modules/johncms/admin/templates/reaction-row.twig:17
 msgid "Move down"
-msgstr ""
+msgstr "下移"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn off"
-msgstr ""
+msgstr "關閉"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn on"
-msgstr ""
+msgstr "開啟"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:61
 msgid "On every page"
-msgstr ""
+msgstr "所有頁面"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:63
 msgid "Only on the homepage"
-msgstr ""
+msgstr "僅限首頁"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:64
 msgid "On every page, its own code on the homepage"
-msgstr ""
+msgstr "所有頁面，首頁使用專屬程式碼"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:32
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:79
@@ -1504,12 +1536,12 @@ msgstr "第二個 IP 輸入錯誤"
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:31
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch on"
-msgstr ""
+msgstr "啟用"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:34
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch off"
-msgstr ""
+msgstr "停用"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:37
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
@@ -1520,15 +1552,15 @@ msgstr "更新"
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/reaction-row.twig:20
 msgid "Remove"
-msgstr ""
+msgstr "移除"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:61
 msgid "Switched on"
-msgstr ""
+msgstr "已啟用"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:62
 msgid "Switched off"
-msgstr ""
+msgstr "已停用"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:63
 msgid "Not installed"
@@ -1536,19 +1568,19 @@ msgstr "未安裝"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:64
 msgid "Broken"
-msgstr ""
+msgstr "損壞"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:65
 msgid "Incompatible"
-msgstr ""
+msgstr "不相容"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:66
 msgid "Installation unfinished"
-msgstr ""
+msgstr "安裝未完成"
 
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:58
 msgid "Everybody signed in"
-msgstr ""
+msgstr "所有已登入者"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
@@ -1557,11 +1589,11 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:28
 #: modules/johncms/downloads/templates/admin/index.twig:36
 msgid "Open on the site"
-msgstr ""
+msgstr "在網站上開啟"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:83
 msgid "Browse as this user"
-msgstr ""
+msgstr "以此使用者身分瀏覽"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:94
 msgid "Remove IP"
@@ -1573,41 +1605,41 @@ msgstr "核准"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:121
 msgid "Confirm the e-mail"
-msgstr ""
+msgstr "確認電子郵件"
 
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:50
 msgid "Delete the record"
-msgstr ""
+msgstr "刪除紀錄"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:112
 msgid "Overview"
-msgstr ""
+msgstr "概覽"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:187
 msgid "Unknown"
-msgstr ""
+msgstr "未知"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:195
 #, php-format
 msgid "Through %s"
-msgstr ""
+msgstr "透過 %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:196
 #, php-format
 msgid "API: %s"
-msgstr ""
+msgstr "API：%s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:197
 msgid "Registration form"
-msgstr ""
+msgstr "註冊表單"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
 msgid "Installer"
-msgstr ""
+msgstr "安裝程式"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:43
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:20
@@ -1634,13 +1666,13 @@ msgstr "全部"
 #: modules/johncms/admin/templates/users.twig:29
 #: modules/johncms/admin/templates/users/results.twig:62
 msgid "Awaiting approval"
-msgstr ""
+msgstr "等待審核"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:124
 #: modules/johncms/admin/templates/user/view.twig:29
 #: modules/johncms/admin/templates/users/results.twig:64
 msgid "E-mail not confirmed"
-msgstr ""
+msgstr "電子郵件未確認"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:127
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:10
@@ -1653,14 +1685,14 @@ msgstr ""
 #: modules/johncms/admin/templates/users.twig:30
 #: modules/johncms/admin/templates/users/results.twig:66
 msgid "Banned"
-msgstr ""
+msgstr "已封鎖"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:149
 #: modules/johncms/admin/templates/style-guide/examples/filter-chips.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:16
 msgid "Staff"
-msgstr ""
+msgstr "管理團隊"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:156
 #: modules/johncms/admin/templates/roles.twig:29
@@ -1668,7 +1700,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:11
 #: modules/johncms/admin/templates/user-roles.twig:35
 msgid "Role"
-msgstr ""
+msgstr "角色"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:187
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:3
@@ -1676,43 +1708,43 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:41
 #: modules/johncms/admin/templates/users.twig:27
 msgid "Online now"
-msgstr ""
+msgstr "目前線上"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:190
 msgid "Not seen for half a year"
-msgstr ""
+msgstr "半年內未出現"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:204
 msgid "In the last year"
-msgstr ""
+msgstr "過去一年內"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Free disk space"
-msgstr ""
+msgstr "磁碟可用空間"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:34
 #, php-format
 msgid "Free space: %s"
-msgstr ""
+msgstr "可用空間：%s"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:38
 #, php-format
 msgid "Keep at least %d%% of the filesystem free for uploads, cache and logs."
-msgstr ""
+msgstr "請至少保留檔案系統 %d%% 的空間，供上傳、快取和日誌使用。"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 #: modules/johncms/admin/templates/dashboard/system.twig:17
 msgid "Task scheduler (cron)"
-msgstr ""
+msgstr "工作排程器（cron）"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:35
 msgid "Never run"
-msgstr ""
+msgstr "從未執行"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:38
 #, php-format
 msgid "Cron should run php system/bin/console schedule:run every minute. A heartbeat older than %d minutes means background tasks may have stopped."
-msgstr ""
+msgstr "Cron 應每分鐘執行 php system/bin/console schedule:run。若心跳紀錄超過 %d 分鐘，表示背景任務可能已停止。"
 
 #: modules/johncms/admin/src/Application/UseCases/ChangeUserPasswordUseCase.php:45
 msgid "The password confirmation you entered is wrong"
@@ -1720,20 +1752,20 @@ msgstr "您輸入的確認密碼不正確"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:43
 msgid "You cannot manage a role that outranks your own"
-msgstr ""
+msgstr "您無法管理層級高於自身角色的角色"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:47
 msgid "You cannot place a role above your own"
-msgstr ""
+msgstr "您無法將角色置於自身角色之上"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureUserRoleAccessUseCase.php:30
 msgid "You cannot change the roles of somebody who outranks you"
-msgstr ""
+msgstr "您無法變更層級高於您的使用者的角色"
 
 #: modules/johncms/admin/src/Application/UseCases/GetAuthLogUseCase.php:101
 #, php-format
 msgid "Service: %s"
-msgstr ""
+msgstr "服務：%s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
@@ -1746,7 +1778,7 @@ msgstr "連結"
 
 #: modules/johncms/admin/templates/ad-form.twig:51
 msgid "Address"
-msgstr "地址"
+msgstr "網址"
 
 #: modules/johncms/admin/templates/ad-form.twig:56
 #: modules/johncms/admin/templates/settings.twig:103
@@ -1757,7 +1789,7 @@ msgstr "標題"
 
 #: modules/johncms/admin/templates/ad-form.twig:59
 msgid "Several titles separated by | are shown in turn, one per page view."
-msgstr ""
+msgstr "以 | 分隔的多個標題會輪流顯示，每次瀏覽頁面顯示一個。"
 
 #: modules/johncms/admin/templates/ad-form.twig:62
 msgid "Color"
@@ -1765,18 +1797,18 @@ msgstr "顏色"
 
 #: modules/johncms/admin/templates/ad-form.twig:65
 msgid "Pick a color"
-msgstr ""
+msgstr "選擇顏色"
 
 #: modules/johncms/admin/templates/ad-form.twig:70
 msgid "Six hexadecimal digits. Leave it empty to keep the color of the theme."
-msgstr ""
+msgstr "六位十六進位數字。留空以保留佈景主題的顏色。"
 
 #: modules/johncms/admin/templates/ad-form.twig:76
 #: modules/johncms/admin/templates/ads.twig:56
 #: modules/johncms/admin/templates/ads.twig:78
 #: modules/johncms/admin/templates/mention-settings.twig:32
 msgid "Limits"
-msgstr ""
+msgstr "限制"
 
 #: modules/johncms/admin/templates/ad-form.twig:80
 msgid "Hits"
@@ -1784,7 +1816,7 @@ msgstr "點擊數"
 
 #: modules/johncms/admin/templates/ad-form.twig:82
 msgid "The link is hidden after this many clicks. 0 means no limit."
-msgstr ""
+msgstr "點擊次數達到此上限後，連結將隱藏。0 表示不限制。"
 
 #: modules/johncms/admin/templates/ad-form.twig:85
 msgid "Days"
@@ -1792,7 +1824,7 @@ msgstr "天數"
 
 #: modules/johncms/admin/templates/ad-form.twig:87
 msgid "The link is hidden this many days after it was added. 0 means no limit."
-msgstr ""
+msgstr "連結自新增日起滿指定天數後將隱藏。0 表示不限制。"
 
 #: modules/johncms/admin/templates/ad-form.twig:92
 msgid "Direct Link"
@@ -1800,7 +1832,7 @@ msgstr "直接連結"
 
 #: modules/johncms/admin/templates/ad-form.twig:93
 msgid "The link leads straight to the address: its clicks are not counted and the hit limit does not apply."
-msgstr ""
+msgstr "連結會直接前往網址：不會計算點擊次數，也不適用點擊上限。"
 
 #: modules/johncms/admin/templates/ad-form.twig:101
 #: modules/johncms/admin/templates/counter-form.twig:59
@@ -1810,23 +1842,23 @@ msgstr "預覽"
 
 #: modules/johncms/admin/templates/ad-form.twig:106
 msgid "Title of the link"
-msgstr ""
+msgstr "連結標題"
 
 #: modules/johncms/admin/templates/ad-form.twig:108
 msgid "This is how the link looks on the site; the colors of the theme may differ."
-msgstr ""
+msgstr "這是連結在網站上的顯示效果；佈景主題的顏色可能有所不同。"
 
 #: modules/johncms/admin/templates/ad-form.twig:115
 msgid "Who sees it"
-msgstr ""
+msgstr "誰能看到"
 
 #: modules/johncms/admin/templates/ad-form.twig:122
 msgid "Place on the page"
-msgstr ""
+msgstr "頁面位置"
 
 #: modules/johncms/admin/templates/ad-form.twig:129
 msgid "Pages"
-msgstr ""
+msgstr "頁面"
 
 #: modules/johncms/admin/templates/ad-form.twig:136
 msgid "Styling links"
@@ -1851,12 +1883,12 @@ msgstr "列表是空的"
 
 #: modules/johncms/admin/templates/ads.twig:41
 msgid "There are no links in this place yet."
-msgstr ""
+msgstr "此位置尚無連結。"
 
 #: modules/johncms/admin/templates/ads.twig:55
 #: modules/johncms/admin/templates/ads.twig:74
 msgid "Shown to"
-msgstr ""
+msgstr "顯示對象"
 
 #: modules/johncms/admin/templates/ads.twig:57
 #: modules/johncms/admin/templates/ads.twig:92
@@ -1892,37 +1924,37 @@ msgstr "操作"
 
 #: modules/johncms/admin/templates/ads.twig:81
 msgid "Hits are not counted"
-msgstr ""
+msgstr "不計算點擊次數"
 
 #: modules/johncms/admin/templates/ads.twig:83
 msgid "%1$s of %2$s hit"
 msgid_plural "%1$s of %2$s hits"
-msgstr[0] ""
+msgstr[0] "已點擊 %1$s 次，共 %2$s 次"
 
 #: modules/johncms/admin/templates/ads.twig:85
 msgid "%s hit"
 msgid_plural "%s hits"
-msgstr[0] ""
+msgstr[0] "%s 次點擊"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Ends: %s"
-msgstr ""
+msgstr "結束：%s"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Started: %s"
-msgstr ""
+msgstr "開始：%s"
 
 #: modules/johncms/admin/templates/ads.twig:94
 msgid "Shown"
-msgstr ""
+msgstr "顯示中"
 
 #: modules/johncms/admin/templates/ads.twig:96
 msgid "Limit reached"
-msgstr ""
+msgstr "已達上限"
 
 #: modules/johncms/admin/templates/ads.twig:98
 msgid "Hidden"
-msgstr ""
+msgstr "已隱藏"
 
 #: modules/johncms/admin/templates/ads.twig:113
 msgid "Hide"
@@ -1934,7 +1966,7 @@ msgstr "顯示"
 
 #: modules/johncms/admin/templates/ads.twig:118
 msgid "Start over"
-msgstr ""
+msgstr "重新開始"
 
 #: modules/johncms/admin/templates/ads.twig:129
 #: modules/johncms/admin/templates/counters.twig:73
@@ -1944,7 +1976,7 @@ msgstr "總計："
 
 #: modules/johncms/admin/templates/antiflood.twig:20
 msgid "The antiflood makes a visitor wait between two posts. The delay is different by day and by night, and the mode decides which of them applies."
-msgstr ""
+msgstr "防灌水會讓訪客在發表兩篇文章之間等待。白天和夜間的延遲不同，由模式決定適用哪一種。"
 
 #: modules/johncms/admin/templates/antiflood.twig:29
 msgid "Operation mode"
@@ -1960,11 +1992,11 @@ msgstr "秒"
 
 #: modules/johncms/admin/templates/antiflood.twig:62
 msgid "From %d to %d seconds"
-msgstr ""
+msgstr "從 %d 至 %d 秒"
 
 #: modules/johncms/admin/templates/antiflood.twig:68
 msgid "The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here."
-msgstr ""
+msgstr "獲准發文而無需等待完整延遲的管理團隊成員，無論此處設定為何，都只需等待幾秒。"
 
 #: modules/johncms/admin/templates/antiflood.twig:75
 msgid "Day mode"
@@ -1972,7 +2004,7 @@ msgstr "白天模式"
 
 #: modules/johncms/admin/templates/antiflood.twig:76
 msgid "For the \"Day / Night\" mode"
-msgstr ""
+msgstr "適用於「白天 / 夜間」模式"
 
 #: modules/johncms/admin/templates/antiflood.twig:80
 msgid "Beginning of day"
@@ -1984,26 +2016,26 @@ msgstr "白天結束時間"
 
 #: modules/johncms/admin/templates/antiflood.twig:89
 msgid "From %d:00 to %d:00"
-msgstr ""
+msgstr "從 %d:00 至 %d:00"
 
 #: modules/johncms/admin/templates/auth-log.twig:22
 msgid "Search the log"
-msgstr ""
+msgstr "搜尋紀錄"
 
 #: modules/johncms/admin/templates/auth-log.twig:23
 msgid "Nickname, ID or IP"
-msgstr ""
+msgstr "暱稱、ID 或 IP"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:22
 msgid "Nothing in the log"
-msgstr ""
+msgstr "紀錄中沒有內容"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:23
 #: modules/johncms/admin/templates/bans/results.twig:17
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:5
 #: modules/johncms/admin/templates/users/results.twig:18
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "變更搜尋條件或重設篩選。"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
 #: modules/johncms/admin/templates/settings.twig:160
@@ -2012,15 +2044,15 @@ msgstr "時間"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:33
 msgid "Performed by"
-msgstr ""
+msgstr "執行者"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:35
 msgid "Details"
-msgstr ""
+msgstr "詳情"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:58
 msgid "Everything from this address"
-msgstr ""
+msgstr "來自此位址的所有紀錄"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
@@ -2029,15 +2061,15 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
 msgid "Found: %s"
-msgstr ""
+msgstr "找到：%s"
 
 #: modules/johncms/admin/templates/bans.twig:37
 msgid "Search the banned"
-msgstr ""
+msgstr "搜尋被封鎖者"
 
 #: modules/johncms/admin/templates/bans.twig:38
 msgid "Nickname or ID"
-msgstr ""
+msgstr "暱稱或 ID"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
 msgid "Unban all"
@@ -2045,7 +2077,7 @@ msgstr "全部解除封鎖"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
 msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
-msgstr ""
+msgstr "除設定為直到解除的封鎖外，所有生效中的封鎖立即結束。違規紀錄會保留。"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:25
 msgid "Clear Ban database"
@@ -2053,15 +2085,15 @@ msgstr "清除封鎖資料庫"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:26
 msgid "Every ban ends and the history of violations is deleted for good. The karma the bans cost comes back."
-msgstr ""
+msgstr "所有封鎖都會結束，違規紀錄將被永久刪除。封鎖扣除的聲望也會歸還。"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:34
 msgid "Grant the amnesty"
-msgstr ""
+msgstr "執行特赦"
 
 #: modules/johncms/admin/templates/bans/results.twig:16
 msgid "Nobody is banned"
-msgstr ""
+msgstr "沒有人被封鎖"
 
 #: modules/johncms/admin/templates/bans/results.twig:26
 #: modules/johncms/admin/templates/user/ban-dialog.twig:59
@@ -2072,7 +2104,7 @@ msgstr "原因"
 #: modules/johncms/admin/templates/bans/results.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:43
 msgid "Given"
-msgstr ""
+msgstr "封鎖時間"
 
 #: modules/johncms/admin/templates/bans/results.twig:28
 msgid "Violations"
@@ -2081,79 +2113,79 @@ msgstr "違規紀錄"
 #: modules/johncms/admin/templates/bans/results.twig:48
 #: modules/johncms/admin/templates/user/bans.twig:54
 msgid "%s left"
-msgstr ""
+msgstr "剩餘 %s"
 
 #: modules/johncms/admin/templates/bans/results.twig:51
 #: modules/johncms/admin/templates/user/bans.twig:57
 #: modules/johncms/admin/templates/user/view.twig:82
 #: modules/johncms/admin/templates/users/results.twig:67
 msgid "until %s"
-msgstr ""
+msgstr "直到 %s"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:61
 msgid "Pick the captcha the forms of the site ask for; fill in the keys of a service before picking it."
-msgstr ""
+msgstr "選擇網站表單要求的驗證碼；選擇服務前請先填寫其金鑰。"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:79
 msgid "Captcha services"
-msgstr ""
+msgstr "驗證碼服務"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:80
 msgid "Each needs the keys it gives in its own panel."
-msgstr ""
+msgstr "每個服務都需要其面板提供的金鑰。"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:26
 msgid "In use"
-msgstr ""
+msgstr "使用中"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:28
 #: modules/johncms/admin/templates/external-providers.twig:40
 msgid "Not configured"
-msgstr ""
+msgstr "尚未設定"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:37
 msgid "This provider is not configured yet. Until it is, the forms fall back to the picture with a code."
-msgstr ""
+msgstr "此提供者尚未設定。設定完成前，表單會改用圖形驗證碼。"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:50
 msgid "Nothing to set up."
-msgstr ""
+msgstr "無需設定。"
 
 #: modules/johncms/admin/templates/comments.twig:11
 msgid "Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed."
-msgstr ""
+msgstr "檔案、文章、照片和新聞的評論，最新者優先。評論會連結到其在網站上的位置，可在該處回覆或移除。"
 
 #: modules/johncms/admin/templates/comments.twig:23
 #: modules/johncms/admin/templates/index.twig:87
 msgid "No comments yet"
-msgstr ""
+msgstr "尚無評論"
 
 #: modules/johncms/admin/templates/comments.twig:24
 #: modules/johncms/admin/templates/index.twig:88
 msgid "Only the comments of the sections you moderate are shown here."
-msgstr ""
+msgstr "這裡只會顯示您管理的版區的評論。"
 
 #: modules/johncms/admin/templates/comments/item.twig:14
 msgid "Deleted account"
-msgstr ""
+msgstr "已刪除的帳號"
 
 #: modules/johncms/admin/templates/comments/item.twig:22
 msgid "Open the comments"
-msgstr ""
+msgstr "開啟評論"
 
 #: modules/johncms/admin/templates/components/settings-field.twig:27
 #: modules/johncms/admin/templates/external-providers.twig:69
 msgid "Saved. Fill in to replace."
-msgstr ""
+msgstr "已儲存。填寫即可取代。"
 
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:16
 msgid "The code of the counter is removed from every page of the site."
-msgstr ""
+msgstr "計數器的程式碼將從網站的所有頁面移除。"
 
 #: modules/johncms/admin/templates/counter-form.twig:35
 #: modules/johncms/admin/templates/counters.twig:38
 msgid "Counter"
-msgstr ""
+msgstr "計數器"
 
 #: modules/johncms/admin/templates/counter-form.twig:38
 #: modules/johncms/admin/templates/user/edit.twig:52
@@ -2163,37 +2195,37 @@ msgstr "名稱"
 
 #: modules/johncms/admin/templates/counter-form.twig:39
 msgid "Yandex Metrica"
-msgstr ""
+msgstr "Yandex Metrica"
 
 #: modules/johncms/admin/templates/counter-form.twig:41
 msgid "Seen only in the panel."
-msgstr ""
+msgstr "僅在管理面板中可見。"
 
 #: modules/johncms/admin/templates/counter-form.twig:44
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Code"
-msgstr "代碼"
+msgstr "程式碼"
 
 #: modules/johncms/admin/templates/counter-form.twig:47
 msgid "Paste the code as the analytics service gives it. It is printed at the bottom of the page as it is."
-msgstr ""
+msgstr "請貼上分析服務提供的程式碼。它會原樣輸出在頁面底部。"
 
 #: modules/johncms/admin/templates/counter-form.twig:50
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Second code"
-msgstr ""
+msgstr "第二組程式碼"
 
 #: modules/johncms/admin/templates/counter-form.twig:52
 msgid "Needed only when the homepage has its own code: the first code goes there, this one on the other pages."
-msgstr ""
+msgstr "僅在首頁使用專屬程式碼時需要：第一組程式碼用於首頁，此程式碼用於其他頁面。"
 
 #: modules/johncms/admin/templates/counter-form.twig:72
 msgid "The saved code, run apart from the panel. A counter that only sends statistics shows nothing here."
-msgstr ""
+msgstr "已儲存的程式碼，在管理面板之外執行。只傳送統計資料的計數器不會在此顯示任何內容。"
 
 #: modules/johncms/admin/templates/counter-form.twig:80
 msgid "Showing"
-msgstr ""
+msgstr "顯示"
 
 #: modules/johncms/admin/templates/counter-form.twig:84
 #: modules/johncms/admin/templates/dashboard/system.twig:73
@@ -2206,48 +2238,48 @@ msgstr "僅在同意 Cookie 後載入"
 
 #: modules/johncms/admin/templates/counter-form.twig:89
 msgid "The code runs only after the visitor accepts the cookie banner."
-msgstr ""
+msgstr "程式碼僅在訪客接受 Cookie 橫幅後執行。"
 
 #: modules/johncms/admin/templates/counter-form.twig:93
 msgid "The cookie banner is turned off: nobody can accept it, so a counter waiting for the consent never loads."
-msgstr ""
+msgstr "Cookie 橫幅已關閉：沒有人能接受它，因此等待同意的計數器永遠不會載入。"
 
 #: modules/johncms/admin/templates/counter-form.twig:101
 #: modules/johncms/admin/templates/counters.twig:39
 msgid "Where"
-msgstr ""
+msgstr "位置"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The code on every page"
-msgstr ""
+msgstr "所有頁面皆使用程式碼"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The usual choice for an analytics service."
-msgstr ""
+msgstr "分析服務的常見選擇。"
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "Its own code on the homepage"
-msgstr ""
+msgstr "首頁使用專屬程式碼"
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "The first code on the homepage, the second on the other pages. Without the second code the counter is only on the homepage."
-msgstr ""
+msgstr "第一組程式碼用於首頁，第二組用於其他頁面。若沒有第二組程式碼，計數器只會出現在首頁。"
 
 #: modules/johncms/admin/templates/counter-form.twig:108
 msgid "The second code on every page"
-msgstr ""
+msgstr "所有頁面皆使用第二組程式碼"
 
 #: modules/johncms/admin/templates/counters.twig:24
 msgid "There are no counters yet"
-msgstr ""
+msgstr "尚無計數器"
 
 #: modules/johncms/admin/templates/counters.twig:25
 msgid "A counter is the code of an analytics service, such as Yandex Metrica or Google Analytics, printed at the bottom of every page."
-msgstr ""
+msgstr "計數器是分析服務（例如 Yandex Metrica 或 Google Analytics）的程式碼，會輸出在每個頁面的底部。"
 
 #: modules/johncms/admin/templates/counters.twig:52
 msgid "After the cookie consent"
-msgstr ""
+msgstr "同意 Cookie 後"
 
 #: modules/johncms/admin/templates/counters.twig:59
 msgid "On"
@@ -2259,20 +2291,20 @@ msgstr "關閉"
 
 #: modules/johncms/admin/templates/counters.twig:74
 msgid "The site prints the counters in this order."
-msgstr ""
+msgstr "網站會依此順序輸出計數器。"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:18
 #: modules/johncms/admin/templates/dashboard/metric.twig:29
 msgid "The day before: %d"
-msgstr ""
+msgstr "前一天：%d"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:23
 msgid "as the day before"
-msgstr ""
+msgstr "與前一天相同"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:41
 msgid "Over %d days: from %d to %d a day"
-msgstr ""
+msgstr "過去 %d 天：每天從 %d 至 %d"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:12
 msgid "Security"
@@ -2280,47 +2312,47 @@ msgstr "安全性"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:21
 msgid "Failed sign-ins today"
-msgstr ""
+msgstr "今日登入失敗次數"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:27
 msgid "Active bans"
-msgstr ""
+msgstr "生效中的封鎖"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:28
 msgid "Bans issued today"
-msgstr ""
+msgstr "今日發出的封鎖"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:32
 msgid "Refused most often today"
-msgstr ""
+msgstr "今日最常被拒絕的來源"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:38
 msgid "Refused attempts"
-msgstr ""
+msgstr "被拒絕的嘗試次數"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:46
 msgid "No sign-in was refused."
-msgstr ""
+msgstr "沒有登入遭到拒絕。"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:49
 msgid "Staff sign-ins"
-msgstr ""
+msgstr "管理團隊登入"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:62
 msgid "Nobody of the staff has signed in yet."
-msgstr ""
+msgstr "尚無管理團隊成員登入。"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:20
 msgid "Runs"
-msgstr ""
+msgstr "執行中"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:22
 msgid "Has never run"
-msgstr ""
+msgstr "從未執行"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:24
 msgid "Stopped"
-msgstr ""
+msgstr "已停止"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 #: modules/johncms/admin/templates/maintenance.twig:50
@@ -2329,19 +2361,19 @@ msgstr "上次執行"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 msgid "never"
-msgstr ""
+msgstr "從未"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:30
 msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:"
-msgstr ""
+msgstr "郵件、清理作業和管理面板的任務都在等待它執行。請將以下這行加入伺服器的 crontab："
 
 #: modules/johncms/admin/templates/dashboard/system.twig:32
 msgid "How to set up the scheduler"
-msgstr ""
+msgstr "如何設定排程器"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:39
 msgid "Versions"
-msgstr ""
+msgstr "版本"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:44
 msgid "Database"
@@ -2350,31 +2382,31 @@ msgstr "資料庫"
 #: modules/johncms/admin/templates/dashboard/system.twig:51
 #: modules/johncms/admin/templates/dashboard/system.twig:56
 msgid "Disk"
-msgstr ""
+msgstr "磁碟"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:59
 msgid "%s free of %s"
-msgstr ""
+msgstr "可用 %s，共 %s"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:61
 msgid "The host does not tell."
-msgstr ""
+msgstr "主機未提供此資訊。"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:68
 msgid "Cache and logs"
-msgstr ""
+msgstr "快取和日誌"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:71
 msgid "Cache"
-msgstr ""
+msgstr "快取"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:72
 msgid "Logs"
-msgstr ""
+msgstr "日誌"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Debug mode"
-msgstr ""
+msgstr "偵錯模式"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Disabled"
@@ -2382,28 +2414,28 @@ msgstr "已停用"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:80
 msgid "Clear cache"
-msgstr ""
+msgstr "清除快取"
 
 #: modules/johncms/admin/templates/editor-images.twig:36
 msgid "Upload limit"
-msgstr ""
+msgstr "上傳限制"
 
 #: modules/johncms/admin/templates/editor-images.twig:38
 msgid "Max. picture size"
-msgstr ""
+msgstr "圖片大小上限"
 
 #: modules/johncms/admin/templates/editor-images.twig:41
 #: modules/johncms/admin/templates/settings.twig:179
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/admin/templates/editor-images.twig:44
 msgid "The server accepts up to %s."
-msgstr ""
+msgstr "伺服器最多接受 %s。"
 
 #: modules/johncms/admin/templates/editor-images.twig:48
 msgid "The limit is above what the server accepts, so an upload larger than the server limit fails before the site sees it. Raise upload_max_filesize and post_max_size in php.ini, or lower this value."
-msgstr ""
+msgstr "此上限高於伺服器可接受的值，因此超過伺服器上限的上傳會在網站收到前就失敗。請在 php.ini 中提高 upload_max_filesize 和 post_max_size，或降低此數值。"
 
 #: modules/johncms/admin/templates/editor-images.twig:55
 msgid "Resolution"
@@ -2411,79 +2443,79 @@ msgstr "解析度"
 
 #: modules/johncms/admin/templates/editor-images.twig:59
 msgid "Max. width"
-msgstr ""
+msgstr "寬度上限"
 
 #: modules/johncms/admin/templates/editor-images.twig:66
 msgid "Max. height"
-msgstr ""
+msgstr "高度上限"
 
 #: modules/johncms/admin/templates/editor-images.twig:72
 msgid "A larger picture is scaled down to fit these bounds, keeping its proportions. A smaller one is left alone. Zero leaves the side unconstrained."
-msgstr ""
+msgstr "較大的圖片會等比例縮小以符合這些範圍。較小的圖片保持不變。0 表示該邊不受限制。"
 
 #: modules/johncms/admin/templates/editor-images.twig:80
 msgid "Storage format"
-msgstr ""
+msgstr "儲存格式"
 
 #: modules/johncms/admin/templates/editor-images.twig:94
 msgid "Quality"
-msgstr ""
+msgstr "品質"
 
 #: modules/johncms/admin/templates/editor-images.twig:99
 msgid "Applied when a picture is scaled down or re-encoded."
-msgstr ""
+msgstr "圖片縮小或重新編碼時套用。"
 
 #: modules/johncms/admin/templates/external-providers.twig:19
 msgid "Members can sign in with an account of a service turned on here. Register an application in the panel of the service, give it the callback address and fill in the keys it gives."
-msgstr ""
+msgstr "會員可以使用此處啟用的服務帳號登入。請在服務的管理面板中註冊應用程式，提供回呼網址，並填寫服務提供的金鑰。"
 
 #: modules/johncms/admin/templates/external-providers.twig:38
 msgid "Turned on"
-msgstr ""
+msgstr "已開啟"
 
 #: modules/johncms/admin/templates/external-providers.twig:46
 msgid "The service is turned on, but its button is not shown on the site until both keys are filled in."
-msgstr ""
+msgstr "服務已開啟，但在兩組金鑰都填寫完成前，網站上不會顯示其按鈕。"
 
 #: modules/johncms/admin/templates/external-providers.twig:52
 msgid "Members who sign in through it: %d. Without another way in: %d — turning the service off locks them out."
-msgstr ""
+msgstr "透過此服務登入的會員：%d。沒有其他登入方式者：%d——關閉此服務會使他們無法登入。"
 
 #: modules/johncms/admin/templates/external-providers.twig:57
 msgid "Members who sign in through it: %d."
-msgstr ""
+msgstr "透過此服務登入的會員：%d。"
 
 #: modules/johncms/admin/templates/external-providers.twig:63
 msgid "Client ID"
-msgstr ""
+msgstr "用戶端 ID"
 
 #: modules/johncms/admin/templates/external-providers.twig:67
 msgid "Client secret"
-msgstr ""
+msgstr "用戶端密碼"
 
 #: modules/johncms/admin/templates/external-providers.twig:74
 msgid "Callback URL"
-msgstr ""
+msgstr "回呼網址"
 
 #: modules/johncms/admin/templates/external-providers.twig:77
 msgid "Copy"
-msgstr ""
+msgstr "複製"
 
 #: modules/johncms/admin/templates/external-providers.twig:81
 msgid "Give this address to the service when registering the application."
-msgstr ""
+msgstr "註冊應用程式時，請將此位址提供給服務。"
 
 #: modules/johncms/admin/templates/index.twig:16
 msgid "Quick actions"
-msgstr ""
+msgstr "快速操作"
 
 #: modules/johncms/admin/templates/index.twig:33
 msgid "Needs attention"
-msgstr ""
+msgstr "需要處理"
 
 #: modules/johncms/admin/templates/index.twig:55
 msgid "Nothing needs attention: the queues are empty and the server is fine."
-msgstr ""
+msgstr "沒有需要處理的事項：佇列為空，伺服器狀態正常。"
 
 #: modules/johncms/admin/templates/index.twig:73
 msgid "Latest comments"
@@ -2491,11 +2523,11 @@ msgstr "最新評論"
 
 #: modules/johncms/admin/templates/index.twig:75
 msgid "All comments"
-msgstr ""
+msgstr "所有評論"
 
 #: modules/johncms/admin/templates/ip-search.twig:32
 msgid "Address, range or mask"
-msgstr ""
+msgstr "位址、範圍或遮罩"
 
 #: modules/johncms/admin/templates/ip-search.twig:37
 msgid "or"
@@ -2503,33 +2535,33 @@ msgstr "或"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:18
 msgid "Not an address yet"
-msgstr ""
+msgstr "尚未輸入有效位址"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:24
 msgid "Who came from an address"
-msgstr ""
+msgstr "誰來自某個位址"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:25
 msgid "Type an address, a range of them or a mask with * in place of a number."
-msgstr ""
+msgstr "輸入位址、位址範圍，或以 * 代替數字的遮罩。"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:30
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:4
 #: modules/johncms/admin/templates/users/results.twig:17
 msgid "Nobody found"
-msgstr ""
+msgstr "找不到任何人"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:31
 msgid "Look in the history of the addresses: the accounts may have moved on."
-msgstr ""
+msgstr "請查看位址歷史紀錄：這些帳號可能已改用其他 IP 位址。"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:41
 msgid "Browser"
-msgstr ""
+msgstr "瀏覽器"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 msgid "Came from it"
-msgstr ""
+msgstr "來自此位址"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 #: modules/johncms/admin/templates/user/view.twig:43
@@ -2539,7 +2571,7 @@ msgstr "最後造訪"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:65
 msgid "via"
-msgstr ""
+msgstr "透過"
 
 #: modules/johncms/admin/templates/ip-whois.twig:15
 msgid "IP Address"
@@ -2547,59 +2579,59 @@ msgstr "IP 位址"
 
 #: modules/johncms/admin/templates/ip-whois.twig:20
 msgid "Look up"
-msgstr ""
+msgstr "查詢"
 
 #: modules/johncms/admin/templates/ip-whois.twig:23
 msgid "IPv4 or IPv6. The answer comes from the regional internet registry the address belongs to."
-msgstr ""
+msgstr "IPv4 或 IPv6。答案來自此位址所屬的區域網際網路註冊管理機構。"
 
 #: modules/johncms/admin/templates/ip-whois.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:64
 msgid "This is not an IP address."
-msgstr ""
+msgstr "這不是 IP 位址。"
 
 #: modules/johncms/admin/templates/ip-whois.twig:29
 #: modules/johncms/online/templates/public/components/ip-details.twig:66
 msgid "This is a local or reserved address: it belongs to no network of the registries."
-msgstr ""
+msgstr "這是本機或保留位址：不屬於任何註冊管理機構的網路。"
 
 #: modules/johncms/admin/templates/ip-whois.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:68
 msgid "The registries know nothing about this address."
-msgstr ""
+msgstr "註冊管理機構沒有此位址的資訊。"
 
 #: modules/johncms/admin/templates/ip-whois.twig:33
 msgid "The registry did not answer. Try again later; if it never answers, the hosting may be blocking requests to other sites."
-msgstr ""
+msgstr "註冊管理機構沒有回應。請稍後再試；若一直沒有回應，主機商可能封鎖了對其他網站的請求。"
 
 #: modules/johncms/admin/templates/ip-whois.twig:45
 msgid "Members with this address"
-msgstr ""
+msgstr "使用此位址的會員"
 
 #: modules/johncms/admin/templates/ip-whois.twig:51
 #: modules/johncms/online/templates/public/components/ip-details.twig:35
 msgid "Network"
-msgstr ""
+msgstr "網路"
 
 #: modules/johncms/admin/templates/ip-whois.twig:52
 #: modules/johncms/online/templates/public/components/ip-details.twig:36
 msgid "Range"
-msgstr ""
+msgstr "範圍"
 
 #: modules/johncms/admin/templates/ip-whois.twig:53
 #: modules/johncms/online/templates/public/components/ip-details.twig:37
 msgid "Holder"
-msgstr ""
+msgstr "持有者"
 
 #: modules/johncms/admin/templates/ip-whois.twig:54
 #: modules/johncms/online/templates/public/components/ip-details.twig:38
 msgid "Country"
-msgstr ""
+msgstr "國家"
 
 #: modules/johncms/admin/templates/ip-whois.twig:55
 #: modules/johncms/online/templates/public/components/ip-details.twig:39
 msgid "Abuse contact"
-msgstr ""
+msgstr "濫用聯絡方式"
 
 #: modules/johncms/admin/templates/ip-whois.twig:56
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:8
@@ -2612,21 +2644,21 @@ msgstr "註冊時間"
 #: modules/johncms/admin/templates/ip-whois.twig:57
 #: modules/johncms/online/templates/public/components/ip-details.twig:41
 msgid "Updated"
-msgstr ""
+msgstr "更新時間"
 
 #: modules/johncms/admin/templates/ip-whois.twig:61
 #: modules/johncms/online/templates/public/components/ip-details.twig:54
 msgid "Source"
-msgstr ""
+msgstr "來源"
 
 #: modules/johncms/admin/templates/ip-whois.twig:63
 #: modules/johncms/online/templates/public/components/ip-details.twig:58
 msgid "Full answer of the registry"
-msgstr ""
+msgstr "註冊管理機構的完整回覆"
 
 #: modules/johncms/admin/templates/karma.twig:21
 msgid "The karma is what the users think of each other: a vote gives an account plus or minus points and may say why."
-msgstr ""
+msgstr "聲望代表使用者彼此的看法：一票會給帳號加減分，並可說明原因。"
 
 #: modules/johncms/admin/templates/karma.twig:31
 msgid "General Settings"
@@ -2638,31 +2670,31 @@ msgstr "啟用模組"
 
 #: modules/johncms/admin/templates/karma.twig:38
 msgid "Switched off, the karma is neither shown in the profiles nor voted for."
-msgstr ""
+msgstr "關閉後，聲望不會顯示在個人檔案中，也無法投票。"
 
 #: modules/johncms/admin/templates/karma.twig:44
 msgid "Let the staff be voted for"
-msgstr ""
+msgstr "允許對管理團隊投票"
 
 #: modules/johncms/admin/templates/karma.twig:45
 msgid "Switched off, nobody may vote for an account holding a role."
-msgstr ""
+msgstr "關閉後，任何人都不得對持有角色的帳號投票。"
 
 #: modules/johncms/admin/templates/karma.twig:54
 msgid "Voting"
-msgstr ""
+msgstr "投票"
 
 #: modules/johncms/admin/templates/karma.twig:58
 msgid "Points per day"
-msgstr ""
+msgstr "每日點數"
 
 #: modules/johncms/admin/templates/karma.twig:61
 msgid "points"
-msgstr ""
+msgstr "點"
 
 #: modules/johncms/admin/templates/karma.twig:63
 msgid "How many points a user may give out in a day, one vote or several. A ban takes twice as many from the karma of the banned."
-msgstr ""
+msgstr "使用者一天內可給予的點數，無論一次或多次投票。封鎖會從被處分者的聲望中扣除兩倍點數。"
 
 #: modules/johncms/admin/templates/karma.twig:66
 msgid "Forum posts"
@@ -2670,28 +2702,28 @@ msgstr "論壇文章數"
 
 #: modules/johncms/admin/templates/karma.twig:69
 msgid "posts"
-msgstr ""
+msgstr "篇文章"
 
 #: modules/johncms/admin/templates/karma.twig:71
 msgid "How many posts a user needs on the forum to vote. A week on the site is needed besides."
-msgstr ""
+msgstr "使用者在論壇需要有多少篇文章才能投票。此外還需要在網站上滿一週。"
 
 #: modules/johncms/admin/templates/karma.twig:83
 msgid "Every vote is deleted and the karma of every account goes back to zero."
-msgstr ""
+msgstr "所有投票都會被刪除，每個帳號的聲望將歸零。"
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:16
 msgid "%d vote is deleted, and the karma of every account goes back to zero."
 msgid_plural "%d votes are deleted, and the karma of every account goes back to zero."
-msgstr[0] ""
+msgstr[0] "將刪除 %d 票，並將所有帳號的聲望歸零。"
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:17
 msgid "This cannot be undone."
-msgstr ""
+msgstr "此操作無法復原。"
 
 #: modules/johncms/admin/templates/languages.twig:22
 msgid "Languages of the site"
-msgstr ""
+msgstr "網站語言"
 
 #: modules/johncms/admin/templates/languages.twig:28
 msgid "Language"
@@ -2705,28 +2737,28 @@ msgstr "預設"
 #: modules/johncms/admin/templates/languages.twig:30
 #: modules/johncms/admin/templates/languages.twig:50
 msgid "On the site"
-msgstr ""
+msgstr "網站啟用"
 
 #: modules/johncms/admin/templates/languages.twig:68
 msgid "How it works"
-msgstr ""
+msgstr "運作方式"
 
 #: modules/johncms/admin/templates/languages.twig:71
 msgid "The default language is the one a guest sees first. It is always on the site."
-msgstr ""
+msgstr "預設語言是訪客最先看到的語言，且永遠在網站上啟用。"
 
 #: modules/johncms/admin/templates/languages.twig:72
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
-msgstr ""
+msgstr "關閉的語言不會出現在語言切換、個人檔案及管理面板的表單中。其檔案會保留，因此可隨時重新啟用。"
 
 #: modules/johncms/admin/templates/languages.twig:73
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
-msgstr ""
+msgstr "選擇了已關閉語言的會員會以預設語言瀏覽網站。"
 
 #: modules/johncms/admin/templates/login-captcha.twig:12
 #: modules/johncms/admin/templates/login.twig:12
 msgid "Authorization"
-msgstr "授權"
+msgstr "登入"
 
 #: modules/johncms/admin/templates/login-captcha.twig:20
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:64
@@ -2739,35 +2771,35 @@ msgstr "使用者名稱"
 
 #: modules/johncms/admin/templates/mail-settings.twig:32
 msgid "Through a mail server: your hosting, Yandex, Gmail or another service. The most reliable way."
-msgstr ""
+msgstr "透過郵件伺服器：您的虛擬主機、Yandex、Gmail 或其他服務。最可靠的方式。"
 
 #: modules/johncms/admin/templates/mail-settings.twig:33
 msgid "Through the sendmail program of the server the site runs on."
-msgstr ""
+msgstr "透過網站所在伺服器的 sendmail 程式。"
 
 #: modules/johncms/admin/templates/mail-settings.twig:34
 msgid "Through the mail() function of PHP, as php.ini sets it up."
-msgstr ""
+msgstr "透過 PHP 的 mail() 函式，依 php.ini 的設定。"
 
 #: modules/johncms/admin/templates/mail-settings.twig:35
 msgid "Letters are not sent at all. For a copy of the site where mail must not go out."
-msgstr ""
+msgstr "完全不寄送信件。適用於不允許寄出郵件的網站副本。"
 
 #: modules/johncms/admin/templates/mail-settings.twig:37
 msgid "Do not send"
-msgstr ""
+msgstr "不寄送"
 
 #: modules/johncms/admin/templates/mail-settings.twig:45
 msgid "Sending method"
-msgstr ""
+msgstr "寄送方式"
 
 #: modules/johncms/admin/templates/mail-settings.twig:60
 msgid "SMTP"
-msgstr ""
+msgstr "SMTP"
 
 #: modules/johncms/admin/templates/mail-settings.twig:64
 msgid "Server"
-msgstr ""
+msgstr "伺服器"
 
 #: modules/johncms/admin/templates/mail-settings.twig:68
 msgid "Port"
@@ -2775,63 +2807,63 @@ msgstr "連接埠"
 
 #: modules/johncms/admin/templates/mail-settings.twig:72
 msgid "User name"
-msgstr ""
+msgstr "使用者名稱"
 
 #: modules/johncms/admin/templates/mail-settings.twig:80
 msgid "Encryption"
-msgstr ""
+msgstr "加密"
 
 #: modules/johncms/admin/templates/mail-settings.twig:83
 msgid "None"
-msgstr ""
+msgstr "無"
 
 #: modules/johncms/admin/templates/mail-settings.twig:88
 msgid "ssl - encryption from the first byte, usually port 465. tls - STARTTLS, usually port 587."
-msgstr ""
+msgstr "ssl——從第一個位元組開始加密，通常使用連接埠 465。tls——STARTTLS，通常使用連接埠 587。"
 
 #: modules/johncms/admin/templates/mail-settings.twig:95
 msgid "Sendmail"
-msgstr ""
+msgstr "Sendmail"
 
 #: modules/johncms/admin/templates/mail-settings.twig:97
 msgid "Command"
-msgstr ""
+msgstr "指令"
 
 #: modules/johncms/admin/templates/mail-settings.twig:99
 msgid "Leave empty to use the setting of php.ini."
-msgstr ""
+msgstr "留空以使用 php.ini 的設定。"
 
 #: modules/johncms/admin/templates/mail-settings.twig:104
 msgid "Connection string"
-msgstr ""
+msgstr "連線字串"
 
 #: modules/johncms/admin/templates/mail-settings.twig:106
 msgid "DSN"
-msgstr ""
+msgstr "DSN"
 
 #: modules/johncms/admin/templates/mail-settings.twig:108
 msgid "When it is filled in, the method of sending above is ignored. This is the only way to use a provider with its own API (Mailgun, Postmark, SES and others)."
-msgstr ""
+msgstr "填寫後，上方的寄送方式將被忽略。這是使用自訂 API 供應商（Mailgun、Postmark、SES 等）的唯一方式。"
 
 #: modules/johncms/admin/templates/mail-settings.twig:113
 msgid "Development"
-msgstr ""
+msgstr "開發"
 
 #: modules/johncms/admin/templates/mail-settings.twig:115
 msgid "Send all mail to this address"
-msgstr ""
+msgstr "將所有郵件寄至此位址"
 
 #: modules/johncms/admin/templates/mail-settings.twig:117
 msgid "Every message goes to this address instead of its real recipients. For a test copy of the site; leave empty on a live one. Several addresses are separated by commas."
-msgstr ""
+msgstr "所有訊息都會寄至此位址而非實際收件人。適用於測試用的網站副本；正式網站請留空。多個位址以逗號分隔。"
 
 #: modules/johncms/admin/templates/mail-settings.twig:128
 msgid "Send a test message to"
-msgstr ""
+msgstr "傳送測試訊息至"
 
 #: modules/johncms/admin/templates/mail-settings.twig:130
 msgid "The message is sent immediately, bypassing the queue, so that the answer of the mail server is shown right here. Save the settings first."
-msgstr ""
+msgstr "訊息會立即傳送，略過佇列，以便在此直接顯示郵件伺服器的回應。請先儲存設定。"
 
 #: modules/johncms/admin/templates/mail-settings.twig:133
 msgid "Send"
@@ -2864,47 +2896,47 @@ msgstr "上次輸出"
 
 #: modules/johncms/admin/templates/mention-settings.twig:23
 msgid "A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members."
-msgstr ""
+msgstr "會員在文章或評論中寫下 @login 時會通知該使用者。這些限制可避免它成為濫發訊息給會員的方式。"
 
 #: modules/johncms/admin/templates/mention-settings.twig:48
 msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
-msgstr ""
+msgstr "0 表示關閉限制。管理團隊不受每小時與帳號年齡的限制。"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:26
 msgid "The module will be taken off the site. Its files stay where they are, and its tables are kept unless you ask for them to be removed."
-msgstr ""
+msgstr "模組將從網站移除。其檔案會留在原處，除非您要求移除，否則其資料表也會保留。"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:28
 msgid "The module stops working: no pages, no menu items. Its tables and data are untouched."
-msgstr ""
+msgstr "模組停止運作：沒有頁面，也沒有選單項目。其資料表和資料不受影響。"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:30
 msgid "The pages and the menu items of the module come back."
-msgstr ""
+msgstr "模組的頁面和選單項目將會恢復。"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:32
 msgid "The migrations of the module will be applied and its installer run."
-msgstr ""
+msgstr "將套用模組的遷移並執行其安裝程式。"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:34
 msgid "The new migrations of the module will be applied."
-msgstr ""
+msgstr "將套用模組的新遷移。"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:41
 msgid "Also install the demo data"
-msgstr ""
+msgstr "同時安裝示範資料"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:48
 msgid "Also delete its tables, data and permissions. This cannot be undone."
-msgstr ""
+msgstr "同時刪除其資料表、資料與權限。此操作無法復原。"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:55
 msgid "Run in the background"
-msgstr ""
+msgstr "在背景執行"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:56
 msgid "For a module with heavy migrations: the scheduler starts it within a minute."
-msgstr ""
+msgstr "適用於遷移作業繁重的模組：排程器會在一分鐘內啟動。"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/modules-upload.twig:43
@@ -2915,39 +2947,39 @@ msgstr "安裝"
 #: modules/johncms/admin/templates/modules-upload.twig:21
 #: modules/johncms/admin/templates/modules-upload.twig:24
 msgid "Zip archive with the module"
-msgstr ""
+msgstr "包含模組的 Zip 壓縮檔"
 
 #: modules/johncms/admin/templates/modules-upload.twig:26
 msgid "The archive holds one directory with a module.php inside it. A module that is already installed is updated."
-msgstr ""
+msgstr "壓縮檔內含一個目錄，其中有 module.php。已安裝的模組將會更新。"
 
 #: modules/johncms/admin/templates/modules-upload.twig:28
 msgid "The largest archive the server accepts: %s."
-msgstr ""
+msgstr "伺服器可接受的最大壓縮檔：%s。"
 
 #: modules/johncms/admin/templates/modules-upload.twig:38
 msgid "A module is code that runs on your site with the rights of your site. Install only what you trust."
-msgstr ""
+msgstr "模組是在您網站上以網站權限執行的程式碼。請只安裝您信任的模組。"
 
 #: modules/johncms/admin/templates/modules.twig:31
 msgid "What was done"
-msgstr ""
+msgstr "已完成的動作"
 
 #: modules/johncms/admin/templates/modules.twig:49
 msgid "New modules were found in the modules directory. They are not running until they are installed."
-msgstr ""
+msgstr "在模組目錄中發現新模組。安裝前它們不會執行。"
 
 #: modules/johncms/admin/templates/modules.twig:50
 msgid "Show new modules"
-msgstr ""
+msgstr "顯示新模組"
 
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
-msgstr ""
+msgstr "尚未安裝任何模組。"
 
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
-msgstr ""
+msgstr "模組"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"
@@ -2955,64 +2987,64 @@ msgstr "版本"
 
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "A system module cannot be switched off or removed."
-msgstr ""
+msgstr "系統模組無法停用或移除。"
 
 #: modules/johncms/admin/templates/reaction-row.twig:12
 msgid "Quick"
-msgstr ""
+msgstr "快速"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:29
 msgid "Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it."
-msgstr ""
+msgstr "會員可以像即時通訊軟體一樣，用表情符號對文章做出回應：每人一個表情回應，點選另一個即會取代原本的。"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:44
 msgid "Reactions are on"
-msgstr ""
+msgstr "表情回應已開啟"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:46
 msgid "Switched off, they are not shown and cannot be put; those already put are kept."
-msgstr ""
+msgstr "關閉後不會顯示，也無法新增；已存在的表情回應會保留。"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:49
 msgid "Different reactions on a post"
-msgstr ""
+msgstr "每篇文章的不同表情回應數"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:51
 msgid "Once a post holds as many, members can only join one of them."
-msgstr ""
+msgstr "文章達到此數量後，會員只能加入其中一種。"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:54
 msgid "Shown before \"+N\""
-msgstr ""
+msgstr "在「+N」前顯示的數量"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:56
 msgid "The rarer reactions of a post fold into a button that shows them."
-msgstr ""
+msgstr "文章中較少見的表情回應會收合到一個按鈕中顯示。"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:64
 #: modules/johncms/admin/templates/reaction-settings.twig:71
 msgid "The set of reactions"
-msgstr ""
+msgstr "表情回應組合"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:68
 msgid "The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it."
-msgstr ""
+msgstr "選擇器會依此順序提供表情回應。第一個是快速回應：在文章上點兩下即可套用。"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:69
 msgid "At most %d."
-msgstr ""
+msgstr "最多 %d 個。"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:76
 msgid "No reactions are chosen: members cannot react."
-msgstr ""
+msgstr "尚未選擇任何表情回應：會員無法做出回應。"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:80
 msgid "Add a smiley"
-msgstr ""
+msgstr "新增表情符號"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:81
 msgid "Search by code"
-msgstr ""
+msgstr "依代碼搜尋"
 
 #: modules/johncms/admin/templates/role-form.twig:27
 msgid "Back"
@@ -3020,37 +3052,37 @@ msgstr "返回"
 
 #: modules/johncms/admin/templates/role-form.twig:36
 msgid "Main"
-msgstr ""
+msgstr "主要"
 
 #: modules/johncms/admin/templates/role-form.twig:40
 #: modules/johncms/admin/templates/role-form.twig:63
 msgid "Role name"
-msgstr ""
+msgstr "角色名稱"
 
 #: modules/johncms/admin/templates/role-form.twig:41
 #: modules/johncms/admin/templates/role-form.twig:52
 msgid "Identifier"
-msgstr ""
+msgstr "識別碼"
 
 #: modules/johncms/admin/templates/role-form.twig:42
 #: modules/johncms/admin/templates/role-form.twig:68
 #: modules/johncms/admin/templates/roles.twig:30
 #: modules/johncms/admin/templates/user-roles.twig:36
 msgid "Level"
-msgstr ""
+msgstr "層級"
 
 #: modules/johncms/admin/templates/role-form.twig:46
 msgid "This is a built-in role: its name and its level are fixed, because the code refers to them. What it may do is yours to change."
-msgstr ""
+msgstr "這是內建角色：程式碼會參照其名稱與層級，因此無法變更。您可變更的是它允許執行的操作。"
 
 #: modules/johncms/admin/templates/role-form.twig:56
 #: modules/johncms/admin/templates/role-form.twig:59
 msgid "Used in code and cannot be changed later, for example: news-editor"
-msgstr ""
+msgstr "用於程式碼中，之後無法變更，例如：news-editor"
 
 #: modules/johncms/admin/templates/role-form.twig:71
 msgid "Who outranks whom. A role cannot be placed above your own."
-msgstr ""
+msgstr "決定彼此的層級高低。角色無法置於您自身角色之上。"
 
 #: modules/johncms/admin/templates/role-form.twig:82
 #: modules/johncms/admin/templates/roles.twig:31
@@ -3059,38 +3091,38 @@ msgstr "權限"
 
 #: modules/johncms/admin/templates/role-form.twig:90
 msgid "A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel."
-msgstr ""
+msgstr "此層級的角色允許所有操作，無論勾選與否，因此不顯示其權限。這可避免網站將自己鎖在管理面板之外。"
 
 #: modules/johncms/admin/templates/role-form.twig:125
 msgid "The role also carries permissions no installed module declares. They are kept as they are:"
-msgstr ""
+msgstr "此角色還帶有已安裝模組未宣告的權限。它們會原樣保留："
 
 #: modules/johncms/admin/templates/roles.twig:21
 msgid "A role carries the permissions the code checks. The \"Guest\" role decides what the site shows without signing in, and \"User\" applies to everybody who is signed in."
-msgstr ""
+msgstr "角色帶有程式碼檢查的權限。「Guest」角色決定未登入時網站顯示的內容，「User」則適用於所有已登入者。"
 
 #: modules/johncms/admin/templates/roles.twig:32
 msgid "Accounts"
-msgstr ""
+msgstr "帳號數"
 
 #: modules/johncms/admin/templates/roles.twig:47
 msgid "Full access"
-msgstr ""
+msgstr "完整存取權限"
 
 #: modules/johncms/admin/templates/roles.twig:50
 msgid "Built-in"
-msgstr ""
+msgstr "內建"
 
 #: modules/johncms/admin/templates/roles.twig:58
 msgid "all"
-msgstr ""
+msgstr "全部"
 
 #: modules/johncms/admin/templates/roles.twig:79
 #: modules/johncms/admin/templates/roles.twig:81
 #: modules/johncms/admin/templates/user-roles.twig:65
 #: modules/johncms/admin/templates/user-roles.twig:67
 msgid "This role stands above your own"
-msgstr ""
+msgstr "此角色的層級高於您自身角色"
 
 #: modules/johncms/admin/templates/settings.twig:45
 #: modules/johncms/admin/templates/user/edit.twig:78
@@ -3100,15 +3132,15 @@ msgstr "網站"
 
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
-msgstr ""
+msgstr "網站網址"
 
 #: modules/johncms/admin/templates/settings.twig:51
 msgid "Without the slash at the end."
-msgstr ""
+msgstr "結尾不要加上斜線。"
 
 #: modules/johncms/admin/templates/settings.twig:54
 msgid "Theme"
-msgstr ""
+msgstr "佈景主題"
 
 #: modules/johncms/admin/templates/settings.twig:62
 msgid "Site Email"
@@ -3116,7 +3148,7 @@ msgstr "網站電子郵件"
 
 #: modules/johncms/admin/templates/settings.twig:64
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
-msgstr ""
+msgstr "網站的信件由此位址寄出，意見回饋表單的訊息也會寄至此位址，除非聯絡方式中設定了其他地址。"
 
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
@@ -3124,27 +3156,27 @@ msgstr "網站版權"
 
 #: modules/johncms/admin/templates/settings.twig:71
 msgid "Logo"
-msgstr ""
+msgstr "標誌"
 
 #: modules/johncms/admin/templates/settings.twig:82
 msgid "Shown in the header instead of the first letter of the site name. A square picture: PNG, JPEG, WebP or GIF, up to %d MB."
-msgstr ""
+msgstr "顯示在頁首，取代網站名稱的第一個字母。正方形圖片：PNG、JPEG、WebP 或 GIF，最大 %d MB。"
 
 #: modules/johncms/admin/templates/settings.twig:84
 msgid "Remove the logo"
-msgstr ""
+msgstr "移除標誌"
 
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
-msgstr ""
+msgstr "首頁歡迎文字"
 
 #: modules/johncms/admin/templates/settings.twig:92
 msgid "Optional plain text below the site name on the homepage. Independent of the search engine description."
-msgstr ""
+msgstr "首頁上網站名稱下方的選填純文字。與搜尋引擎描述無關。"
 
 #: modules/johncms/admin/templates/settings.twig:99
 msgid "Search engines"
-msgstr ""
+msgstr "搜尋引擎"
 
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
@@ -3157,7 +3189,7 @@ msgstr "描述"
 
 #: modules/johncms/admin/templates/settings.twig:114
 msgid "The title, keywords and description of the homepage."
-msgstr ""
+msgstr "首頁的標題、關鍵字與描述。"
 
 #: modules/johncms/admin/templates/settings.twig:120
 msgid "Legal documents"
@@ -3195,31 +3227,31 @@ msgstr "要求透過確認郵件啟用使用者帳號。"
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:2
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:4
 msgid "New accounts wait for confirmation"
-msgstr ""
+msgstr "新帳號須等待審核"
 
 #: modules/johncms/admin/templates/settings.twig:146
 msgid "An administrator lets every new account in by hand."
-msgstr ""
+msgstr "管理員會逐一人工核准每個新帳號。"
 
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
-msgstr ""
+msgstr "圖書館中的評論"
 
 #: modules/johncms/admin/templates/settings.twig:154
 msgid "Comments in the albums"
-msgstr ""
+msgstr "相簿中的評論"
 
 #: modules/johncms/admin/templates/settings.twig:155
 msgid "Who may open a module and write in it is set by the permissions of the roles."
-msgstr ""
+msgstr "誰可以開啟模組並在其中發表內容，由角色的權限決定。"
 
 #: modules/johncms/admin/templates/settings.twig:162
 msgid "Time of the site"
-msgstr ""
+msgstr "網站時間"
 
 #: modules/johncms/admin/templates/settings.twig:168
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
-msgstr ""
+msgstr "選擇網站目前應顯示的時間。會員可在個人檔案中自行設定時差。"
 
 #: modules/johncms/admin/templates/settings.twig:173
 msgid "Files"
@@ -3231,242 +3263,242 @@ msgstr "檔案大小上限"
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
-msgstr ""
+msgstr "用於會員上傳的內容：下載區的檔案、相簿中的照片、論壇中的附件。"
 
 #: modules/johncms/admin/templates/settings.twig:184
 msgid "The server accepts files up to %s: a larger limit here does not help."
-msgstr ""
+msgstr "伺服器可接受最大 %s 的檔案：在此設定更大的上限也沒有幫助。"
 
 #: modules/johncms/admin/templates/smilies.twig:17
 msgid "Catalogue on the site"
-msgstr ""
+msgstr "網站上的目錄"
 
 #: modules/johncms/admin/templates/smilies.twig:21
 msgid "The list is built again when this page is opened; build it now if a picture does not show up."
-msgstr ""
+msgstr "開啟此頁面時會重新建立列表；若圖片未顯示，可立即重新建立。"
 
 #: modules/johncms/admin/templates/smilies.twig:23
 msgid "Build the list again"
-msgstr ""
+msgstr "重建列表"
 
 #: modules/johncms/admin/templates/smilies.twig:62
 msgid "How to add a smiley"
-msgstr ""
+msgstr "如何新增表情符號"
 
 #: modules/johncms/admin/templates/smilies.twig:65
 msgid "Put a picture (GIF, PNG or JPG) in one of the folders of %s. Its file name becomes the code. The site picks the new picture up when this page is opened."
-msgstr ""
+msgstr "將圖片（GIF、PNG 或 JPG）放入 %s 的其中一個資料夾。其檔案名稱會成為代碼。網站會在開啟此頁面時讀取新圖片。"
 
 #: modules/johncms/admin/templates/smilies.twig:67
 msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
-msgstr ""
+msgstr "最簡單的代碼，不含結尾的冒號：smile.gif 寫作 :smile。"
 
 #: modules/johncms/admin/templates/smilies.twig:68
 msgid "only the staff may use them."
-msgstr ""
+msgstr "僅管理團隊可以使用。"
 
 #: modules/johncms/admin/templates/smilies.twig:69
 msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
-msgstr ""
+msgstr "目錄的分類；代碼可用拉丁字母或西里爾字母拼寫：kot.gif 是 :kot:，也是 :кот:。"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
-msgstr ""
+msgstr "供管理團隊使用"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
-msgstr ""
+msgstr "簡單"
 
 #: modules/johncms/admin/templates/smilies.twig:83
 msgid "Categories of the catalogue"
-msgstr ""
+msgstr "目錄分類"
 
 #: modules/johncms/admin/templates/smilies.twig:38
 msgid "The folder is empty."
-msgstr ""
+msgstr "資料夾是空的。"
 
 #: modules/johncms/admin/templates/smilies.twig:48
 msgid "Written as"
-msgstr ""
+msgstr "寫作"
 
 #: modules/johncms/admin/templates/style-guide.twig:15
 msgid "Colors"
-msgstr ""
+msgstr "顏色"
 
 #: modules/johncms/admin/templates/style-guide.twig:16
 msgid "Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one."
-msgstr ""
+msgstr "每種顏色都是自訂屬性。淺色與深色配置只在數值上不同，因此以這些屬性著色的頁面無需為深色模式做任何額外處理。"
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr "類型"
+msgstr "字型"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
-msgstr ""
+msgstr "裝置的系統字型，以及用於程式碼、識別碼和詮釋資料的等寬字型。"
 
 #: modules/johncms/admin/templates/style-guide.twig:27
 msgid "Icons"
-msgstr ""
+msgstr "圖示"
 
 #: modules/johncms/admin/templates/style-guide.twig:28
 msgid "Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include."
-msgstr ""
+msgstr "來自管理面板圖示精靈的 Lucide 圖示。圖示會採用周圍文字的顏色。點選即可複製其 include。"
 
 #: modules/johncms/admin/templates/style-guide.twig:33
 msgid "Buttons"
-msgstr ""
+msgstr "按鈕"
 
 #: modules/johncms/admin/templates/style-guide.twig:34
 msgid "One primary action per screen, secondary buttons for the rest, a danger button for what cannot be undone."
-msgstr ""
+msgstr "每個畫面只有一個主要操作，其餘使用次要按鈕，無法復原的操作使用危險按鈕。"
 
 #: modules/johncms/admin/templates/style-guide.twig:39
 msgid "Badges"
-msgstr ""
+msgstr "徽章"
 
 #: modules/johncms/admin/templates/style-guide.twig:40
 msgid "A solid badge counts something, a soft one tells a state."
-msgstr ""
+msgstr "實心徽章顯示數量，柔和徽章表示狀態。"
 
 #: modules/johncms/admin/templates/style-guide.twig:45
 msgid "Alerts"
-msgstr ""
+msgstr "提示"
 
 #: modules/johncms/admin/templates/style-guide.twig:46
 msgid "A message about the page or the result of an action."
-msgstr ""
+msgstr "關於頁面或操作結果的訊息。"
 
 #: modules/johncms/admin/templates/style-guide.twig:51
 msgid "Cards"
-msgstr ""
+msgstr "卡片"
 
 #: modules/johncms/admin/templates/style-guide.twig:52
 msgid "A raised surface for a group of content. A table or a list put straight into a card runs to its edges."
-msgstr ""
+msgstr "以帶有浮凸效果的卡片呈現一組內容。直接放入卡片的表格或列表會延伸至卡片邊緣。"
 
 #: modules/johncms/admin/templates/style-guide.twig:57
 msgid "Forms"
-msgstr ""
+msgstr "表單"
 
 #: modules/johncms/admin/templates/style-guide.twig:58
 msgid "A label above every field, the help and the errors below it."
-msgstr ""
+msgstr "每個欄位上方有標籤，下方有說明與錯誤訊息。"
 
 #: modules/johncms/admin/templates/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "表格"
 
 #: modules/johncms/admin/templates/style-guide.twig:64
 msgid "Records are listed in a table inside a card, with the pagination in its footer."
-msgstr ""
+msgstr "紀錄以表格列在卡片中，分頁位於卡片頁尾。"
 
 #: modules/johncms/admin/templates/style-guide.twig:69
 msgid "Navigation"
-msgstr ""
+msgstr "導覽"
 
 #: modules/johncms/admin/templates/style-guide.twig:70
 msgid "Tabs switch between the views of one page, pills filter a list."
-msgstr ""
+msgstr "分頁標籤可在同一頁面的不同檢視間切換，膠囊按鈕用於篩選列表。"
 
 #: modules/johncms/admin/templates/style-guide.twig:75
 msgid "Menus and dialogs"
-msgstr ""
+msgstr "選單與對話框"
 
 #: modules/johncms/admin/templates/style-guide.twig:76
 msgid "Both open above the page and are Bootstrap components, driven by its data attributes. A dialog with content from the server opens from a link with data-admin-modal and is a page of its own without the script."
-msgstr ""
+msgstr "兩者都會在頁面上方開啟，並為由 data 屬性驅動的 Bootstrap 元件。含有伺服器內容的對話框會從帶有 data-admin-modal 的連結開啟，在沒有指令碼時則是獨立頁面。"
 
 #: modules/johncms/admin/templates/style-guide.twig:81
 msgid "Lists of records"
-msgstr ""
+msgstr "紀錄列表"
 
 #: modules/johncms/admin/templates/style-guide.twig:82
 msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
-msgstr ""
+msgstr "管理面板列表的組成方式。將列表的區域放入 data-live-list，它就會在不重新整理頁面的情況下跟隨搜尋與篩選：請參閱 src/admin/js/live-list.ts。"
 
 #: modules/johncms/admin/templates/style-guide.twig:87
 msgid "Lists and progress"
-msgstr ""
+msgstr "列表與進度"
 
 #: modules/johncms/admin/templates/style-guide.twig:88
 msgid "A list of links or settings, and how far a long task has gone."
-msgstr ""
+msgstr "顯示連結或設定清單，以及長時間執行的任務進度。"
 
 #: modules/johncms/admin/templates/style-guide.twig:93
 msgid "The page"
-msgstr ""
+msgstr "頁面"
 
 #: modules/johncms/admin/templates/style-guide.twig:94
 msgid "Cards, panels, menus"
-msgstr ""
+msgstr "卡片、面板、選單"
 
 #: modules/johncms/admin/templates/style-guide.twig:95
 msgid "A raised surface under the pointer"
-msgstr ""
+msgstr "滑鼠指標停留時的浮凸表面"
 
 #: modules/johncms/admin/templates/style-guide.twig:96
 msgid "Fields, code, sunken blocks"
-msgstr ""
+msgstr "欄位、程式碼、下陷區塊"
 
 #: modules/johncms/admin/templates/style-guide.twig:97
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:8
 msgid "Text"
-msgstr "內容"
+msgstr "文字"
 
 #: modules/johncms/admin/templates/style-guide.twig:98
 msgid "Secondary text"
-msgstr ""
+msgstr "次要文字"
 
 #: modules/johncms/admin/templates/style-guide.twig:99
 msgid "Labels, meta information, placeholders"
-msgstr ""
+msgstr "標籤、詮釋資料、預留位置"
 
 #: modules/johncms/admin/templates/style-guide.twig:100
 msgid "Hairlines and frames"
-msgstr ""
+msgstr "細線與外框"
 
 #: modules/johncms/admin/templates/style-guide.twig:101
 msgid "A frame under the pointer, a menu"
-msgstr ""
+msgstr "指標下的外框、選單"
 
 #: modules/johncms/admin/templates/style-guide.twig:102
 msgid "Main actions, links, focus"
-msgstr ""
+msgstr "主要操作、連結、焦點"
 
 #: modules/johncms/admin/templates/style-guide.twig:103
 msgid "A tint of the accent"
-msgstr ""
+msgstr "強調色的淡色調"
 
 #: modules/johncms/admin/templates/style-guide.twig:104
 msgid "Text on the accent"
-msgstr ""
+msgstr "強調色上的文字"
 
 #: modules/johncms/admin/templates/style-guide.twig:105
 msgid "Errors and deletion"
-msgstr ""
+msgstr "錯誤與刪除"
 
 #: modules/johncms/admin/templates/style-guide.twig:106
 msgid "Warnings, what is waiting"
-msgstr ""
+msgstr "警告、等待處理事項"
 
 #: modules/johncms/admin/templates/style-guide.twig:107
 msgid "Neutral notices"
-msgstr ""
+msgstr "中性通知"
 
 #: modules/johncms/admin/templates/style-guide.twig:111
 msgid "Contents"
-msgstr ""
+msgstr "內容目錄"
 
 #: modules/johncms/admin/templates/style-guide.twig:147
 msgid "Copy the include"
-msgstr ""
+msgstr "複製引入程式碼"
 
 #: modules/johncms/admin/templates/style-guide.twig:148
 msgid "Copied"
-msgstr ""
+msgstr "已複製"
 
 #: modules/johncms/admin/templates/style-guide.twig:149
 msgid "Error"
@@ -3474,31 +3506,31 @@ msgstr "錯誤"
 
 #: modules/johncms/admin/templates/style-guide/example.twig:13
 msgid "Markup"
-msgstr ""
+msgstr "標記"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/icon.twig:5
 #: modules/johncms/admin/templates/system-check.twig:15
 msgid "Warning"
-msgstr ""
+msgstr "警告"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:5
 msgid "The cache has not been cleared for a long time."
-msgstr ""
+msgstr "快取已許久未清除。"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:8
 msgid "Published"
-msgstr ""
+msgstr "已發布"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:9
 msgid "Scheduled"
-msgstr ""
+msgstr "已排程"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:44
 msgid "Draft"
-msgstr ""
+msgstr "草稿"
 
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:10
 msgid "Add"
@@ -3507,19 +3539,19 @@ msgstr "新增"
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/type.twig:6
 msgid "The text of a page: a description, a hint, a paragraph of help. 14px, the system font of the device."
-msgstr ""
+msgstr "頁面的文字：描述、提示、說明段落。14px，裝置的系統字型。"
 
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:10
 #: modules/johncms/admin/templates/users/delete-dialog.twig:35
 msgid "The account is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "帳號將被永久刪除。此操作無法復原。"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:39
 #: modules/johncms/admin/templates/user/view.twig:97
 msgid "Email"
-msgstr ""
+msgstr "電子郵件"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:9
@@ -3542,16 +3574,16 @@ msgstr "暱稱"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:9
 msgid "Nobody but the administration sees it."
-msgstr ""
+msgstr "只有管理員看得到。"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:15
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:7
 msgid "Moderator"
-msgstr ""
+msgstr "版主"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:22
 msgid "Fill in the title"
-msgstr ""
+msgstr "填寫標題"
 
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:13
 #: modules/johncms/admin/templates/style-guide/examples/progress.twig:1
@@ -3560,58 +3592,58 @@ msgstr "總計"
 
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:13
 msgid "The account and everything it wrote will be removed. This cannot be undone."
-msgstr ""
+msgstr "帳號及其撰寫的所有內容將被移除。此操作無法復原。"
 
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:2
 #: modules/johncms/admin/templates/users.twig:26
 msgid "All accounts"
-msgstr ""
+msgstr "所有帳號"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:6
 #: modules/johncms/admin/templates/users.twig:39
 msgid "Search users"
-msgstr ""
+msgstr "搜尋使用者"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:7
 #: modules/johncms/admin/templates/users.twig:40
 msgid "Nickname, e-mail, ID or IP"
-msgstr ""
+msgstr "暱稱、電子郵件、ID 或 IP"
 
 #: modules/johncms/admin/templates/system-check.twig:52
 msgid "Checked at %s · PHP %s"
-msgstr ""
+msgstr "檢查時間 %s · PHP %s"
 
 #: modules/johncms/admin/templates/system-check.twig:57
 msgid "Check cache and storage"
-msgstr ""
+msgstr "檢查快取與儲存空間"
 
 #: modules/johncms/admin/templates/system-check.twig:58
 msgid "Test reading and writing with temporary data, then remove it. This may take a few seconds."
-msgstr ""
+msgstr "以暫存資料測試讀取與寫入，然後將其移除。這可能需要幾秒鐘。"
 
 #: modules/johncms/admin/templates/system-check.twig:64
 msgid "Some required checks failed: the site may not work correctly until they are fixed."
-msgstr ""
+msgstr "部分必要檢查失敗：修正前網站可能無法正常運作。"
 
 #: modules/johncms/admin/templates/system-check.twig:69
 msgid "No critical problems were found. Review the recommendations below."
-msgstr ""
+msgstr "未發現嚴重問題。請查看下方的建議。"
 
 #: modules/johncms/admin/templates/system-check.twig:74
 msgid "The completed checks found no critical problems or warnings."
-msgstr ""
+msgstr "已完成的檢查未發現嚴重問題或警告。"
 
 #: modules/johncms/admin/templates/system-check.twig:80
 msgid "The diagnosis is incomplete: some checks could not run. Review their results and check the application log."
-msgstr ""
+msgstr "診斷不完整：部分檢查無法執行。請查看其結果並檢查應用程式日誌。"
 
 #: modules/johncms/admin/templates/system-check.twig:13
 msgid "Passed"
-msgstr ""
+msgstr "通過"
 
 #: modules/johncms/admin/templates/system-check.twig:14
 msgid "Critical"
-msgstr ""
+msgstr "嚴重"
 
 #: modules/johncms/admin/templates/system-check.twig:16
 msgid "Information"
@@ -3619,11 +3651,11 @@ msgstr "資訊"
 
 #: modules/johncms/admin/templates/system-check.twig:17
 msgid "Skipped"
-msgstr ""
+msgstr "已略過"
 
 #: modules/johncms/admin/templates/system-check.twig:18
 msgid "Could not check"
-msgstr ""
+msgstr "無法檢查"
 
 #: modules/johncms/admin/templates/system-check.twig:40
 msgid "Documentation"
@@ -3631,50 +3663,50 @@ msgstr "說明文件"
 
 #: modules/johncms/admin/templates/user-roles.twig:24
 msgid "What each role may do"
-msgstr ""
+msgstr "各角色可執行的操作"
 
 #: modules/johncms/admin/templates/user-roles.twig:28
 msgid "Everybody signed in holds the \"%s\" role; it is not given out."
-msgstr ""
+msgstr "所有已登入者都持有「%s」角色；此角色不會另行指派。"
 
 #: modules/johncms/admin/templates/user-roles.twig:37
 #: modules/johncms/admin/templates/user-roles.twig:63
 msgid "Valid until"
-msgstr ""
+msgstr "有效期限至"
 
 #: modules/johncms/admin/templates/user-roles.twig:52
 msgid "Expired"
-msgstr ""
+msgstr "已過期"
 
 #: modules/johncms/admin/templates/user-roles.twig:77
 msgid "Leave the date empty to grant the role without an end date."
-msgstr ""
+msgstr "將日期留空即可授予無結束日期的角色。"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:33
 msgid "What it takes away"
-msgstr ""
+msgstr "封鎖範圍"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:44
 #: modules/johncms/admin/templates/user/ban-dialog.twig:47
 msgid "How long"
-msgstr ""
+msgstr "持續時間"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:50
 msgid "Counted in"
-msgstr ""
+msgstr "計算單位"
 
 #: modules/johncms/admin/templates/user/bans.twig:35
 msgid "No bans yet"
-msgstr ""
+msgstr "尚無封鎖紀錄"
 
 #: modules/johncms/admin/templates/user/bans.twig:44
 msgid "Length"
-msgstr ""
+msgstr "期間"
 
 #: modules/johncms/admin/templates/user/edit.twig:24
 #: modules/johncms/admin/templates/user/view.twig:93
 msgid "Account"
-msgstr ""
+msgstr "帳號"
 
 #: modules/johncms/admin/templates/user/edit.twig:29
 #: modules/johncms/admin/templates/user/view.twig:110
@@ -3687,7 +3719,7 @@ msgstr "未指定"
 
 #: modules/johncms/admin/templates/user/edit.twig:43
 msgid "Show the e-mail to everyone"
-msgstr ""
+msgstr "向所有人顯示電子郵件"
 
 #: modules/johncms/admin/templates/user/edit.twig:55
 #: modules/johncms/admin/templates/user/view.twig:111
@@ -3700,16 +3732,16 @@ msgstr "月"
 
 #: modules/johncms/admin/templates/user/edit.twig:59
 msgid "Year"
-msgstr "年份"
+msgstr "年"
 
 #: modules/johncms/admin/templates/user/edit.twig:62
 msgid "A birthday needs the day, the month and the year"
-msgstr ""
+msgstr "生日需要日、月和年"
 
 #: modules/johncms/admin/templates/user/edit.twig:67
 #: modules/johncms/admin/templates/user/view.twig:117
 msgid "About"
-msgstr ""
+msgstr "關於"
 
 #: modules/johncms/admin/templates/user/edit.twig:77
 #: modules/johncms/admin/templates/user/view.twig:113
@@ -3718,7 +3750,7 @@ msgstr "電話號碼"
 
 #: modules/johncms/admin/templates/user/edit.twig:91
 msgid "Nobody may vote for the karma of the account"
-msgstr ""
+msgstr "任何人都不得對此帳號的聲望投票"
 
 #: modules/johncms/admin/templates/user/edit.twig:96
 #: modules/johncms/admin/templates/user/view.twig:199
@@ -3727,56 +3759,56 @@ msgstr "管理員備註"
 
 #: modules/johncms/admin/templates/user/edit.twig:98
 msgid "Seen only by the staff who may read the notes."
-msgstr ""
+msgstr "僅有權閱讀備註的管理團隊成員可見。"
 
 #: modules/johncms/admin/templates/user/password.twig:14
 #: modules/johncms/admin/templates/user/password.twig:17
 msgid "New password"
-msgstr ""
+msgstr "新密碼"
 
 #: modules/johncms/admin/templates/user/password.twig:20
 msgid "At least 6 characters."
-msgstr ""
+msgstr "至少 6 個字元。"
 
 #: modules/johncms/admin/templates/user/password.twig:23
 msgid "Repeat the password"
-msgstr ""
+msgstr "重複密碼"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign out on my other devices"
-msgstr ""
+msgstr "登出我的其他裝置"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign the account out on every device"
-msgstr ""
+msgstr "登出此帳號的所有裝置"
 
 #: modules/johncms/admin/templates/user/password.twig:34
 msgid "Change the password"
-msgstr ""
+msgstr "變更密碼"
 
 #: modules/johncms/admin/templates/user/sessions.twig:14
 msgid "Active sessions"
-msgstr ""
+msgstr "作用中的工作階段"
 
 #: modules/johncms/admin/templates/user/sessions.twig:18
 msgid "Close all sessions"
-msgstr ""
+msgstr "關閉所有工作階段"
 
 #: modules/johncms/admin/templates/user/sessions.twig:23
 msgid "The account is not signed in anywhere"
-msgstr ""
+msgstr "此帳號未在任何地方登入"
 
 #: modules/johncms/admin/templates/user/sessions.twig:29
 msgid "Device"
-msgstr ""
+msgstr "裝置"
 
 #: modules/johncms/admin/templates/user/sessions.twig:30
 msgid "Sign-in method"
-msgstr ""
+msgstr "登入方式"
 
 #: modules/johncms/admin/templates/user/sessions.twig:31
 msgid "Signed in"
-msgstr ""
+msgstr "登入時間"
 
 #: modules/johncms/admin/templates/user/sessions.twig:32
 msgid "Last activity"
@@ -3784,34 +3816,34 @@ msgstr "最後活動"
 
 #: modules/johncms/admin/templates/user/sessions.twig:33
 msgid "Expires"
-msgstr ""
+msgstr "到期時間"
 
 #: modules/johncms/admin/templates/user/sessions.twig:41
 msgid "Unknown device"
-msgstr ""
+msgstr "未知裝置"
 
 #: modules/johncms/admin/templates/user/sessions.twig:43
 msgid "This device"
-msgstr ""
+msgstr "此裝置"
 
 #: modules/johncms/admin/templates/user/sessions.twig:54
 #: modules/johncms/admin/templates/user/sessions.twig:56
 msgid "opened by %s"
-msgstr ""
+msgstr "由 %s 開啟"
 
 #: modules/johncms/admin/templates/user/sessions.twig:66
 msgid "remembered"
-msgstr ""
+msgstr "已記住"
 
 #: modules/johncms/admin/templates/user/sessions.twig:73
 msgctxt "session"
 msgid "End"
-msgstr ""
+msgstr "結束"
 
 #: modules/johncms/admin/templates/user/view.twig:33
 #: modules/johncms/admin/templates/users/results.twig:69
 msgid "Active"
-msgstr "啟用"
+msgstr "正常"
 
 #: modules/johncms/admin/templates/user/view.twig:54
 #: modules/johncms/admin/templates/users-cleanup.twig:30
@@ -3820,11 +3852,11 @@ msgstr "留言板"
 
 #: modules/johncms/admin/templates/user/view.twig:61
 msgid "off"
-msgstr ""
+msgstr "關閉"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History: %s"
-msgstr ""
+msgstr "歷史紀錄：%s"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History"
@@ -3832,64 +3864,64 @@ msgstr "歷史紀錄"
 
 #: modules/johncms/admin/templates/user/view.twig:76
 msgid "No bans in force"
-msgstr ""
+msgstr "沒有生效中的封鎖"
 
 #: modules/johncms/admin/templates/user/view.twig:98
 msgid "approved by %s"
-msgstr ""
+msgstr "由 %s 核准"
 
 #: modules/johncms/admin/templates/user/view.twig:99
 msgid "Registered via"
-msgstr ""
+msgstr "註冊管道"
 
 #: modules/johncms/admin/templates/user/view.twig:100
 msgid "Time on the site"
-msgstr ""
+msgstr "在站時間"
 
 #: modules/johncms/admin/templates/user/view.twig:118
 msgid "The user has not told anything about themselves"
-msgstr ""
+msgstr "使用者尚未填寫任何自我介紹"
 
 #: modules/johncms/admin/templates/user/view.twig:123
 msgid "Linked accounts"
-msgstr ""
+msgstr "已連結帳號"
 
 #: modules/johncms/admin/templates/user/view.twig:125
 msgid "No services are linked"
-msgstr ""
+msgstr "未連結任何服務"
 
 #: modules/johncms/admin/templates/user/view.twig:130
 msgid "Service"
-msgstr ""
+msgstr "服務"
 
 #: modules/johncms/admin/templates/user/view.twig:131
 msgid "Account in the service"
-msgstr ""
+msgstr "服務中的帳號"
 
 #: modules/johncms/admin/templates/user/view.twig:132
 msgid "Linked"
-msgstr ""
+msgstr "連結時間"
 
 #: modules/johncms/admin/templates/user/view.twig:133
 msgid "Last sign-in"
-msgstr ""
+msgstr "最後登入"
 
 #: modules/johncms/admin/templates/user/view.twig:157
 msgid "Where from"
-msgstr ""
+msgstr "來源"
 
 #: modules/johncms/admin/templates/user/view.twig:161
 #: modules/johncms/admin/templates/user/view.twig:176
 msgid "Through a proxy"
-msgstr ""
+msgstr "透過代理伺服器"
 
 #: modules/johncms/admin/templates/user/view.twig:167
 msgid "Others from this address"
-msgstr ""
+msgstr "使用此位址的其他帳號"
 
 #: modules/johncms/admin/templates/user/view.twig:175
 msgid "Earlier addresses"
-msgstr ""
+msgstr "較早的位址"
 
 #: modules/johncms/admin/templates/user/view.twig:177
 msgid "Date"
@@ -3897,98 +3929,98 @@ msgstr "日期"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:15
 msgid "The cleanup removes the accounts that were registered long ago, have not been seen for months and left next to nothing on the site."
-msgstr ""
+msgstr "清理作業會移除註冊已久、數個月未出現且幾乎未在網站留下任何內容的帳號。"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:23
 msgid "Who is removed"
-msgstr ""
+msgstr "移除對象"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 msgid "more than 6 months ago"
-msgstr ""
+msgstr "超過 6 個月前"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "more than 5 months ago"
-msgstr ""
+msgstr "超過 5 個月前"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 msgid "no posts"
-msgstr ""
+msgstr "沒有文章"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "fewer than 10 posts"
-msgstr ""
+msgstr "少於 10 篇文章"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 msgid "fewer than 10"
-msgstr ""
+msgstr "少於 10"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:36
 msgid "An account holding a role is staff and is never removed, however quiet."
-msgstr ""
+msgstr "持有角色的帳號屬於管理團隊，即使長期未活動也不會被移除。"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:43
 msgid "What goes with them"
-msgstr ""
+msgstr "一併移除的內容"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:48
 msgid "The account, its bans and the history of its addresses"
-msgstr ""
+msgstr "帳號、其封鎖紀錄及位址歷史紀錄"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:49
 msgid "The photo album with its files"
-msgstr ""
+msgstr "相簿及其檔案"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:50
 msgid "The guestbook of the account"
-msgstr ""
+msgstr "帳號的留言板"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:51
 msgid "Personal messages and contacts"
-msgstr ""
+msgstr "私人訊息與聯絡人"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:52
 msgid "The karma votes about the account"
-msgstr ""
+msgstr "關於此帳號的聲望投票"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:53
 msgid "Its comments and guestbook posts"
-msgstr ""
+msgstr "此帳號發表的評論與留言板訊息"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:54
 msgid "The marks of what it has read in the forum"
-msgstr ""
+msgstr "在論壇中已讀內容的標記"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:67
 msgid "To be removed"
-msgstr ""
+msgstr "將被移除"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:71
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:18
 msgid "The accounts are deleted for good. This cannot be undone."
-msgstr ""
+msgstr "帳號將被永久刪除。此操作無法復原。"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:80
 msgid "Nothing to clean up"
-msgstr ""
+msgstr "沒有需要清理的項目"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:81
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:20
 msgid "No account meets the conditions now."
-msgstr ""
+msgstr "目前沒有符合條件的帳號。"
 
 #: modules/johncms/admin/templates/users.twig:28
 msgid "Registered today"
-msgstr ""
+msgstr "今日註冊"
 
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:17
 msgid "%d account is removed together with everything it left on the site."
 msgid_plural "%d accounts are removed together with everything they left on the site."
-msgstr[0] ""
+msgstr[0] "%d 個帳號將連同其在網站上留下的所有內容一併移除。"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:37
 msgid "Also hide what the user wrote"
-msgstr ""
+msgstr "同時隱藏使用者撰寫的內容"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:50
 msgid "All threads and posts created by the user go in the hidden state"
@@ -3997,7 +4029,7 @@ msgstr "該使用者建立的所有主題和文章將會被隱藏"
 #: modules/johncms/admin/templates/users/results.twig:58
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
+msgstr[0] "%d 則訊息"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"

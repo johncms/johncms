@@ -31,7 +31,7 @@ msgstr "刪除訊息"
 #: modules/johncms/contacts/src/Application/Services/ContactsPermissions.php:29
 #: modules/johncms/contacts/templates/admin/settings.twig:66
 msgid "Contacts"
-msgstr "聯絡人"
+msgstr "聯絡方式"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:51
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:41
@@ -46,7 +46,7 @@ msgstr "全部"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:82
 msgid "New"
-msgstr "新訊息"
+msgstr "新"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:89
 msgid "Processed"
@@ -54,7 +54,7 @@ msgstr "已處理"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:36
 msgid "The message is marked as processed"
-msgstr "訊息已標記為已處理"
+msgstr "已將訊息標記為已處理"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:40
 #, php-format
@@ -77,7 +77,7 @@ msgstr "地址"
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:151
 #: modules/johncms/contacts/templates/public/index.twig:73
 msgid "Working hours"
-msgstr "營業時間"
+msgstr "服務時間"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:152
 msgid "Text above the contact information"
@@ -93,7 +93,7 @@ msgstr "您的訊息已送出，我們會盡快回覆。"
 
 #: modules/johncms/contacts/src/Application/Services/ContactsPermissions.php:28
 msgid "Change the contacts and read the messages of visitors"
-msgstr ""
+msgstr "變更聯絡方式並閱讀訪客的訊息"
 
 #: modules/johncms/contacts/src/Application/UseCases/SubmitContactMessageUseCase.php:71
 msgid "New message from the contact form"
@@ -118,13 +118,13 @@ msgstr "刪除"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:44
 #: modules/johncms/contacts/templates/admin/message.twig:74
 msgid "Contact message"
-msgstr ""
+msgstr "聯絡訊息"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:21
 #: modules/johncms/contacts/templates/admin/message.twig:37
 #: modules/johncms/contacts/templates/admin/results.twig:41
 msgid "Processed message"
-msgstr ""
+msgstr "已處理訊息"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:23
 #: modules/johncms/contacts/templates/admin/message.twig:39
@@ -148,7 +148,7 @@ msgstr "寄件人"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:38
 #: modules/johncms/contacts/templates/admin/message.twig:65
 msgid "Name"
-msgstr "名稱"
+msgstr "姓名"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:39
 #: modules/johncms/contacts/templates/admin/message.twig:66
@@ -165,12 +165,12 @@ msgstr "狀態"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:47
 #: modules/johncms/contacts/templates/admin/message.twig:79
 msgid "Received"
-msgstr "已收到"
+msgstr "收到時間"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:48
 #: modules/johncms/contacts/templates/admin/message.twig:80
 msgid "Processed on"
-msgstr ""
+msgstr "處理時間"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:49
 #: modules/johncms/contacts/templates/admin/message.twig:81
@@ -180,7 +180,7 @@ msgstr "IP 位址"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:50
 #: modules/johncms/contacts/templates/admin/message.twig:82
 msgid "Browser"
-msgstr ""
+msgstr "瀏覽器"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:61
 #: modules/johncms/contacts/templates/admin/message.twig:21
@@ -194,7 +194,7 @@ msgstr "標記為已處理"
 
 #: modules/johncms/contacts/templates/admin/message.twig:92
 msgid "Back to messages"
-msgstr ""
+msgstr "返回訊息列表"
 
 #: modules/johncms/contacts/templates/admin/results.twig:13
 msgid "The list is empty"
@@ -214,7 +214,7 @@ msgstr "檢視"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:37
 msgid "Page texts"
-msgstr ""
+msgstr "頁面文字"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:70
 msgid "Public e-mail"
@@ -252,15 +252,15 @@ msgstr "每行一個連結，格式為：標題|https://example.com"
 
 #: modules/johncms/contacts/templates/public/index.twig:40
 msgid "No contacts yet"
-msgstr ""
+msgstr "尚無聯絡方式"
 
 #: modules/johncms/contacts/templates/public/index.twig:41
 msgid "The ways to reach the site will appear here."
-msgstr ""
+msgstr "與網站聯絡的方式將顯示在這裡。"
 
 #: modules/johncms/contacts/templates/public/index.twig:49
 msgid "How to reach us"
-msgstr ""
+msgstr "如何聯絡我們"
 
 #: modules/johncms/contacts/templates/public/index.twig:80
 msgid "We are on the web"
@@ -268,11 +268,11 @@ msgstr "我們的社群"
 
 #: modules/johncms/contacts/templates/public/index.twig:97
 msgid "Write to us"
-msgstr ""
+msgstr "寫信給我們"
 
 #: modules/johncms/contacts/templates/public/index.twig:98
 msgid "We reply to the e-mail you give."
-msgstr ""
+msgstr "我們會將回覆寄到您提供的電子郵件地址。"
 
 #: modules/johncms/contacts/templates/public/index.twig:104
 msgid "Wrong data"
@@ -284,7 +284,7 @@ msgstr "您的名字"
 
 #: modules/johncms/contacts/templates/public/index.twig:115
 msgid "The name of your account."
-msgstr ""
+msgstr "您的帳號名稱。"
 
 #: modules/johncms/contacts/templates/public/index.twig:124
 msgid "E-mail for reply"
@@ -292,7 +292,7 @@ msgstr "回覆用的電子郵件"
 
 #: modules/johncms/contacts/templates/public/index.twig:136
 msgid "From 10 to 5000 characters."
-msgstr ""
+msgstr "10 到 5000 個字元。"
 
 #: modules/johncms/contacts/templates/public/index.twig:142
 msgid "Leave this field empty"

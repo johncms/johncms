@@ -28,7 +28,7 @@ msgstr "刪除同意項目"
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentLogController.php:33
 #: modules/johncms/consent/src/Application/Services/ConsentPermissions.php:29
 msgid "Consents"
-msgstr "同意"
+msgstr "同意項目"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:98
 #: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:46
@@ -46,11 +46,11 @@ msgstr "新增同意項目"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:138
 msgid "Registration form"
-msgstr ""
+msgstr "註冊表單"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentEditController.php:139
 msgid "Contacts form"
-msgstr ""
+msgstr "聯絡表單"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/ConsentLogController.php:32
 #: modules/johncms/consent/templates/admin/list.twig:17
@@ -63,7 +63,7 @@ msgstr "錯誤：無法寫入檔案 `system.local.php`"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:45
 msgid "Changes saved. The banner is shown to every visitor again."
-msgstr ""
+msgstr "變更已儲存。橫幅會再次向所有訪客顯示。"
 
 #: modules/johncms/consent/src/Application/Controllers/Admin/CookieBannerController.php:67
 msgid "Cookie banner"
@@ -71,7 +71,7 @@ msgstr "Cookie 橫幅"
 
 #: modules/johncms/consent/src/Application/Services/ConsentPermissions.php:28
 msgid "Manage the consents and the cookie banner"
-msgstr ""
+msgstr "管理同意項目與 Cookie 橫幅"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:31
 msgid "Banner text"
@@ -88,23 +88,23 @@ msgstr "留空將使用附有隱私權政策連結的預設文字。"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:44
 msgid "You can use simple HTML tags in the text, for example links:"
-msgstr ""
+msgstr "您可以在文字中使用簡單的 HTML 標籤，例如連結："
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:49
 msgid "Visitors with this language see now"
-msgstr ""
+msgstr "使用此語言的訪客目前看到的內容"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:55
 msgid "The default text of the site with a link to the Privacy Policy."
-msgstr ""
+msgstr "網站預設文字，包含隱私權政策連結。"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:60
 msgid "The preview shows the saved text."
-msgstr ""
+msgstr "預覽顯示已儲存的文字。"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:71
 msgid "Showing"
-msgstr ""
+msgstr "顯示設定"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:76
 msgid "Enable banner"
@@ -112,19 +112,19 @@ msgstr "啟用橫幅"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:77
 msgid "The banner asks a visitor once and remembers the answer in the browser."
-msgstr ""
+msgstr "橫幅會詢問訪客一次，並在瀏覽器中記住其回答。"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:81
 msgid "Ask every visitor again"
-msgstr ""
+msgstr "再次詢問所有訪客"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:82
 msgid "Turn it on when the text or the cookies of the site change: everybody who accepted the banner sees it once more."
-msgstr ""
+msgstr "橫幅文字或網站的 Cookie 變更時，可開啟此選項，讓先前已在橫幅上表示同意的訪客再次看到橫幅。"
 
 #: modules/johncms/consent/templates/admin/cookie-banner.twig:84
 msgid "Version of the consent: %d"
-msgstr ""
+msgstr "同意版本：%d"
 
 #: modules/johncms/consent/templates/admin/delete-dialog.twig:16
 msgid "Are you sure you want to delete this consent?"
@@ -148,7 +148,7 @@ msgstr "刪除"
 
 #: modules/johncms/consent/templates/admin/form.twig:21
 msgid "Consent details"
-msgstr ""
+msgstr "同意項目詳情"
 
 #: modules/johncms/consent/templates/admin/form.twig:26
 #: modules/johncms/consent/templates/admin/list.twig:40
@@ -157,7 +157,7 @@ msgstr "使用情境"
 
 #: modules/johncms/consent/templates/admin/form.twig:30
 msgid "The form where the consent is shown. Pick a suggestion or enter your own context."
-msgstr ""
+msgstr "顯示同意內容的表單。請選擇建議項目或輸入自訂的使用情境。"
 
 #: modules/johncms/consent/templates/admin/form.twig:33
 #: modules/johncms/consent/templates/admin/list.twig:41
@@ -166,7 +166,7 @@ msgstr "語言"
 
 #: modules/johncms/consent/templates/admin/form.twig:38
 msgid "Visitors see the consent text in this language."
-msgstr ""
+msgstr "訪客會以此語言看到同意文字。"
 
 #: modules/johncms/consent/templates/admin/form.twig:42
 #: modules/johncms/consent/templates/admin/list.twig:42
@@ -175,31 +175,31 @@ msgstr "標題"
 
 #: modules/johncms/consent/templates/admin/form.twig:45
 msgid "Shown next to the checkbox. Simple HTML is allowed, for example links:"
-msgstr ""
+msgstr "顯示於核取方塊旁。允許使用簡單的 HTML，例如連結："
 
 #: modules/johncms/consent/templates/admin/form.twig:53
 msgid "Consent text"
-msgstr ""
+msgstr "同意文字"
 
 #: modules/johncms/consent/templates/admin/form.twig:57
 msgid "Full text shown on a separate page. Leave empty if the checkbox should contain no link to a separate text page."
-msgstr ""
+msgstr "顯示於獨立頁面的完整文字。若核取方塊不應包含前往獨立文字頁面的連結，請留空。"
 
 #: modules/johncms/consent/templates/admin/form.twig:64
 msgid "Behavior"
-msgstr ""
+msgstr "行為"
 
 #: modules/johncms/consent/templates/admin/form.twig:71
 msgid "Change the version when the consent text or terms change."
-msgstr ""
+msgstr "當同意文字或條款變更時，請變更版本。"
 
 #: modules/johncms/consent/templates/admin/form.twig:75
 msgid "Required consent"
-msgstr ""
+msgstr "必要同意項目"
 
 #: modules/johncms/consent/templates/admin/form.twig:76
 msgid "When enabled, the form cannot be submitted until the visitor accepts this consent."
-msgstr ""
+msgstr "啟用後，訪客必須勾選此項表示同意，才能送出表單。"
 
 #: modules/johncms/consent/templates/admin/form.twig:80
 #: modules/johncms/consent/templates/admin/list.twig:62
@@ -208,7 +208,7 @@ msgstr "啟用"
 
 #: modules/johncms/consent/templates/admin/form.twig:81
 msgid "Inactive consents are not shown in forms."
-msgstr ""
+msgstr "未啟用的同意項目不會顯示在表單中。"
 
 #: modules/johncms/consent/templates/admin/list.twig:32
 #: modules/johncms/consent/templates/admin/log.twig:26
@@ -217,7 +217,7 @@ msgstr "列表是空的"
 
 #: modules/johncms/consent/templates/admin/list.twig:33
 msgid "Add a consent to request and record user approval."
-msgstr ""
+msgstr "新增同意項目，以要求並記錄使用者的同意。"
 
 #: modules/johncms/consent/templates/admin/list.twig:44
 #: modules/johncms/consent/templates/admin/list.twig:59
@@ -234,11 +234,11 @@ msgstr "操作"
 
 #: modules/johncms/consent/templates/admin/list.twig:59
 msgid "Optional"
-msgstr ""
+msgstr "選填"
 
 #: modules/johncms/consent/templates/admin/list.twig:62
 msgid "Inactive"
-msgstr ""
+msgstr "未啟用"
 
 #: modules/johncms/consent/templates/admin/list.twig:65
 msgid "Edit"
@@ -251,11 +251,11 @@ msgstr "總計："
 
 #: modules/johncms/consent/templates/admin/log.twig:17
 msgid "Back to consents"
-msgstr ""
+msgstr "返回同意項目"
 
 #: modules/johncms/consent/templates/admin/log.twig:27
 msgid "Consent acceptance records will appear here."
-msgstr ""
+msgstr "訪客的同意紀錄會顯示在這裡。"
 
 #: modules/johncms/consent/templates/admin/log.twig:35
 msgid "User"

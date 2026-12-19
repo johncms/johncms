@@ -21,7 +21,7 @@ msgstr "準備安裝"
 #: public/install/index.php:100
 #: public/install/steps/step_2.php:21
 msgid "Checking parameters"
-msgstr "檢查參數"
+msgstr "檢查安裝環境"
 
 #: public/install/index.php:105
 #: public/install/steps/step_3.php:24
@@ -68,7 +68,7 @@ msgstr "資料庫主機名稱無效"
 
 #: public/install/steps/step_3.php:155
 msgid "Invalid database user or password"
-msgstr "資料庫使用者或密碼無效"
+msgstr "資料庫使用者名稱或密碼不正確"
 
 #: public/install/steps/step_3.php:157
 msgid "Database does not exist"
@@ -76,7 +76,7 @@ msgstr "資料庫不存在"
 
 #: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "帳號至少需要包含一個字母或數字"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
@@ -140,7 +140,7 @@ msgstr "資料庫名稱"
 
 #: public/install/templates/step-3.twig:44
 msgid "DB User"
-msgstr "資料庫使用者"
+msgstr "資料庫使用者名稱"
 
 #: public/install/templates/step-3.twig:50
 msgid "DB Password"
@@ -192,7 +192,7 @@ msgstr "JohnCMS %s 已成功安裝。"
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "安裝程式已不再需要：建議刪除 <b>public/install/</b> 資料夾。只要它還存在，管理面板就會提醒您。"
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
@@ -200,7 +200,7 @@ msgstr "如果需要協助，可以造訪<a href=\"https://johncms.com/forum/\" 
 
 #: public/install/templates/step-5.twig:23
 msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
-msgstr ""
+msgstr "另外，如有需要，您也可以參閱 %s文件%s。"
 
 #: public/install/templates/step-5.twig:26
 msgid "Go to website"

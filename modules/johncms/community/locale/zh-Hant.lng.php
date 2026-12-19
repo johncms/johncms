@@ -6,11 +6,12 @@
     '' => 
     array (
       'Community' => '社群',
-      'Administration' => '管理',
-      'Birthdays' => '生日',
+      'Administration' => '管理團隊',
+      'Birthdays' => '今日壽星',
       'Users' => '使用者',
       'User Search' => '搜尋使用者',
       'List of users' => '使用者列表',
+      'Open the lists of the community' => '開啟社群列表',
       'Nickname' => '暱稱',
       'Invalid length' => '長度無效',
       'Forum' => '論壇',
@@ -30,6 +31,7 @@
       'comment' => '則評論',
       'point' => '分',
       'Top Activity' => '最活躍',
+      'No users found' => '找不到使用者',
     ),
   ),
 );

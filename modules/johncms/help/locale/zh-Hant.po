@@ -17,7 +17,7 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:49
 msgid "For administration"
-msgstr "給管理人員"
+msgstr "管理人員專用"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:44
 msgid "Access forbidden"
@@ -82,11 +82,11 @@ msgstr "論壇規則"
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:56
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
-msgstr ""
+msgstr "論壇上可以與不可以發布的內容"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:64
 msgid "Ready-made pictures for the photo of your profile"
-msgstr ""
+msgstr "可作為個人頭像的現成圖片"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:65
 #: modules/johncms/help/templates/public/avatar-list.twig:17
@@ -94,7 +94,7 @@ msgstr ""
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] ""
+msgstr[0] "%s 個頭像"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:71
 msgid "Smilies"
@@ -102,7 +102,7 @@ msgstr "表情符號"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:72
 msgid "Smilies for messages and your own set of favourites"
-msgstr ""
+msgstr "用於訊息的表情符號，以及您自己的最愛套組"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:73
 #: modules/johncms/help/templates/public/catalog.twig:22
@@ -110,7 +110,7 @@ msgstr ""
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] ""
+msgstr[0] "%s 個表情符號"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
@@ -168,12 +168,12 @@ msgstr "列表是空的"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:29
 msgid "Choose an avatar to put it on your profile"
-msgstr ""
+msgstr "選擇一個頭像套用到您的個人檔案"
 
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] ""
+msgstr[0] "%s 個套組"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
@@ -189,31 +189,31 @@ msgstr "禁止"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:19
 msgid "Advertising messages"
-msgstr "廣告訊息"
+msgstr "廣告文章"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:20
 msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr "直接宣揚種族、民族和宗教仇恨的訊息"
+msgstr "直接宣揚種族、民族或宗教仇恨的文章"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:21
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr "任何辱罵、淫穢、粗俗、誹謗、仇恨、威脅及帶有性暗示的訊息，或任何可能違反相關法律的內容"
+msgstr "任何含有辱罵、淫穢、粗俗、誹謗、仇恨、威脅或色情內容的文章，或任何可能違反適用法律的其他內容"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:22
 msgid "The messages obviously offending someone, espcially forum users"
-msgstr "明顯冒犯他人，特別是冒犯論壇使用者的訊息"
+msgstr "明顯冒犯他人，特別是冒犯論壇使用者的文章"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:23
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr "故意寫錯其他使用者的暱稱，使訊息帶有冒犯意味"
+msgstr "故意扭曲其他使用者的暱稱，使文章帶有冒犯意味"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:24
 msgid "Publishing deleted by moderator messages repeatedly"
-msgstr "重複發布已被版主刪除的訊息"
+msgstr "重複發表已被版主刪除的文章"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:25
 msgid "Post messages not related to the topic"
-msgstr "發布與主題無關的訊息"
+msgstr "發表與主題無關的文章"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:26
 msgid "Continuing topics that have been closed by moderator"
@@ -237,23 +237,23 @@ msgstr "不可接受"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr "完整引用上一位使用者的訊息，或引用已包含其他引用的訊息"
+msgstr "全文引用上一位使用者的文章，或引用已含引文的文章"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"
-msgstr "發布只包含外部連結的訊息"
+msgstr "發表只包含外部連結的文章"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:45
 msgid "Post messages written in translite"
-msgstr "發布用拉丁字母拼寫俄文（translit）的訊息"
+msgstr "發表用拉丁字母拼寫俄文（translit）的文章"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr "發布沒有意義的訊息：只有表情符號，或像「好」、「什麼？」、「有人在嗎？」之類的文章。"
+msgstr "發表無意義的文章，例如只含表情符號，或只寫「好」、「什麼？」、「有人在嗎？」之類的內容。"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr "無視上述警告發布的訊息將被修改或刪除。"
+msgstr "無視上述警告發表的文章將被修改或刪除。"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:74
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
@@ -261,19 +261,19 @@ msgstr "此規則適用於所有會員和版主，重複違規將會被封鎖甚
 
 #: modules/johncms/help/templates/public/index.twig:11
 msgid "The rules of the site and the pictures for your profile and messages"
-msgstr ""
+msgstr "網站規則，以及用於個人檔案和訊息的圖片"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:14
 msgid "The smilies you keep at hand in the editor"
-msgstr ""
+msgstr "您在編輯器中隨手可用的表情符號"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:22
 msgid "Your set is empty"
-msgstr ""
+msgstr "您的套組是空的"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:23
 msgid "Pick smilies in the catalogue to keep them here"
-msgstr ""
+msgstr "從目錄中挑選表情符號以保留在這裡"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:27
 #: modules/johncms/help/templates/public/my-smilies-list.twig:36
@@ -282,21 +282,21 @@ msgstr "新增表情符號"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:34
 msgid "Tick the smilies to take them out of your set"
-msgstr ""
+msgstr "勾選要從您的套組中移除的表情符號"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:60
 msgid "Remove from my smilies"
-msgstr ""
+msgstr "從我的表情符號中移除"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:37
 msgid "Tick the smilies to add them to your set"
-msgstr ""
+msgstr "勾選要加入您的套組的表情符號"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:57
 msgid "In your set"
-msgstr ""
+msgstr "已在您的套組中"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:66
 msgid "Add to my smilies"
-msgstr ""
+msgstr "加入我的表情符號"
 

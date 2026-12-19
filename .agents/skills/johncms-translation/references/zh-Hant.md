@@ -63,7 +63,10 @@ The project does not use these yet, or uses them rarely. They have not been revi
 
 | English | Translation | Context |
 | --- | --- | --- |
+| cache | 快取 | |
+| debug mode | 偵錯模式 | |
 | post (noun) | 文章 | the forum, where the source also says `message` |
+| proxy server | 代理伺服器 | |
 | reaction | 表情回應 | |
 | role | 角色 | |
 | sign in | 登入 | |
