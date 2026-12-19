@@ -103,10 +103,38 @@ final readonly class SeoRuntime implements RuntimeExtensionInterface
         return $this->alternateLinks->all();
     }
 
-    /** The address of the page translated into this language; null when it has no such translation. */
-    public function translationUrl(string $language): ?string
+    /**
+     * Where the language menu leads on a page with translations: the translation into this
+     * language, or, for a language the page is not translated into, the page for everybody else
+     * (x-default) switched to it with ?setlng — the language of a translated address would
+     * override the choice. Null on a page without translations, or without x-default among them,
+     * where the menu switches the language of the address the visitor is on.
+     *
+     * An address of this site comes as a path: the visitor stays on the host, the port and the
+     * scheme they opened the site at, whatever address the settings give it.
+     */
+    public function languageUrl(string $language): ?string
     {
-        return $this->alternateLinks->urlOf($language);
+        $translation = $this->alternateLinks->urlOf($language);
+        if ($translation !== null) {
+            return $this->pathOnThisSite($translation);
+        }
+
+        $default = $this->alternateLinks->all()[AlternateLinks::DEFAULT] ?? null;
+        if ($default === null) {
+            return null;
+        }
+
+        return $this->pathOnThisSite($default) . (str_contains($default, '?') ? '&' : '?') . http_build_query(['setlng' => $language]);
+    }
+
+    /** An absolute address of this site as its path; one of another site stays as it is. */
+    private function pathOnThisSite(string $url): string
+    {
+        $request = $this->requestStack->getCurrentRequest();
+        $base = $this->siteBaseUrl->resolve($request instanceof Request ? $request : null);
+
+        return $base !== '' && str_starts_with($url, $base . '/') ? substr($url, strlen($base)) : $url;
     }
 
     /**

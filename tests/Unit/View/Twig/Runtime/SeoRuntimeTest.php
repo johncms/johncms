@@ -54,7 +54,7 @@ final class SeoRuntimeTest extends TestCase
         self::assertSame('', $this->runtime->openGraphLocale('xx'));
     }
 
-    public function testAPageLeadsToItsTranslationsButNotToTheDefaultOne(): void
+    public function testAPageListsItsTranslations(): void
     {
         $this->alternateLinks->add('en', 'https://example.test/en/');
         $this->alternateLinks->add('uk', 'https://example.test/uk/');
@@ -68,15 +68,41 @@ final class SeoRuntimeTest extends TestCase
             ],
             $this->runtime->alternateLinks(),
         );
-        self::assertSame('https://example.test/uk/', $this->runtime->translationUrl('uk'));
-        self::assertNull($this->runtime->translationUrl('ru'), 'A language the page is not translated into.');
-        self::assertNull($this->runtime->translationUrl(AlternateLinks::DEFAULT), 'x-default is no language.');
     }
 
-    public function testThePageWithoutTranslationsLeadsNowhere(): void
+    public function testTheMenuLeadsToATranslationOrSwitchesThePageForEverybodyElse(): void
+    {
+        $this->alternateLinks->add('uk', 'https://example.test/uk/');
+        $this->alternateLinks->add(AlternateLinks::DEFAULT, 'https://example.test/');
+
+        // Paths: the visitor stays on the host and the port they opened the site at.
+        self::assertSame('/uk/', $this->runtime->languageUrl('uk'));
+        self::assertSame('/?setlng=ru', $this->runtime->languageUrl('ru'), 'A language the page is not translated into.');
+    }
+
+    public function testThePageForEverybodyElseKeepsItsQuery(): void
+    {
+        $this->alternateLinks->add(AlternateLinks::DEFAULT, 'https://example.test/search/?q=cms');
+
+        self::assertSame('/search/?q=cms&setlng=ru', $this->runtime->languageUrl('ru'));
+    }
+
+    public function testATranslationOnAnotherSiteKeepsItsAddress(): void
+    {
+        $this->alternateLinks->add('uk', 'https://uk.example.test/');
+        $this->alternateLinks->add(AlternateLinks::DEFAULT, 'https://example.test.evil/');
+
+        self::assertSame('https://uk.example.test/', $this->runtime->languageUrl('uk'));
+        self::assertSame('https://example.test.evil/?setlng=ru', $this->runtime->languageUrl('ru'));
+    }
+
+    public function testWithoutTranslationsOrThePageForEverybodyElseTheMenuSwitchesThisPage(): void
     {
         self::assertSame([], $this->runtime->alternateLinks());
-        self::assertNull($this->runtime->translationUrl('en'));
+        self::assertNull($this->runtime->languageUrl('en'));
+
+        $this->alternateLinks->add('uk', 'https://example.test/uk/');
+        self::assertNull($this->runtime->languageUrl('en'));
     }
 
     public function testTheTranslationsOfARequestDoNotOutliveIt(): void

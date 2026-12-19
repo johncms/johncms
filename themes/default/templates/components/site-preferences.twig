@@ -13,10 +13,10 @@
         </summary>
         <ul class="site-popover__panel site-language-menu">
             {% for code, language in languages %}
-                {# A page translated into the language leads to its translation; otherwise the language of this page is switched. #}
-                {% set translation = translation_url(code) %}
+                {# A page with translations leads to one, or to its page for everybody else; any other page switches its own language. #}
+                {% set language_href = language_url(code) %}
                 <li>
-                    <a class="site-popover__item" href="{{ translation ?: '?setlng=' ~ code|url_encode }}" lang="{{ code }}"{% if not translation %} data-site-language="{{ code }}"{% endif %}{% if code == app.locale %} aria-current="true"{% endif %}>
+                    <a class="site-popover__item" href="{{ language_href ?: '?setlng=' ~ code|url_encode }}" lang="{{ code }}"{% if not language_href %} data-site-language="{{ code }}"{% endif %}{% if code == app.locale %} aria-current="true"{% endif %}>
                         {% if asset_exists('images/flags/' ~ code|lower ~ '.svg') %}
                             <img class="site-flag" src="{{ asset('images/flags/' ~ code|lower ~ '.svg') }}" alt="" width="18" height="13">
                         {% else %}

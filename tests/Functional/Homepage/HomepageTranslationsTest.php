@@ -92,12 +92,25 @@ final class HomepageTranslationsTest extends FunctionalTestCase
         $page = $this->page(null);
 
         $russian = $page->querySelector('.site-language-menu a[lang="ru"]');
-        self::assertSame('https://example.test/ru/', $russian?->getAttribute('href'));
+        self::assertSame('/ru/', $russian?->getAttribute('href'));
         self::assertFalse($russian->hasAttribute('data-site-language'), 'The script would put ?setlng on it.');
 
         $ukrainian = $page->querySelector('.site-language-menu a[lang="uk"]');
         self::assertSame('?setlng=uk', $ukrainian?->getAttribute('href'));
         self::assertSame('uk', $ukrainian->getAttribute('data-site-language'));
+    }
+
+    public function testALanguageWithoutATranslationLeadsToThePageForEverybodyElse(): void
+    {
+        $links = $this->container()->get(AlternateLinks::class);
+        $links->add('ru', 'https://example.test/ru/');
+        $links->add(AlternateLinks::DEFAULT, 'https://example.test/');
+
+        $ukrainian = $this->page(null)->querySelector('.site-language-menu a[lang="uk"]');
+
+        // A translated address would override the choice, so the switch happens on the page without one.
+        self::assertSame('/?setlng=uk', $ukrainian?->getAttribute('href'));
+        self::assertFalse($ukrainian->hasAttribute('data-site-language'), 'The script would put the address of this page back.');
     }
 
     public function testAPageWithoutTranslationsListsNone(): void
@@ -120,6 +133,7 @@ final class HomepageTranslationsTest extends FunctionalTestCase
 
         $settings = [
             'johncms' => [
+                'homeurl'    => 'https://example.test',
                 'lng'        => 'en',
                 'lng_list'   => self::LANGUAGES,
                 'meta_title' => 'Named in the settings',
