@@ -23,59 +23,59 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:35
 #: modules/johncms/admin/templates/style-guide/examples/breadcrumbs.twig:5
 msgid "Admin Panel"
-msgstr ""
+msgstr "پنل مدیریت"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The system update is not complete"
-msgstr ""
+msgstr "به‌روزرسانی سامانه هنوز کامل نشده است"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:15
 msgid "The files of the site expect one change the database has not been through yet."
 msgid_plural "The files of the site expect %d changes the database has not been through yet."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "فایل‌های سایت به یک تغییر در پایگاه داده نیاز دارند که هنوز اعمال نشده است."
+msgstr[1] "فایل‌های سایت به %d تغییر در پایگاه داده نیاز دارند که هنوز اعمال نشده‌اند."
 
 #: themes/default/templates/admin/components/pending-migrations.twig:17
 msgid "Run the system update to synchronize declarations and complete module updates."
-msgstr ""
+msgstr "به‌روزرسانی سامانه را برای همگام‌سازی تعریف‌ها و تکمیل به‌روزرسانی ماژول‌ها اجرا کنید."
 
 #: themes/default/templates/admin/components/pending-migrations.twig:21
 msgid "Update the system"
-msgstr ""
+msgstr "به‌روزرسانی سامانه"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:8
 #: modules/johncms/admin/templates/reaction-settings.twig:38
 msgid "General"
-msgstr ""
+msgstr "عمومی"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:9
 msgid "Mail"
-msgstr ""
+msgstr "ایمیل"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:10
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:61
 msgid "Images in the editor"
-msgstr ""
+msgstr "تصاویر در ویرایشگر"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:11
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:62
 msgid "Captcha"
-msgstr ""
+msgstr "کپچا"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:12
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:54
 msgid "Mentions"
-msgstr ""
+msgstr "اشاره‌ها"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:13
 #: modules/johncms/admin/src/Application/Controllers/Settings/ReactionSettingsController.php:57
 msgid "Reactions"
-msgstr ""
+msgstr "واکنش‌ها"
 
 #: themes/default/templates/admin/components/settings-tabs.twig:14
 #: modules/johncms/admin/src/Application/Controllers/Settings/ExternalProvidersController.php:37
 msgid "Sign-in services"
-msgstr ""
+msgstr "سرویس‌های ورود"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:37
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:42
@@ -100,7 +100,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/tabs.twig:4
 msgid "Users"
-msgstr ""
+msgstr "کاربران"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:40
 #: themes/default/templates/admin/components/ui/filter-dropdown.twig:22
@@ -112,14 +112,14 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:7
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:8
 msgid "Search"
-msgstr ""
+msgstr "جستجو"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:41
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpWhoisController.php:26
 #: modules/johncms/admin/templates/dashboard/security.twig:39
 #: modules/johncms/admin/templates/dashboard/security.twig:40
 msgid "IP Whois"
-msgstr ""
+msgstr "استعلام Whois نشانی IP"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:43
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:71
@@ -139,20 +139,20 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/tabs.twig:8
 #: modules/johncms/admin/templates/user-roles.twig:23
 msgid "Roles"
-msgstr ""
+msgstr "نقش‌ها"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:44
 #: modules/johncms/admin/src/Application/Controllers/Access/AuthLogController.php:64
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:66
 #: modules/johncms/admin/templates/dashboard/security.twig:14
 msgid "Sign-in log"
-msgstr ""
+msgstr "گزارش ورود"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:45
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/BanListController.php:66
 msgid "Ban Panel"
-msgstr ""
+msgstr "مدیریت مسدودیت‌ها"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:46
 #: modules/johncms/admin/src/Application/Controllers/Content/CommentFeedController.php:38
@@ -161,17 +161,17 @@ msgstr ""
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 #: modules/johncms/admin/templates/users/delete-dialog.twig:41
 msgid "Comments"
-msgstr ""
+msgstr "دیدگاه‌ها"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:47
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:34
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:60
 msgid "Database cleanup"
-msgstr ""
+msgstr "پاک‌سازی پایگاه داده"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:48
 msgid "Antiflood"
-msgstr ""
+msgstr "محدودیت ارسال پیاپی"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:49
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:72
@@ -179,7 +179,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:61
 #: modules/johncms/admin/templates/users/results.twig:28
 msgid "Karma"
-msgstr ""
+msgstr "کارما"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:53
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:46
@@ -187,18 +187,18 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:120
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:228
 msgid "Modules"
-msgstr ""
+msgstr "ماژول‌ها"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:56
 #: modules/johncms/admin/templates/user/view.twig:53
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 #: modules/johncms/admin/templates/users/delete-dialog.twig:47
 msgid "Forum"
-msgstr ""
+msgstr "انجمن"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:57
 msgid "Collections"
-msgstr ""
+msgstr "مجموعه‌ها"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:58
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:56
@@ -207,21 +207,21 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:352
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:431
 msgid "Advertisement"
-msgstr ""
+msgstr "تبلیغات"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:59
 msgid "Consents"
-msgstr ""
+msgstr "رضایت‌نامه‌ها"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:60
 #: modules/johncms/admin/templates/user/edit.twig:75
 msgid "Contacts"
-msgstr ""
+msgstr "تماس با ما"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:61
 #: modules/johncms/admin/templates/counter-form.twig:94
 msgid "Cookie banner"
-msgstr ""
+msgstr "نوار رضایت کوکی‌ها"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:62
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:41
@@ -229,17 +229,17 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:166
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:208
 msgid "Counters"
-msgstr ""
+msgstr "شمارنده‌ها"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:63
 msgid "Manage modules"
-msgstr ""
+msgstr "مدیریت ماژول‌ها"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:67
 #: modules/johncms/admin/templates/dashboard/system.twig:10
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "System"
-msgstr ""
+msgstr "سامانه"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:70
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:63
@@ -258,47 +258,47 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:131
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:6
 msgid "Settings"
-msgstr ""
+msgstr "تنظیمات"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:71
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:58
 msgid "Smilies"
-msgstr ""
+msgstr "شکلک‌ها"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:72
 msgid "Language Settings"
-msgstr ""
+msgstr "تنظیمات زبان"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:73
 #: modules/johncms/admin/src/Application/Controllers/System/SystemCheckController.php:24
 #: modules/johncms/admin/templates/dashboard/system.twig:11
 msgid "System check"
-msgstr ""
+msgstr "بررسی سامانه"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:74
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:69
 msgid "Maintenance"
-msgstr ""
+msgstr "نگهداری"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:75
 #: modules/johncms/admin/src/Application/Controllers/System/StyleGuideController.php:23
 msgid "Style guide"
-msgstr ""
+msgstr "راهنمای سبک"
 
 #: themes/default/templates/admin/components/topbar.twig:12
 msgid "Menu"
-msgstr ""
+msgstr "منو"
 
 #: themes/default/templates/admin/components/topbar.twig:85
 msgid "My profile"
-msgstr ""
+msgstr "نمایهٔ من"
 
 #: themes/default/templates/admin/components/topbar.twig:91
 #: themes/default/templates/admin/layouts/default.twig:49
 #: themes/default/templates/admin/layouts/default.twig:51
 #: themes/default/templates/admin/layouts/guest.twig:34
 msgid "Back to the site"
-msgstr ""
+msgstr "بازگشت به سایت"
 
 #: themes/default/templates/admin/components/ui/dialog.twig:25
 #: themes/default/templates/admin/components/ui/toasts.twig:8
@@ -307,15 +307,43 @@ msgstr ""
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:17
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:17
 msgid "Close"
-msgstr ""
+msgstr "بستن"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:21
+msgid "Remove: %s"
+msgstr "برداشتن: %s"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:22
+msgid "%s is larger than %s: the server does not take it."
+msgstr "حجم %s از حد مجاز سرور (%s) بیشتر است."
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:31
+msgid "Drop the files here"
+msgstr "فایل‌ها را اینجا رها کنید"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose files"
+msgstr "انتخاب فایل‌ها"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:32
+msgid "Choose a file"
+msgstr "انتخاب فایل"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Add more"
+msgstr "افزودن موارد بیشتر"
+
+#: themes/default/templates/admin/components/ui/file-drop.twig:38
+msgid "Replace"
+msgstr "جایگزینی"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:11
 msgid "Remove the filter"
-msgstr ""
+msgstr "برداشتن فیلتر"
 
 #: themes/default/templates/admin/components/ui/filter-chips.twig:18
 msgid "Reset filters"
-msgstr ""
+msgstr "بازنشانی فیلترها"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:19
 #: themes/default/templates/admin/pages/confirm-dialog.twig:44
@@ -336,46 +364,50 @@ msgstr ""
 #: modules/johncms/admin/templates/users/delete-dialog.twig:54
 #: modules/johncms/notifications/templates/admin/actions.twig:20
 msgid "Cancel"
-msgstr ""
+msgstr "لغو"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:26
 #: themes/default/templates/admin/components/ui/form-footer.twig:46
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:16
 msgid "Save"
-msgstr ""
+msgstr "ذخیره"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:32
 msgid "More ways to save"
-msgstr ""
+msgstr "گزینه‌های بیشتر ذخیره"
+
+#: themes/default/templates/admin/components/ui/form-footer.twig:41
+msgid "Save and add another"
+msgstr "ذخیره و افزودن مورد دیگر"
 
 #: themes/default/templates/admin/components/ui/form-footer.twig:38
 msgid "Save and close"
-msgstr ""
+msgstr "ذخیره و بستن"
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:9
 msgid "Visitors see this text in the language of their interface. When it is empty for that language, the text in the default language of the site — %s — is shown instead."
-msgstr ""
+msgstr "بازدیدکنندگان این متن را به زبان رابط کاربری خود می‌بینند. اگر برای آن زبان متنی وارد نشده باشد، متن زبان پیش‌فرض سایت (%s) نمایش داده می‌شود."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:11
 msgid "When the default language is empty too, the English text is shown."
-msgstr ""
+msgstr "اگر متن زبان پیش‌فرض هم خالی باشد، متن انگلیسی نمایش داده می‌شود."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:14
 msgid "It is enough to fill in the default language. Fill in another language only where its text has to differ."
-msgstr ""
+msgstr "کافی است متن زبان پیش‌فرض را وارد کنید. زبان دیگری را فقط در صورتی پر کنید که به متن متفاوتی نیاز دارد."
 
 #: themes/default/templates/admin/components/ui/language-fallback-hint.twig:15
 msgid "Change the default language"
-msgstr ""
+msgstr "تغییر زبان پیش‌فرض"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:20
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:49
 msgid "Languages"
-msgstr ""
+msgstr "زبان‌ها"
 
 #: themes/default/templates/admin/components/ui/language-switch.twig:44
 msgid "default"
-msgstr ""
+msgstr "پیش‌فرض"
 
 #: themes/default/templates/admin/components/ui/user-cell.twig:17
 #: themes/default/templates/admin/layouts/default.twig:45
@@ -386,41 +418,41 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:18
 #: modules/johncms/admin/templates/users/results.twig:53
 msgid "Online"
-msgstr ""
+msgstr "آنلاین"
 
 #: themes/default/templates/admin/layouts/default.twig:54
 msgid "Expand the menu"
-msgstr ""
+msgstr "باز کردن منو"
 
 #: themes/default/templates/admin/layouts/default.twig:57
 msgid "Collapse the menu"
-msgstr ""
+msgstr "جمع کردن منو"
 
 #: themes/default/templates/admin/layouts/default.twig:101
 #: themes/default/templates/admin/layouts/default.twig:115
 #: modules/johncms/contacts/templates/admin/messages.twig:24
 msgid "Loading"
-msgstr ""
+msgstr "در حال بارگیری"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:124
 msgid "Delete role"
-msgstr ""
+msgstr "حذف نقش"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:138
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:188
 msgid "A built-in role cannot be deleted"
-msgstr ""
+msgstr "نقش داخلی را نمی‌توان حذف کرد"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:142
 #, php-format
 msgid "The role \"%s\" is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "نقش «%s» برای همیشه حذف می‌شود. این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
 msgid "It is held by one account, which loses everything the role granted it."
 msgid_plural "It is held by %d accounts, which lose everything the role granted them."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "این نقش به یک حساب داده شده است و آن حساب همهٔ مجوزهای این نقش را از دست خواهد داد."
+msgstr[1] "این نقش به %d حساب داده شده است و آن‌ها همهٔ مجوزهای این نقش را از دست خواهند داد."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88
@@ -441,11 +473,11 @@ msgstr[1] ""
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:28
 #: modules/johncms/admin/templates/users/delete-dialog.twig:57
 msgid "Delete"
-msgstr ""
+msgstr "حذف"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:193
 msgid "The role is deleted"
-msgstr ""
+msgstr "نقش حذف شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:226
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:98
@@ -453,49 +485,49 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:1
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:3
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "تغییرات ذخیره شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:229
 msgid "A role with this identifier already exists"
-msgstr ""
+msgstr "نقشی با این شناسه از قبل وجود دارد"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:260
 msgid "The identifier may hold lower case letters, digits and hyphens, and starts with a letter"
-msgstr ""
+msgstr "شناسه باید با حرف آغاز شود و فقط از حروف کوچک، ارقام و خط تیره تشکیل شود"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 #: modules/johncms/admin/templates/roles.twig:13
 msgid "New role"
-msgstr ""
+msgstr "نقش جدید"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:274
 msgid "Role:"
-msgstr ""
+msgstr "نقش:"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:75
 msgid "The expiry date is not a date"
-msgstr ""
+msgstr "تاریخ انقضا معتبر نیست"
 
 #: modules/johncms/admin/src/Application/Controllers/Access/UserRolesController.php:158
 msgid "Roles of the user"
-msgstr ""
+msgstr "نقش‌های کاربر"
 
 #: modules/johncms/admin/src/Application/Controllers/DashboardController.php:23
 msgid "Dashboard"
-msgstr ""
+msgstr "پیشخوان"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:71
 #: modules/johncms/admin/templates/ip-search.twig:31
 msgid "Search IP"
-msgstr ""
+msgstr "جستجوی نشانی IP"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:93
 msgid "Actual IP"
-msgstr ""
+msgstr "نشانی IP واقعی"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:94
 msgid "IP history"
-msgstr ""
+msgstr "سابقهٔ نشانی IP"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:40
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
@@ -505,7 +537,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:54
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:52
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "خطا: نوشتن در فایل `system.local.php` ممکن نیست"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:43
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:39
@@ -517,38 +549,38 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:61
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:55
 msgid "Settings are saved successfully"
-msgstr ""
+msgstr "تنظیمات ذخیره شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:45
 #: modules/johncms/admin/templates/modules.twig:19
 msgid "Install a module from a file"
-msgstr ""
+msgstr "نصب ماژول از فایل"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:65
 msgid "Choose a zip file with the module"
-msgstr ""
+msgstr "فایل ZIP حاوی ماژول را انتخاب کنید"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:95
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:162
 msgid "Done"
-msgstr ""
+msgstr "انجام شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:102
 #: modules/johncms/online/templates/public/components/ip-details.twig:14
 msgid "An error occurred"
-msgstr ""
+msgstr "خطایی رخ داد"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:52
 msgid "Installed modules"
-msgstr ""
+msgstr "ماژول‌های نصب‌شده"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:53
 msgid "New modules"
-msgstr ""
+msgstr "ماژول‌های جدید"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:54
 msgid "Need attention"
-msgstr ""
+msgstr "نیازمند رسیدگی"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:103
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:153
@@ -565,442 +597,442 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:247
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:281
 msgid "Wrong data"
-msgstr ""
+msgstr "داده‌های نامعتبر"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:206
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:51
 msgid "The task has been queued and will start within a minute"
-msgstr ""
+msgstr "وظیفه در صف قرار گرفت و تا یک دقیقهٔ دیگر آغاز می‌شود"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:223
 msgid "Install the module"
-msgstr ""
+msgstr "نصب ماژول"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:224
 msgid "Switch the module on"
-msgstr ""
+msgstr "فعال کردن ماژول"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:225
 msgid "Switch the module off"
-msgstr ""
+msgstr "غیرفعال کردن ماژول"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:226
 msgid "Update the module"
-msgstr ""
+msgstr "به‌روزرسانی ماژول"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:227
 msgid "Remove the module"
-msgstr ""
+msgstr "برداشتن ماژول"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully changed"
-msgstr ""
+msgstr "پیوند تغییر کرد"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully added"
-msgstr ""
+msgstr "پیوند اضافه شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is shown"
-msgstr ""
+msgstr "پیوند نمایش داده می‌شود"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is hidden"
-msgstr ""
+msgstr "پیوند پنهان است"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:129
 msgid "The link has used up its hits or days. Raise the limit in its settings or start it over to show it again."
-msgstr ""
+msgstr "پیوند به سقف کلیک یا روز رسیده است. برای نمایش دوباره، محدودیت را در تنظیمات افزایش دهید یا شمارنده‌های آن را از نو شروع کنید."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:143
 msgid "The link starts over: its hits and days are counted anew, and it is shown."
-msgstr ""
+msgstr "شمارندهٔ کلیک و روز از نو آغاز شد و پیوند دوباره نمایش داده می‌شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:168
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:12
 msgid "Delete link"
-msgstr ""
+msgstr "حذف پیوند"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:185
 msgid "The link is deleted"
-msgstr ""
+msgstr "پیوند حذف شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:192
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:10
 #: modules/johncms/admin/templates/ads.twig:22
 msgid "Delete inactive links"
-msgstr ""
+msgstr "حذف پیوندهای غیرفعال"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:194
 msgid "Are you sure you want to delete all inactive links?"
-msgstr ""
+msgstr "آیا مطمئنید که می‌خواهید همهٔ پیوندهای غیرفعال را حذف کنید؟"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:214
 msgid "Inactive links deleted"
-msgstr ""
+msgstr "پیوندهای غیرفعال حذف شدند"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:250
 msgid "Enter the title of the link"
-msgstr ""
+msgstr "عنوان پیوند را وارد کنید"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:255
 msgid "Enter the color as six hexadecimal digits, for example FF0000"
-msgstr ""
+msgstr "رنگ را با شش رقم هگزادسیمال، برای مثال FF0000، وارد کنید"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
 msgid "Edit link"
-msgstr ""
+msgstr "ویرایش پیوند"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:351
 #: modules/johncms/admin/templates/ads.twig:26
 #: modules/johncms/admin/templates/ads.twig:46
 msgid "Add link"
-msgstr ""
+msgstr "افزودن پیوند"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
 msgid "Everyone"
-msgstr ""
+msgstr "همه"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 msgid "Visitors who are signed in and guests can see this link."
-msgstr ""
+msgstr "کاربران واردشده و مهمانان می‌توانند این پیوند را ببینند."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:57
 msgid "Guests"
-msgstr ""
+msgstr "مهمانان"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:374
 msgid "Show this link only to visitors who are not signed in."
-msgstr ""
+msgstr "نمایش پیوند فقط به بازدیدکنندگانی که وارد نشده‌اند."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:375
 msgid "Show this link only to signed-in users."
-msgstr ""
+msgstr "نمایش پیوند فقط به کاربرانی که وارد شده‌اند."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Before the menu"
-msgstr ""
+msgstr "قبل از منو"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:385
 msgid "Above the site menu."
-msgstr ""
+msgstr "بالای منوی سایت."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "After the menu"
-msgstr ""
+msgstr "بعد از منو"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:386
 msgid "Below the site menu."
-msgstr ""
+msgstr "پایین منوی سایت."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the top of the page"
-msgstr ""
+msgstr "بالای صفحه"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:387
 msgid "At the start of the page content."
-msgstr ""
+msgstr "ابتدای محتوای صفحه."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "At the bottom of the page"
-msgstr ""
+msgstr "پایین صفحه"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:388
 msgid "After the page content."
-msgstr ""
+msgstr "پس از محتوای صفحه."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "All pages"
-msgstr ""
+msgstr "همهٔ صفحه‌ها"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:398
 msgid "Show on the homepage and every other page."
-msgstr ""
+msgstr "در صفحهٔ اصلی و همهٔ صفحه‌های دیگر نمایش داده شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "Only on Homepage"
-msgstr ""
+msgstr "فقط در صفحهٔ اصلی"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 msgid "Show on the homepage only."
-msgstr ""
+msgstr "فقط در صفحهٔ اصلی نمایش داده شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "On all, except Homepage"
-msgstr ""
+msgstr "همهٔ صفحه‌ها به‌جز صفحهٔ اصلی"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 msgid "Show on every page except the homepage."
-msgstr ""
+msgstr "در همهٔ صفحه‌ها به‌جز صفحهٔ اصلی نمایش داده شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:56
 msgid "Antiflood Settings"
-msgstr ""
+msgstr "تنظیمات محدودیت ارسال پیاپی"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
 #: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
-msgstr ""
+msgstr "روز"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 msgid "The day delay applies all the time."
-msgstr ""
+msgstr "فاصلهٔ زمانی روز همیشه اعمال می‌شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 #: modules/johncms/admin/templates/antiflood.twig:54
 msgid "Night"
-msgstr ""
+msgstr "شب"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 msgid "The night delay applies all the time."
-msgstr ""
+msgstr "فاصلهٔ زمانی شب همیشه اعمال می‌شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:84
 msgid "Day / Night"
-msgstr ""
+msgstr "روز / شب"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:85
 msgid "The day delay applies in the hours of the day set below, the night one the rest of the time."
-msgstr ""
+msgstr "فاصلهٔ زمانی روز در ساعت‌های تعیین‌شده در پایین و فاصلهٔ زمانی شب در بقیهٔ ساعت‌ها اعمال می‌شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:89
 msgid "Adaptive"
-msgstr ""
+msgstr "تطبیقی"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:90
 msgid "The day delay applies while somebody of the staff is on the site, the night one when nobody is."
-msgstr ""
+msgstr "وقتی کسی از تیم در سایت باشد، فاصلهٔ زمانی روز و در غیر این صورت فاصلهٔ زمانی شب اعمال می‌شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CaptchaSettingsController.php:52
 msgid "ERROR: Can not write file `captcha.local.php`"
-msgstr ""
+msgstr "خطا: نوشتن در فایل `captcha.local.php` ممکن نیست"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:85
 msgid "Enter the name of the counter"
-msgstr ""
+msgstr "نام شمارنده را وارد کنید"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:88
 msgid "Paste the code of the counter"
-msgstr ""
+msgstr "کد شمارنده را جای‌گذاری کنید"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is saved"
-msgstr ""
+msgstr "شمارنده ذخیره شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:96
 msgid "The counter is added"
-msgstr ""
+msgstr "شمارنده اضافه شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned on"
-msgstr ""
+msgstr "شمارنده فعال شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:105
 msgid "The counter is turned off"
-msgstr ""
+msgstr "شمارنده غیرفعال شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:141
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:10
 msgid "Delete counter"
-msgstr ""
+msgstr "حذف شمارنده"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:154
 msgid "The counter is deleted"
-msgstr ""
+msgstr "شمارنده حذف شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 msgid "Edit counter"
-msgstr ""
+msgstr "ویرایش شمارنده"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/CountersController.php:165
 #: modules/johncms/admin/templates/counters.twig:13
 #: modules/johncms/admin/templates/counters.twig:30
 msgid "Add counter"
-msgstr ""
+msgstr "افزودن شمارنده"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:108
 msgid "Keep the original format"
-msgstr ""
+msgstr "حفظ قالب اصلی"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:109
 msgid "A picture within the bounds is stored exactly as it was uploaded."
-msgstr ""
+msgstr "تصویری که در محدودهٔ مجاز است، همان‌طور که بارگذاری شده ذخیره می‌شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:114
 msgid "The lightest of the three. Every upload is re-encoded."
-msgstr ""
+msgstr "کم‌حجم‌ترین قالب از میان سه گزینه. همهٔ تصاویر بارگذاری‌شده دوباره رمزگذاری می‌شوند."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/EditorImageSettingsController.php:119
 msgid "Every upload is re-encoded. A transparent background turns into a solid one."
-msgstr ""
+msgstr "همهٔ تصاویر بارگذاری‌شده دوباره رمزگذاری می‌شوند. پس‌زمینهٔ شفاف با رنگی مات جایگزین می‌شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:41
 msgid "ERROR: Can not write file `mail.local.php`"
-msgstr ""
+msgstr "خطا: نوشتن در فایل `mail.local.php` ممکن نیست"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:61
 #: modules/johncms/admin/templates/mail-settings.twig:126
 msgid "Test message"
-msgstr ""
+msgstr "پیام آزمایشی"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:62
 msgid "If you are reading this, the mail settings of your website are working."
-msgstr ""
+msgstr "اگر این پیام را می‌خوانید، تنظیمات ارسال ایمیل سایت درست کار می‌کند."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:65
 msgid "Invalid Email address"
-msgstr ""
+msgstr "نشانی ایمیل نامعتبر است"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:69
 msgid "The test message could not be sent."
-msgstr ""
+msgstr "ارسال پیام آزمایشی ممکن نشد."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:73
 #, php-format
 msgid "The test message was sent to %s."
-msgstr ""
+msgstr "پیام آزمایشی به %s فرستاده شد."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MailSettingsController.php:94
 msgid "Mail Settings"
-msgstr ""
+msgstr "تنظیمات ایمیل"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:68
 msgid "Mentions in one message"
-msgstr ""
+msgstr "تعداد اشاره در هر پیام"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:69
 msgid "users"
-msgstr ""
+msgstr "کاربر"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:72
 msgid "A message naming more people is not sent: the form asks to remove some."
-msgstr ""
+msgstr "اگر در پیام به افراد بیشتری اشاره شود، فرم ارسال نمی‌شود و از نویسنده می‌خواهد چند اشاره را بردارد."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:76
 msgid "Notifications per hour"
-msgstr ""
+msgstr "تعداد اعلان در ساعت"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:77
 msgid "per hour"
-msgstr ""
+msgstr "در ساعت"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:80
 msgid "How many members one author may notify by mentions in an hour. The message is posted anyway; those over the limit are not notified."
-msgstr ""
+msgstr "تعداد اعضایی که هر نویسنده می‌تواند در یک ساعت با اشاره به آن‌ها اعلان بفرستد. پیام منتشر می‌شود، اما افراد مازاد اعلانی دریافت نمی‌کنند."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:84
 msgid "Age of the account"
-msgstr ""
+msgstr "قدمت حساب کاربری"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:85
 msgid "hours"
-msgstr ""
+msgstr "ساعت"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/MentionSettingsController.php:88
 msgid "The mentions of a newer account notify nobody: a bot that has just signed up cannot call the members."
-msgstr ""
+msgstr "اشاره‌های حساب جدیدتر اعلانی نمی‌فرستند. در نتیجه رباتی که تازه ثبت‌نام کرده نمی‌تواند برای اعضا اعلان بفرستد."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:86
 msgid "The settings are saved, but the logo did not arrive. Choose the file again."
-msgstr ""
+msgstr "تنظیمات ذخیره شد، اما فایل نشان دریافت نشد. فایل را دوباره انتخاب کنید."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:87
 #, php-format
 msgid "The settings are saved, but the logo is larger than %d MB."
-msgstr ""
+msgstr "تنظیمات ذخیره شد، اما حجم نشان بیش از %d مگابایت است."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:88
 msgid "The settings are saved, but the logo must be a PNG, JPEG, WebP or GIF picture."
-msgstr ""
+msgstr "تنظیمات ذخیره شد، اما نشان باید تصویری از نوع PNG، JPEG، WebP یا GIF باشد."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:89
 msgid "The settings are saved, but the picture of the logo could not be processed."
-msgstr ""
+msgstr "تنظیمات ذخیره شد، اما پردازش تصویر نشان ممکن نشد."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:122
 msgid "System Settings"
-msgstr ""
+msgstr "تنظیمات سامانه"
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:36
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:49
 msgid "Error updating cache"
-msgstr ""
+msgstr "خطا در به‌روزرسانی حافظهٔ نهان"
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:40
 #, php-format
 msgid "The folders have changed, so the list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "پوشه‌ها تغییر کرده‌اند و فهرست شکلک‌ها بازسازی شد. تعداد تصاویر: %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/EmoticonsController.php:52
 #, php-format
 msgid "The list of the smilies is built again. Pictures: %d."
-msgstr ""
+msgstr "فهرست شکلک‌ها بازسازی شد. تعداد تصاویر: %d."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:55
 msgid "The task has been completed"
-msgstr ""
+msgstr "وظیفه کامل شد"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:56
 msgid "The task has failed"
-msgstr ""
+msgstr "وظیفه ناموفق بود"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:61
 msgid "The task is already running"
-msgstr ""
+msgstr "وظیفه از قبل در حال اجراست"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Routine"
-msgstr ""
+msgstr "نگهداری دوره‌ای"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:96
 msgid "Cleaning up and the caches. Safe to run at any time."
-msgstr ""
+msgstr "پاک‌سازی و مدیریت حافظهٔ نهان. در هر زمان می‌توانید اجرا کنید."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "After an update"
-msgstr ""
+msgstr "پس از به‌روزرسانی"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:97
 msgid "Run them in this order once the files of the site have been updated."
-msgstr ""
+msgstr "پس از به‌روزرسانی فایل‌های سایت، این موارد را به همین ترتیب اجرا کنید."
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:118
 msgid "Queued"
-msgstr ""
+msgstr "در صف"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:119
 msgid "Running"
-msgstr ""
+msgstr "در حال اجرا"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:120
 msgid "Completed"
-msgstr ""
+msgstr "انجام‌شده"
 
 #: modules/johncms/admin/src/Application/Controllers/System/MaintenanceTasksController.php:121
 msgid "Failed"
-msgstr ""
+msgstr "ناموفق"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:40
 #: modules/johncms/admin/src/Application/UseCases/ApplyAmnestyUseCase.php:30
 #: modules/johncms/admin/templates/bans.twig:22
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:10
 msgid "Amnesty"
-msgstr ""
+msgstr "بخشودگی"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:58
 msgid "Amnesty has been successful"
-msgstr ""
+msgstr "بخشودگی اعمال شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:59
 msgid "Every ban in force was lifted, except those given until lifted"
-msgstr ""
+msgstr "همهٔ مسدودیت‌های فعال، به‌جز مسدودیت‌های بدون تاریخ پایان، رفع شدند"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:41
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:80
@@ -1010,12 +1042,12 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:9
 #: modules/johncms/admin/templates/users/delete-dialog.twig:14
 msgid "Delete user"
-msgstr ""
+msgstr "حذف کاربر"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:94
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:96
 msgid "User deleted"
-msgstr ""
+msgstr "کاربر حذف شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:102
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:57
@@ -1027,140 +1059,140 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "User does not exists"
-msgstr ""
+msgstr "این کاربر وجود ندارد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:103
 msgid "You cannot delete higher administration"
-msgstr ""
+msgstr "نمی‌توانید مدیری با رتبهٔ بالاتر را حذف کنید"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:71
 #: modules/johncms/admin/templates/karma.twig:82
 #: modules/johncms/admin/templates/karma.twig:87
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:10
 msgid "Clear Karma"
-msgstr ""
+msgstr "پاک کردن کارما"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:86
 msgid "Karma is cleared"
-msgstr ""
+msgstr "کارما پاک شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:50
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:69
 msgid "Registration is confirmed"
-msgstr ""
+msgstr "ثبت‌نام تأیید شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:60
 msgid "The e-mail is confirmed"
-msgstr ""
+msgstr "ایمیل تأیید شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:79
 msgid "The account is not waiting for approval any more"
-msgstr ""
+msgstr "حساب دیگر در انتظار تأیید نیست"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:83
 msgid "Delete the registration"
-msgstr ""
+msgstr "حذف ثبت‌نام"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:84
 msgid "The account is removed for good. Nobody has let it in yet, so it leaves nothing behind."
-msgstr ""
+msgstr "حساب برای همیشه حذف می‌شود. هنوز تأیید نشده است و داده‌ای از آن باقی نمی‌ماند."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:107
 msgid "Nobody is waiting for approval"
-msgstr ""
+msgstr "کسی در انتظار تأیید نیست"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:111
 msgid "Delete all registrations"
-msgstr ""
+msgstr "حذف همهٔ ثبت‌نام‌ها"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:112
 #, php-format
 msgid "%d account waiting for approval is removed for good."
 msgid_plural "%d accounts waiting for approval are removed for good."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d حساب در انتظار تأیید برای همیشه حذف می‌شود."
+msgstr[1] "%d حساب در انتظار تأیید برای همیشه حذف می‌شود."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:116
 #: modules/johncms/admin/templates/users/tabs.twig:22
 msgid "Delete all"
-msgstr ""
+msgstr "حذف همه"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:123
 msgid "All unconfirmed registrations were removed"
-msgstr ""
+msgstr "همهٔ ثبت‌نام‌های تأییدنشده حذف شدند"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:134
 msgid "Nobody from this address is waiting for approval"
-msgstr ""
+msgstr "هیچ حسابی از این نشانی در انتظار تأیید نیست"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:138
 msgid "Delete the registrations from an address"
-msgstr ""
+msgstr "حذف ثبت‌نام‌های یک نشانی"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:140
 #, php-format
 msgid "%1$d account waiting for approval registered from %2$s is removed for good."
 msgid_plural "%1$d accounts waiting for approval registered from %2$s are removed for good."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1$d حساب در انتظار تأیید که از %2$s ثبت‌نام کرده برای همیشه حذف می‌شود."
+msgstr[1] "%1$d حساب در انتظار تأیید که از %2$s ثبت‌نام کرده‌اند برای همیشه حذف می‌شوند."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
 msgid "All unconfirmed registrations with selected IP were deleted"
-msgstr ""
+msgstr "همهٔ ثبت‌نام‌های تأییدنشده از نشانی IP انتخاب‌شده حذف شدند"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:188
 msgid "Nothing to delete"
-msgstr ""
+msgstr "چیزی برای حذف وجود ندارد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:114
 msgid "User banned"
-msgstr ""
+msgstr "کاربر مسدود شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:121
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:124
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:50
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:46
 msgid "Lift the ban"
-msgstr ""
+msgstr "رفع مسدودیت"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:122
 msgid "The ban ends now. Its record stays in the history."
-msgstr ""
+msgstr "مسدودیت اکنون پایان می‌یابد. رکورد آن در سابقه می‌ماند."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:132
 msgid "Ban terminated"
-msgstr ""
+msgstr "مسدودیت پایان یافت"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:139
 msgid "Delete the record of the ban"
-msgstr ""
+msgstr "حذف رکورد مسدودیت"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:140
 msgid "The ban goes with its record in the history, and the karma it cost comes back."
-msgstr ""
+msgstr "مسدودیت و رکورد آن در سابقه حذف می‌شود و کارمای کسرشده بازمی‌گردد."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:150
 msgid "Ban deleted"
-msgstr ""
+msgstr "مسدودیت حذف شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:157
 #: modules/johncms/admin/templates/user/bans.twig:21
 msgid "Clear the history"
-msgstr ""
+msgstr "پاک کردن سابقه"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:158
 msgid "Every ban that has run out or was lifted goes, with the karma it cost. The bans in force stay."
-msgstr ""
+msgstr "مسدودیت‌های پایان‌یافته یا رفع‌شده حذف می‌شوند و کارمای کسرشده بازمی‌گردد. مسدودیت‌های فعال حفظ می‌شوند."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:160
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:23
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 msgid "Clear"
-msgstr ""
+msgstr "پاک کردن"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:168
 msgid "Violations history cleared"
-msgstr ""
+msgstr "سابقهٔ تخلف‌ها پاک شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:223
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:225
@@ -1171,13 +1203,13 @@ msgstr ""
 #: modules/johncms/admin/templates/user/bans.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:41
 msgid "Ban"
-msgstr ""
+msgstr "مسدودیت"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:312
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:199
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:103
 msgid "You cannot change this account"
-msgstr ""
+msgstr "نمی‌توانید این حساب را تغییر دهید"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:322
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:325
@@ -1186,45 +1218,45 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:122
 #: modules/johncms/admin/templates/user/view.twig:69
 msgid "Bans"
-msgstr ""
+msgstr "مسدودیت‌ها"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:59
 #: modules/johncms/admin/templates/users-cleanup.twig:74
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:10
 msgid "Delete inactive accounts"
-msgstr ""
+msgstr "حذف حساب‌های غیرفعال"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserCleanupController.php:74
 #, php-format
 msgid "%d account deleted"
 msgid_plural "%d accounts deleted"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d حساب حذف شد"
+msgstr[1] "%d حساب حذف شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:69
 msgid "The profile is saved"
-msgstr ""
+msgstr "نمایه ذخیره شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:103
 msgid "The password is changed"
-msgstr ""
+msgstr "گذرواژه تغییر کرد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:116
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:76
 msgid "Reset settings"
-msgstr ""
+msgstr "بازنشانی تنظیمات"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:117
 msgid "The settings of the account and of its forum go back to the defaults."
-msgstr ""
+msgstr "تنظیمات حساب و تنظیمات انجمن آن به حالت پیش‌فرض برمی‌گردند."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:121
 msgid "Reset"
-msgstr ""
+msgstr "بازنشانی"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:145
 msgid "The settings are reset"
-msgstr ""
+msgstr "تنظیمات بازنشانی شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:155
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:31
@@ -1241,7 +1273,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:36
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:47
 msgid "Edit"
-msgstr ""
+msgstr "ویرایش"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserEditController.php:169
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:68
@@ -1249,52 +1281,52 @@ msgstr ""
 #: modules/johncms/admin/templates/login.twig:34
 #: modules/johncms/admin/templates/mail-settings.twig:76
 msgid "Password"
-msgstr ""
+msgstr "گذرواژه"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:45
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:48
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:125
 msgid "Sessions"
-msgstr ""
+msgstr "نشست‌ها"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:67
 msgid "The session is closed"
-msgstr ""
+msgstr "نشست بسته شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UserSessionsController.php:84
 #, php-format
 msgid "%d session is closed"
 msgid_plural "%d sessions are closed"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d نشست بسته شد"
+msgstr[1] "%d نشست بسته شد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:70
 msgid "The security code is not correct"
-msgstr ""
+msgstr "کد امنیتی نادرست است"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:72
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "تعداد تلاش‌ها بیش از حد مجاز است. %s دیگر دوباره تلاش کنید."
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:80
 msgid "Authorization failed"
-msgstr ""
+msgstr "ورود ناموفق بود"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:92
 msgid "You have not entered login"
-msgstr ""
+msgstr "نام کاربری را وارد کنید"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:96
 msgid "You have not entered password"
-msgstr ""
+msgstr "گذرواژه را وارد کنید"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:110
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d دقیقه"
+msgstr[1] "%d دقیقه"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:121
 #: modules/johncms/admin/src/Application/Middlewares/SuperAdminAccessMiddleware.php:55
@@ -1302,90 +1334,90 @@ msgstr[1] ""
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:7
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:6
 msgid "Access denied"
-msgstr ""
+msgstr "دسترسی مجاز نیست"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:175
 #: modules/johncms/admin/src/Application/Controllers/Users/UsersController.php:176
 #: modules/johncms/admin/templates/login.twig:51
 msgid "Login"
-msgstr ""
+msgstr "ورود"
 
 #: modules/johncms/admin/src/Application/Dashboard/PasswordGuessingAttentionProvider.php:41
 msgid "Addresses that may be guessing passwords"
-msgstr ""
+msgstr "نشانی‌های دارای تلاش مشکوک برای حدس گذرواژه"
 
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
 msgid "Users on registration"
-msgstr ""
+msgstr "ثبت‌نام‌های در انتظار بررسی"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
-msgstr ""
+msgstr "زمان‌بند وظیفه‌ها (cron) تاکنون اجرا نشده است"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:45
 msgid "The task scheduler (cron) has stopped"
-msgstr ""
+msgstr "زمان‌بند وظیفه‌ها (cron) از کار افتاده است"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:53
 msgid "The disk is running out of space"
-msgstr ""
+msgstr "فضای آزاد دیسک رو به پایان است"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:36
 msgid "Critical system checks failed"
-msgstr ""
+msgstr "بررسی‌های حیاتی سامانه ناموفق بودند"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:40
 msgid "System check recommendations"
-msgstr ""
+msgstr "پیشنهادهای بررسی سامانه"
 
 #: modules/johncms/admin/src/Application/Dashboard/SystemCheckAttentionProvider.php:44
 msgid "Some system checks could not be completed"
-msgstr ""
+msgstr "بعضی از بررسی‌های سامانه کامل نشدند"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:29
 msgid "registered visitors today"
-msgstr ""
+msgstr "اعضایی که امروز از سایت بازدید کرده‌اند"
 
 #: modules/johncms/admin/src/Application/Dashboard/UserMetricsProvider.php:31
 msgid "users registered today"
-msgstr ""
+msgstr "کاربران ثبت‌نام‌شده در امروز"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:30
 msgid "Find a user"
-msgstr ""
+msgstr "پیدا کردن کاربر"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:31
 msgid "Search by IP"
-msgstr ""
+msgstr "جستجو بر اساس نشانی IP"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:32
 msgid "Add an advertisement"
-msgstr ""
+msgstr "افزودن تبلیغ"
 
 #: modules/johncms/admin/src/Application/Menu/AdminPanelMenuItemProvider.php:33
 msgid "Site settings"
-msgstr ""
+msgstr "تنظیمات سایت"
 
 #: modules/johncms/admin/src/Application/Services/AccountSessionMapper.php:64
 msgid "Browsing as the user"
-msgstr ""
+msgstr "مرور سایت با حساب کاربر"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:41
 msgid "Open the report on the state of the installation"
-msgstr ""
+msgstr "باز کردن گزارش وضعیت نصب"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:48
 msgid "Read the sign-in log"
-msgstr ""
+msgstr "خواندن گزارش ورود"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:55
 msgid "Manage the advertisement"
-msgstr ""
+msgstr "مدیریت تبلیغات"
 
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:62
 msgid "Rebuild the catalogue of the smilies"
-msgstr ""
+msgstr "بازسازی فهرست شکلک‌ها"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:38
 #: modules/johncms/admin/templates/auth-log/results.twig:32
@@ -1396,7 +1428,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:5
 #: modules/johncms/admin/templates/users/results.twig:25
 msgid "User"
-msgstr ""
+msgstr "کاربر"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:72
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:97
@@ -1406,54 +1438,54 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:21
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:24
 msgid "Any"
-msgstr ""
+msgstr "بدون فیلتر"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:78
 #: modules/johncms/admin/templates/auth-log/results.twig:31
 msgid "Event"
-msgstr ""
+msgstr "رویداد"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:87
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:200
 msgid "Any time"
-msgstr ""
+msgstr "همهٔ زمان‌ها"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:88
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:188
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:201
 msgid "In the last 24 hours"
-msgstr ""
+msgstr "در 24 ساعت گذشته"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:89
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:189
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:202
 msgid "In the last 7 days"
-msgstr ""
+msgstr "در 7 روز گذشته"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:90
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:203
 msgid "In the last 30 days"
-msgstr ""
+msgstr "در 30 روز گذشته"
 
 #: modules/johncms/admin/src/Application/Services/AuthLogControlsMapper.php:99
 msgid "Period"
-msgstr ""
+msgstr "بازه"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:74
 msgid "Banned now"
-msgstr ""
+msgstr "اکنون مسدودند"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:75
 msgid "Every offender"
-msgstr ""
+msgstr "همهٔ کاربران متخلف"
 
 #: modules/johncms/admin/src/Application/Services/BanListControlsMapper.php:103
 msgid "Kind"
-msgstr ""
+msgstr "نوع"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:53
 msgid "Violations history"
-msgstr ""
+msgstr "سابقهٔ تخلف‌ها"
 
 #: modules/johncms/admin/src/Application/Services/BanListRowMapper.php:54
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:50
@@ -1461,101 +1493,101 @@ msgstr ""
 #: modules/johncms/admin/templates/user/edit.twig:50
 #: modules/johncms/admin/templates/user/view.twig:106
 msgid "Profile"
-msgstr ""
+msgstr "نمایه"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:33
 #: modules/johncms/admin/templates/ads.twig:107
 #: modules/johncms/admin/templates/reaction-row.twig:14
 msgid "Move up"
-msgstr ""
+msgstr "بالا بردن"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:36
 #: modules/johncms/admin/templates/ads.twig:110
 #: modules/johncms/admin/templates/reaction-row.twig:17
 msgid "Move down"
-msgstr ""
+msgstr "پایین بردن"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn off"
-msgstr ""
+msgstr "غیرفعال کردن"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:38
 msgid "Turn on"
-msgstr ""
+msgstr "فعال کردن"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:61
 msgid "On every page"
-msgstr ""
+msgstr "در همهٔ صفحه‌ها"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:63
 msgid "Only on the homepage"
-msgstr ""
+msgstr "فقط در صفحهٔ اصلی"
 
 #: modules/johncms/admin/src/Application/Services/CounterRowMapper.php:64
 msgid "On every page, its own code on the homepage"
-msgstr ""
+msgstr "در همهٔ صفحه‌ها، با کدی جداگانه برای صفحهٔ اصلی"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:32
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:79
 msgid "Invalid IP"
-msgstr ""
+msgstr "نشانی IP نامعتبر است"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:48
 msgid "First IP is entered incorrectly"
-msgstr ""
+msgstr "نشانی IP اول نامعتبر است"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:56
 msgid "Second IP is entered incorrectly"
-msgstr ""
+msgstr "نشانی IP دوم نامعتبر است"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:31
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch on"
-msgstr ""
+msgstr "فعال کردن"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:34
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Switch off"
-msgstr ""
+msgstr "غیرفعال کردن"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:37
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 msgid "Update"
-msgstr ""
+msgstr "به‌روزرسانی"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:40
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/reaction-row.twig:20
 msgid "Remove"
-msgstr ""
+msgstr "برداشتن"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:61
 msgid "Switched on"
-msgstr ""
+msgstr "فعال"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:62
 msgid "Switched off"
-msgstr ""
+msgstr "غیرفعال"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:63
 msgid "Not installed"
-msgstr ""
+msgstr "نصب‌نشده"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:64
 msgid "Broken"
-msgstr ""
+msgstr "خراب"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:65
 msgid "Incompatible"
-msgstr ""
+msgstr "ناسازگار"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:66
 msgid "Installation unfinished"
-msgstr ""
+msgstr "نصب ناتمام"
 
 #: modules/johncms/admin/src/Application/Services/RoleListRowMapper.php:58
 msgid "Everybody signed in"
-msgstr ""
+msgstr "همهٔ کاربران واردشده"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:58
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:104
@@ -1564,76 +1596,76 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/file.twig:28
 #: modules/johncms/downloads/templates/admin/index.twig:36
 msgid "Open on the site"
-msgstr ""
+msgstr "باز کردن در سایت"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:83
 msgid "Browse as this user"
-msgstr ""
+msgstr "مرور سایت با این حساب"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:94
 msgid "Remove IP"
-msgstr ""
+msgstr "برداشتن نشانی IP"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:109
 msgid "Approve"
-msgstr ""
+msgstr "تأیید"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:121
 msgid "Confirm the e-mail"
-msgstr ""
+msgstr "تأیید ایمیل"
 
 #: modules/johncms/admin/src/Application/Services/UserBansMapper.php:50
 msgid "Delete the record"
-msgstr ""
+msgstr "حذف رکورد"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:112
 msgid "Overview"
-msgstr ""
+msgstr "نمای کلی"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:187
 msgid "Unknown"
-msgstr ""
+msgstr "ناشناخته"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:195
 #, php-format
 msgid "Through %s"
-msgstr ""
+msgstr "از طریق %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:196
 #, php-format
 msgid "API: %s"
-msgstr ""
+msgstr "API: %s"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:197
 msgid "Registration form"
-msgstr ""
+msgstr "فرم ثبت‌نام"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:198
 msgid "Installer"
-msgstr ""
+msgstr "نصب‌کننده"
 
 #: modules/johncms/admin/src/Application/Services/UserCardMapper.php:199
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:43
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:20
 #: modules/johncms/admin/templates/user/view.twig:50
 #: modules/johncms/admin/templates/users/results.twig:26
 msgid "Activity"
-msgstr ""
+msgstr "فعالیت"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:44
 #: modules/johncms/admin/templates/settings.twig:142
 #: modules/johncms/admin/templates/style-guide/examples/sort-header.twig:6
 #: modules/johncms/admin/templates/users/results.twig:29
 msgid "Registration"
-msgstr ""
+msgstr "ثبت‌نام"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:116
 #: modules/johncms/admin/templates/style-guide/examples/pills.twig:3
 msgid "All"
-msgstr ""
+msgstr "همه"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:117
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:4
@@ -1641,13 +1673,13 @@ msgstr ""
 #: modules/johncms/admin/templates/users.twig:29
 #: modules/johncms/admin/templates/users/results.twig:62
 msgid "Awaiting approval"
-msgstr ""
+msgstr "در انتظار تأیید"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:124
 #: modules/johncms/admin/templates/user/view.twig:29
 #: modules/johncms/admin/templates/users/results.twig:64
 msgid "E-mail not confirmed"
-msgstr ""
+msgstr "ایمیل تأیید نشده است"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:127
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:10
@@ -1660,14 +1692,14 @@ msgstr ""
 #: modules/johncms/admin/templates/users.twig:30
 #: modules/johncms/admin/templates/users/results.twig:66
 msgid "Banned"
-msgstr ""
+msgstr "مسدود"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:149
 #: modules/johncms/admin/templates/style-guide/examples/filter-chips.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:16
 msgid "Staff"
-msgstr ""
+msgstr "تیم"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:156
 #: modules/johncms/admin/templates/roles.twig:29
@@ -1675,7 +1707,7 @@ msgstr ""
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:11
 #: modules/johncms/admin/templates/user-roles.twig:35
 msgid "Role"
-msgstr ""
+msgstr "نقش"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:187
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:3
@@ -1683,187 +1715,187 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:41
 #: modules/johncms/admin/templates/users.twig:27
 msgid "Online now"
-msgstr ""
+msgstr "اکنون آنلاین است"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:190
 msgid "Not seen for half a year"
-msgstr ""
+msgstr "غایب در شش ماه گذشته"
 
 #: modules/johncms/admin/src/Application/Services/UserListControlsMapper.php:204
 msgid "In the last year"
-msgstr ""
+msgstr "در یک سال گذشته"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:24
 msgid "Free disk space"
-msgstr ""
+msgstr "فضای آزاد دیسک"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:34
 #, php-format
 msgid "Free space: %s"
-msgstr ""
+msgstr "فضای آزاد: %s"
 
 #: modules/johncms/admin/src/Application/SystemChecks/DiskSpaceCheck.php:38
 #, php-format
 msgid "Keep at least %d%% of the filesystem free for uploads, cache and logs."
-msgstr ""
+msgstr "برای بارگذاری‌ها، حافظهٔ نهان و گزارش‌ها دست‌کم %d%% از سامانهٔ فایل را آزاد نگه دارید."
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:23
 #: modules/johncms/admin/templates/dashboard/system.twig:17
 msgid "Task scheduler (cron)"
-msgstr ""
+msgstr "زمان‌بند وظیفه‌ها (cron)"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:35
 msgid "Never run"
-msgstr ""
+msgstr "هرگز اجرا نشده"
 
 #: modules/johncms/admin/src/Application/SystemChecks/SchedulerCheck.php:38
 #, php-format
 msgid "Cron should run php system/bin/console schedule:run every minute. A heartbeat older than %d minutes means background tasks may have stopped."
-msgstr ""
+msgstr "cron باید هر دقیقه php system/bin/console schedule:run را اجرا کند. اگر از آخرین علامت فعالیت بیش از %d دقیقه گذشته باشد، ممکن است وظیفه‌های پس‌زمینه متوقف شده باشند."
 
 #: modules/johncms/admin/src/Application/UseCases/ChangeUserPasswordUseCase.php:45
 msgid "The password confirmation you entered is wrong"
-msgstr ""
+msgstr "گذرواژه و تکرار آن یکسان نیستند"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:43
 msgid "You cannot manage a role that outranks your own"
-msgstr ""
+msgstr "نمی‌توانید نقشی بالاتر از نقش خودتان را مدیریت کنید"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureRoleManagementAccessUseCase.php:47
 msgid "You cannot place a role above your own"
-msgstr ""
+msgstr "نمی‌توانید نقشی را بالاتر از نقش خودتان قرار دهید"
 
 #: modules/johncms/admin/src/Application/UseCases/EnsureUserRoleAccessUseCase.php:30
 msgid "You cannot change the roles of somebody who outranks you"
-msgstr ""
+msgstr "نمی‌توانید نقش‌های کاربری با رتبهٔ بالاتر را تغییر دهید"
 
 #: modules/johncms/admin/src/Application/UseCases/GetAuthLogUseCase.php:101
 #, php-format
 msgid "Service: %s"
-msgstr ""
+msgstr "سرویس: %s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
-msgstr ""
+msgstr "آیا مطمئنید که می‌خواهید پیوند را حذف کنید؟"
 
 #: modules/johncms/admin/templates/ad-form.twig:48
 #: modules/johncms/admin/templates/ads.twig:54
 msgid "Link"
-msgstr ""
+msgstr "پیوند"
 
 #: modules/johncms/admin/templates/ad-form.twig:51
 msgid "Address"
-msgstr ""
+msgstr "نشانی"
 
 #: modules/johncms/admin/templates/ad-form.twig:56
 #: modules/johncms/admin/templates/settings.twig:103
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:10
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:20
 msgid "Title"
-msgstr ""
+msgstr "عنوان"
 
 #: modules/johncms/admin/templates/ad-form.twig:59
 msgid "Several titles separated by | are shown in turn, one per page view."
-msgstr ""
+msgstr "چند عنوان را با | جدا کنید. در هر بازدید از صفحه یکی از عنوان‌ها به نوبت نمایش داده می‌شود."
 
 #: modules/johncms/admin/templates/ad-form.twig:62
 msgid "Color"
-msgstr ""
+msgstr "رنگ"
 
 #: modules/johncms/admin/templates/ad-form.twig:65
 msgid "Pick a color"
-msgstr ""
+msgstr "انتخاب رنگ"
 
 #: modules/johncms/admin/templates/ad-form.twig:70
 msgid "Six hexadecimal digits. Leave it empty to keep the color of the theme."
-msgstr ""
+msgstr "شش رقم هگزادسیمال. برای حفظ رنگ پوسته، فیلد را خالی بگذارید."
 
 #: modules/johncms/admin/templates/ad-form.twig:76
 #: modules/johncms/admin/templates/ads.twig:56
 #: modules/johncms/admin/templates/ads.twig:78
 #: modules/johncms/admin/templates/mention-settings.twig:32
 msgid "Limits"
-msgstr ""
+msgstr "محدودیت‌ها"
 
 #: modules/johncms/admin/templates/ad-form.twig:80
 msgid "Hits"
-msgstr ""
+msgstr "کلیک‌ها"
 
 #: modules/johncms/admin/templates/ad-form.twig:82
 msgid "The link is hidden after this many clicks. 0 means no limit."
-msgstr ""
+msgstr "پس از این تعداد کلیک، پیوند پنهان می‌شود. عدد 0 یعنی بدون محدودیت."
 
 #: modules/johncms/admin/templates/ad-form.twig:85
 msgid "Days"
-msgstr ""
+msgstr "روز"
 
 #: modules/johncms/admin/templates/ad-form.twig:87
 msgid "The link is hidden this many days after it was added. 0 means no limit."
-msgstr ""
+msgstr "پیوند پس از گذشت این تعداد روز از زمان افزودن پنهان می‌شود. عدد 0 یعنی بدون محدودیت."
 
 #: modules/johncms/admin/templates/ad-form.twig:92
 msgid "Direct Link"
-msgstr ""
+msgstr "پیوند مستقیم"
 
 #: modules/johncms/admin/templates/ad-form.twig:93
 msgid "The link leads straight to the address: its clicks are not counted and the hit limit does not apply."
-msgstr ""
+msgstr "پیوند مستقیم به نشانی مقصد می‌رود. کلیک‌ها شمارش نمی‌شوند و سقف کلیک اعمال نمی‌شود."
 
 #: modules/johncms/admin/templates/ad-form.twig:101
 #: modules/johncms/admin/templates/counter-form.twig:59
 #: modules/johncms/admin/templates/counter-form.twig:67
 msgid "Preview"
-msgstr ""
+msgstr "پیش‌نمایش"
 
 #: modules/johncms/admin/templates/ad-form.twig:106
 msgid "Title of the link"
-msgstr ""
+msgstr "عنوان پیوند"
 
 #: modules/johncms/admin/templates/ad-form.twig:108
 msgid "This is how the link looks on the site; the colors of the theme may differ."
-msgstr ""
+msgstr "پیوند در سایت به این شکل نمایش داده می‌شود. رنگ‌ها ممکن است بسته به پوسته متفاوت باشند."
 
 #: modules/johncms/admin/templates/ad-form.twig:115
 msgid "Who sees it"
-msgstr ""
+msgstr "مخاطبان پیوند"
 
 #: modules/johncms/admin/templates/ad-form.twig:122
 msgid "Place on the page"
-msgstr ""
+msgstr "جایگاه در صفحه"
 
 #: modules/johncms/admin/templates/ad-form.twig:129
 msgid "Pages"
-msgstr ""
+msgstr "صفحه‌ها"
 
 #: modules/johncms/admin/templates/ad-form.twig:136
 msgid "Styling links"
-msgstr ""
+msgstr "سبک پیوند"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Bold"
-msgstr ""
+msgstr "پررنگ"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Italic"
-msgstr ""
+msgstr "کج"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Underline"
-msgstr ""
+msgstr "زیرخط‌دار"
 
 #: modules/johncms/admin/templates/ads.twig:40
 #: modules/johncms/admin/templates/external-providers.twig:22
 msgid "The list is empty"
-msgstr ""
+msgstr "فهرست خالی است"
 
 #: modules/johncms/admin/templates/ads.twig:41
 msgid "There are no links in this place yet."
-msgstr ""
+msgstr "هنوز پیوندی در این جایگاه وجود ندارد."
 
 #: modules/johncms/admin/templates/ads.twig:55
 #: modules/johncms/admin/templates/ads.twig:74
 msgid "Shown to"
-msgstr ""
+msgstr "نمایش به"
 
 #: modules/johncms/admin/templates/ads.twig:57
 #: modules/johncms/admin/templates/ads.twig:92
@@ -1874,7 +1906,7 @@ msgstr ""
 #: modules/johncms/admin/templates/user/edit.twig:65
 #: modules/johncms/admin/templates/users/results.twig:27
 msgid "Status"
-msgstr ""
+msgstr "وضعیت"
 
 #: modules/johncms/admin/templates/ads.twig:58
 #: modules/johncms/admin/templates/ads.twig:121
@@ -1895,141 +1927,141 @@ msgstr ""
 #: modules/johncms/admin/templates/users/results.twig:33
 #: modules/johncms/admin/templates/users/results.twig:94
 msgid "Actions"
-msgstr ""
+msgstr "اقدامات"
 
 #: modules/johncms/admin/templates/ads.twig:81
 msgid "Hits are not counted"
-msgstr ""
+msgstr "کلیک‌ها شمارش نمی‌شوند"
 
 #: modules/johncms/admin/templates/ads.twig:83
 msgid "%1$s of %2$s hit"
 msgid_plural "%1$s of %2$s hits"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1$s کلیک از %2$s"
+msgstr[1] "%1$s کلیک از %2$s"
 
 #: modules/johncms/admin/templates/ads.twig:85
 msgid "%s hit"
 msgid_plural "%s hits"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s کلیک"
+msgstr[1] "%s کلیک"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Ends: %s"
-msgstr ""
+msgstr "پایان: %s"
 
 #: modules/johncms/admin/templates/ads.twig:89
 msgid "Started: %s"
-msgstr ""
+msgstr "شروع: %s"
 
 #: modules/johncms/admin/templates/ads.twig:94
 msgid "Shown"
-msgstr ""
+msgstr "نمایش داده می‌شود"
 
 #: modules/johncms/admin/templates/ads.twig:96
 msgid "Limit reached"
-msgstr ""
+msgstr "به حد مجاز رسیده است"
 
 #: modules/johncms/admin/templates/ads.twig:98
 msgid "Hidden"
-msgstr ""
+msgstr "پنهان"
 
 #: modules/johncms/admin/templates/ads.twig:113
 msgid "Hide"
-msgstr ""
+msgstr "پنهان کردن"
 
 #: modules/johncms/admin/templates/ads.twig:115
 msgid "Show"
-msgstr ""
+msgstr "نمایش"
 
 #: modules/johncms/admin/templates/ads.twig:118
 msgid "Start over"
-msgstr ""
+msgstr "شروع دوبارهٔ شمارنده‌ها"
 
 #: modules/johncms/admin/templates/ads.twig:129
 #: modules/johncms/admin/templates/counters.twig:73
 #: modules/johncms/admin/templates/modules.twig:122
 msgid "Total:"
-msgstr ""
+msgstr "مجموع:"
 
 #: modules/johncms/admin/templates/antiflood.twig:20
 msgid "The antiflood makes a visitor wait between two posts. The delay is different by day and by night, and the mode decides which of them applies."
-msgstr ""
+msgstr "میان دو ارسال، بازدیدکننده باید مدتی صبر کند. این مدت برای روز و شب متفاوت است و حالت انتخابی تعیین می‌کند کدام مدت اعمال شود."
 
 #: modules/johncms/admin/templates/antiflood.twig:29
 msgid "Operation mode"
-msgstr ""
+msgstr "حالت عملکرد"
 
 #: modules/johncms/admin/templates/antiflood.twig:49
 msgid "Time limit"
-msgstr ""
+msgstr "فاصلهٔ زمانی"
 
 #: modules/johncms/admin/templates/antiflood.twig:60
 msgid "seconds"
-msgstr ""
+msgstr "ثانیه"
 
 #: modules/johncms/admin/templates/antiflood.twig:62
 msgid "From %d to %d seconds"
-msgstr ""
+msgstr "از %d تا %d ثانیه"
 
 #: modules/johncms/admin/templates/antiflood.twig:68
 msgid "The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here."
-msgstr ""
+msgstr "اعضای تیم که اجازه دارند پیش از پایان فاصلهٔ کامل پست بفرستند، باید صرف‌نظر از تنظیم اینجا چند ثانیه صبر کنند."
 
 #: modules/johncms/admin/templates/antiflood.twig:75
 msgid "Day mode"
-msgstr ""
+msgstr "حالت روز"
 
 #: modules/johncms/admin/templates/antiflood.twig:76
 msgid "For the \"Day / Night\" mode"
-msgstr ""
+msgstr "برای حالت «روز / شب»"
 
 #: modules/johncms/admin/templates/antiflood.twig:80
 msgid "Beginning of day"
-msgstr ""
+msgstr "آغاز روز"
 
 #: modules/johncms/admin/templates/antiflood.twig:81
 msgid "End of day"
-msgstr ""
+msgstr "پایان روز"
 
 #: modules/johncms/admin/templates/antiflood.twig:89
 msgid "From %d:00 to %d:00"
-msgstr ""
+msgstr "از %d:00 تا %d:00"
 
 #: modules/johncms/admin/templates/auth-log.twig:22
 msgid "Search the log"
-msgstr ""
+msgstr "جستجو در گزارش"
 
 #: modules/johncms/admin/templates/auth-log.twig:23
 msgid "Nickname, ID or IP"
-msgstr ""
+msgstr "نام مستعار، شناسه یا نشانی IP"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:22
 msgid "Nothing in the log"
-msgstr ""
+msgstr "گزارش خالی است"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:23
 #: modules/johncms/admin/templates/bans/results.twig:17
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:5
 #: modules/johncms/admin/templates/users/results.twig:18
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "جستجو را تغییر دهید یا فیلترها را بازنشانی کنید."
 
 #: modules/johncms/admin/templates/auth-log/results.twig:30
 #: modules/johncms/admin/templates/settings.twig:160
 msgid "Time"
-msgstr ""
+msgstr "مدت"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:33
 msgid "Performed by"
-msgstr ""
+msgstr "انجام‌شده توسط"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:35
 msgid "Details"
-msgstr ""
+msgstr "جزئیات"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:58
 msgid "Everything from this address"
-msgstr ""
+msgstr "همهٔ فعالیت‌ها از این نشانی"
 
 #: modules/johncms/admin/templates/auth-log/results.twig:75
 #: modules/johncms/admin/templates/bans/results.twig:75
@@ -2038,577 +2070,577 @@ msgstr ""
 #: modules/johncms/admin/templates/user/view.twig:191
 #: modules/johncms/admin/templates/users/results.twig:103
 msgid "Found: %s"
-msgstr ""
+msgstr "پیدا شد: %s"
 
 #: modules/johncms/admin/templates/bans.twig:37
 msgid "Search the banned"
-msgstr ""
+msgstr "جستجوی کاربران مسدودشده"
 
 #: modules/johncms/admin/templates/bans.twig:38
 msgid "Nickname or ID"
-msgstr ""
+msgstr "نام مستعار یا شناسه"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
 msgid "Unban all"
-msgstr ""
+msgstr "رفع مسدودیت همه"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
 msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
-msgstr ""
+msgstr "همهٔ مسدودیت‌های فعال به‌جز موارد بدون تاریخ پایان، اکنون پایان می‌یابند. سابقهٔ تخلف‌ها حفظ می‌شود."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:25
 msgid "Clear Ban database"
-msgstr ""
+msgstr "پاک کردن پایگاه دادهٔ مسدودیت‌ها"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:26
 msgid "Every ban ends and the history of violations is deleted for good. The karma the bans cost comes back."
-msgstr ""
+msgstr "همهٔ مسدودیت‌ها پایان می‌یابند و سابقهٔ تخلف‌ها برای همیشه حذف می‌شود. کارمای کسرشده بابت مسدودیت‌ها بازگردانده می‌شود."
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:34
 msgid "Grant the amnesty"
-msgstr ""
+msgstr "اعمال بخشودگی"
 
 #: modules/johncms/admin/templates/bans/results.twig:16
 msgid "Nobody is banned"
-msgstr ""
+msgstr "هیچ کاربری مسدود نیست"
 
 #: modules/johncms/admin/templates/bans/results.twig:26
 #: modules/johncms/admin/templates/user/ban-dialog.twig:59
 #: modules/johncms/admin/templates/user/bans.twig:42
 msgid "Reason"
-msgstr ""
+msgstr "دلیل"
 
 #: modules/johncms/admin/templates/bans/results.twig:27
 #: modules/johncms/admin/templates/user/bans.twig:43
 msgid "Given"
-msgstr ""
+msgstr "زمان اعمال"
 
 #: modules/johncms/admin/templates/bans/results.twig:28
 msgid "Violations"
-msgstr ""
+msgstr "تخلف‌ها"
 
 #: modules/johncms/admin/templates/bans/results.twig:48
 #: modules/johncms/admin/templates/user/bans.twig:54
 msgid "%s left"
-msgstr ""
+msgstr "%s باقی مانده"
 
 #: modules/johncms/admin/templates/bans/results.twig:51
 #: modules/johncms/admin/templates/user/bans.twig:57
 #: modules/johncms/admin/templates/user/view.twig:82
 #: modules/johncms/admin/templates/users/results.twig:67
 msgid "until %s"
-msgstr ""
+msgstr "تا %s"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:61
 msgid "Pick the captcha the forms of the site ask for; fill in the keys of a service before picking it."
-msgstr ""
+msgstr "کپچای فرم‌های سایت را انتخاب کنید. پیش از انتخاب یک سرویس کلیدهای آن را وارد کنید."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:79
 msgid "Captcha services"
-msgstr ""
+msgstr "سرویس‌های کپچا"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:80
 msgid "Each needs the keys it gives in its own panel."
-msgstr ""
+msgstr "کلیدهای هر سرویس را از پنل همان سرویس دریافت کنید."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:26
 msgid "In use"
-msgstr ""
+msgstr "در حال استفاده"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:28
 #: modules/johncms/admin/templates/external-providers.twig:40
 msgid "Not configured"
-msgstr ""
+msgstr "پیکربندی نشده"
 
 #: modules/johncms/admin/templates/captcha-settings.twig:37
 msgid "This provider is not configured yet. Until it is, the forms fall back to the picture with a code."
-msgstr ""
+msgstr "تا وقتی پیکربندی این سرویس کامل شود، فرم‌ها از تصویر دارای کد استفاده می‌کنند."
 
 #: modules/johncms/admin/templates/captcha-settings.twig:50
 msgid "Nothing to set up."
-msgstr ""
+msgstr "تنظیمی لازم نیست."
 
 #: modules/johncms/admin/templates/comments.twig:11
 msgid "Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed."
-msgstr ""
+msgstr "دیدگاه‌های فایل‌ها، مقاله‌ها، عکس‌ها و اخبار به ترتیب از جدید به قدیم نمایش داده می‌شوند. هر دیدگاه به محل خود در سایت پیوند دارد و می‌توانید همان‌جا به آن پاسخ دهید یا آن را حذف کنید."
 
 #: modules/johncms/admin/templates/comments.twig:23
 #: modules/johncms/admin/templates/index.twig:87
 msgid "No comments yet"
-msgstr ""
+msgstr "هنوز دیدگاهی وجود ندارد"
 
 #: modules/johncms/admin/templates/comments.twig:24
 #: modules/johncms/admin/templates/index.twig:88
 msgid "Only the comments of the sections you moderate are shown here."
-msgstr ""
+msgstr "فقط دیدگاه‌های بخش‌هایی که نظارتشان بر عهدهٔ شماست، اینجا نمایش داده می‌شوند."
 
 #: modules/johncms/admin/templates/comments/item.twig:14
 msgid "Deleted account"
-msgstr ""
+msgstr "حساب حذف‌شده"
 
 #: modules/johncms/admin/templates/comments/item.twig:22
 msgid "Open the comments"
-msgstr ""
+msgstr "باز کردن دیدگاه‌ها"
 
 #: modules/johncms/admin/templates/components/settings-field.twig:27
 #: modules/johncms/admin/templates/external-providers.twig:69
 msgid "Saved. Fill in to replace."
-msgstr ""
+msgstr "ذخیره شده است. برای جایگزینی این فیلد را پر کنید."
 
 #: modules/johncms/admin/templates/counter-delete-dialog.twig:16
 msgid "The code of the counter is removed from every page of the site."
-msgstr ""
+msgstr "کد شمارنده از همهٔ صفحه‌های سایت برداشته می‌شود."
 
 #: modules/johncms/admin/templates/counter-form.twig:35
 #: modules/johncms/admin/templates/counters.twig:38
 msgid "Counter"
-msgstr ""
+msgstr "شمارنده"
 
 #: modules/johncms/admin/templates/counter-form.twig:38
 #: modules/johncms/admin/templates/user/edit.twig:52
 #: modules/johncms/admin/templates/user/view.twig:109
 msgid "Name"
-msgstr ""
+msgstr "نام"
 
 #: modules/johncms/admin/templates/counter-form.twig:39
 msgid "Yandex Metrica"
-msgstr ""
+msgstr "Yandex Metrica"
 
 #: modules/johncms/admin/templates/counter-form.twig:41
 msgid "Seen only in the panel."
-msgstr ""
+msgstr "فقط در پنل دیده می‌شود."
 
 #: modules/johncms/admin/templates/counter-form.twig:44
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Code"
-msgstr ""
+msgstr "کد"
 
 #: modules/johncms/admin/templates/counter-form.twig:47
 msgid "Paste the code as the analytics service gives it. It is printed at the bottom of the page as it is."
-msgstr ""
+msgstr "کد را همان‌طور که سرویس آمار ارائه می‌دهد جای‌گذاری کنید. همان کد در پایین صفحه درج می‌شود."
 
 #: modules/johncms/admin/templates/counter-form.twig:50
 #: modules/johncms/admin/templates/counter-form.twig:65
 msgid "Second code"
-msgstr ""
+msgstr "کد دوم"
 
 #: modules/johncms/admin/templates/counter-form.twig:52
 msgid "Needed only when the homepage has its own code: the first code goes there, this one on the other pages."
-msgstr ""
+msgstr "فقط وقتی صفحهٔ اصلی کد خودش را دارد لازم است: کد اول در صفحهٔ اصلی و این کد در صفحه‌های دیگر درج می‌شود."
 
 #: modules/johncms/admin/templates/counter-form.twig:72
 msgid "The saved code, run apart from the panel. A counter that only sends statistics shows nothing here."
-msgstr ""
+msgstr "کد ذخیره‌شده جدا از پنل اجرا می‌شود. شمارنده‌ای که فقط آمار می‌فرستد، اینجا چیزی نمایش نمی‌دهد."
 
 #: modules/johncms/admin/templates/counter-form.twig:80
 msgid "Showing"
-msgstr ""
+msgstr "وضعیت نمایش"
 
 #: modules/johncms/admin/templates/counter-form.twig:84
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Enabled"
-msgstr ""
+msgstr "فعال"
 
 #: modules/johncms/admin/templates/counter-form.twig:88
 msgid "Load only after cookie consent"
-msgstr ""
+msgstr "بارگیری فقط پس از اعلام رضایت به کوکی‌ها"
 
 #: modules/johncms/admin/templates/counter-form.twig:89
 msgid "The code runs only after the visitor accepts the cookie banner."
-msgstr ""
+msgstr "کد زمانی اجرا می‌شود که بازدیدکننده نوار رضایت کوکی‌ها را پذیرفته باشد."
 
 #: modules/johncms/admin/templates/counter-form.twig:93
 msgid "The cookie banner is turned off: nobody can accept it, so a counter waiting for the consent never loads."
-msgstr ""
+msgstr "نوار رضایت کوکی‌ها غیرفعال است. کسی نمی‌تواند رضایت بدهد و شمارندهٔ وابسته به رضایت بارگیری نمی‌شود."
 
 #: modules/johncms/admin/templates/counter-form.twig:101
 #: modules/johncms/admin/templates/counters.twig:39
 msgid "Where"
-msgstr ""
+msgstr "جایگاه"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The code on every page"
-msgstr ""
+msgstr "کد در همهٔ صفحه‌ها"
 
 #: modules/johncms/admin/templates/counter-form.twig:104
 msgid "The usual choice for an analytics service."
-msgstr ""
+msgstr "گزینهٔ معمول برای سرویس آمار."
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "Its own code on the homepage"
-msgstr ""
+msgstr "کد جداگانه برای صفحهٔ اصلی"
 
 #: modules/johncms/admin/templates/counter-form.twig:105
 msgid "The first code on the homepage, the second on the other pages. Without the second code the counter is only on the homepage."
-msgstr ""
+msgstr "کد اول در صفحهٔ اصلی و کد دوم در صفحه‌های دیگر درج می‌شود. بدون کد دوم، شمارنده فقط در صفحهٔ اصلی خواهد بود."
 
 #: modules/johncms/admin/templates/counter-form.twig:108
 msgid "The second code on every page"
-msgstr ""
+msgstr "کد دوم در همهٔ صفحه‌ها"
 
 #: modules/johncms/admin/templates/counters.twig:24
 msgid "There are no counters yet"
-msgstr ""
+msgstr "هنوز شمارنده‌ای وجود ندارد"
 
 #: modules/johncms/admin/templates/counters.twig:25
 msgid "A counter is the code of an analytics service, such as Yandex Metrica or Google Analytics, printed at the bottom of every page."
-msgstr ""
+msgstr "شمارنده کد یک سرویس آمار مانند Yandex Metrica یا Google Analytics است که در پایین هر صفحه درج می‌شود."
 
 #: modules/johncms/admin/templates/counters.twig:52
 msgid "After the cookie consent"
-msgstr ""
+msgstr "پس از اعلام رضایت به کوکی‌ها"
 
 #: modules/johncms/admin/templates/counters.twig:59
 msgid "On"
-msgstr ""
+msgstr "فعال"
 
 #: modules/johncms/admin/templates/counters.twig:61
 msgid "Off"
-msgstr ""
+msgstr "غیرفعال"
 
 #: modules/johncms/admin/templates/counters.twig:74
 msgid "The site prints the counters in this order."
-msgstr ""
+msgstr "سایت شمارنده‌ها را به این ترتیب درج می‌کند."
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:18
 #: modules/johncms/admin/templates/dashboard/metric.twig:29
 msgid "The day before: %d"
-msgstr ""
+msgstr "روز قبل: %d"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:23
 msgid "as the day before"
-msgstr ""
+msgstr "مانند روز قبل"
 
 #: modules/johncms/admin/templates/dashboard/metric.twig:41
 msgid "Over %d days: from %d to %d a day"
-msgstr ""
+msgstr "در %d روز: روزانه از %d تا %d"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:12
 msgid "Security"
-msgstr ""
+msgstr "امنیت"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:21
 msgid "Failed sign-ins today"
-msgstr ""
+msgstr "ورودهای ناموفق امروز"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:27
 msgid "Active bans"
-msgstr ""
+msgstr "مسدودیت‌های فعال"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:28
 msgid "Bans issued today"
-msgstr ""
+msgstr "مسدودیت‌های اعمال‌شده در امروز"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:32
 msgid "Refused most often today"
-msgstr ""
+msgstr "بیشترین رد درخواست در امروز"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:38
 msgid "Refused attempts"
-msgstr ""
+msgstr "تلاش‌های ردشده"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:46
 msgid "No sign-in was refused."
-msgstr ""
+msgstr "هیچ ورودی رد نشده است."
 
 #: modules/johncms/admin/templates/dashboard/security.twig:49
 msgid "Staff sign-ins"
-msgstr ""
+msgstr "ورود اعضای تیم"
 
 #: modules/johncms/admin/templates/dashboard/security.twig:62
 msgid "Nobody of the staff has signed in yet."
-msgstr ""
+msgstr "هنوز کسی از تیم وارد نشده است."
 
 #: modules/johncms/admin/templates/dashboard/system.twig:20
 msgid "Runs"
-msgstr ""
+msgstr "در حال اجرا"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:22
 msgid "Has never run"
-msgstr ""
+msgstr "تاکنون اجرا نشده"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:24
 msgid "Stopped"
-msgstr ""
+msgstr "متوقف"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 #: modules/johncms/admin/templates/maintenance.twig:50
 msgid "Last run"
-msgstr ""
+msgstr "آخرین اجرا"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:27
 msgid "never"
-msgstr ""
+msgstr "هرگز"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:30
 msgid "Mail, cleanups and the tasks of the panel wait for it. Add this line to the crontab of the server:"
-msgstr ""
+msgstr "ارسال ایمیل، پاک‌سازی و وظیفه‌های پنل منتظر زمان‌بند می‌مانند. این خط را به crontab سرور اضافه کنید:"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:32
 msgid "How to set up the scheduler"
-msgstr ""
+msgstr "راه‌اندازی زمان‌بند"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:39
 msgid "Versions"
-msgstr ""
+msgstr "نسخه‌ها"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:44
 msgid "Database"
-msgstr ""
+msgstr "پایگاه داده"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:51
 #: modules/johncms/admin/templates/dashboard/system.twig:56
 msgid "Disk"
-msgstr ""
+msgstr "دیسک"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:59
 msgid "%s free of %s"
-msgstr ""
+msgstr "%s آزاد از %s"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:61
 msgid "The host does not tell."
-msgstr ""
+msgstr "میزبان این اطلاعات را ارائه نمی‌کند."
 
 #: modules/johncms/admin/templates/dashboard/system.twig:68
 msgid "Cache and logs"
-msgstr ""
+msgstr "حافظهٔ نهان و گزارش‌ها"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:71
 msgid "Cache"
-msgstr ""
+msgstr "حافظهٔ نهان"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:72
 msgid "Logs"
-msgstr ""
+msgstr "گزارش‌ها"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Debug mode"
-msgstr ""
+msgstr "حالت اشکال‌زدایی"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Disabled"
-msgstr ""
+msgstr "غیرفعال"
 
 #: modules/johncms/admin/templates/dashboard/system.twig:80
 msgid "Clear cache"
-msgstr ""
+msgstr "پاک کردن حافظهٔ نهان"
 
 #: modules/johncms/admin/templates/editor-images.twig:36
 msgid "Upload limit"
-msgstr ""
+msgstr "حد بارگذاری"
 
 #: modules/johncms/admin/templates/editor-images.twig:38
 msgid "Max. picture size"
-msgstr ""
+msgstr "حداکثر حجم تصویر"
 
 #: modules/johncms/admin/templates/editor-images.twig:41
 #: modules/johncms/admin/templates/settings.twig:179
 msgid "KB"
-msgstr ""
+msgstr "کیلوبایت"
 
 #: modules/johncms/admin/templates/editor-images.twig:44
 msgid "The server accepts up to %s."
-msgstr ""
+msgstr "سرور حداکثر %s می‌پذیرد."
 
 #: modules/johncms/admin/templates/editor-images.twig:48
 msgid "The limit is above what the server accepts, so an upload larger than the server limit fails before the site sees it. Raise upload_max_filesize and post_max_size in php.ini, or lower this value."
-msgstr ""
+msgstr "حد تعیین‌شده بیش از حد سرور است. فایل بزرگ‌تر از حد سرور پیش از رسیدن به سایت رد می‌شود. upload_max_filesize و post_max_size را در php.ini بیشتر کنید یا این مقدار را کاهش دهید."
 
 #: modules/johncms/admin/templates/editor-images.twig:55
 msgid "Resolution"
-msgstr ""
+msgstr "وضوح"
 
 #: modules/johncms/admin/templates/editor-images.twig:59
 msgid "Max. width"
-msgstr ""
+msgstr "حداکثر عرض"
 
 #: modules/johncms/admin/templates/editor-images.twig:66
 msgid "Max. height"
-msgstr ""
+msgstr "حداکثر ارتفاع"
 
 #: modules/johncms/admin/templates/editor-images.twig:72
 msgid "A larger picture is scaled down to fit these bounds, keeping its proportions. A smaller one is left alone. Zero leaves the side unconstrained."
-msgstr ""
+msgstr "تصویر بزرگ‌تر با حفظ نسبت ابعاد کوچک می‌شود تا در این حد جا بگیرد. تصویر کوچک‌تر تغییر نمی‌کند. صفر یعنی آن بُعد بدون محدودیت است."
 
 #: modules/johncms/admin/templates/editor-images.twig:80
 msgid "Storage format"
-msgstr ""
+msgstr "قالب ذخیره‌سازی"
 
 #: modules/johncms/admin/templates/editor-images.twig:94
 msgid "Quality"
-msgstr ""
+msgstr "کیفیت"
 
 #: modules/johncms/admin/templates/editor-images.twig:99
 msgid "Applied when a picture is scaled down or re-encoded."
-msgstr ""
+msgstr "هنگام کوچک کردن یا رمزگذاری دوبارهٔ تصویر اعمال می‌شود."
 
 #: modules/johncms/admin/templates/external-providers.twig:19
 msgid "Members can sign in with an account of a service turned on here. Register an application in the panel of the service, give it the callback address and fill in the keys it gives."
-msgstr ""
+msgstr "اعضا می‌توانند با حساب سرویسی که اینجا فعال است وارد شوند. برنامه‌ای در پنل سرویس ثبت کنید، نشانی بازگشت را بدهید و کلیدهای دریافتی را وارد کنید."
 
 #: modules/johncms/admin/templates/external-providers.twig:38
 msgid "Turned on"
-msgstr ""
+msgstr "فعال"
 
 #: modules/johncms/admin/templates/external-providers.twig:46
 msgid "The service is turned on, but its button is not shown on the site until both keys are filled in."
-msgstr ""
+msgstr "سرویس فعال است، اما تا زمانی که هر دو کلید وارد نشوند دکمهٔ آن در سایت نمایش داده نمی‌شود."
 
 #: modules/johncms/admin/templates/external-providers.twig:52
 msgid "Members who sign in through it: %d. Without another way in: %d — turning the service off locks them out."
-msgstr ""
+msgstr "تعداد اعضایی که از این سرویس وارد می‌شوند: %d. تعداد اعضای بدون راه ورود دیگر: %d. غیرفعال کردن سرویس جلوی ورود این افراد را می‌گیرد."
 
 #: modules/johncms/admin/templates/external-providers.twig:57
 msgid "Members who sign in through it: %d."
-msgstr ""
+msgstr "تعداد اعضایی که از این سرویس وارد می‌شوند: %d."
 
 #: modules/johncms/admin/templates/external-providers.twig:63
 msgid "Client ID"
-msgstr ""
+msgstr "شناسهٔ کارخواه"
 
 #: modules/johncms/admin/templates/external-providers.twig:67
 msgid "Client secret"
-msgstr ""
+msgstr "رمز محرمانهٔ کارخواه"
 
 #: modules/johncms/admin/templates/external-providers.twig:74
 msgid "Callback URL"
-msgstr ""
+msgstr "نشانی بازگشت"
 
 #: modules/johncms/admin/templates/external-providers.twig:77
 msgid "Copy"
-msgstr ""
+msgstr "کپی"
 
 #: modules/johncms/admin/templates/external-providers.twig:81
 msgid "Give this address to the service when registering the application."
-msgstr ""
+msgstr "هنگام ثبت برنامه، این نشانی را به سرویس بدهید."
 
 #: modules/johncms/admin/templates/index.twig:16
 msgid "Quick actions"
-msgstr ""
+msgstr "اقدامات سریع"
 
 #: modules/johncms/admin/templates/index.twig:33
 msgid "Needs attention"
-msgstr ""
+msgstr "نیازمند رسیدگی"
 
 #: modules/johncms/admin/templates/index.twig:55
 msgid "Nothing needs attention: the queues are empty and the server is fine."
-msgstr ""
+msgstr "صف‌ها خالی‌اند، سرور درست کار می‌کند و چیزی به رسیدگی نیاز ندارد."
 
 #: modules/johncms/admin/templates/index.twig:73
 msgid "Latest comments"
-msgstr ""
+msgstr "تازه‌ترین دیدگاه‌ها"
 
 #: modules/johncms/admin/templates/index.twig:75
 msgid "All comments"
-msgstr ""
+msgstr "همهٔ دیدگاه‌ها"
 
 #: modules/johncms/admin/templates/ip-search.twig:32
 msgid "Address, range or mask"
-msgstr ""
+msgstr "نشانی، بازه یا ماسک"
 
 #: modules/johncms/admin/templates/ip-search.twig:37
 msgid "or"
-msgstr ""
+msgstr "یا"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:18
 msgid "Not an address yet"
-msgstr ""
+msgstr "نشانی هنوز کامل نیست"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:24
 msgid "Who came from an address"
-msgstr ""
+msgstr "کاربران واردشده از یک نشانی"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:25
 msgid "Type an address, a range of them or a mask with * in place of a number."
-msgstr ""
+msgstr "یک نشانی، بازه یا ماسکی وارد کنید که در آن * جای یک عدد باشد."
 
 #: modules/johncms/admin/templates/ip-search/results.twig:30
 #: modules/johncms/admin/templates/style-guide/examples/empty-state.twig:4
 #: modules/johncms/admin/templates/users/results.twig:17
 msgid "Nobody found"
-msgstr ""
+msgstr "کسی پیدا نشد"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:31
 msgid "Look in the history of the addresses: the accounts may have moved on."
-msgstr ""
+msgstr "سابقهٔ نشانی‌ها را بررسی کنید. شاید نشانی این حساب‌ها تغییر کرده باشد."
 
 #: modules/johncms/admin/templates/ip-search/results.twig:41
 msgid "Browser"
-msgstr ""
+msgstr "مرورگر"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 msgid "Came from it"
-msgstr ""
+msgstr "مبدأ ورود"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:43
 #: modules/johncms/admin/templates/user/view.twig:43
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "Last visit"
-msgstr ""
+msgstr "آخرین بازدید"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:65
 msgid "via"
-msgstr ""
+msgstr "از طریق"
 
 #: modules/johncms/admin/templates/ip-whois.twig:15
 msgid "IP Address"
-msgstr ""
+msgstr "نشانی IP"
 
 #: modules/johncms/admin/templates/ip-whois.twig:20
 msgid "Look up"
-msgstr ""
+msgstr "استعلام"
 
 #: modules/johncms/admin/templates/ip-whois.twig:23
 msgid "IPv4 or IPv6. The answer comes from the regional internet registry the address belongs to."
-msgstr ""
+msgstr "IPv4 یا IPv6. پاسخ از رجیستری منطقه‌ای اینترنت که نشانی به آن تعلق دارد دریافت می‌شود."
 
 #: modules/johncms/admin/templates/ip-whois.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:64
 msgid "This is not an IP address."
-msgstr ""
+msgstr "این مقدار نشانی IP نیست."
 
 #: modules/johncms/admin/templates/ip-whois.twig:29
 #: modules/johncms/online/templates/public/components/ip-details.twig:66
 msgid "This is a local or reserved address: it belongs to no network of the registries."
-msgstr ""
+msgstr "این نشانی محلی یا رزروشده است و به هیچ شبکهٔ ثبت‌شده‌ای تعلق ندارد."
 
 #: modules/johncms/admin/templates/ip-whois.twig:31
 #: modules/johncms/online/templates/public/components/ip-details.twig:68
 msgid "The registries know nothing about this address."
-msgstr ""
+msgstr "رجیستری‌ها اطلاعاتی دربارهٔ این نشانی ندارند."
 
 #: modules/johncms/admin/templates/ip-whois.twig:33
 msgid "The registry did not answer. Try again later; if it never answers, the hosting may be blocking requests to other sites."
-msgstr ""
+msgstr "رجیستری پاسخ نداد. بعداً دوباره تلاش کنید. اگر همچنان پاسخی دریافت نشد، ممکن است میزبان درخواست‌های خارجی را مسدود کند."
 
 #: modules/johncms/admin/templates/ip-whois.twig:45
 msgid "Members with this address"
-msgstr ""
+msgstr "اعضای دارای این نشانی"
 
 #: modules/johncms/admin/templates/ip-whois.twig:51
 #: modules/johncms/online/templates/public/components/ip-details.twig:35
 msgid "Network"
-msgstr ""
+msgstr "شبکه"
 
 #: modules/johncms/admin/templates/ip-whois.twig:52
 #: modules/johncms/online/templates/public/components/ip-details.twig:36
 msgid "Range"
-msgstr ""
+msgstr "بازه"
 
 #: modules/johncms/admin/templates/ip-whois.twig:53
 #: modules/johncms/online/templates/public/components/ip-details.twig:37
 msgid "Holder"
-msgstr ""
+msgstr "دارنده"
 
 #: modules/johncms/admin/templates/ip-whois.twig:54
 #: modules/johncms/online/templates/public/components/ip-details.twig:38
 msgid "Country"
-msgstr ""
+msgstr "کشور"
 
 #: modules/johncms/admin/templates/ip-whois.twig:55
 #: modules/johncms/online/templates/public/components/ip-details.twig:39
 msgid "Abuse contact"
-msgstr ""
+msgstr "راه تماس برای گزارش سوءاستفاده"
 
 #: modules/johncms/admin/templates/ip-whois.twig:56
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:8
@@ -2616,1402 +2648,1402 @@ msgstr ""
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:40
 msgid "Registered"
-msgstr ""
+msgstr "تاریخ ثبت‌نام"
 
 #: modules/johncms/admin/templates/ip-whois.twig:57
 #: modules/johncms/online/templates/public/components/ip-details.twig:41
 msgid "Updated"
-msgstr ""
+msgstr "زمان به‌روزرسانی"
 
 #: modules/johncms/admin/templates/ip-whois.twig:61
 #: modules/johncms/online/templates/public/components/ip-details.twig:54
 msgid "Source"
-msgstr ""
+msgstr "منبع"
 
 #: modules/johncms/admin/templates/ip-whois.twig:63
 #: modules/johncms/online/templates/public/components/ip-details.twig:58
 msgid "Full answer of the registry"
-msgstr ""
+msgstr "پاسخ کامل رجیستری"
 
 #: modules/johncms/admin/templates/karma.twig:21
 msgid "The karma is what the users think of each other: a vote gives an account plus or minus points and may say why."
-msgstr ""
+msgstr "کارما بازتاب نظر کاربران دربارهٔ یکدیگر است. رأی می‌تواند به حسابی امتیاز بدهد یا از آن کم کند و همراه با دلیل باشد."
 
 #: modules/johncms/admin/templates/karma.twig:31
 msgid "General Settings"
-msgstr ""
+msgstr "تنظیمات عمومی"
 
 #: modules/johncms/admin/templates/karma.twig:37
 msgid "Switch module ON"
-msgstr ""
+msgstr "فعال کردن ماژول"
 
 #: modules/johncms/admin/templates/karma.twig:38
 msgid "Switched off, the karma is neither shown in the profiles nor voted for."
-msgstr ""
+msgstr "اگر این قابلیت غیرفعال باشد، کارما در نمایه نمایش داده نمی‌شود و رأی‌دادن به آن ممکن نیست."
 
 #: modules/johncms/admin/templates/karma.twig:44
 msgid "Let the staff be voted for"
-msgstr ""
+msgstr "اجازهٔ رأی دادن به اعضای تیم"
 
 #: modules/johncms/admin/templates/karma.twig:45
 msgid "Switched off, nobody may vote for an account holding a role."
-msgstr ""
+msgstr "اگر غیرفعال باشد، هیچ‌کس نمی‌تواند به حسابی که نقشی دارد رأی بدهد."
 
 #: modules/johncms/admin/templates/karma.twig:54
 msgid "Voting"
-msgstr ""
+msgstr "رأی‌گیری"
 
 #: modules/johncms/admin/templates/karma.twig:58
 msgid "Points per day"
-msgstr ""
+msgstr "امتیاز روزانه"
 
 #: modules/johncms/admin/templates/karma.twig:61
 msgid "points"
-msgstr ""
+msgstr "امتیاز"
 
 #: modules/johncms/admin/templates/karma.twig:63
 msgid "How many points a user may give out in a day, one vote or several. A ban takes twice as many from the karma of the banned."
-msgstr ""
+msgstr "تعداد امتیازی که کاربر می‌تواند در یک روز با یک یا چند رأی بدهد. مسدودیت دو برابر این مقدار از کارمای کاربر کم می‌کند."
 
 #: modules/johncms/admin/templates/karma.twig:66
 msgid "Forum posts"
-msgstr ""
+msgstr "پست‌های انجمن"
 
 #: modules/johncms/admin/templates/karma.twig:69
 msgid "posts"
-msgstr ""
+msgstr "پست"
 
 #: modules/johncms/admin/templates/karma.twig:71
 msgid "How many posts a user needs on the forum to vote. A week on the site is needed besides."
-msgstr ""
+msgstr "تعداد پست‌هایی که کاربر باید برای امکان رأی دادن در انجمن نوشته باشد. از عضویت کاربر در سایت نیز باید دست‌کم یک هفته گذشته باشد."
 
 #: modules/johncms/admin/templates/karma.twig:83
 msgid "Every vote is deleted and the karma of every account goes back to zero."
-msgstr ""
+msgstr "همهٔ رأی‌ها حذف و کارمای همهٔ حساب‌ها صفر می‌شود."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:16
 msgid "%d vote is deleted, and the karma of every account goes back to zero."
 msgid_plural "%d votes are deleted, and the karma of every account goes back to zero."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d رأی حذف و کارمای همهٔ حساب‌ها صفر می‌شود."
+msgstr[1] "%d رأی حذف و کارمای همهٔ حساب‌ها صفر می‌شود."
 
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:17
 msgid "This cannot be undone."
-msgstr ""
+msgstr "این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/admin/templates/languages.twig:22
 msgid "Languages of the site"
-msgstr ""
+msgstr "زبان‌های سایت"
 
 #: modules/johncms/admin/templates/languages.twig:28
 msgid "Language"
-msgstr ""
+msgstr "زبان"
 
 #: modules/johncms/admin/templates/languages.twig:29
 #: modules/johncms/admin/templates/languages.twig:46
 msgid "Default"
-msgstr ""
+msgstr "پیش‌فرض"
 
 #: modules/johncms/admin/templates/languages.twig:30
 #: modules/johncms/admin/templates/languages.twig:50
 msgid "On the site"
-msgstr ""
+msgstr "در سایت"
 
 #: modules/johncms/admin/templates/languages.twig:68
 msgid "How it works"
-msgstr ""
+msgstr "شیوهٔ کار"
 
 #: modules/johncms/admin/templates/languages.twig:71
 msgid "The default language is the one a guest sees first. It is always on the site."
-msgstr ""
+msgstr "مهمان ابتدا سایت را به زبان پیش‌فرض می‌بیند. این زبان همیشه در سایت فعال است."
 
 #: modules/johncms/admin/templates/languages.twig:72
 msgid "A language turned off is not offered in the switch, in the profile and in the forms of the panel. Its files stay in place, so it can be turned on again at any time."
-msgstr ""
+msgstr "زبان غیرفعال در انتخابگر، نمایه و فرم‌های پنل ارائه نمی‌شود. فایل‌هایش باقی می‌مانند و هر زمان می‌توانید دوباره آن را فعال کنید."
 
 #: modules/johncms/admin/templates/languages.twig:73
 msgid "A member who has chosen a language that is turned off sees the site in the default language."
-msgstr ""
+msgstr "عضوی که زبان غیرفعال‌شده‌ای را انتخاب کرده است، سایت را به زبان پیش‌فرض می‌بیند."
 
 #: modules/johncms/admin/templates/login-captcha.twig:12
 #: modules/johncms/admin/templates/login.twig:12
 msgid "Authorization"
-msgstr ""
+msgstr "احراز هویت"
 
 #: modules/johncms/admin/templates/login-captcha.twig:20
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:64
 msgid "Continue"
-msgstr ""
+msgstr "ادامه"
 
 #: modules/johncms/admin/templates/login.twig:19
 msgid "Username"
-msgstr ""
+msgstr "نام کاربری"
 
 #: modules/johncms/admin/templates/mail-settings.twig:32
 msgid "Through a mail server: your hosting, Yandex, Gmail or another service. The most reliable way."
-msgstr ""
+msgstr "از طریق سرور ایمیل، مانند میزبان خودتان، Yandex، Gmail یا سرویس دیگر. مطمئن‌ترین روش است."
 
 #: modules/johncms/admin/templates/mail-settings.twig:33
 msgid "Through the sendmail program of the server the site runs on."
-msgstr ""
+msgstr "از طریق برنامهٔ sendmail روی سرور سایت."
 
 #: modules/johncms/admin/templates/mail-settings.twig:34
 msgid "Through the mail() function of PHP, as php.ini sets it up."
-msgstr ""
+msgstr "از طریق تابع mail() در PHP مطابق تنظیمات php.ini."
 
 #: modules/johncms/admin/templates/mail-settings.twig:35
 msgid "Letters are not sent at all. For a copy of the site where mail must not go out."
-msgstr ""
+msgstr "هیچ ایمیلی فرستاده نمی‌شود. مناسب نسخه‌ای از سایت که نباید ایمیل بفرستد."
 
 #: modules/johncms/admin/templates/mail-settings.twig:37
 msgid "Do not send"
-msgstr ""
+msgstr "ارسال نشود"
 
 #: modules/johncms/admin/templates/mail-settings.twig:45
 msgid "Sending method"
-msgstr ""
+msgstr "روش ارسال"
 
 #: modules/johncms/admin/templates/mail-settings.twig:60
 msgid "SMTP"
-msgstr ""
+msgstr "SMTP"
 
 #: modules/johncms/admin/templates/mail-settings.twig:64
 msgid "Server"
-msgstr ""
+msgstr "سرور"
 
 #: modules/johncms/admin/templates/mail-settings.twig:68
 msgid "Port"
-msgstr ""
+msgstr "درگاه"
 
 #: modules/johncms/admin/templates/mail-settings.twig:72
 msgid "User name"
-msgstr ""
+msgstr "نام کاربری"
 
 #: modules/johncms/admin/templates/mail-settings.twig:80
 msgid "Encryption"
-msgstr ""
+msgstr "رمزنگاری"
 
 #: modules/johncms/admin/templates/mail-settings.twig:83
 msgid "None"
-msgstr ""
+msgstr "هیچ‌کدام"
 
 #: modules/johncms/admin/templates/mail-settings.twig:88
 msgid "ssl - encryption from the first byte, usually port 465. tls - STARTTLS, usually port 587."
-msgstr ""
+msgstr "ssl: رمزنگاری از نخستین بایت، معمولاً روی درگاه 465. tls: استفاده از STARTTLS، معمولاً روی درگاه 587."
 
 #: modules/johncms/admin/templates/mail-settings.twig:95
 msgid "Sendmail"
-msgstr ""
+msgstr "Sendmail"
 
 #: modules/johncms/admin/templates/mail-settings.twig:97
 msgid "Command"
-msgstr ""
+msgstr "فرمان"
 
 #: modules/johncms/admin/templates/mail-settings.twig:99
 msgid "Leave empty to use the setting of php.ini."
-msgstr ""
+msgstr "برای استفاده از تنظیم php.ini، این فیلد را خالی بگذارید."
 
 #: modules/johncms/admin/templates/mail-settings.twig:104
 msgid "Connection string"
-msgstr ""
+msgstr "رشتهٔ اتصال"
 
 #: modules/johncms/admin/templates/mail-settings.twig:106
 msgid "DSN"
-msgstr ""
+msgstr "DSN"
 
 #: modules/johncms/admin/templates/mail-settings.twig:108
 msgid "When it is filled in, the method of sending above is ignored. This is the only way to use a provider with its own API (Mailgun, Postmark, SES and others)."
-msgstr ""
+msgstr "اگر این فیلد پر شود، روش ارسال بالا نادیده گرفته می‌شود. تنها راه استفاده از سرویس دارای API اختصاصی، مانند Mailgun، Postmark یا SES، همین است."
 
 #: modules/johncms/admin/templates/mail-settings.twig:113
 msgid "Development"
-msgstr ""
+msgstr "توسعه"
 
 #: modules/johncms/admin/templates/mail-settings.twig:115
 msgid "Send all mail to this address"
-msgstr ""
+msgstr "فرستادن همهٔ ایمیل‌ها به این نشانی"
 
 #: modules/johncms/admin/templates/mail-settings.twig:117
 msgid "Every message goes to this address instead of its real recipients. For a test copy of the site; leave empty on a live one. Several addresses are separated by commas."
-msgstr ""
+msgstr "هر پیام به این نشانی فرستاده می‌شود و به گیرندگان اصلی نمی‌رسد. مناسب نسخهٔ آزمایشی سایت است. در سایت عملیاتی فیلد را خالی بگذارید. چند نشانی را با ویرگول جدا کنید."
 
 #: modules/johncms/admin/templates/mail-settings.twig:128
 msgid "Send a test message to"
-msgstr ""
+msgstr "فرستادن پیام آزمایشی به"
 
 #: modules/johncms/admin/templates/mail-settings.twig:130
 msgid "The message is sent immediately, bypassing the queue, so that the answer of the mail server is shown right here. Save the settings first."
-msgstr ""
+msgstr "پیام بلافاصله و بدون ورود به صف فرستاده می‌شود تا پاسخ سرور ایمیل همین‌جا نمایش داده شود. ابتدا تنظیمات را ذخیره کنید."
 
 #: modules/johncms/admin/templates/mail-settings.twig:133
 msgid "Send"
-msgstr ""
+msgstr "ارسال"
 
 #: modules/johncms/admin/templates/maintenance.twig:19
 msgid "There are no available tasks"
-msgstr ""
+msgstr "وظیفه‌ای در دسترس نیست"
 
 #: modules/johncms/admin/templates/maintenance.twig:35
 #: modules/johncms/admin/templates/maintenance.twig:77
 msgid "Background tasks are started by the scheduler within a minute (a configured cron for \"schedule:run\" is required). Refresh the page to update the status."
-msgstr ""
+msgstr "زمان‌بند ظرف یک دقیقه وظیفه‌های پس‌زمینه را آغاز می‌کند. باید cron برای «schedule:run» تنظیم شده باشد. برای به‌روزرسانی وضعیت، صفحه را تازه‌سازی کنید."
 
 #: modules/johncms/admin/templates/maintenance.twig:37
 msgid "Background"
-msgstr ""
+msgstr "پس‌زمینه"
 
 #: modules/johncms/admin/templates/maintenance.twig:59
 msgid "Queue the task"
-msgstr ""
+msgstr "قرار دادن وظیفه در صف"
 
 #: modules/johncms/admin/templates/maintenance.twig:59
 msgid "Run"
-msgstr ""
+msgstr "اجرا"
 
 #: modules/johncms/admin/templates/maintenance.twig:65
 msgid "Last output"
-msgstr ""
+msgstr "آخرین خروجی"
 
 #: modules/johncms/admin/templates/mention-settings.twig:23
 msgid "A member who writes @login in a post or a comment notifies that user. The limits keep it from becoming a way to spam the members."
-msgstr ""
+msgstr "وقتی عضوی در پست یا دیدگاه @login می‌نویسد، برای کاربر مورد اشاره اعلان فرستاده می‌شود. محدودیت‌ها از ارسال اعلان مزاحم جلوگیری می‌کنند."
 
 #: modules/johncms/admin/templates/mention-settings.twig:48
 msgid "0 turns a limit off. The staff are not limited by the hour and by the age of the account."
-msgstr ""
+msgstr "عدد 0 محدودیت مربوط را غیرفعال می‌کند. سقف ساعتی و حداقل قدمت حساب برای اعضای تیم اعمال نمی‌شوند."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:26
 msgid "The module will be taken off the site. Its files stay where they are, and its tables are kept unless you ask for them to be removed."
-msgstr ""
+msgstr "ماژول از سایت برداشته می‌شود. فایل‌ها در جای خود می‌مانند و جدول‌ها حفظ می‌شوند مگر اینکه حذف آن‌ها را هم درخواست کنید."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:28
 msgid "The module stops working: no pages, no menu items. Its tables and data are untouched."
-msgstr ""
+msgstr "کار ماژول متوقف می‌شود و صفحه‌ها و گزینه‌های منوی آن نمایش داده نمی‌شوند. جدول‌ها و داده‌ها باقی می‌مانند."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:30
 msgid "The pages and the menu items of the module come back."
-msgstr ""
+msgstr "صفحه‌ها و گزینه‌های منوی ماژول دوباره در دسترس قرار می‌گیرند."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:32
 msgid "The migrations of the module will be applied and its installer run."
-msgstr ""
+msgstr "مهاجرت‌های ماژول اعمال و نصب‌کنندهٔ آن اجرا می‌شود."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:34
 msgid "The new migrations of the module will be applied."
-msgstr ""
+msgstr "مهاجرت‌های جدید ماژول اعمال می‌شوند."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:41
 msgid "Also install the demo data"
-msgstr ""
+msgstr "نصب داده‌های نمونه"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:48
 msgid "Also delete its tables, data and permissions. This cannot be undone."
-msgstr ""
+msgstr "جدول‌ها، داده‌ها و مجوزهای ماژول هم حذف شوند. این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:55
 msgid "Run in the background"
-msgstr ""
+msgstr "اجرا در پس‌زمینه"
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:56
 msgid "For a module with heavy migrations: the scheduler starts it within a minute."
-msgstr ""
+msgstr "برای ماژول‌های دارای مهاجرت سنگین، زمان‌بند ظرف یک دقیقه اجرا را آغاز می‌کند."
 
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
 #: modules/johncms/admin/templates/modules-upload.twig:43
 #: modules/johncms/admin/templates/modules.twig:108
 msgid "Install"
-msgstr ""
+msgstr "نصب"
 
 #: modules/johncms/admin/templates/modules-upload.twig:21
 #: modules/johncms/admin/templates/modules-upload.twig:24
 msgid "Zip archive with the module"
-msgstr ""
+msgstr "بایگانی ZIP حاوی ماژول"
 
 #: modules/johncms/admin/templates/modules-upload.twig:26
 msgid "The archive holds one directory with a module.php inside it. A module that is already installed is updated."
-msgstr ""
+msgstr "بایگانی شامل یک پوشه با فایل module.php است. اگر ماژول نصب شده باشد، به‌روزرسانی می‌شود."
 
 #: modules/johncms/admin/templates/modules-upload.twig:28
 msgid "The largest archive the server accepts: %s."
-msgstr ""
+msgstr "حداکثر حجم بایگانی که سرور می‌پذیرد: %s."
 
 #: modules/johncms/admin/templates/modules-upload.twig:38
 msgid "A module is code that runs on your site with the rights of your site. Install only what you trust."
-msgstr ""
+msgstr "کد ماژول با مجوزهای سایت شما اجرا می‌شود. فقط ماژول‌های مورد اعتماد را نصب کنید."
 
 #: modules/johncms/admin/templates/modules.twig:31
 msgid "What was done"
-msgstr ""
+msgstr "اقدامات انجام‌شده"
 
 #: modules/johncms/admin/templates/modules.twig:49
 msgid "New modules were found in the modules directory. They are not running until they are installed."
-msgstr ""
+msgstr "ماژول‌های جدیدی در پوشهٔ ماژول‌ها پیدا شدند. تا نصب نشوند اجرا نمی‌شوند."
 
 #: modules/johncms/admin/templates/modules.twig:50
 msgid "Show new modules"
-msgstr ""
+msgstr "نمایش ماژول‌های جدید"
 
 #: modules/johncms/admin/templates/modules.twig:60
 msgid "No modules are installed."
-msgstr ""
+msgstr "هیچ ماژولی نصب نشده است."
 
 #: modules/johncms/admin/templates/modules.twig:68
 msgid "Module"
-msgstr ""
+msgstr "ماژول"
 
 #: modules/johncms/admin/templates/modules.twig:69
 msgid "Version"
-msgstr ""
+msgstr "نسخه"
 
 #: modules/johncms/admin/templates/modules.twig:81
 msgid "A system module cannot be switched off or removed."
-msgstr ""
+msgstr "ماژول سامانه را نمی‌توان غیرفعال کرد یا برداشت."
 
 #: modules/johncms/admin/templates/reaction-row.twig:12
 msgid "Quick"
-msgstr ""
+msgstr "سریع"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:29
 msgid "Members react to the posts with smilies, as in a messenger: one reaction each, a click on another replaces it."
-msgstr ""
+msgstr "اعضا مانند پیام‌رسان‌ها با شکلک به پست واکنش نشان می‌دهند. هر عضو یک واکنش دارد و انتخاب شکلک دیگری آن را جایگزین می‌کند."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:44
 msgid "Reactions are on"
-msgstr ""
+msgstr "واکنش‌ها فعال‌اند"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:46
 msgid "Switched off, they are not shown and cannot be put; those already put are kept."
-msgstr ""
+msgstr "اگر واکنش‌ها غیرفعال شوند، نمایش داده نمی‌شوند و نمی‌توان واکنش جدیدی افزود. واکنش‌های قبلی حفظ می‌شوند."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:49
 msgid "Different reactions on a post"
-msgstr ""
+msgstr "واکنش‌های متمایز در هر پست"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:51
 msgid "Once a post holds as many, members can only join one of them."
-msgstr ""
+msgstr "پس از رسیدن پست به این تعداد، اعضا فقط می‌توانند همان واکنش‌های موجود را انتخاب کنند."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:54
 msgid "Shown before \"+N\""
-msgstr ""
+msgstr "تعداد نمایش پیش از «+N»"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:56
 msgid "The rarer reactions of a post fold into a button that shows them."
-msgstr ""
+msgstr "واکنش‌های کم‌تکرار پشت دکمه‌ای قرار می‌گیرند که با زدن آن نمایش داده می‌شوند."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:64
 #: modules/johncms/admin/templates/reaction-settings.twig:71
 msgid "The set of reactions"
-msgstr ""
+msgstr "مجموعهٔ واکنش‌ها"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:68
 msgid "The picker offers them in this order. The first is the quick reaction: a double tap on a post puts it."
-msgstr ""
+msgstr "انتخابگر واکنش‌ها را به همین ترتیب نشان می‌دهد. اولین مورد واکنش سریع است و با دو بار زدن روی پست ثبت می‌شود."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:69
 msgid "At most %d."
-msgstr ""
+msgstr "حداکثر %d."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:76
 msgid "No reactions are chosen: members cannot react."
-msgstr ""
+msgstr "واکنشی انتخاب نشده است و اعضا نمی‌توانند واکنش نشان دهند."
 
 #: modules/johncms/admin/templates/reaction-settings.twig:80
 msgid "Add a smiley"
-msgstr ""
+msgstr "افزودن شکلک"
 
 #: modules/johncms/admin/templates/reaction-settings.twig:81
 msgid "Search by code"
-msgstr ""
+msgstr "جستجو بر اساس کد"
 
 #: modules/johncms/admin/templates/role-form.twig:27
 msgid "Back"
-msgstr ""
+msgstr "بازگشت"
 
 #: modules/johncms/admin/templates/role-form.twig:36
 msgid "Main"
-msgstr ""
+msgstr "اصلی"
 
 #: modules/johncms/admin/templates/role-form.twig:40
 #: modules/johncms/admin/templates/role-form.twig:63
 msgid "Role name"
-msgstr ""
+msgstr "نام نقش"
 
 #: modules/johncms/admin/templates/role-form.twig:41
 #: modules/johncms/admin/templates/role-form.twig:52
 msgid "Identifier"
-msgstr ""
+msgstr "شناسه"
 
 #: modules/johncms/admin/templates/role-form.twig:42
 #: modules/johncms/admin/templates/role-form.twig:68
 #: modules/johncms/admin/templates/roles.twig:30
 #: modules/johncms/admin/templates/user-roles.twig:36
 msgid "Level"
-msgstr ""
+msgstr "سطح"
 
 #: modules/johncms/admin/templates/role-form.twig:46
 msgid "This is a built-in role: its name and its level are fixed, because the code refers to them. What it may do is yours to change."
-msgstr ""
+msgstr "این نقش داخلی است. نام و سطح آن ثابت‌اند، چون کد به آن‌ها ارجاع می‌دهد. می‌توانید مجوزهای آن را تغییر دهید."
 
 #: modules/johncms/admin/templates/role-form.twig:56
 #: modules/johncms/admin/templates/role-form.twig:59
 msgid "Used in code and cannot be changed later, for example: news-editor"
-msgstr ""
+msgstr "در کد استفاده می‌شود و بعداً تغییرپذیر نیست، مانند news-editor"
 
 #: modules/johncms/admin/templates/role-form.twig:71
 msgid "Who outranks whom. A role cannot be placed above your own."
-msgstr ""
+msgstr "ترتیب سلسله‌مراتبی نقش‌ها. نمی‌توانید نقشی را بالاتر از نقش خود قرار دهید."
 
 #: modules/johncms/admin/templates/role-form.twig:82
 #: modules/johncms/admin/templates/roles.twig:31
 msgid "Permissions"
-msgstr ""
+msgstr "مجوزها"
 
 #: modules/johncms/admin/templates/role-form.twig:90
 msgid "A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel."
-msgstr ""
+msgstr "نقشی در این سطح، صرف‌نظر از موارد علامت‌خورده، دسترسی کامل دارد و مجوزهایش در فهرست نمایش داده نمی‌شوند. به این ترتیب دسترسی سایت به پنل مدیریت خودش قطع نمی‌شود."
 
 #: modules/johncms/admin/templates/role-form.twig:125
 msgid "The role also carries permissions no installed module declares. They are kept as they are:"
-msgstr ""
+msgstr "این نقش مجوزهایی هم دارد که هیچ ماژول نصب‌شده‌ای آن‌ها را تعریف نکرده است. این مجوزها حفظ می‌شوند:"
 
 #: modules/johncms/admin/templates/roles.twig:21
 msgid "A role carries the permissions the code checks. The \"Guest\" role decides what the site shows without signing in, and \"User\" applies to everybody who is signed in."
-msgstr ""
+msgstr "هر نقش مجموعه‌ای از مجوزهایی است که کد بررسی می‌کند. نقش «مهمان» تعیین می‌کند چه چیزهایی بدون ورود نمایش داده شود و نقش «کاربر» برای همهٔ افراد واردشده اعمال می‌شود."
 
 #: modules/johncms/admin/templates/roles.twig:32
 msgid "Accounts"
-msgstr ""
+msgstr "حساب‌ها"
 
 #: modules/johncms/admin/templates/roles.twig:47
 msgid "Full access"
-msgstr ""
+msgstr "دسترسی کامل"
 
 #: modules/johncms/admin/templates/roles.twig:50
 msgid "Built-in"
-msgstr ""
+msgstr "داخلی"
 
 #: modules/johncms/admin/templates/roles.twig:58
 msgid "all"
-msgstr ""
+msgstr "همه"
 
 #: modules/johncms/admin/templates/roles.twig:79
 #: modules/johncms/admin/templates/roles.twig:81
 #: modules/johncms/admin/templates/user-roles.twig:65
 #: modules/johncms/admin/templates/user-roles.twig:67
 msgid "This role stands above your own"
-msgstr ""
+msgstr "این نقش بالاتر از نقش شماست"
 
 #: modules/johncms/admin/templates/settings.twig:45
 #: modules/johncms/admin/templates/user/edit.twig:78
 #: modules/johncms/admin/templates/user/view.twig:116
 msgid "Site"
-msgstr ""
+msgstr "وب‌سایت"
 
 #: modules/johncms/admin/templates/settings.twig:49
 msgid "Address of the site"
-msgstr ""
+msgstr "نشانی سایت"
 
 #: modules/johncms/admin/templates/settings.twig:51
 msgid "Without the slash at the end."
-msgstr ""
+msgstr "بدون خط مورب پایانی."
 
 #: modules/johncms/admin/templates/settings.twig:54
 msgid "Theme"
-msgstr ""
+msgstr "پوسته"
 
 #: modules/johncms/admin/templates/settings.twig:62
 msgid "Site Email"
-msgstr ""
+msgstr "ایمیل سایت"
 
 #: modules/johncms/admin/templates/settings.twig:64
 msgid "The letters of the site are sent from it, and the messages of the feedback form come to it unless the contacts set another address."
-msgstr ""
+msgstr "ایمیل‌های سایت از این نشانی ارسال می‌شوند و پیام‌های فرم تماس به همین نشانی می‌رسند، مگر آنکه در اطلاعات تماس نشانی دیگری تعیین شده باشد."
 
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
-msgstr ""
+msgstr "اعلام حق نشر سایت"
 
 #: modules/johncms/admin/templates/settings.twig:71
 msgid "Logo"
-msgstr ""
+msgstr "نشان"
 
 #: modules/johncms/admin/templates/settings.twig:82
 msgid "Shown in the header instead of the first letter of the site name. A square picture: PNG, JPEG, WebP or GIF, up to %d MB."
-msgstr ""
+msgstr "به‌جای اولین حرف نام سایت در سربرگ نمایش داده می‌شود. تصویر مربع از نوع PNG، JPEG، WebP یا GIF، حداکثر %d مگابایت."
 
 #: modules/johncms/admin/templates/settings.twig:84
 msgid "Remove the logo"
-msgstr ""
+msgstr "برداشتن نشان"
 
 #: modules/johncms/admin/templates/settings.twig:90
 msgid "Homepage welcome text"
-msgstr ""
+msgstr "متن خوشامدگویی صفحهٔ اصلی"
 
 #: modules/johncms/admin/templates/settings.twig:92
 msgid "Optional plain text below the site name on the homepage. Independent of the search engine description."
-msgstr ""
+msgstr "متن سادهٔ اختیاری زیر نام سایت در صفحهٔ اصلی. مستقل از توضیحات موتورهای جستجو است."
 
 #: modules/johncms/admin/templates/settings.twig:99
 msgid "Search engines"
-msgstr ""
+msgstr "موتورهای جستجو"
 
 #: modules/johncms/admin/templates/settings.twig:107
 msgid "Keywords"
-msgstr ""
+msgstr "کلیدواژه‌ها"
 
 #: modules/johncms/admin/templates/settings.twig:111
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:25
 msgid "Description"
-msgstr ""
+msgstr "توضیحات"
 
 #: modules/johncms/admin/templates/settings.twig:114
 msgid "The title, keywords and description of the homepage."
-msgstr ""
+msgstr "عنوان، کلیدواژه‌ها و توضیحات صفحهٔ اصلی."
 
 #: modules/johncms/admin/templates/settings.twig:120
 msgid "Legal documents"
-msgstr ""
+msgstr "اسناد حقوقی"
 
 #: modules/johncms/admin/templates/settings.twig:124
 msgid "Privacy Policy"
-msgstr ""
+msgstr "سیاست حفظ حریم خصوصی"
 
 #: modules/johncms/admin/templates/settings.twig:125
 msgid "Terms of Use"
-msgstr ""
+msgstr "شرایط استفاده"
 
 #: modules/johncms/admin/templates/settings.twig:126
 msgid "Personal Data Processing Policy"
-msgstr ""
+msgstr "سیاست پردازش داده‌های شخصی"
 
 #: modules/johncms/admin/templates/settings.twig:127
 msgid "Cookie Policy"
-msgstr ""
+msgstr "سیاست کوکی‌ها"
 
 #: modules/johncms/admin/templates/settings.twig:134
 msgid "If the link is filled in, it will be displayed in the site footer."
-msgstr ""
+msgstr "اگر پیوند وارد شود، در پابرگ سایت نمایش داده می‌شود."
 
 #: modules/johncms/admin/templates/settings.twig:144
 msgid "E-mail is required for registration"
-msgstr ""
+msgstr "ایمیل برای ثبت‌نام الزامی است"
 
 #: modules/johncms/admin/templates/settings.twig:145
 msgid "Request a confirmation email to activate the user's account."
-msgstr ""
+msgstr "برای فعال‌سازی حساب کاربر، تأیید ایمیل درخواست شود."
 
 #: modules/johncms/admin/templates/settings.twig:146
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:2
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:4
 msgid "New accounts wait for confirmation"
-msgstr ""
+msgstr "حساب‌های جدید منتظر تأیید بمانند"
 
 #: modules/johncms/admin/templates/settings.twig:146
 msgid "An administrator lets every new account in by hand."
-msgstr ""
+msgstr "مدیر هر حساب جدید را به‌صورت دستی تأیید می‌کند."
 
 #: modules/johncms/admin/templates/settings.twig:153
 msgid "Comments in the library"
-msgstr ""
+msgstr "دیدگاه‌ها در کتابخانه"
 
 #: modules/johncms/admin/templates/settings.twig:154
 msgid "Comments in the albums"
-msgstr ""
+msgstr "دیدگاه‌ها در آلبوم‌ها"
 
 #: modules/johncms/admin/templates/settings.twig:155
 msgid "Who may open a module and write in it is set by the permissions of the roles."
-msgstr ""
+msgstr "مجوزهای نقش‌ها تعیین می‌کنند چه کسانی می‌توانند ماژول‌ها را باز کنند و در آن‌ها بنویسند."
 
 #: modules/johncms/admin/templates/settings.twig:162
 msgid "Time of the site"
-msgstr ""
+msgstr "ساعت سایت"
 
 #: modules/johncms/admin/templates/settings.twig:168
 msgid "Pick the time the site should show now. A member can set a shift of their own in the profile."
-msgstr ""
+msgstr "ساعتی را که سایت باید اکنون نشان دهد انتخاب کنید. اعضا می‌توانند اختلاف ساعت خودشان را در نمایه تنظیم کنند."
 
 #: modules/johncms/admin/templates/settings.twig:173
 msgid "Files"
-msgstr ""
+msgstr "فایل‌ها"
 
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
-msgstr ""
+msgstr "حداکثر حجم فایل"
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
-msgstr ""
+msgstr "برای بارگذاری‌های اعضا: فایل‌های بخش دانلودها، عکس‌های آلبوم و پیوست‌های انجمن."
 
 #: modules/johncms/admin/templates/settings.twig:184
 msgid "The server accepts files up to %s: a larger limit here does not help."
-msgstr ""
+msgstr "سرور فایل‌های تا %s را می‌پذیرد. مقدار بالاتر در اینجا تأثیری ندارد."
 
 #: modules/johncms/admin/templates/smilies.twig:17
 msgid "Catalogue on the site"
-msgstr ""
+msgstr "فهرست شکلک‌های سایت"
 
 #: modules/johncms/admin/templates/smilies.twig:21
 msgid "The list is built again when this page is opened; build it now if a picture does not show up."
-msgstr ""
+msgstr "با باز شدن صفحه فهرست دوباره ساخته می‌شود. اگر تصویری نمایش داده نمی‌شود، اکنون فهرست را بازسازی کنید."
 
 #: modules/johncms/admin/templates/smilies.twig:23
 msgid "Build the list again"
-msgstr ""
+msgstr "بازسازی فهرست"
 
 #: modules/johncms/admin/templates/smilies.twig:62
 msgid "How to add a smiley"
-msgstr ""
+msgstr "افزودن شکلک"
 
 #: modules/johncms/admin/templates/smilies.twig:65
 msgid "Put a picture (GIF, PNG or JPG) in one of the folders of %s. Its file name becomes the code. The site picks the new picture up when this page is opened."
-msgstr ""
+msgstr "تصویری (GIF، PNG یا JPG) در یکی از پوشه‌های %s قرار دهید. نام فایل کد شکلک می‌شود. سایت با باز شدن این صفحه، تصویر تازه را شناسایی می‌کند."
 
 #: modules/johncms/admin/templates/smilies.twig:67
 msgid "the simplest codes, without the closing colon: smile.gif is written :smile."
-msgstr ""
+msgstr "کدهای ساده، بدون دونقطهٔ پایانی. برای smile.gif بنویسید :smile."
 
 #: modules/johncms/admin/templates/smilies.twig:68
 msgid "only the staff may use them."
-msgstr ""
+msgstr "فقط اعضای تیم می‌توانند از آن‌ها استفاده کنند."
 
 #: modules/johncms/admin/templates/smilies.twig:69
 msgid "the categories of the catalogue; a code is written in Latin letters or in their Cyrillic spelling: kot.gif is :kot: and :кот:."
-msgstr ""
+msgstr "دسته‌های فهرست. کد با حروف لاتین یا املای سیریلیک نوشته می‌شود: برای kot.gif از :kot: یا :кот: استفاده کنید."
 
 #: modules/johncms/admin/templates/smilies.twig:77
 #: modules/johncms/admin/templates/user/edit.twig:86
 msgid "For the staff"
-msgstr ""
+msgstr "ویژهٔ تیم"
 
 #: modules/johncms/admin/templates/smilies.twig:77
 msgid "Simple"
-msgstr ""
+msgstr "ساده"
 
 #: modules/johncms/admin/templates/smilies.twig:83
 msgid "Categories of the catalogue"
-msgstr ""
+msgstr "دسته‌های فهرست"
 
 #: modules/johncms/admin/templates/smilies.twig:38
 msgid "The folder is empty."
-msgstr ""
+msgstr "پوشه خالی است."
 
 #: modules/johncms/admin/templates/smilies.twig:48
 msgid "Written as"
-msgstr ""
+msgstr "شیوهٔ نوشتن"
 
 #: modules/johncms/admin/templates/style-guide.twig:15
 msgid "Colors"
-msgstr ""
+msgstr "رنگ‌ها"
 
 #: modules/johncms/admin/templates/style-guide.twig:16
 msgid "Every color is a custom property. The light and the dark scheme differ only in their values, so a page painted with them needs nothing for the dark one."
-msgstr ""
+msgstr "هر رنگ یک ویژگی سفارشی است. پوسته‌های روشن و تیره فقط در مقدار این ویژگی‌ها فرق دارند. صفحه‌ای که از آن‌ها استفاده کند، خودکار با پوستهٔ تیره سازگار می‌شود."
 
 #: modules/johncms/admin/templates/style-guide.twig:21
 msgid "Type"
-msgstr ""
+msgstr "نوع"
 
 #: modules/johncms/admin/templates/style-guide.twig:22
 msgid "The system font of the device, and a monospaced one for code, identifiers and meta information."
-msgstr ""
+msgstr "قلم سامانهٔ دستگاه، به همراه قلم تک‌عرض برای کد، شناسه‌ها و فراداده."
 
 #: modules/johncms/admin/templates/style-guide.twig:27
 msgid "Icons"
-msgstr ""
+msgstr "آیکون‌ها"
 
 #: modules/johncms/admin/templates/style-guide.twig:28
 msgid "Lucide icons from the sprite of the panel. An icon takes the color of the text around it. Click one to copy its include."
-msgstr ""
+msgstr "آیکون‌های Lucide از مجموعهٔ یکپارچهٔ آیکون‌های پنل. هر آیکون رنگ متن پیرامونش را می‌گیرد. برای کپی دستور include روی آیکون بزنید."
 
 #: modules/johncms/admin/templates/style-guide.twig:33
 msgid "Buttons"
-msgstr ""
+msgstr "دکمه‌ها"
 
 #: modules/johncms/admin/templates/style-guide.twig:34
 msgid "One primary action per screen, secondary buttons for the rest, a danger button for what cannot be undone."
-msgstr ""
+msgstr "هر صفحه یک اقدام اصلی دارد. برای سایر اقدامات از دکمهٔ فرعی و برای اقدامات بازگشت‌ناپذیر از دکمهٔ هشدار استفاده کنید."
 
 #: modules/johncms/admin/templates/style-guide.twig:39
 msgid "Badges"
-msgstr ""
+msgstr "نشان‌ها"
 
 #: modules/johncms/admin/templates/style-guide.twig:40
 msgid "A solid badge counts something, a soft one tells a state."
-msgstr ""
+msgstr "نشان پُر تعداد را نمایش می‌دهد و نشان کم‌رنگ وضعیت را."
 
 #: modules/johncms/admin/templates/style-guide.twig:45
 msgid "Alerts"
-msgstr ""
+msgstr "هشدارها"
 
 #: modules/johncms/admin/templates/style-guide.twig:46
 msgid "A message about the page or the result of an action."
-msgstr ""
+msgstr "پیامی دربارهٔ صفحه یا نتیجهٔ یک اقدام."
 
 #: modules/johncms/admin/templates/style-guide.twig:51
 msgid "Cards"
-msgstr ""
+msgstr "کارت‌ها"
 
 #: modules/johncms/admin/templates/style-guide.twig:52
 msgid "A raised surface for a group of content. A table or a list put straight into a card runs to its edges."
-msgstr ""
+msgstr "سطحی برجسته برای گروهی از محتوا. جدول یا فهرستی که مستقیم در کارت قرار بگیرد تا لبه‌های آن امتداد دارد."
 
 #: modules/johncms/admin/templates/style-guide.twig:57
 msgid "Forms"
-msgstr ""
+msgstr "فرم‌ها"
 
 #: modules/johncms/admin/templates/style-guide.twig:58
 msgid "A label above every field, the help and the errors below it."
-msgstr ""
+msgstr "برچسب بالای هر فیلد و راهنما و خطاها زیر آن قرار می‌گیرند."
 
 #: modules/johncms/admin/templates/style-guide.twig:63
 msgid "Tables"
-msgstr ""
+msgstr "جدول‌ها"
 
 #: modules/johncms/admin/templates/style-guide.twig:64
 msgid "Records are listed in a table inside a card, with the pagination in its footer."
-msgstr ""
+msgstr "رکوردها در جدولی داخل کارت فهرست می‌شوند و صفحه‌بندی در پابرگ آن قرار می‌گیرد."
 
 #: modules/johncms/admin/templates/style-guide.twig:69
 msgid "Navigation"
-msgstr ""
+msgstr "پیمایش"
 
 #: modules/johncms/admin/templates/style-guide.twig:70
 msgid "Tabs switch between the views of one page, pills filter a list."
-msgstr ""
+msgstr "زبانه‌ها نماهای یک صفحه را تغییر می‌دهند و دکمه‌های کپسولی فهرست را فیلتر می‌کنند."
 
 #: modules/johncms/admin/templates/style-guide.twig:75
 msgid "Menus and dialogs"
-msgstr ""
+msgstr "منوها و پنجره‌های گفتگو"
 
 #: modules/johncms/admin/templates/style-guide.twig:76
 msgid "Both open above the page and are Bootstrap components, driven by its data attributes. A dialog with content from the server opens from a link with data-admin-modal and is a page of its own without the script."
-msgstr ""
+msgstr "هر دو به‌عنوان مؤلفه‌های Bootstrap با ویژگی‌های داده‌ای آن، روی صفحه باز می‌شوند. پنجره‌ای که محتوایش از سرور می‌آید با پیوند دارای data-admin-modal باز می‌شود. بدون اسکریپت، پیوند صفحهٔ مستقلی باز می‌کند."
 
 #: modules/johncms/admin/templates/style-guide.twig:81
 msgid "Lists of records"
-msgstr ""
+msgstr "فهرست رکوردها"
 
 #: modules/johncms/admin/templates/style-guide.twig:82
 msgid "What a list of the panel is built from. Put the regions of the list into data-live-list and it follows its search and filters without reloading the page: see src/admin/js/live-list.ts."
-msgstr ""
+msgstr "اجزای فهرست پنل. ناحیه‌های فهرست را داخل data-live-list بگذارید تا جستجو و فیلترها بدون تازه‌سازی صفحه اعمال شوند. به src/admin/js/live-list.ts مراجعه کنید."
 
 #: modules/johncms/admin/templates/style-guide.twig:87
 msgid "Lists and progress"
-msgstr ""
+msgstr "فهرست‌ها و پیشرفت"
 
 #: modules/johncms/admin/templates/style-guide.twig:88
 msgid "A list of links or settings, and how far a long task has gone."
-msgstr ""
+msgstr "فهرستی از پیوندها یا تنظیمات، و نمایش میزان پیشرفت وظیفه‌ای طولانی."
 
 #: modules/johncms/admin/templates/style-guide.twig:93
 msgid "The page"
-msgstr ""
+msgstr "صفحه"
 
 #: modules/johncms/admin/templates/style-guide.twig:94
 msgid "Cards, panels, menus"
-msgstr ""
+msgstr "کارت‌ها، پنل‌ها و منوها"
 
 #: modules/johncms/admin/templates/style-guide.twig:95
 msgid "A raised surface under the pointer"
-msgstr ""
+msgstr "سطح برجسته زیر نشانگر"
 
 #: modules/johncms/admin/templates/style-guide.twig:96
 msgid "Fields, code, sunken blocks"
-msgstr ""
+msgstr "فیلدها، کد و بلوک‌های فرورفته"
 
 #: modules/johncms/admin/templates/style-guide.twig:97
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/editor.twig:8
 msgid "Text"
-msgstr ""
+msgstr "متن"
 
 #: modules/johncms/admin/templates/style-guide.twig:98
 msgid "Secondary text"
-msgstr ""
+msgstr "متن فرعی"
 
 #: modules/johncms/admin/templates/style-guide.twig:99
 msgid "Labels, meta information, placeholders"
-msgstr ""
+msgstr "برچسب‌ها، فراداده و متن‌های راهنمای فیلد"
 
 #: modules/johncms/admin/templates/style-guide.twig:100
 msgid "Hairlines and frames"
-msgstr ""
+msgstr "خط‌های باریک و حاشیه‌ها"
 
 #: modules/johncms/admin/templates/style-guide.twig:101
 msgid "A frame under the pointer, a menu"
-msgstr ""
+msgstr "حاشیه زیر نشانگر و حاشیهٔ منو"
 
 #: modules/johncms/admin/templates/style-guide.twig:102
 msgid "Main actions, links, focus"
-msgstr ""
+msgstr "اقدامات اصلی، پیوندها و تمرکز"
 
 #: modules/johncms/admin/templates/style-guide.twig:103
 msgid "A tint of the accent"
-msgstr ""
+msgstr "طیف روشن رنگ تأکیدی"
 
 #: modules/johncms/admin/templates/style-guide.twig:104
 msgid "Text on the accent"
-msgstr ""
+msgstr "متن روی رنگ تأکیدی"
 
 #: modules/johncms/admin/templates/style-guide.twig:105
 msgid "Errors and deletion"
-msgstr ""
+msgstr "خطاها و حذف"
 
 #: modules/johncms/admin/templates/style-guide.twig:106
 msgid "Warnings, what is waiting"
-msgstr ""
+msgstr "هشدارها و موارد در انتظار"
 
 #: modules/johncms/admin/templates/style-guide.twig:107
 msgid "Neutral notices"
-msgstr ""
+msgstr "اعلان‌های خنثی"
 
 #: modules/johncms/admin/templates/style-guide.twig:111
 msgid "Contents"
-msgstr ""
+msgstr "محتوا"
 
 #: modules/johncms/admin/templates/style-guide.twig:147
 msgid "Copy the include"
-msgstr ""
+msgstr "کپی دستور include"
 
 #: modules/johncms/admin/templates/style-guide.twig:148
 msgid "Copied"
-msgstr ""
+msgstr "کپی شد"
 
 #: modules/johncms/admin/templates/style-guide.twig:149
 msgid "Error"
-msgstr ""
+msgstr "خطا"
 
 #: modules/johncms/admin/templates/style-guide/example.twig:13
 msgid "Markup"
-msgstr ""
+msgstr "نشانه‌گذاری"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:4
 #: modules/johncms/admin/templates/style-guide/examples/icon.twig:5
 #: modules/johncms/admin/templates/system-check.twig:15
 msgid "Warning"
-msgstr ""
+msgstr "هشدار"
 
 #: modules/johncms/admin/templates/style-guide/examples/alerts.twig:5
 #: modules/johncms/admin/templates/style-guide/examples/toasts.twig:5
 msgid "The cache has not been cleared for a long time."
-msgstr ""
+msgstr "مدت زیادی است که حافظهٔ نهان پاک نشده است."
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:8
 msgid "Published"
-msgstr ""
+msgstr "منتشرشده"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:9
 msgid "Scheduled"
-msgstr ""
+msgstr "زمان‌بندی‌شده"
 
 #: modules/johncms/admin/templates/style-guide/examples/badges.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:44
 msgid "Draft"
-msgstr ""
+msgstr "پیش‌نویس"
 
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:10
 msgid "Add"
-msgstr ""
+msgstr "افزودن"
 
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/type.twig:6
 msgid "The text of a page: a description, a hint, a paragraph of help. 14px, the system font of the device."
-msgstr ""
+msgstr "متن صفحه، مانند توضیح، راهنمای کوتاه یا یک بند راهنما. قلم سامانهٔ دستگاه با اندازهٔ 14px."
 
 #: modules/johncms/admin/templates/style-guide/examples/dialog.twig:10
 #: modules/johncms/admin/templates/users/delete-dialog.twig:35
 msgid "The account is deleted for good. This cannot be undone."
-msgstr ""
+msgstr "حساب برای همیشه حذف می‌شود. این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:39
 #: modules/johncms/admin/templates/user/view.twig:97
 msgid "Email"
-msgstr ""
+msgstr "ایمیل"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:6
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:9
 #: modules/johncms/admin/templates/user/view.twig:97
 #: modules/johncms/admin/templates/users/results.twig:47
 msgid "hidden"
-msgstr ""
+msgstr "پنهان"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:53
 #: modules/johncms/admin/templates/user/view.twig:112
 msgid "City, Country"
-msgstr ""
+msgstr "شهر، کشور"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:3
 #: modules/johncms/admin/templates/style-guide/examples/table.twig:11
 #: modules/johncms/admin/templates/user/edit.twig:27
 msgid "Nickname"
-msgstr ""
+msgstr "نام مستعار"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:9
 msgid "Nobody but the administration sees it."
-msgstr ""
+msgstr "فقط تیم مدیریت آن را می‌بیند."
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:15
 #: modules/johncms/admin/templates/style-guide/examples/user-cell.twig:7
 msgid "Moderator"
-msgstr ""
+msgstr "ناظر"
 
 #: modules/johncms/admin/templates/style-guide/examples/form-fields.twig:22
 msgid "Fill in the title"
-msgstr ""
+msgstr "عنوان را وارد کنید"
 
 #: modules/johncms/admin/templates/style-guide/examples/input-group.twig:13
 #: modules/johncms/admin/templates/style-guide/examples/progress.twig:1
 msgid "Total"
-msgstr ""
+msgstr "مجموع"
 
 #: modules/johncms/admin/templates/style-guide/examples/modal.twig:13
 msgid "The account and everything it wrote will be removed. This cannot be undone."
-msgstr ""
+msgstr "حساب و همهٔ نوشته‌های آن حذف می‌شوند. این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/admin/templates/style-guide/examples/stat-cards.twig:2
 #: modules/johncms/admin/templates/users.twig:26
 msgid "All accounts"
-msgstr ""
+msgstr "همهٔ حساب‌ها"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:6
 #: modules/johncms/admin/templates/users.twig:39
 msgid "Search users"
-msgstr ""
+msgstr "جستجوی کاربران"
 
 #: modules/johncms/admin/templates/style-guide/examples/toolbar.twig:7
 #: modules/johncms/admin/templates/users.twig:40
 msgid "Nickname, e-mail, ID or IP"
-msgstr ""
+msgstr "نام مستعار، ایمیل، شناسه یا نشانی IP"
 
 #: modules/johncms/admin/templates/system-check.twig:52
 msgid "Checked at %s · PHP %s"
-msgstr ""
+msgstr "زمان بررسی: %s · PHP %s"
 
 #: modules/johncms/admin/templates/system-check.twig:57
 msgid "Check cache and storage"
-msgstr ""
+msgstr "بررسی حافظهٔ نهان و فضای ذخیره‌سازی"
 
 #: modules/johncms/admin/templates/system-check.twig:58
 msgid "Test reading and writing with temporary data, then remove it. This may take a few seconds."
-msgstr ""
+msgstr "خواندن و نوشتن با داده‌های موقت آزمایش می‌شود و سپس داده‌ها پاک می‌شوند. ممکن است چند ثانیه طول بکشد."
 
 #: modules/johncms/admin/templates/system-check.twig:64
 msgid "Some required checks failed: the site may not work correctly until they are fixed."
-msgstr ""
+msgstr "بعضی از بررسی‌های الزامی ناموفق بودند. سایت ممکن است تا برطرف‌شدن مشکلات درست کار نکند."
 
 #: modules/johncms/admin/templates/system-check.twig:69
 msgid "No critical problems were found. Review the recommendations below."
-msgstr ""
+msgstr "مشکل حیاتی پیدا نشد. پیشنهادهای زیر را بررسی کنید."
 
 #: modules/johncms/admin/templates/system-check.twig:74
 msgid "The completed checks found no critical problems or warnings."
-msgstr ""
+msgstr "بررسی‌های انجام‌شده هیچ مشکل حیاتی یا هشداری پیدا نکردند."
 
 #: modules/johncms/admin/templates/system-check.twig:80
 msgid "The diagnosis is incomplete: some checks could not run. Review their results and check the application log."
-msgstr ""
+msgstr "تشخیص کامل نیست و بعضی از بررسی‌ها اجرا نشدند. نتیجه‌ها و گزارش برنامه را بررسی کنید."
 
 #: modules/johncms/admin/templates/system-check.twig:13
 msgid "Passed"
-msgstr ""
+msgstr "موفق"
 
 #: modules/johncms/admin/templates/system-check.twig:14
 msgid "Critical"
-msgstr ""
+msgstr "حیاتی"
 
 #: modules/johncms/admin/templates/system-check.twig:16
 msgid "Information"
-msgstr ""
+msgstr "اطلاعات"
 
 #: modules/johncms/admin/templates/system-check.twig:17
 msgid "Skipped"
-msgstr ""
+msgstr "اجرا نشد"
 
 #: modules/johncms/admin/templates/system-check.twig:18
 msgid "Could not check"
-msgstr ""
+msgstr "بررسی ممکن نشد"
 
 #: modules/johncms/admin/templates/system-check.twig:40
 msgid "Documentation"
-msgstr ""
+msgstr "مستندات"
 
 #: modules/johncms/admin/templates/user-roles.twig:24
 msgid "What each role may do"
-msgstr ""
+msgstr "مجوزهای هر نقش"
 
 #: modules/johncms/admin/templates/user-roles.twig:28
 msgid "Everybody signed in holds the \"%s\" role; it is not given out."
-msgstr ""
+msgstr "هر کسی که وارد شده است، خودکار نقش «%s» را دارد. این نقش دستی اعطا نمی‌شود."
 
 #: modules/johncms/admin/templates/user-roles.twig:37
 #: modules/johncms/admin/templates/user-roles.twig:63
 msgid "Valid until"
-msgstr ""
+msgstr "معتبر تا"
 
 #: modules/johncms/admin/templates/user-roles.twig:52
 msgid "Expired"
-msgstr ""
+msgstr "منقضی‌شده"
 
 #: modules/johncms/admin/templates/user-roles.twig:77
 msgid "Leave the date empty to grant the role without an end date."
-msgstr ""
+msgstr "برای اعطای نقش بدون تاریخ پایان، فیلد تاریخ را خالی بگذارید."
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:33
 msgid "What it takes away"
-msgstr ""
+msgstr "دسترسی‌هایی که گرفته می‌شوند"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:44
 #: modules/johncms/admin/templates/user/ban-dialog.twig:47
 msgid "How long"
-msgstr ""
+msgstr "مدت"
 
 #: modules/johncms/admin/templates/user/ban-dialog.twig:50
 msgid "Counted in"
-msgstr ""
+msgstr "واحد شمارش"
 
 #: modules/johncms/admin/templates/user/bans.twig:35
 msgid "No bans yet"
-msgstr ""
+msgstr "هنوز مسدودیتی ثبت نشده است"
 
 #: modules/johncms/admin/templates/user/bans.twig:44
 msgid "Length"
-msgstr ""
+msgstr "مدت"
 
 #: modules/johncms/admin/templates/user/edit.twig:24
 #: modules/johncms/admin/templates/user/view.twig:93
 msgid "Account"
-msgstr ""
+msgstr "حساب کاربری"
 
 #: modules/johncms/admin/templates/user/edit.twig:29
 #: modules/johncms/admin/templates/user/view.twig:110
 msgid "Gender"
-msgstr ""
+msgstr "جنسیت"
 
 #: modules/johncms/admin/templates/user/edit.twig:31
 msgid "Not specified"
-msgstr ""
+msgstr "مشخص نشده"
 
 #: modules/johncms/admin/templates/user/edit.twig:43
 msgid "Show the e-mail to everyone"
-msgstr ""
+msgstr "نمایش ایمیل به همه"
 
 #: modules/johncms/admin/templates/user/edit.twig:55
 #: modules/johncms/admin/templates/user/view.twig:111
 msgid "Birthday"
-msgstr ""
+msgstr "زادروز"
 
 #: modules/johncms/admin/templates/user/edit.twig:58
 msgid "Month"
-msgstr ""
+msgstr "ماه"
 
 #: modules/johncms/admin/templates/user/edit.twig:59
 msgid "Year"
-msgstr ""
+msgstr "سال"
 
 #: modules/johncms/admin/templates/user/edit.twig:62
 msgid "A birthday needs the day, the month and the year"
-msgstr ""
+msgstr "روز، ماه و سال تولد را وارد کنید"
 
 #: modules/johncms/admin/templates/user/edit.twig:67
 #: modules/johncms/admin/templates/user/view.twig:117
 msgid "About"
-msgstr ""
+msgstr "درباره"
 
 #: modules/johncms/admin/templates/user/edit.twig:77
 #: modules/johncms/admin/templates/user/view.twig:113
 msgid "Phone number"
-msgstr ""
+msgstr "شمارهٔ تلفن"
 
 #: modules/johncms/admin/templates/user/edit.twig:91
 msgid "Nobody may vote for the karma of the account"
-msgstr ""
+msgstr "هیچ‌کس نمی‌تواند به کارمای این حساب رأی بدهد"
 
 #: modules/johncms/admin/templates/user/edit.twig:96
 #: modules/johncms/admin/templates/user/view.twig:199
 msgid "Admin Notes"
-msgstr ""
+msgstr "یادداشت‌های مدیریت"
 
 #: modules/johncms/admin/templates/user/edit.twig:98
 msgid "Seen only by the staff who may read the notes."
-msgstr ""
+msgstr "فقط اعضای تیم که اجازهٔ خواندن یادداشت‌ها را دارند می‌بینند."
 
 #: modules/johncms/admin/templates/user/password.twig:14
 #: modules/johncms/admin/templates/user/password.twig:17
 msgid "New password"
-msgstr ""
+msgstr "گذرواژهٔ جدید"
 
 #: modules/johncms/admin/templates/user/password.twig:20
 msgid "At least 6 characters."
-msgstr ""
+msgstr "دست‌کم 6 نویسه."
 
 #: modules/johncms/admin/templates/user/password.twig:23
 msgid "Repeat the password"
-msgstr ""
+msgstr "تکرار گذرواژه"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign out on my other devices"
-msgstr ""
+msgstr "بستن نشست‌های من در دستگاه‌های دیگر"
 
 #: modules/johncms/admin/templates/user/password.twig:29
 msgid "Sign the account out on every device"
-msgstr ""
+msgstr "بستن نشست حساب در همهٔ دستگاه‌ها"
 
 #: modules/johncms/admin/templates/user/password.twig:34
 msgid "Change the password"
-msgstr ""
+msgstr "تغییر گذرواژه"
 
 #: modules/johncms/admin/templates/user/sessions.twig:14
 msgid "Active sessions"
-msgstr ""
+msgstr "نشست‌های فعال"
 
 #: modules/johncms/admin/templates/user/sessions.twig:18
 msgid "Close all sessions"
-msgstr ""
+msgstr "بستن همهٔ نشست‌ها"
 
 #: modules/johncms/admin/templates/user/sessions.twig:23
 msgid "The account is not signed in anywhere"
-msgstr ""
+msgstr "این حساب هیچ نشست فعالی ندارد"
 
 #: modules/johncms/admin/templates/user/sessions.twig:29
 msgid "Device"
-msgstr ""
+msgstr "دستگاه"
 
 #: modules/johncms/admin/templates/user/sessions.twig:30
 msgid "Sign-in method"
-msgstr ""
+msgstr "روش ورود"
 
 #: modules/johncms/admin/templates/user/sessions.twig:31
 msgid "Signed in"
-msgstr ""
+msgstr "زمان ورود"
 
 #: modules/johncms/admin/templates/user/sessions.twig:32
 msgid "Last activity"
-msgstr ""
+msgstr "آخرین فعالیت"
 
 #: modules/johncms/admin/templates/user/sessions.twig:33
 msgid "Expires"
-msgstr ""
+msgstr "انقضا"
 
 #: modules/johncms/admin/templates/user/sessions.twig:41
 msgid "Unknown device"
-msgstr ""
+msgstr "دستگاه ناشناس"
 
 #: modules/johncms/admin/templates/user/sessions.twig:43
 msgid "This device"
-msgstr ""
+msgstr "این دستگاه"
 
 #: modules/johncms/admin/templates/user/sessions.twig:54
 #: modules/johncms/admin/templates/user/sessions.twig:56
 msgid "opened by %s"
-msgstr ""
+msgstr "بازشده توسط %s"
 
 #: modules/johncms/admin/templates/user/sessions.twig:66
 msgid "remembered"
-msgstr ""
+msgstr "با گزینهٔ «مرا به خاطر بسپار»"
 
 #: modules/johncms/admin/templates/user/sessions.twig:73
 msgctxt "session"
 msgid "End"
-msgstr ""
+msgstr "بستن نشست"
 
 #: modules/johncms/admin/templates/user/view.twig:33
 #: modules/johncms/admin/templates/users/results.twig:69
 msgid "Active"
-msgstr ""
+msgstr "فعال"
 
 #: modules/johncms/admin/templates/user/view.twig:54
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "Guestbook"
-msgstr ""
+msgstr "دفتر مهمانان"
 
 #: modules/johncms/admin/templates/user/view.twig:61
 msgid "off"
-msgstr ""
+msgstr "غیرفعال"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History: %s"
-msgstr ""
+msgstr "سابقه: %s"
 
 #: modules/johncms/admin/templates/user/view.twig:71
 msgid "History"
-msgstr ""
+msgstr "سابقه"
 
 #: modules/johncms/admin/templates/user/view.twig:76
 msgid "No bans in force"
-msgstr ""
+msgstr "مسدودیت فعالی وجود ندارد"
 
 #: modules/johncms/admin/templates/user/view.twig:98
 msgid "approved by %s"
-msgstr ""
+msgstr "تأییدشده توسط %s"
 
 #: modules/johncms/admin/templates/user/view.twig:99
 msgid "Registered via"
-msgstr ""
+msgstr "ثبت‌نام از طریق"
 
 #: modules/johncms/admin/templates/user/view.twig:100
 msgid "Time on the site"
-msgstr ""
+msgstr "مدت حضور در سایت"
 
 #: modules/johncms/admin/templates/user/view.twig:118
 msgid "The user has not told anything about themselves"
-msgstr ""
+msgstr "کاربر توضیحی دربارهٔ خودش ننوشته است"
 
 #: modules/johncms/admin/templates/user/view.twig:123
 msgid "Linked accounts"
-msgstr ""
+msgstr "حساب‌های پیوندخورده"
 
 #: modules/johncms/admin/templates/user/view.twig:125
 msgid "No services are linked"
-msgstr ""
+msgstr "هیچ سرویسی پیوند نخورده است"
 
 #: modules/johncms/admin/templates/user/view.twig:130
 msgid "Service"
-msgstr ""
+msgstr "سرویس"
 
 #: modules/johncms/admin/templates/user/view.twig:131
 msgid "Account in the service"
-msgstr ""
+msgstr "حساب کاربری در سرویس"
 
 #: modules/johncms/admin/templates/user/view.twig:132
 msgid "Linked"
-msgstr ""
+msgstr "پیوندخورده"
 
 #: modules/johncms/admin/templates/user/view.twig:133
 msgid "Last sign-in"
-msgstr ""
+msgstr "آخرین ورود"
 
 #: modules/johncms/admin/templates/user/view.twig:157
 msgid "Where from"
-msgstr ""
+msgstr "مبدأ"
 
 #: modules/johncms/admin/templates/user/view.twig:161
 #: modules/johncms/admin/templates/user/view.twig:176
 msgid "Through a proxy"
-msgstr ""
+msgstr "از طریق پراکسی"
 
 #: modules/johncms/admin/templates/user/view.twig:167
 msgid "Others from this address"
-msgstr ""
+msgstr "دیگر حساب‌ها از این نشانی"
 
 #: modules/johncms/admin/templates/user/view.twig:175
 msgid "Earlier addresses"
-msgstr ""
+msgstr "نشانی‌های قبلی"
 
 #: modules/johncms/admin/templates/user/view.twig:177
 msgid "Date"
-msgstr ""
+msgstr "تاریخ"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:15
 msgid "The cleanup removes the accounts that were registered long ago, have not been seen for months and left next to nothing on the site."
-msgstr ""
+msgstr "پاک‌سازی حساب‌هایی را حذف می‌کند که مدت‌ها پیش ثبت‌نام کرده‌اند، چند ماه است بازنگشته‌اند و تقریباً هیچ فعالیتی در سایت نداشته‌اند."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:23
 msgid "Who is removed"
-msgstr ""
+msgstr "حساب‌های مشمول حذف"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 msgid "more than 6 months ago"
-msgstr ""
+msgstr "بیش از 6 ماه پیش"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "more than 5 months ago"
-msgstr ""
+msgstr "بیش از 5 ماه پیش"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 msgid "no posts"
-msgstr ""
+msgstr "بدون پست"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:30
 msgid "fewer than 10 posts"
-msgstr ""
+msgstr "کمتر از 10 پست"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:31
 msgid "fewer than 10"
-msgstr ""
+msgstr "کمتر از 10"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:36
 msgid "An account holding a role is staff and is never removed, however quiet."
-msgstr ""
+msgstr "حساب دارای نقش بخشی از تیم است و هرچقدر کم‌فعال باشد، در پاک‌سازی حذف نمی‌شود."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:43
 msgid "What goes with them"
-msgstr ""
+msgstr "داده‌های حذف‌شده همراه حساب"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:48
 msgid "The account, its bans and the history of its addresses"
-msgstr ""
+msgstr "حساب، مسدودیت‌های آن و سابقهٔ نشانی‌ها"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:49
 msgid "The photo album with its files"
-msgstr ""
+msgstr "آلبوم عکس همراه با فایل‌هایش"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:50
 msgid "The guestbook of the account"
-msgstr ""
+msgstr "دفتر مهمانان حساب"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:51
 msgid "Personal messages and contacts"
-msgstr ""
+msgstr "پیام‌های خصوصی و مخاطبان"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:52
 msgid "The karma votes about the account"
-msgstr ""
+msgstr "رأی‌های کارمای مربوط به حساب"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:53
 msgid "Its comments and guestbook posts"
-msgstr ""
+msgstr "دیدگاه‌ها و پیام‌های دفتر مهمانان"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:54
 msgid "The marks of what it has read in the forum"
-msgstr ""
+msgstr "علامت‌های خوانده‌شده در انجمن"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:67
 msgid "To be removed"
-msgstr ""
+msgstr "در صف حذف"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:71
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:18
 msgid "The accounts are deleted for good. This cannot be undone."
-msgstr ""
+msgstr "حساب‌ها برای همیشه حذف می‌شوند. این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/admin/templates/users-cleanup.twig:80
 msgid "Nothing to clean up"
-msgstr ""
+msgstr "چیزی برای پاک‌سازی وجود ندارد"
 
 #: modules/johncms/admin/templates/users-cleanup.twig:81
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:20
 msgid "No account meets the conditions now."
-msgstr ""
+msgstr "در حال حاضر هیچ حسابی مشمول شرایط نیست."
 
 #: modules/johncms/admin/templates/users.twig:28
 msgid "Registered today"
-msgstr ""
+msgstr "ثبت‌نام‌شده در امروز"
 
 #: modules/johncms/admin/templates/users/cleanup-dialog.twig:17
 msgid "%d account is removed together with everything it left on the site."
 msgid_plural "%d accounts are removed together with everything they left on the site."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d حساب همراه با همهٔ داده‌هایی که در سایت داشته حذف می‌شود."
+msgstr[1] "%d حساب همراه با همهٔ داده‌هایی که در سایت داشته‌اند حذف می‌شوند."
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:37
 msgid "Also hide what the user wrote"
-msgstr ""
+msgstr "نوشته‌های کاربر هم پنهان شوند"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:50
 msgid "All threads and posts created by the user go in the hidden state"
-msgstr ""
+msgstr "همهٔ موضوع‌ها و پست‌های ساخته‌شده توسط کاربر پنهان می‌شوند"
 
 #: modules/johncms/admin/templates/users/results.twig:58
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d پیام"
+msgstr[1] "%d پیام"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"
-msgstr ""
+msgstr "تأیید همه"
 

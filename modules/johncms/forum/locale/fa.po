@@ -50,7 +50,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:52
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:40
 msgid "Back"
-msgstr ""
+msgstr "بازگشت"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:53
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:54
@@ -60,7 +60,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/add-poll.twig:30
 #: modules/johncms/forum/templates/public/topic.twig:84
 msgid "Add Poll"
-msgstr ""
+msgstr "افزودن نظرسنجی"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:55
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:42
@@ -82,30 +82,30 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:52
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:53
 msgid "Wrong data"
-msgstr ""
+msgstr "داده‌های نامعتبر"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:80
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:83
 msgid "Enter the question of the poll."
-msgstr ""
+msgstr "پرسش نظرسنجی را وارد کنید."
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:83
 msgid "A poll needs two answers at least."
-msgstr ""
+msgstr "نظرسنجی باید دست‌کم دو پاسخ داشته باشد."
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:88
 msgid "Poll added"
-msgstr ""
+msgstr "نظرسنجی اضافه شد"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:103
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:101
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:110
 msgid "Answer"
-msgstr ""
+msgstr "پاسخ"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:70
 msgid "The section was deleted"
-msgstr ""
+msgstr "بخش حذف شد"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:107
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumDashboardController.php:34
@@ -143,88 +143,88 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:63
 #: modules/johncms/forum/src/Application/Services/ForumTopicBreadcrumbs.php:23
 msgid "Forum"
-msgstr ""
+msgstr "انجمن"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete category"
-msgstr ""
+msgstr "حذف دسته"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete section"
-msgstr ""
+msgstr "حذف بخش"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:51
 msgid "ERROR: Can not write file `forum.local.php`"
-msgstr ""
+msgstr "خطا: نوشتن در فایل `forum.local.php` ممکن نیست"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:54
 msgid "Settings are saved successfully"
-msgstr ""
+msgstr "تنظیمات ذخیره شد"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:60
 msgid "Forum Settings"
-msgstr ""
+msgstr "تنظیمات انجمن"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/HiddenListController.php:77
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:55
 msgid "Hidden"
-msgstr ""
+msgstr "پنهان"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden posts"
-msgstr ""
+msgstr "حذف پست‌های پنهان"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden topics"
-msgstr ""
+msgstr "حذف موضوع‌های پنهان"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden posts were deleted"
-msgstr ""
+msgstr "پست‌های پنهان حذف شدند"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden topics were deleted"
-msgstr ""
+msgstr "موضوع‌های پنهان حذف شدند"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:54
 msgid "The section was created"
-msgstr ""
+msgstr "بخش ساخته شد"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:76
 msgid "The section was saved"
-msgstr ""
+msgstr "بخش ذخیره شد"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 msgid "Add Section"
-msgstr ""
+msgstr "افزودن بخش"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 #: modules/johncms/forum/templates/admin/index.twig:25
 msgid "Add Category"
-msgstr ""
+msgstr "افزودن دسته"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:130
 msgid "Edit Section"
-msgstr ""
+msgstr "ویرایش بخش"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:44
 msgid "You did not choose something to delete"
-msgstr ""
+msgstr "چیزی برای حذف انتخاب نکرده‌اید"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:49
 msgid "Every post of the topic was chosen, so the whole topic is deleted"
-msgstr ""
+msgstr "همهٔ پست‌های موضوع انتخاب شدند و کل موضوع حذف شد"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:52
 msgid "Marked posts are deleted"
-msgstr ""
+msgstr "پست‌های انتخاب‌شده حذف شدند"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:61
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:62
 msgid "Delete posts"
-msgstr ""
+msgstr "حذف پست‌ها"
 
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:40
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:41
@@ -234,7 +234,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/topic.twig:56
 #: modules/johncms/forum/templates/public/topic.twig:227
 msgid "Change the topic"
-msgstr ""
+msgstr "ویرایش موضوع"
 
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:33
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:34
@@ -249,7 +249,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:48
 #: modules/johncms/forum/templates/public/topic.twig:183
 msgid "Filter by author"
-msgstr ""
+msgstr "فیلتر بر اساس نویسنده"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:44
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:45
@@ -258,17 +258,17 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:94
 #: modules/johncms/forum/templates/public/topic.twig:169
 msgid "Curators"
-msgstr ""
+msgstr "سرپرستان موضوع"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:46
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:57
 #: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:88
 msgid "Topic has been deleted or does not exists"
-msgstr ""
+msgstr "موضوع حذف شده است یا وجود ندارد"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:84
 msgid "Curators saved"
-msgstr ""
+msgstr "سرپرستان موضوع ذخیره شدند"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:42
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:52
@@ -279,94 +279,94 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:36
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:46
 msgid "Error"
-msgstr ""
+msgstr "خطا"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:43
 #: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:40
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:64
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:37
 msgid "Message does not exists or has been deleted"
-msgstr ""
+msgstr "پست وجود ندارد یا حذف شده است"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:65
 msgid "The post is hidden"
-msgstr ""
+msgstr "پست پنهان شد"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:66
 msgid "The post is deleted"
-msgstr ""
+msgstr "پست حذف شد"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:67
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:70
 msgid "The topic is hidden"
-msgstr ""
+msgstr "موضوع پنهان شد"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:68
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:67
 msgid "The topic is deleted"
-msgstr ""
+msgstr "موضوع حذف شد"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:58
 msgid "The file is deleted"
-msgstr ""
+msgstr "فایل حذف شد"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:55
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:56
 #: modules/johncms/forum/templates/public/topic.twig:96
 msgid "Delete Topic"
-msgstr ""
+msgstr "حذف موضوع"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:44
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:45
 #: modules/johncms/forum/templates/public/components/poll-form.twig:44
 msgid "Delete Answer"
-msgstr ""
+msgstr "حذف پاسخ"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:44
 #: modules/johncms/forum/templates/public/topic.twig:80
 msgid "Delete Poll"
-msgstr ""
+msgstr "حذف نظرسنجی"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:53
 msgid "Poll deleted"
-msgstr ""
+msgstr "نظرسنجی حذف شد"
 
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:42
 msgid "Download file"
-msgstr ""
+msgstr "دانلود فایل"
 
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:44
 msgid "File does not exist"
-msgstr ""
+msgstr "فایل وجود ندارد"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:88
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:43
 msgid "You have not entered the message"
-msgstr ""
+msgstr "متن پست را وارد کنید"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:104
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:114
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:142
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:120
 msgid "The form was already sent or is out of date. Send it again if needed."
-msgstr ""
+msgstr "فرم قبلاً ارسال شده یا مهلت آن گذشته است. در صورت نیاز دوباره آن را ارسال کنید."
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:117
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:150
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:169
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:147
 msgid "The files could not be saved. Try again."
-msgstr ""
+msgstr "ذخیرهٔ فایل‌ها ممکن نشد. دوباره تلاش کنید."
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:120
 msgid "Changes saved"
-msgstr ""
+msgstr "تغییرات ذخیره شد"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:138
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:144
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:145
 msgid "Edit Message"
-msgstr ""
+msgstr "ویرایش پست"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:52
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:53
@@ -375,15 +375,15 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:126
 #: modules/johncms/forum/templates/public/topic.twig:77
 msgid "Edit Poll"
-msgstr ""
+msgstr "ویرایش نظرسنجی"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:86
 msgid "A saved answer cannot be left empty: delete it with its button."
-msgstr ""
+msgstr "پاسخ ذخیره‌شده را نمی‌توان خالی گذاشت. برای حذف آن از دکمهٔ حذف استفاده کنید."
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:91
 msgid "Poll changed"
-msgstr ""
+msgstr "نظرسنجی تغییر کرد"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:50
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:51
@@ -391,7 +391,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/files-list.twig:33
 #: modules/johncms/forum/templates/public/files-sections.twig:34
 msgid "Forum Files"
-msgstr ""
+msgstr "فایل‌های انجمن"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:37
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:52
@@ -399,20 +399,20 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:70
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:103
 msgid "Forum search"
-msgstr ""
+msgstr "جستجو در انجمن"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:57
 msgid "The query takes from 4 to 64 characters."
-msgstr ""
+msgstr "عبارت جستجو باید از 4 تا 64 نویسه باشد."
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:69
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "نتایج جستجو برای: %s"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:23
 msgid "Last 10"
-msgstr ""
+msgstr "10 موضوع آخر"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:33
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:69
@@ -423,18 +423,18 @@ msgstr ""
 #: modules/johncms/forum/templates/public/files-sections.twig:59
 #: modules/johncms/forum/templates/public/filter-by-author.twig:28
 msgid "The list is empty"
-msgstr ""
+msgstr "فهرست خالی است"
 
 #: modules/johncms/forum/src/Application/Controllers/MarkAllTopicsReadController.php:33
 msgid "All topics marked as read"
-msgstr ""
+msgstr "همهٔ موضوع‌ها خوانده‌شده علامت خوردند"
 
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:77
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:82
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:83
 #: modules/johncms/forum/templates/public/topic.twig:240
 msgid "Move topic"
-msgstr ""
+msgstr "انتقال موضوع"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:74
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:91
@@ -444,211 +444,211 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:72
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:98
 msgid "New message"
-msgstr ""
+msgstr "پست جدید"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:75
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:73
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:37
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:51
 msgid "Access forbidden"
-msgstr ""
+msgstr "دسترسی مجاز نیست"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:93
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:90
 msgid "You cannot write in a closed topic"
-msgstr ""
+msgstr "در موضوع بسته نمی‌توانید پست بنویسید"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:155
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:152
 msgid "Your message is published"
-msgstr ""
+msgstr "پست شما منتشر شد"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:77
 msgid "Go to Section"
-msgstr ""
+msgstr "رفتن به بخش"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:164
 msgid "The topic is created"
-msgstr ""
+msgstr "موضوع ساخته شد"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:181
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:186
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:187
 #: modules/johncms/forum/templates/public/topics.twig:24
 msgid "New Topic"
-msgstr ""
+msgstr "موضوع جدید"
 
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:59
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:67
 msgid "Who voted in the poll"
-msgstr ""
+msgstr "شرکت‌کنندگان در نظرسنجی"
 
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:85
 msgid "No one has voted in this poll yet"
-msgstr ""
+msgstr "هنوز کسی در این نظرسنجی رأی نداده است"
 
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:92
 msgid "You can not reply to your own message"
-msgstr ""
+msgstr "نمی‌توانید به پست خودتان پاسخ دهید"
 
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:178
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:186
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:187
 msgid "Reply to message"
-msgstr ""
+msgstr "پاسخ به پست"
 
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:55
 msgid "The post is restored"
-msgstr ""
+msgstr "پست بازیابی شد"
 
 #: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:44
 msgid "The topic is restored"
-msgstr ""
+msgstr "موضوع بازیابی شد"
 
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:50
 msgid "You have not selected any author"
-msgstr ""
+msgstr "هیچ نویسنده‌ای انتخاب نکرده‌اید"
 
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:47
 msgid "Vote accepted"
-msgstr ""
+msgstr "رأی ثبت شد"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
-msgstr ""
+msgstr "همهٔ فعالیت‌ها در %d ساعت گذشته"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"
-msgstr ""
+msgstr "در بازهٔ انتخاب‌شده مطلب جدیدی در انجمن نیست"
 
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:53
 #: modules/johncms/forum/templates/homepage/latest.twig:10
 #: modules/johncms/forum/templates/public/components/header.twig:19
 msgid "Unread"
-msgstr ""
+msgstr "خوانده‌نشده‌ها"
 
 #: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:50
 #: modules/johncms/forum/templates/public/index.twig:47
 #: modules/johncms/forum/templates/public/section.twig:46
 #: modules/johncms/forum/templates/public/topics.twig:64
 msgid "Who in Forum"
-msgstr ""
+msgstr "چه کسانی در انجمن‌اند؟"
 
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:45
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:70
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:80
 msgid "Who in Topic"
-msgstr ""
+msgstr "چه کسانی در این موضوع‌اند؟"
 
 #: modules/johncms/forum/src/Application/Dashboard/ForumMetricsProvider.php:25
 msgid "posts on the forum today"
-msgstr ""
+msgstr "پست امروز در انجمن"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:49
 msgid "For registered users only"
-msgstr ""
+msgstr "فقط برای کاربران ثبت‌نام‌شده"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:50
 msgid "Forum is closed"
-msgstr ""
+msgstr "انجمن بسته است"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:54
 msgid "Search query must be between 2 and 64 characters"
-msgstr ""
+msgstr "عبارت جستجو باید بین 2 تا 64 نویسه باشد"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:55
 msgid "Error uploading file"
-msgstr ""
+msgstr "خطا در بارگذاری فایل"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:56
 msgid "The time allotted for the file upload has expired"
-msgstr ""
+msgstr "مهلت بارگذاری فایل به پایان رسیده است"
 
 #: modules/johncms/forum/src/Application/Homepage/LatestTopicsBlockProvider.php:66
 #: modules/johncms/forum/src/Application/Services/ForumVisitorRowMapper.php:51
 #: modules/johncms/forum/src/Application/Services/ForumVisitorRowMapper.php:76
 msgid "Guest"
-msgstr ""
+msgstr "مهمان"
 
 #: modules/johncms/forum/src/Application/Notifications/UnreadTopicsNotificationProvider.php:35
 msgid "New forum posts"
-msgstr ""
+msgstr "پست‌های جدید انجمن"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:79
 msgid "Read the forum"
-msgstr ""
+msgstr "خواندن انجمن"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:88
 msgid "Write in the forum"
-msgstr ""
+msgstr "نوشتن در انجمن"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:95
 msgid "Moderate topics: close, pin, move, edit, restore"
-msgstr ""
+msgstr "مدیریت موضوع‌ها: بستن، سنجاق کردن، انتقال، ویرایش و بازیابی"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:102
 msgid "Manage the poll of a topic"
-msgstr ""
+msgstr "مدیریت نظرسنجی موضوع"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:109
 msgid "See deleted topics and posts"
-msgstr ""
+msgstr "دیدن موضوع‌ها و پست‌های حذف‌شده"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:116
 msgid "Appoint the curators of a topic"
-msgstr ""
+msgstr "تعیین سرپرستان موضوع"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:123
 msgid "See who voted in a poll"
-msgstr ""
+msgstr "مشاهدهٔ شرکت‌کنندگان در نظرسنجی"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:130
 msgid "Delete a topic for good"
-msgstr ""
+msgstr "حذف دائمی موضوع"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:136
 msgid "Delete a post for good"
-msgstr ""
+msgstr "حذف دائمی پست"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:142
 msgid "Fill in the keywords and the description of a topic"
-msgstr ""
+msgstr "وارد کردن کلیدواژه‌ها و توضیحات موضوع"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:149
 msgid "Manage the sections of the forum in the panel"
-msgstr ""
+msgstr "مدیریت بخش‌های انجمن در پنل مدیریت"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:156
 msgid "Delete a forum section with everything in it"
-msgstr ""
+msgstr "حذف بخش انجمن همراه با همهٔ محتوای آن"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:162
 msgid "Empty the lists of hidden topics and posts"
-msgstr ""
+msgstr "پاک کردن فهرست موضوع‌ها و پست‌های پنهان"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:47
 msgid "Text is too short"
-msgstr ""
+msgstr "متن بیش از حد کوتاه است"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:52
 msgid "Message already exists"
-msgstr ""
+msgstr "این پست از قبل وجود دارد"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"
-msgstr ""
+msgstr "ویرایش"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:58
 msgid "Add subsection"
-msgstr ""
+msgstr "افزودن زیربخش"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:60
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:88
 #: modules/johncms/forum/templates/admin/section-form.twig:39
 msgid "Open on the site"
-msgstr ""
+msgstr "باز کردن در سایت"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:61
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:86
@@ -662,26 +662,26 @@ msgstr ""
 #: modules/johncms/forum/templates/public/topic.twig:252
 #: modules/johncms/forum/templates/public/topic.twig:274
 msgid "Delete"
-msgstr ""
+msgstr "حذف"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:72
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "Authors are curators"
-msgstr ""
+msgstr "نویسندگان سرپرست موضوع خود هستند"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:73
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "Authors edit the first post"
-msgstr ""
+msgstr "نویسندگان می‌توانند اولین پست را ویرایش کنند"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:74
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Only for reading"
-msgstr ""
+msgstr "فقط خواندنی"
 
 #: modules/johncms/forum/src/Application/Services/ForumTreeOptions.php:29
 msgid "The root: a category"
-msgstr ""
+msgstr "ریشه: یک دسته"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:99
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:108
@@ -690,74 +690,74 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:148
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:168
 msgid "In the forum Main"
-msgstr ""
+msgstr "در حال مشاهدهٔ صفحهٔ اصلی انجمن"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:100
 msgid "Here, in the List"
-msgstr ""
+msgstr "در حال مشاهدهٔ این فهرست"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:101
 msgid "Looking forum files"
-msgstr ""
+msgstr "در حال مشاهدهٔ فایل‌های انجمن"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:102
 msgid "In the unreads"
-msgstr ""
+msgstr "در حال مشاهدهٔ موضوع‌های خوانده‌نشده"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:119
 msgid "In the Category"
-msgstr ""
+msgstr "در حال مشاهدهٔ دسته"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:129
 msgid "In the Section"
-msgstr ""
+msgstr "در حال مشاهدهٔ بخش"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:154
 msgid "Answers in the Topic"
-msgstr ""
+msgstr "در حال پاسخ دادن به موضوع"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:158
 msgid "Writes in the Topic"
-msgstr ""
+msgstr "در حال نوشتن در موضوع"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:161
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:171
 msgid "In the Topic"
-msgstr ""
+msgstr "در حال مشاهدهٔ موضوع"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:59
 #: modules/johncms/forum/templates/public/components/header.twig:37
 #: modules/johncms/forum/templates/public/search.twig:43
 msgid "Search"
-msgstr ""
+msgstr "جستجو"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:62
 #: modules/johncms/forum/templates/admin/hidden-results.twig:69
 msgid "Author"
-msgstr ""
+msgstr "نویسنده"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:65
 #: modules/johncms/forum/templates/admin/hidden-results.twig:68
 #: modules/johncms/forum/templates/public/new-topic.twig:46
 msgid "Topic"
-msgstr ""
+msgstr "موضوع"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:68
 #: modules/johncms/forum/templates/admin/index.twig:54
 msgid "Section"
-msgstr ""
+msgstr "بخش"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:71
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:120
 #: modules/johncms/forum/templates/admin/hidden-results.twig:72
 msgid "Hidden by"
-msgstr ""
+msgstr "پنهان‌شده توسط"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:84
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:21
 #: modules/johncms/forum/templates/public/filter-by-author.twig:44
 msgid "Posts"
-msgstr ""
+msgstr "پست‌ها"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:85
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
@@ -767,279 +767,279 @@ msgstr ""
 #: modules/johncms/forum/templates/public/components/section-row.twig:17
 #: modules/johncms/forum/templates/public/components/section-row.twig:49
 msgid "Topics"
-msgstr ""
+msgstr "موضوع‌ها"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:115
 msgid "Anybody"
-msgstr ""
+msgstr "همه"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:57
 msgid "Open in the topic"
-msgstr ""
+msgstr "باز کردن در موضوع"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:58
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:89
 msgid "Only this author"
-msgstr ""
+msgstr "فقط این نویسنده"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:59
 msgid "Only this topic"
-msgstr ""
+msgstr "فقط این موضوع"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:90
 msgid "Only this section"
-msgstr ""
+msgstr "فقط این بخش"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 #: modules/johncms/forum/templates/admin/section-form.twig:149
 msgid "Sections"
-msgstr ""
+msgstr "بخش‌ها"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 msgid "A folder for other sections; no topics are started in it."
-msgstr ""
+msgstr "محلی برای بخش‌های دیگر است و نمی‌توان موضوعی در آن ساخت."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
 msgid "Members start topics in it."
-msgstr ""
+msgstr "اعضا می‌توانند در آن موضوع بسازند."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Common access"
-msgstr ""
+msgstr "دسترسی معمول"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Members write as everywhere on the forum."
-msgstr ""
+msgstr "اعضا می‌توانند مانند سایر بخش‌های انجمن در آن بنویسند."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "The author of a new topic becomes its curator."
-msgstr ""
+msgstr "نویسندهٔ موضوع جدید سرپرست آن می‌شود."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "The author of a topic can edit its first post at any time, not only while it is the last."
-msgstr ""
+msgstr "نویسندهٔ موضوع هر زمان می‌تواند اولین پست را ویرایش کند، حتی اگر پست آخر نباشد."
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Nobody but the moderators writes in it."
-msgstr ""
+msgstr "فقط ناظران می‌توانند در این بخش بنویسند."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:92
 #, php-format
 msgid "A post may hold %d files at most, and this one holds %d already."
-msgstr ""
+msgstr "هر پست حداکثر %d فایل می‌پذیرد و این پست همین حالا %d فایل دارد."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:93
 #, php-format
 msgid "A post may hold %d files at most."
-msgstr ""
+msgstr "هر پست حداکثر %d فایل می‌پذیرد."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:158
 #, php-format
 msgid "The file %s is larger than %d KB."
-msgstr ""
+msgstr "حجم فایل %s بیشتر از %d کیلوبایت است."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:162
 #, php-format
 msgid "The file %s was not uploaded completely. Choose it again."
-msgstr ""
+msgstr "فایل %s کامل بارگذاری نشد. آن را دوباره انتخاب کنید."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:166
 #, php-format
 msgid "The file %s could not be uploaded. Choose it again."
-msgstr ""
+msgstr "بارگذاری فایل %s ممکن نشد. آن را دوباره انتخاب کنید."
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:171
 #, php-format
 msgid "Files of this type cannot be attached: %s."
-msgstr ""
+msgstr "پیوست فایل از این نوع ممکن نیست: %s."
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:72
 msgid "Only the owner of the structure deletes topics with their section"
-msgstr ""
+msgstr "فقط مدیر ساختار انجمن می‌تواند موضوع‌ها را همراه با بخششان حذف کند"
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:86
 msgid "Choose where what the section holds goes"
-msgstr ""
+msgstr "مقصد محتوای بخش را مشخص کنید"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:35
 msgid "You cannot edit posts of higher administration"
-msgstr ""
+msgstr "نمی‌توانید پست مدیر بالاتر از خودتان را ویرایش کنید"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:43
 msgid "You are trying to change another's post"
-msgstr ""
+msgstr "تلاش می‌کنید پست کاربر دیگری را تغییر دهید"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:60
 msgid "Your message not already latest, you cannot change it"
-msgstr ""
+msgstr "پست شما دیگر آخرین پست نیست و نمی‌توانید آن را ویرایش کنید"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:64
 msgid "You cannot edit your posts after 5 minutes"
-msgstr ""
+msgstr "پس از 5 دقیقه نمی‌توانید پست‌های خود را ویرایش کنید"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:90
 msgid "Choose what the section holds"
-msgstr ""
+msgstr "محتوای بخش را مشخص کنید"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:94
 msgid "Choose who writes in the section"
-msgstr ""
+msgstr "مشخص کنید چه کسانی می‌توانند در این بخش بنویسند"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:118
 msgid "Choose a section that holds sections, not this one or a section under it"
-msgstr ""
+msgstr "یک بخش دارای زیربخش، خارج از این بخش و شاخه‌های آن، انتخاب کنید"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:131
 msgid "The section holds sections: move them out before it can hold topics"
-msgstr ""
+msgstr "ابتدا زیربخش‌ها را منتقل کنید تا بتوانید در این بخش موضوع قرار دهید"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:135
 msgid "The section holds topics: move them out before it can hold sections"
-msgstr ""
+msgstr "ابتدا موضوع‌ها را منتقل کنید تا بتوانید در این بخش زیربخش قرار دهید"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:79
 #: modules/johncms/forum/templates/public/topics.twig:39
 msgid "Category Files"
-msgstr ""
+msgstr "فایل‌های دسته"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:97
 msgid "Section files"
-msgstr ""
+msgstr "فایل‌های بخش"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:115
 #: modules/johncms/forum/templates/public/topic.twig:124
 msgid "Topic Files"
-msgstr ""
+msgstr "فایل‌های موضوع"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:160
 #: modules/johncms/forum/templates/public/files-list.twig:41
 #: modules/johncms/forum/templates/public/files-sections.twig:36
 msgid "New Files"
-msgstr ""
+msgstr "فایل‌های جدید"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:186
 msgid "List of sections"
-msgstr ""
+msgstr "فهرست بخش‌ها"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:295
 msgid "Windows applications"
-msgstr ""
+msgstr "برنامه‌های Windows"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:296
 msgid "Java applications"
-msgstr ""
+msgstr "برنامه‌های Java"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:297
 msgid "SIS"
-msgstr ""
+msgstr "SIS"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
 msgid "txt"
-msgstr ""
+msgstr "txt"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
 msgid "Pictures"
-msgstr ""
+msgstr "تصاویر"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:300
 msgid "Archive"
-msgstr ""
+msgstr "بایگانی"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:301
 msgid "Videos"
-msgstr ""
+msgstr "ویدیوها"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:302
 msgid "MP3"
-msgstr ""
+msgstr "MP3"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:303
 msgid "Other"
-msgstr ""
+msgstr "سایر موارد"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Communication"
-msgstr ""
+msgstr "ارتباطات"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Free discussion on any topic"
-msgstr ""
+msgstr "گفتگوی آزاد دربارهٔ هر موضوعی"
 
 #: modules/johncms/forum/src/Install/Installer.php:38
 msgid "Off-topic"
-msgstr ""
+msgstr "خارج از موضوع"
 
 #: modules/johncms/forum/src/Install/Installer.php:39
 msgid "Dating"
-msgstr ""
+msgstr "آشنایی"
 
 #: modules/johncms/forum/src/Install/Installer.php:40
 msgid "Site life"
-msgstr ""
+msgstr "رویدادهای سایت"
 
 #: modules/johncms/forum/src/Install/Installer.php:41
 msgid "News"
-msgstr ""
+msgstr "اخبار"
 
 #: modules/johncms/forum/src/Install/Installer.php:42
 msgid "Suggestions and wishes"
-msgstr ""
+msgstr "پیشنهادها و درخواست‌ها"
 
 #: modules/johncms/forum/src/Install/Installer.php:43
 msgid "Miscellaneous"
-msgstr ""
+msgstr "متفرقه"
 
 #: modules/johncms/forum/src/Install/Installer.php:64
 msgid "Hello everyone!"
-msgstr ""
+msgstr "سلام به همه!"
 
 #: modules/johncms/forum/src/Install/Installer.php:100
 msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
-msgstr ""
+msgstr "<p>از حضور شما در سایت خوشحالیم :)</p><p>بیایید با هم آشنا شویم!</p>"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:39
 msgid "The section is empty and is deleted for good."
-msgstr ""
+msgstr "بخش خالی است و برای همیشه حذف می‌شود."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:43
 msgid "It holds %d topic."
 msgid_plural "It holds %d topics."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "این بخش %d موضوع دارد."
+msgstr[1] "این بخش %d موضوع دارد."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:45
 msgid "It holds %d section."
 msgid_plural "It holds %d sections."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "این بخش %d زیربخش دارد."
+msgstr[1] "این بخش %d زیربخش دارد."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the topics to"
-msgstr ""
+msgstr "انتقال موضوع‌ها به"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the sections to"
-msgstr ""
+msgstr "انتقال بخش‌ها به"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "The topics keep their posts and files."
-msgstr ""
+msgstr "پست‌ها و فایل‌های موضوع‌ها حفظ می‌شوند."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "They go to the end of the chosen section, with everything in them."
-msgstr ""
+msgstr "موارد همراه با همهٔ محتوایشان به انتهای بخش انتخاب‌شده می‌روند."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:68
 msgid "There is no other section of topics to move them to: add one first."
-msgstr ""
+msgstr "بخش دیگری برای انتقال این موضوع‌ها وجود ندارد. ابتدا یک بخش بسازید."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:75
 msgid "Delete the topics with the section"
-msgstr ""
+msgstr "حذف موضوع‌ها همراه با بخش"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:76
 msgid "Their posts, polls and files go too. This cannot be undone."
-msgstr ""
+msgstr "پست‌ها، نظرسنجی‌ها و فایل‌هایشان هم حذف می‌شوند. این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:83
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:41
@@ -1052,19 +1052,19 @@ msgstr ""
 #: modules/johncms/forum/templates/public/new-topic.twig:92
 #: modules/johncms/forum/templates/public/reply-message.twig:65
 msgid "Cancel"
-msgstr ""
+msgstr "لغو"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden posts"
-msgstr ""
+msgstr "پست پنهانی وجود ندارد"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden topics"
-msgstr ""
+msgstr "موضوع پنهانی وجود ندارد"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:23
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "جستجو را تغییر دهید یا فیلترها را بازنشانی کنید."
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:37
 #: modules/johncms/forum/templates/admin/hidden-results.twig:73
@@ -1072,302 +1072,302 @@ msgstr ""
 #: modules/johncms/forum/templates/admin/index.twig:58
 #: modules/johncms/forum/templates/admin/index.twig:94
 msgid "Actions"
-msgstr ""
+msgstr "اقدامات"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:48
 msgid "Hidden by %s"
-msgstr ""
+msgstr "پنهان‌شده توسط %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:70
 #: modules/johncms/forum/templates/admin/index.twig:34
 msgid "Messages"
-msgstr ""
+msgstr "پیام‌ها"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:71
 msgid "Last post"
-msgstr ""
+msgstr "آخرین پست"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:109
 msgid "Found: %s"
-msgstr ""
+msgstr "پیدا شد: %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:114
 msgid "Delete what is found"
-msgstr ""
+msgstr "حذف نتایج"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:30
 msgid "Search the hidden"
-msgstr ""
+msgstr "جستجو در موارد پنهان"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:31
 msgid "Author or topic"
-msgstr ""
+msgstr "نویسنده یا موضوع"
 
 #: modules/johncms/forum/templates/admin/index.twig:20
 msgid "Settings"
-msgstr ""
+msgstr "تنظیمات"
 
 #: modules/johncms/forum/templates/admin/index.twig:35
 #: modules/johncms/forum/templates/public/index.twig:27
 msgid "Files"
-msgstr ""
+msgstr "فایل‌ها"
 
 #: modules/johncms/forum/templates/admin/index.twig:37
 msgid "Hidden posts"
-msgstr ""
+msgstr "پست‌های پنهان"
 
 #: modules/johncms/forum/templates/admin/index.twig:38
 msgid "Hidden topics"
-msgstr ""
+msgstr "موضوع‌های پنهان"
 
 #: modules/johncms/forum/templates/admin/index.twig:46
 #: modules/johncms/forum/templates/public/index.twig:39
 msgid "The forum has no sections yet"
-msgstr ""
+msgstr "انجمن هنوز بخشی ندارد"
 
 #: modules/johncms/forum/templates/admin/index.twig:47
 msgid "Start with a category: the sections of the forum go into it."
-msgstr ""
+msgstr "ابتدا دسته‌ای بسازید و بخش‌های انجمن را در آن قرار دهید."
 
 #: modules/johncms/forum/templates/admin/index.twig:55
 msgid "Contents"
-msgstr ""
+msgstr "محتوا"
 
 #: modules/johncms/forum/templates/admin/index.twig:56
 msgid "Access"
-msgstr ""
+msgstr "دسترسی"
 
 #: modules/johncms/forum/templates/admin/index.twig:57
 #: modules/johncms/forum/templates/admin/section-form.twig:112
 msgid "Order"
-msgstr ""
+msgstr "ترتیب"
 
 #: modules/johncms/forum/templates/admin/index.twig:81
 msgid "%d topic"
 msgid_plural "%d topics"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d موضوع"
+msgstr[1] "%d موضوع"
 
 #: modules/johncms/forum/templates/admin/index.twig:83
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d بخش"
+msgstr[1] "%d بخش"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:22
 msgid "%d hidden post"
 msgid_plural "%d hidden posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d پست پنهان"
+msgstr[1] "%d پست پنهان"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:24
 msgid "%d hidden topic"
 msgid_plural "%d hidden topics"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d موضوع پنهان"
+msgstr[1] "%d موضوع پنهان"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:36
 msgid "They are deleted for good with their files. This cannot be undone."
-msgstr ""
+msgstr "پست‌ها و فایل‌هایشان برای همیشه حذف می‌شوند. این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:37
 msgid "They are deleted for good with their posts and files. This cannot be undone."
-msgstr ""
+msgstr "موضوع‌ها همراه با پست‌ها و فایل‌هایشان برای همیشه حذف می‌شوند. این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:49
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "بخش ذخیره نشد. فیلدهای مشخص‌شده در پایین را بررسی کنید."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:60
 #: modules/johncms/forum/templates/public/new-topic.twig:49
 msgid "Title"
-msgstr ""
+msgstr "عنوان"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:65
 msgid "Description"
-msgstr ""
+msgstr "توضیحات"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:68
 msgid "Shown under the name of the section on the forum. Optional."
-msgstr ""
+msgstr "زیر نام بخش در انجمن نمایش داده می‌شود. اختیاری است."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:76
 msgid "What the section holds"
-msgstr ""
+msgstr "محتوای بخش"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:86
 msgid "Who writes in it"
-msgstr ""
+msgstr "افراد مجاز به نوشتن"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:98
 msgid "Place in the tree"
-msgstr ""
+msgstr "جایگاه در درخت"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:102
 msgid "Parent section"
-msgstr ""
+msgstr "بخش مادر"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:109
 msgid "The section moves with everything in it and goes to the end of its new parent."
-msgstr ""
+msgstr "بخش با همهٔ محتوا به انتهای بخش مادر جدید منتقل می‌شود."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:114
 msgid "Smaller goes higher. Left empty, the section goes to the end."
-msgstr ""
+msgstr "عدد کوچک‌تر بالاتر می‌آید. اگر فیلد خالی باشد، بخش در آخر قرار می‌گیرد."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:122
 #: modules/johncms/forum/templates/public/new-topic.twig:77
 msgid "Search engines"
-msgstr ""
+msgstr "موتورهای جستجو"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:126
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:17
 #: modules/johncms/forum/templates/public/new-topic.twig:84
 msgid "Meta keywords"
-msgstr ""
+msgstr "کلیدواژه‌های متا"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:131
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:24
 #: modules/johncms/forum/templates/public/new-topic.twig:80
 msgid "Meta description"
-msgstr ""
+msgstr "توضیحات متا"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:134
 msgid "Left empty, they are made of the templates in the settings of the forum."
-msgstr ""
+msgstr "اگر این فیلدها خالی باشند، مقادیر از الگوهای تنظیمات انجمن ساخته می‌شوند."
 
 #: modules/johncms/forum/templates/admin/section-form.twig:143
 msgid "About the section"
-msgstr ""
+msgstr "دربارهٔ بخش"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:148
 msgid "Address"
-msgstr ""
+msgstr "نشانی"
 
 #: modules/johncms/forum/templates/admin/settings.twig:34
 msgid "Common settings"
-msgstr ""
+msgstr "تنظیمات عمومی"
 
 #: modules/johncms/forum/templates/admin/settings.twig:40
 msgid "Show file counters"
-msgstr ""
+msgstr "نمایش شمارنده‌های فایل"
 
 #: modules/johncms/forum/templates/admin/settings.twig:41
 msgid "The number of attached files on the main page of the forum, in its sections and topics."
-msgstr ""
+msgstr "تعداد فایل‌های پیوست در صفحهٔ اصلی انجمن، بخش‌ها و موضوع‌ها."
 
 #: modules/johncms/forum/templates/admin/settings.twig:45
 msgid "Files in one post"
-msgstr ""
+msgstr "فایل‌ها در هر پست"
 
 #: modules/johncms/forum/templates/admin/settings.twig:48
 msgid "How many files may be attached to a post, those already attached counted in."
-msgstr ""
+msgstr "حداکثر تعداد فایل قابل پیوست به هر پست، با احتساب فایل‌های از پیش پیوست‌شده."
 
 #: modules/johncms/forum/templates/admin/settings.twig:53
 msgid "Show on home page"
-msgstr ""
+msgstr "نمایش در صفحهٔ اصلی"
 
 #: modules/johncms/forum/templates/admin/settings.twig:54
 msgid "The latest forum topics in a block of the home page."
-msgstr ""
+msgstr "آخرین موضوع‌های انجمن در بخشی از صفحهٔ اصلی نمایش داده می‌شوند."
 
 #: modules/johncms/forum/templates/admin/settings.twig:58
 msgid "Number of topics"
-msgstr ""
+msgstr "تعداد موضوع‌ها"
 
 #: modules/johncms/forum/templates/admin/settings.twig:68
 msgid "Meta tags for the main page"
-msgstr ""
+msgstr "برچسب‌های متای صفحهٔ اصلی"
 
 #: modules/johncms/forum/templates/admin/settings.twig:71
 msgid "Forum keywords"
-msgstr ""
+msgstr "کلیدواژه‌های انجمن"
 
 #: modules/johncms/forum/templates/admin/settings.twig:72
 msgid "Forum description"
-msgstr ""
+msgstr "توضیحات انجمن"
 
 #: modules/johncms/forum/templates/admin/settings.twig:79
 msgid "Meta tag templates for sections"
-msgstr ""
+msgstr "الگوهای برچسب متا برای بخش‌ها"
 
 #: modules/johncms/forum/templates/admin/settings.twig:80
 msgid "Macros available: #name#, #description#"
-msgstr ""
+msgstr "ماکروهای قابل استفاده: #name#، #description#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:83
 msgid "Used where the section has no keywords or description of its own."
-msgstr ""
+msgstr "اگر بخش کلیدواژه یا توضیحات خودش را نداشته باشد، مقدار مربوط از الگو گرفته می‌شود."
 
 #: modules/johncms/forum/templates/admin/settings.twig:84
 msgid "Section keywords"
-msgstr ""
+msgstr "کلیدواژه‌های بخش"
 
 #: modules/johncms/forum/templates/admin/settings.twig:85
 msgid "Section description"
-msgstr ""
+msgstr "توضیحات بخش"
 
 #: modules/johncms/forum/templates/admin/settings.twig:92
 msgid "Meta tag templates for topics"
-msgstr ""
+msgstr "الگوهای برچسب متا برای موضوع‌ها"
 
 #: modules/johncms/forum/templates/admin/settings.twig:93
 msgid "Macros available: #name#"
-msgstr ""
+msgstr "ماکروهای قابل استفاده: #name#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:96
 msgid "Used where the topic has no keywords or description of its own."
-msgstr ""
+msgstr "اگر موضوع کلیدواژه یا توضیحات خودش را نداشته باشد، مقدار مربوط از الگو گرفته می‌شود."
 
 #: modules/johncms/forum/templates/admin/settings.twig:97
 msgid "Topic keywords"
-msgstr ""
+msgstr "کلیدواژه‌های موضوع"
 
 #: modules/johncms/forum/templates/admin/settings.twig:99
 msgid "Topic description"
-msgstr ""
+msgstr "توضیحات موضوع"
 
 #: modules/johncms/forum/templates/admin/settings.twig:100
 msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
-msgstr ""
+msgstr "در توضیحات می‌توان از #text# هم استفاده کرد: ابتدای اولین پست موضوع بدون کد، نقل‌قول، ویدیو و پیوند. اگر متنی نماند، نام موضوع استفاده می‌شود."
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "Latest discussions"
-msgstr ""
+msgstr "تازه‌ترین گفتگوها"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "All topics"
-msgstr ""
+msgstr "همهٔ موضوع‌ها"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:14
 msgid "Pinned topic"
-msgstr ""
+msgstr "موضوع سنجاق‌شده"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:15
 msgid "Closed topic"
-msgstr ""
+msgstr "موضوع بسته"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:16
 #: modules/johncms/forum/templates/public/components/topic-row.twig:17
 msgid "Poll"
-msgstr ""
+msgstr "نظرسنجی"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:23
 msgid "Last reply"
-msgstr ""
+msgstr "آخرین پاسخ"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:29
 msgid "Replies"
-msgstr ""
+msgstr "پاسخ‌ها"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:37
 msgid "No discussions yet"
-msgstr ""
+msgstr "هنوز گفتگویی نیست"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:38
 msgid "New forum topics will appear here."
-msgstr ""
+msgstr "موضوع‌های جدید انجمن اینجا نمایش داده می‌شوند."
 
 #: modules/johncms/forum/templates/public/change-topic.twig:28
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:57
@@ -1375,159 +1375,159 @@ msgstr ""
 #: modules/johncms/forum/templates/public/edit-poll.twig:32
 #: modules/johncms/forum/templates/public/topic.twig:228
 msgid "Save"
-msgstr ""
+msgstr "ذخیره"
 
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:9
 msgid "Topic name"
-msgstr ""
+msgstr "نام موضوع"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:12
 msgid "Attach files"
-msgstr ""
+msgstr "پیوست فایل‌ها"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:16
 msgid "Up to %d files of %d KB each."
-msgstr ""
+msgstr "حداکثر %d فایل، هرکدام تا %d کیلوبایت."
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:18
 msgid "The post holds as many files as it may. Delete one to attach another."
-msgstr ""
+msgstr "تعداد فایل‌های این پست به حد مجاز رسیده است. برای پیوست فایل دیگر یکی را حذف کنید."
 
 #: modules/johncms/forum/templates/public/components/footer.twig:17
 msgid "Users / guests"
-msgstr ""
+msgstr "کاربران / مهمانان"
 
 #: modules/johncms/forum/templates/public/components/footer.twig:22
 msgid "Forum rules"
-msgstr ""
+msgstr "قوانین انجمن"
 
 #: modules/johncms/forum/templates/public/components/header.twig:12
 msgid "Read only"
-msgstr ""
+msgstr "فقط خواندنی"
 
 #: modules/johncms/forum/templates/public/components/header.twig:23
 msgid "Show for Period"
-msgstr ""
+msgstr "نمایش بر اساس بازه"
 
 #: modules/johncms/forum/templates/public/components/header.twig:27
 msgid "Last activity"
-msgstr ""
+msgstr "آخرین فعالیت"
 
 #: modules/johncms/forum/templates/public/components/header.twig:36
 #: modules/johncms/forum/templates/public/search.twig:41
 #: modules/johncms/forum/templates/public/search.twig:90
 msgid "Search the forum"
-msgstr ""
+msgstr "جستجو در انجمن"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited:"
-msgstr ""
+msgstr "ویرایش‌شده:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited"
-msgstr ""
+msgstr "ویرایش‌شده"
 
 #: modules/johncms/forum/templates/public/components/message.twig:33
 #: modules/johncms/forum/templates/public/components/topic-row.twig:19
 #: modules/johncms/forum/templates/public/topic.twig:109
 msgid "Deleted"
-msgstr ""
+msgstr "حذف‌شده"
 
 #: modules/johncms/forum/templates/public/components/message.twig:34
 msgid "Post deleted:"
-msgstr ""
+msgstr "پست حذف‌شده:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:36
 msgid "Post restored by:"
-msgstr ""
+msgstr "بازیابی پست توسط:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:39
 #: modules/johncms/forum/templates/public/components/message.twig:41
 msgid "Select for deleting"
-msgstr ""
+msgstr "انتخاب برای حذف"
 
 #: modules/johncms/forum/templates/public/components/message.twig:53
 msgid "A deleted post"
-msgstr ""
+msgstr "پست حذف‌شده"
 
 #: modules/johncms/forum/templates/public/components/message.twig:68
 msgid "Attached files"
-msgstr ""
+msgstr "فایل‌های پیوست"
 
 #: modules/johncms/forum/templates/public/components/message.twig:85
 #: modules/johncms/forum/templates/public/files-list.twig:65
 msgid "Downloads"
-msgstr ""
+msgstr "دانلودها"
 
 #: modules/johncms/forum/templates/public/components/message.twig:90
 msgid "Delete the file?"
-msgstr ""
+msgstr "فایل حذف شود؟"
 
 #: modules/johncms/forum/templates/public/components/message.twig:116
 #: modules/johncms/forum/templates/public/topic.twig:42
 msgid "Reply"
-msgstr ""
+msgstr "پاسخ دادن"
 
 #: modules/johncms/forum/templates/public/components/message.twig:119
 msgid "Quote"
-msgstr ""
+msgstr "نقل‌قول"
 
 #: modules/johncms/forum/templates/public/components/message.twig:141
 msgid "Restore"
-msgstr ""
+msgstr "بازیابی"
 
 #: modules/johncms/forum/templates/public/components/message.twig:148
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "آیا مطمئنید که می‌خواهید حذف کنید؟"
 
 #: modules/johncms/forum/templates/public/components/message.twig:149
 msgid "This is the last post of the topic: the topic is deleted with it."
-msgstr ""
+msgstr "این آخرین پست موضوع است. موضوع همراه با آن حذف می‌شود."
 
 #: modules/johncms/forum/templates/public/components/move-topic-fields.twig:9
 msgid "New section"
-msgstr ""
+msgstr "بخش جدید"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:23
 msgid "Question"
-msgstr ""
+msgstr "پرسش"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:26
 msgid "Up to 200 characters."
-msgstr ""
+msgstr "حداکثر 200 نویسه."
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:32
 msgid "Answers"
-msgstr ""
+msgstr "پاسخ‌ها"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:33
 msgid "Two at least, up to 150 characters each. Empty fields are left out."
-msgstr ""
+msgstr "دست‌کم دو پاسخ، هرکدام حداکثر 150 نویسه. فیلدهای خالی نادیده گرفته می‌شوند."
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:55
 msgid "Add Answer"
-msgstr ""
+msgstr "افزودن پاسخ"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:60
 msgid "Delete last"
-msgstr ""
+msgstr "حذف آخرین پاسخ"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:78
 msgid "Do you really want to delete the answer?"
-msgstr ""
+msgstr "آیا مطمئنید که می‌خواهید این پاسخ را حذف کنید؟"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:26
 #: modules/johncms/forum/templates/public/components/poll.twig:52
 msgid "Vote"
-msgstr ""
+msgstr "رأی دادن"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:27
 msgid "Results"
-msgstr ""
+msgstr "نتایج"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:44
 msgid "Total votes"
-msgstr ""
+msgstr "مجموع رأی‌ها"
 
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:29
 #: modules/johncms/forum/templates/public/new-topic.twig:59
@@ -1535,343 +1535,343 @@ msgstr ""
 #: modules/johncms/forum/templates/public/topic.twig:304
 #: modules/johncms/forum/templates/public/topic.twig:306
 msgid "Message"
-msgstr ""
+msgstr "متن پست"
 
 #: modules/johncms/forum/templates/public/components/post-preview.twig:9
 #: modules/johncms/forum/templates/public/components/post-preview.twig:11
 #: modules/johncms/forum/templates/public/new-topic.twig:97
 msgid "Preview"
-msgstr ""
+msgstr "پیش‌نمایش"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:30
 msgid "No topics yet"
-msgstr ""
+msgstr "هنوز موضوعی نیست"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:35
 msgid "Subsections of %s"
-msgstr ""
+msgstr "زیربخش‌های %s"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:56
 #: modules/johncms/forum/templates/public/components/stat.twig:11
 #: modules/johncms/forum/templates/public/topic-list.twig:35
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s موضوع"
+msgstr[1] "%s موضوع"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:57
 #: modules/johncms/forum/templates/public/components/stat.twig:12
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:10
 msgid "%s post"
 msgid_plural "%s posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s پست"
+msgstr[1] "%s پست"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:59
 msgid "Open the section"
-msgstr ""
+msgstr "باز کردن بخش"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:39
 msgid "No posts here"
-msgstr ""
+msgstr "پستی وجود ندارد"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:40
 msgid "The filter by author leaves none of them."
-msgstr ""
+msgstr "هیچ پستی با فیلتر نویسنده مطابقت ندارد."
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:48
 msgid "Delete the chosen posts?"
-msgstr ""
+msgstr "پست‌های انتخاب‌شده حذف شوند؟"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:51
 msgid "Delete selected"
-msgstr ""
+msgstr "حذف موارد انتخاب‌شده"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "New posts — to the last page"
-msgstr ""
+msgstr "پست‌های جدید؛ رفتن به صفحهٔ آخر"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "To the last page"
-msgstr ""
+msgstr "رفتن به صفحهٔ آخر"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:16
 #: modules/johncms/forum/templates/public/topic.twig:106
 msgid "Pinned"
-msgstr ""
+msgstr "سنجاق‌شده"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:18
 #: modules/johncms/forum/templates/public/topic.twig:107
 msgid "Closed"
-msgstr ""
+msgstr "بسته"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:27
 msgid "last:"
-msgstr ""
+msgstr "آخرین:"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:33
 #: modules/johncms/forum/templates/public/topic.twig:110
 msgid "deleted by %s"
-msgstr ""
+msgstr "حذف‌شده توسط %s"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:48
 #: modules/johncms/forum/templates/public/topic.twig:92
 msgid "Restore Topic"
-msgstr ""
+msgstr "بازیابی موضوع"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 msgid "Delete the topic for good?"
-msgstr ""
+msgstr "موضوع برای همیشه حذف شود؟"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 #: modules/johncms/forum/templates/public/topic.twig:265
 msgid "Its posts, poll and files go too. This cannot be undone."
-msgstr ""
+msgstr "پست‌ها، نظرسنجی و فایل‌های موضوع هم حذف می‌شوند. این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:56
 #: modules/johncms/forum/templates/public/components/topic-row.twig:59
 #: modules/johncms/forum/templates/public/topic.twig:204
 #: modules/johncms/forum/templates/public/topic.twig:264
 msgid "Delete for good"
-msgstr ""
+msgstr "حذف دائمی"
 
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:11
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s بازدید"
+msgstr[1] "%s بازدید"
 
 #: modules/johncms/forum/templates/public/curators.twig:23
 msgid "Curators are chosen among those who write in the topic."
-msgstr ""
+msgstr "سرپرستان از میان اعضایی انتخاب می‌شوند که در این موضوع پست می‌نویسند."
 
 #: modules/johncms/forum/templates/public/curators.twig:26
 #: modules/johncms/forum/templates/public/filter-by-author.twig:31
 #: modules/johncms/forum/templates/public/filter-by-author.twig:50
 #: modules/johncms/forum/templates/public/move-topic.twig:32
 msgid "Back to topic"
-msgstr ""
+msgstr "بازگشت به موضوع"
 
 #: modules/johncms/forum/templates/public/curators.twig:32
 msgid "A curator moderates this topic only."
-msgstr ""
+msgstr "سرپرست فقط همین موضوع را مدیریت می‌کند."
 
 #: modules/johncms/forum/templates/public/files-list.twig:26
 #: modules/johncms/forum/templates/public/files-sections.twig:24
 #: modules/johncms/forum/templates/public/poll-voters.twig:23
 #: modules/johncms/forum/templates/public/visitors.twig:35
 msgid "Total"
-msgstr ""
+msgstr "مجموع"
 
 #: modules/johncms/forum/templates/public/files-list.twig:63
 msgid "KB"
-msgstr ""
+msgstr "کیلوبایت"
 
 #: modules/johncms/forum/templates/public/files-list.twig:72
 msgid "To topic"
-msgstr ""
+msgstr "رفتن به موضوع"
 
 #: modules/johncms/forum/templates/public/files-sections.twig:60
 msgid "The files attached to the posts appear here."
-msgstr ""
+msgstr "فایل‌های پیوست پست‌ها اینجا نمایش داده می‌شوند."
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:37
 msgid "Filter will be display posts from selected authors only"
-msgstr ""
+msgstr "فیلتر فقط پست‌های نویسندگان انتخاب‌شده را نشان می‌دهد"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:52
 #: modules/johncms/forum/templates/public/topic.twig:132
 #: modules/johncms/forum/templates/public/topic.twig:180
 msgid "Cancel Filter"
-msgstr ""
+msgstr "برداشتن فیلتر"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:54
 msgid "Filter"
-msgstr ""
+msgstr "فیلتر"
 
 #: modules/johncms/forum/templates/public/index.twig:17
 msgid "Ask questions, share your experience, and join the discussions."
-msgstr ""
+msgstr "پرسش‌های خود را مطرح کنید، تجربه‌هایتان را به اشتراک بگذارید و در گفتگوها شرکت کنید."
 
 #: modules/johncms/forum/templates/public/move-topic.twig:26
 #: modules/johncms/forum/templates/public/topic.twig:241
 msgid "Move"
-msgstr ""
+msgstr "انتقال"
 
 #: modules/johncms/forum/templates/public/move-topic.twig:30
 msgid "There is no other section of topics to move it to."
-msgstr ""
+msgstr "بخش دیگری برای انتقال این موضوع وجود ندارد."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:24
 msgid "In the section"
-msgstr ""
+msgstr "در بخش"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:52
 msgid "From 3 to 200 characters, not repeating a topic of this section."
-msgstr ""
+msgstr "از 3 تا 200 نویسه. نام موضوع نباید در این بخش تکراری باشد."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:78
 msgid "Left empty, the templates of the forum settings are used."
-msgstr ""
+msgstr "اگر فیلدها خالی باشند، الگوهای تنظیمات انجمن استفاده می‌شوند."
 
 #: modules/johncms/forum/templates/public/new-topic.twig:100
 msgid "Create topic"
-msgstr ""
+msgstr "ساخت موضوع"
 
 #: modules/johncms/forum/templates/public/reply-message.twig:68
 #: modules/johncms/forum/templates/public/topic.twig:317
 msgid "Write"
-msgstr ""
+msgstr "نوشتن پست"
 
 #: modules/johncms/forum/templates/public/search.twig:30
 msgid "Found"
-msgstr ""
+msgstr "نتایج"
 
 #: modules/johncms/forum/templates/public/search.twig:49
 msgid "Search in the topic names"
-msgstr ""
+msgstr "جستجو در نام موضوع‌ها"
 
 #: modules/johncms/forum/templates/public/search.twig:70
 msgid "Go to Topic"
-msgstr ""
+msgstr "رفتن به موضوع"
 
 #: modules/johncms/forum/templates/public/search.twig:83
 msgid "Your search did not match any results"
-msgstr ""
+msgstr "جستجوی شما نتیجه‌ای نداشت"
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the posts."
-msgstr ""
+msgstr "واژه‌های دیگری را امتحان کنید یا در پست‌ها جستجو کنید."
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the topic names."
-msgstr ""
+msgstr "واژه‌های دیگری را امتحان کنید یا در نام موضوع‌ها جستجو کنید."
 
 #: modules/johncms/forum/templates/public/search.twig:91
 msgid "Over the posts or the names of the topics, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "جستجو در پست‌ها یا نام موضوع‌ها به بزرگی و کوچکی حروف حساس نیست. عبارت باید از 4 تا 64 نویسه باشد. مرتبط‌ترین نتایج ابتدا نمایش داده می‌شوند."
 
 #: modules/johncms/forum/templates/public/search.twig:97
 msgid "Search History"
-msgstr ""
+msgstr "سابقهٔ جستجو"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Do you really want to clear the search history?"
-msgstr ""
+msgstr "آیا مطمئنید که می‌خواهید سابقهٔ جستجو را پاک کنید؟"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Clear"
-msgstr ""
+msgstr "پاک کردن"
 
 #: modules/johncms/forum/templates/public/search.twig:105
 msgid "Clear history"
-msgstr ""
+msgstr "پاک کردن سابقه"
 
 #: modules/johncms/forum/templates/public/section.twig:26
 msgid "Section Files"
-msgstr ""
+msgstr "فایل‌های بخش"
 
 #: modules/johncms/forum/templates/public/section.twig:38
 msgid "There are no sections in this category"
-msgstr ""
+msgstr "این دسته هیچ بخشی ندارد"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 msgid "Mark every topic as read?"
-msgstr ""
+msgstr "همهٔ موضوع‌ها خوانده‌شده علامت بخورند؟"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 #: modules/johncms/forum/templates/public/topic-list.twig:26
 msgid "Mark as read"
-msgstr ""
+msgstr "علامت‌گذاری به‌عنوان خوانده‌شده"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:45
 msgid "Hours"
-msgstr ""
+msgstr "ساعت"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:47
 msgid "Show period"
-msgstr ""
+msgstr "نمایش بازه"
 
 #: modules/johncms/forum/templates/public/topic.twig:50
 msgid "Actions with topic"
-msgstr ""
+msgstr "اقدامات موضوع"
 
 #: modules/johncms/forum/templates/public/topic.twig:59
 msgid "Move Topic"
-msgstr ""
+msgstr "انتقال موضوع"
 
 #: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Unfix Topic"
-msgstr ""
+msgstr "برداشتن سنجاق موضوع"
 
 #: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Pin Topic"
-msgstr ""
+msgstr "سنجاق کردن موضوع"
 
 #: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Open Topic"
-msgstr ""
+msgstr "باز کردن دوبارهٔ موضوع"
 
 #: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Close Topic"
-msgstr ""
+msgstr "بستن موضوع"
 
 #: modules/johncms/forum/templates/public/topic.twig:70
 msgid "Curators of the Topic"
-msgstr ""
+msgstr "سرپرستان موضوع"
 
 #: modules/johncms/forum/templates/public/topic.twig:129
 msgid "Filter by author is activated"
-msgstr ""
+msgstr "فیلتر بر اساس نویسنده فعال است"
 
 #: modules/johncms/forum/templates/public/topic.twig:191
 #: modules/johncms/forum/templates/public/visitors.twig:28
 msgid "Who is here"
-msgstr ""
+msgstr "چه کسانی اینجا هستند؟"
 
 #: modules/johncms/forum/templates/public/topic.twig:199
 #: modules/johncms/forum/templates/public/topic.twig:259
 msgid "Hide"
-msgstr ""
+msgstr "پنهان کردن"
 
 #: modules/johncms/forum/templates/public/topic.twig:205
 msgid "Its files go too. This cannot be undone."
-msgstr ""
+msgstr "فایل‌های پست هم حذف می‌شوند. این کار بازگشت‌پذیر نیست."
 
 #: modules/johncms/forum/templates/public/topic.twig:250
 msgid "Delete the topic?"
-msgstr ""
+msgstr "موضوع حذف شود؟"
 
 #: modules/johncms/forum/templates/public/topic.twig:273
 msgid "Do you really want to delete a poll?"
-msgstr ""
+msgstr "آیا مطمئنید که می‌خواهید نظرسنجی را حذف کنید؟"
 
 #: modules/johncms/forum/templates/public/topic.twig:299
 msgid "Do not answer this post"
-msgstr ""
+msgstr "لغو پاسخ"
 
 #: modules/johncms/forum/templates/public/topic.twig:324
 msgid "The topic is closed: no new posts."
-msgstr ""
+msgstr "موضوع بسته است و پست جدیدی نمی‌پذیرد."
 
 #: modules/johncms/forum/templates/public/topic.twig:328
 msgid "Sign in to answer in the topic."
-msgstr ""
+msgstr "برای پاسخ دادن در موضوع وارد حساب خود شوید."
 
 #: modules/johncms/forum/templates/public/topics.twig:56
 msgid "No topics in this section"
-msgstr ""
+msgstr "موضوعی در این بخش وجود ندارد"
 
 #: modules/johncms/forum/templates/public/topics.twig:57
 msgid "Start the first one."
-msgstr ""
+msgstr "اولین موضوع را بسازید."
 
 #: modules/johncms/forum/templates/public/visitors.twig:29
 #: modules/johncms/forum/templates/public/visitors.twig:33
 msgid "Users"
-msgstr ""
+msgstr "کاربران"
 
 #: modules/johncms/forum/templates/public/visitors.twig:30
 msgid "Guests"
-msgstr ""
+msgstr "مهمانان"
 

@@ -17,7 +17,7 @@ msgstr ""
 #: modules/johncms/online/src/Application/FiltersBuilder.php:25
 #: modules/johncms/online/templates/homepage/users.twig:9
 msgid "Guests"
-msgstr ""
+msgstr "مهمانان"
 
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:30
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:41
@@ -30,127 +30,127 @@ msgstr ""
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
 #: modules/johncms/online/templates/public/components/filters.twig:2
 msgid "Online"
-msgstr ""
+msgstr "آنلاین"
 
 #: modules/johncms/online/src/Application/Controllers/HistoryController.php:31
 #: modules/johncms/online/src/Application/FiltersBuilder.php:21
 msgid "History"
-msgstr ""
+msgstr "سابقه"
 
 #: modules/johncms/online/src/Application/Controllers/IndexController.php:31
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Who is online?"
-msgstr ""
+msgstr "چه کسانی آنلاین‌اند؟"
 
 #: modules/johncms/online/src/Application/Controllers/IpController.php:29
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:36
 #: modules/johncms/online/src/Application/FiltersBuilder.php:26
 msgid "IP Activity"
-msgstr ""
+msgstr "فعالیت نشانی‌های IP"
 
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:35
 #: modules/johncms/online/templates/public/ip.twig:28
 #: modules/johncms/online/templates/public/layout.twig:31
 msgid "IP details"
-msgstr ""
+msgstr "جزئیات نشانی IP"
 
 #: modules/johncms/online/src/Application/FiltersBuilder.php:20
 #: modules/johncms/online/templates/homepage/users.twig:8
 msgid "Users"
-msgstr ""
+msgstr "کاربران"
 
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:29
 msgid "Access denied"
-msgstr ""
+msgstr "دسترسی مجاز نیست"
 
 #: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:36
 msgid "Guest"
-msgstr ""
+msgstr "مهمان"
 
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Full list"
-msgstr ""
+msgstr "فهرست کامل"
 
 #: modules/johncms/online/templates/homepage/users.twig:22
 msgid "No members online"
-msgstr ""
+msgstr "هیچ عضوی آنلاین نیست"
 
 #: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
-msgstr ""
+msgstr "اعضایی که هم‌اکنون در حال مرور سایت هستند اینجا نمایش داده می‌شوند."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:15
 msgid "Copy IP"
-msgstr ""
+msgstr "کپی نشانی IP"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:70
 msgid "Whois lookup is unavailable. Try again later."
-msgstr ""
+msgstr "استعلام Whois در دسترس نیست. بعداً دوباره تلاش کنید."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:82
 msgid "User-Agents for this IP in the last 5 minutes"
-msgstr ""
+msgstr "عامل‌های کاربر این نشانی IP در 5 دقیقهٔ گذشته"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:96
 msgid "No User-Agents recorded in the last 5 minutes."
-msgstr ""
+msgstr "در 5 دقیقهٔ گذشته هیچ عامل کاربری ثبت نشده است."
 
 #: modules/johncms/online/templates/public/components/user-row.twig:3
 msgid "Last visit"
-msgstr ""
+msgstr "آخرین بازدید"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
-msgstr ""
+msgstr "جابه‌جایی بین صفحه‌ها"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"
-msgstr ""
+msgstr "آخرین فعالیت: %s ثانیه پیش"
 
 #: modules/johncms/online/templates/public/ip.twig:10
 msgid "Page requests and distinct User-Agents over the last 5 minutes."
-msgstr ""
+msgstr "درخواست‌های صفحه و عامل‌های کاربر متمایز در 5 دقیقهٔ گذشته."
 
 #: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s درخواست در 5 دقیقه"
+msgstr[1] "%s درخواست در 5 دقیقه"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
-msgstr ""
+msgstr "عامل‌های کاربر متمایز در 5 دقیقه: %s"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "%s UA / 5 min"
-msgstr ""
+msgstr "%s عامل کاربر در 5 دقیقه"
 
 #: modules/johncms/online/templates/public/ip.twig:36
 #: modules/johncms/online/templates/public/users.twig:28
 msgid "List is empty"
-msgstr ""
+msgstr "فهرست خالی است"
 
 #: modules/johncms/online/templates/public/layout.twig:15
 msgid "Total"
-msgstr ""
+msgstr "مجموع"
 
 #: modules/johncms/online/templates/public/layout.twig:46
 msgid "Could not load IP details."
-msgstr ""
+msgstr "بارگیری جزئیات نشانی IP ممکن نشد."
 
 #: modules/johncms/online/templates/public/layout.twig:47
 msgid "Open IP details page"
-msgstr ""
+msgstr "باز کردن صفحهٔ جزئیات نشانی IP"
 
 #: modules/johncms/online/templates/public/users.twig:11
 msgid "Users who visited in the last two days and are no longer online."
-msgstr ""
+msgstr "کاربرانی که در دو روز گذشته از سایت بازدید کرده‌اند و اکنون آنلاین نیستند."
 
 #: modules/johncms/online/templates/public/users.twig:13
 msgid "Guest sessions active in the last 5 minutes."
-msgstr ""
+msgstr "نشست‌های مهمان که در 5 دقیقهٔ گذشته فعال بوده‌اند."
 
 #: modules/johncms/online/templates/public/users.twig:15
 msgid "Registered users active in the last 5 minutes."
-msgstr ""
+msgstr "کاربران ثبت‌نام‌شده‌ای که در 5 دقیقهٔ گذشته فعال بوده‌اند."
 

@@ -17,11 +17,11 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:49
 msgid "For administration"
-msgstr ""
+msgstr "ویژهٔ تیم مدیریت"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:44
 msgid "Access forbidden"
-msgstr ""
+msgstr "دسترسی مجاز نیست"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:52
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:34
@@ -34,7 +34,7 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:56
 #: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
-msgstr ""
+msgstr "اطلاعات و پرسش‌های متداول"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:53
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
@@ -44,25 +44,25 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:57
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:67
 msgid "Smiles"
-msgstr ""
+msgstr "شکلک‌ها"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:32
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:54
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:63
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
-msgstr ""
+msgstr "تصویرهای نمایه"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:44
 msgid "Wrong data"
-msgstr ""
+msgstr "داده‌های نامعتبر"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:43
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:46
 msgid "The directory does not exist"
-msgstr ""
+msgstr "پوشه وجود ندارد"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:45
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
@@ -72,21 +72,21 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:44
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:48
 msgid "Back"
-msgstr ""
+msgstr "بازگشت"
 
 #: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:30
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:55
 msgid "Forum rules"
-msgstr ""
+msgstr "قوانین انجمن"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:56
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
-msgstr ""
+msgstr "چه مطالبی را می‌توان در انجمن منتشر کرد؟"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:64
 msgid "Ready-made pictures for the photo of your profile"
-msgstr ""
+msgstr "تصویرهای آماده برای نمایهٔ شما"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:65
 #: modules/johncms/help/templates/public/avatar-list.twig:17
@@ -94,16 +94,16 @@ msgstr ""
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s تصویر نمایه"
+msgstr[1] "%s تصویر نمایه"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:71
 msgid "Smilies"
-msgstr ""
+msgstr "شکلک‌ها"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:72
 msgid "Smilies for messages and your own set of favourites"
-msgstr ""
+msgstr "شکلک‌های پیام و مجموعهٔ شکلک‌های دلخواه شما"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:73
 #: modules/johncms/help/templates/public/catalog.twig:22
@@ -111,195 +111,195 @@ msgstr ""
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s شکلک"
+msgstr[1] "%s شکلک"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:40
 msgid "Access denied"
-msgstr ""
+msgstr "دسترسی مجاز نیست"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:43
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
 msgid "You are not logged in"
-msgstr ""
+msgstr "وارد حساب خود نشده‌اید"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
 #: modules/johncms/help/templates/public/catalog.twig:38
 #: modules/johncms/help/templates/public/smilies-list.twig:39
 msgid "My smilies"
-msgstr ""
+msgstr "شکلک‌های من"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:53
 msgid "File does not exist"
-msgstr ""
+msgstr "فایل وجود ندارد"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
 #: modules/johncms/help/templates/public/avatar-list.twig:35
 #: modules/johncms/help/templates/public/avatar-list.twig:36
 msgid "Set to Profile"
-msgstr ""
+msgstr "استفاده در نمایه"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
 msgid "Avatar has been successfully applied"
-msgstr ""
+msgstr "تصویر نمایه تغییر کرد"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
 msgid "Continue"
-msgstr ""
+msgstr "ادامه"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:87
 msgid "An error occurred"
-msgstr ""
+msgstr "خطایی رخ داد"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
 msgid "Are you sure you want to set yourself this avatar?"
-msgstr ""
+msgstr "آیا می‌خواهید این تصویر را برای نمایهٔ خود انتخاب کنید؟"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
 msgid "Save"
-msgstr ""
+msgstr "ذخیره"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:26
 #: modules/johncms/help/templates/public/catalog.twig:54
 #: modules/johncms/help/templates/public/smilies-list.twig:29
 msgid "The list is empty"
-msgstr ""
+msgstr "فهرست خالی است"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:29
 msgid "Choose an avatar to put it on your profile"
-msgstr ""
+msgstr "تصویر دلخواه را برای نمایهٔ خود انتخاب کنید"
 
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s مجموعه"
+msgstr[1] "%s مجموعه"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
-msgstr ""
+msgstr "مجموع:"
 
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
-msgstr ""
+msgstr "لغو"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"
-msgstr ""
+msgstr "ممنوع"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:19
 msgid "Advertising messages"
-msgstr ""
+msgstr "ارسال پیام‌های تبلیغاتی"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:20
 msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr ""
+msgstr "ارسال پیام‌هایی که مستقیم به نفرت نژادی، ملی یا مذهبی دامن می‌زنند"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:21
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr ""
+msgstr "ارسال پیام‌های توهین‌آمیز، مستهجن، رکیک، افترا‌آمیز، نفرت‌انگیز، تهدیدآمیز یا جنسی، یا هر محتوای دیگری که ممکن است ناقض قوانین باشد"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:22
 msgid "The messages obviously offending someone, espcially forum users"
-msgstr ""
+msgstr "ارسال پیام‌هایی که آشکارا به کسی، به‌ویژه کاربران انجمن، توهین می‌کنند"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:23
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr ""
+msgstr "تغییر عمدی املای نام مستعار دیگران برای توهین به آن‌ها"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:24
 msgid "Publishing deleted by moderator messages repeatedly"
-msgstr ""
+msgstr "انتشار دوبارهٔ پیام‌هایی که ناظر حذف کرده است"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:25
 msgid "Post messages not related to the topic"
-msgstr ""
+msgstr "ارسال پیام‌های نامرتبط با موضوع"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:26
 msgid "Continuing topics that have been closed by moderator"
-msgstr ""
+msgstr "ادامه دادن موضوع‌هایی که ناظر بسته است"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:32
 msgid "ABSOLUTELY FORBIDDEN"
-msgstr ""
+msgstr "اکیداً ممنوع"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:34
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr ""
+msgstr "اعتراض علنی به رفتار کاربران دیگر یا بحث دربارهٔ عملکرد ناظران در موضوع‌های عمومی. برای این کار از پیام خصوصی استفاده کنید"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:35
 msgid "Register the nicknames having offensive tone for other users"
-msgstr ""
+msgstr "انتخاب نام مستعاری که برای دیگر کاربران توهین‌آمیز است"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:41
 msgid "UNACCEPTABLE"
-msgstr ""
+msgstr "پذیرفتنی نیست"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr ""
+msgstr "نقل کامل پیام کاربر قبلی یا نقل پیام‌هایی که خودشان نقل‌قول دارند"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"
-msgstr ""
+msgstr "ارسال پیامی که تنها یک پیوند خارجی دارد"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:45
 msgid "Post messages written in translite"
-msgstr ""
+msgstr "نوشتن پیام‌ها با نویسه‌گردانی به خطی دیگر"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr ""
+msgstr "ارسال پیام‌های بی‌محتوا، مانند پیام‌هایی که فقط شکلک دارند یا عبارت‌هایی مانند «باشه»، «چی؟»، «کسی اینجاست؟» و مانند آن"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr ""
+msgstr "پیام‌هایی که برخلاف موارد بالا منتشر شوند، ویرایش یا حذف خواهند شد."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:74
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr ""
+msgstr "این قوانین برای همهٔ اعضا و ناظران است. تخلف‌های تکراری ممکن است به مسدودیت یا حتی حذف حساب بینجامد."
 
 #: modules/johncms/help/templates/public/index.twig:11
 msgid "The rules of the site and the pictures for your profile and messages"
-msgstr ""
+msgstr "قوانین سایت و تصویرهای مناسب نمایه و پیام‌های شما"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:14
 msgid "The smilies you keep at hand in the editor"
-msgstr ""
+msgstr "شکلک‌هایی که در ویرایشگر در دسترس شما هستند"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:22
 msgid "Your set is empty"
-msgstr ""
+msgstr "مجموعهٔ شما خالی است"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:23
 msgid "Pick smilies in the catalogue to keep them here"
-msgstr ""
+msgstr "شکلک‌ها را از فهرست انتخاب کنید تا اینجا در دسترس باشند"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:27
 #: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
-msgstr ""
+msgstr "افزودن شکلک‌ها"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:34
 msgid "Tick the smilies to take them out of your set"
-msgstr ""
+msgstr "شکلک‌هایی را که می‌خواهید از مجموعه بردارید علامت بزنید"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:60
 msgid "Remove from my smilies"
-msgstr ""
+msgstr "برداشتن از شکلک‌های من"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:37
 msgid "Tick the smilies to add them to your set"
-msgstr ""
+msgstr "شکلک‌هایی را که می‌خواهید به مجموعه اضافه کنید علامت بزنید"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:57
 msgid "In your set"
-msgstr ""
+msgstr "در مجموعهٔ شماست"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:66
 msgid "Add to my smilies"
-msgstr ""
+msgstr "افزودن به شکلک‌های من"
 

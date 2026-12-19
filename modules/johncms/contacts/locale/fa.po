@@ -15,12 +15,12 @@ msgstr ""
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:35
 msgid "Record deleted"
-msgstr ""
+msgstr "رکورد حذف شد"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:39
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:9
 msgid "Delete message"
-msgstr ""
+msgstr "حذف پیام"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:50
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:42
@@ -31,274 +31,274 @@ msgstr ""
 #: modules/johncms/contacts/src/Application/Services/ContactsPermissions.php:29
 #: modules/johncms/contacts/templates/admin/settings.twig:66
 msgid "Contacts"
-msgstr ""
+msgstr "تماس با ما"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:51
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:41
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:42
 #: modules/johncms/contacts/templates/admin/settings.twig:21
 msgid "Contact messages"
-msgstr ""
+msgstr "پیام‌های فرم تماس"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:75
 msgid "All"
-msgstr ""
+msgstr "همه"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:82
 msgid "New"
-msgstr ""
+msgstr "جدید"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:89
 msgid "Processed"
-msgstr ""
+msgstr "رسیدگی‌شده"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:36
 msgid "The message is marked as processed"
-msgstr ""
+msgstr "پیام به‌عنوان رسیدگی‌شده علامت خورد"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:40
 #, php-format
 msgid "Message from %s"
-msgstr ""
+msgstr "پیام از %s"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:45
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "خطا: نوشتن در فایل `system.local.php` ممکن نیست"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:50
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "تغییرات ذخیره شد"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:150
 #: modules/johncms/contacts/templates/public/index.twig:67
 msgid "Address"
-msgstr ""
+msgstr "نشانی"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:151
 #: modules/johncms/contacts/templates/public/index.twig:73
 msgid "Working hours"
-msgstr ""
+msgstr "ساعت کاری"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:152
 msgid "Text above the contact information"
-msgstr ""
+msgstr "متن بالای اطلاعات تماس"
 
 #: modules/johncms/contacts/src/Application/Controllers/ContactsController.php:66
 msgid "You must accept the consent to continue"
-msgstr ""
+msgstr "برای ادامه باید رضایت خود را اعلام کنید"
 
 #: modules/johncms/contacts/src/Application/Controllers/ContactsController.php:100
 msgid "Your message has been sent. We will reply as soon as possible."
-msgstr ""
+msgstr "پیام شما فرستاده شد. در اولین فرصت پاسخ می‌دهیم."
 
 #: modules/johncms/contacts/src/Application/Services/ContactsPermissions.php:28
 msgid "Change the contacts and read the messages of visitors"
-msgstr ""
+msgstr "تغییر اطلاعات تماس و خواندن پیام‌های بازدیدکنندگان"
 
 #: modules/johncms/contacts/src/Application/UseCases/SubmitContactMessageUseCase.php:71
 msgid "New message from the contact form"
-msgstr ""
+msgstr "پیام جدید از فرم تماس"
 
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:16
 msgid "Are you sure you want to delete this message?"
-msgstr ""
+msgstr "آیا مطمئنید که می‌خواهید این پیام را حذف کنید؟"
 
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:22
 msgid "Cancel"
-msgstr ""
+msgstr "لغو"
 
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:25
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:57
 #: modules/johncms/contacts/templates/admin/message.twig:17
 #: modules/johncms/contacts/templates/admin/results.twig:49
 msgid "Delete"
-msgstr ""
+msgstr "حذف"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:14
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:44
 #: modules/johncms/contacts/templates/admin/message.twig:74
 msgid "Contact message"
-msgstr ""
+msgstr "پیام فرم تماس"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:21
 #: modules/johncms/contacts/templates/admin/message.twig:37
 #: modules/johncms/contacts/templates/admin/results.twig:41
 msgid "Processed message"
-msgstr ""
+msgstr "پیام رسیدگی‌شده"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:23
 #: modules/johncms/contacts/templates/admin/message.twig:39
 #: modules/johncms/contacts/templates/admin/results.twig:39
 msgid "New message"
-msgstr ""
+msgstr "پیام جدید"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:31
 #: modules/johncms/contacts/templates/admin/message.twig:51
 #: modules/johncms/contacts/templates/admin/results.twig:23
 #: modules/johncms/contacts/templates/public/index.twig:133
 msgid "Message"
-msgstr ""
+msgstr "پیام"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:36
 #: modules/johncms/contacts/templates/admin/message.twig:61
 #: modules/johncms/contacts/templates/admin/results.twig:22
 msgid "Sender"
-msgstr ""
+msgstr "فرستنده"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:38
 #: modules/johncms/contacts/templates/admin/message.twig:65
 msgid "Name"
-msgstr ""
+msgstr "نام"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:39
 #: modules/johncms/contacts/templates/admin/message.twig:66
 #: modules/johncms/contacts/templates/public/index.twig:55
 msgid "E-mail"
-msgstr ""
+msgstr "ایمیل"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:46
 #: modules/johncms/contacts/templates/admin/message.twig:78
 #: modules/johncms/contacts/templates/admin/results.twig:24
 msgid "Status"
-msgstr ""
+msgstr "وضعیت"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:47
 #: modules/johncms/contacts/templates/admin/message.twig:79
 msgid "Received"
-msgstr ""
+msgstr "زمان دریافت"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:48
 #: modules/johncms/contacts/templates/admin/message.twig:80
 msgid "Processed on"
-msgstr ""
+msgstr "زمان رسیدگی"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:49
 #: modules/johncms/contacts/templates/admin/message.twig:81
 msgid "IP address"
-msgstr ""
+msgstr "نشانی IP"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:50
 #: modules/johncms/contacts/templates/admin/message.twig:82
 msgid "Browser"
-msgstr ""
+msgstr "مرورگر"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:61
 #: modules/johncms/contacts/templates/admin/message.twig:21
 msgid "Reply"
-msgstr ""
+msgstr "پاسخ دادن"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:68
 #: modules/johncms/contacts/templates/admin/message.twig:28
 msgid "Mark as processed"
-msgstr ""
+msgstr "علامت‌گذاری به‌عنوان رسیدگی‌شده"
 
 #: modules/johncms/contacts/templates/admin/message.twig:92
 msgid "Back to messages"
-msgstr ""
+msgstr "بازگشت به پیام‌ها"
 
 #: modules/johncms/contacts/templates/admin/results.twig:13
 msgid "The list is empty"
-msgstr ""
+msgstr "فهرست خالی است"
 
 #: modules/johncms/contacts/templates/admin/results.twig:21
 msgid "Date"
-msgstr ""
+msgstr "تاریخ"
 
 #: modules/johncms/contacts/templates/admin/results.twig:25
 msgid "Actions"
-msgstr ""
+msgstr "اقدامات"
 
 #: modules/johncms/contacts/templates/admin/results.twig:46
 msgid "View"
-msgstr ""
+msgstr "مشاهده"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:37
 msgid "Page texts"
-msgstr ""
+msgstr "متن‌های صفحه"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:70
 msgid "Public e-mail"
-msgstr ""
+msgstr "ایمیل عمومی"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:75
 #: modules/johncms/contacts/templates/public/index.twig:61
 msgid "Phone"
-msgstr ""
+msgstr "تلفن"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:85
 msgid "Feedback form"
-msgstr ""
+msgstr "فرم تماس"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:92
 msgid "Enable feedback form"
-msgstr ""
+msgstr "فعال کردن فرم تماس"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:94
 msgid "E-mail for notifications"
-msgstr ""
+msgstr "ایمیل دریافت اعلان‌ها"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:97
 msgid "Leave empty to use the site e-mail from the system settings."
-msgstr ""
+msgstr "برای استفاده از ایمیل سایت که در تنظیمات سامانه تعیین شده است، این فیلد را خالی بگذارید."
 
 #: modules/johncms/contacts/templates/admin/settings.twig:104
 #: modules/johncms/contacts/templates/admin/settings.twig:107
 msgid "Social networks and messengers"
-msgstr ""
+msgstr "شبکه‌های اجتماعی و پیام‌رسان‌ها"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:109
 msgid "One link per line in the format: Title|https://example.com"
-msgstr ""
+msgstr "در هر خط یک پیوند با این قالب وارد کنید: عنوان|https://example.com"
 
 #: modules/johncms/contacts/templates/public/index.twig:40
 msgid "No contacts yet"
-msgstr ""
+msgstr "هنوز اطلاعات تماسی درج نشده است"
 
 #: modules/johncms/contacts/templates/public/index.twig:41
 msgid "The ways to reach the site will appear here."
-msgstr ""
+msgstr "راه‌های تماس با سایت در اینجا نمایش داده می‌شوند."
 
 #: modules/johncms/contacts/templates/public/index.twig:49
 msgid "How to reach us"
-msgstr ""
+msgstr "راه‌های تماس با ما"
 
 #: modules/johncms/contacts/templates/public/index.twig:80
 msgid "We are on the web"
-msgstr ""
+msgstr "ما در فضای مجازی"
 
 #: modules/johncms/contacts/templates/public/index.twig:97
 msgid "Write to us"
-msgstr ""
+msgstr "برای ما بنویسید"
 
 #: modules/johncms/contacts/templates/public/index.twig:98
 msgid "We reply to the e-mail you give."
-msgstr ""
+msgstr "پاسخ را به نشانی ایمیلی که وارد می‌کنید می‌فرستیم."
 
 #: modules/johncms/contacts/templates/public/index.twig:104
 msgid "Wrong data"
-msgstr ""
+msgstr "داده‌های نامعتبر"
 
 #: modules/johncms/contacts/templates/public/index.twig:112
 msgid "Your name"
-msgstr ""
+msgstr "نام شما"
 
 #: modules/johncms/contacts/templates/public/index.twig:115
 msgid "The name of your account."
-msgstr ""
+msgstr "نام حساب کاربری شما."
 
 #: modules/johncms/contacts/templates/public/index.twig:124
 msgid "E-mail for reply"
-msgstr ""
+msgstr "نشانی ایمیل برای دریافت پاسخ"
 
 #: modules/johncms/contacts/templates/public/index.twig:136
 msgid "From 10 to 5000 characters."
-msgstr ""
+msgstr "از 10 تا 5000 نویسه."
 
 #: modules/johncms/contacts/templates/public/index.twig:142
 msgid "Leave this field empty"
-msgstr ""
+msgstr "این فیلد را خالی بگذارید"
 
 #: modules/johncms/contacts/templates/public/index.twig:168
 msgid "Send"
-msgstr ""
+msgstr "ارسال"
 

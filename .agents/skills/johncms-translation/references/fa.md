@@ -8,19 +8,22 @@ A translation may depart from the tables when the context requires it.
 
 ## Proposed terms
 
-The locale has no translations yet. They have not been reviewed by a native speaker: check them against the code on first use. Only the user moves them to the settled ones, once they or a native speaker confirm them.
+These terms have not been reviewed by a native speaker. Check them against the code in their context. Only the user moves them to the settled ones, once they or a native speaker confirm them.
 
 | English | Translation | Context |
 | --- | --- | --- |
 | account | حساب کاربری | |
 | admin panel | پنل مدیریت | |
 | article | مقاله | the library |
+| avatar | تصویر نمایه | |
 | ban (noun) | مسدودیت | the record, its reason or its term |
 | ban (verb) | مسدود کردن | |
 | clear | پاک کردن | empty a list, a cache or a form |
 | collection | مجموعه | |
 | comment | دیدگاه | |
 | consent | رضایت | |
+| consent form | رضایت‌نامه | a configured request for consent |
+| dashboard | پیشخوان | the admin panel |
 | delete | حذف | for good |
 | remove | برداشتن | take out of a list or off the site |
 | download (verb) | دانلود | |
@@ -30,25 +33,32 @@ The locale has no translations yet. They have not been reviewed by a native spea
 | folder | پوشه | |
 | guest | مهمان | |
 | guestbook | دفتر مهمانان | |
+| hide | پنهان کردن | keep the content and change its visibility |
 | ignore list | فهرست نادیده‌گرفته‌ها | |
+| item | مورد | a collection item |
 | karma | کارما | |
 | keywords | کلیدواژه‌ها | |
 | library | کتابخانه | |
 | message | پیام | private messages, the guestbook |
 | nickname | نام مستعار | |
+| notification | اعلان | |
 | permission | مجوز | |
 | poll | نظرسنجی | the forum |
 | post (noun) | پست | the forum, where the source also says `message` |
+| profile | نمایه | |
 | reaction | واکنش | |
+| record | رکورد | in collection lists and bulk actions |
 | registration | ثبت‌نام | |
 | role | نقش | |
 | search | جستجو | |
 | section | بخش | |
+| session | نشست | signed-in device or account |
 | settings | تنظیمات | |
 | sign in | ورود | |
 | sign out | خروج | |
 | smilies | شکلک‌ها | |
 | staff | تیم | |
+| tag | برچسب | content taxonomy |
 | theme | پوسته | the look of the site |
 | time | مدت | how long something took, not a time of day |
 | topic | موضوع | the forum |

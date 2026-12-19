@@ -15,33 +15,33 @@ msgstr ""
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
 msgid "Redirect to an external link"
-msgstr ""
+msgstr "انتقال به پیوند خارجی"
 
 #: modules/johncms/redirect/templates/public/index.twig:13
 msgid "External Link"
-msgstr ""
+msgstr "پیوند خارجی"
 
 #: modules/johncms/redirect/templates/public/index.twig:14
 msgid "ATTENTION!"
-msgstr ""
+msgstr "توجه!"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"
-msgstr ""
+msgstr "با باز کردن این پیوند، از سایت ما خارج می‌شوید و به سایت دیگری می‌روید."
 
 #: modules/johncms/redirect/templates/public/index.twig:20
 msgid "Administration of our site is not responsible for the content of external sites"
-msgstr ""
+msgstr "مدیریت سایت ما مسئولیتی در قبال محتوای سایت‌های دیگر ندارد."
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr ""
+msgstr "بهتر است اطلاعات ورود به %s (نام کاربری و گذرواژه) را در سایت‌های دیگر وارد نکنید."
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"
-msgstr ""
+msgstr "باز کردن پیوند"
 
 #: modules/johncms/redirect/templates/public/index.twig:31
 msgid "Back"
-msgstr ""
+msgstr "بازگشت"
 
