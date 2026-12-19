@@ -2005,7 +2005,7 @@ msgstr "De %d a %d segundos"
 
 #: modules/johncms/admin/templates/antiflood.twig:68
 msgid "The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here."
-msgstr "A equipe autorizada a publicar sem aguardar todo o intervalo espera apenas alguns segundos, conforme definido aqui."
+msgstr "A equipe autorizada a publicar sem aguardar todo o intervalo ainda espera alguns segundos, independentemente do que estiver definido aqui."
 
 #: modules/johncms/admin/templates/antiflood.twig:75
 msgid "Day mode"

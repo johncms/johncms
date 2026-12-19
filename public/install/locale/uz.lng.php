@@ -22,7 +22,7 @@
       'The login needs at least one letter or digit' => 'Foydalanuvchi nomida kamida bitta harf yoki raqam boʻlishi kerak',
       'ERROR: Can\'t write system.local.php' => 'XATO: system.local.php fayliga yozish mumkin emas',
       'Complete the installation' => 'Oʻrnatishni tugatish',
-      'During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements.' => 'Oʻrnatish jarayonida, CMS talablariga hostingning mos kelishi tekshiriladi ',
+      'During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements.' => 'Oʻrnatish jarayonida, CMS talablariga hostingning mos kelishi tekshiriladi.',
       'If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href="https://johncms.com/forum/" class="text-underline" rel="nofollow" target="_blank">our forum.</a>' => 'Agar oʻrnatishda qandaydir xatolikka duchkelsangiz va uni yecha olmasangiz bizning <a href="https://johncms.com/forum/" class="text-underline" rel="nofollow" target="_blank">forumimizga</a> kirib, soʻrashingiz mumkin',
       'Choose language' => 'Tilni tanlang',
       'Continue' => 'Davom etish',

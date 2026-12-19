@@ -189,7 +189,7 @@ Bu son eski usul hali ishlatilayotganida uning dastaklanishi bekor qilinmasligi 
       'Check that cron runs and mail:send-pending completes successfully. Messages scheduled for a later attempt are excluded.' => 'cron ishlayotganini va mail:send-pending buyrugʻi muvaffaqiyatli bajarilayotganini tekshiring. Keyinroq qayta yuborish rejalashtirilgan xatlar hisobga olinmaydi.',
       'Recommended parameters' => 'Tavsiya etilgan parametrlar',
       'opcache extension' => 'opcache kengaytmasi',
-      'It is recommended to install the php opcache extension for better performance.' => 'Yaxshiroq ishlashi uchun php opcache kengaytmasini oʻrnatish tavsiya qilinadi ',
+      'It is recommended to install the php opcache extension for better performance.' => 'Yaxshiroq ishlashi uchun php opcache kengaytmasini oʻrnatish tavsiya qilinadi.',
       'This result describes PHP CLI. Open this page in a browser to check the web server OPcache settings.' => 'Bu natija PHP CLI uchun. Veb-serverdagi OPcache sozlamalarini tekshirish uchun ushbu sahifani brauzerda oching.',
       'It is recommended to enable the php opcache extension to improve performance.' => 'Yaxshi ishlashi uchun php "opcache" kengaytmasini yoqish tavsiya qilinadi',
       'Pending database migrations' => 'Bajarilmagan maʼlumotlar bazasi migratsiyalari',

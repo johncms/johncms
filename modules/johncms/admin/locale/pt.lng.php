@@ -427,7 +427,7 @@
       'Time limit' => 'Limite de tempo',
       'seconds' => 'segundos',
       'From %d to %d seconds' => 'De %d a %d segundos',
-      'The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here.' => 'A equipe autorizada a publicar sem aguardar todo o intervalo espera apenas alguns segundos, conforme definido aqui.',
+      'The staff allowed to post without waiting out the full delay wait a few seconds whatever is set here.' => 'A equipe autorizada a publicar sem aguardar todo o intervalo ainda espera alguns segundos, independentemente do que estiver definido aqui.',
       'Day mode' => 'Modo diurno',
       'For the "Day / Night" mode' => 'Para o modo "Dia / Noite"',
       'Beginning of day' => 'Início do dia',

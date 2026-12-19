@@ -769,7 +769,7 @@ msgstr "opcache kengaytmasi"
 
 #: system/src/Checker/Checks/OpcacheCheck.php:49
 msgid "It is recommended to install the php opcache extension for better performance."
-msgstr "Yaxshiroq ishlashi uchun php opcache kengaytmasini oʻrnatish tavsiya qilinadi "
+msgstr "Yaxshiroq ishlashi uchun php opcache kengaytmasini oʻrnatish tavsiya qilinadi."
 
 #: system/src/Checker/Checks/OpcacheCheck.php:58
 msgid "This result describes PHP CLI. Open this page in a browser to check the web server OPcache settings."
