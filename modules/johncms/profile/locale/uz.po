@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Uzbek\n"
 "Language: uz_UZ\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: themes/default/templates/components/site-topbar.twig:20
 #: themes/default/templates/components/site-topbar.twig:39
@@ -22,12 +22,12 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:40
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:164
 msgid "My Account"
-msgstr "Mening sahifam"
+msgstr "Hisobim"
 
 #: themes/default/templates/components/site-topbar.twig:31
 #: modules/johncms/profile/templates/public/account.twig:49
 msgid "Public profile"
-msgstr ""
+msgstr "Ochiq profil"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:63
 #: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:29
@@ -43,70 +43,70 @@ msgstr "Mening profilim"
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:25
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:29
 msgid "Guestbook"
-msgstr "Mehmonxona"
+msgstr "Mehmonlar kitobi"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:74
 #, php-format
 msgid "Guestbook: %s"
-msgstr ""
+msgstr "Mehmonlar kitobi: %s"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:75
 #, php-format
 msgid "%d entry"
 msgid_plural "%d entries"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ta yozuv"
+msgstr[1] "%d ta yozuv"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:76
 msgid "No entries yet. Be the first."
-msgstr ""
+msgstr "Hozircha yozuvlar yoʻq. Birinchi boʻlib yozing."
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:77
 msgid "Write an entry"
-msgstr ""
+msgstr "Yozuv qoldirish"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:78
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to write in the guestbook."
-msgstr ""
+msgstr "Siz tizimga kirmagansiz. Mehmonlar kitobiga yozish uchun <a href=\"/login/\">tizimga kirishingiz</a> kerak."
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:79
 msgid "The entry was added"
-msgstr ""
+msgstr "Yozuv qoʻshildi"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:80
 msgid "The entry was saved"
-msgstr ""
+msgstr "Yozuv saqlandi"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:81
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:145
 msgid "The entry was deleted"
-msgstr ""
+msgstr "Yozuv oʻchirildi"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:82
 msgid "Delete this entry?"
-msgstr ""
+msgstr "Bu yozuv oʻchirilsinmi?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:84
 #, php-format
 msgid "Delete %d entry of %s here?"
 msgid_plural "Delete all %d entries of %s here?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%2$s foydalanuvchisining bu yerdagi %1$d ta yozuvi oʻchirilsinmi?"
+msgstr[1] "%2$s foydalanuvchisining bu yerdagi barcha %1$d ta yozuvi oʻchirilsinmi?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format
 msgid "%d entry was deleted"
 msgid_plural "%d entries were deleted"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ta yozuv oʻchirildi"
+msgstr[1] "%d ta yozuv oʻchirildi"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:89
 msgid "Edit entry"
-msgstr ""
+msgstr "Yozuvni tahrirlash"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:90
 msgid "Enter the text of the entry"
-msgstr ""
+msgstr "Yozuv matnini kiriting"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:64
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:75
@@ -121,13 +121,13 @@ msgstr "Faollik"
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:72
 #, php-format
 msgid "Activity: %s"
-msgstr ""
+msgstr "Faollik: %s"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
 #: modules/johncms/profile/templates/public/account.twig:23
 msgid "Messages"
-msgstr "Xatlar"
+msgstr "Xabarlar"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
 msgid "Themes"
@@ -135,12 +135,12 @@ msgstr "Mavzular"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
 msgid "Guestbook entries"
-msgstr ""
+msgstr "Mehmonlar kitobidagi yozuvlar"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:55
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:55
 msgid "An error occurred"
-msgstr "Xato ro‘y berdi"
+msgstr "Xato roʻy berdi"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:62
 msgid "The avatar is successfully uploaded"
@@ -153,7 +153,7 @@ msgstr "Avatarni yuklash"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:97
 msgid "User banned"
-msgstr "Foydalanuvchi to'sib qo'yildi"
+msgstr "Foydalanuvchi toʻsib qoʻyildi"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:111
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:132
@@ -161,19 +161,19 @@ msgstr "Foydalanuvchi to'sib qo'yildi"
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:236
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:141
 msgid "Wrong data"
-msgstr "Noto'g'ri ma'lumotlar"
+msgstr "Notoʻgʻri maʼlumotlar"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:118
 msgid "Ban terminated"
-msgstr "To'siqni bekor qilish"
+msgstr "Taqiq bekor qilindi"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:137
 msgid "Ban deleted"
-msgstr "To'siq o'chirildi"
+msgstr "Taqiq oʻchirildi"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:150
 msgid "Violations history cleared"
-msgstr "Qoidabuzilishlar tarixi tozalandi"
+msgstr "Qoidabuzarliklar tarixi tozalandi"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:156
 msgid "Violations History"
@@ -183,21 +183,21 @@ msgstr "Qoidabuzarliklar tarixi"
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:203
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:216
 msgid "Ban the User"
-msgstr "Foydalanuvchi to'silgan"
+msgstr "Foydalanuvchini toʻsib qoʻyish"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:59
 msgid "Password successfully changed"
-msgstr "Parol muvaffaqiyatli o'zgardi"
+msgstr "Parol muvaffaqiyatli oʻzgardi"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:66
 #: modules/johncms/profile/templates/public/account.twig:37
 msgid "Change Password"
-msgstr "Parolni o‘zgartirish"
+msgstr "Parolni oʻzgartirish"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:69
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:159
 msgid "Data saved"
-msgstr "Ma'lumotlar saqlandi"
+msgstr "Maʼlumotlar saqlandi"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:81
 msgid "Avatar is successfully removed"
@@ -228,20 +228,20 @@ msgstr "IP tarixi"
 #: modules/johncms/profile/templates/public/view.twig:190
 #: modules/johncms/profile/templates/public/view.twig:194
 msgid "Karma"
-msgstr "Ovozlar"
+msgstr "Karma"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:77
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:237
 msgid "Access forbidden"
-msgstr "Ruxsat yo'q"
+msgstr "Ruxsat yoʻq"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
 msgid "New responses"
-msgstr "Yangi ovozlar"
+msgstr "Yangi fikrlar"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"
-msgstr "Siz muvaffaqtiyatli ovoz berdingiz"
+msgstr "Siz muvaffaqiyatli ovoz berdingiz"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:199
 msgid "Vote for"
@@ -250,16 +250,16 @@ msgstr "Ovoz bering"
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:216
 #: modules/johncms/profile/templates/public/components/list-footer.twig:9
 msgid "Back"
-msgstr "Ortga"
+msgstr "Orqaga"
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:34
 #: modules/johncms/profile/templates/public/account.twig:39
 msgid "Linked accounts"
-msgstr ""
+msgstr "Bogʻlangan hisoblar"
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:58
 msgid "The service has been detached"
-msgstr ""
+msgstr "Xizmat bilan bogʻlanish uzildi"
 
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:62
 msgid "The photo is successfully uploaded"
@@ -282,23 +282,23 @@ msgstr "Sozlamalarni tiklash"
 #: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:38
 #, php-format
 msgid "For user %s default settings were set."
-msgstr "%s foydalanuvchi uchun standart sozlamalar o'rnatildi."
+msgstr "%s foydalanuvchi uchun standart sozlamalar oʻrnatildi."
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
 #: modules/johncms/profile/templates/public/account.twig:38
 msgid "My Devices"
-msgstr ""
+msgstr "Qurilmalarim"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:79
 msgid "The device has been signed out"
-msgstr ""
+msgstr "Qurilmadagi seans tugatildi"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:94
 #, php-format
 msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ta qurilmadagi seans tugatildi"
+msgstr[1] "%d ta qurilmadagi seans tugatildi"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:96
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:119
@@ -309,17 +309,17 @@ msgstr "Sozlamalar muvaffaqiyatli saqlandi"
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:103
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:207
 msgid "Default settings are set"
-msgstr "Standart sozlamalar o'rnatildi"
+msgstr "Standart sozlamalar oʻrnatildi"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:163
 #: modules/johncms/profile/templates/public/account.twig:36
 #: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
 msgid "Settings"
-msgstr "Sozlovlar"
+msgstr "Sozlamalar"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:184
 msgid "General"
-msgstr ""
+msgstr "Umumiy"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:189
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
@@ -328,61 +328,61 @@ msgstr ""
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:11
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:15
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
 msgid "For registered users only"
-msgstr "Faqat ro'yxatdan o'tgan foydalanuvchilar uchun"
+msgstr "Faqat roʻyxatdan oʻtgan foydalanuvchilar uchun"
 
 #: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:227
 msgid "Ban"
-msgstr "To'sib qo'yish"
+msgstr "Taqiq"
 
 #: modules/johncms/profile/src/Application/Services/ProfilePermissions.php:29
 msgid "Delete a karma entry"
-msgstr ""
+msgstr "Karma yozuvini oʻchirish"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
-msgstr "Barcha maydonlarni to'ldirish kerak"
+msgstr "Barcha maydonlarni toʻldirish kerak"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:43
 msgid "Old password entered incorrectly"
-msgstr "Eski parol noto'g'ri kiritilgan"
+msgstr "Eski parol notoʻgʻri kiritilgan"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:47
 msgid "The password confirmation you entered is wrong"
-msgstr "Siz kiritgan parol noto‘g‘ri"
+msgstr "Tasdiqlash uchun kiritilgan parol mos kelmadi"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:52
 msgid "The password must contain at least 6 characters"
-msgstr "Parol kamida 6 ta belgidan iborat bo'lishi kerak"
+msgstr "Parol kamida 6 ta belgidan iborat boʻlishi kerak"
 
 #: modules/johncms/profile/src/Application/UseCases/GetActivityUseCase.php:135
 msgid "Guestbook entry"
-msgstr ""
+msgstr "Mehmonlar kitobidagi yozuv"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanFormContextUseCase.php:34
 msgid "You do not have enough rights to ban this user"
-msgstr "Sizda ushbu foydalanuvchini to'sish uchun etarli huquqlaringiz yo'q"
+msgstr "Sizda ushbu foydalanuvchini toʻsish uchun etarli huquqlaringiz yoʻq"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42
 #: modules/johncms/profile/templates/public/ban.twig:23
 msgid "Full block"
-msgstr "To'liq blokirovka"
+msgstr "Toʻliq blokirovka"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:43
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:44
 #: modules/johncms/profile/templates/public/ban.twig:27
 msgid "Private messages"
-msgstr "Shaxsiy habarlar"
+msgstr "Shaxsiy xabarlar"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:45
 #: modules/johncms/profile/templates/public/ban.twig:31
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:37
 msgid "Comments"
-msgstr "Sharxlar"
+msgstr "Sharhlar"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:48
 #: modules/johncms/profile/templates/public/ban.twig:47
@@ -391,19 +391,19 @@ msgstr "Kutubxona"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:70
 msgid "Cancel Ban"
-msgstr "To'siqni bekor qilish"
+msgstr "Taqiqni bekor qilish"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:71
 msgid "Ban time is going to the end. Infrigement will be saved in the bans history"
-msgstr "To'siq vaqti tugaydi. Qoidabuzarliklar To'siqlar bo'limida saqlanadi"
+msgstr "Taqiq bekor qilinadi. Qoidabuzarlik yozuvi tarixda qoladi."
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:78
 msgid "Delete Ban"
-msgstr "To'siqni o'chirish"
+msgstr "Taqiqni oʻchirish"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:79
 msgid "Removing ban along with a record in the bans history"
-msgstr "Taqiqlarni olib tashlash va taqiqlar tarixi"
+msgstr "Taqiq va uning tarixdagi yozuvi oʻchiriladi."
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:91
 #: modules/johncms/profile/templates/public/ban.twig:73
@@ -412,7 +412,7 @@ msgstr "Bekor qilishgacha"
 
 #: modules/johncms/profile/src/Application/UseCases/GetEditContextUseCase.php:45
 msgid "You cannot edit profile of higher administration"
-msgstr "Siz o'zingizdan yuqori lavozimdagi foydalanuvchi xabarini tahrirlay olmaysiz"
+msgstr "Lavozimi siznikidan yuqori boʻlgan maʼmurning profilini tahrirlay olmaysiz."
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:72
 msgid "All"
@@ -439,7 +439,7 @@ msgstr "Tasdiqlanish uchun navbatda"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:201
 msgid "E-mail address is not confirmed"
-msgstr ""
+msgstr "E-pochta manzili tasdiqlanmagan"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:221
 msgid "Edit"
@@ -453,16 +453,16 @@ msgstr "Tahrirlash"
 #: modules/johncms/profile/templates/public/karma.twig:52
 #: modules/johncms/profile/templates/public/karma.twig:54
 msgid "Delete"
-msgstr "O‘chirish"
+msgstr "Oʻchirish"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:75
 msgid "Signed in with a password"
-msgstr ""
+msgstr "Parol bilan kirilgan"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:80
 #, php-format
 msgid "Signed in through %s"
-msgstr ""
+msgstr "%s orqali kirilgan"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
@@ -470,20 +470,20 @@ msgstr "Sizga ovoz berish mumkin emas"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:52
 msgid "It is forbidden to vote for administration"
-msgstr "Sayt ma'muryatiga ovoz berish ta'qiqlangan"
+msgstr "Sayt maʼmuryatiga ovoz berish taʼqiqlangan"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:56
 msgid "Cheating karma is forbidden"
-msgstr "Ovozlarni soxtalashtirish taqiqlanadi"
+msgstr "Karmani sunʼiy oshirish taqiqlanadi"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:62
 #, php-format
 msgid "Users can take part in voting if they have stayed on a site not less %s and their score on the forum %d posts."
-msgstr "Foydalanuvchilar ovoz berishda ishtirok etishlari mumkin, agar ular kamida %s saytda bo'lishgan bo'lsa va forumdagi habarlari %d bo'lsa"
+msgstr "Ovoz berish uchun foydalanuvchi saytda kamida %s vaqt oʻtkazgan va forumda kamida %d ta xabar yozgan boʻlishi kerak."
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:63
 msgid "days"
-msgstr "Kunlar"
+msgstr "kun"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:70
 msgid "You can vote for single user just one time for 24 hours"
@@ -492,15 +492,15 @@ msgstr "24 soat davomida bitta foydalanuvchi uchun faqat bir marta ovoz berish m
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:76
 #, php-format
 msgid "You have exceeded the limit of votes. New voices will be added %s"
-msgstr "Sizning ovoz berish imkoniyatingiz tugadi, yangi ovozni %s da qo'shish mumkin"
+msgstr "Sizning ovoz berish imkoniyatingiz tugadi, yangi ovozni %s da qoʻshish mumkin"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:123
 msgid "Confirm email change"
-msgstr ""
+msgstr "E-pochta manzili oʻzgarishini tasdiqlash"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:140
 msgid "The procedure for changing the email address was started"
-msgstr ""
+msgstr "E-pochta manzilini oʻzgartirish boshlandi"
 
 #: modules/johncms/profile/src/Application/UseCases/UploadAvatarUseCase.php:29
 #: modules/johncms/profile/src/Application/UseCases/UploadPhotoUseCase.php:31
@@ -509,38 +509,38 @@ msgstr "Faylning hajmi juda katta"
 
 #: modules/johncms/profile/templates/public/account.twig:21
 msgid "Communication"
-msgstr ""
+msgstr "Muloqot"
 
 #: modules/johncms/profile/templates/public/account.twig:24
 msgid "My guestbook"
-msgstr ""
+msgstr "Mehmonlar kitobim"
 
 #: modules/johncms/profile/templates/public/account.twig:29
 msgid "Sections"
-msgstr "Bo'limlar"
+msgstr "Boʻlimlar"
 
 #: modules/johncms/profile/templates/public/account.twig:34
 msgid "Account and security"
-msgstr ""
+msgstr "Hisob va xavfsizlik"
 
 #: modules/johncms/profile/templates/public/account.twig:58
 #: modules/johncms/profile/templates/public/view.twig:135
 msgid "Registered"
-msgstr "Azo bo'lgan"
+msgstr "Roʻyxatdan oʻtgan sana"
 
 #: modules/johncms/profile/templates/public/account.twig:79
 msgid "Unread messages"
-msgstr ""
+msgstr "Oʻqilmagan xabarlar"
 
 #: modules/johncms/profile/templates/public/activity.twig:22
 #: modules/johncms/profile/templates/public/ip-history.twig:25
 #: modules/johncms/profile/templates/public/karma.twig:29
 msgid "The list is empty"
-msgstr "Ro‘yxat bo‘sh"
+msgstr "Roʻyxat boʻsh"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:20
 msgid "User:"
-msgstr "Foydalanuvchi"
+msgstr "Foydalanuvchi:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:31
 msgid "Active"
@@ -548,11 +548,11 @@ msgstr "Faol"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:43
 msgid "Blocked by:"
-msgstr "To'sib qo'ygan:"
+msgstr "Toʻsib qoʻygan:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:47
 msgid "Time:"
-msgstr "Vaqt"
+msgstr "Muddat:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:51
 msgid "Remains:"
@@ -560,7 +560,7 @@ msgstr "Qoldi:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:70
 msgid "List is empty"
-msgstr "Ro‘yxat bo‘sh"
+msgstr "Roʻyxat boʻsh"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Are you sure want to clean entire history of user violations?"
@@ -576,15 +576,15 @@ msgstr "Tarixni tozalash"
 
 #: modules/johncms/profile/templates/public/ban.twig:17
 msgid "Ban:"
-msgstr "To'sib qo'yish"
+msgstr "Taqiq:"
 
 #: modules/johncms/profile/templates/public/ban.twig:19
 msgid "Ban type"
-msgstr "To'sib qo'yish turi"
+msgstr "Toʻsib qoʻyish turi"
 
 #: modules/johncms/profile/templates/public/ban.twig:51
 msgid "Ban time"
-msgstr "To'sib qo'yish vaqti"
+msgstr "Toʻsib qoʻyish vaqti"
 
 #: modules/johncms/profile/templates/public/ban.twig:53
 msgid "Time"
@@ -608,7 +608,7 @@ msgstr "Sababi"
 
 #: modules/johncms/profile/templates/public/ban.twig:83
 msgid "Apply Ban"
-msgstr "Amal qilishi"
+msgstr "Taqiqni qoʻllash"
 
 #: modules/johncms/profile/templates/public/ban.twig:84
 #: modules/johncms/profile/templates/public/edit.twig:273
@@ -625,38 +625,38 @@ msgstr "Bekor qilish"
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
 #: modules/johncms/profile/templates/public/components/topic-row.twig:6
 msgid "Hidden"
-msgstr ""
+msgstr "Yashirilgan"
 
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
-msgstr "Jami"
+msgstr "Jami:"
 
 #: modules/johncms/profile/templates/public/components/message-row.twig:13
 #: modules/johncms/profile/templates/public/components/topic-row.twig:13
 msgid "To message"
-msgstr "Xabarga o‘tish"
+msgstr "Xabarga oʻtish"
 
 #: modules/johncms/profile/templates/public/edit.twig:29
 msgid "Delete the avatar?"
-msgstr ""
+msgstr "Avatar oʻchirilsinmi?"
 
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
-msgstr ""
+msgstr "Surat oʻchirilsinmi?"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
-msgstr "Tahallusingiz"
+msgstr "Foydalanuvchi nomi"
 
 #: modules/johncms/profile/templates/public/edit.twig:50
 #: modules/johncms/profile/templates/public/edit.twig:57
 #: modules/johncms/profile/templates/public/edit.twig:66
 msgid "Nickname"
-msgstr "Sizning tahallus"
+msgstr "Taxallus"
 
 #: modules/johncms/profile/templates/public/edit.twig:62
 msgid "Min.2, Max. 20"
-msgstr ""
+msgstr "Kamida 2 ta, koʻpi bilan 20 ta"
 
 #: modules/johncms/profile/templates/public/edit.twig:70
 #: modules/johncms/profile/templates/public/edit.twig:76
@@ -666,11 +666,11 @@ msgstr "Holati"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
-msgstr ""
+msgstr "Koʻpi bilan 50 ta"
 
 #: modules/johncms/profile/templates/public/edit.twig:84
 msgid "Avatar"
-msgstr ""
+msgstr "Avatar"
 
 #: modules/johncms/profile/templates/public/edit.twig:92
 #: modules/johncms/profile/templates/public/edit.twig:115
@@ -679,7 +679,7 @@ msgstr "Yuklash"
 
 #: modules/johncms/profile/templates/public/edit.twig:94
 msgid "Select in Catalog"
-msgstr "Bo'limni tanlang"
+msgstr "Katalogdan tanlash"
 
 #: modules/johncms/profile/templates/public/edit.twig:104
 #: modules/johncms/profile/templates/public/edit.twig:108
@@ -688,7 +688,7 @@ msgstr "Foto"
 
 #: modules/johncms/profile/templates/public/edit.twig:122
 msgid "Personal info"
-msgstr "Shaxsiy ma’lumotlar"
+msgstr "Shaxsiy maʼlumotlar"
 
 #: modules/johncms/profile/templates/public/edit.twig:125
 #: modules/johncms/profile/templates/public/edit.twig:131
@@ -697,7 +697,7 @@ msgstr "Ismingiz"
 
 #: modules/johncms/profile/templates/public/edit.twig:137
 msgid "Date of birth (d.m.y)"
-msgstr "Tug'ilgan sana (d.m.y)"
+msgstr "Tugʻilgan sana (d.m.y)"
 
 #: modules/johncms/profile/templates/public/edit.twig:140
 msgid "Day"
@@ -720,12 +720,12 @@ msgstr "Shahar, Mamlakat"
 #: modules/johncms/profile/templates/public/edit.twig:171
 #: modules/johncms/profile/templates/public/view.twig:179
 msgid "About myself"
-msgstr "O'zi haqida"
+msgstr "Oʻzi haqida"
 
 #: modules/johncms/profile/templates/public/edit.twig:175
 #: modules/johncms/profile/templates/public/view.twig:159
 msgid "Contacts"
-msgstr "Aloqalar"
+msgstr "Aloqa maʼlumotlari"
 
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
@@ -737,29 +737,29 @@ msgstr "Telefon raqami"
 #: modules/johncms/profile/templates/public/edit.twig:194
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "E-mail"
-msgstr "Elektron manzili"
+msgstr "E-pochta"
 
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
-msgstr ""
+msgstr "Yangi e-pochta manzili:"
 
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
-msgstr ""
+msgstr "Pochtangizni tekshiring va manzilni tasdiqlang."
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
-msgstr "Profilda ko'rsatish"
+msgstr "Profilda koʻrsatish"
 
 #: modules/johncms/profile/templates/public/edit.twig:209
 msgid "Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account."
-msgstr "Ogohlantirish! Elektron pochtangizni to'g'ri kiriting. Parolingiz esingizdan chiqqan taqdirda elektron pochta orqali parolni tiklashingiz mumkin bo'ladi."
+msgstr "Ogohlantirish! Elektron pochtangizni toʻgʻri kiriting. Parolingiz esingizdan chiqqan taqdirda elektron pochta orqali parolni tiklashingiz mumkin boʻladi."
 
 #: modules/johncms/profile/templates/public/edit.twig:212
 #: modules/johncms/profile/templates/public/edit.twig:218
 #: modules/johncms/profile/templates/public/view.twig:170
 msgid "Skype"
-msgstr ""
+msgstr "Skype"
 
 #: modules/johncms/profile/templates/public/edit.twig:224
 #: modules/johncms/profile/templates/public/edit.twig:230
@@ -769,11 +769,11 @@ msgstr "Web Sayt"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
-msgstr "Ma'muriy Vazifalari"
+msgstr "Maʼmuriy amallar"
 
 #: modules/johncms/profile/templates/public/edit.twig:239
 msgid "Admin notes"
-msgstr ""
+msgstr "Maʼmur eslatmalari"
 
 #: modules/johncms/profile/templates/public/edit.twig:246
 msgid "Prohibit Karma"
@@ -793,7 +793,7 @@ msgstr "Saytdagi lavozimlar"
 
 #: modules/johncms/profile/templates/public/edit.twig:266
 msgid "Roles of the account"
-msgstr ""
+msgstr "Hisob rollari"
 
 #: modules/johncms/profile/templates/public/edit.twig:272
 #: modules/johncms/profile/templates/public/forum-settings.twig:29
@@ -819,11 +819,11 @@ msgstr "Sozlamalarni tiklash"
 
 #: modules/johncms/profile/templates/public/images.twig:15
 msgid "Choose file"
-msgstr "Faylni tanlang"
+msgstr "Faylni tanlash"
 
 #: modules/johncms/profile/templates/public/images.twig:21
 msgid "Allowed image formats: JPG, PNG, GIF. File size should not exceed %d kb.<br>The new image will replace old (if was)."
-msgstr "Ruxsat etilgan rasm formatlari: JPG, GIF, PNG. Fayl hajmi %d dan oshmasligi kerak. Yangi qo'shilgan rasm eskisini o'rniga yuklanadi."
+msgstr "Ruxsat etilgan surat formatlari: JPG, PNG va GIF. Fayl hajmi koʻpi bilan %d KB.<br>Yangi surat mavjud suratning oʻrnini egallaydi."
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:14
 msgid "Type of vote"
@@ -835,61 +835,61 @@ msgstr "Ovoz soni"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:31
 msgid "Comment"
-msgstr "Sharx"
+msgstr "Sharh"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:35
 #: modules/johncms/profile/templates/public/view.twig:213
 msgid "Vote"
-msgstr "Ovoz"
+msgstr "Ovoz berish"
 
 #: modules/johncms/profile/templates/public/karma.twig:52
 msgid "Do you really want to delete comment?"
-msgstr "Rostdan sharxni o'chirmoqchimisiz?"
+msgstr "Rostdan sharhni oʻchirmoqchimisiz?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 msgid "Do you really want to delete all reviews about user?"
-msgstr "Haqiqatan ham foydalanuvchi haqidagi barcha sharhlarni yo'q qilmoqchimisiz?"
+msgstr "Haqiqatan ham foydalanuvchi haqidagi barcha sharhlarni yoʻq qilmoqchimisiz?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 #: modules/johncms/profile/templates/public/karma.twig:67
 msgid "Reset Karma"
-msgstr "Ovozlarni yangilash"
+msgstr "Karmani tiklash"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:26
 msgid "Unavailable"
-msgstr ""
+msgstr "Mavjud emas"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:31
 msgid "Linked"
-msgstr ""
+msgstr "Bogʻlangan"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:37
 msgid "Detach"
-msgstr ""
+msgstr "Bogʻlanishni uzish"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:41
 msgid "No services are linked to your account"
-msgstr ""
+msgstr "Hisobingizga hech qanday xizmat bogʻlanmagan"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:46
 msgid "Link another service"
-msgstr ""
+msgstr "Boshqa xizmatni bogʻlash"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:21
 msgid "Who can write you?"
-msgstr "Sizga kimlar yozishi mumkin"
+msgstr "Sizga kim yoza oladi?"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:25
 msgid "All can write"
-msgstr "Barcha yozish mumkin"
+msgstr "Hamma yoza oladi"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:29
 msgid "Only people I already have a conversation with"
-msgstr ""
+msgstr "Faqat avval suhbatlashgan kishilar"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:31
 msgid "Those in your blacklist cannot write to you either way."
-msgstr ""
+msgstr "Toʻsib qoʻyilgan foydalanuvchilar baribir sizga yoza olmaydi."
 
 #: modules/johncms/profile/templates/public/password.twig:18
 #: modules/johncms/profile/templates/public/password.twig:24
@@ -908,44 +908,44 @@ msgstr "Parolni qaytaring"
 
 #: modules/johncms/profile/templates/public/sessions.twig:51
 msgid "Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it."
-msgstr ""
+msgstr "Bu yerda hisobingizga kirilgan qurilmalar koʻrsatilgan. Tanimagan qurilmangizdagi seansni tugating."
 
 #: modules/johncms/profile/templates/public/sessions.twig:56
 msgid "This device"
-msgstr ""
+msgstr "Bu qurilma"
 
 #: modules/johncms/profile/templates/public/sessions.twig:64
 msgid "Other devices"
-msgstr ""
+msgstr "Boshqa qurilmalar"
 
 #: modules/johncms/profile/templates/public/sessions.twig:70
 msgid "Sign out on all other devices"
-msgstr ""
+msgstr "Barcha boshqa qurilmalardagi seanslarni tugatish"
 
 #: modules/johncms/profile/templates/public/sessions.twig:77
 msgid "No other devices"
-msgstr ""
+msgstr "Boshqa qurilmalar yoʻq"
 
 #: modules/johncms/profile/templates/public/sessions.twig:78
 msgid "Your account is not signed in anywhere else."
-msgstr ""
+msgstr "Hisobingizga boshqa qurilmalardan kirilmagan."
 
 #: modules/johncms/profile/templates/public/sessions.twig:21
 msgid "Unknown device"
-msgstr ""
+msgstr "Nomaʼlum qurilma"
 
 #: modules/johncms/profile/templates/public/sessions.twig:32
 msgid "Active now"
-msgstr ""
+msgstr "Hozir faol"
 
 #: modules/johncms/profile/templates/public/sessions.twig:35
 msgid "Signed in"
-msgstr ""
+msgstr "Kirilgan"
 
 #: modules/johncms/profile/templates/public/sessions.twig:40
 msgctxt "device"
 msgid "Sign out"
-msgstr ""
+msgstr "Chiqish"
 
 #: modules/johncms/profile/templates/public/settings.twig:25
 msgid "Time settings"
@@ -954,7 +954,7 @@ msgstr "Soatni sozlash"
 #: modules/johncms/profile/templates/public/settings.twig:27
 #: modules/johncms/profile/templates/public/settings.twig:35
 msgid "Shift of time"
-msgstr "Vaqt O'zgarishi"
+msgstr "Vaqt Oʻzgarishi"
 
 #: modules/johncms/profile/templates/public/settings.twig:38
 msgid "System time"
@@ -966,23 +966,23 @@ msgstr "Tizim Vazifalari"
 
 #: modules/johncms/profile/templates/public/settings.twig:45
 msgid "Direct URL"
-msgstr "Tashqi URL"
+msgstr "Bevosita havola"
 
 #: modules/johncms/profile/templates/public/settings.twig:49
 msgid "Youtube Player"
-msgstr "Yutub playeri"
+msgstr "YouTube pleyeri"
 
 #: modules/johncms/profile/templates/public/settings.twig:52
 msgid "Mentions"
-msgstr ""
+msgstr "Eslatib oʻtishlar"
 
 #: modules/johncms/profile/templates/public/settings.twig:55
 msgid "Others can mention me"
-msgstr ""
+msgstr "Boshqalar meni eslatib oʻtishi mumkin"
 
 #: modules/johncms/profile/templates/public/settings.twig:57
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
-msgstr ""
+msgstr "Kimdir xabar yoki sharhda @%s deb yozsa, sizga bildirishnoma keladi. Bu sozlama oʻchirilsa, foydalanuvchi nomingiz taklif qilinmaydi va sizni eslatib oʻtishganda bildirishnoma kelmaydi."
 
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
@@ -1000,7 +1000,7 @@ msgstr "Tashqi koʻrinishi"
 #: modules/johncms/profile/templates/public/settings.twig:74
 #: modules/johncms/profile/templates/public/settings.twig:81
 msgid "Size of Lists"
-msgstr "Ro'yhatlar hajmi"
+msgstr "Roʻyxatlar hajmi"
 
 #: modules/johncms/profile/templates/public/settings.twig:86
 #: modules/johncms/profile/templates/public/settings.twig:88
@@ -1013,25 +1013,25 @@ msgstr "Standart holat"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "online"
-msgstr ""
+msgstr "onlayn"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "offline"
-msgstr ""
+msgstr "oflayn"
 
 #: modules/johncms/profile/templates/public/view.twig:50
 #: modules/johncms/profile/templates/public/view.twig:288
 msgid "Online now"
-msgstr ""
+msgstr "Hozir onlayn"
 
 #: modules/johncms/profile/templates/public/view.twig:52
 #: modules/johncms/profile/templates/public/view.twig:287
 msgid "Last visit"
-msgstr "So'nggi tashrif"
+msgstr "Soʻnggi tashrif"
 
 #: modules/johncms/profile/templates/public/view.twig:57
 msgid "User is banned"
-msgstr "Foydalanuvchi to'silgan"
+msgstr "Foydalanuvchi toʻsilgan"
 
 #: modules/johncms/profile/templates/public/view.twig:58
 msgid "Reason:"
@@ -1044,26 +1044,26 @@ msgstr "Qoidabuzarliklar"
 #: modules/johncms/profile/templates/public/view.twig:66
 msgid "year on the site"
 msgid_plural "years on the site"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "yildan beri saytda"
+msgstr[1] "yildan beri saytda"
 
 #: modules/johncms/profile/templates/public/view.twig:69
 msgid "day on the site"
 msgid_plural "days on the site"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "kundan beri saytda"
+msgstr[1] "kundan beri saytda"
 
 #: modules/johncms/profile/templates/public/view.twig:75
 msgid "forum post"
 msgid_plural "forum posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "forumdagi xabar"
+msgstr[1] "forumdagi xabar"
 
 #: modules/johncms/profile/templates/public/view.twig:81
 msgid "reaction received"
 msgid_plural "reactions received"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "olingan reaksiya"
+msgstr[1] "olingan reaksiya"
 
 #: modules/johncms/profile/templates/public/view.twig:89
 msgid "Edit profile"
@@ -1075,30 +1075,30 @@ msgstr "Yozish"
 
 #: modules/johncms/profile/templates/public/view.twig:99
 msgid "Actions"
-msgstr "Harakatlar"
+msgstr "Amallar"
 
 #: modules/johncms/profile/templates/public/view.twig:119
 #: modules/johncms/profile/templates/public/view.twig:133
 msgid "Information"
-msgstr "Ma’lumot"
+msgstr "Maʼlumot"
 
 #: modules/johncms/profile/templates/public/view.twig:140
 msgid "Registration confirmed"
-msgstr "A'zolik tasdiqlandi"
+msgstr "Roʻyxatdan oʻtishni tasdiqlagan"
 
 #: modules/johncms/profile/templates/public/view.twig:142
 msgid "Free registration"
-msgstr "Bepul ro'yxatga olish"
+msgstr "Erkin roʻyxatdan oʻtish"
 
 #: modules/johncms/profile/templates/public/view.twig:148
 msgid "Birthday"
-msgstr "Tug‘ilgan kun:"
+msgstr "Tugʻilgan kun"
 
 #: modules/johncms/profile/templates/public/view.twig:149
 msgid "%d year old"
 msgid_plural "%d years old"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d yosh"
+msgstr[1] "%d yosh"
 
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Gender"
@@ -1106,7 +1106,7 @@ msgstr "Jins"
 
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Not specified"
-msgstr "Ko'rsatilmagan"
+msgstr "Koʻrsatilmagan"
 
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "hidden"
@@ -1114,76 +1114,76 @@ msgstr "berkitilgan"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Expand"
-msgstr ""
+msgstr "Yoyish"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Collapse"
-msgstr ""
+msgstr "Yigʻish"
 
 #: modules/johncms/profile/templates/public/view.twig:200
 msgid "positive rating"
 msgid_plural "positive ratings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "ijobiy baho"
+msgstr[1] "ijobiy baho"
 
 #: modules/johncms/profile/templates/public/view.twig:201
 msgid "negative rating"
 msgid_plural "negative ratings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "salbiy baho"
+msgstr[1] "salbiy baho"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."
-msgstr ""
+msgstr "Bu foydalanuvchini hali hech kim baholamagan."
 
 #: modules/johncms/profile/templates/public/view.twig:208
 msgid "vote in the last 24 hours"
 msgid_plural "votes in the last 24 hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "oxirgi 24 soatdagi ovoz"
+msgstr[1] "oxirgi 24 soatdagi ovoz"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s message"
 msgid_plural "%s messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ta xabar"
+msgstr[1] "%s ta xabar"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ta mavzu"
+msgstr[1] "%s ta mavzu"
 
 #: modules/johncms/profile/templates/public/view.twig:234
 msgid "%s guestbook entry"
 msgid_plural "%s guestbook entries"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Mehmonlar kitobida %s ta yozuv"
+msgstr[1] "Mehmonlar kitobida %s ta yozuv"
 
 #: modules/johncms/profile/templates/public/view.twig:239
 msgid "View all"
-msgstr ""
+msgstr "Barchasini koʻrish"
 
 #: modules/johncms/profile/templates/public/view.twig:252
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "Open"
-msgstr ""
+msgstr "Ochish"
 
 #: modules/johncms/profile/templates/public/view.twig:256
 msgid "No messages or guestbook entries yet."
-msgstr ""
+msgstr "Hozircha xabarlar ham, mehmonlar kitobida yozuvlar ham yoʻq."
 
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "all %s"
-msgstr ""
+msgstr "barchasi (%s)"
 
 #: modules/johncms/profile/templates/public/view.twig:310
 msgid "%s address"
 msgid_plural "%s addresses"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ta manzil"
+msgstr[1] "%s ta manzil"
 
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
-msgstr ""
+msgstr "Maʼmur eslatmalari"
 

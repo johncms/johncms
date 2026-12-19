@@ -11,79 +11,79 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Uzbek\n"
 "Language: uz_UZ\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 msgid "Publish now"
-msgstr ""
+msgstr "Hozir eʼlon qilish"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 msgid "Hide items"
-msgstr ""
+msgstr "Yozuvlarni yashirish"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 msgid "Move items"
-msgstr ""
+msgstr "Yozuvlarni koʻchirish"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:34
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:41
 msgid "Delete items"
-msgstr ""
+msgstr "Yozuvlarni oʻchirish"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:50
 msgid "Publish the items"
-msgstr ""
+msgstr "Yozuvlarni eʼlon qilish"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:51
 msgid "Hide the items"
-msgstr ""
+msgstr "Yozuvlarni yashirish"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:52
 msgid "Move the items"
-msgstr ""
+msgstr "Yozuvlarni koʻchirish"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:53
 msgid "Delete the items"
-msgstr ""
+msgstr "Yozuvlarni oʻchirish"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:67
 msgid "The selection changed after confirmation. Nothing was changed. Open a new confirmation."
-msgstr ""
+msgstr "Tasdiqlangandan keyin tanlov oʻzgardi. Hech narsa oʻzgartirilmadi. Tasdiqlash oynasini qayta oching."
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:70
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:55
 msgid "Relations or field defaults prevent deletion. Remove the references or change their deletion policy first."
-msgstr ""
+msgstr "Bogʻliqliklar yoki maydonlarning standart qiymatlari oʻchirishga toʻsqinlik qilmoqda. Avval havolalarni olib tashlang yoki ularning oʻchirish qoidasini oʻzgartiring."
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:121
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:52
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:87
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:73
 msgid "Choose a section of this collection."
-msgstr ""
+msgstr "Ushbu toʻplamdan boʻlim tanlang."
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:129
 msgid "Every selected item must still belong to this collection. Nothing was changed."
-msgstr ""
+msgstr "Tanlangan barcha yozuvlar ushbu toʻplamga tegishli boʻlishi kerak. Hech narsa oʻzgartirilmadi."
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:150
 msgid "Choose an available bulk action and between 1 and 100 distinct records."
-msgstr ""
+msgstr "Mavjud ommaviy amallardan birini va 1 tadan 100 tagacha turli yozuvni tanlang."
 
 #: modules/johncms/collections/src/Application/Api/CollectionItemRelationsApi.php:37
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionItemUseCase.php:44
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:78
 msgid "The item does not belong to this collection or no longer exists."
-msgstr ""
+msgstr "Yozuv bu toʻplamga tegishli emas yoki endi mavjud emas."
 
 #: modules/johncms/collections/src/Application/Api/CollectionsApi.php:96
 msgid "The item is missing or not published."
-msgstr ""
+msgstr "Yozuv mavjud emas yoki eʼlon qilinmagan."
 
 #: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:22
 msgid "Collection declarations"
-msgstr ""
+msgstr "Toʻplam deklaratsiyalari"
 
 #: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:22
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:104
@@ -101,35 +101,35 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:38
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:46
 msgid "Collections"
-msgstr ""
+msgstr "Toʻplamlar"
 
 #: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:34
 msgid "Collection declarations match the database."
-msgstr ""
+msgstr "Toʻplam deklaratsiyalari maʼlumotlar bazasiga mos keladi."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:37
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:104
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:189
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:106
 msgid "The form was truncated. Nothing was saved. Reduce the number of values or ask the administrator to raise the form input limit."
-msgstr ""
+msgstr "Shakldagi maʼlumotlarning bir qismi kesildi. Hech narsa saqlanmadi. Qiymatlar sonini kamaytiring yoki administratordan shakl maydonlari limitini oshirishni soʻrang."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:62
 #, php-format
 msgid "Processed records: %d."
-msgstr ""
+msgstr "Qayta ishlangan yozuvlar: %d."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:73
 msgid "Every selected record is kept by relations or field defaults."
-msgstr ""
+msgstr "Bogʻliqliklar yoki maydonlarning standart qiymatlari tufayli tanlangan yozuvlarning hech biri oʻchirilmadi."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:81
 msgid "The destination contains conflicting record codes. Nothing was changed. Resolve the duplicates before moving."
-msgstr ""
+msgstr "Manzil boʻlimida bir xil kodli yozuvlar bor. Hech narsa oʻzgartirilmadi. Koʻchirishdan oldin takroriy kodlarni tuzating."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:83
 msgid "The selection changed during processing. Nothing was changed. Open a new confirmation."
-msgstr ""
+msgstr "Qayta ishlash vaqtida tanlov oʻzgardi. Hech narsa oʻzgartirilmadi. Tasdiqlash oynasini qayta oching."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:106
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:694
@@ -140,13 +140,13 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/collections.twig:43
 #: modules/johncms/collections/templates/admin/sections.twig:40
 msgid "Items"
-msgstr ""
+msgstr "Yozuvlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:118
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:122
 #: modules/johncms/collections/templates/admin/items-results.twig:36
 msgid "Bulk actions"
-msgstr ""
+msgstr "Ommaviy amallar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:57
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:645
@@ -156,24 +156,24 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:55
 #: modules/johncms/collections/templates/admin/collections.twig:45
 msgid "Fields"
-msgstr ""
+msgstr "Maydonlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:133
 msgid "A field with this code already exists"
-msgstr ""
+msgstr "Bunday kodli maydon allaqachon mavjud"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:217
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:131
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:127
 msgid "Changes saved"
-msgstr "O‘zgarishlar saqlandi"
+msgstr "Oʻzgarishlar saqlandi"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:217
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:131
 msgid "Created successfully"
-msgstr ""
+msgstr "Yaratildi"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:143
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:35
@@ -182,28 +182,28 @@ msgstr ""
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:72
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:58
 msgid "Collection not found."
-msgstr ""
+msgstr "Toʻplam topilmadi."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:177
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionFieldUseCase.php:40
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:53
 msgid "This field is managed by its module. Change the declaration or use its trusted update hook."
-msgstr ""
+msgstr "Bu maydonni unga tegishli modul boshqaradi. Deklaratsiyani oʻzgartiring yoki modulning ishonchli yangilash amalidan foydalaning."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:180
 msgid "Delete field"
-msgstr ""
+msgstr "Maydonni oʻchirish"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:181
 msgid "Are you sure you want to delete the field?"
-msgstr ""
+msgstr "Maydonni oʻchirmoqchimisiz?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:211
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:281
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:212
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:192
 msgid "Deleted successfully"
-msgstr ""
+msgstr "Oʻchirildi"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:245
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:257
@@ -217,76 +217,76 @@ msgstr "Tahrirlash"
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:81
 #: modules/johncms/collections/templates/admin/items.twig:69
 msgid "Delete"
-msgstr "O'chirish"
+msgstr "Oʻchirish"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:265
 msgid "Edit field"
-msgstr ""
+msgstr "Maydonni tahrirlash"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:265
 #: modules/johncms/collections/templates/admin/fields.twig:16
 #: modules/johncms/collections/templates/admin/fields.twig:31
 msgid "New field"
-msgstr ""
+msgstr "Yangi maydon"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:445
 msgid "Images"
-msgstr ""
+msgstr "Rasmlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:446
 msgid "Documents"
-msgstr ""
+msgstr "Hujjatlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:447
 msgid "Spreadsheets"
-msgstr ""
+msgstr "Elektron jadvallar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:448
 msgid "Presentations"
-msgstr ""
+msgstr "Taqdimotlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:449
 msgid "Archives"
-msgstr ""
+msgstr "Arxivlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:450
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:451
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:483
 msgid "Choose a valid initial date value."
-msgstr ""
+msgstr "Yaroqli boshlangʻich sanani tanlang."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:550
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:498
 msgid "The required fields are not filled"
-msgstr "Kerakli maydonlar to'ldirilmadi"
+msgstr "Kerakli maydonlar toʻldirilmadi"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:555
 msgid "The code may contain only lowercase latin letters, digits, hyphen and underscore"
-msgstr ""
+msgstr "Kodda faqat kichik lotin harflari, raqamlar, chiziqcha va pastki chiziq ishlatilishi mumkin"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:559
 msgid "Unknown field type"
-msgstr ""
+msgstr "Nomaʼlum maydon turi"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:583
 msgid "Page title"
-msgstr ""
+msgstr "Sahifa sarlavhasi"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:584
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta description"
-msgstr ""
+msgstr "Meta tavsif"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:585
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta keywords"
-msgstr ""
+msgstr "Meta kalit soʻzlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:586
 msgid "Tags"
@@ -294,7 +294,7 @@ msgstr "Teglar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:597
 msgid "String"
-msgstr ""
+msgstr "Satr"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:598
 msgid "Text"
@@ -302,19 +302,19 @@ msgstr "Matn"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:599
 msgid "HTML"
-msgstr ""
+msgstr "HTML"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:600
 msgid "Integer"
-msgstr ""
+msgstr "Butun son"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:601
 msgid "Number (fractional)"
-msgstr ""
+msgstr "Kasr son"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:602
 msgid "Boolean"
-msgstr ""
+msgstr "Mantiqiy qiymat"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:603
 msgid "Date"
@@ -322,19 +322,19 @@ msgstr "Sana"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:604
 msgid "Date and time"
-msgstr ""
+msgstr "Sana va vaqt"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:605
 msgid "File"
-msgstr ""
+msgstr "Fayl"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:606
 msgid "Select"
-msgstr ""
+msgstr "Tanlov"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:607
 msgid "Relation"
-msgstr ""
+msgstr "Bogʻliqlik"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:638
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:648
@@ -346,19 +346,19 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:146
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:152
 msgid "Wrong data"
-msgstr "Noto'g'ri ma'lumotlar"
+msgstr "Notoʻgʻri maʼlumotlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:211
 msgid "The data changed during saving. Please try again."
-msgstr ""
+msgstr "Saqlash paytida maʼlumotlar oʻzgardi. Qayta urinib koʻring."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:213
 msgid "An item with this code already exists"
-msgstr ""
+msgstr "Bunday kodli yozuv allaqachon mavjud"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:244
 msgid "Are you sure you want to delete the item?"
-msgstr ""
+msgstr "Yozuvni oʻchirmoqchimisiz?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:279
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:210
@@ -366,7 +366,7 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:61
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:43
 msgid "The contents changed during deletion. Check the counts and try again."
-msgstr ""
+msgstr "Oʻchirish paytida mazmun oʻzgardi. Miqdorlarni tekshirib, qayta urinib koʻring."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:60
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:442
@@ -376,287 +376,287 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:54
 #: modules/johncms/collections/templates/admin/collections.twig:44
 msgid "Sections"
-msgstr "Bo'limlar"
+msgstr "Boʻlimlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:126
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:94
 msgid "Use a JSON object of at most 1 MiB for section metadata."
-msgstr ""
+msgstr "Boʻlim metamaʼlumotlari uchun hajmi 1 MiB dan oshmaydigan JSON obyektidan foydalaning."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:128
 msgid "A section with this code already exists"
-msgstr ""
+msgstr "Bunday kodli boʻlim allaqachon mavjud"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:160
 msgid "Delete section"
-msgstr "Bo'limni o'chirish"
+msgstr "Boʻlimni oʻchirish"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:161
 msgid "Are you sure you want to delete the section?"
-msgstr ""
+msgstr "Boʻlimni oʻchirmoqchimisiz?"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:162
 msgid "Nested sections will be deleted too."
-msgstr ""
+msgstr "Ichki boʻlimlar ham oʻchiriladi."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:165
 msgid "Subsections"
-msgstr ""
+msgstr "Ichki boʻlimlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:166
 msgid "Items in the subtree"
-msgstr ""
+msgstr "Boʻlim va ichki boʻlimlaridagi yozuvlar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:202
 msgid "Choose whether to delete or move the items."
-msgstr ""
+msgstr "Yozuvlarni oʻchirish yoki koʻchirishni tanlang."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:258
 msgid "Items of the section"
-msgstr ""
+msgstr "Boʻlim yozuvlari"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:259
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:71
 msgid "New item"
-msgstr ""
+msgstr "Yangi yozuv"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:260
 msgid "New subsection"
-msgstr ""
+msgstr "Yangi ichki boʻlim"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 msgid "Edit section"
-msgstr ""
+msgstr "Boʻlimni tahrirlash"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 #: modules/johncms/collections/templates/admin/sections.twig:16
 #: modules/johncms/collections/templates/admin/sections.twig:31
 msgid "New section"
-msgstr "Yangi bo'lim"
+msgstr "Yangi boʻlim"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:121
 msgid "A collection with this code already exists"
-msgstr ""
+msgstr "Bunday kodli toʻplam allaqachon mavjud"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:123
 msgid "This code is reserved and cannot be used"
-msgstr ""
+msgstr "Bu kod band, undan foydalanib boʻlmaydi"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:132
 msgid "The collection is created. Add the fields its items carry."
-msgstr ""
+msgstr "Toʻplam yaratildi. Yozuvlari uchun maydonlar qoʻshing."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:154
 #: modules/johncms/collections/templates/admin/collection/settings.twig:22
 #: modules/johncms/collections/templates/admin/collection/settings.twig:27
 msgid "Delete collection"
-msgstr ""
+msgstr "Toʻplamni oʻchirish"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:157
 #: modules/johncms/collections/templates/admin/collection/settings.twig:23
 msgid "The collection is deleted with all its items, sections and fields. This cannot be undone."
-msgstr ""
+msgstr "Toʻplam barcha yozuvlari, boʻlimlari va maydonlari bilan oʻchiriladi. Bu amalni qaytarib boʻlmaydi."
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:210
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:312
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:56
 msgid "Settings"
-msgstr "Sozlovlar"
+msgstr "Sozlamalar"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:212
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:82
 #: modules/johncms/collections/templates/admin/collection/layout.twig:17
 msgid "Open on the site"
-msgstr ""
+msgstr "Saytda ochish"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:257
 #: modules/johncms/collections/templates/admin/collections.twig:17
 #: modules/johncms/collections/templates/admin/collections.twig:34
 msgid "New collection"
-msgstr ""
+msgstr "Yangi toʻplam"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:502
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:37
 msgid "Use letters, digits, dot, plus, hyphen or underscore in the code."
-msgstr ""
+msgstr "Kodda harflar, raqamlar, nuqta, qoʻshuv belgisi, chiziqcha yoki pastki chiziqdan foydalaning."
 
 #: modules/johncms/collections/src/Application/Services/CollectionChangeDispatcher.php:31
 msgid "Enable the owning module before deleting its content."
-msgstr ""
+msgstr "Mazmunni oʻchirishdan oldin unga tegishli modulni yoqing."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:140
 #, php-format
 msgid "Collection %s is missing. Run system:update; rename any custom collection using code %s."
-msgstr ""
+msgstr "%s toʻplami mavjud emas. system:update buyrugʻini bajaring. Agar %s kodli maxsus toʻplamingiz boʻlsa, nomini oʻzgartiring."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:148
 #, php-format
 msgid "Collection %s differs from its declaration. Run system:update."
-msgstr ""
+msgstr "%s toʻplami oʻz deklaratsiyasidan farq qiladi. system:update buyrugʻini bajaring."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:154
 #, php-format
 msgid "Field %s in %s is missing. Run system:update and resolve any conflicting field role."
-msgstr ""
+msgstr "%s maydoni %s ichida mavjud emas. system:update buyrugʻini bajaring va maydon rollari oʻrtasidagi ziddiyatni bartaraf eting."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:156
 #, php-format
 msgid "Field %s in %s belongs to the administrator. Rename this custom field before updating."
-msgstr ""
+msgstr "%s maydoni %s ichida administratorga tegishli. Yangilashdan oldin ushbu maxsus maydon nomini oʻzgartiring."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:158
 #, php-format
 msgid "Field %s in %s needs type or multiplicity conversion in the owner update hook."
-msgstr ""
+msgstr "%s maydonining %s ichidagi turi yoki qiymatlar soni modulning yangilash amalida oʻzgartirilishi kerak."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:160
 #, php-format
 msgid "Field %s in %s needs option migration in the owner update hook."
-msgstr ""
+msgstr "%s maydonining %s ichidagi tanlov variantlari modulning yangilash amalida koʻchirilishi kerak."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:162
 #, php-format
 msgid "Field %s in %s differs from its declaration. Run system:update."
-msgstr ""
+msgstr "%s maydoni %s ichida oʻz deklaratsiyasidan farq qiladi. system:update buyrugʻini bajaring."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:39
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:64
 msgid "The section does not belong to this collection or no longer exists."
-msgstr ""
+msgstr "Boʻlim bu toʻplamga tegishli emas yoki endi mavjud emas."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:47
 msgid "Sections are referenced by another collection. Fix these links before deleting."
-msgstr ""
+msgstr "Bu boʻlimlarga boshqa toʻplamdan havola bor. Oʻchirishdan oldin havolalarni tuzating."
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:78
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:52
 msgid "The contents changed after confirmation was opened. Check the new counts and confirm again."
-msgstr ""
+msgstr "Tasdiqlash oynasi ochilgandan keyin mazmun oʻzgardi. Yangi miqdorlarni tekshirib, yana tasdiqlang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldFormChoices.php:42
 msgid "Use a search term of at most 255 characters."
-msgstr ""
+msgstr "Qidiruv soʻrovi koʻpi bilan 255 belgidan iborat boʻlsin."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldFormChoices.php:49
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:99
 msgid "Choose an existing target collection."
-msgstr ""
+msgstr "Mavjud maqsad toʻplamni tanlang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:25
 msgid "Field settings must be a JSON object of at most 65535 bytes."
-msgstr ""
+msgstr "Maydon sozlamalari hajmi 65535 baytdan oshmaydigan JSON obyekti boʻlishi kerak."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:28
 msgid "Use a hint of at most 2000 characters."
-msgstr ""
+msgstr "Koʻrsatma 2000 belgidan oshmasligi kerak."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:36
 msgid "Use valid integer limits for field length and number of values."
-msgstr ""
+msgstr "Maydon uzunligi va qiymatlar soni chegaralari uchun yaroqli butun sonlarni kiriting."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:48
 msgid "Numeric limits must be finite numbers on a numeric field."
-msgstr ""
+msgstr "Sonli maydon chegaralari uchun chekli sonlardan foydalaning."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:53
 msgid "The minimum limit must not exceed the maximum."
-msgstr ""
+msgstr "Quyi chegara yuqori chegaradan katta boʻlmasligi kerak."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:60
 msgid "Choose a file size limit from 1 byte to 1 GiB and at least one supported content type."
-msgstr ""
+msgstr "1 baytdan 1 GiB gacha fayl hajmi chegarasini va kamida bitta qoʻllab-quvvatlanadigan mazmun turini tanlang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:64
 msgid "Choose supported file content types."
-msgstr ""
+msgstr "Qoʻllab-quvvatlanadigan fayl mazmun turlarini tanlang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:69
 msgid "Choose a target collection for this relation field."
-msgstr ""
+msgstr "Bu bogʻliqlik maydoni uchun maqsad toʻplamni tanlang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:72
 msgid "Use restrict or clear for relation deletion. Required relations must use restrict."
-msgstr ""
+msgstr "Bogʻliqlikni oʻchirish qoidasi sifatida restrict yoki clear ishlating. Majburiy bogʻliqliklarda restrict ishlating."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:82
 msgid "Use the current date preset only on date fields without a fixed default."
-msgstr ""
+msgstr "Joriy sana andozasini faqat qatʼiy standart qiymati yoʻq sana maydonlarida ishlating."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:88
 msgid "A file field has no default value."
-msgstr ""
+msgstr "Fayl maydonining standart qiymati boʻlmaydi."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:92
 msgid "Use a string default for one value or a list of strings for multiple values."
-msgstr ""
+msgstr "Bitta qiymat uchun satr, bir nechta qiymat uchun satrlar roʻyxatini kiriting."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:96
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "The default exceeds the configured number of values."
-msgstr ""
+msgstr "Standart qiymatlar soni belgilangan chegaradan oshgan."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:100
 msgid "The default does not meet this field type and its limits."
-msgstr ""
+msgstr "Standart qiymat maydon turi va chegaralariga mos emas."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:108
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:2
 msgid "Use a list of at most 500 options with code, label and availability."
-msgstr ""
+msgstr "Kodi, nomi va faollik holati koʻrsatilgan 500 tagacha variant roʻyxatini kiriting."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:117
 msgid "Each option needs a stable code, a label of at most 255 characters and boolean availability."
-msgstr ""
+msgstr "Har bir variantga barqaror kod, 255 belgidan oshmaydigan nom va mantiqiy faollik qiymati kerak."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:121
 msgid "Option codes must be unique regardless of letter case."
-msgstr ""
+msgstr "Harf registridan qatʼi nazar, variant kodlari takrorlanmasligi kerak."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:47
 msgid "Choose a file that was uploaded successfully."
-msgstr ""
+msgstr "Muvaffaqiyatli yuklangan faylni tanlang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:54
 msgid "This file content type is not supported."
-msgstr ""
+msgstr "Bu fayl mazmun turi qoʻllab-quvvatlanmaydi."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:66
 msgid "The field changed during upload. Reopen the form and try again."
-msgstr ""
+msgstr "Yuklash vaqtida maydon oʻzgardi. Shaklni qayta ochib, yana urinib koʻring."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:85
 msgid "Choose a registered file field of this collection."
-msgstr ""
+msgstr "Ushbu toʻplamning roʻyxatga olingan fayl maydonini tanlang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:29
 msgid "Enter a valid value for this field type."
-msgstr ""
+msgstr "Ushbu maydon turiga mos qiymat kiriting."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:35
 msgid "The value does not meet the configured length limits."
-msgstr ""
+msgstr "Qiymat belgilangan uzunlik chegaralariga mos emas."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:41
 msgid "The value is outside the configured numeric range."
-msgstr ""
+msgstr "Qiymat belgilangan sonlar oraligʻidan tashqarida."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:50
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "Choose an available option for this field."
-msgstr ""
+msgstr "Ushbu maydon uchun mavjud variantni tanlang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:137
 msgid "The file exceeds this field size limit or its content type is not allowed."
-msgstr ""
+msgstr "Fayl bu maydon hajm chegarasidan oshgan yoki uning mazmun turiga ruxsat berilmagan."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:147
 #: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:150
 msgid "The registered file is unavailable. Restore it or upload another file."
-msgstr ""
+msgstr "Roʻyxatga olingan fayl mavjud emas. Uni tiklang yoki boshqa fayl yuklang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFileValues.php:129
 msgid "Choose a registered file of this collection or upload it in your current form."
-msgstr ""
+msgstr "Bu toʻplamdagi roʻyxatga olingan faylni tanlang yoki joriy shaklda fayl yuklang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:19
 #: modules/johncms/collections/templates/admin/collection/form.twig:33
@@ -666,22 +666,22 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/item-form.twig:51
 #: modules/johncms/collections/templates/admin/section-form.twig:37
 msgid "Code"
-msgstr ""
+msgstr "Kod"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:19
 #: modules/johncms/collections/templates/admin/item-form.twig:59
 msgid "Preview text"
-msgstr ""
+msgstr "Qisqa matn"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:20
 #: modules/johncms/collections/templates/admin/item-form.twig:64
 msgid "Detail text"
-msgstr ""
+msgstr "Batafsil matn"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:20
 #: modules/johncms/collections/templates/admin/item-form.twig:103
 msgid "Publication"
-msgstr ""
+msgstr "Eʼlon"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:21
 #: modules/johncms/collections/templates/admin/item-form.twig:127
@@ -691,82 +691,82 @@ msgstr "Joy"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:100
 msgid "Fields of the collection"
-msgstr ""
+msgstr "Toʻplam maydonlari"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:108
 msgid "Choose valid field groups, numeric ordering and available blocks. The name is always visible."
-msgstr ""
+msgstr "Yaroqli maydon guruhlari, sonli tartib va mavjud bloklarni tanlang. Nom doim koʻrinadi."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:139
 #: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:144
 msgid "A registered file no longer exists."
-msgstr ""
+msgstr "Roʻyxatga olingan fayl endi mavjud emas."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:273
 msgid "The upload context is missing, expired or belongs to another editor. Reopen the form."
-msgstr ""
+msgstr "Yuklash konteksti yoʻq, muddati tugagan yoki boshqa muharrirga tegishli. Shaklni qayta oching."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:42
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:77
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:80
 msgid "Enter an integer between -2147483648 and 2147483647."
-msgstr ""
+msgstr "-2147483648 dan 2147483647 gacha butun son kiriting."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:45
 msgid "The preview text must not exceed 65535 bytes."
-msgstr ""
+msgstr "Qisqa matn hajmi 65535 baytdan oshmasligi kerak."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:51
 msgid "Enter a valid date and time."
-msgstr ""
+msgstr "Yaroqli sana va vaqtni kiriting."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:55
 msgid "The end date must not precede the start date."
-msgstr ""
+msgstr "Tugash sanasi boshlanish sanasidan oldin boʻlmasligi kerak."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:60
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:96
 msgid "Unknown collection field."
-msgstr ""
+msgstr "Nomaʼlum toʻplam maydoni."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:71
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:80
 msgid "Submit a single value or a list as defined by the field."
-msgstr ""
+msgstr "Maydon sozlamasiga qarab, bitta qiymat yoki roʻyxat yuboring."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:106
 #: modules/johncms/collections/templates/admin/components/item-field.twig:5
 #: modules/johncms/collections/templates/admin/components/item-field.twig:11
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:3
 msgid "The field has too many values."
-msgstr ""
+msgstr "Maydon qiymatlari juda koʻp."
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:109
 #, php-format
 msgid "Fill in the field \"%s\""
-msgstr ""
+msgstr "«%s» maydonini toʻldiring"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:17
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:118
 msgid "Created by"
-msgstr ""
+msgstr "Yaratgan"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:18
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:36
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:147
 msgid "Created"
-msgstr ""
+msgstr "Yaratilgan"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:19
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:36
 msgid "Updated"
-msgstr ""
+msgstr "Yangilangan"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:20
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:37
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:167
 msgid "Views"
-msgstr "Ko'rishlar"
+msgstr "Koʻrishlar"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:21
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:272
@@ -774,26 +774,26 @@ msgstr "Ko'rishlar"
 #: modules/johncms/collections/templates/admin/section-form.twig:27
 #: modules/johncms/collections/templates/admin/sections.twig:39
 msgid "Section"
-msgstr ""
+msgstr "Boʻlim"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 msgid "Author ID"
-msgstr ""
+msgstr "Muallif IDsi"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 msgid "Creation date"
-msgstr ""
+msgstr "Yaratilgan sana"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:168
 msgid "Minimum views"
-msgstr ""
+msgstr "Eng kam koʻrishlar soni"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:35
 #: modules/johncms/collections/templates/admin/collection/form.twig:100
 #: modules/johncms/collections/templates/admin/item-form.twig:127
 msgid "Order"
-msgstr "Saralash"
+msgstr "Tartib"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:35
 #: modules/johncms/collections/templates/admin/collection/form.twig:28
@@ -806,80 +806,80 @@ msgstr "Nomi"
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:37
 #: modules/johncms/collections/templates/admin/item-form.twig:111
 msgid "Active from"
-msgstr ""
+msgstr "Faollik boshlanishi"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:83
 msgid "Choose available list columns, filters and a valid sort direction."
-msgstr ""
+msgstr "Roʻyxat uchun mavjud ustunlar, filtrlar va yaroqli saralash yoʻnalishini tanlang."
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:74
 msgid "Module settings"
-msgstr ""
+msgstr "Modul sozlamalari"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:70
 #: modules/johncms/collections/templates/admin/components/items-table.twig:27
 msgid "Item"
-msgstr ""
+msgstr "Yozuv"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:72
 msgid "Edit item"
-msgstr ""
+msgstr "Yozuvni tahrirlash"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:72
 msgid "Delete item"
-msgstr ""
+msgstr "Yozuvni oʻchirish"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:104
 msgid "Record name (singular)"
-msgstr ""
+msgstr "Yozuv nomi (birlik shakli)"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:104
 msgid "Record list title"
-msgstr ""
+msgstr "Yozuvlar roʻyxati sarlavhasi"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:105
 msgid "New record page title"
-msgstr ""
+msgstr "Yangi yozuv sahifasi sarlavhasi"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:105
 msgid "Create action label"
-msgstr ""
+msgstr "Yaratish amali nomi"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:106
 msgid "Edit action label"
-msgstr ""
+msgstr "Tahrirlash amali nomi"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:106
 msgid "Delete action label"
-msgstr ""
+msgstr "Oʻchirish amali nomi"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:112
 msgid "Use known workspace labels with nonempty text of at most 120 characters."
-msgstr ""
+msgstr "Ish maydonidagi mavjud nomlar uchun 120 belgidan oshmaydigan, boʻsh boʻlmagan matn kiriting."
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:33
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:40
 msgid "Create items"
-msgstr ""
+msgstr "Yozuvlar yaratish"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:33
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:40
 msgid "Edit items"
-msgstr ""
+msgstr "Yozuvlarni tahrirlash"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:34
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:41
 msgid "Publish items"
-msgstr ""
+msgstr "Yozuvlarni eʼlon qilish"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:35
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:42
 msgid "Manage sections"
-msgstr ""
+msgstr "Boʻlimlarni boshqarish"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:45
 msgid "Manage the collections"
-msgstr ""
+msgstr "Toʻplamlarni boshqarish"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:65
 msgid "Search"
@@ -887,92 +887,92 @@ msgstr "Izlash"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:90
 msgid "Published"
-msgstr ""
+msgstr "Eʼlon qilingan"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:91
 #: modules/johncms/collections/templates/admin/sections.twig:72
 msgid "Hidden"
-msgstr ""
+msgstr "Yashirilgan"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:92
 msgid "Scheduled"
-msgstr ""
+msgstr "Rejalashtirilgan"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:93
 msgid "Expired"
-msgstr ""
+msgstr "Muddati tugagan"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:113
 msgid "Anyone"
-msgstr ""
+msgstr "Hamma"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:130
 #: modules/johncms/collections/templates/admin/field-form.twig:189
 msgid "Today"
-msgstr ""
+msgstr "Bugun"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:131
 msgid "Last 7 days"
-msgstr ""
+msgstr "Oxirgi 7 kun"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:132
 msgid "Last 30 days"
-msgstr ""
+msgstr "Oxirgi 30 kun"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:133
 msgid "This year"
-msgstr ""
+msgstr "Shu yil"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:136
 msgid "Any date"
-msgstr ""
+msgstr "Istalgan sana"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:148
 msgid "Created from"
-msgstr ""
+msgstr "Yaratilgan sananing boshlanishi"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:149
 msgid "Created to"
-msgstr ""
+msgstr "Yaratilgan sananing oxiri"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:162
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:281
 msgid "Any"
-msgstr ""
+msgstr "Istalgan"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:164
 #, php-format
 msgid "From %s"
-msgstr ""
+msgstr "%s dan"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:185
 msgid "Apply"
-msgstr "Saqlash"
+msgstr "Qoʻllash"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:192
 #, php-format
 msgid "%1$s – %2$s"
-msgstr ""
+msgstr "%1$s – %2$s"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:193
 #, php-format
 msgid "Since %s"
-msgstr ""
+msgstr "%s dan beri"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:194
 #, php-format
 msgid "Until %s"
-msgstr ""
+msgstr "%s gacha"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:211
 #: modules/johncms/collections/templates/admin/collection/form.twig:133
 msgid "Ascending"
-msgstr ""
+msgstr "Oʻsish tartibida"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:211
 #: modules/johncms/collections/templates/admin/collection/form.twig:133
 msgid "Descending"
-msgstr ""
+msgstr "Kamayish tartibida"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:222
 #: modules/johncms/collections/templates/admin/collection/form.twig:192
@@ -985,7 +985,7 @@ msgstr "Saralash"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:260
 msgid "All sections"
-msgstr ""
+msgstr "Barcha boʻlimlar"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:261
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
@@ -993,7 +993,7 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/items-results.twig:37
 #: modules/johncms/collections/templates/admin/items.twig:64
 msgid "Without a section"
-msgstr ""
+msgstr "Boʻlimsiz"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:287
 #: modules/johncms/collections/templates/admin/collections.twig:46
@@ -1004,143 +1004,143 @@ msgstr "Holati"
 
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:75
 msgid "Preview"
-msgstr "Oldindan ko‘rish"
+msgstr "Oldindan koʻrish"
 
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:190
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:194
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:196
 #: modules/johncms/collections/templates/admin/components/file-value.twig:14
 msgid "Unavailable file"
-msgstr ""
+msgstr "Fayl mavjud emas"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionFieldUseCase.php:37
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:44
 msgid "The field does not belong to this collection or no longer exists."
-msgstr ""
+msgstr "Maydon bu toʻplamga tegishli emas yoki endi mavjud emas."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionItemUseCase.php:32
 #: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:38
 #: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:42
 msgid "Item not found."
-msgstr ""
+msgstr "Yozuv topilmadi."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:38
 msgid "Choose a destination section of this collection outside the deleted subtree."
-msgstr ""
+msgstr "Ushbu toʻplamdan oʻchirilayotgan boʻlimlar daraxtiga kirmaydigan manzil boʻlimini tanlang."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:46
 msgid "Item codes conflict in the destination. Rename the conflicting items or choose another section."
-msgstr ""
+msgstr "Manzil boʻlimida bir xil yozuv kodlari bor. Takroriy kodlarni oʻzgartiring yoki boshqa boʻlim tanlang."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:60
 msgid "A destination is only allowed when moving items."
-msgstr ""
+msgstr "Manzil boʻlimini faqat yozuvlarni koʻchirishda tanlash mumkin."
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionUseCase.php:39
 msgid "Other collections have relation fields targeting this collection. Remove or retarget those fields before deleting it."
-msgstr ""
+msgstr "Boshqa toʻplamlardagi bogʻliqlik maydonlari ushbu toʻplamga ishora qiladi. Oʻchirishdan avval ularni olib tashlang yoki boshqa toʻplamga bogʻlang."
 
 #: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:59
 msgid "Unknown patch property or invalid value type."
-msgstr ""
+msgstr "Nomaʼlum oʻzgartirish xossasi yoki notoʻgʻri qiymat turi."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:47
 msgid "Owned fields can only be prepared by a trusted update hook of an owned collection."
-msgstr ""
+msgstr "Modulga tegishli maydonlarni faqat uning toʻplamga doir ishonchli yangilash amali tayyorlay oladi."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:50
 msgid "A custom field cannot be adopted as an owner field. Rename it before updating."
-msgstr ""
+msgstr "Maxsus maydonni modulga tegishli maydonga aylantirib boʻlmaydi. Yangilashdan avval uning nomini oʻzgartiring."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:59
 msgid "Use a valid field code, label and role."
-msgstr ""
+msgstr "Maydon uchun yaroqli kod, nom va rol kiriting."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:63
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:64
 msgid "The tags role requires a multiple string field."
-msgstr ""
+msgstr "Teglar roli bir nechta satr qiymatini qabul qiladigan maydonni talab qiladi."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:72
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:73
 msgid "SEO roles require a text field."
-msgstr ""
+msgstr "SEO rollari matn maydonini talab qiladi."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:87
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:88
 msgid "Another field already uses this role."
-msgstr ""
+msgstr "Bu rolni boshqa maydon ishlatmoqda."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:92
 #: modules/johncms/collections/templates/admin/field-form.twig:67
 msgid "Convert existing values explicitly before changing their type or multiplicity."
-msgstr ""
+msgstr "Turini yoki qiymatlar sonini oʻzgartirishdan avval mavjud qiymatlarni aniq koʻrsatma bilan moslashtiring."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:102
 msgid "Convert existing relations explicitly before changing their target collection."
-msgstr ""
+msgstr "Maqsad toʻplamni oʻzgartirishdan avval mavjud bogʻliqliklarni aniq koʻrsatma bilan moslashtiring."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:107
 msgid "Relation defaults must reference existing items of the target collection."
-msgstr ""
+msgstr "Bogʻliqlikning standart qiymatlari maqsad toʻplamdagi mavjud yozuvlarga ishora qilishi kerak."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:115
 msgid "A used option cannot be removed. Disable it instead."
-msgstr ""
+msgstr "Ishlatilayotgan variantni olib tashlab boʻlmaydi. Uni faolsizlantiring."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:91
 msgid "Choose a valid author or use a system operation."
-msgstr ""
+msgstr "Mavjud muallifni tanlang yoki tizim amalidan foydalaning."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:101
 msgid "This field cannot be cleared."
-msgstr ""
+msgstr "Bu maydonni tozalab boʻlmaydi."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:175
 msgid "Choose an existing item of the target collection."
-msgstr ""
+msgstr "Maqsad toʻplamdagi mavjud yozuvni tanlang."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:75
 msgid "A section cannot be moved into itself or its descendants."
-msgstr ""
+msgstr "Boʻlimni oʻz ichiga yoki ichki boʻlimlaridan biriga koʻchirib boʻlmaydi."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:83
 #, php-format
 msgid "The short description must not exceed %d characters."
-msgstr ""
+msgstr "Qisqa tavsif %d belgidan oshmasligi kerak."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:86
 msgid "The section description must not exceed 65535 bytes."
-msgstr ""
+msgstr "Boʻlim tavsifi 65535 baytdan oshmasligi kerak."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:47
 msgid "The identity of a module-owned collection cannot be changed here."
-msgstr ""
+msgstr "Modulga tegishli toʻplam identifikatorini bu yerda oʻzgartirib boʻlmaydi."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:53
 msgid "Choose a valid content permission."
-msgstr ""
+msgstr "Mazmun uchun yaroqli ruxsatni tanlang."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:61
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:67
 msgid "Choose existing text fields for search."
-msgstr ""
+msgstr "Qidiruv uchun mavjud matn maydonlarini tanlang."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:77
 msgid "Choose existing fields for the form layout."
-msgstr ""
+msgstr "Shakl tuzilishi uchun mavjud maydonlarni tanlang."
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:83
 msgid "Choose valid permissions for known content actions."
-msgstr ""
+msgstr "Mazmun boʻyicha mavjud amallarga yaroqli ruxsatlarni tanlang."
 
 #: modules/johncms/collections/src/Install/Installer.php:50
 msgid "Blog"
-msgstr ""
+msgstr "Blog"
 
 #: modules/johncms/collections/src/Install/Installer.php:51
 msgid "Demo blog collection."
-msgstr ""
+msgstr "Blog uchun namunaviy toʻplam."
 
 #: modules/johncms/collections/src/Install/Installer.php:63
 msgid "Author"
@@ -1156,48 +1156,48 @@ msgstr "Texnologiya"
 
 #: modules/johncms/collections/src/Install/Installer.php:99
 msgid "Hello, world!"
-msgstr ""
+msgstr "Salom, dunyo!"
 
 #: modules/johncms/collections/src/Install/Installer.php:109
 msgid "<p>The first item of the demo collection.</p>"
-msgstr ""
+msgstr "<p>Namunaviy toʻplamning birinchi yozuvi.</p>"
 
 #: modules/johncms/collections/src/Install/Installer.php:110
 msgid "<p>The first item of the demo collection. Edit it in the admin panel.</p>"
-msgstr ""
+msgstr "<p>Namunaviy toʻplamning birinchi yozuvi. Uni boshqaruv panelida tahrirlang.</p>"
 
 #: modules/johncms/collections/src/Install/Installer.php:122
 msgid "John"
-msgstr ""
+msgstr "John"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:34
 msgid "The records will be enabled immediately and their publication dates will be cleared."
-msgstr ""
+msgstr "Yozuvlar darhol faollashtiriladi va ularning eʼlon sanalari tozalanadi."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:35
 msgid "The records will be disabled. Their publication dates will be preserved."
-msgstr ""
+msgstr "Yozuvlar faolsizlantiriladi. Eʼlon sanalari saqlanadi."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
 msgid "Destination section: %s"
-msgstr ""
+msgstr "Manzil boʻlimi: %s"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:37
 msgid "Selected records and their associated data will be deleted permanently."
-msgstr ""
+msgstr "Tanlangan yozuvlar va ularga bogʻliq maʼlumotlar butunlay oʻchiriladi."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:39
 msgid "Selected records: %d."
-msgstr ""
+msgstr "Tanlangan yozuvlar: %d."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:44
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:41
 msgid "Relation values to clear: %d."
-msgstr ""
+msgstr "Tozalanadigan bogʻliqlik qiymatlari: %d."
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:47
 msgid "Some records cannot be deleted:"
-msgstr ""
+msgstr "Ayrim yozuvlarni oʻchirib boʻlmaydi:"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:53
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:77
@@ -1208,40 +1208,40 @@ msgstr "Bekor qilish"
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:53
 #: modules/johncms/collections/templates/admin/components/item-field.twig:20
 msgid "Close"
-msgstr ""
+msgstr "Yopish"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:55
 msgid "Confirm action"
-msgstr ""
+msgstr "Amalni tasdiqlash"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:57
 msgid "Delete the other %d"
-msgstr ""
+msgstr "Qolgan %d tasini oʻchirish"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:23
 #: modules/johncms/collections/templates/admin/collections.twig:42
 msgid "Collection"
-msgstr ""
+msgstr "Toʻplam"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:38
 msgid "The address of the collection on the site and its name in the API: lowercase latin letters, digits, hyphen and underscore."
-msgstr ""
+msgstr "Toʻplamning saytdagi manzili va API dagi nomi: kichik lotin harflari, raqamlar, chiziqcha va pastki chiziq."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:43
 msgid "Content permission"
-msgstr ""
+msgstr "Mazmunga kirish ruxsati"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:52
 msgid "Grant this permission to editors of this collection. Structure management requires collections.manage."
-msgstr ""
+msgstr "Bu ruxsatni toʻplam muharrirlariga bering. Tuzilmani boshqarish uchun collections.manage kerak."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:56
 msgid "Additional searchable fields"
-msgstr ""
+msgstr "Qidiriladigan qoʻshimcha maydonlar"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:63
 msgid "The name, preview and text are always searched. Select additional text fields here."
-msgstr ""
+msgstr "Qidiruv har doim nom, qisqa matn va asosiy matnni qamrab oladi. Bu yerda qoʻshimcha matn maydonlarini tanlang."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:67
 #: modules/johncms/collections/templates/admin/section-form.twig:48
@@ -1250,67 +1250,67 @@ msgstr "Tavsif"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:74
 msgid "Workspace labels"
-msgstr ""
+msgstr "Ish maydoni nomlari"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:76
 msgid "Custom labels are shown as entered. Leave a label empty to use its translated default."
-msgstr ""
+msgstr "Maxsus nomlar kiritilgan shaklda koʻrsatiladi. Tarjima qilingan standart nomni ishlatish uchun maydonni boʻsh qoldiring."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:88
 msgid "Record form layout"
-msgstr ""
+msgstr "Yozuv shakli tuzilishi"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:91
 msgid "Group and order fields without changing their schema. Empty values inherit the module defaults."
-msgstr ""
+msgstr "Sxemani oʻzgartirmasdan maydonlarni guruhlang va tartiblang. Boʻsh qiymatlar uchun modul sozlamalari ishlatiladi."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:96
 msgid "Group"
-msgstr ""
+msgstr "Guruh"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:106
 msgid "Hidden blocks"
-msgstr ""
+msgstr "Yashirilgan bloklar"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:107
 msgid "Hidden values are preserved when editing. The name is always visible and required."
-msgstr ""
+msgstr "Tahrirlashda yashirilgan qiymatlar saqlanadi. Nom har doim koʻrinadi va kiritilishi shart."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:118
 msgid "Record list"
-msgstr ""
+msgstr "Yozuvlar roʻyxati"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:122
 msgid "Columns"
-msgstr ""
+msgstr "Ustunlar"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:127
 msgid "Additional filters"
-msgstr ""
+msgstr "Qoʻshimcha filtrlar"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:132
 msgid "Default sort"
-msgstr ""
+msgstr "Standart saralash"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:133
 msgid "Direction"
-msgstr ""
+msgstr "Yoʻnalish"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:141
 msgid "Content action permissions"
-msgstr ""
+msgstr "Mazmun amallari uchun ruxsatlar"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:144
 msgid "Each action also requires content access. Empty selections inherit the content permission; schema managers keep full access."
-msgstr ""
+msgstr "Har bir amal uchun mazmunga kirish ruxsati ham kerak. Tanlov boʻsh boʻlsa, mazmunga kirish ruxsati qoʻllanadi. Sxema boshqaruvchilarining toʻliq ruxsatlari saqlanadi."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:149
 msgid "Use content permission"
-msgstr ""
+msgstr "Mazmunga kirish ruxsatini ishlatish"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:159
 msgid "Visibility"
-msgstr ""
+msgstr "Koʻrinish"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:164
 #: modules/johncms/collections/templates/admin/item-form.twig:107
@@ -1320,47 +1320,47 @@ msgstr "Faol"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:165
 msgid "A turned off collection is not shown on the site and not given out by the API."
-msgstr ""
+msgstr "Faolsiz toʻplam saytda koʻrsatilmaydi va API orqali uzatilmaydi."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:169
 msgid "Public (accessible by URL)"
-msgstr ""
+msgstr "Ochiq (URL orqali kirish mumkin)"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:170
 msgid "A private collection has no public page and is available only through the API"
-msgstr ""
+msgstr "Yopiq toʻplamning ochiq sahifasi boʻlmaydi. Unga faqat API orqali kirish mumkin"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:178
 msgid "Structure"
-msgstr ""
+msgstr "Tuzilma"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:183
 msgid "Use sections"
-msgstr ""
+msgstr "Boʻlimlardan foydalanish"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:184
 msgid "Items are grouped into a tree of sections, and the sections become a part of their address."
-msgstr ""
+msgstr "Yozuvlar boʻlimlar daraxtida guruhlanadi, boʻlimlar esa yozuv manzilining bir qismiga aylanadi."
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:188
 msgid "Items per page"
-msgstr ""
+msgstr "Sahifadagi yozuvlar soni"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:196
 msgid "The sorting orders the collections in the list of the panel: the smaller the number, the higher."
-msgstr ""
+msgstr "Saralash paneldagi toʻplamlar tartibini belgilaydi. Son qancha kichik boʻlsa, toʻplam shuncha yuqorida turadi."
 
 #: modules/johncms/collections/templates/admin/collection/layout.twig:40
 msgid "The collection is turned off: the site does not show it."
-msgstr ""
+msgstr "Toʻplam oʻchirilgan va saytda koʻrsatilmaydi."
 
 #: modules/johncms/collections/templates/admin/collections.twig:28
 msgid "There are no collections yet"
-msgstr ""
+msgstr "Hali toʻplamlar yoʻq"
 
 #: modules/johncms/collections/templates/admin/collections.twig:29
 msgid "A collection is a list of things of one kind: posts, products, cities. Start with one and describe the fields its items carry."
-msgstr ""
+msgstr "Toʻplam bir turdagi yozuvlar, masalan, xabarlar, mahsulotlar yoki shaharlar roʻyxati. Toʻplam yarating va uning yozuv maydonlarini belgilang."
 
 #: modules/johncms/collections/templates/admin/collections.twig:47
 #: modules/johncms/collections/templates/admin/collections.twig:70
@@ -1372,23 +1372,23 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/sections.twig:42
 #: modules/johncms/collections/templates/admin/sections.twig:76
 msgid "Actions"
-msgstr "Harakatlar"
+msgstr "Amallar"
 
 #: modules/johncms/collections/templates/admin/collections.twig:62
 msgid "Turned off"
-msgstr ""
+msgstr "Faolsiz"
 
 #: modules/johncms/collections/templates/admin/collections.twig:64
 msgid "Public"
-msgstr ""
+msgstr "Ochiq"
 
 #: modules/johncms/collections/templates/admin/collections.twig:66
 msgid "API only"
-msgstr ""
+msgstr "Faqat API orqali"
 
 #: modules/johncms/collections/templates/admin/collections.twig:78
 msgid "Total:"
-msgstr "Umumiy"
+msgstr "Jami:"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:6
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:21
@@ -1396,93 +1396,93 @@ msgstr "Umumiy"
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 #: modules/johncms/collections/templates/admin/field-form.twig:188
 msgid "No value"
-msgstr ""
+msgstr "Qiymat yoʻq"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:25
 #: modules/johncms/collections/templates/admin/components/item-field.twig:10
 msgid "The selected file is unavailable or incompatible. Choose another file or clear the value."
-msgstr ""
+msgstr "Tanlangan fayl mavjud emas yoki mos kelmaydi. Boshqa fayl tanlang yoki qiymatni tozalang."
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:28
 msgid "Replace"
-msgstr ""
+msgstr "Almashtirish"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:29
 msgid "Choose another"
-msgstr ""
+msgstr "Boshqasini tanlash"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:30
 msgid "Remove"
-msgstr ""
+msgstr "Olib tashlash"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:35
 msgid "Drop a file here"
-msgstr ""
+msgstr "Faylni bu yerga sudrab tashlang"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:37
 #: modules/johncms/collections/templates/admin/components/file-value.twig:41
 msgid "Upload a file"
-msgstr ""
+msgstr "Fayl yuklash"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:38
 msgid "Choose from uploaded"
-msgstr ""
+msgstr "Yuklangan fayllardan tanlash"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:3
 msgid "Could not load related items."
-msgstr ""
+msgstr "Bogʻlangan yozuvlarni yuklab boʻlmadi."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:7
 msgid "The file is larger than the limit of this field."
-msgstr ""
+msgstr "Fayl hajmi bu maydon uchun belgilangan chegaradan katta."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:8
 msgid "Loading files..."
-msgstr ""
+msgstr "Fayllar yuklanmoqda..."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:8
 msgid "No matching files were found. Change your search or upload a new file."
-msgstr ""
+msgstr "Mos fayl topilmadi. Soʻrovni oʻzgartiring yoki yangi fayl yuklang."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:9
 msgid "Could not load files. Try again."
-msgstr ""
+msgstr "Fayllarni yuklab boʻlmadi. Qayta urinib koʻring."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:9
 msgid "Up to 30 matching files. Refine your search to find another file."
-msgstr ""
+msgstr "Koʻpi bilan 30 ta mos fayl koʻrsatilmoqda. Boshqa faylni topish uchun soʻrovni aniqlashtiring."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:12
 msgid "A file is still uploading. Wait before changing values or saving."
-msgstr ""
+msgstr "Fayl hali yuklanmoqda. Qiymatlarni oʻzgartirish yoki saqlashdan oldin kuting."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:12
 msgid "Could not upload the file. Try again."
-msgstr ""
+msgstr "Faylni yuklab boʻlmadi. Qayta urinib koʻring."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:13
 msgid "Files uploaded. Save the form to apply the selection."
-msgstr ""
+msgstr "Fayllar yuklandi. Tanlovni qoʻllash uchun shaklni saqlang."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:13
 msgid "File chosen. Save the form to apply the selection."
-msgstr ""
+msgstr "Fayl tanlandi. Tanlovni qoʻllash uchun shaklni saqlang."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:13
 msgid "File selection cleared. Save the form to apply the change."
-msgstr ""
+msgstr "Fayl tanlovi tozalandi. Oʻzgarishni qoʻllash uchun shaklni saqlang."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:19
 msgid "Choose a file"
-msgstr ""
+msgstr "Fayl tanlash"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:22
 msgid "Search by file name"
-msgstr ""
+msgstr "Fayl nomi boʻyicha izlash"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:31
 msgid "You need access to the target collection to choose related items."
-msgstr ""
+msgstr "Bogʻlangan yozuvlarni tanlash uchun maqsad toʻplamga kirish huquqi kerak."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:50
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:24
@@ -1490,43 +1490,43 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/field-form.twig:73
 #: modules/johncms/collections/templates/admin/fields.twig:56
 msgid "Required"
-msgstr ""
+msgstr "Majburiy"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:55
 msgid "Add tag"
-msgstr ""
+msgstr "Teg qoʻshish"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:55
 msgid "Remove tag"
-msgstr ""
+msgstr "Tegni olib tashlash"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:56
 msgid "Enter a tag"
-msgstr ""
+msgstr "Teg kiriting"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:56
 msgid "Could not load tag suggestions."
-msgstr ""
+msgstr "Tavsiya etilgan teglarni yuklab boʻlmadi."
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:58
 msgid "One value per line"
-msgstr ""
+msgstr "Har qatorga bittadan qiymat"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:90
 msgid "%1$s, up to %2$s"
-msgstr ""
+msgstr "%1$s, koʻpi bilan %2$s"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:26
 msgid "Select all records on this page"
-msgstr ""
+msgstr "Bu sahifadagi barcha yozuvlarni tanlash"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:26
 msgid "Select records"
-msgstr ""
+msgstr "Yozuvlarni tanlash"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:41
 msgid "Select record: %s"
-msgstr ""
+msgstr "Yozuvni tanlash: %s"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:58
 #: modules/johncms/collections/templates/admin/components/option-row.twig:20
@@ -1540,101 +1540,101 @@ msgstr "Ha"
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:23
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "No"
-msgstr "Yo'q"
+msgstr "Yoʻq"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:3
 msgid "Option"
-msgstr ""
+msgstr "Variant"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:4
 msgid "Remove option"
-msgstr ""
+msgstr "Variantni olib tashlash"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:8
 msgid "Option label"
-msgstr ""
+msgstr "Variant nomi"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:13
 msgid "Option code"
-msgstr ""
+msgstr "Variant kodi"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:18
 msgid "Available for new selection"
-msgstr ""
+msgstr "Yangi tanlovda foydalanish mumkin"
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:3
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:4
 msgid "Could not change the value. Try again."
-msgstr ""
+msgstr "Qiymatni oʻzgartirib boʻlmadi. Qayta urinib koʻring."
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:4
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:5
 msgid "Values changed. Save the form to apply them."
-msgstr ""
+msgstr "Qiymatlar oʻzgardi. Ularni qoʻllash uchun shaklni saqlang."
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:5
 msgid "Select options"
-msgstr ""
+msgstr "Variantlarni tanlash"
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:6
 msgid "Keep codes stable when changing labels. Disable a used option instead of removing it."
-msgstr ""
+msgstr "Nomlar oʻzgarganda kodlarni saqlang. Ishlatilayotgan variantni olib tashlash oʻrniga faolsizlantiring."
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:12
 msgid "Add option"
-msgstr ""
+msgstr "Variant qoʻshish"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:14
 msgid "Select the target collection first."
-msgstr ""
+msgstr "Avval maqsad toʻplamni tanlang."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:15
 msgid "Search in collection: %s"
-msgstr ""
+msgstr "Toʻplamda izlash: %s"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:16
 msgid "This collection has no records yet."
-msgstr ""
+msgstr "Bu toʻplamda hali yozuv yoʻq."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:17
 msgid "Up to 30 matching items. Refine your search to find another item."
-msgstr ""
+msgstr "Koʻpi bilan 30 ta mos yozuv koʻrsatilmoqda. Boshqa yozuvni topish uchun soʻrovni aniqlashtiring."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:19
 msgid "The selected record is unavailable in this collection. Clear it or select another record."
-msgstr ""
+msgstr "Tanlangan yozuv bu toʻplamda mavjud emas. Uni tozalang yoki boshqa yozuv tanlang."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:20
 msgid "Unavailable record"
-msgstr ""
+msgstr "Mavjud boʻlmagan yozuv"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:21
 #: modules/johncms/collections/templates/admin/items.twig:55
 msgid "Selected: %d"
-msgstr ""
+msgstr "Tanlangan: %d"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:21
 msgid "Selected: %d of %d"
-msgstr ""
+msgstr "Tanlangan: %d / %d"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
 #: modules/johncms/collections/templates/admin/components/repeat-actions.twig:10
 msgid "Move up"
-msgstr ""
+msgstr "Yuqoriga koʻtarish"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
 #: modules/johncms/collections/templates/admin/components/repeat-actions.twig:11
 msgid "Move down"
-msgstr ""
+msgstr "Pastga tushirish"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:31
 msgid "Remove value"
-msgstr ""
+msgstr "Qiymatni olib tashlash"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:23
 msgid "No matching values were found. Refine your search."
-msgstr ""
+msgstr "Mos qiymatlar topilmadi. Soʻrovni aniqlashtiring."
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:31
 msgid "Clear"
@@ -1646,298 +1646,298 @@ msgstr "Qidiruv natijalari"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:37
 msgid "Done"
-msgstr ""
+msgstr "Tayyor"
 
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:5
 msgid "Value"
-msgstr ""
+msgstr "Qiymat"
 
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:17
 msgid "Selected options are stored once, in their first order."
-msgstr ""
+msgstr "Tanlangan variantlar dastlabki tartibida bir martadan saqlanadi."
 
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:18
 msgid "Add value"
-msgstr ""
+msgstr "Qiymat qoʻshish"
 
 #: modules/johncms/collections/templates/admin/components/select-options.twig:7
 msgid "Unavailable option"
-msgstr ""
+msgstr "Mavjud boʻlmagan variant"
 
 #: modules/johncms/collections/templates/admin/components/select-options.twig:9
 msgid "Legacy option"
-msgstr ""
+msgstr "Eski variant"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:47
 msgid "These items cannot be deleted, only moved:"
-msgstr ""
+msgstr "Bu yozuvlarni oʻchirib boʻlmaydi, faqat koʻchirish mumkin:"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:47
 msgid "Deletion is not possible:"
-msgstr ""
+msgstr "Oʻchirib boʻlmaydi:"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:52
 msgid "Relation cleanup applies when items are deleted. Moving items preserves their relations."
-msgstr ""
+msgstr "Yozuvlar oʻchirilganda bogʻliqliklar tozalanadi. Koʻchirishda bogʻliqliklar saqlanadi."
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:57
 msgid "Items of this section and its subsections"
-msgstr ""
+msgstr "Shu boʻlim va ichki boʻlimlarining yozuvlari"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:59
 msgid "Choose an action"
-msgstr ""
+msgstr "Amalni tanlang"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:60
 msgid "Permanently delete all items in the subtree"
-msgstr ""
+msgstr "Shu boʻlim va ichki boʻlimlarning barcha yozuvlarini butunlay oʻchirish"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:61
 msgid "Move all items to another section"
-msgstr ""
+msgstr "Barcha yozuvlarni boshqa boʻlimga koʻchirish"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:65
 msgid "Destination section (when moving items)"
-msgstr ""
+msgstr "Manzil boʻlimi (yozuvlarni koʻchirishda)"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:67
 msgid "Choose a section"
-msgstr ""
+msgstr "Boʻlim tanlang"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:72
 msgid "All nested sections will be deleted. Moved items keep their codes, publication settings and values; visibility follows the destination section."
-msgstr ""
+msgstr "Barcha ichki boʻlimlar oʻchiriladi. Koʻchirilgan yozuvlarning kodlari, eʼlon sozlamalari va qiymatlari saqlanadi, koʻrinishi esa manzil boʻlimiga bogʻliq boʻladi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:19
 msgid "This field is managed by its module. Change its declaration in code."
-msgstr ""
+msgstr "Bu maydonni unga tegishli modul boshqaradi. Uning koddagi deklaratsiyasini oʻzgartiring."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:35
 #: modules/johncms/collections/templates/admin/fields.twig:39
 msgid "Field"
-msgstr ""
+msgstr "Maydon"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:52
 msgid "The name of the value in the API and the templates: lowercase latin letters, digits, hyphen and underscore."
-msgstr ""
+msgstr "Qiymatning API va andozalardagi nomi: kichik lotin harflari, raqamlar, chiziqcha va pastki chiziq."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:58
 #: modules/johncms/collections/templates/admin/fields.twig:40
 msgid "Type"
-msgstr ""
+msgstr "Tur"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:74
 msgid "An item is not saved without a value."
-msgstr ""
+msgstr "Qiymat kiritilmasa, yozuv saqlanmaydi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:79
 msgid "Allow multiple values"
-msgstr ""
+msgstr "Bir nechta qiymatga ruxsat berish"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:83
 msgid "Hint"
-msgstr ""
+msgstr "Koʻrsatma"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:92
 msgid "Input settings"
-msgstr ""
+msgstr "Kiritish sozlamalari"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:96
 msgid "Maximum file size"
-msgstr ""
+msgstr "Eng katta fayl hajmi"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:99
 msgid "File size unit"
-msgstr ""
+msgstr "Fayl hajmi birligi"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "Bytes"
-msgstr ""
+msgstr "Bayt"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "MB"
-msgstr ""
+msgstr "MB"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "GB"
-msgstr ""
+msgstr "GB"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:104
 msgid "The server accepts up to %s."
-msgstr ""
+msgstr "Server koʻpi bilan %s qabul qiladi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:106
 msgid "Allowed file types"
-msgstr ""
+msgstr "Ruxsat etilgan fayl turlari"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:128
 msgid "The actual file content is checked. Server upload and image limits also apply."
-msgstr ""
+msgstr "Faylning haqiqiy mazmuni tekshiriladi. Serverning yuklash va rasm chegaralari ham qoʻllanadi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:131
 msgid "Target collection"
-msgstr ""
+msgstr "Maqsad toʻplam"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:133
 msgid "Choose a collection"
-msgstr ""
+msgstr "Toʻplam tanlang"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:137
 msgid "When a related item is deleted"
-msgstr ""
+msgstr "Bogʻlangan yozuv oʻchirilganda"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:139
 msgid "Prevent deletion"
-msgstr ""
+msgstr "Oʻchirishga yoʻl qoʻymaslik"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:140
 msgid "Remove the link from the items"
-msgstr ""
+msgstr "Yozuvlardan havolani olib tashlash"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:143
 msgid "A required relation always prevents deletion."
-msgstr ""
+msgstr "Majburiy bogʻliqlik har doim oʻchirishga toʻsqinlik qiladi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:144
 msgid "A record cannot be deleted while items link to it."
-msgstr ""
+msgstr "Yozuvga boshqa yozuvlar ishora qilsa, uni oʻchirib boʻlmaydi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:145
 msgid "The link disappears from the items when the record is deleted."
-msgstr ""
+msgstr "Bogʻlangan yozuv oʻchirilgach, havola boshqa yozuvlardan olib tashlanadi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:146
 msgid "A record chosen as a default value cannot be deleted until the default changes."
-msgstr ""
+msgstr "Standart qiymat sifatida tanlangan yozuvni standart qiymat oʻzgartirilmaguncha oʻchirib boʻlmaydi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:153
 msgid "Minimum text length"
-msgstr ""
+msgstr "Matnning eng kichik uzunligi"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:158
 msgid "Maximum text length"
-msgstr ""
+msgstr "Matnning eng katta uzunligi"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:163
 msgid "Minimum numeric value"
-msgstr ""
+msgstr "Eng kichik son qiymati"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:168
 msgid "Maximum numeric value"
-msgstr ""
+msgstr "Eng katta son qiymati"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:173
 msgid "Maximum number of values"
-msgstr ""
+msgstr "Qiymatlarning eng katta soni"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:176
 msgid "Leave empty to use the storage limit."
-msgstr ""
+msgstr "Saqlash chegarasidan foydalanish uchun boʻsh qoldiring."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:178
 msgid "HTML length includes markup. Limits apply to each value."
-msgstr ""
+msgstr "HTML uzunligi belgilash kodini ham oʻz ichiga oladi. Chegaralar har bir qiymatga qoʻllanadi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:179
 msgid "Strings are stored with a maximum of 255 characters. Limits apply to each value."
-msgstr ""
+msgstr "Satrlar koʻpi bilan 255 belgi bilan saqlanadi. Chegaralar har bir qiymatga qoʻllanadi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:183
 msgid "Use a default value"
-msgstr ""
+msgstr "Standart qiymatdan foydalanish"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:186
 msgid "Initial value"
-msgstr ""
+msgstr "Boshlangʻich qiymat"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:189
 msgid "Current date and time"
-msgstr ""
+msgstr "Joriy sana va vaqt"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:190
 msgid "Specified date"
-msgstr ""
+msgstr "Belgilangan sana"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:193
 msgid "Filled when opening a new item form, using site time. You can edit the displayed value before saving."
-msgstr ""
+msgstr "Yangi yozuv shakli ochilganda sayt vaqti asosida toʻldiriladi. Koʻrsatilgan qiymatni saqlashdan oldin tahrirlashingiz mumkin."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:196
 msgid "Could not load default choices. Try again."
-msgstr ""
+msgstr "Standart qiymat variantlarini yuklab boʻlmadi. Qayta urinib koʻring."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:198
 #: modules/johncms/collections/templates/admin/field-form.twig:199
 #: modules/johncms/collections/templates/admin/field-form.twig:210
 #: modules/johncms/collections/templates/admin/field-form.twig:265
 msgid "Default value"
-msgstr ""
+msgstr "Standart qiymat"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:199
 #: modules/johncms/collections/templates/admin/field-form.twig:217
 msgid "Default values"
-msgstr ""
+msgstr "Standart qiymatlar"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:203
 msgid "Choose the default value to keep. Other values remain in the draft until you save."
-msgstr ""
+msgstr "Saqlanadigan standart qiymatni tanlang. Qolgan qiymatlar saqlaguningizcha qoralamada qoladi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:205
 msgid "Use this value"
-msgstr ""
+msgstr "Shu qiymatdan foydalanish"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:220
 msgid "Pre-filled for new items. Existing items are not changed."
-msgstr ""
+msgstr "Yangi yozuvlar uchun avvaldan toʻldiriladi. Mavjud yozuvlar oʻzgarmaydi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:221
 msgid "Use 1 for Yes and 0 for No."
-msgstr ""
+msgstr "«Ha» uchun 1, «Yoʻq» uchun 0 kiriting."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:222
 msgid "Enter a date as YYYY-MM-DD, for example 2026-11-06."
-msgstr ""
+msgstr "Sanani YYYY-MM-DD shaklida kiriting, masalan 2026-11-06."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:223
 msgid "Enter date and time as YYYY-MM-DD HH:MM:SS, for example 2026-11-06 12:30:00."
-msgstr ""
+msgstr "Sana va vaqtni YYYY-MM-DD HH:MM:SS shaklida kiriting, masalan 2026-11-06 12:30:00."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:233
 #: modules/johncms/collections/templates/admin/fields.twig:41
 msgid "Properties"
-msgstr ""
+msgstr "Xossalar"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:237
 msgid "Field role"
-msgstr ""
+msgstr "Maydon roli"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:239
 msgid "Ordinary field"
-msgstr ""
+msgstr "Oddiy maydon"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:245
 msgid "A role gives the value a special meaning on the site."
-msgstr ""
+msgstr "Rol qiymatga saytda alohida maʼno beradi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:251
 msgid "The order of the fields in the form of an item and of the columns of the list."
-msgstr ""
+msgstr "Maydonlarning yozuv shaklidagi va ustunlarning roʻyxatdagi tartibi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:251
 msgid "The form of an item orders this field by the layout of the collection."
-msgstr ""
+msgstr "Yozuv shaklida bu maydon toʻplam tuzilishiga muvofiq joylashtiriladi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:255
 msgid "Show in the list of items"
-msgstr ""
+msgstr "Yozuvlar roʻyxatida koʻrsatish"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:256
 msgid "The value becomes a column of the list of the items in the panel."
-msgstr ""
+msgstr "Qiymat paneldagi yozuvlar roʻyxatining ustuniga aylanadi."
 
 #: modules/johncms/collections/templates/admin/field-form.twig:268
 #: modules/johncms/collections/templates/admin/item-preview.twig:14
@@ -1946,71 +1946,71 @@ msgstr "Orqaga"
 
 #: modules/johncms/collections/templates/admin/fields.twig:25
 msgid "There are no fields yet"
-msgstr ""
+msgstr "Hali maydonlar yoʻq"
 
 #: modules/johncms/collections/templates/admin/fields.twig:26
 msgid "Every item has a name, a code and two texts. Add a field for anything else it should carry: an author, a price, a date."
-msgstr ""
+msgstr "Har bir yozuvning nomi, kodi va ikki matni bor. Muallif, narx yoki sana kabi qoʻshimcha maʼlumotlar uchun maydon qoʻshing."
 
 #: modules/johncms/collections/templates/admin/fields.twig:57
 msgid "Multiple"
-msgstr ""
+msgstr "Bir nechta qiymat"
 
 #: modules/johncms/collections/templates/admin/fields.twig:58
 msgid "In the list"
-msgstr ""
+msgstr "Roʻyxatda"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:53
 msgid "The last part of the address. Leave it empty to make it from the name."
-msgstr ""
+msgstr "Manzilning oxirgi qismi. Nom asosida yaratish uchun boʻsh qoldiring."
 
 #: modules/johncms/collections/templates/admin/item-form.twig:89
 msgid "Save and continue editing"
-msgstr ""
+msgstr "Saqlash va tahrirlashda davom etish"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:96
 msgid "Save changes before opening the preview or the published page."
-msgstr ""
+msgstr "Dastlabki koʻrinish yoki eʼlon qilingan sahifani ochishdan avval oʻzgarishlarni saqlang."
 
 #: modules/johncms/collections/templates/admin/item-form.twig:100
 msgid "Publication settings require a separate permission."
-msgstr ""
+msgstr "Eʼlon sozlamalari uchun alohida ruxsat kerak."
 
 #: modules/johncms/collections/templates/admin/item-form.twig:108
 msgid "A turned off item is not shown on the site, whatever its dates."
-msgstr ""
+msgstr "Faolsiz yozuv sanalaridan qatʼi nazar saytda koʻrsatilmaydi."
 
 #: modules/johncms/collections/templates/admin/item-form.twig:116
 msgid "Active to"
-msgstr ""
+msgstr "Faollik tugashi"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:119
 msgid "Leave the dates empty to show the item from the moment it is saved and without an end."
-msgstr ""
+msgstr "Yozuv saqlangan paytdan boshlab muddatsiz koʻrsatilishi uchun sanalarni boʻsh qoldiring."
 
 #: modules/johncms/collections/templates/admin/item-form.twig:146
 msgid "The smaller the number, the higher the item in the lists."
-msgstr ""
+msgstr "Son qancha kichik boʻlsa, yozuv roʻyxatda shuncha yuqorida turadi."
 
 #: modules/johncms/collections/templates/admin/item-preview.twig:8
 msgid "Preview. This page does not publish the item or count a view."
-msgstr ""
+msgstr "Dastlabki koʻrinish. Bu sahifa yozuvni eʼlon qilmaydi va koʻrishlar soniga qoʻshilmaydi."
 
 #: modules/johncms/collections/templates/admin/items-results.twig:19
 msgid "There are no items yet"
-msgstr ""
+msgstr "Hali yozuvlar yoʻq"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:19
 msgid "Nothing found"
-msgstr ""
+msgstr "Hech narsa topilmadi"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:20
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Soʻrovni oʻzgartiring yoki filtrlarni tiklang."
 
 #: modules/johncms/collections/templates/admin/items-results.twig:37
 msgid "Destination section for moving"
-msgstr ""
+msgstr "Koʻchirish uchun manzil boʻlimi"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:38
 msgid "Continue"
@@ -2018,117 +2018,117 @@ msgstr "Davom etish"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:39
 msgid "Select between 1 and 100 records on this page, then continue to confirmation."
-msgstr ""
+msgstr "Bu sahifada 1 tadan 100 tagacha yozuvni tanlab, tasdiqlashga oʻting."
 
 #: modules/johncms/collections/templates/admin/items-results.twig:47
 msgid "Found: %s"
-msgstr ""
+msgstr "Topildi: %s"
 
 #: modules/johncms/collections/templates/admin/items.twig:37
 msgid "Search the items"
-msgstr ""
+msgstr "Yozuvlarni izlash"
 
 #: modules/johncms/collections/templates/admin/items.twig:38
 msgid "Name, code or ID"
-msgstr ""
+msgstr "Nom, kod yoki ID"
 
 #: modules/johncms/collections/templates/admin/items.twig:55
 msgid "%d not shown"
-msgstr ""
+msgstr "%d yozuv koʻrsatilmadi"
 
 #: modules/johncms/collections/templates/admin/items.twig:55
 msgid "Select at most %d records."
-msgstr ""
+msgstr "Koʻpi bilan %d ta yozuv tanlang."
 
 #: modules/johncms/collections/templates/admin/items.twig:58
 msgid "Publish"
-msgstr ""
+msgstr "Eʼlon qilish"
 
 #: modules/johncms/collections/templates/admin/items.twig:59
 msgid "Hide"
-msgstr "Yashirin"
+msgstr "Yashirish"
 
 #: modules/johncms/collections/templates/admin/items.twig:62
 msgid "Move to"
-msgstr ""
+msgstr "Koʻchirish"
 
 #: modules/johncms/collections/templates/admin/items.twig:71
 msgid "Clear selection"
-msgstr ""
+msgstr "Tanlovni tozalash"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:11
 msgid "«%1$s» is the default value of the field «%2$s»."
-msgstr ""
+msgstr "«%1$s» — «%2$s» maydonining standart qiymati."
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:12
 msgid "«%1$s» is linked from «%2$s» through the field «%3$s»."
-msgstr ""
+msgstr "«%2$s» yozuvi «%3$s» maydoni orqali «%1$s» yozuviga bogʻlangan."
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:15
 msgid "The field «%1$s» of the collection «%2$s» links to this collection."
-msgstr ""
+msgstr "«%2$s» toʻplamining «%1$s» maydoni bu toʻplamga ishora qiladi."
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:24
 msgid "And %d more."
-msgstr ""
+msgstr "Va yana %d ta."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:38
 msgid "Its part of the address: letters, digits, dot, plus, hyphen or underscore."
-msgstr ""
+msgstr "Manzilning bir qismi: harflar, raqamlar, nuqta, qoʻshuv belgisi, chiziqcha yoki pastki chiziq."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:42
 msgid "Short description"
-msgstr ""
+msgstr "Qisqa tavsif"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:44
 msgid "Plain text of a sentence or two, under the heading of the section and on its card in the list."
-msgstr ""
+msgstr "Boʻlim sarlavhasi ostida va roʻyxatdagi boʻlim kartochkasida koʻrinadigan bir yoki ikki jumlalik oddiy matn."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta title"
-msgstr ""
+msgstr "Meta sarlavha"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:55
 msgid "Section metadata (JSON)"
-msgstr ""
+msgstr "Boʻlim metamaʼlumotlari (JSON)"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:57
 msgid "A JSON object with custom section settings. Use {} to clear it."
-msgstr ""
+msgstr "Boʻlimning maxsus sozlamalarini saqlovchi JSON obyekti. Tozalash uchun {} kiriting."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:72
 msgid "Inside"
-msgstr ""
+msgstr "Ichida"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:75
 msgid "The top of the collection"
-msgstr ""
+msgstr "Toʻplamning eng yuqori darajasi"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:84
 msgid "The smaller the number, the higher the section among its neighbours."
-msgstr ""
+msgstr "Son qancha kichik boʻlsa, boʻlim shu darajadagi boʻlimlar orasida shuncha yuqorida boʻladi."
 
 #: modules/johncms/collections/templates/admin/section-form.twig:90
 msgid "A turned off section and what stands in it are not shown on the site."
-msgstr ""
+msgstr "Faolsiz boʻlim va undagi mazmun saytda koʻrsatilmaydi."
 
 #: modules/johncms/collections/templates/admin/sections.twig:25
 msgid "There are no sections yet"
-msgstr ""
+msgstr "Hali boʻlimlar yoʻq"
 
 #: modules/johncms/collections/templates/admin/sections.twig:26
 msgid "Sections group the items into a tree and become a part of their address on the site."
-msgstr ""
+msgstr "Boʻlimlar yozuvlarni daraxt shaklida guruhlaydi va saytdagi manzilining bir qismiga aylanadi."
 
 #: modules/johncms/collections/templates/admin/sections.twig:65
 msgid "Own: %s"
-msgstr ""
+msgstr "Shu boʻlimda: %s"
 
 #: modules/johncms/collections/templates/admin/sections.twig:70
 msgid "Shown"
-msgstr ""
+msgstr "Koʻrsatilgan"
 
 #: modules/johncms/collections/templates/public/listing.twig:20
 msgid "The list is empty"
-msgstr "Ro‘yxat bo‘sh"
+msgstr "Roʻyxat boʻsh"
 

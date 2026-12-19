@@ -11,12 +11,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Uzbek\n"
 "Language: uz_UZ\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/admin/templates/login.twig:47
 #: modules/johncms/auth/templates/public/login.twig:55
 msgid "Remember me"
-msgstr ""
+msgstr "Meni eslab qolish"
 
 #: modules/johncms/admin/templates/logout-dialog.twig:8
 #: modules/johncms/auth/templates/public/logout.twig:15
@@ -27,7 +27,7 @@ msgstr "Rostdan ham saytdan chiqmoqchimisiz?"
 #: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:31
 #: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:32
 msgid "Email confirmation"
-msgstr ""
+msgstr "E-pochtani tasdiqlash"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:29
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:111
@@ -47,15 +47,15 @@ msgstr "Himoya kodi xato kiritildi"
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:57
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "Urinishlar soni haddan oshdi. %s oʻtgach qayta urinib koʻring."
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:63
 msgid "Authorization failed"
-msgstr "Saytga kirish amalga oshmadi"
+msgstr "Tizimga kirib boʻlmadi"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:75
 msgid "You have not entered login"
-msgstr "Loginni kiritmadingiz"
+msgstr "Foydalanuvchi nomini kiritmadingiz"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:79
 msgid "You have not entered password"
@@ -65,8 +65,8 @@ msgstr "Parolni kiritmadingiz"
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d daqiqa"
+msgstr[1] "%d daqiqa"
 
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:40
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:45
@@ -84,11 +84,11 @@ msgstr "Chiqish"
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:159
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:31
 msgid "Registration"
-msgstr "A'zo bo'lish"
+msgstr "Roʻyxatdan oʻtish"
 
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:105
 msgid "You must accept the consent to continue"
-msgstr ""
+msgstr "Davom etish uchun rozilik berishingiz kerak"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:36
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:41
@@ -113,26 +113,26 @@ msgstr "Tekshiruv kodi xato"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:84
 msgid "Check your e-mail for further information"
-msgstr "Parolni tiklash yo'riqnomasi emailingizga yuborildi"
+msgstr "Parolni tiklash yoʻriqnomasi emailingizga yuborildi"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:127
 msgid "Password successfully changed.<br>New password sent to your E-mail address."
-msgstr "Parol muvaffaqtiyatli o'zgartirildi<br>Yangi parol emailingizga yuborildi"
+msgstr "Parol muvaffaqiyatli oʻzgartirildi<br>Yangi parol emailingizga yuborildi"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:129
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:24
 #: modules/johncms/auth/templates/public/registration.twig:154
 #: modules/johncms/auth/templates/public/restore-password.twig:59
 msgid "Sign in"
-msgstr ""
+msgstr "Kirish"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:145
 msgid "Try again"
-msgstr ""
+msgstr "Qayta urinish"
 
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:30
 msgid "Register an account"
-msgstr ""
+msgstr "Hisob ochish"
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:42
 #: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:29
@@ -141,7 +141,7 @@ msgstr "Parolni tiklash uchun ajratilgan vaqtdan oshib ketdi"
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:55
 msgid "Your new password"
-msgstr "Siz yangi parol"
+msgstr "Yangi parolingiz"
 
 #: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:35
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:40
@@ -150,19 +150,19 @@ msgstr "Foydalanuvchi mavjud emas"
 
 #: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:72
 msgid "Registration on the website"
-msgstr ""
+msgstr "Saytda roʻyxatdan oʻtish"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:34
 msgid "The required fields are not filled"
-msgstr "Zaruriy maydonlar to‘ldirilmadi"
+msgstr "Zaruriy maydonlar toʻldirilmadi"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:44
 msgid "Invalid Email address"
-msgstr "Noto‘g‘ri elektron pochta manzili"
+msgstr "Notoʻgʻri elektron pochta manzili"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:48
 msgid "Password can be recovered 1 time per day"
-msgstr "Parol 1sutkada 1marta qayta tiklanishi mumkin"
+msgstr "Parolni bir sutkada bir marta tiklash mumkin"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:61
 msgid "Password recovery"
@@ -171,25 +171,25 @@ msgstr "Parolni tiklash"
 #: modules/johncms/auth/templates/public/components/password-input.twig:33
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Show password"
-msgstr ""
+msgstr "Parolni koʻrsatish"
 
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Hide password"
-msgstr ""
+msgstr "Parolni yashirish"
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:16
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:22
 msgid "Thanks! Your e-mail has been successfully confirmed."
-msgstr ""
+msgstr "Rahmat! E-pochta manzilingiz tasdiqlandi."
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:22
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:30
 msgid "Error when confirming e-mail. Invalid confirmation code."
-msgstr ""
+msgstr "E-pochtani tasdiqlashda xato. Tasdiqlash kodi notoʻgʻri."
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:14
 msgid "There were several failed attempts: confirm that you are not a robot."
-msgstr ""
+msgstr "Bir necha urinish muvaffaqiyatsiz tugadi. Robot emasligingizni tasdiqlang."
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:28
 msgid "Continue"
@@ -197,15 +197,15 @@ msgstr "Davom etish"
 
 #: modules/johncms/auth/templates/public/login-confirmation-required.twig:16
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
-msgstr "Siz elektron pochta manzilingizni tasdiqlamadingiz. Iltimos, elektron pochtangizni tekshiring va undagi ko'rsatmalarga amal qiling."
+msgstr "Siz elektron pochta manzilingizni tasdiqlamadingiz. Iltimos, elektron pochtangizni tekshiring va undagi koʻrsatmalarga amal qiling."
 
 #: modules/johncms/auth/templates/public/login-confirmation-required.twig:22
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
-msgstr "Kechirasiz, ro‘yxatdan o‘tish haqidagi so‘rovingiz hali ko‘rib chiqilmadi. Iltimos, sabrli bo‘ling."
+msgstr "Kechirasiz, roʻyxatdan oʻtish haqidagi soʻrovingiz hali koʻrib chiqilmadi. Iltimos, sabrli boʻling."
 
 #: modules/johncms/auth/templates/public/login.twig:13
 msgid "Sign in to take part in the discussions and manage your profile."
-msgstr ""
+msgstr "Muhokamalarda qatnashish va profilingizni boshqarish uchun tizimga kiring."
 
 #: modules/johncms/auth/templates/public/login.twig:24
 #: modules/johncms/auth/templates/public/login.twig:35
@@ -213,7 +213,7 @@ msgstr ""
 #: modules/johncms/auth/templates/public/restore-password.twig:19
 #: modules/johncms/auth/templates/public/restore-password.twig:29
 msgid "Username"
-msgstr "Ismingiz"
+msgstr "Foydalanuvchi nomi"
 
 #: modules/johncms/auth/templates/public/login.twig:41
 #: modules/johncms/auth/templates/public/login.twig:48
@@ -226,11 +226,11 @@ msgstr "Parolni unutdingizmi?"
 
 #: modules/johncms/auth/templates/public/login.twig:66
 msgid "No account yet?"
-msgstr ""
+msgstr "Hali hisobingiz yoʻqmi?"
 
 #: modules/johncms/auth/templates/public/login.twig:67
 msgid "Sign up"
-msgstr ""
+msgstr "Roʻyxatdan oʻtish"
 
 #: modules/johncms/auth/templates/public/logout.twig:18
 msgid "Cancel"
@@ -238,35 +238,35 @@ msgstr "Bekor qilish"
 
 #: modules/johncms/auth/templates/public/registration-closed.twig:11
 msgid "Registration is temporarily closed"
-msgstr "Saytga a'zo bo'lish yopilgan"
+msgstr "Roʻyxatdan oʻtish vaqtincha yopilgan"
 
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:16
 msgid "User is not found"
-msgstr ""
+msgstr "Foydalanuvchi topilmadi"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:18
 msgid "Congratulations! You have successfully registered on the site."
-msgstr ""
+msgstr "Tabriklaymiz! Saytda roʻyxatdan oʻtdingiz."
 
 #: modules/johncms/auth/templates/public/registration-result.twig:20
 msgid "Your ID"
-msgstr "Sizning ID"
+msgstr "ID raqamingiz"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:22
 msgid "Your Username"
-msgstr "Sizning tahallus"
+msgstr "Foydalanuvchi nomingiz"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:24
 msgid "Your Password"
-msgstr "Sizning parol"
+msgstr "Parolingiz"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:30
 msgid "Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "Endi e-pochta manzilingizni tasdiqlashingiz kerak.<br> Pochtangizni tekshiring va xatdagi yoʻriqnomaga amal qiling."
 
 #: modules/johncms/auth/templates/public/registration-result.twig:35
 msgid "Please, wait until a moderator approves your registration"
-msgstr "Iltimos, moderator sizning ro'yxatdan o'tganingizni tasdiqlashini kuting..."
+msgstr "Iltimos, moderator sizning roʻyxatdan oʻtganingizni tasdiqlashini kuting..."
 
 #: modules/johncms/auth/templates/public/registration-result.twig:38
 msgid "Enter"
@@ -274,23 +274,23 @@ msgstr "Kirish"
 
 #: modules/johncms/auth/templates/public/registration.twig:17
 msgid "A new profile on the site: it is free and takes a minute."
-msgstr ""
+msgstr "Saytda profil ochish bepul va bir daqiqa vaqt oladi."
 
 #: modules/johncms/auth/templates/public/registration.twig:25
 msgid "You can get authorized on the site after confirmation of your registration."
-msgstr "Siz ro'yxatdan o'tishni tasdiqlaganingizdan so'ng saytga kirish huquqini olishingiz mumkin."
+msgstr "Siz roʻyxatdan oʻtishni tasdiqlaganingizdan soʻng saytga kirish huquqini olishingiz mumkin."
 
 #: modules/johncms/auth/templates/public/registration.twig:30
 msgid "Please, do not register names like 111, shhhh, uuuu, etc. They will be deleted. <br /> Also all the profiles registered via proxy servers will be deleted"
-msgstr "Iltimos, 111, shhhh, uuuu va hokazo kabi nomlarni ro'yxatdan o'tkazmang, ular o'chiriladi. <br /> Shuningdek, proksi-serverlar orqali ro'yxatdan o'tgan barcha profillar o'chiriladi"
+msgstr "Iltimos, 111, shhhh, uuuu va hokazo kabi nomlarni roʻyxatdan oʻtkazmang, ular oʻchiriladi. <br /> Shuningdek, proksi-serverlar orqali roʻyxatdan oʻtgan barcha profillar oʻchiriladi"
 
 #: modules/johncms/auth/templates/public/registration.twig:37
 msgid "Choose Nickname"
-msgstr "Tahallusingiz"
+msgstr "Taxallus tanlang"
 
 #: modules/johncms/auth/templates/public/registration.twig:54
 msgid "Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)"
-msgstr "Min. 2, Maks. 20 ta belgi. <br /> Rus va lotin alifbolarining harflari, raqamlar va belgilar - = @! ? ~ _ () []. * (No'ldan tashqari)"
+msgstr "2 tadan 20 tagacha belgi.<br />Rus va lotin alifbolaridagi harflar, noldan boshqa raqamlar hamda - = @ ! ? ~ _ ( ) [ ] . * belgilariga ruxsat etiladi."
 
 #: modules/johncms/auth/templates/public/registration.twig:59
 #: modules/johncms/auth/templates/public/registration.twig:64
@@ -299,19 +299,19 @@ msgstr "Parolingizni kiriting"
 
 #: modules/johncms/auth/templates/public/registration.twig:73
 msgid "E-mail"
-msgstr "Elektron manzili"
+msgstr "E-pochta"
 
 #: modules/johncms/auth/templates/public/registration.twig:87
 msgid "To restore access to the account. Other members do not see it."
-msgstr ""
+msgstr "Hisobga kirishni tiklash uchun kerak. Boshqa foydalanuvchilar uni koʻrmaydi."
 
 #: modules/johncms/auth/templates/public/registration.twig:93
 msgid "About you"
-msgstr ""
+msgstr "Oʻzingiz haqingizda"
 
 #: modules/johncms/auth/templates/public/registration.twig:94
 msgid "optional"
-msgstr ""
+msgstr "ixtiyoriy"
 
 #: modules/johncms/auth/templates/public/registration.twig:98
 msgid "Select Gender"
@@ -319,7 +319,7 @@ msgstr "Jinsni tanlang"
 
 #: modules/johncms/auth/templates/public/registration.twig:101
 msgid "Not specified"
-msgstr "Ko'rsatilmagan"
+msgstr "Koʻrsatilmagan"
 
 #: modules/johncms/auth/templates/public/registration.twig:111
 #: modules/johncms/auth/templates/public/registration.twig:119
@@ -328,41 +328,41 @@ msgstr "Ismingiz"
 
 #: modules/johncms/auth/templates/public/registration.twig:124
 msgid "Tell us a little about yourself"
-msgstr "O'zingiz haqingizda (majburiy emas)"
+msgstr "Oʻzingiz haqingizda qisqacha yozing"
 
 #: modules/johncms/auth/templates/public/registration.twig:148
 msgid "Create an account"
-msgstr ""
+msgstr "Hisob yaratish"
 
 #: modules/johncms/auth/templates/public/registration.twig:153
 msgid "Already have an account?"
-msgstr ""
+msgstr "Hisobingiz bormi?"
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:15
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
-msgstr ""
+msgstr "Yangi parol yaratiladi va profilingizda koʻrsatilgan e-pochta manziliga yuboriladi."
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:16
 msgid "Get a new password"
-msgstr ""
+msgstr "Yangi parol olish"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:11
 msgid "Enter your nickname and the e-mail address of your profile: we will send you a link to set a new password."
-msgstr ""
+msgstr "Taxallusingiz va profilingizdagi e-pochta manzilini kiriting. Yangi parol oʻrnatish uchun havola yuboramiz."
 
 #: modules/johncms/auth/templates/public/restore-password.twig:33
 msgid "Your E-mail"
-msgstr "E-Mailingiz"
+msgstr "E-pochta manzilingiz"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:50
 msgid "If no e-mail address is specified in your profile, the password cannot be restored this way."
-msgstr ""
+msgstr "Profilingizda e-pochta manzili koʻrsatilmagan boʻlsa, parolni bu usulda tiklab boʻlmaydi."
 
 #: modules/johncms/auth/templates/public/restore-password.twig:53
 msgid "Send the link"
-msgstr ""
+msgstr "Havolani yuborish"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:58
 msgid "Remembered the password?"
-msgstr ""
+msgstr "Parol esingizga tushdimi?"
 

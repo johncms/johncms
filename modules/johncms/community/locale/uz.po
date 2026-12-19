@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Uzbek\n"
 "Language: uz_UZ\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/community/src/Application/Controllers/AdministrationController.php:31
 #: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:31
@@ -25,12 +25,12 @@ msgstr "Jamoa"
 #: modules/johncms/community/src/Application/Controllers/AdministrationController.php:35
 #: modules/johncms/community/templates/public/index.twig:15
 msgid "Administration"
-msgstr "Ma'muriyat"
+msgstr "Maʼmuriyat"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:35
 #: modules/johncms/community/templates/public/index.twig:19
 msgid "Birthdays"
-msgstr "Tug'ilgan kunlar"
+msgstr "Tugʻilgan kunlar"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityIndexController.php:26
 #: modules/johncms/community/src/Application/Menu/CommunityMenuItemProvider.php:25
@@ -44,15 +44,15 @@ msgstr "Foydalanuvchilar"
 #: modules/johncms/community/templates/public/components/back-links.twig:3
 #: modules/johncms/community/templates/public/index.twig:7
 msgid "User Search"
-msgstr "Foydalanuvchi Qidiruv"
+msgstr "Foydalanuvchilarni izlash"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:35
 msgid "List of users"
-msgstr "Foydalanuvchilar ro‘yxati"
+msgstr "Foydalanuvchilar roʻyxati"
 
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
 msgid "Open the lists of the community"
-msgstr ""
+msgstr "Hamjamiyat roʻyxatlarini koʻrish"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 #: modules/johncms/community/templates/public/components/search-form.twig:3
@@ -62,11 +62,11 @@ msgstr "Taxallus"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 msgid "Invalid length"
-msgstr "Juda uzun"
+msgstr "Uzunligi notoʻgʻri"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:22
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:27
 msgid "Guestbook"
@@ -74,41 +74,41 @@ msgstr "Mehmonlar kitobi"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:32
 msgid "Comments"
-msgstr "Sharxlar"
+msgstr "Sharhlar"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:41
 msgid "Karma"
-msgstr "Ovozlar"
+msgstr "Karma"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:54
 msgid "Most active in Guestbook"
-msgstr "Eng faol Mehmonxonada"
+msgstr "Mehmonlar kitobida eng faol foydalanuvchilar"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
 msgid "Most commentators"
-msgstr "Eng k'p sharxlovchilar"
+msgstr "Eng koʻp sharh yozganlar"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
 msgid "Best Karma"
-msgstr "Eng Yaxshi Ovozlar"
+msgstr "Eng yuqori karma"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:72
 msgid "Most active in Forum"
-msgstr "Eng faol Forum ichida"
+msgstr "Forumda eng faol foydalanuvchilar"
 
 #: modules/johncms/community/templates/public/components/back-links.twig:2
 #: modules/johncms/community/templates/public/search.twig:28
 #: modules/johncms/community/templates/public/top.twig:24
 msgid "Back"
-msgstr "Ortga"
+msgstr "Orqaga"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:8
 msgid "Search"
-msgstr "Qidiruv"
+msgstr "Izlash"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:11
 msgid "The search is performed by Nickname and are case-insensitive."
-msgstr "Tahallus bo'yicha qidiruv va katta-kichik harflar farqlanmaydi"
+msgstr "Taxallus boʻyicha izlashda katta va kichik harflar farqlanmaydi."
 
 #: modules/johncms/community/templates/public/components/user-list.twig:8
 msgid "Total"
@@ -116,26 +116,26 @@ msgstr "Jami"
 
 #: modules/johncms/community/templates/public/components/user-list.twig:12
 msgid "List is empty"
-msgstr "Ro'yhat bo'sh"
+msgstr "Roʻyxat boʻsh"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:4
 #: modules/johncms/community/templates/public/components/user-row.twig:11
 msgid "post"
 msgid_plural "posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "xabar"
+msgstr[1] "xabar"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:6
 msgid "comment"
 msgid_plural "comments"
-msgstr[0] "Sharx"
-msgstr[1] "Sharxlar"
+msgstr[0] "Sharh"
+msgstr[1] "Sharhlar"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:9
 msgid "point"
 msgid_plural "points"
 msgstr[0] "ball"
-msgstr[1] "so'mlar"
+msgstr[1] "soʻmlar"
 
 #: modules/johncms/community/templates/public/index.twig:16
 #: modules/johncms/community/templates/public/top.twig:14
@@ -144,5 +144,5 @@ msgstr "Eng faollar"
 
 #: modules/johncms/community/templates/public/search.twig:25
 msgid "No users found"
-msgstr ""
+msgstr "Foydalanuvchilar topilmadi"
 

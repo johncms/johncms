@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Uzbek\n"
 "Language: uz_UZ\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/library/src/Application/CommentFeed/LibraryCommentFeedSource.php:48
 #: modules/johncms/library/src/Application/Comments/LibraryCommentSubject.php:71
@@ -76,7 +76,7 @@ msgstr "Maqola sarlavhasini kiritmadingiz"
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:124
 #, php-format
 msgid "You cannot add the Article so often. Please, wait %value% seconds."
-msgstr ""
+msgstr "Maqolalarni bu qadar tez-tez qoʻsha olmaysiz. %value% soniya kuting."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:128
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:164
@@ -86,23 +86,23 @@ msgstr "Maqola matnini kiritmadingiz"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:142
 msgid "Invalid file format allowed * .txt"
-msgstr "Fayl formati noto'g'ri, mumkin bo'lgan format .txt"
+msgstr "Fayl formati notoʻgʻri, mumkin boʻlgan format .txt"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:149
 msgid "The file is invalid encoding, preferably UTF-8"
-msgstr "Fayl noto'g'ri ko'dlangan, UTF-8 yaxshiroq"
+msgstr "Fayl notoʻgʻri koʻdlangan, UTF-8 yaxshiroq"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
 msgid "The article is saved, but its cover could not be uploaded."
-msgstr ""
+msgstr "Maqola saqlandi, ammo muqovani yuklab boʻlmadi."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:205
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
-msgstr "Maqolangiz uchun rahmat. Mo'derator tekshiruvidan so'ng maqolangiz kutubxonada chop etiladi."
+msgstr "Maqolangiz uchun rahmat. Moʻderator tekshiruvidan soʻng maqolangiz kutubxonada chop etiladi."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:210
 msgid "Article added"
-msgstr "Maqola qo'shildi"
+msgstr "Maqola qoʻshildi"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:42
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:64
@@ -111,12 +111,12 @@ msgstr "Maqola qo'shildi"
 #: modules/johncms/library/templates/public/index.twig:51
 #: modules/johncms/library/templates/public/sections.twig:52
 msgid "Create Section"
-msgstr "Bo'lim yatarish"
+msgstr "Boʻlim yatarish"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:88
 #, php-format
 msgid "Section \"%s\" has been created."
-msgstr ""
+msgstr "«%s» boʻlimi yaratildi."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:39
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:32
@@ -131,7 +131,7 @@ msgstr ""
 #: modules/johncms/library/templates/public/premod.twig:58
 #: modules/johncms/library/templates/public/sections.twig:60
 msgid "Delete"
-msgstr "O'chirish"
+msgstr "Oʻchirish"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:41
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:34
@@ -142,36 +142,36 @@ msgstr "O'chirish"
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:46
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Access forbidden"
-msgstr "Ruxsat yo'q"
+msgstr "Ruxsat yoʻq"
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleController.php:55
 #, php-format
 msgid "Article \"%s\" has been deleted."
-msgstr ""
+msgstr "«%s» maqolasi oʻchirildi."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteArticleImageController.php:43
 #, php-format
 msgid "Cover image for article \"%s\" has been deleted."
-msgstr ""
+msgstr "«%s» maqolasining muqovasi oʻchirildi."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted."
-msgstr ""
+msgstr "«%s» boʻlimi oʻchirildi."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:60
 #, php-format
 msgid "Section \"%s\" has been deleted with all its contents."
-msgstr ""
+msgstr "«%s» boʻlimi barcha mazmuni bilan oʻchirildi."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:63
 #, php-format
 msgid "Section \"%s\" has been deleted, its contents moved to \"%s\"."
-msgstr ""
+msgstr "«%s» boʻlimi oʻchirildi, mazmuni «%s» boʻlimiga koʻchirildi."
 
 #: modules/johncms/library/src/Application/Controllers/DeleteSectionController.php:65
 msgid "Choose where the contents of the section go."
-msgstr ""
+msgstr "Boʻlim mazmunini qayerga koʻchirishni tanlang."
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author name"
@@ -194,42 +194,42 @@ msgstr "Maqolani tahrirlash"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:98
 msgid "Choose a section of articles"
-msgstr ""
+msgstr "Maqolalar boʻlimini tanlang"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:112
 msgid "The changes are saved, but the cover could not be uploaded."
-msgstr ""
+msgstr "Oʻzgarishlar saqlandi, ammo muqovani yuklab boʻlmadi."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:90
 msgid "Changes saved successfully."
-msgstr ""
+msgstr "Oʻzgarishlar saqlandi."
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:114
 msgid "Changes saved. The article is shown once a moderator publishes it."
-msgstr ""
+msgstr "Oʻzgarishlar saqlandi. Maqola moderator eʼlon qilgach koʻrinadi."
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:43
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:57
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:98
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:99
 msgid "Edit Section"
-msgstr "Tahrirlash"
+msgstr "Boʻlimni tahrirlash"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:85
 msgid "Choose a section of sections"
-msgstr ""
+msgstr "Ichki boʻlimlari bor boʻlimni tanlang"
 
 #: modules/johncms/library/src/Application/Controllers/EditSectionController.php:147
 msgid "The top of the library"
-msgstr ""
+msgstr "Kutubxonaning bosh boʻlimi"
 
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:33
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:36
 #: modules/johncms/library/src/Application/Controllers/LatestCommentsController.php:38
 #: modules/johncms/library/templates/public/components/toolbar.twig:17
 msgid "Latest comments"
-msgstr "So'ngi sharxlar"
+msgstr "Soʻnggi sharhlar"
 
 #: modules/johncms/library/src/Application/Controllers/NewArticlesController.php:43
 #: modules/johncms/library/templates/public/components/toolbar.twig:14
@@ -247,11 +247,11 @@ msgstr "Tekshiruvdagi  Maqolalar"
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
 msgid "The article \"%s\" is published."
-msgstr ""
+msgstr "«%s» maqolasi eʼlon qilindi."
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
-msgstr "Barcha Maqolalar malumotlar bazasi qo'shilgan"
+msgstr "Barcha Maqolalar malumotlar bazasi qoʻshilgan"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
@@ -263,16 +263,16 @@ msgstr "Qidiruv"
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:49
 #, php-format
 msgid "The query takes from %d to %d characters."
-msgstr ""
+msgstr "Soʻrov %d dan %d tagacha belgidan iborat boʻlishi kerak."
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Qidiruv natijalari: %s"
 
 #: modules/johncms/library/src/Application/Controllers/SectionController.php:54
 msgid "Section does not exist"
-msgstr "Bo'lim mavjud emas"
+msgstr "Boʻlim mavjud emas"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:37
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:45
@@ -284,12 +284,12 @@ msgstr "Teglar"
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:47
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The list is empty"
-msgstr "Ro'yhat bo'sh"
+msgstr "Roʻyxat boʻsh"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:63
 #, php-format
 msgid "Articles tagged: %s"
-msgstr ""
+msgstr "«%s» tegi bilan belgilangan maqolalar"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:39
 #: modules/johncms/library/templates/public/components/toolbar.twig:16
@@ -298,28 +298,28 @@ msgstr "Maqolalar reytingi"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:58
 msgid "Most readings"
-msgstr "Ko'p o'qilgan"
+msgstr "Koʻp oʻqilgan"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:59
 msgid "By rating"
-msgstr "Reyting bo'yicha"
+msgstr "Reyting boʻyicha"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:60
 msgid "By comments"
-msgstr "Sharx bo'yicha"
+msgstr "Sharh boʻyicha"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
 msgid "Thank you! Your score: %d of 5"
-msgstr ""
+msgstr "Rahmat! Bahoyingiz: 5 balldan %d"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:60
 msgid "Choose a score from one to five stars."
-msgstr ""
+msgstr "Birdan beshgacha yulduz tanlang."
 
 #: modules/johncms/library/src/Application/Dashboard/LibraryMetricsProvider.php:25
 msgid "articles added today"
-msgstr ""
+msgstr "bugun qoʻshilgan maqolalar"
 
 #: modules/johncms/library/src/Application/Dashboard/ModerationAttentionProvider.php:34
 #: modules/johncms/library/src/Application/Notifications/ModerationNotificationProvider.php:33
@@ -332,119 +332,119 @@ msgstr "Kutubxona yopiq"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
-msgstr ""
+msgstr "Kutubxonani oʻqish"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:40
 msgid "Manage the sections and the articles"
-msgstr ""
+msgstr "Boʻlim va maqolalarni boshqarish"
 
 #: modules/johncms/library/src/Install/Installer.php:35
 msgid "Programming"
-msgstr ""
+msgstr "Dasturlash"
 
 #: modules/johncms/library/src/Install/Installer.php:36
 msgid "Articles and guides on development"
-msgstr ""
+msgstr "Dasturlash boʻyicha maqola va qoʻllanmalar"
 
 #: modules/johncms/library/src/Install/Installer.php:38
 msgid "Materials on the PHP language"
-msgstr ""
+msgstr "PHP tiliga oid materiallar"
 
 #: modules/johncms/library/src/Install/Installer.php:40
 msgid "Materials on JavaScript"
-msgstr ""
+msgstr "JavaScriptʼga oid materiallar"
 
 #: modules/johncms/library/src/Install/Installer.php:41
 msgid "Prose"
-msgstr ""
+msgstr "Nasr"
 
 #: modules/johncms/library/src/Install/Installer.php:42
 msgid "Short stories and essays"
-msgstr ""
+msgstr "Qisqa hikoya va esselar"
 
 #: modules/johncms/library/src/Install/Installer.php:43
 msgid "User articles"
-msgstr ""
+msgstr "Foydalanuvchilar maqolalari"
 
 #: modules/johncms/library/src/Install/Installer.php:44
 msgid "A section where visitors can publish their own articles"
-msgstr ""
+msgstr "Mehmonlar oʻz maqolalarini eʼlon qiladigan boʻlim"
 
 #: modules/johncms/library/src/Install/Installer.php:72
 msgid "Getting started with PHP"
-msgstr ""
+msgstr "PHP bilan ishlashni boshlash"
 
 #: modules/johncms/library/src/Install/Installer.php:73
 msgid "Installing PHP and your first script"
-msgstr ""
+msgstr "PHPʼni oʻrnatish va ilk skript"
 
 #: modules/johncms/library/src/Install/Installer.php:74
 msgid "<p>PHP is a popular language for web development. In this article we cover installing the interpreter and running your first script.</p>"
-msgstr ""
+msgstr "<p>PHP veb-dasturlashda keng qoʻllanadigan til. Maqolada interpretatorni oʻrnatish va ilk skriptni ishga tushirish koʻrsatiladi.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:76
 msgid "Arrays in PHP"
-msgstr ""
+msgstr "PHPʼda massivlar"
 
 #: modules/johncms/library/src/Install/Installer.php:77
 msgid "Indexed and associative arrays"
-msgstr ""
+msgstr "Indeksli va assotsiativ massivlar"
 
 #: modules/johncms/library/src/Install/Installer.php:78
 msgid "<p>Arrays in PHP can be indexed or associative. Let us look at the main functions for working with them.</p>"
-msgstr ""
+msgstr "<p>PHPʼda massivlar indeksli yoki assotsiativ boʻladi. Ular bilan ishlash uchun asosiy funksiyalarni koʻrib chiqamiz.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:80
 msgid "JavaScript basics"
-msgstr ""
+msgstr "JavaScript asoslari"
 
 #: modules/johncms/library/src/Install/Installer.php:81
 msgid "Variables and functions"
-msgstr ""
+msgstr "Oʻzgaruvchilar va funksiyalar"
 
 #: modules/johncms/library/src/Install/Installer.php:82
 msgid "<p>JavaScript runs in the browser and makes pages interactive. Let us start with variables and functions.</p>"
-msgstr ""
+msgstr "<p>JavaScript brauzerda ishlaydi va sahifalarni interaktiv qiladi. Oʻzgaruvchilar va funksiyalardan boshlaymiz.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:84
 msgid "An autumn evening"
-msgstr ""
+msgstr "Kuz oqshomi"
 
 #: modules/johncms/library/src/Install/Installer.php:85
 msgid "A short story"
-msgstr ""
+msgstr "Qisqa hikoya"
 
 #: modules/johncms/library/src/Install/Installer.php:86
 msgid "<p>A warm autumn rain fell outside the window, and the city slowly sank into the evening twilight.</p>"
-msgstr ""
+msgstr "<p>Deraza ortida iliq kuz yomgʻiri yogʻar, shahar esa asta-sekin oqshom qorongʻusiga choʻmardi.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:89
 msgid "My first article"
-msgstr ""
+msgstr "Birinchi maqolam"
 
 #: modules/johncms/library/src/Install/Installer.php:90
 msgid "An example of a user publication"
-msgstr ""
+msgstr "Foydalanuvchi eʼlon qilgan maqola namunasi"
 
 #: modules/johncms/library/src/Install/Installer.php:91
 msgid "<p>This is an example of an article added by a user. In this section anyone can publish their own material.</p>"
-msgstr ""
+msgstr "<p>Bu foydalanuvchi qoʻshgan maqolaga misol. Bu boʻlimda har kim oʻz materialini eʼlon qilishi mumkin.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:116
 msgid "<p>Great introduction, straight to the point!</p>"
-msgstr ""
+msgstr "<p>Ajoyib kirish, gapning magʻzi aytilibdi!</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:117
 msgid "<p>Thanks, I bookmarked the article.</p>"
-msgstr ""
+msgstr "<p>Rahmat, maqolani xatchoʻplarga qoʻshdim.</p>"
 
 #: modules/johncms/library/src/Install/Installer.php:118
 msgid "<p>It is great that you can publish your own materials.</p>"
-msgstr ""
+msgstr "<p>Oʻz materiallarimizni eʼlon qila olishimiz juda yaxshi.</p>"
 
 #: modules/johncms/library/templates/public/article-form.twig:23
 msgid "In the section"
-msgstr ""
+msgstr "Boʻlimda"
 
 #: modules/johncms/library/templates/public/article-form.twig:39
 msgid "Article"
@@ -461,7 +461,7 @@ msgstr "Lavha"
 
 #: modules/johncms/library/templates/public/article-form.twig:46
 msgid "Two lines under the title in the listings; up to 500 characters."
-msgstr ""
+msgstr "Roʻyxatda sarlavha ostidagi ikki qator; koʻpi bilan 500 belgi."
 
 #: modules/johncms/library/templates/public/article-form.twig:51
 msgid "Text"
@@ -469,7 +469,7 @@ msgstr "Matn"
 
 #: modules/johncms/library/templates/public/article-form.twig:54
 msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr "Maqola matnini tahrirlab bo'lmaydi, ma'lumotlar katta miqdorda"
+msgstr "Maqola matnini tahrirlab boʻlmaydi, maʼlumotlar katta miqdorda"
 
 #: modules/johncms/library/templates/public/article-form.twig:60
 msgid "Select the text file"
@@ -477,23 +477,23 @@ msgstr "Matn faylini tanlang"
 
 #: modules/johncms/library/templates/public/article-form.twig:63
 msgid "A .txt file takes the place of the text above."
-msgstr ""
+msgstr ".txt fayli yuqoridagi matn oʻrnini egallaydi."
 
 #: modules/johncms/library/templates/public/article-form.twig:68
 msgid "Separated by commas."
-msgstr ""
+msgstr "Vergul bilan ajrating."
 
 #: modules/johncms/library/templates/public/article-form.twig:73
 msgid "Cover"
-msgstr ""
+msgstr "Muqova"
 
 #: modules/johncms/library/templates/public/article-form.twig:79
 msgid "Delete Cover Image"
-msgstr ""
+msgstr "Muqova rasmini oʻchirish"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "Replace the cover"
-msgstr ""
+msgstr "Muqovani almashtirish"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "To upload a photo"
@@ -501,17 +501,17 @@ msgstr "Fotosuratni yuklash uchun"
 
 #: modules/johncms/library/templates/public/article-form.twig:91
 msgid "Settings"
-msgstr "Sozlovlar"
+msgstr "Sozlamalar"
 
 #: modules/johncms/library/templates/public/article-form.twig:95
 #: modules/johncms/library/templates/public/components/section-delete.twig:20
 #: modules/johncms/library/templates/public/section-form.twig:21
 msgid "Section"
-msgstr ""
+msgstr "Boʻlim"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
-msgstr "Maqolani sharxlash"
+msgstr "Maqolani sharhlash"
 
 #: modules/johncms/library/templates/public/article-form.twig:113
 msgid "Verified"
@@ -519,11 +519,11 @@ msgstr "Tekshirildi"
 
 #: modules/johncms/library/templates/public/article-form.twig:116
 msgid "Number of readings"
-msgstr "O'qilgan"
+msgstr "Oʻqilgan"
 
 #: modules/johncms/library/templates/public/article-form.twig:120
 msgid "The section, the publication and the comments of the article are set by the moderators."
-msgstr ""
+msgstr "Maqolaning boʻlimi, eʼlon qilinishi va sharhlarini moderatorlar belgilaydi."
 
 #: modules/johncms/library/templates/public/article-form.twig:126
 #: modules/johncms/library/templates/public/section-form.twig:74
@@ -532,7 +532,7 @@ msgstr "Bekor qilish"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 msgid "Publish"
-msgstr ""
+msgstr "Eʼlon qilish"
 
 #: modules/johncms/library/templates/public/article-form.twig:129
 #: modules/johncms/library/templates/public/section-form.twig:77
@@ -541,25 +541,25 @@ msgstr "Saqlash"
 
 #: modules/johncms/library/templates/public/article-form.twig:136
 msgid "Delete the cover image?"
-msgstr ""
+msgstr "Muqova rasmi oʻchirilsinmi?"
 
 #: modules/johncms/library/templates/public/article.twig:21
 msgid "From the section “%s”"
-msgstr ""
+msgstr "«%s» boʻlimidan"
 
 #: modules/johncms/library/templates/public/article.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "%s kuni eʼlon qilingan"
 
 #: modules/johncms/library/templates/public/article.twig:25
 msgid "%s reading"
 msgid_plural "%s readings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s marta oʻqilgan"
+msgstr[1] "%s marta oʻqilgan"
 
 #: modules/johncms/library/templates/public/article.twig:36
 msgid "The article is waiting for moderation: only the moderators see it."
-msgstr ""
+msgstr "Maqola tekshiruvni kutmoqda: uni faqat moderatorlar koʻra oladi."
 
 #: modules/johncms/library/templates/public/article.twig:51
 msgid "Download file"
@@ -576,20 +576,20 @@ msgstr "Tahrirlash"
 #: modules/johncms/library/templates/public/article.twig:70
 #: modules/johncms/library/templates/public/premod.twig:55
 msgid "Delete the article?"
-msgstr ""
+msgstr "Maqola oʻchirilsinmi?"
 
 #: modules/johncms/library/templates/public/article.twig:71
 #: modules/johncms/library/templates/public/premod.twig:56
 msgid "Its comments, tags and rating are deleted with it. This cannot be undone."
-msgstr ""
+msgstr "Maqola bilan birga uning sharhlari, teglari va bahosi ham oʻchiriladi. Buni ortga qaytarib boʻlmaydi."
 
 #: modules/johncms/library/templates/public/article.twig:86
 msgid "About the article"
-msgstr ""
+msgstr "Maqola haqida"
 
 #: modules/johncms/library/templates/public/article.twig:88
 msgid "Who added"
-msgstr ""
+msgstr "Kim qoʻshgan"
 
 #: modules/johncms/library/templates/public/article.twig:95
 msgid "Rating"
@@ -599,25 +599,25 @@ msgstr "Reyting"
 #: modules/johncms/library/templates/public/components/article-card.twig:34
 msgid "%s vote"
 msgid_plural "%s votes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ovoz"
+msgstr[1] "%s ovoz"
 
 #: modules/johncms/library/templates/public/article.twig:101
 msgid "Read"
-msgstr ""
+msgstr "Oʻqilgan"
 
 #: modules/johncms/library/templates/public/article.twig:104
 #: modules/johncms/library/templates/public/components/article-card.twig:30
 msgid "Comments"
-msgstr "Sharxlar"
+msgstr "Sharhlar"
 
 #: modules/johncms/library/templates/public/articles.twig:24
 #: modules/johncms/library/templates/public/index.twig:20
 #: modules/johncms/library/templates/public/sections.twig:23
 msgid "%s article"
 msgid_plural "%s articles"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s maqola"
+msgstr[1] "%s maqola"
 
 #: modules/johncms/library/templates/public/articles.twig:41
 msgid "Total"
@@ -626,15 +626,15 @@ msgstr "Jami"
 #: modules/johncms/library/templates/public/articles.twig:48
 #: modules/johncms/library/templates/public/sections.twig:43
 msgid "The section is empty"
-msgstr ""
+msgstr "Boʻlim boʻsh"
 
 #: modules/johncms/library/templates/public/articles.twig:49
 msgid "Its articles will appear here."
-msgstr ""
+msgstr "Bu yerda boʻlimdagi maqolalar koʻrinadi."
 
 #: modules/johncms/library/templates/public/articles.twig:77
 msgid "Only the moderators write articles in this section."
-msgstr ""
+msgstr "Bu boʻlimda faqat moderatorlar maqola yoza oladi."
 
 #: modules/johncms/library/templates/public/components/article-card.twig:21
 msgid "Author:"
@@ -642,33 +642,33 @@ msgstr "Muallif"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
-msgstr ""
+msgstr "Oʻqilganlar soni"
 
 #: modules/johncms/library/templates/public/components/comments-stat.twig:10
 msgid "go to the discussion"
-msgstr ""
+msgstr "muhokamaga oʻtish"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Your score: %d of 5"
-msgstr ""
+msgstr "Bahoyingiz: 5 balldan %d"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:12
 msgid "Rate the article"
-msgstr ""
+msgstr "Maqolani baholang"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:18
 msgid "%d star"
 msgid_plural "%d stars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d yulduz"
+msgstr[1] "%d yulduz"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star to change the score"
-msgstr ""
+msgstr "bahoni oʻzgartirish uchun yulduzni bosing"
 
 #: modules/johncms/library/templates/public/components/rating-vote.twig:23
 msgid "click a star from 1 to 5"
-msgstr ""
+msgstr "1 dan 5 gacha yulduzni tanlang"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:16
 #: modules/johncms/library/templates/public/section-form.twig:55
@@ -677,7 +677,7 @@ msgstr "Maqolalar"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:19
 msgid "open for writing"
-msgstr ""
+msgstr "yozish mumkin"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Up"
@@ -689,73 +689,73 @@ msgstr "Pastga"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:18
 msgid "Move the contents to another section"
-msgstr ""
+msgstr "Mazmunni boshqa boʻlimga koʻchirish"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:28
 msgid "Delete together with all the contents"
-msgstr ""
+msgstr "Barcha mazmuni bilan oʻchirish"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:35
 msgid "Delete the section “%s”?"
-msgstr ""
+msgstr "«%s» boʻlimi oʻchirilsinmi?"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Boʻlim boʻsh. Bu amalni ortga qaytarib boʻlmaydi."
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:36
 msgid "The section holds sections or articles. Deleting them cannot be undone."
-msgstr ""
+msgstr "Boʻlimda ichki boʻlimlar yoki maqolalar bor. Ular oʻchirilsa, qayta tiklab boʻlmaydi."
 
 #: modules/johncms/library/templates/public/components/stars.twig:8
 msgid "Rating %s of 5"
-msgstr ""
+msgstr "Baho: 5 balldan %s"
 
 #: modules/johncms/library/templates/public/components/toolbar.twig:13
 msgid "Collections"
-msgstr ""
+msgstr "Toʻplamlar"
 
 #: modules/johncms/library/templates/public/index.twig:16
 msgid "Sections with the articles of the community"
-msgstr ""
+msgstr "Hamjamiyat maqolalari joylashgan mavzuli boʻlimlar"
 
 #: modules/johncms/library/templates/public/index.twig:19
 msgid "%s section"
 msgid_plural "%s sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s boʻlim"
+msgstr[1] "%s boʻlim"
 
 #: modules/johncms/library/templates/public/index.twig:43
 msgid "The library has no sections yet"
-msgstr ""
+msgstr "Kutubxonada hali boʻlim yoʻq"
 
 #: modules/johncms/library/templates/public/index.twig:53
 msgid "a new section of the library"
-msgstr ""
+msgstr "kutubxonaning yangi boʻlimi"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:19
 msgid "No comments yet"
-msgstr ""
+msgstr "Hali sharh yoʻq"
 
 #: modules/johncms/library/templates/public/latest-comments.twig:20
 msgid "The comments on the articles will appear here."
-msgstr ""
+msgstr "Maqolalarga yozilgan sharhlar bu yerda koʻrinadi."
 
 #: modules/johncms/library/templates/public/new.twig:19
 msgid "Over the last three days"
-msgstr ""
+msgstr "Soʻnggi uch kun ichida"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "No new articles"
-msgstr ""
+msgstr "Yangi maqolalar yoʻq"
 
 #: modules/johncms/library/templates/public/new.twig:23
 msgid "The articles published over the last three days will appear here."
-msgstr ""
+msgstr "Soʻnggi uch kunda eʼlon qilingan maqolalar bu yerda koʻrinadi."
 
 #: modules/johncms/library/templates/public/premod.twig:24
 msgid "Publish all the articles waiting for moderation?"
-msgstr ""
+msgstr "Tekshiruvni kutayotgan barcha maqolalar eʼlon qilinsinmi?"
 
 #: modules/johncms/library/templates/public/premod.twig:26
 #: modules/johncms/library/templates/public/premod.twig:28
@@ -764,101 +764,101 @@ msgstr "Barchasini tasdiqlash"
 
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Tekshiruv kutilmoqda"
 
 #: modules/johncms/library/templates/public/premod.twig:70
 msgid "No articles pending moderation."
-msgstr ""
+msgstr "Tekshiruvni kutayotgan maqolalar yoʻq."
 
 #: modules/johncms/library/templates/public/premod.twig:71
 msgid "The articles the members write appear here before they are published."
-msgstr ""
+msgstr "Aʼzolar yozgan maqolalar eʼlon qilinishidan oldin shu yerda koʻrinadi."
 
 #: modules/johncms/library/templates/public/premod.twig:47
 msgid "Approve"
-msgstr "Tastiqlash"
+msgstr "Tasdiqlash"
 
 #: modules/johncms/library/templates/public/search.twig:28
 msgid "Search query"
-msgstr "Qidiruv so'rovi"
+msgstr "Qidiruv soʻrovi"
 
 #: modules/johncms/library/templates/public/search.twig:36
 msgid "Search in titles Articles"
-msgstr "Maqola matni bo'yicha"
+msgstr "Maqola matni boʻyicha"
 
 #: modules/johncms/library/templates/public/search.twig:43
 msgid "Found"
-msgstr ""
+msgstr "Topildi"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "Hech narsa topilmadi"
 
 #: modules/johncms/library/templates/public/search.twig:47
 msgid "Try another word or search in the titles only."
-msgstr ""
+msgstr "Boshqa soʻzni sinab koʻring yoki faqat sarlavhalardan izlang."
 
 #: modules/johncms/library/templates/public/search.twig:52
 msgid "Search the library"
-msgstr ""
+msgstr "Kutubxonadan izlash"
 
 #: modules/johncms/library/templates/public/search.twig:53
 msgid "In the texts or the titles of the articles, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "Maqola matni yoki sarlavhasidan izlanadi. Harflarning katta-kichikligi hisobga olinmaydi. Soʻrov 4 dan 64 tagacha belgidan iborat boʻlishi kerak. Eng mos natijalar birinchi chiqadi."
 
 #: modules/johncms/library/templates/public/section-form.twig:27
 msgid "Section description"
-msgstr "Bo'lim haqida"
+msgstr "Boʻlim haqida"
 
 #: modules/johncms/library/templates/public/section-form.twig:28
 msgid "Shown under the name in the listing and under the heading of the section."
-msgstr ""
+msgstr "Roʻyxatda nom ostida va boʻlim sahifasida sarlavha ostida koʻrinadi."
 
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
-msgstr "Bo'limga o'tish"
+msgstr "Boʻlimga oʻtish"
 
 #: modules/johncms/library/templates/public/section-form.twig:45
 msgid "Section type"
-msgstr "Bo'lim turi"
+msgstr "Boʻlim turi"
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds sections."
-msgstr ""
+msgstr "Boʻlimda ichki boʻlimlar joylashadi."
 
 #: modules/johncms/library/templates/public/section-form.twig:48
 msgid "The section holds articles."
-msgstr ""
+msgstr "Boʻlimda maqolalar joylashadi."
 
 #: modules/johncms/library/templates/public/section-form.twig:49
 msgid "What a section holds is chosen while it is empty."
-msgstr ""
+msgstr "Boʻlim turi u boʻshligida tanlanadi."
 
 #: modules/johncms/library/templates/public/section-form.twig:59
 msgid "Sections"
-msgstr "Bo'limlar"
+msgstr "Boʻlimlar"
 
 #: modules/johncms/library/templates/public/section-form.twig:66
 msgid "Members write articles here"
-msgstr ""
+msgstr "Aʼzolar bu yerda maqola yoza oladi"
 
 #: modules/johncms/library/templates/public/section-form.twig:67
 msgid "For a section of articles; a moderator publishes what they write."
-msgstr ""
+msgstr "Maqolalar boʻlimiga tegishli. Yozilgan maqolalarni moderator eʼlon qiladi."
 
 #: modules/johncms/library/templates/public/sections.twig:22
 msgid "%s subsection"
 msgid_plural "%s subsections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s ichki boʻlim"
+msgstr[1] "%s ichki boʻlim"
 
 #: modules/johncms/library/templates/public/sections.twig:44
 msgid "Its subsections will appear here."
-msgstr ""
+msgstr "Bu yerda ichki boʻlimlar koʻrinadi."
 
 #: modules/johncms/library/templates/public/tags.twig:25
 msgid "No articles carry this tag"
-msgstr ""
+msgstr "Bu teg bilan belgilangan maqolalar yoʻq"
 
 #: modules/johncms/library/templates/public/top.twig:17
 msgid "Sort"
@@ -866,9 +866,9 @@ msgstr "Saralash"
 
 #: modules/johncms/library/templates/public/top.twig:26
 msgid "Top articles"
-msgstr ""
+msgstr "Eng yaxshi maqolalar"
 
 #: modules/johncms/library/templates/public/top.twig:31
 msgid "The articles read, rated and discussed will appear here."
-msgstr ""
+msgstr "Koʻp oʻqilgan, baholangan va muhokama qilingan maqolalar bu yerda koʻrinadi."
 

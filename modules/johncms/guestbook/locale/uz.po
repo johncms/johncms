@@ -11,51 +11,51 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Uzbek\n"
 "Language: uz_UZ\n"
-"PO-Revision-Date: 2026-12-18 14:38\n"
+"PO-Revision-Date: 2026-12-18 23:35\n"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
-msgstr "1 haftadan katta bo'lgan barcha xabarlar o'chirildi"
+msgstr "1 haftadan katta boʻlgan barcha xabarlar oʻchirildi"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:31
 msgid "All messages older than 1 day were deleted"
-msgstr "1 kundan oldingi barcha xabarlar o'chirildi"
+msgstr "1 kundan oldingi barcha xabarlar oʻchirildi"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
-msgstr "To'liq tozalash yakunlandi"
+msgstr "Toʻliq tozalash yakunlandi"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
 msgid "Delete message"
-msgstr "Xabarlarni o‘chirish"
+msgstr "Xabarni oʻchirish"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:39
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:50
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:54
 msgid "Wrong data"
-msgstr "Noto'g'ri ma'lumotlar"
+msgstr "Notoʻgʻri maʼlumotlar"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
-msgstr ""
+msgstr "Xabar oʻchirildi"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:96
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:97
 msgid "Edit message"
-msgstr "Habarni tahrirlash"
+msgstr "Xabarni tahrirlash"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
-msgstr ""
+msgstr "Xabar saqlandi"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
-msgstr ""
+msgstr "Maʼmurlar klubi"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
@@ -71,49 +71,49 @@ msgstr "Mehmonlar kitobi yopiq"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:91
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "Xabaringiz joylandi"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "Loyiha jamoasi suhbati. Bu yerda ishga oid masalalarni muhokama qiling."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "Loyihaning ochiq suhbati. Bir-biringizni hurmat qiling va ketma-ket ortiqcha xabar yubormang."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "bugun mehmonlar kitobiga yozilgan xabar"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
-msgstr ""
+msgstr "Maʼmurlar suhbati"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "Mehmonlar kitobini oʻqish"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "Mehmonlar kitobiga xabar yozish"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "Boshqalarning xabarlarini tahrirlash va oʻchirish"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "Mehmonlar kitobini tozalash"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "Maʼmurlar klubiga kirish"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "Maʼmurlar klubiga xush kelibsiz!\nBu yerga faqat moderatorlar va maʼmurlar kira oladi.\nOddiy foydalanuvchilar uchun kirish yopiq."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,15 +124,15 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "Mehmonlar kitobining vizual tahrirlagichida matnni formatlash mumkin:<br>\n<span style=\"font-weight: bold\">qalin</span><br>\n<span style=\"font-style:italic\">qiya</span><br>\n<span style=\"text-decoration:underline\">tagi chizilgan</span><br>\n<span style=\"color:red\">qizil</span><br>\n<span style=\"color:green\">yashil</span><br>\n<span style=\"color:blue\">koʻk</span><br>\n<a href=\"https://johncms.com\">https://johncms.com</a> kabi havolalar, rasmlar, jadvallar, videolar va boshqa narsalarni qoʻshish mumkin"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "Mehmonlar kitobiga xush kelibsiz!"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "Maʼmur javobining namunasi"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
@@ -140,38 +140,38 @@ msgstr "Mehmon"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
-msgstr "Tahrirlagan:"
+msgstr "Tahrirlangan:"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
-msgstr "Tahrirlagan"
+msgstr "Tahrirlangan"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:52
 msgid "Reply"
-msgstr "Javob qaytarish"
+msgstr "Javob berish"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:70
 msgid "Edit"
-msgstr "Tahrir"
+msgstr "Tahrirlash"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "Bu xabar oʻchirilsinmi?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
 msgid "Delete"
-msgstr "O'chirish"
+msgstr "Oʻchirish"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr "Mehmonlar kitobi bo'sh. <br> <strong> Birinchi bo'l! :) </strong>"
+msgstr "Mehmonlar kitobi boʻsh.<br><strong>Birinchi boʻlib yozing! :)</strong>"
 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d xabar"
+msgstr[1] "%d xabar"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -183,7 +183,7 @@ msgstr "Xabar"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:36
 msgid "Back"
-msgstr "Ortga"
+msgstr "Orqaga"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:40
 msgid "Save"
@@ -191,7 +191,7 @@ msgstr "Saqlash"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "Javob berishni bekor qilish"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
@@ -204,7 +204,7 @@ msgstr "Yozish"
 
 #: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"
-msgstr "Faqat ro‘yxatdan o‘tgan foydalanuvchilar uchun"
+msgstr "Faqat roʻyxatdan oʻtgan foydalanuvchilar uchun"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
@@ -217,13 +217,13 @@ msgstr "Tozalash"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
-msgstr "1 haftadan oldingilar"
+msgstr "1 haftadan oldingi xabarlar"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 day"
-msgstr "1 oydan oldingilar"
+msgstr "1 kundan oldingi xabarlar"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
-msgstr "Barchasini Tozalash"
+msgstr "Barchasini tozalash"
 
