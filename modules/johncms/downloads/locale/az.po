@@ -70,16 +70,16 @@ msgstr "Yükləmələr"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:59
 msgid "The Folder is created"
-msgstr "Qovluq yaratmaq"
+msgstr "Qovluq yaradıldı"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:91
 msgid "The section was saved"
-msgstr ""
+msgstr "Bölmə saxlanıldı"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:129
 #: modules/johncms/downloads/templates/admin/sections.twig:17
 msgid "Add section"
-msgstr ""
+msgstr "Bölmə əlavə et"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:131
 #: modules/johncms/downloads/src/Application/Controllers/Admin/CategoryFormController.php:149
@@ -96,7 +96,7 @@ msgstr "Qovluğa düzəliş et"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:56
 msgid "The section was deleted"
-msgstr ""
+msgstr "Bölmə silindi"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:71
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DeleteCategoryController.php:88
@@ -106,11 +106,11 @@ msgstr "Qovluğu sil"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:43
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "XƏTA: `system.local.php` faylına yazmaq mümkün olmadı"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:46
 msgid "Settings are saved successfully"
-msgstr "Ayarlar saxlanıldı"
+msgstr "Parametrlər saxlanıldı"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/DownloadsSettingsController.php:53
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:47
@@ -120,175 +120,175 @@ msgstr "Parametrlər"
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:47
 #: modules/johncms/downloads/templates/admin/file.twig:159
 msgid "Delete screenshot"
-msgstr ""
+msgstr "Ekran görüntüsünü sil"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:61
 msgid "The screenshot was deleted"
-msgstr ""
+msgstr "Ekran görüntüsü silindi"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:84
 msgid "File attached"
-msgstr "Əlavə fayl"
+msgstr "Fayl əlavə edildi"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:93
 msgid "Rename the additional file"
-msgstr ""
+msgstr "Əlavə faylın adını dəyiş"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:112
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:101
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:104
 msgid "The file is saved"
-msgstr ""
+msgstr "Fayl saxlanıldı"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:121
 msgid "Delete the additional file"
-msgstr ""
+msgstr "Əlavə faylı sil"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileAttachmentsController.php:137
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:128
 msgid "The file was deleted"
-msgstr ""
+msgstr "Fayl silindi"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:55
 msgid "Choose the files and what to do with them."
-msgstr ""
+msgstr "Faylları və onlarla aparılacaq əməliyyatı seçin."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:58
 #: modules/johncms/downloads/templates/admin/files.twig:65
 #, php-format
 msgid "Select at most %d files."
-msgstr ""
+msgstr "Maksimum %d fayl seçin."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:69
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:44
 msgid "Choose the section to move the file to."
-msgstr ""
+msgstr "Faylın köçürüləcəyi bölməni seçin."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:75
 msgid "The chosen files are gone: somebody has deleted them."
-msgstr ""
+msgstr "Seçilmiş fayllar artıq mövcud deyil, onları kimsə silib."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:119
 msgid "Accept the files"
-msgstr ""
+msgstr "Faylları təsdiqlə"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:120
 msgid "Move the files"
-msgstr ""
+msgstr "Faylları köçür"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:121
 msgid "Delete the files"
-msgstr ""
+msgstr "Faylları sil"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:138
 #: modules/johncms/downloads/templates/admin/files/results.twig:70
 msgid "Bulk actions"
-msgstr ""
+msgstr "Toplu əməliyyatlar"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:163
 #, php-format
 msgid "%d file is accepted."
 msgid_plural "%d files are accepted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fayl təsdiqləndi."
+msgstr[1] "%d fayl təsdiqləndi."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:164
 #, php-format
 msgid "%d file is moved."
 msgid_plural "%d files are moved."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fayl köçürüldü."
+msgstr[1] "%d fayl köçürüldü."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:165
 #, php-format
 msgid "%d file is deleted."
 msgid_plural "%d files are deleted."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fayl silindi."
+msgstr[1] "%d fayl silindi."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileBulkController.php:170
 #, php-format
 msgid "%d file is left as it was."
 msgid_plural "%d files are left as they were."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fayl olduğu kimi saxlanıldı."
+msgstr[1] "%d fayl olduğu kimi saxlanıldı."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:89
 msgid "The file is replaced."
-msgstr ""
+msgstr "Fayl əvəz edildi."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:90
 #, php-format
 msgid "%d screenshot is attached."
 msgid_plural "%d screenshots are attached."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d ekran görüntüsü əlavə edildi."
+msgstr[1] "%d ekran görüntüsü əlavə edildi."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileController.php:113
 msgid "Delete file"
-msgstr ""
+msgstr "Faylı sil"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:47
 msgid "This is the current directory"
-msgstr "Bu, cari kataloq"
+msgstr "Bu, cari qovluqdur"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:50
 msgid "The file is missing on the disk, so it cannot be moved."
-msgstr ""
+msgstr "Fayl diskdə yoxdur, ona görə də köçürülə bilməz."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:56
 #, php-format
 msgid "The file is moved to \"%s\"."
-msgstr ""
+msgstr "Fayl «%s» bölməsinə köçürüldü."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/FileMoveController.php:67
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:54
 #: modules/johncms/downloads/templates/admin/file.twig:52
 msgid "Move File"
-msgstr "&Fayllara köçürün"
+msgstr "Faylı köçür"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:67
 #: modules/johncms/downloads/templates/admin/maintenance.twig:94
 #: modules/johncms/downloads/templates/admin/maintenance.twig:98
 msgid "Remove missing files"
-msgstr "Sil itkin faylları"
+msgstr "Çatışmayan faylları çıxar"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:78
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:133
 #: modules/johncms/downloads/src/Application/Services/DownloadsAdminTabs.php:43
 msgid "Maintenance"
-msgstr ""
+msgstr "Texniki xidmət"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:98
 msgid "Database successfully updated"
-msgstr "Verilənlər bazası uğurla yenilənib"
+msgstr "Verilənlər bazası yeniləndi"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/MaintenanceController.php:107
 msgid "Counters updated"
-msgstr ""
+msgstr "Sayğaclar yeniləndi"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:47
 #, php-format
 msgid "The file \"%s\" is approved."
-msgstr ""
+msgstr "«%s» faylı təsdiqləndi."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:56
 msgid "Accept all files"
-msgstr ""
+msgstr "Bütün faylları təsdiqlə"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/ModerationController.php:67
 msgid "All files approved"
-msgstr ""
+msgstr "Bütün fayllar təsdiqləndi"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:70
 msgid "The file is added."
-msgstr ""
+msgstr "Fayl əlavə edildi."
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:72
 #: modules/johncms/downloads/src/Application/UseCases/AttachScreenshotUseCase.php:28
 #: modules/johncms/downloads/templates/public/upload-result.twig:31
 msgid "Screenshot not attached"
-msgstr "Ekran olmayan bucaq əlavə"
+msgstr "Ekran görüntüsü əlavə edilmədi"
 
 #: modules/johncms/downloads/src/Application/Controllers/Admin/NewFileController.php:85
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:95
@@ -297,37 +297,37 @@ msgstr "Ekran olmayan bucaq əlavə"
 #: modules/johncms/downloads/templates/admin/files/results.twig:42
 #: modules/johncms/downloads/templates/admin/files/results.twig:62
 msgid "Add file"
-msgstr ""
+msgstr "Fayl əlavə et"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:43
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:45
 msgid "Comments are disabled"
-msgstr "Şərh kəsildi"
+msgstr "Şərhlər bağlıdır"
 
 #: modules/johncms/downloads/src/Application/Controllers/CommentsReviewController.php:59
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:26
 msgid "Review comments"
-msgstr "Son şərhlər"
+msgstr "Şərhlərə bax"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:37
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:26
 msgid "For registered users only"
-msgstr "Ancaq qeydiyyatdan keçənlər üçün"
+msgstr "Yalnız qeydiyyatdan keçmiş istifadəçilər üçün"
 
 #: modules/johncms/downloads/src/Application/Controllers/FavoritesController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:23
 msgid "Favorites"
-msgstr "Seçilmiş"
+msgstr "Seçilmişlər"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:63
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:53
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:58
 msgid "The directory does not exist"
-msgstr "Kataloq mövcud deyil"
+msgstr "Qovluq mövcud deyil"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:70
 msgid "Access forbidden"
-msgstr "Girişi qadağan"
+msgstr "Giriş qadağandır"
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:80
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:99
@@ -341,21 +341,21 @@ msgstr "Fayl yüklə"
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:151
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:57
 msgid "Choose the file to upload."
-msgstr ""
+msgstr "Yükləmək üçün fayl seçin."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:157
 #, php-format
 msgid "The file is larger than %d KB."
-msgstr ""
+msgstr "Fayl %d KB həddindən böyükdür."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:161
 msgid "Files of this type cannot be uploaded here."
-msgstr ""
+msgstr "Bu tip faylları bura yükləmək olmaz."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:189
 #: modules/johncms/downloads/src/Application/UseCases/CreateDownloadFileUseCase.php:37
 msgid "The file could not be saved. Try again."
-msgstr ""
+msgstr "Faylı saxlamaq mümkün olmadı. Yenidən cəhd edin."
 
 #: modules/johncms/downloads/src/Application/Controllers/FilesUploadController.php:237
 msgid "Upload file"
@@ -377,7 +377,7 @@ msgstr "Fayl tapılmadı"
 #: modules/johncms/downloads/src/Application/Controllers/NewFilesController.php:69
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:18
 msgid "New Files"
-msgstr "Yeni Faylları"
+msgstr "Yeni fayllar"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:35
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:42
@@ -385,36 +385,36 @@ msgstr "Yeni Faylları"
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:19
 #: modules/johncms/downloads/templates/public/search.twig:29
 msgid "Search"
-msgstr "Axtarış"
+msgstr "Axtar"
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:58
 msgid "The query has to be from 2 to 64 characters long."
-msgstr ""
+msgstr "Axtarış sorğusu 2–64 simvoldan ibarət olmalıdır."
 
 #: modules/johncms/downloads/src/Application/Controllers/SearchController.php:72
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "Axtarış nəticələri: %s"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:43
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:39
 msgid "Most Commented"
-msgstr "Ən Комментируемые"
+msgstr "Ən çox şərh alan"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:44
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:31
 msgid "Most Downloaded"
-msgstr "Ən çox endirilən"
+msgstr "Ən çox yüklənən"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopFilesController.php:45
 #: modules/johncms/downloads/src/Application/UseCases/ViewTopFilesUseCase.php:26
 msgid "Popular Files"
-msgstr "Məşhur Faylları"
+msgstr "Populyar fayllar"
 
 #: modules/johncms/downloads/src/Application/Controllers/TopUsersController.php:57
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:21
 msgid "Top Users"
-msgstr "Ən Yaxşı İstifadəçilər"
+msgstr "Ən fəal istifadəçilər"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:50
 msgid "User does not exists"
@@ -422,12 +422,12 @@ msgstr "İstifadəçi mövcud deyil"
 
 #: modules/johncms/downloads/src/Application/Controllers/UserFilesController.php:77
 msgid "User Files"
-msgstr "istifadeci fayllari"
+msgstr "İstifadəçinin faylları"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:110
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:112
 msgid "The file is awaiting moderation"
-msgstr ""
+msgstr "Fayl yoxlama gözləyir"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:209
 #: modules/johncms/downloads/src/Application/UseCases/ScanDownloadsDirectoryUseCase.php:130
@@ -439,54 +439,54 @@ msgstr "Yüklə"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:297
 msgid "Vote accepted"
-msgstr "Səs görülür"
+msgstr "Səs qəbul edildi"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is added to the favorites"
-msgstr ""
+msgstr "Fayl seçilmişlərə əlavə edildi"
 
 #: modules/johncms/downloads/src/Application/Controllers/ViewFileController.php:311
 msgid "The file is removed from the favorites"
-msgstr ""
+msgstr "Fayl seçilmişlərdən çıxarıldı"
 
 #: modules/johncms/downloads/src/Application/Dashboard/DownloadsMetricsProvider.php:25
 msgid "files added today"
-msgstr ""
+msgstr "Bu gün əlavə edilmiş fayllar"
 
 #: modules/johncms/downloads/src/Application/Dashboard/ModerationAttentionProvider.php:35
 #: modules/johncms/downloads/src/Application/Notifications/ModerationNotificationProvider.php:34
 msgid "Downloads on moderation"
-msgstr "Yuklmeme moderatsiya"
+msgstr "Yoxlama gözləyən yükləmələr"
 
 #: modules/johncms/downloads/src/Application/Exceptions/DownloadsErrorCode.php:25
 msgid "Downloads are closed"
-msgstr "Məşhurluq bağlıdır"
+msgstr "Yükləmələr bölməsi bağlıdır"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by time"
-msgstr "Vaxt üzrə"
+msgstr "vaxta görə"
 
 #: modules/johncms/downloads/src/Application/Services/CatalogPresenter.php:123
 msgid "by name"
-msgstr "ada uyğun"
+msgstr "ada görə"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:48
 msgid "Top level"
-msgstr ""
+msgstr "Üst səviyyə"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:94
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:50
 #: modules/johncms/downloads/templates/admin/files/results.twig:46
 msgid "Edit"
-msgstr "Düzəliş edin"
+msgstr "Düzəliş et"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:96
 msgid "Add subsection"
-msgstr ""
+msgstr "Alt bölmə əlavə et"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:99
 msgid "Up"
-msgstr "Qədər"
+msgstr "Yuxarı"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:102
 msgid "Down"
@@ -494,7 +494,7 @@ msgstr "Aşağı"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:105
 msgid "Scan section"
-msgstr ""
+msgstr "Bölməni skan et"
 
 #: modules/johncms/downloads/src/Application/Services/CategoryTreeRowMapper.php:106
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:56
@@ -521,27 +521,27 @@ msgstr "Sil"
 #: modules/johncms/downloads/templates/public/top-files.twig:18
 #: modules/johncms/downloads/templates/public/user-files.twig:20
 msgid "Files"
-msgstr "Faylları"
+msgstr "Fayllar"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:51
 msgid "Open the downloads"
-msgstr ""
+msgstr "Yükləmələr bölməsini aç"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:58
 msgid "Manage folders and files"
-msgstr ""
+msgstr "Qovluqları və faylları idarə et"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:65
 msgid "Move a file to another folder"
-msgstr ""
+msgstr "Faylı başqa qovluğa köçür"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:72
 msgid "Decide who may upload into a folder and in which formats"
-msgstr ""
+msgstr "Qovluğa kimin və hansı formatlarda fayl yükləyə biləcəyini müəyyən et"
 
 #: modules/johncms/downloads/src/Application/Services/DownloadsPermissions.php:78
 msgid "Read the comments of the files while they are switched off"
-msgstr ""
+msgstr "Şərhlər söndürüldükdə belə, faylların şərhlərini oxu"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:129
 #: modules/johncms/downloads/templates/admin/file.twig:197
@@ -552,7 +552,7 @@ msgstr "Müəllif"
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:206
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:228
 msgid "Any"
-msgstr ""
+msgstr "İstənilən"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:216
 #: modules/johncms/downloads/templates/admin/file-new.twig:105
@@ -561,24 +561,24 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/files/results.twig:96
 #: modules/johncms/downloads/templates/admin/sections.twig:36
 msgid "Section"
-msgstr ""
+msgstr "Bölmə"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:229
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Published"
-msgstr ""
+msgstr "Dərc edilib"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:230
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:49
 #: modules/johncms/downloads/templates/admin/file.twig:199
 #: modules/johncms/downloads/templates/admin/files/results.twig:122
 msgid "Waiting for moderation"
-msgstr ""
+msgstr "Yoxlama gözləyir"
 
 #: modules/johncms/downloads/src/Application/Services/FileListControlsMapper.php:239
 #: modules/johncms/downloads/templates/admin/file.twig:199
 msgid "Status"
-msgstr "Vəziyyət"
+msgstr "Status"
 
 #: modules/johncms/downloads/src/Application/Services/FileListRowMapper.php:74
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
@@ -586,7 +586,7 @@ msgstr "Vəziyyət"
 #: modules/johncms/downloads/templates/admin/files.twig:70
 #: modules/johncms/downloads/templates/admin/files/results.twig:72
 msgid "Accept"
-msgstr "Qəbul et"
+msgstr "Təsdiqlə"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:38
 msgid "Channels"
@@ -594,7 +594,7 @@ msgstr "Kanallar"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:39
 msgid "Sample rate"
-msgstr "Oxşarlıq sürəti"
+msgstr "Diskretləşdirmə tezliyi"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:40
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:71
@@ -604,11 +604,11 @@ msgstr "Bit sürəti"
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:41
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:74
 msgid "Duration"
-msgstr ""
+msgstr "Müddət"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Artist"
-msgstr "Sənətçi"
+msgstr "İfaçı"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Title"
@@ -620,15 +620,15 @@ msgstr "Albom"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Genre"
-msgstr "Növ"
+msgstr "Janr"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:45
 msgid "Year"
-msgstr "İllər"
+msgstr "İl"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:65
 msgid "Codec"
-msgstr "Kodeks"
+msgstr "Kodek"
 
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:68
 msgid "Frame rate"
@@ -637,210 +637,210 @@ msgstr "Kadr tezliyi"
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:77
 #: modules/johncms/downloads/src/Application/Services/FileMediaInfoService.php:92
 msgid "Resolution"
-msgstr "Dəqiqlik"
+msgstr "Ayırdetmə qabiliyyəti"
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:43
 #, php-format
 msgid "The file is larger than the server accepts (%s)."
-msgstr ""
+msgstr "Fayl serverin qəbul etdiyi həddən böyükdür (%s)."
 
 #: modules/johncms/downloads/src/Application/Services/PanelUploadLimit.php:46
 msgid "The file did not arrive whole. Try again."
-msgstr ""
+msgstr "Fayl tam qəbul edilmədi. Yenidən cəhd edin."
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:52
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:69
 msgid "Choose the section of the file."
-msgstr ""
+msgstr "Faylın bölməsini seçin."
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:59
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:40
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:31
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:149
 msgid "You can write only the following extensions"
-msgstr "Yaza bilərsiniz yalnız aşağıdakı genişləndirilməsi"
+msgstr "Yalnız aşağıdakı uzantıları yaza bilərsiniz"
 
 #: modules/johncms/downloads/src/Application/UseCases/AddPanelFileUseCase.php:64
 #: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:38
 msgid "Another file of this section already has this address."
-msgstr ""
+msgstr "Bu bölmədə başqa bir fayl artıq bu ünvandan istifadə edir."
 
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:28
 #: modules/johncms/downloads/src/Application/UseCases/AttachAdditionalFileUseCase.php:49
 msgid "File not attached"
-msgstr "Fayl deyil, əlavə"
+msgstr "Fayl əlavə edilmədi"
 
 #: modules/johncms/downloads/src/Application/UseCases/DeleteCategoryUseCase.php:35
 msgid "Before removing, delete subdirectories"
-msgstr "Əvvəl silinməsi aradan qaldırılması подкаталоги"
+msgstr "Qovluğu silməzdən əvvəl alt qovluqları silin"
 
 #: modules/johncms/downloads/src/Application/UseCases/ManageAdditionalFileUseCase.php:36
 #: modules/johncms/downloads/src/Application/UseCases/UpdateDownloadFileUseCase.php:33
 msgid "The required fields are not filled"
-msgstr "Tələb olunan sahələr doldurulmayıb"
+msgstr "Məcburi sahələr doldurulmayıb"
 
 #: modules/johncms/downloads/src/Application/UseCases/ReplaceMainFileUseCase.php:42
 msgid "The file could not be replaced."
-msgstr ""
+msgstr "Faylı əvəz etmək mümkün olmadı."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:53
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "Only latin letters, digits, hyphens and underscores"
-msgstr ""
+msgstr "Yalnız latın hərfləri, rəqəmlər, defis və alt xətlər"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:68
 msgid "A folder with this name already exists or cannot be created"
-msgstr ""
+msgstr "Bu adda qovluq artıq var və ya onu yaratmaq mümkün deyil"
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:110
 msgid "This address belongs to a page of the downloads: choose another one."
-msgstr ""
+msgstr "Bu ünvan yükləmələr bölməsinin bir səhifəsinə aiddir. Başqa ünvan seçin."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:114
 msgid "Another section in the same place already has this address."
-msgstr ""
+msgstr "Eyni yerdəki başqa bölmə artıq bu ünvandan istifadə edir."
 
 #: modules/johncms/downloads/src/Application/UseCases/SaveDownloadCategoryUseCase.php:151
 msgid "List the extensions the members may upload"
-msgstr ""
+msgstr "Üzvlərin yükləyə biləcəyi fayl uzantılarını sadalayın"
 
 #: modules/johncms/downloads/src/Install/Installer.php:58
 msgid "Music"
-msgstr ""
+msgstr "Musiqi"
 
 #: modules/johncms/downloads/src/Install/Installer.php:59
 msgid "Demo royalty-free audio tracks"
-msgstr ""
+msgstr "Royalti ödənişi tələb etməyən nümunə audio yazılar"
 
 #: modules/johncms/downloads/src/Install/Installer.php:65
 msgid "Atmospheric instrumental track for videos and podcasts."
-msgstr ""
+msgstr "Video və podkastlar üçün atmosferli instrumental musiqi."
 
 #: modules/johncms/downloads/src/Install/Installer.php:73
 msgid "Energetic chiptune track, a great fit for game projects."
-msgstr ""
+msgstr "Oyun layihələrinə uyğun enerjili çiptun kompozisiyası."
 
 #: modules/johncms/downloads/src/Install/Installer.php:81
 msgid "Calm background music for streams and videos."
-msgstr ""
+msgstr "Canlı yayımlar və videolar üçün sakit fon musiqisi."
 
 #: modules/johncms/downloads/src/Install/Installer.php:91
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: modules/johncms/downloads/src/Install/Installer.php:92
 msgid "Demo video clips"
-msgstr ""
+msgstr "Nümunə video kliplər"
 
 #: modules/johncms/downloads/src/Install/Installer.php:97
 msgid "Hornbill in the jungle"
-msgstr ""
+msgstr "Cəngəllikdə kərgədanquşu"
 
 #: modules/johncms/downloads/src/Install/Installer.php:98
 msgid "A short clip of a great hornbill against a tropical forest."
-msgstr ""
+msgstr "Tropik meşə fonunda iri kərgədanquşunun qısa videosu."
 
 #: modules/johncms/downloads/src/Install/Installer.php:105
 msgid "Mountain under storm clouds"
-msgstr ""
+msgstr "Fırtına buludları altında dağ"
 
 #: modules/johncms/downloads/src/Install/Installer.php:106
 msgid "A lone mountain on a green plain under heavy storm clouds."
-msgstr ""
+msgstr "Qatı fırtına buludları altında, yaşıl düzənlikdə tənha dağ."
 
 #: modules/johncms/downloads/src/Install/Installer.php:113
 msgid "Snowstorm in the mountains"
-msgstr ""
+msgstr "Dağlarda qar fırtınası"
 
 #: modules/johncms/downloads/src/Install/Installer.php:114
 msgid "Snow-covered mountain slopes swept by a strong wind."
-msgstr ""
+msgstr "Güclü küləyin əsdiyi, qarla örtülmüş dağ yamacları."
 
 #: modules/johncms/downloads/src/Install/Installer.php:124
 msgid "Images"
-msgstr ""
+msgstr "Şəkillər"
 
 #: modules/johncms/downloads/src/Install/Installer.php:125
 msgid "Demo photos"
-msgstr ""
+msgstr "Nümunə şəkillər"
 
 #: modules/johncms/downloads/src/Install/Installer.php:130
 msgid "Mountain lake"
-msgstr ""
+msgstr "Dağ gölü"
 
 #: modules/johncms/downloads/src/Install/Installer.php:131
 msgid "A calm lake surrounded by mountains."
-msgstr ""
+msgstr "Dağlarla əhatələnmiş sakit göl."
 
 #: modules/johncms/downloads/src/Install/Installer.php:138
 msgid "Grasshopper"
-msgstr ""
+msgstr "Çəyirtkə"
 
 #: modules/johncms/downloads/src/Install/Installer.php:139
 msgid "A macro photo of a grasshopper on a plant."
-msgstr ""
+msgstr "Bitki üzərindəki çəyirtkənin makro şəkli."
 
 #: modules/johncms/downloads/src/Install/Installer.php:146
 msgid "Rooster"
-msgstr ""
+msgstr "Xoruz"
 
 #: modules/johncms/downloads/src/Install/Installer.php:147
 msgid "A bright rooster in close-up."
-msgstr ""
+msgstr "Rəngarəng xoruzun yaxından çəkilmiş şəkli."
 
 #: modules/johncms/downloads/src/Install/Installer.php:154
 msgid "Green-veined white butterfly"
-msgstr ""
+msgstr "Yaşıl damarlı ağ kəpənək"
 
 #: modules/johncms/downloads/src/Install/Installer.php:155
 msgid "A green-veined white butterfly on a flower."
-msgstr ""
+msgstr "Çiçəyin üstündə yaşıl damarlı ağ kəpənək."
 
 #: modules/johncms/downloads/src/Install/Installer.php:162
 msgid "Bird chick"
-msgstr ""
+msgstr "Quş balası"
 
 #: modules/johncms/downloads/src/Install/Installer.php:163
 msgid "A tiny bird chick in the grass."
-msgstr ""
+msgstr "Otların arasında balaca quş balası."
 
 #: modules/johncms/downloads/src/Install/Installer.php:170
 msgid "Squirrel"
-msgstr ""
+msgstr "Dələ"
 
 #: modules/johncms/downloads/src/Install/Installer.php:171
 msgid "A red squirrel on a tree branch."
-msgstr ""
+msgstr "Ağac budağında qırmızı dələ."
 
 #: modules/johncms/downloads/src/Install/Installer.php:181
 msgid "Documents"
-msgstr ""
+msgstr "Sənədlər"
 
 #: modules/johncms/downloads/src/Install/Installer.php:182
 msgid "Demo documents and archives"
-msgstr ""
+msgstr "Nümunə sənədlər və arxivlər"
 
 #: modules/johncms/downloads/src/Install/Installer.php:187
 msgid "Text document"
-msgstr ""
+msgstr "Mətn sənədi"
 
 #: modules/johncms/downloads/src/Install/Installer.php:188
 msgid "An example of a plain text file."
-msgstr ""
+msgstr "Sadə mətn faylı nümunəsi."
 
 #: modules/johncms/downloads/src/Install/Installer.php:195
 msgid "File archive"
-msgstr ""
+msgstr "Fayl arxivi"
 
 #: modules/johncms/downloads/src/Install/Installer.php:196
 msgid "An example ZIP archive with nested files."
-msgstr ""
+msgstr "İçində qovluqlara yerləşdirilmiş fayllar olan ZIP arxivinin nümunəsi."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:12
 msgid "%d file waiting for a moderator is published at once."
 msgid_plural "%d files waiting for a moderator are published at once."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Yoxlama gözləyən %d fayl dərhal dərc ediləcək."
+msgstr[1] "Yoxlama gözləyən %d fayl dərhal dərc ediləcək."
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:15
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
@@ -852,64 +852,64 @@ msgstr[1] ""
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:18
 #: modules/johncms/downloads/templates/public/upload.twig:80
 msgid "Cancel"
-msgstr "Ləğv Et"
+msgstr "Ləğv et"
 
 #: modules/johncms/downloads/templates/admin/accept-all-dialog.twig:18
 #: modules/johncms/downloads/templates/admin/files/results.twig:25
 msgid "Accept all"
-msgstr ""
+msgstr "Hamısını təsdiqlə"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:36
 msgid "The files will be published. Those already published are left as they are."
-msgstr ""
+msgstr "Fayllar dərc ediləcək. Artıq dərc edilmiş fayllar olduğu kimi qalacaq."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:38
 msgid "The files will be moved to the section \"%s\" together with their additional files."
-msgstr ""
+msgstr "Fayllar əlavə faylları ilə birlikdə «%s» bölməsinə köçürüləcək."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:40
 msgid "The files, their additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Fayllar, onların əlavə faylları, ekran görüntüləri, şərhləri və əlfəcinləri silinəcək. Bu əməliyyatı geri qaytarmaq mümkün deyil."
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:43
 msgid "Chosen files: %d"
-msgstr ""
+msgstr "Seçilmiş fayllar: %d"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:57
 msgid "Close"
-msgstr ""
+msgstr "Bağla"
 
 #: modules/johncms/downloads/templates/admin/bulk-dialog.twig:65
 #: modules/johncms/downloads/templates/admin/file-move.twig:37
 #: modules/johncms/downloads/templates/admin/files/results.twig:73
 msgid "Move"
-msgstr "Yerini dəyiş"
+msgstr "Köçür"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:33
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "Bölmə saxlanılmadı. Aşağıda işarələnmiş sahələri yoxlayın."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:44
 msgid "Title to display"
-msgstr "Başlıq"
+msgstr "Göstərilən başlıq"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:48
 msgid "Left empty, the section is shown under the name of its folder."
-msgstr ""
+msgstr "Boş saxlanılsa, bölmə qovluğunun adı ilə göstəriləcək."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:52
 #: modules/johncms/downloads/templates/admin/file-new.twig:56
 #: modules/johncms/downloads/templates/admin/file.twig:108
 msgid "Address"
-msgstr ""
+msgstr "Ünvan"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:63
 msgid "Its part of the address on the site: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr ""
+msgstr "Saytdakı ünvanın bu bölməyə aid hissəsi. Latın hərflərindən, rəqəmlərdən və defisdən istifadə edin. Başlıqla əlaqələndirildikdə bu hissə başlıqdan yaradılır."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:64
 msgid "Its part of the address on the site: latin letters, digits and hyphens. The addresses of the subsections and the files change with it, and the old links stop working."
-msgstr ""
+msgstr "Saytdakı ünvanın bu bölməyə aid hissəsi. Latın hərflərindən, rəqəmlərdən və defisdən istifadə edin. Dəyişdirildikdə alt bölmələrin və faylların ünvanları da dəyişir və köhnə keçidlər işləmir."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:67
 #: modules/johncms/downloads/templates/admin/file-new.twig:75
@@ -917,15 +917,15 @@ msgstr ""
 #: modules/johncms/downloads/templates/public/upload.twig:71
 #: modules/johncms/downloads/templates/public/view.twig:71
 msgid "Description"
-msgstr "Açıqlama"
+msgstr "Təsvir"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:78
 msgid "Uploads of the members"
-msgstr ""
+msgstr "Üzvlərin yükləmələri"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:83
 msgid "Allow users to upload files"
-msgstr "Həll istifadəçilərə faylları server"
+msgstr "İstifadəçilərin fayl yükləməsinə icazə ver"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:86
 #: modules/johncms/downloads/templates/admin/file-new.twig:42
@@ -933,119 +933,119 @@ msgstr "Həll istifadəçilərə faylları server"
 #: modules/johncms/downloads/templates/admin/file.twig:232
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Allowed extensions"
-msgstr "Uyğun genişləndirilməsi"
+msgstr "İcazə verilən uzantılar"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:89
 msgid "Separated by commas, from these: %s"
-msgstr ""
+msgstr "Bu siyahıdan seçin və vergüllə ayırın: %s"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:101
 msgid "Place in the tree"
-msgstr ""
+msgstr "Bölmə ağacındakı yer"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:105
 msgid "Parent section"
-msgstr ""
+msgstr "Üst bölmə"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:114
 msgid "Folder name"
-msgstr "Qovluq adı"
+msgstr "Qovluğun adı"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:117
 msgid "The folder and the parent cannot be changed later."
-msgstr ""
+msgstr "Qovluğu və üst bölməni sonradan dəyişdirmək mümkün deyil."
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:127
 msgid "About the section"
-msgstr ""
+msgstr "Bölmə haqqında"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:132
 msgid "Folder"
-msgstr ""
+msgstr "Qovluq"
 
 #: modules/johncms/downloads/templates/admin/category-form.twig:133
 #: modules/johncms/downloads/templates/public/index.twig:65
 msgid "Subsections"
-msgstr ""
+msgstr "Alt bölmələr"
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:13
 msgid "The records of all files and folders missing on disk are deleted throughout Downloads, together with their comments and bookmarks. This cannot be undone."
-msgstr ""
+msgstr "Yükləmələrdə diskdə çatışmayan bütün fayl və qovluqların qeydləri şərh və əlfəcinləri ilə birlikdə silinəcək. Bu əməliyyatı geri qaytarmaq mümkün deyil."
 
 #: modules/johncms/downloads/templates/admin/clean-dialog.twig:19
 msgid "Remove"
-msgstr ""
+msgstr "Çıxar"
 
 #: modules/johncms/downloads/templates/admin/delete-attachment-dialog.twig:13
 msgid "The additional file will be deleted from the disk. This cannot be undone."
-msgstr ""
+msgstr "Əlavə fayl diskdən silinəcək. Bu əməliyyatı geri qaytarmaq mümkün deyil."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:31
 msgid "It holds %d subsection: delete it first."
 msgid_plural "It holds %d subsections: delete them first."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Bölmədə %d alt bölmə var. Əvvəlcə onu silin."
+msgstr[1] "Bölmədə %d alt bölmə var. Əvvəlcə onları silin."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:35
 msgid "Its %d file is deleted with it, together with the comments and screenshots. This cannot be undone."
 msgid_plural "Its %d files are deleted with it, together with the comments and screenshots. This cannot be undone."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Bölmənin %d faylı şərhləri və ekran görüntüləri ilə birlikdə silinəcək. Bu əməliyyatı geri qaytarmaq mümkün deyil."
+msgstr[1] "Bölmənin %d faylı şərhləri və ekran görüntüləri ilə birlikdə silinəcək. Bu əməliyyatı geri qaytarmaq mümkün deyil."
 
 #: modules/johncms/downloads/templates/admin/delete-category-dialog.twig:38
 msgid "The section is empty. This cannot be undone."
-msgstr ""
+msgstr "Bölmə boşdur. Bu əməliyyatı geri qaytarmaq mümkün deyil."
 
 #: modules/johncms/downloads/templates/admin/delete-file-dialog.twig:13
 msgid "The file, its additional files, screenshots, comments and bookmarks will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Fayl, əlavə faylları, ekran görüntüləri, şərhləri və əlfəcinləri silinəcək. Bu əməliyyatı geri qaytarmaq mümkün deyil."
 
 #: modules/johncms/downloads/templates/admin/delete-screenshot-dialog.twig:13
 msgid "The screenshot will be deleted. This cannot be undone."
-msgstr ""
+msgstr "Ekran görüntüsü silinəcək. Bu əməliyyatı geri qaytarmaq mümkün deyil."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:24
 msgid "The file “%s” is in the section “%s”."
-msgstr ""
+msgstr "«%s» faylı «%s» bölməsindədir."
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:26
 #: modules/johncms/downloads/templates/admin/files.twig:74
 #: modules/johncms/downloads/templates/admin/files/results.twig:79
 msgid "Move to"
-msgstr ""
+msgstr "Hədəf bölmə"
 
 #: modules/johncms/downloads/templates/admin/file-move.twig:28
 #: modules/johncms/downloads/templates/admin/file-new.twig:110
 msgid "Choose the section"
-msgstr ""
+msgstr "Bölməni seç"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:23
 msgid "The file is not added: check the fields marked below."
-msgstr ""
+msgstr "Fayl əlavə edilmədi. Aşağıda işarələnmiş sahələri yoxlayın."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:36
 #: modules/johncms/downloads/templates/admin/file.twig:134
 #: modules/johncms/downloads/templates/admin/files/results.twig:95
 #: modules/johncms/downloads/templates/public/upload.twig:39
 msgid "File"
-msgstr ""
+msgstr "Fayl"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:40
 msgid "Drop the file here"
-msgstr ""
+msgstr "Faylı bura sürükləyin"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:50
 #: modules/johncms/downloads/templates/admin/file.twig:104
 msgid "Name for display"
-msgstr "Adı keçirmək üçün"
+msgstr "Göstərilən ad"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:53
 msgid "Left empty, it is the name of the file without its extension."
-msgstr ""
+msgstr "Boş saxlanılsa, faylın uzantısız adı göstəriləcək."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:66
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. Made from the title while linked to it."
-msgstr ""
+msgstr "Saytdakı ünvanda fayl nömrəsindən əvvəl gələn hissə. Latın hərflərindən, rəqəmlərdən və defisdən istifadə edin. Başlıqla əlaqələndirildikdə bu hissə başlıqdan yaradılır."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:69
 #: modules/johncms/downloads/templates/admin/file.twig:120
@@ -1053,87 +1053,87 @@ msgstr ""
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:13
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "Link text"
-msgstr ""
+msgstr "Keçidin mətni"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:72
 #: modules/johncms/downloads/templates/admin/file.twig:122
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty."
-msgstr ""
+msgstr "Yükləmə düyməsində göstərilən mətn, məsələn, «WinAMP v1.10.233». Boş saxlanılsa, «Yüklə» göstəriləcək."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:84
 #: modules/johncms/downloads/templates/admin/file.twig:150
 #: modules/johncms/downloads/templates/public/view.twig:79
 msgid "Screenshots"
-msgstr ""
+msgstr "Ekran görüntüləri"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:89
 #: modules/johncms/downloads/templates/admin/file.twig:169
 msgid "Add screenshots"
-msgstr ""
+msgstr "Ekran görüntüləri əlavə et"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:94
 #: modules/johncms/downloads/templates/admin/file.twig:174
 msgid "Drop the pictures here"
-msgstr ""
+msgstr "Şəkilləri bura sürükləyin"
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:95
 msgid "Optional. They are attached when the file is added."
-msgstr ""
+msgstr "İxtiyaridir. Fayl əlavə ediləndə görüntülər ona qoşulacaq."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:116
 msgid "The file is published at once: the upload rules of the section are for the members."
-msgstr ""
+msgstr "Fayl dərhal dərc ediləcək. Bölmənin yükləmə qaydaları üzvlərə aiddir."
 
 #: modules/johncms/downloads/templates/admin/file-new.twig:17
 #: modules/johncms/downloads/templates/admin/file.twig:42
 msgid "Up to %s per file."
-msgstr ""
+msgstr "Hər fayl üçün maksimum %s."
 
 #: modules/johncms/downloads/templates/admin/file.twig:74
 msgid "Saved all the same:"
-msgstr ""
+msgstr "Buna baxmayaraq saxlanıldı:"
 
 #: modules/johncms/downloads/templates/admin/file.twig:79
 msgid "The file is missing on the disk: the visitors cannot download it."
-msgstr ""
+msgstr "Fayl diskdə yoxdur. Ziyarətçilər onu yükləyə bilməz."
 
 #: modules/johncms/downloads/templates/admin/file.twig:88
 msgid "The file is waiting for moderation: the visitors do not see it yet."
-msgstr ""
+msgstr "Fayl yoxlama gözləyir. Ziyarətçilər onu hələ görə bilməz."
 
 #: modules/johncms/downloads/templates/admin/file.twig:117
 msgid "Its part of the address on the site, before the number of the file: latin letters, digits and hyphens. When it changes, the old links stop working."
-msgstr ""
+msgstr "Saytdakı ünvanda fayl nömrəsindən əvvəl gələn hissə. Latın hərflərindən, rəqəmlərdən və defisdən istifadə edin. Bu hissə dəyişdirilərsə, köhnə keçidlər işləməyəcək."
 
 #: modules/johncms/downloads/templates/admin/file.twig:139
 msgid "Replace the file"
-msgstr ""
+msgstr "Faylı əvəz et"
 
 #: modules/johncms/downloads/templates/admin/file.twig:143
 msgid "Drop the new version here"
-msgstr ""
+msgstr "Yeni versiyanı bura sürükləyin"
 
 #: modules/johncms/downloads/templates/admin/file.twig:144
 msgid "The downloads, the rating, the comments and the screenshots stay; the old file is deleted from the disk."
-msgstr ""
+msgstr "Yükləmələrin sayı, reytinq, şərhlər və ekran görüntüləri saxlanılacaq. Köhnə fayl diskdən silinəcək."
 
 #: modules/johncms/downloads/templates/admin/file.twig:175
 msgid "They are attached when the file is saved."
-msgstr ""
+msgstr "Görüntülər fayl saxlananda əlavə ediləcək."
 
 #: modules/johncms/downloads/templates/admin/file.twig:195
 msgid "Name on disk"
-msgstr ""
+msgstr "Diskdəki ad"
 
 #: modules/johncms/downloads/templates/admin/file.twig:198
 #: modules/johncms/downloads/templates/admin/files/results.twig:98
 msgid "Size"
-msgstr ""
+msgstr "Ölçü"
 
 #: modules/johncms/downloads/templates/admin/file.twig:200
 #: modules/johncms/downloads/templates/admin/maintenance.twig:37
 msgid "Added"
-msgstr "Əlavə edildi"
+msgstr "Əlavə edilib"
 
 #: modules/johncms/downloads/templates/admin/file.twig:201
 #: modules/johncms/downloads/templates/admin/files/results.twig:99
@@ -1156,7 +1156,7 @@ msgstr "Şərhlər"
 #: modules/johncms/downloads/templates/admin/file.twig:209
 #: modules/johncms/downloads/templates/public/view.twig:132
 msgid "Additional files"
-msgstr "Əlavə files"
+msgstr "Əlavə fayllar"
 
 #: modules/johncms/downloads/templates/admin/file.twig:218
 #: modules/johncms/downloads/templates/admin/files/results.twig:101
@@ -1164,73 +1164,73 @@ msgstr "Əlavə files"
 #: modules/johncms/downloads/templates/admin/sections.twig:38
 #: modules/johncms/downloads/templates/admin/sections.twig:63
 msgid "Actions"
-msgstr "Fəaliyyət"
+msgstr "Əməliyyatlar"
 
 #: modules/johncms/downloads/templates/admin/file.twig:219
 msgid "Rename"
-msgstr ""
+msgstr "Adını dəyiş"
 
 #: modules/johncms/downloads/templates/admin/file.twig:230
 msgid "Select File"
-msgstr ""
+msgstr "Fayl seç"
 
 #: modules/johncms/downloads/templates/admin/file.twig:237
 msgid "What the link to this file says on the page of the file; its name if left empty."
-msgstr ""
+msgstr "Fayl səhifəsində bu əlavə fayla aparan keçidin mətni. Boş saxlanılsa, faylın adı göstəriləcək."
 
 #: modules/johncms/downloads/templates/admin/file.twig:241
 msgid "Attach"
-msgstr ""
+msgstr "Əlavə et"
 
 #: modules/johncms/downloads/templates/admin/files.twig:45
 msgid "Search files"
-msgstr ""
+msgstr "Faylları axtar"
 
 #: modules/johncms/downloads/templates/admin/files.twig:46
 msgid "Title, name on disk or ID"
-msgstr ""
+msgstr "Başlıq, diskdəki ad və ya ID"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "Selected: %d"
-msgstr ""
+msgstr "Seçilib: %d"
 
 #: modules/johncms/downloads/templates/admin/files.twig:64
 msgid "%d not shown"
-msgstr ""
+msgstr "%d ədəd göstərilmir"
 
 #: modules/johncms/downloads/templates/admin/files.twig:87
 msgid "Clear selection"
-msgstr ""
+msgstr "Seçimi təmizlə"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:21
 msgid "%s file is waiting for moderation."
 msgid_plural "%s files are waiting for moderation."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s fayl yoxlama gözləyir."
+msgstr[1] "%s fayl yoxlama gözləyir."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:28
 msgid "Show them"
-msgstr ""
+msgstr "Göstər"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:56
 msgid "No files found"
-msgstr ""
+msgstr "Fayl tapılmadı"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:57
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "Sorğunu dəyişin və ya filtrləri sıfırlayın."
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:85
 msgid "Continue"
-msgstr "Davam"
+msgstr "Davam et"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:92
 msgid "Select all files on this page"
-msgstr ""
+msgstr "Bu səhifədəki bütün faylları seç"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:93
 msgid "Select files"
-msgstr ""
+msgstr "Faylları seç"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:100
 msgid "Date"
@@ -1238,13 +1238,13 @@ msgstr "Tarix"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:108
 msgid "Select file: %s"
-msgstr ""
+msgstr "Faylı seç: %s"
 
 #: modules/johncms/downloads/templates/admin/files/results.twig:129
 msgid "%s download"
 msgid_plural "%s downloads"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s yükləmə"
+msgstr[1] "%s yükləmə"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:41
 msgid "Categories"
@@ -1252,49 +1252,49 @@ msgstr "Kateqoriyalar"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:43
 msgid "Additional Files"
-msgstr "fayl elaveleri"
+msgstr "Əlavə fayllar"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:54
 msgid "Scan the downloads directory"
-msgstr ""
+msgstr "Yükləmələr qovluğunu skan et"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:57
 msgid "New files and folders found on disk are added to the downloads. Every option goes into the subfolders too."
-msgstr ""
+msgstr "Diskdə tapılan yeni fayllar və qovluqlar yükləmələrə əlavə edilir. Hər seçim alt qovluqları da skan edir."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:61
 msgid "This folder"
-msgstr ""
+msgstr "Bu qovluq"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:62
 msgid "This folder, with the screenshots and descriptions lying next to the files"
-msgstr ""
+msgstr "Bu qovluq, faylların yanında saxlanılan ekran görüntüləri və təsvirlərlə birlikdə"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:64
 #: modules/johncms/downloads/templates/admin/maintenance.twig:67
 msgid "Entire Downloads"
-msgstr "Bütün Məşhurluq"
+msgstr "Bütün yükləmələr"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:69
 msgid "To scan one section, open it from its menu in the tree of the downloads."
-msgstr ""
+msgstr "Bir bölməni skan etmək üçün onu yükləmələr ağacındakı menyusundan açın."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:79
 #: modules/johncms/downloads/templates/admin/maintenance.twig:86
 msgid "Update counters"
-msgstr "Yeniləmə sayğacların"
+msgstr "Sayğacları yenilə"
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:82
 msgid "The numbers of files shown beside the sections are counted again."
-msgstr ""
+msgstr "Bölmələrin yanında göstərilən fayl sayları yenidən hesablanır."
 
 #: modules/johncms/downloads/templates/admin/maintenance.twig:97
 msgid "The records of the files and folders deleted from the disk are removed from the whole downloads."
-msgstr ""
+msgstr "Diskdən silinmiş fayl və qovluqların qeydləri bütün yükləmələr bölməsindən çıxarılır."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:15
 msgid "What the link to this file says on the page of the file."
-msgstr ""
+msgstr "Fayl səhifəsində bu fayla aparan keçidin mətni."
 
 #: modules/johncms/downloads/templates/admin/rename-attachment-dialog.twig:21
 msgid "Save"
@@ -1302,70 +1302,70 @@ msgstr "Saxla"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:28
 msgid "The downloads have no sections yet"
-msgstr ""
+msgstr "Yükləmələrdə hələ bölmə yoxdur"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:29
 msgid "Add a section: the files of the downloads go into it."
-msgstr ""
+msgstr "Yüklənə bilən faylları yerləşdirmək üçün bölmə əlavə edin."
 
 #: modules/johncms/downloads/templates/admin/sections.twig:50
 msgid "Members upload"
-msgstr ""
+msgstr "Üzvlər fayl yükləyə bilər"
 
 #: modules/johncms/downloads/templates/admin/sections.twig:59
 msgid "%s file"
 msgid_plural "%s files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s fayl"
+msgstr[1] "%s fayl"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:31
 msgid "Comments in the downloads"
-msgstr ""
+msgstr "Yükləmələrdə şərhlər"
 
 #: modules/johncms/downloads/templates/admin/settings.twig:32
 msgid "Turned off, the comments of the files are shown only to those whose role lets them see the comments anyway."
-msgstr ""
+msgstr "Söndürüldükdə faylların şərhləri yalnız bağlı şərhləri görmək icazəsi olan rollara göstərilir."
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:16
 msgid "No comments yet"
-msgstr ""
+msgstr "Hələ şərh yoxdur"
 
 #: modules/johncms/downloads/templates/public/comments-review.twig:17
 msgid "The comments on the files will appear here."
-msgstr ""
+msgstr "Fayllara yazılan şərhlər burada görünəcək."
 
 #: modules/johncms/downloads/templates/public/components/category-card.twig:15
 msgid "updated %s"
-msgstr ""
+msgstr "Yenilənmə vaxtı: %s"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:17
 msgid "Collections"
-msgstr ""
+msgstr "Kolleksiyalar"
 
 #: modules/johncms/downloads/templates/public/components/collections-nav.twig:20
 #: modules/johncms/downloads/templates/public/top-files.twig:19
 msgid "Top Files"
-msgstr "Top Faylları"
+msgstr "Populyar fayllar"
 
 #: modules/johncms/downloads/templates/public/components/file-row.twig:13
 msgid "New"
-msgstr ""
+msgstr "Yeni"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:12
 msgid "Move the file?"
-msgstr ""
+msgstr "Fayl köçürülsün?"
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the section “%s”."
-msgstr ""
+msgstr "«%s» faylı «%s» bölməsinə köçürüldü."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:13
 msgid "The file “%s” is moved to the opened section."
-msgstr ""
+msgstr "«%s» faylı açıq bölməyə köçürüldü."
 
 #: modules/johncms/downloads/templates/public/components/move-form.twig:14
 msgid "Move file"
-msgstr "&Fayllara köçürün"
+msgstr "Faylı köçür"
 
 #: modules/johncms/downloads/templates/public/components/user-row.twig:11
 msgid "Online"
@@ -1375,79 +1375,79 @@ msgstr "Onlayn"
 #: modules/johncms/downloads/templates/public/index.twig:49
 msgid "%d file"
 msgid_plural "%d files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d fayl"
+msgstr[1] "%d fayl"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "The favorites are empty"
-msgstr ""
+msgstr "Seçilmişlər siyahısı boşdur"
 
 #: modules/johncms/downloads/templates/public/favorites.twig:19
 msgid "Add a file from its page to find it here."
-msgstr ""
+msgstr "Burada göstərmək üçün faylı öz səhifəsindən seçilmişlərə əlavə edin."
 
 #: modules/johncms/downloads/templates/public/index.twig:32
 #: modules/johncms/downloads/templates/public/view.twig:216
 msgid "Manage in the panel"
-msgstr ""
+msgstr "Paneldə idarə et"
 
 #: modules/johncms/downloads/templates/public/index.twig:40
 msgid "Browse the catalogue and download the files you need."
-msgstr ""
+msgstr "Kataloqa baxın və lazım olan faylları yükləyin."
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d subsection"
 msgid_plural "%d subsections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d alt bölmə"
+msgstr[1] "%d alt bölmə"
 
 #: modules/johncms/downloads/templates/public/index.twig:47
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d bölmə"
+msgstr[1] "%d bölmə"
 
 #: modules/johncms/downloads/templates/public/index.twig:85
 msgid "Sorting"
-msgstr "Çeşidlənir ..."
+msgstr "Sıralama"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "ascending"
-msgstr "Artmaya Görə"
+msgstr "artan"
 
 #: modules/johncms/downloads/templates/public/index.twig:92
 msgid "descending"
-msgstr "Azalmaya Görə"
+msgstr "azalan"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in descending order"
-msgstr ""
+msgstr "Azalan sıra ilə göstər"
 
 #: modules/johncms/downloads/templates/public/index.twig:93
 msgid "Sort in ascending order"
-msgstr ""
+msgstr "Artan sıra ilə göstər"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "The section is empty"
-msgstr ""
+msgstr "Bölmə boşdur"
 
 #: modules/johncms/downloads/templates/public/index.twig:104
 msgid "Files of the section will appear here."
-msgstr ""
+msgstr "Bölmənin faylları burada görünəcək."
 
 #: modules/johncms/downloads/templates/public/new-files.twig:15
 #: modules/johncms/downloads/templates/public/upload.twig:15
 #: modules/johncms/downloads/templates/public/view.twig:27
 msgid "In the section"
-msgstr ""
+msgstr "Bölmədə"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "No new files"
-msgstr ""
+msgstr "Yeni fayl yoxdur"
 
 #: modules/johncms/downloads/templates/public/new-files.twig:26
 msgid "Files added in the last three days appear here."
-msgstr ""
+msgstr "Son üç gündə əlavə edilmiş fayllar burada görünür."
 
 #: modules/johncms/downloads/templates/public/search.twig:27
 msgid "Search query"
@@ -1455,31 +1455,31 @@ msgstr "Axtarış sorğusu"
 
 #: modules/johncms/downloads/templates/public/search.twig:35
 msgid "Search in description"
-msgstr "Bölmənin təsviri"
+msgstr "Təsvirdə axtar"
 
 #: modules/johncms/downloads/templates/public/search.twig:44
 msgid "Found"
-msgstr ""
+msgstr "Tapıldı"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Nothing found"
-msgstr ""
+msgstr "Heç nə tapılmadı"
 
 #: modules/johncms/downloads/templates/public/search.twig:45
 msgid "Try another word or search in the descriptions too."
-msgstr ""
+msgstr "Başqa söz sınayın və ya təsvirlərdə də axtarın."
 
 #: modules/johncms/downloads/templates/public/search.twig:47
 msgid "New Search"
-msgstr "Yeni Axtarış"
+msgstr "Yeni axtarış"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "Search the files"
-msgstr ""
+msgstr "Faylları axtar"
 
 #: modules/johncms/downloads/templates/public/search.twig:50
 msgid "By the name of a file, without regard to case; from 2 to 64 characters."
-msgstr ""
+msgstr "Fayl adı ilə axtarın. Böyük və kiçik hərflər fərqləndirilmir. 2–64 simvol daxil edin."
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 #: modules/johncms/downloads/templates/public/top-users.twig:23
@@ -1488,7 +1488,7 @@ msgstr "Siyahı boşdur"
 
 #: modules/johncms/downloads/templates/public/top-files.twig:29
 msgid "The top fills up as files are downloaded."
-msgstr ""
+msgstr "Fayllar yükləndikcə populyar fayllar siyahısı dolacaq."
 
 #: modules/johncms/downloads/templates/public/top-users.twig:18
 msgid "Users"
@@ -1496,23 +1496,23 @@ msgstr "İstifadəçilər"
 
 #: modules/johncms/downloads/templates/public/top-users.twig:23
 msgid "Users who upload files appear here."
-msgstr ""
+msgstr "Fayl yükləyən istifadəçilər burada görünür."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:21
 msgid "File “%s” is uploaded"
-msgstr ""
+msgstr "«%s» faylı yükləndi"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:24
 msgid "It appears in the downloads once a moderator accepts it."
-msgstr ""
+msgstr "Moderator təsdiqləyəndən sonra yükləmələrdə görünəcək."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:26
 msgid "It is already in the section “%s”."
-msgstr ""
+msgstr "Fayl artıq «%s» bölməsindədir."
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:29
 msgid "Screenshot is attached"
-msgstr "Ekran əlavə"
+msgstr "Ekran görüntüsü əlavə edildi"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:42
 msgid "Upload more"
@@ -1520,27 +1520,27 @@ msgstr "Daha çox yüklə"
 
 #: modules/johncms/downloads/templates/public/upload-result.twig:44
 msgid "Open the file"
-msgstr ""
+msgstr "Faylı aç"
 
 #: modules/johncms/downloads/templates/public/upload.twig:33
 msgid "Choose the file again: the browser does not keep it after an error."
-msgstr ""
+msgstr "Faylı yenidən seçin. Brauzer xətadan sonra onu saxlamır."
 
 #: modules/johncms/downloads/templates/public/upload.twig:42
 msgid "Choose file"
-msgstr "Faylı seçin"
+msgstr "Fayl seç"
 
 #: modules/johncms/downloads/templates/public/upload.twig:47
 msgid "Up to %d KB."
-msgstr ""
+msgstr "Maksimum %d KB."
 
 #: modules/johncms/downloads/templates/public/upload.twig:52
 msgid "A moderator checks the file before it appears in the downloads."
-msgstr ""
+msgstr "Fayl yükləmələrdə görünməzdən əvvəl moderator onu yoxlayacaq."
 
 #: modules/johncms/downloads/templates/public/upload.twig:57
 msgid "Names"
-msgstr ""
+msgstr "Adlar"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "File Name"
@@ -1548,98 +1548,98 @@ msgstr "Fayl adı"
 
 #: modules/johncms/downloads/templates/public/upload.twig:58
 msgid "The title on the site; the name of the file if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Saytda göstərilən başlıq. Boş saxlanılsa, faylın adı göstəriləcək. Maksimum 200 simvol."
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "Save as"
-msgstr "Kimi saxla"
+msgstr "Bu adla saxla"
 
 #: modules/johncms/downloads/templates/public/upload.twig:59
 msgid "The name of the file on disk, without the extension; the original name if left empty. Up to 100 characters."
-msgstr ""
+msgstr "Diskdəki faylın uzantısız adı. Boş saxlanılsa, orijinal ad qalacaq. Maksimum 100 simvol."
 
 #: modules/johncms/downloads/templates/public/upload.twig:60
 msgid "What the download button says, for example \"WinAMP v1.10.233\"; \"Download\" if left empty. Up to 200 characters."
-msgstr ""
+msgstr "Yükləmə düyməsində göstərilən mətn, məsələn, «WinAMP v1.10.233». Boş saxlanılsa, «Yüklə» göstəriləcək. Maksimum 200 simvol."
 
 #: modules/johncms/downloads/templates/public/upload.twig:64
 msgid "Screenshot and description"
-msgstr ""
+msgstr "Ekran görüntüsü və təsvir"
 
 #: modules/johncms/downloads/templates/public/upload.twig:66
 msgid "Choose screenshot"
-msgstr "Ekran seçin"
+msgstr "Ekran görüntüsü seç"
 
 #: modules/johncms/downloads/templates/public/upload.twig:68
 msgid "Optional. More screenshots can be added on the page of the file."
-msgstr ""
+msgstr "İxtiyaridir. Faylın səhifəsində daha çox ekran görüntüsü əlavə etmək olar."
 
 #: modules/johncms/downloads/templates/public/upload.twig:83
 msgid "Upload"
-msgstr ""
+msgstr "Yüklə"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "No files yet"
-msgstr ""
+msgstr "Hələ fayl yoxdur"
 
 #: modules/johncms/downloads/templates/public/user-files.twig:21
 msgid "Files this user uploads appear here."
-msgstr ""
+msgstr "Bu istifadəçinin yüklədiyi fayllar burada görünür."
 
 #: modules/johncms/downloads/templates/public/view.twig:24
 msgid "published %s"
-msgstr ""
+msgstr "Dərc vaxtı: %s"
 
 #: modules/johncms/downloads/templates/public/view.twig:37
 msgid "Awaiting moderation"
-msgstr ""
+msgstr "Yoxlama gözləyir"
 
 #: modules/johncms/downloads/templates/public/view.twig:81
 msgid "Manage"
-msgstr ""
+msgstr "İdarə et"
 
 #: modules/johncms/downloads/templates/public/view.twig:86
 #: modules/johncms/downloads/templates/public/view.twig:87
 msgid "Screenshot:"
-msgstr "Ekran Görüntüləri"
+msgstr "Ekran görüntüsü:"
 
 #: modules/johncms/downloads/templates/public/view.twig:97
 msgid "File properties"
-msgstr ""
+msgstr "Faylın xüsusiyyətləri"
 
 #: modules/johncms/downloads/templates/public/view.twig:141
 msgid "One more file"
 msgid_plural "%d more files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Daha bir fayl"
+msgstr[1] "Daha %d fayl"
 
 #: modules/johncms/downloads/templates/public/view.twig:162
 msgid "Uploaded by"
-msgstr ""
+msgstr "Yükləyən"
 
 #: modules/johncms/downloads/templates/public/view.twig:182
 #: modules/johncms/downloads/templates/public/view.twig:191
 msgid "Like"
-msgstr ""
+msgstr "Bəyən"
 
 #: modules/johncms/downloads/templates/public/view.twig:185
 #: modules/johncms/downloads/templates/public/view.twig:192
 msgid "Dislike"
-msgstr ""
+msgstr "Bəyənmə"
 
 #: modules/johncms/downloads/templates/public/view.twig:198
 msgid "%d%% approve"
-msgstr ""
+msgstr "%d%% bəyənib"
 
 #: modules/johncms/downloads/templates/public/view.twig:200
 msgid "No votes yet"
-msgstr ""
+msgstr "Hələ səs yoxdur"
 
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Remove from Favorites"
-msgstr "Seçilmişlərdən sil"
+msgstr "Seçilmişlərdən çıxar"
 
 #: modules/johncms/downloads/templates/public/view.twig:209
 msgid "Add to Favorites"
-msgstr "Sevimlilərə Əlavə et"
+msgstr "Seçilmişlərə əlavə et"
 

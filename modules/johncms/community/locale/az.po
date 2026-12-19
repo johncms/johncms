@@ -20,17 +20,17 @@ msgstr ""
 #: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:31
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:28
 msgid "Community"
-msgstr "Cəmiyyət"
+msgstr "İcma"
 
 #: modules/johncms/community/src/Application/Controllers/AdministrationController.php:35
 #: modules/johncms/community/templates/public/index.twig:15
 msgid "Administration"
-msgstr "Müdiriyyət"
+msgstr "Administrasiya"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityBirthdaysController.php:35
 #: modules/johncms/community/templates/public/index.twig:19
 msgid "Birthdays"
-msgstr "Doğum tarixi"
+msgstr "Ad günləri"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityIndexController.php:26
 #: modules/johncms/community/src/Application/Menu/CommunityMenuItemProvider.php:25
@@ -38,21 +38,21 @@ msgstr "Doğum tarixi"
 #: modules/johncms/community/templates/public/index.twig:14
 #: modules/johncms/community/templates/public/index.twig:24
 msgid "Users"
-msgstr "İstifadəçilərr"
+msgstr "İstifadəçilər"
 
 #: modules/johncms/community/src/Application/Controllers/CommunitySearchController.php:35
 #: modules/johncms/community/templates/public/components/back-links.twig:3
 #: modules/johncms/community/templates/public/index.twig:7
 msgid "User Search"
-msgstr "Yeni Axtarış"
+msgstr "İstifadəçi axtarışı"
 
 #: modules/johncms/community/src/Application/Controllers/CommunityUsersController.php:35
 msgid "List of users"
-msgstr "İstifadəçilər"
+msgstr "İstifadəçilərin siyahısı"
 
 #: modules/johncms/community/src/Application/Services/CommunityPermissions.php:27
 msgid "Open the lists of the community"
-msgstr ""
+msgstr "İcma siyahılarını aç"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 #: modules/johncms/community/templates/public/components/search-form.twig:3
@@ -62,11 +62,11 @@ msgstr "Nik"
 
 #: modules/johncms/community/src/Application/UseCases/ViewSearchUseCase.php:25
 msgid "Invalid length"
-msgstr "Yanlış vaxtölçən müddəti"
+msgstr "Uzunluq düzgün deyil"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:22
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:27
 msgid "Guestbook"
@@ -78,23 +78,23 @@ msgstr "Şərhlər"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:41
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:54
 msgid "Most active in Guestbook"
-msgstr "Ən fəal xatirə kitabına ürək"
+msgstr "Qonaq kitabında ən fəal"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:60
 msgid "Most commentators"
-msgstr "Əksər şərhçilər"
+msgstr "Ən çox şərh yazanlar"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:66
 msgid "Best Karma"
-msgstr "Ən Yaxşı Karma"
+msgstr "Ən yüksək karma"
 
 #: modules/johncms/community/src/Application/UseCases/ViewTopUseCase.php:72
 msgid "Most active in Forum"
-msgstr "Ən aktiv forum"
+msgstr "Forumda ən fəal"
 
 #: modules/johncms/community/templates/public/components/back-links.twig:2
 #: modules/johncms/community/templates/public/search.twig:28
@@ -104,15 +104,15 @@ msgstr "Geri"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:8
 msgid "Search"
-msgstr "Axtar:"
+msgstr "Axtar"
 
 #: modules/johncms/community/templates/public/components/search-form.twig:11
 msgid "The search is performed by Nickname and are case-insensitive."
-msgstr "Axtarış üzrə həyata keçirilir нику və həssas kiçik."
+msgstr "Axtarış nikə görə aparılır, böyük və kiçik hərflər fərqləndirilmir."
 
 #: modules/johncms/community/templates/public/components/user-list.twig:8
 msgid "Total"
-msgstr "Cəmi:"
+msgstr "Cəmi"
 
 #: modules/johncms/community/templates/public/components/user-list.twig:12
 msgid "List is empty"
@@ -122,27 +122,27 @@ msgstr "Siyahı boşdur"
 #: modules/johncms/community/templates/public/components/user-row.twig:11
 msgid "post"
 msgid_plural "posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "mesaj"
+msgstr[1] "mesaj"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:6
 msgid "comment"
 msgid_plural "comments"
-msgstr[0] "Şərhlər"
+msgstr[0] "şərh"
 msgstr[1] "şərh"
 
 #: modules/johncms/community/templates/public/components/user-row.twig:9
 msgid "point"
 msgid_plural "points"
-msgstr[0] "Cəhət"
+msgstr[0] "xal"
 msgstr[1] "xal"
 
 #: modules/johncms/community/templates/public/index.twig:16
 #: modules/johncms/community/templates/public/top.twig:14
 msgid "Top Activity"
-msgstr "Top fəaliyyət"
+msgstr "Ən fəal üzvlər"
 
 #: modules/johncms/community/templates/public/search.twig:25
 msgid "No users found"
-msgstr ""
+msgstr "İstifadəçi tapılmadı"
 

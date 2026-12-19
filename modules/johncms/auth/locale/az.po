@@ -16,18 +16,18 @@ msgstr ""
 #: modules/johncms/admin/templates/login.twig:47
 #: modules/johncms/auth/templates/public/login.twig:55
 msgid "Remember me"
-msgstr ""
+msgstr "Məni yadda saxla"
 
 #: modules/johncms/admin/templates/logout-dialog.twig:8
 #: modules/johncms/auth/templates/public/logout.twig:15
 msgid "Are you sure you want to leave the site?"
-msgstr "Siz əmin deyilsinizsə tərk sayta?"
+msgstr "Saytdan çıxmaq istədiyinizə əminsiniz?"
 
 #: modules/johncms/auth/src/Application/Controllers/ConfirmEmailChangeController.php:23
 #: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:31
 #: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:32
 msgid "Email confirmation"
-msgstr "Gözləyərkən təsdiq"
+msgstr "E-poçtun təsdiqlənməsi"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:29
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:111
@@ -42,38 +42,38 @@ msgstr "Daxil ol"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:52
 msgid "The security code is not correct"
-msgstr "Təhlükəsizlik kodu düzgün deyil"
+msgstr "Təhlükəsizlik kodu yanlışdır"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:57
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "Həddindən çox cəhd etmisiniz. %s sonra yenidən cəhd edin."
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:63
 msgid "Authorization failed"
-msgstr "Səhv avtorizasiya"
+msgstr "Daxil olmaq mümkün olmadı"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:75
 msgid "You have not entered login"
-msgstr "Siz mətni daxil etmədiniz"
+msgstr "İstifadəçi adını daxil etməmisiniz"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:79
 msgid "You have not entered password"
-msgstr "Parolu daxil etmədiniz"
+msgstr "Parolu daxil etməmisiniz"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:93
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d dəqiqə"
+msgstr[1] "%d dəqiqə"
 
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:40
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:45
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:46
 #: modules/johncms/auth/templates/public/logout.twig:17
 msgid "Logout"
-msgstr "Çıxış"
+msgstr "Çıx"
 
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:57
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:58
@@ -88,7 +88,7 @@ msgstr "Qeydiyyat"
 
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:105
 msgid "You must accept the consent to continue"
-msgstr ""
+msgstr "Davam etmək üçün razılıq verməlisiniz"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:36
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:41
@@ -105,39 +105,39 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:139
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:140
 msgid "Restore password"
-msgstr "Bərpa parol"
+msgstr "Parolu bərpa et"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:62
 msgid "Incorrect code"
-msgstr "Yanlış PIN kod"
+msgstr "Kod yanlışdır"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:84
 msgid "Check your e-mail for further information"
-msgstr "Yeni təlimat almaq üçün e-poçtunuzu yoxlayın."
+msgstr "Əlavə məlumat üçün e-poçtunuzu yoxlayın"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:127
 msgid "Password successfully changed.<br>New password sent to your E-mail address."
-msgstr "Parol uğurla dəyişib.<br>yeni bir şifrə göndəriləcək sizin e-mail ünvanı."
+msgstr "Parol dəyişdirildi.<br>Yeni parol e-poçt ünvanınıza göndərildi."
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:129
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:24
 #: modules/johncms/auth/templates/public/registration.twig:154
 #: modules/johncms/auth/templates/public/restore-password.twig:59
 msgid "Sign in"
-msgstr ""
+msgstr "Daxil ol"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:145
 msgid "Try again"
-msgstr ""
+msgstr "Yenidən cəhd et"
 
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:30
 msgid "Register an account"
-msgstr ""
+msgstr "Hesab yarat"
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:42
 #: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:29
 msgid "Time allotted for the password recovery has been exceeded"
-msgstr "Zamanda, bunun üçün parol bərpa edilib keçib"
+msgstr "Parolun bərpası üçün ayrılmış vaxt bitdi"
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:55
 msgid "Your new password"
@@ -150,62 +150,62 @@ msgstr "İstifadəçi mövcud deyil"
 
 #: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:72
 msgid "Registration on the website"
-msgstr "Qeydiyyatın veb saytında qeydiyyat"
+msgstr "Saytda qeydiyyat"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:34
 msgid "The required fields are not filled"
-msgstr "Tələb olunan sahələr doldurulmayıb"
+msgstr "Məcburi sahələr doldurulmayıb"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:44
 msgid "Invalid Email address"
-msgstr "Etibarsız e-poçt ünvanı"
+msgstr "E-poçt ünvanı düzgün deyil"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:48
 msgid "Password can be recovered 1 time per day"
-msgstr "Parol almaq olar gündə 1 dəfə"
+msgstr "Parolu gündə bir dəfə bərpa etmək olar"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:61
 msgid "Password recovery"
-msgstr "Şifrənin bərpa edilməsi"
+msgstr "Parolun bərpası"
 
 #: modules/johncms/auth/templates/public/components/password-input.twig:33
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Show password"
-msgstr ""
+msgstr "Parolu göstər"
 
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Hide password"
-msgstr ""
+msgstr "Parolu gizlət"
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:16
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:22
 msgid "Thanks! Your e-mail has been successfully confirmed."
-msgstr "Təşəkkür edirik! Sizin e-mail uğurla təsdiq olunmuşdur."
+msgstr "Təşəkkür edirik! E-poçt ünvanınız təsdiqləndi."
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:22
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:30
 msgid "Error when confirming e-mail. Invalid confirmation code."
-msgstr "Səhv zamanı təsdiq e-poçt göndərin. Səhv kodu təsdiq etmək."
+msgstr "E-poçtu təsdiqləmək mümkün olmadı. Təsdiq kodu yanlışdır."
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:14
 msgid "There were several failed attempts: confirm that you are not a robot."
-msgstr ""
+msgstr "Bir neçə cəhd uğursuz oldu. Robot olmadığınızı təsdiqləyin."
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:28
 msgid "Continue"
-msgstr "Davam"
+msgstr "Davam et"
 
 #: modules/johncms/auth/templates/public/login-confirmation-required.twig:16
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
-msgstr "Siz təsdiq e-poçt ünvanınızı. Edin, edin və e-poçt və təlimatlara əməl edin ona."
+msgstr "E-poçt ünvanınızı təsdiqləməmisiniz. E-poçtunuzu yoxlayın və məktubdakı təlimatlara əməl edin."
 
 #: modules/johncms/auth/templates/public/login-confirmation-required.twig:22
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
-msgstr "Bağışlayın, amma sizin üçün ərizə qeydiyyata hələ baxdığı məsələ. Səbr edin."
+msgstr "Qeydiyyat müraciətinizə hələ baxılmayıb. Zəhmət olmasa, gözləyin."
 
 #: modules/johncms/auth/templates/public/login.twig:13
 msgid "Sign in to take part in the discussions and manage your profile."
-msgstr ""
+msgstr "Müzakirələrdə iştirak etmək və profilinizi idarə etmək üçün daxil olun."
 
 #: modules/johncms/auth/templates/public/login.twig:24
 #: modules/johncms/auth/templates/public/login.twig:35
@@ -222,15 +222,15 @@ msgstr "Parol"
 
 #: modules/johncms/auth/templates/public/login.twig:42
 msgid "Forgot password?"
-msgstr "Şifrəni unutmusunuz?"
+msgstr "Parolu unutmusunuz?"
 
 #: modules/johncms/auth/templates/public/login.twig:66
 msgid "No account yet?"
-msgstr ""
+msgstr "Hesabınız yoxdur?"
 
 #: modules/johncms/auth/templates/public/login.twig:67
 msgid "Sign up"
-msgstr ""
+msgstr "Qeydiyyatdan keç"
 
 #: modules/johncms/auth/templates/public/logout.twig:18
 msgid "Cancel"
@@ -238,64 +238,64 @@ msgstr "Ləğv et"
 
 #: modules/johncms/auth/templates/public/registration-closed.twig:11
 msgid "Registration is temporarily closed"
-msgstr "Qeydiyyat müvəqqəti bağlanıb"
+msgstr "Qeydiyyat müvəqqəti olaraq bağlıdır"
 
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:16
 msgid "User is not found"
-msgstr "İstifadəçi tapılmadı."
+msgstr "İstifadəçi tapılmadı"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:18
 msgid "Congratulations! You have successfully registered on the site."
-msgstr "Təbriklər siz uğurla qeydiyyatdan keçdiniz"
+msgstr "Təbrik edirik! Saytda uğurla qeydiyyatdan keçdiniz."
 
 #: modules/johncms/auth/templates/public/registration-result.twig:20
 msgid "Your ID"
-msgstr "Sizin ID"
+msgstr "ID-niz"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:22
 msgid "Your Username"
-msgstr "Sənin istifadəçi adın"
+msgstr "İstifadəçi adınız"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:24
 msgid "Your Password"
-msgstr "Şifrəniz"
+msgstr "Parolunuz"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:30
 msgid "Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it."
-msgstr "Siz təsdiq e-poçt ünvanınızı. Edin, edin və e-poçt və təlimatlara əməl edin ona."
+msgstr "Yalnız e-poçt ünvanınızı təsdiqləmək qalıb.<br> E-poçtunuzu yoxlayın və məktubdakı təlimatlara əməl edin."
 
 #: modules/johncms/auth/templates/public/registration-result.twig:35
 msgid "Please, wait until a moderator approves your registration"
-msgstr "Lütfən, gözləyin moderator təsdiq sizin qeydiyyatı"
+msgstr "Moderatorun qeydiyyatınızı təsdiqləməsini gözləyin"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:38
 msgid "Enter"
-msgstr "Daxil edin"
+msgstr "Daxil ol"
 
 #: modules/johncms/auth/templates/public/registration.twig:17
 msgid "A new profile on the site: it is free and takes a minute."
-msgstr ""
+msgstr "Saytda yeni profil yaratmaq pulsuzdur və bir dəqiqə çəkir."
 
 #: modules/johncms/auth/templates/public/registration.twig:25
 msgid "You can get authorized on the site after confirmation of your registration."
-msgstr "Nə etmək olar icazə saytında təsdiq edildikdən sonra, sizin qeydiyyatı."
+msgstr "Qeydiyyatınız təsdiqləndikdən sonra sayta daxil ola bilərsiniz."
 
 #: modules/johncms/auth/templates/public/registration.twig:30
 msgid "Please, do not register names like 111, shhhh, uuuu, etc. They will be deleted. <br /> Also all the profiles registered via proxy servers will be deleted"
-msgstr "Xahiş edirik регистрируйте kimi adlar 111, тсссс, уууу və s. Onlar silinəcək. <br /> də bütün profillər, qeydə alınmış vasitəsilə proxy-server silinəcək"
+msgstr "111, shhhh, uuuu və buna bənzər adlarla qeydiyyatdan keçməyin. Belə hesablar silinəcək. <br /> Proksi serverlər vasitəsilə qeydiyyatdan keçən bütün profillər də silinəcək."
 
 #: modules/johncms/auth/templates/public/registration.twig:37
 msgid "Choose Nickname"
-msgstr "Ləqəbi dəyişdir"
+msgstr "Nik seç"
 
 #: modules/johncms/auth/templates/public/registration.twig:54
 msgid "Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)"
-msgstr "Min. 2, maksimum. 20 simvol.<br />həll məktublar, rus və latın əlifbalar, rəqəmlər və işarələr - = @ ! ? ~ _ ( ) [ ] . * (Başqa null)"
+msgstr "Minimum 2, maksimum 20 simvol.<br />Rus və latın hərflərinə, sıfırdan başqa rəqəmlərə və bu işarələrə icazə verilir: - = @ ! ? ~ _ ( ) [ ] . *"
 
 #: modules/johncms/auth/templates/public/registration.twig:59
 #: modules/johncms/auth/templates/public/registration.twig:64
 msgid "Assign a password"
-msgstr "şifrə təyin et"
+msgstr "Parol təyin et"
 
 #: modules/johncms/auth/templates/public/registration.twig:73
 msgid "E-mail"
@@ -303,23 +303,23 @@ msgstr "E-poçt"
 
 #: modules/johncms/auth/templates/public/registration.twig:87
 msgid "To restore access to the account. Other members do not see it."
-msgstr ""
+msgstr "Hesaba girişi bərpa etmək üçün istifadə olunur. Başqa üzvlər onu görmür."
 
 #: modules/johncms/auth/templates/public/registration.twig:93
 msgid "About you"
-msgstr ""
+msgstr "Haqqınızda"
 
 #: modules/johncms/auth/templates/public/registration.twig:94
 msgid "optional"
-msgstr ""
+msgstr "ixtiyari"
 
 #: modules/johncms/auth/templates/public/registration.twig:98
 msgid "Select Gender"
-msgstr "Cins seçin"
+msgstr "Cinsi seç"
 
 #: modules/johncms/auth/templates/public/registration.twig:101
 msgid "Not specified"
-msgstr "Qeyd olunmayıb"
+msgstr "Göstərilməyib"
 
 #: modules/johncms/auth/templates/public/registration.twig:111
 #: modules/johncms/auth/templates/public/registration.twig:119
@@ -328,41 +328,41 @@ msgstr "Adınız"
 
 #: modules/johncms/auth/templates/public/registration.twig:124
 msgid "Tell us a little about yourself"
-msgstr "Özünüz haqqında biraz yazın"
+msgstr "Özünüz haqqında bir az məlumat verin"
 
 #: modules/johncms/auth/templates/public/registration.twig:148
 msgid "Create an account"
-msgstr ""
+msgstr "Hesab yarat"
 
 #: modules/johncms/auth/templates/public/registration.twig:153
 msgid "Already have an account?"
-msgstr ""
+msgstr "Artıq hesabınız var?"
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:15
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
-msgstr ""
+msgstr "Yeni parol yaradılacaq və profilinizdə göstərilən e-poçt ünvanına göndəriləcək."
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:16
 msgid "Get a new password"
-msgstr ""
+msgstr "Yeni parol al"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:11
 msgid "Enter your nickname and the e-mail address of your profile: we will send you a link to set a new password."
-msgstr ""
+msgstr "Nikinizi və profilinizdəki e-poçt ünvanını daxil edin. Yeni parol təyin etmək üçün sizə keçid göndərəcəyik."
 
 #: modules/johncms/auth/templates/public/restore-password.twig:33
 msgid "Your E-mail"
-msgstr "E-poçtunuz"
+msgstr "E-poçt ünvanınız"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:50
 msgid "If no e-mail address is specified in your profile, the password cannot be restored this way."
-msgstr ""
+msgstr "Profilinizdə e-poçt ünvanı göstərilməyibsə, parolu bu yolla bərpa etmək mümkün deyil."
 
 #: modules/johncms/auth/templates/public/restore-password.twig:53
 msgid "Send the link"
-msgstr ""
+msgstr "Keçidi göndər"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:58
 msgid "Remembered the password?"
-msgstr ""
+msgstr "Parolu xatırladınız?"
 

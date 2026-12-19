@@ -17,7 +17,7 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:49
 msgid "For administration"
-msgstr "Adminstrasiya üçün"
+msgstr "Administrasiya üçün"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:44
 msgid "Access forbidden"
@@ -34,7 +34,7 @@ msgstr "Giriş qadağandır"
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:56
 #: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
-msgstr "Məlumat, suallar və cavablar"
+msgstr "Məlumat və tez-tez verilən suallar"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:53
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
@@ -51,18 +51,18 @@ msgstr "Smayllar"
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:63
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
-msgstr "Avatar"
+msgstr "Avatarlar"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:44
 msgid "Wrong data"
-msgstr "Səhv məlumatlar"
+msgstr "Yanlış məlumat"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:43
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:46
 msgid "The directory does not exist"
-msgstr "Kataloq mövcud deyil"
+msgstr "Qovluq mövcud deyil"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:45
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
@@ -77,16 +77,16 @@ msgstr "Geri"
 #: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:30
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:55
 msgid "Forum rules"
-msgstr "Forumun qaydaları"
+msgstr "Forum qaydaları"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:56
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
-msgstr ""
+msgstr "Forumda hansı məzmunu dərc etmək olar və hansı məzmun qadağandır"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:64
 msgid "Ready-made pictures for the photo of your profile"
-msgstr ""
+msgstr "Profil şəkliniz üçün hazır şəkillər"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:65
 #: modules/johncms/help/templates/public/avatar-list.twig:17
@@ -94,8 +94,8 @@ msgstr ""
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s avatar"
+msgstr[1] "%s avatar"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:71
 msgid "Smilies"
@@ -103,7 +103,7 @@ msgstr "Smayllar"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:72
 msgid "Smilies for messages and your own set of favourites"
-msgstr ""
+msgstr "Mesajlar üçün smayllar və şəxsi seçilmiş dəstiniz"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:73
 #: modules/johncms/help/templates/public/catalog.twig:22
@@ -111,20 +111,20 @@ msgstr ""
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s smayl"
+msgstr[1] "%s smayl"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:40
 msgid "Access denied"
-msgstr "Giris engellendi"
+msgstr "Giriş qadağandır"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:43
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
 msgid "You are not logged in"
-msgstr ""
+msgstr "Hesabınıza daxil olmamısınız"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
 #: modules/johncms/help/templates/public/catalog.twig:38
@@ -140,15 +140,15 @@ msgstr "Fayl mövcud deyil"
 #: modules/johncms/help/templates/public/avatar-list.twig:35
 #: modules/johncms/help/templates/public/avatar-list.twig:36
 msgid "Set to Profile"
-msgstr "Profilə tətbiq et"
+msgstr "Profilə əlavə et"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
 msgid "Avatar has been successfully applied"
-msgstr "Avatar uğurla tətbiq olundu"
+msgstr "Avatar uğurla təyin edildi"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
 msgid "Continue"
-msgstr "Davam"
+msgstr "Davam et"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:87
 msgid "An error occurred"
@@ -156,7 +156,7 @@ msgstr "Xəta baş verdi"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
 msgid "Are you sure you want to set yourself this avatar?"
-msgstr "Bu avatarı profilə yükləmək istəyirsiz?"
+msgstr "Bu avatarı özünüzə təyin etmək istədiyinizə əminsiniz?"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
 msgid "Save"
@@ -170,17 +170,17 @@ msgstr "Siyahı boşdur"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:29
 msgid "Choose an avatar to put it on your profile"
-msgstr ""
+msgstr "Profilinizdə istifadə etmək üçün avatar seçin"
 
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s dəst"
+msgstr[1] "%s dəst"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
-msgstr "Ümumi"
+msgstr "Cəmi:"
 
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
@@ -188,7 +188,7 @@ msgstr "Ləğv et"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"
-msgstr "Qadağandır"
+msgstr "QADAĞANDIR"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:19
 msgid "Advertising messages"
@@ -196,110 +196,110 @@ msgstr "Reklam mesajları"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:20
 msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr "Şəkilli mesajlar birbaşa təbliğat irqi, milli və dini düşmənçiliyə"
+msgstr "İrqi, milli və dini ədavəti birbaşa təbliğ edən mesajlar"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:21
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr "Təhqiramiz, ki ədəbsiz, вульгарный, böhtan, nifrət, təhlükəli və cinsi yönümlü bir mesaj və ya hər hansı digər material poza bilər, hər hansı qanun"
+msgstr "Təhqir, ədəbsizlik, kobudluq, böhtan, nifrət, hədə və ya cinsi məzmun daşıyan mesajlar, eləcə də qüvvədə olan qanunları poza biləcək digər materiallar"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:22
 msgid "The messages obviously offending someone, espcially forum users"
-msgstr "Mesaj aydın оскорбляющие kimsə, xüsusilə форумчанам"
+msgstr "Hər hansı şəxsi, xüsusilə forum istifadəçilərini açıq-aşkar təhqir edən mesajlar"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:23
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr "Qəsdən təhrif yazı iştirakçılarının digər istifadəçilər vermək məqsədilə post təhqiramiz toxumalıdır"
+msgstr "Mesaja təhqiramiz məna vermək üçün başqa istifadəçilərin niklərinin yazılışını qəsdən təhrif etmək"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:24
 msgid "Publishing deleted by moderator messages repeatedly"
-msgstr "Nəşr uzaq mesajları dəfələrlə moderator"
+msgstr "Moderatorun sildiyi mesajları yenidən dərc etmək"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:25
 msgid "Post messages not related to the topic"
-msgstr "Heç постить mesajlar aid olmayan mövzu"
+msgstr "Mövzuya aid olmayan mesajlar yazmaq"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:26
 msgid "Continuing topics that have been closed by moderator"
-msgstr "Davam edən mövzular bağlanıb moderator"
+msgstr "Moderatorun bağladığı mövzuları davam etdirmək"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:32
 msgid "ABSOLUTELY FORBIDDEN"
-msgstr "QƏTİ ŞƏKİLDƏ QADAĞAN"
+msgstr "QƏTİ QADAĞANDIR"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:34
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr "Yazmaq ictimai bölmələrdə narazılıq неадекватными hərəkətləri ilə digər istifadəçilərin müzakirə moderatörleriyle işləyir. İstifadə şəxsi mesaj bunun üçün"
+msgstr "Açıq mövzularda digər istifadəçilərin yersiz davranışından şikayət etmək və moderatorların işini müzakirə etmək. Bunun üçün şəxsi mesajlardan istifadə edin"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:35
 msgid "Register the nicknames having offensive tone for other users"
-msgstr "Qeydiyyat iştirakçılarının olan təhqiramiz tonu üçün digər istifadəçilər"
+msgstr "Başqa istifadəçilərə qarşı təhqiramiz niklərlə qeydiyyatdan keçmək"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:41
 msgid "UNACCEPTABLE"
-msgstr "Yolverilməzdir"
+msgstr "QƏBUL EDİLMİR"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr "Sitat mesajlar əvvəlki istifadəçi sitat gətirmək mesajları, artıq olan digər quote"
+msgstr "Əvvəlki istifadəçinin mesajını bütövlükdə sitat gətirmək və ya içində başqa sitatlar olan mesajı sitat gətirmək"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"
-msgstr "Yerləşdirmək mesajlar ehtiva yalnız link xarici resurs"
+msgstr "Yalnız xarici keçiddən ibarət mesajlar yazmaq"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:45
 msgid "Post messages written in translite"
-msgstr "Göndərmək üçün mesaj yazdığı транслите"
+msgstr "Mesajı dilin öz əlifbası əvəzinə başqa əlifba ilə yazmaq"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr "Yerləşdirilməsi axmaq mesaj ibarət yalnız mimikalar daxil olmaqla və ya mesaj növü \"Ok\", \"nə?\" \"Kim var?\", və s."
+msgstr "Məzmunu olmayan mesajlar yazmaq, məsələn, yalnız smayllar və ya «Oldu», «Nə?», «Kim var?» kimi mesajlar"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr "Mesaj baxmayaraq, yuxarıda xəbərdarlıq dəyişdirilir və ya silinir."
+msgstr "Yuxarıdakı xəbərdarlıqlara baxmayaraq dərc edilmiş mesaj dəyişdiriləcək və ya silinəcək."
 
 #: modules/johncms/help/templates/public/forum-rules.twig:74
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr "Bu qayda isə, bütün iştirakçıların və moderatörleriyle, təkrar fəaliyyət imkan verir almaq qadağan və ya hətta itirmək hesabı."
+msgstr "Qayda bütün üzvlərə və moderatorlara aiddir. Təkrar pozuntu qadağaya və ya hesabın silinməsinə səbəb ola bilər."
 
 #: modules/johncms/help/templates/public/index.twig:11
 msgid "The rules of the site and the pictures for your profile and messages"
-msgstr ""
+msgstr "Saytın qaydaları, profiliniz və mesajlarınız üçün şəkillər"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:14
 msgid "The smilies you keep at hand in the editor"
-msgstr ""
+msgstr "Redaktorda cəld istifadə etmək üçün saxladığınız smayllar"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:22
 msgid "Your set is empty"
-msgstr ""
+msgstr "Dəstiniz boşdur"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:23
 msgid "Pick smilies in the catalogue to keep them here"
-msgstr ""
+msgstr "Burada saxlamaq üçün kataloqdan smayllar seçin"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:27
 #: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
-msgstr "Əlavə Смайлы"
+msgstr "Smayl əlavə et"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:34
 msgid "Tick the smilies to take them out of your set"
-msgstr ""
+msgstr "Dəstinizdən çıxarmaq istədiyiniz smaylları işarələyin"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:60
 msgid "Remove from my smilies"
-msgstr ""
+msgstr "Smayllarımdan çıxar"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:37
 msgid "Tick the smilies to add them to your set"
-msgstr ""
+msgstr "Dəstinizə əlavə etmək istədiyiniz smaylları işarələyin"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:57
 msgid "In your set"
-msgstr ""
+msgstr "Dəstinizdədir"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:66
 msgid "Add to my smilies"
-msgstr ""
+msgstr "Smayllarıma əlavə et"
 

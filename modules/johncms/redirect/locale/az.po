@@ -15,11 +15,11 @@ msgstr ""
 
 #: modules/johncms/redirect/src/Application/Controllers/RedirectController.php:57
 msgid "Redirect to an external link"
-msgstr "Yönlendirme xarici link"
+msgstr "Xarici keçidə yönləndirmə"
 
 #: modules/johncms/redirect/templates/public/index.twig:13
 msgid "External Link"
-msgstr "Xarici Linklər"
+msgstr "Xarici keçid"
 
 #: modules/johncms/redirect/templates/public/index.twig:14
 msgid "ATTENTION!"
@@ -27,19 +27,19 @@ msgstr "Diqqət!"
 
 #: modules/johncms/redirect/templates/public/index.twig:16
 msgid "You are going to leave our site and go to an external link"
-msgstr "Olacaq tərk bizim site və getmək xarici link"
+msgstr "Saytımızdan çıxıb xarici keçidi açmaq üzrəsiniz."
 
 #: modules/johncms/redirect/templates/public/index.twig:20
 msgid "Administration of our site is not responsible for the content of external sites"
-msgstr "Administrasiya və sayt məsuliyyət daşımır məzmunu xarici saytlar"
+msgstr "Saytımızın administrasiyası xarici saytların məzmununa görə məsuliyyət daşımır."
 
 #: modules/johncms/redirect/templates/public/index.twig:22
 msgid "It is recommended not to specify your data, relating to %s (Login, Password), on third party sites"
-msgstr "Tövsiyə göstərməmək, öz data aid %s (istifadəçi adı, parolu), üçüncü tərəf saytları"
+msgstr "Üçüncü tərəf saytlarında %s hesabınıza aid məlumatları, məsələn, istifadəçi adınızı və parolunuzu daxil etməyin."
 
 #: modules/johncms/redirect/templates/public/index.twig:27
 msgid "Go to Link"
-msgstr "Linki ilə keçin"
+msgstr "Keçidi aç"
 
 #: modules/johncms/redirect/templates/public/index.twig:31
 msgid "Back"

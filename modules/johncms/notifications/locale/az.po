@@ -15,7 +15,7 @@ msgstr ""
 
 #: modules/johncms/notifications/src/Application/Controllers/ClearController.php:32
 msgid "Notifications are cleared!"
-msgstr "Bildiriş silinəcək!"
+msgstr "Bildirişlər təmizləndi."
 
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:43
 #: modules/johncms/notifications/src/Application/Controllers/IndexController.php:54
@@ -31,11 +31,11 @@ msgstr "Bildirişlər"
 #: modules/johncms/notifications/templates/admin/offcanvas.twig:14
 #: modules/johncms/notifications/templates/public/panel.twig:14
 msgid "Notification settings"
-msgstr ""
+msgstr "Bildiriş parametrləri"
 
 #: modules/johncms/notifications/src/Application/Controllers/SettingsController.php:79
 msgid "Settings saved!"
-msgstr "Düzəlişlər yadda saxlanıldı"
+msgstr "Parametrlər saxlanıldı."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:10
 #: modules/johncms/notifications/templates/public/actions.twig:12
@@ -45,65 +45,65 @@ msgstr "Bildirişləri təmizlə"
 #: modules/johncms/notifications/templates/admin/actions.twig:16
 #: modules/johncms/notifications/templates/public/actions.twig:7
 msgid "Clear all personal notifications? They cannot be restored."
-msgstr ""
+msgstr "Bütün şəxsi bildirişlər təmizlənsin? Onları bərpa etmək mümkün olmayacaq."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:18
 #: modules/johncms/notifications/templates/public/actions.twig:14
 msgid "Could not clear notifications. Please try again."
-msgstr ""
+msgstr "Bildirişləri təmizləmək mümkün olmadı. Yenidən cəhd edin."
 
 #: modules/johncms/notifications/templates/admin/actions.twig:24
 #: modules/johncms/notifications/templates/public/actions.twig:8
 msgid "Clear all"
-msgstr "Hamısın sil"
+msgstr "Hamısını təmizlə"
 
 #: modules/johncms/notifications/templates/admin/content.twig:17
 #: modules/johncms/notifications/templates/admin/content.twig:18
 #: modules/johncms/notifications/templates/public/content.twig:18
 msgid "Needs attention"
-msgstr ""
+msgstr "Diqqət tələb edir"
 
 #: modules/johncms/notifications/templates/admin/content.twig:35
 #: modules/johncms/notifications/templates/admin/content.twig:37
 #: modules/johncms/notifications/templates/public/content.twig:37
 msgid "Personal notifications"
-msgstr ""
+msgstr "Şəxsi bildirişlər"
 
 #: modules/johncms/notifications/templates/admin/content.twig:43
 #: modules/johncms/notifications/templates/public/content.twig:43
 msgid "No personal notifications."
-msgstr ""
+msgstr "Şəxsi bildiriş yoxdur."
 
 #: modules/johncms/notifications/templates/admin/content.twig:44
 #: modules/johncms/notifications/templates/public/content.twig:44
 msgid "New events will appear here."
-msgstr ""
+msgstr "Yeni hadisələr burada görünəcək."
 
 #: modules/johncms/notifications/templates/admin/content.twig:56
 #: modules/johncms/notifications/templates/public/content.twig:57
 msgid "New"
-msgstr ""
+msgstr "Yeni"
 
 #: modules/johncms/notifications/templates/admin/index.twig:15
 #: modules/johncms/notifications/templates/public/index.twig:18
 msgid "Settings"
-msgstr "Düzəlişlər"
+msgstr "Parametrlər"
 
 #: modules/johncms/notifications/templates/admin/settings.twig:22
 #: modules/johncms/notifications/templates/public/settings.twig:24
 msgid "Display the number of unread messages in the forum"
-msgstr "Ekran sayının oxunmamış mesaj, forumda"
+msgstr "Forumda oxunmamış mesajların sayını göstər"
 
 #: modules/johncms/notifications/templates/admin/settings.twig:28
 #: modules/johncms/notifications/templates/public/settings.twig:30
 msgid "Tell me when members react to my posts"
-msgstr ""
+msgstr "Üzvlər mesajlarıma reaksiya verəndə mənə bildir"
 
 #: modules/johncms/notifications/templates/public/settings.twig:34
 msgid "Save"
-msgstr "Yadda saxla"
+msgstr "Saxla"
 
 #: modules/johncms/notifications/templates/public/settings.twig:35
 msgid "Cancel"
-msgstr "Ləğv Et"
+msgstr "Ləğv et"
 

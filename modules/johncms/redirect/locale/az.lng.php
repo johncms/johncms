@@ -5,13 +5,13 @@
   array (
     '' => 
     array (
-      'Redirect to an external link' => 'Yönlendirme xarici link',
-      'External Link' => 'Xarici Linklər',
+      'Redirect to an external link' => 'Xarici keçidə yönləndirmə',
+      'External Link' => 'Xarici keçid',
       'ATTENTION!' => 'Diqqət!',
-      'You are going to leave our site and go to an external link' => 'Olacaq tərk bizim site və getmək xarici link',
-      'Administration of our site is not responsible for the content of external sites' => 'Administrasiya və sayt məsuliyyət daşımır məzmunu xarici saytlar',
-      'It is recommended not to specify your data, relating to %s (Login, Password), on third party sites' => 'Tövsiyə göstərməmək, öz data aid %s (istifadəçi adı, parolu), üçüncü tərəf saytları',
-      'Go to Link' => 'Linki ilə keçin',
+      'You are going to leave our site and go to an external link' => 'Saytımızdan çıxıb xarici keçidi açmaq üzrəsiniz.',
+      'Administration of our site is not responsible for the content of external sites' => 'Saytımızın administrasiyası xarici saytların məzmununa görə məsuliyyət daşımır.',
+      'It is recommended not to specify your data, relating to %s (Login, Password), on third party sites' => 'Üçüncü tərəf saytlarında %s hesabınıza aid məlumatları, məsələn, istifadəçi adınızı və parolunuzu daxil etməyin.',
+      'Go to Link' => 'Keçidi aç',
       'Back' => 'Geri',
     ),
   ),
