@@ -33,6 +33,8 @@ final class DownloadsAdminFilesTest extends FunctionalTestCase
         $this->directory = sys_get_temp_dir() . '/johncms-functional-' . bin2hex(random_bytes(4));
         mkdir($this->directory);
         file_put_contents($this->directory . '/file.zip', 'a download');
+        // The screenshots lie in a folder named after the file, shared by the workers.
+        Fixture::startIdsAtRandom('download__files');
     }
 
     protected function tearDown(): void

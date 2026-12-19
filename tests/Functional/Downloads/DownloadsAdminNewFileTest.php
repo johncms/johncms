@@ -35,6 +35,8 @@ final class DownloadsAdminNewFileTest extends FunctionalTestCase
 
         $this->directory = sys_get_temp_dir() . '/johncms-functional-' . bin2hex(random_bytes(4));
         mkdir($this->directory . '/programs/players', 0777, true);
+        // The screenshots lie in a folder named after the file, shared by the workers.
+        Fixture::startIdsAtRandom('download__files');
         $this->moderator = FunctionalUserFactory::createSupervisor();
         $this->parent = Fixture::insert('download__category', ['name' => 'programs', 'slug' => 'programs', 'dir' => $this->directory . '/programs', 'rus_name' => 'Programs', 'total' => 3]);
         // field = 0: the members may not upload here at all.

@@ -26,6 +26,21 @@ final class Fixture
     }
 
     /**
+     * Moves the next id of a table to a random height, so that the rows a test adds get ids no other
+     * worker hands out.
+     *
+     * The workers of the suite have a database each, but share the folders of the site: where a
+     * folder is named after a row, two workers both writing row 1 would clean up each other's files.
+     * The placeholder row is removed at once; the counter of the table stays where it was moved.
+     */
+    public static function startIdsAtRandom(string $table): void
+    {
+        $id = random_int(1_000_000, 1_000_000_000);
+        Capsule::table($table)->insert(self::withRequiredColumns($table, ['id' => $id]));
+        Capsule::table($table)->where('id', $id)->delete();
+    }
+
+    /**
      * @param array<string, mixed> $attributes
      * @return array<string, mixed>
      */
