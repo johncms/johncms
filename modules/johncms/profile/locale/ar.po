@@ -313,7 +313,7 @@ msgstr[0] "تم تسجيل الخروج من %d جهاز"
 msgstr[1] "تم تسجيل الخروج من %d جهاز"
 msgstr[2] "تم تسجيل الخروج من %d جهاز"
 msgstr[3] "تم تسجيل الخروج من %d أجهزة"
-msgstr[4] "تم تسجيل الخروج من %d جهاز"
+msgstr[4] "تم تسجيل الخروج من %d جهازًا"
 msgstr[5] "تم تسجيل الخروج من %d جهاز"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:96
@@ -344,7 +344,7 @@ msgstr "عام"
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:11
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:15
 msgid "Forum"
-msgstr "منتديات"
+msgstr "المنتدى"
 
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
 msgid "For registered users only"
@@ -373,7 +373,7 @@ msgstr "تأكيد كلمة المرور الذي أدخلته خاطئ"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:52
 msgid "The password must contain at least 6 characters"
-msgstr "كلمة المرور يجب أن تحتوي على الأقل 6 أحرف"
+msgstr "يجب أن تحتوي كلمة المرور على 6 أحرف على الأقل"
 
 #: modules/johncms/profile/src/Application/UseCases/GetActivityUseCase.php:135
 msgid "Guestbook entry"
@@ -437,7 +437,7 @@ msgstr "الكل"
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:73
 #: modules/johncms/profile/templates/public/karma-vote.twig:17
 msgid "Positive"
-msgstr "إيجابية"
+msgstr "الإيجابية"
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:74
 #: modules/johncms/profile/templates/public/karma-vote.twig:21
@@ -542,7 +542,7 @@ msgstr "الحساب والأمان"
 #: modules/johncms/profile/templates/public/account.twig:58
 #: modules/johncms/profile/templates/public/view.twig:135
 msgid "Registered"
-msgstr "تم التسجيل"
+msgstr "تاريخ التسجيل"
 
 #: modules/johncms/profile/templates/public/account.twig:79
 msgid "Unread messages"
@@ -592,7 +592,7 @@ msgstr "مسح السجل"
 
 #: modules/johncms/profile/templates/public/ban.twig:17
 msgid "Ban:"
-msgstr "الحظر"
+msgstr "الحظر:"
 
 #: modules/johncms/profile/templates/public/ban.twig:19
 msgid "Ban type"
@@ -608,15 +608,15 @@ msgstr "المدة"
 
 #: modules/johncms/profile/templates/public/ban.twig:58
 msgid "Minutes (60 max.)"
-msgstr "دقيقة (60 كحد أقصى)."
+msgstr "الدقائق (60 كحد أقصى)"
 
 #: modules/johncms/profile/templates/public/ban.twig:62
 msgid "Hours (24 max.)"
-msgstr "ساعات (24 كحد أقصى)."
+msgstr "الساعات (24 كحد أقصى)"
 
 #: modules/johncms/profile/templates/public/ban.twig:67
 msgid "Days (30 max.)"
-msgstr "يوما (30 كحد أقصى.)"
+msgstr "الأيام (30 كحد أقصى)"
 
 #: modules/johncms/profile/templates/public/ban.twig:78
 msgid "Reason"
@@ -717,7 +717,7 @@ msgstr "تاريخ الميلاد (d.m.y)"
 
 #: modules/johncms/profile/templates/public/edit.twig:140
 msgid "Day"
-msgstr "اليوم"
+msgstr "يوم"
 
 #: modules/johncms/profile/templates/public/edit.twig:146
 msgid "Month"
@@ -769,7 +769,7 @@ msgstr "إظهار في الملف الشخصي"
 
 #: modules/johncms/profile/templates/public/edit.twig:209
 msgid "Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account."
-msgstr "تحذير! كتابة البريد الإلكتروني الخاص بك بشكل صحيح. سيتم إرسال كلمة المرور الخاصة بك إلى عنوان البريد الإلكتروني في سجل لهذا الحساب."
+msgstr "تنبيه! أدخل بريدك الإلكتروني بشكل صحيح. سيتم إرسال كلمة المرور إلى عنوان البريد الإلكتروني المسجل لهذا الحساب."
 
 #: modules/johncms/profile/templates/public/edit.twig:212
 #: modules/johncms/profile/templates/public/edit.twig:218
@@ -797,7 +797,7 @@ msgstr "منع التصويت في كارما"
 
 #: modules/johncms/profile/templates/public/edit.twig:250
 msgid "Reset User options to default"
-msgstr "إعادة تعيين خيارات المستخدم الافتراضية"
+msgstr "إعادة إعدادات المستخدم إلى الوضع الافتراضي"
 
 #: modules/johncms/profile/templates/public/edit.twig:254
 msgid "Select gender"
@@ -1043,7 +1043,7 @@ msgstr "متصل الآن"
 #: modules/johncms/profile/templates/public/view.twig:52
 #: modules/johncms/profile/templates/public/view.twig:287
 msgid "Last visit"
-msgstr "آخر زيارة:"
+msgstr "آخر زيارة"
 
 #: modules/johncms/profile/templates/public/view.twig:57
 msgid "User is banned"
@@ -1103,7 +1103,7 @@ msgstr "تعديل الملف الشخصي"
 
 #: modules/johncms/profile/templates/public/view.twig:94
 msgid "Write"
-msgstr "اكتب"
+msgstr "كتابة"
 
 #: modules/johncms/profile/templates/public/view.twig:99
 msgid "Actions"
@@ -1116,7 +1116,7 @@ msgstr "المعلومات"
 
 #: modules/johncms/profile/templates/public/view.twig:140
 msgid "Registration confirmed"
-msgstr "التسجيل أكتمل"
+msgstr "أكّد التسجيل"
 
 #: modules/johncms/profile/templates/public/view.twig:142
 msgid "Free registration"
@@ -1146,7 +1146,7 @@ msgstr "غير محدد"
 
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "hidden"
-msgstr "أُخْفِيَتْ"
+msgstr "مخفي"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Expand"

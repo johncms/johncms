@@ -167,7 +167,7 @@ msgstr "يوجد حقل بهذا الرمز بالفعل"
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:131
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:127
 msgid "Changes saved"
-msgstr "حفظ التغييرات"
+msgstr "تم حفظ التغييرات"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:217
@@ -793,7 +793,7 @@ msgstr "الحد الأدنى للمشاهدات"
 #: modules/johncms/collections/templates/admin/collection/form.twig:100
 #: modules/johncms/collections/templates/admin/item-form.twig:127
 msgid "Order"
-msgstr "طلب"
+msgstr "الترتيب"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:35
 #: modules/johncms/collections/templates/admin/collection/form.twig:28
@@ -2046,7 +2046,7 @@ msgstr "نشر"
 
 #: modules/johncms/collections/templates/admin/items.twig:59
 msgid "Hide"
-msgstr "اخفي"
+msgstr "إخفاء"
 
 #: modules/johncms/collections/templates/admin/items.twig:62
 msgid "Move to"

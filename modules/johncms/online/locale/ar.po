@@ -114,11 +114,11 @@ msgstr "طلبات الصفحات ووكلاء المستخدم المختلفو
 #: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
-msgstr[0] "%s طلبات خلال 5 دقائق"
+msgstr[0] "%s طلب خلال 5 دقائق"
 msgstr[1] "%s طلب خلال 5 دقائق"
-msgstr[2] "طلبان (%s) خلال 5 دقائق"
+msgstr[2] "%s طلب خلال 5 دقائق"
 msgstr[3] "%s طلبات خلال 5 دقائق"
-msgstr[4] "%s طلبا خلال 5 دقائق"
+msgstr[4] "%s طلبًا خلال 5 دقائق"
 msgstr[5] "%s طلب خلال 5 دقائق"
 
 #: modules/johncms/online/templates/public/ip.twig:23

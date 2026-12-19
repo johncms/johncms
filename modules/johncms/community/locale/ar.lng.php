@@ -6,7 +6,7 @@
     '' => 
     array (
       'Community' => 'المجتمع',
-      'Administration' => 'الإدارة العليا',
+      'Administration' => 'الإدارة',
       'Birthdays' => 'أعياد الميلاد',
       'Users' => 'المستخدمون',
       'User Search' => 'بحث عن مستخدم',
@@ -14,7 +14,7 @@
       'Open the lists of the community' => 'عرض قوائم المجتمع',
       'Nickname' => 'الكنية',
       'Invalid length' => 'الطول غير صالح',
-      'Forum' => 'منتديات',
+      'Forum' => 'المنتدى',
       'Guestbook' => 'سجل الزوار',
       'Comments' => 'التعليقات',
       'Karma' => 'كارما',

@@ -17,16 +17,16 @@ msgstr ""
 #: config/places.global.php:19
 #: system/src/Users/Bans/BanKind.php:34
 msgid "Forum"
-msgstr "منتديات"
+msgstr "المنتدى"
 
 #: config/notifications.global.php:37
 msgid "New reply on the forum"
-msgstr "رد جديد على المنتدى"
+msgstr "رد جديد في المنتدى"
 
 #: config/notifications.global.php:46
 #, php-format
 msgid "<a href=\"%s\">User <b>%s</b> responded to your message in the topic %s</a>"
-msgstr "<a href=\"%s\">المستخدم <b>%s</b> ردت على رسالتك في الموضوع %s</a>"
+msgstr "<a href=\"%s\">ردّ المستخدم <b>%s</b> على رسالتك في الموضوع %s</a>"
 
 #: config/notifications.global.php:54
 #: system/src/Comments/CommentWordingDTO.php:57
@@ -169,7 +169,7 @@ msgstr "تصويت جديد في كارما"
 
 #: config/notifications.global.php:168
 msgid "User <b>#user_name#</b> voted in <a href=\"#karma_url#\">your karma</a>."
-msgstr "المستخدم <b>#user_name#</b> صوت في <a href=\"#karma_url#\">karma الخاص بك</a>."
+msgstr "صوّت المستخدم <b>#user_name#</b> في <a href=\"#karma_url#\">كارما الخاصة بك</a>."
 
 #: config/places.global.php:12
 msgid "On the Homepage"
@@ -177,7 +177,7 @@ msgstr "على الصفحة الرئيسية"
 
 #: config/places.global.php:15
 msgid "Watching the photo album"
-msgstr "مشاهدة ألبوم الصورة"
+msgstr "يشاهد ألبوم الصور"
 
 #: config/places.global.php:16
 #: system/src/Auth/Authorization/CorePermissions.php:116
@@ -194,7 +194,7 @@ msgstr "التنزيلات"
 
 #: config/places.global.php:21
 msgid "Reading the FAQ"
-msgstr "قراءة الأسئلة الشائعة"
+msgstr "يقرأ الأسئلة الشائعة"
 
 #: config/places.global.php:22
 #: system/src/Users/Bans/BanKind.php:36
@@ -216,7 +216,7 @@ msgstr "المراسلات الشخصية"
 
 #: config/places.global.php:25
 msgid "Reading the news"
-msgstr "قراءة الأخبار"
+msgstr "يقرأ الأخبار"
 
 #: config/places.global.php:26
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:14
@@ -225,7 +225,7 @@ msgstr "الملف الشخصي"
 
 #: config/places.global.php:27
 msgid "Redirect on external link to another site"
-msgstr "إعادة توجيه على الرابط الخارجي إلى موقع آخر"
+msgstr "ينتقل عبر رابط خارجي إلى موقع آخر"
 
 #: config/places.global.php:28
 msgid "Registered on the site"
@@ -367,15 +367,15 @@ msgstr "مشرف المنتدى"
 
 #: system/src/Auth/Authorization/SystemRole.php:106
 msgid "Download moderator"
-msgstr "تحميل مشرف"
+msgstr "مشرف التنزيلات"
 
 #: system/src/Auth/Authorization/SystemRole.php:107
 msgid "Library moderator"
-msgstr "مكتبة مشرف"
+msgstr "مشرف المكتبة"
 
 #: system/src/Auth/Authorization/SystemRole.php:108
 msgid "Super moderator"
-msgstr "المشرف الممتاز"
+msgstr "كبير المشرفين"
 
 #: system/src/Auth/Authorization/SystemRole.php:109
 #: themes/default/templates/components/style-guide/examples/user-row.twig:6
@@ -819,7 +819,7 @@ msgstr "يجب أن يطابق إصدار PHP الشرط %s."
 #: system/src/Checker/Checks/PhpRequirementsCheck.php:55
 #, php-format
 msgid "The PHP extension %s must be installed and enabled for the web server."
-msgstr "يجب تثبيت امتداد PHP ‏%s وتفعيله لخادم الويب."
+msgstr "يجب تثبيت امتداد PHP %s وتفعيله لخادم الويب."
 
 #: system/src/Checker/Checks/StorageCheck.php:26
 msgid "Storage read and write"
@@ -897,7 +897,7 @@ msgstr "يرجى الانتظار %d ثانية قبل الكتابة مجددً
 
 #: system/src/Comments/Application/CommentsService.php:293
 msgid "Message already exists"
-msgstr "الرسالة موجوده بالفعل"
+msgstr "الرسالة موجودة بالفعل"
 
 #: system/src/Comments/Application/CommentsService.php:463
 #, php-format
@@ -1184,7 +1184,7 @@ msgstr "خطأ 404: الصفحة غير موجودة"
 
 #: system/src/Http/ExceptionResponseFactory.php:69
 msgid "You are looking for something that doesn't exist or may have moved"
-msgstr "أنت تبحث عن شيء غير موجود أو قد يكون قد نقل"
+msgstr "الصفحة التي تبحث عنها غير موجودة أو ربما تم نقلها"
 
 #: system/src/Http/ExceptionResponseFactory.php:97
 msgid "The session has expired"
@@ -1247,7 +1247,7 @@ msgstr[5] "يمكن الإشارة إلى %d مستخدم كحد أقصى في �
 #: themes/default/templates/pages/errors/403.twig:19
 #: themes/default/templates/pages/errors/409.twig:14
 msgid "Home"
-msgstr "الصفحة الرّئيسية"
+msgstr "الصفحة الرئيسية"
 
 #: system/src/Reactions/Application/ReactionAccess.php:43
 msgid "Sign in to react."
@@ -1280,7 +1280,7 @@ msgstr "الحيوانات"
 
 #: system/src/Smilies/SmileyCategories.php:17
 msgid "Brawl, Weapons"
-msgstr "شجار، الأسلحة"
+msgstr "الشجار والأسلحة"
 
 #: system/src/Smilies/SmileyCategories.php:18
 msgid "Emotions"
@@ -1292,15 +1292,15 @@ msgstr "زهور"
 
 #: system/src/Smilies/SmileyCategories.php:20
 msgid "Food, Alcohol"
-msgstr "الغذاء والكحول (لا ينصح به)"
+msgstr "الطعام والكحول"
 
 #: system/src/Smilies/SmileyCategories.php:21
 msgid "Gestures"
-msgstr "الحركات"
+msgstr "الإيماءات"
 
 #: system/src/Smilies/SmileyCategories.php:22
 msgid "Holidays"
-msgstr "الاجازات"
+msgstr "الأعياد"
 
 #: system/src/Smilies/SmileyCategories.php:23
 msgid "Love"
@@ -1332,7 +1332,7 @@ msgstr "بسيطة"
 
 #: system/src/Smilies/SmileyPicker.php:72
 msgid "For administration"
-msgstr "الإدارة"
+msgstr "للإدارة"
 
 #: system/src/System/i18n/LanguageName.php:71
 msgid "Simplified Chinese"
@@ -1344,15 +1344,15 @@ msgstr "الصينية التقليدية"
 
 #: system/src/Users/Bans/BanDurationUnit.php:42
 msgid "Minutes (60 max.)"
-msgstr "دقيقة (60 كحد أقصى)."
+msgstr "الدقائق (60 كحد أقصى)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:43
 msgid "Hours (24 max.)"
-msgstr "ساعات (24 كحد أقصى)."
+msgstr "الساعات (24 كحد أقصى)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:44
 msgid "Days (30 max.)"
-msgstr "يوما (30 كحد أقصى.)"
+msgstr "الأيام (30 كحد أقصى)"
 
 #: system/src/Users/Bans/BanDurationUnit.php:45
 msgid "Till cancel"
@@ -1360,7 +1360,7 @@ msgstr "حتى رفع الحظر"
 
 #: system/src/Users/Bans/BanKind.php:31
 msgid "Full block"
-msgstr "حظر دائم"
+msgstr "حظر كامل"
 
 #: system/src/Users/Bans/BanKind.php:32
 msgid "Private messages"
@@ -1372,11 +1372,11 @@ msgstr "لم يتم تحديد السبب"
 
 #: system/src/Users/Bans/BanManager.php:61
 msgid "There is no required data"
-msgstr "لا توجد أي بيانات مطلوبة"
+msgstr "البيانات المطلوبة غير موجودة"
 
 #: system/src/Users/Bans/BanManager.php:65
 msgid "You have no rights to ban in this section"
-msgstr "لديك أية حقوق لحظر في هذا للقسم"
+msgstr "ليس لديك صلاحية الحظر في هذا القسم"
 
 #: system/src/Users/Bans/BanManager.php:69
 #: modules/johncms/admin/src/Application/Controllers/Users/UserBansController.php:183
@@ -1397,11 +1397,11 @@ msgstr "الحظر غير فعال"
 
 #: system/src/Users/Gender.php:27
 msgid "Man"
-msgstr "رجل"
+msgstr "ذكر"
 
 #: system/src/Users/Gender.php:28
 msgid "Woman"
-msgstr "امرأة"
+msgstr "أنثى"
 
 #: system/src/Users/LoginName.php:58
 msgid "The nickname needs at least one letter or digit"
@@ -1414,17 +1414,17 @@ msgstr "مكان ما على الموقع"
 #: system/src/Utils/DurationFormatter.php:27
 msgid "Day"
 msgid_plural "Days"
-msgstr[0] "ايام"
-msgstr[1] "اليوم"
-msgstr[2] "ايام"
-msgstr[3] "ايام"
-msgstr[4] "ايام"
-msgstr[5] "ايام"
+msgstr[0] "يوم"
+msgstr[1] "يوم"
+msgstr[2] "يوم"
+msgstr[3] "أيام"
+msgstr[4] "يومًا"
+msgstr[5] "يوم"
 
 #: system/src/Validator/RuleCompiler.php:76
 #: system/src/Validator/RuleFactories/NotEmptyRuleFactory.php:24
 msgid "Value is required and can't be empty"
-msgstr "القيمة مطلوبة ولا يمكن أن تكون فارغاً"
+msgstr "القيمة مطلوبة ولا يمكن أن تكون فارغة"
 
 #: system/src/Validator/RuleFactories/BetweenRuleFactory.php:29
 msgid "The input is not between '%min%' and '%max%', inclusively"
@@ -1432,7 +1432,7 @@ msgstr "يجب أن تكون القيمة بين '%min%' و'%max%'، بما في
 
 #: system/src/Validator/RuleFactories/EmailAddressRuleFactory.php:32
 msgid "The input is not a valid email address. Use the basic format local-part@hostname"
-msgstr "إن لم يكن إدخال عنوان بريد إلكتروني صالح. استخدام الشكل الأساسي المحلية جزءا@المضيف"
+msgstr "القيمة المدخلة ليست عنوان بريد إلكتروني صالحًا. استخدم الصيغة الأساسية local-part@hostname"
 
 #: system/src/Validator/RuleFactories/IdenticalRuleFactory.php:28
 msgid "The two given tokens do not match"
@@ -1442,7 +1442,7 @@ msgstr "الرمزان المدخلان غير متطابقين"
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:33
 #: system/src/Validator/RuleFactories/WebAddressRuleFactory.php:31
 msgid "Invalid type given. String expected"
-msgstr "غير صالح نوع معين. سلسلة المتوقع"
+msgstr "النوع غير صالح، المطلوب نص"
 
 #: system/src/Validator/RuleFactories/PatternRuleFactory.php:32
 msgid "The input does not match the expected format"
@@ -1451,7 +1451,7 @@ msgstr "لا تطابق القيمة المدخلة التنسيق المطلو�
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:37
 #, php-format
 msgid "The input is less than %min% characters long"
-msgstr "مدخلات أقل من %min% حرفا"
+msgstr "يجب ألا يقل طول القيمة المدخلة عن %min% حرف"
 
 #: system/src/Validator/RuleFactories/StringLengthRuleFactory.php:38
 #, php-format
@@ -1469,24 +1469,24 @@ msgstr "لديك حظر"
 #: system/src/Validator/Rules/Flood.php:28
 #, php-format
 msgid "You cannot add the message so often. Please, wait %value% seconds."
-msgstr "لا يمكنك إضافة الرسالة حتى غالباً. الرجاء الانتظار %value% ثانية."
+msgstr "لا يمكنك إضافة الرسائل بهذه السرعة. يرجى الانتظار %value% ثانية."
 
 #: system/src/Validator/Rules/InArray.php:36
 msgid "The input was not found in the haystack"
-msgstr "لم يتم العثور على الكائن في النظام الخاص بك"
+msgstr "القيمة المدخلة غير موجودة في القائمة"
 
 #: system/src/Validator/Rules/ModelExists.php:34
 msgid "No record matching the input was found"
-msgstr "سجل مطابقة المدخلات وجد"
+msgstr "لم يتم العثور على سجل مطابق للقيمة المدخلة"
 
 #: system/src/Validator/Rules/ModelNotExists.php:34
 msgid "A record matching the input was found"
-msgstr "سجل مطابقة المدخلات وجد"
+msgstr "تم العثور على سجل مطابق للقيمة المدخلة"
 
 #: system/src/Validator/Rules/MxRecord.php:29
 #, php-format
 msgid "'%hostname%' does not appear to have any valid MX or A records for the email address"
-msgstr "'%hostname%' لا يبدو أن لديها أي صالحة MX أو سجلات البريد الإلكتروني"
+msgstr "لا يبدو أن لدى '%hostname%' سجلات MX أو A صالحة لعنوان البريد الإلكتروني"
 
 #: themes/default/templates/admin/components/topbar.twig:9
 #: themes/default/templates/admin/components/topbar.twig:54
@@ -1522,7 +1522,7 @@ msgstr "الإشعارات"
 #: modules/johncms/admin/templates/logout-dialog.twig:12
 #: modules/johncms/profile/templates/public/account.twig:93
 msgid "Exit"
-msgstr "انهاء"
+msgstr "تسجيل الخروج"
 
 #: themes/default/templates/admin/components/ui/editor.twig:16
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:18
@@ -1608,7 +1608,7 @@ msgstr "عدّله %s، %s"
 
 #: themes/default/templates/components/comments/comment.twig:28
 msgid "Edited"
-msgstr "تحرير:"
+msgstr "تم التعديل"
 
 #: themes/default/templates/components/comments/comment.twig:36
 #: themes/default/templates/components/comments/discussion.twig:48
@@ -1659,7 +1659,7 @@ msgstr "إرسال"
 #: themes/default/templates/emails/confirm-email-change.twig:22
 #: themes/default/templates/emails/registration.twig:27
 msgid "Confirm"
-msgstr "تأكيد؟"
+msgstr "تأكيد"
 
 #: themes/default/templates/components/confirm-dialog.twig:21
 #: themes/default/templates/pages/comment-edit.twig:41
@@ -1668,7 +1668,7 @@ msgstr "إلغاء"
 
 #: themes/default/templates/components/debug.twig:18
 msgid "Sql query log"
-msgstr "سجل استعلام Sql"
+msgstr "سجل استعلامات SQL"
 
 #: themes/default/templates/components/debug.twig:27
 msgid "Query"
@@ -1676,7 +1676,7 @@ msgstr "الاستعلام"
 
 #: themes/default/templates/components/debug.twig:28
 msgid "Bindings"
-msgstr "الرموز"
+msgstr "القيم المربوطة"
 
 #: themes/default/templates/components/debug.twig:29
 msgid "Time"
@@ -1932,7 +1932,7 @@ msgstr "معلومات إضافية"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:3
 msgid "Do you really want to delete?"
-msgstr "هل ترغب بالحذف ؟"
+msgstr "هل تريد الحذف؟"
 
 #: themes/default/templates/components/style-guide/examples/confirm.twig:8
 msgid "Which messages to clear?"
@@ -1994,7 +1994,7 @@ msgstr "حسب الاسم"
 
 #: themes/default/templates/components/style-guide/examples/controls.twig:14
 msgid "Up"
-msgstr "فوق"
+msgstr "لأعلى"
 
 #: themes/default/templates/components/style-guide/examples/forms.twig:5
 msgid "A short name displayed on the site."
@@ -2093,7 +2093,7 @@ msgstr "تغيير عنوان البريد الإلكتروني"
 #: themes/default/templates/emails/restore-password.twig:12
 #: themes/default/templates/emails/restore-password.txt.twig:12
 msgid "Hello, %s!"
-msgstr "مرحبًا، %s"
+msgstr "مرحبًا، %s!"
 
 #: themes/default/templates/emails/changed-email-notification.twig:14
 #: themes/default/templates/emails/changed-email-notification.txt.twig:14
@@ -2110,7 +2110,7 @@ msgstr "عنوان البريد الإلكتروني الجديد:"
 #: themes/default/templates/emails/changed-email-notification.twig:20
 #: themes/default/templates/emails/changed-email-notification.txt.twig:18
 msgid "If you have not started the procedure for changing email, please contact us in any way convenient for you."
-msgstr "إذا لم تكن قد بدأت إجراءات تغيير البريد الإلكتروني, يرجى الاتصال بنا في أي وسيلة مريحة بالنسبة لك."
+msgstr "إذا لم تكن قد بدأت إجراءات تغيير البريد الإلكتروني، يرجى التواصل معنا بأي وسيلة تناسبك."
 
 #: themes/default/templates/emails/confirm-email-change.twig:9
 #: themes/default/templates/emails/confirm-email-change.txt.twig:9
@@ -2167,14 +2167,14 @@ msgstr "لقد قمت بالتسجيل بنجاح على موقع <a href=\"%s\"
 #: themes/default/templates/emails/restore-password-complete.twig:18
 #: themes/default/templates/emails/restore-password-complete.txt.twig:17
 msgid "Your login:"
-msgstr "تسجيل الدخول الخاص بك:"
+msgstr "اسم المستخدم:"
 
 #: themes/default/templates/emails/registration.twig:19
 #: themes/default/templates/emails/registration.txt.twig:18
 #: themes/default/templates/emails/restore-password-complete.twig:19
 #: themes/default/templates/emails/restore-password-complete.txt.twig:18
 msgid "Your password:"
-msgstr "كلمة المرور الخاصة بك"
+msgstr "كلمة المرور:"
 
 #: themes/default/templates/emails/registration.twig:19
 #: themes/default/templates/emails/registration.txt.twig:18
@@ -2211,7 +2211,7 @@ msgstr "بعد تسجيل الدخول، يمكنك تغيير كلمة المر
 #: themes/default/templates/emails/restore-password.twig:14
 #: themes/default/templates/emails/restore-password.txt.twig:14
 msgid "You start process of password recovery on the <a href=\"%s\">%s</a> website"
-msgstr "البدء في عملية استعادة كلمة السر على <a href=\"%s\">%s</a> الموقع"
+msgstr "لقد بدأت عملية استعادة كلمة المرور على موقع <a href=\"%s\">%s</a>"
 
 #: themes/default/templates/emails/restore-password.twig:17
 #: themes/default/templates/emails/restore-password.txt.twig:16
@@ -2225,7 +2225,7 @@ msgstr "استعادة"
 #: themes/default/templates/emails/restore-password.twig:25
 #: themes/default/templates/emails/restore-password.txt.twig:20
 msgid "Link valid for 1 hour"
-msgstr "رابط صالح لمدة 1 ساعة"
+msgstr "الرابط صالح لمدة ساعة واحدة"
 
 #: themes/default/templates/emails/restore-password.twig:27
 #: themes/default/templates/emails/restore-password.txt.twig:22

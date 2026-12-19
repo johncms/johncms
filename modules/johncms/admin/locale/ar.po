@@ -23,7 +23,7 @@ msgstr ""
 #: modules/johncms/admin/src/Application/Services/AdminPermissions.php:35
 #: modules/johncms/admin/templates/style-guide/examples/breadcrumbs.twig:5
 msgid "Admin Panel"
-msgstr "لوحة الادارة"
+msgstr "لوحة الإدارة"
 
 #: themes/default/templates/admin/components/pending-migrations.twig:12
 msgid "The system update is not complete"
@@ -175,7 +175,7 @@ msgstr "تنظيف قاعدة البيانات"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:48
 msgid "Antiflood"
-msgstr "أنتيفلود"
+msgstr "مكافحة الإغراق"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:49
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:72
@@ -191,14 +191,14 @@ msgstr "كارما"
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:120
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModulesController.php:228
 msgid "Modules"
-msgstr "الإضافات"
+msgstr "الوحدات"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:56
 #: modules/johncms/admin/templates/user/view.twig:53
 #: modules/johncms/admin/templates/users-cleanup.twig:29
 #: modules/johncms/admin/templates/users/delete-dialog.twig:47
 msgid "Forum"
-msgstr "منتديات"
+msgstr "المنتدى"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:57
 msgid "Collections"
@@ -211,7 +211,7 @@ msgstr "المجموعات"
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:352
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:431
 msgid "Advertisement"
-msgstr "الاعلانات"
+msgstr "الإعلانات"
 
 #: themes/default/templates/admin/components/sidebar-admin-menu.twig:59
 msgid "Consents"
@@ -527,7 +527,7 @@ msgstr "لوحة التحكم"
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:71
 #: modules/johncms/admin/templates/ip-search.twig:31
 msgid "Search IP"
-msgstr "البحث IP"
+msgstr "البحث عن IP"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:93
 msgid "Actual IP"
@@ -535,7 +535,7 @@ msgstr "IP الفعلي"
 
 #: modules/johncms/admin/src/Application/Controllers/Ip/IpSearchController.php:94
 msgid "IP history"
-msgstr "سجل ip"
+msgstr "سجل IP"
 
 #: modules/johncms/admin/src/Application/Controllers/Languages/LanguagesController.php:40
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:36
@@ -557,7 +557,7 @@ msgstr "خطأ: تعذرت الكتابة في الملف `system.local.php`"
 #: modules/johncms/admin/src/Application/Controllers/Settings/SystemSettingsController.php:61
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:55
 msgid "Settings are saved successfully"
-msgstr "تم حفظ الاعدادات بنجاح"
+msgstr "تم حفظ الإعدادات بنجاح"
 
 #: modules/johncms/admin/src/Application/Controllers/Modules/ModuleUploadController.php:45
 #: modules/johncms/admin/templates/modules.twig:19
@@ -638,7 +638,7 @@ msgstr "تم تغيير الرابط بنجاح"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:104
 msgid "Link successfully added"
-msgstr "تم اضافة الرابط بنجاح"
+msgstr "تمت إضافة الرابط بنجاح"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:127
 msgid "The link is shown"
@@ -669,11 +669,11 @@ msgstr "تم حذف الرابط"
 #: modules/johncms/admin/templates/ad-clear-dialog.twig:10
 #: modules/johncms/admin/templates/ads.twig:22
 msgid "Delete inactive links"
-msgstr "حدف الروابط غير النشطه"
+msgstr "حذف الروابط غير النشطة"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:194
 msgid "Are you sure you want to delete all inactive links?"
-msgstr "هل أنت متأكد من أنك تريد حذف كافة الارتباطات غير نشط؟"
+msgstr "هل تريد حذف جميع الروابط غير النشطة؟"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:214
 msgid "Inactive links deleted"
@@ -695,7 +695,7 @@ msgstr "تحرير رابط"
 #: modules/johncms/admin/templates/ads.twig:26
 #: modules/johncms/admin/templates/ads.twig:46
 msgid "Add link"
-msgstr "اضافة رابط"
+msgstr "إضافة رابط"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:373
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:89
@@ -764,7 +764,7 @@ msgstr "العرض في الصفحة الرئيسية وجميع الصفحات 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "Only on Homepage"
-msgstr "فقط على الصفحه الرئيسيه"
+msgstr "في الصفحة الرئيسية فقط"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:399
 msgid "Show on the homepage only."
@@ -773,7 +773,7 @@ msgstr "العرض في الصفحة الرئيسية فقط."
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 #: modules/johncms/admin/src/Application/Services/AdRowMapper.php:81
 msgid "On all, except Homepage"
-msgstr "على كل شئ عدا الصفحه الرئيسية"
+msgstr "في كل الصفحات عدا الصفحة الرئيسية"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AdsController.php:400
 msgid "Show on every page except the homepage."
@@ -781,13 +781,13 @@ msgstr "العرض في جميع الصفحات عدا الصفحة الرئيس
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:56
 msgid "Antiflood Settings"
-msgstr "إعدادات أنتيفلود"
+msgstr "إعدادات مكافحة الإغراق"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 #: modules/johncms/admin/templates/antiflood.twig:53
 #: modules/johncms/admin/templates/user/edit.twig:57
 msgid "Day"
-msgstr "اليوم"
+msgstr "نهاري"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:80
 msgid "The day delay applies all the time."
@@ -796,7 +796,7 @@ msgstr "تُطبّق مهلة النهار طوال الوقت."
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 #: modules/johncms/admin/templates/antiflood.twig:54
 msgid "Night"
-msgstr "ليلة"
+msgstr "ليلي"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:81
 msgid "The night delay applies all the time."
@@ -804,7 +804,7 @@ msgstr "تُطبّق مهلة الليل طوال الوقت."
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:84
 msgid "Day / Night"
-msgstr "اليوم / الليل"
+msgstr "نهاري / ليلي"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:85
 msgid "The day delay applies in the hours of the day set below, the night one the rest of the time."
@@ -812,7 +812,7 @@ msgstr "تُطبّق مهلة النهار في ساعات النهار المح
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:89
 msgid "Adaptive"
-msgstr "التكيف"
+msgstr "تكيفي"
 
 #: modules/johncms/admin/src/Application/Controllers/Settings/AntifloodSettingsController.php:90
 msgid "The day delay applies while somebody of the staff is on the site, the night one when nobody is."
@@ -1036,7 +1036,7 @@ msgstr "العفو"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:58
 msgid "Amnesty has been successful"
-msgstr "العفو نجحت"
+msgstr "تم العفو بنجاح"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/AmnestyController.php:59
 msgid "Every ban in force was lifted, except those given until lifted"
@@ -1071,23 +1071,23 @@ msgstr "المستخدم غير موجود"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/DeleteUserController.php:103
 msgid "You cannot delete higher administration"
-msgstr "لا يمكنك حذف الإدارة العليا"
+msgstr "لا يمكنك حذف مستخدم أعلى منك رتبة"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:71
 #: modules/johncms/admin/templates/karma.twig:82
 #: modules/johncms/admin/templates/karma.twig:87
 #: modules/johncms/admin/templates/karma/clear-dialog.twig:10
 msgid "Clear Karma"
-msgstr "مسح الاعجاب"
+msgstr "مسح كارما"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/KarmaController.php:86
 msgid "Karma is cleared"
-msgstr "يتم مسح المعجبين"
+msgstr "تم مسح كارما"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:50
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:69
 msgid "Registration is confirmed"
-msgstr "تأكيد التسجيل"
+msgstr "تم تأكيد التسجيل"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:60
 msgid "The e-mail is confirmed"
@@ -1127,11 +1127,11 @@ msgstr[5] "حُذف نهائيًا %d حساب بانتظار الموافقة."
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:116
 #: modules/johncms/admin/templates/users/tabs.twig:22
 msgid "Delete all"
-msgstr "حذف جميع"
+msgstr "حذف الكل"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:123
 msgid "All unconfirmed registrations were removed"
-msgstr "تم إزالة كافة التسجيلات غير مؤكدة"
+msgstr "تم حذف جميع التسجيلات غير المؤكدة"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:134
 msgid "Nobody from this address is waiting for approval"
@@ -1154,7 +1154,7 @@ msgstr[5] "حُذف نهائيًا %1$d حساب بانتظار الموافقة
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:160
 msgid "All unconfirmed registrations with selected IP were deleted"
-msgstr "تم حذف كافة تسجيلات غير مؤكدة مع IP المحدد"
+msgstr "تم حذف جميع التسجيلات غير المؤكدة من عنوان IP المحدد"
 
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:188
 msgid "Nothing to delete"
@@ -1377,7 +1377,7 @@ msgstr "عناوين يُشتبه في استخدامها لتخمين كلما�
 #: modules/johncms/admin/src/Application/Dashboard/PendingRegistrationsAttentionProvider.php:34
 #: modules/johncms/admin/src/Application/Notifications/PendingRegistrationsNotificationProvider.php:33
 msgid "Users on registration"
-msgstr "المستخدمون عند التسجيل"
+msgstr "المستخدمون بانتظار تأكيد التسجيل"
 
 #: modules/johncms/admin/src/Application/Dashboard/ServerAttentionProvider.php:44
 msgid "The task scheduler (cron) has never run"
@@ -1562,11 +1562,11 @@ msgstr "IP غير صالح"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:48
 msgid "First IP is entered incorrectly"
-msgstr "أولا IP يتم إدخالها بشكل غير صحيح"
+msgstr "عنوان IP الأول غير صحيح"
 
 #: modules/johncms/admin/src/Application/Services/IpRangeParser.php:56
 msgid "Second IP is entered incorrectly"
-msgstr "الثانية IP يتم إدخالها بشكل غير صحيح"
+msgstr "عنوان IP الثاني غير صحيح"
 
 #: modules/johncms/admin/src/Application/Services/ModuleRowMapper.php:31
 #: modules/johncms/admin/templates/modules-confirm-dialog.twig:63
@@ -1632,11 +1632,11 @@ msgstr "التصفح بحساب هذا المستخدم"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:94
 msgid "Remove IP"
-msgstr "إزالة الايبي"
+msgstr "إزالة IP"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:109
 msgid "Approve"
-msgstr "الموافقة على"
+msgstr "موافقة"
 
 #: modules/johncms/admin/src/Application/Services/UserActionsMapper.php:121
 msgid "Confirm the e-mail"
@@ -1804,7 +1804,7 @@ msgstr "الخدمة: %s"
 
 #: modules/johncms/admin/templates/ad-delete-dialog.twig:21
 msgid "Are you sure want to delete link?"
-msgstr "هل ترغب بالحذف؟"
+msgstr "هل تريد حذف الرابط؟"
 
 #: modules/johncms/admin/templates/ad-form.twig:48
 #: modules/johncms/admin/templates/ads.twig:54
@@ -1847,7 +1847,7 @@ msgstr "الحدود"
 
 #: modules/johncms/admin/templates/ad-form.twig:80
 msgid "Hits"
-msgstr "عدد الزيارات"
+msgstr "عدد النقرات"
 
 #: modules/johncms/admin/templates/ad-form.twig:82
 msgid "The link is hidden after this many clicks. 0 means no limit."
@@ -1855,7 +1855,7 @@ msgstr "يُخفى الرابط بعد هذا العدد من النقرات. ا
 
 #: modules/johncms/admin/templates/ad-form.twig:85
 msgid "Days"
-msgstr "ايام"
+msgstr "أيام"
 
 #: modules/johncms/admin/templates/ad-form.twig:87
 msgid "The link is hidden this many days after it was added. 0 means no limit."
@@ -1897,7 +1897,7 @@ msgstr "الصفحات"
 
 #: modules/johncms/admin/templates/ad-form.twig:136
 msgid "Styling links"
-msgstr "روابط التصميم"
+msgstr "تمييز الرابط"
 
 #: modules/johncms/admin/templates/ad-form.twig:138
 msgid "Bold"
@@ -2003,11 +2003,11 @@ msgstr "مخفي"
 
 #: modules/johncms/admin/templates/ads.twig:113
 msgid "Hide"
-msgstr "اخفي"
+msgstr "إخفاء"
 
 #: modules/johncms/admin/templates/ads.twig:115
 msgid "Show"
-msgstr "اظهار"
+msgstr "إظهار"
 
 #: modules/johncms/admin/templates/ads.twig:118
 msgid "Start over"
@@ -2029,11 +2029,11 @@ msgstr "وضع التشغيل"
 
 #: modules/johncms/admin/templates/antiflood.twig:49
 msgid "Time limit"
-msgstr "الوقت المحدد :"
+msgstr "المهلة الزمنية"
 
 #: modules/johncms/admin/templates/antiflood.twig:60
 msgid "seconds"
-msgstr "ثواني"
+msgstr "ثوانٍ"
 
 #: modules/johncms/admin/templates/antiflood.twig:62
 msgid "From %d to %d seconds"
@@ -2045,7 +2045,7 @@ msgstr "ينتظر أعضاء الفريق المسموح لهم بتجاوز ا
 
 #: modules/johncms/admin/templates/antiflood.twig:75
 msgid "Day mode"
-msgstr "الوضع اليوم"
+msgstr "الوضع النهاري"
 
 #: modules/johncms/admin/templates/antiflood.twig:76
 msgid "For the \"Day / Night\" mode"
@@ -2053,11 +2053,11 @@ msgstr "لوضع \"النهار / الليل\""
 
 #: modules/johncms/admin/templates/antiflood.twig:80
 msgid "Beginning of day"
-msgstr "بداية يوم"
+msgstr "بداية النهار"
 
 #: modules/johncms/admin/templates/antiflood.twig:81
 msgid "End of day"
-msgstr "نهاية اليوم"
+msgstr "نهاية النهار"
 
 #: modules/johncms/admin/templates/antiflood.twig:89
 msgid "From %d:00 to %d:00"
@@ -2118,7 +2118,7 @@ msgstr "الكنية أو المعرّف"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:18
 msgid "Unban all"
-msgstr "رفع الحظر كل"
+msgstr "رفع الحظر عن الجميع"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:19
 msgid "Every ban in force ends now, except those given until lifted. The history of violations stays."
@@ -2126,7 +2126,7 @@ msgstr "تُرفع الآن جميع حالات الحظر السارية باس
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:25
 msgid "Clear Ban database"
-msgstr "قاعدة الحظر واضحة"
+msgstr "مسح قاعدة الحظر"
 
 #: modules/johncms/admin/templates/bans/amnesty-dialog.twig:26
 msgid "Every ban ends and the history of violations is deleted for good. The karma the bans cost comes back."
@@ -2275,7 +2275,7 @@ msgstr "العرض"
 #: modules/johncms/admin/templates/counter-form.twig:84
 #: modules/johncms/admin/templates/dashboard/system.twig:73
 msgid "Enabled"
-msgstr "تمكين"
+msgstr "مفعّل"
 
 #: modules/johncms/admin/templates/counter-form.twig:88
 msgid "Load only after cookie consent"
@@ -2612,7 +2612,7 @@ msgstr "اتصل من هذا العنوان"
 #: modules/johncms/admin/templates/user/view.twig:43
 #: modules/johncms/admin/templates/users-cleanup.twig:28
 msgid "Last visit"
-msgstr "آخر زيارة:"
+msgstr "آخر زيارة"
 
 #: modules/johncms/admin/templates/ip-search/results.twig:65
 msgid "via"
@@ -2684,7 +2684,7 @@ msgstr "جهة الاتصال للإبلاغ عن إساءة الاستخدام"
 #: modules/johncms/admin/templates/users-cleanup.twig:27
 #: modules/johncms/online/templates/public/components/ip-details.twig:40
 msgid "Registered"
-msgstr "تم التسجيل"
+msgstr "تاريخ التسجيل"
 
 #: modules/johncms/admin/templates/ip-whois.twig:57
 #: modules/johncms/online/templates/public/components/ip-details.twig:41
@@ -2711,7 +2711,7 @@ msgstr "الإعدادات العامة"
 
 #: modules/johncms/admin/templates/karma.twig:37
 msgid "Switch module ON"
-msgstr "وحدة التبديل على"
+msgstr "تفعيل الوحدة"
 
 #: modules/johncms/admin/templates/karma.twig:38
 msgid "Switched off, the karma is neither shown in the profiles nor voted for."
@@ -3137,7 +3137,7 @@ msgstr "يحدد ترتيب الأدوار. لا يمكن وضع دور في م�
 #: modules/johncms/admin/templates/role-form.twig:82
 #: modules/johncms/admin/templates/roles.twig:31
 msgid "Permissions"
-msgstr "التراخيص"
+msgstr "الصلاحيات"
 
 #: modules/johncms/admin/templates/role-form.twig:90
 msgid "A role of this level is allowed everything, whatever is ticked, so the permissions are not shown for it. That is what keeps a site from locking itself out of its own admin panel."
@@ -3202,7 +3202,7 @@ msgstr "تُرسل رسائل الموقع من هذا العنوان، وتصل
 
 #: modules/johncms/admin/templates/settings.twig:67
 msgid "Site copyright"
-msgstr "الموقع حقوق الطبع والنشر"
+msgstr "حقوق النشر للموقع"
 
 #: modules/johncms/admin/templates/settings.twig:71
 msgid "Logo"
@@ -3309,7 +3309,7 @@ msgstr "الملفات"
 
 #: modules/johncms/admin/templates/settings.twig:176
 msgid "Max. file size"
-msgstr "حد. حجم الملف"
+msgstr "الحد الأقصى لحجم الملف"
 
 #: modules/johncms/admin/templates/settings.twig:182
 msgid "For what members upload: files in the downloads, photos in the albums, attachments in the forum."
@@ -3584,7 +3584,7 @@ msgstr "مسودة"
 
 #: modules/johncms/admin/templates/style-guide/examples/buttons-sizes.twig:10
 msgid "Add"
-msgstr "اضافة"
+msgstr "إضافة"
 
 #: modules/johncms/admin/templates/style-guide/examples/card.twig:12
 #: modules/johncms/admin/templates/style-guide/examples/type.twig:6
@@ -3608,7 +3608,7 @@ msgstr "البريد الإلكتروني"
 #: modules/johncms/admin/templates/user/view.twig:97
 #: modules/johncms/admin/templates/users/results.twig:47
 msgid "hidden"
-msgstr "أُخْفِيَتْ"
+msgstr "مخفي"
 
 #: modules/johncms/admin/templates/style-guide/examples/facts.twig:7
 #: modules/johncms/admin/templates/user/edit.twig:53
@@ -4079,7 +4079,7 @@ msgstr "إخفاء ما كتبه المستخدم أيضًا"
 
 #: modules/johncms/admin/templates/users/delete-dialog.twig:50
 msgid "All threads and posts created by the user go in the hidden state"
-msgstr "جميع المواضيع والمشاركات التي تم إنشاؤها بواسطة المستخدم الذهاب في الدولة الخفية"
+msgstr "ستصبح جميع المواضيع والمشاركات التي أنشأها المستخدم مخفية"
 
 #: modules/johncms/admin/templates/users/results.twig:58
 msgid "%d message"
@@ -4093,5 +4093,5 @@ msgstr[5] "%d رسالة"
 
 #: modules/johncms/admin/templates/users/tabs.twig:17
 msgid "Confirm all"
-msgstr "تاكيد الجميع"
+msgstr "تأكيد الجميع"
 

@@ -62,7 +62,7 @@ msgstr "بيانات خاطئة"
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:43
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:46
 msgid "The directory does not exist"
-msgstr "هذا الدليل غير موجود"
+msgstr "المجلد غير موجود"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:45
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
@@ -94,11 +94,11 @@ msgstr "صور جاهزة للاستخدام في الملف الشخصي"
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] "%s صور شخصية"
+msgstr[0] "%s صورة شخصية"
 msgstr[1] "%s صورة شخصية"
-msgstr[2] "صورتان شخصيتان (%s)"
+msgstr[2] "%s صورة شخصية"
 msgstr[3] "%s صور شخصية"
-msgstr[4] "%s صورة شخصية"
+msgstr[4] "%s صورةً شخصيةً"
 msgstr[5] "%s صورة شخصية"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:71
@@ -115,11 +115,11 @@ msgstr "ابتسامات للرسائل ومجموعة خاصة من المفض�
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] "%s ابتسامات"
+msgstr[0] "%s ابتسامة"
 msgstr[1] "%s ابتسامة"
-msgstr[2] "ابتسامتان (%s)"
+msgstr[2] "%s ابتسامة"
 msgstr[3] "%s ابتسامات"
-msgstr[4] "%s ابتسامة"
+msgstr[4] "%s ابتسامةً"
 msgstr[5] "%s ابتسامة"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
@@ -183,11 +183,11 @@ msgstr "يمكن اختيار صورة لاستخدامها في الملف ال
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] "%s مجموعات"
+msgstr[0] "%s مجموعة"
 msgstr[1] "%s مجموعة"
-msgstr[2] "مجموعتان (%s)"
+msgstr[2] "%s مجموعة"
 msgstr[3] "%s مجموعات"
-msgstr[4] "%s مجموعة"
+msgstr[4] "%s مجموعةً"
 msgstr[5] "%s مجموعة"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11

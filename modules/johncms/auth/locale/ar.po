@@ -113,7 +113,7 @@ msgstr "استعادة كلمة المرور"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:62
 msgid "Incorrect code"
-msgstr "رمز غير صحيح!"
+msgstr "رمز غير صحيح"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:84
 msgid "Check your e-mail for further information"
@@ -121,7 +121,7 @@ msgstr "يرجى مراجعة البريد الإلكتروني للاطلاع �
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:127
 msgid "Password successfully changed.<br>New password sent to your E-mail address."
-msgstr "تغيير كلمة المرور بنجاح. <br>كلمة المرور الجديدة أرسلت إلى عنوان البريد الإلكتروني الخاص بك."
+msgstr "تم تغيير كلمة المرور بنجاح.<br>أُرسلت كلمة المرور الجديدة إلى بريدك الإلكتروني."
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:129
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:24
@@ -328,7 +328,7 @@ msgstr "غير محدد"
 #: modules/johncms/auth/templates/public/registration.twig:111
 #: modules/johncms/auth/templates/public/registration.twig:119
 msgid "Your name"
-msgstr "اسمُك"
+msgstr "اسمك"
 
 #: modules/johncms/auth/templates/public/registration.twig:124
 msgid "Tell us a little about yourself"

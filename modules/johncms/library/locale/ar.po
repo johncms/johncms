@@ -50,7 +50,7 @@ msgstr "المكتبة"
 
 #: modules/johncms/library/src/Application/Controllers/ArticleController.php:78
 msgid "Articles do not exist"
-msgstr "لا توجد مواد"
+msgstr "لا توجد مقالات"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:63
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:78
@@ -59,7 +59,7 @@ msgstr "لا توجد مواد"
 #: modules/johncms/library/templates/public/articles.twig:58
 #: modules/johncms/library/templates/public/components/section-card.twig:29
 msgid "Write Article"
-msgstr "كتابة المقالة"
+msgstr "كتابة مقالة"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:65
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:44
@@ -86,11 +86,11 @@ msgstr "لم تقم بإدخال النص"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:142
 msgid "Invalid file format allowed * .txt"
-msgstr "تنسيق الملف غير صالح سمح * .txt"
+msgstr "تنسيق الملف غير صالح، المسموح * .txt"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:149
 msgid "The file is invalid encoding, preferably UTF-8"
-msgstr "الملف ترميز غير صحيحة، ويفضل UTF-8"
+msgstr "ترميز الملف غير صالح، يرجى استخدام UTF-8"
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:198
 msgid "The article is saved, but its cover could not be uploaded."
@@ -98,11 +98,11 @@ msgstr "تم حفظ المقالة، لكن تعذر رفع غلافها."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:205
 msgid "Thank you for what we have written. After checking moderated, your Article will be published in the library."
-msgstr "شكرا لك على ما كتبت. بعد التحقق من الادارة، سيتم نشر المادة الخاصة بك في المكتبة."
+msgstr "شكرًا لك على الكتابة إلينا. سيتم نشر مقالتك في المكتبة بعد أن يراجعها المشرف."
 
 #: modules/johncms/library/src/Application/Controllers/CreateArticleController.php:210
 msgid "Article added"
-msgstr "المادة المضافة"
+msgstr "تمت إضافة المقالة"
 
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:42
 #: modules/johncms/library/src/Application/Controllers/CreateSectionController.php:64
@@ -179,7 +179,7 @@ msgstr "اسم الكاتب"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:89
 msgid "Author last name"
-msgstr "اسم المؤلف الأخير"
+msgstr "اسم عائلة الكاتب"
 
 #: modules/johncms/library/src/Application/Controllers/DownloadArticleController.php:91
 msgid "Date"
@@ -190,7 +190,7 @@ msgstr "تاريخ"
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:127
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:128
 msgid "Edit Article"
-msgstr "تحرير المادة"
+msgstr "تعديل المقالة"
 
 #: modules/johncms/library/src/Application/Controllers/EditArticleController.php:98
 msgid "Choose a section of articles"
@@ -242,7 +242,7 @@ msgstr "مقالات جديدة"
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:103
 #: modules/johncms/library/templates/public/components/toolbar.twig:19
 msgid "Moderation Articles"
-msgstr "أدوات الإشراف"
+msgstr "مراجعة المقالات"
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:80
 #, php-format
@@ -251,7 +251,7 @@ msgstr "تم نشر المقالة \"%s\"."
 
 #: modules/johncms/library/src/Application/Controllers/PremodController.php:93
 msgid "All Articles added in database"
-msgstr "جميع المواد المضافة في قاعدة البيانات"
+msgstr "تمت إضافة جميع المقالات إلى قاعدة البيانات"
 
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/library/src/Application/Controllers/SearchController.php:74
@@ -272,7 +272,7 @@ msgstr "نتائج البحث عن: %s"
 
 #: modules/johncms/library/src/Application/Controllers/SectionController.php:54
 msgid "Section does not exist"
-msgstr "المقطع غير موجود"
+msgstr "القسم غير موجود"
 
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:37
 #: modules/johncms/library/src/Application/Controllers/TagsController.php:45
@@ -294,11 +294,11 @@ msgstr "المقالات التي تحمل الوسم: %s"
 #: modules/johncms/library/src/Application/Controllers/TopController.php:39
 #: modules/johncms/library/templates/public/components/toolbar.twig:16
 msgid "Rating articles"
-msgstr "تصنيف المواد"
+msgstr "تقييم المقالات"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:58
 msgid "Most readings"
-msgstr "معظم القراءات"
+msgstr "الأكثر قراءة"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:59
 msgid "By rating"
@@ -306,7 +306,7 @@ msgstr "بحسب التقييم"
 
 #: modules/johncms/library/src/Application/Controllers/TopController.php:60
 msgid "By comments"
-msgstr "من خلال التعليقات"
+msgstr "حسب التعليقات"
 
 #: modules/johncms/library/src/Application/Controllers/VoteArticleController.php:58
 #, php-format
@@ -324,11 +324,11 @@ msgstr "المقالات المضافة اليوم"
 #: modules/johncms/library/src/Application/Dashboard/ModerationAttentionProvider.php:34
 #: modules/johncms/library/src/Application/Notifications/ModerationNotificationProvider.php:33
 msgid "Articles on moderation"
-msgstr "مقالات عن الاعتدال"
+msgstr "مقالات بانتظار المراجعة"
 
 #: modules/johncms/library/src/Application/Middlewares/LibraryAccessMiddleware.php:31
 msgid "Library is closed"
-msgstr "يتم إغلاق مكتبة"
+msgstr "المكتبة مغلقة"
 
 #: modules/johncms/library/src/Application/Services/LibraryPermissions.php:33
 msgid "Read the library"
@@ -457,7 +457,7 @@ msgstr "عنوان"
 
 #: modules/johncms/library/templates/public/article-form.twig:45
 msgid "Announce"
-msgstr "أعلن"
+msgstr "نبذة"
 
 #: modules/johncms/library/templates/public/article-form.twig:46
 msgid "Two lines under the title in the listings; up to 500 characters."
@@ -469,7 +469,7 @@ msgstr "نص"
 
 #: modules/johncms/library/templates/public/article-form.twig:54
 msgid "The text of the Article can not be edited, a large amount of data !!!"
-msgstr "لا يمكن تحرير نص المادة، كمية كبيرة من البيانات!!!"
+msgstr "لا يمكن تعديل نص المقالة لأن حجم البيانات كبير جدًا!!!"
 
 #: modules/johncms/library/templates/public/article-form.twig:60
 msgid "Select the text file"
@@ -497,7 +497,7 @@ msgstr "استبدال الغلاف"
 
 #: modules/johncms/library/templates/public/article-form.twig:85
 msgid "To upload a photo"
-msgstr "لإضافة صور"
+msgstr "رفع صورة"
 
 #: modules/johncms/library/templates/public/article-form.twig:91
 msgid "Settings"
@@ -511,7 +511,7 @@ msgstr "القسم"
 
 #: modules/johncms/library/templates/public/article-form.twig:107
 msgid "Commenting on the Article"
-msgstr "التعليقات على الأخبار"
+msgstr "التعليق على المقالة"
 
 #: modules/johncms/library/templates/public/article-form.twig:113
 msgid "Verified"
@@ -650,7 +650,7 @@ msgstr "لا يحق سوى للمشرفين كتابة المقالات في ه�
 
 #: modules/johncms/library/templates/public/components/article-card.twig:21
 msgid "Author:"
-msgstr "الكاتب"
+msgstr "الكاتب:"
 
 #: modules/johncms/library/templates/public/components/article-card.twig:29
 msgid "Readings"
@@ -697,11 +697,11 @@ msgstr "مفتوح للكتابة"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Up"
-msgstr "فوق"
+msgstr "لأعلى"
 
 #: modules/johncms/library/templates/public/components/section-card.twig:38
 msgid "Down"
-msgstr "تحت"
+msgstr "لأسفل"
 
 #: modules/johncms/library/templates/public/components/section-delete.twig:18
 msgid "Move the contents to another section"
@@ -780,7 +780,7 @@ msgstr "هل تريد نشر جميع المقالات التي تنتظر ال�
 #: modules/johncms/library/templates/public/premod.twig:26
 #: modules/johncms/library/templates/public/premod.twig:28
 msgid "Approve all"
-msgstr "الموافقة على كل"
+msgstr "الموافقة على الكل"
 
 #: modules/johncms/library/templates/public/premod.twig:37
 msgid "Waiting for moderation"
@@ -796,7 +796,7 @@ msgstr "تظهر هنا مقالات الأعضاء قبل نشرها."
 
 #: modules/johncms/library/templates/public/premod.twig:47
 msgid "Approve"
-msgstr "الموافقة على"
+msgstr "موافقة"
 
 #: modules/johncms/library/templates/public/search.twig:28
 msgid "Search query"
@@ -836,7 +836,7 @@ msgstr "يظهر تحت اسم القسم في القائمة وتحت عنوا�
 
 #: modules/johncms/library/templates/public/section-form.twig:33
 msgid "Move to Section"
-msgstr "الانتقال إلى مقطع"
+msgstr "نقل إلى قسم"
 
 #: modules/johncms/library/templates/public/section-form.twig:45
 msgid "Section type"

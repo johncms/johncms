@@ -204,7 +204,7 @@ msgstr "الاسم"
 
 #: modules/johncms/guestbook/templates/public/index.twig:74
 msgid "Write"
-msgstr "اكتب"
+msgstr "كتابة"
 
 #: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"

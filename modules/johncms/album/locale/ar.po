@@ -73,7 +73,7 @@ msgstr "الألبومات الخاصة بك"
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "User albums"
-msgstr "ألبومات المستخدم:"
+msgstr "ألبومات المستخدم"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
 msgid "Photos moved"
@@ -148,7 +148,7 @@ msgstr "تعديل الألبوم"
 #: modules/johncms/album/templates/public/list.twig:8
 #: modules/johncms/album/templates/public/list.twig:11
 msgid "Create Album"
-msgstr "إنشاء الألبوم"
+msgstr "إنشاء ألبوم"
 
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:52
 msgid "Image successfully changed"
@@ -308,7 +308,7 @@ msgstr "صورة من %s"
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/templates/public/album-form.twig:12
 msgid "Title"
-msgstr "العنوان:"
+msgstr "العنوان"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
@@ -324,7 +324,7 @@ msgstr "لم تُدخل كلمة المرور"
 #: modules/johncms/album/templates/public/enter-password.twig:24
 #: modules/johncms/album/templates/public/enter-password.twig:26
 msgid "Password"
-msgstr "كلمة المرور:"
+msgstr "كلمة المرور"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:81
 #: modules/johncms/album/templates/public/list.twig:12
@@ -715,7 +715,7 @@ msgstr "المشاهدات"
 
 #: modules/johncms/album/templates/public/show-one.twig:55
 msgid "Downloads"
-msgstr "التنزيلات"
+msgstr "عدد التنزيلات"
 
 #: modules/johncms/album/templates/public/show-one.twig:60
 msgid "Rating"
