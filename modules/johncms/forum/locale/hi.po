@@ -50,7 +50,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:52
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:40
 msgid "Back"
-msgstr ""
+msgstr "वापस"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:53
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:54
@@ -60,7 +60,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/add-poll.twig:30
 #: modules/johncms/forum/templates/public/topic.twig:84
 msgid "Add Poll"
-msgstr ""
+msgstr "पोल जोड़ें"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:55
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:42
@@ -82,30 +82,30 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:52
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:53
 msgid "Wrong data"
-msgstr ""
+msgstr "अमान्य डेटा"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:80
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:83
 msgid "Enter the question of the poll."
-msgstr ""
+msgstr "पोल का सवाल दर्ज करें।"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:83
 msgid "A poll needs two answers at least."
-msgstr ""
+msgstr "पोल में कम से कम दो जवाब होने चाहिए।"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:88
 msgid "Poll added"
-msgstr ""
+msgstr "पोल जोड़ दिया गया"
 
 #: modules/johncms/forum/src/Application/Controllers/AddVoteController.php:103
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:101
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:110
 msgid "Answer"
-msgstr ""
+msgstr "जवाब"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:70
 msgid "The section was deleted"
-msgstr ""
+msgstr "अनुभाग मिटा दिया गया"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:107
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumDashboardController.php:34
@@ -143,88 +143,88 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:63
 #: modules/johncms/forum/src/Application/Services/ForumTopicBreadcrumbs.php:23
 msgid "Forum"
-msgstr ""
+msgstr "फ़ोरम"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete category"
-msgstr ""
+msgstr "श्रेणी मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/DeleteSectionController.php:120
 msgid "Delete section"
-msgstr ""
+msgstr "अनुभाग मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:51
 msgid "ERROR: Can not write file `forum.local.php`"
-msgstr ""
+msgstr "त्रुटि: `forum.local.php` फ़ाइल में लिखा नहीं जा सका"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:54
 msgid "Settings are saved successfully"
-msgstr ""
+msgstr "सेटिंग्स सहेज ली गईं"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/ForumSettingsController.php:60
 msgid "Forum Settings"
-msgstr ""
+msgstr "फ़ोरम की सेटिंग्स"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/HiddenListController.php:77
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:55
 msgid "Hidden"
-msgstr ""
+msgstr "छिपा हुआ"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden posts"
-msgstr ""
+msgstr "छिपी हुई पोस्ट मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:53
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:12
 msgid "Delete the hidden topics"
-msgstr ""
+msgstr "छिपे हुए विषय मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden posts were deleted"
-msgstr ""
+msgstr "छिपी हुई पोस्ट मिटा दी गईं"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/PurgeHiddenController.php:71
 msgid "The hidden topics were deleted"
-msgstr ""
+msgstr "छिपे हुए विषय मिटा दिए गए"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:54
 msgid "The section was created"
-msgstr ""
+msgstr "अनुभाग बना दिया गया"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:76
 msgid "The section was saved"
-msgstr ""
+msgstr "अनुभाग सहेज लिया गया"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 msgid "Add Section"
-msgstr ""
+msgstr "अनुभाग जोड़ें"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:111
 #: modules/johncms/forum/templates/admin/index.twig:25
 msgid "Add Category"
-msgstr ""
+msgstr "श्रेणी जोड़ें"
 
 #: modules/johncms/forum/src/Application/Controllers/Admin/SectionFormController.php:130
 msgid "Edit Section"
-msgstr ""
+msgstr "अनुभाग संपादित करें"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:44
 msgid "You did not choose something to delete"
-msgstr ""
+msgstr "आपने मिटाने के लिए कुछ नहीं चुना"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:49
 msgid "Every post of the topic was chosen, so the whole topic is deleted"
-msgstr ""
+msgstr "विषय की सभी पोस्ट चुनी गई थीं, इसलिए पूरा विषय मिटा दिया गया"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:52
 msgid "Marked posts are deleted"
-msgstr ""
+msgstr "चुनी गई पोस्ट मिटा दी गईं"
 
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:61
 #: modules/johncms/forum/src/Application/Controllers/BulkDeletePostsController.php:62
 msgid "Delete posts"
-msgstr ""
+msgstr "पोस्ट मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:40
 #: modules/johncms/forum/src/Application/Controllers/ChangeTopicController.php:41
@@ -234,7 +234,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/topic.twig:56
 #: modules/johncms/forum/templates/public/topic.twig:227
 msgid "Change the topic"
-msgstr ""
+msgstr "विषय बदलें"
 
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:33
 #: modules/johncms/forum/src/Application/Controllers/ClearFilterByAuthorController.php:34
@@ -249,7 +249,7 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:48
 #: modules/johncms/forum/templates/public/topic.twig:183
 msgid "Filter by author"
-msgstr ""
+msgstr "लेखक से फ़िल्टर करें"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:44
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:45
@@ -258,17 +258,17 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:94
 #: modules/johncms/forum/templates/public/topic.twig:169
 msgid "Curators"
-msgstr ""
+msgstr "क्यूरेटर"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:46
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:57
 #: modules/johncms/forum/src/Application/Controllers/ForumTopicController.php:88
 msgid "Topic has been deleted or does not exists"
-msgstr ""
+msgstr "विषय मिटा दिया गया है या मौजूद नहीं है"
 
 #: modules/johncms/forum/src/Application/Controllers/CuratorsController.php:84
 msgid "Curators saved"
-msgstr ""
+msgstr "क्यूरेटर सहेज लिए गए"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:42
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:52
@@ -279,94 +279,94 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:36
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:46
 msgid "Error"
-msgstr ""
+msgstr "त्रुटि"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:43
 #: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:40
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:64
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:37
 msgid "Message does not exists or has been deleted"
-msgstr ""
+msgstr "पोस्ट मौजूद नहीं है या मिटा दी गई है"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:65
 msgid "The post is hidden"
-msgstr ""
+msgstr "पोस्ट छिपा दी गई है"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:66
 msgid "The post is deleted"
-msgstr ""
+msgstr "पोस्ट मिटा दी गई है"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:67
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:70
 msgid "The topic is hidden"
-msgstr ""
+msgstr "विषय छिपा दिया गया है"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostController.php:68
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:67
 msgid "The topic is deleted"
-msgstr ""
+msgstr "विषय मिटा दिया गया है"
 
 #: modules/johncms/forum/src/Application/Controllers/DeletePostFileController.php:58
 msgid "The file is deleted"
-msgstr ""
+msgstr "फ़ाइल मिटा दी गई है"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:55
 #: modules/johncms/forum/src/Application/Controllers/DeleteTopicController.php:56
 #: modules/johncms/forum/templates/public/topic.twig:96
 msgid "Delete Topic"
-msgstr ""
+msgstr "विषय मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:44
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteAnswerController.php:45
 #: modules/johncms/forum/templates/public/components/poll-form.twig:44
 msgid "Delete Answer"
-msgstr ""
+msgstr "जवाब मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:44
 #: modules/johncms/forum/templates/public/topic.twig:80
 msgid "Delete Poll"
-msgstr ""
+msgstr "पोल मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Controllers/DeleteVoteController.php:53
 msgid "Poll deleted"
-msgstr ""
+msgstr "पोल मिटा दिया गया"
 
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:42
 msgid "Download file"
-msgstr ""
+msgstr "फ़ाइल डाउनलोड करें"
 
 #: modules/johncms/forum/src/Application/Controllers/DownloadFileController.php:44
 msgid "File does not exist"
-msgstr ""
+msgstr "फ़ाइल मौजूद नहीं है"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:88
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:43
 msgid "You have not entered the message"
-msgstr ""
+msgstr "आपने पोस्ट का टेक्स्ट दर्ज नहीं किया है"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:104
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:114
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:142
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:120
 msgid "The form was already sent or is out of date. Send it again if needed."
-msgstr ""
+msgstr "फ़ॉर्म पहले ही भेजा जा चुका है या पुराना हो गया है। ज़रूरत हो तो इसे फिर भेजें।"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:117
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:150
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:169
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:147
 msgid "The files could not be saved. Try again."
-msgstr ""
+msgstr "फ़ाइलें सहेजी नहीं जा सकीं। दोबारा कोशिश करें।"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:120
 msgid "Changes saved"
-msgstr ""
+msgstr "बदलाव सहेज लिए गए"
 
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:138
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:144
 #: modules/johncms/forum/src/Application/Controllers/EditPostController.php:145
 msgid "Edit Message"
-msgstr ""
+msgstr "पोस्ट संपादित करें"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:52
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:53
@@ -375,15 +375,15 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:126
 #: modules/johncms/forum/templates/public/topic.twig:77
 msgid "Edit Poll"
-msgstr ""
+msgstr "पोल संपादित करें"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:86
 msgid "A saved answer cannot be left empty: delete it with its button."
-msgstr ""
+msgstr "सहेजे गए जवाब को खाली नहीं छोड़ सकते। उसे उसके बटन से मिटाएँ।"
 
 #: modules/johncms/forum/src/Application/Controllers/EditVoteController.php:91
 msgid "Poll changed"
-msgstr ""
+msgstr "पोल बदल दिया गया"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:50
 #: modules/johncms/forum/src/Application/Controllers/ForumFilesController.php:51
@@ -391,7 +391,7 @@ msgstr ""
 #: modules/johncms/forum/templates/public/files-list.twig:33
 #: modules/johncms/forum/templates/public/files-sections.twig:34
 msgid "Forum Files"
-msgstr ""
+msgstr "फ़ोरम की फ़ाइलें"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:37
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:52
@@ -399,20 +399,20 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:70
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:103
 msgid "Forum search"
-msgstr ""
+msgstr "फ़ोरम में खोजें"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:57
 msgid "The query takes from 4 to 64 characters."
-msgstr ""
+msgstr "खोज के लिए 4 से 64 वर्ण दर्ज करें।"
 
 #: modules/johncms/forum/src/Application/Controllers/ForumSearchController.php:69
 #, php-format
 msgid "Search results for: %s"
-msgstr ""
+msgstr "इसके लिए खोज के नतीजे: %s"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:23
 msgid "Last 10"
-msgstr ""
+msgstr "पिछले 10"
 
 #: modules/johncms/forum/src/Application/Controllers/LatestTopicsController.php:33
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:69
@@ -423,18 +423,18 @@ msgstr ""
 #: modules/johncms/forum/templates/public/files-sections.twig:59
 #: modules/johncms/forum/templates/public/filter-by-author.twig:28
 msgid "The list is empty"
-msgstr ""
+msgstr "सूची खाली है"
 
 #: modules/johncms/forum/src/Application/Controllers/MarkAllTopicsReadController.php:33
 msgid "All topics marked as read"
-msgstr ""
+msgstr "सभी विषय पढ़े गए के रूप में चिह्नित कर दिए गए"
 
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:77
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:82
 #: modules/johncms/forum/src/Application/Controllers/MoveTopicController.php:83
 #: modules/johncms/forum/templates/public/topic.twig:240
 msgid "Move topic"
-msgstr ""
+msgstr "विषय स्थानांतरित करें"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:74
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:91
@@ -444,211 +444,211 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:72
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:98
 msgid "New message"
-msgstr ""
+msgstr "नई पोस्ट"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:75
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:73
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:37
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:51
 msgid "Access forbidden"
-msgstr ""
+msgstr "पहुँच की अनुमति नहीं है"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:93
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:90
 msgid "You cannot write in a closed topic"
-msgstr ""
+msgstr "बंद विषय में पोस्ट नहीं लिख सकते"
 
 #: modules/johncms/forum/src/Application/Controllers/NewMessageController.php:155
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:152
 msgid "Your message is published"
-msgstr ""
+msgstr "आपकी पोस्ट प्रकाशित हो गई है"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:77
 msgid "Go to Section"
-msgstr ""
+msgstr "अनुभाग पर जाएँ"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:164
 msgid "The topic is created"
-msgstr ""
+msgstr "विषय बना दिया गया है"
 
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:181
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:186
 #: modules/johncms/forum/src/Application/Controllers/NewTopicController.php:187
 #: modules/johncms/forum/templates/public/topics.twig:24
 msgid "New Topic"
-msgstr ""
+msgstr "नया विषय"
 
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:59
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:67
 msgid "Who voted in the poll"
-msgstr ""
+msgstr "पोल में किसने वोट दिया"
 
 #: modules/johncms/forum/src/Application/Controllers/PollVotersController.php:85
 msgid "No one has voted in this poll yet"
-msgstr ""
+msgstr "इस पोल में अभी किसी ने वोट नहीं दिया है"
 
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:92
 msgid "You can not reply to your own message"
-msgstr ""
+msgstr "आप अपनी पोस्ट का जवाब नहीं दे सकते"
 
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:178
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:186
 #: modules/johncms/forum/src/Application/Controllers/ReplyMessageController.php:187
 msgid "Reply to message"
-msgstr ""
+msgstr "पोस्ट का जवाब दें"
 
 #: modules/johncms/forum/src/Application/Controllers/RestorePostController.php:55
 msgid "The post is restored"
-msgstr ""
+msgstr "पोस्ट बहाल कर दी गई है"
 
 #: modules/johncms/forum/src/Application/Controllers/RestoreTopicController.php:44
 msgid "The topic is restored"
-msgstr ""
+msgstr "विषय बहाल कर दिया गया है"
 
 #: modules/johncms/forum/src/Application/Controllers/SetFilterByAuthorController.php:50
 msgid "You have not selected any author"
-msgstr ""
+msgstr "आपने कोई लेखक नहीं चुना है"
 
 #: modules/johncms/forum/src/Application/Controllers/SubmitVoteController.php:47
 msgid "Vote accepted"
-msgstr ""
+msgstr "वोट दर्ज हो गया"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:54
 #, php-format
 msgid "All for period %d hours"
-msgstr ""
+msgstr "पिछले %d घंटे में सभी गतिविधियाँ"
 
 #: modules/johncms/forum/src/Application/Controllers/TopicsPeriodController.php:70
 msgid "There is nothing new in this forum for selected period"
-msgstr ""
+msgstr "चुनी गई अवधि में फ़ोरम में कुछ नया नहीं है"
 
 #: modules/johncms/forum/src/Application/Controllers/UnreadTopicsController.php:53
 #: modules/johncms/forum/templates/homepage/latest.twig:10
 #: modules/johncms/forum/templates/public/components/header.twig:19
 msgid "Unread"
-msgstr ""
+msgstr "अपठित"
 
 #: modules/johncms/forum/src/Application/Controllers/ViewForumVisitorsController.php:50
 #: modules/johncms/forum/templates/public/index.twig:47
 #: modules/johncms/forum/templates/public/section.twig:46
 #: modules/johncms/forum/templates/public/topics.twig:64
 msgid "Who in Forum"
-msgstr ""
+msgstr "फ़ोरम में कौन है"
 
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:45
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:70
 #: modules/johncms/forum/src/Application/Controllers/ViewTopicVisitorsController.php:80
 msgid "Who in Topic"
-msgstr ""
+msgstr "विषय में कौन है"
 
 #: modules/johncms/forum/src/Application/Dashboard/ForumMetricsProvider.php:25
 msgid "posts on the forum today"
-msgstr ""
+msgstr "फ़ोरम में आज की पोस्ट"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:49
 msgid "For registered users only"
-msgstr ""
+msgstr "केवल पंजीकृत उपयोगकर्ताओं के लिए"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:50
 msgid "Forum is closed"
-msgstr ""
+msgstr "फ़ोरम बंद है"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:54
 msgid "Search query must be between 2 and 64 characters"
-msgstr ""
+msgstr "खोज शब्द 2 से 64 वर्ण का होना चाहिए"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:55
 msgid "Error uploading file"
-msgstr ""
+msgstr "फ़ाइल अपलोड करते समय त्रुटि हुई"
 
 #: modules/johncms/forum/src/Application/Exceptions/ForumErrorCode.php:56
 msgid "The time allotted for the file upload has expired"
-msgstr ""
+msgstr "फ़ाइल अपलोड करने की समय सीमा समाप्त हो गई"
 
 #: modules/johncms/forum/src/Application/Homepage/LatestTopicsBlockProvider.php:66
 #: modules/johncms/forum/src/Application/Services/ForumVisitorRowMapper.php:51
 #: modules/johncms/forum/src/Application/Services/ForumVisitorRowMapper.php:76
 msgid "Guest"
-msgstr ""
+msgstr "अतिथि"
 
 #: modules/johncms/forum/src/Application/Notifications/UnreadTopicsNotificationProvider.php:35
 msgid "New forum posts"
-msgstr ""
+msgstr "फ़ोरम की नई पोस्ट"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:79
 msgid "Read the forum"
-msgstr ""
+msgstr "फ़ोरम पढ़ें"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:88
 msgid "Write in the forum"
-msgstr ""
+msgstr "फ़ोरम में लिखें"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:95
 msgid "Moderate topics: close, pin, move, edit, restore"
-msgstr ""
+msgstr "विषयों का मॉडरेशन करें: बंद करें, पिन करें, स्थानांतरित करें, संपादित करें या बहाल करें"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:102
 msgid "Manage the poll of a topic"
-msgstr ""
+msgstr "किसी विषय का पोल प्रबंधित करें"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:109
 msgid "See deleted topics and posts"
-msgstr ""
+msgstr "मिटाए गए विषय और पोस्ट देखें"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:116
 msgid "Appoint the curators of a topic"
-msgstr ""
+msgstr "विषय के क्यूरेटर नियुक्त करें"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:123
 msgid "See who voted in a poll"
-msgstr ""
+msgstr "देखें कि पोल में किसने वोट दिया"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:130
 msgid "Delete a topic for good"
-msgstr ""
+msgstr "विषय हमेशा के लिए मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:136
 msgid "Delete a post for good"
-msgstr ""
+msgstr "पोस्ट हमेशा के लिए मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:142
 msgid "Fill in the keywords and the description of a topic"
-msgstr ""
+msgstr "विषय के कीवर्ड और विवरण भरें"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:149
 msgid "Manage the sections of the forum in the panel"
-msgstr ""
+msgstr "पैनल में फ़ोरम के अनुभाग प्रबंधित करें"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:156
 msgid "Delete a forum section with everything in it"
-msgstr ""
+msgstr "फ़ोरम अनुभाग उसकी सारी सामग्री के साथ मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Services/ForumPermissions.php:162
 msgid "Empty the lists of hidden topics and posts"
-msgstr ""
+msgstr "छिपे विषयों और पोस्ट की सूचियाँ खाली करें"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:47
 msgid "Text is too short"
-msgstr ""
+msgstr "टेक्स्ट बहुत छोटा है"
 
 #: modules/johncms/forum/src/Application/Services/ForumPostChecks.php:52
 msgid "Message already exists"
-msgstr ""
+msgstr "पोस्ट पहले से मौजूद है"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:56
 #: modules/johncms/forum/templates/public/components/message.twig:134
 msgid "Edit"
-msgstr ""
+msgstr "संपादित करें"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:58
 msgid "Add subsection"
-msgstr ""
+msgstr "उप-अनुभाग जोड़ें"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:60
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:88
 #: modules/johncms/forum/templates/admin/section-form.twig:39
 msgid "Open on the site"
-msgstr ""
+msgstr "साइट पर खोलें"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:61
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:86
@@ -662,26 +662,26 @@ msgstr ""
 #: modules/johncms/forum/templates/public/topic.twig:252
 #: modules/johncms/forum/templates/public/topic.twig:274
 msgid "Delete"
-msgstr ""
+msgstr "मिटाएँ"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:72
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "Authors are curators"
-msgstr ""
+msgstr "लेखक क्यूरेटर होते हैं"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:73
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "Authors edit the first post"
-msgstr ""
+msgstr "लेखक पहली पोस्ट संपादित कर सकते हैं"
 
 #: modules/johncms/forum/src/Application/Services/ForumStructureRowMapper.php:74
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Only for reading"
-msgstr ""
+msgstr "सिर्फ़ पढ़ने के लिए"
 
 #: modules/johncms/forum/src/Application/Services/ForumTreeOptions.php:29
 msgid "The root: a category"
-msgstr ""
+msgstr "सबसे ऊपर: एक श्रेणी"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:99
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:108
@@ -690,74 +690,74 @@ msgstr ""
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:148
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:168
 msgid "In the forum Main"
-msgstr ""
+msgstr "फ़ोरम के मुख्य पेज पर"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:100
 msgid "Here, in the List"
-msgstr ""
+msgstr "यहाँ सूची में"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:101
 msgid "Looking forum files"
-msgstr ""
+msgstr "फ़ोरम की फ़ाइलें देख रहे हैं"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:102
 msgid "In the unreads"
-msgstr ""
+msgstr "अपठित विषयों में"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:119
 msgid "In the Category"
-msgstr ""
+msgstr "श्रेणी में"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:129
 msgid "In the Section"
-msgstr ""
+msgstr "अनुभाग में"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:154
 msgid "Answers in the Topic"
-msgstr ""
+msgstr "विषय में जवाब दे रहे हैं"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:158
 msgid "Writes in the Topic"
-msgstr ""
+msgstr "विषय में लिख रहे हैं"
 
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:161
 #: modules/johncms/forum/src/Application/Services/ForumVisitorPlaceFormatter.php:171
 msgid "In the Topic"
-msgstr ""
+msgstr "विषय में"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:59
 #: modules/johncms/forum/templates/public/components/header.twig:37
 #: modules/johncms/forum/templates/public/search.twig:43
 msgid "Search"
-msgstr ""
+msgstr "खोजें"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:62
 #: modules/johncms/forum/templates/admin/hidden-results.twig:69
 msgid "Author"
-msgstr ""
+msgstr "लेखक"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:65
 #: modules/johncms/forum/templates/admin/hidden-results.twig:68
 #: modules/johncms/forum/templates/public/new-topic.twig:46
 msgid "Topic"
-msgstr ""
+msgstr "विषय"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:68
 #: modules/johncms/forum/templates/admin/index.twig:54
 msgid "Section"
-msgstr ""
+msgstr "अनुभाग"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:71
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:120
 #: modules/johncms/forum/templates/admin/hidden-results.twig:72
 msgid "Hidden by"
-msgstr ""
+msgstr "किसने छिपाया"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:84
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:21
 #: modules/johncms/forum/templates/public/filter-by-author.twig:44
 msgid "Posts"
-msgstr ""
+msgstr "पोस्ट"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:85
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
@@ -767,279 +767,279 @@ msgstr ""
 #: modules/johncms/forum/templates/public/components/section-row.twig:17
 #: modules/johncms/forum/templates/public/components/section-row.twig:49
 msgid "Topics"
-msgstr ""
+msgstr "विषय"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListControlsMapper.php:115
 msgid "Anybody"
-msgstr ""
+msgstr "कोई भी"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:57
 msgid "Open in the topic"
-msgstr ""
+msgstr "विषय में खोलें"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:58
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:89
 msgid "Only this author"
-msgstr ""
+msgstr "सिर्फ़ यह लेखक"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:59
 msgid "Only this topic"
-msgstr ""
+msgstr "सिर्फ़ यह विषय"
 
 #: modules/johncms/forum/src/Application/Services/HiddenListRowMapper.php:90
 msgid "Only this section"
-msgstr ""
+msgstr "सिर्फ़ यह अनुभाग"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 #: modules/johncms/forum/templates/admin/section-form.twig:149
 msgid "Sections"
-msgstr ""
+msgstr "अनुभाग"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:72
 msgid "A folder for other sections; no topics are started in it."
-msgstr ""
+msgstr "दूसरे अनुभागों के लिए फ़ोल्डर। इसमें विषय शुरू नहीं होते।"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:73
 msgid "Members start topics in it."
-msgstr ""
+msgstr "सदस्य इसमें विषय शुरू करते हैं।"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Common access"
-msgstr ""
+msgstr "सामान्य पहुँच"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:83
 msgid "Members write as everywhere on the forum."
-msgstr ""
+msgstr "सदस्य इसमें फ़ोरम के बाकी हिस्सों की तरह लिख सकते हैं।"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:84
 msgid "The author of a new topic becomes its curator."
-msgstr ""
+msgstr "नए विषय का लेखक उसका क्यूरेटर बन जाता है।"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:85
 msgid "The author of a topic can edit its first post at any time, not only while it is the last."
-msgstr ""
+msgstr "विषय का लेखक कभी भी उसकी पहली पोस्ट संपादित कर सकता है, चाहे वह आखिरी पोस्ट हो या नहीं।"
 
 #: modules/johncms/forum/src/Application/Services/SectionFormMapper.php:86
 msgid "Nobody but the moderators writes in it."
-msgstr ""
+msgstr "इसमें सिर्फ़ मॉडरेटर लिख सकते हैं।"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:92
 #, php-format
 msgid "A post may hold %d files at most, and this one holds %d already."
-msgstr ""
+msgstr "एक पोस्ट में अधिकतम %d फ़ाइलें हो सकती हैं और इसमें पहले से %d हैं।"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:93
 #, php-format
 msgid "A post may hold %d files at most."
-msgstr ""
+msgstr "एक पोस्ट में अधिकतम %d फ़ाइलें हो सकती हैं।"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:158
 #, php-format
 msgid "The file %s is larger than %d KB."
-msgstr ""
+msgstr "%s फ़ाइल %d KB से बड़ी है।"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:162
 #, php-format
 msgid "The file %s was not uploaded completely. Choose it again."
-msgstr ""
+msgstr "%s फ़ाइल पूरी अपलोड नहीं हुई। उसे दोबारा चुनें।"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:166
 #, php-format
 msgid "The file %s could not be uploaded. Choose it again."
-msgstr ""
+msgstr "%s फ़ाइल अपलोड नहीं हो सकी। उसे दोबारा चुनें।"
 
 #: modules/johncms/forum/src/Application/Uploads/ForumPostFiles.php:171
 #, php-format
 msgid "Files of this type cannot be attached: %s."
-msgstr ""
+msgstr "इस प्रकार की फ़ाइलें अटैच नहीं कर सकते: %s।"
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:72
 msgid "Only the owner of the structure deletes topics with their section"
-msgstr ""
+msgstr "सिर्फ़ संरचना का मालिक अनुभाग को उसके विषयों के साथ मिटा सकता है"
 
 #: modules/johncms/forum/src/Application/UseCases/DeleteForumSectionUseCase.php:86
 msgid "Choose where what the section holds goes"
-msgstr ""
+msgstr "चुनें कि अनुभाग की सामग्री कहाँ जाए"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:35
 msgid "You cannot edit posts of higher administration"
-msgstr ""
+msgstr "आप उच्च स्तर के एडमिन की पोस्ट संपादित नहीं कर सकते"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:43
 msgid "You are trying to change another's post"
-msgstr ""
+msgstr "आप किसी और की पोस्ट बदलने की कोशिश कर रहे हैं"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:60
 msgid "Your message not already latest, you cannot change it"
-msgstr ""
+msgstr "आपकी पोस्ट अब आखिरी पोस्ट नहीं है। आप उसे बदल नहीं सकते।"
 
 #: modules/johncms/forum/src/Application/UseCases/EnsureEditPostAccessUseCase.php:64
 msgid "You cannot edit your posts after 5 minutes"
-msgstr ""
+msgstr "5 मिनट बाद आप अपनी पोस्ट संपादित नहीं कर सकते"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:90
 msgid "Choose what the section holds"
-msgstr ""
+msgstr "चुनें कि अनुभाग में क्या होगा"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:94
 msgid "Choose who writes in the section"
-msgstr ""
+msgstr "चुनें कि अनुभाग में कौन लिख सकता है"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:118
 msgid "Choose a section that holds sections, not this one or a section under it"
-msgstr ""
+msgstr "ऐसा अनुभाग चुनें जिसमें दूसरे अनुभाग हों। यह अनुभाग या इसका कोई उप-अनुभाग न चुनें।"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:131
 msgid "The section holds sections: move them out before it can hold topics"
-msgstr ""
+msgstr "इस अनुभाग में उप-अनुभाग हैं। विषय रखने से पहले उन्हें कहीं और ले जाएँ।"
 
 #: modules/johncms/forum/src/Application/UseCases/SaveForumSectionUseCase.php:135
 msgid "The section holds topics: move them out before it can hold sections"
-msgstr ""
+msgstr "इस अनुभाग में विषय हैं। उप-अनुभाग रखने से पहले उन्हें कहीं और ले जाएँ।"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:79
 #: modules/johncms/forum/templates/public/topics.twig:39
 msgid "Category Files"
-msgstr ""
+msgstr "श्रेणी की फ़ाइलें"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:97
 msgid "Section files"
-msgstr ""
+msgstr "अनुभाग की फ़ाइलें"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:115
 #: modules/johncms/forum/templates/public/topic.twig:124
 msgid "Topic Files"
-msgstr ""
+msgstr "विषय की फ़ाइलें"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:160
 #: modules/johncms/forum/templates/public/files-list.twig:41
 #: modules/johncms/forum/templates/public/files-sections.twig:36
 msgid "New Files"
-msgstr ""
+msgstr "नई फ़ाइलें"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:186
 msgid "List of sections"
-msgstr ""
+msgstr "अनुभागों की सूची"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:295
 msgid "Windows applications"
-msgstr ""
+msgstr "Windows ऐप"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:296
 msgid "Java applications"
-msgstr ""
+msgstr "Java ऐप"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:297
 msgid "SIS"
-msgstr ""
+msgstr "SIS"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:298
 msgid "txt"
-msgstr ""
+msgstr "txt"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:299
 msgid "Pictures"
-msgstr ""
+msgstr "चित्र"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:300
 msgid "Archive"
-msgstr ""
+msgstr "आर्काइव"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:301
 msgid "Videos"
-msgstr ""
+msgstr "वीडियो"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:302
 msgid "MP3"
-msgstr ""
+msgstr "MP3"
 
 #: modules/johncms/forum/src/Application/UseCases/ViewForumFilesUseCase.php:303
 msgid "Other"
-msgstr ""
+msgstr "अन्य"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Communication"
-msgstr ""
+msgstr "बातचीत"
 
 #: modules/johncms/forum/src/Install/Installer.php:37
 msgid "Free discussion on any topic"
-msgstr ""
+msgstr "किसी भी विषय पर खुली चर्चा"
 
 #: modules/johncms/forum/src/Install/Installer.php:38
 msgid "Off-topic"
-msgstr ""
+msgstr "विषय से हटकर"
 
 #: modules/johncms/forum/src/Install/Installer.php:39
 msgid "Dating"
-msgstr ""
+msgstr "डेटिंग"
 
 #: modules/johncms/forum/src/Install/Installer.php:40
 msgid "Site life"
-msgstr ""
+msgstr "साइट की गतिविधियाँ"
 
 #: modules/johncms/forum/src/Install/Installer.php:41
 msgid "News"
-msgstr ""
+msgstr "समाचार"
 
 #: modules/johncms/forum/src/Install/Installer.php:42
 msgid "Suggestions and wishes"
-msgstr ""
+msgstr "सुझाव और इच्छाएँ"
 
 #: modules/johncms/forum/src/Install/Installer.php:43
 msgid "Miscellaneous"
-msgstr ""
+msgstr "विविध"
 
 #: modules/johncms/forum/src/Install/Installer.php:64
 msgid "Hello everyone!"
-msgstr ""
+msgstr "सभी को नमस्ते!"
 
 #: modules/johncms/forum/src/Install/Installer.php:100
 msgid "<p>We are glad to welcome you to our website :)</p><p>Let's get acquainted!</p>"
-msgstr ""
+msgstr "<p>हमारी वेबसाइट पर आपका स्वागत है :)</p><p>आइए एक-दूसरे से परिचय करें!</p>"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:39
 msgid "The section is empty and is deleted for good."
-msgstr ""
+msgstr "अनुभाग खाली है और हमेशा के लिए मिटा दिया जाएगा।"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:43
 msgid "It holds %d topic."
 msgid_plural "It holds %d topics."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "इसमें %d विषय है।"
+msgstr[1] "इसमें %d विषय हैं।"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:45
 msgid "It holds %d section."
 msgid_plural "It holds %d sections."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "इसमें %d अनुभाग है।"
+msgstr[1] "इसमें %d अनुभाग हैं।"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the topics to"
-msgstr ""
+msgstr "विषयों को यहाँ ले जाएँ"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:50
 msgid "Move the sections to"
-msgstr ""
+msgstr "अनुभागों को यहाँ ले जाएँ"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "The topics keep their posts and files."
-msgstr ""
+msgstr "विषयों की पोस्ट और फ़ाइलें उनके साथ रहेंगी।"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:65
 msgid "They go to the end of the chosen section, with everything in them."
-msgstr ""
+msgstr "वे अपनी सारी सामग्री के साथ चुने गए अनुभाग के अंत में जुड़ जाएँगे।"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:68
 msgid "There is no other section of topics to move them to: add one first."
-msgstr ""
+msgstr "उन्हें ले जाने के लिए कोई दूसरा विषयों वाला अनुभाग नहीं है। पहले एक अनुभाग जोड़ें।"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:75
 msgid "Delete the topics with the section"
-msgstr ""
+msgstr "विषयों को अनुभाग के साथ मिटाएँ"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:76
 msgid "Their posts, polls and files go too. This cannot be undone."
-msgstr ""
+msgstr "उनकी पोस्ट, पोल और फ़ाइलें भी मिट जाएँगी। इसे वापस नहीं किया जा सकता।"
 
 #: modules/johncms/forum/templates/admin/delete-section-dialog.twig:83
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:41
@@ -1052,19 +1052,19 @@ msgstr ""
 #: modules/johncms/forum/templates/public/new-topic.twig:92
 #: modules/johncms/forum/templates/public/reply-message.twig:65
 msgid "Cancel"
-msgstr ""
+msgstr "रद्द करें"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden posts"
-msgstr ""
+msgstr "कोई छिपी पोस्ट नहीं है"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:22
 msgid "No hidden topics"
-msgstr ""
+msgstr "कोई छिपा विषय नहीं है"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:23
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "खोज बदलें या फ़िल्टर रीसेट करें।"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:37
 #: modules/johncms/forum/templates/admin/hidden-results.twig:73
@@ -1072,302 +1072,302 @@ msgstr ""
 #: modules/johncms/forum/templates/admin/index.twig:58
 #: modules/johncms/forum/templates/admin/index.twig:94
 msgid "Actions"
-msgstr ""
+msgstr "कार्रवाइयाँ"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:48
 msgid "Hidden by %s"
-msgstr ""
+msgstr "%s ने छिपाया"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:70
 #: modules/johncms/forum/templates/admin/index.twig:34
 msgid "Messages"
-msgstr ""
+msgstr "पोस्ट"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:71
 msgid "Last post"
-msgstr ""
+msgstr "आखिरी पोस्ट"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:109
 msgid "Found: %s"
-msgstr ""
+msgstr "मिले: %s"
 
 #: modules/johncms/forum/templates/admin/hidden-results.twig:114
 msgid "Delete what is found"
-msgstr ""
+msgstr "मिले हुए नतीजे मिटाएँ"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:30
 msgid "Search the hidden"
-msgstr ""
+msgstr "छिपी सामग्री में खोजें"
 
 #: modules/johncms/forum/templates/admin/hidden.twig:31
 msgid "Author or topic"
-msgstr ""
+msgstr "लेखक या विषय"
 
 #: modules/johncms/forum/templates/admin/index.twig:20
 msgid "Settings"
-msgstr ""
+msgstr "सेटिंग्स"
 
 #: modules/johncms/forum/templates/admin/index.twig:35
 #: modules/johncms/forum/templates/public/index.twig:27
 msgid "Files"
-msgstr ""
+msgstr "फ़ाइलें"
 
 #: modules/johncms/forum/templates/admin/index.twig:37
 msgid "Hidden posts"
-msgstr ""
+msgstr "छिपी पोस्ट"
 
 #: modules/johncms/forum/templates/admin/index.twig:38
 msgid "Hidden topics"
-msgstr ""
+msgstr "छिपे विषय"
 
 #: modules/johncms/forum/templates/admin/index.twig:46
 #: modules/johncms/forum/templates/public/index.twig:39
 msgid "The forum has no sections yet"
-msgstr ""
+msgstr "फ़ोरम में अभी कोई अनुभाग नहीं है"
 
 #: modules/johncms/forum/templates/admin/index.twig:47
 msgid "Start with a category: the sections of the forum go into it."
-msgstr ""
+msgstr "एक श्रेणी से शुरू करें। फ़ोरम के अनुभाग उसमें रखे जाते हैं।"
 
 #: modules/johncms/forum/templates/admin/index.twig:55
 msgid "Contents"
-msgstr ""
+msgstr "सामग्री"
 
 #: modules/johncms/forum/templates/admin/index.twig:56
 msgid "Access"
-msgstr ""
+msgstr "पहुँच"
 
 #: modules/johncms/forum/templates/admin/index.twig:57
 #: modules/johncms/forum/templates/admin/section-form.twig:112
 msgid "Order"
-msgstr ""
+msgstr "क्रम"
 
 #: modules/johncms/forum/templates/admin/index.twig:81
 msgid "%d topic"
 msgid_plural "%d topics"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d विषय"
+msgstr[1] "%d विषय"
 
 #: modules/johncms/forum/templates/admin/index.twig:83
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d अनुभाग"
+msgstr[1] "%d अनुभाग"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:22
 msgid "%d hidden post"
 msgid_plural "%d hidden posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d छिपी पोस्ट"
+msgstr[1] "%d छिपी पोस्ट"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:24
 msgid "%d hidden topic"
 msgid_plural "%d hidden topics"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d छिपा विषय"
+msgstr[1] "%d छिपे विषय"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:36
 msgid "They are deleted for good with their files. This cannot be undone."
-msgstr ""
+msgstr "इन्हें उनकी फ़ाइलों के साथ हमेशा के लिए मिटा दिया जाएगा। इसे वापस नहीं किया जा सकता।"
 
 #: modules/johncms/forum/templates/admin/purge-hidden-dialog.twig:37
 msgid "They are deleted for good with their posts and files. This cannot be undone."
-msgstr ""
+msgstr "इन्हें उनकी पोस्ट और फ़ाइलों के साथ हमेशा के लिए मिटा दिया जाएगा। इसे वापस नहीं किया जा सकता।"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:49
 msgid "The section is not saved: check the fields marked below."
-msgstr ""
+msgstr "अनुभाग सहेजा नहीं जा सका। नीचे चिह्नित फ़ील्ड जाँचें।"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:60
 #: modules/johncms/forum/templates/public/new-topic.twig:49
 msgid "Title"
-msgstr ""
+msgstr "शीर्षक"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:65
 msgid "Description"
-msgstr ""
+msgstr "विवरण"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:68
 msgid "Shown under the name of the section on the forum. Optional."
-msgstr ""
+msgstr "फ़ोरम पर अनुभाग के नाम के नीचे दिखता है। वैकल्पिक।"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:76
 msgid "What the section holds"
-msgstr ""
+msgstr "अनुभाग में क्या होगा"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:86
 msgid "Who writes in it"
-msgstr ""
+msgstr "इसमें कौन लिख सकता है"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:98
 msgid "Place in the tree"
-msgstr ""
+msgstr "अनुभाग क्रम में जगह"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:102
 msgid "Parent section"
-msgstr ""
+msgstr "मूल अनुभाग"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:109
 msgid "The section moves with everything in it and goes to the end of its new parent."
-msgstr ""
+msgstr "अनुभाग अपनी सारी सामग्री के साथ नए मूल अनुभाग के अंत में जुड़ जाएगा।"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:114
 msgid "Smaller goes higher. Left empty, the section goes to the end."
-msgstr ""
+msgstr "छोटी संख्या ऊपर आती है। इसे खाली छोड़ने पर अनुभाग अंत में जुड़ जाएगा।"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:122
 #: modules/johncms/forum/templates/public/new-topic.twig:77
 msgid "Search engines"
-msgstr ""
+msgstr "सर्च इंजन"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:126
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:17
 #: modules/johncms/forum/templates/public/new-topic.twig:84
 msgid "Meta keywords"
-msgstr ""
+msgstr "मेटा कीवर्ड"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:131
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:24
 #: modules/johncms/forum/templates/public/new-topic.twig:80
 msgid "Meta description"
-msgstr ""
+msgstr "मेटा विवरण"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:134
 msgid "Left empty, they are made of the templates in the settings of the forum."
-msgstr ""
+msgstr "इन्हें खाली छोड़ने पर फ़ोरम की सेटिंग्स में दिए गए टेम्पलेट का इस्तेमाल होगा।"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:143
 msgid "About the section"
-msgstr ""
+msgstr "अनुभाग के बारे में"
 
 #: modules/johncms/forum/templates/admin/section-form.twig:148
 msgid "Address"
-msgstr ""
+msgstr "पता"
 
 #: modules/johncms/forum/templates/admin/settings.twig:34
 msgid "Common settings"
-msgstr ""
+msgstr "सामान्य सेटिंग्स"
 
 #: modules/johncms/forum/templates/admin/settings.twig:40
 msgid "Show file counters"
-msgstr ""
+msgstr "फ़ाइलों की संख्या दिखाएँ"
 
 #: modules/johncms/forum/templates/admin/settings.twig:41
 msgid "The number of attached files on the main page of the forum, in its sections and topics."
-msgstr ""
+msgstr "फ़ोरम के मुख्य पेज, अनुभागों और विषयों में अटैच की गई फ़ाइलों की संख्या।"
 
 #: modules/johncms/forum/templates/admin/settings.twig:45
 msgid "Files in one post"
-msgstr ""
+msgstr "एक पोस्ट में फ़ाइलें"
 
 #: modules/johncms/forum/templates/admin/settings.twig:48
 msgid "How many files may be attached to a post, those already attached counted in."
-msgstr ""
+msgstr "किसी पोस्ट में अटैच हो सकने वाली फ़ाइलों की संख्या, जिसमें पहले से अटैच की गई फ़ाइलें शामिल हैं।"
 
 #: modules/johncms/forum/templates/admin/settings.twig:53
 msgid "Show on home page"
-msgstr ""
+msgstr "मुख्य पेज पर दिखाएँ"
 
 #: modules/johncms/forum/templates/admin/settings.twig:54
 msgid "The latest forum topics in a block of the home page."
-msgstr ""
+msgstr "मुख्य पेज के एक ब्लॉक में फ़ोरम के सबसे नए विषय दिखाएँ।"
 
 #: modules/johncms/forum/templates/admin/settings.twig:58
 msgid "Number of topics"
-msgstr ""
+msgstr "विषयों की संख्या"
 
 #: modules/johncms/forum/templates/admin/settings.twig:68
 msgid "Meta tags for the main page"
-msgstr ""
+msgstr "मुख्य पेज के मेटा टैग"
 
 #: modules/johncms/forum/templates/admin/settings.twig:71
 msgid "Forum keywords"
-msgstr ""
+msgstr "फ़ोरम के कीवर्ड"
 
 #: modules/johncms/forum/templates/admin/settings.twig:72
 msgid "Forum description"
-msgstr ""
+msgstr "फ़ोरम का विवरण"
 
 #: modules/johncms/forum/templates/admin/settings.twig:79
 msgid "Meta tag templates for sections"
-msgstr ""
+msgstr "अनुभागों के मेटा टैग के टेम्पलेट"
 
 #: modules/johncms/forum/templates/admin/settings.twig:80
 msgid "Macros available: #name#, #description#"
-msgstr ""
+msgstr "उपलब्ध मैक्रो: #name#, #description#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:83
 msgid "Used where the section has no keywords or description of its own."
-msgstr ""
+msgstr "अनुभाग के अपने कीवर्ड या विवरण न होने पर इस्तेमाल होता है।"
 
 #: modules/johncms/forum/templates/admin/settings.twig:84
 msgid "Section keywords"
-msgstr ""
+msgstr "अनुभाग के कीवर्ड"
 
 #: modules/johncms/forum/templates/admin/settings.twig:85
 msgid "Section description"
-msgstr ""
+msgstr "अनुभाग का विवरण"
 
 #: modules/johncms/forum/templates/admin/settings.twig:92
 msgid "Meta tag templates for topics"
-msgstr ""
+msgstr "विषयों के मेटा टैग के टेम्पलेट"
 
 #: modules/johncms/forum/templates/admin/settings.twig:93
 msgid "Macros available: #name#"
-msgstr ""
+msgstr "उपलब्ध मैक्रो: #name#"
 
 #: modules/johncms/forum/templates/admin/settings.twig:96
 msgid "Used where the topic has no keywords or description of its own."
-msgstr ""
+msgstr "विषय के अपने कीवर्ड या विवरण न होने पर इस्तेमाल होता है।"
 
 #: modules/johncms/forum/templates/admin/settings.twig:97
 msgid "Topic keywords"
-msgstr ""
+msgstr "विषय के कीवर्ड"
 
 #: modules/johncms/forum/templates/admin/settings.twig:99
 msgid "Topic description"
-msgstr ""
+msgstr "विषय का विवरण"
 
 #: modules/johncms/forum/templates/admin/settings.twig:100
 msgid "The description also takes #text#: the start of the first post of the topic without code, quotes, video and links, or the name of the topic when nothing else is left."
-msgstr ""
+msgstr "विवरण में #text# भी इस्तेमाल कर सकते हैं। इसमें पहली पोस्ट की शुरुआत का हिस्सा आता है, जिसमें कोड, उद्धरण, वीडियो और लिंक नहीं होते। टेक्स्ट न बचने पर विषय का नाम इस्तेमाल होता है।"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "Latest discussions"
-msgstr ""
+msgstr "सबसे नई चर्चाएँ"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:3
 msgid "All topics"
-msgstr ""
+msgstr "सभी विषय"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:14
 msgid "Pinned topic"
-msgstr ""
+msgstr "पिन किया गया विषय"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:15
 msgid "Closed topic"
-msgstr ""
+msgstr "बंद विषय"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:16
 #: modules/johncms/forum/templates/public/components/topic-row.twig:17
 msgid "Poll"
-msgstr ""
+msgstr "पोल"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:23
 msgid "Last reply"
-msgstr ""
+msgstr "आखिरी जवाब"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:29
 msgid "Replies"
-msgstr ""
+msgstr "जवाब"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:37
 msgid "No discussions yet"
-msgstr ""
+msgstr "अभी कोई चर्चा नहीं है"
 
 #: modules/johncms/forum/templates/homepage/latest.twig:38
 msgid "New forum topics will appear here."
-msgstr ""
+msgstr "फ़ोरम के नए विषय यहाँ दिखेंगे।"
 
 #: modules/johncms/forum/templates/public/change-topic.twig:28
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:57
@@ -1375,159 +1375,159 @@ msgstr ""
 #: modules/johncms/forum/templates/public/edit-poll.twig:32
 #: modules/johncms/forum/templates/public/topic.twig:228
 msgid "Save"
-msgstr ""
+msgstr "सहेजें"
 
 #: modules/johncms/forum/templates/public/components/change-topic-fields.twig:9
 msgid "Topic name"
-msgstr ""
+msgstr "विषय का नाम"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:12
 msgid "Attach files"
-msgstr ""
+msgstr "फ़ाइलें अटैच करें"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:16
 msgid "Up to %d files of %d KB each."
-msgstr ""
+msgstr "अधिकतम %d फ़ाइलें, हर फ़ाइल %d KB तक।"
 
 #: modules/johncms/forum/templates/public/components/file-field.twig:18
 msgid "The post holds as many files as it may. Delete one to attach another."
-msgstr ""
+msgstr "पोस्ट में फ़ाइलों की अधिकतम संख्या पूरी हो गई है। दूसरी फ़ाइल अटैच करने के लिए एक फ़ाइल मिटाएँ।"
 
 #: modules/johncms/forum/templates/public/components/footer.twig:17
 msgid "Users / guests"
-msgstr ""
+msgstr "उपयोगकर्ता / अतिथि"
 
 #: modules/johncms/forum/templates/public/components/footer.twig:22
 msgid "Forum rules"
-msgstr ""
+msgstr "फ़ोरम के नियम"
 
 #: modules/johncms/forum/templates/public/components/header.twig:12
 msgid "Read only"
-msgstr ""
+msgstr "सिर्फ़ पढ़ने के लिए"
 
 #: modules/johncms/forum/templates/public/components/header.twig:23
 msgid "Show for Period"
-msgstr ""
+msgstr "अवधि के अनुसार दिखाएँ"
 
 #: modules/johncms/forum/templates/public/components/header.twig:27
 msgid "Last activity"
-msgstr ""
+msgstr "पिछली गतिविधि"
 
 #: modules/johncms/forum/templates/public/components/header.twig:36
 #: modules/johncms/forum/templates/public/search.twig:41
 #: modules/johncms/forum/templates/public/search.twig:90
 msgid "Search the forum"
-msgstr ""
+msgstr "फ़ोरम में खोजें"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited:"
-msgstr ""
+msgstr "संपादित:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:30
 msgid "Edited"
-msgstr ""
+msgstr "संपादित"
 
 #: modules/johncms/forum/templates/public/components/message.twig:33
 #: modules/johncms/forum/templates/public/components/topic-row.twig:19
 #: modules/johncms/forum/templates/public/topic.twig:109
 msgid "Deleted"
-msgstr ""
+msgstr "मिटाया गया"
 
 #: modules/johncms/forum/templates/public/components/message.twig:34
 msgid "Post deleted:"
-msgstr ""
+msgstr "पोस्ट मिटाई गई:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:36
 msgid "Post restored by:"
-msgstr ""
+msgstr "पोस्ट किसने बहाल की:"
 
 #: modules/johncms/forum/templates/public/components/message.twig:39
 #: modules/johncms/forum/templates/public/components/message.twig:41
 msgid "Select for deleting"
-msgstr ""
+msgstr "मिटाने के लिए चुनें"
 
 #: modules/johncms/forum/templates/public/components/message.twig:53
 msgid "A deleted post"
-msgstr ""
+msgstr "मिटाई गई पोस्ट"
 
 #: modules/johncms/forum/templates/public/components/message.twig:68
 msgid "Attached files"
-msgstr ""
+msgstr "अटैच की गई फ़ाइलें"
 
 #: modules/johncms/forum/templates/public/components/message.twig:85
 #: modules/johncms/forum/templates/public/files-list.twig:65
 msgid "Downloads"
-msgstr ""
+msgstr "डाउनलोड"
 
 #: modules/johncms/forum/templates/public/components/message.twig:90
 msgid "Delete the file?"
-msgstr ""
+msgstr "क्या फ़ाइल मिटाएँ?"
 
 #: modules/johncms/forum/templates/public/components/message.twig:116
 #: modules/johncms/forum/templates/public/topic.twig:42
 msgid "Reply"
-msgstr ""
+msgstr "जवाब दें"
 
 #: modules/johncms/forum/templates/public/components/message.twig:119
 msgid "Quote"
-msgstr ""
+msgstr "उद्धृत करें"
 
 #: modules/johncms/forum/templates/public/components/message.twig:141
 msgid "Restore"
-msgstr ""
+msgstr "बहाल करें"
 
 #: modules/johncms/forum/templates/public/components/message.twig:148
 msgid "Do you really want to delete?"
-msgstr ""
+msgstr "क्या आप वाकई मिटाना चाहते हैं?"
 
 #: modules/johncms/forum/templates/public/components/message.twig:149
 msgid "This is the last post of the topic: the topic is deleted with it."
-msgstr ""
+msgstr "यह विषय की आखिरी पोस्ट है। इसके साथ विषय भी मिट जाएगा।"
 
 #: modules/johncms/forum/templates/public/components/move-topic-fields.twig:9
 msgid "New section"
-msgstr ""
+msgstr "नया अनुभाग"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:23
 msgid "Question"
-msgstr ""
+msgstr "सवाल"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:26
 msgid "Up to 200 characters."
-msgstr ""
+msgstr "अधिकतम 200 वर्ण।"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:32
 msgid "Answers"
-msgstr ""
+msgstr "जवाब"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:33
 msgid "Two at least, up to 150 characters each. Empty fields are left out."
-msgstr ""
+msgstr "कम से कम दो जवाब, हर जवाब में अधिकतम 150 वर्ण। खाली फ़ील्ड छोड़ दिए जाएँगे।"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:55
 msgid "Add Answer"
-msgstr ""
+msgstr "जवाब जोड़ें"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:60
 msgid "Delete last"
-msgstr ""
+msgstr "आखिरी जवाब मिटाएँ"
 
 #: modules/johncms/forum/templates/public/components/poll-form.twig:78
 msgid "Do you really want to delete the answer?"
-msgstr ""
+msgstr "क्या आप वाकई यह जवाब मिटाना चाहते हैं?"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:26
 #: modules/johncms/forum/templates/public/components/poll.twig:52
 msgid "Vote"
-msgstr ""
+msgstr "वोट दें"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:27
 msgid "Results"
-msgstr ""
+msgstr "नतीजे"
 
 #: modules/johncms/forum/templates/public/components/poll.twig:44
 msgid "Total votes"
-msgstr ""
+msgstr "कुल वोट"
 
 #: modules/johncms/forum/templates/public/components/post-edit-form.twig:29
 #: modules/johncms/forum/templates/public/new-topic.twig:59
@@ -1535,343 +1535,343 @@ msgstr ""
 #: modules/johncms/forum/templates/public/topic.twig:304
 #: modules/johncms/forum/templates/public/topic.twig:306
 msgid "Message"
-msgstr ""
+msgstr "पोस्ट"
 
 #: modules/johncms/forum/templates/public/components/post-preview.twig:9
 #: modules/johncms/forum/templates/public/components/post-preview.twig:11
 #: modules/johncms/forum/templates/public/new-topic.twig:97
 msgid "Preview"
-msgstr ""
+msgstr "प्रीव्यू"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:30
 msgid "No topics yet"
-msgstr ""
+msgstr "अभी कोई विषय नहीं है"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:35
 msgid "Subsections of %s"
-msgstr ""
+msgstr "%s के उप-अनुभाग"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:56
 #: modules/johncms/forum/templates/public/components/stat.twig:11
 #: modules/johncms/forum/templates/public/topic-list.twig:35
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s विषय"
+msgstr[1] "%s विषय"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:57
 #: modules/johncms/forum/templates/public/components/stat.twig:12
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:10
 msgid "%s post"
 msgid_plural "%s posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s पोस्ट"
+msgstr[1] "%s पोस्ट"
 
 #: modules/johncms/forum/templates/public/components/section-row.twig:59
 msgid "Open the section"
-msgstr ""
+msgstr "अनुभाग खोलें"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:39
 msgid "No posts here"
-msgstr ""
+msgstr "यहाँ कोई पोस्ट नहीं है"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:40
 msgid "The filter by author leaves none of them."
-msgstr ""
+msgstr "इस लेखक से मेल खाने वाली कोई पोस्ट नहीं है।"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:48
 msgid "Delete the chosen posts?"
-msgstr ""
+msgstr "क्या चुनी गई पोस्ट मिटाएँ?"
 
 #: modules/johncms/forum/templates/public/components/topic-posts.twig:51
 msgid "Delete selected"
-msgstr ""
+msgstr "चुनी गई पोस्ट मिटाएँ"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "New posts — to the last page"
-msgstr ""
+msgstr "नई पोस्ट के लिए आखिरी पेज पर जाएँ"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:15
 msgid "To the last page"
-msgstr ""
+msgstr "आखिरी पेज पर जाएँ"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:16
 #: modules/johncms/forum/templates/public/topic.twig:106
 msgid "Pinned"
-msgstr ""
+msgstr "पिन किया गया"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:18
 #: modules/johncms/forum/templates/public/topic.twig:107
 msgid "Closed"
-msgstr ""
+msgstr "बंद"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:27
 msgid "last:"
-msgstr ""
+msgstr "आखिरी:"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:33
 #: modules/johncms/forum/templates/public/topic.twig:110
 msgid "deleted by %s"
-msgstr ""
+msgstr "%s ने मिटाया"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:48
 #: modules/johncms/forum/templates/public/topic.twig:92
 msgid "Restore Topic"
-msgstr ""
+msgstr "विषय बहाल करें"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 msgid "Delete the topic for good?"
-msgstr ""
+msgstr "क्या विषय हमेशा के लिए मिटाएँ?"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:55
 #: modules/johncms/forum/templates/public/topic.twig:265
 msgid "Its posts, poll and files go too. This cannot be undone."
-msgstr ""
+msgstr "इसकी पोस्ट, पोल और फ़ाइलें भी मिट जाएँगी। इसे वापस नहीं किया जा सकता।"
 
 #: modules/johncms/forum/templates/public/components/topic-row.twig:56
 #: modules/johncms/forum/templates/public/components/topic-row.twig:59
 #: modules/johncms/forum/templates/public/topic.twig:204
 #: modules/johncms/forum/templates/public/topic.twig:264
 msgid "Delete for good"
-msgstr ""
+msgstr "हमेशा के लिए मिटाएँ"
 
 #: modules/johncms/forum/templates/public/components/topic-stats.twig:11
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s व्यू"
+msgstr[1] "%s व्यू"
 
 #: modules/johncms/forum/templates/public/curators.twig:23
 msgid "Curators are chosen among those who write in the topic."
-msgstr ""
+msgstr "क्यूरेटर उन लोगों में से चुने जाते हैं जो इस विषय में लिखते हैं।"
 
 #: modules/johncms/forum/templates/public/curators.twig:26
 #: modules/johncms/forum/templates/public/filter-by-author.twig:31
 #: modules/johncms/forum/templates/public/filter-by-author.twig:50
 #: modules/johncms/forum/templates/public/move-topic.twig:32
 msgid "Back to topic"
-msgstr ""
+msgstr "विषय पर वापस जाएँ"
 
 #: modules/johncms/forum/templates/public/curators.twig:32
 msgid "A curator moderates this topic only."
-msgstr ""
+msgstr "क्यूरेटर सिर्फ़ इसी विषय का मॉडरेशन करता है।"
 
 #: modules/johncms/forum/templates/public/files-list.twig:26
 #: modules/johncms/forum/templates/public/files-sections.twig:24
 #: modules/johncms/forum/templates/public/poll-voters.twig:23
 #: modules/johncms/forum/templates/public/visitors.twig:35
 msgid "Total"
-msgstr ""
+msgstr "कुल"
 
 #: modules/johncms/forum/templates/public/files-list.twig:63
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/forum/templates/public/files-list.twig:72
 msgid "To topic"
-msgstr ""
+msgstr "विषय पर जाएँ"
 
 #: modules/johncms/forum/templates/public/files-sections.twig:60
 msgid "The files attached to the posts appear here."
-msgstr ""
+msgstr "पोस्ट के साथ अटैच की गई फ़ाइलें यहाँ दिखती हैं।"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:37
 msgid "Filter will be display posts from selected authors only"
-msgstr ""
+msgstr "फ़िल्टर सिर्फ़ चुने गए लेखकों की पोस्ट दिखाएगा"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:52
 #: modules/johncms/forum/templates/public/topic.twig:132
 #: modules/johncms/forum/templates/public/topic.twig:180
 msgid "Cancel Filter"
-msgstr ""
+msgstr "फ़िल्टर हटाएँ"
 
 #: modules/johncms/forum/templates/public/filter-by-author.twig:54
 msgid "Filter"
-msgstr ""
+msgstr "फ़िल्टर करें"
 
 #: modules/johncms/forum/templates/public/index.twig:17
 msgid "Ask questions, share your experience, and join the discussions."
-msgstr ""
+msgstr "सवाल पूछें, अपना अनुभव साझा करें और चर्चाओं में शामिल हों।"
 
 #: modules/johncms/forum/templates/public/move-topic.twig:26
 #: modules/johncms/forum/templates/public/topic.twig:241
 msgid "Move"
-msgstr ""
+msgstr "स्थानांतरित करें"
 
 #: modules/johncms/forum/templates/public/move-topic.twig:30
 msgid "There is no other section of topics to move it to."
-msgstr ""
+msgstr "इसे ले जाने के लिए कोई दूसरा विषयों वाला अनुभाग नहीं है।"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:24
 msgid "In the section"
-msgstr ""
+msgstr "इस अनुभाग में"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:52
 msgid "From 3 to 200 characters, not repeating a topic of this section."
-msgstr ""
+msgstr "3 से 200 वर्ण। इस अनुभाग में पहले से मौजूद विषय का नाम दोबारा इस्तेमाल न करें।"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:78
 msgid "Left empty, the templates of the forum settings are used."
-msgstr ""
+msgstr "इन्हें खाली छोड़ने पर फ़ोरम की सेटिंग्स के टेम्पलेट इस्तेमाल होंगे।"
 
 #: modules/johncms/forum/templates/public/new-topic.twig:100
 msgid "Create topic"
-msgstr ""
+msgstr "विषय बनाएँ"
 
 #: modules/johncms/forum/templates/public/reply-message.twig:68
 #: modules/johncms/forum/templates/public/topic.twig:317
 msgid "Write"
-msgstr ""
+msgstr "लिखें"
 
 #: modules/johncms/forum/templates/public/search.twig:30
 msgid "Found"
-msgstr ""
+msgstr "मिले"
 
 #: modules/johncms/forum/templates/public/search.twig:49
 msgid "Search in the topic names"
-msgstr ""
+msgstr "विषयों के नाम में खोजें"
 
 #: modules/johncms/forum/templates/public/search.twig:70
 msgid "Go to Topic"
-msgstr ""
+msgstr "विषय पर जाएँ"
 
 #: modules/johncms/forum/templates/public/search.twig:83
 msgid "Your search did not match any results"
-msgstr ""
+msgstr "आपकी खोज से मेल खाता कोई नतीजा नहीं मिला"
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the posts."
-msgstr ""
+msgstr "दूसरे शब्द आज़माएँ या पोस्ट में खोजें।"
 
 #: modules/johncms/forum/templates/public/search.twig:84
 msgid "Try other words or search in the topic names."
-msgstr ""
+msgstr "दूसरे शब्द आज़माएँ या विषय के नाम में खोजें।"
 
 #: modules/johncms/forum/templates/public/search.twig:91
 msgid "Over the posts or the names of the topics, without regard to case; from 4 to 64 characters. The best matches come first."
-msgstr ""
+msgstr "पोस्ट या विषय के नाम में खोजें। बड़े और छोटे अक्षरों में फ़र्क नहीं किया जाता। 4 से 64 वर्ण दर्ज करें। सबसे ज़्यादा मेल खाने वाले नतीजे पहले दिखेंगे।"
 
 #: modules/johncms/forum/templates/public/search.twig:97
 msgid "Search History"
-msgstr ""
+msgstr "खोज इतिहास"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Do you really want to clear the search history?"
-msgstr ""
+msgstr "क्या आप वाकई खोज इतिहास साफ़ करना चाहते हैं?"
 
 #: modules/johncms/forum/templates/public/search.twig:103
 msgid "Clear"
-msgstr ""
+msgstr "साफ़ करें"
 
 #: modules/johncms/forum/templates/public/search.twig:105
 msgid "Clear history"
-msgstr ""
+msgstr "इतिहास साफ़ करें"
 
 #: modules/johncms/forum/templates/public/section.twig:26
 msgid "Section Files"
-msgstr ""
+msgstr "अनुभाग की फ़ाइलें"
 
 #: modules/johncms/forum/templates/public/section.twig:38
 msgid "There are no sections in this category"
-msgstr ""
+msgstr "इस श्रेणी में कोई अनुभाग नहीं है"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 msgid "Mark every topic as read?"
-msgstr ""
+msgstr "सभी विषयों को पढ़ा गया चिह्नित करें?"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:23
 #: modules/johncms/forum/templates/public/topic-list.twig:26
 msgid "Mark as read"
-msgstr ""
+msgstr "पढ़ा गया चिह्नित करें"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:45
 msgid "Hours"
-msgstr ""
+msgstr "घंटे"
 
 #: modules/johncms/forum/templates/public/topic-list.twig:47
 msgid "Show period"
-msgstr ""
+msgstr "अवधि दिखाएँ"
 
 #: modules/johncms/forum/templates/public/topic.twig:50
 msgid "Actions with topic"
-msgstr ""
+msgstr "विषय की कार्रवाइयाँ"
 
 #: modules/johncms/forum/templates/public/topic.twig:59
 msgid "Move Topic"
-msgstr ""
+msgstr "विषय स्थानांतरित करें"
 
 #: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Unfix Topic"
-msgstr ""
+msgstr "विषय का पिन हटाएँ"
 
 #: modules/johncms/forum/templates/public/topic.twig:62
 msgid "Pin Topic"
-msgstr ""
+msgstr "विषय पिन करें"
 
 #: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Open Topic"
-msgstr ""
+msgstr "विषय खोलें"
 
 #: modules/johncms/forum/templates/public/topic.twig:65
 msgid "Close Topic"
-msgstr ""
+msgstr "विषय बंद करें"
 
 #: modules/johncms/forum/templates/public/topic.twig:70
 msgid "Curators of the Topic"
-msgstr ""
+msgstr "विषय के क्यूरेटर"
 
 #: modules/johncms/forum/templates/public/topic.twig:129
 msgid "Filter by author is activated"
-msgstr ""
+msgstr "लेखक से फ़िल्टर चालू है"
 
 #: modules/johncms/forum/templates/public/topic.twig:191
 #: modules/johncms/forum/templates/public/visitors.twig:28
 msgid "Who is here"
-msgstr ""
+msgstr "यहाँ कौन है"
 
 #: modules/johncms/forum/templates/public/topic.twig:199
 #: modules/johncms/forum/templates/public/topic.twig:259
 msgid "Hide"
-msgstr ""
+msgstr "छिपाएँ"
 
 #: modules/johncms/forum/templates/public/topic.twig:205
 msgid "Its files go too. This cannot be undone."
-msgstr ""
+msgstr "इसकी फ़ाइलें भी मिट जाएँगी। इसे वापस नहीं किया जा सकता।"
 
 #: modules/johncms/forum/templates/public/topic.twig:250
 msgid "Delete the topic?"
-msgstr ""
+msgstr "क्या विषय मिटाएँ?"
 
 #: modules/johncms/forum/templates/public/topic.twig:273
 msgid "Do you really want to delete a poll?"
-msgstr ""
+msgstr "क्या आप वाकई पोल मिटाना चाहते हैं?"
 
 #: modules/johncms/forum/templates/public/topic.twig:299
 msgid "Do not answer this post"
-msgstr ""
+msgstr "जवाब देना रद्द करें"
 
 #: modules/johncms/forum/templates/public/topic.twig:324
 msgid "The topic is closed: no new posts."
-msgstr ""
+msgstr "विषय बंद है। इसमें नई पोस्ट नहीं लिख सकते।"
 
 #: modules/johncms/forum/templates/public/topic.twig:328
 msgid "Sign in to answer in the topic."
-msgstr ""
+msgstr "विषय में जवाब देने के लिए साइन इन करें।"
 
 #: modules/johncms/forum/templates/public/topics.twig:56
 msgid "No topics in this section"
-msgstr ""
+msgstr "इस अनुभाग में कोई विषय नहीं है"
 
 #: modules/johncms/forum/templates/public/topics.twig:57
 msgid "Start the first one."
-msgstr ""
+msgstr "पहला विषय आप शुरू करें।"
 
 #: modules/johncms/forum/templates/public/visitors.twig:29
 #: modules/johncms/forum/templates/public/visitors.twig:33
 msgid "Users"
-msgstr ""
+msgstr "उपयोगकर्ता"
 
 #: modules/johncms/forum/templates/public/visitors.twig:30
 msgid "Guests"
-msgstr ""
+msgstr "अतिथि"
 

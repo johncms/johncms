@@ -22,18 +22,18 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:40
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:164
 msgid "My Account"
-msgstr ""
+msgstr "मेरा खाता"
 
 #: themes/default/templates/components/site-topbar.twig:31
 #: modules/johncms/profile/templates/public/account.twig:49
 msgid "Public profile"
-msgstr ""
+msgstr "सार्वजनिक प्रोफ़ाइल"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:63
 #: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:29
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:111
 msgid "My Profile"
-msgstr ""
+msgstr "मेरी प्रोफ़ाइल"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:73
 #: modules/johncms/profile/src/Application/Notifications/GuestbookNotificationProvider.php:34
@@ -43,70 +43,70 @@ msgstr ""
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:25
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:29
 msgid "Guestbook"
-msgstr ""
+msgstr "अतिथि पुस्तिका"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:74
 #, php-format
 msgid "Guestbook: %s"
-msgstr ""
+msgstr "अतिथि पुस्तिका: %s"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:75
 #, php-format
 msgid "%d entry"
 msgid_plural "%d entries"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d संदेश"
+msgstr[1] "%d संदेश"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:76
 msgid "No entries yet. Be the first."
-msgstr ""
+msgstr "अभी कोई संदेश नहीं है। पहला संदेश आप लिखें।"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:77
 msgid "Write an entry"
-msgstr ""
+msgstr "संदेश लिखें"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:78
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to write in the guestbook."
-msgstr ""
+msgstr "आपने साइन इन नहीं किया है। अतिथि पुस्तिका में लिखने के लिए <a href=\"/login/\">साइन इन करें</a>।"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:79
 msgid "The entry was added"
-msgstr ""
+msgstr "संदेश जोड़ दिया गया"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:80
 msgid "The entry was saved"
-msgstr ""
+msgstr "संदेश सहेज लिया गया"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:81
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:145
 msgid "The entry was deleted"
-msgstr ""
+msgstr "संदेश मिटा दिया गया"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:82
 msgid "Delete this entry?"
-msgstr ""
+msgstr "क्या यह संदेश मिटाएँ?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:84
 #, php-format
 msgid "Delete %d entry of %s here?"
 msgid_plural "Delete all %d entries of %s here?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "क्या यहाँ %2$s का %1$d संदेश मिटाएँ?"
+msgstr[1] "क्या यहाँ %2$s के सभी %1$d संदेश मिटाएँ?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format
 msgid "%d entry was deleted"
 msgid_plural "%d entries were deleted"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d संदेश मिटाया गया"
+msgstr[1] "%d संदेश मिटाए गए"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:89
 msgid "Edit entry"
-msgstr ""
+msgstr "संदेश संपादित करें"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:90
 msgid "Enter the text of the entry"
-msgstr ""
+msgstr "संदेश का टेक्स्ट दर्ज करें"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:64
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:75
@@ -116,44 +116,44 @@ msgstr ""
 #: modules/johncms/profile/templates/public/view.twig:247
 #: modules/johncms/profile/templates/public/view.twig:250
 msgid "Activity"
-msgstr ""
+msgstr "गतिविधि"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:72
 #, php-format
 msgid "Activity: %s"
-msgstr ""
+msgstr "गतिविधि: %s"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
 #: modules/johncms/profile/templates/public/account.twig:23
 msgid "Messages"
-msgstr ""
+msgstr "संदेश"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
 msgid "Themes"
-msgstr ""
+msgstr "थीम"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
 msgid "Guestbook entries"
-msgstr ""
+msgstr "अतिथि पुस्तिका के संदेश"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:55
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:55
 msgid "An error occurred"
-msgstr ""
+msgstr "एक त्रुटि हुई"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:62
 msgid "The avatar is successfully uploaded"
-msgstr ""
+msgstr "अवतार अपलोड हो गया"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:104
 msgid "Upload Avatar"
-msgstr ""
+msgstr "अवतार अपलोड करें"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:97
 msgid "User banned"
-msgstr ""
+msgstr "उपयोगकर्ता को प्रतिबंधित कर दिया गया"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:111
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:132
@@ -161,62 +161,62 @@ msgstr ""
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:236
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:141
 msgid "Wrong data"
-msgstr ""
+msgstr "अमान्य डेटा"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:118
 msgid "Ban terminated"
-msgstr ""
+msgstr "प्रतिबंध समाप्त कर दिया गया"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:137
 msgid "Ban deleted"
-msgstr ""
+msgstr "प्रतिबंध मिटा दिया गया"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:150
 msgid "Violations history cleared"
-msgstr ""
+msgstr "उल्लंघनों का इतिहास साफ़ कर दिया गया"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:156
 msgid "Violations History"
-msgstr ""
+msgstr "उल्लंघनों का इतिहास"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:179
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:203
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:216
 msgid "Ban the User"
-msgstr ""
+msgstr "उपयोगकर्ता को प्रतिबंधित करें"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:59
 msgid "Password successfully changed"
-msgstr ""
+msgstr "पासवर्ड बदल दिया गया"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:66
 #: modules/johncms/profile/templates/public/account.twig:37
 msgid "Change Password"
-msgstr ""
+msgstr "पासवर्ड बदलें"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:69
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:159
 msgid "Data saved"
-msgstr ""
+msgstr "डेटा सहेज लिया गया"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:81
 msgid "Avatar is successfully removed"
-msgstr ""
+msgstr "अवतार हटा दिया गया"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:93
 msgid "Photo is successfully removed"
-msgstr ""
+msgstr "फ़ोटो हटा दी गई"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:167
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:202
 #: modules/johncms/profile/templates/public/account.twig:61
 msgid "Edit Profile"
-msgstr ""
+msgstr "प्रोफ़ाइल संपादित करें"
 
 #: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:31
 #: modules/johncms/profile/templates/public/view.twig:309
 msgid "IP History"
-msgstr ""
+msgstr "IP इतिहास"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:69
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:167
@@ -228,98 +228,98 @@ msgstr ""
 #: modules/johncms/profile/templates/public/view.twig:190
 #: modules/johncms/profile/templates/public/view.twig:194
 msgid "Karma"
-msgstr ""
+msgstr "कर्मा"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:77
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:237
 msgid "Access forbidden"
-msgstr ""
+msgstr "पहुँच की अनुमति नहीं है"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
 msgid "New responses"
-msgstr ""
+msgstr "नए जवाब"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"
-msgstr ""
+msgstr "आपका वोट दर्ज हो गया है"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:199
 msgid "Vote for"
-msgstr ""
+msgstr "वोट दें"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:216
 #: modules/johncms/profile/templates/public/components/list-footer.twig:9
 msgid "Back"
-msgstr ""
+msgstr "वापस"
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:34
 #: modules/johncms/profile/templates/public/account.twig:39
 msgid "Linked accounts"
-msgstr ""
+msgstr "लिंक किए गए खाते"
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:58
 msgid "The service has been detached"
-msgstr ""
+msgstr "सेवा का लिंक हटा दिया गया है"
 
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:62
 msgid "The photo is successfully uploaded"
-msgstr ""
+msgstr "फ़ोटो अपलोड हो गई"
 
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:68
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:104
 msgid "Upload Photo"
-msgstr ""
+msgstr "फ़ोटो अपलोड करें"
 
 #: modules/johncms/profile/src/Application/Controllers/ProfileController.php:30
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:111
 msgid "User Profile"
-msgstr ""
+msgstr "उपयोगकर्ता की प्रोफ़ाइल"
 
 #: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:26
 msgid "Reset user settings"
-msgstr ""
+msgstr "उपयोगकर्ता की सेटिंग्स रीसेट करें"
 
 #: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:38
 #, php-format
 msgid "For user %s default settings were set."
-msgstr ""
+msgstr "%s के लिए डिफ़ॉल्ट सेटिंग्स लागू कर दी गईं।"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
 #: modules/johncms/profile/templates/public/account.twig:38
 msgid "My Devices"
-msgstr ""
+msgstr "मेरे डिवाइस"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:79
 msgid "The device has been signed out"
-msgstr ""
+msgstr "डिवाइस से साइन आउट कर दिया गया है"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:94
 #, php-format
 msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d डिवाइस से साइन आउट कर दिया गया है"
+msgstr[1] "%d डिवाइस से साइन आउट कर दिया गया है"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:96
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:119
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:203
 msgid "Settings saved successfully"
-msgstr ""
+msgstr "सेटिंग्स सहेज ली गईं"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:103
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:207
 msgid "Default settings are set"
-msgstr ""
+msgstr "डिफ़ॉल्ट सेटिंग्स लागू कर दी गईं"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:163
 #: modules/johncms/profile/templates/public/account.twig:36
 #: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
 msgid "Settings"
-msgstr ""
+msgstr "सेटिंग्स"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:184
 msgid "General"
-msgstr ""
+msgstr "सामान्य"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:189
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
@@ -328,122 +328,122 @@ msgstr ""
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:11
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:15
 msgid "Forum"
-msgstr ""
+msgstr "फ़ोरम"
 
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
 msgid "For registered users only"
-msgstr ""
+msgstr "केवल पंजीकृत उपयोगकर्ताओं के लिए"
 
 #: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:227
 msgid "Ban"
-msgstr ""
+msgstr "प्रतिबंध"
 
 #: modules/johncms/profile/src/Application/Services/ProfilePermissions.php:29
 msgid "Delete a karma entry"
-msgstr ""
+msgstr "कर्मा रिकॉर्ड मिटाएँ"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
-msgstr ""
+msgstr "सभी फ़ील्ड भरना ज़रूरी है"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:43
 msgid "Old password entered incorrectly"
-msgstr ""
+msgstr "पुराना पासवर्ड गलत है"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:47
 msgid "The password confirmation you entered is wrong"
-msgstr ""
+msgstr "पासवर्ड की पुष्टि मेल नहीं खाती"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:52
 msgid "The password must contain at least 6 characters"
-msgstr ""
+msgstr "पासवर्ड में कम से कम 6 वर्ण होने चाहिए"
 
 #: modules/johncms/profile/src/Application/UseCases/GetActivityUseCase.php:135
 msgid "Guestbook entry"
-msgstr ""
+msgstr "अतिथि पुस्तिका का संदेश"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanFormContextUseCase.php:34
 msgid "You do not have enough rights to ban this user"
-msgstr ""
+msgstr "आपको इस उपयोगकर्ता को प्रतिबंधित करने की अनुमति नहीं है"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42
 #: modules/johncms/profile/templates/public/ban.twig:23
 msgid "Full block"
-msgstr ""
+msgstr "पूरी तरह ब्लॉक करें"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:43
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:44
 #: modules/johncms/profile/templates/public/ban.twig:27
 msgid "Private messages"
-msgstr ""
+msgstr "निजी संदेश"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:45
 #: modules/johncms/profile/templates/public/ban.twig:31
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:37
 msgid "Comments"
-msgstr ""
+msgstr "टिप्पणियाँ"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:48
 #: modules/johncms/profile/templates/public/ban.twig:47
 msgid "Library"
-msgstr ""
+msgstr "लाइब्रेरी"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:70
 msgid "Cancel Ban"
-msgstr ""
+msgstr "प्रतिबंध समाप्त करें"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:71
 msgid "Ban time is going to the end. Infrigement will be saved in the bans history"
-msgstr ""
+msgstr "प्रतिबंध समाप्त होगा। उल्लंघन प्रतिबंधों के इतिहास में बना रहेगा।"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:78
 msgid "Delete Ban"
-msgstr ""
+msgstr "प्रतिबंध मिटाएँ"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:79
 msgid "Removing ban along with a record in the bans history"
-msgstr ""
+msgstr "प्रतिबंध और इतिहास में उसका रिकॉर्ड मिटाएँ"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:91
 #: modules/johncms/profile/templates/public/ban.twig:73
 msgid "Till cancel"
-msgstr ""
+msgstr "रद्द किए जाने तक"
 
 #: modules/johncms/profile/src/Application/UseCases/GetEditContextUseCase.php:45
 msgid "You cannot edit profile of higher administration"
-msgstr ""
+msgstr "आप उच्च स्तर के एडमिन की प्रोफ़ाइल संपादित नहीं कर सकते"
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:72
 msgid "All"
-msgstr ""
+msgstr "सभी"
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:73
 #: modules/johncms/profile/templates/public/karma-vote.twig:17
 msgid "Positive"
-msgstr ""
+msgstr "सकारात्मक"
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:74
 #: modules/johncms/profile/templates/public/karma-vote.twig:21
 msgid "Negative"
-msgstr ""
+msgstr "नकारात्मक"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileSectionsUseCase.php:42
 msgid "Statistic"
-msgstr ""
+msgstr "आँकड़े"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:194
 #: modules/johncms/profile/templates/public/view.twig:138
 msgid "Pending confirmation"
-msgstr ""
+msgstr "पुष्टि बाकी है"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:201
 msgid "E-mail address is not confirmed"
-msgstr ""
+msgstr "ईमेल पते की पुष्टि नहीं हुई है"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:221
 msgid "Edit"
-msgstr ""
+msgstr "संपादित करें"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:224
 #: modules/johncms/profile/templates/public/edit.twig:29
@@ -453,162 +453,162 @@ msgstr ""
 #: modules/johncms/profile/templates/public/karma.twig:52
 #: modules/johncms/profile/templates/public/karma.twig:54
 msgid "Delete"
-msgstr ""
+msgstr "मिटाएँ"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:75
 msgid "Signed in with a password"
-msgstr ""
+msgstr "पासवर्ड से साइन इन किया"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:80
 #, php-format
 msgid "Signed in through %s"
-msgstr ""
+msgstr "%s के ज़रिए साइन इन किया"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
-msgstr ""
+msgstr "आपको उपयोगकर्ताओं के लिए वोट देने की अनुमति नहीं है"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:52
 msgid "It is forbidden to vote for administration"
-msgstr ""
+msgstr "प्रशासन के सदस्यों के लिए वोट देना मना है"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:56
 msgid "Cheating karma is forbidden"
-msgstr ""
+msgstr "धोखे से कर्मा बढ़ाना मना है"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:62
 #, php-format
 msgid "Users can take part in voting if they have stayed on a site not less %s and their score on the forum %d posts."
-msgstr ""
+msgstr "वोट देने के लिए उपयोगकर्ताओं को साइट पर कम से कम %s पूरे करने और फ़ोरम में %d पोस्ट लिखने होंगे।"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:63
 msgid "days"
-msgstr ""
+msgstr "दिन"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:70
 msgid "You can vote for single user just one time for 24 hours"
-msgstr ""
+msgstr "आप किसी उपयोगकर्ता को 24 घंटे में सिर्फ़ एक बार वोट दे सकते हैं"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:76
 #, php-format
 msgid "You have exceeded the limit of votes. New voices will be added %s"
-msgstr ""
+msgstr "आप वोट देने की सीमा पार कर चुके हैं। नए वोट %s को मिलेंगे।"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:123
 msgid "Confirm email change"
-msgstr ""
+msgstr "ईमेल बदलने की पुष्टि करें"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:140
 msgid "The procedure for changing the email address was started"
-msgstr ""
+msgstr "ईमेल पता बदलने की प्रक्रिया शुरू हो गई है"
 
 #: modules/johncms/profile/src/Application/UseCases/UploadAvatarUseCase.php:29
 #: modules/johncms/profile/src/Application/UseCases/UploadPhotoUseCase.php:31
 msgid "The weight of the file exceeds"
-msgstr ""
+msgstr "फ़ाइल का आकार सीमा से बड़ा है"
 
 #: modules/johncms/profile/templates/public/account.twig:21
 msgid "Communication"
-msgstr ""
+msgstr "बातचीत"
 
 #: modules/johncms/profile/templates/public/account.twig:24
 msgid "My guestbook"
-msgstr ""
+msgstr "मेरी अतिथि पुस्तिका"
 
 #: modules/johncms/profile/templates/public/account.twig:29
 msgid "Sections"
-msgstr ""
+msgstr "अनुभाग"
 
 #: modules/johncms/profile/templates/public/account.twig:34
 msgid "Account and security"
-msgstr ""
+msgstr "खाता और सुरक्षा"
 
 #: modules/johncms/profile/templates/public/account.twig:58
 #: modules/johncms/profile/templates/public/view.twig:135
 msgid "Registered"
-msgstr ""
+msgstr "पंजीकरण की तारीख"
 
 #: modules/johncms/profile/templates/public/account.twig:79
 msgid "Unread messages"
-msgstr ""
+msgstr "अपठित संदेश"
 
 #: modules/johncms/profile/templates/public/activity.twig:22
 #: modules/johncms/profile/templates/public/ip-history.twig:25
 #: modules/johncms/profile/templates/public/karma.twig:29
 msgid "The list is empty"
-msgstr ""
+msgstr "सूची खाली है"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:20
 msgid "User:"
-msgstr ""
+msgstr "उपयोगकर्ता:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:31
 msgid "Active"
-msgstr ""
+msgstr "सक्रिय"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:43
 msgid "Blocked by:"
-msgstr ""
+msgstr "प्रतिबंध किसने लगाया:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:47
 msgid "Time:"
-msgstr ""
+msgstr "अवधि:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:51
 msgid "Remains:"
-msgstr ""
+msgstr "बाकी समय:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:70
 msgid "List is empty"
-msgstr ""
+msgstr "सूची खाली है"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Are you sure want to clean entire history of user violations?"
-msgstr ""
+msgstr "क्या आप वाकई उपयोगकर्ता के उल्लंघनों का पूरा इतिहास साफ़ करना चाहते हैं?"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Clear"
-msgstr ""
+msgstr "साफ़ करें"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:78
 msgid "Clear history"
-msgstr ""
+msgstr "इतिहास साफ़ करें"
 
 #: modules/johncms/profile/templates/public/ban.twig:17
 msgid "Ban:"
-msgstr ""
+msgstr "प्रतिबंध:"
 
 #: modules/johncms/profile/templates/public/ban.twig:19
 msgid "Ban type"
-msgstr ""
+msgstr "प्रतिबंध का प्रकार"
 
 #: modules/johncms/profile/templates/public/ban.twig:51
 msgid "Ban time"
-msgstr ""
+msgstr "प्रतिबंध की अवधि"
 
 #: modules/johncms/profile/templates/public/ban.twig:53
 msgid "Time"
-msgstr ""
+msgstr "अवधि"
 
 #: modules/johncms/profile/templates/public/ban.twig:58
 msgid "Minutes (60 max.)"
-msgstr ""
+msgstr "मिनट (अधिकतम 60)"
 
 #: modules/johncms/profile/templates/public/ban.twig:62
 msgid "Hours (24 max.)"
-msgstr ""
+msgstr "घंटे (अधिकतम 24)"
 
 #: modules/johncms/profile/templates/public/ban.twig:67
 msgid "Days (30 max.)"
-msgstr ""
+msgstr "दिन (अधिकतम 30)"
 
 #: modules/johncms/profile/templates/public/ban.twig:78
 msgid "Reason"
-msgstr ""
+msgstr "कारण"
 
 #: modules/johncms/profile/templates/public/ban.twig:83
 msgid "Apply Ban"
-msgstr ""
+msgstr "प्रतिबंध लगाएँ"
 
 #: modules/johncms/profile/templates/public/ban.twig:84
 #: modules/johncms/profile/templates/public/edit.twig:273
@@ -619,181 +619,181 @@ msgstr ""
 #: modules/johncms/profile/templates/public/password.twig:53
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
-msgstr ""
+msgstr "रद्द करें"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
 #: modules/johncms/profile/templates/public/components/topic-row.twig:6
 msgid "Hidden"
-msgstr ""
+msgstr "छिपा हुआ"
 
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
-msgstr ""
+msgstr "कुल:"
 
 #: modules/johncms/profile/templates/public/components/message-row.twig:13
 #: modules/johncms/profile/templates/public/components/topic-row.twig:13
 msgid "To message"
-msgstr ""
+msgstr "संदेश पर जाएँ"
 
 #: modules/johncms/profile/templates/public/edit.twig:29
 msgid "Delete the avatar?"
-msgstr ""
+msgstr "क्या अवतार मिटाएँ?"
 
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
-msgstr ""
+msgstr "क्या फ़ोटो मिटाएँ?"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
-msgstr ""
+msgstr "उपयोगकर्ता नाम"
 
 #: modules/johncms/profile/templates/public/edit.twig:50
 #: modules/johncms/profile/templates/public/edit.twig:57
 #: modules/johncms/profile/templates/public/edit.twig:66
 msgid "Nickname"
-msgstr ""
+msgstr "उपनाम"
 
 #: modules/johncms/profile/templates/public/edit.twig:62
 msgid "Min.2, Max. 20"
-msgstr ""
+msgstr "कम से कम 2, अधिकतम 20"
 
 #: modules/johncms/profile/templates/public/edit.twig:70
 #: modules/johncms/profile/templates/public/edit.twig:76
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
-msgstr ""
+msgstr "स्थिति"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
-msgstr ""
+msgstr "अधिकतम 50"
 
 #: modules/johncms/profile/templates/public/edit.twig:84
 msgid "Avatar"
-msgstr ""
+msgstr "अवतार"
 
 #: modules/johncms/profile/templates/public/edit.twig:92
 #: modules/johncms/profile/templates/public/edit.twig:115
 msgid "Upload"
-msgstr ""
+msgstr "अपलोड करें"
 
 #: modules/johncms/profile/templates/public/edit.twig:94
 msgid "Select in Catalog"
-msgstr ""
+msgstr "कैटलॉग से चुनें"
 
 #: modules/johncms/profile/templates/public/edit.twig:104
 #: modules/johncms/profile/templates/public/edit.twig:108
 msgid "Photo"
-msgstr ""
+msgstr "फ़ोटो"
 
 #: modules/johncms/profile/templates/public/edit.twig:122
 msgid "Personal info"
-msgstr ""
+msgstr "निजी जानकारी"
 
 #: modules/johncms/profile/templates/public/edit.twig:125
 #: modules/johncms/profile/templates/public/edit.twig:131
 msgid "Your name"
-msgstr ""
+msgstr "आपका नाम"
 
 #: modules/johncms/profile/templates/public/edit.twig:137
 msgid "Date of birth (d.m.y)"
-msgstr ""
+msgstr "जन्म की तारीख (दिन.महीना.साल)"
 
 #: modules/johncms/profile/templates/public/edit.twig:140
 msgid "Day"
-msgstr ""
+msgstr "दिन"
 
 #: modules/johncms/profile/templates/public/edit.twig:146
 msgid "Month"
-msgstr ""
+msgstr "महीना"
 
 #: modules/johncms/profile/templates/public/edit.twig:152
 msgid "Year"
-msgstr ""
+msgstr "साल"
 
 #: modules/johncms/profile/templates/public/edit.twig:160
 #: modules/johncms/profile/templates/public/edit.twig:166
 #: modules/johncms/profile/templates/public/view.twig:154
 msgid "City, Country"
-msgstr ""
+msgstr "शहर, देश"
 
 #: modules/johncms/profile/templates/public/edit.twig:171
 #: modules/johncms/profile/templates/public/view.twig:179
 msgid "About myself"
-msgstr ""
+msgstr "मेरे बारे में"
 
 #: modules/johncms/profile/templates/public/edit.twig:175
 #: modules/johncms/profile/templates/public/view.twig:159
 msgid "Contacts"
-msgstr ""
+msgstr "संपर्क"
 
 #: modules/johncms/profile/templates/public/edit.twig:177
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:162
 msgid "Phone number"
-msgstr ""
+msgstr "फ़ोन नंबर"
 
 #: modules/johncms/profile/templates/public/edit.twig:188
 #: modules/johncms/profile/templates/public/edit.twig:194
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "E-mail"
-msgstr ""
+msgstr "ईमेल"
 
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
-msgstr ""
+msgstr "नया ईमेल पता:"
 
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
-msgstr ""
+msgstr "अपना ईमेल देखें और पते की पुष्टि करें।"
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
-msgstr ""
+msgstr "प्रोफ़ाइल में दिखाएँ"
 
 #: modules/johncms/profile/templates/public/edit.twig:209
 msgid "Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account."
-msgstr ""
+msgstr "ध्यान दें! अपना ईमेल सही दर्ज करें। आपका पासवर्ड इस खाते में दर्ज ईमेल पते पर भेजा जाएगा।"
 
 #: modules/johncms/profile/templates/public/edit.twig:212
 #: modules/johncms/profile/templates/public/edit.twig:218
 #: modules/johncms/profile/templates/public/view.twig:170
 msgid "Skype"
-msgstr ""
+msgstr "Skype"
 
 #: modules/johncms/profile/templates/public/edit.twig:224
 #: modules/johncms/profile/templates/public/edit.twig:230
 #: modules/johncms/profile/templates/public/view.twig:173
 msgid "Site"
-msgstr ""
+msgstr "साइट"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
-msgstr ""
+msgstr "प्रशासनिक कार्रवाइयाँ"
 
 #: modules/johncms/profile/templates/public/edit.twig:239
 msgid "Admin notes"
-msgstr ""
+msgstr "एडमिन के नोट"
 
 #: modules/johncms/profile/templates/public/edit.twig:246
 msgid "Prohibit Karma"
-msgstr ""
+msgstr "कर्मा बंद करें"
 
 #: modules/johncms/profile/templates/public/edit.twig:250
 msgid "Reset User options to default"
-msgstr ""
+msgstr "उपयोगकर्ता की डिफ़ॉल्ट सेटिंग्स बहाल करें"
 
 #: modules/johncms/profile/templates/public/edit.twig:254
 msgid "Select gender"
-msgstr ""
+msgstr "लिंग चुनें"
 
 #: modules/johncms/profile/templates/public/edit.twig:264
 msgid "Position on the Site"
-msgstr ""
+msgstr "साइट पर पद"
 
 #: modules/johncms/profile/templates/public/edit.twig:266
 msgid "Roles of the account"
-msgstr ""
+msgstr "खाते की भूमिकाएँ"
 
 #: modules/johncms/profile/templates/public/edit.twig:272
 #: modules/johncms/profile/templates/public/forum-settings.twig:29
@@ -802,388 +802,388 @@ msgstr ""
 #: modules/johncms/profile/templates/public/password.twig:52
 #: modules/johncms/profile/templates/public/settings.twig:98
 msgid "Save"
-msgstr ""
+msgstr "सहेजें"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:21
 msgid "Basic settings"
-msgstr ""
+msgstr "बुनियादी सेटिंग्स"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:25
 msgid "Inverse sorting"
-msgstr ""
+msgstr "उलटे क्रम में दिखाएँ"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:31
 #: modules/johncms/profile/templates/public/settings.twig:102
 msgid "Reset Settings"
-msgstr ""
+msgstr "सेटिंग्स रीसेट करें"
 
 #: modules/johncms/profile/templates/public/images.twig:15
 msgid "Choose file"
-msgstr ""
+msgstr "फ़ाइल चुनें"
 
 #: modules/johncms/profile/templates/public/images.twig:21
 msgid "Allowed image formats: JPG, PNG, GIF. File size should not exceed %d kb.<br>The new image will replace old (if was)."
-msgstr ""
+msgstr "अनुमत चित्र फ़ॉर्मैट: JPG, PNG, GIF। फ़ाइल का आकार %d KB से ज़्यादा नहीं होना चाहिए।<br>अगर कोई पुराना चित्र है, तो नया चित्र उसकी जगह लेगा।"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:14
 msgid "Type of vote"
-msgstr ""
+msgstr "वोट का प्रकार"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:25
 msgid "Votes quantity"
-msgstr ""
+msgstr "वोटों की संख्या"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:31
 msgid "Comment"
-msgstr ""
+msgstr "टिप्पणी"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:35
 #: modules/johncms/profile/templates/public/view.twig:213
 msgid "Vote"
-msgstr ""
+msgstr "वोट दें"
 
 #: modules/johncms/profile/templates/public/karma.twig:52
 msgid "Do you really want to delete comment?"
-msgstr ""
+msgstr "क्या आप वाकई टिप्पणी मिटाना चाहते हैं?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 msgid "Do you really want to delete all reviews about user?"
-msgstr ""
+msgstr "क्या आप वाकई उपयोगकर्ता के बारे में सभी समीक्षाएँ मिटाना चाहते हैं?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 #: modules/johncms/profile/templates/public/karma.twig:67
 msgid "Reset Karma"
-msgstr ""
+msgstr "कर्मा रीसेट करें"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:26
 msgid "Unavailable"
-msgstr ""
+msgstr "उपलब्ध नहीं"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:31
 msgid "Linked"
-msgstr ""
+msgstr "लिंक किया गया"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:37
 msgid "Detach"
-msgstr ""
+msgstr "लिंक हटाएँ"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:41
 msgid "No services are linked to your account"
-msgstr ""
+msgstr "आपके खाते से कोई सेवा लिंक नहीं है"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:46
 msgid "Link another service"
-msgstr ""
+msgstr "दूसरी सेवा लिंक करें"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:21
 msgid "Who can write you?"
-msgstr ""
+msgstr "आपको कौन संदेश भेज सकता है?"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:25
 msgid "All can write"
-msgstr ""
+msgstr "सभी संदेश भेज सकते हैं"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:29
 msgid "Only people I already have a conversation with"
-msgstr ""
+msgstr "सिर्फ़ वे लोग जिनसे मेरी पहले से बातचीत चल रही है"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:31
 msgid "Those in your blacklist cannot write to you either way."
-msgstr ""
+msgstr "आपकी ब्लॉक सूची में शामिल लोग किसी भी स्थिति में आपको संदेश नहीं भेज सकते।"
 
 #: modules/johncms/profile/templates/public/password.twig:18
 #: modules/johncms/profile/templates/public/password.twig:24
 msgid "Enter old password"
-msgstr ""
+msgstr "पुराना पासवर्ड दर्ज करें"
 
 #: modules/johncms/profile/templates/public/password.twig:30
 #: modules/johncms/profile/templates/public/password.twig:36
 msgid "Enter new password"
-msgstr ""
+msgstr "नया पासवर्ड दर्ज करें"
 
 #: modules/johncms/profile/templates/public/password.twig:41
 #: modules/johncms/profile/templates/public/password.twig:47
 msgid "Repeat password"
-msgstr ""
+msgstr "पासवर्ड दोबारा दर्ज करें"
 
 #: modules/johncms/profile/templates/public/sessions.twig:51
 msgid "Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it."
-msgstr ""
+msgstr "इन डिवाइस पर आपका खाता अभी साइन इन है। किसी अनजान डिवाइस से साइन आउट कर दें।"
 
 #: modules/johncms/profile/templates/public/sessions.twig:56
 msgid "This device"
-msgstr ""
+msgstr "यह डिवाइस"
 
 #: modules/johncms/profile/templates/public/sessions.twig:64
 msgid "Other devices"
-msgstr ""
+msgstr "दूसरे डिवाइस"
 
 #: modules/johncms/profile/templates/public/sessions.twig:70
 msgid "Sign out on all other devices"
-msgstr ""
+msgstr "अन्य सभी डिवाइस से साइन आउट करें"
 
 #: modules/johncms/profile/templates/public/sessions.twig:77
 msgid "No other devices"
-msgstr ""
+msgstr "कोई दूसरा डिवाइस नहीं है"
 
 #: modules/johncms/profile/templates/public/sessions.twig:78
 msgid "Your account is not signed in anywhere else."
-msgstr ""
+msgstr "आपका खाता कहीं और साइन इन नहीं है।"
 
 #: modules/johncms/profile/templates/public/sessions.twig:21
 msgid "Unknown device"
-msgstr ""
+msgstr "अज्ञात डिवाइस"
 
 #: modules/johncms/profile/templates/public/sessions.twig:32
 msgid "Active now"
-msgstr ""
+msgstr "अभी सक्रिय"
 
 #: modules/johncms/profile/templates/public/sessions.twig:35
 msgid "Signed in"
-msgstr ""
+msgstr "साइन इन किया"
 
 #: modules/johncms/profile/templates/public/sessions.twig:40
 msgctxt "device"
 msgid "Sign out"
-msgstr ""
+msgstr "साइन आउट करें"
 
 #: modules/johncms/profile/templates/public/settings.twig:25
 msgid "Time settings"
-msgstr ""
+msgstr "समय की सेटिंग्स"
 
 #: modules/johncms/profile/templates/public/settings.twig:27
 #: modules/johncms/profile/templates/public/settings.twig:35
 msgid "Shift of time"
-msgstr ""
+msgstr "समय का अंतर"
 
 #: modules/johncms/profile/templates/public/settings.twig:38
 msgid "System time"
-msgstr ""
+msgstr "सिस्टम का समय"
 
 #: modules/johncms/profile/templates/public/settings.twig:42
 msgid "System Functions"
-msgstr ""
+msgstr "सिस्टम की सुविधाएँ"
 
 #: modules/johncms/profile/templates/public/settings.twig:45
 msgid "Direct URL"
-msgstr ""
+msgstr "सीधा URL"
 
 #: modules/johncms/profile/templates/public/settings.twig:49
 msgid "Youtube Player"
-msgstr ""
+msgstr "YouTube प्लेयर"
 
 #: modules/johncms/profile/templates/public/settings.twig:52
 msgid "Mentions"
-msgstr ""
+msgstr "उल्लेख"
 
 #: modules/johncms/profile/templates/public/settings.twig:55
 msgid "Others can mention me"
-msgstr ""
+msgstr "दूसरे लोग मेरा उल्लेख कर सकते हैं"
 
 #: modules/johncms/profile/templates/public/settings.twig:57
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
-msgstr ""
+msgstr "जब कोई पोस्ट या टिप्पणी में @%s लिखता है, तो आपको सूचना मिलती है। इसे बंद रखने पर आपका उपयोगकर्ता नाम सुझावों में नहीं आएगा और उल्लेख की सूचना नहीं मिलेगी।"
 
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
-msgstr ""
+msgstr "टेक्स्ट दर्ज करना"
 
 #: modules/johncms/profile/templates/public/settings.twig:61
 #: modules/johncms/profile/templates/public/settings.twig:68
 msgid "Height of field"
-msgstr ""
+msgstr "फ़ील्ड की ऊँचाई"
 
 #: modules/johncms/profile/templates/public/settings.twig:72
 msgid "Appearance"
-msgstr ""
+msgstr "दिखावट"
 
 #: modules/johncms/profile/templates/public/settings.twig:74
 #: modules/johncms/profile/templates/public/settings.twig:81
 msgid "Size of Lists"
-msgstr ""
+msgstr "सूचियों का आकार"
 
 #: modules/johncms/profile/templates/public/settings.twig:86
 #: modules/johncms/profile/templates/public/settings.twig:88
 msgid "Select Language"
-msgstr ""
+msgstr "भाषा चुनें"
 
 #: modules/johncms/profile/templates/public/settings.twig:91
 msgid "Site Default"
-msgstr ""
+msgstr "साइट का डिफ़ॉल्ट"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "online"
-msgstr ""
+msgstr "ऑनलाइन"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "offline"
-msgstr ""
+msgstr "ऑफ़लाइन"
 
 #: modules/johncms/profile/templates/public/view.twig:50
 #: modules/johncms/profile/templates/public/view.twig:288
 msgid "Online now"
-msgstr ""
+msgstr "अभी ऑनलाइन"
 
 #: modules/johncms/profile/templates/public/view.twig:52
 #: modules/johncms/profile/templates/public/view.twig:287
 msgid "Last visit"
-msgstr ""
+msgstr "पिछली विज़िट"
 
 #: modules/johncms/profile/templates/public/view.twig:57
 msgid "User is banned"
-msgstr ""
+msgstr "उपयोगकर्ता प्रतिबंधित है"
 
 #: modules/johncms/profile/templates/public/view.twig:58
 msgid "Reason:"
-msgstr ""
+msgstr "कारण:"
 
 #: modules/johncms/profile/templates/public/view.twig:61
 msgid "Violations"
-msgstr ""
+msgstr "उल्लंघन"
 
 #: modules/johncms/profile/templates/public/view.twig:66
 msgid "year on the site"
 msgid_plural "years on the site"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "साल से साइट पर"
+msgstr[1] "साल से साइट पर"
 
 #: modules/johncms/profile/templates/public/view.twig:69
 msgid "day on the site"
 msgid_plural "days on the site"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "दिन से साइट पर"
+msgstr[1] "दिनों से साइट पर"
 
 #: modules/johncms/profile/templates/public/view.twig:75
 msgid "forum post"
 msgid_plural "forum posts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "फ़ोरम पोस्ट"
+msgstr[1] "फ़ोरम पोस्ट"
 
 #: modules/johncms/profile/templates/public/view.twig:81
 msgid "reaction received"
 msgid_plural "reactions received"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "मिली प्रतिक्रिया"
+msgstr[1] "मिली प्रतिक्रियाएँ"
 
 #: modules/johncms/profile/templates/public/view.twig:89
 msgid "Edit profile"
-msgstr ""
+msgstr "प्रोफ़ाइल संपादित करें"
 
 #: modules/johncms/profile/templates/public/view.twig:94
 msgid "Write"
-msgstr ""
+msgstr "लिखें"
 
 #: modules/johncms/profile/templates/public/view.twig:99
 msgid "Actions"
-msgstr ""
+msgstr "कार्रवाइयाँ"
 
 #: modules/johncms/profile/templates/public/view.twig:119
 #: modules/johncms/profile/templates/public/view.twig:133
 msgid "Information"
-msgstr ""
+msgstr "जानकारी"
 
 #: modules/johncms/profile/templates/public/view.twig:140
 msgid "Registration confirmed"
-msgstr ""
+msgstr "पंजीकरण की पुष्टि हो गई"
 
 #: modules/johncms/profile/templates/public/view.twig:142
 msgid "Free registration"
-msgstr ""
+msgstr "खुला पंजीकरण"
 
 #: modules/johncms/profile/templates/public/view.twig:148
 msgid "Birthday"
-msgstr ""
+msgstr "जन्मदिन"
 
 #: modules/johncms/profile/templates/public/view.twig:149
 msgid "%d year old"
 msgid_plural "%d years old"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d साल की उम्र"
+msgstr[1] "%d साल की उम्र"
 
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Gender"
-msgstr ""
+msgstr "लिंग"
 
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Not specified"
-msgstr ""
+msgstr "दर्ज नहीं है"
 
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "hidden"
-msgstr ""
+msgstr "छिपा हुआ"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Expand"
-msgstr ""
+msgstr "विस्तार करें"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Collapse"
-msgstr ""
+msgstr "समेटें"
 
 #: modules/johncms/profile/templates/public/view.twig:200
 msgid "positive rating"
 msgid_plural "positive ratings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "सकारात्मक रेटिंग"
+msgstr[1] "सकारात्मक रेटिंग"
 
 #: modules/johncms/profile/templates/public/view.twig:201
 msgid "negative rating"
 msgid_plural "negative ratings"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "नकारात्मक रेटिंग"
+msgstr[1] "नकारात्मक रेटिंग"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."
-msgstr ""
+msgstr "अभी तक किसी ने इस सदस्य को रेटिंग नहीं दी है।"
 
 #: modules/johncms/profile/templates/public/view.twig:208
 msgid "vote in the last 24 hours"
 msgid_plural "votes in the last 24 hours"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "पिछले 24 घंटे में वोट"
+msgstr[1] "पिछले 24 घंटे में वोट"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s message"
 msgid_plural "%s messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s संदेश"
+msgstr[1] "%s संदेश"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s विषय"
+msgstr[1] "%s विषय"
 
 #: modules/johncms/profile/templates/public/view.twig:234
 msgid "%s guestbook entry"
 msgid_plural "%s guestbook entries"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "अतिथि पुस्तिका का %s संदेश"
+msgstr[1] "अतिथि पुस्तिका के %s संदेश"
 
 #: modules/johncms/profile/templates/public/view.twig:239
 msgid "View all"
-msgstr ""
+msgstr "सभी देखें"
 
 #: modules/johncms/profile/templates/public/view.twig:252
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "Open"
-msgstr ""
+msgstr "खोलें"
 
 #: modules/johncms/profile/templates/public/view.twig:256
 msgid "No messages or guestbook entries yet."
-msgstr ""
+msgstr "अभी कोई संदेश या अतिथि पुस्तिका की प्रविष्टि नहीं है।"
 
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "all %s"
-msgstr ""
+msgstr "सभी %s"
 
 #: modules/johncms/profile/templates/public/view.twig:310
 msgid "%s address"
 msgid_plural "%s addresses"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s पता"
+msgstr[1] "%s पते"
 
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"
-msgstr ""
+msgstr "एडमिन के नोट"
 

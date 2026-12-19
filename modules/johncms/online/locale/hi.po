@@ -17,7 +17,7 @@ msgstr ""
 #: modules/johncms/online/src/Application/FiltersBuilder.php:25
 #: modules/johncms/online/templates/homepage/users.twig:9
 msgid "Guests"
-msgstr ""
+msgstr "अतिथि"
 
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:30
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:41
@@ -30,127 +30,127 @@ msgstr ""
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
 #: modules/johncms/online/templates/public/components/filters.twig:2
 msgid "Online"
-msgstr ""
+msgstr "ऑनलाइन"
 
 #: modules/johncms/online/src/Application/Controllers/HistoryController.php:31
 #: modules/johncms/online/src/Application/FiltersBuilder.php:21
 msgid "History"
-msgstr ""
+msgstr "इतिहास"
 
 #: modules/johncms/online/src/Application/Controllers/IndexController.php:31
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Who is online?"
-msgstr ""
+msgstr "कौन ऑनलाइन है?"
 
 #: modules/johncms/online/src/Application/Controllers/IpController.php:29
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:36
 #: modules/johncms/online/src/Application/FiltersBuilder.php:26
 msgid "IP Activity"
-msgstr ""
+msgstr "IP गतिविधि"
 
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:35
 #: modules/johncms/online/templates/public/ip.twig:28
 #: modules/johncms/online/templates/public/layout.twig:31
 msgid "IP details"
-msgstr ""
+msgstr "IP का विवरण"
 
 #: modules/johncms/online/src/Application/FiltersBuilder.php:20
 #: modules/johncms/online/templates/homepage/users.twig:8
 msgid "Users"
-msgstr ""
+msgstr "उपयोगकर्ता"
 
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:29
 msgid "Access denied"
-msgstr ""
+msgstr "पहुँच की अनुमति नहीं है"
 
 #: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:36
 msgid "Guest"
-msgstr ""
+msgstr "अतिथि"
 
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Full list"
-msgstr ""
+msgstr "पूरी सूची"
 
 #: modules/johncms/online/templates/homepage/users.twig:22
 msgid "No members online"
-msgstr ""
+msgstr "कोई सदस्य ऑनलाइन नहीं है"
 
 #: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
-msgstr ""
+msgstr "इस समय साइट ब्राउज़ कर रहे सदस्य यहाँ दिखेंगे।"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:15
 msgid "Copy IP"
-msgstr ""
+msgstr "IP कॉपी करें"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:70
 msgid "Whois lookup is unavailable. Try again later."
-msgstr ""
+msgstr "Whois खोज उपलब्ध नहीं है। बाद में दोबारा कोशिश करें।"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:82
 msgid "User-Agents for this IP in the last 5 minutes"
-msgstr ""
+msgstr "पिछले 5 मिनट में इस IP के User-Agent"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:96
 msgid "No User-Agents recorded in the last 5 minutes."
-msgstr ""
+msgstr "पिछले 5 मिनट में कोई User-Agent दर्ज नहीं हुआ।"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:3
 msgid "Last visit"
-msgstr ""
+msgstr "पिछली विज़िट"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
-msgstr ""
+msgstr "पेज बदलने की संख्या"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"
-msgstr ""
+msgstr "पिछली गतिविधि %s सेकंड पहले"
 
 #: modules/johncms/online/templates/public/ip.twig:10
 msgid "Page requests and distinct User-Agents over the last 5 minutes."
-msgstr ""
+msgstr "पिछले 5 मिनट के पेज अनुरोध और अलग-अलग User-Agent।"
 
 #: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s अनुरोध / 5 मिनट"
+msgstr[1] "%s अनुरोध / 5 मिनट"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
-msgstr ""
+msgstr "5 मिनट में अनुरोधों के अलग-अलग UA: %s"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "%s UA / 5 min"
-msgstr ""
+msgstr "%s UA / 5 मिनट"
 
 #: modules/johncms/online/templates/public/ip.twig:36
 #: modules/johncms/online/templates/public/users.twig:28
 msgid "List is empty"
-msgstr ""
+msgstr "सूची खाली है"
 
 #: modules/johncms/online/templates/public/layout.twig:15
 msgid "Total"
-msgstr ""
+msgstr "कुल"
 
 #: modules/johncms/online/templates/public/layout.twig:46
 msgid "Could not load IP details."
-msgstr ""
+msgstr "IP का विवरण लोड नहीं हो सका।"
 
 #: modules/johncms/online/templates/public/layout.twig:47
 msgid "Open IP details page"
-msgstr ""
+msgstr "IP विवरण का पेज खोलें"
 
 #: modules/johncms/online/templates/public/users.twig:11
 msgid "Users who visited in the last two days and are no longer online."
-msgstr ""
+msgstr "पिछले दो दिनों में साइट पर आए उपयोगकर्ता जो अब ऑनलाइन नहीं हैं।"
 
 #: modules/johncms/online/templates/public/users.twig:13
 msgid "Guest sessions active in the last 5 minutes."
-msgstr ""
+msgstr "पिछले 5 मिनट में सक्रिय अतिथि सत्र।"
 
 #: modules/johncms/online/templates/public/users.twig:15
 msgid "Registered users active in the last 5 minutes."
-msgstr ""
+msgstr "पिछले 5 मिनट में सक्रिय पंजीकृत उपयोगकर्ता।"
 

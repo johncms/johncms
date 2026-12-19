@@ -17,11 +17,11 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:50
 #: modules/johncms/help/src/Application/Controllers/SmiliesCatalogController.php:49
 msgid "For administration"
-msgstr ""
+msgstr "प्रशासन के लिए"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:44
 msgid "Access forbidden"
-msgstr ""
+msgstr "पहुँच की अनुमति नहीं है"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:52
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:34
@@ -34,7 +34,7 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:56
 #: modules/johncms/help/src/Application/Menu/HelpMenuItemProvider.php:15
 msgid "Information, FAQ"
-msgstr ""
+msgstr "जानकारी और अक्सर पूछे जाने वाले सवाल"
 
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:53
 #: modules/johncms/help/src/Application/Controllers/AdminSmiliesController.php:63
@@ -44,25 +44,25 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:57
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:67
 msgid "Smiles"
-msgstr ""
+msgstr "स्माइली"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarCatalogController.php:32
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:54
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:63
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:64
 msgid "Avatars"
-msgstr ""
+msgstr "अवतार"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:51
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:44
 msgid "Wrong data"
-msgstr ""
+msgstr "अमान्य डेटा"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:43
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:46
 msgid "The directory does not exist"
-msgstr ""
+msgstr "डायरेक्टरी मौजूद नहीं है"
 
 #: modules/johncms/help/src/Application/Controllers/AvatarListController.php:45
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:45
@@ -72,21 +72,21 @@ msgstr ""
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:44
 #: modules/johncms/help/src/Application/Controllers/UserSmiliesController.php:48
 msgid "Back"
-msgstr ""
+msgstr "वापस"
 
 #: modules/johncms/help/src/Application/Controllers/ForumRulesController.php:30
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:55
 msgid "Forum rules"
-msgstr ""
+msgstr "फ़ोरम के नियम"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:56
 #: modules/johncms/help/templates/public/forum-rules.twig:9
 msgid "What may and may not be posted on the forum"
-msgstr ""
+msgstr "फ़ोरम पर क्या पोस्ट किया जा सकता है और क्या नहीं"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:64
 msgid "Ready-made pictures for the photo of your profile"
-msgstr ""
+msgstr "आपकी प्रोफ़ाइल फ़ोटो के लिए तैयार चित्र"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:65
 #: modules/johncms/help/templates/public/avatar-list.twig:17
@@ -94,16 +94,16 @@ msgstr ""
 #, php-format
 msgid "%s avatar"
 msgid_plural "%s avatars"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s अवतार"
+msgstr[1] "%s अवतार"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:71
 msgid "Smilies"
-msgstr ""
+msgstr "स्माइली"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:72
 msgid "Smilies for messages and your own set of favourites"
-msgstr ""
+msgstr "संदेशों के लिए स्माइली और आपकी पसंद की स्माइली का संग्रह"
 
 #: modules/johncms/help/src/Application/Controllers/HelpIndexController.php:73
 #: modules/johncms/help/templates/public/catalog.twig:22
@@ -111,195 +111,195 @@ msgstr ""
 #, php-format
 msgid "%s smiley"
 msgid_plural "%s smilies"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s स्माइली"
+msgstr[1] "%s स्माइली"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:41
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:35
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:40
 msgid "Access denied"
-msgstr ""
+msgstr "पहुँच की अनुमति नहीं है"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:43
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:37
 #: modules/johncms/help/src/Application/Controllers/SetMySmiliesController.php:42
 msgid "You are not logged in"
-msgstr ""
+msgstr "आपने साइन इन नहीं किया है"
 
 #: modules/johncms/help/src/Application/Controllers/MySmiliesController.php:51
 #: modules/johncms/help/templates/public/catalog.twig:38
 #: modules/johncms/help/templates/public/smilies-list.twig:39
 msgid "My smilies"
-msgstr ""
+msgstr "मेरी स्माइली"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:53
 msgid "File does not exist"
-msgstr ""
+msgstr "फ़ाइल मौजूद नहीं है"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:61
 #: modules/johncms/help/templates/public/avatar-list.twig:35
 #: modules/johncms/help/templates/public/avatar-list.twig:36
 msgid "Set to Profile"
-msgstr ""
+msgstr "प्रोफ़ाइल में लगाएँ"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:75
 msgid "Avatar has been successfully applied"
-msgstr ""
+msgstr "अवतार लगा दिया गया है"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:77
 msgid "Continue"
-msgstr ""
+msgstr "जारी रखें"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:87
 msgid "An error occurred"
-msgstr ""
+msgstr "एक त्रुटि हुई"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:100
 msgid "Are you sure you want to set yourself this avatar?"
-msgstr ""
+msgstr "क्या आप यह अवतार अपनी प्रोफ़ाइल में लगाना चाहते हैं?"
 
 #: modules/johncms/help/src/Application/Controllers/SetAvatarController.php:103
 msgid "Save"
-msgstr ""
+msgstr "सहेजें"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:26
 #: modules/johncms/help/templates/public/catalog.twig:54
 #: modules/johncms/help/templates/public/smilies-list.twig:29
 msgid "The list is empty"
-msgstr ""
+msgstr "सूची खाली है"
 
 #: modules/johncms/help/templates/public/avatar-list.twig:29
 msgid "Choose an avatar to put it on your profile"
-msgstr ""
+msgstr "अपनी प्रोफ़ाइल के लिए अवतार चुनें"
 
 #: modules/johncms/help/templates/public/catalog.twig:18
 msgid "%s set"
 msgid_plural "%s sets"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s सेट"
+msgstr[1] "%s सेट"
 
 #: modules/johncms/help/templates/public/components/list-footer.twig:11
 msgid "Total:"
-msgstr ""
+msgstr "कुल:"
 
 #: modules/johncms/help/templates/public/confirm.twig:25
 msgid "Cancel"
-msgstr ""
+msgstr "रद्द करें"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:17
 msgid "FORBIDDEN"
-msgstr ""
+msgstr "मना है"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:19
 msgid "Advertising messages"
-msgstr ""
+msgstr "विज्ञापन वाले संदेश"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:20
 msgid "The messages containing direct propagation of racial, national and religious animosity"
-msgstr ""
+msgstr "नस्ल, राष्ट्रीयता या धर्म के आधार पर सीधे दुश्मनी फैलाने वाले संदेश"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:21
 msgid "Any abusive, obscene, vulgar, slanderous, hateful, threatening and sexually-oriented messages or any other material that may violate any applicable laws"
-msgstr ""
+msgstr "गाली-गलौज, अश्लीलता, अभद्रता, मानहानि, नफ़रत, धमकी या यौन सामग्री वाले संदेश और लागू कानूनों का उल्लंघन करने वाली कोई भी सामग्री"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:22
 msgid "The messages obviously offending someone, espcially forum users"
-msgstr ""
+msgstr "किसी व्यक्ति, ख़ासकर फ़ोरम के उपयोगकर्ताओं, का साफ़ तौर पर अपमान करने वाले संदेश"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:23
 msgid "Purposely to deform a writing of nicknames of other users for the purpose of giving to the message an offensive shade"
-msgstr ""
+msgstr "संदेश को अपमानजनक बनाने के लिए जानबूझकर दूसरे उपयोगकर्ताओं के उपनाम बिगाड़ना"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:24
 msgid "Publishing deleted by moderator messages repeatedly"
-msgstr ""
+msgstr "मॉडरेटर द्वारा मिटाए गए संदेश दोबारा पोस्ट करना"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:25
 msgid "Post messages not related to the topic"
-msgstr ""
+msgstr "विषय से असंबंधित संदेश पोस्ट करना"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:26
 msgid "Continuing topics that have been closed by moderator"
-msgstr ""
+msgstr "मॉडरेटर द्वारा बंद किए गए विषयों पर चर्चा जारी रखना"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:32
 msgid "ABSOLUTELY FORBIDDEN"
-msgstr ""
+msgstr "सख़्त मनाही है"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:34
 msgid "Writing in the public topics a discontent with inappropriate actions of other users and discussing about moderators working. Use private messages for this purpose"
-msgstr ""
+msgstr "सार्वजनिक विषयों में दूसरे उपयोगकर्ताओं के अनुचित व्यवहार की शिकायत करना या मॉडरेटर के काम पर चर्चा करना। इसके लिए निजी संदेशों का इस्तेमाल करें।"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:35
 msgid "Register the nicknames having offensive tone for other users"
-msgstr ""
+msgstr "दूसरे उपयोगकर्ताओं के लिए अपमानजनक उपनाम से पंजीकरण करना"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:41
 msgid "UNACCEPTABLE"
-msgstr ""
+msgstr "स्वीकार्य नहीं है"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:43
 msgid "Quote full messages of the previous user and quote the messages already containing other quotes"
-msgstr ""
+msgstr "पिछले उपयोगकर्ता का पूरा संदेश उद्धृत करना या ऐसे संदेश उद्धृत करना जिनमें पहले से उद्धरण हैं"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:44
 msgid "Post messages only contains external link"
-msgstr ""
+msgstr "सिर्फ़ बाहरी लिंक वाले संदेश पोस्ट करना"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:45
 msgid "Post messages written in translite"
-msgstr ""
+msgstr "दूसरी लिपि में लिप्यंतरित संदेश पोस्ट करना"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:46
 msgid "Posting of purposeless messages: consisting of smileys only or posts like \"Ok\", \"What?\", \"Who is there?\", etc."
-msgstr ""
+msgstr "बेमतलब के संदेश पोस्ट करना, जैसे सिर्फ़ स्माइली वाले संदेश या “ठीक है”, “क्या?”, “कौन है?” जैसी पोस्ट।"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:73
 msgid "Message posted despite the above warnings will be changed or deleted."
-msgstr ""
+msgstr "इन चेतावनियों के बावजूद पोस्ट किए गए संदेश बदले या मिटाए जाएँगे।"
 
 #: modules/johncms/help/templates/public/forum-rules.twig:74
 msgid "This rule applies to all members and moderators, repeated actions will make you get ban or even lose your account."
-msgstr ""
+msgstr "यह नियम सभी सदस्यों और मॉडरेटर पर लागू होता है। बार-बार उल्लंघन पर आपको प्रतिबंधित किया जा सकता है या आपका खाता मिटाया जा सकता है।"
 
 #: modules/johncms/help/templates/public/index.twig:11
 msgid "The rules of the site and the pictures for your profile and messages"
-msgstr ""
+msgstr "साइट के नियम और आपकी प्रोफ़ाइल व संदेशों के लिए चित्र"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:14
 msgid "The smilies you keep at hand in the editor"
-msgstr ""
+msgstr "एडिटर में तुरंत इस्तेमाल के लिए आपकी स्माइली"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:22
 msgid "Your set is empty"
-msgstr ""
+msgstr "आपका सेट खाली है"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:23
 msgid "Pick smilies in the catalogue to keep them here"
-msgstr ""
+msgstr "कैटलॉग से स्माइली चुनें और उन्हें यहाँ रखें"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:27
 #: modules/johncms/help/templates/public/my-smilies-list.twig:36
 msgid "Add Smilies"
-msgstr ""
+msgstr "स्माइली जोड़ें"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:34
 msgid "Tick the smilies to take them out of your set"
-msgstr ""
+msgstr "अपने सेट से हटाने के लिए स्माइली चुनें"
 
 #: modules/johncms/help/templates/public/my-smilies-list.twig:60
 msgid "Remove from my smilies"
-msgstr ""
+msgstr "मेरी स्माइली से हटाएँ"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:37
 msgid "Tick the smilies to add them to your set"
-msgstr ""
+msgstr "अपने सेट में जोड़ने के लिए स्माइली चुनें"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:57
 msgid "In your set"
-msgstr ""
+msgstr "आपके सेट में"
 
 #: modules/johncms/help/templates/public/smilies-list.twig:66
 msgid "Add to my smilies"
-msgstr ""
+msgstr "मेरी स्माइली में जोड़ें"
 
