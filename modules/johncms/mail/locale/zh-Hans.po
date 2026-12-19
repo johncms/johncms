@@ -15,13 +15,13 @@ msgstr ""
 
 #: modules/johncms/mail/src/Application/Controllers/BlockUserController.php:27
 msgid "User blocked successfully"
-msgstr ""
+msgstr "用户已拉黑"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:23
 #: modules/johncms/mail/src/Application/Controllers/ChatController.php:200
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:32
 msgid "My Account"
-msgstr ""
+msgstr "我的账号"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:24
 #: modules/johncms/mail/src/Application/Controllers/ChatController.php:201
@@ -32,140 +32,140 @@ msgstr ""
 #: modules/johncms/mail/templates/public/components/nav.twig:13
 #: modules/johncms/mail/templates/public/components/nav.twig:14
 msgid "Messages"
-msgstr ""
+msgstr "消息"
 
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:25
 #: modules/johncms/mail/src/Application/Controllers/BlocklistIndexController.php:28
 #: modules/johncms/mail/templates/public/components/nav.twig:10
 msgid "Blacklist"
-msgstr ""
+msgstr "黑名单"
 
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:34
 #: modules/johncms/mail/src/Application/Controllers/FilesController.php:35
 #: modules/johncms/mail/templates/public/components/nav.twig:9
 msgid "Files"
-msgstr ""
+msgstr "文件"
 
 #: modules/johncms/mail/src/Application/Controllers/UnblockUserController.php:25
 msgid "User unblocked successfully"
-msgstr ""
+msgstr "已解除对该用户的拉黑"
 
 #: modules/johncms/mail/src/Application/Exceptions/ChangeMessageException.php:19
 msgid "A message can be changed only within a day after it was sent."
-msgstr ""
+msgstr "消息只能在发送后一天内编辑。"
 
 #: modules/johncms/mail/src/Application/Middlewares/MailAvailabilityMiddleware.php:34
 msgid "Messages are unavailable until the site update completes."
-msgstr ""
+msgstr "网站更新完成前，消息功能暂不可用。"
 
 #: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:135
 msgid "Today"
-msgstr ""
+msgstr "今天"
 
 #: modules/johncms/mail/src/Application/Services/ChatViewMapper.php:136
 msgid "Yesterday"
-msgstr ""
+msgstr "昨天"
 
 #: modules/johncms/mail/src/Application/UseCases/BlockUserUseCase.php:27
 msgid "You cannot block yourself"
-msgstr ""
+msgstr "您不能拉黑自己"
 
 #: modules/johncms/mail/src/Application/UseCases/ChangeChatUseCase.php:70
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:56
 msgid "Message cannot be empty"
-msgstr ""
+msgstr "消息不能为空"
 
 #: modules/johncms/mail/src/Application/UseCases/ChangeChatUseCase.php:75
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:60
 #, php-format
 msgid "The message is too long: at most %d characters."
-msgstr ""
+msgstr "消息太长，最多可输入 %d 个字符。"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:46
 msgid "Access forbidden"
-msgstr ""
+msgstr "无权访问"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:51
 msgid "User does not exists"
-msgstr ""
+msgstr "该用户不存在"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:64
 msgid "You cannot send messages to yourself"
-msgstr ""
+msgstr "您不能给自己发消息"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:70
 #, php-format
 msgid "You cannot add the message so often. Please, wait %d sec."
-msgstr ""
+msgstr "发送消息过于频繁，请等待 %d 秒。"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:77
 msgid "The user at your ignore list. Sending the message is impossible."
-msgstr ""
+msgstr "该用户在您的黑名单中，无法向其发送消息。"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:80
 msgid "The user added you in the ignore list. Sending the message isn't possible."
-msgstr ""
+msgstr "该用户已将您加入黑名单，无法向其发送消息。"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:97
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:107
 msgid "Error uploading file"
-msgstr ""
+msgstr "文件上传失败"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:101
 msgid "The size of the file exceeds the maximum allowable upload"
-msgstr ""
+msgstr "文件大小超过上传上限"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:139
 msgid "This user only accepts messages from people they already have a conversation with."
-msgstr ""
+msgstr "该用户只接收已有会话的联系人的消息。"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:149
 msgid "It is forbidden to upload files without a name"
-msgstr ""
+msgstr "不能上传没有名称的文件"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:153
 msgid "It is forbidden to upload files without extension"
-msgstr ""
+msgstr "不能上传没有扩展名的文件"
 
 #: modules/johncms/mail/src/Application/UseCases/SendMessageUseCase.php:158
 #, php-format
 msgid "Files of this type cannot be attached. Allowed: %s."
-msgstr ""
+msgstr "无法附加此类型的文件。允许的类型：%s。"
 
 #: modules/johncms/mail/templates/public/blocklist.twig:23
 msgid "Blocked since %s"
-msgstr ""
+msgstr "自 %s 起已拉黑"
 
 #: modules/johncms/mail/templates/public/blocklist.twig:41
 msgid "Nobody is blocked"
-msgstr ""
+msgstr "没有拉黑任何用户"
 
 #: modules/johncms/mail/templates/public/blocklist.twig:42
 msgid "A blocked user cannot write to you. Block someone from the menu of your conversation with them."
-msgstr ""
+msgstr "被拉黑的用户无法给您发送消息。可以在与对方的会话菜单中拉黑对方。"
 
 #: modules/johncms/mail/templates/public/blocklist.twig:32
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:99
 msgid "Unblock"
-msgstr ""
+msgstr "解除拉黑"
 
 #: modules/johncms/mail/templates/public/chat.twig:29
 msgid "Error sending message"
-msgstr ""
+msgstr "消息发送失败"
 
 #: modules/johncms/mail/templates/public/chat.twig:30
 msgid "The change was not saved. Try again."
-msgstr ""
+msgstr "未能保存更改，请重试。"
 
 #: modules/johncms/mail/templates/public/chat.twig:31
 msgid "Conversations"
-msgstr ""
+msgstr "会话"
 
 #: modules/johncms/mail/templates/public/chat.twig:35
 #: modules/johncms/mail/templates/public/chat.twig:36
 msgid "Find a conversation"
-msgstr ""
+msgstr "搜索会话"
 
 #: modules/johncms/mail/templates/public/chat.twig:38
 #: modules/johncms/mail/templates/public/chat.twig:40
@@ -173,270 +173,270 @@ msgstr ""
 #: modules/johncms/mail/templates/public/chat.twig:66
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:13
 msgid "New message"
-msgstr ""
+msgstr "新消息"
 
 #: modules/johncms/mail/templates/public/chat.twig:63
 msgid "Select a conversation"
-msgstr ""
+msgstr "选择会话"
 
 #: modules/johncms/mail/templates/public/chat.twig:64
 msgid "Pick someone on the left or start a new conversation."
-msgstr ""
+msgstr "在左侧列表中选择联系人，或开始新会话。"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:14
 msgid "Remove from blacklist"
-msgstr ""
+msgstr "移出黑名单"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:14
 msgid "Add to blacklist"
-msgstr ""
+msgstr "加入黑名单"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:17
 msgid "Remove %s from the blacklist?"
-msgstr ""
+msgstr "确定将 %s 移出黑名单吗？"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:17
 msgid "Add %s to the blacklist?"
-msgstr ""
+msgstr "确定将 %s 加入黑名单吗？"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:18
 msgid "They will be able to write to you again."
-msgstr ""
+msgstr "对方将可以再次给您发送消息。"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:18
 msgid "They will not be able to write to you, and you will not be able to write to them until you unblock them."
-msgstr ""
+msgstr "解除拉黑前，您和对方都无法给彼此发送消息。"
 
 #: modules/johncms/mail/templates/public/components/block-form.twig:19
 msgid "Block"
-msgstr ""
+msgstr "拉黑"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:10
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:13
 msgid "All conversations"
-msgstr ""
+msgstr "所有会话"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:17
 msgid "To whom"
-msgstr ""
+msgstr "收件人"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:21
 msgid "Start typing a name"
-msgstr ""
+msgstr "开始输入姓名"
 
 #: modules/johncms/mail/templates/public/components/chat-compose.twig:22
 msgid "Search"
-msgstr ""
+msgstr "搜索"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:23
 msgid "You:"
-msgstr ""
+msgstr "您："
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:25
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:21
 msgid "Message deleted"
-msgstr ""
+msgstr "消息已删除"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:29
 msgid "File"
-msgstr ""
+msgstr "文件"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:34
 msgid "unread"
-msgstr ""
+msgstr "未读"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:37
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:38
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:38
 msgid "Read"
-msgstr ""
+msgstr "已读"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:37
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:38
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:38
 msgid "Sent"
-msgstr ""
+msgstr "已发送"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:47
 msgid "Nothing found"
-msgstr ""
+msgstr "未找到结果"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:52
 msgid "No conversations yet"
-msgstr ""
+msgstr "暂无会话"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:53
 msgid "Messages you send and receive will appear here."
-msgstr ""
+msgstr "您发送和接收的消息将显示在这里。"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:58
 msgid "Pages of conversations"
-msgstr ""
+msgstr "会话分页"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:61
 msgid "Newer"
-msgstr ""
+msgstr "较新"
 
 #: modules/johncms/mail/templates/public/components/chat-dialogs.twig:66
 msgid "Older"
-msgstr ""
+msgstr "较早"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:12
 msgid "New messages"
-msgstr ""
+msgstr "新消息"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:34
 msgid "edited"
-msgstr ""
+msgstr "已编辑"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:44
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:32
 msgid "Actions"
-msgstr ""
+msgstr "操作"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:57
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:118
 msgid "Message"
-msgstr ""
+msgstr "消息"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:59
 msgid "Save"
-msgstr ""
+msgstr "保存"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:63
 msgid "Delete the message?"
-msgstr ""
+msgstr "确定删除这条消息吗？"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:66
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:72
 msgid "Delete"
-msgstr ""
+msgstr "删除"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:71
 msgid "Who should the message and its attachments be deleted for?"
-msgstr ""
+msgstr "要为哪些人删除这条消息及附件？"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:71
 msgid "The message and its attachments will be removed from your chat."
-msgstr ""
+msgstr "消息及其附件将从您的聊天记录中移除。"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:72
 msgid "Just me"
-msgstr ""
+msgstr "仅为我删除"
 
 #: modules/johncms/mail/templates/public/components/chat-messages.twig:74
 msgid "Both participants"
-msgstr ""
+msgstr "为双方删除"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:24
 msgid "Online"
-msgstr ""
+msgstr "在线"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:26
 msgid "Last visit: %s"
-msgstr ""
+msgstr "最后访问：%s"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:38
 msgid "Profile"
-msgstr ""
+msgstr "个人资料"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:47
 msgid "Clear the conversation?"
-msgstr ""
+msgstr "确定清空此会话吗？"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:50
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:55
 msgid "Clear messages"
-msgstr ""
+msgstr "清空消息"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:54
 msgid "The messages will disappear only for you; %s keeps them."
-msgstr ""
+msgstr "消息只会从您的会话中移除，%s 仍可查看。"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:65
 msgid "Earlier messages"
-msgstr ""
+msgstr "较早的消息"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:71
 msgid "No messages yet. Say hello!"
-msgstr ""
+msgstr "暂无消息，打个招呼吧！"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:74
 msgid "Later messages"
-msgstr ""
+msgstr "较新的消息"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:78
 msgid "Go to the latest message"
-msgstr ""
+msgstr "跳转到最新消息"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:89
 msgid "%s is in your blacklist. Remove them from it to write again."
-msgstr ""
+msgstr "%s 在您的黑名单中。将其移出黑名单后即可再次发送消息。"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:90
 msgid "%s has added you to their blacklist. You cannot write to them."
-msgstr ""
+msgstr "%s 已将您加入黑名单，您无法给对方发送消息。"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:109
 msgid "Editing the message"
-msgstr ""
+msgstr "正在编辑消息"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:110
 msgid "Cancel editing"
-msgstr ""
+msgstr "取消编辑"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:121
 msgid "Write a message…"
-msgstr ""
+msgstr "输入消息…"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:128
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:130
 msgid "Attach a file"
-msgstr ""
+msgstr "附加文件"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:137
 msgid "Remove the file"
-msgstr ""
+msgstr "移除文件"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:139
 msgid "Up to %s"
-msgstr ""
+msgstr "最多 %s"
 
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:142
 #: modules/johncms/mail/templates/public/components/chat-thread.twig:143
 msgid "Send"
-msgstr ""
+msgstr "发送"
 
 #: modules/johncms/mail/templates/public/components/nav.twig:8
 msgid "Dialogs"
-msgstr ""
+msgstr "会话"
 
 #: modules/johncms/mail/templates/public/components/nav.twig:22
 #: modules/johncms/mail/templates/public/components/nav.twig:24
 msgid "Who can write to me"
-msgstr ""
+msgstr "谁可以给我发消息"
 
 #: modules/johncms/mail/templates/public/components/recipients.twig:23
 msgid "Nobody has a name starting with “%s”."
-msgstr ""
+msgstr "没有人的名字以“%s”开头。"
 
 #: modules/johncms/mail/templates/public/components/recipients.twig:25
 msgid "Type the first letters of a name to find the user."
-msgstr ""
+msgstr "输入姓名的前几个字符以搜索用户。"
 
 #: modules/johncms/mail/templates/public/files.twig:24
 msgid "Downloads: %d"
-msgstr ""
+msgstr "下载次数：%d"
 
 #: modules/johncms/mail/templates/public/files.twig:30
 msgid "Conversation with %s"
-msgstr ""
+msgstr "与 %s 的会话"
 
 #: modules/johncms/mail/templates/public/files.twig:40
 msgid "No files yet"
-msgstr ""
+msgstr "暂无文件"
 
 #: modules/johncms/mail/templates/public/files.twig:41
 msgid "Files sent in your conversations will be collected here."
-msgstr ""
+msgstr "您在会话中发送的文件将汇总到这里。"
 

@@ -16,18 +16,18 @@ msgstr ""
 #: modules/johncms/admin/templates/login.twig:47
 #: modules/johncms/auth/templates/public/login.twig:55
 msgid "Remember me"
-msgstr ""
+msgstr "记住我"
 
 #: modules/johncms/admin/templates/logout-dialog.twig:8
 #: modules/johncms/auth/templates/public/logout.twig:15
 msgid "Are you sure you want to leave the site?"
-msgstr ""
+msgstr "确定要离开本站吗？"
 
 #: modules/johncms/auth/src/Application/Controllers/ConfirmEmailChangeController.php:23
 #: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:31
 #: modules/johncms/auth/src/Application/Controllers/ConfirmRegistrationEmailController.php:32
 msgid "Email confirmation"
-msgstr ""
+msgstr "验证电子邮箱"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:29
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:111
@@ -38,41 +38,41 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:141
 #: modules/johncms/auth/templates/public/login.twig:58
 msgid "Login"
-msgstr ""
+msgstr "登录"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:52
 msgid "The security code is not correct"
-msgstr ""
+msgstr "安全验证码不正确"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:57
 #, php-format
 msgid "Too many attempts. Try again in %s."
-msgstr ""
+msgstr "尝试次数过多，请在 %s 后重试。"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:63
 msgid "Authorization failed"
-msgstr ""
+msgstr "登录失败"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:75
 msgid "You have not entered login"
-msgstr ""
+msgstr "尚未输入用户名"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:79
 msgid "You have not entered password"
-msgstr ""
+msgstr "尚未输入密码"
 
 #: modules/johncms/auth/src/Application/Controllers/LoginController.php:93
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
-msgstr[0] ""
+msgstr[0] "%d 分钟"
 
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:40
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:45
 #: modules/johncms/auth/src/Application/Controllers/LogoutController.php:46
 #: modules/johncms/auth/templates/public/logout.twig:17
 msgid "Logout"
-msgstr ""
+msgstr "退出登录"
 
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:57
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:58
@@ -83,11 +83,11 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:159
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:31
 msgid "Registration"
-msgstr ""
+msgstr "注册"
 
 #: modules/johncms/auth/src/Application/Controllers/RegistrationController.php:105
 msgid "You must accept the consent to continue"
-msgstr ""
+msgstr "请先同意相关条款，再继续"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:36
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:41
@@ -104,107 +104,107 @@ msgstr ""
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:139
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:140
 msgid "Restore password"
-msgstr ""
+msgstr "找回密码"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:62
 msgid "Incorrect code"
-msgstr ""
+msgstr "验证码不正确"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:84
 msgid "Check your e-mail for further information"
-msgstr ""
+msgstr "请查收邮件，了解后续步骤"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:127
 msgid "Password successfully changed.<br>New password sent to your E-mail address."
-msgstr ""
+msgstr "密码已更改。<br>新密码已发送到您的电子邮箱。"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:129
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:24
 #: modules/johncms/auth/templates/public/registration.twig:154
 #: modules/johncms/auth/templates/public/restore-password.twig:59
 msgid "Sign in"
-msgstr ""
+msgstr "登录"
 
 #: modules/johncms/auth/src/Application/Controllers/RestorePasswordController.php:145
 msgid "Try again"
-msgstr ""
+msgstr "重试"
 
 #: modules/johncms/auth/src/Application/Services/RegistrationPermissions.php:30
 msgid "Register an account"
-msgstr ""
+msgstr "注册账号"
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:42
 #: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:29
 msgid "Time allotted for the password recovery has been exceeded"
-msgstr ""
+msgstr "找回密码的操作已超时"
 
 #: modules/johncms/auth/src/Application/UseCases/CompletePasswordRecoveryUseCase.php:55
 msgid "Your new password"
-msgstr ""
+msgstr "您的新密码"
 
 #: modules/johncms/auth/src/Application/UseCases/GetRecoveryContextUseCase.php:35
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:40
 msgid "User does not exists"
-msgstr ""
+msgstr "该用户不存在"
 
 #: modules/johncms/auth/src/Application/UseCases/RegisterUserUseCase.php:72
 msgid "Registration on the website"
-msgstr ""
+msgstr "网站注册"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:34
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "请填写所有必填字段"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:44
 msgid "Invalid Email address"
-msgstr ""
+msgstr "电子邮箱地址无效"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:48
 msgid "Password can be recovered 1 time per day"
-msgstr ""
+msgstr "每天只能找回 1 次密码"
 
 #: modules/johncms/auth/src/Application/UseCases/SendPasswordRecoveryUseCase.php:61
 msgid "Password recovery"
-msgstr ""
+msgstr "找回密码"
 
 #: modules/johncms/auth/templates/public/components/password-input.twig:33
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Show password"
-msgstr ""
+msgstr "显示密码"
 
 #: modules/johncms/auth/templates/public/components/password-input.twig:34
 msgid "Hide password"
-msgstr ""
+msgstr "隐藏密码"
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:16
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:22
 msgid "Thanks! Your e-mail has been successfully confirmed."
-msgstr ""
+msgstr "谢谢！您的电子邮箱已验证。"
 
 #: modules/johncms/auth/templates/public/email-change-confirmed.twig:22
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:30
 msgid "Error when confirming e-mail. Invalid confirmation code."
-msgstr ""
+msgstr "电子邮箱验证失败：验证码无效。"
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:14
 msgid "There were several failed attempts: confirm that you are not a robot."
-msgstr ""
+msgstr "多次尝试失败，请验证您不是机器人。"
 
 #: modules/johncms/auth/templates/public/login-captcha.twig:28
 msgid "Continue"
-msgstr ""
+msgstr "继续"
 
 #: modules/johncms/auth/templates/public/login-confirmation-required.twig:16
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "您还没有验证电子邮箱地址。请查收邮件并按其中的说明操作。"
 
 #: modules/johncms/auth/templates/public/login-confirmation-required.twig:22
 msgid "Sorry, but your request for registration is not considered yet. Please, be patient."
-msgstr ""
+msgstr "您的注册申请尚未审核，请耐心等待。"
 
 #: modules/johncms/auth/templates/public/login.twig:13
 msgid "Sign in to take part in the discussions and manage your profile."
-msgstr ""
+msgstr "登录后即可参与讨论并管理个人资料。"
 
 #: modules/johncms/auth/templates/public/login.twig:24
 #: modules/johncms/auth/templates/public/login.twig:35
@@ -212,156 +212,156 @@ msgstr ""
 #: modules/johncms/auth/templates/public/restore-password.twig:19
 #: modules/johncms/auth/templates/public/restore-password.twig:29
 msgid "Username"
-msgstr ""
+msgstr "用户名"
 
 #: modules/johncms/auth/templates/public/login.twig:41
 #: modules/johncms/auth/templates/public/login.twig:48
 msgid "Password"
-msgstr ""
+msgstr "密码"
 
 #: modules/johncms/auth/templates/public/login.twig:42
 msgid "Forgot password?"
-msgstr ""
+msgstr "忘记密码？"
 
 #: modules/johncms/auth/templates/public/login.twig:66
 msgid "No account yet?"
-msgstr ""
+msgstr "还没有账号？"
 
 #: modules/johncms/auth/templates/public/login.twig:67
 msgid "Sign up"
-msgstr ""
+msgstr "注册"
 
 #: modules/johncms/auth/templates/public/logout.twig:18
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/johncms/auth/templates/public/registration-closed.twig:11
 msgid "Registration is temporarily closed"
-msgstr ""
+msgstr "暂时关闭注册"
 
 #: modules/johncms/auth/templates/public/registration-email-confirmed.twig:16
 msgid "User is not found"
-msgstr ""
+msgstr "未找到该用户"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:18
 msgid "Congratulations! You have successfully registered on the site."
-msgstr ""
+msgstr "恭喜！您已成功注册。"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:20
 msgid "Your ID"
-msgstr ""
+msgstr "您的 ID"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:22
 msgid "Your Username"
-msgstr ""
+msgstr "您的用户名"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:24
 msgid "Your Password"
-msgstr ""
+msgstr "您的密码"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:30
 msgid "Now you just need to confirm your email address.<br> Please check your email and follow the instructions in it."
-msgstr ""
+msgstr "现在只需验证您的电子邮箱地址。<br>请查收邮件并按其中的说明操作。"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:35
 msgid "Please, wait until a moderator approves your registration"
-msgstr ""
+msgstr "请等待版主批准您的注册申请"
 
 #: modules/johncms/auth/templates/public/registration-result.twig:38
 msgid "Enter"
-msgstr ""
+msgstr "登录"
 
 #: modules/johncms/auth/templates/public/registration.twig:17
 msgid "A new profile on the site: it is free and takes a minute."
-msgstr ""
+msgstr "免费创建个人资料，只需一分钟。"
 
 #: modules/johncms/auth/templates/public/registration.twig:25
 msgid "You can get authorized on the site after confirmation of your registration."
-msgstr ""
+msgstr "注册获得确认后，您就可以登录本站。"
 
 #: modules/johncms/auth/templates/public/registration.twig:30
 msgid "Please, do not register names like 111, shhhh, uuuu, etc. They will be deleted. <br /> Also all the profiles registered via proxy servers will be deleted"
-msgstr ""
+msgstr "请勿使用 111、shhhh、uuuu 等名称注册，此类账号将被删除。<br />通过代理服务器注册的个人资料也将被删除。"
 
 #: modules/johncms/auth/templates/public/registration.twig:37
 msgid "Choose Nickname"
-msgstr ""
+msgstr "选择昵称"
 
 #: modules/johncms/auth/templates/public/registration.twig:54
 msgid "Min. 2, Max. 20 characters.<br />Allowed letters of the russian and latin alphabets, numbers and symbols - = @ ! ? ~ _ ( ) [ ] . * (Except zero)"
-msgstr ""
+msgstr "长度为 2 至 20 个字符。<br />可使用俄语字母、拉丁字母、除 0 以外的数字，以及这些符号：- = @ ! ? ~ _ ( ) [ ] . *"
 
 #: modules/johncms/auth/templates/public/registration.twig:59
 #: modules/johncms/auth/templates/public/registration.twig:64
 msgid "Assign a password"
-msgstr ""
+msgstr "设置密码"
 
 #: modules/johncms/auth/templates/public/registration.twig:73
 msgid "E-mail"
-msgstr ""
+msgstr "电子邮箱"
 
 #: modules/johncms/auth/templates/public/registration.twig:87
 msgid "To restore access to the account. Other members do not see it."
-msgstr ""
+msgstr "用于找回账号，其他成员不会看到。"
 
 #: modules/johncms/auth/templates/public/registration.twig:93
 msgid "About you"
-msgstr ""
+msgstr "关于您"
 
 #: modules/johncms/auth/templates/public/registration.twig:94
 msgid "optional"
-msgstr ""
+msgstr "选填"
 
 #: modules/johncms/auth/templates/public/registration.twig:98
 msgid "Select Gender"
-msgstr ""
+msgstr "选择性别"
 
 #: modules/johncms/auth/templates/public/registration.twig:101
 msgid "Not specified"
-msgstr ""
+msgstr "未设置"
 
 #: modules/johncms/auth/templates/public/registration.twig:111
 #: modules/johncms/auth/templates/public/registration.twig:119
 msgid "Your name"
-msgstr ""
+msgstr "您的姓名"
 
 #: modules/johncms/auth/templates/public/registration.twig:124
 msgid "Tell us a little about yourself"
-msgstr ""
+msgstr "简单介绍一下自己"
 
 #: modules/johncms/auth/templates/public/registration.twig:148
 msgid "Create an account"
-msgstr ""
+msgstr "创建账号"
 
 #: modules/johncms/auth/templates/public/registration.twig:153
 msgid "Already have an account?"
-msgstr ""
+msgstr "已有账号？"
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:15
 msgid "A new password will be generated and sent to the E-mail address specified in your profile."
-msgstr ""
+msgstr "系统将生成新密码，并发送到您在个人资料中填写的电子邮箱。"
 
 #: modules/johncms/auth/templates/public/restore-password-set.twig:16
 msgid "Get a new password"
-msgstr ""
+msgstr "获取新密码"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:11
 msgid "Enter your nickname and the e-mail address of your profile: we will send you a link to set a new password."
-msgstr ""
+msgstr "请输入昵称和个人资料中的电子邮箱地址，我们将向您发送设置新密码的链接。"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:33
 msgid "Your E-mail"
-msgstr ""
+msgstr "您的电子邮箱"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:50
 msgid "If no e-mail address is specified in your profile, the password cannot be restored this way."
-msgstr ""
+msgstr "如果个人资料中未填写电子邮箱地址，就无法通过此方式找回密码。"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:53
 msgid "Send the link"
-msgstr ""
+msgstr "发送链接"
 
 #: modules/johncms/auth/templates/public/restore-password.twig:58
 msgid "Remembered the password?"
-msgstr ""
+msgstr "想起密码了？"
 

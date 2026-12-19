@@ -15,75 +15,75 @@ msgstr ""
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 msgid "Publish now"
-msgstr ""
+msgstr "立即发布"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 msgid "Hide items"
-msgstr ""
+msgstr "隐藏条目"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 msgid "Move items"
-msgstr ""
+msgstr "移动条目"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:43
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:34
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:41
 msgid "Delete items"
-msgstr ""
+msgstr "删除条目"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:50
 msgid "Publish the items"
-msgstr ""
+msgstr "发布条目"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:51
 msgid "Hide the items"
-msgstr ""
+msgstr "隐藏条目"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:52
 msgid "Move the items"
-msgstr ""
+msgstr "移动条目"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:53
 msgid "Delete the items"
-msgstr ""
+msgstr "删除条目"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:67
 msgid "The selection changed after confirmation. Nothing was changed. Open a new confirmation."
-msgstr ""
+msgstr "所选条目在确认后发生了变化。未进行任何更改，请重新打开确认窗口。"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:70
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:55
 msgid "Relations or field defaults prevent deletion. Remove the references or change their deletion policy first."
-msgstr ""
+msgstr "关联或字段默认值阻止删除。请先移除引用或更改删除策略。"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:121
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:52
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:87
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:73
 msgid "Choose a section of this collection."
-msgstr ""
+msgstr "选择此合集中的一个版块。"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:129
 msgid "Every selected item must still belong to this collection. Nothing was changed."
-msgstr ""
+msgstr "所有选中的条目都必须仍属于此合集。未进行任何更改。"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:150
 msgid "Choose an available bulk action and between 1 and 100 distinct records."
-msgstr ""
+msgstr "请选择可用的批量操作，并选中 1 至 100 条互不重复的记录。"
 
 #: modules/johncms/collections/src/Application/Api/CollectionItemRelationsApi.php:37
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionItemUseCase.php:44
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:78
 msgid "The item does not belong to this collection or no longer exists."
-msgstr ""
+msgstr "此条目不属于当前合集，或已不存在。"
 
 #: modules/johncms/collections/src/Application/Api/CollectionsApi.php:96
 msgid "The item is missing or not published."
-msgstr ""
+msgstr "条目不存在或尚未发布。"
 
 #: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:22
 msgid "Collection declarations"
-msgstr ""
+msgstr "合集声明"
 
 #: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:22
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:104
@@ -101,35 +101,35 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:38
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:46
 msgid "Collections"
-msgstr ""
+msgstr "合集"
 
 #: modules/johncms/collections/src/Application/Checks/CollectionDeclarationsCheck.php:34
 msgid "Collection declarations match the database."
-msgstr ""
+msgstr "合集声明与数据库一致。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:37
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:104
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:189
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:106
 msgid "The form was truncated. Nothing was saved. Reduce the number of values or ask the administrator to raise the form input limit."
-msgstr ""
+msgstr "表单内容被截断，未保存任何数据。请减少值的数量，或请管理员提高表单输入上限。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:62
 #, php-format
 msgid "Processed records: %d."
-msgstr ""
+msgstr "已处理记录：%d 条。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:73
 msgid "Every selected record is kept by relations or field defaults."
-msgstr ""
+msgstr "所有选中的记录都被关联字段或字段默认值引用。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:81
 msgid "The destination contains conflicting record codes. Nothing was changed. Resolve the duplicates before moving."
-msgstr ""
+msgstr "目标位置有重复的记录代号。未进行任何更改，请解决冲突后再移动。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:83
 msgid "The selection changed during processing. Nothing was changed. Open a new confirmation."
-msgstr ""
+msgstr "所选条目在处理过程中发生了变化。未进行任何更改，请重新打开确认窗口。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:106
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:694
@@ -140,13 +140,13 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/collections.twig:43
 #: modules/johncms/collections/templates/admin/sections.twig:40
 msgid "Items"
-msgstr ""
+msgstr "条目"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:118
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionBulkAdminController.php:122
 #: modules/johncms/collections/templates/admin/items-results.twig:36
 msgid "Bulk actions"
-msgstr ""
+msgstr "批量操作"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:57
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:645
@@ -156,24 +156,24 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:55
 #: modules/johncms/collections/templates/admin/collections.twig:45
 msgid "Fields"
-msgstr ""
+msgstr "字段"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:133
 msgid "A field with this code already exists"
-msgstr ""
+msgstr "已存在使用此代号的字段"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:217
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:131
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:127
 msgid "Changes saved"
-msgstr ""
+msgstr "更改已保存"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:136
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:217
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:131
 msgid "Created successfully"
-msgstr ""
+msgstr "创建成功"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:143
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:35
@@ -182,33 +182,33 @@ msgstr ""
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:72
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:58
 msgid "Collection not found."
-msgstr ""
+msgstr "未找到合集。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:177
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionFieldUseCase.php:40
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:53
 msgid "This field is managed by its module. Change the declaration or use its trusted update hook."
-msgstr ""
+msgstr "此字段由所属模块管理。请修改声明，或使用该模块受信任的更新钩子。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:180
 msgid "Delete field"
-msgstr ""
+msgstr "删除字段"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:181
 msgid "Are you sure you want to delete the field?"
-msgstr ""
+msgstr "确定删除此字段吗？"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:211
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:281
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:212
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:192
 msgid "Deleted successfully"
-msgstr ""
+msgstr "已删除"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:245
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:257
 msgid "Edit"
-msgstr ""
+msgstr "编辑"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:246
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:261
@@ -217,124 +217,124 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:81
 #: modules/johncms/collections/templates/admin/items.twig:69
 msgid "Delete"
-msgstr ""
+msgstr "删除"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:265
 msgid "Edit field"
-msgstr ""
+msgstr "编辑字段"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:265
 #: modules/johncms/collections/templates/admin/fields.twig:16
 #: modules/johncms/collections/templates/admin/fields.twig:31
 msgid "New field"
-msgstr ""
+msgstr "新字段"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:445
 msgid "Images"
-msgstr ""
+msgstr "图片"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:446
 msgid "Documents"
-msgstr ""
+msgstr "文档"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:447
 msgid "Spreadsheets"
-msgstr ""
+msgstr "电子表格"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:448
 msgid "Presentations"
-msgstr ""
+msgstr "演示文稿"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:449
 msgid "Archives"
-msgstr ""
+msgstr "压缩包"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:450
 msgid "Audio"
-msgstr ""
+msgstr "音频"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:451
 msgid "Video"
-msgstr ""
+msgstr "视频"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:483
 msgid "Choose a valid initial date value."
-msgstr ""
+msgstr "请选择有效的初始日期。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:550
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:498
 msgid "The required fields are not filled"
-msgstr ""
+msgstr "请填写所有必填字段"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:555
 msgid "The code may contain only lowercase latin letters, digits, hyphen and underscore"
-msgstr ""
+msgstr "代号只能包含小写拉丁字母、数字、连字符和下划线"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:559
 msgid "Unknown field type"
-msgstr ""
+msgstr "未知的字段类型"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:583
 msgid "Page title"
-msgstr ""
+msgstr "页面标题"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:584
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta description"
-msgstr ""
+msgstr "元描述"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:585
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta keywords"
-msgstr ""
+msgstr "元关键词"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:586
 msgid "Tags"
-msgstr ""
+msgstr "标签"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:597
 msgid "String"
-msgstr ""
+msgstr "字符串"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:598
 msgid "Text"
-msgstr ""
+msgstr "文字"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:599
 msgid "HTML"
-msgstr ""
+msgstr "HTML"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:600
 msgid "Integer"
-msgstr ""
+msgstr "整数"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:601
 msgid "Number (fractional)"
-msgstr ""
+msgstr "小数"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:602
 msgid "Boolean"
-msgstr ""
+msgstr "布尔值"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:603
 msgid "Date"
-msgstr ""
+msgstr "日期"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:604
 msgid "Date and time"
-msgstr ""
+msgstr "日期和时间"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:605
 msgid "File"
-msgstr ""
+msgstr "文件"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:606
 msgid "Select"
-msgstr ""
+msgstr "选择"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:607
 msgid "Relation"
-msgstr ""
+msgstr "关联"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:638
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionFieldsAdminController.php:648
@@ -346,19 +346,19 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:146
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:152
 msgid "Wrong data"
-msgstr ""
+msgstr "数据有误"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:211
 msgid "The data changed during saving. Please try again."
-msgstr ""
+msgstr "数据在保存过程中发生了变化，请重试。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:213
 msgid "An item with this code already exists"
-msgstr ""
+msgstr "已存在使用此代号的条目"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:244
 msgid "Are you sure you want to delete the item?"
-msgstr ""
+msgstr "确定删除此条目吗？"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionItemsAdminController.php:279
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:210
@@ -366,7 +366,7 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:61
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:43
 msgid "The contents changed during deletion. Check the counts and try again."
-msgstr ""
+msgstr "内容在删除过程中发生了变化。请检查数量并重试。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:60
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:442
@@ -376,287 +376,287 @@ msgstr ""
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:54
 #: modules/johncms/collections/templates/admin/collections.twig:44
 msgid "Sections"
-msgstr ""
+msgstr "版块"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:126
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:94
 msgid "Use a JSON object of at most 1 MiB for section metadata."
-msgstr ""
+msgstr "版块元数据必须是大小不超过 1 MiB 的 JSON 对象。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:128
 msgid "A section with this code already exists"
-msgstr ""
+msgstr "已存在使用此代号的版块"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:160
 msgid "Delete section"
-msgstr ""
+msgstr "删除版块"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:161
 msgid "Are you sure you want to delete the section?"
-msgstr ""
+msgstr "确定删除此版块吗？"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:162
 msgid "Nested sections will be deleted too."
-msgstr ""
+msgstr "子版块也将被删除。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:165
 msgid "Subsections"
-msgstr ""
+msgstr "子版块"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:166
 msgid "Items in the subtree"
-msgstr ""
+msgstr "版块树中的条目"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:202
 msgid "Choose whether to delete or move the items."
-msgstr ""
+msgstr "选择删除还是移动条目。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:258
 msgid "Items of the section"
-msgstr ""
+msgstr "版块内的条目"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:259
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:71
 msgid "New item"
-msgstr ""
+msgstr "新条目"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:260
 msgid "New subsection"
-msgstr ""
+msgstr "新子版块"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 msgid "Edit section"
-msgstr ""
+msgstr "编辑版块"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 #: modules/johncms/collections/templates/admin/sections.twig:16
 #: modules/johncms/collections/templates/admin/sections.twig:31
 msgid "New section"
-msgstr ""
+msgstr "新版块"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:121
 msgid "A collection with this code already exists"
-msgstr ""
+msgstr "已存在使用此代号的合集"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:123
 msgid "This code is reserved and cannot be used"
-msgstr ""
+msgstr "此代号已保留，无法使用"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:132
 msgid "The collection is created. Add the fields its items carry."
-msgstr ""
+msgstr "合集已创建，请添加条目所需的字段。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:154
 #: modules/johncms/collections/templates/admin/collection/settings.twig:22
 #: modules/johncms/collections/templates/admin/collection/settings.twig:27
 msgid "Delete collection"
-msgstr ""
+msgstr "删除合集"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:157
 #: modules/johncms/collections/templates/admin/collection/settings.twig:23
 msgid "The collection is deleted with all its items, sections and fields. This cannot be undone."
-msgstr ""
+msgstr "合集及其全部条目、版块和字段将被删除。此操作无法撤销。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:210
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:312
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:56
 msgid "Settings"
-msgstr ""
+msgstr "设置"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:212
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:82
 #: modules/johncms/collections/templates/admin/collection/layout.twig:17
 msgid "Open on the site"
-msgstr ""
+msgstr "在站点上打开"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:257
 #: modules/johncms/collections/templates/admin/collections.twig:17
 #: modules/johncms/collections/templates/admin/collections.twig:34
 msgid "New collection"
-msgstr ""
+msgstr "新建合集"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:502
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:37
 msgid "Use letters, digits, dot, plus, hyphen or underscore in the code."
-msgstr ""
+msgstr "代号可使用字母、数字、点号、加号、连字符或下划线。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionChangeDispatcher.php:31
 msgid "Enable the owning module before deleting its content."
-msgstr ""
+msgstr "删除内容前，请先启用其所属模块。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:140
 #, php-format
 msgid "Collection %s is missing. Run system:update; rename any custom collection using code %s."
-msgstr ""
+msgstr "缺少合集 %s。请运行 system:update，并重命名任何使用代号 %s 的自定义合集。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:148
 #, php-format
 msgid "Collection %s differs from its declaration. Run system:update."
-msgstr ""
+msgstr "合集 %s 与其声明不一致。请运行 system:update。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:154
 #, php-format
 msgid "Field %s in %s is missing. Run system:update and resolve any conflicting field role."
-msgstr ""
+msgstr "在 %2$s 中找不到字段 %1$s。请运行 system:update，并解决字段角色冲突。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:156
 #, php-format
 msgid "Field %s in %s belongs to the administrator. Rename this custom field before updating."
-msgstr ""
+msgstr "%2$s 中的字段 %1$s 由管理员创建，请在更新前重命名此自定义字段。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:158
 #, php-format
 msgid "Field %s in %s needs type or multiplicity conversion in the owner update hook."
-msgstr ""
+msgstr "%2$s 中的字段 %1$s 需要转换类型或单值、多值设置，请在所属模块的更新钩子中处理。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:160
 #, php-format
 msgid "Field %s in %s needs option migration in the owner update hook."
-msgstr ""
+msgstr "%2$s 中的字段 %1$s 需要迁移选项，请在所属模块的更新钩子中处理。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeclarationsSynchronizer.php:162
 #, php-format
 msgid "Field %s in %s differs from its declaration. Run system:update."
-msgstr ""
+msgstr "%2$s 中的字段 %1$s 与其声明不一致。请运行 system:update。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:39
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:64
 msgid "The section does not belong to this collection or no longer exists."
-msgstr ""
+msgstr "此版块不属于当前合集，或已不存在。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:47
 msgid "Sections are referenced by another collection. Fix these links before deleting."
-msgstr ""
+msgstr "有其他合集引用这些版块。请先修正这些关联，再执行删除。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:78
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:52
 msgid "The contents changed after confirmation was opened. Check the new counts and confirm again."
-msgstr ""
+msgstr "自打开确认窗口以来，内容已发生变化。请查看新的数量并重新确认。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldFormChoices.php:42
 msgid "Use a search term of at most 255 characters."
-msgstr ""
+msgstr "搜索词最多可包含 255 个字符。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldFormChoices.php:49
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:99
 msgid "Choose an existing target collection."
-msgstr ""
+msgstr "请选择一个现有合集作为目标。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:25
 msgid "Field settings must be a JSON object of at most 65535 bytes."
-msgstr ""
+msgstr "字段设置必须是大小不超过 65535 字节的 JSON 对象。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:28
 msgid "Use a hint of at most 2000 characters."
-msgstr ""
+msgstr "提示最多可包含 2000 个字符。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:36
 msgid "Use valid integer limits for field length and number of values."
-msgstr ""
+msgstr "字段的长度限制和值数量限制必须是有效整数。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:48
 msgid "Numeric limits must be finite numbers on a numeric field."
-msgstr ""
+msgstr "只有数值字段可设置数值限制，且限制必须是有限数值。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:53
 msgid "The minimum limit must not exceed the maximum."
-msgstr ""
+msgstr "下限不能大于上限。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:60
 msgid "Choose a file size limit from 1 byte to 1 GiB and at least one supported content type."
-msgstr ""
+msgstr "请选择 1 字节至 1 GiB 的文件大小上限，并选择至少一种受支持的内容类型。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:64
 msgid "Choose supported file content types."
-msgstr ""
+msgstr "请选择受支持的文件内容类型。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:69
 msgid "Choose a target collection for this relation field."
-msgstr ""
+msgstr "请为此关联字段选择一个目标合集。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:72
 msgid "Use restrict or clear for relation deletion. Required relations must use restrict."
-msgstr ""
+msgstr "关联删除策略必须为 restrict 或 clear。必填的关联字段必须使用 restrict。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:82
 msgid "Use the current date preset only on date fields without a fixed default."
-msgstr ""
+msgstr "只有没有固定默认值的日期字段可以将当前日期设为初始值。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:88
 msgid "A file field has no default value."
-msgstr ""
+msgstr "文件字段没有默认值。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:92
 msgid "Use a string default for one value or a list of strings for multiple values."
-msgstr ""
+msgstr "单值字段的默认值应为字符串，多值字段的默认值应为字符串列表。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:96
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "The default exceeds the configured number of values."
-msgstr ""
+msgstr "默认值的数量超过了所设上限。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:100
 msgid "The default does not meet this field type and its limits."
-msgstr ""
+msgstr "默认值不符合此字段的类型或限制。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:108
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:2
 msgid "Use a list of at most 500 options with code, label and availability."
-msgstr ""
+msgstr "选项不能超过 500 个，每个选项必须包含代号、标签和可用状态。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:117
 msgid "Each option needs a stable code, a label of at most 255 characters and boolean availability."
-msgstr ""
+msgstr "每个选项必须有固定的代号、不超过 255 个字符的标签，以及布尔类型的可用状态。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldSettingsValidator.php:121
 msgid "Option codes must be unique regardless of letter case."
-msgstr ""
+msgstr "选项代号不区分大小写，且不得重复。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:47
 msgid "Choose a file that was uploaded successfully."
-msgstr ""
+msgstr "请选择已成功上传的文件。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:54
 msgid "This file content type is not supported."
-msgstr ""
+msgstr "不支持此文件内容类型。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:66
 msgid "The field changed during upload. Reopen the form and try again."
-msgstr ""
+msgstr "上传过程中字段已更改。请重新打开表单后重试。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldUpload.php:85
 msgid "Choose a registered file field of this collection."
-msgstr ""
+msgstr "请选择此合集中已注册的文件字段。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:29
 msgid "Enter a valid value for this field type."
-msgstr ""
+msgstr "请输入符合此字段类型的有效值。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:35
 msgid "The value does not meet the configured length limits."
-msgstr ""
+msgstr "值的长度不符合设定的限制。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:41
 msgid "The value is outside the configured numeric range."
-msgstr ""
+msgstr "值超出了设定的数值范围。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFieldValueRules.php:50
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "Choose an available option for this field."
-msgstr ""
+msgstr "请选择此字段的一个可用选项。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:137
 msgid "The file exceeds this field size limit or its content type is not allowed."
-msgstr ""
+msgstr "文件超过此字段的大小限制，或其内容类型不受支持。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:147
 #: modules/johncms/collections/src/Application/Services/CollectionFilePolicy.php:150
 msgid "The registered file is unavailable. Restore it or upload another file."
-msgstr ""
+msgstr "已注册的文件不可用。请恢复此文件或上传其他文件。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFileValues.php:129
 msgid "Choose a registered file of this collection or upload it in your current form."
-msgstr ""
+msgstr "请选择此合集的已注册文件，或在当前表单中上传文件。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:19
 #: modules/johncms/collections/templates/admin/collection/form.twig:33
@@ -666,107 +666,107 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/item-form.twig:51
 #: modules/johncms/collections/templates/admin/section-form.twig:37
 msgid "Code"
-msgstr ""
+msgstr "代号"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:19
 #: modules/johncms/collections/templates/admin/item-form.twig:59
 msgid "Preview text"
-msgstr ""
+msgstr "预览文字"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:20
 #: modules/johncms/collections/templates/admin/item-form.twig:64
 msgid "Detail text"
-msgstr ""
+msgstr "详细正文"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:20
 #: modules/johncms/collections/templates/admin/item-form.twig:103
 msgid "Publication"
-msgstr ""
+msgstr "发布"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:21
 #: modules/johncms/collections/templates/admin/item-form.twig:127
 #: modules/johncms/collections/templates/admin/section-form.twig:68
 msgid "Place"
-msgstr ""
+msgstr "位置"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:100
 msgid "Fields of the collection"
-msgstr ""
+msgstr "合集字段"
 
 #: modules/johncms/collections/src/Application/Services/CollectionFormLayout.php:108
 msgid "Choose valid field groups, numeric ordering and available blocks. The name is always visible."
-msgstr ""
+msgstr "请选择有效的字段分组、数字顺序和可用的区块。名称始终可见。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:139
 #: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:144
 msgid "A registered file no longer exists."
-msgstr ""
+msgstr "有一个已注册的文件已不存在。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemFiles.php:273
 msgid "The upload context is missing, expired or belongs to another editor. Reopen the form."
-msgstr ""
+msgstr "上传上下文不存在、已过期或属于其他编辑者。请重新打开表单。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:42
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:77
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:80
 msgid "Enter an integer between -2147483648 and 2147483647."
-msgstr ""
+msgstr "请输入 -2147483648 至 2147483647 之间的整数。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:45
 msgid "The preview text must not exceed 65535 bytes."
-msgstr ""
+msgstr "预览文字不得超过 65535 字节。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:51
 msgid "Enter a valid date and time."
-msgstr ""
+msgstr "请输入有效的日期和时间。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:55
 msgid "The end date must not precede the start date."
-msgstr ""
+msgstr "结束日期不能早于开始日期。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:60
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:96
 msgid "Unknown collection field."
-msgstr ""
+msgstr "未知的合集字段。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:71
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:80
 msgid "Submit a single value or a list as defined by the field."
-msgstr ""
+msgstr "请按字段定义提交单个值或值列表。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:106
 #: modules/johncms/collections/templates/admin/components/item-field.twig:5
 #: modules/johncms/collections/templates/admin/components/item-field.twig:11
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:3
 msgid "The field has too many values."
-msgstr ""
+msgstr "此字段的值过多。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionItemValidator.php:109
 #, php-format
 msgid "Fill in the field \"%s\""
-msgstr ""
+msgstr "请填写字段“%s”"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:17
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:118
 msgid "Created by"
-msgstr ""
+msgstr "创建者"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:18
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:36
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:147
 msgid "Created"
-msgstr ""
+msgstr "创建于"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:19
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:36
 msgid "Updated"
-msgstr ""
+msgstr "更新于"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:20
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:37
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:167
 msgid "Views"
-msgstr ""
+msgstr "浏览量"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:21
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:272
@@ -774,26 +774,26 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/section-form.twig:27
 #: modules/johncms/collections/templates/admin/sections.twig:39
 msgid "Section"
-msgstr ""
+msgstr "版块"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 msgid "Author ID"
-msgstr ""
+msgstr "作者 ID"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 msgid "Creation date"
-msgstr ""
+msgstr "创建日期"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:168
 msgid "Minimum views"
-msgstr ""
+msgstr "最低浏览量"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:35
 #: modules/johncms/collections/templates/admin/collection/form.twig:100
 #: modules/johncms/collections/templates/admin/item-form.twig:127
 msgid "Order"
-msgstr ""
+msgstr "顺序"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:35
 #: modules/johncms/collections/templates/admin/collection/form.twig:28
@@ -801,178 +801,178 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/item-form.twig:44
 #: modules/johncms/collections/templates/admin/section-form.twig:32
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:37
 #: modules/johncms/collections/templates/admin/item-form.twig:111
 msgid "Active from"
-msgstr ""
+msgstr "生效时间"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:83
 msgid "Choose available list columns, filters and a valid sort direction."
-msgstr ""
+msgstr "请选择可用的列表列、筛选条件和有效的排序方向。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:74
 msgid "Module settings"
-msgstr ""
+msgstr "模块设置"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:70
 #: modules/johncms/collections/templates/admin/components/items-table.twig:27
 msgid "Item"
-msgstr ""
+msgstr "条目"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:72
 msgid "Edit item"
-msgstr ""
+msgstr "编辑条目"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:72
 msgid "Delete item"
-msgstr ""
+msgstr "删除条目"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:104
 msgid "Record name (singular)"
-msgstr ""
+msgstr "记录名称（单数）"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:104
 msgid "Record list title"
-msgstr ""
+msgstr "记录列表标题"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:105
 msgid "New record page title"
-msgstr ""
+msgstr "新建记录页标题"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:105
 msgid "Create action label"
-msgstr ""
+msgstr "新建操作名称"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:106
 msgid "Edit action label"
-msgstr ""
+msgstr "编辑操作名称"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:106
 msgid "Delete action label"
-msgstr ""
+msgstr "删除操作名称"
 
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:112
 msgid "Use known workspace labels with nonempty text of at most 120 characters."
-msgstr ""
+msgstr "请选择已有的工作区文案项，并输入 1 至 120 个字符。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:33
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:40
 msgid "Create items"
-msgstr ""
+msgstr "创建条目"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:33
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:40
 msgid "Edit items"
-msgstr ""
+msgstr "编辑条目"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:34
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:41
 msgid "Publish items"
-msgstr ""
+msgstr "发布条目"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:35
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:42
 msgid "Manage sections"
-msgstr ""
+msgstr "管理版块"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:45
 msgid "Manage the collections"
-msgstr ""
+msgstr "管理合集"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:65
 msgid "Search"
-msgstr ""
+msgstr "搜索"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:90
 msgid "Published"
-msgstr ""
+msgstr "已发布"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:91
 #: modules/johncms/collections/templates/admin/sections.twig:72
 msgid "Hidden"
-msgstr ""
+msgstr "已隐藏"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:92
 msgid "Scheduled"
-msgstr ""
+msgstr "待定时发布"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:93
 msgid "Expired"
-msgstr ""
+msgstr "已过期"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:113
 msgid "Anyone"
-msgstr ""
+msgstr "不限"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:130
 #: modules/johncms/collections/templates/admin/field-form.twig:189
 msgid "Today"
-msgstr ""
+msgstr "今天"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:131
 msgid "Last 7 days"
-msgstr ""
+msgstr "最近 7 天"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:132
 msgid "Last 30 days"
-msgstr ""
+msgstr "最近 30 天"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:133
 msgid "This year"
-msgstr ""
+msgstr "今年"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:136
 msgid "Any date"
-msgstr ""
+msgstr "任意日期"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:148
 msgid "Created from"
-msgstr ""
+msgstr "创建于此日期之后"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:149
 msgid "Created to"
-msgstr ""
+msgstr "创建于此日期之前"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:162
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:281
 msgid "Any"
-msgstr ""
+msgstr "不限"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:164
 #, php-format
 msgid "From %s"
-msgstr ""
+msgstr "从 %s 起"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:185
 msgid "Apply"
-msgstr ""
+msgstr "应用"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:192
 #, php-format
 msgid "%1$s – %2$s"
-msgstr ""
+msgstr "%1$s – %2$s"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:193
 #, php-format
 msgid "Since %s"
-msgstr ""
+msgstr "自 %s 起"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:194
 #, php-format
 msgid "Until %s"
-msgstr ""
+msgstr "截至 %s"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:211
 #: modules/johncms/collections/templates/admin/collection/form.twig:133
 msgid "Ascending"
-msgstr ""
+msgstr "升序"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:211
 #: modules/johncms/collections/templates/admin/collection/form.twig:133
 msgid "Descending"
-msgstr ""
+msgstr "降序"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:222
 #: modules/johncms/collections/templates/admin/collection/form.twig:192
@@ -981,11 +981,11 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/item-form.twig:143
 #: modules/johncms/collections/templates/admin/section-form.twig:82
 msgid "Sorting"
-msgstr ""
+msgstr "排序"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:260
 msgid "All sections"
-msgstr ""
+msgstr "全部版块"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:261
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
@@ -993,374 +993,374 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/items-results.twig:37
 #: modules/johncms/collections/templates/admin/items.twig:64
 msgid "Without a section"
-msgstr ""
+msgstr "无版块"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:287
 #: modules/johncms/collections/templates/admin/collections.twig:46
 #: modules/johncms/collections/templates/admin/components/items-table.twig:34
 #: modules/johncms/collections/templates/admin/sections.twig:41
 msgid "Status"
-msgstr ""
+msgstr "状态"
 
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:75
 msgid "Preview"
-msgstr ""
+msgstr "预览"
 
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:190
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:194
 #: modules/johncms/collections/src/Application/Services/ItemListRowMapper.php:196
 #: modules/johncms/collections/templates/admin/components/file-value.twig:14
 msgid "Unavailable file"
-msgstr ""
+msgstr "文件不可用"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionFieldUseCase.php:37
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:44
 msgid "The field does not belong to this collection or no longer exists."
-msgstr ""
+msgstr "此字段不属于当前合集，或已不存在。"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionItemUseCase.php:32
 #: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:38
 #: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:42
 msgid "Item not found."
-msgstr ""
+msgstr "未找到条目。"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:38
 msgid "Choose a destination section of this collection outside the deleted subtree."
-msgstr ""
+msgstr "请选择此合集中不在待删除分支内的版块作为目标。"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:46
 msgid "Item codes conflict in the destination. Rename the conflicting items or choose another section."
-msgstr ""
+msgstr "目标位置存在代号冲突。请重命名冲突条目或选择其他版块。"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:60
 msgid "A destination is only allowed when moving items."
-msgstr ""
+msgstr "只有移动条目时才能指定目标。"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionUseCase.php:39
 msgid "Other collections have relation fields targeting this collection. Remove or retarget those fields before deleting it."
-msgstr ""
+msgstr "其他合集的关联字段指向此合集。删除之前，请先移除这些字段或将其指向其他合集。"
 
 #: modules/johncms/collections/src/Application/UseCases/PatchCollectionItemUseCase.php:59
 msgid "Unknown patch property or invalid value type."
-msgstr ""
+msgstr "补丁属性未知，或值类型无效。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:47
 msgid "Owned fields can only be prepared by a trusted update hook of an owned collection."
-msgstr ""
+msgstr "仅能通过所属合集受信任的更新钩子准备由模块管理的字段。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:50
 msgid "A custom field cannot be adopted as an owner field. Rename it before updating."
-msgstr ""
+msgstr "不能将自定义字段接管为模块所有的字段，请在更新前重命名该字段。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:59
 msgid "Use a valid field code, label and role."
-msgstr ""
+msgstr "请使用有效的字段代号、标签和角色。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:63
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:64
 msgid "The tags role requires a multiple string field."
-msgstr ""
+msgstr "标签角色需要可包含多个值的字符串字段。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:72
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:73
 msgid "SEO roles require a text field."
-msgstr ""
+msgstr "SEO 角色需要文本字段。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:87
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:88
 msgid "Another field already uses this role."
-msgstr ""
+msgstr "已有其他字段使用此角色。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:92
 #: modules/johncms/collections/templates/admin/field-form.twig:67
 msgid "Convert existing values explicitly before changing their type or multiplicity."
-msgstr ""
+msgstr "改变类型或单值、多值设置前，请显式转换现有值。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:102
 msgid "Convert existing relations explicitly before changing their target collection."
-msgstr ""
+msgstr "更改目标合集前，请显式转换现有关联。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:107
 msgid "Relation defaults must reference existing items of the target collection."
-msgstr ""
+msgstr "关联字段的默认值必须引用目标合集中的现有条目。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionFieldUseCase.php:115
 msgid "A used option cannot be removed. Disable it instead."
-msgstr ""
+msgstr "不能移除正在使用的选项，请停用该选项。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:91
 msgid "Choose a valid author or use a system operation."
-msgstr ""
+msgstr "请选择有效的作者，或使用系统操作。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:101
 msgid "This field cannot be cleared."
-msgstr ""
+msgstr "此字段无法清除。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:175
 msgid "Choose an existing item of the target collection."
-msgstr ""
+msgstr "请选择目标合集中的现有条目。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:75
 msgid "A section cannot be moved into itself or its descendants."
-msgstr ""
+msgstr "版块不能移入自身或自己的子版块。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:83
 #, php-format
 msgid "The short description must not exceed %d characters."
-msgstr ""
+msgstr "简短描述不得超过 %d 个字符。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:86
 msgid "The section description must not exceed 65535 bytes."
-msgstr ""
+msgstr "版块描述不得超过 65535 字节。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:47
 msgid "The identity of a module-owned collection cannot be changed here."
-msgstr ""
+msgstr "无法在此更改模块所属合集的标识。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:53
 msgid "Choose a valid content permission."
-msgstr ""
+msgstr "请选择有效的内容权限。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:61
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:67
 msgid "Choose existing text fields for search."
-msgstr ""
+msgstr "请选择现有的文本字段供搜索。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:77
 msgid "Choose existing fields for the form layout."
-msgstr ""
+msgstr "请选择现有字段用于表单布局。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:83
 msgid "Choose valid permissions for known content actions."
-msgstr ""
+msgstr "请为已有的内容操作选择有效权限。"
 
 #: modules/johncms/collections/src/Install/Installer.php:50
 msgid "Blog"
-msgstr ""
+msgstr "博客"
 
 #: modules/johncms/collections/src/Install/Installer.php:51
 msgid "Demo blog collection."
-msgstr ""
+msgstr "博客示例合集。"
 
 #: modules/johncms/collections/src/Install/Installer.php:63
 msgid "Author"
-msgstr ""
+msgstr "作者"
 
 #: modules/johncms/collections/src/Install/Installer.php:76
 msgid "Rating"
-msgstr ""
+msgstr "评分"
 
 #: modules/johncms/collections/src/Install/Installer.php:86
 msgid "Technology"
-msgstr ""
+msgstr "科技"
 
 #: modules/johncms/collections/src/Install/Installer.php:99
 msgid "Hello, world!"
-msgstr ""
+msgstr "你好，世界！"
 
 #: modules/johncms/collections/src/Install/Installer.php:109
 msgid "<p>The first item of the demo collection.</p>"
-msgstr ""
+msgstr "<p>示例合集中的第一个条目。</p>"
 
 #: modules/johncms/collections/src/Install/Installer.php:110
 msgid "<p>The first item of the demo collection. Edit it in the admin panel.</p>"
-msgstr ""
+msgstr "<p>示例合集中的第一个条目，可在管理后台编辑。</p>"
 
 #: modules/johncms/collections/src/Install/Installer.php:122
 msgid "John"
-msgstr ""
+msgstr "John"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:34
 msgid "The records will be enabled immediately and their publication dates will be cleared."
-msgstr ""
+msgstr "记录将立即启用，发布日期将被清空。"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:35
 msgid "The records will be disabled. Their publication dates will be preserved."
-msgstr ""
+msgstr "记录将停用，发布日期会保留。"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
 msgid "Destination section: %s"
-msgstr ""
+msgstr "目标版块：%s"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:37
 msgid "Selected records and their associated data will be deleted permanently."
-msgstr ""
+msgstr "选中的记录及其关联数据将被永久删除。"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:39
 msgid "Selected records: %d."
-msgstr ""
+msgstr "选中的记录：%d 条。"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:44
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:41
 msgid "Relation values to clear: %d."
-msgstr ""
+msgstr "将清除的关联值：%d 个。"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:47
 msgid "Some records cannot be deleted:"
-msgstr ""
+msgstr "部分记录无法删除："
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:53
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:77
 #: modules/johncms/collections/templates/admin/field-form.twig:206
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:53
 #: modules/johncms/collections/templates/admin/components/item-field.twig:20
 msgid "Close"
-msgstr ""
+msgstr "关闭"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:55
 msgid "Confirm action"
-msgstr ""
+msgstr "确认操作"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:57
 msgid "Delete the other %d"
-msgstr ""
+msgstr "删除其余 %d 条"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:23
 #: modules/johncms/collections/templates/admin/collections.twig:42
 msgid "Collection"
-msgstr ""
+msgstr "合集"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:38
 msgid "The address of the collection on the site and its name in the API: lowercase latin letters, digits, hyphen and underscore."
-msgstr ""
+msgstr "合集在本站的地址及在 API 中的名称。只能使用小写拉丁字母、数字、连字符和下划线。"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:43
 msgid "Content permission"
-msgstr ""
+msgstr "内容权限"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:52
 msgid "Grant this permission to editors of this collection. Structure management requires collections.manage."
-msgstr ""
+msgstr "请向此合集的编辑人员授予此权限。管理结构需要 collections.manage 权限。"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:56
 msgid "Additional searchable fields"
-msgstr ""
+msgstr "额外可搜索字段"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:63
 msgid "The name, preview and text are always searched. Select additional text fields here."
-msgstr ""
+msgstr "名称、预览文字和正文始终可搜索。可以在这里选择其他文本字段。"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:67
 #: modules/johncms/collections/templates/admin/section-form.twig:48
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:74
 msgid "Workspace labels"
-msgstr ""
+msgstr "工作区文案"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:76
 msgid "Custom labels are shown as entered. Leave a label empty to use its translated default."
-msgstr ""
+msgstr "自定义文案按输入内容显示。留空时使用已翻译的默认文案。"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:88
 msgid "Record form layout"
-msgstr ""
+msgstr "记录表单布局"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:91
 msgid "Group and order fields without changing their schema. Empty values inherit the module defaults."
-msgstr ""
+msgstr "为字段分组和排序，不改变其结构。留空则沿用模块默认值。"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:96
 msgid "Group"
-msgstr ""
+msgstr "分组"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:106
 msgid "Hidden blocks"
-msgstr ""
+msgstr "隐藏的区块"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:107
 msgid "Hidden values are preserved when editing. The name is always visible and required."
-msgstr ""
+msgstr "编辑时会保留隐藏字段的值。名称始终可见且必填。"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:118
 msgid "Record list"
-msgstr ""
+msgstr "记录列表"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:122
 msgid "Columns"
-msgstr ""
+msgstr "列"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:127
 msgid "Additional filters"
-msgstr ""
+msgstr "额外筛选条件"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:132
 msgid "Default sort"
-msgstr ""
+msgstr "默认排序"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:133
 msgid "Direction"
-msgstr ""
+msgstr "方向"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:141
 msgid "Content action permissions"
-msgstr ""
+msgstr "内容操作权限"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:144
 msgid "Each action also requires content access. Empty selections inherit the content permission; schema managers keep full access."
-msgstr ""
+msgstr "每项操作还需具备内容访问权限。留空时沿用内容权限，结构管理员仍有完整权限。"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:149
 msgid "Use content permission"
-msgstr ""
+msgstr "使用内容权限"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:159
 msgid "Visibility"
-msgstr ""
+msgstr "可见性"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:164
 #: modules/johncms/collections/templates/admin/item-form.twig:107
 #: modules/johncms/collections/templates/admin/section-form.twig:89
 msgid "Active"
-msgstr ""
+msgstr "已启用"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:165
 msgid "A turned off collection is not shown on the site and not given out by the API."
-msgstr ""
+msgstr "停用的合集不会在站点上显示，也无法通过 API 访问。"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:169
 msgid "Public (accessible by URL)"
-msgstr ""
+msgstr "公开（可通过 URL 访问）"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:170
 msgid "A private collection has no public page and is available only through the API"
-msgstr ""
+msgstr "私有合集没有公开页面，只能通过 API 访问"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:178
 msgid "Structure"
-msgstr ""
+msgstr "结构"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:183
 msgid "Use sections"
-msgstr ""
+msgstr "使用版块"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:184
 msgid "Items are grouped into a tree of sections, and the sections become a part of their address."
-msgstr ""
+msgstr "版块将条目组织成树形结构，并成为条目地址的一部分。"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:188
 msgid "Items per page"
-msgstr ""
+msgstr "每页条目数"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:196
 msgid "The sorting orders the collections in the list of the panel: the smaller the number, the higher."
-msgstr ""
+msgstr "此数值确定合集在后台列表中的顺序，越小越靠前。"
 
 #: modules/johncms/collections/templates/admin/collection/layout.twig:40
 msgid "The collection is turned off: the site does not show it."
-msgstr ""
+msgstr "合集已停用，不会在站点上显示。"
 
 #: modules/johncms/collections/templates/admin/collections.twig:28
 msgid "There are no collections yet"
-msgstr ""
+msgstr "暂无合集"
 
 #: modules/johncms/collections/templates/admin/collections.twig:29
 msgid "A collection is a list of things of one kind: posts, products, cities. Start with one and describe the fields its items carry."
-msgstr ""
+msgstr "合集是一组同类内容，例如帖子、商品或城市。可先创建一个合集，然后为其中的条目定义字段。"
 
 #: modules/johncms/collections/templates/admin/collections.twig:47
 #: modules/johncms/collections/templates/admin/collections.twig:70
@@ -1372,23 +1372,23 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/sections.twig:42
 #: modules/johncms/collections/templates/admin/sections.twig:76
 msgid "Actions"
-msgstr ""
+msgstr "操作"
 
 #: modules/johncms/collections/templates/admin/collections.twig:62
 msgid "Turned off"
-msgstr ""
+msgstr "已停用"
 
 #: modules/johncms/collections/templates/admin/collections.twig:64
 msgid "Public"
-msgstr ""
+msgstr "公开"
 
 #: modules/johncms/collections/templates/admin/collections.twig:66
 msgid "API only"
-msgstr ""
+msgstr "仅通过 API"
 
 #: modules/johncms/collections/templates/admin/collections.twig:78
 msgid "Total:"
-msgstr ""
+msgstr "总计："
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:6
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:21
@@ -1396,93 +1396,93 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 #: modules/johncms/collections/templates/admin/field-form.twig:188
 msgid "No value"
-msgstr ""
+msgstr "未设置值"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:25
 #: modules/johncms/collections/templates/admin/components/item-field.twig:10
 msgid "The selected file is unavailable or incompatible. Choose another file or clear the value."
-msgstr ""
+msgstr "所选文件不可用或不兼容。请选择其他文件或清除该值。"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:28
 msgid "Replace"
-msgstr ""
+msgstr "替换"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:29
 msgid "Choose another"
-msgstr ""
+msgstr "另选文件"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:30
 msgid "Remove"
-msgstr ""
+msgstr "移除"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:35
 msgid "Drop a file here"
-msgstr ""
+msgstr "将文件拖到这里"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:37
 #: modules/johncms/collections/templates/admin/components/file-value.twig:41
 msgid "Upload a file"
-msgstr ""
+msgstr "上传文件"
 
 #: modules/johncms/collections/templates/admin/components/file-value.twig:38
 msgid "Choose from uploaded"
-msgstr ""
+msgstr "从已上传的文件中选择"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:3
 msgid "Could not load related items."
-msgstr ""
+msgstr "无法加载关联条目。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:7
 msgid "The file is larger than the limit of this field."
-msgstr ""
+msgstr "文件超出此字段的大小限制。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:8
 msgid "Loading files..."
-msgstr ""
+msgstr "正在加载文件…"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:8
 msgid "No matching files were found. Change your search or upload a new file."
-msgstr ""
+msgstr "未找到匹配的文件。请更换搜索词或上传新文件。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:9
 msgid "Could not load files. Try again."
-msgstr ""
+msgstr "无法加载文件，请重试。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:9
 msgid "Up to 30 matching files. Refine your search to find another file."
-msgstr ""
+msgstr "最多显示 30 个匹配文件。请缩小搜索范围以找到其他文件。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:12
 msgid "A file is still uploading. Wait before changing values or saving."
-msgstr ""
+msgstr "有文件仍在上传。修改值或保存前，请等待上传完成。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:12
 msgid "Could not upload the file. Try again."
-msgstr ""
+msgstr "文件上传失败，请重试。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:13
 msgid "Files uploaded. Save the form to apply the selection."
-msgstr ""
+msgstr "文件已上传，保存表单后应用选择。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:13
 msgid "File chosen. Save the form to apply the selection."
-msgstr ""
+msgstr "已选择文件，保存表单后应用选择。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:13
 msgid "File selection cleared. Save the form to apply the change."
-msgstr ""
+msgstr "已取消文件选择，保存表单后应用更改。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:19
 msgid "Choose a file"
-msgstr ""
+msgstr "选择文件"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:22
 msgid "Search by file name"
-msgstr ""
+msgstr "按文件名搜索"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:31
 msgid "You need access to the target collection to choose related items."
-msgstr ""
+msgstr "您需要有目标合集的访问权限才能选择关联条目。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:50
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:24
@@ -1490,645 +1490,645 @@ msgstr ""
 #: modules/johncms/collections/templates/admin/field-form.twig:73
 #: modules/johncms/collections/templates/admin/fields.twig:56
 msgid "Required"
-msgstr ""
+msgstr "必填"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:55
 msgid "Add tag"
-msgstr ""
+msgstr "添加标签"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:55
 msgid "Remove tag"
-msgstr ""
+msgstr "移除标签"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:56
 msgid "Enter a tag"
-msgstr ""
+msgstr "输入标签"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:56
 msgid "Could not load tag suggestions."
-msgstr ""
+msgstr "无法加载标签建议。"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:58
 msgid "One value per line"
-msgstr ""
+msgstr "每行一个值"
 
 #: modules/johncms/collections/templates/admin/components/item-field.twig:90
 msgid "%1$s, up to %2$s"
-msgstr ""
+msgstr "%1$s，最多 %2$s"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:26
 msgid "Select all records on this page"
-msgstr ""
+msgstr "选择本页的所有记录"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:26
 msgid "Select records"
-msgstr ""
+msgstr "选择记录"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:41
 msgid "Select record: %s"
-msgstr ""
+msgstr "选择记录：%s"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:58
 #: modules/johncms/collections/templates/admin/components/option-row.twig:20
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:22
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "Yes"
-msgstr ""
+msgstr "是"
 
 #: modules/johncms/collections/templates/admin/components/items-table.twig:58
 #: modules/johncms/collections/templates/admin/components/option-row.twig:21
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:23
 #: modules/johncms/collections/templates/admin/field-form.twig:180
 msgid "No"
-msgstr ""
+msgstr "否"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:3
 msgid "Option"
-msgstr ""
+msgstr "选项"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:4
 msgid "Remove option"
-msgstr ""
+msgstr "移除选项"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:8
 msgid "Option label"
-msgstr ""
+msgstr "选项标签"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:13
 msgid "Option code"
-msgstr ""
+msgstr "选项代号"
 
 #: modules/johncms/collections/templates/admin/components/option-row.twig:18
 msgid "Available for new selection"
-msgstr ""
+msgstr "可供新选择"
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:3
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:4
 msgid "Could not change the value. Try again."
-msgstr ""
+msgstr "无法更改该值，请重试。"
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:4
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:5
 msgid "Values changed. Save the form to apply them."
-msgstr ""
+msgstr "值已更改，请保存表单以应用更改。"
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:5
 msgid "Select options"
-msgstr ""
+msgstr "选择选项"
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:6
 msgid "Keep codes stable when changing labels. Disable a used option instead of removing it."
-msgstr ""
+msgstr "修改标签时请保留代号。正在使用的选项应停用，不应移除。"
 
 #: modules/johncms/collections/templates/admin/components/option-settings.twig:12
 msgid "Add option"
-msgstr ""
+msgstr "添加选项"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:14
 msgid "Select the target collection first."
-msgstr ""
+msgstr "请先选择目标合集。"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:15
 msgid "Search in collection: %s"
-msgstr ""
+msgstr "在合集 %s 中搜索"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:16
 msgid "This collection has no records yet."
-msgstr ""
+msgstr "此合集暂无记录。"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:17
 msgid "Up to 30 matching items. Refine your search to find another item."
-msgstr ""
+msgstr "最多显示 30 个匹配条目。请缩小搜索范围以找到其他条目。"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:19
 msgid "The selected record is unavailable in this collection. Clear it or select another record."
-msgstr ""
+msgstr "所选记录在此合集中不可用。请清除选择或选择其他记录。"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:20
 msgid "Unavailable record"
-msgstr ""
+msgstr "记录不可用"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:21
 #: modules/johncms/collections/templates/admin/items.twig:55
 msgid "Selected: %d"
-msgstr ""
+msgstr "已选择：%d"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:21
 msgid "Selected: %d of %d"
-msgstr ""
+msgstr "已选择：%d/%d"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
 #: modules/johncms/collections/templates/admin/components/repeat-actions.twig:10
 msgid "Move up"
-msgstr ""
+msgstr "上移"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
 #: modules/johncms/collections/templates/admin/components/repeat-actions.twig:11
 msgid "Move down"
-msgstr ""
+msgstr "下移"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:22
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:31
 msgid "Remove value"
-msgstr ""
+msgstr "移除值"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:23
 msgid "No matching values were found. Refine your search."
-msgstr ""
+msgstr "未找到匹配的值，请缩小搜索范围。"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:31
 msgid "Clear"
-msgstr ""
+msgstr "清空"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:34
 msgid "Search results"
-msgstr ""
+msgstr "搜索结果"
 
 #: modules/johncms/collections/templates/admin/components/relation-picker.twig:37
 msgid "Done"
-msgstr ""
+msgstr "完成"
 
 #: modules/johncms/collections/templates/admin/components/repeated-row.twig:5
 msgid "Value"
-msgstr ""
+msgstr "值"
 
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:17
 msgid "Selected options are stored once, in their first order."
-msgstr ""
+msgstr "所选选项按首次选择的顺序存储，每个选项只保存一次。"
 
 #: modules/johncms/collections/templates/admin/components/repeated-values.twig:18
 msgid "Add value"
-msgstr ""
+msgstr "添加值"
 
 #: modules/johncms/collections/templates/admin/components/select-options.twig:7
 msgid "Unavailable option"
-msgstr ""
+msgstr "选项不可用"
 
 #: modules/johncms/collections/templates/admin/components/select-options.twig:9
 msgid "Legacy option"
-msgstr ""
+msgstr "旧版选项"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:47
 msgid "These items cannot be deleted, only moved:"
-msgstr ""
+msgstr "以下条目只能移动，无法删除："
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:47
 msgid "Deletion is not possible:"
-msgstr ""
+msgstr "无法删除："
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:52
 msgid "Relation cleanup applies when items are deleted. Moving items preserves their relations."
-msgstr ""
+msgstr "仅删除条目时清理关联。移动条目会保留关联。"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:57
 msgid "Items of this section and its subsections"
-msgstr ""
+msgstr "此版块及其子版块中的条目"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:59
 msgid "Choose an action"
-msgstr ""
+msgstr "选择操作"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:60
 msgid "Permanently delete all items in the subtree"
-msgstr ""
+msgstr "永久删除此分支中的所有条目"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:61
 msgid "Move all items to another section"
-msgstr ""
+msgstr "将全部条目移到其他版块"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:65
 msgid "Destination section (when moving items)"
-msgstr ""
+msgstr "目标版块（移动条目时使用）"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:67
 msgid "Choose a section"
-msgstr ""
+msgstr "选择版块"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:72
 msgid "All nested sections will be deleted. Moved items keep their codes, publication settings and values; visibility follows the destination section."
-msgstr ""
+msgstr "所有子版块将被删除。移动的条目保留代号、发布设置和字段值，可见性以目标版块为准。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:19
 msgid "This field is managed by its module. Change its declaration in code."
-msgstr ""
+msgstr "此字段由所属模块管理，请在代码中修改字段声明。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:35
 #: modules/johncms/collections/templates/admin/fields.twig:39
 msgid "Field"
-msgstr ""
+msgstr "字段"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:52
 msgid "The name of the value in the API and the templates: lowercase latin letters, digits, hyphen and underscore."
-msgstr ""
+msgstr "值在 API 和模板中的名称。只能使用小写拉丁字母、数字、连字符和下划线。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:58
 #: modules/johncms/collections/templates/admin/fields.twig:40
 msgid "Type"
-msgstr ""
+msgstr "类型"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:74
 msgid "An item is not saved without a value."
-msgstr ""
+msgstr "条目必须填写此值才能保存。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:79
 msgid "Allow multiple values"
-msgstr ""
+msgstr "允许多个值"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:83
 msgid "Hint"
-msgstr ""
+msgstr "提示"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:92
 msgid "Input settings"
-msgstr ""
+msgstr "输入设置"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:96
 msgid "Maximum file size"
-msgstr ""
+msgstr "最大文件大小"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:99
 msgid "File size unit"
-msgstr ""
+msgstr "文件大小单位"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "Bytes"
-msgstr ""
+msgstr "字节"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "KB"
-msgstr ""
+msgstr "KB"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "MB"
-msgstr ""
+msgstr "MB"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:100
 msgid "GB"
-msgstr ""
+msgstr "GB"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:104
 msgid "The server accepts up to %s."
-msgstr ""
+msgstr "服务器接收的文件大小上限为 %s。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:106
 msgid "Allowed file types"
-msgstr ""
+msgstr "允许的文件类型"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:128
 msgid "The actual file content is checked. Server upload and image limits also apply."
-msgstr ""
+msgstr "系统会检查文件的实际内容。服务器的上传和图片限制也同样适用。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:131
 msgid "Target collection"
-msgstr ""
+msgstr "目标合集"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:133
 msgid "Choose a collection"
-msgstr ""
+msgstr "选择合集"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:137
 msgid "When a related item is deleted"
-msgstr ""
+msgstr "删除关联条目时"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:139
 msgid "Prevent deletion"
-msgstr ""
+msgstr "阻止删除"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:140
 msgid "Remove the link from the items"
-msgstr ""
+msgstr "从条目中移除关联"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:143
 msgid "A required relation always prevents deletion."
-msgstr ""
+msgstr "必填的关联始终会阻止删除。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:144
 msgid "A record cannot be deleted while items link to it."
-msgstr ""
+msgstr "有条目引用此记录时，无法删除该记录。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:145
 msgid "The link disappears from the items when the record is deleted."
-msgstr ""
+msgstr "记录删除后，条目中的关联会消失。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:146
 msgid "A record chosen as a default value cannot be deleted until the default changes."
-msgstr ""
+msgstr "作为默认值使用的记录，必须更改默认值后才能删除。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:153
 msgid "Minimum text length"
-msgstr ""
+msgstr "最短文本长度"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:158
 msgid "Maximum text length"
-msgstr ""
+msgstr "最长文本长度"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:163
 msgid "Minimum numeric value"
-msgstr ""
+msgstr "最小数值"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:168
 msgid "Maximum numeric value"
-msgstr ""
+msgstr "最大数值"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:173
 msgid "Maximum number of values"
-msgstr ""
+msgstr "值的最大数量"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:176
 msgid "Leave empty to use the storage limit."
-msgstr ""
+msgstr "留空则使用存储限制。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:178
 msgid "HTML length includes markup. Limits apply to each value."
-msgstr ""
+msgstr "HTML 长度包括标记代码。限制适用于每个值。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:179
 msgid "Strings are stored with a maximum of 255 characters. Limits apply to each value."
-msgstr ""
+msgstr "每个字符串最多保存 255 个字符。限制适用于每个值。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:183
 msgid "Use a default value"
-msgstr ""
+msgstr "使用默认值"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:186
 msgid "Initial value"
-msgstr ""
+msgstr "初始值"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:189
 msgid "Current date and time"
-msgstr ""
+msgstr "当前日期和时间"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:190
 msgid "Specified date"
-msgstr ""
+msgstr "指定日期"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:193
 msgid "Filled when opening a new item form, using site time. You can edit the displayed value before saving."
-msgstr ""
+msgstr "新建条目表单打开时，按站点时间自动填写。您可以在保存前编辑显示的值。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:196
 msgid "Could not load default choices. Try again."
-msgstr ""
+msgstr "无法加载默认值选项，请重试。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:198
 #: modules/johncms/collections/templates/admin/field-form.twig:199
 #: modules/johncms/collections/templates/admin/field-form.twig:210
 #: modules/johncms/collections/templates/admin/field-form.twig:265
 msgid "Default value"
-msgstr ""
+msgstr "默认值"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:199
 #: modules/johncms/collections/templates/admin/field-form.twig:217
 msgid "Default values"
-msgstr ""
+msgstr "默认值"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:203
 msgid "Choose the default value to keep. Other values remain in the draft until you save."
-msgstr ""
+msgstr "请选择要保留的默认值。在保存之前，其他值仍会留在草稿中。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:205
 msgid "Use this value"
-msgstr ""
+msgstr "使用此值"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:220
 msgid "Pre-filled for new items. Existing items are not changed."
-msgstr ""
+msgstr "新条目自动填入此值，已有条目不受影响。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:221
 msgid "Use 1 for Yes and 0 for No."
-msgstr ""
+msgstr "用 1 表示“是”，用 0 表示“否”。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:222
 msgid "Enter a date as YYYY-MM-DD, for example 2026-11-06."
-msgstr ""
+msgstr "按 YYYY-MM-DD 格式输入日期，例如 2026-11-06。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:223
 msgid "Enter date and time as YYYY-MM-DD HH:MM:SS, for example 2026-11-06 12:30:00."
-msgstr ""
+msgstr "按 YYYY-MM-DD HH:MM:SS 格式输入日期和时间，例如 2026-11-06 12:30:00。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:233
 #: modules/johncms/collections/templates/admin/fields.twig:41
 msgid "Properties"
-msgstr ""
+msgstr "属性"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:237
 msgid "Field role"
-msgstr ""
+msgstr "字段角色"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:239
 msgid "Ordinary field"
-msgstr ""
+msgstr "普通字段"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:245
 msgid "A role gives the value a special meaning on the site."
-msgstr ""
+msgstr "角色赋予该值在站点中的特定含义。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:251
 msgid "The order of the fields in the form of an item and of the columns of the list."
-msgstr ""
+msgstr "条目表单的字段顺序和列表的列顺序。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:251
 msgid "The form of an item orders this field by the layout of the collection."
-msgstr ""
+msgstr "此字段在条目表单中的位置由合集布局决定。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:255
 msgid "Show in the list of items"
-msgstr ""
+msgstr "在条目列表中显示"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:256
 msgid "The value becomes a column of the list of the items in the panel."
-msgstr ""
+msgstr "此值将在后台的条目列表中显示为一列。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:268
 #: modules/johncms/collections/templates/admin/item-preview.twig:14
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 #: modules/johncms/collections/templates/admin/fields.twig:25
 msgid "There are no fields yet"
-msgstr ""
+msgstr "暂无字段"
 
 #: modules/johncms/collections/templates/admin/fields.twig:26
 msgid "Every item has a name, a code and two texts. Add a field for anything else it should carry: an author, a price, a date."
-msgstr ""
+msgstr "每个条目都包含名称、代号和两段文字。如需记录作者、价格或日期等信息，请添加字段。"
 
 #: modules/johncms/collections/templates/admin/fields.twig:57
 msgid "Multiple"
-msgstr ""
+msgstr "多值"
 
 #: modules/johncms/collections/templates/admin/fields.twig:58
 msgid "In the list"
-msgstr ""
+msgstr "在列表中"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:53
 msgid "The last part of the address. Leave it empty to make it from the name."
-msgstr ""
+msgstr "地址的最后一段。留空则根据名称生成。"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:89
 msgid "Save and continue editing"
-msgstr ""
+msgstr "保存并继续编辑"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:96
 msgid "Save changes before opening the preview or the published page."
-msgstr ""
+msgstr "打开预览或已发布的页面前，请先保存更改。"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:100
 msgid "Publication settings require a separate permission."
-msgstr ""
+msgstr "修改发布设置需要单独的权限。"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:108
 msgid "A turned off item is not shown on the site, whatever its dates."
-msgstr ""
+msgstr "停用条目后，无论日期如何设置，都不会在本站显示。"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:116
 msgid "Active to"
-msgstr ""
+msgstr "失效时间"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:119
 msgid "Leave the dates empty to show the item from the moment it is saved and without an end."
-msgstr ""
+msgstr "将日期留空后，条目保存即可显示，且没有结束日期。"
 
 #: modules/johncms/collections/templates/admin/item-form.twig:146
 msgid "The smaller the number, the higher the item in the lists."
-msgstr ""
+msgstr "数值越小，条目在列表中越靠前。"
 
 #: modules/johncms/collections/templates/admin/item-preview.twig:8
 msgid "Preview. This page does not publish the item or count a view."
-msgstr ""
+msgstr "当前为预览。此操作不会发布条目，也不会计入浏览量。"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:19
 msgid "There are no items yet"
-msgstr ""
+msgstr "暂无条目"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:19
 msgid "Nothing found"
-msgstr ""
+msgstr "未找到结果"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:20
 msgid "Change the search or reset the filters."
-msgstr ""
+msgstr "请更换搜索词或重置筛选条件。"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:37
 msgid "Destination section for moving"
-msgstr ""
+msgstr "移动的目标版块"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:38
 msgid "Continue"
-msgstr ""
+msgstr "继续"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:39
 msgid "Select between 1 and 100 records on this page, then continue to confirmation."
-msgstr ""
+msgstr "在本页选择 1 至 100 条记录，然后继续确认。"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:47
 msgid "Found: %s"
-msgstr ""
+msgstr "找到：%s"
 
 #: modules/johncms/collections/templates/admin/items.twig:37
 msgid "Search the items"
-msgstr ""
+msgstr "搜索条目"
 
 #: modules/johncms/collections/templates/admin/items.twig:38
 msgid "Name, code or ID"
-msgstr ""
+msgstr "名称、代号或 ID"
 
 #: modules/johncms/collections/templates/admin/items.twig:55
 msgid "%d not shown"
-msgstr ""
+msgstr "另有 %d 条未显示"
 
 #: modules/johncms/collections/templates/admin/items.twig:55
 msgid "Select at most %d records."
-msgstr ""
+msgstr "最多可选择 %d 条记录。"
 
 #: modules/johncms/collections/templates/admin/items.twig:58
 msgid "Publish"
-msgstr ""
+msgstr "发布"
 
 #: modules/johncms/collections/templates/admin/items.twig:59
 msgid "Hide"
-msgstr ""
+msgstr "隐藏"
 
 #: modules/johncms/collections/templates/admin/items.twig:62
 msgid "Move to"
-msgstr ""
+msgstr "移动到"
 
 #: modules/johncms/collections/templates/admin/items.twig:71
 msgid "Clear selection"
-msgstr ""
+msgstr "清除选择"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:11
 msgid "«%1$s» is the default value of the field «%2$s»."
-msgstr ""
+msgstr "“%1$s”是字段“%2$s”的默认值。"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:12
 msgid "«%1$s» is linked from «%2$s» through the field «%3$s»."
-msgstr ""
+msgstr "“%2$s”通过字段“%3$s”关联了“%1$s”。"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:15
 msgid "The field «%1$s» of the collection «%2$s» links to this collection."
-msgstr ""
+msgstr "合集“%2$s”的字段“%1$s”关联到此合集。"
 
 #: modules/johncms/collections/templates/admin/relation-blockers.twig:24
 msgid "And %d more."
-msgstr ""
+msgstr "另外还有 %d 项。"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:38
 msgid "Its part of the address: letters, digits, dot, plus, hyphen or underscore."
-msgstr ""
+msgstr "地址片段，可使用字母、数字、点号、加号、连字符或下划线。"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:42
 msgid "Short description"
-msgstr ""
+msgstr "简短描述"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:44
 msgid "Plain text of a sentence or two, under the heading of the section and on its card in the list."
-msgstr ""
+msgstr "显示在版块标题下方和列表中的版块卡片上，使用一两句纯文本。"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta title"
-msgstr ""
+msgstr "元标题"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:55
 msgid "Section metadata (JSON)"
-msgstr ""
+msgstr "版块元数据（JSON）"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:57
 msgid "A JSON object with custom section settings. Use {} to clear it."
-msgstr ""
+msgstr "包含版块自定义设置的 JSON 对象。使用 {} 可清空。"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:72
 msgid "Inside"
-msgstr ""
+msgstr "所在位置"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:75
 msgid "The top of the collection"
-msgstr ""
+msgstr "合集顶层"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:84
 msgid "The smaller the number, the higher the section among its neighbours."
-msgstr ""
+msgstr "数值越小，版块在同级版块中越靠前。"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:90
 msgid "A turned off section and what stands in it are not shown on the site."
-msgstr ""
+msgstr "停用的版块及其中的内容不会在站点上显示。"
 
 #: modules/johncms/collections/templates/admin/sections.twig:25
 msgid "There are no sections yet"
-msgstr ""
+msgstr "暂无版块"
 
 #: modules/johncms/collections/templates/admin/sections.twig:26
 msgid "Sections group the items into a tree and become a part of their address on the site."
-msgstr ""
+msgstr "版块将条目组织成树形结构，并成为条目在站点上的地址的一部分。"
 
 #: modules/johncms/collections/templates/admin/sections.twig:65
 msgid "Own: %s"
-msgstr ""
+msgstr "直接包含：%s"
 
 #: modules/johncms/collections/templates/admin/sections.twig:70
 msgid "Shown"
-msgstr ""
+msgstr "正在显示"
 
 #: modules/johncms/collections/templates/public/listing.twig:20
 msgid "The list is empty"
-msgstr ""
+msgstr "列表为空"
 
