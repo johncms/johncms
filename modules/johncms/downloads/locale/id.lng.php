@@ -337,7 +337,7 @@
       'Manage' => 'Kelola',
       'Screenshot:' => 'Tangkapan layar:',
       'File properties' => 'Properti berkas',
-      'One more file' => 'Satu berkas lagi',
+      'One more file' => '%d berkas lagi',
       'Uploaded by' => 'Diunggah oleh',
       'Like' => 'Suka',
       'Dislike' => 'Tidak suka',

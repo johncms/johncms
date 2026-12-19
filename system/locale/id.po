@@ -1740,7 +1740,7 @@ msgstr "Reaksi tidak tersimpan. Coba lagi."
 #: themes/default/templates/components/reactions/bar.twig:43
 msgid "Show one more reaction"
 msgid_plural "Show %d more reactions"
-msgstr[0] "Tampilkan satu reaksi lagi"
+msgstr[0] "Tampilkan %d reaksi lagi"
 
 #: themes/default/templates/components/reactions/bar.twig:47
 msgid "Add a reaction"

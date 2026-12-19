@@ -1741,7 +1741,7 @@ msgstr "Không lưu được cảm xúc. Hãy thử lại."
 #: themes/default/templates/components/reactions/bar.twig:43
 msgid "Show one more reaction"
 msgid_plural "Show %d more reactions"
-msgstr[0] "Hiện thêm một cảm xúc"
+msgstr[0] "Hiện thêm %d cảm xúc"
 
 #: themes/default/templates/components/reactions/bar.twig:47
 msgid "Add a reaction"

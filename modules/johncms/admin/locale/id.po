@@ -450,7 +450,7 @@ msgstr "Peran \"%s\" akan dihapus secara permanen. Tindakan ini tidak dapat diba
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:145
 msgid "It is held by one account, which loses everything the role granted it."
 msgid_plural "It is held by %d accounts, which lose everything the role granted them."
-msgstr[0] "Peran ini diberikan kepada satu akun. Akun tersebut akan kehilangan semua izin dari peran ini."
+msgstr[0] "Peran ini diberikan kepada %d akun. Akun tersebut akan kehilangan semua izin dari peran ini."
 
 #: modules/johncms/admin/src/Application/Controllers/Access/RolesController.php:160
 #: modules/johncms/admin/src/Application/Controllers/Users/RegistrationModerationController.php:88

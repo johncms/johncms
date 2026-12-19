@@ -388,7 +388,7 @@ Jumlah ini ditampilkan agar dukungan skema lama tidak dihapus selama masih digun
       'Next page' => 'Halaman berikutnya',
       'More actions' => 'Tindakan lainnya',
       'The reaction was not saved. Try again.' => 'Reaksi tidak tersimpan. Coba lagi.',
-      'Show one more reaction' => 'Tampilkan satu reaksi lagi',
+      'Show one more reaction' => 'Tampilkan %d reaksi lagi',
       'Add a reaction' => 'Tambah reaksi',
       'Deleted account' => 'Akun telah dihapus',
       'Show more' => 'Tampilkan lebih banyak',

@@ -388,7 +388,7 @@ Số lượng này cho biết cơ chế cũ còn được sử dụng hay không
       'Next page' => 'Trang sau',
       'More actions' => 'Thao tác khác',
       'The reaction was not saved. Try again.' => 'Không lưu được cảm xúc. Hãy thử lại.',
-      'Show one more reaction' => 'Hiện thêm một cảm xúc',
+      'Show one more reaction' => 'Hiện thêm %d cảm xúc',
       'Add a reaction' => 'Thêm cảm xúc',
       'Deleted account' => 'Tài khoản đã xóa',
       'Show more' => 'Hiện thêm',

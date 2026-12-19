@@ -1596,7 +1596,7 @@ msgstr "Properti berkas"
 #: modules/johncms/downloads/templates/public/view.twig:141
 msgid "One more file"
 msgid_plural "%d more files"
-msgstr[0] "Satu berkas lagi"
+msgstr[0] "%d berkas lagi"
 
 #: modules/johncms/downloads/templates/public/view.twig:162
 msgid "Uploaded by"

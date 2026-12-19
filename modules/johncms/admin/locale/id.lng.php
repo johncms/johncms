@@ -74,7 +74,7 @@
       'Delete role' => 'Hapus peran',
       'A built-in role cannot be deleted' => 'Peran bawaan tidak dapat dihapus',
       'The role "%s" is deleted for good. This cannot be undone.' => 'Peran "%s" akan dihapus secara permanen. Tindakan ini tidak dapat dibatalkan.',
-      'It is held by one account, which loses everything the role granted it.' => 'Peran ini diberikan kepada satu akun. Akun tersebut akan kehilangan semua izin dari peran ini.',
+      'It is held by one account, which loses everything the role granted it.' => 'Peran ini diberikan kepada %d akun. Akun tersebut akan kehilangan semua izin dari peran ini.',
       'Delete' => 'Hapus',
       'The role is deleted' => 'Peran telah dihapus',
       'Changes saved successfully' => 'Perubahan berhasil disimpan',
