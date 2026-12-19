@@ -59,7 +59,6 @@
       'Downloads' => 'Загрузки',
       'Reading the FAQ' => 'Читает FAQ',
       'Library' => 'Библиотека',
-      'Login' => 'Вход',
       'Personal correspondence' => 'Личная переписка',
       'Reading the news' => 'Читает новости',
       'Profile' => 'Профиль',
@@ -290,6 +289,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Аккаунт создан. Чтобы активировать его, перейдите по ссылке из письма, которое мы отправили на ваш e-mail.',
       'Your account is awaiting approval' => 'Ваш аккаунт ожидает подтверждения администратором',
       'Registration is closed on this site' => 'Регистрация на сайте закрыта',
+      'Login' => 'Вход',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'Вы не подтвердили ваш адрес электронной почты. Пожалуйста, проверьте вашу электронную почту и следуйте инструкциям в письме.',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'Извините, но ваша заявка на регистрацию еще не рассмотрена. Пожалуйста, будьте терпеливы.',
       'Finish signing up' => 'Завершение регистрации',
@@ -555,6 +555,10 @@ The number is shown so that support for the old scheme is not removed while it i
       'Tables' => 'Таблицы',
       'Pagination' => 'Пагинация',
       'Dropdown menus' => 'Выпадающие меню',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Входит',
     ),
   ),
 );

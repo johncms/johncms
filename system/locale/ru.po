@@ -196,13 +196,9 @@ msgid "Library"
 msgstr "Библиотека"
 
 #: config/places.global.php:23
-#: system/src/Http/Controller/ExternalAuthController.php:215
-#: system/src/Http/Controller/ExternalAuthController.php:220
-#: system/src/Http/Controller/ExternalAuthController.php:340
-#: system/src/Http/Controller/ExternalAuthController.php:353
-#: themes/default/templates/pages/errors/403.twig:17
+msgctxt "place"
 msgid "Login"
-msgstr "Вход"
+msgstr "Входит"
 
 #: config/places.global.php:24
 msgid "Personal correspondence"
@@ -1120,6 +1116,14 @@ msgstr "Ваш аккаунт ожидает подтверждения адми
 #: system/src/Http/Controller/ExternalAuthController.php:212
 msgid "Registration is closed on this site"
 msgstr "Регистрация на сайте закрыта"
+
+#: system/src/Http/Controller/ExternalAuthController.php:215
+#: system/src/Http/Controller/ExternalAuthController.php:220
+#: system/src/Http/Controller/ExternalAuthController.php:340
+#: system/src/Http/Controller/ExternalAuthController.php:353
+#: themes/default/templates/pages/errors/403.twig:17
+msgid "Login"
+msgstr "Вход"
 
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."

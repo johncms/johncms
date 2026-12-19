@@ -53,7 +53,6 @@
       'Downloads' => 'Жүктөө',
       'Reading the FAQ' => 'FAQты окуп жатат',
       'Library' => 'Китепкана',
-      'Login' => 'Кирүү',
       'Personal correspondence' => 'Жеке кат алышуу',
       'Reading the news' => 'Жаңылыктарды окуп жатат',
       'Profile' => 'Колдонуучунун профили',
@@ -278,6 +277,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Аккаунтуңуз түзүлдү. Аны иштетүү үчүн электрондук почтаңызга жөнөтүлгөн шилтеме аркылуу өтүңүз.',
       'Your account is awaiting approval' => 'Аккаунтуңуз жактырууну күтүп жатат',
       'Registration is closed on this site' => 'Бул сайтта катталуу жабык',
+      'Login' => 'Кирүү',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'Электрондук почта дарегиңизди ырастай элексиз. Почтаңызды текшерип, каттагы көрсөтмөлөрдү аткарыңыз.',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'Кечиресиз, сиздин каттоодон өткөнүңүз дагы да каралбай жатканы үчүн. Кичипейилдикке, күтө туруңуз.',
       'Finish signing up' => 'Катталууну аяктоо',
@@ -537,6 +537,10 @@ The number is shown so that support for the old scheme is not removed while it i
       'Tables' => 'Жадыбалдар',
       'Pagination' => 'Барактарга бөлүү',
       'Dropdown menus' => 'Ачылма менюлар',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Кирип жатат',
     ),
   ),
 );

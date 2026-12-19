@@ -65,7 +65,6 @@
       'Downloads' => 'التنزيلات',
       'Reading the FAQ' => 'يقرأ الأسئلة الشائعة',
       'Library' => 'المكتبة',
-      'Login' => 'تسجيل الدخول',
       'Personal correspondence' => 'المراسلات الشخصية',
       'Reading the news' => 'يقرأ الأخبار',
       'Profile' => 'الملف الشخصي',
@@ -302,6 +301,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'تم إنشاء حسابك. يرجى فتح الرابط المرسل إلى بريدك الإلكتروني لتفعيله.',
       'Your account is awaiting approval' => 'حسابك بانتظار الموافقة',
       'Registration is closed on this site' => 'التسجيل مغلق في هذا الموقع',
+      'Login' => 'تسجيل الدخول',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'لم يؤكد عنوان البريد الإلكتروني بعد. يرجى مراجعة البريد واتباع التعليمات الواردة فيه',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'طلب التسجيل قيد المراجعة. يرجى الانتظار',
       'Finish signing up' => 'إكمال التسجيل',
@@ -573,6 +573,10 @@ The number is shown so that support for the old scheme is not removed while it i
       'Tables' => 'الجداول',
       'Pagination' => 'ترقيم الصفحات',
       'Dropdown menus' => 'القوائم المنسدلة',
+    ),
+    'place' => 
+    array (
+      'Login' => 'يسجّل الدخول',
     ),
   ),
 );

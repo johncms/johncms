@@ -41,7 +41,6 @@
       'Downloads' => 'Tải xuống',
       'Reading the FAQ' => 'Đọc câu hỏi thường gặp (FAQ)',
       'Library' => 'Thư viện',
-      'Login' => 'Đăng nhập',
       'Personal correspondence' => 'Thư cá nhân',
       'Reading the news' => 'Đọc tin tức',
       'Profile' => 'Hồ sơ',
@@ -254,6 +253,7 @@ Số lượng này cho biết cơ chế cũ còn được sử dụng hay không
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Tài khoản của bạn đã được tạo. Hãy mở liên kết chúng tôi gửi qua email để kích hoạt tài khoản.',
       'Your account is awaiting approval' => 'Tài khoản của bạn đang chờ duyệt',
       'Registration is closed on this site' => 'Trang web này đã đóng đăng ký',
+      'Login' => 'Đăng nhập',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'Bạn chưa xác nhận email. Vui lòng kiểm tra email và làm theo hướng dẫn',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'Yêu cầu đăng ký của bạn đang chờ xét duyệt.',
       'Finish signing up' => 'Hoàn tất đăng ký',
@@ -501,6 +501,10 @@ Số lượng này cho biết cơ chế cũ còn được sử dụng hay không
       'Tables' => 'Bảng',
       'Pagination' => 'Phân trang',
       'Dropdown menus' => 'Menu thả xuống',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Đang đăng nhập',
     ),
   ),
 );

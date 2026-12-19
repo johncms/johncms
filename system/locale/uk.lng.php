@@ -59,7 +59,6 @@
       'Downloads' => 'Завантаження',
       'Reading the FAQ' => 'Читає FAQ',
       'Library' => 'Бібліотека',
-      'Login' => 'Увійти',
       'Personal correspondence' => 'Особисте листування',
       'Reading the news' => 'Читає новини',
       'Profile' => 'Профіль',
@@ -290,6 +289,7 @@ The number is shown so that support for the old scheme is not removed while it i
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Обліковий запис створено. Щоб активувати його, перейдіть за посиланням із листа, який ми надіслали на ваш e-mail.',
       'Your account is awaiting approval' => 'Ваш обліковий запис очікує схвалення адміністратором',
       'Registration is closed on this site' => 'Реєстрацію на сайті закрито',
+      'Login' => 'Увійти',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'Ви не підтвердили свою адресу електронної пошти. Будь ласка, перевірте свою електронну скриньку і дотримуйтесь інструкцій, що містяться у листі.',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'Вибачте, але ваша заявка на реєстрацію ще не розглянута. Будь ласка, зачекайте.',
       'Finish signing up' => 'Завершення реєстрації',
@@ -555,6 +555,10 @@ The number is shown so that support for the old scheme is not removed while it i
       'Tables' => 'Таблиці',
       'Pagination' => 'Пагінація',
       'Dropdown menus' => 'Випадні меню',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Входить',
     ),
   ),
 );

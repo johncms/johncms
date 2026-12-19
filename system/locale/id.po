@@ -187,13 +187,9 @@ msgid "Library"
 msgstr "Perpustakaan"
 
 #: config/places.global.php:23
-#: system/src/Http/Controller/ExternalAuthController.php:215
-#: system/src/Http/Controller/ExternalAuthController.php:220
-#: system/src/Http/Controller/ExternalAuthController.php:340
-#: system/src/Http/Controller/ExternalAuthController.php:353
-#: themes/default/templates/pages/errors/403.twig:17
+msgctxt "place"
 msgid "Login"
-msgstr "Masuk"
+msgstr "Sedang masuk"
 
 #: config/places.global.php:24
 msgid "Personal correspondence"
@@ -214,7 +210,7 @@ msgstr "Redirect pada link eksternal ke situs lain"
 
 #: config/places.global.php:28
 msgid "Registered on the site"
-msgstr "Terdaftar di situs"
+msgstr "Sedang mendaftar di situs"
 
 #: config/places.global.php:29
 msgid "List of users"
@@ -1100,6 +1096,14 @@ msgstr "Akun Anda menunggu persetujuan"
 #: system/src/Http/Controller/ExternalAuthController.php:212
 msgid "Registration is closed on this site"
 msgstr "Pendaftaran di situs ini ditutup"
+
+#: system/src/Http/Controller/ExternalAuthController.php:215
+#: system/src/Http/Controller/ExternalAuthController.php:220
+#: system/src/Http/Controller/ExternalAuthController.php:340
+#: system/src/Http/Controller/ExternalAuthController.php:353
+#: themes/default/templates/pages/errors/403.twig:17
+msgid "Login"
+msgstr "Masuk"
 
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."

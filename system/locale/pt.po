@@ -190,13 +190,9 @@ msgid "Library"
 msgstr "Biblioteca"
 
 #: config/places.global.php:23
-#: system/src/Http/Controller/ExternalAuthController.php:215
-#: system/src/Http/Controller/ExternalAuthController.php:220
-#: system/src/Http/Controller/ExternalAuthController.php:340
-#: system/src/Http/Controller/ExternalAuthController.php:353
-#: themes/default/templates/pages/errors/403.twig:17
+msgctxt "place"
 msgid "Login"
-msgstr "Entrar"
+msgstr "Entrando"
 
 #: config/places.global.php:24
 msgid "Personal correspondence"
@@ -1108,6 +1104,14 @@ msgstr "Sua conta aguarda aprovação"
 #: system/src/Http/Controller/ExternalAuthController.php:212
 msgid "Registration is closed on this site"
 msgstr "O cadastro está fechado neste site"
+
+#: system/src/Http/Controller/ExternalAuthController.php:215
+#: system/src/Http/Controller/ExternalAuthController.php:220
+#: system/src/Http/Controller/ExternalAuthController.php:340
+#: system/src/Http/Controller/ExternalAuthController.php:353
+#: themes/default/templates/pages/errors/403.twig:17
+msgid "Login"
+msgstr "Entrar"
 
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."

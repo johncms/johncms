@@ -53,7 +53,6 @@
       'Downloads' => 'Downloads',
       'Reading the FAQ' => 'Lendo as perguntas frequentes',
       'Library' => 'Biblioteca',
-      'Login' => 'Entrar',
       'Personal correspondence' => 'Mensagens privadas',
       'Reading the news' => 'Lendo as notícias',
       'Profile' => 'Perfil',
@@ -278,6 +277,7 @@ O número é exibido para que o suporte ao método antigo não seja removido enq
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Sua conta foi criada. Acesse o link que enviamos para o seu e-mail para ativá-la.',
       'Your account is awaiting approval' => 'Sua conta aguarda aprovação',
       'Registration is closed on this site' => 'O cadastro está fechado neste site',
+      'Login' => 'Entrar',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'Você não confirmou seu endereço de e-mail. Confira sua caixa de entrada e siga as instruções da mensagem.',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'Sua solicitação de cadastro ainda não foi analisada. Aguarde, por favor.',
       'Finish signing up' => 'Concluir o cadastro',
@@ -537,6 +537,10 @@ O número é exibido para que o suporte ao método antigo não seja removido enq
       'Tables' => 'Tabelas',
       'Pagination' => 'Paginação',
       'Dropdown menus' => 'Menus suspensos',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Entrando',
     ),
   ),
 );

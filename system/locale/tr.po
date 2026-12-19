@@ -190,13 +190,9 @@ msgid "Library"
 msgstr "Kütüphane"
 
 #: config/places.global.php:23
-#: system/src/Http/Controller/ExternalAuthController.php:215
-#: system/src/Http/Controller/ExternalAuthController.php:220
-#: system/src/Http/Controller/ExternalAuthController.php:340
-#: system/src/Http/Controller/ExternalAuthController.php:353
-#: themes/default/templates/pages/errors/403.twig:17
+msgctxt "place"
 msgid "Login"
-msgstr "Giriş"
+msgstr "Giriş yapıyor"
 
 #: config/places.global.php:24
 msgid "Personal correspondence"
@@ -1106,6 +1102,14 @@ msgstr "Hesabınız onay bekliyor"
 #: system/src/Http/Controller/ExternalAuthController.php:212
 msgid "Registration is closed on this site"
 msgstr "Bu sitede kayıt kapalı"
+
+#: system/src/Http/Controller/ExternalAuthController.php:215
+#: system/src/Http/Controller/ExternalAuthController.php:220
+#: system/src/Http/Controller/ExternalAuthController.php:340
+#: system/src/Http/Controller/ExternalAuthController.php:353
+#: themes/default/templates/pages/errors/403.twig:17
+msgid "Login"
+msgstr "Giriş"
 
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."

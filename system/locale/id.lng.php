@@ -41,12 +41,11 @@
       'Downloads' => 'Unduhan',
       'Reading the FAQ' => 'Membaca FAQ',
       'Library' => 'Perpustakaan',
-      'Login' => 'Masuk',
       'Personal correspondence' => 'Korespondensi pribadi',
       'Reading the news' => 'Membaca berita',
       'Profile' => 'Profil',
       'Redirect on external link to another site' => 'Redirect pada link eksternal ke situs lain',
-      'Registered on the site' => 'Terdaftar di situs',
+      'Registered on the site' => 'Sedang mendaftar di situs',
       'List of users' => 'Daftar pengguna',
       'Who is online?' => 'Siapa yang sedang online?',
       'Admin panel' => 'Panel admin',
@@ -254,6 +253,7 @@ Jumlah ini ditampilkan agar dukungan skema lama tidak dihapus selama masih digun
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Akun Anda telah dibuat. Buka tautan yang dikirim ke alamat email Anda untuk mengaktifkannya.',
       'Your account is awaiting approval' => 'Akun Anda menunggu persetujuan',
       'Registration is closed on this site' => 'Pendaftaran di situs ini ditutup',
+      'Login' => 'Masuk',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'Anda belum mengonfirmasi alamat email. Periksa email dan ikuti petunjuk di dalamnya.',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'Maaf, tapi permintaan anda untuk pendaftaran tidak dianggap belum. Mohon, bersabarlah.',
       'Finish signing up' => 'Selesaikan pendaftaran',
@@ -501,6 +501,10 @@ Jumlah ini ditampilkan agar dukungan skema lama tidak dihapus selama masih digun
       'Tables' => 'Tabel',
       'Pagination' => 'Paginasi',
       'Dropdown menus' => 'Menu tarik-turun',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Sedang masuk',
     ),
   ),
 );

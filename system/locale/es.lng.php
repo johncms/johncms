@@ -53,7 +53,6 @@
       'Downloads' => 'Descargas',
       'Reading the FAQ' => 'Leyendo las preguntas frecuentes',
       'Library' => 'Biblioteca',
-      'Login' => 'Inicio de sesión',
       'Personal correspondence' => 'Mensajes privados',
       'Reading the news' => 'Leyendo las noticias',
       'Profile' => 'Perfil',
@@ -278,6 +277,7 @@ Esta cifra indica cuántas cuentas aún necesitan compatibilidad con el método 
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Se creó tu cuenta. Para activarla, sigue el enlace que enviamos a tu correo.',
       'Your account is awaiting approval' => 'Tu cuenta está pendiente de aprobación',
       'Registration is closed on this site' => 'El registro está cerrado en este sitio',
+      'Login' => 'Iniciar sesión',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'Aún no has confirmado tu dirección de correo electrónico. Revisa tu bandeja de entrada y sigue las instrucciones del mensaje.',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'Tu solicitud de registro aún está pendiente de revisión.',
       'Finish signing up' => 'Completar el registro',
@@ -537,6 +537,10 @@ Esta cifra indica cuántas cuentas aún necesitan compatibilidad con el método 
       'Tables' => 'Tablas',
       'Pagination' => 'Paginación',
       'Dropdown menus' => 'Menús desplegables',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Iniciando sesión',
     ),
   ),
 );

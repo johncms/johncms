@@ -53,7 +53,6 @@
       'Downloads' => 'Yuklamalar',
       'Reading the FAQ' => 'FAQ ni oʻqiyapti',
       'Library' => 'Kutubxona',
-      'Login' => 'Kirish',
       'Personal correspondence' => 'Shaxsiy yozishmalar',
       'Reading the news' => 'Yangiliklarni oʻqiyapti',
       'Profile' => 'Profil',
@@ -278,6 +277,7 @@ Bu son eski usul hali ishlatilayotganida uning dastaklanishi bekor qilinmasligi 
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Hisobingiz yaratildi. Uni faollashtirish uchun elektron pochtangizga yuborgan havolamizni oching.',
       'Your account is awaiting approval' => 'Hisobingiz tasdiqlanishini kutmoqda',
       'Registration is closed on this site' => 'Bu saytda roʻyxatdan oʻtish yopilgan',
+      'Login' => 'Kirish',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'Siz elektron pochta manzilingizni tasdiqlamadingiz. Iltimos, elektron pochtangizni tekshiring va undagi koʻrsatmalarga amal qiling.',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'Kechirasiz, roʻyxatdan oʻtish haqidagi soʻrovingiz hali koʻrib chiqilmadi. Iltimos, sabrli boʻling.',
       'Finish signing up' => 'Roʻyxatdan oʻtishni yakunlash',
@@ -537,6 +537,10 @@ Bu son eski usul hali ishlatilayotganida uning dastaklanishi bekor qilinmasligi 
       'Tables' => 'Jadvallar',
       'Pagination' => 'Sahifalash',
       'Dropdown menus' => 'Ochiladigan menyular',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Tizimga kirmoqda',
     ),
   ),
 );

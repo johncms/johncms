@@ -53,12 +53,11 @@
       'Downloads' => 'Downloads',
       'Reading the FAQ' => 'Die FAQ lesen',
       'Library' => 'Bibliothek',
-      'Login' => 'Anmelden',
       'Personal correspondence' => 'Private Nachrichten',
       'Reading the news' => 'News lesen',
       'Profile' => 'Profil',
       'Redirect on external link to another site' => 'Über einen externen Link zu einer anderen Website',
-      'Registered on the site' => 'Auf der Website registriert',
+      'Registered on the site' => 'Registriert sich auf der Website',
       'List of users' => 'Benutzerliste',
       'Who is online?' => 'Wer ist online?',
       'Admin panel' => 'Adminbereich',
@@ -278,6 +277,7 @@ Die Anzahl wird angezeigt, damit die Unterstützung für das alte Verfahren nich
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Dein Konto wurde erstellt. Folge dem Link, den wir dir per E-Mail zur Aktivierung geschickt haben.',
       'Your account is awaiting approval' => 'Dein Konto wartet auf die Freigabe.',
       'Registration is closed on this site' => 'Die Registrierung auf dieser Website ist geschlossen.',
+      'Login' => 'Anmelden',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'Du hast deine E-Mail-Adresse nicht bestätigt. Bitte überprüfe deine E-Mails und folge den Anweisungen.',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'Dein Registrierungsantrag wurde noch nicht bearbeitet. Bitte habe etwas Geduld.',
       'Finish signing up' => 'Registrierung abschließen',
@@ -537,6 +537,10 @@ Die Anzahl wird angezeigt, damit die Unterstützung für das alte Verfahren nich
       'Tables' => 'Tabellen',
       'Pagination' => 'Seitennummerierung',
       'Dropdown menus' => 'Dropdown-Menüs',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Meldet sich an',
     ),
   ),
 );

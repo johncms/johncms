@@ -190,13 +190,9 @@ msgid "Library"
 msgstr "Bibliothek"
 
 #: config/places.global.php:23
-#: system/src/Http/Controller/ExternalAuthController.php:215
-#: system/src/Http/Controller/ExternalAuthController.php:220
-#: system/src/Http/Controller/ExternalAuthController.php:340
-#: system/src/Http/Controller/ExternalAuthController.php:353
-#: themes/default/templates/pages/errors/403.twig:17
+msgctxt "place"
 msgid "Login"
-msgstr "Anmelden"
+msgstr "Meldet sich an"
 
 #: config/places.global.php:24
 msgid "Personal correspondence"
@@ -217,7 +213,7 @@ msgstr "Über einen externen Link zu einer anderen Website"
 
 #: config/places.global.php:28
 msgid "Registered on the site"
-msgstr "Auf der Website registriert"
+msgstr "Registriert sich auf der Website"
 
 #: config/places.global.php:29
 msgid "List of users"
@@ -1108,6 +1104,14 @@ msgstr "Dein Konto wartet auf die Freigabe."
 #: system/src/Http/Controller/ExternalAuthController.php:212
 msgid "Registration is closed on this site"
 msgstr "Die Registrierung auf dieser Website ist geschlossen."
+
+#: system/src/Http/Controller/ExternalAuthController.php:215
+#: system/src/Http/Controller/ExternalAuthController.php:220
+#: system/src/Http/Controller/ExternalAuthController.php:340
+#: system/src/Http/Controller/ExternalAuthController.php:353
+#: themes/default/templates/pages/errors/403.twig:17
+msgid "Login"
+msgstr "Anmelden"
 
 #: system/src/Http/Controller/ExternalAuthController.php:216
 msgid "You didn't confirm your email address. Please check your email and follow the instructions in it."

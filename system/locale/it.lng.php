@@ -53,12 +53,11 @@
       'Downloads' => 'Download',
       'Reading the FAQ' => 'Sta leggendo le FAQ',
       'Library' => 'Biblioteca',
-      'Login' => 'Accesso',
       'Personal correspondence' => 'Messaggi privati',
       'Reading the news' => 'Sta leggendo le notizie',
       'Profile' => 'Profilo',
       'Redirect on external link to another site' => 'Reindirizzamento verso un sito esterno',
-      'Registered on the site' => 'Si è registrato sul sito',
+      'Registered on the site' => 'Si sta registrando sul sito',
       'List of users' => 'Elenco degli utenti',
       'Who is online?' => 'Chi è online?',
       'Admin panel' => 'Pannello di amministrazione',
@@ -278,6 +277,7 @@ Il numero è mostrato per evitare di rimuovere il supporto al vecchio schema men
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Il tuo account è stato creato. Segui il link che ti abbiamo inviato via e-mail per attivarlo.',
       'Your account is awaiting approval' => 'Il tuo account è in attesa di approvazione',
       'Registration is closed on this site' => 'Le registrazioni su questo sito sono chiuse',
+      'Login' => 'Accedi',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'Non hai confermato il tuo indirizzo e-mail. Controlla la posta e segui le istruzioni ricevute.',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'La tua richiesta di registrazione non è ancora stata esaminata. Ti chiediamo di attendere.',
       'Finish signing up' => 'Completa la registrazione',
@@ -537,6 +537,10 @@ Il numero è mostrato per evitare di rimuovere il supporto al vecchio schema men
       'Tables' => 'Tabelle',
       'Pagination' => 'Paginazione',
       'Dropdown menus' => 'Menu a discesa',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Sta accedendo',
     ),
   ),
 );

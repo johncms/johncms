@@ -20,7 +20,7 @@ return [
     '/guestbook'       => '<a href="#home#/guestbook/">' . d__('system', 'Guestbook') . '</a>',
     '/help'            => '<a href="#home#/help/">' . d__('system', 'Reading the FAQ') . '</a>',
     '/library'         => '<a href="#home#/library/">' . d__('system', 'Library') . '</a>',
-    '/login'           => d__('system', 'Login'),
+    '/login'           => dp__('system', 'place', 'Login'),
     '/mail'            => d__('system', 'Personal correspondence'),
     '/news'            => '<a href="#home#/news/">' . d__('system', 'Reading the news') . '</a>',
     '/profile'         => d__('system', 'Profile'),

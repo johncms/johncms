@@ -53,7 +53,6 @@
       'Downloads' => 'İndirmeler',
       'Reading the FAQ' => 'Sıkça sorulan soruları okuyor',
       'Library' => 'Kütüphane',
-      'Login' => 'Giriş',
       'Personal correspondence' => 'Özel mesajlaşıyor',
       'Reading the news' => 'Haberleri okuyor',
       'Profile' => 'Profil',
@@ -278,6 +277,7 @@ Bu sayı, eski yöntem hâlâ kullanımdayken desteğinin kaldırılmasını ön
       'Your account has been created. Follow the link we sent to your e-mail to activate it.' => 'Hesabınız oluşturuldu. Etkinleştirmek için e-posta adresinize gönderdiğimiz bağlantıyı açın.',
       'Your account is awaiting approval' => 'Hesabınız onay bekliyor',
       'Registration is closed on this site' => 'Bu sitede kayıt kapalı',
+      'Login' => 'Giriş',
       'You didn\'t confirm your email address. Please check your email and follow the instructions in it.' => 'E-posta adresinizi doğrulamadınız. Lütfen e-postanızı kontrol edin ve iletideki talimatları izleyin.',
       'Sorry, but your request for registration is not considered yet. Please, be patient.' => 'Kayıt başvurunuz henüz incelenmedi. Lütfen bekleyin.',
       'Finish signing up' => 'Kaydı tamamla',
@@ -537,6 +537,10 @@ Bu sayı, eski yöntem hâlâ kullanımdayken desteğinin kaldırılmasını ön
       'Tables' => 'Tablolar',
       'Pagination' => 'Sayfalama',
       'Dropdown menus' => 'Açılır menüler',
+    ),
+    'place' => 
+    array (
+      'Login' => 'Giriş yapıyor',
     ),
   ),
 );
