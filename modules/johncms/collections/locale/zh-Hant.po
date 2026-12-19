@@ -61,7 +61,7 @@ msgstr "關聯或欄位預設值阻止刪除。請先移除參照，或變更其
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionItemUseCase.php:87
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:73
 msgid "Choose a section of this collection."
-msgstr "請選擇此合集的版區。"
+msgstr "請選擇此合集的分類。"
 
 #: modules/johncms/collections/src/Application/Api/CollectionBulkApi.php:129
 msgid "Every selected item must still belong to this collection. Nothing was changed."
@@ -376,32 +376,32 @@ msgstr "刪除期間內容已變更。請檢查數量後再試一次。"
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceMapper.php:54
 #: modules/johncms/collections/templates/admin/collections.twig:44
 msgid "Sections"
-msgstr "版區"
+msgstr "分類"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:126
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:94
 msgid "Use a JSON object of at most 1 MiB for section metadata."
-msgstr "請使用大小不超過 1 MiB 的 JSON 物件作為版區中繼資料。"
+msgstr "請使用大小不超過 1 MiB 的 JSON 物件作為分類中繼資料。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:128
 msgid "A section with this code already exists"
-msgstr "已存在使用此代碼的版區"
+msgstr "已存在使用此代碼的分類"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:160
 msgid "Delete section"
-msgstr "刪除版區"
+msgstr "刪除分類"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:161
 msgid "Are you sure you want to delete the section?"
-msgstr "確定要刪除此版區嗎？"
+msgstr "確定要刪除此分類嗎？"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:162
 msgid "Nested sections will be deleted too."
-msgstr "巢狀版區也會一併刪除。"
+msgstr "巢狀分類也會一併刪除。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:165
 msgid "Subsections"
-msgstr "子版區"
+msgstr "子分類"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:166
 msgid "Items in the subtree"
@@ -413,7 +413,7 @@ msgstr "請選擇要刪除或移動項目。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:258
 msgid "Items of the section"
-msgstr "版區的項目"
+msgstr "分類的項目"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:259
 #: modules/johncms/collections/src/Application/Services/CollectionWorkspaceSettings.php:71
@@ -422,17 +422,17 @@ msgstr "新項目"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:260
 msgid "New subsection"
-msgstr "新子版區"
+msgstr "新子分類"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 msgid "Edit section"
-msgstr "編輯版區"
+msgstr "編輯分類"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionSectionsAdminController.php:279
 #: modules/johncms/collections/templates/admin/sections.twig:16
 #: modules/johncms/collections/templates/admin/sections.twig:31
 msgid "New section"
-msgstr "新版區"
+msgstr "新分類"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:121
 msgid "A collection with this code already exists"
@@ -455,7 +455,7 @@ msgstr "刪除合集"
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:157
 #: modules/johncms/collections/templates/admin/collection/settings.twig:23
 msgid "The collection is deleted with all its items, sections and fields. This cannot be undone."
-msgstr "此合集將連同所有項目、版區和欄位一併刪除。此操作無法復原。"
+msgstr "此合集將連同所有項目、分類和欄位一併刪除。此操作無法復原。"
 
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:210
 #: modules/johncms/collections/src/Application/Controllers/Admin/CollectionsAdminController.php:312
@@ -522,11 +522,11 @@ msgstr "%2$s 中的欄位 %1$s 與其宣告不符。請執行 system:update。"
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:39
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:64
 msgid "The section does not belong to this collection or no longer exists."
-msgstr "此版區不屬於此合集，或已不存在。"
+msgstr "此分類不屬於此合集，或已不存在。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:47
 msgid "Sections are referenced by another collection. Fix these links before deleting."
-msgstr "版區被其他合集參照。請先修正這些連結再刪除。"
+msgstr "分類被其他合集參照。請先修正這些連結再刪除。"
 
 #: modules/johncms/collections/src/Application/Services/CollectionDeletionPlanner.php:78
 #: modules/johncms/collections/src/Application/Services/CollectionRelationDeletion.php:52
@@ -774,7 +774,7 @@ msgstr "瀏覽次數"
 #: modules/johncms/collections/templates/admin/section-form.twig:27
 #: modules/johncms/collections/templates/admin/sections.twig:39
 msgid "Section"
-msgstr "版區"
+msgstr "分類"
 
 #: modules/johncms/collections/src/Application/Services/CollectionListSettings.php:28
 msgid "Author ID"
@@ -875,7 +875,7 @@ msgstr "發布項目"
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:35
 #: modules/johncms/collections/src/Application/UseCases/EnsureCollectionContentAccessUseCase.php:42
 msgid "Manage sections"
-msgstr "管理版區"
+msgstr "管理分類"
 
 #: modules/johncms/collections/src/Application/Services/CollectionsPermissions.php:45
 msgid "Manage the collections"
@@ -985,7 +985,7 @@ msgstr "排序方式"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:260
 msgid "All sections"
-msgstr "所有版區"
+msgstr "所有分類"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:261
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
@@ -993,7 +993,7 @@ msgstr "所有版區"
 #: modules/johncms/collections/templates/admin/items-results.twig:37
 #: modules/johncms/collections/templates/admin/items.twig:64
 msgid "Without a section"
-msgstr "無版區"
+msgstr "無分類"
 
 #: modules/johncms/collections/src/Application/Services/ItemListControlsMapper.php:287
 #: modules/johncms/collections/templates/admin/collections.twig:46
@@ -1026,11 +1026,11 @@ msgstr "找不到項目。"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:38
 msgid "Choose a destination section of this collection outside the deleted subtree."
-msgstr "請在此合集中選擇不會被一併刪除的版區作為移動目的地。"
+msgstr "請在此合集中選擇不會被一併刪除的分類作為移動目的地。"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:46
 msgid "Item codes conflict in the destination. Rename the conflicting items or choose another section."
-msgstr "目標位置中的項目代碼衝突。請重新命名衝突的項目或選擇其他版區。"
+msgstr "目標位置中的項目代碼衝突。請重新命名衝突的項目或選擇其他分類。"
 
 #: modules/johncms/collections/src/Application/UseCases/DeleteCollectionSectionUseCase.php:60
 msgid "A destination is only allowed when moving items."
@@ -1102,7 +1102,7 @@ msgstr "請選擇目標合集中現有的項目。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:75
 msgid "A section cannot be moved into itself or its descendants."
-msgstr "版區不能移至其本身或其子版區。"
+msgstr "分類不能移至其本身或其子分類。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:83
 #, php-format
@@ -1111,7 +1111,7 @@ msgstr "簡短描述不得超過 %d 個字元。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionSectionUseCase.php:86
 msgid "The section description must not exceed 65535 bytes."
-msgstr "版區描述不得超過 65535 位元組。"
+msgstr "分類描述不得超過 65535 位元組。"
 
 #: modules/johncms/collections/src/Application/UseCases/SaveCollectionUseCase.php:47
 msgid "The identity of a module-owned collection cannot be changed here."
@@ -1180,7 +1180,7 @@ msgstr "這些紀錄將被停用。其發布日期將被保留。"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:36
 msgid "Destination section: %s"
-msgstr "目標版區：%s"
+msgstr "目標分類：%s"
 
 #: modules/johncms/collections/templates/admin/bulk-dialog.twig:37
 msgid "Selected records and their associated data will be deleted permanently."
@@ -1336,11 +1336,11 @@ msgstr "結構"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:183
 msgid "Use sections"
-msgstr "使用版區"
+msgstr "使用分類"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:184
 msgid "Items are grouped into a tree of sections, and the sections become a part of their address."
-msgstr "項目會分組為版區樹狀結構，而版區會成為其網址的一部分。"
+msgstr "項目會分組為分類樹狀結構，而分類會成為其網址的一部分。"
 
 #: modules/johncms/collections/templates/admin/collection/form.twig:188
 msgid "Items per page"
@@ -1682,7 +1682,7 @@ msgstr "刪除項目時會清理關聯。移動項目會保留其關聯。"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:57
 msgid "Items of this section and its subsections"
-msgstr "此版區及其子版區的項目"
+msgstr "此分類及其子分類的項目"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:59
 msgid "Choose an action"
@@ -1694,19 +1694,19 @@ msgstr "永久刪除子樹中的所有項目"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:61
 msgid "Move all items to another section"
-msgstr "將所有項目移至其他版區"
+msgstr "將所有項目移至其他分類"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:65
 msgid "Destination section (when moving items)"
-msgstr "目標版區（移動項目時）"
+msgstr "目標分類（移動項目時）"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:67
 msgid "Choose a section"
-msgstr "選擇版區"
+msgstr "選擇分類"
 
 #: modules/johncms/collections/templates/admin/delete-dialog.twig:72
 msgid "All nested sections will be deleted. Moved items keep their codes, publication settings and values; visibility follows the destination section."
-msgstr "所有巢狀版區都會被刪除。移動的項目會保留其代碼、發布設定和值；可見度則依目標版區而定。"
+msgstr "所有巢狀分類都會被刪除。移動的項目會保留其代碼、發布設定和值；可見度則依目標分類而定。"
 
 #: modules/johncms/collections/templates/admin/field-form.twig:19
 msgid "This field is managed by its module. Change its declaration in code."
@@ -2010,7 +2010,7 @@ msgstr "請變更搜尋條件或重設篩選條件。"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:37
 msgid "Destination section for moving"
-msgstr "移動的目標版區"
+msgstr "移動的目標分類"
 
 #: modules/johncms/collections/templates/admin/items-results.twig:38
 msgid "Continue"
@@ -2082,7 +2082,7 @@ msgstr "簡短描述"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:44
 msgid "Plain text of a sentence or two, under the heading of the section and on its card in the list."
-msgstr "一兩句純文字，顯示在版區標題下方以及列表中的版區卡片上。"
+msgstr "一兩句純文字，顯示在分類標題下方以及列表中的分類卡片上。"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:51
 msgid "Meta title"
@@ -2090,15 +2090,15 @@ msgstr "Meta 標題"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:55
 msgid "Section metadata (JSON)"
-msgstr "版區中繼資料（JSON）"
+msgstr "分類中繼資料（JSON）"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:57
 msgid "A JSON object with custom section settings. Use {} to clear it."
-msgstr "包含自訂版區設定的 JSON 物件。使用 {} 即可清除。"
+msgstr "包含自訂分類設定的 JSON 物件。使用 {} 即可清除。"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:72
 msgid "Inside"
-msgstr "上層版區"
+msgstr "上層分類"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:75
 msgid "The top of the collection"
@@ -2106,23 +2106,23 @@ msgstr "合集頂層"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:84
 msgid "The smaller the number, the higher the section among its neighbours."
-msgstr "數字越小，版區在同層級中的排序越前面。"
+msgstr "數字越小，分類在同層級中的排序越前面。"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:90
 msgid "A turned off section and what stands in it are not shown on the site."
-msgstr "已關閉的版區及其中的所有內容不會顯示在網站上。"
+msgstr "已關閉的分類及其中的所有內容不會顯示在網站上。"
 
 #: modules/johncms/collections/templates/admin/sections.twig:25
 msgid "There are no sections yet"
-msgstr "尚無版區"
+msgstr "尚無分類"
 
 #: modules/johncms/collections/templates/admin/sections.twig:26
 msgid "Sections group the items into a tree and become a part of their address on the site."
-msgstr "版區會將項目分組為樹狀結構，並成為其在網站上網址的一部分。"
+msgstr "分類會將項目分組為樹狀結構，並成為其在網站上網址的一部分。"
 
 #: modules/johncms/collections/templates/admin/sections.twig:65
 msgid "Own: %s"
-msgstr "本版區的項目：%s"
+msgstr "本分類的項目：%s"
 
 #: modules/johncms/collections/templates/admin/sections.twig:70
 msgid "Shown"

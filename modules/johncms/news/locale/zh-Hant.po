@@ -97,7 +97,7 @@ msgstr "請選擇讚或倒讚。"
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:325
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
 msgid "The requested article or section is not available."
-msgstr "找不到所要求的文章或版區。"
+msgstr "找不到所要求的文章或分類。"
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
@@ -309,15 +309,15 @@ msgstr "描述"
 
 #: modules/johncms/news/templates/admin/settings.twig:104
 msgid "Meta tag templates for sections"
-msgstr "版區的 Meta 標籤範本"
+msgstr "分類的 Meta 標籤範本"
 
 #: modules/johncms/news/templates/admin/settings.twig:105
 msgid "%s is replaced with the name of the section"
-msgstr "%s 會替換為版區名稱"
+msgstr "%s 會替換為分類名稱"
 
 #: modules/johncms/news/templates/admin/settings.twig:108
 msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
-msgstr "標題一律依範本產生；關鍵字與描述則在版區沒有自己的設定時依範本產生。"
+msgstr "標題一律依範本產生；關鍵字與描述則在分類沒有自己的設定時依範本產生。"
 
 #: modules/johncms/news/templates/admin/settings.twig:109
 #: modules/johncms/news/templates/admin/settings.twig:123
@@ -433,7 +433,7 @@ msgstr "更新於 %s"
 #: modules/johncms/news/templates/public/index.twig:20
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] "%d 個版區"
+msgstr[0] "%d 個分類"
 
 #: modules/johncms/news/templates/public/index.twig:22
 #: modules/johncms/news/templates/public/search.twig:22
@@ -443,11 +443,11 @@ msgstr[0] "%d 篇文章"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Subsections"
-msgstr "子版區"
+msgstr "子分類"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Sections"
-msgstr "版區"
+msgstr "分類"
 
 #: modules/johncms/news/templates/public/index.twig:47
 msgid "Search news…"
@@ -459,7 +459,7 @@ msgstr "管理面板"
 
 #: modules/johncms/news/templates/public/index.twig:61
 msgid "Section news"
-msgstr "版區新聞"
+msgstr "分類新聞"
 
 #: modules/johncms/news/templates/public/search.twig:48
 msgid "The search didn't yield any results."

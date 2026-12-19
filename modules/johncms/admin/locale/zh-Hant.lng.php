@@ -428,7 +428,7 @@
       'Nothing to set up.' => '無需設定。',
       'Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed.' => '檔案、文章、照片和新聞的評論，最新者優先。評論會連結到其在網站上的位置，可在該處回覆或移除。',
       'No comments yet' => '尚無評論',
-      'Only the comments of the sections you moderate are shown here.' => '這裡只會顯示您管理的版區的評論。',
+      'Only the comments of the sections you moderate are shown here.' => '這裡只會顯示您管理的網站區塊的評論。',
       'Deleted account' => '已刪除的帳號',
       'Open the comments' => '開啟評論',
       'Saved. Fill in to replace.' => '已儲存。填寫即可取代。',

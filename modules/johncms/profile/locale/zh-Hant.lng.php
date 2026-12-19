@@ -106,7 +106,7 @@
       'The weight of the file exceeds' => '檔案大小超過',
       'Communication' => '交流',
       'My guestbook' => '我的留言板',
-      'Sections' => '版區',
+      'Sections' => '網站區塊',
       'Account and security' => '帳號與安全性',
       'Registered' => '註冊時間',
       'Unread messages' => '未讀訊息',

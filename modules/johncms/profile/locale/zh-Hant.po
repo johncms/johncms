@@ -513,7 +513,7 @@ msgstr "我的留言板"
 
 #: modules/johncms/profile/templates/public/account.twig:29
 msgid "Sections"
-msgstr "版區"
+msgstr "網站區塊"
 
 #: modules/johncms/profile/templates/public/account.twig:34
 msgid "Account and security"

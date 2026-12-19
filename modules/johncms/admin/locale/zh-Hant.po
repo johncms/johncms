@@ -2163,7 +2163,7 @@ msgstr "尚無評論"
 #: modules/johncms/admin/templates/comments.twig:24
 #: modules/johncms/admin/templates/index.twig:88
 msgid "Only the comments of the sections you moderate are shown here."
-msgstr "這裡只會顯示您管理的版區的評論。"
+msgstr "這裡只會顯示您管理的網站區塊的評論。"
 
 #: modules/johncms/admin/templates/comments/item.twig:14
 msgid "Deleted account"
