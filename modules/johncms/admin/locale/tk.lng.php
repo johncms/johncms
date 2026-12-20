@@ -462,7 +462,7 @@
       'Not configured' => 'Sazlanmadyk',
       'This provider is not configured yet. Until it is, the forms fall back to the picture with a code.' => 'Bu hyzmat entek sazlanmady. Sazlanýança formalarda kodly surat ulanylar.',
       'Nothing to set up.' => 'Sazlamaly zat ýok.',
-      'Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed.' => 'Faýllaryň, makalalaryň, suratlaryň we habarlaryň teswirleri iň täzesinden başlap görkezilýär. Teswire bassaňyz, saýtdaky ýerine geçersiňiz. Şol ýerde jogap berip ýa-da ony aýryp bilersiňiz.',
+      'Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed.' => 'Faýllaryň, makalalaryň, suratlaryň we täzelikleriň teswirleri iň täzesinden başlap görkezilýär. Teswire bassaňyz, saýtdaky ýerine geçersiňiz. Şol ýerde jogap berip ýa-da ony aýryp bilersiňiz.',
       'No comments yet' => 'Entek teswir ýok',
       'Only the comments of the sections you moderate are shown here.' => 'Bu ýerde diňe siziň dolandyrýan bölümleriňiziň teswirleri görkezilýär.',
       'Deleted account' => 'Pozulan hasap',

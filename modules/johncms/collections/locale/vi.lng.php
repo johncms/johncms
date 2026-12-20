@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Siêu dữ liệu chuyên mục (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Đối tượng JSON chứa cài đặt tùy chỉnh của chuyên mục. Dùng {} để xóa sạch.',
       'Inside' => 'Bên trong',
-      'The top of the collection' => 'Cấp cao nhất của bộ sưu tập',
+      'Top level of the collection' => 'Cấp cao nhất của bộ sưu tập',
       'The smaller the number, the higher the section among its neighbours.' => 'Số càng nhỏ thì chuyên mục càng đứng cao trong nhóm cùng cấp.',
       'A turned off section and what stands in it are not shown on the site.' => 'Chuyên mục bị tắt và nội dung bên trong sẽ không hiển thị trên trang web.',
       'There are no sections yet' => 'Chưa có chuyên mục',

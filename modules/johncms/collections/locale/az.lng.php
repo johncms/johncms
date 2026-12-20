@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Bölmənin metaməlumatı (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Bölmənin xüsusi parametrlərini ehtiva edən JSON obyekti. Təmizləmək üçün {} istifadə edin.',
       'Inside' => 'Daxilində',
-      'The top of the collection' => 'Kolleksiyanın üst səviyyəsi',
+      'Top level of the collection' => 'Kolleksiyanın üst səviyyəsi',
       'The smaller the number, the higher the section among its neighbours.' => 'Rəqəm nə qədər kiçikdirsə, bölmə eyni səviyyədəki bölmələr arasında bir o qədər yuxarıda görünür.',
       'A turned off section and what stands in it are not shown on the site.' => 'Söndürülmüş bölmə və məzmunu saytda göstərilmir.',
       'There are no sections yet' => 'Hələ bölmə yoxdur',

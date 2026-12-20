@@ -183,7 +183,7 @@
       'Off-topic' => 'Temadan daşary',
       'Dating' => 'Tanyşlyk',
       'Site life' => 'Saýtyň durmuşy',
-      'News' => 'Habarlar',
+      'News' => 'Täzelikler',
       'Suggestions and wishes' => 'Teklipler we islegler',
       'Miscellaneous' => 'Beýlekiler',
       'Hello everyone!' => 'Hemmeleriňize salam!',

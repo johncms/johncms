@@ -979,7 +979,7 @@ msgstr "Saýtyň durmuşy"
 
 #: modules/johncms/forum/src/Install/Installer.php:41
 msgid "News"
-msgstr "Habarlar"
+msgstr "Täzelikler"
 
 #: modules/johncms/forum/src/Install/Installer.php:42
 msgid "Suggestions and wishes"

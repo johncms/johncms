@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'سیکشن کا میٹا ڈیٹا (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'سیکشن کی حسب ضرورت ترتیبات کا JSON آبجیکٹ۔ اسے صاف کرنے کے لیے {} استعمال کریں۔',
       'Inside' => 'کے اندر',
-      'The top of the collection' => 'مجموعے کی بالائی سطح',
+      'Top level of the collection' => 'مجموعے کی بالائی سطح',
       'The smaller the number, the higher the section among its neighbours.' => 'چھوٹے عدد والا سیکشن اسی سطح کے دوسرے سیکشنز سے پہلے دکھائی دیتا ہے۔',
       'A turned off section and what stands in it are not shown on the site.' => 'بند سیکشن اور اس کا مواد سائٹ پر نہیں دکھائے جاتے۔',
       'There are no sections yet' => 'ابھی کوئی سیکشن نہیں ہے',

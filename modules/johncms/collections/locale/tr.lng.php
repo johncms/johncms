@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Bölüm meta verileri (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Özel bölüm ayarlarını içeren bir JSON nesnesi. Temizlemek için {} kullanın.',
       'Inside' => 'Üst bölüm',
-      'The top of the collection' => 'Koleksiyonun en üst düzeyi',
+      'Top level of the collection' => 'Koleksiyonun en üst düzeyi',
       'The smaller the number, the higher the section among its neighbours.' => 'Değer küçüldükçe bölüm komşu bölümler arasında daha üstte gösterilir.',
       'A turned off section and what stands in it are not shown on the site.' => 'Devre dışı bölüm ve içeriği sitede gösterilmez.',
       'There are no sections yet' => 'Henüz bölüm yok',

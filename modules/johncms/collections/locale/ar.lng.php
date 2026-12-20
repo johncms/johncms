@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'البيانات الوصفية للقسم (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'كائن JSON يتضمن إعدادات القسم المخصصة. استخدم {} لمسحه.',
       'Inside' => 'داخل',
-      'The top of the collection' => 'المستوى الرئيسي للمجموعة',
+      'Top level of the collection' => 'المستوى الرئيسي للمجموعة',
       'The smaller the number, the higher the section among its neighbours.' => 'تظهر الأقسام ذات الأرقام الأصغر أولًا بين الأقسام المجاورة.',
       'A turned off section and what stands in it are not shown on the site.' => 'لا يظهر القسم المعطّل أو محتواه على الموقع.',
       'There are no sections yet' => 'لا توجد أقسام بعد',

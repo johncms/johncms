@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Метаданные раздела (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'JSON-объект с дополнительными настройками раздела. Для очистки укажите {}.',
       'Inside' => 'Внутри',
-      'The top of the collection' => 'Верхний уровень коллекции',
+      'Top level of the collection' => 'Верхний уровень коллекции',
       'The smaller the number, the higher the section among its neighbours.' => 'Чем меньше число, тем выше раздел среди соседних.',
       'A turned off section and what stands in it are not shown on the site.' => 'Выключенный раздел и всё, что в нём, не показываются на сайте.',
       'There are no sections yet' => 'Разделов пока нет',

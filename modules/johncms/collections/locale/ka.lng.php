@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'განყოფილების მეტადატა (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'JSON ობიექტი განყოფილების მორგებული პარამეტრებით. გასასუფთავებლად გამოიყენეთ {}.',
       'Inside' => 'შიგნით',
-      'The top of the collection' => 'კოლექციის უმაღლესი დონე',
+      'Top level of the collection' => 'კოლექციის უმაღლესი დონე',
       'The smaller the number, the higher the section among its neighbours.' => 'რაც უფრო პატარაა რიცხვი, მით უფრო ზემოთ ჩანს განყოფილება იმავე დონის სხვა განყოფილებებთან შედარებით.',
       'A turned off section and what stands in it are not shown on the site.' => 'გამორთული განყოფილება და მისი შიგთავსი საიტზე არ ჩანს.',
       'There are no sections yet' => 'განყოფილებები ჯერ არ არის',

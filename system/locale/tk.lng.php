@@ -54,7 +54,7 @@
       'Reading the FAQ' => 'Köp soralýan soraglary okaýar',
       'Library' => 'Kitaphana',
       'Personal correspondence' => 'Şahsy hat alyşma',
-      'Reading the news' => 'Habarlary okaýar',
+      'Reading the news' => 'Täzelikleri okaýar',
       'Profile' => 'Profil',
       'Redirect on external link to another site' => 'Daşarky baglanyşyk arkaly başga saýta geçýär',
       'Registered on the site' => 'Saýtda hasaba alynýar',

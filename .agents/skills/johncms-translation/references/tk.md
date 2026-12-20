@@ -36,6 +36,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | keywords | açar sözler | |
 | library | kitaphana | |
 | message | habar | private messages, the guestbook |
+| news | täzelik | not `habar`, which is a message or a post; the section is `Täzelikler` |
 | nickname | lakam | |
 | notifications | bildirişler | |
 | password | parol | |

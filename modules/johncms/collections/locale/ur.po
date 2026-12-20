@@ -2101,7 +2101,7 @@ msgid "Inside"
 msgstr "کے اندر"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:75
-msgid "The top of the collection"
+msgid "Top level of the collection"
 msgstr "مجموعے کی بالائی سطح"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:84

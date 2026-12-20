@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Metadati della sezione (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Oggetto JSON con impostazioni personalizzate della sezione. Usa {} per svuotarlo.',
       'Inside' => 'All’interno',
-      'The top of the collection' => 'Pagina iniziale della raccolta',
+      'Top level of the collection' => 'Livello principale della raccolta',
       'The smaller the number, the higher the section among its neighbours.' => 'Più basso è il numero, più in alto appare la sezione rispetto alle sezioni vicine.',
       'A turned off section and what stands in it are not shown on the site.' => 'Una sezione disattivata e i suoi contenuti non vengono mostrati sul sito.',
       'There are no sections yet' => 'Non ci sono ancora sezioni',

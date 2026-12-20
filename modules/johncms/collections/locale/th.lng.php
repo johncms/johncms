@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'ข้อมูลเมตาของหมวด (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'วัตถุ JSON สำหรับการตั้งค่าหมวดแบบกำหนดเอง ใช้ {} เพื่อล้าง',
       'Inside' => 'อยู่ภายใน',
-      'The top of the collection' => 'ระดับบนสุดของคอลเลกชัน',
+      'Top level of the collection' => 'ระดับบนสุดของคอลเลกชัน',
       'The smaller the number, the higher the section among its neighbours.' => 'ตัวเลขยิ่งน้อย หมวดยิ่งอยู่บนเมื่อเทียบกับหมวดระดับเดียวกัน',
       'A turned off section and what stands in it are not shown on the site.' => 'หมวดที่ปิดใช้งานและเนื้อหาในหมวดจะไม่แสดงบนเว็บไซต์',
       'There are no sections yet' => 'ยังไม่มีหมวด',

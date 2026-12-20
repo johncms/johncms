@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => '分類中繼資料（JSON）',
       'A JSON object with custom section settings. Use {} to clear it.' => '包含自訂分類設定的 JSON 物件。使用 {} 即可清除。',
       'Inside' => '上層分類',
-      'The top of the collection' => '合集頂層',
+      'Top level of the collection' => '合集頂層',
       'The smaller the number, the higher the section among its neighbours.' => '數字越小，分類在同層級中的排序越前面。',
       'A turned off section and what stands in it are not shown on the site.' => '已關閉的分類及其中的所有內容不會顯示在網站上。',
       'There are no sections yet' => '尚無分類',

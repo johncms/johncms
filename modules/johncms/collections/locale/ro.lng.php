@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Metadatele secțiunii (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Un obiect JSON cu setările personalizate ale secțiunii. Folosiți {} pentru a le goli.',
       'Inside' => 'În interiorul',
-      'The top of the collection' => 'Nivelul principal al colecției',
+      'Top level of the collection' => 'Nivelul principal al colecției',
       'The smaller the number, the higher the section among its neighbours.' => 'Cu cât numărul este mai mic, cu atât secțiunea apare mai sus printre secțiunile de la același nivel.',
       'A turned off section and what stands in it are not shown on the site.' => 'O secțiune dezactivată și conținutul ei nu apar pe site.',
       'There are no sections yet' => 'Nu există încă secțiuni',

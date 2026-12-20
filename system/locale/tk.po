@@ -200,7 +200,7 @@ msgstr "Şahsy hat alyşma"
 
 #: config/places.global.php:25
 msgid "Reading the news"
-msgstr "Habarlary okaýar"
+msgstr "Täzelikleri okaýar"
 
 #: config/places.global.php:26
 #: themes/default/templates/components/style-guide/examples/dropdown-menu.twig:14

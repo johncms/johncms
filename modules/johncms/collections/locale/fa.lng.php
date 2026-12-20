@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'فرادادهٔ بخش (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'شیء JSON حاوی تنظیمات سفارشی بخش. برای پاک کردن آن از {} استفاده کنید.',
       'Inside' => 'درون',
-      'The top of the collection' => 'ریشهٔ مجموعه',
+      'Top level of the collection' => 'ریشهٔ مجموعه',
       'The smaller the number, the higher the section among its neighbours.' => 'عدد کوچک‌تر، بخش را بالاتر از بخش‌های هم‌سطح قرار می‌دهد.',
       'A turned off section and what stands in it are not shown on the site.' => 'بخش غیرفعال و محتوای آن در سایت نمایش داده نمی‌شوند.',
       'There are no sections yet' => 'هنوز بخشی وجود ندارد',

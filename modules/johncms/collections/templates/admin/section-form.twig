@@ -72,7 +72,7 @@
                         <label class="form-label" for="parent">{{ __('Inside') }}</label>
                         {% if not can_move %}<input type="hidden" name="parent" value="{{ fields.parent }}">{% endif %}
                         <select{% if not can_move %} disabled{% endif %} name="parent" id="parent" class="form-select">
-                            <option value="">{{ __('The top of the collection') }}</option>
+                            <option value="">{{ __('Top level of the collection') }}</option>
                             {% for option in section_options %}
                                 <option value="{{ option.id }}"{% if fields.parent == option.id %} selected{% endif %}>{{ option.label }}</option>
                             {% endfor %}

@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Skyriaus metaduomenys (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'JSON objektas su pasirinktiniais skyriaus nustatymais. Norėdami išvalyti, naudokite {}.',
       'Inside' => 'Viduje',
-      'The top of the collection' => 'Aukščiausias kolekcijos lygis',
+      'Top level of the collection' => 'Aukščiausias kolekcijos lygis',
       'The smaller the number, the higher the section among its neighbours.' => 'Kuo mažesnis skaičius, tuo aukščiau skyrius rodomas tarp to paties lygio skyrių.',
       'A turned off section and what stands in it are not shown on the site.' => 'Išjungtas skyrius ir jo turinys svetainėje nerodomi.',
       'There are no sections yet' => 'Skyrių dar nėra',

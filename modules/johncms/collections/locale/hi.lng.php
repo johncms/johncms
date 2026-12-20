@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'अनुभाग का मेटाडेटा (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'अनुभाग की कस्टम सेटिंग्स वाला JSON ऑब्जेक्ट। इसे साफ़ करने के लिए {} इस्तेमाल करें।',
       'Inside' => 'इसके अंदर',
-      'The top of the collection' => 'संग्रह का सबसे ऊपरी स्तर',
+      'Top level of the collection' => 'संग्रह का सबसे ऊपरी स्तर',
       'The smaller the number, the higher the section among its neighbours.' => 'कम संख्या वाले अनुभाग उसी स्तर के दूसरे अनुभागों से ऊपर दिखते हैं।',
       'A turned off section and what stands in it are not shown on the site.' => 'बंद किया गया अनुभाग और उसकी सामग्री साइट पर नहीं दिखते।',
       'There are no sections yet' => 'अभी कोई अनुभाग नहीं है',

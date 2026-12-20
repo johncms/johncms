@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Bölümiň meta maglumatlary (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Bölümiň ýörite sazlamalary bolan JSON obýekti. Arassalamak üçin {} ulanyň.',
       'Inside' => 'Içinde',
-      'The top of the collection' => 'Ýygyndynyň ýokarky derejesi',
+      'Top level of the collection' => 'Ýygyndynyň ýokarky derejesi',
       'The smaller the number, the higher the section among its neighbours.' => 'San näçe kiçi bolsa, bölüm deň derejeli bölümleriň arasynda şonça ýokaryk çykýar.',
       'A turned off section and what stands in it are not shown on the site.' => 'Öçürilen bölüm we onuň mazmuny saýtda görkezilmeýär.',
       'There are no sections yet' => 'Entek bölüm ýok',

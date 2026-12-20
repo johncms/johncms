@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Metapodaci sekcije (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'JSON objekat sa prilagođenim podešavanjima sekcije. Koristite {} da biste ga ispraznili.',
       'Inside' => 'Unutar',
-      'The top of the collection' => 'Najviši nivo kolekcije',
+      'Top level of the collection' => 'Najviši nivo kolekcije',
       'The smaller the number, the higher the section among its neighbours.' => 'Manji broj daje sekciji viši položaj među sekcijama na istom nivou.',
       'A turned off section and what stands in it are not shown on the site.' => 'Isključena sekcija i njen sadržaj se ne prikazuju na sajtu.',
       'There are no sections yet' => 'Još nema sekcija',

@@ -2101,7 +2101,7 @@ msgid "Inside"
 msgstr "Übergeordneter Bereich"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:75
-msgid "The top of the collection"
+msgid "Top level of the collection"
 msgstr "Oberste Ebene der Sammlung"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:84

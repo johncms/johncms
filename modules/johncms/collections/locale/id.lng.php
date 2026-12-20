@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Metadata bagian (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Objek JSON yang berisi pengaturan kustom bagian. Gunakan {} untuk mengosongkannya.',
       'Inside' => 'Bagian induk',
-      'The top of the collection' => 'Tingkat teratas koleksi',
+      'Top level of the collection' => 'Tingkat teratas koleksi',
       'The smaller the number, the higher the section among its neighbours.' => 'Angka yang lebih kecil menempatkan bagian lebih tinggi di antara bagian setingkat.',
       'A turned off section and what stands in it are not shown on the site.' => 'Bagian yang dinonaktifkan beserta isinya tidak tampil di situs.',
       'There are no sections yet' => 'Belum ada bagian',

@@ -2101,7 +2101,7 @@ msgid "Inside"
 msgstr "Bên trong"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:75
-msgid "The top of the collection"
+msgid "Top level of the collection"
 msgstr "Cấp cao nhất của bộ sưu tập"
 
 #: modules/johncms/collections/templates/admin/section-form.twig:84

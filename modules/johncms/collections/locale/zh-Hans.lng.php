@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => '版块元数据（JSON）',
       'A JSON object with custom section settings. Use {} to clear it.' => '包含版块自定义设置的 JSON 对象。使用 {} 可清空。',
       'Inside' => '所在位置',
-      'The top of the collection' => '合集顶层',
+      'Top level of the collection' => '合集顶层',
       'The smaller the number, the higher the section among its neighbours.' => '数值越小，版块在同级版块中越靠前。',
       'A turned off section and what stands in it are not shown on the site.' => '停用的版块及其中的内容不会在站点上显示。',
       'There are no sections yet' => '暂无版块',

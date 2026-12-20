@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Jaotise metaandmed (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'JSON-objekt jaotise kohandatud seadetega. Tühjendamiseks kasuta {}.',
       'Inside' => 'Asukoht',
-      'The top of the collection' => 'Kogumiku ülatasand',
+      'Top level of the collection' => 'Kogumiku ülatasand',
       'The smaller the number, the higher the section among its neighbours.' => 'Mida väiksem number, seda kõrgemal kuvatakse jaotis sama taseme jaotiste seas.',
       'A turned off section and what stands in it are not shown on the site.' => 'Väljalülitatud jaotist ja selle sisu saidil ei kuvata.',
       'There are no sections yet' => 'Jaotisi veel pole',

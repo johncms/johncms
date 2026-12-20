@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Бөлүмдүн метадайындары (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Бөлүмдүн ыңгайлаштырылган жөндөөлөрү камтылган JSON объекти. Тазалоо үчүн {} колдонуңуз.',
       'Inside' => 'Кайсы бөлүмдүн ичинде',
-      'The top of the collection' => 'Жыйнактын башкы деңгээли',
+      'Top level of the collection' => 'Жыйнактын башкы деңгээли',
       'The smaller the number, the higher the section among its neighbours.' => 'Сан канчалык кичине болсо, бөлүм ошол эле деңгээлдеги башка бөлүмдөргө караганда ошончолук жогору жайгашат.',
       'A turned off section and what stands in it are not shown on the site.' => 'Өчүрүлгөн бөлүм жана андагы мазмун сайтта көрсөтүлбөйт.',
       'There are no sections yet' => 'Азырынча бөлүмдөр жок',

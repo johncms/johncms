@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Метадані розділу (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'JSON-об\'єкт із додатковими налаштуваннями розділу. Для очищення вкажіть {}.',
       'Inside' => 'Усередині',
-      'The top of the collection' => 'Верхній рівень колекції',
+      'Top level of the collection' => 'Верхній рівень колекції',
       'The smaller the number, the higher the section among its neighbours.' => 'Що менше число, то вище розділ серед сусідніх.',
       'A turned off section and what stands in it are not shown on the site.' => 'Вимкнений розділ і все, що в ньому, не показуються на сайті.',
       'There are no sections yet' => 'Розділів поки немає',

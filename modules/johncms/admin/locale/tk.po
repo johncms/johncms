@@ -2162,7 +2162,7 @@ msgstr "Sazlamaly zat ýok."
 
 #: modules/johncms/admin/templates/comments.twig:11
 msgid "Comments on files, articles, photos and news, the newest first. A comment leads to its place on the site, where it can be answered or removed."
-msgstr "Faýllaryň, makalalaryň, suratlaryň we habarlaryň teswirleri iň täzesinden başlap görkezilýär. Teswire bassaňyz, saýtdaky ýerine geçersiňiz. Şol ýerde jogap berip ýa-da ony aýryp bilersiňiz."
+msgstr "Faýllaryň, makalalaryň, suratlaryň we täzelikleriň teswirleri iň täzesinden başlap görkezilýär. Teswire bassaňyz, saýtdaky ýerine geçersiňiz. Şol ýerde jogap berip ýa-da ony aýryp bilersiňiz."
 
 #: modules/johncms/admin/templates/comments.twig:23
 #: modules/johncms/admin/templates/index.twig:87

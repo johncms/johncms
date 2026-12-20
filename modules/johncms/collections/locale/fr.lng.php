@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Métadonnées de la section (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Objet JSON contenant les paramètres personnalisés de la section. Utilisez {} pour les effacer.',
       'Inside' => 'Dans',
-      'The top of the collection' => 'Racine de la collection',
+      'Top level of the collection' => 'Racine de la collection',
       'The smaller the number, the higher the section among its neighbours.' => 'Les sections dont la valeur est la plus petite apparaissent en premier parmi les sections de même niveau.',
       'A turned off section and what stands in it are not shown on the site.' => 'Une section désactivée et son contenu restent masqués sur le site.',
       'There are no sections yet' => 'Aucune section pour le moment',

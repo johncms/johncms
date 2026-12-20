@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Boʻlim metamaʼlumotlari (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Boʻlimning maxsus sozlamalarini saqlovchi JSON obyekti. Tozalash uchun {} kiriting.',
       'Inside' => 'Ichida',
-      'The top of the collection' => 'Toʻplamning eng yuqori darajasi',
+      'Top level of the collection' => 'Toʻplamning eng yuqori darajasi',
       'The smaller the number, the higher the section among its neighbours.' => 'Son qancha kichik boʻlsa, boʻlim shu darajadagi boʻlimlar orasida shuncha yuqorida boʻladi.',
       'A turned off section and what stands in it are not shown on the site.' => 'Faolsiz boʻlim va undagi mazmun saytda koʻrsatilmaydi.',
       'There are no sections yet' => 'Hali boʻlimlar yoʻq',

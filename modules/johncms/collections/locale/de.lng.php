@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'Bereichsmetadaten (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'Ein JSON-Objekt mit benutzerdefinierten Bereichseinstellungen. Verwende {}, um es zu leeren.',
       'Inside' => 'Übergeordneter Bereich',
-      'The top of the collection' => 'Oberste Ebene der Sammlung',
+      'Top level of the collection' => 'Oberste Ebene der Sammlung',
       'The smaller the number, the higher the section among its neighbours.' => 'Je kleiner die Zahl, desto weiter oben steht der Bereich in der Liste auf derselben Ebene.',
       'A turned off section and what stands in it are not shown on the site.' => 'Ein deaktivierter Bereich und alles darin werden auf der Website nicht angezeigt.',
       'There are no sections yet' => 'Es gibt noch keine Bereiche',

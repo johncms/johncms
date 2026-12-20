@@ -468,7 +468,7 @@
       'Section metadata (JSON)' => 'বিভাগের মেটাডেটা (JSON)',
       'A JSON object with custom section settings. Use {} to clear it.' => 'বিভাগের কাস্টম সেটিংসসহ একটি JSON অবজেক্ট। খালি করতে {} ব্যবহার করুন।',
       'Inside' => 'মূল বিভাগ',
-      'The top of the collection' => 'সংগ্রহের শীর্ষ স্তর',
+      'Top level of the collection' => 'সংগ্রহের শীর্ষ স্তর',
       'The smaller the number, the higher the section among its neighbours.' => 'সংখ্যা যত ছোট, একই স্তরের বিভাগগুলোর মধ্যে এই বিভাগ তত ওপরে থাকে।',
       'A turned off section and what stands in it are not shown on the site.' => 'বন্ধ বিভাগ ও তার ভেতরের কোনো বিষয়বস্তু সাইটে দেখানো হয় না।',
       'There are no sections yet' => 'এখনও কোনো বিভাগ নেই',
