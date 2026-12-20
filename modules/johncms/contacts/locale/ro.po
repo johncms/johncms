@@ -20,7 +20,7 @@ msgstr "Înregistrarea a fost ștearsă"
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:39
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:9
 msgid "Delete message"
-msgstr "Ștergere mesaj"
+msgstr "Șterge mesajul"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageDeleteController.php:50
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:42
@@ -38,7 +38,7 @@ msgstr "Contacte"
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageViewController.php:42
 #: modules/johncms/contacts/templates/admin/settings.twig:21
 msgid "Contact messages"
-msgstr "Mesaje de contact"
+msgstr "Mesaje din formularul de contact"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactMessageListController.php:75
 msgid "All"
@@ -63,41 +63,41 @@ msgstr "Mesaj de la %s"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:45
 msgid "ERROR: Can not write file `system.local.php`"
-msgstr ""
+msgstr "EROARE: Nu se poate scrie în fișierul `system.local.php`"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:50
 msgid "Changes saved successfully"
-msgstr ""
+msgstr "Modificările au fost salvate cu succes"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:150
 #: modules/johncms/contacts/templates/public/index.twig:67
 msgid "Address"
-msgstr ""
+msgstr "Adresă"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:151
 #: modules/johncms/contacts/templates/public/index.twig:73
 msgid "Working hours"
-msgstr ""
+msgstr "Program de lucru"
 
 #: modules/johncms/contacts/src/Application/Controllers/Admin/ContactSettingsController.php:152
 msgid "Text above the contact information"
-msgstr ""
+msgstr "Textul de deasupra datelor de contact"
 
 #: modules/johncms/contacts/src/Application/Controllers/ContactsController.php:66
 msgid "You must accept the consent to continue"
-msgstr ""
+msgstr "Pentru a continua, trebuie să vă dați consimțământul"
 
 #: modules/johncms/contacts/src/Application/Controllers/ContactsController.php:100
 msgid "Your message has been sent. We will reply as soon as possible."
-msgstr ""
+msgstr "Mesajul dumneavoastră a fost trimis. Vă vom răspunde cât mai curând."
 
 #: modules/johncms/contacts/src/Application/Services/ContactsPermissions.php:28
 msgid "Change the contacts and read the messages of visitors"
-msgstr ""
+msgstr "Editează datele de contact și citește mesajele vizitatorilor"
 
 #: modules/johncms/contacts/src/Application/UseCases/SubmitContactMessageUseCase.php:71
 msgid "New message from the contact form"
-msgstr ""
+msgstr "Mesaj nou din formularul de contact"
 
 #: modules/johncms/contacts/templates/admin/message-delete-dialog.twig:16
 msgid "Are you sure you want to delete this message?"
@@ -118,19 +118,19 @@ msgstr "Șterge"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:44
 #: modules/johncms/contacts/templates/admin/message.twig:74
 msgid "Contact message"
-msgstr "Mesaj de contact"
+msgstr "Mesaj din formularul de contact"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:21
 #: modules/johncms/contacts/templates/admin/message.twig:37
 #: modules/johncms/contacts/templates/admin/results.twig:41
 msgid "Processed message"
-msgstr ""
+msgstr "Mesaj procesat"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:23
 #: modules/johncms/contacts/templates/admin/message.twig:39
 #: modules/johncms/contacts/templates/admin/results.twig:39
 msgid "New message"
-msgstr "Mesaje noi"
+msgstr "Mesaj nou"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:31
 #: modules/johncms/contacts/templates/admin/message.twig:51
@@ -165,12 +165,12 @@ msgstr "Stare"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:47
 #: modules/johncms/contacts/templates/admin/message.twig:79
 msgid "Received"
-msgstr "Primite"
+msgstr "Primit"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:48
 #: modules/johncms/contacts/templates/admin/message.twig:80
 msgid "Processed on"
-msgstr ""
+msgstr "Data procesării"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:49
 #: modules/johncms/contacts/templates/admin/message.twig:81
@@ -185,7 +185,7 @@ msgstr "Browser"
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:61
 #: modules/johncms/contacts/templates/admin/message.twig:21
 msgid "Reply"
-msgstr "Raspunde"
+msgstr "Răspunde"
 
 #: modules/johncms/contacts/templates/admin/message-offcanvas.twig:68
 #: modules/johncms/contacts/templates/admin/message.twig:28
@@ -194,7 +194,7 @@ msgstr "Marchează ca procesat"
 
 #: modules/johncms/contacts/templates/admin/message.twig:92
 msgid "Back to messages"
-msgstr ""
+msgstr "Înapoi la mesaje"
 
 #: modules/johncms/contacts/templates/admin/results.twig:13
 msgid "The list is empty"
@@ -202,7 +202,7 @@ msgstr "Lista este goală"
 
 #: modules/johncms/contacts/templates/admin/results.twig:21
 msgid "Date"
-msgstr "Data"
+msgstr "Dată"
 
 #: modules/johncms/contacts/templates/admin/results.twig:25
 msgid "Actions"
@@ -214,89 +214,89 @@ msgstr "Vizualizează"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:37
 msgid "Page texts"
-msgstr ""
+msgstr "Textele paginii"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:70
 msgid "Public e-mail"
-msgstr ""
+msgstr "Adresă de e-mail publică"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:75
 #: modules/johncms/contacts/templates/public/index.twig:61
 msgid "Phone"
-msgstr ""
+msgstr "Telefon"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:85
 msgid "Feedback form"
-msgstr ""
+msgstr "Formular de contact"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:92
 msgid "Enable feedback form"
-msgstr ""
+msgstr "Activează formularul de contact"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:94
 msgid "E-mail for notifications"
-msgstr ""
+msgstr "Adresă de e-mail pentru notificări"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:97
 msgid "Leave empty to use the site e-mail from the system settings."
-msgstr ""
+msgstr "Lăsați câmpul gol pentru a folosi adresa de e-mail a site-ului din setările sistemului."
 
 #: modules/johncms/contacts/templates/admin/settings.twig:104
 #: modules/johncms/contacts/templates/admin/settings.twig:107
 msgid "Social networks and messengers"
-msgstr ""
+msgstr "Rețele sociale și aplicații de mesagerie"
 
 #: modules/johncms/contacts/templates/admin/settings.twig:109
 msgid "One link per line in the format: Title|https://example.com"
-msgstr ""
+msgstr "Un link pe rând, în formatul: Titlu|https://example.com"
 
 #: modules/johncms/contacts/templates/public/index.twig:40
 msgid "No contacts yet"
-msgstr ""
+msgstr "Nu există încă date de contact"
 
 #: modules/johncms/contacts/templates/public/index.twig:41
 msgid "The ways to reach the site will appear here."
-msgstr ""
+msgstr "Aici vor apărea modalitățile prin care puteți lua legătura cu echipa site-ului."
 
 #: modules/johncms/contacts/templates/public/index.twig:49
 msgid "How to reach us"
-msgstr ""
+msgstr "Cum ne găsiți"
 
 #: modules/johncms/contacts/templates/public/index.twig:80
 msgid "We are on the web"
-msgstr ""
+msgstr "Unde ne găsiți online"
 
 #: modules/johncms/contacts/templates/public/index.twig:97
 msgid "Write to us"
-msgstr ""
+msgstr "Scrieți-ne"
 
 #: modules/johncms/contacts/templates/public/index.twig:98
 msgid "We reply to the e-mail you give."
-msgstr ""
+msgstr "Vă vom răspunde la adresa de e-mail indicată."
 
 #: modules/johncms/contacts/templates/public/index.twig:104
 msgid "Wrong data"
-msgstr "Date gresite"
+msgstr "Date nevalide"
 
 #: modules/johncms/contacts/templates/public/index.twig:112
 msgid "Your name"
-msgstr "Numele tau"
+msgstr "Numele dumneavoastră"
 
 #: modules/johncms/contacts/templates/public/index.twig:115
 msgid "The name of your account."
-msgstr ""
+msgstr "Numele contului dumneavoastră."
 
 #: modules/johncms/contacts/templates/public/index.twig:124
 msgid "E-mail for reply"
-msgstr ""
+msgstr "Adresă de e-mail pentru răspuns"
 
 #: modules/johncms/contacts/templates/public/index.twig:136
 msgid "From 10 to 5000 characters."
-msgstr ""
+msgstr "Între 10 și 5.000 de caractere."
 
 #: modules/johncms/contacts/templates/public/index.twig:142
 msgid "Leave this field empty"
-msgstr ""
+msgstr "Lăsați acest câmp gol"
 
 #: modules/johncms/contacts/templates/public/index.twig:168
 msgid "Send"

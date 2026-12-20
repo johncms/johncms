@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:39
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:26
 msgid "Photo albums"
-msgstr ""
+msgstr "Albume foto"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:75
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:89
@@ -61,7 +61,7 @@ msgstr "Albume"
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "Your albums"
-msgstr "Albumul Meu"
+msgstr "Albumele dumneavoastră"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:85
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
@@ -73,59 +73,59 @@ msgstr "Albumul Meu"
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "User albums"
-msgstr "Album Utilizator"
+msgstr "Albumele utilizatorilor"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
 msgid "Photos moved"
-msgstr ""
+msgstr "Fotografii mutate"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:44
 msgid "Previews used in place of originals"
-msgstr ""
+msgstr "Previzualizări folosite în locul originalelor"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:45
 msgid "Photos without files"
-msgstr ""
+msgstr "Fotografii fără fișiere"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:46
 msgid "File operations failed"
-msgstr ""
+msgstr "Operațiuni nereușite asupra fișierelor"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:47
 msgid "Old copies removed"
-msgstr ""
+msgstr "Copii vechi eliminate"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
 msgid "Unreferenced files deleted"
-msgstr ""
+msgstr "Fișiere fără referințe șterse"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
 msgid "Unreferenced files found"
-msgstr ""
+msgstr "Fișiere fără referințe găsite"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
 msgid "Move album photos to private storage"
-msgstr ""
+msgstr "Mută fotografiile din albume în spațiul de stocare privat"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
 msgid "Moves the photos and removes old public copies that are no longer referenced."
-msgstr ""
+msgstr "Mută fotografiile și elimină copiile publice vechi la care nu mai există referințe."
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
-msgstr ""
+msgstr "Prea multe încercări. Încercați mai târziu."
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:47
 msgid "Incorrect Password"
-msgstr "Parola nu este corecta"
+msgstr "Parolă incorectă"
 
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:38
 msgid "Album deleted"
-msgstr "Album sters"
+msgstr "Albumul a fost șters"
 
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:37
 msgid "Image successfully deleted"
-msgstr ""
+msgstr "Imaginea a fost ștearsă cu succes"
 
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:61
 msgid "Delete image"
@@ -133,40 +133,40 @@ msgstr "Șterge imaginea"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
 msgid "Album successfully changed"
-msgstr "Album schimbat cu sucess"
+msgstr "Albumul a fost modificat cu succes"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
 msgid "Album successfully created"
-msgstr "Album creeat cu sucess"
+msgstr "Albumul a fost creat cu succes"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 msgid "Edit Album"
-msgstr "Editeaza album"
+msgstr "Editează albumul"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 #: modules/johncms/album/templates/public/index.twig:36
 #: modules/johncms/album/templates/public/list.twig:8
 #: modules/johncms/album/templates/public/list.twig:11
 msgid "Create Album"
-msgstr "Creeaza album"
+msgstr "Creează un album"
 
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:52
 msgid "Image successfully changed"
-msgstr "Imagine schimbata cu sucess"
+msgstr "Imaginea a fost modificată cu succes"
 
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:59
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:101
 msgid "Edit image"
-msgstr "Editeaza imagine"
+msgstr "Editează imaginea"
 
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:57
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:119
 msgid "Move image"
-msgstr "Muta imaginea"
+msgstr "Mută imaginea"
 
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:95
 msgid "Image successfully moved to the selected album"
-msgstr "Imaginea a fost mutate cu sucees in albumul selectat"
+msgstr "Imaginea a fost mutată în albumul selectat"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:35
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:56
@@ -177,85 +177,85 @@ msgstr "Imaginea a fost mutate cu sucees in albumul selectat"
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:52
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:63
 msgid "Wrong data"
-msgstr "Date gresite"
+msgstr "Date nevalide"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:37
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:59
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:69
 msgid "Access denied"
-msgstr "Accesul Interzis"
+msgstr "Acces refuzat"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:41
 msgid "The photo could not be copied to the profile."
-msgstr ""
+msgstr "Fotografia nu a putut fi copiată în profil."
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:44
 msgid "Photo added to the profile"
-msgstr "Poza adaugata la profil"
+msgstr "Fotografia a fost adăugată în profil"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:52
 #: modules/johncms/album/templates/public/components/photo-actions.twig:6
 #: modules/johncms/album/templates/public/components/photo-actions.twig:9
 msgid "Add to Profile"
-msgstr "Adauga la profil"
+msgstr "Adaugă în profil"
 
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:62
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:72
 msgid "Album List"
-msgstr "Lista de albume"
+msgstr "Lista albumelor"
 
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:133
 #: modules/johncms/album/templates/public/components/profile-preview.twig:11
 msgid "View photo"
-msgstr "Vizualizare Poza"
+msgstr "Vezi fotografia"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:57
 msgid "An error occurred"
-msgstr "EROARE"
+msgstr "A apărut o eroare"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:64
 msgid "Image uploaded"
-msgstr "Poza incarcata"
+msgstr "Imaginea a fost încărcată"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:74
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:117
 msgid "Upload image"
-msgstr "Incarca poza"
+msgstr "Încarcă imaginea"
 
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 msgid "User albums:"
-msgstr "Album Utilizator"
+msgstr "Albumele utilizatorului:"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:33
 #: modules/johncms/album/src/Application/Services/AlbumFeedNavigation.php:34
 #: modules/johncms/album/templates/public/index.twig:45
 #: modules/johncms/album/templates/public/users.twig:6
 msgid "Album owners"
-msgstr ""
+msgstr "Proprietarii albumelor"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:56
 msgid "All"
-msgstr "Toate"
+msgstr "Toți"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:57
 msgid "Guys"
-msgstr "Baieti"
+msgstr "Bărbați"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:58
 msgid "Girls"
-msgstr "Fete"
+msgstr "Femei"
 
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:38
 msgid "You cannot vote for this photo."
-msgstr ""
+msgstr "Nu puteți vota această fotografie."
 
 #: modules/johncms/album/src/Application/Dashboard/AlbumMetricsProvider.php:25
 msgid "photos added today"
-msgstr ""
+msgstr "fotografii adăugate astăzi"
 
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
-msgstr "Albume Foto"
+msgstr "Albume foto"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
@@ -263,44 +263,44 @@ msgstr "Comentarii"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:35
 msgid "Manage the albums and the photos of another account"
-msgstr ""
+msgstr "Gestionează albumele și fotografiile altui cont"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:42
 msgid "Read the comments of the photos while they are switched off"
-msgstr ""
+msgstr "Citește comentariile la fotografii chiar dacă sunt dezactivate"
 
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:43
 #: modules/johncms/album/templates/public/index.twig:16
 #, php-format
 msgid "%d photo in public albums"
 msgid_plural "%d photos in public albums"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d fotografie în albume publice"
+msgstr[1] "%d fotografii în albume publice"
+msgstr[2] "%d de fotografii în albume publice"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:25
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:37
 msgid "Album photo storage"
-msgstr ""
+msgstr "Stocarea fotografiilor din albume"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:38
 #, php-format
 msgid "%d legacy photos, %d pending cleanups"
-msgstr ""
+msgstr "Fotografii vechi: %d, operațiuni de curățare în așteptare: %d"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:42
 msgid "All existing files referenced by albums have left the public directory."
-msgstr ""
+msgstr "Toate fișierele existente folosite de albume au fost mutate din dosarul public."
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:43
 msgid "Run the album file migration. Existing public photo URLs can still be opened."
-msgstr ""
+msgstr "Rulați migrarea fișierelor din albume. Adresele publice existente ale fotografiilor pot fi încă deschise."
 
 #: modules/johncms/album/src/Application/Services/PhotoPresenter.php:129
 #: modules/johncms/album/templates/public/components/photo-tile.twig:6
 #, php-format
 msgid "Photo from %s"
-msgstr ""
+msgstr "Fotografie de la %s"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/templates/public/album-form.twig:12
@@ -310,40 +310,40 @@ msgstr "Titlu"
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 msgid "Invalid length"
-msgstr "Lungime invalida"
+msgstr "Lungime nevalidă"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:45
 msgid "You have not entered password"
-msgstr "Nu ai introdus nici o parola"
+msgstr "Nu ați introdus parola"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 #: modules/johncms/album/templates/public/album-form.twig:37
 #: modules/johncms/album/templates/public/enter-password.twig:24
 #: modules/johncms/album/templates/public/enter-password.twig:26
 msgid "Password"
-msgstr "Parola"
+msgstr "Parolă"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:81
 #: modules/johncms/album/templates/public/list.twig:12
 #, php-format
 msgid "You can have up to %d albums."
-msgstr ""
+msgstr "Numărul maxim de albume este %d."
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:85
 msgid "The album already exists"
-msgstr "Albumul exista deja"
+msgstr "Albumul există deja"
 
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:43
 msgid "The weight of the file exceeds"
-msgstr "Dimensiunea fisierului este prea mare"
+msgstr "Dimensiunea fișierului depășește limita"
 
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:87
 msgid "The photo could not be uploaded."
-msgstr ""
+msgstr "Fotografia nu a putut fi încărcată."
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:43
 msgid "New photos"
-msgstr "Poze noi"
+msgstr "Fotografii noi"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:44
 msgid "Recent comments"
@@ -351,23 +351,23 @@ msgstr "Comentarii recente"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:45
 msgid "Top Views"
-msgstr "Top vizualizari"
+msgstr "Cele mai vizualizate"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:46
 msgid "Top Downloads"
-msgstr "Top descarcari"
+msgstr "Cele mai descărcate"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:47
 msgid "Top Comments"
-msgstr "Top comentarii"
+msgstr "Cele mai comentate"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:48
 msgid "Top Votes"
-msgstr "Top voturi"
+msgstr "Cele mai votate"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:49
 msgid "Top Worst"
-msgstr "Top cel mai urat"
+msgstr "Cele mai slab evaluate"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:50
 msgid "Unread Comments"
@@ -375,19 +375,19 @@ msgstr "Comentarii necitite"
 
 #: modules/johncms/album/src/Install/Installer.php:57
 msgid "Nature"
-msgstr ""
+msgstr "Natură"
 
 #: modules/johncms/album/src/Install/Installer.php:58
 msgid "Landscapes and nature views"
-msgstr ""
+msgstr "Peisaje și priveliști din natură"
 
 #: modules/johncms/album/src/Install/Installer.php:62
 msgid "A mountain lake surrounded by peaks"
-msgstr ""
+msgstr "Un lac de munte înconjurat de piscuri"
 
 #: modules/johncms/album/src/Install/Installer.php:63
 msgid "A tiny bird chick in the grass"
-msgstr ""
+msgstr "Un pui de pasăre în iarbă"
 
 #: modules/johncms/album/src/Install/Installer.php:69
 msgid "Animals"
@@ -395,83 +395,83 @@ msgstr "Animale"
 
 #: modules/johncms/album/src/Install/Installer.php:70
 msgid "Photos of animals and insects"
-msgstr ""
+msgstr "Fotografii cu animale și insecte"
 
 #: modules/johncms/album/src/Install/Installer.php:74
 msgid "A bright rooster in close-up"
-msgstr ""
+msgstr "Un cocoș viu colorat, în prim-plan"
 
 #: modules/johncms/album/src/Install/Installer.php:75
 msgid "A red squirrel on a tree branch"
-msgstr ""
+msgstr "O veveriță roșcată pe o creangă"
 
 #: modules/johncms/album/src/Install/Installer.php:81
 msgid "My photos"
-msgstr ""
+msgstr "Fotografiile mele"
 
 #: modules/johncms/album/src/Install/Installer.php:82
 msgid "A personal collection of favorite shots"
-msgstr ""
+msgstr "O colecție personală de fotografii preferate"
 
 #: modules/johncms/album/src/Install/Installer.php:86
 msgid "A butterfly on a flower"
-msgstr ""
+msgstr "Un fluture pe o floare"
 
 #: modules/johncms/album/src/Install/Installer.php:87
 msgid "A grasshopper on a plant"
-msgstr ""
+msgstr "O lăcustă pe o plantă"
 
 #: modules/johncms/album/src/Install/Installer.php:93
 msgid "Private album"
-msgstr ""
+msgstr "Album privat"
 
 #: modules/johncms/album/src/Install/Installer.php:94
 msgid "A private album visible to its owner only"
-msgstr ""
+msgstr "Un album privat pe care îl vede doar proprietarul"
 
 #: modules/johncms/album/src/Install/Installer.php:98
 msgid "A shot from a private album"
-msgstr ""
+msgstr "O fotografie dintr-un album privat"
 
 #: modules/johncms/album/src/Install/Installer.php:104
 msgid "Password-protected album"
-msgstr ""
+msgstr "Album protejat prin parolă"
 
 #: modules/johncms/album/src/Install/Installer.php:105
 msgid "An album protected by a password (password: demo)"
-msgstr ""
+msgstr "Un album protejat prin parolă (parolă: demo)"
 
 #: modules/johncms/album/src/Install/Installer.php:109
 msgid "A password-protected photo"
-msgstr ""
+msgstr "O fotografie protejată prin parolă"
 
 #: modules/johncms/album/src/Install/Installer.php:203
 msgid "A beautiful lake, such an atmospheric shot!"
-msgstr ""
+msgstr "Ce lac frumos! Fotografia redă foarte bine atmosfera!"
 
 #: modules/johncms/album/src/Install/Installer.php:204
 msgid "I would love to visit this place."
-msgstr ""
+msgstr "Mi-ar plăcea să vizitez acest loc."
 
 #: modules/johncms/album/src/Install/Installer.php:205
 msgid "Great shot of the squirrel!"
-msgstr ""
+msgstr "Excelentă fotografie cu veverița!"
 
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
-msgstr ""
+msgstr "Un fluture minunat."
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"
-msgstr "Selecteaza Fisier"
+msgstr "Alege fișierul"
 
 #: modules/johncms/album/templates/public/add-photo.twig:16
 msgid "Drop a photo here or choose a file"
-msgstr ""
+msgstr "Trageți o fotografie aici sau alegeți un fișier"
 
 #: modules/johncms/album/templates/public/add-photo.twig:20
 msgid "JPG, PNG or GIF. Maximum file size: %d KB."
-msgstr ""
+msgstr "JPG, PNG sau GIF. Dimensiunea maximă a fișierului: %d KB."
 
 #: modules/johncms/album/templates/public/add-photo.twig:26
 #: modules/johncms/album/templates/public/album-form.twig:16
@@ -482,12 +482,12 @@ msgstr "Descriere"
 #: modules/johncms/album/templates/public/add-photo.twig:29
 #: modules/johncms/album/templates/public/edit-photo.twig:11
 msgid "Up to %d characters."
-msgstr ""
+msgstr "Cel mult %d caractere."
 
 #: modules/johncms/album/templates/public/add-photo.twig:32
 #: modules/johncms/album/templates/public/show.twig:8
 msgid "Add image"
-msgstr "Adauga imagine"
+msgstr "Adaugă imaginea"
 
 #: modules/johncms/album/templates/public/add-photo.twig:33
 #: modules/johncms/album/templates/public/album-form.twig:50
@@ -495,28 +495,28 @@ msgstr "Adauga imagine"
 #: modules/johncms/album/templates/public/move-photo.twig:21
 #: modules/johncms/album/templates/public/move-photo.twig:27
 msgid "Cancel"
-msgstr "Anuleaza"
+msgstr "Anulează"
 
 #: modules/johncms/album/templates/public/album-form.twig:20
 msgid "Access"
-msgstr "Acess"
+msgstr "Acces"
 
 #: modules/johncms/album/templates/public/album-form.twig:23
 msgid "Everyone"
-msgstr "Toata lumea"
+msgstr "Toată lumea"
 
 #: modules/johncms/album/templates/public/album-form.twig:23
 msgid "Every visitor of the site sees the photos."
-msgstr ""
+msgstr "Fotografiile sunt vizibile pentru toți vizitatorii site-ului."
 
 #: modules/johncms/album/templates/public/album-form.twig:24
 #: modules/johncms/album/templates/public/components/access-label.twig:4
 msgid "With Password"
-msgstr "Cu parola"
+msgstr "Cu parolă"
 
 #: modules/johncms/album/templates/public/album-form.twig:24
 msgid "Only those you tell the password to."
-msgstr ""
+msgstr "Doar persoanele cărora le comunicați parola."
 
 #: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only for me"
@@ -524,41 +524,41 @@ msgstr "Doar pentru mine"
 
 #: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only you and the moderators."
-msgstr ""
+msgstr "Doar dumneavoastră și moderatorii."
 
 #: modules/johncms/album/templates/public/album-form.twig:42
 msgid "Leave blank to keep the current password."
-msgstr ""
+msgstr "Lăsați câmpul gol pentru a păstra parola actuală."
 
 #: modules/johncms/album/templates/public/album-form.twig:44
 msgid "Enter a password for a password-protected album."
-msgstr ""
+msgstr "Introduceți o parolă pentru albumul protejat."
 
 #: modules/johncms/album/templates/public/album-form.twig:49
 #: modules/johncms/album/templates/public/edit-photo.twig:14
 msgid "Save"
-msgstr "Salveaza"
+msgstr "Salvează"
 
 #: modules/johncms/album/templates/public/components/access-label.twig:8
 msgid "Private"
-msgstr ""
+msgstr "Privat"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:4
 #: modules/johncms/album/templates/public/components/photo-actions.twig:15
 msgid "Edit"
-msgstr "Editeaza"
+msgstr "Editează"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:6
 msgid "Earlier"
-msgstr ""
+msgstr "Mai devreme"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:6
 msgid "Later"
-msgstr ""
+msgstr "Mai târziu"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:17
 msgid "Delete this album and its %d photos, including votes and comments?"
-msgstr ""
+msgstr "Ștergeți albumul cu toate fotografiile (%d), inclusiv voturile și comentariile?"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:18
 #: modules/johncms/album/templates/public/components/album-actions.twig:21
@@ -569,23 +569,23 @@ msgstr "Șterge"
 
 #: modules/johncms/album/templates/public/components/filters.twig:2
 msgid "Photo collections"
-msgstr ""
+msgstr "Colecții de fotografii"
 
 #: modules/johncms/album/templates/public/components/filters.twig:8
 msgid "+%d over 3 days"
-msgstr ""
+msgstr "+%d în 3 zile"
 
 #: modules/johncms/album/templates/public/components/owner.twig:17
 msgid "No public photos"
-msgstr ""
+msgstr "Nu există fotografii publice"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:20
 msgid "%d album"
 msgid_plural "%d albums"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d album"
+msgstr[1] "%d albume"
+msgstr[2] "%d de albume"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:22
@@ -593,106 +593,106 @@ msgstr[2] ""
 #: modules/johncms/album/templates/public/show.twig:30
 msgid "%d photo"
 msgid_plural "%d photos"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d fotografie"
+msgstr[1] "%d fotografii"
+msgstr[2] "%d de fotografii"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:5
 msgid "This will create a separate copy visible according to your profile settings."
-msgstr ""
+msgstr "Se va crea o copie separată, vizibilă conform setărilor profilului dumneavoastră."
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:18
 #: modules/johncms/album/templates/public/move-photo.twig:20
 msgid "Move"
-msgstr "Muta"
+msgstr "Mută"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:21
 msgid "Are you sure you want to delete this image?"
-msgstr "Esti sigur ca vrei sa stergi imaginea?"
+msgstr "Sigur doriți să ștergeți această imagine?"
 
 #: modules/johncms/album/templates/public/components/profile-preview.twig:16
 msgid "%d more photo"
 msgid_plural "%d more photos"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Încă %d fotografie"
+msgstr[1] "Încă %d fotografii"
+msgstr[2] "Încă %d de fotografii"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:9
 msgid "Like"
-msgstr ""
+msgstr "Îmi place"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:10
 msgid "Dislike"
-msgstr ""
+msgstr "Nu îmi place"
 
 #: modules/johncms/album/templates/public/enter-password.twig:18
 msgid "Albums of %s"
-msgstr ""
+msgstr "Albumele utilizatorului %s"
 
 #: modules/johncms/album/templates/public/enter-password.twig:20
 msgid "The owner has protected this album with a password. Enter it to see the photos."
-msgstr ""
+msgstr "Proprietarul a protejat acest album prin parolă. Introduceți parola pentru a vedea fotografiile."
 
 #: modules/johncms/album/templates/public/enter-password.twig:32
 msgid "Open the album"
-msgstr ""
+msgstr "Deschide albumul"
 
 #: modules/johncms/album/templates/public/index.twig:7
 msgid "My Albums"
-msgstr ""
+msgstr "Albumele mele"
 
 #: modules/johncms/album/templates/public/index.twig:14
 msgid "%d public album"
 msgid_plural "%d public albums"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d album public"
+msgstr[1] "%d albume publice"
+msgstr[2] "%d de albume publice"
 
 #: modules/johncms/album/templates/public/index.twig:24
 msgid "Latest photos"
-msgstr ""
+msgstr "Cele mai recente fotografii"
 
 #: modules/johncms/album/templates/public/index.twig:26
 msgid "All photos"
-msgstr ""
+msgstr "Toate fotografiile"
 
 #: modules/johncms/album/templates/public/index.twig:33
 msgid "There are no public photos yet."
-msgstr ""
+msgstr "Nu există încă fotografii publice."
 
 #: modules/johncms/album/templates/public/index.twig:46
 msgid "All owners"
-msgstr ""
+msgstr "Toți proprietarii"
 
 #: modules/johncms/album/templates/public/list.twig:51
 #: modules/johncms/album/templates/public/show-one.twig:45
 #: modules/johncms/album/templates/public/show.twig:11
 msgid "Actions"
-msgstr "Actiuni"
+msgstr "Acțiuni"
 
 #: modules/johncms/album/templates/public/list.twig:61
 msgid "No albums yet."
-msgstr ""
+msgstr "Nu există încă albume."
 
 #: modules/johncms/album/templates/public/move-photo.twig:12
 msgid "Select Album"
-msgstr "Selecteaza album"
+msgstr "Alege albumul"
 
 #: modules/johncms/album/templates/public/move-photo.twig:26
 msgid "There is no other album to move this photo to."
-msgstr ""
+msgstr "Nu există alt album în care să mutați această fotografie."
 
 #: modules/johncms/album/templates/public/show-one.twig:21
 msgid "Previous"
-msgstr ""
+msgstr "Anterior"
 
 #: modules/johncms/album/templates/public/show-one.twig:27
 msgid "Next"
-msgstr ""
+msgstr "Următor"
 
 #: modules/johncms/album/templates/public/show-one.twig:31
 msgid "%d of %d"
-msgstr ""
+msgstr "%d din %d"
 
 #: modules/johncms/album/templates/public/show-one.twig:54
 msgid "Views"
@@ -700,34 +700,34 @@ msgstr "Vizualizări"
 
 #: modules/johncms/album/templates/public/show-one.twig:55
 msgid "Downloads"
-msgstr "Descarcari"
+msgstr "Descărcări"
 
 #: modules/johncms/album/templates/public/show-one.twig:60
 msgid "Rating"
-msgstr "Voturi"
+msgstr "Evaluare"
 
 #: modules/johncms/album/templates/public/show-one.twig:69
 msgid "Download original"
-msgstr ""
+msgstr "Descarcă originalul"
 
 #: modules/johncms/album/templates/public/show.twig:21
 msgid "Close access"
-msgstr ""
+msgstr "Restricționează accesul"
 
 #: modules/johncms/album/templates/public/show.twig:41
 msgid "There are no photos in this album yet."
-msgstr ""
+msgstr "Nu există încă fotografii în acest album."
 
 #: modules/johncms/album/templates/public/top.twig:12
 msgid "%d–%d of %d"
-msgstr ""
+msgstr "%d–%d din %d"
 
 #: modules/johncms/album/templates/public/top.twig:15
 #: modules/johncms/album/templates/public/users.twig:22
 msgid "The list is empty"
-msgstr "Lista este goala"
+msgstr "Lista este goală"
 
 #: modules/johncms/album/templates/public/users.twig:19
 msgid "Total:"
-msgstr "Total"
+msgstr "Total:"
 

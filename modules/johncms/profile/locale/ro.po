@@ -27,7 +27,7 @@ msgstr "Contul meu"
 #: themes/default/templates/components/site-topbar.twig:31
 #: modules/johncms/profile/templates/public/account.twig:49
 msgid "Public profile"
-msgstr ""
+msgstr "Profil public"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:63
 #: modules/johncms/profile/src/Application/Services/ProfileBreadcrumb.php:29
@@ -43,73 +43,73 @@ msgstr "Profilul meu"
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:25
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:29
 msgid "Guestbook"
-msgstr ""
+msgstr "Carte de oaspeți"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:74
 #, php-format
 msgid "Guestbook: %s"
-msgstr ""
+msgstr "Carte de oaspeți: %s"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:75
 #, php-format
 msgid "%d entry"
 msgid_plural "%d entries"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d însemnare"
+msgstr[1] "%d însemnări"
+msgstr[2] "%d de însemnări"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:76
 msgid "No entries yet. Be the first."
-msgstr ""
+msgstr "Nu există încă însemnări. Scrieți prima însemnare."
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:77
 msgid "Write an entry"
-msgstr ""
+msgstr "Scrie o însemnare"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:78
 msgid "You are not logged in. You must be <a href=\"/login/\">logged in</a> to write in the guestbook."
-msgstr ""
+msgstr "Nu v-ați autentificat. Trebuie să vă <a href=\"/login/\">autentificați</a> pentru a scrie în cartea de oaspeți."
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:79
 msgid "The entry was added"
-msgstr ""
+msgstr "Însemnarea a fost adăugată"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:80
 msgid "The entry was saved"
-msgstr ""
+msgstr "Însemnarea a fost salvată"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:81
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:145
 msgid "The entry was deleted"
-msgstr ""
+msgstr "Însemnarea a fost ștearsă"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:82
 msgid "Delete this entry?"
-msgstr ""
+msgstr "Ștergeți această însemnare?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:84
 #, php-format
 msgid "Delete %d entry of %s here?"
 msgid_plural "Delete all %d entries of %s here?"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Ștergeți %d însemnare a utilizatorului %s de aici?"
+msgstr[1] "Ștergeți toate cele %d însemnări ale utilizatorului %s de aici?"
+msgstr[2] "Ștergeți toate cele %d de însemnări ale utilizatorului %s de aici?"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:88
 #, php-format
 msgid "%d entry was deleted"
 msgid_plural "%d entries were deleted"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "A fost ștearsă %d însemnare"
+msgstr[1] "Au fost șterse %d însemnări"
+msgstr[2] "Au fost șterse %d de însemnări"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:89
 msgid "Edit entry"
-msgstr ""
+msgstr "Editează însemnarea"
 
 #: modules/johncms/profile/src/Application/Comments/ProfileGuestbookCommentSubject.php:90
 msgid "Enter the text of the entry"
-msgstr ""
+msgstr "Introduceți textul însemnării"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:64
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:75
@@ -124,7 +124,7 @@ msgstr "Activitate"
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:72
 #, php-format
 msgid "Activity: %s"
-msgstr ""
+msgstr "Activitate: %s"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:102
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:194
@@ -134,29 +134,29 @@ msgstr "Mesaje"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:107
 msgid "Themes"
-msgstr "Teme"
+msgstr "Subiecte"
 
 #: modules/johncms/profile/src/Application/Controllers/ActivityController.php:112
 msgid "Guestbook entries"
-msgstr ""
+msgstr "Însemnări în cartea de oaspeți"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:55
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:55
 msgid "An error occurred"
-msgstr "EROARE"
+msgstr "A apărut o eroare"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:62
 msgid "The avatar is successfully uploaded"
-msgstr "Avatarul a fost incarcat cu sucess"
+msgstr "Avatarul a fost încărcat cu succes"
 
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:68
 #: modules/johncms/profile/src/Application/Controllers/AvatarController.php:104
 msgid "Upload Avatar"
-msgstr "Incarca Avatar"
+msgstr "Încarcă avatarul"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:97
 msgid "User banned"
-msgstr "Utilizator banat"
+msgstr "Utilizatorul a fost banat"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:111
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:132
@@ -164,62 +164,62 @@ msgstr "Utilizator banat"
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:236
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:141
 msgid "Wrong data"
-msgstr "Date invalide"
+msgstr "Date nevalide"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:118
 msgid "Ban terminated"
-msgstr "Banare terminata"
+msgstr "Banul a fost ridicat"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:137
 msgid "Ban deleted"
-msgstr "Banare stearsa"
+msgstr "Banul a fost șters"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:150
 msgid "Violations history cleared"
-msgstr "Istoricul incalcarii sters"
+msgstr "Istoricul abaterilor a fost golit"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:156
 msgid "Violations History"
-msgstr "Istoric Incalcari"
+msgstr "Istoricul abaterilor"
 
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:179
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:203
 #: modules/johncms/profile/src/Application/Controllers/BanController.php:216
 msgid "Ban the User"
-msgstr "Baneaza Utilizator"
+msgstr "Banează utilizatorul"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:59
 msgid "Password successfully changed"
-msgstr "Parola schimbata cu sucess"
+msgstr "Parola a fost schimbată cu succes"
 
 #: modules/johncms/profile/src/Application/Controllers/ChangePasswordController.php:66
 #: modules/johncms/profile/templates/public/account.twig:37
 msgid "Change Password"
-msgstr "Schimba parola"
+msgstr "Schimbă parola"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:69
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:159
 msgid "Data saved"
-msgstr "Date salvate"
+msgstr "Datele au fost salvate"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:81
 msgid "Avatar is successfully removed"
-msgstr "Avatarul a fost inlaturat cu sucess"
+msgstr "Avatarul a fost eliminat cu succes"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:93
 msgid "Photo is successfully removed"
-msgstr "Poza a fost inlaturata cu sucess"
+msgstr "Fotografia a fost eliminată cu succes"
 
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:167
 #: modules/johncms/profile/src/Application/Controllers/EditProfileController.php:202
 #: modules/johncms/profile/templates/public/account.twig:61
 msgid "Edit Profile"
-msgstr "Editeaza Profil"
+msgstr "Editează profilul"
 
 #: modules/johncms/profile/src/Application/Controllers/IpHistoryController.php:31
 #: modules/johncms/profile/templates/public/view.twig:309
 msgid "IP History"
-msgstr "Istoric IP"
+msgstr "Istoricul adreselor IP"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:69
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:167
@@ -231,99 +231,99 @@ msgstr "Istoric IP"
 #: modules/johncms/profile/templates/public/view.twig:190
 #: modules/johncms/profile/templates/public/view.twig:194
 msgid "Karma"
-msgstr ""
+msgstr "Karma"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:77
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:237
 msgid "Access forbidden"
-msgstr "Acess interzis"
+msgstr "Acces interzis"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:89
 msgid "New responses"
-msgstr "Raspunsuri noi"
+msgstr "Răspunsuri noi"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:126
 msgid "You have successfully voted"
-msgstr "Ai votat cu sucess"
+msgstr "Votul dumneavoastră a fost înregistrat"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:199
 msgid "Vote for"
-msgstr "Voteaza pentru"
+msgstr "Votează pentru"
 
 #: modules/johncms/profile/src/Application/Controllers/KarmaController.php:216
 #: modules/johncms/profile/templates/public/components/list-footer.twig:9
 msgid "Back"
-msgstr "Inapoi"
+msgstr "Înapoi"
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:34
 #: modules/johncms/profile/templates/public/account.twig:39
 msgid "Linked accounts"
-msgstr ""
+msgstr "Conturi asociate"
 
 #: modules/johncms/profile/src/Application/Controllers/LinkedAccountsController.php:58
 msgid "The service has been detached"
-msgstr ""
+msgstr "Serviciul a fost dezasociat"
 
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:62
 msgid "The photo is successfully uploaded"
-msgstr "Poza a fost incarcata cu sucess"
+msgstr "Fotografia a fost încărcată cu succes"
 
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:68
 #: modules/johncms/profile/src/Application/Controllers/PhotoController.php:104
 msgid "Upload Photo"
-msgstr "Incarca poza"
+msgstr "Încarcă fotografia"
 
 #: modules/johncms/profile/src/Application/Controllers/ProfileController.php:30
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:111
 msgid "User Profile"
-msgstr "Profil utilizator"
+msgstr "Profilul utilizatorului"
 
 #: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:26
 msgid "Reset user settings"
-msgstr "Reseteaza setari"
+msgstr "Resetează setările utilizatorului"
 
 #: modules/johncms/profile/src/Application/Controllers/ResetSettingsController.php:38
 #, php-format
 msgid "For user %s default settings were set."
-msgstr "Pentru utilizatorul %s setarile au fost setate la implicit"
+msgstr "Setările implicite au fost restabilite pentru utilizatorul %s."
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:39
 #: modules/johncms/profile/templates/public/account.twig:38
 msgid "My Devices"
-msgstr ""
+msgstr "Dispozitivele mele"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:79
 msgid "The device has been signed out"
-msgstr ""
+msgstr "Sesiunea de pe dispozitiv a fost închisă"
 
 #: modules/johncms/profile/src/Application/Controllers/SessionsController.php:94
 #, php-format
 msgid "%d device has been signed out"
 msgid_plural "%d devices have been signed out"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "A fost deconectat %d dispozitiv"
+msgstr[1] "Au fost deconectate %d dispozitive"
+msgstr[2] "Au fost deconectate %d de dispozitive"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:96
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:119
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:203
 msgid "Settings saved successfully"
-msgstr "Setari salvate cu sucess"
+msgstr "Setările au fost salvate cu succes"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:103
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:207
 msgid "Default settings are set"
-msgstr "Setarile implicite sunt setate"
+msgstr "Setările implicite au fost restabilite"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:163
 #: modules/johncms/profile/templates/public/account.twig:36
 #: modules/johncms/profile/templates/public/components/settings-tabs.twig:2
 msgid "Settings"
-msgstr "Setari"
+msgstr "Setări"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:184
 msgid "General"
-msgstr ""
+msgstr "General"
 
 #: modules/johncms/profile/src/Application/Controllers/SettingsController.php:189
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:46
@@ -332,49 +332,49 @@ msgstr ""
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:11
 #: modules/johncms/profile/templates/public/components/statistics-preview.twig:15
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: modules/johncms/profile/src/Application/Middlewares/AuthorizedUserMiddleware.php:28
 msgid "For registered users only"
-msgstr "Doar pentru utilizatori inregistrati"
+msgstr "Doar pentru utilizatorii înregistrați"
 
 #: modules/johncms/profile/src/Application/Notifications/BanNotificationProvider.php:29
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:227
 msgid "Ban"
-msgstr ""
+msgstr "Ban"
 
 #: modules/johncms/profile/src/Application/Services/ProfilePermissions.php:29
 msgid "Delete a karma entry"
-msgstr ""
+msgstr "Șterge o înregistrare de karmă"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:39
 msgid "It is necessary to fill in all fields"
-msgstr "Este necesar sa completezi toate campurile"
+msgstr "Completați toate câmpurile"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:43
 msgid "Old password entered incorrectly"
-msgstr "Parola veche nu este corecta"
+msgstr "Parola veche este incorectă"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:47
 msgid "The password confirmation you entered is wrong"
-msgstr "Confirmarea parolei a fost introdusa gresit"
+msgstr "Confirmarea parolei nu corespunde"
 
 #: modules/johncms/profile/src/Application/UseCases/ChangePasswordUseCase.php:52
 msgid "The password must contain at least 6 characters"
-msgstr "Parola trebuie sa contina cel putin 6 caractere"
+msgstr "Parola trebuie să conțină cel puțin 6 caractere"
 
 #: modules/johncms/profile/src/Application/UseCases/GetActivityUseCase.php:135
 msgid "Guestbook entry"
-msgstr ""
+msgstr "Însemnare în cartea de oaspeți"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanFormContextUseCase.php:34
 msgid "You do not have enough rights to ban this user"
-msgstr "Nu ai permisiunea necesara sa banezi acest utilizator"
+msgstr "Nu aveți permisiunea de a bana acest utilizator"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:42
 #: modules/johncms/profile/templates/public/ban.twig:23
 msgid "Full block"
-msgstr "Blocare totala"
+msgstr "Blocare completă"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:43
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:44
@@ -391,32 +391,32 @@ msgstr "Comentarii"
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:48
 #: modules/johncms/profile/templates/public/ban.twig:47
 msgid "Library"
-msgstr "Librarie"
+msgstr "Bibliotecă"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:70
 msgid "Cancel Ban"
-msgstr "Anuleaza Ban"
+msgstr "Ridică banul"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:71
 msgid "Ban time is going to the end. Infrigement will be saved in the bans history"
-msgstr "Timpul banarii se apropie de sfarsit. Date vor fi salvate in istoricul bazei de date"
+msgstr "Banul încetează. Abaterea va rămâne în istoricul banurilor"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:78
 msgid "Delete Ban"
-msgstr "Sterge ban"
+msgstr "Șterge banul"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:79
 msgid "Removing ban along with a record in the bans history"
-msgstr "Inlatura banare impreuna cu istoricul banarii"
+msgstr "Elimină banul și înregistrarea sa din istoric"
 
 #: modules/johncms/profile/src/Application/UseCases/GetBanHistoryUseCase.php:91
 #: modules/johncms/profile/templates/public/ban.twig:73
 msgid "Till cancel"
-msgstr "Pana se anuleaza"
+msgstr "Până la ridicarea banului"
 
 #: modules/johncms/profile/src/Application/UseCases/GetEditContextUseCase.php:45
 msgid "You cannot edit profile of higher administration"
-msgstr "Nu poti edita profilul unui utilizator cu permisiuni mai mari ca ale tale"
+msgstr "Nu puteți edita profilul unui administrator cu rang superior"
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:72
 msgid "All"
@@ -425,12 +425,12 @@ msgstr "Toate"
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:73
 #: modules/johncms/profile/templates/public/karma-vote.twig:17
 msgid "Positive"
-msgstr "Pozitiv"
+msgstr "Pozitive"
 
 #: modules/johncms/profile/src/Application/UseCases/GetKarmaListUseCase.php:74
 #: modules/johncms/profile/templates/public/karma-vote.twig:21
 msgid "Negative"
-msgstr "Negativ"
+msgstr "Negative"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileSectionsUseCase.php:42
 msgid "Statistic"
@@ -439,15 +439,15 @@ msgstr "Statistici"
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:194
 #: modules/johncms/profile/templates/public/view.twig:138
 msgid "Pending confirmation"
-msgstr "Asteapta confirmarea"
+msgstr "În așteptarea confirmării"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:201
 msgid "E-mail address is not confirmed"
-msgstr "Adresa de e-mail a fost confirmata!"
+msgstr "Adresa de e-mail nu a fost confirmată"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:221
 msgid "Edit"
-msgstr "Editeaza"
+msgstr "Editează"
 
 #: modules/johncms/profile/src/Application/UseCases/GetProfileViewUseCase.php:224
 #: modules/johncms/profile/templates/public/edit.twig:29
@@ -457,33 +457,33 @@ msgstr "Editeaza"
 #: modules/johncms/profile/templates/public/karma.twig:52
 #: modules/johncms/profile/templates/public/karma.twig:54
 msgid "Delete"
-msgstr "Sterge"
+msgstr "Șterge"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:75
 msgid "Signed in with a password"
-msgstr ""
+msgstr "Autentificat cu parolă"
 
 #: modules/johncms/profile/src/Application/UseCases/GetUserSessionsUseCase.php:80
 #, php-format
 msgid "Signed in through %s"
-msgstr ""
+msgstr "Autentificat prin %s"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:46
 msgid "You are not allowed to vote for users"
-msgstr "Nu poti vota acest utilizator"
+msgstr "Nu aveți permisiunea de a vota utilizatori"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:52
 msgid "It is forbidden to vote for administration"
-msgstr "Este interzis sa votezi in administrator"
+msgstr "Votarea membrilor administrației este interzisă"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:56
 msgid "Cheating karma is forbidden"
-msgstr "Interzis inselaciune"
+msgstr "Manipularea karmei este interzisă"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:62
 #, php-format
 msgid "Users can take part in voting if they have stayed on a site not less %s and their score on the forum %d posts."
-msgstr "Utilizatorii pot lua parte la votare daca au stat mai mult de %s pe site si scorul in postarile pe forum este de %d"
+msgstr "Utilizatorii pot vota dacă au cont pe site de cel puțin %s și au publicat cel puțin %d mesaje pe forum."
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:63
 msgid "days"
@@ -491,12 +491,12 @@ msgstr "zile"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:70
 msgid "You can vote for single user just one time for 24 hours"
-msgstr "Poti vota un singur utilizator,doar o singura data, in timp de 24 de ore\""
+msgstr "Puteți vota același utilizator o singură dată la 24 de ore"
 
 #: modules/johncms/profile/src/Application/UseCases/GetVoteContextUseCase.php:76
 #, php-format
 msgid "You have exceeded the limit of votes. New voices will be added %s"
-msgstr "Ai deposit limita de voturi. Noi voturi vor fi adaugate %s"
+msgstr "Ați depășit limita de voturi. Voturile noi vor fi disponibile la %s"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:123
 msgid "Confirm email change"
@@ -504,47 +504,47 @@ msgstr "Confirmă schimbarea adresei de e-mail"
 
 #: modules/johncms/profile/src/Application/UseCases/UpdateProfileUseCase.php:140
 msgid "The procedure for changing the email address was started"
-msgstr "Procedura de schimbare a adresei de e-mail a fost începută"
+msgstr "Procedura de schimbare a adresei de e-mail a început"
 
 #: modules/johncms/profile/src/Application/UseCases/UploadAvatarUseCase.php:29
 #: modules/johncms/profile/src/Application/UseCases/UploadPhotoUseCase.php:31
 msgid "The weight of the file exceeds"
-msgstr "Dimensiunea fisierului este depasita"
+msgstr "Dimensiunea fișierului depășește limita"
 
 #: modules/johncms/profile/templates/public/account.twig:21
 msgid "Communication"
-msgstr ""
+msgstr "Comunicare"
 
 #: modules/johncms/profile/templates/public/account.twig:24
 msgid "My guestbook"
-msgstr ""
+msgstr "Cartea mea de oaspeți"
 
 #: modules/johncms/profile/templates/public/account.twig:29
 msgid "Sections"
-msgstr "Sectiuni"
+msgstr "Secțiuni"
 
 #: modules/johncms/profile/templates/public/account.twig:34
 msgid "Account and security"
-msgstr ""
+msgstr "Cont și securitate"
 
 #: modules/johncms/profile/templates/public/account.twig:58
 #: modules/johncms/profile/templates/public/view.twig:135
 msgid "Registered"
-msgstr "Inregistrat"
+msgstr "Înregistrat"
 
 #: modules/johncms/profile/templates/public/account.twig:79
 msgid "Unread messages"
-msgstr ""
+msgstr "Mesaje necitite"
 
 #: modules/johncms/profile/templates/public/activity.twig:22
 #: modules/johncms/profile/templates/public/ip-history.twig:25
 #: modules/johncms/profile/templates/public/karma.twig:29
 msgid "The list is empty"
-msgstr "Lista este goala"
+msgstr "Lista este goală"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:20
 msgid "User:"
-msgstr "Utilizator"
+msgstr "Utilizator:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:31
 msgid "Active"
@@ -552,15 +552,15 @@ msgstr "Activ"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:43
 msgid "Blocked by:"
-msgstr "Blocat de:"
+msgstr "Ban acordat de:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:47
 msgid "Time:"
-msgstr "Timpul"
+msgstr "Durată:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:51
 msgid "Remains:"
-msgstr "Ramas"
+msgstr "Timp rămas:"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:70
 msgid "List is empty"
@@ -568,43 +568,43 @@ msgstr "Lista este goală"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Are you sure want to clean entire history of user violations?"
-msgstr "Esti sigur ca vrei sa stergi intregul istoric al incalcarilor a acestui utilizator?"
+msgstr "Sigur doriți să goliți întregul istoric al abaterilor utilizatorului?"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:76
 msgid "Clear"
-msgstr "Sterge"
+msgstr "Golește"
 
 #: modules/johncms/profile/templates/public/ban-history.twig:78
 msgid "Clear history"
-msgstr "Sterge istoric"
+msgstr "Golește istoricul"
 
 #: modules/johncms/profile/templates/public/ban.twig:17
 msgid "Ban:"
-msgstr "Ban"
+msgstr "Ban:"
 
 #: modules/johncms/profile/templates/public/ban.twig:19
 msgid "Ban type"
-msgstr "Tipul banarii"
+msgstr "Tipul banului"
 
 #: modules/johncms/profile/templates/public/ban.twig:51
 msgid "Ban time"
-msgstr "Durata banarii"
+msgstr "Durata banului"
 
 #: modules/johncms/profile/templates/public/ban.twig:53
 msgid "Time"
-msgstr "Timpul"
+msgstr "Durată"
 
 #: modules/johncms/profile/templates/public/ban.twig:58
 msgid "Minutes (60 max.)"
-msgstr "Minute (max. 60)"
+msgstr "Minute (maximum 60)"
 
 #: modules/johncms/profile/templates/public/ban.twig:62
 msgid "Hours (24 max.)"
-msgstr "Ore (max. 24)"
+msgstr "Ore (maximum 24)"
 
 #: modules/johncms/profile/templates/public/ban.twig:67
 msgid "Days (30 max.)"
-msgstr "Zile (max. 30)"
+msgstr "Zile (maximum 30)"
 
 #: modules/johncms/profile/templates/public/ban.twig:78
 msgid "Reason"
@@ -612,7 +612,7 @@ msgstr "Motiv"
 
 #: modules/johncms/profile/templates/public/ban.twig:83
 msgid "Apply Ban"
-msgstr "Aplica ban"
+msgstr "Aplică banul"
 
 #: modules/johncms/profile/templates/public/ban.twig:84
 #: modules/johncms/profile/templates/public/edit.twig:273
@@ -623,89 +623,89 @@ msgstr "Aplica ban"
 #: modules/johncms/profile/templates/public/password.twig:53
 #: modules/johncms/profile/templates/public/settings.twig:99
 msgid "Cancel"
-msgstr "Anuleaza"
+msgstr "Anulează"
 
 #: modules/johncms/profile/templates/public/components/activity-preview.twig:15
 #: modules/johncms/profile/templates/public/components/message-row.twig:6
 #: modules/johncms/profile/templates/public/components/topic-row.twig:6
 msgid "Hidden"
-msgstr ""
+msgstr "Ascuns"
 
 #: modules/johncms/profile/templates/public/components/list-footer.twig:4
 msgid "Total:"
-msgstr "Total"
+msgstr "Total:"
 
 #: modules/johncms/profile/templates/public/components/message-row.twig:13
 #: modules/johncms/profile/templates/public/components/topic-row.twig:13
 msgid "To message"
-msgstr "Adaugă mesaj"
+msgstr "Mergi la mesaj"
 
 #: modules/johncms/profile/templates/public/edit.twig:29
 msgid "Delete the avatar?"
-msgstr ""
+msgstr "Ștergeți avatarul?"
 
 #: modules/johncms/profile/templates/public/edit.twig:35
 msgid "Delete the photo?"
-msgstr ""
+msgstr "Ștergeți fotografia?"
 
 #: modules/johncms/profile/templates/public/edit.twig:45
 msgid "Username"
-msgstr "Nume"
+msgstr "Nume de utilizator"
 
 #: modules/johncms/profile/templates/public/edit.twig:50
 #: modules/johncms/profile/templates/public/edit.twig:57
 #: modules/johncms/profile/templates/public/edit.twig:66
 msgid "Nickname"
-msgstr "Nume utilizator"
+msgstr "Poreclă"
 
 #: modules/johncms/profile/templates/public/edit.twig:62
 msgid "Min.2, Max. 20"
-msgstr ""
+msgstr "Între 2 și 20"
 
 #: modules/johncms/profile/templates/public/edit.twig:70
 #: modules/johncms/profile/templates/public/edit.twig:76
 #: modules/johncms/profile/templates/public/view.twig:144
 msgid "Status"
-msgstr "Stare:"
+msgstr "Stare"
 
 #: modules/johncms/profile/templates/public/edit.twig:80
 msgid "Max. 50"
-msgstr ""
+msgstr "Maximum 50"
 
 #: modules/johncms/profile/templates/public/edit.twig:84
 msgid "Avatar"
-msgstr "Avatare"
+msgstr "Avatar"
 
 #: modules/johncms/profile/templates/public/edit.twig:92
 #: modules/johncms/profile/templates/public/edit.twig:115
 msgid "Upload"
-msgstr "Incarca"
+msgstr "Încarcă"
 
 #: modules/johncms/profile/templates/public/edit.twig:94
 msgid "Select in Catalog"
-msgstr "Selecteaza din Catalog"
+msgstr "Alege din catalog"
 
 #: modules/johncms/profile/templates/public/edit.twig:104
 #: modules/johncms/profile/templates/public/edit.twig:108
 msgid "Photo"
-msgstr "Poza"
+msgstr "Fotografie"
 
 #: modules/johncms/profile/templates/public/edit.twig:122
 msgid "Personal info"
-msgstr "Informatii personale"
+msgstr "Date personale"
 
 #: modules/johncms/profile/templates/public/edit.twig:125
 #: modules/johncms/profile/templates/public/edit.twig:131
 msgid "Your name"
-msgstr "Numele tau"
+msgstr "Numele dumneavoastră"
 
 #: modules/johncms/profile/templates/public/edit.twig:137
 msgid "Date of birth (d.m.y)"
-msgstr "Data de nastere (z.l.a)"
+msgstr "Data nașterii (z.l.a)"
 
 #: modules/johncms/profile/templates/public/edit.twig:140
 msgid "Day"
-msgstr "Ziua"
+msgstr "Zi"
 
 #: modules/johncms/profile/templates/public/edit.twig:146
 msgid "Month"
@@ -713,13 +713,13 @@ msgstr "Lună"
 
 #: modules/johncms/profile/templates/public/edit.twig:152
 msgid "Year"
-msgstr "Anul"
+msgstr "An"
 
 #: modules/johncms/profile/templates/public/edit.twig:160
 #: modules/johncms/profile/templates/public/edit.twig:166
 #: modules/johncms/profile/templates/public/view.twig:154
 msgid "City, Country"
-msgstr "Oras, Tara"
+msgstr "Oraș, țară"
 
 #: modules/johncms/profile/templates/public/edit.twig:171
 #: modules/johncms/profile/templates/public/view.twig:179
@@ -735,45 +735,45 @@ msgstr "Contacte"
 #: modules/johncms/profile/templates/public/edit.twig:183
 #: modules/johncms/profile/templates/public/view.twig:162
 msgid "Phone number"
-msgstr "Numar de telefon"
+msgstr "Număr de telefon"
 
 #: modules/johncms/profile/templates/public/edit.twig:188
 #: modules/johncms/profile/templates/public/edit.twig:194
 #: modules/johncms/profile/templates/public/view.twig:166
 msgid "E-mail"
-msgstr ""
+msgstr "E-mail"
 
 #: modules/johncms/profile/templates/public/edit.twig:199
 msgid "The new email address is:"
-msgstr "Adresa ta de email este {0}."
+msgstr "Noua adresă de e-mail este:"
 
 #: modules/johncms/profile/templates/public/edit.twig:200
 msgid "Please check your email and confirm it."
-msgstr "Va rugam sa verificati adresa de e-mail si sa o confirmati."
+msgstr "Verificați mesajele primite și confirmați adresa."
 
 #: modules/johncms/profile/templates/public/edit.twig:207
 msgid "Show in Profile"
-msgstr "Arata in profil"
+msgstr "Afișează în profil"
 
 #: modules/johncms/profile/templates/public/edit.twig:209
 msgid "Warning! Write your e-mail correctly. Your password will be sent to the email address on record for this account."
-msgstr "ATENTIE! Scrie adresa de e-mail correct. PArola ta va fi trimisa pe adresa de e-mail in cazul in care o vei uita"
+msgstr "Atenție! Introduceți adresa de e-mail corectă. Parola va fi trimisă la adresa asociată acestui cont."
 
 #: modules/johncms/profile/templates/public/edit.twig:212
 #: modules/johncms/profile/templates/public/edit.twig:218
 #: modules/johncms/profile/templates/public/view.twig:170
 msgid "Skype"
-msgstr ""
+msgstr "Skype"
 
 #: modules/johncms/profile/templates/public/edit.twig:224
 #: modules/johncms/profile/templates/public/edit.twig:230
 #: modules/johncms/profile/templates/public/view.twig:173
 msgid "Site"
-msgstr ""
+msgstr "Site"
 
 #: modules/johncms/profile/templates/public/edit.twig:236
 msgid "Administrative Functions"
-msgstr "Functii Administrative"
+msgstr "Funcții administrative"
 
 #: modules/johncms/profile/templates/public/edit.twig:239
 msgid "Admin notes"
@@ -781,23 +781,23 @@ msgstr "Note administrative"
 
 #: modules/johncms/profile/templates/public/edit.twig:246
 msgid "Prohibit Karma"
-msgstr "Interzice Karma"
+msgstr "Dezactivează karma"
 
 #: modules/johncms/profile/templates/public/edit.twig:250
 msgid "Reset User options to default"
-msgstr "Reseteaza optiunile utilizatorului la implicit"
+msgstr "Restabilește setările implicite ale utilizatorului"
 
 #: modules/johncms/profile/templates/public/edit.twig:254
 msgid "Select gender"
-msgstr "Selecteaza SEX"
+msgstr "Selectează genul"
 
 #: modules/johncms/profile/templates/public/edit.twig:264
 msgid "Position on the Site"
-msgstr "Pozitia pe site"
+msgstr "Funcție pe site"
 
 #: modules/johncms/profile/templates/public/edit.twig:266
 msgid "Roles of the account"
-msgstr ""
+msgstr "Rolurile contului"
 
 #: modules/johncms/profile/templates/public/edit.twig:272
 #: modules/johncms/profile/templates/public/forum-settings.twig:29
@@ -806,187 +806,187 @@ msgstr ""
 #: modules/johncms/profile/templates/public/password.twig:52
 #: modules/johncms/profile/templates/public/settings.twig:98
 msgid "Save"
-msgstr "Salveaza"
+msgstr "Salvează"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:21
 msgid "Basic settings"
-msgstr "Setari de baza"
+msgstr "Setări de bază"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:25
 msgid "Inverse sorting"
-msgstr "Sortare inversa"
+msgstr "Ordine inversă"
 
 #: modules/johncms/profile/templates/public/forum-settings.twig:31
 #: modules/johncms/profile/templates/public/settings.twig:102
 msgid "Reset Settings"
-msgstr "Reseteaza setari"
+msgstr "Resetează setările"
 
 #: modules/johncms/profile/templates/public/images.twig:15
 msgid "Choose file"
-msgstr "Selecteaza Fisier"
+msgstr "Alege fișierul"
 
 #: modules/johncms/profile/templates/public/images.twig:21
 msgid "Allowed image formats: JPG, PNG, GIF. File size should not exceed %d kb.<br>The new image will replace old (if was)."
-msgstr "Format imagine permis: JPG, PNG, GIF. Fisierul nu trebuie sa fie mai mare de %d kb.<br> Imaginea noua o va inlocui pe cea veche (daca exista)"
+msgstr "Formate de imagine permise: JPG, PNG, GIF. Dimensiunea maximă a fișierului: %d KB.<br>Imaginea nouă va înlocui imaginea existentă, dacă există."
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:14
 msgid "Type of vote"
-msgstr "Tipul de vot"
+msgstr "Tipul votului"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:25
 msgid "Votes quantity"
-msgstr "Cantitatea voturilor"
+msgstr "Număr de voturi"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:31
 msgid "Comment"
-msgstr "Comenteaza"
+msgstr "Comentariu"
 
 #: modules/johncms/profile/templates/public/karma-vote.twig:35
 #: modules/johncms/profile/templates/public/view.twig:213
 msgid "Vote"
-msgstr "Voteaza"
+msgstr "Votează"
 
 #: modules/johncms/profile/templates/public/karma.twig:52
 msgid "Do you really want to delete comment?"
-msgstr "Esti sigur ca vrei sa stergi comentariul?"
+msgstr "Sigur doriți să ștergeți comentariul?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 msgid "Do you really want to delete all reviews about user?"
-msgstr "Esti sigur ca vrei sa stergi toare recenziile despre utilizator?"
+msgstr "Sigur doriți să ștergeți toate evaluările utilizatorului?"
 
 #: modules/johncms/profile/templates/public/karma.twig:65
 #: modules/johncms/profile/templates/public/karma.twig:67
 msgid "Reset Karma"
-msgstr "Reseteaza Karma"
+msgstr "Resetează karma"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:26
 msgid "Unavailable"
-msgstr ""
+msgstr "Indisponibil"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:31
 msgid "Linked"
-msgstr ""
+msgstr "Asociat"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:37
 msgid "Detach"
-msgstr ""
+msgstr "Dezasociază"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:41
 msgid "No services are linked to your account"
-msgstr ""
+msgstr "Niciun serviciu nu este asociat contului dumneavoastră"
 
 #: modules/johncms/profile/templates/public/linked-accounts.twig:46
 msgid "Link another service"
-msgstr ""
+msgstr "Asociază alt serviciu"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:21
 msgid "Who can write you?"
-msgstr "Cine iti poate scrie"
+msgstr "Cine vă poate scrie?"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:25
 msgid "All can write"
-msgstr "Toata lumea"
+msgstr "Oricine îmi poate scrie"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:29
 msgid "Only people I already have a conversation with"
-msgstr ""
+msgstr "Doar persoanele cu care am deja o conversație"
 
 #: modules/johncms/profile/templates/public/mail-settings.twig:31
 msgid "Those in your blacklist cannot write to you either way."
-msgstr ""
+msgstr "Persoanele de pe lista celor blocați nu vă pot scrie în niciun caz."
 
 #: modules/johncms/profile/templates/public/password.twig:18
 #: modules/johncms/profile/templates/public/password.twig:24
 msgid "Enter old password"
-msgstr "Introdu parola veche"
+msgstr "Introduceți parola veche"
 
 #: modules/johncms/profile/templates/public/password.twig:30
 #: modules/johncms/profile/templates/public/password.twig:36
 msgid "Enter new password"
-msgstr "Introdu parola noua"
+msgstr "Introduceți parola nouă"
 
 #: modules/johncms/profile/templates/public/password.twig:41
 #: modules/johncms/profile/templates/public/password.twig:47
 msgid "Repeat password"
-msgstr "Repeta parola"
+msgstr "Repetați parola"
 
 #: modules/johncms/profile/templates/public/sessions.twig:51
 msgid "Here are the devices your account is currently signed in on. Sign out any of them if you do not recognise it."
-msgstr ""
+msgstr "Aici sunt dispozitivele pe care contul dumneavoastră este autentificat în prezent. Deconectați orice dispozitiv pe care nu îl recunoașteți."
 
 #: modules/johncms/profile/templates/public/sessions.twig:56
 msgid "This device"
-msgstr ""
+msgstr "Acest dispozitiv"
 
 #: modules/johncms/profile/templates/public/sessions.twig:64
 msgid "Other devices"
-msgstr ""
+msgstr "Alte dispozitive"
 
 #: modules/johncms/profile/templates/public/sessions.twig:70
 msgid "Sign out on all other devices"
-msgstr ""
+msgstr "Deconectează toate celelalte dispozitive"
 
 #: modules/johncms/profile/templates/public/sessions.twig:77
 msgid "No other devices"
-msgstr ""
+msgstr "Nu există alte dispozitive"
 
 #: modules/johncms/profile/templates/public/sessions.twig:78
 msgid "Your account is not signed in anywhere else."
-msgstr ""
+msgstr "Contul dumneavoastră nu este autentificat pe niciun alt dispozitiv."
 
 #: modules/johncms/profile/templates/public/sessions.twig:21
 msgid "Unknown device"
-msgstr ""
+msgstr "Dispozitiv necunoscut"
 
 #: modules/johncms/profile/templates/public/sessions.twig:32
 msgid "Active now"
-msgstr ""
+msgstr "Activ acum"
 
 #: modules/johncms/profile/templates/public/sessions.twig:35
 msgid "Signed in"
-msgstr ""
+msgstr "Autentificat"
 
 #: modules/johncms/profile/templates/public/sessions.twig:40
 msgctxt "device"
 msgid "Sign out"
-msgstr ""
+msgstr "Deconectează"
 
 #: modules/johncms/profile/templates/public/settings.twig:25
 msgid "Time settings"
-msgstr "Setari de timp"
+msgstr "Setări de oră"
 
 #: modules/johncms/profile/templates/public/settings.twig:27
 #: modules/johncms/profile/templates/public/settings.twig:35
 msgid "Shift of time"
-msgstr "Schimbari ale timpului"
+msgstr "Decalaj orar"
 
 #: modules/johncms/profile/templates/public/settings.twig:38
 msgid "System time"
-msgstr "Timpul Sistemului"
+msgstr "Ora sistemului"
 
 #: modules/johncms/profile/templates/public/settings.twig:42
 msgid "System Functions"
-msgstr "Functionarile Sistemului"
+msgstr "Funcții de sistem"
 
 #: modules/johncms/profile/templates/public/settings.twig:45
 msgid "Direct URL"
-msgstr "URL Direct"
+msgstr "Adresă URL directă"
 
 #: modules/johncms/profile/templates/public/settings.twig:49
 msgid "Youtube Player"
-msgstr "Playerul YouTube"
+msgstr "Player YouTube"
 
 #: modules/johncms/profile/templates/public/settings.twig:52
 msgid "Mentions"
-msgstr ""
+msgstr "Mențiuni"
 
 #: modules/johncms/profile/templates/public/settings.twig:55
 msgid "Others can mention me"
-msgstr ""
+msgstr "Alții mă pot menționa"
 
 #: modules/johncms/profile/templates/public/settings.twig:57
 msgid "When someone writes @%s in a post or a comment, you get a notification. When this is off, your login is not suggested and a mention does not notify you."
-msgstr ""
+msgstr "Când cineva scrie @%s într-un mesaj sau comentariu, primiți o notificare. Dacă opțiunea este dezactivată, numele dumneavoastră de utilizator nu apare în sugestii și nu primiți notificări pentru mențiuni."
 
 #: modules/johncms/profile/templates/public/settings.twig:59
 msgid "Text entering"
@@ -995,7 +995,7 @@ msgstr "Introducerea textului"
 #: modules/johncms/profile/templates/public/settings.twig:61
 #: modules/johncms/profile/templates/public/settings.twig:68
 msgid "Height of field"
-msgstr "Inaltimea campului"
+msgstr "Înălțimea câmpului"
 
 #: modules/johncms/profile/templates/public/settings.twig:72
 msgid "Appearance"
@@ -1004,78 +1004,78 @@ msgstr "Aspect"
 #: modules/johncms/profile/templates/public/settings.twig:74
 #: modules/johncms/profile/templates/public/settings.twig:81
 msgid "Size of Lists"
-msgstr "Marimea listei"
+msgstr "Dimensiunea listelor"
 
 #: modules/johncms/profile/templates/public/settings.twig:86
 #: modules/johncms/profile/templates/public/settings.twig:88
 msgid "Select Language"
-msgstr "Selecteaza Limba"
+msgstr "Alege limba"
 
 #: modules/johncms/profile/templates/public/settings.twig:91
 msgid "Site Default"
-msgstr "Implicit"
+msgstr "Limba implicită a site-ului"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "online"
-msgstr ""
+msgstr "online"
 
 #: modules/johncms/profile/templates/public/view.twig:37
 msgid "offline"
-msgstr ""
+msgstr "offline"
 
 #: modules/johncms/profile/templates/public/view.twig:50
 #: modules/johncms/profile/templates/public/view.twig:288
 msgid "Online now"
-msgstr ""
+msgstr "Online acum"
 
 #: modules/johncms/profile/templates/public/view.twig:52
 #: modules/johncms/profile/templates/public/view.twig:287
 msgid "Last visit"
-msgstr "Ultima vizita"
+msgstr "Ultima vizită"
 
 #: modules/johncms/profile/templates/public/view.twig:57
 msgid "User is banned"
-msgstr "Utilizator banat"
+msgstr "Utilizatorul este banat"
 
 #: modules/johncms/profile/templates/public/view.twig:58
 msgid "Reason:"
-msgstr "Motiv"
+msgstr "Motiv:"
 
 #: modules/johncms/profile/templates/public/view.twig:61
 msgid "Violations"
-msgstr "Incalcare"
+msgstr "Abateri"
 
 #: modules/johncms/profile/templates/public/view.twig:66
 msgid "year on the site"
 msgid_plural "years on the site"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "an pe site"
+msgstr[1] "ani pe site"
+msgstr[2] "de ani pe site"
 
 #: modules/johncms/profile/templates/public/view.twig:69
 msgid "day on the site"
 msgid_plural "days on the site"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "zi pe site"
+msgstr[1] "zile pe site"
+msgstr[2] "de zile pe site"
 
 #: modules/johncms/profile/templates/public/view.twig:75
 msgid "forum post"
 msgid_plural "forum posts"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "mesaj pe forum"
+msgstr[1] "mesaje pe forum"
+msgstr[2] "de mesaje pe forum"
 
 #: modules/johncms/profile/templates/public/view.twig:81
 msgid "reaction received"
 msgid_plural "reactions received"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "reacție primită"
+msgstr[1] "reacții primite"
+msgstr[2] "de reacții primite"
 
 #: modules/johncms/profile/templates/public/view.twig:89
 msgid "Edit profile"
-msgstr "Editeaza Profil"
+msgstr "Editează profilul"
 
 #: modules/johncms/profile/templates/public/view.twig:94
 msgid "Write"
@@ -1083,35 +1083,35 @@ msgstr "Scrie"
 
 #: modules/johncms/profile/templates/public/view.twig:99
 msgid "Actions"
-msgstr "Actiuni"
+msgstr "Acțiuni"
 
 #: modules/johncms/profile/templates/public/view.twig:119
 #: modules/johncms/profile/templates/public/view.twig:133
 msgid "Information"
-msgstr "Informatii"
+msgstr "Informații"
 
 #: modules/johncms/profile/templates/public/view.twig:140
 msgid "Registration confirmed"
-msgstr "Inregistrare confirmata"
+msgstr "Înregistrarea a fost confirmată"
 
 #: modules/johncms/profile/templates/public/view.twig:142
 msgid "Free registration"
-msgstr "Inregistrare gratuita"
+msgstr "Înregistrare liberă"
 
 #: modules/johncms/profile/templates/public/view.twig:148
 msgid "Birthday"
-msgstr "Ziua de nastere"
+msgstr "Zi de naștere"
 
 #: modules/johncms/profile/templates/public/view.twig:149
 msgid "%d year old"
 msgid_plural "%d years old"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d an"
+msgstr[1] "%d ani"
+msgstr[2] "%d de ani"
 
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Gender"
-msgstr "Sex"
+msgstr "Gen"
 
 #: modules/johncms/profile/templates/public/view.twig:152
 msgid "Not specified"
@@ -1123,81 +1123,81 @@ msgstr "ascuns"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Expand"
-msgstr ""
+msgstr "Extinde"
 
 #: modules/johncms/profile/templates/public/view.twig:180
 msgid "Collapse"
-msgstr ""
+msgstr "Restrânge"
 
 #: modules/johncms/profile/templates/public/view.twig:200
 msgid "positive rating"
 msgid_plural "positive ratings"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "evaluare pozitivă"
+msgstr[1] "evaluări pozitive"
+msgstr[2] "de evaluări pozitive"
 
 #: modules/johncms/profile/templates/public/view.twig:201
 msgid "negative rating"
 msgid_plural "negative ratings"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "evaluare negativă"
+msgstr[1] "evaluări negative"
+msgstr[2] "de evaluări negative"
 
 #: modules/johncms/profile/templates/public/view.twig:204
 msgid "Nobody has rated this member yet."
-msgstr ""
+msgstr "Nimeni nu a evaluat încă acest utilizator."
 
 #: modules/johncms/profile/templates/public/view.twig:208
 msgid "vote in the last 24 hours"
 msgid_plural "votes in the last 24 hours"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "vot în ultimele 24 de ore"
+msgstr[1] "voturi în ultimele 24 de ore"
+msgstr[2] "de voturi în ultimele 24 de ore"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s message"
 msgid_plural "%s messages"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s mesaj"
+msgstr[1] "%s mesaje"
+msgstr[2] "%s de mesaje"
 
 #: modules/johncms/profile/templates/public/view.twig:231
 msgid "%s topic"
 msgid_plural "%s topics"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s subiect"
+msgstr[1] "%s subiecte"
+msgstr[2] "%s de subiecte"
 
 #: modules/johncms/profile/templates/public/view.twig:234
 msgid "%s guestbook entry"
 msgid_plural "%s guestbook entries"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s însemnare în cartea de oaspeți"
+msgstr[1] "%s însemnări în cartea de oaspeți"
+msgstr[2] "%s de însemnări în cartea de oaspeți"
 
 #: modules/johncms/profile/templates/public/view.twig:239
 msgid "View all"
-msgstr ""
+msgstr "Vezi toate"
 
 #: modules/johncms/profile/templates/public/view.twig:252
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "Open"
-msgstr ""
+msgstr "Deschide"
 
 #: modules/johncms/profile/templates/public/view.twig:256
 msgid "No messages or guestbook entries yet."
-msgstr ""
+msgstr "Nu există încă mesaje sau însemnări în cartea de oaspeți."
 
 #: modules/johncms/profile/templates/public/view.twig:266
 msgid "all %s"
-msgstr ""
+msgstr "toate: %s"
 
 #: modules/johncms/profile/templates/public/view.twig:310
 msgid "%s address"
 msgid_plural "%s addresses"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%s adresă"
+msgstr[1] "%s adrese"
+msgstr[2] "%s de adrese"
 
 #: modules/johncms/profile/templates/public/view.twig:330
 msgid "Admin Notes"

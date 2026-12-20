@@ -26,12 +26,12 @@ msgstr "Verificare parametri"
 #: public/install/index.php:105
 #: public/install/steps/step_3.php:24
 msgid "Database"
-msgstr "Baza de date"
+msgstr "Bază de date"
 
 #: public/install/index.php:110
 #: public/install/steps/step_4.php:40
 msgid "Setting"
-msgstr "Setari"
+msgstr "Configurare"
 
 #: public/install/index.php:115
 msgid "Completion"
@@ -43,16 +43,16 @@ msgstr "Bine ați venit la asistentul pentru instalarea JohnCMS"
 
 #: public/install/steps/step_3.php:129
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
-msgstr "Funcționarea corectă a JohnCMS nu este garantată pe versiunea ta de server mysql.<br>Poți ignora această avertizare pe propriul risc."
+msgstr "Funcționarea corectă a JohnCMS nu este garantată cu versiunea dumneavoastră de MySQL.<br>Puteți ignora acest avertisment pe propria răspundere."
 
 #: public/install/steps/step_3.php:131
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
-msgstr "Numele serverului: <b>%s</b>. <br>Versiunea serverului mysql este <b>%s</b>. Dar <b>%s</b> este necesară."
+msgstr "Numele serverului: <b>%s</b>. <br>Versiunea serverului MySQL este <b>%s</b>. Este necesară versiunea <b>%s</b>."
 
 #: public/install/steps/step_3.php:142
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
-msgstr "Sistemul necesită configurarea corectă a <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>Driver nativ MySQL (mysqlnd)</a>."
+msgstr "Sistemul necesită ca <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>driverul nativ MySQL (mysqlnd)</a> să fie configurat corect."
 
 #: public/install/steps/step_3.php:143
 msgid "Please contact your hosting provider's technical support to resolve this issue."
@@ -60,15 +60,15 @@ msgstr "Vă rugăm să contactați asistența tehnică a furnizorului dvs. de g�
 
 #: public/install/steps/step_3.php:147
 msgid "ERROR: Can't write database.local.php"
-msgstr "EROARE: Nu se poate scrie baza de date.local.php"
+msgstr "EROARE: Nu se poate scrie în database.local.php"
 
 #: public/install/steps/step_3.php:153
 msgid "Invalid database host name"
-msgstr "Nume gazdă bază de date nevalid"
+msgstr "Numele gazdei bazei de date nu este valid"
 
 #: public/install/steps/step_3.php:155
 msgid "Invalid database user or password"
-msgstr "Utilizator sau parolă invalidă pentru baza de date"
+msgstr "Numele de utilizator sau parola bazei de date nu este validă"
 
 #: public/install/steps/step_3.php:157
 msgid "Database does not exist"
@@ -76,7 +76,7 @@ msgstr "Baza de date nu există"
 
 #: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "Numele de utilizator trebuie să conțină cel puțin o literă sau o cifră"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
@@ -92,7 +92,7 @@ msgstr "În timpul procesului de instalare, se va efectua o verificare de bază 
 
 #: public/install/templates/step-1.twig:13
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
-msgstr "Dacă au apărut erori în timpul etapei de instalare și nu știți cum să le rezolvați, poți cere ajutor în <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">forumul nostru.</a>"
+msgstr "Dacă apar erori în timpul instalării și nu știți cum să le rezolvați, puteți cere ajutor pe <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">forumul nostru.</a>"
 
 #: public/install/templates/step-1.twig:17
 msgid "Choose language"
@@ -116,7 +116,7 @@ msgstr "Verificare permisiuni (chmod)"
 
 #: public/install/templates/step-2.twig:31
 msgid "Everything is good"
-msgstr "Totul este bun"
+msgstr "Totul este în regulă"
 
 #: public/install/templates/step-2.twig:34
 msgid "For the specified directories, you must set the permissions to allow writing (777)."
@@ -124,27 +124,27 @@ msgstr "Pentru directoarele specificate, trebuie să setați permisiunile pentru
 
 #: public/install/templates/step-3.twig:9
 msgid "Database connection settings"
-msgstr "Setări conexiune bază de date"
+msgstr "Setări de conectare la baza de date"
 
 #: public/install/templates/step-3.twig:24
 msgid "DB Host"
-msgstr "Gazdă DB"
+msgstr "Gazda bazei de date"
 
 #: public/install/templates/step-3.twig:30
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: public/install/templates/step-3.twig:38
 msgid "DB Name"
-msgstr "Nume DB"
+msgstr "Numele bazei de date"
 
 #: public/install/templates/step-3.twig:44
 msgid "DB User"
-msgstr "Utilizator DB"
+msgstr "Utilizatorul bazei de date"
 
 #: public/install/templates/step-3.twig:50
 msgid "DB Password"
-msgstr "Parolă DB"
+msgstr "Parola bazei de date"
 
 #: public/install/templates/step-3.twig:59
 msgid "Continue anyway"
@@ -152,7 +152,7 @@ msgstr "Continuă oricum"
 
 #: public/install/templates/step-4.twig:16
 msgid "Website settings"
-msgstr "Setări website"
+msgstr "Setările site-ului"
 
 #: public/install/templates/step-4.twig:19
 msgid "Site address"
@@ -160,19 +160,19 @@ msgstr "Adresa site-ului"
 
 #: public/install/templates/step-4.twig:25
 msgid "E-mail"
-msgstr ""
+msgstr "E-mail"
 
 #: public/install/templates/step-4.twig:33
 msgid "Administrator data"
-msgstr "Date administrator"
+msgstr "Datele administratorului"
 
 #: public/install/templates/step-4.twig:36
 msgid "Admin login"
-msgstr "Autentificare administrator"
+msgstr "Numele de utilizator al administratorului"
 
 #: public/install/templates/step-4.twig:42
 msgid "Admin password"
-msgstr "Parolă admin"
+msgstr "Parola administratorului"
 
 #: public/install/templates/step-4.twig:51
 msgid "Additionally"
@@ -192,17 +192,17 @@ msgstr "Instalarea JohnCMS %s este finalizată cu succes."
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "Programul de instalare nu mai este necesar. Vă recomandăm să ștergeți dosarul <b>public/install/</b>. Panoul de administrare vă va reaminti acest lucru cât timp dosarul există."
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
-msgstr "Dacă aveţi nevoie de ajutor, puteţi vizita <a href=\"https://johncms.com/forum/\" class=\"text-underline\">forumul nostru</a>."
+msgstr "Dacă aveți nevoie de ajutor, vizitați <a href=\"https://johncms.com/forum/\" class=\"text-underline\">forumul nostru</a>."
 
 #: public/install/templates/step-5.twig:23
 msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
-msgstr ""
+msgstr "Dacă este necesar, puteți consulta și %sdocumentația JohnCMS%s"
 
 #: public/install/templates/step-5.twig:26
 msgid "Go to website"
-msgstr "Mergi la website"
+msgstr "Deschide site-ul"
 
