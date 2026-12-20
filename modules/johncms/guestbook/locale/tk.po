@@ -15,47 +15,47 @@ msgstr ""
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:30
 msgid "All messages older than 1 week were deleted"
-msgstr ""
+msgstr "Bir hepdeden köne habarlaryň ählisi pozuldy"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:31
 msgid "All messages older than 1 day were deleted"
-msgstr ""
+msgstr "Bir günden köne habarlaryň ählisi pozuldy"
 
 #: modules/johncms/guestbook/src/Application/Controllers/ClearGuestbookController.php:32
 msgid "Full clearing is finished"
-msgstr ""
+msgstr "Ähli habarlar arassalandy"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:38
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:49
 msgid "Delete message"
-msgstr ""
+msgstr "Habary poz"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:39
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:50
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:54
 msgid "Wrong data"
-msgstr ""
+msgstr "Nädogry maglumatlar"
 
 #: modules/johncms/guestbook/src/Application/Controllers/DeleteEntryController.php:59
 msgid "The message was deleted"
-msgstr ""
+msgstr "Habar pozuldy"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:53
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:91
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:96
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:97
 msgid "Edit message"
-msgstr ""
+msgstr "Habary üýtget"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:80
 msgid "The message was saved"
-msgstr ""
+msgstr "Habar saklandy"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 msgid "Admin Club"
-msgstr ""
+msgstr "Dolandyryjylaryň kluby"
 
 #: modules/johncms/guestbook/src/Application/Controllers/EditEntryController.php:90
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:51
@@ -63,57 +63,57 @@ msgstr ""
 #: modules/johncms/guestbook/src/Application/Services/GuestbookMentions.php:40
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:35
 msgid "Guestbook"
-msgstr ""
+msgstr "Myhmanlar kitaby"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:60
 msgid "Guestbook is closed"
-msgstr ""
+msgstr "Myhmanlar kitaby ýapyk"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:91
 msgid "Your message was added successfully"
-msgstr ""
+msgstr "Habaryňyz üstünlikli goşuldy"
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:130
 msgid "Project team chat. Discuss work-related matters here."
-msgstr ""
+msgstr "Taslamanyň toparynyň söhbetdeşligi. Iş bilen bagly meseleleri şu ýerde ara alyp maslahatlaşyň."
 
 #: modules/johncms/guestbook/src/Application/Controllers/GuestbookController.php:131
 msgid "Public project chat. Be kind to each other and avoid flooding."
-msgstr ""
+msgstr "Taslamanyň açyk söhbetdeşligi. Birek-birege hormat goýuň we yzly-yzyna gereksiz habar ibermäň."
 
 #: modules/johncms/guestbook/src/Application/Dashboard/GuestbookMetricsProvider.php:25
 msgid "guestbook entries today"
-msgstr ""
+msgstr "şu günki ýazgy"
 
 #: modules/johncms/guestbook/src/Application/Menu/GuestbookMenuItemProvider.php:40
 msgid "Admin Chat"
-msgstr ""
+msgstr "Dolandyryjylaryň söhbetdeşligi"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:48
 msgid "Read the guestbook"
-msgstr ""
+msgstr "Myhmanlar kitabyny okamak"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:55
 msgid "Leave an entry in the guestbook"
-msgstr ""
+msgstr "Myhmanlar kitabynda ýazgy galdyrmak"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:62
 msgid "Edit and delete the entries of other people"
-msgstr ""
+msgstr "Başgalaryň ýazgylaryny üýtgetmek we pozmak"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:69
 msgid "Empty the guestbook"
-msgstr ""
+msgstr "Myhmanlar kitabyny arassalamak"
 
 #: modules/johncms/guestbook/src/Application/Services/GuestbookPermissions.php:76
 msgid "Enter the admin club"
-msgstr ""
+msgstr "Dolandyryjylaryň klubyna girmek"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:32
 msgid "Welcome to the Admin Club!\n"
 "Only Moderators and Administrators have access here.\n"
 "Regular users are not allowed in."
-msgstr ""
+msgstr "Dolandyryjylaryň klubyna hoş geldiňiz!\nBu ýere diňe moderatorlara we dolandyryjylara girmäge rugsat berilýär.\nBeýleki ulanyjylara girmäge rugsat ýok."
 
 #: modules/johncms/guestbook/src/Install/Installer.php:36
 msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
@@ -124,54 +124,54 @@ msgid "The guestbook supports full text formatting in the visual editor:<br>\n"
 "<span style=\"color:green\">green</span><br>\n"
 "<span style=\"color:blue\">blue</span><br>\n"
 "Inserting links: <a href=\"https://johncms.com\">https://johncms.com</a>, images, tables, videos and much more"
-msgstr ""
+msgstr "Myhmanlar kitabynda wizual redaktor arkaly teksti dürli görnüşde bezäp bilersiňiz:<br>\n<span style=\"font-weight: bold\">goýy</span><br>\n<span style=\"font-style:italic\">gyşyk</span><br>\n<span style=\"text-decoration:underline\">aşagy çyzylan</span><br>\n<span style=\"color:red\">gyzyl</span><br>\n<span style=\"color:green\">ýaşyl</span><br>\n<span style=\"color:blue\">gök</span><br>\nSalgylary (<a href=\"https://johncms.com\">https://johncms.com</a>), suratlary, tablisalary, wideolary we başga zatlary goşup bilersiňiz"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:57
 msgid "Welcome to the Guestbook!"
-msgstr ""
+msgstr "Myhmanlar kitabyna hoş geldiňiz!"
 
 #: modules/johncms/guestbook/src/Install/Installer.php:58
 msgid "A sample reply from the Administrator"
-msgstr ""
+msgstr "Dolandyryjynyň jogabynyň mysaly"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:17
 msgid "Guest"
-msgstr ""
+msgstr "Myhman"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited:"
-msgstr ""
+msgstr "Üýtgedildi:"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:23
 msgid "Edited"
-msgstr ""
+msgstr "Üýtgedildi"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:52
 msgid "Reply"
-msgstr ""
+msgstr "Jogap ber"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:70
 msgid "Edit"
-msgstr ""
+msgstr "Üýtget"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 msgid "Delete this message?"
-msgstr ""
+msgstr "Bu habary pozmalymy?"
 
 #: modules/johncms/guestbook/templates/public/components/entry.twig:72
 #: modules/johncms/guestbook/templates/public/components/entry.twig:75
 msgid "Delete"
-msgstr ""
+msgstr "Poz"
 
 #: modules/johncms/guestbook/templates/public/components/feed.twig:8
 msgid "The guestbook is empty.<br><strong>Be the first! :)</strong>"
-msgstr ""
+msgstr "Myhmanlar kitaby boş.<br><strong>Ilkinji bolup ýazyň! :)</strong>"
 
 #: modules/johncms/guestbook/templates/public/components/subtitle.twig:9
 msgid "%d message"
 msgid_plural "%d messages"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d habar"
+msgstr[1] "%d habar"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:13
 #: modules/johncms/guestbook/templates/public/edit.twig:25
@@ -179,51 +179,51 @@ msgstr[1] ""
 #: modules/johncms/guestbook/templates/public/index.twig:64
 #: modules/johncms/guestbook/templates/public/index.twig:66
 msgid "Message"
-msgstr ""
+msgstr "Habar"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:36
 msgid "Back"
-msgstr ""
+msgstr "Yza"
 
 #: modules/johncms/guestbook/templates/public/edit.twig:40
 msgid "Save"
-msgstr ""
+msgstr "Sakla"
 
 #: modules/johncms/guestbook/templates/public/index.twig:42
 msgid "Do not answer this entry"
-msgstr ""
+msgstr "Jogaby ýatyr"
 
 #: modules/johncms/guestbook/templates/public/index.twig:48
 #: modules/johncms/guestbook/templates/public/index.twig:56
 msgid "Name"
-msgstr ""
+msgstr "At"
 
 #: modules/johncms/guestbook/templates/public/index.twig:74
 msgid "Write"
-msgstr ""
+msgstr "Ýaz"
 
 #: modules/johncms/guestbook/templates/public/index.twig:79
 msgid "For registered users only"
-msgstr ""
+msgstr "Diňe hasaba alnan ulanyjylar üçin"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 msgid "Clear guestbook"
-msgstr ""
+msgstr "Myhmanlar kitabyny arassala"
 
 #: modules/johncms/guestbook/templates/public/index.twig:87
 #: modules/johncms/guestbook/templates/public/index.twig:89
 msgid "Clear"
-msgstr ""
+msgstr "Arassala"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 week"
-msgstr ""
+msgstr "Bir hepdeden köne"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Older than 1 day"
-msgstr ""
+msgstr "Bir günden köne"
 
 #: modules/johncms/guestbook/templates/public/index.twig:92
 msgid "Clear all"
-msgstr ""
+msgstr "Ählisini arassala"
 

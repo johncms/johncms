@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:51
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:61
 msgid "News is unavailable until system:update completes."
-msgstr ""
+msgstr "system:update tamamlanýança habarlar elýeterli däl."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:30
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:74
@@ -35,318 +35,318 @@ msgstr ""
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/article.twig:92
 msgid "News"
-msgstr ""
+msgstr "Habarlar"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:35
 msgid "Page title"
-msgstr ""
+msgstr "Sahypanyň ady"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:39
 msgid "Left empty, the title is made of the template in the settings of the news."
-msgstr ""
+msgstr "Boş goýulsa, sahypanyň ady habar sazlamalaryndaky şablon boýunça dörediler."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:43
 msgid "Meta description"
-msgstr ""
+msgstr "Meta düşündiriş"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:47
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:55
 msgid "Left empty, they are made of the template in the settings of the news."
-msgstr ""
+msgstr "Boş goýulsa, habar sazlamalaryndaky şablon boýunça dörediler."
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:51
 msgid "Meta keywords"
-msgstr ""
+msgstr "Meta açar sözler"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:59
 msgid "Tags"
-msgstr ""
+msgstr "Bellikler"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:73
 msgid "News item"
-msgstr ""
+msgstr "Habar"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:75
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:76
 msgid "Add news"
-msgstr ""
+msgstr "Habar goş"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:77
 msgid "Edit news"
-msgstr ""
+msgstr "Habary üýtget"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:78
 msgid "Delete news"
-msgstr ""
+msgstr "Habary poz"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:82
 msgid "Content"
-msgstr ""
+msgstr "Mazmun"
 
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:83
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:84
 #: modules/johncms/news/src/Application/Collections/NewsCollectionDeclaration.php:85
 msgid "SEO"
-msgstr ""
+msgstr "SEO"
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:34
 msgid "Choose an upvote or a downvote."
-msgstr ""
+msgstr "Oňyn ýa-da otrisatel ses saýlaň."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:50
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:325
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:34
 msgid "The requested article or section is not available."
-msgstr ""
+msgstr "Soralan makala ýa-da bölüm elýeterli däl."
 
 #: modules/johncms/news/src/Application/Collections/NewsDiscussionService.php:57
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:51
 #: modules/johncms/news/src/Application/Collections/NewsReadService.php:244
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:32
 msgid "The news collection is missing. Run system:update."
-msgstr ""
+msgstr "Habarlar ýygyndysy ýok. system:update buýrugyny işlediň."
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:63
 msgid "ERROR: Can not write file `news.local.php`"
-msgstr ""
+msgstr "SÄWLIK: `news.local.php` faýlyna ýazyp bolmady"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:66
 msgid "Settings saved!"
-msgstr ""
+msgstr "Sazlamalar saklandy!"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:75
 msgid "Settings"
-msgstr ""
+msgstr "Sazlamalar"
 
 #: modules/johncms/news/src/Application/Controllers/Admin/NewsSettingsController.php:83
 msgid "News settings"
-msgstr ""
+msgstr "Habar sazlamalary"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 msgid "Search by tags"
-msgstr ""
+msgstr "Bellikler boýunça gözle"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:42
 #: modules/johncms/news/templates/public/components/search-form.twig:4
 msgid "Search"
-msgstr ""
+msgstr "Gözle"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Enter a tag"
-msgstr ""
+msgstr "Bellik giriziň"
 
 #: modules/johncms/news/src/Application/Controllers/SearchController.php:77
 msgid "Search query"
-msgstr ""
+msgstr "Gözleg islegi"
 
 #: modules/johncms/news/src/Application/Controllers/VoteController.php:26
 msgid "Your vote is accepted"
-msgstr ""
+msgstr "Sesiňiz kabul edildi"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:24
 msgid "News archive"
-msgstr ""
+msgstr "Habarlar arhiwi"
 
 #: modules/johncms/news/src/Application/Menu/NewsMenuItemProvider.php:39
 msgid "Write the news"
-msgstr ""
+msgstr "Habar ýazmak"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:37
 msgid "Delete the comments of other people"
-msgstr ""
+msgstr "Başga ulanyjylaryň teswirlerini pozmak"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:44
 msgid "Comment on the news"
-msgstr ""
+msgstr "Habarlara teswir ýazmak"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:48
 msgid "Vote on the news"
-msgstr ""
+msgstr "Habarlar üçin ses bermek"
 
 #: modules/johncms/news/src/Application/Services/NewsPermissions.php:54
 msgid "Manage the news"
-msgstr ""
+msgstr "Habarlary dolandyrmak"
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:44
 msgid "You are not allowed to comment on the news."
-msgstr ""
+msgstr "Habarlara teswir ýazmaga rugsadyňyz ýok."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:54
 msgid "You are not allowed to vote on the news."
-msgstr ""
+msgstr "Habarlar üçin ses bermäge rugsadyňyz ýok."
 
 #: modules/johncms/news/src/Application/UseCases/EnsureNewsDiscussionAccessUseCase.php:64
 msgid "You are not allowed to delete this comment."
-msgstr ""
+msgstr "Bu teswiri pozmaga rugsadyňyz ýok."
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Site news"
-msgstr ""
+msgstr "Saýtyň habarlary"
 
 #: modules/johncms/news/src/Install/Installer.php:52
 msgid "Announcements"
-msgstr ""
+msgstr "Bildirişler"
 
 #: modules/johncms/news/src/Install/Installer.php:59
 msgid "Welcome to the site!"
-msgstr ""
+msgstr "Saýta hoş geldiňiz!"
 
 #: modules/johncms/news/src/Install/Installer.php:60
 msgid "<p>We are glad to welcome you to our site.</p>"
-msgstr ""
+msgstr "<p>Saýtymyza hoş geldiňiz!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:61
 msgid "<p>We are glad to welcome you to our site. Here you will find the latest news, useful materials and lively discussion.</p>"
-msgstr ""
+msgstr "<p>Saýtymyza hoş geldiňiz! Bu ýerde iň soňky habarlary, peýdaly maglumatlary we gyzgalaňly çekişmeleri taparsyňyz.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:66
 msgid "The site is launched"
-msgstr ""
+msgstr "Saýt açyldy"
 
 #: modules/johncms/news/src/Install/Installer.php:67
 msgid "<p>Our site is officially open to visitors.</p>"
-msgstr ""
+msgstr "<p>Saýtymyz resmi taýdan myhmanlar üçin açyldy.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:68
 msgid "<p>Our site is officially open to visitors. Stay tuned for updates — a lot of interesting things are coming!</p>"
-msgstr ""
+msgstr "<p>Saýtymyz resmi taýdan myhmanlar üçin açyldy. Täzelikleri yzarlaň, öňde köp gyzykly zat bar!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:73
 msgid "Site rules"
-msgstr ""
+msgstr "Saýtyň düzgünleri"
 
 #: modules/johncms/news/src/Install/Installer.php:74
 msgid "<p>We ask all members to read the rules.</p>"
-msgstr ""
+msgstr "<p>Ähli agzalardan düzgünleri okamagy haýyş edýäris.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:75
 msgid "<p>We ask all members to read the site rules. Respect each other, avoid rudeness and spam. The administration reserves the right to remove materials that violate the rules.</p>"
-msgstr ""
+msgstr "<p>Ähli agzalardan saýtyň düzgünlerini okamagy haýyş edýäris. Biri-biriňize hormat goýuň, gödeklik etmäň we spam ibermäň. Dolandyryjylar düzgünleri bozýan materiallary aýyrmaga haklydyr.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:80
 msgid "Maintenance"
-msgstr ""
+msgstr "Tehniki hyzmat"
 
 #: modules/johncms/news/src/Install/Installer.php:81
 msgid "<p>The scheduled maintenance is complete.</p>"
-msgstr ""
+msgstr "<p>Meýilleşdirilen tehniki hyzmat tamamlandy.</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:82
 msgid "<p>The scheduled maintenance has been completed successfully. All site features are working normally. Thank you for your patience!</p>"
-msgstr ""
+msgstr "<p>Meýilleşdirilen tehniki hyzmat üstünlikli tamamlandy. Saýtyň ähli funksiýalary kadaly işleýär. Sabyr edeniňiz üçin sag boluň!</p>"
 
 #: modules/johncms/news/src/Install/Installer.php:103
 msgid "<p>Great news! Glad to see the site up and running.</p>"
-msgstr ""
+msgstr "<p>Ajaýyp habar! Saýtyň işleýändigine begenýärin.</p>"
 
 #: modules/johncms/news/templates/admin/settings.twig:41
 msgid "The settings are not saved: check the fields marked below."
-msgstr ""
+msgstr "Sazlamalar saklanmady. Aşakda bellenen meýdanlary barlaň."
 
 #: modules/johncms/news/templates/admin/settings.twig:50
 msgid "Home page settings"
-msgstr ""
+msgstr "Baş sahypanyň sazlamalary"
 
 #: modules/johncms/news/templates/admin/settings.twig:57
 msgid "Show on home page"
-msgstr ""
+msgstr "Baş sahypada görkez"
 
 #: modules/johncms/news/templates/admin/settings.twig:58
 msgid "The latest articles in a block of the home page."
-msgstr ""
+msgstr "Iň soňky makalalar baş sahypanyň bir böleginde görkezilýär."
 
 #: modules/johncms/news/templates/admin/settings.twig:63
 msgid "Quantity of news"
-msgstr ""
+msgstr "Habarlaryň sany"
 
 #: modules/johncms/news/templates/admin/settings.twig:66
 msgid "articles"
-msgstr ""
+msgstr "makala"
 
 #: modules/johncms/news/templates/admin/settings.twig:69
 msgid "From %d to %d"
-msgstr ""
+msgstr "%1$d bilen %2$d aralygynda"
 
 #: modules/johncms/news/templates/admin/settings.twig:72
 msgid "How many days to show?"
-msgstr ""
+msgstr "Näçe gün görkezmeli?"
 
 #: modules/johncms/news/templates/admin/settings.twig:75
 msgid "days"
-msgstr ""
+msgstr "gün"
 
 #: modules/johncms/news/templates/admin/settings.twig:78
 msgid "An article older than this leaves the block. 0 - always display."
-msgstr ""
+msgstr "Şu möhletden köne makala bu bölekden aýrylýar. Elmydama görkezmek üçin 0 ýazyň."
 
 #: modules/johncms/news/templates/admin/settings.twig:86
 msgid "The main page of the news"
-msgstr ""
+msgstr "Habarlaryň baş sahypasy"
 
 #: modules/johncms/news/templates/admin/settings.twig:89
 msgid "Module name"
-msgstr ""
+msgstr "Modulyň ady"
 
 #: modules/johncms/news/templates/admin/settings.twig:91
 msgid "Short description"
-msgstr ""
+msgstr "Gysga düşündiriş"
 
 #: modules/johncms/news/templates/admin/settings.twig:94
 msgid "Plain text of a sentence or two under the heading of the news on their main page."
-msgstr ""
+msgstr "Habarlaryň baş sahypasynda sözbaşynyň aşagynda ýerleşýän bir ýa-da iki sözlemden ybarat ýönekeý tekst."
 
 #: modules/johncms/news/templates/admin/settings.twig:96
 #: modules/johncms/news/templates/admin/settings.twig:110
 #: modules/johncms/news/templates/admin/settings.twig:124
 msgid "Keywords"
-msgstr ""
+msgstr "Açar sözler"
 
 #: modules/johncms/news/templates/admin/settings.twig:97
 #: modules/johncms/news/templates/admin/settings.twig:111
 #: modules/johncms/news/templates/admin/settings.twig:125
 msgid "Description"
-msgstr ""
+msgstr "Düşündiriş"
 
 #: modules/johncms/news/templates/admin/settings.twig:104
 msgid "Meta tag templates for sections"
-msgstr ""
+msgstr "Bölümleriň meta bellikleriniň şablonlary"
 
 #: modules/johncms/news/templates/admin/settings.twig:105
 msgid "%s is replaced with the name of the section"
-msgstr ""
+msgstr "%s ýerine bölümiň ady goýulýar"
 
 #: modules/johncms/news/templates/admin/settings.twig:108
 msgid "The title is always made of the template; the keywords and the description of it, where the section has none of its own."
-msgstr ""
+msgstr "Sahypanyň ady hemişe şablon boýunça döredilýär. Bölümiň öz açar sözleri ýa-da düşündirişi ýok bolsa, olar hem şablon boýunça döredilýär."
 
 #: modules/johncms/news/templates/admin/settings.twig:109
 #: modules/johncms/news/templates/admin/settings.twig:123
 msgid "Title"
-msgstr ""
+msgstr "Sözbaşy"
 
 #: modules/johncms/news/templates/admin/settings.twig:118
 msgid "Meta tag templates for articles"
-msgstr ""
+msgstr "Makalalaryň meta bellikleriniň şablonlary"
 
 #: modules/johncms/news/templates/admin/settings.twig:119
 msgid "%s is replaced with the name of the article"
-msgstr ""
+msgstr "%s ýerine makalanyň ady goýulýar"
 
 #: modules/johncms/news/templates/admin/settings.twig:122
 msgid "Used where the article has no title, keywords or description of its own."
-msgstr ""
+msgstr "Makalanyň öz ady, açar sözleri ýa-da düşündirişi ýok bolsa ulanylýar."
 
 #: modules/johncms/news/templates/homepage/latest.twig:3
 #: modules/johncms/news/templates/public/index.twig:61
 #: modules/johncms/news/templates/public/search.twig:32
 msgid "All news"
-msgstr ""
+msgstr "Ähli habarlar"
 
 #: modules/johncms/news/templates/homepage/latest.twig:13
 #: modules/johncms/news/templates/public/components/article-row.twig:24
 #: modules/johncms/news/templates/public/components/comments-stat.twig:7
 msgid "Comments"
-msgstr ""
+msgstr "Teswirler"
 
 #: modules/johncms/news/templates/homepage/latest.twig:17
 #: modules/johncms/news/templates/homepage/latest.twig:20
@@ -357,7 +357,7 @@ msgstr ""
 #: modules/johncms/news/templates/public/components/side-list.twig:16
 #: modules/johncms/news/templates/public/components/side-list.twig:18
 msgid "Views"
-msgstr ""
+msgstr "Görülme sany"
 
 #: modules/johncms/news/templates/homepage/latest.twig:22
 #: modules/johncms/news/templates/homepage/latest.twig:25
@@ -365,106 +365,106 @@ msgstr ""
 #: modules/johncms/news/templates/public/components/article-row.twig:16
 #: modules/johncms/news/templates/public/components/article-row.twig:18
 msgid "Rating"
-msgstr ""
+msgstr "Reýting"
 
 #: modules/johncms/news/templates/homepage/latest.twig:32
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "No news yet"
-msgstr ""
+msgstr "Entek habar ýok"
 
 #: modules/johncms/news/templates/homepage/latest.twig:33
 #: modules/johncms/news/templates/public/index.twig:69
 msgid "Published news will appear here."
-msgstr ""
+msgstr "Çap edilen habarlar şu ýerde peýda bolar."
 
 #: modules/johncms/news/templates/public/article.twig:18
 msgid "published %s"
-msgstr ""
+msgstr "çap edilen wagty: %s"
 
 #: modules/johncms/news/templates/public/article.twig:19
 msgid "%s view"
 msgid_plural "%s views"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%s gezek görüldi"
+msgstr[1] "%s gezek görüldi"
 
 #: modules/johncms/news/templates/public/article.twig:36
 msgid "Tags:"
-msgstr ""
+msgstr "Bellikler:"
 
 #: modules/johncms/news/templates/public/article.twig:41
 msgid "Edit"
-msgstr ""
+msgstr "Üýtget"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Like"
-msgstr ""
+msgstr "Haladym"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Dislike"
-msgstr ""
+msgstr "Halamadym"
 
 #: modules/johncms/news/templates/public/article.twig:58
 msgid "Loading..."
-msgstr ""
+msgstr "Ýüklenýär..."
 
 #: modules/johncms/news/templates/public/article.twig:78
 msgid "Author"
-msgstr ""
+msgstr "Awtor"
 
 #: modules/johncms/news/templates/public/article.twig:97
 msgid "On the site since"
-msgstr ""
+msgstr "Saýta goşulan wagty"
 
 #: modules/johncms/news/templates/public/article.twig:109
 msgid "Read also"
-msgstr ""
+msgstr "Şulary hem okaň"
 
 #: modules/johncms/news/templates/public/article.twig:115
 msgid "Popular"
-msgstr ""
+msgstr "Meşhur"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:8
 msgid "Publications"
-msgstr ""
+msgstr "Neşirler"
 
 #: modules/johncms/news/templates/public/components/section-card.twig:13
 msgid "updated %s"
-msgstr ""
+msgstr "täzelenen wagty: %s"
 
 #: modules/johncms/news/templates/public/index.twig:20
 msgid "%d section"
 msgid_plural "%d sections"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d bölüm"
+msgstr[1] "%d bölüm"
 
 #: modules/johncms/news/templates/public/index.twig:22
 #: modules/johncms/news/templates/public/search.twig:22
 msgid "%d publication"
 msgid_plural "%d publications"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d neşir"
+msgstr[1] "%d neşir"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Subsections"
-msgstr ""
+msgstr "Içki bölümler"
 
 #: modules/johncms/news/templates/public/index.twig:32
 msgid "Sections"
-msgstr ""
+msgstr "Bölümler"
 
 #: modules/johncms/news/templates/public/index.twig:47
 msgid "Search news…"
-msgstr ""
+msgstr "Habarlary gözle…"
 
 #: modules/johncms/news/templates/public/index.twig:52
 msgid "Admin panel"
-msgstr ""
+msgstr "Dolandyryş paneli"
 
 #: modules/johncms/news/templates/public/index.twig:61
 msgid "Section news"
-msgstr ""
+msgstr "Bölümiň habarlary"
 
 #: modules/johncms/news/templates/public/search.twig:48
 msgid "The search didn't yield any results."
-msgstr ""
+msgstr "Gözlegiň netijesi ýok."
 

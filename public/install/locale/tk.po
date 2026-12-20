@@ -16,87 +16,87 @@ msgstr ""
 #: public/install/index.php:95
 #: public/install/steps/step_1.php:24
 msgid "Preparing for installation"
-msgstr ""
+msgstr "Gurnamaga taýýarlyk"
 
 #: public/install/index.php:100
 #: public/install/steps/step_2.php:21
 msgid "Checking parameters"
-msgstr ""
+msgstr "Parametrleri barlamak"
 
 #: public/install/index.php:105
 #: public/install/steps/step_3.php:24
 msgid "Database"
-msgstr ""
+msgstr "Maglumatlar binýady"
 
 #: public/install/index.php:110
 #: public/install/steps/step_4.php:40
 msgid "Setting"
-msgstr ""
+msgstr "Sazlamak"
 
 #: public/install/index.php:115
 msgid "Completion"
-msgstr ""
+msgstr "Tamamlamak"
 
 #: public/install/steps/step_1.php:24
 msgid "Welcome to JohnCMS installation wizard"
-msgstr ""
+msgstr "JohnCMS gurnaýjysyna hoş geldiňiz"
 
 #: public/install/steps/step_3.php:129
 msgid "Correct work of JohnCMS is not guaranteed on your version of mysql server.<br>You can ignore this warning at your own risk."
-msgstr ""
+msgstr "MySQL serweriňiziň wersiýasynda JohnCMS-iň dogry işlemegi kepillendirilmeýär.<br>Isleseňiz, bu duýduryşa garamazdan, öz jogapkärçiligiňiz bilen dowam edip bilersiňiz."
 
 #: public/install/steps/step_3.php:131
 #, php-format
 msgid "Server name: <b>%s</b>. <br>Your mysql server version is <b>%s</b>. But <b>%s</b> is required."
-msgstr ""
+msgstr "Serweriň ady: <b>%s</b>. <br>MySQL serweriňiziň wersiýasy: <b>%s</b>. Talap edilýän wersiýa: <b>%s</b>."
 
 #: public/install/steps/step_3.php:142
 msgid "The system requires a properly configured <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a>."
-msgstr ""
+msgstr "Ulgam dogry sazlanan <a href='https://www.php.net/manual/en/intro.mysqlnd.php' target='_blank'>MySQL Native Driver (mysqlnd)</a> draýwerini talap edýär."
 
 #: public/install/steps/step_3.php:143
 msgid "Please contact your hosting provider's technical support to resolve this issue."
-msgstr ""
+msgstr "Bu meseläni çözmek üçin hosting üpjün edijiňiziň tehniki goldaw gullugyna ýüz tutuň."
 
 #: public/install/steps/step_3.php:147
 msgid "ERROR: Can't write database.local.php"
-msgstr ""
+msgstr "ÝALŇYŞLYK: database.local.php faýlyna ýazyp bolmady"
 
 #: public/install/steps/step_3.php:153
 msgid "Invalid database host name"
-msgstr ""
+msgstr "Maglumatlar binýadynyň serweriniň ady nädogry"
 
 #: public/install/steps/step_3.php:155
 msgid "Invalid database user or password"
-msgstr ""
+msgstr "Maglumatlar binýadynyň ulanyjy ady ýa-da paroly nädogry"
 
 #: public/install/steps/step_3.php:157
 msgid "Database does not exist"
-msgstr ""
+msgstr "Maglumatlar binýady ýok"
 
 #: public/install/steps/step_4.php:66
 msgid "The login needs at least one letter or digit"
-msgstr ""
+msgstr "Ulanyjy adynda azyndan bir harp ýa-da san bolmaly"
 
 #: public/install/steps/step_4.php:204
 msgid "ERROR: Can't write system.local.php"
-msgstr ""
+msgstr "ÝALŇYŞLYK: system.local.php faýlyna ýazyp bolmady"
 
 #: public/install/steps/step_5.php:14
 msgid "Complete the installation"
-msgstr ""
+msgstr "Gurnamany tamamlaň"
 
 #: public/install/templates/step-1.twig:12
 msgid "During the installation process, a basic check of the hosting will be performed for compliance with the CMS requirements."
-msgstr ""
+msgstr "Gurnama wagtynda hosting hyzmatynyň CMS-iň esasy talaplaryna laýyk gelýändigi barlanar."
 
 #: public/install/templates/step-1.twig:13
 msgid "If errors occurred during the installation stage and you do not know how to solve them, you can ask for help on <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">our forum.</a>"
-msgstr ""
+msgstr "Gurnama wagtynda näsazlyk ýüze çyksa we ony nädip çözmelidigini bilmeseňiz, <a href=\"https://johncms.com/forum/\" class=\"text-underline\" rel=\"nofollow\" target=\"_blank\">forumymyzda kömek sorap bilersiňiz.</a>"
 
 #: public/install/templates/step-1.twig:17
 msgid "Choose language"
-msgstr ""
+msgstr "Dili saýlaň"
 
 #: public/install/templates/step-1.twig:35
 #: public/install/templates/step-2.twig:46
@@ -104,105 +104,105 @@ msgstr ""
 #: public/install/templates/step-3.twig:59
 #: public/install/templates/step-4.twig:60
 msgid "Continue"
-msgstr ""
+msgstr "Dowam et"
 
 #: public/install/templates/step-2.twig:10
 msgid "Checking extensions"
-msgstr ""
+msgstr "Giňeltmeleri barlamak"
 
 #: public/install/templates/step-2.twig:29
 msgid "Permissions check (chmod)"
-msgstr ""
+msgstr "Rugsatlary barlamak (chmod)"
 
 #: public/install/templates/step-2.twig:31
 msgid "Everything is good"
-msgstr ""
+msgstr "Barlag üstünlikli geçdi"
 
 #: public/install/templates/step-2.twig:34
 msgid "For the specified directories, you must set the permissions to allow writing (777)."
-msgstr ""
+msgstr "Görkezilen bukjalar üçin ýazmaga rugsat berýän (777) hukuklary belläň."
 
 #: public/install/templates/step-3.twig:9
 msgid "Database connection settings"
-msgstr ""
+msgstr "Maglumatlar binýadyna birikmegiň sazlamalary"
 
 #: public/install/templates/step-3.twig:24
 msgid "DB Host"
-msgstr ""
+msgstr "Maglumatlar binýadynyň serweri"
 
 #: public/install/templates/step-3.twig:30
 msgid "Port"
-msgstr ""
+msgstr "Port"
 
 #: public/install/templates/step-3.twig:38
 msgid "DB Name"
-msgstr ""
+msgstr "Maglumatlar binýadynyň ady"
 
 #: public/install/templates/step-3.twig:44
 msgid "DB User"
-msgstr ""
+msgstr "Maglumatlar binýadynyň ulanyjy ady"
 
 #: public/install/templates/step-3.twig:50
 msgid "DB Password"
-msgstr ""
+msgstr "Maglumatlar binýadynyň paroly"
 
 #: public/install/templates/step-3.twig:59
 msgid "Continue anyway"
-msgstr ""
+msgstr "Şonda-da dowam et"
 
 #: public/install/templates/step-4.twig:16
 msgid "Website settings"
-msgstr ""
+msgstr "Saýtyň sazlamalary"
 
 #: public/install/templates/step-4.twig:19
 msgid "Site address"
-msgstr ""
+msgstr "Saýtyň salgysy"
 
 #: public/install/templates/step-4.twig:25
 msgid "E-mail"
-msgstr ""
+msgstr "Elektron poçta"
 
 #: public/install/templates/step-4.twig:33
 msgid "Administrator data"
-msgstr ""
+msgstr "Dolandyryjynyň maglumatlary"
 
 #: public/install/templates/step-4.twig:36
 msgid "Admin login"
-msgstr ""
+msgstr "Dolandyryjynyň ulanyjy ady"
 
 #: public/install/templates/step-4.twig:42
 msgid "Admin password"
-msgstr ""
+msgstr "Dolandyryjynyň paroly"
 
 #: public/install/templates/step-4.twig:51
 msgid "Additionally"
-msgstr ""
+msgstr "Goşmaça"
 
 #: public/install/templates/step-4.twig:54
 msgid "Install demo data"
-msgstr ""
+msgstr "Nusga maglumatlaryny gurna"
 
 #: public/install/templates/step-5.twig:13
 msgid "Congratulations!"
-msgstr ""
+msgstr "Gutlaýarys!"
 
 #: public/install/templates/step-5.twig:14
 msgid "JohnCMS %s installation completed successfully."
-msgstr ""
+msgstr "JohnCMS %s üstünlikli gurnaldy."
 
 #: public/install/templates/step-5.twig:18
 msgid "The installer is no longer needed: we recommend deleting the <b>public/install/</b> folder. The control panel reminds you while it is there."
-msgstr ""
+msgstr "Gurnaýjy indi gerek däl: <b>public/install/</b> bukjasyny pozmagy maslahat berýäris. Bukja pozulýança, dolandyryş panelinde ýatlatma görkeziler."
 
 #: public/install/templates/step-5.twig:22
 msgid "If you need help, you can visit <a href=\"https://johncms.com/forum/\" class=\"text-underline\">our forum</a>."
-msgstr ""
+msgstr "Kömek gerek bolsa, <a href=\"https://johncms.com/forum/\" class=\"text-underline\">forumymyza</a> girip bilersiňiz."
 
 #: public/install/templates/step-5.twig:23
 msgid "Also, if necessary, you can familiarize yourself with %sthe documentation%s"
-msgstr ""
+msgstr "Zerur bolsa, %sresminamalar bilen%s hem tanşyp bilersiňiz"
 
 #: public/install/templates/step-5.twig:26
 msgid "Go to website"
-msgstr ""
+msgstr "Saýta geç"
 

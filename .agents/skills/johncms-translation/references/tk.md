@@ -26,6 +26,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | edit | üýtget | |
 | field | meýdan | |
 | file | faýl | |
+| file storage | ammar | uploaded files |
 | folder | bukja | |
 | guest | myhman | |
 | guestbook | myhmanlar kitaby | |
@@ -42,6 +43,7 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | poll | ses beriş | the forum |
 | post (noun) | habar | the forum, where the source also says `message` |
 | reaction | reaksiýa | |
+| record | ýazgy | a collection item or an entry in a log |
 | registration | hasaba alyş | |
 | remove | aýyrmak | take out of a list or off the site |
 | role | rol | |
@@ -53,8 +55,10 @@ These terms have not been reviewed by a native speaker. Check them against the c
 | sign out | çykmak | |
 | smilies | smaýlikler | |
 | staff | topar | |
+| tag | bellik | a content label used for filtering |
 | theme | bezeg | the look of the site; `tema` is a topic |
 | time | dowamlylyk | how long something took, not a time of day |
+| time | wagt | time of day or timestamp in the sign-in log |
 | topic | tema | the forum |
 | upload | ýüklemek | |
 | user | ulanyjy | |

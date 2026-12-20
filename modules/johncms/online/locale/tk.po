@@ -17,7 +17,7 @@ msgstr ""
 #: modules/johncms/online/src/Application/FiltersBuilder.php:25
 #: modules/johncms/online/templates/homepage/users.twig:9
 msgid "Guests"
-msgstr ""
+msgstr "Myhmanlar"
 
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:30
 #: modules/johncms/online/src/Application/Controllers/GuestController.php:41
@@ -30,127 +30,127 @@ msgstr ""
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:27
 #: modules/johncms/online/templates/public/components/filters.twig:2
 msgid "Online"
-msgstr ""
+msgstr "Onlaýn"
 
 #: modules/johncms/online/src/Application/Controllers/HistoryController.php:31
 #: modules/johncms/online/src/Application/FiltersBuilder.php:21
 msgid "History"
-msgstr ""
+msgstr "Sapar taryhy"
 
 #: modules/johncms/online/src/Application/Controllers/IndexController.php:31
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Who is online?"
-msgstr ""
+msgstr "Kim onlaýn?"
 
 #: modules/johncms/online/src/Application/Controllers/IpController.php:29
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:36
 #: modules/johncms/online/src/Application/FiltersBuilder.php:26
 msgid "IP Activity"
-msgstr ""
+msgstr "IP boýunça işjeňlik"
 
 #: modules/johncms/online/src/Application/Controllers/IpDetailsController.php:35
 #: modules/johncms/online/templates/public/ip.twig:28
 #: modules/johncms/online/templates/public/layout.twig:31
 msgid "IP details"
-msgstr ""
+msgstr "IP salgysy barada maglumat"
 
 #: modules/johncms/online/src/Application/FiltersBuilder.php:20
 #: modules/johncms/online/templates/homepage/users.twig:8
 msgid "Users"
-msgstr ""
+msgstr "Ulanyjylar"
 
 #: modules/johncms/online/src/Application/Middlewares/OnlineAdminMiddleware.php:29
 msgid "Access denied"
-msgstr ""
+msgstr "Girmäge rugsat ýok"
 
 #: modules/johncms/online/src/Application/UseCases/GetOnlineGuestsUseCase.php:36
 msgid "Guest"
-msgstr ""
+msgstr "Myhman"
 
 #: modules/johncms/online/templates/homepage/users.twig:3
 msgid "Full list"
-msgstr ""
+msgstr "Doly sanaw"
 
 #: modules/johncms/online/templates/homepage/users.twig:22
 msgid "No members online"
-msgstr ""
+msgstr "Onlaýn ulanyjy ýok"
 
 #: modules/johncms/online/templates/homepage/users.twig:23
 msgid "Members currently browsing the site will appear here."
-msgstr ""
+msgstr "Häzir saýtda gezip ýören ulanyjylar şu ýerde görkeziler."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:15
 msgid "Copy IP"
-msgstr ""
+msgstr "IP salgysyny göçür"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:70
 msgid "Whois lookup is unavailable. Try again later."
-msgstr ""
+msgstr "Whois gözlegi elýeterli däl. Soňrak gaýtadan synanyşyň."
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:82
 msgid "User-Agents for this IP in the last 5 minutes"
-msgstr ""
+msgstr "Soňky 5 minutda bu IP salgysyndan alnan User-Agent maglumatlary"
 
 #: modules/johncms/online/templates/public/components/ip-details.twig:96
 msgid "No User-Agents recorded in the last 5 minutes."
-msgstr ""
+msgstr "Soňky 5 minutda User-Agent maglumatlary hasaba alynmady."
 
 #: modules/johncms/online/templates/public/components/user-row.twig:3
 msgid "Last visit"
-msgstr ""
+msgstr "Soňky sapar"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:4
 msgid "Page changes"
-msgstr ""
+msgstr "Sahypa geçişleri"
 
 #: modules/johncms/online/templates/public/components/user-row.twig:5
 msgid "Last active %s s ago"
-msgstr ""
+msgstr "Soňky işjeňlik: %s sekunt öň"
 
 #: modules/johncms/online/templates/public/ip.twig:10
 msgid "Page requests and distinct User-Agents over the last 5 minutes."
-msgstr ""
+msgstr "Soňky 5 minutdaky sahypa islegleri we dürli User-Agent maglumatlary."
 
 #: modules/johncms/online/templates/public/ip.twig:20
 msgid "%s request / 5 min"
 msgid_plural "%s requests / 5 min"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "5 minutda %s isleg"
+msgstr[1] "5 minutda %s isleg"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "Different request UA in 5 min: %s"
-msgstr ""
+msgstr "5 minutda dürli User-Agent bahalarynyň sany: %s"
 
 #: modules/johncms/online/templates/public/ip.twig:23
 msgid "%s UA / 5 min"
-msgstr ""
+msgstr "5 minutda %s User-Agent"
 
 #: modules/johncms/online/templates/public/ip.twig:36
 #: modules/johncms/online/templates/public/users.twig:28
 msgid "List is empty"
-msgstr ""
+msgstr "Sanaw boş"
 
 #: modules/johncms/online/templates/public/layout.twig:15
 msgid "Total"
-msgstr ""
+msgstr "Jemi"
 
 #: modules/johncms/online/templates/public/layout.twig:46
 msgid "Could not load IP details."
-msgstr ""
+msgstr "IP salgysy baradaky maglumatlary ýükläp bolmady."
 
 #: modules/johncms/online/templates/public/layout.twig:47
 msgid "Open IP details page"
-msgstr ""
+msgstr "IP salgysy baradaky maglumatlaryň sahypasyny aç"
 
 #: modules/johncms/online/templates/public/users.twig:11
 msgid "Users who visited in the last two days and are no longer online."
-msgstr ""
+msgstr "Soňky iki günde saýta giren we häzir onlaýn bolmadyk ulanyjylar."
 
 #: modules/johncms/online/templates/public/users.twig:13
 msgid "Guest sessions active in the last 5 minutes."
-msgstr ""
+msgstr "Soňky 5 minutda işjeň bolan myhman sessiýalary."
 
 #: modules/johncms/online/templates/public/users.twig:15
 msgid "Registered users active in the last 5 minutes."
-msgstr ""
+msgstr "Soňky 5 minutda işjeň bolan hasaba alnan ulanyjylar."
 

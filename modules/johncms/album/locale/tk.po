@@ -19,7 +19,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:39
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:26
 msgid "Photo albums"
-msgstr ""
+msgstr "Surat albomlary"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:75
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:89
@@ -28,7 +28,7 @@ msgstr ""
 #: modules/johncms/album/templates/public/edit-photo.twig:6
 #: modules/johncms/album/templates/public/move-photo.twig:10
 msgid "Photo"
-msgstr ""
+msgstr "Surat"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:83
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:32
@@ -48,7 +48,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:34
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:52
 msgid "Albums"
-msgstr ""
+msgstr "Albomlar"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:85
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
@@ -61,7 +61,7 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "Your albums"
-msgstr ""
+msgstr "Albomlaryňyz"
 
 #: modules/johncms/album/src/Application/Comments/AlbumCommentSubject.php:85
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:33
@@ -73,100 +73,100 @@ msgstr ""
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:77
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:86
 msgid "User albums"
-msgstr ""
+msgstr "Ulanyjynyň albomlary"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:43
 msgid "Photos moved"
-msgstr ""
+msgstr "Göçürilen suratlar"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:44
 msgid "Previews used in place of originals"
-msgstr ""
+msgstr "Asyl nusganyň ýerine ulanylan kiçi suratlar"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:45
 msgid "Photos without files"
-msgstr ""
+msgstr "Faýly bolmadyk suratlar"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:46
 msgid "File operations failed"
-msgstr ""
+msgstr "Faýl amallary şowsuz boldy"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:47
 msgid "Old copies removed"
-msgstr ""
+msgstr "Aýrylan köne nusgalar"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
 msgid "Unreferenced files deleted"
-msgstr ""
+msgstr "Pozulan ulanylmaýan faýllar"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:50
 msgid "Unreferenced files found"
-msgstr ""
+msgstr "Tapylan ulanylmaýan faýllar"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
 msgid "Move album photos to private storage"
-msgstr ""
+msgstr "Albom suratlaryny şahsy ammara geçir"
 
 #: modules/johncms/album/src/Application/Console/MigrateAlbumFilesCommand.php:25
 msgid "Moves the photos and removes old public copies that are no longer referenced."
-msgstr ""
+msgstr "Suratlary geçirýär we indi hiç ýerde ulanylmaýan köne açyk nusgalary aýyrýar."
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:46
 msgid "Too many attempts. Try again later."
-msgstr ""
+msgstr "Synanyşyk örän köp. Soňrak gaýtadan synanyşyň."
 
 #: modules/johncms/album/src/Application/Controllers/AlbumPasswordPage.php:47
 msgid "Incorrect Password"
-msgstr ""
+msgstr "Nädogry parol"
 
 #: modules/johncms/album/src/Application/Controllers/DeleteAlbumController.php:38
 msgid "Album deleted"
-msgstr ""
+msgstr "Albom pozuldy"
 
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:37
 msgid "Image successfully deleted"
-msgstr ""
+msgstr "Surat üstünlikli pozuldy"
 
 #: modules/johncms/album/src/Application/Controllers/DeletePhotoController.php:61
 msgid "Delete image"
-msgstr ""
+msgstr "Suraty poz"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
 msgid "Album successfully changed"
-msgstr ""
+msgstr "Albom üstünlikli üýtgedildi"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:88
 msgid "Album successfully created"
-msgstr ""
+msgstr "Albom üstünlikli döredildi"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 msgid "Edit Album"
-msgstr ""
+msgstr "Albomy üýtget"
 
 #: modules/johncms/album/src/Application/Controllers/EditAlbumController.php:188
 #: modules/johncms/album/templates/public/index.twig:36
 #: modules/johncms/album/templates/public/list.twig:8
 #: modules/johncms/album/templates/public/list.twig:11
 msgid "Create Album"
-msgstr ""
+msgstr "Albom döret"
 
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:52
 msgid "Image successfully changed"
-msgstr ""
+msgstr "Surat üstünlikli üýtgedildi"
 
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:59
 #: modules/johncms/album/src/Application/Controllers/EditPhotoController.php:101
 msgid "Edit image"
-msgstr ""
+msgstr "Suraty üýtget"
 
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:57
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:119
 msgid "Move image"
-msgstr ""
+msgstr "Suraty geçir"
 
 #: modules/johncms/album/src/Application/Controllers/MovePhotoController.php:95
 msgid "Image successfully moved to the selected album"
-msgstr ""
+msgstr "Surat saýlanan alboma geçirildi"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:35
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:56
@@ -177,316 +177,316 @@ msgstr ""
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:52
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:63
 msgid "Wrong data"
-msgstr ""
+msgstr "Nädogry maglumatlar"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:37
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:59
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:69
 msgid "Access denied"
-msgstr ""
+msgstr "Girmäge rugsat ýok"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:41
 msgid "The photo could not be copied to the profile."
-msgstr ""
+msgstr "Suraty profile göçürip bolmady."
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:44
 msgid "Photo added to the profile"
-msgstr ""
+msgstr "Surat profile goşuldy"
 
 #: modules/johncms/album/src/Application/Controllers/PhotoProfileController.php:52
 #: modules/johncms/album/templates/public/components/photo-actions.twig:6
 #: modules/johncms/album/templates/public/components/photo-actions.twig:9
 msgid "Add to Profile"
-msgstr ""
+msgstr "Profile goş"
 
 #: modules/johncms/album/src/Application/Controllers/ShowAlbumController.php:62
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:72
 msgid "Album List"
-msgstr ""
+msgstr "Albomlaryň sanawy"
 
 #: modules/johncms/album/src/Application/Controllers/ShowPhotoController.php:133
 #: modules/johncms/album/templates/public/components/profile-preview.twig:11
 msgid "View photo"
-msgstr ""
+msgstr "Surata seret"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:57
 msgid "An error occurred"
-msgstr ""
+msgstr "Ýalňyşlyk ýüze çykdy"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:64
 msgid "Image uploaded"
-msgstr ""
+msgstr "Surat ýüklendi"
 
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:74
 #: modules/johncms/album/src/Application/Controllers/UploadPhotoController.php:117
 msgid "Upload image"
-msgstr ""
+msgstr "Surat ýükle"
 
 #: modules/johncms/album/src/Application/Controllers/UserAlbumsController.php:83
 msgid "User albums:"
-msgstr ""
+msgstr "Ulanyjynyň albomlary:"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:33
 #: modules/johncms/album/src/Application/Services/AlbumFeedNavigation.php:34
 #: modules/johncms/album/templates/public/index.twig:45
 #: modules/johncms/album/templates/public/users.twig:6
 msgid "Album owners"
-msgstr ""
+msgstr "Albom eýeleri"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:56
 msgid "All"
-msgstr ""
+msgstr "Ählisi"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:57
 msgid "Guys"
-msgstr ""
+msgstr "Oglanlar"
 
 #: modules/johncms/album/src/Application/Controllers/UsersListController.php:58
 msgid "Girls"
-msgstr ""
+msgstr "Gyzlar"
 
 #: modules/johncms/album/src/Application/Controllers/VotePhotoController.php:38
 msgid "You cannot vote for this photo."
-msgstr ""
+msgstr "Bu surat üçin ses berip bilmersiňiz."
 
 #: modules/johncms/album/src/Application/Dashboard/AlbumMetricsProvider.php:25
 msgid "photos added today"
-msgstr ""
+msgstr "şu gün goşulan suratlar"
 
 #: modules/johncms/album/src/Application/Menu/AlbumMenuItemProvider.php:32
 msgid "Photo Albums"
-msgstr ""
+msgstr "Surat albomlary"
 
 #: modules/johncms/album/src/Application/Notifications/UnreadCommentsNotificationProvider.php:34
 msgid "Comments"
-msgstr ""
+msgstr "Teswirler"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:35
 msgid "Manage the albums and the photos of another account"
-msgstr ""
+msgstr "Başga hasabyň albomlaryny we suratlaryny dolandyrmak"
 
 #: modules/johncms/album/src/Application/Services/AlbumPermissions.php:42
 msgid "Read the comments of the photos while they are switched off"
-msgstr ""
+msgstr "Ýapyk wagty suratlaryň teswirlerini okamak"
 
 #: modules/johncms/album/src/Application/Services/AlbumProfileProvider.php:43
 #: modules/johncms/album/templates/public/index.twig:16
 #, php-format
 msgid "%d photo in public albums"
 msgid_plural "%d photos in public albums"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Açyk albomlarda %d surat"
+msgstr[1] "Açyk albomlarda %d surat"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:25
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:37
 msgid "Album photo storage"
-msgstr ""
+msgstr "Albomyň surat ammary"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:38
 #, php-format
 msgid "%d legacy photos, %d pending cleanups"
-msgstr ""
+msgstr "%d köne surat, arassalanmagyna garaşýan %d ýazgy"
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:42
 msgid "All existing files referenced by albums have left the public directory."
-msgstr ""
+msgstr "Albomlarda ulanylýan ähli bar bolan faýllar açyk bukjadan geçirildi."
 
 #: modules/johncms/album/src/Application/Services/AlbumStorageCheck.php:43
 msgid "Run the album file migration. Existing public photo URLs can still be opened."
-msgstr ""
+msgstr "Albom faýllaryny geçirmek amalyny işlediň. Suratlaryň öňki açyk URL salgylaryny henizem açyp bolýar."
 
 #: modules/johncms/album/src/Application/Services/PhotoPresenter.php:129
 #: modules/johncms/album/templates/public/components/photo-tile.twig:6
 #, php-format
 msgid "Photo from %s"
-msgstr ""
+msgstr "Albomdan surat: %s"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/templates/public/album-form.twig:12
 msgid "Title"
-msgstr ""
+msgstr "At"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:40
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 msgid "Invalid length"
-msgstr ""
+msgstr "Uzynlygy nädogry"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:45
 msgid "You have not entered password"
-msgstr ""
+msgstr "Paroly girizmediňiz"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:47
 #: modules/johncms/album/templates/public/album-form.twig:37
 #: modules/johncms/album/templates/public/enter-password.twig:24
 #: modules/johncms/album/templates/public/enter-password.twig:26
 msgid "Password"
-msgstr ""
+msgstr "Parol"
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:81
 #: modules/johncms/album/templates/public/list.twig:12
 #, php-format
 msgid "You can have up to %d albums."
-msgstr ""
+msgstr "Iň köp %d albom döredip bilersiňiz."
 
 #: modules/johncms/album/src/Application/UseCases/SaveAlbumUseCase.php:85
 msgid "The album already exists"
-msgstr ""
+msgstr "Albom eýýäm bar"
 
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:43
 msgid "The weight of the file exceeds"
-msgstr ""
+msgstr "Faýlyň ululygy rugsat berilýän çäkden geçýär"
 
 #: modules/johncms/album/src/Application/UseCases/UploadPhotoUseCase.php:87
 msgid "The photo could not be uploaded."
-msgstr ""
+msgstr "Suraty ýükläp bolmady."
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:43
 msgid "New photos"
-msgstr ""
+msgstr "Täze suratlar"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:44
 msgid "Recent comments"
-msgstr ""
+msgstr "Soňky teswirler"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:45
 msgid "Top Views"
-msgstr ""
+msgstr "Iň köp görülenler"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:46
 msgid "Top Downloads"
-msgstr ""
+msgstr "Iň köp ýüklenip alnanlar"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:47
 msgid "Top Comments"
-msgstr ""
+msgstr "Iň köp teswir ýazylanlar"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:48
 msgid "Top Votes"
-msgstr ""
+msgstr "Iň ýokary baha berlenler"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:49
 msgid "Top Worst"
-msgstr ""
+msgstr "Iň pes baha berlenler"
 
 #: modules/johncms/album/src/Domain/Enums/TopFilter.php:50
 msgid "Unread Comments"
-msgstr ""
+msgstr "Okalmadyk teswirler"
 
 #: modules/johncms/album/src/Install/Installer.php:57
 msgid "Nature"
-msgstr ""
+msgstr "Tebigat"
 
 #: modules/johncms/album/src/Install/Installer.php:58
 msgid "Landscapes and nature views"
-msgstr ""
+msgstr "Peýzažlar we tebigatyň görnüşleri"
 
 #: modules/johncms/album/src/Install/Installer.php:62
 msgid "A mountain lake surrounded by peaks"
-msgstr ""
+msgstr "Depeler bilen gurşalan dag köli"
 
 #: modules/johncms/album/src/Install/Installer.php:63
 msgid "A tiny bird chick in the grass"
-msgstr ""
+msgstr "Ot-çöpleriň arasynda kiçijik guş jüýjesi"
 
 #: modules/johncms/album/src/Install/Installer.php:69
 msgid "Animals"
-msgstr ""
+msgstr "Haýwanlar"
 
 #: modules/johncms/album/src/Install/Installer.php:70
 msgid "Photos of animals and insects"
-msgstr ""
+msgstr "Haýwanlaryň we mör-möjekleriň suratlary"
 
 #: modules/johncms/album/src/Install/Installer.php:74
 msgid "A bright rooster in close-up"
-msgstr ""
+msgstr "Reňkli horazyň ýakyndan alnan suraty"
 
 #: modules/johncms/album/src/Install/Installer.php:75
 msgid "A red squirrel on a tree branch"
-msgstr ""
+msgstr "Agajyň şahasyndaky gyzyl belka"
 
 #: modules/johncms/album/src/Install/Installer.php:81
 msgid "My photos"
-msgstr ""
+msgstr "Suratlarym"
 
 #: modules/johncms/album/src/Install/Installer.php:82
 msgid "A personal collection of favorite shots"
-msgstr ""
+msgstr "Halaýan suratlarymyň şahsy ýygyndysy"
 
 #: modules/johncms/album/src/Install/Installer.php:86
 msgid "A butterfly on a flower"
-msgstr ""
+msgstr "Güldäki kebelek"
 
 #: modules/johncms/album/src/Install/Installer.php:87
 msgid "A grasshopper on a plant"
-msgstr ""
+msgstr "Ösümligiň üstündäki çekirtge"
 
 #: modules/johncms/album/src/Install/Installer.php:93
 msgid "Private album"
-msgstr ""
+msgstr "Şahsy albom"
 
 #: modules/johncms/album/src/Install/Installer.php:94
 msgid "A private album visible to its owner only"
-msgstr ""
+msgstr "Diňe eýesine görünýän şahsy albom"
 
 #: modules/johncms/album/src/Install/Installer.php:98
 msgid "A shot from a private album"
-msgstr ""
+msgstr "Şahsy albomdan surat"
 
 #: modules/johncms/album/src/Install/Installer.php:104
 msgid "Password-protected album"
-msgstr ""
+msgstr "Parol bilen goralýan albom"
 
 #: modules/johncms/album/src/Install/Installer.php:105
 msgid "An album protected by a password (password: demo)"
-msgstr ""
+msgstr "Parol bilen goralýan albom (parol: demo)"
 
 #: modules/johncms/album/src/Install/Installer.php:109
 msgid "A password-protected photo"
-msgstr ""
+msgstr "Parol bilen goralýan surat"
 
 #: modules/johncms/album/src/Install/Installer.php:203
 msgid "A beautiful lake, such an atmospheric shot!"
-msgstr ""
+msgstr "Nähili owadan köl, surat onuň gözelligini gowy görkezýär!"
 
 #: modules/johncms/album/src/Install/Installer.php:204
 msgid "I would love to visit this place."
-msgstr ""
+msgstr "Bu ýere baryp görmek islärdim."
 
 #: modules/johncms/album/src/Install/Installer.php:205
 msgid "Great shot of the squirrel!"
-msgstr ""
+msgstr "Belkanyň suraty ajaýyp düşüpdir!"
 
 #: modules/johncms/album/src/Install/Installer.php:206
 msgid "A lovely butterfly."
-msgstr ""
+msgstr "Şeýle owadan kebelek."
 
 #: modules/johncms/album/templates/public/add-photo.twig:7
 msgid "Choose file"
-msgstr ""
+msgstr "Faýl saýla"
 
 #: modules/johncms/album/templates/public/add-photo.twig:16
 msgid "Drop a photo here or choose a file"
-msgstr ""
+msgstr "Suraty şu ýere süýşüriň ýa-da faýl saýlaň"
 
 #: modules/johncms/album/templates/public/add-photo.twig:20
 msgid "JPG, PNG or GIF. Maximum file size: %d KB."
-msgstr ""
+msgstr "JPG, PNG ýa-da GIF. Faýlyň iň uly göwrümi: %d KB."
 
 #: modules/johncms/album/templates/public/add-photo.twig:26
 #: modules/johncms/album/templates/public/album-form.twig:16
 #: modules/johncms/album/templates/public/edit-photo.twig:8
 msgid "Description"
-msgstr ""
+msgstr "Düşündiriş"
 
 #: modules/johncms/album/templates/public/add-photo.twig:29
 #: modules/johncms/album/templates/public/edit-photo.twig:11
 msgid "Up to %d characters."
-msgstr ""
+msgstr "Iň köp %d nyşan."
 
 #: modules/johncms/album/templates/public/add-photo.twig:32
 #: modules/johncms/album/templates/public/show.twig:8
 msgid "Add image"
-msgstr ""
+msgstr "Surat goş"
 
 #: modules/johncms/album/templates/public/add-photo.twig:33
 #: modules/johncms/album/templates/public/album-form.twig:50
@@ -494,96 +494,96 @@ msgstr ""
 #: modules/johncms/album/templates/public/move-photo.twig:21
 #: modules/johncms/album/templates/public/move-photo.twig:27
 msgid "Cancel"
-msgstr ""
+msgstr "Ýatyr"
 
 #: modules/johncms/album/templates/public/album-form.twig:20
 msgid "Access"
-msgstr ""
+msgstr "Giriş rugsady"
 
 #: modules/johncms/album/templates/public/album-form.twig:23
 msgid "Everyone"
-msgstr ""
+msgstr "Hemmeler"
 
 #: modules/johncms/album/templates/public/album-form.twig:23
 msgid "Every visitor of the site sees the photos."
-msgstr ""
+msgstr "Suratlar saýtyň islendik myhmanyna görünýär."
 
 #: modules/johncms/album/templates/public/album-form.twig:24
 #: modules/johncms/album/templates/public/components/access-label.twig:4
 msgid "With Password"
-msgstr ""
+msgstr "Parol bilen"
 
 #: modules/johncms/album/templates/public/album-form.twig:24
 msgid "Only those you tell the password to."
-msgstr ""
+msgstr "Diňe paroly beren adamlaryňyz görüp biler."
 
 #: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only for me"
-msgstr ""
+msgstr "Diňe meniň üçin"
 
 #: modules/johncms/album/templates/public/album-form.twig:25
 msgid "Only you and the moderators."
-msgstr ""
+msgstr "Diňe siz we moderatorlar görüp bilersiňiz."
 
 #: modules/johncms/album/templates/public/album-form.twig:42
 msgid "Leave blank to keep the current password."
-msgstr ""
+msgstr "Häzirki paroly saklamak üçin boş goýuň."
 
 #: modules/johncms/album/templates/public/album-form.twig:44
 msgid "Enter a password for a password-protected album."
-msgstr ""
+msgstr "Albom parol bilen goralýan bolsa, parol giriziň."
 
 #: modules/johncms/album/templates/public/album-form.twig:49
 #: modules/johncms/album/templates/public/edit-photo.twig:14
 msgid "Save"
-msgstr ""
+msgstr "Sakla"
 
 #: modules/johncms/album/templates/public/components/access-label.twig:8
 msgid "Private"
-msgstr ""
+msgstr "Şahsy"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:4
 #: modules/johncms/album/templates/public/components/photo-actions.twig:15
 msgid "Edit"
-msgstr ""
+msgstr "Üýtget"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:6
 msgid "Earlier"
-msgstr ""
+msgstr "Öňki"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:6
 msgid "Later"
-msgstr ""
+msgstr "Soňky"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:17
 msgid "Delete this album and its %d photos, including votes and comments?"
-msgstr ""
+msgstr "Bu albomy we ondaky %d suraty sesler hem-de teswirler bilen bile pozmalymy?"
 
 #: modules/johncms/album/templates/public/components/album-actions.twig:18
 #: modules/johncms/album/templates/public/components/album-actions.twig:21
 #: modules/johncms/album/templates/public/components/photo-actions.twig:22
 #: modules/johncms/album/templates/public/components/photo-actions.twig:25
 msgid "Delete"
-msgstr ""
+msgstr "Poz"
 
 #: modules/johncms/album/templates/public/components/filters.twig:2
 msgid "Photo collections"
-msgstr ""
+msgstr "Surat ýygyndylary"
 
 #: modules/johncms/album/templates/public/components/filters.twig:8
 msgid "+%d over 3 days"
-msgstr ""
+msgstr "3 günde +%d"
 
 #: modules/johncms/album/templates/public/components/owner.twig:17
 msgid "No public photos"
-msgstr ""
+msgstr "Açyk surat ýok"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:20
 msgid "%d album"
 msgid_plural "%d albums"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d albom"
+msgstr[1] "%d albom"
 
 #: modules/johncms/album/templates/public/components/owner.twig:29
 #: modules/johncms/album/templates/public/list.twig:22
@@ -591,138 +591,138 @@ msgstr[1] ""
 #: modules/johncms/album/templates/public/show.twig:30
 msgid "%d photo"
 msgid_plural "%d photos"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d surat"
+msgstr[1] "%d surat"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:5
 msgid "This will create a separate copy visible according to your profile settings."
-msgstr ""
+msgstr "Aýratyn nusga dörediler. Onuň kime görünjekdigini profiliňiziň sazlamalary kesgitleýär."
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:18
 #: modules/johncms/album/templates/public/move-photo.twig:20
 msgid "Move"
-msgstr ""
+msgstr "Geçir"
 
 #: modules/johncms/album/templates/public/components/photo-actions.twig:21
 msgid "Are you sure you want to delete this image?"
-msgstr ""
+msgstr "Bu suraty pozmak isleýärsiňizmi?"
 
 #: modules/johncms/album/templates/public/components/profile-preview.twig:16
 msgid "%d more photo"
 msgid_plural "%d more photos"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ýene %d surat"
+msgstr[1] "Ýene %d surat"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:9
 msgid "Like"
-msgstr ""
+msgstr "Haladym"
 
 #: modules/johncms/album/templates/public/components/vote-buttons.twig:10
 msgid "Dislike"
-msgstr ""
+msgstr "Halamadym"
 
 #: modules/johncms/album/templates/public/enter-password.twig:18
 msgid "Albums of %s"
-msgstr ""
+msgstr "Albomlaryň eýesi: %s"
 
 #: modules/johncms/album/templates/public/enter-password.twig:20
 msgid "The owner has protected this album with a password. Enter it to see the photos."
-msgstr ""
+msgstr "Eýesi bu albomy parol bilen gorady. Suratlary görmek üçin paroly giriziň."
 
 #: modules/johncms/album/templates/public/enter-password.twig:32
 msgid "Open the album"
-msgstr ""
+msgstr "Albomy aç"
 
 #: modules/johncms/album/templates/public/index.twig:7
 msgid "My Albums"
-msgstr ""
+msgstr "Albomlarym"
 
 #: modules/johncms/album/templates/public/index.twig:14
 msgid "%d public album"
 msgid_plural "%d public albums"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%d açyk albom"
+msgstr[1] "%d açyk albom"
 
 #: modules/johncms/album/templates/public/index.twig:24
 msgid "Latest photos"
-msgstr ""
+msgstr "Soňky suratlar"
 
 #: modules/johncms/album/templates/public/index.twig:26
 msgid "All photos"
-msgstr ""
+msgstr "Ähli suratlar"
 
 #: modules/johncms/album/templates/public/index.twig:33
 msgid "There are no public photos yet."
-msgstr ""
+msgstr "Entek açyk surat ýok."
 
 #: modules/johncms/album/templates/public/index.twig:46
 msgid "All owners"
-msgstr ""
+msgstr "Ähli eýeler"
 
 #: modules/johncms/album/templates/public/list.twig:51
 #: modules/johncms/album/templates/public/show-one.twig:45
 #: modules/johncms/album/templates/public/show.twig:11
 msgid "Actions"
-msgstr ""
+msgstr "Amallar"
 
 #: modules/johncms/album/templates/public/list.twig:61
 msgid "No albums yet."
-msgstr ""
+msgstr "Entek albom ýok."
 
 #: modules/johncms/album/templates/public/move-photo.twig:12
 msgid "Select Album"
-msgstr ""
+msgstr "Albom saýla"
 
 #: modules/johncms/album/templates/public/move-photo.twig:26
 msgid "There is no other album to move this photo to."
-msgstr ""
+msgstr "Bu suraty geçirmek üçin başga albom ýok."
 
 #: modules/johncms/album/templates/public/show-one.twig:21
 msgid "Previous"
-msgstr ""
+msgstr "Öňki"
 
 #: modules/johncms/album/templates/public/show-one.twig:27
 msgid "Next"
-msgstr ""
+msgstr "Indiki"
 
 #: modules/johncms/album/templates/public/show-one.twig:31
 msgid "%d of %d"
-msgstr ""
+msgstr "Jemi %2$d suratdan %1$d-nji"
 
 #: modules/johncms/album/templates/public/show-one.twig:54
 msgid "Views"
-msgstr ""
+msgstr "Görülme sany"
 
 #: modules/johncms/album/templates/public/show-one.twig:55
 msgid "Downloads"
-msgstr ""
+msgstr "Ýüklenip alynma sany"
 
 #: modules/johncms/album/templates/public/show-one.twig:60
 msgid "Rating"
-msgstr ""
+msgstr "Reýting"
 
 #: modules/johncms/album/templates/public/show-one.twig:69
 msgid "Download original"
-msgstr ""
+msgstr "Asyl nusgany ýükläp al"
 
 #: modules/johncms/album/templates/public/show.twig:21
 msgid "Close access"
-msgstr ""
+msgstr "Girişi ýap"
 
 #: modules/johncms/album/templates/public/show.twig:41
 msgid "There are no photos in this album yet."
-msgstr ""
+msgstr "Bu albomda entek surat ýok."
 
 #: modules/johncms/album/templates/public/top.twig:12
 msgid "%d–%d of %d"
-msgstr ""
+msgstr "Jemi %3$d suratdan %1$d–%2$d aralygy"
 
 #: modules/johncms/album/templates/public/top.twig:15
 #: modules/johncms/album/templates/public/users.twig:22
 msgid "The list is empty"
-msgstr ""
+msgstr "Sanaw boş"
 
 #: modules/johncms/album/templates/public/users.twig:19
 msgid "Total:"
-msgstr ""
+msgstr "Jemi:"
 
